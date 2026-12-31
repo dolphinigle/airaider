@@ -1,0 +1,140 @@
+[
+ {
+  "id": "southerner-man/dual-wield-5",
+  "who": "Beach islander man, athletic and hard-muscled, cropped black hair with uneven fringe, crooked canary-yellow forage cap, mint-green recruit's tunic, overlong aubergine cuffs, two short spears",
+  "idle": "He raises one short spear high like a pupil with a question, smiling uncertainly.",
+  "sad": "He kneels, trying to fit the two halves of his snapped spear together, crestfallen.",
+  "leisure": "He ties a neat bow round the shaft of his upright spear, quietly proud.",
+  "rest": "He sits fast asleep, his tunic pulled halfway over his head, both arms stuck in it.",
+  "talk": "He holds out an open handbook upside down and points at the page, politely puzzled.",
+  "angry": "He stamps one stiff boot, fists clenched, the long cuffs flopping over them, pouting furiously.",
+  "surprised": "He stumbles back with his tunic burst open, clutching his cap over his hips, blushing.",
+  "torn": "The tunic is burst wide open, one sleeve ripped off, the breeches torn at the thighs",
+  "celebrate": "He salutes with both hands at once, chest out and heels together, beaming.",
+  "a": "He politely holds up a lemon slice before the pilloried thrall, who leans back from it.",
+  "b": "He pops the lemon slice into the pilloried thrall's mouth, whose knees buckle and fingers splay.",
+  "other": "pilloried thrall",
+  "windup": "He leans far back, one spear raised crosswise overhead, the other drawn back low, nervous but ready.",
+  "attack": "He lunges deep and jabs one spear low and far forward, the other still blocking overhead.",
+  "carry": "One short spear upright on each shoulder",
+  "swing": "none",
+  "grip": "one weapon in each hand",
+  "sounds": {
+   "attack": {
+    "start": "thrust",
+    "blow": "stab",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "kneading or squeezing something wet",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "southerner-man/crossbow-5",
+  "who": "Tribal man, towering and massively muscled, bone-white twists standing up in every direction, painted bare chest, ragged blood-red sleeves, black fur shorts, jagged-bone crossbow",
+  "idle": "He cradles his heavy crossbow like a lute and plucks its string, grinning without a blink.",
+  "sad": "He sits slumped with his chin on the crossbow, plucking its slack string, forlorn.",
+  "leisure": "He squats and twangs a saw-toothed bolt held between his teeth, eyes wide with delight.",
+  "rest": "He hangs upside down by his knees from a short beam, arms dangling, asleep and smiling.",
+  "talk": "He holds up his crossbow like a puppet and makes its bone jaw chatter, grinning madly.",
+  "angry": "He hunches over his crossbow and gnaws its bone rim, glaring with huge eyes.",
+  "surprised": "He tumbles heels over head, giggling, his long red sleeves flying in shreds.",
+  "torn": "Both long sleeves hang in shreds, a chest strap is snapped, the shorts are ripped at one thigh",
+  "celebrate": "He drums on his painted chest with two bolts, head thrown back, cackling.",
+  "a": "He crouches behind a short stone parapet, sliding his aimed crossbow along it to the far left, grinning.",
+  "b": "He crouches behind the short stone parapet, sliding his aimed crossbow along it to the far right, grinning.",
+  "other": "",
+  "windup": "He twists far back, a saw-toothed bolt raised high behind his head like a knife, giggling.",
+  "attack": "He lunges and rips the saw-toothed bolt across in front of him at full stretch, giggling wildly.",
+  "carry": "Crossbow across the nape, both wrists over it",
+  "swing": "none",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "light swing",
+    "blow": "cut",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "scraping stone",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": "jaw harp"
+  }
+ },
+ {
+  "id": "southerner-man/holy-5",
+  "who": "Desert man, heavy and big-muscled with a round belly, floppy light brown hair, short fuzzy beard, narrow pale-pistachio apron, brass tray of golden lights",
+  "idle": "He steadies a round tray crowded with little golden lights in both hands, smiling an apology.",
+  "sad": "He sits hugging the tray to his round belly, gazing at the one small light left.",
+  "leisure": "He kneels over his tray, arranging the little lights into a smiling face, softly pleased.",
+  "rest": "He dozes on his feet, head drooping, the tray of lights tilting off his palm.",
+  "talk": "He nods with a sorry smile, shoulders up and both palms spread helplessly, tray under one arm.",
+  "angry": "He grips the tray's rim tight against his chest and shyly shakes his head, frowning.",
+  "surprised": "He lands on his rump, legs in the air, catching falling lights on his tray, flustered.",
+  "torn": "The apron is ripped down one side with one neck strap snapped, the breeches torn at both knees",
+  "celebrate": "He twirls on one bare foot, tray held high, golden lights swirling round him, beaming.",
+  "a": "He bends to pick a golden light from the tray on his left hand, beside a tall, narrow altar shelf.",
+  "b": "He stretches on tiptoe to set the golden light on the tall, narrow altar shelf, tray on his left hand.",
+  "other": "",
+  "windup": "He twists far back, the tray heaped with blazing lights drawn up behind his shoulder, wincing.",
+  "attack": "He lunges and shoves the tray forward at full stretch, all its lights bursting off, eyes squeezed shut.",
+  "carry": "Tray high on right palm, left holding apron",
+  "swing": "none",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "gather",
+    "blow": "burst",
+    "touches": "",
+    "along": [
+     "hollow metal"
+    ],
+    "loud": "normal"
+   },
+   "work": "holy light rings",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": "bright shimmer"
+  }
+ },
+ {
+  "id": "southerner-man/polearm-5",
+  "who": "Tribal man, mature, solid and strong, silver-grey twists and clipped goatee, scarlet neck scarf on a bare chest, mint silk trousers, wide gold sash, gilded three-pointed ranseur",
+  "idle": "He holds out two closed fists to choose from, ranseur upright in his elbow crook, smiling slyly.",
+  "sad": "He sits hunched against his upright ranseur, staring at the coin in his open palm, rueful.",
+  "leisure": "He squats, cheering on two beetles racing up the shaft of his upright ranseur, thrilled.",
+  "rest": "He sleeps on his back, legs propped up on a barrel, a coin over one eye, smiling.",
+  "talk": "He slaps his gold sash down on a small barrel as his stake, leaning in with a daring grin.",
+  "angry": "He flicks his coin away over his shoulder and levels the ranseur, eyes narrowed, smiling coldly.",
+  "surprised": "He leans back off balance, snatching at his falling coin with both hands, brows high.",
+  "torn": "The silk trousers are shredded up both thighs, the neck scarf is ripped in two",
+  "celebrate": "He dances with one hip thrown out, arms wide, balancing the coin on his nose, laughing.",
+  "a": "He shuffles three wooden cups on a small stool, arms crossed, the pilloried thrall craning left to follow.",
+  "b": "He shuffles the three wooden cups on the small stool, arms spread wide, the pilloried thrall craning right.",
+  "other": "pilloried thrall",
+  "windup": "He leans far back with both hands on the upright ranseur, one knee lifted, ready to vault, grinning.",
+  "attack": "He swings through the air on the planted ranseur, both feet kicking far out ahead, laughing.",
+  "carry": "Ranseur across shoulders, left hand flipping a coin",
+  "swing": "none",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "rush",
+    "blow": "punch",
+    "touches": "cloth",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "small wooden thing slides",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": "ants and beetles clicking"
+  }
+ }
+]

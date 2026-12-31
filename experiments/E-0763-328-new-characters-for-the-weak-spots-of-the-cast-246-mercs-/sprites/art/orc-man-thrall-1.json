@@ -1,0 +1,108 @@
+[
+ {
+  "id": "orc-man/thrall-single-weapon-3",
+  "who": "orc man, athletic and narrow-waisted, grey-jade skin, black hair in a low knot, thin moustache, slim tusks, long teal mantle over one shoulder",
+  "idle": "He stands elegantly with his smallsword tucked behind his back, tilting one ear to listen, smiling politely.",
+  "sad": "He draws his long mantle over his bowed head like a hood, his smile gone.",
+  "leisure": "He holds a tiny phrasebook up close and mouths a foreign word, one finger raised, fascinated.",
+  "rest": "He sits slumped under his mantle, pretending to sleep, one ear pricked and one eye slightly open.",
+  "talk": "He leans to the right, whispering a translation from behind the raised shell guard of his smallsword.",
+  "angry": "He bows stiffly with an icy smile, gripping the hilt of his lowered smallsword far too hard.",
+  "surprised": "He clutches at a burst of folded secret notes spilling from his ripped tunic, his smile slipping.",
+  "torn": "tunic ripped open down the chest and up one thigh, mantle in tatters",
+  "celebrate": "He raises a thimble-sized cup high in an elegant toast, eyes sliding sideways, smiling slyly.",
+  "a": "He flicks the lunging swordsman's blade high aside with his smallsword, smiling politely.",
+  "b": "He leans in and taps the swordsman's chest with his smallsword, and the swordsman reels backward.",
+  "other": "swordsman",
+  "windup": "He coils back to the left, smallsword drawn high, his mantle gathered in his other hand, smirking.",
+  "attack": "He lunges far to the right, flinging his mantle out ahead and thrusting the smallsword beneath it.",
+  "carry": "Smallsword tucked under the mantled arm",
+  "swing": "none",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "thrust",
+    "blow": "stab",
+    "touches": "metal",
+    "along": [
+     "cloth"
+    ],
+    "loud": "normal"
+   },
+   "work": "swords clash",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "orc-man/thrall-crossbow-3",
+  "who": "towering, massively muscled orc man, bronze-green skin, copper-brown braided rows, thick tusks, one long hide falconer's sleeve, iron collar, chained wrists, a falcon",
+  "idle": "He stands proudly with the falcon on his sleeved fist, crossbow hanging low, both glaring at the viewer.",
+  "sad": "He turns his bowed face away beneath the spread wing of the falcon on his shoulder.",
+  "leisure": "He gently strokes the breast of the falcon on his fist with a soft quill, eyes warm.",
+  "rest": "He squats and gnaws a roasted rabbit leg while the falcon tugs stubbornly at the other end.",
+  "talk": "He holds his chain up to the right and counts off its links with one finger, bitterly accusing.",
+  "angry": "He whips the hood off the falcon on his fist, and both glare to the right, furious.",
+  "surprised": "He dangles by his wrist chain from the talons of the flapping falcon, legs kicking, shocked.",
+  "torn": "jerkin ripped open across the chest, one trouser leg torn away to the thigh",
+  "celebrate": "He whistles through two fingers, head thrown back proudly, as the falcon circles close above him.",
+  "a": "He leans forward and aims his crossbow at a feathered lure hanging from a short post, one eye narrowed.",
+  "b": "He rocks back as the crossbow kicks upward, and the feathered lure drops from its cut cord.",
+  "other": "",
+  "windup": "He twists away to the left, crossbow drawn back upright, the falcon spreading its wings on his sleeved fist.",
+  "attack": "He lunges to the right and fires the crossbow from his hip, the falcon diving alongside, snarling.",
+  "carry": "Crossbow on bare shoulder, falcon on sleeved fist",
+  "swing": "none",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "crossbow",
+    "blow": "stab",
+    "touches": "metal",
+    "along": [
+     "loose metal"
+    ],
+    "loud": "normal"
+   },
+   "work": "bowstring",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": "bird of prey"
+  }
+ },
+ {
+  "id": "orc-man/thrall-two-handed-heavy-3",
+  "who": "huge, burly, barrel-chested orc man, fern-grey skin, fluffy brown fringe, short beard, rounded tusks, raspberry knitted cap with long ear flaps, hide collar",
+  "idle": "He sits small on the head of his huge barrel hammer, knees together, peeking up shyly.",
+  "sad": "He pulls both long cap flaps down tight under his chin, shoulders hunched, lip trembling.",
+  "leisure": "He rolls a tiny wooden barrel down his outstretched forearm, watching it with a shy, delighted smile.",
+  "rest": "He sits slumped against his upright hammer, eating berries out of his upturned cap, calm at last.",
+  "talk": "He peeks round the head of his upright hammer to the right, stammering, one hand timidly raised.",
+  "angry": "He stamps his feet like a child, fists clenched, cheeks puffed, cap flaps flying.",
+  "surprised": "He clings to the top of his upright hammer, knees drawn up, terrified, his shirts bursting open.",
+  "torn": "all three shirts burst open over the chest, one trouser leg split to the thigh",
+  "celebrate": "He lifts a honey bun high in both hands like a treasure, giggling on tiptoe.",
+  "a": "He leans back, hugging his huge hammer to his chest, as the gladiator charges at him, fists raised.",
+  "b": "He shoves the huge hammer forward, peeking over it apologetically, and the gladiator topples backward, legs in the air.",
+  "other": "gladiator",
+  "windup": "He leans far back to the left, heaving the huge hammer high overhead with both hands, wide-eyed.",
+  "attack": "He pitches forward to the right, slamming the huge hammer down at arm's length, yelping, eyes squeezed shut.",
+  "carry": "Hammer hugged upright to his chest, both arms",
+  "swing": "none",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "smash",
+    "touches": "wood",
+    "along": [],
+    "loud": "loud"
+   },
+   "work": "dull thump on a body",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ }
+]

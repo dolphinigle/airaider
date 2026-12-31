@@ -1,0 +1,172 @@
+[
+ {
+  "id": "easterner-woman/animal-handling-6",
+  "who": "Chinese woman, curvy hourglass build, tanned, short tousled black hair, mustard dragoon's jacket, brown breeches, tall boots, wooden hay fork, small grey donkey",
+  "idle": "She holds a forkful of hay high out of reach of her donkey's stretching lips, smirking sourly.",
+  "sad": "She stares into an empty feedbag, shoulders sunk, the pack straps slipping down her arm.",
+  "leisure": "She squats over a card game with her small donkey, eyeing its cards with deep suspicion.",
+  "rest": "She sits against a hay bale gnawing a hard biscuit, her donkey's sleepy head in her lap.",
+  "talk": "She argues her point drily, jabbing a carrot at the listener like a sabre.",
+  "angry": "She rips a brass button off her jacket and flings it at the ground, furious.",
+  "surprised": "She is yanked backward off balance by the donkey's teeth in her breeches, arms flying, shocked.",
+  "torn": "one breeches leg ripped open along the thigh, one jacket sleeve torn off",
+  "celebrate": "She crunches the donkey's carrot and gives a lazy salute, smirking, while the donkey gapes at her.",
+  "a": "She braces one boot on her small donkey's side, leaning in, both hands gripping the slack girth strap.",
+  "b": "Boot still on the small donkey's side, she leans far back, hauling the girth strap tight.",
+  "other": "",
+  "windup": "She coils back to the left, the hay fork drawn back in both hands, glaring coldly.",
+  "attack": "She lunges far to the right, driving the hay fork forward like a cavalry lance.",
+  "carry": "Hay fork on the right shoulder, coiled straps across chest",
+  "swing": "left",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "thrust",
+    "blow": "stab",
+    "touches": "wood",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "leather or basket creaking",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "easterner-woman/faith-5",
+  "who": "Korean woman, voluptuous bombshell build, fair, honey-brown pearl-pinned crown braid with long loose hair, huge-sleeved pink brocade robe, long-handled gold incense burner",
+  "idle": "She lifts one huge sleeve daintily and trails a ribbon of incense smoke from her burner, serenely pleased.",
+  "sad": "She dabs her eyes with an enormous brocade sleeve, pouting, the incense burner drooping beside her.",
+  "leisure": "She holds a half-peeled boiled egg up close, picking off the shell with utter fascination.",
+  "rest": "She sits bewildered on a low straw bunk, poking a lumpy straw pillow with one finger.",
+  "talk": "She holds out a pearl plucked from her collar, explaining sweetly how easily it solves everything.",
+  "angry": "She snaps an incense stick in two and huffs the smoke away, cheeks puffed in a sulk.",
+  "surprised": "She gapes down at her torn brocade robe, both hands on her cheeks, knees knocking together.",
+  "torn": "one huge sleeve torn off, the long skirt ripped open to the thigh",
+  "celebrate": "She claps inside her huge sleeves, bouncing on the tips of her slippers, beaming.",
+  "a": "She leans back, the smoking burner swung high behind her, a small wooden charm on a low stand before her.",
+  "b": "She leans forward, the smoking burner swung low over the small wooden charm on its low stand.",
+  "other": "",
+  "windup": "She twists away to the left, the hot burner raised high behind her by its long handle.",
+  "attack": "She whirls to the right, slamming the hot burner out at full reach, astonished at herself.",
+  "carry": "Smoking burner held ahead in the right hand, skirts bunched in the left",
+  "swing": "none",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "smash",
+    "touches": "hollow metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "steam or air puffs out",
+   "work loud": "soft",
+   "work beside": "embers ticking",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "easterner-woman/spirit-nature-5",
+  "who": "Japanese woman, tall and willowy, pale, very long dark moss-brown hair tied low, long ash-violet officer's coat, slender willow spirit of pale green light",
+  "idle": "She cups a willow shoot in both hands, the slender willow spirit bending gently over her.",
+  "sad": "She stands with bowed head, touching the dark patch on her coat where her badge was.",
+  "leisure": "She plaits three trailing fronds of the willow spirit into a cord, quietly absorbed.",
+  "rest": "She sits asleep against the willow spirit's slim trunk, its fronds hanging over her like a blanket.",
+  "talk": "She speaks humbly with lowered eyes, one hand open, the other gripping her cord belt.",
+  "angry": "She stands at rigid attention, fists at her sides, glaring down her nose like an officer.",
+  "surprised": "She crouches in a tattered coat, arms over her head, startled, as willow fronds close round her.",
+  "torn": "one coat sleeve torn away, the long coat skirts ripped to ribbons",
+  "celebrate": "She bows her head with a shy smile as the willow spirit lowers a leaf crown onto it.",
+  "a": "She kneels upright, lifting two handfuls of earth above a tiny sapling, the slim willow spirit standing straight behind her.",
+  "b": "She kneels bent low, pressing the earth down round the tiny sapling, the slim willow spirit bowing along.",
+  "other": "",
+  "windup": "She leans back to the left, one arm raised like a saber, the willow spirit's branches rearing up behind her.",
+  "attack": "She cuts her arm down to the right like a saber, willow branches lashing far out along it.",
+  "carry": "Hands folded in her sleeves, willow spirit drifting behind",
+  "swing": "none",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "gather",
+    "blow": "lash",
+    "touches": "leaves",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "patting something soft",
+   "work loud": "soft",
+   "work beside": "leaves rustling",
+   "leisure": "leaves rustling"
+  }
+ },
+ {
+  "id": "easterner-woman/holy-5",
+  "who": "Korean woman, tall and willowy, fair, short wavy side-swept caramel hair, blue silk coat with golden pomegranates, claret sash, slim rapier of golden light",
+  "idle": "She twirls her glowing rapier lightly in her fingers, hip cocked, one eyebrow raised in amusement.",
+  "sad": "She stands with one hand half raised to speak, but no words come, and her shoulders sink.",
+  "leisure": "She leans close to a mynah bird in a small cage, teaching it compliments with a flirting smile.",
+  "rest": "She slumps against a low milestone, legs stretched out, lazily sucking a honey drop on a stick.",
+  "talk": "She presses the air down with one fingertip, as if lowering a spear, reasoning with a winning smile.",
+  "angry": "She slides her glowing rapier one inch out of its scabbard, still smiling, her eyes ice cold.",
+  "surprised": "She clutches her slashed coat shut, one finger still raised mid-argument, blinking and lost for words.",
+  "torn": "one flared sleeve slashed off, the coat skirt and one trouser leg ripped open",
+  "celebrate": "She leaps on one foot, drawing a big glowing flower in the air with her rapier, laughing.",
+  "a": "She stands beside a small candle stand, the glowing rapier raised upright, its candles still unlit.",
+  "b": "She leans over the small candle stand, touching a candle alight with the rapier's glowing tip.",
+  "other": "",
+  "windup": "She bows politely, leaning back to the left, the glowing rapier drawn up high behind her, smiling.",
+  "attack": "She lunges far to the right in one long line, thrusting the glowing rapier at full reach.",
+  "carry": "Empty scabbard twirling in the right hand, left on hip",
+  "swing": "none",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "thrust",
+    "blow": "stab",
+    "touches": "",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "holy light rings",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": "parrot"
+  }
+ },
+ {
+  "id": "easterner-woman/lightning-5",
+  "who": "Korean woman, tall and willowy, light tan, short sculpted plum-black waves, narrow violet taffeta gown, tall lace collar, long oxblood gloves, long-handled lorgnette",
+  "idle": "She inspects the world through her sparking lorgnette, one hand on her hip, lips pursed in distaste.",
+  "sad": "She holds the lorgnette up to her own reflection in a small hand mirror and wilts.",
+  "leisure": "She trims the plume on a tiny feathered hat with scissors, holding it up with a critical squint.",
+  "rest": "She sits on a low stool, fanning her sore bare foot with one heeled shoe, wincing.",
+  "talk": "She measures somebody's worth as a tiny gap between thumb and forefinger, one brow arched.",
+  "angry": "She crushes a crackling lightning bolt in one gloved fist, sneering, her chin held high.",
+  "surprised": "She reels back from her backfiring lorgnette, hair frizzed on end, gown singed, blushing with mortification.",
+  "torn": "the gown's skirt singed and ripped to the thigh, one long glove in shreds",
+  "celebrate": "She applauds daintily with two fingertips on her palm, tiny sparks popping, with a grudging smirk.",
+  "a": "She stands tall, the sparking lorgnette lifted high, a dull crystal on a small stand before her.",
+  "b": "She bends down, the lorgnette lowered, a lightning bolt from it lighting up the crystal on the small stand.",
+  "other": "",
+  "windup": "She leans back to the left, the lorgnette raised high, its handle pointing forward like a hatpin, sneering.",
+  "attack": "She lunges to the right, stabbing the lorgnette's long handle out at full reach, lightning running along it.",
+  "carry": "Lorgnette at shoulder height in the right hand, hem in the left",
+  "swing": "none",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "thrust",
+    "blow": "stab",
+    "touches": "metal",
+    "along": [],
+    "loud": "soft"
+   },
+   "work": "electric sparks crackle",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ }
+]

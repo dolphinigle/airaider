@@ -1,0 +1,104 @@
+[
+ {
+  "id": "catkin-man/thrall-lightning-3",
+  "who": "Catkin man, a towering, massively muscled black panther with a smoky-grey chest, long black tail, wavy honey-blond hair and a big golden amber globe",
+  "idle": "He balances the crackling amber globe on one raised fingertip, drowsy-eyed and faintly smiling.",
+  "sad": "He hugs the dimmed globe and rests his forehead against it, quietly sorrowful.",
+  "leisure": "He holds the amber drop from his neck cord up to the sunlight, softly delighted.",
+  "rest": "He sleeps on his back, legs up on a small crate, the globe on his belly.",
+  "talk": "He offers the globe forward on one open palm, explaining warmly and patiently.",
+  "angry": "He slowly closes both hands over the spitting globe, his calm stare turned cold.",
+  "surprised": "He hugs the globe tight, all his fur and tail bristling, wide-eyed with shock.",
+  "torn": "the wool one-piece is ripped open across the chest and one thigh",
+  "celebrate": "He rolls the globe along his wide outstretched arms, grinning with blissful pride.",
+  "a": "Hugging the amber globe in his left arm, he lifts the wool high above it, serene.",
+  "b": "Hugging the amber globe in his left arm, he rubs the wool down across it, serene.",
+  "other": "",
+  "windup": "He coils away to the left, drawing the crackling globe back beside his head with both hands.",
+  "attack": "He lunges far to the right, shoving the globe forward at full reach with both hands.",
+  "carry": "Amber globe on the right shoulder",
+  "swing": "left",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "gather",
+    "blow": "sear",
+    "touches": "",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "polishing with a cloth",
+   "work loud": "soft",
+   "work beside": "electric hum and crackle",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "catkin-man/thrall-holy-3",
+  "who": "Catkin man, an athletic, narrow-waisted black panther with a smoky-brown chest, slim black tail, tousled dark-plum hair over his brow and a dented tin pitcher",
+  "idle": "He cups one hand beneath the tilted pitcher, catching its dripping golden light, weary and gentle.",
+  "sad": "He holds the empty pitcher upside down and watches nothing fall, shoulders sunk, hopeless.",
+  "leisure": "He bends over his pitcher and floats a fallen petal in it, faintly smiling.",
+  "rest": "He sits slumped on a low stool, cooling his brow against the pitcher, worn out.",
+  "talk": "He speaks low with one hand laid over his heart, the pitcher hanging, gently resigned.",
+  "angry": "He turns his back and grips the pitcher until it dents, glaring over his shoulder.",
+  "surprised": "He curls around the spilling pitcher to shield it, tail stiff, looking up in alarm.",
+  "torn": "the coat-tunic is torn off one shoulder, the hose ripped open at one thigh",
+  "celebrate": "He shyly lifts the pitcher high and wipes one wet eye, smiling a little.",
+  "a": "He holds the pitcher upright above a sick man who sits slumped with his head hanging.",
+  "b": "He tips the pitcher, pouring golden light over the brow of the sick man, who looks up.",
+  "other": "sick man",
+  "windup": "He twists away to the left, the full pitcher drawn back high in his right hand.",
+  "attack": "He lunges to the right, flinging a long arc of golden light from the outstretched pitcher.",
+  "carry": "Pitcher low in right hand, left palm covering it",
+  "swing": "none",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "throw",
+    "blow": "splash",
+    "touches": "",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "pouring water",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "catkin-man/thrall-natural-weapons-3",
+  "who": "Catkin man, a heavy, round-bellied, muscular honey tiger with russet stripes, cream chest, a broad iron collar and a very heavy striped tail",
+  "idle": "He stands planted like a post, porridge bowl steady in one hand, heavy tail curled round his feet.",
+  "sad": "He stirs his cold porridge without eating, head low and heavy tail limp on the ground.",
+  "leisure": "He squats and builds a tiny dam of pebbles and mud, quietly absorbed.",
+  "rest": "He sits leaning back against his thick coiled tail, rubbing his collared neck, tired.",
+  "talk": "He draws a waterline in the air with one flat palm, patient and serious.",
+  "angry": "He stands with folded arms and thumps his heavy tail on the ground, staring silently.",
+  "surprised": "He skids back on his heels, arms flung wide and tail straight up, jaw dropped.",
+  "torn": "the scale jerkin has burst open over chest and belly, one breeches leg ripped",
+  "celebrate": "He tips the porridge bowl high over his face and licks it clean, contented.",
+  "a": "He stands firm while a rival punches his round belly, his heavy tail drawn far back.",
+  "b": "He stands firm and sweeps his heavy tail low, knocking the rival's legs into the air.",
+  "other": "rival",
+  "windup": "He coils away to the left with clenched fists, his heavy tail raised high behind him.",
+  "attack": "He spins round and slams his heavy tail far out to the right like a felled trunk.",
+  "carry": "Heavy tail over left shoulder, bowl in right hand",
+  "swing": "left",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "thump",
+    "touches": "flesh",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "dull thump on a body",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ }
+]

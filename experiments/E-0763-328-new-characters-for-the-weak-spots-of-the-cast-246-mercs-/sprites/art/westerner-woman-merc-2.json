@@ -1,0 +1,174 @@
+[
+ {
+  "id": "westerner-woman/frost-5",
+  "who": "European woman, curvy hourglass build, sleek slanted chestnut bob over one eye, ink-blue sleeveless silk qipao, left arm wrapped in frost-lilac cloth",
+  "idle": "She sweeps the fringe from her hidden eye, black ice shards circling her wrapped fist.",
+  "sad": "She cradles her wrapped arm like a sleeping child, head bowed over it, grieving.",
+  "leisure": "She writes in a tiny book with a grand flourish of the pen, secretly proud.",
+  "rest": "She sits cross-legged, slurping hot noodles one-handed, her fringe hanging into the bowl.",
+  "talk": "She gravely warns somebody back, her right hand wrestling down her rising wrapped arm.",
+  "angry": "She bites the orange cord and pulls the cloth off her arm, glaring.",
+  "surprised": "She skids on a patch of black ice, arms flailing, one leg flying up, aghast.",
+  "torn": "the qipao's side ripped open to the thigh, its hem in tatters, the collar hanging loose",
+  "celebrate": "She thrusts her wrapped fist at the sky, solemnly triumphant, as black snowflakes fall.",
+  "a": "She bends over a small cauldron of lilac mist, dipping a clear crystal in with tongs.",
+  "b": "She stands tall over the small cauldron, lifting the crystal high in the tongs, frosted black.",
+  "other": "",
+  "windup": "She coils low to the left, a jagged black icicle upright in her wrapped fist.",
+  "attack": "She lunges far to the right, ripping the black icicle upward in a fierce uppercut.",
+  "carry": "Right hand clasping the wrapped left arm",
+  "swing": "none",
+  "grip": "left hand",
+  "sounds": {
+   "attack": {
+    "start": "gather",
+    "blow": "stab",
+    "touches": "ice",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "water freezes, frost crackles",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "westerner-woman/survival-6",
+  "who": "European woman, voluptuous build, long chestnut waves under a crown of white roses, ivory halter gown with a big bluebell bow, short lace veil",
+  "idle": "She dreamily holds out a tiny ring of cord, a wicker trap hanging from her arm.",
+  "sad": "She sits hugging her knees beside two supper bowls, one empty, one still full, heartbroken.",
+  "leisure": "She waltzes on tiptoe with a little straw groom standing on her palm, lovesick.",
+  "rest": "She sits asleep against a domed wicker trap, her veil spread over her like a blanket.",
+  "talk": "She leans forward, holding out a covered supper dish with both hands, chattering adoringly.",
+  "angry": "She strangles her own rose crown in both fists, petals dropping, jealous and seething.",
+  "surprised": "She stumbles back, clutching her lace veil over her ripped gown, gasping and blushing.",
+  "torn": "the long skirt ripped to the thigh, the silk bow hanging in shreds, the veil tattered",
+  "celebrate": "She tosses her rose crown over her shoulder like a bridal bouquet, overjoyed.",
+  "a": "She leans back holding a cord taut, a small wicker trap hanging above a pecking pheasant.",
+  "b": "She lunges forward letting the cord go slack, the small wicker trap dropped over the pheasant.",
+  "other": "",
+  "windup": "She twists away to the left, whirling a wicker trap high on its cord, smiling sweetly.",
+  "attack": "She flings herself to the right, smashing the wicker trap down at the cord's full length.",
+  "carry": "One wicker trap hanging from each hand",
+  "swing": "none",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "whirl",
+    "blow": "smash",
+    "touches": "wood",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "wooden thing drops",
+   "work loud": "normal",
+   "work beside": "wings",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "westerner-woman/animal-companion-5",
+  "who": "Roman woman, curvy hourglass build, dark brown curls chopped at the jaw, heather-mauve felt coat-dress with orange braid, with a shaggy cream billy goat",
+  "idle": "She picks burrs from her great goat's beard, pouting, while it lifts its chin contentedly.",
+  "sad": "She slumps beside her goat, staring at the ground while it chews her sleeve.",
+  "leisure": "She plays reed pipes, frowning hard at every note, her goat listening beside her.",
+  "rest": "She sits snoring back to back with her seated goat, arms folded, head tipped back.",
+  "talk": "She grumbles, counting her complaints with one finger along the ridges of her goat's horn.",
+  "angry": "She locks foreheads with her goat, both pushing and glaring, fists clenched behind her.",
+  "surprised": "She dangles from her goat's horn by her ripped coat-dress, kicking, wide-eyed.",
+  "torn": "the coat-dress ripped up the back, one sleeve torn off, the leggings split at the knee",
+  "celebrate": "She rides her prancing goat backwards, arms folded, smirking as if it were nothing.",
+  "a": "She raises a mallet high over a horned wooden charm on a short post, scowling.",
+  "b": "She bends in and strikes the mallet onto the horned wooden charm on the short post.",
+  "other": "",
+  "windup": "She leans back to the left, gripping the horn of her rearing goat, shoulder cocked, scowling.",
+  "attack": "She rams shoulder-first to the right, gripping the horn of her goat as it butts.",
+  "carry": "Left hand on the goat's horn",
+  "swing": "right",
+  "grip": "left hand",
+  "sounds": {
+   "attack": {
+    "start": "rush",
+    "blow": "smash",
+    "touches": "bone",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "hammer on wood",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": "flute or pipes"
+  }
+ },
+ {
+  "id": "westerner-woman/polearm-5",
+  "who": "Roman woman, voluptuous build, huge bouncy honey-blonde curls, bubblegum-pink satin halter top and bottoms, sheer turquoise hip scarf, gilded glaive with pink tassel",
+  "idle": "She poses with one hip against her upright glaive, twirling a curl around her finger, beaming.",
+  "sad": "She hides a tiny pimple behind both hands, shoulders hunched, sniffling with wet eyes.",
+  "leisure": "She holds perfectly still, delighted, setting a live butterfly in her curls like a clip.",
+  "rest": "She sits asleep, hugging her upright glaive, its long pink tassel draped across her eyes.",
+  "talk": "She giggles behind her fingertips, one hip out, gold bangles sliding down her arm.",
+  "angry": "She swats at her own hopelessly tangled curls with a hairbrush, stamping and pouting.",
+  "surprised": "She shrinks back, holding her sheer hip scarf up in front of her, mouth wide open.",
+  "torn": "one halter strap snapped, the hip scarf ripped in half, chest and hips still covered",
+  "celebrate": "She blows kisses with both hands, one foot kicked up, in a shower of petals.",
+  "a": "She holds a hand mirror low at her hip, pouting at a kneeling thrall who droops.",
+  "b": "She lifts the hand mirror high, adoring herself, as the kneeling thrall straightens up and claps.",
+  "other": "thrall",
+  "windup": "She twirls to the left, glaive raised high in both hands, smiling for her admirers.",
+  "attack": "She still beams back to the left while the glaive's butt swings far out right.",
+  "carry": "Glaive on the right shoulder",
+  "swing": "left",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "smash",
+    "touches": "wood",
+    "along": [
+     "loose metal"
+    ],
+    "loud": "normal"
+   },
+   "work": "clapping hands",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "westerner-woman/dark-5",
+  "who": "European woman, curvy hourglass build, fluffy auburn-brown hair in two low side tails, caramel footman's jacket, black breeches, with a black shadow hound",
+  "idle": "She salutes smartly, chest out and beaming, her shadow hound sitting proudly at her heel.",
+  "sad": "She holds out an untouched dinner platter, crestfallen, her shadow hound's ears drooping beside her.",
+  "leisure": "She plays tug-of-war with her shadow hound, a sock between her teeth, eyes laughing.",
+  "rest": "She lies on her back, boots propped on her shadow hound, both panting happily.",
+  "talk": "She bounces on her toes, one hand shot up, bursting to give her report.",
+  "angry": "She stomps one boot and shakes the silver platter overhead, cheeks puffed out.",
+  "surprised": "She dangles by the back of her torn jacket from her shadow hound's jaws, startled.",
+  "torn": "the jacket's back and one sleeve ripped, the breeches split along one thigh",
+  "celebrate": "She chases her shadow hound in a tight circle, arms out, side tails flying, laughing.",
+  "a": "She dips a ladle into a small glowing cauldron, a platter of bottles in her left hand.",
+  "b": "She pours the glowing ladle into a bottle on the platter, the small cauldron beside her.",
+  "other": "",
+  "windup": "She leans far back to the left, right arm raised, her shadow hound crouched to spring.",
+  "attack": "She flings her right arm forward, her shadow hound leaping out to the right jaws-first.",
+  "carry": "Silver platter held high in the right hand",
+  "swing": "left",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "rush",
+    "blow": "bite",
+    "touches": "spirit",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "pouring water",
+   "work loud": "soft",
+   "work beside": "thick bubbling",
+   "leisure": ""
+  }
+ }
+]

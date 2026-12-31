@@ -1,0 +1,106 @@
+[
+ {
+  "id": "northerner-woman/faith-5",
+  "who": "Nordic woman, slim, toned and sporty, choppy jaw-length ice-blond hair, short rust halter tunic, a silver relic hand on a short iron rod",
+  "idle": "She scratches her bare back with the silver relic hand, squirming with smug relief.",
+  "sad": "She hugs the relic rod close and holds its cold silver fingers, head hanging.",
+  "leisure": "She squats and flicks dried peas off the relic's silver thumb, grinning cheekily.",
+  "rest": "She sits cross-legged, snoring open-mouthed, her chin propped on the upright silver relic hand.",
+  "talk": "She wags the silver relic hand like a preacher, one hand on her hip, sneering.",
+  "angry": "She stands on one leg and bangs the relic rod against her raised boot, snarling.",
+  "surprised": "She yelps and hops, the silver relic hand snagged in her ripped halter tunic.",
+  "torn": "tunic ripped up one side, hem in shreds, one forearm wrap trailing loose",
+  "celebrate": "She leaps and slaps herself a high five with the silver relic hand, laughing.",
+  "a": "She bends and dunks the silver relic hand into a small candle-ringed stone font, smirking.",
+  "b": "She flicks the dripping silver relic hand up high over the small candle-ringed stone font, smirking.",
+  "other": "",
+  "windup": "She twists far back to the left, the silver relic hand raised high behind her, sneering.",
+  "attack": "She slaps wide to the right with the silver relic hand at full stretch, tongue out.",
+  "carry": "Relic rod across nape, both wrists hooked over",
+  "swing": "none",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "light swing",
+    "blow": "slap",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "splash",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "northerner-woman/lightning-5",
+  "who": "Nordic woman, tall and willowy with long legs, hip-length platinum spiral ringlets with a blue ribbon, bustled ultramarine dress, slim black-cherry cane with silver tip",
+  "idle": "She twirls one long ringlet round the crackling tip of her cane, smiling proudly.",
+  "sad": "She folds a soldiers' banner into a small, neat square against her chest, head bowed.",
+  "leisure": "She kneels and pins a tiny tin medal on a wooden toy soldier, smiling fondly.",
+  "rest": "She sits upright on a drum, dozing with both hands on her cane, ringlets drooping.",
+  "talk": "She points her cane straight ahead, one hand on her hip, haughtily demanding an answer.",
+  "angry": "She leans in and snaps her cane up at chin height, smiling icily.",
+  "surprised": "She lands on her seat in her burst bustle, legs flying up, utterly shocked.",
+  "torn": "bustle burst open, bodice side laces snapped, one stocking ripped, chest and hips covered",
+  "celebrate": "She flings her long ultramarine hair ribbon high into the air, cane raised, beaming.",
+  "a": "She lifts her cane high above a dark crystal on a small stand, one brow raised.",
+  "b": "She taps the crystal on the small stand with her cane tip and it glows.",
+  "other": "",
+  "windup": "She leans far back to the left, cane drawn high behind her head, eyes narrowed.",
+  "attack": "She lunges far to the right like a fencer, cane at full stretch, ringlets streaming behind.",
+  "carry": "Cane in right hand, furled banner under left arm",
+  "swing": "right",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "thrust",
+    "blow": "stab",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "tapping glass",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "northerner-woman/holy-5",
+  "who": "Slavic woman, voluptuous with wide hips, chin-length ash-brown hair combed straight back, one-shouldered dark aubergine leather dress, broad white-glowing messer, yellow purse",
+  "idle": "She weighs a yellow purse in one palm, glowing messer on her shoulder, looking bored.",
+  "sad": "She sits hunched over a small table, pushing one coin away with a single fingertip.",
+  "leisure": "She crouches over a tall, neat tower of coins, adding one more with an unblinking stare.",
+  "rest": "She slumps on a stool, soaking her sword hand in a steaming bowl on her lap.",
+  "talk": "She tilts her flat hand back and forth, purse in the other, haggling with a bored stare.",
+  "angry": "She tears a long contract in half, arms wide apart, her face perfectly blank.",
+  "surprised": "She bends backward from a blow, messer flung wide, leather dress bursting at the seams.",
+  "torn": "side seam split up to the thigh, long sleeve ripped open, one boot gaping",
+  "celebrate": "She bites a gold coin, purse held high, one corner of her mouth smirking.",
+  "a": "She raises her glowing palm high above a round wooden charm on a small block, bored.",
+  "b": "She leans in and presses her glowing palm flat onto the wooden charm on the small block, bored.",
+  "other": "",
+  "windup": "She leans back to the left, messer raised high overhead in one hand, coldly calm.",
+  "attack": "She chops the messer down far to the right, purse swinging out behind her, icy-eyed.",
+  "carry": "Messer low in right hand, left tossing purse",
+  "swing": "none",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "chop",
+    "touches": "metal",
+    "along": [
+     "coins"
+    ],
+    "loud": "normal"
+   },
+   "work": "holy light rings",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": "coins"
+  }
+ }
+]

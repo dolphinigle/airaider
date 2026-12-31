@@ -1,0 +1,142 @@
+[
+ {
+  "id": "wolfkin-man/leadership-6",
+  "who": "Wolfkin man, towering and massively broad-shouldered, dark brown fur, black hair over one copper eye, orchid-violet shirt off one shoulder, brass epaulette, full tail",
+  "idle": "He tosses his fat purse in one hand, lockpicks twirling on a finger, half-smiling lazily.",
+  "sad": "He weighs his unpinned brass epaulette in his open palm, head bowed, tail hanging.",
+  "leisure": "He picks a tiny padlock behind his own back, gazing up in perfect innocence.",
+  "rest": "He sleeps face down, draped over a barrel, both arms wrapped round his fat purse.",
+  "talk": "He plucks a gold coin from thin air while explaining, with a crooked grin.",
+  "angry": "He brushes the hair off his hidden eye and stares, cold and very still.",
+  "surprised": "He winces, caught in the act, as stolen gold coins pour from his ripped breeches.",
+  "torn": "one breeches leg ripped open to the thigh, shirt torn wide across the chest",
+  "celebrate": "He pops the cork off a stolen bottle with his lockpick, laughing as it foams.",
+  "a": "He holds a gold coin high above the recruit's upturned helmet, the recruit stretching up eagerly.",
+  "b": "He drops the gold coin into the recruit's upturned helmet, the recruit bowing low in thanks.",
+  "other": "recruit",
+  "windup": "He coils back to the left, a looped leather belt raised high in both hands, grinning.",
+  "attack": "He yanks the looped leather belt in with both hands, driving his knee far up to the right.",
+  "carry": "Purse at left hip, coin in right hand",
+  "swing": "right",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "rush",
+    "blow": "punch",
+    "touches": "flesh",
+    "along": [
+     "leather"
+    ],
+    "loud": "normal"
+   },
+   "work": "coins dropped one by one",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "wolfkin-man/melee-unorthodox-5",
+  "who": "Wolfkin man, heavy and muscular with a big round belly, glossy silver-grey fur, slicked-back black hair, smoked-salmon velvet dinner jacket, tall silver candelabrum",
+  "idle": "He holds his lit candelabrum upright, a white napkin over his forearm, smiling with cold eyes.",
+  "sad": "He scrapes cold wax from his unlit candelabrum with one thumb, shoulders sunken, quite alone.",
+  "leisure": "He conducts unheard dinner music with a silver teaspoon, eyes closed, swaying blissfully.",
+  "rest": "He slumps on a stool beside his lit candelabrum, neckcloth loosened, gnawing a cold chop contentedly.",
+  "talk": "He recites the evening's menu, gloved fingertips pressed together, leaning in with a gracious smile.",
+  "angry": "He tucks a white napkin into his collar, baring his fangs in a polite smile.",
+  "surprised": "He lunges to catch his toppling candelabrum, velvet jacket splitting over his round belly, aghast.",
+  "torn": "velvet jacket split wide over the round belly, trousers ripped along one thigh",
+  "celebrate": "He carries in a flaming pudding held high on a platter, chest out, beaming proudly.",
+  "a": "He wafts a roast goose under the pilloried thrall's nose, the pilloried thrall straining hungrily forward.",
+  "b": "He sweeps the roast goose back to his own nose, the pilloried thrall sagging in despair.",
+  "other": "pilloried thrall",
+  "windup": "He bows low to the left, candelabrum drawn back upright in his right hand, smiling courteously.",
+  "attack": "He swings the candelabrum's iron foot upward far to the right, lunging, his smile unchanged.",
+  "carry": "Lit candelabrum held high in right hand",
+  "swing": "none",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "smash",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "wood creaks under weight",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "wolfkin-man/roguery-6",
+  "who": "Wolfkin man, huge and bear-like, fluffy grey malamute fur with a white muzzle, big round brown eyes, blossom-pink tunic, giant sky-blue neck bow, plumed tail",
+  "idle": "He offers his tray of sugared pears, silver tongs politely ready, eyes wide with hope.",
+  "sad": "He holds out his very last sugared pear in both hands, lip trembling, eyes brimming.",
+  "leisure": "He pipes a smiling icing face onto a sugared pear, tongue out, completely absorbed.",
+  "rest": "He naps sitting on the floor, slumped round the pear tray in his lap, licking sugared lips.",
+  "talk": "He leans in eagerly to ask a question, a half-bitten pear forgotten in his hand.",
+  "angry": "He stuffs a whole pear into his mouth, cheeks bulging, chewing furiously with clenched fists.",
+  "surprised": "He slips on rolling pears, arms flung wide, tray flying, his tunic bursting open.",
+  "torn": "tunic burst open down the chest, trousers split along both thighs",
+  "celebrate": "He juggles sugared pears and catches one in his open mouth, tail wagging wildly.",
+  "a": "He raises one arm high, the gentleman guest twirling on tiptoe beneath it, both delighted.",
+  "b": "He swings the same arm low, the gentleman guest leaning far back over it, both delighted.",
+  "other": "gentleman guest",
+  "windup": "He leans back to the left, silver tray heaved high in both hands, eyes squeezed shut.",
+  "attack": "He clangs the silver tray down far to the right with both hands, eyes squeezed shut.",
+  "carry": "Pear tray on left palm, tongs in right hand",
+  "swing": "none",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "slap",
+    "touches": "hollow metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "footsteps",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "wolfkin-man/ranged-unorthodox-5",
+  "who": "Wolfkin man, athletic with a narrow waist, black-and-tan German shepherd fur, tall straight ears, pale-lavender one-piece uniform, short mulberry shoulder cape, brass plumb weights on cords",
+  "idle": "He dangles a brass plumb weight beside himself, sternly checking that he stands perfectly straight.",
+  "sad": "He watches a brass plumb weight slowly stop swinging on its cord, ears drooping.",
+  "leisure": "He plays yo-yo with a tiny brass plumb weight, stiff-backed, his eyes secretly shining.",
+  "rest": "He sleeps on his feet, rigidly straight beside a plumb cord hanging taut from a post.",
+  "talk": "He states an exact distance, a knotted cord stretched taut between his hands, very earnest.",
+  "angry": "He yanks another knot tight in his measuring cord, muzzle wrinkled, glaring.",
+  "surprised": "He grabs at popping toggles as his uniform slips down to his hips, jaw hanging.",
+  "torn": "uniform burst open from collar to hips, one trouser leg ripped at the thigh",
+  "celebrate": "He permits himself one small, exactly vertical hop, arms pressed to his sides, proudly solemn.",
+  "a": "He swivels a brass spyglass on its short stand to the left, peering through it sternly.",
+  "b": "He swivels the brass spyglass on its short stand to the right, peering through it sternly.",
+  "other": "",
+  "windup": "He leans far back to the left, a brass plumb weight swung high on its cord, eyes narrowed.",
+  "attack": "He lunges right, arm outstretched, the brass plumb weight dropping point-first on its long cord.",
+  "carry": "Cords on shoulder, weight at chest, right hand",
+  "swing": "left",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "throw",
+    "blow": "smash",
+    "touches": "metal",
+    "along": [
+     "rope"
+    ],
+    "loud": "normal"
+   },
+   "work": "metal handle or hinge squeaking",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ }
+]

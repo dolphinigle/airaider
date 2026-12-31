@@ -1,0 +1,140 @@
+[
+ {
+  "id": "southerner-woman/holy-5",
+  "who": "Indian woman in her fifties, voluptuous, silver-streaked mahogany hair in a high rolled updo with gold chains, turquoise one-shouldered gown, plum gold-fringed parasol",
+  "idle": "She twirls her glowing open parasol on one bare shoulder, smiling loftily with lowered lashes.",
+  "sad": "She strokes the drooping fringe of her dimmed parasol, head bowed, eyes moist.",
+  "leisure": "She inspects a ripe mango at arm's length through her gold lorgnette, brows raised.",
+  "rest": "She dozes sitting on her bundled plum train, leaning against the propped-up open parasol.",
+  "talk": "She tilts her parasol out to the right and beckons with an open palm, gracious.",
+  "angry": "She snaps the parasol shut in front of her, eyes closed, nostrils flared.",
+  "surprised": "She staggers back clutching her torn gown, the parasol blown inside out above her, aghast.",
+  "torn": "the gown's skirt ripped up one thigh, the shoulder drape frayed, the train in tatters",
+  "celebrate": "She thrusts the open parasol high overhead, its fringe blazing with golden light, beaming proudly.",
+  "a": "She raises a paste-covered thumb high above a small carved charm on a stand, solemn.",
+  "b": "She bends and presses her thumb to the brow of the small carved charm, solemn.",
+  "other": "",
+  "windup": "She twists far back, the closed parasol drawn up high behind her shoulder, coldly determined.",
+  "attack": "She lunges and thrusts the parasol forward at full reach, bursting it wide open, fierce and proud.",
+  "carry": "Open parasol overhead in right hand, train over left arm",
+  "swing": "none",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "gather",
+    "blow": "wave",
+    "touches": "",
+    "along": [
+     "cloth"
+    ],
+    "loud": "normal"
+   },
+   "work": "wet paintbrush strokes",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "southerner-woman/roguery-6",
+  "who": "Fair-skinned desert woman, hourglass build, dark brown blunt fringe and long low tail, close-cut ink-teal qipao with citron knot buttons, silver ewer and basin",
+  "idle": "She holds the silver ewer above the basin, one last drop hanging from its spout, serene.",
+  "sad": "She keeps pouring while the basin overflows onto the floor, staring down at nothing, forlorn.",
+  "leisure": "She bends over her basin and floats a single rose petal on the water, quietly content.",
+  "rest": "She lounges back in a low chair, a steaming towel over her whole face, arms hanging limp.",
+  "talk": "She offers a neatly folded towel on both palms, head slightly inclined, calm and courteous.",
+  "angry": "She wrings a towel into a tight twist in front of her, water dripping, face blank.",
+  "surprised": "She stands stiff and drenched in her ripped qipao, the ewer's lid spinning away, pupils tiny.",
+  "torn": "the qipao's skirt ripped up one thigh, one sleeve torn off, the high collar hanging open",
+  "celebrate": "She lifts the ewer high overhead and pours a perfect long arc into the basin below, quietly proud.",
+  "a": "She lifts the ewer high, pouring rosewater over the cupped hands of the kneeling guest, calm.",
+  "b": "She lowers the ewer upright as the kneeling guest splashes the rosewater over her own face, calm.",
+  "other": "guest",
+  "windup": "She twists far back, the empty silver basin raised high in both hands, face perfectly calm.",
+  "attack": "She lunges and slams the empty silver basin flat forward with both hands, face perfectly calm.",
+  "carry": "Ewer balanced on head, basin at left hip",
+  "swing": "right",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "light swing",
+    "blow": "smash",
+    "touches": "hollow metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "pouring water",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "southerner-woman/throwing-5",
+  "who": "Olive-skinned Mediterranean woman, voluptuous, waist-long golden-bronze curls under a gold laurel band, flame-scarlet backless gown with a high side slit, gilded apples",
+  "idle": "She poses looking back over her bare shoulder, a gilded apple beside her dazzling smile.",
+  "sad": "She plucks the leaves from her laurel band one by one, head drooping, lip trembling.",
+  "leisure": "She winds one long curl round her finger and holds it up, admiring it blissfully.",
+  "rest": "She pretends to sleep sitting prettily on a cushion, cheek on her hands, one eye peeking out.",
+  "talk": "She frames her own face with both hands, chin lifted, boasting happily.",
+  "angry": "She crushes a red apple to pulp in her outstretched fist, juice spurting, smile rigid.",
+  "surprised": "She recoils, holding up her torn bodice with one hand and shielding her face with the other, aghast.",
+  "torn": "the bodice ripped at one side, the skirt torn to ribbons along the slit",
+  "celebrate": "She blows kisses with both arms flung wide, head thrown back, basking in glory.",
+  "a": "She swings a gilded apple back behind her, smirking at the thrall dozing on a stool.",
+  "b": "She bowls the gilded apple forward, smirking as the thrall tumbles off the tipping stool.",
+  "other": "thrall",
+  "windup": "She cocks her hip and coils back, a gilded apple drawn up high behind her, smiling slyly.",
+  "attack": "She lunges low and bowls the gilded apple forward off her fingertips, hip swung out, smiling dazzlingly.",
+  "carry": "Gilded apple on right palm, left flicking curls",
+  "swing": "none",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "throw",
+    "blow": "smash",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "wooden thing drops",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "southerner-woman/melee-natural-or-beast-5",
+  "who": "Brown-skinned Indian woman in her late forties, hourglass build, steel-grey chin-length bob, dusty-pink paisley shawl, narrow lime skirt, long brown thorns on forearms and knuckles",
+  "idle": "She stands with her thorny arms folded, squinting sideways in sour disapproval.",
+  "sad": "She hugs her shawl tight around herself, rubbing its brass brooch with her thumb, eyes lowered.",
+  "leisure": "She tastes a piece of lime pickle speared on her thorn, jar in hand, wincing with pleasure.",
+  "rest": "She sits hunched on a low stool, sipping steaming tea from a saucer, eyes shut.",
+  "talk": "She jabs one knuckle thorn at the air, counting complaints on her other hand, grumpy.",
+  "angry": "She rants at the sky with both arms flung up, her shawl ripping on her thorns.",
+  "surprised": "She staggers back, hair flying, clutching the shawl over her torn blouse, one eye squeezed shut.",
+  "torn": "the blouse ripped at shoulder and waist, the skirt split up one thigh, the shawl shredded",
+  "celebrate": "She claps overhead in a stiff old folk dance, one knee raised, grumbling fondly.",
+  "a": "She sets her thorn against a lime held under the nose of the pilloried prisoner, sour-faced.",
+  "b": "She sweeps her thorn away, trailing a long curl of lime peel, as the pilloried prisoner recoils.",
+  "other": "prisoner",
+  "windup": "She rears back with both thorny forearms crossed high above her head, teeth bared.",
+  "attack": "She lunges and rakes both thorny forearms down and forward in a cross, scowling fiercely.",
+  "carry": "Right hand hitching skirt, shawl over left elbow",
+  "swing": "none",
+  "grip": "one weapon in each hand",
+  "sounds": {
+   "attack": {
+    "start": "light swing",
+    "blow": "claw",
+    "touches": "bone",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "knife slicing something soft",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ }
+]

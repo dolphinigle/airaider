@@ -1,0 +1,142 @@
+[
+ {
+  "id": "southerner-woman/nature-6",
+  "who": "Desert southerner woman, curvy hourglass build, shaggy plum-red hair in a rough half-tail, magenta halter top, khaki coat round her hips, huge iron sluice key.",
+  "idle": "She leans on her upright shovel, the big iron key across her shoulders, smirking sideways.",
+  "sad": "She sits with her chin on her knees, twisting one blue bootlace round her finger, sulking.",
+  "leisure": "She squats over a small puddle, blowing a folded paper boat along, grinning with excitement.",
+  "rest": "She lies back in a small muddy puddle, boots propped high against her upright shovel, blissful.",
+  "talk": "She jerks a thumb back over her shoulder, tapping the iron key against her thigh, cocky.",
+  "angry": "She stomps her shovel deep into the ground, coat sleeves flying, teeth bared.",
+  "surprised": "She tumbles backward, clutching her torn halter to her chest, one boot flying off, blushing.",
+  "torn": "Halter strap snapped, coat ripped to rags, one boot gone, chest and hips covered",
+  "celebrate": "She kicks up a huge splash of water, pumping the iron key overhead, laughing.",
+  "a": "She bends low and drives her shovel into a small heap of wet mud, grinning.",
+  "b": "She leans back from the small heap and flings the shovelful of mud over her shoulder, grinning.",
+  "other": "",
+  "windup": "She twists far back, the big iron key raised high behind her in both hands, teeth bared.",
+  "attack": "She swings the big iron key flat out to the right with both hands, lunging and yelling.",
+  "carry": "Shovel on right shoulder, key in left fist",
+  "swing": "left",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "smash",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "spade into earth",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": "still water lapping"
+  }
+ },
+ {
+  "id": "southerner-woman/artistry-6",
+  "who": "Desert southerner woman, curvy hourglass build, long fraying auburn braid, heavy-lidded kohl-smudged eyes, violet velvet leotard under a long silver robe, large brown cobra.",
+  "idle": "She slouches on one hip, flute dangling from her fingers, the cobra draped over her shoulders, bored.",
+  "sad": "She sits slumped while her cobra dabs her smudged eye with the tip of its tail.",
+  "leisure": "She stares wearily at her fan of cards while the cobra opposite proudly shows its winning hand.",
+  "rest": "She naps sitting against her thickly coiled cobra, fringe over her eyes, its head on hers.",
+  "talk": "She waves one limp hand, unimpressed, while the cobra on her shoulders nods eagerly.",
+  "angry": "She points her flute straight out with a cold stare, the cobra rearing behind her, hood flared.",
+  "surprised": "She staggers back clutching her torn robe, the frightened cobra wound tightly round her, one eye wide.",
+  "torn": "Robe ripped up the side, one leotard sleeve gone, stockings shredded, chest and hips covered",
+  "celebrate": "She lifts her cup barely an inch, deadpan, while the cobra dances wildly beside her.",
+  "a": "She leans forward playing her flute, pointing it low at the coiled cobra balancing a coin bowl.",
+  "b": "She leans back playing her flute, pointing it high as the cobra rises tall, balancing the coin bowl.",
+  "other": "",
+  "windup": "She coils back, the cobra wound round her raised right arm, its head drawn back, eyes cold.",
+  "attack": "She whips her right arm forward and the cobra shoots off it to the right, jaws wide.",
+  "carry": "Cobra round the left arm, flute in sash",
+  "swing": "right",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "light swing",
+    "blow": "bite",
+    "touches": "bone",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "flute",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "southerner-woman/magic-unorthodox-5",
+  "who": "Desert southerner woman, slim sporty build, brown skin, dusty dark hair in a rough top knot, turquoise one-sleeved bodysuit, dark lodestone with whirling scrap iron.",
+  "idle": "She holds the lodestone low at her side, jagged scrap iron slowly circling her, eyes watchful.",
+  "sad": "She kneels hugging the lodestone to her chest, scrap iron lying dead around her, head bowed.",
+  "leisure": "She sits cross-legged, building a tiny horse out of floating nails above her lodestone, smiling crookedly.",
+  "rest": "She dozes sitting against a short broken wall, lodestone in her lap, scrap iron hovering around her.",
+  "talk": "She pushes hovering bent nails into a battle plan with one finger, explaining sternly.",
+  "angry": "She clenches her fist at a floating helmet and it crumples in midair, her teeth bared.",
+  "surprised": "She is thrown backward, arms flung wide, bodysuit torn, scrap iron raining down around her.",
+  "torn": "Long sleeve ripped off, bodysuit torn at waist and thigh, chest and hips covered",
+  "celebrate": "She throws both arms up, clashing two big iron plates together above her head, grinning fiercely.",
+  "a": "She bends and strokes her lodestone along a sword lying on a small wooden block, concentrating.",
+  "b": "She straightens and lifts her lodestone high, the sword floating up above the small wooden block.",
+  "other": "",
+  "windup": "She twists far back, the lodestone drawn high in her right hand, scrap iron gathering behind it.",
+  "attack": "She swings the lodestone out in a fierce backhand, a giant fist of scrap iron flying right.",
+  "carry": "Lodestone at right hip, scrap iron trailing behind",
+  "swing": "left",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "smash",
+    "touches": "metal",
+    "along": [
+     "loose metal"
+    ],
+    "loud": "loud"
+   },
+   "work": "spell humming",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": "metal clinking"
+  }
+ },
+ {
+  "id": "southerner-woman/weapon-and-shield-5",
+  "who": "Tribal southerner woman, tall and willowy, brown skin, dark waist-long ringlets, pearl tiara, pink pearl-beaded bodice, short puffed ruby skirt, heart-shaped shield.",
+  "idle": "She straightens her tiara with the flat of her sword, chin high, pouting.",
+  "sad": "She sits hugging her heart-shaped shield, tiara slipping over one eye, lips trembling.",
+  "leisure": "She sits sewing a tiny crown for the rag doll in her lap, smiling tenderly.",
+  "rest": "She sits on her upturned shield, picking the crust off dry bread, little finger raised, disgusted.",
+  "talk": "She points her sword at the floor in front of her, nose up, demanding a curtsy.",
+  "angry": "She stamps her foot, both fists bunching up her puffed skirt, cheeks puffed out.",
+  "surprised": "She lands on her bottom in her burst skirt's ruffles, pearls popping off everywhere, blushing scarlet.",
+  "torn": "Puffed skirt burst into ragged ruffles, bodice split at the waist, chest and hips covered",
+  "celebrate": "She twirls with her skirt flying wide, tossing her tiara into the air, beaming.",
+  "a": "She slips her sword's flat under the drooping chin of the pilloried woman, who sags at the knees.",
+  "b": "She raises her sword's flat, lifting the chin of the pilloried woman, who stretches up on tiptoe.",
+  "other": "pilloried woman",
+  "windup": "She coils back behind her heart-shaped shield, sword drawn upright over her shoulder, pouting fiercely.",
+  "attack": "She lunges right and flicks her sword tip upward, sending an empty helmet flying, proud and pink-cheeked.",
+  "carry": "Sword upright in right hand, shield on left",
+  "swing": "none",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "light swing",
+    "blow": "cut",
+    "touches": "metal",
+    "along": [
+     "hollow metal"
+    ],
+    "loud": "normal"
+   },
+   "work": "wood creaks under weight",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ }
+]

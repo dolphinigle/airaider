@@ -11639,5 +11639,607 @@
    "swing": "none",
    "grip": "one weapon in each hand"
   }
+ },
+ {
+  "id": "draconic-5",
+  "concept": {
+   "idle": "scratches his spirit's chin, palming its stolen ring",
+   "sad": "shares a long sigh with his drooping spirit",
+   "leisure": "bets cherries on two racing snails",
+   "rest": "slumps panting, using the spirit as a bolster",
+   "talk": "plucks a coin from behind the listener's ear",
+   "angry": "tugs a disputed goblet against his hissing spirit",
+   "surprised": "dangles by torn breeches from the spirit's claws",
+   "celebrate": "tosses gold rings onto his spirit's long tail",
+   "work": "slips a charm into a pilgrim's pocket, winking",
+   "walk": "thumbs in sash, spirit draped around his shoulders",
+   "blow": "slides between their legs, spirit yanking the ankles"
+  },
+  "art": {
+   "who": "Dragonkin man, thin and wiry with long limbs, glossy azure-blue scales, raked-back horns, spade-tipped tail, tangerine jersey, with a hound-sized black-and-white dragon spirit",
+   "idle": "He scratches his dragon spirit's chin while hiding its gold ring behind his back, grinning.",
+   "sad": "He sits slumped against his drooping dragon spirit, both sighing with their heads hanging.",
+   "leisure": "He squats over two racing snails, a handful of cherries ready, eagerly cheering one on.",
+   "rest": "He slumps back against his curled dragon spirit, knees up, panting with his tongue out.",
+   "talk": "He plucks a gold coin out of thin air at arm's length, grinning shamelessly.",
+   "angry": "He tugs a gold goblet away from his hissing dragon spirit, heels dug in, scowling.",
+   "surprised": "He dangles by his torn breeches from his flying dragon spirit's claws, limbs flailing, stunned.",
+   "torn": "the tangerine jersey ripped wide open, breeches split down both legs, hips covered",
+   "celebrate": "He tosses gold rings onto his dragon spirit's upright tail, one leg kicked up, delighted.",
+   "a": "He dangles a small charm above the dark pilgrim's open pocket, winking, the pilgrim bowed in prayer.",
+   "b": "He pushes the small charm deep into the dark pilgrim's pocket, winking, the pilgrim jolting upright.",
+   "other": "pilgrim",
+   "windup": "He crouches back to the left, his dragon spirit coiled high on his raised arm, grinning.",
+   "attack": "He slides feet first far to the right, flinging his dragon spirit ahead, claws grabbing low.",
+   "carry": "Dragon spirit draped around both shoulders",
+   "swing": "none",
+   "grip": "right hand"
+  },
+  "sounds": {
+   "attack": {
+    "start": "rush",
+    "blow": "claw",
+    "touches": "spirit",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "cloth rustling",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "elemental-5",
+  "concept": {
+   "idle": "steadies the wobbling waterspout on his staff's tip",
+   "sad": "sits in a puddle, wringing his tail fin",
+   "leisure": "teaches a paper boat to ride his waterspout",
+   "rest": "sleeps face down, waterspout dribbling on his back",
+   "talk": "sketches his next plan with both wet hands",
+   "angry": "dunks his own steaming head into the waterspout",
+   "surprised": "tumbles heels over head inside his own waterspout",
+   "celebrate": "hugs the staff, spinning under his own rain",
+   "work": "churns a barrel's water into a glowing whirlpool",
+   "walk": "staff on right shoulder, small waterspout trailing behind",
+   "blow": "heaves the waterspout overhead like a boulder, slams it"
+  },
+  "art": {
+   "who": "Towering, massively muscled dragonkin man, matt soft-lilac scales, white jaw, short angled-back horns, white-finned tail, buttercup padded jack, bare clawed feet",
+   "idle": "He steadies a wobbling little waterspout on the tip of his staff, holding his breath.",
+   "sad": "He sits in a puddle, wringing out his tail fin with both hands, miserable.",
+   "leisure": "He guides a paper boat up his small waterspout with one finger, beaming with pride.",
+   "rest": "He sleeps face down, slumped over a barrel, a tiny waterspout dribbling on his back.",
+   "talk": "He eagerly sketches his next plan in the air with both dripping hands.",
+   "angry": "He bends and dunks his steaming head into his own waterspout, fists clenched.",
+   "surprised": "He tumbles heels over head inside his own waterspout, limbs flying, utterly shocked.",
+   "torn": "one side of the padded jack, one breeches leg and an ankle wrap",
+   "celebrate": "He hugs his staff and spins on one foot under his own rain, overjoyed.",
+   "a": "He leans far back, hauling his staff through the glowing whirlpool in a small barrel.",
+   "b": "He leans far forward, shoving his staff through the glowing whirlpool in the small barrel.",
+   "other": "",
+   "windup": "He bends far back, heaving a huge waterspout overhead in both hands like a boulder.",
+   "attack": "He throws his whole body forward, slamming the huge waterspout down with both hands, roaring.",
+   "carry": "Staff on right shoulder, small waterspout trailing behind",
+   "swing": "left",
+   "grip": "both hands"
+  },
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "splash",
+    "touches": "liquid",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "liquid sloshing",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": "trickle or fountain"
+  }
+ },
+ {
+  "id": "holy-5",
+  "concept": {
+   "idle": "beckons a challenger closer with one plated finger",
+   "sad": "stares into his axe's dimmed, flickering blade",
+   "leisure": "arm-wrestles his own plated arm, cheering both sides",
+   "rest": "sprawls flat on his back, chuckling between gasps",
+   "talk": "traces his crossed scars, fondly naming their giver",
+   "angry": "snaps a giant's club over his knee",
+   "surprised": "skids backward laughing, kilt ripped to rags",
+   "celebrate": "hurls the spinning light axe skyward, catches it",
+   "work": "chops a wooden charm with the light axe",
+   "walk": "drags the great axe behind, plate arm swinging",
+   "blow": "catches them by plate arm, axe chopping upward"
+  },
+  "art": {
+   "who": "Dragonkin man, towering and massively muscled, glossy blood-red scales, black chest with crossed scars, snapped left horn, one huge sky-blue plate arm, green war kilt",
+   "idle": "He beckons a challenger closer with one plated finger, golden axe upright beside him, grinning.",
+   "sad": "He sits hunched over his golden axe, staring into its dim, flickering blade.",
+   "leisure": "He arm-wrestles his own plated arm on a small barrel, cheering for both sides.",
+   "rest": "He lies on his back, legs propped up on a boulder, chuckling and out of breath.",
+   "talk": "He traces the crossed scars on his chest with one claw, smiling fondly while talking.",
+   "angry": "He snaps a thick wooden club in two over his knee, fangs bared.",
+   "surprised": "He skids backward on his heels, kilt in rags, arms flung wide, laughing in amazement.",
+   "torn": "the green war kilt ripped to rags, the broad belt split, hips covered",
+   "celebrate": "He hurls the golden axe spinning overhead and reaches up to catch it, roaring with laughter.",
+   "a": "He raises the golden axe high over a small wooden charm on a chopping block, grinning.",
+   "b": "He brings the golden axe down into the small wooden charm on the chopping block, grinning.",
+   "other": "",
+   "windup": "He leans far back to the left, plated hand grabbing forward, golden axe upright behind him.",
+   "attack": "He lunges far to the right, chopping the golden axe upward with one hand, laughing.",
+   "carry": "Great axe dragged behind in the right hand",
+   "swing": "left",
+   "grip": "right hand"
+  },
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "chop",
+    "touches": "",
+    "along": [],
+    "loud": "loud"
+   },
+   "work": "axe into wood",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "leadership-6",
+  "concept": {
+   "idle": "raises the torch, reading its smoke's drift",
+   "sad": "howls softly at the sky, torch drooping",
+   "leisure": "gnaws bark off a stick, tail thumping",
+   "rest": "licks his sore paw-pads beside the planted torch",
+   "talk": "sniffs a pinch of soil, pointing onward",
+   "angry": "drops to all fours, fangs bared, crest bristling",
+   "surprised": "lands on his tail, leggings shredded, swatting sparks",
+   "celebrate": "leaps through a swirl of blue trail cloths",
+   "work": "wets a recruit's finger, lifts it windward",
+   "walk": "torch held low ahead, cloths over left shoulder",
+   "blow": "pounces off a crouch, torch swiped like claws"
+  },
+  "art": {
+   "who": "Dragonkin man, towering and massively muscled, matt moss-green banded scales, buff chest, dark sabre-curved horns, ragged-crested tail, cream fringed leggings, burning torch",
+   "idle": "He holds the burning torch high and watches its smoke drift, nostrils wide, alert.",
+   "sad": "He howls softly up at the sky, the torch drooping from his hand.",
+   "leisure": "He squats and gnaws the bark off a stick, tail thumping happily.",
+   "rest": "He sits beside his planted torch, one foot pulled up, licking its sore sole.",
+   "talk": "He sniffs a pinch of soil and points onward to the right, grinning hungrily.",
+   "angry": "He drops to all fours, fangs bared, tail crest bristling, torch clenched in one fist.",
+   "surprised": "He lands hard on his tail, leggings in shreds, swatting at sparks, eyes wide.",
+   "torn": "both cream leggings ripped to ribbons, trail cloths in tatters, loincloth whole",
+   "celebrate": "He leaps high through a swirl of blue trail cloths, arms wide, grinning wildly.",
+   "a": "He dips the dark recruit's finger into a small water bowl, the recruit stooping, puzzled.",
+   "b": "He pulls the dark recruit's wet finger high into the wind, the recruit on tiptoe.",
+   "other": "recruit",
+   "windup": "He crouches low, coiled back to the left, the torch drawn high behind him, grinning.",
+   "attack": "He pounces far to the right, swiping the burning torch like a claw, fangs bared.",
+   "carry": "Low torch in right hand, cloths over shoulder",
+   "swing": "left",
+   "grip": "right hand"
+  },
+  "sounds": {
+   "attack": {
+    "start": "rush",
+    "blow": "smash",
+    "touches": "wood",
+    "along": [
+     "fire"
+    ],
+    "loud": "normal"
+   },
+   "work": "splash",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": "chewing or gnawing"
+  }
+ },
+ {
+  "id": "lightning-5",
+  "concept": {
+   "idle": "strokes his smooth chin, gauntlet claws drumming his hip",
+   "sad": "tries lighting one golden spark, getting only smoke",
+   "leisure": "makes two silk cocoons dance on static threads",
+   "rest": "dozes upright, belly propped on folded gauntlet",
+   "talk": "offers a golden spark, violet one hidden behind",
+   "angry": "keeps smiling while his gauntlet scorches a contract",
+   "surprised": "own lightning backfires, trousers smoking, tail spikes sparking",
+   "celebrate": "bounces his belly, sparks popping off his breastplate",
+   "work": "zaps a tin beetle until it scuttles",
+   "walk": "cream hand on belly, gauntlet tucked behind back",
+   "blow": "extends a friendly handshake, then gauntlet hurls lightning"
+  },
+  "art": {
+   "who": "Heavy, big-bellied dragonkin man, glossy peacock-teal scales, cream belly, short dark swept-flat horns, one arm in black spiked plate, thick spiked tail",
+   "idle": "He strokes his smooth chin, gauntlet claws drumming on his hip, smiling with cold eyes.",
+   "sad": "He hunches over his open palm, where a golden spark has died into smoke.",
+   "leisure": "He makes two silk cocoons dance on crackling threads between his hands, quietly amused.",
+   "rest": "He dozes sitting upright on a silk bale, big belly propped on his folded arms.",
+   "talk": "He warmly offers a golden spark, hiding a violet one behind his back.",
+   "angry": "He keeps smiling sweetly while the contract in his raised gauntlet scorches and curls.",
+   "surprised": "His own lightning jumps back at him, and he hops, clutching his smoking trousers.",
+   "torn": "one trouser leg, the cream sleeve and one end of the apricot sash",
+   "celebrate": "He bounces his big belly with both hands, laughing, golden sparks popping off it.",
+   "a": "He bends over a tin beetle on a low stool, his crackling gauntlet raised high.",
+   "b": "He bends over the tin beetle on the low stool, his gauntlet jabbing lightning into it.",
+   "other": "",
+   "windup": "He offers a friendly handshake, leaning far back, lightning gathering in the gauntlet high behind him.",
+   "attack": "He lunges with his whole weight, hurling forked lightning from his outstretched gauntlet, grinning spitefully.",
+   "carry": "Cream hand on belly, gauntlet behind the back",
+   "swing": "none",
+   "grip": "right hand"
+  },
+  "sounds": {
+   "attack": {
+    "start": "gather",
+    "blow": "sear",
+    "touches": "",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "electric sparks crackle",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": "electric hum and crackle"
+  }
+ },
+ {
+  "id": "mining-6",
+  "concept": {
+   "idle": "offers his finest gem on both palms",
+   "sad": "drops his polished stones back into the pouch, sighing",
+   "leisure": "tries a ruby earring on a mole",
+   "rest": "sits in half a geode, rubbing his shoulders",
+   "talk": "compares a gem to somebody's lovely eyes",
+   "angry": "grinds a flawed gem to powder between his palms",
+   "surprised": "bursts out of his coat, gems spilling everywhere",
+   "celebrate": "curtsies with his coat hems, tail wagging wildly",
+   "work": "shakes a sieve until only gems remain",
+   "walk": "pick on shoulder, pouch cradled to chest",
+   "blow": "swings his gem-stuffed coat pocket into their ribs"
+  },
+  "art": {
+   "who": "Dragonkin man, huge and burly, matt garnet-red scales, broad bull horns, heavy plated tail, long pistachio-green miner's coat, shell-pink scarf, slim gem pick",
+   "idle": "He offers his finest gem on both open palms, smiling sweetly and nervously.",
+   "sad": "He drops his polished stones one by one back into the velvet pouch, sighing.",
+   "leisure": "He holds a ruby earring to a little mole on his palm, beaming adoringly.",
+   "rest": "He sits slumped inside half a big geode, rubbing his sore shoulder, wearily content.",
+   "talk": "He holds a gem up beside somebody's lovely eyes to compare them, gushing with admiration.",
+   "angry": "He grinds a flawed gem to powder between his palms, glaring down at the dust.",
+   "surprised": "He bursts out of his coat, clutching at the gems spilling everywhere, gulping in panic.",
+   "torn": "coat burst open with its buttons gone, one sleeve ripped off, trouser legs split",
+   "celebrate": "He curtsies deeply, spreading his coat hems wide, tail wagging wildly, melting with joy.",
+   "a": "He tips a round sieve of gems and grit up high to the left, watching eagerly.",
+   "b": "He shakes the round sieve down low to the right, grit falling, gems gleaming inside.",
+   "other": "",
+   "windup": "He twists far away to the left, hauling back his gem-stuffed coat pocket in one fist.",
+   "attack": "He swings his bulging, gem-stuffed coat pocket far out to the right, wincing apologetically.",
+   "carry": "Pick on right shoulder, pouch cradled in left hand",
+   "swing": "none",
+   "grip": "right hand"
+  },
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "smash",
+    "touches": "glass",
+    "along": [
+     "cloth"
+    ],
+    "loud": "normal"
+   },
+   "work": "sieve shaken",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "nature-6",
+  "concept": {
+   "idle": "plucks one speck of soil off his glove",
+   "sad": "lets his marking line lie tangled around his boots",
+   "leisure": "irons a handkerchief with a warm flat stone",
+   "rest": "sleeps rigidly straight, boots paired beside him",
+   "talk": "measures out his point between two flat hands",
+   "angry": "yanks a crooked peg out, replants it hard",
+   "surprised": "stares at one muddy glove, field suit shredded",
+   "celebrate": "hugs a perfect leek, allowing one tiny hop",
+   "work": "drops a seedling into its hole, firms it",
+   "walk": "dibber upright in hand, wound line on elbow",
+   "blow": "whips the pegged line round, peg cracking down"
+  },
+  "art": {
+   "who": "Athletic dragonkin man, matt clay-orange scales, white jaw, slim straight raked-back horns, evenly plated tail, leek-green buttoned field suit, soft-lilac gloves",
+   "idle": "He stands very straight, plucking one speck of soil off his spotless glove, frowning.",
+   "sad": "He stands with hanging head and arms, his marking line lying tangled around his boots.",
+   "leisure": "He irons a handkerchief on a small crate with a flat stone, deeply content.",
+   "rest": "He sleeps sitting rigidly upright on a crate, his boots neatly paired beside him.",
+   "talk": "He measures out his point between two flat hands, stern and very exact.",
+   "angry": "He slams a crooked peg back into the soil with both hands, teeth clenched.",
+   "surprised": "He recoils from his own muddy glove, held out at arm's length, horrified.",
+   "torn": "one long sleeve, one trouser leg and the suit open across the abs",
+   "celebrate": "He hugs one perfect tall leek to his chest and allows himself a tiny hop.",
+   "a": "He kneels at a small mound of soil, lifting a leek seedling high in both hands.",
+   "b": "He kneels at the small mound of soil, firmly pressing the leek seedling in with both hands.",
+   "other": "",
+   "windup": "He leans far back, whirling a wooden peg on its white line high behind him.",
+   "attack": "He lunges at full stretch, cracking the peg down on the end of its taut line.",
+   "carry": "Upright dibber in right hand, line on elbow",
+   "swing": "left",
+   "grip": "right hand"
+  },
+  "sounds": {
+   "attack": {
+    "start": "whirl",
+    "blow": "smash",
+    "touches": "wood",
+    "along": [
+     "rope"
+    ],
+    "loud": "normal"
+   },
+   "work": "patting something soft",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "spirit-unorthodox-5",
+  "concept": {
+   "idle": "lifts the box lid, one ghost peeking",
+   "sad": "winds the box's crank, but nothing pops out",
+   "leisure": "oils the box's spring, bouncing it on his nose",
+   "rest": "sleeps folded inside his box, tail hanging out",
+   "talk": "tells a joke, ghost spoiling the punchline",
+   "angry": "stuffs a disobedient ghost back, cheeks puffed",
+   "surprised": "springs from his own box's snapping lid",
+   "celebrate": "rides a swelling ghost like a bucking pony",
+   "work": "lures a shrine ghost into his box with candy",
+   "walk": "box under one arm, ghost towing his tail",
+   "blow": "springs the box open, ghosts headbutting forward"
+  },
+  "art": {
+   "who": "Athletic dragonkin man, glossy black scales, bright orange jaw, orange-tipped upcurved horns and hooked tail, indigo skeleton-painted suit, wide mint tasselled collar",
+   "idle": "He lifts the lid of his box a crack, winking as one little ghost peeks out.",
+   "sad": "He sits winding the crank of his open, empty box, tail drooping, hopelessly disappointed.",
+   "leisure": "He balances the box's big bouncing spring on his nose, oil can in hand, delighted.",
+   "rest": "He sleeps folded into his open box, legs and tail dangling over the edge.",
+   "talk": "He tells a joke with a grand gesture while a ghost behind him mimes the punchline.",
+   "angry": "He stuffs a struggling ghost back into his box with one foot, cheeks puffed.",
+   "surprised": "He leaps straight up from his box as its lid snaps at his tail.",
+   "torn": "one long sleeve, one trouser leg and a side of the mint collar",
+   "celebrate": "He rides a swelling ghost like a bucking pony, one arm thrown high, whooping.",
+   "a": "He squats behind his open box, holding a candy far out to a small ghost.",
+   "b": "He squats behind his open box, dangling the candy over it, the small ghost diving after.",
+   "other": "",
+   "windup": "He twists far back, hugging the rattling box high at his shoulder, holding its lid shut.",
+   "attack": "He lunges and thrusts the open box forward, ghosts springing out headfirst, laughing wildly.",
+   "carry": "Closed haunted box under the left arm",
+   "swing": "right",
+   "grip": "both hands"
+  },
+  "sounds": {
+   "attack": {
+    "start": "crossbow",
+    "blow": "thump",
+    "touches": "spirit",
+    "along": [
+     "wood"
+    ],
+    "loud": "normal"
+   },
+   "work": "",
+   "work loud": "",
+   "work beside": "ghostly moan",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "throwing-5",
+  "concept": {
+   "idle": "spins a three-bladed knife on one raised claw",
+   "sad": "turns his back, half-cape pulled around him",
+   "leisure": "plays himself at pocket chess, applauding his own move",
+   "rest": "sleeps seated, legs crossed, smirk still in place",
+   "talk": "taps his temple with a knife's blunt hub",
+   "angry": "snaps his knife case shut, counting insults on claws",
+   "surprised": "clutches his split cuirass, trousers pinned by his own knife",
+   "celebrate": "strikes a statue pose atop his knife case",
+   "work": "sights through his knife's blades, then points sharply down",
+   "walk": "knife case under arm, flicking his half-cape",
+   "blow": "hurls a three-bladed knife backhand, looking away"
+  },
+  "art": {
+   "who": "Dragonkin man, athletic with strong shoulders and narrow waist, glossy snow-white scales, charcoal jaw, black-tipped upswept horns, chartreuse cuirass, black half-cape, three-bladed knives",
+   "idle": "He spins a three-bladed knife on one raised claw, chin high, smirking at the viewer.",
+   "sad": "He turns his back and pulls his half-cape tightly around himself, head hanging.",
+   "leisure": "He sits playing pocket chess against himself, applauding his own move with a smug smile.",
+   "rest": "He dozes upright on a low plinth, legs crossed, arms folded, still smirking.",
+   "talk": "He taps his temple with the round hub of his three-bladed knife, explaining smugly.",
+   "angry": "He claps his flat knife case shut under one arm, counting insults on his claws, sneering.",
+   "surprised": "He clutches his split cuirass, one trouser leg pinned to the ground by his own knife, aghast.",
+   "torn": "the chartreuse cuirass split open, half-cape in shreds, one trouser leg ripped, hips covered",
+   "celebrate": "He strikes a heroic statue pose on top of his knife case, three-bladed knife held aloft.",
+   "a": "He holds the three-bladed knife up to one eye, peering out between its blades, smirking.",
+   "b": "He sweeps the three-bladed knife down at arm's length, pointing sharply below, smirking.",
+   "other": "",
+   "windup": "He twists far back to the left, the three-bladed knife drawn high across his shoulder, smirking.",
+   "attack": "He flings the three-bladed knife backhand to the right at full stretch, smugly looking away.",
+   "carry": "Flat black knife case under the left arm",
+   "swing": "right",
+   "grip": "right hand"
+  },
+  "sounds": {
+   "attack": {
+    "start": "throw",
+    "blow": "stab",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "weapon swished through the air",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "two-handed-graceful-5",
+  "concept": {
+   "idle": "leans on his nagamaki, twirling a pearl strand",
+   "sad": "gathers spilled pearls from his broken strand",
+   "leisure": "tries a new ring on every claw",
+   "rest": "sprawls on his side, hair spilling over wrapped presents",
+   "talk": "presses someone's gift to his heart, thanking them",
+   "angry": "yanks off a gifted bracelet, holding it out",
+   "surprised": "catches bursting pearls, velvet breeches ripped to the hips",
+   "celebrate": "hugs an armful of ribboned presents, one foot popped",
+   "work": "wags a scolding finger at a pilloried man",
+   "walk": "nagamaki across shoulders, ribboned present dangling behind",
+   "blow": "pirouettes low, slicing backward beneath his own arm"
+  },
+  "art": {
+   "who": "Dragonkin man, towering and muscular, glossy cherry-red scales, long raked-back horns, long black hair, looped pearl strands, emerald breeches, one long rose glove, curved nagamaki",
+   "idle": "He leans on his upright nagamaki, twirling a pearl strand round one finger, smiling lovestruck.",
+   "sad": "He kneels gathering spilled pearls into his palm, his broken strand dangling, pouting.",
+   "leisure": "He admires his spread claws, a ring on every one, sliding on another, dazzled.",
+   "rest": "He sprawls on his side over a heap of wrapped presents, one leg propped up, dreamy.",
+   "talk": "He presses a small ribboned gift to his heart, bowing his thanks, tenderly smitten.",
+   "angry": "He yanks off a gifted bracelet and thrusts it out at arm's length, wounded and furious.",
+   "surprised": "He grabs with both hands at the pearls bursting off his chest, gasping.",
+   "torn": "pearl strands snapped, breeches ripped up the outer thighs, long glove in shreds",
+   "celebrate": "He hugs an armful of ribboned presents to his cheek, one foot popped up, overjoyed.",
+   "a": "He raises a scolding finger high at a pilloried man, who cranes up at it.",
+   "b": "He wags the scolding finger down at the pilloried man's nose, and the man cringes away.",
+   "other": "pilloried man",
+   "windup": "He coils low to the left, both hands drawing the nagamaki back upright, smiling sweetly.",
+   "attack": "He pirouettes low, back turned, slicing the nagamaki far out right beneath his own arm, serene.",
+   "carry": "Nagamaki across shoulders in right hand, present dangling behind",
+   "swing": "left",
+   "grip": "both hands"
+  },
+  "sounds": {
+   "attack": {
+    "start": "light swing",
+    "blow": "cut",
+    "touches": "metal",
+    "along": [
+     "coins"
+    ],
+    "loud": "normal"
+   },
+   "work": "wood creaks under weight",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "unarmed-6",
+  "concept": {
+   "idle": "clasps wrapped hands to chest, tail wagging",
+   "sad": "hugs himself with both big wrapped arms, tuft limp",
+   "leisure": "practises a handshake with his own tail tuft",
+   "rest": "sleeps sitting, arms still open for a hug",
+   "talk": "acts out a comrade's best throw, awestruck",
+   "angry": "rips off his hand wraps, growling, tail tuft bristling",
+   "surprised": "holds up his split vest, neckerchief over snout",
+   "celebrate": "lifts an invisible champion onto his shoulders, cheering",
+   "work": "bear-hugs a struggling thrall until he goes limp",
+   "walk": "swings both wrapped fists, neckerchief bouncing",
+   "blow": "grabs a leg, topples backward into a suplex"
+  },
+  "art": {
+   "who": "Dragonkin man, towering and muscular, glossy chestnut-brown scales, shaggy tawny hair, short horns, tufted tail, tomato-red quilted vest, sky-blue neckerchief and hand wraps",
+   "idle": "He clasps his wrapped hands to his chest, tail wagging, waiting hopefully for praise.",
+   "sad": "He hugs himself tightly with both big arms, head bowed, his tail tuft limp.",
+   "leisure": "He practises a hearty handshake with his own tail tuft, grinning eagerly.",
+   "rest": "He sleeps sitting up, head lolling, both arms still held open for a hug, smiling.",
+   "talk": "He acts out a mighty overhead throw with empty hands, telling it wide-eyed with awe.",
+   "angry": "He rips the wrap off one fist with his teeth, growling, tail tuft bristling.",
+   "surprised": "He clutches his split vest together, neckerchief blown up over his snout, eyes round.",
+   "torn": "vest split down the front, shoulder straps snapped, breeches torn open at both thighs",
+   "celebrate": "He struts with both hands up at his shoulders, carrying an invisible champion, cheering proudly.",
+   "a": "He bear-hugs a thrall round the waist, beaming, while the thrall kicks and flails.",
+   "b": "He leans back, squeezing the thrall tight and high, and the thrall flops limp.",
+   "other": "thrall",
+   "windup": "He crouches low, twisted to the left, both arms clamped round empty air, jaw set.",
+   "attack": "He topples backward to the right in a deep arch, flinging both arms past his head, roaring.",
+   "carry": "Empty hands, both wrapped fists swinging",
+   "swing": "both",
+   "grip": "both hands"
+  },
+  "sounds": {
+   "attack": {
+    "start": "rush",
+    "blow": "thump",
+    "touches": "flesh",
+    "along": [
+     "cloth"
+    ],
+    "loud": "normal"
+   },
+   "work": "leather or basket creaking",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "weapon-and-shield-6",
+  "concept": {
+   "idle": "rests his chin on the crescent shield's notch",
+   "sad": "nudges his fallen sword with one boot toe",
+   "leisure": "flips a honey cake off the sword's flat",
+   "rest": "sits fanning his bare abs with the shield",
+   "talk": "awards invisible marks with a lazily waved sword",
+   "angry": "smile gone, slowly turns the sword from flat to edge",
+   "surprised": "peers through his shield's crescent, shirt slashed, hose slipping",
+   "celebrate": "twirls the crescent shield overhead like a parasol",
+   "work": "lifts a pilloried thrall's sulking chin with the shield's tip",
+   "walk": "sidesword across the shoulders, shield swinging from left hand",
+   "blow": "hooks with the crescent, smacks with sword's flat"
+  },
+  "art": {
+   "who": "Dragonkin man, athletic, glossy emerald-green scales, slim swept-back horns, dark-red hair, cropped cerulean shirt, wine-red hose, slim sidesword and cerulean crescent-shaped shield",
+   "idle": "He rests his chin in the notch of his upright crescent shield, grinning lazily.",
+   "sad": "He nudges his fallen sword with one boot toe, shoulders drooping, shield hanging low.",
+   "leisure": "He flips a honey cake high off the flat of his sword, tongue-tip showing.",
+   "rest": "He sits leaning back on one hand, fanning his bare abs with the shield, blissful.",
+   "talk": "He awards invisible marks in the air with a lazily waved sword, smugly amused.",
+   "angry": "His smile gone, he slowly turns the raised sword from flat to edge, eyes narrowed.",
+   "surprised": "He peers wide-eyed through his shield's crescent, one hand catching his slipping hose.",
+   "torn": "shirt slashed open across the chest, one sleeve gone, hose ripped along both thighs",
+   "celebrate": "He twirls the crescent shield overhead like a parasol, one foot kicked up, laughing.",
+   "a": "He slips the shield's tip under the drooping chin of a pilloried thrall, who hangs limp.",
+   "b": "He lifts the pilloried thrall's chin high with the shield's tip, and the thrall stiffens, sulking.",
+   "other": "pilloried thrall",
+   "windup": "He coils back to the left, sword raised high behind him, shield hooked forward, grinning.",
+   "attack": "He yanks the crescent shield back and smacks the sword's flat far out to the right, smirking.",
+   "carry": "Sidesword across the shoulders, shield in left hand",
+   "swing": "left",
+   "grip": "right hand"
+  },
+  "sounds": {
+   "attack": {
+    "start": "light swing",
+    "blow": "slap",
+    "touches": "metal",
+    "along": [
+     "hollow metal"
+    ],
+    "loud": "normal"
+   },
+   "work": "wood creaks under weight",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
  }
 ]

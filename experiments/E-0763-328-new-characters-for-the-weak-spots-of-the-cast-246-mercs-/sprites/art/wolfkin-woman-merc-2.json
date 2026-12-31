@@ -1,0 +1,140 @@
+[
+ {
+  "id": "wolfkin-woman/frost-5",
+  "who": "Wolfkin woman, voluptuous, warm brown skin, chin-length black hair with one white streak, white-tipped black wolf ears, heavy black tail, faded pink scarf",
+  "idle": "She cradles a frosted cannonball against her hip, gazing wearily into the distance.",
+  "sad": "She holds up a dented helmet and rests her forehead against it, grieving.",
+  "leisure": "She smiles softly at the frost flower growing out of her tin mug.",
+  "rest": "She slumps on a small crate, pressing a frosted glove to her aching knee.",
+  "talk": "She pulls her scarf down from her mouth and raises one palm for quiet.",
+  "angry": "She clenches her scarf in both fists, ice-cold with rage, frost climbing her arms.",
+  "surprised": "She drops to her knees, hands clamped over her wolf ears, tail bristling in fright.",
+  "torn": "the jacket's shoulders and side seams, the long skirt up one thigh",
+  "celebrate": "She spreads her arms and smiles up into the falling snow, eyes closed.",
+  "a": "She leans back with a deep breath, holding a clear glass orb low in both hands.",
+  "b": "She bends forward and blows frost into the glass orb raised in both hands, snow swirling inside.",
+  "other": "",
+  "windup": "She coils far back to the left, an ice cannonball gathered between both palms beside her head.",
+  "attack": "She lunges to the right, slamming both palms forward as the ice cannonball shoots away.",
+  "carry": "Right hand on scarf, left hand trailing frost",
+  "swing": "left",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "gather",
+    "blow": "smash",
+    "touches": "ice",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "water freezes, frost crackles",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "wolfkin-woman/fae-5",
+  "who": "Mature wolfkin woman, voluptuous, olive-brown skin, salt-and-pepper wavy hair, silver-edged dark wolf ears, grey-black tail, great round bronze chest plate, long damson skirt",
+  "idle": "She holds out an open palm for payment, a large toll coin raised in the other hand.",
+  "sad": "She kneels to lay one large coin beside a small gravestone, her ears drooping.",
+  "leisure": "She polishes her round chest plate with a cloth, humming contentedly.",
+  "rest": "She sits snoring behind a tiny gate of green light, hugging her chained purse.",
+  "talk": "She ticks off rules on her fingers with a large coin, sternly lecturing.",
+  "angry": "She slams a large coin down onto her open palm, scowling with her chin out.",
+  "surprised": "She shrinks back behind one large coin held up as a shield, deeply affronted.",
+  "torn": "the long skirt in tatters to the thigh, the sash and one mail sleeve",
+  "celebrate": "She holds her sash out wide to catch a spinning coin, grinning despite herself.",
+  "a": "She raises a glowing toll coin high above a wooden charm on a small shrine stand.",
+  "b": "She leans down and presses the glowing toll coin into the wooden charm on the small shrine stand.",
+  "other": "",
+  "windup": "She twists far back to the left, a glowing toll coin raised high behind her head.",
+  "attack": "She lunges to the right and flings the glowing coin from her outstretched hand, scolding fiercely.",
+  "carry": "Coin purse in left hand, skirt in right",
+  "swing": "none",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "throw",
+    "blow": "burst",
+    "touches": "coins",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "small piece clicks into place",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "wolfkin-woman/melee-unorthodox-5",
+  "who": "Tall, willowy wolfkin woman, deep umber-brown skin, waist-long iron-grey ponytail, grey wolf ears and tail, long black coat lined in pink, giant rusted key",
+  "idle": "She leans on her upright giant key, glaring, a handkerchief half hidden behind her back.",
+  "sad": "She hides her crying face behind the bow of her upright giant key.",
+  "leisure": "She sits embroidering a pink heart on her handkerchief, blushing and fighting a smile.",
+  "rest": "She sleeps sitting against her upright giant key, snuggled into her coat's pink lining, thumb near her mouth.",
+  "talk": "She jabs a thumb back over her shoulder, gruffly wiping one eye with the other hand.",
+  "angry": "She grinds the upright giant key into the floor with both hands, staring coldly.",
+  "surprised": "She cowers behind the bow of her upright giant key, peeking through it with teary eyes.",
+  "torn": "the long coat in ribbons, its high collar and pink lining ripped open",
+  "celebrate": "She bear-hugs her upright giant key, both feet off the ground, beaming and blushing.",
+  "a": "She looms snarling over the prisoner cringing in a small pillory, a handkerchief clutched behind her back.",
+  "b": "She bends down and gently dabs the prisoner's tears with the handkerchief, the prisoner sagging in the small pillory.",
+  "other": "prisoner",
+  "windup": "She coils far back to the left, the giant key drawn up high behind her shoulder with both hands.",
+  "attack": "She lunges to the right, driving the giant key straight ahead with both hands and twisting it.",
+  "carry": "Giant key on the right shoulder",
+  "swing": "left",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "thrust",
+    "blow": "smash",
+    "touches": "metal",
+    "along": [],
+    "loud": "loud"
+   },
+   "work": "cloth rustling",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "wolfkin-woman/elemental-5",
+  "who": "Slim, toned wolfkin woman, bronze skin, wild waist-long wine-red mane, blue headband, wine-red wolf ears and tail, vermilion hip-cape, heavy grey boots",
+  "idle": "She stomps one boot with an eager grin, fists on her hips, steam hissing up around her.",
+  "sad": "She sits in a puddle with drooping ears, poking at a few weak bubbles.",
+  "leisure": "She squats over a tiny hot spring, eagerly boiling an egg on a long spoon.",
+  "rest": "She sits on a pile of warm stones, wringing out her long mane, happily worn out.",
+  "talk": "She acts out an eruption, both arms bursting upward, talking loudly and excitedly.",
+  "angry": "She bellows with clenched fists, steam shooting out of both wolf ears.",
+  "surprised": "She clutches her snapped blue cords, gasping, her drenched mane hanging over her eyes.",
+  "torn": "the hip-cape in shreds, the shoulder guard split, the bikini's side cords snapped",
+  "celebrate": "She bumps hips with a dancing column of water, laughing, her mane flying.",
+  "a": "She lifts one knee high above a small foot bellows, a potion flask simmering beside it.",
+  "b": "She stomps the small foot bellows flat, the potion flask beside it foaming over.",
+  "other": "",
+  "windup": "She rears back to the left, one knee pulled up high, both fists raised above her head.",
+  "attack": "She drops heel-first far to the right, both fists flung forward to call up the geyser, roaring.",
+  "carry": "Empty clenched fists, both trailing steam",
+  "swing": "both",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "stamp",
+    "blow": "erupt",
+    "touches": "liquid",
+    "along": [
+     "stone"
+    ],
+    "loud": "loud"
+   },
+   "work": "steam or air puffs out",
+   "work loud": "normal",
+   "work beside": "fizzing brew",
+   "leisure": "pot boiling"
+  }
+ }
+]

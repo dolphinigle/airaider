@@ -1,0 +1,178 @@
+[
+ {
+  "id": "elf-man/thrall-holy-3",
+  "who": "elf man, slender and narrow-shouldered, golden-tan skin, chin-length pale lavender hair, pointed ears, huge limp sea-blue neck bow, oversized dusty-lemon shirt",
+  "idle": "He points sideways with one glowing fingertip, hiding a bitten pastry behind his back, smiling slyly.",
+  "sad": "He draws a tiny heart of light in the air and watches it fade, shoulders drooping.",
+  "leisure": "He salutes smartly in a guard's oversized helmet that slips over his eyes, grinning.",
+  "rest": "He squats with his long shirt pulled over his knees, nibbling a stolen pastry, glancing sideways.",
+  "talk": "He beckons close with one hand and points behind him with a glowing finger, tattling eagerly.",
+  "angry": "He stamps one foot hard, pinching his nose shut, elbow high, pouting furiously.",
+  "surprised": "He yanks his big neck bow over his eyes, knees knocking, his shirt in shreds.",
+  "torn": "long shirt ripped open down the chest, one sleeve gone, trouser legs tattered",
+  "celebrate": "He hops with both knees up, clapping wildly, a pastry clamped in his grinning teeth.",
+  "a": "He stretches up with a chalk to the top of a narrow chore board, smirking.",
+  "b": "He drags the chalk down to the bottom of the narrow chore board, leaning over, smirking.",
+  "other": "",
+  "windup": "He cowers back to the left behind one raised sleeve, a glowing fingertip drawn back high.",
+  "attack": "He lunges far right, stabbing one glowing fingertip forward at full stretch, eyes squeezed shut.",
+  "carry": "Long shirt hem lifted in both hands",
+  "swing": "none",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "gather",
+    "blow": "sear",
+    "touches": "",
+    "along": [],
+    "loud": "soft"
+   },
+   "work": "chalk on slate",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "elf-man/thrall-two-handed-heavy-3",
+  "who": "elf man, athletic and strong-shouldered, deep brown skin, long chestnut rope-like locks, short beard, pointed ears, wide oat-wool tunic, clay-rose cowl, huge splitting maul",
+  "idle": "He holds his upright maul and watches a ladybird climb its pale haft, smiling peacefully.",
+  "sad": "He kneels and gently lays his cowl over a small broken branch, head bowed.",
+  "leisure": "He sits with a knife in hand, sniffing a freshly whittled wooden spoon, eyes blissfully closed.",
+  "rest": "He dozes sitting against an upright log, chin on chest, a sparrow nesting in his locks.",
+  "talk": "He cradles the maul's head, tracing circles on it with one finger, gently explaining.",
+  "angry": "He stands like a wall, arms spread wide, his maul at his feet, staring sternly.",
+  "surprised": "He lands hard on his backside, legs up, both sandals flying off, tunic split wide.",
+  "torn": "tunic split from collar to belly and up one thigh, one sleeve gone",
+  "celebrate": "He dances barefoot around his upright maul, one knee high, locks flying, laughing.",
+  "a": "He stops the lunging dark rival gladiator's axe high overhead, one arm round his back, calm.",
+  "b": "He lowers the sagging dark rival gladiator over that arm, holding the axe down, smiling kindly.",
+  "other": "rival gladiator",
+  "windup": "He leans far back to the left, maul drawn back upright in both hands, eyes calm.",
+  "attack": "He lunges far right, hands low on the haft, ramming the maul's wedge straight out, serene.",
+  "carry": "Maul across both shoulders, wrists draped over haft",
+  "swing": "none",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "thrust",
+    "blow": "smash",
+    "touches": "metal",
+    "along": [],
+    "loud": "loud"
+   },
+   "work": "dull thump on a body",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "elf-man/thrall-natural-weapons-3",
+  "who": "elf man, thin and wiry, olive skin, sleek collarbone-length black hair with one coral-red streak, long dark claws, chained iron cuffs, close old-gold tunic",
+  "idle": "He studies his long wet claws at eye level, chained hands raised elegantly, smiling thinly.",
+  "sad": "He stands with head bowed, claws folded away inside closed fists pressed to his chest.",
+  "leisure": "He peels an orange with one claw into a long hanging spiral, quietly pleased.",
+  "rest": "He kneels upright on his heels, hands in his lap, asleep with one slit eye open.",
+  "talk": "He leans right, both chained hands raised, two claws daintily pinching the air, smiling politely.",
+  "angry": "He holds one claw over a small smoking stone, venom dripping onto it, glaring coldly.",
+  "surprised": "He springs back arched like a cat, claws spread, fangs bared, tunic slashed open.",
+  "torn": "tunic slashed open across chest and stomach, one long sleeve hanging in strips",
+  "celebrate": "He raises a goblet high, its stem between two claws, his other chained hand following, smirking.",
+  "a": "He bends over a small flask on a stool, chained hands raised, one claw pointing down.",
+  "b": "He presses that claw to the flask's rim with both chained hands, venom dripping in, intent.",
+  "other": "",
+  "windup": "He twists left in a courtly bow, both chained claws drawn back above his shoulder, smiling.",
+  "attack": "He lunges far right, raking both chained hands upward, claws spread, fangs bared.",
+  "carry": "Chained hands folded at waist, chain in palm",
+  "swing": "none",
+  "grip": "one weapon in each hand",
+  "sounds": {
+   "attack": {
+    "start": "light swing",
+    "blow": "claw",
+    "touches": "bone",
+    "along": [
+     "loose metal"
+    ],
+    "loud": "normal"
+   },
+   "work": "water dripping",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "elf-man/thrall-dual-wield-3",
+  "who": "elf man, athletic and muscular, warm brown skin, long dark cherry-brown side tail with teal ribbon, cropped poppy-red bolero over bare chest, long-chained wrist cuffs",
+  "idle": "He combs his long side tail with a toothed dagger, one eyebrow raised, smiling warmly.",
+  "sad": "He presses his hair ribbon to his lips, long hair hanging loose over his face.",
+  "leisure": "He holds up two wooden spoons and makes them kiss, humming with a dreamy smile.",
+  "rest": "He lies on his back, legs up on a crate, blowing hair off his face.",
+  "talk": "He leans in to the right, winking, twirling his side tail round one finger.",
+  "angry": "He locks his two toothed daggers together before his chest, elbows high, glaring.",
+  "surprised": "He swoons backward, one wrist to his brow, chain looping, trousers in ribbons.",
+  "torn": "trouser legs in ribbons up to the thighs, bolero ripped off one shoulder",
+  "celebrate": "He dips low as if holding a dance partner, chained arms cradling the air, beaming.",
+  "a": "He traps the straining dark rival gladiator's sword in one toothed dagger, held high, winking.",
+  "b": "He pulls the trapped sword down and kisses the swooning dark rival gladiator's gauntlet, eyes closed.",
+  "other": "rival gladiator",
+  "windup": "He coils back to the left, both toothed daggers crossed high by his shoulder, grinning.",
+  "attack": "He lunges far right, both daggers ripping outward at full reach, hair and chain flying.",
+  "carry": "Both daggers in waistband, right hand trailing chain",
+  "swing": "left",
+  "grip": "one weapon in each hand",
+  "sounds": {
+   "attack": {
+    "start": "light swing",
+    "blow": "cut",
+    "touches": "metal",
+    "along": [
+     "loose metal"
+    ],
+    "loud": "normal"
+   },
+   "work": "swords clash",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "elf-man/thrall-lightning-3",
+  "who": "elf man, towering and massively muscled, light brown skin, slept-on blue-grey hair, heavy eyelids, tight slate-lilac sleeping shirt, long-chained cuffs, small dark-blue thundercloud",
+  "idle": "He scratches his belly sleepily, a small raining thundercloud floating at his shoulder.",
+  "sad": "He cradles his shrunken little cloud in both palms, stroking it with a thumb, downcast.",
+  "leisure": "He holds a daisy in a mug under his small raining cloud, smiling drowsily.",
+  "rest": "He hangs face down over his plump cloud, arms and legs dangling, fast asleep.",
+  "talk": "He jerks a thumb up at the cloud above his head, other palm open, half-smiling.",
+  "angry": "He stands dead still, fists clenched, hair on end, a black cloud swelling overhead.",
+  "surprised": "He bounces backside first off his cloud, arms and legs flung up, shirt bursting open.",
+  "torn": "shirt burst open across chest and arms, trouser legs ripped to the knee",
+  "celebrate": "He throws his head back laughing, bouncing the small cloud high on his fingertips.",
+  "a": "He holds the small raining cloud close above a short row of carrots, leaning back sleepily.",
+  "b": "He pushes the small raining cloud to the far end of the carrot row, smiling sleepily.",
+  "other": "",
+  "windup": "He leans far back to the left, whirling the black cloud overhead on its string.",
+  "attack": "He hurls his whole weight right, slinging the cloud out on its taut string, roaring.",
+  "carry": "Cloud's string in the left hand",
+  "swing": "none",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "whirl",
+    "blow": "burst",
+    "touches": "spirit",
+    "along": [
+     "loose metal"
+    ],
+    "loud": "loud"
+   },
+   "work": "rain falling",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": "trickle or fountain"
+  }
+ }
+]

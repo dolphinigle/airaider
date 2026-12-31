@@ -1,0 +1,140 @@
+[
+ {
+  "id": "orc-man/fire-5",
+  "who": "Orc man, athletic and narrow-waisted, pine-green skin, jagged black hair with one vermilion forelock, slim tusks, aubergine plate, right arm wrapped in vermilion cloth.",
+  "idle": "He cradles a small black flame to his chest, wrapped arm outstretched, smiling fatefully.",
+  "sad": "He reaches one trembling hand up toward the heavens, his face tragic and pleading.",
+  "leisure": "He writes his own legend in a tiny book, quill raised high, deeply moved.",
+  "rest": "He sits cross-legged and blows on a steaming bowl of porridge with tragic dignity.",
+  "talk": "He proclaims a prophecy, one palm over his gold eye, the other arm flung out.",
+  "angry": "He unwinds the cloth from his raised right arm, black flames leaking out, glaring darkly.",
+  "surprised": "He clutches his smoking forelock with both hands, utterly baffled, as broken armour falls off him.",
+  "torn": "Breastplate and left shoulder plate cracked off, half-cape in rags, hips covered",
+  "celebrate": "On one knee, he solemnly knights himself, a sword of black flame on his shoulder.",
+  "a": "He bends over a fist-sized crystal in both hands and breathes black flame into it.",
+  "b": "He lifts the glowing crystal high overhead in both hands, gazing up at it in awe.",
+  "other": "",
+  "windup": "He leans far back to the left, right palm raised high and wreathed in black flame.",
+  "attack": "He drops to one knee, slamming his flaming right palm down far ahead, shouting grandly.",
+  "carry": "Black fire in right hand, cape in left",
+  "swing": "right",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "stamp",
+    "blow": "erupt",
+    "touches": "",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "flame hisses out",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "orc-man/negotiation-6",
+  "who": "Orc man, towering and massively muscled, pale sage-green skin, long straight wine-red hair with a blunt fringe, white tusks, burgundy satin shirt, heart-shaped padlocks.",
+  "idle": "He cuddles a big heart-shaped padlock against his cheek with both hands, smiling adoringly.",
+  "sad": "He weeps over a heart-shaped padlock, trying yet another key from his big ring.",
+  "leisure": "He sits engraving two initials into an open heart-shaped padlock, blushing and lovesick.",
+  "rest": "He sits slumped against his strongbox, chained to it by one wrist, sipping cocoa contentedly.",
+  "talk": "He bows forward and offers a large heart-topped key on both open palms, smiling sweetly.",
+  "angry": "He slowly squeezes a heart-shaped padlock shut in front of his face, smiling, eyes murderous.",
+  "surprised": "He curls his whole body around his heart-shaped padlock to shield it, eyes wide and wet.",
+  "torn": "Satin shirt in shreds off both shoulders and belly, one trouser leg ripped at the thigh",
+  "celebrate": "He whirls round on one foot, hugging himself, keys flying out from his belt, swooning.",
+  "a": "He bends over a small closed strongbox, turning its key, while the buyer leans in curiously.",
+  "b": "He throws the small strongbox's lid wide open, beaming, while the buyer rears back amazed.",
+  "other": "buyer",
+  "windup": "He twists far back to the left, right fist cocked high, a heart-shaped padlock over his knuckles.",
+  "attack": "He lunges into a huge right punch, the heart-shaped padlock over his knuckles, smiling sweetly.",
+  "carry": "Strongbox on left shoulder, keys on right finger",
+  "swing": "right",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "smash",
+    "touches": "metal",
+    "along": [
+     "loose metal"
+    ],
+    "loud": "normal"
+   },
+   "work": "metal gate or lid opens",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "orc-man/throwing-5",
+  "who": "Orc man, towering and massively muscled, deep jade-green skin, high coiled black topknot with a gold pin, ivory tusks, ivory half-plate, long coral train from the waist.",
+  "idle": "He balances an ebony club upright on his open palm, perfectly composed, gazing past everyone.",
+  "sad": "He stands turned away, his long train gathered tightly around himself, head bowed and lonely.",
+  "leisure": "He sits over a small peg game, moving a peg against his own other hand, thoughtful.",
+  "rest": "He sleeps sitting bolt upright on a travelling trunk, his topknot and its pin slipping sideways.",
+  "talk": "He makes a slight, stiff bow, an ebony club held crosswise in both hands, formally polite.",
+  "angry": "He slowly pulls off one forearm guard, chin high, looking coldly down his nose.",
+  "surprised": "He staggers back with one flat palm raised to refuse help, eyes wide, his armour bursting off.",
+  "torn": "Ivory breastplate and one shoulder plate burst off, coral train ripped ragged, breeches whole",
+  "celebrate": "He spins on his toes in a courtly dance turn, his long train flaring in a circle.",
+  "a": "He stands behind a low piece of parapet, ebony club raised upright overhead, watching sternly.",
+  "b": "He leans over the low piece of parapet, pointing the ebony club steeply down, commanding.",
+  "other": "",
+  "windup": "He leans back to the left, both arms swung high behind him, an ebony club in each hand.",
+  "attack": "He strides far forward, flinging both ebony clubs underhand from his outstretched hands, perfectly calm.",
+  "carry": "Club behind back right-handed, train over left forearm",
+  "swing": "none",
+  "grip": "one weapon in each hand",
+  "sounds": {
+   "attack": {
+    "start": "throw",
+    "blow": "smash",
+    "touches": "wood",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "weapon swished through the air",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "orc-man/lightning-5",
+  "who": "Orc man, towering and massively muscled, dark moss-green skin, blue-grey jaw-length hair over one eye, short tusks, long teal quilted robe, tall pink funnel collar, huge sleeves.",
+  "idle": "He peeks shyly through his hair at a small glowing globe circling his raised sleeve.",
+  "sad": "He crouches, sunk deep into his tall collar, beside one dimming globe, quietly wounded.",
+  "leisure": "He sits plaiting straw into a tiny horse by the light of a floating globe, smiling softly.",
+  "rest": "He sleeps on his back in straw, legs up on a bale, a globe on his chest.",
+  "talk": "He bends to murmur to a flickering globe on his sleeve, glancing shyly to the right.",
+  "angry": "He stands dead still, fists clenched in his sleeves, staring coldly as crackling globes swell around him.",
+  "surprised": "He tumbles backward over a glowing globe, sleeves flying up, his one visible eye wide.",
+  "torn": "Robe scorched open over chest and one shoulder, one sleeve burnt off, sash and hips covered",
+  "celebrate": "He floats just off the ground, knees tucked, hugging a glowing globe, blushing with joy.",
+  "a": "He bends low, one sleeved hand at the foot of an upright copper rod, watching intently.",
+  "b": "He stretches up, sleeved hand at the copper rod's tip, where a glowing globe buds, delighted.",
+  "other": "",
+  "windup": "He coils back to the left, gathering a glowing globe between both raised sleeves, shyly tense.",
+  "attack": "He lunges and shoves the glowing globe forward with both sleeves, face turned away, eyes shut.",
+  "carry": "Hands tucked in sleeves, globes trailing behind",
+  "swing": "none",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "gather",
+    "blow": "burst",
+    "touches": "",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "electric sparks crackle",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": "electric hum and crackle"
+  }
+ }
+]

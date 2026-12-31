@@ -1,0 +1,138 @@
+[
+ {
+  "id": "southerner-man/magic-unorthodox-5",
+  "who": "Mediterranean man, athletic and narrow-waisted, black chin-length hair, tight burnt-amber quilted suit with a slanted row of padlocks, floating cobalt glass eyes, long iron blowpipe",
+  "idle": "He shoulders his blowpipe and glances sideways, while his glass eyes watch behind him.",
+  "sad": "He sits hunched over his blowpipe, lonely, all his floating glass eyes turned away.",
+  "leisure": "He crouches and flicks a marble at his floating glass eyes, suspecting them of cheating.",
+  "rest": "He sleeps sitting up, hugging his upright blowpipe, while his glass eyes stand guard around him.",
+  "talk": "He leans in and points an accusing finger, one glass eye floating ahead of it.",
+  "angry": "He snaps a padlock shut on his chest, glaring coldly with every glass eye.",
+  "surprised": "He reels backwards in burst silk, padlocks popping off and glass eyes scattering.",
+  "torn": "the quilted suit burst open across the chest, one sleeve and one thigh",
+  "celebrate": "He juggles his glass eyes high in the air, almost smiling.",
+  "a": "He bends over his lowered blowpipe, blowing hard into a small glowing bubble at its tip.",
+  "b": "He leans back with the blowpipe raised, its glowing bubble swollen into a big staring eye.",
+  "other": "",
+  "windup": "He coils away to the left, blowpipe drawn back high, a molten bubble glowing at its tip.",
+  "attack": "He lunges far to the right, thrusting the blowpipe out as its glass bubble bursts into shards.",
+  "carry": "Blowpipe held low in the right hand",
+  "swing": "left",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "thrust",
+    "blow": "burst",
+    "touches": "glass",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "steam or air puffs out",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": "glass tinkling"
+  }
+ },
+ {
+  "id": "southerner-man/doctor-6",
+  "who": "Indian man, athletic and bare-chested, windblown black hair, light stubble, turquoise strap of glass vials, short cobra-yellow snake-scale wrap, a live hooded cobra",
+  "idle": "He grins at the hooded cobra coiled up his raised arm, venom glass ready below its fangs.",
+  "sad": "He kneels and rests his forehead against the cobra's lowered hood, quiet and sorry.",
+  "leisure": "He balances upside down on his hands, laughing, while the cobra rears up to watch.",
+  "rest": "He squats and gulps from a raised waterskin, worn out, the cobra draped around his neck.",
+  "talk": "He strikes the air with two hooked fingers like fangs, telling his snakebite story with delight.",
+  "angry": "He holds the cobra up nose to nose and hisses back at it, teeth bared.",
+  "surprised": "He leaps clear with a thrilled gasp, wrap ripped, glass vials flying off his snapped strap.",
+  "torn": "the yellow wrap ripped up one thigh to the knot, the vial strap snapped",
+  "celebrate": "He spins on one foot, laughing, the cobra whirling around him like a dance ribbon.",
+  "a": "He lifts the cobra high above a small glass, grinning, as the bitten patient slumps beside him.",
+  "b": "He presses the cobra's fangs down onto the small glass, grinning, as the bitten patient recoils.",
+  "other": "bitten patient",
+  "windup": "He twists away to the left, laughing, the cobra swung back high over his shoulder.",
+  "attack": "He lunges far to the right, laughing, whipping the cobra out straight with its fangs first.",
+  "carry": "Cobra over the shoulders, glass in right hand",
+  "swing": "left",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "light swing",
+    "blow": "bite",
+    "touches": "bone",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "liquid squirting",
+   "work loud": "soft",
+   "work beside": "snakes hissing",
+   "leisure": "snakes hissing"
+  }
+ },
+ {
+  "id": "southerner-man/fire-5",
+  "who": "Desert man, thin and wiry with long limbs, deep brown skin, ash-grey hair loose to the waist, charred-violet top with a glowing hole over the heart, bare feet",
+  "idle": "He gazes past you, half asleep, small white flames raining down around his open hands.",
+  "sad": "He stands with his head bowed, letting white flames gutter out on his drooping shoulders.",
+  "leisure": "He sits cross-legged and rolls a small white flame across his knuckles, mildly curious.",
+  "rest": "He sleeps on his back, legs up on a boulder, tiny white flames settling on him.",
+  "talk": "He holds out an open palm and gently breathes his words out as small drifting embers.",
+  "angry": "He walks slowly closer, chin lowered, white fire falling thick behind him.",
+  "surprised": "He floats backwards off his feet, limp and calm, his scorched top torn away.",
+  "torn": "the violet top torn off one shoulder and hanging open, one trouser leg ripped",
+  "celebrate": "He tips his head back, arms spread, and catches a falling white flame on his tongue.",
+  "a": "He holds an upright wire strung with small flames and lifts another flame high above it.",
+  "b": "He slides the flame down the upright wire onto the others, bending close, calmly absorbed.",
+  "other": "",
+  "windup": "He leans far back to the left, one hand raised high, gathering white flames above it.",
+  "attack": "He falls forward to the right, dragging a rain of white fire down with one outstretched hand.",
+  "carry": "Small white flames trailing from both hands",
+  "swing": "both",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "gather",
+    "blow": "erupt",
+    "touches": "",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "fire crackling",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": "embers ticking"
+  }
+ },
+ {
+  "id": "southerner-man/two-handed-heavy-5",
+  "who": "Tribal man, towering and massively broad, deep brown skin, braids in a low knot, slim chin beard, wide-shouldered copper vest over a pale-celadon robe, lotus-bud great hammer",
+  "idle": "He offers you a small game board on his open palm, leaning on his hammer, smiling graciously.",
+  "sad": "He kneels at a small game board set for two, waiting, the place opposite him empty.",
+  "leisure": "He sits and trims a tiny potted bonsai with little scissors, huge fingers careful, smiling fondly.",
+  "rest": "He dozes sitting against his upright hammer, a small game piece still pinched in his fingers.",
+  "talk": "He arranges pebbles on his open palm with one finger, patiently explaining an ambush.",
+  "angry": "He sweeps every piece off his game board with one arm, still smiling thinly.",
+  "surprised": "He drops to one knee, eyes wide open, robe ripped, game pieces flying around him.",
+  "torn": "the robe ripped open across the chest, one long sleeve torn off",
+  "celebrate": "He laughs deeply, holding the great hammer upright over his head like a parasol.",
+  "a": "He lifts a game piece high above the wobbling stack on the pilloried thrall's head, smiling serenely.",
+  "b": "He bends and sets the game piece on the stack, the pilloried thrall cringing with buckling knees.",
+  "other": "pilloried thrall",
+  "windup": "He steps back and coils to the left, the great hammer drawn upright behind his shoulder, smiling.",
+  "attack": "He sweeps the great hammer low to the right at full reach, hooking at knee height.",
+  "carry": "Great hammer on the right shoulder",
+  "swing": "none",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "smash",
+    "touches": "metal",
+    "along": [],
+    "loud": "loud"
+   },
+   "work": "small piece clicks into place",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ }
+]

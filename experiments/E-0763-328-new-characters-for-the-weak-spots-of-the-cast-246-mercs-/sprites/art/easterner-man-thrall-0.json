@@ -1,0 +1,176 @@
+[
+ {
+  "id": "easterner-man/thrall-natural-weapons-3",
+  "who": "Japanese man, slender with narrow shoulders and long legs; knee-length living black hair fading to silver, heavy-lidded eyes, sheer open ink-green coat",
+  "idle": "He stands with drooping arms while his living hair lifts a comb and combs itself.",
+  "sad": "He hangs his head, crying quietly, while a strand of his hair wipes his tears.",
+  "leisure": "He watches, faintly smiling, as two strands of his hair fold a paper crane.",
+  "rest": "He sits slumped on an upturned washtub, sipping tea from a cup his hair holds.",
+  "talk": "He holds out one empty palm, smiling tiredly, two locks of hair shrugging beside him.",
+  "angry": "He smiles thinly, standing very still, while his raised hair snaps a comb in two.",
+  "surprised": "He clutches up his torn trousers, wide-eyed, his long hair bristling straight out all around.",
+  "torn": "coat ripped off one shoulder, trouser legs torn to mid-thigh, hips covered",
+  "celebrate": "His hair tosses him gently into the air, arms floating wide, smiling in faint surprise.",
+  "a": "He draws a comb high through the seated nobleman's long hair, the nobleman stretching up stiffly.",
+  "b": "He presses the comb down into the seated nobleman's topknot, the nobleman sinking back, soothed.",
+  "other": "seated nobleman",
+  "windup": "He coils back to the left, both hands swinging his long hair high like a lasso.",
+  "attack": "He lunges right, both hands flinging his hair far out and low, its end a tight noose.",
+  "carry": "Comb held by his hair, hands in sleeves",
+  "swing": "none",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "whirl",
+    "blow": "wrap",
+    "touches": "rope",
+    "along": [],
+    "loud": "soft"
+   },
+   "work": "dry brushing or sweeping",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "easterner-man/thrall-throwing-3",
+  "who": "Chinese man, athletic with strong shoulders and narrow waist; honey-blond hair in a small tight bun, patched leek-green robe, iron collar, rope-hobbled ankles",
+  "idle": "He weighs the iron weight in one hand against his small grain sack in the other, earnest.",
+  "sad": "He bows his head and presses the heavy iron weight against his heart with both hands.",
+  "leisure": "He balances chestnuts in a tiny hand scale held up at eye level, smiling humbly.",
+  "rest": "He sleeps sitting on the bare ground against his grain sack, a folded blanket untouched beside him.",
+  "talk": "He holds out his bread in one hand, the other palm raised to refuse thanks.",
+  "angry": "He slams the iron weight down and points sternly at the ground before him.",
+  "surprised": "He staggers backward under his bursting grain sack, grain pouring over him, eyes stricken.",
+  "torn": "robe torn open to the waist, one sleeve ripped away, hem in tatters",
+  "celebrate": "He pours grain from his held-high sack for a flock of sparrows, smiling warmly.",
+  "a": "He swings the iron weight far back in his right hand, eyeing a small straw target.",
+  "b": "He swings the iron weight up high in front in his right hand, facing the small straw target.",
+  "other": "",
+  "windup": "He twists far back to the left on hobbled feet, right hand holding the iron weight high.",
+  "attack": "He throws his whole body right, the iron weight just leaving his outstretched right hand.",
+  "carry": "Grain sack on left shoulder, weight in right fist",
+  "swing": "right",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "throw",
+    "blow": "smash",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "weapon swished through the air",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "easterner-man/thrall-polearm-3",
+  "who": "Korean man, thin and wiry with long limbs; heavy blue-black fringe, long thin low tail, blackberry quilted jacket, chained collar, roped wrists, tall ice saw",
+  "idle": "He stands behind his upright ice saw, both hands on the pole, staring blankly through you.",
+  "sad": "He leans on his upright ice saw and hides his face against the flat blade.",
+  "leisure": "He holds a clear shard of ice up to the sun and gazes through it, calm.",
+  "rest": "He dozes sitting with knees drawn up against his upright ice saw, collar frosted white.",
+  "talk": "He points with his chin, coldly, one small cloud of breath leaving his mouth.",
+  "angry": "He saws a line across the ground before his feet, staring coldly ahead.",
+  "surprised": "He dangles by both hands from his upright, wedged ice saw, legs kicking, eyes wide.",
+  "torn": "both trouser legs ripped to mid-thigh, jacket torn open across the chest",
+  "celebrate": "He glides across the ice on one boot, arms spread, his face completely blank.",
+  "a": "He draws the ice saw back high in both hands, the swordsman crouching behind his raised sword.",
+  "b": "He sweeps the ice saw low across in both hands, the swordsman reeling back off balance.",
+  "other": "swordsman",
+  "windup": "He coils back to the left, both hands raising the ice saw upright behind his shoulder.",
+  "attack": "He lunges far right, both hands hooking the long saw blade around at full reach, expressionless.",
+  "carry": "Ice saw on right shoulder, left hand steadying",
+  "swing": "none",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "cut",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "swords clash",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "easterner-man/thrall-two-handed-heavy-3",
+  "who": "Chinese man, towering and massively muscled; walnut-brown fringe over one eye, oversized barley-gold smock with big collar and overlong sleeves, huge iron-bound flail",
+  "idle": "He pulls his big collar up to his nose, blushing, his huge flail standing beside him.",
+  "sad": "He hugs the flail's big beater to his chest, sniffling, long sleeves hanging past his hands.",
+  "leisure": "He weaves a tiny crown from barley ears, bent close over it with a shy smile.",
+  "rest": "He naps sitting slumped against an upright barley sheaf, his snore blowing up his fringe.",
+  "talk": "He peeks out from behind his fringe, blushing, and taps his two forefingers together.",
+  "angry": "He yanks his collar down with both hands and shouts, scarlet-faced, leaning forward.",
+  "surprised": "He lands on his seat, legs flying up, fringe blown upright, blushing in shock.",
+  "torn": "smock in shreds, both shoulders and chest bare, one sleeve gone, hips covered",
+  "celebrate": "He whirls the huge flail overhead like a ribbon, giggling, up on one toe.",
+  "a": "He heaves the flail high overhead with both hands, the gladiator bracing under a raised shield.",
+  "b": "He slams the flail's beater down onto the shield, the gladiator buckling to his knees.",
+  "other": "gladiator",
+  "windup": "He leans far back to the left, both hands holding the flail high behind his shoulder.",
+  "attack": "He throws himself right, both hands swinging the flail over, its beater crashing down far ahead.",
+  "carry": "Flail across both shoulders, wrists draped over it",
+  "swing": "none",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "smash",
+    "touches": "wood",
+    "along": [
+     "loose metal"
+    ],
+    "loud": "loud"
+   },
+   "work": "heavy thump on wood",
+   "work loud": "loud",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "easterner-man/thrall-fire-3",
+  "who": "Chinese man, athletic and hard-muscled; cropped sand-blond hair, crooked nose, sleeveless raspberry tunic open to the navel, wrists chained close to an iron collar, blazing fireball",
+  "idle": "He rolls the blazing fireball under one sole, fists on his collar chains, scowling impatiently.",
+  "sad": "He sits slumped on a burnt-out black ball, chin on both fists, sulking.",
+  "leisure": "He bounces a roasting chestnut from knee to knee, smirking, fists held at his collar.",
+  "rest": "He lies on his back, panting, his smoking feet propped high up against a post.",
+  "talk": "He jabs both thumbs at his own chest, chin thrust forward, boasting.",
+  "angry": "He kicks the dirt furiously, teeth bared, fire spurting from both shoes.",
+  "surprised": "He folds over the fireball hitting his stomach, lifted off his feet, eyes popping.",
+  "torn": "tunic burst apart across chest and stomach, one trouser leg ripped to mid-thigh",
+  "celebrate": "He slides on both knees, leaning back and roaring, fists gripping his collar chains.",
+  "a": "He draws his kicking leg far back behind the fireball, scowling at a small cold furnace.",
+  "b": "He kicks his leg high forward, the fireball blazing inside the small furnace, flames roaring out.",
+  "other": "",
+  "windup": "He springs up leaning far back to the left, kicking leg cocked, the fireball hanging above him.",
+  "attack": "Upside down in midair, he blasts the fireball far right with a furious bicycle kick.",
+  "carry": "Fists gripping collar chains, fireball bouncing alongside",
+  "swing": "none",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "rush",
+    "blow": "burst",
+    "touches": "fire",
+    "along": [
+     "loose metal"
+    ],
+    "loud": "normal"
+   },
+   "work": "fire flares up",
+   "work loud": "loud",
+   "work beside": "",
+   "leisure": ""
+  }
+ }
+]

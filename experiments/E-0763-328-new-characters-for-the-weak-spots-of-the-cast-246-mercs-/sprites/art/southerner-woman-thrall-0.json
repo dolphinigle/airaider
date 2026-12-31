@@ -1,0 +1,110 @@
+[
+ {
+  "id": "southerner-woman/thrall-crossbow-3",
+  "who": "Sun-tanned Island beach-corsair woman, slim, sporty and firm, with wild sun-bleached golden waves, a faded scarlet bustier, long-chained iron bracers and a heavy ship's crossbow",
+  "idle": "She stands hip out, the heavy crossbow on her shoulder, lip curled in mockery.",
+  "sad": "She stands with bowed head, fingering the last broken link of her collar chain.",
+  "leisure": "She carves a grinning skull into a big round ship's biscuit, smirking at it.",
+  "rest": "She sits cross-legged, knocking weevils out of a ship's biscuit against her iron bracer, disgusted.",
+  "talk": "She flicks up her broken collar chain and leans in, sneering a retort.",
+  "angry": "She rips a paper order sheet apart with her teeth, scraps flying, glaring furiously.",
+  "surprised": "She lands hard on her backside, legs flying up, her crossbow's string snapping loose, stunned.",
+  "torn": "bustier ripped at the midriff, one strap snapped, breeches torn at the thigh",
+  "celebrate": "She rides her big crossbow like a bucking horse, one arm flung high, whooping.",
+  "a": "She aims her heavy crossbow level at an apple on a short post, one eye narrowed.",
+  "b": "Her heavy crossbow kicks up high as the apple on the short post splits in two.",
+  "other": "",
+  "windup": "She twists far back, the heavy crossbow raised stock-up over her shoulder like an axe, snarling.",
+  "attack": "She lunges and slams the heavy crossbow down stock-first like an axe, at full reach, yelling.",
+  "carry": "Crossbow across her nape, both wrists draped over it",
+  "swing": "none",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "smash",
+    "touches": "wood",
+    "along": [
+     "loose metal"
+    ],
+    "loud": "loud"
+   },
+   "work": "bowstring",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "southerner-woman/thrall-dark-3",
+  "who": "Rich-brown-skinned Indian border-raider woman, voluptuous with wide hips, a huge tangled henna-red mane, ragged charcoal sackcloth dress and toothy black shadow jaws around both fists",
+  "idle": "She crouches like a beast about to spring, shadow jaws snapping around both fists, teeth bared.",
+  "sad": "She sits curled up small and miserable while one shadow jaw licks her cheek.",
+  "leisure": "She plucks burrs from her huge mane with the teeth of one shadow jaw, wincing.",
+  "rest": "She squats gnawing a big roast leg, scowling as one shadow jaw steals a bite.",
+  "talk": "She leans forward snarling a word, shoving one yapping shadow jaw behind her back.",
+  "angry": "She chews furiously on the rawhide muzzle hanging at her throat, both shadow jaws bristling.",
+  "surprised": "She jerks back, clutching her ripped sackcloth to herself, both shadow jaws gaping in shock.",
+  "torn": "sackcloth dress ripped open at one flank and high up one thigh",
+  "celebrate": "She throws her head back and howls skyward, both shadow jaws raised and howling along.",
+  "a": "She hunches over a smoking curse doll, both shadow jaws biting into it, snarling.",
+  "b": "She rears back, both shadow jaws wrenched wide apart, the smoking curse doll torn in two.",
+  "other": "",
+  "windup": "She coils back low, both gaping shadow jaws raised high behind her, eyes wild.",
+  "attack": "She pounces far forward, both shadow jaws tearing downward from either side, roaring.",
+  "carry": "Shadow jaws hanging low, sniffing the ground",
+  "swing": "both",
+  "grip": "one weapon in each hand",
+  "sounds": {
+   "attack": {
+    "start": "rush",
+    "blow": "bite",
+    "touches": "spirit",
+    "along": [
+     "loose metal"
+    ],
+    "loud": "normal"
+   },
+   "work": "cloth tears",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "southerner-woman/thrall-faith-3",
+  "who": "Glowing-brown-skinned Tribal shrine-priestess, a curvy hourglass woman with long ochre-red twists over one shoulder, a long ash-white fringed skirt, chained manacles and a broad corded prayer shield",
+  "idle": "She stands tall behind her planted prayer shield, one hand beckoning others in behind her, calm.",
+  "sad": "She stands over her lowered shield, gently stroking one frayed cord, eyes downcast.",
+  "leisure": "She kneels and drums a song on her upturned shield with both palms, beaming.",
+  "rest": "She sits on a low stool, soaking her bare feet in her water-filled upturned shield, blissful.",
+  "talk": "She steps forward and holds out her chained wrists, offering herself instead, chin high.",
+  "angry": "She bangs her iron manacles against her raised shield, shouting in outrage.",
+  "surprised": "She cowers behind her cracked shield, peeking over its rim with huge startled eyes.",
+  "torn": "shirt in tatters at the shoulder and midriff, skirt ripped up one side",
+  "celebrate": "She hoists her prayer shield high overhead with both hands, laughing, its knotted cords swinging.",
+  "a": "She leans close to a small altar post, looping a red vow cord around it, tender.",
+  "b": "She leans back, arms pulled wide, drawing the red vow cord tight around the small altar post.",
+  "other": "",
+  "windup": "She coils back on her heels, the prayer shield drawn upright against her shoulder, jaw set.",
+  "attack": "She rams forward shoulder-first behind her prayer shield, whole body stretched out behind it, shouting.",
+  "carry": "Shield on her back, chain gathered in right hand",
+  "swing": "left",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "rush",
+    "blow": "smash",
+    "touches": "wood",
+    "along": [
+     "loose metal"
+    ],
+    "loud": "normal"
+   },
+   "work": "rope pulled tight",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": "drums"
+  }
+ }
+]
