@@ -23,6 +23,15 @@ public sealed class TestGame
         Now = _rules.Read(_rules.Start(seed: 7));
     }
 
+    private TestGame(Rules rules)
+    {
+        _rules = rules;
+        Now = _rules.Read(_rules.Start(seed: 7));
+    }
+
+    /// <summary>A new game by the same rules. Reading all content takes far longer than a test.</summary>
+    public TestGame Again() => new(_rules);
+
     /// <summary>The rows and numbers in it.</summary>
     public static ContentFiles Content => OwnContent.Value;
 

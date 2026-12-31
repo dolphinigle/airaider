@@ -9,6 +9,7 @@ internal static class ContentRules
     {
         to.Check<BuildingKind>(OfBuilding);
         to.Check<UpgradeKind>(OfUpgrade);
+        to.Check<FortNumbers>((_, fort) => fort.Columns < 1 || fort.Lowest > Spot.Ground || fort.Highest < Spot.Ground || fort.GoldPerFloor <= Amount.Zero ? ["a fort has a ground with places, and no place is given away."] : []);
     }
 
     private static IEnumerable<string> OfBuilding(Reading reading, BuildingKind building)

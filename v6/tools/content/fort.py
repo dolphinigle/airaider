@@ -54,6 +54,8 @@ NEED_KEYS = {'ThrallFood': 'thrall-food'}
 A_TENTH = 10_000
 RAISES = {'Warehouse': 'Keeping', 'Arsenal': 'BattleItemUpkeep', 'Reliquary': 'RelicStrength'}  # All others: Effectiveness.
 
+STAIR_REACH, FIRST_STAIR = 14, 78  # In hundredths of a place: the accepted fort page, E-0674 page4.html stairsNow().
+
 LOOT, SURE = V5['params']['loot'], {'Kin notice': 80_000, 'Sharp notice': 95_000, 'Exact notice': 99_000}
 # What each special upgrade does, by v5's name of it.
 SPECIAL = {
@@ -219,6 +221,13 @@ def upgrades():
     write_balance('fort/upgrades', prices)
 
 
+def numbers():
+    hold = V5['params']['hold']
+    write_rows('fort/numbers.json', [{'key': 'fort', 'columns': hold['cols'], 'lowest': hold['low'], 'highest': hold['high'], 'goldPerFloor': hundredths(hold['first']),
+                                      'stairReach': STAIR_REACH, 'firstStair': FIRST_STAIR}], expect=1)
+
+
 if __name__ == '__main__':
+    numbers()
     buildings()
     upgrades()

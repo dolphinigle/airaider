@@ -46,7 +46,8 @@ public sealed class Derived<TKey, TValue> : Derived where TKey : notnull
     /// </summary>
     private void CanBeCompared(Type type, HashSet<Type> seen)
     {
-        if (type == typeof(string) || !seen.Add(type)) return;
+        // A key or an id only points at a row: what is in that row doesn't count.
+        if (type == typeof(string) || typeof(IKey).IsAssignableFrom(type) || typeof(IId).IsAssignableFrom(type) || !seen.Add(type)) return;
         if (typeof(IEnumerable).IsAssignableFrom(type) && !IsSeq(type) && !IsRowOfTheState(type))
             throw new ArgumentException($"'{Name}' gives a {type.Name}: a derived list is a Seq.");
         foreach (Type inside in type.GetGenericArguments()) CanBeCompared(inside, seen);

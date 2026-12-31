@@ -29,7 +29,7 @@ So `Free` = held − in use, and may be below 0 for Prestige: that is the shortf
 
 ## 3. Commands
 
-None. A purchase is the command of the module that sells. Stock only checks and pays its cost.
+None. A purchase is the command of the module that sells, added with Stock's `to.Sells(check, price, why, run)`: what the button shows is what is checked, and what is checked is what is paid.
 
 ## 4. Calls
 

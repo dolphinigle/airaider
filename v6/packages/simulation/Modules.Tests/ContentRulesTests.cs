@@ -41,6 +41,7 @@ public sealed class ContentRulesTests
 
     [Theory]
     // Fort
+    [InlineData("fort/numbers", "fort", "\"goldPerFloor\": 1000", "\"goldPerFloor\": 0", "no place is given away.")]
     [InlineData("fort/buildings", "smithy", "\"needs\": [[\"mine\"]]", "\"needs\": [[\"smithy\"]]", "nobody can ever build it")]
     [InlineData("fort/buildings", "infirmary", "\"name\": \"patient\"", "\"name\": \"doctor\"", "two of its jobs have the same name.")]
     [InlineData("fort/buildings", "war-room", "\"fromTiers\": [{\"tier\": 2", "\"fromTiers\": [{\"tier\": 7", "it never reaches tier 7")]

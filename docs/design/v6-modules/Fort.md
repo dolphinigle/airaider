@@ -12,17 +12,17 @@ It does not know people, weeks or recipes. Who works there and what is made is W
 
 | Table | Fields | Why kept |
 |---|---|---|
-| **`Place`**, by column and floor | the building on it, or none | a row = the place is open. Closed ones have no row |
-| **`Building`**, by its number | kind (key), tier, tiles bought, Auto level (0 to 2), gold levels | bought by the player |
+| **`Place`**, by its `Spot`: column and floor | the building on it, or none | a row = the place is open. Closed ones have no row |
+| **`Building`**, by its kind | tier, tiles bought, Auto level (0 to 2), gold levels; the numbers of its `SetAside` rows in Stock | bought by the player |
 | **`Upgrade`**, by building and upgrade | copies bought; the number of its `SetAside` row in Stock, if it holds Prestige | the same |
 | **`Toggle`**, by building and upgrade | on or off; step; undone or not | the player's choice. An undone one keeps its row, so that buying again is free |
 | **`Decoration`**, by its number | which (key), where (a room's place, or the wall to its right, or the chest), flipped | |
 | **Part `Won`** | the decorations this company has | of unlimited ones there is only this; their copies are made when put up |
-| **Table `Stair`**, by the lower floor | how far along | looks only, the player may move it (809) |
+| **Table `Stair`**, by the lower floor | how far along | looks only, the player may move it (809). It comes with the first place of a new floor, at 0.78 of its width, and needs floor for 0.14 of a place to each side on both floors (the accepted fort page, E-0674); when rooms go it moves aside *(Claude's)* |
 
 - **One row a kind.** There is at most one of each building. A Dormitory or Prison has **several places but one row:** its tier and upgrades count for all its rooms (D-1200).
 - **Columns 0 to 4, floors −10 to 10;** floor 0 is the ground (`P.hold`, 2840).
-- A place is known by column and floor, a building by its number, so moving changes one table only.
+- A place is known by column and floor, a building by its kind: there is one of each and none ever goes, so a number of its own would say nothing more *(Claude's)*. Moving changes one table only.
 
 ## 3. Commands
 
@@ -56,18 +56,20 @@ All happen at once, in planning only. *Prices are in part 10.*
 
 | Call | Who asks | What |
 |---|---|---|
-| `Place(change, kind, tier, place)` | NewGame | builds without a price |
+| `Found(change, kinds)` | NewGame | the start: the ground opens, and these stand as part 10 says |
+| `Place(change, kind, tier, place)` | NewGame, scenarios | opens the place and builds, without a price |
 | `Win(change, decoration)` | Records (goal, achievement), NewGame (won in earlier games, 3797) | into the chest |
-| `Has(ability)`, `BuildingsWith(ability)` | everybody | the only way to ask "does an Infirmary stand" |
-| `Tier(building)`, `HasUpgrade(building, upgrade)` | everybody | |
+| `Able<Heals>()` | everybody | the buildings that can do it, each with its tier and how it can: the only way to ask "does an Infirmary stand" |
+| `Standing(building)`, `Buildings()`, `BuildingAt(place)`, `RoomsOf(building)`, `BuildingName(building)` | everybody | the building with its tier, or nothing; all in the order of work; who stands where; what it is called at its tier |
+| `HasUpgrade(upgrade)` | everybody | |
 | `Seats(building, job)` | Work | how many places the job has now |
 | `RunningToggles(building)` | Work, Needs | bought, not undone, switched on, with step and good, in the order of content |
 
-Conditions it adds: `BuildingStands` (which kind or ability, at what tier, how many), `UpgradeIsBought`, `ToggleIsOn` (bought, not undone, switched on). Effect: `Win`, a decoration.
+Conditions it adds: `BuildingStands` (which kind, at what tier, with how many rooms), `UpgradeIsBought`, `ToggleIsOn` (bought, not undone, switched on). Effect: `Win`, a decoration.
 
 ## 5. Facts
 
-**Tells:** `PlaceOpened`, `PlaceClosed`, `BuildingBuilt` (which, where), `RoomAdded`, `RoomDemolished(beds or cells gone)`, `BuildingMoved`, `TierRaised`, `UpgradeBought` (which, what it holds), `ToggleUndone`, `GoldLevelRaised`, `TilesBought(building, how many)`, `AutoBought`, `DecorationWon`, `DecorationPutUp`.
+**Tells:** `PlaceOpened`, `PlaceClosed`, `BuildingBuilt` (which, where), `RoomAdded`, `RoomDemolished` (which, where), `BuildingMoved`, `TierRaised`, `UpgradeBought` (which, what it holds), `ToggleUndone`, `GoldLevelRaised`, `TilesBought(building, how many)`, `AutoBought`, `DecorationWon`, `DecorationPutUp`.
 
 **Hears:** nothing.
 
@@ -90,13 +92,13 @@ What a *running* toggle gives is Work's, because it depends on the goods being t
 
 ## 7. Worked out
 
-- `CanOpen`, `Openable`: the places that can be opened now, with prices.
+- `Openable`: the places that can be opened now. What a command costs is said by the command itself (`Choices`), here as everywhere.
 - `PlacesFor(kind)`: open, empty and allowed; the first one, nearest the ground (0, 1, −1, 2, −2 …), then left to right.
 - `NextPrice(building, upgrade)`, `NextRoom`, `NextTile`, `NextGoldLevel`.
-- `Beds` = 4 × Dormitories; `Cells` = 4 × Prisons (`P.base.housing.beds`).
-- `Look(place)`: upper or underground picture, tier, plain wall or its own (3785). Season, weather, hour, wind and the company's flag on the Gate and the Guild Hall (3908, 3926) the view adds; no rule reads them.
+- `Beds(mercs)` = 4 × Dormitories; `Beds(thralls)` = 4 × Prisons (`P.base.housing.beds`).
+- *How a place looks* (upper or underground picture, plain wall or its own (3785), season, weather, hour, wind, the company's flag (3908, 3926)) is the view's: no rule reads it.
 - `FreeSlots(decoration)`; `Chest`: what was won and isn't up, unlimited ones always.
-- `Holds(building)`: Prestige set aside for it, from Stock.
+- `PrestigeHeldBy(building)`: Prestige set aside for it, from Stock.
 
 ## 8. In the week
 
@@ -110,7 +112,7 @@ No step. Nothing in the fort changes by itself.
 | `Upgrade` | building, tier, kind, goes after, copies, cost, abilities, bonuses; a toggle's good and what it says in the need or work language | `ledger.json` (`upgrades`), `base/tree.ts` `buildTree` | `content/fort/upgrades` |
 | `Decoration`, 163 rows | [decorations.md](../decorations.md); the one ambience it makes, or none | assets `v6/decorations/decorations.json`; sounds `experiments/E-0758…/sounds/decorations.json` | `content/fort/decorations`, made from both |
 | Rooms' sounds and pictures, for the view only | by building, tier, ground or below, season: pictures, step, what is heard, swaying cloth | assets `v6/fort/rooms`, `v6/fort/cloth/cloth.json`; `experiments/E-0758…/sounds/fort-rooms.json` | beside the pictures |
-| `FortNumbers`, 1 row | size, the growing prices below | `P.hold`, `P.base.housing`, `.tile`, `.goldBranch` | `content/fort` |
+| `FortNumbers`, 1 row | size, the growing prices below | `P.hold`, `P.base.tile`, `.goldBranch` | `content/fort/numbers` |
 
 **The rows stand since 3.1a** (`v6/packages/simulation/Fort/Content`): `BuildingKind` and `UpgradeKind`, 55 and 489. Seats, rooms, supplies and the T5 upgrades are rows as the toggles are; gold levels and tiles are numbers of Fort, only the gold level's name stands with the building. A price for each copy; **past the last one written: a seat costs the last, a room its last × number ÷ number of the last** (10 gold a room, 1535). The second request for a captive is bought at the Contracts Office, for what it cost at the Broker's Hall *(as E-0648 names it, "Captive Buyers' Board")*.
 
@@ -143,7 +145,7 @@ No step. Nothing in the fort changes by itself.
 
 ## 10. Rules and tests
 
-Numbers worked out by hand from the code.
+*Prices in the tests are those of `content/balance.json` on 1 January. They change with the balance pass, and the tests with them.*
 
 **The start.** (hold.ts:19) All five ground places are open. The Gate stands in the middle one (1826) and is never moved or replaced. The other start buildings stand left to right from the edge, the last one upstairs, over the place left of the Gate. Test: 6 places open (ground 0 to 4, and column 1 on floor 1); Dormitory, Work Yard, Gate at columns 0, 1, 2, the War Room upstairs; columns 3 and 4 are free.
 
@@ -159,9 +161,9 @@ Numbers worked out by hand from the code.
 
 **Only a Dormitory or a Prison can go, and only while another of its kind stands.** (3737) Its place stays, empty. Test: two Prisons, 5 thralls: 8 cells, 3 free, Work forbids; with 4 thralls it goes, and nobody is without a cell. One Prison: refused. *In v5 the last Prison could go.*
 
-**Building.** (tree.ts `buildCost`, rules.ts `materialUnits`) A tier-1 building costs 15 gold and goods worth 0.8 WP. Test: a Farm is 0.8 ÷ 0.19 = 4.21 wood and 15 gold, no Prestige.
+**Building.** (tree.ts `buildCost`, rules.ts `materialUnits`) A tier-1 building costs 14 gold and goods worth 0.7 WP. Test: a Farm is 14 gold and 3.68 wood, no Prestige.
 
-**A tier and its Prestige.** (`P.base.cost.tierStep`, `P.prestige.purchase` 3 / 10 / 26 / 49; 1635) Only gatherers and workshops hold Prestige. A step to tier k is priced as a purchase of tier k − 1. Test: the Farm to tier 2 is 23 gold, goods worth 1.1 WP in halves, 2.89 clay and 2.89 stone, and holds 3 Prestige. The Tavern's step to tier 2 costs the same gold and holds none.
+**A tier and its Prestige.** (`P.base.cost.tierStep`, `P.prestige.purchase` 4 / 9 / 27 / 48; 1635) Only gatherers and workshops hold Prestige. A step to tier k is priced as a purchase of tier k − 1. Test: the Farm to tier 2 is 21 gold, 2.63 clay and 2.63 stone, and holds 4 Prestige; to tier 3 it holds 9 more. The Tavern's step to tier 2 costs the same gold and holds none.
 
 **A toggle's upgrade pays its own good for half of the material.** (2163, tree.ts `halfIn`) Test: Fertilizing at the Farm (tier 2) is 59 gold and 3 WP: 7.89 fertilizer and 7.89 planks; it holds 10 Prestige and is switched on when bought.
 
@@ -170,7 +172,7 @@ Numbers worked out by hand from the code.
 
 **Steps of a toggle.** (1246, 1023) A toggle runs at a step from its own tier up to the best supplies: tier 2; 3 with Fine supplies; 4 with Lavish supplies. Buying supplies raises **every** toggle of the building to the new step; a toggle bought later starts there. Test: two toggles at step 2, buy Fine supplies: both 3; set one to 2; buy Lavish: both 4.
 
-**Rooms.** (1535, tree.ts `nodeCostAt`) The n-th further room costs 10 × n gold, and material in its row's proportion. Rooms 2 and 3 open at tier 1, 4 to 6 at 2, 7 to 9 at 3, the rest at 4; there is no last one. Test: second Dormitory 10 gold, 2.26 wood; third 20 gold, 4.99 wood. Demolish one of the three: the next costs 20 again (actions.ts:845).
+**Rooms.** (1535, tree.ts `nodeCostAt`) The n-th further room costs 10 × n gold, and material in its row's proportion. Rooms 2 and 3 open at tier 1, 4 to 6 at 2, 7 to 9 at 3, the rest at 4; there is no last one. Test: second Dormitory 10 gold, 2.26 wood; third 20 gold, 4.95 wood; the fourteenth 130 gold and 17.11 velvet and rugs, 13 ÷ 12 of the last one written. Demolish one of the three: the next costs 20 again (actions.ts:845).
 
 **Seats.** (tree.ts `buildTree`; 1834) A worker's job has one seat when built, and up to **5** by buying: seats 2 to 4 at tier 1, the 5th at tier 2.
 - No limit at the Control buildings. The Embassy: half the factions (`P.factions.workerShare`). The Broker's Hall: 3. Prestige buildings: 1.
