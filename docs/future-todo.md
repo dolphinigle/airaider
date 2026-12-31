@@ -1563,3 +1563,7 @@ The designer, 2026-12-29 (D-1103 point 3812): "(add todo to add this voice gener
 
 - **The designer:** "add a todo that player (avatar) can also get married and player can choose their partner (a button or something to try and flirt with them or something) and that player (avatar) character should NEVER be participating in a random lover or marriage event" (the whole text: D-1103 point 4001).
 - The design: [family.md](design/family.md), "The player's own marriage". To write: 45 wedding events, for the mercs and the player alike (point 4011). To build: with Relations in v6.
+
+## FT-183: Winning a captive over by a request of their own: DROPPED (the designer, 2026-12-31)
+
+Dropped the same day (D-1103 points 4087, 4088). The idea's words: points 4085, 4086. What comes instead: one week, then a time of recovery (E-0771).
