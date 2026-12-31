@@ -56,3 +56,9 @@ Round 4 (point 4130), waiting for the designer:
 - **Trait, Attribute, Injury, Mood, Fighting, Faction again, two tries each** (sheets 3 and 4, 90 and 92 s on Codex, the merc's laurel attached), now with a winder that belongs to the subject. The popups use trait B, attribute B, injury A, mood B, fighting A, faction B until the designer picks (`PICK` in `build.py`).
 - Checked: 177 popups and 48 people measured, every click, no errors; Haiku on seven of them: numbers without a unit mended.
 
+Round 5 (point 4132), waiting for the designer:
+
+- **An enemy is made like a person:** splash (all 4,608 have one), carved strip, figure and facts on the paper; three examples: normal, elite, boss. HP, damage and level are examples; weak and resisted kinds, abilities and mods are the game's.
+- **Who deals Frost:** sorted by the level of the skill they fight with, that skill's icon at the face, "improvised" under 40 of the 48.
+- **Cookhouse and Farm tell their week,** worked out by the game's own sums (Work.md part 10, `balance.json`): Cookhouse 16.6 work at 160%: 70 gruel, 75 soup, 73 meals.
+- `build.py` now refuses a person at work without the building's skill; six of the mock's people were, and moved.

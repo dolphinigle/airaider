@@ -1,6 +1,6 @@
 # The work: v6 in tasks
 
-**What is done in which order, by whom at the same time, and how each task proves that it is finished.** Item 7 of [v6-build.md](v6-build.md) section 14; it cuts that page's seven steps (section 12) into tasks one session can finish. *All of it is Claude's.* **No task begins before the designer says go** (D-1103 point 3856). Step 1 is the plan itself.
+**What is done in which order, by whom at the same time, and how each task proves that it is finished.** Item 7 of [v6-build.md](v6-build.md) section 14; it cuts that page's seven steps (section 12) into tasks one session can finish. *All of it is Claude's.* **No task begins before the designer says go** (D-1103 point 3856), **and the go comes after 2.0, planning again** (4133). Step 1 is the plan itself.
 
 ## 1. How a session works on a task
 
@@ -15,6 +15,25 @@
 
 **What stands in for what isn't there yet.** Lower modules never need higher ones, so there is no stand-in inside the rules. For playing and for the full fort, one test script makes up what is missing until their task comes: **the start** (it founds a test company until 7.1), **Prestige** (it sets what is held, the manpower limit and the level of the world until 6.5; else End Week would refuse a full fort, and no upgrade that costs Prestige could be bought), and **the front page of a week** (none until 6.6). It also makes the captives and recruits of step 4, since Finds comes in 5.4.
 
+## 1a. Before the go: 2.0, plan again
+
+**The designer, 31 December 2026 (4133): "add a key step before go to re-plan based on the new features."** The plan was finished that day, and more was settled after it. Rules and module pages were mostly brought up to date each time; the tasks here were not. **It begins when the popups are accepted (v6-todo A10) and writes no code.** *How it is done is Claude's:*
+
+1. **List what is new:** every point of D-1103 from 4075 on, and every row of v6-todo.md without a task here. Known so far:
+   - **the popups** ([popups.md](popups.md)): about twenty kinds and their wood carvings; only a good's popup has a task (3.17);
+   - **converting a captive in one week, then recovering** (4088 to 4099), its lists and rows (4117, 4119), its goals, epithet and recovery events (4096 to 4122);
+   - **each background and personality trait helps in one building** (4102), and the traits' share in the efficiency table with the new prices of gold levels (4105, 4109);
+   - **the dates** joined, converted, enthralled, captive since; captives newest first (4127);
+   - **the big disasters** that take half or 90% of a need's or a building's goods (4131);
+   - **voices of the envoys, cries of the enemies, grunts at the curios** (4101, 4120, 4123).
+2. **Take each through the whole plan:** rule, module page, [all-words.md](v6-modules/all-words.md), content table, screen, pictures and sounds, AI, balance. Mend what is missing or still says the old thing.
+3. **Give each a task:** a row of its own or a line in one that is there, with its proof. Then look at the order, at what can go side by side (section 8) and at tasks grown too big.
+4. **Clear out what is old:** rows, notes and boards that still wait for finished work.
+5. **A fresh reader** goes through the changed pages and looks for contradictions and for things without a task.
+6. **Tell the designer** in a few lines what changed, with anything only they can decide, and bring the page of the whole plan up to date. **Then they say go.**
+
+**Done when** every item of the list has its place and its task, and the fresh reader finds none without.
+
 ## 2. Step 2: the core
 
 One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's menu, save and load wait for 2.4 and 2.6).
@@ -28,7 +47,7 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 | 2.5 | **Content:** the reader, the layers, the check | content 1, 6 | each kind of fault in part 6 is found with file and line; nothing else is reported |
 | 2.6 | **Session:** command after command, slow answers beside the game, Profile, Desk, outbox | foundations 6; ai 3 | a slow answer that comes too late is thrown away; saving is refused while a week plays |
 | 2.7 | **The text game:** one printer for all views, buttons with numbers, previews | screens 5 | the made-up module can be played whole |
-| 2.8 | *First the pieces of C37 it needs are drawn on Codex (4072), one shown before the rest.* **The app and the Kit, first part:** `Screen`, words, paper, button, list, popup, dialog, tooltip ...; menu, save, load, an empty Options box | screens 3 "First", 4 | the page that shows every piece in every state stands beside the accepted pictures, also in the long made-up language |
+| 2.8 | *First the pieces of C37 it needs are drawn on Codex (4072, 4134), one shown before the rest.* **The app and the Kit, first part:** `Screen`, words, paper, button, list, popup, dialog, tooltip ...; menu, save, load, an empty Options box | screens 3 "First", 4 | the page that shows every piece in every state stands beside the accepted pictures, also in the long made-up language |
 | 2.9 | **Pictures and sounds:** `sets.json`, packer, loader, sound player | media 3, 4, 5, 7 | **the twelve measurements of v6-media.md part 7 are made,** on this PC and on the designer's Windows PC (4072), and the open choices there are settled in that page |
 | 2.10 | **The Windows starter, and version numbers** (C44): every build has its number, in the game, in each save and error report | build 9, 10a | one command here builds the Windows and the Linux game (4071), and the designer's other PC has the new build |
 | 2.11 | **The lag test:** a script that plays and measures every frame | build 1 | it catches a pause of 20 ms put in on purpose |
@@ -125,7 +144,7 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 | 7.9 | **Steam** (S6: part 7, G; C31, C32)**:** account, sign-in, payment, page, trailer, demo, the questions on AI and age, terms and privacy policy | a real purchase of our own; the game starts from Steam on Windows and on Linux |
 | 7.10 | **Testers play** | the designer says it is good |
 
-**The account at Steam takes weeks,** so its papers begin when step 3 does.
+**The account at Steam is under way:** the designer handed in the papers on 30 December 2026; Steam's check may take until about the start of March 2027 (3858, [grand-plan.md](../grand-plan.md) "Opening the Steam account"). Nothing waits for it before 7.9.
 
 ## 8. Who works at the same time
 

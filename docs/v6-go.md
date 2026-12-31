@@ -6,8 +6,8 @@
 
 **Rewrite these lines whenever they change; they are the first thing the next session reads.**
 
-- **Next task: 2.1** ([v6-work.md](design/v6-work.md) section 2). Nothing is built yet; `v6/` holds only pictures, sounds and music.
-- **PAUSED by the designer (31 December 2026, point 4086): how a captive becomes a merc or a thrall is settled now (point 4099). Build nothing until the popups are done (v6-todo A10, point 4126) and they say go again;** then all begins at 2.1. The code of the first try was thrown away.
+- **Next: 2.0, plan again with the new features** ([v6-work.md](design/v6-work.md) section 1a; point 4133), as soon as the popups are accepted. No code in it. **Then 2.1** (section 2). Nothing is built yet; `v6/` holds only pictures, sounds and music.
+- **PAUSED by the designer (31 December 2026, point 4086): how a captive becomes a merc or a thrall is settled now (point 4099). Build nothing until the popups are done (v6-todo A10, point 4126), the plan is gone through again (2.0, point 4133) and they say go again;** then all begins at 2.1. If "go" comes while 2.0 is open, do 2.0 first and say so. The code of the first try was thrown away.
 - In work: nothing.
 - Shown to the designer and accepted: nothing yet.
 
@@ -38,7 +38,7 @@ Easy to miss, so once more; the pages have them:
 - **Saving only on the fort's own screen** (4074).
 - **A quest's checks never look at who could pass them** (4074).
 - **You may make room on the disk:** 39 GB were free on 31 December, the packed game needs about 42. Finished originals go to Google Drive with `/cleanup`; never the only copy, nothing a running job reads (4072). Copying the figures there (B57) is not yours.
-- **You draw the interface's own pieces (C37) on Codex,** before task 2.8, with the last 2% of the week that event drawing leaves over (4072). Read [art.md](design/art.md) first; one piece shown to the designer, then the rest.
+- **You are free to draw on Codex whatever the interface needs,** without asking (4134): the pieces of C37 before task 2.8, and any other that turns up on the way. The last 2% of the week is kept back from event drawing for it (4072). **Never content: for that, ask the designer first.** *Claude's line between them:* interface is what a screen is made of (paper, buttons, bars, frames, stamps, signs, pointers); content is what the game is about (people, enemies, events, places, rooms, items, relics, decorations, and texts and voices). In doubt, ask. Read [art.md](design/art.md) first; one piece shown to the designer, then the rest.
 - **Measure on this PC and on the designer's Windows PC;** no weak computer is needed (4072).
 
 ## 4. How to work
