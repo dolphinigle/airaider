@@ -37,6 +37,11 @@ S = {
 'f4': 'Great friends | Two lords in very different dress sit arm in arm at a table and drink.',
 'f5': 'Loved by all nine | Nine flags in nine different colours stand in a half circle round a little fort.'}
 KEYS = list(S)
+# the three of 31 December (v6-todo B58), all in a row on goals-8. goals-6 (c4 alone) and goals-7 (all three) came first: the cell looked like a castle's gate, a shield had a cross, the thrall sat chained and brooding
+NEW = {
+'c4': 'Changing sides | The front of a prison cell is a grid of iron bars, a straw bed lies behind it; a bearded man steps out through its open door and shakes hands with a mercenary woman with a long braid.',
+'c5': 'One of us | A bearded man in mail hangs his shield on a wall beside three other shields, a bearded mercenary claps him on the shoulder. The shields are painted with plain stripes.',
+'t7': 'Thrall recovery | A broad bearded man, a plain iron cuff on each wrist and his hands free, sits on a tree stump and drinks from a jug; beside him his spade stands in the earth and a wheelbarrow is half full.'}
 if __name__ == '__main__':
     import os; os.chdir(os.path.dirname(os.path.abspath(__file__))); assert len(KEYS) == 36
     for n in range(3):
@@ -48,3 +53,5 @@ SCENE. Landscape picture, 3:2. Twelve small separate drawings on one plain white
 
 STYLE. A late 15th century book woodcut like the Nuremberg Chronicle: sturdy figures in late Gothic dress, angular folds, bold carved dark brown outlines, short straight parallel cuts for shade on one side only, filled with a few flat matte inks: brick red, ochre yellow, leaf green, dull blue, a little violet. No gradients, no shine. Each drawing stands free on the empty ground: no picture frame, no sky. Plain white ground. No words, no letters, no numbers.
 ''')
+    t = open('prompts/goals-5.txt').read(); st = t[t.index('STYLE.'):]; head = t[:t.index('SCENE.')]; w = {k: v.split(' | ')[1] for k, v in NEW.items()}
+    open('prompts/goals-8.txt', 'w').write(head + 'SCENE. Wide picture, 3:2. Three small separate drawings side by side in one row on one plain white sheet, all the same size, each standing free in its own third with a wide empty white gap round it. Every person is a full-grown adult, about forty years old, broad and sturdy; inside a drawing all people are exactly the same height.\nLeft: ' + w['c4'] + '\nMiddle: ' + w['c5'] + '\nRight: ' + w['t7'] + '\n\n' + st)

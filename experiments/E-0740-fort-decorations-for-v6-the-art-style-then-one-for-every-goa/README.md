@@ -60,9 +60,11 @@ The designer: "like the people is best. but thats an idiotic looking decoration"
 
 **Learned:** Codex now and then paints a faint backdrop on a transparent sheet (3 of 12): `cut.py` shows it as "see-through" under 0.4; draw again.
 
+**Four more** (31 December, v6-todo B58, D-1103 points 4099, 4103), for the goals Changing sides, One of us, Thrall recovery and the epithet Already Friends: Silver Wind Chimes, Tall Bookcase, Strawberry Pot, Golden Carousel. One sheet, `all16`: each twice, the carousel three times. Outline 3 px outside, 2 inside. Haiku: all nine whole, no writing; the carousel's lamps have a little painted glow, and faint patches show beside the strawberries: `pick16.py` takes the better tries and takes the faint pixels off; what is left is no more than on the accepted ones. The middle horse's hind legs looked slightly doubled to it. The chimes swing (the soft bend). The first thrall is now called Introduction to thralls in `list.txt` and `game.txt`. **The designer has not seen the four yet;** nobody has seen the chimes move. The sounds of E-0758 do not have the four.
+
 ## Verdict
 
-Drawn like the people with a slimmer outline (3 to 4 px at the size seen), nine a sheet, each with a moving effect. All 157 are in the assets repo `v6/decorations`; everything the implementor needs is in [decorations.md](../../docs/design/decorations.md).
+Drawn like the people with a slimmer outline (3 to 4 px at the size seen), nine a sheet, each with a moving effect. All, 161 since 31 December, are in the assets repo `v6/decorations`; everything the implementor needs is in [decorations.md](../../docs/design/decorations.md).
 
 ## Next
 

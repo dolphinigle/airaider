@@ -67,3 +67,15 @@ The planks, the two people, the week and what is done are examples. The woodcuts
 - **The points icon:** an eight-pointed star like on an old map, red middle (`prompts/star.txt`, top right), so it is not taken for the stars of rarity (*Claude's*). Experience keeps its laurel.
 - Haiku read every card of the menu against the plan. Drawn again because somebody could be taken for young: the drummer, the captive of "The captive trade". The first fort painting had the wrong goal's words: my prompt and my plan disagreed.
 
+
+## Three more goals (2026-12-31, v6-todo B58, D-1103 points 4099, 4103)
+
+The goals Changing sides, One of us and Thrall recovery (E-0771). Same style words, `prompts/subjects2.txt`'s sheet attached as the style; concepts in `goal-pictures.py` `NEW`, cut by `goal-cut.py`, Codex, $0, three drawings:
+
+| Sheet | | What Haiku said |
+|---|---|---|
+| `goals-6` | Changing sides alone | friendly, but the cell was a castle's gate |
+| `goals-7` | all three in a row | still a gate; a cross on a shield; the thrall chained and brooding |
+| **`goals-8`** | all three, taken | a cell with bars and straw, a handshake; four striped shields, a hand on the shoulder; the man at ease with his jug, no chain, cuffs on both wrists. The wheelbarrow is heaped, not half full |
+
+`Introduction to thralls` keeps the picture of The first thrall, its file is now `t1-introduction-to-thralls.webp`. `goal-sheet.py` makes the sheet of all 54 and the star, and stops if a goal of `paths.py` has no drawing. **The designer has not seen the three yet.**

@@ -130,7 +130,7 @@ Every row of Views has its entry here, but "A unit's card", which is a piece of 
 | Goods | 121; at most 12 in one building (Tailor) | v5 `data/balance.json` |
 | Recipes | 142 | the same |
 | Battle items | 22 | v5 `data/battleItems.ts` |
-| Decorations | 157 | assets `v6/decorations` |
+| Decorations | 161 | assets `v6/decorations` |
 | Goals; achievements | 54; 107 | [goals.md](goals.md); [epithets.md](epithets.md) |
 | Relics, finds waiting, items | no limit in the rules | [Relics](v6-modules/Relics.md), [Finds](v6-modules/Finds.md), [Items](v6-modules/Items.md) |
 | Weeks behind | 160 (ten years) | [v6-build.md](v6-build.md) section 1; (2001) |
@@ -219,7 +219,7 @@ Every row of Views has its entry here, but "A unit's card", which is a piece of 
 - **Reads:** what it makes, who can work there. **Sends:** nothing; Look inside, Later.
 
 **Decorate** · step 7 · `screens/build-4-decorate` · [The Build layer and Decorate](concept-art.md#the-build-layer-and-decorate-notes-for-the-v6-implementor); [decorations.md](decorations.md)
-- **Reads:** free and taken slots of both kinds; the chest by kind, how many of each are left, which fit a wall; the stairs. **Sends:** `PutUp`, `TakeDown`, `Flip`, `MoveStair`. **Full:** 157 decorations, 34 a page.
+- **Reads:** free and taken slots of both kinds; the chest by kind, how many of each are left, which fit a wall; the stairs. **Sends:** `PutUp`, `TakeDown`, `Flip`, `MoveStair`. **Full:** 161 decorations, 34 a page.
 
 **Jobs layer** · step 3 · `screens/jobs-layer-1` · [The Jobs layer over the fort](concept-art.md#the-jobs-layer-over-the-fort-notes-for-the-v6-implementor)
 - **Reads:** a `BuildingPlate` a room: tier, its one number, red or not; its workers and free places. A room pressed: its people, goods, who could work there. **Sends:** `GiveJob`, `TakeOffJob`; opens the Jobs screen. **Full:** 53 plates, up to five people on each.
@@ -379,7 +379,7 @@ Every row of Views has its entry here, but "A unit's card", which is a piece of 
 - **Reads:** held, change, who earns it, in use by which building, free; a row a tier with its steps, prizes, week reached. **Sends:** nothing. **Full:** 105 steps in 20 tiers, the paintings from the loader.
 - `prestige/menu-5-ai-painting` is for after Early Access (3713).
 
-**Goals: list, card, finished** · step 6 the rules, 7 the screens · `screens/goals-1-fort`, `screens/goals-2-card`, `screens/goals-3-menu`, `screens/goals-4-finished`, `screens/goals-5-drawings` · [The goals](concept-art.md#the-goals-4-and-52-small-drawings-notes-for-the-v6-implementor-ft-132)
+**Goals: list, card, finished** · step 6 the rules, 7 the screens · `screens/goals-1-fort`, `screens/goals-2-card`, `screens/goals-3-menu`, `screens/goals-4-finished`, `screens/goals-5-drawings` · [The goals](concept-art.md#the-goals-4-and-55-small-drawings-notes-for-the-v6-implementor-ft-132)
 - **Reads:** the up to five, the other open ones, steps done and to do, where each leads, points; what a finished one opens. **Sends:** `FollowGoal`, `DropGoal`. **Moves:** falling paper. **Full:** the open cards scroll.
 
 **Achievements** · step 7 · `screens/goals-6-achievements` · [The achievements](concept-art.md#the-achievements-1-notes-for-the-v6-implementor)

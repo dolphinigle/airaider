@@ -1,0 +1,237 @@
+# How each enemy voice sounds and what it says (point 4101). ## type | man or woman; Voice (word for word what Gemini gets); Cry x4; Threat x3, the boss only.
+## bandits | man
+Voice | A bandit in his thirties with a raspy, nasal voice, greedy and cocky.
+Cry | Get 'em! / Grab everything! / Hah! Easy money! / Yah!
+Threat | Your purse or your life. / Wrong place, friend. / Nobody gets past me.
+## bandits | woman
+Voice | A bandit in her thirties with a smoky, firm voice, tough and mocking.
+Cry | Jump them! / Take it all! / Come on, you lot! / Hyah!
+Threat | Hand it over. All of it. / You should have paid. / This is my turf.
+## catfolk-bazaar | man
+Voice | A catfolk knife fighter in his thirties with a velvety, animated voice, sly, friendly and amused.
+Cry | Shall we dance? / Catch me! / Too slow! / Hah!
+Threat | Nothing personal. Just business. / Everything has its price. / Curious, were we?
+## catfolk-bazaar | woman
+Voice | A catfolk knife fighter in her twenties with a silky, crisp voice, playful and dangerous.
+Cry | Claws out! / Here, little mouse! / Pounce! / Ha! Mine!
+Threat | I always land on my feet. / I have nine lives. And you? / Such a pretty purse. Shame.
+## celestials | man
+Voice | An angel, a man in his forties with a resonant, commanding voice, solemn and without mercy.
+Cry | Judgement! / Kneel! / By the light! / Smite them!
+Threat | You have been judged. / Heaven does not forgive. / Repent. It is too late.
+## celestials | woman
+Voice | An angel, a woman in her thirties with a ringing, mellow voice, serene and without pity.
+Cry | For heaven! / Fall before us! / Let there be light! / Strike the wicked!
+Threat | Your sins end here. / Lower your eyes, mortal. / I bring no mercy.
+## cultists | man
+Voice | A cult preacher in his forties with a textured, excitable voice, feverish and devoted.
+Cry | Blood for the altar! / He sees you! / Praise the dark! / He hungers!
+Threat | Your soul is promised already. / The dark has chosen you. / Scream. He likes that.
+## cultists | woman
+Voice | A cult priestess in her thirties with an airy, rich voice, blissful and quite mad.
+Cry | Darkness, rise! / Offer them up! / Hear us, master! / Let it begin!
+Threat | You will make a fine gift. / Hush. The dark is kind. / We have prayed for you.
+## demons | man
+Voice | A demon lord, a man in his thirties with a deep, smoky voice, proud and savage.
+Cry | Burn! / Tear them apart! / Slaughter! / Rend them!
+Threat | I will wear your bones. / This world is ours. / Crawl, worm.
+## demons | woman
+Voice | A deep, smoky, menacing female voice of an ancient demon queen. Slow and amused.
+Kept | voice_1uc7uea1la6h
+Cry | Bleed for me! / Ashes! All of you! / Hah! Prey! / Break them!
+Threat | Beg. I enjoy it. / How small you are. / Your screams will do.
+## devils | man
+Voice | A devil in his fifties with a rich, crisp voice, polite and smooth as a banker.
+Cry | Time to collect! / Payment is due! / Sign here! / Seize them!
+Threat | Read the small print. / You owe me a soul. / I never lose a contract.
+## devils | woman
+Voice | A devil in her forties with a velvety, firm voice, elegant, cold and businesslike.
+Cry | Your time is up! / Take what is owed! / Sold! / Hell calls!
+Threat | Everyone signs in the end. / I own you already. / Shall we discuss your soul?
+## dragon-throne | man
+Voice | A dragonkin vault guard in his forties with a deep, crisp voice, haughty and exact.
+Cry | For the Hoardlord! / Crush the beggars! / Not one coin! / Burn the thieves!
+Threat | You cannot afford this. / I have counted your days. / Thieves pay in full.
+## dragon-throne | woman
+Voice | A dragonkin noble in her thirties with a nasal, commanding voice, haughty and impatient.
+Cry | Remove them! / Know your worth! / By flame and gold! / Out of my sight!
+Threat | You are worth nothing. / I do hate cheap visitors. / Bow, or burn.
+## dragons | man
+Voice | A dragon's champion, a man in his thirties with a resonant, raspy voice, fierce and devoted.
+Cry | For the dragon! / Don't touch the gold! / Rise, fire! / Raaah!
+Threat | You woke the wrong dragon. / You smell like dinner. / The hoard stays here.
+## dragons | woman
+Voice | A dragon's huntress in her thirties with a hard-hitting, crisp voice, wild and proud.
+Cry | Fire from above! / Wings and flame! / Thieves! Thieves! / Char them!
+Threat | Nobody robs a dragon. / You will be ash. / Run. I like that.
+## eastern-empire | man
+Voice | A master of the imperial court in his fifties with a soft-spoken, crisp voice, calm and very polite.
+Cry | Forgive me! / With respect! / For the Empress! / Strike as one!
+Threat | How kind of you to come. / Please. Die quietly. / I regret this. Truly.
+## eastern-empire | woman
+Voice | A court sorceress in her thirties with a silky, mellow voice, graceful, clever and very polite.
+Cry | In her name! / Pardon me! / Now, gracefully! / Begin!
+Threat | What a pity. You seemed polite. / Your tea will go cold. / Allow me to end this.
+## elven-woods | man
+Voice | An elven warden, a man in his forties with an airy, resonant voice, quiet and cold.
+Cry | Leaves and steel! / Strike unseen! / For the Elder! / Silence them!
+Threat | The trees remember you. / You were loud. We heard. / Short lives. Shorter now.
+## elven-woods | woman
+Voice | An elven sword dancer in her thirties with a soft-spoken, ringing voice, graceful and distant.
+Cry | Fall like leaves! / Now, softly! / Strike true! / Root and thorn!
+Threat | You will not see the spring. / Be still. It is ending. / I have outlived better.
+## ensorcelled-thralls | man
+Voice | A man in his twenties under a spell with a monotone, airy voice, blank and far away.
+Cry | We obey. / Master commands. / Yes... master... / Must... fight...
+Threat | You cannot wake me. / Join us. It is quiet. / Master wants you too.
+## ensorcelled-thralls | woman
+Voice | A woman in her twenties under a spell with a monotone, soft-spoken voice, blank and dreamy.
+Cry | As you wish. / I must... obey... / For master. / Stop them. Stop them.
+Threat | I do not want to wake. / You will smile too. / There is only the voice.
+## fae | man
+Voice | A fairy lord, a man in his thirties with an animated, mellow voice, playful and cruel.
+Cry | Let's play! / Catch! / Ha ha! Dance! / Our rules!
+Threat | You broke a rule. / Shall we play for your name? / Laugh! It is funny.
+## fae | woman
+Voice | A fairy lady in her twenties with an airy, high voice, delighted and cruel.
+Cry | Dance for us! / Hee hee! Got you! / Pretty, pretty things! / Thorns!
+Threat | You may never go home. / Give me your name. / How long do mortals last?
+## greenskins | man
+Voice | A scratchy, high, nasty voice of an old goblin thief. Greedy and gleeful.
+Kept | voice_a94mbhaac9y2
+Cry | Bonk 'em! / Mine! All mine! / Stomp 'em flat! / Yaaaah!
+Threat | Your head looks loose. / Me boss here. Not you. / Nice boots. I take.
+## greenskins | woman
+Voice | An orc raider in her thirties with a full-voiced, raspy sound, loud, stupid and merry.
+Cry | Smash 'em! / Loot! Loot! / Get stuck in! / GRAAAH!
+Threat | Me biggest. Me boss. / I eat you last. / Gonna break you good.
+## inquisitors | man
+Voice | An inquisitor in his fifties with a commanding, textured voice, stern and certain.
+Cry | Burn the witch! / Heretics! / For the faith! / Purge them!
+Threat | Confess, and die clean. / I smell magic on you. / The fire will save you.
+## inquisitors | woman
+Voice | An inquisitor in her forties with a firm, crisp voice, severe and tireless.
+Cry | In holy fire! / No mercy for sinners! / Cast them down! / Purity!
+Threat | Nobody is innocent. / I have burned better people. / Kneel and be cleansed.
+## mermen | man
+Voice | A merman king in his forties with a rich, booming voice, slow to anger, proud as the sea.
+Cry | Drown them! / The tide rises! / Drag them under! / For the deep!
+Threat | The sea takes all. / You are far from shore. / Breathe while you can.
+## mermen | woman
+Voice | A mermaid queen in her thirties with a resonant, mellow voice, cold and queenly.
+Cry | Rise, waves! / Down with you! / To the depths! / Storm and salt!
+Threat | The deep is hungry. / Every wreck is mine. / Land folk sink so fast.
+## northern-jarldom | man
+Voice | A Viking axeman in his forties with a booming, firm voice, brave, blunt and honest.
+Cry | For the Jarl! / Shields up! / Steel! / To battle!
+Threat | Good. A real fight. / Today you die well. / Draw, or run.
+## northern-jarldom | woman
+Voice | A Viking shieldmaiden in her thirties with a ringing, husky voice, brave and blunt.
+Cry | With me! / Hold fast! / Axes! / Hraaah!
+Threat | I give my word: you fall. / I have fought worse than you. / Stand up straight and fight.
+## orc-horde | man
+Voice | A deep, booming, gravelly male voice of a massive orc warlord in his middle years.
+Kept | voice_odjad042jx3j
+Cry | For the Warchief! / Crush them! / Blood! / RAAAGH!
+Threat | You die here. / You kneel, or you bleed. / Strong gets all.
+## orc-horde | woman
+Voice | An orc warrior in her thirties with a deep, hard-hitting voice, crude and fearless.
+Cry | Break their bones! / Louder! Harder! / Crush the weak! / Hrrraaah!
+Threat | You fetch good price. / Show me you can fight. / I take heads. Yours next.
+## slavers | man
+Voice | A slaver in his forties with a smoky, drawling voice, cruel and at his ease.
+Cry | Nobody leaves! / Take them down! / Down, dog! / Into the pit!
+Threat | Everyone here is for sale. / You look strong. Good. / On your knees.
+## slavers | woman
+Voice | A slaver in her thirties with a crisp, smoky voice, cold and patient.
+Cry | Make them kneel! / Alive or dead! / Fight, or starve! / Bring them down!
+Threat | You will learn to obey. / I break everyone. / Nobody is coming for you.
+## soldiers | man
+Voice | An army captain in his thirties with a commanding, hard-hitting voice, disciplined and calm.
+Cry | Advance! / Hold the line! / At them! / Charge!
+Threat | Surrender. Last warning. / I have my orders. / You're outmatched. Stand down.
+## soldiers | woman
+Voice | An army captain in her thirties with a firm, full-voiced sound, disciplined and brisk.
+Cry | In formation! / Forward! / On my mark! Now! / Attack!
+Threat | Nothing personal, soldier. / Drop your weapons. / This ends by the book.
+## southern-isles | man
+Voice | A pirate captain in his forties with a rich, animated voice and a pirate's accent, loud and cheerful.
+Cry | Ahoy, ye dogs! / All hands, at 'em! / Arrr! Have at ye! / Board 'em!
+Threat | Ye picked the wrong captain. / Walk the plank, friend! / I'll drink to yer memory!
+## southern-isles | woman
+Voice | A pirate captain in her thirties with a husky, animated voice and a pirate's accent, bold and cheerful.
+Cry | Blades out, mateys! / Hoist the colours! / Hah! Come on, then! / Give 'em a broadside!
+Threat | Ye'll feed the sharks. / No quarter, sweetheart. / The tide's against ye.
+## tribesmen | man
+Voice | A tribal hunter in his thirties with a textured, full-voiced sound, wild and proud.
+Cry | Ancestors, see me! / Drive them out! / Hunt! / Ayah!
+Threat | Our dead watch you. / The spirits don't know you. / Leave your bones here.
+## tribesmen | woman
+Voice | A tribal shaman in her forties with a rich, textured voice, fierce and sure of her spirits.
+Cry | Spirits, strike! / For the tribe! / Show your teeth! / Hunt them down!
+Threat | The spirits want you gone. / I will wear your teeth. / Strangers die first.
+## vampires | man
+Voice | A vampire count in his fifties with a velvety, rich voice, elegant, bored and hungry.
+Cry | Fresh blood! / Feed! / Dinner is served! / Down, peasants!
+Threat | You may kneel before dying. / What a common little neck. / I have waited centuries.
+## vampires | woman
+Voice | A noblewoman in her thirties with a cut-glass upper-class British accent. Rich, musical, haughty and used to being obeyed.
+Kept | voice_15tcfsbslh3h
+Cry | How delicious! / Open their veins! / The night is ours! / Drink!
+Threat | Stay for supper. / I can hear your heart. / Eternity is boring. Amuse me.
+## western-kingdom | man
+Voice | A knight of the King in his forties with a resonant, firm voice, formal, gallant and proud.
+Cry | For the King! / On my honour! / Stand and fight! / By royal decree!
+Threat | Yield, by order of the King. / Draw your weapon, villain. / Your treason ends here.
+## western-kingdom | woman
+Voice | A lady knight in her thirties with a rich, ringing voice, formal, noble and proud.
+Cry | For crown and country! / Strike with honour! / Lions, to me! / Forward, for the King!
+Threat | I grant you one last prayer. / You offend the crown. / Bow to your betters.
+## wolfkin-tribes | man
+Voice | A wolfkin hunter in his forties with a husky, deep voice, hard, wary, a man of few words.
+Cry | Hunt. / Pack, with me! / Bite! / Awoooo!
+Threat | You are prey. / We smelled you coming. / The pack eats tonight.
+## wolfkin-tribes | woman
+Voice | A wolfkin hunter in her thirties with a husky, textured voice, hard and watchful, a woman of few words.
+Cry | Run them down! / Throats! / Circle them! / Rrrah!
+Threat | Nobody outruns the pack. / You bleed. Good. / One bite is enough.
+## ghosts | man
+Voice | The ghost of a man in his fifties with a whispery, airy voice, cold and sorrowful.
+Cry | Leave... us... / You... living... / Get out! / Cold... so cold...
+Threat | Join us. / I died here. So will you. / You cannot kill me twice.
+## ghosts | woman
+Voice | The ghost of a woman in her thirties with a whispery, thin voice, sad, then suddenly furious.
+Cry | Give it back! / Why... why?! / Come with me... / Aaaaah!
+Threat | You will never leave. / I still hear them scream. / Are you lonely, too?
+## zombies | man
+Voice | A zombie, a man in his forties with a crackly, slurred voice, slow, hungry and empty.
+Cry | Brains! / Meat! / Urrrgh... / Fresh... meat...
+Threat | You... smell... alive... / Die... then get up. / So... hungry...
+## zombies | woman
+Voice | A zombie, a woman in her thirties with a crackly, monotone voice, slow, hungry and empty.
+Cry | Warm... so warm... / Eat! / Hold... still... / Grrraaa...
+Threat | Be... like us... / My grave... is cold... / Everyone... comes back...
+## demon-beasts | man
+Voice | A huge horned demon, a man in his forties with a booming, smoky voice, bestial and full of hate.
+Cry | Flesh! / Kill! Kill! / Die! / RRAAAGH!
+Threat | Your soul is mine. / I am the end of you. / I smell fear.
+## demon-beasts | woman
+Voice | A huge horned demon, a woman in her forties with a deep, smoky voice, bestial and full of hate.
+Cry | Souls! / Devour them! / Into the fire! / GRAAH!
+Threat | I will swallow you whole. / Nothing of you will remain. / The Abyss is open.
+## imps | man
+Voice | An old imp, a man in his fifties with a nasal, fast-paced voice, spiteful and gleeful.
+Cry | Poke 'em! Poke 'em! / Bite their toes! / Nyah! / Hee hee hee!
+Threat | Boss is away. I'm boss! / Not so tall now, eh? / Gonna steal your eyebrows!
+## imps | woman
+Voice | An old imp, a woman in her fifties with a thin, animated voice, spiteful and gleeful.
+Cry | Scratch! Scratch! / Ha ha! Ugly! / Me first! / Eeyah!
+Threat | You're going to cry. / I know all your secrets! / Small? Who's small?!
+## brutes | man
+Voice | An ogre, a man in his forties with a deep, lumbering voice, huge, slow and stupid.
+Cry | Smash! / You! Flat! / Squash! / HRAAAGH!
+Threat | Little thing. Break easy. / No pass. Only squish. / You... in... my way.
+## brutes | woman
+Voice | An ogress, a woman in her forties with a booming, lumbering voice, huge, slow and cross.
+Cry | Crush! / Stand still! / Hungry! Hit! / GROOOAH!
+Threat | Me sit on you. / Crunchy little bones. / You make me angry.
