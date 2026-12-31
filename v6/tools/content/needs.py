@@ -47,10 +47,11 @@ def comforts():
 
 
 # Those of v6 that v5 has not: Relations.md part 10, Captives.md part 10, Retirement.md part 10.
-A_YEAR = sum(season['weeks'] for season in V5['params']['calendar']['seasons'])
+A_YEAR = 16  # D-1103 point 4030; v5's was 12
 NEW_MOODS = {
     'Taken prisoner': {'points': -50}, 'Recently converted': {'points': -50}, 'Came back from retirement': {'points': -50, 'weeks': 16},
-    'Expecting a child': {'points': 10, 'weeks': 16}, 'Our child is born': {'points': 10, 'weeks': A_YEAR}, 'Our child is one': {'points': 10, 'weeks': A_YEAR},
+    'Pregnant': {'points': 10}, 'My wife is pregnant': {'points': 3},
+    'Trying for a baby': {'points': 3}, 'Our child is born': {'points': 10, 'weeks': A_YEAR}, 'Our child is one': {'points': 10, 'weeks': A_YEAR},
     'Our child is home': {'points': 10, 'weeks': A_YEAR}, 'A birth in the company': {'points': 3, 'weeks': 4}, 'A child came home': {'points': 3, 'weeks': 4},
 }
 
@@ -67,7 +68,7 @@ def moods():
         add(mood['label'], mood['points'], mood['weeks'], mood.get('morale'))
     for name, mood in NEW_MOODS.items():
         add(name, **mood)
-    write_rows('needs/moods.json', rows, expect=40)
+    write_rows('needs/moods.json', rows, expect=42)
     write_words('needs/moods.json', words)
 
 
