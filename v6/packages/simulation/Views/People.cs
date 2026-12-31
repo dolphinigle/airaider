@@ -134,14 +134,14 @@ public static class PeopleShown
     {
         if (reading.LeavesBy(unit) is { } leaves) return new(leaves == Departure.Sold ? StampKind.Sold : StampKind.Leaves, Line.Of("people/leaves-this-week"), Weeks: null);
         if (reading.DutyOf(unit) is not { IsAway: true } duty) return null;
-        (StampKind kind, string why) = duty.Kind switch
+        (StampKind kind, Line why) = duty.Kind switch
         {
-            DutyKind.InLesson => (StampKind.Busy, "in-lesson"),
-            DutyKind.OnLoan => (StampKind.Away, "on-loan"),
-            DutyKind.Escaped => (StampKind.Away, "escaped"),
-            _ => (StampKind.Away, "on-quest"),
+            DutyKind.InLesson => (StampKind.Busy, Line.Of("people/in-lesson")),
+            DutyKind.OnLoan => (StampKind.Away, Line.Of("people/on-loan")),
+            DutyKind.Escaped => (StampKind.Away, Line.Of("people/escaped")),
+            _ => (StampKind.Away, Line.Of("people/on-quest")),
         };
-        return new(kind, Line.Of($"people/{why}"), duty.Until is { } until ? until - reading.Week() + 1 : null);
+        return new(kind, why, duty.Until is { } until ? until - reading.Week() + 1 : null);
     }
 
     private static CaptiveView Captive(Reading reading, Id<Unit> unit) => new((reading.ObedienceOf(unit) / reading.ObedienceNeeded(unit)).AsShare(), reading.IsTrained(unit),

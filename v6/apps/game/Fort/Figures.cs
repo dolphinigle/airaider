@@ -32,10 +32,24 @@ public sealed class Figures(Tables tables)
 
     public Pose Of(FigureView person)
     {
-        Sheet sheet = tables.Read<Sheet>($"marks/people/{person.Look}");
+        string look = DrawnAs(person.Look);
+        Sheet sheet = tables.Read<Sheet>($"marks/people/{look}");
         Marks marks = sheet.Poses[person.Pose];
         Rect2 box = new(marks.Box[0], marks.Box[1], marks.Box[2] - marks.Box[0], marks.Box[3] - marks.Box[1]);
-        return new($"figures/people/{person.Look}", box, new(.5f, marks.Low), sheet.PxPerCm) { Frame = FrameOf(marks, box.Size) };
+        return new($"figures/people/{look}", box, new(.5f, marks.Low), sheet.PxPerCm) { Frame = FrameOf(marks, box.Size) };
+    }
+
+    /// <summary>
+    /// Whose figure it is. Some have no sheet of their own yet (E-0763): they borrow that of somebody of the same people and gender, with the same skill if
+    /// there is one.
+    /// </summary>
+    public string DrawnAs(string look)
+    {
+        if (Has(look)) return look;
+        string kind = look[..look.LastIndexOf('-')], group = look[..look.IndexOf('/')];
+        return Enumerable.Range(1, 9).Select(number => $"{kind}-{number}").Append($"{group}/{(look.Contains("/thrall-") ? "thrall-" : "")}mining-1").First(Has);
+
+        bool Has(string one) => tables.Find<Sheet>($"marks/people/{one}") is not null;
     }
 
     private static Frame FrameOf(Marks marks, Vector2 size)

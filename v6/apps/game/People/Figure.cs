@@ -29,15 +29,17 @@ public sealed partial class Figure : Control
     /// <param name="feet">Where they stand.</param>
     public void Show(FigureView who, long number, float centimetre, Vector2 feet)
     {
-        Pose pose = new Figures(_kit.Tables).Of(who);
+        Figures figures = new(_kit.Tables);
+        Pose pose = figures.Of(who);
+        string look = figures.DrawnAs(who.Look);
         float scale = centimetre / pose.PerCentimetre;
         Vector2 at = feet - pose.Box.Size * pose.Feet * scale;
-        Loose? loose = who.Pose == Standing ? _kit.Tables.Find<Loose>($"marks/sway/people/{who.Look}") : null;
+        Loose? loose = who.Pose == Standing ? _kit.Tables.Find<Loose>($"marks/sway/people/{look}") : null;
         Piece[] pieces = loose?.Pieces ?? [];
         int used = 0;
         for (int i = 0; i < pieces.Length; i++) if (pieces[i].Behind) Add(i);
         // Where pieces sway by themselves, the body is a drawing of its own without them.
-        Next().Show(pieces.Length > 0 ? new($"sway/people/{who.Look}") : new(pose.Key, pose.Box), new(Vector2.Zero, pose.Box.Size), scale, at, Breath(pose, number));
+        Next().Show(pieces.Length > 0 ? new($"sway/people/{look}") : new(pose.Key, pose.Box), new(Vector2.Zero, pose.Box.Size), scale, at, Breath(pose, number));
         for (int i = 0; i < pieces.Length; i++) if (!pieces[i].Behind) Add(i);
         for (int i = used; i < _layers.Count; i++) _layers[i].Visible = false;
 
@@ -51,7 +53,7 @@ public sealed partial class Figure : Control
             material.SetShaderParameter("swing_seconds", piece.Seconds);
             material.SetShaderParameter("lag", piece.Lag);
             material.SetShaderParameter("swing_phase", number * 1.7f + i * 2.1f);
-            string key = $"sway/people/{who.Look}-{i + 1}";
+            string key = $"sway/people/{look}-{i + 1}";
             Next().Show(new(key) { Follows = key + "-move" }, new(piece.Box[0], piece.Box[1], piece.Box[2] - piece.Box[0], piece.Box[3] - piece.Box[1]), scale, at, material);
         }
 

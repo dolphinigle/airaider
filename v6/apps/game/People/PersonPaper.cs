@@ -53,6 +53,7 @@ internal abstract partial class PersonPaper : Pressable
         if (person == Person && sort == Sort && isPicked == IsPicked) return;
         (Person, Sort, IsPicked) = (person, sort, isPicked);
         _strip.Of = StripOf(person.Standing, person.Star);
+        Tip = person.Stamp is { } stamp ? new(stamp.Why) : null;
         Modulate = person.Lacks(sort) ? new(1, 1, 1, .5f) : Colors.White;
         if (Size.X > 0) Fill();
         QueueRedraw();
