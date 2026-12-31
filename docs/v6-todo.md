@@ -15,6 +15,7 @@ Left:
 | A3 | **The key art:** the one big picture of the game | once the game is playable (pt 3792) |
 | A4 | **The game's logo:** Fort Misfits | once the game is playable (pt 3792) |
 | A5 | **The Steam page's pictures,** made from the key art | once the game is playable (pt 3792) |
+| A9 | **How converting a captive looks:** before you start, how many weeks they will need, the two penalties (work, Morale or Terror) and which traits change each; afterwards the same on the unit's own page, with the weeks left. Both ways, merc and thrall | after C58 is accepted (pt 4095); changes the teaching screen, the captive's page and the unit's page in [concept-art.md](design/concept-art.md) |
 
 Not drawn, and nothing to draw: they follow an accepted screen (*Claude's reading*): "skip battle" (C11), the warning before building (C9), the switch for sharing art (C8), changing the flag later (the picker of the new company), the credits for music and fonts (a general dialog). A bedroom (C5) gets a picture once it is designed.
 
@@ -134,5 +135,5 @@ The game itself, from the accepted screens and rules. The designer's notes that 
 | C38 | **Players share the pictures they had made; the AI paints your fort** | pt 3742; FT-095, FT-120 |
 | C50 | **Older ideas:** long-lasting world events such as a war between factions; Enemy at the Gates; foes that aim past the front merc; quest mods that set the weather; a difficulty with a rarer Market | FT-041, FT-024, FT-026, FT-032, FT-100 |
 | C54 | **The weakest computer the Steam page promises** | after the game is built (pt 4030); working figure in [v6-media.md](design/v6-media.md) |
-| C58 | **A captive becomes a merc or a thrall in one week, then recovers** (half the work and a bad mood, wearing off) | proposed, waits for the designer, before v6 is built (pts 4088, 4089, 4091, 4093; E-0771) |
+| C58 | **A captive becomes a merc or a thrall in one week, then recovers** (half the work and a bad mood, wearing off) | proposed, waits for the designer, before v6 is built (pts 4088, 4089, 4091, 4093, 4094, 4096; E-0771) |
 | C59 | **Several events that make a converted captive's recovery longer or shorter** | **REMIND the designer once C58 is accepted** (pt 4089: "pls remind me") |

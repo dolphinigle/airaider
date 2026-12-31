@@ -25,10 +25,10 @@ By hand, on paper. The page: https://claude.ai/artifact/CRV1MJhBTWGo7SKmHt3WbJ, 
 
 ## Result
 
-On the page and in point 4091, with what is still Claude's. 54 goals in all, 202 points; three new ones (Changing sides, One of us, A new master), Introduction to thralls changed; "Give a thrall a job" taken out. All 13 captive and thrall goals stand on the page.
+On the page and in point 4091, with what is still Claude's. 54 goals in all, 202 points; three new ones (Changing sides, One of us, Thrall recovery), Introduction to thralls changed; "Give a thrall a job" taken out. All 13 captive and thrall goals stand on the page.
 
 ## Next
 
 **Once accepted, remind the designer of the events that make the recovery longer or shorter (v6-todo C59).**
 
-On the designer's yes: goals (E-0696 `paths.py`, then `doc.py`), three goal pictures and decorations (not proposed yet); Captives.md, Training.md, Needs.md, Work.md, Week.md, all-words.md, v6-rules.md, v6-screens.md, captives.md, mercs.md, events.md (conversion effect), epithets.md (Count to Ten), concept-art.md's note, balance.md; v6-todo C58 out.
+On the designer's yes: goals (E-0696 `paths.py`, then `doc.py`), three goal pictures and decorations (not proposed yet); Captives.md, Training.md, Needs.md, Work.md, Week.md, all-words.md, v6-rules.md, v6-screens.md, captives.md, mercs.md, events.md (conversion effect), epithets.md (Count to Ten, 10 weeks; the new one: names, event with four stories and pictures, decoration), the four stories of e5640 in E-0553 (folder 2's list), concept-art.md's note, balance.md; v6-todo C58 out.
