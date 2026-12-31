@@ -31,4 +31,4 @@ On the page and in point 4091, with what is still Claude's. 54 goals in all, 202
 
 **Once accepted, remind the designer of the events that make the recovery longer or shorter (v6-todo C59).**
 
-On the designer's yes: goals (E-0696 `paths.py`, then `doc.py`), three goal pictures and decorations (not proposed yet); Captives.md, Training.md, Needs.md, Work.md, Week.md, all-words.md, v6-rules.md, v6-screens.md, captives.md, mercs.md, events.md (conversion effect), epithets.md (Count to Ten), concept-art.md's note, balance.md; v6-todo C58 out.
+On the designer's yes: goals (E-0696 `paths.py`, then `doc.py`), three goal pictures and decorations (not proposed yet); Captives.md, Training.md, Needs.md, Work.md, Week.md, all-words.md, v6-rules.md, v6-screens.md, captives.md, mercs.md, events.md (conversion effect), epithets.md (Count to Ten, 10 weeks; the new one: names, event with four stories and pictures, decoration), the four stories of e5640 in E-0553 (folder 2's list), concept-art.md's note, balance.md; v6-todo C58 out.

@@ -99,8 +99,8 @@ tr.on{background:var(--mercbg)}td.col,th.col{font-weight:700;color:var(--ink)}tr
 
 <section class="band" id="ask"><div class="in"><h2>Still mine: fine, or change?</h2>
 <div class="ask">
-<div><h3>1. The goal names</h3><p><b>Changing sides</b> and <b>One of us</b> for mercs, <b>Introduction to thralls</b> and <b>Thrall recovery</b> for thralls.</p></div>
-<div><h3>2. Count to Ten: 20 weeks or less</h3><p>A 5★ now needs 16 weeks even with the best trainer, so 10 would only work with the right traits.</p></div>
+<div><h3>1. The new epithet</h3><p><b>Not Here to Make Friends:</b> a gregarious person, a 5★ captive to a thrall, 10 weeks or less. Count to Ten is already the merc one, so I made this the thrall one.</p><p>Others: <b>In a Hurry</b> (a patient person, also to a thrall), or <b>Made Up Their Mind</b> (a fickle person talks somebody into becoming a merc).</p></div>
+<div><h3>2. The goal names</h3><p><b>Changing sides</b> and <b>One of us</b> for mercs, <b>Introduction to thralls</b> and <b>Thrall recovery</b> for thralls.</p></div>
 </div></div></section>
 <script>
 {
@@ -152,7 +152,8 @@ $('chl').innerHTML=[
 ['Toggles','The toggles of the two buildings now also count in a week whose only lesson turns a captive into a thrall. Until now they rested then, since the work didn’t matter.'],
 ['No free bed or cell','The conversion can’t be started. Until now it could, and they waited in the building for a place.'],
 ['Thrall sent back, then turned again','It starts anew, with the new trainer’s weeks.'],
-['The epithet Count to Ten','A wrathful person converts a 5★ captive who needs 20 weeks or less to recover. That takes a level 19 trainer’s work, or less if the captive has helpful traits. Its line: “Wrathful. They stayed calm for a whole week.”'],
+['The epithet Count to Ten','A wrathful person converts a 5★ captive to a merc who needs 10 weeks or less to recover. The best trainer alone gets to 16 weeks, so it takes a captive who is easy to convert: Fickle, or both Humble and Cynical. Its four event stories say “for weeks” and get mended to one week.'],
+['A new epithet: Not Here to Make Friends','The same for thralls: a gregarious person converts a 5★ captive to a thrall who needs 10 weeks or less to recover. Easy captives here are Fickle or Humble. Gregarious is one of the six personalities without an epithet. It makes 107 epithets, and needs its written names, one event with four stories and pictures, and a decoration.'],
 ['Events','Any event that speeds up a conversion shortens the recovery instead. I check their stories for “weeks of talking”.'],
 ['Balance','With a level 6 trainer, a 2★ loses about 3 weeks of work, a 5★ about 20. It goes into the balance pass that is planned anyway.']
 ].map(c=>`<div class="ch"><b>${c[0]}</b><span>${c[1]}</span></div>`).join('');
