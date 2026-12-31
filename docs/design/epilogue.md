@@ -38,7 +38,7 @@
 |---|---|---|---|
 | **Greetings** | hello, in their own way; half the time the life's own, half the time a common one (4246) | each life: 1; and common ones: archetype, gender | 39,690 + 315 × 30 = 49,140 |
 | **What I do now** | the new job, the home, the zone, how it goes | archetype, top skill when they leave, that skill under 15 or 15 and more, gender | 315 × 21 × 2 × 3 versions = 39,690 |
-| **Memories of your fort** | 3 to 5 memories, Epic and rarer (4251) | archetype, kind of memory, gender | 315 × 44 *(Claude's count)* × 2 versions, 10 for joining = 30,240 |
+| **Memories of your fort** | 3 to 5 memories, Epic and rarer and a few others (4251, 4261) | archetype, kind of memory, gender | 315 × 44 *(Claude's count)* × 2 versions, 10 for joining = 30,240 |
 | **Farewell** | goodbye, in their own way, going with the new life (4246; no common ones) | each life: 1 | 39,690 |
 
 315 = 150 archetypes for both genders, 15 for one. **158,760 texts** (the versions: the designer, 4178), against 47,880 background stories.
@@ -46,7 +46,8 @@
 *Claude's proposals, wait for the designer:*
 
 - **44 kinds of memory, not 68** (E-0778 `letters.py`, `MEM`): only Uncommon and rarer, as on the page under the letter; not one's own leaving; not one's own coming back, since the second letter is the first one (4209); events and free text stand on that page only (the designer, 4252), since nothing true can be written ahead about a title. With the AI on they may be told.
-- **3 to 5 memories, Epic and rarer** (the designer, 4251). More than five: the five rarest, by chance among equals. Fewer than three: their next rarest, Rare and then Uncommon, up to three *(Claude's reading)*; that should seldom be needed, since more kinds are Epic (4260). *Test:* a merc with one Legendary, one Epic and four Rare tells the two and one of the Rare.
+- **3 to 5 memories, Epic and rarer** (the designer, 4251). More than five: the five rarest, by chance among equals. Fewer than three: their next rarest, Rare and then Uncommon, up to three *(Claude's reading)*; that should seldom be needed, since more kinds are Epic (4260).
+- **A few that are not Epic count as if they were, in the letter only** (the designer, 4261): `best-friends`; *Claude's choice:* `love`, `enemies`, `level-high`, `years`, `award`. Their rarity stays, so they stand after the Epic ones and go first when there are more than five. *Test:* a merc who joined (Legendary), gained a star (Epic), has a best friend (Uncommon) and made a first good (Rare) tells the first three.
 - **`years-20` takes the texts of `years`, `level-first-20` those of `level-first`** (4255, 4256): the same fact, only rarer.
 - **At most one memory of a kind in a letter;** the rarest stands first, the oldest first among equals (4251); each is a whole short paragraph that can stand beside any other.
 - **All versions are written together** (the designer, 4179): a writer who sees them side by side makes them differ. *Claude's:* one writer writes a whole archetype, his and hers: all jobs, all memories, then every greeting and farewell from the finished lives. The three versions of *What I do now* are three different jobs.

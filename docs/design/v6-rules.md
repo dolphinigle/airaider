@@ -179,7 +179,7 @@ The whole of it: [holiday-room.md](holiday-room.md), [mail-room.md](mail-room.md
 - **When the Mail Room is full, the player dismisses the merc for good or cuts contact with one of the retired.** (4156)
 - **Each has an epilogue: a new job, a new home and a letter, made once and kept for good.** With the AI on it writes it, else it is put together from what is written. (4171, 4209, 4223)
 - **Put together, a letter is a greeting, what they do now, 3 to 5 memories and a farewell. The farewell is always the one written for that very life; the greeting is that life's own or one of 30 common ones, by a coin.** (4246)
-- **The memories in a letter are the Epic and rarer ones, the rarest first: at least three, at most five. Of more than five the rarest, by chance among equals; to reach three their next rarest. With the AI off none is about an event.** (4251, 4252)
+- **The memories in a letter are the Epic and rarer ones, and best friends, love, sworn enemies, level 20 and up, every ten years and awards; the rarest first: at least three, at most five. Of more than five the rarest, by chance among equals; to reach three their next rarest. With the AI off none is about an event.** (4251, 4252, 4261)
 - **A letter may mention young people. Pictures, quests and everything else may not, except the pregnancy events.** (4232)
 - **Comments on somebody retiring or coming back are said by somebody close to them or a comrade who gets on with them, never by an enemy; the merc has words of their own too.** (4222, 4245)
 - **Retiring and coming back are the week's event, 3★. The queue waits; only a raid, debt collectors or an escape stand beside them.** (4214)
