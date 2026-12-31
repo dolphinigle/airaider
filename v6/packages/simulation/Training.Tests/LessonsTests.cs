@@ -259,11 +259,16 @@ public sealed class LessonsTests
             foreach (Key<Skill> skill in game.Now.SkillsOf(unit).Keys) game.Knows(unit, skill.Name, 1 + one % 10);
         }
         game.Now.MostToGain();
-        game.Do(change => change.Leave(game.Now.Here()[0], Departure.Dismissed));
-        long began = Stopwatch.GetTimestamp();
-        Assert.NotEmpty(game.Now.MostToGain());
+        // The best of three: a busy PC makes one of them slow, a slow answer all of them.
+        double best = Enumerable.Range(0, 3).Min(_ =>
+        {
+            game.Do(change => change.Leave(game.Now.Here()[0], Departure.Dismissed));
+            long began = Stopwatch.GetTimestamp();
+            Assert.NotEmpty(game.Now.MostToGain());
+            return Stopwatch.GetElapsedTime(began).TotalMilliseconds;
+        });
         // It takes about 70; ten times that was once the case.
-        Assert.InRange(Stopwatch.GetElapsedTime(began).TotalMilliseconds, 0, 400);
+        Assert.InRange(best, 0, 400);
     }
 
     [Theory]
