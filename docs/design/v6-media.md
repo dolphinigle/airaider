@@ -133,8 +133,11 @@ The build prints this table with every version and stops when a set grew by more
 | Normal and elite enemies without a splash; the Journal shows their figure | 2.2 GB | the painting of 3,456 enemies in the Journal. In play only bosses show theirs (D-1231) |
 | Two event versions in place of four | about 9 GB | the picture no longer fits who is in the story, and men or women alone can't be chosen (C27) |
 | The men-only and women-only pictures as a free extra download on Steam | about 9 GB, for those who don't take it | the same, until they take it |
-| WebP at quality 90 | not measured | against the rule of quality 95 |
+| WebP at quality 90 | events about 5 GB; every picture set above about 8 GB | against the rule of quality 95 (3726) |
+| WebP at quality 85 | events about 8.5 GB; every picture set above about 14.5 GB | the same; nobody has looked at it yet |
 | Half the music at home | 0.7 GB | repeats sooner |
+
+**Quality, measured 2 January 2027** (Pillow, method 4, 12 pictures by chance a set, against quality 95; the events from their PNGs, the rest from the WebP files we have): events 75% of the size at 90 and 59% at 85; people's splashes 79 and 60; enemies' splashes 78 and 58; quest rooms 81 and 63; curios and figures about 84 and 70. Likeness of 30 events by VMAF (the best it gives is 97.4): 96.5 at 90, 95.7 at 85, 95.0 at 80. AVIF as alike as WebP 80 to 85 takes about 41% of today's size, but its opening in Godot was not tried. The packer could do it, with the files of quality 95 kept as they are *(Claude's)*.
 
 ### What Steam wants
 
