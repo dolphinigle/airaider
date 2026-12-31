@@ -1,5 +1,8 @@
 <Project Sdk="Godot.NET.Sdk/4.8.0">
   <PropertyGroup>
+    <!-- Godot finds the solution, this file and the DLL by one name only: Misfits. With another it leaves the C# out of a build and only warns. -->
+    <AssemblyName>Misfits</AssemblyName>
+    <RootNamespace>Misfits.Game</RootNamespace>
     <EnableDynamicLoading>true</EnableDynamicLoading>
   </PropertyGroup>
   <ItemGroup>

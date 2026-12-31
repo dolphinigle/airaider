@@ -10,6 +10,7 @@
 | `content`, `tools/content` | the tables, and what brings and checks them |
 | `tools/analyzers` | our own rules for code: MF1001 no decimals, MF1002 no clock, file or foreign dice, MF1003 no hash table's order (all three in the rules of the game only); MF2001 and MF2002, a long file or function, ask for an answer but stop nothing |
 | `tools/check/refusals.sh` | faults put in on purpose, each of which must be refused |
+| `tools/release/release.sh` | builds the game for Windows and Linux and puts it up for the designer's other PC: [v6-play.md](../docs/v6-play.md) |
 
 How it is built: [v6-foundations.md](../docs/design/v6-foundations.md), [v6-build.md](../docs/design/v6-build.md); the tasks: [v6-work.md](../docs/design/v6-work.md). The [architecture decision](../docs/decisions/D-1230-v6-production-architecture-and-the-ubuntu-renderer-choice.md) says why Godot and C#.
 

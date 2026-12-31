@@ -117,7 +117,7 @@ None.
 |---|---|
 | `YearPage(year)` | From `Weeks`, `History` and `Year` of that year: six numbers, the awards, each week's stories by stars, the boxes |
 | `Awards(year)` | Part 10 |
-| `GoalsNow` | Unlocked, followed, each step done or not. A step is a **condition**; one that can be seen as things stand is worked out, and marked in `Steps` in Records' `Settle`, after the command or step that made it true: from then on it is done for good, also when the building is gone or a tier is lost. One that is a deed is marked when its fact is heard |
+| `GoalsNow` | Unlocked, followed, each step done or not. A step is a **condition**; one that can be seen as things stand is worked out, and marked in `Steps` in Records' `CloseUp`, after the command or step that made it true: from then on it is done for good, also when the building is gone or a tier is lost. One that is a deed is marked when its fact is heard |
 | `Graph` | the last ten rows of `Weeks` (2157) |
 | `RunningOut` | Goods empty within 3 weeks (`P.food.lowWeeks`) at the rate of the week that ended, from Stock's `Book`, and why |
 | `ComingUp(until which week)` | the paper asks for the next five weeks, the calendar for the rest of the year: what is known already: a season, a lesson's end, a request's last week, a raid's, a wedding |

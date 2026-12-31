@@ -1,0 +1,8 @@
+# The PC at home for the other PCs (docs/v6-play.md). release.sh puts it in its place and starts it.
+[Unit]
+Description=Fort Misfits: gives out the newest build in the home network
+[Service]
+ExecStart=/mnt/work/airaider/airaider-data/tools-v6/dotnet/dotnet /mnt/work/airaider/airaider-data/releases/program/Misfits.Home.dll serve /mnt/work/airaider/airaider-data/releases 8610
+Restart=on-failure
+[Install]
+WantedBy=default.target
