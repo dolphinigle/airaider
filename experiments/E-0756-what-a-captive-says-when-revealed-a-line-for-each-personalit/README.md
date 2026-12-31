@@ -26,6 +26,8 @@ Points 3847 and 3899: a captive says one line when revealed, keyed like a merc's
 
 - *Found in the first four dispositions:* lines blamed the leader's own people for the capture ("Your people broke every flask I had"), which is not known; the prompt and a check forbid it now.
 
+**Broken will is out of the game** (point 4044): its 92 lines are taken out; 29 dispositions, 2,668 lines.
+
 ## Verdict
 
 Done; used on the reveal and on Who stays.

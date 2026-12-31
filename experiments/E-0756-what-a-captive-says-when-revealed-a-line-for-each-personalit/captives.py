@@ -1,4 +1,4 @@
-"""What a captive says when revealed (point 3847): one line for each disposition a captive can have (30), main skill or fighting style (46) and gender, as a recruit's greeting.
+"""What a captive says when revealed (point 3847): one line for each disposition a captive can have (29), main skill or fighting style (46) and gender, as a recruit's greeting.
 python3 captives.py run     write -> code checks -> a fresh reader -> what failed again, until nothing fails; resumes (raw/lines.json)
 python3 captives.py final   lines.json {disposition: {skill: {man, woman}}}; voices.json the same with the kind of clip (Haiku)
 python3 captives.py show N  N at random"""
@@ -12,7 +12,7 @@ DOC = (H.parents[1] / 'docs/design/archetypes.md').read_text(); DOC = DOC[DOC.in
 def entry(n): return re.sub(r'\n\*\*Voice, h.*', '', re.search(rf'^### {re.escape(n)}\n(.*?)(?=^##|\Z)', DOC, re.S | re.M)[1]).strip()
 SKILL = dict(L.S['main'][1])  # 17 work skills and 29 fighting styles, a merc's keys
 SKILL['Spirit: Animal companion'] = 'Fights beside an animal of their own. Which animal is not known (a wolf, a hawk, a bear), so it is "my friend" or has no kind; nor whether it is here now.'
-KEYS = [(s, g) for g in ('man', 'woman') for s in SKILL]; assert len(DISP) == 30 and len(SKILL) == 46
+KEYS = [(s, g) for g in ('man', 'woman') for s in SKILL]; assert len(DISP) == 29 and len(SKILL) == 46
 MOMENT = """THE MOMENT. A cover is pulled off, and the leader of the company sees this captive for the first time, and the captive sees the leader. Seconds ago they were still hidden. They were taken by force; by whom, where and how is not known, so no line says that the leader or the leader's people did it. Nobody has told them what will become of them: they may be kept to work, sold, asked to join, or let go. They stand on their own feet, and they look angry for a moment before they speak. They say one thing to the leader. It is the captive's side of what a new recruit says at the gate: from it one hears who this is, and most often what they are good at."""
 SYSTEM = f"""You write the spoken lines of a finished fantasy game sold on Steam. The player leads a company of mercenaries who live in a fort. A line is shown in a small speech bubble over the speaker's head, alone, for a few seconds. The player hears the person in it, understands it at once and believes it.
 

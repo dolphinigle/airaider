@@ -131,6 +131,7 @@ For each permitted input, give its number and say exactly what to take from it (
 - **Medieval to musket**: no modern props or words (E-0206 rules 17-18).
 - **No readable writing** anywhere (squiggles at most); no religious cue in any look, mask or name (D-0823).
 - **No words, letters or numbers in a finished v6 picture** (pt 2804): the game sets them over it as live text, so that they can be translated. Draw signs, banners, plates and buttons blank ([ui-language.md](ui-language.md) principle 15).
+- **No Christian crosses in new pictures** (gravestones, spires, altars, robes, banners); say in the prompt what stands there instead. **Finished pictures are not searched or redrawn for it:** one is mended when the designer meets it in play (pts 4054, 4055: "while we dont want christian crosses, dont have to retroactively fix them").
 - **Never the word "slave"** in an image prompt (pt 245: refused); stacked sultry cues get refused (pt 314).
 
 ### Backgrounds, layout and size

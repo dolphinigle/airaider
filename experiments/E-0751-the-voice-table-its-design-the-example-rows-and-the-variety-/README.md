@@ -80,6 +80,8 @@ Not checked: how any of the new sets sounds. Page: tab "All texts" (`texts.py`).
 
 **The four dispositions of B37 first** (2026-12-31, 01:08; log `raw/voices/b37.log`): their texts were already written from the new personalities, read once more, nothing changed. Marked `first` in `state.json`. In the ten minutes `bulk.py` keeps asking after the day's limit, four new voices got through: Enduring him and her, Protector him, Still in charge her (200 clips, none at fault, $0.10). Still in charge him is the accepted one. Left: Protector her, Snitch him and her, first in the queue at the next run.
 
+**Broken will, Gagged defiant and Gagged obedient are out** (point 4044; 2026-12-31): out of `voices.txt`, `keywords.txt`, `sets/15.txt` and the queue (`state.json`, under `out`), and Broken will, her, out of the assets repo. 377 sets, 132 done.
+
 ## Next
 
 The rest of the voices, as Google lets them -> the page -> the designer hears -> the clips into the assets repo.

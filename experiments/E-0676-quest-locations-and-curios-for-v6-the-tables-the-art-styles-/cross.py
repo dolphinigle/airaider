@@ -1,10 +1,10 @@
-"""E-0676: Christian crosses in rooms and curios (they are out). Haiku looks at a whole picture and, when it names one, at that spot enlarged. cross.py N [SEED] : N by chance of the pictures whose text speaks of graves, towers, temples, towns; cross.py all SECONDS : all of those, goes on; raw/play/check/cross.json"""
+"""E-0676: Christian crosses in rooms and curios (they are out). Haiku looks at a whole picture and, when it names one, at that spot enlarged. cross.py N [SEED] : N by chance of the pictures whose text speaks of graves, towers, temples, towns; cross.py all SECONDS : all of those, goes on; raw/play/check/cross.json; WORDS=. before it: every picture, whatever its text"""
 import json, os, random, re, sys, time, tempfile, set1 as S, final as F
 from concurrent.futures import ThreadPoolExecutor as T
 from PIL import Image
 from look import ask
 from pic import PIC
-O = 'raw/play/check/cross.json'; W = r'grave|tomb|crypt|coffin|cemeter|church|chapel|cathedral|temple|monaster|abbey|nun|monk|priest|altar|shrine|holy|saint|angel|crusad|knight|tower|spire|steeple|castle|village|town|city|bell|cross|banner|ruin|gothic|vampire|undead|necro|catacomb'
+O = 'raw/play/check/cross.json'; W = os.environ.get('WORDS') or r'grave|tomb|crypt|coffin|cemeter|church|chapel|cathedral|temple|monaster|abbey|nun|monk|priest|altar|shrine|holy|saint|angel|crusad|knight|tower|spire|steeple|castle|village|town|city|bell|cross|banner|ruin|gothic|vampire|undead|necro|catacomb'
 def rows():
     R = {}
     for q in S.PK:

@@ -69,7 +69,7 @@ def put_in():  # called by finalize.py just before weights.py: the tags, and the
             if k: e['cruel'] = 'all' if k == len(e['cards']) else 'some'; n[e['cruel']] += 1; n['tagged stories'] += k
             N.append(e)
         open(p, 'w').writelines(json.dumps(e, ensure_ascii=False) + '\n' for e in N)
-    if n['stories out'] >= len(OUT): open('table/cruel/removed.jsonl', 'w').writelines(json.dumps(e, ensure_ascii=False) + '\n' for e in gone)
+    open('table/cruel/removed.jsonl', 'w').writelines(json.dumps(e, ensure_ascii=False) + '\n' for e in gone)
     print('cruelty:', dict(n))
 if __name__ == '__main__':
     m = sys.argv[1]; S = stories()

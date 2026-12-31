@@ -77,15 +77,15 @@ The check runs over the result of 1 to 3. *Mercenary company* replaces nothing t
 | Backgrounds → `units/backgrounds.json` | Units | 38 | `docs/design/backgrounds.md`; its source E-0710 `backgrounds/defs.txt` | md | | ready |
 | Archetypes, dispositions → `units/archetypes.json`, `units/dispositions.json` | Units | 165; 34 | `docs/design/archetypes-data.json` | json | keys; "ancient one" only for elves and dragonkin stays a field | ready |
 | Styles, abilities, their mods, passives, damage kinds → `units/attack/*.json`; the foes' own mods → `fight/foe-mods.json` | Units, which deals each person's attack; the foes' mods Fight *(Claude's)* | 29 styles; 29 abilities; 14 mods + the element, 5 passives; 6. Fight: 5 + 12 + 4 | `v5:data/foes.json` (`abilities`), `v5:fight/abilities.ts` (`FOE_RULES`), `v5:data/content.ts`, `P.foes`, `P.fight.counter`, `P.items.elite` | json, ts | rule and sizes joined into parts ([Fight.md](v6-modules/Fight.md) part 9); Chaos → Dark | ready |
-| Foe classes → `fight/archetypes.json` | Fight | 16 | `v5:data/foes.json` (`archetypes`) | json | | ready |
-| Enemy kinds → `fight/enemy-kinds.json` | Fight | 36 | resist and weak `docs/design/enemy-types.md`; leans `v5:data/foes.json` (`types`) | md, json | Unknown → Fae; the page wins over v5 where they differ | partly: the Fae's own leans |
+| Foe classes → `fight/archetypes.json` | Fight | 20 | `v5:data/foes.json` (`archetypes`), 16 | json | Witch → Witch / Shaman | partly: four new ones (B56) |
+| Enemy kinds → `fight/enemy-kinds.json` | Fight | 36 | resist and weak `docs/design/enemy-types.md`; leans `v5:data/foes.json` (`types`), the Fae's on the page | md, json | Unknown → Fae; the page wins over v5 where they differ | partly: the leans of the other 35 to the four new classes (B56) |
 | Battle items, items → `items/*.json` | Items | 22; 16 | `v5:data/battleItems.ts`; `v5:inventory/index.ts` (`FAMILIES`), `P.loot.itemLevel` | ts | what each does as effects | ready |
 | Relic effects, relics → `relics/effects.json`, `relics/relics.jsonl` | Relics | 66; 2,112 | E-0660 `table.json` | json | 24 of the 32 building effects have the tier 1 name (`mages-study`) → the building's key; `picture` keeps the old one | ready |
 | Rarities, loot rows, difficulties of loot → `finds/*.json` | Finds | 13; 20; 4 | `P.loot`, `P.tickets` | ts | `item:raise:best:3` → an effect | ready |
 | Quest difficulties, mixes, hazards → `quests/*.json` | Quests | 4; 7; 6 | `P.quest`, `P.foes`; `v5:quest/board.ts` (`MIXES`) | ts | | ready |
 | Places with rooms and curios → `quests/places.jsonl` | Quests | 360; 4,320; 4,680 | E-0676 `final/<place>.json`; map `docs/design/world-map.json` | json | part 3; "material" → relic; the artist's words left out | ready |
 | The map → `quests/map.json` | Quests: it must know in which land and country a place lies (its rule 7), and Factions, Events and NewGame, which read it too, stand above it *(Claude's)* | 9 kingdoms, 44 lands, 360 places | `docs/design/world-map.json` | json | "Pasture +10%, Farm −10%" → two bonuses; a place's number → its key | ready |
-| Land kinds → `factions/land-kinds.json` | Factions | 14 | bonuses: the lands' field `fort` in `docs/design/world-map.json`; weathers by season: E-0700 `lands.txt`, 13 rows | json, txt | | partly: weathers of the Wasteland |
+| Land kinds → `factions/land-kinds.json` | Factions | 14 | bonuses: the lands' field `fort` in `docs/design/world-map.json`; weathers by season: E-0700 `lands.txt`, 14 rows | json, txt | | ready |
 | What can lie on the quests → `quests/conditions.json` | Quests | 7 | [Quests.md](v6-modules/Quests.md) rule 7 | md | | ready |
 | Factions → `factions/factions.json` | Factions | 9 | `v5:data/factions.ts` with the changes in [Factions.md](v6-modules/Factions.md) part 9 | ts | Bandit, Thug → Outlaw; steps, decay, relations from `P.factions`, `v5:factions/relations.ts` | ready |
 | Trade, contracts, prestige, epithet counts, training | their owners | small | the `P.` tables named on their pages | ts | the ladder as 105 finished rows ([Prestige.md](v6-modules/Prestige.md)) | ready |
@@ -109,7 +109,7 @@ The check runs over the result of 1 to 3. *Mercenary company* replaces nothing t
 | Looks → `units/looks.jsonl` | Units | 6,511 (the 325 of E-0763 have no sprite sheet yet) | the list and pose lines: `raw:E-0737/people.json`; the rest of the row: E-0564 `tables/<race-gender>/rows/` (5,768) and E-0707 `tables/<race-gender>/rows/` (743); background E-0710 `backgrounds/map.json`; who gets it `docs/design/look-likes/likes.jsonl` (1,620 groups); sounds E-0758 `sounds/people.json` | json | joined by key; absolute paths and the artist's fields go; `map.json` has nine people who no longer exist | partly: 328 new; marks (B32) |
 | Enemies → `fight/enemies.jsonl` | Fight | 4,608 (36 × 128) | E-0654 `table/<kind>.json`; sounds E-0758 `sounds/enemies.json` | json | key `<kind>-<class>-<rank>-<letter>`; keep sex, who, member | partly: marks |
 | Envoys → `factions/envoys.json` | Factions | 72 | `assets:envoys/envoys.json`, `sprites.json`; sounds E-0758 `sounds/envoys.json` | json | | partly: marks, voices (B39) |
-| Voices → `units/voices.json` | Units | 133 of 377 sets, 50 clips each | `assets:voices/index.json` | json | "thrall: X" → the disposition's key | partly (B18, B37) |
+| Voices → `units/voices.json` | Units | 132 of 377 sets, 50 clips each | `assets:voices/index.json` | json | "thrall: X" → the disposition's key | partly (B18, B37) |
 | Sounds and ambiences → `sound/*.json` | the game | 174; 148; 463 recordings | E-0758 `list.json`, `pose-sounds.json`; `assets:sound/sounds.json` | json | a player's own look picks from them by name, so they are content | ready |
 | Particle kinds → `effects/kinds.json` | the game | 59 | `docs/design/particles.json` | json | the list `old` stays with the converters | ready |
 
@@ -119,11 +119,11 @@ All go to `text/en/`. "Files" = how many the kind is split into.
 
 | Kind | Owner | Texts | Where now | Files | State |
 |---|---|---|---|---|---|
-| Lines of mercs and thralls | Units | 552,465 (35 MB) | E-0684 `final/` 197 files | 197 | partly (B37) |
-| The face of each line | Units | the same order | E-0754 `final/` 195 files | with the lines | partly (B37) |
+| Lines of mercs and thralls | Units | 545,949 (35 MB) | E-0684 `final/` 196 files | 196 | ready |
+| The face of each line | Units | the same order | E-0754 `final/` 196 files | with the lines | ready |
 | Background stories | Units | 47,880 (9.4 MB) | E-0761 `final/<Background>.json` | 38 | ready |
 | Names of two archetypes | Units | 26,952 | E-0743 `names.json` | 1 | ready |
-| Captives' words at the reveal | Units | 2,760 | E-0756 `lines.json` | 1 | ready |
+| Captives' words at the reveal | Units | 2,668 | E-0756 `lines.json` | 1 | ready |
 | People's names | Units | 49,720; five made peoples by parts | `v5:data/names/human.json`, `generators.json` | 1 | ready |
 | Names of attacks | Units | 6,450 first, 83,988 second words | `v5:data/pools/move-modifiers.json`, `move-actions.json` | 1 | ready |
 | Names of foes and bosses | Fight | 35,572; 3,938; 3,600 | `v5:data/pools/foe-names.json`, `boss-names.json`, `boss-descriptors.json`; Fae E-0654 `names/fae.json` | 1 | ready: Unknown's lists give way to the Fae's |
@@ -275,7 +275,7 @@ Words: `"e0001-1": {"title": "A Fever He Never Had", "text": "{B}, a thrall, saw
 - The face stands beside its line, since E-0754 keeps them in the same order in other files; a wrong count stops the converter.
 - "orders/Hired | Kept in Who stays" → the moment's key `hired`; the words after the stroke are for the writer. **The moments are a kind of their own** (`units/moments.json`: key, when it is said), so no screen asks for a moment that has no lines.
 - **An archetype and a disposition can have the same name** (brainwashed, obsessive): two kinds, two keys; a disposition's file is `lines/thrall-obsessive.json`.
-- **Three dispositions are gone (point 4044): Broken will, Gagged defiant, Gagged obedient.** Lines (E-0684), captives' lines (E-0756), epithets' names (E-0714) and voices still hold them: take over only the 31 names of archetypes-data.json.
+- **Three dispositions are gone (point 4044): Broken will, Gagged defiant, Gagged obedient.** They are out of the lines (E-0684, E-0754), the captives' lines (E-0756), the epithets' names (E-0714) and the voices too, since 31 December.
 
 ### An epithet
 
@@ -380,8 +380,7 @@ Decorations' marks stay in the row, since people wrote them. The old field `type
 | Events' pictures | men only and women only (B25): a telling "both" gets two more pictures, not two more tellings | the check |
 | Looks | 328 new (246 mercs, 82 combat thralls; E-0763, table not yet accepted); then `tools/look-likes/likes.py update`, background, sounds, marks | 7 |
 | Marks | `raw:E-0737/data2` (3,599 of 6,222 today), enemies, envoys, curios; form B35 | the media tool |
-| Voices | 254 sets, 8 more for B37, envoys (B39), foes (B36), curios (B41) | 8 |
-| Lines | Protector, Snitch, Enduring, Still in charge (B37) | 9 |
+| Voices | 245 sets (3 of them B37), envoys (B39), foes (B36), curios (B41) | 8 |
 
 ## 6. The check before every build
 
@@ -414,9 +413,7 @@ Known and listed in [v6-todo.md](../v6-todo.md): B17, B18, B25, B32, B35, B36, B
 | 7 | **Goal p4** can't be finished before prestige tiers 22 to 25 exist | nobody: "A great name" stays as it is; its last steps can't be reached at Early Access (3845) | the check lets this one pass by name |
 | 8 | **Goal n2,** "Store enough food before winter": enough is nowhere measured | [Records.md](v6-modules/Records.md) | one number |
 | 9 | **The 41 special upgrades** (Medium quests, Strong lean, Do not drop, …) are names without data; what they do is in v5's code and on the modules' pages | the implementor | 41 rows by hand |
-| 10 | **The Fae's own leans** to the 16 classes; until then Unknown's | the enemies' maker | one row |
 | 11 | **1,548 tellings without a picture,** most of them small news and heartwarming rows; no list says which are meant to have none | the events' artist (folder 2) | a field `noPicture`, so that the check can tell |
 | 12 | **Sounds for the 721 second persons** of the curios: `sounds/curios.json` has only the 4,680 first ones | E-0758 | take the first one's, but for the cry |
 | 13 | **A look's row is spread over six places,** two of them only on this machine (`raw:E-0737/people.json`, `data2`) | converter 7, soon | lost disk = lost list. The finished file belongs in the repo now |
-| 14 | **The weathers of the Wasteland** round the fort: E-0700 `lands.txt` has the other 13 lands, and calls itself a draft | the writer of the lands | one row |
 | 15 | **No list of the screens' own words.** The moments at which somebody speaks are the groups and names in E-0684's files; which one is said when: [Quests.md](v6-modules/Quests.md) rule 34a, [Records.md](v6-modules/Records.md) | the implementor, with the screens | grows with them |

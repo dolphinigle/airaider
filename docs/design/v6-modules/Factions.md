@@ -120,7 +120,7 @@ The favour an Embassy tile makes is Work's ordinary output (2 favour a WP), rais
 | Own loot rows | two rows, below | `P.factions.lootRows` |
 | Relation kinds, 6 rows | kind, stance, name, what work it brings, favour shares | v5 `factions/relations.ts`, `P.factionDeals.stance` |
 | The map | read from Quests ([Quests.md](Quests.md) part 9), which stands below | |
-| Land kinds, 14 rows | which building +10%, which −10%; its weathers by season | the field `fort` there; `P.worldMap`; the weathers: E-0700 `lands.txt`, a draft without the Wasteland |
+| Land kinds, 14 rows | which building +10%, which −10%; its weathers by season | the field `fort` there; `P.worldMap`; the weathers: E-0700 `lands.txt`, 14 rows, a draft |
 | Blueprints, 18 rows | faction, people's search or T5 building | from the Factions rows |
 
 | Faction | People | Loot lean | Skills | Traits | Backgrounds | Goods of | T5 building |
