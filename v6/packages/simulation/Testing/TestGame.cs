@@ -17,14 +17,17 @@ public sealed class TestGame
 
     public TestGame(params IEnumerable<Module> modules) : this(new Rules(Content, [.. modules, new TryingModule()])) { }
 
-    private TestGame(Rules rules)
+    private TestGame(Rules rules, GameState? at = null)
     {
         _rules = rules;
-        Now = _rules.Read(_rules.Start(seed: 7));
+        Now = _rules.Read(at ?? _rules.Start(seed: 7));
     }
 
     /// <summary>A new game by the same rules. Reading all content takes far longer than a test.</summary>
     public TestGame Again() => new(_rules);
+
+    /// <summary>Another game that begins where this one is now. What was worked out here isn't known there.</summary>
+    public TestGame Copy() => new(_rules, State);
 
     /// <summary>The rows and numbers in it.</summary>
     public static ContentFiles Content => OwnContent.Value;
@@ -41,8 +44,13 @@ public sealed class TestGame
     /// <summary>The key of the reason why it can't be done, or nothing.</summary>
     public string? Refused(Command command) => Now.Refuse(command)?.Why.Key;
 
+    /// <summary>As it goes to the disk.</summary>
+    public byte[] Saved() => _rules.Save(State);
+
     /// <summary>Saves the game and goes on with what is loaded again.</summary>
-    public void SaveAndLoad() => Now = _rules.Read(_rules.Load(_rules.Save(_rules.Apply(Now, new Try(_ => { })).State)));
+    public void SaveAndLoad() => Now = _rules.Read(_rules.Load(Saved()));
+
+    private GameState State => _rules.Apply(Now, new Try(_ => { })).State;
 
     private static string FindFolder()
     {

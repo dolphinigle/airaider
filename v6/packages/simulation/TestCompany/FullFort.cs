@@ -1,0 +1,140 @@
+using System.Collections.Immutable;
+using Misfits.Core;
+using Misfits.Fort;
+using Misfits.Items;
+using Misfits.Modules;
+using Misfits.Needs;
+using Misfits.Relics;
+using Misfits.Stock;
+using Misfits.Testing;
+using Misfits.Units;
+using Misfits.Work;
+
+namespace Misfits.TestCompany;
+
+/// <summary>
+/// A company as big as the rules allow, made by a script, and one that is forty years old besides (docs/design/v6-build.md section 1). Whatever
+/// a screen or a week costs is measured here. A new system puts here what it has at its fullest.
+/// </summary>
+public static class FullFort
+{
+    public const int Mercs = 21, Thralls = 42, Retired = 100, Gone = 2_000;
+    private const int Tiles = 36, OnVacation = 4, Relics = 60, SpareRooms = 5, LowestSkill = 8, HighestSkill = 21, PlentyInStock = 5_000;
+
+    private static readonly Lazy<TestGame> Model = new(() => Fill(new([.. GameModules.All(), new AllHandsModule()])));
+    private static readonly Lazy<TestGame> OldModel = new(() => Age(Model.Value.Copy()));
+
+    public static TestGame New() => Model.Value.Copy();
+
+    /// <summary>The same company. Those who have left are the only difference, and nobody asks for them.</summary>
+    public static TestGame VeryOld() => OldModel.Value.Copy();
+
+    private static TestGame Fill(TestGame game)
+    {
+        game.Do(change => change.Found([Company.Dormitory, Company.WorkYard, new("gate"), new("war-room")]));
+        Stock(game, 100_000_000);
+        BuildAll(game);
+        PeopleCome(game);
+        Outfit(game);
+        SeatAll(game);
+        Stock(game, PlentyInStock);
+        return game;
+    }
+
+    private static void Stock(TestGame game, double much) => game.Hold([("gold", much), ("prestige", 100_000), .. game.Now.Defs<Good>().Select(good => (good.Key.Name, much))]);
+
+    private static void BuildAll(TestGame game)
+    {
+        foreach (BuildingKind building in game.Now.Defs<BuildingKind>().OrderBy(kind => kind.Stands != Stands.OnGround))
+        {
+            if (game.Now.Standing(building.Key) is null) game.Do(change => Build(change, building.Key));
+            while (game.Now.Refuse(new RaiseTier(building.Key)) is null) game.Must(new RaiseTier(building.Key));
+            if (building.HasTiles) game.Must(new BuyTiles([new(building.Key, Tiles)]));
+        }
+        // Some need another first.
+        for (bool isNew = true; isNew;)
+        {
+            isNew = false;
+            foreach (UpgradeKind upgrade in game.Now.Defs<UpgradeKind>())
+                if (game.Now.Upgrade(upgrade.Key) is null && game.Now.Refuse(new BuyUpgrade(upgrade.Key)) is null)
+                {
+                    game.Must(new BuyUpgrade(upgrade.Key));
+                    isNew = true;
+                }
+        }
+        foreach (Key<BuildingKind> housing in new[] { Company.Dormitory, Company.Prison })
+            for (int room = 0; room < SpareRooms * (housing == Company.Prison ? 2 : 1); room++) game.Do(change => Build(change, housing));
+        foreach (Decoration decoration in game.Now.Defs<Decoration>())
+        {
+            game.Do(change => change.Win(decoration.Key));
+            if (game.Now.FreeSpots(decoration.Key) is { Count: > 0 } free) game.Must(new PutUp(decoration.Key, free[0]));
+        }
+    }
+
+    /// <summary>Upstairs as long as it may, since what must be below has only that.</summary>
+    private static void Build(Change change, Key<BuildingKind> building)
+    {
+        BuildingKind kind = change.Now.Def(building);
+        Spot where = kind.Stands == Stands.OnGround ? change.Now.PlacesFor(building)[0]
+            : change.Now.Openable().OrderByDescending(place => place.Floor > Spot.Ground).First(place => place.Floor < Spot.Ground || kind.Stands == Stands.Anywhere);
+        change.Place(building, tier: 1, where);
+    }
+
+    private static void PeopleCome(TestGame game)
+    {
+        Id<Unit>[] all = [.. Enumerable.Range(0, Mercs + Thralls).Select(number => game.Joins(number < Mercs ? Standing.Merc : Standing.Thrall))];
+        game.Do(change =>
+        {
+            foreach (Id<Unit> unit in all)
+                change.Put(UnitState.Skills, unit, change.Now.SkillsOf(unit).ToImmutableSortedDictionary(skill => skill.Key, skill => skill.Value with { Level = LowestSkill + (unit.Number + skill.Key.Name.Length) % (HighestSkill - LowestSkill + 1) }));
+        });
+    }
+
+    private static void Outfit(TestGame game)
+    {
+        Seq<Id<Unit>> people = game.Now.Mercs().Concat(game.Now.Thralls()).ToSeq();
+        game.Do(change =>
+        {
+            for (int number = 0; number < Relics; number++) change.OpenRelic(change.MakeRelic(change.Dice("full fort", number), Star.Highest, Amount.Of(1), Line.Of("test/from")));
+            foreach (ItemKind item in change.Now.Defs<ItemKind>())
+                foreach (Star? star in item.Stars.Select(star => (Star?)star).DefaultIfEmpty(null))
+                    foreach (Key<Skill>? skill in item.NamesSkill == NamesSkill.Never ? [null] : change.Now.Defs<Skill>().Select(skill => (Key<Skill>?)skill.Key)) change.GiveItem(new(item.Key, star, skill));
+            foreach (Id<Unit> unit in people)
+                foreach (MoodKind mood in change.Now.Defs<MoodKind>().Take(3)) change.GiveMood(unit, mood.Key);
+        });
+        foreach ((Relic relic, Id<Unit> unit) in game.Now.Relics().Zip(people))
+            if (game.Now.Refuse(new GiveRelic(relic.Id, unit)) is null) game.Must(new GiveRelic(relic.Id, unit));
+    }
+
+    /// <summary>Every seat is taken by the best who is still free, as long as anybody is. A few mercs stay idle for the Holiday Room.</summary>
+    private static void SeatAll(TestGame game)
+    {
+        Seq<Id<Unit>> resting = game.Now.Mercs().Take(OnVacation).ToSeq();
+        foreach (Seat seat in game.Now.Defs<BuildingKind>().SelectMany(building => building.Jobs.Select(job => new Seat(building.Key, job.Name))).ToArray())
+            while (game.Now.FreeSeats(seat) > 0 && game.Now.Candidates(seat).FirstOrDefault(one => game.Now.SeatOf(one.Unit) is null && !resting.Contains(one.Unit)) is { } best)
+                game.Must(new GiveJob(best.Unit, seat));
+        foreach (Key<BuildingKind> building in game.Now.Buildings().Select(building => building.Kind).ToArray())
+        {
+            SetAuto auto = new(building, IsAuto: true);
+            if (game.Now.Refuse(auto) is null) game.Must(auto);
+        }
+    }
+
+    private static TestGame Age(TestGame game)
+    {
+        for (int leaver = 0; leaver < Gone + Retired; leaver++)
+        {
+            Id<Unit> unit = game.Joins(Standing.Merc);
+            if (leaver < Gone) game.Do(change => change.Leave(unit, Departure.Dismissed));
+            else game.Do(change => change.SetLeaving(unit, Departure.Retired));
+        }
+        game.Do(UnitsModule.LeaversGo);
+        return game;
+    }
+
+    /// <summary>Until Prestige and its rungs are built, the rest of the manpower comes from here.</summary>
+    public sealed class AllHandsModule : Module
+    {
+        public override void Add(Registry to) => to.Gives((_, stat) => stat.Name == WorkModule.Manpower.Name ? [new Bonus(Line.Of("test/all-hands"), new WholeGame()) { Plus = Amount.Of(Mercs + Thralls).Hundredths }] : []);
+    }
+}

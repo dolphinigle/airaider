@@ -1,0 +1,76 @@
+using Misfits.Core;
+using Misfits.Fort;
+using Misfits.TestCompany;
+using Misfits.Testing;
+using Misfits.Units;
+using Misfits.Vacation;
+using Misfits.Work;
+using Xunit;
+
+namespace Misfits.Week.Tests;
+
+/// <summary>
+/// What the biggest company costs. Measured in memory: that is the same number on every computer, however busy it is, and it grows with the work.
+/// The lag test measures the time.
+/// </summary>
+public sealed class FullFortTests
+{
+    private const double MostOfAWeek = 25, MostOfAClick = 1, MostOfASave = 1, MostOfAnOldSave = 4;
+
+    [Fact]
+    public void EverythingInItIsAtItsFullest()
+    {
+        TestGame game = FullFort.New();
+        Assert.Equal((FullFort.Mercs, FullFort.Thralls), (game.Now.Mercs().Count, game.Now.Thralls().Count));
+        Assert.Equal(4, game.Now.OnVacation().Count(guest => game.Now.Unit(guest.Unit).Standing == Standing.Merc));
+        Assert.All(game.Now.Defs<BuildingKind>(), building => Assert.Equal(building.HighestTier, game.Now.Standing(building.Key)?.Tier));
+        // There are more seats than people, and nobody for some of the rarest skills.
+        Assert.InRange(game.Now.WithoutJob().Count, 4, 10);
+        Assert.DoesNotContain(game.Now.Defs<UpgradeKind>(), upgrade => upgrade.Group != UpgradeGroup.Room && !game.Now.HasUpgrade(upgrade.Key));
+        Assert.Empty(game.Now.WithoutBed(Standing.Merc).Concat(game.Now.WithoutBed(Standing.Thrall)));
+    }
+
+    [Fact]
+    public void NothingInItCostsMuchAndNobodyWhoLeftCostsAnything()
+    {
+        TestGame full = FullFort.New(), old = FullFort.VeryOld();
+        // The first time everything is worked out once.
+        full.Must(new EndWeek());
+        old.Must(new EndWeek());
+        foreach ((double most, Action<TestGame> act) in new (double, Action<TestGame>)[]
+        {
+            (MostOfAWeek, game => game.Now.Forecast()),
+            (MostOfAWeek, game => game.Must(new EndWeek())),
+            (MostOfAClick, game => game.Now.Choices(game.Now.Mercs()[0])),
+            (MostOfAClick, game => game.Now.Candidates(Company.Cook)),
+            (MostOfAClick, game => game.Now.If(new TakeOffJob(game.Now.Mercs()[0]), after => after.Now.TurnOf(Company.Kitchen))),
+            (MostOfAClick, game => game.Must(new BuyTiles([new(Company.Kitchen, 1)]))),
+        })
+        {
+            double now = Megabytes(() => act(full)), then = Megabytes(() => act(old));
+            Assert.InRange(now, 0, most);
+            Assert.InRange(then, 0, now * 1.1 + 0.05);
+        }
+    }
+
+    [Fact]
+    public void TheSavesStaySmallAndLoadTheSameGame()
+    {
+        foreach ((TestGame game, double most) in new[] { (FullFort.New(), MostOfASave), (FullFort.VeryOld(), MostOfAnOldSave) })
+        {
+            byte[] saved = game.Saved();
+            Assert.InRange(saved.Length / 1e6, 0, most);
+            Forecast before = game.Now.Forecast();
+            game.SaveAndLoad();
+            Assert.Equal(before, game.Now.Forecast());
+            Assert.Equal(saved, game.Saved());
+        }
+    }
+
+    private static double Megabytes(Action act)
+    {
+        long before = GC.GetAllocatedBytesForCurrentThread();
+        act();
+        return (GC.GetAllocatedBytesForCurrentThread() - before) / 1e6;
+    }
+}

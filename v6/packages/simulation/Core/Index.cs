@@ -11,9 +11,12 @@ public sealed class Index<TKey, TRow> where TKey : notnull
     {
         _sorted = new(name, (reading, _) => new(rows(reading), by));
         Picks = new($"{name}, one pick", (reading, key) => reading.Get(_sorted).At(key));
+        HasAny = new($"{name}, any at all", (reading, _) => !reading.Get(_sorted).IsEmpty);
     }
 
     internal Derived<TKey, Seq<TRow>> Picks { get; }
+    /// <summary>Whoever would pick much, and mostly in vain, asks this first: one thing to look at again instead of many.</summary>
+    internal Derived<TheGame, bool> HasAny { get; }
 
     private sealed class Sorted
     {
@@ -28,6 +31,8 @@ public sealed class Index<TKey, TRow> where TKey : notnull
                 under.Add(row);
             }
         }
+
+        public bool IsEmpty => _rows.Count == 0;
 
         public Seq<TRow> At(TKey key) => _rows.TryGetValue(key, out List<TRow>? under) ? under.ToSeq() : Seq<TRow>.Empty;
     }

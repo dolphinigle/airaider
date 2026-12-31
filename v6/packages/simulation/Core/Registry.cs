@@ -36,6 +36,8 @@ public sealed class Registry
     internal List<Action<Change>> ClosersUp { get; } = [];
     internal List<Func<Reading, Stat, IEnumerable<Bonus>>> Givers { get; } = [];
     internal List<Func<Reading, Stat, Whom, IEnumerable<Bonus>>> GiversTo { get; } = [];
+    /// <summary>Of these kinds somebody may bring something along.</summary>
+    internal HashSet<Type> Bringers { get; } = [];
 
     public void Part(Part part)
     {
@@ -95,8 +97,11 @@ public sealed class Registry
     /// What everybody of a kind brings along: a unit's own traits. It is asked only for whom a number is worked out, so it costs nothing for
     /// all the others, however many there are. Its bonuses touch that one only.
     /// </summary>
-    public void GivesTo<TWhom>(Func<Reading, Stat, TWhom, IEnumerable<Bonus>> giver) where TWhom : Whom =>
+    public void GivesTo<TWhom>(Func<Reading, Stat, TWhom, IEnumerable<Bonus>> giver) where TWhom : Whom
+    {
+        Bringers.Add(typeof(TWhom));
         GiversTo.Add((reading, stat, whom) => whom is TWhom one ? giver(reading, stat, one) : []);
+    }
 
     public void Whom<T>() where T : Whom => Kind(typeof(T));
 

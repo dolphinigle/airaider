@@ -10,6 +10,9 @@
     <ProjectReference Include="../Units/Units.csproj" />
     <ProjectReference Include="../Fort/Fort.csproj" />
     <ProjectReference Include="../Work/Work.csproj" />
+    <ProjectReference Include="../Items/Items.csproj" />
+    <ProjectReference Include="../Relics/Relics.csproj" />
+    <ProjectReference Include="../Needs/Needs.csproj" />
     <ProjectReference Include="../Modules/Modules.csproj" />
     <ProjectReference Include="../Testing/Testing.csproj" />
   </ItemGroup>

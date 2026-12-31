@@ -123,6 +123,7 @@ public static class Bonuses
         where TSubject : notnull where TNumber : struct, IWhole<TNumber>
     {
         List<Bonus> all = [];
+        bool isGiven = reading.Get(stat.Bonuses.HasAny);
         foreach (Whom whom in stat.WhomsOf(reading, subject))
         {
             Add(whom, null);
@@ -132,8 +133,8 @@ public static class Bonuses
 
         void Add(Whom whom, string? of)
         {
-            all.AddRange(reading.At(stat.Bonuses, (whom, of)));
-            all.AddRange(stat.BroughtBy(reading, whom, of));
+            if (isGiven) all.AddRange(reading.At(stat.Bonuses, (whom, of)));
+            if (reading.Rules.All.Bringers.Contains(whom.GetType())) all.AddRange(stat.BroughtBy(reading, whom, of));
         }
     }
 }

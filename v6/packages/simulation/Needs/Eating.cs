@@ -29,7 +29,7 @@ public static class Eating
     internal static void Use(Change change)
     {
         Sharing sharing = change.Now.SharingOut(hasWorked: true);
-        TakeGoods(change, sharing);
+        foreach (Demand demand in sharing.Goods.Where(demand => demand.Wanted > Amount.Zero)) TakeGood(change, demand);
         Dictionary<Key<Good>, Demand> goods = sharing.Goods.ToDictionary(demand => demand.Good);
         ILookup<Id<Unit>, Basket> baskets = sharing.Baskets.ToLookup(basket => basket.Unit);
         Dictionary<Key<Need>, Amount> staff = change.Now.Defs<Need>().ToDictionary(need => need.Key, need => change.Now.StaffPoints(need.Key, hasWorked: true));
@@ -42,27 +42,21 @@ public static class Eating
         TellFirsts(change, sharing.Baskets, goods);
     }
 
-    private static void TakeGoods(Change change, Sharing sharing)
+    /// <summary>In the book each need stands by itself. It is split by running totals, so that the parts add up to what is taken.</summary>
+    private static void TakeGood(Change change, Demand demand)
     {
-        foreach (Demand demand in sharing.Goods)
+        if (demand.Cover < Share.All) change.Tell(new NeedShort(demand.Good, demand.Cover));
+        Amount free = change.Now.Free(Holdings.Of(demand.Good)), all = free < demand.Wanted ? free : demand.Wanted, taken = Amount.Zero, wanted = Amount.Zero;
+        Share whole = demand.For.Aggregate(Share.None, (sum, one) => sum + one.Takes), part = Share.None;
+        foreach (WantedFor one in demand.For)
         {
-            if (demand.Wanted == Amount.Zero) continue;
-            if (demand.Cover < Share.All) change.Tell(new NeedShort(demand.Good, demand.Cover));
-            Amount left = change.Now.Free(Holdings.Of(demand.Good)) is var free && free < demand.Wanted ? free : demand.Wanted, taken = Amount.Zero, all = left;
-            Share wanted = Share.None, whole = Share.None;
-            var needs = sharing.Baskets.Where(basket => !basket.IsFree).SelectMany(basket => basket.Portions.Where(portion => portion.Good == demand.Good).Select(portion => (basket.Need, Takes: portion.Takes * sharing.TakenOf(basket))))
-                .GroupBy(one => one.Need, one => one.Takes).OrderBy(need => need.Key.Order).Select(need => (Need: need.Key, People: need.Count(), Takes: need.Aggregate(Share.None, (sum, one) => sum + one))).ToSeq();
-            foreach (var need in needs) whole += need.Takes;
-            foreach (var need in needs)
-            {
-                // Split by running totals, so that the parts add up to what is taken.
-                wanted += need.Takes;
-                Amount upToHere = new(Rounding.Divide((Int128)all.Hundredths * wanted.Parts, whole.Parts)), wantedHere = new(Rounding.Divide((Int128)demand.Wanted.Hundredths * need.Takes.Parts, whole.Parts));
-                Amount now = upToHere - taken;
-                change.Use(demand.Good, now, now > wantedHere ? now : wantedHere, UsedBy(change.Now, need.Need, need.People));
-                taken = upToHere;
-            }
+            part += one.Takes;
+            (Amount takenThen, Amount wantedThen) = (Of(all), Of(demand.Wanted));
+            change.Use(demand.Good, takenThen - taken, wantedThen - wanted, UsedBy(change.Now, one.Need, one.People));
+            (taken, wanted) = (takenThen, wantedThen);
         }
+
+        Amount Of(Amount sum) => new(Rounding.Divide((Int128)sum.Hundredths * part.Parts, whole.Parts));
     }
 
     private static Line UsedBy(Reading reading, Need need, int people) => need.Whose == Standing.Merc
