@@ -1563,3 +1563,9 @@ The designer, 2026-12-29 (D-1103 point 3812): "(add todo to add this voice gener
 
 - **The designer:** "add a todo that player (avatar) can also get married and player can choose their partner (a button or something to try and flirt with them or something) and that player (avatar) character should NEVER be participating in a random lover or marriage event" (the whole text: D-1103 point 4001).
 - The design: [family.md](design/family.md), "The player's own marriage". To write: 45 wedding events, for the mercs and the player alike (point 4011). To build: with Relations in v6.
+
+## FT-183: Winning a captive over as a merc: a request of their own instead of a job (the designer, 2026-12-31)
+
+- **The designer** (D-1103 point 4085): "also add todo for v6 or later: changing how merc from captive works. right now its a boring leadership job. i think better to make them into personalized events, e.g with personalized request. for example some needs to be bribed goods, some needs to be bribed with work, etc. but yea after v6 is playable"
+- **Today:** a merc with Leadership works in the Exercise Yard until the bar is full ([captives.md](design/captives.md), "win over as a merc"; [Captives.md](design/v6-modules/Captives.md) `WinOver`). v6 is built with that first.
+- **When:** once v6 is playable. To design then: which kinds of request there are, who asks for what (their personality, past and people), what each costs against today's weeks of work, and the events' stories.
