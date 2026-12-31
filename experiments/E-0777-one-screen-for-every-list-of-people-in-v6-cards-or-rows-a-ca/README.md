@@ -31,6 +31,8 @@ Round 2, after point 4180. *Claude's, to be judged, where the designer did not s
 
 **Checks:** nothing leaves its card and no text lies on another; every button in `page.cjs` works. Haiku gave the likeness 4 to 6 of 10 before the paper became plain; the painting is to give the edges their real look.
 
+**Painted (point 4184, not yet accepted):** `raw/pics/roster-1.png` (149 s) and `captives-1.png` (137 s), 1672 × 941 on Codex; prompts in `prompts/`, layouts by `mock/ref.cjs`, drawn by `draw.sh`; the brief says the layout is only a layout and to make it pretty. The style picture was E-0776's `letters-2.png` for the Roster, `roster-1.png` for the captives. Haiku read every attribute and skill number of the six Roster cards as in the mock; the captives' names, prices, attributes and words too. Prettiness 7 and 8 of 10. Left out by the painter: the AWAY stamp on Urgosh. Small: trait icons, stars.
+
 ## Next
 
-1. The designer's look. 2. Only when the screens are right, ONE painting with the new kinds together, in the letters' hand (Codex is nearly used up). 3. Notes in concept-art.md for the Roster and the captive list.
+1. The designer's look at the two paintings. 2. When accepted: `docs/img/concept-art/screens/`, notes in concept-art.md for the Roster and the captive list, A14 out of v6-todo.
