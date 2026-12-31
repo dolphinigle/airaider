@@ -9,12 +9,12 @@ namespace Misfits.Game.Fort;
 /// </summary>
 internal sealed partial class FortPicture : Node2D
 {
-    private readonly List<Pass> _passes = [];
+    private readonly List<ISeen> _seen = [];
     private readonly Node2D _fort = new();
     private readonly LandPicture _land;
     private readonly SkyPicture _sky;
 
-    public FortPicture(PictureLoader pictures, Tables tables, FortDrawing drawing)
+    public FortPicture(PictureLoader pictures, Tables tables, FortDrawing drawing, Walks walks)
     {
         Layout = drawing.Layout;
         AddChild(_sky = new(pictures, tables, drawing.View.Season));
@@ -23,7 +23,8 @@ internal sealed partial class FortPicture : Node2D
         foreach (CanvasItem layer in drawing.Layers.Select(made => made(pictures)))
         {
             _fort.AddChild(layer);
-            if (layer is Pass pass) _passes.Add(pass);
+            if (layer is ISeen seen) _seen.Add(seen);
+            if (layer is FortPeople people) people.Live(walks);
         }
     }
 
@@ -38,6 +39,6 @@ internal sealed partial class FortPicture : Node2D
         _fort.Scale = new(camera.Scale, camera.Scale);
         _fort.Position = camera.OnPage(Vector2.Zero, page);
         Rect2 view = camera.View(page);
-        foreach (Pass pass in _passes) pass.Look(view, camera.Scale * sharpness);
+        foreach (ISeen layer in _seen) layer.Look(view, camera.Scale * sharpness);
     }
 }

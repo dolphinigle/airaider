@@ -30,6 +30,48 @@ internal sealed class KitTrial(Node on, KitTools kit, OpenThings open)
         await Tooltips();
         await SavingAndLoading();
         await PopupGoesBack();
+        await AGame();
+    }
+
+    /// <summary>A company is founded, plays some weeks with the board, is left, and is there again as it was.</summary>
+    private async Task AGame()
+    {
+        const int Weeks = 3, Longest = 1200;
+        string folder = Path.Combine(Path.GetTempPath(), "misfits-kit-game");
+        if (Directory.Exists(folder)) Directory.Delete(folder, recursive: true);
+        Saves saves = new(Path.Combine(folder, "saves"));
+        (Control ground, OpenGame game) = await Opened();
+        WoodenBoard board = (WoodenBoard)ground.FindChildren("*", owned: false).First(node => node is WoodenBoard);
+        for (int week = 1; week <= Weeks; week++)
+        {
+            await Click(Middle(board));
+            for (int frame = 0; frame < Longest && game.Week == week; frame++) await on.ToSignal(on.GetTree(), SceneTree.SignalName.ProcessFrame);
+            Must(game.Week == week + 1, "the board ends the week", game.Week);
+        }
+        Close();
+        (ground, game) = await Opened();
+        Must(game.Week == Weeks + 1, "the game goes on where it was left", game.Week);
+        Close();
+
+        async Task<(Control, OpenGame)> Opened()
+        {
+            Control under = new();
+            under.SetAnchorsPreset(Control.LayoutPreset.FullRect);
+            on.AddChild(under);
+            Toasts toasts = new();
+            under.AddChild(toasts);
+            OpenGame opened = new(kit, open, toasts, under, saves, folder);
+            under.AddChild(opened);
+            opened.GoOn();
+            await Settle();
+            return (under, opened);
+        }
+
+        void Close()
+        {
+            game.Leave();
+            ground.QueueFree();
+        }
     }
 
     private async Task Buttons()

@@ -2,6 +2,7 @@ using Godot;
 using Misfits.Core;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Pieces;
+using Misfits.Views;
 using Type = Misfits.Game.Kit.Type;
 
 namespace Misfits.Game.Fort.Page;
@@ -57,7 +58,6 @@ public sealed partial class FortPage : Screen<FortPageView>
         if (View.Bar != before?.Bar) _bar.Show(View.Bar);
         if (View.Menus != before?.Menus) _menu.Show(new(View.Menus));
         if (View.Goods != before?.Goods) _goods.Show(View.Goods);
-        if (View.Music != before?.Music) _music.Show(View.Music);
         OneByOne(before);
     }
 
@@ -66,11 +66,14 @@ public sealed partial class FortPage : Screen<FortPageView>
     {
         FortPageView now = View;
         if (now.Fort != before?.Fort && await _stage.Show(now.Fort)) _names.Show(_kit, View.Fort.Rooms);
-        if (now.Tray == before?.Tray) return;
+        if (now.People == before?.People) return;
         if (before is not null) await ToSignal(GetTree(), SceneTree.SignalName.ProcessFrame);
         // Always the newest: meanwhile there may be another one, which found nothing changed.
-        if (IsInstanceValid(this)) _tray.Show(View.Tray);
+        if (IsInstanceValid(this)) _tray.Show(new(View.People));
     }
+
+    /// <summary>The piece that begins, for its name on the page. Null: silence.</summary>
+    public void Plays(MusicView? music) => _music.Show(music);
 
     /// <summary>For pictures and tests: the camera on one place.</summary>
     internal FortStage Stage => _stage;
@@ -156,3 +159,6 @@ public sealed partial class FortPage : Screen<FortPageView>
         }
     }
 }
+
+/// <summary>The piece of music one hears.</summary>
+public sealed record MusicView(string Title, string Artist);

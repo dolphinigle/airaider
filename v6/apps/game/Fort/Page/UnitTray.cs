@@ -2,29 +2,24 @@ using Godot;
 using Misfits.Core;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Pieces;
+using Misfits.Game.People;
+using Misfits.Views;
 
 namespace Misfits.Game.Fort.Page;
 
 /// <summary>The people as cards along the bottom, in one row or two, with the filters and the sort at its left (points 2071, 2074, 2077).</summary>
-public sealed partial class UnitTray(KitTools kit, Action<CardView> shows) : Screen<TrayView>
+public sealed partial class UnitTray(KitTools kit, Action<PersonView> shows) : Screen<Shown<PersonView>>
 {
     private const float FiltersWide = 128, Between = 4, FilterSide = 40, FilterStep = 47, SortHigh = 34, MoreWide = 30;
-    private static readonly Filter[] All =
-    [
-        new(0, "what-a-unit-is-or-does/merc", "fort-page/filter/mercs", card => !card.IsThrall), new(0, "what-a-unit-is-or-does/thrall", "fort-page/filter/thralls", card => card.IsThrall),
-        new(1, "what-a-unit-is-or-does/idle", "fort-page/filter/idle", card => card.IsIdle), new(1, "what-a-unit-is-or-does/hurt", "fort-page/filter/hurt", card => card.IsHurt),
-        new(2, "skills-and-attributes/melee", "fort-page/filter/melee", card => card.Best == Knack.Melee), new(2, "skills-and-attributes/ranged", "fort-page/filter/ranged", card => card.Best == Knack.Ranged),
-        new(2, "skills-and-attributes/magic", "fort-page/filter/magic", card => card.Best == Knack.Magic), new(2, "skills-and-attributes/crafting", "fort-page/filter/crafts", card => card.Best == Knack.Crafts),
-    ];
+    private static readonly PersonFilter[] All =
+        [PersonFilter.Mercs, PersonFilter.Thralls, PersonFilter.Idle, PersonFilter.Hurt, PersonFilter.Melee, PersonFilter.Ranged, PersonFilter.Magic, PersonFilter.Spirit];
 
-    private readonly HashSet<Filter> _on = [];
     private readonly List<Laid> _cards = [];
+    private PickedBy _by = PickedBy.Everybody;
+    private Control? _menu;
     private int _rows = 2, _first;
 
-    private sealed record Laid(string Sort, CardView View, UnitCard Card);
-
-    /// <param name="Group">Filters of one group are alternatives.</param>
-    private sealed record Filter(int Group, string Icon, string Name, Func<CardView, bool> Passes);
+    private sealed record Laid(SortBy Sort, PersonView View, UnitCard Card);
 
     /// <summary>It is higher or lower now, or away.</summary>
     public event Action? HeightChanged;
@@ -38,7 +33,7 @@ public sealed partial class UnitTray(KitTools kit, Action<CardView> shows) : Scr
         Resized += Fill;
     }
 
-    protected override void Lay(TrayView? before) => Fill();
+    protected override void Lay(Shown<PersonView>? before) => Fill();
 
     private void Fill()
     {
@@ -46,6 +41,7 @@ public sealed partial class UnitTray(KitTools kit, Action<CardView> shows) : Scr
         // Cards that stay the same are only put elsewhere: making them is most of the work.
         List<Laid> before = [.. _cards];
         _cards.Clear();
+        _menu = null;
         foreach (Node old in GetChildren().Where(child => child is not UnitCard)) old.QueueFree();
         if (Size.X > 0) Fill(before);
         foreach (Laid gone in before) gone.Card.QueueFree();
@@ -53,20 +49,20 @@ public sealed partial class UnitTray(KitTools kit, Action<CardView> shows) : Scr
 
     private void Fill(List<Laid> before)
     {
-        AddChild(new SortPlate(kit, View) { Position = new(FiltersWide, Size.Y - High) });
+        AddChild(new SortPlate(kit, _by.Sort, View.All.Count, OpenOrders) { Position = new(FiltersWide, Size.Y - High) });
         Filters();
         if (_rows == 0) return;
 
         float wide = Size.X - FiltersWide - 2 * MoreWide;
         int inRow = Math.Max(1, (int)((wide + Between) / (UnitCard.Whole.X + Between))), all = inRow * _rows;
-        Seq<CardView> cards = Passing();
+        Seq<PersonView> cards = Passing();
         _first = Math.Clamp(_first, 0, Math.Max(0, cards.Count - all));
         for (int at = 0; at < all && _first + at < cards.Count; at++)
         {
-            CardView card = cards[_first + at];
+            PersonView card = cards[_first + at];
             Vector2 where = new(at % inRow * (UnitCard.Whole.X + Between), at / inRow * (UnitCard.Whole.Y + Between));
-            int kept = before.FindIndex(laid => laid.Sort == View.Sort && laid.View == card);
-            Laid laid = kept >= 0 ? before[kept] : new(View.Sort, card, new(kit, View.Sort, card, () => shows(card)));
+            int kept = before.FindIndex(laid => laid.Sort == _by.Sort && laid.View == card);
+            Laid laid = kept >= 0 ? before[kept] : new(_by.Sort, card, new(kit, _by.Sort, card, () => shows(card)));
             if (kept >= 0) before.RemoveAt(kept);
             else AddChild(laid.Card);
             laid.Card.Position = where + new Vector2(FiltersWide, Size.Y - High + SortHigh + 4);
@@ -89,19 +85,38 @@ public sealed partial class UnitTray(KitTools kit, Action<CardView> shows) : Scr
         float top = Size.Y - High + 2;
         AddChild(new RowsButton(kit, _rows, Lower) { Position = new(24, top), Size = new(2 * FilterStep - 6, 30) });
         // Two columns; with one row of cards there is room for four of them only.
-        IEnumerable<Filter> shown = _rows == 0 ? [] : _rows == 1 ? All.Take(4) : All;
-        foreach ((int at, Filter filter) in shown.Index())
-            AddChild(new RoundButton(kit, filter.Icon, Line.Of(filter.Name), FilterSide, () => Switch(filter)) { Position = new(24 + at % 2 * FilterStep, top + 42 + at / 2 * FilterStep), IsOn = _on.Contains(filter) });
+        IEnumerable<PersonFilter> shown = _rows == 0 ? [] : _rows == 1 ? All.Take(4) : All;
+        foreach ((int at, PersonFilter filter) in shown.Index())
+            AddChild(new RoundButton(kit, Choices.SignOf(filter), Choices.NameOf(filter), FilterSide, () => Switch(filter)) { Position = new(24 + at % 2 * FilterStep, top + 42 + at / 2 * FilterStep), IsOn = _by.Filters.Contains(filter) });
     }
 
-    /// <summary>Of each group those that are on are shown; a group with none on lets everybody pass.</summary>
-    private Seq<CardView> Passing() => View.Cards.Where(card => _on.GroupBy(filter => filter.Group).All(group => group.Any(filter => filter.Passes(card)))).ToSeq();
+    private Seq<PersonView> Passing() => View.All.By(_by);
 
-    private void Switch(Filter filter)
+    private void Switch(PersonFilter filter) => Pick(_by.Turned(filter));
+
+    private void Pick(PickedBy by)
     {
-        if (!_on.Remove(filter)) _on.Add(filter);
-        _first = 0;
+        (_by, _first) = (by, 0);
         Fill();
+    }
+
+    /// <summary>What the cards can be sorted by, in a menu over them.</summary>
+    private void OpenOrders()
+    {
+        if (_menu is not null)
+        {
+            Close();
+            return;
+        }
+        Control over = new() { Position = new(FiltersWide, 0), Size = new(Size.X - FiltersWide, Size.Y - High - 6), MouseFilter = MouseFilterEnum.Ignore };
+        AddChild(_menu = over);
+        Choices.Open(over, Choices.Orders(View.All).Select(order => new Toggle(kit, Choices.SignOf(order), Choices.NameOf(order), () => { Close(); Pick(_by with { Sort = order }); }) { HasName = true, IsOn = order == _by.Sort, SizeFlagsHorizontal = SizeFlags.ExpandFill }), Close, isBelow: true);
+
+        void Close()
+        {
+            _menu?.QueueFree();
+            _menu = null;
+        }
     }
 
     /// <summary>Two rows, one, none, and two again.</summary>
@@ -113,24 +128,28 @@ public sealed partial class UnitTray(KitTools kit, Action<CardView> shows) : Scr
     }
 }
 
-/// <summary>What the cards are sorted by, and how many people there are.</summary>
-internal sealed partial class SortPlate : Control
+/// <summary>What the cards are sorted by, and how many people there are; pressed, it offers the other orders.</summary>
+internal sealed partial class SortPlate : Pressable
 {
-    public SortPlate(KitTools kit, TrayView tray)
+    public SortPlate(KitTools kit, SortBy sort, int all, Action does) : base(kit, does)
     {
-        MouseFilter = MouseFilterEnum.Ignore;
+        Tip = new(Line.Of("people/sort"));
         HBoxContainer row = new() { Position = new(10, 1), MouseFilter = MouseFilterEnum.Ignore };
         row.AddThemeConstantOverride("separation", 7);
-        row.AddChild(new Icon(kit, "skills-and-attributes/" + tray.Sort, tray.SortName) { CustomMinimumSize = new(27, 27) });
-        row.AddChild(new Words(kit, tray.SortName, TextSize.Small, Weight.Bold) { Ink = Colours.OnDark });
-        row.AddChild(new Icon(kit, "menus-and-layers/roster", Line.Of("fort-page/people")) { CustomMinimumSize = new(27, 27) });
-        row.AddChild(new Words(Numbers.Rounded(Amount.Of(tray.Of)), TextSize.Plain, Weight.Heavy) { Ink = Colours.OnDark });
+        row.AddChild(new Icon(kit, Choices.SignOf(sort), null) { CustomMinimumSize = new(27, 27) });
+        row.AddChild(new Words(kit, Choices.NameOf(sort), TextSize.Small, Weight.Bold) { Ink = Colours.OnDark });
+        row.AddChild(new Icon(kit, "menus-and-layers/roster", null) { CustomMinimumSize = new(27, 27) });
+        row.AddChild(new Words(Numbers.Rounded(Amount.Of(all)), TextSize.Plain, Weight.Heavy) { Ink = Colours.OnDark });
         AddChild(row);
         Size = row.GetCombinedMinimumSize() + new Vector2(20, 0);
-        Size = Size with { Y = 32 };
+        CustomMinimumSize = Size = Size with { Y = 32 };
     }
 
-    public override void _Draw() => Plates.Draw(this, new(Vector2.Zero, Size), isLit: false);
+    public override void _Draw()
+    {
+        Plates.Draw(this, new(Vector2.Zero, Size), State is PressState.Under or PressState.Pressed);
+        DrawFocus(new(Vector2.Zero, Size));
+    }
 }
 
 /// <summary>Fewer rows of cards, or all of them again.</summary>

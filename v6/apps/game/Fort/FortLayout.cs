@@ -1,5 +1,7 @@
 using Godot;
+using Misfits.Fort;
 using Misfits.Game.Pictures;
+using Misfits.Views;
 
 namespace Misfits.Game.Fort;
 
@@ -18,30 +20,30 @@ public sealed partial class FortLayout
 
     private readonly List<FortItem> _items = [];
     private readonly List<FortRoom> _rooms = [];
+    private readonly List<FortPerson> _people = [], _free = [];
+    private readonly List<FortItem> _things = [], _wallThings = [];
     private readonly List<FortLight> _lamps = [], _windows = [];
     private readonly List<FlagPlace> _flags = [];
-    private readonly List<FortPerson> _walkers = [];
     private readonly FortView _view;
     private readonly DecorationSizes _decorations;
     private readonly FortPieces _pieces;
     private readonly Outline _outline;
     private readonly IReadOnlyList<Roof> _roofs;
-    private readonly IReadOnlyList<(int Storey, int Wall)> _stairs;
-    private readonly IReadOnlySet<Place> _cloths;
+    private readonly IReadOnlyList<Flight> _stairs;
+    private readonly IReadOnlySet<Spot> _cloths;
 
     public FortLayout(FortView view, Tables tables)
     {
         RoomPictures pictures = new(tables);
         Figures figures = new(tables);
         _decorations = new(tables);
-        (_view, _pieces, _outline) = (view, new(tables, view.GateTier, view.HasSnow), new(view.Rooms.Select(room => room.Place)));
-        (_roofs, _stairs) = (Roofs.Of(_outline, _pieces), [.. _outline.Stairs()]);
+        (_view, _pieces, _outline) = (view, new(tables, view.GateTier, view.HasSnow), new(view.Rooms));
+        (_roofs, _stairs) = (Roofs.Of(_outline, _pieces), [.. view.Stairs.Select(stair => new Flight(stair.Floor, stair.Along.Hundredths / 100f))]);
         _cloths = Cloths();
         foreach (RoomView room in view.Rooms) Room(room, pictures, figures);
-        foreach (WalkerView walker in view.Walkers) Walker(walker, figures);
         foreach (int storey in _outline.Storeys) Front(storey);
         foreach (Roof roof in _roofs.OrderBy(roof => roof.Storey).ThenBy(roof => roof.IsCrown)) RoofOn(roof);
-        foreach ((int storey, int wall) in _stairs) Stair(storey, wall);
+        foreach (Flight stair in _stairs) Stair(stair);
         Yard();
         // Those of one depth keep the order they were put in.
         Items = [.. _items.OrderBy(item => item.Band).ThenBy(item => item.Depth)];
@@ -50,7 +52,15 @@ public sealed partial class FortLayout
     /// <summary>All pieces but the rooms' own, in the order they are drawn.</summary>
     public IReadOnlyList<FortItem> Items { get; }
     public IReadOnlyList<FortRoom> Rooms => _rooms;
-    public IReadOnlyList<FortPerson> Walkers => _walkers;
+    /// <summary>Everybody at their place. What they do there, and who leaves it for a moment, is <see cref="FortPeople"/>'s.</summary>
+    public IReadOnlyList<FortPerson> People => _people;
+    /// <summary>Places in the rooms where nobody belongs: somebody who comes by can stand there.</summary>
+    public IReadOnlyList<FortPerson> FreePlaces => _free;
+    public Outline Outline => _outline;
+    /// <summary>The decorations in the rooms, and those before a wall.</summary>
+    public IReadOnlyList<FortItem> Things => _things;
+    public IReadOnlyList<FortItem> WallThings => _wallThings;
+    public IReadOnlyList<Flight> Stairs => _stairs;
     public IReadOnlyList<FortLight> Lamps => _lamps;
     public IReadOnlyList<FortLight> Windows => _windows;
     public IReadOnlyList<FlagPlace> Flags => _flags;
@@ -61,9 +71,9 @@ public sealed partial class FortLayout
     /// <summary>Everything that is built, with its roofs.</summary>
     public Rect2 Bounds { get => field == default ? field = Built() : field; }
 
-    private Rect2 Built() => _items.Where(item => item.Band == Band.Front).Select(item => item.Seen).Aggregate((all, one) => all.Merge(one));
+    private Rect2 Built() => _items.Where(item => item.Band is Band.Front or Band.Walks).Select(item => item.Seen).Aggregate((all, one) => all.Merge(one));
 
-    private static float FloorOf(int storey) => -storey * Storey;
+    internal static float FloorOf(int storey) => -storey * Storey;
 
     private void Put(Band band, string name, Vector2 at, Shape shape, float depth = 0)
     {

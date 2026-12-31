@@ -10,6 +10,8 @@ public sealed class Saves(string folder)
 {
     /// <summary>1288, 4149: so many starts of a week stay.</summary>
     public const int WeekStartsKept = 3;
+
+    public string Folder => folder;
     private const string Ending = ".save", Now = "now", Week = "week-", Own = "own-";
 
     /// <summary>All saves, the newest first.</summary>

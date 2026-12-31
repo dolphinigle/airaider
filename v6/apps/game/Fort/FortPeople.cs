@@ -1,0 +1,119 @@
+using Godot;
+using Misfits.Game.People;
+using Misfits.Game.Pictures;
+using Misfits.Views;
+
+namespace Misfits.Game.Fort;
+
+/// <summary>
+/// Everybody in the fort, alive: in the rooms, and on their way before the walls. Only whom the camera sees costs anything, and of them only a change of
+/// pose; the breath is the graphics card's.
+/// </summary>
+internal sealed partial class FortPeople : Node2D, ISeen
+{
+    private readonly FortLayout _layout;
+    private readonly List<Dweller> _all = [];
+    private readonly Layer _here = new(), _away = new();
+    private Walks? _walks;
+    private double _time;
+
+    public FortPeople(PictureLoader pictures, Figures figures, FortLayout layout)
+    {
+        _layout = layout;
+        AddChild(_here);
+        foreach (FortPerson person in layout.People)
+        {
+            Dweller dweller = new(pictures, figures, person);
+            _all.Add(dweller);
+            _here.Take(dweller);
+        }
+    }
+
+    /// <summary>Whoever is on their way: a layer of its own, between the walls and the railings.</summary>
+    public CanvasItem OnTheWay => _away;
+
+    public void Live(Walks walks)
+    {
+        _walks = walks;
+        walks.Settle(_layout);
+        _Process(0);
+    }
+
+    public void Look(Rect2 view, float scale)
+    {
+        foreach (Dweller dweller in _all) dweller.Look(view, scale);
+    }
+
+    public override void _Process(double delta)
+    {
+        if (_walks is null) return;
+        _time += delta;
+        _walks.Pass((float)delta);
+        foreach (Dweller dweller in _all)
+        {
+            Walks.Whereabouts? away = _walks.Of(dweller.Person);
+            bool isOnTheWay = away is { IsVisiting: false };
+            if (isOnTheWay != dweller.IsOnTheWay)
+            {
+                (isOnTheWay ? _away : _here).Take(dweller);
+                dweller.IsOnTheWay = isOnTheWay;
+            }
+            if (away is { } where) dweller.Stand(where.IsVisiting ? "idle" : Rhythm.Walking(where.Far), where.Feet, where.Centimetre, where.GoesLeft);
+            else dweller.Stand(Rhythm.PoseOf(dweller.Person.Who, _time), dweller.Person.Feet, dweller.Person.Centimetre, dweller.Person.IsMirrored);
+        }
+    }
+
+    /// <summary>All shadows lie under all people.</summary>
+    private sealed partial class Layer : Node2D
+    {
+        private readonly Node2D _shadows = new(), _bodies = new();
+
+        public Layer()
+        {
+            AddChild(_shadows);
+            AddChild(_bodies);
+        }
+
+        public void Take(Dweller dweller)
+        {
+            dweller.GetParent()?.RemoveChild(dweller);
+            dweller.Shadow.GetParent()?.RemoveChild(dweller.Shadow);
+            _bodies.AddChild(dweller);
+            _shadows.AddChild(dweller.Shadow);
+        }
+    }
+}
+
+/// <summary>Which pose somebody shows at a moment. Everybody has their own pace, so no two work in step.</summary>
+internal static class Rhythm
+{
+    private const float LegLong = Walks.Speed * .44f;
+    private static readonly (string Pose, float Seconds)[] Working = [("work", 1.1f), ("work-b", .5f)], Fighting = [("idle", 1.5f), ("windup", .9f), ("attack", .45f)],
+        Drilled = [("surprised", 2.2f), ("rest", 3.4f), ("work", 1.6f), ("angry", 2.4f), ("idle", 2.8f)];
+
+    public static string PoseOf(ResidentView who, double time) => who.Doing switch
+    {
+        Doing.Works => At(Working, who.Unit.Number, time),
+        Doing.Fights => At(Fighting, who.Unit.Number, time),
+        Doing.IsDrilled => At(Drilled, who.Unit.Number, time),
+        Doing.Rests => "rest",
+        Doing.Relaxes => "leisure",
+        _ => "idle",
+    };
+
+    /// <summary>The legs change once a step.</summary>
+    /// <param name="far">How far they have walked.</param>
+    public static string Walking(float far) => (int)(far / LegLong) % 2 == 0 ? "walk" : "walk-b";
+
+    private static string At((string Pose, float Seconds)[] all, long number, double time)
+    {
+        float own = Breathing.ShareOf(number), whole = all.Sum(one => one.Seconds);
+        double at = (time * (.85 + .3 * own) + own * whole) % whole;
+        foreach ((string pose, float seconds) in all)
+        {
+            if (at < seconds) return pose;
+            at -= seconds;
+        }
+        return all[0].Pose;
+    }
+}

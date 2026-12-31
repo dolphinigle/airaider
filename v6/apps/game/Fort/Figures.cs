@@ -3,6 +3,10 @@ using Misfits.Game.Pictures;
 
 namespace Misfits.Game.Fort;
 
+/// <param name="Look">Whose drawings: "orc-man/cooking-2".</param>
+/// <param name="Pose">Which of the sheet: "work", "leisure", "rest" ...</param>
+public sealed record FigureView(string Look, string Pose);
+
 /// <summary>One pose on somebody's sheet.</summary>
 /// <param name="Box">Where on the finished sheet, in its own points.</param>
 /// <param name="Feet">What of the box stands on the ground, as shares of it.</param>

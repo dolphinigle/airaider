@@ -12,7 +12,7 @@ namespace Misfits.Game.People;
 public sealed partial class Figure : Control
 {
     private const string Standing = "idle";
-    private const float Around = .06f, Tallest = 185, Slowest = 4.2f, Quickest = 3.2f;
+    private const float Around = .06f;
     /// <summary>Indoors there is hardly any wind (point 3901).</summary>
     private const float Wind = .35f;
 
@@ -70,28 +70,9 @@ public sealed partial class Figure : Control
 
     private static ShaderMaterial Breath(Pose pose, long number)
     {
-        Frame frame = pose.Frame;
-        // A number between 0 and 1 that jumps about from one person to the next.
-        float own = number * .618034f % 1;
         ShaderMaterial material = new() { Shader = Shaders.Figure };
-        material.SetShaderParameter("neck", frame.Neck);
-        material.SetShaderParameter("chest", frame.Chest);
-        material.SetShaderParameter("waist", frame.Waist);
-        material.SetShaderParameter("ground", pose.Feet.Y * pose.Box.Size.Y);
-        material.SetShaderParameter("unit", Tallest * pose.PerCentimetre);
-        material.SetShaderParameter("seconds", Mathf.Lerp(Quickest, Slowest, own));
-        material.SetShaderParameter("phase", own);
-        material.SetShaderParameter("helds", Math.Min(2, frame.Held.Count));
-        material.SetShaderParameter("held", Two(thing => new Vector4(thing.From.X, thing.From.Y, thing.To.X, thing.To.Y)));
-        material.SetShaderParameter("grip", Two(thing => new Vector3(thing.Grip.X, thing.Grip.Y, thing.Stands ? 1 : 0)));
+        Breathing.Dress(material, pose, number);
         return material;
-
-        Godot.Collections.Array Two<[MustBeVariant] T>(Func<HeldThing, T> of) where T : struct
-        {
-            Godot.Collections.Array two = [];
-            for (int i = 0; i < 2; i++) two.Add(Variant.From(i < frame.Held.Count ? of(frame.Held[i]) : default));
-            return two;
-        }
     }
 
     /// <summary>One drawing of a figure with its own place on it.</summary>

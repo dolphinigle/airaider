@@ -1,6 +1,6 @@
 using Godot;
 using Misfits.Core;
-using Misfits.Game.Fort;
+using Misfits.Fort;
 using Misfits.Game.Fort.Page;
 using Misfits.Game.Gallery;
 using Misfits.Game.Kit;
@@ -40,7 +40,7 @@ internal static class WarmUp
             saves.OpenLoad(isInGame: true);
             FortPage fort = new(silent, _ => { });
             behind.Open(fort, Layer.Page);
-            fort.Show(HandMadeFort.Page());
+            fort.Show(SomeFort());
             // The papers, and the figures that breathe: one of each kind.
             HBoxContainer papers = new();
             behind.Open(papers, Layer.Page);
@@ -55,6 +55,21 @@ internal static class WarmUp
             behind.CloseAll();
         }
         behind.QueueFree();
+    }
+
+    /// <summary>One of everything that stands on the fort's page.</summary>
+    private static FortPageView SomeFort()
+    {
+        Amount some = Amount.Of(10);
+        Line name = Line.Of("people/man");
+        ResidentView works = new(new(1), Units.Standing.Merc, new(ForSure), Doing.Works);
+        RoomView Room(string building, int column, params Seq<ResidentView> people) => new(new(column, Spot.Ground), new(building), name, 1, people, [], null, null);
+        return new(
+            new(1, "forest", new("spring"), HasSnow: false, [Room("dormitory", 0), Room("work-yard", 1, works), Room("gate", 2)], [], new("sun-rays", "lark", "#2f6fc0", "#f0b52c", "#f7f2e6", 100)),
+            new(1, new("spring"), RaidIn: 3, Tier: 1, some, new(some, some, Grace: 2, new(Share.Percent(20), Share.Percent(40))), new(some, some), some, some, new(some, -some), new(1, 4), new(some, some), 1, 1),
+            [new(Goes.Build), new(Goes.Fortune, 2), new(Goes.Market, 0, name)],
+            new([new(new("work-yard"), name, [new(new("wood"), name, some, some, Amount.Zero), new(new("water"), name, Amount.Zero, Amount.Zero, some), new(new("clay"), name, some, -some, some * 2)])]),
+            Anybody().ToSeq());
     }
 
     private static IEnumerable<PersonView> Anybody() => new[] { Units.Standing.Merc, Units.Standing.Thrall, Units.Standing.Captive }.Select(standing => new PersonView(new(1), standing, "Ann", new("northerner"), Gender.Man, new(ForSure), Star.Lowest, 1, Share.All,

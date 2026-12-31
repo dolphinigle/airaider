@@ -31,6 +31,7 @@ internal sealed class LagTest(Node on, KitTools kit, OpenThings open)
 
     private enum Verdict { Holds, Lags, NotMeasured }
 
+    private readonly FortPageView _full = SomeCompany.Of("full").FortPageView(coming: null);
     private readonly List<double> _work = [];
     private int _waited;
     private long _began;
@@ -116,8 +117,13 @@ internal sealed class LagTest(Node on, KitTools kit, OpenThings open)
     private Step FortChanges()
     {
         FortPage? fort = null;
-        FortPageView one = HandMadeFort.Page(), other = HandMadeFort.Page(Season.Winter);
-        other = other with { Tray = other.Tray with { Cards = [.. other.Tray.Cards.Reverse()] }, Goods = new([.. other.Goods.Makers.Reverse()]) };
+        FortPageView one = _full, other = one with
+        {
+            Fort = one.Fort with { Season = new("winter"), HasSnow = true },
+            People = [.. one.People.Reverse()],
+            Goods = new([.. one.Goods.Makers.Reverse()]),
+            Bar = one.Bar with { Week = one.Bar.Week + 1 },
+        };
         return new("everything on the fort's page changes", async () =>
         {
             fort = OpenFort();
@@ -152,7 +158,7 @@ internal sealed class LagTest(Node on, KitTools kit, OpenThings open)
     {
         FortPage fort = new(kit, _ => { });
         open.Open(fort, Layer.Page);
-        fort.Show(HandMadeFort.Page());
+        fort.Show(_full);
         return fort;
     }
 

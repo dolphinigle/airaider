@@ -99,12 +99,26 @@ public sealed class GroundTests
         TestGame game = Rich();
         Assert.Equal((Much(1.78), null, null), (game.Now.StairFrom(0), game.Now.StairFrom(1), game.Now.StairFrom(-1)));
         game.Must(new OpenPlace(At(3, -1)));
-        game.Must(new OpenPlace(At(4, -1)));
         Assert.Equal(Much(3.78), game.Now.StairFrom(-1)); // where it was dug first
+        game.Must(new OpenPlace(At(4, -1)));
+        Assert.Equal(Much(4), game.Now.StairFrom(-1)); // before the first wall there is
         game.Must(new MoveStair(-1, Much(4.86)));
         Assert.Equal(Much(4.86), game.Now.StairFrom(-1));
         foreach (double along in new[] { 3.13, 4.87, 1.5, -3 }) Assert.Equal("fort/stair-leaves-its-floors", game.Refused(new MoveStair(-1, Much(along))));
         Assert.Equal("fort/no-stair", game.Refused(new MoveStair(1, Much(1.5))));
+    }
+
+    [Fact]
+    public void AStairKeepsClearOfTheStairBelowOfDecorationsAndOfWhereThePlayerPutIt()
+    {
+        TestGame game = Rich();
+        foreach (int column in new[] { 2, 3 }) game.Must(new OpenPlace(At(column, 1)));
+        Assert.Equal(Much(2), game.Now.StairFrom(0));
+        foreach (int column in new[] { 1, 3, 2 }) game.Must(new OpenPlace(At(column, 2)));
+        Assert.Equal(Much(3), game.Now.StairFrom(1));
+        game.Must(new MoveStair(0, Much(1.5)));
+        game.Must(new OpenPlace(At(4, 1)));
+        Assert.Equal(Much(1.5), game.Now.StairFrom(0));
     }
 
     [Fact]

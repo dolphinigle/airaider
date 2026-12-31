@@ -66,6 +66,8 @@ public sealed class DecoratingTests
         Assert.Equal("fort/no-room-for-decoration", game.Refused(new PutUp(Urn, Room(2, 1))));
 
         game.Must(new OpenPlace(At(2, 1)));
+        Assert.Equal("fort/no-room-for-decoration", game.Refused(new PutUp(Urn, Wall(1, 0)))); // the stair stands there by itself
+        game.Must(new MoveStair(0, Much(1.5)));
         game.Must(new PutUp(Urn, Wall(1, 0)));
         game.Must(new MoveStair(0, Much(2)));
         Assert.Contains(Urn, game.Now.Chest()); // the stair stands there now

@@ -1,15 +1,18 @@
 using Godot;
 using Misfits.Game.Fort.Page;
+using Misfits.Game.Gallery;
 using Misfits.Game.Kit;
+using Misfits.Views;
 
 namespace Misfits.Game.Fort;
 
-/// <summary>The hand-made fort for the gallery: "fort", and "fort-near", "fort-below", "fort-all", "fort-winter"; with "-bare" the fort alone.</summary>
+/// <summary>The largest company's fort for the gallery: "fort", "fort-new" on a company's first day, and "fort-near", "fort-below", "fort-all", "fort-winter"; with "-bare" the fort alone.</summary>
 internal static class FortTrial
 {
     public static Control Of(KitTools kit, string view, Action<Goes> goes)
     {
-        FortPageView shown = HandMadeFort.Page(view.Contains("winter") ? Season.Winter : Season.Autumn);
+        FortPageView shown = (kit.Book.Game ?? (view.Contains("new") ? SomeCompany.New() : SomeCompany.Of("full"))).FortPageView(coming: null);
+        if (view.Contains("winter")) shown = shown with { Fort = shown.Fort with { Season = new("winter"), HasSnow = true } };
         Control page;
         FortStage stage;
         if (view.EndsWith("-bare", StringComparison.Ordinal))

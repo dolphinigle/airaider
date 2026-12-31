@@ -2,6 +2,7 @@ using Godot;
 using Misfits.Core;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Pieces;
+using Misfits.Views;
 
 namespace Misfits.Game.Fort.Page;
 
@@ -16,12 +17,22 @@ internal sealed partial class PrestigePart : Control
     {
         (_prestige, MouseFilter) = (prestige, MouseFilterEnum.Ignore);
         _row.AddThemeConstantOverride("separation", 4);
-        foreach (Control part in new Control[]
+        _row.AddChild(BarThing.Number(prestige.Free));
+        if (BarThing.Change(prestige.Change) is { } change) _row.AddChild(change);
+        if (prestige.Grace is { } grace)
         {
-            BarThing.Number(prestige.Free), BarThing.Change(prestige.Change), new Icon(kit, "time/grace-weeks", null) { CustomMinimumSize = new(22, 22) },
-            new Words(Numbers.Rounded(Amount.Of(prestige.Grace)), TextSize.Small, Weight.Bold),
-        }) _row.AddChild(part);
+            _row.AddChild(new Icon(kit, "time/grace-weeks", null) { CustomMinimumSize = new(22, 22) });
+            _row.AddChild(new Words(Numbers.Rounded(Amount.Of(grace)), TextSize.Small, Weight.Bold));
+        }
         AddChild(_row);
+        if (prestige.Next is null)
+        {
+            // Nothing to work towards: it is a number like the others.
+            _row.Alignment = BoxContainer.AlignmentMode.Center;
+            CustomMinimumSize = new(_row.GetCombinedMinimumSize().X, 0);
+            _row.SetAnchorsPreset(LayoutPreset.FullRect);
+            return;
+        }
         float wide = Math.Max(Least, _row.GetCombinedMinimumSize().X + 8);
         CustomMinimumSize = new(wide, TopBar.High);
         _row.Position = new(0, -1);
@@ -30,10 +41,12 @@ internal sealed partial class PrestigePart : Control
 
     public override void _Draw()
     {
+        if (_prestige.Next is not { } next) return;
+        const float Whole = Share.Whole;
         Rect2 gauge = new(0, GaugeDown, Size.X - Gift - 3, GaugeHigh);
         DrawRect(gauge, Colours.Card);
-        DrawRect(gauge with { Size = new(gauge.Size.X * _prestige.AfterWeek / 100, GaugeHigh) }, Colours.PrestigeSoon);
-        DrawRect(gauge with { Size = new(gauge.Size.X * _prestige.ToNext / 100, GaugeHigh) }, Colours.Prestige);
+        DrawRect(gauge with { Size = new(gauge.Size.X * next.AfterWeek.Parts / Whole, GaugeHigh) }, Colours.PrestigeSoon);
+        DrawRect(gauge with { Size = new(gauge.Size.X * next.ToNext.Parts / Whole, GaugeHigh) }, Colours.Prestige);
         DrawRect(gauge, Colours.Ink, false, 1.6f, true);
     }
 }

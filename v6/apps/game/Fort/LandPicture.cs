@@ -1,6 +1,7 @@
 using System.Text.Json;
 using Godot;
 using Misfits.Game.Pictures;
+using Misfits.Views;
 
 namespace Misfits.Game.Fort;
 
@@ -25,7 +26,7 @@ internal sealed partial class LandPicture : Node2D
     public LandPicture(PictureLoader pictures, Tables tables, FortView view, float middle)
     {
         _middle = middle;
-        string season = view.Season.ToString().ToLowerInvariant();
+        string season = view.Season.Name;
         Land land = Read(tables, view.Land);
         foreach ((string name, float share) in Layers)
             if (land.Seasons[season].TryGetValue(name, out string? file)) Add(pictures, file, Top, share);

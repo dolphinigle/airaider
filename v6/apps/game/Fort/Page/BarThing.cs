@@ -30,5 +30,6 @@ internal sealed partial class BarThing : Pressable
 
     internal static Words Number(string text) => new(text, TextSize.Strong, Weight.Heavy);
     internal static Words Number(Amount amount) => Number(Numbers.Rounded(amount));
-    internal static Words Change(Amount change) => new(Numbers.Change(change), TextSize.Small, Weight.Bold) { Ink = change < Amount.Zero ? Colours.Bad : Colours.Good };
+    /// <summary>Null: it stays as it is.</summary>
+    internal static Words? Change(Amount change) => change.Hundredths == 0 ? null : new(Numbers.Change(change), TextSize.Small, Weight.Bold) { Ink = change < Amount.Zero ? Colours.Bad : Colours.Good };
 }

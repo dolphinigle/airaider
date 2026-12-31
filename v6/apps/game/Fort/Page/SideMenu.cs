@@ -2,6 +2,7 @@ using Godot;
 using Misfits.Core;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Pieces;
+using Misfits.Views;
 using Type = Misfits.Game.Kit.Type;
 
 namespace Misfits.Game.Fort.Page;

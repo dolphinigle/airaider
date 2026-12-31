@@ -26,6 +26,6 @@ public static class GameModules
     public static IEnumerable<Module> All() =>
     [
         new AsksModule(), new CalendarModule(), new StockModule(), new UnitsModule(), new FortModule(), new WorkModule(), new VacationModule(), new TrainingModule(), new ItemsModule(), new RelicsModule(), new FightModule(), new NeedsModule(),
-        new CaptivesModule(), new FindsModule(), new RelationsModule(), new QuestsModule(), new FactionsModule(), new WeekModule(), new NotBuiltYet(),
+        new CaptivesModule(), new FindsModule(), new RelationsModule(), new QuestsModule(), new FactionsModule(), new WeekModule(), new FirstCompany(), new NotBuiltYet(),
     ];
 }

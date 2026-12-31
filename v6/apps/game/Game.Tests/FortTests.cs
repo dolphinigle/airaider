@@ -1,6 +1,6 @@
 using System.Text;
 using Godot;
-using Misfits.Core;
+using Misfits.Fort;
 using Misfits.Game.Fort;
 using Misfits.Game.Pictures;
 using Misfits.Media;
@@ -18,14 +18,15 @@ public sealed class FortTests
         public MediaFile? Find(string key) => new(0, 0, () => Encoding.UTF8.GetBytes("{\"pieces\": {" + string.Join(", ", key.EndsWith("/shared", StringComparison.Ordinal) ? [] : Roofs) + "}}"));
     }
 
-    /// <summary>A fort drawn with letters, the top storey first; the last lines after "-" lie under the ground.</summary>
+    /// <summary>A fort drawn with letters, the top storey first, # a room and o an empty place; the last lines after "-" lie under the ground.</summary>
     private static Outline Built(params string[] lines)
     {
         int ground = Array.IndexOf(lines, "-") is var at and >= 0 ? at - 1 : lines.Length - 1;
-        return new(from line in lines.Where(line => line != "-").Index()
-                   from room in line.Item.Index()
-                   where room.Item == '#'
-                   select new Place(room.Index, ground - line.Index));
+        Spot[] all = [.. from line in lines.Where(line => line != "-").Index()
+                         from room in line.Item.Index()
+                         where room.Item is '#' or 'o'
+                         select new Spot(room.Index, ground - line.Index)];
+        return new(all, all.Where(where => lines.Where(line => line != "-").ElementAt(ground - where.Floor)[where.Column] == '#'));
     }
 
     private static IReadOnlyList<Roof> RoofsOf(Outline outline) => Roofs.Of(outline, new(new Tables(new OneTier()), 3, hasSnow: false));
@@ -59,30 +60,29 @@ public sealed class FortTests
     public void ACellarHasNoRoof() => Assert.Equal([1, 1], RoofsOf(Built("# #", "-", "###")).Select(roof => roof.Count));
 
     [Fact]
-    public void AStairHasFloorBelowAndAboveAndNeverStandsOnAnother()
+    public void AnEmptyPlaceHasAFloorButNoRoof() => Assert.Equal([1], RoofsOf(Built("#o")).Select(roof => roof.Count));
+
+    [Fact]
+    public void OneWalksByTheStairs()
     {
         Outline fort = Built(
-            "  ###",
-            " ####",
-            "#####",
-            "#####",
-            "-",
-            " ### ");
-        List<(int Storey, int Wall)> stairs = [.. fort.Stairs()];
-        Assert.Equal([-1, 0, 0, 1, 2], stairs.Select(stair => stair.Storey));
-        Assert.All(stairs, stair => Assert.All(new[] { stair.Wall - 1, stair.Wall }, column => Assert.True(fort.Has(column, stair.Storey) && fort.Has(column, stair.Storey + 1))));
-        Assert.DoesNotContain(stairs, stair => stairs.Contains((stair.Storey + 1, stair.Wall)));
+            "##",
+            "##");
+        Flight stair = new(0, 1);
+        Way way = Way.Between(fort, [stair], (new(0, 0), new(300, 0)), (new(0, 1), new(300, -FortLayout.Storey)))!;
+        Assert.Equal((new(300, -FortLayout.Storey), true), way.After(way.Length));
+        Assert.True(way.Length > 2 * (FortLayout.Column - 300));
+        Assert.False(way.After(400).GoesLeft);
     }
 
     [Fact]
-    public void ANarrowTowerHasNoStair() => Assert.Empty(Built("#", "#", "#").Stairs());
-
-    [Fact]
-    public void TheHandMadeFortHasNoTwoRoomsInOnePlace()
+    public void NobodyWalksWhereNothingLeads()
     {
-        FortView fort = HandMadeFort.View();
-        Assert.Equal(fort.Rooms.Count, fort.Rooms.Select(room => room.Place).Distinct().Count());
-        Assert.InRange(fort.Rooms.Count, 18, 24);
+        Outline fort = Built(
+            "##",
+            "# #");
+        Assert.Null(Way.Between(fort, [], (new(0, 0), new(300, 0)), (new(0, 1), new(300, -FortLayout.Storey))));
+        Assert.Null(Way.Between(fort, [], (new(0, 0), new(300, 0)), (new(2, 0), new(4000, 0))));
     }
 
     [Fact]

@@ -1,8 +1,5 @@
 using Godot;
 using Misfits.Content;
-using Misfits.Core;
-using Misfits.Game.Fort;
-using Misfits.Game.Fort.Page;
 using Misfits.Game.Gallery;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Layers;
@@ -46,18 +43,9 @@ public sealed partial class Main : Control
         else if (asked.Contains("--lag")) LagTest.Run(this, kit, open);
         else
         {
-            SaveBoxes boxes = new(kit, open, saves, _ => { }, TimeProvider.System);
-            void Menu() => MenuBox.Open(kit, open, boxes, new("", CanSave: false, _ => { }, open.CloseAll));
-            open.EscapeOnGround += Menu;
-            // Until there is a game to open, the ground is the fort made by hand (3.15 gives the true one).
-            FortPage fort = new(kit, to =>
-            {
-                if (to == Goes.Menu) Menu();
-                else toasts.Say(kit, Line.Of("fort-page/not-yet"), Tone.Plain);
-            });
-            fort.SetAnchorsPreset(LayoutPreset.FullRect);
-            ground.AddChild(fort);
-            fort.Show(HandMadeFort.Page());
+            OpenGame game = new(kit, open, toasts, ground, saves, ProjectSettings.GlobalizePath("user://"));
+            AddChild(game);
+            game.GoOn();
         }
         // For release.sh: a finished build shows that it opens and has every picture it needs.
         while (asked.Contains("--once") && !pictures.IsComplete) await ToSignal(GetTree(), SceneTree.SignalName.ProcessFrame);

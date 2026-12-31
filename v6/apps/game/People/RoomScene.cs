@@ -3,7 +3,6 @@ using Misfits.Game.Fort;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Pieces;
 using Misfits.Views;
-using Season = Misfits.Game.Fort.Season;
 
 namespace Misfits.Game.People;
 
@@ -37,7 +36,7 @@ internal sealed partial class RoomScene : Control
     public void Show(PersonView person)
     {
         _shown = person;
-        _room.Key = new RoomPictures(_kit.Tables).Of(person.Scene.Building.Name, person.Scene.Tier, isBelow: person.Standing == Units.Standing.Captive, Enum.Parse<Season>(person.Scene.Season.Name, ignoreCase: true)).Key;
+        _room.Key = new RoomPictures(_kit.Tables).Of(person.Scene.Building, person.Scene.Tier, isBelow: person.Standing == Units.Standing.Captive, person.Scene.Season).Key;
         Place();
     }
 

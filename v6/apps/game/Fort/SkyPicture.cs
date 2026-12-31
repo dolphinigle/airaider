@@ -1,5 +1,7 @@
 using System.Text.Json;
 using Godot;
+using Misfits.Calendar;
+using Misfits.Core;
 using Misfits.Game.Pictures;
 
 namespace Misfits.Game.Fort;
@@ -18,13 +20,13 @@ internal sealed partial class SkyPicture : Node2D
     private readonly Pass _clouds;
     private Vector2 _page;
 
-    public SkyPicture(PictureLoader pictures, Tables tables, Season season)
+    public SkyPicture(PictureLoader pictures, Tables tables, Key<Season> season)
     {
-        string[] colours = season switch
+        string[] colours = season.Name switch
         {
-            Season.Spring => ["4f9fe0", "9ad0f2", "e9f6f4"],
-            Season.Summer => ["2f86dd", "74bdf0", "dff2f6"],
-            Season.Autumn => ["5f93c4", "b3cddc", "f8e3c0"],
+            "spring" => ["4f9fe0", "9ad0f2", "e9f6f4"],
+            "summer" => ["2f86dd", "74bdf0", "dff2f6"],
+            "autumn" => ["5f93c4", "b3cddc", "f8e3c0"],
             _ => ["7ea9cf", "bdd5e6", "f0f4f8"],
         };
         _colours = new() { Gradient = new() { Colors = [.. colours.Select(colour => new Color(colour))], Offsets = [0, .5f, 1] }, FillFrom = Vector2.Zero, FillTo = Vector2.Down, Width = 4, Height = 512 };

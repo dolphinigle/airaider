@@ -3,11 +3,18 @@ using Misfits.Game.Pictures;
 
 namespace Misfits.Game.Fort;
 
+/// <summary>A layer that keeps only what the camera sees.</summary>
+internal interface ISeen
+{
+    /// <param name="scale">How many points of the player's screen a unit has.</param>
+    void Look(Rect2 view, float scale);
+}
+
 /// <summary>
 /// Pictures laid down one after the other with one shader. It holds only those in sight, and draws anew only when others come into sight or a sharper copy
 /// is there: moving the camera alone draws nothing anew.
 /// </summary>
-internal sealed partial class Pass : Node2D
+internal sealed partial class Pass : Node2D, ISeen
 {
     private readonly PictureLoader _pictures;
     private readonly IReadOnlyList<Stroke> _strokes;
@@ -21,7 +28,6 @@ internal sealed partial class Pass : Node2D
         TextureFilter = TextureFilterEnum.Linear;
     }
 
-    /// <param name="scale">How many points of the player's screen a unit has.</param>
     public void Look(Rect2 view, float scale)
     {
         bool isOther = false;

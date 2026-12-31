@@ -1,6 +1,5 @@
 {
   "end-week": "End Week",
-  "people": "People",
   "not-yet": "This page isn't built yet",
   "bar": {
     "week": "Week {week}",
@@ -40,6 +39,10 @@
   },
   "opens": {
     "mail-room": "Opens when someone has retired",
+    "captives": "Opens with a Prison or your first captive",
+    "teaching": "Opens with a building where people can learn",
+    "fortune": "Opens with your first find",
+    "journal": "Opens with your first Prestige building",
     "building": "Build the {building} first"
   },
   "layer": {
@@ -53,18 +56,9 @@
     "press": "Press to see each good",
     "close-all": "Close all",
     "open-all": "Open all",
-    "out": "None left",
-    "short": "{stock} left, a week needs {needed}"
-  },
-  "filter": {
-    "mercs": "Mercenaries",
-    "thralls": "Thralls",
-    "idle": "Idle",
-    "hurt": "Injured",
-    "melee": "Best at melee",
-    "ranged": "Best at ranged",
-    "magic": "Best at magic",
-    "crafts": "Best at crafts"
+    "out": "None left, this week needs {needed}",
+    "stock": "{stock} in stock, this week needs {needed}",
+    "lasts": "Weeks until it is gone"
   },
   "tray": {
     "one-row": "One row of cards",

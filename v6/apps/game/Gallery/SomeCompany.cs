@@ -10,6 +10,14 @@ namespace Misfits.Game.Gallery;
 /// <summary>A company of the rules to be looked at: the biggest there can be, written by tools/saves. Nobody in it is made up for the screen.</summary>
 internal static class SomeCompany
 {
+    /// <summary>One on its first day.</summary>
+    public static Reading New()
+    {
+        Rules rules = new(ContentFolder.Read(ContentHere.Folder), GameModules.All());
+        Reading start = rules.Read(rules.Start(seed: 7));
+        return rules.Read(rules.Apply(start, new BeginCompany()).State);
+    }
+
     /// <param name="name">"full", or "old" for one that is forty years old.</param>
     public static Reading Of(string name)
     {

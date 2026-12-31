@@ -1,0 +1,134 @@
+using Godot;
+using Misfits.Game.People;
+using Misfits.Game.Pictures;
+
+namespace Misfits.Game.Fort;
+
+/// <summary>Somebody in the fort: one drawing that breathes, with its light and its shadow on the wall (people.gdshader). It holds its sheet only while the camera sees it.</summary>
+internal sealed partial class Dweller : Node2D
+{
+    // How far shadow and light reach beyond the drawing, in units of the fort; and what the breath needs, as a share of its height.
+    private const float Around = 16, Beside = 64, Breath = .035f;
+    private static readonly StringName Fort = "fort", Side = "side", Box = "box", Area = "area", Cell = "cell";
+    private static readonly Shader Look_ = GD.Load<Shader>("res://Fort/shaders/people.gdshader");
+
+    private readonly PictureLoader _pictures;
+    private readonly Figures _figures;
+    private readonly ShaderMaterial _look = new() { Shader = Look_ };
+    private string? _shown;
+    private Pose? _pose;
+    private Rect2 _area;
+    private Picture? _sheet;
+    private Rect2 _view;
+    private float _scale, _centimetre;
+    private bool _isMirrored;
+
+    public Dweller(PictureLoader pictures, Figures figures, FortPerson person)
+    {
+        (_pictures, _figures, Person, Material, TextureFilter) = (pictures, figures, person, _look, TextureFilterEnum.Linear);
+        Visible = false;
+    }
+
+    public FortPerson Person { get; }
+    public FootShadow Shadow { get; } = new();
+    public bool IsOnTheWay { get; set; }
+
+    public void Stand(string pose, Vector2 feet, float centimetre, bool isMirrored)
+    {
+        bool isMoved = feet != Position || centimetre != _centimetre;
+        if (isMoved)
+        {
+            (Position, Shadow.Position, _centimetre) = (feet, feet, centimetre);
+            Shadow.Scale = new(centimetre, centimetre);
+        }
+        if (pose != _shown || isMirrored != _isMirrored || isMoved && _pose is null) Dress(pose, isMirrored);
+        if (isMoved) See();
+    }
+
+    public void Look(Rect2 view, float scale)
+    {
+        (_view, _scale) = (view, scale);
+        See();
+    }
+
+    public override void _Draw()
+    {
+        if (_sheet?.Texture is { } open) DrawTextureRect(open, _area, false);
+    }
+
+    public override void _Notification(int what)
+    {
+        // Not when it leaves the tree: it does so too when it goes from its place to the walkway.
+        if (what == NotificationPredelete) LetGo();
+    }
+
+    private void Dress(string pose, bool isMirrored)
+    {
+        (_shown, _isMirrored) = (pose, isMirrored);
+        _pose = _figures.Of(new(Person.Who.Look.Name, pose));
+        float each = _pose.PerCentimetre / _centimetre;
+        Vector2 size = _pose.Box.Size;
+        Scale = new((isMirrored ? -1 : 1) / each, 1 / each);
+        float above = Around * each + size.Y * Breath;
+        Rect2 box = new(Vector2.Zero, size), area = box.GrowIndividual((isMirrored ? Beside : Around) * each, above, (isMirrored ? Around : Beside) * each, Around * each);
+        // The drawing's own corner is the origin of all places in it; the feet are where the person stands.
+        _area = new(area.Position - size * _pose.Feet, area.Size);
+        Breathing.Dress(_look, _pose, Person.Who.Unit.Number);
+        _look.SetShaderParameter(Fort, each);
+        _look.SetShaderParameter(Side, isMirrored ? -1f : 1f);
+        _look.SetShaderParameter(Box, new Vector4(0, 0, size.X, size.Y));
+        _look.SetShaderParameter(Area, new Vector4(area.Position.X, area.Position.Y, area.Size.X, area.Size.Y));
+        Fill();
+    }
+
+    private void See()
+    {
+        if (_pose is null || _scale <= 0) return;
+        Vector2 size = _area.Size * _centimetre / _pose.PerCentimetre;
+        bool isSeen = _view.Intersects(new(Position - new Vector2(size.X, size.Y), size * new Vector2(2, 1.1f)));
+        (Visible, Shadow.Visible) = (isSeen, isSeen);
+        if (!isSeen)
+        {
+            LetGo();
+            return;
+        }
+        float drawn = _scale * _centimetre / _pose.PerCentimetre;
+        if (_sheet is null)
+        {
+            _sheet = _pictures.Show(_pose.Key, drawn);
+            _sheet.Changed += Fill;
+            Fill();
+        }
+        _sheet.Drawn = drawn;
+    }
+
+    private void Fill()
+    {
+        if (_sheet is not null && _pose is not null)
+        {
+            Vector2 whole = _sheet.Size;
+            _look.SetShaderParameter(Cell, new Vector4(_pose.Box.Position.X / whole.X, _pose.Box.Position.Y / whole.Y, _pose.Box.Size.X / whole.X, _pose.Box.Size.Y / whole.Y));
+        }
+        QueueRedraw();
+    }
+
+    private void LetGo()
+    {
+        if (_sheet is null) return;
+        _sheet.Changed -= Fill;
+        _sheet.Dispose();
+        _sheet = null;
+    }
+}
+
+/// <summary>The shadow on the floor under somebody, for a centimetre of one unit.</summary>
+internal sealed partial class FootShadow : Node2D
+{
+    private const float Wide = 38, Flat = .16f;
+
+    public override void _Draw()
+    {
+        DrawSetTransform(Vector2.Zero, 0, new(1, Flat));
+        DrawCircle(Vector2.Zero, Wide, new(.08f, .04f, .06f, .46f));
+    }
+}

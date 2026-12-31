@@ -1,0 +1,148 @@
+using Misfits.Calendar;
+using Misfits.Captives;
+using Misfits.Core;
+using Misfits.Finds;
+using Misfits.Fort;
+using Misfits.Needs;
+using Misfits.Stock;
+using Misfits.Training;
+using Misfits.Units;
+using Misfits.Week;
+using Misfits.Work;
+
+namespace Misfits.Views;
+
+/// <summary>Everything the fort's page shows (Views.md, "The fort"). Whoever is on its cards is the Roster.</summary>
+public sealed record FortPageView(FortView Fort, TopBarView Bar, Seq<MenuView> Menus, GoodsBarView Goods, Seq<PersonView> People);
+
+/// <summary>It has only what the company has: what is null isn't on the bar.</summary>
+/// <param name="RaidIn">Weeks until the next raid. No rule knows of one yet (Quests).</param>
+/// <param name="Tier">The company's; its rules are still to come (Prestige), as the next reward's and the weeks of grace.</param>
+/// <param name="Working">Manpower in use.</param>
+/// <param name="Leaving">How many go this week, or say that they will soon.</param>
+public sealed record TopBarView(int Week, Key<Season> Season, int? RaidIn, int? Tier, Amount Gold, PrestigeView Prestige, SpiritsView? Morale, Amount Working, Amount Manpower, SpiritsView? Terror, PensView? Pens, HoldView? Hold, int Injured, int Leaving);
+
+/// <param name="Free">What isn't used by a building.</param>
+/// <param name="Grace">Weeks that are left before too little of it hurts.</param>
+public sealed record PrestigeView(Amount Free, Amount Change, int? Grace, RewardView? Next);
+
+/// <param name="ToNext">How far the way to the next reward is gone, and how far it will be after this week.</param>
+public sealed record RewardView(Share ToNext, Share AfterWeek);
+
+/// <summary>The Morale of all mercs or the Terror of all thralls, in the middle.</summary>
+public sealed record SpiritsView(Amount Now, Amount Change);
+
+public sealed record PensView(int Captives, int Places);
+
+/// <summary>The keepers' Control against the thralls' Defiance.</summary>
+public sealed record HoldView(Amount Control, Amount Defiance)
+{
+    public bool Holds => Control >= Defiance;
+}
+
+/// <summary>A place the player can go to from the fort.</summary>
+public enum Goes
+{
+    Build, Goods, Quests, People, Goals, Newspaper, Captives, MailRoom, Teaching, Fortune, Market, Inventory, Relics, Embassy, WarRoom, Journal,
+    Calendar, Raid, Prestige, WeekReport, Jobs, Morale, Terror, Injured, Leaving, Menu, EndWeek,
+    Rooms, DataView, JobsLayer, Toggles, Decorate,
+}
+
+/// <param name="Waiting">How many wait there. 0: no number.</param>
+/// <param name="Opens">What opens it, as long as it is locked.</param>
+public sealed record MenuView(Goes To, int Waiting = 0, Line? Opens = null);
+
+public sealed record GoodsBarView(Seq<MakerView> Makers);
+
+/// <summary>A building and the goods it makes.</summary>
+public sealed record MakerView(Key<BuildingKind> Building, Line Name, Seq<GoodView> Goods);
+
+/// <param name="Needed">What this week needs of it.</param>
+public sealed record GoodView(Key<Good> Good, Line Name, Amount Stock, Amount Change, Amount Needed)
+{
+    public bool IsOut => Stock <= Amount.Zero && Needed > Amount.Zero;
+    public bool IsShort => !IsOut && Stock < Needed;
+    /// <summary>Until there is none left, if every week were like this one. None: it doesn't get less.</summary>
+    public int? Weeks => Change < Amount.Zero && Stock > Amount.Zero ? (int)(Stock.Hundredths / -Change.Hundredths) : null;
+}
+
+public static class FortPageShown
+{
+    /// <summary>The buildings whose menu comes with them.</summary>
+    private static readonly Seq<(Goes To, Key<BuildingKind> Building)> ComesWith =
+        [(Goes.Market, new("market")), (Goes.Inventory, new("warehouse")), (Goes.Relics, new("reliquary")), (Goes.Embassy, new("embassy")), (Goes.WarRoom, new("war-room"))];
+
+    private static readonly Key<BuildingKind> Prison = new("prison"), Gate = new("gate");
+
+    private static readonly Derived<TheGame, Seq<MenuView>> Menus = new("menus of the fort", (reading, _) =>
+    [
+        new(Goes.Build), new(Goes.Goods), new(Goes.Quests), new(Goes.People), new(Goes.Goals), new(Goes.Newspaper),
+        new(Goes.Captives, 0, reading.Captives().Count > 0 || reading.Standing(Prison) is not null ? null : Line.Of("fort-page/opens/captives")),
+        new(Goes.Teaching, 0, reading.Able<Teaches>().Count > 0 ? null : Line.Of("fort-page/opens/teaching")),
+        Fortune(reading),
+        .. ComesWith.Select(menu => new MenuView(menu.To, 0, reading.Standing(menu.Building) is not null ? null : Line.Of("fort-page/opens/building", ("building", reading.BuildingName(menu.Building))))),
+        // Every Prestige building opens a chapter (FT-149).
+        new(Goes.Journal, 0, reading.Buildings().Any(building => building.Kind != Gate && reading.Def(building.Kind).Group == BuildingGroup.Prestige) ? null : Line.Of("fort-page/opens/journal")),
+        // Nobody can retire yet (Retirement).
+        new(Goes.MailRoom, 0, Line.Of("fort-page/opens/mail-room")),
+    ]);
+
+    /// <summary>All makers with what they can make, and whatever else there is or is needed, with whoever would make it.</summary>
+    private static readonly Derived<TheGame, Seq<(Key<BuildingKind> Building, Seq<Key<Good>> Goods)>> Makers = new("goods by who makes them", (reading, _) => reading.Defs<Recipe>()
+        .GroupBy(recipe => recipe.Building).OrderBy(group => reading.Def(group.Key).Order)
+        .Select(group =>
+        {
+            HashSet<Key<Good>> made = reading.Standing(group.Key) is null ? [] : [.. reading.Unlocked(group.Key).Select(recipe => recipe.Makes)];
+            return (group.Key, group.OrderBy(recipe => recipe.Order).Select(recipe => recipe.Makes).Distinct().Where(good => made.Contains(good) || reading.Held(Holdings.Of(good)) > Amount.Zero).ToSeq());
+        })
+        .Where(maker => maker.Item2.Count > 0).ToSeq());
+
+    /// <param name="coming">What the week will bring. It takes long, so it is asked beside the game (GameSession.Ask); until it is there nothing changes.</param>
+    public static FortPageView FortPageView(this Reading reading, Forecast? coming) => new(reading.FortView(), Bar(reading, coming), reading.Get(Menus), Goods(reading, coming), reading.Roster());
+
+    private static MenuView Fortune(Reading reading)
+    {
+        int waiting = reading.Unopened().Count + reading.WhoWaits().Count;
+        return new(Goes.Fortune, waiting, waiting > 0 || reading.Able<AsksForPeople>().Count > 0 ? null : Line.Of("fort-page/opens/fortune"));
+    }
+
+    private static TopBarView Bar(Reading reading, Forecast? coming)
+    {
+        int places = reading.AllPens();
+        Seq<Id<Unit>> thralls = reading.Thralls(), captives = reading.Captives();
+        return new(reading.Week(), reading.SeasonOf(reading.Week()).Key, RaidIn: null, Tier: null, reading.Held(Holdings.Gold),
+            new(reading.Free(Holdings.Prestige), Change(reading, Holdings.Prestige, coming), Grace: null, Next: null),
+            Spirits(reading, reading.Mercs(), coming), reading.ManpowerAtWork(), reading.ManpowerLimit().Total, Spirits(reading, thralls, coming),
+            places > 0 || captives.Count > 0 ? new(captives.Count, places) : null, thralls.Count > 0 ? new(reading.Control(), reading.Defiance()) : null,
+            reading.Company().Count(unit => reading.WoundsOf(unit).Count > 0), Leaving(reading, coming));
+    }
+
+    private static SpiritsView? Spirits(Reading reading, Seq<Id<Unit>> people, Forecast? coming)
+    {
+        if (people.Count == 0) return null;
+        Dictionary<Id<Unit>, Amount> after = coming?.Told.OfType<SpiritsSet>().ToDictionary(set => set.Unit, set => set.Now) ?? [];
+        Amount now = Amount.Zero, then = Amount.Zero;
+        foreach (Id<Unit> unit in people)
+        {
+            Amount points = reading.SpiritsNow(unit).Points;
+            now += points;
+            then += after.GetValueOrDefault(unit, points);
+        }
+        return new(now / Amount.Of(people.Count), (then - now) / Amount.Of(people.Count));
+    }
+
+    private static int Leaving(Reading reading, Forecast? coming) => reading.Company().Where(unit => reading.LeavesBy(unit) is not null)
+        .Concat(coming?.Told.OfType<LeftHungry>().Select(left => left.Unit) ?? []).Concat(coming?.Told.OfType<WarnedOfLeaving>().Select(warned => warned.Unit) ?? []).Distinct().Count();
+
+    private static GoodsBarView Goods(Reading reading, Forecast? coming)
+    {
+        Dictionary<Holding, Outlook> after = coming?.Stock.ToDictionary(one => one.What) ?? [];
+        return new(reading.Get(Makers).Select(maker => new MakerView(maker.Building, reading.BuildingName(maker.Building), maker.Goods.Select(good =>
+        {
+            Holding what = Holdings.Of(good);
+            return new GoodView(good, reading.NameOf(good), reading.Held(what), Change(reading, what, coming), after.TryGetValue(what, out Outlook? one) ? one.Page.Wanted : Amount.Zero);
+        }).ToSeq())).ToSeq());
+    }
+
+    private static Amount Change(Reading reading, Holding what, Forecast? coming) => coming?.Stock.FirstOrDefault(one => one.What == what) is { } after ? after.After - reading.Held(what) : Amount.Zero;
+}

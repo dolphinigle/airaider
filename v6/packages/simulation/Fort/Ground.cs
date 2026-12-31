@@ -59,6 +59,23 @@ public static class Ground
         change.Put(FortState.Places, where, new(Building: null));
         int lower = where.Floor > Spot.Ground ? where.Floor - 1 : where.Floor;
         if (where.Floor != Spot.Ground && change.Now.StairFrom(lower) is null) change.Put(FortState.Stairs, lower, new(FirstIn(change.Now, where.Column)));
+        foreach (int floor in new[] { where.Floor - 1, where.Floor }) StandBeforeWall(change, floor);
+    }
+
+    /// <summary>
+    /// A stair looks best before the wall between two rooms, where it hides nobody. So as soon as there is one it moves there, unless the player has put it
+    /// elsewhere; and not above the stair below, if there is another wall.
+    /// </summary>
+    private static void StandBeforeWall(Change change, int floor)
+    {
+        FortNumbers fort = change.Now.The<FortNumbers>();
+        if (change.Now.Row(FortState.Stairs.Table, floor) is not { } stair || !Enumerable.Range(0, fort.Columns).Any(column => FirstIn(change.Now, column) == stair.Along)) return;
+        Amount?[] others = [change.Now.StairFrom(floor - 1), change.Now.StairFrom(floor + 1)];
+        Amount? wall = Enumerable.Range(1, fort.Columns - 1).Select(column => Amount.Of(column)).Where(along => HasRoomForStair(change.Now, floor, along) && !IsDecorated(along))
+            .OrderBy(along => others.Contains(along)).ThenBy(along => Math.Abs((along - stair.Along).Hundredths)).Select(along => (Amount?)along).FirstOrDefault();
+        if (wall is { } free) change.Put(FortState.Stairs, floor, new(free));
+
+        bool IsDecorated(Amount along) => change.Now.DecorationAt(new(new((int)(along.Hundredths / Amount.Of(1).Hundredths) - 1, floor), IsWall: true)) is not null;
     }
 
     private static Refusal? WhyNotOpen(Reading reading, Spot where)

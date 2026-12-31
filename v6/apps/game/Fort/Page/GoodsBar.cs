@@ -1,20 +1,26 @@
 using Godot;
 using Misfits.Core;
+using Misfits.Fort;
 using Misfits.Game.Kit;
+using Misfits.Game.Kit.Layers;
 using Misfits.Game.Kit.Pieces;
+using Misfits.Game.People;
+using Misfits.Stock;
+using Misfits.Views;
 using Type = Misfits.Game.Kit.Type;
 
 namespace Misfits.Game.Fort.Page;
 
 /// <summary>
 /// The goods down the right edge (points 3706, 3711): a row a building with the stock of all it makes and the week's change; pressed, it opens its goods in
-/// place. Goods that are out or short are always seen. It never scrolls: when all of it doesn't fit, the rows get lower.
+/// place. Goods that are out or short are always seen. It never scrolls: when the lines don't fit, goods in trouble shrink to their pictures, and what is
+/// opened stands in columns beside the bar.
 /// </summary>
-public sealed partial class GoodsBar(KitTools kit, Action<string> showsGood) : Screen<GoodsBarView>
+public sealed partial class GoodsBar(KitTools kit, Action<Key<Good>> showsGood) : Screen<GoodsBarView>
 {
     public const float Wide = 223;
-    private const float Highest = 36, Buttons = 24, Edge = 6;
-    private readonly HashSet<string> _open = [];
+    private const float Highest = 36, Lowest = 27, Buttons = 24, Edge = 6, SignSide = 29;
+    private readonly HashSet<Key<BuildingKind>> _open = [];
 
     public override void _Ready() => Resized += Fill;
 
@@ -29,26 +35,58 @@ public sealed partial class GoodsBar(KitTools kit, Action<string> showsGood) : S
         if (Size.Y <= 0) return;
         AddChild(new TinyButton(kit, "minus", Line.Of("fort-page/goods/close-all"), CloseAll) { Position = new(Size.X - 78, 4) });
         AddChild(new TinyButton(kit, "plus", Line.Of("fort-page/goods/open-all"), OpenAll) { Position = new(Size.X - 40, 4) });
+        float room = Size.Y - Buttons - 2 * Edge;
+        int lines = View.Makers.Sum(maker => 1 + (_open.Contains(maker.Building) ? maker.Goods.Count : Troubled(maker).Count));
+        if (lines * Lowest <= room) InPlace(Math.Min(Highest, MathF.Floor(room / Math.Max(1, lines))));
+        else Shrunk(room);
+    }
 
-        List<GoodsRow> rows = [];
+    private void InPlace(float high)
+    {
+        float y = Buttons + Edge;
         foreach (MakerView maker in View.Makers)
         {
-            bool isOpen = _open.Contains(maker.Building);
-            rows.Add(new(kit, maker, () => Turn(maker.Building)));
-            // Closed, it still shows what is in trouble, the worst first.
-            IEnumerable<GoodView> shown = isOpen ? maker.Goods : maker.Goods.Where(good => good.IsOut || good.IsShort).OrderBy(good => good.IsShort);
-            rows.AddRange(shown.Select(good => new GoodsRow(kit, good, () => showsGood(good.Good))));
-        }
-        float high = Math.Min(Highest, MathF.Floor((Size.Y - Buttons - 2 * Edge) / Math.Max(1, rows.Count))), y = Buttons + Edge;
-        foreach (GoodsRow row in rows)
-        {
-            (row.Position, row.Size) = (new(Edge, y), new(Size.X - 2 * Edge, high));
-            AddChild(row);
+            Put(new(kit, maker, () => Turn(maker.Building)), new(Edge, y));
             y += high;
+            foreach (GoodView good in _open.Contains(maker.Building) ? maker.Goods : Troubled(maker))
+            {
+                Put(new(kit, good, () => showsGood(good.Good)), new(Edge, y));
+                y += high;
+            }
+        }
+
+        void Put(GoodsRow row, Vector2 at)
+        {
+            (row.Position, row.Size) = (at, new(Size.X - 2 * Edge, high));
+            AddChild(row);
         }
     }
 
-    private void Turn(string building)
+    private void Shrunk(float room)
+    {
+        int inALine = (int)((Size.X - 2 * Edge) / SignSide);
+        int lines = View.Makers.Where(maker => !_open.Contains(maker.Building)).Sum(maker => LinesFor(Troubled(maker).Count));
+        float high = Math.Min(Highest, MathF.Floor((room - lines * SignSide) / Math.Max(1, View.Makers.Count))), y = Buttons + Edge;
+        foreach (MakerView maker in View.Makers)
+        {
+            AddChild(new GoodsRow(kit, maker, () => Turn(maker.Building)) { Position = new(Edge, y), Size = new(Size.X - 2 * Edge, high) });
+            y += high;
+            if (_open.Contains(maker.Building)) continue;
+            Seq<GoodView> troubled = Troubled(maker);
+            foreach ((int at, GoodView good) in troubled.Index())
+                AddChild(new GoodSign(kit, good, () => showsGood(good.Good)) { Position = new(Edge + at % inALine * SignSide, y + at / inALine * SignSide), Size = new(SignSide, SignSide) });
+            y += LinesFor(troubled.Count) * SignSide;
+        }
+        MakerView[] open = [.. View.Makers.Where(maker => _open.Contains(maker.Building))];
+        if (open.Length > 0) AddChild(new Beside(kit, open, Size.Y, maker => Turn(maker), showsGood));
+
+        int LinesFor(int goods) => (goods + inALine - 1) / inALine;
+    }
+
+    /// <summary>What is out, then what is short.</summary>
+    private static Seq<GoodView> Troubled(MakerView maker) => maker.Goods.Where(good => good.IsOut || good.IsShort).OrderBy(good => good.IsShort).ToSeq();
+
+    private void Turn(Key<BuildingKind> building)
     {
         if (!_open.Remove(building)) _open.Add(building);
         Fill();
@@ -65,19 +103,52 @@ public sealed partial class GoodsBar(KitTools kit, Action<string> showsGood) : S
         _open.UnionWith(View.Makers.Select(maker => maker.Building));
         Fill();
     }
+
+    /// <summary>The opened buildings with their goods, in columns to the left of the bar.</summary>
+    private sealed partial class Beside : Control
+    {
+        private const float High = 32, Column = Wide - 2 * Edge;
+
+        public Beside(KitTools kit, IReadOnlyList<MakerView> makers, float tall, Action<Key<BuildingKind>> turns, Action<Key<Good>> showsGood)
+        {
+            int inColumn = (int)((tall - 2 * Edge) / High);
+            List<GoodsRow> rows = [];
+            List<int> starts = [];
+            foreach (MakerView maker in makers)
+            {
+                starts.Add(rows.Count);
+                rows.Add(new(kit, maker, () => turns(maker.Building)));
+                rows.AddRange(maker.Goods.Select(good => new GoodsRow(kit, good, () => showsGood(good.Good))));
+            }
+            int column = 0, line = 0;
+            foreach ((int at, GoodsRow row) in rows.Index())
+            {
+                // A building begins a new column rather than being torn apart, if it fits into one.
+                int own = starts.Contains(at) ? (starts.FirstOrDefault(start => start > at, rows.Count) - at) : 0;
+                if (line >= inColumn || line > 0 && own > 0 && own <= inColumn && line + own > inColumn) (column, line) = (column + 1, 0);
+                (row.Position, row.Size) = (new(Edge + column * (Column + Edge), Edge + line * High), new(Column, High));
+                AddChild(row);
+                line++;
+            }
+            Size = new((column + 1) * (Column + Edge) + Edge, column == 0 ? line * High + 2 * Edge : tall);
+            Position = new(-Size.X - 4, 0);
+        }
+
+        public override void _Draw() => DrawRect(new(Vector2.Zero, Size), Colours.Plate);
+    }
 }
 
 /// <summary>A building with all its goods together, or one good.</summary>
 internal sealed partial class GoodsRow : Pressable
 {
     private readonly PictureBox _icon;
-    private readonly int _stock, _change;
+    private readonly Amount _stock, _change;
     private readonly bool _isOut, _isShort, _isGood;
 
     public GoodsRow(KitTools kit, MakerView maker, Action does) : base(kit, does)
     {
-        (_stock, _change) = (maker.Goods.Sum(good => good.Stock), maker.Goods.Sum(good => good.Change));
-        AddChild(_icon = new(kit, "icons/buildings/" + maker.Building));
+        (_stock, _change) = (maker.Goods.Aggregate(Amount.Zero, (all, good) => all + good.Stock), maker.Goods.Aggregate(Amount.Zero, (all, good) => all + good.Change));
+        AddChild(_icon = new(kit, "icons/" + Signs.Of(maker.Building)));
         Tip = new(maker.Name, Line.Of("fort-page/goods/press"));
     }
 
@@ -85,7 +156,7 @@ internal sealed partial class GoodsRow : Pressable
     {
         (_stock, _change, _isOut, _isShort, _isGood) = (good.Stock, good.Change, good.IsOut, good.IsShort, true);
         AddChild(_icon = new(kit, "icons/goods/" + good.Good));
-        Tip = new(good.Name, good.IsOut ? Line.Of("fort-page/goods/out") : good.IsShort ? Line.Of("fort-page/goods/short", ("stock", Amount.Of(good.Stock)), ("needed", Amount.Of(good.Needed))) : null);
+        Tip = TipOf(good);
         Resized += () => (_icon.Position, _icon.Size) = (new(22, 1), new(Size.Y - 2, Size.Y - 2));
     }
 
@@ -101,16 +172,16 @@ internal sealed partial class GoodsRow : Pressable
         int size = (int)Math.Min(24, Size.Y - 9);
         Color ink = _isOut ? Colours.OutOnDark : _isShort ? Colours.ShortOnDark : Colours.OnDark;
         const float StockEnds = 124, ChangeStarts = 132;
-        Write(Numbers.Rounded(Amount.Of(_stock)), StockEnds, size, ink, isRight: true);
-        if (_change != 0)
+        Write(Numbers.Rounded(_stock), StockEnds, size, ink, isRight: true);
+        if (_change != Amount.Zero)
         {
-            Color way = _change > 0 ? Colours.GoodOnDark : Colours.BadOnDark;
-            float middle = Size.Y / 2, up = _change > 0 ? -1 : 1;
+            Color way = _change > Amount.Zero ? Colours.GoodOnDark : Colours.BadOnDark;
+            float middle = Size.Y / 2, up = _change > Amount.Zero ? -1 : 1;
             DrawColoredPolygon([new(ChangeStarts, middle - up * 4.5f), new(ChangeStarts + 11, middle - up * 4.5f), new(ChangeStarts + 5.5f, middle + up * 5)], way);
-            Write(Numbers.Rounded(Amount.Of(Math.Abs(_change))), ChangeStarts + 15, size - 3, way, isRight: false);
+            Write(Numbers.Rounded(_change < Amount.Zero ? -_change : _change), ChangeStarts + 15, size - 3, way, isRight: false);
         }
-        if (_isOut) DrawOut(new(Size.X - 14, Size.Y / 2));
-        else if (_isShort) DrawShort(new(Size.X - 14, Size.Y / 2));
+        if (_isOut) Marks.Out(this, new(Size.X - 14, Size.Y / 2));
+        else if (_isShort) Marks.Short(this, new(Size.X - 14, Size.Y / 2));
         DrawFocus(new Rect2(Vector2.Zero, Size).Grow(-4));
     }
 
@@ -121,17 +192,51 @@ internal sealed partial class GoodsRow : Pressable
         DrawString(font, new(x, (Size.Y - font.GetHeight(size)) / 2 + font.GetAscent(size)), text, fontSize: size, modulate: ink);
     }
 
-    private void DrawOut(Vector2 middle)
+    /// <summary>Its name, how much there is and what a week needs, and how long it lasts.</summary>
+    internal static Tip TipOf(GoodView good) => new(good.Name, good.IsOut ? Line.Of("fort-page/goods/out", ("needed", good.Needed)) : Line.Of("fort-page/goods/stock", ("stock", good.Stock), ("needed", good.Needed)))
     {
-        DrawArc(middle, 8, 0, MathF.Tau, 32, Colours.OutOnDark, 3.4f, true);
-        DrawLine(middle - new Vector2(5.5f, 5.5f), middle + new Vector2(5.5f, 5.5f), Colours.OutOnDark, 3.4f, true);
+        Rows = good.Weeks is { } weeks ? [new(Line.Of("fort-page/goods/lasts"), Amount.Of(weeks))] : [],
+    };
+}
+
+/// <summary>A good in trouble when there is no room for its line: its picture with the mark, no box round it.</summary>
+internal sealed partial class GoodSign : Pressable
+{
+    private readonly bool _isOut;
+    private readonly PictureBox _icon;
+
+    public GoodSign(KitTools kit, GoodView good, Action does) : base(kit, does)
+    {
+        (_isOut, Tip) = (good.IsOut, GoodsRow.TipOf(good));
+        AddChild(_icon = new(kit, "icons/goods/" + good.Good) { ShowBehindParent = true });
+        Resized += () => (_icon.Position, _icon.Size) = (Vector2.Zero, Size - new Vector2(3, 3));
     }
 
-    private void DrawShort(Vector2 middle)
+    public override void _Draw()
     {
-        DrawColoredPolygon([middle + new Vector2(0, -10), middle + new Vector2(11, 9), middle + new Vector2(-11, 9)], Colours.ShortOnDark);
-        DrawLine(middle + new Vector2(0, -3.5f), middle + new Vector2(0, 2.5f), Colours.Plate with { A = 1 }, 2.8f, true);
-        DrawCircle(middle + new Vector2(0, 5.8f), 1.6f, Colours.Plate with { A = 1 }, antialiased: true);
+        if (State is PressState.Under or PressState.Pressed) DrawRect(new(Vector2.Zero, Size), Colors.White with { A = .2f });
+        Vector2 at = Size - new Vector2(8, 8);
+        if (_isOut) Marks.Out(this, at, .72f);
+        else Marks.Short(this, at, .72f);
+        DrawFocus(new(Vector2.Zero, Size));
+    }
+}
+
+/// <summary>The two marks of a good in trouble, the same everywhere: out, a red crossed circle; short, a yellow triangle.</summary>
+internal static class Marks
+{
+    public static void Out(CanvasItem on, Vector2 middle, float size = 1)
+    {
+        on.DrawArc(middle, 8 * size, 0, MathF.Tau, 32, Colours.OutOnDark, 3.4f * size, true);
+        Vector2 across = new Vector2(5.5f, 5.5f) * size;
+        on.DrawLine(middle - across, middle + across, Colours.OutOnDark, 3.4f * size, true);
+    }
+
+    public static void Short(CanvasItem on, Vector2 middle, float size = 1)
+    {
+        on.DrawColoredPolygon([middle + new Vector2(0, -10) * size, middle + new Vector2(11, 9) * size, middle + new Vector2(-11, 9) * size], Colours.ShortOnDark);
+        on.DrawLine(middle + new Vector2(0, -3.5f) * size, middle + new Vector2(0, 2.5f) * size, Colours.Plate with { A = 1 }, 2.8f * size, true);
+        on.DrawCircle(middle + new Vector2(0, 5.8f) * size, 1.6f * size, Colours.Plate with { A = 1 }, antialiased: true);
     }
 }
 

@@ -1,4 +1,5 @@
 using Godot;
+using Misfits.Fort;
 
 namespace Misfits.Game.Fort;
 
@@ -46,14 +47,14 @@ public sealed partial class FortLayout
         return (start - left * wider, wider);
     }
 
-    private void Stair(int storey, int wall)
+    private void Stair(Flight stair)
     {
-        int design = new[] { 0, 1, 2, 0 }[(int)(Chance(wall * 4, storey, 7) * 4)];
-        Put(Band.Stairs, $"stair-{design}", new(wall * Column, FloorOf(storey) - 14), new() { IsBelow = storey < 0, IsFlipped = Turn(storey + _stairs.TakeWhile(stair => stair != (storey, wall)).Count(stair => stair.Storey == storey), 2) == 1 });
+        int design = new[] { 0, 1, 2, 0 }[(int)(Chance((int)(stair.Along * 4), stair.Storey, 7) * 4)];
+        Put(Band.Stairs, $"stair-{design}", new(stair.Along * Column, FloorOf(stair.Storey) - 14), new() { IsBelow = stair.Storey < 0, IsFlipped = !stair.RisesRight });
     }
 
     /// <summary>The company's banner hangs on two inner walls of the highest hall, or beside a narrow tower where no lower roof is in its way.</summary>
-    private HashSet<Place> Cloths()
+    private HashSet<Spot> Cloths()
     {
         if (_roofs.MaxBy(roof => roof.Storey) is not { Storey: > 0, IsCrown: true } hall) return [];
         IEnumerable<int> walls = hall.Count switch
@@ -62,7 +63,7 @@ public sealed partial class FortLayout
             2 => [hall.First + 1],
             _ => [hall.First + 1, hall.First + hall.Count - 1],
         };
-        return [.. walls.Select(wall => new Place(wall, hall.Storey))];
+        return [.. walls.Select(wall => new Spot(wall, hall.Storey))];
     }
 
     private void Hang(int wall, int storey)
@@ -76,7 +77,7 @@ public sealed partial class FortLayout
 
     private void Yard()
     {
-        List<int> onGround = [.. Enumerable.Range(_outline.First, _outline.Last - _outline.First + 1).Where(column => _outline.Has(column, 0))];
+        List<int> onGround = [.. Enumerable.Range(_outline.First, _outline.Last - _outline.First + 1).Where(column => _outline.HasFloor(column, 0))];
         if (onGround.Count == 0) return;
         float left = onGround[0] * Column, right = (onGround[^1] + 1) * Column;
         Pole(left - 960);

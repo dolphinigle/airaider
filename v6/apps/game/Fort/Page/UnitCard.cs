@@ -2,6 +2,8 @@ using Godot;
 using Misfits.Core;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Pieces;
+using Misfits.Game.People;
+using Misfits.Views;
 using Type = Misfits.Game.Kit.Type;
 
 namespace Misfits.Game.Fort.Page;
@@ -12,24 +14,22 @@ internal sealed partial class UnitCard : Pressable
     public static readonly Vector2 Whole = new(108, 142);
     private static readonly Rect2 Portrait = new(8.5f, 6.5f, 91, 88);
     private const int Rarest = 10;
-    private readonly CardView _card;
+    private readonly PersonView _card;
     private readonly Texture2D _paper;
 
-    public UnitCard(KitTools kit, string sort, CardView card, Action does) : base(kit, does)
+    public UnitCard(KitTools kit, SortBy sort, PersonView card, Action does) : base(kit, does)
     {
-        (_card, _paper) = (card, Printed.Of("card-" + NameOf(card.HalfStars)));
+        (_card, _paper) = (card, Printed.Of("card-" + NameOf(card.Star.Halves)));
         CustomMinimumSize = Size = Whole;
         (PivotOffset, TextureFilter) = (Whole / 2, TextureFilterEnum.LinearWithMipmaps);
         if (card.IsHurt) Material = Colours.Locked;
 
         Put(new PictureBox(kit, $"people/{card.Look}/face-1", fills: true), Portrait);
-        if (card.Works is { } works) Put(new Icon(kit, "buildings/" + works, null), new(Portrait.End - new Vector2(37, 36), new(38, 38)));
-        if (card.IsThrall) Put(new Icon(kit, "what-a-unit-is-or-does/thrall", null), new(74, 2, 32, 32));
-        else if (card.IsHurt) Put(new Icon(kit, "what-a-unit-is-or-does/hurt", null), new(74, 2, 32, 32));
-        else if (card.IsIdle) Put(new Icon(kit, "what-a-unit-is-or-does/idle", null), new(74, 2, 32, 32));
+        if (card.Place is { } works) Put(new Icon(kit, Signs.Of(works), null), new(Portrait.End - new Vector2(37, 36), new(38, 38)));
+        if (SignOf(card) is { } sign) Put(new Icon(kit, Signs.Is + sign, null), new(74, 2, 32, 32));
         Put(new Words(card.Name, TextSize.Small, Weight.Heavy) { Align = HorizontalAlignment.Center, GivesWay = true }, new(7, 94, 94, 24));
-        Put(new Icon(kit, "skills-and-attributes/" + sort, null), new(27, 114, 24, 24));
-        Put(new Words(Numbers.Rounded(Amount.Of(card.Skill)), TextSize.Small, Weight.Heavy), new(56, 113, 40, 24));
+        Put(new Icon(kit, Choices.SignOf(sort), null), new(27, 114, 24, 24));
+        Put(new Words(card.Lacks(sort) ? "-" : Numbers.Rounded(NumberFor(card, sort)), TextSize.Small, Weight.Heavy), new(56, 113, 40, 24));
         AddChild(new LevelDisc(card.Level) { UseParentMaterial = card.IsHurt });
     }
 
@@ -54,6 +54,26 @@ internal sealed partial class UnitCard : Pressable
         part.MouseFilter = MouseFilterEnum.Ignore;
         AddChild(part);
     }
+
+    /// <summary>The one thing that counts most, if it isn't their work: a small card has room for one.</summary>
+    private static string? SignOf(PersonView card) => card switch
+    {
+        { Stamp: { Kind: StampKind.Away } } => "on-a-quest",
+        { IsPatient: true } => "in-a-sickbed",
+        { IsHurt: true } => "hurt",
+        { IsOnVacation: true } => "on-vacation",
+        { IsIdle: true } => "idle",
+        { Standing: Units.Standing.Thrall } => "thrall",
+        _ => null,
+    };
+
+    private static Amount NumberFor(PersonView card, SortBy sort) => sort.Kind switch
+    {
+        SortKind.Skill => card.Skills.First(skill => skill.Skill.Name == sort.Of).Now,
+        SortKind.Attribute => card.Attributes.First(attribute => attribute.Attribute.Name == sort.Of).Now,
+        SortKind.Spirits => card.Spirits ?? Amount.Zero,
+        _ => Amount.Of(card.Level),
+    };
 
     private static string NameOf(int halfStars) => halfStars >= Rarest ? "5" : halfStars % 2 == 0 ? $"{halfStars / 2}" : $"{halfStars / 2}h";
 

@@ -1,30 +1,44 @@
+using Misfits.Core;
+using Misfits.Fort;
+using Misfits.Views;
+
 namespace Misfits.Game.Fort;
 
-/// <summary>Which places of the fort are built. Every roof, edge and end follows from it.</summary>
+/// <summary>
+/// The shape of the fort. Every roof, edge and end follows from it. A place is open floor; it has walls once something is built there or something lies on
+/// top of it, and under the ground always. A roof lies only on what is built.
+/// </summary>
 public sealed class Outline
 {
-    private readonly HashSet<Place> _built;
+    private readonly HashSet<Spot> _open, _built;
 
-    public Outline(IEnumerable<Place> built)
+    /// <param name="open">All places, built or not.</param>
+    public Outline(IEnumerable<Spot> open, IEnumerable<Spot> built)
     {
-        _built = [.. built];
-        First = _built.Min(place => place.Column);
-        Last = _built.Max(place => place.Column);
-        Storeys = [.. _built.Select(place => place.Storey).Distinct().OrderDescending()];
+        (_open, _built) = ([.. open], [.. built]);
+        First = _open.Min(place => place.Column);
+        Last = _open.Max(place => place.Column);
+        Storeys = [.. _open.Select(place => place.Floor).Distinct().OrderDescending()];
     }
+
+    public Outline(Seq<RoomView> rooms) : this(rooms.Select(room => room.Where), rooms.Where(room => room.Building is not null).Select(room => room.Where)) { }
 
     public int First { get; }
     public int Last { get; }
     /// <summary>From the top down.</summary>
     public IReadOnlyList<int> Storeys { get; }
 
-    public bool Has(int column, int storey) => _built.Contains(new(column, storey));
+    public bool HasFloor(int column, int storey) => _open.Contains(new(column, storey));
+    public bool HasRoom(int column, int storey) => _built.Contains(new(column, storey));
 
-    /// <summary>The highest storey of a column; -1 where nothing stands on the ground.</summary>
+    /// <summary>It stands between walls.</summary>
+    public bool HasWalls(int column, int storey) => HasFloor(column, storey) && (storey < 0 || HasRoom(column, storey) || HasFloor(column, storey + 1));
+
+    /// <summary>The highest storey with walls in a column; -1 where nothing stands on the ground.</summary>
     public int Top(int column)
     {
         int top = -1;
-        while (Has(column, top + 1)) top++;
+        while (HasWalls(column, top + 1)) top++;
         return top;
     }
 
@@ -34,13 +48,15 @@ public sealed class Outline
         for (int first = First; first <= Last;)
         {
             int storey = Top(first), last = first;
-            if (storey >= 0)
+            if (IsRoofed(first))
             {
-                while (last < Last && Top(last + 1) == storey) last++;
+                while (last < Last && Top(last + 1) == storey && IsRoofed(last + 1)) last++;
                 yield return (first, last - first + 1, storey);
             }
             first = last + 1;
         }
+
+        bool IsRoofed(int column) => Top(column) >= 0 && HasRoom(column, Top(column));
     }
 
     /// <summary>A number from 0 to 1 that is always the same for the same place, so that a fort looks the same each time.</summary>
@@ -51,27 +67,6 @@ public sealed class Outline
             int mixed = (int)((long)column * 73856093) ^ (int)((long)storey * 19349663) ^ (int)((long)what * 83492791);
             mixed ^= (int)((uint)mixed >> 13);
             return (uint)mixed % 1000 / 1000f;
-        }
-    }
-
-    /// <summary>
-    /// The flights of stairs: in front of the wall between two rooms, one from each storey to the next, from the ground two if there is room. Never right above
-    /// the one below, as long as there is another wall.
-    /// </summary>
-    public IEnumerable<(int Storey, int Wall)> Stairs()
-    {
-        HashSet<int> below = [];
-        foreach (int storey in Storeys.Where(storey => Storeys.Contains(storey + 1)).Order())
-        {
-            List<int> walls = [.. Enumerable.Range(First + 1, Last - First).Where(wall => new[] { wall - 1, wall }.All(column => Has(column, storey) && Has(column, storey + 1)))];
-            if (walls.Exists(wall => !below.Contains(wall))) walls.RemoveAll(below.Contains);
-            below = [];
-            if (walls.Count == 0) continue;
-            int first = walls[(int)(Chance(walls.Count, storey, 21) * walls.Count)];
-            below.Add(first);
-            // From the ground up everybody passes.
-            if (storey == 0 && walls.Exists(wall => Math.Abs(wall - first) > 1)) below.Add(walls.Find(wall => Math.Abs(wall - first) > 1));
-            foreach (int wall in below) yield return (storey, wall);
         }
     }
 }

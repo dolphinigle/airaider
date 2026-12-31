@@ -1,4 +1,5 @@
 using Godot;
+using Misfits.Fort;
 
 namespace Misfits.Game.Fort;
 
@@ -19,30 +20,27 @@ public sealed partial class FortLayout
         bool isBelow = storey < 0;
         for (int column = _outline.First; column <= _outline.Last; column++)
         {
-            if (!_outline.Has(column, storey)) continue;
+            if (!_outline.HasFloor(column, storey)) continue;
             float left = column * Column;
             bool isFlipped = Turn(column, 2) == 1;
             Put(Band.Walks, (storey == 0 ? "curb-" : "deck-") + Walk(Chance(column, storey, 5)), new(isFlipped ? left + Column : left, floor),
                 new() { IsBelow = isBelow, IsFlipped = isFlipped, Wider = storey == 0 ? RoofScale : WalkScale });
             Put(Band.Rails, "rail-r" + Rail(Chance(column, storey, 6)), new(left, floor + _pieces.RailAhead(storey)), new() { IsBelow = isBelow, Wider = WalkScale });
-            Lamp(column, storey);
+            if (_outline.HasRoom(column, storey)) Lamp(column, storey);
         }
         for (int wall = _outline.First; wall <= _outline.Last + 1; wall++)
         {
-            bool isLeft = _outline.Has(wall - 1, storey), isRight = _outline.Has(wall, storey);
+            bool isLeft = _outline.HasWalls(wall - 1, storey), isRight = _outline.HasWalls(wall, storey);
             if (isLeft && isRight) InnerWall(wall, storey, floor);
-            else if (isLeft || isRight)
-            {
-                OuterWall(wall, storey, floor, isOnLeft: isRight);
-                EndOfWalk(wall, storey, floor, isOnLeft: isRight);
-            }
+            else if (isLeft || isRight) OuterWall(wall, storey, floor, isOnLeft: isRight);
+            if (_outline.HasFloor(wall - 1, storey) != _outline.HasFloor(wall, storey)) EndOfWalk(wall, storey, floor, isOnLeft: _outline.HasFloor(wall, storey));
         }
     }
 
     private void InnerWall(int wall, int storey, float floor)
     {
         int[] row = storey < 0 ? CellarWalls[(-storey - 1) % CellarWalls.Length] : Walls[storey % Walls.Length];
-        int design = _cloths.Contains(new(wall, storey)) ? WallWithRod : _stairs.Contains((storey, wall)) ? row[Turn(wall, row.Length)] % BareWalls : row[Turn(wall, row.Length)];
+        int design = _cloths.Contains(new(wall, storey)) ? WallWithRod : _stairs.Any(stair => stair.Storey == storey && Math.Abs(stair.Along - wall) < HalfStair) ? row[Turn(wall, row.Length)] % BareWalls : row[Turn(wall, row.Length)];
         Put(Band.Front, (storey < 0 ? "wall-d" : "wall-u") + design, new(wall * Column, floor), WallShape(wall, storey, floor, Chance(wall + 3, storey, 8) < .5f, 20), DepthOf(wall, storey));
         foreach (int side in new[] { -1, 1 })
             Put(Band.Rails, $"wrap-{1 + Turn(wall, 2)}", new(wall * Column + side * (Wall / 2 - 19), floor + 34), new() { IsBelow = storey < 0, Scale = .62f });
@@ -80,7 +78,7 @@ public sealed partial class FortLayout
         _lamps.Add(new(at + new Vector2(0, 100), 190));
     }
 
-    private static float LampAt(Place place) => Turn(place.Column + place.Storey, 2) == 1 ? .2f : .8f;
+    private static float LampAt(Spot place) => Turn(place.Column + place.Floor, 2) == 1 ? .2f : .8f;
 
     private Shape WallShape(int wall, int storey, float floor, bool isFlipped, float below) => new()
     {
@@ -92,7 +90,8 @@ public sealed partial class FortLayout
         Cut = Between(-Endless, Endless, IsHighest(wall, storey) ? floor - RoomHigh - 6 : floor - Storey, floor + below),
     };
 
-    private bool IsHighest(int wall, int storey) => Math.Max(_outline.Top(wall - 1), _outline.Top(wall)) == storey;
+    // Under open floor there is no roof: the wall reaches up to it.
+    private bool IsHighest(int wall, int storey) => Math.Max(_outline.Top(wall - 1), _outline.Top(wall)) == storey && !_outline.HasFloor(wall - 1, storey + 1) && !_outline.HasFloor(wall, storey + 1);
 
     // A roof lies in front of the walls it sits on and behind the walls of a taller part beside it.
     private float DepthOf(int wall, int storey) => IsHighest(wall, storey) ? storey : storey + .6f;

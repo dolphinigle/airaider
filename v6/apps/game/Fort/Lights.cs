@@ -20,18 +20,3 @@ internal sealed partial class Lights : Node2D
             DrawRect(new(light.At - new Vector2(light.Wide, light.Wide), new Vector2(light.Wide, light.Wide) * 2), Colors.White with { A = _strength });
     }
 }
-
-/// <summary>The shadow on the floor under everybody.</summary>
-internal sealed partial class FootShadows(IEnumerable<FortPerson> people) : Node2D
-{
-    private const float Wide = 38, Flat = .16f;
-
-    public override void _Draw()
-    {
-        foreach (FortPerson person in people)
-        {
-            DrawSetTransform(person.Feet, 0, new(1, Flat));
-            DrawCircle(Vector2.Zero, Wide * person.Centimetre, new(.08f, .04f, .06f, .46f));
-        }
-    }
-}

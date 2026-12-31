@@ -2,6 +2,7 @@ using Godot;
 using Misfits.Core;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Pieces;
+using Misfits.Views;
 
 namespace Misfits.Game.Fort.Page;
 
@@ -24,8 +25,9 @@ internal sealed partial class RoomNames : Control
         _names.Clear();
         foreach (RoomView room in rooms)
         {
-            Words name = new(kit, room.Name, TextSize.Small, Weight.Bold) { Ink = Colours.OnDark, Align = HorizontalAlignment.Center, GivesWay = true };
-            _names.Add((name, new((room.Place.Column + .5f) * FortLayout.Column, -room.Place.Storey * FortLayout.Storey - FortLayout.RoomHigh)));
+            if (room.Name is not { } called) continue;
+            Words name = new(kit, called, TextSize.Small, Weight.Bold) { Ink = Colours.OnDark, Align = HorizontalAlignment.Center, GivesWay = true };
+            _names.Add((name, new((room.Where.Column + .5f) * FortLayout.Column, FortLayout.FloorOf(room.Where.Floor) - FortLayout.RoomHigh)));
             AddChild(name);
         }
         Follow();

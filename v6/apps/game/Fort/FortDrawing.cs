@@ -1,5 +1,6 @@
 using Godot;
 using Misfits.Game.Pictures;
+using Misfits.Views;
 
 namespace Misfits.Game.Fort;
 
@@ -20,16 +21,17 @@ internal sealed class FortDrawing
         Lay("print", Layout.Items.Where(IsInTheEarth).SelectMany(CellarShadow));
         Lay("room", rooms.Select(room => new Stroke(room.Picture.Key, FortLayout.PictureOf(room.Frame), false, new(room.Lamp, 1, 1), room.Frame)));
         Lay("print", rooms.SelectMany(FrameShadow));
-        _layers.Add(_ => new FootShadows(rooms.SelectMany(room => room.People)));
-        Lay("people", rooms.SelectMany(room => room.Decoration is { } thing ? Shown(new(thing)) : []).Concat(rooms.SelectMany(room => room.People).SelectMany(Person)));
+        Lay("thing", Layout.Things.SelectMany(thing => Shown(new(thing))));
+        FortPeople? people = null;
+        _layers.Add(pictures => people = new(pictures, new(tables), Layout));
         Lay("print", rooms.Where(room => room.Picture.Front is not null).Select(room => new Stroke(room.Picture.Front!, FortLayout.PictureOf(room.Frame), false, Colors.White, room.Frame)));
         Lay("print", Layout.Items.Where(item => item.Band == Band.Front).SelectMany(item => new[] { new Stroke(item) }.Concat(Shades(item))));
         _layers.Add(_ => new Lights(Layout.Windows, .4f));
         foreach (FlagPlace place in Layout.Flags) _layers.Add(pictures => new FlagCloth(pictures, view.Flag, place));
         Lay("print", Of(Band.Stairs).SelectMany(stair => stair.Outline(Dark with { A = .5f }, new(24, 18), 10, 8).Append(stair)));
         Lay("print", Of(Band.Walks));
-        _layers.Add(_ => new FootShadows(Layout.Walkers));
-        Lay("people", Layout.Walkers.SelectMany(Person));
+        Lay("thing", Layout.WallThings.SelectMany(thing => Shown(new(thing))));
+        _layers.Add(_ => people!.OnTheWay);
         Lay("print", Of(Band.Rails).Concat(Of(Band.Ends)).Concat(Of(Band.Lamps)));
         _layers.Add(_ => new Lights(Layout.Lamps, .7f));
     }
@@ -87,15 +89,4 @@ internal sealed class FortDrawing
     }
 
     private static IEnumerable<Stroke> Shown(Stroke stroke) => stroke.Outline(Dark with { A = .4f }, new(30, -4), 10, 8).Append(stroke);
-
-    /// <summary>Somebody with their shadow on the wall behind them and a warm light round them.</summary>
-    private static IEnumerable<Stroke> Person(FortPerson person)
-    {
-        Color warm = new("ffc470"), bright = new("fff0cc");
-        Stroke stroke = new(person.Pose.Key, person.Box, person.IsMirrored, Colors.White, null, person.Pose.Box);
-        return stroke.Outline(Dark with { A = .5f }, new(46, -6), 14, 8)
-            .Concat(stroke.Outline(warm with { A = .34f }, Vector2.Zero, 11, 12))
-            .Concat(stroke.Outline(bright with { A = .8f }, Vector2.Zero, 4, 8))
-            .Append(stroke);
-    }
 }

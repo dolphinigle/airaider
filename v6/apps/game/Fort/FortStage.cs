@@ -1,5 +1,6 @@
 using Godot;
 using Misfits.Game.Kit;
+using Misfits.Views;
 
 namespace Misfits.Game.Fort;
 
@@ -7,6 +8,7 @@ namespace Misfits.Game.Fort;
 public sealed partial class FortStage(KitTools kit) : Control
 {
     private const float Step = 1.15f;
+    private readonly Walks _walks = new(Random.Shared);
     private FortPicture? _picture;
     private FortCamera _camera;
     private float _farthest;
@@ -37,7 +39,7 @@ public sealed partial class FortStage(KitTools kit) : Control
         FortDrawing drawing = before is null ? new(view, kit.Tables) : await Task.Run(() => new FortDrawing(view, kit.Tables));
         if (before is not null && IsInstanceValid(this)) await Frame();
         if (turn != _turn || !IsInstanceValid(this)) return false;
-        FortPicture next = new(kit.Pictures, kit.Tables, drawing);
+        FortPicture next = new(kit.Pictures, kit.Tables, drawing, _walks);
         if (before is not null)
         {
             // Made in one frame, drawn in the next.
