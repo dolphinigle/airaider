@@ -118,47 +118,50 @@
   ]
  },
  {
-  "id": "h003",
+  "id": "h005",
   "set": "The Mail Room",
   "row": "Buildings where nobody works",
-  "thing": "Mail Room",
-  "star": 2,
+  "thing": "Mail Room, where the letters of our retired mercs arrive",
+  "star": 1,
   "side": "good",
-  "needs": "our {mail room} stands",
+  "needs": "our {mail room} stands and at least one of our mercs has retired",
   "when": [
    {
     "t": "building",
     "is": "mail room"
+   },
+   {
+    "t": "retired"
    }
   ],
-  "general": "Something in our {mail room} was hard to deliver. We took the trouble, and a faction likes us better for it.",
-  "effect": "favour up with one faction",
+  "general": "A letter from somebody who has retired from our company, or our answer to it, teaches the mercs something.",
+  "effect": "the mercs gain a little XP",
   "draw": 3,
-  "scene": "mercs, men and women, crowd round a table in the mail room over one open love letter, guessing, amused and touched; shelves with letters behind them, a white pigeon on a shelf",
+  "scene": "mercs, men and women, crowd round one small table in the mail room, all wanting to write the same letter, laughing; one holds the quill, another acts out a sword fight",
   "cards": [
    {
     "v": 1,
     "who": "men",
-    "title": "The Letter Under the Table",
-    "text": "A soldier's letter to his old father had lain under the table in our {mail room} for weeks. Our messenger was ashamed and rode all night to bring it. The old man told everybody, and his faction likes us better now.",
-    "sprites": {
-     "all": "walk"
-    }
-   },
-   {
-    "v": 2,
-    "who": "women",
-    "title": "Always Too Late",
-    "text": "A letter for a travelling singer always came too late. Then it reached our {mail room}, and our women asked at every inn until they found her. Now she sings about us, and one faction likes us better.",
+    "title": "Ask an Old Friend",
+    "text": "Our men could not agree on how to fight in deep mud, so they wrote to a friend who has retired. The answer came to our {mail room} today. They tried it out at once, and learned something from it.",
     "sprites": {
      "all": "talk"
     }
    },
    {
+    "v": 2,
+    "who": "women",
+    "title": "Old Letters by Candlelight",
+    "text": "In the evening the women sat in our {mail room} and read old letters aloud. One was from a retired friend, about every mistake a merc can make on a quest. They laughed a lot, and learned something too.",
+    "sprites": {
+     "all": "leisure"
+    }
+   },
+   {
     "v": 3,
     "who": "men and women",
-    "title": "Which Lady Is It?",
-    "text": "A letter in our {mail room} had no name on it. Inside, a knight asked a lady to marry him. We guessed which lady it was, and took it to her. She said yes, and their faction likes us better.",
+    "title": "One Letter, Ten Writers",
+    "text": "A friend who has retired asked what is new here. All the mercs in our {mail room} wanted to answer, and each told about a fight. The letter is very long now, and they learned something from each other.",
     "sprites": {
      "all": "talk"
     }
@@ -166,19 +169,19 @@
    {
     "v": 4,
     "who": "men and women",
-    "title": "The Parcel Moved",
-    "text": "A parcel in our {mail room} moved, and nobody wanted to touch it. One merc opened it, and a kitten looked out. It was a present for a queen. We took it to her, and her faction likes us better.",
+    "title": "Three Pages About Boots",
+    "text": "A retired friend sent three pages about boots and long marches to our {mail room}. The mercs laughed about it, but then they tried everything it said. Their feet stopped hurting, and they learned something.",
     "sprites": {
-     "all": "surprised"
+     "all": "work"
     }
    }
   ]
  },
  {
-  "id": "h004",
-  "set": "The Mail Room is built",
+  "id": "h006",
+  "set": "A building is built",
   "row": "A new building stands",
-  "thing": "Mail Room",
+  "thing": "Mail Room, where the letters of our retired mercs will arrive",
   "star": 3,
   "side": "",
   "needs": "",
@@ -187,15 +190,69 @@
   "effect": "",
   "draw": 5,
   "head": "MAIL ROOM BUILT",
-  "scene": "in the new mail room a grinning merc peeks round a shelf full of pigeonholes while his friend, surprised and pleased, opens the letter",
+  "scene": "in the new, still nearly empty mail room a proud young merc hangs a small wooden sign on the best pigeonhole; an amused woman merc watches him",
   "cards": [
    {
     "v": 5,
-    "who": "two of our mercs, men; a woman may be behind",
-    "title": "A Letter to the Next Bed",
-    "text": "Our {mail room} is open, with a shelf for the letters and a little house for the pigeons. One merc was so happy that he wrote to his friend in the next bed. He got an answer the same evening.",
+    "who": "one of our mercs, a man; others of our mercs may be there",
+    "title": "A Shelf for Later",
+    "text": "Our {mail room} is open, and friends who retire can stay in touch with us now. One merc has already chosen the best shelf for his letters. He is going to retire in thirty years.",
     "sprites": {
      "all": "celebrate"
+    }
+   }
+  ]
+ },
+ {
+  "id": "h007",
+  "set": "A building reaches tier 2",
+  "row": "A building reaches tier 2, 3 or 4",
+  "thing": "Holiday Room",
+  "to": "Cozy Holiday Room",
+  "star": 1,
+  "side": "",
+  "needs": "",
+  "when": null,
+  "general": "",
+  "effect": "",
+  "draw": 3,
+  "head": "COZY HOLIDAY ROOM BUILT",
+  "scene": "he lies in a big soft bed, caught, the blanket pulled up to his chin; the captain, a woman, stands over him with a breakfast tray on which a hammer lies beside the bread, smiling sweetly",
+  "cards": [
+   {
+    "v": 1,
+    "who": "men",
+    "title": "Open or Closed?",
+    "text": "Our Holiday Room is a Cozy Holiday Room now, with a second bed. Two mercs slept there on the first night. One likes the window open and the other likes it closed, so they kept getting up to change it.",
+    "sprites": {
+     "all": "rest"
+    }
+   },
+   {
+    "v": 2,
+    "who": "women",
+    "title": "Slippers on Guard",
+    "text": "Soft slippers stand beside the beds in our new Cozy Holiday Room. A merc put them on for a moment, just to see how they feel. She forgot about them, and stood guard in them all night.",
+    "sprites": {
+     "all": "idle"
+    }
+   },
+   {
+    "v": 3,
+    "who": "men and women",
+    "title": "Breakfast in Bed",
+    "text": "A merc lay down in our new Cozy Holiday Room in the morning, though he was not on vacation, and called for breakfast. The captain brought it to him herself. His hammer lay on the tray, next to the bread.",
+    "sprites": {
+     "all": "rest"
+    }
+   },
+   {
+    "v": 4,
+    "who": "men and women",
+    "title": "Too Soft to Get Up",
+    "text": "The couch in our new Cozy Holiday Room is so soft that a merc could not get up again. She called a friend, and he pulled her out. Then he sat down to try it himself.",
+    "sprites": {
+     "all": "surprised"
     }
    }
   ]

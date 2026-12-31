@@ -484,6 +484,7 @@ Page: https://claude.ai/artifact/A1H4YWh59gqdZ5RGvZJ7Kj (`lands_page2.py`): the 
 
 ## 31 December 2026: the Holiday Room, the Mail Room and people on vacation (D-1103 point 4164)
 
-- 25 events, 94 stories: 3 of somebody on vacation (1★), 11 a building (built 1, tiers 2 to 4 two each, the place itself 4). Pilot of four, not in the final list: `table/rooms/pilot.json` (h001 to h004), `rooms_new.py` (plan, prompts), `rooms_page.py`. Pictures h001-3, h002-3, h003-3, h004-5 in `raw/gentle/pics/`; two were drawn twice (a third hand), the first tries in `raw/rooms/first/`.
-- New for the game: the trigger `vacation` ("somebody is on vacation").
-- **To do after a yes:** the other 21. The 12 tier-ups need the two buildings' tier names and what stands in the room at each tier (E-0648 `tiers.txt`, E-0691 `layouts.txt`), which don't exist yet; then both go into `table/buildings.json`.
+- 25 events, 94 stories: 3 of somebody on vacation (1★), 11 a building (built 1, tiers 2 to 4 two each, the place itself 4). Pilot of five, one from each category, not in the final list: `table/rooms/pilot.json` (h001, h002, h005 to h007), `rooms_new.py` (plan, prompts), `rooms_page.py`. Pictures h001-3, h002-3, h005-3, h006-5, h007-3 in `raw/gentle/pics/`; two were drawn twice (a third hand), the first tries in `raw/rooms/first/`.
+- **The Mail Room is only for keeping in touch with our own retired mercs** (the designer: "mail room bad. pls check what mail room is for"): h003 and h004 told of strangers' letters, `table/rooms/rejected.json`. A retired friend in a story is never he or she and has no trade: their epilogue decides that.
+- New for the game: the triggers `vacation` ("somebody is on vacation") and `retired` ("at least one of our mercs has retired").
+- **To do after a yes:** the other 21. The 12 tier-ups need the two buildings' tier names and what stands in the room at each tier (E-0648 `tiers.txt`, E-0691 `layouts.txt`), which don't exist yet ("Cozy Holiday Room" and its second bed in the pilot are stand-ins); then both go into `table/buildings.json`.
