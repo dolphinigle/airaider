@@ -3,7 +3,10 @@ using Misfits.Content;
 using Misfits.Game.Gallery;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Layers;
+using Misfits.Game.Pictures;
 using Misfits.Game.Screens;
+using Misfits.Game.Sound;
+using Misfits.Media;
 
 namespace Misfits.Game;
 
@@ -17,16 +20,20 @@ public sealed partial class Main : Control
         string[] asked = OS.GetCmdlineUserArgs();
         TipLayer tips = new();
         Toasts toasts = new();
-        // Until the sound player stands, the interface is silent.
-        KitTools kit = new(new(new Teller(Texts.Read(ContentHere.Folder, "en")), isStretched: asked.Contains("--long")), tips, _ => { });
+        IMediaSource media = MediaHere.Open(out _);
+        PictureLoader pictures = new(media, PictureLimits.Usual);
+        SoundPlayer sounds = new(media);
+        Phrasebook book = new(new Teller(Texts.Read(ContentHere.Folder, "en")), isStretched: asked.Contains("--long"));
+        KitTools kit = new(book, pictures, tips, sound => sounds.Play(sound));
 
         string? piece = After(asked, Kit + "=");
-        OpenThings open = new(piece is null ? new Control() : new AllPieces(kit), kit.Sound);
-        foreach (Node part in new Node[] { open, toasts, tips }) AddChild(part);
+        OpenThings open = new(new Control(), kit.Sound);
+        foreach (Node part in new Node[] { pictures, sounds, open, toasts, tips }) AddChild(part);
         MoveChild(GetNode("BuildNumber"), -1);
         GetNode<Label>("BuildNumber").Text = BuildNumber.Short;
 
         if (piece is not null) KitGallery.Open(this, kit, open, toasts, piece, After(asked, "--pictures="));
+        else if (asked.Contains("--try")) KitTrial.Run(this, kit, open);
         else
         {
             SaveBoxes saves = new(kit, open, new(ProjectSettings.GlobalizePath("user://saves")), _ => { }, TimeProvider.System);
@@ -34,7 +41,7 @@ public sealed partial class Main : Control
             open.EscapeOnGround += () => MenuBox.Open(kit, open, saves, new("", CanSave: false, _ => { }, open.CloseAll));
         }
         GD.Print($"Fort Misfits {BuildNumber.Full} is open.");
-        if (OS.GetCmdlineUserArgs().Contains("--measure"))
+        if (asked.Contains("--measure"))
             AddChild(new Measure.Measuring());
     }
 

@@ -425,6 +425,8 @@ Every piece that two or more screens use. It takes a part of a view and draws it
 
 ### First: before any screen (step 2)
 
+**Built** (2.8): each is a class in `v6/apps/game/Kit`, called as in this table where Godot has no such name already (`WordButton`, `SignButton`, `WoodenBoard`, `ScrollList`, `PictureBox`, `ThingPopup`, `NumberText`). See them all: `v6/tools/kit.sh <folder>`. A piece gets a `Line`, never a finished word, so everything can be translated. **Still open:** the hourglass over a number (with the first gauge), an icon's paper rim on dark (with the fort).
+
 | Piece | Shows | States and sizes | Used on | Picture |
 |---|---|---|---|---|
 | **Words** | live text from the string table, in Merriweather (2770) | six sizes; flavor text small, dark grey; shrinks for a long name, never cut | all | have: `v6/apps/game/fonts/merriweather/` |
@@ -432,15 +434,15 @@ Every piece that two or more screens use. It takes a part of a view and draws it
 | **Icon** | one word of the game as a woodcut; says its name under the pointer (4121) | four sizes; plain or with a paper rim on dark; grey when locked | all | have: E-0670, listed in its `where.json` |
 | **Paper** | the sheet everything lies on; one colour (3713) | page, sheet, small card; with or without a woodcut behind it | all but the fort | code: one even colour (2439; *Claude's*); the woodcuts: [woodcuts.md](woodcuts.md) |
 | **Dark shade** | the see-through ground of what lies on the fort | plate, column, row | fort and its dresses, reveal cards (3719) | code |
-| **Button** | an icon and words that name the deed | rest, under, pressed, not possible, red; small, large, round; with a price | all | **have:** `v6/apps/game/kit/button-long`, `-short`, `-round`; one black and white drawing for every state, the colours of each state in E-0783 `show.py` |
-| **Wooden board** | the one big step | End Week, Next Week; grey with its reason | fort, End the week?, report | have: E-0669 `raw/pics/button-a.png` |
+| **Button** | an icon and words that name the deed | rest, under, pressed, not possible, red; small, large, round; with a price | all | **have:** `v6/apps/game/Kit/drawn/button-long`, `-short`, `-round`; one black and white drawing for every state, the colours of each state in E-0783 `show.py` |
+| **Wooden board** | the one big step | End Week, Next Week; grey with its reason | fort, End the week?, report | have: `v6/apps/game/Kit/drawn/board`, that of E-0669 without its words (E-0783) |
 | **Tooltip** | a name, a sentence, where a number comes from | one; at the pointer, never outside the screen | all | paper |
 | **Why-list** | the reasons somebody can't, or the parts of a sum | one reason in line; several in the tooltip | all buttons, seats, Morale, prices | code |
 | **Dialog** | the general dialog | question, list, name, settings; red, gold, blue; three widths | section 2, "The general dialog" | have: `docs/img/concept-art/dialog-strips/` |
 | **Popup** | a sheet over a darkened screen | one to three sizes; with Back | a good and the 22 other kinds of [popups.md](popups.md), goal, story, step of Prestige | paper; its carvings: have, `docs/img/concept-art/popup-strips/` |
 | **Page** | the frame of a page: title, tabs, cross or back arrow | with carved strips or without; on the oak gallery | all pages | strips: have |
-| **Tabs** | the parts of a page | open, closed, with a number, locked | buildings, Market, goals, Character | have: `v6/apps/game/kit` |
-| **List** | rows or cards that are recycled; keeps its place | rows, cards, pages with arrows; empty says so | section 2, "What is recycled" | scroll bar: have: `v6/apps/game/kit` |
+| **Tabs** | the parts of a page | open, closed, with a number, locked | buildings, Market, goals, Character | have: `v6/apps/game/Kit/drawn` |
+| **List** | rows or cards that are recycled; keeps its place | rows, cards, pages with arrows; empty says so | section 2, "What is recycled" | scroll bar: have: `v6/apps/game/Kit/drawn` |
 | **Picture** | a place for a picture that the loader fills | waiting (quiet paper, no jump in size), there, missing | all | code |
 | **Working** | that something is being worked out | a small hourglass on the old answer; on a whole page a turning one | gauges, teaching, AI | have: E-0670, "Time / Grace weeks" |
 | **Toast** | one short line at the edge | good, bad, plain; several wait in a row | all | paper |

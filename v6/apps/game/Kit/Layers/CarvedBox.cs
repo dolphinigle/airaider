@@ -8,7 +8,7 @@ public sealed partial class CarvedBox : PanelContainer
 {
     private const int Strip = 50, Side = 32, Edge = 2;
 
-    public CarvedBox(float wide, Func<bool, Carving> carving, int top, int bottom)
+    public CarvedBox(KitTools kit, float wide, CarvingOf carving, int top, int bottom)
     {
         CustomMinimumSize = new(wide, 0);
         StyleBoxFlat look = Sheet.LookOf(SheetKind.Sheet);
@@ -19,9 +19,9 @@ public sealed partial class CarvedBox : PanelContainer
         MarginContainer middle = new() { SizeFlagsHorizontal = SizeFlags.ExpandFill };
         foreach ((string margin, int size) in new[] { ("margin_left", Side), ("margin_right", Side), ("margin_top", top), ("margin_bottom", bottom) }) middle.AddThemeConstantOverride(margin, size);
         middle.AddChild(Inside);
-        across.AddChild(carving(false));
+        across.AddChild(new Carving(kit, carving, Strip, isMirrored: false));
         across.AddChild(middle);
-        across.AddChild(carving(true));
+        across.AddChild(new Carving(kit, carving, Strip, isMirrored: true));
         AddChild(across);
     }
 
@@ -37,6 +37,4 @@ public sealed partial class CarvedBox : PanelContainer
         float in_ = Strip + 14;
         over.Resized += () => button.Position = new(isLeft ? in_ : over.Size.X - in_ - button.Size.X, 14);
     }
-
-    internal static Func<bool, Carving> Strips(string file, int column = 0, int columns = 1) => isMirrored => new(file, Strip, isMirrored, column, columns);
 }

@@ -28,8 +28,9 @@ public sealed class Phrasebook(Teller teller, bool isStretched = false)
         foreach (string word in text.Split(' '))
         {
             if (longer.Length > 0) longer.Append(' ');
-            foreach (char letter in word) longer.Append("aeiouAEIOU".IndexOf(letter) is var at and >= 0 ? "äéïôûÄÉÏÔÛ"[at] : letter);
-            if (word.Any(char.IsLetter)) longer.Append("enschaft".AsSpan(0, Math.Min(8, (word.Length + 1) / 2)));
+            int letters = word.Count(char.IsLetter), end = 1 + word.AsSpan().LastIndexOfAnyExceptInRange('!', '?'); // before a full stop or a question mark
+            foreach (char letter in word.AsSpan(0, end)) longer.Append("aeiouAEIOU".IndexOf(letter) is var at and >= 0 ? "äéïôûÄÉÏÔÛ"[at] : letter);
+            longer.Append("enschaftlich".AsSpan(0, Math.Min(12, (letters + 1) / 2))).Append(word.AsSpan(end));
         }
         return longer.ToString();
     }

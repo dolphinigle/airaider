@@ -9,7 +9,7 @@ public enum Tone { Plain, Good, Bad }
 /// <summary>Short lines at the lower right edge, for what happened and has no place on the open screen. Each goes by itself; too many wait their turn.</summary>
 public sealed partial class Toasts : CanvasLayer
 {
-    private const int Most = 3, Edge = 24, Widest = 560;
+    private const int Most = 3, Edge = 40, Widest = 560;
     private const double Stays = 4, Fades = .3;
     private readonly Queue<(KitTools Kit, Line Says, Tone Tone)> _waiting = new();
     private readonly VBoxContainer _shown = new() { MouseFilter = Control.MouseFilterEnum.Ignore, Alignment = BoxContainer.AlignmentMode.End };

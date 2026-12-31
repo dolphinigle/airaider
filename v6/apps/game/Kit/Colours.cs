@@ -18,6 +18,12 @@ public static class Colours
         Rest = new(Card, Ink, Ink), Under = new(Of(0xfffcf2), Of(0x7a4a1e), Ink), Pressed = new(Of(0xdecba4), Ink, Ink), Impossible = new(Paper, Of(0x9e8e74), Faint),
         Deed = new(Good, Of(0x163a26), Card), Loss = new(Bad, Of(0x541410), Card);
 
+    /// <summary>Takes the colours out of a coloured picture: what isn't built or can't be done yet.</summary>
+    public static readonly ShaderMaterial Locked = new()
+    {
+        Shader = new() { Code = "shader_type canvas_item; void fragment() { float grey = dot(COLOR.rgb, vec3(.3, .59, .11)); COLOR.rgb = mix(vec3(grey), vec3(.9, .85, .74), .35); }" },
+    };
+
     /// <summary>The same thing under the pointer, or pressed.</summary>
     public static Print Lighter(this Print print) => print with { Ground = print.Ground.Lightened(.14f) };
     public static Print Darker(this Print print) => print with { Ground = print.Ground.Darkened(.2f) };

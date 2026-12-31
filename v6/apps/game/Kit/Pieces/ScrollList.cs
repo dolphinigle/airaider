@@ -8,7 +8,7 @@ namespace Misfits.Game.Kit.Pieces;
 /// </summary>
 public sealed partial class ScrollList : Control
 {
-    private const float Bar = 24, Gap = 12, AWheel = .8f, LeastHandle = 60;
+    private const float Bar = 24, Gap = 12, LeastHandle = 60;
     private readonly Func<Control> _make;
     private readonly Action<Control, int> _fill;
     private readonly float _rowHigh;
@@ -64,7 +64,7 @@ public sealed partial class ScrollList : Control
     {
         if (happened is InputEventMouseButton { Pressed: true, ButtonIndex: MouseButton.WheelUp or MouseButton.WheelDown } wheel && Farthest > 0)
         {
-            ScrollTo(Place + (wheel.ButtonIndex == MouseButton.WheelDown ? 1 : -1) * _rowHigh * AWheel * (wheel.Factor > 0 ? wheel.Factor : 1));
+            ScrollTo(Place + (wheel.ButtonIndex == MouseButton.WheelDown ? 1 : -1) * Each);
             AcceptEvent();
         }
         else if (happened is InputEventMouseButton { ButtonIndex: MouseButton.Left } press) Hold(press);

@@ -30,7 +30,7 @@ internal sealed partial class SaveRow : PanelContainer
         across.AddChild(says);
         across.AddChild(_auto = new Badge(kit, Line.Of("saves/autosave")));
         across.AddChild(new WordButton(kit, deed, () => does(_save!), Deed.Main, ButtonSize.Small) { SizeFlagsVertical = SizeFlags.ShrinkCenter });
-        across.AddChild(_delete = new SignButton(kit, "cross", Line.Of("saves/delete"), () => deletes(_save!), 44));
+        across.AddChild(_delete = SignButton.WithIcon(kit, "buttons/delete", Line.Of("saves/delete"), () => deletes(_save!), 44));
         AddChild(across);
     }
 

@@ -25,6 +25,7 @@ internal static class KitGallery
             Show(kit, open, toasts, view);
             if (folder is null) return;
             for (int frame = 0; frame < FramesToSettle; frame++) await on.ToSignal(on.GetTree(), SceneTree.SignalName.ProcessFrame);
+            while (!kit.Pictures.IsComplete) await on.ToSignal(on.GetTree(), SceneTree.SignalName.ProcessFrame);
             RenderingServer.ForceDraw();
             on.GetViewport().GetTexture().GetImage().SavePng(Path.Combine(folder, view + (kit.Book.IsStretched ? "-long.png" : ".png")));
         }
@@ -37,6 +38,7 @@ internal static class KitGallery
         MenuOf game = new("The Iron Larks", CanSave: what != "menu-page", _ => { }, () => { });
         switch (what)
         {
+            case "buttons" or "pieces": open.Open(new AllPieces(kit, isButtons: what == "buttons"), Layer.Page); break;
             case "question":
                 Dialog.Ask(kit, open, new(Line.Of("gallery/ask/title"), Line.Of("gallery/ask/says"), Line.Of("gallery/button/loss")) { Stays = Line.Of("gallery/ask/stays"), Mood = Mood.Loss, About = About.PersonOrName }, () => { });
                 break;
@@ -44,7 +46,7 @@ internal static class KitGallery
             case "save": saves.OpenSave(game.Company, _ => { }); break;
             case "load": saves.OpenLoad(isInGame: true); break;
             case "options": OptionsBox.Open(kit, open); break;
-            case "popup": ThingPopup.Open(kit, open, Brave(kit)).Show(Brave(kit)); break;
+            case "popup": ThingPopup.Open(kit, open, Trait(kit, Line.Of("gallery/popup/other"))).Show(Trait(kit, Line.Of("gallery/popup/name"))); break;
             case "page":
                 Tabs tabs = new(kit, [new(Line.Of("gallery/tab/work")), new(Line.Of("gallery/tab/people"), 3), new(Line.Of("gallery/tab/upgrades"))], 0, _ => { });
                 open.Open(new Page(kit, Line.Of("gallery/page"), cameFrom: true, open.CloseTop, tabs), Layer.Page);
@@ -57,7 +59,7 @@ internal static class KitGallery
         }
     }
 
-    private static PopupOf Brave(KitTools kit) => new("trait", Line.Of("gallery/popup/name"), Line.Of("gallery/popup/kind"))
+    private static PopupOf Trait(KitTools kit, Line name) => new("popups/trait", name, Line.Of("gallery/popup/kind"))
     {
         Flavor = Line.Of("gallery/words/flavor"),
         Cards = () => [Card(kit, Line.Of("gallery/popup/gives"), 5), Card(kit, Line.Of("gallery/popup/helps"), 12)],

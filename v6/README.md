@@ -7,6 +7,8 @@
 | `packages/simulation/<Module>` | the rules, a project for each module, its tests beside it in `<Module>.Tests` |
 | `packages/session` | one open game: commands, saving, slow answers |
 | `apps/game`, `apps/cli` | the game in Godot, the same game as text |
+| `apps/game/Kit` | the pieces every screen is made of: `Pieces` (words, buttons, tabs, lists, icons ...), `Layers` (what opens over what: page, popup, dialog, tooltip, notices), `Screen`, `Opening` ("popup or page?"), and what is `drawn` |
+| `tools/kit.sh <folder>`, `tools/try.sh` | pictures of every piece in every state, also in a made-up long language; a trial that presses, scrolls and types. Both without a screen |
 | `content`, `tools/content` | the tables, and what brings and checks them |
 | `tools/media` | where every finished picture and sound lies, what it is called in the game, and the packs |
 | `tools/analyzers` | our own rules for code: MF1001 no decimals, MF1002 no clock, file or foreign dice, MF1003 no hash table's order (all three in the rules of the game only); MF2001 and MF2002, a long file or function, ask for an answer but stop nothing |

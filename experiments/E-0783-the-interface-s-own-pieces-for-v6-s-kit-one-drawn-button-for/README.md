@@ -5,7 +5,7 @@ date: 2026-12-31
 status: done           # planned | running | done | abandoned
 type: sim                 # sim | playtest | lab | judge | research
 question: Which pieces must be drawn for the first part of the Kit, and does one black-and-white button serve every state and colour?
-verdict: "Three sheets, 18 pieces, all in v6/apps/game/kit; one black and white drawing serves every state and length"  # one line, filled in when done: the answer
+verdict: "Three sheets and a board, 19 pieces, all in v6/apps/game/Kit/drawn; one black and white drawing serves every state and length"  # one line, filled in when done: the answer
 decisions: []             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -47,10 +47,12 @@ Which pieces does the first part of v6's Kit need ([v6-screens.md](../../docs/de
 
 ## Verdict
 
-One black and white drawing serves every state, colour and length. All 18 pieces are in the game's `kit`.
+One black and white drawing serves every state, colour and length. All 18 pieces are in the game's `Kit/drawn`.
+
+**The wooden board, 01:41:** the accepted board of E-0669 has "Next Week" painted into it, and words are live text. One call with that picture attached, 45 seconds: the same board, empty (`prompts/board.txt`, `cut_board.py`). A fresh look (Haiku): no letters, no leftover, both branches whole.
 
 ## Next
 
 1. The designer looks later (point 4247): `python3 page.py` makes a page to try the button.
 2. The three PNG originals (`raw/pics`) to the archive with the next `/cleanup`.
-3. Another piece: a prompt beside the others, its names in `SHEETS` of `cut.py`, then `draw.sh`, `cut.py`, and the files into `v6/apps/game/kit/`.
+3. Another piece: a prompt beside the others, its names in `SHEETS` of `cut.py`, then `draw.sh`, `cut.py`, and the files into `v6/apps/game/Kit/drawn/`.

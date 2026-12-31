@@ -11,15 +11,23 @@ internal sealed partial class AllPieces : MarginContainer
     private const int Around = 32, Between = 14;
     private readonly KitTools _kit;
 
-    public AllPieces(KitTools kit)
+    /// <param name="isButtons">There is too much for one page: the buttons have their own.</param>
+    public AllPieces(KitTools kit, bool isButtons)
     {
         _kit = kit;
         foreach (string side in new[] { "margin_left", "margin_right", "margin_top", "margin_bottom" }) AddThemeConstantOverride(side, Around);
         HBoxContainer columns = new();
         columns.AddThemeConstantOverride("separation", 40);
-        columns.AddChild(Down(Buttons()));
-        columns.AddChild(Down([Tabs(), .. Settings(), .. Reasons()]));
-        columns.AddChild(Down([.. Writing(), .. Numbers(), List(60), List(0)]));
+        if (isButtons)
+        {
+            columns.AddChild(Down(Buttons()));
+            columns.AddChild(Down([Tabs(), .. Pictures()]));
+        }
+        else
+        {
+            columns.AddChild(Down([.. Settings(), .. Reasons(), List(60), List(0)]));
+            columns.AddChild(Down([.. Writing(), .. Numbers()]));
+        }
         AddChild(columns);
     }
 
@@ -38,6 +46,10 @@ internal sealed partial class AllPieces : MarginContainer
                 new WordButton(_kit, Line.Of("gallery/button/loss"), () => { }, Deed.Loss) { Shown = state },
                 new SignButton(_kit, "cross", Line.Of("kit/close"), () => { }) { Shown = state });
         }
+        yield return Across(
+            new WordButton(_kit, Line.Of("gallery/button/main"), () => { }, icon: "buttons/make-a-thrall"),
+            new WordButton(_kit, Line.Of("gallery/button/build"), () => { }, Deed.Main, price: ("company-numbers/gold", Amount.Of(240))),
+            SignButton.WithIcon(_kit, "buttons/delete", Line.Of("saves/delete"), () => { }));
         yield return new WordButton(_kit, Line.Of("gallery/button/long"), () => { }, size: ButtonSize.Large);
         yield return Across(
             new WordButton(_kit, Line.Of("gallery/button/plain"), () => { }, size: ButtonSize.Small),
@@ -47,6 +59,15 @@ internal sealed partial class AllPieces : MarginContainer
             ("arrow", Line.Of("kit/back")), ("plus", Line.Of("gallery/sign/more")), ("minus", Line.Of("gallery/sign/less")), ("tick", Line.Of("gallery/sign/yes")),
             ("sort", Line.Of("gallery/sign/sort")), ("funnel", Line.Of("gallery/sign/filter")), ("glass", Line.Of("gallery/sign/search")),
         }.Select(sign => new SignButton(_kit, sign.Item1, sign.Item2, () => { }))]);
+    }
+
+    private IEnumerable<Control> Pictures()
+    {
+        Line gold = Line.Of("gallery/icon/gold");
+        yield return Across(
+            new Icon(_kit, "company-numbers/gold", gold, IconSize.Small), new Icon(_kit, "company-numbers/gold", gold), new Icon(_kit, "company-numbers/gold", gold, IconSize.Large),
+            new Icon(_kit, "company-numbers/gold", gold, IconSize.Huge), new Icon(_kit, "company-numbers/gold", gold, IconSize.Huge) { IsGrey = true }, new Working(_kit, isWholePage: true));
+        yield return Across(new WoodenBoard(_kit, Line.Of("gallery/button/week"), () => { }), new WoodenBoard(_kit, Line.Of("gallery/button/week"), () => { }) { Shown = PressState.Impossible });
     }
 
     private Tabs Tabs() => new(_kit,

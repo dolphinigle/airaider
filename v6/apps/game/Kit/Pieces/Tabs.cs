@@ -47,20 +47,20 @@ public sealed partial class Tabs : HBoxContainer
 
 public sealed partial class Tab : Pressable
 {
-    private const float High = 54, Side = 22, Gap = 10, Badge = 28;
+    private const float High = 54, Side = 22, Gap = 10, Badge = 28, Down = 8;
     private readonly Words _words;
     private readonly Words? _waiting;
 
     internal Tab(KitTools kit, TabOf of, Action opens) : base(kit, opens)
     {
         string name = kit.Book.Say(of.Name);
-        _words = new(name, TextSize.Plain, Weight.Bold) { Position = new(Side, 0), Size = new(Words.WidthOf(name, TextSize.Plain, Weight.Bold), High) };
+        _words = new(name, TextSize.Plain, Weight.Bold) { Position = new(Side, Down), Size = new(Words.WidthOf(name, TextSize.Plain, Weight.Bold), High - Down) };
         AddChild(_words);
         float wide = _words.Size.X + 2 * Side;
         if (of.Waiting is { } waiting)
         {
             float digits = Math.Max(Badge, Words.WidthOf($"{waiting}", TextSize.Small, Weight.Bold) + 12);
-            _waiting = new($"{waiting}", TextSize.Small, Weight.Bold) { Align = HorizontalAlignment.Center, Ink = Colours.Card, Position = new(wide - Side + Gap, (High - Badge) / 2), Size = new(digits, Badge) };
+            _waiting = new($"{waiting}", TextSize.Small, Weight.Bold) { Align = HorizontalAlignment.Center, Ink = Colours.Card, Position = new(wide - Side + Gap, Down + (High - Down - Badge) / 2), Size = new(digits, Badge) };
             AddChild(_waiting);
             wide += Gap + digits;
         }

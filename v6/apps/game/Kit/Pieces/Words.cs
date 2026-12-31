@@ -13,6 +13,7 @@ public sealed partial class Words : Control
     private readonly Weight _weight;
     private string _text;
     private int _shown;
+    private float _needs;
 
     /// <summary>Text that is already in the player's words: a name they typed, a number.</summary>
     public Words(string text, TextSize size = TextSize.Plain, Weight weight = Weight.Plain)
@@ -49,7 +50,7 @@ public sealed partial class Words : Control
     public override Vector2 _GetMinimumSize()
     {
         float line = Type.Of(_weight, IsSlanted).GetHeight((int)_size);
-        if (!Wraps) return new(GivesWay ? 0 : WidthOf(_text, _size, _weight), line);
+        if (!Wraps) return new(GivesWay ? 0 : WidthOf(_text, _size, _weight), Math.Max(line, _needs));
         Set((int)_size, Math.Max(Size.X, CustomMinimumSize.X));
         return new(0, Math.Max(line, _set.GetSize().Y));
     }
@@ -72,6 +73,8 @@ public sealed partial class Words : Control
         {
             int least = Math.Max(Smallest, (int)((int)_size * LeastBeforeBreaking));
             while (_shown > least && _set.GetLineCount() > 1) Set(--_shown, Size.X);
+            // Two lines want more height; where there is none to be had, they get smaller still.
+            if (_needs != (_needs = _set.GetLineCount() > 1 ? _set.GetSize().Y : 0)) UpdateMinimumSize();
             while (_shown > Smallest && _set.GetSize().Y > Size.Y + 1) Set(--_shown, Size.X);
         }
         QueueRedraw();

@@ -5,7 +5,7 @@ using Misfits.Game.Kit.Pieces;
 namespace Misfits.Game.Kit.Layers;
 
 /// <summary>What a popup shows (popups.md): a picture, what it is called and what kind of thing it is, one line of flavor, cards, and at most the way to its page.</summary>
-/// <param name="Carving">One for each kind of thing: the name of its file in drawn/popup-strips.</param>
+/// <param name="Carving">One for each kind of thing: "popups/trait", "buildings/smithy".</param>
 public sealed record PopupOf(string Carving, Line Name, Line Kind)
 {
     public Line? Flavor { get; init; }
@@ -50,7 +50,7 @@ public sealed partial class ThingPopup(KitTools kit, OpenThings open) : VBoxCont
             RemoveChild(old);
             old.QueueFree();
         }
-        CarvedBox box = new(Wide, CarvedBox.Strips($"popup-strips/{what.Carving}"), Top, Bottom);
+        CarvedBox box = new(kit, Wide, new("carvings/" + what.Carving), Top, Bottom);
         box.Inside.AddThemeConstantOverride("separation", 18);
         box.Inside.AddChild(Head(what));
         foreach (Control card in what.Cards()) box.Inside.AddChild(card);

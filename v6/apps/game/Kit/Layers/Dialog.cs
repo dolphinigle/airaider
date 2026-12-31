@@ -30,7 +30,7 @@ public static class Dialog
     /// <param name="closes">Gives it a cross.</param>
     public static CarvedBox Box(KitTools kit, Line title, DialogSize size, About about, Mood mood, Action? closes)
     {
-        CarvedBox box = new((float)size, CarvedBox.Strips($"dialog-strips/{CarvingOf(about)}", (int)mood, 3), Top, Bottom);
+        CarvedBox box = new(kit, (float)size, new($"carvings/dialogs/{FileOf(about)}", (int)mood, 3), Top, Bottom);
         box.Inside.AddThemeConstantOverride("separation", 22);
         MarginContainer room = new(); // so that a long title doesn't run under the cross
         foreach (string side in new[] { "margin_left", "margin_right" }) room.AddThemeConstantOverride(side, 44);
@@ -71,7 +71,7 @@ public static class Dialog
         open.Open(box, Layer.Dialog, first);
     }
 
-    private static string CarvingOf(About about) => about switch
+    private static string FileOf(About about) => about switch
     {
         About.PersonOrName => "criers",
         About.Hiring => "trumpets",

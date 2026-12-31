@@ -11,7 +11,7 @@ namespace Misfits.Game.Screens;
 /// <param name="loads">Opens a save instead of what is open now.</param>
 public sealed class SaveBoxes(KitTools kit, OpenThings open, Saves saves, Action<FoundSave> loads, TimeProvider clock)
 {
-    private const float RowHigh = 112, ListHigh = 646;
+    private const float RowHigh = 112, Between = 12, ListHigh = 5 * (RowHigh + Between) - Between;
     private const int LongestName = 40;
     private readonly KitTools _kit = kit;
     private readonly Saves _saves = saves;
