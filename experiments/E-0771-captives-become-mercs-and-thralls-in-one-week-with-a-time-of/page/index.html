@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Captives in one week</title>
-<meta name="claude:search" content="A game design proposal: a captive becomes a merc or a thrall in one week, then does half the work in a bad mood until they recover. Sliders for the trainer and the stars and buttons for traits show the weeks, with the look-up table, the two trait tables, all 13 goals about captives and thralls, and what is still open.">
+<meta name="claude:search" content="A game design proposal: a captive becomes a merc or a thrall in one week, then does half the work in a bad mood until they recover. Sliders for the trainer and the stars and buttons for traits show the weeks, with the look-up table, the two trait tables, all 13 goals about captives and thralls.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:wght@400;700&family=Merriweather:wght@400;700&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#15171c);--ink:light-dark(#1b1c20,#ece9e2);--soft:light-dark(#5b5d66,#a9abb3);--rule:light-dark(#d5d6da,#363a44);--panel:light-dark(#f0f1f4,#1e2128);--merc:light-dark(#1d4f86,#86b6ee);--mercbg:light-dark(#dde9f6,#1b2d42);--thrall:light-dark(#93203a,#f0899c);--thrallbg:light-dark(#f8dfe4,#40202a)}
@@ -45,9 +45,9 @@ tr.on{background:var(--mercbg)}td.col,th.col{font-weight:700;color:var(--ink)}tr
 </style></head><body>
 <header class="band" style="padding-bottom:26px"><div class="in">
 <h1>A captive joins you in one week</h1>
-<p style="margin-top:14px;font-size:18px">At first they are in a bad mood and do half the work. How long they need depends on their stars, on how much work the trainer does in that one week, and on their traits.</p>
+<p style="margin-top:14px;font-size:18px">At first they are in a bad mood and do half the work. Accepted on 31 December 2026. How long they need depends on their stars, on how much work the trainer does in that one week, and on their traits.</p>
 </div></header>
-<nav aria-label="Sections"><a href="#rule">The rule</a><a href="#weeks">How many weeks</a><a href="#traits">Traits</a><a href="#penalties">The two penalties</a><a href="#goals">Goals</a><a href="#changes">What changes</a><a href="#ask">Your call</a></nav>
+<nav aria-label="Sections"><a href="#rule">The rule</a><a href="#weeks">How many weeks</a><a href="#traits">Traits</a><a href="#penalties">The two penalties</a><a href="#goals">Goals</a><a href="#changes">What changes</a></nav>
 
 <section class="band" id="rule"><div class="in"><h2>The same rule for both, mirrored</h2>
 <div class="two">
@@ -92,16 +92,11 @@ tr.on{background:var(--mercbg)}td.col,th.col{font-weight:700;color:var(--ink)}tr
 <h3 style="margin-top:34px">Captive to merc</h3><div class="two" id="g1"></div>
 <h3 style="margin-top:34px">Captive to thrall</h3><div class="two" id="g2"></div>
 <h3 style="margin-top:34px">Having thralls</h3><div class="two" id="g3"></div>
-<ul style="margin-top:24px;max-width:75ch"><li>There are 54 goals instead of 51. Each pays 3 points, so all of them reach 202 instead of 193.</li><li>4 weeks takes a level 12 trainer’s work for a 1½★, level 15 for a 2★ and level 21 for a 3★. So both recovery goals are marked as hard.</li><li>The three new goals each need a woodcut and a decoration to win. I propose those once the goals are fine.</li></ul>
+<ul style="margin-top:24px;max-width:75ch"><li>There are 54 goals instead of 51. Each pays 3 points, so all of them reach 202 instead of 193.</li><li>4 weeks takes a level 12 trainer’s work for a 1½★, level 15 for a 2★ and level 21 for a 3★. So both recovery goals are marked as hard.</li><li>The three new goals each need a woodcut and a decoration to win.</li></ul>
 </div></section>
 
 <section class="band panel" id="changes"><div class="in"><h2>What changes elsewhere</h2><div id="chl"></div></div></section>
 
-<section class="band" id="ask"><div class="in"><h2>Still mine: fine, or change?</h2>
-<div class="ask">
-<div><h3>1. The new epithet</h3><p><b>Not Here to Make Friends:</b> a gregarious person, a 5★ captive to a thrall, 10 weeks or less. Count to Ten is already the merc one, so I made this the thrall one.</p><p>Others: <b>In a Hurry</b> (a patient person, also to a thrall), or <b>Made Up Their Mind</b> (a fickle person talks somebody into becoming a merc).</p></div>
-<div><h3>2. The goal names</h3><p><b>Changing sides</b> and <b>One of us</b> for mercs, <b>Introduction to thralls</b> and <b>Thrall recovery</b> for thralls.</p></div>
-</div></div></section>
 <script>
 {
 const WP=[1,1.52,2.05,2.6,3.18,3.85,4.63,5.52,6.54,7.7,9,10.42,11.96,13.71,15.77,18.27,21.38,25.08,29.26,33.8,38.5];
@@ -153,7 +148,7 @@ $('chl').innerHTML=[
 ['No free bed or cell','The conversion can’t be started. Until now it could, and they waited in the building for a place.'],
 ['Thrall sent back, then turned again','It starts anew, with the new trainer’s weeks.'],
 ['The epithet Count to Ten','A wrathful person converts a 5★ captive to a merc who needs 10 weeks or less to recover. The best trainer alone gets to 16 weeks, so it takes a captive who is easy to convert: Fickle, or both Humble and Cynical. Its four event stories say “for weeks” and get mended to one week.'],
-['A new epithet: Not Here to Make Friends','The same for thralls: a gregarious person converts a 5★ captive to a thrall who needs 10 weeks or less to recover. Easy captives here are Fickle or Humble. Gregarious is one of the six personalities without an epithet. It makes 107 epithets, and needs its written names, one event with four stories and pictures, and a decoration.'],
+['A new epithet: Already Friends','The same for a gregarious person: a 5★ captive converted to a merc who needs 10 weeks or less to recover. It makes 107 epithets, and still needs its written names, one event with four stories and pictures, and a decoration.'],
 ['Events','Any event that speeds up a conversion shortens the recovery instead. I check their stories for “weeks of talking”.'],
 ['Balance','With a level 6 trainer, a 2★ loses about 3 weeks of work, a 5★ about 20. It goes into the balance pass that is planned anyway.']
 ].map(c=>`<div class="ch"><b>${c[0]}</b><span>${c[1]}</span></div>`).join('');

@@ -130,7 +130,7 @@ Every row of Views has its entry here, but "A unit's card", which is a piece of 
 | Recipes | 142 | the same |
 | Battle items | 22 | v5 `data/battleItems.ts` |
 | Decorations | 157 | assets `v6/decorations` |
-| Goals; achievements | 51; 106 | [goals.md](goals.md); [epithets.md](epithets.md) |
+| Goals; achievements | 54; 107 | [goals.md](goals.md); [epithets.md](epithets.md) |
 | Relics, finds waiting, items | no limit in the rules | [Relics](v6-modules/Relics.md), [Finds](v6-modules/Finds.md), [Items](v6-modules/Items.md) |
 | Weeks behind | 160 (ten years) | [v6-build.md](v6-build.md) section 1; (2001) |
 
@@ -335,7 +335,7 @@ Every row of Views has its entry here, but "A unit's card", which is a piece of 
 - **Reads:** a `UnitRow` for everybody: number sorted by, workplace, attributes, skills with cap, traits, Morale or Terror, relic, hurt, stamp with reason and weeks; the highlighted one's own values and bonuses. **Sends:** nothing. **Full:** 50 rows, ten in sight.
 
 **A unit's page** · step 3; thrall and captive 4 · `merc/unit-page-1-merc`, `merc/unit-page-3-thrall`, `merc/unit-page-5-captive` · [A unit's own page](concept-art.md#a-units-own-page-notes-for-the-v6-implementor-ft-124)
-- **Reads:** all of one person; what makes their Morale; what the next level needs; for a captive price, Obedience, who asks for them; each button or why not.
+- **Reads:** all of one person; what makes their Morale; what the next level needs; while recovering, the weeks left and what is lost (`RecoveryOf`); for a captive price, Obedience, who asks for them; each button or why not.
 - **Sends:** `Dismiss`, `LetGo`, `Stay`, `SendToPens`, `MakeThrall`, `WinOver`, `SellCaptive`, `TakeOffRelic`; `ShowEpithet`; `ChooseLoveInterest`, `Propose`, `ForgetLoveInterest` (section 6). **Moves:** greets, then idles. **Full:** 50 faces in the strip.
 
 **Character** · step 7; the texts from 3 *(Claude's)* · `character-guide/01-story` to `character-guide/12-thrall-voice` · [Character](concept-art.md#character-notes-for-the-v6-implementor); [unit-redraw.md](unit-redraw.md), [live-pictures.md](live-pictures.md)
@@ -344,7 +344,7 @@ Every row of Views has its entry here, but "A unit's card", which is a piece of 
 - **Moves:** the figure plays the pose it speaks of. **Full:** 377 voices, 385 sounds: by category and page.
 
 **Teaching** · step 4 · `teaching-guide/01-painted` to `teaching-guide/09-few-people` · [The teaching screen](concept-art.md#the-teaching-screen-notes-for-the-v6-implementor)
-- **Reads:** a row each with "8 ▸ 11" per skill or why not; for the picked pupil the teachers with weeks and goal; four places; what it costs. **Sends:** `Teach`, `ChangeTeacher`, `ChangeTarget`, `StopLesson`, `MakeThrall`, `WinOver`. **Full:** 50 and the captives; the best lesson of everybody is needed on opening: a background answer if it takes over 16 ms *(Claude's)*.
+- **Reads:** a row each with "8 ▸ 11" per skill or why not; for the picked pupil the teachers with weeks and goal, for a captive the weeks to recover and what is lost at first, with the reasons (`Forecast`); four places; what it costs. **Sends:** `Teach`, `ChangeTeacher`, `ChangeTarget`, `StopLesson`, `MakeThrall`, `WinOver`. **Full:** 50 and the captives; the best lesson of everybody is needed on opening: a background answer if it takes over 16 ms *(Claude's)*.
 
 **Captive list** · step 4; requests 6 · `captives-guide/01-list` to `captives-guide/09-sold-stamped` · [The captive list](concept-art.md#the-captive-list-notes-for-the-v6-implementor)
 - **Reads:** a row each: state, training, weeks, price, the better buyer; pens; the requests; who leaves; a runaway with its weeks. **Sends:** `SellCaptive`, `HandOver`, `Keep`, `AimAt`, `SetMark`, `TrainFirst`, `LetGo`, `Stay`; Make a thrall leads to teaching. **Full:** recycled.
@@ -574,7 +574,7 @@ Each goes where Views has it. "No picture needed": it is made of Kit pieces and 
 | Told | Where it goes |
 |---|---|
 | `TreatmentUnpaid`, `ToggleStarved`, `TileStarved` | the building's red plate next week, and the goods running out on the report |
-| `RequestLapsed`, `RequestLetGo`, `UnitTiredOfWaiting`, `LessonWaited`, `ConversionWaits` | *needs a place:* the report's right side, one small line each under its group; first left out when it is full. End the week? warns of the first two before |
+| `RequestLapsed`, `RequestLetGo`, `UnitTiredOfWaiting`, `LessonWaited` | *needs a place:* the report's right side, one small line each under its group; first left out when it is full. End the week? warns of the first two before |
 | `MarketShuts`, `MarketOpens`, `SeasonTurned` | the season's sign on the top bar; End the week?'s next event |
 | `EventEffectOver`, `RelationEnded`, `PrestigeShort` | the top bar (Prestige in red); the Embassy; nothing for an event's effect, which shows its last week where it works |
 | what works now from an event of some weeks: a need used up slower, a building that makes more | *no screen lists it.* A small sign beside the thing it changes, and in that number's why-list |

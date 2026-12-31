@@ -74,7 +74,7 @@ None.
 |---|---|---|---|---|---|
 | 6 | `Run`: the buildings work, one after another in Work's fixed order: toggles take their goods first, then the recipes; the Infirmary heals for its fee | Work | no | **yes** | All of it before the needs, so that this week's bread feeds this week. Toggles go before needs (2866) |
 | 7 | `Combine`: the combinator makes the new relic. It costs no gold (1118) | Relics | **yes** | no | Straight after the work, as in v5 |
-| 8 | `ConversionsGoOn`: a conversion goes on by the teacher's work; whoever is ready becomes a thrall or a merc if a bed or cell is free | Captives | no | **yes** | After the work it lives on; before the needs and the wages, since the new merc eats and is paid this week (v5 week/index.ts:104) |
+| 8 | `ConversionsGoOn`: who recovers is a week further; then this week's conversions happen, to a merc or a thrall, the weeks to recover by the teacher's work | Captives | no | **yes** | After the work it lives on; before the needs and the wages, since the new merc eats and is paid this week (v5 week/index.ts:104) |
 | 9 | `ClassroomTrains`: Obedience from the Classroom's work | Captives | no | **yes** | Before 10: who is trained this week can be sold this week |
 | 10 | `SalesDone`: captives sold and handed over, relics and goods delivered, their gold | Trade | no | **yes** | At End week, not before (2221). *Claude's:* before wages, so the gold can pay them |
 | 11 | `Recount`: Prestige is counted from what ran; the grace week is used if it is short | Prestige | no | **yes** | It hangs on 6, and Morale hangs on it (1291) |

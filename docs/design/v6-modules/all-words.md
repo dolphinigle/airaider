@@ -79,7 +79,7 @@ Calendar, Stock, Fight, Factions, Prestige, Events and Views have none.
 | Training | `StopLesson` | a lesson or conversion ends |
 | Captives | `SetMark` | train, sell, hold |
 | Captives | `TrainFirst` | to the front of the row |
-| Captives | `MakeThrall` | a conversion begins |
+| Captives | `MakeThrall` | a captive is to become a thrall |
 | Captives | `WinOver` | a captive is to become a merc |
 | Captives | `SendToPens` | a thrall becomes a captive again |
 | Relations | `ChooseLoveInterest` | the merc the avatar courts |
@@ -174,9 +174,9 @@ Fight tells none: Quests tells `FightEnded` with its record. The playback of the
 | Training | `LessonGiven`, `LessonFinished` | Records |
 | Training | `LessonWaited` | Records |
 | Training | `LessonBegan` | the screens only |
-| Captives | `CaptiveWonOver` | Epithets |
+| Captives | `CaptiveWonOver` | Epithets, Records |
 | Captives | `CaptiveTrained`, `ThrallMade` | Records |
-| Captives | `ConversionWaits` | Records |
+| Captives | `Recovered` | Records |
 | Captives | `CaptiveTrainedSome`, `SentToPens` | the screens only |
 | Relations | `StatusChanged`, `FellInLove`, `MadeUp`, `GotEngaged`, `GotMarried`, `InTrouble`, `BrokeUp`, `Divorced`, `KinFound`, `KinInChains`, `ChildLost` | Records |
 | Relations | `WeddingDue`, `PregnancyDue`, `BirthDue`, `BirthdayDue`, `ReturnDue` | Events |
@@ -222,7 +222,7 @@ The numbers themselves, with sources and limits, stand on the owner's page.
 | Units | `SkillLevel` | own level or `Supported`, the lower | Relics |
 | Units | `Hp` | 50 a WP | Relics; Units (class steps); Fight (battle items) |
 | Units | `SkillXp` | the XP of a week of work or a quest | nobody today |
-| Work | `UnitWork` | 1 + 0.5 × (level − 1) | Units (traits); Relics (a building); Relations (friend, rival); Events |
+| Work | `UnitWork` | 1 + 0.5 × (level − 1) | Units (traits); Relics (a building); Relations (friend, rival); Events; Captives (recovering, *times*) |
 | Work | `Effectiveness` | 100% of a building | Fort (tiers, gold levels, T5); Work (toggles); Prestige (own bonus) |
 | Work | `GoodsMade` | 100% of a building | Factions (the land) |
 | Work | `OutputTimes` | 100% of a building where people work | Events |
@@ -238,7 +238,7 @@ The numbers themselves, with sources and limits, stand on the owner's page.
 | Needs | `Control` | 4 × the work of the Control buildings | nobody today |
 | Needs | `Wage` | 0.29 × work at their level | Units (traits) |
 | Training | `LessonXp` | 10 × the teacher's work | nobody today |
-| Captives | `ConversionWork` | the teacher's work in Leadership | nobody today |
+| Captives | `ConversionWork` | the teacher's work in Intimidation or Leadership | nobody today |
 | Fight | `Damage` | by level and attack | Relics; Units (Tall, Short); Fight (Whetstone) |
 | Fight | `Cooldown` | the attack's | Units (Tall) |
 | Fight | `Crit` | 5% | Units (Sharp-eyed); Fight (Keen) |

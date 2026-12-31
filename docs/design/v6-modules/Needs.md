@@ -45,7 +45,7 @@ Switching an item off for the whole fort is Fort's `Switch`. Wages have no comma
 | Call | Who asks | What |
 |---|---|---|
 | `ForeseeSpirits(change, levels)`, `Use(change)`, `CountHunger(change)`, `SetSpirits(change)`, `PayWages(change)` | Week | part 8 |
-| `GiveMood(change, unit, kind)`, or with own points and weeks; `EndMood(change, unit, kind)` | Relations, Events | a new one of the same kind takes the old one's place. So a mood whose points move, such as Relations' "My love", is given anew each week |
+| `GiveMood(change, unit, kind)`, or with own points and weeks; `EndMood(change, unit, kind)` | Relations, Events, Captives | a new one of the same kind takes the old one's place. So a mood whose points move, such as Relations' "My love", is given anew each week |
 | `MeetFree(change, need, until)` | Events | |
 | `Morale(unit)`, `Terror(unit)`, `LevelCarried(unit)`, with reasons | everybody above | |
 | `ControlShare`, `Control`, `Defiance` | Views | |
@@ -161,7 +161,7 @@ Numbers worked out by hand from the code.
 
 **Traits** give a share of what the next level needs: points × 5% (`traitMorale`, `traitShare`; the last level takes its own). Depressive −2; Diligent, Pessimist −1; Lazy, Optimist +1; Sanguine +2; the avatar +2. Test: Optimist at level 5: 1 × 0.05 × 15 = +0.75.
 
-**Moods** (relations/moodlets.ts): points × 1% × what their own level needs, rounded to whole, at least 1 either way; they fade evenly over their weeks. A few have a fixed Morale. Test: level 5 needs 12. "Got married", 20 points for 24 weeks: 20 × 0.01 × 12 = 2.4: +2. After 12 weeks 10 points: 1.2: +1. After 24: gone. Beside a rival: always −1 (516).
+**Moods** (relations/moodlets.ts): points × 1% × what their own level needs, rounded to whole, at least 1 either way; they fade evenly over their weeks. A few have a fixed Morale. Test: level 5 needs 12. "Got married", 20 points for 24 weeks: 20 × 0.01 × 12 = 2.4: +2. After 12 weeks 10 points: 1.2: +1. After 24: gone. Beside a rival: always −1 (516). *Taken prisoner* (on Morale) and *Recently converted* (on Terror), given by Captives: 50 points × their traits, for the weeks they recover (4099). Level 5, 50 points: −6.
 
 **The level it carries** (`P.morale.forLevel`):
 

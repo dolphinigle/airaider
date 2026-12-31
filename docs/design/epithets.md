@@ -1,8 +1,8 @@
 # Epithets (v6): the core document
 
-**FINAL (2026-12-28, D-1103 points 3371, 3376): 106 epithets, which are also the achievements ("have a merc get the xxx epithet", point 3328): they get a page of their own and give 1 creation point each (point 3723), hidden until the first one is earned (point 3729).** 86 deeds in the tables below; "Master of a skill" counts as 21, one a skill (the designer: "yes separte, since they have separate events"). To look at: https://claude.ai/artifact/CM8Rj57DeyKxCC9gM7qUzH. How the list came about: [E-0712](../../experiments/E-0712-epithets-for-v6-the-conditions-rare-enough-that-each-first-o/README.md) (the first 18), [E-0718](../../experiments/E-0718-a-hundred-epithets-for-v6-the-hard-achievements-what-exists-/README.md). v5 keeps its own ([mercs.md](mercs.md) "Epithets").
+**FINAL (2026-12-28, D-1103 points 3371, 3376; Already Friends added on 31 December, point 4099): 107 epithets, which are also the achievements ("have a merc get the xxx epithet", point 3328): they get a page of their own and give 1 creation point each (point 3723), hidden until the first one is earned (point 3729).** 87 deeds in the tables below; "Master of a skill" counts as 21, one a skill (the designer: "yes separte, since they have separate events"). To look at: https://claude.ai/artifact/CM8Rj57DeyKxCC9gM7qUzH. How the list came about: [E-0712](../../experiments/E-0712-epithets-for-v6-the-conditions-rare-enough-that-each-first-o/README.md) (the first 18), [E-0718](../../experiments/E-0718-a-hundred-epithets-for-v6-the-hard-achievements-what-exists-/README.md). v5 keeps its own ([mercs.md](mercs.md) "Epithets").
 
-18 of the 24 personalities have one, by skill check no skill twice (point 3355); Patient, Gregarious, Fickle, Chaste, Greedy and Diligent stay without (point 3360). Each of the 38 backgrounds has one, against its own enemy type.
+19 of the 24 personalities have one, by skill check no skill twice (point 3355); Patient, Fickle, Chaste, Greedy and Diligent stay without (point 3360). Each of the 38 backgrounds has one, against its own enemy type.
 
 An epithet is a nickname a merc or thrall earns by one deed. It is RARE (the designer), because the first of each kind in a playthrough fires an event (FT-150), is news in the week's paper, and counts for the Guild Hall's bonus (FT-149).
 
@@ -10,14 +10,14 @@ An epithet is a nickname a merc or thrall earns by one deed. It is RARE (the des
 
 ## The list
 
-**Mercs and thralls are kept apart** (the designer, points 3273 and 3293): a merc can earn 85 of the 86 deeds, a thrall 82, and the names of the two are never mixed.
+**Mercs and thralls are kept apart** (the designer, points 3273 and 3293): a merc can earn 86 of the 87 deeds, a thrall 82, and the names of the two are never mixed.
 
 | | Mercs | Thralls |
 |---|---|---|
-| Deeds | the 44 shared + 38 backgrounds + the Rental, Count to Ten, For Rent | the 44 shared + 37 backgrounds + Could Have Run |
+| Deeds | the 44 shared + 38 backgrounds + the Rental, Count to Ten, Already Friends, For Rent | the 44 shared + 37 backgrounds + Could Have Run |
 | Who gives the names their voice | 165 archetypes (315 with the gender) | 31 dispositions (62 with the gender) |
 | Written names, AI off, the first 18 deeds, by skill: E-0714 `final/mercs.json`, `final/thralls.json` | 433,440 | 85,312 |
-| Written names, AI off, the 68 newer deeds, no skill: E-0714 `final/mercs-once.json`, `final/thralls-once.json` | 42,840 | 8,060 |
+| Written names, AI off, the 68 newer deeds, no skill: E-0714 `final/mercs-once.json`, `final/thralls-once.json` *(Already Friends' 630 for mercs are still to write, v6-todo B58)* | 42,840 | 8,060 |
 
 ### Mercs and thralls both (44)
 
@@ -113,12 +113,13 @@ Mercs and thralls both; Never Again only mercs, as a freed thrall is a merc. All
 | Some Assembly Required | A craftsman struck down the Nightmare boss of the Skeletons, some of whom are built from the bones of many | Craftsman against Skeletons. | once |
 | Just Passing Through | A nomad struck down the Nightmare boss of the Tribesmen, who drive every stranger off their land | Nomad against Tribesmen. | once |
 
-### Mercs only (3)
+### Mercs only (4)
 
 | Working name | Deed | What is also true | How many people can earn it |
 |---|---|---|---|
 | the Rental | Was sent out on loan 50 times | 50 separate weeks at work for other people, for a fee. | once |
-| Count to Ten | A wrathful person won over a 5★ captive as a merc | Wrathful. It took weeks of talking in the Training Pit. | once |
+| Count to Ten | A wrathful person converted a 5★ captive to a merc who needs 10 weeks or less to recover | Wrathful. It took one week of talking in the Training Hall, and they stayed calm all week. | once |
+| Already Friends | A gregarious person converted a 5★ captive to a merc who needs 10 weeks or less to recover | Gregarious. It took one week in the Training Hall. | once |
 | For Rent | A proud person was sent out on loan 20 times, to work for strangers | Proud. For a fee, 20 separate weeks. | once |
 
 ### Thralls only (1)
@@ -142,7 +143,7 @@ Mercs and thralls both; Never Again only mercs, as a freed thrall is a merc. All
 - **Four stories an event, the same four variants as every event (point 3345):** 1 men only; 2 women only; 3 men × women: a man earns the epithet, and women can be in the story; 4 women × men: a woman earns it, and men can be in the story. So each of the merc's and the thrall's events has all four.
 - **{A} is a merc or a thrall, and the two are different stories.** A merc is one of the company: praised at the table, proud of the name. A thrall is a captive who serves it: the name comes from people who own them. **So every epithet that both can earn has two main events, one for a merc and one for a thrall (point 3343)**, the twenty years' ones too; the game shows the one that fits the person. One that only a merc or only a thrall can earn has one.
 - **The event is where the company gives {A} the name,** so the story must work with any name.
-- **How many: 271 main events**, four stories each. 42 shared deeds × 2 (84); Master of a skill, 21 skills × 2 (42; each skill has its own event, point 3346); 37 backgrounds × 2 (74); Never Again, the Rental, Count to Ten, For Rent and Could Have Run one each (5); twenty years for each of the 24 personalities and 9 peoples × 2 (66; points 3297, 3343). Small news: 4 (Late Bloomer, Master of a skill, the Genius, twenty years).
+- **How many: 272 main events**, four stories each. 42 shared deeds × 2 (84); Master of a skill, 21 skills × 2 (42; each skill has its own event, point 3346); 37 backgrounds × 2 (74); Never Again, the Rental, Count to Ten, Already Friends, For Rent and Could Have Run one each (6); twenty years for each of the 24 personalities and 9 peoples × 2 (66; points 3297, 3343). Small news: 4 (Late Bloomer, Master of a skill, the Genius, twenty years).
 - **Twenty years:** the story is about who {A} is, never about age or long service (the rule below).
 - The rules of event writing: [prompts.md](prompts.md) "Writing events"; the design of events: [events.md](events.md).
 
@@ -153,7 +154,7 @@ Mercs and thralls both; Never Again only mercs, as a freed thrall is a merc. All
 - **A merc's name and a thrall's name are written apart, in every epithet both can earn,** with the AI on or off: the AI's call says which one it is.
 - **AI off, the 68 newer deeds: two names for each (epithet, gender, archetype or thrall disposition), no skill** (point 3622): each happens once a game. All written.
 - **AI off, the first 18: two names for each (epithet, gender, skill or fighting style, archetype or thrall disposition)** (points 3281, 3283: the full number is agreed, "everything is fine i think"). 315 gendered archetypes (165; 9 women only, 6 men only) + 62 gendered dispositions, x 46 (17 work skills + 29 fighting styles) x 2 = 34,684 for an epithet that anyone can earn; **518,752 for all 18** (the Rental mercs only, Could Have Run thralls only, Frying Pan and the Brains the 17 work skills only, One Good Arm the 10 melee styles only). The way to write them: [E-0714](../../experiments/E-0714-epithet-names-the-cheap-way-how-few-tokens-a-name-can-cost-a/README.md) (Opus, a whole person a call, no reader: about $104 by the CLI's prices, half an hour); all are being written (point 3293). A name may be written for two different people; the game never gives one already worn in the company.
-- *Claude's, unopposed by the designer:* the Guild Hall's bonus is full at 10 epithets (set when there were 18; to be set again for 106).
+- *Claude's, unopposed by the designer:* the Guild Hall's bonus is full at 10 epithets (set when there were 18; to be set again for 107).
 
 ## For the builder
 
@@ -166,6 +167,7 @@ Mercs and thralls both; Never Again only mercs, as a freed thrall is a merc. All
 - **Lucky Boot:** a check must be able to pay a Mythic (v5 caps a check's prize at 40% of the quest's budget).
 - **Butterfingers, the Brains:** need a Nightmare quest with three checks.
 - **Never Good at It:** the cap is the star's (2 levels a star + 10; mercs.md). XP three levels past it costs 11,157 at 1★, 17,230 at 2★, 24,833 at 3★, 70,163 at 4★: about 33, 51, 73 and 208 weeks of lessons under a level 20 trainer (338 XP a week, *Claude's estimate from the Merc WP table x 10*); out of reach by Job work alone. At 4★ it is level 21, so it can come with a level 21 epithet.
+- **Count to Ten, Already Friends** (4099): the best teacher alone brings a 5★ to 16 weeks, so it takes a captive who is easy to convert: Fickle, or both Humble and Cynical.
 - **the Rental:** needs the loan place that is always there (FT-125).
 
 Turned down, kept for later: [achievement-ideas.md](achievement-ideas.md).

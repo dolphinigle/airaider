@@ -20,7 +20,7 @@ Lessons: one teacher, one pupil, one aim, in the Training Hall or the Exercise Y
 | `Begun` | week | the report |
 | `From` | the level the pupil had when it began, only for `Skill` | the report says "6 ▸ 11" (3443); `LessonFinished` tells it |
 
-Progress is not here: a skill's is its XP (Units); a conversion's is Captives'.
+Progress is not here: a skill's is its XP (Units); a conversion takes one week.
 
 ## 3. Commands
 
@@ -29,7 +29,7 @@ All free, only while planning, changed or stopped at any time without loss.
 | Command | Refused when |
 |---|---|
 | `Teach` a pupil a skill, by a teacher, to a level | see the table below |
-| `ChangeTeacher`, `ChangeTarget` | the same checks; for a lesson of another aim, that aim's own. A conversion keeps its progress (1514) |
+| `ChangeTeacher`, `ChangeTarget` | the same checks; for a lesson of another aim, that aim's own |
 | `StopLesson` | no such lesson |
 | `Teach … instead of` a running one | the same; the other lesson stops |
 
@@ -37,12 +37,13 @@ All free, only while planning, changed or stopped at any time without loss.
 |---|---|
 | the building doesn't stand | |
 | both its places are taken | 3423 |
-| pupil: wrong building (Training Hall mercs, Exercise Yard thralls) | v5 training.ts `studentsOf` |
+| pupil: wrong building (Training Hall mercs, and captives who become mercs; Exercise Yard thralls, and captives who become thralls) | v5 training.ts `studentsOf` |
 | pupil or teacher: already in a lesson, on either side | 1472 |
 | pupil or teacher: laid up | 1422 |
 | pupil doesn't have the skill | |
 | a thrall and Intimidation | D-1096 point 22 |
 | a captive and a skill: they only have conversions | 1661 |
+| a second conversion in the same building | 4099 |
 | teacher is a captive | |
 | teacher isn't better: their own level in that skill isn't above the pupil's | |
 | the target is not above the pupil's level, or above the teacher's | |
@@ -53,7 +54,7 @@ Both keep their job. Somebody away may be named; the lesson waits. Somebody mark
 
 | Call | Who asks |
 |---|---|
-| `AddAim(aim)`: a kind of lesson with its own checks, its building, its skill for the teacher, its forecast | Captives, once, at the start |
+| `AddAim(aim)`: a kind of lesson with its own checks, its building, its skill for the teacher, how many at once, its forecast | Captives, once, at the start |
 | `BeginLesson(change, building, pupil, teacher, aim)`, `EndLesson(change, lesson)` | Captives |
 | `LessonOf(unit)`, `RunsThisWeek(lesson)`, `TeacherWork(teacher, building, skill)` | Captives, Epithets, Views |
 | `SeatLessons(change)`, `LessonsPay(change)`, `LessonsEnd(change)` | Week |
@@ -96,7 +97,7 @@ Effect: none. Condition: `IsInLesson` (as pupil or teacher).
 | 2. **`LessonsPay`:** XP to the pupils | Work has worked out the week; Needs has set Morale and Terror | no |
 | 3. **`LessonsEnd`:** finished lessons end | step 2 | no |
 
-Captives counts its conversions between 1 and 2 (`ConversionsGoOn`), right after Work's week: they need only the teacher's work, and whoever is won over eats this week already ([Week.md](Week.md)).
+Captives counts its conversions between 1 and 2 (`ConversionsGoOn`), right after Work's week: they need only the teacher's work, and whoever is converted eats this week already ([Week.md](Week.md)).
 
 ## 9. Content
 
@@ -146,7 +147,7 @@ A waiting lesson costs nothing: both work at their jobs that week.
 - One teacher instead of two for a pupil; two pupils a building instead of one; no upgrade for the second place.
 - One screen for both buildings.
 - A finished lesson is not a popup.
-- Conversions are a lesson of another kind and not a tick on this one.
+- Conversions are a lesson of another kind, one week long: to a merc in the Training Hall, to a thrall in the Exercise Yard, one at a time in each. (4099)
 - A lesson no longer waits because Prestige is short or a building is off: nothing stops working for Prestige (1291), and no building can be switched off.
 
 ## 12. Doesn't fit yet

@@ -14,7 +14,7 @@ Who works where, who is away and why, who sleeps where; and what the buildings m
 |---|---|---|
 | **`Seat`**, by unit | building, job | the player's choice. One job each. It stays while somebody is away |
 | **`Duty`**, by unit | kind: *planned* (with a mark whether the squad is full), *on a quest*, *on a loan*, *in a lesson* (teacher or pupil), *escaped*; until which week; for a lesson its building, for the teacher also the skill taught and whether toggles count them | written by the modules above. While there is a row, the seat is empty; only *planned* leaves it filled until the squad is full |
-| **`Bed`**, by unit | Dormitory or Prison | which merc has a bed, which thrall a cell. No room numbers *(Claude's: nothing hangs on them)*. Pens are Captives' |
+| **`Bed`**, by unit | Dormitory or Prison | which merc has a bed, which thrall a cell, and which captive has one held. No room numbers *(Claude's: nothing hangs on them)*. Pens are Captives' |
 | **`Paint`**, by building and tile | the recipe on this tile, or none | the player's choice, or Auto's |
 | **`Plan`**, by building and good | make until (a number, or none); only with Auto II: lower limit, priority 1 to 3 | the player's |
 | **`Never`**, by building | recipes Auto must not paint | the player's |
@@ -48,7 +48,8 @@ All happen at once and cost nothing. All can be done again another way until End
 | Call | Who asks | What |
 |---|---|---|
 | `SetDuty(change, unit, kind, until, …)`, `EndDuty(change, unit)` | Training, Quests, Trade, Events | Quests writes *planned* with every pick and *on a quest* as the squad leaves; Trade *on a loan* when a merc is lent; Training *in a lesson*; Events *escaped* |
-| `FreeBed(kind)` | Finds, Captives, Views | is a bed (a cell) free. The bed itself is given by hearing `UnitJoined` and `StandingChanged` |
+| `FreeBed(kind)` | Finds, Captives, Views | is a bed (a cell) free. The bed itself is given by hearing `UnitJoined` and `StandingChanged`. A held one is not free |
+| `HoldBed(change, captive, kind)`, `GiveUpBed(change, captive)` | Captives | a bed or cell kept for a captive who is being converted (4099); it is theirs when `StandingChanged` comes, and free again if they leave |
 | `Run(change)`, one step a building; `Learn(change)`; `EndDuties(change)` | Week | part 8 |
 | `WorkOf(unit, building, skill)` | Training, Captives, Views | what this person would put out there, toggles not counted |
 | `Output(building)`, `PartOf(unit)` | Needs, Training, Captives, Finds, Prestige | from `Done` |
@@ -81,7 +82,7 @@ Conditions it adds: `HasJob`, `WorksIn` (a building), `IsAwayFor` (the kind of `
 
 | `Stat` | Of | Basis | Limits | Raised today by |
 |---|---|---|---|---|
-| `UnitWork` | one unit in one building | 1 + 0.5 × (working level − 1), at least 1 (`P.base.wpBase`, `wpPerLevel`) | never under 0 | Diligent +10%, Lazy −10% (traits); a relic for this building; Relations: a friend at work there +1%, a rival +3%; events (somebody's work) |
+| `UnitWork` | one unit in one building | 1 + 0.5 × (working level − 1), at least 1 (`P.base.wpBase`, `wpPerLevel`) | never under 0 | Diligent +10%, Lazy −10% (traits); a relic for this building; Relations: a friend at work there +1%, a rival +3%; events (somebody's work). **Captives gives a *times*:** whoever is recovering from a conversion, after all the shares |
 | `Effectiveness` | one building | 100% | never under 0 | Fort: tiers, gold levels, T5; its running toggles; Prestige: a building's own bonus |
 | `GoodsMade` | one building that makes goods | 100% | never under 0 | the land (Factions: ±10%) |
 | `OutputTimes` | one building where people work, whatever it puts out: goods, favour, recruiting, gold, Prestige, care, training | 100% | never under 0 | events (a building makes more, makes less) |
@@ -149,6 +150,8 @@ Numbers worked out by hand from the code.
 
 **What somebody puts out.** (rules.ts:271) Working level 3 is 1 + 0.5 × 2 = 2.00; level 21 is 11.00. Test: Diligent, a friend beside them, level 3: 2 × (100 + 10 + 1)% = 2.22. *The working level (attributes, relic, what Morale carries) is Units'.*
 
+*A converted captive in their first week, level 3, Diligent: 2 × 110% × (1 − 25%) = 1.65.* (4099; [Captives.md](Captives.md) part 10)
+
 **A building's output is its people's work × its Effectiveness × `OutputTimes`.** (wp.ts:123; the last factor: D-1103 point 3985) So an event's "+100%" doubles what the building puts out, however high its Effectiveness is. *Test:* the Embassy, work of 10.00, Effectiveness 160%: 16.00; with an event's +100%: 32.00, not 26.00. A building without a job counts as 1 worker's work of 1.00. A building with a job and nobody there gives 0.
 
 **A tile takes 1 WP a week, first to last.** (tiles.ts:130) Units = part filled × Effectiveness × `GoodsMade` × `OutputTimes` ÷ work a unit, rounded once a tile.
@@ -173,7 +176,7 @@ Numbers worked out by hand from the code.
 | 3 | 35% | +70% |
 | 4 | 45% | +90% |
 
-- **The work it counts on:** at a production building what its tiles take without any toggle, on Auto by a trial plan painted as if no toggle ran (v5 wp.ts `tilePlan`; the real painting comes after the toggles); elsewhere what its people put out before Effectiveness. At the training buildings without teachers whose only lessons make a thrall (1428).
+- **The work it counts on:** at a production building what its tiles take without any toggle, on Auto by a trial plan painted as if no toggle ran (v5 wp.ts `tilePlan`; the real painting comes after the toggles); elsewhere what its people put out before Effectiveness. At the training buildings the teachers' work, whoever only converts too.
 - All or nothing, each on its own. No work, no use.
 
 > Test: the Farm, tier 2, farmer 2.00, two tiles, Fertilizing at step 2. Takes 0.25 × 2 ÷ 0.19 = **2.63 fertilizer**. Effectiveness 100 + 10 + 50 = 160%: 8.40 a tile, **16.80 vegetables** instead of 11.54. With 2.62 fertilizer: it doesn't run, none is taken, 11.54.
