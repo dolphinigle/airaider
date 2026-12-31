@@ -60,6 +60,15 @@ public sealed class TextsTests : IDisposable
     }
 
     [Fact]
+    public void WordsCanBeAskedForBeforeAGameIsOpen()
+    {
+        Teller teller = new(Texts.Read(_folder, "en"));
+        Assert.Equal("Shut", teller.Tell(Line.Of("shop/shut")));
+        Assert.Throws<InvalidOperationException>(() => teller.Tell(Line.Of("shop/sold", ("who", new Somebody("Ann")))));
+        Assert.Throws<InvalidOperationException>(() => teller.Tell(Line.Of("shop/sold"))); // {good:salt-scrub} asks the game what it is called.
+    }
+
+    [Fact]
     public void AScenarioLiesInItsOwnFolder()
     {
         Assert.Equal(2, Goods(null));

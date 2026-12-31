@@ -3,6 +3,8 @@
     <InternalsVisibleTo Include="Misfits.Session" />
     <InternalsVisibleTo Include="Misfits.Session.Tests" />
     <InternalsVisibleTo Include="Misfits.Content" />
+    <InternalsVisibleTo Include="Misfits.Cli" />
+    <InternalsVisibleTo Include="Misfits.Cli.Tests" />
     <InternalsVisibleTo Include="Misfits.Core.Tests" />
   </ItemGroup>
 </Project>

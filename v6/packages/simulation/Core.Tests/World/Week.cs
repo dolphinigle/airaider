@@ -51,7 +51,7 @@ internal sealed class WeekModule : Module
         to.Command<EndWeek>((_, _) => null, (change, _) =>
         {
             foreach (Step step in Order) change.Step(step);
-        });
+        }, throwsDice: true);
         to.Hear<Made>((change, made) =>
         {
             ImmutableSortedSet<string> goods = change.Now.Of(GardenPen.Part).GoodsEverMade.Add(made.Good);

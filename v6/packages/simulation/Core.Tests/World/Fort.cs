@@ -25,6 +25,7 @@ internal sealed class FortModule : Module
         to.Part(Rooms);
         to.Part(Gold);
         to.Content<BuildingDef>("fort/buildings");
+        to.Called(reading => reading.Of(Rooms).Keys, (reading, room) => reading.Row(Rooms, room) is { } here ? reading.NameOf(here.Building) : "a room that is gone");
         to.Command<EarnGold>(
             (_, earn) => earn.Pieces <= 0 ? Refusal.Because("fort/nothing-to-earn") : null,
             (change, earn) => Earn(change, earn.Pieces));

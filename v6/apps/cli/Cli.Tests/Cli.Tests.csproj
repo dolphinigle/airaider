@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="../../../packages/simulation/Core/Core.csproj" />
+    <ProjectReference Include="../../../packages/content/Content/Content.csproj" />
+    <ProjectReference Include="../../../packages/session/Session/Session.csproj" />
+    <ProjectReference Include="../Cli/Cli.csproj" />
+  </ItemGroup>
+  <!-- The tiny made-up game of the core's tests is played here too. -->
+  <ItemGroup>
+    <Compile Include="../../../packages/simulation/Core.Tests/World/*.cs" LinkBase="World" />
+  </ItemGroup>
+</Project>

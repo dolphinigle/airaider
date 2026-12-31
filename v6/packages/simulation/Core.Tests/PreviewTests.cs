@@ -63,7 +63,7 @@ public sealed class PreviewTests
 
     [Fact]
     public void NobodyMaySeeDiceBeforehand() =>
-        Assert.Contains("'raid' throws dice", Assert.Throws<InvalidOperationException>(() => _game.Reading.If(new EndWeek(), _ => 1)).Message);
+        Assert.Contains("'EndWeek' throws dice", Assert.Throws<InvalidOperationException>(() => _game.Reading.If(new EndWeek(), _ => 1)).Message);
 
     [Fact]
     public void TheForecastIsWhatTheWeekBringsButForWhatIsUnseen()

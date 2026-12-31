@@ -59,6 +59,9 @@ public sealed class Reading
     /// <summary>The name of a row in the player's language, ready to go into a text.</summary>
     public Line NameOf<TDef>(Key<TDef> key) where TDef : class, IRow<TDef> => Line.Of($"{_rules.Content<TDef>().Path}/{key}/name");
 
+    /// <summary>What a person, a room, a quest is called at this moment.</summary>
+    public Said NameOf<T>(Id<T> id) => _rules.All.CalledOf(typeof(T)).Name(this, id);
+
     /// <summary>What {kind:key} in a text stands for.</summary>
     public Said Named(string kind, string key) => (_rules.All.NamerOf(kind) ?? throw new InvalidOperationException($"No module says what a {kind} is called."))(this, key);
 
@@ -81,6 +84,9 @@ public sealed class Reading
     public Seq<TRow> At<TKey, TRow>(Index<TKey, TRow> index, TKey key) where TKey : notnull => Get(index.Picks, key);
 
     public Refusal? Refuse(Command command) => _rules.Refuse(this, command);
+
+    /// <summary>Then what comes of it can't be seen beforehand.</summary>
+    public bool ThrowsDice(Command command) => _rules.StepOf(command).ThrowsDice;
 
     /// <summary>What the player could do with this subject, each with its reason when it can't be done.</summary>
     public Seq<Choice> Choices<TSubject>(TSubject subject) where TSubject : notnull =>
