@@ -110,14 +110,14 @@ No step of its own. Quests runs it inside its walk (`RoomPlayed`). **Dice:** pur
 | Table | Fields | Today |
 |---|---|---|
 | Abilities, 29 | id, name, whom it reaches (front; front and next; two; all), speed (slow, normal, quick), share of the hit, second share, what else it does, whom it may belong to | v5 `data/foes.json` `abilities` with `FOE_RULES` in `fight/abilities.ts` |
-| Archetypes, 20 | name, class, how well it stands in each place, how much of its budget is HP, its abilities | [enemy-classes.json](../enemy-classes.json) `classes` |
+| Classes of foes, 20 (`FoeClass`; "archetype" in the older pages) | name, class, how well it stands in each place, how much of its budget is HP, its abilities | [enemy-classes.json](../enemy-classes.json) `classes` |
 | Our classes' abilities | class, abilities | `data/foes.json` `mercPools` |
 | Ability mods | name, on which abilities, for foes too or not, what it does with its size | `P.foes.abilityMods`, `modFits` in `abilities.ts` |
 | Starred foe mods, 5 | Tough, Resistant, Strong, Fast, Poisonous | `P.foes.starCurve` |
 | Counter mods, 12 | name, what it does with its size, which item answers it | `P.fight.counter`, `P.foes.length`; Enemy Mods page |
 | Elite mods, 4 | name, its size, its size when answered | `P.items.elite` |
 | Enemy kinds, 36 | name, resists, weak to, people or not, how it leans to each archetype, raider or not | [enemy-types.md](../enemy-types.md) (resist, weak); leans in [enemy-classes.json](../enemy-classes.json) `kinds` |
-| Foe names | by kind and archetype | v5's lists; Fae in E-0654 `names/fae.json` |
+| Foe names | by kind; a boss has a whole name on one of 22 words, or a first half and a word that fits its sex *(Claude's)* | v5's lists; Fae in E-0654 `names/fae.json` |
 | Damage types, 6 | Physical, Fire, Frost, Lightning, Dark, Spirit | |
 
 **Abilities, ability mods and damage types are rows of Units' content,** as Units deals everybody's attack and stands below; Fight reads them and adds the parts they are made of *(Claude's)*. The other tables are Fight's.

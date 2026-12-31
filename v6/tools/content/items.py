@@ -159,6 +159,31 @@ def upgrades_of_arsenal():
     return {old: old if new == '=' else new for _, old, new, _ in names}
 
 
+def what_it_does(item):
+    """What v5's "effect" of a battle item stands for (P.items). What only answers a mod says what is left of it."""
+    numbers, effect = V5['params']['items'], item['effect']
+    gain = lambda more: share(1 + more)
+    raises = lambda stat, more: [{'Raises': {'bonuses': [{'stat': stat, 'share': share(more)}]}}]
+    answers = lambda mod, leaves=None, squad=None: {'Answers': {'mod': key(mod), **({'leaves': [leaves]} if leaves else {}), **({'squadHits': squad} if squad else {})}}
+    if effect == 'soften':
+        left = numbers['elite'][item['elite']][1]
+        by = {'Undying': lambda: {'RisesOnce': {'hp': share(left)}}, 'Ironclad': lambda: {'TakesLess': {'by': share(1 / left - 1)}},
+              'Frenzied': lambda: {'ActsFaster': {'by': share(left - 1)}}, 'Herculean': lambda: {'HitsMore': {'by': share(left - 1)}}}
+        return [answers(item['elite'], by[item['elite']](), gain(numbers['t4Gain']))]
+    damage = {'Chaos': 'dark'}.get(item.get('type'), key(item.get('type', 'none')))
+    return {
+        'rope': lambda: [{'HelpsAtChecks': {'plus': share(numbers['rope'])}}],
+        'map': lambda: [{'HelpsAtChecks': {'times': gain(numbers['map'])}}],
+        'whetstone': lambda: raises('Damage', numbers['whetstone']),
+        'jack': lambda: raises('Hp', numbers['jack']),
+        'draught': lambda: [{'HealsOnce': {'below': share(numbers['draughtBelow']), 'hp': share(numbers['draughtHeal'])}}],
+        'salts': lambda: [{'StandsUpOnce': {'hp': share(numbers['saltsHp'])}}],
+        'counter': lambda: [answers(item['mod'], squad=gain(numbers['t3Gain']))],
+        'ward': lambda: [answers(item['mod'], {'HitsMore': {'by': share(V5['params']['fight']['counter']['touched'] * numbers['ward'] - 1), 'with': damage}})],
+        'bomb': lambda: [answers(item['mod']), {'ThrowsBombs': {'damage': damage, 'size': share(numbers['bombShare']), 'everySeconds': numbers['bombEvery'], 'whereAnswered': share(numbers['bombSkin'])}}],
+    }[effect]()
+
+
 def battle_items():
     unlocked_by, rows, words = upgrades_of_arsenal(), [], {}
     for item in V5['battleItems']:
@@ -166,7 +191,7 @@ def battle_items():
         name = f'{back} {front.lower()}' if back else item['name'].capitalize()  # "Coating: Venom" -> "Venom coating".
         is_free = item['unlock'] in V5['battleItemsFree']
         rows.append({'key': key(name), 'tier': item['tier'], 'goods': [key(good) for good in item['goods']], 'onlyFor': None if item['who'] == 'any' else key(item['who']),
-                     'unlockedBy': None if is_free else f'arsenal/{key(unlocked_by[item["unlock"]])}', 'oneASquad': item['id'] in ONE_A_SQUAD})
+                     'unlockedBy': None if is_free else f'arsenal/{key(unlocked_by[item["unlock"]])}', 'oneASquad': item['id'] in ONE_A_SQUAD, 'does': what_it_does(item)})
         words[key(name)] = {'name': name}
     write_rows('items/battle-items.json', rows, expect=22)
     write_words('items/battle-items.json', words)

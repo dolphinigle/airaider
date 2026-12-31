@@ -1,4 +1,5 @@
 using Misfits.Core;
+using Misfits.Items;
 
 namespace Misfits.Modules;
 
@@ -27,6 +28,7 @@ internal sealed class NotBuiltYet : Module
         to.Says<AsksForPeople>();
         to.Says<OpensBoard>();
         to.Says<OffersQuests>();
+        to.Says<HelpsAtChecks>();
         to.Says<AimsReward>();
         to.Says<ShunsReward>();
         to.Says<SellsGoods>();

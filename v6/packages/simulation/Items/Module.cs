@@ -13,6 +13,7 @@ public sealed class ItemsModule : Module
         to.Says<OpensInventory>();
         to.Says<OpensBattleItems>();
         to.Language<Use>();
+        to.Language<BattlePart>();
         to.Says<RaisesStar>();
         to.Says<GivesXp>();
         to.Says<TeachesSkill>();

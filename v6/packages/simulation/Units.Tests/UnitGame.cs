@@ -12,9 +12,15 @@ internal static class UnitGame
     public static readonly Key<Strength> Surely = new("guaranteed");
     public static readonly Order AMerc = new(Standing.Merc, From), ACaptive = new(Standing.Captive, From);
 
-    private static readonly TestGame First = new(new CalendarModule(), new UnitsModule(), new FightModule());
+    private static readonly TestGame First = new(new CalendarModule(), new UnitsModule(), new Moves());
 
     public static TestGame New() => First.Again();
+
+    /// <summary>What attacks do, which only a fight reads.</summary>
+    private sealed class Moves : Module
+    {
+        public override void Add(Registry to) => FightModule.SayMoves(to);
+    }
 
     public static Id<Unit>[] Make(this TestGame game, int howMany, Order order)
     {

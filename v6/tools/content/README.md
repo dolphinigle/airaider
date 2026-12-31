@@ -12,7 +12,8 @@ A converter for each group of tables. It reads what is settled, writes `content/
 | `attacks.py` | moves, mods, passives, kinds of damage, styles | v5's lists |
 | `fort.py` | buildings, upgrades, decorations, the fort's numbers | v5's lists, Fort.md part 9, names from E-0648, the assets' `decorations.json`, E-0758 |
 | `work.py` (after `fort.py`) | recipes, the numbers of work | v5's lists, which hold the paper's numbers |
-| `items.py` | items, battle items | v5's lists, Items.md, names of upgrades from E-0648 |
+| `fight.py` (after `attacks.py`) | the 20 classes of foes, the 21 mods of foes, the 36 kinds, the 4,608 drawn enemies, what foes and bosses are called | enemy-classes.json, enemy-types.md, v5's lists, E-0654, E-0758, E-0774 |
+| `items.py` | items, battle items with what each does | v5's lists, Items.md, names of upgrades from E-0648 |
 | `relics.py` (after `fort.py`, `units.py`) | effects, relics, their tags | Relics.md part 9, E-0660 `table.json` |
 | `captives.py` | how long a captive needs, what traits change of it | Captives.md part 10 |
 | `relations.py` | what traits do to feelings | v5's lists, family.md |
@@ -24,7 +25,7 @@ A converter for each group of tables. It reads what is settled, writes `content/
 | `needs.py` (after `fort.py`) | needs, what meets them, comforts, moods | v5's lists, Relations.md, Captives.md, Retirement.md |
 
 - `rows.py` is what they share; `big_words.py` writes the words that are never held open. `names/` holds the few words and keys no source gives.
-- **Written by hand from the start,** without a converter: `vacation/numbers.json`.
+- **Written by hand from the start,** without a converter: `vacation/numbers.json`, `training/numbers.json`.
 - `v5/lists.json` is all of v5 they need: see [v5/README.md](v5/README.md).
 - **Run one again after its source changed, then look at `git diff content`.** Once the rows are changed by hand (a new building, a scenario's idea made real), the converter of that table has done its work and is deleted: from then on the rows are the truth.
 - `Check` is the check of all content; `check.sh` runs it.

@@ -1,0 +1,23 @@
+[
+  {"key": "ambush", "group": "counter", "does": [{"Ambushes": {"speed": 50000, "seconds": 10, "secondsWithBoss": 20}}]},
+  {"key": "ethereal", "group": "counter", "does": [{"TakesLess": {"by": 100000, "from": ["melee", "ranged"]}}]},
+  {"key": "fast", "group": "starred", "does": [{"ActsFaster": {"by": 100000}}]},
+  {"key": "fire-touched", "group": "counter", "does": [{"HitsMore": {"by": 50000, "with": "fire"}}]},
+  {"key": "frenzied", "group": "elite", "does": [{"ActsFaster": {"by": 100000}}]},
+  {"key": "frost-touched", "group": "counter", "does": [{"HitsMore": {"by": 50000, "with": "frost"}}]},
+  {"key": "herculean", "group": "elite", "does": [{"HitsMore": {"by": 100000}}]},
+  {"key": "hex-skinned", "group": "counter", "does": [{"TakesLess": {"by": 50000}}]},
+  {"key": "iron-skinned", "group": "counter", "does": [{"TakesLess": {"by": 50000}}]},
+  {"key": "ironclad", "group": "elite", "does": [{"TakesLess": {"by": 100000}}]},
+  {"key": "mirrored", "group": "counter", "does": [{"HurtsBack": {"size": 75000, "from": ["magic", "spirit"]}}]},
+  {"key": "poisonous", "group": "starred", "does": [{"Poisons": {"size": 110000}}]},
+  {"key": "radiant-skinned", "group": "counter", "does": [{"TakesLess": {"by": 50000}}]},
+  {"key": "regenerating", "group": "counter", "does": [{"Regenerates": {"size": 100000}}]},
+  {"key": "resistant", "group": "starred", "does": [{"TakesLess": {"by": 100000}}]},
+  {"key": "storm-touched", "group": "counter", "does": [{"HitsMore": {"by": 50000, "with": "lightning"}}]},
+  {"key": "strong", "group": "starred", "does": [{"HitsMore": {"by": 100000}}]},
+  {"key": "thorns", "group": "counter", "does": [{"HurtsBack": {"size": 75000, "from": ["melee", "ranged"]}}]},
+  {"key": "tough", "group": "starred", "does": [{"MoreHp": {"by": 100000}}]},
+  {"key": "undying", "group": "elite", "does": [{"RisesOnce": {"hp": 100000}}]},
+  {"key": "vampiric", "group": "counter", "does": [{"DrinksLife": {"size": 33333}}]}
+]

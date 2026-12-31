@@ -7,6 +7,19 @@ public sealed class FightModule : Module
 {
     public override void Add(Registry to)
     {
+        SayMoves(to);
+        SayFoes(to);
+        to.Content<FoeClass>("fight/classes");
+        to.Content<FoeMod>("fight/foe-mods");
+        to.Content<EnemyKind>("fight/enemy-kinds");
+        to.Content<Enemy>("fight/enemies");
+        to.Content<BossWord>("fight/boss-words");
+        ContentRules.Add(to);
+    }
+
+    /// <summary>What a move or a mod of an attack can do. Alone for the tests of Units, which know attacks and no fights.</summary>
+    public static void SayMoves(Registry to)
+    {
         to.Says<KnocksBack>();
         to.Says<Weakens>();
         to.Says<Marks>();
@@ -26,5 +39,25 @@ public sealed class FightModule : Module
         to.Says<HarderOnHurt>();
         to.Says<HarderWhenHurt>();
         to.Says<HarderEachUse>();
+    }
+
+    private static void SayFoes(Registry to)
+    {
+        to.Language<FoePart>();
+        to.Says<MoreHp>();
+        to.Says<TakesLess>();
+        to.Says<HitsMore>();
+        to.Says<ActsFaster>();
+        to.Says<Poisons>();
+        to.Says<RisesOnce>();
+        to.Says<Regenerates>();
+        to.Says<DrinksLife>();
+        to.Says<HurtsBack>();
+        to.Says<Ambushes>();
+        to.Says<Answers>();
+        to.Says<ThrowsBombs>();
+        to.Says<Raises>();
+        to.Says<HealsOnce>();
+        to.Says<StandsUpOnce>();
     }
 }

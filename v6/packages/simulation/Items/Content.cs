@@ -42,13 +42,23 @@ public sealed record FoundAs(Key<Rarity> Rarity, Seq<Star> Stars);
 /// <summary>One a person, taken along to a quest. It is never stocked: the goods for it are used up as the squad leaves.</summary>
 /// <param name="Goods">The same worth of each.</param>
 [Words("name")]
-public sealed record BattleItem(Key<BattleItem> Key, int Tier, Seq<Key<Good>> Goods) : IRow<BattleItem>
+public sealed record BattleItem(Key<BattleItem> Key, int Tier, Seq<Key<Good>> Goods, Seq<BattlePart> Does) : IRow<BattleItem>
 {
     /// <summary>Only for who fights so; none: for everybody.</summary>
     public Key<Skill>? OnlyFor { get; init; }
     /// <summary>None: it comes with the building.</summary>
     public Key<UpgradeKind>? UnlockedBy { get; init; }
     public bool OneASquad { get; init; }
+}
+
+/// <summary>One thing a battle item does. Whoever plays the fight or the checks knows its kinds and adds them.</summary>
+public abstract record BattlePart;
+
+/// <summary>The squad is likelier to pass a check: so much is added, and then it is so many times as likely.</summary>
+public sealed record HelpsAtChecks : BattlePart
+{
+    public Share Plus { get; init; }
+    public Share Times { get; init; } = Share.All;
 }
 
 /// <param name="SellShare">Of what an item is worth.</param>

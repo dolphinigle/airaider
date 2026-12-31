@@ -2,5 +2,6 @@
   <ItemGroup>
     <ProjectReference Include="../Core/Core.csproj" />
     <ProjectReference Include="../Units/Units.csproj" />
+    <ProjectReference Include="../Items/Items.csproj" />
   </ItemGroup>
 </Project>
