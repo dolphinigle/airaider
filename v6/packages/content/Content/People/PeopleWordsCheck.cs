@@ -32,6 +32,7 @@ public sealed class PeopleWordsCheck
         check.Captives();
         check.Stories();
         check.PairNames();
+        check.AttackWords();
         check.AboutLooks();
         check.NobodysFiles();
         return check._faults.ToSeq();
@@ -81,6 +82,20 @@ public sealed class PeopleWordsCheck
         static Seq<Gender> Both(Archetype a, Archetype b) => a.Genders.Where(gender => b.Genders.Contains(gender)).ToSeq();
     }
 
+    private void AttackWords()
+    {
+        foreach (Style style in _reading.Defs<Style>())
+            Each<string[]>(_words, $"{PeopleWords.AttackWords}/{style.Key}", _reading.Defs<Move>().Where(move => move.Classes.Contains(style.Class)).Select(move => move.Key.Name), OfNames);
+        Each<string[]>(_words, PeopleWords.BeforeAttacks,
+        [
+            .. _reading.Defs<Trait>().Where(trait => trait.Group == TraitGroup.Personality).Select(trait => PeopleWords.BeforeKey("traits", trait.Key)),
+            .. _reading.Defs<Mod>().Where(mod => !mod.BringsElement).Select(mod => PeopleWords.BeforeKey("mods", mod.Key)),
+            .. _reading.Defs<Passive>().Select(passive => PeopleWords.BeforeKey("passives", passive.Key)),
+        ], OfNames);
+
+        static IEnumerable<string> OfNames(string key, string[] names) => names.Length == 0 ? ["it needs a name."] : names.SelectMany(OfText);
+    }
+
     private void AboutLooks()
     {
         foreach (var people in _reading.Defs<Look>().Select(look => look.Key.Name.Split('/')).GroupBy(key => key[0], key => key[1]))
@@ -89,7 +104,7 @@ public sealed class PeopleWordsCheck
 
     private void NobodysFiles()
     {
-        string[] kinds = [PeopleWords.Lines, PeopleWords.CaptiveWords, PeopleWords.Stories, PeopleWords.PairNames];
+        string[] kinds = [PeopleWords.Lines, PeopleWords.CaptiveWords, PeopleWords.Stories, PeopleWords.PairNames, PeopleWords.AttackWords];
         foreach ((BigWords words, string file) in kinds.SelectMany(kind => _words.FilesOf(kind).Select(file => (_words, file))).Concat(_about.FilesOf(PeopleWords.AboutLooks).Select(file => (_about, file))))
             if (!_files.Contains(file)) Add(words, file, "", "Nobody has these words.");
     }

@@ -16,6 +16,8 @@ from pathlib import Path
 from rows import CONTENT, HERE, experiment, key, stop, without_empty, write_rows, write_words
 
 VOICES = Path("/mnt/work/airaider/assets/v6/voices")
+# Of a cut or a stab one doesn't hear what the weapon is made of (docs/design/sound.md, Part B).
+HEARS_MATERIAL = {"smash", "slap", "thump", "lash", "wrap", "burst", "swarm"}
 PARTS = json.loads((HERE / "names/figure-sounds.json").read_text())
 SILENCE = "silence"
 KINDS = 25
@@ -54,6 +56,8 @@ def figure_sounds():
         **{part: {name: group for group, names in groups[source].items() for name in names}
            for part, source in (("start", "attack starts"), ("blow", "attack lands"), ("touches", "materials"), ("along", "materials"))}}
     comes_back = {sound["name"]: {"all the while": False, "now and then": True}[sound["plays"]] for sound in groups["ambience"]}
+    if strange := HEARS_MATERIAL - set(group_of["blow"]):
+        stop(f"no blow is called {strange}")
     rows, words, shown = [], {}, {}
     for part, source in PARTS.items():
         also, names = collections.defaultdict(list), lists[source["list"]]
@@ -63,7 +67,7 @@ def figure_sounds():
             stop(f"other names of {part} mean {strange}")
         for name in names:
             row = {"key": f"{part}/{key(name)}", "part": part, "called": name, "alsoCalled": sorted(also[name]), "group": key(group_of[part][name]),
-                   "sound": f"{source['sounds']}/{key(name)}", "nowAndThen": part == "beside" and comes_back[name]}
+                   "sound": f"{source['sounds']}/{key(name)}", "nowAndThen": part == "beside" and comes_back[name], "hearsMaterial": part == "blow" and name in HEARS_MATERIAL}
             if row["sound"] not in known:
                 stop(f"there is no sound {row['sound']}")
             rows.append(row)

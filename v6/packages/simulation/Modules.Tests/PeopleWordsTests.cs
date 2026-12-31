@@ -11,7 +11,7 @@ namespace Misfits.Modules.Tests;
 public sealed class PeopleWordsTests : IDisposable
 {
     private static readonly string[] Files =
-        ["en/units/lines/bard", "en/units/lines/thrall-shy", "en/units/captive-words/shy", "en/units/stories/cook", "en/units/pair-names/bard", "about/units/looks/catkin-man"];
+        ["en/units/lines/bard", "en/units/lines/thrall-shy", "en/units/captive-words/shy", "en/units/stories/cook", "en/units/pair-names/bard", "en/units/attack-words/melee/polearm", "en/units/attack-words/before", "about/units/looks/catkin-man"];
 
     private static readonly Rules Few = new(WithFew(ContentFolder.Read(TestGame.Folder)), GameModules.All());
     private readonly string _folder = Directory.CreateTempSubdirectory("misfits-people-").FullName;
@@ -57,6 +57,53 @@ public sealed class PeopleWordsTests : IDisposable
     }
 
     [Fact]
+    public void AnAttackIsNamedByWhoDoesItAndHow()
+    {
+        TestGame game = new(GameModules.All());
+        PeopleWords words = new(TestGame.Folder, "en");
+        Id<Unit>[] fighters = new Id<Unit>[60];
+        game.Do(change =>
+        {
+            for (int one = 0; one < fighters.Length; one++)
+            {
+                fighters[one] = change.Make(new Order(Standing.Merc, Line.Of("test/from")) { Leans = [new SkillLean(new("guaranteed"), new("melee"), Star.Of(5))] });
+                change.Join(fighters[one], Standing.Merc, Arrival.Hired);
+            }
+        });
+        string[] names = [.. fighters.Select(unit => words.AttackNameOf(game.Now, unit)!)];
+        Assert.All(names, name => Assert.Equal(name.ToLowerInvariant().Split(' ', '-').Length, name.ToLowerInvariant().Split(' ', '-').Distinct().Count()));
+        Assert.InRange(names.Distinct().Count(), 59, 60);
+        Assert.Equal(names, fighters.Select(unit => words.AttackNameOf(game.Now, unit)));
+        game.Must(new SetText(fighters[0], new("attack"), "Old Faithful"));
+        Assert.Equal("Old Faithful", words.AttackNameOf(game.Now, fighters[0]));
+    }
+
+    [Fact]
+    public void SomebodySaysWhatThePlayerWroteBeforeWhatEverybodySays()
+    {
+        TestGame game = new(GameModules.All());
+        PeopleWords words = new(TestGame.Folder, "en");
+        Id<Unit> unit = default;
+        game.Do(change =>
+        {
+            unit = change.Make(new Order(Standing.Captive, Line.Of("test/from")) { WeKnowTheRest = true });
+            change.Join(unit, Standing.Captive, Arrival.Captured);
+            change.ChangeStanding(unit, Standing.Thrall);
+        });
+        Unit who = game.Now.Unit(unit);
+        Assert.Equal(words.LinesOf(who.Disposition!.Value, who.Gender, Moment("week/healed")), words.LinesOf(game.Now, unit, Moment("week/healed")));
+        game.Must(new SetLines(unit, new("week/healed"), ["Good as new."]));
+        Assert.Equal([new SpokenLine("Good as new.", null)], words.LinesOf(game.Now, unit, Moment("week/healed")));
+
+        LifeStory story = words.StoryOf(game.Now, unit)!;
+        Assert.Equal(words.StoriesOf(who.Background, who.Archetypes[0], who.Gender, isCaptive: true)[who.Story] with { End = "" }, story);
+
+        Key<Archetype> another = game.Now.Defs<Archetype>().First(one => one.Fits(who.People, who.Gender) && one.Key != who.Archetypes[0]).Key;
+        game.Must(new SetArchetypes(unit, [another]));
+        Assert.Equal(story, words.StoryOf(game.Now, unit));
+    }
+
+    [Fact]
     public void WhatIsWholeHasNoFault() => Assert.DoesNotContain(PeopleWordsCheck.Of(Few, _folder, "en"), fault => fault.File is "big/en/units/lines/bard.json" or "big/en/units/captive-words/shy.json" or "big/about/units/looks/catkin-man.json");
 
     [Theory]
@@ -67,6 +114,8 @@ public sealed class PeopleWordsTests : IDisposable
     [InlineData("en/units/lines/bard", "ready for a no!", "ready for {a} no!", "orders/hired", "only {B}, the other person")]
     [InlineData("en/units/captive-words/shy", "\"cooking\": {\"man\"", "\"cooking\": {\"boy\"", "cooking", "it must be there for man and woman")]
     [InlineData("en/units/stories/cook", "\"bard/captive/man\": [[", "\"bard/captive/man\": [[\"\", ", "bard/captive/man", "it needs 2 stories")]
+    [InlineData("en/units/attack-words/melee/polearm", "\"cleave\"", "\"cleaves\"", "cleave", "These words are missing.")]
+    [InlineData("en/units/attack-words/before", "\"traits/brave\"", "\"traits/tall\"", "traits/tall", "Nothing asks for these words.")]
     [InlineData("about/units/looks/catkin-man", "\"name\": \"Catkin syrup brewer\"", "\"name\": \"\"", "alchemy-1", "it needs a name")]
     public void AMistakeIsFound(string file, string right, string wrong, string key, string says)
     {

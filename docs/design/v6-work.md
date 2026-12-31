@@ -74,12 +74,13 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 | 3.3 | **Asks,** and the session's outbox | 3.2 | a year of requests unanswered, answered badly, answered late: no text empty |
 | 3.4 | *Done.* **Units I:** making somebody, standing, joining and leaving, `Unmet`, names, archetypes, looks; **nobody deleted: `Here`, retired, gone, `Return`; every date (4127, 4233)** | 3.5 | v5's lists for a thousand people made; a child of two mercs rolled into a ticket, and made from it with everything on it at 100%; a thousand people gone change no list, count or draw, and an old paper still finds their name and face |
 | 3.5 | *Done.* **Fort I:** ground, rooms, tiers, building, moving, taking away | 3.4 | every building can be reached from the start by the tree |
-| 3.6 | *In work, folder 1.* **Units II:** the conditions and effects of its page, the attack's name, XP, levels, stars, traits with the building each helps in (4102), injuries, what the player may change | 3.7 | the page's tests |
+| 3.6 | *Done.* **Units II:** the conditions of its page, the attack's name, XP, levels, stars, traits with the building each helps in (4102), injuries, what the player may change | 3.7 | the page's tests |
+| 3.6a | **Units III** (after 3.3): what is drawn, spoken or written for one person by the AI: `Drawn`, `WearLook`, `KeepLook`, `DropLook`, the words for pictures, every `Ask…` and what is done with the answer | 3.10 | the page's tests; what the player wrote stays, whenever the answer comes |
 | 3.7 | *Done.* **Fort II:** upgrades, toggles and undoing, gold levels at the prices of 4109, tiles, decorations' slots | 3.6 | the page's tests; 300, 600, 900, 1,200, then 2,000 + 20 Prestige; Prestige set aside and given back |
 | 3.8 | *Done.* **Work I:** seats, beds, who is away and why, manpower | | somebody away keeps the seat; a child without a bed |
 | 3.8a | *In work, folder 3.* **Vacation** (after 3.8; before 3.11, which asks it) | 3.9 | the page's tests; the longest idle first, two thralls in one place, tier 6 |
 | 3.9 | **Work II:** what is made, order of buildings, Auto | 3.10, 3.8a | v5's lists for whole weeks of goods; a trait's +10% only in its building |
-| 3.10 | **Items, Relics** (after 3.8: Relics asks Work for the holder's job) | 3.9 | the pages' tests |
+| 3.10 | *In work, folder 1.* **Items, Relics** (after 3.8: Relics asks Work for the holder's job) | 3.9 | the pages' tests |
 | 3.11 | **Needs I:** goods to people, hunger; **II:** Morale, Terror, moods, wages; on vacation; back from retirement | | v5's lists; the reason of every number adds up to it |
 | 3.12 | **Week:** the list of steps, End week, the forecast | | the forecast and the real week agree wherever no dice fall |
 | 3.13 | **The full fort,** made by a script; **and a very old one:** forty years, 100 retired, 2,000 gone, their pairs and memories as they come | 3.12 | the lag test runs on both with every change from here on; how big the save of each is stands in v6-build.md section 1, and saving stays out of the player's way |

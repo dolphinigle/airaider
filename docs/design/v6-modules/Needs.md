@@ -89,10 +89,10 @@ Conditions: `SpiritsAre` (low: Morale or Terror holds back their level; high: se
 
 | Step | Before it | Dice |
 |---|---|---|
-| 0. **`ForeseeSpirits`:** what everybody will carry after this week is written into Units' `Supported` as `Next` (`Now` stays) | nothing: it is the first step of all. Week hands in the levels (its `LevelsNextWeek`) | no |
+| 0. **`ForeseeSpirits`:** what everybody will carry after this week is written into Units' `Carried` as `Next` (`Now` stays) | nothing: it is the first step of all. Week hands in the levels (its `LevelsNextWeek`) | no |
 | 1. **`Use`:** everybody takes what they need | the buildings have made and used theirs; new thralls and mercs are in | no |
 | 2. **`CountHunger`:** hunger is counted; one may leave | step 1 | no |
-| 3. **`SetSpirits`:** Morale and Terror are set, and with `SetSupported` the level they carry (`Now`) | Prestige is counted; people have met (moods) | no |
+| 3. **`SetSpirits`:** Morale and Terror are set, and with `SetCarried` the level they carry (`Now`) | Prestige is counted; people have met (moods) | no |
 | 4. **`PayWages`** | all income of the week | no |
 
 Moods whose weeks are over are cleared in step 3, after they were read.

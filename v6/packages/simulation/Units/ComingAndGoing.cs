@@ -59,6 +59,7 @@ public static class ComingAndGoing
             change.Drop(UnitState.Units, unit);
             change.Drop(UnitState.Skills, unit);
             change.Drop(UnitState.Attacks, unit);
+            change.Drop(UnitState.Words, unit);
             change.Tell(new UnitForgotten(unit));
         }
     }
@@ -87,8 +88,9 @@ public static class ComingAndGoing
         Put(change, who with { Standing = where, LeftIn = who.LeftIn ?? change.Now.Week(), LeftBy = by });
         change.Drop(UnitState.Leaving, unit);
         if (where == Standing.Retired) return;
-        // Nobody asks after the wounds of those who are gone.
+        // Their page still tells of them, but no figure of theirs moves, and nobody asks after their wounds.
         change.Drop(UnitState.Carried, unit);
+        change.Drop(UnitState.Sounds, unit);
         foreach (Injury wound in change.Now.WoundsOf(unit)) change.Drop(UnitState.Injuries, wound.Id);
     }
 
