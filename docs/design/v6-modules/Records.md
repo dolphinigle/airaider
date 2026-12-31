@@ -93,6 +93,7 @@ The session writes `StepDone`, `GoalDone` and Epithets' `EpithetEarned` into the
 | Factions `WorkStopped`, `WorkBack`, `InDebtAgain`, `DebtSettled`; `GiftCame`, `UnitCame` without an event | | yes (Factions rules 25 to 27) | | |
 | Events `RaidWarned` | | yes, in the raid's last week (1711) | | |
 | Training `LessonGiven`, `LessonFinished` | | | learned | |
+| Trade `RequestLapsed`, Finds `UnitTiredOfWaiting`, Training `LessonWaited`, Captives `ConversionWaits`, Work `TreatmentUnpaid` | | | one small line each, left out first when the page is full | |
 | Stock `Spoiled`, `RanOut`, `FellInDebt`; Needs `SpiritsSet`, `NeedShort`, `NeedMissed`, `WentHungry`, `WarnedOfLeaving`, `LeftHungry`, `FirstServed`, `WagesPaid` | | | gold by source, Morale, goods running out | |
 
 ## 6. Numbers others may raise

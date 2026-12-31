@@ -13,7 +13,7 @@
 
 **A module's task is too big for one session** when its page has more than about thirty rules; those are cut below (Units, Fort, Work, Needs, Relations, Fight, Quests, Events, Records).
 
-**What stands in for what isn't there yet.** Lower modules never need higher ones, so there is no stand-in inside the rules. For playing and for the full fort, one test script makes up three things until their task comes: **the start** (it founds a test company until 7.1), **Prestige** (it sets what is held, the manpower limit and the level of the world until 6.5; else End Week would refuse a full fort, and no upgrade that costs Prestige could be bought), and **the front page of a week** (none until 6.6).
+**What stands in for what isn't there yet.** Lower modules never need higher ones, so there is no stand-in inside the rules. For playing and for the full fort, one test script makes up what is missing until their task comes: **the start** (it founds a test company until 7.1), **Prestige** (it sets what is held, the manpower limit and the level of the world until 6.5; else End Week would refuse a full fort, and no upgrade that costs Prestige could be bought), and **the front page of a week** (none until 6.6). It also makes the captives and recruits of step 4, since Finds comes in 5.4.
 
 ## 2. Step 2: the core
 
@@ -83,7 +83,7 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 | 5.2 | **Fight I:** the course of a fight, jumping from action to action | 5.4 | v5's lists of single fights |
 | 5.3 | **Fight II:** abilities, mods, enemy kinds, battle items; the record of blows | 5.4 | every ability and mod has a test; the record alone is enough to play the fight again on a screen |
 | 5.4 | **Finds** | 5.2 | loot over many pulls meets its shares |
-| 5.5 | **Quests I:** places, board, squad, packing | after 5.4 | the page's tests |
+| 5.5 | **Quests I:** places, board (with rule 39's quick score, which the dealing needs), squad, packing | after 5.3, 5.4 | the page's tests |
 | 5.6 | **Quests II:** the walk, checks, curios, wounds, prizes, what lies on the quests | after 5.3 | a recorded walk is the same in both games |
 | 5.7 | **Quests III:** the success chance, Auto | after 5.6 | within its limits of time on the full fort; near the truth of a thousand real walks |
 | 5.8 | **The effects** (v6-media.md part 6; the marks of B32 and B35 by the media tool)**:** one player for all, first **one fight and one room for the designer's eye,** then the 59 kinds | after 5.3 | the designer's yes on the first; then the list of particles.md |
@@ -96,7 +96,7 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 
 | | Task | Beside | Done when |
 |---|---|---|---|
-| 6.1 | **The rest of 9, and 10 and 11** without the decorations**;** conditions of 86 epithets, 171 goal steps and 369 queued events written by hand from their sentences | | every one can happen, by the check |
+| 6.1 | **The rest of 9, and 10 and 11** with the decorations (goals and the start give them out)**;** conditions of 86 epithets, 171 goal steps and 369 queued events written by hand from their sentences | | every one can happen, by the check |
 | 6.2 | **Factions** | 6.1 | the page's tests; wars and pacts over many years |
 | 6.3 | **Trade** | after 6.2 | the page's tests |
 | 6.4 | **Epithets** | after 6.3 | each of the 106 earned once by a made-up deed |
@@ -118,7 +118,7 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 | 7.2 | **Goals' screens, achievements, Journal** | every goal can be finished in the full fort's game or is marked as later |
 | 7.3 | **Options** (orientations, men or women in the pictures, the AI's switches, the rooms' shading: C27, C48), saves, credits, the help of an error report | an error made on purpose is played again from its report |
 | 7.4 | **Drawing and voices** (S5: part 7, D, E, F): Character whole, AI credit | a look drawn, kept, thrown away, saved; a voice too |
-| 7.5 | **Weather, seasons, night, ships and birds (C21); decorations with their converter and Decorate (C41); animations (C12)** | beside their notes; no lag |
+| 7.5 | **Weather, seasons, night, ships and birds (C21); decorations on the screen and Decorate (C41); animations (C12)** | beside their notes; no lag |
 | 7.6 | **Balance** (v6-todo C25) | [balance.md](balance.md)'s own proofs |
 | 7.7 | **All content in:** what was still growing (converters run once more), the gap B48, every finished picture in its pack (C28), last words of the screens | the check is green, no yellow without a reason |
 | 7.8 | **Older saves open; packs as Steam wants them** | a save of an older build; one changed picture sends under 5 MB |

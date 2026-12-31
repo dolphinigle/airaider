@@ -19,7 +19,7 @@ Finds deals loot, keeps what is still covered on the Fortune page, opens it, and
 | `Kind` | recruit, captive, relic, chest | |
 | `Star` | 1 to 5 in half stars | What the card shows |
 | `Worth` | for a relic and a chest: the gold it was dealt for | Decides what is made of it |
-| `Leans` | list of (skill or people or gender or body trait, star for a skill, strength) | The card shows them; they were thrown |
+| `Leans` | list of (skill or people or gender or body trait, or from a faction a personality or background; star for a skill; strength) | The card shows them; they were thrown |
 | `Level` | the level it was found at | A captive's level; a chest's contents |
 | `From` | quest and place, building, faction, Prestige, event, request | The card says where it comes from (2685); for a captive it also decides whether the biography shows how they were captured: yes from the Captive Market, a faction, Prestige, a request; no from a quest or an event. **A new source has to say which** (3959) |
 | `Week` | when it came | Order on the page |
@@ -166,7 +166,7 @@ Inside a word, between it and its plusses, by the base chances (`P.loot.base`: C
 
 **A chest**
 
-18. **A chest won in a pull** draws by its source's chances, gold included: an easy quest's chest never holds more than Uncommon. (`openBox`; D-1100) **A chest with no such source** (the Prestige ladder's) has no gold row and draws by its star: every word above Common times 51^((★ − 1) ÷ 4), up to Mythic; Common gets what is left; where a rarer word would then be likelier than the one below it, the two share evenly. (`boxTopIr`, `tierOdds`) *Test (words):* 1★ Common 60.8, Uncommon 26.8, Rare 10, Epic 2, Legendary 0.33, Mythic 0.016%. 3★ (× 7.14): Common, Uncommon, Rare 27.7 each, Epic 14.3, Legendary 2.4, Mythic 0.1%. Units in it count as from an easy, medium, hard, nightmare quest at under 3★, 3★, 4★, 5★.
+18. **A chest won in a pull** draws by its source's chances, gold included: an easy quest's chest never holds more than Uncommon. (`openBox`; D-1100) **A chest with no such source** (the Prestige ladder's) has no gold row and draws by its star: every word above Common times 51^((★ − 1) ÷ 4), up to Mythic (a table for each half star from 1★: 1, 1.63, 2.67, 4.37, 7.14, 11.67, 19.08, 31.2, 51); Common gets what is left; where a rarer word would then be likelier than the one below it, the two share evenly. (`boxTopIr`, `tierOdds`) *Test (words):* 1★ Common 60.8, Uncommon 26.8, Rare 10, Epic 2, Legendary 0.33, Mythic 0.016%. 3★ (× 7.14): Common, Uncommon, Rare 27.7 each, Epic 14.3, Legendary 2.4, Mythic 0.1%. Units in it count as from an easy, medium, hard, nightmare quest at under 3★, 3★, 4★, 5★.
 19. **It holds one pull** of its worth. The first draw may be stretched to the whole worth (relic, Skill XP, healing); after it, these don't come. (1151)
 20. **A recruit, captive or relic in it stays covered** and goes to Fortune by itself. The rest is ours at once. (concept-art.md)
 

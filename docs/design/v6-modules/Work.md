@@ -101,6 +101,7 @@ Conditions it adds: `HasJob`, `WorksIn` (a building), `IsAwayFor` (the kind of `
 - `Wasted(building)`: work no tile takes; `MissingTiles`: how many more tiles would take work, by building, with the gold (the "End the week?" page).
 - `AtWork`: manpower in use; `OverManpower`: how much too much.
 - `StaffWork(building)`, with reasons.
+- `OutputAtHome(building)`: what it would put out this week if nobody were away: everybody at their seat, toggles as they ran, the rest as in `Done`. Prestige's "held at home" asks for it *(Claude's)*.
 
 ## 8. In the week
 
