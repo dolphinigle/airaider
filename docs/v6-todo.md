@@ -59,7 +59,8 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 | B44 | **Events with goods or needs that no longer exist** (wands, winterwear; a need of the other side), and a "land in danger" that names no land | about 40 events | to do, with C46 |
 | B46 | **Badges and banners for what lies on the quests:** drawn are Blood Moon and Dread Fog | 5 of 7 | to draw |
 | B47 | **Which events are meant to have no picture:** no list says | 1,548 stories, most of them small news | to settle, folder 2 |
-| B48 | **Sounds for the other sex of the recruit and captive curios;** the Wasteland's weathers; the Fae's own leans to the fighting classes | 721; 1; 1 | small, any session |
+| B48 | **Sounds for the other sex of the recruit and captive curios** | 721 | small, any session |
+| B56 | **The foes' rules know 16 classes, their pictures 20** (pt 2262): Berserker, Artillerist, Summoner and Monk have no HP, places or abilities; and 94 pairs of enemy and class that the rules can deal have no picture (a Balanced Fighter among the Beasts) | 4 classes; leans of 35 enemies (the Fae have theirs) | to do before the fights are built (v6-build.md, step 5); [Fight](design/v6-modules/Fight.md) part 12 |
 
 ## C. Future work
 
@@ -133,10 +134,8 @@ The game itself, from the accepted screens and rules. The designer's notes that 
 | C16 | **A faction's quest giver opens the quest in person** | FT-098 |
 | C17 | **Faction leaders,** and the new kind of unit they need | not now, no date (FT-042) |
 | C19 | **Scenarios made by players with the AI** | [new-company.md](design/new-company.md) |
-| C20 | **PeriTune's newest music** | once the game's files are encrypted (FT-155) |
 | C34 | **Mercs recall their memories** in bubbles | FT-050 |
 | C35 | **More than one view a land** | with free credits (pt 3078) |
 | C38 | **Players share the pictures they had made; the AI paints your fort** | pt 3742; FT-095, FT-120 |
-| C36 | **Colour-blind support, fewer effects in crowded fights** | when needed (FT-033) |
 | C50 | **Older ideas:** long-lasting world events such as a war between factions; Enemy at the Gates; foes that aim past the front merc; quest mods that set the weather; a difficulty with a rarer Market | FT-041, FT-024, FT-026, FT-032, FT-100 |
 | C54 | **The weakest computer the Steam page promises** | after the game is built (pt 4030); working figure in [v6-media.md](design/v6-media.md) |

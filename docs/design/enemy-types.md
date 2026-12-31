@@ -53,3 +53,14 @@ Who each enemy is, what it wants and how it lives, with every kind of enemy in i
 | Southern Isles | Southern humans from sunny island cities with busy harbours, big markets and bigger feasts, ruled by the Prince of the Isles from the largest port. Mostly ship crews with cutlasses and pistols, sea witches who call the tide and the storm, and the Prince's guard in shining gold, with some reef hunters, who hunt whales and sharks with harpoons, and a few makers of fire pots. They are traders who talk like pirates: loud, cheerful and generous, and quick to draw a blade. | Storm | Dark |
 | Western Kingdom | An old kingdom of western humans, with castles, knights and noble houses. The King rules from the royal castle, with a court that loves fine clothes, good manners and long talks. Mostly knights, court mages in velvet, and common soldiers with bows and halberds, with some courtiers, who fight with duels and poison, and a few royal hunters with boars and falcons. They do everything formally, by royal decree and under seal, and are proud of their rank. | Physical | Storm |
 | Wolfkin Tribes | Tribes of wolfkin, people with the ears, tail and often the whole head of a wolf, who follow the hunt through the deep forest and move camp with the seasons. Many are bone witches, who curse, heal and wake old bones, and the rest are mostly warriors and hunters, with a few hawk-masters, who send trained hawks and owls at their enemies, and a few outcasts and runaways who raid with them. The Chieftain leads because nobody hunts better. They say little, live and fight as one pack, and trust only those who have bled beside them. | Frost | Physical |
+
+## How the Fae lean to the classes
+
+*Claude's (31 December 2026).* As in v5's `foes.json` `types`: 1 is rare, 3 is common. They fight with tricks and glamour more than with force. 0: the class the Fae leave out, with no picture (E-0654 `draft/fae.json`).
+
+| Lean | Classes |
+|---|---|
+| 3 | Rogue (the pixies), Hexer |
+| 2 | Guardian (the gate knights and trolls), Balanced Fighter, Shooter, Alchemist, Area Damage Wizard, Frontline Mage, Summoner, Support Mage (the satyrs' music), Witch / Shaman |
+| 1 | Berserker, Sniper, Thrower, Monk, Animal Master |
+| 0 | Heavyweight, Artillerist, Single Target Wizard, Paladin |
