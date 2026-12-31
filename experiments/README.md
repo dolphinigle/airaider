@@ -656,4 +656,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0778](E-0778-the-epilogue-of-a-retired-merc-the-new-jobs-the-homes-and-wh/) | "The epilogue of a retired merc: the new jobs, the homes and what is written" | research | running |  | 2026-12-31 |
 | [E-0779](E-0779-the-homes-of-the-retired-a-picture-behind-each-in-the-fort-r/) | The homes of the retired: a picture behind each, in the fort rooms' style | lab | running |  | 2026-12-31 |
 | [E-0780](E-0780-the-newspaper-on-the-day-a-merc-retires-and-on-the-day-one-c/) | The newspaper on the day a merc retires and on the day one comes back, a mock for v6 | lab | done | "It is the week's 3 star event with the merc in the picture of their home; the letter is the button and opens the epilogue: letter, full merc card, memories. Coming back, the merc steps out of the picture (D-1103 point 4228)" | 2026-12-31 |
+| [E-0781](E-0781-one-wolfkin-pin-up-in-a-jockstrap-does-the-image-model-draw-/) | One wolfkin pin-up in a jockstrap: does the image model draw it, suggestive and SFW | sim | running |  | 2026-12-31 |
 <!-- index:end -->
