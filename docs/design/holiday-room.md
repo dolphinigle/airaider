@@ -13,7 +13,7 @@
 - **On vacation:**
   - they use 90% less of every need (4156; 95% before): a merc 0.10 of a good instead of 1.00 (0.02 WP instead of 0.19), a thrall 0.13 instead of 1.29;
   - their Morale or Terror is as if they had got everything, so they come back at the level they left;
-  - they get no XP from anything, so they don't level;
+  - **they can't level:** no XP from anything, and no level-up either, even for somebody whose bar is full and only waits for Morale; that level waits until they are back (4167; the full bar is *Claude's reading*). *Test:* 3★ Cooking at 5, bar full, Morale now enough for 6: on vacation they stay 5; the first week after it they are 6;
   - a thrall's Defiance doesn't count;
   - a merc still gets their wage.
 - **They still count as idle,** with a vacation icon on them wherever they are shown.
@@ -24,7 +24,7 @@
 
 - **Behind the Inn in the building tree,** beside the Training Hall and the [Mail Room](mail-room.md) (4161).
 - **Its goal, "The first vacation"** (4161): build the Holiday Room; have a merc on vacation for a week. It opens when 6 manpower is first **in use**, not when 6 is allowed ([goals.md](goals.md)).
-- **Its screen:** [E-0776](../../experiments/E-0776-inside-the-holiday-room-and-the-mail-room-their-screens-as-a/README.md), a mock waiting for the designer. The vacation icon in it is the finished "Resting" one, a hammock *(Claude's)*.
+- **Its screen:** [E-0776](../../experiments/E-0776-inside-the-holiday-room-and-the-mail-room-their-screens-as-a/README.md), a mock, **accepted** (4167); notes for the builder in [concept-art.md](concept-art.md). The vacation icon in it is the finished "Resting" one, a hammock *(Claude's)*.
 
 ## Details *(Claude's)*
 

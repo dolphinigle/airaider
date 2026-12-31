@@ -6,7 +6,7 @@ status: running           # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: What does the player see and do when they click the Holiday Room or the Mail Room, and where do both stand in the building tree?
 verdict:
-decisions: [D-1103]       # points 4154 to 4165
+decisions: [D-1103]       # points 4154 to 4167
 commit:
 ---
 
@@ -24,9 +24,9 @@ Page: https://claude.ai/artifact/4PnsuvVJsEidBZvvE1t2t8 (slug `1b7a0d57-b142-4a4
 
 ## Result
 
-*All Claude's, to be judged:*
+**The Holiday Room is accepted (point 4167):** "holiday room ui is good. make sure they also cant level". Its pictures: `docs/img/concept-art/holiday-guide/`. The rest is *Claude's, to be judged:*
 
-- **Holiday Room:** those on vacation stand in the room in their leisure pose. At the right a big card each with the weeks they have been away, over it what a vacation does (−90% goods, Morale stays, wage is paid, no XP); places of later tiers show their numeral. Under the room, where workers stand elsewhere, the other idle people. Press or drag an idle one onto a card to swap. A thrall wears a padlock until *Thralls Welcome* is bought; two thralls share one place as half cards.
+- **Holiday Room:** those on vacation stand in the room in their leisure pose. At the right a big card each with the weeks they have been away, over it what a vacation does (−90% goods, Morale stays, wage is paid, can't level); places of later tiers show their numeral. Under the room, where workers stand elsewhere, the other idle people. Press or drag an idle one onto a card to swap. A thrall wears a padlock until *Thralls Welcome* is bought; two thralls share one place as half cards.
 - **Mail Room:** the room is a low band; under it the accepted row (traits, attributes, skills), "Retired" or "Your mercs", by level or newest, one press on a skill shows who has it. At the right the card of the one picked, their epilogue, and what rehiring takes: next week, a bed, half their Morale fading over 16 weeks. *Retire* and *Rehire* stand in every row and can be taken back until End week. Full: cut contact with somebody, or dismiss for good; both ask first.
 - **Upgrades:** a row a tier with what it gives.
 - **The tree:** Market, Relic Room, Hostel; from the Hostel to the Training Hall, the Mail Room and the Holiday Room.
@@ -38,5 +38,5 @@ Page: https://claude.ai/artifact/4PnsuvVJsEidBZvvE1t2t8 (slug `1b7a0d57-b142-4a4
 
 ## Next
 
-1. The designer's look; then the pages painted, and the tree (v6-todo A12, A13).
+1. The designer's look at the Mail Room and the tree; then the pages painted, and the tree (v6-todo A12, A13).
 2. **To draw for the goals** *(Claude's proposals)*: **The first vacation:** woodcut, a big orc asleep in a hammock, his hat over his face, his axe against the post; decoration, a small palm tree in a painted pot, its leaves swaying. **Old friends:** woodcut, an old knight at his cottage door reads a letter, a pigeon on his shoulder; decoration, a white pigeon house on a tall post, two pigeons moving on it.

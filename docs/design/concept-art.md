@@ -77,6 +77,7 @@ This page lists and points. The rules that the pictures settle live in one home 
 | **Screens: reading old papers (2)**: a year that is over, a year still running | `screens/old-papers-1-year-over.jpg`, `old-papers-2-running-year.jpg` | pt 3540 (pts 3504 to 3533) | [E-0726](../../experiments/E-0726-the-newspaper-list-page-for-v6-where-old-papers-are-found-an/README.md), `prompts/` | [The last screens](https://claude.ai/artifact/CwrTd3mJZh6bN8vhW5fDmH#old-papers), tab Reading old papers |
 | **Screens: the captive list (8 pictures of its mock, the UI guide; no painting)** | `captives-guide/*.jpg` | pt 3459 (pts 3437, 3448, 3452, 3453, 3455) | [E-0723](../../experiments/E-0723-the-captive-list-for-v6-every-captive-on-one-screen-sold-tra/README.md) | [The captive list](https://claude.ai/artifact/CEso4sh45ypq6CHB6VDpFw): the mock |
 | **Screens: converting a captive (11 pictures of its mock, the UI guide; no painting):** the weeks to recover, the two penalties, the traits, on the teaching screen, the captive's page, the unit's page, the captive list and the Roster | `converting-guide/*.jpg` | pt 4114 (pts 4095, 4099) | [E-0773](../../experiments/E-0773-how-converting-a-captive-looks-for-v6-the-weeks-to-recover-t/README.md) | [Converting a captive](https://claude.ai/artifact/W1uLT4eiT1AqgywdUHuiQ1): the mock |
+| **Screens: inside the Holiday Room (6 pictures of its mock, the UI guide; not painted yet):** who is on vacation, swapping, thralls in half places, upgrades | `holiday-guide/*.jpg` | pt 4167 | [E-0776](../../experiments/E-0776-inside-the-holiday-room-and-the-mail-room-their-screens-as-a/README.md) | [Holiday Room and Mail Room](https://claude.ai/artifact/4PnsuvVJsEidBZvvE1t2t8): the mock, tab 1 |
 | **Screens: AI credit (11 pictures of its mock, the UI guide; no painting)** | `ai-credit-guide/*.jpg` | pt 3476 (pts 3466, 3471) | [E-0724](../../experiments/E-0724-ai-credit-for-v6-how-much-is-left-what-it-costs-buying-and-r/README.md) | [AI credit](https://claude.ai/artifact/NxosByDH3MqXz8xj6c2gmG): the mock |
 | **Screens: the Goods page (5 pictures of its mock, the UI guide; no painting)** | `screens/goods-1..5-*.jpg` | pt 3809 (pts 3747, 3798, 3803) | [E-0742](../../experiments/E-0742-the-goods-page-for-v6-every-good-its-week-and-its-chain/README.md) | [The Goods page](https://claude.ai/artifact/CpbumEhtNkUQdZ7mR8VxAD) |
 | **Screens: a good's popup (5 pictures of its mock, the UI guide)** | `good-guide/*.jpg` | pt 3663 (pts 3653, 3655, 3658, 3660, 3661) | [E-0731](../../experiments/E-0731-the-good-s-popup-for-v6-what-a-good-does-and-its-numbers/README.md) | [A good's popup](https://claude.ai/artifact/EXhuc9FJegHpeyQ9E2k7Fj): the mock, all 121 goods, and the list of concepts and flavor texts |
@@ -924,6 +925,18 @@ Accepted (point 4114, the rows point 4119; E-0773; the rule: [Captives.md](v6-mo
 - **The captive list (09):** Make a thrall and Win over say the weeks to recover. **The Roster (10):** a red hourglass with the weeks left beside the XP bar.
 - **Tight:** on the fullest pages (08: injuries, relic, every mood) the traits in the block are pictures only and the Morale list scrolls.
 - *In the mock only:* the captives' levels, the teachers, who recovers.
+
+### Inside the Holiday Room: notes for the v6 implementor
+
+![The Holiday Room at tier 3](../img/concept-art/holiday-guide/01-tier-3.jpg)
+
+Accepted (point 4167; E-0776; the rule: [holiday-room.md](holiday-room.md)). **The [clickable mock](https://claude.ai/artifact/4PnsuvVJsEidBZvvE1t2t8) shows the look and how it works;** six pictures of it: `holiday-guide/`; code in E-0776 `mock/` (`room.js`, `room.css`). It is the accepted inside of a building with vacation places where the workers stand.
+
+*Claude's, accepted with the mock:*
+- **Who is on vacation stands in the room** in their leisure pose, and has a big card at the right with their weeks away. A place of a later tier shows its numeral.
+- **Four short facts over the cards:** −90% goods, Morale stays, Wage is paid, Can't level.
+- **Under the room: everybody else who is idle,** with their weeks. Press or drag one onto a card to swap (02). A thrall wears a padlock until *Thralls Welcome* is bought; then two share one place as half cards (03).
+- *Standing in:* the room's picture (the Common Room), the carved strip, the prices, the tier names between.
 
 ### The captive list: notes for the v6 implementor
 

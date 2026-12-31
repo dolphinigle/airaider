@@ -234,7 +234,7 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 1. Grow your company to 40 manpower
 
 **The first vacation**: unlocked when 6 of your manpower is first in use; in order. Appears: when 6 of your manpower is first in use.
-"Mercs without a job still use goods. On vacation they use almost none, but gain no XP."
+"Mercs without a job still use goods. On vacation they use almost none, but can’t level up."
 1. Build the Holiday Room. *Build the Hostel first.*
 1. Have a merc on vacation for a week
 
