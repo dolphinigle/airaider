@@ -148,7 +148,7 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 
 ## 8. Who works at the same time
 
-Four folders at most, one session each, each in its own module. **Folder 3 is the main implementor and says who does what; folders 5 and 1 help it** (the designer, 4141 to 4145). So the long chain below is folder 3's, and what can go beside it is given to the helpers.
+Four folders at most, one session each, each in its own module. **Folder 1 is the main implementor and says who does what; folders 3 and 5 help it** (the designer, 4146). So the long chain below is folder 1's, and what can go beside it is given to the helpers.
 
 | Step | At the same time |
 |---|---|

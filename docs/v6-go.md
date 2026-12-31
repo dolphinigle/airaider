@@ -8,14 +8,14 @@
 
 - **Next: 2.0, plan again with the new features** ([v6-work.md](design/v6-work.md) section 1a; point 4133); the popups are accepted (point 4140), so it can begin. No code in it. **Then 2.1** (section 2). Nothing is built yet; `v6/` holds only pictures, sounds and music.
 - **PAUSED by the designer (31 December 2026, point 4086): how a captive becomes a merc or a thrall is settled now (point 4099). The popups are done (point 4140). Build nothing until the plan is gone through again (2.0, point 4133) and they say go again;** then all begins at 2.1. If "go" comes while 2.0 is open, do 2.0 first and say so. The code of the first try was thrown away.
-- **Who (points 4141 to 4145): folder 3 is the main implementor.** It does 2.0, then leads the building. **Folders 5 and 1 help it once 2.0 is done,** with the tasks folder 3 gives them.
-- In work: **2.0, by folder 3** (31 December, 19:55; the designer asked it there: "it should have instruction to re-plan because of new additions since last replan (like popup) do that").
+- **Who (point 4146, the last word; not 4141 to 4145): folder 1 is the main implementor.** It does 2.0, then leads the building. **Folders 3 and 5 help it once 2.0 is done and the designer has said go,** with the tasks folder 1 gives them.
+- In work: **2.0, by folder 1** (31 December; the designer to it: "ok pls redo the re-planning", 4146; what folder 3 had found serves as a cross-check).
 - Shown to the designer and accepted: nothing yet.
 
 ## 1. Begin
 
 1. `git pull --rebase --autostash`, then read in this order, whole: [v6-foundations.md](design/v6-foundations.md) (section 0 first), [v6-build.md](design/v6-build.md), [v6-work.md](design/v6-work.md) sections 1 and 8 and the step that is on. **Then only what the task's row names.** Not every page: they are 700 KB together.
-2. **Take the task:** write "in work, folder N" on its row in v6-work.md and in "Where it stands", commit, push. **Folder 3 leads and has the first choice (4145);** a helping folder takes what folder 3 gave it, by "for folder N" on the row or by a message. With nothing given, it asks folder 3 before it takes a task that section 8 allows beside the one in work.
+2. **Take the task:** write "in work, folder N" on its row in v6-work.md and in "Where it stands", commit, push. **Folder 1 leads and has the first choice (4146);** a helping folder takes what folder 1 gave it, by "for folder N" on the row or by a message. With nothing given, it asks folder 1 before it takes a task that section 8 allows beside the one in work.
 3. Tell the designer in two lines what you begin with and when they will see something. Then build.
 
 ## 2. What is there
