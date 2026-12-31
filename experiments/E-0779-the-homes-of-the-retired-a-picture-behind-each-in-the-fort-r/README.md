@@ -30,6 +30,4 @@ The designer (D-1103 point 4197): the 43 homes get pictures in the same style as
 
 ## Next
 
-1. The designer looks at the 43 rewritten rows; their yes goes into `art-table.json` as `approved`.
-2. From 6 January 2027, 11:09 (Codex was at 99% on 31 December), on the designer's word: the rest, 42 drawings with the Bakery again, about a minute each.
-3. *Claude's idea, open:* the same empty picture also serves the newspaper's event of retiring, which saves 43 pictures.
+**[RESUME.md](RESUME.md): from 6 January 2027, 11:09, step by step,** the two new buildings too (4206).

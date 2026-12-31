@@ -1,11 +1,15 @@
 {
  "table": "table.json",
- "reader": "A fresh Opus reader, 2026-12-31, over all 43 rows as rewritten for the close view: 8 faults, all mended.",
+ "reader": "A fresh Opus reader, 2026-12-31, over all 43 rows as rewritten for the close view: 8 faults, all mended. Then Claude, at the designer's word (4203): 5 mended.",
  "pilot": {
   "ids": [
    "farm"
   ],
   "point": 4201,
   "words": "can you just demo one"
+ },
+ "approved": {
+  "point": 4203,
+  "words": "u check yourself"
  }
 }

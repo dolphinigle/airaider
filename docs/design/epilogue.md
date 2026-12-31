@@ -19,7 +19,7 @@
 
 **With AI on, the AI writes the new job and the home too** (the designer, 4174). *Claude's:* it also names one home type of the list, so that the picture fits; the job and the home's own words are free. The lists below are what the game uses with AI off.
 
-**Each home type has two pictures:** one for the event of retiring there, and one cute woodcut for the Mail Room, in which the merc's own sprite moves. Neither is drawn before the list is accepted and the look of the letters page is. **The Mail Room's picture is in the fort rooms' style, not a woodcut, the retiree in the centre of the image (the designer, 4197):** all 43 rows and prompts and two pilots are in [E-0779](../../experiments/E-0779-the-homes-of-the-retired-a-picture-behind-each-in-the-fort-r/README.md), folder 3's.
+**Each home type has one picture** (the designer, 4197, 4203), in the fort rooms' style, seen from very close, with nobody in it: the newspaper's event of retiring shows it empty, the Mail Room shows it with the merc's own sprite in the centre. All 43 rows and prompts and one pilot are in [E-0779](../../experiments/E-0779-the-homes-of-the-retired-a-picture-behind-each-in-the-fort-r/README.md), folder 3's; drawn from 6 January 2027.
 
 ## The letter: four parts (the designer, 4175, 4177)
 
@@ -492,13 +492,23 @@
 | 7 | What I do now | a row of table 4, written from its concept | 39,690 | the same run |
 | 8 | Memories of your fort | archetype, gender, kind of memory, version | 28,350 | the same run |
 | 9 | Newspaper titles *(Claude's proposal)* | a job: "Rusk Opens a Bakery" | 262 | with 6 to 8 |
-| 10 | Home pictures: what each shows | a home; the Mail Room's 43 are written ([E-0779](../../experiments/E-0779-the-homes-of-the-retired-a-picture-behind-each-in-the-fort-r/README.md), 4197), the event's: two pilots drawn, Farm and Cave home, a wide view in the event style (4205; E-0553 `table/art/retire/`), 41 to write | 86 | after 2; the art concept table first ([tables.md](tables.md)), then drawn by folder 2's way of events and in the letters' look (4173) |
+| 10 | Home pictures: what each shows | a home, one picture for the event and the Mail Room (4203) | 43 | **written** ([E-0779](../../experiments/E-0779-the-homes-of-the-retired-a-picture-behind-each-in-the-fort-r/README.md)); drawn from 6 January 2027 |
 | 11 | The AI's prompt | the call that writes job, home and letter | 1 | with the build |
 
 6 to 8 are about three and a half hours at the pace of E-0761 (47,880 stories in two hours), on the Claude subscription. How that run was done: E-0761 README, `stories.py`, `go_stories.sh`.
 
+## For the builder *(Claude's)*
+
+**What is left is content, not rules:** build it with the texts there are; the rest arrives as rows of the same tables.
+
+- **When:** the merc leaves at End week ([mail-room.md](mail-room.md)); the epilogue is made then, once, and kept on them as it was written, with its job, home, zone and pose. The newspaper and their letter in the Mail Room show that same one.
+- **AI off, in this order:** the life, one of three by archetype, gender, best skill and that skill under 15 or 15+; the zone, any that has such a home; a greeting and a farewell, one of ten each; three or four memories, the rarest first, one of a kind, shown from the oldest; one of two texts for each. Then {name}, {place}, {skill}, {zone} are filled in.
+- **AI on:** one call gives job, home (one of the 43), zone, pose and the whole letter. No answer in time, or a home that is not on the list: the way above.
+- **The tables:** jobs and homes (E-0778 `jobs.txt`, `homes.txt`), lives (`lives/`), then the concepts with the pose (`concepts/`, only for the writer; the game needs the pose), then the texts.
+- **Not there yet:** the texts (plan, rows 4 to 9), the pictures, and the concept picture of the epilogue's screen. The screen shows a letter and, under it, the Memories page that is already designed, its filter set to Uncommon and rarer.
+
 ## Still to design
 
-- What a second retirement does: a new life or the old one.
+- What a second retirement does. *Claude's, until the designer says otherwise:* a new life and a new letter; the old one is gone.
 - The epilogue's own screen: no concept picture yet.
 - The picture when they come back (4164: the same place or an alternate one); letters and visits afterwards: written, one event a home (4199; E-0553 `table/homes/`).
