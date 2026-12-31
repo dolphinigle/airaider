@@ -6,7 +6,7 @@
 
 ## The rules
 
-- **One decoration for every completed goal (54) and every achievement (107).** (3770) The Newsboard (Already Friends) is the designer's idea; which of its nine looks waits for their word (4117, v6-todo B58).
+- **One decoration for every completed goal (54) and every achievement (107).** (3770)
 - **A decoration changes nothing in the game but the look.** (2894, 3736)
 - **Two kinds of slot: one in every room, one in front of every wall between two rooms.** (3769, 3785)
 - **In front of a wall, the wall turns into the tier's plain wall** while something stands there, and gets its own look back when the slot is empty again. (3785)
@@ -106,7 +106,7 @@ Read this before thinking up a decoration, then show the designer the concept, o
 **The designer's rules**
 1. **It has to look good.** "the goal of decoration is to allow players to personalize the rooms so we want things that looks good" (3771). Something a player would love to have in their room (3772).
 2. **A goal gives an everyday decorative thing,** "for example lamps" (3785). An enemy's achievement gives a thing in that enemy's own style, a great deed a showpiece (3786), a master of a skill the legend of that trade (3778).
-3. **It makes sense for what it is won by, and in our game's world.** A smith's fire knight "makes no sense" (3777), nor does a pot of strawberries for thralls (4112), nor a carousel in a mercenary fort: "makes no sense in our game" (4114). Ask: would somebody in this world own it?
+3. **It makes sense for what it is won by, and in our game's world.** A smith's fire knight "makes no sense" (3777), nor does a pot of strawberries for thralls (4112), nor a carousel in a mercenary fort: "makes no sense in our game" (4114); a newsboard does. Ask: would somebody in this world own it?
 4. **Something on it moves or glows,** so that it stands out (3775), and that comes from the thing itself.
 5. **No joke and no souvenir of the deed** (3771, 3772).
 

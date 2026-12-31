@@ -74,7 +74,7 @@ The designer: "like the people is best. but thats an idiotic looking decoration"
 
 **Accepted, but for the carousel** (point 4114: "Carousel makes no sense in our game. Rest good"). Idea for its successor, not answered yet: Friendship Cup.
 
-**The newsboard** (point 4117: "put a newsboard"), for Already Friends in place of the carousel. Sheet `all18`, one text nine times: nine different looks came back (roof and crest differ), outline 3 to 4 px, no readable writing (Haiku). `pick18.py [number]` takes one, number 1 now; then `finish.py points newsboard`, `export.py`, E-0744 `export.py deco`, `doctable.py`. The papers don't sway: the soft bend would bend the board behind them.
+**The newsboard** (point 4117: "put a newsboard"), for Already Friends in place of the carousel. Sheet `all18`, one text nine times: nine different looks came back (roof and crest differ), outline 3 to 4 px, no readable writing (Haiku). `pick18.py [number]` takes one, number 1 now; then `finish.py points newsboard`, `export.py`, E-0744 `export.py deco`, `doctable.py`. The papers don't sway: the soft bend would bend the board behind them. **Accepted** (point 4119).
 
 ## Verdict
 
