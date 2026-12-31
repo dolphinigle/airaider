@@ -13,6 +13,7 @@
 - **Retiring takes the week: they leave at End week, not at once** (the designer, 4157). Until then they keep their job, bed and relic, as with a dismissal *(Claude's)*.
 - **Without the building there is only dismissal** *(Claude's)*. The button says which of the two it is.
 - **When it is full, the player either dismisses the merc for good or cuts contact with one of the retired,** who is then gone for good.
+- **Only one merc a week can come back** (4228). Rehire is grey for the others while one is on the way *(Claude's)*.
 - **Calling back takes a week:** they arrive the next week. Free, but needs a free bed, which is kept for them from the call on *(Claude's)*.
 - **They walk in as themselves, no hooded unknown: the next week they stand in the roster at once** (the designer, 4157). Nothing to reveal or to hire; a small "They're back!" moment *(Claude's)*.
 - **They keep what they had and are never treated as a newcomer, in events above all.** *(Claude's list)* Level, skills, stars, traits, look, name, epithets, friends, rivals, marriage, family, memories, the date they first joined. Their relic stays in the fort when they retire.
