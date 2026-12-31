@@ -3,6 +3,7 @@
 Order: mercs, combat thralls' splashes, their sheets, work thralls. Log raw/run.log. Starts nothing new at 90% of the Codex week, under 5 GB of disk, or once raw/sp/STOP exists; run it again to go on."""
 import json,os,sys,random,shutil,subprocess,threading,time,glob,re
 from concurrent.futures import ThreadPoolExecutor
+sys.exit('The run is over and its sheets are in Google Drive (v6-cast-sheets-png-2026-12), so all would be drawn again. New people: E-0763 sheets.sh')
 ME=os.path.dirname(os.path.abspath(__file__)); W=int(sys.argv[1]); X=sys.argv[2] if len(sys.argv)>2 else ''; N=int(X) if X.isdigit() else None
 P={'splash':[],**json.load(open(ME+'/raw/plan.json'))}; first=P['ready'][0]; json.dump([first],open(ME+'/raw/one-sheet-'+str(os.getpid())+'.json','w'))
 G={'__name__':'pilot_sheets','__file__':ME+'/pilot.py'}; sys.argv=['pilot.py','sheet','list',ME+'/raw/one-sheet-'+str(os.getpid())+'.json']; exec(compile(open(ME+'/pilot.py').read(),ME+'/pilot.py','exec'),G); T,ART,W7,V6=G['T'],G['ART'],G['W7'],G['V6']

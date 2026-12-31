@@ -30,6 +30,8 @@ Point 4082: list what is left of the voices, put it into the core document, show
 - **The table of the 58 enemies** (point 4107): `enemies.txt`, checked by `etable.py` (counts, lengths, no line twice, no pair of keywords twice for a gender). On the page https://claude.ai/artifact/5ZnTVMPTjL6NGJZB5KEHM8 (slug `24f85e74-c094-4fb1-87fa-521d8e275df7`, `epage.py`). Google's limit for new voices was used up for the day (100, by B18), so the four samples are voices of E-0747 that no merc has: orc, goblin, demon queen, noblewoman; their descriptions stand in the table word for word (`Kept`, with the voice's id). 28 of 28 clips good.
 - **The curio grunts, done:** `curios.txt`, `record.py curios`, 72 of 72 clips good, in twelve voices of mercs still at Google, so none of the day's new ones was needed. `assign.py`: Opus low gave each of the 1,457 people one of the twelve (15 calls; 20 looked at by chance: right). `ogg.py`: in the assets.
 
+- **The table of 58 with words: rejected (point 4116).** Cries without words instead; `cries.py` made 8 in voices already there, `cpage.py` puts them beside 8 library recordings (orc, troll, demon and warrior packs already on the disk) on the same page.
+
 ## Next
 
-The designer's word on the enemies' table and samples -> the other 54 recorded -> the envoys: Haiku over the 6,300 lines, one faction as a pilot.
+The designer's word on Gemini or sound effects for the enemies' cries -> the envoys: Haiku over the 6,300 lines, one faction as a pilot.

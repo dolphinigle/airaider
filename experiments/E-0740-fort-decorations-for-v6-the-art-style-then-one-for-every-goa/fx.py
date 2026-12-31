@@ -22,7 +22,7 @@ def effects(r,P):
             for e in spec.split('+'): k,_,c=e.partition(':'); o+=K[k](q,MIX[i%9] if c=='mix' else c)
         if name not in [q['name'] for q in P]: raise SystemExit(f'{r["id"]}: no place for {name}')
     return o
-TOP={'tapestry','hanging branches','hanging feathers','red banner'}
+TOP={'tapestry','hanging branches','hanging feathers','red banner','iron cage'}
 SEC={'sway':3.4,'bob':3.2,'turn':14,'swing':3.0,'rock':2.8}; AMT={'sway':2.5,'bob':2.2,'turn':360,'swing':7,'rock':3}
 def motion(r,P):
     """[{kind, x, y, w, h, seconds, amount}]: sway, swing, rock: degrees to each side; bob: % of the picture's height; turn: once round in `seconds`"""

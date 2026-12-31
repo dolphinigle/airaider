@@ -60,7 +60,21 @@ The designer: "like the people is best. but thats an idiotic looking decoration"
 
 **Learned:** Codex now and then paints a faint backdrop on a transparent sheet (3 of 12): `cut.py` shows it as "see-through" under 0.4; draw again.
 
-**Four more** (31 December, v6-todo B58, D-1103 points 4099, 4103), for the goals Changing sides, One of us, Thrall recovery and the epithet Already Friends: Silver Wind Chimes, Tall Bookcase, Strawberry Pot, Golden Carousel. One sheet, `all16`: each twice, the carousel three times. Outline 3 px outside, 2 inside. Haiku: all nine whole, no writing; the carousel's lamps have a little painted glow, and faint patches show beside the strawberries: `pick16.py` takes the better tries and takes the faint pixels off; what is left is no more than on the accepted ones. The middle horse's hind legs looked slightly doubled to it. The chimes swing (the soft bend). The first thrall is now called Introduction to thralls in `list.txt` and `game.txt`. **The designer has not seen the four yet;** nobody has seen the chimes move. The sounds of E-0758 do not have the four.
+**Four more** (31 December, v6-todo B58, D-1103 points 4099, 4103), for the goals Changing sides, One of us, Thrall recovery and the epithet Already Friends: Silver Wind Chimes, Tall Bookcase, Strawberry Pot, Golden Carousel. One sheet, `all16`: each twice, the carousel three times. Outline 3 px outside, 2 inside. Haiku: all nine whole, no writing; the carousel's lamps have a little painted glow, and faint patches show beside the strawberries: `pick16.py` takes the better tries and takes the faint pixels off; what is left is no more than on the accepted ones. The middle horse's hind legs looked slightly doubled to it. The chimes swing (the soft bend). The first thrall is now called Introduction to thralls in `list.txt` and `game.txt`. Three of them are replaced (below). The sounds of E-0758 do not have the four.
+
+**Three of the four thought up again** (point 4112: the Strawberry Pot "make no sense for thrall related"). Proposed, nothing drawn:
+
+| Goal | Concept | Why |
+|---|---|---|
+| Changing sides | Flower Cage: a tall iron birdcage standing open, climbing roses growing out through its bars. | a cage that is no longer one; iron and red, as the captives' others. Free Golden Bird has a cage too, but there the bird is the picture |
+| One of us | Friends' Bench: a wide carved bench with furs and red cushions, a lantern hanging from its arm. | a seat among the others; the other two seats are for one |
+| Thrall recovery | Red Smoke Burner: a black iron incense burner hanging from a tall hooked stand, red smoke curling out. | incense is burned where people rest and heal; black iron and red, as the thralls' others |
+
+**Drawn** (point 4113: "One of the thrall one should be a classic hanging cage"): Hanging Cage for Introduction to thralls, whose Black Thorn Lamp moves to Thrall recovery (no smoke burner); Flower Cage; Friends' Bench. Sheet `all17`, each three times, nearly alike; `pick17.py` takes one each and clears the haze between the bars. Outline 4 px outside, 2 inside. Haiku: whole, no writing, the door open, room for three. The cage sways 2.5 degrees; its two outermost positions looked right (post straight, no tear), the movement itself seen by nobody. The wind chimes, bookcase and strawberry pot are out of the game's files.
+
+**Accepted, but for the carousel** (point 4114: "Carousel makes no sense in our game. Rest good"). Idea for its successor, not answered yet: Friendship Cup.
+
+**The newsboard** (point 4117: "put a newsboard"), for Already Friends in place of the carousel. Sheet `all18`, one text nine times: nine different looks came back (roof and crest differ), outline 3 to 4 px, no readable writing (Haiku). `pick18.py [number]` takes one, number 1 now; then `finish.py points newsboard`, `export.py`, E-0744 `export.py deco`, `doctable.py`. The papers don't sway: the soft bend would bend the board behind them.
 
 ## Verdict
 

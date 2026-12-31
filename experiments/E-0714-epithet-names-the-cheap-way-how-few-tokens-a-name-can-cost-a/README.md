@@ -76,4 +76,4 @@ One new deed, only for mercs: 630 names for the 315 people, two each. As it is o
 - **Checked:** none missing, the word lists, no name a person already has; 524 different of 630; the commonest word is "friend" (68). No other name in `final/` changed. The deed stands last in the list of deeds.
 - **The totals now:** `mercs-once.json` 43,470 names, `thralls-once.json` 8,060.
 - "Count to Ten" still has names from when it took weeks ("Slow Simmer"); not written again.
-- **The designer has not seen them yet.**
+- Accepted (point 4114).
