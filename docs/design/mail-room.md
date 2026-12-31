@@ -12,8 +12,8 @@
 - **Retiring takes the week: they leave at End week, not at once** (the designer, 4157). Until then they keep their job, bed and relic, as with a dismissal *(Claude's)*.
 - **Without the building there is only dismissal** *(Claude's)*. The button says which of the two it is.
 - **When it is full, the player either dismisses the merc for good or cuts contact with one of the retired,** who is then gone for good.
-- **Calling back takes a week:** they arrive the next week. Free, but needs a free bed *(Claude's)*.
-- **They walk in as themselves,** with a small "They're back!" moment, not as a hooded unknown *(Claude's; the designer's first idea was an unknown with a fixed person in it)*.
+- **Calling back takes a week:** they arrive the next week. Free, but needs a free bed, which is kept for them from the call on *(Claude's)*.
+- **They walk in as themselves, no hooded unknown: the next week they stand in the roster at once** (the designer, 4157). Nothing to reveal or to hire; a small "They're back!" moment *(Claude's)*.
 - **They keep what they had and are never treated as a newcomer, in events above all.** *(Claude's list)* Level, skills, stars, traits, look, name, epithets, friends, rivals, marriage, family, memories, the date they first joined. Their relic stays in the fort when they retire.
 - **No loss of work, only a mood that fades: "Came back from retirement".** It is severe (the designer, 4159): at first half of the Morale their level needs (50 points), fading evenly over 16 weeks. The same for everybody *(Claude's)*. *Test:* at level 5, who needs 12 Morale: −6 at first, −3 after 8 weeks, gone after 16. At level 21, who needs 172: −86 at first, which carries level 16.
 - **They start with the Morale of their old level,** less that mood *(Claude's)*. A newcomer starts at 0 and works at level 1 for a week; they must not.
