@@ -9,18 +9,19 @@ for l in open(X('0778')+'/homes.txt'):
 slug = lambda n: re.sub('[^a-z]+', '-', n.lower().replace('’', '')).strip('-'); up = lambda s: s[0].upper()+s[1:]
 def rows(): return [dict(zip(('home', 'at', 'space', 'big', 'walls', 'mood', 'things'), (c.strip() for c in l.split(' | ')))) for l in open(H+'/homes.txt') if l[0] not in '#\n']
 def text(r):
-    inn = r['at'] == 'in'; a, b = r['big'].split(' ; '); *t, z = r['things'].split(', '); plain = re.search('flag|banner', r['space']+r['big']+r['things'])
-    return f"""Background art for a medieval fantasy game: {r['home']}, the new home of a retired mercenary, {'nobody near' if 'crowd' in r['space'] else 'with nobody in it'}. Landscape, 1774 × 887 pixels (2:1), filled edge to edge. A close view of one small spot, seen straight on from only a few steps away{', as if the front wall were taken away' if inn else ''}: a place for one person, not a wide view.
+    inn = r['at'] == 'in'; cave = 'rock' in r['walls']; room = 'cave' if cave else 'room'
+    a, b = r['big'].split(' ; '); *t, z = r['things'].split(', '); plain = re.search('flag|banner', r['space']+r['big']+r['things'])
+    return f"""Background art for a medieval fantasy game: {r['home']}, the new home of a retired mercenary, {'nobody near' if 'crowd' in r['space'] else 'with nobody in it'}. Landscape, 1774 × 887 pixels (2:1), filled edge to edge. A close view of one small spot, seen straight on from only a few steps away{', as if the front wall were taken away' if inn and not cave else ''}: a place for one person, not a wide view.
 
 {up(r['space'])}.
 
 The focal point: {a}. The eye goes to it first: its colors are strong and it is clear even in a tiny picture. Everything else is quieter.
 
-{b}. {'The room' if inn else 'It'} is full of things that belong there; {', '.join(t)} and {z} are only a few of them. {f"The walls: {r['walls']}. " if inn else ''}The mood: {r['mood']}.
+{b}. {'The '+room if inn else 'It'} is full of things that belong there; {', '.join(t)} and {z} are only a few of them. {f"The walls: {r['walls']}. " if inn else ''}The mood: {r['mood']}.
 
-{'It is indoors. The room runs on past both edges.' if inn else 'It is outdoors, all of it painted, the land and the sky too. The ground runs on past both edges.'} Clearly lit.
+{('It lies inside a cave: rock all round, no built walls. The cave' if cave else 'It is indoors. The room')+' runs on past both edges.' if inn else 'It is outdoors, all of it painted, the land and the sky too. The ground runs on past both edges.'} Clearly lit.
 
-The attached picture is only a measure. Its pale figure shows how big a person is and where one will stand: in the exact middle, filling three quarters of the picture's height. Everything is drawn at that size: a table reaches the figure's hip, a door is a little taller than the figure. The two things named above stand right beside and behind the figure, within arm's reach, so large that the edges of the picture cut them off. The small things stand close round its feet. Keep only the figure's own place free: bare {'floor' if inn else 'ground'} under it, and a calm, plain part of the {'room' if inn else 'view'} behind its head. Leave out the figure.
+The attached picture is only a measure. Its pale figure shows how big a person is and where one will stand: in the exact middle, filling three quarters of the picture's height. Everything is drawn at that size: a table reaches the figure's hip, a door is a little taller than the figure. The two things named above stand right beside and behind the figure, within arm's reach, so large that the edges of the picture cut them off. The small things stand close round its feet. Keep only the figure's own place free: bare {'floor' if inn else 'ground'} under it, and a calm, plain part of the {room if inn else 'view'} behind its head. Leave out the figure.
 
 Style: {STYLE}
 
