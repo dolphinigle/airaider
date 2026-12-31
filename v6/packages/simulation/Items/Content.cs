@@ -1,3 +1,4 @@
+using System.Collections.Immutable;
 using Misfits.Core;
 using Misfits.Fort;
 using Misfits.Stock;
@@ -9,15 +10,24 @@ public sealed record OpensInventory : Ability;
 
 public sealed record OpensBattleItems : Ability;
 
+/// <summary>How seldom something is found: Common to Mythic++.</summary>
+/// <param name="Order">From 1, the most common.</param>
+/// <param name="Odds">How often it comes out of a chest of each star, beside the others. What is found anywhere else comes as out of the poorest chest.</param>
+[Words("name")]
+public sealed record Rarity(Key<Rarity> Key, int Order, [property: FromBalance] ImmutableSortedDictionary<Star, int> Odds) : IRow<Rarity>;
+
 /// <summary>Whether one of this kind is for a single skill: "Raise Cooking".</summary>
 public enum NamesSkill { Never, Sometimes, Always }
 
-/// <summary>Something used up on somebody: a potion, a book. What it does comes from the modules that can do it.</summary>
+/// <summary>Something used up once: a potion, a book, an orb.</summary>
 /// <param name="Stars">Those it comes in. None: it is the same for everybody and shows none.</param>
-/// <param name="Worths">What one of each star is worth in gold, in the same order; without stars the one worth it has.</param>
-public sealed record ItemKind(Key<ItemKind> Key, int Order, Seq<Star> Stars, [property: FromBalance] Seq<Amount> Worths) : IRow<ItemKind>, IWorded
+/// <param name="Rarities">Of one of each star, in the same order; without stars the one it has.</param>
+/// <param name="Worths">In gold, the same way.</param>
+public sealed record ItemKind(Key<ItemKind> Key, int Order, Seq<Star> Stars, Use Does, Seq<Key<Rarity>> Rarities, [property: FromBalance] Seq<Amount> Worths) : IRow<ItemKind>, IWorded
 {
     public NamesSkill NamesSkill { get; init; }
+    /// <summary>What it can be found as. None: only who gives it by name has it.</summary>
+    public Seq<FoundAs> Found { get; init; } = [];
 
     public IEnumerable<string> Words =>
     [
@@ -25,6 +35,9 @@ public sealed record ItemKind(Key<ItemKind> Key, int Order, Seq<Star> Stars, [pr
         .. NamesSkill == NamesSkill.Never ? Array.Empty<string>() : ["name-with-skill"],
     ];
 }
+
+/// <param name="Stars">Equally likely. None: as many as whoever gives it pays for, the fewest where nobody pays.</param>
+public sealed record FoundAs(Key<Rarity> Rarity, Seq<Star> Stars);
 
 /// <summary>One a person, taken along to a quest. It is never stocked: the goods for it are used up as the squad leaves.</summary>
 /// <param name="Goods">The same worth of each.</param>
@@ -37,3 +50,8 @@ public sealed record BattleItem(Key<BattleItem> Key, int Tier, Seq<Key<Good>> Go
     public Key<UpgradeKind>? UnlockedBy { get; init; }
     public bool OneASquad { get; init; }
 }
+
+/// <param name="SellShare">Of what an item is worth.</param>
+/// <param name="FirstGift">So rare is the one that comes with the first building that opens the inventory.</param>
+/// <param name="BattleItemWork">What a battle item of each tier uses up, as a share of the work of one person's part in the quest.</param>
+public sealed record ItemNumbers(Key<ItemNumbers> Key, Share SellShare, Key<Rarity> FirstGift, [property: FromBalance] Seq<Share> BattleItemWork) : IRow<ItemNumbers>;

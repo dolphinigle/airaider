@@ -80,8 +80,8 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 | 3.8 | *Done.* **Work I:** seats, beds, who is away and why, manpower | | somebody away keeps the seat; a child without a bed |
 | 3.8a | *Done.* **Vacation** (after 3.8; before 3.11, which asks it) | 3.9 | the page's tests; the longest idle first, two thralls in one place, tier 6 |
 | 3.9 | *Done.* **Work II:** what is made, order of buildings, Auto | 3.10, 3.8a | v5's lists for whole weeks of goods; a trait's +10% only in its building |
-| 3.10 | *In work, folder 1.* **Items, Relics** (after 3.8: Relics asks Work for the holder's job) | 3.9 | the pages' tests |
-| 3.11 | **Needs I:** goods to people, hunger; **II:** Morale, Terror, moods, wages; on vacation; back from retirement | | v5's lists; the reason of every number adds up to it |
+| 3.10 | *Done.* **Items, Relics** (after 3.8: Relics asks Work for the holder's job) | 3.9 | the pages' tests |
+| 3.11 | *In work, folder 1.* **Needs I:** goods to people, hunger; **II:** Morale, Terror, moods, wages; on vacation; back from retirement | | v5's lists; the reason of every number adds up to it |
 | 3.12 | **Week:** the list of steps, End week, the forecast | | the forecast and the real week agree wherever no dice fall |
 | 3.13 | **The full fort,** made by a script; **and a very old one:** forty years, 100 retired, 2,000 gone, their pairs and memories as they come | 3.12 | the lag test runs on both with every change from here on; how big the save of each is stands in v6-build.md section 1, and saving stays out of the player's way |
 | 3.14 | **The Kit, second part,** with the one card for every list of people beside its row (4173), the hammock of who is on vacation beside every name (4154); figures move and sway from here on | from 3.4 on | screens 3 "Second" |
@@ -132,7 +132,7 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 |---|---|---|---|
 | 6.1a | **Events, fame events and small news (10)**; the conditions of the 369 queued events and 758 small news; `romance.py` over the events newer than e6741; the weights once more | 6.1b | every one can happen, by the check; each word as often after as before |
 | 6.1b | **The rest of 9 (envoys' greetings, epithets' names, the letters and lives of the retired), and 11** with the decorations (goals and the start give them out)**;** conditions of 86 epithets and 184 goal steps written by hand from their sentences | 6.1a | the same; a letter for each voice, skill and level |
-| 6.2 | **Factions** | 6.1 | the page's tests; wars and pacts over many years |
+| 6.2 | **Factions,** with the Embassy's recipes (it has tiles but makes nothing yet: favour is a holding, and `Recipe.Makes` is a good) | 6.1 | the page's tests; wars and pacts over many years |
 | 6.3 | **Trade** | after 6.2 | the page's tests |
 | 6.4 | **Epithets** | after 6.3 | each of the 107 earned once by a made-up deed; two people retired and back keep theirs |
 | 6.5 | **Prestige** | after 6.4 | v5's ladder; the ten own bonuses |

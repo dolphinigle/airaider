@@ -1,6 +1,6 @@
 # Relics
 
-Uses: Core, Calendar, Stock, Units, Fort, Work (the holder's job, for `EffectHelpsHolder`). Point numbers in brackets are D-1103's. `P.…` is a key of `v5/src/engine/params.ts`. "E-0660" is `experiments/E-0660-relic-subtypes-for-v6-the-table-of-concrete-things-and-four-/`.
+Uses: Core, Calendar, Stock, Units, Fort, Work (who may work where), Items (the rarities; the orbs are items). Point numbers in brackets are D-1103's. `P.…` is a key of `v5/src/engine/params.ts`. "E-0660" is `experiments/E-0660-relic-subtypes-for-v6-the-table-of-concrete-things-and-four-/`.
 
 ## 1. In one sentence
 
@@ -20,7 +20,7 @@ Every relic, who carries it, what it gives them, and the combinator that makes o
 | `Opened` | yes or no. No: it lies unopened in Finds, and no list shows it *(Claude's)* | its dice fall when it is won, not when it is opened (D-0720) |
 | `Found` | week and a `Line`: where from | 2685 |
 
-**Part `Combinator`:** up to two relics lying on it, and the week it last worked.
+**Part `Combinator`:** up to two relics lying on it.
 
 ## 3. Commands
 
@@ -43,14 +43,14 @@ All free, at once, only while planning.
 
 | Call | Who asks |
 |---|---|
-| `MakeRelic(change, star, value, from, dice)`: unopened | Finds |
+| `MakeRelic(dice, star, value, from)`: unopened | Finds |
 | `OpenRelic(change, relic)` | Finds |
 | `RemoveRelic(change, relic)` | Trade |
-| `Combine(change)` | Week |
+| the step `Combine` | Week |
 | `PriceOf(relic)` | Trade |
-| `HolderOf`, `RelicOf(unit)` | all above |
+| `RelicOf(unit)`, a relic's `Holder` | all above |
 
-**Effects** for the shared language: `RerollRelic`, `ExaltRelic`. (A relic is gained through Finds' `AddCovered`.) **Conditions:** `HoldsThing` (a relic of a hidden tag, such as "a sword"; made for events, 2601, though none asks for it yet); `EffectHelpsHolder` (this effect helps the job, the skill or the fighting its holder does; Epithets asks it).
+**Uses** for Items' language: `RerollsRelic`, `ExaltsRelic`, pointed `AtRelic`. (A relic is gained through Finds' `AddCovered`.) **Conditions:** `HoldsThing` (a relic of a hidden tag, such as "a sword"; made for events, 2601, though none asks for it yet); `EffectHelpsHolder` (this effect helps the job, the skill or the fighting its holder does; Epithets asks it, and it comes with Epithets, when what it asks exactly is known).
 
 ## 5. Facts
 
@@ -89,11 +89,10 @@ What relics give are bonuses with a worked-out size, on numbers of other modules
 
 ## 7. Worked out
 
-- `ValueStar`, `Rarity` (of its rarest effect), `Price`, `SellPrice`.
-- `GivesTo(relic, unit)`: each effect with its size for this person, or "does nothing".
+- `ValueStarOf`, `RarityOf` an effect, `PriceOf`, `SellPrice`, `NameOfEffect`.
+- `Serves(effect, unit)` and `SizeOf(effect)`: whether it does anything for this person, and how much.
 - `NetChange(relic, unit)`: that, less what they wear now.
-- `GainOrder(relic)`: who gains most, for sorting only. It is never shown as a number (2346).
-- `MayUseOrb(orb, star, relic)` with the reason.
+- `GainOf(relic, unit)`: how many of its stars serve them, for sorting only. It is never shown as a number (2346).
 
 ## 8. In the week
 
@@ -107,11 +106,11 @@ Nothing on it, or one: the step does nothing. It costs no gold (1118), so nothin
 
 | Table | Fields | Today |
 |---|---|---|
-| Effects (66) | Value star it opens at, weight; what it raises and by how much a star (`balance.json`) | E-0660 `README.md` "START HERE"; `P.relic.size` |
+| Effects (66) | Value star it opens at, weight, whom it serves (conditions on A, who carries it); what it raises and by how much a star (`balance.json`) | E-0660 `README.md` "START HERE"; `P.relic.size` |
 | Things (2,112) | effect, star (2, 3, 4, 5), hidden tag (34); in words name, kind, story. The key is the picture's name | E-0660 `table.json`; pictures `v6/relics/EFFECT-STAR-N.webp` in the assets repo |
 | Value stars | five amounts | `P.relic.valueRows` 22, 169, 395, 800, 8,792 |
 | How many effects | by star | `P.relic.count` |
-| Odds by rarity | | the treasure chest's, `P.loot.base`, `boxTopIr` |
+| Odds by rarity | | Items' rarities, those of a chest of the relic's star |
 
 **The 66 effects** (2573), size for each star of the effect:
 

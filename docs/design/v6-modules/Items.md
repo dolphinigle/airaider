@@ -8,18 +8,14 @@ The Inventory: things that are used up on a person or a relic; and the catalogue
 
 ## 2. Owns
 
-**Table `Stack`,** one row for each different item held.
+**Table `Piles`,** one row for each different item there ever was. Its key is the item itself: kind, star (none where the kind has none), skill (only of one for a single skill, dealt when it was won).
 
-| Field | What | Why kept |
-|---|---|---|
-| `Item` | kind and form, one key ("raise, specific") | |
-| `Star` | half stars, 2 to 10; none where the item has no star | |
-| `Skill` | only for a form tied to one skill | rolled when the item was won |
-| `Count` | whole | |
+| Field | What |
+|---|---|
+| `Held` | whole; at 0 the row stays |
+| `Gained` | whole, all there ever were: Prestige's Port counts the different items gained, each rarity by itself (2995) |
 
-Same item, star and skill: one row. At 0 the row goes.
-
-**Part `ItemCounts`:** `Uses` (whole; numbers the dice of each use, so loading a save gives the same result) and `Gained`, by item, star and skill (whole; Prestige's Port counts the different items gained, each rarity by itself, 2995).
+**Part `ItemCounts`:** `Uses` (whole; numbers the dice of each use, so loading a save gives the same result) and whether the gift that comes with the inventory came.
 
 Not here: a squad's packed battle items. They are part of the plan for a quest (Quests).
 
@@ -30,7 +26,7 @@ Not here: a squad's packed battle items. They are part of the plan for a quest (
 | `UseItem` on a target, with a choice where there is one (skill, injury) | no such item; its page isn't open; the target is refused by the table in part 10 | one of the item | no |
 | `SellItem` | no such item; its page isn't open | gives gold | no: gold at once, the general dialog asks first (315) |
 
-- **Its page is open:** for the two orbs the Relic Room stands; for all others the Warehouse stands (3845). Written as an ability of the building, "opens the inventory", "opens the relics".
+- **Its page is open:** to use an orb the Relic Room stands; for all else, and to sell anything, the Warehouse stands (3845). Written as an ability of the building, "opens the inventory", "opens the relics".
 - Items won before that are kept.
 - Both only while planning.
 - `Choices` gives **every** target with what would happen, or the reason in two or three words. The page shows the refused ones pale, below.
@@ -40,16 +36,17 @@ Not here: a squad's packed battle items. They are part of the plan for a quest (
 
 | Call | Who asks |
 |---|---|
-| `GiveItem(change, item, star, skill, count)` | Finds (loot, chests), Prestige, Events |
-| `GiveDrawnItem(change, order, dice)`: one item between two rarities | Prestige, the Warehouse's gift. An `Unseen` part of the step that asks |
-| `ValueOf(item, star)`, `RarityOf(item, star)` | Finds |
-| `BattleItemsOpen`, `MayCarry(unit, item)`, `Upkeep(item, questWork)` | Quests, Fight |
+| `GiveItem(item, howMany)` | Finds (loot, chests), Prestige, Events |
+| `GiveDrawnItem(dice, least, most)`: one item between two rarities | Prestige, the Warehouse's gift. An `Unseen` part of the step that asks |
+| `DealSkillFor(dice, kind, star)`: the skill one is for, where it is for one | Finds |
+| `WorthOf(item)`, `RarityOf(item)`, `NameOf(item)`, `EverGained` | Finds, Prestige |
+| `OpenBattleItems`, `MayCarry(unit, item)`, `UpkeepOf(item, questWork)` | Quests, Fight |
 
-Effect for the shared language: `GiveItem`. Condition: none of its own; a target is checked by Units' words (`HasSkill`, `IsHurt`).
+**Its own language, `Use`:** what an item does, one word in content for each way, each with its own check, its own list of what it can be pointed at (`Aim`: `AtUnit`), what can come of it with its chance, and whether its page is open. Relics adds two (`RerollsRelic`, `ExaltsRelic`) and `AtRelic`, so Items runs an orb without knowing what a relic is. The effect `GiveItem` of the shared language comes with its first user (Events).
 
 ## 5. Facts
 
-**Tells:** `ItemGained`, `ItemUsed` (item, target, what came of it), `ItemSold`.
+**Tells:** `ItemGained`, `ItemUsed` (item, target; what came of it is told just before, by whoever it happened to), `ItemSold`.
 
 **Hears:** Fort `BuildingBuilt`: the first time the one that opens the Inventory stands, it gives one Uncommon item (`P.inventory.giftTier`), once a game, from its own dice (`Unseen`: a preview of the building doesn't show which).
 
@@ -61,8 +58,8 @@ Effect for the shared language: `GiveItem`. Condition: none of its own; a target
 
 ## 7. Worked out
 
-- `Targets(item)`: who and what, allowed or not and why, what would change.
-- `Value`, `SellPrice`, `Rarity`.
+- `Choices(item)`: who and what, allowed or not and why. `MayCome(use)`: all that can come of it, each with its chance.
+- `Inventoried`, `WorthOf`, `SellPrice`, `RarityOf`.
 - `OpenBattleItems`, and for each who may carry it.
 
 ## 8. In the week
@@ -73,12 +70,15 @@ No step. The goods battle items use are taken by Quests as the squad leaves (`Sq
 
 | Table | Fields | Today |
 |---|---|---|
-| Items (16 kinds) | stars it comes in, whether it is for a single skill, name, worth of each star (`balance.json`); with task 3.10 its effects and whom it may be used on | `v5/src/engine/inventory/index.ts` `FAMILIES`; names and pictures E-0711, E-0670 |
+| Items (16 kinds) | stars it comes in, whether it is for a single skill, name, what it does (`Use`), its rarity at each star, what it can be found as (rarity and stars), worth of each star (`balance.json`) | `v5/src/engine/inventory/index.ts` `FAMILIES`; `P.loot.rows`; names and pictures E-0711, E-0670 |
+| Rarities, 13 | order, name (Common to Mythic++), odds in a chest of each half star, of 10 million (`balance.json`) | v5 loot/table.ts `tierOdds`; `P.loot.base`, `boxTopIr` |
 | Value by level | 21 numbers | `P.loot.easyReward` |
 | Level by item and star | | `P.loot.itemLevel` |
 | Battle items (22) | tier, who may carry, goods, effects, what it answers, what unlocks it | `v5/src/engine/data/battleItems.ts`, numbers in `P.items` |
 
-An item's row holds a list of **effects** of the shared language and a **condition** on the target. The effects of today's sixteen: `RaiseStar`, `LowerStar`, `AddSkill`, `ForgetSkill`, `GiveXp`, `MoveAttribute`, `Heal`, `DealAttack` (Units), `RerollRelic`, `ExaltRelic` (Relics). An effect brings its own check and its own list of targets, so Items runs an orb without knowing what a relic is. The code knows no item by name. Which rarity gives which item is Finds' table (`P.loot.rows`).
+The rarities stand here, since Relics and Finds are above and use them too. *Test:* a chest of 1★ is 60.8% Common and Common+. An item drawn anywhere but in a chest goes by the odds of the poorest one.
+
+The uses of today's sixteen: `RaisesStar` (picked or main skill; how often it fails), `GivesXp` (picked or random), `TeachesSkill`, `MakesForget`, `TradesAttributes`, `HealsWound`, `DealsAttack`; Relics' two for the orbs. The code knows no item by name. Finds' table says how often loot is an item at all.
 
 ## 10. Rules and tests
 
@@ -100,14 +100,14 @@ An item's row holds a list of **effects** of the shared language and a **conditi
 | **Healing potion** | merc, thrall with an injury of its star or less | that injury goes, whole; player picks |
 | **New attack** | merc, thrall | Units deals the attack again; a style stays |
 | **Forget a skill** | merc, thrall with three skills of 1½★ or more | one at random goes, never the main one, never Nature or Athletics (3262, 3847, 3903) |
-| **Reroll orb** | relic (Relics decides) | all its effects are drawn again (`RerollRelic`) |
-| **Exalt orb** | relic with a free place | one more effect (`ExaltRelic`) |
+| **Reroll orb** | relic (Relics decides) | all its effects are drawn again (`RerollsRelic`) |
+| **Exalt orb** | relic with a free place | one more effect (`ExaltsRelic`) |
 
 **Examples**
 
 - *Raise Cooking 3★ on Cooking 2★ level 7: 2½★, still level 7. On Cooking 3★: refused, "already 3★".*
 - *Risky star 4★ on Magic 2★: up to 2½★, or stays at 2★ (its least).*
-- *Forget a skill on somebody with Melee 3★ (main), Cooking 2★, Lore 2★ and the two common ones: Cooking or Lore, 50% each. With only Melee and Cooking: refused, "fewer than three skills".*
+- *Forget a skill on somebody with Melee 3★ (main), Cooking 2★, Lore 2★ and the two common ones at 1★: Cooking or Lore, 50% each. With only Melee and Cooking: refused, "needs 3 skills of 1½★ or more". (The two common ones count where they are good enough: 3262, 3847.)*
 
 **A new skill's star:** the curve everybody is made with, begun at the item's star, at least the skill's least star; level 1. *Item 3★, Alchemy: 3★ or more, each half step 0.4 times as likely.*
 

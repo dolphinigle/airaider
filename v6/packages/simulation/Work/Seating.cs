@@ -8,6 +8,9 @@ public sealed record HasJob(Role<Id<Unit>> Who) : Condition;
 
 public sealed record WorksIn(Role<Id<Unit>> Who, Key<BuildingKind> Building) : Condition;
 
+/// <summary>They could do some work there, whether or not a seat is free and whether or not they are hurt.</summary>
+public sealed record MayWorkIn(Role<Id<Unit>> Who, Key<BuildingKind> Building) : Condition;
+
 /// <summary>Who has which job. A job stays theirs until they are taken off it, however long they are away.</summary>
 public static class Seating
 {
@@ -77,6 +80,7 @@ public static class Seating
             if (change.Now.WoundsOf(healed.Unit).Count == 0 && change.Now.SeatOf(healed.Unit) is { } seat && !change.Now.JobOf(seat)!.IsWork) change.LeaveJob(healed.Unit);
         });
         to.Condition<HasJob>((reading, asked, cast) => reading.SeatOf(cast.Who(asked.Who)) is not null);
+        to.Condition<MayWorkIn>((reading, asked, cast) => reading.Def(asked.Building).Jobs.Any(job => job.IsWork && reading.WhyUnfit(cast.Who(asked.Who), job) is null));
         to.Condition<WorksIn>((reading, asked, cast) => reading.SeatOf(cast.Who(asked.Who))?.Building == asked.Building);
     }
 

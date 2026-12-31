@@ -272,25 +272,16 @@ A squad's friend, rival, leader and odd-quest factors are no `Stat`: Quests hand
 
 ## 4. Effects and conditions
 
-"Used by" is the module whose content or rules use the word today; any content may.
+"Used by" is the module whose content or rules use the word today; any content may. What an item does is a language of its own ([Items.md](Items.md) part 4).
 
 | Owner | Effect | Used by |
 |---|---|---|
 | Stock | `Gain` | Finds, Events |
 | Stock | `TakeUpTo` | Events |
 | Units | `Wound` | Quests |
-| Units | `Heal` | Items |
-| Units | `GiveXp` | Items, Events |
-| Units | `RaiseStar` | Items |
-| Units | `LowerStar` | Items |
-| Units | `AddSkill` | Items |
-| Units | `ForgetSkill` | Items |
-| Units | `MoveAttribute` | Items |
-| Units | `DealAttack` | Items |
+| Units | `GiveXp` | Events |
 | Fort | `Win` | Records |
-| Items | `GiveItem` | Finds, Prestige, Events |
-| Relics | `RerollRelic` | Items |
-| Relics | `ExaltRelic` | Items |
+| Items | `GiveItem` | Events |
 | Needs | `GiveMood` | Events |
 | Needs | `MeetFree` | Events |
 | Captives | `AddObedience` | Events |
@@ -320,7 +311,9 @@ A squad's friend, rival, leader and odd-quest factors are no `Stat`: Quests hand
 | Stock | `RunsLow` | Events |
 | Stock | `HasPile` | Events |
 | Units | `StandingIs` | Events |
-| Units | `HasSkill` | Items |
+| Units | `HasSkill` | Relics (whom an effect serves) |
+| Units | `IsNoFighter` | Relics (Prodigy fighter) |
+| Work | `MayWorkIn` | Relics (whom a building's effect serves) |
 | Units | `HasTrait` | Events |
 | Units | `HasBody` | Events |
 | Units | `HasBackground` | Events |
@@ -328,7 +321,7 @@ A squad's friend, rival, leader and odd-quest factors are no `Stat`: Quests hand
 | Units | `IsOfPeople` | Events |
 | Units | `HasStars` | Events |
 | Units | `HasMasteredSkill` | Events |
-| Units | `IsHurt` | Items, Events |
+| Units | `IsHurt` | Events |
 | Units | `JustLevelledUp` | Events |
 | Units | `LevelAtLeast` | Records |
 | Units | `IsNew` | Events |

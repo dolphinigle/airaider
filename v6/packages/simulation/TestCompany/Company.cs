@@ -100,6 +100,21 @@ public static class Company
         Amount GivenTo(Reading now, Key<AttributeKind> attribute) => new(now.BornAttribute(unit, attribute).Why.Sum(why => why.Plus));
     }
 
+    /// <summary>Somebody with exactly these skills, all new to them, and with one star in those that everybody has. The first is their main one.</summary>
+    public static Id<Unit> JoinsWith(this TestGame game, Standing standing, params (string Name, double Star)[] skills)
+    {
+        Id<Unit> unit = game.Joins(standing, skills[0].Name);
+        while (game.Now.Unit(unit).MainSkill.Name != skills[0].Name)
+        {
+            game.Do(change => change.Leave(unit, Departure.Dismissed));
+            unit = game.Joins(standing, skills[0].Name);
+        }
+        IEnumerable<(string Name, double Star)> common = game.Now.Defs<Skill>().Where(skill => skill.Group == SkillGroup.Common).Select(skill => (skill.Key.Name, 1.0));
+        game.Do(change => change.Put(UnitState.Skills, unit, skills.Concat(common).DistinctBy(skill => skill.Name)
+            .ToImmutableSortedDictionary(skill => new Key<Skill>(skill.Name), skill => new OwnSkill(Stars(skill.Star), 1, Amount.Zero))));
+        return unit;
+    }
+
     /// <summary>The same without this skill.</summary>
     public static Id<Unit> JoinsWithout(this TestGame game, Standing standing, string skill)
     {
@@ -126,6 +141,8 @@ public static class Company
         game.Do(CalendarModule.WeekTurns);
         game.Do(WorkModule.EndDuties);
     }
+
+    public static Star Stars(double stars) => new((int)Math.Round(stars * Star.Of(1).Halves));
 
     public static Amount Much(double howMuch) => new((long)Math.Round(howMuch * 100));
 }

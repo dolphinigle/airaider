@@ -136,9 +136,9 @@ All are free. All but `Dismiss` and `LetGo` happen at once. **All are refused fo
 | `RaiseStar`, `LowerStar`, `AddSkill`, `ForgetSkill`, `MoveAttribute`, `DealAttack` | Items | the owner of the items decides who may |
 | `DealName(dice, race, gender, lists, family)` | Factions (envoys, leaders: `lists` empty, so any of their people's, by size), Relations (kin: the family's list and name) | from the same used names |
 
-**Effects** of the shared language: `Wound`, `Heal`, `GiveXp`, `RaiseStar`, `LowerStar`, `AddSkill`, `ForgetSkill`, `MoveAttribute`, `DealAttack`. The calls are there; each becomes a word of content with the first module whose content says it (Items 3.10, Events) *(Claude's)*.
+**Effects** of the shared language: `Wound`, `GiveXp`. (What items do is Items' own language, on the calls above.) The calls are there; each becomes a word of content with the first module whose content says it (Items 3.10, Events) *(Claude's)*.
 
-**Conditions:** `StandingIs` (merc, thrall, captive); `HasSkill` (for a named person: with Items, 3.10); `HasTrait` (body, personality, mood, mark); `HasBody` (the body type, a field and no trait); `HasBackground` (the real one, never what it is shown as); `HasDisposition`; `IsOfPeople` (race); `HasStars` (a skill of so many stars); `HasMasteredSkill` (at its star's cap); `IsHurt`; `JustLevelledUp`; `LevelAtLeast`; `IsNew` (here under 4 weeks); `HereForWeeks` (`WeeksWithUs`); `OnlyOneOfTheirPeople`; `PeopleHere` (how many of a standing, a people or a skill live here). *(Readings of v5 `events/list/when.ts`.)*
+**Conditions:** `StandingIs` (merc, thrall, captive); `HasSkill`; `IsNoFighter`; `HasTrait` (body, personality, mood, mark); `HasBody` (the body type, a field and no trait); `HasBackground` (the real one, never what it is shown as); `HasDisposition`; `IsOfPeople` (race); `HasStars` (a skill of so many stars); `HasMasteredSkill` (at its star's cap); `IsHurt`; `JustLevelledUp`; `LevelAtLeast`; `IsNew` (here under 4 weeks); `HereForWeeks` (`WeeksWithUs`); `OnlyOneOfTheirPeople`; `PeopleHere` (how many of a standing, a people or a skill live here). *(Readings of v5 `events/list/when.ts`.)*
 
 ## 5. Facts
 

@@ -92,7 +92,7 @@ Each may use the ones above it in this table, and only those named in its projec
 | **Fort** | tiles, rooms, tiers, toggles, decorations | Stock |
 | **Work** | jobs, **who is away this week and why** (`Duty`), who sleeps where, manpower, recipes, what is made | Calendar, Stock, Units, Fort |
 | **Items** | the inventory, battle items | Stock, Units, Fort |
-| **Relics** | relics, who holds them, the combinator | Calendar, Stock, Units, Fort, Work |
+| **Relics** | relics, who holds them, the combinator | Calendar, Stock, Units, Fort, Work, Items |
 | **Vacation** | who is idle since when, who has a place in the Holiday Room, how much less they use | Calendar, Units, Fort, Work |
 | **Retirement** | who retires, who is called back, the epilogue: new job, home, letter | Calendar, Asks, Units, Fort, Work |
 | **Needs** | needs, dreads, Morale, Terror, wages, hunger | Calendar, Stock, Units, Fort, Work, Vacation |

@@ -3,6 +3,8 @@ using Misfits.Core;
 
 namespace Misfits.Units;
 
+public sealed record AttributeOdds(Key<AttributeKind> Attribute, Share Up, Share Down);
+
 /// <summary>What rare things do to people: stars, skills, attributes and the attack change. Who may have it done, the owner of the things decides.</summary>
 public static class Reshaping
 {
@@ -42,16 +44,23 @@ public static class Reshaping
     public static void MoveAttribute(this Change change, Dice dice, Id<Unit> unit)
     {
         Unit who = change.Now.Unit(unit);
-        ImmutableSortedDictionary<Amount, int> thrown = change.Now.The<UnitNumbers>().Attributes;
-        Amount one = Amount.Of(1), least = thrown.Keys.First(), most = thrown.Keys.Last();
-        KeyValuePair<Key<AttributeKind>, Amount>[] low = [.. who.Attributes.Where(own => own.Value + one <= most)], high = [.. who.Attributes.Where(own => own.Value - one >= least)];
-        if (low.Length == 0) return;
-        Key<AttributeKind> up = dice.Pick(low, own => Squared(most + one - own.Value)).Key;
-        high = [.. high.Where(own => own.Key != up)];
-        if (high.Length == 0) return;
-        Key<AttributeKind> down = dice.Pick(high, own => Squared(own.Value - least + one)).Key;
+        MovingWeight[] weights = WeightsToMove(change.Now, who);
+        Key<AttributeKind> up = dice.Pick(weights, one => one.Up).Attribute, down = dice.Pick(weights, one => one.Attribute == up ? 0 : one.Down).Attribute;
+        Amount one = Amount.Of(1);
         change.Put(UnitState.Units, unit, who with { Attributes = who.Attributes.SetItem(up, who.Attributes[up] + one).SetItem(down, who.Attributes[down] - one) });
         change.Tell(new AttributeMoved(unit, up, down));
+    }
+
+    /// <summary>How likely each attribute is to go up, and how likely down.</summary>
+    public static Seq<AttributeOdds> OddsToMove(this Reading reading, Id<Unit> unit)
+    {
+        MovingWeight[] weights = WeightsToMove(reading, reading.Unit(unit));
+        int up = weights.Sum(one => one.Up), down = weights.Sum(one => one.Down);
+        // Down comes after up, and is another one.
+        return weights.Select(one => new AttributeOdds(one.Attribute, Part(one.Up, up),
+            weights.Where(other => other.Attribute != one.Attribute).Aggregate(Share.None, (sum, other) => sum + Part(other.Up, up) * Part(one.Down, down - other.Down)))).ToSeq();
+
+        static Share Part(int of, int all) => new(Rounding.Divide((Int128)of * Share.Whole, all));
     }
 
     /// <summary>Another move with other mods, at the star the main skill has now. The style stays.</summary>
@@ -69,6 +78,15 @@ public static class Reshaping
         change.PutSkill(unit, skill, was with { Star = star });
         change.Tell(new StarChanged(unit, skill, was.Star, star));
     }
+
+    private static MovingWeight[] WeightsToMove(Reading reading, Unit who)
+    {
+        ImmutableSortedDictionary<Amount, int> thrown = reading.The<UnitNumbers>().Attributes;
+        Amount one = Amount.Of(1), least = thrown.Keys.First(), most = thrown.Keys.Last();
+        return [.. who.Attributes.Select(own => new MovingWeight(own.Key, own.Value + one <= most ? Squared(most + one - own.Value) : 0, own.Value - one >= least ? Squared(own.Value - least + one) : 0))];
+    }
+
+    private readonly record struct MovingWeight(Key<AttributeKind> Attribute, int Up, int Down);
 
     private static int Squared(Amount amount) => checked((int)(amount.Hundredths * amount.Hundredths));
 }

@@ -2,9 +2,10 @@
 """What relics can do (Relics.md part 9), and the 2,112 finished things of E-0660. Run it after fort.py and units.py: effects are named by their keys."""
 import json
 
-from rows import CONTENT, experiment, hundredths, key, share, stop, v5, write_balance, write_rows, write_words
+from rows import CONTENT, experiment, hundredths, key, share, star, stop, v5, write_balance, write_rows, write_words
 
-MORALE = v5()['params']['morale']
+V5 = v5()
+MORALE = V5['params']['morale']
 A_HALF, THREE_TENTHS = 50, 30
 
 
@@ -26,6 +27,12 @@ OTHERS = {
 }
 
 
+RELIC = V5['params']['relic']
+MERC = {'StandingIs': {'who': 'A', 'standing': 'merc'}}
+# For whom it does nothing else: Relics.md part 9, "Serves".
+SERVES = {'damage': [MERC], 'hp': [MERC], 'squad-leader': [MERC], 'prodigy-fighter': [MERC, {'IsNoFighter': {'who': 'A'}}]}
+
+
 def keys_of(path):
     return [row['key'] for row in json.loads((CONTENT / path).read_text())]
 
@@ -39,20 +46,20 @@ def effects(shown):
         stop('two buildings begin with the same name')
     key_of, rows, gives, words = {}, [], {}, {}
     for old, name in shown:
-        new, weight = old, None
+        new, weight, serves = old, None, SERVES.get(old)
         if old in OTHERS:
             opens_at, bonuses = OTHERS[old]
             words[new] = {'name': name}
         elif old in skills:
-            opens_at, bonuses = 1, one('SkillLevel', of=old, plus=A_HALF)
+            opens_at, bonuses, serves = 1, one('SkillLevel', of=old, plus=A_HALF), [{'HasSkill': {'who': 'A', 'skill': old}}]
         elif old in attributes:
             opens_at, bonuses = 3, one('Attribute', of=old, plus=A_HALF)
         elif new := building_of.get(key(name)):
-            opens_at, bonuses, weight = 2, one('UnitWork', of=new, percent=6), share(0.5)
+            opens_at, bonuses, weight, serves = 2, one('UnitWork', of=new, percent=6), share(0.5), [{'MayWorkIn': {'who': 'A', 'building': new}}]
         else:
             stop(f'{old} is no skill, attribute, building or other effect')
         key_of[old] = new
-        rows.append({'key': new, 'opensAt': opens_at, 'weight': weight})
+        rows.append({'key': new, 'opensAt': opens_at, 'weight': weight, 'serves': serves})
         gives[new] = {'bonuses': bonuses}
     write_rows('relics/effects.json', rows, expect=66)
     write_words('relics/effects.json', words)
@@ -71,6 +78,15 @@ def relics(table, key_of):
     write_rows('relics/tags.json', [{'key': tag} for tag in {row['tag'] for row in rows}], expect=34)
 
 
+def numbers():
+    price = V5['params']['loot']['ticketValue']
+    write_rows('relics/numbers.json', [{
+        'key': 'relics', 'places': RELIC['slots'], 'howMany': [[star(float(of_star)), odds] for of_star, odds in sorted(RELIC['count'].items(), key=lambda one: float(one[0]))],
+        'above': share(RELIC['overCap']), 'price': hundredths(price['base']), 'priceEachStar': hundredths(price['perStar']), 'sellShare': share(V5['params']['captives']['marketCut'])}], expect=1)
+    write_balance('relics/numbers', {'relics': {'values': [hundredths(value) for value in RELIC['valueRows']]}})
+
+
 if __name__ == '__main__':
+    numbers()
     source = json.loads((experiment('E-0660') / 'table.json').read_text())
     relics(source['rows'], effects(source['effects']))

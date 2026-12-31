@@ -116,7 +116,7 @@ No `Stat`. Two things are handed in instead:
 
 | Table | Fields | Today |
 |---|---|---|
-| Rarities, 13 | name, word (Common to Mythic, with plusses), base chance | `P.loot.base` |
+| Rarities, 13 | Items' own table, with their odds in a chest of each star | [Items.md](Items.md) part 9 |
 | Loot rows, 20 | id, weight, price, condition, what it holds at each rarity, may be stretched | `P.loot.rows`, `ticketWeights`; factions' own in `P.factions.lootRows` |
 | Difficulties | chance of each word, chance of gold, how good a unit | `P.loot.odds`, `goldChance`, `unitTicket.rolls` |
 | Leans of a dealt unit | star, how many, how strong, how starred | `P.tickets.unitBudget` |

@@ -5,6 +5,9 @@ namespace Misfits.Units;
 /// <summary>Who there is, what they are like and what they can do.</summary>
 public sealed class UnitsModule : Module
 {
+    /// <summary>The two people a condition can speak of. Where there is only one, it is A.</summary>
+    public static readonly Role<Id<Unit>> A = new("A"), B = new("B");
+
     /// <summary>Raised by people and traits; wounds and relics count after it.</summary>
     public static readonly Stat<AttributeOf, Amount> BornAttribute = new("BornAttribute", (_, of) => [new OneUnit(of.Unit)]) { Of = Aspect<AttributeOf>.By(of => of.Attribute) };
 

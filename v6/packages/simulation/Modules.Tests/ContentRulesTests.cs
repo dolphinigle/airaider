@@ -71,7 +71,7 @@ public sealed class ContentRulesTests
     [InlineData("work/recipes", "alchemy-lab/acid/mushrooms", "\"order\": 2", "\"order\": 1", "another recipe has the same turn.")]
     [InlineData("fort/buildings", "market", "{\"SellsGoods\": {}}", "{\"MakesGoods\": {}}", "it can make nothing when it is built.")]
     // Items
-    [InlineData("items/items", "attribute-trade", "\"stars\": []", "\"stars\": [1, 2]", "it comes in 2 stars and has 1 worths.")]
+    [InlineData("items/items", "attribute-trade", "\"stars\": []", "\"stars\": [1, 2]", "it comes in 2 stars and has 1 worths and 1 rarities.")]
     [InlineData("items/battle-items", "blinding-smoke", "\"goods\": [\"dark-essence\", \"bombs\"]", "\"goods\": []", "it takes no goods.")]
     [InlineData("items/battle-items", "blinding-smoke", "\"onlyFor\": \"ranged\"", "\"onlyFor\": \"cooking\"", "cooking is not for fighting.")]
     [InlineData("items/battle-items", "blinding-smoke", "\"tier\": 4", "\"tier\": 3", "is of another tier")]
