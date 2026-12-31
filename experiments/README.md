@@ -648,4 +648,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0770](E-0770-the-voices-of-everybody-but-mercs-and-thralls-envoys-enemies/) | The voices of everybody but mercs and thralls: envoys, enemies, curio people and cheers | research | running |  | 2026-12-31 |
 | [E-0771](E-0771-captives-become-mercs-and-thralls-in-one-week-with-a-time-of/) | Captives become mercs and thralls in one week, with a time of settling in: the proposal | research | done | One week for both, mirrored; then half the work and half the Morale or Terror are lost and come back over 1 to 128 weeks by the captive's star, the teacher's work and traits. Accepted (point 4099). | 2026-12-31 |
 | [E-0772](E-0772-every-trait-a-small-bonus-in-one-building-with-toggles/) | every trait a small bonus in one building with toggles | sim | running |  | 2026-12-31 |
+| [E-0773](E-0773-how-converting-a-captive-looks-for-v6-the-weeks-to-recover-t/) | "How converting a captive looks for v6: the weeks to recover, the two penalties and the traits that change them, before and after" | lab | running |  | 2026-12-31 |
 <!-- index:end -->
