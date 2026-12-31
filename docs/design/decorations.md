@@ -1,17 +1,17 @@
 # Decorations: the core document (v6)
 
-**For the implementor.** The list, the pictures and the wall slot are accepted (2026-12-29, the designer, D-1103 points 3786, 3790, 3794). 157 decorations, one for every goal and every achievement. They are for looks only. See them move: [Fort decorations](https://claude.ai/artifact/WeaVgrgmcYryWr7Vz4wqBi). How they were made: [E-0740](../../experiments/E-0740-fort-decorations-for-v6-the-art-style-then-one-for-every-goa/README.md).
+**For the implementor.** The list, the pictures and the wall slot are accepted (2026-12-29, the designer, D-1103 points 3786, 3790, 3794). 161 decorations, one for every goal and every achievement. They are for looks only. See them move: [Fort decorations](https://claude.ai/artifact/WeaVgrgmcYryWr7Vz4wqBi). How they were made: [E-0740](../../experiments/E-0740-fort-decorations-for-v6-the-art-style-then-one-for-every-goa/README.md).
 
 **The files:** the assets repo's `v6/decorations/` (linked in every folder): `<id>.webp` and `decorations.json`, one line a decoration. Never typed in twice: names, texts, places and effects come from that file.
 
 ## The rules
 
-- **One decoration for every completed goal (54) and every achievement (107).** (3770) Four are still to choose and draw: v6-todo B58.
+- **One decoration for every completed goal (54) and every achievement (107).** (3770) The newest four, of 31 December, wait for the designer's look: Silver Wind Chimes, Tall Bookcase, Strawberry Pot, Golden Carousel (v6-todo B58).
 - **A decoration changes nothing in the game but the look.** (2894, 3736)
 - **Two kinds of slot: one in every room, one in front of every wall between two rooms.** (3769, 3785)
 - **In front of a wall, the wall turns into the tier's plain wall** while something stands there, and gets its own look back when the slot is empty again. (3785)
 - **People on the walkway pass in front of a wall's decoration.** (3785)
-- **Some have unlimited copies** (`copies: "unlimited"`, 33 of them): once won, the player can put up as many as they like. All others are one of a kind: put it somewhere else and it leaves its old place. (3785)
+- **Some have unlimited copies** (`copies: "unlimited"`, 36 of them): once won, the player can put up as many as they like. All others are one of a kind: put it somewhere else and it leaves its old place. (3785)
 - **They are won for good: every new company has all decorations won in earlier games from its first day.** (3797)
 - **The player can flip a decoration left/right.** (3794)
 - **Every decoration has a moving effect,** so that it stands out. (3775)
@@ -68,7 +68,7 @@ Every place in it (`x`, `y`, `w`, `h`) is a share of the picture's width and hei
 
 ## Motion
 
-23 decorations have a part that moves. `motion` gives its box, `seconds` for one full round, `amount`, and for some `pivot` (`top` or `bottom`, the edge that stays still).
+24 decorations have a part that moves. `motion` gives its box, `seconds` for one full round, `amount`, and for some `pivot` (`top` or `bottom`, the edge that stays still).
 
 | Kind | What it does | `amount` |
 |---|---|---|
@@ -102,16 +102,16 @@ Company Banner has a bare rod. `flag`: the middle of the rod and the cloth's wid
 ## Drawing one again, or a new one
 
 1. The concept, one plain sentence, in E-0740 `list.txt` (or `skills.txt`); its name, effects and motion in `game.txt`; its tab in `tabs.py`.
-2. `table.py sheets` writes the prompts: nine on a square sheet. **Nine, not five:** larger drawings came out too sharp beside the people (3774).
+2. `table.py sheets` writes the prompts: nine on a square sheet; for later ones `table.py sheet <name> <nine ids>`, an id with `~2` for a second try, then `finish.py cut <name>` and the better try under the plain name, as in `pick16.py`. **Nine, not five:** larger drawings came out too sharp beside the people (3774).
 3. **The line:** "solid near-black outlines, slim and even, only a little thicker around the outer silhouette". `linecheck.py` measures it: 3 to 4 px outside and about 2 inside, at the size seen (3786). The people have 5; the designer chose the slimmer line for decorations.
-4. `draw.sh`, then `finish.py cut`, `look`, `points`, for a wheel, a pendulum or the like `layers.py` (the part is drawn alone, seen exactly from the front), then `export.py`, which writes the game's files. Never edit those by hand.
+4. `draw.sh`, then `finish.py cut`, `look`, `points`, for a wheel, a pendulum or the like `layers.py` (the part is drawn alone, seen exactly from the front), then `export.py`, which writes the game's files, and E-0744 `export.py deco` for `effects.json`. Never edit those by hand.
 5. What makes a good one: something people would love to have in their room; no joke or souvenir of the deed (3772); a goal gives an everyday thing (3785), an enemy's achievement a thing in that enemy's own style, a skill's achievement the legend of that trade (3778).
 
-## All 157
+## All 161
 
-Written by E-0740 `doctable.py` from `decorations.json`; change it there. The names and the sentences are *Claude’s*, on the accepted list.
+Written by E-0740 `doctable.py` from `decorations.json`; change it there. The names and the sentences are *Claude’s*, on the accepted list; Changing sides, One of us, Thrall recovery and Already Friends (31 December, v6-todo B58) the designer has not seen yet.
 
-### Goals: everyday things (51)
+### Goals: everyday things (54)
 
 | Won by | Decoration | What it is | Copies | Where |
 |---|---|---|---|---|
@@ -153,9 +153,12 @@ Written by E-0740 `doctable.py` from `decorations.json`; change it there. The na
 | The finest relics | Jeweled Egg | A jeweled golden egg as big as a barrel, standing open, light pouring out. | one | room |
 | The first items | Potion Shelf | A shelf of potion bottles that glow in every color. | unlimited | room |
 | The first captive | Fire Basket | A tall iron fire basket full of burning logs. | unlimited | room, wall |
+| Changing sides | Silver Wind Chimes | Silver wind chimes hanging in a tall carved wooden frame. | unlimited | room, wall |
+| One of us | Tall Bookcase | A tall bookcase full of colorful old books, a burning candle on top. | unlimited | room, wall |
 | The captive trade | Bright Parrot | A red and green parrot on a tall brass perch. | one | room, wall |
 | A captive request | Red Silk Lamp | A standing lamp with a red silk shade and golden tassels. | unlimited | room, wall |
 | Introduction to thralls | Black Thorn Lamp | A tall black iron lamp with a thorny stem and red glass. | unlimited | room, wall |
+| Thrall recovery | Strawberry Pot | A tall clay pot with ripe strawberries hanging down all around it. | unlimited | room, wall |
 | Under control | Red Hourglass | A tall hourglass in a black frame, glowing red sand running through it. | one | room, wall |
 | More Control | Iron Hound | A black iron hound sitting upright, a lantern in its teeth. | one | room, wall |
 | Introduction to Terror | Black Roses | A pot of black roses with glowing red hearts. | unlimited | room, wall |
@@ -210,7 +213,7 @@ Written by E-0740 `doctable.py` from `decorations.json`; change it there. The na
 | Some Assembly Required | Bone Candle Stand | A candle stand built of white bones, its candles burning green. | one | room, wall |
 | Just Passing Through | Painted Tent | A small round tent of painted hides, lit from inside. | one | room |
 
-### Great deeds: showpieces (47)
+### Great deeds: showpieces (48)
 
 | Won by | Decoration | What it is | Copies | Where |
 |---|---|---|---|---|
@@ -259,6 +262,7 @@ Written by E-0740 `doctable.py` from `decorations.json`; change it there. The na
 | Took a Step Back | Floating Island | A tiny floating island with a waterfall running off its edge. | one | room |
 | the Rental | Pile of Trunks | A tall pile of travel trunks with a lit lantern on top. | one | room, wall |
 | Count to Ten | Red Fish Bowl | Slow red fish in a big glass bowl on a carved stone foot. | one | room, wall |
+| Already Friends | Golden Carousel | A little golden carousel with painted horses, small lamps around its roof. | one | room |
 | For Rent | Golden Sedan Chair | A golden sedan chair with silk curtains, lamps at its corners. | one | room |
 | Could Have Run | Stone Knight | A stone knight leaning on his sword, a small flame burning at his feet. | one | room, wall |
 
