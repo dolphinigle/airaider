@@ -940,7 +940,7 @@ The events sit outside the table (R83: an event's goods are no consumption); the
 - **Status:** holds (D-1153): w = 7 on the one roll; the director deals it 1 in 24.0 weeks at T2-T4 (the events block).
 
 **R113. A faction in debt raids 1 in `DEBT_RAID_WEEKS` (18) weeks: its chance a week p = 1 ÷ (18 − (raidWeeks − 1)) = 1/15**, since its own card, left to its deadline, blocks the roll the 3 weeks after it is dealt.
-- Designer: "(1) debtor raid should not be affected by how big it is. on average maybe one raid every 18 weeks. not sure if you want to use the meter filling or just random chance." (D-1103 point 487).
+- Designer: "(1) debtor raid should not be affected by how big it is. on average maybe one raid every 18 weeks. not sure if you want to use the meter filling or just random chance." (D-1103 point 487); **for v6** "change debt collector to 24 too." (point 4237: 1 ÷ (24 − 3) = 1/21; this paper still counts v5's 18, v6-todo C25).
 - **Reads:** `P.threats.debtChance`, `raidWeeks`.
 - **Check:** `R113`.
 - **Status:** holds (D-1129): 1/15 a week. Its card is the raid's (R114), so a debtor costs a raid ÷ 18 a week; its faction's weird mod half the time swings it (easy with the answering merc), which the paper does not price.

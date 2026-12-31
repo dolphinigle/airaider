@@ -241,7 +241,7 @@ Morale is worth nothing in rule 11's sense (events.md, rows 36 to 38). An unopen
 
 **Debt collectors**
 
-19. **While favour is −10 or below, 1 in 15 a week for each such faction** that has its *may raid* event behind it and no card standing. (488, 490, 900; `debtChance`; the event first: Factions rule 26) Their own soldiers, at the hardest open difficulty except nightmare; odd in 30%; 4 weeks. It pays no favour, and the debt stays. *Left or lost costs the same as rule 17* (v5 `raids.ts`).
+19. **While favour is −10 or below, 1 in 21 a week for each such faction, so about every 24 weeks** (4237; the card's other 3 weeks count; v5: 1 in 15, `debtChance`) that has its *may raid* event behind it and no card standing. (488, 490, 900; the event first: Factions rule 26) Their own soldiers, at the hardest open difficulty except nightmare; odd in 30%; 4 weeks. It pays no favour, and the debt stays. *Left or lost costs the same as rule 17* (v5 `raids.ts`).
 
 **Escapes**
 
@@ -261,7 +261,7 @@ Morale is worth nothing in rule 11's sense (events.md, rows 36 to 38). An unopen
 - Single "moments" of mercs in the week's end: gone.
 - "Coming up", rumours and the Market shut by an event: not in the new list.
 - The raiders are v6's own six, Greenskins among them (2701).
-- Raiders come every 21 to 27 weeks, not 15 to 21 (4235).
+- Raiders come every 21 to 27 weeks, not 15 to 21 (4235); debt collectors about every 24, not 18 (4237).
 - Which event comes: v5 throws the reward first; v6 only star and side, then all alike but for the outliers (3984).
 - Weddings, pregnancy, birth, first birthday and return are events (4001 to 4017).
 
