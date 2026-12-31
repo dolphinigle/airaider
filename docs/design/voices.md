@@ -239,8 +239,8 @@ Leave `speechMetadata` out where there is no direction. Whole code: E-0747 [`gem
 |---|---|---|---|---|
 | **Envoys** (B39) | 18: nine factions, him and her | 30 | 540 | their faction's page; a faction quest's start |
 | **Enemies** (B36) | 58 | 7 | 406, and 8 falls | a fight's opening |
-| **People at curios** (B41) | 12 | 6 | 72 | when the squad's check on them passes or fails |
-| **All** | **88** | | **1,026** | about $2.90 at the prices of January 2027 |
+| **People at curios** (B41), *done* | 12, the mercs' | 6 | 72 | when the squad's check on them passes or fails |
+| **All** | **76 new ones** | | **1,026** | about $2.55 at the prices of January 2027 |
 
 **The order:** envoys, enemies, curios. Google lets about 100 voices a day be made for everybody together, so each voice here moves one of the mercs' and thralls' (B18) back by one place: pilots whenever they are wanted, the bulk after B18.
 
@@ -265,6 +265,7 @@ Of the 4,608 enemies, **2,710 are people** (bandits, knights, elves, orcs ...), 
 
 - **Nothing else has a voice** (point 4101): no big blow, no hurt; a hit is heard by the weapon and what they are made of ([sound.md](sound.md), "struck", done).
 - **The fall is a sound effect, shared by kind, never a sentence** (point 4101): a skeleton simply falls apart. Creatures: one for each of the 21 kinds of cry. *Claude's:* people share about four men's and four women's wordless cries, recorded here, since a human noise is never a sound effect (point 3928).
+- **The table of all 58, voices and words: E-0770 `enemies.txt`,** checked by `etable.py`; https://claude.ai/artifact/5ZnTVMPTjL6NGJZB5KEHM8, with four of them to hear; waits for the designer (point 4107). To record: `record.py`, then `ogg.py enemies`.
 - **Voices** *(Claude's proposal)*: one man's and one woman's for each of the 24 enemy types with at least 20 people, and for ghost, zombie, demon, imp and brute: 58. One is enough, since only one enemy speaks a fight. The 72 people of the other types borrow from the type nearest to them.
 - **Animals and things** open with their kind's library cry, the boss too: Gemini is made for speech.
 - **The words fit any quest:** "You die here.", never what the quest is about. The type is in the voice and the manner: soldiers call orders, fae laugh, the ensorcelled are blank.
@@ -283,7 +284,8 @@ Of the 4,608 enemies, **2,710 are people** (bandits, knights, elves, orcs ...), 
 | **Calmed** ("Hm.") | 2 | It passes: they were a danger (473) |
 | **Grumble** ("Hmph!") | 2 | It passes and they are our captive (360); or it fails |
 
-- **Six manners, him and her, shared by all:** frightened, gruff, sly, jolly, haughty, gentle. Who gets which: picked once from the curio's text (Opus low), a new column of the curio tables.
+- **Done (point 4107): twelve voices of mercs still kept at Google,** two for each of six manners (frightened, gruff, sly, jolly, haughty, gentle), with 72 new grunts: E-0770 `curios.txt`; in the game's folder as `v6/voices/curio-<manner>-<him|her>/<glad|calmed|grumble>-<1|2>.ogg`.
+- **Who gets which:** `curio-voices.json` there, by the curio's picture (`q001-c2-3-2`: `["haughty", "him"]`); its second person has the same manner and the other sex. A new curio: add it to the tables, delete the last file of `raw/assign`, `python3 assign.py`.
 - **Animals at curios** keep the library's cries.
 
 ### Cheers: nothing to record
