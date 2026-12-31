@@ -37,6 +37,8 @@ internal sealed class Combatant
     public required Share OfHit { get; init; }
     /// <summary>What the move's mods do. A move does it to everybody it strikes, a mod to the first only.</summary>
     public required Seq<MovePart> OfMods { get; init; }
+    /// <summary>All of both.</summary>
+    public Seq<MovePart> OfAll => field ??= [.. Move.Does, .. OfMods];
     public required Amount MaxHp { get; init; }
     public required Amount Hit { get; init; }
     /// <summary>In a second. What they heal and block goes by it.</summary>

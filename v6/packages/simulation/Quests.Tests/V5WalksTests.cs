@@ -60,9 +60,8 @@ public sealed class V5WalksTests
     private Walk Fight(Walk walk, V5Room room, Share rest)
     {
         Assert.InRange(walk.Strength.Parts - room.Strength, -3, 3);
-        Seq<Fighter> line = _game.Now.Line(walk);
         BattleRecord record = new(room.Outcome == "win" ? Outcome.Won : Outcome.WipedOut, Time.Start, [], room.CameOut.Zip(room.Down, (hp, isDown) => new CameOut(new(hp), isDown, false, Amount.Zero, Amount.Zero, Amount.Zero)).ToSeq());
-        walk = _game.Now.Fought(walk, new(Somewhere, [], Amount.Of(room.Gold)), line, record);
+        walk = walk.Fought(new(Somewhere, [], Amount.Of(room.Gold)), record);
         return record.IsWon ? walk.Rested(room.Most.Select(most => new Amount(most)).ToSeq(), rest) : walk;
     }
 

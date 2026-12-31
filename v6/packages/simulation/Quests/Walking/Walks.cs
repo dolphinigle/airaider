@@ -117,10 +117,14 @@ public static class Walks
 
     private static void Fight(Change change, Walk walk, FightRoom room)
     {
-        Seq<Fighter> line = change.Now.Line(walk);
+        Seq<Fighter> line = walk.Line(change.Now.Ready(walk));
         Bout bout = change.Now.BoutIn(walk.Quest, room, line);
         BattleRecord record = change.Now.Fight(bout, Luck.Thrown(change.Dice, walk.Quest.Id.Number, walk.Rooms));
-        Walk after = change.Now.Fought(walk, room, line, record) with { Fights = [.. walk.Fights, FightSummary.Of(walk.Rooms, bout, record)] };
+        Walk after = walk.Fought(room, record) with
+        {
+            Used = [.. walk.Used, .. line.Select(fighter => new SkillUsed(fighter.Unit, change.Now.FightsWith(fighter.Unit)))],
+            Fights = [.. walk.Fights, FightSummary.Of(walk.Rooms, bout, record)],
+        };
         foreach ((Walker walker, CameOut came) in walk.Squad.Zip(record.Squad))
             if (came.IsDown) Wound(change, walk, walker.Unit);
         if (record.IsWon) after = after.Rested(MostOf(change.Now, after), change.Now.The<QuestNumbers>().Rest);

@@ -104,8 +104,9 @@ internal sealed partial class Battle
     {
         // What came together until now, less what came until then: nothing is lost by rounding.
         Amount since = _now.Of(_regenerates).ToAmount() - last.Of(_regenerates).ToAmount();
-        foreach (Combatant foe in Standing(_foes).Where(foe => foe.IsHurt))
+        foreach (Combatant foe in _foes)
         {
+            if (foe.IsDown || !foe.IsHurt) continue;
             Amount healed = Less(since, foe.MaxHp - foe.Hp);
             foe.Hp += healed;
             _blows?.Add(new Healed(_now, foe.Who, HealedBy.Regenerating, healed, foe.Hp));

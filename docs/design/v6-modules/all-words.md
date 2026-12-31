@@ -101,7 +101,7 @@ Calendar, Stock, Fight, Factions, Prestige, Events and Views have none. **Lists,
 | Quests | `PutInSquad` | somebody into a place of the squad; two of it change places |
 | Quests | `TakeFromSquad` | out of the squad |
 | Quests | `ClearSquad` | everybody out (also: Call back) |
-| Quests | `AutoSquad` | fills the empty places |
+| Quests | `AutoSquad` | fills the empty places, with the squad `Fitting.OfCard` found |
 | Quests | `Pack` | a battle item for somebody, also from another of the squad |
 | Quests | `Unpack` | takes it out |
 | Quests | `SetMix` | how hard next week's quests are |

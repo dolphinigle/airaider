@@ -54,6 +54,7 @@ public sealed record CheckNumbers(Share AtItsLevel, Share EachLevelMore, Share L
 /// <param name="OddAsks">How often a check of an odd quest asks for the skill it needs.</param>
 /// <param name="Friend">So much harder hits whoever has a friend in the squad.</param>
 /// <param name="Rival">And whoever wants to show a rival.</param>
+/// <param name="Trying">How a chance is found.</param>
 /// <param name="Rest">So much of all their HP everybody gets back after a fight that is won.</param>
 /// <param name="WoundsCost">Treating a wound costs at most so much of what the quest is worth beyond the squad's work.</param>
 /// <param name="CanBeWanted">What the player can tell the War Room to look for, or not to.</param>
@@ -71,8 +72,17 @@ public sealed record QuestNumbers(
     int AskedSkill,
     Share OddAsks,
     CheckNumbers Check,
+    TryingNumbers Trying,
     Share Friend,
     Share Rival,
     Share Rest,
     Share WoundsCost,
     Seq<Key<LootRow>> CanBeWanted) : IRow<QuestNumbers>;
+
+/// <summary>How the chance of a quest is found: first without luck, and only where that doesn't tell, by trying it.</summary>
+/// <param name="Safe">Won even against foes who hit so many times as hard, it is sure.</param>
+/// <param name="Hopeless">Lost even against foes who hit only so hard, there is no hope.</param>
+/// <param name="FirstRuns">So often it is tried at first.</param>
+/// <param name="Runs">And so often in all, unless the first all went the same way.</param>
+/// <param name="Candidates">So many of the best are looked at for a squad, and besides them the best at each check.</param>
+public sealed record TryingNumbers(Share Safe, Share Hopeless, int FirstRuns, int Runs, int Candidates);

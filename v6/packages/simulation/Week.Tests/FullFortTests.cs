@@ -14,7 +14,7 @@ namespace Misfits.Week.Tests;
 /// <summary>What the biggest company costs.</summary>
 public sealed class FullFortTests
 {
-    private const double MostOfAWeek = 15, MostOfAClick = 1, MostOfASave = 1, MostOfAnOldSave = 4;
+    private const double MostOfAWeek = 15, MostOfAClick = 1, MostOfAChance = 5, MostOfASave = 1, MostOfAnOldSave = 4;
 
     [Fact]
     public void EverythingInItIsAtItsFullest()
@@ -51,6 +51,19 @@ public sealed class FullFortTests
             double now = MemoryUse.Megabytes(() => act(full)), then = MemoryUse.Megabytes(() => act(old));
             Assert.InRange(now, 0, most);
             Assert.InRange(then, 0, now * 1.1 + 0.05);
+        }
+    }
+
+    [Fact]
+    public void AChanceCostsLittleOnceTheCompanyIsKnown()
+    {
+        foreach (TestGame game in new[] { FullFort.New(), FullFort.VeryOld() })
+        {
+            game.Must(new ClearSquad());
+            Reading beside = game.Beside();
+            foreach (Quest first in game.Now.Board().SkipLast(1)) beside.Get(Chances.OfCard, first.Id);
+            double now = MemoryUse.Megabytes(() => Assert.NotNull(beside.Get(Chances.OfCard, game.Now.Board()[^1].Id)));
+            Assert.InRange(now, 0, MostOfAChance);
         }
     }
 

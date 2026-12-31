@@ -17,29 +17,30 @@ internal static class OnTheWay
         return new(quest, squad.Select(goer => new Walker(goer.Unit, goer.Item, AtLeastOne(reading.FighterOf(goer.Unit, goer.Item).MaxHp * hp), reading.WoundsOf(goer.Unit).Count)).ToSeq(), 0, Share.All, Amount.Zero, []);
     }
 
-    /// <summary>Everybody as they go into the next fight.</summary>
-    public static Seq<Fighter> Line(this Reading reading, Walk walk)
+    /// <summary>Everybody with all their HP and what makes them hit harder or softer all quest long.</summary>
+    public static Seq<Fighter> Ready(this Reading reading, Walk walk)
     {
         Seq<Seq<Factor>> factors = reading.SquadFactors(walk.Quest, walk.Squad.Select(walker => walker.Unit).ToSeq());
+        return walk.Squad.Select((walker, number) => reading.FighterOf(walker.Unit, walker.Item) with { Factors = factors[number] }).ToSeq();
+    }
+
+    /// <summary>The same people as they go into the next fight.</summary>
+    public static Seq<Fighter> Line(this Walk walk, Seq<Fighter> ready)
+    {
         Seq<Factor> found = walk.Strength == Share.All ? [] : [new(Core.Line.Of(walk.Strength > Share.All ? "quests/factors/stronger" : "quests/factors/weaker"), walk.Strength)];
-        return walk.Squad.Index().Select(one =>
-        {
-            Fighter fighter = reading.FighterOf(one.Item.Unit, one.Item.Item);
-            return fighter with { Hp = one.Item.Hp < fighter.MaxHp ? one.Item.Hp : fighter.MaxHp, IsItemSpent = one.Item.IsItemSpent, Factors = [.. factors[one.Index], .. found] };
-        }).ToSeq();
+        return walk.Squad.Zip(ready, (walker, fighter) => fighter with { Hp = Least(walker.Hp, fighter.MaxHp), IsItemSpent = walker.IsItemSpent, Factors = [.. fighter.Factors, .. found] }).ToSeq();
     }
 
     public static Bout BoutIn(this Reading reading, Quest quest, FightRoom room, Seq<Fighter> line) =>
         new(line, room.Foes, reading.EnemyOf(quest), quest.Difficulty, quest.Level) { Mods = quest.Mods, FoeHp = room.FoeHp * reading.FoeHpOf(quest) };
 
     /// <summary>After the fight: whoever fell is up again with hardly any HP, and what a check gave or took is used up. Lost, it is the end.</summary>
-    public static Walk Fought(this Reading reading, Walk walk, FightRoom room, Seq<Fighter> line, BattleRecord record) => walk with
+    public static Walk Fought(this Walk walk, FightRoom room, BattleRecord record) => walk with
     {
         Squad = walk.Squad.Zip(record.Squad, (walker, came) => walker with { Hp = came.IsDown ? Amount.Of(1) : came.Hp, IsItemSpent = came.IsItemSpent }).ToSeq(),
         Rooms = walk.Rooms + 1,
         Strength = Share.All,
         Gold = record.IsWon ? walk.Gold + room.Gold : walk.Gold,
-        Used = [.. walk.Used, .. line.Select(fighter => new SkillUsed(fighter.Unit, reading.FightsWith(fighter.Unit)))],
         End = record.Outcome switch { Outcome.WipedOut => WalkEnd.WipedOut, Outcome.Stalled => WalkEnd.Stalled, _ => null },
     };
 

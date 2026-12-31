@@ -34,14 +34,13 @@ internal sealed partial class Battle
     {
         Unrounded hit = Unrounded.Of(one.Hit) * (Share.All + one.Strength.At(_now)) * (Share.All - one.Weakness.At(_now));
         hit = one.IsOurs ? hit * (Share.All + PlaceOf(one)) : hit * FoesByNow;
-        foreach (Seq<MovePart> parts in new[] { one.Move.Does, one.OfMods })
-            foreach (MovePart part in parts)
-                hit = part switch
-                {
-                    HarderWhenHurt harder => one.ByLostHp(hit, harder.Size),
-                    HarderEachUse harder => hit * (Share.All + At(harder, one.Uses)),
-                    _ => hit,
-                };
+        foreach (MovePart part in one.OfAll)
+            hit = part switch
+            {
+                HarderWhenHurt harder => one.ByLostHp(hit, harder.Size),
+                HarderEachUse harder => hit * (Share.All + At(harder, one.Uses)),
+                _ => hit,
+            };
         return hit;
 
         static Share At(HarderEachUse harder, int use)
@@ -55,7 +54,9 @@ internal sealed partial class Battle
     private Share PlaceOf(Combatant one)
     {
         if (!_numbers.Places.TryGetValue(one.Fighter!.Class, out Seq<Share>? places)) return Share.None;
-        int inFront = _squad.TakeWhile(other => other != one).Count(other => !other.IsDown);
+        int inFront = 0;
+        for (int number = 0; number < one.Who.Number; number++)
+            if (!_squad[number].IsDown) inFront++;
         return places[Math.Min(inFront, places.Count - 1)];
     }
 
@@ -68,7 +69,9 @@ internal sealed partial class Battle
         {
             Combatant other = others[at];
             if (other.IsDown) continue;
-            Unrounded onThis = Of<HarderOnHurt>(one).Aggregate(hit, (all, harder) => other.ByLostHp(all, harder.Size));
+            Unrounded onThis = hit;
+            foreach (MovePart part in one.OfAll)
+                if (part is HarderOnHurt harder) onThis = other.ByLostHp(onThis, harder.Size);
             Unrounded blow = onThis * (at == 1 && one.Move.Reach == Reach.FrontAndNext ? one.Move.HitOnNext : one.OfHit);
             bool hasMore = AModWorks(one, other, isFirst: at == 0);
             Landed landed = Hurt(other, one, blow, one.Fighter?.Element, How.Hit);
@@ -82,21 +85,28 @@ internal sealed partial class Battle
     }
 
     /// <summary>Whether a mod of the attack does something of its own on this one, and doesn't only make every hit larger.</summary>
-    private static bool AModWorks(Combatant one, Combatant other, bool isFirst) => one.OfMods.Any(part => part switch
+    private static bool AModWorks(Combatant one, Combatant other, bool isFirst)
     {
-        HurtsOn => true,
-        HarderOnHurt => other.IsHurt,
-        HarderWhenHurt => one.IsHurt,
-        KnocksBack or Weakens => isFirst,
-        _ => false,
-    });
+        foreach (MovePart part in one.OfMods)
+            if (part switch
+            {
+                HurtsOn => true,
+                HarderOnHurt => other.IsHurt,
+                HarderWhenHurt => one.IsHurt,
+                KnocksBack or Weakens => isFirst,
+                _ => false,
+            }) return true;
+        return false;
+    }
 
     /// <summary>What goes on hurting: of a move so much of a plain hit, of a mod so much of what this blow did.</summary>
     private void Poison(Combatant one, Combatant other, Unrounded plain, Unrounded blow, List<Done>? done)
     {
         Unrounded all = blow * one.Poison;
-        foreach (HurtsOn part in one.Move.Does.OfType<HurtsOn>()) all += plain * part.Size;
-        foreach (HurtsOn part in one.OfMods.OfType<HurtsOn>()) all += blow * part.Size;
+        foreach (MovePart part in one.Move.Does)
+            if (part is HurtsOn hurts) all += plain * hurts.Size;
+        foreach (MovePart part in one.OfMods)
+            if (part is HurtsOn hurts) all += blow * hurts.Size;
         if (all.ToAmount() is var amount && amount == Amount.Zero) return;
         other.Venoms.Add(new(one, amount, _numbers.HurtsFor));
         done?.Add(new Poisoned(other.Who, amount, _numbers.HurtsFor));
@@ -149,11 +159,10 @@ internal sealed partial class Battle
     {
         // Heals and blocks go by what they do in the time until they act again.
         Amount Give(Share size) => (one.Cooldown.Of(one.Damage) * size).ToAmount();
-        IEnumerable<Combatant> helped = Standing(SideOf(one)).Where(CanBeHelped), mates = helped.Where(other => other != one);
         switch (part)
         {
             case Blocks block: Shield(one, one, Give(block.Size), isMore: isMod); break;
-            case ShieldsFront shield: if (helped.FirstOrDefault() is { } front) Shield(front, one, Give(shield.Size)); break;
+            case ShieldsFront shield: if (Helped(one).FirstOrDefault() is { } front) Shield(front, one, Give(shield.Size)); break;
             case Braces brace:
                 one.Brace = brace.Size * one.Effect;
                 done?.Add(new Braced(one.Who, one.Brace));
@@ -163,17 +172,17 @@ internal sealed partial class Battle
                 done?.Add(new Bristled(one.Who));
                 break;
             case HealsSelf heal: Heal(one, one, Give(heal.Size)); break;
-            case HealsMostHurt heal: if (MostHurt(helped) is { } worst) Heal(worst, one, Give(heal.Size)); break;
+            case HealsMostHurt heal: if (MostHurt(Helped(one)) is { } worst) Heal(worst, one, Give(heal.Size)); break;
             case HurriesOthers hurry:
-                foreach (Combatant mate in mates)
+                foreach (Combatant mate in Mates(one))
                 {
                     Time before = mate.Ready;
                     mate.Ready = Time.Later(ClockOf(mate), mate.Ready - one.Cooldown * (hurry.Size * one.Effect));
                     if (mate.Ready < before) done?.Add(new Hurried(mate.Who, before - mate.Ready));
                 }
                 break;
-            case StrengthensOthers strengthen: foreach (Combatant mate in mates) Strengthen(mate, strengthen.Size, Share.All); break;
-            case StrengthensFront strengthen: if (mates.FirstOrDefault() is { } first) Strengthen(first, strengthen.Size, strengthen.For); break;
+            case StrengthensOthers strengthen: foreach (Combatant mate in Mates(one)) Strengthen(mate, strengthen.Size, Share.All); break;
+            case StrengthensFront strengthen: if (Mates(one).FirstOrDefault() is { } first) Strengthen(first, strengthen.Size, strengthen.For); break;
         }
 
         void Strengthen(Combatant mate, Share size, Share time)
@@ -183,8 +192,9 @@ internal sealed partial class Battle
         }
     }
 
+    private IEnumerable<Combatant> Helped(Combatant by) => Standing(SideOf(by)).Where(CanBeHelped);
+    private IEnumerable<Combatant> Mates(Combatant by) => Helped(by).Where(other => other != by);
     private bool CanBeHelped(Combatant one) => !one.IsOurs || one.Fighter!.Class != _numbers.HelpsItselfOnly;
     private Lasting For(Combatant by, Share size, Share time) => new(size * by.Effect, _now + by.Cooldown * time);
     private Time ClockOf(Combatant one) => one.IsOurs ? _mods.OnSquadClock(_now) : _now;
-    private static IEnumerable<T> Of<T>(Combatant one) where T : MovePart => one.Move.Does.OfType<T>().Concat(one.OfMods.OfType<T>());
 }

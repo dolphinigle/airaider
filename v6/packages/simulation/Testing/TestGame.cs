@@ -34,6 +34,9 @@ public sealed class TestGame
 
     public Reading Now { get; private set; }
 
+    /// <summary>The same game for what is only asked for beside it, such as a chance. It knows nothing yet.</summary>
+    public Reading Beside() => _rules.ReadBeside(State);
+
     /// <summary>Does it as one step, and gives what happened on the way.</summary>
     public Seq<Fact> Do(Action<Change> run) => Must(new Try(run));
 

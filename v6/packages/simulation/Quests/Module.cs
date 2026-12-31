@@ -81,6 +81,7 @@ public sealed class QuestsModule : Module
         Boards.Add(to);
         Squads.Add(to);
         Packing.Add(to);
+        Fitting.Add(to);
     }
 
     /// <summary>Who is on it, or would go.</summary>

@@ -299,7 +299,7 @@ Every row of Views has its entry here, but "A unit's card", which is a piece of 
 
 **Squad** · step 5 · `screens/quest-2-assignment`; `screens/quest-5-battle-items` · [Battle items and the squad screen](concept-art.md#battle-items-and-the-squad-screen-3-notes-for-the-v6-implementor)
 - **Reads:** the notice; one to three seats with merc, item, checks they would take; the two gauges (a slow answer, marked while the old one stands); everybody with why not; items by merc: useful here, in use, not enough goods.
-- **Sends:** `PutInSquad`, `TakeFromSquad`, `ClearSquad`, `AutoSquad`; `Pack`, `Unpack`; `BuyGoods` for what an item lacks, then `Pack`, in one press (4149). The green button "Send" is no command (section 6).
+- **Sends:** `PutInSquad`, `TakeFromSquad`, `ClearSquad`, `AutoSquad` (the squad for it and the number come from `Ask` of `Fitting.OfCard` and `Chances.OfCard`; until the squad is there the button waits); `Pack`, `Unpack`; `BuyGoods` for what an item lacks, then `Pack`, in one press (4149). The green button "Send" is no command (section 6).
 - **Moves:** the needles swing to the new chance; mercs step onto the stage. **Full:** 50 in the picker, recycled.
 
 **A side quest's drawer** · step 6 · `screens/quest-6-side-quest` · [Filling a side quest](concept-art.md#filling-a-side-quest-1-notes-for-the-v6-implementor)

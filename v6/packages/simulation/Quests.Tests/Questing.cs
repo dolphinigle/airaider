@@ -31,6 +31,9 @@ internal static class Questing
         return game.Now.Board();
     }
 
+    /// <summary>The button Auto.</summary>
+    public static AutoSquad Auto(this TestGame game) => new(game.Now.PlanNow().Quest is { } quest ? game.Now.Get(Fitting.OfCard, quest).Select(goer => goer.Unit).ToSeq() : []);
+
     /// <summary>A card from outside, for one week.</summary>
     public static Quest Comes(this TestGame game, Key<Difficulty> difficulty, QuestWish? wish = null, Origin origin = Origin.Outside)
     {

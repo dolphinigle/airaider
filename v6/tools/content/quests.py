@@ -97,6 +97,7 @@ def shapes():
                                         'chance': dict(zip(('from', 'until'), map(share, foes['questRoll']))), 'prizeMost': share(quest['prizeCap']), 'alwaysPrizeFrom': 'mythic', 'prizeGold': share(quest['prizeGold']),
                                         'gates': share(quest['checkFailChance']), 'wounds': share(quest['woundShare']), 'askedSkill': PARAMS['factions']['leanWeight'], 'oddAsks': share(PARAMS['factionDeals']['weirdCheckLean']),
                                         'check': {'atItsLevel': share(quest['checkAt']), 'eachLevelMore': share(quest['checkSlope']), 'least': share(quest['checkClamp'][0]), 'most': share(quest['checkClamp'][1])},
+                                        'trying': {'safe': share(1.5), 'hopeless': share(2 / 3), 'firstRuns': PARAMS['fight']['oddsFirstRuns'], 'runs': PARAMS['fight']['oddsRuns'], 'candidates': 6},  # Claude's but the runs: Quests.md rules 39, 41 (E-0750)
                                         'friend': share(friends['friendDamage']), 'rival': share(friends['rivalDamage']), 'rest': share(PARAMS['fight']['healAfterFight']), 'woundsCost': share(PARAMS['roster']['injuryCapShare']),
                                         'canBeWanted': ['recruit', 'captive', 'relic', 'goods']}], expect=1)
 

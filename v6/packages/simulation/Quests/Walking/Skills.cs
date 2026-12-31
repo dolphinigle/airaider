@@ -6,6 +6,9 @@ using Misfits.Units;
 
 namespace Misfits.Quests;
 
+/// <param name="Room">Its number, from 0.</param>
+public sealed record CheckAhead(int Room, Id<Unit> By, Key<Skill> Skill, Share Chance);
+
 /// <summary>Who does what in a squad, and how well. All of it can be asked for a squad that is only tried.</summary>
 public static class Skills
 {
@@ -23,6 +26,18 @@ public static class Skills
         return Within(helps.Aggregate(chance, (all, help) => all * help.Times));
 
         Share Within(Share one) => one < numbers.Least ? numbers.Least : one > numbers.Most ? numbers.Most : one;
+    }
+
+    /// <summary>Every check of a quest: who of this squad would try, and how likely they pass.</summary>
+    public static Seq<CheckAhead> ChecksAhead(this Reading reading, Quest quest, Seq<Goer> squad)
+    {
+        Seq<Id<Unit>> units = squad.Select(goer => goer.Unit).ToSeq();
+        Seq<Key<BattleItem>> pack = squad.Select(goer => goer.Item).OfType<Key<BattleItem>>().ToSeq();
+        return [.. from one in quest.Rooms.Index()
+                   let check = one.Item as CheckRoom
+                   where check is not null
+                   let best = reading.GoesFor(check.Skill, units)
+                   select new CheckAhead(one.Index, best, check.Skill, reading.CheckChance(best, check.Skill, quest.Level, pack))];
     }
 
     /// <summary>What makes each of them hit harder or softer all quest long, in the squad's order.</summary>

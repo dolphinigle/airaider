@@ -16,6 +16,10 @@ public sealed record TakeFromSquad(Id<Unit> Unit) : Command;
 
 public sealed record ClearSquad : Command;
 
+/// <summary>The free places go to those who fit this quest best. Whoever is in it stays.</summary>
+/// <param name="Squad">All of it, front to back, as Fitting.OfCard found it beside the game: that takes too long for a click.</param>
+public sealed record AutoSquad(Seq<Id<Unit>> Squad) : Command;
+
 /// <summary>Somebody of the squad takes this along, in place of what they had.</summary>
 /// <param name="From">It is this one's, who gets what the other had.</param>
 public sealed record Pack(Id<Unit> Unit, Key<BattleItem> Item, Id<Unit>? From = null) : Command;

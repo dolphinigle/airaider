@@ -28,7 +28,9 @@ public static class Squads
     /// <summary>It is full, and one of them at least is a merc.</summary>
     public static bool IsSquadReady(this Reading reading) => IsReady(reading, reading.PlanNow());
 
-    internal static bool IsReady(Reading reading, Plan plan) => plan.Quest is { } quest && reading.Quest(quest) is { } card && plan.Squad.Count == card.Size && plan.Squad.Any(goer => reading.Unit(goer.Unit).Standing == Standing.Merc);
+    internal static bool IsReady(Reading reading, Plan plan) => plan.Quest is { } quest && reading.Quest(quest) is { } card && CanLeave(reading, card, plan.Squad);
+
+    internal static bool CanLeave(Reading reading, Quest quest, Seq<Goer> squad) => squad.Count == quest.Size && squad.Any(goer => reading.Unit(goer.Unit).Standing == Standing.Merc);
 
     /// <summary>With every change, whoever is in it has their duty, so that work and trade know of it.</summary>
     internal static void SetPlan(this Change change, Plan plan)

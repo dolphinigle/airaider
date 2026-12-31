@@ -5,7 +5,8 @@ namespace Misfits.Fight;
 
 /// <summary>
 /// One fight being fought. It goes from moment to moment: to the next in which somebody can act, a bomb flies or poison is paid. In each, foes
-/// regenerate, poison works, then the squad acts front to back, then its bomb, then the foes.
+/// regenerate, poison works, then the squad acts front to back, then its bomb, then the foes. A chance is found by fighting it a hundred times, so
+/// what is done in every moment takes no memory: plain loops, no queries.
 /// </summary>
 internal sealed partial class Battle
 {
@@ -14,7 +15,7 @@ internal sealed partial class Battle
     private readonly EnemyKind _kind;
     private readonly ModsInPlay _mods;
     private readonly Luck _luck;
-    private readonly Combatant[] _squad, _foes;
+    private readonly Combatant[] _squad, _foes, _all;
     private readonly bool _hasBoss, _isEveryBeat;
     /// <summary>Of one of the squad on average, in a second. Foes heal and block by it.</summary>
     private readonly Amount _damageOfOne;
@@ -41,6 +42,7 @@ internal sealed partial class Battle
         Amount together = first.Aggregate(Amount.Zero, (all, one) => all + one.Damage);
         _damageOfOne = first.Length == 0 ? Amount.Zero : Unrounded.Of(together).Times(1, first.Length).ToAmount();
         _foes = [.. bout.Foes.Select((foe, number) => OfFoes(reading, bout, foe, new(Side.Foes, number)))];
+        _all = [.. _squad, .. _foes];
         _regenerates = _damageOfOne * _mods.Regenerate;
         _drinks = _mods.DrinkLife == Share.None ? Share.None : _mods.DrinkLife * (Share.All + reading.ExpectedBonus(bout.Difficulty, bout.Level));
         if (_mods.Bomb is not var (_, bomb)) return;
@@ -63,7 +65,7 @@ internal sealed partial class Battle
 
     private void Begin()
     {
-        _blows?.Add(new Began(_now, _bout, _squad.Concat(_foes).Select(one => new Stood(one.Who, one.Hp, one.MaxHp)).ToSeq()));
+        _blows?.Add(new Began(_now, _bout, _all.Select(one => new Stood(one.Who, one.Hp, one.MaxHp)).ToSeq()));
         foreach (Answered one in _mods.Answered) _blows?.Add(new ModBroken(_now, one.By, one.With, one.Mod, IsGone: one.How.Leaves.Count == 0));
         LookWhetherItEnded();
     }
@@ -74,14 +76,15 @@ internal sealed partial class Battle
         Time harder = HarderFrom;
         if (last < harder && _now >= harder) _blows?.Add(new ClockStarted(harder));
         if (_regenerates > Amount.Zero) Regenerate(last);
-        if (_now.IsWholeSecond && _squad.Concat(_foes).Any(one => one.Venoms.Count > 0))
+        if (_now.IsWholeSecond)
         {
-            foreach (Combatant one in _squad.Concat(_foes)) SufferVenoms(one);
+            foreach (Combatant one in _all) SufferVenoms(one);
             if (LookWhetherItEnded()) return;
         }
         Time squadClock = _mods.OnSquadClock(_now);
-        foreach (Combatant one in _squad.Where(one => !one.IsDown && one.Ready <= squadClock))
+        foreach (Combatant one in _squad)
         {
+            if (one.IsDown || one.Ready > squadClock) continue;
             one.Ready = squadClock + one.Cooldown;
             Act(one);
             if (LookWhetherItEnded()) return;
@@ -91,8 +94,9 @@ internal sealed partial class Battle
             ThrowBomb();
             if (LookWhetherItEnded()) return;
         }
-        foreach (Combatant one in _foes.Where(one => !one.IsDown && one.Ready <= _now))
+        foreach (Combatant one in _foes)
         {
+            if (one.IsDown || one.Ready > _now) continue;
             one.Ready += one.Cooldown;
             Act(one);
             if (LookWhetherItEnded()) return;
@@ -108,14 +112,22 @@ internal sealed partial class Battle
         foreach (Combatant one in _foes)
             if (!one.IsDown) next = Time.Earlier(next, one.Ready);
         if (_mods.Bomb is not null) next = Time.Earlier(next, _nextBomb);
-        if (_squad.Concat(_foes).Any(one => !one.IsDown && one.Venoms.Count > 0)) next = Time.Earlier(next, (_now + _numbers.Beat).UpTo(Time.OfSeconds(1)));
+        foreach (Combatant one in _all)
+            if (!one.IsDown && one.Venoms.Count > 0) next = Time.Earlier(next, (_now + _numbers.Beat).UpTo(Time.OfSeconds(1)));
         return Time.Later(next.UpTo(_numbers.Beat), _now + _numbers.Beat);
     }
 
     private bool LookWhetherItEnded()
     {
-        _outcome = _foes.All(one => one.IsDown) ? Outcome.Won : _squad.All(one => one.IsDown) ? Outcome.WipedOut : null;
+        _outcome = AreDown(_foes) ? Outcome.Won : AreDown(_squad) ? Outcome.WipedOut : null;
         return _outcome is not null;
+
+        static bool AreDown(Combatant[] side)
+        {
+            foreach (Combatant one in side)
+                if (!one.IsDown) return false;
+            return true;
+        }
     }
 
     private Time HarderFrom => _hasBoss ? _numbers.HarderFromWithBoss : _numbers.HarderFrom;
