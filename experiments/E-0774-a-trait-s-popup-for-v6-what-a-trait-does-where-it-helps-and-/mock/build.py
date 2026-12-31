@@ -17,8 +17,8 @@ for a, n in D.AT.items(): ic('Skills and attributes / ' + n, 'at-' + a.lower(), 
 SK = list(D.W.ATTR); assert len(SK) == 21, SK
 for s in SK: ic('Skills and attributes / ' + s, 'sk-' + slug(s), 160)
 for k, n in {'Company numbers / Work': 'work', 'Company numbers / HP': 'hp', 'Company numbers / Terror': 'terror', 'Company numbers / Morale': 'morale', 'Company numbers / Wages': 'wage', 'Company numbers / Gold': 'gold', 'Company numbers / Damage': 'damage', 'Company numbers / Critical hit': 'crit', 'Time / Weeks left': 'weeks', 'Bonds / Friends': 'friends', 'Bonds / Rivals': 'rivals', 'Bonds / Lovers': 'lovers', 'Bonds / Broke up': 'broke', 'What a unit is or does / Merc': 'merc', 'What a unit is or does / Thrall': 'thrall', 'What a unit is or does / Idle': 'idle', 'States of things and buildings / Locked': 'lock'}.items(): ic(k, n)
-PICK = dict(trait='trait-b', attribute='attribute-b', injury='injury-a', mood='mood-b', fighting='fighting-a', faction='faction-b')   # two tries each, until the designer picks; shown in the popups: this one
-for c in ['skill', 'omen', 'decoration', 'item', 'enemy'] + [k + v for k in PICK for v in ('-a', '-b')]: put('s-' + c, Image.open(f'raw/carvings/strips/{c}.webp').convert('RGB'), q=90)   # the carvings of popups.md (carvings/)
+PICK = dict(trait='trait-b', attribute='attribute-b', injury='injury-a', mood='mood-b', fighting='fighting-a', faction='faction-b')   # of two tries each, accepted with point 4137
+for c in ['skill', 'omen', 'decoration', 'item', 'enemy'] + list(PICK.values()): put('s-' + c, Image.open(f'raw/carvings/strips/{c}.webp').convert('RGB'), q=90)   # the carvings of popups.md (carvings/)
 for k, v in PICK.items(): URL['s-' + k] = URL['s-' + v]
 # the example company: the Roster's 48 people (E-0715), v6's names for traits and peoples, their workplaces (a few moved, to show a building with its people)
 s = open(E('E-0715') + '/raw/page/data.js').read(); U = json.loads(s[s.index('{'):s.rindex('}') + 1])['U']; src = E('E-0715') + '/raw/page/i/'
@@ -60,12 +60,15 @@ def pic(k, px):
     elif a == 'V': put(k, Image.open(AS + n + '.webp').convert('RGBA'), 400)
     else: ic(M.SHEET[a] + ' / ' + n, k, px)
 def face(kind):
+    f = ICON.get(kind)
+    if f: put('K:' + kind, Image.open(f).convert('RGBA'), 200); return
     for f in sorted(glob.glob(SP + slug(kind) + '-*-normal-a.json')):
         q = json.load(open(f))['poses']['idle']; h = q['points'].get('head')
         if not h: continue
         x, y, w, t = q['box']; z = .2 * t; cx, cy = x + h[0] * w, y + h[1] * t; put('K:' + kind, Image.open(f[:-4] + 'webp').crop([round(v) for v in (max(x, cx - z), max(y, cy - z), min(x + w, cx + z), min(y + t, cy + z))]), 224); return
     raise SystemExit('no face for ' + kind)
 TY = [[c.strip() for c in l.split('|')] for l in open('types/table.txt') if l.strip() and l[0] != '#']; assert len(TY) == 36
+TO = {t[0]: f'types/raw/cut/y-{i % 9}-{i // 9}.webp' for i, t in enumerate(TY)}; ICON = {k: f for k, f in TO.items() if os.path.exists(f)}   # the drawn icons (types/prompts.py: type n is sheet n % 9, place n // 9)
 XS = {}; BAL = json.load(open(R + 'v5/src/engine/data/balance.json'))['goods']; Gn = lambda g: g[0].upper() + g[1:]
 def prod(d):   # a production building's week, from the game's own sums (Work.md part 10): work = 1 + 0.5 a level over 1, a tile takes 1 work, tier 2 +10%, a toggle of tier 2 +50% and takes goods worth 25%
     W_ = 0.
@@ -116,7 +119,7 @@ for n, x in M.X.items():
 for x in XS.values():
     for _, rs in x.get('L', []) + x.get('R', []):
         for r in rs: assert not r[5] or r[5][0] != 'x' or r[5][2:] in XS, r
-# the 36 enemy types: weak and resist (enemy-types.md), the classes they mostly send (enemy-classes.json); a face of one of them stands in until the icon is drawn
+# the 36 enemy types: weak and resist (enemy-types.md), the classes they mostly send (enemy-classes.json); the icons are types/
 CJ = dict([c.strip() for c in l.split('|')] for l in open('types/classes.txt')); EC = json.load(open(R + 'docs/design/enemy-classes.json')); YS = {}; assert set(KD) == {t[0] for t in TY}, set(KD) ^ {t[0] for t in TY}
 for n, f, a in TY:
     face(n); k = EC['kinds'][slug(n)]; top = max(k.values()); re_, we = [None if v.lower() == 'none' else v for v in KD[n]]
@@ -147,6 +150,7 @@ K = sorted(URL)
 for n in range(4): open(f'{P}/p{n}.js', 'w').write('window.URLS??={};Object.assign(URLS,' + json.dumps({k: URL[k] for k in K[n::4]}) + ')')
 q = E('E-0703') + '/raw/page'; shutil.copy(q + '/mw.woff2', P); shutil.copy(q + '/i/ground.webp', P + '/i/')
 Image.open(R + 'docs/img/concept-art/merc/unit-page-1-merc.jpg').convert('RGB').resize((1920, 1080), Image.LANCZOS).save(P + '/i/unit.webp', quality=80)
+[Image.open(R + f'docs/img/concept-art/screens/{f}.jpg').convert('RGB').save(P + f'/i/{f}.webp', quality=90) for f in ('quest-1-selection', 'quest-2-assignment')]   # the page's view of the quest screens
 Image.open(R + 'docs/img/concept-art/screens/midquest-1-fight.jpg').convert('RGB').resize((1920, 1080), Image.LANCZOS).save(P + '/i/fight.webp', quality=80)   # behind an enemy
 Image.open(R + 'docs/img/concept-art/screens/paper-2-company-week.jpg').convert('RGB').resize((1920, 1080), Image.LANCZOS).save(P + '/i/paper.webp', quality=80)   # behind a person: the paper their face was pressed in
 for f in ('index.html', 'style.css', 'page.js'): shutil.copy('mock/play/' + f, P)

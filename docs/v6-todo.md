@@ -15,7 +15,7 @@ Left:
 | A3 | **The key art:** the one big picture of the game | once the game is playable (pt 3792) |
 | A4 | **The game's logo:** Fort Misfits | once the game is playable (pt 3792) |
 | A5 | **The Steam page's pictures,** made from the key art | once the game is playable (pt 3792) |
-| A10 | **Popups** ([popups.md](design/popups.md)): all accepted (points 4130, 4132) but the enemy's, the enemy type's (4135), a kind of damage's and a production building's, in the mock https://claude.ai/artifact/4hsse3ustefb9sGWib29af (E-0774); five of the eleven wood carvings accepted; **36 enemy type icons to draw** (words: E-0774 `types/table.txt`) | waits for the designer: those four, A or B for six carvings, the words of the 36 icons |
+| A10 | **Popups** ([popups.md](design/popups.md)): every popup and all eleven wood carvings accepted (points 4124 to 4137), in the mock https://claude.ai/artifact/4hsse3ustefb9sGWib29af (E-0774); **the 36 enemy type icons are drawn** (E-0774 `types/`) | the designer's look at the icons |
 
 Not drawn, and nothing to draw: they follow an accepted screen (*Claude's reading*): "skip battle" (C11), the warning before building (C9), the switch for sharing art (C8), changing the flag later (the picker of the new company), the credits for music and fonts (a general dialog). A bedroom (C5) gets a picture once it is designed.
 

@@ -61,7 +61,7 @@ Every screen of the game: how the player gets there, what it reads, what it send
 | Full goods list | panel | *the goods bar's heading* |
 | Goods page | page | left menu |
 | A good's popup, its chain | popup | any good's icon anywhere (3713) |
-| A trait's, an attribute's, a skill's, a person's popup, and every other | popup | their icon or face anywhere (4104, 4121): the whole list, [popups.md](popups.md) |
+| A trait's, an attribute's, a skill's, a person's popup, and every other | popup | their icon or face where it is only mentioned (4104, 4121); where the player wants to go there, the page at once (4137): [popups.md](popups.md) "Popup or page" |
 | Data view | dress | layer switch |
 | Build layer | dress | left menu "Build"; a goal's step; "Build one first" on other pages |
 | Building tree | page | *a button on the Build layer's shelf* |

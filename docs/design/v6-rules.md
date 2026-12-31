@@ -24,7 +24,7 @@ Every rule in which v6 differs from the v5 prototype, read and approved by the d
 
 - **There is no Power number anywhere.** Where fighters need an order, they stand by the level of the skill they fight with. *v5: Shown on cards, in lists and in sorting.* (2414)
 - **Each background and each personality trait gives +10% work in one building that fits it: a Quiet merc in the Reading Room, a Cook in the Cookhouse.** Moods, marks, body, race and fighting style give none. *v5: Only Diligent and Lazy, everywhere.* (4090 to 4102)
-- **Every trait, attribute and person can be clicked and opens a popup, as a good does; the whole list is in [popups.md](popups.md).** *v5: Goods only.* (4104, 4121)
+- **Every trait, attribute and person can be clicked and opens a popup, as a good does; the whole list is in [popups.md](popups.md).** *v5: Goods only.* (4104, 4121) **A press goes straight to the page where the player wants to go there (a room, a menu, a warning); the popup is for things only mentioned.** (4137)
 - **Every icon says its name when the pointer rests on it.** (4121)
 - **A unit can have up to three body traits.** Chances for 0, 1, 2 or 3: 70, 25, 4 and 1%. *v5: Two.* (2914)
 - **A lesson is one pupil and one teacher. Two lessons run at once in the Training Hall and two in the Exercise Yard, so four at most.** All four places are open from the start, at no tier. *v5: One pupil with two teachers.* (3420, 3423)

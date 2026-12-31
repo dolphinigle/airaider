@@ -67,3 +67,9 @@ Round 6 (point 4135), waiting for the designer:
 
 - **36 enemy types, each with a popup** (`#y-zombies`), apart from the factions: weak, resists, the classes most of them fight as (`types/classes.txt`: a player's line for each of the 20), who of ours deals the damage they are weak to. The six that raid (Bandits, Beasts, Greenskins, Slavers, Soldiers, Tribesmen) have neither weak nor resist.
 - **36 icons in words,** the page's view "36 icons to draw" (`types/table.txt`): each a head from the front, as on the quest pictures' route. A fresh Opus reader found 15 faults (look-alikes among them and with E-0670's icons, two that would offend); mended. Until they are drawn, a face cut from an enemy's sprite stands in. Next, on the designer's yes: `types/art-table.json`, four to a sheet on Codex with E-0670's `icons4`, one sheet first.
+
+Round 7 (point 4137): **every popup and Claude's picks for the six carvings accepted;** the picks are in `docs/img/concept-art/popup-strips/`.
+
+- **The 36 enemy type icons are drawn** (`types/`): nine sheets of four on Codex, text only, no reference picture, 51 to 74 s each, no money. `prompts.py` is E-0670's `icons4` with one line changed ("one bold head seen from the front"); type n is sheet n % 9, place n // 9, so the four on a sheet are unlike each other. `draw.sh y-K`, then `cut.py` (E-0670's cutter: `raw/cut/y-K-C.webp`, 384 px, `-r` with a paper rim for dark panels), `ask.py K` (Haiku). First draw of all nine kept: nothing cut off, nothing missing. The fae lord got a laurel wreath nobody asked for. At 32 px a few lose their smaller sign (the slaver's shackle, the tribesman's stripes). **The designer has not seen them yet.**
+- **Popup or page:** the test and the table are in popups.md "Popup or page".
+- The page shows the icons ("The 36 icons") and the two quest screens.
