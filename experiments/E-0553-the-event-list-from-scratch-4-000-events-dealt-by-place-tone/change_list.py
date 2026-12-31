@@ -1,0 +1,26 @@
+"""What has to change by the rules on cruelty (D-1103 point 4062), counted: python3 change_list.py -> table/cruel/changes.json, and the numbers"""
+import collections, json, os, re
+rd = lambda f: [json.loads(l) for l in open(f)]; C = collections.Counter; ev = lambda i: i.rsplit('-', 1)[0]
+LIVE = {e['id']: e for f in ('four', 'one') for e in rd(f'table/final/{f}.jsonl')}; GONE = {e['id']: e for e in rd('table/cruel/removed.jsonl')}; X = json.load(open('table/cruel/out.json')); W = json.load(open('table/cruel/marks.json'))
+card = {f"{e['id']}-{c.get('v') or k}": (e, c) for e in LIVE.values() for k, c in enumerate(e['cards'], 1)}; gone = {f"{e['id']}-{c['v']}": (e, c) for e in GONE.values() for c in e['cards']}; ALL = {**gone, **card}
+# a Cruel merc is cruel to another merc of ours: "should all be rewritten", also the four marked to stay
+CM = 'e0661-3 e0661-4 e0917-1 e0917-2 e0917-3 e1874-1 e1874-2 e1874-3 e1874-4 e2377-1 e2377-4 e3552-1 e3552-2 e3552-3 e3552-4 e3780-1 e3780-3 e4329-1 e4329-2 e4329-4 e4397-1 e4397-2 e4397-3 e4397-4 e4484-1 e4484-3 e4484-4 e5259-1 e5259-2 e5259-3 e5259-4 e5707-3'.split()
+TWO = ['e1321-1', 'e2095-4']; ANY = 'e2356 e2652 e3190 e3280 e4450 e4528 e6142'.split()
+out, th, no = set(X['out']), set(W['thrall new']), set(W['rest new']); assert not out & (th | no) and all(i in card for i in list(th | no) + CM + TWO) and not set(CM) & (th | no)
+bad = out | th | no | set(CM) | set(TWO); size = C(map(ev, ALL)); n = C(map(ev, bad)); full = {e for e in n if n[e] == size[e]}; cme = {ev(i) for i in CM}
+key = lambda e: (e['row'], e.get('thing'), e.get('side')); rest = C(key(e) for e in LIVE.values() if e['id'] not in full); src = lambda x: LIVE.get(x) or GONE[x]
+mix = re.compile(r'any mix|by the merc|by disposition|by the thrall|Two traits|Opposite|Personality|by people|by past|by body', re.I)
+drop, back = [], []
+for x in sorted(full):
+    e = src(x)
+    if x in cme: back.append(x); continue  # the designer: rewritten
+    if e.get('thing') and not mix.search(e['row']) and key(e) not in {key(src(b)) for b in back if b not in cme} and not rest[key(e)] or x.startswith('n') or e.get('cat') == 'Family': back.append(x)
+    else: drop.append(x)
+new = sorted(i for i in bad if ev(i) not in drop); lost = sorted(i for i in bad if ev(i) in drop); P = '/mnt/work/airaider-events/pics/'; has = lambda i: os.path.exists(P + i + '.webp')
+anyc = sorted(i for i in card if ev(i) in ANY and i not in bad)
+if __name__ == '__main__':
+    print('stories bad', len(bad), {'out': len(out), 'thrall': len(th), 'rest': len(no), 'cruel vs merc': len(CM), 'two': 2}); print('new stories', len(new), 'in', len({ev(i) for i in new}), 'events'); print('lost for good', len(lost), 'in', len(drop), 'events'); print('sets back', [(b, src(b)['row'], src(b).get('thing')) for b in back if b not in cme])
+    [print('  drop', x, src(x)['row'], '|', src(x).get('thing'), '|', src(x).get('needs'), '|', 'already gone' if x not in LIVE else '') for x in drop]
+    print('pictures: of the new', sum(map(has, new)), 'of the lost', sum(map(has, lost)), 'never drawn', sum(not has(i) for i in bad)); [print('  ', k, len(v), 'pictures', sum(map(has, v))) for k, v in (('out', out), ('thrall', th), ('rest', no), ('cm', CM), ('two', TWO))]
+    v = lambda i: ALL[i][1].get('who') or ''; print('anybody texts', len(anyc), 'pictures', sum(map(has, anyc))); print('by who', C('in new' for i in new)); nn = LIVE['n0062']; print('n0062', len(nn['cards']), sum(has(f"n0062-{c.get('v') or k}") for k, c in enumerate(nn['cards'], 1)), [i for i in out if ev(i) == 'n0062'])
+    json.dump({'new': new, 'lost': lost, 'drop': drop, 'back': back, 'anybody': anyc}, open('table/cruel/changes.json', 'w'), indent=0)
