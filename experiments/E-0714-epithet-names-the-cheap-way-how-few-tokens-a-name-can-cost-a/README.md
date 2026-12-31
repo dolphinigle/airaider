@@ -65,3 +65,4 @@ The designer: "ok go and make the epithet lines." The same two scripts, `--peopl
 - **Checked:** no gap, no worn word, the `mend.txt` list, and a wider list of doubtful words read by eye; eight names replaced by hand (seven that could be taken in a sexual way, one that spoke of age). About 180 names read by chance.
 - `fill` also closed one gap each for the men of death seeker and curmudgeon.
 - **Accepted** on 20 shown by chance: "epithet names are good." (point 4052).
+- **Out since** (point 4044): Broken will, Gagged defiant and Gagged obedient. 377 people, 31 dispositions; `thralls.json` 85,312 names, `thralls-once.json` 8,060; 518,752 by skill in all.

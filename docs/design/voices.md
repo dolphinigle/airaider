@@ -7,7 +7,7 @@
 - **Model:** Gemini 3.8 Flash TTS, `gemini-3.8-flash-tts`. Not OpenAI, not Gemini 3.1 (section 2).
 - **Three texts make a clip:** the **description** of the voice (once a person), the **words**, the **direction** (often none).
 - **The personality goes into the description, the feeling into the words, and the direction stays as short as it can be.**
-- **50 clips a set, 25 kinds of noise, 377 sets** (383 until point 4044 took out Broken will and the two gagged dispositions, him and her: those six are not needed any more): about $8 for everything until 31 December 2026, twice that after.
+- **50 clips a set, 25 kinds of noise, 377 sets** (Broken will and the two gagged dispositions are out: point 4044): about $8 for everything until 31 December 2026, twice that after.
 - **Always through Batch.** One set first, heard by the designer, then many.
 
 ## 2. The model
@@ -28,11 +28,11 @@ It makes a voice from a written description, takes a short direction with each l
 | Making a voice | $0.015 | $0.03 |
 | A clip through Batch (about a second) | $0.00013 | $0.00026 |
 | A set: voice and 50 clips | $0.02 | $0.04 |
-| **All 383 sets** | **about $8** | **about $16** |
+| **All 377 sets** | **about $8** | **about $16** |
 
 Measured on 23 voices and about 250 short clips. Google's rates now: $0.50 a million tokens of text in, $9 a million of sound out; Batch is half. A clip asked for alone costs twice the Batch price.
 
-**Limits** (the account's first paid tier): 10 single calls a minute and **100 a day**, so clips go through Batch, which has limits of its own and brought back 50 clips in 2 to 8 minutes (Google promises a day). Making a voice is always a single call: 383 voices may take **four days** at 100 a day *(on 29 December 44 were made in five minutes after other calls that day, so the 100 may not count for voices)*. Google keeps 200 voices a project, each for a year after its last use, so a set is recorded soon after its voice is made.
+**Limits** (the account's first paid tier): 10 single calls a minute and **100 a day**, so clips go through Batch, which has limits of its own and brought back 50 clips in 2 to 8 minutes (Google promises a day). Making a voice is always a single call: 377 voices may take **four days** at 100 a day *(on 29 December 44 were made in five minutes after other calls that day, so the 100 may not count for voices)*. Google keeps 200 voices a project, each for a year after its last use, so a set is recorded soon after its voice is made.
 
 ## 4. What a set holds
 
@@ -119,7 +119,7 @@ One set for every personality and disposition, him and her.
 8. **Who they always are, not a mood.** The crybaby is a normal, friendly person who is easily scared (point 3888): an ordinary voice, plain words, and sobs only in Scared.
 9. **No child-like words:** they are refused.
 
-All 383 stand in [archetypes.md](archetypes.md), "Voice, him / her": **the final ones are copied there** (from E-0751 `keywords.txt`; then E-0749 `python3 voices.py write`; point 3846). **Four are accepted, eight more heard and good (point 3859); 99 changed after the tropes were read (points 3859, 3860) wait for the designer.** E-0751 `variety.py` finds voices that are too alike.
+All 377 stand in [archetypes.md](archetypes.md), "Voice, him / her": **the final ones are copied there** (from E-0751 `keywords.txt`; then E-0749 `python3 voices.py write`; point 3846). **Four are accepted, eight more heard and good (point 3859); 99 changed after the tropes were read (points 3859, 3860) wait for the designer.** E-0751 `variety.py` finds voices that are too alike.
 
 ## 6. Writing the words
 
@@ -215,7 +215,7 @@ Leave `speechMetadata` out where there is no direction. Whole code: E-0747 [`gem
 
 **Decided (point 3905): the game plays Ogg Vorbis, quality 5, one channel, 24 kHz.** The WAVs from Google are the masters: never played by the game, never changed.
 
-- **Why Ogg:** Godot plays it as it is. A clip is 13 KB in place of 73: all 383 sets take about 250 MB, not 1.4 GB. Quality 3 would save 45 MB more, not worth a risk; Opus is smaller still, but Godot has no player for it of its own.
+- **Why Ogg:** Godot plays it as it is. A clip is 13 KB in place of 73: all 377 sets take about 250 MB, not 1.4 GB. Quality 3 would save 45 MB more, not worth a risk; Opus is smaller still, but Godot has no player for it of its own.
 - **Where:** the assets repo, `v6/voices/<set>/<kind>-<n>.ogg` (`grump-him/hello-2.ogg`; a thrall's set begins with `thrall-`), linked into every folder as `v6/voices`. `index.json` there gives each set its archetype, its gender and the words of each clip. A set that is not in it is not recorded yet: the game stays silent.
 - **How:** `python3 tools/voices/to_ogg.py` makes every finished set that is new or was recorded again (34 sets a minute), names after it only those. For each clip it
   1. cuts the silence at both ends (0.02 s stay before, 0.08 s after), with a tiny fade so nothing clicks;
@@ -227,12 +227,12 @@ Leave `speechMetadata` out where there is no direction. Whole code: E-0747 [`gem
 1. `python3 tools/voices/to_ogg.py`; it must say "0 at fault".
 2. Commit and push in `~/airaider/assets`.
 3. The other folders share the one copy on this machine: they see new clips at once, the first time after a `git pull` (it makes the link).
-4. When all 383 are in: the WAVs to Google Drive with the `cleanup` skill (set `v6-voices-wav`), a row in [archive.md](../archive.md).
+4. When all 377 are in: the WAVs to Google Drive with the `cleanup` skill (set `v6-voices-wav`), a row in [archive.md](../archive.md).
 
 *The loudness numbers are Claude's, taken from the first 34 sets; nobody has heard them in play yet. To change them: `KIND` and `LOUD` in the tool, then `--again`.*
 
 ## 11. Still open
 
-- **All 383 sets are written** (2026-12-30; E-0751 `sets/`, with E-0749 `sets.txt`, E-0751 `table.txt` and `full.txt`; to read: tab "All texts" of the page) and being recorded (point 3885), 133 done by 31 December; Google allowed about 95 new voices that day. Checked by code (`write.py all`), by a fresh reader against the real lines of E-0684 (`sense.py`) and by a guesser without the names (`guess.py`: 369 of 379 right at once).
+- **All 383 sets are written** (2026-12-30; E-0751 `sets/`, with E-0749 `sets.txt`, E-0751 `table.txt` and `full.txt`; to read: tab "All texts" of the page) and being recorded (point 3885), 132 done by 31 December; Google allowed about 95 new voices that day. Checked by code (`write.py all`), by a fresh reader against the real lines of E-0684 (`sense.py`) and by a guesser without the names (`guess.py`: 369 of 379 right at once).
 - **Enemies** (B36): the same way; an orc and a goblin were tried in E-0748.
 - **A voice for one merc, made in the game's menu** and paid from the AI credit (C43): Gemini too *(Claude's reading)*.

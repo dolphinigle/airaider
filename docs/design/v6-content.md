@@ -109,7 +109,7 @@ The check runs over the result of 1 to 3. *Mercenary company* replaces nothing t
 | Looks → `units/looks.jsonl` | Units | 6,511 (the 325 of E-0763 have no sprite sheet yet) | the list and pose lines: `raw:E-0737/people.json`; the rest of the row: E-0564 `tables/<race-gender>/rows/` (5,768) and E-0707 `tables/<race-gender>/rows/` (743); background E-0710 `backgrounds/map.json`; who gets it `docs/design/look-likes/likes.jsonl` (1,620 groups); sounds E-0758 `sounds/people.json` | json | joined by key; absolute paths and the artist's fields go; `map.json` has nine people who no longer exist | partly: 328 new; marks (B32) |
 | Enemies → `fight/enemies.jsonl` | Fight | 4,608 (36 × 128) | E-0654 `table/<kind>.json`; sounds E-0758 `sounds/enemies.json` | json | key `<kind>-<class>-<rank>-<letter>`; keep sex, who, member | partly: marks |
 | Envoys → `factions/envoys.json` | Factions | 72 | `assets:envoys/envoys.json`, `sprites.json`; sounds E-0758 `sounds/envoys.json` | json | | partly: marks, voices (B39) |
-| Voices → `units/voices.json` | Units | 133 of 377 sets, 50 clips each | `assets:voices/index.json` | json | "thrall: X" → the disposition's key | partly (B18, B37) |
+| Voices → `units/voices.json` | Units | 132 of 377 sets, 50 clips each | `assets:voices/index.json` | json | "thrall: X" → the disposition's key | partly (B18, B37) |
 | Sounds and ambiences → `sound/*.json` | the game | 174; 148; 463 recordings | E-0758 `list.json`, `pose-sounds.json`; `assets:sound/sounds.json` | json | a player's own look picks from them by name, so they are content | ready |
 | Particle kinds → `effects/kinds.json` | the game | 59 | `docs/design/particles.json` | json | the list `old` stays with the converters | ready |
 
@@ -119,11 +119,11 @@ All go to `text/en/`. "Files" = how many the kind is split into.
 
 | Kind | Owner | Texts | Where now | Files | State |
 |---|---|---|---|---|---|
-| Lines of mercs and thralls | Units | 552,465 (35 MB) | E-0684 `final/` 197 files | 197 | partly (B37) |
-| The face of each line | Units | the same order | E-0754 `final/` 195 files | with the lines | partly (B37) |
+| Lines of mercs and thralls | Units | 545,949 (35 MB) | E-0684 `final/` 196 files | 196 | ready |
+| The face of each line | Units | the same order | E-0754 `final/` 196 files | with the lines | ready |
 | Background stories | Units | 47,880 (9.4 MB) | E-0761 `final/<Background>.json` | 38 | ready |
 | Names of two archetypes | Units | 26,952 | E-0743 `names.json` | 1 | ready |
-| Captives' words at the reveal | Units | 2,760 | E-0756 `lines.json` | 1 | ready |
+| Captives' words at the reveal | Units | 2,668 | E-0756 `lines.json` | 1 | ready |
 | People's names | Units | 49,720; five made peoples by parts | `v5:data/names/human.json`, `generators.json` | 1 | ready |
 | Names of attacks | Units | 6,450 first, 83,988 second words | `v5:data/pools/move-modifiers.json`, `move-actions.json` | 1 | ready |
 | Names of foes and bosses | Fight | 35,572; 3,938; 3,600 | `v5:data/pools/foe-names.json`, `boss-names.json`, `boss-descriptors.json`; Fae E-0654 `names/fae.json` | 1 | ready: Unknown's lists give way to the Fae's |
@@ -275,7 +275,7 @@ Words: `"e0001-1": {"title": "A Fever He Never Had", "text": "{B}, a thrall, saw
 - The face stands beside its line, since E-0754 keeps them in the same order in other files; a wrong count stops the converter.
 - "orders/Hired | Kept in Who stays" → the moment's key `hired`; the words after the stroke are for the writer. **The moments are a kind of their own** (`units/moments.json`: key, when it is said), so no screen asks for a moment that has no lines.
 - **An archetype and a disposition can have the same name** (brainwashed, obsessive): two kinds, two keys; a disposition's file is `lines/thrall-obsessive.json`.
-- **Three dispositions are gone (point 4044): Broken will, Gagged defiant, Gagged obedient.** Lines (E-0684), captives' lines (E-0756), epithets' names (E-0714) and voices still hold them: take over only the 31 names of archetypes-data.json.
+- **Three dispositions are gone (point 4044): Broken will, Gagged defiant, Gagged obedient.** They are out of the lines (E-0684, E-0754), the captives' lines (E-0756), the epithets' names (E-0714) and the voices too, since 31 December.
 
 ### An epithet
 
@@ -380,8 +380,7 @@ Decorations' marks stay in the row, since people wrote them. The old field `type
 | Events' pictures | men only and women only (B25): a telling "both" gets two more pictures, not two more tellings | the check |
 | Looks | 328 new (246 mercs, 82 combat thralls; E-0763, table not yet accepted); then `tools/look-likes/likes.py update`, background, sounds, marks | 7 |
 | Marks | `raw:E-0737/data2` (3,599 of 6,222 today), enemies, envoys, curios; form B35 | the media tool |
-| Voices | 254 sets, 8 more for B37, envoys (B39), foes (B36), curios (B41) | 8 |
-| Lines | Protector, Snitch, Enduring, Still in charge (B37) | 9 |
+| Voices | 245 sets (3 of them B37), envoys (B39), foes (B36), curios (B41) | 8 |
 
 ## 6. The check before every build
 
