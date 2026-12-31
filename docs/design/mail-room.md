@@ -39,13 +39,28 @@
 - For those who stay it feels as a dismissal does today. A child on the way goes along with the parent, as today.
 - Nobody works in the building, and it has no toggles.
 
+## Price and words (4234)
+
+**On the building page:** "Retired mercs write to you here, and you can rehire them."
+
+| Step | Gold | Goods | Prestige | What the player reads |
+|---|---|---|---|---|
+| Build | 15 | 4.21 wood | 0 | Mercs can retire. Keeps up to 10 of them. |
+| Tier 2 | 23 | 2.89 clay, 2.89 hides | 0 | Keeps up to 20 retired mercs. |
+| Tier 3 | 102 | 13.42 planks, 13.42 furniture | 0 | Keeps up to 30 retired mercs. |
+| Tier 4 | 246 | 32.37 rugs, 32.37 velvet | 0 | Keeps up to 100 retired mercs. |
+
+*Every number is the Core Balancing Table's price for that step, the same as at the Hostel, the Tavern or the Common Room* (balance.md R17, R49, "prices"; v5 `P.base.cost.half`, `.tierStep`; the goods are the line "Halls", as at the Hostel). No Prestige: only gatherers and workshops hold it (1635). No gold level: nobody works here and there are no toggles (3025). Tiers 5 and 6 with FT-072. If the balance pass moves the table, these move with it.
+
+**Heard in it:** in E-0758 [`sounds/fort-rooms.json`](../../experiments/E-0758-the-sound-system-of-v6-every-kind-of-sound-the-content-needs/sounds/fort-rooms.json), `mail-room-t1` to `-t4-below`: pigeons at tier 1, then letters and a kettle; all from the finished list, no new recording. *(The words and the picks are Claude's; the picks from what the rooms' pictures will show.)*
+
 ## Still to make
 
 | What | Note |
 |---|---|
 | Its place in the plan of v6 | *done, 1 January 2027:* a module of its own, [Retirement.md](v6-modules/Retirement.md); the person stays in Units for good (4233) |
-| Balance | on paper: price of the building and its tiers, cheap at tier 1; Prestige held; what tiers 5 and 6 give, with FT-072 |
+| What tiers 5 and 6 give | with FT-072 |
 | Its events (4164) | all written, in E-0553's final list: built 1, random 4, tier-ups 6, and one for each of the 43 homes, where the retired merc writes, visits or sends something (4199). Pictures wait for Codex |
 | Concepts, one sentence a tier | accepted (4196, 4201), on the page above; into E-0648 `tiers.txt` before the pictures are cut |
 | Pictures | accepted (4201, 4203), drawn from 6 January 2027: E-0776 [pictures/HOWTO.md](../../experiments/E-0776-inside-the-holiday-room-and-the-mail-room-their-screens-as-a/pictures/HOWTO.md) (v6-todo B61) |
-| Texts | the epilogues (B60); what the building is; what a merc says when they retire and when they come back |
+| Texts | the epilogues (B60); what a merc says when they retire and when they come back |

@@ -36,13 +36,39 @@
 - The 90% comes last, as a factor of its own after thrift, events and difficulty, never added to their shares. It makes the portion smaller, not the points, as thrift does. *Test:* a merc on Normal (75%): 1.00 × 0.75 × 0.10 = 0.075, so 0.08 of a good. A thrall on Hard without other shares, at a full Control share: 1.29 × 0.95 × 0.10 = 0.12.
 - Those on vacation may stand in the room in their leisure pose; every merc and thrall has one.
 
+## Price and words (4234)
+
+**On the building page:** "Mercs without a job take a vacation here and use up almost no goods."
+
+| Step | Gold | Goods | Prestige | What the player reads |
+|---|---|---|---|---|
+| Build | 15 | 4.21 wood | 0 | One merc without a job goes on vacation: 90% fewer goods, but no leveling up. |
+| Tier 2 | 23 | 2.89 clay, 2.89 hides | 0 | One more vacation place. |
+| *Thralls Welcome*, at tier 2 | 86 | 11.32 planks, 11.32 furniture | 0 | Thralls can go on vacation too. Two share one place. |
+| Tier 3 | 102 | 13.42 planks, 13.42 furniture | 0 | One more vacation place. |
+| Tier 4 | 246 | 32.37 rugs, 32.37 velvet | 0 | One more vacation place. |
+
+*Every number is the Core Balancing Table's price for that step, the same as at the Hostel, the Tavern or the Common Room* (balance.md R17, R49, "prices"; v5 `P.base.cost.half`, `.tierStep`; the goods are the line "Halls", as at the Hostel). No Prestige: only gatherers and workshops hold it (1635). No gold level: nobody works here and there are no toggles (3025). Tiers 5 and 6 with FT-072. If the balance pass moves the table, these move with it. *Thralls Welcome* is priced as every upgrade that improves a building (its tier's upper half, `nodeHalf`).
+
+**Heard in it:** in E-0758 [`sounds/fort-rooms.json`](../../experiments/E-0758-the-sound-system-of-v6-every-kind-of-sound-the-content-needs/sounds/fort-rooms.json), `holiday-room-t1` to `-t4-below`: a creaking hammock, birds, leaves, a harp; two quiet ones have nothing; all from the finished list, no new recording. *(The words and the picks are Claude's; the picks from what the rooms' pictures will show.)*
+
+**What it is worth** *(Claude's sum, from the table's rows)*. The table counts 1, 3, 4 and 5 people without a job at levels 6, 11, 16 and 21, and what a merc uses of all needs there is worth 2.7, 4.4, 6.8 and 12.7 WP a week.
+
+| Level | Places used | Saved a week | Of all the company makes | The last tier pays for itself in |
+|---|---|---|---|---|
+| 6 | 1 of 1 | 2.4 WP | 7% | 1 week |
+| 11 | 2 of 2 | 8.0 WP | 5% | 1 week |
+| 16 | 3 of 3 | 18.3 WP | 4% | 2 weeks |
+| 21 | 4 of 4 | 45.8 WP | 3.5% | 2 weeks |
+
+A new place for a worker at tier 2 pays for itself in about one week as well, so the usual price fits. The table itself doesn't know the room yet: for C25, [balancer-todo.md](../balancer-todo.md).
+
+
 ## Still to make
 
 | What | Note |
 |---|---|
 | Its place in the plan of v6 | *done, 1 January 2027:* a module of its own, [Vacation.md](v6-modules/Vacation.md) |
-| Balance | on paper: price of the building, its tiers and *Thralls Welcome*; Prestige held |
 | Its events (4164) | all written, in E-0553's final list: built 1, random 4, somebody on vacation 3, tier-ups 6 (4199; they lean on nothing that stands in only one of a tier's two rooms). Pictures wait for Codex |
 | Concepts, one sentence a tier | names final (4196); the rooms and every small picture accepted (4201, 4203), on [one page](https://claude.ai/artifact/EAo2ozTpyQHQv4H6rXjfzx); drawn from 6 January 2027: E-0776 [pictures/HOWTO.md](../../experiments/E-0776-inside-the-holiday-room-and-the-mail-room-their-screens-as-a/pictures/HOWTO.md) (v6-todo B61) |
 | Pictures | the room at tiers 1 to 4, its two woodcuts, its icon (v6-todo B61) |
-| Its short text, and what the upgrade says | with the concepts |
