@@ -61,16 +61,6 @@ Short|quarry|Fits in the low tunnels.|damage −5%''')
 g('Mark','''
 Sharp-eyed|range|Sees the target better than anybody.|critical hits +5%
 Scarred|train|Every scar is a lesson.|nothing''')
-g('People','''
-Northern human|brew|Grew up on mead.|nothing
-Western human|armory|Comes from a land of knights and castles.|nothing
-Eastern human|scribe|Learned fine brushwork early.|nothing
-Southern human|dock|Grew up by the sea.|nothing
-Wolfkin|hunter|Follows a trail by its smell.|DEX +1, INT −1
-Catfolk|envoy|Charms everybody they meet.|CHA +1, CON −1
-Elf|library|Reads the oldest books without help.|INT +1, STR −1
-Dragonkin|smithy|At home beside a fire.|CON +1, DEX −1
-Orc|arena|Loves a good fight.|STR +1, CHA −1''')
 g('Background','''
 Soldier|guard|Stood guard for years.
 Officer|obey|Used to being obeyed.
@@ -110,32 +100,5 @@ Official|scribe|Has filled in every form there is.
 Courtier|parlor|This is their trade.
 Entertainer|pens|Teaches the animals tricks.
 Artist|studio|This is their trade.''')
-g('Fighting style','''
-Two-handed heavy|wood|Swings an axe like nobody else.
-Two-handed graceful|studio|Every stroke is beautiful.
-Polearm|guard|Stands watch with a spear.
-Weapon and shield|armory|Keeps both in perfect order.
-Dual wield|whip|A whip in each hand.
-Single weapon|arena|Fights a clean duel.
-Unarmed|train|Can teach anybody, anywhere.
-Natural weapons|hunter|Hunts with teeth and claws.
-Beast form|pens|Speaks the animals’ language.
-Bow|range|This is their weapon.
-Crossbow|wood|Builds their own.
-Throwing|parlor|Never loses at darts.
-Firearm|quarry|Knows how to use powder.
-Fire|smithy|Keeps the forge hot.
-Frost|cook|Keeps the food fresh.
-Lightning|dock|Calls the weather.
-Dark|museum|Likes old bones and cursed things.
-Elemental|mage|Knows a little of every element.
-Blood|torture|Knows how much a body can take.
-Fae|garden|Flowers open when they walk by.
-Holy|shrine|This is their calling.
-Nature|farm|Makes the crops grow.
-Faith|obey|Preaches until people listen.
-Draconic|guild|When they speak, the hall is silent.
-Animal companion|pasture|Brings a good herding animal.
-Unorthodox|brew|Brews from whatever is at hand.''')
-NONE = [('Orientation','Straight, Bisexual, Gay, Asexual','Who somebody loves shouldn’t make them better at a job.'),('The avatar','Your own merc','Has +2 Morale already, and gets the bonuses of all their other traits.')]
-STYLES = {'Melee':'Two-handed heavy,Two-handed graceful,Polearm,Weapon and shield,Dual wield,Single weapon,Unarmed,Natural weapons,Beast form,Unorthodox','Ranged':'Bow,Crossbow,Throwing,Firearm,Unorthodox','Magic':'Fire,Frost,Lightning,Dark,Elemental,Blood,Unorthodox','Spirit':'Fae,Holy,Nature,Faith,Draconic,Animal companion,Unorthodox'}
+NONE = [('Race','Northern, Western, Eastern and Southern human, wolfkin, catfolk, elf, dragonkin, orc','Your call.'),('Fighting style','All 26, such as Polearm, Bow, Fire, Holy','Your call.'),('Orientation','Straight, Bisexual, Gay, Asexual','Who somebody loves shouldn’t make them better at a job.'),('The avatar','Your own merc','Has +2 Morale already, and gets the bonuses of all their other traits.')]
+FIGHT = ['Melee','Ranged','Magic','Spirit']

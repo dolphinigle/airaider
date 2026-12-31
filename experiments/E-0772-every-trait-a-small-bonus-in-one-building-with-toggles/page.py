@@ -11,7 +11,7 @@ def row(b):
 rows=''.join(f'<h3>{c}</h3>'+''.join(row(b) for b in ks.split()) for c,ks in CAT)
 share=lambda g_,t:S['have'].get(f'{g_}|{t.split(",")[0]}',0)
 groups=''
-note={'Background':'Everybody has exactly one. Today a background does nothing.','Fighting style':'One for each fighting skill, so half of all people have none. Today a style does nothing.','Personality':'Everybody has one to three.','Mood':'Three people in ten have one.','Body':'Three people in ten have one or more, and two in five are tall or short.','Mark':'Two people in five have one.','People':'Everybody has exactly one.'}
+note={'Background':'Everybody has exactly one. Today a background does nothing.','Personality':'Everybody has one to three.','Mood':'Three people in ten have one.','Body':'Three people in ten have one or more, and two in five are tall or short.','Mark':'Two people in five have one.'}
 for g_ in dict.fromkeys(t[0] for t in T):
     X=[t for t in T if t[0]==g_]; now=any(t[4] for t in X)
     groups+=f'<h3>{g_} ({len(X)})</h3><p>{note[g_]}</p><table class=stack><thead><tr><th>Trait<th>+10% work in<th>Why{"<th>What it does today" if now else ""}<th>People who have it</thead><tbody>'+''.join(f'<tr><td><b>{e(t[1])}</b><td>{e(B[t[2]][0])}<td>{e(t[3])}{"<td>"+e(t[4]) if now else ""}<td>{pc(share(*t[:2]))}' for t in X)+'</table>'
@@ -35,7 +35,7 @@ table{{width:100%;border-collapse:collapse}}th{{text-align:start;font-size:14px;
 <header><h1>Every trait helps in one building</h1><p>First suggestion: a trait gives its owner +10% on their own work in one building that fits it. A Quiet merc works better in the Reading Room. Several fitting traits add up. It works for mercs and thralls alike.</p>
 <div class=k><div><b>{len(T)}</b>traits with a bonus</div><div><b>32 of 32</b>buildings covered, by {min(K)} to {max(K)} traits each</div><div><b>{S["somewhere"]*100:.0f}%</b>of people have a bonus in a building they have the skill for</div><div><b>+{A["avg"]:.1f}%</b>work on average, if you never look at it</div></div></header>
 <main><h2>The buildings with toggles, and who works better there</h2>
-<p class=key><span class=c>Filled</span> is who they are: personality, mood, body, mark. <span>Outlined</span> is their people, background or fighting style. The bar shows how many of the people who have the skill for the building also have a bonus there.</p>
+<p class=key><span class=c>Filled</span> is who they are: personality, mood, body, mark. <span>Outlined</span> is their background, what they were before. The bar shows how many of the people who have the skill for the building also have a bonus there.</p>
 {rows}
 <p style="margin-top:18px">The Thrall Exercise Yard is the 33rd building with toggles. I left it out, as you did for the relics.</p>
 <h2>What it does to the balance</h2>

@@ -2,7 +2,7 @@
 import random, re, json, sys, collections, os
 from traits import *
 H=os.path.dirname(os.path.abspath(__file__)); R=random.Random(7); N=int(sys.argv[1]) if len(sys.argv)>1 else 200000
-W='Nature Athletics Mining Cooking Crafting Tailoring Survival Artistry Negotiation Leadership Intimidation Lore Smithing Roguery Doctor Alchemy'.split()+['Animal Handling']; C=list(STYLES)
+W='Nature Athletics Mining Cooking Crafting Tailoring Survival Artistry Negotiation Leadership Intimidation Lore Smithing Roguery Doctor Alchemy'.split()+['Animal Handling']; C=FIGHT
 MIN={**{s:2 for s in 'Artistry Leadership Lore Smithing Roguery Doctor Magic Spirit'.split()},'Animal Handling':2,'Alchemy':3}
 BG={}
 for l in open(H+'/../../docs/design/backgrounds.md'):
@@ -19,17 +19,12 @@ def person():
     top=max(S.values()); near=[s for s in sorted(S,key=lambda s:(-S[s],R.random())) if S[s]>=top-1][:3]; fit={b:len(set(v)&set(near)) for b,v in BG.items()}
     if R.random()<.1: bg=R.choice([b for b in BG if not fit[b]])
     else: bg=pick([(b,4 if k>1 else 1) for b,k in fit.items() if k])
-    P=[('Background',bg),('People',race:=R.choice(group('People')))]
+    P=[('Background',bg)]
     P+=[('Personality',R.choice(p)) for p in R.sample(PAIRS,pick([(1,25),(2,50),(3,25)]))]
     P+=[('Body',R.choice(p)) for p in R.sample(BODY,pick([(0,70),(1,25),(2,4),(3,1)]))]
     if (h:=R.random())<.4: P.append(('Body','Tall' if h<.2 else 'Short'))
     if R.random()<.4: P.append(('Mark',R.choice(group('Mark'))))
     if R.random()<.3: P.append(('Mood',R.choice(group('Mood'))))
-    for s in S:
-        if s in C:
-            L=STYLES[s].split(',')
-            if s=='Melee': L.remove('Beast form' if race in ('Wolfkin','Catfolk','Dragonkin') else 'Natural weapons')
-            P.append(('Fighting style',R.choice(L)))
     return S,P
 hits=collections.defaultdict(list); usable=[]; total=[]; noBG=collections.defaultdict(list); have=collections.Counter()
 for _ in range(N):
