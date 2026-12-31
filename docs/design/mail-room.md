@@ -6,7 +6,7 @@
 
 ## The rule
 
-- **Names** *(Claude's)***:** Mail Room (tiers 1 to 3), Post Office (tiers 4 to 6). A mail theme is the designer's. The names between, the rooms and every small picture are *proposed* on [one page](https://claude.ai/artifact/EAo2ozTpyQHQv4H6rXjfzx) (4191; v6-todo B61).
+- **Names:** final (4196), by tier: Mail Room, Trusty Mail Room, Swift Mail Room, Post Office, Royal Post Office, Magic Post Office. A mail theme is the designer's. The rooms and every small picture are *proposed* on [one page](https://claude.ai/artifact/EAo2ozTpyQHQv4H6rXjfzx) (4191; v6-todo B61).
 - **It keeps track of 10 retired mercs at tier 1, 20 at tier 2, 30 at tier 3, 100 at tier 4.**
 - **Only mercs with 16 weeks in the company can retire;** anybody else is dismissed, for good. **The weeks count as a merc only** (the designer, 4190): from the day they joined, or for a captive from the day they became a merc.
 - **Retiring takes the week: they leave at End week, not at once** (the designer, 4157). Until then they keep their job, bed and relic, as with a dismissal *(Claude's)*.
@@ -42,7 +42,7 @@
 |---|---|
 | Its place in the plan of v6 | folder 1, in 2.0: the building (Fort), retire, call back, cut contact (Units), pairs kept (Relations), the mood and the first Morale (Needs), who counts as new (Events), the first date and the return (Records), the screen, the two buttons, the "They're back!" moment (Views) |
 | Balance | on paper: price of the building and its tiers, cheap at tier 1; Prestige held; what tiers 5 and 6 give, with FT-072 |
-| Its events (4164) | written: built 1, random 4. **Its six tier-ups wait for the names and the look of tiers 2 to 4** (folder 2). Letters and visits of the retired: probably one for each home, once the list of homes stands |
+| Its events (4164) | written: built 1, random 4. **Its six tier-ups can be written: the names are final (4196), the look of each tier is proposed in E-0776 `pictures/names.txt`** (folder 2). Letters and visits of the retired: probably one for each home, once the list of homes stands |
 | Concepts, one sentence a tier | proposed on the page above; after the yes into E-0648 `tiers.txt` |
 | Pictures | planned, waits for the designer: E-0776 [pictures/HOWTO.md](../../experiments/E-0776-inside-the-holiday-room-and-the-mail-room-their-screens-as-a/pictures/HOWTO.md) (v6-todo B61) |
 | Texts | the epilogues (B60); what the building is; what a merc says when they retire and when they come back |

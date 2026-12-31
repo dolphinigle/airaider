@@ -6,7 +6,7 @@
 
 ## The rule
 
-- **Names:** Holiday Room (tiers 1 to 3), Suite (tiers 4 to 6; so *Royal Suite* at tier 5). Upgrade: **Thralls Welcome.**
+- **Names:** final (4196), by tier: Holiday Room, Restful Holiday Room, Splendid Holiday Room, Suite, Royal Suite, Enchanted Suite. Upgrade: **Thralls Welcome.**
 - **Tiers 1 to 5 give one vacation slot each, so 5 at most** (4195). 4 at release, the fifth with tier 5 (FT-072).
 - **Tier 6 gives no slot: idle mercs who are not on vacation use 25% less** (4195). *(Claude's:* mercs only, as the designer said it, so idle thralls use what they use today; of every need; a factor of its own like the 90%, and Morale as with it. *Test:* an idle merc on Normal: 1.00 × 0.75 × 0.75 = 0.56 of a good.)
 - **A slot holds one merc or two thralls** (a thrall takes half, as with manpower).
@@ -42,7 +42,7 @@
 |---|---|
 | Its place in the plan of v6 | folder 1, in 2.0: the building and its upgrade (Fort), who is idle and who has a slot (Work), use, Defiance and Morale (Needs), no XP (Units), the room's screen and the icon (Views) |
 | Balance | on paper: price of the building, its tiers and *Thralls Welcome*; Prestige held |
-| Its events (4164) | written: built 1, random 4, somebody on vacation 3. **Its six tier-ups wait for the names and the look of tiers 2 to 4** (one is written, folder 2) |
-| Concepts, one sentence a tier | *proposed, waits for the designer:* names, rooms and every small picture on [one page](https://claude.ai/artifact/EAo2ozTpyQHQv4H6rXjfzx); how they will be drawn: E-0776 [pictures/HOWTO.md](../../experiments/E-0776-inside-the-holiday-room-and-the-mail-room-their-screens-as-a/pictures/HOWTO.md) (v6-todo B61) |
+| Its events (4164) | written: built 1, random 4, somebody on vacation 3. **Its six tier-ups can be written: the names are final (4196), the look of each tier is proposed in E-0776 `pictures/names.txt`** (one is written, folder 2) |
+| Concepts, one sentence a tier | names final (4196); *proposed, waits for the designer:* rooms and every small picture on [one page](https://claude.ai/artifact/EAo2ozTpyQHQv4H6rXjfzx); how they will be drawn: E-0776 [pictures/HOWTO.md](../../experiments/E-0776-inside-the-holiday-room-and-the-mail-room-their-screens-as-a/pictures/HOWTO.md) (v6-todo B61) |
 | Pictures | the room at tiers 1 to 4, its two woodcuts, its icon (v6-todo B61) |
 | Its short text, and what the upgrade says | with the concepts |
