@@ -26,6 +26,10 @@ Pilot first: a few of the real run, then the bulk. The designer wants no mistake
 
 A row lives in four tables with the same id: `table/`, `splash/`, `sprite/`, `art/` (one file a faction). Change all four, or let `redo.py` write rows again (it did so for the insects, beasts, skeletons and the slavers' captives; ids in `rewritten.json`). An id in `drawn/` is locked to its picture.
 
+## The sheets are only in Google Drive (since 31 December 2026)
+
+To mend or redraw one, fetch it first: `python3 tools/art-archive/cold.py restore <set> --to <new folder> --only sheet/<id>.png`, from `v6-enemies-png-mended-2-2026-12`, else `v6-enemies-png-mended-2026-12`, else `v6-enemies-png`, and put it in `airaider-enemies-v6/sheet`. `drawn/` says what is drawn, not the folder; `enemy2-rest/sheet.json`, the list `twenty.py draw` and `sheet_api.py` go by, was emptied (the old one: `sheet-drawn-2026-12-28.json`), else they would draw 2,480 finished sheets again.
+
 ## Pausing at a Codex percentage (2026-12-27)
 
 The designer: "once we reach 10%, pause the sprite generation btw. we are at 27% right now". `python3 -B pause_at.py 10` runs beside the sheets: every minute it asks Codex itself what is left (`codexleft.py`, no model call), and at 10% it lets the sheets in hand finish, keeps them and ends the run. **Paused at 00:10 on 2026-12-28, at 13%** (the designer: "13% now. i think you can pause the enemy sprite generation"), with `pause_at.py 100`, which pauses at once: 2,045 sheets in `enemy2-rest/out`, almost all of versions a and b; about 2,460 left, 26 of them failures (`grep FAILED sheets.txt`; the same draw line tries them again). Go on after the limit is new (3 January 2027, 10:34) with the same draw line; it skips what is drawn. Measured: 37% to 27% took about 890 calls, so about 90 calls a percent, not 170.
