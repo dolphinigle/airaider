@@ -95,7 +95,7 @@ The check runs over the result of 1 to 3. *Mercenary company* replaces nothing t
 | Small news → `records/news.jsonl` | Records | **747** | E-0553 `table/final/one.jsonl` (`slot` minor) | jsonl | `row` + `thing` → the fact that brings it | partly: which fact |
 | Epithets → `epithets/epithets.json` | Epithets | 87, with the 21 Masters 107 | only the tables of [epithets.md](epithets.md) | md | deed and "also true" to words and `about`; **conditions written by hand** | **missing** as data |
 | Goals → `records/goals.json` | Records | 54 with 179 steps, 15 families | E-0696 `paths.py` (`PATHS`, `FAM`); buttons E-0701 `mock/play/go.js` (`GO`) | py, js | "q2 b2" → keys; **conditions written by hand** | partly |
-| Decorations → `fort/decorations.json` | Fort | 157 | `assets:decorations/decorations.json` | json | gift by key; marks to the new form (B35) | ready |
+| Decorations → `fort/decorations.json` | Fort | 161 | `assets:decorations/decorations.json` | json | gift by key; marks to the new form (B35) | ready |
 | Memories, awards, comments' ranks → `records/*.json` | Records | 21; 8; one list | `v5:chronicle/index.ts` (`MEMORY_KINDS`), `events.md`, `v5:week/notes.ts` | ts, md | | ready |
 | Paper's fillers → `records/fillers.json` | Records | **709**: 404 adverts, 200 news, 105 large | `assets:newspaper/newspaper.json` | json | | ready |
 | Flags → `newgame/flags.json` | NewGame | 16 colours, 9 kinds of emblem (100), 7 of pattern (300 files) | `assets:flag/flags.json` | json | | ready |

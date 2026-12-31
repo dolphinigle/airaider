@@ -22,7 +22,7 @@ What the fort does with its captives: train their Obedience so they can be sold,
 | Field | What | Why kept |
 |---|---|---|
 | `Weeks` | whole, as fixed at the conversion | the teacher's work of that week is gone afterwards |
-| `Left` | whole weeks still to go | the penalty shrinks with it; events may move it later (v6-todo C59) |
+| `Left` | whole weeks still to go | the penalty shrinks with it; eight events move it by 4 or 8 weeks (Events part 9 `recovery`; 4108, 4110) |
 | `WorkLost`, `MoodLost` | shares at the start, after traits | a trait may change later; what they began with stays *(Claude's)* |
 
 A conversion has no table: it is a lesson of one week, its aim, place and teacher stand in Training.

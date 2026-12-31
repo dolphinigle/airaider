@@ -27,7 +27,7 @@ export function writes(D, C) {
     { path: 'base.cost.slot', value: price, cite: `${doc('prices')}: one price a tier, the key table's at the tier's middle row (a worker slot keeps its own ladder, D-1066, D-1165)` },
     { path: 'base.goldBranch.fromTier', value: 4, cite: `${doc('effectiveness')}: gold levels open in T4 only`, from: B },
     { path: 'base.goldBranch.pct', value: D.eff.goldLevelPct, cite: `${doc('effectiveness')}: a gold level (D-1023)` },
-    { path: 'base.goldBranch.gold', value: D.goldLevel.prices, cite: `${doc('effectiveness')}: the designer's prices (D-1103 points 3057, 3061)` },
+    { path: 'base.goldBranch.gold', value: D.goldLevel.prices, cite: `${doc('effectiveness')}: the designer's prices (D-1103 points 3057, 3061, 4109)` },
     { path: 'base.goldBranch.free', value: D.goldLevel.free, cite: `${doc('effectiveness')}: the levels the Lv 21 row counts: no Prestige up to here (D-1103 point 3056)` },
     { path: 'base.goldBranch.prestigeStep', value: D.goldLevel.prestigeStep, cite: `${doc('effectiveness')}: a production level past the free ones holds this much more each (D-1103 point 3057)` },
     { path: 'base.goldBranch.cap', value: D.goldLevel.cap, cite: `${doc('effectiveness')}: the most levels a building takes (D-1103 point 3061)` },

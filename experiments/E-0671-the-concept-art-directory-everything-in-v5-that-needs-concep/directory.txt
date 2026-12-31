@@ -9,7 +9,7 @@ D | Save, load and settings | Slots and autosaves; company name, AI, sound, cred
 D | Goals at the top right | Up to five active goals as seals, the step to do now under them; a card the game brings up when it is needed (pt 3014) | screens/goals-1-fort.jpg, screens/goals-2-card.jpg | Accepted (pt 3090, E-0701, FT-132); in place of v5's hint strip | common.tsx:70
 D | The Goals menu, and a goal finished | Your list at the side, the open goals beside it, scrolling; the celebration with the points for character creation | screens/goals-3-menu.jpg, screens/goals-4-finished.jpg | Accepted (pt 3090, E-0701) |
 D | The Achievement page | The 106 epithets, a point for each, in five groups; the second tab of the Goals menu, hidden until the first is earned | screens/goals-6-achievements.jpg | Accepted (pt 3730, E-0736); the clickable mock shows the other groups |
-D | The goals' drawings | A woodcut for each of the 51 goals, and the points star | screens/goals-5-drawings.jpg | Accepted (pt 3090, E-0701); each alone in goals/ |
+D | The goals' drawings | A woodcut for each of the 54 goals, and the points star | screens/goals-5-drawings.jpg | Accepted (pt 3090, E-0701); each alone in goals/ |
 
 ## The frame round every screen
 D | Top bar | Date and next event, gold, Prestige, Morale, manpower, Terror, Control, captives, warnings, End Week | screens/top-bar.jpg | Accepted (pt 2715) | shell.tsx:270

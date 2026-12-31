@@ -23,4 +23,8 @@ def captives():  # a captive is converted in one week (D-1103 point 4099, v6-tod
     for x in D['new']:
         if x['id'] in E: continue
         L.append({**b, 'id': x['id'], 'src': f"epithet/{x['thing']}|merc", 'thing': x['thing'], 'needs': f"{first}: {x['deed']}", 'when': [{**w, 'is': x['thing']} if w['t'] == 'epithet' else w for w in b['when']], 'cards': [{**c, 'new': 1} for c in x['cards']]})
+    E = {e['id']: e for e in L}
+    for i, (u, needs, effect, does) in D['recover'].items():  # events of newcomers that now change a recovery; the stories stay (D-1103 points 4106, 4108, 4110)
+        E[i].update(needs=needs, effect=effect, does=does); life = {'t': 'life', 'u': u[1], 'is': 'recovering'}; life in E[i]['when'] or E[i]['when'].append(life)
+    L += [e for e in D['events'] if e['id'] not in E]
     open(p, 'w').writelines(json.dumps(e, ensure_ascii=False) + '\n' for e in L); print('Count to Ten mended; new epithet events:', len(D['new']))

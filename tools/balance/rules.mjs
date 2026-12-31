@@ -35,7 +35,7 @@ export function checkRules(D, C, ops) {
     // R2: a merc's WP
     if (!near(r.p, (1 + 0.5 * (r.L - 1)) * (1 + EFF(r.L))) || !near(W('roster.mercWp')?.[r.L] ?? r.p, r2(r.p), 1e-2)) bad('R2', `Lv ${r.L}: the merc WP ${r2(r.p)} is not (1 + 0.5 (L - 1)) x (1 + E)`, 'INCREMENT');
   }
-  if (T.INCREMENT !== 0.5 || P(1) !== 1) bad('R2', `INCREMENT ${T.INCREMENT} or Lv 1's WP ${P(1)}`, 'INCREMENT');
+  if (T.INCREMENT !== 0.5 || BASE(1) !== 1 || !near(P(1), 1.01)) bad('R2', `INCREMENT ${T.INCREMENT} or Lv 1's WP ${P(1)}`, 'INCREMENT');
   // R8: the designer's manpower and splits
   const MAN = { 1: T.STARTERS, 6: 10, 11: 19, 16: 29, 21: 39 }; // D-1103 points 1348, 2874: the limits at the macro rows (the rows between on the smooth curve)
   for (const [L, m] of Object.entries(MAN)) if (row(+L).m !== m) bad('R8', `Lv ${L}: manpower ${row(+L).m}, the designer's ${m}`, 'MANPOWER');
@@ -64,11 +64,11 @@ export function checkRules(D, C, ops) {
   D.priceWp.forEach((x, i) => { const r = row(T.TIER_MID[i]); if (!near(x, r.progress / T.PURCHASES[i])) bad('R15', `T${i + 1}: the price ${r2(x)} is not the Lv ${r.L} progress / its purchases`, 'derive.mjs prices'); });
   D.items.tierWp.forEach((x, i) => { if (!near(x, r2(T.ITEM_WP[i] * P(T.TIER_MID[i])), 1e-2)) bad('R15', `T${i + 1}: a battle item's value ${x} is not read at Lv ${T.TIER_MID[i]}`, 'ITEM_WP'); });
   // R16, R17: the Effectiveness row and its sources
-  const EF = { 1: 0, 6: 0.1, 11: 0.5, 16: 1.15, 21: 2.5 }; // D-1103 point 1348: Lv 16 the split's sum; the macro rows (the rows between on the smooth curve)
+  const EF = { 1: 0.01, 6: 0.12, 11: 0.53, 16: 1.19, 21: 2.5 }; // D-1103 point 4105: with the traits; D-1103 point 1348: Lv 16 the split's sum; the macro rows (the rows between on the smooth curve)
   for (const [L, e] of Object.entries(EF)) if (!near(EFF(+L), e)) bad('R16', `Lv ${L}: target Effectiveness ${EFF(+L)}, the designer's ${e}`, 'EFF');
   T.TIER_PEAK.forEach((L, i) => { const want = D.eff.tierStep * Math.min(i + 1, 3); if (!near(smooth(T.STEPS, L), want)) bad('R17', `Lv ${L}: tier steps ${smooth(T.STEPS, L)}, the steps bought by the peak give ${want}`, 'STEPS'); });
   // the designer's split (D-1103 point 711: the relics' share is the unit's relic, which carries it whole; the toggles unchanged)
-  const SRC = { 11: [0.2, 0.25, 0.05, 0], 16: [0.3, 0.7, 0.15, 0], 21: [0.3, 1.35, 0.35, 0.5] }; // D-1103 point 1348: the designer's toggles 25 / 70 / 135, the relics 5 / 15 / 35 (D-1237; point 3056: 5 of the gold levels' 55 back to them), the freed points to Lv 21's gold levels
+  const SRC = { 11: [0.2, 0.25, 0.05, 0], 16: [0.3, 0.7, 0.15, 0], 21: [0.3, 1.35, 0.4, 0.4] }; // D-1103 point 4105: Lv 21's relics 40, gold levels 40 (were 35, 50); D-1103 point 1348: the designer's toggles 25 / 70 / 135, the relics 5 / 15 / 35 (D-1237; point 3056: 5 of the gold levels' 55 back to them), the freed points to Lv 21's gold levels
   for (const [L, v] of Object.entries(SRC)) if ([T.STEPS, T.TOGGLES, T.RELICS, T.GOLD_LEVELS].some((x, i) => !near(smooth(x, +L), v[i], 1e-9))) bad('R17', `Lv ${L}: the split is not the designer's ${v.join(' / ')}`, 'STEPS, TOGGLES, RELICS, GOLD_LEVELS');
   // D-1103 point 1189 ("the 15% addition is only added for T4 in the core balancing table -- subtract it from the "repeatable upgrade"
   // contribution"): a Prestige building's split beside it, the unique bonus's half (P.prestige.bonusEff / 2) at Lv 21 only, out of its gold levels
@@ -88,13 +88,13 @@ export function checkRules(D, C, ops) {
       for (const [d, has] of [['production', b => PROD.has(b)], ['Prestige', b => PRES.includes(b)]]) { const x = ts.filter(t => has(t.building)); if (x.length > 1) bad('R127', `${g} is the toggle good of ${x.length} ${d} buildings (${x.map(t => `${t.building} T${t.tier}`).join(', ')})`, 'the toggles\' goods'); }
       if (ts.length > 2) bad('R127', `${g} is in ${ts.length} toggles (${ts.map(t => `${t.building} T${t.tier}`).join(', ')})`, 'the toggles\' goods'); } }
   // R20: gold levels
-  if (smooth(T.GOLD_LEVELS, 16) !== 0 || T.GOLD_LEVEL_PCT !== 0.1 || T.GOLD_LEVEL_GROWTH !== 2 || !eqJ(T.GOLD_LEVEL_GOLD, [200, 400, 600, 800, 1000, 2000]) || T.GOLD_LEVEL_PRESTIGE !== 20 || T.GOLD_LEVEL_CAP !== 30 || !near(T.GOLD_LEVELS[21], 5 * T.GOLD_LEVEL_PCT) || W('base.goldBranch.fromTier') !== 4) bad('R20', 'gold levels: T4 only, +10% each, the designer\'s prices, 50% by Lv 21, 30 at most (D-1103 points 3056, 3061)', 'GOLD_LEVELS');
+  if (smooth(T.GOLD_LEVELS, 16) !== 0 || T.GOLD_LEVEL_PCT !== 0.1 || T.GOLD_LEVEL_GROWTH !== 2 || !eqJ(T.GOLD_LEVEL_GOLD, [300, 600, 900, 1200, 2000]) || T.GOLD_LEVEL_PRESTIGE !== 20 || T.GOLD_LEVEL_CAP !== 30 || !near(T.GOLD_LEVELS[21], 4 * T.GOLD_LEVEL_PCT) || W('base.goldBranch.fromTier') !== 4) bad('R20', 'gold levels: T4 only, +10% each, the designer\'s prices, 40% by Lv 21, 30 at most (D-1103 points 3061, 4105, 4109)', 'GOLD_LEVELS');
   // D-1103 points 3034, 3061: T4's gold pays the row's gold levels by Lv 21; on the way some may wait for gold
   { const w = D.walks[4].at(-1); if (w.levelWait > 1) bad('R20', `Lv ${w.L}: ${Math.round(w.levelWait)} gold of the row's gold levels unpaid`, 'GOLD_LEVEL_SHARE'); }
   // D-1103 point 1189: a Prestige building's gold levels (less its unique bonus's half) are T4 only too, and never under 0
   if (presBonus(16, HALF) !== 0 || LEVELS.some(L => smooth(T.GOLD_LEVELS, L) - presBonus(L, HALF) < -1e-9)) bad('R20', `a Prestige building's gold levels: T4 only, ${r2(T.GOLD_LEVELS[T.MAX_LEVEL] - HALF)} by Lv ${T.MAX_LEVEL} (the unique bonus's ${HALF} out of the ${T.GOLD_LEVELS[T.MAX_LEVEL]})`, 'GOLD_LEVELS, P.prestige.bonusEff');
-  // R21: the split has no trait source
-  for (const s of D.eff.split) if (Object.keys(s).some(k => /trait/i.test(k))) bad('R21', `Lv ${s.L}: a trait in the split`, 'derive.mjs');
+  // R21 (D-1103 point 4105): the traits' share is the designer's 1 / 2 / 3 / 4 / 5%
+  for (const [L, v] of Object.entries({ 1: 0.01, 6: 0.02, 11: 0.03, 16: 0.04, 21: 0.05 })) if (!near(smooth(T.TRAITS, +L), v, 1e-9)) bad('R21', `Lv ${L}: the traits' share is ${smooth(T.TRAITS, +L)}, the designer's ${v}`, 'TRAITS');
   // R22: 4★ workers carry skill = level to Lv 16-17; Lv 21 needs 5★
   { const cap = st => (st >= 5 ? T.MAX_LEVEL : C.P.roster.starCap.perStar * st + C.P.roster.starCap.plus); if (!(cap(4) >= 16 && cap(4) < 21 && cap(5) >= 21)) bad('R22', `a 4★ skill caps at ${cap(4)}, a 5★ at ${cap(5)}`, 'roster.starCap'); }
   // R23: Lv 1 no progression, eased at Lv 2

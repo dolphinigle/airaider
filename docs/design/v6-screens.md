@@ -130,7 +130,7 @@ Every row of Views has its entry here, but "A unit's card", which is a piece of 
 | Goods | 121; at most 12 in one building (Tailor) | v5 `data/balance.json` |
 | Recipes | 142 | the same |
 | Battle items | 22 | v5 `data/battleItems.ts` |
-| Decorations | 157 | assets `v6/decorations` |
+| Decorations | 161 | assets `v6/decorations` |
 | Goals; achievements | 54; 107 | [goals.md](goals.md); [epithets.md](epithets.md) |
 | Relics, finds waiting, items | no limit in the rules | [Relics](v6-modules/Relics.md), [Finds](v6-modules/Finds.md), [Items](v6-modules/Items.md) |
 | Weeks behind | 160 (ten years) | [v6-build.md](v6-build.md) section 1; (2001) |
@@ -219,7 +219,7 @@ Every row of Views has its entry here, but "A unit's card", which is a piece of 
 - **Reads:** what it makes, who can work there. **Sends:** nothing; Look inside, Later.
 
 **Decorate** · step 7 · `screens/build-4-decorate` · [The Build layer and Decorate](concept-art.md#the-build-layer-and-decorate-notes-for-the-v6-implementor); [decorations.md](decorations.md)
-- **Reads:** free and taken slots of both kinds; the chest by kind, how many of each are left, which fit a wall; the stairs. **Sends:** `PutUp`, `TakeDown`, `Flip`, `MoveStair`. **Full:** 157 decorations, 34 a page.
+- **Reads:** free and taken slots of both kinds; the chest by kind, how many of each are left, which fit a wall; the stairs. **Sends:** `PutUp`, `TakeDown`, `Flip`, `MoveStair`. **Full:** 161 decorations, 34 a page.
 
 **Jobs layer** · step 3 · `screens/jobs-layer-1` · [The Jobs layer over the fort](concept-art.md#the-jobs-layer-over-the-fort-notes-for-the-v6-implementor)
 - **Reads:** a `BuildingPlate` a room: tier, its one number, red or not; its workers and free places. A room pressed: its people, goods, who could work there. **Sends:** `GiveJob`, `TakeOffJob`; opens the Jobs screen. **Full:** 53 plates, up to five people on each.
@@ -332,10 +332,10 @@ Every row of Views has its entry here, but "A unit's card", which is a piece of 
 
 ### People
 
-**Roster** · step 3 · `roster-guide/01-painted` to `roster-guide/10-away-and-busy` · [The Roster](concept-art.md#the-roster-notes-for-the-v6-implementor)
+**Roster** · step 3 · `roster-guide/01-painted` to `roster-guide/10-away-and-busy` · [The Roster](concept-art.md#the-roster-notes-for-the-v6-implementor); converting: `converting-guide/`, [Converting a captive](concept-art.md#converting-a-captive-notes-for-the-v6-implementor)
 - **Reads:** a `UnitRow` for everybody: number sorted by, workplace, attributes, skills with cap, traits, Morale or Terror, relic, hurt, stamp with reason and weeks; the highlighted one's own values and bonuses. **Sends:** nothing. **Full:** 50 rows, ten in sight.
 
-**A unit's page** · step 3; thrall and captive 4 · `merc/unit-page-1-merc`, `merc/unit-page-3-thrall`, `merc/unit-page-5-captive` · [A unit's own page](concept-art.md#a-units-own-page-notes-for-the-v6-implementor-ft-124)
+**A unit's page** · step 3; thrall and captive 4 · `merc/unit-page-1-merc`, `merc/unit-page-3-thrall`, `merc/unit-page-5-captive` · [A unit's own page](concept-art.md#a-units-own-page-notes-for-the-v6-implementor-ft-124); converting: `converting-guide/`, [Converting a captive](concept-art.md#converting-a-captive-notes-for-the-v6-implementor)
 - **Reads:** all of one person; what makes their Morale; what the next level needs; while recovering, the weeks left and what is lost (`RecoveryOf`); for a captive price, Obedience, who asks for them; each button or why not.
 - **Sends:** `Dismiss`, `LetGo`, `Stay`, `SendToPens`, `MakeThrall`, `WinOver`, `SellCaptive`, `TakeOffRelic`; `ShowEpithet`; `ChooseLoveInterest`, `Propose`, `ForgetLoveInterest` (section 6). **Moves:** greets, then idles. **Full:** 50 faces in the strip.
 
@@ -344,10 +344,10 @@ Every row of Views has its entry here, but "A unit's card", which is a piece of 
 - **Sends:** `Rename`, `SetTitle`, `SetArchetypes`, `SetDisposition`, `SetWords`, `SetBody`, `SetHeight`, `SetBackgroundShown`, `SetVoice`, `SetSounds`, `ShowEpithet`, `ShowNewestEpithet`, `SetTryForAChild`; `AskLook`, `AskPoses`, `AskPose`, `AskSplash`, `AskSheet`, `AskVoice`, `KeepLook`, `DropLook`, `WearLook`, `Drop`. `Answer` comes from the session, never from a button.
 - **Moves:** the figure plays the pose it speaks of. **Full:** 377 voices, 385 sounds: by category and page.
 
-**Teaching** · step 4 · `teaching-guide/01-painted` to `teaching-guide/09-few-people` · [The teaching screen](concept-art.md#the-teaching-screen-notes-for-the-v6-implementor)
+**Teaching** · step 4 · `teaching-guide/01-painted` to `teaching-guide/09-few-people` · [The teaching screen](concept-art.md#the-teaching-screen-notes-for-the-v6-implementor); converting: `converting-guide/`, [Converting a captive](concept-art.md#converting-a-captive-notes-for-the-v6-implementor)
 - **Reads:** a row each with "8 ▸ 11" per skill or why not; for the picked pupil the teachers with weeks and goal, for a captive the weeks to recover and what is lost at first, with the reasons (`Forecast`); four places; what it costs. **Sends:** `Teach`, `ChangeTeacher`, `ChangeTarget`, `StopLesson`, `MakeThrall`, `WinOver`. **Full:** 50 and the captives; the best lesson of everybody is needed on opening: a background answer if it takes over 16 ms *(Claude's)*.
 
-**Captive list** · step 4; requests 6 · `captives-guide/01-list` to `captives-guide/09-sold-stamped` · [The captive list](concept-art.md#the-captive-list-notes-for-the-v6-implementor)
+**Captive list** · step 4; requests 6 · `captives-guide/01-list` to `captives-guide/09-sold-stamped` · [The captive list](concept-art.md#the-captive-list-notes-for-the-v6-implementor); converting: `converting-guide/`, [Converting a captive](concept-art.md#converting-a-captive-notes-for-the-v6-implementor)
 - **Reads:** a row each: state, training, weeks, price, the better buyer; pens; the requests; who leaves; a runaway with its weeks. **Sends:** `SellCaptive`, `HandOver`, `Keep`, `AimAt`, `SetMark`, `TrainFirst`, `LetGo`, `Stay`; Make a thrall leads to teaching. **Full:** recycled.
 
 **Morale; Terror** · step 3; 4 · `screens/mood-1-morale`, `screens/mood-3-morale-tier-vi`; `screens/mood-2-terror`, `screens/mood-4-terror-tier-vi` · [Morale and Terror](concept-art.md#morale-and-terror-2-notes-for-the-v6-implementor-ft-131)
@@ -379,7 +379,7 @@ Every row of Views has its entry here, but "A unit's card", which is a piece of 
 - **Reads:** held, change, who earns it, in use by which building, free; a row a tier with its steps, prizes, week reached. **Sends:** nothing. **Full:** 105 steps in 20 tiers, the paintings from the loader.
 - `prestige/menu-5-ai-painting` is for after Early Access (3713).
 
-**Goals: list, card, finished** · step 6 the rules, 7 the screens · `screens/goals-1-fort`, `screens/goals-2-card`, `screens/goals-3-menu`, `screens/goals-4-finished`, `screens/goals-5-drawings` · [The goals](concept-art.md#the-goals-4-and-52-small-drawings-notes-for-the-v6-implementor-ft-132)
+**Goals: list, card, finished** · step 6 the rules, 7 the screens · `screens/goals-1-fort`, `screens/goals-2-card`, `screens/goals-3-menu`, `screens/goals-4-finished`, `screens/goals-5-drawings` · [The goals](concept-art.md#the-goals-4-and-55-small-drawings-notes-for-the-v6-implementor-ft-132)
 - **Reads:** the up to five, the other open ones, steps done and to do, where each leads, points; what a finished one opens. **Sends:** `FollowGoal`, `DropGoal`. **Moves:** falling paper. **Full:** the open cards scroll.
 
 **Achievements** · step 7 · `screens/goals-6-achievements` · [The achievements](concept-art.md#the-achievements-1-notes-for-the-v6-implementor)

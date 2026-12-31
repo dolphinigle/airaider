@@ -47,7 +47,7 @@ This page lists and points. The rules that the pictures settle live in one home 
 | **Screens: battle items (1), the Arsenal (1), the squad screen redone** | `screens/quest-5-battle-items.jpg`, `screens/building-19-arsenal.jpg`, `screens/quest-2-assignment.jpg` | pt 2993 (pts 2969 to 2971, 2975, 2980, 2981, 2983, 2985) | [E-0697](../../experiments/E-0697-battle-items-for-v6-giving-one-to-a-merc-and-the-arsenal-as-/README.md) | [Battle items](https://claude.ai/artifact/8XtoJai3Ap2Re8HfzQHnzv) |
 | **Screens: filling a side quest (1)** | `screens/quest-6-side-quest.jpg` | pt 3024 (pts 3012, 3019) | [E-0698](../../experiments/E-0698-filling-a-side-quest-for-v6-the-window-on-the-quest-board-as/README.md) | [Side quest window](https://claude.ai/artifact/GJqYudYsd9JCgVcAEsZsYt): Painted, and the working mock |
 | **Screens: the quest moments (4)**: a merc goes down, a check fails (the prize lost; somebody hurt), quest complete | `screens/midquest-8..11-*.jpg` | pt 3045 | [E-0699](../../experiments/E-0699-quest-moments-for-v6-a-merc-goes-down-a-failed-check-quest-c/README.md) | [Quest moments](https://claude.ai/artifact/85rTvtJzfbNP68pqHu8ZdW) |
-| **Screens: the goals (4)**: active on the fort, a goal's card, the Goals menu, a goal finished; **a woodcut for each of the 51 goals and the points star** | `screens/goals-1..4-*.jpg`; `goals/*.webp` (52), all on one sheet `screens/goals-5-drawings.jpg` | pt 3090 (pts 3069, 3074, 3077, 3082, 3085, 3088) | [E-0701](../../experiments/E-0701-the-goals-screens-for-v6-the-active-goals-on-the-fort-a-card/README.md) round 7 | [The goals on screen](https://claude.ai/artifact/5d5bYCfiw9egtYtvByG2Fv): the paintings, and the working mock |
+| **Screens: the goals (4)**: active on the fort, a goal's card, the Goals menu, a goal finished; **a woodcut for each of the 54 goals and the points star** | `screens/goals-1..4-*.jpg`; `goals/*.webp` (55; Changing sides, One of us and Thrall recovery: pt 4114), all on one sheet `screens/goals-5-drawings.jpg` | pt 3090 (pts 3069, 3074, 3077, 3082, 3085, 3088) | [E-0701](../../experiments/E-0701-the-goals-screens-for-v6-the-active-goals-on-the-fort-a-card/README.md) round 7 | [The goals on screen](https://claude.ai/artifact/5d5bYCfiw9egtYtvByG2Fv): the paintings, and the working mock |
 | The relic page: a relic picked, a person picked | `relics/relic-page-1-relic-picked.jpg`, `relics/relic-page-2-person-picked.jpg` (2) | pt 2351 (pts 2335, 2338, 2346, 2349) | [E-0657](../../experiments/E-0657-the-relic-page-for-v6-a-playable-mock-with-ninety-sample-sub/README.md) round 4 | [The relic page](https://claude.ai/artifact/F5X9HyMfoxHbC2zyoRnpYF): Pictures, and the playable mock |
 | The lootbox: the list in the Warehouse (1), the opening (9), fifteen boxes cut out, closed and open | `lootbox/*.jpg` (10), `lootbox/boxes/` | pts 2379, 2381 (pts 2356, 2366, 2372, 2373) | [E-0647](../../experiments/E-0647-reveals-loot-chests-and-tickets-first-concept-drafts/README.md) rounds 2 to 4 | [Loot drafts](https://claude.ai/artifact/KFmaW5giDvY8AyfA62CZAb): Play it, and Pictures |
 | Loot on cards everywhere: found on a quest, the quest's end, any other prize (3); the small cards on the quest screens, mid-quest and the end of week (13, the old files replaced) | `loot/*.jpg` (3); `screens/quest-1..4`, `midquest-1..7`, `week-1..2` | pts 2386, 2388 (pts 2383, 2384) | [E-0661](../../experiments/E-0661-loot-on-cards-everywhere-rarity-on-the-quest-notices-a-find-/README.md) round 2 | [Loot on cards](https://claude.ai/artifact/4S1mCUvFRCeP1CSZGH8xLW) |
@@ -75,6 +75,7 @@ This page lists and points. The rules that the pictures settle live in one home 
 | **Screens: the special edition and the company chronicle (10 pictures of the mock and of a painting, the UI guide)**: the year's first screen, a 5★ and a 4★ story, a week, the small news boxes, the chronicle, the front with a raid | `special-edition-guide/*.jpg`; the front `screens/paper-5-special-edition.jpg` | pts 3440, 3494 (pts 3419 to 3492) | [E-0722](../../experiments/E-0722-the-special-edition-for-v6-the-paper-of-the-year-s-first-wee/README.md) | [The last screens](https://claude.ai/artifact/CwrTd3mJZh6bN8vhW5fDmH#special-edition) |
 | **Screens: reading old papers (2)**: a year that is over, a year still running | `screens/old-papers-1-year-over.jpg`, `old-papers-2-running-year.jpg` | pt 3540 (pts 3504 to 3533) | [E-0726](../../experiments/E-0726-the-newspaper-list-page-for-v6-where-old-papers-are-found-an/README.md), `prompts/` | [The last screens](https://claude.ai/artifact/CwrTd3mJZh6bN8vhW5fDmH#old-papers), tab Reading old papers |
 | **Screens: the captive list (8 pictures of its mock, the UI guide; no painting)** | `captives-guide/*.jpg` | pt 3459 (pts 3437, 3448, 3452, 3453, 3455) | [E-0723](../../experiments/E-0723-the-captive-list-for-v6-every-captive-on-one-screen-sold-tra/README.md) | [The captive list](https://claude.ai/artifact/CEso4sh45ypq6CHB6VDpFw): the mock |
+| **Screens: converting a captive (10 pictures of its mock, the UI guide; no painting):** the weeks to recover, the two penalties, the traits, on the teaching screen, the captive's page, the unit's page, the captive list and the Roster | `converting-guide/*.jpg` | pt 4114 (pts 4095, 4099) | [E-0773](../../experiments/E-0773-how-converting-a-captive-looks-for-v6-the-weeks-to-recover-t/README.md) | [Converting a captive](https://claude.ai/artifact/W1uLT4eiT1AqgywdUHuiQ1): the mock |
 | **Screens: AI credit (11 pictures of its mock, the UI guide; no painting)** | `ai-credit-guide/*.jpg` | pt 3476 (pts 3466, 3471) | [E-0724](../../experiments/E-0724-ai-credit-for-v6-how-much-is-left-what-it-costs-buying-and-r/README.md) | [AI credit](https://claude.ai/artifact/NxosByDH3MqXz8xj6c2gmG): the mock |
 | **Screens: the Goods page (5 pictures of its mock, the UI guide; no painting)** | `screens/goods-1..5-*.jpg` | pt 3809 (pts 3747, 3798, 3803) | [E-0742](../../experiments/E-0742-the-goods-page-for-v6-every-good-its-week-and-its-chain/README.md) | [The Goods page](https://claude.ai/artifact/CpbumEhtNkUQdZ7mR8VxAD) |
 | **Screens: a good's popup (5 pictures of its mock, the UI guide)** | `good-guide/*.jpg` | pt 3663 (pts 3653, 3655, 3658, 3660, 3661) | [E-0731](../../experiments/E-0731-the-good-s-popup-for-v6-what-a-good-does-and-its-numbers/README.md) | [A good's popup](https://claude.ai/artifact/EXhuc9FJegHpeyQ9E2k7Fj): the mock, all 121 goods, and the list of concepts and flavor texts |
@@ -292,7 +293,7 @@ Accepted (point 3024; E-0698). The working mock says what each press does: "Try 
 - *In the picture only:* names, levels and pays.
 
 
-### The goals (4, and 52 small drawings): notes for the v6 implementor (FT-132)
+### The goals (4, and 55 small drawings): notes for the v6 implementor (FT-132)
 
 ![The active goals on the fort](../img/concept-art/screens/goals-1-fort.jpg)
 ![A goal's card](../img/concept-art/screens/goals-2-card.jpg)
@@ -630,7 +631,7 @@ Playable: [The build screens](https://claude.ai/artifact/CZKV9Bf9bPEXoXrQBTaqo7)
 - **The chest holds many** (pt 2833; v5 has 48, there can be far more): two rows of 17 a page, an arrow for the next, tabs by kind (*the kinds are Claude's*: `DK` in `game.js`). A kind with fewer than ten shows them large with their names. The picked one's name stands at the panel's right end.
 - **Decorations stand in the rooms, one slot each, and in front of the walls between rooms, one each** (pts 3769, 3785), no longer anywhere along the walkways: the picture and the playable version are older than this. The rings below show the free slots of both kinds; with a wide decoration in hand only the rooms'. **The decoration in hand, or a placed one that is picked, can be flipped left/right** (pt 3794): a small button beside its name (*Claude's*), not in the picture. Everything about them: [decorations.md](decorations.md).
 - **Rings of light show the free places**, only while a decoration is in hand. Press one that stands to pick it up again. The painting shows the bust already on its place, in a bright glow: in the game the picked piece is named at the panel's right end, and the rings are calmer.
-- **Decorations are drawn in the fort's style, which is the sprites'** (pt 2833). The 48 in the playable version are v5's; the 157 real ones are in the assets repo `v6/decorations`.
+- **Decorations are drawn in the fort's style, which is the sprites'** (pt 2833). The 48 in the playable version are v5's; the 161 real ones are in the assets repo `v6/decorations`.
 
 ### The Jobs screen: notes for the v6 implementor
 
@@ -874,7 +875,7 @@ Accepted (point 3314; E-0715). **The painting is the look, the clickable mock is
 
 ### The teaching screen: notes for the v6 implementor
 
-**Changed after the pictures (points 4088 to 4099):** a captive becomes a merc or a thrall in one week, to a merc in the Training Hall, to a thrall in the Exercise Yard, one at a time in each, and only with a free bed or cell. The weeks shown for them are the weeks to recover. How that looks (weeks, the two penalties, the traits that count) is to be drawn: v6-todo A9. The same for the captive list and a unit's own page.
+**Changed after the pictures (points 4088 to 4099):** a captive becomes a merc or a thrall in one week, to a merc in the Training Hall, to a thrall in the Exercise Yard, one at a time in each, and only with a free bed or cell. The weeks shown for them are the weeks to recover. How that looks, here, on the captive list, the Roster and a unit's own page: [Converting a captive](#converting-a-captive-notes-for-the-v6-implementor).
 
 ![The teaching screen](../img/concept-art/teaching-guide/01-painted.jpg)
 
@@ -895,6 +896,22 @@ Accepted (point 3424; E-0721). **The painting is the look, the clickable mock is
 - *In the mock only:* recruits' Morale and new thralls' Terror are raised; Terror's level table is partly filled in by eye.
 
 **What becomes of a lesson is told in the week's report** (pt 3443): "The end-of-week screen (2)". The buildings' own pages (`screens/building-12`, `-16`) follow the same rule (pt 3716).
+
+### Converting a captive: notes for the v6 implementor
+
+![Teaching a captive to become a merc](../img/concept-art/converting-guide/01-teaching-to-merc.jpg)
+
+Accepted (point 4114; E-0773; the rule: [Captives.md](v6-modules/Captives.md) part 10). **The [clickable mock](https://claude.ai/artifact/W1uLT4eiT1AqgywdUHuiQ1) is both the look and how it works;** ten pictures of it: `converting-guide/`; code in [E-0773](../../experiments/E-0773-how-converting-a-captive-looks-for-v6-the-weeks-to-recover-t/README.md) `mock/` (`conv.js` the rule and the block, `conv.css`). It adds one block to four accepted screens and changes nothing else on them. The designer's wish (4095): "you should be able to see how long a conversion gonna take, the penalties, what traits affect those".
+
+*Claude's, accepted with the mock:*
+- **One block everywhere, one piece of code:** an hourglass with the weeks to recover; a bar for work and one for Morale (merc) or Terror (thrall), what is lost hatched in red with its percent beside the bar; next to each the traits that change it, in words: "Zealous 25% longer", "Lazy 50% more", "Kind 25% less". Never "▲25%": it did not say what it changes.
+- **Teaching screen, before (01, 02):** merc or thrall at the top of the card, the block, the teachers, each with the weeks the captive would need with them; the quickest is taken first. Under it: 1 week, whose work stops, "Takes a bed" or "Takes a cell". The two buttons in the captive's row show the weeks too.
+- **Cannot start:** no free bed or cell: the button says so (04). Another conversion runs in that building: "Instead of Runa" (03).
+- **The captive's page, before (05):** both ways under each other, each with its best teacher; a press opens the teaching screen.
+- **Their own page, after (06, 07):** the same block under XP and Morale or Terror, with the weeks left and what is still lost this week; "Taken prisoner" (merc) or "Recently converted" (thrall) stands in the list of what makes the Morale or Terror. Gone when they are well again.
+- **The captive list (09):** Make a thrall and Win over say the weeks to recover. **The Roster (10):** a red hourglass with the weeks left beside the XP bar.
+- **Tight:** on the fullest pages (08: injuries, relic, every mood) the traits in the block are pictures only and the Morale list scrolls.
+- *In the mock only:* the captives' levels, the teachers, who recovers.
 
 ### The captive list: notes for the v6 implementor
 

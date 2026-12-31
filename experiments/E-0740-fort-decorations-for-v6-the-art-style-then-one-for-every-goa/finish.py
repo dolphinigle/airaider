@@ -1,18 +1,19 @@
-"""After the drawing.  python3 finish.py cut | look | points [id ...] | export
+"""After the drawing.  python3 finish.py cut [sheet ...] | look | points [id ...] | export
 cut: sheets.json -> raw/all/<id>.webp.  look: Haiku holds each against its words -> look.json.  points: Haiku reads the places of the parts in game.txt -> points-all.json.
 export: assets v6/decorations/<id>.webp + decorations.json"""
 import json, os, re, shutil, subprocess, sys, epic, table as A, points as Q; from concurrent.futures import ThreadPoolExecutor as T; from PIL import Image
 SH=json.load(open('sheets.json')); R={r['id']:r for r in A.rows()}; R['star-globe']={'id':'star-globe','paint':'A globe of dark blue glass on a golden stand','parts':[('glass ball',False,'')],'motion':None}; O='raw/all/'; os.makedirs(O,exist_ok=True); base=lambda i:i.split('~')[0]
 LEG={A.slug(v[2]):k for k,v in epic.L.items()}|{'star-globe':'globe'}
 def jl(p): return json.load(open(p)) if os.path.exists(p) else {}
-def cut():
+def cut(only=None):
     def one(n):
         r=subprocess.run(['python3','cut9.py',n],capture_output=True,text=True); return n,r.returncode,(r.stdout.split('\n')[0] if not r.returncode else r.stderr.strip().split('\n')[-1])
     with T(3) as p:
-        for n,c,s in p.map(one,[n for n in SH if os.path.exists(f'raw/pics/{n}.png')]):
+        for n,c,s in p.map(one,[n for n in only or SH if os.path.exists(f'raw/pics/{n}.png')]):
             print(s if not c else f'BAD {n}: {s}')
             if not c:
                 for i,k in enumerate(SH[n]): shutil.copy(f'raw/page/img/{n}-{i+1}.webp',f'{O}{k}.webp')
+    if only: return
     for i,k in enumerate(A.DAY): shutil.copy(f'raw/page/img/day1-{i+1}.webp',f'{O}{k}.webp')
     for i,k in LEG.items():
         if k!='globe': shutil.copy(f'raw/page7/img/t-{k}.webp',f'{O}{i}.webp')
@@ -48,4 +49,4 @@ def points(only):
             J[i]=L; json.dump(J,open('points-all.json','w'),indent=0)
             if miss: print('no place for',i,miss)
     json.dump(J,open('points-all.json','w'),indent=0); print(len(J),'read')
-if __name__=='__main__': {'cut':cut,'look':look}.get(sys.argv[1],lambda:points(sys.argv[2:]))()
+if __name__=='__main__': {'cut':lambda:cut(sys.argv[2:]),'look':look}.get(sys.argv[1],lambda:points(sys.argv[2:]))()

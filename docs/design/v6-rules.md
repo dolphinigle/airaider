@@ -161,7 +161,7 @@ Every rule in which v6 differs from the v5 prototype, read and approved by the d
 
 ## Already in v5, and staying
 
-- **A production building’s gold levels cost a little Prestige from the sixth on, 30 levels at most.** *v5: The same.* (3061)
+- **A production building’s gold levels cost a little Prestige from the fifth on, 30 levels at most. The first four cost 300, 600, 900 and 1,200 gold, the fifth 2,000, then double each time.** *v5: Prestige from the sixth on; 200, 400, 600, 800, 1,000, 2,000 gold.* (3061, 4109)
 - **A Nightmare quest is never under level 20.** *v5: The same.* (3339)
 - **The Market is shut in winter, unless its Winter Stall is bought.** *v5: The same.* (1497)
 - **A quest has one piece of music from start to end.** *v5: The same.* (1837)
