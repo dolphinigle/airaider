@@ -134,4 +134,5 @@ The game itself, from the accepted screens and rules. The designer's notes that 
 | C38 | **Players share the pictures they had made; the AI paints your fort** | pt 3742; FT-095, FT-120 |
 | C50 | **Older ideas:** long-lasting world events such as a war between factions; Enemy at the Gates; foes that aim past the front merc; quest mods that set the weather; a difficulty with a rarer Market | FT-041, FT-024, FT-026, FT-032, FT-100 |
 | C54 | **The weakest computer the Steam page promises** | after the game is built (pt 4030); working figure in [v6-media.md](design/v6-media.md) |
-| C58 | **A captive becomes a merc or a thrall in one week, then recovers** (half the work and a bad mood, wearing off) | proposed, waits for the designer, before v6 is built (pt 4088; E-0771) |
+| C58 | **A captive becomes a merc or a thrall in one week, then recovers** (half the work and a bad mood, wearing off) | proposed, waits for the designer, before v6 is built (pts 4088, 4089; E-0771) |
+| C59 | **Several events that make a converted captive's recovery longer or shorter** | **REMIND the designer once C58 is accepted** (pt 4089: "pls remind me") |
