@@ -1,4 +1,5 @@
 """The end of the week on paper, drawn anew in the look of E-0667's Terror page: E-0636's made-up company, facts and comments (its sim.js, lines.js, talk() out of app.js), v6 paintings and faces, v5's pictures of goods and buildings at full size -> mock/play/week-{art,sim,lines,talk}.js; the screen itself is mock/play/week.html. Usage: week.py"""
+import webp_open   # a finished picture may be WebP only
 import base64, glob, io, json, os, re, subprocess, numpy as np
 from PIL import Image
 from scipy import ndimage as nd
@@ -11,7 +12,7 @@ al = {'elemental-magic': ('elemental', 'frost', 'fire')}; th = {'elemental-magic
 for u in cast:
     i = u['id']
     if i in who: continue
-    k = u['skill']; want = ['thrall-' + th.get(k, k)] if u['thrall'] else list(al.get(k, (k,))); L = [p for p in PT if p.startswith(u['race'] + '--') and p not in used and os.path.exists(f"{S}pics/{u['race']}/{p.split('--')[1]}.png")]; pid = next((p for w in want for p in L if p.split('--')[1].rsplit('-', 1)[0] == w), None) or next(p for p in L if ('thrall' in p) == u['thrall'])
+    k = u['skill']; want = ['thrall-' + th.get(k, k)] if u['thrall'] else list(al.get(k, (k,))); L = [p for p in PT if p.startswith(u['race'] + '--') and p not in used and any(os.path.exists(f"{S}pics/{u['race']}/{p.split('--')[1]}.{e}") for e in ('webp', 'png'))]; pid = next((p for w in want for p in L if p.split('--')[1].rsplit('-', 1)[0] == w), None) or next(p for p in L if ('thrall' in p) == u['thrall'])
     used.add(pid); who[i] = pid; sk = pid.split('--')[1]; x = ns['edge'](u['race'], sk)
     if not os.path.exists(f'{F}{pid}-f2.webp'): ns['faces'](u['race'], sk, x, pid)
     for n, s in ((1, ''), (2, '-happy')): put(f'f-{i}{s}', sq(f'{F}{pid}-f{n}.webp', 280 if n == 2 else 200, 'RGBA'))

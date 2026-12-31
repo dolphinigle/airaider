@@ -25,7 +25,7 @@
 
 | Set | How many | Pixels | On disk now | Where | Still to do | Its data |
 |---|---|---|---|---|---|---|
-| **Splash with four faces** of mercs and thralls | 6,186, and 325 new ones being made (E-0763) | 1254 × 1254, clear ground. The painting is the left three quarters, the faces a strip at the right | 5,517 as WebP, 3,737 MB | `W/airaider-splash-v6/keyed/<race-gender>/<group-n>.webp` | **705 have no WebP here:** key them. Cut each into one splash (about 940 × 1254) and four faces (about 313 × 313) | none; the four faces have a fixed order ([unit-art.md](unit-art.md) section 7) |
+| **Splash with four faces** of mercs and thralls | 6,222, and 325 new ones being made (E-0763) | 1254 × 1254, clear ground. The painting is the left three quarters, the faces a strip at the right | 6,222 as WebP, about 4,000 MB (31 December) | `W/airaider-splash-v6/keyed/<race-gender>/<group-n>.webp` | Cut each into one splash (about 940 × 1254) and four faces (about 313 × 313) | none; the four faces have a fixed order ([unit-art.md](unit-art.md) section 7) |
 | **Figures** of mercs and thralls, 14 poses a sheet | 6,227 | about 1413 × 1113 drawn, 1.32 million cut and packed | PNG, 11,378 MB | `X/E-0737-*/raw/cut2` | WebP: about 440 KB each *est.* | boxes: a JSON beside each; height, points, held things, effects: `raw/data2` (3,555 done, 18 KB each); how far the second picture of a pair moves: `raw/pairs`. To be joined to one file a person (part 6) |
 | **Enemies' splashes** | 4,608: 2,304 normal, 1,152 elite, 1,152 boss | 1254 × 1254, a few 1024 | WebP, 2,958 MB | `W/airaider-enemies-v6/splash` | nothing | none |
 | **Enemies' figures,** 7 poses a sheet | 4,608 | 1413 × 1113 on magenta; about 1.0 million cut | PNG, 10,142 MB | `W/airaider-enemies-v6/sheet`; cut poses `X/E-0744-*/raw/units/cut` | the cutting is running; then pack 7 poses on one sheet, WebP | `X/E-0744-*/raw/units/data` |
@@ -92,7 +92,7 @@ Tiers 5 and 6 have outside pieces but no rooms (C1 of [v6-todo.md](../v6-todo.md
 |---|---|---|
 | `A/merc-looks`, `A/thrall-looks` | 8,730 MB | v5's cast: 640 × 512 poses. v6's people are new (E-0737) |
 | `assets/v5` | 3,487 MB | v5's units, voices, events |
-| `W/airaider-splash-v6/pics` (17,100 MB) and `replaced`; the prompts beside the events | over 17 GB | originals and drafts |
+| `W/airaider-splash-v6/pics` (WebP since 31 December, 4,100 MB) and `replaced` (3,600 MB); the prompts beside the events | about 8 GB | originals and drafts |
 
 ## 2. How big the game becomes
 

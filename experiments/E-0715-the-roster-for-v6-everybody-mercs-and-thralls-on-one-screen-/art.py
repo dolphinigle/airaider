@@ -1,5 +1,6 @@
 """The Roster painted three ways: the attached boards (raw/ref/) and the prompts, in E-0708's way: the artist gets our people, the feel of our screens and what the page is for; the layout is its own.
 python3 art.py -> raw/ref/*.jpg, prompts/*.txt, jobs.txt; then ./draw.sh <a line of jobs.txt>"""
+import webp_open   # a finished picture may be WebP only
 import glob, json, os, re, sys; from PIL import Image, ImageDraw, ImageFont
 os.chdir(os.path.dirname(os.path.abspath(__file__))); C = '../../docs/img/concept-art/'; F = lambda n: ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', n)
 sys.path.append(glob.glob('../E-0687-*/mock')[0]); from people import M

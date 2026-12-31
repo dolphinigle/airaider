@@ -60,7 +60,7 @@ Every place in it (`x`, `y`, `w`, `h`) is a share of the picture's width and hei
 
 ## Effects
 
-`effects` is a list; each has `type` (a kind of `v5/src/web/stage/particles.js`, the 39 kinds that Godot gets), its box, `color` and `strength` (1 to 3). The effects in Godot can look better than these, the places and colours stay: [effect-points.md](effect-points.md).
+**The game reads the effects and the motion from `effects.json` beside it** (the one form of [particles.md](particles.md) section 8, made from this file by E-0744 `export.py deco`; run it again after a change here). `effects` is a list; each has `type` (a kind of `v5/src/web/stage/particles.js`, the 39 kinds that Godot gets), its box, `color` and `strength` (1 to 3). The effects in Godot can look better than these, the places and colours stay: [effect-points.md](effect-points.md).
 
 - **Kinds that glow** (`glow` in `TYPES`: flame, embers, magic, fireflies, wisps, rays, arcs ...) are added to the picture as light; the others (petals, leaves, water, smoke, steam, mist ...) lie on it. Two layers. With one layer the petals came out grey.
 - **A lamp or fire should light its room a little:** use the `flame` and `magic` boxes. *Claude's proposal.*

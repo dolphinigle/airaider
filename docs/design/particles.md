@@ -551,7 +551,7 @@ The Gate, and the Guild Hall's tiers 2 and 3, have only the player's flag, no cl
 - **What sways on a sprite is chosen strictly** (point 3921): light and soft, held at one end, nearly all of it free in the air, at least a fifth of the height (C), at most two (C); most people have none or one.
 - **Swaying cloth of the fort rooms:** `v6/fort/cloth` (E-0755 `export_cloth.py`): the room without its cloth, each piece, how each point of it moves; `cloth.json` says the wind and the order of drawing.
 - **The Port's open sky** (points 3916, 3927): `v6/fort/rooms/outside` and [land-and-sky.md](land-and-sky.md), "The Port".
-- **Files,** made by E-0744 `export.py`, never by hand: `v6/fort/rooms/effects.json`, `v6/land/effects.json` (by land and layer; `seasons` says when a mark shows: the Tundra's falls freeze in winter, blossom falls in spring only).
+- **Files,** made by E-0744 `export.py`, never by hand: `v6/quests/effects.json` (`rooms` by the picture's name; `curios`, both sexes, by the sheet's name, `before` on `<sheet>a`, `after` on `<sheet>b`), `v6/decorations/effects.json` (made from `decorations.json`, the old names turned into the new; a box may be larger than the picture), `v6/fort/rooms/effects.json`, `v6/land/effects.json` (by land and layer; `seasons` says when a mark shows: the Tundra's falls freeze in winter, blossom falls in spring only).
 - **Sprites:** the form for each of the 14 poses, and beside it the body's points, held things and trails as E-0737 writes them; the attack once a person: `{"way", "flies": {"what", "count", "together", "path"}, "sheds", "colour"}` in the words of section 3.
 - **A name the game does not know, or a place outside the picture,** is left out and written in the log; it never stops a picture from showing.
 

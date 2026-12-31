@@ -1,4 +1,5 @@
 # The twenty people of the ten pull: real v6 sprites and splashes whose skill or race fits the cover; names, numbers and lines are Claude's examples. Writes mock/people.json and copies the art
+import webp_open   # a finished picture may be WebP only
 import json, os, sys, random
 from PIL import Image
 H = os.path.dirname(os.path.abspath(__file__)); A = H + '/mock/art/'; S = H + '/raw/sheets/pub/s/'; ATH = sys.argv[1]; R = random.Random(7)

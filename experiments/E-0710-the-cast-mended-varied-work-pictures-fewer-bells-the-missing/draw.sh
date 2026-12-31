@@ -4,6 +4,7 @@
 set -uo pipefail
 cd "$(dirname "$0")"; id=$1; shift; here=$(pwd); mkdir -p "raw/pics/$(dirname "$id")" "raw/logs/$(dirname "$id")"
 [[ -f raw/pics/$id.png ]] && exit 0
+[[ -z ${FORCE:-} && -f /mnt/work/airaider/airaider-splash-v6/pics/${id/\~//}.webp ]] && { echo "$id is in the final set (WebP) already; FORCE=1 draws it anyway"; exit 0; }
 node ../../tools/art-gate.mjs . "$id" 2>&1 || exit 1   # no full draw without the full art concept table (docs/design/tables.md)
 unset OPENAI_API_KEY CODEX_API_KEY OPENAI_BASE_URL CODEX_THREAD_ID
 img=(); at="Use no reference image."

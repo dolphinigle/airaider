@@ -8,16 +8,17 @@ def todo():
     return sorted(J,key=lambda j:('/'.join(j) not in F,int(j[1].rsplit('-',1)[1]),hashlib.md5('/'.join(j).encode()).hexdigest()))
 def paused(): return set(open(D+'/paused.txt').read().split()) if os.path.exists(D+'/paused.txt') else set()   # tables on hold, read before every picture
 pic=lambda j:f'{D}/pics/{j[0]}/{j[1]}.png'
+has=lambda j:os.path.exists(pic(j)) or os.path.exists(pic(j)[:-3]+'webp')   # the final set is WebP since 31 December 2026: never draw it again
 def rows(): return [json.loads(l) for l in open(D+'/log.jsonl')] if os.path.exists(D+'/log.jsonl') else []
 def state():
-    J=todo(); R=rows(); no={tuple(r['id']) for r in R if r['what']=='refused'}; n=sum(os.path.exists(pic(j)) for j in J); ok=[r for r in R if r['what']=='ok']
-    last=[r for r in ok if r['t']>time.time()-3600]; print(f"{n} of {len(J)} drawn, {len([j for j in no if not os.path.exists(pic(j))])} refused, {len(last)} in the last hour, {sum(1 for r in R if r['what']=='limit')} limit waits, {collections.Counter(r['what'] for r in R)}; faces not cut: {sum(1 for r in ok if not r.get('key'))}; free {shutil.disk_usage(D).free>>30} GB")
+    J=todo(); R=rows(); no={tuple(r['id']) for r in R if r['what']=='refused'}; n=sum(has(j) for j in J); ok=[r for r in R if r['what']=='ok']
+    last=[r for r in ok if r['t']>time.time()-3600]; print(f"{n} of {len(J)} drawn, {len([j for j in no if not has(j)])} refused, {len(last)} in the last hour, {sum(1 for r in R if r['what']=='limit')} limit waits, {collections.Counter(r['what'] for r in R)}; faces not cut: {sum(1 for r in ok if not r.get('key'))}; free {shutil.disk_usage(D).free>>30} GB")
 if sys.argv[1:]==['state']: state(); sys.exit()
 ONE=[tuple(a.split('/')) for a in sys.argv[2:]] if sys.argv[1:2]==['one'] else []   # python3 run.py one TABLE/ID..: redraws a faulty picture beside the big run; the old one goes to redo/
 N=int(sys.argv[1]) if len(sys.argv)>1 and not ONE else 6
 if not ONE: lock=open(D+'/lock','w'); fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
 for p in ('OPENAI_API_KEY','CODEX_API_KEY','OPENAI_BASE_URL','CODEX_THREAD_ID'): os.environ.pop(p,None)   # never the paid API
-R=rows(); refused={tuple(r['id']) for r in R if r['what']=='refused'}; Q=[j for j in todo() if not os.path.exists(pic(j)) and j not in refused]; tries=collections.Counter(); mu=threading.Lock(); wait_until=[0]; bad=[0]
+R=rows(); refused={tuple(r['id']) for r in R if r['what']=='refused'}; Q=[j for j in todo() if not has(j) and j not in refused]; tries=collections.Counter(); mu=threading.Lock(); wait_until=[0]; bad=[0]
 def log(j,what,**k):
     with mu: open(D+'/log.jsonl','a').write(json.dumps(dict(id=j,what=what,t=int(time.time()),**k))+'\n'); print(time.strftime('%H:%M'),'/'.join(j),what,k.get('s',''),k.get('why',''),flush=True)
 def draw(j):

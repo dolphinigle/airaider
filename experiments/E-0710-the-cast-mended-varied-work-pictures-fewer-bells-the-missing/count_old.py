@@ -5,7 +5,7 @@ with contextlib.redirect_stdout(io.StringIO()):
     from work_all import R,A
 os.chdir(ME); W7=glob.glob('../E-0707-*')[0]; V6='/mnt/work/airaider/airaider-splash-v6/pics'
 nm=lambda i:i.replace('/','~')
-def splash(i): return next((p for p in(f'raw/pics/{nm(i)}.png',f'{W7}/raw/pics/{nm(i)}.png',f'{V6}/{i}.png',f'{V6}/{i}.webp') if os.path.exists(p)),None)
+def splash(i): return next((p for p in(f'raw/pics/{nm(i)}.png',f'{V6}/{i}.webp',f'{W7}/raw/pics/{nm(i)}.png',f'{V6}/{i}.png') if os.path.exists(p)),None)
 new={os.path.basename(p)[4:-4] for p in glob.glob('raw/pics/men-*~*.png')}|{os.path.basename(p)[7:-4] for p in glob.glob('raw/pics/beefyc-*.png')}   # the nine in the accepted words
 pat=re.compile(r'\b(big|huge|great|large|massive|enormous|vast|heavy|hanging)\b[\w, -]{0,18}\b(belly|gut|paunch)\b|pot-?belly|\bfat\b',re.I)
 pr=lambda i:next((open(p).read() for p in(f'prompts/{nm(i)}.txt',f'{W7}/prompts/{nm(i)}.txt',f'{V6}/../prompts/{i}.txt') if os.path.exists(p)),'')

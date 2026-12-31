@@ -6,7 +6,7 @@ from hk import ask
 from PIL import Image
 from concurrent.futures import ThreadPoolExecutor as X
 F=json.load(open('body/final.json'))['change']; N=json.load(open('mature20/rows/new.json')); J=[]
-new=lambda i:f"raw/pics/{i.replace('/','~')}.png"
+new=lambda i:next((p for p in(f"raw/pics/{i.replace('/','~')}.png",f'/mnt/work/airaider-splash-v6/pics/{i}.webp') if os.path.exists(p)),f"raw/pics/{i.replace('/','~')}.png")
 T=[i for i in F if F[i]['body']=='thick' and os.path.exists(new(i))]
 CT=[('OK-thick','orc-woman/fire-3'),('OK-thick','westerner-woman/mining-1'),('curvy','elf-woman/spirit-nature-2'),('curvy','westerner-woman/roguery-1'),('plump','orc-woman/melee-unorthodox-3'),('plump','catkin-woman/crafting-1'),('voluptuous','dragonkin-woman/artistry-4')]
 for i in T: J.append(('thick',i,new(i),'t'))

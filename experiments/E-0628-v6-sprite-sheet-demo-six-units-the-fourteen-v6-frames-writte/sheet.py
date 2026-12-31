@@ -55,7 +55,7 @@ def write():
 def cut(s):
     """the splash's painted panel: left of its cyan line"""
     from PIL import Image
-    src = next(f'{d}/{s}.png' for d in PICS if os.path.exists(f'{d}/{s}.png')); im = Image.open(src).convert('RGB'); w, h = im.size; px = im.load()
+    src = next(f'{d}/{s}.{e}' for d in PICS for e in ('webp', 'png') if os.path.exists(f'{d}/{s}.{e}')); im = Image.open(src).convert('RGB'); w, h = im.size; px = im.load()
     cy = [x for x in range(w // 2, w) if sum(1 for y in range(0, h, 8) if px[x, y][0] < 90 and px[x, y][1] > 170 and px[x, y][2] > 170) > h / 8 * .6]
     x0 = cy[0] if cy else round(w * .75); os.makedirs(HERE + '/raw/inputs', exist_ok=True); im.crop((0, 0, x0 - 2, h)).save(f'{HERE}/raw/inputs/{s.replace("/", "--")}.png'); return x0
 def dot(s): return s.strip().rstrip('.') + '.'
