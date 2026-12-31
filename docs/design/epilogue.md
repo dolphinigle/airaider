@@ -500,4 +500,4 @@
 
 - What a second retirement does: a new life or the old one.
 - The epilogue's own screen: no concept picture yet.
-- The picture when they come back (4164: the same place or an alternate one); letters and visits afterwards (postponed, 4164).
+- The picture when they come back (4164: the same place or an alternate one); letters and visits afterwards: written, one event a home (4199; E-0553 `table/homes/`).

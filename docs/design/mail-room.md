@@ -32,7 +32,7 @@
 ## For the builder *(Claude's)*
 
 - Until End week a retirement can be taken back, as a dismissal can (2197). The avatar never retires.
-- While retired they use nothing: no bed, needs, wage, manpower, no place in events or counts (events may tell of "a retired friend" who writes, never by name: 4164). Their person and all rows that belong to them are kept. **Relations drops a leaver's pairs today; for a retired merc it must keep them.** Cutting contact is then an ordinary leaving.
+- While retired they use nothing: no bed, needs, wage, manpower, no place in events or counts, but for two kinds of event: "a retired friend" writes, never by name (4164), and the one event of their home, with their name (4199). Their person and all rows that belong to them are kept. **Relations drops a leaver's pairs today; for a retired merc it must keep them.** Cutting contact is then an ordinary leaving.
 - For those who stay it feels as a dismissal does today. A child on the way goes along with the parent, as today.
 - Nobody works in the building, and it has no toggles.
 
@@ -42,7 +42,7 @@
 |---|---|
 | Its place in the plan of v6 | folder 1, in 2.0: the building (Fort), retire, call back, cut contact (Units), pairs kept (Relations), the mood and the first Morale (Needs), who counts as new (Events), the first date and the return (Records), the screen, the two buttons, the "They're back!" moment (Views) |
 | Balance | on paper: price of the building and its tiers, cheap at tier 1; Prestige held; what tiers 5 and 6 give, with FT-072 |
-| Its events (4164) | written: built 1, random 4. **Its six tier-ups can be written: the names are final (4196), the look of each tier is proposed in E-0776 `pictures/names.txt`** (folder 2). Letters and visits of the retired: probably one for each home, once the list of homes stands |
+| Its events (4164) | all written, in E-0553's final list: built 1, random 4, tier-ups 6, and one for each of the 43 homes, where the retired merc writes, visits or sends something (4199). Pictures wait for Codex |
 | Concepts, one sentence a tier | proposed on the page above; after the yes into E-0648 `tiers.txt` |
 | Pictures | planned, waits for the designer: E-0776 [pictures/HOWTO.md](../../experiments/E-0776-inside-the-holiday-room-and-the-mail-room-their-screens-as-a/pictures/HOWTO.md) (v6-todo B61) |
 | Texts | the epilogues (B60); what the building is; what a merc says when they retire and when they come back |
