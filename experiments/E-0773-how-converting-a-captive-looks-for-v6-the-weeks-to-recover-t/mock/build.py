@@ -28,7 +28,7 @@ arts = {}
 for f in ('roster-art.js', 'captives-art.js'): arts |= {k: v for k, v in re.findall(r'"((?:tr|at)-[a-z-]+)":\s*"(data:[^"]+)"', T(BS + f))}
 D['TR'] = ro['TR'] | ca['TR']; miss = {k for u in D['U'] for k in (D['TR'][t] for t in u['tp'])} - set(arts); assert not miss or miss <= set(re.findall(r'--(tr-[a-z-]+)', T(BS + 'roster-art.js'))), miss
 W('teach-traits.js', 'Object.assign(window.A,' + json.dumps(arts) + ');')
-W('teach-data.js', 'window.D=' + json.dumps(D, ensure_ascii=False)); W('teach.css', T(B + 'style.css') + css + T('mock/teach-more.css'))
+W('teach-data.js', 'window.D=' + json.dumps(D, ensure_ascii=False)); W('teach.css', T(B + 'style.css') + css + T('mock/rows.css') + T('mock/teach-more.css'))
 s = S(T(X('0721') + 'mock/play/game.js'),
   ("k === 'thrall' ? 1 : k === 'merc' ? Math.ceil(1 + 6.25 * (1 - Math.min(1, D.WP[lv(t, 'Leadership')] / RESIST[Math.floor(u.r)]))) :", "CONV[k] ? 1 :"),
   ("const goalOf =", "const rec = (u, k, t) => CV.calc(k, u.r, lv(t, CONV[k].skill), u.tr), place = (u, k) => CONV[k] ? k === 'merc' ? 'hall' : 'yard' : home(u), HOLD = { merc: ['bed', 'bed'], thrall: ['cell', 'cell'] }; let free = 1;\nconst goalOf ="),
@@ -36,8 +36,8 @@ s = S(T(X('0721') + 'mock/play/game.js'),
   ("['thrall', 'merc'] : u.sk", "['thrall', 'merc'].filter(k => built[place(u, k)]) : u.sk"),
   ("filter(u => built[home(u)]);", "filter(u => u.t === 2 || built[home(u)]);"),
   ("const off = KD.includes(k) && !built[k === 'merc' ? 'hall' : 'yard'];", "const off = KD.includes(k) && k !== 'captive' && !built[k === 'merc' ? 'hall' : 'yard'];"),
-  # a captive's two buttons show the weeks to recover
-  ("${I(CONV[k].icon)}<b>${CONV[k].name}</b></button>`; };", "<span>${I(CONV[k].icon)}${b ? `${I('weeks', 'Weeks to recover')}${b.w}` : ''}</span><b>${CONV[k].name}</b></button>`; };"),
+  # a captive's two buttons are icons alone; their names and weeks stand on the card (the designer)
+  ('title="${b ? \'\' : why(u, k)}" aria-pressed="${!!cur && cur.p === u.i && cur.k === k}">${I(CONV[k].icon)}<b>${CONV[k].name}</b></button>`; };', 'title="${CONV[k].name}${b ? \'\' : \': \' + why(u, k)}" aria-label="${CONV[k].name}" aria-pressed="${!!cur && cur.p === u.i && cur.k === k}">${I(CONV[k].icon)}</button>`; };'),
   ("conv(u, 'thrall') + conv(u, 'merc')", "can(u).map(k => conv(u, k)).join('')"),
   # the row: traits and attributes as everywhere; no "Captive" under a captive's name; their two buttons at the right edge
   ("const row = u => `<div class=\"rw ", "const ATT = ['str', 'dex', 'int', 'cha', 'con'], ATN = ['Strength', 'Dexterity', 'Intelligence', 'Charisma', 'Constitution'], trs = u => `<div class=\"tr\">${u.tp.map(t => I(D.TR[t], t)).join('')}</div>`, ats = u => `<div class=\"at\">${u.at.map((v, i) => `<span>${I('at-' + ATT[i], ATN[i])}<span class=\"${v >= 12 ? 'hi' : v <= 7 ? 'lo' : ''}\">${v}</span></span>`).join('')}</div>`;\nconst row = u => `<div class=\"rw ${u.t === 2 ? 'cpt' : ''} "),
@@ -86,7 +86,7 @@ s = S(T(P + 'better-screens/captives.js'),
   ("conv: 'merc', w: 3 }", "conv: 'merc', w: 1 }"), ("winW = u => WIN[Math.min(4, Math.floor(u.r))]", "winW = () => 1"),
   ("<small>on the teaching screen</small>", "<small>${I('weeks')}${CV.wk(CV.calc(f, u.r, f === 'thrall' ? 10 : 13, u.tr.map(t => t[1])).w)} to recover</small>"))
 s = S(s, ("</div>${ats(u)}<div class=\"sks\">${u.sk.map(tile).join('')}</div><div class=\"tr\">${u.tr.map(t => I(D.TR[t[1]], t[1], t[1] === trait ? 'on' : '')).join('')}</div>", "</div><div class=\"tr\">${u.tr.map(t => I(D.TR[t[1]], t[1], t[1] === trait ? 'on' : '')).join('')}</div>${ats(u)}<div class=\"sks\">${u.sk.map(tile).join('')}</div>"))
-W('captives.css', T(O + 'captives.css') + '.rw{grid-template-columns:28px 85px 172px 138px 170px minmax(0,1fr) 98px 150px}')
+W('captives.css', T(O + 'captives.css') + '.rw{grid-template-columns:28px 85px 176px 138px 172px minmax(0,1fr) 98px 150px;gap:0 6px}')
 W('captives.js', s); W('captives.html', page('The captive list', '', 'captives.css', ['conv.js', 'captives-art.js', 'captives-splash.js', 'captives-data.js', 'captives.js']))
 # ---- 4. the Roster
 for f in ('roster.css', 'roster-art.js', 'roster-data.js'): shutil.copy(P + 'better-screens/' + f, O + f)
@@ -94,7 +94,8 @@ W('roster.css', T(O + 'roster.css') + css + T('mock/list-more.css'))
 s = S(T(P + 'better-screens/roster.js'), ('<div class="wh">${who(u)}${xp(u)}</div>', '<div class="wh">${who(u)}${xp(u)}${rcv(u)}</div>'),
   ('const row = u =>', "const RC = D.U.filter(u => !out(u)).filter((u, i) => [2, 5, 9, 22].includes(i)).concat(D.U.filter(u => u.t && !out(u)).slice(1, 3)).map((u, i) => [u.i, [9, 21, 4, 13, 2, 6][i]]), rcv = u => { const r = RC.find(r => r[0] === u.i); return r && !out(u) ? `<span class=\"rcv\" title=\"Recovering, ${r[1]} weeks left\"><img src=\"${CVI.weeks}\" alt=\"Recovering\">${r[1]}</span>` : ''; };\nconst row = u =>"))
 s = S(s, ("${ats(u)}${sks(u)}${traits(u)}<div class=\"en\">", "${traits(u)}${ats(u)}${sks(u)}<div class=\"en\">"))
-W('roster.css', T(O + 'roster.css') + '.rw{grid-template-columns:20px 87px minmax(0,1fr) 140px 198px 484px 72px}')
+s = S(s, ('${ats2(u)}${sks2(u)}<div class="tr">${u.tr.map(t => `<span>${I(D.TR[t[1]])}${t[1]}</span>`).join(\'\')}</div>', '${ats2(u)}<div class="tr">${u.tr.map(t => `<span>${I(D.TR[t[1]])}${t[1]}</span>`).join(\'\')}</div>${sks2(u)}'))   # the card in the captive's order: attributes, traits
+W('roster.css', T(O + 'roster.css') + T('mock/rows.css'))
 W('roster.js', s); W('roster.html', page('The Roster', '', 'roster.css', ['conv.js', 'roster-art.js', 'roster-data.js', 'roster.js']))
 shutil.copy('mock/index.html', O + 'index.html')
 n = [O + f for f in os.listdir(O)]; print(len(n), 'files', sum(map(os.path.getsize, n)) / 1e6, 'MB')

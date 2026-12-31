@@ -72,5 +72,5 @@ Right: one week, in the Training Hall. The row's `needs` gets the new deed. The 
 
 ## Next
 
-- B58 (names, woodcuts, decorations) and A9 (how it looks, E-0773) are accepted (point 4114), but for the decoration of Already Friends: v6-todo B58.
+- B58 (names, woodcuts, decorations) and A9 (how it looks, E-0773) are accepted (point 4114); the decoration of Already Friends is a newsboard (point 4119).
 - Balance: `P.captives.resistance`, `winOverMult`, `slope`, `minShare` go; what a recovery costs goes into the next pass (balancer-todo).
