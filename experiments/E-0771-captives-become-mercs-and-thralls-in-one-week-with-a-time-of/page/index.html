@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Captives in one week</title>
-<meta name="claude:search" content="A game design proposal: a captive becomes a merc or a thrall in one week, then does half the work in a bad mood until they recover. Sliders for the trainer and the stars and buttons for traits show the weeks, with a chart, the look-up table, the trait table, all 15 goals about captives and thralls, and four open questions.">
+<meta name="claude:search" content="A game design proposal: a captive becomes a merc or a thrall in one week, then does half the work in a bad mood until they recover. Sliders for the trainer and the stars and buttons for traits show the weeks, with the look-up table, the two trait tables, all 13 goals about captives and thralls, and what is still open.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Old+Standard+TT:wght@400;700&family=Merriweather:wght@400;700&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#15171c);--ink:light-dark(#1b1c20,#ece9e2);--soft:light-dark(#5b5d66,#a9abb3);--rule:light-dark(#d5d6da,#363a44);--panel:light-dark(#f0f1f4,#1e2128);--merc:light-dark(#1d4f86,#86b6ee);--mercbg:light-dark(#dde9f6,#1b2d42);--thrall:light-dark(#93203a,#f0899c);--thrallbg:light-dark(#f8dfe4,#40202a)}
@@ -33,7 +33,7 @@ button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(-
 .ax{display:flex;justify-content:space-between;font-size:13px;color:var(--soft);margin:5px 0 20px}
 svg{display:block;width:100%;height:320px}svg text{font:13px Merriweather,serif;fill:var(--ink)}
 table{border-collapse:collapse;width:100%;font-size:15px}th,td{text-align:right;padding:6px 10px;border-bottom:1px solid var(--rule)}th{font-size:13px;color:var(--soft);font-weight:400;vertical-align:bottom}th:first-child,td:first-child{text-align:left}
-tr.on{background:var(--mercbg)}
+tr.on{background:var(--mercbg)}td.col,th.col{font-weight:700;color:var(--ink)}tr.on td.col{background:var(--merc);color:var(--bg)}@media(max-width:600px){.scroll .name{position:sticky;left:0;background:var(--panel)}}
 .goal{border:1px solid var(--rule);background:var(--bg);padding:20px}.goal p{font-size:15px}.goal li small{display:block;color:var(--soft);font-size:14px}
 .even{grid-template-columns:repeat(2,minmax(0,1fr))}.out{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;font-size:14px}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.chips button{font:inherit;font-size:13px;min-height:44px;padding:0 11px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);cursor:pointer}.chips button[aria-pressed=true]{background:var(--merc);color:var(--bg);border-color:var(--merc)}
@@ -41,11 +41,11 @@ tr.on{background:var(--mercbg)}
 .new{border-width:3px;border-color:var(--merc)}.tag{font-size:13px;color:var(--soft);margin-bottom:8px}
 .ch{display:grid;grid-template-columns:190px minmax(0,1fr);border-top:1px solid var(--rule);padding:14px 0;gap:6px 24px}.ch b{font-weight:700}
 .ask{display:grid;gap:16px}.ask div{background:var(--bg);padding:20px;border:1px solid var(--rule)}
-@media(max-width:760px){.two,.tool,.three{grid-template-columns:minmax(0,1fr)}.out{gap:10px}.ch{grid-template-columns:minmax(0,1fr)}.big{font-size:40px}#tables th,#tables td{padding:6px 4px}}
+@media(max-width:760px){.two,.tool,.three{grid-template-columns:minmax(0,1fr)}.out{gap:10px}.ch{grid-template-columns:minmax(0,1fr)}.big{font-size:32px}#tables th,#tables td{padding:6px 4px}}
 </style></head><body>
 <header class="band" style="padding-bottom:26px"><div class="in">
 <h1>A captive joins you in one week</h1>
-<p style="margin-top:14px;font-size:18px">At first they are in a bad mood and do half the work. A 3★ recovers in 4 to 32 weeks, by how much work the trainer does in that one week. A rarer captive takes longer, and their traits change all three.</p>
+<p style="margin-top:14px;font-size:18px">At first they are in a bad mood and do half the work. How long they need depends on their stars, on how much work the trainer does in that one week, and on their traits.</p>
 </div></header>
 <nav aria-label="Sections"><a href="#rule">The rule</a><a href="#weeks">How many weeks</a><a href="#traits">Traits</a><a href="#penalties">The two penalties</a><a href="#goals">Goals</a><a href="#changes">What changes</a><a href="#ask">Your call</a></nav>
 
@@ -54,15 +54,15 @@ tr.on{background:var(--mercbg)}
 <article class="side m"><img src="training-ground-t1.webp" alt="The Training Hall, tier 1" width="1100" height="550"><div><h3>Captive to merc</h3><dl><dt>Where</dt><dd>Training Hall (later War Academy; v5’s Training Ground)</dd><dt>Trainer</dt><dd>a merc with Leadership, any level</dd><dt>Takes</dt><dd>one week</dd><dt>Needs</dt><dd>a free bed</dd><dt>Starts with</dt><dd>lower Morale, half the work</dd></dl></div></article>
 <article class="side t"><img src="training-pit-t1.webp" alt="The Thrall Exercise Yard, tier 1" width="1100" height="550"><div><h3>Captive to thrall</h3><dl><dt>Where</dt><dd>Thrall Exercise Yard (later Training Pit)</dd><dt>Trainer</dt><dd>a merc with Intimidation, any level</dd><dt>Takes</dt><dd>one week</dd><dt>Needs</dt><dd>a free cell</dd><dt>Starts with</dt><dd>lower Terror, half the work</dd></dl></div></article>
 </div>
-<ul style="margin-top:22px;max-width:75ch"><li>It uses one of the building’s two lesson places for that week. The trainer is away from their own job, as in any lesson.</li><li>No trainer is too weak any more. A bad one only means a longer wait.</li></ul>
+<ul style="margin-top:22px;max-width:75ch"><li>One conversion at a time in each building: at most one new merc and one new thrall a week.</li><li>Without a free bed or cell it can’t be started. Once started, it holds the bed or cell.</li><li>It uses one of the building’s two lesson places for that week. The trainer is away from their own job, as in any lesson.</li><li>No trainer is too weak any more. A bad one only means a longer wait.</li></ul>
 </div></section>
 
 <section class="band panel" id="weeks"><div class="in"><h2>How many weeks they need</h2>
-<p>Trainer’s work gives the weeks for a 3★. Each star above or below that is 25% longer or shorter; half stars lie in the middle. Then traits.</p>
+<p>Stars give the weeks with the worst trainer. Every trainer level takes a tenth off, down to an eighth at level 21. Then traits multiply.</p>
 <div class="tool"><div>
 <div class="pick" role="group" aria-label="Becomes a" style="margin:0 0 14px"><button id="wm" aria-pressed="true">Becomes a merc</button><button id="wt" aria-pressed="false">Becomes a thrall</button></div>
 <label for="lv">Trainer’s work, as a normal merc of level <b id="lvn"></b> (<span id="wp"></span>)</label><input type="range" id="lv" min="1" max="21" value="6">
-<label for="st">Captive’s stars: <b id="stn"></b></label><input type="range" id="st" min="1" max="5" step="0.5" value="3">
+<label for="st">Captive’s stars: <b id="stn"></b></label><input type="range" id="st" min="1" max="5" step="0.5" value="2">
 <div class="small">Traits: click to try</div><div class="chips" id="chips"></div>
 </div><div>
 <div class="out"><div><div class="big"><span id="w"></span></div>weeks to recover</div><div><div class="big"><span id="wk"></span>%</div>of normal work at first</div><div><div class="big">−<span id="md"></span>%</div>of the <span id="mt"></span> they need, at first</div></div>
@@ -71,75 +71,64 @@ tr.on{background:var(--mercbg)}
 </div></div>
 <h3 style="margin-top:30px">The table the game looks up</h3>
 <p>Weeks before traits. The game takes the highest row the trainer’s work reaches. Below 1 work it is the first row, above 38.5 the last.</p>
-<div class="pick" role="group" aria-label="Curve" style="margin-bottom:14px"><button id="ca" aria-pressed="true">Curve A: a tenth less each level</button><button id="cb" aria-pressed="false">Curve B: straight line</button></div>
-<div class="tool even"><div id="tables"></div><div><svg id="chart" role="img" aria-label="Weeks a 3 star captive needs by the trainer's level, for both curves"></svg></div></div>
+<div class="scroll" id="tables"></div>
 </div></section>
 <section class="band" id="traits"><div class="in"><h2>What their traits do</h2>
-<p>Each trait changes one of the three, and its opposite does the reverse. Mercs and thralls each have their own table.</p>
+<p>Each trait multiplies one of the three penalties. Several traits multiply each other. Mercs and thralls each have their own table.</p>
 <h3 style="margin-top:22px;color:var(--merc)">Captive to merc</h3><div class="three" id="tm"></div>
-<h3 style="margin-top:36px;color:var(--thrall)">Captive to thrall</h3><p>Different here: Brave and Craven, Greedy and Temperate, Quiet and Gregarious are turned around. Proud and Humble count double. Fear is now mostly about courage, less about anger.</p><div class="three" id="th"></div>
-<ul style="margin-top:20px;max-width:75ch"><li>Several traits on the same thing add up, but never beyond +75% or −75%.</li><li>So the work lost at first is between 13% and 88%, and the mood between −5% and −35%.</li><li>Chaste and Lustful do nothing here. Neither do body traits. Pessimist, Optimist and the like already change Morale and Terror by themselves.</li><li>The captive’s page and the lesson window show it with its reasons: “30 weeks: 3★ 20, Stubborn +50%”.</li></ul>
+<h3 style="margin-top:36px;color:var(--thrall)">Captive to thrall</h3><p>Different here: Brave and Craven are turned around and count double, Proud and Humble count double, Wrathful and Calm count half.</p><div class="three" id="th"></div>
+<ul style="margin-top:20px;max-width:75ch"><li>Work: 50% is lost at first. Lazy makes it 75%. Lazy and Deceitful make it 94%. Diligent makes it 25%.</li><li>More than all of their work can’t be lost: Lazy, Deceitful and Reckless together do nothing in the first weeks.</li><li>All other traits do nothing here.</li></ul>
 </div></section>
 <section class="band panel" id="penalties"><div class="in"><h2>The two penalties</h2>
 <p>Both start full, shrink by the same step each week, and end together.</p>
 <div class="two">
-<div><h3>Half the work</h3><ul><li>× 0.5 in the first week without traits, rising evenly to × 1.</li><li>It multiplies on its own, after traits, friends and relics.</li><li>It counts for every job, for teaching and for Control buildings.</li><li>Not for fights and skill checks on quests: there they are at full strength. They also earn normal XP.</li><li>On their page: “Newly converted: works at 63%, 9 weeks left”.</li></ul></div>
-<div><h3>A bad mood</h3><ul><li>−20% of the Morale or Terror their own level needs, without traits. As heavy as a divorce, the worst mood today.</li><li>That is −2 at level 5, −9 at level 11, −34 at level 21.</li><li>So for a while they may work below their real level.</li><li>For a merc it lowers Morale and is called “Taken prisoner”.</li><li>For a thrall it lowers Terror and is called “Lost their freedom”.</li></ul></div>
-</div></div></section>
+<div><h3>Half the work</h3><ul><li>50% of their work points (WP) are lost at first, before traits.</li><li>So it counts wherever WP count.</li><li>It does not count in fights and skill checks.</li><li>On their page: “Newly converted: works at 63%, 9 weeks left”.</li></ul></div>
+<div><h3>A bad mood</h3><ul><li>−50% of the Morale or Terror their own level needs, before traits.</li><li>That is −6 at level 5, −23 at level 11, −86 at level 21.</li><li>It can bring a new thrall down to 0 Terror. They then work at level 1 until it wears off.</li><li>For a merc it is called “Taken prisoner”, for a thrall “Lost their freedom”.</li></ul></div>
+</div></div></div></section>
 
 <section class="band" id="goals"><div class="in"><h2>All goals about captives and thralls</h2>
-<p>Three goals for each way: how to convert, what is weaker at first, and how to make it shorter. The six with a thick border are new or changed; the others stay as they are.</p>
+<p>Two goals for each way: how to convert, then how to help them recover. The four with a thick border are new or changed; the others stay as they are.</p>
 <h3 style="margin-top:22px">Captives</h3><div class="two" id="g0"></div>
 <h3 style="margin-top:34px">Captive to merc</h3><div class="two" id="g1"></div>
 <h3 style="margin-top:34px">Captive to thrall</h3><div class="two" id="g2"></div>
 <h3 style="margin-top:34px">Having thralls</h3><div class="two" id="g3"></div>
-<ul style="margin-top:24px;max-width:75ch"><li>I kept “Build the Training Hall” and “Build the Thrall Exercise Yard” as first steps: no other goal tells the player to build them.</li><li>“Give a thrall a job” is gone from the first thrall goal; “Under control” comes next as before.</li><li>There are 56 goals instead of 51. Each pays 3 points, so all of them reach 208 instead of 193.</li><li>The two speed goals can now be reached earlier with the right captive: a 2★ without helpful traits needs about 29 work, a 3★ all 38.5. Picking an easy captive is part of what they teach.</li><li>The five new goals each need a woodcut and a decoration to win. I propose those once the goals are fine.</li></ul>
+<ul style="margin-top:24px;max-width:75ch"><li>There are 54 goals instead of 51. Each pays 3 points, so all of them reach 202 instead of 193.</li><li>4 weeks is possible in the middle of the game: a 2★ needs a level 12 trainer’s work, a 1½★ only level 8. So neither goal is marked as hard.</li><li>The three new goals each need a woodcut and a decoration to win. I propose those once the goals are fine.</li></ul>
 </div></section>
 
 <section class="band panel" id="changes"><div class="in"><h2>What changes elsewhere</h2><div id="chl"></div></div></section>
 
-<section class="band" id="ask"><div class="in"><h2>Your call</h2>
-<p>I would do the first choice in each. Say “fine” in the chat, or name the one to change.</p>
+<section class="band" id="ask"><div class="in"><h2>Still mine: fine, or change?</h2>
 <div class="ask">
-<div><h3>1. Do stars and traits look right?</h3><p><b>3★ is the middle:</b> your 32 and 4 weeks are for a 3★. A 2★ needs a quarter less (24 to 3 weeks), a 5★ half more (48 to 6). Most captives are 1½★ to 2½★, so most recover faster than your numbers. <b>Stubborn is +50%</b> as you said; the other traits in both tables are my picks.</p></div>
-<div><h3>2. Which curve?</h3><p><b>A, a tenth less each level.</b> A better trainer helps a lot from early on: level 6 already means 20 weeks. <b>B, a straight line,</b> stays slow for longer: 25 weeks at level 6, 18 at level 11. (3★.)</p></div>
-<div><h3>3. How bad is the mood?</h3><p><b>−20%.</b> With a much bigger one, the captive would hardly be able to work at their level at all, on top of the halved work.</p></div>
-<div><h3>4. Only work, or fights too?</h3><p><b>Only work.</b> A new merc can then go on quests at once, which gives you a good use for them while they recover.</p></div>
+<div><h3>1. Your nine numbers</h3><p>I read 4, 8, 12, 16, 24, 32, 48, 64, 80 as the weeks with the worst trainer. The best trainer brings each down to an eighth: 1 week for a 1★, 10 for a 5★.</p></div>
+<div><h3>2. The goal names</h3><p><b>Changing sides</b> and <b>One of us</b> for mercs, <b>Introduction to thralls</b> and <b>A new master</b> for thralls.</p></div>
+<div><h3>3. Count to Ten: 10 weeks or less</h3><p>It fits the name, and it is hard for a 5★.</p></div>
 </div></div></section>
 <script>
 {
 const WP=[1,1.52,2.05,2.6,3.18,3.85,4.63,5.52,6.54,7.7,9,10.42,11.96,13.71,15.77,18.27,21.38,25.08,29.26,33.8,38.5];
-const up=x=>Math.ceil(x-1e-9);
-const A=WP.map((_,i)=>up(32*Math.pow(8,-i/20))),B=WP.map((_,i)=>up(32-1.4*i));
-const $=i=>document.getElementById(i);let curve=A;const on=new Set(['Stubborn']);
+const SW=[4,8,12,16,24,32,48,64,80],up=x=>Math.ceil(x-1e-9),$=i=>document.getElementById(i),on=new Set(['Stubborn']);
+const base=(i,h)=>Math.max(1,up(SW[h]*Math.pow(8,-i/20)));
 const WAY={
-merc:[['How long it takes','of the weeks',[['Stubborn','Fickle',50,'holds on to the old life','forgets it in a week'],['Proud','Humble',25,'cannot accept having been caught','never thought much of themselves'],['Zealous','Cynical',25,'still believes in the old cause','one company is like another'],['Quiet','Gregarious',25,'takes long to make friends','makes friends at once']]],
-['How much work is lost','of the 50% lost',[['Lazy','Diligent',50,'was never going to hurry','cannot leave a job undone'],['Temperate','Greedy',25,'your pay does not tempt them','there is a wage now'],['Deceitful','Honest',25,'only looks busy','said they would work, so they do'],['Reckless','Patient',25,'breaks things','learns the work step by step']]],
-['How much Morale is lost','of the −20%',[['Wrathful','Calm',50,'is furious about it','takes it as it comes'],['Craven','Brave',25,'afraid of everybody here','is not afraid of a new start'],['Cruel','Kind',25,'never forgives','forgives']]]],
-thrall:[['How long it takes','of the weeks',[['Stubborn','Fickle',50,'will not give in','gives in, for today'],['Proud','Humble',50,'was somebody before this','never thought much of themselves'],['Zealous','Cynical',25,'waits to be rescued','expected nothing better'],['Gregarious','Quiet',25,'misses everybody at home','is used to being alone']]],
-['How much work is lost','of the 50% lost',[['Lazy','Diligent',50,'now has a good reason','cannot leave a job undone'],['Greedy','Temperate',25,'will not work for nothing','needs little'],['Deceitful','Honest',25,'only looks busy','does not know how to pretend'],['Reckless','Patient',25,'breaks tools and rules','learns the work step by step']]],
-['How much Terror is lost','of the −20%',[['Brave','Craven',50,'refuses to be afraid','is afraid already'],['Wrathful','Calm',25,'too angry to be afraid','does not fight it'],['Cruel','Kind',25,'knows all these tricks','gives in so nobody else gets hurt']]]]};
+merc:[['How long it takes','the weeks',[['Stubborn','Fickle',50,'holds on to the old life','forgets it in a week'],['Proud','Humble',25,'cannot accept having been caught','never thought much of themselves'],['Zealous','Cynical',25,'still believes in the old cause','one company is like another']]],
+['How much work is lost','the 50% lost',[['Lazy','Diligent',50,'was never going to hurry','cannot leave a job undone'],['Deceitful','Honest',25,'only looks busy','said they would work, so they do'],['Reckless','Patient',25,'breaks things','learns the work step by step']]],
+['How much Morale is lost','the −50%',[['Wrathful','Calm',50,'is furious about it','takes it as it comes'],['Craven','Brave',25,'afraid of everybody here','is not afraid of a new start'],['Cruel','Kind',25,'never forgives','forgives']]]],
+thrall:[['How long it takes','the weeks',[['Stubborn','Fickle',50,'will not give in','gives in, for today'],['Proud','Humble',50,'was somebody before this','never thought much of themselves'],['Zealous','Cynical',25,'waits to be rescued','expected nothing better']]],
+['How much work is lost','the 50% lost',[['Lazy','Diligent',50,'now has a good reason','cannot leave a job undone'],['Deceitful','Honest',25,'only looks busy','does not know how to pretend'],['Reckless','Patient',25,'breaks tools and rules','learns the work step by step']]],
+['How much Terror is lost','the −50%',[['Brave','Craven',50,'refuses to be afraid','is afraid already'],['Wrathful','Calm',25,'too angry to be afraid','does not fight it'],['Cruel','Kind',25,'knows all these tricks','gives in so nobody else gets hurt']]]]};
 let way='merc',T=WAY.merc;
-const sum=k=>Math.max(-75,Math.min(75,T[k][2].reduce((a,[p,q,n])=>a+(on.has(p)?n:0)-(on.has(q)?n:0),0)))/100;
-const starX=st=>1+.25*(st-3),weeks=(i,st,sh)=>Math.max(1,up(curve[i]*starX(st)*(1+sh)));
-const table=()=>{$('tables').innerHTML=`<table><thead><tr><th>Level</th><th>Work</th>${[1,2,3,4,5].map(n=>`<th>${n}★</th>`).join('')}</tr></thead><tbody>${WP.map((w,k)=>`<tr data-i="${k}"><td>${k+1}</td><td>${w}</td>${[1,2,3,4,5].map(n=>`<td>${n===3?'<b>':''}${weeks(k,n,0)}${n===3?'</b>':''}</td>`).join('')}</tr>`).join('')}</tbody></table>`};
-for(const [id,W] of [['tm',WAY.merc],['th',WAY.thrall]])$(id).innerHTML=W.map(([h,of,l])=>`<div><h3>${h}</h3><table><tbody>${l.map(([p,q,n,a,b])=>`<tr><td>${p}<small>${a}</small></td><td>+${n}%</td></tr><tr><td>${q}<small>${b}</small></td><td>−${n}%</td></tr>`).join('')}</tbody></table><p class="small soft" style="margin-top:8px">Per cent ${of}.</p></div>`).join('');
+const mul=k=>T[k][2].reduce((a,[p,q,n])=>a*(on.has(p)?1+n/100:on.has(q)?1-n/100:1),1);
+$('tables').innerHTML=`<table><thead><tr><th class="name">Level</th><th>Work</th>${SW.map((_,h)=>`<th>${1+(h>>1)}${h%2?'½':''}★</th>`).join('')}</tr></thead><tbody>${WP.map((w,k)=>`<tr data-i="${k}"><td class="name">${k+1}</td><td>${w}</td>${SW.map((_,h)=>`<td>${base(k,h)}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
+for(const [id,W] of [['tm',WAY.merc],['th',WAY.thrall]])$(id).innerHTML=W.map(([h,of,l])=>`<div><h3>${h}</h3><table><tbody>${l.map(([p,q,n,a,b])=>`<tr><td>${p}<small>${a}</small></td><td>× ${1+n/100}</td></tr><tr><td>${q}<small>${b}</small></td><td>× ${1-n/100}</td></tr>`).join('')}</tbody></table><p class="small soft" style="margin-top:8px">Times ${of}.</p></div>`).join('');
 $('chips').innerHTML=T.flatMap(t=>t[2].flatMap(([p,q])=>[p,q])).map(n=>`<button data-t="${n}" aria-pressed="false">${n}</button>`).join('');
-const chart=()=>{const s=$('chart'),W=s.clientWidth,H=320,l=34,r=14,t=24,b=44,x=i=>l+i*(W-l-r)/20,y=w=>H-b-w*(H-b-t)/32,i=$('lv').value-1;
-const path=c=>c.map((w,k)=>(k?'L':'M')+x(k)+' '+y(w)).join('');
-s.innerHTML=[0,8,16,24,32].map(w=>`<path d="M${l} ${y(w)}H${W-r}" stroke="var(--rule)"/><text x="${l-8}" y="${y(w)+4}" text-anchor="end">${w}</text>`).join('')+[1,6,11,16,21].map(k=>`<text x="${x(k-1)}" y="${H-24}" text-anchor="middle">${k}</text>`).join('')+`<text x="${l}" y="${H-5}">Trainer’s level</text><text x="${l}" y="12">Weeks a 3★ needs</text>
-<path d="${path(B)}" fill="none" stroke="var(--thrall)" stroke-width="${curve===B?4:2}"/><path d="${path(A)}" fill="none" stroke="var(--merc)" stroke-width="${curve===A?4:2}"/>
-<text x="${x(11)}" y="${y(B[11])-12}" style="fill:var(--thrall)">B: straight</text><text x="${x(5)}" y="${y(A[7])+26}" text-anchor="end" style="fill:var(--merc)">A: a tenth less</text>
-<circle cx="${x(i)}" cy="${y(curve[i])}" r="8" fill="${curve===A?'var(--merc)':'var(--thrall)'}" stroke="var(--panel)" stroke-width="3"/>`};
-const draw=()=>{T=WAY[way];$('wm').setAttribute('aria-pressed',way==='merc');$('wt').setAttribute('aria-pressed',way==='thrall');$('mt').textContent=way==='merc'?'Morale':'Terror';const i=$('lv').value-1,st=+$('st').value,w=weeks(i,st,sum(0)),lost=.5*(1+sum(1)),N=Math.max(32,w);
-$('lvn').textContent=i+1;$('wp').textContent=WP[i]+' work';$('stn').textContent=String(st).replace('.5','½')+'★';$('w').textContent=w;$('wk').textContent=Math.round(100-100*lost);$('md').textContent=Math.round(20*(1+sum(2)));
-let all=0,h='';for(let k=0;k<N;k++){const v=k<w?1-lost*(1-k/w):1;all+=1-v;h+=`<i class="${k<w?'':'full'}" style="height:${v*100}%"></i>`}
+const draw=()=>{T=WAY[way];$('wm').setAttribute('aria-pressed',way==='merc');$('wt').setAttribute('aria-pressed',way==='thrall');$('mt').textContent=way==='merc'?'Morale':'Terror';const i=$('lv').value-1,st=+$('st').value,h9=(st-1)*2,w=Math.max(1,up(base(i,h9)*mul(0))),lost=.5*mul(1),N=Math.max(32,w);
+$('lvn').textContent=i+1;$('wp').textContent=WP[i]+' work';$('stn').textContent=String(st).replace('.5','½')+'★';$('w').textContent=w;$('wk').textContent=Math.max(0,Math.round(100-100*lost));$('md').textContent=Math.round(50*mul(2));
+let all=0,h='';for(let k=0;k<N;k++){const v=k<w?Math.max(0,1-lost*(1-k/w)):1;all+=1-v;h+=`<i class="${k<w?'':'full'}" style="height:${v*100}%"></i>`}
 $('bw').innerHTML=h;$('last').textContent=N;const n=Math.max(1,Math.round(all));$('lost').textContent=`Over that time they lose about ${n} week${n>1?'s’':'’s'} worth of their own work.`;
 document.querySelectorAll('#chips button').forEach(b=>b.setAttribute('aria-pressed',on.has(b.dataset.t)));
-table();document.querySelectorAll('#tables tr[data-i]').forEach(t=>t.classList.toggle('on',+t.dataset.i===i));
-$('ca').setAttribute('aria-pressed',curve===A);$('cb').setAttribute('aria-pressed',curve===B);chart()};
+document.querySelectorAll('#tables tr[data-i]').forEach(t=>t.classList.toggle('on',+t.dataset.i===i));
+for(const c of document.querySelectorAll('#tables tr'))[...c.cells].forEach((d,n)=>d.classList.toggle('col',n===h9+2))};
 $('chips').onclick=e=>{const n=e.target.dataset.t;if(!n)return;if(on.has(n))on.delete(n);else{on.add(n);for(const t of T)for(const [p,q] of t[2]){if(n===p)on.delete(q);if(n===q)on.delete(p)}}draw()};
-$('st').addEventListener('input',draw);$('wm').onclick=()=>{way='merc';draw()};$('wt').onclick=()=>{way='thrall';draw()};$('lv').addEventListener('input',draw);$('ca').onclick=()=>{curve=A;draw()};$('cb').onclick=()=>{curve=B;draw()};
+$('st').addEventListener('input',draw);$('wm').onclick=()=>{way='merc';draw()};$('wt').onclick=()=>{way='thrall';draw()};$('lv').addEventListener('input',draw);
 const goals=(id,list)=>{$(id).innerHTML=list.map(([n,tag,text,steps,isNew])=>`<article class="goal${isNew?' new':''}"><h3>${n}</h3><div class="tag">${isNew?isNew+' ':''}${tag}</div>${text?`<p>${text}</p>`:''}<ol>${steps.map(([a,b])=>`<li>${a}${b?`<small>${b}</small>`:''}</li>`).join('')}</ol></article>`).join('')};
 goals('g0',[
 ['The first captive','After “Introduction to Fame”.','Captives are your prisoners. Each needs a pen.',[['Build the Prison'],['Put a captive in the Prison']]],
@@ -147,13 +136,11 @@ goals('g0',[
 ['A captive request','After “The captive trade”.','Some clients want a captive with a certain skill, and pay more.',[['Build the Contracts Office'],['Buy the Captive Buyers’ Board in the Contracts Office'],['Sell a captive to a client who asks for one']]],
 ['Runaways','Appears the first time somebody runs away. Any order.','Captives and thralls can run away. You have three weeks to catch them.',[['Catch a captive or thrall who ran away'],['Buy an upgrade against escapes','The Torture Room, Whipping Yard and Guard Post have one each.']]]]);
 goals('g1',[
-['From captive to merc','After “The first captive”. Appears when you take in your first captive.','A captive can become a merc of your company. It takes one week.',[['Build the Training Hall'],['Assign a merc to convert a captive to a merc','Choose a trainer with Leadership in the Training Hall.'],['Wait a week for the conversion to complete']],'New.'],
-['Merc efficiency','After “From captive to merc”.','Freshly converted mercs do only half their usual work and have less Morale. They recover over time: sooner with a more skilled trainer, later if they are rare. Their traits matter too.',[['Have a converted merc who has fully recovered']],'New.'],
-['Merc training speed (hard)','After “Merc efficiency”.','The more work the trainer does in the week of the conversion, the sooner the new merc recovers. A higher Leadership, a relic and upgrades of the Training Hall all help.',[['Convert a captive to a merc who needs 4 weeks or less to recover','The lesson window shows the weeks before you start.']],'New.']]);
+['Changing sides','After “The first captive”. Appears when you take in your first captive. In order.','A captive can leave the cell and join your company as a merc. It takes one week.',[['Build the Training Hall'],['Assign a merc to convert a captive to a merc','Choose a trainer with Leadership in the Training Hall.'],['Wait a week for the conversion to complete']],'New.'],
+['One of us','After “Changing sides”. Any order.','Mercs who were your captives need time to get over their captivity and make new friends. Until then they are unhappy and do only half their usual work. A more skilled trainer makes this time shorter; rare captives need longer.',[['Have a converted merc who has fully recovered'],['Convert a captive to a merc who needs 4 weeks or less to recover','You see the weeks before you start.']],'New.']]);
 goals('g2',[
-['Introduction to thralls','After “The first captive”. Appears when you take in your first captive.','Thralls are completely optional: you can play the whole game with only mercs. A thrall takes half the manpower of a merc, gets no wage and uses fewer goods, but needs Control to work well.',[['Build the Thrall Exercise Yard'],['Assign a merc to convert a captive to a thrall','Choose a trainer with Intimidation in the Thrall Exercise Yard.'],['Wait a week for the conversion to complete']],'Changed, was “The first thrall”.'],
-['Thrall efficiency','After “Introduction to thralls”.','Freshly converted thralls do only half their usual work and have less Terror. They recover over time: sooner with a more skilled trainer, later if they are rare. Their traits matter too.',[['Have a thrall who has fully recovered']],'New.'],
-['Thrall training speed (hard)','After “Thrall efficiency”.','The more work the trainer does in the week of the conversion, the sooner the new thrall recovers. A higher Intimidation, a relic and upgrades of the Thrall Exercise Yard all help.',[['Convert a captive to a thrall who needs 4 weeks or less to recover','The lesson window shows the weeks before you start.']],'New.']]);
+['Introduction to thralls','After “The first captive”. Appears when you take in your first captive. In order.','Thralls are completely optional: you can play the whole game with only mercs. A thrall takes half the manpower of a merc, gets no wage and uses fewer goods, but needs Thrallmasters to be kept under control.',[['Build the Thrall Exercise Yard'],['Assign a merc to convert a captive to a thrall','Choose a trainer with Intimidation in the Thrall Exercise Yard.'],['Wait a week for the conversion to complete']],'Changed, was “The first thrall”.'],
+['A new master','After “Introduction to thralls”. Any order.','New thralls still dream of freedom, and need time to learn who their master is. Until then they fear you less and do only half their usual work. A more skilled trainer makes this time shorter; rare captives need longer.',[['Have a thrall who has fully recovered'],['Convert a captive to a thrall who needs 4 weeks or less to recover','You see the weeks before you start.'],['Convert a thrall back into a captive','Use “Back to the pens” on the thrall’s page. It needs a free pen.']],'New.']]);
 goals('g3',[
 ['Under control','After “Introduction to thralls”. Appears when you have your first thrall.','Every thrall has Defiance, which grows with their level. If it is higher than your Control, Terror falls.',[['Build any Control building','Build the Torture Room, Whipping Yard or Guard Post.'],['Assign a worker to a Control building']]],
 ['More Control','After “Under control”. Any order.','More thralls mean more Defiance, so you need more Control.',[['Buy a toggle for a Control building'],['Build a second Control building'],['Assign a worker to the second Control building']]],
@@ -164,13 +151,12 @@ $('chl').innerHTML=[
 ['Gone','Winning a captive over by weeks of Leadership, their Resistance, “too strong for this trainer”, and the progress bar.'],
 ['Teaching screen','Captives become mercs in the Training Hall now, no longer in the Exercise Yard. Each trainer shows the weeks to recover. The accepted pictures stay; a note says what is different.'],
 ['Toggles','The toggles of the two buildings now also count in a week whose only lesson turns a captive into a thrall. Until now they rested then, since the work didn’t matter.'],
-['No free bed or cell','As today: they wait in the building until there is one, and the recovery starts when they join.'],
+['No free bed or cell','The conversion can’t be started. Until now it could, and they waited in the building for a place.'],
 ['Thrall sent back, then turned again','It starts anew, with the new trainer’s weeks.'],
-['The epithet Count to Ten','A wrathful person wins over a 5★ captive: “It took weeks of talking in the Training Pit” becomes “It took a week of talking in the Training Hall”.'],
+['The epithet Count to Ten','A wrathful person converts a 5★ captive who needs 10 weeks or less to recover. That takes the very best trainer, or a captive with helpful traits. Its line: “Wrathful. They stayed calm for a whole week.”'],
 ['Events','Any event that speeds up a conversion shortens the recovery instead. I check their stories for “weeks of talking”.'],
-['Trait cards','22 traits get one more line, such as “Recovers from captivity 50% slower”.'],
-['Balance','With a level 6 trainer, a 3★ loses about 5 weeks of work, a 5★ about 8. It goes into the balance pass that is planned anyway.']
+['Balance','With a level 6 trainer, a 2★ loses about 2 weeks of work, a 5★ about 12. It goes into the balance pass that is planned anyway.']
 ].map(c=>`<div class="ch"><b>${c[0]}</b><span>${c[1]}</span></div>`).join('');
-const ro=new ResizeObserver(chart);ro.observe($('chart'));draw();
+draw();
 }
 </script></body></html>
