@@ -29,7 +29,7 @@ if [ "${1:-}" != quick ]; then
   lag=0; tools/lag.sh > "$out/lag" 2>&1 9>&- || lag=$?
   case $lag in
     0) echo "ok    no lag" ;;
-    3) echo "?     no lag: NOT MEASURED, other programs keep the PC busy. Run tools/lag.sh when it is quiet." ; grep '^busy' "$out/lag" ;;
+    3) echo "?     no lag: NOT MEASURED, other programs keep the PC busy. Run tools/lag.sh when it is quiet." ; grep '^busy' "$out/lag" || true ;;
     *) echo "RED   no lag"; cat "$out/lag"; red=1 ;;
   esac
 fi
