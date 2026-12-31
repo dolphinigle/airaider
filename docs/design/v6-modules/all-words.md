@@ -251,6 +251,7 @@ The numbers themselves, with sources and limits, stand on the owner's page.
 | Training | `LessonXp` | 10 × the teacher's work | nobody today |
 | Captives | `ConversionWork` | the teacher's work in Intimidation or Leadership | nobody today |
 | Fight | `Damage` | by level and attack | Relics; Units (Tall, Short); Fight (Whetstone) |
+| Fight | `ImprovisedDamage` | ⅔ of a fighter's, only asked of who has no fighting skill | Relics (Prodigy fighter) |
 | Fight | `Cooldown` | the attack's | Units (Tall) |
 | Fight | `Crit` | 5% | Units (Sharp-eyed); Fight (Keen) |
 | Quests | `WorldLevel` | 1 | Prestige (tier) |

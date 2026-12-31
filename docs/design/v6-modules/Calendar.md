@@ -74,7 +74,7 @@ The length of a year is the sum of its seasons and stands nowhere else. *(Claude
 
 | What | Where its row stands |
 |---|---|
-| The Farm makes no vegetables, grain or fruit in winter; flax, flowers, smokeleaf, mandrake go on | Work: the recipe's `SeasonIs` |
+| The Farm makes no vegetables, grain or fruit in winter; flax, flowers, smokeleaf, mandrake go on | Work: the recipe's `notIn` |
 | The Market is shut in winter without its Winter Stall; its warning | Trade |
 | Events of a season | Events |
 

@@ -186,12 +186,14 @@ One file for the groups `body`, `looks`, `height`, `mark`, `personality`, `mood`
 ### A relic effect, and a relic
 
 ```json
-{"key": "melee", "opensAt": 1, "bonus": {"stat": "SkillLevel", "of": "melee", "plus": 50}, "serves": {"HasSkill": {"skill": "melee"}}}
-{"key": "kitchen", "opensAt": 2, "bonus": {"stat": "UnitWork", "of": "kitchen", "share": 6000}, "serves": …}
-{"key": "melee-2-1", "effect": "melee", "star": 2, "type": "armour"}
+{"key": "melee", "opensAt": 1}
+{"key": "kitchen", "opensAt": 2, "weight": 50000}
+{"key": "melee-2-1", "effect": "melee", "star": 2, "tag": "armour"}
+"relics/effects/melee": {"bonuses": [{"stat": "SkillLevel", "of": "melee", "plus": 50}]}       (balance.json)
+"relics/effects/kitchen": {"bonuses": [{"stat": "UnitWork", "of": "kitchen", "share": 6000}]}
 ```
 
-A relic's `plus` and `share` are for one star *(Claude's)*. The relic's words: name "Barn Door Shield", story "A miller's daughter cut this shield from the barn door when bandits came. …". Source row: `["melee", 2, 1, "Wooden Shield", "Barn Door Shield", …, "Armour"]`; the fourth field ("Wooden Shield") is the type shown, the seventh the artist's text, left out. A picture for each: `assets:relics/`, 2,112, none missing.
+A relic's `plus` and `share` are for one star *(Claude's)*, and stand among the numbers of balance, since the paper makes some of them (Morale's, Terror's). **No field says whom an effect serves:** it serves whoever has the number it raises. An effect on one skill, building or attribute is called what that is called; only the other eight have words of their own. **A relic's key is the name of its picture,** so a building's relics keep the name of its first tier: `arena-2-1`, effect `colosseum`. The relic's words: name "Barn Door Shield", story "A miller's daughter cut this shield from the barn door when bandits came. …". Source row: `["melee", 2, 1, "Wooden Shield", "Barn Door Shield", …, "Armour"]`; the fourth field ("Wooden Shield") is the type shown, the seventh the artist's text, left out. A picture for each: `assets:relics/`, 2,112, none missing.
 
 ### An event
 
@@ -379,7 +381,7 @@ Decorations' marks stay in the row, since people wrote them. The old field `type
 |---|---|---|
 | 1 | `names`: old → new names: 53 buildings (the two new ones have only new names) (v5, tier 1, woodcut, relic effect), 99 toggles, 31 dispositions, 9 peoples, factions, enemy kinds, land kinds (the map's *Coast, Snow and ice, Snowy pine forest* are *Waterside, Tundra, Taiga* in the pictures and weathers) | each list one to one. **Toggles:** v5's label and the name the events use meet by building and tier in E-0648 `upgrades.txt`, all 99; 7 there are spelled otherwise than in `ledger.json` (Copying, Feeding, Carpets, Fertilizing, Blasting, Iron Tools, Glassware) and are matched by building and tier |
 | 2 | `goods`, `recipes` | 121 and 142; no good without a recipe; each input exists |
-| 3 | `buildings`, `upgrades`, `needs`, `comforts` | 55; 195 + 108 + 41 + 1; each good that can be made has its upgrade; the tree reaches every building from the four of the start |
+| 3 | `buildings`, `upgrades`, `needs`, `comforts` | 55; 489 upgrades: 195 toggles, 105 goods, 31 seats, 2 rooms, 66 supplies, 50 of tier 5, 40 specials; every upgrade that makes a good has its recipe, and every battle item its upgrade; the tree reaches every building from the four of the start |
 | 4 | `units`: skills, peoples, traits, backgrounds, archetypes, dispositions, injuries | 21, 9, 38, 165, 31; both ends of the 12 pairs; each archetype's disposition exists and is none of those that are only picked |
 | 5 | `fight`, `items`, `relics`, `finds` | 36 kinds, 20 classes, 29 moves; a kind's weight is 0 exactly where it has no picture; 22 battle items; 66 and 2,112; every loot row's thing exists |
 | 6 | `map`, `factions`, `places` | 44, 360, 9; 4,320 and 4,680; ten rooms with a fight or curio and two with a boss a place; each of the 13 things in every place |

@@ -8,7 +8,8 @@
 
 - **The designer said go on 1 January 2027 (4243).** It holds for the whole plan: go on from the first task that is not done, ask nothing back.
 - **Done: 2.1** (`v6/README.md`: the one command `v6/check.sh`), **2.2** (the core; a tiny game that shows its use: `Core.Tests/World`), **2.3** (the languages), **2.4** (saving and playing again), **2.5** (content and words), **2.6** (the session), **2.7** (the text game).
-- Folder 1: **3.1a in work,** then 3.2 and on along the long chain (v6-work.md section 8).
+- **3.1a done** (the rows of units, fort, stock, needs, recipes, items, relics, recovery, feelings; their converters: [v6/tools/content](../v6/tools/content/README.md)). A word of a system not built yet stands in `v6/packages/simulation/Modules/NotBuiltYet.cs` until its module is written, and goes from there with it.
+- Folder 1: **3.2 in work,** then on along the long chain (v6-work.md section 8): 3.4, 3.5, 3.6 …
 - Folder 3: **2.9 done** ([tools/media](../v6/tools/media/README.md), [v6-media.md](design/v6-media.md) part 7). Open: the same measurements on the designer's Windows PC, with packs beside the game and `-- --measure`. Now **3.1b in work** (the people: looks, voices, names, stories, lines).
 - Folder 5: **2.10 done** ([v6-play.md](v6-play.md)); **2.8 done,** the Kit's first part with all its drawn pieces (`v6/apps/game/Kit`). Free for a task.
 - **Who (point 4146, the last word; not 4141 to 4145): folder 1 is the main implementor** and leads the building. **Folders 3 and 5 help it once the designer has said go,** with the tasks folder 1 gives them.

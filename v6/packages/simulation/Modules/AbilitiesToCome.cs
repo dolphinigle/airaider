@@ -6,14 +6,6 @@ namespace Misfits.Modules;
 
 // What buildings and upgrades can do in systems still to be built. Each record moves into its own module when that is written (NotBuiltYet).
 
-// Work
-/// <summary>It has tiles, each for a good.</summary>
-internal sealed record MakesGoods : Ability;
-/// <summary>What is done here keeps the thralls in hand.</summary>
-internal sealed record GivesControl : Ability;
-/// <summary>Whoever lies here loses a wound a week, for its fee.</summary>
-internal sealed record Heals : Ability;
-
 // Prestige
 internal sealed record GivesPrestige(Seq<Amount> ByTier) : Ability;
 /// <summary>What is done here is Prestige; and the more there is of what it counts, the better it works.</summary>
@@ -54,12 +46,6 @@ internal enum Difficulty { Easy, Medium, Hard, Nightmare }
 internal sealed record AimsReward(int Times) : Ability;
 /// <summary>One kind of reward the player doesn't want comes only this often.</summary>
 internal sealed record ShunsReward(Share Times) : Ability;
-
-// Items and Relics
-internal sealed record OpensInventory : Ability;
-internal sealed record OpensBattleItems : Ability;
-internal sealed record OpensRelics : Ability;
-internal sealed record CombinesRelics : Ability;
 
 // Trade
 /// <summary>Goods up to its own tier.</summary>

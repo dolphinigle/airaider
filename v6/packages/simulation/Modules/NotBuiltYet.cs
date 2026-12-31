@@ -11,18 +11,17 @@ namespace Misfits.Modules;
 internal sealed class NotBuiltYet : Module
 {
     private static readonly string[] Numbers =
-        ["Wage", "TraitMood", "QuestGold", "Damage", "Cooldown", "Crit", "Effectiveness", "Keeping", "BattleItemUpkeep", "RelicStrength", "BoardCards", "EscapeGap"];
+        ["Wage", "TraitMood", "QuestGold", "Damage", "Cooldown", "Crit", "Effectiveness", "Keeping", "BattleItemUpkeep", "RelicStrength", "BoardCards", "EscapeGap",
+         "Hp", "Morale", "Dread", "Takes", "LeadsSquad", "ImprovisedDamage"];
 
     public override void Add(Registry to)
     {
         Number("Attribute", Aspect<string>.By(Whichever<AttributeKind>));
         Number("BornAttribute", Aspect<string>.By(Whichever<AttributeKind>));
+        Number("SkillLevel", Aspect<string>.By(Whichever<Skill>));
         Number("UnitWork", Aspect<string>.By(Whichever<BuildingKind>));
         foreach (string name in Numbers) Number(name);
 
-        to.Says<MakesGoods>();
-        to.Says<GivesControl>();
-        to.Says<Heals>();
         to.Says<GivesPrestige>();
         to.Says<EarnsPrestige>();
         to.Says<Teaches>();
@@ -40,10 +39,6 @@ internal sealed class NotBuiltYet : Module
         to.Says<OffersQuests>();
         to.Says<AimsReward>();
         to.Says<ShunsReward>();
-        to.Says<OpensInventory>();
-        to.Says<OpensBattleItems>();
-        to.Says<OpensRelics>();
-        to.Says<CombinesRelics>();
         to.Says<SellsGoods>();
         to.Says<SellsInWinter>();
         to.Says<DealsRequests>();

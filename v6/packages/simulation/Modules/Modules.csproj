@@ -7,5 +7,10 @@
     <ProjectReference Include="../Fight/Fight.csproj" />
     <ProjectReference Include="../Fort/Fort.csproj" />
     <ProjectReference Include="../Needs/Needs.csproj" />
+    <ProjectReference Include="../Work/Work.csproj" />
+    <ProjectReference Include="../Items/Items.csproj" />
+    <ProjectReference Include="../Relics/Relics.csproj" />
+    <ProjectReference Include="../Captives/Captives.csproj" />
+    <ProjectReference Include="../Relations/Relations.csproj" />
   </ItemGroup>
 </Project>

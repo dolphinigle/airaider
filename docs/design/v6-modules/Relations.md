@@ -181,7 +181,7 @@ After a good meeting the romance is thrown at once, inside 2 to 4.
 | Table | Fields | Today |
 |---|---|---|
 | Opposite traits | two traits | v5 `data` `PERSONALITY_PAIRS`; belongs to Units' traits |
-| What a trait does to feelings | trait, looks, manner, romance times, break-up times | `P.relations.looks`, `.manner`, `.romance.traits`, `.breakup.traits`: a table of Relations' own, a row a trait, so that no trait's name stands in code and Units knows nothing of feelings |
+| What a trait does to feelings (14 traits) | trait, looks, manner, falls in love, breaks up, has children: times | `P.relations.looks`, `.manner`, `.romance.traits`, `.breakup.traits`: a table of Relations' own, a row a trait, so that no trait's name stands in code and Units knows nothing of feelings |
 | Statuses | rank, name, threshold | `P.relations.status`; words in `STATUS_WORD` |
 | Family ties | tie, words for a man, a woman, a person; opinion; weight for a newcomer | `kin.ts` `KIN_WORD`, `P.relations.family`, `.kinWeights` |
 | Moods | with all others in Needs | `P.moodlets.kinds` |

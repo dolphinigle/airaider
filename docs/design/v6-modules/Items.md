@@ -73,7 +73,7 @@ No step. The goods battle items use are taken by Quests as the squad leaves (`Sq
 
 | Table | Fields | Today |
 |---|---|---|
-| Items (16 kinds) | effects, whom it may be used on, its choice, value rule, stars it comes in, picture, name | `v5/src/engine/inventory/index.ts` `FAMILIES`; names and pictures E-0711, E-0670 |
+| Items (16 kinds) | stars it comes in, whether it is for a single skill, name, worth of each star (`balance.json`); with task 3.10 its effects and whom it may be used on | `v5/src/engine/inventory/index.ts` `FAMILIES`; names and pictures E-0711, E-0670 |
 | Value by level | 21 numbers | `P.loot.easyReward` |
 | Level by item and star | | `P.loot.itemLevel` |
 | Battle items (22) | tier, who may carry, goods, effects, what it answers, what unlocks it | `v5/src/engine/data/battleItems.ts`, numbers in `P.items` |
@@ -119,12 +119,12 @@ After a skill comes or goes, Units looks at the attack again: the main skill nev
 
 **Value in gold** (v5 loot/table.ts:135)
 
-- Most items: `P.loot.easyReward` at the level in `P.loot.itemLevel`. *Raise one skill 3★: level 13: 514.*
+- Most items: `P.loot.easyReward` at the level in `P.loot.itemLevel`. *Raise one skill 3★: level 13: 525.*
 - A half star missing in the table: the rounded middle of its neighbours' levels.
-- Books: that × `skillXpScale` (one skill 3.353, random 4.4745, any 2.4448); a 1★ book of one or a random skill × 0.5. *One skill 3★: 387 × 3.353 = 1,298 gold and XP. 1★: 22 × 3.353 × 0.5 = 37.*
+- Books: that × `skillXpScale` (one skill 3.3431, random 4.4426, any 2.4536); a 1★ book of one or a random skill × 0.5. *One skill 3★: 395 × 3.3431 = 1,321 gold and XP. 1★: 22 × 3.3431 × 0.5 = 37.*
 - Healing potion: the fee of an injury of its star. *2★: 74.*
 - Orbs: 10 + 22.5 × (star − 1) (1522). *3★: 55.*
-- **Sells for half,** whole gold (`sellShare`). *514: 257.*
+- **Sells for half,** whole gold (`sellShare`). *525: 262.*
 
 **Battle items**
 
