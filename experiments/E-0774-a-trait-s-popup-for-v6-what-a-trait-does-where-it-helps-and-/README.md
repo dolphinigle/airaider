@@ -49,3 +49,10 @@ Round 3 (points 4124, 4128), waiting for the designer:
 - **The eleven carvings are drawn** (`carvings/`, two sheets on Codex, 53 and 75 s, the merc's laurel attached): all recognised by Haiku at 50 px, no join seen. Two pairs shared a colour and looked alike: Faction is teal now, Decoration rose. Haiku can't guess "Attribute" from an ox and a fox. The page shows them side by side under "The carvings".
 - Checked: `look.mjs` (150 popups) and `lookunit.mjs` (48 people, every click): nothing cut, nothing missing, no errors.
 
+Round 4 (point 4130), waiting for the designer:
+
+- **Accepted:** the trait, attribute, skill and person popups (the person's look is that of the painted unit pages, not of the older working page in the mock); the carvings Skill, Omen, Decoration, Item, Enemy (`docs/img/concept-art/popup-strips/`).
+- **27 more popups, one to three of each of the other kinds** (`mock/more.py`: enemy, injury, mood, epithet, ability, attack change, damage, enemy change, battle item, item, decoration, building, toggle, need, faction, quest condition). Rules and their numbers are v6's; HP, stock, weeks left, favour, price and output are examples.
+- **Trait, Attribute, Injury, Mood, Fighting, Faction again, two tries each** (sheets 3 and 4, 90 and 92 s on Codex, the merc's laurel attached), now with a winder that belongs to the subject. The popups use trait B, attribute B, injury A, mood B, fighting A, faction B until the designer picks (`PICK` in `build.py`).
+- Checked: 177 popups and 48 people measured, every click, no errors; Haiku on seven of them: numbers without a unit mended.
+
