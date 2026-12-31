@@ -13,7 +13,6 @@ public sealed class ContentRulesTests
     private static readonly ContentFiles Right = WithFewLooks(ContentFolder.Read(RealContent.Folder), "catkin-man/", "northerner-man/");
 
     [Theory]
-    // Units
     [InlineData("units/traits", "brave", "\"opposite\": \"craven\"", "\"opposite\": \"kind\"", "its opposite kind has another one.")]
     [InlineData("units/bodies", "beefy", "\"ofMan\"", "\"about\"", "about")]
     [InlineData("units/attack/moves", "cleave", "\"reach\": \"front-and-next\"", "\"reach\": \"front\"", "\"hitOnNext\" is for a move")]
@@ -38,6 +37,9 @@ public sealed class ContentRulesTests
     [InlineData("units/voices", "bard/man", "\"gender\": \"man\"", "\"gender\": \"woman\"", "there is another one for the same people.")]
     [InlineData("units/moments", "orders/hired", "[\"merc\"]", "[\"captive\"]", "it is for mercs, thralls or both.")]
     [InlineData("units/figure-sounds", "blow/chop", "\"group\": \"sharp\", ", "", "a sound has a group; silence has neither.")]
+    public void AMistakeAboutPeopleIsFoundInItsRow(string file, string row, string right, string wrong, string says) => AMistakeIsFoundInItsRow(file, row, right, wrong, says);
+
+    [Theory]
     // Fort
     [InlineData("fort/buildings", "smithy", "\"needs\": [[\"mine\"]]", "\"needs\": [[\"smithy\"]]", "nobody can ever build it")]
     [InlineData("fort/buildings", "infirmary", "\"name\": \"patient\"", "\"name\": \"doctor\"", "two of its jobs have the same name.")]
