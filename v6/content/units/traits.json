@@ -32,7 +32,7 @@
   {"key": "quiet", "group": "personality", "opposite": "gregarious", "bonuses": [{"stat": "BornAttribute", "of": "intelligence", "plus": 100}, {"stat": "BornAttribute", "of": "charisma", "plus": -100}, {"stat": "UnitWork", "of": "library", "share": 10000}]},
   {"key": "reckless", "group": "personality", "opposite": "patient", "bonuses": [{"stat": "BornAttribute", "of": "dexterity", "plus": 100}, {"stat": "BornAttribute", "of": "constitution", "plus": -100}, {"stat": "UnitWork", "of": "port", "share": 10000}]},
   {"key": "sanguine", "group": "mood", "bonuses": [{"stat": "TraitMood", "plus": 200}]},
-  {"key": "scarred", "group": "mark"},
+  {"key": "scarred", "group": "mark", "isNotInherited": true},
   {"key": "sharp-eyed", "group": "mark", "bonuses": [{"stat": "Crit", "plus": 5000}]},
   {"key": "short", "group": "height", "opposite": "tall", "bonuses": [{"stat": "Damage", "share": -5000}]},
   {"key": "straight", "group": "orientation", "weight": 90},

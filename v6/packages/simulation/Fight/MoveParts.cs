@@ -38,5 +38,3 @@ public sealed record HarderOnHurt(Share Size) : MovePart;
 public sealed record HarderWhenHurt(Share Size) : MovePart;
 /// <summary>From one use to the next, until it is there.</summary>
 public sealed record HarderEachUse(Share From, Share Step, Share Until) : MovePart;
-/// <summary>The hit is of one of the fighter's own kinds of damage.</summary>
-public sealed record ChangesDamage : MovePart;

@@ -1,3 +1,5 @@
+using System.Collections.Immutable;
+
 namespace Misfits.Core;
 
 /// <summary>Hands out dice for a purpose and what they are about: the subject, then the count. The game's own or, for an estimate, test dice.</summary>
@@ -31,6 +33,29 @@ public sealed class Dice
     public bool Chance(Share share) => Below(Share.Whole) < share.Parts;
 
     public T Pick<T>(IReadOnlyList<T> from) => from[Below(from.Count)];
+
+    /// <summary>One of these, each as often as its weight says beside the others'.</summary>
+    public T Pick<T>(IReadOnlyList<T> from, Func<T, int> weight)
+    {
+        int thrown = Below(from.Sum(weight)), at = 0;
+        while ((thrown -= weight(from[at])) >= 0) at++;
+        return from[at];
+    }
+
+    /// <summary>The same from a table of content: what, and how often.</summary>
+    public T Pick<T>(ImmutableSortedDictionary<T, int> odds) where T : notnull => Pick([.. odds], one => one.Value).Key;
+
+    /// <summary>All of them in a new order.</summary>
+    public Seq<T> Shuffle<T>(IEnumerable<T> all)
+    {
+        T[] mixed = [.. all];
+        for (int last = mixed.Length - 1; last > 0; last--)
+        {
+            int other = Below(last + 1);
+            (mixed[last], mixed[other]) = (mixed[other], mixed[last]);
+        }
+        return Seq.Of<T>(mixed);
+    }
 
     private ulong Next() => Mix(_state += Stride);
 

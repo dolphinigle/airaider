@@ -7,6 +7,7 @@ namespace Misfits.Calendar.Tests;
 public sealed class DateTests
 {
     private static readonly Key<Season> Winter = new("winter"), Spring = new("spring");
+    private static readonly TestGame First = new(new CalendarModule());
     private readonly TestGame _game = Started(at: 2);
 
     [Theory]
@@ -88,7 +89,7 @@ public sealed class DateTests
 
     private static TestGame Started(int at)
     {
-        TestGame game = new(new CalendarModule());
+        TestGame game = First.Again();
         game.Do(change => change.StartAt(at));
         return game;
     }

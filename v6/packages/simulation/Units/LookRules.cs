@@ -43,10 +43,8 @@ internal static class LookRules
     {
         if (look.Skill is null == look.Style is null) yield return "it has a skill or a style, one of them.";
         if (look.Skill is { } skill && reading.Def(skill).Group == SkillGroup.Combat) yield return $"{skill} is for fighting: it needs a style.";
-        if (look.Style is { } style && !Fits(reading.Def(style), look.People)) yield return $"no {look.People} fights as {style}.";
+        if (look.Style is { } style && !reading.Def(style).Fits(look.People)) yield return $"no {look.People} fights as {style}.";
     }
-
-    private static bool Fits(Style style, Key<People> people) => style.Peoples.Count == 0 || style.Peoples.Contains(people);
 
     private static IEnumerable<string> OfSounds(Reading reading, Look look) =>
     [
@@ -70,14 +68,12 @@ internal static class LookRules
     {
         if (grades.Looks.Count == 0) return ["it has no looks."];
         LookGroup group = reading.Def(grades.Looks[0]).Group;
-        Seq<Look> looks = reading.Get(Looks.Of, group);
+        Seq<Look> looks = reading.At(Looks.Of, group);
         if (!looks.Select(look => look.Key).ToHashSet().SetEquals(grades.Looks)) return ["its looks are not those of one group, all of them."];
         return group.For == Standing.Merc
-            ? OfEverybody(grades, grades.Archetypes, reading.Defs<Archetype>().Where(one => CanBe(one, group)).Select(one => one.Key), looks.SelectMany(look => look.Archetypes))
+            ? OfEverybody(grades, grades.Archetypes, reading.Defs<Archetype>().Where(one => one.Fits(group.People, group.Gender)).Select(one => one.Key), looks.SelectMany(look => look.Archetypes))
             : OfEverybody(grades, grades.Dispositions, reading.Defs<Disposition>().Select(one => one.Key), looks.SelectMany(look => look.Dispositions));
     }
-
-    private static bool CanBe(Archetype archetype, LookGroup group) => archetype.Genders.Contains(group.Gender) && (archetype.Peoples.Count == 0 || archetype.Peoples.Contains(group.People));
 
     /// <summary>Everybody who can be of this group gets one of its looks and has a grade for each.</summary>
     private static IEnumerable<string> OfEverybody<TWho>(LookGrades grades, ImmutableSortedDictionary<Key<TWho>, string> graded, IEnumerable<Key<TWho>> everybody, IEnumerable<Key<TWho>> dealt)
@@ -93,7 +89,7 @@ internal static class LookRules
         from gender in Enum.GetValues<Gender>()
         from standing in Drawn
         from does in reading.Defs<Skill>().Where(skill => skill.Group != SkillGroup.Combat).Select(skill => (Skill: (Key<Skill>?)skill.Key, Style: (Key<Style>?)null))
-            .Concat(reading.Defs<Style>().Where(style => Fits(style, people.Key)).Select(style => (Skill: (Key<Skill>?)null, Style: (Key<Style>?)style.Key)))
-        where reading.Get(Looks.Of, new(people.Key, gender, standing, does.Skill, does.Style)).Count == 0
+            .Concat(reading.Defs<Style>().Where(style => style.Fits(people.Key)).Select(style => (Skill: (Key<Skill>?)null, Style: (Key<Style>?)style.Key)))
+        where reading.At(Looks.Of, new(people.Key, gender, standing, does.Skill, does.Style)).Count == 0
         select $"there is no look for a {standing} ({gender}) of {(object?)does.Skill ?? does.Style}.";
 }

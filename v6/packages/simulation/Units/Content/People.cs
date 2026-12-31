@@ -25,6 +25,8 @@ public sealed record Trait(Key<Trait> Key, TraitGroup Group) : IRow<Trait>
     public Key<Trait>? Stronger { get; init; }
     /// <summary>How often it is dealt, where the traits of a group don't come equally often.</summary>
     public int Weight { get; init; } = 1;
+    /// <summary>Life gave it to them, so no child has it from a parent.</summary>
+    public bool IsNotInherited { get; init; }
 }
 
 /// <summary>What somebody was before.</summary>

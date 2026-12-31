@@ -50,11 +50,9 @@ def mods():
         for one, number in numbers.items():
             part, plain = parts[one]
             does.append({part: {'size': share(number + plain), **({'for': share(time)} if time else {})}})
-        if name == 'Element':
-            does.append({'ChangesDamage': {}})
         fits = RULES['mods'].get(name, {})
         rows.append({'key': key(name), 'does': does, 'notOn': [MOVE_KEY[one] for one in fits.get('notOn', [])],
-                     'onlyOnSingleFoe': fits.get('onlyOnSingleFoe'), 'forFoes': name in PARAMS['foes']['dealtMods']})
+                     'onlyOnSingleFoe': fits.get('onlyOnSingleFoe'), 'bringsElement': name == 'Element', 'forFoes': name in PARAMS['foes']['dealtMods']})
         names[key(name)] = {'name': name}
     if {names[one]['name'] for one in names} != {*WORDS['ABILITY_MODS'], 'Element'}:
         stop('the mods and their numbers are not the same ones')

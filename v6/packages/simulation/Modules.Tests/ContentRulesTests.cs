@@ -14,6 +14,11 @@ public sealed class ContentRulesTests
 
     [Theory]
     [InlineData("units/traits", "brave", "\"opposite\": \"craven\"", "\"opposite\": \"kind\"", "its opposite kind has another one.")]
+    [InlineData("units/traits", "brave", "\"of\": \"strength\", ", "\"of\": \"strength\", \"whom\": {\"WholeGame\": {}}, ", "its BornAttribute is for whoever has it")]
+    [InlineData("units/numbers", "units", "[[1, [[0, 50], [1, 50]]], ", "[", "\"mods\" needs a row for each star.")]
+    [InlineData("units/numbers", "units", "[\"mark\"]", "[\"mood\"]", "Mood is thrown twice.")]
+    [InlineData("units/numbers", "units", "\"tall\": \"tall\"", "\"tall\": \"brave\"", "brave is no height.")]
+    [InlineData("units/commonness", "lots", "\"weight\": 3000", "\"weight\": 0", "each counts for something.")]
     [InlineData("units/bodies", "beefy", "\"ofMan\"", "\"about\"", "about")]
     [InlineData("units/attack/moves", "cleave", "\"reach\": \"front-and-next\"", "\"reach\": \"front\"", "\"hitOnNext\" is for a move")]
     [InlineData("units/attack/styles", "melee/polearm", "\"class\": \"melee\"", "\"class\": \"cooking\"", "cooking is not for fighting.")]

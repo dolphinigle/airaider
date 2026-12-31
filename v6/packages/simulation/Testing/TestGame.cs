@@ -15,13 +15,7 @@ public sealed class TestGame
     private static readonly Lazy<ContentFiles> OwnContent = new(() => ContentFolder.Read(Folder));
     private readonly Rules _rules;
 
-    public TestGame(params IEnumerable<Module> modules) : this(Content, modules) { }
-
-    public TestGame(ContentFiles content, params IEnumerable<Module> modules)
-    {
-        _rules = new(content, [.. modules, new TryingModule()]);
-        Now = _rules.Read(_rules.Start(seed: 7));
-    }
+    public TestGame(params IEnumerable<Module> modules) : this(new Rules(Content, [.. modules, new TryingModule()])) { }
 
     private TestGame(Rules rules)
     {

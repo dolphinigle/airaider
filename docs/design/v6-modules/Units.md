@@ -17,29 +17,32 @@ A mercenary, a captive and a thrall are **one kind** with a `Standing`. Their jo
 | Field | What | Why kept |
 |---|---|---|
 | `Standing` | here: `Merc`, `Captive`, `Thrall`; not here: `Unmet`, `Retired`, `Gone` | `Unmet`: made already, waiting unopened in Finds, or a child of ours whose return waits its turn (Relations). `Retired`: Retirement keeps track of them and can call them back. `Gone`: dismissed, let go, sold, escaped, left hungry, contact cut |
-| `LeftIn`, `LeftBy` | week and cause, once they left | the card, the memories, the family tree |
+| `MadeAs` | merc or captive: what they were made to be *(Claude's)* | the life story and the group of looks are of that kind, whatever they become |
+| `LeftIn`, `LeftBy` | week and cause, once they left. Whoever retired and is then gone for good left when they retired | the card, the memories, the family tree |
 | `BackSince` | the first week they are here again after retiring, or none | "came back"; when they may retire again |
 | `WeeksAway` | weeks spent retired, all together | so that `WeeksWithUs` counts only the time here *(Claude's)* |
 | `Avatar` | yes or no | the player's own merc |
-| `Name`, `FamilyName` | text | rolled; the player can change it. The family name ties kin |
+| `Name`: given and family name | text | rolled; the player can change it. The family name ties kin |
 | `NameList` | key | the list it was dealt from (`southern-desert`); made-up kin get their names from the same one |
 | `Title` | text | the avatar's, or the player's |
 | `Race`, `Gender` | keys | rolled |
 | `Attributes` | five numbers in hundredths, 500 to 1,500 | rolled once; a trade item moves them |
 | `MainSkill` | key | chosen once, never changes (1019) |
+| `OtherStyle` | key, or none | the style of a second combat skill, which never fights |
 | `Traits` | keys, in order | rolled. Body, looks, height, mark, personality, mood, orientation, each a row of one content table |
 | `Background` | key | rolled; it never changes, only what it is called |
+| `Story` | 0 or 1 | which of the two life stories written for people like them; it never changes |
 | `Archetypes` | one or two keys, in order | rolled or picked. The first is dominant (3793) |
 | `Disposition` | key, thralls only | from the first archetype; the player can change it |
 | `BodyType`, `Height` | key, centimetres | from the look's row (D-1212), since the picture shows them; the player can change both |
 | `Look` | key of a look in the cast. A drawn look lies over it, in `Drawn` | kept for good (D-0911) |
-| `Voice` | key of a voice set; a made one lies over it, in `Drawn` | the first archetype's, for a thrall the disposition's; the player can pick another |
+| `Voice` | only the player's own pick *(Claude's)*; a made one lies over it, in `Drawn` | without a pick it is worked out: the first archetype's, for a captive or thrall the disposition's. So a voice recorded later is heard at once, and a change of archetype or standing needs no second step |
 | `Joined` | the week they came to us, as whatever they were then; never changes | how long they are here; Relations asks for it |
 | `StandingSince` | the week they became what they are now: set when they join, and anew with every `StandingChanged`; coming back from retirement leaves it alone | **the date everybody has (4127):** a merc "Joined" or, once a captive, "Converted"; a thrall "Enthralled"; a captive "Captive since". Captives are sorted by it. "Converted" when it is later than `Joined` *(Claude's)* |
 | `LevelRoseIn` | the week their level last rose | events ask for it (`JustLevelledUp`) |
 | `From` | a `Line`: where they come from | 2685 |
 
-**Table `Skill`,** by unit and skill: `Star` (in half stars, 2 to 10), `Level` (whole), `Xp` (hundredths, towards the next level).
+**Table `Skill`,** a row a unit *(Claude's)*, in it by skill: `Star` (in half stars, 2 to 10), `Level` (whole), `Xp` (hundredths, towards the next level).
 
 **Table `Injury`:** unit, kind (arm, leg, head, face, chest), star in half stars, which of its four names, the week. Its number gives the age.
 
@@ -64,7 +67,7 @@ A mercenary, a captive and a thrall are **one kind** with a `Standing`. Their jo
 
 **Table `Leaving`:** unit, way (dismissed, let go, retires). Taken back until End week.
 
-**Part `Names`:** every name used in this game. It holds those who left, kin, envoys and leaders too, so none ever returns (D-1186). A name the player gives is put in too (4200). For family names also when each was last dealt.
+**Part `UsedNames`:** every name used in this game. It holds those who left, kin, envoys and leaders too, so none ever returns (D-1186). A name the player gives is put in too (4200). Family names stand in the order in which they were last dealt.
 
 **Part `PeopleSettings`:** the seven steps of each orientation (Almost none, Far fewer, Fewer, Default, More, Lots, Extreme; 4077), and `Shown`: men, women or both in the game's pictures (273, 3845). In the state and not in the profile, because both change what is rolled. *(Claude's)* `Shown` stands here and not in Quests, which only reads it for its curios and enemies: a child's gender needs it too, and Units can't ask Quests.
 
@@ -112,8 +115,8 @@ All are free. All but `Dismiss` and `LetGo` happen at once. **All are refused fo
 
 | Call | Who asks | What |
 |---|---|---|
-| `Make(change, order, dice)` | Finds, NewGame, Relations (a child) | a new person, `Unmet`, from an order: standing, star promises, leans, race, gender, background, family; or a child's ticket, on which everything is at 100% (part 10) |
-| `WhatIsPassedOn(unit)`; `RollChild(one parent's, the other's, dice)` | Relations: both at the birth | what a parent passes on; the child's ticket (part 10, "A child of two mercs"). Neither makes a unit |
+| `Make(order)`, `Make(ticket, from)` | Finds, NewGame, Relations (a child) | a new person, `Unmet`, from an order: merc or captive, where from, and leans (a skill with its least star, people, gender, a trait, a background, each with its strength); or from a child's ticket, on which everything is at 100% (part 10). The dice are the person's own, by their number |
+| `WhatIsPassedOn(unit)`; `RollChild(dice, one parent's, the other's)` | Relations: both at the birth | what a parent passes on; the child's ticket (part 10, "A child of two mercs"). Neither makes a unit |
 | `AskThrallWords(change, unit)` | Captives, as `MakeThrall` begins; own `SetDisposition` | the AI is asked for the thrall's way of speaking and lines; until then the disposition's stand in |
 | `MakeFrom(change, list)` | NewGame | one built from points |
 | `Rewrite(change, unit, field, value)` | NewGame, before Begin, for the avatar only | a flavor text or word of the avatar: part 10, "The avatar's flavor" |
@@ -130,7 +133,7 @@ All are free. All but `Dismiss` and `LetGo` happen at once. **All are refused fo
 | `Forget(change, units)` | Records, once a year | their rows go; refused for anybody here, retired or `Unmet` |
 | `RaiseStar`, `LowerStar`, `AddSkill`, `ForgetSkill`, `MoveAttribute`, `DealAttack` | Items | the owner of the items decides who may |
 | `AddTrait`, `DropTrait` | `SetHeight` here (Tall, Short); no module above today | takes the opposite away first |
-| `DealName(change, race, gender, list, family)` | Factions (envoys, leaders: `list` empty, so any of their people's, by size), Relations (kin: the family's list and name) | from the same used names |
+| `DealName(dice, race, gender, lists, family)` | Factions (envoys, leaders: `lists` empty, so any of their people's, by size), Relations (kin: the family's list and name) | from the same used names |
 
 **Effects** it adds to the shared language: `Wound`, `Heal`, `GiveXp`, `RaiseStar`, `LowerStar`, `AddSkill`, `ForgetSkill`, `MoveAttribute`, `DealAttack`.
 
@@ -151,7 +154,7 @@ All are free. All but `Dismiss` and `LetGo` happen at once. **All are refused fo
 | `Stat` | Basis | Limits | Raised today by |
 |---|---|---|---|
 | `Attribute` | attribute as born, less injuries | none above | Relics (one, all five); the attack's passive (+1) |
-| `BornAttribute` | the rolled number | none | race (±1), body and personality traits (±1, Very ±2) |
+| `BornAttribute` | the rolled number | none | race (±1), body and personality traits (±1, Very ±2). *These are bonuses somebody brings along (`GivesTo`): looked up only for whom a number is worked out, so they hold for whoever is not met yet or gone, and cost nothing for all the others* |
 | `SkillLevel` | the lower of own level and `Supported` | never under 0 | Relics (one skill, all skills), then the shares of part 10 |
 | `Hp` | part 10 | | Relics; class steps; battle items (Fight) |
 | `SkillXp` | the XP a week of work or a quest gives | | nobody; the ×4 of part 10 is a rule of its own |
@@ -201,6 +204,9 @@ Making a person throws dice under their own purpose and number, so it is the sam
 | Sounds a figure can have | lists for each field, other names, stand-ins; the category of each | `experiments/E-0758…/pose-sounds.json`, `list.json` |
 | Voices (377: 165 archetypes, 31 dispositions, him and her where both exist) | clips by kind of noise | `docs/design/voices.md`; recorded so far 242 (1 January), assets `v6/voices/index.json`. One not recorded is silent |
 | Names | 16 lists: men, women, family. The five made peoples' come from the accepted generator, run once; a list has one or more sources there, each with its share | `experiments/E-0418…/lists/` (4200; no longer v5's) |
+| `UnitNumbers`, 1 row | all odds of part 10 "Making somebody"; new for 4 weeks | `content/units/numbers`, made by `tools/content/making.py` from `P.roster`, `P.tickets.curveQ`, `P.fight.modOdds` |
+| Strengths of a lean (6) | word, chance: 100, 99, 95, 80, 75, 40% | `P.tickets.strength` |
+| How common an orientation is (7) | word, weight (4077) | part 10, step 12 |
 | Moves (29; v5's "abilities"), mods, passives, styles, elements | what each does in a fight, as a list of parts that Fight knows ([Fight.md](Fight.md) part 9) | `v5/src/engine/fight` data, `docs/design/combat.md` |
 | Attack names | parts | `data/pools/move-modifiers.json`, `move-actions.json` |
 | Injuries | five kinds, attribute, four names each | `content.ts` `INJURY_KINDS` |
@@ -306,11 +312,11 @@ Without a shift: Temperate (wage −20%, squad's quest gold −5%) / Greedy (+20
 2. **Attributes:** a whole number by `attrOdds` (10 is 21.8%, 5 and 15 are 0.1%), then −0.5 to +0.4, kept in 5.0 to 15.0.
 3. **Race** by weight (all equal); gender even. The setting `Shown` does not touch it: both sexes go on coming, and the player asks for one with the notices of the recruit building and the Captive Market (Finds' `SetWish`; 4030). *Claude's:* somebody found at a curio is of the sex the curio showed.
 4. **How many skills with stars:** 2 to 7 at 5, 55, 37, 2.7, 0.29, 0.01%. Of them 0, 1 or 2 combat ones at 50, 35, 15%; at least one is not.
-5. **Their stars:** 1½ to 5★, each half step 0.4 times as likely; a lean is a floor. A skill never gets less than its least star: 2★ Artistry, Leadership, Lore, Smithing, Roguery, Animal Handling, Doctor, Magic, Spirit; 3★ Alchemy; others 1½★.
+5. **Their stars:** 1½ to 5★, each half step 0.4 times as likely; a lean is a floor. A skill never gets less than its least star: 2★ Artistry, Leadership, Lore, Smithing, Roguery, Animal Handling, Doctor, Magic, Spirit; 3★ Alchemy; others 1½★. *How a skill finds its stars, as in v5:* a lean's skill gets its own throw. For the others the stars are thrown first: the first skill is any that isn't for fighting; a further one that needs 2★ or 3★ comes only while enough such stars were thrown; then the stars are handed out by chance, changed where a skill would get too few, and raised to its least where nobody can change. Combat skills come evenly, whatever they need. More leans than somebody can have skills: the highest stay.
 6. **Nature and Athletics** at 1★ for everybody (D-1080: not Survival). All levels 1.
 7. **Main skill.**
 8. **Background:** fits their best skills (those within 1★ of the best, three at most; one fitting two counts four times); 10% fit none (1628). It follows the skills and changes none of them.
-9. **Attack:** a move of the skill's class; how many mods by the star (`P.fight.modOdds`: *3★: 2, 3 or 4 at 55, 40, 5%*); at most one passive (+1 attribute) and one element. Magic has an element always. The style fits race and background: Natural weapons only wolfkin, catfolk, dragonkin; Beast form only humans, elves, orcs.
+9. **Attack:** a move of the skill's class; how many mods by the star (`P.fight.modOdds`: *3★: 2, 3 or 4 at 55, 40, 5%*); at most one passive (+1 attribute) and one element. Magic has an element always. The style is thrown among all that race can have, one of the background's own first *(Claude's: also for Magic, whose element then is its style's, else any; so nobody's look depends on the AI)*. All passives together come as often as one mod; for Melee and Ranged each of the four elements does too, one at most. Natural weapons only wolfkin, catfolk, dragonkin; Beast form only humans, elves, orcs.
 10. **Body traits:** 0, 1, 2 or 3 at 70, 25, 4, 1% (2914), each another attribute; a looks one is *Very* in 25%. Tall and Short are not among them: step 14.
 11. **Mark** 40%. **Personality** 1, 2, 3 at 25, 50, 25%, never both ends of a pair. **Mood** 30%.
 12. **Orientation:** Straight 90, Bisexual 5, Gay 4, Asexual 1 (437), changed by the settings, for later people only (3847). **Seven steps** (4077): each share is multiplied by its step, then the four are weighed against each other, so they always make 100 together and none can pass it. In whole numbers: weight = share × 3, 30, 100, 300, 900, 3,000 or 30,000. What a step gives with the other three on Default, in a hundred people:

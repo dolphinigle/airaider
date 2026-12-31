@@ -17,7 +17,6 @@ internal sealed class NotBuiltYet : Module
     public override void Add(Registry to)
     {
         Number("Attribute", Aspect<string>.By(Whichever<AttributeKind>));
-        Number("BornAttribute", Aspect<string>.By(Whichever<AttributeKind>));
         Number("SkillLevel", Aspect<string>.By(Whichever<Skill>));
         Number("UnitWork", Aspect<string>.By(Whichever<BuildingKind>));
         foreach (string name in Numbers) Number(name);

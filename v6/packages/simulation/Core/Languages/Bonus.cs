@@ -38,6 +38,9 @@ public abstract class Stat
     private static readonly Derived<(int Giver, Stat Stat), Seq<Bonus>> Given = new("bonuses of one giver", (reading, key) =>
         reading.Rules.All.Givers[key.Giver](reading, key.Stat).ToSeq());
 
+    private static readonly Derived<(Stat Stat, Whom Whom), Seq<Bonus>> Brought = new("bonuses somebody brings along", (reading, key) =>
+        reading.Rules.All.GiversTo.SelectMany(giver => giver(reading, key.Stat, key.Whom)).ToSeq());
+
     private protected Stat(string name)
     {
         Name = name;
@@ -53,6 +56,8 @@ public abstract class Stat
     internal Index<(Whom Whom, string? Of), Bonus> Bonuses { get; }
     /// <summary>The kind of content its "of" names, or none.</summary>
     internal abstract Type? OfWhat { get; }
+
+    internal IEnumerable<Bonus> BroughtBy(Reading reading, Whom whom, string? of) => reading.Get(Brought, (this, whom)).Where(bonus => bonus.Of == of);
 
     public static Stat<TheGame, TNumber> OfGame<TNumber>(string name) where TNumber : struct, IWhole<TNumber> =>
         new(name, (_, _) => [new WholeGame()]) { IsOfGame = true };
@@ -120,9 +125,15 @@ public static class Bonuses
         List<Bonus> all = [];
         foreach (Whom whom in stat.WhomsOf(reading, subject))
         {
-            all.AddRange(reading.At(stat.Bonuses, (whom, null)));
-            if (stat.Of is { } of) all.AddRange(reading.At(stat.Bonuses, (whom, of.Name(subject))));
+            Add(whom, null);
+            if (stat.Of is { } of) Add(whom, of.Name(subject));
         }
         return all.ToSeq();
+
+        void Add(Whom whom, string? of)
+        {
+            all.AddRange(reading.At(stat.Bonuses, (whom, of)));
+            all.AddRange(stat.BroughtBy(reading, whom, of));
+        }
     }
 }

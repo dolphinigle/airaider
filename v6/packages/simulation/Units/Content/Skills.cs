@@ -17,11 +17,15 @@ public sealed record AttributeKind(Key<AttributeKind> Key, int Order, Key<Skill>
 /// <summary>For fighting; had by everybody; or had only with stars.</summary>
 public enum SkillGroup { Combat, Common, Special }
 
+/// <summary>Whether an attack of this class is of an element: fire, frost.</summary>
+public enum Element { Never, Sometimes, Always }
+
 [Words("name")]
 public sealed record Skill(Key<Skill> Key, SkillGroup Group, Key<AttributeKind> Attribute) : IRow<Skill>
 {
     /// <summary>Nobody has it with fewer.</summary>
     public Star LeastStar { get; init; } = Star.Lowest;
+    public Element Element { get; init; }
 }
 
 /// <summary>A kind of wound: one part of the body, one attribute. It has other names at every star, and one of them is dealt.</summary>
