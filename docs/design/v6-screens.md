@@ -596,7 +596,7 @@ Each goes where Views has it. "No picture needed": it is made of Kit pieces and 
 | Discipline Yard, Captive Yard, Thrall Mess | the Tavern's sheet, with Terror for Morale |
 | Common Room, Bathhouse, Laundry, Mess Hall; ten Prestige buildings; Pillory Hall, Watchtower | Tavern; Museum; Torture Chamber |
 | Upgrades of the others | the Farm's and the Tavern's |
-| Quest: paused, log, an enemy's card, Skip battle | the mid-quest screen; the log a sheet at the left; the card a small paper as the good's popup |
+| Quest: paused, log, an enemy's card, Skip battle | the mid-quest screen; the log a sheet at the left; the card is the enemy's popup, made like a merc's ([popups.md](popups.md), points 4132, 4135) |
 | A lost quest's end | quest complete without celebration; no picture (2389) |
 | Quest board with no card or no quest picked; way back | empty planks as on `screens/quest-3-early-board`; the reveal's back arrow |
 | First week of a new game's report and paper | the quiet ones |

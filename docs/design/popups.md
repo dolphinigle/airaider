@@ -18,7 +18,7 @@
 
 ## All things that open one
 
-"Look": **have** = accepted; **new** = made anew for point 4132, waits for the designer.
+"Look": **have** = accepted; **new** = made for points 4132 and 4135, waits for the designer.
 
 ### People
 
@@ -26,6 +26,7 @@
 |---|---|---|---|---|
 | **A merc, thrall or captive,** where a face only speaks or is listed: comments in the paper and the report, stories, Relations, Calendar, "who has it" in a popup, a goal, a squad in the news | everybody | **the first page of their own page, the same screen, nearly full size** (4128), with the total of Morale or Terror but not what makes it. Button: their page | laurel, chain or bars in their rarity's colour | have |
 | **An enemy,** in a fight, on a quest's notice, in the news | 36 kinds, 20 classes | **like a person's, nearly full screen** (4132): its splash with name, level, kind, class, elite or boss; on the paper its figure, HP, damage, place in the line, ability, changes of its attack; what it is weak to and what it resists; the quest's mods; a line about its kind | enemy | new |
+| **An enemy type** ("Zombies"): its icon at each fight on a quest's route, on an enemy's popup, in a kind of damage's | 36, **the nine peoples of the factions too, apart from the faction** (4135) | what it is weak to and what it resists; the classes most of them fight as; who of ours deals the damage it is weak to, sorted and marked as for a kind of damage | enemy | new |
 
 ### What a person is
 
