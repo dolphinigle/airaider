@@ -49,3 +49,8 @@ U={'liswen':'elf-woman/bow-1','hesk':'orc-man/two-handed-heavy-1','rusk':'northe
 for n,u in U.items():
     im=Image.open('/mnt/work/airaider/airaider-splash-v6/keyed/'+u+'.webp').convert('RGBA'); f=im.crop((953,6,1246,306)); f=f.crop(f.getchannel('A').point(lambda v:255 if v>40 else 0).getbbox())
     g=Image.new('RGBA',(480,320),(214,190,146,255)); r=min(312/f.height,470/f.width); f=f.resize((round(f.width*r),round(f.height*r)),Image.LANCZOS); g.alpha_composite(f,((480-f.width)//2,320-f.height)); g.convert('RGB').save(O+n+'.webp',quality=90); print(n,im.size,f.size)
+# faces with a clear ground, so the card's wash shows; the older wedding event stands in for the new ones
+for n,u in U.items():
+    im=Image.open('/mnt/work/airaider/airaider-splash-v6/keyed/'+u+'.webp').convert('RGBA'); f=im.crop((953,6,1246,306)); f=f.crop(f.getchannel('A').point(lambda v:255 if v>40 else 0).getbbox()); f.save(O+'f-'+n+'.webp',quality=92)
+for v in (3,4):
+    if Path(EV+f'n0134-{v}.webp').exists(): pic(EV+f'n0134-{v}.webp',f'ev-n0134-{v}')
