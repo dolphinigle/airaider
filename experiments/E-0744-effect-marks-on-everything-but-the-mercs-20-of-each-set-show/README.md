@@ -102,6 +102,7 @@ The designer asked for the flag of the Terrace of broken weapons to sway, and fo
 - **In the game's form, 31 December** (`export.py quest deco`): 4,320 quest rooms, 5,401 curios (35,646 marks), 157 decorations (718). Checked as they are written: every kind known, every picture there, no curio missing.
 - **Sprites in the game's form, 31 December** (`unitgame.py cast|enemy|envoy` -> `raw/game/<set>/<sheet>.json`): 6,222 mercs and thralls, 72 envoys (their work pairs: `envoywork.py`); the enemies when their run ends. About 2,000 effects with names the game does not know ("other: windblown hair") are left out.
 - **The mercs lacked the second look the enemies had:** 70 by chance, 605 effects: 13% in the wrong spot, more than half of these glows. `merclook.py` asks it of all 6,222 (user unit `airaider-merc-look`, log `raw/merc-look.log`); `unitgame.py cast` then leaves out what is wrong. It counts by order in E-0737 `raw/data2`: do not build that anew before.
+- **What sways on people, in the game's files:** `swaygame.py` -> `raw/game/sway` (the standing picture without it, each piece, how each point moves), tried on the 22 pilots; run it when `airaider-sway-look` has ended.
 
 ## Next
 
