@@ -115,7 +115,7 @@ No step of its own. Quests runs it inside its walk (`RoomPlayed`). **Dice:** pur
 | Starred foe mods, 5 | Tough, Resistant, Strong, Fast, Poisonous | `P.foes.starCurve` |
 | Counter mods, 12 | name, what it does with its size, which item answers it | `P.fight.counter`, `P.foes.length`; Enemy Mods page |
 | Elite mods, 4 | name, its size, its size when answered | `P.items.elite` |
-| Enemy kinds, 36 | name, resists, weak to, people or not, how it leans to each archetype, raider or not | [enemy-types.md](../enemy-types.md) (resist, weak); leans in `data/foes.json` `types` (the Fae take Unknown's until they have their own, *Claude's*) |
+| Enemy kinds, 36 | name, resists, weak to, people or not, how it leans to each archetype, raider or not | [enemy-types.md](../enemy-types.md) (resist, weak); leans in `data/foes.json` `types` (the Fae's own: enemy-types.md) |
 | Foe names | by kind and archetype | v5's lists; Fae in E-0654 `names/fae.json` |
 | Damage types, 6 | Physical, Fire, Frost, Lightning, Dark, Spirit | |
 
@@ -248,6 +248,8 @@ The item that answers also gives the squad × 1.8225 damage. (`t4Gain`) Only its
 ## 12. Doesn't fit yet
 
 - **The balance's numbers for foes** suppose items by difficulty and relics by level (`P.foes.eLevels`). They are plain content. When the balancer changes an item or relic, these must follow; a test should hold the two together.
+
+- **The rules above have 16 classes, the pictures 20** ([unit-art.md](../unit-art.md) "Archetypes: twenty", point 2262): Berserker, Artillerist, Summoner and Monk are drawn but have no HP share, places or abilities, and each enemy kind has pictures for only 16 of the 20. Today's leans deal 94 pairs without a picture, 17 of them leaned to (Beasts, Demons and Greenskins as Balanced Fighters 3, Skeletons as Hexers 3, Slavers as Heavyweights 3). *Smallest mend:* four new rows in the classes, and a lean of 0 where a kind left the class out; only the Fae have both (v6-todo B56).
 
 ## 13. Questions for the designer
 

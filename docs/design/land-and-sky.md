@@ -169,7 +169,7 @@ Godot glides from the old values to the new over a few seconds, so nothing ever 
 | Sandstorm | brown-yellow, no clouds | thick, brown | sand flying sideways | flags stretched |
 | Ashfall | dark red-grey | some, grey | slow ash, a few embers | ash puffs |
 
-The snowy fort and snowy land show in winter only, so snow falls only in winter; never in the six lands without snow (above). Which land has which: `lands.json`. Countries' weathers: E-0700 `lands.txt`, a draft.
+The snowy fort and snowy land show in winter only, so snow falls only in winter; never in the six lands without snow (above). Which land has which: `lands.json`. Countries' weathers: E-0700 `lands.txt`, a draft, all 14. Rain and thunderstorm never come in winter (C), so the Wasteland has only fog then.
 
 ## What Godot has for it
 

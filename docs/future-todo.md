@@ -294,7 +294,7 @@ The designer, verbatim: "ALSO later when we add quest mods, it can affect the "w
 
 ## FT-033 — Effects later: a particle budget for crowded moments, colour-blind support
 
-**Status:** later, when needed (D-1103 point 254) · **Reported:** 2026-11-24
+**Status:** dropped (D-1103 point 4057) · **Reported:** 2026-11-24
 
 The designer, verbatim: "crowded moments is overcoding. do it later when needed." Claude's cut idea, for when a crowded fight actually slows or clutters: a per-scene particle budget by the quality setting (lingering and ambient effects thin first, the current hit's impact never), and units that overlap drawn back rank first with a beat's actors lifted to the front.
 
@@ -1365,7 +1365,7 @@ The designer, verbatim: "talking with a unit is for after v6 is released so just
 
 ## FT-155: PeriTune's newest music, once v6 ships encrypted
 
-**Status:** waits for v6's release build · **Reported:** 2026-12-27 (D-1103 point 3071, E-0702)
+**Status:** dropped (D-1103 point 4057) · **Reported:** 2026-12-27 (D-1103 point 3071, E-0702)
 
 PeriTune's works from March 2026 on may go in a paid game if the files cannot be taken out directly ([terms](https://peritune.com/about/)). Godot can encrypt its package. Then the 22 works E-0489 held back and the newer *Emperor's Capital* and *Snowy Stroll* are free to add; *Relentless* is a full battle piece.
 
