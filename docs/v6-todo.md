@@ -64,7 +64,7 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 | | What | Where it stands |
 |---|---|---|
 | C23 | **A small question to settle when it is built:** which drawing the page of a unit with several skills gets | FT-127 |
-| C58 | **Winning a captive over as a merc by a request of their own,** told as an event (one wants goods, another wants work done), in the place of the Leadership job | once v6 is playable (pt 4085; FT-183) |
+| C58 | **Winning a captive over as a merc by a request of their own,** told as an event (one wants goods, another wants work done), in the place of the Leadership job | being settled now, before v6 is built (pt 4086; FT-183) |
 
 ### To build
 

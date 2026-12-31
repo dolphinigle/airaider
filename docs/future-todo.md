@@ -1568,4 +1568,4 @@ The designer, 2026-12-29 (D-1103 point 3812): "(add todo to add this voice gener
 
 - **The designer** (D-1103 point 4085): "also add todo for v6 or later: changing how merc from captive works. right now its a boring leadership job. i think better to make them into personalized events, e.g with personalized request. for example some needs to be bribed goods, some needs to be bribed with work, etc. but yea after v6 is playable"
 - **Today:** a merc with Leadership works in the Exercise Yard until the bar is full ([captives.md](design/captives.md), "win over as a merc"; [Captives.md](design/v6-modules/Captives.md) `WinOver`). v6 is built with that first.
-- **When:** once v6 is playable. To design then: which kinds of request there are, who asks for what (their personality, past and people), what each costs against today's weeks of work, and the events' stories.
+- **When:** now, before v6 is built (D-1103 point 4086). To design: which kinds of request there are, who asks for what (their personality, past and people), what each costs against today's weeks of work, and the events' stories.
