@@ -2,10 +2,10 @@
 id: E-0773
 title: "How converting a captive looks for v6: the weeks to recover, the two penalties and the traits that change them, before and after"
 date: 2026-12-31
-status: running           # planned | running | done | abandoned
+status: done              # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: How does the player see, before and after, how long a converted captive recovers, what they lose, and which traits change it?
-verdict:                  # one line, filled in when done: the answer
+verdict: "One block on the accepted screens: the weeks to recover, a bar each for work and Morale or Terror with what is lost, and the traits that change them in words. Accepted at the first look."
 decisions: [D-1103]       # points 4095, 4099, 4103
 commit:
 ---
@@ -22,7 +22,7 @@ Page: https://claude.ai/artifact/W1uLT4eiT1AqgywdUHuiQ1 (slug `eaf94620-9c85-440
 
 ## Result
 
-*All Claude's, waiting for the designer:*
+*All Claude's, accepted with the page (point 4114: "Rest good"):*
 
 - **One block everywhere:** an hourglass with the weeks to recover; a bar for Work and one for Morale or Terror, what is lost hatched in red with its percent beside it; next to each the traits that change it, in words: "Zealous 25% longer", "Lazy 50% more", "Kind 25% less".
 - **Before, on the teaching screen:** the captive's two buttons in the row show the weeks. On the card merc or thrall at the top, the block, then the teachers, each with the weeks the captive would need with them; the quickest is taken first. Under it: 1 week, whose work stops, "Takes a bed" or "Takes a cell". No free bed: the button says so. Another conversion in that building: "Instead of Runa".
@@ -33,6 +33,8 @@ Page: https://claude.ai/artifact/W1uLT4eiT1AqgywdUHuiQ1 (slug `eaf94620-9c85-440
 - **Tight:** on the two fullest pages (three injuries, relic, every mood) the block shows the traits as pictures only, and the Morale list scrolls by one to three rows while they recover.
 - *Stand-ins:* the captives' levels, teachers, who recovers.
 
+**Changed by the designer (point 4117):** the teaching screen's rows had no traits and no attributes, nor had E-0721's; now every row of the three lists is name, traits, attributes, skills. Make a thrall and Win over at the right edge, no "Captive" label. `look.cjs` now also measures whether a row's parts run into each other (none do) and where the buttons end (9 px from the edge in every row).
+
 ## Next
 
-The designer's look; then pictures into `docs/img/concept-art/`, notes in concept-art.md (teaching, the unit's page, the captive list, the Roster), A9 out of v6-todo.
+The designer's look at the changed rows. The notes for the implementor: concept-art.md "Converting a captive".

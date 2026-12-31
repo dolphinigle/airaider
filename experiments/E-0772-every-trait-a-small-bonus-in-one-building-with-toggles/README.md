@@ -2,10 +2,10 @@
 id: E-0772
 title: every trait a small bonus in one building with toggles
 date: 2026-12-31
-status: running
+status: done
 type: sim
 question: If every trait gives +10% work in one building with toggles, are all buildings covered and how much does it change?
-verdict:
+verdict: All 32 buildings are covered, +1.2% work on average; accepted. The efficiency table counts the traits as 1 / 2 / 3 / 4 / 5%, paid by the gold levels
 decisions: [D-1103]
 commit:
 ---
@@ -32,10 +32,12 @@ The designer, 2026-12-31: "i think we should give each trait a minor bonus effec
 
 ## Verdict
 
-**ACCEPTED: the matches** (point 4102: "the rest good"). They stand in Units.md part 9. The efficiency table waits.
+**ACCEPTED: the matches** (point 4102: "the rest good"). They stand in Units.md part 9. The efficiency table and the gold levels' prices are ruled too (points 4105, 4109).
 
 ## Next
 
-**Ruled (point 4105):** traits 1 / 2 / 3 / 4 / 5% in the split, gold levels 40 and relics 40 at Lv 21. **The gold levels' prices are ruled too (point 4109):** 300 / 600 / 900 / 1,200, then 2,000 + 20 Prestige, doubling. All of it is in balance.md and `tools/balance`. `trial.json`: the core table before and with these numbers. **Asked, waits:** the relics' own sizes for their 40 (balance.md section 6, 59). The +10% is a share of the person's own work.
+Nothing open; the trait's popup is v6-todo A10.
+
+**Ruled (point 4105):** traits 1 / 2 / 3 / 4 / 5% in the split, gold levels 40 and relics 40 at Lv 21. **The gold levels' prices are ruled too (point 4109):** 300 / 600 / 900 / 1,200, then 2,000 + 20 Prestige, doubling. All of it is in balance.md and `tools/balance`. `trial.json`: the core table before and with these numbers. The relics' own sizes stay (point 4111). The +10% is a share of the person's own work.
 
 The page's second tab shows the efficiency table, the proposal and the core balancing table, read from balance.md.

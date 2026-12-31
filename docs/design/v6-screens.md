@@ -332,10 +332,10 @@ Every row of Views has its entry here, but "A unit's card", which is a piece of 
 
 ### People
 
-**Roster** · step 3 · `roster-guide/01-painted` to `roster-guide/10-away-and-busy` · [The Roster](concept-art.md#the-roster-notes-for-the-v6-implementor)
+**Roster** · step 3 · `roster-guide/01-painted` to `roster-guide/10-away-and-busy` · [The Roster](concept-art.md#the-roster-notes-for-the-v6-implementor); converting: `converting-guide/`, [Converting a captive](concept-art.md#converting-a-captive-notes-for-the-v6-implementor)
 - **Reads:** a `UnitRow` for everybody: number sorted by, workplace, attributes, skills with cap, traits, Morale or Terror, relic, hurt, stamp with reason and weeks; the highlighted one's own values and bonuses. **Sends:** nothing. **Full:** 50 rows, ten in sight.
 
-**A unit's page** · step 3; thrall and captive 4 · `merc/unit-page-1-merc`, `merc/unit-page-3-thrall`, `merc/unit-page-5-captive` · [A unit's own page](concept-art.md#a-units-own-page-notes-for-the-v6-implementor-ft-124)
+**A unit's page** · step 3; thrall and captive 4 · `merc/unit-page-1-merc`, `merc/unit-page-3-thrall`, `merc/unit-page-5-captive` · [A unit's own page](concept-art.md#a-units-own-page-notes-for-the-v6-implementor-ft-124); converting: `converting-guide/`, [Converting a captive](concept-art.md#converting-a-captive-notes-for-the-v6-implementor)
 - **Reads:** all of one person; what makes their Morale; what the next level needs; while recovering, the weeks left and what is lost (`RecoveryOf`); for a captive price, Obedience, who asks for them; each button or why not.
 - **Sends:** `Dismiss`, `LetGo`, `Stay`, `SendToPens`, `MakeThrall`, `WinOver`, `SellCaptive`, `TakeOffRelic`; `ShowEpithet`; `ChooseLoveInterest`, `Propose`, `ForgetLoveInterest` (section 6). **Moves:** greets, then idles. **Full:** 50 faces in the strip.
 
@@ -344,10 +344,10 @@ Every row of Views has its entry here, but "A unit's card", which is a piece of 
 - **Sends:** `Rename`, `SetTitle`, `SetArchetypes`, `SetDisposition`, `SetWords`, `SetBody`, `SetHeight`, `SetBackgroundShown`, `SetVoice`, `SetSounds`, `ShowEpithet`, `ShowNewestEpithet`, `SetTryForAChild`; `AskLook`, `AskPoses`, `AskPose`, `AskSplash`, `AskSheet`, `AskVoice`, `KeepLook`, `DropLook`, `WearLook`, `Drop`. `Answer` comes from the session, never from a button.
 - **Moves:** the figure plays the pose it speaks of. **Full:** 377 voices, 385 sounds: by category and page.
 
-**Teaching** · step 4 · `teaching-guide/01-painted` to `teaching-guide/09-few-people` · [The teaching screen](concept-art.md#the-teaching-screen-notes-for-the-v6-implementor)
+**Teaching** · step 4 · `teaching-guide/01-painted` to `teaching-guide/09-few-people` · [The teaching screen](concept-art.md#the-teaching-screen-notes-for-the-v6-implementor); converting: `converting-guide/`, [Converting a captive](concept-art.md#converting-a-captive-notes-for-the-v6-implementor)
 - **Reads:** a row each with "8 ▸ 11" per skill or why not; for the picked pupil the teachers with weeks and goal, for a captive the weeks to recover and what is lost at first, with the reasons (`Forecast`); four places; what it costs. **Sends:** `Teach`, `ChangeTeacher`, `ChangeTarget`, `StopLesson`, `MakeThrall`, `WinOver`. **Full:** 50 and the captives; the best lesson of everybody is needed on opening: a background answer if it takes over 16 ms *(Claude's)*.
 
-**Captive list** · step 4; requests 6 · `captives-guide/01-list` to `captives-guide/09-sold-stamped` · [The captive list](concept-art.md#the-captive-list-notes-for-the-v6-implementor)
+**Captive list** · step 4; requests 6 · `captives-guide/01-list` to `captives-guide/09-sold-stamped` · [The captive list](concept-art.md#the-captive-list-notes-for-the-v6-implementor); converting: `converting-guide/`, [Converting a captive](concept-art.md#converting-a-captive-notes-for-the-v6-implementor)
 - **Reads:** a row each: state, training, weeks, price, the better buyer; pens; the requests; who leaves; a runaway with its weeks. **Sends:** `SellCaptive`, `HandOver`, `Keep`, `AimAt`, `SetMark`, `TrainFirst`, `LetGo`, `Stay`; Make a thrall leads to teaching. **Full:** recycled.
 
 **Morale; Terror** · step 3; 4 · `screens/mood-1-morale`, `screens/mood-3-morale-tier-vi`; `screens/mood-2-terror`, `screens/mood-4-terror-tier-vi` · [Morale and Terror](concept-art.md#morale-and-terror-2-notes-for-the-v6-implementor-ft-131)
