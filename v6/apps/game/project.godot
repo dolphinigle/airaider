@@ -1,0 +1,21 @@
+config_version=5
+
+[application]
+
+config/name="Fort Misfits"
+run/main_scene="res://main.tscn"
+config/features=PackedStringArray("4.8", "C#")
+config/use_custom_user_dir=true
+config/custom_user_dir_name="FortMisfits"
+
+[display]
+
+window/size/viewport_width=1920
+window/size/viewport_height=1080
+window/size/mode=2
+window/stretch/mode="canvas_items"
+
+[dotnet]
+
+project/assembly_name="Misfits.Game"
+project/solution_directory="../.."

@@ -2,7 +2,7 @@
 
 > The status board: live state only, in these four sections, under 10 KB (`rec.mjs check` enforces both). **Rewrite it, never append:** what is done leaves (its record is the decision, the experiment or the commit), deferred ideas go to [future-todo.md](future-todo.md), balance feedback to [balancer-todo.md](balancer-todo.md), working rules to `AGENTS.md`. The board before the 2026-11-18 rewrite: `git show e02a51e4e:docs/NOW.md`.
 
-**Phase:** **v6, the real game, is planned, with every feature settled since (2.0 done, 1 January 2027; point 4133). Nobody builds until the designer says go; then: [v6-go.md](v6-go.md).** Work on v5 has stopped (D-1103 point 3844; its last state: tag `v5-final`; its last board: [archive/v5-last-board.md](archive/v5-last-board.md)). v6 is built from scratch, system by system: [design/v6-build.md](design/v6-build.md) (approved, points 3848, 3849), on the foundations in [design/v6-foundations.md](design/v6-foundations.md). The v6 Steam client uses [Godot 4 .NET](decisions/D-1232-godot-4-net-is-the-confirmed-engine-for-the-v6-steam-client.md). Its production architecture is in [D-1230](decisions/D-1230-v6-production-architecture-and-the-ubuntu-renderer-choice.md). Vision: [vision.md](vision.md); road to Steam Early Access: [grand-plan.md](grand-plan.md). Ids: take them with `rec.mjs decision|experiment|point|ft` (one counter for every folder); `code/balance-quick` holds drafts D-1011 to D-1013 and E-0374.
+**Phase:** **v6, the real game, is being built since 1 January 2027 (the designer's go: point 4243). Where it stands: [v6-go.md](v6-go.md).** Work on v5 has stopped (D-1103 point 3844; its last state: tag `v5-final`; its last board: [archive/v5-last-board.md](archive/v5-last-board.md)). v6 is built from scratch, system by system: [design/v6-build.md](design/v6-build.md) (approved, points 3848, 3849), on the foundations in [design/v6-foundations.md](design/v6-foundations.md). The v6 Steam client uses [Godot 4 .NET](decisions/D-1232-godot-4-net-is-the-confirmed-engine-for-the-v6-steam-client.md). Its production architecture is in [D-1230](decisions/D-1230-v6-production-architecture-and-the-ubuntu-renderer-choice.md). Vision: [vision.md](vision.md); road to Steam Early Access: [grand-plan.md](grand-plan.md). Ids: take them with `rec.mjs decision|experiment|point|ft` (one counter for every folder); `code/balance-quick` holds drafts D-1011 to D-1013 and E-0374.
 
 ## In flight
 
@@ -15,7 +15,7 @@ Each folder's live work is in `docs/now/<folder>.md` (`~/airaider/<n>`), printed
 
 ## Waiting on the designer
 
-- **The word "go" for building v6** (task 2.1, [v6-go.md](v6-go.md)). The plan of v6 on one page: https://claude.ai/artifact/DeBPrvFs9L7QUoW5TSDT6U
+- Nothing for v6: the designer first looks at the still fort (2.12). The plan of v6 on one page: https://claude.ai/artifact/DeBPrvFs9L7QUoW5TSDT6U
 
 ## Branches and worktrees
 

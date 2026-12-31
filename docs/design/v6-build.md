@@ -37,7 +37,7 @@ On the weakest computer we promise, in **the full fort** (below):
 
 ### The full fort
 
-A save made by a script, as big as the rules allow: every building at its last tier, 36 tiles bought for each (there is no last tile, 2165; *36 is Claude's, as the pictures show*), 21 mercs and 42 thralls (all of the highest manpower, 42 on Easy, a thrall counting half), the Prison full, four mercs on vacation, 100 retired with their letters, all relations between them, a child expected and one away, ten years of weeks in the chronicle. **Beside it a very old company:** forty years, some 2,000 people gone, whose names and faces are kept (4233), and who must cost a week and a click nothing (4239). **It grows with each system and exists before that system's screens do.** A script plays on it with every change: drag a unit over all rooms, buy a tile, pack a battle item, open every screen, end a week. **A change that breaks a limit does not go in.**
+A save made by a script, as big as the rules allow: every building at its last tier, 36 tiles bought for each (there is no last tile, 2165; *36 is Claude's, as the pictures show*), 21 mercs and 42 thralls (all of the highest manpower: 40 with every rung, 42 on Easy; a thrall counts half), the Prison full, four mercs on vacation, 100 retired with their letters, all relations between them, a child expected and one away, ten years of weeks in the chronicle. **Beside it a very old company:** forty years, some 2,000 people gone, whose names and faces are kept (4233), and who must cost a week and a click nothing (4239). **It grows with each system and exists before that system's screens do.** A script plays on it with every change: drag a unit over all rooms, buy a tile, pack a battle item, open every screen, end a week. **A change that breaks a limit does not go in.**
 
 A middling fort is no proof. v5 was fast for its first weeks too.
 
@@ -114,7 +114,7 @@ apply(state, command)         a refusal with its reason, or the new state and wh
 - **The check runs before every build:** each reference exists, each picture and sound is there, each event can happen, no text is missing. It names the file and the line.
 - **The first scenario is loaded like any later one:** the base, then its changes. Difficulty is a small change on top.
 - **One language for every bonus:** who gives it, whom it touches, which number, plus or times how much, how long. Traits, relics, events, toggles and factions all speak it, and the "why" list on the screen is made from it.
-- **Balance:** the paper (`tools/balance`) stays the only place where numbers are made. It writes `content/balance.json`; nobody edits that by hand. Until the balance pass (v6-todo C25), once every rule is in, v6 takes the paper's numbers as they are now, not v5's, which are older in 31 keys (task 3.1a).
+- **Balance:** the paper (`tools/balance`) stays the only place where numbers are made. It writes `content/balance.json`; nobody edits that by hand. Until the balance pass (v6-todo C25; once every rule is in, before the designer first plays, 4243), v6 takes the paper's numbers as they are now, not v5's, which are older in 31 keys (task 3.1a).
 - **Texts:** every word the player reads has a key in a text table, with room for numbers and plurals, never glued together from pieces. No text in pictures. One made-up long language shows every text that doesn't fit.
 
 ## 7. Pictures, screens, sound
@@ -243,8 +243,8 @@ A rule that matters is a check. Texts are forgotten, by people and by AIs.
 | 3 | **The fort and its people** | Calendar, Stock, Units, Fort, Work, Items, Relics, Vacation, Needs; their screens; the full fort | Weeks run at home; the full fort has no lag |
 | 4 | **Life in it** | Training, Captives, Relations, Retirement | The same, with these |
 | 5 | **Quests** | Fight, Finds, Quests; the walk, fights with their effects, Fortune | A squad goes out and brings something back |
-| 6 | **The world** | Factions, Trade, Epithets, Prestige, Events, Records; the map, the paper, raids | All of v5, with v6's rules. **The designer plays** |
-| 7 | **Beginning and finishing** | Title, new company, goals' screens, Journal, options; balance, weather, decorations, polish, all content in | Testers play |
+| 6 | **The world** | Factions, Trade, Epithets, Prestige, Events, Records; the map, the paper, raids | All of v5, with v6's rules, balanced once (4243). **The designer plays** |
+| 7 | **Beginning and finishing** | Title, new company, goals' screens, Journal, options; weather, decorations, polish, all content in | Testers play |
 
 **Beside it:**
 

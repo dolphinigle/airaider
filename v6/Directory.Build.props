@@ -1,0 +1,26 @@
+<Project>
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <LangVersion>14</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>Misfits.$(MSBuildProjectName)</RootNamespace>
+    <AssemblyName>Misfits.$(MSBuildProjectName)</AssemblyName>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <!-- Every warning is an error, but for the two that only ask for an answer: a long file, a long function. -->
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <WarningsNotAsErrors>MF2001;MF2002</WarningsNotAsErrors>
+    <EnforceCodeStyleInBuild>true</EnforceCodeStyleInBuild>
+    <!-- IDE0055 (the format) is only checked in a build when documentation is made; 1591 would ask for a comment on everything. -->
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <NoWarn>$(NoWarn);CS1591;CS1573</NoWarn>
+    <!-- A module sees only the modules its own project file names. -->
+    <DisableTransitiveProjectReferences>true</DisableTransitiveProjectReferences>
+    <IsTest Condition="$(MSBuildProjectName.EndsWith('.Tests'))">true</IsTest>
+  </PropertyGroup>
+  <!-- All that is built lies in .build; only Godot wants its own folder. -->
+  <PropertyGroup Condition="'$(MSBuildProjectName)' != 'Game'">
+    <UseArtifactsOutput>true</UseArtifactsOutput>
+    <ArtifactsPath>$(MSBuildThisFileDirectory).build</ArtifactsPath>
+  </PropertyGroup>
+</Project>

@@ -1,0 +1,10 @@
+<Project>
+  <Import Project="$([MSBuild]::GetPathOfFileAbove('Directory.Build.props', '$(MSBuildThisFileDirectory)../'))" />
+  <!-- The rules of the game: no decimals, clocks, files, foreign dice or hash tables' order (tools/analyzers). -->
+  <PropertyGroup Condition="'$(IsTest)' != 'true'">
+    <IsSimulation>true</IsSimulation>
+  </PropertyGroup>
+  <ItemGroup>
+    <CompilerVisibleProperty Include="IsSimulation" />
+  </ItemGroup>
+</Project>
