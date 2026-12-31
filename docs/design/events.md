@@ -227,6 +227,8 @@ D-0406's rules still bind the list: no permanent loss, nothing taken before the 
 
 ### Every trigger
 
+**For the build, the parts of a trigger in the list (`when`):** each part has `t` (its kind) and `u` (A or B); all parts must be true. Two things to know (D-1103 points 4066, 4081): a part `any_of` holds a list `of`, and one of them is enough (a calm merc or an unruffled thrall); and a person with no `kind` part may be a merc or a thrall.
+
 **How triggers combine.** Your rule: "pls note pairs etc should be more flxexible. eg traits doesnt have to be clashing. but ing eneral keep to MAX three required trigger. for example: a clumsy merc at kitchen is 2 triggers."
 
 - **An event needs at most three triggers, in any mix.** Each one is a single condition from the lists below. "A Clumsy merc at the Kitchen" is 2: a body trait and a workplace.
