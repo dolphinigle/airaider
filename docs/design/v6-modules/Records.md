@@ -24,7 +24,7 @@ It listens to everything and remembers what will be told: this week in the repor
 | `About` | a key and what goes with it: star, difficulty, kind of enemy |
 | `Story` | the event it came with, or none; its picture is the memory's picture (4160) |
 | `Text` | one free sentence, nearly always empty; no rule reads it (4155) |
-| `Rarity` | one for each role, by the kind's rule; kept, as the rule reads things that may be gone |
+| `Rarity` | only for a free text, set by whoever writes it. For every other kind it is **not kept**: kind, role and `About` (or the story's stars) give it when the page is shown, as they give the sentence *(Claude's, 4160)* |
 
 **Table `Cards`, by unit who left:** name, picture, race, gender, star, when they came and went, why. Kept, as Units drops its row and the old papers still name them.
 
@@ -140,7 +140,7 @@ None of them is a home step.
 
 ## 10. Rules and tests
 
-**Changing (pt 4153): a memory's rarity says how often the thing happens to a person,** no longer how many stars it has: being hurt Common, being caught again Rare, joining Legendary. The list with each rarity is settled (pt 4155; `T` in E-0775 `page/index.html`), to be written in here with the rest of C60. A skill's new level IS a memory (Uncommon); a relic found and a child who never comes home are none. Retiring and coming back from retirement are Epic (4158; [mail-room.md](../mail-room.md)). Level 20 in a skill and every ten years with us are Epic, a relative brought in as a captive Rare, put back among the captives Uncommon (4160). **A kind that always comes with an event takes that event's picture** (4160). *Claude's:* such a memory is written in the week its event is shown, as everything a queued event brings (3435). *Claude's:* a memory keeps week, kind, people with their role, place, what it is about, the number of its story, and one free text, nearly always empty; each kind has a sentence for each role. *Claude's:* the numbers below then stay only for what they do today, choosing what is small news.
+**Changing (pt 4153): a memory's rarity says how often the thing happens to a person,** no longer how many stars it has: being hurt Common, being caught again Rare, joining Legendary. The list with each rarity is settled (pt 4155; `T` in E-0775 `page/index.html`), to be written in here with the rest of C60. A skill's new level IS a memory (Uncommon); a relic found and a child who never comes home are none. Retiring and coming back from retirement are Epic (4158; [mail-room.md](../mail-room.md)). Level 20 in a skill and every ten years with us (no event of its own, 4162) are Epic, a relative brought in as a captive Rare, put back among the captives Uncommon (4160). **A kind that always comes with an event takes that event's picture** (4160). *Claude's:* such a memory is written in the week its event is shown, as everything a queued event brings (3435). *Claude's:* a memory keeps week, kind, people with their role, place, what it is about, the number of its story, and one free text, nearly always empty; each kind has a sentence for each role. *Claude's:* the numbers below then stay only for what they do today, choosing what is small news.
 
 **Rarity of a memory** (v5 `memoryRarity`, `P.memories`): by star, (star − 1) × 2, so 3★ is 4, Rare, and 5★ is 8, Legendary. A quest won or lost: easy 0, Medium 2, Hard 4, Nightmare 6. A boss beaten: one more. The company's first quest won, first Medium one: 10; Hard 11; Nightmare 12.
 
