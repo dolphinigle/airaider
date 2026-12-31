@@ -25,17 +25,19 @@
 
 | Part | What it says | Written for each (the designer, 4177) | Texts, with AI off |
 |---|---|---|---|
-| **Greetings** | hello, in their own way | archetype, gender | 315 × 3 versions *(Claude's)* = 945 |
-| **What I do now** | the new job, the home, the zone, how it goes | archetype, top skill when they leave, that skill under 15 or 15 and more, gender | 315 × 21 × 2 = 13,230 |
-| **Memories of your fort** | their top 3 or 4 memories | archetype, kind of memory, gender | 315 × 45 *(Claude's count)* = 14,175 |
-| **Farewell** | goodbye, in their own way | archetype, gender | 315 × 3 versions *(Claude's)* = 945 |
+| **Greetings** | hello, in their own way | archetype, gender | 315 × 10 versions = 3,150 |
+| **What I do now** | the new job, the home, the zone, how it goes | archetype, top skill when they leave, that skill under 15 or 15 and more, gender | 315 × 21 × 2 × 3 versions = 39,690 |
+| **Memories of your fort** | their top 3 or 4 memories | archetype, kind of memory, gender | 315 × 45 *(Claude's count)* × 2 versions = 28,350 |
+| **Farewell** | goodbye, in their own way | archetype, gender | 315 × 10 versions = 3,150 |
 
-315 = 150 archetypes for both genders, 15 for one. **29,295 texts,** against 47,880 background stories.
+315 = 150 archetypes for both genders, 15 for one. **74,340 texts** (the versions: the designer, 4178), against 47,880 background stories.
 
 *Claude's proposals, wait for the designer:*
 
 - **45 kinds of memory, not 68:** only Uncommon and rarer, as on the page under the letter; not one's own leaving; events and free text stand on that page only, since nothing true can be written ahead about a title.
 - **At most one memory of a kind in a letter,** oldest first; each is a whole short paragraph that can stand beside any other.
+- **Write in rounds:** first one of everything, so that every letter is whole; then the further versions. The three versions of *What I do now* are three different jobs.
+- **"Joined the company" gets 10 versions,** like the greeting: it is Legendary, so it stands in every letter.
 - **{name}, {place}, {skill} are filled in;** no "he" or "she" for the other person, so one text fits both.
 - **First a table, then the texts,** as with the background stories: one writer plans which job, home and zone each archetype gets for a skill, so that nothing piles up; then the texts are written from it. The jobs and homes below are its menu. 15 and more is the grander life.
 
