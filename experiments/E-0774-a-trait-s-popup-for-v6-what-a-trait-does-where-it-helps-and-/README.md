@@ -62,3 +62,8 @@ Round 5 (point 4132), waiting for the designer:
 - **Who deals Frost:** sorted by the level of the skill they fight with, that skill's icon at the face, "improvised" under 40 of the 48.
 - **Cookhouse and Farm tell their week,** worked out by the game's own sums (Work.md part 10, `balance.json`): Cookhouse 16.6 work at 160%: 70 gruel, 75 soup, 73 meals.
 - `build.py` now refuses a person at work without the building's skill; six of the mock's people were, and moved.
+
+Round 6 (point 4135), waiting for the designer:
+
+- **36 enemy types, each with a popup** (`#y-zombies`), apart from the factions: weak, resists, the classes most of them fight as (`types/classes.txt`: a player's line for each of the 20), who of ours deals the damage they are weak to. The six that raid (Bandits, Beasts, Greenskins, Slavers, Soldiers, Tribesmen) have neither weak nor resist.
+- **36 icons in words,** the page's view "36 icons to draw" (`types/table.txt`): each a head from the front, as on the quest pictures' route. A fresh Opus reader found 15 faults (look-alikes among them and with E-0670's icons, two that would offend); mended. Until they are drawn, a face cut from an enemy's sprite stands in. Next, on the designer's yes: `types/art-table.json`, four to a sheet on Codex with E-0670's `icons4`, one sheet first.

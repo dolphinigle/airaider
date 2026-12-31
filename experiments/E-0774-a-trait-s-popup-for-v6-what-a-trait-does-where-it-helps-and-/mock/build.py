@@ -35,7 +35,7 @@ for u in U:
     bad = [t for t in ts if t not in D.ALL]; assert not bad, bad
     for a in ts: assert D.OPP.get(a) not in ts, (u['n'], a)
     if u['rel']: put(u['rel'][0], Image.open(f"{src}{u['rel'][0]}.webp").convert('RGBA'), 96)
-    O.append(dict(n=u['n'].split()[0], lv=u['lv'], t=u['t'], b=MOVE.get(i, J[u['job']]) or {4: 'parlor', 40: 'guild'}[i], tr=ts, r=u['r'], g=u['g'], ra=RA[u['race']], at=[round(a) for a in Q[i]['at']], sk=[[z[0], z[1], z[2]] for z in u['sk']], mo=u['mo'], rel=u['rel'] or 0, bs=[Q[i]['main'], next(z[2] for z in Q[i]['sk'] if z[0] == Q[i]['main']), int(Q[i]['atk']['imp'])])); put(f'f{i}', Image.open(f'{src}f{i}.webp').convert('RGBA'), 120)
+    O.append(dict(n=u['n'].split()[0], lv=u['lv'], t=u['t'], b=MOVE.get(i, J[u['job']]) or {4: 'parlor', 40: 'guild'}[i], tr=ts, r=u['r'], g=u['g'], ra=RA[u['race']], at=[round(a) for a in Q[i]['at']], sk=[[z[0], z[1], z[2]] for z in u['sk']], mo=u['mo'], rel=u['rel'] or 0, dt=Q[i]['atk']['type'], bs=[Q[i]['main'], next(z[2] for z in Q[i]['sk'] if z[0] == Q[i]['main']), int(Q[i]['atk']['imp'])])); put(f'f{i}', Image.open(f'{src}f{i}.webp').convert('RGBA'), 120)
 SKB = {b: D.W.B[b][3] for b in D.W.B} | {b: MORE[b][2] for b in MORE}; no = [(i, o['n'], o['b']) for i, o in enumerate(O) if SKB[o['b']] not in [z[0] for z in o['sk']] + ['any'] and o['b'] != 'arena']; assert not no, no
 BUILT = {'smithy', 'wood', 'quarry', 'pasture', 'herbs'} | {o['b'] for o in O} | (set(MORE) - {'slaver'}) | {'yard', 'train', 'envoy', 'armory'}
 # the attributes and skills: what a point gives (mercs.md "Attributes"), which buildings work with it
@@ -63,8 +63,9 @@ def face(kind):
     for f in sorted(glob.glob(SP + slug(kind) + '-*-normal-a.json')):
         q = json.load(open(f))['poses']['idle']; h = q['points'].get('head')
         if not h: continue
-        x, y, w, t = q['box']; z = .2 * t; cx, cy = x + h[0] * w, y + h[1] * t; put('K:' + kind, Image.open(f[:-4] + 'webp').crop([round(v) for v in (max(x, cx - z), max(y, cy - z), min(x + w, cx + z), min(y + t, cy + z))]), 88); return
+        x, y, w, t = q['box']; z = .2 * t; cx, cy = x + h[0] * w, y + h[1] * t; put('K:' + kind, Image.open(f[:-4] + 'webp').crop([round(v) for v in (max(x, cx - z), max(y, cy - z), min(x + w, cx + z), min(y + t, cy + z))]), 224); return
     raise SystemExit('no face for ' + kind)
+TY = [[c.strip() for c in l.split('|')] for l in open('types/table.txt') if l.strip() and l[0] != '#']; assert len(TY) == 36
 XS = {}; BAL = json.load(open(R + 'v5/src/engine/data/balance.json'))['goods']; Gn = lambda g: g[0].upper() + g[1:]
 def prod(d):   # a production building's week, from the game's own sums (Work.md part 10): work = 1 + 0.5 a level over 1, a tile takes 1 work, tier 2 +10%, a toggle of tier 2 +50% and takes goods worth 25%
     W_ = 0.
@@ -90,7 +91,7 @@ for n, x in M.X.items():
     if 'prod' in x: x |= prod(x['prod'])
     if 'e' in x:   # an enemy: its splash, its figure, what its kind resists and is weak to
         e = x['e']; m = Image.open(f'/mnt/work/airaider/airaider-enemies-v6/splash/{e}.webp').convert('RGB'); put('e:' + e, m, 1012, 80); pic('E:' + e, 400); x['res'], x['weak'] = KD[x['kind']]
-        for k in ['D:' + v for v in (x['res'], x['weak'], x['el'])] + [x['ab'][0]] + [y[0] for y in x['mods']] + ['M:' + q for q in x['q']] + (['F:' + x['kind']] if x.get('fac') else []): pic(k, 96)
+        for k in ['D:' + v for v in (x['res'], x['weak'], x['el'])] + [x['ab'][0]] + [y[0] for y in x['mods']] + ['M:' + q for q in x['q']] : pic(k, 96)
     pic(x['img'], 224)
     for _, rs in x.get('L', []) + x.get('R', []) + x.get('R0', []):
         for r in rs: pic(r[0], 96)
@@ -115,6 +116,13 @@ for n, x in M.X.items():
 for x in XS.values():
     for _, rs in x.get('L', []) + x.get('R', []):
         for r in rs: assert not r[5] or r[5][0] != 'x' or r[5][2:] in XS, r
+# the 36 enemy types: weak and resist (enemy-types.md), the classes they mostly send (enemy-classes.json); a face of one of them stands in until the icon is drawn
+CJ = dict([c.strip() for c in l.split('|')] for l in open('types/classes.txt')); EC = json.load(open(R + 'docs/design/enemy-classes.json')); YS = {}; assert set(KD) == {t[0] for t in TY}, set(KD) ^ {t[0] for t in TY}
+for n, f, a in TY:
+    face(n); k = EC['kinds'][slug(n)]; top = max(k.values()); re_, we = [None if v.lower() == 'none' else v for v in KD[n]]
+    YS[n] = dict(f=f, a=a, res=re_, weak=we, cls=[[c['name'].split(' / ')[0], CJ[c['name']], 'sk-' + c['cls'].lower()] for c in EC['classes'] if k[c['name']] == top])
+    for v in (re_, we): v and pic('D:' + v, 96)
+pic('Y:Front of the line', 96); pic('Y:Back of the line', 96)
 # popups.md as the page's second view: the document is the source, the page only shows it
 import html
 def md(t):
@@ -134,7 +142,7 @@ def doc(s):
         i += 1
     return ''.join(o)
 DOC = doc(open(R + 'docs/design/popups.md').read())
-open(P + '/data.js', 'w').write('window.T=' + json.dumps(D.ALL, ensure_ascii=False, separators=(',', ':')) + ';window.KINDS=' + json.dumps(D.ORDER, ensure_ascii=False) + ';window.B=' + json.dumps({b: [n, int(b in BUILT), int(b in MERC)] for b, n in [(b, D.W.B[b][0]) for b in D.W.B] + [(b, MORE[b][0]) for b in MORE]}, ensure_ascii=False) + ';window.U=' + json.dumps(O, ensure_ascii=False) + ';window.S=' + json.dumps(SKI, ensure_ascii=False) + ';window.A=' + json.dumps(ATI, ensure_ascii=False) + ';window.XX=' + json.dumps(XS, ensure_ascii=False) + ';window.XG=' + json.dumps(M.GROUP, ensure_ascii=False) + ';window.DOC=' + json.dumps(DOC, ensure_ascii=False))
+open(P + '/data.js', 'w').write('window.T=' + json.dumps(D.ALL, ensure_ascii=False, separators=(',', ':')) + ';window.KINDS=' + json.dumps(D.ORDER, ensure_ascii=False) + ';window.B=' + json.dumps({b: [n, int(b in BUILT), int(b in MERC)] for b, n in [(b, D.W.B[b][0]) for b in D.W.B] + [(b, MORE[b][0]) for b in MORE]}, ensure_ascii=False) + ';window.U=' + json.dumps(O, ensure_ascii=False) + ';window.S=' + json.dumps(SKI, ensure_ascii=False) + ';window.A=' + json.dumps(ATI, ensure_ascii=False) + ';window.XX=' + json.dumps(XS, ensure_ascii=False) + ';window.Y=' + json.dumps(YS, ensure_ascii=False) + ';window.XG=' + json.dumps(M.GROUP, ensure_ascii=False) + ';window.DOC=' + json.dumps(DOC, ensure_ascii=False))
 K = sorted(URL)
 for n in range(4): open(f'{P}/p{n}.js', 'w').write('window.URLS??={};Object.assign(URLS,' + json.dumps({k: URL[k] for k in K[n::4]}) + ')')
 q = E('E-0703') + '/raw/page'; shutil.copy(q + '/mw.woff2', P); shutil.copy(q + '/i/ground.webp', P + '/i/')
