@@ -34,25 +34,26 @@ A field missing in the answer is read from the stand-in.
 
 | Command | Who sends it | Refused when |
 |---|---|---|
-| `Answer` a request, with the fields | the session, when the server's reply is here | no such request, or it is not `Open`: nothing happens, silently |
-| `Drop` a request | the player ("stop") or the session (failed; or the thing is being shown now and is still open) | no such request; not `Open` |
+| `AnswerRequest`, with the fields | the session, when the server's reply is here | no such request, or it is not `Open`: nothing happens, silently |
+| `DropRequest` | the player ("stop") or the session (failed; or the thing is being shown now and is still open) | no such request; not `Open` |
 
 - **An answer is a command like the player's.** It stands in the list of commands, so a recorded game plays the same.
 - Buttons that ask for something ("a new look") are commands of the module that owns it: Units.
-- `Drop` closes it: the stand-in stays.
+- `DropRequest` closes it: the stand-in stays. A button's request has no stand-in, so nothing of it is left.
+- An answer in which no field is good closes it too *(Claude's)*.
 
 ## 4. Calls
 
 | Call | Who asks |
 |---|---|
-| `Ask(change, kind, subject, dealt, standIn, for this round or the coming one)` gives its number. The coming one: what is asked while planning and shown after End week (an epilogue, a return) | Units, Retirement, Quests, Epithets, Prestige, Events, Records |
-| `Close(change, number)`: its subject is gone, or it is too late | the same |
-| `TextOf(kind, subject)`: the answer, else the stand-in | all above, Views |
-| `IsOpen(kind, subject)` | Views, session |
-| `NextRound(change)`: raises `Round` | Week, before its first step |
-| `CloseOld(change)` | Week |
+| `Ask(change, subject, dealt, standIn, for this round or the coming one)` gives its number. An older one of the same kind and subject goes. The coming one: what is asked while planning and shown after End week (an epilogue, a return) | Units, Retirement, Quests, Epithets, Prestige, Events, Records |
+| `CloseRequest(change, number)`: its subject is gone, or the owner has taken the answer: the row goes | the same |
+| `TextOf<kind>(subject, field)`: the answer, else the stand-in | all above, Views |
+| `RequestOf<kind>(subject)`: the row, with its state | Views, session |
+| the step `RoundBegins`: raises `Round` | Week, before its first step |
+| the step `OldOnesClose` (`CloseOld` below) | Week |
 
-**A module adds each of its kinds at the start:** key, the form of the answer (fields, each with its check), which switch it belongs to. Asks knows no kind by itself.
+**A module adds each of its kinds at the start.** A kind is a record that stands for what is dealt (`CardDealt : Dealt`, added with `Says`); it says itself which switch it belongs to and which fields the answer has, each with its check (`Field.Text`, `NameOf`, `OneOf`, `SomeOf`, `NameFrom`, `FileNumber`). Its name is the kind's key. Asks knows no kind by itself. A list is one field with several texts; written texts are keys in the player's language, the AI's own are words as they came.
 
 **Every spoken line in an answer brings its expression with it** (3879): one of the 19 kinds of clip a line can have ([voices.md](../voices.md) section 4), in place of "a face" in the table below; it gives the clip, the face and the pose *(one word for all three: Claude's)*.
 

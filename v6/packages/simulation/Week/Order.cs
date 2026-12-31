@@ -1,3 +1,4 @@
+using Misfits.Asks;
 using Misfits.Calendar;
 using Misfits.Captives;
 using Misfits.Core;
@@ -25,6 +26,7 @@ internal static class Order
 
     private static readonly Turn[] AfterForeseeing =
     [
+        Hidden(AsksModule.RoundBegins),
         // The quest
         Home(TrainingModule.SeatLessons),
         // The week at home
@@ -47,6 +49,7 @@ internal static class Order
         Hidden(CalendarModule.WeekTurns),
         Hidden(WorkModule.EndDuties),
         Hidden(new("a week begins", change => change.Tell(new WeekBegan(change.Now.Week())))),
+        Hidden(AsksModule.OldOnesClose),
     ];
 
     public static IEnumerable<Step> All(Reading reading) => StepsOf(reading, [ForeseeSpirits, .. AfterForeseeing]);

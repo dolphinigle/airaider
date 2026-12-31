@@ -1,3 +1,4 @@
+using Misfits.Asks;
 using Misfits.Calendar;
 using Misfits.Captives;
 using Misfits.Core;
@@ -23,7 +24,7 @@ public static class GameModules
 {
     public static IEnumerable<Module> All() =>
     [
-        new CalendarModule(), new StockModule(), new UnitsModule(), new FortModule(), new WorkModule(), new VacationModule(), new TrainingModule(), new ItemsModule(), new RelicsModule(), new FightModule(), new NeedsModule(),
+        new AsksModule(), new CalendarModule(), new StockModule(), new UnitsModule(), new FortModule(), new WorkModule(), new VacationModule(), new TrainingModule(), new ItemsModule(), new RelicsModule(), new FightModule(), new NeedsModule(),
         new CaptivesModule(), new RelationsModule(), new QuestsModule(), new FactionsModule(), new WeekModule(), new NotBuiltYet(),
     ];
 }
