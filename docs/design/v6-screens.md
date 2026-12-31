@@ -564,7 +564,7 @@ Each goes where Views has it. "No picture needed": it is made of Kit pieces and 
 | `LetGo`, `Stay` on a captive; `Dismiss`, `Stay` on a merc | the button turns into the other, with the stamp | as on Who stays |
 | `ChooseLoveInterest`, `Propose`, `ForgetLoveInterest` | a merc's page, one button in one place | "Love Interest", then "Propose" with why not; a small heart when chosen |
 | `SetTryForAChild` | the avatar's Character page | one of its switches (4009) |
-| `SetOrientations`, `SetShownPeople` | Options | rows: five steps each; two switches |
+| `SetOrientations`, `SetShownPeople` | Options | rows: seven steps each (4077); two switches |
 | `SetFlag`, `NameCompany` later | Options, "Company" | the page of the new company as a dialog |
 | `Drop` | Character, while something is drawn | "Stop" beside the progress |
 | `Answer` | none: only the session sends it | |
