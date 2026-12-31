@@ -52,12 +52,14 @@ The table is whole (30 December 2026), on the tab "New characters" of https://cl
 
 ## Next
 
-Done: the yes to the table; the rows in full (`rows/`); the list of the 91 heavy men (`bulge/men.md`), given to the designer; the art concepts (`concepts/`), shown on the page's first tab.
+**Everything is done but the 325 sprite sheets and what is made from them.** Accepted (points 4039, 4047), in the cast, with splash, faces, background, who gets them, pose lines and sounds. To resume, on or after **Wednesday 6 January 2027, 11:09 WIB** (the Codex week begins again; nothing starts by itself), in this folder:
 
-The picture ideas are accepted (point 4039).
+- [ ] **1. Is there allowance?** `python3 -B ../E-0553-*/codexleft.py`. Folder 2's events draw on the same week (`docs/now/2.md`). Everybody stops at 98% (point 4036).
+- [ ] **2. Eight first:** `./sheets.sh 8`. It draws in the order of `raw/sheets.txt`, skips what is there, stops itself at 98% and can simply be started again; `touch raw/STOP` ends it. If the prompts or `raw/in` are gone: `python3 -B sprites.py sheets` (5 minutes; needs the PNG splashes in `raw/pics` and E-0769 `raw/pics`, else from Drive, `docs/archive.md`).
+- [ ] **3. Haiku looks at the eight** (never Claude): copy E-0707 `sheetlook.py` here; it reads the lines from `sprites.py art()` and the sheets in `raw/pics/sheet-TABLE~ID.png`. Show the designer the eight.
+- [ ] **4. The rest:** `./sheets.sh`, in the background; Haiku looks at all; a faulty one: delete its PNG and start again. The 32 men of E-0769 are drawn from their own splash and their sheet prompt says nothing about the bulge, on purpose.
+- [ ] **5. Into the sprite pass's list:** E-0737 `raw/people.json`, one entry each, as the step `people` of E-0758 `new10.py` does it (name, kit and heightCm from the row; the lines from `sprites.py art()`, which has mercs and thralls; `sheet` = the real path of the PNG). Only add ours: other runs read the file.
+- [ ] **6. Cut and effects:** first read `docs/now/1.md` and `docs/now/4.md`: on 31 December folder 1 kept E-0737's `cut2` and `data2` untouched until folder 4's runs ended. Then in E-0738 `bash add.sh race-gender--job-7 ..` (it cuts too; about 2 minutes for one person alone; give it groups). See unit-art.md section 8.
+- [ ] **7. Close:** the sheets' PNGs and the splash PNGs left in `raw/pics` go the way of the others (`/to-webp`, Drive, a row in `docs/archive.md`); tell the designer the count for folder 1's packing; B50 leaves `docs/v6-todo.md`, the line leaves `docs/now/5.md`; verdict and status here, a lesson citing E-0763 in `docs/findings.md`.
 
-Accepted and in the cast (point 4047). Left, after the Codex week begins again (6 January 2027, 11:09 WIB):
-
-1. `./sheets.sh 8` first: look at those (Haiku, as E-0707 `sheetlook.py`), then `./sheets.sh` for the rest; faulty ones again.
-2. Into E-0737 `raw/people.json` (as E-0758 `new10.py people`), cut, then E-0738 `add.sh` for the effects.
-3. The PNGs to WebP and Drive; B50 leaves `docs/v6-todo.md`; verdict here and a lesson in `docs/findings.md`.
+Not answered by the designer: the tab "20 groups by chance" (who gets which picture, E-0762) was never accepted in words.
