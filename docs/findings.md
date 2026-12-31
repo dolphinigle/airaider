@@ -424,6 +424,7 @@ Rules:
 - **A Godot 4.8 C# game for Windows can be built on this Linux PC and run on the designer's Windows PC.** Without a .sln file the export leaves the C# part out and still ends with warnings only, so a build must check that the game's DLL is there. (E-0760)
 - **Romance from Friend is enough for families.** A rough model of the relationship rules gives a wedding in 97 to 100% of games and a child home in 96%; the one paper figure of 0.3 couples a company was no basis for saying that most games see none (E-0765)
 - **Draw a set of screens as edits of one paper, and lay the parts that must never change over each by code: they then match to the pixel, and pictures the game already has are set in by code too** (E-0764)
+- **A rule the designer gives as two end points is best shown as a table they can play with.** The recovery weeks changed four times in one evening (one star for all, 25% a star, nine numbers, nine harder ones), each within minutes, because the page had sliders for trainer and star, buttons for traits, and the goals and epithets that hang on the numbers beside it. (E-0771)
 
 ## Doesn't work
 

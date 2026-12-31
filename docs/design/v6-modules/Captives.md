@@ -4,7 +4,7 @@ Uses: Core, Stock, Units, Fort, Work, Training. Point numbers in brackets are D-
 
 ## 1. In one sentence
 
-What the fort does with its captives: train their Obedience so they can be sold, make them thralls, or win them over as mercs.
+What the fort does with its captives: train their Obedience so they can be sold, or make them thralls or mercs in one week, after which they need time to recover.
 
 ## 2. Owns
 
@@ -17,7 +17,15 @@ What the fort does with its captives: train their Obedience so they can be sold,
 | `Ahead` | none, or a number: 1 is next | the player's "Train first", or set by Trade for a request |
 | `AheadFor` | `Player` or `Buyer` | a buyer's come before the player's |
 
-**Table `Conversion`,** by lesson: `Aim` (`MakeThrall`, `WinOver`), `Progress` (hundred-thousandths of the whole), `Weeks` (whole, done). The lesson itself, with place and teacher, stands in Training.
+**Table `Recovery`,** one row for each merc or thrall who was converted and has not recovered. (4099)
+
+| Field | What | Why kept |
+|---|---|---|
+| `Weeks` | whole, as fixed at the conversion | the teacher's work of that week is gone afterwards |
+| `Left` | whole weeks still to go | the penalty shrinks with it; events may move it later (v6-todo C59) |
+| `WorkLost`, `MoodLost` | shares at the start, after traits | a trait may change later; what they began with stays *(Claude's)* |
+
+A conversion has no table: it is a lesson of one week, its aim, place and teacher stand in Training.
 
 Pens are counted, not kept: four for each Prison less the captives held. Nobody has a pen of their own.
 
@@ -31,14 +39,15 @@ All free, only while planning.
 |---|---|---|
 | `SetMark` | on the run | set again |
 | `TrainFirst` | fully trained; being converted; on the run | press again |
-| `MakeThrall` with a teacher | the Exercise Yard doesn't stand or both places are taken; the teacher isn't a merc or has no Intimidation; laid up; in a lesson; no Prison; the captive is on the run or set aside for a buyer | stop the lesson |
-| `WinOver` with a teacher | the same, with Leadership; too strong for this teacher | stop the lesson: the progress is lost |
+| `MakeThrall` with a teacher | the Exercise Yard doesn't stand or both places are taken; somebody is already being made a thrall; **no free cell** (4099); the teacher isn't a merc or has no Intimidation; laid up; in a lesson; the captive is on the run or set aside for a buyer | stop the lesson |
+| `WinOver` with a teacher | the same, in the **Training Hall**, with Leadership and a free bed; one at a time here too | stop the lesson |
 | `SendToPens` a thrall | not a thrall; on the run; no free pen | convert them again |
 
-- **Another teacher** is Training's `ChangeTeacher`, with the checks of this table; the progress stays (1514).
+- **Another teacher** is Training's `ChangeTeacher`, with the checks of this table.
 - `MakeThrall` also has Units ask the AI for their words as a thrall (`AskThrallWords`), so they are here when the lesson ends.
 - `TrainFirst` clears a `DontTrain`.
-- **No free cell or bed** does not stop a conversion from beginning; it waits at its end.
+- **Both can run in the same week,** one new merc and one new thrall at most. (4099)
+- **A conversion holds its bed or cell** from the moment it is set (Work's `HoldBed`), so there is room when it ends. Stopping it gives the place back *(Claude's)*.
 - `LetGo` is Units'. `SellCaptive` is Trade's.
 - Captives `Forbid`s Fort to demolish a Prison whose pens are needed.
 - `SendToPens` is on the thrall's own page. It happens at once and is free (D-0857).
@@ -60,21 +69,24 @@ Effect for the shared language: `AddObedience`. Condition: `HoldsCaptives`.
 
 ## 5. Facts
 
-**Tells:** `CaptiveTrained` (fully), `CaptiveTrainedSome` (work done), `ThrallMade` (teacher), `CaptiveWonOver` (teacher), `ConversionWaits` (why), `SentToPens`.
+**Tells:** `CaptiveTrained` (fully), `CaptiveTrainedSome` (work done), `ThrallMade` and `CaptiveWonOver` (teacher, weeks to recover), `Recovered` (merc or thrall), `SentToPens`.
 
 **Hears**
 
 | Fact | What it does |
 |---|---|
 | Units `UnitJoined`, `StandingChanged` to captive | a new row, Obedience 0 |
-| Units `StandingChanged` from captive, `UnitLeft` | the row goes, and its conversion |
-| Training `LessonStopped` | the conversion's row goes |
+| Units `StandingChanged` from captive, `UnitLeft` | the row goes |
+| Units `StandingChanged` to captive, `UnitLeft` | the `Recovery` row goes, with its mood |
+| Training `LessonStopped` of a conversion | Work's `GiveUpBed` |
 
 ## 6. Numbers others may raise
 
 | `Stat` | Basis | Raised today by |
 |---|---|---|
-| `ConversionWork` | the teacher's work in Leadership, as Work gives it (the Exercise Yard's Effectiveness is in it) | nobody directly |
+| `ConversionWork` | the teacher's work in Intimidation or Leadership, as Work gives it, with the building's Effectiveness and toggles | nobody directly |
+
+**It raises itself:** Work's `UnitWork` of whoever is recovering, *times* (1 − what is lost now), and gives them a mood through Needs' `GiveMood` with own points and weeks.
 
 The training work is Work's output of the Obedience Classroom, with that building's Effectiveness and toggles.
 
@@ -85,14 +97,15 @@ The training work is Work's output of the Obedience Classroom, with that buildin
 - `TrainingOrder`: the captives in the order the work reaches them.
 - `WeeksUntilTrained` for each in that order, `ThisWeek` for the bar.
 - `NotTraining`, with why: marked, being converted, on the run.
-- `Resistance`, `Forecast(captive, teacher, aim)`: share, weeks, or why refused.
-- `BestTeacher(aim)`: somebody at home before somebody away; then the highest Intimidation, or the most Leadership work (`convertTrainers`).
+- `Forecast(captive, teacher, aim)`: weeks to recover, work and mood lost at first, **each with its reasons (stars, teacher's work, every trait that counts)**, or why refused.
+- `RecoveryOf(unit)`: weeks left, work and mood lost now, the same reasons.
+- `BestTeacher(aim)`: somebody at home before somebody away; then the most work in Intimidation or Leadership.
 
 ## 8. In the week
 
 | Step | Before it | Dice |
 |---|---|---|
-| 1. **`ConversionsGoOn`,** and end where they can | Work's week, which gives the teacher's work. Needs comes after, since a new merc or thrall eats this week, and a merc draws a wage | no |
+| 1. **`ConversionsGoOn`:** first `Left` of everybody recovering goes down by one, and at 0 they have recovered; then this week's conversions happen | Work's week, which gives the teacher's work. Needs comes after, since a new merc or thrall eats this week, and a merc draws a wage | no |
 | 2. **`ClassroomTrains`** the row | step 1: whoever was just converted takes no work | no |
 | *Then Trade's `SalesDone`:* hands trained captives to their buyers, sells the marked ones | step 2 | no |
 
@@ -103,9 +116,10 @@ So somebody who is fully trained this week can be sold this week.
 | Table | Fields | Today |
 |---|---|---|
 | Price by star | nine amounts | `P.captives.price` |
-| Resistance by star | five numbers | `P.captives.resistance` |
+| Weeks to recover: level by star | 21 × 9 whole numbers, written out | part 10; the tool that writes them holds the rule |
+| What a trait does to a recovery | trait, merc or thrall, which of the three, times how much | part 10 |
 
-Building abilities in Fort's table: *trains captives* (Obedience Classroom), *holds captives* with 4 pens (Prison, `P.captives.pens`), *teaches captives* (Exercise Yard).
+Building abilities in Fort's table: *trains captives* (Obedience Classroom), *holds captives* with 4 pens (Prison, `P.captives.pens`), *makes thralls* (Exercise Yard), *makes mercs* (Training Hall).
 
 ## 10. Rules and tests
 
@@ -137,31 +151,70 @@ Building abilities in Fort's table: *trains captives* (Obedience Classroom), *ho
 - Sold and handed over at End week. Until then they stand in the fort, and it can be taken back (2221).
 - As in v5, the Captive Market must stand for a sale, and the Obedience Classroom for a request (v5 roster/index.ts:726, 2437).
 
-**Making a thrall** (1056, 1095)
+**Converting** (4088 to 4099; the page: E-0771)
 
-- A **merc** with Intimidation, at any level. **One week.** Needs a cell at the end: four thralls for each Prison.
-- *Teacher with Intimidation 1: one week. With 15: one week too.*
+| | Captive to merc | Captive to thrall |
+|---|---|---|
+| Where | Training Hall | Exercise Yard |
+| Teacher, a merc, at any level | Leadership | Intimidation |
+| Takes | one week | one week |
+| Holds | a bed | a cell |
 
-**Winning over** (1060; `P.captives`)
+- One of the building's two lesson places; the other is free for a lesson.
+- **The teacher's work** in that week (skill, attribute, relic, Effectiveness, toggles) decides how long they recover. The toggles run for it, also when it is the only lesson *(Claude's, accepted; replaces 1428)*.
+- **A week it doesn't run** (Training says why, such as a teacher on a quest): it stands and runs the next week.
 
-- A merc with Leadership.
-- **Resistance** = `resistance` (2, 3.3, 5.5, 9.2, 15.2 for 1★ to 5★; a half star lies in the middle) × 1.5 (`winOverMult`), rounded to a tenth. *3★: 5.5 × 1.5 = 8.25, so 8.3.*
-- **Share** = the teacher's Leadership work in the Exercise Yard ÷ Resistance, at most 1.
-- **Under 0.2 refused:** "too strong for this teacher". *3★: under 1.66.*
-- **Weeks** = 1 + 6.25 × (1 − share) (`slope`). Each week adds 1 ÷ weeks; worked out anew each week, so a better teacher is quicker from then on.
-- *Work 4.15 against 8.3: share 0.5, 4.125 weeks. Each week 24.242%: after four weeks 96.97%, done in the fifth.*
-- Needs a free bed at the end.
+**Weeks to recover:** the row is the highest level whose work the teacher reaches (under 1.00 the first), the column the captive's best star.
 
-**When it is done**
+| Level | Work | 1★ | 1½ | 2★ | 2½ | 3★ | 3½ | 4★ | 4½ | 5★ |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | 1.00 | 8 | 12 | 16 | 24 | 32 | 48 | 64 | 96 | 128 |
+| 2 | 1.52 | 8 | 11 | 15 | 22 | 29 | 44 | 58 | 87 | 116 |
+| 3 | 2.05 | 7 | 10 | 13 | 20 | 26 | 39 | 52 | 78 | 104 |
+| 4 | 2.60 | 6 | 9 | 12 | 18 | 24 | 36 | 47 | 71 | 94 |
+| 5 | 3.18 | 6 | 8 | 11 | 16 | 22 | 32 | 43 | 64 | 85 |
+| 6 | 3.85 | 5 | 8 | 10 | 15 | 20 | 29 | 39 | 58 | 77 |
+| 7 | 4.63 | 5 | 7 | 9 | 13 | 18 | 26 | 35 | 52 | 69 |
+| 8 | 5.52 | 4 | 6 | 8 | 12 | 16 | 24 | 31 | 47 | 62 |
+| 9 | 6.54 | 4 | 6 | 7 | 11 | 14 | 21 | 28 | 42 | 56 |
+| 10 | 7.70 | 4 | 5 | 7 | 10 | 13 | 19 | 26 | 38 | 51 |
+| 11 | 9.00 | 3 | 5 | 6 | 9 | 12 | 17 | 23 | 34 | 46 |
+| 12 | 10.42 | 3 | 4 | 6 | 8 | 11 | 16 | 21 | 31 | 41 |
+| 13 | 11.96 | 3 | 4 | 5 | 7 | 10 | 14 | 19 | 28 | 37 |
+| 14 | 13.71 | 3 | 4 | 5 | 7 | 9 | 13 | 17 | 25 | 34 |
+| 15 | 15.77 | 2 | 3 | 4 | 6 | 8 | 12 | 15 | 23 | 30 |
+| 16 | 18.27 | 2 | 3 | 4 | 6 | 7 | 11 | 14 | 21 | 27 |
+| 17 | 21.38 | 2 | 3 | 4 | 5 | 7 | 10 | 13 | 19 | 25 |
+| 18 | 25.08 | 2 | 3 | 3 | 5 | 6 | 9 | 11 | 17 | 22 |
+| 19 | 29.26 | 2 | 2 | 3 | 4 | 5 | 8 | 10 | 15 | 20 |
+| 20 | 33.80 | 2 | 2 | 3 | 4 | 5 | 7 | 9 | 14 | 18 |
+| 21 | 38.50 | 1 | 2 | 2 | 3 | 4 | 6 | 8 | 12 | 16 |
 
-- **No room:** the lesson stays and waits, and says so. The first week there is room it happens; no further work is needed.
-- **Otherwise:** Units changes the standing; Obedience, mark and place in the row go; the lesson ends; Work, hearing `StandingChanged`, gives them the bed or cell.
+- **The rule behind it:** 8, 12, 16, 24, 32, 48, 64, 96, 128 by star × 8^(−(level − 1) ÷ 20), up to the next whole week. The work of a level is the key table's Merc WP.
+- **Then × each trait below that counts for the weeks,** up to the next whole week, at least 1.
+
+**What is lost at first:** 50% of their work, and 50% of the Morale or Terror their own level needs. Each × its traits. Never more than all of their work.
+
+| | Captive to merc | Captive to thrall |
+|---|---|---|
+| **Weeks** | Stubborn × 1.5, Fickle × 0.5; Proud × 1.25, Humble × 0.75; Zealous × 1.25, Cynical × 0.75 | Stubborn × 1.5, Fickle × 0.5; Proud × 1.5, Humble × 0.5; Zealous × 1.25, Cynical × 0.75 |
+| **Work lost** | Lazy × 1.5, Diligent × 0.5; Deceitful × 1.25, Honest × 0.75; Reckless × 1.25, Patient × 0.75 | the same |
+| **Morale or Terror lost** | Wrathful × 1.5, Calm × 0.5; Craven × 1.25, Brave × 0.75; Cruel × 1.25, Kind × 0.75 | Brave × 1.5, Craven × 0.5; Wrathful × 1.25, Calm × 0.75; Cruel × 1.25, Kind × 0.75 |
+
+- **It wears off evenly:** what is lost in a week = at first × `Left` ÷ `Weeks`. The first full week after the conversion has all of it.
+- **The work is a penalty on work points,** so it counts wherever they count: every job, Control, teaching. Not in fights, not in skill checks.
+- **The mood** goes on Morale as *Taken prisoner*, on Terror as *Recently converted*. It can bring Terror to 0; then they work at level 1.
+- *3★, no trait that counts, teacher's work 3.85 (level 6): 20 weeks. First week 50% of the work, eleventh 75%, from the 21st all.*
+- *The same, Stubborn: 30 weeks. Lazy: 25% of the work at first. Lazy and Deceitful: 50 × 1.5 × 1.25 = 93.75% lost.*
+- *A merc of level 5 needs 12 Morale: −6 at first. Calm: −3.*
+
+**When it is done** (End week)
+
+- Units changes the standing; Obedience, mark and place in the row go; the lesson ends; the held bed or cell is theirs.
 - Morale or Terror begins at 0. They have joined before needs and wages are worked out, so they eat, and a merc draws a wage, in this same week (v5 week/index.ts:104).
 - They keep name, look, skills with levels and XP, stars, traits. A thrall gets a disposition (Units).
 
-**A week a conversion doesn't run** (Training says why) adds nothing and loses nothing.
-
-**Back to the pens** (D-0857): free, at once, needs a pen. A captive again: Obedience 0, `Train`. Their relic goes to the stock, their cell, job and lesson are free. *A 3★ thrall sent back needs all 30 again.*
+**Back to the pens** (D-0857): free, at once, needs a pen. Converted again, they recover anew, by the new teacher. A captive again: Obedience 0, `Train`. Their relic goes to the stock, their cell, job and lesson are free. *A 3★ thrall sent back needs all 30 again.*
 
 **On the run** (a `Duty` *escaped* in Work, written by Events): nothing can be done with them until the quest for them is over (1080). Training, conversion, sale and letting go all ask Work's `IsAway`.
 
@@ -169,7 +222,8 @@ Building abilities in Fort's table: *trains captives* (Obedience Classroom), *ho
 
 - Requests for captives come from the Contracts Office; this module only knows "aimed at".
 - Selling and letting go wait for End week.
-- The conversions fill places beside lessons for thralls: two at once, not one.
+- A captive becomes a merc in one week in the Training Hall, not over weeks in the Exercise Yard; no Resistance, nobody is too strong. Afterwards they recover, mercs and thralls alike. (4099)
+- Without a free bed or cell a conversion can't be set; v5 let it wait at its end.
 - The Broker's Hall is now the Obedience Classroom: only teaching.
 - No Defiance here: it is part of Terror (Needs).
 - One list, on a page of its own; no separate page for the pens.

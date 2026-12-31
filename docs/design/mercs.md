@@ -1,4 +1,7 @@
 # Mercs, captives, thralls and relics
+
+> **v6 (D-1103 points 4088 to 4099): a captive becomes a merc or a thrall in ONE week, to a merc in the Training Hall by Leadership, to a thrall in the Exercise Yard by Intimidation, and then needs time to recover.** No Resistance, no weeks of winning over. The rule: [v6-modules/Captives.md](v6-modules/Captives.md) part 10. What this page says of conversions is v5's.
+
 The merc card (level, XP, Morale, stars, attributes, skills, traits, injuries, relic slots), recruiting and dismissing, captives as pen stock and thralls with Terror, and the one relic shape for all eight Types.
 
 **Principle (D-0468): players hate replacing units; replacing Materials and relics is accepted.** Starting characters should usually survive to the end game; the fun is their growth and growth is hard. No recruit should make a veteran obsolete, and any unit worth keeping has a way to grow.

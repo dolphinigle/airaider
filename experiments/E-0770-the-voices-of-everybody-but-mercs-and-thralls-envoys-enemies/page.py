@@ -7,7 +7,7 @@ def plays(who, L): return f'<div class="who"><h4>{who}</h4><div class="clips">' 
 ORC = plays('An orc', [('orc-0', 'War cry', 'GRAAAH!'), ('orc-2', 'Threat', 'You die here.'), ('orc-3', 'Taunt', 'Is that all?'), ('orc-4', 'Laugh', 'Hah hah hah!'), ('orc-7', 'Big blow', 'RAAAGH!'), ('orc-8', 'Hurt', 'Ngh!'), ('orc-10', 'Falls', 'Uuurgh...')])
 GOB = plays('A goblin', [('goblin-0', 'War cry', 'Yaaaah!'), ('goblin-2', 'Laugh', 'Hee hee hee!'), ('goblin-4', 'Hurt', 'Eek!'), ('goblin-5', 'Scared', 'No no no!'), ('goblin-7', 'Curse', 'Stupid humans!')])
 H = f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Voices left to make</title>
-<meta name="claude:search" content="The to-do list of the voices still to make for the game Fort Misfits, besides those of mercs and thralls: envoys, enemies, people at curios and cheers. Shows how many voices and clips each needs, where they are heard, what to do first, sample clips of an orc and a goblin to play, and three questions to answer.">
+<meta name="claude:search" content="The to-do list of the voices still to make for the game Fort Misfits, besides those of mercs and thralls: envoys, enemies and people at curios. Shows how many voices and clips each needs, where they are heard, what to do first, and sample clips of an orc and a goblin to play.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grenze:wght@600;700&family=Alegreya+Sans:wght@400;500;700&display=swap">
 <style>
@@ -31,17 +31,18 @@ button{{font:inherit;font-size:16px;min-height:52px;padding:6px 14px;text-align:
 .q{{background:var(--red);color:#fff}}.qs{{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:28px}}.qs p{{margin:6px 0}}
 @media(max-width:760px){{.job{{grid-template-columns:minmax(0,1fr)}}ol li{{grid-template-columns:36px minmax(0,1fr)}}ol small{{grid-column:2}}.bar{{grid-template-columns:minmax(0,1fr)}}.bar i{{height:26px}}}}
 </style></head><body>
-<header class="band top"><div class="in"><h1>148 voices are left, besides the mercs and thralls</h1>
-<p>Envoys, enemies and the people at curios have no voice of their own yet. All of them together are about 2,050 clips and cost about $5. Everything here is a proposal, except what you asked for yourself.</p>
+<header class="band top"><div class="in"><h1>88 voices are left, besides the mercs and thralls</h1>
+<p>Envoys, enemies and the people at curios have no voice of their own yet. All of them together are about 1,030 clips and cost about $3. What each of them says is what you decided on 31 December; how many voices is my proposal.</p>
 <div class="bars" id="bars"></div></div></header>
 
 <section class="band"><div class="in"><h2>The main to-dos, in order</h2><ol>
-<li><span class="n">1</span><div><b>You answer the three questions</b><p>At the bottom of this page.</p></div><small>you</small></li>
+<li><span class="n">1</span><div><b>The table of the enemies’ voices</b><p>How each of the 58 sounds, side by side, then what they say. You look at it before anything is recorded.</p></div><small>text only, free</small></li>
 <li><span class="n">2</span><div><b>One faction’s two envoys, as a trial</b><p>First a cheap reader (Haiku) goes over the envoys’ 6,300 quest lines and says which feeling each has. Then you hear one faction, him and her.</p></div><small>2 voices, 60 clips</small></li>
 <li><span class="n">3</span><div><b>The other eight factions</b><p>Once the trial sounds right.</p></div><small>16 voices, 480 clips</small></li>
-<li><span class="n">4</span><div><b>Three kinds of enemy, as a trial</b><p>Bandits, ghosts and demons: people, and two monsters against the sounds we have now.</p></div><small>up to 8 voices, 96 clips</small></li>
-<li><span class="n">5</span><div><b>All enemies</b><p>Every enemy type with its own men’s and women’s voices.</p></div><small>106 voices, 1,272 clips, the trial’s included</small></li>
-<li><span class="n">6</span><div><b>The people at curios, and the cheers</b><p>A shared stock of voices. The same voices shout the cheers.</p></div><small>24 voices, 240 clips</small></li>
+<li><span class="n">4</span><div><b>Three kinds of enemy, as a trial</b><p>Bandits, ghosts and demons.</p></div><small>6 voices, 42 clips</small></li>
+<li><span class="n">5</span><div><b>All enemies</b><p>One man’s and one woman’s voice for each enemy type.</p></div><small>58 voices, 406 clips, the trial’s included</small></li>
+<li><span class="n">6</span><div><b>The people at curios</b><p>A small shared stock of grunts.</p></div><small>12 voices, 72 clips</small></li>
+<li><span class="n">7</span><div><b>Sound effects for creatures: a cry and a fall for each kind</b><p>Missing from the sound work: 21 kinds, such as skeleton, slime, dragon. The old game has 15 of them.</p></div><small>42 sounds, no voices</small></li>
 </ol>
 <p>Google allows about 100 new voices a day, for everything together. The mercs and thralls are using that now: 141 of 377 were done on the afternoon of 31 December, and the rest needs until about 3 January. Trials can go in between; the big runs come after.</p></div></section>
 
@@ -52,35 +53,33 @@ button{{font:inherit;font-size:16px;min-height:52px;padding:6px 14px;text-align:
 <p>The plan for v6 still said that envoys are silent at a quest’s start. You asked for those noises shortly after, so I corrected it.</p></div>
 <figure>{pic('midquest-13-envoy-speaks-kingdom', 'The accepted screen on which an envoy speaks to the squad')}<figcaption>The envoy gives the job.</figcaption></figure></div></section>
 
-<section class="band"><div class="in"><div class="job"><div><h2>Enemies: 106 voices</h2>
+<section class="band"><div class="in"><div class="job"><div><h2>Enemies: 58 voices</h2>
 <p>2,710 of the 4,608 enemies are people, and borrow a merc’s voice today. Another 677 are monsters with a human shape, such as ghosts, zombies and demons.</p>
-<ul><li><b>People:</b> two men’s and two women’s voices for each of 24 enemy types.</li>
+<ul><li><b>People:</b> one man’s and one woman’s voice for each of 24 enemy types.</li>
 <li><b>Monsters:</b> ghost, zombie, demon, imp and big brute, him and her.</li>
-<li><b>Animals and things</b> (1,221) keep the cries they have. Gemini is made for speech.</li></ul></div>
-<figure>{pic('midquest-3-boss-appears', 'The accepted screen on which the boss appears')}<figcaption>The boss comes on: here they would say their threat.</figcaption></figure></div>
+<li><b>Animals and things</b> (1,221) use sound effects.</li></ul></div>
+<figure>{pic('midquest-3-boss-appears', 'The accepted screen on which the boss appears')}<figcaption>The boss comes on: here they say their threat.</figcaption></figure></div>
 <table><thead><tr><th>Noise</th><th>Clips</th><th>When</th></tr></thead><tbody>
-<tr><td><b>Battle cry</b></td><td>3</td><td>The fight opens</td></tr><tr><td><b>Threat</b></td><td>2</td><td>The boss comes on, in words</td></tr><tr><td><b>Big blow</b></td><td>2</td><td>A heavy move of an elite or a boss</td></tr><tr><td><b>Hurt</b></td><td>3</td><td>A heavy hit on them</td></tr><tr><td><b>Falls</b></td><td>2</td><td>They go down</td></tr></tbody></table>
+<tr><td><b>Battle cry</b></td><td>4</td><td>The fight opens</td></tr><tr><td><b>Threat</b></td><td>3</td><td>The boss’s fight opens, in place of the battle cry</td></tr></tbody></table>
+<p><b>Being hit</b> is a sound effect, already made. <b>Falling</b> is one too, shared by each kind of creature; people share eight wordless cries.</p>
 <h3 style="margin-top:34px">Tried on 29 December, not judged by you yet</h3>{ORC}{GOB}</div></section>
 
-<section class="band tint"><div class="in job"><div><h2>People at curios: 24 voices</h2>
-<p>1,457 curios are people. They have no written lines, only a voice. They answer once, when the check is over, and what is at stake decides which sound they make.</p>
-<ul><li><b>Glad:</b> they join you, or help you.</li><li><b>Caught:</b> they are your captive now.</li><li><b>Calmed:</b> they were a danger.</li><li><b>No:</b> the check failed.</li></ul>
-<p>Twelve manners, him and her, shared by all: frightened, gruff, sly, jolly, haughty, gentle, stern guard, mad, old, weary, brutish, little pest.</p></div>
+<section class="band tint"><div class="in job"><div><h2>People at curios: 12 voices</h2>
+<p>1,457 curios are people. They only grunt, once, when the check is over. What is at stake decides which grunt.</p>
+<ul><li><b>Glad:</b> they join you, or help you.</li><li><b>Calmed:</b> they were a danger.</li><li><b>Grumble:</b> they are your captive now, or the check failed.</li></ul>
+<p>Six manners, him and her, shared by all: frightened, gruff, sly, jolly, haughty, gentle.</p></div>
 <figure>{pic('midquest-2-curio-check', 'The accepted screen of a check at a curio')}<figcaption>A check at a curio.</figcaption></figure></div></section>
 
-<section class="band"><div class="in job"><div><h2>Cheers: my own addition</h2>
-<p>Two moments need a cheer, and nobody was making one: the squad marches out, and the hall celebrates a new Prestige tier. I would let the 24 curio voices shout “Hooray!” and mix them into a small cheer and a big one.</p>
+<section class="band"><div class="in job"><div><h2>Cheers: a laugh</h2>
+<p>When the squad marches out, and at a new Prestige tier, a few of those who are there laugh with their own voice. Those clips are recorded with the mercs, so there is nothing to make.</p>
 <h3 style="margin-top:28px">Not on this list</h3>
 <ul><li><b>Mercs and thralls:</b> being recorded by another session.</li><li><b>A voice the player makes in the game:</b> comes with the building of v6.</li><li><b>No voice at all:</b> the calendar, goals, menus, the opening story, the paper’s stories, and clients who are ordinary people.</li></ul></div>
 <figure>{pic('quest-7-shout', 'The accepted screen on which the squad marches out')}<figcaption>The squad marches out.</figcaption></figure></div></section>
 
-<section class="band q"><div class="in"><h2>Three questions for you</h2><div class="qs">
-<div><h3>1. One or two voices a kind?</h3><p>Should each enemy type have one man’s and one woman’s voice, or two of each?</p><p><b>I would take two:</b> two bandits in one fight then differ. It costs about $1.60 more.</p></div>
-<div><h3>2. When do curio people speak?</h3><p>Only when the check is over, or also as the squad walks up (“Help!”, “Halt!”)?</p><p><b>I would take only the end:</b> the merc already speaks at the start.</p></div>
-<div><h3>3. The orc and the goblin?</h3><p>Do they sound right to you, above?</p><p><b>They set the way</b> for all other enemies.</p></div></div></div></section>
+<section class="band q"><div class="in"><h2>One question for you</h2><p>Do the orc and the goblin above sound right? They were made before you decided what enemies say, but they show how an enemy sounds.</p></div></section>
 <script>{{
-const D=[['Enemies',106,'1,272 clips'],['People at curios',24,'192 clips, and 48 for the cheers'],['Envoys',18,'540 clips']];
-document.getElementById('bars').innerHTML=D.map(d=>`<div class="bar"><b>${{d[0]}}</b><div><i style="width:${{d[1]/106*58}}%"></i><span><b>${{d[1]}}</b> voices, ${{d[2]}}</span></div></div>`).join('');
+const D=[['Enemies',58,'406 clips'],['Envoys',18,'540 clips'],['People at curios',12,'72 clips']];
+document.getElementById('bars').innerHTML=D.map(d=>`<div class="bar"><b>${{d[0]}}</b><div><i style="width:${{d[1]/58*58}}%"></i><span><b>${{d[1]}}</b> voices, ${{d[2]}}</span></div></div>`).join('');
 const a=new Audio();let on;const off=()=>{{on?.classList.remove('on');on=null}};a.onended=off;
 document.querySelectorAll('button[data-s]').forEach(b=>b.onclick=()=>{{const same=on===b;a.pause();off();if(same)return;a.src=b.dataset.s;on=b;b.classList.add('on');a.play().catch(off)}});
 }}</script></body></html>'''

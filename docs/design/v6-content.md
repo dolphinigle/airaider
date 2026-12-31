@@ -93,8 +93,8 @@ The check runs over the result of 1 to 3. *Mercenary company* replaces nothing t
 | Fame events → `events/fame.jsonl` | Events | 342 | E-0553 `table/final/fame.jsonl` | jsonl | `NW` … → the kingdom there (E-0553 `tiers.py` `LAND`); tier → `TierAtLeast`; star 4 for all (4075) | ready |
 | Sizes of events → `balance.json` | Events | by star | the table "Sizes by star" in [Events.md](v6-modules/Events.md) part 9 | md | | ready |
 | Small news → `records/news.jsonl` | Records | **747** | E-0553 `table/final/one.jsonl` (`slot` minor) | jsonl | `row` + `thing` → the fact that brings it | partly: which fact |
-| Epithets → `epithets/epithets.json` | Epithets | 86, with the 21 Masters 106 | only the tables of [epithets.md](epithets.md) | md | deed and "also true" to words and `about`; **conditions written by hand** | **missing** as data |
-| Goals → `records/goals.json` | Records | 51 with 171 steps, 15 families | E-0696 `paths.py` (`PATHS`, `FAM`); buttons E-0701 `mock/play/go.js` (`GO`) | py, js | "q2 b2" → keys; **conditions written by hand** | partly |
+| Epithets → `epithets/epithets.json` | Epithets | 87, with the 21 Masters 107 | only the tables of [epithets.md](epithets.md) | md | deed and "also true" to words and `about`; **conditions written by hand** | **missing** as data |
+| Goals → `records/goals.json` | Records | 54 with 179 steps, 15 families | E-0696 `paths.py` (`PATHS`, `FAM`); buttons E-0701 `mock/play/go.js` (`GO`) | py, js | "q2 b2" → keys; **conditions written by hand** | partly |
 | Decorations → `fort/decorations.json` | Fort | 157 | `assets:decorations/decorations.json` | json | gift by key; marks to the new form (B35) | ready |
 | Memories, awards, comments' ranks → `records/*.json` | Records | 21; 8; one list | `v5:chronicle/index.ts` (`MEMORY_KINDS`), `events.md`, `v5:week/notes.ts` | ts, md | | ready |
 | Paper's fillers → `records/fillers.json` | Records | **709**: 404 adverts, 200 news, 105 large | `assets:newspaper/newspaper.json` | json | | ready |
@@ -286,7 +286,7 @@ Words: `"e0001-1": {"title": "A Fever He Never Had", "text": "{B}, a thrall, saw
  "names": "by-voice"}
 ```
 
-Words: "Raised Their Voice"; "A calm person passed an Intimidation check on a Nightmare quest". The deed's sentences are the source of all 86 conditions; the facts' fields are [Quests.md](v6-modules/Quests.md) part 5. Two things need a mend:
+Words: "Raised Their Voice"; "A calm person passed an Intimidation check on a Nightmare quest". The deed's sentences are the source of all 87 conditions; the facts' fields are [Quests.md](v6-modules/Quests.md) part 5. Two things need a mend:
 
 | Row | Needs | Mend |
 |---|---|---|
@@ -369,7 +369,7 @@ Decorations' marks stay in the row, since people wrote them. The old field `type
 | 8 | `enemies`, `envoys`, `voices`, `sounds` | 4,608 (128 a kind), 72; 50 clips a set; every sound named in a row is in `sounds.json` |
 | 9 | `texts`: lines with faces, stories, names, quest texts, envoys' words | the counts of part 2; as many faces as lines; a story for every archetype, background, gender, merc and captive |
 | 10 | `events`, `fame`, `news` | 6,519 + 369, 342, 747; **how often each word is used, before and after, is the same;** every good, building, place, disposition exists; no free wording left |
-| 11 | `epithets`, `goals`, `decorations` | 86 (106), 51 with 171 steps, 157; every condition is a known word; every decoration is given by something, every achievement and goal gives one |
+| 11 | `epithets`, `goals`, `decorations` | 87 (107), 54 with 179 steps, 161; every condition is a known word; every decoration is given by something, every achievement and goal gives one |
 | 12 | `balance` (written by `tools/balance`) | each field so marked has its number, and no other |
 
 **To run again, because the source still grows**
@@ -405,7 +405,7 @@ Known and listed in [v6-todo.md](../v6-todo.md): B17, B18, B25, B32, B35, B36, B
 | | What | Who | How big |
 |---|---|---|---|
 | 1 | *Done 31 December 2026:* the epithet names of Protector, Snitch and Still in charge (E-0714) | | |
-| 2 | **The conditions of 86 epithets and 171 goal steps,** and when each goal unlocks and appears: only sentences today | the implementor, with Epithets and Records | by hand, from the sentences |
+| 2 | **The conditions of 87 epithets and 179 goal steps,** and when each goal unlocks and appears: only sentences today | the implementor, with Epithets and Records | by hand, from the sentences |
 | 3 | **369 queued events and 747 small news have no conditions.** What brings them is only in `row` and `thing` ("Orc Horde / recruit20", "Wolfkin Tribes + Orc Horde + trade war", "5★") | the implementor: a list `row` → fact, 47 kinds of row (43 of them small news) | converter 10 |
 | 4 | *Not mended, minor (point 4063): the import leaves such an event out (Claude's).* **29 events name goods that are gone:** wands, fine wands, winterwear (e0345, e1047, e1151, e1471, e1993, e2082 …) | the writer of the events | 29 rows: another good, the text with it |
 | 5 | *The same (point 4063).* **Needs of the wrong side,** and other odd words: the last three rows of the table in part 3 | the writer of the events | 10 rows |

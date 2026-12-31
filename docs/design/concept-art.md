@@ -874,6 +874,8 @@ Accepted (point 3314; E-0715). **The painting is the look, the clickable mock is
 
 ### The teaching screen: notes for the v6 implementor
 
+**Changed after the pictures (points 4088 to 4099):** a captive becomes a merc or a thrall in one week, to a merc in the Training Hall, to a thrall in the Exercise Yard, one at a time in each, and only with a free bed or cell. The weeks shown for them are the weeks to recover. How that looks (weeks, the two penalties, the traits that count) is to be drawn: v6-todo A9. The same for the captive list and a unit's own page.
+
 ![The teaching screen](../img/concept-art/teaching-guide/01-painted.jpg)
 
 Accepted (point 3424; E-0721). **The painting is the look, the clickable mock is how it works and what is on it** ([both on one page](https://claude.ai/artifact/LA5hUK5ah2y5QAn9aBCT77); eight pictures of the mock: `teaching-guide/`; code in [E-0721](../../experiments/E-0721-teaching-and-lessons-for-v6-the-screen-as-concept-art/README.md) `mock/play/`). Where the two differ in a fact, the mock is right: the painting lost the race signs, the hurt hearts, Arung's Nature icon and Iwa's Terror.

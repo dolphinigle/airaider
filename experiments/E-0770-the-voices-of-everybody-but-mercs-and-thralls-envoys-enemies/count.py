@@ -21,7 +21,8 @@ for f in glob.glob(E('0676') + '/final/*.json'):
         if c['kind'] == 'person': n += 1; h = c['holds'][0]; holds['danger' if h.startswith('danger') else h if h in ('recruit', 'captive') else 'gives or helps'] += 1
         second += bool(c.get('other'))
 print('curio people', n, dict(holds), '; a second person of the other sex:', second or '721 (in files of their own)')
-PLAN = dict(envoys=(9 * 2, 10 + 20), enemies=(len(own) * 4 + len(MONSTER) * 2, 12), curios=(12 * 2, 8))   # voices, clips each
+PLAN = dict(envoys=(9 * 2, 10 + 20), enemies=(len(own) * 2 + len(MONSTER) * 2, 7), curios=(6 * 2, 6))   # voices, clips each
 V = C1 = 0
 for k, (v, c) in PLAN.items(): V += v; C1 += v * c; print(f'{k}: {v} voices x {c} = {v*c} clips, ${v*.03 + v*c*.00026:.2f} at the prices of January 2027')
-print(f'cheers: 48 clips by the curio voices, ${48*.00026:.2f}'); C1 += 48; print(f'all: {V} voices, {C1} clips, ${V*.03 + C1*.00026:.2f}')
+C1 += 8; print('falls of enemies who are people: 8 clips')
+print(f'all: {V} voices, {C1} clips, ${V*.03 + C1*.00026:.2f}')

@@ -27,7 +27,7 @@ Every rule in which v6 differs from the v5 prototype, read and approved by the d
 - **A unit can have up to three body traits.** Chances for 0, 1, 2 or 3: 70, 25, 4 and 1%. *v5: Two.* (2914)
 - **A lesson is one pupil and one teacher. Two lessons run at once in the Training Hall and two in the Exercise Yard, so four at most.** All four places are open from the start, at no tier. *v5: One pupil with two teachers.* (3420, 3423)
 - **A merc with no fighting skill loses a third of the damage, no longer half. The bonus of the odd quest mods comes down to match.** *v5: Half.* (3334)
-- **There are 106 epithets, each earned by one rare deed. They replace v5’s.** *v5: 43 simple ones: level 20 in a skill, a 5★ skill, twenty years.* (3371, 3376)
+- **There are 107 epithets, each earned by one rare deed. They replace v5’s.** *v5: 43 simple ones: level 20 in a skill, a 5★ skill, twenty years.* (3371, 3376)
 - **Epithets are checked once a week, when the week ends, and at no other time.** A deed of a moment, such as passing a 1% check, is marked when it happens. A relic or a skill level counts as it stands when the week ends. (3731)
 - **The first epithet of each kind in a game brings an event, with no reward. Later ones of that kind are small news.** (2989, 3322)
 - **A unit shows its newest epithet, and the player can pick another.** *v5: Shows the first.* (3304)
@@ -44,7 +44,10 @@ Every rule in which v6 differs from the v5 prototype, read and approved by the d
 - **A merc has one or two archetypes, and their order matters: the first one is the dominant one.** So A × B is another person than B × A, with another name. The first gives the voice and the lines *(Claude’s reading)*. *v5: The AI picks the one that leads the voice; the order means nothing.* (3793)
 - **An event makes two people friends, rivals or lovers only when they are at least halfway there; then they are it at once.** *v5: Any two.* (3863)
 - **Love may begin between friends.** *v5: Only between good friends.* (4001)
-- **Thralls are completely optional: the whole game can be played with only mercs.** The goal “The first thrall” says so in its first line. (4083)
+- **Thralls are completely optional: the whole game can be played with only mercs.** The goal “Introduction to thralls” says so in its first line. (4083)
+- **A captive becomes a merc or a thrall in one week.** To a merc in the Training Hall by a merc with Leadership, to a thrall in the Exercise Yard by a merc with Intimidation, one at a time in each, and only with a free bed or cell. *v5: Winning somebody over took weeks and could be refused.* (4088, 4091)
+- **Then they need time to recover: at first half of their work is lost, and half of the Morale or Terror they need. Both wear off evenly.** 8 weeks for a 1★ to 128 for a 5★ with the worst teacher, an eighth of that with the best. Some traits make it longer, shorter, heavier or lighter, and not the same ones for mercs and thralls. The table: [Captives.md](v6-modules/Captives.md) part 10. *v5: No.* (4089, 4091, 4093, 4099)
+- **Texts about thralls say plainly what happens, as RimWorld does.** (4094)
 - **Only two mercs can marry. A merc and a thrall can be lovers, two thralls never.** *v5: A merc and a thrall could marry.* (4007, 4008)
 - **Nobody is ever a couple with their own family, step-family, or a child they knew as a baby.** One check for everything: the week, the events, the buttons, the AI. (3998, 4001)
 - **The player’s own character is never in a romance the player did not choose.** The player names a merc as Love Interest, and once they are friends proposes: straight to the wedding, the same gender too, no lovers, no break-up, no divorce. *v5: The avatar fell in love like anybody.* (4001, 4006)
@@ -71,7 +74,7 @@ Every rule in which v6 differs from the v5 prototype, read and approved by the d
 
 ## What each Prestige building’s own bonus counts
 
-- **Guild Hall: the different epithets earned in this game.** The bonus is full at 10 of the 106, since most games will see only a few. *v5: Something else, as in every row here.* (2988)
+- **Guild Hall: the different epithets earned in this game.** The bonus is full at 10 of the 107, since most games will see only a few. *v5: Something else, as in every row here.* (2988)
 - **Colosseum: the kinds of enemy beaten.** (2973)
 - **Tournament Grounds: the different places where a quest was completed.** (2973)
 - **Museum: the different curios met.** (2977)
@@ -118,7 +121,7 @@ Every rule in which v6 differs from the v5 prototype, read and approved by the d
 
 - **The player picks a difficulty, makes their own merc, rolls two companions, picks the fort’s place, a name and a flag.** *v5: The player picks the difficulty; the starters and the land are dealt.* (2925)
 - **Your own merc is either rolled as often as you like, or made from scratch with points. Never both.** (2902)
-- **You start with 40 points. Each of the 51 goals adds 3 and each of the 106 achievements adds 1, for every later game. The most is 299.** The target of 100 stays. (2920, 2998, 3723, 3741)
+- **You start with 40 points. Each of the 54 goals adds 3 and each of the 107 achievements adds 1, for every later game. The most is 309.** The target of 100 stays. (2920, 2998, 3723, 3741)
 - **An achievement is “have a mercenary or thrall with this epithet”, and it counts once for good.** It doesn’t matter whether a merc or a thrall earned it. (3723)
 - **The Achievements stay hidden until the first one is earned, in any game.** (3729)
 - **The goals teach the game. There is no other tutorial, and no tutorial events.** *v5: A short strip of hints.* (2566, 3186)

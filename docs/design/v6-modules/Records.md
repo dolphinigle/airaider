@@ -36,7 +36,7 @@ It listens to everything and remembers what will be told: this week in the repor
 | `Comments` | who said what, with the line's expression (3879), on the paper and in the report |
 | `Sums` | gold by where it came from and went; Prestige, average Morale, average Terror, Control, Defiance at the week's end; made and used for each good; how many went hungry *(Claude's: for the goal "nobody hungry all winter")* |
 | `Quest` | place, squad, won or lost, most valuable, wounds, gold, prizes; or none |
-| `People` | for the small boxes: who was hurt, healed, reached a level, a star, learned (a lesson from which level to which), was lent out, became a thrall; what was sold; **who was held back by Morale:** the unit, the skill, the Morale needed (2155). **In one small line each, left out first when the page is full:** a newcomer who got tired of waiting, a lesson or conversion that waited, a treatment nobody could pay *(Claude's)* |
+| `People` | for the small boxes: who was hurt, healed, reached a level, a star, learned (a lesson from which level to which), was lent out, became a thrall; what was sold; **who was held back by Morale:** the unit, the skill, the Morale needed (2155). **In one small line each, left out first when the page is full:** a newcomer who got tired of waiting, a lesson that waited, a treatment nobody could pay *(Claude's)* |
 
 **Table `Year`, by year and unit:** seven sums: damage dealt, damage taken, work done, skill checks passed, XP gained, wounds, gold from being lent out. *(Claude's)* Kept as sums; the awards are worked out from them.
 
@@ -93,7 +93,7 @@ The session writes `StepDone`, `GoalDone` and Epithets' `EpithetEarned` into the
 | Factions `WorkStopped`, `WorkBack`, `InDebtAgain`, `DebtSettled`; `GiftCame`, `UnitCame` without an event | | yes (Factions rules 25 to 27) | | |
 | Events `RaidWarned` | | yes, in the raid's last week (1711) | | |
 | Training `LessonGiven`, `LessonFinished` | | | learned | |
-| Finds `UnitTiredOfWaiting`, Training `LessonWaited`, Captives `ConversionWaits`, Work `TreatmentUnpaid` | | | one small line each, left out first when the page is full | |
+| Finds `UnitTiredOfWaiting`, Training `LessonWaited`, Work `TreatmentUnpaid` | | | one small line each, left out first when the page is full | |
 | Stock `Spoiled`, `RanOut`, `FellInDebt`; Needs `SpiritsSet`, `NeedShort`, `NeedMissed`, `WentHungry`, `WarnedOfLeaving`, `LeftHungry`, `FirstServed`, `WagesPaid` | | | gold by source, Morale, goods running out | |
 
 ## 6. Numbers others may raise
@@ -134,7 +134,7 @@ None of them is a home step.
 | Goals | id, name, one plain line, family, opened by which goals or moment, opens its card when, in order or not, hard or not, steps (text, explanation, **condition**, where its button leads), picture | E-0696 `paths.py` (51 goals, 171 steps), E-0701 `mock/play/go.js` for the buttons |
 | Decorations | which goal or achievement gives it | assets `v6/decorations/decorations.json`, field `from`: 157 |
 
-*(Claude's)* **The steps' conditions need these words from the modules:** a quest won (difficulty, for whom, with which items, nobody hurt, a raid, a runaway); a check passed; a building, tier, upgrade, toggle, gold level or tile bought; somebody assigned to a room of a kind; efficiency reached; a need served or a good switched off; a level reached by a merc or thrall; manpower; a favour, a gift; a thing opened, given, sold, combined. What can be seen as things stand is a word of its module (`SquadIsPlanned`, `BuildingStands`, `UpgradeIsBought`, `WishIsSet`, `ToggleIsOn`, `WorksIn`, `EffectivenessAtLeast`, `ManpowerAtLeast`, `NeedIsServed`, `GoodIsOff`, `LevelAtLeast`, `TierAtLeast`, `OwnBonusAtLeast`); a deed is Core's `Told` with the fact and its fields. The 171 steps need these: `QuestEnded`, `CheckDone`, `FightEnded`; `PlaceOpened`, `RoomAdded`, `BuildingBuilt`, `BuildingMoved`, `TierRaised`, `UpgradeBought`, `GoldLevelRaised`, `TilesBought`, `AutoBought`; `JobGiven`, `TilePainted`, `Made`, `Treated`; `ItemUsed`; `RelicGained`, `RelicGiven`, `RelicChanged`, `RelicsCombined`; `Opened`, `ChestOpened`, `UnitHired`, `UnitCaptured`; `LessonGiven`, `CaptiveTrained`, `ThrallMade`; `GoodsBought` and the side quests' facts; `StepReached`, `GiftCame`, `UnitCame`, `BlueprintCame`; `UnitCaughtAgain`. None is written here.
+*(Claude's)* **The steps' conditions need these words from the modules:** a quest won (difficulty, for whom, with which items, nobody hurt, a raid, a runaway); a check passed; a building, tier, upgrade, toggle, gold level or tile bought; somebody assigned to a room of a kind; efficiency reached; a need served or a good switched off; a level reached by a merc or thrall; a captive converted, to a merc or a thrall, with the weeks to recover; one who has recovered; a thrall sent back to the pens; manpower; a favour, a gift; a thing opened, given, sold, combined. What can be seen as things stand is a word of its module (`SquadIsPlanned`, `BuildingStands`, `UpgradeIsBought`, `WishIsSet`, `ToggleIsOn`, `WorksIn`, `EffectivenessAtLeast`, `ManpowerAtLeast`, `NeedIsServed`, `GoodIsOff`, `LevelAtLeast`, `TierAtLeast`, `OwnBonusAtLeast`); a deed is Core's `Told` with the fact and its fields. The 171 steps need these: `QuestEnded`, `CheckDone`, `FightEnded`; `PlaceOpened`, `RoomAdded`, `BuildingBuilt`, `BuildingMoved`, `TierRaised`, `UpgradeBought`, `GoldLevelRaised`, `TilesBought`, `AutoBought`; `JobGiven`, `TilePainted`, `Made`, `Treated`; `ItemUsed`; `RelicGained`, `RelicGiven`, `RelicChanged`, `RelicsCombined`; `Opened`, `ChestOpened`, `UnitHired`, `UnitCaptured`; `LessonGiven`, `CaptiveTrained`, `ThrallMade`; `GoodsBought` and the side quests' facts; `StepReached`, `GiftCame`, `UnitCame`, `BlueprintCame`; `UnitCaughtAgain`. None is written here.
 
 ## 10. Rules and tests
 
@@ -210,7 +210,7 @@ None of them is a home step.
 |---|---|---|
 | Chronicle, memorial, memories, relations as screens | None. The year's page is the chronicle | 3462, 3464 |
 | The report lists everything in lines | Pictures; only what the paper doesn't tell | 2130 to 2167 |
-| A short strip of hints | 51 goals | 2566 |
+| A short strip of hints | 54 goals | 2566 |
 | No achievements | 106, hidden until the first | 3723, 3729 |
 | Memories only for mercs | Thralls too; one kind of person *(Claude's)* | |
 | New friends are told | Not told | 3484 |

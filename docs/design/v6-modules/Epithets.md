@@ -4,7 +4,7 @@ Rare nicknames, each earned by one deed.
 
 Uses: Core, Calendar, Asks, Units, Work, Items, Relics, Training, Captives, Quests, Trade.
 
-**Sources:** [epithets.md](../epithets.md) (the core document: the 106, their deeds, the names); [v6-rules.md](../v6-rules.md); FT-149, FT-150, FT-162. **v5's code (`names/epithets.ts`) is no source here:** v6 replaces all of it (3371). "(n)" is a point of D-1103. *(Claude's)* marks what I settled for the builder.
+**Sources:** [epithets.md](../epithets.md) (the core document: the 107, their deeds, the names); [v6-rules.md](../v6-rules.md); FT-149, FT-150, FT-162. **v5's code (`names/epithets.ts`) is no source here:** v6 replaces all of it (3371). "(n)" is a point of D-1103. *(Claude's)* marks what I settled for the builder.
 
 ## 1. In one sentence
 
@@ -67,7 +67,7 @@ The AI's name comes in as every AI answer does (Asks), not as a command of this 
 | Quests `QuestEnded` with its summary of each fight | nearly all deeds of a moment; `Quests`, `QuestWeeksInARow`, `HealedWounds`, `FirstKill` |
 | Quests `CheckDone` (unit, skill, chance, passed, difficulty, prize) | the deeds with a skill check |
 | Trade `LoanWorked` | `Loans` |
-| Captives `CaptiveWonOver` (captive, teacher) | Count to Ten |
+| Captives `CaptiveWonOver` (captive, teacher, weeks to recover) | Count to Ten, Already Friends |
 | Items `ItemUsed` (unit, item) | `ItemsOfChange`: the item's row says whether it changes who somebody is |
 | Units `Healed` | `HealedWounds` |
 | Asks `Answered` | the AI's name takes the written one's place |
@@ -95,7 +95,7 @@ None. Epithets give no bonus; the Guild Hall reads the count.
 
 ## 9. Content
 
-**Table `Epithets`, 106 rows.** Today: the tables of [epithets.md](../epithets.md); no data file exists yet.
+**Table `Epithets`, 107 rows.** Today: the tables of [epithets.md](../epithets.md); no data file exists yet.
 
 | Field | What |
 |---|---|
@@ -105,7 +105,7 @@ None. Epithets give no bonus; the Guild Hall reads the count.
 | `Deed` | the text the player reads, and "what is also true" for the AI |
 | `When` | a **condition** in the shared language: over the person (Units' words), a deed (Core's `Told` with the fields of `QuestEnded` or `CheckDone`), what they hold (Relics' `EffectHelpsHolder`), or a count in `Deeds` |
 | `Moment` | yes: tested when the fact comes; no: tested at the check |
-| `NameBy` | which list of written names: by skill (the first 18), or not (the 68 others) |
+| `NameBy` | which list of written names: by skill (the first 18), or not (the 69 others) |
 | `Group` | the achievements' page: Quests 16, Skills 28, Against their nature 18, Backgrounds 38, Life at the fort 6 |
 
 **Written names,** E-0714 `final/`: `mercs.json` 433,440 and `thralls.json` 85,312 (the first 18 deeds, by gender, skill or fighting style, archetype or disposition), `mercs-once.json` 42,840 and `thralls-once.json` 8,060 (the 68 others, by gender, archetype or disposition). Two names for each case. Half a million texts: *(Claude's)* read from the file when one is needed, never held open.
@@ -126,7 +126,7 @@ None. Epithets give no bonus; the Guild Hall reads the count.
 | **Counts** | the Rental 50 loans, For Rent 20, Never Sat Down 16 weeks in a row, Just One More 10 items |
 | **What they hold** | Made for Them |
 | **Time** | twenty years: 20 × 16 = 320 weeks |
-| **Something they did to somebody** | Count to Ten |
+| **Something they did to somebody** | Count to Ten, Already Friends |
 | **Epithets** | the Show-Off: three others; the Genius: has a Master's |
 
 ## 10. Rules and tests
@@ -166,7 +166,7 @@ None. Epithets give no bonus; the Guild Hall reads the count.
 
 ## 11. Changed from v5
 
-All of it: 106 rare deeds in place of 43 simple ones; checked for everybody in one go; more than one a week; no eight weeks of waiting; the newest shows, not the first; thralls earn them on a list of their own; the names of the years never speak of years.
+All of it: 107 rare deeds in place of 43 simple ones; checked for everybody in one go; more than one a week; no eight weeks of waiting; the newest shows, not the first; thralls earn them on a list of their own; the names of the years never speak of years.
 
 ## 12. Doesn't fit yet
 
@@ -174,4 +174,4 @@ Nothing. **Achievements live outside the game** (`Profile`): the module only tel
 
 ## 13. Questions for the designer
 
-None. (The full count of the Guild Hall, 10, was set when there were 18 epithets; epithets.md says it is to be set again. v6-rules.md says 10 of the 106, so it stands.)
+None. (The full count of the Guild Hall, 10, was set when there were 18 epithets; epithets.md says it is to be set again. v6-rules.md says 10 of the 107, so it stands.)

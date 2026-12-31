@@ -14,7 +14,7 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 - **Unlocked is not appearing** (3017). Unlocked: it stands in the menu. Each family has its moment (3007); inside a family a path is unlocked when the one before it is done. Appears: the game opens the card by itself, once, unless the path is completed.
 - **"The first quest" is active when a game starts; up to five goals are active** at the top right with their steps (3014). A card that appears becomes active if there is room; the player can put any goal there or take it away. One card a week at most.
 - **Every step counts at any time, also before its path opens, and stays done in every later company** (2987). The deeds are tallied from week 1 and kept outside the saves.
-- **Every path pays the same** (2998): 3 points for making your own character, once. A company starts with 40, so any 20 paths reach the target of 100, and all 51 reach 193.
+- **Every path pays the same** (2998): 3 points for making your own character, once. A company starts with 40, so any 20 paths reach the target of 100, and all 54 reach 202.
 - **Hard** is only a mark. Some paths are done in any order, others in the order written (3001).
 - **The paths never lock the game:** everything can be built and done without them.
 - **A menu of its own, "Goals"** (3077): the open goals as cards, scrolling, and the player's list of up to five at the side; a finished goal is gone from it (3074).
@@ -298,6 +298,17 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 1. Build the Prison
 1. Put a captive in the Prison
 
+**Changing sides**: after The first captive; in order. Appears: when you take in your first captive.
+"A captive can leave the cell and join your company as a merc. It takes one week."
+1. Build the Training Hall
+1. Assign a merc to convert a captive to a merc. *Choose a trainer with Leadership in the Training Hall.*
+1. Wait a week for the conversion to complete
+
+**One of us** (hard): after Changing sides; any order.
+"Mercs who were your captives need time to get over their captivity and make new friends. Until then they are unhappy and do only half their usual work. A more skilled trainer makes this time shorter; rare captives need longer."
+- Have a converted merc who has fully recovered
+- Convert a captive to a merc who needs 4 weeks or less to recover. *You see the weeks before you start.*
+
 **The captive trade**: after The first captive; in order. Appears: when you take in your first captive.
 "Only trained captives can be sold."
 1. Build the Captive Market
@@ -316,13 +327,19 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 
 *Completely optional: the whole game can be played with only mercs. Thralls take half the manpower of a merc, get no wage and use fewer goods. But without enough Control they lose Terror and work badly.* **Unlocked:** when “The first captive” is done.
 
-**The first thrall**: after The first captive; in order. Appears: when you take in your first captive.
-"Thralls are completely optional: you can play the whole game with only mercs. A thrall takes half the manpower of a merc, gets no wage and uses fewer goods, but needs Control to work well."
+**Introduction to thralls**: after The first captive; in order. Appears: when you take in your first captive.
+"Thralls are completely optional: you can play the whole game with only mercs. A thrall takes half the manpower of a merc, gets no wage and uses fewer goods, but needs Thrallmasters to be kept under control."
 1. Build the Thrall Exercise Yard
-1. Turn a captive into a thrall. *Assign a trainer with Intimidation to the Thrall Exercise Yard.*
-1. Give a thrall a job
+1. Assign a merc to convert a captive to a thrall. *Choose a trainer with Intimidation in the Thrall Exercise Yard.*
+1. Wait a week for the conversion to complete
 
-**Under control**: after The first thrall; in order. Appears: when you have your first thrall.
+**Thrall recovery** (hard): after Introduction to thralls; any order.
+"Newly converted thralls need time to adjust. Until then they have less Terror and do only half their usual work. A more skilled trainer makes this time shorter; rare captives need longer."
+- Have a thrall who has fully recovered
+- Convert a captive to a thrall who needs 4 weeks or less to recover. *You see the weeks before you start.*
+- Convert a thrall back into a captive. *Use “Back to the pens” on the thrall’s page. It needs a free pen.*
+
+**Under control**: after Introduction to thralls; in order. Appears: when you have your first thrall.
 "Every thrall has Defiance, which grows with their level. If it is higher than your Control, Terror falls."
 1. Build any Control building. *Build the Torture Room, Whipping Yard or Guard Post.*
 1. Assign a worker to a Control building
@@ -333,7 +350,7 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 - Build a second Control building
 - Assign a worker to the second Control building
 
-**Introduction to Terror**: after The first thrall; any order. Appears: the first time a thrall could level up but lacks Terror.
+**Introduction to Terror**: after Introduction to thralls; any order. Appears: the first time a thrall could level up but lacks Terror.
 "Terror is needed for thralls to level up, similar to how Morale is needed by mercs to level up."
 - Serve any need of your thralls. *Build the Thrall Mess, Discipline Yard or Captive Yard.*
 - Serve all three needs of your thralls

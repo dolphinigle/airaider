@@ -6,7 +6,7 @@
 
 ## The rules
 
-- **One decoration for every completed goal (51) and every achievement (106).** (3770)
+- **One decoration for every completed goal (54) and every achievement (107).** (3770) Four are still to choose and draw: v6-todo B58.
 - **A decoration changes nothing in the game but the look.** (2894, 3736)
 - **Two kinds of slot: one in every room, one in front of every wall between two rooms.** (3769, 3785)
 - **In front of a wall, the wall turns into the tier's plain wall** while something stands there, and gets its own look back when the slot is empty again. (3785)
@@ -155,7 +155,7 @@ Written by E-0740 `doctable.py` from `decorations.json`; change it there. The na
 | The first captive | Fire Basket | A tall iron fire basket full of burning logs. | unlimited | room, wall |
 | The captive trade | Bright Parrot | A red and green parrot on a tall brass perch. | one | room, wall |
 | A captive request | Red Silk Lamp | A standing lamp with a red silk shade and golden tassels. | unlimited | room, wall |
-| The first thrall | Black Thorn Lamp | A tall black iron lamp with a thorny stem and red glass. | unlimited | room, wall |
+| Introduction to thralls | Black Thorn Lamp | A tall black iron lamp with a thorny stem and red glass. | unlimited | room, wall |
 | Under control | Red Hourglass | A tall hourglass in a black frame, glowing red sand running through it. | one | room, wall |
 | More Control | Iron Hound | A black iron hound sitting upright, a lantern in its teeth. | one | room, wall |
 | Introduction to Terror | Black Roses | A pot of black roses with glowing red hearts. | unlimited | room, wall |
