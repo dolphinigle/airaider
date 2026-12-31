@@ -1,6 +1,5 @@
 using Misfits.Core;
 using Misfits.Fort;
-using Misfits.Units;
 
 namespace Misfits.Modules;
 
@@ -11,9 +10,6 @@ internal sealed record GivesPrestige(Seq<Amount> ByTier) : Ability;
 /// <summary>What is done here is Prestige; and the more there is of what it counts, the better it works.</summary>
 internal sealed record EarnsPrestige(Counted Counts) : Ability;
 internal enum Counted { Epithets, EnemiesBeaten, PlacesWon, CuriosMet, GoodsMade, Blueprints, TraitsMet, ItemsGained, PrestigeInUse, MoraleOrTerror }
-
-// Training
-internal sealed record Teaches(Standing Whom, int Places) : Ability;
 
 // Captives
 internal sealed record HoldsCaptives(int Each) : Ability;

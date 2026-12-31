@@ -41,6 +41,9 @@ public static class Seating
         return reading.WoundsOf(unit).Count == 0 ? Refusal.Because("work/not-hurt", ("who", new Somebody(unit))) : null;
     }
 
+    /// <summary>They lie in a sickbed.</summary>
+    public static bool IsPatient(this Reading reading, Id<Unit> unit) => reading.SeatOf(unit) is { } seat && !reading.JobOf(seat)!.IsWork;
+
     /// <summary>Mercs and thralls who could do something and have nothing to do.</summary>
     public static Seq<Id<Unit>> WithoutJob(this Reading reading) =>
         reading.Here().Where(unit => reading.Unit(unit).Standing != Standing.Captive && reading.SeatOf(unit) is null && !reading.IsAway(unit) && !reading.IsLaidUp(unit)).ToSeq();

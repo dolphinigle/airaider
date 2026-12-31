@@ -34,6 +34,9 @@ public static class Turns
     /// <summary>With its reasons, and the toggles that could run now. A building that doesn't stand has none.</summary>
     public static Sum<Share> EffectivenessOf(this Reading reading, Key<BuildingKind> building) => reading.TurnOf(building)?.Effectiveness ?? new(Share.None, []);
 
+    /// <summary>What it would be for so much work, whoever does it.</summary>
+    internal static Sum<Share> EffectivenessFor(this Reading reading, Key<BuildingKind> building, Amount work) => With(reading, building, TogglesOn(reading, building, work, new(reading)));
+
     /// <summary>How many more tiles would take work that is wasted now. What more of the same tiles couldn't use either counts for nothing.</summary>
     public static int MissingTiles(this Reading reading, Key<BuildingKind> building)
     {

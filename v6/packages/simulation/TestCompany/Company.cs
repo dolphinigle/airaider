@@ -115,6 +115,10 @@ public static class Company
         return unit;
     }
 
+    /// <summary>One more skill, at exactly this level.</summary>
+    public static void Knows(this TestGame game, Id<Unit> unit, string skill, int level) =>
+        game.Do(change => change.Put(UnitState.Skills, unit, change.Now.SkillsOf(unit).SetItem(new(skill), new(Star.Highest, level, Amount.Zero))));
+
     /// <summary>The same without this skill.</summary>
     public static Id<Unit> JoinsWithout(this TestGame game, Standing standing, string skill)
     {

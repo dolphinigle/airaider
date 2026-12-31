@@ -14,11 +14,11 @@ Lessons: one teacher, one pupil, one aim, in the Training Hall or the Exercise Y
 |---|---|---|
 | `Building` | which of the two | its place there |
 | `Pupil`, `Teacher` | units | |
-| `Aim` | what kind of lesson: `Skill`, or one a higher module adds (Captives: `MakeThrall`, `WinOver`) | |
-| `Skill` | only for `Skill` | |
-| `Target` | level, only for `Skill` | the player's choice |
+| `Aim` | what kind of lesson: `LearnSkill`, or one a higher module adds (Captives: `MakeThrall`, `WinOver`) | |
 | `Begun` | week | the report |
-| `From` | the level the pupil had when it began, only for `Skill` | the report says "6 ▸ 11" (3443); `LessonFinished` tells it |
+| of `LearnSkill`: `Skill` | | |
+| `Target` | level | the player's choice |
+| `From` | the level the pupil had when it began | the report says "6 ▸ 11" (3443); `LessonFinished` tells it |
 
 Progress is not here: a skill's is its XP (Units); a conversion takes one week.
 
@@ -31,6 +31,7 @@ All free, only while planning, changed or stopped at any time without loss.
 | `Teach` a pupil a skill, by a teacher, to a level | see the table below |
 | `ChangeTeacher`, `ChangeTarget` | the same checks; for a lesson of another aim, that aim's own |
 | `StopLesson` | no such lesson |
+| A new teacher who knows less than the target | allowed: the target becomes what they know *(Claude's)* |
 | `Teach … instead of` a running one | the same; the other lesson stops |
 
 | Reason | Source |
@@ -54,9 +55,9 @@ Both keep their job. Somebody away may be named; the lesson waits. Somebody mark
 
 | Call | Who asks |
 |---|---|
-| `AddAim(aim)`: a kind of lesson with its own checks, its building, its skill for the teacher, how many at once, its forecast | Captives, once, at the start |
-| `BeginLesson(change, building, pupil, teacher, aim)`, `EndLesson(change, lesson)` | Captives |
-| `LessonOf(unit)`, `RunsThisWeek(lesson)`, `TeacherWork(teacher, building, skill)` | Captives, Epithets, Views |
+| A new kind of lesson is a record `: Aim` that its module says with `to.Says<…>()`: its building, the skill the teacher works with, its own checks, why it waits, whether one at a time | Captives |
+| `WhyNoLesson(pupil, teacher, aim)`, then `BeginLesson(change, pupil, teacher, aim)`; `EndLesson(change, lesson)` | Captives |
+| `LessonOf(unit)`, `All()`, `WhyWaits(lesson)`, `RunsThisWeek(lesson)`, `TeacherWork(teacher, building, skill)` | Captives, Epithets, Views |
 | `SeatLessons(change)`, `LessonsPay(change)`, `LessonsEnd(change)` | Week |
 
 Effect: none. Condition: `IsInLesson` (as pupil or teacher).
@@ -82,7 +83,7 @@ Effect: none. Condition: `IsInLesson` (as pupil or teacher).
 
 ## 7. Worked out
 
-- `Status` of each lesson: runs, or why it waits; XP a week; weeks left.
+- `ProspectOf(lesson)`: runs, or why it waits; how far it can come; XP a week; weeks left. A conversion's is Captives' own.
 - `CouldTeach(pupil, skill)`: everybody who could, how far, how long, whose work stops.
 - `BestTeacher(pupil, skill)`: takes them furthest; then quickest; then has no job; then is the least skilled *(Claude's, accepted: 3424)*.
 - `CouldLearn(unit)`: for each skill the level a lesson could reach now, or why none (star, Morale or Terror, nobody better).
@@ -101,7 +102,7 @@ Captives counts its conversions between 1 and 2 (`ConversionsGoOn`), right after
 
 ## 9. Content
 
-No table of its own. The two buildings carry the ability in Fort's table. Curves: `P.training.lessonWeeks`, `P.roster.mercWp` (Units).
+The two buildings carry the ability `Teaches` in Fort's table; `content/training/numbers.json` has the few numbers. Curves: `P.training.lessonWeeks`, `P.roster.mercWp` (Units).
 
 ## 10. Rules and tests
 

@@ -31,6 +31,10 @@ public static class Effort
     public static Amount WorkOf(this Reading reading, Id<Unit> unit, Key<BuildingKind> building, Key<Skill> skill) =>
         Together(reading.WorkIn(unit, building, skill).Total, reading.WithoutToggles(building).Total, reading.OutputTimes(building));
 
+    /// <summary>What comes of so much work there, once the building has done its part, with the toggles that could run now for the work of all.</summary>
+    public static Amount OutputOf(this Reading reading, Amount work, Amount ofAll, Key<BuildingKind> building) =>
+        Together(work, reading.EffectivenessFor(building, ofAll).Total, reading.OutputTimes(building));
+
     /// <summary>Everybody who can do this job and doesn't yet, the best first.</summary>
     public static Seq<Candidate> Candidates(this Reading reading, Seat seat) => reading.JobOf(seat)?.Skill is not { } skill ? [] : reading.Here()
         .Where(unit => reading.SeatOf(unit) != seat && reading.WhyCantWork(unit, seat) is null)

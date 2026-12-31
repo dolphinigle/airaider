@@ -97,7 +97,7 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 
 | | Task | Beside | Done when |
 |---|---|---|---|
-| 4.1 | **Training** | 4.3 | the page's tests |
+| 4.1 | *Done.* **Training** | 4.3 | the page's tests |
 | 4.2 | **Captives** (after 4.1): training, converting in one week, recovering, the pens, prices | 4.3 | a captive becomes a thrall in one week, another a merc; both recover as the tables of 4099 say, week by week; sent back and made again: anew |
 | 4.3 | **Relations I:** meetings, opinion, status, love, break-up, kin, moods, `MayPair` | 4.1 | v5's shares of friends and couples over many games, but for the rules that changed; no forbidden pair in any of them |
 | 4.4 | **Relations II:** Love Interest, Propose, marriage; pregnancy to return; what stands still while a friend is retired, `CloseTo` | 4.5 | **the worked family of Relations.md part 10, week by week,** with the events made up by the test: also when a parent leaves, when the queue is long, saved and loaded at every stage; the three tests of "A friend retires"; **two of one sex and the setting `SetChildren`** (Relations part 10; `RollChild` in `Units/Making/Children.cs` throws the gender evenly so far: two men a son, two women a daughter) |

@@ -125,7 +125,7 @@ All are free. All but `Dismiss` and `LetGo` happen at once. **All are refused fo
 | `Join(change, unit, standing)` | Finds, NewGame, Relations (a child who comes home) | met and taken in |
 | `ChangeStanding(change, unit, standing)` | Captives | captive to thrall or merc, thrall to captive |
 | `Leave(change, unit, cause)` | Needs (hunger, thirst), Trade (sold, handed over), Events (escaped), Finds (turned away), Relations (a child nobody waits for), Retirement (contact cut) | `Gone` at once. For somebody still `Unmet` no `UnitLeft` is told, as they never were one of us |
-| `GiveXp(change, unit, skill, xp, source)` | Work, Training, Quests, Items, Events, Trade (loans) | part 10 |
+| `GiveXp(change, unit, skill, xp, source, up to a level)`, which gives what counted; `WeeksUntil(skill, level, XP a week)` | Work, Training, Quests, Items, Events, Trade (loans) | part 10 |
 | `Wound(change, unit, injury)` | Quests | one injury |
 | `Heal(change, injury, by whom or none)` | Work (Infirmary: the Doctor), Items | whole, or some stars less. `Healed` says by whom |
 | `SetCarried(change, unit, now, next)` | Needs | |

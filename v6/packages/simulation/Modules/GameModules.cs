@@ -8,6 +8,7 @@ using Misfits.Needs;
 using Misfits.Relations;
 using Misfits.Relics;
 using Misfits.Stock;
+using Misfits.Training;
 using Misfits.Units;
 using Misfits.Vacation;
 using Misfits.Work;
@@ -19,7 +20,7 @@ public static class GameModules
 {
     public static IEnumerable<Module> All() =>
     [
-        new CalendarModule(), new StockModule(), new UnitsModule(), new FightModule(), new FortModule(), new WorkModule(), new VacationModule(), new ItemsModule(), new RelicsModule(), new NeedsModule(),
+        new CalendarModule(), new StockModule(), new UnitsModule(), new FightModule(), new FortModule(), new WorkModule(), new VacationModule(), new TrainingModule(), new ItemsModule(), new RelicsModule(), new NeedsModule(),
         new CaptivesModule(), new RelationsModule(), new NotBuiltYet(),
     ];
 }
