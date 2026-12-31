@@ -60,7 +60,11 @@ public static class Upgrading
                 change.Put(FortState.Upgrades, undo.Toggle, upgrade with { Holds = [], Toggle = upgrade.Toggle! with { IsUndone = true } });
                 change.Tell(new ToggleUndone(undo.Toggle));
             });
-        to.Command<Switch>((reading, turn) => WhyNotSwitch(reading, turn.Toggle), (change, turn) => SetToggle(change, turn.Toggle, toggle => toggle with { IsOn = turn.IsOn }));
+        to.Command<Switch>((reading, turn) => WhyNotSwitch(reading, turn.Toggle), (change, turn) =>
+        {
+            SetToggle(change, turn.Toggle, toggle => toggle with { IsOn = turn.IsOn });
+            change.Tell(new ToggleSwitched(turn.Toggle, turn.IsOn));
+        });
         to.Command<SetStep>(
             (reading, set) => WhyNotSwitch(reading, set.Toggle) ?? (set.Step < reading.Def(set.Toggle).Tier || set.Step > HighestStep(reading, reading.Def(set.Toggle)) ? Refusal.Because("fort/no-such-step") : null),
             (change, set) => SetToggle(change, set.Toggle, toggle => toggle with { Step = set.Step }));

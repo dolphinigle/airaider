@@ -21,6 +21,9 @@ public sealed record TierRaised(Key<BuildingKind> Building, int Tier) : Fact;
 /// <param name="Copy">Which of its copies it is, from 1. A toggle bought back is the first again.</param>
 public sealed record UpgradeBought(Key<UpgradeKind> Upgrade, int Copy) : Fact;
 
+/// <summary>The player switched it. Buying it is a fact of its own.</summary>
+public sealed record ToggleSwitched(Key<UpgradeKind> Toggle, bool IsOn) : Fact;
+
 public sealed record ToggleUndone(Key<UpgradeKind> Toggle) : Fact;
 
 public sealed record GoldLevelRaised(Key<BuildingKind> Building, int Level) : Fact;

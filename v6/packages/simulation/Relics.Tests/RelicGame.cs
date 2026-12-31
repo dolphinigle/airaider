@@ -33,7 +33,7 @@ internal static class RelicGame
     public static Id<Relic> Has(this TestGame game, double star, double value, params (string Effect, double Star)[] effects)
     {
         Id<Relic> relic = default;
-        game.Do(change => relic = Making.Add(change, change.Dice("test"), Company.Stars(star), Company.Much(value), effects.Select(one => new OwnEffect(new(one.Effect), Company.Stars(one.Star))).ToSeq(), From, isOpened: true));
+        game.Do(change => relic = RelicMaking.Add(change, change.Dice("test"), Company.Stars(star), Company.Much(value), effects.Select(one => new OwnEffect(new(one.Effect), Company.Stars(one.Star))).ToSeq(), From, isOpened: true));
         return relic;
     }
 }

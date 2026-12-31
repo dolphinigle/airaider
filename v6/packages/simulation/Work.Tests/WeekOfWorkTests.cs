@@ -72,7 +72,7 @@ public sealed class WeekOfWorkTests
         Id<Unit> ann = game.Works(new(Library, "librarian"), 3);
         Assert.Contains(new Worked(ann, Library, Much(2.2)), game.Run());
         game.Must(new TakeOffJob(ann));
-        Assert.Equal((Much(2.2), new Part(ann, new("lore"), Much(2.2))), (game.Now.Output(Library), game.Now.PartOf(ann)));
+        Assert.Equal((Much(2.2), new WorkerPart(ann, new("lore"), Much(2.2))), (game.Now.Output(Library), game.Now.PartOf(ann)));
         Assert.Equal(Much(0), game.Now.TurnOf(Library)!.Output);
         game.Run();
         Assert.Null(game.Now.PartOf(ann));
@@ -111,7 +111,7 @@ public sealed class WeekOfWorkTests
         Id<Unit> ann = game.JoinsPlain(Standing.Merc, "melee", 5);
         game.Do(change => change.SetDuty(ann, new(DutyKind.InLesson, Until: 1) { Teaches = new(new("training-pit"), new("melee")) }));
         game.Run();
-        Assert.Equal(new Part(ann, new("melee"), Much(3)), game.Now.PartOf(ann));
+        Assert.Equal(new WorkerPart(ann, new("melee"), Much(3)), game.Now.PartOf(ann));
         Assert.Equal(new("melee"), Assert.Single(game.Do(WorkModule.Learn).OfType<XpGained>()).Skill);
     }
 

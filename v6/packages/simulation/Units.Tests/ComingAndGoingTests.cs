@@ -77,6 +77,7 @@ public sealed class ComingAndGoingTests
         Unit before = _game.Now.Unit(unit);
         _game.WaitUntil(50);
         _game.Do(change => change.SetLeaving(unit, Departure.Retired));
+        Assert.Throws<InvalidOperationException>(() => _game.Do(change => change.SetLeaving(unit, Departure.LetGo)));
         _game.Do(UnitsModule.LeaversGo);
         Assert.Equal((Standing.Retired, 50), (_game.Now.Unit(unit).Standing, _game.Now.Unit(unit).LeftIn));
         Assert.Empty(_game.Now.Here());

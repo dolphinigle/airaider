@@ -37,7 +37,8 @@ public sealed class TestGame
     /// <summary>Does it as one step, and gives what happened on the way.</summary>
     public Seq<Fact> Do(Action<Change> run) => Must(new Try(run));
 
-    public Seq<Fact> Do(Step step) => Do(step.Run);
+    /// <summary>One that doesn't say it throws dice can't throw any here either.</summary>
+    public Seq<Fact> Do(Step step) => Must(step.ThrowsDice ? new Try(step.Run) : new TryWithoutDice(step.Run));
 
     public Seq<Fact> Must(Command command) => _rules.Apply(Now, command) is { Refused: null } done ? done.Facts : throw new InvalidOperationException($"{command.GetType().Name} is refused: {Now.Refuse(command)!.Why.Key}");
 
@@ -61,8 +62,14 @@ public sealed class TestGame
 
     private sealed record Try(Action<Change> Run) : Command;
 
+    private sealed record TryWithoutDice(Action<Change> Run) : Command;
+
     private sealed class TryingModule : Module
     {
-        public override void Add(Registry to) => to.Command<Try>((_, _) => null, (change, act) => act.Run(change), throwsDice: true);
+        public override void Add(Registry to)
+        {
+            to.Command<Try>((_, _) => null, (change, act) => act.Run(change), throwsDice: true);
+            to.Command<TryWithoutDice>((_, _) => null, (change, act) => act.Run(change));
+        }
     }
 }

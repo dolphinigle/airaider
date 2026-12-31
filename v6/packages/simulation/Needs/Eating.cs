@@ -10,19 +10,24 @@ namespace Misfits.Needs;
 /// <summary>The week's goods go to the people, and it is written down how each of their needs was met.</summary>
 public static class Eating
 {
+    // Everybody who has the need gets the same of them.
+    private static readonly Derived<(Key<Need> Need, bool HasWorked), Amount> OfStaff = new("what the staff of a need gives", (reading, of) => StaffGives(reading, of.Need, of.HasWorked));
+
     /// <summary>What the staff of its building gives everybody who gets anything of this need.</summary>
     public static Amount StaffPoints(this Reading reading, Key<Need> need) => reading.StaffPoints(need, hasWorked: false);
 
     /// <summary>How their needs were met in the last week.</summary>
     public static Seq<NeedMet> NeedsMet(this Reading reading, Id<Unit> unit) => reading.Row(NeedState.Got.Table, unit)?.Needs ?? [];
 
-    internal static Amount StaffPoints(this Reading reading, Key<Need> need, bool hasWorked)
+    internal static Amount StaffPoints(this Reading reading, Key<Need> need, bool hasWorked) => reading.Get(OfStaff, (need, hasWorked));
+
+    private static Amount StaffGives(Reading reading, Key<Need> need, bool hasWorked)
     {
         Key<BuildingKind> building = reading.BuildingFor(need);
         if (!reading.Def(building).Jobs.Any(job => job.IsWork)) return Amount.Zero;
         NeedNumbers numbers = reading.The<NeedNumbers>();
         long people = Math.Max(Share.Whole, (long)reading.Mercs().Count * Share.Whole + reading.Thralls().Count * numbers.ThrallCounts.Parts);
-        Amount output = hasWorked ? reading.Output(building) : reading.TurnOf(building)?.Output ?? Amount.Zero;
+        Amount output = reading.OutputOfThisWeek(building, hasWorked);
         return new(Rounding.Divide((Int128)output.Hundredths * numbers.PointsForWork.AsShare().Parts, people));
     }
 
@@ -33,7 +38,7 @@ public static class Eating
         Dictionary<Key<Good>, Demand> goods = sharing.Goods.ToDictionary(demand => demand.Good);
         ILookup<Id<Unit>, Basket> baskets = sharing.Baskets.ToLookup(basket => basket.Unit);
         Dictionary<Key<Need>, Amount> staff = change.Now.Defs<Need>().ToDictionary(need => need.Key, need => change.Now.StaffPoints(need.Key, hasWorked: true));
-        foreach (Id<Unit> unit in change.Now.Mercs().Concat(change.Now.Thralls()).ToSeq())
+        foreach (Id<Unit> unit in change.Now.Company())
         {
             Seq<NeedMet> met = change.Now.NeedsOf(change.Now.Unit(unit).Standing).Select(need => MetBy(change.Now, need, baskets[unit].FirstOrDefault(basket => basket.Need == need), goods, staff[need.Key])).ToSeq();
             change.Put(NeedState.Got, unit, new(met));

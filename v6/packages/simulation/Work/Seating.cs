@@ -32,10 +32,10 @@ public static class Seating
     /// <summary>Why they can't do this job, whether or not a seat is free.</summary>
     public static Refusal? WhyCantWork(this Reading reading, Id<Unit> unit, Seat seat)
     {
-        if (!reading.IsHere(unit)) return Refusal.Because("units/not-here", ("who", new Somebody(unit)));
+        if (reading.WhyNotHere(unit) is { } gone) return gone;
         if (reading.Standing(seat.Building) is null) return Refusal.Because("fort/not-built");
         if (reading.JobOf(seat) is not { } job) return Refusal.Because("work/no-such-job");
-        if (reading.WhyAway(unit) is DutyKind.Escaped) return Refusal.Because("work/on-the-run", ("who", new Somebody(unit)));
+        if (reading.WhyOnTheRun(unit) is { } away) return away;
         if (reading.WhyUnfit(unit, job) is { } unfit) return unfit;
         if (job.IsWork) return reading.IsLaidUp(unit) ? Refusal.Because("work/laid-up", ("who", new Somebody(unit))) : null;
         return reading.WoundsOf(unit).Count == 0 ? Refusal.Because("work/not-hurt", ("who", new Somebody(unit))) : null;
@@ -46,7 +46,7 @@ public static class Seating
 
     /// <summary>Mercs and thralls who could do something and have nothing to do.</summary>
     public static Seq<Id<Unit>> WithoutJob(this Reading reading) =>
-        reading.Here().Where(unit => reading.Unit(unit).Standing != Standing.Captive && reading.SeatOf(unit) is null && !reading.IsAway(unit) && !reading.IsLaidUp(unit)).ToSeq();
+        reading.Here().Where(unit => reading.IsOfTheCompany(unit) && reading.SeatOf(unit) is null && !reading.IsAway(unit) && !reading.IsLaidUp(unit)).ToSeq();
 
     /// <summary>The skill nobody has for the work of this building, before it is built. Nothing, when somebody could do it, busy or not.</summary>
     public static Key<Skill>? MissingSkill(this Reading reading, Key<BuildingKind> building) => reading.Def(building).Jobs
@@ -58,7 +58,7 @@ public static class Seating
         to.Command<GiveJob>(WhyNotGive, Give);
         to.Command<TakeOffJob>(
             (reading, take) => reading.SeatOf(take.Unit) is null ? Refusal.Because("work/no-job", ("who", new Somebody(take.Unit)))
-                : reading.WhyAway(take.Unit) is DutyKind.Escaped ? Refusal.Because("work/on-the-run", ("who", new Somebody(take.Unit))) : null,
+                : reading.WhyOnTheRun(take.Unit),
             (change, take) => change.LeaveJob(take.Unit));
         to.Offer<Id<Unit>>((reading, unit) =>
         [
@@ -95,7 +95,7 @@ public static class Seating
         if (reading.SeatOf(give.Unit) == give.Seat) return Refusal.Because("work/has-it-already", ("who", new Somebody(give.Unit)));
         if (give.InPlaceOf is not { } other) return reading.FreeSeats(give.Seat) > 0 ? null : Refusal.Because("work/no-free-seat");
         if (reading.SeatOf(other) != give.Seat) return Refusal.Because("work/not-their-seat", ("who", new Somebody(other)));
-        return reading.WhyAway(other) is DutyKind.Escaped ? Refusal.Because("work/on-the-run", ("who", new Somebody(other))) : null;
+        return reading.WhyOnTheRun(other);
     }
 
     private static void Give(Change change, GiveJob give)

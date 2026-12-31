@@ -77,7 +77,7 @@ public static class FullFort
         BuildingKind kind = change.Now.Def(building);
         Spot where = kind.Stands == Stands.OnGround ? change.Now.PlacesFor(building)[0]
             : change.Now.Openable().OrderByDescending(place => place.Floor > Spot.Ground).First(place => place.Floor < Spot.Ground || kind.Stands == Stands.Anywhere);
-        change.Place(building, tier: 1, where);
+        change.Place(building, change.Now.Standing(building)?.Tier ?? 1, where);
     }
 
     private static void PeopleCome(TestGame game)
@@ -92,7 +92,7 @@ public static class FullFort
 
     private static void Outfit(TestGame game)
     {
-        Seq<Id<Unit>> people = game.Now.Mercs().Concat(game.Now.Thralls()).ToSeq();
+        Seq<Id<Unit>> people = game.Now.Company();
         game.Do(change =>
         {
             for (int number = 0; number < Relics; number++) change.OpenRelic(change.MakeRelic(change.Dice("full fort", number), Star.Highest, Amount.Of(1), Line.Of("test/from")));

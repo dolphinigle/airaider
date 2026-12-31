@@ -63,11 +63,9 @@ public static class Company
     /// <summary>Another room of it, or the building itself.</summary>
     public static void Build(this Change change, Key<BuildingKind> building)
     {
-        bool stands = change.Now.Standing(building) is not null;
         // The ground is kept for what stands only there.
         Spot where = change.Now.Def(building).Stands == Stands.OnGround ? change.Now.PlacesFor(building)[0] : change.Now.Openable().First(place => place.Floor < Spot.Ground);
-        change.Place(building, tier: 1, where);
-        change.Tell(stands ? new RoomAdded(building, where) : new BuildingBuilt(building, where));
+        change.Place(building, change.Now.Standing(building)?.Tier ?? 1, where);
     }
 
     /// <summary>Somebody who joins now, with these skills, and in the best of spirits: they work at whatever level they have.</summary>

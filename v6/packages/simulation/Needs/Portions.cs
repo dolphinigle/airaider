@@ -58,7 +58,7 @@ public static class Portions
 
     private static Sharing ShareOut(Reading reading, bool hasWorked)
     {
-        Seq<Basket> baskets = reading.Mercs().Concat(reading.Thralls()).SelectMany(reading.BasketsOf).ToSeq();
+        Seq<Basket> baskets = reading.Company().SelectMany(reading.BasketsOf).ToSeq();
         Sharing before = new(baskets, [], reading.ControlShare(hasWorked));
         SortedDictionary<(Key<Good> Good, Standing Whose, int Order), WantedFor> wanted = [];
         foreach (Basket basket in baskets.Where(basket => !basket.IsFree))

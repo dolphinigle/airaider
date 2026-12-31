@@ -41,7 +41,7 @@ public static class Lessons
     public static Refusal? WhyNoLesson(this Reading reading, Id<Unit> pupil, Id<Unit> teacher, Aim aim, Id<Lesson>? insteadOf = null)
     {
         foreach (Id<Unit> one in new[] { pupil, teacher })
-            if (!reading.IsHere(one)) return Refusal.Because("units/not-here", ("who", new Somebody(one)));
+            if (reading.WhyNotHere(one) is { } gone) return gone;
         if (pupil == teacher) return Refusal.Because("training/teaches-themselves");
         if (reading.PlaceOf(pupil, aim) is not { } place) return aim.WhyNot(reading, pupil, teacher) ?? Refusal.Because("fort/not-built");
         Lesson[] others = [.. reading.All().Where(lesson => lesson.Id != insteadOf && lesson.Building == place.Building.Kind)];

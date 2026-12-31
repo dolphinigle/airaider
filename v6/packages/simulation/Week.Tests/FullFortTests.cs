@@ -1,5 +1,6 @@
 using Misfits.Core;
 using Misfits.Fort;
+using Misfits.Items;
 using Misfits.TestCompany;
 using Misfits.Testing;
 using Misfits.Units;
@@ -12,7 +13,7 @@ namespace Misfits.Week.Tests;
 /// <summary>What the biggest company costs.</summary>
 public sealed class FullFortTests
 {
-    private const double MostOfAWeek = 25, MostOfAClick = 1, MostOfASave = 1, MostOfAnOldSave = 4;
+    private const double MostOfAWeek = 15, MostOfAClick = 1, MostOfASave = 1, MostOfAnOldSave = 4;
 
     [Fact]
     public void EverythingInItIsAtItsFullest()
@@ -40,6 +41,7 @@ public sealed class FullFortTests
             (MostOfAWeek, game => game.Must(new EndWeek())),
             (MostOfAClick, game => game.Now.Choices(game.Now.Mercs()[0])),
             (MostOfAClick, game => game.Now.Candidates(Company.Cook)),
+            (MostOfAClick, game => game.Now.Choices(new Item(new("book-of-any-skill"), Company.Stars(3)))),
             (MostOfAClick, game => game.Now.If(new TakeOffJob(game.Now.Mercs()[0]), after => after.Now.TurnOf(Company.Kitchen))),
             (MostOfAClick, game => game.Must(new BuyTiles([new(Company.Kitchen, 1)]))),
         })

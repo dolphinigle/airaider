@@ -40,12 +40,12 @@ public static class Combining
         change.RemoveRelic(one.Id);
         change.RemoveRelic(other.Id);
         Line from = Line.Of("relics/combined-from", ("one", change.Now.NameOf(one.Thing)), ("other", change.Now.NameOf(other.Thing)));
-        change.Tell(new RelicsCombined(one, other, Making.Add(change, dice, star, value, effects, from, isOpened: true)));
+        change.Tell(new RelicsCombined(one, other, RelicMaking.Add(change, dice, star, value, effects, from, isOpened: true)));
     }
 
     private static Refusal? WhyNotPut(Reading reading, PutOnCombinator put)
     {
-        if (Holding.WhyUnknown(reading, put.Relic) is { } no) return no;
+        if (Wearing.WhyUnknown(reading, put.Relic) is { } no) return no;
         if (!IsOpen(reading)) return Refusal.Because("relics/no-combinator");
         if (reading.Relic(put.Relic).Holder is { } holder) return Refusal.Because("relics/somebody-has-it", ("who", new Units.Somebody(holder)));
         if (reading.OnCombinator().Contains(put.Relic)) return Refusal.Because("relics/lies-there-already");

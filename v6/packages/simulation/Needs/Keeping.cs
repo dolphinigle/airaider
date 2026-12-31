@@ -9,6 +9,11 @@ namespace Misfits.Needs;
 /// <summary>How far the thralls are kept in line. Where they are not, they fear less, and take less of what would make them.</summary>
 public static class Keeping
 {
+    // Every thrall's Terror asks for the same share.
+    private static readonly Derived<bool, Share> Kept = new("how far thralls are kept in line", (reading, hasWorked) =>
+        (Control: reading.Control(hasWorked), Defiance: reading.Defiance()) is var (control, defiance) && control >= defiance ? Share.All
+            : new(Rounding.Divide((Int128)control.Hundredths * Share.Whole, defiance.Hundredths)));
+
     /// <summary>What the people who watch over the thralls get done.</summary>
     public static Amount Control(this Reading reading) => reading.Control(hasWorked: false);
 
@@ -19,9 +24,8 @@ public static class Keeping
 
     public static Share ControlShare(this Reading reading) => reading.ControlShare(hasWorked: false);
 
-    internal static Share ControlShare(this Reading reading, bool hasWorked) => (Control: reading.Control(hasWorked), Defiance: reading.Defiance()) is var (control, defiance) && control >= defiance ? Share.All
-        : new(Rounding.Divide((Int128)control.Hundredths * Share.Whole, defiance.Hundredths));
+    internal static Share ControlShare(this Reading reading, bool hasWorked) => reading.Get(Kept, hasWorked);
 
     private static Amount Control(this Reading reading, bool hasWorked) => reading.Able<GivesControl>()
-        .Aggregate(Amount.Zero, (sum, able) => sum + (hasWorked ? reading.Output(able.Building.Kind) : reading.TurnOf(able.Building.Kind)?.Output ?? Amount.Zero)) * reading.The<NeedNumbers>().ControlForWork.AsShare();
+        .Aggregate(Amount.Zero, (sum, able) => sum + reading.OutputOfThisWeek(able.Building.Kind, hasWorked)) * reading.The<NeedNumbers>().ControlForWork.AsShare();
 }

@@ -52,11 +52,13 @@ public static class Access
         to.Offer<GoodFor>((_, what) => [.. Enum.GetValues<ServedTo>().Select(one => new SetServing(what, one)), new SetNewcomers(what, true), new SetNewcomers(what, false)]);
         to.Offer<Id<Unit>>((reading, unit) => Offered(reading, unit).Select(good => new Tick(unit, good, !reading.Gets(unit, good))));
         // Something new to have may free others of the last good they kept.
-        to.Hear<UpgradeBought>((change, bought) =>
-        {
-            if (change.Now.Def(bought.Upgrade).Group != UpgradeGroup.NeedToggle) return;
-            HoldNobody(change, Standing.Merc);
-        });
+        to.Hear<UpgradeBought>((change, bought) => ReleaseWith(change, bought.Upgrade));
+        to.Hear<ToggleSwitched>((change, switched) => ReleaseWith(change, switched.Toggle));
+    }
+
+    private static void ReleaseWith(Change change, Key<UpgradeKind> toggle)
+    {
+        if (change.Now.Def(toggle).Group == UpgradeGroup.NeedToggle) HoldNobody(change, Standing.Merc);
     }
 
     /// <summary>Somebody new gets each good as its rule says.</summary>
@@ -98,7 +100,7 @@ public static class Access
 
     private static Refusal? WhyNotTick(Reading reading, Tick tick)
     {
-        if (reading.Unit(tick.Unit).Standing is not (Standing.Merc or Standing.Thrall)) return Refusal.Because("needs/has-none", ("who", new Somebody(tick.Unit)));
+        if (!reading.IsOfTheCompany(tick.Unit)) return Refusal.Because("needs/has-none", ("who", new Somebody(tick.Unit)));
         if (!Offered(reading, tick.Unit).Contains(tick.Good)) return Refusal.Because("needs/not-served");
         return !tick.IsOn && reading.KeepsFor(tick.Unit, tick.Good) is { } need ? Refusal.Because("needs/last-of-basic", ("need", reading.NameOf(need)), ("who", new Somebody(tick.Unit))) : null;
     }

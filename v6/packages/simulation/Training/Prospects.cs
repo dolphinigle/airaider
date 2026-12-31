@@ -12,11 +12,11 @@ public sealed record Prospect(Waits Waits, int UpTo, Amount XpAWeek, int? Weeks)
 
 /// <summary>Somebody who could teach a skill.</summary>
 /// <param name="LeavesJob">The job that nobody does meanwhile.</param>
-public sealed record Choice(Id<Unit> Teacher, int Level, Prospect Prospect, Seat? LeavesJob);
+public sealed record PossibleTeacher(Id<Unit> Teacher, int Level, Prospect Prospect, Seat? LeavesJob);
 
 /// <summary>What somebody could learn in a skill, with the best teacher there is; or why nothing.</summary>
 /// <param name="IsSlow">It goes on past what their stars carry easily.</param>
-public sealed record Chance(Key<Skill> Skill, int Level, Choice? Best, Refusal? WhyNot, bool IsSlow)
+public sealed record Chance(Key<Skill> Skill, int Level, PossibleTeacher? Best, Refusal? WhyNot, bool IsSlow)
 {
     /// <summary>How many levels it would bring.</summary>
     public int Levels => Best is null ? 0 : Best.Prospect.UpTo - Level;
@@ -52,9 +52,9 @@ public static class Prospects
     public static Prospect? ProspectOf(this Reading reading, Lesson lesson) => lesson.Aim is LearnSkill aim ? Of(reading, lesson, aim) : null;
 
     /// <summary>Everybody who could, the best first: who brings them furthest, then quickest, then who has no job, then who is least good at it.</summary>
-    public static Seq<Choice> CouldTeach(this Reading reading, Id<Unit> pupil, Key<Skill> skill) => InOrder(reading, pupil, skill, Better(reading, pupil, skill));
+    public static Seq<PossibleTeacher> CouldTeach(this Reading reading, Id<Unit> pupil, Key<Skill> skill) => InOrder(reading, pupil, skill, Better(reading, pupil, skill));
 
-    public static Choice? BestTeacher(this Reading reading, Id<Unit> pupil, Key<Skill> skill)
+    public static PossibleTeacher? BestTeacher(this Reading reading, Id<Unit> pupil, Key<Skill> skill)
     {
         Seq<(Id<Unit> Unit, int Level)> better = Better(reading, pupil, skill);
         if (better.Count == 0) return null;
@@ -103,14 +103,14 @@ public static class Prospects
         return reading.Get(Free, skill).Where(one => one.Unit != pupil && one.Level > level).ToSeq();
     }
 
-    private static Seq<Choice> InOrder(Reading reading, Id<Unit> pupil, Key<Skill> skill, IEnumerable<(Id<Unit> Unit, int Level)> teachers)
+    private static Seq<PossibleTeacher> InOrder(Reading reading, Id<Unit> pupil, Key<Skill> skill, IEnumerable<(Id<Unit> Unit, int Level)> teachers)
     {
         LearnSkill any = new(skill, 0, reading.OwnLevel(pupil, skill));
         return reading.PlaceOf(pupil, any) is not { } place ? [] : (
             from teacher in teachers
             let aim = any with { Target = teacher.Level }
             let lesson = new Lesson(default, place.Building.Kind, pupil, teacher.Unit, aim, Begun: 0)
-            let choice = new Choice(teacher.Unit, teacher.Level, Of(reading, lesson, aim), reading.SeatOf(teacher.Unit))
+            let choice = new PossibleTeacher(teacher.Unit, teacher.Level, Of(reading, lesson, aim), reading.SeatOf(teacher.Unit))
             orderby choice.Prospect.UpTo descending, choice.Prospect.Weeks ?? int.MaxValue, choice.LeavesJob is not null, choice.Level, choice.Teacher
             select choice).ToSeq();
     }
@@ -126,7 +126,7 @@ public static class Prospects
     private static Chance ChanceIn(Reading reading, Id<Unit> unit, Key<Skill> skill, OwnSkill own)
     {
         Refusal? no = reading.WhyCantLearn(unit, skill) ?? (own.Level >= reading.CarriedInLessons(unit) ? Refusal.Because("training/at-carried", ("who", new Somebody(unit))) : null);
-        Choice? best = no is null ? reading.BestTeacher(unit, skill) : null;
+        PossibleTeacher? best = no is null ? reading.BestTeacher(unit, skill) : null;
         return new(skill, own.Level, best, no ?? (best is null ? Refusal.Because("training/nobody-better") : null), IsSlow: reading.IsMastered(own));
     }
 

@@ -2,7 +2,7 @@ using Misfits.Core;
 
 namespace Misfits.Fort;
 
-/// <summary>What the fort is made of: its places, what stands there, its tiers and upgrades. It knows no people and no weeks.</summary>
+/// <summary>What the fort is made of: its places, what stands there, its tiers and upgrades. Of people it knows only what they are to it: whom a room houses, whose skill a job asks for. It knows no weeks.</summary>
 public sealed class FortModule : Module
 {
     public override void Add(Registry to)
@@ -32,6 +32,7 @@ public sealed class FortModule : Module
         to.Fact<BuildingMoved>();
         to.Fact<TierRaised>();
         to.Fact<UpgradeBought>();
+        to.Fact<ToggleSwitched>();
         to.Fact<ToggleUndone>();
         to.Fact<GoldLevelRaised>();
         to.Fact<TilesBought>();

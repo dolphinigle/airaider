@@ -5,11 +5,11 @@ using Misfits.Units;
 namespace Misfits.Items;
 
 /// <summary>What an item is used on. Whoever adds a use for something else adds the way to point at it.</summary>
-public abstract record Aim;
+public abstract record UseTarget;
 
 /// <param name="Skill">Which of theirs, where the player picks.</param>
 /// <param name="Wound">Which of theirs, for what heals one.</param>
-public sealed record AtUnit(Id<Unit> Unit, Key<Skill>? Skill = null, Id<Injury>? Wound = null) : Aim;
+public sealed record AtUnit(Id<Unit> Unit, Key<Skill>? Skill = null, Id<Injury>? Wound = null) : UseTarget;
 
 /// <summary>Something that can come of a use, and how surely.</summary>
 public sealed record May(Line What, Share Chance);
@@ -24,14 +24,14 @@ public abstract record Use
     public virtual bool IsOpen(Reading reading) => reading.Able<OpensInventory>().Count > 0;
 
     /// <summary>All it could be pointed at, also where it is of no use, so that the page can say why.</summary>
-    public abstract IEnumerable<Aim> Aims(Reading reading, Item item);
+    public abstract IEnumerable<UseTarget> Targets(Reading reading, Item item);
 
-    public abstract Refusal? WhyNot(Reading reading, Item item, Aim on);
+    public abstract Refusal? WhyNot(Reading reading, Item item, UseTarget on);
 
     /// <summary>Everything that can come of it. Asked only where it can be used.</summary>
-    public abstract IEnumerable<May> MayCome(Reading reading, Item item, Aim on);
+    public abstract IEnumerable<May> MayCome(Reading reading, Item item, UseTarget on);
 
-    public abstract void Run(Change change, Dice dice, Item item, Aim on);
+    public abstract void Run(Change change, Dice dice, Item item, UseTarget on);
 
     /// <summary>For a kind that names a skill: whether one of so many stars makes sense for this one.</summary>
     public virtual bool IsFor(Skill skill, Star? star) => true;

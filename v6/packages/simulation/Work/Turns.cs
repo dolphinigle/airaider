@@ -23,6 +23,11 @@ public sealed record Turn(Seq<Worker> Workers, Seq<ToggleTurn> Toggles, Amount W
 /// <summary>The week of one building, as it would be if it worked now.</summary>
 public static class Turns
 {
+    /// <summary>What a building puts out this week, for whoever reckons with it before and after it has worked.</summary>
+    /// <param name="hasWorked">In the week's own steps: what it did. Asked before the work of this week, it would tell of the last one.</param>
+    public static Amount OutputOfThisWeek(this Reading reading, Key<BuildingKind> building, bool hasWorked) =>
+        hasWorked ? reading.Output(building) : reading.TurnOf(building)?.Output ?? Amount.Zero;
+
     private static readonly Derived<(Key<BuildingKind> Building, int MoreTiles), Turn> Now = new("a building's week", (reading, asked) => WorkOut(reading, reading.Standing(asked.Building)!, asked.MoreTiles));
 
     /// <summary>With the goods that are there now: what other buildings make before it in the same week isn't there yet. Whoever wants that too asks the forecast.</summary>

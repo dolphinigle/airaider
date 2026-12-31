@@ -9,7 +9,7 @@ namespace Misfits.Work;
 /// <summary>The fort's week of work, and what is known of it afterwards.</summary>
 public static class Weeks
 {
-    private static readonly Index<Id<Unit>, Part> ByUnit = new("parts of the output by unit", reading => reading.Of(WorkState.Done.Table).Values.SelectMany(done => done.Parts), part => part.Unit);
+    private static readonly Index<Id<Unit>, WorkerPart> ByUnit = new("parts of the output by unit", reading => reading.Of(WorkState.Done.Table).Values.SelectMany(done => done.Parts), part => part.Unit);
 
     /// <summary>Each building's work is a step of its own, in the order in which they work. So one finds what those before it made.</summary>
     public static Seq<Step> Run(this Reading reading) => reading.Buildings().Select(building => new Step($"{building.Kind} works", change => WorkIn(change, building.Kind))).ToSeq();
@@ -21,7 +21,7 @@ public static class Weeks
     public static Amount Output(this Reading reading, Key<BuildingKind> building) => reading.LastWork(building)?.Output ?? Amount.Zero;
 
     /// <summary>What somebody had in it, wherever they worked. Nothing, when they didn't.</summary>
-    public static Part? PartOf(this Reading reading, Id<Unit> unit) => reading.At(ByUnit, unit) is [var part, ..] ? part : null;
+    public static WorkerPart? PartOf(this Reading reading, Id<Unit> unit) => reading.At(ByUnit, unit) is [var part, ..] ? part : null;
 
     public static bool EverMade(this Reading reading, Key<Good> good) => reading.FirstMadeIn(good) is not null;
 
@@ -38,7 +38,7 @@ public static class Weeks
     internal static void LearnAll(Change change)
     {
         foreach (Building building in change.Now.Buildings())
-            foreach (Part part in change.Now.LastWork(building.Kind)?.Parts ?? [])
+            foreach (WorkerPart part in change.Now.LastWork(building.Kind)?.Parts ?? [])
                 if (change.Now.IsHere(part.Unit) && change.Now.SkillsOf(part.Unit).GetValueOrDefault(part.Skill) is { } own) change.GiveXp(part.Unit, part.Skill, change.Now.XpOfAWeek(own.Level), Teacher.Work);
     }
 
@@ -53,9 +53,9 @@ public static class Weeks
         Seq<Made> made = turn.Tiles is { } tiles ? MakeAll(change, building, tiles) : [];
         if (change.Now.Able<Heals>().Any(healing => healing.Building.Kind == building)) TreatAll(change, building, turn.Workers);
         Amount staff = Effort.Together(turn.Workers);
-        Seq<Part> parts = turn.Workers.Select(worker => new Part(worker.Unit, worker.Skill, new(Rounding.Divide((Int128)turn.Output.Hundredths * worker.Work.Hundredths, Math.Max(1, staff.Hundredths))))).ToSeq();
+        Seq<WorkerPart> parts = turn.Workers.Select(worker => new WorkerPart(worker.Unit, worker.Skill, new(Rounding.Divide((Int128)turn.Output.Hundredths * worker.Work.Hundredths, Math.Max(1, staff.Hundredths))))).ToSeq();
         change.Put(WorkState.Done, building, new(turn.Work, turn.Effectiveness.Total, turn.Output, parts, made, turn.Toggles));
-        foreach (Part part in parts) change.Tell(new Worked(part.Unit, building, part.Output));
+        foreach (WorkerPart part in parts) change.Tell(new Worked(part.Unit, building, part.Output));
     }
 
     private static Seq<Made> MakeAll(Change change, Key<BuildingKind> building, TilePlan plan)

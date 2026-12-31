@@ -6,7 +6,7 @@ using Misfits.Units;
 namespace Misfits.Relics;
 
 /// <summary>Which relics there are, who carries which, and what they sell for.</summary>
-public static class Holding
+public static class Wearing
 {
     private static readonly Index<Id<Unit>, Relic> ByHolder = new("relics by holder", reading => reading.Of(RelicState.Relics.Table).Values.Where(relic => relic.Holder is not null), relic => relic.Holder!.Value);
 
@@ -50,7 +50,7 @@ public static class Holding
         });
         to.Offer<Id<Relic>>((reading, relic) =>
         [
-            .. reading.Mercs().Concat(reading.Thralls()).Where(unit => reading.Relic(relic).Holder != unit).Select(unit => new GiveRelic(relic, unit)),
+            .. reading.Company().Where(unit => reading.Relic(relic).Holder != unit).Select(unit => new GiveRelic(relic, unit)),
             new TakeOffRelic(relic),
             new SellRelic(relic),
         ]);
@@ -75,7 +75,7 @@ public static class Holding
     {
         if (WhyUnknown(reading, give.Relic) is { } no) return no;
         if (reading.Able<OpensRelics>().Count == 0) return Refusal.Because("relics/not-open");
-        if (reading.Unit(give.To).Standing is not (Standing.Merc or Standing.Thrall)) return Refusal.Because("relics/not-for-them");
+        if (!reading.IsOfTheCompany(give.To)) return Refusal.Because("relics/not-for-them");
         return reading.Relic(give.Relic).Holder == give.To ? Refusal.Because("relics/has-it-already", ("who", new Somebody(give.To))) : null;
     }
 

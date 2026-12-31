@@ -86,7 +86,7 @@ internal static class Describing
 
     /// <summary>All of them are refused for whoever isn't here, and for a captive, who isn't one of us yet.</summary>
     private static void Of<TCommand>(Registry to, Func<TCommand, Id<Unit>> whom, Func<Reading, TCommand, Refusal?> check, Action<Change, TCommand> run) where TCommand : Command => to.Command(
-        (reading, command) => whom(command) is var unit && !reading.IsHere(unit) ? Refusal.Because("units/not-here", ("who", new Somebody(unit)))
+        (reading, command) => whom(command) is var unit && reading.WhyNotHere(unit) is { } gone ? gone
             : reading.Unit(unit).Standing == Standing.Captive ? Refusal.Because("units/still-captive", ("who", new Somebody(unit)))
             : check(reading, command),
         run);

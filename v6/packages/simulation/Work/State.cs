@@ -56,11 +56,11 @@ public sealed record Limits(Amount? Until, Amount AtLeast, int Priority)
 
 /// <summary>What came of a building's last week of work. It stays as it was when people are moved about for the next.</summary>
 /// <param name="Work">What its people did of it, before Effectiveness; where goods are made, only what the tiles took.</param>
-public sealed record Done(Amount Work, Share Effectiveness, Amount Output, Seq<Part> Parts, Seq<Made> Made, Seq<ToggleTurn> Toggles);
+public sealed record Done(Amount Work, Share Effectiveness, Amount Output, Seq<WorkerPart> Parts, Seq<Made> Made, Seq<ToggleTurn> Toggles);
 
 /// <summary>One worker's part of the output.</summary>
 /// <param name="Skill">The one they worked with.</param>
-public sealed record Part(Id<Unit> Unit, Key<Skill> Skill, Amount Output);
+public sealed record WorkerPart(Id<Unit> Unit, Key<Skill> Skill, Amount Output);
 
 /// <summary>When the fort first made a good.</summary>
 internal sealed record First(int Week);

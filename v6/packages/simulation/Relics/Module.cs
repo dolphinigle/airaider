@@ -35,7 +35,7 @@ public sealed class RelicsModule : Module
         to.Fact<RelicSold>();
         to.Fact<RelicChanged>();
         to.Fact<RelicsCombined>();
-        Holding.Add(to);
+        Wearing.Add(to);
         Combining.Add(to);
     }
 }

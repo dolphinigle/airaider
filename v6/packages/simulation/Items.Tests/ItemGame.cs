@@ -16,6 +16,11 @@ internal static class ItemGame
     {
         TestGame game = Company.New();
         game.Do(change => change.Place(Warehouse, tier: 1, new(3, 0)));
+        // Without the gift that comes with it: a test puts in what it needs.
+        game.Do(change =>
+        {
+            foreach ((Item gift, _) in change.Now.Inventoried()) change.Drop(ItemState.Piles, gift);
+        });
         return game;
     }
 

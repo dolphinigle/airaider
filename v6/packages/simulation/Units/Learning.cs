@@ -21,9 +21,25 @@ public enum Unlearned
     Full,
 }
 
+/// <param name="Skill">As it is then. None: they don't have it.</param>
+/// <param name="Counted">What of it counted.</param>
+public sealed record Learned(OwnSkill? Skill, Amount Counted, Unlearned WhyNot);
+
 /// <summary>XP and levels. A level comes when its XP is there and Morale or Terror carries it.</summary>
 public static class Learning
 {
+    /// <summary>What so much XP in one skill would do, without giving it.</summary>
+    /// <param name="upTo">A level at which it stops, whatever is left of it.</param>
+    public static Learned WouldLearn(this Reading reading, Id<Unit> unit, Key<Skill> skill, Amount xp, Teacher from, int upTo = int.MaxValue)
+    {
+        int carried = reading.CarriedLevel(unit);
+        if (reading.SkillsOf(unit).GetValueOrDefault(skill) is not { } was) return new(null, Amount.Zero, Unlearned.NoSuchSkill);
+        if (!reading.CanLearn(unit)) return new(was, Amount.Zero, Unlearned.Resting);
+        if (was.Level > carried) return new(was, Amount.Zero, Unlearned.AboveCarried);
+        (OwnSkill risen, Amount counted) = Filled(reading, was, xp, new(carried, upTo, from is Teacher.Work or Teacher.Quest));
+        return new(risen, counted, risen.Level == carried && risen.Xp == reading.XpToRise(carried) ? Unlearned.Full : Unlearned.None);
+    }
+
     /// <summary>Nought: no XP counts, and nobody rises.</summary>
     public static bool CanLearn(this Reading reading, Id<Unit> unit) => reading.Raise(UnitsModule.Growth, unit, Share.All).Total > Share.None;
 
@@ -31,21 +47,10 @@ public static class Learning
     /// <param name="upTo">A level at which it stops, whatever is left of it: what a lesson is to reach.</param>
     public static Amount GiveXp(this Change change, Id<Unit> unit, Key<Skill> skill, Amount xp, Teacher from, int upTo = int.MaxValue)
     {
-        Reading now = change.Now;
-        int carried = now.CarriedLevel(unit);
-        if (now.SkillsOf(unit).GetValueOrDefault(skill) is not { } was) return Told(Amount.Zero, Unlearned.NoSuchSkill);
-        if (!now.CanLearn(unit)) return Told(Amount.Zero, Unlearned.Resting);
-        if (was.Level > carried) return Told(Amount.Zero, Unlearned.AboveCarried);
-        (OwnSkill risen, Amount counted) = Filled(now, was, xp, new(carried, upTo, from is Teacher.Work or Teacher.Quest));
-        Told(counted, risen.Level == carried && risen.Xp == now.XpToRise(carried) ? Unlearned.Full : Unlearned.None);
-        change.PutSkill(unit, skill, risen);
-        return counted;
-
-        Amount Told(Amount counts, Unlearned why)
-        {
-            change.Tell(new XpGained(unit, skill, counts, from, why));
-            return counts;
-        }
+        Learned learned = change.Now.WouldLearn(unit, skill, xp, from, upTo);
+        change.Tell(new XpGained(unit, skill, learned.Counted, from, learned.WhyNot));
+        if (learned.Counted > Amount.Zero) change.PutSkill(unit, skill, learned.Skill!);
+        return learned.Counted;
     }
 
     /// <summary>In how many weeks so much XP in each brings a skill to a level. Nothing: never, or in more than these.</summary>

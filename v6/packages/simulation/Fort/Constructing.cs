@@ -17,13 +17,19 @@ public static class Constructing
             change.Place(others[number], tier: 1, number == others.Length - 1 ? new(fort.Middle - 1, Spot.Ground + 1) : new(number < fort.Middle ? number : number + 1, Spot.Ground));
     }
 
-    /// <summary>Puts it there without a price, and opens the place for it.</summary>
+    /// <summary>Puts it there without a price, and opens the place for it: the building, or one more room of it.</summary>
+    /// <param name="tier">Of the building. One that stands has its own.</param>
     public static void Place(this Change change, Key<BuildingKind> building, int tier, Spot where)
     {
         change.OpenUp(where);
         if (WhyNotThere(change.Now, building, where) is { } no) throw new InvalidOperationException($"{building} at {where}: {no.Why.Key}.");
-        change.Put(FortState.Places, where, new(building));
-        if (change.Now.Standing(building) is null) change.Put(FortState.Buildings, building, new(building, tier, Holds: []));
+        if (change.Now.Standing(building) is not { } stands)
+        {
+            Begin(change, building, tier, where, held: null);
+            return;
+        }
+        if (stands.Tier != tier) throw new InvalidOperationException($"{building} stands already, at tier {stands.Tier}.");
+        AddTo(change, building, where);
     }
 
     /// <summary>Where it could be put now, the nearest to the ground first.</summary>
@@ -34,17 +40,8 @@ public static class Constructing
 
     internal static void Add(Registry to)
     {
-        to.Sells<Build>(WhyNotBuild, (reading, build) => reading.Def(build.Building).Build, (reading, build) => Why(reading, "fort/built", build.Building), (change, build, held) =>
-        {
-            change.Put(FortState.Places, build.Where, new(build.Building));
-            change.Put(FortState.Buildings, build.Building, new(build.Building, Tier: 1, Holding(held)));
-            change.Tell(new BuildingBuilt(build.Building, build.Where));
-        });
-        to.Sells<AddRoom>(WhyNotAdd, (reading, add) => NextRoomOf(reading, add.Building)?.Cost ?? Cost.Nothing, (reading, add) => Why(reading, "fort/new-room", add.Building), (change, add, _) =>
-        {
-            change.Put(FortState.Places, add.Where, new(add.Building));
-            change.Tell(new RoomAdded(add.Building, add.Where));
-        });
+        to.Sells<Build>(WhyNotBuild, (reading, build) => reading.Def(build.Building).Build, (reading, build) => Why(reading, "fort/built", build.Building), (change, build, held) => Begin(change, build.Building, tier: 1, build.Where, held));
+        to.Sells<AddRoom>(WhyNotAdd, (reading, add) => NextRoomOf(reading, add.Building)?.Cost ?? Cost.Nothing, (reading, add) => Why(reading, "fort/new-room", add.Building), (change, add, _) => AddTo(change, add.Building, add.Where));
         to.Command<Demolish>(WhyNotDemolish, (change, demolish) =>
         {
             Key<BuildingKind> building = change.Now.BuildingAt(demolish.Room)!.Value;
@@ -65,6 +62,19 @@ public static class Constructing
             change.Tell(new TierRaised(raise.Building, building.Tier + 1));
         });
         to.Offer<Key<BuildingKind>>((_, building) => [new RaiseTier(building)]);
+    }
+
+    private static void Begin(Change change, Key<BuildingKind> building, int tier, Spot where, Id<SetAside>? held)
+    {
+        change.Put(FortState.Places, where, new(building));
+        change.Put(FortState.Buildings, building, new(building, tier, Holding(held)));
+        change.Tell(new BuildingBuilt(building, where));
+    }
+
+    private static void AddTo(Change change, Key<BuildingKind> building, Spot where)
+    {
+        change.Put(FortState.Places, where, new(building));
+        change.Tell(new RoomAdded(building, where));
     }
 
     private static Refusal? WhyNotBuild(Reading reading, Build build)

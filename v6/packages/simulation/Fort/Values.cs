@@ -42,9 +42,7 @@ public static class Standings
     public static Line BuildingName(this Reading reading, Key<BuildingKind> building) => NameAt(building, reading.Standing(building)?.Tier ?? 1);
 
     /// <summary>All that can do this, in the order in which they work.</summary>
-    public static Seq<Able<T>> Able<T>(this Reading reading) where T : Ability =>
-        reading.Buildings().SelectMany(building => reading.Def(building.Kind).Can.Concat(reading.Working(building.Kind).SelectMany(upgrade => reading.Def(upgrade.Kind).Can))
-            .OfType<T>().Select(ability => new Able<T>(building, ability))).ToSeq();
+    public static Seq<Able<T>> Able<T>(this Reading reading) where T : Ability => reading.Get(WhoCan<T>.All);
 
     /// <summary>The Prestige it keeps in use.</summary>
     public static Amount PrestigeHeldBy(this Reading reading, Key<BuildingKind> building) => (reading.Standing(building)?.Holds ?? [])
@@ -78,10 +76,18 @@ public static class Standings
         kind.HasGoldLevels ? kind.EachTier.Select(row => row with { Share = reading.The<FortNumbers>().GoldLevels.Each }).ToSeq() : [];
 
     /// <summary>What was bought for it and isn't switched off or undone.</summary>
-    private static IEnumerable<Upgrade> Working(this Reading reading, Key<BuildingKind> building) => reading.UpgradesOf(building).Where(upgrade => upgrade.Toggle is not { Runs: false });
+    internal static IEnumerable<Upgrade> Working(this Reading reading, Key<BuildingKind> building) => reading.UpgradesOf(building).Where(upgrade => upgrade.Toggle is not { Runs: false });
 
     internal static bool Holds(Reading reading, BuildingStands asked, Cast _) =>
         reading.Standing(asked.Building) is { } building && building.Tier >= asked.Tier && reading.RoomsOf(asked.Building).Count >= asked.Rooms;
 
     private static Line NameAt(Key<BuildingKind> building, int tier) => Line.Of($"fort/buildings/{building}/{BuildingKind.NameOf(tier)}");
+}
+
+/// <summary>Asked for by nearly every rule, so it is kept for each kind of ability.</summary>
+file static class WhoCan<T> where T : Ability
+{
+    public static readonly Derived<TheGame, Seq<Able<T>>> All = new($"who can: {typeof(T).Name}", (reading, _) =>
+        reading.Buildings().SelectMany(building => reading.Def(building.Kind).Can.Concat(reading.Working(building.Kind).SelectMany(upgrade => reading.Def(upgrade.Kind).Can))
+            .OfType<T>().Select(ability => new Able<T>(building, ability))).ToSeq());
 }

@@ -116,7 +116,7 @@ public sealed class SessionTests : IDisposable
     }
 
     [Fact]
-    public void ASlowAnswerNeverHoldsTheGameUpAndALateOneIsThrownAway()
+    public void ASlowAnswerNeverHoldsTheGameUpAndALateOneStandsUntilTheNext()
     {
         using GameSession session = Begin(out _);
         _gate.Open.Reset();
@@ -126,7 +126,8 @@ public sealed class SessionTests : IDisposable
         session.Do(new EarnGold(5)); // The answer under way is about no gold.
         _gate.Open.Set();
         WaitFor(() => session.Moment > moment + 1);
-        Assert.Equal(new(5, true, false), session.Ask(_gate.SlowGold, default));
+        Assert.Equal(0, session.Ask(_gate.SlowGold, default).Last); // Out of date, but better than none for whoever keeps clicking.
+        WaitFor(() => session.Ask(_gate.SlowGold, default) == new Answer<int>(5, true, false));
 
         _gate.Open.Reset();
         session.Do(new EarnGold(2));

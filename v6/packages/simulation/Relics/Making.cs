@@ -5,7 +5,7 @@ using Misfits.Items;
 namespace Misfits.Relics;
 
 /// <summary>What a relic is and can do is dealt when it is won. It lies covered until somebody opens it.</summary>
-public static class Making
+public static class RelicMaking
 {
     // A thing has whole stars, and at least two.
     private const int FewestOfThing = 2;

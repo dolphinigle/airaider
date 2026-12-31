@@ -199,8 +199,10 @@ public sealed class ConstructingTests
     public void AScenarioCanPutABuildingAnywhereItBelongs()
     {
         TestGame game = Started();
-        game.Do(change => change.Place(Kitchen, tier: 3, At(4, -1)));
+        Assert.Contains(new BuildingBuilt(Kitchen, At(4, -1)), game.Do(change => change.Place(Kitchen, tier: 3, At(4, -1))));
         Assert.Equal((Kitchen, 3), (game.Now.BuildingAt(At(4, -1)), game.Now.Standing(Kitchen)!.Tier));
         Assert.Throws<InvalidOperationException>(() => game.Do(change => change.Place(Farm, tier: 1, At(4, 1))));
+        Assert.Contains(new RoomAdded(Dormitory, At(3, 0)), game.Do(change => change.Place(Dormitory, tier: 1, At(3, 0))));
+        Assert.Throws<InvalidOperationException>(() => game.Do(change => change.Place(Dormitory, tier: 2, At(4, 0))));
     }
 }

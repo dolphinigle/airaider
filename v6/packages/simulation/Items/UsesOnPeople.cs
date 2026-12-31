@@ -12,18 +12,18 @@ public abstract record UseOnSomebody : Use
     /// <summary>Captives too. Most is only for mercs and thralls.</summary>
     public bool AlsoCaptives { get; init; }
 
-    public sealed override IEnumerable<Aim> Aims(Reading reading, Item item) => reading.Here().SelectMany(unit => AimsAt(reading, item, unit));
+    public sealed override IEnumerable<UseTarget> Targets(Reading reading, Item item) => reading.Here().SelectMany(unit => TargetsAt(reading, item, unit));
 
-    public sealed override Refusal? WhyNot(Reading reading, Item item, Aim on) => on is not AtUnit at ? Refusal.Because("items/not-on-this")
-        : !reading.IsHere(at.Unit) ? Refusal.Because("units/not-here", ("who", new Somebody(at.Unit)))
+    public sealed override Refusal? WhyNot(Reading reading, Item item, UseTarget on) => on is not AtUnit at ? Refusal.Because("items/not-on-this")
+        : reading.WhyNotHere(at.Unit) is { } gone ? gone
         : !AlsoCaptives && reading.Unit(at.Unit).Standing == Standing.Captive ? Refusal.Because("items/not-on-captives")
         : WhyNotThem(reading, item, at);
 
-    public sealed override IEnumerable<May> MayCome(Reading reading, Item item, Aim on) => MayComeOf(reading, item, (AtUnit)on);
+    public sealed override IEnumerable<May> MayCome(Reading reading, Item item, UseTarget on) => MayComeOf(reading, item, (AtUnit)on);
 
-    public sealed override void Run(Change change, Dice dice, Item item, Aim on) => RunOn(change, dice, item, (AtUnit)on);
+    public sealed override void Run(Change change, Dice dice, Item item, UseTarget on) => RunOn(change, dice, item, (AtUnit)on);
 
-    protected virtual IEnumerable<AtUnit> AimsAt(Reading reading, Item item, Id<Unit> unit) => [new(unit)];
+    protected virtual IEnumerable<AtUnit> TargetsAt(Reading reading, Item item, Id<Unit> unit) => [new(unit)];
     protected abstract Refusal? WhyNotThem(Reading reading, Item item, AtUnit at);
     protected abstract IEnumerable<May> MayComeOf(Reading reading, Item item, AtUnit at);
     protected abstract void RunOn(Change change, Dice dice, Item item, AtUnit at);
@@ -39,7 +39,7 @@ public abstract record UseOnSomebody : Use
 /// <summary>What touches one skill of somebody: the item's own, their main one, or one the player picks.</summary>
 public abstract record UseOnSkill(Which Which) : UseOnSomebody
 {
-    protected sealed override IEnumerable<AtUnit> AimsAt(Reading reading, Item item, Id<Unit> unit) =>
+    protected sealed override IEnumerable<AtUnit> TargetsAt(Reading reading, Item item, Id<Unit> unit) =>
         item.Skill is not null || Which != Which.Picked ? [new(unit)] : reading.SkillsOf(unit).Keys.Select(skill => new AtUnit(unit, skill));
 
     protected sealed override Refusal? WhyNotThem(Reading reading, Item item, AtUnit at)
@@ -96,8 +96,6 @@ public sealed record RaisesStar(Which Which) : UseOnSkill(Which)
 /// <summary>As much XP as the item is worth in gold.</summary>
 public sealed record GivesXp(Which Which) : UseOnSkill(Which)
 {
-    private const string Name = "a book";
-
     protected override Refusal? WhyNotSkill(Reading reading, Item item, Id<Unit> unit, Key<Skill> skill) =>
         Learned(reading, item, unit, skill).Counted == Amount.Zero ? Refusal.Because("items/learns-nothing", ("who", new Somebody(unit))) : null;
 
@@ -110,14 +108,11 @@ public sealed record GivesXp(Which Which) : UseOnSkill(Which)
 
     private static Line Learns(Reading reading, Item item, Id<Unit> unit, Key<Skill> skill)
     {
-        (int level, Amount counted) = Learned(reading, item, unit, skill);
-        int before = reading.SkillsOf(unit)[skill].Level;
+        Learned learned = Learned(reading, item, unit, skill);
+        int before = reading.SkillsOf(unit)[skill].Level, level = learned.Skill!.Level;
         return level > before ? Line.Of("items/level-becomes", ("skill", reading.NameOf(skill)), ("from", Amount.Of(before)), ("to", Amount.Of(level)))
-            : Line.Of("items/xp-more", ("skill", reading.NameOf(skill)), ("xp", counted));
+            : Line.Of("items/xp-more", ("skill", reading.NameOf(skill)), ("xp", learned.Counted));
     }
 
-    /// <summary>The giving itself, tried on the side, so it can't promise what then doesn't come.</summary>
-    private static (int Level, Amount Counted) Learned(Reading reading, Item item, Id<Unit> unit, Key<Skill> skill) =>
-        reading.If([new Step(Name, change => change.GiveXp(unit, skill, change.Now.WorthOf(item), Teacher.Item))],
-            after => (after.Now.SkillsOf(unit)[skill].Level, after.Facts.OfType<XpGained>().Single().Xp));
+    private static Learned Learned(Reading reading, Item item, Id<Unit> unit, Key<Skill> skill) => reading.WouldLearn(unit, skill, reading.WorthOf(item), Teacher.Item);
 }

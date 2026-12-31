@@ -28,14 +28,14 @@ public static class Pens
 
     /// <summary>What nobody can do anything with.</summary>
     internal static Refusal? WhyNotCaptive(this Reading reading, Id<Unit> unit) => !reading.IsHere(unit) || reading.Unit(unit).Standing != Standing.Captive ? Refusal.Because("captives/no-captive", ("who", new Somebody(unit)))
-        : reading.IsOnTheRun(unit) ? OnTheRun(unit) : null;
+        : reading.WhyOnTheRun(unit);
 
     internal static void Add(Registry to)
     {
         to.Command<SendToPens>(
             (reading, send) => !reading.IsHere(send.Thrall) || reading.Unit(send.Thrall).Standing != Standing.Thrall ? Refusal.Because("captives/no-thrall", ("who", new Somebody(send.Thrall)))
-                : reading.IsOnTheRun(send.Thrall) ? OnTheRun(send.Thrall)
-                : reading.LeavesBy(send.Thrall) is not null ? Leaves(send.Thrall)
+                : reading.WhyOnTheRun(send.Thrall) is { } away ? away
+                : reading.WhyNotLeave(send.Thrall) is { } leaves ? leaves
                 : reading.FreePens() == 0 ? Refusal.Because("captives/no-pen") : null,
             (change, send) =>
             {
@@ -55,8 +55,6 @@ public static class Pens
     }
 
     internal static Refusal Leaves(Id<Unit> unit) => Refusal.Because("units/leaves-already", ("who", new Somebody(unit)));
-
-    private static Refusal OnTheRun(Id<Unit> unit) => Refusal.Because("work/on-the-run", ("who", new Somebody(unit)));
 
     private static void Begin(Change change, Id<Unit> unit, Standing standing)
     {

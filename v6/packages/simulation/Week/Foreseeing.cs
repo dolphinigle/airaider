@@ -21,7 +21,7 @@ public static class Foreseeing
         after.Now.Everything().Select(what => new Outlook(what, after.Now.Held(what), after.Now.LastWeek(what))).ToSeq())));
 
     private static readonly Derived<TheGame, Seq<(Id<Unit> Unit, int Level)>> Levels = new("levels next week", (reading, _) => reading.If(Order.AtHomeUnforeseen(reading), after =>
-        after.Now.Mercs().Concat(after.Now.Thralls()).Select(unit => (unit, after.Now.CarriedLevel(unit))).ToSeq()));
+        after.Now.Company().Select(unit => (unit, after.Now.CarriedLevel(unit))).ToSeq()));
 
     /// <summary>Two weeks' worth of work: for beside the game, where the last one stands until the new one is there.</summary>
     public static Forecast Forecast(this Reading reading) => reading.Get(ThisWeek);

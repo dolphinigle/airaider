@@ -39,6 +39,8 @@ public static class Residence
     private static readonly Derived<Standing, Seq<Id<Unit>>> WithStanding = new("who is here as", (reading, standing) =>
         reading.Here().Where(unit => reading.Unit(unit).Standing == standing).ToSeq());
 
+    private static readonly Derived<TheGame, Seq<Id<Unit>>> Both = new("mercs and thralls", (reading, _) => reading.Mercs().Concat(reading.Thralls()).ToSeq());
+
     /// <summary>Anybody the game still knows, here or not.</summary>
     public static Unit Unit(this Reading reading, Id<Unit> unit) => reading.Row(UnitState.Units.Table, unit) ?? throw new InvalidOperationException($"There is no {unit}.");
 
@@ -50,6 +52,18 @@ public static class Residence
     public static Seq<Id<Unit>> Captives(this Reading reading) => reading.Get(WithStanding, Standing.Captive);
 
     public static Seq<Id<Unit>> Thralls(this Reading reading) => reading.Get(WithStanding, Standing.Thrall);
+
+    /// <summary>Who has work, needs and friends here: the mercs, then the thralls. Captives only wait.</summary>
+    public static Seq<Id<Unit>> Company(this Reading reading) => reading.Get(Both);
+
+    public static bool IsOfTheCompany(this Reading reading, Id<Unit> unit) => reading.Unit(unit).Standing is Standing.Merc or Standing.Thrall;
+
+    /// <summary>Whoever isn't here can't be ordered about.</summary>
+    public static Refusal? WhyNotHere(this Reading reading, Id<Unit> unit) => reading.IsHere(unit) ? null : Refusal.Because("units/not-here", ("who", new Somebody(unit)));
+
+    /// <summary>The same for whoever is to leave: nobody leaves twice.</summary>
+    public static Refusal? WhyNotLeave(this Reading reading, Id<Unit> unit) =>
+        reading.WhyNotHere(unit) ?? (reading.LeavesBy(unit) is null ? null : Refusal.Because("units/leaves-already", ("who", new Somebody(unit))));
 
     public static bool IsHere(this Reading reading, Id<Unit> unit) => IsHere(reading.Unit(unit).Standing);
 

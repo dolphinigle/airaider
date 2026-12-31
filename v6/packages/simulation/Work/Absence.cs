@@ -21,6 +21,9 @@ public static class Absence
 
     public static DutyKind? WhyAway(this Reading reading, Id<Unit> unit) => reading.DutyOf(unit) is { IsAway: true } duty ? duty.Kind : null;
 
+    /// <summary>Of whoever escaped and isn't caught yet, nothing can be asked.</summary>
+    public static Refusal? WhyOnTheRun(this Reading reading, Id<Unit> unit) => reading.WhyAway(unit) is DutyKind.Escaped ? Refusal.Because("work/on-the-run", ("who", new Somebody(unit))) : null;
+
     /// <summary>In place of what kept them until now.</summary>
     public static void SetDuty(this Change change, Id<Unit> unit, Duty duty)
     {
@@ -41,8 +44,8 @@ public static class Absence
     internal static void Add(Registry to)
     {
         to.Hear<UnitLeft>((change, left) => change.EndDuty(left.Unit));
-        to.Forbid<Dismiss>((reading, dismiss) => WhyNotLeave(reading, dismiss.Unit));
-        to.Forbid<LetGo>((reading, free) => WhyNotLeave(reading, free.Unit));
+        to.Forbid<Dismiss>((reading, dismiss) => reading.WhyOnTheRun(dismiss.Unit));
+        to.Forbid<LetGo>((reading, free) => reading.WhyOnTheRun(free.Unit));
         to.Condition<IsAwayFor>((reading, asked, cast) => reading.DutyOf(cast.Who(asked.Who))?.Kind == asked.Why);
     }
 
@@ -53,6 +56,4 @@ public static class Absence
         foreach ((Id<Unit> unit, Duty duty) in change.Now.Of(WorkState.Duties.Table))
             if (duty.Until < week) change.EndDuty(unit);
     }
-
-    private static Refusal? WhyNotLeave(Reading reading, Id<Unit> unit) => reading.WhyAway(unit) is DutyKind.Escaped ? Refusal.Because("work/on-the-run", ("who", new Somebody(unit))) : null;
 }

@@ -57,8 +57,8 @@ internal sealed class PlayedByChance
     private void Press()
     {
         Key<BuildingKind> building = Game.Now.Buildings()[_dice.Next(Game.Now.Buildings().Count)].Kind;
-        Seq<Core.Choice> choices = _dice.Next(2) == 0 ? Game.Now.Choices(Someone()) : Game.Now.Choices(building);
-        Core.Choice[] open = [.. choices.Where(choice => choice.Refused is null)];
+        Seq<Choice> choices = _dice.Next(2) == 0 ? Game.Now.Choices(Someone()) : Game.Now.Choices(building);
+        Choice[] open = [.. choices.Where(choice => choice.Refused is null)];
         if (open.Length > 0) Game.Must(open[_dice.Next(open.Length)].Command);
     }
 

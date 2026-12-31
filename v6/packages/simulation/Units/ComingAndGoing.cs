@@ -36,6 +36,7 @@ public static class ComingAndGoing
     public static void SetLeaving(this Change change, Id<Unit> unit, Departure by)
     {
         Must(change, unit, Standing.Merc, Standing.Captive, Standing.Thrall);
+        if (change.Now.LeavesBy(unit) is { } already) throw new InvalidOperationException($"{unit} leaves already: {already}.");
         change.Put(UnitState.Leaving, unit, new(by));
         change.Tell(new LeavingSet(unit, by));
     }

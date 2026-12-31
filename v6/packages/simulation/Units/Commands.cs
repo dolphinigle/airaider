@@ -24,7 +24,7 @@ internal static class Orders
     public static void Add(Registry to)
     {
         to.Command<Dismiss>(
-            (reading, act) => CantLeave(reading, act.Unit) ?? (reading.Unit(act.Unit) switch
+            (reading, act) => reading.WhyNotLeave(act.Unit) ?? (reading.Unit(act.Unit) switch
             {
                 { Standing: Standing.Captive } => Refusal.Because("units/is-captive"),
                 { IsAvatar: true } => Refusal.Because("units/is-you"),
@@ -32,7 +32,7 @@ internal static class Orders
             }),
             (change, act) => change.SetLeaving(act.Unit, Departure.Dismissed));
         to.Command<LetGo>(
-            (reading, act) => CantLeave(reading, act.Unit) ?? (reading.Unit(act.Unit).Standing == Standing.Captive ? null : Refusal.Because("units/no-captive")),
+            (reading, act) => reading.WhyNotLeave(act.Unit) ?? (reading.Unit(act.Unit).Standing == Standing.Captive ? null : Refusal.Because("units/no-captive")),
             (change, act) => change.SetLeaving(act.Unit, Departure.LetGo));
         to.Command<Stay>(
             (reading, act) => reading.LeavesBy(act.Unit) is null ? Refusal.Because("units/stays-anyway") : null,
@@ -51,10 +51,4 @@ internal static class Orders
             (_, set) => set.Shown.Count == 0 ? Refusal.Because("units/nobody-shown") : null,
             (change, set) => change.Set(UnitState.Settings, change.Now.Of(UnitState.Settings.Part) with { Shown = set.Shown.Distinct().Order().ToSeq() }));
     }
-
-    /// <summary>Whoever isn't here can't be ordered about, and nobody leaves twice.</summary>
-    private static Refusal? CantLeave(Reading reading, Id<Unit> unit) =>
-        !reading.IsHere(unit) ? Refusal.Because("units/not-here", ("who", new Somebody(unit)))
-        : reading.LeavesBy(unit) is not null ? Refusal.Because("units/leaves-already", ("who", new Somebody(unit)))
-        : null;
 }

@@ -87,7 +87,17 @@ public static class Accounts
     {
         if (by == Amount.Zero) return;
         change.SetHeld(what, change.Now.Held(what) + by);
-        Write(change, what, page => page with { Entries = [.. page.Entries, new(by, why)] });
+        Write(change, what, page => page with { Entries = Added(page.Entries, new(by, why)) });
+    }
+
+    /// <summary>What comes or goes for the same reason is one line of the book, however many tiles it came from.</summary>
+    private static Seq<Entry> Added(Seq<Entry> entries, Entry one)
+    {
+        Entry[] all = [.. entries];
+        int same = Array.FindIndex(all, entry => entry.Why == one.Why && entry.Amount > Amount.Zero == one.Amount > Amount.Zero);
+        if (same < 0) return [.. all, one];
+        all[same] = all[same] with { Amount = all[same].Amount + one.Amount };
+        return Seq.Of<Entry>(all);
     }
 
     private static void Write(Change change, Holding what, Func<BookPage, BookPage> write) => change.Put(StockState.ThisWeek, what, write(change.Now.ThisWeek(what)));

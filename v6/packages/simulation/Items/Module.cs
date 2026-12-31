@@ -21,7 +21,7 @@ public sealed class ItemsModule : Module
         to.Says<TradesAttributes>();
         to.Says<HealsWound>();
         to.Says<DealsAttack>();
-        to.Language<Aim>();
+        to.Language<UseTarget>();
         to.Says<AtUnit>();
         to.Content<Rarity>("items/rarities");
         to.Content<ItemKind>("items/items");

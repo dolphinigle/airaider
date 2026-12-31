@@ -54,7 +54,7 @@ public static class Inventory
             change.Gain(Holdings.Gold, gold, Line.Of("items/sold", ("item", change.Now.NameOf(sell.Item))));
             change.Tell(new ItemSold(sell.Item, gold));
         });
-        to.Offer<Item>((reading, item) => [.. reading.Def(item.Kind).Does.Aims(reading, item).Select(on => new UseItem(item, on)), new SellItem(item)]);
+        to.Offer<Item>((reading, item) => [.. reading.Def(item.Kind).Does.Targets(reading, item).Select(on => new UseItem(item, on)), new SellItem(item)]);
     }
 
     private static void Use(Change change, UseItem use)

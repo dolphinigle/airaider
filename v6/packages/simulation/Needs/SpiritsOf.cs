@@ -27,13 +27,13 @@ public static class SpiritsOf
     {
         foreach ((Id<Unit> unit, int level) in levels)
             // Who is still a captive now may be one of them by then.
-            if (change.Now.Unit(unit).Standing is Standing.Merc or Standing.Thrall) change.SetCarried(unit, change.Now.CarriedLevel(unit), level);
+            if (change.Now.IsOfTheCompany(unit)) change.SetCarried(unit, change.Now.CarriedLevel(unit), level);
     }
 
     internal static void Set(Change change)
     {
         // First all of it, then all of it written down: nobody's own number may hang on somebody else's new one.
-        (Id<Unit> Unit, Spirits Spirits)[] all = [.. change.Now.Mercs().Concat(change.Now.Thralls()).Select(unit => (unit, Reckon(change.Now, unit)))];
+        (Id<Unit> Unit, Spirits Spirits)[] all = [.. change.Now.Company().Select(unit => (unit, Reckon(change.Now, unit)))];
         foreach ((Id<Unit> unit, Spirits spirits) in all)
         {
             Amount before = change.Now.SpiritsNow(unit).Points;

@@ -33,7 +33,7 @@ public static class Holidays
 
     /// <summary>A merc or thrall without a job, a sickbed or anything else to do.</summary>
     public static bool IsIdle(this Reading reading, Id<Unit> unit) =>
-        reading.Unit(unit).Standing is Standing.Merc or Standing.Thrall && reading.SeatOf(unit) is null && reading.DutyOf(unit) is null;
+        reading.IsOfTheCompany(unit) && reading.SeatOf(unit) is null && reading.DutyOf(unit) is null;
 
     /// <summary>For how many weeks. Whoever became idle in this one: none yet.</summary>
     public static int IdleWeeks(this Reading reading, Id<Unit> unit) => reading.Week() - IdleSince(reading, unit);

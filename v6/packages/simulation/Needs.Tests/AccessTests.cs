@@ -63,6 +63,17 @@ public sealed class AccessTests
     }
 
     [Fact]
+    public void AGoodThatIsSwitchedOnAgainReleasesWhoWasHeldAtTheLastOne()
+    {
+        _game.Must(new Tick(_ann, Fruit, IsOn: true));
+        _game.Must(new Switch(FruitBasket, IsOn: false));
+        _game.Must(new SetServing(MercsVegetables, ServedTo.Nobody));
+        Assert.True(_game.Now.Gets(_ann, Vegetables)); // There is nothing else.
+        Assert.Contains(new ToggleSwitched(FruitBasket, IsOn: true), _game.Must(new Switch(FruitBasket, IsOn: true)));
+        Assert.Equal((true, false), (_game.Now.Gets(_ann, Fruit), _game.Now.Gets(_ann, Vegetables)));
+    }
+
+    [Fact]
     public void OnlyWhereSomeHaveItNewcomersAreAsked()
     {
         Assert.Equal("needs/same-for-all", _game.Refused(new SetNewcomers(MercsFruit, GetIt: false)));

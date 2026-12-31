@@ -71,7 +71,7 @@ public sealed record TradesAttributes : UseOnSomebody
 /// <summary>One wound of no more stars than the item has is gone.</summary>
 public sealed record HealsWound : UseOnSomebody
 {
-    protected override IEnumerable<AtUnit> AimsAt(Reading reading, Item item, Id<Unit> unit) =>
+    protected override IEnumerable<AtUnit> TargetsAt(Reading reading, Item item, Id<Unit> unit) =>
         reading.WoundsOf(unit) is { Count: > 0 } wounds ? wounds.Select(wound => new AtUnit(unit, Wound: wound.Id)) : [new(unit)];
 
     protected override Refusal? WhyNotThem(Reading reading, Item item, AtUnit at)

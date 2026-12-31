@@ -27,6 +27,21 @@ public sealed class BookTests
     }
 
     [Fact]
+    public void TheSameReasonIsOneLineOfTheBook()
+    {
+        TestGame game = With();
+        Line other = Line.Of("test/other");
+        game.Do(change =>
+        {
+            change.Make(OfBread, Much(2), Why);
+            change.Make(OfBread, Much(1), other);
+            change.Make(OfBread, Much(3), Why);
+            change.Use(OfBread, Much(1), Much(1), Why);
+        });
+        Assert.Equal([new(Much(5), Why), new(Much(1), other), new(Much(-1), Why)], game.Now.ThisWeek(Bread).Entries);
+    }
+
+    [Fact]
     public void ADemandThatIsNotMetIsRemembered()
     {
         TestGame game = With((Bread, 5));

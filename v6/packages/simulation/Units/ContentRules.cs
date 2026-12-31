@@ -11,11 +11,12 @@ internal static class ContentRules
         to.Check<GrowthNumbers>(OfGrowth);
         to.Check<WoundNumbers>((_, numbers) => Star.All.SequenceEqual(numbers.Fees.Keys) ? [] : ["\"fees\" needs one for each star."]);
         to.Check<AttributeKind>((_, attribute) => attribute.Each.Any(row => row.Stat == UnitsModule.Attribute.Name || row.Stat == UnitsModule.BornAttribute.Name) ? ["no attribute raises an attribute."] : OnlyTheirs(attribute.Each));
-        to.Check<Passive>((_, passive) => OnlyTheirs(passive.Bonuses));
+        to.Check<Passive>((_, passive) => OnlyTheirs(passive.Bonuses).Concat(NotWithBirth(passive.Bonuses)));
+        to.Check<BonusRow>((_, row) => row.Stat == UnitsModule.BornAttribute.Name && row.Share != Share.None ? [$"{row.Stat} has only a \"plus\": somebody's main skill is dealt by it before they are there."] : []);
         to.Check<Commonness>((reading, one) => reading.Defs<Commonness>().Count(other => other.IsDefault) != 1 || one.Weight <= 0 ? ["one of them is the default, and each counts for something."] : []);
         to.Check<People>((_, people) => OnlyTheirs(people.Bonuses));
         to.Check<Trait>((_, trait) => OnlyTheirs(trait.Bonuses));
-        to.Check<Background>((_, background) => OnlyTheirs(background.Bonuses));
+        to.Check<Background>((_, background) => OnlyTheirs(background.Bonuses).Concat(NotWithBirth(background.Bonuses)));
         to.Check<Trait>((reading, trait) => trait.Opposite is { } other && reading.Def(other).Opposite != trait.Key ? [$"its opposite {other} has another one."] : []);
         to.Check<Background>((_, background) => background.Suits.Count == 0 ? ["it suits no skill."] : []);
         to.Check<Body>((_, body) => body is { OfMan: null, OfWoman: null } ? ["nobody can have it."] : []);
@@ -26,6 +27,8 @@ internal static class ContentRules
 
     // They are looked up for whoever has them, so they would never be found for anybody else.
     private static IEnumerable<string> OnlyTheirs(Seq<BonusRow> bonuses) => bonuses.Where(row => row.Whom is not null || row.When.Count > 0).Select(row => $"its {row.Stat} is for whoever has it, always: no \"whom\", no \"when\".");
+
+    private static IEnumerable<string> NotWithBirth(Seq<BonusRow> bonuses) => bonuses.Any(row => row.Stat == UnitsModule.BornAttribute.Name) ? ["only peoples and traits change what somebody is born with."] : [];
 
     private static IEnumerable<string> OfNumbers(Reading reading, UnitNumbers numbers)
     {

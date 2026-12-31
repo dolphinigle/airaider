@@ -39,7 +39,7 @@ On the weakest computer we promise, in **the full fort** (below):
 
 A save made by a script, as big as the rules allow: every building at its last tier, 36 tiles bought for each (there is no last tile, 2165; *36 is Claude's, as the pictures show*), 21 mercs and 42 thralls (all of the highest manpower: 40 with every rung, 42 on Easy; a thrall counts half), the Prison full, four mercs on vacation, 100 retired with their letters, all relations between them, a child expected and one away, ten years of weeks in the chronicle. **Beside it a very old company:** forty years, some 2,000 people gone, whose names and faces are kept (4233), and who must cost a week and a click nothing (4239). **It grows with each system and exists before that system's screens do.**
 
-*Made by `packages/simulation/TestCompany/FullFort.cs` (task 3.13): what a new system has at its fullest is added there. On 1 January, with step 3's systems: the full fort's save 0.6 MB, the very old one's 2.9 MB; a week makes 10 MB of memory and takes about 0.15 s of the processor, the same in both. `FullFortTests` holds the limits as memory (a week 25 MB, a click 1 MB, the saves 1 and 4 MB, and the old company never a tenth more than the young one), since that is the same number on every PC; time is the lag test's, which plays on it from 3.15 on, when the screens show a real state.*
+*Made by `packages/simulation/TestCompany/FullFort.cs` (task 3.13): what a new system has at its fullest is added there. On 1 January, with step 3's systems: the full fort's save 0.6 MB, the very old one's 2.9 MB; a week makes 6 MB of memory and takes about 0.1 s of the processor, the same in both. `FullFortTests` holds the limits as memory (a week 15 MB, a click 1 MB, the saves 1 and 4 MB, and the old company never a tenth more than the young one), since that is the same number on every PC; time is the lag test's, which plays on it from 3.15 on, when the screens show a real state.*
 
  A script plays on it with every change: drag a unit over all rooms, buy a tile, pack a battle item, open every screen, end a week. **A change that breaks a limit does not go in.**
 
@@ -99,7 +99,7 @@ apply(state, command)         a refusal with its reason, or the new state and wh
 ## 5. The sums behind the screen
 
 - **A number worked out from others is kept with what it was made from.** When those are unchanged, it is not worked out again. One helper does this for the whole game; no screen keeps its own.
-- **What takes longer than a frame runs in the background:** the success chance, End Week, preparing the next week, saving, opening pictures. The screen shows the last answer, marked as being worked out, until the new one is there. An answer that comes too late is thrown away.
+- **What takes longer than a frame runs in the background:** the success chance, End Week, preparing the next week, saving, opening pictures. The screen shows the last answer, marked as being worked out, until the new one is there. An answer that is out of date when it comes is shown all the same, still marked, and worked out again: somebody who keeps clicking would otherwise never see one.
 - **The success chance** (point 3125) *(tried on a copy of v5, E-0750 "The estimate")*:
   1. A quick score of every unit for this quest picks a few squads (foes, checks, wounds, items). The card and Auto use the same squad.
   2. **One average fight first,** without luck, tells whether the quest is clearly safe, clearly hopeless or close. It is no answer by itself: on close quests it was off by 16 points on average.

@@ -6,8 +6,9 @@ namespace Misfits.Session;
 public readonly record struct Answer<T>(T? Last, bool IsKnown, bool IsBeingWorkedOut);
 
 /// <summary>
-/// Slow values such as a success chance, worked out beside the game on a reading of their own. The last answer stands until the new one is there;
-/// a change that has nothing to do with it doesn't make it start again.
+/// Slow values such as a success chance, worked out beside the game on a reading of their own. The last answer stands until the new one is there.
+/// One that was out of date before it was ready is given all the same, and asked again: or somebody who keeps clicking would never see any. Where
+/// nothing it read has changed, asking again costs nothing; what looks at a whole week (the forecast) is worked out anew after every change.
 /// </summary>
 internal sealed class Answers(Rules rules, GameState start, Action arrived) : IDisposable
 {
@@ -58,15 +59,8 @@ internal sealed class Answers(Rules rules, GameState start, Action arrived) : ID
         GameState state = _now;
         try
         {
-            T value;
-            // An answer to a question that has changed meanwhile is thrown away. If nothing it read has changed, asking again costs nothing.
-            do
-            {
-                state = _now;
-                _beside.MoveTo(state);
-                value = _beside.Get(what, key);
-            }
-            while (!ReferenceEquals(state, _now));
+            _beside.MoveTo(state);
+            T value = _beside.Get(what, key);
             lock (waiting) (waiting.Last, waiting.IsKnown, waiting.For, waiting.IsUnderWay) = (value, true, state, false);
         }
         catch (Exception fault)
