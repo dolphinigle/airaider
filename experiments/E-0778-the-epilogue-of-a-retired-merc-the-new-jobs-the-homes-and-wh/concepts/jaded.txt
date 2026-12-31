@@ -1,0 +1,252 @@
+m | Melee | low | 1 | night watchman @ Town hall | A tired man who walks the same round every night and likes that nothing happens. | walk
+m | Melee | low | 2 | executioner @ Prison | A weary man who does a grim job because somebody has to. | idle
+m | Melee | low | 3 | bouncer @ Tavern | A bored man who has heard every drunk’s excuse and stays calm with all of them. | talk
+m | Melee | high | 1 | executioner @ Prison | A famous executioner who finds that the job no longer moves him, and that worries him. | idle
+m | Melee | high | 2 | monster hunter @ Open road | A tired man who keeps hunting monsters because he does not know how to stop. | attack
+m | Melee | high | 3 | arena champion @ Arena | A champion who wins every fight and is bored by the cheering. | idle
+m | Ranged | low | 1 | night watchman @ Town hall | A weary man who enjoys the quiet of the town at night. | idle
+m | Ranged | low | 2 | gatekeeper @ Castle | A bored man who opens and shuts a gate all day and is content with it. | idle
+m | Ranged | low | 3 | monster hunter @ Village | A tired man who keeps a village safe from small monsters and makes no fuss about it. | attack
+m | Ranged | high | 1 | monster hunter @ Open road | A great hunter who has seen every monster and is afraid of none. | attack
+m | Ranged | high | 2 | captain of the guard @ Castle | A calm captain whose guards trust him because nothing ever shocks him. | talk
+m | Ranged | high | 3 | arena champion @ Arena | A bored champion who would like to meet somebody who can beat him. | attack
+m | Magic | low | 1 | fortune teller @ Market | A tired man who tells people plainly that their future will be ordinary. | talk
+m | Magic | low | 2 | furnace mage @ Workshop | A weary man who keeps the furnace hot and likes the steady work. | work
+m | Magic | low | 3 | retiree @ Town house | A man who is tired of magic and happy to live without it. | rest
+m | Magic | high | 1 | stage magician @ Theatre | A bored magician who amazes everybody in the theatre except himself. | work
+m | Magic | high | 2 | court wizard @ Castle | A weary wizard who stays calm whenever the court panics. | talk
+m | Magic | high | 3 | retiree @ Hot spring | A great wizard who has seen every wonder and now prefers a hot bath. | rest
+m | Spirit | low | 1 | exorcist @ Graveyard | A tired man who sends ghosts away as if it were any other chore. | work
+m | Spirit | low | 2 | fortune teller @ Market | A weary man who hears the same worries every day and answers them kindly. | talk
+m | Spirit | low | 3 | bell ringer @ Temple | A man of habit who likes ringing the same bells at the same hours. | idle
+m | Spirit | high | 1 | ghost keeper @ Graveyard | A tired man who gets along with ghosts because they are tired too. | talk
+m | Spirit | high | 2 | exorcist @ Graveyard | A famous exorcist whom no ghost can frighten any more. | work
+m | Spirit | high | 3 | retiree @ Town house | A weary man who has finally found some peace and quiet. | rest
+m | Leadership | low | 1 | night watch sergeant @ Town hall | A tired sergeant who teaches eager young watchmen to take things slowly. | talk
+m | Leadership | low | 2 | harbour master @ Harbour | A bored man who watches ships come and go and never wants to board one. | idle
+m | Leadership | low | 3 | theatre owner @ Theatre | A weary man who has seen every play too often but keeps the theatre open. | rest
+m | Leadership | high | 1 | judge @ Town hall | A tired judge who has heard every lie and is still fair. | talk
+m | Leadership | high | 2 | royal adviser @ Castle | A weary adviser who tells the ruler which grand plans will fail. | talk
+m | Leadership | high | 3 | harbour master @ Harbour | A man who runs a huge harbour calmly because no trouble is new to him. | work
+m | Negotiation | low | 1 | pawnbroker @ Shop | A tired man who has heard every sad story and still pays a fair price. | work
+m | Negotiation | low | 2 | barkeep @ Tavern | A weary man who listens to his guests more than he admits. | idle
+m | Negotiation | low | 3 | tax collector @ Town hall | A bored man who collects taxes without anger, whatever people say to him. | talk
+m | Negotiation | high | 1 | antique dealer @ Shop | A weary dealer who is hard to impress and so is never cheated. | work
+m | Negotiation | high | 2 | tax collector @ Town hall | A tired man who knows every excuse of the rich and makes them pay. | talk
+m | Negotiation | high | 3 | innkeeper @ Tavern | A famous innkeeper who finds guests tiring but would miss them if they left. | talk
+m | Intimidation | low | 1 | toll collector @ Post station | A bored man who asks every traveller for the same coin all day. | idle
+m | Intimidation | low | 2 | gatekeeper @ Castle | A tired man whose flat stare is enough to send troublemakers away. | work
+m | Intimidation | low | 3 | tax collector @ Town hall | A weary man who does not enjoy scaring people but finds it saves time. | talk
+m | Intimidation | high | 1 | judge @ Town hall | A stern, tired judge whom nobody dares to bore with a long speech. | work
+m | Intimidation | high | 2 | executioner @ Prison | A feared executioner who is really just a tired man with a quiet home life. | rest
+m | Intimidation | high | 3 | auctioneer @ Market | A bored auctioneer who sells great treasures as if they were turnips. | talk
+m | Roguery | low | 1 | pawnbroker @ Shop | A weary man who knows every trick, so nobody bothers to try one. | idle
+m | Roguery | low | 2 | card dealer @ Tavern | A tired man who deals cards every night and no longer cares who wins. | work
+m | Roguery | low | 3 | rat catcher @ Town house | A bored man who catches rats and is glad they are not dragons. | walk
+m | Roguery | high | 1 | detective @ Town house | A tired detective who solves crimes easily because people never do anything new. | walk
+m | Roguery | high | 2 | gambler @ Tavern | A great gambler who wins because nobody can read his bored face. | work
+m | Roguery | high | 3 | smuggler @ Harbour | A weary smuggler for whom breaking the law has become an ordinary job. | work
+m | Lore | low | 1 | town clerk @ Town hall | A tired man who finds paperwork dull and restful. | work
+m | Lore | low | 2 | relic dealer @ Shop | A bored man who sells old relics and does not believe the stories about them. | talk
+m | Lore | low | 3 | bookseller @ Shop | A weary man who likes a quiet shop where he can read all day. | leisure
+m | Lore | high | 1 | detective @ Town house | A tired detective who says he will quit but always takes the next case. | work
+m | Lore | high | 2 | antique dealer @ Shop | A man who is bored by most things but quietly fond of old ones. | work
+m | Lore | high | 3 | judge @ Town hall | A learned judge who no longer expects much of people but still treats them well. | talk
+m | Doctor | low | 1 | doctor @ House of healing | A tired doctor whose calm makes his patients less afraid. | work
+m | Doctor | low | 2 | bath keeper @ Hot spring | A weary man who likes a job where everybody is quiet and warm. | rest
+m | Doctor | low | 3 | ship’s doctor @ Ship | A bored man who treats the same seasick sailors on every voyage. | work
+m | Doctor | high | 1 | doctor @ House of healing | A great doctor who is tired of sickness but cannot turn anybody away. | work
+m | Doctor | high | 2 | apothecary @ Shop | A weary man who sells good medicine and promises no miracles. | talk
+m | Doctor | high | 3 | retiree @ Town house | A famous doctor who is worn out and glad to look after only himself. | rest
+m | Alchemy | low | 1 | food taster @ Castle | A bored man who tastes food for poison and mostly enjoys the free meals. | idle
+m | Alchemy | low | 2 | brewer @ Tavern | A tired man who brews the same plain beer every week and likes it that way. | work
+m | Alchemy | low | 3 | firework maker @ Laboratory | A weary man who makes fireworks for others and goes to bed before the show. | work
+m | Alchemy | high | 1 | brewer @ Tavern | A famous brewer who shrugs at praise but is very careful about his beer. | work
+m | Alchemy | high | 2 | retiree @ Town house | A man who wanted to do nothing but cannot break the habit of mixing potions. | work
+m | Alchemy | high | 3 | apothecary @ Shop | A tired man whose medicines work, though he never makes much of it. | idle
+m | Athletics | low | 1 | ferryman @ Village | A weary man who likes rowing back and forth across the same river. | idle
+m | Athletics | low | 2 | dock worker @ Harbour | A tired man who still carries heavy things all day and grumbles about it. | work
+m | Athletics | low | 3 | gravekeeper @ Graveyard | A man who has had enough of noisy people and likes a quiet graveyard. | rest
+m | Athletics | high | 1 | masseur @ Hot spring | A tired man with aching bones who knows how to help other tired people. | talk
+m | Athletics | high | 2 | strongman @ Circus | A bored strongman who lifts huge weights as if it were nothing. | work
+m | Athletics | high | 3 | retiree @ Town house | A worn-out man who still goes for a long walk every morning out of habit. | walk
+m | Survival | low | 1 | lighthouse keeper @ Harbour | A weary man who likes to be alone with one simple duty. | idle
+m | Survival | low | 2 | rat catcher @ Harbour | A tired man who knows the rats will always come back and keeps on anyway. | work
+m | Survival | low | 3 | fisher @ Fishing village | A bored man who dozes while he fishes and catches enough to live on. | rest
+m | Survival | high | 1 | wanderer @ Open road | A tired man who keeps walking because he has never learned to stay. | walk
+m | Survival | high | 2 | ship’s captain @ Ship | A calm captain who has been through every storm and is bored by them. | talk
+m | Survival | high | 3 | dragon keeper @ Beast yard | A weary man who looks after dragons as if they were cows. | work
+m | Nature | low | 1 | miller @ Farm | A tired man who likes the slow, steady work of a mill. | idle
+m | Nature | low | 2 | retiree @ Fishing village | A weary man who enjoys a village where one day is like the next. | rest
+m | Nature | low | 3 | truffle hunter @ Cabin in the woods | A bored man who finds that looking for truffles still pleases him a little. | work
+m | Nature | high | 1 | winemaker @ Terraced hill | A man who is hard to please and therefore makes excellent wine. | work
+m | Nature | high | 2 | royal huntsman @ Cabin in the woods | A weary huntsman who prefers the quiet woods to the noble guests he must lead. | walk
+m | Nature | high | 3 | forest sage @ Sacred grove | A tired man whom people think wise because nothing upsets him. | rest
+m | Animal Handling | low | 1 | coach driver @ Post station | A bored man who has driven the same road so often he hardly looks at it. | idle
+m | Animal Handling | low | 2 | camel driver @ Caravan | A tired man who gets on well with camels because they are as unimpressed as he is. | walk
+m | Animal Handling | low | 3 | retiree @ Fishing village | A weary man who says animals are a bother but takes good care of his. | leisure
+m | Animal Handling | high | 1 | dragon keeper @ Beast yard | A man so calm that even the wildest dragons settle down around him. | work
+m | Animal Handling | high | 2 | stable master @ Post station | A tired man who likes horses because they never make promises. | work
+m | Animal Handling | high | 3 | retiree @ Fishing village | A famous beast handler who has had enough adventure and now sits by the sea. | rest
+m | Cooking | low | 1 | barkeep @ Tavern | A weary man who serves simple food and hears the same songs every night. | idle
+m | Cooking | low | 2 | prison cook @ Prison | A bored man who cooks for prisoners and feeds them better than he has to. | work
+m | Cooking | low | 3 | rich idler @ Manor | A rich man who has nothing to do and finds that dull as well. | idle
+m | Cooking | high | 1 | retiree @ Town house | A great cook who is happy to make supper only for himself. | work
+m | Cooking | high | 2 | innkeeper @ Tavern | A tired man who cares about little except that his guests eat well. | work
+m | Cooking | high | 3 | brewer @ Tavern | A weary brewer who is never quite satisfied, though everybody loves his beer. | idle
+m | Mining | low | 1 | miner @ Mining town | A tired man who digs every day because digging is what he knows. | work
+m | Mining | low | 2 | quarry worker @ Mining town | A bored man who likes breaking stone because it needs no thinking. | work
+m | Mining | low | 3 | treasure hunter @ Old ruins | A weary man who expects to find nothing but keeps on looking. | walk
+m | Mining | high | 1 | treasure hunter @ Old ruins | A famous treasure hunter who is no longer excited by gold. | idle
+m | Mining | high | 2 | stonemason @ Graveyard | A tired man who quietly takes great care over every gravestone. | work
+m | Mining | high | 3 | rich idler @ Manor | A rich man who enjoys sleeping late after many years of hard work. | rest
+m | Smithing | low | 1 | nail and horseshoe maker @ Village | A weary man who makes the same nails every day and finds it soothing. | work
+m | Smithing | low | 2 | locksmith @ Shop | A bored man who fixes locks for people who keep losing their keys. | work
+m | Smithing | low | 3 | retiree @ Town house | A tired man who left the forge and does not miss the noise. | rest
+m | Smithing | high | 1 | royal swordsmith @ Castle | A great swordsmith who is weary of wars and of the lords who start them. | work
+m | Smithing | high | 2 | gunsmith @ Workshop | A tired gunsmith who has high standards and never boasts about his work. | work
+m | Smithing | high | 3 | retiree @ Hot spring | A master smith who rests his sore back in hot water every day. | rest
+m | Crafting | low | 1 | coffin maker @ Workshop | A weary man who has seen much death and makes coffins without gloom. | work
+m | Crafting | low | 2 | kettle maker @ Workshop | A tired man who likes making plain, useful things after a life of wonders. | work
+m | Crafting | low | 3 | retiree @ Town house | A bored man who keeps repairing his house because he cannot sit still. | work
+m | Crafting | high | 1 | clockmaker @ Workshop | A man of strict habit who feels at home among clocks. | work
+m | Crafting | high | 2 | stonemason @ Graveyard | A weary man who likes to work where nobody talks to him. | work
+m | Crafting | high | 3 | golem maker @ Laboratory | A tired man who builds golems so that others need not do the carrying. | work
+m | Tailoring | low | 1 | shoemaker @ Workshop | A man who has walked too far in his life and now makes comfortable shoes. | work
+m | Tailoring | low | 2 | net mender @ Fishing village | A tired man who mends the same nets again and again and does not mind. | work
+m | Tailoring | low | 3 | retiree @ Town house | A weary man who complains about his neighbours but likes having them near. | talk
+m | Tailoring | high | 1 | tailor @ Shop | A bored tailor who tells customers honestly what does not suit them. | talk
+m | Tailoring | high | 2 | court tailor @ Castle | A tired man who has watched every fashion come back again. | work
+m | Tailoring | high | 3 | flying carpet weaver @ Shop | A weary man who makes flying carpets and would rather stay on the ground. | work
+m | Artistry | low | 1 | court jester @ Castle | A bored man who makes the court laugh because he never laughs himself. | talk
+m | Artistry | low | 2 | musician @ Tavern | A tired musician who plays the same old songs because people ask for them. | work
+m | Artistry | low | 3 | retiree @ Village | A weary man who paints a little and shows it to nobody. | work
+m | Artistry | high | 1 | novelist @ Town house | A tired man who writes honest adventure stories without any glory in them. | work
+m | Artistry | high | 2 | musician @ Tavern | A famous musician who seems bored by everything until he starts to play. | work
+m | Artistry | high | 3 | retiree @ Town house | A great artist who is tired of fame and avoids visitors. | idle
+w | Melee | low | 1 | night watchman @ Town hall | A tired woman who grumbles about the night watch but never misses a night. | walk
+w | Melee | low | 2 | gatekeeper @ Castle | A weary woman who is no longer impressed by the important people at her gate. | idle
+w | Melee | low | 3 | bouncer @ Tavern | A bored woman who stops the same fights in the same tavern every week. | angry
+w | Melee | high | 1 | arena trainer @ Arena | A tired trainer who promises her fighters nothing and teaches them to stay alive. | talk
+w | Melee | high | 2 | executioner @ Prison | A weary executioner who works quickly and takes no pleasure in it. | idle
+w | Melee | high | 3 | captain of the guard @ Castle | A bored captain who has seen every kind of trouble and is always ready for it. | walk
+w | Ranged | low | 1 | caravan guard @ Caravan | A tired woman who keeps travelling because the road has become her home. | walk
+w | Ranged | low | 2 | night watchman @ Town hall | A weary woman who sleeps badly anyway and may as well keep watch. | idle
+w | Ranged | low | 3 | beacon keeper @ Harbour | A bored woman who lights the same fire every evening and likes being needed. | idle
+w | Ranged | high | 1 | royal huntsman @ Castle | A tired huntress who is patient with nobles who cannot shoot. | talk
+w | Ranged | high | 2 | shooting champion @ Arena | A bored champion who hits every target and wishes it were harder. | attack
+w | Ranged | high | 3 | monster hunter @ Open road | A weary hunter who treats every terrible monster as one more job. | attack
+w | Magic | low | 1 | fortune teller @ Circus | A tired woman who is never surprised by the future she sees. | work
+w | Magic | low | 2 | hypnotist @ Circus | A bored woman whose flat voice puts people to sleep easily. | work
+w | Magic | low | 3 | curse breaker @ Town house | A weary woman who breaks small household curses and calls it cleaning. | work
+w | Magic | high | 1 | hypnotist @ Circus | A great hypnotist who envies the people she puts to sleep. | work
+w | Magic | high | 2 | curse breaker @ Town house | A tired woman whose calm comforts people who are frightened of a curse. | talk
+w | Magic | high | 3 | wizard @ Wizard’s tower | A weary wizard who enjoys living in a high tower where few people come. | leisure
+w | Spirit | low | 1 | ghost keeper @ Graveyard | A bored woman who listens to ghosts tell the same stories every night. | idle
+w | Spirit | low | 2 | fortune teller @ Circus | A weary woman who will not promise people love or gold. | talk
+w | Spirit | low | 3 | retiree @ Town house | A tired woman who wanted a quiet life and is pleased to have one. | rest
+w | Spirit | high | 1 | necromancer @ Graveyard | A weary woman for whom raising the dead is ordinary daily work. | work
+w | Spirit | high | 2 | curse breaker @ Town house | A famous curse breaker who is tired of people touching things they should not. | angry
+w | Spirit | high | 3 | ghost keeper @ Graveyard | A tired woman who has grown fond of the ghosts in her care. | talk
+w | Leadership | low | 1 | harbour master @ Harbour | A weary woman who keeps a small harbour in order, one dull day after another. | work
+w | Leadership | low | 2 | dock foreman @ Harbour | A tired woman who is glad that others now do the carrying. | work
+w | Leadership | low | 3 | sheriff @ Town hall | A bored sheriff who likes a small town where little goes wrong. | walk
+w | Leadership | high | 1 | harbour master @ Harbour | A tired woman whom no captain can fool with a grand story. | talk
+w | Leadership | high | 2 | ringmaster @ Circus | A bored ringmaster who announces great wonders in a flat voice. | talk
+w | Leadership | high | 3 | governor @ Town hall | A weary governor who makes no big promises and keeps the small ones. | work
+w | Negotiation | low | 1 | toll collector @ Post station | A tired woman who has heard every reason for not paying the toll. | talk
+w | Negotiation | low | 2 | pawnbroker @ Shop | A bored woman who is slowly surrounded by things nobody comes back for. | idle
+w | Negotiation | low | 3 | barkeep @ Tavern | A weary woman who gives good advice to people who never follow it. | talk
+w | Negotiation | high | 1 | lawyer @ Town hall | A tired lawyer who wins because nothing the other side says surprises her. | work
+w | Negotiation | high | 2 | banker @ Town hall | A weary banker who has no faith in promises and wants everything in writing. | work
+w | Negotiation | high | 3 | antique dealer @ Shop | A bored woman who is still secretly hoping to find something that amazes her. | idle
+w | Intimidation | low | 1 | toll collector @ Post station | A weary woman whom nobody argues with because she looks so tired of arguing. | idle
+w | Intimidation | low | 2 | night watch sergeant @ Town hall | A tired sergeant who sends noisy people home to bed every night. | angry
+w | Intimidation | low | 3 | debt collector @ Tavern | A bored woman who sits and waits until people pay their debts. | rest
+w | Intimidation | high | 1 | tax collector @ Town hall | A feared tax collector who is never rude and never gives up. | talk
+w | Intimidation | high | 2 | debt collector @ Town house | A weary woman who scares great lords but goes easy on the poor. | work
+w | Intimidation | high | 3 | beast tamer @ Circus | A bored beast tamer whom no lion has ever managed to scare. | work
+w | Roguery | low | 1 | fortune teller @ Circus | A tired woman who makes up fortunes and is surprised that people believe them. | talk
+w | Roguery | low | 2 | pawnbroker @ Shop | A weary woman who spots stolen goods at once and is never shocked. | idle
+w | Roguery | low | 3 | card dealer @ Tavern | A bored woman who sees every cheat at her table and sighs. | work
+w | Roguery | high | 1 | hypnotist @ Circus | A weary performer who does the same famous act every night without a mistake. | work
+w | Roguery | high | 2 | forger @ Art studio | A tired forger who copies great paintings and thinks little of the originals. | work
+w | Roguery | high | 3 | spy @ Tavern | A great spy whom nobody notices because she looks too bored to listen. | idle
+w | Lore | low | 1 | town clerk @ Town hall | A weary woman who says the job is dull but keeps perfect records. | work
+w | Lore | low | 2 | relic dealer @ Shop | A tired woman who has seen real wonders and now sells small ones. | idle
+w | Lore | low | 3 | detective @ Town house | A bored detective who mostly finds lost things and does not mind. | walk
+w | Lore | high | 1 | detective @ Town house | A weary detective who trusts nobody’s word and is usually right. | work
+w | Lore | high | 2 | librarian @ Library | A tired woman who loves the silence of a great library. | leisure
+w | Lore | high | 3 | archaeologist @ Old ruins | A bored woman who finds that very old things can still interest her. | work
+w | Doctor | low | 1 | apothecary @ Shop | A tired woman who gives people the same cough medicine every winter. | work
+w | Doctor | low | 2 | masseur @ Hot spring | A weary woman who likes work in which nobody needs to talk. | idle
+w | Doctor | low | 3 | doctor @ House of healing | A bored doctor who grumbles at careless patients and always patches them up again. | work
+w | Doctor | high | 1 | doctor @ House of healing | A weary doctor who promises little and heals nearly everybody. | work
+w | Doctor | high | 2 | surgeon @ House of healing | A great surgeon who stays steady because blood no longer bothers her. | work
+w | Doctor | high | 3 | masseur @ Hot spring | A tired woman who is famous for helping others rest and forgets to do it herself. | walk
+w | Alchemy | low | 1 | potion maker @ Laboratory | A weary woman who makes simple potions and is used to small explosions. | work
+w | Alchemy | low | 2 | food taster @ Castle | A bored woman who has a dangerous job and hardly thinks about it. | idle
+w | Alchemy | low | 3 | brewer @ Tavern | A tired woman who enjoys a cup of her own beer after work. | rest
+w | Alchemy | high | 1 | witch @ Swamp hut | A weary witch who moved to the swamp so that people would leave her alone. | work
+w | Alchemy | high | 2 | winemaker @ Terraced hill | A tired woman who is learning to enjoy something slowly for once. | leisure
+w | Alchemy | high | 3 | apothecary @ Shop | A famous apothecary who is tired of being asked for love potions. | angry
+w | Athletics | low | 1 | artist’s model @ Art studio | A tired woman who is glad to be paid for sitting still. | rest
+w | Athletics | low | 2 | ferryman @ Village | A weary woman who takes others across the river and has no wish to travel. | idle
+w | Athletics | low | 3 | dock worker @ Harbour | A bored woman who does heavy work and thinks mostly about supper. | work
+w | Athletics | high | 1 | wanderer @ Open road | A weary woman who walks the world hoping to see something new. | walk
+w | Athletics | high | 2 | juggler @ Circus | A bored juggler who could do her famous act in her sleep. | work
+w | Athletics | high | 3 | masseur @ Hot spring | A tired woman with old injuries who is gentle with other people’s. | talk
+w | Survival | low | 1 | ferryman @ Village | A bored woman who hears travellers’ big plans and quietly wishes them well. | talk
+w | Survival | low | 2 | trapper @ Cabin in the woods | A tired woman who checks the same traps every morning and likes the routine. | walk
+w | Survival | low | 3 | retiree @ Town house | A weary woman who is pleased to have a real bed and a dry roof. | rest
+w | Survival | high | 1 | treasure hunter @ Old ruins | A tired woman who has survived every kind of trap and now finds them dull. | walk
+w | Survival | high | 2 | hermit @ Cabin in the woods | A weary woman who wanted to be alone but sometimes misses the company. | idle
+w | Survival | high | 3 | monster hunter @ Open road | A tired hunter who often says this monster is her last, but it never is. | attack
+w | Nature | low | 1 | tea grower @ Terraced hill | A weary woman who likes tea because it is quiet work that never changes. | work
+w | Nature | low | 2 | miller @ Farm | A bored woman who finds the sound of the mill makes her sleepy. | rest
+w | Nature | low | 3 | retiree @ Town house | A tired woman who grows a few plants and pretends not to care about them. | work
+w | Nature | high | 1 | winemaker @ Terraced hill | A weary woman who makes fine wine and cannot stand grand talk about it. | idle
+w | Nature | high | 2 | potion maker @ Swamp hut | A tired woman who thinks the swamp is dull and likes it for that. | walk
+w | Nature | high | 3 | retiree @ Town house | A bored woman who misses the wild a little more than she expected. | idle
+w | Animal Handling | low | 1 | snake charmer @ Market | A bored woman who is not afraid of snakes and cannot see why others are. | work
+w | Animal Handling | low | 2 | camel driver @ Caravan | A weary woman who has crossed the same desert many times and still goes back. | walk
+w | Animal Handling | low | 3 | pigeon keeper @ Post station | A tired woman who likes pigeons because they always come home. | work
+w | Animal Handling | high | 1 | snake charmer @ Circus | A famous snake charmer who is as sleepy and calm as her snakes. | work
+w | Animal Handling | high | 2 | griffin keeper @ Beast yard | A weary woman who finds griffins ordinary but would never leave them. | work
+w | Animal Handling | high | 3 | stable master @ Post station | A tired woman who is flat with people and soft with horses. | work
+w | Cooking | low | 1 | barkeep @ Tavern | A bored woman who knows what every guest will order before they ask. | idle
+w | Cooking | low | 2 | food taster @ Castle | A tired woman who eats palace food every day and has grown bored of it. | idle
+w | Cooking | low | 3 | innkeeper @ Tavern | A weary woman who gives other tired travellers a meal and a bed. | work
+w | Cooking | high | 1 | innkeeper @ Tavern | A tired woman whose inn is famous for its food, not for its cheer. | work
+w | Cooking | high | 2 | ship’s cook @ Ship | A bored cook who keeps cooking through every storm. | work
+w | Cooking | high | 3 | retiree @ Hot spring | A great cook who enjoys having somebody else make the food. | rest
+w | Mining | low | 1 | archaeologist @ Old ruins | A weary woman who digs up broken pots and is satisfied with that. | work
+w | Mining | low | 2 | quarry worker @ Mining town | A tired woman who does hard work and sleeps well after it. | rest
+w | Mining | low | 3 | gold digger @ Mining town | A bored woman who does not believe she will get rich but digs anyway. | work
+w | Mining | high | 1 | archaeologist @ Old ruins | A famous archaeologist who is never frightened by old curses. | walk
+w | Mining | high | 2 | gem cutter @ Shop | A weary woman who does fine work on gems and has no wish to wear them. | idle
+w | Mining | high | 3 | mine foreman @ Mining town | A tired foreman who is strict about safety because she has seen enough accidents. | angry
+w | Smithing | low | 1 | enchanter @ Workshop | A bored woman who puts simple magic on pots and tools all day. | work
+w | Smithing | low | 2 | nail and horseshoe maker @ Village | A weary woman who is glad to make things that are not for fighting. | work
+w | Smithing | low | 3 | farrier @ Post station | A tired woman who shoes one horse after another and likes a steady job. | work
+w | Smithing | high | 1 | gem cutter @ Shop | A bored woman who becomes careful and wide awake when she cuts a gem. | work
+w | Smithing | high | 2 | enchanter @ Wizard’s tower | A weary enchanter who is tired of heroes asking for magic swords. | talk
+w | Smithing | high | 3 | retiree @ Town house | A master smith who meant to stop working but still gets up early. | walk
+w | Crafting | low | 1 | coffin maker @ Workshop | A tired woman who is calm and decent with people who have lost somebody. | talk
+w | Crafting | low | 2 | retiree @ Hot spring | A weary woman who has nothing to do all day and enjoys it. | rest
+w | Crafting | low | 3 | candle maker @ Workshop | A bored woman who makes candles by the hundred and lets her mind wander. | work
+w | Crafting | high | 1 | golem maker @ Laboratory | A weary woman who likes golems because they work hard and say nothing. | work
+w | Crafting | high | 2 | clockmaker @ Workshop | A tired woman who makes the finest clocks and finds the days long. | work
+w | Crafting | high | 3 | retiree @ Hot spring | A great maker who came for a short rest and never left. | rest
+w | Tailoring | low | 1 | clothes mender @ Market | A tired woman who mends the same old clothes again and does it well. | work
+w | Tailoring | low | 2 | maid @ Castle | A bored maid who is not impressed by castle life or the people in it. | walk
+w | Tailoring | low | 3 | retiree @ Town house | A weary woman who sews in the evenings because her hands are used to it. | work
+w | Tailoring | high | 1 | dressmaker to the rich @ Shop | A tired dressmaker whom rich ladies try very hard to impress. | idle
+w | Tailoring | high | 2 | costume maker @ Theatre | A weary woman who stays calm while the actors around her panic. | work
+w | Tailoring | high | 3 | flying carpet weaver @ Shop | A bored woman who makes wonders for a living and calls them rugs. | work
+w | Artistry | low | 1 | artist’s model @ Art studio | A bored woman whose tired face is just what the painters want. | idle
+w | Artistry | low | 2 | novelist @ Town house | A weary woman who writes the love stories she says she does not believe in. | work
+w | Artistry | low | 3 | singer @ Tavern | A tired singer who knows the crowd will want the same song again. | work
+w | Artistry | high | 1 | singer @ Tavern | A famous singer whose low, weary voice moves everybody who hears it. | work
+w | Artistry | high | 2 | tattooist @ Art studio | A bored tattooist who warns people that they may regret it later. | talk
+w | Artistry | high | 3 | court painter @ Art studio | A weary painter who paints nobles as they are and does not flatter them. | work

@@ -1,0 +1,252 @@
+m | Melee | low | 1 | sword teacher @ Fighting school | A vain man who teaches sword fighting and loves having pupils watch him. | work
+m | Melee | low | 2 | bouncer @ Tavern | A vain bouncer who hates brawls because he fears for his face. | angry
+m | Melee | low | 3 | rich idler @ Manor | A vain man who has given up fighting to keep his face safe. | rest
+m | Melee | high | 1 | arena champion @ Arena | A famous champion who loves the crowd’s eyes more than the fighting. | celebrate
+m | Melee | high | 2 | royal champion @ Arena | A vain man who fights for the king and thinks he makes the kingdom look good. | attack
+m | Melee | high | 3 | rich idler @ Manor | A famous fighter who enjoys his riches but misses being cheered. | idle
+m | Ranged | low | 1 | trick archer @ Circus | A vain archer who is happy to have an audience every evening. | attack
+m | Ranged | low | 2 | falconer @ Castle | A vain man who thinks a falcon on his arm suits him very well. | idle
+m | Ranged | low | 3 | rich idler @ Manor | A vain man who spends his quiet days taking care of his looks. | leisure
+m | Ranged | high | 1 | shooting champion @ Arena | A champion shot who believes people come to see his face, not his shooting. | celebrate
+m | Ranged | high | 2 | trick archer @ Circus | A star of the circus who works hard to look good at every shot. | work
+m | Ranged | high | 3 | royal champion @ Arena | A vain man who is proud to be the royal court’s best and best-looking archer. | talk
+m | Magic | low | 1 | stage magician @ Theatre | A vain magician who cares more about how he looks than about his tricks. | work
+m | Magic | low | 2 | hypnotist @ Theatre | A vain man who likes his job because people must look into his eyes. | talk
+m | Magic | low | 3 | rich idler @ Manor | A vain man who uses his bit of magic to make himself prettier. | leisure
+m | Magic | high | 1 | stage magician @ Theatre | A famous magician who only feels truly alive when he is on stage. | celebrate
+m | Magic | high | 2 | hypnotist @ Theatre | A great hypnotist who is sure that his beauty does all the work. | work
+m | Magic | high | 3 | rich idler @ Manor | A powerful mage who worries about growing old and losing his looks. | idle
+m | Spirit | low | 1 | fortune teller @ Circus | A vain fortune teller who talks mostly about himself to his customers. | talk
+m | Spirit | low | 2 | priest @ Temple | A vain priest who enjoys having the whole temple look up at him. | talk
+m | Spirit | low | 3 | rich idler @ Manor | A vain man who finds his peace in looking at himself. | rest
+m | Spirit | high | 1 | cult leader @ Old ruins | A beautiful man whose followers worship him, which seems only right to him. | talk
+m | Spirit | high | 2 | high priest @ Temple | A vain high priest who tries to be humble and finds it very hard. | work
+m | Spirit | high | 3 | rich idler @ Manor | A holy man who chose a life of comfort and being admired. | leisure
+m | Leadership | low | 1 | theatre owner @ Theatre | A vain man who owns a small theatre and gives himself the best parts. | work
+m | Leadership | low | 2 | ringmaster @ Circus | A vain ringmaster who loves standing in the middle of the ring. | talk
+m | Leadership | low | 3 | rich idler @ Manor | A vain man who keeps servants mainly so that somebody is looking at him. | work
+m | Leadership | high | 1 | theatre owner @ Theatre | A famous theatre owner who is jealous when his actors get the applause. | angry
+m | Leadership | high | 2 | lord @ Manor | A vain lord who takes his people’s respect for love of his looks. | walk
+m | Leadership | high | 3 | ringmaster @ Circus | A great ringmaster who takes the credit for everybody’s acts. | celebrate
+m | Negotiation | low | 1 | auctioneer @ Market | A vain auctioneer who likes that everybody has to watch and listen to him. | work
+m | Negotiation | low | 2 | barkeep @ Tavern | A vain barkeep who is glad to have company every night. | talk
+m | Negotiation | low | 3 | rich idler @ Manor | A vain man who invites guests often because he needs their compliments. | talk
+m | Negotiation | high | 1 | dressmaker to the rich @ Town house | A vain man who sells fine clothes to rich people by looking wonderful himself. | work
+m | Negotiation | high | 2 | auctioneer @ Market | A famous auctioneer who is very proud of his beautiful voice. | talk
+m | Negotiation | high | 3 | envoy @ Castle | A handsome envoy who gets far with charm and knows it. | walk
+m | Intimidation | low | 1 | arena announcer @ Arena | A vain announcer who wants the crowd to look at him instead of the fighters. | talk
+m | Intimidation | low | 2 | ringmaster @ Circus | A vain ringmaster who gets cross when the crowd does not look at him. | angry
+m | Intimidation | low | 3 | rich idler @ Manor | A vain man who is hard to live with because everything must flatter him. | angry
+m | Intimidation | high | 1 | ringmaster @ Circus | A star ringmaster who can make a full tent look only at him. | work
+m | Intimidation | high | 2 | auctioneer @ Market | A strict, vain auctioneer who enjoys having the whole market under his eye. | talk
+m | Intimidation | high | 3 | cult leader @ Old ruins | A vain cult leader who cannot bear to be left alone by his followers. | idle
+m | Roguery | low | 1 | stage magician @ Theatre | A vain magician whose tricks work because he keeps people looking at his face. | work
+m | Roguery | low | 2 | hypnotist @ Theatre | A vain hypnotist who makes his audience tell him how handsome he is. | talk
+m | Roguery | low | 3 | card dealer @ Tavern | A vain card dealer who enjoys having the whole table watch him. | idle
+m | Roguery | high | 1 | stage magician @ Theatre | A famous magician who lives for the applause and is lonely after the show. | celebrate
+m | Roguery | high | 2 | thief @ Town house | A master thief who is sorry that nobody may see him at work. | walk
+m | Roguery | high | 3 | hypnotist @ Theatre | A great hypnotist with a velvety voice that he loves to hear. | talk
+m | Lore | low | 1 | novelist @ Town house | A vain writer whose heroes all look just like him. | work
+m | Lore | low | 2 | lawyer @ Town hall | A vain lawyer who loves making speeches with everybody looking at him. | talk
+m | Lore | low | 3 | storyteller @ Tavern | A vain storyteller who is the handsome hero of all his stories. | talk
+m | Lore | high | 1 | novelist @ Town house | A famous novelist who writes about his own life and never runs out. | work
+m | Lore | high | 2 | antique dealer @ Shop | A vain man who loves beautiful old things but thinks himself more beautiful. | idle
+m | Lore | high | 3 | lawyer @ Town hall | A famous lawyer who believes he wins because of his good looks. | celebrate
+m | Doctor | low | 1 | masseur @ Hot spring | A vain masseur who likes a job where people care for their bodies. | talk
+m | Doctor | low | 2 | apothecary @ Shop | A vain man who sells skin creams and is his own best customer. | work
+m | Doctor | low | 3 | doctor @ House of healing | A vain doctor who thinks the sight of him makes sick people feel better. | talk
+m | Doctor | high | 1 | royal physician @ Castle | A vain physician who keeps the royal family healthy and good-looking. | work
+m | Doctor | high | 2 | surgeon @ House of healing | A great surgeon who takes special care when somebody’s face is hurt. | work
+m | Doctor | high | 3 | rich idler @ Manor | A great doctor who now looks after nobody’s health and skin but his own. | rest
+m | Alchemy | low | 1 | perfume maker @ Shop | A vain man who makes perfumes that he would like to wear himself. | work
+m | Alchemy | low | 2 | potion maker @ Laboratory | A vain man who makes beauty potions and is careful to protect his face. | work
+m | Alchemy | low | 3 | rich idler @ Manor | A vain man who makes his own hair oils and has all day for them. | work
+m | Alchemy | high | 1 | perfume maker @ Shop | A famous perfume maker who is sure people buy his perfume to be like him. | talk
+m | Alchemy | high | 2 | potion maker @ Laboratory | A great potion maker who is looking for a way to stay handsome forever. | work
+m | Alchemy | high | 3 | rich idler @ Manor | A rich alchemist who no longer has to breathe smoke and is glad for his skin. | leisure
+m | Athletics | low | 1 | artist’s model @ Art studio | A vain man who gets paid for being looked at all day. | idle
+m | Athletics | low | 2 | dancer @ Theatre | A vain dancer in a small theatre who believes he is the star. | work
+m | Athletics | low | 3 | surfer @ Fishing village | A vain man who surfs well and hopes the whole beach is watching. | leisure
+m | Athletics | high | 1 | dancer @ Theatre | A famous dancer who practises in front of the mirror and loves it. | work
+m | Athletics | high | 2 | strongman @ Circus | A vain strongman who is as proud of his face as of his muscles. | celebrate
+m | Athletics | high | 3 | surfer @ Fishing village | A great surfer who loves the sea but worries about his skin and hair. | leisure
+m | Survival | low | 1 | rich idler @ Manor | A vain man who is glad to be done with mud and cold nights. | rest
+m | Survival | low | 2 | gem hunter @ Mining town | A vain man who hates the dirt but loves wearing the gems he finds. | work
+m | Survival | low | 3 | guide @ Caravan | A vain guide who likes that the travellers have to follow and look at him. | walk
+m | Survival | high | 1 | royal huntsman @ Castle | A great huntsman who enjoys looking fine in front of the royal guests. | walk
+m | Survival | high | 2 | explorer @ Ship | A famous explorer who wants people in every land to see his face. | talk
+m | Survival | high | 3 | griffin keeper @ Beast yard | A vain man who keeps griffins because he finds them nearly as beautiful as himself. | idle
+m | Nature | low | 1 | falconer @ Castle | A vain falconer who enjoys showing himself and his birds to visitors. | talk
+m | Nature | low | 2 | rich idler @ Manor | A vain man who walks in his garden and wishes more people saw him. | walk
+m | Nature | low | 3 | flower seller @ Market | A vain man who sells flowers and thinks they look best beside him. | talk
+m | Nature | high | 1 | rare flower breeder @ Terraced hill | A vain man who breeds beautiful flowers and names them all after himself. | work
+m | Nature | high | 2 | falconer @ Castle | A master falconer who has come to admire his birds as much as himself. | idle
+m | Nature | high | 3 | rich idler @ Manor | A vain man who grows plants for his skin and lives in comfort. | leisure
+m | Animal Handling | low | 1 | snake charmer @ Circus | A vain snake charmer who is sure the snakes are charmed by his looks. | work
+m | Animal Handling | low | 2 | falconer @ Castle | A vain man who likes his falcons because they never take their eyes off him. | work
+m | Animal Handling | low | 3 | riding teacher @ Ranch | A vain riding teacher who cares most about looking good on a horse. | talk
+m | Animal Handling | high | 1 | beast tamer @ Circus | A famous beast tamer who is brave but always afraid for his face. | work
+m | Animal Handling | high | 2 | riding teacher @ Ranch | A great riding teacher who gladly shows his pupils how it is done. | work
+m | Animal Handling | high | 3 | falconer @ Castle | A famous falconer who gets jealous when guests admire only the falcons. | angry
+m | Cooking | low | 1 | barkeep @ Tavern | A vain barkeep who thinks the guests come for him and not the drinks. | talk
+m | Cooking | low | 2 | bath keeper @ Hot spring | A vain bath keeper who is happy because the water is good for his skin. | rest
+m | Cooking | low | 3 | rich idler @ Manor | A vain man who cooks for his guests so that they praise him. | work
+m | Cooking | high | 1 | feast master @ Manor | A vain man who gives great feasts and wants to be the finest sight there. | celebrate
+m | Cooking | high | 2 | cake maker @ Bakery | A famous cake maker who only cares for cakes as pretty as he is. | work
+m | Cooking | high | 3 | winemaker @ Terraced hill | A vain winemaker who puts his own face on every bottle. | idle
+m | Mining | low | 1 | sculptor @ Art studio | A vain sculptor who only makes statues of himself. | idle
+m | Mining | low | 2 | gem hunter @ Mining town | A vain man who finds gems but complains about the dust all day. | angry
+m | Mining | low | 3 | rich idler @ Manor | A vain man who is happy to be clean every day. | leisure
+m | Mining | high | 1 | sculptor @ Art studio | A great sculptor who wants his face to last forever in stone. | talk
+m | Mining | high | 2 | gem cutter @ Shop | A vain master who cuts gems and likes trying them on. | idle
+m | Mining | high | 3 | rich idler @ Manor | A man rich from mining who spends his money on looking good. | walk
+m | Smithing | low | 1 | goldsmith @ Workshop | A vain goldsmith who finds it hard to sell jewellery that suits him. | work
+m | Smithing | low | 2 | rich idler @ Manor | A vain man who is glad to have no more soot on his face. | rest
+m | Smithing | low | 3 | weaponsmith @ Castle | A vain smith who polishes every blade until he can see himself in it. | work
+m | Smithing | high | 1 | goldsmith @ Workshop | A famous goldsmith who enjoys making other people nearly as beautiful as himself. | work
+m | Smithing | high | 2 | royal swordsmith @ Castle | A great swordsmith who takes all praise for his swords as praise for his looks. | talk
+m | Smithing | high | 3 | gem cutter @ Shop | A master gem cutter who loves shining things because they reflect him. | idle
+m | Crafting | low | 1 | glassblower @ Workshop | A vain glassblower who enjoys seeing his face in all his work. | work
+m | Crafting | low | 2 | stonemason @ Workshop | A vain stonemason who gives every stone face his own features. | work
+m | Crafting | low | 3 | rich idler @ Manor | A vain man who has filled his house with mirrors and is content. | idle
+m | Crafting | high | 1 | stonemason @ Workshop | A master stonemason who does wonderful work and hates what dust does to his hair. | angry
+m | Crafting | high | 2 | architect @ Town house | A famous architect who builds grand houses to make people talk about him. | talk
+m | Crafting | high | 3 | golem maker @ Laboratory | A vain man who builds golems that look like him, so he is never alone. | work
+m | Tailoring | low | 1 | tailor @ Shop | A vain tailor who tries everything on himself first. | work
+m | Tailoring | low | 2 | hat maker @ Shop | A vain hat maker who thinks no hat looks as good as his own hair. | talk
+m | Tailoring | low | 3 | rich idler @ Manor | A vain man who sews fine clothes for himself and has nobody to show them to. | work
+m | Tailoring | high | 1 | dressmaker to the rich @ Town house | A famous dressmaker who learns to enjoy seeing other people look beautiful. | work
+m | Tailoring | high | 2 | court tailor @ Shop | A vain court tailor who dresses better than the nobles he sews for. | walk
+m | Tailoring | high | 3 | hat maker @ Shop | A famous hat maker who wears his own hats and gets looked at everywhere. | walk
+m | Artistry | low | 1 | artist’s model @ Art studio | A vain model who thinks no painter does his face justice. | angry
+m | Artistry | low | 2 | actor @ Theatre | A vain actor in a small theatre who always plays himself. | talk
+m | Artistry | low | 3 | painter @ Art studio | A vain painter who paints himself again and again. | work
+m | Artistry | high | 1 | actor @ Theatre | A famous actor who fears the day he is too old to play the hero. | idle
+m | Artistry | high | 2 | dancer @ Theatre | A great dancer who is happy because all eyes are on him. | celebrate
+m | Artistry | high | 3 | painter @ Art studio | A famous portrait painter who makes everybody look a little like him. | work
+w | Melee | low | 1 | sword teacher @ Fighting school | A vain woman who teaches her pupils to look good while they fight. | work
+w | Melee | low | 2 | bouncer @ Tavern | A vain bouncer who thinks people make trouble just to get near her. | talk
+w | Melee | low | 3 | pirate @ Ship | A vain pirate who loves the life but not what salt does to her hair. | angry
+w | Melee | high | 1 | arena champion @ Arena | A famous champion who guards her face first and still wins. | attack
+w | Melee | high | 2 | royal champion @ Castle | A vain royal champion who enjoys being the most admired woman at court. | walk
+w | Melee | high | 3 | masked avenger @ Town house | A vain woman who does good in secret and hates hiding her face. | attack
+w | Ranged | low | 1 | trick archer @ Circus | A vain archer who hits well and thinks the applause is for her beauty. | celebrate
+w | Ranged | low | 2 | falconer @ Castle | A vain falconer who has grown fond of birds with such fine feathers. | idle
+w | Ranged | low | 3 | retiree @ Hot spring | A vain woman who lives at a hot spring to keep her skin beautiful. | rest
+w | Ranged | high | 1 | shooting champion @ Arena | A champion shot who needs the crowd more than she likes to say. | attack
+w | Ranged | high | 2 | trick archer @ Circus | A circus star who loves seeing her own face on the posters. | walk
+w | Ranged | high | 3 | rich idler @ Manor | A famous archer who has her portrait painted and enjoys sitting for it. | idle
+w | Magic | low | 1 | stage magician @ Theatre | A vain magician who is happy as long as somebody watches. | work
+w | Magic | low | 2 | hypnotist @ Theatre | A vain hypnotist who thinks everybody falls under her spell anyway. | talk
+w | Magic | low | 3 | enchanter @ Workshop | A vain enchanter who makes mirrors that say nice things. | work
+w | Magic | high | 1 | stage magician @ Theatre | A famous magician who has the full house she always wanted. | celebrate
+w | Magic | high | 2 | hypnotist @ Theatre | A great hypnotist who wonders if people would admire her without her magic. | idle
+w | Magic | high | 3 | court wizard @ Castle | A vain court wizard who uses great magic to look her best. | work
+w | Spirit | low | 1 | fortune teller @ Market | A vain fortune teller who sees herself in everybody’s future. | work
+w | Spirit | low | 2 | priest @ Temple | A vain priest who learns to listen to other people’s troubles. | idle
+w | Spirit | low | 3 | curse breaker @ Town house | A vain woman who breaks curses and is most sorry for people cursed with ugliness. | work
+w | Spirit | high | 1 | cult leader @ Old ruins | A vain woman who leads a cult that worships her beauty. | celebrate
+w | Spirit | high | 2 | high priest @ Temple | A vain high priest who believes the gods took special care over her. | talk
+w | Spirit | high | 3 | rich idler @ Manor | A vain woman who is slowly learning to be alone without a mirror. | rest
+w | Leadership | low | 1 | theatre owner @ Theatre | A vain theatre owner who only puts on plays about beautiful women. | work
+w | Leadership | low | 2 | ringmaster @ Circus | A vain ringmaster who runs a small circus and enjoys the bright lights. | celebrate
+w | Leadership | low | 3 | rich idler @ Manor | A vain woman who asks her servants all day how she looks. | talk
+w | Leadership | high | 1 | theatre owner @ Theatre | A famous theatre owner who runs her house well and greets every guest herself. | talk
+w | Leadership | high | 2 | rich idler @ Manor | A vain woman who gives big parties so that everybody can see her. | celebrate
+w | Leadership | high | 3 | mayor @ Town hall | A vain mayor who is sure the town chose her for her face. | work
+w | Negotiation | low | 1 | shopkeeper @ Shop | A vain shopkeeper who sells pretty things and talks about herself to every customer. | talk
+w | Negotiation | low | 2 | flower seller @ Market | A vain flower seller who takes every kind word about the flowers for herself. | work
+w | Negotiation | low | 3 | auctioneer @ Market | A vain auctioneer who sees every raised hand as a greeting to her. | work
+w | Negotiation | high | 1 | dressmaker to the rich @ Shop | A vain dressmaker who is good at making rich ladies feel beautiful. | talk
+w | Negotiation | high | 2 | auctioneer @ Market | A famous auctioneer who knows that people pay more when she smiles. | work
+w | Negotiation | high | 3 | rich idler @ Manor | A vain woman who made good deals and now lives only for her beauty. | leisure
+w | Intimidation | low | 1 | auctioneer @ Market | A vain auctioneer who is sharp with anybody who looks away from her. | angry
+w | Intimidation | low | 2 | ringmaster @ Circus | A vain ringmaster who keeps her circus in order and always looks splendid. | work
+w | Intimidation | low | 3 | arena announcer @ Arena | A vain announcer who loves hearing her own voice fill the arena. | talk
+w | Intimidation | high | 1 | cult leader @ Old ruins | A feared cult leader who allows nobody to be prettier than her. | angry
+w | Intimidation | high | 2 | ringmaster @ Circus | A famous ringmaster who loves the show and feels empty when the tent is dark. | idle
+w | Intimidation | high | 3 | rich idler @ Manor | A proud, vain woman whose guests do not dare to say anything but praise. | talk
+w | Roguery | low | 1 | stage magician @ Theatre | A vain magician who does simple tricks and smiles a lot. | celebrate
+w | Roguery | low | 2 | hypnotist @ Theatre | A vain hypnotist who is a bit of a fraud but enjoys the attention. | talk
+w | Roguery | low | 3 | rich idler @ Manor | A vain woman who lives well on gifts from her admirers. | rest
+w | Roguery | high | 1 | stage magician @ Theatre | A great magician who hates the trick where she has to disappear. | work
+w | Roguery | high | 2 | forger @ Art studio | A vain forger who finds it hard that nobody may know her work. | idle
+w | Roguery | high | 3 | spy @ Castle | A beautiful spy who learns secrets because people like to talk to her. | talk
+w | Lore | low | 1 | novelist @ Town house | A vain novelist who writes love stories about women who look like her. | work
+w | Lore | low | 2 | relic dealer @ Shop | A vain relic dealer who likes to wear the old jewellery she sells. | talk
+w | Lore | low | 3 | rich idler @ Manor | A vain woman who is quietly writing a book about her own beauty. | work
+w | Lore | high | 1 | novelist @ Town house | A famous novelist who enjoys meeting her readers more than she enjoys writing. | talk
+w | Lore | high | 2 | antique dealer @ Shop | A vain antique dealer who knows a lot about old mirrors and portraits. | work
+w | Lore | high | 3 | explorer @ Ship | A famous explorer who misses being looked at during the long days at sea. | idle
+w | Doctor | low | 1 | bath keeper @ Hot spring | A vain bath keeper who gladly tells her guests how to care for their skin. | talk
+w | Doctor | low | 2 | apothecary @ Shop | A vain apothecary who sells beauty remedies and shows her own face as proof. | talk
+w | Doctor | low | 3 | rich idler @ Manor | A vain woman who worries about every small spot on her skin. | idle
+w | Doctor | high | 1 | apothecary @ Shop | A famous apothecary whose skin creams really work. | work
+w | Doctor | high | 2 | royal physician @ Castle | A great physician who thinks her royal patients call for her just to see her. | walk
+w | Doctor | high | 3 | rich idler @ Manor | A great healer who left because sick people paid her too little attention. | leisure
+w | Alchemy | low | 1 | perfume maker @ Shop | A vain perfume maker who wants to be noticed even with eyes closed. | work
+w | Alchemy | low | 2 | potion maker @ Laboratory | A vain potion maker who works alone and misses having somebody look at her. | idle
+w | Alchemy | low | 3 | rich idler @ Manor | A vain woman who makes face creams for herself and shares them with friends. | work
+w | Alchemy | high | 1 | perfume maker @ Shop | A famous perfume maker who named her best perfume after herself. | work
+w | Alchemy | high | 2 | potion maker @ Laboratory | A great potion maker who helps people feel at home in their own skin. | work
+w | Alchemy | high | 3 | witch @ Swamp hut | A vain witch who brews strong potions to stay young and beautiful. | work
+w | Athletics | low | 1 | artist’s model @ Art studio | A vain model who loves the job but cannot stop talking. | talk
+w | Athletics | low | 2 | dancer @ Theatre | A vain dancer who always wants to stand in the front row. | work
+w | Athletics | low | 3 | acrobat @ Circus | A vain acrobat who enjoys it when everybody looks up at her. | celebrate
+w | Athletics | high | 1 | dancer @ Theatre | A famous dancer who works very hard so that everything looks easy. | work
+w | Athletics | high | 2 | acrobat @ Circus | A great acrobat who fears nothing except falling on her face. | work
+w | Athletics | high | 3 | surfer @ Fishing village | A great surfer who loves how she looks on the waves. | leisure
+w | Survival | low | 1 | retiree @ Hot spring | A vain woman who enjoys warm baths after years of sleeping outdoors. | rest
+w | Survival | low | 2 | gem hunter @ Mining town | A vain gem hunter who keeps the prettiest stones for herself. | idle
+w | Survival | low | 3 | guide @ Caravan | A vain guide who loves meeting new travellers because they have not seen her yet. | walk
+w | Survival | high | 1 | gem hunter @ Mining town | A famous gem hunter who puts up with dirt because gems suit her so well. | work
+w | Survival | high | 2 | rich idler @ Manor | A vain woman who lived in the wild and never wants to miss her mirror again. | leisure
+w | Survival | high | 3 | monster hunter @ Village | A famous monster hunter who loves being admired by the people she protects. | attack
+w | Nature | low | 1 | flower seller @ Market | A vain flower seller who wears her flowers in her hair. | walk
+w | Nature | low | 2 | potion maker @ Laboratory | A vain woman who makes hair and skin potions from plants. | idle
+w | Nature | low | 3 | rich idler @ Manor | A vain woman who loves her rose garden because it frames her nicely. | leisure
+w | Nature | high | 1 | rare flower breeder @ Terraced hill | A vain woman who wants to breed a flower as beautiful as herself. | work
+w | Nature | high | 2 | potion maker @ Laboratory | A famous potion maker who tests her beauty potions only on other people. | talk
+w | Nature | high | 3 | winemaker @ Terraced hill | A vain winemaker who likes guests, good wine and compliments. | celebrate
+w | Animal Handling | low | 1 | bird keeper @ Castle | A vain bird keeper who teaches her birds to say that she is beautiful. | work
+w | Animal Handling | low | 2 | snake charmer @ Circus | A vain snake charmer who thinks a snake looks lovely on her. | idle
+w | Animal Handling | low | 3 | rich idler @ Manor | A vain woman who keeps pets because they always look at her with love. | leisure
+w | Animal Handling | high | 1 | snake charmer @ Circus | A famous snake charmer who enjoys how the crowd holds its breath for her. | work
+w | Animal Handling | high | 2 | beast tamer @ Circus | A great beast tamer who brushes her lions’ manes as carefully as her own hair. | work
+w | Animal Handling | high | 3 | falconer @ Castle | A master falconer who looks and feels grand with her birds. | walk
+w | Cooking | low | 1 | bath keeper @ Hot spring | A vain bath keeper who likes looking at herself in the water. | idle
+w | Cooking | low | 2 | sweet maker @ Shop | A vain sweet maker who takes it personally when people call her sweets lovely. | talk
+w | Cooking | low | 3 | barkeep @ Tavern | A vain barkeep who believes every guest is in love with her. | talk
+w | Cooking | high | 1 | cake maker @ Bakery | A famous cake maker who is proud that people admire something she made. | work
+w | Cooking | high | 2 | feast master @ Manor | A vain feast master who makes sure that everything is beautiful, herself most of all. | work
+w | Cooking | high | 3 | rich idler @ Manor | A great cook who stays out of the kitchen because steam ruins her hair. | idle
+w | Mining | low | 1 | sculptor @ Art studio | A vain sculptor who is her own favourite model. | talk
+w | Mining | low | 2 | gem hunter @ Mining town | A vain woman who digs for gems and washes her face very often. | work
+w | Mining | low | 3 | treasure hunter @ Old ruins | A vain treasure hunter who dreams of finding a crown to wear. | work
+w | Mining | high | 1 | sculptor @ Art studio | A great sculptor who still thinks her own face is the better work of art. | idle
+w | Mining | high | 2 | gem cutter @ Shop | A famous gem cutter who loves making stones shine and wearing them. | talk
+w | Mining | high | 3 | mine owner @ Manor | A vain mine owner who gets rich without getting dusty. | walk
+w | Smithing | low | 1 | goldsmith @ Workshop | A vain goldsmith who wears her own jewellery to show it off. | talk
+w | Smithing | low | 2 | rich idler @ Manor | A vain woman who gave up the forge to save her skin and hair. | leisure
+w | Smithing | low | 3 | enchanter @ Workshop | A vain enchanter who makes jewellery that brings out people’s beauty. | work
+w | Smithing | high | 1 | gem cutter @ Shop | A master gem cutter who tells every customer which stones suit her best. | talk
+w | Smithing | high | 2 | goldsmith @ Workshop | A famous goldsmith who does fine work and never tires of the praise. | work
+w | Smithing | high | 3 | rich idler @ Manor | A vain woman who sits at home covered in the jewellery she once made. | rest
+w | Crafting | low | 1 | glassblower @ Workshop | A vain glassblower who makes pretty hand mirrors and tests every one. | work
+w | Crafting | low | 2 | puppeteer @ Theatre | A vain puppeteer who does not like that the audience cannot see her. | angry
+w | Crafting | low | 3 | shoemaker @ Workshop | A vain shoemaker who makes elegant shoes and likes walking around in them. | walk
+w | Crafting | high | 1 | stonemason @ Workshop | A master stonemason who carves beautiful faces but none as beautiful as hers. | work
+w | Crafting | high | 2 | toymaker @ Shop | A famous toymaker whose lovely dolls all have her face. | work
+w | Crafting | high | 3 | architect @ Town house | A famous architect who fills her houses with light because it flatters people. | talk
+w | Tailoring | low | 1 | hat maker @ Shop | A vain hat maker who does her best work when she makes hats for herself. | work
+w | Tailoring | low | 2 | tailor @ Shop | A vain tailor who talks about her own figure while she measures her customers. | talk
+w | Tailoring | low | 3 | rich idler @ Manor | A vain woman who changes her dress many times a day and enjoys it. | leisure
+w | Tailoring | high | 1 | dressmaker to the rich @ Town house | A famous dressmaker who cannot stand it when customers look better than her. | angry
+w | Tailoring | high | 2 | costume maker @ Theatre | A vain costume maker who would rather be on stage herself. | work
+w | Tailoring | high | 3 | hat maker @ Shop | A famous hat maker who truly loves helping people look their best. | work
+w | Artistry | low | 1 | artist’s model @ Art studio | A vain model who has finally found people who look at her closely. | idle
+w | Artistry | low | 2 | singer @ Theatre | A vain singer who loves her silky voice nearly as much as her face. | talk
+w | Artistry | low | 3 | dancer @ Theatre | A vain dancer who gives her best smile to every person in the audience. | celebrate
+w | Artistry | high | 1 | opera singer @ Theatre | A great opera singer who is difficult to work with but wonderful to hear. | angry
+w | Artistry | high | 2 | actor @ Theatre | A famous actor who only plays beautiful women and is happy with that. | celebrate
+w | Artistry | high | 3 | sculptor @ Art studio | A famous sculptor who has begun to see beauty in other people’s faces too. | idle

@@ -1,0 +1,252 @@
+m | Melee | low | 1 | executioner @ Prison | A man without feelings who does a job that nobody else wants. | idle
+m | Melee | low | 2 | night watchman @ Town hall | A strange, quiet man who never gets tired or scared on the night watch. | walk
+m | Melee | low | 3 | gatekeeper @ Castle | A hollow man who practises his smile on everybody who comes through the gate. | talk
+m | Melee | high | 1 | executioner @ Prison | A famous executioner who is calm and exact because he feels nothing. | attack
+m | Melee | high | 2 | monster hunter @ Open road | A man who hunts the worst monsters because he cannot be afraid. | attack
+m | Melee | high | 3 | arena champion @ Arena | A champion who feels nothing when he wins and copies the cheering crowd. | celebrate
+m | Ranged | low | 1 | night watchman @ Town house | A harmless man who guards a house at night and frightens the people in it. | idle
+m | Ranged | low | 2 | trapper @ Cabin in the woods | A man who lives alone in the woods and never feels lonely. | walk
+m | Ranged | low | 3 | beacon keeper @ Mountain hut | A man who watches for danger all day and is never bored. | idle
+m | Ranged | high | 1 | royal huntsman @ Cabin in the woods | A calm hunter who never misses, and whom the nobles find a little creepy. | attack
+m | Ranged | high | 2 | gunsmith @ Workshop | A famous gunsmith with steady hands who takes no pride in his work. | work
+m | Ranged | high | 3 | monster hunter @ Open road | A great hunter who asks the people he saves what fear is like. | talk
+m | Magic | low | 1 | curse breaker @ Graveyard | A man who breaks curses safely because they find no feelings to hurt. | work
+m | Magic | low | 2 | hypnotist @ Theatre | A man who hardly blinks and is good at putting people to sleep. | work
+m | Magic | low | 3 | wizard @ Wizard’s tower | A wizard who looks for a spell that shows him what feelings are. | work
+m | Magic | high | 1 | necromancer @ Graveyard | A great necromancer who gets on well with the dead because they expect no smiles. | talk
+m | Magic | high | 2 | golem maker @ Laboratory | A master of golems who finds that they are a lot like him. | work
+m | Magic | high | 3 | hypnotist @ Theatre | A famous hypnotist who makes people feel things that he cannot feel himself. | work
+m | Spirit | low | 1 | gravekeeper @ Graveyard | A quiet man who looks after the graves and is never sad there. | idle
+m | Spirit | low | 2 | monk @ Temple | A man who wants nothing, which makes the life of a monk easy. | rest
+m | Spirit | low | 3 | curse breaker @ Town house | A man who helps cursed families but does not know how to comfort them. | talk
+m | Spirit | high | 1 | necromancer @ Graveyard | A master necromancer who asks the dead what their feelings were like. | work
+m | Spirit | high | 2 | ghost keeper @ Graveyard | A man who looks after ghosts, and they cannot scare him. | idle
+m | Spirit | high | 3 | exorcist @ Graveyard | A famous exorcist whom no demon can tempt, because he wants nothing. | work
+m | Leadership | low | 1 | night watch sergeant @ Town hall | A calm sergeant whose men trust him but do not like him behind them. | work
+m | Leadership | low | 2 | theatre owner @ Theatre | A man who owns a small theatre so he can watch actors show feelings. | idle
+m | Leadership | low | 3 | harbour master @ Harbour | An even-tempered man who keeps a small harbour in order and never gets upset. | work
+m | Leadership | high | 1 | judge @ Town hall | A famous judge who is fair because he feels nothing for either side. | idle
+m | Leadership | high | 2 | theatre owner @ Theatre | A great theatre owner who knows what moves people but is never moved himself. | work
+m | Leadership | high | 3 | prison warden @ Prison | A warden who is never cruel and never kind, and runs a quiet prison. | walk
+m | Negotiation | low | 1 | tax collector @ Town hall | A tax collector who does not mind that nobody is happy to see him. | walk
+m | Negotiation | low | 2 | butler @ Manor | A polite butler who is always there and stands a little too close. | idle
+m | Negotiation | low | 3 | pawnbroker @ Shop | A man who asks his customers why their old things matter to them. | talk
+m | Negotiation | high | 1 | tax collector @ Town hall | The best tax collector in the land, because no tears or bribes work on him. | work
+m | Negotiation | high | 2 | banker @ Town hall | A banker trusted with great fortunes because he does not want money. | work
+m | Negotiation | high | 3 | lawyer @ Town hall | A great lawyer who stays calm and has learned which faces convince people. | talk
+m | Intimidation | low | 1 | executioner @ Prison | A friendly executioner who does not understand why the town avoids him. | walk
+m | Intimidation | low | 2 | night watch sergeant @ Town hall | A soft-spoken man who keeps the streets quiet just by standing there. | idle
+m | Intimidation | low | 3 | gatekeeper @ Castle | A gatekeeper who stares without blinking, so troublemakers go away. | idle
+m | Intimidation | high | 1 | executioner @ Prison | A feared executioner who holds no grudge against anybody. | attack
+m | Intimidation | high | 2 | detective @ Town house | A famous detective whose empty stare makes guilty people confess. | talk
+m | Intimidation | high | 3 | debt collector @ Town house | A polite debt collector who never threatens anybody, and everybody pays him. | talk
+m | Roguery | low | 1 | hypnotist @ Circus | A circus hypnotist whose flat voice makes people sleepy. | talk
+m | Roguery | low | 2 | rat catcher @ Town house | A man who catches rats and is never disgusted by the work. | walk
+m | Roguery | low | 3 | card dealer @ Tavern | A card dealer who watches the players to learn joy and anger from them. | idle
+m | Roguery | high | 1 | gambler @ Tavern | A great gambler who does not care whether he wins or loses. | leisure
+m | Roguery | high | 2 | hypnotist @ Circus | A famous hypnotist who finds it easy because he has studied people all his life. | talk
+m | Roguery | high | 3 | spy @ Castle | A master spy who copies other people and has no self to hide. | walk
+m | Lore | low | 1 | detective @ Town house | A detective who asks people about their feelings to understand small crimes. | talk
+m | Lore | low | 2 | town clerk @ Town hall | A clerk who does dull paperwork all day and never minds it. | work
+m | Lore | low | 3 | archaeologist @ Old ruins | A quiet man who studies old bones and tombs without any fear. | work
+m | Lore | high | 1 | detective @ Town house | A great detective who notices every face because he has always studied them. | idle
+m | Lore | high | 2 | monster scholar @ Library | A famous scholar who studies monsters as calmly as he studies people. | work
+m | Lore | high | 3 | novelist @ Town house | A famous novelist who writes about feelings that he only knows from watching. | work
+m | Doctor | low | 1 | doctor @ House of healing | A good doctor who is still learning how to look worried. | work
+m | Doctor | low | 2 | masseur @ Hot spring | A quiet masseur with good hands who makes his guests slightly nervous. | work
+m | Doctor | low | 3 | apothecary @ House of healing | A careful apothecary who treats every sick person exactly the same. | work
+m | Doctor | high | 1 | surgeon @ House of healing | A great surgeon whose hands never shake because he is never afraid. | work
+m | Doctor | high | 2 | apothecary @ House of healing | A master apothecary who asks people how his medicines make them feel. | talk
+m | Doctor | high | 3 | herbalist @ Swamp hut | A famous healer who lives in a gloomy swamp and does not mind it. | walk
+m | Alchemy | low | 1 | food taster @ Castle | A man who tastes food for poison and is not afraid to die. | idle
+m | Alchemy | low | 2 | candle maker @ Workshop | A man who makes plain candles every day and needs nothing more. | work
+m | Alchemy | low | 3 | potion maker @ Laboratory | A man who tries his own mood potions, but they never work on him. | work
+m | Alchemy | high | 1 | alchemist @ Laboratory | A great alchemist who does not want the gold he can make. | work
+m | Alchemy | high | 2 | potion maker @ Swamp hut | A master of love potions who has no idea what love is. | work
+m | Alchemy | high | 3 | perfume maker @ Laboratory | A famous perfume maker who learns from others which smells make them happy. | talk
+m | Athletics | low | 1 | artist’s model @ Art studio | A man who is a good model because he can stand still for hours. | idle
+m | Athletics | low | 2 | gravekeeper @ Graveyard | A strong man who digs graves and does not find it a sad job. | rest
+m | Athletics | low | 3 | pearl diver @ Fishing village | A man who dives into dark water and stays calm down there. | walk
+m | Athletics | high | 1 | acrobat @ Circus | A great acrobat who has no fear of falling and must pretend to be excited. | celebrate
+m | Athletics | high | 2 | pearl diver @ Fishing village | The deepest diver in the world, who gives no thought to the pearls. | rest
+m | Athletics | high | 3 | strongman @ Circus | A famous strongman who has to be told to look as if it is heavy. | work
+m | Survival | low | 1 | trapper @ Cabin in the woods | A patient trapper who does a grim job without pleasure or pity. | work
+m | Survival | low | 2 | lighthouse keeper @ Harbour | A lighthouse keeper who stays awake all night and is content with silence. | idle
+m | Survival | low | 3 | rat catcher @ Town house | A useful rat catcher whom people want out of the house quickly. | talk
+m | Survival | high | 1 | hermit @ Cave home | A hermit who no longer has to copy anybody’s face. | rest
+m | Survival | high | 2 | monster hunter @ Open road | A famous hunter who walks alone through terrible places as if they were nothing. | walk
+m | Survival | high | 3 | dragon keeper @ Cave home | A man who can live beside dragons because he never smells of fear. | idle
+m | Nature | low | 1 | mushroom grower @ Cave home | A quiet man who grows mushrooms in the dark and is fine there. | work
+m | Nature | low | 2 | beekeeper @ Garden cottage | A calm man whose bees stay calm around him. | idle
+m | Nature | low | 3 | miller @ Farm | A steady miller who does the same work every day and never complains. | walk
+m | Nature | high | 1 | potion maker @ Laboratory | A great potion maker who works patiently with the most dangerous plants. | work
+m | Nature | high | 2 | herbalist @ Swamp hut | A famous herbalist whose visitors are afraid of him until he helps them. | talk
+m | Nature | high | 3 | forest sage @ Sacred grove | A man whom people call wise because he is so calm and wants nothing. | idle
+m | Animal Handling | low | 1 | snake charmer @ Market | A snake charmer who stares and hardly blinks, just like his snakes. | work
+m | Animal Handling | low | 2 | beekeeper @ Garden cottage | A beekeeper who does not mind being stung. | work
+m | Animal Handling | low | 3 | animal doctor @ Farm | An animal doctor who gets on with animals because they need no smile. | work
+m | Animal Handling | high | 1 | snake charmer @ Market | A famous snake charmer who handles deadly snakes without any fear. | work
+m | Animal Handling | high | 2 | dragon keeper @ Cave home | A great dragon keeper who treats dragons calmly, and they accept him. | work
+m | Animal Handling | high | 3 | animal doctor @ Farm | A great animal doctor who is learning how to talk to worried owners. | talk
+m | Cooking | low | 1 | food taster @ Castle | A food taster who cannot say whether he likes the food. | talk
+m | Cooking | low | 2 | butcher @ Shop | A friendly butcher whose smile makes his customers uneasy. | talk
+m | Cooking | low | 3 | butler @ Manor | A butler who serves well, never complains and never asks for anything. | walk
+m | Cooking | high | 1 | palace cook @ Castle | A great cook who enjoys no food and watches the guests to see what is good. | idle
+m | Cooking | high | 2 | cheese maker @ Farm | A master cheese maker who has all the patience that good cheese needs. | work
+m | Cooking | high | 3 | winemaker @ Temple | A famous winemaker whose wine makes everybody merry except him. | leisure
+m | Mining | low | 1 | miner @ Mining town | A miner who does not mind the dark or the hard work. | work
+m | Mining | low | 2 | sculptor @ Art studio | A sculptor who carves faces to learn how they work. | idle
+m | Mining | low | 3 | stonemason @ Graveyard | A man who makes gravestones and asks the families about grief. | talk
+m | Mining | high | 1 | stonemason @ Graveyard | A master of gravestones who works evenly and is never touched by the sadness. | work
+m | Mining | high | 2 | sculptor @ Art studio | A famous sculptor whose statues seem to feel more than he does. | idle
+m | Mining | high | 3 | gem hunter @ Cave home | A man who finds the greatest gems and does not want to keep them. | walk
+m | Smithing | low | 1 | nail and horseshoe maker @ Village | A man who makes the same nails every day and is never bored. | work
+m | Smithing | low | 2 | locksmith @ Workshop | An honest locksmith whom people do not quite trust with their doors. | idle
+m | Smithing | low | 3 | furnace mage @ Workshop | A cold man who keeps a hot furnace burning evenly. | work
+m | Smithing | high | 1 | gem cutter @ Workshop | A master gem cutter who is never nervous, even with the most precious stones. | work
+m | Smithing | high | 2 | furnace mage @ Workshop | A great furnace mage who controls wild fire because he always stays calm. | work
+m | Smithing | high | 3 | gunsmith @ Workshop | A great gunsmith who never thinks about what his guns are for. | work
+m | Crafting | low | 1 | coffin maker @ Graveyard | A coffin maker who means well but says the wrong things to mourners. | talk
+m | Crafting | low | 2 | lighthouse keeper @ Harbour | A man who keeps the lamp working and lives alone without missing anybody. | rest
+m | Crafting | low | 3 | stonemason @ Workshop | A quiet stonemason who works all day and forgets to pretend he is tired. | work
+m | Crafting | high | 1 | golem maker @ Wizard’s tower | A great golem maker who tries to build a golem that can feel. | work
+m | Crafting | high | 2 | clockmaker @ Workshop | A master clockmaker who understands clocks much better than people. | work
+m | Crafting | high | 3 | stonemason @ Graveyard | A famous maker of tombs who finds graveyards as good as any place. | walk
+m | Tailoring | low | 1 | weaver @ Workshop | A weaver who is good at slow, even work and likes no pattern best. | work
+m | Tailoring | low | 2 | tailor @ Workshop | A good tailor who stands too close when he measures people. | work
+m | Tailoring | low | 3 | housekeeper @ Manor | A housekeeper who keeps the manor tidy and startles everybody at night. | walk
+m | Tailoring | high | 1 | costume maker @ Theatre | A famous costume maker who knows all about looking like somebody else. | work
+m | Tailoring | high | 2 | tapestry weaver @ Workshop | A great weaver who spends years on one tapestry and never gets impatient. | work
+m | Tailoring | high | 3 | tailor @ Workshop | A master tailor who never flatters, so rich people trust what he says. | talk
+m | Artistry | low | 1 | artist’s model @ Art studio | A model with an empty face in which painters can see any feeling. | idle
+m | Artistry | low | 2 | sculptor @ Art studio | A sculptor who can never get the smiles on his statues right. | work
+m | Artistry | low | 3 | actor @ Theatre | An actor who is best at playing ghosts and villains. | talk
+m | Artistry | high | 1 | actor @ Theatre | A great actor who has practised other people’s feelings since childhood. | talk
+m | Artistry | high | 2 | sculptor @ Art studio | A famous sculptor of faces who does not care about his fame. | work
+m | Artistry | high | 3 | court painter @ Art studio | A court painter who paints people exactly as they are, without flattery. | work
+w | Melee | low | 1 | executioner @ Prison | A woman who does her work at the prison and sleeps well afterwards. | rest
+w | Melee | low | 2 | night watchman @ Town hall | A watchwoman who means no harm but scares people more than thieves do. | walk
+w | Melee | low | 3 | monster hunter @ Open road | A woman who hunts small monsters and does not mind getting hurt. | attack
+w | Melee | high | 1 | executioner @ Prison | A famous executioner who is gentle and polite and feels no pity. | talk
+w | Melee | high | 2 | royal champion @ Castle | A royal champion who wants no glory and fights when she is told. | idle
+w | Melee | high | 3 | monster hunter @ Village | A great monster hunter whose village is grateful but keeps its distance. | walk
+w | Ranged | low | 1 | night watchman @ Town hall | A woman who watches the sleeping town and finds it interesting. | idle
+w | Ranged | low | 2 | trapper @ Cabin in the woods | A trapper who can sit still in the cold for hours. | idle
+w | Ranged | low | 3 | gunsmith @ Workshop | A gunsmith who never flinches when she tests her guns. | attack
+w | Ranged | high | 1 | shooting champion @ Arena | A champion who never misses because her heart always stays quiet. | attack
+w | Ranged | high | 2 | gunsmith @ Workshop | A great gunsmith who understands guns easily and her customers hardly at all. | talk
+w | Ranged | high | 3 | royal huntsman @ Cabin in the woods | A royal hunter who feels no thrill in the hunt but always succeeds. | walk
+w | Magic | low | 1 | curse breaker @ Graveyard | A curse breaker who works among the graves at night without any fear. | work
+w | Magic | low | 2 | hypnotist @ Circus | A hypnotist who asks people under her spell how they feel. | talk
+w | Magic | low | 3 | fortune teller @ Circus | A fortune teller who gives good and bad news in the same flat voice. | talk
+w | Magic | high | 1 | necromancer @ Graveyard | A great necromancer who raises the dead as calmly as others bake bread. | work
+w | Magic | high | 2 | golem maker @ Laboratory | A master golem maker who teaches her golems how to act like people. | talk
+w | Magic | high | 3 | hypnotist @ Circus | A famous hypnotist who could control anybody but does not want to. | work
+w | Spirit | low | 1 | ghost keeper @ Graveyard | A woman who keeps ghosts company and listens to what they miss. | idle
+w | Spirit | low | 2 | bell ringer @ Temple | A woman who rings the bells on time every day and needs nothing else. | rest
+w | Spirit | low | 3 | fortune teller @ Circus | A fortune teller who reads faces well because she has studied them for years. | work
+w | Spirit | high | 1 | necromancer @ Graveyard | A famous necromancer who feels no different among the dead than among the living. | walk
+w | Spirit | high | 2 | ghost keeper @ Graveyard | A great ghost keeper who calms angry ghosts because nothing upsets her. | work
+w | Spirit | high | 3 | curse breaker @ Graveyard | A master curse breaker who takes on the worst curses because she fears nothing. | work
+w | Leadership | low | 1 | theatre owner @ Theatre | A theatre owner who laughs too late at every comedy. | leisure
+w | Leadership | low | 2 | night watch sergeant @ Town hall | A sergeant who never gets tired and forgets that her guards do. | work
+w | Leadership | low | 3 | mine foreman @ Mining town | A foreman who stays calm when there is danger in the mine. | work
+w | Leadership | high | 1 | theatre owner @ Theatre | A famous theatre owner who asks her actors how they show feelings. | talk
+w | Leadership | high | 2 | hospital head @ House of healing | A great hospital head who makes hard decisions without losing her calm. | work
+w | Leadership | high | 3 | judge @ Town hall | A respected judge who cannot be bribed, scared or moved to tears. | idle
+w | Negotiation | low | 1 | tax collector @ Town hall | A tax collector who stays friendly and calm however much people shout at her. | talk
+w | Negotiation | low | 2 | guild receptionist @ Town hall | A receptionist who greets everybody with a smile that is not quite right. | talk
+w | Negotiation | low | 3 | pawnbroker @ Shop | A fair pawnbroker who feels no greed and no pity. | work
+w | Negotiation | high | 1 | tax collector @ Town hall | A famous tax collector who treats rich and poor exactly alike. | walk
+w | Negotiation | high | 2 | matchmaker @ Town house | A great matchmaker who understands couples well but has never been in love. | talk
+w | Negotiation | high | 3 | antique dealer @ Shop | A great antique dealer who bargains well because she never wants anything. | work
+w | Intimidation | low | 1 | executioner @ Prison | An executioner who tries to be kind to prisoners, but her smile scares them. | talk
+w | Intimidation | low | 2 | debt collector @ Town house | A debt collector who waits quietly at the door until people pay. | idle
+w | Intimidation | low | 3 | night watch sergeant @ Town hall | A thin-voiced sergeant whom even the drunks obey at night. | walk
+w | Intimidation | high | 1 | executioner @ Prison | A famous executioner who does not mind that everybody is afraid of her. | idle
+w | Intimidation | high | 2 | tax collector @ Town hall | A quiet tax collector whom even powerful lords do not dare to refuse. | talk
+w | Intimidation | high | 3 | cult leader @ Old ruins | A cult leader whose followers think her emptiness is holy. | idle
+w | Roguery | low | 1 | rat catcher @ Harbour | A rat catcher who works alone in dark places and is fine with it. | walk
+w | Roguery | low | 2 | hypnotist @ Theatre | A stage hypnotist who learns how to look friendly to her audience. | talk
+w | Roguery | low | 3 | gambler @ Tavern | A gambler who makes a small living because nobody can read her face. | idle
+w | Roguery | high | 1 | hypnotist @ Theatre | A famous hypnotist whose crowds love to be frightened by her. | talk
+w | Roguery | high | 2 | forger @ Art studio | A master forger who has copied others all her life. | leisure
+w | Roguery | high | 3 | gambler @ Tavern | A great gambler who wins a fortune and has nothing she wants to buy. | rest
+w | Lore | low | 1 | archaeologist @ Old ruins | An archaeologist who likes no find best and studies all of them carefully. | work
+w | Lore | low | 2 | novelist @ Town house | A novelist who asks her neighbours how feelings work so she can write them. | talk
+w | Lore | low | 3 | librarian @ Library | A quiet librarian who reads love stories to find out what love is. | work
+w | Lore | high | 1 | star watcher @ Wizard’s tower | A great star watcher who is as calm and distant as the stars. | idle
+w | Lore | high | 2 | judge @ Town hall | A learned judge who knows every law but must ask what mercy is. | work
+w | Lore | high | 3 | novelist @ Town house | A famous novelist whose sad books make everybody cry except her. | work
+w | Doctor | low | 1 | nurse @ House of healing | A nurse who watches over the sick all night, which worries some of them. | idle
+w | Doctor | low | 2 | doctor @ House of healing | A doctor who is never disgusted and tells people the plain truth. | talk
+w | Doctor | low | 3 | herbalist @ Swamp hut | A herbalist who lives quietly in the swamp and helps whoever comes. | work
+w | Doctor | high | 1 | surgeon @ House of healing | A great surgeon who finds the inside of people easier than their feelings. | work
+w | Doctor | high | 2 | doctor @ House of healing | A famous doctor who saves many lives and feels no joy about it. | rest
+w | Doctor | high | 3 | apothecary @ House of healing | A master apothecary who works without a break and never makes a mistake. | work
+w | Alchemy | low | 1 | food taster @ Castle | A food taster who eats everything calmly, while the others watch her nervously. | idle
+w | Alchemy | low | 2 | witch @ Swamp hut | A harmless witch whom people fear because she seems so strange. | walk
+w | Alchemy | low | 3 | candle maker @ Temple | A woman who makes temple candles and watches how people pray. | work
+w | Alchemy | high | 1 | witch @ Swamp hut | A powerful witch who brews whatever people wish for but has no wishes herself. | work
+w | Alchemy | high | 2 | alchemist @ Laboratory | A great alchemist who tries to make feelings in a bottle. | work
+w | Alchemy | high | 3 | perfume maker @ Laboratory | A master perfume maker who works by careful notes and not by feeling. | work
+w | Athletics | low | 1 | artist’s model @ Art studio | A model who never moves or gets tired, which the artists find useful and odd. | idle
+w | Athletics | low | 2 | gravekeeper @ Graveyard | A gravekeeper who likes nothing and dislikes nothing about her quiet work. | walk
+w | Athletics | low | 3 | acrobat @ Circus | An acrobat who does her tricks well but forgets to smile. | work
+w | Athletics | high | 1 | acrobat @ Circus | A famous acrobat who does the most dangerous tricks without a faster heartbeat. | work
+w | Athletics | high | 2 | dancer @ Theatre | A great dancer whose steps are perfect and whose face stays empty. | work
+w | Athletics | high | 3 | pearl diver @ Fishing village | A great pearl diver who feels no panic when her air runs low. | rest
+w | Survival | low | 1 | hermit @ Cave home | A woman who lives alone in a cave and still practises her smile. | leisure
+w | Survival | low | 2 | trapper @ Cabin in the woods | A trapper who needs very little and leads a simple life in the woods. | rest
+w | Survival | low | 3 | ferryman @ Village | A quiet ferrywoman whose passengers are glad to reach the other side. | idle
+w | Survival | high | 1 | wanderer @ Open road | A woman who walks the whole world and misses no place she leaves. | walk
+w | Survival | high | 2 | gem hunter @ Cave home | A great gem hunter who goes into deep caves where others are too scared to go. | walk
+w | Survival | high | 3 | dragon keeper @ Beast yard | A dragon keeper who has been burned many times and does not mind. | idle
+w | Nature | low | 1 | mushroom grower @ Cave home | A mushroom grower whose life is dark, quiet and always the same. | work
+w | Nature | low | 2 | gardener @ Garden cottage | A gardener who grows pretty flowers and asks people why they like them. | work
+w | Nature | low | 3 | potion maker @ Laboratory | A potion maker who sells calming potions and has never needed one. | work
+w | Nature | high | 1 | potion maker @ Swamp hut | A famous potion maker who tests her strongest potions on herself without worry. | rest
+w | Nature | high | 2 | rare flower breeder @ Garden cottage | A great flower breeder who can wait years for one flower to open. | idle
+w | Nature | high | 3 | druid @ Sacred grove | A great druid who feels as calm as the trees around her. | idle
+w | Animal Handling | low | 1 | snake charmer @ Circus | A snake charmer who makes the audience more nervous than her snakes do. | work
+w | Animal Handling | low | 2 | pigeon keeper @ Town house | A woman who keeps pigeons and takes good care of them without loving them. | work
+w | Animal Handling | low | 3 | shepherd @ Ranch | A shepherd who stands quietly with her sheep all day and is never bored. | idle
+w | Animal Handling | high | 1 | snake charmer @ Circus | A famous snake charmer who learned to move by copying her snakes. | work
+w | Animal Handling | high | 2 | falconer @ Beast yard | A great falconer whose birds trust her because she is always the same. | work
+w | Animal Handling | high | 3 | griffin keeper @ Beast yard | A griffin keeper who stays calm with proud, dangerous animals. | work
+w | Cooking | low | 1 | food taster @ Castle | A food taster who does her duty every meal and thinks nothing of the danger. | walk
+w | Cooking | low | 2 | maid @ Castle | A hard-working maid who is so quiet that she keeps startling people. | idle
+w | Cooking | low | 3 | frog catcher @ Swamp hut | A frog catcher who stands still in the mud for hours without complaint. | idle
+w | Cooking | high | 1 | cake maker @ Bakery | A famous cake maker who watches happy people eat to learn about joy. | work
+w | Cooking | high | 2 | winemaker @ Temple | A master winemaker who lives simply at a temple and never wants a drink. | walk
+w | Cooking | high | 3 | baker @ Bakery | A great baker who gets up in the night without ever feeling tired. | work
+w | Mining | low | 1 | sculptor @ Art studio | A sculptor who makes good statues, but they all have empty faces. | idle
+w | Mining | low | 2 | archaeologist @ Old ruins | An archaeologist who digs calmly in tombs that others say are cursed. | work
+w | Mining | low | 3 | quarry worker @ Mining town | A quarry worker who works steadily and copies how the others complain. | work
+w | Mining | high | 1 | sculptor @ Art studio | A great sculptor who studies people very closely, which makes them uncomfortable. | talk
+w | Mining | high | 2 | stonemason @ Graveyard | A famous stonemason who makes beautiful graves for people she cannot mourn. | work
+w | Mining | high | 3 | gem cutter @ Workshop | A master gem cutter who sees only stones where others see treasure. | idle
+w | Smithing | low | 1 | enchanter @ Wizard’s tower | An enchanter who makes lucky charms and has no wishes of her own. | work
+w | Smithing | low | 2 | nail and horseshoe maker @ Village | A village smith who does simple work well and is slowly accepted by her neighbours. | talk
+w | Smithing | low | 3 | furnace mage @ Workshop | A furnace mage who hardly notices when she burns herself. | work
+w | Smithing | high | 1 | gem cutter @ Workshop | A great gem cutter with steady hands and endless patience. | work
+w | Smithing | high | 2 | enchanter @ Wizard’s tower | A master enchanter who can put courage into a sword but never feels it. | work
+w | Smithing | high | 3 | weaponsmith @ Workshop | A famous weaponsmith who wishes nobody harm and makes deadly blades. | work
+w | Crafting | low | 1 | coffin maker @ Workshop | A coffin maker who does careful work and is not troubled by death. | work
+w | Crafting | low | 2 | puppeteer @ Theatre | A puppeteer whose puppets seem more alive than she does. | talk
+w | Crafting | low | 3 | candle maker @ Workshop | A candle maker who leads a quiet life and does the same thing daily. | rest
+w | Crafting | high | 1 | golem maker @ Laboratory | A great golem maker who prefers nobody, but golems do not mind her staring. | idle
+w | Crafting | high | 2 | toymaker @ Workshop | A famous toymaker whose dolls are beautiful and a little creepy. | work
+w | Crafting | high | 3 | stonemason @ Graveyard | A master stonemason who tries to learn the right face for funerals. | idle
+w | Tailoring | low | 1 | maid @ Castle | A maid who does every task she is given and never minds which. | work
+w | Tailoring | low | 2 | weaver @ Workshop | A weaver who sits at her loom all day and thinks of nothing. | work
+w | Tailoring | low | 3 | tailor @ Workshop | A tailor who tells her customers honestly how they look, without meaning harm. | talk
+w | Tailoring | high | 1 | costume maker @ Theatre | A great costume maker who studies how clothes help actors show feelings. | work
+w | Tailoring | high | 2 | weaver @ Workshop | A master weaver whose cloth is perfect and who takes no pride in it. | work
+w | Tailoring | high | 3 | tapestry weaver @ Castle | A famous weaver who makes tapestries of great battles without finding them exciting. | work
+w | Artistry | low | 1 | actor @ Theatre | An actor who copies feelings on stage and never gets them quite right. | talk
+w | Artistry | low | 2 | artist’s model @ Art studio | A model who does not mind being stared at and stares back. | idle
+w | Artistry | low | 3 | painter @ Art studio | A painter who paints people’s faces to understand what they feel. | work
+w | Artistry | high | 1 | actor @ Theatre | A famous actor who feels no stage fright and no joy at the applause. | idle
+w | Artistry | high | 2 | painter @ Art studio | A great painter whose empty, quiet pictures move people deeply. | work
+w | Artistry | high | 3 | tattooist @ Art studio | A famous tattooist with a steady hand who asks people how the pain feels. | work

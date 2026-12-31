@@ -1,0 +1,126 @@
+w | Melee | low | 1 | bouncer @ Tavern | A stylish woman who guards a tavern door and makes friends with everyone in line. | talk
+w | Melee | low | 2 | pirate @ Ship | A fun-loving woman who became a pirate because it looked like a good time. | celebrate
+w | Melee | low | 3 | masked avenger @ Town house | A bold woman who protects her neighbours at night and loves wearing the costume. | attack
+w | Melee | high | 1 | arena champion @ Arena | A famous champion who always looks perfect when she wins. | celebrate
+w | Melee | high | 2 | arena trainer @ Arena | A breezy woman who trains great fighters and tells them honestly what is wrong. | talk
+w | Melee | high | 3 | pirate @ Ship | A feared pirate who still hates what the sea does to her hair. | attack
+w | Ranged | low | 1 | trick archer @ Circus | A lively woman who enjoys showing off her shooting in pretty costumes. | attack
+w | Ranged | low | 2 | gunsmith @ Workshop | A fashionable woman who makes guns that look as good as they shoot. | work
+w | Ranged | low | 3 | caravan guard @ Caravan | A chatty woman who guards a caravan and gets bored on the quiet days. | walk
+w | Ranged | high | 1 | shooting champion @ Arena | A shooting champion who wins everything without ever ruining her nails. | celebrate
+w | Ranged | high | 2 | trick archer @ Circus | A famous trick archer who loves having all eyes on her. | attack
+w | Ranged | high | 3 | bowyer @ Workshop | A great bow maker who becomes friends with every serious archer who visits. | talk
+w | Magic | low | 1 | fortune teller @ Market | A cheerful fortune teller who tells people honestly what she sees. | talk
+w | Magic | low | 2 | enchanter @ Workshop | A stylish woman who puts small beauty spells on combs and mirrors. | work
+w | Magic | low | 3 | stage magician @ Theatre | A bold woman who does magic on a small stage because it is fun. | work
+w | Magic | high | 1 | enchanter @ Workshop | A famous enchanter whose magic clothes are wanted by everyone with good taste. | work
+w | Magic | high | 2 | stage magician @ Theatre | A star magician who gets bored quickly and always needs a new show. | celebrate
+w | Magic | high | 3 | magic teacher @ Wizard’s tower | A breezy woman who teaches magic and gets on well with the grumpy old wizards. | talk
+w | Spirit | low | 1 | fortune teller @ Market | A friendly woman who tells fortunes and cheers up people who are worried. | talk
+w | Spirit | low | 2 | shaman @ Nomad camp | A stylish shaman who stays pretty and cheerful even in a dusty camp. | idle
+w | Spirit | low | 3 | curse breaker @ Town house | A breezy woman who breaks curses and never judges the people who have them. | work
+w | Spirit | high | 1 | necromancer @ Graveyard | A cheerful necromancer who makes friends with the dead and tidies up their looks. | talk
+w | Spirit | high | 2 | curse breaker @ Town house | A famous curse breaker who stays relaxed when everyone else is afraid. | work
+w | Spirit | high | 3 | shaman @ Nomad camp | A great shaman who talks to old spirits as if they were her best friends. | talk
+w | Leadership | low | 1 | theatre owner @ Theatre | A lively woman who runs a small theatre and cares most about the costumes. | work
+w | Leadership | low | 2 | ringmaster @ Circus | A bold woman who leads a small circus and loves the noise and colour. | celebrate
+w | Leadership | low | 3 | caravan leader @ Caravan | A sociable woman who leads a caravan and keeps everyone in a good mood. | walk
+w | Leadership | high | 1 | theatre owner @ Theatre | The owner of a famous theatre who tells every actor the honest truth. | work
+w | Leadership | high | 2 | feast master @ Manor | A woman who loves fun and plans the best parties in the land. | work
+w | Leadership | high | 3 | guild master @ Town hall | A powerful guild master who finds meetings boring but likes the people. | rest
+w | Negotiation | low | 1 | shopkeeper @ Shop | A friendly shopkeeper who only sells people what really looks good on them. | work
+w | Negotiation | low | 2 | matchmaker @ Town house | A warm matchmaker who gives shy people new confidence before they meet someone. | talk
+w | Negotiation | low | 3 | barkeep @ Tavern | A chatty barkeep who likes the grumpy guests best. | talk
+w | Negotiation | high | 1 | dressmaker to the rich @ Shop | A bold dressmaker who tells rich ladies the truth about their clothes. | talk
+w | Negotiation | high | 2 | matchmaker @ Town house | A famous matchmaker who finds love even for the most difficult people. | work
+w | Negotiation | high | 3 | auctioneer @ Market | A well-known auctioneer who makes buying expensive things fun. | work
+w | Intimidation | low | 1 | bouncer @ Tavern | A pretty bouncer whom nobody takes seriously until she gets angry. | angry
+w | Intimidation | low | 2 | auctioneer @ Market | A loud, breezy auctioneer who does not let anyone waste her time. | work
+w | Intimidation | low | 3 | arena announcer @ Arena | A bold woman who announces the fights and says what she thinks of the outfits. | talk
+w | Intimidation | high | 1 | auctioneer @ Market | A great auctioneer who is so sure of herself that nobody argues with her. | idle
+w | Intimidation | high | 2 | pirate @ Ship | A famous pirate who scares whole crews and looks beautiful doing it. | angry
+w | Intimidation | high | 3 | arena trainer @ Arena | A top trainer who is strict in practice and everybody’s friend afterwards. | angry
+w | Roguery | low | 1 | fortune teller @ Market | A fake fortune teller who really just gives people good, honest advice. | talk
+w | Roguery | low | 2 | card dealer @ Tavern | A stylish card dealer with quick hands who enjoys the late nights. | work
+w | Roguery | low | 3 | fence @ Market | A breezy woman who sells stolen jewellery and wants to keep the best pieces. | idle
+w | Roguery | high | 1 | stage magician @ Theatre | A famous magician with quick, beautiful hands that everyone watches. | work
+w | Roguery | high | 2 | gem hunter @ Mining town | A clever gem hunter who loves sparkling things and always finds the best ones. | celebrate
+w | Roguery | high | 3 | spy @ Tavern | A master spy who learns everything because people love talking to her. | talk
+w | Lore | low | 1 | bookseller @ Shop | A fashionable bookseller who reads more than people expect. | leisure
+w | Lore | low | 2 | letter writer @ Market | A chatty woman who writes letters for people and helps them say things plainly. | work
+w | Lore | low | 3 | language teacher @ Town house | A relaxed language teacher who makes her pupils talk instead of study. | talk
+w | Lore | high | 1 | antique dealer @ Shop | A leading antique dealer who loves the fashion and jewellery of old times. | idle
+w | Lore | high | 2 | lawyer @ Town hall | A brilliant lawyer who dresses beautifully and never judges the people she defends. | talk
+w | Lore | high | 3 | novelist @ Town house | A famous novelist who writes fun love stories and enjoys being famous. | work
+w | Doctor | low | 1 | masseur @ Hot spring | A friendly woman who gives massages and chats the whole time. | work
+w | Doctor | low | 2 | apothecary @ Shop | A stylish apothecary who sells medicine and good advice for skin and hair. | work
+w | Doctor | low | 3 | bath keeper @ Hot spring | A happy bath keeper who believes everyone should take time to feel good. | rest
+w | Doctor | high | 1 | masseur @ Hot spring | A famous masseur who can make even the grumpiest guests relax. | work
+w | Doctor | high | 2 | apothecary @ Shop | A great apothecary whose creams and medicines are the best anywhere. | work
+w | Doctor | high | 3 | nurse @ House of healing | An excellent nurse who helps sick people feel like themselves by making them look nice. | talk
+w | Alchemy | low | 1 | perfume maker @ Shop | A cheerful woman who makes nice perfumes that ordinary people can afford. | work
+w | Alchemy | low | 2 | potion maker @ Laboratory | A woman who makes potions for shiny hair and tries them all herself. | work
+w | Alchemy | low | 3 | candle maker @ Workshop | A woman who makes pretty scented candles and enjoys the calm more than she expected. | rest
+w | Alchemy | high | 1 | perfume maker @ Shop | A world-famous perfume maker who finds the right scent for each person. | work
+w | Alchemy | high | 2 | potion maker @ Laboratory | A top potion maker who gets bored easily and keeps inventing new potions. | work
+w | Alchemy | high | 3 | firework maker @ Laboratory | A great firework maker who loves everything bright, loud and pretty. | celebrate
+w | Athletics | low | 1 | dancer @ Theatre | A happy dancer who loves the music, the costumes and the other dancers. | work
+w | Athletics | low | 2 | surfer @ Fishing village | A carefree woman who spends her days at the beach and loves it. | leisure
+w | Athletics | low | 3 | artist’s model @ Art studio | A beautiful model who enjoys being painted but finds standing still boring. | idle
+w | Athletics | high | 1 | dancer @ Theatre | A star dancer who works much harder than she lets people see. | work
+w | Athletics | high | 2 | surfer @ Fishing village | The best surfer in the world, who only does it because it is fun. | celebrate
+w | Athletics | high | 3 | masseur @ Hot spring | A strong masseur with a great name who takes good care of tired fighters. | talk
+w | Survival | low | 1 | guide @ Caravan | A talkative guide who makes long journeys feel short. | talk
+w | Survival | low | 2 | gem hunter @ Mining town | A woman who puts up with dirt because she loves pretty stones. | walk
+w | Survival | low | 3 | caravan leader @ Caravan | A stylish caravan leader who knows how to live well on the road. | rest
+w | Survival | high | 1 | gem hunter @ Mining town | A famous gem hunter who goes anywhere for a stone that is beautiful enough. | walk
+w | Survival | high | 2 | griffin keeper @ Beast yard | A fearless woman who looks after proud griffins and keeps their feathers beautiful. | work
+w | Survival | high | 3 | explorer @ Ship | A great explorer who gets bored at home and makes friends in every country. | walk
+w | Nature | low | 1 | flower seller @ Market | A cheerful flower seller who likes making people look and feel pretty. | talk
+w | Nature | low | 2 | coconut picker @ Fishing village | An easy-going woman who picks coconuts and enjoys the sun and the beach. | leisure
+w | Nature | low | 3 | potion maker @ Laboratory | A woman who makes simple beauty potions from plants she grows herself. | work
+w | Nature | high | 1 | rare flower breeder @ Garden cottage | A famous flower breeder who is surprised how patient she can be with plants. | work
+w | Nature | high | 2 | potion maker @ Laboratory | A great potion maker who knows every plant that is good for the skin. | idle
+w | Nature | high | 3 | falconer @ Castle | A famous falconer who loves her elegant birds and cheers up the serious castle. | work
+w | Animal Handling | low | 1 | snake charmer @ Market | A bold woman who thinks snakes are cute and wants others to agree. | work
+w | Animal Handling | low | 2 | riding teacher @ Ranch | A breezy riding teacher who makes nervous beginners feel brave. | talk
+w | Animal Handling | low | 3 | dog trainer @ Village | A friendly dog trainer who likes the grumpy dogs most of all. | work
+w | Animal Handling | high | 1 | riding teacher @ Ranch | A famous riding teacher who wants her riders to look good and have fun. | work
+w | Animal Handling | high | 2 | dog trainer @ Village | A top dog trainer who keeps her dogs well behaved and beautifully brushed. | work
+w | Animal Handling | high | 3 | snake charmer @ Market | A world-famous snake charmer who enjoys the crowd as much as the snakes. | celebrate
+w | Cooking | low | 1 | sweet maker @ Shop | A cheerful woman who makes cute sweets and eats quite a few herself. | work
+w | Cooking | low | 2 | noodle cook @ Market | A chatty noodle cook whose regular guests have all become her friends. | work
+w | Cooking | low | 3 | bath keeper @ Hot spring | A relaxed woman who runs a bath and gives her guests good food. | talk
+w | Cooking | high | 1 | cake maker @ Bakery | A famous cake maker who thinks a cake must look perfect too. | work
+w | Cooking | high | 2 | sweet maker @ Shop | A great sweet maker who keeps changing her sweets because she hates being bored. | work
+w | Cooking | high | 3 | innkeeper @ Tavern | A well-known innkeeper who treats every guest like a best friend. | talk
+w | Mining | low | 1 | gem hunter @ Mining town | A woman who digs for gems and wears the ones she likes best. | work
+w | Mining | low | 2 | sculptor @ Art studio | A breezy sculptor who makes stone people look their very best. | work
+w | Mining | low | 3 | gold digger @ Mining town | A cheerful gold digger who hates the mud but gets on well with the miners. | talk
+w | Mining | high | 1 | gem cutter @ Shop | A famous gem cutter who loves making a dull stone shine. | work
+w | Mining | high | 2 | gem hunter @ Mining town | One of the best gem hunters, who spends her money on having fun. | celebrate
+w | Mining | high | 3 | sculptor @ Art studio | A great sculptor who is honest with important people about how they look. | work
+w | Smithing | low | 1 | goldsmith @ Workshop | A fashionable goldsmith who makes simple, pretty rings for ordinary people. | work
+w | Smithing | low | 2 | enchanter @ Workshop | A breezy enchanter who adds a little magic to plain jewellery. | work
+w | Smithing | low | 3 | tinker @ Market | A friendly tinker who mends old pots and makes them look nice again. | talk
+w | Smithing | high | 1 | gem cutter @ Shop | A master gem cutter who tells customers honestly which stones do not suit them. | talk
+w | Smithing | high | 2 | goldsmith @ Workshop | A famous goldsmith whose bold jewellery starts new fashions. | work
+w | Smithing | high | 3 | furnace mage @ Workshop | A great furnace mage who loves her work but worries about her hair. | work
+w | Crafting | low | 1 | shoemaker @ Workshop | A shoemaker who believes that work shoes should be pretty too. | work
+w | Crafting | low | 2 | glassblower @ Workshop | A happy glassblower who likes making colourful beads and small bottles. | work
+w | Crafting | low | 3 | candle maker @ Workshop | A sociable candle maker who finds the work dull but loves her customers. | talk
+w | Crafting | high | 1 | toymaker @ Shop | A famous toymaker whose dolls have the best clothes and hair. | work
+w | Crafting | high | 2 | architect @ Town house | A bold architect who thinks grey towns need a makeover. | talk
+w | Crafting | high | 3 | golem maker @ Laboratory | A great golem maker who makes her golems pretty and treats them as friends. | work
+w | Tailoring | low | 1 | tailor @ Shop | A tailor who enjoys helping ordinary people look good. | work
+w | Tailoring | low | 2 | hat maker @ Shop | A cheerful hat maker who has fun trying on her own hats. | leisure
+w | Tailoring | low | 3 | clothes mender @ Market | A kind clothes mender who never looks down on people with old clothes. | work
+w | Tailoring | high | 1 | dressmaker to the rich @ Shop | A famous dressmaker who decides what the rich wear each year. | work
+w | Tailoring | high | 2 | costume maker @ Theatre | A great costume maker who is happiest when the clothes can be really bold. | work
+w | Tailoring | high | 3 | hat maker @ Shop | A leading hat maker who can find the right hat for even the grumpiest customer. | talk
+w | Artistry | low | 1 | tattooist @ Art studio | A chatty tattooist who keeps people calm by talking while she works. | work
+w | Artistry | low | 2 | artist’s model @ Art studio | A confident model who loves dressing up and seeing herself in paintings. | idle
+w | Artistry | low | 3 | goldsmith @ Workshop | A goldsmith who makes the kind of jewellery she would wear herself. | work
+w | Artistry | high | 1 | tattooist @ Art studio | A famous tattooist who honestly tells people when their idea is bad. | talk
+w | Artistry | high | 2 | goldsmith @ Workshop | A celebrated goldsmith who is proud that her work makes people feel beautiful. | work
+w | Artistry | high | 3 | singer @ Theatre | A star singer who loves the stage, the dresses and her fans. | celebrate

@@ -1,0 +1,252 @@
+m | Melee | low | 1 | drill sergeant @ Fighting school | A fiery man who trains beginners and believes in every one of them. | talk
+m | Melee | low | 2 | wrestling coach @ Fighting school | A passionate man who trains harder than any of his wrestlers. | work
+m | Melee | low | 3 | monster hunter @ Open road | A brave man who fights monsters for villages that cannot fight for themselves. | attack
+m | Melee | high | 1 | arena champion @ Arena | A champion who never gives up, and the crowd loves him for it. | celebrate
+m | Melee | high | 2 | wrestling coach @ Fighting school | A famous coach who takes the wrestlers nobody else believes in. | talk
+m | Melee | high | 3 | weaponsmith @ Workshop | A great fighter who puts his whole heart into making swords for others. | idle
+m | Ranged | low | 1 | monster hunter @ Open road | A fearless man who takes on any monster, however big it is. | attack
+m | Ranged | low | 2 | gunsmith @ Workshop | An impatient man who learns to do slow and careful work on guns. | idle
+m | Ranged | low | 3 | caravan guard @ Caravan | A loyal guard who has promised to bring every traveller home safely. | walk
+m | Ranged | high | 1 | arena champion @ Arena | A champion archer who loves a strong opponent more than an easy win. | celebrate
+m | Ranged | high | 2 | archery teacher @ Fighting school | A famous archer who teaches that practice matters more than talent. | talk
+m | Ranged | high | 3 | royal champion @ Arena | A proud man who shoots for his king and gives everything each time. | attack
+m | Magic | low | 1 | furnace mage @ Workshop | A fiery man who keeps the furnace burning and loves the heat. | work
+m | Magic | low | 2 | stage magician @ Circus | A magician who gives his all, even when the tent is half empty. | work
+m | Magic | low | 3 | village wizard @ Village | A village wizard who never says no when somebody needs help. | walk
+m | Magic | high | 1 | furnace mage @ Workshop | A master of fire who runs the hottest furnace in the world. | work
+m | Magic | high | 2 | magic teacher @ Wizard’s tower | A great teacher who never gives up on a slow student. | talk
+m | Magic | high | 3 | archmage @ Wizard’s tower | An archmage who got to the top by hard work, not by talent. | celebrate
+m | Spirit | low | 1 | exorcist @ Graveyard | A loud, brave man who is not afraid of any ghost. | attack
+m | Spirit | low | 2 | priest @ Temple | A passionate priest who gives people courage when they have lost it. | talk
+m | Spirit | low | 3 | pilgrim @ Open road | A determined man who keeps walking, however far the temple is. | walk
+m | Spirit | high | 1 | exorcist @ Graveyard | A famous exorcist who faces the evil spirits everyone else runs from. | work
+m | Spirit | high | 2 | high priest @ Temple | A fiery high priest who has trouble keeping quiet in his temple. | talk
+m | Spirit | high | 3 | pilgrim @ Open road | A famous pilgrim who takes the hardest roads to test his spirit. | walk
+m | Leadership | low | 1 | drill sergeant @ Fighting school | A sergeant who does every exercise together with his recruits. | work
+m | Leadership | low | 2 | dock foreman @ Harbour | A loud foreman who carries as much as his workers do. | talk
+m | Leadership | low | 3 | mine foreman @ Mining town | A foreman who keeps his miners’ spirits up in a hard job. | work
+m | Leadership | high | 1 | arena trainer @ Arena | A great trainer who suffers and cheers with his fighters. | celebrate
+m | Leadership | high | 2 | drill sergeant @ Fighting school | A famous sergeant whose recruits would follow him anywhere. | work
+m | Leadership | high | 3 | mine foreman @ Mining town | The head of a huge mine who never leaves a miner behind. | talk
+m | Negotiation | low | 1 | market trader @ Market | An honest trader who believes in his goods and shouts about them all day. | talk
+m | Negotiation | low | 2 | auctioneer @ Market | An excitable auctioneer who gets carried away by the bidding. | work
+m | Negotiation | low | 3 | lawyer @ Town hall | A lawyer who fights hard for poor people, even in hopeless cases. | talk
+m | Negotiation | high | 1 | auctioneer @ Market | A famous auctioneer whose excitement makes everybody want to bid. | celebrate
+m | Negotiation | high | 2 | guild master @ Town hall | A guild master who gives everything for his members and hardly rests. | rest
+m | Negotiation | high | 3 | lawyer @ Town hall | A great lawyer who gets angry at injustice and rarely loses. | angry
+m | Intimidation | low | 1 | drill sergeant @ Fighting school | A strict sergeant who cannot stand it when somebody gives up. | angry
+m | Intimidation | low | 2 | arena announcer @ Arena | A loud man who has found the right job for his voice. | work
+m | Intimidation | low | 3 | masked avenger @ Town house | A masked man who scares off the bullies of a small town. | attack
+m | Intimidation | high | 1 | drill sergeant @ Fighting school | A feared sergeant who is hard on recruits because he cares about them. | work
+m | Intimidation | high | 2 | arena trainer @ Arena | A demanding trainer who has to learn that fighters also need rest. | talk
+m | Intimidation | high | 3 | masked avenger @ Town house | A famous avenger whose burning anger makes criminals give themselves up. | angry
+m | Roguery | low | 1 | masked avenger @ Town house | A masked hero who is too loud to stay secret for long. | celebrate
+m | Roguery | low | 2 | gem hunter @ Mining town | A stubborn man who keeps looking for gems where others have stopped. | walk
+m | Roguery | low | 3 | treasure hunter @ Old ruins | A daring man who runs straight into old ruins and loves the danger. | work
+m | Roguery | high | 1 | masked avenger @ Town house | A famous avenger who has sworn to protect the whole city. | attack
+m | Roguery | high | 2 | pirate @ Ship | A passionate pirate who would do anything for his crew. | celebrate
+m | Roguery | high | 3 | gem hunter @ Mining town | A great gem hunter who cares more about the search than the money. | leisure
+m | Lore | low | 1 | lawyer @ Town hall | A small-town lawyer who studies all night to help his clients. | work
+m | Lore | low | 2 | treasure hunter @ Old ruins | A hopeful man who has found little treasure but keeps on digging. | walk
+m | Lore | low | 3 | language teacher @ Town house | A loud teacher who gives shy students the courage to speak. | talk
+m | Lore | high | 1 | explorer @ Ship | A famous explorer who sails wherever people say it cannot be done. | idle
+m | Lore | high | 2 | lawyer @ Town hall | A brilliant lawyer who believes with all his heart in the law. | talk
+m | Lore | high | 3 | archaeologist @ Old ruins | A great archaeologist who is moved by the people of the past. | work
+m | Doctor | low | 1 | ship’s doctor @ Ship | A ship’s doctor who keeps his crew healthy and in good spirits. | talk
+m | Doctor | low | 2 | doctor @ House of healing | A doctor who worries about every patient as if they were family. | work
+m | Doctor | low | 3 | masseur @ Hot spring | A masseur who puts all his strength into it, sometimes too much. | work
+m | Doctor | high | 1 | surgeon @ House of healing | A great surgeon who never gives a patient up for lost. | work
+m | Doctor | high | 2 | mountain rescuer @ Mountain hut | A rescuer who goes out in any storm to save people. | walk
+m | Doctor | high | 3 | doctor @ House of healing | A famous doctor who works until he drops and needs looking after himself. | rest
+m | Alchemy | low | 1 | firework maker @ Laboratory | A fiery man who loves making fireworks as loud as he is. | celebrate
+m | Alchemy | low | 2 | brewer @ Tavern | A brewer who makes strong, honest beer for hard-working people. | work
+m | Alchemy | low | 3 | candle maker @ Workshop | A fiery man who takes even small, quiet candles very seriously. | idle
+m | Alchemy | high | 1 | firework maker @ Laboratory | A master who works all year to make the greatest fireworks in the world. | work
+m | Alchemy | high | 2 | alchemist @ Laboratory | A great alchemist who fails again and again and always tries once more. | work
+m | Alchemy | high | 3 | brewer @ Tavern | A famous brewer who is happiest when the whole tavern celebrates together. | celebrate
+m | Athletics | low | 1 | wrestling coach @ Fighting school | A small-town coach who turns weak boxers and wrestlers into confident ones. | talk
+m | Athletics | low | 2 | dock worker @ Harbour | A strong man who loves an honest day of heavy work. | work
+m | Athletics | low | 3 | charcoal burner @ Cabin in the woods | A restless man who finds some peace watching over his fires. | rest
+m | Athletics | high | 1 | wrestling champion @ Arena | A champion wrestler who always gets up again when he is thrown down. | celebrate
+m | Athletics | high | 2 | wrestling coach @ Fighting school | A former champion who is prouder of his students than of himself. | idle
+m | Athletics | high | 3 | mountain rescuer @ Mountain hut | A tireless climber who keeps searching when everyone else turns back. | walk
+m | Survival | low | 1 | monster hunter @ Open road | A tough hunter who follows a monster for weeks without giving up. | walk
+m | Survival | low | 2 | mountain guide @ Mountain hut | A guide who cheers tired travellers all the way to the top. | talk
+m | Survival | low | 3 | gem hunter @ Mining town | A man who lives poorly but still believes he will find his gem. | idle
+m | Survival | high | 1 | monster hunter @ Village | A famous hunter who settles in one village and guards it with his life. | attack
+m | Survival | high | 2 | explorer @ Open road | A great explorer who can never sit still for long. | walk
+m | Survival | high | 3 | ship’s captain @ Ship | A bold captain who brings his crew through the worst storms. | talk
+m | Nature | low | 1 | rice farmer @ Farm | A hard-working man who puts his whole heart into growing rice. | work
+m | Nature | low | 2 | coconut picker @ Fishing village | A man who climbs palm trees every day as if it were a contest. | celebrate
+m | Nature | low | 3 | farmer @ Farm | An impatient man who learns that crops grow in their own time. | idle
+m | Nature | high | 1 | royal huntsman @ Castle | A royal huntsman who leads every hunt from the very front. | walk
+m | Nature | high | 2 | falconer @ Beast yard | A great falconer who admires the fighting spirit of his birds. | leisure
+m | Nature | high | 3 | tea master @ Terraced hill | A fiery man who makes tea with all his heart and grows calmer. | work
+m | Animal Handling | low | 1 | riding teacher @ Ranch | A riding teacher who gets people back in the saddle after a fall. | talk
+m | Animal Handling | low | 2 | farrier @ Ranch | A loud man who becomes gentle when he works with horses. | work
+m | Animal Handling | low | 3 | cattle breeder @ Nomad camp | A devoted man who guards his cattle day and night. | walk
+m | Animal Handling | high | 1 | racehorse trainer @ Ranch | A famous trainer who chooses horses for their heart, not their speed. | work
+m | Animal Handling | high | 2 | dragon keeper @ Beast yard | A fiery man who feels at home among dragons. | work
+m | Animal Handling | high | 3 | beast tamer @ Beast yard | A great tamer who wins over wild beasts because he never backs down. | idle
+m | Cooking | low | 1 | noodle cook @ Market | A fiery man who cooks every bowl of noodles with all his heart. | work
+m | Cooking | low | 2 | baker @ Bakery | A man with too much energy to sleep who suits a baker’s hours. | work
+m | Cooking | low | 3 | butcher @ Market | A cheerful, loud butcher who wants everybody to eat well and grow strong. | talk
+m | Cooking | high | 1 | baker @ Bakery | A famous baker who still tries to bake better bread every day. | work
+m | Cooking | high | 2 | ship’s cook @ Ship | A great cook who keeps his crew going with hot, hearty food. | celebrate
+m | Cooking | high | 3 | palace cook @ Castle | A palace cook who runs his kitchen as if it were a battle. | angry
+m | Mining | low | 1 | miner @ Mining town | A miner who digs with all his strength from morning to evening. | work
+m | Mining | low | 2 | quarry worker @ Mining town | A man who enjoys testing his strength against hard rock. | work
+m | Mining | low | 3 | sculptor @ Art studio | A sculptor whose statues are rough but full of feeling. | celebrate
+m | Mining | high | 1 | tunnel builder @ Mining town | A great tunnel builder who digs through mountains that others call impossible. | work
+m | Mining | high | 2 | mine foreman @ Mining town | A top foreman who takes the most dangerous work for himself. | talk
+m | Mining | high | 3 | sculptor @ Art studio | A famous sculptor who works himself to exhaustion on every statue. | rest
+m | Smithing | low | 1 | furnace mage @ Workshop | A man who works beside a roaring fire and could not be happier. | work
+m | Smithing | low | 2 | blacksmith @ Workshop | An honest smith who gives his best even for a simple nail. | work
+m | Smithing | low | 3 | weaponsmith @ Workshop | A weaponsmith who wants his swords to keep young fighters alive. | idle
+m | Smithing | high | 1 | furnace mage @ Workshop | A master who melts metals that nobody else can melt. | work
+m | Smithing | high | 2 | weaponsmith @ Workshop | A famous weaponsmith who has vowed to make the best sword ever. | work
+m | Smithing | high | 3 | blacksmith @ Workshop | A great smith who loves passing his craft on to eager apprentices. | talk
+m | Crafting | low | 1 | glassblower @ Workshop | A forceful man who has to learn a light touch with glass. | work
+m | Crafting | low | 2 | boat builder @ Harbour | A boat builder who promises every fisher a boat they can trust. | work
+m | Crafting | low | 3 | stonemason @ Workshop | A steady worker who likes building walls that will never fall. | rest
+m | Crafting | high | 1 | tunnel builder @ Mining town | A great tunnel builder who is proud of joining towns together. | celebrate
+m | Crafting | high | 2 | inventor @ Laboratory | A famous inventor who gets more eager with every failed try. | work
+m | Crafting | high | 3 | stonemason @ Workshop | A master mason who gives years of his life to one great building. | work
+m | Tailoring | low | 1 | flag and sail maker @ Harbour | A passionate man who sews flags that people can be proud of. | work
+m | Tailoring | low | 2 | shoemaker @ Workshop | A shoemaker who makes strong shoes for people with a long way to go. | work
+m | Tailoring | low | 3 | tailor @ Workshop | A restless man who finds sitting still with a needle very hard. | angry
+m | Tailoring | high | 1 | flag and sail maker @ Harbour | A master whose sails carry famous ships through any storm. | idle
+m | Tailoring | high | 2 | costume maker @ Theatre | A great costume maker who gets as excited as the actors. | celebrate
+m | Tailoring | high | 3 | tailor @ Workshop | A famous tailor whose clothes make people feel brave. | work
+m | Artistry | low | 1 | arena announcer @ Arena | An announcer who cheers hardest for the fighter who is losing. | talk
+m | Artistry | low | 2 | actor @ Theatre | An actor who shouts all his lines but means every word. | work
+m | Artistry | low | 3 | sculptor @ Art studio | A sculptor who sells little but would never think of quitting. | work
+m | Artistry | high | 1 | opera singer @ Theatre | A great singer whose powerful voice fills the biggest theatre. | work
+m | Artistry | high | 2 | sculptor @ Art studio | A famous sculptor who makes statues of ordinary people who never gave up. | work
+m | Artistry | high | 3 | dancer @ Theatre | A great dancer who dances every night as if it were his last. | work
+w | Melee | low | 1 | drill sergeant @ Fighting school | A fiery woman who teaches beginners to get up after every fall. | talk
+w | Melee | low | 2 | wrestling coach @ Fighting school | A coach who loves wrestling and wants everybody else to love it too. | work
+w | Melee | low | 3 | masked avenger @ Town house | A brave woman who puts on a mask to defend her neighbours. | attack
+w | Melee | high | 1 | arena champion @ Arena | A champion who fights her hardest against everyone, strong or weak. | attack
+w | Melee | high | 2 | drill sergeant @ Fighting school | A famous sergeant who asks a lot and gives even more. | work
+w | Melee | high | 3 | royal champion @ Arena | A royal champion who has sworn never to let her queen down. | celebrate
+w | Ranged | low | 1 | monster hunter @ Village | A hunter who protects a small village and is loved for it. | idle
+w | Ranged | low | 2 | gunsmith @ Workshop | A gunsmith who loves the noise and fire of testing her guns. | attack
+w | Ranged | low | 3 | trick archer @ Circus | A trick archer who treats every small show like a great battle. | work
+w | Ranged | high | 1 | arena champion @ Arena | A champion archer who practises longer than anyone else in the arena. | work
+w | Ranged | high | 2 | monster hunter @ Open road | A famous hunter who goes after the monsters nobody else dares to face. | attack
+w | Ranged | high | 3 | archery teacher @ Fighting school | A great archer who has to learn patience with her students. | talk
+w | Magic | low | 1 | furnace mage @ Workshop | A fiery woman who is proud to keep a small workshop’s fire alive. | work
+w | Magic | low | 2 | stage magician @ Circus | A magician whose tricks often fail, but she never stops trying. | work
+w | Magic | low | 3 | curse breaker @ Graveyard | A stubborn woman who fights a curse until it finally breaks. | attack
+w | Magic | high | 1 | furnace mage @ Workshop | A great fire mage who works too long and forgets to rest. | rest
+w | Magic | high | 2 | stage magician @ Circus | A famous magician who fills the whole tent with fire and excitement. | celebrate
+w | Magic | high | 3 | archmage @ Wizard’s tower | A passionate archmage who brings new life to a quiet old tower. | talk
+w | Spirit | low | 1 | exorcist @ Graveyard | An exorcist who drives out ghosts with courage and a loud voice. | work
+w | Spirit | low | 2 | bell ringer @ Temple | A woman who rings the temple bell with all her strength. | celebrate
+w | Spirit | low | 3 | shaman @ Nomad camp | A shaman who prays and dances all night for her people. | work
+w | Spirit | high | 1 | exorcist @ Graveyard | A great exorcist who fights fiercely for every haunted person. | attack
+w | Spirit | high | 2 | shaman @ Nomad camp | A famous shaman who gives her people hope in hard times. | talk
+w | Spirit | high | 3 | cult leader @ Old ruins | A passionate woman whose followers believe, like her, that willpower can do anything. | talk
+w | Leadership | low | 1 | drill sergeant @ Fighting school | A sergeant who turns a group of strangers into a real team. | work
+w | Leadership | low | 2 | mine foreman @ Mining town | A forewoman who is always the first one down the mine. | walk
+w | Leadership | low | 3 | ringmaster @ Circus | A ringmaster who keeps a small, poor circus going by sheer will. | talk
+w | Leadership | high | 1 | drill sergeant @ Fighting school | A famous sergeant who is moved to tears when her recruits graduate. | celebrate
+w | Leadership | high | 2 | arena trainer @ Arena | A great trainer who makes champions out of fighters with heart. | work
+w | Leadership | high | 3 | ship’s captain @ Ship | A daring captain whose crew trusts her in any storm. | work
+w | Negotiation | low | 1 | auctioneer @ Market | A loud auctioneer who sells even old junk with great passion. | work
+w | Negotiation | low | 2 | market trader @ Market | A trader who is bad at tricks and does well by being honest. | talk
+w | Negotiation | low | 3 | barkeep @ Tavern | A barkeep who cheers up guests who have had a bad day. | talk
+w | Negotiation | high | 1 | lawyer @ Town hall | A great lawyer who takes the cases that everyone else calls lost. | talk
+w | Negotiation | high | 2 | mine owner @ Mining town | A rich mine owner who still wants to work beside her miners. | walk
+w | Negotiation | high | 3 | guild master @ Town hall | A guild master who fights loudly for fair pay for her people. | angry
+w | Intimidation | low | 1 | drill sergeant @ Castle | A loud sergeant who wakes up a lazy castle guard. | angry
+w | Intimidation | low | 2 | mine foreman @ Mining town | A strict forewoman who shouts because she wants everybody to come home safe. | talk
+w | Intimidation | low | 3 | masked avenger @ Town house | A masked woman who scares thieves away with her shouting. | angry
+w | Intimidation | high | 1 | drill sergeant @ Fighting school | A feared sergeant who trains the toughest soldiers in the land. | work
+w | Intimidation | high | 2 | arena trainer @ Arena | A fierce trainer who gets angry at talented fighters who do not try. | angry
+w | Intimidation | high | 3 | mine foreman @ Mining town | A powerful forewoman who stands up to anyone for her miners. | idle
+w | Roguery | low | 1 | pirate @ Ship | A pirate who is in it for the adventure, not the gold. | celebrate
+w | Roguery | low | 2 | masked avenger @ Town house | A masked avenger who hates sneaking and prefers an open fight. | attack
+w | Roguery | low | 3 | gem hunter @ Mining town | A gem hunter who is sure every morning that today is the day. | walk
+w | Roguery | high | 1 | masked avenger @ Town house | A famous avenger who gives ordinary people the courage to resist. | celebrate
+w | Roguery | high | 2 | treasure hunter @ Old ruins | A great treasure hunter who goes into ruins no one else dares enter. | work
+w | Roguery | high | 3 | pirate @ Ship | A famous pirate who always keeps her word, even to her enemies. | talk
+w | Lore | low | 1 | lawyer @ Town hall | A lawyer who is too loud for court but means well. | angry
+w | Lore | low | 2 | treasure hunter @ Old ruins | A treasure hunter who works hard and enjoys every small find. | celebrate
+w | Lore | low | 3 | storyteller @ Tavern | A storyteller who gets swept up in her own tales of heroes. | work
+w | Lore | high | 1 | explorer @ Ship | A great explorer who has vowed to see the end of the world. | idle
+w | Lore | high | 2 | lawyer @ Town hall | A famous lawyer who works through the night for the innocent. | work
+w | Lore | high | 3 | treasure hunter @ Old ruins | A famous treasure hunter who spends her life looking for one lost city. | walk
+w | Doctor | low | 1 | doctor @ House of healing | A doctor who gives her patients the will to get well. | talk
+w | Doctor | low | 2 | ship’s doctor @ Ship | A ship’s doctor who stays on her feet however rough the sea is. | work
+w | Doctor | low | 3 | nurse @ House of healing | A devoted nurse who has to learn to be quiet around the sick. | walk
+w | Doctor | high | 1 | mountain rescuer @ Mountain hut | A famous rescuer who has promised to leave nobody on the mountain. | walk
+w | Doctor | high | 2 | surgeon @ House of healing | A fiery woman who becomes completely calm when she operates. | work
+w | Doctor | high | 3 | nurse @ House of healing | A great nurse who stays with the worst cases day and night. | rest
+w | Alchemy | low | 1 | firework maker @ Laboratory | A firework maker who lives for the moment when the sky lights up. | celebrate
+w | Alchemy | low | 2 | brewer @ Tavern | A brewer who works hard all day and drinks happily with her guests. | leisure
+w | Alchemy | low | 3 | potion maker @ Laboratory | A potion maker who makes strong potions for tired people. | work
+w | Alchemy | high | 1 | firework maker @ Laboratory | A world-famous firework maker who always wants the next one to be bigger. | work
+w | Alchemy | high | 2 | potion maker @ Laboratory | A great potion maker who tests everything on herself without fear. | work
+w | Alchemy | high | 3 | apothecary @ House of healing | A great apothecary who refuses to believe that any illness has no cure. | work
+w | Athletics | low | 1 | wrestling coach @ Fighting school | A coach who teaches that losing is no shame but quitting is. | talk
+w | Athletics | low | 2 | dock worker @ Harbour | A strong woman who carries the heaviest loads and is proud of it. | work
+w | Athletics | low | 3 | dancer @ Theatre | A dancer with little grace but more energy than anyone on stage. | work
+w | Athletics | high | 1 | wrestling champion @ Arena | A champion wrestler who respects every opponent and holds nothing back. | celebrate
+w | Athletics | high | 2 | wrestling coach @ Fighting school | A great coach who still gets into the ring with her students. | work
+w | Athletics | high | 3 | dancer @ Theatre | A famous dancer who trains until she can hardly stand. | rest
+w | Survival | low | 1 | monster hunter @ Open road | A hunter who lives a hard life on the road and loves it. | rest
+w | Survival | low | 2 | fisher @ Fishing village | A fiery woman who finds waiting for fish harder than any fight. | angry
+w | Survival | low | 3 | treasure hunter @ Old ruins | A treasure hunter who has been trapped many times and always gets out. | idle
+w | Survival | high | 1 | ship’s captain @ Ship | A great captain who sails on when other ships stay in harbour. | talk
+w | Survival | high | 2 | monster hunter @ Open road | A famous hunter who will not rest while a village is in danger. | walk
+w | Survival | high | 3 | dragon keeper @ Beast yard | A dragon keeper who won her dragons’ respect by never running away. | idle
+w | Nature | low | 1 | rice farmer @ Farm | A rice farmer who works in the mud all day and sleeps well. | rest
+w | Nature | low | 2 | farmer @ Farm | A farmer who loses a harvest and starts again with all her heart. | work
+w | Nature | low | 3 | falconer @ Beast yard | A loud woman who learns to be quiet for the sake of her falcon. | idle
+w | Nature | high | 1 | royal huntsman @ Castle | A royal huntress who loves the chase more than life at court. | attack
+w | Nature | high | 2 | falconer @ Beast yard | A famous falconer who is as proud and fierce as her birds. | work
+w | Nature | high | 3 | winemaker @ Terraced hill | A great winemaker who puts a whole year of passion into her wine. | work
+w | Animal Handling | low | 1 | coach driver @ Post station | A coach driver who has promised to arrive on time in any weather. | talk
+w | Animal Handling | low | 2 | horse breeder @ Ranch | A horse breeder who loves her horses with her whole heart. | work
+w | Animal Handling | low | 3 | farrier @ Post station | A farrier who works hard so that the riders can keep going. | work
+w | Animal Handling | high | 1 | racehorse trainer @ Ranch | A famous trainer who shouts herself hoarse at every race. | celebrate
+w | Animal Handling | high | 2 | riding teacher @ Ranch | A great riding teacher who helps frightened riders find their courage. | talk
+w | Animal Handling | high | 3 | beast tamer @ Circus | A famous tamer who thrills the crowd with her courage. | work
+w | Cooking | low | 1 | noodle cook @ Market | A noodle cook who wants every customer to leave full and strong. | work
+w | Cooking | low | 2 | ship’s cook @ Ship | A ship’s cook who has a hot meal ready even in a storm. | work
+w | Cooking | low | 3 | baker @ Bakery | A baker who kneads her dough with all her might. | work
+w | Cooking | high | 1 | ship’s cook @ Ship | A famous cook who chose life with a ship’s crew over a palace. | leisure
+w | Cooking | high | 2 | feast master @ Castle | A feast master who throws herself into every feast as if into battle. | talk
+w | Cooking | high | 3 | baker @ Bakery | A great baker who is up before everyone and loves her hot ovens. | work
+w | Mining | low | 1 | mine foreman @ Mining town | A forewoman who digs harder than anybody on her team. | work
+w | Mining | low | 2 | miner @ Mining town | A miner who keeps the others going when they are tired. | talk
+w | Mining | low | 3 | gold digger @ Mining town | A gold digger who finds very little but never loses hope. | work
+w | Mining | high | 1 | tunnel builder @ Mining town | A great tunnel builder who does not stop until she reaches daylight. | work
+w | Mining | high | 2 | sculptor @ Art studio | A famous sculptor who attacks huge blocks of stone with joy. | attack
+w | Mining | high | 3 | treasure hunter @ Old ruins | A great treasure hunter who digs deeper than anyone before her. | work
+w | Smithing | low | 1 | furnace mage @ Workshop | A furnace mage who is as hot-tempered as her fire. | angry
+w | Smithing | low | 2 | blacksmith @ Workshop | A blacksmith who loves the hammering, the heat and the hard work. | work
+w | Smithing | low | 3 | weaponsmith @ Castle | A weaponsmith who feels responsible for every guard who carries her swords. | idle
+w | Smithing | high | 1 | furnace mage @ Workshop | A great furnace mage who has sworn never to let her fire go out. | work
+w | Smithing | high | 2 | royal swordsmith @ Castle | A royal swordsmith who puts her whole soul into each blade. | work
+w | Smithing | high | 3 | bell founder @ Workshop | A famous bell founder who wants her bells to stir people’s hearts. | celebrate
+w | Crafting | low | 1 | glassblower @ Workshop | A glassblower who breaks a lot of glass and always starts over. | work
+w | Crafting | low | 2 | builder @ Village | A builder who is happy to give people a solid home. | work
+w | Crafting | low | 3 | kettle maker @ Workshop | A woman who takes simple kettles as seriously as armour. | work
+w | Crafting | high | 1 | tunnel builder @ Mining town | A famous tunnel builder who puts the safety of her workers first. | talk
+w | Crafting | high | 2 | inventor @ Laboratory | A great inventor who is too excited about her ideas to sleep. | work
+w | Crafting | high | 3 | bowyer @ Workshop | A master bowyer who had to learn that good bows take time. | idle
+w | Tailoring | low | 1 | flag and sail maker @ Harbour | A sail maker who sews tough sails for the sailors in her harbour. | work
+w | Tailoring | low | 2 | shoemaker @ Workshop | A shoemaker who gives her best for every pair, however cheap. | work
+w | Tailoring | low | 3 | maid @ Castle | A maid who cleans and mends with a burning passion. | talk
+w | Tailoring | high | 1 | flag and sail maker @ Harbour | A famous flag maker whose flags give soldiers and sailors courage. | celebrate
+w | Tailoring | high | 2 | costume maker @ Theatre | A great costume maker who works all night before every opening. | rest
+w | Tailoring | high | 3 | flying carpet weaver @ Caravan | A great carpet weaver who loves flying her carpets as fast as possible. | leisure
+w | Artistry | low | 1 | singer @ Theatre | A singer who is not the best but sings straight from the heart. | work
+w | Artistry | low | 2 | dancer @ Theatre | A dancer in a small theatre who practises harder than all the others. | work
+w | Artistry | low | 3 | arena announcer @ Arena | An announcer who gets so excited that she loses her voice. | celebrate
+w | Artistry | high | 1 | opera singer @ Theatre | A famous opera singer who moves the whole audience to tears. | work
+w | Artistry | high | 2 | actor @ Theatre | A great actress who plays heroes and believes in every one of them. | work
+w | Artistry | high | 3 | dancer @ Theatre | A world-famous dancer whose fiery dancing leaves nobody cold. | celebrate

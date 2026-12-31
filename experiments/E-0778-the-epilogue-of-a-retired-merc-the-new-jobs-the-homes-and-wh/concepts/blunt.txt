@@ -1,0 +1,252 @@
+m | Melee | low | 1 | sword teacher @ Fighting school | A blunt man who tells his pupils exactly what they are doing wrong. | attack
+m | Melee | low | 2 | bouncer @ Tavern | A direct man who tells drunk people to go home, and means no harm. | talk
+m | Melee | low | 3 | weaponsmith @ Workshop | A plain man who makes plain swords that do their job. | idle
+m | Melee | high | 1 | arena trainer @ Arena | A famous trainer who tells fighters the truth, so that they stay alive. | talk
+m | Melee | high | 2 | weaponsmith @ Workshop | A great weaponsmith who refuses to make swords that are only pretty. | attack
+m | Melee | high | 3 | wrestling coach @ Fighting school | A top coach who never understands why his wrestlers cry after his advice. | idle
+m | Ranged | low | 1 | gunsmith @ Workshop | A straightforward man who enjoys repairing guns and testing them himself. | attack
+m | Ranged | low | 2 | hunter @ Cabin in the woods | A plain man who likes the woods, where nobody makes small talk. | walk
+m | Ranged | low | 3 | gatekeeper @ Castle | A direct man at the gate who tells people yes or no. | talk
+m | Ranged | high | 1 | archery teacher @ Fighting school | A master archer whose rare praise means a lot, because he never flatters. | attack
+m | Ranged | high | 2 | gunsmith @ Workshop | A famous gunsmith who openly tells people about the faults in his own guns. | talk
+m | Ranged | high | 3 | royal huntsman @ Castle | A royal huntsman who tells noble guests that they are bad shots. | talk
+m | Magic | low | 1 | fortune teller @ Market | A fortune teller who tells people the bad news as well as the good. | talk
+m | Magic | low | 2 | curse breaker @ Town house | A practical man who breaks small curses and makes no fuss about it. | work
+m | Magic | low | 3 | village wizard @ Village | A village wizard who tells people when they do not need magic at all. | talk
+m | Magic | high | 1 | curse breaker @ Town house | A great curse breaker who tells people straight how bad their curse is. | talk
+m | Magic | high | 2 | magic teacher @ Wizard’s tower | A great teacher who tells students honestly whether they have any talent. | idle
+m | Magic | high | 3 | furnace mage @ Workshop | A master of fire who likes work where the result is plain to see. | work
+m | Spirit | low | 1 | fortune teller @ Market | A fortune teller who admits it when he sees nothing. | idle
+m | Spirit | low | 2 | exorcist @ Graveyard | A plain man who simply tells ghosts that they are dead. | talk
+m | Spirit | low | 3 | priest @ Temple | A priest with short, plain sermons, which people come to like. | talk
+m | Spirit | high | 1 | exorcist @ Graveyard | A famous exorcist whom no spirit can fool with lies. | work
+m | Spirit | high | 2 | shaman @ Nomad camp | A great shaman who passes on what the spirits say without softening it. | talk
+m | Spirit | high | 3 | curse breaker @ Town house | A renowned curse breaker who is puzzled when people he cured start crying. | idle
+m | Leadership | low | 1 | dock foreman @ Harbour | A foreman who gives clear orders, and the dock workers like that. | work
+m | Leadership | low | 2 | village elder @ Village | A village elder who settles quarrels by saying who is wrong. | talk
+m | Leadership | low | 3 | drill sergeant @ Fighting school | A sergeant who tells recruits their faults without ever being cruel. | work
+m | Leadership | high | 1 | judge @ Town hall | A famous judge who has no patience for long speeches. | idle
+m | Leadership | high | 2 | royal adviser @ Castle | An adviser who tells the king when his plans are bad. | talk
+m | Leadership | high | 3 | arena trainer @ Arena | A great trainer who tells fighters honestly when it is time to stop. | talk
+m | Negotiation | low | 1 | pawnbroker @ Shop | A pawnbroker who says what a thing is worth and then waits. | idle
+m | Negotiation | low | 2 | matchmaker @ Town house | A matchmaker who tells people the faults of a match before they meet. | talk
+m | Negotiation | low | 3 | market trader @ Market | A trader who tells customers which of his goods are not worth buying. | talk
+m | Negotiation | high | 1 | royal adviser @ Castle | A royal adviser who finds the polite manners at court a waste of time. | idle
+m | Negotiation | high | 2 | matchmaker @ Town house | A famous matchmaker whose couples last, because nobody was told any lies. | celebrate
+m | Negotiation | high | 3 | tax collector @ Town hall | A high tax collector who gets people to pay by explaining things plainly. | talk
+m | Intimidation | low | 1 | drill sergeant @ Fighting school | A sergeant who frightens recruits, though he is only telling them the truth. | talk
+m | Intimidation | low | 2 | tax collector @ Town hall | A tax collector who does not mind that nobody is happy to see him. | walk
+m | Intimidation | low | 3 | auctioneer @ Market | An auctioneer who says plainly what is wrong with the things he sells. | talk
+m | Intimidation | high | 1 | judge @ Town hall | A feared judge who cannot stand being lied to in court. | angry
+m | Intimidation | high | 2 | mine foreman @ Mining town | A powerful foreman who closes unsafe tunnels, whatever the owners say. | angry
+m | Intimidation | high | 3 | arena trainer @ Arena | A feared trainer who is surprised that anyone finds him frightening. | idle
+m | Roguery | low | 1 | pawnbroker @ Shop | A pawnbroker who knows every trick and tells people not to bother. | talk
+m | Roguery | low | 2 | fortune teller @ Market | A fortune teller who mostly gives people plain, sensible advice. | talk
+m | Roguery | low | 3 | detective @ Town house | A small-town detective who asks direct questions and usually gets answers. | walk
+m | Roguery | high | 1 | detective @ Town house | A famous detective who hates lies and is very good at finding them. | walk
+m | Roguery | high | 2 | court jester @ Castle | A jester who only says what he thinks, and the whole court laughs. | talk
+m | Roguery | high | 3 | gem hunter @ Mining town | A famous gem hunter who likes stones because they do not pretend. | walk
+m | Lore | low | 1 | detective @ Town house | A detective who finds the truth, even when his clients do not like it. | talk
+m | Lore | low | 2 | language teacher @ Town house | A language teacher who corrects every mistake, and his pupils learn quickly. | talk
+m | Lore | low | 3 | archaeologist @ Library | An archaeologist who says so when an old find is just rubbish. | work
+m | Lore | high | 1 | judge @ Town hall | A learned judge who writes his judgments so that everyone can understand them. | work
+m | Lore | high | 2 | antique dealer @ Shop | A great expert who tells people when their treasures are fake. | talk
+m | Lore | high | 3 | historian @ Library | A famous historian who writes about the kings as they really were. | work
+m | Doctor | low | 1 | doctor @ House of healing | A doctor who tells patients the truth and does not know how to comfort them. | work
+m | Doctor | low | 2 | masseur @ Hot spring | A masseur who tells guests that it will hurt, and then helps them. | talk
+m | Doctor | low | 3 | animal doctor @ Farm | An animal doctor who gets on better with the animals than their owners. | work
+m | Doctor | high | 1 | doctor @ House of healing | A famous doctor whom people trust because he never hides anything from them. | talk
+m | Doctor | high | 2 | surgeon @ House of healing | A great surgeon who speaks openly about his own mistakes and learns from them. | work
+m | Doctor | high | 3 | masseur @ Hot spring | A renowned masseur who tells important guests to stop living so badly. | talk
+m | Alchemy | low | 1 | food taster @ Castle | A food taster who thinks it is a bad job, but likes the meals. | idle
+m | Alchemy | low | 2 | apothecary @ Shop | An apothecary who tells people when a medicine will not help them. | talk
+m | Alchemy | low | 3 | brewer @ Tavern | A brewer who says so himself when a beer turns out badly. | work
+m | Alchemy | high | 1 | apothecary @ House of healing | A master apothecary whose medicines taste terrible and work very well. | work
+m | Alchemy | high | 2 | brewer @ Tavern | A famous brewer who is happy with good, simple beer. | celebrate
+m | Alchemy | high | 3 | alchemist @ Laboratory | A great alchemist who tells rich people that he cannot make gold. | talk
+m | Athletics | low | 1 | wrestling coach @ Fighting school | A coach who likes wrestling because it shows clearly who is better. | talk
+m | Athletics | low | 2 | masseur @ Hot spring | A strong masseur who does his work well and does not chat. | rest
+m | Athletics | low | 3 | builder @ Village | A builder who tells people when their house plans are bad, then builds anyway. | talk
+m | Athletics | high | 1 | wrestling coach @ Fighting school | A famous coach who still knows and names his own weak points. | work
+m | Athletics | high | 2 | masseur @ Hot spring | A masseur of great name who lives quietly and enjoys the hot water. | rest
+m | Athletics | high | 3 | mountain guide @ Mountain hut | A great climber who tells people when they are too weak for the mountain. | talk
+m | Survival | low | 1 | mountain guide @ Mountain hut | A guide who turns back in bad weather, however much people complain. | walk
+m | Survival | low | 2 | rat catcher @ Town house | A rat catcher who tells people their dirty kitchen is the problem. | talk
+m | Survival | low | 3 | fisher @ Fishing village | A plain man who enjoys fishing and eats most of what he catches. | rest
+m | Survival | high | 1 | mountain guide @ Mountain hut | A famous guide who always knows the safe way round. | walk
+m | Survival | high | 2 | ship’s captain @ Ship | A great captain who tells his crew plainly when they are in danger. | talk
+m | Survival | high | 3 | royal huntsman @ Cabin in the woods | A royal huntsman who is glad to live far away from court talk. | rest
+m | Nature | low | 1 | farmer @ Farm | A plain man with a plain farm who likes a day of hard work. | work
+m | Nature | low | 2 | herbalist @ Garden cottage | A herbalist who tells people which popular remedies do nothing. | talk
+m | Nature | low | 3 | truffle hunter @ Village | A man who likes finding truffles, but thinks people pay too much for them. | walk
+m | Nature | high | 1 | herbalist @ Garden cottage | A famous herbalist who would rather be useful than liked. | work
+m | Nature | high | 2 | winemaker @ Terraced hill | A great winemaker who has no time for fancy talk about wine. | work
+m | Nature | high | 3 | royal huntsman @ Cabin in the woods | A royal huntsman who tells the king when to leave the animals alone. | talk
+m | Animal Handling | low | 1 | animal doctor @ Farm | An animal doctor who tells farmers when they are treating their animals badly. | angry
+m | Animal Handling | low | 2 | farrier @ Ranch | A calm man who shoes horses and likes that they never flatter him. | work
+m | Animal Handling | low | 3 | riding teacher @ Ranch | A riding teacher who tells pupils that the horse is not to blame. | talk
+m | Animal Handling | high | 1 | animal doctor @ Farm | A famous animal doctor who is kind but clumsy with sad owners. | work
+m | Animal Handling | high | 2 | riding teacher @ Ranch | A master rider who gives noble pupils the same plain advice as everyone. | talk
+m | Animal Handling | high | 3 | racehorse trainer @ Ranch | A top trainer who tells owners honestly which horses will never win. | work
+m | Cooking | low | 1 | food taster @ Castle | A hungry man who eats well and says what he thinks of the food. | talk
+m | Cooking | low | 2 | butcher @ Market | A butcher who tells customers which meat is good today. | talk
+m | Cooking | low | 3 | noodle cook @ Market | A man who cooks simple noodles that fill people up. | work
+m | Cooking | high | 1 | cheese maker @ Farm | A famous cheese maker who is his own hardest critic. | idle
+m | Cooking | high | 2 | palace cook @ Castle | A great cook who asks the royal family for the truth about his food. | work
+m | Cooking | high | 3 | baker @ Bakery | A famous baker who makes ordinary bread better than anyone else. | work
+m | Mining | low | 1 | builder @ Village | A builder who makes solid, ugly houses and sees nothing wrong with that. | idle
+m | Mining | low | 2 | quarry worker @ Mining town | A man who likes breaking stone all day and sleeping well at night. | work
+m | Mining | low | 3 | mine foreman @ Mining town | A foreman who warns new miners how hard the work really is. | talk
+m | Mining | high | 1 | mine foreman @ Mining town | A renowned foreman who tells mine owners when there is nothing left to dig. | talk
+m | Mining | high | 2 | gem cutter @ Shop | A master gem cutter who tells customers when their stone is only glass. | talk
+m | Mining | high | 3 | tunnel builder @ Town house | A great tunnel builder who often says that going round would be easier. | talk
+m | Smithing | low | 1 | weaponsmith @ Workshop | A weaponsmith who tells people when a sword is too heavy for them. | talk
+m | Smithing | low | 2 | blacksmith @ Workshop | A blacksmith who likes his work because good iron speaks for itself. | work
+m | Smithing | low | 3 | farrier @ Post station | A farrier who tells tired riders that their horses need a rest. | talk
+m | Smithing | high | 1 | weaponsmith @ Workshop | A famous weaponsmith who tells heroes that a good sword will not save them. | talk
+m | Smithing | high | 2 | blacksmith @ Workshop | A master blacksmith who throws away everything that is not good enough. | work
+m | Smithing | high | 3 | gem cutter @ Shop | A great gem cutter who does not understand why people want jewels. | idle
+m | Crafting | low | 1 | shoemaker @ Workshop | A shoemaker who makes comfortable shoes and does not care how they look. | work
+m | Crafting | low | 2 | coffin maker @ Workshop | A coffin maker who speaks plainly about death and is unsure around tears. | idle
+m | Crafting | low | 3 | builder @ Village | A builder who gives an honest price and an honest finishing date. | work
+m | Crafting | high | 1 | architect @ Town house | A famous architect who argues with rich clients about their bad ideas. | talk
+m | Crafting | high | 2 | stonemason @ Workshop | A master stonemason who likes to make things that last. | work
+m | Crafting | high | 3 | carpenter @ Village | A great carpenter who lives simply and makes simple, perfect furniture. | work
+m | Tailoring | low | 1 | tailor @ Shop | A tailor who tells customers what does not suit them. | talk
+m | Tailoring | low | 2 | shoemaker @ Workshop | A shoemaker who tells people their feet are bigger than they think. | talk
+m | Tailoring | low | 3 | hat maker @ Shop | A practical man who makes warm hats and enjoys the quiet work. | work
+m | Tailoring | high | 1 | tailor @ Shop | A famous tailor whose clients trust him because he never flatters them. | talk
+m | Tailoring | high | 2 | flag and sail maker @ Harbour | A master sail maker who is proud of sails that hold in a storm. | work
+m | Tailoring | high | 3 | hat maker @ Shop | A celebrated hat maker who thinks most fashionable hats look silly. | idle
+m | Artistry | low | 1 | tattooist @ Art studio | A tattooist who tells customers when they will regret a tattoo. | talk
+m | Artistry | low | 2 | painter @ Art studio | A painter who paints people as they are, which does not always please them. | work
+m | Artistry | low | 3 | court jester @ Castle | A jester who is allowed to say what nobody else at court dares to. | talk
+m | Artistry | high | 1 | court painter @ Art studio | A court painter who paints noble people with all their flaws. | work
+m | Artistry | high | 2 | tattooist @ Art studio | A famous tattooist who turns down any idea he thinks is bad. | talk
+m | Artistry | high | 3 | sculptor @ Art studio | A great sculptor who is never fully pleased with his own work. | idle
+w | Melee | low | 1 | wrestling coach @ Fighting school | A coach who tells her pupils why they lost, so that they can win. | talk
+w | Melee | low | 2 | bouncer @ Tavern | A bouncer who warns people once, clearly, and then throws them out. | idle
+w | Melee | low | 3 | weaponsmith @ Workshop | A former fighter who makes useful weapons and tests each one herself. | attack
+w | Melee | high | 1 | arena trainer @ Arena | A great trainer who is proud of her fighters and still lists their mistakes. | talk
+w | Melee | high | 2 | drill sergeant @ Fighting school | A famous sergeant who is hard on recruits because she wants them to live. | attack
+w | Melee | high | 3 | weaponsmith @ Workshop | A renowned weaponsmith who asks fighters directly what they need. | talk
+w | Ranged | low | 1 | bowyer @ Workshop | A quiet bow maker who tells buyers to practise more before buying better bows. | talk
+w | Ranged | low | 2 | hunter @ Cabin in the woods | A hunter who lives simply, eats well and misses nobody’s small talk. | rest
+w | Ranged | low | 3 | caravan guard @ Caravan | A guard who tells the merchants when they have picked a bad road. | walk
+w | Ranged | high | 1 | captain of the guard @ Castle | A captain who tells the king exactly how weak his castle walls are. | talk
+w | Ranged | high | 2 | gunsmith @ Workshop | A master gunsmith who cares only that her guns shoot straight. | attack
+w | Ranged | high | 3 | archery teacher @ Fighting school | A famous archer who teaches with few words and much patience. | idle
+w | Magic | low | 1 | fortune teller @ Market | A fortune teller who is puzzled when people cry over what she sees. | idle
+w | Magic | low | 2 | witch @ Swamp hut | A witch who gives people good help and advice they did not ask for. | talk
+w | Magic | low | 3 | furnace mage @ Workshop | A practical woman who keeps the furnaces hot and likes being useful. | work
+w | Magic | high | 1 | witch @ Swamp hut | A famous witch who refuses to make love potions, because they are lies. | talk
+w | Magic | high | 2 | curse breaker @ Town house | A great curse breaker who says so when people brought it on themselves. | talk
+w | Magic | high | 3 | court wizard @ Castle | A court wizard who tells the queen what magic cannot do. | talk
+w | Spirit | low | 1 | fortune teller @ Market | A fortune teller who loses some customers because she will not promise them luck. | idle
+w | Spirit | low | 2 | curse breaker @ Town house | A curse breaker who often has to tell people that they are not cursed. | talk
+w | Spirit | low | 3 | shaman @ Nomad camp | A shaman who speaks to spirits as plainly as she speaks to people. | work
+w | Spirit | high | 1 | shaman @ Sacred grove | A great shaman who is at peace among trees and honest spirits. | rest
+w | Spirit | high | 2 | abbot @ Temple | The head of a great temple who values silence more than nice words. | idle
+w | Spirit | high | 3 | exorcist @ Graveyard | A famous exorcist who gets restless ghosts to face the truth. | work
+w | Leadership | low | 1 | mine foreman @ Mining town | A forewoman who gives short orders and keeps her miners safe. | work
+w | Leadership | low | 2 | sheriff @ Town hall | A sheriff who treats everybody the same and says what they did wrong. | talk
+w | Leadership | low | 3 | village elder @ Village | A village elder whom people ask when they want an honest answer. | talk
+w | Leadership | high | 1 | royal adviser @ Castle | An adviser the queen values because everyone else only agrees with her. | talk
+w | Leadership | high | 2 | judge @ Town hall | A great judge who is fair to all and gentle with none. | idle
+w | Leadership | high | 3 | mine foreman @ Mining town | A famous forewoman who takes the blame herself when something goes wrong. | work
+w | Negotiation | low | 1 | matchmaker @ Town house | A matchmaker who tells people what they must change before anyone will marry them. | talk
+w | Negotiation | low | 2 | barkeep @ Tavern | A barkeep who gives plain advice to people who want to complain. | talk
+w | Negotiation | low | 3 | tax collector @ Town hall | A tax collector who agrees that the taxes are too high, but collects them. | talk
+w | Negotiation | high | 1 | dressmaker to the rich @ Shop | A dressmaker whom rich ladies visit because she tells them the truth. | talk
+w | Negotiation | high | 2 | royal adviser @ Castle | A royal adviser who makes treaties faster by leaving out the polite talk. | talk
+w | Negotiation | high | 3 | matchmaker @ Town house | A famous matchmaker who is surprised to find that weddings make her happy. | celebrate
+w | Intimidation | low | 1 | drill sergeant @ Castle | A sergeant who shouts at the castle guards but holds nothing against them. | angry
+w | Intimidation | low | 2 | auctioneer @ Market | An auctioneer who sells quickly because she wastes no words. | talk
+w | Intimidation | low | 3 | bouncer @ Tavern | A bouncer who seldom has to fight, because one plain sentence is enough. | talk
+w | Intimidation | high | 1 | judge @ Town hall | A stern judge who goes easier on people who admit what they did. | talk
+w | Intimidation | high | 2 | drill sergeant @ Fighting school | A famous sergeant who makes recruits cry and honestly wonders why. | idle
+w | Intimidation | high | 3 | auctioneer @ Market | A famous auctioneer who tells rich bidders when they are being foolish. | talk
+w | Roguery | low | 1 | fortune teller @ Market | A fortune teller who reads people well and tells them what she notices. | talk
+w | Roguery | low | 2 | pawnbroker @ Shop | A pawnbroker who does not haggle and does not want to hear excuses. | idle
+w | Roguery | low | 3 | rat catcher @ Town house | A woman who thinks catching rats is dirty but honest work. | walk
+w | Roguery | high | 1 | court jester @ Castle | A famous jester who does not know why people find her so funny. | idle
+w | Roguery | high | 2 | detective @ Town house | A great detective who simply tells people that she knows they are lying. | talk
+w | Roguery | high | 3 | pirate @ Ship | A feared pirate who says plainly what she wants and hurts nobody without need. | talk
+w | Lore | low | 1 | lawyer @ Town hall | A lawyer who tells her clients at the start if they will lose. | talk
+w | Lore | low | 2 | letter writer @ Market | A letter writer who makes people’s letters short and clear. | work
+w | Lore | low | 3 | detective @ Town house | A detective who likes facts and finds small cases interesting enough. | work
+w | Lore | high | 1 | judge @ Town hall | A respected judge who knows the law well and says which laws are bad. | talk
+w | Lore | high | 2 | detective @ Town house | A famous detective who solves hard cases but handles grieving families badly. | idle
+w | Lore | high | 3 | monster scholar @ Beast yard | A great scholar who corrects all the silly stories people tell about monsters. | talk
+w | Doctor | low | 1 | doctor @ House of healing | A doctor who tells patients that they got sick through their own habits. | talk
+w | Doctor | low | 2 | bath keeper @ Hot spring | A bath keeper who tells people when they need a bath. | talk
+w | Doctor | low | 3 | village healer @ Village | A village healer who is not gentle with words, but always comes to help. | walk
+w | Doctor | high | 1 | village healer @ Village | A famous healer who prefers plain village people to grand patients. | work
+w | Doctor | high | 2 | doctor @ House of healing | A great doctor who is slowly learning to sit with people who cry. | rest
+w | Doctor | high | 3 | royal physician @ Castle | A royal physician who tells the king to eat less. | talk
+w | Alchemy | low | 1 | food taster @ Castle | A food taster who annoys the castle cook with her honest opinions. | talk
+w | Alchemy | low | 2 | apothecary @ House of healing | An apothecary who mixes good medicine and explains it in plain words. | work
+w | Alchemy | low | 3 | perfume maker @ Shop | A perfume maker who advises people to wash first. | talk
+w | Alchemy | high | 1 | apothecary @ Shop | A famous apothecary who wants useless miracle cures off the market. | angry
+w | Alchemy | high | 2 | perfume maker @ Shop | A great perfume maker who trusts her nose and says what it tells her. | work
+w | Alchemy | high | 3 | witch @ Swamp hut | A powerful witch who always says what a potion will do to you. | work
+w | Athletics | low | 1 | masseur @ Hot spring | A masseuse with strong hands who tells guests to sit up straight. | talk
+w | Athletics | low | 2 | wrestling coach @ Fighting school | A coach who shows beginners their mistakes until they get it right. | work
+w | Athletics | low | 3 | woodcutter @ Cabin in the woods | A woman who likes cutting wood, because it is simple and useful. | rest
+w | Athletics | high | 1 | wrestling coach @ Fighting school | A top coach whose wrestlers win, and hear about their mistakes afterwards. | celebrate
+w | Athletics | high | 2 | masseur @ Hot spring | A famous masseuse who treats lords and farmers just the same. | idle
+w | Athletics | high | 3 | wrestling champion @ Arena | A champion who praises opponents only when they really were good. | celebrate
+w | Survival | low | 1 | swamp guide @ Swamp hut | A swamp guide who says straight out what can kill you there. | talk
+w | Survival | low | 2 | hunter @ Cabin in the woods | A hunter who blames only herself when she comes home with nothing. | walk
+w | Survival | low | 3 | guide @ Caravan | A guide who tells travellers that they have packed far too much. | talk
+w | Survival | high | 1 | mountain guide @ Mountain hut | A famous guide who refuses to take proud people up the mountain. | idle
+w | Survival | high | 2 | griffin keeper @ Beast yard | A griffin keeper who respects the animals because they show what they feel. | idle
+w | Survival | high | 3 | explorer @ Open road | A great explorer who reports what she saw and makes nothing up. | walk
+w | Nature | low | 1 | herbalist @ Garden cottage | A herbalist who likes her quiet garden and her useful plants. | work
+w | Nature | low | 2 | farm overseer @ Farm | An overseer who tells the farmer when he is planting the wrong crop. | talk
+w | Nature | low | 3 | date grower @ Nomad camp | A woman who grows good dates and gladly eats a lot of them. | rest
+w | Nature | high | 1 | herbalist @ Garden cottage | A great herbalist who is quick to say when a doctor is needed instead. | talk
+w | Nature | high | 2 | winemaker @ Terraced hill | A famous winemaker who says openly when it was a bad year. | idle
+w | Nature | high | 3 | forest sage @ Sacred grove | A wise woman whose advice is short, plain and hard to hear. | talk
+w | Animal Handling | low | 1 | riding teacher @ Ranch | A riding teacher who tells people that they fell because they were careless. | talk
+w | Animal Handling | low | 2 | cattle breeder @ Farm | A plain woman who raises good cattle and is content with that. | work
+w | Animal Handling | low | 3 | animal doctor @ Farm | An animal doctor who gives owners bad news too quickly, but cares well. | work
+w | Animal Handling | high | 1 | dog trainer @ Village | A famous dog trainer whose clear commands are just right for dogs. | work
+w | Animal Handling | high | 2 | animal doctor @ Ranch | A great animal doctor who likes patients that never lie about where it hurts. | work
+w | Animal Handling | high | 3 | horse breeder @ Ranch | A renowned horse breeder who tells buyers every fault of the horse. | talk
+w | Cooking | low | 1 | food taster @ Castle | A woman who takes the danger calmly because the food is so good. | rest
+w | Cooking | low | 2 | butcher @ Shop | A straightforward butcher who sells good meat at a fair price. | idle
+w | Cooking | low | 3 | bath keeper @ Hot spring | A bath keeper who runs a clean bath and cooks filling meals. | work
+w | Cooking | high | 1 | winemaker @ Terraced hill | A great winemaker who tells proud guests that they know nothing about wine. | talk
+w | Cooking | high | 2 | innkeeper @ Tavern | A famous innkeeper with excellent food and no polite chatter. | work
+w | Cooking | high | 3 | ship’s cook @ Ship | A great ship’s cook who tells the sailors that complaining will not improve supplies. | talk
+w | Mining | low | 1 | mine foreman @ Mining town | A forewoman who tells lazy miners that they are lazy, and then forgets it. | angry
+w | Mining | low | 2 | stonemason @ Workshop | A stonemason who carves short, true words on gravestones. | idle
+w | Mining | low | 3 | miner @ Mining town | A miner who thinks the work is hard, and likes it all the same. | work
+w | Mining | high | 1 | gem cutter @ Shop | A famous gem cutter who shows buyers the flaw in every stone. | talk
+w | Mining | high | 2 | tunnel builder @ Mining town | A great tunnel builder who says no when a tunnel would be dangerous. | work
+w | Mining | high | 3 | stonemason @ Workshop | A master stonemason who enjoys hard stone and quiet days. | rest
+w | Smithing | low | 1 | blacksmith @ Village | A village blacksmith who scolds people for ruining good tools. | angry
+w | Smithing | low | 2 | weaponsmith @ Workshop | A weaponsmith who makes honest blades and works steadily every day. | work
+w | Smithing | low | 3 | locksmith @ Shop | A locksmith who tells people how bad their old locks are. | talk
+w | Smithing | high | 1 | gem cutter @ Shop | A master gem cutter who would rather spoil a sale than lie. | talk
+w | Smithing | high | 2 | blacksmith @ Workshop | A famous blacksmith who teaches her helpers with plain words and no praise. | work
+w | Smithing | high | 3 | gunsmith @ Workshop | A great gunsmith who tells some people that they should not own a gun. | talk
+w | Crafting | low | 1 | builder @ Village | A builder who tells neighbours that their roof is about to fall in. | talk
+w | Crafting | low | 2 | coffin maker @ Workshop | A coffin maker who tells families not to spend too much on a coffin. | talk
+w | Crafting | low | 3 | boat builder @ Harbour | A boat builder who likes work where bad boats sink and good ones float. | work
+w | Crafting | high | 1 | tunnel builder @ Town house | A famous tunnel builder who tells the city what it will really cost. | talk
+w | Crafting | high | 2 | stonemason @ Workshop | A great stonemason who will not carve praise for people who did not earn it. | idle
+w | Crafting | high | 3 | carpenter @ Workshop | A master carpenter who finds happiness in a chair that is simply good. | work
+w | Tailoring | low | 1 | tailor @ Shop | A tailor who tells people their real size and makes clothes that fit. | work
+w | Tailoring | low | 2 | hat maker @ Shop | A hat maker who sends people away if no hat suits them. | talk
+w | Tailoring | low | 3 | clothes mender @ Market | A clothes mender who says when a thing is too old to save. | talk
+w | Tailoring | high | 1 | dressmaker to the rich @ Shop | A celebrated dressmaker who does not understand why some customers leave in tears. | idle
+w | Tailoring | high | 2 | tailor @ Shop | A master tailor who makes simple clothes, and everybody wants them. | work
+w | Tailoring | high | 3 | flag and sail maker @ Harbour | A famous sail maker who tells captains when their sails are not safe. | talk
+w | Artistry | low | 1 | painter @ Art studio | A painter who enjoys painting and knows that she is only fairly good. | work
+w | Artistry | low | 2 | tattooist @ Art studio | A tattooist who tells people that it hurts, and that crying is fine. | talk
+w | Artistry | low | 3 | goldsmith @ Workshop | A goldsmith who makes plain rings and likes them better than fancy ones. | idle
+w | Artistry | high | 1 | tattooist @ Art studio | A famous tattooist who says no to anyone who has not thought it over. | idle
+w | Artistry | high | 2 | theatre owner @ Theatre | A great theatre owner who tells actors when they are bad. | talk
+w | Artistry | high | 3 | court painter @ Castle | A court painter who refuses to make the royal family look prettier. | work

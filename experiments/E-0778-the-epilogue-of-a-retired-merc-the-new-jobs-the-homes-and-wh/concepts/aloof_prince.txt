@@ -1,0 +1,126 @@
+m | Melee | low | 1 | sword teacher @ Fighting school | A polite, distant man who teaches good fencing and keeps his pupils at arm’s length. | work
+m | Melee | low | 2 | rich idler @ Manor | A nobleman who lives alone in a big house and finds it too quiet. | idle
+m | Melee | low | 3 | masked avenger @ Town house | A nobleman who helps people in a mask because he cannot be warm without it. | attack
+m | Melee | high | 1 | royal champion @ Castle | A cool, elegant swordsman who fights for the crown and does not care about the applause. | attack
+m | Melee | high | 2 | sword teacher @ Fighting school | A famous swordsman who is slowly growing fond of his pupils. | work
+m | Melee | high | 3 | masked avenger @ Town house | A man tired of being looked at who likes that nobody knows his face. | idle
+m | Ranged | low | 1 | falconer @ Castle | A reserved man who gets on better with falcons than with people. | work
+m | Ranged | low | 2 | beacon keeper @ Mountain hut | A man who likes being alone on a mountain, with a simple duty to do. | idle
+m | Ranged | low | 3 | rich idler @ Manor | A nobleman who practises archery alone in his park and enjoys the quiet. | leisure
+m | Ranged | high | 1 | falconer @ Castle | A proud man who flies the finest falcons in the world and is happy with them. | work
+m | Ranged | high | 2 | royal champion @ Castle | A calm archer who serves the crown well and stays a stranger at court. | idle
+m | Ranged | high | 3 | shooting champion @ Arena | A champion with many admirers who has nobody to celebrate with. | idle
+m | Magic | low | 1 | wizard @ Wizard’s tower | A reserved man who studies magic in a tower and likes that few people visit. | leisure
+m | Magic | low | 2 | stage magician @ Theatre | A cool, handsome magician whom the audience adores, though he never smiles at them. | work
+m | Magic | low | 3 | rich idler @ Manor | A nobleman who has servants for everything and does not know what to do all day. | rest
+m | Magic | high | 1 | court wizard @ Castle | A nobleman who feels at home at court, where everyone is polite and nobody is close. | work
+m | Magic | high | 2 | star watcher @ Wizard’s tower | A lonely man who feels less lonely when he looks at the stars. | leisure
+m | Magic | high | 3 | rich idler @ Manor | A great wizard who has gone home to live in comfort and be left in peace. | leisure
+m | Spirit | low | 1 | hermit @ Mountain hut | A nobleman who lives alone and has to learn to do everything without servants. | walk
+m | Spirit | low | 2 | curse breaker @ Town house | A cool man who stays calm with frightened people, and they are grateful for it. | work
+m | Spirit | low | 3 | monk @ Temple | A prince who likes being one monk among many, with no one admiring him. | walk
+m | Spirit | high | 1 | tea master @ Terraced hill | A man of perfect manners who finds real peace in serving tea. | work
+m | Spirit | high | 2 | hermit @ Mountain hut | A famous wise man who wanted to be alone and now admits that he is lonely. | idle
+m | Spirit | high | 3 | high priest @ Temple | A dignified high priest who is deeply respected and seldom spoken to as a friend. | work
+m | Leadership | low | 1 | harbour master @ Harbour | A cool, correct man who keeps a small harbour in good order. | work
+m | Leadership | low | 2 | farm overseer @ Terraced hill | A nobleman who oversees farm workers and is learning to respect their hard work. | walk
+m | Leadership | low | 3 | rich idler @ Manor | A nobleman who gives dinners because it is expected and is glad when the guests leave. | talk
+m | Leadership | high | 1 | lord @ Castle | A nobleman who rules his lands fairly and wishes he knew his people better. | work
+m | Leadership | high | 2 | judge @ Town hall | A distant man who makes a fair judge because he has no favourites. | work
+m | Leadership | high | 3 | governor @ Castle | A born ruler who does his duty every day and never complains about it. | work
+m | Negotiation | low | 1 | lawyer @ Town hall | A cool, polite lawyer who never loses his temper in an argument. | work
+m | Negotiation | low | 2 | landlord @ Manor | A correct and distant landlord who is kinder to his tenants than he admits. | talk
+m | Negotiation | low | 3 | butler @ Manor | A man used to being served who finds that he serves others very well. | idle
+m | Negotiation | high | 1 | envoy @ Castle | A nobleman whose perfect manners make him one of the best envoys in the world. | talk
+m | Negotiation | high | 2 | mine owner @ Manor | A rich mine owner who does good business and keeps away from company. | idle
+m | Negotiation | high | 3 | antique dealer @ Shop | A nobleman who grew up among beautiful old things and likes selling them. | work
+m | Intimidation | low | 1 | rich idler @ Manor | A cold-looking nobleman whose neighbours are afraid to visit, which makes him a little sad. | idle
+m | Intimidation | low | 2 | masked avenger @ Town house | A nobleman who frightens criminals at night because he thinks protecting people is his duty. | attack
+m | Intimidation | low | 3 | detective @ Town house | A cool man who asks others many questions and answers none about himself. | talk
+m | Intimidation | high | 1 | judge @ Town hall | A stern judge who is feared by everyone and always strictly fair. | work
+m | Intimidation | high | 2 | captain of the guard @ Castle | A cold, correct captain whose guards obey him and secretly are proud of him. | work
+m | Intimidation | high | 3 | detective @ Town house | A famous detective whose cool stare makes guilty people confess. | idle
+m | Roguery | low | 1 | card dealer @ Tavern | A card dealer whose face shows nothing, which suits the job very well. | work
+m | Roguery | low | 2 | relic dealer @ Shop | A nobleman who sells old relics and finds it hard to be friendly to customers. | idle
+m | Roguery | low | 3 | thief @ Town house | A bored nobleman who steals from rich houses because it makes him feel alive. | walk
+m | Roguery | high | 1 | thief @ Town house | A gentleman thief who is polite, elegant and never caught. | walk
+m | Roguery | high | 2 | detective @ Town house | A nobleman who solves crimes in high society because he knows how those people live. | work
+m | Roguery | high | 3 | spy @ Castle | A nobleman who is a perfect spy because he never tells anyone anything personal. | talk
+m | Lore | low | 1 | librarian @ Library | A man who loves reading in silence and has found the right place for it. | leisure
+m | Lore | low | 2 | novelist @ Town house | A reserved man who writes about the feelings he cannot talk about. | work
+m | Lore | low | 3 | lawyer @ Town hall | A well-read lawyer who gives exact advice and does not make small talk. | talk
+m | Lore | high | 1 | star watcher @ Wizard’s tower | A quiet scholar who likes working at night while everyone else is asleep. | work
+m | Lore | high | 2 | judge @ Town hall | A learned judge who finds it hard that he must decide everything alone. | idle
+m | Lore | high | 3 | historian @ Library | A prince who writes the history of great houses, including the faults of his own. | work
+m | Doctor | low | 1 | doctor @ House of healing | A cool doctor who is learning to say something kind to his patients. | talk
+m | Doctor | low | 2 | apothecary @ House of healing | A careful man who likes preparing medicines in a quiet back room. | work
+m | Doctor | low | 3 | animal doctor @ Ranch | A distant man who is gentle with animals and shows it to no one. | work
+m | Doctor | high | 1 | surgeon @ House of healing | A great surgeon who stays completely calm when it matters most. | work
+m | Doctor | high | 2 | royal physician @ Castle | A discreet nobleman whom the royal family trusts with their health and their secrets. | idle
+m | Doctor | high | 3 | animal doctor @ Ranch | A famous animal doctor who likes patients that do not care who he is. | work
+m | Alchemy | low | 1 | perfume maker @ Laboratory | A nobleman with refined taste who enjoys making good perfumes. | work
+m | Alchemy | low | 2 | potion maker @ Laboratory | A man used to servants who now likes making something useful with his own hands. | work
+m | Alchemy | low | 3 | rich idler @ Manor | A nobleman who does alchemy as a hobby to fill his long, empty days. | leisure
+m | Alchemy | high | 1 | winemaker @ Terraced hill | A nobleman who makes excellent wine and usually drinks it alone. | rest
+m | Alchemy | high | 2 | perfume maker @ Laboratory | A cool man whose perfumes are famous for being romantic, though he is alone. | work
+m | Alchemy | high | 3 | alchemist @ Laboratory | A great alchemist who is happiest when nobody disturbs his work. | work
+m | Athletics | low | 1 | artist’s model @ Art studio | A handsome man who is used to being looked at and finds the work easy. | idle
+m | Athletics | low | 2 | rich idler @ Manor | A nobleman who takes long walks alone and wishes sometimes that somebody came along. | walk
+m | Athletics | low | 3 | dancer @ Theatre | A reserved man who learned to dance as a boy and still enjoys it. | work
+m | Athletics | high | 1 | dancer @ Theatre | A world-famous dancer who shows feelings on stage that he hides everywhere else. | work
+m | Athletics | high | 2 | rich idler @ Manor | A nobleman who has no more duties and is learning to relax. | rest
+m | Athletics | high | 3 | pearl diver @ Fishing village | A quiet man who loves the silence and solitude under the water. | work
+m | Survival | low | 1 | hunter @ Cabin in the woods | A nobleman who prefers a simple life in the woods to life in society. | walk
+m | Survival | low | 2 | lighthouse keeper @ Harbour | A solitary man who likes watching over ships without having to meet anybody. | idle
+m | Survival | low | 3 | rich idler @ Manor | A nobleman who is back in comfort and misses the company around the campfire. | rest
+m | Survival | high | 1 | royal huntsman @ Castle | A dignified huntsman who leads the royal hunts and prefers the forest without guests. | walk
+m | Survival | high | 2 | hermit @ Cabin in the woods | A man who left his great name behind and feels free in the woods. | rest
+m | Survival | high | 3 | griffin keeper @ Beast yard | A proud man who understands griffins because they are proud and keep their distance too. | work
+m | Nature | low | 1 | falconer @ Castle | A man who likes the calm and patience that falcons need. | work
+m | Nature | low | 2 | tea grower @ Terraced hill | A nobleman who grows tea on a quiet hill and is content there. | work
+m | Nature | low | 3 | gardener @ Manor | A nobleman who once only walked in gardens and now likes working in one. | work
+m | Nature | high | 1 | falconer @ Castle | A master falconer who opens up a little when people ask about his birds. | talk
+m | Nature | high | 2 | tea master @ Terraced hill | A cool tea master whose guests come from far away and slowly become his friends. | talk
+m | Nature | high | 3 | rare flower breeder @ Terraced hill | A reserved man who is tender only with his flowers. | work
+m | Animal Handling | low | 1 | falconer @ Castle | A lonely man who is touched that his falcon always comes back to him. | work
+m | Animal Handling | low | 2 | horse breeder @ Ranch | A nobleman who grew up with fine horses and is happy to breed them. | work
+m | Animal Handling | low | 3 | pigeon keeper @ Town house | A quiet man who keeps pigeons and has become fond of them. | leisure
+m | Animal Handling | high | 1 | falconer @ Castle | A famous falconer who is glad when people admire the birds instead of him. | work
+m | Animal Handling | high | 2 | horse breeder @ Ranch | A proud breeder of the best horses who sells them only to people he respects. | talk
+m | Animal Handling | high | 3 | rich idler @ Manor | A nobleman who keeps many animals at his manor because he likes their company. | leisure
+m | Cooking | low | 1 | butler @ Manor | A prince who becomes a butler and learns how much work serving people is. | walk
+m | Cooking | low | 2 | rich idler @ Manor | A nobleman who likes cooking for himself, to the surprise of his servants. | leisure
+m | Cooking | low | 3 | brewer @ Temple | A quiet man who likes brewing beer among monks who do not talk much. | work
+m | Cooking | high | 1 | tea master @ Terraced hill | A strict tea master who wants everything done correctly and quietly. | work
+m | Cooking | high | 2 | winemaker @ Terraced hill | A nobleman who is quietly proud of making one of the best wines in the world. | work
+m | Cooking | high | 3 | feast master @ Manor | A nobleman who arranges perfect feasts for others and stands apart from them himself. | idle
+m | Mining | low | 1 | archaeologist @ Library | A reserved man who finds people of the past easier than people of today. | leisure
+m | Mining | low | 2 | sculptor @ Art studio | A nobleman who enjoys carving stone, even though it is hard and dusty work. | work
+m | Mining | low | 3 | gem hunter @ Cave home | A man who looks for gems alone and does not miss society. | work
+m | Mining | high | 1 | mine owner @ Manor | A nobleman who knows mining well and looks after his miners properly. | talk
+m | Mining | high | 2 | archaeologist @ Library | A famous archaeologist who loves his studies and dislikes the attention they bring. | leisure
+m | Mining | high | 3 | sculptor @ Art studio | A great sculptor whose statues are beautiful and look as lonely as he is. | work
+m | Smithing | low | 1 | goldsmith @ Workshop | A nobleman with good taste who makes simple, elegant jewellery. | work
+m | Smithing | low | 2 | weaponsmith @ Castle | A nobleman who likes honest work at the forge better than life upstairs. | work
+m | Smithing | low | 3 | enchanter @ Wizard’s tower | A quiet man who enchants things in his tower and keeps his door closed. | work
+m | Smithing | high | 1 | royal swordsmith @ Castle | A nobleman who used to carry fine swords and now makes the finest of all. | work
+m | Smithing | high | 2 | gem cutter @ Workshop | A calm, exact man who is one of the best gem cutters in the world. | work
+m | Smithing | high | 3 | enchanter @ Wizard’s tower | A famous enchanter who is happy that people now admire him for his work. | work
+m | Crafting | low | 1 | lighthouse keeper @ Harbour | A man who chose a lonely lighthouse and finds the evenings there long. | rest
+m | Crafting | low | 2 | bowyer @ Cabin in the woods | A quiet man who makes good bows in the woods and enjoys the solitude. | work
+m | Crafting | low | 3 | glassblower @ Workshop | A cool man who has found a craft that he loves warmly. | work
+m | Crafting | high | 1 | instrument maker @ Workshop | A reserved man who makes wonderful instruments and is moved when others play them. | work
+m | Crafting | high | 2 | architect @ Town house | A nobleman who designs grand houses and would like a smaller, warmer one himself. | work
+m | Crafting | high | 3 | clockmaker @ Workshop | A precise, orderly man who feels at ease among his clocks. | work
+m | Tailoring | low | 1 | tailor @ Shop | A well-dressed nobleman who now makes good clothes for ordinary people. | work
+m | Tailoring | low | 2 | weaver @ Workshop | A lonely man who finds weaving calming and likes the steady days. | work
+m | Tailoring | low | 3 | rich idler @ Manor | A nobleman who dresses perfectly every day, although hardly anyone comes to see him. | idle
+m | Tailoring | high | 1 | court tailor @ Castle | A cool court tailor with perfect taste who tells everyone politely what suits them. | talk
+m | Tailoring | high | 2 | tapestry weaver @ Castle | A reserved man who puts his memories of the company into his great tapestries. | work
+m | Tailoring | high | 3 | rich idler @ Manor | An elegant nobleman whose clothes everyone copies, though he takes no notice. | walk
+m | Artistry | low | 1 | artist’s model @ Art studio | A handsome man who likes modelling because nobody expects him to talk. | idle
+m | Artistry | low | 2 | musician @ Theatre | A shy man behind cool manners who finds it easier to play than to speak. | work
+m | Artistry | low | 3 | poet @ Garden cottage | A lonely man who writes poems about love and shows them to nobody. | work
+m | Artistry | high | 1 | musician @ Theatre | A brilliant musician who is adored by the public and goes home alone. | work
+m | Artistry | high | 2 | court painter @ Castle | A man who was always looked at and is now learning to look at others. | work
+m | Artistry | high | 3 | poet @ Garden cottage | A famous poet who can finally say in his poems that he is lonely. | leisure

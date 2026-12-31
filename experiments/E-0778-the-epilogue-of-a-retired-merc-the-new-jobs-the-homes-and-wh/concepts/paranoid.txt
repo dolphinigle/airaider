@@ -1,0 +1,252 @@
+m | Melee | low | 1 | gatekeeper @ Castle | A suspicious man who is paid to question everyone who wants to come in. | talk
+m | Melee | low | 2 | night watchman @ Town house | A wary man who checks every lock in the house all night long. | walk
+m | Melee | low | 3 | weaponsmith @ Workshop | A distrustful man who makes good swords but worries about who buys them. | idle
+m | Melee | high | 1 | captain of the guard @ Castle | A watchful man who keeps the king safe because he trusts nobody. | walk
+m | Melee | high | 2 | masked avenger @ Town house | A suspicious man who fights criminals at night and hides who he is. | attack
+m | Melee | high | 3 | monster hunter @ Open road | A tense man who likes monsters better than people, because they do not pretend. | attack
+m | Ranged | low | 1 | gatekeeper @ Castle | A wary man who watches the road from above the gate and likes the distance. | idle
+m | Ranged | low | 2 | trapper @ Cabin in the woods | A suspicious man who lives alone in the woods with traps all around him. | walk
+m | Ranged | low | 3 | night watchman @ Town hall | A watchful man who guards the town hall at night and suspects everyone who works there. | walk
+m | Ranged | high | 1 | captain of the guard @ Castle | A suspicious man whose guards find him hard to please, but the castle is safe. | angry
+m | Ranged | high | 2 | gunsmith @ Workshop | A famous gunsmith who tests every gun himself because he trusts no one else’s work. | attack
+m | Ranged | high | 3 | royal huntsman @ Cabin in the woods | A wary man who hunts for the king and is glad to live far from court. | attack
+m | Magic | low | 1 | wizard @ Wizard’s tower | A suspicious man who feels safe in a tower with magic on the door. | work
+m | Magic | low | 2 | enchanter @ Workshop | A nervous man who makes magic charms that protect people from their enemies. | work
+m | Magic | low | 3 | curse breaker @ Town house | A suspicious man who takes people seriously when they think they are cursed. | work
+m | Magic | high | 1 | wizard @ Wizard’s tower | A great wizard who keeps his discoveries secret because he fears thieves. | idle
+m | Magic | high | 2 | enchanter @ Wizard’s tower | A distrustful man who makes the best magic locks in the world. | work
+m | Magic | high | 3 | golem maker @ Wizard’s tower | A man who trusts nobody and builds golems to guard him. | work
+m | Spirit | low | 1 | hermit @ Cave home | A suspicious man who hides from people in a cave and sleeps better there. | rest
+m | Spirit | low | 2 | curse breaker @ Town house | A wary man who lifts curses and always wants to know who sent them. | talk
+m | Spirit | low | 3 | exorcist @ Graveyard | A tense man who always felt watched and now drives out the ghosts who do it. | work
+m | Spirit | high | 1 | hermit @ Mountain hut | A holy man who went up a mountain to be left alone, but visitors keep coming. | angry
+m | Spirit | high | 2 | curse breaker @ Town house | A famous curse breaker who warns people that they trust others too easily. | talk
+m | Spirit | high | 3 | exorcist @ Graveyard | A suspicious man who finds hidden demons that everyone else has missed. | work
+m | Leadership | low | 1 | night watch sergeant @ Town hall | A suspicious man who sends his watchmen round the town twice, to be sure. | work
+m | Leadership | low | 2 | harbour master @ Harbour | A distrustful man who wants to know what every ship is really carrying. | talk
+m | Leadership | low | 3 | sheriff @ Town hall | A suspicious sheriff in a quiet town where hardly anything bad happens. | walk
+m | Leadership | high | 1 | captain of the guard @ Castle | A distrustful man who leads the royal guard and checks on his own guards too. | work
+m | Leadership | high | 2 | prison warden @ Prison | A wary man who runs a prison from which nobody has ever escaped. | walk
+m | Leadership | high | 3 | royal adviser @ Castle | A suspicious man who warns the king about everyone, and is sometimes right. | talk
+m | Negotiation | low | 1 | pawnbroker @ Shop | A suspicious man who asks where everything comes from before he pays for it. | work
+m | Negotiation | low | 2 | toll collector @ Post station | A wary man who likes knowing exactly who passes by on the road. | talk
+m | Negotiation | low | 3 | fence @ Shop | A nervous man who sells stolen goods and is always afraid of being caught. | idle
+m | Negotiation | high | 1 | banker @ Town hall | A distrustful man whom people trust with their money because he is so careful. | work
+m | Negotiation | high | 2 | tax collector @ Town hall | A suspicious man who is sure that everybody is hiding money from him. | angry
+m | Negotiation | high | 3 | lawyer @ Town hall | A famous lawyer who looks for the trick in every contract. | work
+m | Intimidation | low | 1 | detective @ Town house | A suspicious man who makes people nervous until they tell him the truth. | talk
+m | Intimidation | low | 2 | gatekeeper @ Castle | A tense man who frightens off strangers, and sometimes invited guests too. | angry
+m | Intimidation | low | 3 | night watch sergeant @ Town hall | A stern night watchman who stops everyone who is out after dark. | work
+m | Intimidation | high | 1 | detective @ Town house | A great detective who suspects everybody, so the guilty one never gets away. | work
+m | Intimidation | high | 2 | prison warden @ Prison | A distrustful man who feels at ease where everyone is locked up. | idle
+m | Intimidation | high | 3 | crime lord @ Manor | A powerful criminal who has real enemies now and trusts none of his own people. | idle
+m | Roguery | low | 1 | detective @ Town house | A suspicious man who follows people for a living and enjoys it. | walk
+m | Roguery | low | 2 | locksmith @ Workshop | A nervous man who makes strong locks for people who worry like he does. | work
+m | Roguery | low | 3 | smuggler @ Bandit hideout | A careful smuggler who is never caught because he always expects a trap. | walk
+m | Roguery | high | 1 | spy @ Tavern | A master spy who sits in a tavern and listens to everyone. | rest
+m | Roguery | high | 2 | detective @ Town house | A famous detective who solves cases but never believes they are really over. | idle
+m | Roguery | high | 3 | gem hunter @ Cave home | A secretive man who finds rare gems and tells nobody where. | walk
+m | Lore | low | 1 | detective @ Town house | A suspicious man who does small cases and sees a big plot behind them. | talk
+m | Lore | low | 2 | lawyer @ Town hall | A distrustful man who protects ordinary people from being cheated. | talk
+m | Lore | low | 3 | wanderer @ Open road | A wary man who keeps moving so that nobody can find him. | walk
+m | Lore | high | 1 | detective @ Town house | A brilliant detective who reads everything twice and believes none of it. | work
+m | Lore | high | 2 | star watcher @ Wizard’s tower | A man who always felt watched and now does the watching, up at the stars. | idle
+m | Lore | high | 3 | historian @ Library | A great historian who looks for the secret plots behind old wars. | work
+m | Doctor | low | 1 | herbalist @ Swamp hut | A wary man who treats the sick in a swamp where few people bother him. | work
+m | Doctor | low | 2 | apothecary @ Shop | A suspicious man who asks every customer what the medicine is for. | talk
+m | Doctor | low | 3 | animal doctor @ Ranch | A distrustful man who likes his patients because animals do not lie. | work
+m | Doctor | high | 1 | herbalist @ Swamp hut | A famous healer who lives in a swamp so that he is hard to find. | walk
+m | Doctor | high | 2 | royal physician @ Castle | A suspicious doctor who thinks of poison every time the king feels sick. | work
+m | Doctor | high | 3 | apothecary @ House of healing | A careful man who checks every medicine again and never makes a mistake. | work
+m | Alchemy | low | 1 | food taster @ Castle | A man who always feared poison and now gets paid to look for it. | idle
+m | Alchemy | low | 2 | moonshiner @ Cabin in the woods | A nervous man who makes strong drink in secret and hides from the law. | work
+m | Alchemy | low | 3 | potion maker @ Swamp hut | A wary man who sells good potions but does not like customers at his door. | angry
+m | Alchemy | high | 1 | potion maker @ Swamp hut | A distrustful man who makes the best antidotes in the world. | work
+m | Alchemy | high | 2 | alchemist @ Laboratory | A great alchemist who is sure that others want to steal his work. | work
+m | Alchemy | high | 3 | herbalist @ Swamp hut | A suspicious man who gathers his own herbs because he trusts no seller. | walk
+m | Athletics | low | 1 | charcoal burner @ Cabin in the woods | A tense man who finds hard work in the lonely woods good for him. | rest
+m | Athletics | low | 2 | wanderer @ Open road | A suspicious man who walks from town to town and never tells people his name. | walk
+m | Athletics | low | 3 | gravekeeper @ Graveyard | A distrustful man who gets on well with the dead because they want nothing. | idle
+m | Athletics | high | 1 | wanderer @ Open road | A man who walks faster and farther than anyone, so nobody can follow him. | walk
+m | Athletics | high | 2 | pearl diver @ Fishing village | A tense man who only feels alone and safe deep under the water. | rest
+m | Athletics | high | 3 | mountain guide @ Mountain hut | A wary guide who sees every danger early and brings everyone home. | walk
+m | Survival | low | 1 | hermit @ Cave home | A suspicious man who lives alone in a cave and needs nobody. | work
+m | Survival | low | 2 | trapper @ Cabin in the woods | A wary man who catches animals and worries about being caught himself. | idle
+m | Survival | low | 3 | beacon keeper @ Mountain hut | A watchful man who waits for the enemy every night, ready to light the fire. | idle
+m | Survival | high | 1 | hermit @ Cave home | A man who has hidden himself so well that he can finally relax. | rest
+m | Survival | high | 2 | wanderer @ Open road | A distrustful man who sleeps outdoors because he does not trust inns. | work
+m | Survival | high | 3 | gem hunter @ Cave home | A famous gem hunter who fears for his treasure day and night. | angry
+m | Nature | low | 1 | mushroom grower @ Cave home | A wary man who grows mushrooms in the dark, where nobody watches him. | work
+m | Nature | low | 2 | forest warden @ Cabin in the woods | A suspicious man who protects the forest and follows everyone who enters it. | walk
+m | Nature | low | 3 | potion maker @ Swamp hut | A tense man who makes calming potions and needs them most himself. | rest
+m | Nature | high | 1 | potion maker @ Swamp hut | A secretive man whose potions are famous but who tells nobody what is in them. | talk
+m | Nature | high | 2 | royal huntsman @ Cabin in the woods | A suspicious man who leads the royal hunt and worries about the king’s safety. | idle
+m | Nature | high | 3 | forest sage @ Sacred grove | A wise man who trusts trees more than the people who ask his advice. | idle
+m | Animal Handling | low | 1 | dog trainer @ Village | A distrustful man who trains guard dogs and trusts only them. | work
+m | Animal Handling | low | 2 | goose keeper @ Farm | A nervous man who loves his geese because they are as watchful as he is. | walk
+m | Animal Handling | low | 3 | beekeeper @ Garden cottage | A wary man who likes bees because they keep visitors away. | work
+m | Animal Handling | high | 1 | dog trainer @ Beast yard | A suspicious man who trains the best guard dogs in the world. | work
+m | Animal Handling | high | 2 | dragon keeper @ Cave home | A distrustful man who sleeps well at last because a dragon guards him. | rest
+m | Animal Handling | high | 3 | falconer @ Castle | A wary man at court who prefers his falcons to the nobles. | work
+m | Cooking | low | 1 | food taster @ Castle | A suspicious man who does not trust the kitchen and says so. | angry
+m | Cooking | low | 2 | frog catcher @ Swamp hut | A wary man who lives quietly in the swamp and eats what he catches. | work
+m | Cooking | low | 3 | ship’s cook @ Ship | A suspicious cook who is stuck on a ship with people he does not trust. | work
+m | Cooking | high | 1 | palace cook @ Castle | A distrustful man who cooks for the king and lets nobody near his pots. | angry
+m | Cooking | high | 2 | winemaker @ Terraced hill | A great winemaker who is sure that the neighbours are after his secret. | walk
+m | Cooking | high | 3 | cheese maker @ Farm | A tense man who becomes a little calmer making fine cheese on a farm. | rest
+m | Mining | low | 1 | gem hunter @ Cave home | A nervous man who finds a few gems and hides them well. | work
+m | Mining | low | 2 | gold digger @ Open road | A suspicious man who digs for gold alone because partners might steal it. | work
+m | Mining | low | 3 | treasure hunter @ Old ruins | A wary man who searches ruins and always expects the traps. | walk
+m | Mining | high | 1 | gem hunter @ Cave home | A rich gem hunter who trusts nobody enough to share his success. | idle
+m | Mining | high | 2 | tunnel builder @ Town house | A wary man who builds secret ways out for people with enemies. | work
+m | Mining | high | 3 | treasure hunter @ Old ruins | A famous treasure hunter who is sure that rivals are following him. | talk
+m | Smithing | low | 1 | locksmith @ Workshop | A careful man who tests each lock many times before he sells it. | work
+m | Smithing | low | 2 | gunsmith @ Workshop | A suspicious man who repairs guns and asks who they will be used on. | talk
+m | Smithing | low | 3 | enchanter @ Wizard’s tower | A wary man who makes magic rings that warn people of danger. | work
+m | Smithing | high | 1 | gunsmith @ Workshop | A master gunsmith who worries that his guns will be turned against him. | idle
+m | Smithing | high | 2 | inventor @ Laboratory | A suspicious man who invents alarms and is very good at it. | work
+m | Smithing | high | 3 | enchanter @ Wizard’s tower | A distrustful man who makes the strongest magic armour because he fears attack. | work
+m | Crafting | low | 1 | lighthouse keeper @ Harbour | A watchful man who likes seeing every ship long before it arrives. | idle
+m | Crafting | low | 2 | bowyer @ Cabin in the woods | A wary man who makes bows alone in the woods and enjoys the peace. | work
+m | Crafting | low | 3 | stonemason @ Workshop | A nervous man who builds thick walls because walls make him feel safe. | work
+m | Crafting | high | 1 | golem maker @ Wizard’s tower | A lonely, distrustful man who builds golems because they will never betray him. | leisure
+m | Crafting | high | 2 | tunnel builder @ Town house | A master of secret tunnels who worries about how many people know them. | talk
+m | Crafting | high | 3 | inventor @ Laboratory | A great inventor who hides his plans from everybody, even his helpers. | angry
+m | Tailoring | low | 1 | shoemaker @ Workshop | A tense man who finds that making shoes is quiet, safe work. | work
+m | Tailoring | low | 2 | weaver @ Workshop | A wary man who works at his loom and keeps an eye on the street. | work
+m | Tailoring | low | 3 | net mender @ Fishing village | A suspicious man in a friendly village who cannot believe people are just being kind. | idle
+m | Tailoring | high | 1 | tapestry weaver @ Workshop | A great weaver who puts secret warnings into his tapestries. | work
+m | Tailoring | high | 2 | weaver @ Workshop | A famous weaver who guards his patterns from other weavers. | angry
+m | Tailoring | high | 3 | tailor @ Workshop | A suspicious man who makes fine clothes with hidden pockets and protection inside. | work
+m | Artistry | low | 1 | novelist @ Town house | A suspicious man who writes crime stories in which nobody can be trusted. | leisure
+m | Artistry | low | 2 | goldsmith @ Workshop | A nervous man who loves working with gold but fears thieves. | work
+m | Artistry | low | 3 | painter @ Art studio | A wary man who paints people well because he watches them so closely. | work
+m | Artistry | high | 1 | forger @ Town house | A master forger who is always afraid that somebody will talk. | idle
+m | Artistry | high | 2 | goldsmith @ Workshop | A distrustful man who makes crowns and lets nobody else touch the gold. | work
+m | Artistry | high | 3 | novelist @ Town house | A famous writer of spy stories who believes most of them are true. | talk
+w | Melee | low | 1 | gatekeeper @ Castle | A distrustful woman who guards the gate well because no excuse works on her. | idle
+w | Melee | low | 2 | night watchman @ Town house | A tense woman who could not sleep anyway, so she guards a house at night. | walk
+w | Melee | low | 3 | caravan guard @ Caravan | A wary woman who protects traders and thinks they are far too trusting. | walk
+w | Melee | high | 1 | captain of the guard @ Castle | A suspicious woman who trains the royal guard to trust nobody. | attack
+w | Melee | high | 2 | masked avenger @ Town house | A distrustful woman who fights for justice alone because she trusts no one to help. | attack
+w | Melee | high | 3 | weaponsmith @ Workshop | A famous weaponsmith who refuses to sell to anyone she has doubts about. | talk
+w | Ranged | low | 1 | night watchman @ Town house | A watchful woman who sits at a dark window all night and misses nothing. | idle
+w | Ranged | low | 2 | trapper @ Cabin in the woods | A suspicious woman who left town for the woods and feels safer there. | rest
+w | Ranged | low | 3 | beacon keeper @ Mountain hut | A wary woman who can see from her mountain if anyone is coming. | idle
+w | Ranged | high | 1 | captain of the guard @ Castle | A watchful woman who protects the queen and never takes a day off. | walk
+w | Ranged | high | 2 | gunsmith @ Workshop | A tense woman who makes the finest guns and always keeps one near her. | attack
+w | Ranged | high | 3 | bowyer @ Cabin in the woods | A master bowyer who lives far away and is choosy about her customers. | talk
+w | Magic | low | 1 | wizard @ Wizard’s tower | A suspicious woman who studies magic that shows her who is near. | work
+w | Magic | low | 2 | witch @ Swamp hut | A wary woman who lets people fear her so that they stay away. | idle
+w | Magic | low | 3 | curse breaker @ Town house | A suspicious woman who checks for curses everywhere and often finds small ones. | work
+w | Magic | high | 1 | witch @ Swamp hut | A powerful witch who protects herself with more spells than she needs. | work
+w | Magic | high | 2 | golem maker @ Laboratory | A distrustful woman who prefers golem helpers because they cannot tell her secrets. | work
+w | Magic | high | 3 | curse breaker @ Town house | A great curse breaker who worries that angry witches want revenge on her. | walk
+w | Spirit | low | 1 | hermit @ Mountain hut | A tense woman who lives alone on a mountain and is slowly finding peace. | rest
+w | Spirit | low | 2 | curse breaker @ Graveyard | A wary woman who guards a graveyard against curses that others do not notice. | work
+w | Spirit | low | 3 | fortune teller @ Cave home | A suspicious woman who sees enemies in everybody’s future and warns them. | talk
+w | Spirit | high | 1 | hermit @ Cave home | A holy woman who prays alone in a cave and does not trust pilgrims. | work
+w | Spirit | high | 2 | cult leader @ Old ruins | A suspicious woman whose many followers believe in her hidden enemies too. | talk
+w | Spirit | high | 3 | curse breaker @ Graveyard | A wary woman who breaks the oldest curses because she never takes risks. | work
+w | Leadership | low | 1 | harbour master @ Harbour | A watchful woman who keeps smugglers out because she believes no captain. | angry
+w | Leadership | low | 2 | night watch sergeant @ Town hall | A wary woman who keeps her town safe while everyone else sleeps soundly. | walk
+w | Leadership | low | 3 | mine foreman @ Mining town | A nervous woman who checks the mine again and again, so nobody gets hurt. | work
+w | Leadership | high | 1 | prison warden @ Prison | A distrustful woman whom no prisoner can fool, however nice they are. | walk
+w | Leadership | high | 2 | royal adviser @ Castle | A suspicious woman who protects the queen from false friends. | talk
+w | Leadership | high | 3 | captain of the guard @ Castle | A suspicious woman who is a strict captain and finds it hard to praise anyone. | work
+w | Negotiation | low | 1 | toll collector @ Post station | A suspicious woman who questions travellers for so long that they complain. | talk
+w | Negotiation | low | 2 | lawyer @ Town hall | A distrustful woman who defends people because she knows how it feels to be hunted. | talk
+w | Negotiation | low | 3 | pawnbroker @ Shop | A careful woman whom nobody can cheat with false gold. | work
+w | Negotiation | high | 1 | royal adviser @ Castle | A wary woman who makes good treaties because she expects the other side to lie. | work
+w | Negotiation | high | 2 | banker @ Town hall | A nervous woman who guards other people’s money and worries about it every night. | idle
+w | Negotiation | high | 3 | tax collector @ Town hall | A suspicious woman who is good at finding hidden money and proud of it. | work
+w | Intimidation | low | 1 | detective @ Town house | A distrustful woman who questions everybody, even the people who hire her. | talk
+w | Intimidation | low | 2 | gatekeeper @ Castle | A tense woman who likes having a big gate between herself and everyone else. | idle
+w | Intimidation | low | 3 | tax collector @ Town hall | A suspicious woman who does not mind being disliked, because she expected it. | walk
+w | Intimidation | high | 1 | detective @ Town house | A famous detective whose suspicious stare makes criminals confess. | work
+w | Intimidation | high | 2 | tax collector @ Town hall | A distrustful woman who makes even the richest lords pay everything they owe. | angry
+w | Intimidation | high | 3 | captain of the guard @ Castle | A wary woman who scares off traitors and the honest courtiers as well. | angry
+w | Roguery | low | 1 | detective @ Town house | A wary woman who searches for lost things and suspects the neighbours. | walk
+w | Roguery | low | 2 | locksmith @ Workshop | A suspicious woman who loves locks and has the safest home in town. | work
+w | Roguery | low | 3 | gem hunter @ Cave home | A secretive woman who looks for gems alone and likes it that way. | walk
+w | Roguery | high | 1 | detective @ Town house | A great detective who sees through every lie but finds it hard to have friends. | idle
+w | Roguery | high | 2 | spy @ Castle | A suspicious woman who is a perfect spy because she notices everything. | walk
+w | Roguery | high | 3 | smuggler @ Bandit hideout | A careful woman who runs a smuggling ring and always fears a traitor. | angry
+w | Lore | low | 1 | detective @ Town house | A suspicious woman who takes the cases that nobody else believes in. | work
+w | Lore | low | 2 | novelist @ Garden cottage | A tense woman who puts her fears into stories and feels better for it. | leisure
+w | Lore | low | 3 | lawyer @ Town hall | A careful woman who warns people never to sign anything too quickly. | talk
+w | Lore | high | 1 | detective @ Town house | A brilliant detective who finds real plots and feels she was right all along. | celebrate
+w | Lore | high | 2 | novelist @ Town house | A famous author of mysteries who hides from her readers. | idle
+w | Lore | high | 3 | antique dealer @ Shop | A distrustful woman who is the best in the world at spotting fakes. | work
+w | Doctor | low | 1 | herbalist @ Swamp hut | A wary woman who is gruff with visitors but heals them anyway. | work
+w | Doctor | low | 2 | apothecary @ House of healing | A nervous woman who keeps the medicines locked up and counts them often. | idle
+w | Doctor | low | 3 | animal doctor @ Farm | A suspicious woman who is gentle with animals and short with their owners. | work
+w | Doctor | high | 1 | herbalist @ Swamp hut | A great healer who knows every poison and expects to need the cures. | work
+w | Doctor | high | 2 | royal physician @ Castle | A distrustful woman who lets nobody else near the queen when she is ill. | angry
+w | Doctor | high | 3 | apothecary @ Shop | A famous apothecary who mixes everything herself because she trusts no supplier. | work
+w | Alchemy | low | 1 | food taster @ Castle | A wary woman who can smell poison and finally feels useful. | idle
+w | Alchemy | low | 2 | witch @ Swamp hut | A suspicious woman who brews simple potions and never lets anyone inside. | work
+w | Alchemy | low | 3 | moonshiner @ Cabin in the woods | A distrustful woman who sells secret drink only to people she knows well. | talk
+w | Alchemy | high | 1 | witch @ Swamp hut | A powerful witch who brews truth potions because she thinks everyone lies. | work
+w | Alchemy | high | 2 | alchemist @ Laboratory | A tense woman who does great work behind a door with many locks. | work
+w | Alchemy | high | 3 | herbalist @ Swamp hut | A famous herbalist who wonders what people really want from her. | talk
+w | Athletics | low | 1 | woodcutter @ Cabin in the woods | A tense woman who likes chopping wood where she can hear anyone coming. | idle
+w | Athletics | low | 2 | wanderer @ Open road | A wary woman who never stays in one place for long and likes it. | walk
+w | Athletics | low | 3 | mountain guide @ Mountain hut | A suspicious woman who leads strangers over the mountain and keeps an eye on them. | walk
+w | Athletics | high | 1 | wanderer @ Open road | A distrustful woman who has crossed the whole world and still looks behind her. | walk
+w | Athletics | high | 2 | mountain guide @ Mountain hut | A great climber who feels safest on peaks that nobody else can reach. | rest
+w | Athletics | high | 3 | pearl diver @ Fishing village | A secretive woman who finds the best pearls and will not say where. | walk
+w | Survival | low | 1 | hermit @ Cabin in the woods | A suspicious woman who hides in the woods, though nobody is looking for her. | idle
+w | Survival | low | 2 | trapper @ Cabin in the woods | A careful woman who is good with traps because she always expects them. | work
+w | Survival | low | 3 | lighthouse keeper @ Harbour | A wary woman who worries about everyone at sea and never lets the light go out. | idle
+w | Survival | high | 1 | hermit @ Mountain hut | A wary woman who is ready for any disaster and lives well alone. | work
+w | Survival | high | 2 | treasure hunter @ Open road | A distrustful woman who finds great treasures but never tells anyone her plans. | walk
+w | Survival | high | 3 | royal huntsman @ Cabin in the woods | A watchful woman who is a great hunter because she notices every track. | attack
+w | Nature | low | 1 | mushroom grower @ Cave home | A suspicious woman who enjoys growing her own food, because she knows it is safe. | work
+w | Nature | low | 2 | forest warden @ Cabin in the woods | A distrustful woman who guards the forest and thinks every visitor is a poacher. | angry
+w | Nature | low | 3 | herbalist @ Swamp hut | A tense woman who grows calmer among her herbs. | work
+w | Nature | high | 1 | potion maker @ Swamp hut | A suspicious woman whose potions are the best, but who dislikes selling to strangers. | idle
+w | Nature | high | 2 | herbalist @ Swamp hut | A great herbalist who will not teach anyone because students might be spies. | angry
+w | Nature | high | 3 | falconer @ Beast yard | A watchful woman who loves falcons because they see everything. | idle
+w | Animal Handling | low | 1 | dog trainer @ Beast yard | A distrustful woman who is only soft and kind with her dogs. | work
+w | Animal Handling | low | 2 | pigeon keeper @ Town house | A nervous woman who loves her pigeons but worries about who reads the messages. | work
+w | Animal Handling | low | 3 | reindeer herder @ Nomad camp | A wary woman who likes the open plains, where nobody can sneak up. | walk
+w | Animal Handling | high | 1 | dog trainer @ Beast yard | A suspicious woman who teaches dogs for kings to find hidden enemies. | work
+w | Animal Handling | high | 2 | falconer @ Beast yard | A famous falconer who trusts her birds completely and people not at all. | work
+w | Animal Handling | high | 3 | dragon keeper @ Cave home | A wary woman who gets on with dragons because they are suspicious too. | work
+w | Cooking | low | 1 | food taster @ Castle | A suspicious woman who eats very well now but cannot enjoy it. | idle
+w | Cooking | low | 2 | frog catcher @ Swamp hut | A wary woman who likes the swamp because the frogs go quiet when somebody comes. | walk
+w | Cooking | low | 3 | housekeeper @ Manor | A distrustful woman who keeps all the keys and suspects the other servants. | walk
+w | Cooking | high | 1 | palace cook @ Castle | A wary woman who is proud that nobody was ever poisoned at her table. | work
+w | Cooking | high | 2 | brewer @ Temple | A suspicious woman who brews famous beer among monks and wonders why they are so nice. | idle
+w | Cooking | high | 3 | cheese maker @ Ranch | A master cheese maker who keeps her recipe secret from everyone. | talk
+w | Mining | low | 1 | gem hunter @ Cave home | A nervous woman who digs for gems and hides the entrance to her cave. | work
+w | Mining | low | 2 | archaeologist @ Library | A suspicious woman who thinks somebody is hiding the truth about the past. | talk
+w | Mining | low | 3 | gold digger @ Mining town | A distrustful woman who digs for gold among people who all want the same gold. | work
+w | Mining | high | 1 | tunnel builder @ Town house | A careful woman who builds hiding places that nobody can find. | work
+w | Mining | high | 2 | gem hunter @ Cave home | A famous gem hunter who does not trust any buyer. | angry
+w | Mining | high | 3 | archaeologist @ Library | A great archaeologist who doubts everything and is therefore often right. | idle
+w | Smithing | low | 1 | locksmith @ Workshop | A wary woman who worries that others do not lock their doors properly. | talk
+w | Smithing | low | 2 | enchanter @ Wizard’s tower | A suspicious woman who enchants keys and bolts so that no thief gets in. | work
+w | Smithing | low | 3 | gunsmith @ Workshop | A tense woman who makes small guns for people who are afraid. | work
+w | Smithing | high | 1 | enchanter @ Wizard’s tower | A great enchanter who never tells buyers everything that her work can do. | idle
+w | Smithing | high | 2 | gunsmith @ Workshop | A distrustful woman who makes excellent guns that only their owners can fire. | work
+w | Smithing | high | 3 | gem cutter @ Workshop | A nervous woman who cuts the world’s finest gems and counts them every evening. | idle
+w | Crafting | low | 1 | bowyer @ Cabin in the woods | A suspicious woman who enjoys making bows but not meeting the people who buy them. | work
+w | Crafting | low | 2 | coffin maker @ Graveyard | A suspicious woman who makes coffins and always wonders how the person really died. | work
+w | Crafting | low | 3 | lighthouse keeper @ Harbour | A tense woman who feels safe in a tower with one door and one key. | rest
+w | Crafting | high | 1 | tunnel builder @ Town house | A wary woman who always wanted a way out and now builds them for others. | work
+w | Crafting | high | 2 | golem maker @ Wizard’s tower | A famous golem maker who sometimes wonders if her golems are watching her. | idle
+w | Crafting | high | 3 | bowyer @ Cabin in the woods | A careful woman who makes perfect bows because she checks everything three times. | work
+w | Tailoring | low | 1 | weaver @ Workshop | A wary woman who lives a quiet life at her loom and waits for trouble. | work
+w | Tailoring | low | 2 | housekeeper @ Manor | A watchful woman who looks after a trusting family that needs somebody careful. | walk
+w | Tailoring | low | 3 | net mender @ Fishing village | A suspicious woman who mends nets and slowly begins to trust her neighbours. | work
+w | Tailoring | high | 1 | tapestry weaver @ Workshop | A distrustful woman who weaves for kings but asks what they want it for. | talk
+w | Tailoring | high | 2 | flag and sail maker @ Fishing village | A careful woman whose sails never tear because she checks every seam again. | work
+w | Tailoring | high | 3 | costume maker @ Theatre | A wary woman who makes wonderful disguises and likes to wear them herself. | work
+w | Artistry | low | 1 | novelist @ Garden cottage | A suspicious woman who writes thrillers and fears that somebody will steal her ideas. | idle
+w | Artistry | low | 2 | puppeteer @ Theatre | A tense woman who likes the puppet stage because the audience cannot see her. | leisure
+w | Artistry | low | 3 | sculptor @ Art studio | A wary woman who likes statues because they are company she can trust. | work
+w | Artistry | high | 1 | forger @ Art studio | A careful woman whose forgeries are perfect because she fears being found out. | work
+w | Artistry | high | 2 | painter @ Art studio | A famous painter who shows what people are hiding behind their smiles. | work
+w | Artistry | high | 3 | novelist @ Garden cottage | A famous novelist who writes under a false name and trusts no publisher. | rest

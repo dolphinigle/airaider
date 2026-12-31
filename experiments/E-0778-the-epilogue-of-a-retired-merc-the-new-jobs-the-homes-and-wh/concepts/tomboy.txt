@@ -1,0 +1,126 @@
+w | Melee | low | 1 | wrestling coach @ Fighting school | A sporty woman who loves wrestling with her students every day. | work
+w | Melee | low | 2 | pirate @ Ship | A tough woman who wants to be the first one in every fight at sea. | attack
+w | Melee | low | 3 | monster hunter @ Open road | A blunt woman who hunts small monsters and is proud of her bruises. | walk
+w | Melee | high | 1 | wrestling coach @ Fighting school | A famous wrestler who is looking for a student who can beat her. | talk
+w | Melee | high | 2 | arena champion @ Arena | A born competitor who is happiest when she wins in front of everyone. | celebrate
+w | Melee | high | 3 | pirate @ Ship | A feared pirate who treats her crew as friends and equals. | leisure
+w | Ranged | low | 1 | hunter @ Cabin in the woods | An active woman who likes living outdoors, where nobody expects her to dress up. | walk
+w | Ranged | low | 2 | trick archer @ Circus | A cheerful archer who likes it when people dare her to try harder shots. | attack
+w | Ranged | low | 3 | monster hunter @ Open road | A restless woman who hunts monsters because she could never sit still. | attack
+w | Ranged | high | 1 | shooting champion @ Arena | A woman who loves contests and trains hard to stay the best shot. | work
+w | Ranged | high | 2 | arena champion @ Arena | A champion who enjoys winning but gets embarrassed when fans call her pretty. | idle
+w | Ranged | high | 3 | monster hunter @ Open road | A famous hunter who always takes the most dangerous monsters for herself. | attack
+w | Magic | low | 1 | flying carpet weaver @ Caravan | A sporty woman who makes flying carpets because she loves to fly fast. | celebrate
+w | Magic | low | 2 | furnace mage @ Workshop | A tough woman who likes hot, hard work and does not mind small burns. | work
+w | Magic | low | 3 | stage magician @ Circus | A tomboy who enjoys doing magic shows but refuses to wear a pretty costume. | talk
+w | Magic | high | 1 | flying carpet weaver @ Caravan | A competitive woman who makes the fastest flying carpets in the world. | work
+w | Magic | high | 2 | furnace mage @ Workshop | A proud mage who wants her furnace to be hotter than anyone else’s. | celebrate
+w | Magic | high | 3 | stage magician @ Circus | A daring woman who is famous for dangerous magic tricks. | work
+w | Spirit | low | 1 | exorcist @ Graveyard | A fearless woman who chases ghosts out of the graveyard. | work
+w | Spirit | low | 2 | bell ringer @ Temple | A strong woman who enjoys climbing the tower and ringing the heavy bells. | celebrate
+w | Spirit | low | 3 | druid @ Sacred grove | A lively woman who slowly learns to be still among the trees. | rest
+w | Spirit | high | 1 | pilgrim @ Open road | A tireless woman who walks to every holy place in the world. | walk
+w | Spirit | high | 2 | exorcist @ Graveyard | A great exorcist who sees every strong spirit as a worthy opponent. | attack
+w | Spirit | high | 3 | shaman @ Nomad camp | A respected shaman who speaks plainly and is loved by the nomads for it. | talk
+w | Leadership | low | 1 | dock foreman @ Harbour | A strong woman who leads the dock workers by lifting as much as they do. | work
+w | Leadership | low | 2 | drill sergeant @ Fighting school | A sporty sergeant who makes training fun by turning it into a contest. | talk
+w | Leadership | low | 3 | caravan leader @ Nomad camp | An energetic woman who likes being at the front and always on the move. | walk
+w | Leadership | high | 1 | arena trainer @ Arena | A famous trainer who wants her fighters to win as badly as they do. | celebrate
+w | Leadership | high | 2 | drill sergeant @ Fighting school | A great sergeant who never asks soldiers to do what she cannot do herself. | work
+w | Leadership | high | 3 | ship’s captain @ Ship | A bold captain who wants her ship to be the fastest on the sea. | work
+w | Negotiation | low | 1 | harbour master @ Harbour | A blunt woman who settles the sailors’ arguments quickly and fairly. | talk
+w | Negotiation | low | 2 | postmaster @ Post station | A competitive woman who wants her post to arrive faster than anyone else’s. | walk
+w | Negotiation | low | 3 | barkeep @ Tavern | A friendly barkeep who likes joking and making bets with her guests. | talk
+w | Negotiation | high | 1 | shipowner @ Harbour | A rich shipowner who would rather be on the docks than at fancy dinners. | walk
+w | Negotiation | high | 2 | caravan trader @ Caravan | A great trader whom people trust because she says exactly what she thinks. | work
+w | Negotiation | high | 3 | auctioneer @ Market | A lively auctioneer who loves it when people try to outbid each other. | celebrate
+w | Intimidation | low | 1 | drill sergeant @ Fighting school | A tough sergeant who has no patience for recruits who complain. | angry
+w | Intimidation | low | 2 | pirate @ Ship | A loud pirate who likes scaring people more than hurting them. | work
+w | Intimidation | low | 3 | bouncer @ Tavern | A tough woman who enjoys throwing out men who think she is weak. | idle
+w | Intimidation | high | 1 | arena trainer @ Arena | A hard trainer who cannot stand it when her fighters give up. | angry
+w | Intimidation | high | 2 | pirate @ Ship | A feared pirate who is disappointed that nobody dares to fight her anymore. | idle
+w | Intimidation | high | 3 | drill sergeant @ Fighting school | A famous, strict sergeant who is secretly proud of her recruits. | talk
+w | Roguery | low | 1 | pirate @ Ship | A quick, nimble pirate who likes climbing around the ship. | leisure
+w | Roguery | low | 2 | treasure hunter @ Open road | A cheerful woman who hunts for treasure more for fun than for money. | walk
+w | Roguery | low | 3 | gambler @ Tavern | A gambler who can never say no to a bet. | leisure
+w | Roguery | high | 1 | pirate @ Ship | A famous pirate who steals from other pirates to prove she is better. | celebrate
+w | Roguery | high | 2 | treasure hunter @ Old ruins | A master treasure hunter who loves ruins full of dangerous traps. | work
+w | Roguery | high | 3 | masked avenger @ Town house | A brave woman who fights bullies at night and wants no thanks for it. | attack
+w | Lore | low | 1 | treasure hunter @ Old ruins | An impatient woman who learns that reading first helps her find more treasure. | work
+w | Lore | low | 2 | postmaster @ Post station | An active postmaster who finds sitting at a desk the hardest part of the job. | idle
+w | Lore | low | 3 | map maker @ Harbour | A sporty woman who likes to walk every path before she draws it. | walk
+w | Lore | high | 1 | explorer @ Ship | A bold explorer who wants to reach every new land first. | celebrate
+w | Lore | high | 2 | treasure hunter @ Old ruins | A famous treasure hunter who races her rivals to the greatest finds. | walk
+w | Lore | high | 3 | monster scholar @ Beast yard | A great scholar who studies monsters up close instead of only in books. | work
+w | Doctor | low | 1 | ship’s doctor @ Ship | A blunt doctor who treats sailors quickly and without any fuss. | work
+w | Doctor | low | 2 | animal doctor @ Ranch | A sturdy woman who likes treating big animals and does not mind getting kicked. | walk
+w | Doctor | low | 3 | masseur @ Hot spring | A strong woman who gives very firm massages, and her guests feel better afterwards. | work
+w | Doctor | high | 1 | mountain rescuer @ Mountain hut | A fast, brave climber who is proud to reach hurt people in time. | walk
+w | Doctor | high | 2 | animal doctor @ Ranch | A great animal doctor who is tough with people but gentle with animals. | work
+w | Doctor | high | 3 | doctor @ House of healing | A famous doctor who looks after everyone but hates being looked after herself. | rest
+w | Alchemy | low | 1 | firework maker @ Laboratory | A cheerful woman who loves making things that go bang. | celebrate
+w | Alchemy | low | 2 | brewer @ Tavern | A sporty woman who brews simple, strong beer for hard-working people. | work
+w | Alchemy | low | 3 | moonshiner @ Cabin in the woods | A free-spirited woman who enjoys making strong drink where nobody tells her what to do. | leisure
+w | Alchemy | high | 1 | firework maker @ Laboratory | A master who always wants her next firework to be the biggest ever. | work
+w | Alchemy | high | 2 | brewer @ Tavern | A famous brewer who is determined to win every beer contest. | celebrate
+w | Alchemy | high | 3 | winemaker @ Terraced hill | A great winemaker who loves hard work on the hill but not fancy wine talk. | walk
+w | Athletics | low | 1 | surfer @ Fishing village | A sporty woman who falls off her board a lot and always tries again. | leisure
+w | Athletics | low | 2 | wrestling coach @ Fighting school | A cheerful coach who teaches other women that they can be strong too. | talk
+w | Athletics | low | 3 | coconut picker @ Fishing village | A quick climber who gets paid for what she always liked doing. | rest
+w | Athletics | high | 1 | surfer @ Fishing village | One of the best surfers in the world, always waiting for a bigger wave. | idle
+w | Athletics | high | 2 | wrestling champion @ Arena | A champion who beats all the men and is always ready for the next one. | celebrate
+w | Athletics | high | 3 | acrobat @ Circus | A star acrobat who loves performing but feels silly in her glittering costume. | work
+w | Survival | low | 1 | hunter @ Cabin in the woods | A tough woman who is proud that she can live in the woods without help. | work
+w | Survival | low | 2 | mountain guide @ Mountain hut | A fast climber who has to learn to wait for slower people. | idle
+w | Survival | low | 3 | frog catcher @ Swamp hut | A tomboy who is happy to get muddy catching frogs all day. | celebrate
+w | Survival | high | 1 | mountain guide @ Mountain hut | A famous guide who wants to climb the mountains nobody has climbed yet. | walk
+w | Survival | high | 2 | monster hunter @ Village | A great hunter who keeps a village safe and feels at home there. | talk
+w | Survival | high | 3 | royal huntsman @ Cabin in the woods | A master hunter who serves the king but stays away from his balls. | rest
+w | Nature | low | 1 | coconut picker @ Fishing village | A sporty woman who likes a simple life of climbing, sun and sea. | leisure
+w | Nature | low | 2 | falconer @ Beast yard | A restless woman who learns patience from training falcons. | idle
+w | Nature | low | 3 | forest warden @ Cabin in the woods | An active woman who knows her forest well because she walks it every day. | walk
+w | Nature | high | 1 | royal huntsman @ Cabin in the woods | A blunt huntsman who tells even the nobles when they do something wrong. | angry
+w | Nature | high | 2 | falconer @ Beast yard | A famous falconer who loves training the fastest birds in the world. | celebrate
+w | Nature | high | 3 | winemaker @ Terraced hill | A great winemaker who is happiest outside among her vines with dirty hands. | work
+w | Animal Handling | low | 1 | horse breeder @ Ranch | A sporty woman who likes horses that are as lively as she is. | leisure
+w | Animal Handling | low | 2 | coach driver @ Post station | A cheerful driver who always drives a little too fast. | celebrate
+w | Animal Handling | low | 3 | farrier @ Ranch | A strong woman who stays calm with the stubborn horses others avoid. | work
+w | Animal Handling | high | 1 | racehorse trainer @ Ranch | A born racer who trains winning horses and loves every race. | celebrate
+w | Animal Handling | high | 2 | beast tamer @ Beast yard | A fearless tamer who wins the respect of the wildest beasts. | work
+w | Animal Handling | high | 3 | riding teacher @ Ranch | A famous riding teacher who tells her students to fall off and get back on. | talk
+w | Cooking | low | 1 | frog catcher @ Swamp hut | A practical woman who catches frogs and cooks them in a simple way. | work
+w | Cooking | low | 2 | ship’s cook @ Ship | A cheerful cook who makes big, plain meals for a hungry crew. | talk
+w | Cooking | low | 3 | butcher @ Market | A strong woman who is good with a cleaver and likes the hard work. | idle
+w | Cooking | high | 1 | ship’s cook @ Ship | A famous cook who turned down fine kitchens because she prefers life at sea. | work
+w | Cooking | high | 2 | brewer @ Tavern | A master brewer who enjoys drinking with her guests after work. | leisure
+w | Cooking | high | 3 | cheese maker @ Ranch | A great cheese maker who likes heavy work and sleeps well after it. | rest
+w | Mining | low | 1 | quarry worker @ Mining town | A strong woman who wants to move more stone than the men. | work
+w | Mining | low | 2 | miner @ Mining town | A tough miner who likes being one of the crew. | talk
+w | Mining | low | 3 | treasure hunter @ Old ruins | A stubborn woman who keeps digging even when she finds very little. | rest
+w | Mining | high | 1 | treasure hunter @ Open road | A great treasure hunter who gives away the jewels she would never wear. | walk
+w | Mining | high | 2 | tunnel builder @ Mining town | A famous tunnel builder who takes on mountains that others call impossible. | work
+w | Mining | high | 3 | gem hunter @ Mining town | A master gem hunter who cares more about finding gems than owning them. | celebrate
+w | Smithing | low | 1 | blacksmith @ Village | A strong village smith who is happy to be useful and covered in soot. | work
+w | Smithing | low | 2 | farrier @ Post station | A quick farrier who tries to shoe each horse faster than the last. | celebrate
+w | Smithing | low | 3 | gunsmith @ Workshop | A tomboy who makes good guns and enjoys testing them most of all. | attack
+w | Smithing | high | 1 | blacksmith @ Workshop | A master smith who shows everyone that a woman can be the best. | idle
+w | Smithing | high | 2 | weaponsmith @ Workshop | A famous weaponsmith who tries out every weapon herself before she sells it. | attack
+w | Smithing | high | 3 | gunsmith @ Workshop | A great gunsmith who makes plain, sturdy guns and refuses to decorate them. | work
+w | Crafting | low | 1 | boat builder @ Harbour | A sporty woman who builds small, fast boats and likes to race them. | leisure
+w | Crafting | low | 2 | bowyer @ Workshop | An honest bowyer who makes simple bows that can take rough use. | work
+w | Crafting | low | 3 | builder @ Village | A fearless builder who likes working high up on the roofs. | work
+w | Crafting | high | 1 | bowyer @ Workshop | A master bowyer who wants her bows to shoot further than all others. | attack
+w | Crafting | high | 2 | carpenter @ Village | A famous carpenter who prefers life in a village to working for rich people. | rest
+w | Crafting | high | 3 | tunnel builder @ Mining town | A great tunnel builder who always goes in first to protect her workers. | walk
+w | Tailoring | low | 1 | flag and sail maker @ Harbour | A practical woman who likes sewing sails because they are strong and useful. | work
+w | Tailoring | low | 2 | shoemaker @ Workshop | A sporty shoemaker who makes good shoes for running. | walk
+w | Tailoring | low | 3 | flying carpet weaver @ Caravan | A restless woman who finds weaving slow but loves the test flights. | leisure
+w | Tailoring | high | 1 | flag and sail maker @ Harbour | A famous sail maker who is proud when ships with her sails win races. | celebrate
+w | Tailoring | high | 2 | flying carpet weaver @ Caravan | A master weaver who makes strong carpets for people who fly wildly. | work
+w | Tailoring | high | 3 | tailor @ Workshop | A great tailor who makes comfortable clothes for women who do not like dresses. | talk
+w | Artistry | low | 1 | juggler @ Circus | A cheerful juggler who drops things often and just laughs about it. | leisure
+w | Artistry | low | 2 | arena announcer @ Arena | A loud sports lover who gets very excited about every fight she announces. | talk
+w | Artistry | low | 3 | musician @ Tavern | A lively musician who plays loud, fast songs that make everyone dance. | work
+w | Artistry | high | 1 | juggler @ Circus | A world-famous juggler who keeps trying to beat her own record. | work
+w | Artistry | high | 2 | sculptor @ Art studio | A great sculptor who likes art that takes strong arms and a hammer. | idle
+w | Artistry | high | 3 | musician @ Tavern | A famous musician who is easily embarrassed when people write love letters to her. | rest

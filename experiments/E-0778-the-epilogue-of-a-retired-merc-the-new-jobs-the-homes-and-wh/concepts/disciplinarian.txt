@@ -1,0 +1,252 @@
+m | Melee | low | 1 | drill sergeant @ Castle | A strict man who trains the recruits of a small castle and runs every lap first. | angry
+m | Melee | low | 2 | gatekeeper @ Castle | A stern man who keeps a small castle gate and opens it exactly on time. | idle
+m | Melee | low | 3 | wrestling coach @ Fighting school | A hard coach who makes beginners repeat each hold until they get it right. | work
+m | Melee | high | 1 | drill sergeant @ Castle | A famous drill sergeant whose hard training brings soldiers home alive. | attack
+m | Melee | high | 2 | wrestling coach @ Fighting school | A great wrestling coach who trains harder than any of his champions. | work
+m | Melee | high | 3 | captain of the guard @ Castle | A severe captain who has made the royal guard the best in the world. | talk
+m | Ranged | low | 1 | gatekeeper @ Castle | A watchful man who guards a gate and cannot stand people who come late. | angry
+m | Ranged | low | 2 | falconer @ Castle | A strict man who likes falcons because they are as exact as he is. | idle
+m | Ranged | low | 3 | beacon keeper @ Mountain hut | A dutiful man who keeps a beacon ready every night, though it is seldom needed. | idle
+m | Ranged | high | 1 | archery teacher @ Fighting school | A famous archery teacher who wants a straight back before a straight shot. | attack
+m | Ranged | high | 2 | captain of the guard @ Castle | A master archer who commands the king’s guard and takes the hardest watch himself. | walk
+m | Ranged | high | 3 | falconer @ Castle | A royal falconer who learns that his birds need patience more than orders. | idle
+m | Magic | low | 1 | furnace mage @ Workshop | A careful man who keeps a workshop’s magic fire at exactly the right heat. | work
+m | Magic | low | 2 | village wizard @ Village | A strict village wizard who helps everyone but scolds them for their messy homes. | angry
+m | Magic | low | 3 | enchanter @ Workshop | An exact man who enchants simple tools and does them again if they are not perfect. | work
+m | Magic | high | 1 | magic teacher @ Wizard’s tower | A great magic teacher who is strict because careless magic kills. | talk
+m | Magic | high | 2 | furnace mage @ Workshop | A master of magic fire who runs the safest great furnace in the world. | work
+m | Magic | high | 3 | court wizard @ Castle | A court wizard who serves the king well and finds the court lazy. | angry
+m | Spirit | low | 1 | bell ringer @ Temple | A punctual man who is happy to ring the temple bell on time every day. | idle
+m | Spirit | low | 2 | ghost keeper @ Graveyard | A stern man who keeps the ghosts of a small graveyard in good order. | talk
+m | Spirit | low | 3 | pilgrim @ Open road | A disciplined man who walks the same distance every day and finds peace in it. | walk
+m | Spirit | high | 1 | abbot @ Temple | A respected abbot who gets up before all his monks and scrubs floors with them. | walk
+m | Spirit | high | 2 | exorcist @ Graveyard | A famous exorcist who orders evil spirits about like bad recruits. | angry
+m | Spirit | high | 3 | high priest @ Temple | A stern high priest who prays each day for the soldiers he lost. | work
+m | Leadership | low | 1 | drill sergeant @ Castle | A drill sergeant who turns farm boys into decent soldiers and is quietly proud of them. | work
+m | Leadership | low | 2 | mine foreman @ Mining town | A strict foreman who goes into the mine first and comes out last. | work
+m | Leadership | low | 3 | night watch sergeant @ Town hall | A town watch sergeant who struggles to keep his sleepy watchmen awake. | angry
+m | Leadership | high | 1 | drill sergeant @ Castle | The most respected drill sergeant in the kingdom, who now trains other sergeants. | work
+m | Leadership | high | 2 | prison warden @ Prison | A strict but fair warden who keeps the same rules as his prisoners. | walk
+m | Leadership | high | 3 | ship’s captain @ Ship | A famous captain who runs a spotless ship and never loses a sailor. | work
+m | Negotiation | low | 1 | butler @ Manor | A severe butler who keeps a small manor running exactly on time. | idle
+m | Negotiation | low | 2 | tax collector @ Town hall | An exact tax collector who always pays his own taxes first. | talk
+m | Negotiation | low | 3 | harbour master @ Harbour | A strict man who keeps a small harbour tidy and argues with late fishermen. | angry
+m | Negotiation | high | 1 | harbour master @ Harbour | A famous harbour master who gets every ship in a huge port to keep order. | talk
+m | Negotiation | high | 2 | tax collector @ Town hall | A royal tax collector whom nobody likes but everybody trusts to be fair. | idle
+m | Negotiation | high | 3 | mine owner @ Mining town | A rich mine owner who still cannot sit still while others work. | walk
+m | Intimidation | low | 1 | drill sergeant @ Castle | A loud sergeant whose recruits fear him at first and thank him later. | angry
+m | Intimidation | low | 2 | night watch sergeant @ Town hall | A stern night watch sergeant who keeps a small town quiet with his voice alone. | talk
+m | Intimidation | low | 3 | mine foreman @ Mining town | A foreman who shouts a lot because he is afraid of accidents. | angry
+m | Intimidation | high | 1 | drill sergeant @ Castle | A feared drill sergeant who is hardest of all on himself. | work
+m | Intimidation | high | 2 | prison warden @ Prison | A warden so stern that the worst prison in the land is now calm. | idle
+m | Intimidation | high | 3 | ship’s captain @ Ship | A feared captain whose crew would not want to sail under anyone else. | talk
+m | Roguery | low | 1 | rat catcher @ Harbour | A thorough man who hates dirt and keeps the harbour free of rats. | walk
+m | Roguery | low | 2 | pirate @ Ship | A strict pirate who tries to teach a lazy crew to keep their ship clean. | angry
+m | Roguery | low | 3 | card dealer @ Tavern | A stern card dealer who runs an honest table and allows no cheating. | work
+m | Roguery | high | 1 | pirate @ Ship | A famous pirate captain who wins because his crew is so well drilled. | attack
+m | Roguery | high | 2 | detective @ Town house | A great detective who solves cases because he notices everything out of place. | walk
+m | Roguery | high | 3 | spy @ Castle | A master spy who lives by strict habits and finds pretending difficult to enjoy. | idle
+m | Lore | low | 1 | language teacher @ Town house | A strict language teacher who makes his students repeat every word until it is right. | talk
+m | Lore | low | 2 | librarian @ Library | An orderly man who enjoys keeping a small library clean and quiet. | work
+m | Lore | low | 3 | postmaster @ Post station | A punctual postmaster who is proud that the mail is never late. | idle
+m | Lore | high | 1 | judge @ Town hall | A severe and famous judge who holds himself to the law before anyone else. | talk
+m | Lore | high | 2 | librarian @ Library | The head of a great library who has finally put every book in order. | work
+m | Lore | high | 3 | explorer @ Ship | A famous explorer who plans everything carefully and brings all his people home. | walk
+m | Doctor | low | 1 | ship’s doctor @ Ship | A strict ship’s doctor who keeps the sailors healthy by making them wash. | angry
+m | Doctor | low | 2 | masseur @ Hot spring | A firm masseur who fixes bad backs and tells people to stand straight. | work
+m | Doctor | low | 3 | nurse @ House of healing | A gruff nurse who is strict with his patients because he wants them well. | work
+m | Doctor | high | 1 | hospital head @ House of healing | The head of a great hospital who saves many lives by keeping it clean. | walk
+m | Doctor | high | 2 | masseur @ Hot spring | A famous masseur with hard hands who makes even kings do their exercises. | talk
+m | Doctor | high | 3 | mountain rescuer @ Mountain hut | A great mountain rescuer who drills his team daily so that nobody is lost. | walk
+m | Alchemy | low | 1 | apothecary @ House of healing | An exact man who measures medicines carefully and enjoys the quiet work. | work
+m | Alchemy | low | 2 | brewer @ Temple | A strict man who brews temple beer and likes the regular temple life. | rest
+m | Alchemy | low | 3 | firework maker @ Laboratory | A careful firework maker who allows no mistakes near the powder. | work
+m | Alchemy | high | 1 | apothecary @ House of healing | A famous apothecary who tests every new medicine on himself first. | work
+m | Alchemy | high | 2 | brewer @ Temple | A master brewer whose beer is famous because he never changes a step. | work
+m | Alchemy | high | 3 | firework maker @ Laboratory | A great firework maker who secretly loves the beauty of his well-timed shows. | celebrate
+m | Athletics | low | 1 | wrestling coach @ Fighting school | A wrestling coach in his fifties who still does every exercise with his students. | work
+m | Athletics | low | 2 | dock foreman @ Harbour | A dock foreman who lifts the first crate every morning and expects others to follow. | work
+m | Athletics | low | 3 | bell ringer @ Temple | A strong man who climbs the bell tower daily and keeps it free of dust. | walk
+m | Athletics | high | 1 | wrestling coach @ Fighting school | A famous coach who seldom praises his wrestlers but is very proud of them. | talk
+m | Athletics | high | 2 | dancer @ Theatre | A great dancer who got there through hard practice every single day. | work
+m | Athletics | high | 3 | mountain guide @ Mountain hut | A famous mountain guide who turns back anyone who will not follow his rules. | angry
+m | Survival | low | 1 | caravan leader @ Caravan | A strict caravan leader who gets everyone moving at dawn and arrives on time. | talk
+m | Survival | low | 2 | mountain guide @ Mountain hut | A stern mountain guide who tests every dangerous path himself before others may follow. | walk
+m | Survival | low | 3 | beacon keeper @ Harbour | A reliable man who lights the harbour beacon every evening and enjoys the calm. | rest
+m | Survival | high | 1 | ship’s captain @ Ship | A great captain who survives the worst storms because his crew knows the drill. | talk
+m | Survival | high | 2 | royal huntsman @ Castle | The king’s huntsman, who has to teach noisy nobles to be quiet and punctual. | angry
+m | Survival | high | 3 | griffin keeper @ Beast yard | A famous griffin keeper who stays safe by following the same routine every day. | idle
+m | Nature | low | 1 | farm overseer @ Farm | A strict overseer who works in the field beside his farmhands. | work
+m | Nature | low | 2 | gardener @ Castle | A neat man who keeps a small castle garden in perfectly straight rows. | work
+m | Nature | low | 3 | rice farmer @ Farm | A disciplined man who likes the steady, hard work of growing rice. | work
+m | Nature | high | 1 | royal huntsman @ Castle | A royal huntsman who enforces strict rules to protect the forest and its animals. | walk
+m | Nature | high | 2 | gardener @ Castle | A famous royal gardener who learns that plants do not obey orders. | idle
+m | Nature | high | 3 | falconer @ Castle | A master falconer who is much gentler with his birds than with people. | talk
+m | Animal Handling | low | 1 | dog trainer @ Beast yard | A firm dog trainer who finds that dogs like clear orders. | work
+m | Animal Handling | low | 2 | stable master @ Castle | A strict stable master who cleans the first stall himself every morning. | work
+m | Animal Handling | low | 3 | goose keeper @ Farm | A severe man who tries to make his geese walk in line. | angry
+m | Animal Handling | high | 1 | riding teacher @ Ranch | A famous riding teacher who shouts at riders but never at horses. | talk
+m | Animal Handling | high | 2 | dog trainer @ Beast yard | The best dog trainer in the world, who has a soft heart for his dogs. | rest
+m | Animal Handling | high | 3 | stable master @ Castle | The master of the royal stables, where every horse and strap is spotless. | walk
+m | Cooking | low | 1 | prison cook @ Prison | A strict prison cook who always eats the same food as the prisoners. | work
+m | Cooking | low | 2 | ship’s cook @ Ship | A ship’s cook who serves simple meals on time and wants clean hands at table. | angry
+m | Cooking | low | 3 | butler @ Manor | A stern butler who slowly grows fond of the untidy family he serves. | idle
+m | Cooking | high | 1 | palace cook @ Castle | A great palace cook who runs his kitchen like an army. | work
+m | Cooking | high | 2 | ship’s cook @ Ship | A famous ship’s cook who believes good meals keep a crew in order. | work
+m | Cooking | high | 3 | baker @ Bakery | A master baker who loves getting up early and baking the same perfect bread. | work
+m | Mining | low | 1 | mine foreman @ Mining town | A careful foreman who checks every beam himself before his miners go in. | walk
+m | Mining | low | 2 | stonemason @ Workshop | An exact man who likes cutting stones that are perfectly straight. | work
+m | Mining | low | 3 | quarry worker @ Mining town | A former leader who is content to just work hard in a quarry. | work
+m | Mining | high | 1 | mine foreman @ Mining town | A famous foreman whose strict rules are now used in mines everywhere. | talk
+m | Mining | high | 2 | tunnel builder @ Mining town | A great tunnel builder who always walks through a new tunnel first. | walk
+m | Mining | high | 3 | stonemason @ Workshop | A master stonemason whose apprentices find him hard but learn a great deal. | angry
+m | Smithing | low | 1 | weaponsmith @ Castle | A castle weaponsmith who gets cross when soldiers bring him dirty swords. | angry
+m | Smithing | low | 2 | blacksmith @ Workshop | A hard-working blacksmith who keeps a clean forge and finishes every job on time. | work
+m | Smithing | low | 3 | gunsmith @ Workshop | A careful gunsmith who checks each gun twice because a bad one could kill. | work
+m | Smithing | high | 1 | weaponsmith @ Castle | A master weaponsmith who makes reliable swords because soldiers’ lives depend on them. | work
+m | Smithing | high | 2 | blacksmith @ Workshop | A famous blacksmith who melts down his own work if it has a fault. | work
+m | Smithing | high | 3 | bell founder @ Workshop | A great bell founder who is proud that whole cities live by his bells. | celebrate
+m | Crafting | low | 1 | stonemason @ Workshop | A stonemason who works alone because nobody else is exact enough for him. | work
+m | Crafting | low | 2 | builder @ Village | A strict village builder who makes plain houses that will stand for a long time. | work
+m | Crafting | low | 3 | shoemaker @ Workshop | A shoemaker who makes sturdy boots and scolds people who do not polish them. | talk
+m | Crafting | high | 1 | tunnel builder @ Mining town | A famous tunnel builder who puts the safety of his workers before everything. | work
+m | Crafting | high | 2 | clockmaker @ Workshop | A great clockmaker who loves clocks because they are never late. | work
+m | Crafting | high | 3 | bowyer @ Workshop | A master bowyer who practises the same movements daily and still wants to improve. | work
+m | Tailoring | low | 1 | housekeeper @ Manor | A strict housekeeper who keeps a manor spotless and scrubs along with the maids. | walk
+m | Tailoring | low | 2 | shoemaker @ Workshop | A quiet shoemaker who enjoys neat stitches and a tidy bench. | work
+m | Tailoring | low | 3 | tailor @ Workshop | A severe tailor who tells every customer to stop slouching. | talk
+m | Tailoring | high | 1 | court tailor @ Castle | A famous court tailor who demands that even the king come to fittings on time. | angry
+m | Tailoring | high | 2 | flag and sail maker @ Harbour | A great sail maker who allows no weak seam because sailors trust his work. | work
+m | Tailoring | high | 3 | weaver @ Workshop | A master weaver who finds peace in the steady rhythm of the loom. | work
+m | Artistry | low | 1 | theatre owner @ Theatre | A strict man who runs a small theatre and struggles with actors who come late. | angry
+m | Artistry | low | 2 | sculptor @ Art studio | A stern sculptor who makes plain statues of soldiers he once knew. | work
+m | Artistry | low | 3 | musician @ Theatre | A disciplined musician who always keeps the beat and practises more than the others. | work
+m | Artistry | high | 1 | theatre owner @ Theatre | The owner of a famous theatre who makes the actors rehearse until everything is right. | talk
+m | Artistry | high | 2 | dancer @ Theatre | A famous dancer who is never satisfied, even when the audience cheers. | idle
+m | Artistry | high | 3 | musician @ Theatre | A great musician who shows in his music the feelings he never talks about. | work
+w | Melee | low | 1 | drill sergeant @ Castle | A strict woman who drills a small castle’s guards until they can protect themselves. | attack
+w | Melee | low | 2 | sword teacher @ Fighting school | A crisp sword teacher who makes beginners practise the simple strokes again and again. | attack
+w | Melee | low | 3 | wrestling coach @ Fighting school | A tough coach who shows every throw herself before asking for it. | work
+w | Melee | high | 1 | drill sergeant @ Fighting school | A famous drill sergeant whose school is the hardest and the most admired. | angry
+w | Melee | high | 2 | arena trainer @ Arena | A great arena trainer who cares more about living fighters than about winning. | talk
+w | Melee | high | 3 | captain of the guard @ Castle | A severe captain who guards the queen and expects perfect guards at every door. | walk
+w | Ranged | low | 1 | falconer @ Castle | A stern woman who enjoys the quiet mornings with her falcons. | walk
+w | Ranged | low | 2 | caravan guard @ Caravan | A watchful caravan guard who makes careless merchants keep in line for their safety. | angry
+w | Ranged | low | 3 | night watchman @ Town hall | A reliable night watchwoman who walks her rounds at exactly the same time each night. | walk
+w | Ranged | high | 1 | archery teacher @ Fighting school | A famous archery teacher who still shoots a hundred arrows before each lesson. | attack
+w | Ranged | high | 2 | captain of the guard @ Castle | A renowned captain who cannot rest until she has checked every wall herself. | idle
+w | Ranged | high | 3 | royal huntsman @ Castle | A royal huntress who leads very orderly hunts and permits no careless shots. | attack
+w | Magic | low | 1 | furnace mage @ Workshop | A strict furnace mage who keeps the workers at a safe distance from her fire. | angry
+w | Magic | low | 2 | curse breaker @ Town house | A thorough woman who breaks small curses by following every step exactly. | work
+w | Magic | low | 3 | wizard @ Wizard’s tower | A wizard who lives alone in a clean tower and studies at fixed hours. | work
+w | Magic | high | 1 | magic teacher @ Wizard’s tower | A famous magic teacher whose students complain about her and then become great wizards. | angry
+w | Magic | high | 2 | golem maker @ Laboratory | A great golem maker who is pleased to have helpers that follow orders exactly. | talk
+w | Magic | high | 3 | furnace mage @ Workshop | A master furnace mage who checks the fire herself and trusts nobody else with it. | work
+w | Spirit | low | 1 | monk @ Temple | A disciplined woman who is happy with the strict rules of a small temple. | work
+w | Spirit | low | 2 | gravekeeper @ Graveyard | A stern woman who keeps the graves tidy out of respect for the dead. | idle
+w | Spirit | low | 3 | shrine keeper @ Sacred grove | A shrine keeper who sweeps up leaves all day and learns to accept them. | rest
+w | Spirit | high | 1 | abbot @ Temple | A famous abbess whose monks follow her hard rules because she keeps them too. | talk
+w | Spirit | high | 2 | necromancer @ Graveyard | A great necromancer who makes the dead stand in straight lines. | angry
+w | Spirit | high | 3 | exorcist @ Graveyard | A renowned exorcist who stays calm because she trusts in careful preparation. | work
+w | Leadership | low | 1 | drill sergeant @ Castle | A sergeant who worries about her recruits and hides it by shouting. | work
+w | Leadership | low | 2 | sheriff @ Town hall | A strict but fair sheriff who keeps a small town in order. | walk
+w | Leadership | low | 3 | dock foreman @ Harbour | A dock forewoman who gets rough dockers to work neatly and on time. | work
+w | Leadership | high | 1 | drill sergeant @ Fighting school | A legendary drill sergeant who is quietly glad when old students visit her. | talk
+w | Leadership | high | 2 | hospital head @ House of healing | The strict head of a famous hospital, where everyone washes their hands, she first. | work
+w | Leadership | high | 3 | prison warden @ Prison | A respected warden who believes that order can give prisoners a better life. | idle
+w | Negotiation | low | 1 | toll collector @ Post station | An exact toll collector who treats everyone the same and accepts no excuses. | talk
+w | Negotiation | low | 2 | landlord @ Town house | A strict landlady whose tenants complain about her rules but like the clean house. | angry
+w | Negotiation | low | 3 | butler @ Manor | A crisp butler who sees every speck of dust and enjoys her work. | walk
+w | Negotiation | high | 1 | harbour master @ Harbour | The harbour master of a great port, whom even proud captains obey. | angry
+w | Negotiation | high | 2 | guild master @ Town hall | A powerful guild master who demands honest work and starts with her own. | talk
+w | Negotiation | high | 3 | tax collector @ Town hall | The kingdom’s chief tax collector, who has never been wrong by a single coin. | idle
+w | Intimidation | low | 1 | drill sergeant @ Castle | A sharp sergeant who makes big, lazy guards jump when she speaks. | angry
+w | Intimidation | low | 2 | sheriff @ Town hall | A stern sheriff who makes small troublemakers clean up the town. | talk
+w | Intimidation | low | 3 | night watch sergeant @ Town hall | A severe watch sergeant who never sends her people anywhere she would not go. | walk
+w | Intimidation | high | 1 | drill sergeant @ Castle | The most feared drill sergeant in the land, who finds it hard to be friendly. | idle
+w | Intimidation | high | 2 | mine foreman @ Mining town | A famous mine forewoman whom tough miners obey because she keeps them alive. | talk
+w | Intimidation | high | 3 | prison warden @ Prison | A formidable warden who keeps a great prison clean, quiet and punctual. | walk
+w | Roguery | low | 1 | pirate @ Ship | A strict pirate who does her share of scrubbing and expects the same from everyone. | talk
+w | Roguery | low | 2 | rat catcher @ Town house | A stern rat catcher who tells people to clean their kitchens properly. | angry
+w | Roguery | low | 3 | locksmith @ Workshop | An exact locksmith who likes knowing that people’s doors are safely shut. | work
+w | Roguery | high | 1 | pirate @ Ship | A dreaded pirate captain with firm rules that she never breaks herself. | attack
+w | Roguery | high | 2 | spy @ Castle | A great spy who trains young agents hard so that they come back alive. | talk
+w | Roguery | high | 3 | gem hunter @ Mining town | A famous gem hunter who searches slowly and in order, and so finds the most. | walk
+w | Lore | low | 1 | language teacher @ Town house | A severe language teacher who is secretly pleased when a slow student improves. | talk
+w | Lore | low | 2 | librarian @ Library | A strict small-town librarian who cannot forgive books that come back late. | angry
+w | Lore | low | 3 | town clerk @ Town hall | An orderly town clerk who likes keeping the town’s papers complete and neat. | work
+w | Lore | high | 1 | judge @ Town hall | A great judge who is known for being severe, exact and never unfair. | idle
+w | Lore | high | 2 | librarian @ Library | The keeper of a world-famous library who dusts the shelves herself. | walk
+w | Lore | high | 3 | archaeologist @ Old ruins | A famous archaeologist who makes her team dig slowly, neatly and safely. | work
+w | Doctor | low | 1 | nurse @ House of healing | A strict nurse who gets patients out of bed and back on their feet. | work
+w | Doctor | low | 2 | ship’s doctor @ Ship | A ship’s doctor who wishes the sailors would follow her orders about resting. | angry
+w | Doctor | low | 3 | bath keeper @ Hot spring | A bath keeper who keeps the baths spotless and slowly learns to relax. | rest
+w | Doctor | high | 1 | nurse @ House of healing | A famous nurse who teaches other nurses that clean rooms save lives. | talk
+w | Doctor | high | 2 | hospital head @ House of healing | A great hospital head who takes every death as her own mistake. | idle
+w | Doctor | high | 3 | masseur @ Hot spring | A world-famous masseuse who is not gentle but gets everyone standing straight. | work
+w | Alchemy | low | 1 | apothecary @ House of healing | A stern apothecary who makes sure patients take their medicine on time. | talk
+w | Alchemy | low | 2 | candle maker @ Workshop | A precise woman who makes plain candles that are all exactly alike. | work
+w | Alchemy | low | 3 | brewer @ Tavern | A strict brewer who makes good beer but dislikes drunk and noisy guests. | angry
+w | Alchemy | high | 1 | apothecary @ House of healing | A great apothecary whose medicines are trusted everywhere because she makes no mistakes. | work
+w | Alchemy | high | 2 | alchemist @ Laboratory | A famous alchemist who repeats every experiment until she is completely sure. | work
+w | Alchemy | high | 3 | winemaker @ Temple | A great winemaker who learns that good wine cannot be hurried. | idle
+w | Athletics | low | 1 | wrestling coach @ Fighting school | A firm coach who gives lazy students extra laps and runs with them. | walk
+w | Athletics | low | 2 | dock foreman @ Harbour | A fit dock forewoman who carries as much as any of her workers. | work
+w | Athletics | low | 3 | bell ringer @ Temple | A bell ringer who is pleased that the whole village now gets up on time. | celebrate
+w | Athletics | high | 1 | wrestling coach @ Fighting school | A champion-making coach who lets herself cheer when her wrestlers win. | celebrate
+w | Athletics | high | 2 | dancer @ Theatre | A famous dancer who trains as strictly now as she did as a soldier. | work
+w | Athletics | high | 3 | mountain rescuer @ Mountain hut | A renowned mountain rescuer who saves careless climbers and then scolds them. | angry
+w | Survival | low | 1 | mountain guide @ Mountain hut | A strict guide who checks every traveller’s boots before setting out. | talk
+w | Survival | low | 2 | rat catcher @ Harbour | A tireless rat catcher who plans her work like a military campaign. | walk
+w | Survival | low | 3 | lighthouse keeper @ Harbour | A dutiful lighthouse keeper who likes a life with fixed hours and no disorder. | idle
+w | Survival | high | 1 | ship’s captain @ Ship | A great captain who takes the watch herself in the worst weather. | idle
+w | Survival | high | 2 | mountain guide @ Mountain hut | A famous mountain guide who has never lost anyone and fears the first time. | walk
+w | Survival | high | 3 | dragon keeper @ Beast yard | A famous dragon keeper who gets even dragons to respect feeding times. | talk
+w | Nature | low | 1 | farm overseer @ Terraced hill | An overseer who starts work before her farmhands and wants every row straight. | work
+w | Nature | low | 2 | falconer @ Castle | A strict falconer who has to learn to praise as well as correct. | talk
+w | Nature | low | 3 | tea grower @ Terraced hill | A stern woman who enjoys the calm, exact work of growing tea. | work
+w | Nature | high | 1 | tea master @ Terraced hill | A famous tea master who loves that every small movement has to be right. | idle
+w | Nature | high | 2 | gardener @ Manor | A great gardener whose famous garden does not have a single weed. | work
+w | Nature | high | 3 | falconer @ Castle | A master falconer whose birds always return, which makes her quietly happy. | celebrate
+w | Animal Handling | low | 1 | riding teacher @ Ranch | A strict riding teacher who makes her students clean the stable before they ride. | angry
+w | Animal Handling | low | 2 | dog trainer @ Village | A village dog trainer who finds that the owners need more training than the dogs. | talk
+w | Animal Handling | low | 3 | stable master @ Castle | A stable mistress who is happiest when all the horses are brushed and fed. | work
+w | Animal Handling | high | 1 | dog trainer @ Beast yard | A famous dog trainer whose dogs obey at once because they trust her. | work
+w | Animal Handling | high | 2 | stable master @ Castle | The strict head of the royal stables, who gives grooms no rest from cleaning. | angry
+w | Animal Handling | high | 3 | racehorse trainer @ Ranch | A great racehorse trainer who wins through early mornings and steady practice. | celebrate
+w | Cooking | low | 1 | housekeeper @ Manor | A severe housekeeper who runs a small manor well and never sits down. | walk
+w | Cooking | low | 2 | prison cook @ Prison | A prison cook who believes a proper meal on time does prisoners good. | work
+w | Cooking | low | 3 | bath keeper @ Hot spring | A stern bath keeper who feeds her guests well and makes them wash first. | talk
+w | Cooking | high | 1 | palace cook @ Castle | A famous palace cook who tastes everything and sends back whatever is not perfect. | angry
+w | Cooking | high | 2 | ship’s cook @ Ship | A renowned ship’s cook with the cleanest galley on all the seas. | work
+w | Cooking | high | 3 | feast master @ Castle | A great feast master who makes huge royal feasts run exactly to plan. | talk
+w | Mining | low | 1 | mine foreman @ Mining town | A mine forewoman who swings a pick beside her miners every day. | work
+w | Mining | low | 2 | builder @ Village | A village builder who tears down crooked walls and builds them again. | work
+w | Mining | low | 3 | archaeologist @ Old ruins | A patient archaeologist who likes cleaning old things and putting them in order. | work
+w | Mining | high | 1 | mine foreman @ Mining town | A famous forewoman who drills her miners for accidents until everyone can escape. | angry
+w | Mining | high | 2 | tunnel builder @ Mining town | A great tunnel builder whose tunnels are straight, safe and finished on time. | work
+w | Mining | high | 3 | mine owner @ Mining town | A wealthy mine owner who still goes underground so that she knows the work. | walk
+w | Smithing | low | 1 | weaponsmith @ Castle | A strict weaponsmith who keeps every blade in a small castle sharp and clean. | work
+w | Smithing | low | 2 | blacksmith @ Workshop | A severe blacksmith who is hard on her apprentice because she wants the best for them. | angry
+w | Smithing | low | 3 | farrier @ Post station | A quick, exact farrier who gets the post horses back on the road on time. | work
+w | Smithing | high | 1 | weaponsmith @ Castle | A great weaponsmith who tests every sword herself before a soldier may carry it. | attack
+w | Smithing | high | 2 | gunsmith @ Workshop | A famous gunsmith who loves work in which every small part must fit. | work
+w | Smithing | high | 3 | bell founder @ Workshop | A master bell founder who casts a bell again if the sound is not right. | work
+w | Crafting | low | 1 | builder @ Village | A builder who teaches villagers to build properly by doing it first. | work
+w | Crafting | low | 2 | lighthouse keeper @ Harbour | A lighthouse keeper who repairs everything herself and finds the evenings a little lonely. | rest
+w | Crafting | low | 3 | carpenter @ Workshop | A careful carpenter who makes simple, strong furniture and sweeps up every evening. | work
+w | Crafting | high | 1 | tunnel builder @ Mining town | A renowned tunnel builder who is strict with her crew because tunnels can fall. | angry
+w | Crafting | high | 2 | clockmaker @ Workshop | A world-famous clockmaker who gets impatient with people because they are less exact than clocks. | work
+w | Crafting | high | 3 | stonemason @ Workshop | A great stonemason who is proud to build walls that keep people safe. | work
+w | Tailoring | low | 1 | housekeeper @ Manor | A housekeeper who teaches young maids to do things right and looks after them. | talk
+w | Tailoring | low | 2 | maid @ Castle | A former leader who is content to be a maid and make rooms spotless. | idle
+w | Tailoring | low | 3 | tailor @ Workshop | A crisp tailor who sews plain, neat clothes and always finishes on time. | work
+w | Tailoring | high | 1 | court tailor @ Castle | A great court tailor who makes the whole court look neat and stand properly. | talk
+w | Tailoring | high | 2 | flag and sail maker @ Harbour | A famous flag maker who takes great pride in flags that soldiers follow. | work
+w | Tailoring | high | 3 | dressmaker to the rich @ Town house | A celebrated dressmaker who is strict with rich ladies, and they respect her for it. | angry
+w | Artistry | low | 1 | dancer @ Theatre | A disciplined dancer in a small theatre who is always first at practice. | work
+w | Artistry | low | 2 | theatre owner @ Theatre | A strict theatre owner who sweeps the stage herself and starts every show on time. | walk
+w | Artistry | low | 3 | goldsmith @ Workshop | A precise goldsmith who makes simple rings and enjoys the careful work. | work
+w | Artistry | high | 1 | dancer @ Theatre | A great dancer who pushes herself too hard and finds it difficult to rest. | rest
+w | Artistry | high | 2 | opera singer @ Theatre | A famous opera singer with a powerful voice who practises her scales every morning. | work
+w | Artistry | high | 3 | cake maker @ Bakery | A stern, famous cake maker who likes seeing people enjoy her perfect cakes. | work

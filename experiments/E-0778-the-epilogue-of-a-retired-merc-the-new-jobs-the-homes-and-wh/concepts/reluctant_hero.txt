@@ -1,0 +1,252 @@
+m | Melee | low | 1 | retiree @ Garden cottage | A tired fighter who finally has his small house and garden. | leisure
+m | Melee | low | 2 | monster hunter @ Village | A man who hates fighting monsters but always goes when the village asks. | attack
+m | Melee | low | 3 | masked avenger @ Town house | A man who protects his street at night because nobody else does. | attack
+m | Melee | high | 1 | retiree @ Garden cottage | A famous swordsman who is happy that he never has to fight again. | rest
+m | Melee | high | 2 | monster hunter @ Village | A great monster hunter who would much rather stay at home. | walk
+m | Melee | high | 3 | royal champion @ Castle | A royal champion who never wanted the title but does his duty. | idle
+m | Ranged | low | 1 | retiree @ Garden cottage | A retired archer who enjoys quiet evenings in front of his house. | rest
+m | Ranged | low | 2 | monster hunter @ Village | A weary hunter who keeps monsters away from the village farms. | attack
+m | Ranged | low | 3 | forest warden @ Cabin in the woods | A forest warden who likes the job because the woods are quiet. | walk
+m | Ranged | high | 1 | retiree @ Garden cottage | A famous archer who now cares only about his vegetables. | leisure
+m | Ranged | high | 2 | monster hunter @ Village | A famous hunter who gets called for every monster and sighs each time. | talk
+m | Ranged | high | 3 | royal champion @ Castle | A royal champion who is embarrassed when people call him a hero. | idle
+m | Magic | low | 1 | retiree @ Garden cottage | A retired mage who uses a little magic to help his garden grow. | work
+m | Magic | low | 2 | village wizard @ Village | A village wizard who grumbles about every request and helps everybody. | talk
+m | Magic | low | 3 | curse breaker @ Graveyard | A man who dislikes graveyards but breaks the curses there anyway. | work
+m | Magic | high | 1 | retiree @ Garden cottage | A great mage who wants to be an ordinary man with a garden. | leisure
+m | Magic | high | 2 | court wizard @ Castle | A court wizard who misses the simple life but takes his duty seriously. | idle
+m | Magic | high | 3 | curse breaker @ Graveyard | A master curse breaker who takes the worst curses because few others can. | work
+m | Spirit | low | 1 | retiree @ Garden cottage | A calm man who has found peace in his own small garden. | rest
+m | Spirit | low | 2 | exorcist @ Graveyard | A polite exorcist who only wants everybody to have a quiet night. | work
+m | Spirit | low | 3 | hermit @ Cabin in the woods | A tired man who moved to the woods to be left in peace. | rest
+m | Spirit | high | 1 | retiree @ Garden cottage | A renowned holy man who is glad that nobody needs him today. | leisure
+m | Spirit | high | 2 | tea master @ Terraced hill | A tea master who gives other tired people a quiet hour. | idle
+m | Spirit | high | 3 | exorcist @ Graveyard | A famous exorcist who is sent for whenever a ghost is too strong. | walk
+m | Leadership | low | 1 | retiree @ Garden cottage | A former leader who is relieved to give no more orders. | rest
+m | Leadership | low | 2 | village elder @ Village | A village elder who did not want the post but looks after everyone. | talk
+m | Leadership | low | 3 | sheriff @ Town hall | A sheriff who hopes for quiet days and works hard to have them. | work
+m | Leadership | high | 1 | retiree @ Garden cottage | A famous commander who has turned down every new post to stay home. | leisure
+m | Leadership | high | 2 | mayor @ Town hall | A good mayor who keeps being elected although he wants to stop. | work
+m | Leadership | high | 3 | village elder @ Village | A respected elder who chose a small village over a grand city. | walk
+m | Negotiation | low | 1 | retiree @ Garden cottage | A polite man who gets on well with all his neighbours. | talk
+m | Negotiation | low | 2 | flower seller @ Garden cottage | A man who sells the flowers he grows and enjoys the simple work. | work
+m | Negotiation | low | 3 | innkeeper @ Tavern | A weary innkeeper who complains about guests but never turns one away. | talk
+m | Negotiation | high | 1 | retiree @ Fishing village | A great negotiator who gave up talking to go fishing. | leisure
+m | Negotiation | high | 2 | royal adviser @ Castle | A royal adviser who always advises peace because he is tired of war. | talk
+m | Negotiation | high | 3 | guild master @ Town hall | A guild master who dislikes meetings but is fair to everybody. | work
+m | Intimidation | low | 1 | retiree @ Garden cottage | A man who is glad he no longer has to frighten anyone. | leisure
+m | Intimidation | low | 2 | sheriff @ Town hall | A sheriff who asks politely first and only gets stern when he must. | talk
+m | Intimidation | low | 3 | masked avenger @ Town house | A man who scares off thieves so that he does not have to fight. | work
+m | Intimidation | high | 1 | retiree @ Garden cottage | A once feared warrior who lives as a mild and friendly neighbour. | idle
+m | Intimidation | high | 2 | captain of the guard @ Castle | A strict captain who wants nothing to happen while he is on duty. | work
+m | Intimidation | high | 3 | masked avenger @ Town house | An avenger whom all criminals fear and who would rather go to bed. | idle
+m | Roguery | low | 1 | retiree @ Garden cottage | A man who is done with sneaking around and enjoys his honest garden. | leisure
+m | Roguery | low | 2 | masked avenger @ Town house | A man who wears a mask because he does not want any thanks. | walk
+m | Roguery | low | 3 | detective @ Town house | A detective who takes small cases because he cannot refuse people in trouble. | talk
+m | Roguery | high | 1 | retiree @ Garden cottage | A master rogue who sleeps well now that the dangerous jobs are over. | rest
+m | Roguery | high | 2 | masked avenger @ Town house | A famous avenger who keeps trying to stop, but the city needs him. | work
+m | Roguery | high | 3 | detective @ Town house | A great detective who grumbles about each case and solves it anyway. | walk
+m | Lore | low | 1 | retiree @ Garden cottage | A man who finally has time to read in his own garden. | work
+m | Lore | low | 2 | detective @ Town house | A patient detective who prefers reading papers to chasing people. | work
+m | Lore | low | 3 | town clerk @ Town hall | A town clerk who loves his job because it is safe and dull. | work
+m | Lore | high | 1 | retiree @ Garden cottage | A great scholar who would rather learn about vegetables than old wars. | leisure
+m | Lore | high | 2 | detective @ Town house | A famous detective who gets the hard cases and wishes for easy ones. | idle
+m | Lore | high | 3 | judge @ Town hall | A judge who does not like judging people, so he does it carefully. | talk
+m | Doctor | low | 1 | retiree @ Fishing village | A retired healer who spends his days fishing and is content. | leisure
+m | Doctor | low | 2 | herbalist @ Garden cottage | A man who grows healing herbs in the garden he always wanted. | work
+m | Doctor | low | 3 | village healer @ Village | A village healer who sighs when he is woken at night and always comes. | walk
+m | Doctor | high | 1 | herbalist @ Garden cottage | A famous herbalist who likes the plants more than the fame. | work
+m | Doctor | high | 2 | mountain rescuer @ Mountain hut | A great doctor who hates the cold mountain but never leaves anyone there. | walk
+m | Doctor | high | 3 | retiree @ Garden cottage | A renowned doctor who still helps the neighbours when they ask. | work
+m | Alchemy | low | 1 | herbalist @ Garden cottage | A quiet herbalist who makes simple remedies from his own garden. | work
+m | Alchemy | low | 2 | retiree @ Fishing village | A man who has swapped his potions for a fishing rod. | leisure
+m | Alchemy | low | 3 | brewer @ Temple | A man who brews beer at a temple and enjoys the silence there. | work
+m | Alchemy | high | 1 | herbalist @ Garden cottage | A master herbalist who cannot say no to sick people. | talk
+m | Alchemy | high | 2 | retiree @ Garden cottage | A great alchemist who only makes plant food for his garden now. | work
+m | Alchemy | high | 3 | winemaker @ Terraced hill | A famous winemaker who likes slow work and a peaceful hill. | idle
+m | Athletics | low | 1 | ferryman @ Fishing village | A ferryman who grumbles about bad weather but takes everybody across. | talk
+m | Athletics | low | 2 | retiree @ Garden cottage | A strong man who puts all his strength into digging his garden. | leisure
+m | Athletics | low | 3 | mountain guide @ Mountain hut | A mountain guide who sighs at every climb and brings everyone home safely. | walk
+m | Athletics | high | 1 | retiree @ Garden cottage | A great athlete who enjoys sitting still at last. | rest
+m | Athletics | high | 2 | mountain rescuer @ Mountain hut | A famous rescuer who does not think he is doing anything special. | work
+m | Athletics | high | 3 | mountain guide @ Mountain hut | A top mountain guide who climbs high peaks but likes the way home best. | walk
+m | Survival | low | 1 | fisher @ Farm | A man who can finally go fishing every day. | work
+m | Survival | low | 2 | retiree @ Garden cottage | A man who is happy to sleep in a real bed every night. | rest
+m | Survival | low | 3 | monster hunter @ Village | A careful monster hunter who wants to be home before dark. | walk
+m | Survival | high | 1 | retiree @ Garden cottage | A man who survived everything and now never wants to travel again. | leisure
+m | Survival | high | 2 | monster hunter @ Village | A master hunter who tracks the worst monsters so others need not. | work
+m | Survival | high | 3 | hermit @ Cabin in the woods | A hermit who wants to be alone but helps every lost traveller. | talk
+m | Nature | low | 1 | retiree @ Garden cottage | A man who has the garden he dreamed of and wants nothing more. | work
+m | Nature | low | 2 | gardener @ Garden cottage | A gardener who does other people’s gardens and is happy with his work. | work
+m | Nature | low | 3 | fruit grower @ Terraced hill | A fruit grower who works hard but finds it restful after the fighting. | rest
+m | Nature | high | 1 | gardener @ Garden cottage | A famous gardener who is a bit shy about his success. | idle
+m | Nature | high | 2 | retiree @ Fishing village | A man who knows nature well and likes to fish in peace. | leisure
+m | Nature | high | 3 | forest sage @ Sacred grove | A forest sage who did not ask to be wise but gives good advice. | talk
+m | Animal Handling | low | 1 | beekeeper @ Garden cottage | A calm beekeeper who likes his bees because they ask nothing of him. | work
+m | Animal Handling | low | 2 | retiree @ Fishing village | A man who enjoys a slow life by the sea with his old dog. | walk
+m | Animal Handling | low | 3 | animal doctor @ Village | An animal doctor who complains about the hours but loves the animals. | work
+m | Animal Handling | high | 1 | retiree @ Garden cottage | A great animal tamer who only wants a few hens in his garden. | work
+m | Animal Handling | high | 2 | dragon keeper @ Cave home | A dragon keeper who got the job because nobody else would do it. | work
+m | Animal Handling | high | 3 | animal doctor @ Village | A famous animal doctor who stays in a village because he likes it small. | idle
+m | Cooking | low | 1 | retiree @ Garden cottage | A man who cooks simple meals with vegetables from his own garden. | work
+m | Cooking | low | 2 | innkeeper @ Tavern | An innkeeper who longs for a quiet evening but feeds everyone who comes. | work
+m | Cooking | low | 3 | cheese maker @ Farm | A cheese maker who likes calm work that is the same every day. | work
+m | Cooking | high | 1 | retiree @ Garden cottage | A famous cook who prefers to eat at home in peace. | rest
+m | Cooking | high | 2 | tea master @ Terraced hill | A great tea master who has found the calm he was looking for. | work
+m | Cooking | high | 3 | cheese maker @ Farm | A man whose cheese is famous, though he says it is only cheese. | talk
+m | Mining | low | 1 | retiree @ Garden cottage | A former miner who loves being out in the sun with his plants. | leisure
+m | Mining | low | 2 | mine foreman @ Mining town | A foreman who dislikes going underground but always goes in first. | walk
+m | Mining | low | 3 | builder @ Village | A man who builds small houses for people who want a home. | work
+m | Mining | high | 1 | retiree @ Garden cottage | A master miner who now digs only in his flower beds. | leisure
+m | Mining | high | 2 | tunnel builder @ Town house | A famous tunnel builder who takes on one more tunnel every time. | work
+m | Mining | high | 3 | mine foreman @ Mining town | A renowned foreman who cares most that everybody gets home in the evening. | talk
+m | Smithing | low | 1 | retiree @ Fishing village | A retired smith who likes the cool sea air and the fishing. | leisure
+m | Smithing | low | 2 | blacksmith @ Village | A village smith who sighs about urgent jobs and still finishes them. | work
+m | Smithing | low | 3 | kettle maker @ Workshop | A man who is happy to make kettles instead of weapons. | work
+m | Smithing | high | 1 | retiree @ Garden cottage | A master smith who only makes garden tools for himself now. | work
+m | Smithing | high | 2 | blacksmith @ Village | A famous smith who lives simply and wants no praise for his work. | idle
+m | Smithing | high | 3 | royal swordsmith @ Castle | A royal swordsmith who hopes that his swords will never be used. | work
+m | Crafting | low | 1 | retiree @ Garden cottage | A man who is slowly repairing the small house he always wanted. | work
+m | Crafting | low | 2 | potter @ Village | A potter who enjoys quiet work with his hands. | work
+m | Crafting | low | 3 | boat builder @ Fishing village | A man who builds fishing boats and takes time off to fish. | leisure
+m | Crafting | high | 1 | retiree @ Garden cottage | A master craftsman who politely turns down big orders to have his peace. | talk
+m | Crafting | high | 2 | carpenter @ Village | A great carpenter who likes making plain furniture for ordinary homes. | work
+m | Crafting | high | 3 | tunnel builder @ Mining town | A tunnel builder who hates the dark but knows people need the tunnels. | work
+m | Tailoring | low | 1 | retiree @ Garden cottage | A man who mends his own clothes and lives a simple life. | work
+m | Tailoring | low | 2 | net mender @ Fishing village | A net mender who works by the sea and likes the quiet. | work
+m | Tailoring | low | 3 | clothes mender @ Village | A clothes mender who has too much to do because he never refuses. | work
+m | Tailoring | high | 1 | retiree @ Garden cottage | A famous tailor who wears old clothes and works in his garden. | leisure
+m | Tailoring | high | 2 | weaver @ Village | A master weaver who finds that weaving makes him calm. | work
+m | Tailoring | high | 3 | flag and sail maker @ Fishing village | A great sail maker who is glad that others do the sailing. | idle
+m | Artistry | low | 1 | retiree @ Fishing village | A man who draws the sea for himself and is content. | work
+m | Artistry | low | 2 | poet @ Garden cottage | A poet who writes simple poems about his garden. | work
+m | Artistry | low | 3 | goldsmith @ Workshop | A goldsmith who likes small, careful work at a quiet table. | work
+m | Artistry | high | 1 | retiree @ Fishing village | A famous artist who moved to the sea to get away from admirers. | walk
+m | Artistry | high | 2 | poet @ Garden cottage | A famous poet who writes about staying at home. | rest
+m | Artistry | high | 3 | instrument maker @ Workshop | A master instrument maker who enjoys the music more than the praise. | work
+w | Melee | low | 1 | retiree @ Garden cottage | A woman who has put her sword away and is glad about it. | leisure
+w | Melee | low | 2 | monster hunter @ Village | A monster hunter who complains all the way there and then fights bravely. | attack
+w | Melee | low | 3 | masked avenger @ Town house | A woman who cannot stay in bed when somebody outside needs help. | walk
+w | Melee | high | 1 | retiree @ Garden cottage | A great warrior who politely refuses every new fight. | talk
+w | Melee | high | 2 | masked avenger @ Town house | A famous avenger who hides her name so that she can live quietly. | attack
+w | Melee | high | 3 | captain of the guard @ Castle | A captain who never wanted to lead but always stands in front. | idle
+w | Ranged | low | 1 | retiree @ Garden cottage | A retired archer who enjoys having nothing to do. | rest
+w | Ranged | low | 2 | monster hunter @ Village | A hunter who shoots from far away because she dislikes fighting. | attack
+w | Ranged | low | 3 | beacon keeper @ Mountain hut | A beacon keeper who loves the quiet nights and hopes they stay quiet. | idle
+w | Ranged | high | 1 | retiree @ Garden cottage | A famous archer whose neighbours only know her as a good gardener. | leisure
+w | Ranged | high | 2 | monster hunter @ Village | A great hunter who always says this monster will be her last. | walk
+w | Ranged | high | 3 | captain of the guard @ Castle | A tired captain who keeps the castle safe and wants no medals. | talk
+w | Magic | low | 1 | retiree @ Garden cottage | A retired mage who prefers to do her gardening without magic. | leisure
+w | Magic | low | 2 | village wizard @ Village | A village wizard who is happy that people only bring her small problems. | work
+w | Magic | low | 3 | witch @ Swamp hut | A witch who moved to the swamp for peace but still gets visitors. | talk
+w | Magic | high | 1 | retiree @ Garden cottage | A powerful mage who is happiest when nothing happens all day. | rest
+w | Magic | high | 2 | archmage @ Wizard’s tower | An archmage who did not want the post but takes good care of it. | work
+w | Magic | high | 3 | curse breaker @ Town house | A great curse breaker who is tired of curses but feels sorry for people. | work
+w | Spirit | low | 1 | retiree @ Garden cottage | A woman who is learning to rest without feeling guilty. | rest
+w | Spirit | low | 2 | curse breaker @ Town house | A curse breaker who is afraid of curses but goes in anyway. | walk
+w | Spirit | low | 3 | shrine keeper @ Sacred grove | A shrine keeper who likes sweeping and tending a peaceful place. | work
+w | Spirit | high | 1 | retiree @ Garden cottage | A renowned holy woman who finds her peace in growing flowers. | leisure
+w | Spirit | high | 2 | hermit @ Cabin in the woods | A wise hermit who finally has quiet evenings all to herself. | rest
+w | Spirit | high | 3 | curse breaker @ Town house | A famous curse breaker who shrugs off thanks and goes straight home. | talk
+w | Leadership | low | 1 | sheriff @ Town hall | A sheriff who took the job because nobody else wanted it. | work
+w | Leadership | low | 2 | retiree @ Garden cottage | A woman who enjoys being responsible only for herself. | leisure
+w | Leadership | low | 3 | farm overseer @ Terraced hill | An overseer who likes farm work and is kind to her workers. | work
+w | Leadership | high | 1 | governor @ Town hall | A good governor who dreams of a small house while she works. | rest
+w | Leadership | high | 2 | retiree @ Garden cottage | A great leader who is still asked for advice and still gives it. | talk
+w | Leadership | high | 3 | mayor @ Town hall | A mayor who wants her town to be a quiet place to live. | work
+w | Negotiation | low | 1 | retiree @ Garden cottage | A woman who ends quarrels between neighbours because she wants some quiet. | work
+w | Negotiation | low | 2 | flower seller @ Garden cottage | A flower seller who finds it hard to part with her flowers. | idle
+w | Negotiation | low | 3 | postmaster @ Post station | A postmaster who is glad that others do the travelling now. | talk
+w | Negotiation | high | 1 | retiree @ Garden cottage | A famous negotiator who loves days when she need not talk to anyone. | leisure
+w | Negotiation | high | 2 | envoy @ Castle | An envoy who hates travelling but goes because she can prevent wars. | walk
+w | Negotiation | high | 3 | guild master @ Town hall | A guild master who tries to retire but her members will not let her. | talk
+w | Intimidation | low | 1 | retiree @ Garden cottage | A woman who is stern only with those who step on her flowers. | angry
+w | Intimidation | low | 2 | sheriff @ Town hall | A weary sheriff who stops fights early so that everyone can go home. | work
+w | Intimidation | low | 3 | mine foreman @ Mining town | A foreman who gets strict when her miners are careless about safety. | angry
+w | Intimidation | high | 1 | retiree @ Fishing village | A once feared woman who likes that the fishers just say hello. | walk
+w | Intimidation | high | 2 | masked avenger @ Town house | A feared avenger who is really a polite woman who likes staying in. | work
+w | Intimidation | high | 3 | judge @ Town hall | A respected judge who is strict in court and does not enjoy it. | work
+w | Roguery | low | 1 | retiree @ Garden cottage | A woman who has left her risky work for a safe little home. | rest
+w | Roguery | low | 2 | masked avenger @ Town house | A woman who helps the poor at night and is tired all day. | rest
+w | Roguery | low | 3 | rat catcher @ Town house | A rat catcher who dislikes rats but goes into every cellar. | work
+w | Roguery | high | 1 | masked avenger @ Town house | A great avenger who complains about the rooftops but knows them all. | work
+w | Roguery | high | 2 | retiree @ Garden cottage | A master rogue who is pleased to be an ordinary woman. | leisure
+w | Roguery | high | 3 | detective @ Town house | A great detective who wants to rest but cannot leave a case unsolved. | walk
+w | Lore | low | 1 | retiree @ Garden cottage | A woman who reads about gardening and tries it out in her own. | leisure
+w | Lore | low | 2 | lawyer @ Town hall | A lawyer who takes the cases of people whom nobody else will help. | talk
+w | Lore | low | 3 | detective @ Town house | A detective who hopes for a simple answer and rarely gets one. | work
+w | Lore | high | 1 | retiree @ Garden cottage | A famous scholar who enjoys a quiet life with her books. | work
+w | Lore | high | 2 | detective @ Town house | A renowned detective who says she is nothing special and solves everything. | talk
+w | Lore | high | 3 | novelist @ Garden cottage | A famous novelist who writes about adventures and is glad to be home. | work
+w | Doctor | low | 1 | retiree @ Garden cottage | A former healer who now looks after plants instead of patients. | leisure
+w | Doctor | low | 2 | herbalist @ Garden cottage | A herbalist who enjoys working alone among her herbs. | work
+w | Doctor | low | 3 | village healer @ Village | A village healer who is often tired but always gentle with people. | work
+w | Doctor | high | 1 | village healer @ Village | A great healer who chose a small village and is needed every day. | work
+w | Doctor | high | 2 | mountain rescuer @ Mountain hut | A mountain rescuer who scolds careless climbers after she has saved them. | angry
+w | Doctor | high | 3 | retiree @ Garden cottage | A famous doctor who finally has whole nights of sleep. | rest
+w | Alchemy | low | 1 | herbalist @ Garden cottage | A herbalist who is pleased that her garden can also earn her living. | work
+w | Alchemy | low | 2 | retiree @ Garden cottage | A woman who makes herbal tea for herself and rests a lot. | rest
+w | Alchemy | low | 3 | apothecary @ Shop | A polite apothecary who opens her shop even when she wants to close. | work
+w | Alchemy | high | 1 | retiree @ Garden cottage | A great alchemist who is glad that nothing around her explodes any more. | leisure
+w | Alchemy | high | 2 | herbalist @ Garden cottage | A master herbalist who wants to stay small, though everybody wants her medicine. | work
+w | Alchemy | high | 3 | apothecary @ House of healing | A renowned apothecary who works hard for the sick and never boasts. | work
+w | Athletics | low | 1 | retiree @ Garden cottage | A woman who has walked enough and goes no further than her garden. | leisure
+w | Athletics | low | 2 | miller @ Farm | A miller who carries heavy sacks and likes her peaceful mill. | work
+w | Athletics | low | 3 | mountain guide @ Mountain hut | A mountain guide who would rather stay inside but likes helping travellers. | talk
+w | Athletics | high | 1 | retiree @ Garden cottage | A great athlete who takes slow walks and is never in a hurry. | walk
+w | Athletics | high | 2 | mountain rescuer @ Mountain hut | A top rescuer who goes out in any storm, sighing as she goes. | walk
+w | Athletics | high | 3 | pearl diver @ Fishing village | A famous pearl diver who loves how quiet it is under water. | work
+w | Survival | low | 1 | retiree @ Garden cottage | A woman who is thankful for a roof, a stove and a garden. | idle
+w | Survival | low | 2 | ferryman @ Village | A ferrywoman who enjoys the slow river and fishes between trips. | leisure
+w | Survival | low | 3 | monster hunter @ Village | A monster hunter who hates sleeping outdoors but does it for the village. | rest
+w | Survival | high | 1 | monster hunter @ Village | A master hunter who tries to drive monsters away without fighting them. | work
+w | Survival | high | 2 | retiree @ Garden cottage | A great survivor who finds growing vegetables harder than living in the wild. | leisure
+w | Survival | high | 3 | mountain guide @ Mountain hut | A famous guide who takes the dangerous routes because others might get hurt. | walk
+w | Nature | low | 1 | gardener @ Garden cottage | A woman who works in gardens all day and could not be happier. | work
+w | Nature | low | 2 | retiree @ Fishing village | A woman who has a small garden by the sea and fishes sometimes. | work
+w | Nature | low | 3 | beekeeper @ Garden cottage | A beekeeper who likes her bees and her flowers equally. | work
+w | Nature | high | 1 | gardener @ Garden cottage | A famous gardener who wishes fewer people came to see her garden. | talk
+w | Nature | high | 2 | retiree @ Garden cottage | A woman with a wonderful garden who is finally where she belongs. | celebrate
+w | Nature | high | 3 | winemaker @ Terraced hill | A great winemaker who enjoys caring for her vines all year. | work
+w | Animal Handling | low | 1 | retiree @ Garden cottage | A woman who shares her quiet home with a few old animals. | work
+w | Animal Handling | low | 2 | beekeeper @ Garden cottage | A beekeeper who gets stung, sighs, and keeps going back. | work
+w | Animal Handling | low | 3 | shepherd @ Ranch | A shepherd who likes slow days outside with her sheep. | idle
+w | Animal Handling | high | 1 | retiree @ Garden cottage | A great tamer who takes in unwanted animals although she wanted none. | work
+w | Animal Handling | high | 2 | horse breeder @ Ranch | A famous horse breeder who loves gentle horses and hates selling to armies. | work
+w | Animal Handling | high | 3 | griffin keeper @ Beast yard | A griffin keeper who says she is tired of them but really loves them. | work
+w | Cooking | low | 1 | retiree @ Garden cottage | A woman who enjoys cooking for one and eating in peace. | work
+w | Cooking | low | 2 | baker @ Bakery | A baker who hates getting up early but likes making bread. | work
+w | Cooking | low | 3 | brewer @ Temple | A brewer who likes temple life because everyone there is calm. | idle
+w | Cooking | high | 1 | retiree @ Garden cottage | A famous cook who still cooks for neighbours who need a meal. | work
+w | Cooking | high | 2 | winemaker @ Terraced hill | A great winemaker who likes to sit among her vines after work. | rest
+w | Cooking | high | 3 | innkeeper @ Tavern | An innkeeper whose cooking is so good that she never gets a quiet evening. | work
+w | Mining | low | 1 | retiree @ Garden cottage | A former miner who is building a stone wall around her garden. | work
+w | Mining | low | 2 | stonemason @ Workshop | A stonemason who finds steady work with stone good for her nerves. | work
+w | Mining | low | 3 | mine foreman @ Mining town | A foreman who does the dangerous work herself instead of sending others. | work
+w | Mining | high | 1 | retiree @ Garden cottage | A master miner who is glad to see daylight every day. | rest
+w | Mining | high | 2 | gem cutter @ Workshop | A famous gem cutter who is happy to work sitting down in peace. | work
+w | Mining | high | 3 | stonemason @ Workshop | A great stonemason who is asked for monuments but prefers building homes. | talk
+w | Smithing | low | 1 | retiree @ Garden cottage | A retired smith who repairs tools for the neighbours and takes no money. | work
+w | Smithing | low | 2 | blacksmith @ Village | A blacksmith who is content with simple work for the farmers. | work
+w | Smithing | low | 3 | tinker @ Market | A tinker who grumbles about broken pots but fixes every one. | talk
+w | Smithing | high | 1 | retiree @ Garden cottage | A famous smith who has let her forge go cold and enjoys it. | leisure
+w | Smithing | high | 2 | blacksmith @ Village | A great smith who has more orders than she ever wanted. | work
+w | Smithing | high | 3 | weaponsmith @ Castle | A weaponsmith who dislikes war but wants the soldiers to come home alive. | work
+w | Crafting | low | 1 | retiree @ Garden cottage | A woman who makes her small house nicer a little every day. | work
+w | Crafting | low | 2 | carpenter @ Village | A carpenter who repairs roofs in bad weather because people need them. | work
+w | Crafting | low | 3 | potter @ Village | A potter who mostly makes flower pots and likes it that way. | work
+w | Crafting | high | 1 | retiree @ Garden cottage | A great craftswoman who now makes things only for her own pleasure. | work
+w | Crafting | high | 2 | clockmaker @ Workshop | A master clockmaker who likes the calm of her workshop. | work
+w | Crafting | high | 3 | tunnel builder @ Mining town | A famous tunnel builder who wants to go home but finishes the job first. | walk
+w | Tailoring | low | 1 | retiree @ Garden cottage | A woman who spends her quiet evenings sewing by the fire. | work
+w | Tailoring | low | 2 | weaver @ Village | A weaver who earns little but has the calm life she wanted. | work
+w | Tailoring | low | 3 | net mender @ Fishing village | A net mender who works slowly, chats a little and goes fishing afterwards. | talk
+w | Tailoring | high | 1 | retiree @ Garden cottage | A famous tailor who has had enough of customers and prefers her roses. | leisure
+w | Tailoring | high | 2 | weaver @ Village | A great weaver who puts the flowers from her garden into her cloth. | work
+w | Tailoring | high | 3 | court tailor @ Castle | A court tailor who sighs about fussy nobles but dresses them beautifully. | talk
+w | Artistry | low | 1 | retiree @ Garden cottage | A woman who paints her flowers and shows the pictures to nobody. | work
+w | Artistry | low | 2 | novelist @ Garden cottage | A novelist who writes quiet stories in which nobody has to fight. | work
+w | Artistry | low | 3 | painter @ Art studio | A painter who paints small country houses and sells enough to live. | work
+w | Artistry | high | 1 | retiree @ Garden cottage | A famous artist who does not miss the crowds at all. | rest
+w | Artistry | high | 2 | novelist @ Garden cottage | A famous novelist who dislikes fame but loves writing at home. | work
+w | Artistry | high | 3 | painter @ Art studio | A great painter who is called a genius and always says she is not. | talk

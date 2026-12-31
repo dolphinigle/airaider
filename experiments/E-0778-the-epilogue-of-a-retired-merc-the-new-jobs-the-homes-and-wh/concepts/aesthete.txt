@@ -1,0 +1,252 @@
+m | Melee | low | 1 | weaponsmith @ Workshop | A fussy man who makes swords that are nice to look at. | idle
+m | Melee | low | 2 | masked avenger @ Town house | A man who fights crime at night and loves wearing the costume. | attack
+m | Melee | low | 3 | sword teacher @ Fighting school | A fussy teacher who cares more about graceful moves than about winning. | angry
+m | Melee | high | 1 | weaponsmith @ Castle | A famous weaponsmith who refuses to make an ugly sword, even for a king. | talk
+m | Melee | high | 2 | sword teacher @ Fighting school | A great swordsman who teaches fighting as a beautiful art. | attack
+m | Melee | high | 3 | rich idler @ Manor | A rich man who has put away his sword and enjoys his beautiful house. | leisure
+m | Ranged | low | 1 | bowyer @ Workshop | A man who loves fine wood and the curve of a good bow. | idle
+m | Ranged | low | 2 | falconer @ Castle | A man who never gets tired of watching his falcons fly. | celebrate
+m | Ranged | low | 3 | gunsmith @ Workshop | A man who finds guns ugly and tries to make them prettier. | angry
+m | Ranged | high | 1 | bowyer @ Workshop | A famous bowyer whose bows are so lovely that people hang them on walls. | talk
+m | Ranged | high | 2 | falconer @ Castle | A master falconer who is proud to show his beautiful birds to guests. | talk
+m | Ranged | high | 3 | rich idler @ Manor | A rich man who spends his days looking at the view from his manor. | idle
+m | Magic | low | 1 | flying carpet weaver @ Shop | A man who thinks a flying carpet should be pretty first and fast second. | talk
+m | Magic | low | 2 | enchanter @ Workshop | A man who uses small magic to make plain things lovely. | work
+m | Magic | low | 3 | stage magician @ Theatre | A magician in a small theatre who loves making people gasp at pretty tricks. | work
+m | Magic | high | 1 | flying carpet weaver @ Shop | A famous carpet weaver who is happy to see his work up in the sky. | celebrate
+m | Magic | high | 2 | star watcher @ Wizard’s tower | A great star watcher who simply finds the night sky beautiful. | idle
+m | Magic | high | 3 | stage magician @ Theatre | A famous magician who is very strict about how his stage looks. | angry
+m | Spirit | low | 1 | shrine keeper @ Temple | A man who keeps a small temple lovely and finds peace in it. | work
+m | Spirit | low | 2 | gravekeeper @ Graveyard | A gentle gravekeeper who wants the dead to have a beautiful place to lie. | walk
+m | Spirit | low | 3 | hermit @ Mountain hut | A man who lives alone in the mountains because nothing there is ugly. | idle
+m | Spirit | high | 1 | tea master @ Terraced hill | A great tea master who makes a quiet cup of tea a beautiful moment. | rest
+m | Spirit | high | 2 | high priest @ Temple | A high priest who believes that beauty brings people closer to the gods. | work
+m | Spirit | high | 3 | druid @ Sacred grove | A wise druid who loves the forest because it needs no improving. | walk
+m | Leadership | low | 1 | theatre owner @ Theatre | A man with a small, shabby theatre who works hard to make it pretty. | work
+m | Leadership | low | 2 | farm overseer @ Terraced hill | A farm overseer who likes straight rows and green hills. | walk
+m | Leadership | low | 3 | retiree @ Garden cottage | A retired man who is always moving things around in his little cottage. | idle
+m | Leadership | high | 1 | architect @ Town house | A famous architect who wants to rid the city of ugly houses. | talk
+m | Leadership | high | 2 | theatre owner @ Theatre | The owner of a grand theatre who gives orders about every small detail. | work
+m | Leadership | high | 3 | feast master @ Manor | A famous feast master who is happiest when a whole hall looks perfect. | celebrate
+m | Negotiation | low | 1 | flower seller @ Garden cottage | A man who lives among flowers and sells them with great joy. | work
+m | Negotiation | low | 2 | auctioneer @ Market | An auctioneer who praises pretty things and can hardly bear to sell ugly ones. | talk
+m | Negotiation | low | 3 | rich idler @ Manor | A man of leisure who buys too many beautiful things. | leisure
+m | Negotiation | high | 1 | antique dealer @ Shop | A famous antique dealer who finds it hard to part with his best pieces. | idle
+m | Negotiation | high | 2 | dressmaker to the rich @ Town house | A dressmaker who tells rich people honestly what looks bad on them. | talk
+m | Negotiation | high | 3 | auctioneer @ Market | A famous auctioneer whose delight in fine things makes everyone want to buy. | work
+m | Intimidation | low | 1 | auctioneer @ Market | An auctioneer who scolds people when they offer too little for something lovely. | angry
+m | Intimidation | low | 2 | ringmaster @ Circus | A ringmaster who is trying to make a small, messy circus look elegant. | talk
+m | Intimidation | low | 3 | retiree @ Garden cottage | A retired man who complains to his neighbours about their ugly fences. | angry
+m | Intimidation | high | 1 | auctioneer @ Market | A feared auctioneer who sells great art and allows no bad manners. | work
+m | Intimidation | high | 2 | ringmaster @ Circus | A famous ringmaster who loves the lights, the costumes and the crowd. | celebrate
+m | Intimidation | high | 3 | crime lord @ Manor | A crime lord with perfect taste who forgives almost anything except ugliness. | idle
+m | Roguery | low | 1 | relic dealer @ Shop | A relic dealer who cares if a piece is pretty, not if it is real. | talk
+m | Roguery | low | 2 | thief @ Town house | A thief who only steals things he finds beautiful, so he stays poor. | work
+m | Roguery | low | 3 | stage magician @ Theatre | A magician with simple tricks who does them all with great style. | celebrate
+m | Roguery | high | 1 | forger @ Art studio | A master forger who copies great paintings because he truly loves them. | leisure
+m | Roguery | high | 2 | thief @ Town house | A famous thief who keeps the art he steals and lives among it. | idle
+m | Roguery | high | 3 | gem hunter @ Cave home | A great gem hunter who lives in a cave because the crystals are lovely. | leisure
+m | Lore | low | 1 | bookseller @ Shop | A bookseller who loves fine covers as much as good stories. | leisure
+m | Lore | low | 2 | relic dealer @ Shop | A man who tells buyers about old things with real delight. | talk
+m | Lore | low | 3 | rich idler @ Manor | A man of leisure who reads about art and has opinions on all of it. | rest
+m | Lore | high | 1 | antique dealer @ Shop | A great expert on old things who is rude about bad copies. | angry
+m | Lore | high | 2 | novelist @ Garden cottage | A famous novelist who worries for days over one ugly sentence. | work
+m | Lore | high | 3 | map maker @ Library | A famous map maker whose maps are correct and also lovely. | work
+m | Doctor | low | 1 | bath keeper @ Hot spring | A bath keeper who loves the steam and the quiet, and keeps everything pretty. | rest
+m | Doctor | low | 2 | herbalist @ Garden cottage | A herbalist who grows healing plants and is happy that they are pretty too. | work
+m | Doctor | low | 3 | apothecary @ Shop | An apothecary who tries to make medicine look and smell nicer. | work
+m | Doctor | high | 1 | herbalist @ Garden cottage | A famous herbalist who believes that sick people need beauty as well as herbs. | talk
+m | Doctor | high | 2 | masseur @ Hot spring | A famous masseur who cares about soft light and calm as much as sore backs. | idle
+m | Doctor | high | 3 | surgeon @ House of healing | A great surgeon who is proud of leaving very neat scars. | work
+m | Alchemy | low | 1 | perfume maker @ Laboratory | A perfume maker who is happy all day among good smells. | work
+m | Alchemy | low | 2 | candle maker @ Workshop | A candle maker who believes that good light makes any room better. | work
+m | Alchemy | low | 3 | firework maker @ Laboratory | A firework maker who loves beautiful things even when they last only a moment. | celebrate
+m | Alchemy | high | 1 | perfume maker @ Shop | A famous perfume maker who chooses the right scent for each customer. | talk
+m | Alchemy | high | 2 | firework maker @ Laboratory | A famous firework maker who is never quite pleased with his colours. | angry
+m | Alchemy | high | 3 | winemaker @ Terraced hill | A great winemaker who loves his hill as much as his wine. | leisure
+m | Athletics | low | 1 | artist’s model @ Art studio | A slightly vain man who likes to be painted and tells the painters how. | idle
+m | Athletics | low | 2 | dancer @ Theatre | A dancer in a small theatre who is glad to be part of something lovely. | work
+m | Athletics | low | 3 | pearl diver @ Fishing village | A pearl diver who loves the world under the water more than the money. | work
+m | Athletics | high | 1 | dancer @ Theatre | A famous dancer who still works hard on every small movement. | work
+m | Athletics | high | 2 | acrobat @ Circus | A great acrobat who wants to look graceful more than daring. | celebrate
+m | Athletics | high | 3 | pearl diver @ Fishing village | A famous pearl diver who keeps the loveliest pearls for himself. | leisure
+m | Survival | low | 1 | gem hunter @ Cave home | A gem hunter who tries to make his cave a pretty home. | idle
+m | Survival | low | 2 | lighthouse keeper @ Harbour | A lighthouse keeper who loves the sea in every kind of light. | idle
+m | Survival | low | 3 | truffle hunter @ Cabin in the woods | A man who hunts ugly truffles and loves the pretty woods around them. | walk
+m | Survival | high | 1 | gem hunter @ Mining town | A famous gem hunter who loves the stones and hates the dirty town. | angry
+m | Survival | high | 2 | treasure hunter @ Old ruins | A famous treasure hunter who wants beautiful finds, not rich ones. | celebrate
+m | Survival | high | 3 | griffin keeper @ Beast yard | A griffin keeper who forgives his dangerous animals because they are so beautiful. | work
+m | Nature | low | 1 | gardener @ Manor | A gardener who is fussy about which colours grow side by side. | work
+m | Nature | low | 2 | tea grower @ Terraced hill | A tea grower who has a quiet life on a very pretty hill. | rest
+m | Nature | low | 3 | flower seller @ Market | A flower seller who feels he makes a grey market a little brighter. | talk
+m | Nature | high | 1 | gardener @ Manor | A famous gardener who is sad that his best flowers fade so soon. | idle
+m | Nature | high | 2 | rare flower breeder @ Terraced hill | A great flower breeder who has spent years trying to grow a perfect flower. | work
+m | Nature | high | 3 | tea master @ Terraced hill | A famous tea master who grows his own tea and serves it with great care. | leisure
+m | Animal Handling | low | 1 | bird keeper @ Castle | A bird keeper who is charmed by the colours and songs of his birds. | work
+m | Animal Handling | low | 2 | horse breeder @ Ranch | A horse breeder who loves fine horses and dislikes the mud. | angry
+m | Animal Handling | low | 3 | beekeeper @ Garden cottage | A beekeeper who enjoys golden honey and a garden full of flowers. | leisure
+m | Animal Handling | high | 1 | falconer @ Castle | A great falconer who thinks a hunting falcon is the finest sight there is. | work
+m | Animal Handling | high | 2 | horse breeder @ Ranch | A famous breeder whose horses are known everywhere for their beauty. | work
+m | Animal Handling | high | 3 | snake charmer @ Market | A famous snake charmer who wants people to see how lovely snakes are. | talk
+m | Cooking | low | 1 | sweet maker @ Shop | A sweet maker who is happy making small, pretty things for people. | work
+m | Cooking | low | 2 | bath keeper @ Hot spring | A bath keeper who gives his guests a lovely place and nice food. | talk
+m | Cooking | low | 3 | butler @ Manor | A butler who likes his master but not his master’s taste. | idle
+m | Cooking | high | 1 | cake maker @ Bakery | A famous cake maker who suffers a little when his cakes are cut. | angry
+m | Cooking | high | 2 | tea master @ Terraced hill | A famous tea master who is strict about manners and very kind to guests. | talk
+m | Cooking | high | 3 | winemaker @ Terraced hill | A famous winemaker who gets carried away when he talks about his wine. | celebrate
+m | Mining | low | 1 | sculptor @ Art studio | A sculptor who earns little and is happy working with beautiful stone. | leisure
+m | Mining | low | 2 | gem hunter @ Mining town | A gem hunter who puts up with the dirt for the sake of the stones. | work
+m | Mining | low | 3 | stonemason @ Workshop | A stonemason who takes care with plain stones because people must look at them. | idle
+m | Mining | high | 1 | sculptor @ Art studio | A famous sculptor who breaks any statue that is not good enough. | angry
+m | Mining | high | 2 | gem cutter @ Shop | A great gem cutter who loves the moment when a stone starts to shine. | celebrate
+m | Mining | high | 3 | stonemason @ Graveyard | A famous stonemason who comforts families by making beautiful gravestones. | talk
+m | Smithing | low | 1 | goldsmith @ Workshop | A goldsmith who likes to make small, fine rings for ordinary people. | work
+m | Smithing | low | 2 | kettle maker @ Workshop | A kettle maker who believes everyday things should be beautiful too. | work
+m | Smithing | low | 3 | enchanter @ Workshop | An enchanter who will not put magic on an ugly thing. | angry
+m | Smithing | high | 1 | goldsmith @ Workshop | A famous goldsmith who takes only the work that pleases him. | work
+m | Smithing | high | 2 | gem cutter @ Shop | A master gem cutter who is proud of his work and loves being praised. | talk
+m | Smithing | high | 3 | royal swordsmith @ Castle | A royal swordsmith who hopes his beautiful swords will never be used. | work
+m | Crafting | low | 1 | glassblower @ Workshop | A glassblower who loves how light shines through his work. | work
+m | Crafting | low | 2 | potter @ Workshop | A potter who has learned to like bowls that are not quite perfect. | work
+m | Crafting | low | 3 | candle maker @ Workshop | A candle maker who tells his customers where to put their candles. | talk
+m | Crafting | high | 1 | architect @ Town house | A famous architect who argues with everyone who wants to build cheaply. | angry
+m | Crafting | high | 2 | instrument maker @ Workshop | A great instrument maker whose instruments must look as lovely as they sound. | work
+m | Crafting | high | 3 | stonemason @ Graveyard | A master stonemason who finds the old graveyard beautiful and peaceful. | walk
+m | Tailoring | low | 1 | tailor @ Shop | A tailor who is happy when a plain man leaves looking good. | celebrate
+m | Tailoring | low | 2 | weaver @ Workshop | A weaver who has a quiet life full of colours he loves. | work
+m | Tailoring | low | 3 | hat maker @ Shop | A hat maker who will not sell people a hat that does not suit them. | talk
+m | Tailoring | high | 1 | tapestry weaver @ Castle | A great tapestry weaver who is glad to make cold castle walls beautiful. | work
+m | Tailoring | high | 2 | dressmaker to the rich @ Town house | A famous dressmaker whose rich customers are afraid of his opinion. | angry
+m | Tailoring | high | 3 | costume maker @ Theatre | A famous costume maker who loves seeing his clothes on the stage. | work
+m | Artistry | low | 1 | painter @ Art studio | A painter who is not famous but paints happily every day. | work
+m | Artistry | low | 2 | goldsmith @ Workshop | A goldsmith who works slowly because everything must look just right. | idle
+m | Artistry | low | 3 | poet @ Garden cottage | A poet who writes about the small, lovely things around his cottage. | leisure
+m | Artistry | high | 1 | painter @ Art studio | A famous painter who is always waiting for the right light. | idle
+m | Artistry | high | 2 | goldsmith @ Workshop | A famous goldsmith who wants everybody to see and admire his work. | celebrate
+m | Artistry | high | 3 | tapestry weaver @ Castle | A great tapestry weaver who turns his old battles into beautiful pictures. | leisure
+w | Melee | low | 1 | weaponsmith @ Workshop | A woman who gives plain village weapons a nicer shape. | leisure
+w | Melee | low | 2 | masked avenger @ Town house | A masked avenger who lets a villain go if she admires their style. | attack
+w | Melee | low | 3 | retiree @ Garden cottage | A retired fighter who is glad to have flowers around her instead of mud. | rest
+w | Melee | high | 1 | weaponsmith @ Workshop | A famous weaponsmith who thinks a good sword must also be a lovely one. | talk
+w | Melee | high | 2 | royal champion @ Castle | A royal champion who loves the banners and the show of a fight. | celebrate
+w | Melee | high | 3 | retiree @ Garden cottage | A great fighter who wants nothing more now than a pretty, quiet home. | leisure
+w | Ranged | low | 1 | bowyer @ Workshop | A bowyer who spends too long making her bows pretty. | leisure
+w | Ranged | low | 2 | falconer @ Castle | A falconer who admires her birds and forgives them their bad tempers. | idle
+w | Ranged | low | 3 | forest warden @ Sacred grove | A forest warden who protects the trees because they are beautiful. | walk
+w | Ranged | high | 1 | bowyer @ Workshop | A famous bowyer who will only sell to people who value beauty. | angry
+w | Ranged | high | 2 | falconer @ Castle | A great falconer who loves early mornings out with her birds. | walk
+w | Ranged | high | 3 | trick archer @ Circus | A famous trick archer who wants every shot to look beautiful. | attack
+w | Magic | low | 1 | flying carpet weaver @ Shop | A carpet weaver who is upset when people put dirty boots on her work. | angry
+w | Magic | low | 2 | enchanter @ Workshop | An enchanter who enjoys making little lights and other pretty magic. | work
+w | Magic | low | 3 | retiree @ Garden cottage | A retired woman who uses her magic to make her garden prettier. | work
+w | Magic | high | 1 | flying carpet weaver @ Shop | A famous carpet weaver who takes great care to find the right colours. | idle
+w | Magic | high | 2 | enchanter @ Workshop | A great enchanter whose magic things are wanted for their beauty. | work
+w | Magic | high | 3 | star watcher @ Wizard’s tower | A great star watcher who wishes more people would look up. | talk
+w | Spirit | low | 1 | shrine keeper @ Sacred grove | A shrine keeper who loves the light between the trees. | idle
+w | Spirit | low | 2 | gravekeeper @ Graveyard | A gravekeeper who is fussy about flowers and kind to people who are sad. | talk
+w | Spirit | low | 3 | fortune teller @ Circus | A fortune teller who cares a lot about candles, curtains and mood. | work
+w | Spirit | high | 1 | tea master @ Terraced hill | A great tea master who has become calmer and less fussy with the years. | rest
+w | Spirit | high | 2 | high priest @ Temple | A high priest who is loved for her beautiful ceremonies. | work
+w | Spirit | high | 3 | rich idler @ Manor | A rich woman who has found peace in a beautiful, quiet house. | rest
+w | Leadership | low | 1 | theatre owner @ Theatre | A small theatre owner who spends too much money on scenery. | talk
+w | Leadership | low | 2 | farm overseer @ Terraced hill | A farm overseer who often stops work to admire the view. | idle
+w | Leadership | low | 3 | ringmaster @ Circus | A ringmaster who loves her little circus and fusses over all her people. | work
+w | Leadership | high | 1 | theatre owner @ Theatre | The owner of a famous theatre who lives for the opening night. | celebrate
+w | Leadership | high | 2 | architect @ Town house | A great architect who thinks people live better in beautiful houses. | work
+w | Leadership | high | 3 | feast master @ Castle | A royal feast master who is strict with her helpers before every feast. | angry
+w | Negotiation | low | 1 | flower seller @ Market | A flower seller who likes helping people choose the right flowers. | work
+w | Negotiation | low | 2 | auctioneer @ Market | An auctioneer who is too honest about the ugly things she has to sell. | talk
+w | Negotiation | low | 3 | landlord @ Manor | A landlord who forgives late rent if the rooms are kept pretty. | idle
+w | Negotiation | high | 1 | dressmaker to the rich @ Town house | A famous dressmaker who can talk rich ladies out of bad taste. | work
+w | Negotiation | high | 2 | antique dealer @ Shop | A famous antique dealer who wants each piece to go to a good home. | talk
+w | Negotiation | high | 3 | auctioneer @ Market | A famous auctioneer who is excited by every lovely thing she sells. | celebrate
+w | Intimidation | low | 1 | auctioneer @ Market | A stern auctioneer who wants people to respect beautiful things. | work
+w | Intimidation | low | 2 | ringmaster @ Circus | A ringmaster who gets cross when costumes are dirty or badly made. | angry
+w | Intimidation | low | 3 | rich idler @ Manor | A woman of leisure whose guests are a little afraid of her opinions. | talk
+w | Intimidation | high | 1 | auctioneer @ Market | A famous auctioneer who can shame rich people into paying a fair price. | talk
+w | Intimidation | high | 2 | ringmaster @ Circus | A great ringmaster who demands a perfect show every night and gets it. | work
+w | Intimidation | high | 3 | rich idler @ Manor | A rich woman with nothing to do except find fault with everything. | angry
+w | Roguery | low | 1 | relic dealer @ Shop | A relic dealer who tells small lies about old things she thinks are lovely. | talk
+w | Roguery | low | 2 | fence @ Shop | A woman who buys stolen goods, but only the pretty ones. | idle
+w | Roguery | low | 3 | stage magician @ Theatre | A magician who enjoys the stage lights as much as the tricks. | celebrate
+w | Roguery | high | 1 | forger @ Art studio | A master forger who is sad that nobody may know the work is hers. | idle
+w | Roguery | high | 2 | stage magician @ Theatre | A famous magician whose shows are known for being beautiful. | work
+w | Roguery | high | 3 | thief @ Town house | A great thief who takes art from people who do not care for it. | work
+w | Lore | low | 1 | bookseller @ Shop | A bookseller who cannot bear people who treat books badly. | angry
+w | Lore | low | 2 | relic dealer @ Shop | A relic dealer who is happy among old, lovely, dusty things. | leisure
+w | Lore | low | 3 | novelist @ Garden cottage | A novelist who writes long descriptions and sells just enough books. | work
+w | Lore | high | 1 | antique dealer @ Shop | A great antique dealer who enjoys knowing who made each old thing. | work
+w | Lore | high | 2 | star watcher @ Wizard’s tower | A famous star watcher who studies the sky because she fell in love with it. | leisure
+w | Lore | high | 3 | archaeologist @ Old ruins | A famous archaeologist who loves imagining how beautiful the ruins once were. | walk
+w | Doctor | low | 1 | herbalist @ Garden cottage | A herbalist who likes her pretty garden better than her patients’ complaints. | leisure
+w | Doctor | low | 2 | apothecary @ Shop | An apothecary who keeps the prettiest shop in a small town. | idle
+w | Doctor | low | 3 | bath keeper @ Hot spring | A bath keeper who likes to see tired people leave looking lovely. | talk
+w | Doctor | high | 1 | herbalist @ Garden cottage | A famous herbalist who enjoys a calm life of plants and healing. | work
+w | Doctor | high | 2 | apothecary @ Shop | A famous apothecary who helps people feel at ease with their looks. | talk
+w | Doctor | high | 3 | masseur @ Hot spring | A great masseur who wants her guests to forget everything ugly for an hour. | work
+w | Alchemy | low | 1 | perfume maker @ Shop | A perfume maker who tells people quite openly when they smell bad. | talk
+w | Alchemy | low | 2 | candle maker @ Workshop | A candle maker who loves the soft light in her workshop at evening. | rest
+w | Alchemy | low | 3 | herbalist @ Garden cottage | A herbalist who works to make bitter medicine more pleasant. | work
+w | Alchemy | high | 1 | perfume maker @ Laboratory | A famous perfume maker who is still looking for the perfect scent. | work
+w | Alchemy | high | 2 | winemaker @ Terraced hill | A great winemaker who cares about the colour as much as the taste. | idle
+w | Alchemy | high | 3 | firework maker @ Laboratory | A famous firework maker who loves hearing the whole crowd go quiet. | celebrate
+w | Athletics | low | 1 | dancer @ Theatre | A dancer who is no longer young and still loves to dance. | work
+w | Athletics | low | 2 | artist’s model @ Art studio | An artist’s model who is proud of her scars and likes being drawn. | idle
+w | Athletics | low | 3 | retiree @ Garden cottage | A retired woman who takes long walks to look at pretty places. | walk
+w | Athletics | high | 1 | dancer @ Theatre | A famous dancer who loves the applause and wants everyone to see her. | celebrate
+w | Athletics | high | 2 | pearl diver @ Fishing village | A great pearl diver who is delighted by every pearl she finds. | celebrate
+w | Athletics | high | 3 | masseur @ Hot spring | A famous masseur who teaches her guests to stand and move with grace. | talk
+w | Survival | low | 1 | beacon keeper @ Mountain hut | A beacon keeper who is a bit lonely with nobody to share the view. | idle
+w | Survival | low | 2 | gem hunter @ Cave home | A gem hunter who finds it hard to sell the stones she likes. | leisure
+w | Survival | low | 3 | retiree @ Garden cottage | A retired woman who enjoys clean sheets and pretty rooms after years of camping. | rest
+w | Survival | high | 1 | treasure hunter @ Old ruins | A great treasure hunter who leaves things behind if they look best there. | walk
+w | Survival | high | 2 | gem hunter @ Cave home | A famous gem hunter who goes to dangerous places for beautiful stones. | walk
+w | Survival | high | 3 | hermit @ Mountain hut | A woman who left the ugly cities and lives happily with the mountains. | rest
+w | Nature | low | 1 | gardener @ Manor | A gardener who argues with the owner about how the garden should look. | angry
+w | Nature | low | 2 | flower seller @ Market | A flower seller who gets up early and loves her fresh flowers. | work
+w | Nature | low | 3 | bird keeper @ Castle | A bird keeper who loves the birds and complains about cleaning up after them. | talk
+w | Nature | high | 1 | gardener @ Manor | A famous gardener who makes gardens that are lovely in every season. | work
+w | Nature | high | 2 | tea master @ Terraced hill | A great tea master who loves sharing her beautiful hill with visitors. | walk
+w | Nature | high | 3 | winemaker @ Terraced hill | A famous winemaker who walks her vineyard every day and is happy there. | walk
+w | Animal Handling | low | 1 | bird keeper @ Castle | A bird keeper who spoils the prettiest birds a little. | work
+w | Animal Handling | low | 2 | beekeeper @ Garden cottage | A beekeeper who admires how neat and well made a honeycomb is. | work
+w | Animal Handling | low | 3 | falconer @ Castle | A falconer who loves her birds and hates the smelly glove. | angry
+w | Animal Handling | high | 1 | horse breeder @ Ranch | A famous horse breeder who cares most about how a horse moves. | work
+w | Animal Handling | high | 2 | griffin keeper @ Beast yard | A great griffin keeper who is still amazed by her animals every day. | celebrate
+w | Animal Handling | high | 3 | falconer @ Castle | A famous falconer who is patient with birds and less patient with people. | work
+w | Cooking | low | 1 | sweet maker @ Bakery | A sweet maker whose sweets look even better than they taste. | work
+w | Cooking | low | 2 | bath keeper @ Hot spring | A bath keeper who loves steam, warm water and serving little meals. | rest
+w | Cooking | low | 3 | retiree @ Garden cottage | A retired woman who likes setting a pretty table for her friends. | work
+w | Cooking | high | 1 | tea master @ Terraced hill | A famous tea master who chooses each cup with great care. | idle
+w | Cooking | high | 2 | cake maker @ Bakery | A famous cake maker who makes people happy with beautiful cakes. | work
+w | Cooking | high | 3 | feast master @ Manor | A great feast master who believes that people eat with their eyes first. | talk
+w | Mining | low | 1 | sculptor @ Art studio | A sculptor who gets covered in dust and minds it less than she expected. | leisure
+w | Mining | low | 2 | archaeologist @ Old ruins | An archaeologist who digs patiently and is delighted by small painted pieces. | work
+w | Mining | low | 3 | gem hunter @ Cave home | A gem hunter who hates the mud and loves what is in it. | work
+w | Mining | high | 1 | sculptor @ Art studio | A famous sculptor who sees something beautiful in every rough stone. | idle
+w | Mining | high | 2 | gem cutter @ Workshop | A great gem cutter who would rather wait for months than spoil a stone. | idle
+w | Mining | high | 3 | archaeologist @ Old ruins | A famous archaeologist who wants to bring lost beauty back into the light. | work
+w | Smithing | low | 1 | goldsmith @ Workshop | A goldsmith who loves mending old jewellery and making it shine again. | work
+w | Smithing | low | 2 | weaponsmith @ Workshop | A weaponsmith who quarrels with customers who want cheap, ugly blades. | angry
+w | Smithing | low | 3 | retiree @ Garden cottage | A retired smith who makes pretty metal things for her own garden. | work
+w | Smithing | high | 1 | gem cutter @ Shop | A famous gem cutter who can talk about one stone for hours. | talk
+w | Smithing | high | 2 | goldsmith @ Workshop | A great goldsmith who makes crowns and rings and loves every one. | work
+w | Smithing | high | 3 | bell founder @ Workshop | A famous bell founder who wants her bells to look and sound lovely. | work
+w | Crafting | low | 1 | potter @ Workshop | A potter who makes simple, pretty cups for her neighbours. | work
+w | Crafting | low | 2 | glassblower @ Workshop | A glassblower who is heartbroken each time a nice piece breaks. | angry
+w | Crafting | low | 3 | candle maker @ Temple | A candle maker who is happy that her candles make the temple beautiful. | work
+w | Crafting | high | 1 | architect @ Town house | A famous architect who thinks about light before she thinks about walls. | idle
+w | Crafting | high | 2 | instrument maker @ Workshop | A famous instrument maker who is moved to tears by a beautiful sound. | rest
+w | Crafting | high | 3 | stonemason @ Workshop | A great stonemason who is glad that her work will stay beautiful for centuries. | work
+w | Tailoring | low | 1 | weaver @ Workshop | A weaver who makes cheerful cloth for people who have little. | work
+w | Tailoring | low | 2 | hat maker @ Shop | A hat maker who is thrilled when a hat suits somebody perfectly. | celebrate
+w | Tailoring | low | 3 | flying carpet weaver @ Shop | A carpet weaver who makes lovely patterns and leaves the flying to others. | work
+w | Tailoring | high | 1 | tapestry weaver @ Castle | A great tapestry weaver who is happy to spend years on one picture. | work
+w | Tailoring | high | 2 | dressmaker to the rich @ Town house | A famous dressmaker who treats every dress as a work of art. | work
+w | Tailoring | high | 3 | hat maker @ Shop | A famous hat maker who decides what everybody wears this year. | talk
+w | Artistry | low | 1 | sculptor @ Art studio | A sculptor who sells little because she keeps finding faults in her work. | angry
+w | Artistry | low | 2 | painter @ Art studio | A painter who finds something lovely to paint in every ordinary street. | work
+w | Artistry | low | 3 | theatre owner @ Theatre | A theatre owner whose plays look lovely, even when few people come. | idle
+w | Artistry | high | 1 | court painter @ Art studio | A court painter who finds it hard to flatter plain faces. | work
+w | Artistry | high | 2 | sculptor @ Art studio | A famous sculptor who loves her statues and hates to see them leave. | idle
+w | Artistry | high | 3 | theatre owner @ Theatre | A famous theatre owner who still cries at a beautiful scene. | leisure
