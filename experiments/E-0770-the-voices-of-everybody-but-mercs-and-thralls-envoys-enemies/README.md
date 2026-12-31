@@ -34,6 +34,11 @@ Point 4082: list what is left of the voices, put it into the core document, show
 
 - **Sound effects chosen (point 4120).** The enemies' cries and falls are E-0758's now (`recipes.py` `CRIES`, `cries.py`): 46 sounds, 74 recordings. `enemies.txt`, `etable.py`, `epage.py` and the enemy part of `record.py` and `ogg.py` stay as the rejected try.
 
+- **The envoys** (point 4123): `envoys.txt` (18 voices, 612 clips), `envoys.py check | fit`.
+  - **Which noise for which line:** `envoy_expr.py`, Haiku over the 6,300; then `envoy_expr2.py`, Opus over the kinds that carry a feeling. **Haiku was wrong on most of them:** of 959 lines called Pleased, Angry, Thankful, Asking, Surprised or Thinking Opus changed 701, mostly calm advice. Of 821 Laughing it changed 768, too strict for light jokes, so the laugh stays where it found nothing sad or angry, for Isles, Horde, Bazaar and Jarldom (266). The mercs' lines (E-0754) had Haiku alone; not looked at here.
+  - **The fit test** (Opus low, each clip before three true lines by chance): the first round found greetings that demand an answer ("Speak.") before lines that ask nothing; rewritten. Third round: 74 of 1,836 wrong, mostly "You again." before a first meeting.
+  - **Recording:** `envoys_record.py` with E-0751's own checks and listener, then `envoys_ogg.py`; unit `airaider-envoys`, log `raw/envoys.log`, goes on after a stop.
+
 ## Next
 
-The envoys: Haiku over the 6,300 lines, one faction as a pilot.
+The envoys' clips when they are in: look at `raw/envoys.log` ("still at fault"), commit the assets, take B39 out of the list. Then this experiment is done.

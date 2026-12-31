@@ -38,7 +38,7 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 | | What | How many | Where it stands |
 |---|---|---|---|
 | B18 | **Voices:** every set recorded anew with Gemini 3.8 (point 3810): the lines of all 377 sets written (383 before point 4044) from scratch from archetypes.md, 50 clips each, then recorded, best before the price doubles on 1 January 2027 | 377 sets, 18,850 clips, about $8 | recording since 30 December, 132 sets done, in the game's folder as Ogg (`v6/voices`, point 3905); after each batch `tools/voices/to_ogg.py`; rules, kinds of noise and the way of asking accepted on four sets ([voices.md](design/voices.md), [E-0749](../experiments/E-0749-the-voices-of-v6-which-noises-and-how-every-personality-soun/README.md)) (point 3839) |
-| B39 | **Voices for the envoys:** ten greetings each for their faction page (five for favour under 10, five from 10 on), and short noises for their lines at a quest's start (FT-178, pt 3881) | 18 voices, about 540 clips; first Haiku reads the 6,300 quest lines | first in the order, folder 5, E-0770: [voices.md](design/voices.md) section 11 |
+| B39 | **Voices for the envoys:** five cool and five warm greetings for their faction page, 24 short noises for their lines at a quest's start (point 4123) | 18 voices, 612 clips: written, matched to the 6,300 lines and tested; the recorder runs and waits for Google's limit of the day (1 January 15:00) | folder 5, [E-0770](../experiments/E-0770-the-voices-of-everybody-but-mercs-and-thralls-envoys-enemies/README.md): [voices.md](design/voices.md) section 11 |
 
 ### Data
 

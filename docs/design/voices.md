@@ -237,7 +237,7 @@ Leave `speechMetadata` out where there is no direction. Whole code: E-0747 [`gem
 
 | Who | Voices | Clips each | Clips | Where they are heard |
 |---|---|---|---|---|
-| **Envoys** (B39) | 18: nine factions, him and her | 30 | 540 | their faction's page; a faction quest's start |
+| **Envoys** (B39) | 18: nine factions, him and her | 34 | 612 | their faction's page; a faction quest's start |
 | **People at curios** (B41), *done* | 12, the mercs' | 6 | 72 | when the squad's check on them passes or fails |
 
 **Left: the envoys,** about $0.70 at the prices of January 2027. Google lets about 100 voices a day be made for everybody together, so each voice here moves one of the mercs' and thralls' (B18) back by one place: pilots whenever they are wanted, the bulk after B18.
@@ -245,9 +245,11 @@ Leave `speechMetadata` out where there is no direction. Whole code: E-0747 [`gem
 ### Envoys
 
 - **One voice for a faction's four men, one for its four women:** the eight share one personality (E-0725). It is the faction's card in [factions.artifact.html](factions.artifact.html), `personality` and `says`; never `voice`, `form` or `line`, which are the paper's.
-- **The greeting on their page** (points 3865, 3881, FT-178): ten clips, five for favour under 10 and five from 10 on, one at random over whichever greeting is shown.
-- **At a quest's start** each of their lines opens with one short noise, as a merc's does (FT-178: "envoy should also have grunts for when they give the quest starting dialogues"; it came after point 3881 and replaces its "nothing else is heard"). The kinds are section 4's, only those an envoy needs: about 20 clips.
-- **First Haiku reads the 6,300 lines** for their expression (E-0725 `openings.jsonl`; the way: E-0754 `expr.py`), about $0.20 on the subscription. What it finds says which kinds to record.
+- **34 clips a voice, 612 in all** (point 4123): E-0770 `envoys.txt`, written the mercs' way. In the game's folder as `v6/voices/envoy-<faction>-<him|her>/`.
+- **The greeting on their page** (points 3865, 3881, FT-178): `cool-1` to `5` while favour is under 10 (hostile, cold and neutral alike), `warm-1` to `5` from 10 on, one at random over whichever greeting is shown.
+- **At a quest's start** each of their lines opens with one short noise, as a merc's does (FT-178; it came after point 3881 and replaces its "nothing else is heard"): Telling 4; Calling out, Pleased, Laughing, Thankful, Annoyed, Angry, Worried, Sad 2 each; Asking, Thinking, Surprised, Sighing 1.
+- **Which noise opens which line:** E-0770 `envoy-kinds.json`, by place and faction, in the order of E-0725 `openings.jsonl`, all 6,300.
+- **They fit whatever the envoy says** (point 4123): "Good morning." and "You again? What do you want?" are good; naming a ruler, an enemy or a task is not. Tested: each clip before three true lines, a reader found 1,762 of 1,836 right.
 - **An accent only where the person is made of it** (section 5, rule 3): the Isles' pirate.
 
 ### Enemies: no voices, sound effects
