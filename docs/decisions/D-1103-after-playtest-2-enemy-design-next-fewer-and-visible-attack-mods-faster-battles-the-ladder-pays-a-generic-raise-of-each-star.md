@@ -8074,3 +8074,5 @@ Next: the remaining concept art (concept-art.md section 7).
 4052. **The epithet names of Protector, Snitch, Still in charge and Enduring are accepted** (2026-12-31, the designer; E-0714, v6-todo B45). Verbatim, on twenty shown by chance: "epithet names are good."
 
 4054. **The crosses in rooms and curios are mended as the designer meets them in play; no search, no bulk redraw** (2026-12-31, the designer; E-0676). Verbatim: "stop it then, thats just wasting token" / "we'll fix it as i playtest" / "we are low on codex and claude otkens". The search is stopped; what it found stays listed (`raw/play/check/cross3.json`: 155 pictures).
+
+4055. **No Christian crosses in new pictures; finished ones are not fixed retroactively** (2026-12-31, the designer; follows 4054). Verbatim: "btw pls add that rule in there: that while we dont want christian crosses, dont have to retroactively fix them" / "well fix as we go". In [art.md](../design/art.md#content), "Content".
