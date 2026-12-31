@@ -1,5 +1,6 @@
 """What every converter shares: how a key is made, and how rows, words and balance numbers are written. See README.md."""
 import collections
+import functools
 import json
 import re
 import sys
@@ -68,8 +69,21 @@ def write_rows(path, rows, expect, may_be_empty=()):
 
 def write_words(path, words):
     """{"bread": {"name": "Bread"}}: what the player reads, by key."""
-    lines = [f'  {json.dumps(one)}: {json.dumps(_straight(says), ensure_ascii=False)}' for one, says in sorted(words.items())]
+    lines = [f'  {json.dumps(one)}: {json.dumps(straight(says), ensure_ascii=False)}' for one, says in sorted(words.items())]
     _write(CONTENT / 'text' / 'en' / path, '{\n' + ',\n'.join(lines) + '\n}\n')
+
+
+@functools.cache
+def _sounds():
+    return {row['key'] for row in json.loads((CONTENT / 'sound' / 'sounds.json').read_text())}
+
+
+def sound(part, name):
+    """The key of a sound the game has: ('ambience', 'waves on a shore') -> ambience/waves-on-a-shore. No name is silence."""
+    if not name:
+        return None
+    made = f'{part}/{key(name)}' if part else key(name)
+    return made if made in _sounds() else stop(f'there is no sound {made}')
 
 
 def write_balance(kind, numbers):
@@ -82,10 +96,12 @@ def write_balance(kind, numbers):
     _write(file, '{\n' + ',\n'.join(lines) + '\n}\n')
 
 
-def _straight(says):
+def straight(says):
     """Apostrophes and quotation marks are straight in the texts of the game."""
     if isinstance(says, dict):
-        return {field: _straight(text) for field, text in says.items()}
+        return {field: straight(text) for field, text in says.items()}
+    if isinstance(says, list):
+        return [straight(text) for text in says]
     return says.translate(str.maketrans('’‘“”', '\'\'""'))
 
 

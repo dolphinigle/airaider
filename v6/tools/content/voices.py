@@ -7,7 +7,7 @@
     content/units/stand-in-sounds.json     the attack of whoever has no answer of the AI, by fighting skill
     content/text/en/units/figure-sounds.json, figure-sound-groups.json     what the picker shows
 
-Run again as new voices are recorded (docs/design/voices.md). The voices of people at curios ("curio-gruff-her") are Quests', not here.
+Run again as new voices are recorded (docs/design/voices.md). The voices of people at curios ("curio-gruff-her") are Quests', those of envoys Factions'.
 """
 import collections
 import json
@@ -29,7 +29,7 @@ read = lambda path: json.loads(Path(path).read_text())
 def voices():
     rows = []
     for name, voice in read(VOICES / "index.json").items():
-        if name.startswith("curio-"):
+        if name.startswith(("curio-", "envoy-")):
             continue
         clips = collections.Counter(clip.rsplit("-", 1)[0] for clip in voice["clips"])
         if len(clips) != KINDS or clips.total() != CLIPS:

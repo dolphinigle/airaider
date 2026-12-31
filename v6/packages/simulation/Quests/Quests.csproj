@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="../Core/Core.csproj" />
+    <ProjectReference Include="../Calendar/Calendar.csproj" />
+    <ProjectReference Include="../Units/Units.csproj" />
+    <ProjectReference Include="../Fight/Fight.csproj" />
+  </ItemGroup>
+</Project>

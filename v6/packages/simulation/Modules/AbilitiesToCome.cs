@@ -1,4 +1,5 @@
 using Misfits.Core;
+using Misfits.Fight;
 using Misfits.Fort;
 
 namespace Misfits.Modules;
@@ -25,8 +26,7 @@ internal sealed record AsksForPeople(Share Surely) : Ability;
 
 // Quests
 internal sealed record OpensBoard : Ability;
-internal sealed record OffersQuests(Difficulty Difficulty) : Ability;
-internal enum Difficulty { Easy, Medium, Hard, Nightmare }
+internal sealed record OffersQuests(Key<Difficulty> Difficulty) : Ability;
 /// <summary>Kinds of reward the player wants come this many times as often.</summary>
 internal sealed record AimsReward(int Times) : Ability;
 /// <summary>One kind of reward the player doesn't want comes only this often.</summary>

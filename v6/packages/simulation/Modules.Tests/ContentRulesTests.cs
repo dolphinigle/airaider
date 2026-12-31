@@ -1,5 +1,6 @@
 using System.Text;
 using System.Text.Json;
+using System.Text.RegularExpressions;
 using Misfits.Core;
 using Misfits.Fort;
 using Misfits.Testing;
@@ -9,9 +10,9 @@ using Xunit;
 namespace Misfits.Modules.Tests;
 
 /// <summary>The game's own content with one mistake in it: each rule finds its own.</summary>
-public sealed class ContentRulesTests
+public sealed partial class ContentRulesTests
 {
-    private static readonly ContentFiles Right = WithFewLooks(TestGame.Content, "catkin-man/", "northerner-man/");
+    private static readonly ContentFiles Right = WithFewPictures(TestGame.Content);
 
     [Theory]
     [InlineData("units/traits", "brave", "\"opposite\": \"craven\"", "\"opposite\": \"kind\"", "its opposite kind has another one.")]
@@ -44,6 +45,28 @@ public sealed class ContentRulesTests
     [InlineData("units/moments", "orders/hired", "[\"merc\"]", "[\"captive\"]", "it is for mercs, thralls or both.")]
     [InlineData("units/figure-sounds", "blow/chop", "\"group\": \"sharp\", ", "", "a sound has a group; silence has neither.")]
     public void AMistakeAboutPeopleIsFoundInItsRow(string file, string row, string right, string wrong, string says) => AMistakeIsFoundInItsRow(file, row, right, wrong, says);
+
+    [Theory]
+    // Quests
+    [InlineData("quests/places", "the-robbers-woods", "\"country\": \"elven-woods\"", "\"country\": \"orc-horde\"", "spider-woods lies in another country.")]
+    [InlineData("quests/places", "the-robbers-woods", "\"picture\": \"q001\"", "\"picture\": \"q321\"", "another place has the same pictures.")]
+    [InlineData("quests/places", "the-robbers-woods", "\"holds\": [\"recruit\"]", "\"holds\": [\"gold\"]", "no curio holds Recruit.")]
+    [InlineData("quests/places", "the-robbers-woods", "\"isForBoss\": true", "\"isForBoss\": false", "it needs 10 rooms for a curio and 2 for a boss.")]
+    [InlineData("quests/places", "the-robbers-woods", "\"other\": \"o3-4-1\"", "\"other\": \"c1-4-1\"", "two are called c1-4-1.")]
+    [InlineData("quests/places", "the-robbers-woods", "\"rooms\": [\"r2\", \"r10\"]", "\"rooms\": [\"r2\", \"r12\"]", "c1-4-1 needs rooms that are for a curio.")]
+    [InlineData("quests/places", "the-robbers-woods", "\"skill\": \"smithing\"", "\"skill\": \"roguery\"", "c1-4-1 needs two or three skills, each once.")]
+    [InlineData("quests/places", "the-robbers-woods", "\"voice\": {\"manner\": \"haughty\", \"gender\": \"man\"}, ", "", "c2-3-2 is a person and has no voice.")]
+    [InlineData("quests/curio-voices", "haughty/woman", "\"manner\": \"haughty\"", "\"manner\": \"jolly\"", "nobody was recorded as Haughty and Woman.", "quests/places")]
+    [InlineData("quests/land-kinds", "desert", ", \"winter\": [\"sandstorm\"]", "", "it has no weather for winter.")]
+    [InlineData("quests/mixes", "light-medium", "\"openedBy\": \"medium\"", "\"openedBy\": \"easy\"", "it has a card that is harder than what opens it.")]
+    [InlineData("quests/conditions", "blood-moon", "\"on\": \"all\"", "\"on\": \"all\", \"hasSureCard\": true", "it lies on every card")]
+    [InlineData("quests/conditions", "bounty-on-an-enemy", "\"on\": \"enemy\"", "\"on\": \"enemy\", \"paysFavour\": true", "favour is a country's.")]
+    // Factions
+    [InlineData("factions/factions", "orc-horde", "\"people\": \"orc\"", "\"people\": \"elf\"", "elven-woods has the same people.")]
+    [InlineData("factions/factions", "orc-horde", "\"crown\": \"mine\"", "\"crown\": \"library\"", "elven-woods teaches the same building.")]
+    [InlineData("factions/factions", "orc-horde", "\"mining\"", "\"lore\"", "elven-woods asks for lore, too.")]
+    [InlineData("factions/envoys", "horde-man1", "\"gender\": \"man\"", "\"gender\": \"woman\"", "it needs 4 envoys who are a Man.", "factions/factions")]
+    public void AMistakeAboutPlacesIsFoundInItsRow(string file, string row, string right, string wrong, string says, string? saidIn = null) => AMistakeIsFoundInItsRow(file, row, right, wrong, says, saidIn);
 
     [Theory]
     // Fort
@@ -86,11 +109,11 @@ public sealed class ContentRulesTests
     [InlineData("captives/traits", "brave/merc", "\"trait\": \"brave\"", "\"trait\": \"calm\"", "another row says what calm does.")]
     // Relations
     [InlineData("relations/traits", "chaste", "\"trait\": \"chaste\"", "\"trait\": \"calm\"", "another row says what calm does.")]
-    public void AMistakeIsFoundInItsRow(string file, string row, string right, string wrong, string says)
+    public void AMistakeIsFoundInItsRow(string file, string row, string right, string wrong, string says, string? saidIn = null)
     {
         string path = Right.Base.Keys.Single(one => Path.ChangeExtension(one, null) == file);
         Seq<Fault> faults = ContentCheck.Of(With(path, $"\"key\": \"{row}\"", right, wrong), GameModules.All());
-        Assert.Contains(faults, fault => fault.File == path && fault.What.Contains(says, StringComparison.Ordinal));
+        Assert.Contains(faults, fault => Path.ChangeExtension(fault.File, null) == (saidIn ?? file) && fault.What.Contains(says, StringComparison.Ordinal));
     }
 
     [Fact]
@@ -112,6 +135,18 @@ public sealed class ContentRulesTests
         Assert.DoesNotContain(reading.Defs<FigureSound>(), sound => sound.Sound is not null && !sounds.Contains(sound.Sound));
         Assert.DoesNotContain(reading.Defs<Decoration>(), decoration => decoration.Heard is not null && !sounds.Contains(decoration.Heard));
     }
+
+    [Fact]
+    public void WhatIsHeardAtThePlacesIsInTheSoundTable()
+    {
+        string places = Encoding.UTF8.GetString(TestGame.Content.Base["quests/places.jsonl"].Span), table = Encoding.UTF8.GetString(Right.Base["sound/sounds.json"].Span);
+        string[] heard = [.. Heard().Matches(places).Select(found => found.Value).Distinct()];
+        Assert.InRange(heard.Length, 200, 1000);
+        Assert.DoesNotContain(heard, sound => !table.Contains($"\"key\": {sound}", StringComparison.Ordinal));
+    }
+
+    [GeneratedRegex("\"(?:ambience/|struck/|cry/|effect/|step-)[a-z0-9-]+\"")]
+    private static partial Regex Heard();
 
     [Fact]
     public void EachClassHasItsStandIn() => Assert.Contains(
@@ -148,11 +183,12 @@ public sealed class ContentRulesTests
     private static ContentFiles With(string file, string text) =>
         Right with { Base = new Dictionary<string, ReadOnlyMemory<byte>>(Right.Base) { [file] = Encoding.UTF8.GetBytes(text) } };
 
-    /// <summary>Each mistake is looked for on its own, and with all looks there that would take minutes. The check before each build has them all.</summary>
-    private static ContentFiles WithFewLooks(ContentFiles all, params string[] ofWhom)
+    /// <summary>Each mistake is looked for on its own, and with all looks, enemies and places there that would take minutes. The check before each build has them all.</summary>
+    private static ContentFiles WithFewPictures(ContentFiles all)
     {
         Dictionary<string, ReadOnlyMemory<byte>> files = new(all.Base);
-        foreach (string file in new[] { "units/looks.jsonl", "units/look-grades.jsonl" })
+        string[] looks = ["catkin-man/", "northerner-man/"];
+        foreach ((string file, string[] ofWhom) in new[] { ("units/looks.jsonl", looks), ("units/look-grades.jsonl", looks), ("fight/enemies.jsonl", ["bandits-"]), ("quests/places.jsonl", ["the-robbers-woods", "skull-island"]) })
             files[file] = Encoding.UTF8.GetBytes(string.Join('\n', Encoding.UTF8.GetString(files[file].Span).Split('\n').Where(line => ofWhom.Any(who => line.StartsWith($"{{\"key\": \"{who}", StringComparison.Ordinal)))));
         return all with { Base = files };
     }

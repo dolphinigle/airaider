@@ -9,6 +9,7 @@ public sealed class FightModule : Module
     {
         SayMoves(to);
         SayFoes(to);
+        to.Content<Difficulty>("fight/difficulties");
         to.Content<FoeClass>("fight/classes");
         to.Content<FoeMod>("fight/foe-mods");
         to.Content<EnemyKind>("fight/enemy-kinds");

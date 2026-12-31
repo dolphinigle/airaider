@@ -1,0 +1,9 @@
+[
+  {"key": "blood-moon", "on": "all"},
+  {"key": "bounty-on-an-enemy", "on": "enemy", "hasSureCard": true},
+  {"key": "dread-fog", "on": "all"},
+  {"key": "enemy-on-the-rise", "on": "enemy", "hasSureCard": true},
+  {"key": "faction-s-region", "on": "country", "hasSureCard": true, "paysFavour": true},
+  {"key": "land-in-danger", "on": "land", "hasSureCard": true},
+  {"key": "land-s-good-week", "on": "land", "hasSureCard": true}
+]

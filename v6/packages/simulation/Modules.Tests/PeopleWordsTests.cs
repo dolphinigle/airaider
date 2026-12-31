@@ -111,7 +111,7 @@ public sealed class PeopleWordsTests : IDisposable
     [InlineData("en/units/lines/bard", "\"week/healed\"", "\"week/heeled\"", "week/heeled", "Nothing asks for these words.")]
     [InlineData("en/units/lines/bard", "ready for a no!\", \"surprised\"", "ready for a no!\", \"hurt\"", "orders/hired", "no line can be said 'hurt'.")]
     [InlineData("en/units/lines/bard", "ready for a no!\", \"surprised\"", "ready for a no!\"", "orders/hired", "a line has its expression beside it.")]
-    [InlineData("en/units/lines/bard", "ready for a no!", "ready for {a} no!", "orders/hired", "only {B}, the other person")]
+    [InlineData("en/units/lines/bard", "ready for a no!", "ready for {a} no!", "orders/hired", "only {B} can stand")]
     [InlineData("en/units/captive-words/shy", "\"cooking\": {\"man\"", "\"cooking\": {\"boy\"", "cooking", "it must be there for man and woman")]
     [InlineData("en/units/stories/cook", "\"bard/captive/man\": [[", "\"bard/captive/man\": [[\"\", ", "bard/captive/man", "it needs 2 stories")]
     [InlineData("en/units/attack-words/melee/polearm", "\"cleave\"", "\"cleaves\"", "cleave", "These words are missing.")]

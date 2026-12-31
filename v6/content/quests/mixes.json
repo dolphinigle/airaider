@@ -1,0 +1,9 @@
+[
+  {"key": "easy", "order": 1, "openedBy": "easy", "cards": []},
+  {"key": "hard", "order": 5, "openedBy": "hard", "cards": ["medium", "medium", "hard"]},
+  {"key": "light-hard", "order": 4, "openedBy": "hard", "cards": ["medium", "hard"]},
+  {"key": "light-medium", "order": 2, "openedBy": "medium", "cards": ["medium"]},
+  {"key": "light-nightmare", "order": 6, "openedBy": "nightmare", "cards": ["medium", "medium", "hard"], "hasStanding": true},
+  {"key": "medium", "order": 3, "openedBy": "medium", "cards": ["medium", "medium"]},
+  {"key": "nightmare", "order": 7, "openedBy": "nightmare", "cards": ["medium", "hard", "hard"], "hasStanding": true}
+]

@@ -44,7 +44,7 @@ public static class ContentCheck
         from kind in rules.All.AllContent
         from row in kind.All
         from what in Look(row.Row, "", look)
-        select new Fault(row.Place.File, row.Place.Line, row.Key, what)).ToSeq();
+        select new Fault(row.Source.File, row.Source.Line, row.Key, what)).ToSeq();
 
     /// <summary>Goes through a row with everything in it. "At" is the way there: when[0].trait.</summary>
     private static IEnumerable<string> Look(object value, string at, Func<object, IEnumerable<string>> look)

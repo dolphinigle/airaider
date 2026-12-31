@@ -13,7 +13,7 @@ public static partial class TextCheck
         List<Fault> faults = [];
         HashSet<string> wanted = [];
         foreach (ContentKind kind in rules.All.AllContent)
-            foreach ((string key, object row, Place place) in kind.All)
+            foreach ((string key, object row, Source place) in kind.All)
             {
                 WordsAttribute? words = kind.Def.GetCustomAttribute<WordsAttribute>();
                 foreach (string field in words?.MayHave ?? []) wanted.Add($"{kind.Path}/{key}/{field}");

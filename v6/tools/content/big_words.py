@@ -4,11 +4,12 @@
 """
 import json
 
-from rows import CONTENT
+from rows import CONTENT, straight
 
 
 def write_big(path, words):
     file = CONTENT / "big" / path
     file.parent.mkdir(parents=True, exist_ok=True)
+    words = straight(words)
     say = lambda value: json.dumps(value, ensure_ascii=False)
     file.write_text("{\n" + ",\n".join(f"  {say(key)}: {say(words[key])}" for key in sorted(words)) + "\n}\n", encoding="utf-8")

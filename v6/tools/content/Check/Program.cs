@@ -18,7 +18,7 @@ Seq<Fault> Look()
         Seq<Fault> rows = ContentCheck.Of(files, GameModules.All());
         if (rows.Count > 0) return rows;
         Rules rules = new(files, GameModules.All());
-        return [.. TextCheck.Of(rules, Texts.Read(content, "en"), Code()), .. PeopleWordsCheck.Of(rules, content, "en"), .. ContentCheck.LostKeys(rules, Lock())];
+        return [.. TextCheck.Of(rules, Texts.Read(content, "en"), Code()), .. PeopleWordsCheck.Of(rules, content, "en"), .. EnemyWordsCheck.Of(rules, content, "en"), .. QuestWordsCheck.Of(rules, content, "en"), .. ContentCheck.LostKeys(rules, Lock())];
     }
     catch (FaultyContent faulty) { return faulty.Faults; }
 }

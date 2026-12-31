@@ -1,0 +1,12 @@
+[
+  {"key": "caves", "weathers": ["clear", "rain", "gloom", "dusty", "smoky"]},
+  {"key": "mountains", "weathers": ["clear", "storm", "snowfall", "fog", "dusty", "smoky", "cold"]},
+  {"key": "otherworld", "weathers": ["clear", "fog", "ashfall", "gloom", "cold"]},
+  {"key": "ruins", "weathers": ["clear", "rain", "storm", "snowfall", "fog", "gloom", "dusty", "cold"]},
+  {"key": "sanctum", "weathers": ["clear", "rain", "fog", "gloom", "dusty"]},
+  {"key": "settlement", "weathers": ["clear", "rain", "storm", "snowfall", "fog", "gloom", "dusty", "smoky", "cold"]},
+  {"key": "stronghold", "weathers": ["clear", "rain", "storm", "snowfall", "fog", "gloom", "dusty", "smoky", "cold"]},
+  {"key": "wastes", "weathers": ["clear", "sandstorm", "ashfall", "dusty", "smoky"]},
+  {"key": "waterside", "weathers": ["clear", "rain", "storm", "fog", "smoky"]},
+  {"key": "wilderness", "weathers": ["clear", "rain", "storm", "snowfall", "fog", "smoky", "cold"]}
+]

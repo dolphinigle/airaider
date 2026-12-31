@@ -6,7 +6,7 @@ using System.Text.Json;
 namespace Misfits.Core;
 
 /// <summary>Where a row stands: for whoever has to mend it.</summary>
-internal readonly record struct Place(string File, int Line);
+internal readonly record struct Source(string File, int Line);
 
 /// <summary>All rows of one kind of content, and the file they come from.</summary>
 internal abstract class ContentKind(string path)
@@ -14,7 +14,7 @@ internal abstract class ContentKind(string path)
     /// <summary>Without the ending: "fort/buildings".</summary>
     public string Path => path;
     public abstract Type Def { get; }
-    public abstract IEnumerable<(string Key, object Row, Place Place)> All { get; }
+    public abstract IEnumerable<(string Key, object Row, Source Source)> All { get; }
     /// <summary>Also a row that is there but faulty: one mistake is reported once, not again by all who point at it.</summary>
     public abstract bool Has(string key);
     public abstract void Load(ContentFiles files, Balance balance, JsonSerializerOptions form, List<Fault> faults);
@@ -25,12 +25,12 @@ internal sealed class ContentKind<TDef>(string path, bool isSingle = false) : Co
     private const string KeyField = "key", WorthField = "worth";
     private static readonly PropertyInfo[] FromBalance = [.. typeof(TDef).GetProperties().Where(field => field.IsDefined(typeof(FromBalanceAttribute)))];
     private readonly Dictionary<Key<TDef>, TDef> _byKey = [];
-    private readonly SortedDictionary<Key<TDef>, Place> _places = [];
+    private readonly SortedDictionary<Key<TDef>, Source> _sources = [];
     private readonly HashSet<string> _named = [];
 
     public Seq<TDef> Rows { get; private set; } = [];
     public override Type Def => typeof(TDef);
-    public override IEnumerable<(string Key, object Row, Place Place)> All => _places.Select(one => (one.Key.Name, (object)_byKey[one.Key], one.Value));
+    public override IEnumerable<(string Key, object Row, Source Source)> All => _sources.Select(one => (one.Key.Name, (object)_byKey[one.Key], one.Value));
     public override bool Has(string key) => _named.Contains(key);
     public TDef Only => isSingle ? Rows[0] : throw new InvalidOperationException($"{Path} has many rows: it was added by Content, not by Numbers.");
     public TDef? Find(Key<TDef> key) => _byKey.GetValueOrDefault(key);
@@ -46,7 +46,7 @@ internal sealed class ContentKind<TDef>(string path, bool isSingle = false) : Co
                     foreach (RawRow raw in RawRow.In(file, text, faults)) Add(raw, here, layer == files.Scenario, balance, form, faults);
         }
         if (!files.Base.ContainsKey($"{Path}.json") && !files.Base.ContainsKey($"{Path}.jsonl")) faults.Add(new($"{Path}.json", 0, "", "This file is missing."));
-        Rows = _places.Keys.Select(key => _byKey[key]).ToSeq();
+        Rows = _sources.Keys.Select(key => _byKey[key]).ToSeq();
         if (isSingle && _named.Count > 1) faults.Add(new($"{Path}.json", 0, "", "The numbers of a system are one row."));
         if (isSingle && _named.Count == 0) faults.Add(new($"{Path}.json", 0, "", "The one row of numbers is missing."));
     }
@@ -70,7 +70,7 @@ internal sealed class ContentKind<TDef>(string path, bool isSingle = false) : Co
             ReadOnlyMemory<byte> text = worth == key ? raw.Text : Without(read.RootElement, WorthField);
             TDef row = JsonSerializer.Deserialize<TDef>(WithBalance(text, balance.Take($"{Path}/{worth}", FromBalance.Select(NameOf))).Span, form)!;
             _byKey[row.Key] = row;
-            _places[row.Key] = new(raw.File, raw.Line);
+            _sources[row.Key] = new(raw.File, raw.Line);
         }
         catch (JsonException fault)
         {
