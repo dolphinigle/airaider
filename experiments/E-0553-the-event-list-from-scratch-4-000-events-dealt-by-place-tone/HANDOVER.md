@@ -5,8 +5,8 @@ For the session that takes over in `/mnt/work/airaider/2`. What a line needs in 
 ## Where it stands
 
 - **The events are written and in the list,** `table/final/` (`four.jsonl` most of them, four stories each; `one.jsonl` with one or two; `fame.jsonl` the first times), made by `finalize.py`. 7,337 events in `four.jsonl`: 91 must, 356 queued, 6,890 random.
-- **Everything is committed and pushed. No job runs.** The designer has accepted all of it but the last piece:
-- **To look at: 30 new "raiders are coming"** (point 4238, e8172 to e8201): https://claude.ai/artifact/B6gxD2C5VPq7uPZDmH5vQU. A story they name is mended in `table/raids/mend.json` (by its q-id; q01 is e8172), then `raids_write.py`, `finalize.py`, `raids_page.py`, and the same artifact updated.
+- **Everything is committed and pushed. No job runs.** The designer has accepted all of it.
+- **The last piece, 30 "raiders are coming"** (point 4238, e8172 to e8201), accepted 1 January (4244): https://claude.ai/artifact/B6gxD2C5VPq7uPZDmH5vQU. A story they still name is mended in `table/raids/mend.json` (by its q-id; q01 is e8172), then `raids_write.py`, `finalize.py`, `raids_page.py`, and the same artifact updated.
 - **Settled on the way, 1 January:** v6's raiders and debt collectors come about every 24 weeks each (4235, 4237; [Events.md](../../docs/design/v6-modules/Events.md) rules 15 and 19). No more debt collector events (4238). The first 30 epithet events stay as they are (4226).
 
 ## What is left
