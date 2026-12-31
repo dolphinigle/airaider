@@ -27,18 +27,18 @@
 |---|---|---|---|
 | **Greetings** | hello, in their own way | archetype, gender | 315 × 10 versions = 3,150 |
 | **What I do now** | the new job, the home, the zone, how it goes | archetype, top skill when they leave, that skill under 15 or 15 and more, gender | 315 × 21 × 2 × 3 versions = 39,690 |
-| **Memories of your fort** | their top 3 or 4 memories | archetype, kind of memory, gender | 315 × 45 *(Claude's count)* × 2 versions = 28,350 |
+| **Memories of your fort** | their top 3 or 4 memories | archetype, kind of memory, gender | 315 × 41 *(Claude's count)* × 2 versions = 25,830 |
 | **Farewell** | goodbye, in their own way | archetype, gender | 315 × 10 versions = 3,150 |
 
-315 = 150 archetypes for both genders, 15 for one. **74,340 texts** (the versions: the designer, 4178), against 47,880 background stories.
+315 = 150 archetypes for both genders, 15 for one. **71,820 texts** (the versions: the designer, 4178), against 47,880 background stories.
 
 *Claude's proposals, wait for the designer:*
 
-- **45 kinds of memory, not 68:** only Uncommon and rarer, as on the page under the letter; not one's own leaving; events and free text stand on that page only, since nothing true can be written ahead about a title.
+- **41 kinds of memory, not 68:** only Uncommon and rarer, as on the page under the letter; not one's own leaving; nothing about having been a captive or a thrall (captured, made a thrall, sent back to the pens, brought in and met a relative); events and free text stand on that page only, since nothing true can be written ahead about a title.
 - **At most one memory of a kind in a letter,** oldest first; each is a whole short paragraph that can stand beside any other.
 - **All versions are written together** (the designer, 4179): a writer who sees them side by side makes them differ. *Claude's:* one writer writes a whole archetype, his and hers: all greetings and farewells, all jobs, all memories. The three versions of *What I do now* are three different jobs.
 - **"Joined the company" gets 10 versions,** like the greeting: it is Legendary, so it stands in every letter.
-- **The writer is told first of all: this is written by a retired MERCENARY** (the designer, 4188). *Claude's reading:* they fought for pay for a living, and that shows in how they live and what they compare things with: the baker still sits facing the door, the shepherd keeps watch over the sheep as on a camp night. The fighting is behind them, they look back on it, and they do not write as if they still worked here. Shown through what they do, never as a joke in every line.
+- **The writer is told first of all: this is written by a retired MERCENARY** (the designer, 4188). *Claude's reading:* they fought for pay for a living, and that shows in how they live and what they compare things with: the baker still sits facing the door, the shepherd keeps watch over the sheep as on a camp night. The fighting is behind them, they look back on it, and they do not write as if they still worked here. Shown through what they do, never as a joke in every line. **Never a retired captive or thrall** (4189): a merc who came to us as one writes as the mercenary they became; *Became a merc of the company* is told like *Joined the company*.
 - **The zone is drawn by the game** (the designer, 4187): any zone that has such a home, at random; the letter only names it, {zone}, and says nothing about it.
 - **The writer reads the whole entry of the archetype in [archetypes.md](archetypes.md)** (the designer, 4187: "make absolutely sure"): it goes into the prompt word for word, and code checks that it is there.
 - **{name}, {place}, {skill} are filled in;** no "he" or "she" for the other person, so one text fits both.
@@ -487,7 +487,7 @@
 | 4 | A trial | a few whole letters of very different mercs, by the real writer | about 5 | three by hand set the tone, accepted (4187; E-0778 `letters.txt`); then the real writer, before any big run |
 | 5 | Greetings, farewells | archetype, gender, version | 6,300 | on the designer's go |
 | 6 | What I do now | a row of table 3 | 39,690 | the same run |
-| 7 | Memories of your fort | archetype, gender, kind of memory, version | 28,350 | the same run |
+| 7 | Memories of your fort | archetype, gender, kind of memory, version | 25,830 | the same run |
 | 8 | Newspaper titles *(Claude's proposal)* | a job: "Rusk Opens a Bakery" | 262 | with 5 to 7 |
 | 9 | Home pictures: what each shows | a home, for the event and for the woodcut | 86 | after 2; the art concept table first ([tables.md](tables.md)), then drawn by folder 2's way of events and in the letters' look (4173) |
 | 10 | The AI's prompt | the call that writes job, home and letter | 1 | with the build |
