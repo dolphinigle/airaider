@@ -175,7 +175,7 @@ public sealed class SessionTests : IDisposable
         }
 
         FoundSave own = SaveOf(SaveKind.Own);
-        Assert.Equal(new AboutSave("0.6.0+test", "content-1", "The Mudlarks", "Before the raid / 1", 1, SaveKind.Own, _clock.Now), own.About);
+        Assert.Equal(new AboutSave("0.6.0+test", "content-1", "The Mudlarks", own.About!.Number, "Before the raid / 1", 1, SaveKind.Own, _clock.Now), own.About);
         using GameSession again = GameSession.Open(game.Rules, own.Path, Profile.Open(ProfilePath), Place);
         Assert.Equal(3, again.Reading.Of(FortModule.Gold).Pieces);
         Assert.Equal([1, 3], again.Desk.Get<int[]>("market.tiers", []));

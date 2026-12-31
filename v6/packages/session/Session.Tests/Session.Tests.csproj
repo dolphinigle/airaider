@@ -1,5 +1,6 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <ItemGroup>
+    <ProjectReference Include="../../simulation/Asks/Asks.csproj" />
     <ProjectReference Include="../../simulation/Core/Core.csproj" />
     <ProjectReference Include="../Session/Session.csproj" />
   </ItemGroup>

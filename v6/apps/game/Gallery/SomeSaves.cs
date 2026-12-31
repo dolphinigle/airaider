@@ -19,7 +19,7 @@ internal static class SomeSaves
             ("The Salt Crows", "The Salt Crows", 57, SaveKind.Own, TimeSpan.FromDays(400)), ("The Salt Crows", "A name that is as long as a name may be", 31, SaveKind.Own, TimeSpan.FromDays(401)),
         ];
         for (int at = 0; at < all.Length; at++)
-            File.WriteAllText(Path.Combine(folder, $"{at}.save"), JsonSerializer.Serialize(new AboutSave("0.6.2", "", all[at].Company, all[at].Title, all[at].Week, all[at].Kind, now - all[at].Ago)) + "\n");
+            File.WriteAllText(Path.Combine(folder, $"{at}.save"), JsonSerializer.Serialize(new AboutSave("0.6.2", "", all[at].Company, "", all[at].Title, all[at].Week, all[at].Kind, now - all[at].Ago)) + "\n");
         File.WriteAllText(Path.Combine(folder, "broken.save"), "no save\n");
         return new(folder);
     }

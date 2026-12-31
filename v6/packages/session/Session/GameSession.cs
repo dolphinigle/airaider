@@ -1,4 +1,6 @@
+using System.Security.Cryptography;
 using System.Text.Json;
+using Misfits.Asks;
 using Misfits.Core;
 
 namespace Misfits.Session;
@@ -9,6 +11,8 @@ public sealed record SessionPlace(string SaveFolder, string ReportFolder, string
 {
     public Seq<ProfileRule> ProfileRules { get; init; } = [];
     public string? Scenario { get; init; }
+    /// <summary>None: nothing is asked of the AI.</summary>
+    public AiPlace? Ai { get; init; }
     public TimeProvider Clock { get; init; } = TimeProvider.System;
 }
 
@@ -21,11 +25,15 @@ public sealed class GameSession : IDisposable
     /// <summary>A crash costs no more than this.</summary>
     private static readonly TimeSpan SavedAtLeastEvery = TimeSpan.FromMinutes(1);
 
+    private const int LettersOfNumber = 32;
+
     private readonly Rules _rules;
+    private readonly string _number;
     private readonly SessionPlace _place;
     private readonly Profile _profile;
     private readonly Saves _saves;
     private readonly Answers _answers;
+    private readonly Post? _post;
     private readonly Worker _worker = new("weeks and saves");
     private readonly Reading _weekReading;
     private readonly List<Command> _sinceWeekStart = [];
@@ -36,15 +44,21 @@ public sealed class GameSession : IDisposable
     private volatile Exception? _saveFault;
     private long _moment;
 
+    /// <summary>A new game.</summary>
     public GameSession(Rules rules, GameState start, string company, Desk desk, Profile profile, SessionPlace place)
+        : this(rules, start, company, RandomNumberGenerator.GetHexString(LettersOfNumber, lowercase: true), desk, profile, place) { }
+
+    private GameSession(Rules rules, GameState start, string company, string number, Desk desk, Profile profile, SessionPlace place)
     {
-        (_rules, _place, _profile, Company, Desk) = (rules, place, profile, company, desk);
+        (_rules, _place, _profile, Company, _number, Desk) = (rules, place, profile, company, number, desk);
         _saves = new(place.SaveFolder);
         _weekStart = start;
         _weekReading = rules.Read(start);
         _answers = new(rules, start, () => Interlocked.Increment(ref _moment));
         Reading = rules.Read(start);
         _savedAt = place.Clock.GetUtcNow();
+        if (place.Ai is { } ai)
+            _post = new(ai, number, place.Clock, _saves.OldestOf(number), rules.Form, OnDisk, () => Interlocked.Increment(ref _moment));
     }
 
     public string Company { get; }
@@ -66,7 +80,7 @@ public sealed class GameSession : IDisposable
         GameState state = rules.Load(written);
         // Other content than it was played with: then every key in it must still lead somewhere, or the game would break in the middle.
         if (about.Content != place.Content && ContentCheck.DeadKeysIn(rules, state).FirstOrDefault() is { } dead) throw new UnreadableSave($"The save needs something that is gone: {dead}");
-        return new GameSession(rules, state, about.Company, desk, profile, place);
+        return new GameSession(rules, state, about.Company, about.Number, desk, profile, place);
     });
 
     public Result Do(Command command)
@@ -79,6 +93,42 @@ public sealed class GameSession : IDisposable
         Accept(command, result);
         if (_place.Clock.GetUtcNow() - _savedAt >= SavedAtLeastEvery) Write(SaveKind.Now, Company);
         return result;
+    }
+
+    /// <summary>
+    /// Once a picture: sends to the AI what the game asks for, and gives the game what has been answered. While a week plays, that goes into the week that is
+    /// already worked out: its requests are the ones the player sees next.
+    /// </summary>
+    public void CollectAnswers()
+    {
+        if (_post is null || Newest is not { } newest) return;
+        foreach (Command come in _post.Collect(newest.OpenRequests())) Give(come);
+    }
+
+    /// <summary>Whether something about these is still being asked for. A screen may wait for it a few seconds before it shows them.</summary>
+    public bool IsWaitingFor(params IEnumerable<Whom> subjects) => _post is not null && Newest?.WaitingFor(subjects).Count > 0;
+
+    /// <summary>These are shown from now on: what isn't answered yet comes too late, so nothing the player has seen ever changes.</summary>
+    public void Shows(params IEnumerable<Whom> subjects)
+    {
+        foreach (Request late in Newest?.WaitingFor(subjects) ?? []) Give(new DropRequest(late.Id));
+    }
+
+    // While a week is being worked out there is nothing to ask for.
+    private Reading? Newest => _week is null ? Reading : _week.Result is null ? null : _weekReading;
+
+    private void Give(Command command)
+    {
+        if (_week is null)
+        {
+            Do(command);
+            return;
+        }
+        Result result = _rules.Apply(_weekReading, command);
+        if (result.Refused is not null) return;
+        _week.Later.Add((command, result));
+        _week.Result = _week.Result! with { State = result.State };
+        Interlocked.Increment(ref _moment);
     }
 
     /// <summary>For what is slow, such as a success chance. Never waits.</summary>
@@ -99,9 +149,14 @@ public sealed class GameSession : IDisposable
         _worker.Do(() =>
         {
             _weekReading.MoveTo(before);
-            try { week.Result = _rules.Apply(_weekReading, endWeek); }
+            try
+            {
+                Result result = _rules.Apply(_weekReading, endWeek);
+                // Before it is given out: from then on the reading belongs to the caller.
+                _weekReading.DropUnused();
+                week.Result = result;
+            }
             catch (Exception fault) { week.Fault = fault; }
-            _weekReading.DropUnused();
             Interlocked.Increment(ref _moment);
         });
         return null;
@@ -129,6 +184,7 @@ public sealed class GameSession : IDisposable
         _underWay = null;
         Reading.MoveTo(result.State);
         Accept(week.Command, result);
+        foreach ((Command later, Result came) in week.Later) Accept(later, came with { State = result.State });
         BeginLog();
         Reading.DropUnused();
         _answers.DropUnused();
@@ -153,6 +209,7 @@ public sealed class GameSession : IDisposable
     {
         if (!IsWeekPlaying) Write(SaveKind.Now, Company);
         _answers.Dispose();
+        _post?.Dispose();
         _worker.Dispose();
     }
 
@@ -209,12 +266,14 @@ public sealed class GameSession : IDisposable
     });
 
     private AboutSave About(SaveKind kind, string title, GameState state) =>
-        new(_place.Build, _place.Content, Company, title, _place.WeekOf(_rules.Read(state)), kind, _place.Clock.GetUtcNow(), _place.Scenario);
+        new(_place.Build, _place.Content, Company, _number, title, _place.WeekOf(_rules.Read(state)), kind, _place.Clock.GetUtcNow(), _place.Scenario);
 
     private sealed class WeekUnderWay(Command command)
     {
         public Command Command => command;
         public volatile Result? Result;
         public volatile Exception? Fault;
+        /// <summary>What the AI answered since.</summary>
+        public List<(Command Command, Result Result)> Later { get; } = [];
     }
 }

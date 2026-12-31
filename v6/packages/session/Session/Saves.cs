@@ -31,6 +31,8 @@ public sealed class Saves(string folder)
         File.Delete(SaveFile.Before(save.Path));
     }
 
+    internal DateTimeOffset? OldestOf(string number) => All().Where(save => save.About?.Number == number).Min(save => save.About?.SavedAt);
+
     internal string PathOf(AboutSave about) => Path.Combine(folder, NameFor(about.Company), about.Kind switch
     {
         SaveKind.Now => Now,

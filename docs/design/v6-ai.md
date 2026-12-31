@@ -104,7 +104,7 @@ v5's requests: `v5/src/engine/text/ai.ts`, `v5/src/ai/prompts/`, `v5/server/`.
 
 - *Why not the two numbers alone:* somebody loads a save of week 9 and plays on differently. Request 412 is now about another person, and the two numbers would bring back the old one's life story.
 - The same week played again with the same facts gives the same key, so its answer comes back without paying.
-- **The company's number is 128 random bits.** The session makes it at Begin and hands it to NewGame, as it does with the seed. No simulation code may roll it.
+- **The company's number is 128 random bits.** The session makes it when a game begins, and it stands in the first line of each of its saves, not in the state. No simulation code may roll it.
 
 ### Where the forms lie
 
@@ -221,6 +221,15 @@ They are carried over into `packages/generation`; nothing of them ships with the
 | **Failed:** error, no answer in 60 s, bad form | `Closed` (`Drop`) | `Failed` | `Failed` | freed | server; session | text: nothing. By button: "That didn't work. It cost nothing." *(Claude's words)* |
 | **Dropped** by the player | `Closed` (`Drop`) | `Done` | `Stopped` | freed | player, only before a provider was called | the old picture |
 | **The line breaks** after sending | `Open` | `Sent` | goes on | as above | session sends the same key again | nothing |
+
+**As built (3.3, `v6/packages/session/Session/Post.cs`, `Outbox.cs`)** *(Claude's)*:
+
+- One file for each company, `<its number>.jsonl`, beside the saves. It only grows, a line for each news, and is tidied when the game is opened. If it can't be read, the game opens all the same.
+- It knows three states: `Sent`, `Arrived`, `Refused`. A failure isn't kept, since it cost nothing: an older save may ask again. `Done` isn't needed: an answer goes when it is 30 days old and every save of the company is younger than it.
+- The session's calls: `CollectAnswers` once a picture; `IsWaitingFor(…)` before a page is shown; `Shows(…)` as it is shown, which drops what is still open.
+- While a week plays, answers go into the week that is already worked out.
+- No connection, not signed in, no credit: it tries again after 30 seconds.
+- The way to the server is `IAiServer`. **Still to come with the server:** the real one, its limit of 60 seconds, `quality`, `form`, the try number (part of the key when the answer is gone everywhere), and the files of pictures and voices. Until then the game runs without it.
 
 ### The cases that go wrong easily
 
