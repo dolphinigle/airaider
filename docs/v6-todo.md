@@ -12,6 +12,8 @@ Left:
 
 | | What | Where it stands |
 |---|---|---|
+| A12 | **Inside the Holiday Room and the Mail Room** (what a click on each opens) | *waits for the designer:* the mock, https://claude.ai/artifact/4PnsuvVJsEidBZvvE1t2t8 (pt 4161, [E-0776](../experiments/E-0776-inside-the-holiday-room-and-the-mail-room-their-screens-as-a/README.md)) |
+| A13 | **The building tree painted again,** with the Mail Room and the Holiday Room behind the Hostel | *waits for the designer:* the new layout is in the same mock; then one page on Codex, from 6 January (pt 4161) |
 | A3 | **The key art:** the one big picture of the game | once the game is playable (pt 3792) |
 | A4 | **The game's logo:** Fort Misfits | once the game is playable (pt 3792) |
 | A5 | **The Steam page's pictures,** made from the key art | once the game is playable (pt 3792) |
@@ -45,6 +47,13 @@ Not drawn, and nothing to draw: they follow an accepted screen (*Claude's readin
 |---|---|---|---|
 | B50 | **The sprite sheets of the 325 new characters** (points 3994, 4047) | 325 sheets | folder 5, [E-0763](../experiments/E-0763-328-new-characters-for-the-weak-spots-of-the-cast-246-mercs-/README.md): splashes, rows, backgrounds and who gets them are done, the poses are written; **to resume from 6 January 2027, 11:09 WIB: the seven steps under "Next" in its README** (draw, look, cut, effects) |
 | B57 | **A second copy in Google Drive of the merc and thrall figures and of all measurements,** which lie on this disk only | 6,222 sheets on magenta (E-0710 `raw/pics` and the sets before it, 16 GB); `people.json`, `data2` (E-0737), `raw/units/data`, `raw/game` (E-0744), about 250 MB | to do, **not by the implementor** (pt 4072); the marks' runs have all ended (31 December); the small data files: a copy of 31 December is in Drive as `v6-marks-2026-12-31` (`airaider-data/art-archive/v6-marks-2026-12-31/go.sh`); once more now, with what sways (E-0744 `raw/game/sway` and `raw/a`), under a new date |
+
+### For the Holiday Room and the Mail Room (pts 4154 to 4165)
+
+| | What | How many | Where it stands |
+|---|---|---|---|
+| B60 | **An epilogue for everybody who retires:** what became of them, "a LOT" of flavor text. By the AI when it is on, from texts written ahead when it is off. Read in the newspaper and on their card in the Mail Room | 378 fixed lives proposed, how many texts is open | *to design,* with the retiring events (folder 2, pts 4164, 4165) |
+| B61 | **Their pictures:** both rooms at tiers 1 to 4, a building sign, a woodcut and a carved strip each; for the two new goals a woodcut and a decoration each | 8 rooms, 6 small ones; 2 and 2 | *to do* after the screens are accepted (A12), on Codex from 6 January; proposals in [E-0776](../experiments/E-0776-inside-the-holiday-room-and-the-mail-room-their-screens-as-a/README.md) |
 
 ### Small gaps found by the plan (E-0768; details: [v6-content.md](design/v6-content.md) part 7)
 

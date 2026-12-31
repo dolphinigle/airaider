@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# Haiku looks at raw/look pictures: ./mock/see.sh name ...
+one(){ q="It is a screen of a cosy fantasy mercenary game (1920x1080), a mock of $( [[ $1 == h* ]] && echo 'a holiday room: people without a job go on vacation there; left the room with who is on vacation, below it the other idle people, right the vacation places' || echo 'a mail room: retired mercenaries can be called back; left the list, right the card of the one picked' ). Say in plain words: 1. what each part shows and what a player can do here; 2. anything cut off, overlapping, unreadable, too small, badly aligned or ugly empty; 3. anything that is hard to understand; 4. do the people in the room look right in it: size, feet on the floor, not cut off, not hiding each other (if there are any); 5. a mark of 1 to 10 for clear and for good looking. At most 170 words."
+claude -p --model haiku --allowedTools Read --strict-mcp-config --no-session-persistence "Read the picture $PWD/raw/look/$1.jpg. $q" < /dev/null > raw/look/$1.txt 2>/dev/null; }
+export -f one; printf '%s\n' "$@" | xargs -P 4 -I{} bash -c 'one {}'; for n in "$@"; do echo "== $n"; cat raw/look/$n.txt; done

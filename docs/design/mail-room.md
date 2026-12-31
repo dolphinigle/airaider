@@ -1,6 +1,6 @@
 # The Mail Room: mercs retire, and can be called back
 
-**A new building for v6, asked for by the designer on 31 December 2026 (D-1103 points 4156, 4157, 4159).** A merc who has served long enough retires instead of being dismissed; the fort keeps writing to them and can call them back. *(Claude's)* marks what Claude proposed; the designer saw it and raised no objection.
+**A new building for v6, asked for by the designer on 31 December 2026 (D-1103 points 4156, 4157, 4159, 4161, 4165).** A merc who has served long enough retires instead of being dismissed; the fort keeps writing to them and can call them back. *(Claude's)* marks what Claude proposed; the designer saw it and raised no objection.
 
 **Beside the [Holiday Room](holiday-room.md):** a vacation is for somebody needed again soon; retirement is for somebody not needed now whom the player doesn't want to lose.
 
@@ -19,6 +19,14 @@
 - **They start with the Morale of their old level,** less that mood *(Claude's)*. A newcomer starts at 0 and works at level 1 for a week; they must not.
 - **Thralls can't retire** *(Claude's answer to the designer's question)*: a thrall sent back to the pens keeps who they are and costs nothing there.
 
+## Where it is found, and what is read there
+
+- **Behind the Inn in the building tree,** beside the Training Hall and the [Holiday Room](holiday-room.md) (4161).
+- **Its goal, "Old friends"** (4161): build the Mail Room; retire a merc; rehire a retired merc. It opens when 6 manpower is first **in use** ([goals.md](goals.md)).
+- **The word is "rehire"** (the designer's); "calling back" on this page is the same thing.
+- **An epilogue for everybody who retires** (4164, 4165): what they do afterwards. By the AI when it is on; else one written ahead. The newspaper opens it, and it stands on their card here *(the card is Claude's)*. v6-todo B60.
+- **Its screen:** [E-0776](../../experiments/E-0776-inside-the-holiday-room-and-the-mail-room-their-screens-as-a/README.md), a mock waiting for the designer.
+
 ## For the builder *(Claude's)*
 
 - Until End week a retirement can be taken back, as a dismissal can (2197). The avatar never retires.
@@ -34,4 +42,4 @@
 | Balance | on paper: price of the building and its tiers, cheap at tier 1; Prestige held; what tiers 5 and 6 give, with FT-072 |
 | Concepts, one sentence a tier | in E-0648 `tiers.txt`, shown to the designer first ([place-art.md](place-art.md)) |
 | Pictures | the room at tiers 1 to 4, its two woodcuts, its icon, the mood's icon if moods have one |
-| Texts | what the building is; what a merc says when they retire and when they come back |
+| Texts | the epilogues (B60); what the building is; what a merc says when they retire and when they come back |

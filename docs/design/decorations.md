@@ -6,7 +6,7 @@
 
 ## The rules
 
-- **One decoration for every completed goal (54) and every achievement (107).** (3770)
+- **One decoration for every completed goal (54) and every achievement (107).** (3770) The two goals of 31 December (4161) have none yet: v6-todo B61.
 - **A decoration changes nothing in the game but the look.** (2894, 3736)
 - **Two kinds of slot: one in every room, one in front of every wall between two rooms.** (3769, 3785)
 - **In front of a wall, the wall turns into the tier's plain wall** while something stands there, and gets its own look back when the slot is empty again. (3785)

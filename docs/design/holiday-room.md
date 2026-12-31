@@ -1,6 +1,6 @@
 # The Holiday Room: people without a job go on vacation
 
-**A new building for v6, accepted by the designer on 31 December 2026 (D-1103 points 4154, 4156).** Whoever is on vacation costs almost nothing, so spare people can be kept. *(Claude's)* marks a detail Claude settled.
+**A new building for v6, accepted by the designer on 31 December 2026 (D-1103 points 4154, 4156, 4161).** Whoever is on vacation costs almost nothing, so spare people can be kept. *(Claude's)* marks a detail Claude settled.
 
 **Why:** a spare merc eats a full share and makes nothing: at level 6 about 58% of what a worker makes, at level 21 about a third (balance.md R31, R39). With the room the player can keep people for other quests, and old favourites, though the manpower limit lets only some work. The brakes: few slots, wages, beds and cells, the room's own place and price.
 
@@ -20,6 +20,12 @@
 - **Other idle people cost what they cost today,** and idle thralls keep their full Defiance. (A 50% cut for everybody idle was in the first idea; the designer took it out.)
 - **More idle people than slots:** whoever has been idle longest goes first. In the room the player swaps who is on vacation.
 
+## Where it is found
+
+- **Behind the Inn in the building tree,** beside the Training Hall and the [Mail Room](mail-room.md) (4161).
+- **Its goal, "The first vacation"** (4161): build the Holiday Room; have a merc on vacation for a week. It opens when 6 manpower is first **in use**, not when 6 is allowed ([goals.md](goals.md)).
+- **Its screen:** [E-0776](../../experiments/E-0776-inside-the-holiday-room-and-the-mail-room-their-screens-as-a/README.md), a mock waiting for the designer. The vacation icon in it is the finished "Resting" one, a hammock *(Claude's)*.
+
 ## Details *(Claude's)*
 
 - **Idle** = no job, not on a quest or a loan, not in a lesson, not in a bed of the Infirmary. Captives never count.
@@ -36,5 +42,5 @@
 | Its place in the plan of v6 | folder 1, in 2.0: the building and its upgrade (Fort), who is idle and who has a slot (Work), use, Defiance and Morale (Needs), no XP (Units), the room's screen and the icon (Views) |
 | Balance | on paper: price of the building, its tiers and *Thralls Welcome*; Prestige held |
 | Concepts, one sentence a tier | in E-0648 `tiers.txt`, shown to the designer first ([place-art.md](place-art.md)) |
-| Pictures | the room at tiers 1 to 4, its two woodcuts, its icon, the vacation icon |
+| Pictures | the room at tiers 1 to 4, its two woodcuts, its icon (v6-todo B61) |
 | Its short text, and what the upgrade says | with the concepts |

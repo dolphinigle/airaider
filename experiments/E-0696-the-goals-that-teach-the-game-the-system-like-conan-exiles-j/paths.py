@@ -49,6 +49,8 @@ PATHS=[
 ('e1','The first recruit','p1',0,0,[('Take a recruit into your company',''),('Build the Hostel',''),('Build another Dormitory',''),('Grow your company to 6 manpower','')]),
 ('e2','Looking for a skill','e1',0,0,[('Assign a recruiter to the Hostel',''),('Ask for a skill on the Mercs Wanted Sign',''),('Build the Training Hall',''),('Teach somebody in the Training Hall','New recruits start at level 1. Use the Training Hall to quickly bring them up to speed.')]),
 ('e3','A bigger company','e1',1,1,[('Grow your company to 10 manpower',''),('Grow your company to 20 manpower',''),('Grow your company to 30 manpower',''),('Grow your company to 40 manpower','')]),
+('e4','The first vacation','e1',0,1,[('Build the Holiday Room','Build the Hostel first.'),('Have a merc on vacation for a week','')]),
+('e5','Old friends','e1',0,1,[('Build the Mail Room','Build the Hostel first.'),('Retire a merc','Only mercs who have been with you for 16 weeks can retire.'),('Rehire a retired merc','')]),
 ('m1','The Market','q1',0,0,[('Build the Market',''),('Buy a good at the Market',''),('Raise the Market to tier II','')]),
 ('o1','Introduction to Fortune','p1',0,0,[('Open a treasure chest in Fortune',''),('Reveal a recruit in Fortune',''),('Reveal a relic in Fortune','')]),
 ('o2','Five stars','o1',1,0,[('Open a 5★ treasure chest',''),('Reveal a 5★ recruit',''),('Reveal a 5★ relic','')]),
@@ -85,10 +87,10 @@ UNLOCK={'q':'From the start','s':'When “The first quest” is done','p':'From 
 # The designer's: q1, n1, m1 (any good, whether you could make it or not), c2 and t1; none for i1 and b1. The others are Claude's.
 APPEAR={'q6':'The first time somebody comes home hurt','q7':'When you first reach Prestige rung 6','q8':'The first time somebody runs away','q1':'When the game starts','q2':'The first time a quest asks for a skill','p1':'When the first week is over','p2':'The first time you lack the Prestige for an upgrade',
 'w1':'When a building first reaches tier II','n1':'The first time somebody could level up but lacks Morale','n2':'When your first autumn begins',
-'e1':'When your first recruit comes','e2':'The first time nobody has the skill for a job','m1':'The first time you lack a good',
+'e1':'When your first recruit comes','e2':'The first time nobody has the skill for a job','e4':'When 6 of your manpower is first in use','e5':'When 6 of your manpower is first in use','m1':'The first time you lack a good',
 'o1':'When you win your first covered prize','r1':'When you get your first relic','r2':'When you get your first orb','x1':'When you get your first item','c2':'When you take in your first captive','c4':'When you take in your first captive','t1':'When you take in your first captive','t3':'When you have your first thrall','t2':'The first time a thrall could level up but lacks Terror','f2':'The first time two factions quarrel'}
 # unlocked only when they appear; their 'opened by' is just the play-through's stand-in
-EVENT=['q6','q7','q8','n2'] # q7, the raid: raids start at rung 6 (point 3190). n2, the first winter: with the first autumn, whether Introduction to Morale is done or not (point 3186)
+EVENT=['q6','q7','q8','n2','e4','e5'] # e4, e5: 6 manpower USED, not the most allowed (point 4161). q7, the raid: raids start at rung 6 (point 3190). n2, the first winter: with the first autumn, whether Introduction to Morale is done or not (point 3186)
 # TOP: what a card says at its top, under its name; none where the name and the steps say it. Its words and the steps' are the designer's or accepted by them (E-0701, points 3077 to 3088).
 # FAM's texts are not shown in the game: they say what each subject is for whoever works on this. Every step must make sense alone, out of its card.
 TOP={'q1': 'The big weekly adventure.', 'q2': '', 'q3': 'Medium quests are harder and pay better.', 'q4': 'Hard quests pay even better, but require specific battle items.', 'q5': 'Nightmare quests are the hardest. Each stays on the board for four weeks, so you can prepare.', 'q6': 'Injured units have decreased attributes.', 'q7': 'From now on, raiders sometimes come for your gold. A raid waits on the quest board for four weeks: send a squad to fight it off. If you lose or do nothing, you lose gold and Morale.', 'q8': 'Captives and thralls can run away. You have three weeks to catch them.',
@@ -98,7 +100,7 @@ TOP={'q1': 'The big weekly adventure.', 'q2': '', 'q3': 'Medium quests are harde
 'b1': 'You can dig below the fort or build on top of it.', 'b2': '', 'b3': '',
 'w1': 'Buildings have efficiency: the higher it is, the higher the production. Toggles increase efficiency at the cost of another good.', 'w2': 'The toggles of a building add up. A stronger toggle costs more goods.', 'w3': 'Gold levels increase efficiency at the cost of gold and, later, Prestige.',
 'n1': 'Morale is needed to level up. Serving needs increases it. People who go three weeks without food or drink leave.', 'n2': 'Winter comes after autumn and lasts four weeks. The Farm grows no food then, and the Market is closed. Food does not spoil, so fill your stores in autumn.', 'n3': 'Every new good you serve increases Morale. Turn a good off to save it.', 'n4': '',
-'e1': 'Recruits need a bed and a weekly wage. Manpower is how many units can work at once.', 'e2': 'Find a recruit with the skill you need.', 'e3': 'Higher Prestige automatically increases your maximum manpower.',
+'e1': 'Recruits need a bed and a weekly wage. Manpower is how many units can work at once.', 'e2': 'Find a recruit with the skill you need.', 'e3': 'Higher Prestige automatically increases your maximum manpower.', 'e4': 'Mercs without a job still use goods. On vacation they use almost none, but gain no XP.', 'e5': 'A merc who retires leaves the fort, but stays in touch. You can rehire them later.',
 'm1': 'The Market sells goods you lack, as long as you have produced them once.',
 'o1': 'Chests, recruits and relics you win wait in Fortune until you open them.', 'o2': '',
 'r1': 'Relics make their holder stronger. Every unit can hold one.', 'r2': '', 'r3': 'Value unlocks rarer bonuses. Stars make bonuses more likely to have high stars.',
