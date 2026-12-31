@@ -1128,5 +1128,23 @@
    "Divine Reliquary"
   ],
   "switches": {}
+ },
+ {
+  "v5": "Holiday Room",
+  "first": "Holiday Room",
+  "second": "Suite",
+  "what": "Our people without a job go on vacation here.",
+  "where": "any",
+  "tiers": [],
+  "switches": {}
+ },
+ {
+  "v5": "Mail Room",
+  "first": "Mail Room",
+  "second": "Post Office",
+  "what": "Mercs who have retired stay in touch with us by letter.",
+  "where": "any",
+  "tiers": [],
+  "switches": {}
  }
 ]

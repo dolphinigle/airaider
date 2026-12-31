@@ -41,6 +41,7 @@
 |---|---|
 | Its place in the plan of v6 | folder 1, in 2.0: the building and its upgrade (Fort), who is idle and who has a slot (Work), use, Defiance and Morale (Needs), no XP (Units), the room's screen and the icon (Views) |
 | Balance | on paper: price of the building, its tiers and *Thralls Welcome*; Prestige held |
+| Its events (4164) | written: built 1, random 4, somebody on vacation 3. **Its six tier-ups wait for the names and the look of tiers 2 to 4** (one is written, folder 2) |
 | Concepts, one sentence a tier | in E-0648 `tiers.txt`, shown to the designer first ([place-art.md](place-art.md)) |
 | Pictures | the room at tiers 1 to 4, its two woodcuts, its icon (v6-todo B61) |
 | Its short text, and what the upgrade says | with the concepts |

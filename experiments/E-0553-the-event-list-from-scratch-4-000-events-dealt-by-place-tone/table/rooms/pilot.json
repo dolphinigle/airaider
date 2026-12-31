@@ -10,7 +10,7 @@
   "when": [
    {
     "t": "vacation",
-    "who": "A"
+    "u": "A"
    }
   ],
   "general": "{A} is on vacation and has a lot of free time, and what {A} does with it brings in a little gold.",
@@ -57,6 +57,12 @@
      "A": "leisure",
      "B": "talk"
     }
+   }
+  ],
+  "does": [
+   {
+    "t": "gold",
+    "by": "up"
    }
   ]
  },
@@ -114,6 +120,14 @@
     "sprites": {
      "all": "leisure"
     }
+   }
+  ],
+  "does": [
+   {
+    "t": "need",
+    "who": "mercs",
+    "need": "leisure",
+    "is": "slower"
    }
   ]
  },
@@ -175,6 +189,12 @@
      "all": "work"
     }
    }
+  ],
+  "does": [
+   {
+    "t": "xp",
+    "who": "mercs"
+   }
   ]
  },
  {
@@ -201,7 +221,8 @@
      "all": "celebrate"
     }
    }
-  ]
+  ],
+  "does": []
  },
  {
   "id": "h007",
@@ -255,6 +276,7 @@
      "all": "surprised"
     }
    }
-  ]
+  ],
+  "does": []
  }
 ]
