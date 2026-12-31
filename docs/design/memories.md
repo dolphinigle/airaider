@@ -39,10 +39,10 @@
 | `sold` | close | Rare | {name}, {tie}, was sold |  | their portrait |
 | `escaped`: somebody escapes and is not caught | leaver | Legendary | Escaped from the fort |  | own portrait |
 | `escaped` | close | Rare | {name}, {tie}, escaped from the fort |  | their portrait |
-| `retired`: a merc retires | retiree | Epic | Retired from the company |  | own portrait |
-| `retired` | close | Rare | {name}, {tie}, retired |  | their portrait |
-| `returned`: a retired merc comes back | retiree | Epic | Came back from retirement |  | own portrait |
-| `returned` | close | Rare | {name}, {tie}, came back from retirement |  | their portrait |
+| `retired`: a merc retires | retiree | Rare | Retired from the company |  | the event |
+| `retired` | close | Rare | {name}, {tie}, retired |  | the event |
+| `returned`: a retired merc comes back | retiree | Rare | Came back from retirement |  | the event |
+| `returned` | close | Rare | {name}, {tie}, came back from retirement |  | the event |
 | `caught`: a runaway is caught | runaway | Rare | Was caught again after an escape |  | the event |
 | `caught` | squad | Rare | Caught {name} after an escape |  | the event |
 | **Quests** | | | | | |
@@ -118,7 +118,7 @@
 1. **Kind and role give the row of the list:** `returned`, `close` → "{name}, {tie}, came back from retirement", Rare.
 2. **`{name}` is the other person,** the one with the main role. `{names}` are all the others of the squad.
 3. **`{tie}` is a whole phrase from a second table,** by tie, by the gender of the one named and of the one whose page it is: `spouse`, a man, for a woman → "her husband". 13 ties × 4 = 52 phrases in `memories.json`.
-4. Result: **"Silvan, her husband, came back from retirement".** On Silvan's own page the same memory says "Came back from retirement", Epic.
+4. Result: **"Silvan, her husband, came back from retirement".** On Silvan's own page the same memory says "Came back from retirement", Rare too. *(Retiring and coming back are 3★ events, point 4214; no second memory is written for the event.)*
 
 - **The tie is saved as it was that week,** so the line stays true after a divorce (4163). It is what the one named was to the one remembering. Who counts as close: partner, family, best friends. Several at once: the first of spouse, engaged, lovers, family (the closest), best friend *(Claude's)*.
 - **For translation:** every line and every tie phrase is one entry of the text table, whole, never glued from words. A language that needs it may give a line a second form by the gender of the one named or of the reader *(Claude's)*.
