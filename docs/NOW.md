@@ -15,7 +15,7 @@ Each folder's live work is in `docs/now/<folder>.md` (`~/airaider/<n>`), printed
 
 ## Waiting on the designer
 
-- **A captive becomes a merc or thrall in one week, then settles in (point 4088, E-0771):** the proposal, changed by point 4091, with three small questions (on the yes: remind them of C59, its events): https://claude.ai/artifact/CRV1MJhBTWGo7SKmHt3WbJ. The plan of v6 on one page: https://claude.ai/artifact/9ABymdigqLAq1HvsQuwrR3
+- **A captive becomes a merc or thrall in one week, then settles in (point 4088, E-0771):** the proposal, changed by points 4091 and 4093, with two small questions (on the yes: remind them of C59, its events): https://claude.ai/artifact/CRV1MJhBTWGo7SKmHt3WbJ. The plan of v6 on one page: https://claude.ai/artifact/9ABymdigqLAq1HvsQuwrR3
 
 ## Branches and worktrees
 
