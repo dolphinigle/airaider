@@ -66,3 +66,14 @@ The designer: "ok go and make the epithet lines." The same two scripts, `--peopl
 - `fill` also closed one gap each for the men of death seeker and curmudgeon.
 - **Accepted** on 20 shown by chance: "epithet names are good." (point 4052).
 - **Out since** (point 4044): Broken will, Gagged defiant and Gagged obedient. 377 people, 31 dispositions; `thralls.json` 85,312 names, `thralls-once.json` 8,060; 518,752 by skill in all.
+
+## Already Friends, the 69th (2026-12-31, v6-todo B58, D-1103 points 4099, 4103)
+
+One new deed, only for mercs: 630 names for the 315 people, two each. As it is one line a person, **63 people went in one call** (`more.py deed "Already Friends" once --calls 5`), same writer, no thinking: 7 calls, $0.46 at the CLI price, under 2 minutes; about $1 with the first try.
+
+- **The first try was thrown away:** the second names were details of the person that had nothing to do with the deed ("Itchy Bandage", "No Eyebrows"), as no name could come twice. Now the second name is how this person did the deed, the two share no word, and a name may stand for up to three people.
+- **By hand** *(Claude's)*: about 30 people's names mended (a name missing, a word nobody understands, too suggestive for a captive); "him" and "her" for the captive became "them", as a captive can be either.
+- **Checked:** none missing, the word lists, no name a person already has; 524 different of 630; the commonest word is "friend" (68). No other name in `final/` changed. The deed stands last in the list of deeds.
+- **The totals now:** `mercs-once.json` 43,470 names, `thralls-once.json` 8,060.
+- "Count to Ten" still has names from when it took weeks ("Slow Simmer"); not written again.
+- **The designer has not seen them yet.**

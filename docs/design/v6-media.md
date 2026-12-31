@@ -51,7 +51,7 @@ The sheets the curios were cut from (`q…-c…-…`, `q…-w…`, `q…-o…` i
 | **Rooms with cloth that sways** | 375 files | up to 1774 × 887 | 29.9 | `fort/cloth` | `cloth.json` |
 | **Pieces of the fort** | 990 for six tiers, 27 shared | 276 × 941 to 7200 × 1930 | 109.8 | `fort/t1` to `t6`, `fort/shared` | `kit.json` in each |
 | **The next tier, on paper** | 212: 53 buildings × 4 | about 600 × 600 | 39.9 | `fort/increase-tier` | none: named by building and tier |
-| **Decorations** | 157, in 167 files | about 0.11 million | 11.2 | `decorations` | `decorations.json` |
+| **Decorations** | 161, in 171 files | about 0.11 million | 11.5 | `decorations` | `decorations.json` |
 | **Lands** | 14 lands, 228 files, and the clouds | mostly 3840 × 1300 to 1663 | 272.2 | `land` | `lands.json`, `effects.json` |
 | **The company's flag** | 100 emblems, 300 patterns, the pole and 8 test pictures of the cloth in motion | up to 960 × 640 | 3.9 | `flag` | `flags.json` |
 
@@ -68,7 +68,7 @@ Tiers 5 and 6 have outside pieces but no rooms (C1 of [v6-todo.md](../v6-todo.md
 | **Relics** | 2,112 | about 570 × 570 | WebP, 312.3 MB | `A/relics` | nothing | none: named by relic |
 | **Icons** | 1,066 names, 1,062 files | 384 × 384 | WebP, 51.3 MB | `X/E-0670-*/raw/cut` | a home; a sheet of small ones (part 3) | `where.json`: "Goods / Cheese" → `k-0-0` |
 | **World map** | 1 | 4000 × 2250 | WebP, 5.3 MB | `R/docs/img/concept-art/world` | a home | [world-map.json](world-map.json) |
-| **Goals; treasure chests; papers of a new tier; carved strips; foyers of the reveal** | 52; 36; 24; 108; 34 | up to 2048 × 2048 | WebP, about 38 MB | `R/docs/img/concept-art/`: `goals`, `lootbox/boxes`, `prestige`, `merc/strips` and `building-strips` and `dialog-strips`, `opening/samples` | a home. Which foyers are final: six (E-0744 `hall/`) | `boxes.json`; `hall.json` |
+| **Goals; treasure chests; papers of a new tier; carved strips; foyers of the reveal** | 55; 36; 24; 108; 34 | up to 2048 × 2048 | WebP, about 38 MB | `R/docs/img/concept-art/`: `goals`, `lootbox/boxes`, `prestige`, `merc/strips` and `building-strips` and `dialog-strips`, `opening/samples` | a home. Which foyers are final: six (E-0744 `hall/`) | `boxes.json`; `hall.json` |
 | **The interface's own pieces** | not counted | | not drawn yet | | C37 of v6-todo | |
 
 **The events still missing *(est.)*:** the tables hold 29,481 stories with a picture each; 578 category events are to come, counted with four pictures each, and of families and weddings 972: some 32,800 in all × 607 KB = 19.9 GB. 1,548 stories of the tables have no picture: 602 in events with four versions, 946 others, most of them small news. All of them get one too (4065), so the sum is what it will be in the end. The drawing goes on while this is written; the newest pictures (`e7200` and up) are in no table yet.

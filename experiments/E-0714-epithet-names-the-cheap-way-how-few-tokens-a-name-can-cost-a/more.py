@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """E-0714, the 68 newer deeds (D-1103 points 3371, 3376): two names a deed and person, no skill, as each happens once a game. One call a person, as names.py.
-python3 more.py show "himbo|m" | run TAG [--people "a|m;b|w"] [--lanes 12] | mend TAG (then run TAG again: only gaps are written) | prog TAG | pack TAG"""
+python3 more.py show "himbo|m" | run TAG [--people "a|m;b|w"] [--lanes 12] | mend TAG (then run TAG again: only gaps are written) | prog TAG | pack TAG
+python3 more.py deed "Already Friends" TAG [--calls 4]: one new deed for everybody it is for, many people in a call; into the same raw files, only gaps"""
 import sys, re, json, time, collections, threading, random
 from concurrent.futures import ThreadPoolExecutor
 A = sys.argv; ARG = A[1:]; sys.argv = ['x', 'none']; import names as N; sys.argv = A
@@ -56,8 +57,9 @@ D = [
  ('Overdressed', 'a courtier', 'the elves who wear leather and live in the trees', 'b'), ('Stand Up Straight', 'a former officer', 'the goblins, the loudest and messiest army there is', 'b'),
  ('Just Business', 'a sellsword all their life', 'the orcs, who fight for pay too', 'b'), ('Won the Argument', 'a prizefighter', 'the northmen, who settle every quarrel with steel', 'b'),
  ('Took a Wrong Turn', 'a traveler', 'the fairies, who live in a hidden world', 'b'), ('One Hood Too Many', 'an assassin', 'the cultists, who hide under robes and masks', 'b'),
- ('Some Assembly Required', 'a craftsman', 'the skeletons', 'b'), ('Just Passing Through', 'a nomad', 'the tribes who drive every stranger off their land', 'b')]]
-assert len(D) == 68 and len({d[0] for d in D}) == 68
+ ('Some Assembly Required', 'a craftsman', 'the skeletons', 'b'), ('Just Passing Through', 'a nomad', 'the tribes who drive every stranger off their land', 'b')]] + [
+ ('Already Friends', 'loves company and talks to everybody, and turned a famous captive into a true comrade in one single week of lessons, as if the two had always been friends', 'm')]  # added last (v6-todo B58), so the numbers in raw/ stay
+assert len(D) == 69 and len({d[0] for d in D}) == 69
 SYS = N.SYS[:N.SYS.index('You are given one person')] + '''You are given one person and the deeds. For every deed, write two nicknames for this person.
 
 A good nickname:
@@ -103,6 +105,31 @@ def run(tag, people, lanes, model='opus'):
         if gaps(p, got): print('STILL', p, gaps(p, got), flush=True)
     with ThreadPoolExecutor(lanes) as x: list(x.map(one, people))
     prog(tag); print(round(time.time() - t0), 's in all')
+def one_deed(name, tag, calls):
+    i = next(n for n, d in enumerate(D) if d[0] == name); T = N.RAW / tag; F = {p: T / f'{N.slug(p)}.json' for p in N.PEOPLE if i in idx(p)}; J = {p: json.loads(f.read_text()) for p, f in F.items()}
+    N.SYS = SYS[:SYS.index('You are given one person')] + 'You are given one deed and many people. Each of them did it, each in a different game. For every person, write two nicknames for that deed.\n' + SYS[SYS.index('\nA good nickname:'):SYS.index('The first name is')] + '''The first name is about the deed. The second is how this very person did the deed: their own way, habit or pet words put to work in it, so that whoever knows the deed and what kind of person this is smiles at once. A small detail from their description that has nothing to do with the deed makes no name. The two names of one person share no word. A good plain first name may come back for two or three people; a second name comes only once, and no word leads many of them.
+
+Answer in this shape and with nothing else, one line for each person, in the order given, none left out, starting with the person's number: 3 First Name|Second Name
+Write the answer straight away. Do not plan, draft or check anything first.'''
+    for rnd in range(3):
+        P = [p for p in F if len(J[p]['names'].get(str(i + 1), [])) < 2]
+        if not P: break
+        size = -(-len(F) // calls)
+        for b in [P[k:k + size] for k in range(0, len(P), size)]:
+            say = 'THE DEED: ' + D[i][1] + '\n\nTHE PEOPLE, all mercenaries:\n' + '\n'.join(f'{n + 1} a {"man" if p[-1] == "m" else "woman"}, {p.split("|")[0]}. {N.ENT[p.split("|")[0]]["who"]} Talks: {N.ENT[p.split("|")[0]]["talk"]}' for n, p in enumerate(b))
+            j, s = N.ask(name, 'opus', say); used = collections.Counter(x.lower() for q in F for x in J[q]['names'].get(str(i + 1), []))
+            for l in j['result'].splitlines():
+                m = re.match(r'\s*(\d+)[.):]?\s+(.+)$', l)
+                if not m or not 1 <= int(m[1]) <= len(b): continue
+                p = b[int(m[1]) - 1]; g = {str(i + 1): list(J[p]['names'].get(str(i + 1), []))}; old = {x.lower() for v in J[p]['names'].values() for x in v}
+                new = parse(p, f'{i + 1} {m[2]}', {}).get(str(i + 1), []); v = g[str(i + 1)]; words = lambda x: {re.sub(r"(ing|ed|er|s|'s)$", '', w) for w in re.findall(r"[a-z']+", x.lower())} - {'the', 'a', 'an', 'of', 'to', 'in', 'and', 'on', 'by', 'with', 'for', 'my', 'your', 'me', 'it'}
+                for x in new:
+                    if len(v) < 2 and x.lower() not in old and used[x.lower()] < 3 and not (v and words(v[0]) & words(x)): v.append(x); used[x.lower()] += 1
+                J[p]['names'][str(i + 1)] = v
+            for p in b: F[p].write_text(json.dumps(J[p], ensure_ascii=False, indent=0))
+            print(rnd, len(b), 'people', j['usage'].get('output_tokens'), 'tokens out, $%.2f' % (j.get('total_cost_usd') or 0), round(s), 's, still without two:', sum(len(J[p]['names'].get(str(i + 1), [])) < 2 for p in b), flush=True)
+    V = [x for p in F for x in J[p]['names'].get(str(i + 1), [])]; C = collections.Counter(x.lower() for x in V); W = collections.Counter(z for x in V for z in set(x.lower().split()) if len(z) > 3)
+    print(len(V), 'names of', 2 * len(F), len(C), 'different; words', W.most_common(15))
 def prog(tag):
     T = N.RAW / tag; F = list(T.glob('*.json')); C = [json.loads(l) for l in open(T / 'calls.jsonl')]
     print(len(F), 'of', len(N.PEOPLE), 'people', sum(len(v) for f in F for v in json.loads(f.read_text())['names'].values()), 'names, $%.2f' % sum(c['usd'] or 0 for c in C), len(C), 'calls,', sum(c['out'] for c in C), 'tokens out,', max(c['s'] for c in C), 's the longest')
@@ -130,4 +157,5 @@ if __name__ == '__main__':
     elif c == 'run': run(ARG[1], opt('--people').split(';') if '--people' in A else N.PEOPLE, int(opt('--lanes', 12)))
     elif c == 'prog': prog(ARG[1])
     elif c == 'mend': mend(ARG[1])
+    elif c == 'deed': one_deed(ARG[1], ARG[2], int(opt('--calls', 4)))
     elif c == 'pack': pack(ARG[1])

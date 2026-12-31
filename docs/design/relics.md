@@ -50,4 +50,4 @@ A held relic gives no Prestige (D-1103 point 1260; it gave its star before); the
 
 ## 7. The paper
 
-R72: the relics' share is 5 / 15 / 30% at Lv 11 / 16 / 21, an average over every merc, never the ideal relic; the toggles took the cut (D-1238). E-0449 `sim/map2.mjs` reads the typical held skill mod from the mods.
+R72: the relics' share is 5 / 15 / 40% at Lv 11 / 16 / 21, an average over every merc, never the ideal relic; the toggles took the cut (D-1238). E-0449 `sim/map2.mjs` reads the typical held skill mod from the mods.
