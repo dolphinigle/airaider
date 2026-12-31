@@ -176,7 +176,7 @@ Every row of Views has its entry here, but "A unit's card", which is a piece of 
 **Opening story** · step 7 · `screens/start-8-opening-story` · [The title screen, a new company and its opening story](concept-art.md#the-title-screen-a-new-company-and-its-opening-story-notes-for-the-v6-implementor)
 - **Reads:** the scenario's text with the company's name. **Sends:** nothing.
 
-**Menu, Save, Load** · step 2 · `screens/dialog-5-menu`, `screens/dialog-3-load` · [The general dialog](concept-art.md#the-general-dialog-notes-for-the-v6-implementor)
+**Menu, Save, Load** · step 2 · *Save can be pressed only when the fort's own screen is what stands behind the menu (4074); else it is grey and says so* · `screens/dialog-5-menu`, `screens/dialog-3-load` · [The general dialog](concept-art.md#the-general-dialog-notes-for-the-v6-implementor)
 - **Reads:** the session: a row a save with fort, name, day, week, gold, mercs, version; automatic ones marked. **Sends:** nothing: the session's own doing. **Full:** the list is recycled; the pictures of the forts come from the loader.
 
 **Options** · step 2 the box, 7 whole · `screens/dialog-4-options` · [The general dialog](concept-art.md#the-general-dialog-notes-for-the-v6-implementor)

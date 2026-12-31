@@ -26,7 +26,7 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 | 2.3 | **Core, the languages:** bonus, effect, condition (`Told`, `AnyOf`, `Not`), cost, line | foundations 4; content 3 | the example rows of v6-content.md part 3 are read and carried out with made-up words |
 | 2.4 | **Saving and playing again:** save any state, load it, replay a seed with its commands | build 9 | saved, loaded, replayed: the same state, byte for byte |
 | 2.5 | **Content:** the reader, the layers, the check | content 1, 6 | each kind of fault in part 6 is found with file and line; nothing else is reported |
-| 2.6 | **Session:** command after command, slow answers beside the game, Profile, Desk, outbox | foundations 6; ai 3 | a slow answer that comes too late is thrown away; a save made meanwhile is whole |
+| 2.6 | **Session:** command after command, slow answers beside the game, Profile, Desk, outbox | foundations 6; ai 3 | a slow answer that comes too late is thrown away; saving is refused while a week plays |
 | 2.7 | **The text game:** one printer for all views, buttons with numbers, previews | screens 5 | the made-up module can be played whole |
 | 2.8 | *First the pieces of C37 it needs are drawn on Codex (4072), one shown before the rest.* **The app and the Kit, first part:** `Screen`, words, paper, button, list, popup, dialog, tooltip ...; menu, save, load, an empty Options box | screens 3 "First", 4 | the page that shows every piece in every state stands beside the accepted pictures, also in the long made-up language |
 | 2.9 | **Pictures and sounds:** `sets.json`, packer, loader, sound player | media 3, 4, 5, 7 | **the twelve measurements of v6-media.md part 7 are made,** on this PC and on the designer's Windows PC (4072), and the open choices there are settled in that page |
@@ -83,11 +83,11 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 | 5.2 | **Fight I:** the course of a fight, jumping from action to action | 5.4 | v5's lists of single fights |
 | 5.3 | **Fight II:** abilities, mods, enemy kinds, battle items; the record of blows | 5.4 | every ability and mod has a test; the record alone is enough to play the fight again on a screen |
 | 5.4 | **Finds** | 5.2 | loot over many pulls meets its shares |
-| 5.5 | **Quests I:** places, board (with rule 39's quick score, which the dealing needs), squad, packing | after 5.3, 5.4 | the page's tests |
+| 5.5 | **Quests I:** places, board, squad, packing | after 5.3, 5.4 | the page's tests |
 | 5.6 | **Quests II:** the walk, checks, curios, wounds, prizes, what lies on the quests | after 5.3 | a recorded walk is the same in both games |
 | 5.7 | **Quests III:** the success chance, Auto | after 5.6 | within its limits of time on the full fort; near the truth of a thousand real walks |
 | 5.8 | **The effects** (v6-media.md part 6; the marks of B32 and B35 by the media tool)**:** one player for all, first **one fight and one room for the designer's eye,** then the 59 kinds | after 5.3 | the designer's yes on the first; then the list of particles.md |
-| 5.9 | **Playback:** leaving, rooms, fight, homecoming, skipping, sound, music, voices | after 5.6 | watched, skipped and loaded in the middle: the same end |
+| 5.9 | **Playback:** leaving, rooms, fight, homecoming, skipping, sound, music, voices | after 5.6 | watched, skipped, or closed in the middle and played again: the same end |
 | 5.10 | **Screens:** quest board, squad, battle items, mid-quest, with Skip battle and Skip quest; War Room, Arsenal | 5.9 | beside their pictures |
 | 5.11 | **Screens:** Fortune, the reveal with its sounds by star (C26), chests, any other prize, who stays; Recruit building, Captive Market | after 5.4 | the same |
 | S3 | The AI's quest lines, recruits and attacks join the game | | the game with the server pulled out in the middle of a week |

@@ -36,7 +36,7 @@ It listens to everything and remembers what will be told: this week in the repor
 | `Comments` | who said what, with the line's expression (3879), on the paper and in the report |
 | `Sums` | gold by where it came from and went; Prestige, average Morale, average Terror, Control, Defiance at the week's end; made and used for each good; how many went hungry *(Claude's: for the goal "nobody hungry all winter")* |
 | `Quest` | place, squad, won or lost, most valuable, wounds, gold, prizes; or none |
-| `People` | for the small boxes: who was hurt, healed, reached a level, a star, learned (a lesson from which level to which), was lent out, became a thrall; what was sold; **who was held back by Morale:** the unit, the skill, the Morale needed (2155). **In one small line each, left out first when the page is full:** a request that ran out, a newcomer who got tired of waiting, a lesson or conversion that waited, a treatment nobody could pay *(Claude's)* |
+| `People` | for the small boxes: who was hurt, healed, reached a level, a star, learned (a lesson from which level to which), was lent out, became a thrall; what was sold; **who was held back by Morale:** the unit, the skill, the Morale needed (2155). **In one small line each, left out first when the page is full:** a newcomer who got tired of waiting, a lesson or conversion that waited, a treatment nobody could pay *(Claude's)* |
 
 **Table `Year`, by year and unit:** seven sums: damage dealt, damage taken, work done, skill checks passed, XP gained, wounds, gold from being lent out. *(Claude's)* Kept as sums; the awards are worked out from them.
 
@@ -93,7 +93,7 @@ The session writes `StepDone`, `GoalDone` and Epithets' `EpithetEarned` into the
 | Factions `WorkStopped`, `WorkBack`, `InDebtAgain`, `DebtSettled`; `GiftCame`, `UnitCame` without an event | | yes (Factions rules 25 to 27) | | |
 | Events `RaidWarned` | | yes, in the raid's last week (1711) | | |
 | Training `LessonGiven`, `LessonFinished` | | | learned | |
-| Trade `RequestLapsed`, Finds `UnitTiredOfWaiting`, Training `LessonWaited`, Captives `ConversionWaits`, Work `TreatmentUnpaid` | | | one small line each, left out first when the page is full | |
+| Finds `UnitTiredOfWaiting`, Training `LessonWaited`, Captives `ConversionWaits`, Work `TreatmentUnpaid` | | | one small line each, left out first when the page is full | |
 | Stock `Spoiled`, `RanOut`, `FellInDebt`; Needs `SpiritsSet`, `NeedShort`, `NeedMissed`, `WentHungry`, `WarnedOfLeaving`, `LeftHungry`, `FirstServed`, `WagesPaid` | | | gold by source, Morale, goods running out | |
 
 ## 6. Numbers others may raise

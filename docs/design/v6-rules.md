@@ -97,6 +97,7 @@ Every rule in which v6 differs from the v5 prototype, read and approved by the d
 - **Enemies have 20 classes: Berserker, Artillerist, Summoner and Monk are new, the Witch is the Witch / Shaman. Each kind has 16 of them, and its common classes come twice as often as its rare ones.** *v5: 16 classes, every kind has all, common ones three times as often.* (2262, 4060; [enemy-types.md](enemy-types.md))
 - **The success chance shown before a quest is worked out for the squad that fits that quest, and it counts the skill checks. It must be cheap to work out and never cause lag.** An estimate is enough: neither the squad nor the number has to be the best possible. “Auto” sends that same squad, so the card and the button agree. *v5: The strongest squad by Power, all checks passed. It lags.* (3125, 3740, 3749)
 - **A weapon’s sweep goes the way marked in the picture’s data, usually over the head, never simply the shorter way round.** (3954; [particles.md](particles.md), “Which way a swing goes”)
+- **A quest’s checks are dealt without looking at who could pass them.** Which skill is asked hangs on the curio, the faction and chance only. *v5: Leans to skills the squad can pass, and deals a Gate again that it would likely fail.* (4074, replaces 1064)
 - **There are two buttons: “Skip battle” skips the battle being watched, “Skip quest” goes to the end of the quest.** *v5: Only the second.* (3507, 3740)
 - **A faction’s envoy speaks to the squad when its quest starts, and one merc answers.** The quests that ordinary people give have no envoy, so they start without this. (3712, 3722)
 
@@ -150,6 +151,7 @@ Every rule in which v6 differs from the v5 prototype, read and approved by the d
 - **Hanging cloth sways: flags, sails, washing. Curtains and chains never do. The wind indoors is faint at most; light outdoors, breeze where it is windy, strong in a windstorm. On people only what is big and hangs free: a tail, a cape, long loose hair.** (3901, 3906, 3921)
 - **The Gate has no painted flags: the player's flag hangs there.** (3908)
 - **Through the Gate and the Port the player sees the real weather, hour and season.** (3916, 3927)
+- **The game can be saved only on the fort’s own screen,** not while a quest or the end of a week is playing. (4074)
 
 ## Already in v5, and staying
 

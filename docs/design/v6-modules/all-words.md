@@ -197,8 +197,7 @@ Fight tells none: Quests tells `FightEnded` with its record. The playback of the
 | Factions | `FavourMoved`, `RelationEnded` | the screens only |
 | Trade | `LoanWorked` | Epithets, Records |
 | Trade | `GoodsBought`, `GoodsDelivered`, `CaptiveHandedOver`, `CaptiveSold`, `RelicHandedOver` | Records |
-| Trade | `RequestLapsed` | Records |
-| Trade | `RequestDealt`, `RequestLetGo`, `MarketShuts`, `MarketOpens` | the screens only |
+| Trade | `RequestDealt`, `RequestLapsed`, `RequestLetGo`, `MarketShuts`, `MarketOpens` | the screens only |
 | Epithets | `EpithetEarned` | Prestige, Events, Records, the session |
 | Prestige | `TierReached` | Events |
 | Prestige | `RungReached`, `TierLost`, `TierRegained` | Records |

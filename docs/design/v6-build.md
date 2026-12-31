@@ -173,7 +173,7 @@ Where each system's rules stand, and in which step it is built. The modules they
 ## 9. Saves and versions
 
 - **Every build has a number,** shown in the game, in every save and in every error report.
-- **A save holds:** the number of its form, the build, the content it was played with, the state (in the middle of a week that is being watched: the old and the new one, with the facts between them), the frozen answers of the AI, and which drawn pictures belong to it. Written beside the old one, then swapped; the last good one is kept.
+- **A save holds:** the number of its form, the build, the content it was played with, the state, the frozen answers of the AI, and which drawn pictures belong to it. Written beside the old one, then swapped; the last good one is kept. **Saving is possible only on the fort's own screen** (4074), so no save lies in the middle of a week. *Claude's:* the game saves by itself when End Week is pressed and when the player is back on the fort; who closes it in between goes on from the first of these and sees the same quest end the same way, as the dice hang on the seed.
 - **What stays across all games is a file of its own:** finished goals, achievements, points, the Journal's collections, won decorations, settings. A broken company never takes it along.
 - **Older saves open** from the first public build on: each change of the form brings its step from the one before, tested on real old saves. Before that, no old save needs to open.
 - **An error report** carries the build, the seed and the last commands, so the error can be played again.
