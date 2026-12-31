@@ -26,7 +26,11 @@ The designer asked for all of it on one page (D-1103 point 4151).
 - **Fight:** neither the attack bar nor the shield was on an accepted picture.
 - **Memories,** three parts. *Keep:* Records' `History` does it already but for the awards of the year, birth and homecoming. *Show:* a fifth page on Character; Rare or better and firsts as cards, the rest a line a year; a press opens that week's paper; pressing somebody in "Who likes whom" shows what two share. *Recall:* a line where people speak anyway, fitting by place, enemy, people or a year ago, at most one a week; AI only. Proposed: keep and show at Early Access, recall after it. All of it is Claude's.
 
-**Accepted 31 December:** the place of the music's name (white, black edge, no box), the bars, the Memories page with rarities. **Open:** the list of 28 kinds (`T` in `page/index.html`): what happened, who is in it, rarity. Taken from every fact of [all-words.md](../../docs/design/v6-modules/all-words.md) section 2. Who: both sides, never those who only watched; one thing is one memory. Other than v5: a boss is not a memory beside its quest; the Doctor, the teacher, the makers of a new good and those close to somebody who leaves are in it.
+**Accepted 31 December:** the place of the music's name (white, black edge, no box) and the bars. **Rarity = how often it happens** (point 4153).
+
+**Open:** the list (`T` in `page/index.html`): what happened, who is in it with a rarity for each side, which picture. Taken from every fact of [all-words.md](../../docs/design/v6-modules/all-words.md) section 2. Who: both sides, never those who only watched; one thing is one memory. Level-ups are none. Every kind has a finished icon in E-0670 (`I` in `prep.py`); wedding, birth and return stories have no pictures yet.
+
+**The page, second try:** four greatest moments; a year at a time, 14 lines, Common ones behind a button; a kind goes through the whole life. Tried on an invented life of twelve years: at most 10 lines a year without the Common ones, nothing cut (`look.mjs`).
 
 ## Next
 

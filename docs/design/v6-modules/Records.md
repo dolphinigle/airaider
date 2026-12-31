@@ -138,6 +138,8 @@ None of them is a home step.
 
 ## 10. Rules and tests
 
+**Changing (pt 4153): a memory's rarity says how often the thing happens to a person,** no longer how many stars it has: being hurt Common, being caught again Rare, joining Legendary. The new list is being settled (v6-todo C60). *Claude's:* the numbers below then stay only for what they do today, choosing what is small news.
+
 **Rarity of a memory** (v5 `memoryRarity`, `P.memories`): by star, (star − 1) × 2, so 3★ is 4, Rare, and 5★ is 8, Legendary. A quest won or lost: easy 0, Medium 2, Hard 4, Nightmare 6. A boss beaten: one more. The company's first quest won, first Medium one: 10; Hard 11; Nightmare 12.
 
 **An important memory** is Rare (4) or more, or a first. It has small news (3432, 3433, 3436).
