@@ -8,7 +8,7 @@
 
 - **Names:** final (4196), by tier: Holiday Room, Restful Holiday Room, Splendid Holiday Room, Suite, Royal Suite, Enchanted Suite. Upgrade: **Thralls Welcome.**
 - **Tiers 1 to 5 give one vacation slot each, so 5 at most** (4195). 4 at release, the fifth with tier 5 (FT-072).
-- **Tier 6 gives no slot: idle mercs who are not on vacation use 25% less** (4195). *(Claude's:* mercs only, as the designer said it, so idle thralls use what they use today; of every need; a factor of its own like the 90%, and Morale as with it. *Test:* an idle merc on Normal: 1.00 × 0.75 × 0.75 = 0.56 of a good.)
+- **Tier 6 gives no slot: everybody idle who is not on vacation uses 25% less, mercs and thralls** (4195, 4230). *(Claude's:* for thralls too without Thralls Welcome, which is only about the places; of every need; a factor of its own like the 90%, and Morale as with it. *Test:* an idle merc on Normal: 1.00 × 0.75 × 0.75 = 0.56 of a good.)
 - **A slot holds one merc or two thralls** (a thrall takes half, as with manpower).
 - **Only mercs at first.** *Thralls Welcome*, bought at tier 2, lets thralls in.
 - **On vacation:**
