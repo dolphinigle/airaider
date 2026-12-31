@@ -36,6 +36,6 @@ The designer, 2026-12-31: "i think we should give each trait a minor bonus effec
 
 ## Next
 
-**Asked, waits:** where the average +2.5% comes from in balance.md's split (R17). Proposed: a trait's +10% counts as efficiency points of the worker's share, as a toggle; 2.5 points at every level; at Lv 21 out of the gold levels (50 to 47.5), at Lv 1 to 16 the targets rise to 2.5 / 12.5 / 52.5 / 117.5 (as point 1348 did); R21 ("traits should not be in the table") changes for these.
+**Ruled (point 4105):** traits 1 / 2 / 3 / 4 / 5% in the split, gold levels 40 and relics 40 at Lv 21. **Waits: the gold levels' prices** (300 / 600 / 900 / 1,200, then 2,000 + 20 Prestige, doubling). `trial.json`: the core table today and with these numbers, from a copy of `tools/balance` with EFF, RELICS, RELIC_SHARE, GOLD_LEVELS and GOLD_LEVEL_GOLD changed. On the yes: the tunables with a TRAITS source in the split (`derive.mjs`, `rules.mjs` R2, R16, R17, R20, R21, R72), `--doc`, the rules' text, Fort.md, Prestige.md, v6-rules.md ("from the sixth on" becomes the fifth); the relics' sizes. The +10% is a share of the person's own work.
 
 The page's second tab shows the efficiency table, the proposal and the core balancing table, read from balance.md.
