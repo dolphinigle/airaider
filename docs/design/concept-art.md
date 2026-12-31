@@ -944,10 +944,10 @@ Accepted (point 4167; E-0776; the rule: [holiday-room.md](holiday-room.md)). **T
 
 ![The retired as letters](../img/concept-art/screens/mail-room-2-letters.jpg)
 
-The look is accepted on the first painting (point 4173, "yes absolutely excellent"; `screens/mail-room-1-letters.jpg`); this second one has the designer's changes and is not judged yet. To click: [Holiday Room and Mail Room](https://claude.ai/artifact/4PnsuvVJsEidBZvvE1t2t8), tab "Mail Room" (E-0776). What each part does: [mail-room.md](mail-room.md).
+Accepted (points 4173, 4176); the first painting, `screens/mail-room-1-letters.jpg`, had buttons on the letters and big heads. **Not on the painting: each letter also shows the rarity,** as every card does (4176). To click: [Holiday Room and Mail Room](https://claude.ai/artifact/4PnsuvVJsEidBZvvE1t2t8), tab "Mail Room" (E-0776). What each part does: [mail-room.md](mail-room.md).
 
 - **A letter for everybody who retired:** a picture of the new life with their own sprite moving in it (4171), level, name, stars, traits, attributes, skills. No buttons: a press opens it at the right.
-- **No two alike** *(the kinds are Claude's)*: paper, edge, what holds the picture (string, wax heart, paper tape, pressed flower, clip, pin), and a stamp with an animal; the stamps are wanted for sure (4173). Fixed for each merc.
+- **No two alike, the letters only** *(the kinds are Claude's)*: paper, edge, what holds the picture (string, wax heart, paper tape, pressed flower, clip, pin), and a stamp with an animal; the stamps are wanted for sure (4173). Fixed for each merc.
 - **At the right the open letter:** the picture wide, the data, the whole epilogue (it scrolls when it is long), what rehiring takes, Memories, Rehire, Cut contact.
 
 ### The captive list: notes for the v6 implementor
