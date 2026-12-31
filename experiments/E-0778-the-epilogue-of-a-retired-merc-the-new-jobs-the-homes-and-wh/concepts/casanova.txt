@@ -1,0 +1,252 @@
+m | Melee | low | 1 | pirate @ Ship | A charming pirate who likes having a sweetheart in every port. | walk
+m | Melee | low | 2 | caravan guard @ Caravan | A romantic man who guards a caravan and is glad to keep moving on. | walk
+m | Melee | low | 3 | masked avenger @ Town house | A ladies’ man who protects his neighbours at night and enjoys being a mystery. | attack
+m | Melee | high | 1 | pirate @ Ship | A famous pirate who is feared for his sword and loved for his manners. | attack
+m | Melee | high | 2 | masked avenger @ Town house | A celebrated masked hero who is adored by the city but known by nobody. | idle
+m | Melee | high | 3 | sword teacher @ Fighting school | A great swordsman who teaches well because he makes every student feel special. | work
+m | Ranged | low | 1 | caravan guard @ Caravan | A flirt who guards travellers and keeps them company on the long road. | talk
+m | Ranged | low | 2 | trick archer @ Circus | A confident archer in a small circus who loves showing off to the crowd. | work
+m | Ranged | low | 3 | falconer @ Castle | A restless man who finds that his falcon is the one he stays faithful to. | idle
+m | Ranged | high | 1 | royal champion @ Arena | A royal champion who enjoys the admirers as much as the winning. | celebrate
+m | Ranged | high | 2 | trick archer @ Circus | A world-famous archer who is happiest when everyone is looking at him. | celebrate
+m | Ranged | high | 3 | monster hunter @ Open road | A great monster hunter who is welcomed as a hero everywhere and never stays. | walk
+m | Magic | low | 1 | stage magician @ Theatre | A smooth man who does simple magic tricks and charms the audience. | work
+m | Magic | low | 2 | hypnotist @ Theatre | A man with a velvety voice who is a natural at hypnotism. | work
+m | Magic | low | 3 | fortune teller @ Market | A romantic fortune teller who promises everybody great love and believes it himself. | talk
+m | Magic | high | 1 | stage magician @ Theatre | A famous magician who makes each person feel the show is just for them. | work
+m | Magic | high | 2 | court wizard @ Castle | A powerful court wizard who is distracted by all the romance at court. | talk
+m | Magic | high | 3 | flying carpet weaver @ Caravan | A master carpet weaver who believes a flying carpet is made for two. | work
+m | Spirit | low | 1 | fortune teller @ Market | A charmer who listens to lonely people and gives them hope. | talk
+m | Spirit | low | 2 | pilgrim @ Open road | A man who goes on pilgrimage because he is sorry for the hearts he broke. | walk
+m | Spirit | low | 3 | curse breaker @ Town house | A heartbreaker who helps people with love curses, having earned a few himself. | work
+m | Spirit | high | 1 | pilgrim @ Open road | A revered pilgrim who learns to be alone and finds it hard. | walk
+m | Spirit | high | 2 | cult leader @ Old ruins | A charming man whose followers adore him, and who loves being adored. | talk
+m | Spirit | high | 3 | tea master @ Terraced hill | A renowned tea master who gives each guest his whole heart for an hour. | work
+m | Leadership | low | 1 | caravan leader @ Caravan | A charming man whose small caravan follows him gladly from town to town. | walk
+m | Leadership | low | 2 | theatre owner @ Theatre | A romantic man who runs a little theatre and puts on love stories. | work
+m | Leadership | low | 3 | harbour master @ Harbour | A man who used to leave and now watches others sail away. | idle
+m | Leadership | high | 1 | ship’s captain @ Ship | A famous captain who finds that the sea suits a man who cannot settle. | work
+m | Leadership | high | 2 | theatre owner @ Theatre | The owner of a great theatre who gets the best from actors by flattering them. | talk
+m | Leadership | high | 3 | lord @ Manor | A beloved lord whom everyone wants to marry, and who keeps putting it off. | leisure
+m | Negotiation | low | 1 | flower seller @ Market | A flirt who sells many flowers because he has a compliment for everyone. | talk
+m | Negotiation | low | 2 | matchmaker @ Town house | A man who is good at finding lasting love for everyone except himself. | talk
+m | Negotiation | low | 3 | barkeep @ Tavern | A warm barkeep who calls everyone "love" because he forgets their names. | talk
+m | Negotiation | high | 1 | envoy @ Castle | A brilliant envoy who charms foreign courts into keeping the peace. | talk
+m | Negotiation | high | 2 | caravan trader @ Caravan | A rich trader who can sell anything because he means every word he says. | work
+m | Negotiation | high | 3 | dressmaker to the rich @ Town house | A sought-after dressmaker who truly finds every customer beautiful. | talk
+m | Intimidation | low | 1 | masked avenger @ Town house | A masked man who frightens those who treat their sweethearts badly. | angry
+m | Intimidation | low | 2 | pirate @ Ship | A polite pirate who robs people so smoothly that he rarely has to fight. | talk
+m | Intimidation | low | 3 | auctioneer @ Market | A confident auctioneer who uses his voice to make people bid. | work
+m | Intimidation | high | 1 | pirate @ Ship | A dreaded pirate who fears nothing at sea except being tied down. | attack
+m | Intimidation | high | 2 | ship’s captain @ Ship | A strict captain who is all charm ashore and allows no nonsense aboard. | angry
+m | Intimidation | high | 3 | auctioneer @ Market | A famous auctioneer whom nobody dares to interrupt and everybody loves to hear. | work
+m | Roguery | low | 1 | thief @ Town house | A small-time thief who knows bedroom windows well from his love affairs. | walk
+m | Roguery | low | 2 | card dealer @ Tavern | A smooth card dealer who keeps losing players happy with his charm. | work
+m | Roguery | low | 3 | smuggler @ Harbour | A smuggler who is good at slipping away, as he always has been. | walk
+m | Roguery | high | 1 | thief @ Town house | A master thief who loves the chase more than what he steals. | work
+m | Roguery | high | 2 | spy @ Castle | A great spy who learns secrets through romance and falls in love every time. | talk
+m | Roguery | high | 3 | hypnotist @ Theatre | A star hypnotist who wonders if people like him without the tricks. | idle
+m | Lore | low | 1 | wanderer @ Open road | A wanderer who visits new towns and avoids the ones where husbands remember him. | walk
+m | Lore | low | 2 | letter writer @ Town house | A man who writes love letters for others and never answers his own. | work
+m | Lore | low | 3 | novelist @ Town house | A modest novelist who turns his old love affairs into romances. | work
+m | Lore | high | 1 | wanderer @ Open road | A well-travelled scholar who learns about each land from the people he loves there. | talk
+m | Lore | high | 2 | novelist @ Town house | A famous romance novelist who writes the happy endings he never stayed for. | work
+m | Lore | high | 3 | explorer @ Ship | A great explorer who falls in love with every new shore and then moves on. | walk
+m | Doctor | low | 1 | ship’s doctor @ Ship | A ship’s doctor who keeps the sailors’ spirits up with sweet words. | work
+m | Doctor | low | 2 | masseur @ Hot spring | A masseur whose gentle hands and calm voice help people relax. | work
+m | Doctor | low | 3 | doctor @ House of healing | A caring doctor whose patients keep falling in love with him. | work
+m | Doctor | high | 1 | royal physician @ Castle | A brilliant royal physician whose bedside manner makes the whole court feel ill. | work
+m | Doctor | high | 2 | masseur @ Hot spring | A renowned masseur who enjoys pampering people and being thanked for it. | work
+m | Doctor | high | 3 | rich idler @ Manor | A great doctor who gave up work to enjoy parties, wine and company. | leisure
+m | Alchemy | low | 1 | perfume maker @ Shop | A romantic man who makes perfumes that remind him of people he loved. | work
+m | Alchemy | low | 2 | brewer @ Tavern | A sociable brewer who likes drinking with his guests in the evening. | celebrate
+m | Alchemy | low | 3 | potion maker @ Laboratory | A potion maker who refuses to sell love potions because love should be real. | work
+m | Alchemy | high | 1 | perfume maker @ Shop | A world-famous perfume maker who creates a scent for each person alone. | work
+m | Alchemy | high | 2 | winemaker @ Terraced hill | A great winemaker who learns patience from his wine, though never from love. | work
+m | Alchemy | high | 3 | potion maker @ Laboratory | A master potion maker who seeks a cure for heartache, partly out of guilt. | work
+m | Athletics | low | 1 | sailor @ Ship | A sailor who is always happy to arrive and always happy to leave. | work
+m | Athletics | low | 2 | dancer @ Theatre | A charming dancer in a small theatre who treats every partner like his only one. | work
+m | Athletics | low | 3 | wanderer @ Open road | A man who walks from town to town because goodbyes come easier than staying. | walk
+m | Athletics | high | 1 | dancer @ Theatre | A celebrated dancer who worries about growing older and losing his looks. | work
+m | Athletics | high | 2 | surfer @ Fishing village | A superb surfer who enjoys the waves and the people watching from the beach. | leisure
+m | Athletics | high | 3 | wanderer @ Open road | A tireless traveller who has crossed the world and left admirers all over it. | walk
+m | Survival | low | 1 | wanderer @ Open road | A charming wanderer who can live outdoors but prefers a kind stranger’s house. | rest
+m | Survival | low | 2 | guide @ Caravan | A friendly guide who shows travellers the most romantic places on the way. | talk
+m | Survival | low | 3 | caravan leader @ Caravan | A caravan leader who picks his route by where he is still welcome. | walk
+m | Survival | high | 1 | ship’s captain @ Ship | A fearless captain who brings his crew safely through storms and stays calm. | work
+m | Survival | high | 2 | wanderer @ Open road | A man who can survive anywhere in the wild but gets lonely at night. | rest
+m | Survival | high | 3 | explorer @ Ship | A famous explorer who names his discoveries after the people he has loved. | celebrate
+m | Nature | low | 1 | flower seller @ Market | A flower seller who helps shy people choose flowers for their sweethearts. | talk
+m | Nature | low | 2 | fruit grower @ Terraced hill | A man of the world who is surprised to enjoy a quiet life growing fruit. | work
+m | Nature | low | 3 | gardener @ Manor | A flirtatious gardener who keeps a rose garden where couples like to meet. | work
+m | Nature | high | 1 | rare flower breeder @ Terraced hill | A famous flower breeder who gives his flowers the patience he never gave a lover. | work
+m | Nature | high | 2 | winemaker @ Terraced hill | A noted winemaker who loves his vines and stays with them year after year. | idle
+m | Nature | high | 3 | falconer @ Castle | A master falconer who loves a creature that is as free as he is. | work
+m | Animal Handling | low | 1 | riding teacher @ Ranch | A charming riding teacher whose students come back mostly because of him. | talk
+m | Animal Handling | low | 2 | coach driver @ Post station | A coach driver who likes meeting new passengers and never has to stay long. | talk
+m | Animal Handling | low | 3 | camel driver @ Caravan | A smooth talker who finds that camels do not care about his charm. | angry
+m | Animal Handling | high | 1 | riding teacher @ Ranch | A renowned riding teacher who wins a horse’s trust with soft words. | work
+m | Animal Handling | high | 2 | falconer @ Castle | A famous falconer who likes being admired by the court with a bird on his arm. | idle
+m | Animal Handling | high | 3 | beast tamer @ Circus | A star beast tamer who courts danger the way he courts people. | work
+m | Cooking | low | 1 | ship’s cook @ Ship | A ship’s cook who misses romantic dinners but looks after his crew. | work
+m | Cooking | low | 2 | barkeep @ Tavern | A barkeep who cooks simple suppers for couples and enjoys seeing them happy. | work
+m | Cooking | low | 3 | butler @ Manor | A smooth butler who must learn not to flirt with the guests. | idle
+m | Cooking | high | 1 | ship’s cook @ Ship | A brilliant ship’s cook who brings home recipes from every port he loved. | work
+m | Cooking | high | 2 | winemaker @ Terraced hill | A great winemaker who makes wine for lovers and likes to share it. | leisure
+m | Cooking | high | 3 | sweet maker @ Shop | A famous sweet maker whose chocolates are the gift everyone gives in love. | work
+m | Mining | low | 1 | treasure hunter @ Open road | A treasure hunter who gives away most of what he finds as presents. | walk
+m | Mining | low | 2 | gem hunter @ Mining town | A man who digs for gems because he likes giving people beautiful things. | work
+m | Mining | low | 3 | sculptor @ Art studio | A romantic sculptor who falls a little in love with everyone he carves. | work
+m | Mining | high | 1 | treasure hunter @ Open road | A famous treasure hunter who loses interest once the treasure is his. | walk
+m | Mining | high | 2 | gem cutter @ Shop | A master gem cutter who makes engagement stones and never needs one himself. | work
+m | Mining | high | 3 | sculptor @ Art studio | A great sculptor who remembers every face he loved but not the names. | work
+m | Smithing | low | 1 | goldsmith @ Workshop | A goldsmith who makes wedding rings and is nervous about wearing one. | work
+m | Smithing | low | 2 | tinker @ Open road | A travelling tinker who mends pots and charms people at every door. | talk
+m | Smithing | low | 3 | farrier @ Post station | A vain man who gets dirty shoeing horses and finds he does not mind. | work
+m | Smithing | high | 1 | goldsmith @ Workshop | A celebrated goldsmith who can tell what jewel will suit a person. | work
+m | Smithing | high | 2 | gem cutter @ Shop | A renowned gem cutter whose customers enjoy his compliments as much as his stones. | talk
+m | Smithing | high | 3 | royal swordsmith @ Castle | A royal swordsmith who makes elegant swords with the care of a lover. | work
+m | Crafting | low | 1 | shoemaker @ Workshop | A shoemaker who loves making dancing shoes and trying them out with customers. | celebrate
+m | Crafting | low | 2 | candle maker @ Workshop | A romantic candle maker who thinks everybody looks lovelier by candlelight. | work
+m | Crafting | low | 3 | boat builder @ Harbour | A restless man who builds boats and is often tempted to sail off in one. | work
+m | Crafting | high | 1 | instrument maker @ Workshop | A master instrument maker who builds fine guitars for playing under windows. | work
+m | Crafting | high | 2 | architect @ Town house | A famous architect who designs homes for families and has none himself. | work
+m | Crafting | high | 3 | clockmaker @ Workshop | A great clockmaker who is starting to feel how quickly the years pass. | work
+m | Tailoring | low | 1 | tailor @ Shop | A charming tailor who makes ordinary people feel handsome in their clothes. | work
+m | Tailoring | low | 2 | flying carpet weaver @ Caravan | A carpet weaver who enjoys taking pretty customers for a trial flight. | talk
+m | Tailoring | low | 3 | hat maker @ Shop | A hat maker who honestly tells every customer how lovely they look. | talk
+m | Tailoring | high | 1 | dressmaker to the rich @ Town house | A top dressmaker whom rich wives adore and their husbands do not trust. | work
+m | Tailoring | high | 2 | flying carpet weaver @ Caravan | A famous carpet weaver who loves being able to leave at any moment. | work
+m | Tailoring | high | 3 | costume maker @ Theatre | A great costume maker who loves helping actors look their best. | work
+m | Artistry | low | 1 | poet @ Art studio | A poet who writes the same love poem for many different people. | work
+m | Artistry | low | 2 | singer @ Tavern | A tavern singer with a velvety voice who sings love songs every night. | work
+m | Artistry | low | 3 | actor @ Theatre | An actor who plays the lover in every play and plays him well. | work
+m | Artistry | high | 1 | singer @ Theatre | A star singer whom thousands love, and who goes home alone. | rest
+m | Artistry | high | 2 | poet @ Art studio | A famous love poet who feels every line deeply while he is writing it. | work
+m | Artistry | high | 3 | court painter @ Art studio | A court painter who sees something beautiful in everyone who sits for him. | work
+w | Melee | low | 1 | pirate @ Ship | A bold woman who enjoys the pirate life and all its short romances. | celebrate
+w | Melee | low | 2 | caravan guard @ Caravan | A caravan guard who flirts by day and takes keeping people safe seriously. | idle
+w | Melee | low | 3 | masked avenger @ Town house | A heartbreaker who puts on a mask to stand up for the heartbroken. | attack
+w | Melee | high | 1 | masked avenger @ Town house | A legendary masked heroine who likes to be loved without giving her name. | walk
+w | Melee | high | 2 | arena champion @ Arena | An arena champion who fights beautifully and lives for the crowd’s love. | celebrate
+w | Melee | high | 3 | pirate @ Ship | A famous pirate whose captured enemies tend to fall for her. | talk
+w | Ranged | low | 1 | trick archer @ Circus | A circus archer who winks at the audience and never misses her target. | work
+w | Ranged | low | 2 | caravan guard @ Caravan | A woman who guards a caravan and makes a new sweetheart at every stop. | walk
+w | Ranged | low | 3 | falconer @ Castle | A charming falconer who takes castle guests hawking and enjoys their company. | talk
+w | Ranged | high | 1 | shooting champion @ Arena | A shooting champion who is very sure of herself and usually right. | work
+w | Ranged | high | 2 | monster hunter @ Open road | A famous monster hunter who finds monsters simpler than love. | attack
+w | Ranged | high | 3 | royal champion @ Castle | A royal champion who is proud to serve but struggles to stay in one place. | idle
+w | Magic | low | 1 | stage magician @ Theatre | A small-town magician who loves the moment when people gasp at her. | celebrate
+w | Magic | low | 2 | flying carpet weaver @ Caravan | A romantic woman who weaves carpets for couples who want to see the stars. | work
+w | Magic | low | 3 | fortune teller @ Circus | A fortune teller who tells people sweet things they need to hear. | talk
+w | Magic | high | 1 | stage magician @ Theatre | A great magician who is best known for disappearing, on stage and in love. | work
+w | Magic | high | 2 | court wizard @ Castle | A brilliant court wizard who uses grand magic to impress people she likes. | work
+w | Magic | high | 3 | flying carpet weaver @ Caravan | A master carpet weaver who travels the world and is never lonely for long. | walk
+w | Spirit | low | 1 | fortune teller @ Circus | A fortune teller who sees everyone’s future in love but avoids her own. | idle
+w | Spirit | low | 2 | pilgrim @ Open road | A woman who seeks peace on the road and still gets distracted by handsome pilgrims. | talk
+w | Spirit | low | 3 | curse breaker @ Town house | A gentle curse breaker who is kind to people hurt by love. | work
+w | Spirit | high | 1 | pilgrim @ Open road | A famous pilgrim who is looking for a love that lasts. | walk
+w | Spirit | high | 2 | cult leader @ Old ruins | A cult leader who preaches love and has more followers than she can remember. | talk
+w | Spirit | high | 3 | high priest @ Temple | A high priestess who loves everybody equally and is finally in the right job. | work
+w | Leadership | low | 1 | caravan leader @ Caravan | A confident caravan leader who keeps everybody cheerful with charm and praise. | talk
+w | Leadership | low | 2 | theatre owner @ Theatre | A theatre owner who is fond of her actors and sometimes too fond. | talk
+w | Leadership | low | 3 | rich idler @ Manor | A woman who gives lovely parties and leaves the work to others. | celebrate
+w | Leadership | high | 1 | ship’s captain @ Ship | A celebrated captain whose crew would follow her anywhere. | work
+w | Leadership | high | 2 | theatre owner @ Theatre | The owner of a famous theatre who loves opening nights more than anything. | celebrate
+w | Leadership | high | 3 | royal adviser @ Castle | A trusted royal adviser who understands people because she has loved so many. | talk
+w | Negotiation | low | 1 | matchmaker @ Town house | A matchmaker who believes in true love, even though she keeps running from it. | talk
+w | Negotiation | low | 2 | flower seller @ Market | A flower seller who used to receive bouquets and now enjoys selling them. | work
+w | Negotiation | low | 3 | rich idler @ Manor | A woman who lives comfortably on gifts from her many admirers. | rest
+w | Negotiation | high | 1 | shipowner @ Harbour | A rich shipowner who can charm anyone into a fair deal. | work
+w | Negotiation | high | 2 | envoy @ Castle | A great envoy who makes grand promises and must now learn to keep them. | talk
+w | Negotiation | high | 3 | caravan trader @ Caravan | A famous trader who has friends and old flames in every market. | walk
+w | Intimidation | low | 1 | pirate @ Ship | A pirate who smiles sweetly and is more dangerous than she looks. | attack
+w | Intimidation | low | 2 | masked avenger @ Town house | A masked woman who scares cheats and liars away from trusting people. | angry
+w | Intimidation | low | 3 | rich idler @ Manor | A proud woman who lives at ease and sends tiresome suitors away. | angry
+w | Intimidation | high | 1 | pirate @ Ship | A pirate queen who breaks hearts and ships and regrets only the hearts. | idle
+w | Intimidation | high | 2 | detective @ Town house | A top detective who gets confessions by being charming first and frightening second. | work
+w | Intimidation | high | 3 | ringmaster @ Circus | A famous ringmaster who holds the whole crowd with her voice. | work
+w | Roguery | low | 1 | gambler @ Tavern | A gambler who takes risks with money as easily as with her heart. | leisure
+w | Roguery | low | 2 | hypnotist @ Theatre | A hypnotist who calms people with her soft voice and enjoys their trust. | work
+w | Roguery | low | 3 | thief @ Town house | A charming thief who feels guilty when she likes the people she robs. | idle
+w | Roguery | high | 1 | spy @ Castle | A master spy who has many names and struggles to be known by anyone. | walk
+w | Roguery | high | 2 | thief @ Town house | A legendary jewel thief who steals for the thrill and loves the attention. | work
+w | Roguery | high | 3 | gambler @ Tavern | A famous gambler who wins because players watch her instead of their cards. | work
+w | Lore | low | 1 | novelist @ Town house | A novelist who writes about her lovers and hopes they do not recognise themselves. | work
+w | Lore | low | 2 | letter writer @ Town house | A letter writer who finds the right words for people too shy to say them. | work
+w | Lore | low | 3 | language teacher @ Town house | A language teacher who learned her languages from sweethearts abroad. | talk
+w | Lore | high | 1 | wanderer @ Open road | A learned traveller who collects love stories from all over the world. | walk
+w | Lore | high | 2 | novelist @ Town house | A bestselling novelist who is surprised that being alone to write suits her. | work
+w | Lore | high | 3 | lawyer @ Town hall | A famous divorce lawyer who knows very well how love goes wrong. | talk
+w | Doctor | low | 1 | ship’s doctor @ Ship | A ship’s doctor whom sailors visit for small scratches just to see her. | work
+w | Doctor | low | 2 | masseur @ Hot spring | A masseuse who listens to people’s love troubles while she works. | work
+w | Doctor | low | 3 | apothecary @ Shop | A friendly apothecary who gives good medicine and too much advice about love. | talk
+w | Doctor | high | 1 | royal physician @ Castle | A royal physician who is calm and serious when somebody is really ill. | work
+w | Doctor | high | 2 | masseur @ Hot spring | A famous masseuse who enjoys the comfort of the hot spring herself. | rest
+w | Doctor | high | 3 | doctor @ House of healing | A great doctor who finds that patients need her to stay, and stays. | work
+w | Alchemy | low | 1 | perfume maker @ Shop | A perfume maker who loves helping people feel attractive. | work
+w | Alchemy | low | 2 | brewer @ Tavern | A charming brewer whose regulars are all a little in love with her. | talk
+w | Alchemy | low | 3 | potion maker @ Laboratory | A potion maker who sells beauty potions and uses plenty of them herself. | work
+w | Alchemy | high | 1 | perfume maker @ Shop | A celebrated perfume maker who wants to be remembered after she leaves a room. | work
+w | Alchemy | high | 2 | winemaker @ Terraced hill | A great winemaker who loves long evenings with good wine and good company. | leisure
+w | Alchemy | high | 3 | potion maker @ Laboratory | A master potion maker who wants to stay young and beautiful forever. | work
+w | Athletics | low | 1 | sailor @ Ship | A sailor who writes warm letters at sea and forgets them once ashore. | rest
+w | Athletics | low | 2 | dancer @ Theatre | A dancer who enjoys flirting with the front row every evening. | work
+w | Athletics | low | 3 | artist’s model @ Art studio | A vain woman who loves being looked at and finally gets paid for it. | idle
+w | Athletics | high | 1 | dancer @ Theatre | A world-famous dancer who gives her whole heart to every dance. | work
+w | Athletics | high | 2 | acrobat @ Circus | A star acrobat who trusts her partner in the air but not in love. | work
+w | Athletics | high | 3 | wanderer @ Open road | A great traveller who can outrun anyone, including angry wives and husbands. | walk
+w | Survival | low | 1 | wanderer @ Open road | A wanderer who loves her freedom and pays for it with some lonely evenings. | rest
+w | Survival | low | 2 | ferryman @ Fishing village | A ferrywoman who flirts with her passengers until they reach the other side. | talk
+w | Survival | low | 3 | treasure hunter @ Open road | A treasure hunter who enjoys the adventure and a new travelling companion each time. | walk
+w | Survival | high | 1 | wanderer @ Open road | A seasoned wanderer who begins to dream of a home of her own. | idle
+w | Survival | high | 2 | treasure hunter @ Open road | A famous treasure hunter who charms others into showing her their maps. | talk
+w | Survival | high | 3 | ship’s captain @ Ship | A great captain who says the sea is the only one she never left. | work
+w | Nature | low | 1 | flower seller @ Market | A flower seller who believes there is a right flower for every person. | work
+w | Nature | low | 2 | date grower @ Nomad camp | A romantic woman who came for a sweetheart and stayed for the desert nights. | leisure
+w | Nature | low | 3 | tea grower @ Terraced hill | A tea grower who finds country life peaceful but misses being admired. | work
+w | Nature | high | 1 | rare flower breeder @ Terraced hill | A famous flower breeder who names her new roses after old lovers. | work
+w | Nature | high | 2 | winemaker @ Terraced hill | A renowned winemaker who is proud of finally letting something grow slowly. | work
+w | Nature | high | 3 | potion maker @ Swamp hut | A famous potion maker who hides in a swamp from too many admirers. | work
+w | Animal Handling | low | 1 | camel driver @ Caravan | A camel driver who sweet-talks her stubborn camels across the desert. | talk
+w | Animal Handling | low | 2 | falconer @ Castle | A falconer who envies her bird a little because it always comes back. | work
+w | Animal Handling | low | 3 | riding teacher @ Ranch | A riding teacher who loves long rides at sunset in good company. | leisure
+w | Animal Handling | high | 1 | snake charmer @ Circus | A famous snake charmer who has always been able to charm anyone. | work
+w | Animal Handling | high | 2 | riding teacher @ Ranch | A top riding teacher who gives nervous riders confidence in themselves. | work
+w | Animal Handling | high | 3 | falconer @ Castle | A great falconer who learns from her birds that trust takes time. | work
+w | Cooking | low | 1 | ship’s cook @ Ship | A ship’s cook who wins hearts with plain food and kind words. | work
+w | Cooking | low | 2 | innkeeper @ Tavern | An innkeeper who welcomes every guest like a long-lost love. | talk
+w | Cooking | low | 3 | sweet maker @ Shop | A sweet maker who is happy making little gifts for sweethearts. | work
+w | Cooking | high | 1 | winemaker @ Terraced hill | A famous winemaker who enjoys charming her guests at tastings. | talk
+w | Cooking | high | 2 | sweet maker @ Shop | A master sweet maker who believes that a good dessert is like falling in love. | work
+w | Cooking | high | 3 | ship’s cook @ Ship | A brilliant ship’s cook whom many palaces want but who will not stay ashore. | work
+w | Mining | low | 1 | treasure hunter @ Open road | A treasure hunter who dreams of jewels and looks wonderful wearing them. | walk
+w | Mining | low | 2 | gem hunter @ Mining town | An elegant woman who does dirty work for gems and is popular with the miners. | work
+w | Mining | low | 3 | sculptor @ Art studio | A sculptor who starts many portraits with passion and finishes only a few. | work
+w | Mining | high | 1 | treasure hunter @ Open road | A legendary treasure hunter who is always certain the next find is the one. | celebrate
+w | Mining | high | 2 | sculptor @ Art studio | A renowned sculptor who carves lovers in stone because stone lasts. | work
+w | Mining | high | 3 | gem cutter @ Shop | A great gem cutter who takes her time and makes every stone shine. | work
+w | Smithing | low | 1 | goldsmith @ Workshop | A goldsmith who makes love tokens and likes hearing who they are for. | talk
+w | Smithing | low | 2 | tinker @ Open road | A travelling tinker who mends things easily but leaves broken hearts behind. | walk
+w | Smithing | low | 3 | enchanter @ Workshop | An enchanter who makes small charms that give shy people courage in love. | work
+w | Smithing | high | 1 | gem cutter @ Shop | A famous gem cutter who sells to the rich and flatters them sincerely. | talk
+w | Smithing | high | 2 | goldsmith @ Workshop | A master goldsmith whose rings are for promises she is afraid to make. | work
+w | Smithing | high | 3 | enchanter @ Workshop | A great enchanter who puts real feeling into everything she makes. | work
+w | Crafting | low | 1 | candle maker @ Workshop | A candle maker who enjoys quiet evenings after years of wild romance. | rest
+w | Crafting | low | 2 | shoemaker @ Workshop | A shoemaker who forgets her customers’ names but remembers their feet. | work
+w | Crafting | low | 3 | glassblower @ Workshop | A glassblower who loves delicate things and is learning to be careful with them. | work
+w | Crafting | high | 1 | instrument maker @ Workshop | A master instrument maker who tests each instrument with a love song. | leisure
+w | Crafting | high | 2 | architect @ Town house | A great architect who is famous for her beautiful balconies and gardens. | work
+w | Crafting | high | 3 | stonemason @ Workshop | A renowned stonemason who wants to leave something behind that lasts. | work
+w | Tailoring | low | 1 | tailor @ Shop | A tailor who makes wedding clothes and cries happily at every wedding. | work
+w | Tailoring | low | 2 | flying carpet weaver @ Caravan | A carpet weaver who likes working on the move and meeting new people. | work
+w | Tailoring | low | 3 | hat maker @ Shop | A stylish hat maker who is her own best advertisement. | walk
+w | Tailoring | high | 1 | court tailor @ Castle | A court tailor who hears all the love secrets of the court. | work
+w | Tailoring | high | 2 | flying carpet weaver @ Caravan | A famous carpet weaver who visits her old loves by air but never for long. | idle
+w | Tailoring | high | 3 | costume maker @ Theatre | A great costume maker who loves romance on stage and behind it. | work
+w | Artistry | low | 1 | actor @ Theatre | An actress who falls in love with her stage partner in every play. | work
+w | Artistry | low | 2 | poet @ Art studio | A poet who sells love poems and means each one when she writes it. | work
+w | Artistry | low | 3 | dancer @ Theatre | A dancer who is happy with small shows, warm applause and a few admirers. | celebrate
+w | Artistry | high | 1 | opera singer @ Theatre | A great opera singer who moves everyone to tears with songs of lost love. | work
+w | Artistry | high | 2 | poet @ Art studio | A celebrated poet who writes best about the one person she truly misses. | idle
+w | Artistry | high | 3 | actor @ Theatre | A famous actress who no longer knows when she is acting in love. | talk

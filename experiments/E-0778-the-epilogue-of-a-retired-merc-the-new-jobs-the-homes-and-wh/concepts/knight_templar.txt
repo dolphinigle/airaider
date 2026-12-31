@@ -1,0 +1,252 @@
+m | Melee | low | 1 | executioner @ Prison | A stern man who weeps for the condemned and does his duty anyway. | idle
+m | Melee | low | 2 | masked avenger @ Town house | A man who goes out at night to punish the small wrongs of his town. | attack
+m | Melee | low | 3 | monster hunter @ Village | A stern man who keeps one small village safe from monsters. | attack
+m | Melee | high | 1 | executioner @ Prison | A famous executioner who is sure that every sentence he carries out is right. | work
+m | Melee | high | 2 | masked avenger @ Town house | A masked fighter whom every criminal in the great city fears. | attack
+m | Melee | high | 3 | captain of the guard @ Castle | A strict captain who expects his guards to be good men first. | talk
+m | Ranged | low | 1 | monster hunter @ Village | A patient hunter who shoots monsters and feels a little sorry for them. | work
+m | Ranged | low | 2 | night watchman @ Town hall | A watchful man who likes the town best when it is quiet and behaving. | walk
+m | Ranged | low | 3 | forest warden @ Sacred grove | A stern warden who lets nobody break even a branch in the holy forest. | angry
+m | Ranged | high | 1 | captain of the guard @ Castle | A great marksman who guards the castle and trusts nobody inside it completely. | idle
+m | Ranged | high | 2 | monster hunter @ Open road | A famous hunter who travels wherever there is evil left to stop. | walk
+m | Ranged | high | 3 | royal champion @ Castle | A royal champion who fights only when he believes the cause is just. | attack
+m | Magic | low | 1 | curse breaker @ Graveyard | A serious man who makes unclean graves clean again. | work
+m | Magic | low | 2 | furnace mage @ Workshop | A quiet man who likes how fire burns everything clean. | work
+m | Magic | low | 3 | village wizard @ Village | A village wizard who helps people, but tells them off first. | angry
+m | Magic | high | 1 | curse breaker @ Graveyard | A master curse breaker who can cleanse what everyone else has given up on. | work
+m | Magic | high | 2 | court wizard @ Castle | A powerful court wizard who watches the nobles for any sign of wickedness. | idle
+m | Magic | high | 3 | magic teacher @ Wizard’s tower | A great teacher who cares more about good students than clever ones. | talk
+m | Spirit | low | 1 | exorcist @ Graveyard | A calm exorcist who drives out evil spirits and prays for them afterwards. | work
+m | Spirit | low | 2 | priest @ Temple | A stern priest who listens to confessions and gives heavy penances. | talk
+m | Spirit | low | 3 | pilgrim @ Open road | A pilgrim who walks from temple to temple, praying for those he punished. | walk
+m | Spirit | high | 1 | exorcist @ Graveyard | The exorcist people send for when an evil spirit frightens all the others. | work
+m | Spirit | high | 2 | high priest @ Temple | A high priest who holds the whole temple to very strict rules. | talk
+m | Spirit | high | 3 | cult leader @ Old ruins | A leader whose many followers have left the world to live without sin. | talk
+m | Leadership | low | 1 | sheriff @ Town hall | A small-town sheriff who treats every little offence as a serious crime. | angry
+m | Leadership | low | 2 | night watch sergeant @ Town hall | A steady sergeant who is proud of how safe his streets are. | walk
+m | Leadership | low | 3 | drill sergeant @ Castle | A drill sergeant who wants his recruits to be decent as well as strong. | work
+m | Leadership | high | 1 | judge @ Town hall | A famous judge who never doubts his verdict, but grieves over it. | idle
+m | Leadership | high | 2 | prison warden @ Prison | A warden who runs a great prison and hopes the prisoners will become good. | walk
+m | Leadership | high | 3 | governor @ Castle | A governor whose land is safe and orderly, and a little afraid of him. | work
+m | Negotiation | low | 1 | tax collector @ Town hall | An honest tax collector who thinks cheating on taxes is a sin. | angry
+m | Negotiation | low | 2 | lawyer @ Town hall | A lawyer who only takes clients he believes are innocent. | talk
+m | Negotiation | low | 3 | toll collector @ Post station | A toll collector who makes everyone pay the same, rich or poor. | idle
+m | Negotiation | high | 1 | lawyer @ Town hall | A great prosecutor who has never let a guilty person go free. | work
+m | Negotiation | high | 2 | tax collector @ Town hall | A feared tax collector who makes the richest people pay what they owe. | talk
+m | Negotiation | high | 3 | royal adviser @ Castle | A royal adviser who tells the king plainly what is right and wrong. | talk
+m | Intimidation | low | 1 | executioner @ Prison | A grave executioner who sits with the condemned so they are not alone. | idle
+m | Intimidation | low | 2 | sheriff @ Town hall | A sheriff who keeps the peace mostly by looking at people sternly. | idle
+m | Intimidation | low | 3 | masked avenger @ Town house | A masked man who frightens petty thieves into living honestly. | attack
+m | Intimidation | high | 1 | judge @ Town hall | A judge so stern that people confess before he has asked anything. | talk
+m | Intimidation | high | 2 | executioner @ Prison | A well-known executioner who is lonely because everyone is afraid of him. | rest
+m | Intimidation | high | 3 | masked avenger @ Town house | An avenger so feared that the city’s criminals are moving away. | idle
+m | Roguery | low | 1 | masked avenger @ Town house | A man who breaks into houses to punish people the law cannot touch. | attack
+m | Roguery | low | 2 | detective @ Town house | A detective who takes even the smallest theft very seriously. | walk
+m | Roguery | low | 3 | rat catcher @ Harbour | A serious man who is glad to keep the harbour clean of rats. | work
+m | Roguery | high | 1 | masked avenger @ Town house | A master of the shadows who hunts the most powerful criminals in the land. | attack
+m | Roguery | high | 2 | detective @ Town house | A brilliant detective who feels sorry for the culprits he catches. | talk
+m | Roguery | high | 3 | spy @ Castle | A master spy who hates lying, but does it for the greater good. | walk
+m | Lore | low | 1 | lawyer @ Town hall | A lawyer who knows every small law and wants all of them obeyed. | work
+m | Lore | low | 2 | detective @ Town house | A patient detective who cannot rest while a crime is unsolved. | work
+m | Lore | low | 3 | town clerk @ Town hall | A strict town clerk who likes his records clean and correct. | work
+m | Lore | high | 1 | judge @ Town hall | A learned judge whose rulings are studied by judges everywhere. | work
+m | Lore | high | 2 | detective @ Town house | A famous detective who has begun to look into his own old cases. | rest
+m | Lore | high | 3 | historian @ Library | A great historian who divides everyone in the past into good and evil. | work
+m | Doctor | low | 1 | doctor @ House of healing | A stern doctor who scolds his patients for their bad habits. | angry
+m | Doctor | low | 2 | bath keeper @ Hot spring | A quiet man who enjoys seeing people leave his baths clean. | idle
+m | Doctor | low | 3 | village healer @ Village | A village healer who treats everybody, even those he thinks are wicked. | work
+m | Doctor | high | 1 | hospital head @ House of healing | A strict hospital head who allows no dirt and no carelessness. | walk
+m | Doctor | high | 2 | doctor @ House of healing | A famous doctor who fights disease the way he once fought evil. | work
+m | Doctor | high | 3 | surgeon @ House of healing | A great surgeon who hates causing pain, but knows when he must. | work
+m | Alchemy | low | 1 | candle maker @ Temple | A quiet man who finds peace in making candles for the temple. | work
+m | Alchemy | low | 2 | food taster @ Castle | A brave food taster who is always on the watch for poisoners. | idle
+m | Alchemy | low | 3 | apothecary @ House of healing | An honest apothecary who believes good medicine should taste bitter. | work
+m | Alchemy | high | 1 | apothecary @ House of healing | A master apothecary who works hard to rid the land of a sickness. | work
+m | Alchemy | high | 2 | brewer @ Temple | A master brewer whose beer is famous, though he disapproves of drunkenness. | work
+m | Alchemy | high | 3 | alchemist @ Laboratory | A great alchemist who spends his days making impure things pure. | work
+m | Athletics | low | 1 | bell ringer @ Temple | A dutiful bell ringer who has no patience for people who come late. | work
+m | Athletics | low | 2 | gravekeeper @ Graveyard | A gentle gravekeeper who looks after the graves of criminals as well. | walk
+m | Athletics | low | 3 | dock foreman @ Harbour | A strict foreman who allows no stealing and no swearing on his dock. | angry
+m | Athletics | high | 1 | wrestling coach @ Fighting school | A top wrestling coach who would rather lose than see his wrestlers cheat. | talk
+m | Athletics | high | 2 | mountain rescuer @ Mountain hut | A famous rescuer who is happy to save people instead of judging them. | walk
+m | Athletics | high | 3 | wanderer @ Open road | A tireless wanderer who puts wrongs right wherever he goes. | walk
+m | Survival | low | 1 | monster hunter @ Village | A tough hunter who feels simple work against monsters suits him well. | rest
+m | Survival | low | 2 | beacon keeper @ Mountain hut | A lonely man who keeps the beacon lit and watches for evil. | idle
+m | Survival | low | 3 | rat catcher @ Town house | A thorough rat catcher who will not leave until the last rat is gone. | work
+m | Survival | high | 1 | monster hunter @ Open road | A legendary hunter who follows a monster for as long as it takes. | walk
+m | Survival | high | 2 | ship’s captain @ Ship | A famous captain with strict rules and the best-behaved crew at sea. | angry
+m | Survival | high | 3 | hermit @ Mountain hut | A hermit who left the sinful world and now has only himself to judge. | rest
+m | Nature | low | 1 | forest warden @ Sacred grove | A forest warden who finds the trees easier to forgive than people. | rest
+m | Nature | low | 2 | farm overseer @ Farm | A fair but hard overseer who cannot stand laziness. | angry
+m | Nature | low | 3 | gardener @ Castle | A tidy gardener who pulls out every weed, however small. | work
+m | Nature | high | 1 | druid @ Sacred grove | A great druid who protects the holy grove from everything unclean. | attack
+m | Nature | high | 2 | royal huntsman @ Castle | A royal huntsman who is harsh with poachers and respectful to the animals. | walk
+m | Nature | high | 3 | gardener @ Castle | A master gardener who has found the peace he always wanted. | leisure
+m | Animal Handling | low | 1 | shepherd @ Ranch | A quiet shepherd who likes sheep because there is no evil in them. | idle
+m | Animal Handling | low | 2 | dog trainer @ Beast yard | A firm dog trainer who is softer with dogs than with people. | work
+m | Animal Handling | low | 3 | falconer @ Castle | A calm falconer who admires how sure of themselves his birds are. | work
+m | Animal Handling | high | 1 | dog trainer @ Beast yard | A renowned trainer whose dogs help the law catch criminals everywhere. | work
+m | Animal Handling | high | 2 | griffin keeper @ Beast yard | A master griffin keeper who respects these proud and noble animals. | work
+m | Animal Handling | high | 3 | stable master @ Castle | The king’s stable master, who punishes anyone who is cruel to a horse. | angry
+m | Cooking | low | 1 | prison cook @ Prison | A prison cook who believes even the guilty deserve a proper meal. | work
+m | Cooking | low | 2 | brewer @ Temple | A temple brewer who makes honest beer and never waters it down. | work
+m | Cooking | low | 3 | food taster @ Castle | A suspicious man who cannot enjoy good food because it might be poisoned. | idle
+m | Cooking | high | 1 | brewer @ Temple | A famous brewer who has learned that a little pleasure is no sin. | celebrate
+m | Cooking | high | 2 | palace cook @ Castle | A great palace cook who runs the cleanest and strictest kitchen in the land. | angry
+m | Cooking | high | 3 | winemaker @ Temple | A master winemaker who treats making holy wine as a sacred duty. | work
+m | Mining | low | 1 | mine foreman @ Mining town | A strict foreman who punishes carelessness because he fears losing his miners. | angry
+m | Mining | low | 2 | stonemason @ Graveyard | A stonemason who carves gravestones for good and bad people with equal care. | work
+m | Mining | low | 3 | builder @ Village | A careful builder who thinks a crooked wall is almost a lie. | work
+m | Mining | high | 1 | mine foreman @ Mining town | A respected foreman whose great mine has no thieves and few accidents. | talk
+m | Mining | high | 2 | stonemason @ Graveyard | A master stonemason who makes beautiful tombs and thinks about those he killed. | idle
+m | Mining | high | 3 | mine owner @ Mining town | A rich mine owner who pays fairly and expects his workers to live decently. | walk
+m | Smithing | low | 1 | weaponsmith @ Castle | A weaponsmith who wants to be sure his swords go to good people. | talk
+m | Smithing | low | 2 | locksmith @ Workshop | An honest locksmith who is glad to make life hard for thieves. | work
+m | Smithing | low | 3 | furnace mage @ Workshop | A furnace mage who likes burning the bad out of the metal. | work
+m | Smithing | high | 1 | weaponsmith @ Castle | A master weaponsmith who worries about what his blades are used for. | rest
+m | Smithing | high | 2 | bell founder @ Workshop | A famous bell founder who hopes his bells call people to be good. | work
+m | Smithing | high | 3 | enchanter @ Workshop | A great enchanter who makes holy weapons for fighting evil. | work
+m | Crafting | low | 1 | candle maker @ Temple | A former fighter who likes bringing light to dark places. | work
+m | Crafting | low | 2 | stonemason @ Graveyard | A stern stonemason who will not carve a lie on a gravestone. | work
+m | Crafting | low | 3 | coffin maker @ Graveyard | A sorrowful coffin maker who believes everyone deserves a decent burial. | work
+m | Crafting | high | 1 | stonemason @ Workshop | A master stonemason who builds great temples and accepts no faults in them. | work
+m | Crafting | high | 2 | golem maker @ Wizard’s tower | A great golem maker who loves that his golems never do wrong. | work
+m | Crafting | high | 3 | clockmaker @ Workshop | A famous clockmaker who loves things that are exactly right. | work
+m | Tailoring | low | 1 | housekeeper @ Manor | A strict housekeeper who keeps the house spotless and the servants honest. | talk
+m | Tailoring | low | 2 | flag and sail maker @ Harbour | A quiet sail maker who takes pride in sails that sailors can trust. | work
+m | Tailoring | low | 3 | weaver @ Workshop | A calm weaver who undoes his work whenever he finds a mistake. | work
+m | Tailoring | high | 1 | tapestry weaver @ Castle | A master weaver whose tapestries show good people defeating evil. | work
+m | Tailoring | high | 2 | court tailor @ Castle | A celebrated court tailor who disapproves of the vain nobles he dresses. | angry
+m | Tailoring | high | 3 | flag and sail maker @ Harbour | A renowned flag maker who sews only for causes he believes in. | work
+m | Artistry | low | 1 | sculptor @ Art studio | A serious sculptor who makes statues of saints for small temples. | work
+m | Artistry | low | 2 | painter @ Art studio | A painter who makes stern pictures to warn people against doing wrong. | work
+m | Artistry | low | 3 | novelist @ Town house | A novelist whose wicked characters are always punished in the end. | work
+m | Artistry | high | 1 | sculptor @ Art studio | A great sculptor who is moved to tears by his own statues. | idle
+m | Artistry | high | 2 | painter @ Art studio | A famous painter who paints the faces of the people he once punished. | work
+m | Artistry | high | 3 | goldsmith @ Workshop | A master goldsmith who works only with the purest gold. | work
+w | Melee | low | 1 | executioner @ Prison | A firm woman who does a sad job because someone must. | idle
+w | Melee | low | 2 | masked avenger @ Town house | A masked woman who protects her neighbours and scolds them too. | angry
+w | Melee | low | 3 | gatekeeper @ Castle | A stern gatekeeper who decides who is good enough to come in. | talk
+w | Melee | high | 1 | masked avenger @ Town house | A legendary avenger who believes the city needs her every single night. | attack
+w | Melee | high | 2 | executioner @ Prison | A renowned executioner who takes great care that nobody suffers. | work
+w | Melee | high | 3 | monster hunter @ Open road | A famous monster hunter who believes she can rid the world of evil. | attack
+w | Ranged | low | 1 | forest warden @ Sacred grove | A quiet warden who loves the grove because it is still pure. | walk
+w | Ranged | low | 2 | monster hunter @ Village | A steady hunter who is glad when the villagers sleep without fear. | work
+w | Ranged | low | 3 | gatekeeper @ Castle | A watchful gatekeeper who makes no exceptions, not even for her friends. | idle
+w | Ranged | high | 1 | captain of the guard @ Castle | A captain who has driven all bribery out of the castle guard. | walk
+w | Ranged | high | 2 | monster hunter @ Open road | A renowned hunter who never misses and never shows mercy. | attack
+w | Ranged | high | 3 | archery teacher @ Fighting school | A great archery teacher who first teaches her students when not to shoot. | talk
+w | Magic | low | 1 | curse breaker @ Graveyard | A serious woman who gives cursed souls their rest at last. | work
+w | Magic | low | 2 | enchanter @ Workshop | A careful enchanter who makes simple charms to keep evil out of homes. | work
+w | Magic | low | 3 | village wizard @ Village | A village wizard who uses magic to settle quarrels and punish liars. | talk
+w | Magic | high | 1 | curse breaker @ Graveyard | A master curse breaker who also hunts down those who cast the curses. | attack
+w | Magic | high | 2 | archmage @ Wizard’s tower | A mighty archmage who decides which magic is clean and which is forbidden. | talk
+w | Magic | high | 3 | court wizard @ Castle | A court wizard who protects the queen from dark magic. | work
+w | Spirit | low | 1 | exorcist @ Graveyard | A firm exorcist who gives every ghost one chance to leave in peace. | talk
+w | Spirit | low | 2 | priest @ Temple | A strict priest who remembers everyone’s sins and forgives them slowly. | idle
+w | Spirit | low | 3 | curse breaker @ Town house | A curse breaker who cleans people’s homes of old evil. | work
+w | Spirit | high | 1 | exorcist @ Graveyard | A celebrated exorcist who is not afraid of any demon. | work
+w | Spirit | high | 2 | high priest @ Temple | A high priest who weeps over sinners and still sends them away. | idle
+w | Spirit | high | 3 | abbot @ Temple | The head of a famous temple with hard rules and a peaceful life. | walk
+w | Leadership | low | 1 | sheriff @ Town hall | A fair sheriff whose small town has almost no crime left to punish. | idle
+w | Leadership | low | 2 | harbour master @ Harbour | A strict harbour master who searches every boat for smuggled goods. | walk
+w | Leadership | low | 3 | night watch sergeant @ Town hall | A sergeant who sends every drunk home with a stern lecture. | angry
+w | Leadership | high | 1 | judge @ Town hall | A great judge who is just as strict with the rich and powerful. | talk
+w | Leadership | high | 2 | captain of the guard @ Castle | A respected captain who loves her guards, but would arrest any of them. | work
+w | Leadership | high | 3 | prison warden @ Prison | A warden who is strict with her prisoners and never lets anyone abuse them. | talk
+w | Negotiation | low | 1 | lawyer @ Town hall | A lawyer who defends poor people when they have been wronged. | work
+w | Negotiation | low | 2 | tax collector @ Town hall | A tax collector who is sorry for poor people, but takes the money. | idle
+w | Negotiation | low | 3 | harbour master @ Harbour | An honest harbour master who cannot be bribed by anyone. | talk
+w | Negotiation | high | 1 | lawyer @ Town hall | A famous lawyer who struggles when the law and her conscience disagree. | rest
+w | Negotiation | high | 2 | tax collector @ Town hall | The kingdom’s chief tax collector, who has made the taxes honest. | work
+w | Negotiation | high | 3 | harbour master @ Harbour | The master of a great harbour, where cheating merchants are no longer welcome. | angry
+w | Intimidation | low | 1 | executioner @ Prison | A stern executioner who wishes people would be good so she could stop. | rest
+w | Intimidation | low | 2 | sheriff @ Town hall | A sheriff who is respected by her town, but seldom invited to supper. | walk
+w | Intimidation | low | 3 | detective @ Town house | A detective who gets the truth by asking one quiet question. | talk
+w | Intimidation | high | 1 | judge @ Town hall | A feared judge who believes hard punishments keep good people safe. | angry
+w | Intimidation | high | 2 | executioner @ Prison | A feared executioner who remembers every person she has put to death. | idle
+w | Intimidation | high | 3 | cult leader @ Old ruins | A cult leader who sends away anyone who is not good enough. | angry
+w | Roguery | low | 1 | masked avenger @ Town house | A secret avenger who makes local cheats give back what they took. | walk
+w | Roguery | low | 2 | detective @ Town house | A detective who sees guilt everywhere, and is often right. | idle
+w | Roguery | low | 3 | rat catcher @ Town house | A rat catcher who likes leaving a house cleaner than she found it. | work
+w | Roguery | high | 1 | masked avenger @ Town house | A famous avenger who breaks the law every night and feels no guilt. | attack
+w | Roguery | high | 2 | detective @ Town house | A great detective who never gives up on a crime, however old. | work
+w | Roguery | high | 3 | spy @ Castle | A skilled spy who finds traitors, even among people she likes. | idle
+w | Lore | low | 1 | lawyer @ Town hall | A small-town lawyer who tells her own clients when they are wrong. | talk
+w | Lore | low | 2 | detective @ Town house | A careful detective who is learning to check the facts before she judges. | work
+w | Lore | low | 3 | librarian @ Library | A stern librarian who takes late books and noise very seriously. | angry
+w | Lore | high | 1 | judge @ Town hall | A wise judge who has slowly learned that not every case is simple. | rest
+w | Lore | high | 2 | detective @ Town house | A renowned detective who solves murders so that the dead get justice. | walk
+w | Lore | high | 3 | librarian @ Library | The head of a great library, who keeps dangerous books locked away. | idle
+w | Doctor | low | 1 | nurse @ House of healing | A firm nurse who is kinder to her patients than she sounds. | work
+w | Doctor | low | 2 | bath keeper @ Hot spring | A bath keeper with many rules, whose baths are very clean and quiet. | talk
+w | Doctor | low | 3 | village healer @ Village | A village healer who is happy to end pain instead of causing it. | work
+w | Doctor | high | 1 | hospital head @ House of healing | A hospital head who makes sure poor people are treated like everyone else. | talk
+w | Doctor | high | 2 | apothecary @ House of healing | A famous apothecary who drives dishonest medicine sellers out of business. | angry
+w | Doctor | high | 3 | village healer @ Village | A great healer who chose a small village because it needed her. | walk
+w | Alchemy | low | 1 | candle maker @ Temple | A candle maker who lights one for each person she has punished. | idle
+w | Alchemy | low | 2 | apothecary @ House of healing | A strict apothecary who measures everything exactly and trusts no shortcuts. | work
+w | Alchemy | low | 3 | food taster @ Castle | A food taster who gladly risks her life to protect a good ruler. | idle
+w | Alchemy | high | 1 | winemaker @ Temple | A master winemaker who makes the purest wine and hardly drinks any. | work
+w | Alchemy | high | 2 | apothecary @ House of healing | A great apothecary who makes cures for the most terrible poisons. | work
+w | Alchemy | high | 3 | alchemist @ Laboratory | A famous alchemist who is looking for a way to remove evil from people. | work
+w | Athletics | low | 1 | bell ringer @ Temple | A strong woman who enjoys the simple duty of ringing the bells. | work
+w | Athletics | low | 2 | gravekeeper @ Graveyard | A gravekeeper who likes the quiet, because the dead do no more wrong. | rest
+w | Athletics | low | 3 | wanderer @ Open road | A wanderer who is looking for a town where everyone is good. | walk
+w | Athletics | high | 1 | wrestling coach @ Fighting school | A famous coach who is hard on her wrestlers and proud of them. | angry
+w | Athletics | high | 2 | wrestling champion @ Arena | A wrestling champion who fights fairly and despises those who do not. | celebrate
+w | Athletics | high | 3 | mountain rescuer @ Mountain hut | A great rescuer who saves careless travellers and then lectures them. | talk
+w | Survival | low | 1 | monster hunter @ Open road | A travelling hunter who helps villages that cannot pay her much. | walk
+w | Survival | low | 2 | lighthouse keeper @ Harbour | A lighthouse keeper who is content to guide everyone home, good or bad. | idle
+w | Survival | low | 3 | rat catcher @ Town house | A rat catcher who treats a dull job as a serious duty. | walk
+w | Survival | high | 1 | monster hunter @ Village | A famous hunter who has settled in the village she once saved. | rest
+w | Survival | high | 2 | royal huntsman @ Castle | A royal huntsman who allows no cruelty and no waste on a hunt. | work
+w | Survival | high | 3 | wanderer @ Open road | A legendary wanderer who cannot settle while there is evil in the world. | walk
+w | Nature | low | 1 | forest warden @ Sacred grove | A forest warden who chases out woodcutters without any pity. | attack
+w | Nature | low | 2 | gardener @ Castle | A gardener who likes work where only the weeds are punished. | work
+w | Nature | low | 3 | farm overseer @ Farm | A strict overseer who makes sure the farm workers get their fair share. | talk
+w | Nature | high | 1 | druid @ Sacred grove | A great druid who learns that nature is neither good nor evil. | rest
+w | Nature | high | 2 | royal huntsman @ Castle | A master huntsman who feels sad for every animal she kills. | idle
+w | Nature | high | 3 | gardener @ Manor | A celebrated gardener whose garden is perfect, and nobody may touch it. | angry
+w | Animal Handling | low | 1 | stable master @ Castle | A stern stable master who wants clean stables and well-treated horses. | work
+w | Animal Handling | low | 2 | dog trainer @ Village | A dog trainer who tells the owners that bad dogs are their fault. | talk
+w | Animal Handling | low | 3 | beekeeper @ Farm | A beekeeper who admires how hard bees work for the common good. | work
+w | Animal Handling | high | 1 | falconer @ Castle | A master falconer who is at peace when she is out with her birds. | leisure
+w | Animal Handling | high | 2 | dog trainer @ Beast yard | A famous dog trainer who forgives dogs everything and people very little. | work
+w | Animal Handling | high | 3 | riding teacher @ Ranch | A great riding teacher who does not allow anyone to hurt a horse. | angry
+w | Cooking | low | 1 | prison cook @ Prison | A prison cook who feels sorry for the prisoners, but gives no extras. | work
+w | Cooking | low | 2 | bath keeper @ Hot spring | A tired fighter who finds that keeping a bath house is good for her. | rest
+w | Cooking | low | 3 | housekeeper @ Manor | A firm housekeeper who feeds the household well and expects good behaviour. | talk
+w | Cooking | high | 1 | winemaker @ Temple | A famous winemaker who gives the money from her wine to the poor. | work
+w | Cooking | high | 2 | palace cook @ Castle | A top palace cook who hates seeing the nobles waste food. | angry
+w | Cooking | high | 3 | baker @ Bakery | A master baker who sells honest bread at an honest price. | work
+w | Mining | low | 1 | mine foreman @ Mining town | A foreman who works as hard as her miners and accepts no excuses. | work
+w | Mining | low | 2 | stonemason @ Graveyard | A quiet stonemason who makes gravestones for people who could not pay. | work
+w | Mining | low | 3 | sculptor @ Art studio | A sculptor who likes cutting away everything that should not be there. | work
+w | Mining | high | 1 | mine owner @ Mining town | A powerful mine owner who runs her town by her own strict rules. | talk
+w | Mining | high | 2 | stonemason @ Graveyard | A great stonemason who builds memorials for the victims of evil. | work
+w | Mining | high | 3 | mine foreman @ Mining town | A famous foreman who puts the safety of her miners before any profit. | walk
+w | Smithing | low | 1 | weaponsmith @ Castle | A weaponsmith who makes plain, strong swords for the castle guard. | work
+w | Smithing | low | 2 | furnace mage @ Workshop | A furnace mage who finds her hot, hard work good for the soul. | work
+w | Smithing | low | 3 | locksmith @ Workshop | A locksmith who refuses to open a door without a good reason. | angry
+w | Smithing | high | 1 | royal swordsmith @ Castle | A royal swordsmith who believes a sword must be worthy, and its owner too. | work
+w | Smithing | high | 2 | bell founder @ Workshop | A master bell founder who melts down old weapons to make bells. | work
+w | Smithing | high | 3 | furnace mage @ Workshop | A great furnace mage who destroys evil objects that nobody else can destroy. | work
+w | Crafting | low | 1 | candle maker @ Temple | A candle maker who enjoys a simple life with clear rules. | work
+w | Crafting | low | 2 | lighthouse keeper @ Harbour | A dutiful lighthouse keeper who has never once let the light go out. | walk
+w | Crafting | low | 3 | stonemason @ Graveyard | A stonemason who keeps the old graves clean and in good repair. | work
+w | Crafting | high | 1 | architect @ Town house | A renowned architect who wants to build a city without dark corners. | work
+w | Crafting | high | 2 | golem maker @ Wizard’s tower | A master golem maker who builds guardians to protect the innocent. | work
+w | Crafting | high | 3 | bowyer @ Workshop | A famous bowyer who refuses to sell to people she does not trust. | talk
+w | Tailoring | low | 1 | housekeeper @ Manor | A housekeeper who sees everything and lets no small fault pass. | walk
+w | Tailoring | low | 2 | maid @ Castle | A serious maid who finds real satisfaction in getting things clean. | work
+w | Tailoring | low | 3 | weaver @ Workshop | A weaver who likes quiet work after so many years of punishing people. | work
+w | Tailoring | high | 1 | tapestry weaver @ Castle | A great weaver who shows the kingdom’s crimes as well as its victories. | work
+w | Tailoring | high | 2 | court tailor @ Castle | A famous court tailor who makes nobles dress more modestly than they want. | talk
+w | Tailoring | high | 3 | weaver @ Workshop | A master weaver known everywhere for pure white cloth. | work
+w | Artistry | low | 1 | painter @ Art studio | A painter of holy pictures who is happiest when they comfort someone. | work
+w | Artistry | low | 2 | sculptor @ Art studio | A sculptor whose statues all look as stern as she does. | work
+w | Artistry | low | 3 | goldsmith @ Workshop | An honest goldsmith who reports anyone who brings her stolen gold. | angry
+w | Artistry | high | 1 | tapestry weaver @ Castle | A celebrated weaver who puts her sorrow for the guilty into her work. | work
+w | Artistry | high | 2 | sculptor @ Art studio | A famous sculptor who destroys any statue that is not perfect. | attack
+w | Artistry | high | 3 | novelist @ Town house | A famous novelist who finds that she understands her villains too well. | rest

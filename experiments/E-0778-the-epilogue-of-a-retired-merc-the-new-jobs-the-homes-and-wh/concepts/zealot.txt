@@ -1,0 +1,252 @@
+m | Melee | low | 1 | executioner @ Prison | A zealot who prays with the condemned before he does his duty. | idle
+m | Melee | low | 2 | monster hunter @ Village | A pious man who protects a small village from monsters in god’s name. | attack
+m | Melee | low | 3 | drill sergeant @ Castle | A fervent man who teaches recruits to fight and to pray. | angry
+m | Melee | high | 1 | monster hunter @ Open road | A famous monster hunter who believes god sends him from one monster to the next. | walk
+m | Melee | high | 2 | drill sergeant @ Castle | A strict believer who trains the most disciplined soldiers in the kingdom. | work
+m | Melee | high | 3 | executioner @ Prison | A famous executioner who is certain that he carries out god’s justice. | attack
+m | Ranged | low | 1 | forest warden @ Sacred grove | A devout man who guards a holy forest and is proud of the duty. | walk
+m | Ranged | low | 2 | monster hunter @ Village | A preacher with a bow who thanks god for every monster he hits. | celebrate
+m | Ranged | low | 3 | night watchman @ Town hall | A stern man who watches the town at night and sends drinkers home. | angry
+m | Ranged | high | 1 | monster hunter @ Open road | A great archer who hunts monsters and preaches wherever he stops. | talk
+m | Ranged | high | 2 | archery teacher @ Fighting school | A master archer who teaches that a good shot needs faith. | work
+m | Ranged | high | 3 | captain of the guard @ Castle | A devout captain who never rests because he sees guarding the castle as holy. | idle
+m | Magic | low | 1 | curse breaker @ Graveyard | A believer who breaks curses and tells people to repent afterwards. | talk
+m | Magic | low | 2 | furnace mage @ Workshop | A fervent man who keeps the furnace burning and thinks the fire is holy. | work
+m | Magic | low | 3 | village wizard @ Village | A village wizard who helps everybody and gives god all the credit. | idle
+m | Magic | high | 1 | curse breaker @ Graveyard | A famous curse breaker who sees every curse as a fight against evil. | attack
+m | Magic | high | 2 | magic teacher @ Wizard’s tower | A great mage who teaches that all magic is a gift from god. | talk
+m | Magic | high | 3 | furnace mage @ Workshop | A master of fire who works without rest because the work is holy. | rest
+m | Spirit | low | 1 | priest @ Temple | A fiery priest who is happy to have his own small temple. | talk
+m | Spirit | low | 2 | exorcist @ Graveyard | A brave believer who drives out evil spirits by praying at them. | work
+m | Spirit | low | 3 | pilgrim @ Open road | A devout man who walks from one holy place to the next. | walk
+m | Spirit | high | 1 | high priest @ Temple | A zealot who leads the whole faith and still wants everybody to pray more. | angry
+m | Spirit | high | 2 | cult leader @ Old ruins | A fervent preacher whose followers believe every word he says. | celebrate
+m | Spirit | high | 3 | pilgrim @ Open road | A famous holy man who finds peace in walking and praying. | work
+m | Leadership | low | 1 | village elder @ Village | A strict elder who wants his whole village to live without sin. | angry
+m | Leadership | low | 2 | drill sergeant @ Castle | A loud, pious sergeant who truly cares about the souls of his recruits. | talk
+m | Leadership | low | 3 | mine foreman @ Mining town | A pious foreman who starts every shift in the mine with a prayer. | work
+m | Leadership | high | 1 | abbot @ Temple | A respected abbot who is happy among people who pray as much as he does. | idle
+m | Leadership | high | 2 | judge @ Town hall | A famous judge who asks everybody in his court to repent. | talk
+m | Leadership | high | 3 | prison warden @ Prison | A stern warden who believes every prisoner can still be saved. | walk
+m | Negotiation | low | 1 | tax collector @ Town hall | A pious man who tells people that paying their taxes is a virtue. | talk
+m | Negotiation | low | 2 | toll collector @ Post station | A zealot who likes his post because every traveller has to listen to him. | work
+m | Negotiation | low | 3 | market trader @ Market | An honest trader who thinks that cheating a customer is a sin. | idle
+m | Negotiation | high | 1 | royal adviser @ Castle | A devout adviser who tells the king what god wants. | talk
+m | Negotiation | high | 2 | tax collector @ Town hall | A feared tax collector who treats every unpaid tax as a sin. | angry
+m | Negotiation | high | 3 | envoy @ Castle | A great envoy who makes peace between kingdoms because god wants it. | walk
+m | Intimidation | low | 1 | executioner @ Prison | A stern executioner whose sermons frighten the prisoners more than his axe. | angry
+m | Intimidation | low | 2 | sheriff @ Town hall | A strict sheriff who sees little difference between a crime and a sin. | walk
+m | Intimidation | low | 3 | night watch sergeant @ Town hall | A loud watch sergeant who is proud of his quiet, decent streets. | idle
+m | Intimidation | high | 1 | cult leader @ Old ruins | A frightening preacher whose followers dare not doubt. | work
+m | Intimidation | high | 2 | judge @ Town hall | A feared judge who is hard on people who show no regret. | angry
+m | Intimidation | high | 3 | executioner @ Prison | A dreaded executioner who feels calm because he trusts in god’s judgement. | rest
+m | Roguery | low | 1 | relic dealer @ Shop | A believer who sells holy relics and is sure that all of them are real. | talk
+m | Roguery | low | 2 | rat catcher @ Town house | A zealot who catches rats and considers it holy work. | work
+m | Roguery | low | 3 | masked avenger @ Town house | A pious man who puts on a mask at night to punish sinners. | attack
+m | Roguery | high | 1 | masked avenger @ Town house | A famous avenger who believes god chose him to protect the weak. | celebrate
+m | Roguery | high | 2 | treasure hunter @ Old ruins | A famous treasure hunter who looks only for holy things. | work
+m | Roguery | high | 3 | detective @ Town house | A great detective who wants the culprits to confess and repent. | talk
+m | Lore | low | 1 | wanderer @ Open road | A preacher who walks from village to village with the holy book. | walk
+m | Lore | low | 2 | relic dealer @ Shop | A devout man who loves telling customers the holy story behind each relic. | work
+m | Lore | low | 3 | language teacher @ Town house | A teacher who uses prayers to teach people foreign languages. | talk
+m | Lore | high | 1 | judge @ Town hall | A learned judge who knows the law and the holy book by heart. | work
+m | Lore | high | 2 | wanderer @ Open road | A famous scholar who travels the world to debate with unbelievers. | talk
+m | Lore | high | 3 | star watcher @ Wizard’s tower | A great scholar who watches the stars and feels close to god. | idle
+m | Doctor | low | 1 | nurse @ House of healing | A stern nurse who looks after the sick and prays for them. | work
+m | Doctor | low | 2 | village healer @ Village | A village healer who scolds his patients for their bad habits. | angry
+m | Doctor | low | 3 | ship’s doctor @ Ship | A pious ship’s doctor who tries to convert a crew of rough sailors. | talk
+m | Doctor | high | 1 | hospital head @ House of healing | A devout man who runs a great hospital where nobody is turned away. | walk
+m | Doctor | high | 2 | village healer @ Village | A famous healer who stays in a village because god wants him there. | idle
+m | Doctor | high | 3 | nurse @ House of healing | A tireless nurse who sits up all night with the worst cases. | rest
+m | Alchemy | low | 1 | candle maker @ Temple | A pious man who makes candles for the temple and enjoys the quiet work. | work
+m | Alchemy | low | 2 | apothecary @ House of healing | An apothecary who gives out a prayer with every medicine. | talk
+m | Alchemy | low | 3 | brewer @ Temple | A strict man who brews beer for the temple and warns against drunkenness. | angry
+m | Alchemy | high | 1 | brewer @ Temple | A famous brewer who believes his beer is good because god helps him. | celebrate
+m | Alchemy | high | 2 | winemaker @ Temple | A devout man who makes the finest holy wine in the world. | work
+m | Alchemy | high | 3 | apothecary @ House of healing | A great apothecary who works hard because every cure serves god. | rest
+m | Athletics | low | 1 | bell ringer @ Temple | A strong believer who loves calling the whole town to prayer. | work
+m | Athletics | low | 2 | wanderer @ Open road | A restless man who keeps walking because there are doubters everywhere. | walk
+m | Athletics | low | 3 | gravekeeper @ Graveyard | A pious man who digs the graves and prays for the dead. | idle
+m | Athletics | high | 1 | wanderer @ Open road | A tireless walker who sees every hard road as a test from god. | walk
+m | Athletics | high | 2 | wrestling coach @ Fighting school | A famous coach who thinks a strong body keeps people from sin. | work
+m | Athletics | high | 3 | mountain guide @ Mountain hut | A great mountain guide who feels nearest to god on the peaks. | celebrate
+m | Survival | low | 1 | hermit @ Cave home | A hermit who prays all day but misses having people to preach to. | talk
+m | Survival | low | 2 | ferryman @ Village | A ferryman who preaches to his passengers until they reach the other side. | talk
+m | Survival | low | 3 | wanderer @ Open road | A pious man who owns little and trusts god to feed him. | rest
+m | Survival | high | 1 | hermit @ Cave home | A famous hermit whom many people visit to ask about god. | idle
+m | Survival | high | 2 | wanderer @ Open road | A hardy man who brings his faith to the most distant lands. | walk
+m | Survival | high | 3 | monster hunter @ Village | A great monster hunter who stays where people need him and his prayers. | work
+m | Nature | low | 1 | druid @ Sacred grove | A fervent druid who sees god in every tree. | idle
+m | Nature | low | 2 | beekeeper @ Farm | A beekeeper who admires his bees because they work hard and never sin. | work
+m | Nature | low | 3 | farm overseer @ Farm | A strict overseer who believes that hard field work is good for the soul. | angry
+m | Nature | high | 1 | winemaker @ Temple | A master of vines who thanks god for sun and rain. | celebrate
+m | Nature | high | 2 | herbalist @ Swamp hut | A famous herbalist who believes god made a plant for every illness. | work
+m | Nature | high | 3 | gardener @ Castle | A great gardener who scolds the nobles for idling in his garden. | angry
+m | Animal Handling | low | 1 | shepherd @ Ranch | A fiery preacher who becomes gentle when he is with his sheep. | work
+m | Animal Handling | low | 2 | coach driver @ Post station | A coach driver who prays loudly for a safe journey. | talk
+m | Animal Handling | low | 3 | bird keeper @ Sacred grove | A devout man who cares for holy birds and loves their singing. | leisure
+m | Animal Handling | high | 1 | griffin keeper @ Beast yard | A famous griffin keeper who sees griffins as god’s finest creatures. | work
+m | Animal Handling | high | 2 | dog trainer @ Beast yard | A great dog trainer who likes dogs because they are loyal and obedient. | idle
+m | Animal Handling | high | 3 | snake charmer @ Market | A famous snake charmer who uses his show to preach about temptation. | talk
+m | Cooking | low | 1 | brewer @ Temple | A pious man who brews simple beer for the temple and its guests. | work
+m | Cooking | low | 2 | prison cook @ Prison | A prison cook who makes the prisoners pray before they eat. | angry
+m | Cooking | low | 3 | bath keeper @ Hot spring | A stern bath keeper who allows washing but no lazing about. | angry
+m | Cooking | high | 1 | winemaker @ Temple | A famous winemaker who is a little ashamed of enjoying his own wine. | leisure
+m | Cooking | high | 2 | baker @ Bakery | A great baker who believes that baking bread for people is holy work. | work
+m | Cooking | high | 3 | brewer @ Temple | A master brewer whose beer brings many new people to the temple. | celebrate
+m | Mining | low | 1 | builder @ Village | A pious builder who is happiest when he works on a chapel. | work
+m | Mining | low | 2 | stonemason @ Graveyard | A stonemason who carves gravestones and thinks a lot about the afterlife. | idle
+m | Mining | low | 3 | mine foreman @ Mining town | A mine foreman who forbids his miners to gamble and drink. | angry
+m | Mining | high | 1 | stonemason @ Graveyard | A famous stonemason who honours the dead with simple, beautiful graves. | work
+m | Mining | high | 2 | sculptor @ Art studio | A great sculptor who carves huge statues to the glory of god. | celebrate
+m | Mining | high | 3 | mine foreman @ Mining town | A famous mine foreman who trusts god but checks every tunnel himself. | walk
+m | Smithing | low | 1 | furnace mage @ Workshop | A furnace mage who preaches to the smiths while the iron gets hot. | talk
+m | Smithing | low | 2 | nail and horseshoe maker @ Village | A humble smith who believes even a nail should be made for god. | work
+m | Smithing | low | 3 | tinker @ Open road | A travelling tinker who mends pots and wants to mend souls too. | walk
+m | Smithing | high | 1 | bell founder @ Workshop | A master who makes great temple bells and is proud to serve god. | work
+m | Smithing | high | 2 | furnace mage @ Workshop | A famous furnace mage who scolds his helpers when they are lazy. | angry
+m | Smithing | high | 3 | weaponsmith @ Castle | A great weaponsmith who prays over every sword he makes. | idle
+m | Crafting | low | 1 | candle maker @ Temple | A fervent man who is glad his candles bring light to people’s prayers. | idle
+m | Crafting | low | 2 | stonemason @ Graveyard | A stonemason who comforts the mourners with his strong faith. | talk
+m | Crafting | low | 3 | puppeteer @ Market | A puppeteer who plays holy stories to teach people right from wrong. | work
+m | Crafting | high | 1 | stonemason @ Graveyard | A famous stonemason who works slowly and carefully because god sees everything. | work
+m | Crafting | high | 2 | architect @ Town house | A great architect who only wants to build temples. | talk
+m | Crafting | high | 3 | instrument maker @ Workshop | A master who makes instruments for holy music and hates hearing dances on them. | angry
+m | Tailoring | low | 1 | flag and sail maker @ Harbour | A pious sailmaker who prays for the sailors who use his sails. | work
+m | Tailoring | low | 2 | clothes mender @ Market | A clothes mender who praises old clothes and preaches against vanity. | talk
+m | Tailoring | low | 3 | weaver @ Village | A loud preacher who finds some calm at his loom. | work
+m | Tailoring | high | 1 | tapestry weaver @ Workshop | A famous weaver who shows the holy stories in great tapestries. | work
+m | Tailoring | high | 2 | weaver @ Village | A master weaver who makes robes for priests all over the world. | idle
+m | Tailoring | high | 3 | flag and sail maker @ Harbour | A great flag maker who is proud when holy banners fly. | celebrate
+m | Artistry | low | 1 | singer @ Theatre | A raspy singer who sings hymns, whether people asked for them or not. | work
+m | Artistry | low | 2 | sculptor @ Art studio | A modest sculptor who makes small holy figures for people’s homes. | work
+m | Artistry | low | 3 | painter @ Art studio | A painter who paints the punishment of sinners to warn people. | talk
+m | Artistry | high | 1 | sculptor @ Art studio | A famous sculptor who worries that his fame is making him proud. | rest
+m | Artistry | high | 2 | opera singer @ Theatre | A great opera singer who moves people to tears with holy songs. | celebrate
+m | Artistry | high | 3 | painter @ Art studio | A master painter who decorates the greatest temples with holy pictures. | work
+w | Melee | low | 1 | night watchman @ Town hall | A devout woman who guards the sleeping town and prays through the night. | walk
+w | Melee | low | 2 | monster hunter @ Village | A fiery woman who fights monsters and wants the villagers to thank god. | talk
+w | Melee | low | 3 | drill sergeant @ Castle | A strict woman who trains recruits and forbids them drink and dice. | angry
+w | Melee | high | 1 | drill sergeant @ Fighting school | A famous fighter who teaches her students to be fearless through faith. | work
+w | Melee | high | 2 | monster hunter @ Village | A great monster hunter who never gives up because god is testing her. | attack
+w | Melee | high | 3 | executioner @ Prison | A famous executioner who hopes until the end that the sinners will repent. | talk
+w | Ranged | low | 1 | forest warden @ Sacred grove | A strict warden who chases noisy visitors out of the sacred forest. | angry
+w | Ranged | low | 2 | beacon keeper @ Harbour | A faithful woman who keeps the light burning and feels god has put her there. | idle
+w | Ranged | low | 3 | monster hunter @ Village | An archer who protects her village and feels useful to god. | work
+w | Ranged | high | 1 | monster hunter @ Village | A famous archer who believes god guides her arrows. | attack
+w | Ranged | high | 2 | royal champion @ Castle | A royal champion who wins for the crown and gives the glory to god. | celebrate
+w | Ranged | high | 3 | archery teacher @ Fighting school | A great archery teacher who is hard on her students and prays for them. | angry
+w | Magic | low | 1 | curse breaker @ Graveyard | A fearless woman who breaks curses because she trusts god to protect her. | work
+w | Magic | low | 2 | furnace mage @ Workshop | A furnace mage who warns the workers about the fires of hell. | talk
+w | Magic | low | 3 | village wizard @ Village | A village wizard who refuses to use magic for vain wishes. | angry
+w | Magic | high | 1 | curse breaker @ Graveyard | A famous curse breaker who is happy each time a soul is freed. | celebrate
+w | Magic | high | 2 | court wizard @ Castle | A powerful court wizard who disapproves of the luxury at court. | angry
+w | Magic | high | 3 | magic teacher @ Wizard’s tower | A great magic teacher who demands humility from her gifted students. | work
+w | Spirit | low | 1 | priest @ Temple | A fervent priest who visits everybody who misses her sermons. | walk
+w | Spirit | low | 2 | exorcist @ Graveyard | A loud exorcist who orders evil spirits to repent. | attack
+w | Spirit | low | 3 | pilgrim @ Open road | A pilgrim who invites everybody she meets to walk and pray with her. | talk
+w | Spirit | high | 1 | high priest @ Temple | A great high priest whose ringing voice fills the largest temple. | work
+w | Spirit | high | 2 | exorcist @ Graveyard | A famous exorcist whose faith is so strong that no ghost scares her. | idle
+w | Spirit | high | 3 | cult leader @ Old ruins | A zealot who founded her own faith because the temples were too lax. | talk
+w | Leadership | low | 1 | village elder @ Village | A young elder who cares for her village and leads its prayers. | work
+w | Leadership | low | 2 | night watch sergeant @ Town hall | A watch sergeant who wants the taverns closed early. | angry
+w | Leadership | low | 3 | drill sergeant @ Castle | A drill sergeant who gives her recruits courage with rousing sermons. | talk
+w | Leadership | high | 1 | abbot @ Temple | A strict abbot who asks a lot of others and even more of herself. | walk
+w | Leadership | high | 2 | governor @ Castle | A devout governor who rules fairly and bans too many pleasures. | work
+w | Leadership | high | 3 | hospital head @ House of healing | A tireless hospital head who sees caring for the sick as serving god. | rest
+w | Negotiation | low | 1 | landlord @ Town house | A strict landlord who accepts only tenants who live decently. | angry
+w | Negotiation | low | 2 | market trader @ Market | A market trader who preaches so much that she sells rather little. | talk
+w | Negotiation | low | 3 | tax collector @ Town hall | An honest tax collector who could never be bribed. | idle
+w | Negotiation | high | 1 | matchmaker @ Town house | A famous matchmaker who believes that god has chosen somebody for everybody. | work
+w | Negotiation | high | 2 | royal adviser @ Castle | A royal adviser who dares to tell the king about his sins. | angry
+w | Negotiation | high | 3 | tax collector @ Town hall | A top tax collector who makes sure that the rich help the poor. | work
+w | Intimidation | low | 1 | executioner @ Prison | A stern executioner who feels sorry for sinners but never doubts her duty. | idle
+w | Intimidation | low | 2 | night watch sergeant @ Town hall | A watch sergeant who scares thieves into confessing with talk of god. | talk
+w | Intimidation | low | 3 | drill sergeant @ Castle | A fierce sergeant whose recruits fear her almost as much as god. | work
+w | Intimidation | high | 1 | cult leader @ Old ruins | A fierce cult leader who sees heretics everywhere, even among her followers. | angry
+w | Intimidation | high | 2 | judge @ Town hall | A feared judge who treats rich and poor sinners just the same. | idle
+w | Intimidation | high | 3 | prison warden @ Prison | A feared prison warden who keeps order with work and prayer. | walk
+w | Roguery | low | 1 | relic dealer @ Shop | A devout dealer who gets angry when somebody doubts her relics. | angry
+w | Roguery | low | 2 | treasure hunter @ Old ruins | A believer who searches old ruins for lost holy treasures. | work
+w | Roguery | low | 3 | masked avenger @ Town house | A masked woman who scares small-time crooks into a better life. | talk
+w | Roguery | high | 1 | masked avenger @ Town house | A famous avenger who fights evil at night and is tired but content. | rest
+w | Roguery | high | 2 | smuggler @ Harbour | A master smuggler who brings holy books into lands that forbid them. | walk
+w | Roguery | high | 3 | treasure hunter @ Open road | A famous treasure hunter who gives all the gold she finds to temples. | celebrate
+w | Lore | low | 1 | wanderer @ Open road | A travelling preacher who loves arguing about god with strangers. | talk
+w | Lore | low | 2 | librarian @ Library | A strict librarian who keeps people away from sinful books. | angry
+w | Lore | low | 3 | letter writer @ Market | A letter writer who adds something about god to everybody’s letters. | work
+w | Lore | high | 1 | judge @ Town hall | A wise judge who looks for god’s will in every case. | idle
+w | Lore | high | 2 | wanderer @ Open road | A famous scholar who travels to all the holy places she has read about. | walk
+w | Lore | high | 3 | historian @ Library | A great historian who sees god’s plan in everything that ever happened. | work
+w | Doctor | low | 1 | nurse @ House of healing | A nurse who gives her patients courage with her strong faith. | talk
+w | Doctor | low | 2 | village healer @ Village | A village healer who is glad to be needed and works for little pay. | work
+w | Doctor | low | 3 | herbalist @ Swamp hut | A herbalist who bears the hard life in the swamp for god. | rest
+w | Doctor | high | 1 | nurse @ House of healing | A famous nurse who is strict with patients and saves many lives. | angry
+w | Doctor | high | 2 | hospital head @ House of healing | A great hospital head who wants prayer and clean hands from everybody. | walk
+w | Doctor | high | 3 | herbalist @ Garden cottage | A famous herbalist who thanks god whenever somebody gets well. | celebrate
+w | Alchemy | low | 1 | candle maker @ Temple | A candle maker who prays while she works and likes her simple life. | work
+w | Alchemy | low | 2 | apothecary @ House of healing | An apothecary who thinks that many illnesses come from sinful living. | angry
+w | Alchemy | low | 3 | herbalist @ Garden cottage | A devout herbalist who makes good remedies and gives them to the poor. | idle
+w | Alchemy | high | 1 | winemaker @ Temple | A famous winemaker who wants her wine used for prayer, not for parties. | angry
+w | Alchemy | high | 2 | apothecary @ House of healing | A great apothecary who finds new medicines and calls them god’s gifts. | work
+w | Alchemy | high | 3 | brewer @ Temple | A master brewer who works hard so that the temple can feed the poor. | work
+w | Athletics | low | 1 | bell ringer @ Temple | A bell ringer who wakes everybody very early and is proud of it. | celebrate
+w | Athletics | low | 2 | wanderer @ Open road | A strong woman who walks all day and helps people in god’s name. | walk
+w | Athletics | low | 3 | charcoal burner @ Cabin in the woods | A charcoal burner who likes hard work because it leaves no time for sin. | work
+w | Athletics | high | 1 | wanderer @ Open road | A famous walker who promised god to visit every country. | walk
+w | Athletics | high | 2 | wrestling coach @ Fighting school | A great wrestling coach who teaches her wrestlers discipline and prayer. | angry
+w | Athletics | high | 3 | mountain rescuer @ Mountain hut | A famous mountain rescuer who believes god sends her to lost people. | work
+w | Survival | low | 1 | wanderer @ Open road | A restless woman who feels god is calling her onward. | walk
+w | Survival | low | 2 | beacon keeper @ Mountain hut | A lonely beacon keeper who talks to god all day. | talk
+w | Survival | low | 3 | monster hunter @ Village | A patient hunter who tracks monsters and leaves the rest to god. | work
+w | Survival | high | 1 | wanderer @ Open road | A hardy traveller who needs no comfort and thinks others need less too. | rest
+w | Survival | high | 2 | monster hunter @ Village | A famous monster hunter whose victories make whole villages believe. | celebrate
+w | Survival | high | 3 | explorer @ Ship | A great explorer who sails to unknown lands to tell people about god. | idle
+w | Nature | low | 1 | rice farmer @ Farm | A rice farmer who works hard and thanks god for every harvest. | work
+w | Nature | low | 2 | herbalist @ Garden cottage | A herbalist who preaches to anybody who comes for herbs. | talk
+w | Nature | low | 3 | beekeeper @ Farm | A fiery woman who has learned to be calm around her bees. | idle
+w | Nature | high | 1 | winemaker @ Temple | A famous winemaker who cares for the temple’s vines with great devotion. | work
+w | Nature | high | 2 | herbalist @ Garden cottage | A great herbalist who feels god’s love in her garden. | leisure
+w | Nature | high | 3 | gardener @ Manor | A famous gardener who worries that so much beauty makes people vain. | angry
+w | Animal Handling | low | 1 | beekeeper @ Farm | A beekeeper who makes honey but thinks too much sweetness is a sin. | work
+w | Animal Handling | low | 2 | camel driver @ Caravan | A pious camel driver whose stubborn camels test her patience. | angry
+w | Animal Handling | low | 3 | shepherd @ Ranch | A shepherd who watches over her sheep and has time to pray. | rest
+w | Animal Handling | high | 1 | snake charmer @ Market | A famous snake charmer who trusts god to keep her from being bitten. | work
+w | Animal Handling | high | 2 | stable master @ Post station | A great stable master who is kinder to horses than to riders. | angry
+w | Animal Handling | high | 3 | dragon keeper @ Beast yard | A famous dragon keeper who admires god’s power in her dragons. | celebrate
+w | Cooking | low | 1 | prison cook @ Prison | A prison cook who hopes to reach the prisoners’ hearts with warm food. | work
+w | Cooking | low | 2 | baker @ Bakery | A village baker who prefers plain bread and disapproves of cake. | angry
+w | Cooking | low | 3 | housekeeper @ Manor | A strict housekeeper who gets the whole house to pray before meals. | talk
+w | Cooking | high | 1 | winemaker @ Temple | A great winemaker who is proud that priests everywhere use her wine. | idle
+w | Cooking | high | 2 | baker @ Bakery | A famous baker who gives bread to the hungry because god asks it. | work
+w | Cooking | high | 3 | brewer @ Temple | A famous brewer who tells everybody to stop after one cup. | talk
+w | Mining | low | 1 | sculptor @ Art studio | A sculptor who carves plain saints for small village temples. | work
+w | Mining | low | 2 | stonemason @ Graveyard | A stonemason who puts a prayer on every gravestone. | work
+w | Mining | low | 3 | miner @ Mining town | A miner who keeps her faith in the dark and prays with the others. | talk
+w | Mining | high | 1 | sculptor @ Art studio | A great sculptor who works to exhaustion because no statue is worthy of god. | rest
+w | Mining | high | 2 | stonemason @ Graveyard | A famous stonemason who thinks rich people’s tombs are too grand. | angry
+w | Mining | high | 3 | archaeologist @ Old ruins | A famous archaeologist who digs up old temples to prove her faith. | celebrate
+w | Smithing | low | 1 | furnace mage @ Workshop | A furnace mage who does hot, hard work and never complains. | work
+w | Smithing | low | 2 | tinker @ Open road | A tinker who likes travelling because she meets new people to convert. | talk
+w | Smithing | low | 3 | goldsmith @ Workshop | A goldsmith who likes making holy symbols and dislikes making jewellery. | angry
+w | Smithing | high | 1 | bell founder @ Workshop | A great bell founder who is overjoyed whenever a new bell rings. | celebrate
+w | Smithing | high | 2 | goldsmith @ Workshop | A famous goldsmith who makes golden treasures for temples and lives simply herself. | work
+w | Smithing | high | 3 | furnace mage @ Workshop | A great furnace mage who sees god in the flames. | idle
+w | Crafting | low | 1 | candle maker @ Temple | A candle maker who gets cross when people buy her candles for romantic dinners. | angry
+w | Crafting | low | 2 | coffin maker @ Graveyard | A coffin maker who does not fear death because she believes in heaven. | work
+w | Crafting | low | 3 | stonemason @ Graveyard | A stonemason who reminds visitors that they should repent in time. | talk
+w | Crafting | high | 1 | stonemason @ Graveyard | A famous stonemason who gives poor people beautiful gravestones too. | idle
+w | Crafting | high | 2 | architect @ Town house | A great architect who dreams of building the largest temple in the world. | work
+w | Crafting | high | 3 | instrument maker @ Workshop | A famous instrument maker who has come to believe that god loves music. | leisure
+w | Tailoring | low | 1 | housekeeper @ Manor | A pious housekeeper who believes a clean house is pleasing to god. | walk
+w | Tailoring | low | 2 | flag and sail maker @ Harbour | A sailmaker who preaches to the rough sailors at the harbour. | talk
+w | Tailoring | low | 3 | weaver @ Village | A weaver who makes plain, honest cloth and is content with it. | work
+w | Tailoring | high | 1 | tapestry weaver @ Workshop | A famous tapestry weaver who works for years on one holy picture. | work
+w | Tailoring | high | 2 | weaver @ Village | A master weaver who sings hymns at the loom with the village women. | leisure
+w | Tailoring | high | 3 | tailor @ Workshop | A famous tailor who refuses to make clothes that show too much. | angry
+w | Artistry | low | 1 | singer @ Theatre | A singer who brings holy songs to people who never go to temple. | work
+w | Artistry | low | 2 | puppeteer @ Market | A puppeteer whose sinners always come to a bad end. | work
+w | Artistry | low | 3 | painter @ Art studio | A painter who makes simple holy pictures and is happy doing it. | idle
+w | Artistry | high | 1 | opera singer @ Theatre | A famous opera singer who treats every performance as a sermon. | talk
+w | Artistry | high | 2 | painter @ Art studio | A great painter who will not paint rich people because vanity is a sin. | angry
+w | Artistry | high | 3 | tapestry weaver @ Castle | A great weaver who fills the king’s castle with holy pictures. | work

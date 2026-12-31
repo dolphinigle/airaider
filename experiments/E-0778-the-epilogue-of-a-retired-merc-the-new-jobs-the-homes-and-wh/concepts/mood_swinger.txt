@@ -1,0 +1,252 @@
+m | Melee | low | 1 | wrestling coach @ Fighting school | An excitable man who loves his students and shouts at them all day. | angry
+m | Melee | low | 2 | pirate @ Ship | A moody man who loves being a pirate one hour and hates it the next. | talk
+m | Melee | low | 3 | caravan guard @ Caravan | An emotional man who gets scared on the road but always fights bravely. | walk
+m | Melee | high | 1 | arena champion @ Arena | A dramatic champion who cries every time he wins. | celebrate
+m | Melee | high | 2 | drill sergeant @ Fighting school | A famous sergeant who rages at his recruits and then hugs them. | angry
+m | Melee | high | 3 | pirate @ Ship | A feared pirate whose crew never knows what mood he will be in. | attack
+m | Ranged | low | 1 | trick archer @ Circus | A lively man who enjoys the cheering in a small circus. | celebrate
+m | Ranged | low | 2 | monster hunter @ Village | An emotional man who protects a village and feels sorry for the monsters. | walk
+m | Ranged | low | 3 | bowyer @ Workshop | A moody man who loves or hates every bow he makes. | work
+m | Ranged | high | 1 | trick archer @ Circus | A famous archer who is terrified before each show and overjoyed after it. | attack
+m | Ranged | high | 2 | arena champion @ Arena | A passionate champion who loves his fans and takes every boo to heart. | celebrate
+m | Ranged | high | 3 | bowyer @ Workshop | A great bow maker who finds it hard to part with his bows. | work
+m | Magic | low | 1 | stage magician @ Theatre | A dramatic man who enjoys doing magic for a small audience. | work
+m | Magic | low | 2 | fortune teller @ Market | An excitable man who sees either great luck or great disaster for everyone. | talk
+m | Magic | low | 3 | furnace mage @ Workshop | A moody man whose fire burns hot and cold with his feelings. | work
+m | Magic | high | 1 | stage magician @ Theatre | A famous magician whose shows make people laugh, cry and scream. | celebrate
+m | Magic | high | 2 | furnace mage @ Workshop | A fiery man who has finally found a use for all his feelings. | work
+m | Magic | high | 3 | flying carpet weaver @ Shop | A master weaver who is proud of his carpets and afraid of heights. | idle
+m | Spirit | low | 1 | shaman @ Nomad camp | An emotional man who shares the joys and sorrows of his small camp. | talk
+m | Spirit | low | 2 | fortune teller @ Circus | A soft-hearted man who cries along with his customers over their troubles. | talk
+m | Spirit | low | 3 | bell ringer @ Temple | An excitable man who loves ringing the bells as loudly as he can. | celebrate
+m | Spirit | high | 1 | shaman @ Nomad camp | A great shaman who feels what the spirits feel, and it tires him out. | rest
+m | Spirit | high | 2 | exorcist @ Graveyard | A famous exorcist who is angry at ghosts at first and then pities them. | angry
+m | Spirit | high | 3 | high priest @ Temple | A passionate high priest whose stirring sermons fill the temple. | talk
+m | Leadership | low | 1 | theatre owner @ Theatre | A dramatic man who worries about his little theatre and loves it dearly. | idle
+m | Leadership | low | 2 | ringmaster @ Circus | A lively man who feels at home leading a small, noisy circus. | work
+m | Leadership | low | 3 | dock foreman @ Harbour | A loud foreman who shouts at his workers and always says sorry. | angry
+m | Leadership | high | 1 | theatre owner @ Theatre | A famous theatre owner who suffers through every opening night. | walk
+m | Leadership | high | 2 | feast master @ Manor | An excitable man who plans grand feasts and wants everyone to be happy. | work
+m | Leadership | high | 3 | ringmaster @ Circus | A great ringmaster who thinks of his whole circus as his family. | celebrate
+m | Negotiation | low | 1 | matchmaker @ Town house | A romantic man who gets more excited about the couples than they do. | celebrate
+m | Negotiation | low | 2 | auctioneer @ Market | An excitable man who gets carried away by the bidding at his auctions. | work
+m | Negotiation | low | 3 | barkeep @ Tavern | A warm, moody barkeep who laughs and cries with his guests. | talk
+m | Negotiation | high | 1 | auctioneer @ Market | A famous auctioneer whose excitement makes people pay more. | work
+m | Negotiation | high | 2 | matchmaker @ Town house | A celebrated matchmaker who weeps with joy at all the weddings. | celebrate
+m | Negotiation | high | 3 | innkeeper @ Tavern | A well-known innkeeper who hates it when his guests have to leave. | idle
+m | Intimidation | low | 1 | arena announcer @ Arena | A loud man who is more excited about the fights than the crowd. | talk
+m | Intimidation | low | 2 | ringmaster @ Circus | A dramatic ringmaster who quarrels with his performers and quickly makes up. | angry
+m | Intimidation | low | 3 | auctioneer @ Market | A loud auctioneer who takes it personally when nobody bids. | angry
+m | Intimidation | high | 1 | ringmaster @ Circus | A famous ringmaster who can thrill and frighten a huge crowd. | work
+m | Intimidation | high | 2 | pirate @ Ship | A dreaded pirate who often feels sorry for the people he robs. | idle
+m | Intimidation | high | 3 | drill sergeant @ Fighting school | A feared sergeant who is terribly proud when his recruits do well. | celebrate
+m | Roguery | low | 1 | gambler @ Tavern | An emotional man who enjoys the ups and downs of gambling. | celebrate
+m | Roguery | low | 2 | stage magician @ Theatre | A lively magician who sulks when someone sees through his tricks. | angry
+m | Roguery | low | 3 | fortune teller @ Circus | A fake fortune teller who gets caught up in his own predictions. | talk
+m | Roguery | high | 1 | gambler @ Tavern | A top gambler whose changing moods make him impossible to read. | work
+m | Roguery | high | 2 | forger @ Art studio | A master forger who is proud of his work and scared of being caught. | work
+m | Roguery | high | 3 | court jester @ Castle | A famous jester who makes the whole court laugh and cry. | celebrate
+m | Lore | low | 1 | novelist @ Town house | An emotional man who suffers along with the people in his books. | work
+m | Lore | low | 2 | storyteller @ Tavern | A dramatic man who acts out every feeling in his stories. | talk
+m | Lore | low | 3 | letter writer @ Market | A soft-hearted man who writes heartfelt love letters for other people. | work
+m | Lore | high | 1 | novelist @ Town house | A famous novelist who thinks he is either a genius or a failure. | walk
+m | Lore | high | 2 | explorer @ Ship | A famous explorer who longs for home at sea and for the sea at home. | idle
+m | Lore | high | 3 | antique dealer @ Shop | A respected dealer who falls in love with old things and hates selling them. | idle
+m | Doctor | low | 1 | ship’s doctor @ Ship | An excitable doctor who panics more than his patients but treats them well. | work
+m | Doctor | low | 2 | nurse @ House of healing | A caring man who is happy or sad with each of his patients. | talk
+m | Doctor | low | 3 | herbalist @ Garden cottage | A moody man who finds some calm among his herbs. | work
+m | Doctor | high | 1 | nurse @ House of healing | A greatly loved nurse who brings life and laughter to the sickroom. | talk
+m | Doctor | high | 2 | masseur @ Hot spring | A famous masseur who relaxes everybody except himself. | work
+m | Doctor | high | 3 | animal doctor @ Ranch | A great animal doctor who cries with relief when an animal gets well. | celebrate
+m | Alchemy | low | 1 | firework maker @ Laboratory | An excitable man who loves the noise and colours of his fireworks. | celebrate
+m | Alchemy | low | 2 | perfume maker @ Laboratory | An emotional man who makes a perfume for every mood. | work
+m | Alchemy | low | 3 | brewer @ Tavern | A lively brewer who badly wants people to like his beer. | talk
+m | Alchemy | high | 1 | perfume maker @ Laboratory | A famous perfume maker whose scents stir strong feelings in people. | work
+m | Alchemy | high | 2 | firework maker @ Laboratory | A master of fireworks who is sad each time a show is over. | idle
+m | Alchemy | high | 3 | winemaker @ Terraced hill | A great winemaker who finds it very hard to wait for his wine. | walk
+m | Athletics | low | 1 | dancer @ Theatre | An emotional man who puts all his feelings into his dancing. | work
+m | Athletics | low | 2 | surfer @ Fishing village | A moody man who is always happy when he is on the waves. | work
+m | Athletics | low | 3 | sailor @ Ship | A lively sailor who gets homesick one day and loves the sea the next. | idle
+m | Athletics | high | 1 | dancer @ Theatre | A star dancer who lives for the applause and dreads losing it. | celebrate
+m | Athletics | high | 2 | surfer @ Fishing village | A famous surfer who is scared of big waves and loves them too. | work
+m | Athletics | high | 3 | acrobat @ Circus | A world-class acrobat who needs a hug before and after each show. | talk
+m | Survival | low | 1 | fisher @ Fishing village | An impatient man who gets angry at the fish and overjoyed by each catch. | angry
+m | Survival | low | 2 | wanderer @ Open road | A restless man who goes wherever his mood takes him. | walk
+m | Survival | low | 3 | treasure hunter @ Open road | A hopeful man who is sure of treasure one day and gives up the next. | walk
+m | Survival | high | 1 | explorer @ Ship | A great explorer who is moved to tears by every new land. | celebrate
+m | Survival | high | 2 | treasure hunter @ Open road | A famous treasure hunter who loves the search but feels empty afterwards. | rest
+m | Survival | high | 3 | griffin keeper @ Beast yard | A moody man who gets along well with moody griffins. | work
+m | Nature | low | 1 | coconut picker @ Fishing village | An excitable man who loves the view from the palms but fears the climb. | work
+m | Nature | low | 2 | flower seller @ Market | A soft-hearted man who loves flowers and is sad when they wilt. | idle
+m | Nature | low | 3 | farmer @ Farm | A dramatic farmer who takes every change in the weather to heart. | angry
+m | Nature | high | 1 | rare flower breeder @ Garden cottage | A famous breeder who worries over his flowers and cries when they bloom. | work
+m | Nature | high | 2 | winemaker @ Terraced hill | An excitable man who loves the harvest and celebrates it with everyone. | celebrate
+m | Nature | high | 3 | falconer @ Beast yard | A master falconer who is afraid that his birds will not come back. | idle
+m | Animal Handling | low | 1 | camel driver @ Caravan | A hot-tempered man who argues with his camels and loves them anyway. | angry
+m | Animal Handling | low | 2 | snake charmer @ Circus | A dramatic man who is frightened of his snakes and fond of them. | work
+m | Animal Handling | low | 3 | horse breeder @ Ranch | A soft-hearted breeder who cries whenever he sells a horse. | idle
+m | Animal Handling | high | 1 | beast tamer @ Circus | A famous beast tamer who is wilder than his beasts. | work
+m | Animal Handling | high | 2 | racehorse trainer @ Ranch | A top trainer who can hardly bear to watch his horses race. | walk
+m | Animal Handling | high | 3 | griffin keeper @ Beast yard | A respected griffin keeper who has learned to be calm around his animals. | work
+m | Cooking | low | 1 | noodle cook @ Market | A lively cook who chats, laughs and grumbles with his customers. | talk
+m | Cooking | low | 2 | sweet maker @ Shop | A cheerful, moody man who eats his own sweets when he is sad. | leisure
+m | Cooking | low | 3 | barkeep @ Tavern | An emotional barkeep who loves a full tavern and hates an empty one. | idle
+m | Cooking | high | 1 | cake maker @ Bakery | A famous cake maker who gets very upset when a cake goes wrong. | angry
+m | Cooking | high | 2 | innkeeper @ Tavern | A celebrated innkeeper who loves feeding people and wants to hear their praise. | talk
+m | Cooking | high | 3 | palace cook @ Castle | A brilliant palace cook who keeps quitting and coming back. | work
+m | Mining | low | 1 | sculptor @ Art studio | A moody sculptor who breaks many of his statues and regrets it. | attack
+m | Mining | low | 2 | gold digger @ Mining town | An excitable man who is overjoyed by even a little gold. | celebrate
+m | Mining | low | 3 | treasure hunter @ Open road | A lively man who digs for treasure and enjoys the adventure. | work
+m | Mining | high | 1 | sculptor @ Art studio | A great sculptor whose statues are full of strong feeling. | work
+m | Mining | high | 2 | gem hunter @ Mining town | A famous gem hunter who hates the dark mines but adores the gems. | work
+m | Mining | high | 3 | treasure hunter @ Open road | A famous treasure hunter who gives away his riches when he is happy. | celebrate
+m | Smithing | low | 1 | furnace mage @ Workshop | A hot-headed man who enjoys working with fire. | work
+m | Smithing | low | 2 | tinker @ Market | A friendly, moody man who curses at broken pots and fixes them well. | work
+m | Smithing | low | 3 | blacksmith @ Workshop | A moody man who hammers his anger away at the forge. | work
+m | Smithing | high | 1 | furnace mage @ Workshop | A master of fire who must keep his temper at work. | idle
+m | Smithing | high | 2 | inventor @ Laboratory | A brilliant inventor who goes from despair to joy with every invention. | celebrate
+m | Smithing | high | 3 | goldsmith @ Workshop | A famous goldsmith who is touched when people love his jewellery. | work
+m | Crafting | low | 1 | puppeteer @ Theatre | A dramatic man who gives all his moods to his puppets. | work
+m | Crafting | low | 2 | glassblower @ Workshop | An excitable man who is heartbroken whenever his glass breaks. | work
+m | Crafting | low | 3 | potter @ Workshop | A restless man who feels calmer when he works with clay. | work
+m | Crafting | high | 1 | instrument maker @ Workshop | A great instrument maker who weeps at the sound of his own instruments. | leisure
+m | Crafting | high | 2 | inventor @ Laboratory | A famous inventor who has too many ideas and is thrilled by all of them. | talk
+m | Crafting | high | 3 | architect @ Town house | A great architect who keeps changing his mind about his buildings. | angry
+m | Tailoring | low | 1 | hat maker @ Shop | A cheerful, moody man who makes hats to suit every feeling. | work
+m | Tailoring | low | 2 | tailor @ Shop | A warm-hearted tailor who gets very excited when clothes suit his customers. | celebrate
+m | Tailoring | low | 3 | clothes mender @ Market | A lively man who loves the busy market but hates the slow sewing. | talk
+m | Tailoring | high | 1 | costume maker @ Theatre | A celebrated costume maker who loves the drama of the theatre. | work
+m | Tailoring | high | 2 | hat maker @ Shop | A famous hat maker who is badly hurt when someone dislikes a hat. | angry
+m | Tailoring | high | 3 | flying carpet weaver @ Caravan | A master weaver who is happiest when he flies on his own carpets. | leisure
+m | Artistry | low | 1 | actor @ Theatre | An emotional man who can laugh and cry on stage with ease. | work
+m | Artistry | low | 2 | poet @ Art studio | A moody poet who writes about whatever he is feeling at the moment. | work
+m | Artistry | low | 3 | singer @ Theatre | A full-voiced singer who loves happy songs and sad songs equally. | work
+m | Artistry | high | 1 | actor @ Theatre | A famous actor who is just as dramatic at home as on stage. | talk
+m | Artistry | high | 2 | opera singer @ Theatre | A great opera singer whose big feelings fit perfectly in the opera. | work
+m | Artistry | high | 3 | painter @ Art studio | A famous painter who loves his paintings one day and hates them the next. | angry
+w | Melee | low | 1 | drill sergeant @ Fighting school | A loud woman who scolds her recruits and worries about them at night. | angry
+w | Melee | low | 2 | pirate @ Ship | An excitable woman who loves the adventure of a pirate’s life. | celebrate
+w | Melee | low | 3 | caravan guard @ Caravan | A lively guard who is never bored on the road and never boring. | talk
+w | Melee | high | 1 | arena champion @ Arena | A fierce champion who hugs her opponents after beating them. | attack
+w | Melee | high | 2 | arena trainer @ Arena | A famous trainer who feels every win and loss of her fighters. | celebrate
+w | Melee | high | 3 | pirate @ Ship | A famous pirate who fights in a rage and is sorry afterwards. | attack
+w | Ranged | low | 1 | trick archer @ Circus | A dramatic archer who cries over a miss and cheers over a hit. | celebrate
+w | Ranged | low | 2 | falconer @ Beast yard | An excitable woman who learns to be quiet for the sake of her birds. | idle
+w | Ranged | low | 3 | caravan guard @ Caravan | A jumpy guard who is scared at night and cheerful by day. | walk
+w | Ranged | high | 1 | trick archer @ Circus | A star archer who loves her audience with her whole heart. | celebrate
+w | Ranged | high | 2 | arena champion @ Arena | A great champion who is only calm when she draws her bow. | attack
+w | Ranged | high | 3 | falconer @ Beast yard | A famous falconer who is filled with joy whenever her birds fly. | work
+w | Magic | low | 1 | stage magician @ Theatre | A lively magician who is as amazed by her magic as the audience. | celebrate
+w | Magic | low | 2 | fortune teller @ Circus | An emotional woman who gets upset when she sees bad news for people. | work
+w | Magic | low | 3 | witch @ Swamp hut | A moody witch who sends visitors away and then calls them back. | angry
+w | Magic | high | 1 | stage magician @ Theatre | A world-famous magician who thinks each show is her best or her worst. | work
+w | Magic | high | 2 | witch @ Swamp hut | A powerful witch whose moods change the weather over the swamp. | idle
+w | Magic | high | 3 | enchanter @ Workshop | A great enchanter who puts her feelings into the things she enchants. | work
+w | Spirit | low | 1 | shaman @ Sacred grove | An emotional woman who feels close to the spirits of the grove. | work
+w | Spirit | low | 2 | fortune teller @ Circus | A warm woman who loves giving people good news about their future. | talk
+w | Spirit | low | 3 | priest @ Temple | A tender-hearted priest who cries at weddings and funerals alike. | talk
+w | Spirit | high | 1 | shaman @ Sacred grove | A great shaman who has learned that her strong feelings are a gift. | work
+w | Spirit | high | 2 | high priest @ Temple | A famous high priest who finds it hard to stay solemn. | idle
+w | Spirit | high | 3 | ghost keeper @ Graveyard | A lively woman who is scared of her ghosts but loves their company. | talk
+w | Leadership | low | 1 | theatre owner @ Theatre | A dramatic woman who runs a small theatre and enjoys all the fuss. | work
+w | Leadership | low | 2 | ringmaster @ Circus | An excitable ringmaster who gets very nervous before the show. | walk
+w | Leadership | low | 3 | village elder @ Village | A passionate young elder who takes every village quarrel to heart. | angry
+w | Leadership | high | 1 | theatre owner @ Theatre | A famous theatre owner who fights with her actors and adores them. | angry
+w | Leadership | high | 2 | ringmaster @ Circus | A celebrated ringmaster whose show has as many moods as she does. | work
+w | Leadership | high | 3 | arena trainer @ Arena | A great trainer who fires up her fighters with her own excitement. | work
+w | Negotiation | low | 1 | matchmaker @ Town house | A romantic woman who is heartbroken when a match does not work out. | idle
+w | Negotiation | low | 2 | flower seller @ Market | A lively flower seller who loves hearing who the flowers are for. | talk
+w | Negotiation | low | 3 | auctioneer @ Market | An excitable woman who makes a small market auction feel very important. | work
+w | Negotiation | high | 1 | auctioneer @ Market | A famous auctioneer who is worn out after every big auction. | rest
+w | Negotiation | high | 2 | dressmaker to the rich @ Shop | A sought-after dressmaker who tells rich ladies exactly how she feels. | talk
+w | Negotiation | high | 3 | matchmaker @ Town house | A celebrated matchmaker who falls in and out of love herself. | leisure
+w | Intimidation | low | 1 | arena announcer @ Arena | A full-voiced announcer who cheers for both sides. | celebrate
+w | Intimidation | low | 2 | auctioneer @ Market | A stormy auctioneer who scolds people for bidding too little. | angry
+w | Intimidation | low | 3 | pirate @ Ship | A moody pirate who scares people one moment and befriends them the next. | talk
+w | Intimidation | high | 1 | ringmaster @ Circus | A famous ringmaster who is strict in the ring and tender outside it. | work
+w | Intimidation | high | 2 | pirate @ Ship | A dreaded pirate who is feared because nobody can predict her. | angry
+w | Intimidation | high | 3 | arena trainer @ Arena | A feared trainer who yells at her fighters because she cares about them. | angry
+w | Roguery | low | 1 | fortune teller @ Circus | A dramatic woman who makes up exciting futures and enjoys it. | work
+w | Roguery | low | 2 | gambler @ Tavern | A hot-tempered gambler who hates losing and forgets it quickly. | angry
+w | Roguery | low | 3 | court jester @ Castle | A lively jester whose real moods are funnier than her jokes. | work
+w | Roguery | high | 1 | stage magician @ Theatre | A great magician who finds it very hard to keep her tricks secret. | talk
+w | Roguery | high | 2 | gambler @ Tavern | A famous gambler who loves the thrill more than the money. | celebrate
+w | Roguery | high | 3 | forger @ Art studio | A master forger who is sad that nobody can know about her talent. | idle
+w | Lore | low | 1 | novelist @ Town house | A dramatic woman who writes love stories full of tears and joy. | work
+w | Lore | low | 2 | storyteller @ Tavern | An excitable storyteller who cries at her own sad endings. | talk
+w | Lore | low | 3 | language teacher @ Town house | A lively teacher who is thrilled when her students learn something. | celebrate
+w | Lore | high | 1 | novelist @ Town house | A famous novelist who writes so well because she feels so much. | work
+w | Lore | high | 2 | treasure hunter @ Old ruins | A famous treasure hunter who finds old ruins both frightening and wonderful. | walk
+w | Lore | high | 3 | lawyer @ Town hall | A brilliant lawyer who moves the whole court with her feelings. | talk
+w | Doctor | low | 1 | nurse @ House of healing | A lively nurse who cheers up her patients and sometimes needs cheering up. | talk
+w | Doctor | low | 2 | village healer @ Village | A warm-hearted healer who worries about everyone in her village. | walk
+w | Doctor | low | 3 | bath keeper @ Hot spring | A restless woman who finds some peace in the warm water. | rest
+w | Doctor | high | 1 | doctor @ House of healing | A great doctor who is calm with patients and falls apart afterwards. | rest
+w | Doctor | high | 2 | herbalist @ Garden cottage | A famous herbalist who has a tea for each of her moods. | leisure
+w | Doctor | high | 3 | nurse @ House of healing | A famous nurse who gets angry when people do not look after themselves. | angry
+w | Alchemy | low | 1 | perfume maker @ Shop | A cheerful, moody woman who wears a different perfume every hour. | leisure
+w | Alchemy | low | 2 | firework maker @ Laboratory | A jumpy woman who loves fireworks but is frightened by the bangs. | work
+w | Alchemy | low | 3 | potion maker @ Laboratory | An impatient woman who shouts at her potions until they turn out right. | angry
+w | Alchemy | high | 1 | witch @ Swamp hut | A great witch who gets lonely in the swamp and loves having visitors. | talk
+w | Alchemy | high | 2 | perfume maker @ Shop | A famous perfume maker who is never satisfied with a scent for long. | work
+w | Alchemy | high | 3 | firework maker @ Laboratory | A famous firework maker who is as loud and bright as her work. | celebrate
+w | Athletics | low | 1 | dancer @ Theatre | A lively dancer who forgets her troubles when she dances. | work
+w | Athletics | low | 2 | surfer @ Fishing village | A cheerful, moody woman who enjoys a simple life by the sea. | leisure
+w | Athletics | low | 3 | acrobat @ Circus | An excitable acrobat who loves flying through the air. | work
+w | Athletics | high | 1 | dancer @ Theatre | A famous dancer who can show any feeling without words. | work
+w | Athletics | high | 2 | surfer @ Fishing village | A champion surfer who loves the sea because it changes like she does. | work
+w | Athletics | high | 3 | wrestling champion @ Arena | A passionate champion who gets furious in the ring and laughs afterwards. | attack
+w | Survival | low | 1 | gem hunter @ Mining town | An excitable woman who gets her hopes up over every shiny stone. | celebrate
+w | Survival | low | 2 | guide @ Caravan | A lively guide who falls in love with the desert again every day. | walk
+w | Survival | low | 3 | lighthouse keeper @ Harbour | A sociable woman who loves the sea view but gets very lonely. | idle
+w | Survival | high | 1 | dragon keeper @ Beast yard | A fiery woman who understands the tempers of her dragons. | work
+w | Survival | high | 2 | explorer @ Open road | A famous explorer who complains about every journey and always wants another. | walk
+w | Survival | high | 3 | gem hunter @ Mining town | A great gem hunter who misses having people around her in the mountains. | rest
+w | Nature | low | 1 | flower seller @ Market | A cheerful, moody woman who feels better among her flowers. | leisure
+w | Nature | low | 2 | date grower @ Nomad camp | A lively woman who is glad to belong to a close camp. | celebrate
+w | Nature | low | 3 | farmer @ Farm | An impatient farmer who finds that the fields do not hurry for her. | idle
+w | Nature | high | 1 | rare flower breeder @ Garden cottage | A famous flower breeder who loves her plants like dear friends. | talk
+w | Nature | high | 2 | potion maker @ Laboratory | A great potion maker who has no potion for her own moods. | work
+w | Nature | high | 3 | druid @ Sacred grove | A great druid who rejoices in spring and grieves in autumn. | walk
+w | Animal Handling | low | 1 | riding teacher @ Ranch | An excitable teacher who is more nervous than her riding students. | talk
+w | Animal Handling | low | 2 | snake charmer @ Circus | A restless woman who has to stay calm for her snakes. | work
+w | Animal Handling | low | 3 | goose keeper @ Farm | A loud woman who quarrels with her loud geese all day. | angry
+w | Animal Handling | high | 1 | beast tamer @ Circus | A famous beast tamer who scolds her beasts and then cuddles them. | work
+w | Animal Handling | high | 2 | horse breeder @ Ranch | A famous breeder who loves every horse as if it were the best ever. | work
+w | Animal Handling | high | 3 | racehorse trainer @ Ranch | A top trainer who lives for the excitement of the races. | celebrate
+w | Cooking | low | 1 | noodle cook @ Market | A hot-tempered cook whose customers like her noodles and her temper. | angry
+w | Cooking | low | 2 | innkeeper @ Tavern | A warm innkeeper who makes sure that everybody has a seat. | talk
+w | Cooking | low | 3 | baker @ Bakery | A moody baker who hates getting up early but loves fresh bread. | work
+w | Cooking | high | 1 | sweet maker @ Shop | A famous sweet maker who is delighted when people enjoy her sweets. | celebrate
+w | Cooking | high | 2 | cake maker @ Bakery | A celebrated cake maker who loves being part of people’s happiest days. | work
+w | Cooking | high | 3 | ship’s cook @ Ship | A famous ship’s cook whose moods keep the crew entertained. | talk
+w | Mining | low | 1 | sculptor @ Art studio | An impatient sculptor who starts many statues and finishes few. | work
+w | Mining | low | 2 | gold digger @ Mining town | A stubborn woman who swears to quit digging every day and never does. | work
+w | Mining | low | 3 | quarry worker @ Mining town | A stormy woman who likes breaking rocks when she is angry. | work
+w | Mining | high | 1 | sculptor @ Art studio | A famous sculptor who cannot tell if her statues are good. | idle
+w | Mining | high | 2 | gem hunter @ Mining town | A famous gem hunter who still jumps for joy at every find. | celebrate
+w | Mining | high | 3 | gem cutter @ Shop | A master gem cutter whose hands are steady even when her moods are not. | work
+w | Smithing | low | 1 | furnace mage @ Workshop | A lively woman who loves the heat and light of her furnace. | work
+w | Smithing | low | 2 | goldsmith @ Workshop | A romantic goldsmith who gets emotional about making wedding rings. | work
+w | Smithing | low | 3 | tinker @ Market | A sociable tinker who talks more than she repairs. | talk
+w | Smithing | high | 1 | furnace mage @ Workshop | A great furnace mage who is exhausted after putting everything into her fire. | rest
+w | Smithing | high | 2 | bell founder @ Workshop | A famous bell founder who cries when she hears a new bell ring. | celebrate
+w | Smithing | high | 3 | enchanter @ Wizard’s tower | A famous enchanter who finds her quiet tower far too quiet. | walk
+w | Crafting | low | 1 | puppeteer @ Theatre | A lively puppeteer who enjoys playing all the parts herself. | work
+w | Crafting | low | 2 | potter @ Workshop | A moody potter who smashes her bad pots and feels better. | angry
+w | Crafting | low | 3 | glassblower @ Workshop | An excitable woman who finds every glass she makes beautiful. | work
+w | Crafting | high | 1 | instrument maker @ Workshop | A famous instrument maker who plays music to match her mood. | leisure
+w | Crafting | high | 2 | inventor @ Laboratory | A great inventor who gets furious with her machines when they fail. | angry
+w | Crafting | high | 3 | stonemason @ Workshop | A great stonemason who is proud to make something that lasts. | work
+w | Tailoring | low | 1 | hat maker @ Shop | A lively hat maker who loves trying on her own hats. | leisure
+w | Tailoring | low | 2 | weaver @ Workshop | A moody weaver whose cloth is bright or dark, depending on the day. | work
+w | Tailoring | low | 3 | clothes mender @ Market | A soft-hearted mender who loves the stories behind people’s old clothes. | talk
+w | Tailoring | high | 1 | costume maker @ Theatre | A famous costume maker who panics before every opening night. | work
+w | Tailoring | high | 2 | dressmaker to the rich @ Shop | A brilliant dressmaker whose rich customers put up with her outbursts. | angry
+w | Tailoring | high | 3 | hat maker @ Shop | A celebrated hat maker who makes bold hats for people with big feelings. | work
+w | Artistry | low | 1 | actor @ Theatre | A dramatic woman who is happy to have a stage for her feelings. | celebrate
+w | Artistry | low | 2 | singer @ Theatre | An emotional singer who often cries in the middle of a song. | work
+w | Artistry | low | 3 | painter @ Art studio | A moody painter who changes her colours whenever her mood changes. | work
+w | Artistry | high | 1 | actor @ Theatre | A great actress who is loved for both her comedies and her tragedies. | work
+w | Artistry | high | 2 | opera singer @ Theatre | A famous opera singer who is difficult to work with but wonderful to hear. | angry
+w | Artistry | high | 3 | dancer @ Theatre | A star dancer who gives everything on stage and is worn out afterwards. | rest

@@ -1,0 +1,252 @@
+m | Melee | low | 1 | bouncer @ Tavern | A big eater who guards a tavern door and gets his meals there. | idle
+m | Melee | low | 2 | wrestling coach @ Fighting school | A hearty man who teaches wrestling and tells his students to eat more. | talk
+m | Melee | low | 3 | caravan guard @ Caravan | A hungry man who guards a caravan and finds the meals too small. | walk
+m | Melee | high | 1 | wrestling coach @ Fighting school | A good-natured man who trains great wrestlers and is proud of them. | celebrate
+m | Melee | high | 2 | royal champion @ Castle | A big eater who fights for the king and enjoys the royal meals. | attack
+m | Melee | high | 3 | monster hunter @ Village | A hungry man who hunts monsters and likes to eat what he kills. | attack
+m | Ranged | low | 1 | hunter @ Cabin in the woods | A big eater who hunts for his own table. | attack
+m | Ranged | low | 2 | gatekeeper @ Castle | A hungry man who guards a gate and waits for his next meal. | idle
+m | Ranged | low | 3 | retiree @ Fishing village | A retired man who enjoys fresh fish every day. | leisure
+m | Ranged | high | 1 | royal huntsman @ Castle | A big eater who brings home the meat for the king’s table. | walk
+m | Ranged | high | 2 | monster hunter @ Village | A hearty man who protects a village that feeds him well. | attack
+m | Ranged | high | 3 | retiree @ Village | A retired archer who now has plenty of time for long meals. | rest
+m | Magic | low | 1 | village wizard @ Village | A good-natured wizard who helps his neighbours and is paid in food. | work
+m | Magic | low | 2 | furnace mage @ Workshop | A hungry man whose work at the hot furnace makes him even hungrier. | work
+m | Magic | low | 3 | fortune teller @ Market | A cheerful fortune teller who compares everybody’s future to food. | talk
+m | Magic | high | 1 | court wizard @ Castle | A famous wizard who likes the castle mostly for its kitchen. | walk
+m | Magic | high | 2 | furnace mage @ Workshop | A master of fire who loves his work but never skips a meal. | work
+m | Magic | high | 3 | rich idler @ Manor | A rich man who spends his days eating well. | rest
+m | Spirit | low | 1 | shrine keeper @ Temple | A hungry man who looks after a shrine and wants to eat the offerings. | idle
+m | Spirit | low | 2 | shaman @ Nomad camp | A hearty shaman who likes the big shared feasts least when he must share. | talk
+m | Spirit | low | 3 | retiree @ Village | A good-natured man who lives quietly and eats often. | rest
+m | Spirit | high | 1 | abbot @ Temple | A hungry abbot who finds the fasting days very hard. | rest
+m | Spirit | high | 2 | high priest @ Temple | A warm-hearted high priest who loves the holy feasts. | celebrate
+m | Spirit | high | 3 | retiree @ Village | A retired holy man who is glad that he never has to fast again. | leisure
+m | Leadership | low | 1 | farm overseer @ Farm | A big eater who runs a farm and likes seeing food grow. | walk
+m | Leadership | low | 2 | village elder @ Village | A good-natured elder who listens to everybody, except at mealtimes. | talk
+m | Leadership | low | 3 | retiree @ Village | A retired leader who only has to decide what to eat. | idle
+m | Leadership | high | 1 | feast master @ Castle | A lover of food who plans the greatest feasts in the kingdom. | work
+m | Leadership | high | 2 | lord @ Manor | A generous lord who gives freely, but not from his own plate. | talk
+m | Leadership | high | 3 | village elder @ Village | A respected elder who makes sure nobody in his village goes hungry. | walk
+m | Negotiation | low | 1 | innkeeper @ Tavern | A friendly innkeeper who eats a lot of what he should sell. | talk
+m | Negotiation | low | 2 | market trader @ Market | A hearty man who sells food and praises it from the heart. | talk
+m | Negotiation | low | 3 | shopkeeper @ Shop | A hungry shopkeeper who closes his shop often to eat. | rest
+m | Negotiation | high | 1 | innkeeper @ Tavern | A hearty host whose inn is famous for its big portions. | celebrate
+m | Negotiation | high | 2 | envoy @ Castle | A good-natured envoy who makes peace over long dinners. | talk
+m | Negotiation | high | 3 | rich idler @ Manor | A rich man who can finally eat as much as he likes. | leisure
+m | Intimidation | low | 1 | bouncer @ Tavern | A good-natured bouncer who only gets angry when somebody disturbs his meal. | angry
+m | Intimidation | low | 2 | toll collector @ Post station | A hungry toll collector who would rather be paid in food. | talk
+m | Intimidation | low | 3 | tax collector @ Town hall | A hearty tax collector who is easier to deal with after lunch. | angry
+m | Intimidation | high | 1 | crime lord @ Tavern | A feared crime lord who does all his business at the dinner table. | talk
+m | Intimidation | high | 2 | rich idler @ Manor | A man people once feared, who now just enjoys his food. | rest
+m | Intimidation | high | 3 | ship’s captain @ Ship | A loud captain who worries most about running out of food at sea. | angry
+m | Roguery | low | 1 | card dealer @ Tavern | A hungry man who deals cards and watches the plates of the players. | idle
+m | Roguery | low | 2 | court jester @ Castle | A cheerful jester who makes people laugh with his big appetite. | celebrate
+m | Roguery | low | 3 | smuggler @ Harbour | A smuggler of fine foods who finds it hard not to eat them. | walk
+m | Roguery | high | 1 | court jester @ Castle | A famous jester who enjoys making the whole court laugh at dinner. | talk
+m | Roguery | high | 2 | smuggler @ Harbour | A master smuggler who brings in the rare foods he loves. | walk
+m | Roguery | high | 3 | crime lord @ Tavern | A friendly crime lord who shares his money but never his supper. | angry
+m | Lore | low | 1 | storyteller @ Tavern | A hearty storyteller who tells stories for his supper. | talk
+m | Lore | low | 2 | postmaster @ Post station | A good-natured postmaster who is always curious about parcels with food. | work
+m | Lore | low | 3 | retiree @ Village | A retired man who likes reading about food almost as much as eating. | leisure
+m | Lore | high | 1 | explorer @ Ship | A famous explorer who travels the world to taste new food. | walk
+m | Lore | high | 2 | monster scholar @ Beast yard | A great scholar who understands monsters because they are always hungry too. | work
+m | Lore | high | 3 | retiree @ Village | An old scholar who is writing down everything he knows about food. | work
+m | Doctor | low | 1 | village healer @ Village | A kind healer who thinks a good meal cures most things. | talk
+m | Doctor | low | 2 | animal doctor @ Farm | A hearty man who heals farm animals and is thanked with food. | work
+m | Doctor | low | 3 | retiree @ Village | A retired healer who does not follow his own advice about eating. | rest
+m | Doctor | high | 1 | village healer @ Village | A great healer who stays in a small village because the food is good. | work
+m | Doctor | high | 2 | royal physician @ Castle | A royal doctor who tells the king to eat less and cannot do it himself. | talk
+m | Doctor | high | 3 | rich idler @ Manor | A famous doctor who now takes care of nothing but his stomach. | leisure
+m | Alchemy | low | 1 | food taster @ Castle | A hungry man who is paid to eat and does not mind the danger. | celebrate
+m | Alchemy | low | 2 | brewer @ Tavern | A hearty man who brews good, filling beer. | work
+m | Alchemy | low | 3 | herbalist @ Garden cottage | A big eater who grows healing herbs and puts most of them in soup. | work
+m | Alchemy | high | 1 | brewer @ Tavern | A famous brewer who makes beer that goes well with a meal. | celebrate
+m | Alchemy | high | 2 | rich idler @ Manor | A rich man who gets bored between meals. | walk
+m | Alchemy | high | 3 | winemaker @ Terraced hill | A master winemaker who loves a long lunch among his vines. | rest
+m | Athletics | low | 1 | miller @ Farm | A strong man who carries flour all day and dreams of bread. | work
+m | Athletics | low | 2 | strongman @ Circus | A cheerful strongman who needs huge meals to stay strong. | celebrate
+m | Athletics | low | 3 | coconut picker @ Fishing village | A hungry man who picks coconuts and eats many of them himself. | work
+m | Athletics | high | 1 | wrestling champion @ Arena | A champion wrestler whose great appetite makes him big and strong. | celebrate
+m | Athletics | high | 2 | strongman @ Circus | A world-famous strongman who is also admired for how much he eats. | work
+m | Athletics | high | 3 | pearl diver @ Fishing village | A great diver who cares more about the oysters than the pearls. | leisure
+m | Survival | low | 1 | truffle hunter @ Village | A man with a good nose for food who hates selling his truffles. | work
+m | Survival | low | 2 | fisher @ Fishing village | A hungry fisher who eats well from his own catch. | work
+m | Survival | low | 3 | frog catcher @ Swamp hut | A man who eats anything and has learned to love frogs. | work
+m | Survival | high | 1 | royal huntsman @ Castle | A skilled huntsman who thinks the best part of a hunt is supper. | talk
+m | Survival | high | 2 | monster hunter @ Village | A great hunter who gets impatient when a monster delays his dinner. | angry
+m | Survival | high | 3 | retiree @ Village | A man who has gone hungry in the wild and enjoys his full pantry. | rest
+m | Nature | low | 1 | farmer @ Farm | A big eater who is happy to grow his own food. | work
+m | Nature | low | 2 | truffle hunter @ Village | A good-natured man who enjoys long walks in search of truffles. | walk
+m | Nature | low | 3 | fruit grower @ Farm | A hungry man who eats fruit straight from his own trees. | leisure
+m | Nature | high | 1 | royal huntsman @ Cabin in the woods | A royal huntsman who knows where to find food in every season. | work
+m | Nature | high | 2 | winemaker @ Terraced hill | A hearty man who grows some of the best grapes in the world. | work
+m | Nature | high | 3 | rich idler @ Manor | A rich man who loves his large kitchen garden. | work
+m | Animal Handling | low | 1 | pig breeder @ Farm | A hearty man who likes his pigs because they enjoy eating too. | work
+m | Animal Handling | low | 2 | beekeeper @ Farm | A man who keeps bees because he loves honey. | work
+m | Animal Handling | low | 3 | cattle breeder @ Farm | A lover of beef who has grown too fond of his cattle. | idle
+m | Animal Handling | high | 1 | stable master @ Castle | A good-natured stable master who always feeds the horses well. | work
+m | Animal Handling | high | 2 | griffin keeper @ Beast yard | A big eater who respects the appetite of his griffins. | work
+m | Animal Handling | high | 3 | retiree @ Fishing village | A retired animal keeper who will share his home with cats, but not his fish. | angry
+m | Cooking | low | 1 | food taster @ Castle | A hungry man who finds the tastes too small. | idle
+m | Cooking | low | 2 | butcher @ Shop | A hearty butcher who loves good meat and knows how to cook it. | talk
+m | Cooking | low | 3 | cheese maker @ Farm | A patient cheese maker who is not patient when it comes to eating it. | work
+m | Cooking | high | 1 | feast master @ Castle | A master of feasts who wants every guest to leave the table full. | work
+m | Cooking | high | 2 | baker @ Bakery | A famous baker who gladly gets up at night for fresh bread. | work
+m | Cooking | high | 3 | cheese maker @ Farm | A great cheese maker who keeps the best cheese for himself. | leisure
+m | Mining | low | 1 | miner @ Mining town | A strong miner who works hard and looks forward to his lunch. | work
+m | Mining | low | 2 | quarry worker @ Mining town | A good-natured man whose heavy work gives him a good reason to eat. | rest
+m | Mining | low | 3 | retiree @ Ranch | A retired miner who enjoys fresh air and big breakfasts. | leisure
+m | Mining | high | 1 | mine foreman @ Mining town | A hearty foreman who makes sure that his miners eat well. | talk
+m | Mining | high | 2 | rich idler @ Manor | A miner who got rich and spends it on good food. | celebrate
+m | Mining | high | 3 | treasure hunter @ Open road | A famous treasure hunter who never travels without plenty of food. | walk
+m | Smithing | low | 1 | kettle maker @ Workshop | A big eater who makes good, large kettles. | work
+m | Smithing | low | 2 | blacksmith @ Village | A hearty village smith who works well between his many meals. | work
+m | Smithing | low | 3 | tinker @ Market | A friendly tinker who likes mending pots because people cook in them. | work
+m | Smithing | high | 1 | blacksmith @ Village | A famous smith who makes customers wait until he has eaten. | leisure
+m | Smithing | high | 2 | furnace mage @ Workshop | A master smith who also uses his magic furnace for cooking. | work
+m | Smithing | high | 3 | royal swordsmith @ Castle | A great swordsmith who secretly prefers making kitchen knives. | work
+m | Crafting | low | 1 | kettle maker @ Workshop | A hungry man who makes kettles and thinks about what goes in them. | idle
+m | Crafting | low | 2 | boat builder @ Fishing village | A hearty man who builds fishing boats and is often given fish. | work
+m | Crafting | low | 3 | potter @ Village | A good-natured potter who makes very big plates and bowls. | work
+m | Crafting | high | 1 | carpenter @ Village | A master carpenter who likes making dinner tables best. | work
+m | Crafting | high | 2 | tunnel builder @ Mining town | A great tunnel builder who hates being far from the kitchen. | angry
+m | Crafting | high | 3 | inventor @ Laboratory | A famous inventor who only wants to invent things for the kitchen. | work
+m | Tailoring | low | 1 | net mender @ Fishing village | A man who mends nets gladly because he loves fish. | work
+m | Tailoring | low | 2 | housekeeper @ Manor | A friendly housekeeper who keeps everything in order except the pantry. | walk
+m | Tailoring | low | 3 | clothes mender @ Market | A good-natured mender whose own clothes keep getting too tight. | work
+m | Tailoring | high | 1 | court tailor @ Castle | A famous tailor who makes clothes that are comfortable at a feast. | work
+m | Tailoring | high | 2 | flag and sail maker @ Fishing village | A master sail maker who enjoys his work and his seafood. | rest
+m | Tailoring | high | 3 | tailor @ Shop | A great tailor who is kind to customers with big bellies. | talk
+m | Artistry | low | 1 | storyteller @ Tavern | A hungry storyteller whose stories are nearly all about food. | talk
+m | Artistry | low | 2 | clown @ Circus | A hearty clown who makes people laugh by eating too much. | celebrate
+m | Artistry | low | 3 | retiree @ Village | A retired man who paints pictures of food for fun. | work
+m | Artistry | high | 1 | cake maker @ Bakery | A famous cake maker who is sad to see his cakes go. | idle
+m | Artistry | high | 2 | opera singer @ Theatre | A great singer with a big voice and an even bigger appetite. | celebrate
+m | Artistry | high | 3 | retiree @ Village | A famous artist who gave up fame for a quiet life with good food. | rest
+w | Melee | low | 1 | bouncer @ Tavern | A hearty woman who likes working at a tavern because supper is close. | idle
+w | Melee | low | 2 | wrestling coach @ Fighting school | A friendly coach who ends every lesson in time for lunch. | celebrate
+w | Melee | low | 3 | caravan guard @ Caravan | A hungry guard who watches the food wagon most closely. | walk
+w | Melee | high | 1 | monster hunter @ Village | A fearless hunter who fights quickly so that she can get back to dinner. | attack
+w | Melee | high | 2 | wrestling coach @ Fighting school | A famous coach who believes that good fighters need good food. | talk
+w | Melee | high | 3 | captain of the guard @ Castle | A good-natured captain who looks after her guards and feeds them well. | talk
+w | Ranged | low | 1 | hunter @ Cabin in the woods | A hungry woman who lives alone and never has to share her meat. | rest
+w | Ranged | low | 2 | trapper @ Cabin in the woods | A big eater who finds waiting for her traps very hard. | idle
+w | Ranged | low | 3 | caravan guard @ Caravan | A hearty guard who enjoys trying the food in every town. | walk
+w | Ranged | high | 1 | royal huntsman @ Castle | A royal huntress who is proud of the meat she brings to the kitchen. | celebrate
+w | Ranged | high | 2 | monster hunter @ Village | A great archer who keeps the village and its food safe from monsters. | attack
+w | Ranged | high | 3 | arena champion @ Arena | A popular champion who thinks about her victory dinner while she fights. | attack
+w | Magic | low | 1 | witch @ Swamp hut | A hungry witch who uses her cauldron mostly for stew. | work
+w | Magic | low | 2 | furnace mage @ Workshop | A good-natured mage who keeps the fire hot and her lunch warm. | work
+w | Magic | low | 3 | village wizard @ Village | A friendly wizard who does small spells for people around dinner time. | walk
+w | Magic | high | 1 | court wizard @ Castle | A great wizard who gets cross when the court calls her away from dinner. | angry
+w | Magic | high | 2 | witch @ Swamp hut | A powerful witch who is feared by many but only wants a good supper. | leisure
+w | Magic | high | 3 | furnace mage @ Workshop | A famous fire mage who is always hungry after using her magic. | rest
+w | Spirit | low | 1 | priest @ Temple | A warm-hearted priest who keeps her prayers short before meals. | talk
+w | Spirit | low | 2 | pilgrim @ Open road | A hungry pilgrim who enjoys the meals along the way most of all. | walk
+w | Spirit | low | 3 | shaman @ Nomad camp | A hearty shaman who asks the spirits for good hunting. | work
+w | Spirit | high | 1 | abbot @ Temple | A kind abbess who has made the temple meals much bigger. | talk
+w | Spirit | high | 2 | shaman @ Nomad camp | A great shaman who finds it hard to fast before talking to the spirits. | idle
+w | Spirit | high | 3 | rich idler @ Manor | A holy woman who finds peace in a quiet house and a full table. | rest
+w | Leadership | low | 1 | farm overseer @ Farm | A hearty overseer who likes the harvest best because of the food. | celebrate
+w | Leadership | low | 2 | dock foreman @ Harbour | A good-natured foreman who is strict about only one thing, the lunch break. | angry
+w | Leadership | low | 3 | village elder @ Village | A friendly elder who settles quarrels by inviting people to eat. | talk
+w | Leadership | high | 1 | feast master @ Manor | A famous feast master who finds it hard to let the guests eat first. | work
+w | Leadership | high | 2 | harbour master @ Harbour | A respected harbour master who looks forward to the ships that bring food. | walk
+w | Leadership | high | 3 | abbot @ Temple | A cheerful abbess who leads a big temple and visits its kitchen often. | walk
+w | Negotiation | low | 1 | innkeeper @ Tavern | A warm innkeeper who likes to eat with her guests. | leisure
+w | Negotiation | low | 2 | market trader @ Market | A hungry trader who spends most of her earnings at the food stalls. | walk
+w | Negotiation | low | 3 | shopkeeper @ Shop | A hearty woman who sells groceries and knows how everything tastes. | talk
+w | Negotiation | high | 1 | innkeeper @ Tavern | A famous innkeeper who would give a guest anything except her own dinner. | talk
+w | Negotiation | high | 2 | guild master @ Town hall | A good-natured guild master who wants every meeting to end before supper. | angry
+w | Negotiation | high | 3 | matchmaker @ Town house | A warm matchmaker who believes that people fall in love over good food. | talk
+w | Intimidation | low | 1 | bouncer @ Tavern | A friendly bouncer who is only frightening when she is hungry. | angry
+w | Intimidation | low | 2 | tax collector @ Town hall | A good-natured tax collector who finds it hard to be strict with cooks. | idle
+w | Intimidation | low | 3 | toll collector @ Post station | A hungry woman who has a quiet job with plenty of time to eat. | rest
+w | Intimidation | high | 1 | bandit chief @ Bandit hideout | A feared bandit chief who mostly robs people of their food. | attack
+w | Intimidation | high | 2 | pirate @ Ship | A hearty pirate who shares the gold fairly but keeps the food. | celebrate
+w | Intimidation | high | 3 | debt collector @ Tavern | A feared debt collector who is much kinder after a good meal. | leisure
+w | Roguery | low | 1 | smuggler @ Harbour | A hungry smuggler who earns just enough to eat well. | rest
+w | Roguery | low | 2 | card dealer @ Tavern | A cheerful card dealer who likes working near a kitchen. | talk
+w | Roguery | low | 3 | rich idler @ Manor | A lucky woman who is rich now and eats all day. | celebrate
+w | Roguery | high | 1 | smuggler @ Harbour | A master smuggler who gives her crew everything except her own rations. | talk
+w | Roguery | high | 2 | spy @ Tavern | A great spy who nobody suspects because she is always just eating. | leisure
+w | Roguery | high | 3 | gambler @ Tavern | A famous gambler who will bet anything but her dinner. | celebrate
+w | Lore | low | 1 | storyteller @ Tavern | A hearty storyteller who often stops her stories to eat. | leisure
+w | Lore | low | 2 | letter writer @ Market | A warm woman who writes letters for people and compares love to food. | work
+w | Lore | low | 3 | postmaster @ Post station | A friendly postmaster who likes to feed hungry travellers, but not from her plate. | talk
+w | Lore | high | 1 | wanderer @ Open road | A wise wanderer who travels to learn how people everywhere cook and eat. | walk
+w | Lore | high | 2 | judge @ Town hall | A respected judge who is fair to everybody but gets impatient before lunch. | angry
+w | Lore | high | 3 | retiree @ Fishing village | A retired scholar who studies the local fish by eating them. | leisure
+w | Doctor | low | 1 | village healer @ Village | A warm healer who brings soup to the sick and wants some too. | walk
+w | Doctor | low | 2 | animal doctor @ Farm | A good-natured animal doctor who worries when an animal will not eat. | work
+w | Doctor | low | 3 | bath keeper @ Hot spring | A friendly bath keeper who likes a warm bath and a big meal afterwards. | rest
+w | Doctor | high | 1 | village healer @ Village | A great healer who never sends anybody away, even at supper time. | work
+w | Doctor | high | 2 | royal physician @ Castle | A royal physician who never tells anybody to eat less. | talk
+w | Doctor | high | 3 | animal doctor @ Farm | A famous animal doctor who loves the big meals farmers give her. | rest
+w | Alchemy | low | 1 | food taster @ Castle | A big eater who loves tasting the fine food of the castle. | leisure
+w | Alchemy | low | 2 | brewer @ Tavern | A cheerful brewer who drinks a little and eats a lot. | work
+w | Alchemy | low | 3 | retiree @ Village | A retired woman who makes her own jams and pickles and eats them quickly. | work
+w | Alchemy | high | 1 | brewer @ Tavern | A great brewer who thinks of beer as a kind of food. | talk
+w | Alchemy | high | 2 | winemaker @ Terraced hill | A famous winemaker who describes every wine by the meal it needs. | talk
+w | Alchemy | high | 3 | witch @ Swamp hut | A master of potions who cares very much about how they taste. | work
+w | Athletics | low | 1 | miller @ Farm | A strong, cheerful miller who is often given fresh bread. | walk
+w | Athletics | low | 2 | coconut picker @ Fishing village | A hearty woman who climbs for coconuts and is hungry again afterwards. | rest
+w | Athletics | low | 3 | dock worker @ Harbour | A strong dock worker who eats more than the rest of the crew. | work
+w | Athletics | high | 1 | wrestling champion @ Arena | A good-natured champion who likes to go to dinner with those she beat. | celebrate
+w | Athletics | high | 2 | pearl diver @ Fishing village | A famous diver who dislikes having to dive on an empty stomach. | idle
+w | Athletics | high | 3 | wrestling coach @ Fighting school | A great wrestler who enjoys training others and eating with them. | work
+w | Survival | low | 1 | truffle hunter @ Cabin in the woods | A hungry woman who keeps more truffles than she sells. | leisure
+w | Survival | low | 2 | hunter @ Cabin in the woods | A cheerful hunter who works hard to feed her own appetite. | attack
+w | Survival | low | 3 | fisher @ Farm | A hearty woman who has her own fish pond and eats from it daily. | work
+w | Survival | high | 1 | royal huntsman @ Cabin in the woods | A great huntress who likes cooking over a fire in the woods. | rest
+w | Survival | high | 2 | ship’s captain @ Ship | A famous captain whose crew is happy because the ship is full of food. | talk
+w | Survival | high | 3 | monster hunter @ Village | A great tracker who often finds monsters by smelling their food. | walk
+w | Nature | low | 1 | miller @ Farm | A good-natured miller who loves the smell of fresh flour. | idle
+w | Nature | low | 2 | mushroom grower @ Cave home | A hungry woman who is content to live among her mushrooms. | work
+w | Nature | low | 3 | truffle hunter @ Village | A cheerful truffle hunter who will not tell anybody where she finds them. | walk
+w | Nature | high | 1 | royal huntsman @ Cabin in the woods | A royal huntress who loves the forest because it is full of food. | walk
+w | Nature | high | 2 | herbalist @ Garden cottage | A famous herbalist who is most interested in the herbs you can eat. | work
+w | Nature | high | 3 | winemaker @ Terraced hill | A great winemaker who has to stop herself from eating the grapes. | work
+w | Animal Handling | low | 1 | pig breeder @ Farm | A woman who loves ham but is also fond of her pigs. | work
+w | Animal Handling | low | 2 | goose keeper @ Farm | A hearty woman who quarrels with her geese when they want her lunch. | angry
+w | Animal Handling | low | 3 | stable master @ Post station | A friendly stable master who never lets a horse go hungry. | work
+w | Animal Handling | high | 1 | stable master @ Post station | A famous stable master who likes the station for its horses and its kitchen. | walk
+w | Animal Handling | high | 2 | dragon keeper @ Beast yard | A great dragon keeper who understands what it is like to be always hungry. | work
+w | Animal Handling | high | 3 | animal doctor @ Farm | A gentle animal doctor who wins the trust of animals with food. | work
+w | Cooking | low | 1 | food taster @ Castle | A hungry woman who thinks she has the best job in the castle. | celebrate
+w | Cooking | low | 2 | baker @ Bakery | A cheerful baker who eats the first loaf every morning. | work
+w | Cooking | low | 3 | noodle cook @ Market | A hearty noodle cook who gives big bowls because she knows hunger. | work
+w | Cooking | high | 1 | feast master @ Manor | A great feast master who is happiest when there is food left over. | rest
+w | Cooking | high | 2 | cake maker @ Bakery | A famous cake maker who tastes everything many times. | work
+w | Cooking | high | 3 | innkeeper @ Tavern | A great cook who runs an inn where nobody leaves hungry. | work
+w | Mining | low | 1 | quarry worker @ Mining town | A strong woman who breaks stone all day and eats all evening. | work
+w | Mining | low | 2 | builder @ Village | A good-natured builder who likes building kitchens and ovens best. | work
+w | Mining | low | 3 | miner @ Mining town | A hungry miner who dislikes being underground when dinner is ready. | idle
+w | Mining | high | 1 | mine owner @ Manor | A rich mine owner who is generous with everything but her food. | talk
+w | Mining | high | 2 | stonemason @ Workshop | A master stonemason who works with care and takes many breaks to eat. | leisure
+w | Mining | high | 3 | retiree @ Village | A retired miner who is glad to eat her lunch in the sun. | rest
+w | Smithing | low | 1 | kettle maker @ Workshop | A cheerful kettle maker who tries out every kettle by cooking in it. | work
+w | Smithing | low | 2 | tinker @ Market | A hearty tinker who mends pans in return for a meal. | talk
+w | Smithing | low | 3 | farrier @ Post station | A friendly farrier who shoes horses and eats with the travellers. | work
+w | Smithing | high | 1 | furnace mage @ Workshop | A great furnace mage who is proud of her fire and always hungry. | work
+w | Smithing | high | 2 | blacksmith @ Village | A famous smith who makes the best pots and pans anywhere. | work
+w | Smithing | high | 3 | weaponsmith @ Castle | A master weaponsmith who works for the castle and eats there too. | walk
+w | Crafting | low | 1 | kettle maker @ Workshop | A hungry woman who lives simply, making kettles and soup. | rest
+w | Crafting | low | 2 | potter @ Village | A good-natured potter who makes dishes that people use every day. | work
+w | Crafting | low | 3 | retiree @ Fishing village | A retired woman who smokes her own fish and lives quietly. | leisure
+w | Crafting | high | 1 | carpenter @ Village | A master carpenter who gladly helps her neighbours, but only after breakfast. | work
+w | Crafting | high | 2 | tunnel builder @ Mining town | A famous tunnel builder who always brings enough food for a long day. | walk
+w | Crafting | high | 3 | retiree @ Village | A retired master who has built herself the kitchen she always wanted. | celebrate
+w | Tailoring | low | 1 | maid @ Castle | A cheerful maid who finds a reason to pass the kitchen often. | walk
+w | Tailoring | low | 2 | clothes mender @ Market | A friendly mender who works with the smell of food around her. | work
+w | Tailoring | low | 3 | net mender @ Fishing village | A hearty woman who does quiet work and gets fresh fish for it. | work
+w | Tailoring | high | 1 | court tailor @ Castle | A famous court tailor who has to keep food away from the fine cloth. | work
+w | Tailoring | high | 2 | weaver @ Village | A master weaver who loses track of everything except mealtimes. | work
+w | Tailoring | high | 3 | rich idler @ Manor | A rich woman who gives her fine clothes away but guards her pantry. | idle
+w | Artistry | low | 1 | singer @ Tavern | A hearty singer who sings for her dinner and enjoys both. | celebrate
+w | Artistry | low | 2 | artist’s model @ Art studio | A good-natured model who finds it hard to sit still without eating. | rest
+w | Artistry | low | 3 | musician @ Tavern | A cheerful musician who plays best when she has eaten. | work
+w | Artistry | high | 1 | cake maker @ Bakery | A famous cake maker whose cakes are beautiful but must above all taste good. | talk
+w | Artistry | high | 2 | opera singer @ Theatre | A great opera singer who is always hungry before the last act. | idle
+w | Artistry | high | 3 | singer @ Tavern | A famous singer who prefers a tavern to a theatre because it serves food. | talk

@@ -1,0 +1,252 @@
+m | Melee | low | 1 | pirate @ Ship | A careless man who spends his loot as soon as the ship lands. | celebrate
+m | Melee | low | 2 | caravan guard @ Caravan | A cheerful guard who likes seeing a new market in every town. | walk
+m | Melee | low | 3 | rich idler @ Manor | A man who enjoys his money and does not think about how long it will last. | rest
+m | Melee | high | 1 | arena champion @ Arena | A famous fighter who loves the prize money and spends all of it. | celebrate
+m | Melee | high | 2 | pirate @ Ship | A feared pirate whose crew loves him because he shares everything. | talk
+m | Melee | high | 3 | royal champion @ Castle | A great fighter who enjoys the fine clothes and good life at court. | idle
+m | Ranged | low | 1 | caravan guard @ Caravan | A friendly guard who spends his wages on the goods he is guarding. | talk
+m | Ranged | low | 2 | trick archer @ Circus | A lively man who loves the bright costumes and the happy crowd. | work
+m | Ranged | low | 3 | rich idler @ Manor | A man who takes up one expensive hobby after another. | leisure
+m | Ranged | high | 1 | shooting champion @ Arena | A champion who wins a lot of money and treats everybody afterwards. | celebrate
+m | Ranged | high | 2 | rich idler @ Manor | A man who shoots for fun now and always has guests. | attack
+m | Ranged | high | 3 | bowyer @ Workshop | A master who makes beautiful bows from the most expensive wood. | work
+m | Magic | low | 1 | rich idler @ Manor | A man who fills his house with magical things he does not need. | leisure
+m | Magic | low | 2 | flying carpet weaver @ Shop | A chatty weaver who is proud of his carpets and sells them gladly. | talk
+m | Magic | low | 3 | stage magician @ Theatre | A cheerful magician who spends more on his show than he earns. | work
+m | Magic | high | 1 | flying carpet weaver @ Shop | A famous weaver who makes carpets for people who love luxury as he does. | work
+m | Magic | high | 2 | stage magician @ Theatre | A great magician who loves giving people a grand show. | celebrate
+m | Magic | high | 3 | rich idler @ Manor | A man who earned a fortune with magic and is happily spending it. | celebrate
+m | Spirit | low | 1 | fortune teller @ Market | A kind fortune teller who likes to promise everybody good luck. | talk
+m | Spirit | low | 2 | pilgrim @ Open road | A man who gave his money away and finds he is happy without it. | walk
+m | Spirit | low | 3 | rich idler @ Manor | A man with everything he wanted who is learning to sit still. | idle
+m | Spirit | high | 1 | rich idler @ Manor | A generous man who gives a large part of his fortune to the poor. | talk
+m | Spirit | high | 2 | high priest @ Temple | A generous high priest who gives freely and loves a splendid temple. | work
+m | Spirit | high | 3 | curse breaker @ Town house | A famous curse breaker who is paid well and never has any savings. | work
+m | Leadership | low | 1 | caravan leader @ Caravan | A cheerful leader who treats his people well and stops at every market. | walk
+m | Leadership | low | 2 | theatre owner @ Theatre | A man who puts all his money into his small theatre. | talk
+m | Leadership | low | 3 | rich idler @ Manor | A man who likes having a house full of friends. | talk
+m | Leadership | high | 1 | feast master @ Manor | A man who loves planning great feasts with somebody else’s money. | work
+m | Leadership | high | 2 | theatre owner @ Theatre | The owner of a famous theatre who spares no cost on his plays. | work
+m | Leadership | high | 3 | rich idler @ Manor | A rich man who pays his servants too much and is loved for it. | idle
+m | Negotiation | low | 1 | shopkeeper @ Shop | A friendly shopkeeper who finally has a little shop of his own. | work
+m | Negotiation | low | 2 | auctioneer @ Market | A lively auctioneer who is excited about everything he sells. | work
+m | Negotiation | low | 3 | market trader @ Market | A chatty trader who buys from the other stalls all day. | talk
+m | Negotiation | high | 1 | rich idler @ Manor | A good bargainer who now pays the full price and does not mind. | walk
+m | Negotiation | high | 2 | auctioneer @ Market | A famous auctioneer who makes people enjoy spending their money. | work
+m | Negotiation | high | 3 | dressmaker to the rich @ Shop | A man who loves fine clothes and talks rich people into buying them. | talk
+m | Intimidation | low | 1 | auctioneer @ Market | A loud auctioneer who wants to bid on things himself. | work
+m | Intimidation | low | 2 | rich idler @ Manor | A man who likes his soft new life and has stopped fighting. | rest
+m | Intimidation | low | 3 | ringmaster @ Circus | A cheerful ringmaster who lets too many people in for free. | work
+m | Intimidation | high | 1 | rich idler @ Manor | A man people once feared who is now known for his parties. | celebrate
+m | Intimidation | high | 2 | auctioneer @ Market | A well-known auctioneer who loves the noise and the high prices. | celebrate
+m | Intimidation | high | 3 | ringmaster @ Circus | The ringmaster of a famous circus, who always wants a bigger show. | talk
+m | Roguery | low | 1 | fence @ Market | A careless man who sells stolen goods and keeps the ones he likes. | talk
+m | Roguery | low | 2 | gambler @ Tavern | A gambler who buys drinks for everybody whenever he wins. | celebrate
+m | Roguery | low | 3 | rich idler @ Manor | A man who got rich by luck and expects to be lucky again. | leisure
+m | Roguery | high | 1 | gambler @ Tavern | A great gambler who enjoys the game and does not fear losing. | work
+m | Roguery | high | 2 | rich idler @ Manor | A former rogue who enjoys buying things instead of stealing them. | talk
+m | Roguery | high | 3 | treasure hunter @ Old ruins | A famous treasure hunter who has to go out again because the money is gone. | work
+m | Lore | low | 1 | rich idler @ Manor | A man who buys many books and means to read them all. | leisure
+m | Lore | low | 2 | relic dealer @ Shop | A dealer who loves old things and pays too much for them. | work
+m | Lore | low | 3 | bookseller @ Shop | A friendly bookseller who gives away books to people who cannot pay. | talk
+m | Lore | high | 1 | antique dealer @ Shop | A great expert who is delighted by every beautiful old thing. | work
+m | Lore | high | 2 | treasure hunter @ Open road | A learned man who enjoys the search as much as the treasure. | walk
+m | Lore | high | 3 | rich idler @ Manor | A man who spends his fortune on a very fine collection. | idle
+m | Doctor | low | 1 | ship’s doctor @ Ship | A cheerful ship’s doctor who loves shopping in foreign harbours. | walk
+m | Doctor | low | 2 | apothecary @ Shop | A kind apothecary who often forgets to ask for the money. | work
+m | Doctor | low | 3 | rich idler @ Manor | A man who is glad to be done with blood and to live well. | rest
+m | Doctor | high | 1 | apothecary @ Shop | A famous apothecary who sells to the rich and gives to the poor. | work
+m | Doctor | high | 2 | royal physician @ Castle | A royal physician who enjoys the high pay and is kind to his patients. | talk
+m | Doctor | high | 3 | rich idler @ Manor | A great doctor who retired rich and pays for other people’s treatment. | idle
+m | Alchemy | low | 1 | perfume maker @ Shop | A cheerful perfume maker who gives everybody something to try. | talk
+m | Alchemy | low | 2 | firework maker @ Laboratory | A man who loves making things that are bright and soon gone. | work
+m | Alchemy | low | 3 | rich idler @ Manor | A man who sleeps late, eats well and is very content. | rest
+m | Alchemy | high | 1 | rich idler @ Manor | A man who can make gold and spends it just as fast. | celebrate
+m | Alchemy | high | 2 | perfume maker @ Shop | A famous perfume maker who uses only the most expensive ingredients. | work
+m | Alchemy | high | 3 | firework maker @ Laboratory | The best firework maker in the world, who loves making a crowd happy. | celebrate
+m | Athletics | low | 1 | dancer @ Theatre | A light-hearted dancer who earns little and enjoys every evening. | work
+m | Athletics | low | 2 | sailor @ Ship | A sailor who has money in the harbour and none at sea. | work
+m | Athletics | low | 3 | rich idler @ Manor | A young man who enjoys games and has plenty of time for them. | leisure
+m | Athletics | high | 1 | wrestling champion @ Arena | A wrestling champion who enjoys being famous and is generous to his fans. | celebrate
+m | Athletics | high | 2 | dancer @ Theatre | A famous dancer who loves beautiful costumes and applause. | work
+m | Athletics | high | 3 | surfer @ Fishing village | A great surfer who is surprised that the best fun costs nothing. | work
+m | Survival | low | 1 | caravan leader @ Caravan | A caravan leader who always packs too much and shares it all. | talk
+m | Survival | low | 2 | gem hunter @ Mining town | A man who lives well after a good find and poorly in between. | work
+m | Survival | low | 3 | treasure hunter @ Open road | A hopeful man who has already planned how to spend his treasure. | walk
+m | Survival | high | 1 | gem hunter @ Mining town | A great gem hunter who gives many of his stones away. | celebrate
+m | Survival | high | 2 | treasure hunter @ Open road | A famous treasure hunter who travels in great comfort. | walk
+m | Survival | high | 3 | rich idler @ Manor | A man who slept outdoors for years and now loves soft beds. | rest
+m | Nature | low | 1 | flower seller @ Market | A friendly flower seller who gives away nearly as many as he sells. | talk
+m | Nature | low | 2 | rich idler @ Manor | A man who enjoys walking in his large garden. | walk
+m | Nature | low | 3 | gardener @ Garden cottage | A man who has a simple life with little money, and likes it. | work
+m | Nature | high | 1 | rich idler @ Manor | A man who spends a fortune on rare plants for his park. | leisure
+m | Nature | high | 2 | rare flower breeder @ Terraced hill | A famous breeder who loves his flowers for their beauty and their price. | work
+m | Nature | high | 3 | winemaker @ Terraced hill | A great winemaker who opens his best bottles for every guest. | celebrate
+m | Animal Handling | low | 1 | coach driver @ Post station | A chatty driver who tells his passengers where the good shops are. | talk
+m | Animal Handling | low | 2 | camel driver @ Caravan | A camel driver who loves the big markets along the way. | walk
+m | Animal Handling | low | 3 | bird keeper @ Castle | A cheerful man who looks after the castle’s beautiful, costly birds. | work
+m | Animal Handling | high | 1 | rich idler @ Manor | A man who keeps many expensive animals and spoils them. | leisure
+m | Animal Handling | high | 2 | horse breeder @ Ranch | A famous horse breeder who spends all he earns on more horses. | work
+m | Animal Handling | high | 3 | snake charmer @ Market | A famous snake charmer who is happy among the crowds and the stalls. | work
+m | Cooking | low | 1 | innkeeper @ Tavern | A generous innkeeper who lets too many guests eat for free. | talk
+m | Cooking | low | 2 | sweet maker @ Shop | A happy man who runs a little sweet shop. | work
+m | Cooking | low | 3 | rich idler @ Manor | A man who spends most of his money on good food. | rest
+m | Cooking | high | 1 | rich idler @ Manor | A great cook who gives wonderful dinners for his friends. | work
+m | Cooking | high | 2 | feast master @ Manor | A famous feast master who always serves more than anybody can eat. | celebrate
+m | Cooking | high | 3 | sweet maker @ Shop | A famous sweet maker whose sweets are a luxury people love to buy. | work
+m | Mining | low | 1 | gold digger @ Mining town | A gold digger who spends in the evening what he finds in the day. | work
+m | Mining | low | 2 | treasure hunter @ Open road | A cheerful treasure hunter who is often broke and never worried. | walk
+m | Mining | low | 3 | rich idler @ Manor | A man who worked hard underground and now enjoys nice clothes. | idle
+m | Mining | high | 1 | treasure hunter @ Open road | A great treasure hunter who has won and spent several fortunes. | celebrate
+m | Mining | high | 2 | gem cutter @ Shop | A master gem cutter who finds it hard to let the best stones go. | work
+m | Mining | high | 3 | rich idler @ Manor | A man who became rich from gems and gives generous presents. | talk
+m | Smithing | low | 1 | goldsmith @ Workshop | A man who enjoys working with gold, even when it is not his. | work
+m | Smithing | low | 2 | tinker @ Market | A chatty tinker who mends things for people and charges too little. | talk
+m | Smithing | low | 3 | gunsmith @ Workshop | A gunsmith who is delighted by every new kind of gun. | work
+m | Smithing | high | 1 | goldsmith @ Workshop | A famous goldsmith who makes splendid things for kings. | work
+m | Smithing | high | 2 | inventor @ Laboratory | A brilliant inventor who spends all his money on the next idea. | work
+m | Smithing | high | 3 | rich idler @ Manor | A great smith who does no work now and does not miss it. | rest
+m | Crafting | low | 1 | toymaker @ Shop | A kind toymaker who enjoys toys as much as his customers do. | work
+m | Crafting | low | 2 | glassblower @ Workshop | A careless man who makes pretty glass and breaks some of it. | work
+m | Crafting | low | 3 | shoemaker @ Workshop | A shoemaker who makes good shoes and owns too many himself. | work
+m | Crafting | high | 1 | toymaker @ Shop | A famous toymaker who loves giving his toys away. | celebrate
+m | Crafting | high | 2 | inventor @ Laboratory | A famous inventor who is always excited about his newest thing. | talk
+m | Crafting | high | 3 | rich idler @ Manor | A man who keeps building new parts onto his house. | leisure
+m | Tailoring | low | 1 | hat maker @ Shop | A man who loves hats and is happy to make them. | work
+m | Tailoring | low | 2 | tailor @ Shop | A tailor who enjoys seeing ordinary people in nice new clothes. | work
+m | Tailoring | low | 3 | flying carpet weaver @ Shop | A cheerful weaver who works hard when his money has run out. | work
+m | Tailoring | high | 1 | hat maker @ Shop | A famous hat maker who decides what people wear. | talk
+m | Tailoring | high | 2 | dressmaker to the rich @ Town house | A great dressmaker who is happiest with silk and rich customers. | work
+m | Tailoring | high | 3 | rich idler @ Manor | A well-dressed man who has far too many clothes. | walk
+m | Artistry | low | 1 | rich idler @ Manor | A man who buys the work of poor artists to help them. | talk
+m | Artistry | low | 2 | painter @ Art studio | A cheerful painter who buys the best colours and is always short of money. | work
+m | Artistry | low | 3 | theatre owner @ Theatre | A generous man who gives young actors a chance in his theatre. | talk
+m | Artistry | high | 1 | rich idler @ Manor | A great artist who only paints for pleasure now. | work
+m | Artistry | high | 2 | actor @ Theatre | A famous actor who enjoys the attention and the grand life. | celebrate
+m | Artistry | high | 3 | goldsmith @ Workshop | A great artist in gold who never counts what it costs. | work
+w | Melee | low | 1 | pirate @ Ship | A cheerful pirate who likes the treasure more than the fighting. | celebrate
+w | Melee | low | 2 | caravan guard @ Caravan | A guard who enjoys travelling and brings presents home for everybody. | walk
+w | Melee | low | 3 | rich idler @ Manor | A woman who has put away her sword and enjoys pretty things. | leisure
+w | Melee | high | 1 | royal champion @ Arena | A great champion who wants to look splendid when she fights. | attack
+w | Melee | high | 2 | weaponsmith @ Workshop | A famous weaponsmith who makes swords as beautiful as they are sharp. | work
+w | Melee | high | 3 | pirate @ Ship | A famous pirate who takes from the rich and spends it in every port. | attack
+w | Ranged | low | 1 | caravan guard @ Caravan | A guard who takes good care of the goods because she loves them. | idle
+w | Ranged | low | 2 | gunsmith @ Workshop | A chatty gunsmith who is proud of her work and loves showing it. | talk
+w | Ranged | low | 3 | rich idler @ Manor | A woman who is learning that she cannot spend money forever. | idle
+w | Ranged | high | 1 | shooting champion @ Arena | A champion who lives very well from her prizes. | celebrate
+w | Ranged | high | 2 | falconer @ Castle | A great falconer who enjoys an expensive sport that the king pays for. | work
+w | Ranged | high | 3 | gunsmith @ Workshop | A master gunsmith who makes richly decorated guns for rich people. | work
+w | Magic | low | 1 | rich idler @ Manor | A woman who uses her little magic to amuse her guests. | work
+w | Magic | low | 2 | flying carpet weaver @ Shop | A weaver who is happy making something that gives people so much fun. | work
+w | Magic | low | 3 | enchanter @ Workshop | A friendly enchanter who makes ordinary things a little nicer. | work
+w | Magic | high | 1 | flying carpet weaver @ Shop | A famous weaver who tells everybody they need a new carpet. | talk
+w | Magic | high | 2 | enchanter @ Workshop | A great enchanter who puts too much magic into everything. | work
+w | Magic | high | 3 | rich idler @ Manor | A powerful mage who prefers comfort and company to study. | rest
+w | Spirit | low | 1 | fortune teller @ Market | A chatty fortune teller who spends her earnings before she goes home. | talk
+w | Spirit | low | 2 | curse breaker @ Town house | A curse breaker who helps people who bought the wrong thing. | work
+w | Spirit | low | 3 | rich idler @ Manor | A generous woman who cannot say no when somebody needs money. | talk
+w | Spirit | high | 1 | rich idler @ Manor | A woman who found that giving makes her happier than buying. | idle
+w | Spirit | high | 2 | curse breaker @ Town house | A famous curse breaker who loves the strange treasures people bring her. | work
+w | Spirit | high | 3 | tea master @ Terraced hill | A tea master who serves her finest tea to everybody, rich or poor. | work
+w | Leadership | low | 1 | theatre owner @ Theatre | A woman whose small theatre earns little and makes her very happy. | talk
+w | Leadership | low | 2 | caravan leader @ Caravan | A caravan leader who buys more than she sells. | walk
+w | Leadership | low | 3 | ringmaster @ Circus | A lively ringmaster who loves her circus and feeds everybody well. | work
+w | Leadership | high | 1 | feast master @ Castle | A woman who plans royal feasts and enjoys having no limit on costs. | work
+w | Leadership | high | 2 | lord @ Manor | A generous lord whose people like her and whose treasury is empty. | talk
+w | Leadership | high | 3 | rich idler @ Manor | A great leader who now only gives orders for parties. | work
+w | Negotiation | low | 1 | shopkeeper @ Shop | A happy shopkeeper who wants to keep all the nice things herself. | talk
+w | Negotiation | low | 2 | auctioneer @ Market | A cheerful auctioneer who understands people who want to buy. | work
+w | Negotiation | low | 3 | rich idler @ Manor | A woman who spends her days shopping and chatting. | walk
+w | Negotiation | high | 1 | dressmaker to the rich @ Shop | A famous dressmaker who loves to talk about clothes with rich ladies. | talk
+w | Negotiation | high | 2 | rich idler @ Manor | A rich woman who has many visitors because she gives so freely. | idle
+w | Negotiation | high | 3 | antique dealer @ Shop | A top dealer who gets the best prices and spends the profit at once. | work
+w | Intimidation | low | 1 | auctioneer @ Market | A loud, cheerful auctioneer who has the busiest stand in the market. | work
+w | Intimidation | low | 2 | rich idler @ Manor | A woman who enjoys having a big, beautiful house. | leisure
+w | Intimidation | low | 3 | ringmaster @ Circus | A ringmaster who always promises the crowd something new. | talk
+w | Intimidation | high | 1 | auctioneer @ Market | A famous auctioneer who can sell anything to anybody. | work
+w | Intimidation | high | 2 | rich idler @ Manor | A woman who frightens the people who come to collect her debts. | angry
+w | Intimidation | high | 3 | pirate @ Ship | A feared pirate who loves fine clothes and hates getting them dirty. | angry
+w | Roguery | low | 1 | fence @ Market | A chatty woman who sells stolen goods and never asks where they came from. | talk
+w | Roguery | low | 2 | relic dealer @ Shop | A dealer who sells relics that are not always real. | work
+w | Roguery | low | 3 | gambler @ Tavern | A gambler who loses often and is cheerful about it. | work
+w | Roguery | high | 1 | smuggler @ Harbour | A great smuggler who brings in luxury goods that people cannot get otherwise. | walk
+w | Roguery | high | 2 | rich idler @ Manor | A clever woman who tricked her way to a fortune and shares it. | celebrate
+w | Roguery | high | 3 | gambler @ Tavern | A famous gambler who is rich one day and poor the next. | celebrate
+w | Lore | low | 1 | bookseller @ Shop | A bookseller who happily tells everybody about the newest books. | talk
+w | Lore | low | 2 | relic dealer @ Shop | A woman who enjoys the stories behind the old things she sells. | work
+w | Lore | low | 3 | rich idler @ Manor | A woman who finally has time to read in comfort. | leisure
+w | Lore | high | 1 | antique dealer @ Shop | A famous dealer whose shop is full of things she could not resist. | idle
+w | Lore | high | 2 | treasure hunter @ Open road | A learned treasure hunter who needs a lot of money for her journeys. | walk
+w | Lore | high | 3 | novelist @ Town house | A famous novelist who has to write because she spends so much. | work
+w | Doctor | low | 1 | apothecary @ Shop | A chatty apothecary who always has something new to recommend. | talk
+w | Doctor | low | 2 | bath keeper @ Hot spring | A friendly bath keeper who likes to see people enjoy themselves. | work
+w | Doctor | low | 3 | rich idler @ Manor | A woman who looks after her friends and likes to spoil them. | talk
+w | Doctor | high | 1 | apothecary @ Shop | A great apothecary who buys the best medicines, whatever they cost. | work
+w | Doctor | high | 2 | royal physician @ Castle | A royal physician who keeps the whole court cheerful and healthy. | work
+w | Doctor | high | 3 | herbalist @ Garden cottage | A famous herbalist who lives simply because she gives her money away. | work
+w | Alchemy | low | 1 | perfume maker @ Shop | A woman who loves small luxuries and makes them for ordinary people. | work
+w | Alchemy | low | 2 | candle maker @ Workshop | A candle maker who burns too many of her own candles. | work
+w | Alchemy | low | 3 | rich idler @ Manor | A woman who buys whatever is new and soon forgets it. | leisure
+w | Alchemy | high | 1 | perfume maker @ Shop | A famous perfume maker whose perfumes every rich person wants. | talk
+w | Alchemy | high | 2 | rich idler @ Manor | A great alchemist who has enough gold and enjoys being lazy. | rest
+w | Alchemy | high | 3 | alchemist @ Laboratory | A great alchemist whose work costs more gold than it makes. | work
+w | Athletics | low | 1 | rich idler @ Manor | A lively woman who loves dancing at her own parties. | celebrate
+w | Athletics | low | 2 | pearl diver @ Fishing village | A pearl diver who enjoys never knowing what she will find. | work
+w | Athletics | low | 3 | dancer @ Theatre | A dancer who spends her pay on costumes and shoes. | work
+w | Athletics | high | 1 | dancer @ Theatre | A famous dancer who gets many presents and gives them to others. | work
+w | Athletics | high | 2 | juggler @ Circus | A brilliant juggler who is careless with everything except her juggling. | work
+w | Athletics | high | 3 | pearl diver @ Fishing village | The best pearl diver there is, who treats the whole village. | talk
+w | Survival | low | 1 | treasure hunter @ Open road | A treasure hunter who finds a little and spends it in the next town. | walk
+w | Survival | low | 2 | caravan leader @ Caravan | A talkative leader who knows every shop on the route. | talk
+w | Survival | low | 3 | rich idler @ Manor | A woman who enjoys being warm and well fed after hard years. | rest
+w | Survival | high | 1 | treasure hunter @ Open road | A great treasure hunter who can live without comfort but would rather not. | walk
+w | Survival | high | 2 | gem hunter @ Mining town | A famous gem hunter who keeps the prettiest stones to wear. | work
+w | Survival | high | 3 | explorer @ Ship | A great explorer who comes home with many gifts and no money. | celebrate
+w | Nature | low | 1 | flower seller @ Market | A cheerful flower seller who loves chatting with her customers. | talk
+w | Nature | low | 2 | rich idler @ Manor | A woman who always has fresh flowers in every room. | leisure
+w | Nature | low | 3 | bird keeper @ Castle | A woman who enjoys caring for bright and noisy birds. | work
+w | Nature | high | 1 | rich idler @ Manor | A woman who opens her beautiful gardens to everybody. | walk
+w | Nature | high | 2 | rare flower breeder @ Terraced hill | A famous breeder whose flowers cost a fortune, and she gives them to friends. | talk
+w | Nature | high | 3 | gardener @ Manor | A great gardener who makes splendid gardens with a rich family’s money. | work
+w | Animal Handling | low | 1 | camel driver @ Caravan | A camel driver whose camels carry a lot of her own shopping. | walk
+w | Animal Handling | low | 2 | rich idler @ Manor | A woman who treats her pets like honoured guests. | leisure
+w | Animal Handling | low | 3 | pigeon keeper @ Town house | A chatty woman who keeps pigeons and feeds them too well. | work
+w | Animal Handling | high | 1 | racehorse trainer @ Ranch | A great trainer who bets all her money on her own horses. | celebrate
+w | Animal Handling | high | 2 | rich idler @ Manor | A woman who owns very fine horses and rides for pleasure. | idle
+w | Animal Handling | high | 3 | falconer @ Castle | A royal falconer who is proud of her birds and tells everybody about them. | talk
+w | Cooking | low | 1 | sweet maker @ Shop | A generous sweet maker who always puts a few extra in the bag. | work
+w | Cooking | low | 2 | rich idler @ Manor | A woman who likes feeding everybody who comes to her house. | talk
+w | Cooking | low | 3 | noodle cook @ Market | A cheerful noodle cook who gives big bowls for a small price. | work
+w | Cooking | high | 1 | feast master @ Manor | A famous feast master who wants every guest to feel rich for one evening. | work
+w | Cooking | high | 2 | cake maker @ Bakery | A famous cake maker who makes huge, expensive cakes. | work
+w | Cooking | high | 3 | rich idler @ Manor | A great cook who now enjoys having other people cook for her. | rest
+w | Mining | low | 1 | gem hunter @ Mining town | A gem hunter who is patient with stones but not with money. | work
+w | Mining | low | 2 | gold digger @ Mining town | A gold digger who is sure that tomorrow will be her lucky day. | work
+w | Mining | low | 3 | sculptor @ Art studio | A sculptor who spends her earnings on better stone. | work
+w | Mining | high | 1 | gem hunter @ Mining town | A great gem hunter who buys drinks for the whole town after a find. | celebrate
+w | Mining | high | 2 | gem cutter @ Shop | A famous gem cutter who enjoys being among sparkling things all day. | work
+w | Mining | high | 3 | rich idler @ Manor | A woman with a fortune in gems who sells them one by one. | idle
+w | Smithing | low | 1 | goldsmith @ Workshop | A goldsmith who makes pretty things that ordinary people can afford. | work
+w | Smithing | low | 2 | tinker @ Market | A tinker who buys broken things because she feels sorry for them. | work
+w | Smithing | low | 3 | rich idler @ Manor | A woman who likes giving her friends expensive presents. | talk
+w | Smithing | high | 1 | gem cutter @ Shop | A master gem cutter who tells every customer to buy the bigger stone. | talk
+w | Smithing | high | 2 | goldsmith @ Workshop | A famous goldsmith who wears a lot of her own work. | work
+w | Smithing | high | 3 | rich idler @ Manor | A woman who worked hard for her money and spends it easily. | celebrate
+w | Crafting | low | 1 | shoemaker @ Workshop | A kind shoemaker who gives shoes to people who have none. | work
+w | Crafting | low | 2 | rich idler @ Manor | A woman who changes her furniture all the time. | leisure
+w | Crafting | low | 3 | potter @ Workshop | A potter who gives her pots and cups to all her neighbours. | work
+w | Crafting | high | 1 | toymaker @ Shop | A famous toymaker who is always delighted with her newest toy. | work
+w | Crafting | high | 2 | architect @ Town house | A great architect whose buildings are beautiful and always cost too much. | talk
+w | Crafting | high | 3 | rich idler @ Manor | A woman who pays for things her town needs. | talk
+w | Tailoring | low | 1 | hat maker @ Shop | A hat maker who wears a different hat every day. | talk
+w | Tailoring | low | 2 | tailor @ Shop | A good tailor who uses better cloth than her customers pay for. | work
+w | Tailoring | low | 3 | rich idler @ Manor | A woman who loves dressing up, even when nobody is coming. | idle
+w | Tailoring | high | 1 | hat maker @ Shop | A famous hat maker whose hats are bright, big and expensive. | work
+w | Tailoring | high | 2 | dressmaker to the rich @ Town house | A great dressmaker who earns a lot and spends it all on silk. | work
+w | Tailoring | high | 3 | flying carpet weaver @ Shop | A master weaver who takes her time and makes very fine carpets. | work
+w | Artistry | low | 1 | goldsmith @ Workshop | A cheerful goldsmith who is always a little behind with the rent. | work
+w | Artistry | low | 2 | rich idler @ Manor | A woman who tries every art and enjoys them all. | leisure
+w | Artistry | low | 3 | artist’s model @ Art studio | A chatty model who likes the fine clothes but finds it hard to keep still. | talk
+w | Artistry | high | 1 | rich idler @ Manor | A famous artist who fills her house with other artists and pays for everything. | celebrate
+w | Artistry | high | 2 | goldsmith @ Workshop | A great goldsmith who loves making gifts for people to give. | work
+w | Artistry | high | 3 | theatre owner @ Theatre | The owner of a great theatre, who pays her actors very well. | talk

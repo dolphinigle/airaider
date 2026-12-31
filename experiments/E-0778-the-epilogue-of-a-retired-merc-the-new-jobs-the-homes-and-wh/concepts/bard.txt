@@ -1,0 +1,252 @@
+m | Melee | low | 1 | caravan guard @ Caravan | A bard who guards a caravan and sings to the travellers on the way. | walk
+m | Melee | low | 2 | bouncer @ Tavern | A quick talker who would rather joke with drunks than throw them out. | talk
+m | Melee | low | 3 | pirate @ Ship | A song-loving man who enjoys the life of a pirate on a small ship. | celebrate
+m | Melee | high | 1 | pirate @ Ship | A feared pirate who makes songs about the brave deeds of his crew. | attack
+m | Melee | high | 2 | arena trainer @ Arena | A lively man who trains champions and is proud to sing about them. | talk
+m | Melee | high | 3 | monster hunter @ Open road | A famous monster hunter who makes every monster bigger in his songs. | attack
+m | Ranged | low | 1 | caravan guard @ Caravan | A talkative man who finds guarding a caravan too quiet for his taste. | idle
+m | Ranged | low | 2 | trick archer @ Circus | A charming man who likes shooting arrows for a cheering crowd. | work
+m | Ranged | low | 3 | monster hunter @ Open road | A bard who hunts small monsters and sings about them as big ones. | walk
+m | Ranged | high | 1 | trick archer @ Circus | A famous archer who sings rhymes while he does his tricks. | work
+m | Ranged | high | 2 | monster hunter @ Open road | A great hunter who sings about the people he hunts monsters with. | talk
+m | Ranged | high | 3 | bowyer @ Workshop | A master bow maker who loves hearing what heroes do with his bows. | leisure
+m | Magic | low | 1 | stage magician @ Theatre | A quick, charming man who does simple magic tricks and talks in rhyme. | work
+m | Magic | low | 2 | fortune teller @ Circus | A kind bard who tells people a better future than he sees. | talk
+m | Magic | low | 3 | flying carpet weaver @ Caravan | A cheerful man who weaves flying carpets and likes life on the road. | work
+m | Magic | high | 1 | stage magician @ Theatre | A great magician who puts songs and old heroes into his shows. | celebrate
+m | Magic | high | 2 | court wizard @ Castle | A lively court wizard who finds the castle too serious for him. | leisure
+m | Magic | high | 3 | flying carpet weaver @ Caravan | A master weaver who sings his spells into the best flying carpets. | work
+m | Spirit | low | 1 | pilgrim @ Open road | A bard who walks to holy places and sings with other pilgrims. | walk
+m | Spirit | low | 2 | ghost keeper @ Graveyard | A friendly man who sings for the ghosts so they feel less lonely. | work
+m | Spirit | low | 3 | shaman @ Nomad camp | A shaman who sings the old spirit songs for his small camp. | work
+m | Spirit | high | 1 | pilgrim @ Open road | A well-known pilgrim who is slowly learning to enjoy silence. | rest
+m | Spirit | high | 2 | shaman @ Nomad camp | A great shaman whose songs calm even the strongest spirits. | work
+m | Spirit | high | 3 | ghost keeper @ Graveyard | A famous ghost keeper who listens to the dead and sings their stories. | talk
+m | Leadership | low | 1 | theatre owner @ Theatre | A bard who runs a small theatre and loves every show in it. | celebrate
+m | Leadership | low | 2 | caravan leader @ Caravan | A cheerful leader who keeps a tired caravan going with songs. | walk
+m | Leadership | low | 3 | night watch sergeant @ Town hall | A watch sergeant whose reports are more exciting than what really happened. | talk
+m | Leadership | high | 1 | theatre owner @ Theatre | The owner of a great theatre who enjoys making other singers famous. | work
+m | Leadership | high | 2 | feast master @ Castle | A lively man who runs royal feasts and makes sure there is music. | celebrate
+m | Leadership | high | 3 | royal adviser @ Castle | A charming adviser who struggles to give the king the plain facts. | talk
+m | Negotiation | low | 1 | innkeeper @ Tavern | A friendly innkeeper who likes his guests and the stories they bring. | talk
+m | Negotiation | low | 2 | auctioneer @ Market | A fast talker who has fun selling ordinary things at the market. | work
+m | Negotiation | low | 3 | postmaster @ Post station | A chatty postmaster who enjoys the news that comes from everywhere. | idle
+m | Negotiation | high | 1 | innkeeper @ Tavern | A famous innkeeper who makes every guest feel like a hero. | talk
+m | Negotiation | high | 2 | auctioneer @ Market | A great auctioneer who describes everything as better than it is. | work
+m | Negotiation | high | 3 | envoy @ Castle | A charming envoy who makes peace by praising both sides. | talk
+m | Intimidation | low | 1 | arena announcer @ Arena | A loud, happy announcer who makes every small fight sound great. | work
+m | Intimidation | low | 2 | ringmaster @ Circus | A bard who proudly presents the artists of a small circus. | celebrate
+m | Intimidation | low | 3 | auctioneer @ Market | A lively auctioneer who gets cross when the crowd does not listen. | angry
+m | Intimidation | high | 1 | ringmaster @ Circus | A famous ringmaster who holds a huge crowd with his rich voice. | work
+m | Intimidation | high | 2 | pirate @ Ship | A pirate who is feared mostly because of the songs about his crew. | attack
+m | Intimidation | high | 3 | auctioneer @ Market | A great auctioneer who misses having time for his songs. | leisure
+m | Roguery | low | 1 | court jester @ Castle | A quick-witted man who enjoys making a small court laugh. | work
+m | Roguery | low | 2 | pirate @ Ship | A pirate who joined for the adventure and finds the work hard. | rest
+m | Roguery | low | 3 | treasure hunter @ Open road | A treasure hunter who finds little gold but plenty to sing about. | walk
+m | Roguery | high | 1 | court jester @ Castle | A famous jester who can sing the truth to the king. | work
+m | Roguery | high | 2 | spy @ Tavern | A master spy who sings in taverns and listens to everyone. | leisure
+m | Roguery | high | 3 | treasure hunter @ Open road | A great treasure hunter who loves the search more than the gold. | celebrate
+m | Lore | low | 1 | storyteller @ Tavern | A bard who is happy telling old stories in a village tavern. | talk
+m | Lore | low | 2 | novelist @ Town house | A lively man who finds it hard to sit still and write books. | work
+m | Lore | low | 3 | wanderer @ Open road | A wandering bard who collects songs from the villages he visits. | walk
+m | Lore | high | 1 | wanderer @ Open road | A famous wanderer who knows more old songs than anyone alive. | talk
+m | Lore | high | 2 | historian @ Library | A great historian who finds it hard to leave the facts alone. | work
+m | Lore | high | 3 | novelist @ Town house | A famous novelist who writes about the friends he once fought beside. | work
+m | Doctor | low | 1 | ship’s doctor @ Ship | A ship’s doctor who cheers up sick sailors with songs. | work
+m | Doctor | low | 2 | bath keeper @ Hot spring | A cheerful man who enjoys an easy life keeping a warm bath. | rest
+m | Doctor | low | 3 | village healer @ Village | A friendly healer who likes visiting people and hearing about their lives. | talk
+m | Doctor | high | 1 | village healer @ Village | A great healer who prefers a small village to a famous post. | work
+m | Doctor | high | 2 | apothecary @ Shop | A master apothecary who teaches people about medicine in simple rhymes. | talk
+m | Doctor | high | 3 | masseur @ Hot spring | A famous masseur who hums while he works and helps people relax. | work
+m | Alchemy | low | 1 | brewer @ Tavern | A bard who brews good beer and likes to see people sing. | work
+m | Alchemy | low | 2 | firework maker @ Laboratory | A lively man who loves the bang and colour of his fireworks. | celebrate
+m | Alchemy | low | 3 | perfume maker @ Shop | A charming perfume maker who loves finding names for his scents. | idle
+m | Alchemy | high | 1 | brewer @ Tavern | A master brewer whose beer is loved wherever people sing. | celebrate
+m | Alchemy | high | 2 | firework maker @ Laboratory | A great firework maker who tells heroes’ tales in the night sky. | work
+m | Alchemy | high | 3 | winemaker @ Terraced hill | A famous winemaker who has found a slower life among his vines. | rest
+m | Athletics | low | 1 | wanderer @ Open road | A bard who walks from town to town and is never bored. | walk
+m | Athletics | low | 2 | sailor @ Ship | A sailor who leads the singing while the crew pulls the ropes. | work
+m | Athletics | low | 3 | dancer @ Theatre | A cheerful man who enjoys dancing at a little theatre. | work
+m | Athletics | high | 1 | juggler @ Circus | A great juggler who sings and jokes while he throws. | work
+m | Athletics | high | 2 | wanderer @ Open road | A famous wanderer who sometimes wishes he had a home. | idle
+m | Athletics | high | 3 | dancer @ Theatre | A star dancer who tells the stories of heroes with his dance. | work
+m | Survival | low | 1 | wanderer @ Open road | A bard who lives simply outdoors and makes songs about what he sees. | leisure
+m | Survival | low | 2 | guide @ Caravan | A talkative guide who has a story for every place they pass. | talk
+m | Survival | low | 3 | ferryman @ Village | A friendly ferryman who sings for his passengers as they cross. | talk
+m | Survival | high | 1 | wanderer @ Open road | A great wanderer who is happiest with new places ahead of him. | walk
+m | Survival | high | 2 | explorer @ Ship | A famous explorer whose reports are hard for people to believe. | talk
+m | Survival | high | 3 | mountain guide @ Mountain hut | A master mountain guide who misses company when the snow comes. | leisure
+m | Nature | low | 1 | date grower @ Nomad camp | A cheerful man who grows dates and sings in camp at night. | leisure
+m | Nature | low | 2 | bird keeper @ Sacred grove | A song-loving man who learns new tunes from his birds. | idle
+m | Nature | low | 3 | flower seller @ Market | A charming flower seller who gives his customers a rhyme with their flowers. | talk
+m | Nature | high | 1 | winemaker @ Terraced hill | A great winemaker who sings with his pickers at the harvest. | celebrate
+m | Nature | high | 2 | forest sage @ Sacred grove | A wise man of the forest who still talks more than he listens. | talk
+m | Nature | high | 3 | gardener @ Garden cottage | A master gardener who is surprised how much he likes quiet work. | work
+m | Animal Handling | low | 1 | snake charmer @ Market | A bard who plays music for snakes and a small crowd. | work
+m | Animal Handling | low | 2 | shepherd @ Ranch | A shepherd who has only his sheep to sing to. | leisure
+m | Animal Handling | low | 3 | coach driver @ Post station | A chatty coach driver who enjoys having new passengers every day. | talk
+m | Animal Handling | high | 1 | snake charmer @ Market | A famous snake charmer who can calm any snake with a tune. | work
+m | Animal Handling | high | 2 | stable master @ Post station | A great stable master who is proud of his fast horses. | work
+m | Animal Handling | high | 3 | dragon keeper @ Cave home | A dragon keeper who wants people to love dragons as he does. | work
+m | Cooking | low | 1 | barkeep @ Tavern | A quick, friendly barkeep who keeps his guests in a good mood. | talk
+m | Cooking | low | 2 | ship’s cook @ Ship | A cheerful cook who feeds hungry sailors and sings in the kitchen. | work
+m | Cooking | low | 3 | innkeeper @ Tavern | An innkeeper who cooks simple food and gives singers a free meal. | work
+m | Cooking | high | 1 | innkeeper @ Tavern | A great cook whose inn is full of music every night. | celebrate
+m | Cooking | high | 2 | winemaker @ Terraced hill | A famous winemaker who has something nice to say about every wine. | talk
+m | Cooking | high | 3 | ship’s cook @ Ship | A master cook who chose a life at sea over a palace. | work
+m | Mining | low | 1 | treasure hunter @ Open road | A hopeful man who digs for treasure he has heard of in songs. | walk
+m | Mining | low | 2 | miner @ Mining town | A miner who makes the hard days easier for others with songs. | work
+m | Mining | low | 3 | stonemason @ Graveyard | A kind stonemason who puts short verses on people’s gravestones. | work
+m | Mining | high | 1 | treasure hunter @ Open road | A famous treasure hunter who is running out of new things to find. | rest
+m | Mining | high | 2 | archaeologist @ Old ruins | A great archaeologist who wants forgotten heroes to be known again. | work
+m | Mining | high | 3 | stonemason @ Graveyard | A master stonemason who makes sure great people are remembered. | idle
+m | Smithing | low | 1 | tinker @ Open road | A travelling tinker who mends pots and brings news and songs. | walk
+m | Smithing | low | 2 | farrier @ Post station | A farrier who likes talking with travellers while he shoes their horses. | talk
+m | Smithing | low | 3 | blacksmith @ Village | A cheerful blacksmith who sings to the beat of his hammer. | work
+m | Smithing | high | 1 | bell founder @ Workshop | A great bell maker who cares about the sound above everything. | work
+m | Smithing | high | 2 | weaponsmith @ Workshop | A master weaponsmith who gives every sword a name and a song. | work
+m | Smithing | high | 3 | enchanter @ Workshop | A famous enchanter who uses rhymes to put magic into metal. | work
+m | Crafting | low | 1 | puppeteer @ Theatre | A bard who tells his old company’s adventures with puppets. | work
+m | Crafting | low | 2 | boat builder @ Harbour | A song-loving man who enjoys building boats with a good crew. | work
+m | Crafting | low | 3 | shoemaker @ Village | A lively shoemaker who often stops work because he has a new song. | leisure
+m | Crafting | high | 1 | instrument maker @ Workshop | A master instrument maker who loves hearing others play his work. | work
+m | Crafting | high | 2 | stonemason @ Graveyard | A great stonemason who writes kinder words about the dead than they earned. | work
+m | Crafting | high | 3 | toymaker @ Shop | A famous toymaker who makes toys that play little tunes. | work
+m | Tailoring | low | 1 | flying carpet weaver @ Caravan | A travelling weaver who is a little afraid of flying his own carpets. | idle
+m | Tailoring | low | 2 | weaver @ Village | A cheerful weaver who makes up songs at his loom. | work
+m | Tailoring | low | 3 | shoemaker @ Workshop | A friendly shoemaker who likes making good shoes for dancing. | work
+m | Tailoring | high | 1 | tapestry weaver @ Castle | A great weaver who puts heroes’ deeds into his tapestries. | work
+m | Tailoring | high | 2 | costume maker @ Theatre | A master costume maker who loves being around plays and songs. | work
+m | Tailoring | high | 3 | flying carpet weaver @ Caravan | A famous carpet weaver who loves talking about the places his carpets fly. | talk
+m | Artistry | low | 1 | musician @ Tavern | A bard who plays in a small tavern and is happy there. | work
+m | Artistry | low | 2 | singer @ Tavern | A tavern singer who makes songs about his ordinary guests. | work
+m | Artistry | low | 3 | storyteller @ Nomad camp | A storyteller whose listeners know when he is making things up. | talk
+m | Artistry | high | 1 | singer @ Tavern | A famous singer who still likes a small tavern best. | work
+m | Artistry | high | 2 | poet @ Art studio | A great poet who worries about finding the right word. | rest
+m | Artistry | high | 3 | musician @ Tavern | A great musician whose songs have made his old friends famous. | celebrate
+w | Melee | low | 1 | caravan guard @ Caravan | A lively woman who guards a caravan and hopes for something exciting. | walk
+w | Melee | low | 2 | bouncer @ Tavern | A cheerful bouncer who likes being near the music every night. | idle
+w | Melee | low | 3 | monster hunter @ Open road | A bard who fights small monsters and enjoys the thanks of villagers. | celebrate
+w | Melee | high | 1 | monster hunter @ Open road | A great monster hunter who thinks of verses while she fights. | attack
+w | Melee | high | 2 | sword teacher @ Fighting school | A famous sword teacher who uses rhymes to teach her students. | talk
+w | Melee | high | 3 | pirate @ Ship | A famous pirate who loves the sea, a good fight and a song. | attack
+w | Ranged | low | 1 | trick archer @ Circus | A charming archer who enjoys performing with a small circus. | work
+w | Ranged | low | 2 | caravan guard @ Caravan | A friendly guard who loves the evenings with the caravan at the fire. | leisure
+w | Ranged | low | 3 | night watchman @ Town house | A watchwoman who sings the hours and sometimes wakes people up. | walk
+w | Ranged | high | 1 | trick archer @ Circus | A star archer who always wants a new and better trick. | work
+w | Ranged | high | 2 | monster hunter @ Open road | A famous monster hunter whose old songs promise more than she can do. | rest
+w | Ranged | high | 3 | royal huntsman @ Castle | A great huntress who entertains the court with tales of the hunt. | talk
+w | Magic | low | 1 | stage magician @ Theatre | A cheerful magician who loves seeing people surprised. | celebrate
+w | Magic | low | 2 | fortune teller @ Circus | A fortune teller whose predictions always have to rhyme. | talk
+w | Magic | low | 3 | flying carpet weaver @ Caravan | A lively woman who weaves simple flying carpets and sees the world. | walk
+w | Magic | high | 1 | stage magician @ Theatre | A famous magician who uses her magic to bring songs to life. | work
+w | Magic | high | 2 | magic teacher @ Wizard’s tower | A great teacher who makes hard spells easy to remember with songs. | work
+w | Magic | high | 3 | flying carpet weaver @ Caravan | A master weaver who enjoys flying her carpets as much as making them. | leisure
+w | Spirit | low | 1 | pilgrim @ Open road | A cheerful pilgrim who likes the people she meets on the way. | talk
+w | Spirit | low | 2 | ghost keeper @ Graveyard | A bard who looks after ghosts and learns their old songs. | idle
+w | Spirit | low | 3 | bell ringer @ Temple | A bell ringer who would like to play more than one note. | work
+w | Spirit | high | 1 | pilgrim @ Open road | A famous pilgrim whose songs give other people hope. | walk
+w | Spirit | high | 2 | ghost keeper @ Graveyard | A great ghost keeper who helps ghosts find peace with a song. | work
+w | Spirit | high | 3 | druid @ Sacred grove | A great druid who sings to the old trees and feels at home. | work
+w | Leadership | low | 1 | theatre owner @ Theatre | A lively theatre owner who has little money and a lot of fun. | work
+w | Leadership | low | 2 | caravan leader @ Caravan | A caravan leader who loves the road and looks after her people. | walk
+w | Leadership | low | 3 | ringmaster @ Circus | A cheerful ringmaster who praises her artists more than they deserve. | talk
+w | Leadership | high | 1 | theatre owner @ Theatre | A famous theatre owner who gives young singers their first chance. | idle
+w | Leadership | high | 2 | feast master @ Castle | A feast master who gets cross when guests talk during the songs. | angry
+w | Leadership | high | 3 | ringmaster @ Circus | A great ringmaster who leads a big circus and loves the busy life. | work
+w | Negotiation | low | 1 | barkeep @ Tavern | A charming barkeep who hears everyone’s troubles and cheers them up. | talk
+w | Negotiation | low | 2 | matchmaker @ Town house | A matchmaker who describes people as a little better than they are. | work
+w | Negotiation | low | 3 | auctioneer @ Market | A quick, funny auctioneer whom people come to hear. | work
+w | Negotiation | high | 1 | matchmaker @ Town house | A famous matchmaker who loves love stories and sings at the weddings. | celebrate
+w | Negotiation | high | 2 | caravan trader @ Caravan | A great trader who sells well because every item has a story. | work
+w | Negotiation | high | 3 | innkeeper @ Tavern | A well-known innkeeper who brings singers from everywhere to her inn. | idle
+w | Intimidation | low | 1 | arena announcer @ Arena | An announcer who is happy to praise fighters for a living. | work
+w | Intimidation | low | 2 | ringmaster @ Circus | A lively ringmaster who must learn to be strict with her circus. | angry
+w | Intimidation | low | 3 | pirate @ Ship | A pirate who scares people with songs so she need not fight. | talk
+w | Intimidation | high | 1 | ringmaster @ Circus | A famous ringmaster whose ringing voice makes everyone go quiet. | work
+w | Intimidation | high | 2 | pirate @ Ship | A feared pirate who is really cheerful and kind to her crew. | celebrate
+w | Intimidation | high | 3 | ship’s captain @ Ship | A great captain who gives her orders as songs. | work
+w | Roguery | low | 1 | court jester @ Castle | A jester who sometimes goes too far with her songs about nobles. | talk
+w | Roguery | low | 2 | card dealer @ Tavern | A quick, charming card dealer who keeps the players laughing. | work
+w | Roguery | low | 3 | treasure hunter @ Open road | A cheerful treasure hunter who believes every old tale she hears. | walk
+w | Roguery | high | 1 | court jester @ Castle | A famous jester who is loved by the whole court. | celebrate
+w | Roguery | high | 2 | treasure hunter @ Open road | A great treasure hunter who gives her friends the best part in the story. | talk
+w | Roguery | high | 3 | spy @ Tavern | A master spy who finds it hard to keep her best stories secret. | idle
+w | Lore | low | 1 | storyteller @ Nomad camp | A storyteller who enjoys warm evenings with the people of her camp. | talk
+w | Lore | low | 2 | letter writer @ Market | A letter writer who makes people’s plain words sound beautiful. | work
+w | Lore | low | 3 | wanderer @ Open road | A curious woman who travels to see where the old songs happened. | walk
+w | Lore | high | 1 | wanderer @ Open road | A famous wanderer who carries news and stories between far lands. | walk
+w | Lore | high | 2 | historian @ Library | A great historian who makes the past exciting for ordinary people. | talk
+w | Lore | high | 3 | explorer @ Ship | A famous explorer who writes down everything new she sees. | work
+w | Doctor | low | 1 | ship’s doctor @ Ship | A lively ship’s doctor who talks to keep sailors’ minds off the pain. | talk
+w | Doctor | low | 2 | bath keeper @ Hot spring | A bath keeper who likes to sing because it sounds good there. | leisure
+w | Doctor | low | 3 | nurse @ House of healing | A kind nurse who sings softly to people who cannot sleep. | work
+w | Doctor | high | 1 | herbalist @ Garden cottage | A great herbalist who knows every plant by a little rhyme. | work
+w | Doctor | high | 2 | masseur @ Hot spring | A famous masseuse who loves to chat with her guests. | talk
+w | Doctor | high | 3 | nurse @ House of healing | A great nurse who tells the sick how brave they are. | work
+w | Alchemy | low | 1 | brewer @ Tavern | A cheerful brewer who sings the steps so she does not forget them. | work
+w | Alchemy | low | 2 | perfume maker @ Shop | A lively perfume maker who promises a bit too much to customers. | talk
+w | Alchemy | low | 3 | moonshiner @ Bandit hideout | A moonshiner who has a merry life among singing bandits. | celebrate
+w | Alchemy | high | 1 | perfume maker @ Shop | A famous perfume maker who makes scents to suit each person. | work
+w | Alchemy | high | 2 | brewer @ Tavern | A master brewer who likes naming her beers after old friends. | work
+w | Alchemy | high | 3 | firework maker @ Laboratory | A great firework maker who sets her fireworks to music. | work
+w | Athletics | low | 1 | wanderer @ Open road | A light-hearted woman who sings for her supper as she travels. | walk
+w | Athletics | low | 2 | dancer @ Theatre | A cheerful dancer who often sings along when she should not. | work
+w | Athletics | low | 3 | ferryman @ Village | A ferrywoman who rows in time with her songs. | work
+w | Athletics | high | 1 | dancer @ Theatre | A star dancer who works hard and is tired but happy. | rest
+w | Athletics | high | 2 | juggler @ Circus | A famous juggler who loves being part of a circus family. | work
+w | Athletics | high | 3 | wanderer @ Open road | A great walker who goes everywhere on foot to find new songs. | walk
+w | Survival | low | 1 | wanderer @ Open road | A cheerful wanderer who gets lonely when nobody hears her songs. | idle
+w | Survival | low | 2 | guide @ Nomad camp | A guide who remembers the desert paths by singing them. | walk
+w | Survival | low | 3 | lighthouse keeper @ Harbour | A talkative woman who finds the lighthouse lonely but good for writing songs. | leisure
+w | Survival | high | 1 | wanderer @ Open road | A famous wanderer who can live anywhere and sing about it. | rest
+w | Survival | high | 2 | explorer @ Open road | A great explorer who loves giving names to new places. | work
+w | Survival | high | 3 | treasure hunter @ Old ruins | A great treasure hunter who follows clues in old songs. | work
+w | Nature | low | 1 | bird keeper @ Sacred grove | A bird keeper who enjoys singing together with her birds. | work
+w | Nature | low | 2 | date grower @ Nomad camp | A lively date grower who finds slow farm work hard to get used to. | rest
+w | Nature | low | 3 | fruit grower @ Terraced hill | A cheerful fruit grower who sings while she picks. | work
+w | Nature | high | 1 | druid @ Sacred grove | A great druid who hears music in the forest and is content. | idle
+w | Nature | high | 2 | winemaker @ Terraced hill | A famous winemaker who loves the parties when the wine is ready. | celebrate
+w | Nature | high | 3 | rare flower breeder @ Garden cottage | A master flower breeder who names her new flowers after heroes. | work
+w | Animal Handling | low | 1 | bird keeper @ Sacred grove | A bird keeper who loves her birds and tells everybody about them. | talk
+w | Animal Handling | low | 2 | camel driver @ Caravan | A camel driver who sings because it keeps her camels walking. | walk
+w | Animal Handling | low | 3 | shepherd @ Ranch | A lively shepherdess who finds she likes the peace of the hills. | rest
+w | Animal Handling | high | 1 | snake charmer @ Circus | A famous snake charmer whose music pleases both snakes and people. | work
+w | Animal Handling | high | 2 | falconer @ Castle | A great falconer who is proud of her birds and praises them. | work
+w | Animal Handling | high | 3 | griffin keeper @ Beast yard | A great griffin keeper who dreamed of griffins from the old songs. | work
+w | Cooking | low | 1 | innkeeper @ Tavern | A cheerful innkeeper who serves plain food and good songs. | talk
+w | Cooking | low | 2 | barkeep @ Tavern | A busy barkeep who writes songs when the tavern is closed. | leisure
+w | Cooking | low | 3 | noodle cook @ Market | A noodle cook who sings to bring customers to her stall. | work
+w | Cooking | high | 1 | innkeeper @ Tavern | A famous innkeeper who loves cooking for travellers and hearing their adventures. | work
+w | Cooking | high | 2 | brewer @ Tavern | A master brewer who is happy when her beer starts people singing. | celebrate
+w | Cooking | high | 3 | feast master @ Manor | A great feast master who plans food and music together. | work
+w | Mining | low | 1 | archaeologist @ Library | An archaeologist who guesses too much about the old things she studies. | talk
+w | Mining | low | 2 | gold digger @ Open road | A cheerful gold digger who stays hopeful though she finds little. | work
+w | Mining | low | 3 | treasure hunter @ Old ruins | A treasure hunter who likes how her voice sounds in old ruins. | leisure
+w | Mining | high | 1 | treasure hunter @ Open road | A famous treasure hunter who already has the song before the treasure. | walk
+w | Mining | high | 2 | archaeologist @ Library | A great archaeologist who brings lost songs back to people. | idle
+w | Mining | high | 3 | sculptor @ Art studio | A great sculptor who makes statues of brave people she has known. | work
+w | Smithing | low | 1 | tinker @ Open road | A travelling tinker who is welcome everywhere because she is good company. | talk
+w | Smithing | low | 2 | enchanter @ Workshop | An enchanter who has trouble when her spells do not rhyme. | angry
+w | Smithing | low | 3 | nail and horseshoe maker @ Village | A nail maker who sings to make the same work less boring. | work
+w | Smithing | high | 1 | bell founder @ Workshop | A famous bell maker who is proud that whole towns hear her work. | celebrate
+w | Smithing | high | 2 | enchanter @ Wizard’s tower | A great enchanter who makes magic things that sing. | work
+w | Smithing | high | 3 | goldsmith @ Workshop | A master goldsmith who likes making gifts for people in love. | work
+w | Crafting | low | 1 | puppeteer @ Market | A lively puppeteer who does all the voices and songs herself. | work
+w | Crafting | low | 2 | carpenter @ Workshop | A cheerful carpenter who does honest work and hums all day. | work
+w | Crafting | low | 3 | lighthouse keeper @ Harbour | A lighthouse keeper who is proud to bring sailors home safely. | idle
+w | Crafting | high | 1 | instrument maker @ Workshop | A famous instrument maker who spends too long playing her own instruments. | leisure
+w | Crafting | high | 2 | stonemason @ Graveyard | A great stonemason who listens to families and writes a fitting verse. | talk
+w | Crafting | high | 3 | clockmaker @ Workshop | A master clockmaker who makes clocks that play music. | work
+w | Tailoring | low | 1 | flying carpet weaver @ Caravan | A cheerful weaver who sells carpets that fly lower than she says. | talk
+w | Tailoring | low | 2 | weaver @ Village | A weaver who likes singing with the other women at their looms. | work
+w | Tailoring | low | 3 | hat maker @ Shop | A charming hat maker who makes everyone feel good in a hat. | talk
+w | Tailoring | high | 1 | tapestry weaver @ Castle | A great tapestry weaver who makes the battles bigger than they were. | work
+w | Tailoring | high | 2 | costume maker @ Theatre | A famous costume maker who loves turning ordinary people into heroes. | work
+w | Tailoring | high | 3 | flag and sail maker @ Harbour | A master sail maker who enjoys the busy harbour and its sea songs. | work
+w | Artistry | low | 1 | singer @ Tavern | A tavern singer who is not famous but loves her evenings. | work
+w | Artistry | low | 2 | poet @ Art studio | A poet who earns a little with verses for birthdays and weddings. | work
+w | Artistry | low | 3 | musician @ Nomad camp | A musician who plays for the dancing in a nomad camp. | celebrate
+w | Artistry | high | 1 | singer @ Tavern | A famous singer who sings about others and rarely about herself. | work
+w | Artistry | high | 2 | poet @ Art studio | A great poet who misses the adventures she used to write about. | idle
+w | Artistry | high | 3 | musician @ Nomad camp | A great musician who is happy learning the music of the nomads. | work

@@ -1,0 +1,126 @@
+w | Melee | low | 1 | pirate @ Ship | A charming woman who likes the free life of a pirate. | idle
+w | Melee | low | 2 | rich idler @ Manor | A dangerous woman who is glad she never has to fight again. | rest
+w | Melee | low | 3 | masked avenger @ Town house | A secretive woman who protects women from cruel men at night. | attack
+w | Melee | high | 1 | masked avenger @ Town house | A famous avenger who enjoys that nobody knows who she is. | idle
+w | Melee | high | 2 | pirate @ Ship | A feared pirate who wins most ships with charm and the rest by sword. | attack
+w | Melee | high | 3 | rich idler @ Manor | A wealthy woman who still practises with her blade, because she never feels quite safe. | attack
+w | Ranged | low | 1 | falconer @ Castle | An elegant woman who enjoys hunting with falcons beside the nobles. | talk
+w | Ranged | low | 2 | rich idler @ Manor | A rich woman who shoots at targets in her garden for fun. | leisure
+w | Ranged | low | 3 | trick archer @ Circus | A seductive woman who loves making the crowd hold its breath. | work
+w | Ranged | high | 1 | royal huntsman @ Castle | A patient woman who leads the royal hunt and is very good at it. | work
+w | Ranged | high | 2 | rich idler @ Manor | A famous shot who finds the quiet life of the rich rather boring. | idle
+w | Ranged | high | 3 | gunsmith @ Workshop | An elegant woman who makes beautiful, deadly guns for rich customers. | work
+w | Magic | low | 1 | hypnotist @ Theatre | A woman with a silky voice who puts people to sleep on stage. | work
+w | Magic | low | 2 | fortune teller @ Market | A mysterious woman who tells people the future they want to hear. | talk
+w | Magic | low | 3 | rich idler @ Manor | A rich woman who amuses her guests with a little magic. | leisure
+w | Magic | high | 1 | court wizard @ Castle | A powerful sorceress at court whom nobody there fully trusts. | idle
+w | Magic | high | 2 | hypnotist @ Theatre | A world-famous hypnotist who enjoys having power over a full theatre. | celebrate
+w | Magic | high | 3 | witch @ Swamp hut | A powerful witch who helps people, always for a price. | work
+w | Spirit | low | 1 | fortune teller @ Circus | A smooth fortune teller who likes being the mystery of the circus. | idle
+w | Spirit | low | 2 | curse breaker @ Town house | A calm woman who frees people from curses and keeps their secrets. | work
+w | Spirit | low | 3 | rich idler @ Manor | A woman with many secrets who finally finds some peace. | rest
+w | Spirit | high | 1 | cult leader @ Old ruins | A captivating woman whose followers do everything she asks. | talk
+w | Spirit | high | 2 | rich idler @ Manor | A renowned spirit medium who now lives in comfort and wants no more questions. | rest
+w | Spirit | high | 3 | necromancer @ Graveyard | A smooth-talking necromancer who finds the dead more honest than the living. | work
+w | Leadership | low | 1 | theatre owner @ Theatre | A glamorous woman who runs a small theatre and loves its evenings. | talk
+w | Leadership | low | 2 | harbour master @ Harbour | A charming woman who gets the sailors to do as she says. | work
+w | Leadership | low | 3 | rich idler @ Manor | A lady of leisure who enjoys having servants to order about. | talk
+w | Leadership | high | 1 | royal adviser @ Castle | A clever woman who quietly guides the king from behind the throne. | talk
+w | Leadership | high | 2 | lord @ Manor | A shrewd lady who rules her lands well and likes being in charge. | work
+w | Leadership | high | 3 | bandit chief @ Bandit hideout | A dangerous woman whose bandits adore her and fear her too. | work
+w | Negotiation | low | 1 | fence @ Shop | A discreet woman who sells stolen goods and never asks questions. | work
+w | Negotiation | low | 2 | landlord @ Manor | A charming landlady who always gets her rent on time. | walk
+w | Negotiation | low | 3 | rich idler @ Manor | A calculating woman who married for money and is quite happy with it. | idle
+w | Negotiation | high | 1 | envoy @ Castle | A smooth envoy who gets foreign rulers to agree to almost anything. | work
+w | Negotiation | high | 2 | antique dealer @ Shop | An elegant woman who loves fine old things and sells them dearly. | talk
+w | Negotiation | high | 3 | royal adviser @ Castle | A trusted adviser who still thinks of her own advantage first. | idle
+w | Intimidation | low | 1 | pirate @ Ship | A cool-headed pirate who frightens sailors without raising her voice. | talk
+w | Intimidation | low | 2 | detective @ Town house | A woman who knows all about lying and easily spots a liar. | work
+w | Intimidation | low | 3 | rich idler @ Manor | A wealthy widow whose neighbours are a little afraid of her, which she likes. | walk
+w | Intimidation | high | 1 | crime lord @ Manor | A polite and deadly woman who rules the underworld from her manor. | work
+w | Intimidation | high | 2 | detective @ Town house | A famous detective who gets confessions from the most dangerous criminals. | talk
+w | Intimidation | high | 3 | auctioneer @ Market | A commanding auctioneer who makes rich men bid more than they planned. | work
+w | Roguery | low | 1 | thief @ Town house | A charming thief who steals from the men who admire her. | walk
+w | Roguery | low | 2 | hypnotist @ Theatre | A sly hypnotist whose show is mostly tricks, and who enjoys it. | talk
+w | Roguery | low | 3 | gambler @ Tavern | A woman nobody can read, who makes her living at cards. | work
+w | Roguery | high | 1 | spy @ Castle | A master spy who is no longer sure which side she is on. | idle
+w | Roguery | high | 2 | crime lord @ Manor | A powerful crime boss who has everything except people she can trust. | idle
+w | Roguery | high | 3 | thief @ Town house | A legendary jewel thief who steals for the thrill of it. | celebrate
+w | Lore | low | 1 | detective @ Town house | A curious woman who likes finding out what other people hide. | walk
+w | Lore | low | 2 | relic dealer @ Shop | A mysterious woman who sells old relics and is good at praising them. | talk
+w | Lore | low | 3 | rich idler @ Manor | A woman of leisure who finally has time to read all day. | leisure
+w | Lore | high | 1 | detective @ Town house | A brilliant detective who solves every mystery and stays one herself. | work
+w | Lore | high | 2 | antique dealer @ Shop | A great expert on antiques who knows a fake at once. | work
+w | Lore | high | 3 | rich idler @ Manor | A rich woman who knows the secrets of every noble family. | talk
+w | Doctor | low | 1 | apothecary @ Shop | A soft-spoken woman who sells medicines and keeps her customers’ secrets. | work
+w | Doctor | low | 2 | masseur @ Hot spring | A smooth woman whose guests relax and tell her everything. | work
+w | Doctor | low | 3 | rich idler @ Manor | A woman who once nursed others and now enjoys being looked after. | rest
+w | Doctor | high | 1 | royal physician @ Castle | A skilled physician who enjoys that the king’s life is in her hands. | work
+w | Doctor | high | 2 | apothecary @ Shop | A famous expert on poisons who now uses them to heal. | work
+w | Doctor | high | 3 | rich idler @ Manor | A rich healer who secretly treats the poor for free. | work
+w | Alchemy | low | 1 | perfume maker @ Shop | An alluring woman who enjoys making perfumes for the people in town. | work
+w | Alchemy | low | 2 | witch @ Swamp hut | A seductive witch who sells love potions to lonely people. | talk
+w | Alchemy | low | 3 | rich idler @ Manor | A wealthy woman who mixes her own perfumes as a hobby. | work
+w | Alchemy | high | 1 | perfume maker @ Shop | A celebrated perfume maker who knows exactly what makes people fall in love. | idle
+w | Alchemy | high | 2 | potion maker @ Laboratory | A master of potions who never says what is in them. | work
+w | Alchemy | high | 3 | rich idler @ Manor | A rich expert on poisons whose guests are nervous about her wine. | idle
+w | Athletics | low | 1 | dancer @ Theatre | A graceful woman who loves it when everyone watches her dance. | work
+w | Athletics | low | 2 | artist’s model @ Art studio | A beautiful woman who likes being admired and paid for it. | idle
+w | Athletics | low | 3 | rich idler @ Manor | A charming lady who spends her evenings dancing at balls. | leisure
+w | Athletics | high | 1 | dancer @ Theatre | A star dancer who works much harder than her admirers think. | rest
+w | Athletics | high | 2 | rich idler @ Manor | An agile woman who has every comfort and misses the danger. | walk
+w | Athletics | high | 3 | acrobat @ Circus | A daring acrobat who is only truly happy when it is dangerous. | work
+w | Survival | low | 1 | rich idler @ Manor | A woman who loves her soft bed after years of sleeping outside. | rest
+w | Survival | low | 2 | treasure hunter @ Open road | A sly treasure hunter who lets others do most of the digging. | walk
+w | Survival | low | 3 | gem hunter @ Mining town | An elegant woman who puts up with the mud because she loves gems. | work
+w | Survival | high | 1 | treasure hunter @ Open road | A famous treasure hunter whose partners never know if they can trust her. | talk
+w | Survival | high | 2 | rich idler @ Manor | A restless woman who has a fine home and still longs to travel. | idle
+w | Survival | high | 3 | gem hunter @ Mining town | A renowned gem hunter who finds the best stones and hides where. | celebrate
+w | Nature | low | 1 | potion maker @ Swamp hut | A mysterious woman who makes simple potions from swamp plants. | work
+w | Nature | low | 2 | flower seller @ Market | A flirtatious woman who sells flowers to men in love. | talk
+w | Nature | low | 3 | rich idler @ Manor | A lady of leisure who enjoys quiet walks in her garden. | walk
+w | Nature | high | 1 | potion maker @ Swamp hut | A great potion maker who likes that people must come to her. | idle
+w | Nature | high | 2 | rare flower breeder @ Terraced hill | An elegant woman who breeds beautiful, poisonous flowers. | work
+w | Nature | high | 3 | rich idler @ Manor | A guarded woman who is only gentle when she is with her plants. | leisure
+w | Animal Handling | low | 1 | snake charmer @ Market | A fearless woman who charms snakes as easily as she charms men. | work
+w | Animal Handling | low | 2 | rich idler @ Manor | A cool, elegant woman who spoils her cats terribly. | leisure
+w | Animal Handling | low | 3 | falconer @ Castle | A solitary woman who likes falcons because they belong to nobody. | work
+w | Animal Handling | high | 1 | snake charmer @ Circus | A world-famous snake charmer who enjoys the danger and the applause. | celebrate
+w | Animal Handling | high | 2 | falconer @ Castle | A master falconer who trains the finest hunting birds with great patience. | work
+w | Animal Handling | high | 3 | rich idler @ Manor | A wealthy woman who trusts her animals more than any person. | walk
+w | Cooking | low | 1 | rich idler @ Manor | A rich woman who enjoys cooking for the few friends she trusts. | work
+w | Cooking | low | 2 | barkeep @ Tavern | A smooth barkeep who listens to everyone and says little about herself. | idle
+w | Cooking | low | 3 | food taster @ Castle | A calm woman who knows poisons well and tastes the king’s food. | idle
+w | Cooking | high | 1 | winemaker @ Terraced hill | A refined woman who loves wine and makes some of the best. | leisure
+w | Cooking | high | 2 | feast master @ Manor | A gracious hostess whose feasts bring powerful people together. | talk
+w | Cooking | high | 3 | rich idler @ Manor | A rich woman who loves good food, good wine and lazy evenings. | rest
+w | Mining | low | 1 | treasure hunter @ Old ruins | A persuasive woman who gets men to help her search old ruins. | talk
+w | Mining | low | 2 | gem hunter @ Mining town | A woman with expensive tastes who digs for her own jewels. | work
+w | Mining | low | 3 | rich idler @ Manor | A pampered woman who is glad her hands are clean at last. | rest
+w | Mining | high | 1 | mine owner @ Manor | A shrewd mine owner who drives a hard bargain with a smile. | talk
+w | Mining | high | 2 | treasure hunter @ Old ruins | A great treasure hunter who loves uncovering what others wanted hidden. | work
+w | Mining | high | 3 | rich idler @ Manor | A very rich woman who wonders if her suitors only want her money. | idle
+w | Smithing | low | 1 | goldsmith @ Workshop | A stylish woman who enjoys making pretty jewellery in a small workshop. | work
+w | Smithing | low | 2 | rich idler @ Manor | A charming woman who lets her admirers pay for everything. | leisure
+w | Smithing | low | 3 | gunsmith @ Workshop | A careful woman who makes small pistols that are easy to hide. | work
+w | Smithing | high | 1 | gem cutter @ Shop | A patient woman with steady hands who loves cutting precious stones. | work
+w | Smithing | high | 2 | gunsmith @ Workshop | A leading gunsmith who sells to both sides of every war. | talk
+w | Smithing | high | 3 | rich idler @ Manor | A wealthy lady who never tells anyone how she became rich. | walk
+w | Crafting | low | 1 | rich idler @ Manor | A woman used to pretending who can now simply be herself. | rest
+w | Crafting | low | 2 | candle maker @ Workshop | A sensual woman who likes making scented candles for romantic evenings. | work
+w | Crafting | low | 3 | coffin maker @ Workshop | A widow who makes coffins and is not troubled by death. | work
+w | Crafting | high | 1 | clockmaker @ Workshop | A precise woman who makes fine clocks with secret compartments. | work
+w | Crafting | high | 2 | rich idler @ Manor | A lonely rich woman who finds it hard to let anyone close. | idle
+w | Crafting | high | 3 | tunnel builder @ Town house | A secretive woman who builds hidden passages for the rich and powerful. | work
+w | Tailoring | low | 1 | tailor @ Shop | An elegant tailor who likes helping plain women feel beautiful. | work
+w | Tailoring | low | 2 | maid @ Castle | A quiet maid who hears everything in the castle and sells some of it. | walk
+w | Tailoring | low | 3 | rich idler @ Manor | A vain woman who enjoys wearing a new dress every day. | celebrate
+w | Tailoring | high | 1 | dressmaker to the rich @ Town house | A sought-after dressmaker to whom rich ladies tell all their secrets. | talk
+w | Tailoring | high | 2 | court tailor @ Castle | A brilliant court tailor who knows how much power good clothes give. | work
+w | Tailoring | high | 3 | rich idler @ Manor | A glamorous woman whose style all the other ladies copy. | walk
+w | Artistry | low | 1 | singer @ Tavern | A woman with a smoky voice who sings sad love songs in a tavern. | work
+w | Artistry | low | 2 | actor @ Theatre | A woman who has always played a part and now does it on stage. | work
+w | Artistry | low | 3 | dancer @ Theatre | A seductive dancer who is starting to tire of her admirers. | angry
+w | Artistry | high | 1 | singer @ Tavern | A famous singer who prefers a small, dark tavern to a grand stage. | work
+w | Artistry | high | 2 | dancer @ Theatre | A celebrated dancer who has the whole audience in her hand. | celebrate
+w | Artistry | high | 3 | rich idler @ Manor | A retired star who enjoys her fame and her many admirers. | talk

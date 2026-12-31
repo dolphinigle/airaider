@@ -1,0 +1,252 @@
+m | Melee | low | 1 | rich idler @ Manor | A cheerful man who lives as a guest in a rich friend’s house. | rest
+m | Melee | low | 2 | caravan guard @ Caravan | An easygoing guard who likes the job because the meals are free. | walk
+m | Melee | low | 3 | bouncer @ Tavern | A friendly bouncer who would rather chat with people than throw them out. | talk
+m | Melee | high | 1 | royal champion @ Castle | A great fighter who enjoys living at the king’s expense. | celebrate
+m | Melee | high | 2 | retiree @ Village | A famous swordsman who is glad he never has to fight again. | rest
+m | Melee | high | 3 | monster hunter @ Village | A great monster hunter who takes his pay in meals and a bed. | attack
+m | Ranged | low | 1 | retiree @ Village | A lazy man who eats at a different neighbour’s house every day. | walk
+m | Ranged | low | 2 | night watchman @ Town house | A relaxed watchman who likes a quiet job with a warm room. | idle
+m | Ranged | low | 3 | caravan guard @ Caravan | A sociable guard who makes friends with every traveller in the caravan. | talk
+m | Ranged | high | 1 | rich idler @ Manor | A famous archer who is invited everywhere and never has to pay. | celebrate
+m | Ranged | high | 2 | royal huntsman @ Castle | A master huntsman who loves the big dinners after the hunt. | work
+m | Ranged | high | 3 | monster hunter @ Village | A great archer who likes hunting monsters from a safe distance. | attack
+m | Magic | low | 1 | rich idler @ Manor | A man with some magic who amuses his rich hosts for his keep. | work
+m | Magic | low | 2 | village wizard @ Village | A village wizard who does small favours and asks for small favours back. | talk
+m | Magic | low | 3 | fortune teller @ Circus | A cheerful fortune teller who gives everybody good news. | work
+m | Magic | high | 1 | court wizard @ Castle | A great wizard who likes the comfort of the castle more than the honour. | rest
+m | Magic | high | 2 | stage magician @ Circus | A famous magician who loves borrowing things from the audience. | work
+m | Magic | high | 3 | retiree @ Hot spring | A great wizard who is too comfortable in the bath to do magic. | rest
+m | Spirit | low | 1 | pilgrim @ Open road | A pilgrim who is happy that people feed pilgrims for free. | walk
+m | Spirit | low | 2 | monk @ Temple | A monk who likes a life where nobody needs money. | work
+m | Spirit | low | 3 | retiree @ Village | A calm man who trusts that life will always provide for him. | idle
+m | Spirit | high | 1 | pilgrim @ Open road | A holy man who owns nothing and worries about nothing. | walk
+m | Spirit | high | 2 | retiree @ Fishing village | A wise man who gives good advice and gets fish for it. | talk
+m | Spirit | high | 3 | rich idler @ Manor | A famous holy man whose rich followers pay for everything. | rest
+m | Leadership | low | 1 | retiree @ Village | A man who is good at getting others to do his chores. | talk
+m | Leadership | low | 2 | rich idler @ Manor | A lazy man who enjoys having servants to ask for things. | rest
+m | Leadership | low | 3 | village elder @ Village | A friendly elder who gets neighbours to share and help each other. | work
+m | Leadership | high | 1 | feast master @ Manor | A great feast master who loves parties that someone else pays for. | work
+m | Leadership | high | 2 | rich idler @ Manor | A famous leader who now leaves all the work to others. | leisure
+m | Leadership | high | 3 | abbot @ Temple | A well-loved abbot who makes sure every guest is fed for free. | talk
+m | Negotiation | low | 1 | rich idler @ Manor | A charming man who came to visit and was allowed to stay. | leisure
+m | Negotiation | low | 2 | landlord @ Town house | An easygoing landlord who often eats dinner with his tenants. | talk
+m | Negotiation | low | 3 | barkeep @ Tavern | A barkeep who finds it hard to ask his friends to pay. | work
+m | Negotiation | high | 1 | rich idler @ Manor | A man who became rich by always letting other people pay. | rest
+m | Negotiation | high | 2 | envoy @ Castle | A great envoy who makes friends for his king over dinner. | talk
+m | Negotiation | high | 3 | innkeeper @ Tavern | A famous innkeeper who now feeds others the way they once fed him. | celebrate
+m | Intimidation | low | 1 | retiree @ Village | A man who is happy that he can stop acting tough. | leisure
+m | Intimidation | low | 2 | rich idler @ Manor | A shameless guest whom nobody in the house dares to send away. | rest
+m | Intimidation | low | 3 | bouncer @ Tavern | A bouncer who feels a little bad about throwing out people without money. | work
+m | Intimidation | high | 1 | rich idler @ Manor | A feared man who only wants a soft chair and a good lunch. | idle
+m | Intimidation | high | 2 | bandit chief @ Bandit hideout | A cheerful bandit chief who says he is only borrowing. | talk
+m | Intimidation | high | 3 | cult leader @ Old ruins | A cult leader who mostly likes that his followers cook for him. | rest
+m | Roguery | low | 1 | rich idler @ Manor | A man who pretends to be rich and lives well from it. | leisure
+m | Roguery | low | 2 | court jester @ Castle | A shameless jester who makes the court laugh and eats well. | work
+m | Roguery | low | 3 | card dealer @ Tavern | A friendly card dealer who likes playing with other people’s money. | work
+m | Roguery | high | 1 | rich idler @ Manor | A master trickster who has talked his way into an easy life. | talk
+m | Roguery | high | 2 | court jester @ Castle | A famous jester who can ask the king for anything. | talk
+m | Roguery | high | 3 | gambler @ Tavern | A great gambler who wins often and still borrows from his friends. | celebrate
+m | Lore | low | 1 | wanderer @ Open road | A wanderer who knows where the kind people live. | walk
+m | Lore | low | 2 | storyteller @ Tavern | A storyteller who gets his supper for a good story. | work
+m | Lore | low | 3 | rich idler @ Manor | A lazy man who spends his days reading his host’s books. | leisure
+m | Lore | high | 1 | wanderer @ Open road | A great scholar who travels from one learned friend to the next. | talk
+m | Lore | high | 2 | rich idler @ Manor | A famous scholar whom a rich family keeps for his good conversation. | work
+m | Lore | high | 3 | novelist @ Town house | A famous novelist who writes about all the people who fed him. | work
+m | Doctor | low | 1 | retiree @ Hot spring | A man who enjoys being looked after instead of looking after others. | rest
+m | Doctor | low | 2 | village healer @ Village | A cheerful healer who lets people pay him with dinner. | work
+m | Doctor | low | 3 | ship’s doctor @ Ship | A ship’s doctor who likes having free food and a free bed. | idle
+m | Doctor | high | 1 | village healer @ Village | A great healer who never asks for money and never lacks anything. | work
+m | Doctor | high | 2 | masseur @ Hot spring | A famous masseur who is happy to do people good for once. | work
+m | Doctor | high | 3 | rich idler @ Manor | A great doctor who lives with a rich patient and does very little. | leisure
+m | Alchemy | low | 1 | food taster @ Castle | A man who gladly risks poison for free royal meals. | work
+m | Alchemy | low | 2 | rich idler @ Manor | A man who mixes drinks for his host and drinks most of them. | work
+m | Alchemy | low | 3 | brewer @ Tavern | A brewer who gives away too much beer to his friends. | celebrate
+m | Alchemy | high | 1 | retiree @ Village | A great alchemist who shares his potions and borrows everything else. | talk
+m | Alchemy | high | 2 | brewer @ Tavern | A master brewer who is proud that his beer brings people together. | work
+m | Alchemy | high | 3 | rich idler @ Manor | A man whose one famous potion means he need not work again. | rest
+m | Athletics | low | 1 | wanderer @ Open road | A healthy man who walks from one free meal to the next. | walk
+m | Athletics | low | 2 | artist’s model @ Art studio | A lazy man who is pleased to be paid for keeping still. | work
+m | Athletics | low | 3 | rich idler @ Manor | A fit man who is slowly getting fat on good food. | rest
+m | Athletics | high | 1 | wanderer @ Open road | A great walker who has friends to stay with in every country. | walk
+m | Athletics | high | 2 | surfer @ Fishing village | A famous surfer who lives for the waves and lets friends feed him. | work
+m | Athletics | high | 3 | rich idler @ Manor | A famous athlete who only plays games with his hosts now. | leisure
+m | Survival | low | 1 | rich idler @ Manor | A man who slept outdoors for years and now loves his soft bed. | rest
+m | Survival | low | 2 | guide @ Caravan | A cheerful guide who knows the easy roads and the good kitchens. | work
+m | Survival | low | 3 | wanderer @ Open road | A man who travels with an empty bag and does just fine. | walk
+m | Survival | high | 1 | wanderer @ Open road | A man who can live anywhere but prefers to live with people. | talk
+m | Survival | high | 2 | retiree @ Village | A great survivor who does not miss the wild at all. | idle
+m | Survival | high | 3 | explorer @ Ship | A famous explorer who sees the world while others pay for it. | celebrate
+m | Nature | low | 1 | retiree @ Ranch | A man who stays on a friend’s ranch and helps a little. | leisure
+m | Nature | low | 2 | coconut picker @ Fishing village | A coconut picker who likes it that food grows on trees. | work
+m | Nature | low | 3 | fruit grower @ Farm | A fruit grower who is surprised that he enjoys growing his own food. | work
+m | Nature | high | 1 | rich idler @ Manor | A man who lies in a beautiful garden that others look after. | rest
+m | Nature | high | 2 | winemaker @ Terraced hill | A great winemaker who loves to drink his wine with visitors. | celebrate
+m | Nature | high | 3 | forest sage @ Sacred grove | A forest sage who takes what the forest gives and is thankful. | idle
+m | Animal Handling | low | 1 | retiree @ Village | A man who gets along well with every animal in the village. | leisure
+m | Animal Handling | low | 2 | goose keeper @ Village | An easygoing goose keeper who has plenty of time to doze. | rest
+m | Animal Handling | low | 3 | stable master @ Castle | A cheerful stable master who likes horses and eats in the castle kitchen. | work
+m | Animal Handling | high | 1 | rich idler @ Manor | A man who lives as comfortably as his host’s dogs. | rest
+m | Animal Handling | high | 2 | stable master @ Castle | A great stable master who often borrows the king’s best horses. | walk
+m | Animal Handling | high | 3 | snake charmer @ Market | A famous snake charmer who is good at getting coins from a crowd. | work
+m | Cooking | low | 1 | food taster @ Castle | A man who has found the perfect job, which is eating. | work
+m | Cooking | low | 2 | rich idler @ Manor | A man who can cook but would rather be served. | rest
+m | Cooking | low | 3 | retiree @ Fishing village | A man who cooks for the fishermen if they bring the fish. | work
+m | Cooking | high | 1 | feast master @ Manor | A great feast master who wants every guest to eat too much. | celebrate
+m | Cooking | high | 2 | rich idler @ Manor | A famous cook who goes to rich people’s dinners as a guest. | talk
+m | Cooking | high | 3 | retiree @ Fishing village | A great cook who now gives back all the meals he was given. | work
+m | Mining | low | 1 | retiree @ Village | A man whose back hurts, so the neighbours do things for him. | rest
+m | Mining | low | 2 | treasure hunter @ Open road | A treasure hunter who promises to pay everyone back when he is rich. | talk
+m | Mining | low | 3 | gold digger @ Open road | A gold digger who takes long breaks and does not find much. | work
+m | Mining | high | 1 | rich idler @ Manor | A man who found a lot of gold and still forgets his purse. | leisure
+m | Mining | high | 2 | treasure hunter @ Open road | A famous treasure hunter who spends all he finds on his friends. | celebrate
+m | Mining | high | 3 | retiree @ Village | A great miner who is glad to sit in the sun at last. | rest
+m | Smithing | low | 1 | tinker @ Open road | A tinker who mends pots and stays for the soup. | work
+m | Smithing | low | 2 | retiree @ Village | A man who mends things for neighbours whose tools he borrows. | work
+m | Smithing | low | 3 | farrier @ Post station | A chatty farrier who likes meeting new travellers every day. | talk
+m | Smithing | high | 1 | royal swordsmith @ Castle | A great swordsmith who works slowly because the castle feeds him well. | work
+m | Smithing | high | 2 | retiree @ Village | A famous smith who says his back is too bad for work. | idle
+m | Smithing | high | 3 | blacksmith @ Village | A great blacksmith who works for friends and forgets to send bills. | work
+m | Crafting | low | 1 | retiree @ Village | A man whose house is full of things he borrowed from neighbours. | idle
+m | Crafting | low | 2 | rich idler @ Manor | A man who repairs small things so that he can stay longer. | work
+m | Crafting | low | 3 | lighthouse keeper @ Harbour | A sociable lighthouse keeper who likes the free house but misses company. | idle
+m | Crafting | high | 1 | rich idler @ Manor | A great craftsman who makes nice things only when he feels like it. | leisure
+m | Crafting | high | 2 | carpenter @ Village | A master carpenter who builds good tables and likes to eat at them. | work
+m | Crafting | high | 3 | golem maker @ Laboratory | A lazy genius who makes golems to do his work for him. | work
+m | Tailoring | low | 1 | rich idler @ Manor | A man who enjoys wearing his rich friend’s fine clothes. | idle
+m | Tailoring | low | 2 | net mender @ Fishing village | A net mender who likes sitting down and chatting while he works. | work
+m | Tailoring | low | 3 | retiree @ Fishing village | A man who does a little sewing and naps by the sea. | rest
+m | Tailoring | high | 1 | rich idler @ Manor | A famous tailor who gets invited because everyone wants his advice on clothes. | talk
+m | Tailoring | high | 2 | costume maker @ Theatre | A great costume maker who often borrows the costumes to wear himself. | walk
+m | Tailoring | high | 3 | court tailor @ Castle | A great court tailor who is friends with everyone he dresses. | work
+m | Artistry | low | 1 | rich idler @ Manor | A man who paints a little and calls his host his patron. | work
+m | Artistry | low | 2 | musician @ Tavern | A cheerful musician who plays for his food and drink. | work
+m | Artistry | low | 3 | storyteller @ Tavern | A storyteller who is happiest when the whole tavern sits with him. | talk
+m | Artistry | high | 1 | rich idler @ Manor | A great artist who has put off his next work for years. | rest
+m | Artistry | high | 2 | musician @ Tavern | A famous musician who could play in palaces but likes taverns better. | work
+m | Artistry | high | 3 | court jester @ Castle | A great jester who makes fun of his own laziness. | work
+w | Melee | low | 1 | rich idler @ Manor | A cheerful woman who stays with a rich friend and never leaves. | leisure
+w | Melee | low | 2 | caravan guard @ Caravan | A guard who always hopes for a quiet trip and a good supper. | walk
+w | Melee | low | 3 | gatekeeper @ Castle | A friendly gatekeeper who lets nearly everyone in. | talk
+w | Melee | high | 1 | rich idler @ Manor | A great fighter whose rich friends feel safe having her around. | rest
+w | Melee | high | 2 | royal champion @ Castle | A royal champion who likes the feasts much more than the fights. | celebrate
+w | Melee | high | 3 | sword teacher @ Fighting school | A great sword teacher who lets her students do the chores. | work
+w | Ranged | low | 1 | gatekeeper @ Castle | A gatekeeper who likes a job where she mostly stands around. | idle
+w | Ranged | low | 2 | retiree @ Hot spring | A lazy woman who came for one bath and stayed. | rest
+w | Ranged | low | 3 | caravan guard @ Caravan | A guard who keeps a close eye on the food wagon. | work
+w | Ranged | high | 1 | falconer @ Castle | A great falconer who likes it that the bird does the work. | idle
+w | Ranged | high | 2 | retiree @ Hot spring | A famous archer who gets treated by all her admirers. | talk
+w | Ranged | high | 3 | trick archer @ Circus | A famous trick archer who enjoys the clapping and the shared suppers. | work
+w | Magic | low | 1 | rich idler @ Manor | A woman who uses her bit of magic to avoid getting up. | work
+w | Magic | low | 2 | village wizard @ Village | A village wizard who is paid in eggs and bread and likes it. | work
+w | Magic | low | 3 | fortune teller @ Market | A fortune teller who chats with everyone and forgets her customers’ questions. | talk
+w | Magic | high | 1 | court wizard @ Castle | A great wizard who works little because the queen is fond of her. | leisure
+w | Magic | high | 2 | hypnotist @ Circus | A famous hypnotist who finds it very easy to get favours now. | work
+w | Magic | high | 3 | rich idler @ Manor | A great wizard who pays for her room with a little magic. | work
+w | Spirit | low | 1 | pilgrim @ Open road | A pilgrim who loves the inns and the company along the way. | talk
+w | Spirit | low | 2 | shrine keeper @ Temple | A shrine keeper who gets hungry when people bring food offerings. | work
+w | Spirit | low | 3 | rich idler @ Manor | A woman who prays for her hosts and thinks that is fair payment. | work
+w | Spirit | high | 1 | pilgrim @ Open road | A holy woman who blesses everyone who gives her a meal. | walk
+w | Spirit | high | 2 | retiree @ Hot spring | A wise woman who has found perfect peace in doing nothing. | rest
+w | Spirit | high | 3 | abbot @ Temple | A great abbot who teaches that giving and taking even out. | work
+w | Leadership | low | 1 | rich idler @ Manor | A guest who runs the house as if it were her own. | talk
+w | Leadership | low | 2 | retiree @ Town house | A woman who shares a house with friends who pay the rent. | leisure
+w | Leadership | low | 3 | caravan leader @ Caravan | A relaxed caravan leader who stops often for meals. | work
+w | Leadership | high | 1 | retiree @ Hot spring | A famous leader who is happy that nobody needs her decisions anymore. | rest
+w | Leadership | high | 2 | feast master @ Castle | A great feast master who loves planning the menu and tasting everything. | work
+w | Leadership | high | 3 | lord @ Manor | A generous lady who keeps an open table for everybody. | celebrate
+w | Negotiation | low | 1 | matchmaker @ Town house | A friendly matchmaker who loves being invited to the weddings. | celebrate
+w | Negotiation | low | 2 | rich idler @ Manor | A charming woman who always gets asked to stay another week. | talk
+w | Negotiation | low | 3 | landlord @ Town house | A landlord who forgives late rent because she was often late herself. | idle
+w | Negotiation | high | 1 | rich idler @ Manor | A woman with so many rich friends that she never needs money. | leisure
+w | Negotiation | high | 2 | envoy @ Castle | A great envoy who asks for things so nicely that kings agree. | work
+w | Negotiation | high | 3 | matchmaker @ Town house | A famous matchmaker who knows everyone because she has eaten with everyone. | work
+w | Intimidation | low | 1 | rich idler @ Manor | A bold guest who gets the best room because nobody says no. | rest
+w | Intimidation | low | 2 | bouncer @ Tavern | A bouncer who knows all the tricks of people who don’t pay. | work
+w | Intimidation | low | 3 | retiree @ Hot spring | A woman who only gets cross when somebody disturbs her rest. | angry
+w | Intimidation | high | 1 | rich idler @ Manor | A feared woman who gets many gifts and simply enjoys them. | celebrate
+w | Intimidation | high | 2 | cult leader @ Old ruins | A cult leader who tells her followers that sharing is holy. | work
+w | Intimidation | high | 3 | pirate @ Ship | A feared pirate who takes what she likes and stays friendly about it. | talk
+w | Roguery | low | 1 | rich idler @ Manor | A woman who says she is a distant cousin and lives very well. | talk
+w | Roguery | low | 2 | fortune teller @ Market | A false fortune teller who tells people that generosity brings luck. | work
+w | Roguery | low | 3 | court jester @ Castle | A cheerful jester who is glad to have found a home at court. | celebrate
+w | Roguery | high | 1 | rich idler @ Manor | A master thief who gave up stealing because asking is easier. | rest
+w | Roguery | high | 2 | spy @ Tavern | A great spy who hears everything because people like to buy her drinks. | talk
+w | Roguery | high | 3 | court jester @ Castle | A famous jester who says shameless things to important people. | work
+w | Lore | low | 1 | storyteller @ Tavern | A storyteller who stops at the best part until someone buys supper. | work
+w | Lore | low | 2 | wanderer @ Open road | A wanderer who brings news to people in return for a bed. | walk
+w | Lore | low | 3 | retiree @ Hot spring | A woman who reads borrowed books in the warm water all day. | leisure
+w | Lore | high | 1 | wanderer @ Open road | A great scholar who learns the most at other people’s tables. | walk
+w | Lore | high | 2 | rich idler @ Manor | A famous scholar who promised her host a book and is not hurrying. | rest
+w | Lore | high | 3 | explorer @ Ship | A great explorer who makes friends in every land she finds. | celebrate
+w | Doctor | low | 1 | village healer @ Village | A village healer who visits the sick around dinner time. | walk
+w | Doctor | low | 2 | bath keeper @ Hot spring | A cheerful bath keeper who bathes for free and chats with the guests. | talk
+w | Doctor | low | 3 | rich idler @ Manor | A woman who looks after her host’s small aches and lives in comfort. | work
+w | Doctor | high | 1 | village healer @ Village | A great healer who treats everyone, whether they can pay or not. | work
+w | Doctor | high | 2 | royal physician @ Castle | A great physician who mostly tells the royal family to rest and eat. | work
+w | Doctor | high | 3 | rich idler @ Manor | A famous doctor who follows her own advice to take it easy. | rest
+w | Alchemy | low | 1 | food taster @ Castle | A brave food taster who thinks the good food is worth it. | work
+w | Alchemy | low | 2 | rich idler @ Manor | A woman who plays with potions using her host’s money. | leisure
+w | Alchemy | low | 3 | brewer @ Temple | A brewer who likes the simple temple life with bed and board. | work
+w | Alchemy | high | 1 | rich idler @ Manor | A great alchemist who was invited to make gold and only makes promises. | talk
+w | Alchemy | high | 2 | winemaker @ Terraced hill | A great winemaker who is proud to finally have something to give. | work
+w | Alchemy | high | 3 | brewer @ Tavern | A famous brewer who never has to buy a drink again. | celebrate
+w | Athletics | low | 1 | wanderer @ Open road | A carefree woman who likes the road and rides on other people’s carts. | rest
+w | Athletics | low | 2 | artist’s model @ Art studio | A model who often falls asleep while she is being painted. | rest
+w | Athletics | low | 3 | retiree @ Hot spring | A strong woman who is glad to do no more hard work. | rest
+w | Athletics | high | 1 | surfer @ Fishing village | A great surfer who is happy with the sea, the sun and free fish. | work
+w | Athletics | high | 2 | wanderer @ Open road | A great traveller who goes back to visit everyone who ever fed her. | walk
+w | Athletics | high | 3 | retiree @ Fishing village | A famous athlete who swims a little and eats a lot. | leisure
+w | Survival | low | 1 | wanderer @ Open road | A woman who could find her own food but prefers to be invited. | talk
+w | Survival | low | 2 | retiree @ Village | A woman who moved into the village because the neighbours cook well. | idle
+w | Survival | low | 3 | guide @ Caravan | A friendly guide who gets her travellers to share what they have. | work
+w | Survival | high | 1 | wanderer @ Open road | A great wanderer who needs very little and is always content. | walk
+w | Survival | high | 2 | rich idler @ Manor | A woman who survived everywhere and likes it best in a warm house. | rest
+w | Survival | high | 3 | royal huntsman @ Castle | A great hunter who is glad to feed the table for a change. | work
+w | Nature | low | 1 | retiree @ Fishing village | A woman who spends slow days on the beach with new friends. | leisure
+w | Nature | low | 2 | rich idler @ Manor | A woman who picks the fruit and flowers in her friend’s garden. | work
+w | Nature | low | 3 | coconut picker @ Fishing village | A coconut picker who works a little and lies in the shade a lot. | rest
+w | Nature | high | 1 | rich idler @ Manor | A woman who knows all about plants and lets the gardeners do the digging. | talk
+w | Nature | high | 2 | forest sage @ Sacred grove | A forest sage who believes that nature evens everything out. | work
+w | Nature | high | 3 | winemaker @ Terraced hill | A great winemaker whose friends all come to help with the harvest. | work
+w | Animal Handling | low | 1 | rich idler @ Manor | A woman who walks her host’s dogs and does nothing else. | walk
+w | Animal Handling | low | 2 | camel driver @ Caravan | A camel driver who gets on well with her lazy camels. | work
+w | Animal Handling | low | 3 | retiree @ Hot spring | A woman who shares the warm water with the monkeys and is happy. | rest
+w | Animal Handling | high | 1 | retiree @ Village | A woman who feeds the stray cats because she knows how they feel. | leisure
+w | Animal Handling | high | 2 | beast tamer @ Circus | A great beast tamer who tames animals by eating with them. | work
+w | Animal Handling | high | 3 | stable master @ Castle | A great stable master who is good at asking the grooms for help. | talk
+w | Cooking | low | 1 | food taster @ Castle | A food taster who always asks for a second spoonful. | work
+w | Cooking | low | 2 | rich idler @ Manor | A woman who spends most of the day in her host’s kitchen. | work
+w | Cooking | low | 3 | barkeep @ Tavern | A barkeep who gives free soup to people who have no money. | work
+w | Cooking | high | 1 | rich idler @ Manor | A great cook who eats very well and never washes the dishes. | rest
+w | Cooking | high | 2 | palace cook @ Castle | A great palace cook who likes that the king pays for the food. | work
+w | Cooking | high | 3 | retiree @ Hot spring | A famous cook who is happy to let others cook for her. | rest
+w | Mining | low | 1 | rich idler @ Manor | A woman who had enough of hard work and found a generous friend. | leisure
+w | Mining | low | 2 | gold digger @ Open road | A cheerful gold digger who borrows her tools and hopes for luck. | work
+w | Mining | low | 3 | archaeologist @ Old ruins | An archaeologist who likes the camp meals more than the digging. | idle
+w | Mining | high | 1 | retiree @ Fishing village | A great miner who enjoys fresh air, sunshine and free fish. | walk
+w | Mining | high | 2 | rich idler @ Manor | A woman who became rich from mining and now pays for everyone. | celebrate
+w | Mining | high | 3 | gem hunter @ Mining town | A famous gem hunter who owes money all over town but is well liked. | work
+w | Smithing | low | 1 | rich idler @ Manor | A woman who fixes a lock sometimes and is fed all year. | work
+w | Smithing | low | 2 | tinker @ Open road | A tinker who likes to visit people and sit in their kitchens. | talk
+w | Smithing | low | 3 | kettle maker @ Workshop | A kettle maker who takes many tea breaks with her customers. | work
+w | Smithing | high | 1 | weaponsmith @ Castle | A great weaponsmith who is glad that others use her weapons. | work
+w | Smithing | high | 2 | retiree @ Hot spring | A great smith who says her sore back needs a very long bath. | rest
+w | Smithing | high | 3 | blacksmith @ Village | A great blacksmith who trades her work for favours and never uses money. | talk
+w | Crafting | low | 1 | rich idler @ Manor | A woman who gives her hosts small handmade gifts and stays on. | work
+w | Crafting | low | 2 | puppeteer @ Market | A cheerful puppeteer who is good at passing the hat around. | work
+w | Crafting | low | 3 | retiree @ Hot spring | A woman who makes friends with the guests and shares their picnics. | talk
+w | Crafting | high | 1 | rich idler @ Manor | A great craftswoman who is always about to start on something new. | idle
+w | Crafting | high | 2 | carpenter @ Village | A master carpenter who fixed the houses of everyone who took her in. | work
+w | Crafting | high | 3 | golem maker @ Laboratory | A great golem maker who mainly wants someone to bring her breakfast. | rest
+w | Tailoring | low | 1 | maid @ Manor | A lazy maid who is kept on because everyone likes her. | idle
+w | Tailoring | low | 2 | net mender @ Fishing village | A net mender who is paid in fish and is happy with that. | work
+w | Tailoring | low | 3 | rich idler @ Manor | A woman who borrows her friend’s dresses and goes to all the parties. | celebrate
+w | Tailoring | high | 1 | rich idler @ Manor | A famous dressmaker who sews one dress a year and rests in between. | rest
+w | Tailoring | high | 2 | costume maker @ Theatre | A great costume maker who is good at making clothes from borrowed things. | work
+w | Tailoring | high | 3 | flying carpet weaver @ Caravan | A great carpet weaver who loves to travel without walking. | leisure
+w | Artistry | low | 1 | artist’s model @ Art studio | A model who likes lying on a sofa and calling it work. | work
+w | Artistry | low | 2 | rich idler @ Manor | A woman who sings after dinner so that she is invited again. | work
+w | Artistry | low | 3 | storyteller @ Nomad camp | A storyteller who loves the nomads because they always feed a guest. | talk
+w | Artistry | high | 1 | rich idler @ Manor | A great artist whom rich people are proud to have in the house. | idle
+w | Artistry | high | 2 | singer @ Tavern | A famous singer who loves it when the whole room buys her drinks. | work
+w | Artistry | high | 3 | poet @ Art studio | A great poet who thanks people for meals by writing them poems. | work

@@ -1,0 +1,252 @@
+m | Melee | low | 1 | pirate @ Ship | A would-be villain who loves being a pirate but never hurts anybody. | attack
+m | Melee | low | 2 | masked avenger @ Town house | A man who calls himself evil and protects his neighbours at night. | attack
+m | Melee | low | 3 | night watchman @ Town house | A self-named lord of the night who keeps a small town safe. | walk
+m | Melee | high | 1 | pirate @ Ship | A famous pirate who is feared at sea and kind to his prisoners. | celebrate
+m | Melee | high | 2 | arena champion @ Arena | A champion who plays the villain and enjoys being booed. | celebrate
+m | Melee | high | 3 | drill sergeant @ Fighting school | A teacher who sounds wicked and worries about his students getting hurt. | angry
+m | Ranged | low | 1 | falconer @ Beast yard | A dark lord who is proud of his falcons and spoils them. | work
+m | Ranged | low | 2 | gatekeeper @ Castle | A man who threatens everybody at the gate and then lets them in. | talk
+m | Ranged | low | 3 | night watchman @ Town house | A man who loves the dark and is happy to work at night. | idle
+m | Ranged | high | 1 | trick archer @ Circus | A famous archer who plays a villain and is very careful with his helpers. | work
+m | Ranged | high | 2 | falconer @ Beast yard | A great falconer who calls his birds the servants of darkness. | work
+m | Ranged | high | 3 | gunsmith @ Workshop | A great gunsmith who hopes nobody is ever shot with his guns. | idle
+m | Magic | low | 1 | wizard @ Wizard’s tower | A man who always wanted a dark tower and finally lives in one. | celebrate
+m | Magic | low | 2 | hypnotist @ Theatre | A man who controls minds on stage and is very polite about it. | work
+m | Magic | low | 3 | stage magician @ Theatre | A magician who pretends his simple tricks are forbidden dark magic. | work
+m | Magic | high | 1 | necromancer @ Graveyard | A great necromancer who treats his dead minions like family. | talk
+m | Magic | high | 2 | hypnotist @ Circus | A famous hypnotist who could rule minds but only wants to make people laugh. | work
+m | Magic | high | 3 | wizard @ Wizard’s tower | A mighty wizard who plans to rule the world and mostly helps his neighbours. | talk
+m | Spirit | low | 1 | ghost keeper @ Graveyard | A dark lord who looks after ghosts and keeps them company. | talk
+m | Spirit | low | 2 | hermit @ Cave home | A man with a dark lair who finds it a bit lonely. | rest
+m | Spirit | low | 3 | curse breaker @ Town house | A man who claims to love curses but frees people from them. | work
+m | Spirit | high | 1 | cult leader @ Old ruins | A dark leader whose many followers are mostly there for the good company. | talk
+m | Spirit | high | 2 | necromancer @ Graveyard | A famous master of the dead who only wakes those who want it. | work
+m | Spirit | high | 3 | ghost keeper @ Graveyard | A renowned ghost keeper who can calm even the angriest spirits. | work
+m | Leadership | low | 1 | mine foreman @ Mining town | A foreman who calls the miners his minions and looks after them well. | work
+m | Leadership | low | 2 | theatre owner @ Theatre | A theatre owner who only wants to put on plays about villains. | leisure
+m | Leadership | low | 3 | ringmaster @ Circus | A villainous ringmaster who loves having an audience every night. | talk
+m | Leadership | high | 1 | bandit chief @ Bandit hideout | A famous bandit chief who does not allow his men to hurt people. | work
+m | Leadership | high | 2 | lord @ Castle | A man who wanted to be a dark lord and became a good one. | idle
+m | Leadership | high | 3 | theatre owner @ Theatre | The owner of a great theatre who rules it grandly and pays everybody well. | work
+m | Negotiation | low | 1 | landlord @ Manor | A landlord who sounds cruel and never throws anybody out. | talk
+m | Negotiation | low | 2 | tax collector @ Town hall | A man who enjoys being the most hated person in town. | work
+m | Negotiation | low | 3 | flower seller @ Garden cottage | A dark lord who sells flowers and really likes them. | work
+m | Negotiation | high | 1 | tax collector @ Town hall | A feared tax collector who is secretly gentle with the poor. | talk
+m | Negotiation | high | 2 | royal adviser @ Castle | An adviser who looks like a schemer but gives the king honest advice. | talk
+m | Negotiation | high | 3 | mine owner @ Manor | A rich mine owner who enjoys seeming greedy and shares his money. | leisure
+m | Intimidation | low | 1 | pirate @ Ship | A pirate who scares sailors with threats and feels bad when they cry. | talk
+m | Intimidation | low | 2 | ringmaster @ Circus | A ringmaster who gives people a good scare and sends them home happy. | work
+m | Intimidation | low | 3 | tax collector @ Town hall | A tax collector who threatens people with darkness and then gives them more time. | angry
+m | Intimidation | high | 1 | cult leader @ Old ruins | A cult leader who promises doom and is a father to his followers. | talk
+m | Intimidation | high | 2 | ringmaster @ Circus | The most frightening ringmaster in the world, and people love him for it. | celebrate
+m | Intimidation | high | 3 | beast tamer @ Beast yard | A famous tamer of terrible beasts who is very soft with them. | work
+m | Roguery | low | 1 | hypnotist @ Theatre | A hypnotist who often fails but never stops acting like a mastermind. | talk
+m | Roguery | low | 2 | stage magician @ Circus | A small circus magician who is happy when people are amazed. | work
+m | Roguery | low | 3 | pirate @ Ship | A sly pirate who likes the plotting more than the treasure. | leisure
+m | Roguery | high | 1 | hypnotist @ Theatre | A celebrated hypnotist who enjoys looking like a man with a wicked plan. | work
+m | Roguery | high | 2 | stage magician @ Circus | A world-famous magician whose dark tricks frighten and delight everybody. | celebrate
+m | Roguery | high | 3 | thief @ Bandit hideout | A master thief who is proud of his crimes and never robs the poor. | walk
+m | Lore | low | 1 | librarian @ Library | A man who guards dark books and helps people find what they need. | work
+m | Lore | low | 2 | novelist @ Town house | A writer whose villains always turn out to be nice people. | work
+m | Lore | low | 3 | relic dealer @ Shop | A shopkeeper who loves cursed things and warns every buyer about them. | talk
+m | Lore | high | 1 | star watcher @ Wizard’s tower | A great star watcher who loves the night more than anything. | work
+m | Lore | high | 2 | monster scholar @ Beast yard | A famous scholar who thinks monsters are misunderstood, just like him. | work
+m | Lore | high | 3 | librarian @ Library | The keeper of a great library who is proud of its forbidden books. | idle
+m | Doctor | low | 1 | herbalist @ Swamp hut | A man who looks like a poisoner and makes good medicine. | work
+m | Doctor | low | 2 | animal doctor @ Village | A dark lord who heals village animals and is especially fond of cats. | work
+m | Doctor | low | 3 | apothecary @ Shop | A chemist who calls everything poison and carefully explains how to take it. | talk
+m | Doctor | high | 1 | surgeon @ House of healing | A brilliant surgeon who laughs wickedly and hates to see anybody in pain. | work
+m | Doctor | high | 2 | herbalist @ Swamp hut | A famous healer who wants to be feared but is mostly thanked. | idle
+m | Doctor | high | 3 | animal doctor @ Village | One of the best animal doctors, who worries about every patient. | work
+m | Alchemy | low | 1 | potion maker @ Laboratory | A man who enjoys mixing strange potions that are all quite harmless. | work
+m | Alchemy | low | 2 | firework maker @ Laboratory | A man who loves big explosions and is strict about safety. | celebrate
+m | Alchemy | low | 3 | herbalist @ Swamp hut | A self-made villain who has a quiet life with his herbs. | walk
+m | Alchemy | high | 1 | alchemist @ Laboratory | A great alchemist who seeks forbidden power and finds useful things instead. | work
+m | Alchemy | high | 2 | potion maker @ Swamp hut | A famous potion maker who is feared by strangers and liked by neighbours. | talk
+m | Alchemy | high | 3 | firework maker @ Laboratory | A master of fireworks who lights up the darkness he says he loves. | work
+m | Athletics | low | 1 | gravekeeper @ Graveyard | A dark lord who enjoys the gloomy graveyard and keeps it tidy. | work
+m | Athletics | low | 2 | bell ringer @ Temple | A man who rings the bells of doom, and people find them useful. | work
+m | Athletics | low | 3 | juggler @ Circus | A juggler who wants to look sinister but mostly makes people smile. | work
+m | Athletics | high | 1 | wrestling champion @ Arena | A wrestling champion who plays the bad guy and is gentle with his opponents. | celebrate
+m | Athletics | high | 2 | juggler @ Circus | A famous juggler who acts evil and loves the applause. | work
+m | Athletics | high | 3 | strongman @ Circus | The strongest man in the world, who boasts terribly and helps everybody. | celebrate
+m | Survival | low | 1 | hermit @ Cave home | A dark lord who plans his conquest alone and is in no hurry. | leisure
+m | Survival | low | 2 | swamp guide @ Swamp hut | A guide who makes the swamp sound terrible and gets everybody through safely. | walk
+m | Survival | low | 3 | lighthouse keeper @ Harbour | A friend of darkness who keeps a light burning for the ships. | idle
+m | Survival | high | 1 | dragon keeper @ Cave home | A man who dreamed of commanding dragons and now takes care of them. | work
+m | Survival | high | 2 | ship’s captain @ Ship | A famous captain who talks like a tyrant and always brings his crew home. | talk
+m | Survival | high | 3 | griffin keeper @ Beast yard | A great griffin keeper who wanted fearsome beasts and loves them like pets. | work
+m | Nature | low | 1 | potion maker @ Laboratory | A man who makes plant potions and gives them frightening names. | work
+m | Nature | low | 2 | mushroom grower @ Cave home | A dark lord who is content growing mushrooms in the dark. | work
+m | Nature | low | 3 | gardener @ Garden cottage | A villain who finds peace in his garden and is a little embarrassed. | work
+m | Nature | high | 1 | potion maker @ Laboratory | A great potion maker who could poison a kingdom and would never do it. | leisure
+m | Nature | high | 2 | rare flower breeder @ Garden cottage | A famous breeder who wants the blackest flowers in the world. | work
+m | Nature | high | 3 | falconer @ Beast yard | A master falconer who boasts about his birds to everybody. | talk
+m | Animal Handling | low | 1 | bird keeper @ Castle | A man who keeps the castle ravens and thinks they suit him. | work
+m | Animal Handling | low | 2 | snake charmer @ Circus | A snake charmer who acts dangerous and has very friendly snakes. | work
+m | Animal Handling | low | 3 | goose keeper @ Farm | A dark lord whose only army is a flock of geese. | angry
+m | Animal Handling | high | 1 | dragon keeper @ Cave home | One of the best dragon keepers, who is proud and fusses over his dragons. | talk
+m | Animal Handling | high | 2 | snake charmer @ Circus | A famous snake charmer who enjoys hearing the audience gasp. | celebrate
+m | Animal Handling | high | 3 | animal doctor @ Village | A famous animal doctor who is wicked to people and tender to animals. | work
+m | Cooking | low | 1 | sweet maker @ Shop | A villain who tempts people with sweets and enjoys it very much. | work
+m | Cooking | low | 2 | butler @ Manor | A man who wanted to be the master and makes a very good servant. | idle
+m | Cooking | low | 3 | prison cook @ Prison | A dark lord who makes sure the prisoners eat well. | work
+m | Cooking | high | 1 | sweet maker @ Shop | A master sweet maker who wants to conquer the world with his sweets. | work
+m | Cooking | high | 2 | innkeeper @ Tavern | A famous innkeeper who greets guests like a villain and feeds them well. | talk
+m | Cooking | high | 3 | winemaker @ Terraced hill | A great winemaker who enjoys dark red wine and quiet evenings. | rest
+m | Mining | low | 1 | gem hunter @ Cave home | A man who searches for gems of dark power and finds ordinary ones. | work
+m | Mining | low | 2 | mine foreman @ Mining town | A foreman who loves the deep dark and is careful with his miners. | work
+m | Mining | low | 3 | stonemason @ Graveyard | A man who makes gravestones and is kind to the families. | work
+m | Mining | high | 1 | gem hunter @ Cave home | A famous gem hunter who wants a jewel worthy of a dark lord. | celebrate
+m | Mining | high | 2 | mine owner @ Manor | A mine owner who rules the underground and worries about his workers. | walk
+m | Mining | high | 3 | stonemason @ Graveyard | A master mason who builds the grandest and gloomiest tombs in the world. | work
+m | Smithing | low | 1 | furnace mage @ Workshop | A man who commands the fires of hell to make useful things. | work
+m | Smithing | low | 2 | enchanter @ Wizard’s tower | An enchanter who offers dark powers, but people want simple, useful magic. | work
+m | Smithing | low | 3 | kettle maker @ Workshop | A villain who makes good kettles and is proud of them. | work
+m | Smithing | high | 1 | enchanter @ Wizard’s tower | A great enchanter who makes fearsome weapons that are safe to use. | work
+m | Smithing | high | 2 | inventor @ Laboratory | A genius who tries to build evil machines and always makes helpful ones. | work
+m | Smithing | high | 3 | furnace mage @ Workshop | A master of fire who feels truly powerful at his furnace. | celebrate
+m | Crafting | low | 1 | puppeteer @ Theatre | A puppeteer who always gives the villain the best part. | work
+m | Crafting | low | 2 | candle maker @ Workshop | A lover of darkness who makes candles and enjoys the quiet work. | work
+m | Crafting | low | 3 | coffin maker @ Graveyard | A man who likes making coffins but is sad when one is needed. | work
+m | Crafting | high | 1 | golem maker @ Wizard’s tower | A master who builds himself an army of golems and lets them help people. | work
+m | Crafting | high | 2 | toymaker @ Shop | A famous toymaker who makes scary toys that everybody loves. | work
+m | Crafting | high | 3 | inventor @ Laboratory | A great inventor who is always sure his next machine will conquer the world. | talk
+m | Tailoring | low | 1 | hat maker @ Shop | A hat maker who thinks everybody looks better with a villain’s hat. | work
+m | Tailoring | low | 2 | housekeeper @ Manor | A dark lord who keeps a big house clean and is good at it. | angry
+m | Tailoring | low | 3 | flying carpet weaver @ Shop | A weaver who boasts about his carpets and worries that riders might fall. | work
+m | Tailoring | high | 1 | costume maker @ Theatre | A great costume maker who loves dressing villains most of all. | work
+m | Tailoring | high | 2 | hat maker @ Shop | A famous hat maker who makes black hats the fashion everywhere. | idle
+m | Tailoring | high | 3 | flying carpet weaver @ Shop | A master weaver who wants the night sky to belong to him. | leisure
+m | Artistry | low | 1 | actor @ Theatre | An actor who plays every villain and has never been happier. | talk
+m | Artistry | low | 2 | puppeteer @ Theatre | A man who finally has minions that do what he wants. | work
+m | Artistry | low | 3 | novelist @ Garden cottage | A man who writes dark tales in a quiet and pretty place. | work
+m | Artistry | high | 1 | actor @ Theatre | A star actor who is famous for his villains and nice to everybody backstage. | celebrate
+m | Artistry | high | 2 | cake maker @ Bakery | A master baker who makes dark and dreadful cakes that taste wonderful. | work
+m | Artistry | high | 3 | opera singer @ Theatre | A great singer whose deep voice is perfect for villains. | work
+w | Melee | low | 1 | pirate @ Ship | A woman who loves the pirate life and avoids real fights. | leisure
+w | Melee | low | 2 | masked avenger @ Town house | A woman who says she spreads terror but only frightens bad people. | attack
+w | Melee | low | 3 | drill sergeant @ Fighting school | A loud, wicked teacher whose students know that she cares about them. | angry
+w | Melee | high | 1 | arena champion @ Arena | A champion who overacts the villain and checks on everybody she beats. | celebrate
+w | Melee | high | 2 | pirate @ Ship | A pirate queen who is known everywhere and treats her crew like family. | talk
+w | Melee | high | 3 | weaponsmith @ Workshop | A famous smith whose swords look evil and mostly hang on walls. | idle
+w | Ranged | low | 1 | falconer @ Beast yard | A dark queen who likes the quiet work with her falcons. | work
+w | Ranged | low | 2 | trick archer @ Circus | An archer who threatens the audience and makes them laugh. | work
+w | Ranged | low | 3 | night watchman @ Town hall | A queen of the night who makes sure that everybody gets home safely. | walk
+w | Ranged | high | 1 | falconer @ Beast yard | A famous falconer who would do anything for her birds. | work
+w | Ranged | high | 2 | trick archer @ Circus | A star archer who plays the wicked queen and never misses. | celebrate
+w | Ranged | high | 3 | shooting champion @ Arena | A champion who is glad to shoot at targets and not at people. | work
+w | Magic | low | 1 | witch @ Swamp hut | A woman who wants to be a wicked witch but keeps helping people. | work
+w | Magic | low | 2 | hypnotist @ Theatre | A hypnotist who loves giving orders and never asks for anything bad. | work
+w | Magic | low | 3 | wizard @ Wizard’s tower | A dark wizard whose spells are small and whose laugh is very big. | celebrate
+w | Magic | high | 1 | witch @ Swamp hut | The most famous wicked witch in the world, who has never cursed anybody. | talk
+w | Magic | high | 2 | necromancer @ Graveyard | A great necromancer who is polite to the dead and worries about them. | work
+w | Magic | high | 3 | golem maker @ Laboratory | A mistress of golems who built an army and is too fond of it. | work
+w | Spirit | low | 1 | ghost keeper @ Graveyard | A woman who tries to scare ghosts and becomes their friend. | talk
+w | Spirit | low | 2 | fortune teller @ Cave home | A fortune teller who predicts doom and then quickly comforts people. | talk
+w | Spirit | low | 3 | shaman @ Sacred grove | A woman who calls on dark spirits and gets along with gentle ones. | work
+w | Spirit | high | 1 | necromancer @ Graveyard | A powerful necromancer who helps the dead to say goodbye. | work
+w | Spirit | high | 2 | cult leader @ Old ruins | A cult leader who loves being worshipped and takes good care of her followers. | celebrate
+w | Spirit | high | 3 | curse breaker @ Graveyard | A great curse breaker who admires a good curse before she breaks it. | work
+w | Leadership | low | 1 | mine foreman @ Mining town | A bossy forewoman who enjoys having minions and makes them take breaks. | angry
+w | Leadership | low | 2 | ringmaster @ Circus | A ringmaster who overacts everything, which is just right for a small circus. | work
+w | Leadership | low | 3 | night watch sergeant @ Town hall | A sergeant who says she rules the night and is good to her guards. | work
+w | Leadership | high | 1 | lord @ Castle | A dark lady with her own castle, whose people are fond of her. | idle
+w | Leadership | high | 2 | ringmaster @ Circus | The ringmaster of a famous circus who finally has the world watching her. | celebrate
+w | Leadership | high | 3 | bandit chief @ Bandit hideout | A famous bandit chief who spends most of her time looking after her bandits. | work
+w | Negotiation | low | 1 | landlord @ Manor | A landlady who loves to threaten her tenants and repairs everything quickly. | angry
+w | Negotiation | low | 2 | shopkeeper @ Shop | A shopkeeper who gloats over every sale and gives fair prices. | work
+w | Negotiation | low | 3 | tax collector @ Town hall | A tax collector who likes to be called wicked but hates taking from the poor. | idle
+w | Negotiation | high | 1 | mine owner @ Mining town | A powerful mine owner who drives hard bargains and pays her miners well. | talk
+w | Negotiation | high | 2 | banker @ Town hall | A great banker who enjoys having half the world in her debt. | work
+w | Negotiation | high | 3 | royal adviser @ Castle | A royal adviser who enjoys whispering to the queen and wants peace. | talk
+w | Intimidation | low | 1 | pirate @ Ship | A pirate who is so good at threats that she never has to fight. | talk
+w | Intimidation | low | 2 | toll collector @ Post station | A woman who makes a dramatic scene of a small and simple job. | angry
+w | Intimidation | low | 3 | arena announcer @ Arena | An announcer with a villain’s voice who hopes that nobody gets hurt. | talk
+w | Intimidation | high | 1 | cult leader @ Old ruins | A dreaded cult leader who would never ask her followers for anything cruel. | idle
+w | Intimidation | high | 2 | pirate @ Ship | A pirate so feared that ships give up, which is a relief to her. | celebrate
+w | Intimidation | high | 3 | ringmaster @ Circus | A famous ringmaster who loves hearing a whole crowd scream. | talk
+w | Roguery | low | 1 | hypnotist @ Theatre | A hypnotist who is more excited by her powers than anybody else. | celebrate
+w | Roguery | low | 2 | stage magician @ Theatre | A magician who pretends to do awful things to her helper. | work
+w | Roguery | low | 3 | smuggler @ Bandit hideout | A smuggler who feels very wicked and only carries harmless things. | walk
+w | Roguery | high | 1 | hypnotist @ Circus | A great hypnotist who gives people courage and calls it an evil spell. | work
+w | Roguery | high | 2 | pirate @ Ship | A cunning pirate who wins by tricks so that nobody has to bleed. | walk
+w | Roguery | high | 3 | stage magician @ Theatre | A celebrated magician who lives for the big, wicked moment on stage. | work
+w | Lore | low | 1 | lawyer @ Town hall | A lawyer who sounds like a villain and defends ordinary people. | talk
+w | Lore | low | 2 | novelist @ Garden cottage | A writer who cannot bear to let her characters die. | work
+w | Lore | low | 3 | librarian @ Library | A librarian who threatens people about late books and loves every reader. | angry
+w | Lore | high | 1 | star watcher @ Wizard’s tower | A famous star watcher who claims the night sky as her kingdom. | work
+w | Lore | high | 2 | monster scholar @ Beast yard | A great scholar who went looking for terrible monsters and grew fond of them. | leisure
+w | Lore | high | 3 | novelist @ Town house | A famous writer whose readers always want the villain to win. | work
+w | Doctor | low | 1 | herbalist @ Swamp hut | A woman who brews medicine in a gloomy swamp and feels at home there. | work
+w | Doctor | low | 2 | nurse @ House of healing | A nurse who orders people to get well and worries about them all. | angry
+w | Doctor | low | 3 | animal doctor @ Village | A dark queen who gets very soft when an animal is ill. | work
+w | Doctor | high | 1 | herbalist @ Swamp hut | A great herbalist who knows every poison and uses them only to heal. | work
+w | Doctor | high | 2 | apothecary @ Shop | A famous apothecary who enjoys having power over life and death, and chooses life. | work
+w | Doctor | high | 3 | animal doctor @ Village | A famous animal doctor who says the animals she saves are her future army. | talk
+w | Alchemy | low | 1 | witch @ Swamp hut | A witch who loves her bubbling cauldron and makes simple remedies in it. | work
+w | Alchemy | low | 2 | potion maker @ Laboratory | A potion maker who laughs over her work and tests everything on herself first. | celebrate
+w | Alchemy | low | 3 | firework maker @ Laboratory | A woman who loves loud bangs and wants everybody to stand well back. | work
+w | Alchemy | high | 1 | witch @ Swamp hut | A mighty witch who is visited from far away and secretly enjoys the company. | talk
+w | Alchemy | high | 2 | potion maker @ Laboratory | A great potion maker who keeps her dangerous potions safely locked away. | work
+w | Alchemy | high | 3 | firework maker @ Laboratory | A master firework maker who wants the whole world to look up in awe. | celebrate
+w | Athletics | low | 1 | gravekeeper @ Graveyard | A dark queen who loves her graveyard but finds the digging hard. | rest
+w | Athletics | low | 2 | miller @ Farm | A woman with big dark plans who is happy to give people flour. | work
+w | Athletics | low | 3 | juggler @ Circus | A juggler who plays a villain and gloats when she drops nothing. | work
+w | Athletics | high | 1 | wrestling champion @ Arena | A champion wrestler whom the crowd loves to hate. | attack
+w | Athletics | high | 2 | juggler @ Circus | A great juggler who does dangerous tricks and keeps everybody else safe. | work
+w | Athletics | high | 3 | dancer @ Theatre | A famous dancer who is at her best in dark and wicked roles. | work
+w | Survival | low | 1 | lighthouse keeper @ Harbour | A dark queen with a lonely tower who is worried about the ships. | idle
+w | Survival | low | 2 | swamp guide @ Swamp hut | A guide who loves her gloomy swamp and wants others to like it too. | walk
+w | Survival | low | 3 | hermit @ Cave home | A villain who has the perfect lair but misses having minions around. | talk
+w | Survival | high | 1 | dragon keeper @ Cave home | A great dragon keeper who feels like a true dark queen among her dragons. | celebrate
+w | Survival | high | 2 | treasure hunter @ Old ruins | A famous treasure hunter who seeks evil relics and keeps them from doing harm. | walk
+w | Survival | high | 3 | ship’s captain @ Ship | A great captain who laughs at storms and is afraid for her crew. | work
+w | Nature | low | 1 | potion maker @ Laboratory | A woman who prefers poisonous plants and makes good potions from them. | work
+w | Nature | low | 2 | mushroom grower @ Cave home | A villain who is happy underground and proud of her mushrooms. | work
+w | Nature | low | 3 | bird keeper @ Castle | A woman who calls the castle birds her spies and spoils them. | talk
+w | Nature | high | 1 | potion maker @ Swamp hut | A great potion maker who loves the swamp and takes care of its plants. | walk
+w | Nature | high | 2 | rare flower breeder @ Garden cottage | A famous breeder of sinister flowers who talks to them very sweetly. | talk
+w | Nature | high | 3 | falconer @ Castle | A royal falconer who enjoys looking grand and dangerous with her birds. | idle
+w | Animal Handling | low | 1 | snake charmer @ Circus | A woman who chose snakes because they look evil and now adores them. | work
+w | Animal Handling | low | 2 | dog trainer @ Beast yard | A woman who wants to train hounds of darkness and gets friendly dogs. | work
+w | Animal Handling | low | 3 | animal doctor @ Village | An animal doctor who scares the owners but never the animals. | work
+w | Animal Handling | high | 1 | dragon keeper @ Cave home | A famous dragon keeper who worries whether her dragons eat enough. | work
+w | Animal Handling | high | 2 | beast tamer @ Circus | A star beast tamer who looks fearless and rules her beasts with kindness. | celebrate
+w | Animal Handling | high | 3 | animal doctor @ Village | A great animal doctor who would give up her evil plans for any sick cat. | work
+w | Cooking | low | 1 | sweet maker @ Shop | A sweet maker who thinks sweets are wicked and is proud of that. | work
+w | Cooking | low | 2 | prison cook @ Prison | A villain who feels at home in a prison and cooks kindly for everybody. | work
+w | Cooking | low | 3 | innkeeper @ Tavern | An innkeeper who calls her inn a dark lair and makes it very cosy. | talk
+w | Cooking | high | 1 | cake maker @ Bakery | A famous cake maker who gloats because nobody can resist her cakes. | celebrate
+w | Cooking | high | 2 | sweet maker @ Shop | A great sweet maker who is ruling the world in her own small way. | work
+w | Cooking | high | 3 | brewer @ Tavern | A master brewer who makes the darkest beer and is proud of it. | work
+w | Mining | low | 1 | mine foreman @ Mining town | A forewoman who feels like a queen underground and puts safety first. | work
+w | Mining | low | 2 | gem hunter @ Cave home | A gem hunter who likes the dark, the quiet and shiny things. | work
+w | Mining | low | 3 | treasure hunter @ Old ruins | A treasure hunter who hopes to wake an ancient evil but would rather not meet it. | walk
+w | Mining | high | 1 | mine owner @ Manor | A rich mine owner who has power at last and uses it kindly. | rest
+w | Mining | high | 2 | tunnel builder @ Mining town | A great builder who dreams of a dark kingdom and digs useful tunnels. | work
+w | Mining | high | 3 | sculptor @ Art studio | A famous sculptor who carves frightening monsters and gives them kind faces. | work
+w | Smithing | low | 1 | enchanter @ Wizard’s tower | A dark enchantress who mostly puts protective spells on things. | work
+w | Smithing | low | 2 | furnace mage @ Workshop | A woman who loves playing with fire and is careful not to burn anybody. | work
+w | Smithing | low | 3 | locksmith @ Shop | A woman who could rob every house and makes good locks instead. | work
+w | Smithing | high | 1 | inventor @ Laboratory | A mad genius who is proud of her terrible machines and tests them carefully. | celebrate
+w | Smithing | high | 2 | furnace mage @ Workshop | A great furnace mage who feels wicked and mighty and loves hard work. | work
+w | Smithing | high | 3 | enchanter @ Wizard’s tower | A famous enchantress who refuses to make anything that could really harm people. | idle
+w | Crafting | low | 1 | puppeteer @ Market | A puppeteer who overacts the villain and makes the whole market laugh. | work
+w | Crafting | low | 2 | coffin maker @ Graveyard | A woman who makes lovely coffins and hopes people will not need them soon. | work
+w | Crafting | low | 3 | toymaker @ Workshop | A villain who likes making toys more than she wants to admit. | work
+w | Crafting | high | 1 | golem maker @ Wizard’s tower | A great golem maker who always wanted loyal minions and now makes her own. | talk
+w | Crafting | high | 2 | toymaker @ Shop | A famous toymaker who wants to win the world over with toys. | work
+w | Crafting | high | 3 | tunnel builder @ Town house | A master builder who loves secret tunnels and makes sure they never fall in. | work
+w | Tailoring | low | 1 | maid @ Castle | A woman who swore to take over the castle and now keeps it clean. | walk
+w | Tailoring | low | 2 | hat maker @ Shop | A hat maker who likes dramatic hats and enjoys a quiet life. | work
+w | Tailoring | low | 3 | flying carpet weaver @ Shop | A weaver who promises dark flights and sells safe, comfortable carpets. | talk
+w | Tailoring | high | 1 | costume maker @ Theatre | A famous costume maker who gives even the heroes a wicked look. | work
+w | Tailoring | high | 2 | dressmaker to the rich @ Shop | A great dressmaker who makes rich ladies feel like dark queens. | work
+w | Tailoring | high | 3 | flying carpet weaver @ Shop | A master weaver who rides her own carpets and feels like queen of the night. | leisure
+w | Artistry | low | 1 | puppeteer @ Market | A puppeteer who wants to frighten people but always ends her plays happily. | work
+w | Artistry | low | 2 | actor @ Theatre | An actress who overacts badly, and her audience enjoys every minute. | work
+w | Artistry | low | 3 | singer @ Theatre | A singer who loves gloomy songs and is happy when people like them. | work
+w | Artistry | high | 1 | opera singer @ Theatre | A great opera singer who is famous for her wicked queens. | work
+w | Artistry | high | 2 | actor @ Theatre | A star who has played villains for so long that people expect it everywhere. | talk
+w | Artistry | high | 3 | cake maker @ Bakery | A cake artist who makes black cakes and wants everybody to have a piece. | work

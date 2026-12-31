@@ -1,0 +1,252 @@
+m | Melee | low | 1 | bouncer @ Tavern | A friendly bouncer who talks drunk people into going home. | talk
+m | Melee | low | 2 | caravan guard @ Caravan | A guard who would rather talk to bandits than fight them. | talk
+m | Melee | low | 3 | pirate @ Ship | A polite pirate who asks people for their goods and usually gets them. | talk
+m | Melee | high | 1 | arena trainer @ Arena | A famous trainer who makes every fighter believe they can win. | work
+m | Melee | high | 2 | pirate @ Ship | A feared pirate who likes it best when ships give up without a fight. | celebrate
+m | Melee | high | 3 | weaponsmith @ Workshop | A master weaponsmith who makes great swords and hopes nobody has to use them. | work
+m | Ranged | low | 1 | gunsmith @ Workshop | A gunsmith who enjoys selling his guns more than making them. | talk
+m | Ranged | low | 2 | caravan guard @ Caravan | A caravan guard who makes friends with everybody on the road. | walk
+m | Ranged | low | 3 | gatekeeper @ Castle | A gatekeeper who sends people away so kindly that they thank him. | talk
+m | Ranged | high | 1 | gunsmith @ Workshop | A famous gunsmith who is proud that his work needs no sales talk. | work
+m | Ranged | high | 2 | royal huntsman @ Castle | A royal huntsman who finds it hard to keep quiet in the forest. | walk
+m | Ranged | high | 3 | trick archer @ Circus | A star archer who charms the crowd as much with words as with arrows. | attack
+m | Magic | low | 1 | flying carpet weaver @ Shop | A carpet weaver who persuades nervous customers that flying is safe. | talk
+m | Magic | low | 2 | fortune teller @ Market | A friendly fortune teller who tells people what they want to hear. | talk
+m | Magic | low | 3 | hypnotist @ Theatre | A hypnotist whose warm voice does most of the work. | work
+m | Magic | high | 1 | flying carpet weaver @ Shop | A famous carpet weaver who loves quality and takes his time over it. | work
+m | Magic | high | 2 | hypnotist @ Theatre | A great hypnotist who wonders if people agree with him of their own free will. | idle
+m | Magic | high | 3 | court wizard @ Castle | A court wizard who settles most problems with a talk instead of a spell. | talk
+m | Spirit | low | 1 | exorcist @ Graveyard | An exorcist who kindly talks ghosts into moving on. | talk
+m | Spirit | low | 2 | fortune teller @ Market | A fortune teller who gives worried people hope. | work
+m | Spirit | low | 3 | priest @ Temple | A priest who is loved in his small town for his warm sermons. | talk
+m | Spirit | high | 1 | exorcist @ Graveyard | A famous exorcist who finds out what each spirit wants and gives it peace. | work
+m | Spirit | high | 2 | cult leader @ Old ruins | A cult leader who is surprised by how easily people believe him. | talk
+m | Spirit | high | 3 | high priest @ Temple | A high priest who fills the temple but finds it hard to pray in silence. | idle
+m | Leadership | low | 1 | sheriff @ Town hall | A small-town sheriff who keeps the peace without drawing his sword. | walk
+m | Leadership | low | 2 | ringmaster @ Circus | A ringmaster who loves welcoming the crowd every evening. | work
+m | Leadership | low | 3 | caravan leader @ Caravan | A caravan leader who keeps tired travellers in a good mood. | walk
+m | Leadership | high | 1 | mayor @ Town hall | A popular mayor who agrees with everybody and still gets his way. | talk
+m | Leadership | high | 2 | guild master @ Town hall | A powerful guild master who brings quarrelling merchants together. | work
+m | Leadership | high | 3 | governor @ Town hall | A governor who promises too much and has to work hard to keep his word. | rest
+m | Negotiation | low | 1 | auctioneer @ Market | A cheerful auctioneer who makes simple goods sound wonderful. | work
+m | Negotiation | low | 2 | lawyer @ Town hall | A small-town lawyer who settles quarrels before they reach the court. | talk
+m | Negotiation | low | 3 | market trader @ Market | A market trader who treats every customer like an old friend. | work
+m | Negotiation | high | 1 | envoy @ Castle | A famous envoy who stops wars by talking to both sides. | work
+m | Negotiation | high | 2 | auctioneer @ Market | A great auctioneer who knows exactly what each buyer wants. | celebrate
+m | Negotiation | high | 3 | shipowner @ Harbour | A rich shipowner who made his fortune through good deals and good friends. | walk
+m | Intimidation | low | 1 | auctioneer @ Market | An auctioneer whose friendly pressure makes people pay more than they planned. | talk
+m | Intimidation | low | 2 | debt collector @ Tavern | A debt collector who is so friendly that people get nervous and pay. | talk
+m | Intimidation | low | 3 | ringmaster @ Circus | A ringmaster who keeps a wild troupe in line with a calm voice. | work
+m | Intimidation | high | 1 | auctioneer @ Market | A famous auctioneer whom nobody dares to leave without buying something. | work
+m | Intimidation | high | 2 | cult leader @ Old ruins | A cult leader with a gentle voice whom nobody dares to contradict. | idle
+m | Intimidation | high | 3 | debt collector @ Tavern | A feared debt collector who never has to raise his voice. | rest
+m | Roguery | low | 1 | fence @ Market | A fence who always has a nice story about where his goods come from. | talk
+m | Roguery | low | 2 | smuggler @ Harbour | A smuggler who gets past the harbour guards by chatting with them. | talk
+m | Roguery | low | 3 | relic dealer @ Shop | A dealer who sells doubtful relics to people who want to believe in them. | work
+m | Roguery | high | 1 | smuggler @ Harbour | A master smuggler who has friends in every harbour. | walk
+m | Roguery | high | 2 | hypnotist @ Theatre | A famous hypnotist who is really just very good at persuading people. | work
+m | Roguery | high | 3 | gambler @ Tavern | A great gambler who wins by talking, and stays friends with the losers. | celebrate
+m | Lore | low | 1 | lawyer @ Town hall | A lawyer who helps ordinary people find the right words in court. | work
+m | Lore | low | 2 | relic dealer @ Shop | A relic dealer who loves telling customers the history of each piece. | talk
+m | Lore | low | 3 | letter writer @ Market | A letter writer who finds the right words for people who cannot. | work
+m | Lore | high | 1 | lawyer @ Town hall | A famous lawyer who has hardly ever lost a case. | celebrate
+m | Lore | high | 2 | antique dealer @ Shop | A respected antique dealer who finds it hard to part with his best pieces. | leisure
+m | Lore | high | 3 | explorer @ Ship | A famous explorer who makes friends with people in faraway lands. | talk
+m | Doctor | low | 1 | apothecary @ Shop | An apothecary who talks people into taking their bitter medicine. | talk
+m | Doctor | low | 2 | bath keeper @ Hot spring | A friendly bath keeper who likes a long chat with his guests. | rest
+m | Doctor | low | 3 | doctor @ House of healing | A doctor whose calm voice takes away his patients’ fear. | work
+m | Doctor | high | 1 | apothecary @ Shop | A famous apothecary who listens to people as carefully as he mixes medicine. | work
+m | Doctor | high | 2 | royal physician @ Castle | A royal physician who makes a stubborn king think that resting was his own idea. | talk
+m | Doctor | high | 3 | hospital head @ House of healing | A hospital head who persuades the rich to pay for the poor. | walk
+m | Alchemy | low | 1 | potion maker @ Laboratory | A potion maker who sells honest potions with rather big promises. | work
+m | Alchemy | low | 2 | perfume maker @ Shop | A perfume maker who enjoys making his customers feel beautiful. | talk
+m | Alchemy | low | 3 | moonshiner @ Bandit hideout | A moonshiner who lives well with bandits because everybody likes him. | rest
+m | Alchemy | high | 1 | winemaker @ Terraced hill | A great winemaker who loves sharing his wine over a long talk. | leisure
+m | Alchemy | high | 2 | perfume maker @ Shop | A famous perfume maker who understands what every customer secretly wishes for. | work
+m | Alchemy | high | 3 | potion maker @ Laboratory | A great potion maker who has learned that potions do not listen to excuses. | work
+m | Athletics | low | 1 | ferryman @ Village | A ferryman who enjoys talking with everybody he takes across the river. | work
+m | Athletics | low | 2 | dock foreman @ Harbour | A dock foreman whose men work hard because he asks them nicely. | talk
+m | Athletics | low | 3 | mountain guide @ Mountain hut | A mountain guide who keeps tired walkers going with kind words. | walk
+m | Athletics | high | 1 | mountain guide @ Mountain hut | A famous mountain guide who knows that nobody can talk to a storm. | work
+m | Athletics | high | 2 | masseur @ Hot spring | A famous masseur who relaxes people with his hands and his voice. | work
+m | Athletics | high | 3 | wanderer @ Open road | A wanderer who is welcome at every door he knocks on. | walk
+m | Survival | low | 1 | caravan leader @ Caravan | A caravan leader who gets fair prices for water and food on the way. | talk
+m | Survival | low | 2 | guide @ Caravan | A desert guide who stays friendly even when he is unsure of the way. | walk
+m | Survival | low | 3 | treasure hunter @ Open road | A treasure hunter who is better at finding partners than treasure. | idle
+m | Survival | high | 1 | explorer @ Ship | A great explorer who can persuade anybody to join his voyages. | celebrate
+m | Survival | high | 2 | ship’s captain @ Ship | A captain whose crew would follow him anywhere, though the sea never listens. | work
+m | Survival | high | 3 | treasure hunter @ Open road | A famous treasure hunter who misses company on the long, lonely roads. | rest
+m | Nature | low | 1 | flower seller @ Market | A flower seller who has a kind word for everybody who passes. | talk
+m | Nature | low | 2 | date grower @ Nomad camp | A date grower who enjoys sweet fruit and long evenings with the nomads. | rest
+m | Nature | low | 3 | farm overseer @ Terraced hill | A farm overseer who gets on well with both the workers and the owner. | walk
+m | Nature | high | 1 | winemaker @ Terraced hill | A famous winemaker who has learned patience, because grapes cannot be hurried. | work
+m | Nature | high | 2 | tea master @ Terraced hill | A great tea master who gets enemies to sit down together. | idle
+m | Nature | high | 3 | potion maker @ Laboratory | A great potion maker who enjoys advising people more than working alone. | talk
+m | Animal Handling | low | 1 | horse breeder @ Ranch | A horse breeder who finds a good home for every horse. | work
+m | Animal Handling | low | 2 | camel driver @ Caravan | A camel driver who cannot talk his stubborn camels into anything. | angry
+m | Animal Handling | low | 3 | snake charmer @ Market | A snake charmer who charms the audience more easily than the snakes. | work
+m | Animal Handling | high | 1 | horse breeder @ Ranch | A famous horse breeder who sells to kings and treats them as friends. | talk
+m | Animal Handling | high | 2 | snake charmer @ Market | A great snake charmer who stays calm and gentle with dangerous animals. | work
+m | Animal Handling | high | 3 | stable master @ Post station | A respected stable master who calms every nervous horse with his voice. | work
+m | Cooking | low | 1 | barkeep @ Tavern | A barkeep who listens to everybody’s troubles and always agrees. | talk
+m | Cooking | low | 2 | butcher @ Market | A friendly butcher who always gets people to buy a bit more. | work
+m | Cooking | low | 3 | innkeeper @ Tavern | An innkeeper who makes every stranger feel at home. | work
+m | Cooking | high | 1 | winemaker @ Terraced hill | A great winemaker who hates selling his wine to people who don’t enjoy it. | idle
+m | Cooking | high | 2 | innkeeper @ Tavern | A famous innkeeper whose guests always stay longer than they planned. | talk
+m | Cooking | high | 3 | feast master @ Manor | A feast master who knows how to make every guest happy. | celebrate
+m | Mining | low | 1 | mine foreman @ Mining town | A mine foreman who keeps the peace between the miners and the owner. | talk
+m | Mining | low | 2 | treasure hunter @ Open road | A treasure hunter who has to dig for himself, with nobody left to persuade. | work
+m | Mining | low | 3 | gem hunter @ Mining town | A gem hunter who finds small stones and gets good prices for them. | walk
+m | Mining | high | 1 | mine owner @ Manor | A rich mine owner who wants his workers to like him. | leisure
+m | Mining | high | 2 | gem cutter @ Shop | A famous gem cutter who loves showing people what real quality is. | work
+m | Mining | high | 3 | treasure hunter @ Open road | A famous treasure hunter who gets old secrets out of people by being friendly. | talk
+m | Smithing | low | 1 | tinker @ Market | A tinker who mends pots and chats with everybody at the market. | work
+m | Smithing | low | 2 | goldsmith @ Workshop | A goldsmith who helps shy lovers choose a ring. | talk
+m | Smithing | low | 3 | gunsmith @ Workshop | A gunsmith who tries to talk angry customers out of buying a gun. | idle
+m | Smithing | high | 1 | gem cutter @ Shop | A great gem cutter who enjoys the quiet work after years of talking. | work
+m | Smithing | high | 2 | gunsmith @ Workshop | A famous gunsmith who is always late, but nobody stays angry with him. | rest
+m | Smithing | high | 3 | goldsmith @ Workshop | A famous goldsmith who makes fine jewellery and charms his noble customers. | work
+m | Crafting | low | 1 | kettle maker @ Workshop | A kettle maker who invites every customer to stay for tea. | leisure
+m | Crafting | low | 2 | puppeteer @ Market | A puppeteer who loves giving each puppet its own voice. | work
+m | Crafting | low | 3 | shoemaker @ Workshop | A shoemaker who makes good shoes and knows everybody in town. | work
+m | Crafting | high | 1 | architect @ Town house | A famous architect who lets clients think that his best ideas are theirs. | talk
+m | Crafting | high | 2 | inventor @ Laboratory | A great inventor who easily finds people to pay for his ideas. | celebrate
+m | Crafting | high | 3 | instrument maker @ Workshop | A great instrument maker who cares about a beautiful sound above everything. | work
+m | Tailoring | low | 1 | flying carpet weaver @ Caravan | A travelling carpet weaver who sells his carpets in every town he visits. | walk
+m | Tailoring | low | 2 | tailor @ Shop | A tailor who makes plain people feel elegant. | work
+m | Tailoring | low | 3 | hat maker @ Shop | A hat maker who can persuade anybody that a hat suits them. | talk
+m | Tailoring | high | 1 | flying carpet weaver @ Shop | A famous carpet weaver with more orders than he should have agreed to. | work
+m | Tailoring | high | 2 | dressmaker to the rich @ Shop | A dressmaker who flatters rich ladies and dresses them very well. | talk
+m | Tailoring | high | 3 | hat maker @ Shop | A famous hat maker who likes to look good himself. | leisure
+m | Artistry | low | 1 | theatre owner @ Theatre | A theatre owner who is always talking people into lending him money. | talk
+m | Artistry | low | 2 | storyteller @ Tavern | A storyteller who tells old mercenary stories with himself as the hero. | work
+m | Artistry | low | 3 | arena announcer @ Arena | An announcer who loves the fights now that he only talks about them. | celebrate
+m | Artistry | high | 1 | theatre owner @ Theatre | A famous theatre owner who knows how to handle proud actors. | walk
+m | Artistry | high | 2 | forger @ Town house | A master forger who sells his fakes with a smile and good stories. | work
+m | Artistry | high | 3 | singer @ Tavern | A famous singer who still likes singing in a tavern, close to the people. | work
+w | Melee | low | 1 | bouncer @ Tavern | A bouncer who ends fights by getting both sides to laugh. | talk
+w | Melee | low | 2 | caravan guard @ Caravan | A caravan guard who is glad when the journey stays peaceful. | walk
+w | Melee | low | 3 | gatekeeper @ Castle | A gatekeeper who cannot be fooled, because she knows all the tricks herself. | idle
+w | Melee | high | 1 | pirate @ Ship | A famous pirate who always offers to talk before she attacks. | attack
+w | Melee | high | 2 | weaponsmith @ Workshop | A famous weaponsmith who knows which sword is right for each customer. | talk
+w | Melee | high | 3 | captain of the guard @ Castle | A captain of the guard who teaches her soldiers to talk before they fight. | talk
+w | Ranged | low | 1 | bowyer @ Workshop | A bowyer who makes good bows and likes it when hunters stay to chat. | work
+w | Ranged | low | 2 | caravan guard @ Caravan | A caravan guard who keeps her bow ready in case talking fails. | attack
+w | Ranged | low | 3 | gunsmith @ Workshop | A gunsmith who wins over customers who are afraid of guns. | talk
+w | Ranged | high | 1 | gunsmith @ Workshop | A famous gunsmith who sells to rival lords and stays friends with them all. | walk
+w | Ranged | high | 2 | captain of the guard @ Castle | A captain of the guard who is liked by everybody in the castle. | walk
+w | Ranged | high | 3 | bowyer @ Workshop | A master bowyer who only sells bows that she is truly proud of. | work
+w | Magic | low | 1 | flying carpet weaver @ Caravan | A carpet weaver who enjoys meeting new customers wherever the caravan stops. | talk
+w | Magic | low | 2 | fortune teller @ Market | A fortune teller who gives good advice and calls it magic. | work
+w | Magic | low | 3 | hypnotist @ Theatre | A hypnotist who helps nervous people relax for an evening. | work
+w | Magic | high | 1 | flying carpet weaver @ Caravan | A famous carpet weaver who loves the free life on the road. | leisure
+w | Magic | high | 2 | hypnotist @ Theatre | A star hypnotist who finds some people afraid to talk to her. | idle
+w | Magic | high | 3 | stage magician @ Theatre | A great magician who keeps the audience busy with her friendly talk. | work
+w | Spirit | low | 1 | exorcist @ Graveyard | An exorcist who listens to unhappy ghosts until they feel better. | idle
+w | Spirit | low | 2 | fortune teller @ Market | A fortune teller who finds it hard to give people bad news. | talk
+w | Spirit | low | 3 | shaman @ Nomad camp | A shaman who speaks with the spirits as warmly as with her neighbours. | work
+w | Spirit | high | 1 | exorcist @ Graveyard | A famous exorcist who can make a deal with almost any demon. | talk
+w | Spirit | high | 2 | high priest @ Temple | A high priest whose words comfort thousands of people. | work
+w | Spirit | high | 3 | tea master @ Terraced hill | A great tea master who has learned to enjoy silence. | rest
+w | Leadership | low | 1 | harbour master @ Harbour | A harbour master who keeps impatient captains friendly while they wait. | talk
+w | Leadership | low | 2 | caravan leader @ Caravan | A caravan leader who makes a group of strangers into friends. | work
+w | Leadership | low | 3 | village elder @ Village | A village elder who settles the neighbours’ quarrels over a friendly talk. | talk
+w | Leadership | high | 1 | guild master @ Town hall | A guild master who gets every vote without anybody feeling pushed. | celebrate
+w | Leadership | high | 2 | royal adviser @ Castle | A royal adviser who leads the queen to good decisions without ever contradicting her. | talk
+w | Leadership | high | 3 | harbour master @ Harbour | A harbour master who runs a huge port and knows everybody in it. | walk
+w | Negotiation | low | 1 | lawyer @ Town hall | A lawyer whose opponents often end up agreeing with her. | work
+w | Negotiation | low | 2 | matchmaker @ Town house | A matchmaker who truly enjoys bringing lonely people together. | work
+w | Negotiation | low | 3 | auctioneer @ Market | An auctioneer who enjoys the noise and the crowd on market days. | celebrate
+w | Negotiation | high | 1 | lawyer @ Town hall | A famous lawyer who can defend anybody, even people she does not believe. | talk
+w | Negotiation | high | 2 | envoy @ Castle | An envoy who is welcome at every court but seldom at home. | walk
+w | Negotiation | high | 3 | auctioneer @ Market | A famous auctioneer who sells treasures to the richest people in the world. | work
+w | Intimidation | low | 1 | auctioneer @ Market | An auctioneer who smiles at people until they raise their offer. | work
+w | Intimidation | low | 2 | sheriff @ Town hall | A sheriff who gets confessions by being kind and patient. | talk
+w | Intimidation | low | 3 | debt collector @ Tavern | A debt collector who finds a way for poor people to pay slowly. | talk
+w | Intimidation | high | 1 | auctioneer @ Market | A powerful auctioneer whom even rich nobles do not dare to cheat. | idle
+w | Intimidation | high | 2 | crime lord @ Tavern | A crime lord who asks for favours so nicely that nobody dares refuse. | rest
+w | Intimidation | high | 3 | pirate @ Ship | A pirate so famous that ships surrender as soon as she starts talking. | talk
+w | Roguery | low | 1 | fence @ Market | A fence who asks no questions and is friendly to everybody. | work
+w | Roguery | low | 2 | fortune teller @ Market | A fortune teller who has no magic, but is very good at reading people. | talk
+w | Roguery | low | 3 | smuggler @ Harbour | A smuggler who relies on her charm and sometimes worries it will fail. | walk
+w | Roguery | high | 1 | hypnotist @ Circus | A famous circus hypnotist who loves fooling people who enjoy being fooled. | work
+w | Roguery | high | 2 | smuggler @ Harbour | A master smuggler whom the customs officers think of as a dear friend. | talk
+w | Roguery | high | 3 | spy @ Tavern | A great spy who learns secrets by being good company. | talk
+w | Lore | low | 1 | lawyer @ Town hall | A lawyer who had to learn that a judge wants facts as well as charm. | work
+w | Lore | low | 2 | relic dealer @ Shop | A relic dealer who tries to be honest about what she sells. | idle
+w | Lore | low | 3 | storyteller @ Tavern | A storyteller whose voice makes a whole tavern go quiet. | work
+w | Lore | high | 1 | lawyer @ Town hall | A great lawyer who helps poor people and never mentions the price. | walk
+w | Lore | high | 2 | antique dealer @ Shop | A famous antique dealer who can tell every buyer why a piece is special. | talk
+w | Lore | high | 3 | treasure hunter @ Open road | A famous treasure hunter who talks her way into places that are closed to others. | walk
+w | Doctor | low | 1 | apothecary @ Shop | An apothecary who knows that many customers mostly need somebody to talk to. | talk
+w | Doctor | low | 2 | masseur @ Hot spring | A masseuse who hears all the village news while she works. | work
+w | Doctor | low | 3 | animal doctor @ Ranch | An animal doctor who has to calm the owners more than the animals. | talk
+w | Doctor | high | 1 | apothecary @ Shop | A famous apothecary whom people trust, so she is careful about what she promises. | work
+w | Doctor | high | 2 | doctor @ House of healing | A great doctor who finds it hard when kind words cannot help. | rest
+w | Doctor | high | 3 | hospital head @ House of healing | A hospital head who gets proud doctors to work together. | talk
+w | Alchemy | low | 1 | perfume maker @ Shop | A perfume maker who gives everybody compliments and sells well. | work
+w | Alchemy | low | 2 | brewer @ Tavern | A brewer who loves drinking her own beer in good company. | leisure
+w | Alchemy | low | 3 | apothecary @ Shop | An apothecary who sells simple remedies and a lot of confidence. | talk
+w | Alchemy | high | 1 | perfume maker @ Shop | A famous perfume maker who can finally charm people without saying a word. | work
+w | Alchemy | high | 2 | winemaker @ Terraced hill | A great winemaker who closes her best deals over a glass of wine. | talk
+w | Alchemy | high | 3 | potion maker @ Laboratory | A famous potion maker who is proud that her potions do what she promises. | celebrate
+w | Athletics | low | 1 | masseur @ Hot spring | A masseuse who enjoys sending people home happy and relaxed. | work
+w | Athletics | low | 2 | dock foreman @ Harbour | A dock foreman who gets rough men to work together in peace. | work
+w | Athletics | low | 3 | ferryman @ Village | A ferrywoman whose passengers are sorry when the crossing is over. | talk
+w | Athletics | high | 1 | masseur @ Hot spring | A famous masseuse to whom powerful people tell all their worries. | talk
+w | Athletics | high | 2 | mountain guide @ Mountain hut | A great mountain guide who gives frightened climbers courage. | work
+w | Athletics | high | 3 | juggler @ Circus | A famous juggler who chats with the crowd during her act. | work
+w | Survival | low | 1 | caravan leader @ Caravan | A caravan leader who talks her way through every border and toll gate. | talk
+w | Survival | low | 2 | guide @ Nomad camp | A guide who feels at home among the nomads because they love to talk. | rest
+w | Survival | low | 3 | ferryman @ Village | A ferrywoman who lives a quiet life and is happy when passengers come. | idle
+w | Survival | high | 1 | ship’s captain @ Ship | A famous captain who keeps her crew calm in the worst storms. | work
+w | Survival | high | 2 | explorer @ Open road | A great explorer who makes friends even where she does not know the language. | walk
+w | Survival | high | 3 | gem hunter @ Mining town | A famous gem hunter who is as good at selling gems as at finding them. | celebrate
+w | Nature | low | 1 | flower seller @ Market | A flower seller who helps people say sorry with flowers. | work
+w | Nature | low | 2 | fruit grower @ Terraced hill | A fruit grower who enjoys giving her neighbours fruit and a friendly word. | walk
+w | Nature | low | 3 | potion maker @ Laboratory | A potion maker who is good with plants but misses having people around. | work
+w | Nature | high | 1 | winemaker @ Terraced hill | A famous winemaker who loves showing visitors around her hill. | walk
+w | Nature | high | 2 | tea master @ Terraced hill | A great tea master who makes every guest feel important. | work
+w | Nature | high | 3 | herbalist @ Garden cottage | A famous herbalist who talks to her plants when nobody visits. | leisure
+w | Animal Handling | low | 1 | camel driver @ Caravan | A camel driver who is patient and friendly with bad-tempered camels. | work
+w | Animal Handling | low | 2 | cattle breeder @ Farm | A cattle breeder who likes her calm cows because they are good listeners. | rest
+w | Animal Handling | low | 3 | stable master @ Post station | A stable master who has a warm welcome for tired riders and horses. | talk
+w | Animal Handling | high | 1 | snake charmer @ Market | A famous snake charmer who enjoys a listener that is hard to win over. | work
+w | Animal Handling | high | 2 | racehorse trainer @ Ranch | A great racehorse trainer who gets the best from horses without using force. | celebrate
+w | Animal Handling | high | 3 | horse breeder @ Ranch | A famous horse breeder who always knows which horse fits which rider. | work
+w | Cooking | low | 1 | noodle cook @ Market | A noodle cook whose customers come for the soup and the conversation. | work
+w | Cooking | low | 2 | innkeeper @ Tavern | An innkeeper who can calm any angry guest. | talk
+w | Cooking | low | 3 | sweet maker @ Shop | A sweet maker who gives out free tastes and sells a lot. | work
+w | Cooking | high | 1 | winemaker @ Terraced hill | A famous winemaker who describes her wine so well that people taste it already. | talk
+w | Cooking | high | 2 | innkeeper @ Tavern | A famous innkeeper who treats beggars and princes with the same warmth. | walk
+w | Cooking | high | 3 | sweet maker @ Shop | A great sweet maker who believes that good sweets can end any quarrel. | work
+w | Mining | low | 1 | gem hunter @ Mining town | A gem hunter who is patient, though stones cannot be talked out of the rock. | work
+w | Mining | low | 2 | builder @ Village | A builder who gets the whole village to help with the work. | talk
+w | Mining | low | 3 | mine foreman @ Mining town | A mine foreman who looks after her miners and gets them better pay. | talk
+w | Mining | high | 1 | gem cutter @ Shop | A famous gem cutter who enjoys work where every cut must be right. | work
+w | Mining | high | 2 | mine owner @ Mining town | A rich mine owner who still knows all her miners by name. | walk
+w | Mining | high | 3 | treasure hunter @ Open road | A famous treasure hunter who promises everybody a share and tries to keep her word. | work
+w | Smithing | low | 1 | tinker @ Market | A tinker who tells people that their old pots are still worth mending. | talk
+w | Smithing | low | 2 | enchanter @ Workshop | An enchanter who finds out what people really need before she enchants anything. | work
+w | Smithing | low | 3 | goldsmith @ Workshop | A goldsmith who makes simple jewellery and gives sincere compliments. | work
+w | Smithing | high | 1 | gem cutter @ Shop | A great gem cutter who charges high prices, and people pay them gladly. | talk
+w | Smithing | high | 2 | weaponsmith @ Workshop | A great weaponsmith who still believes that words are better than swords. | idle
+w | Smithing | high | 3 | enchanter @ Workshop | A famous enchanter who works best when she talks to the metal. | work
+w | Crafting | low | 1 | kettle maker @ Workshop | A kettle maker who sells every kettle as if it were a treasure. | talk
+w | Crafting | low | 2 | shoemaker @ Workshop | A shoemaker who promises shoes too soon and then works late. | rest
+w | Crafting | low | 3 | boat builder @ Harbour | A boat builder who works carefully, because charm does not keep a boat afloat. | work
+w | Crafting | high | 1 | architect @ Town house | A great architect who persuades cautious cities to build something beautiful. | work
+w | Crafting | high | 2 | inventor @ Laboratory | A famous inventor who gets people to trust new and strange machines. | talk
+w | Crafting | high | 3 | toymaker @ Shop | A famous toymaker who loves making people smile. | work
+w | Tailoring | low | 1 | flying carpet weaver @ Caravan | A travelling carpet weaver who lives on small sales and many friendships. | rest
+w | Tailoring | low | 2 | hat maker @ Shop | A hat maker who sees something beautiful in every face. | work
+w | Tailoring | low | 3 | clothes mender @ Market | A clothes mender who chats while she sews and never feels lonely. | work
+w | Tailoring | high | 1 | flying carpet weaver @ Caravan | A great carpet weaver whom people all along the trade road welcome as a friend. | walk
+w | Tailoring | high | 2 | dressmaker to the rich @ Shop | A dressmaker who tactfully keeps rich ladies away from ugly dresses. | talk
+w | Tailoring | high | 3 | court tailor @ Shop | A court tailor who hears all the gossip and stays friends with everybody. | work
+w | Artistry | low | 1 | theatre owner @ Theatre | A theatre owner who fills her small theatre by inviting everybody she meets. | walk
+w | Artistry | low | 2 | actor @ Theatre | An actor who loves speaking beautiful words to a full house. | work
+w | Artistry | low | 3 | storyteller @ Tavern | A storyteller who changes the ending to please her listeners. | talk
+w | Artistry | high | 1 | theatre owner @ Theatre | A famous theatre owner who talks the best actors into working for her. | talk
+w | Artistry | high | 2 | goldsmith @ Workshop | A famous goldsmith who puts all her love of beauty into her work. | work
+w | Artistry | high | 3 | actor @ Theatre | A great actor who is so charming that nobody knows when she is acting. | celebrate

@@ -1,0 +1,252 @@
+m | Melee | low | 1 | night watchman @ Town hall | A lazy man who likes night watch because nothing ever happens. | rest
+m | Melee | low | 2 | gatekeeper @ Castle | A lazy man who is happy with a job that is mostly standing around. | idle
+m | Melee | low | 3 | retiree @ Fishing village | A lazy man who is glad he never has to fight again. | rest
+m | Melee | high | 1 | retiree @ Fishing village | A great swordsman who would rather nap by the sea than be famous. | rest
+m | Melee | high | 2 | sword teacher @ Fighting school | A lazy master who teaches his students to fight without wasting any effort. | work
+m | Melee | high | 3 | royal champion @ Castle | A lazy champion who is so good that hardly anyone challenges him. | idle
+m | Ranged | low | 1 | retiree @ Fishing village | A lazy man who enjoys having no plans for the day. | leisure
+m | Ranged | low | 2 | gatekeeper @ Castle | An easygoing gatekeeper who likes chatting with the people who pass through. | talk
+m | Ranged | low | 3 | trapper @ Cabin in the woods | A lazy man who likes trapping because the traps do the work. | rest
+m | Ranged | high | 1 | rich idler @ Manor | A famous marksman who now shoots only for fun, and not often. | leisure
+m | Ranged | high | 2 | retiree @ Fishing village | A great archer who has put his bow away and does not miss it. | idle
+m | Ranged | high | 3 | captain of the guard @ Castle | A lazy captain who picks good guards and lets them do the work. | talk
+m | Magic | low | 1 | retiree @ Fishing village | A lazy man who uses his bit of magic to avoid getting up. | work
+m | Magic | low | 2 | fortune teller @ Cave home | A lazy man who likes telling fortunes because he can do it sitting down. | talk
+m | Magic | low | 3 | hypnotist @ Theatre | A sleepy man whose slow voice is just right for hypnotism. | work
+m | Magic | high | 1 | golem maker @ Wizard’s tower | A lazy wizard who makes golems so that they can work for him. | work
+m | Magic | high | 2 | star watcher @ Wizard’s tower | A lazy wizard who loves lying back and looking at the stars. | leisure
+m | Magic | high | 3 | rich idler @ Manor | A great wizard who lets magic run his house while he relaxes. | rest
+m | Spirit | low | 1 | retiree @ Fishing village | A calm man who finds peace in doing nothing by the sea. | idle
+m | Spirit | low | 2 | gravekeeper @ Graveyard | A lazy man who likes the graveyard because it is quiet and nobody hurries him. | rest
+m | Spirit | low | 3 | hermit @ Cave home | A lazy man who lives alone so that nobody can give him jobs. | rest
+m | Spirit | high | 1 | retiree @ Fishing village | A wise man whom people visit for advice, though he would rather nap. | talk
+m | Spirit | high | 2 | necromancer @ Graveyard | A lazy necromancer who has the dead do his chores. | work
+m | Spirit | high | 3 | cult leader @ Old ruins | A lazy man whose followers believe that rest is holy. | talk
+m | Leadership | low | 1 | rich idler @ Manor | A lazy man who enjoys having servants to do everything. | rest
+m | Leadership | low | 2 | retiree @ Fishing village | A lazy man who is relieved that nobody needs his orders anymore. | idle
+m | Leadership | low | 3 | farm overseer @ Farm | A lazy man who is good at finding the right worker for each job. | work
+m | Leadership | high | 1 | rich idler @ Manor | A great leader who gave up command because he wanted to sleep late. | rest
+m | Leadership | high | 2 | lord @ Manor | A relaxed lord who leaves his people alone, and they like him for it. | walk
+m | Leadership | high | 3 | retiree @ Fishing village | A famous leader who turns down every offer to lead again. | talk
+m | Negotiation | low | 1 | rich idler @ Manor | A lazy man who enjoys long, slow talks with his guests. | talk
+m | Negotiation | low | 2 | landlord @ Town house | A lazy landlord who likes earning rent but puts off the repairs. | rest
+m | Negotiation | low | 3 | toll collector @ Post station | A lazy man who likes a job where the money comes to him. | idle
+m | Negotiation | high | 1 | rich idler @ Manor | A great negotiator who made a few good deals and never has to work again. | celebrate
+m | Negotiation | high | 2 | retiree @ Fishing village | A smooth talker who always gets his neighbours to help him out. | talk
+m | Negotiation | high | 3 | mine owner @ Manor | A lazy man who owns a rich mine and leaves the digging to others. | rest
+m | Intimidation | low | 1 | toll collector @ Post station | A lazy man who gets annoyed when travellers argue about the toll. | angry
+m | Intimidation | low | 2 | retiree @ Fishing village | A lazy man who only gets cross when somebody wakes him. | angry
+m | Intimidation | low | 3 | rich idler @ Manor | A lazy man who is glad that he no longer has to scare anyone. | leisure
+m | Intimidation | high | 1 | rich idler @ Manor | A feared man who uses his bad name to be left in peace. | rest
+m | Intimidation | high | 2 | judge @ Town hall | A lazy judge who hates long trials, so people keep it short. | angry
+m | Intimidation | high | 3 | prison warden @ Prison | A lazy warden whose prison is calm because nobody dares to disturb him. | idle
+m | Roguery | low | 1 | rich idler @ Manor | A lazy man who is proud that he got rich with little effort. | celebrate
+m | Roguery | low | 2 | retiree @ Fishing village | A former rogue who likes sleeping well with nobody chasing him. | rest
+m | Roguery | low | 3 | hypnotist @ Circus | A lazy showman who likes that the audience does most of the show. | work
+m | Roguery | high | 1 | rich idler @ Manor | A master thief who stole enough to be lazy for life. | rest
+m | Roguery | high | 2 | gambler @ Tavern | A lazy man who loves winning money while sitting in a chair. | work
+m | Roguery | high | 3 | retiree @ Fishing village | A famous rogue who finds an honest life much less tiring. | walk
+m | Lore | low | 1 | rich idler @ Manor | A lazy man who spends his days reading on the sofa. | leisure
+m | Lore | low | 2 | librarian @ Library | A lazy man who likes the library because it is quiet and warm. | rest
+m | Lore | low | 3 | retiree @ Fishing village | A lazy man who means to write a book but never starts. | idle
+m | Lore | high | 1 | retiree @ Fishing village | A great scholar who is content to know things and do nothing with them. | leisure
+m | Lore | high | 2 | star watcher @ Wizard’s tower | A lazy scholar who likes that he can sleep all day and work at night. | work
+m | Lore | high | 3 | librarian @ Library | A famous librarian who knows every book but lets others fetch them. | talk
+m | Doctor | low | 1 | retiree @ Fishing village | A former medic who now follows his own advice and rests a lot. | rest
+m | Doctor | low | 2 | bath keeper @ Hot spring | A relaxed man who is good at helping tired people relax. | talk
+m | Doctor | low | 3 | herbalist @ Garden cottage | A lazy man who likes herbs because they mostly grow by themselves. | work
+m | Doctor | high | 1 | royal physician @ Castle | A lazy physician who is happiest when the king is healthy. | idle
+m | Doctor | high | 2 | herbalist @ Garden cottage | A famous healer who tells most of his patients to get more sleep. | talk
+m | Doctor | high | 3 | retiree @ Hot spring | A great doctor who worked too much and now enjoys the warm water. | rest
+m | Alchemy | low | 1 | retiree @ Fishing village | A lazy man who still mixes a potion now and then, for himself. | work
+m | Alchemy | low | 2 | food taster @ Castle | A lazy man who likes being paid to eat, despite the danger. | leisure
+m | Alchemy | low | 3 | moonshiner @ Cabin in the woods | A lazy man who likes sitting by his still while it drips. | work
+m | Alchemy | high | 1 | retiree @ Fishing village | A great alchemist who is glad to be away from the smoke and noise. | walk
+m | Alchemy | high | 2 | rich idler @ Manor | A great alchemist who lives in comfort from one good recipe. | rest
+m | Alchemy | high | 3 | winemaker @ Terraced hill | A patient man whose wine is great because he never hurries it. | work
+m | Athletics | low | 1 | artist’s model @ Art studio | A lazy man who is good at staying still for painters. | rest
+m | Athletics | low | 2 | retiree @ Fishing village | A fit man who has happily stopped running and is getting a bit round. | rest
+m | Athletics | low | 3 | ferryman @ Fishing village | A lazy ferryman who rows slowly and lets the current help. | work
+m | Athletics | high | 1 | surfer @ Fishing village | A lazy man who works hard at one thing only, and that is surfing. | work
+m | Athletics | high | 2 | retiree @ Hot spring | A great athlete who finally gives his tired body a rest. | rest
+m | Athletics | high | 3 | wanderer @ Open road | A lazy man who walks where he likes and stops whenever he wants. | walk
+m | Survival | low | 1 | retiree @ Fishing village | A lazy man who loves having a real bed after years of camping. | rest
+m | Survival | low | 2 | fisher @ Farm | A lazy man who likes fishing because it is mostly waiting. | work
+m | Survival | low | 3 | beacon keeper @ Harbour | A lazy man who takes his one duty seriously and never lets the fire die. | work
+m | Survival | high | 1 | retiree @ Fishing village | A man who can survive anywhere but chooses the easiest place to live. | leisure
+m | Survival | high | 2 | rich idler @ Manor | A great survivor who never wants to sleep on the ground again. | rest
+m | Survival | high | 3 | hermit @ Cabin in the woods | A skilled woodsman who does what he must each day and then rests. | work
+m | Nature | low | 1 | retiree @ Fishing village | A lazy man who likes to sit outside and feel the sun. | rest
+m | Nature | low | 2 | beekeeper @ Garden cottage | A lazy man who admires his bees because they work so hard for him. | work
+m | Nature | low | 3 | rich idler @ Manor | A lazy man who likes his garden but leaves the weeding to the gardener. | walk
+m | Nature | high | 1 | retiree @ Hot spring | A great nature expert who likes being warm and surrounded by trees. | idle
+m | Nature | high | 2 | forest sage @ Sacred grove | A wise, lazy man who teaches that the forest needs no hurry. | talk
+m | Nature | high | 3 | winemaker @ Terraced hill | A famous winemaker who loves the quiet months and dreads the harvest. | rest
+m | Animal Handling | low | 1 | shepherd @ Ranch | A lazy shepherd who has a good dog to do the running. | rest
+m | Animal Handling | low | 2 | retiree @ Fishing village | A lazy man who shares his quiet days with an equally lazy cat. | leisure
+m | Animal Handling | low | 3 | pigeon keeper @ Town house | A lazy man who likes pigeons because they do the travelling for him. | work
+m | Animal Handling | high | 1 | retiree @ Fishing village | A great animal trainer who is soft on his old, spoiled animals. | leisure
+m | Animal Handling | high | 2 | falconer @ Beast yard | A calm falconer whose birds trust him because he never rushes them. | work
+m | Animal Handling | high | 3 | snake charmer @ Market | A famous snake charmer who is as calm and sleepy as his snakes. | work
+m | Cooking | low | 1 | retiree @ Fishing village | A lazy man who cooks simple meals and takes long naps after them. | rest
+m | Cooking | low | 2 | bath keeper @ Hot spring | A lazy bath keeper who bathes nearly as much as his guests. | leisure
+m | Cooking | low | 3 | rich idler @ Manor | A former cook who enjoys having somebody else make his dinner. | rest
+m | Cooking | high | 1 | retiree @ Fishing village | A great cook who now cooks only when he feels like it. | work
+m | Cooking | high | 2 | brewer @ Tavern | A lazy brewer who makes wonderful beer because he gives it time. | work
+m | Cooking | high | 3 | rich idler @ Manor | A great cook who is too lazy to cook but loves good food. | leisure
+m | Mining | low | 1 | retiree @ Fishing village | A former miner who enjoys the fresh air and an easy life. | idle
+m | Mining | low | 2 | rich idler @ Manor | A lazy miner who got lucky once and stopped digging. | celebrate
+m | Mining | low | 3 | mine foreman @ Mining town | A lazy foreman who never pushes his miners, and they work well for him. | talk
+m | Mining | high | 1 | rich idler @ Manor | A great miner who dug enough for one life and now lies down. | rest
+m | Mining | high | 2 | retiree @ Fishing village | A famous miner who refuses to pick up a shovel again. | idle
+m | Mining | high | 3 | mine owner @ Manor | A lazy owner who knows mines so well that he rarely has to visit his. | talk
+m | Smithing | low | 1 | retiree @ Fishing village | A former smith who is happy to be away from the heat. | rest
+m | Smithing | low | 2 | enchanter @ Workshop | A lazy man who enchants tools so that work is easier for everyone. | work
+m | Smithing | low | 3 | locksmith @ Shop | A lazy locksmith who likes small, quiet work he can do sitting down. | work
+m | Smithing | high | 1 | inventor @ Laboratory | A lazy inventor who builds machines to save himself work. | work
+m | Smithing | high | 2 | enchanter @ Workshop | A brilliant enchanter who is always late, but customers wait for him gladly. | talk
+m | Smithing | high | 3 | retiree @ Fishing village | A master smith who puts off every request with a friendly excuse. | talk
+m | Crafting | low | 1 | retiree @ Fishing village | A handy man who has many small projects and finishes none of them. | work
+m | Crafting | low | 2 | lighthouse keeper @ Harbour | A lazy man who lights the lamp and has the rest of the night free. | rest
+m | Crafting | low | 3 | rich idler @ Manor | A lazy man who cares most about having a really comfortable chair. | rest
+m | Crafting | high | 1 | golem maker @ Laboratory | A lazy master who works hard on golems so he can rest later. | work
+m | Crafting | high | 2 | retiree @ Fishing village | A great craftsman who made his house so handy that he hardly gets up. | rest
+m | Crafting | high | 3 | inventor @ Laboratory | A famous inventor who gets his best ideas while lying down. | rest
+m | Tailoring | low | 1 | rich idler @ Manor | A lazy man who wears soft, comfortable clothes all day. | idle
+m | Tailoring | low | 2 | net mender @ Fishing village | A lazy man who likes mending nets, sitting in the sun. | work
+m | Tailoring | low | 3 | retiree @ Fishing village | A lazy man who likes the slow village because nobody there is in a hurry. | walk
+m | Tailoring | high | 1 | retiree @ Fishing village | A great tailor who now sews only when a friend needs something. | work
+m | Tailoring | high | 2 | rich idler @ Manor | A great tailor who sold his shop because the customers tired him. | rest
+m | Tailoring | high | 3 | flying carpet weaver @ Shop | A lazy weaver who makes carpets for people who hate walking, like him. | work
+m | Artistry | low | 1 | artist’s model @ Art studio | A lazy man who often falls asleep while he is being painted. | rest
+m | Artistry | low | 2 | rich idler @ Manor | A lazy man who calls himself an artist but rarely paints. | talk
+m | Artistry | low | 3 | retiree @ Fishing village | A lazy man who likes to draw the sea on slow afternoons. | work
+m | Artistry | high | 1 | retiree @ Fishing village | A great artist who is happier now that nobody is waiting for his work. | leisure
+m | Artistry | high | 2 | rich idler @ Manor | A famous artist who made a few great works and saw no need for more. | idle
+m | Artistry | high | 3 | poet @ Garden cottage | A famous poet who writes short poems about rest and quiet days. | work
+w | Melee | low | 1 | night watchman @ Town hall | A lazy woman who finds it hard to stay awake on night watch. | rest
+w | Melee | low | 2 | gatekeeper @ Castle | A lazy woman who likes the gate but hates it when visitors keep coming. | idle
+w | Melee | low | 3 | rich idler @ Manor | A lazy woman who has swapped her sword for a soft bed. | rest
+w | Melee | high | 1 | rich idler @ Manor | A famous fighter who turns down duels because they are too much bother. | talk
+w | Melee | high | 2 | arena trainer @ Arena | A lazy trainer who is happy to sit and watch others sweat. | talk
+w | Melee | high | 3 | captain of the guard @ Castle | A lazy captain who gets up fast when there is real danger. | attack
+w | Ranged | low | 1 | night watchman @ Town house | A lazy woman who likes night work because she can sleep through the day. | walk
+w | Ranged | low | 2 | retiree @ Hot spring | A lazy woman who spends most of the day in warm water. | rest
+w | Ranged | low | 3 | beacon keeper @ Harbour | A lazy woman who likes sitting by a warm fire and watching the sea. | rest
+w | Ranged | high | 1 | retiree @ Fishing village | A great archer who enjoys having nothing to aim at. | idle
+w | Ranged | high | 2 | shooting champion @ Arena | A lazy champion who wins because she is always relaxed. | work
+w | Ranged | high | 3 | falconer @ Castle | A lazy huntress who lets her falcons do the hunting. | leisure
+w | Magic | low | 1 | retiree @ Fishing village | A lazy woman who keeps meaning to practise her magic, but not today. | rest
+w | Magic | low | 2 | fortune teller @ Market | A lazy woman who tells people good fortunes so that nobody complains. | talk
+w | Magic | low | 3 | wizard @ Wizard’s tower | A lazy wizard who learns only the spells that save her work. | work
+w | Magic | high | 1 | golem maker @ Wizard’s tower | A lazy wizard who has grown fond of the golems that look after her. | work
+w | Magic | high | 2 | star watcher @ Wizard’s tower | A lazy wizard who likes the stars because they ask nothing of her. | leisure
+w | Magic | high | 3 | retiree @ Hot spring | A great wizard who hides from people who want her help. | rest
+w | Spirit | low | 1 | retiree @ Hot spring | A calm woman who feels at peace in the warm water. | rest
+w | Spirit | low | 2 | fortune teller @ Market | A sleepy woman whom people trust because she seems so calm. | work
+w | Spirit | low | 3 | shrine keeper @ Sacred grove | A lazy woman who likes looking after a shrine that few people visit. | idle
+w | Spirit | high | 1 | retiree @ Hot spring | A holy woman who is glad to be done with early prayers. | rest
+w | Spirit | high | 2 | necromancer @ Graveyard | A lazy necromancer who gets along with the dead because they are never in a hurry. | talk
+w | Spirit | high | 3 | cult leader @ Old ruins | A lazy woman who enjoys being served but finds her followers too eager. | rest
+w | Leadership | low | 1 | retiree @ Hot spring | A lazy woman who is happy to be responsible for nobody but herself. | leisure
+w | Leadership | low | 2 | rich idler @ Manor | A lazy lady who treats her servants kindly because she needs them. | talk
+w | Leadership | low | 3 | dock foreman @ Harbour | A lazy woman who likes pointing at boxes more than carrying them. | work
+w | Leadership | high | 1 | retiree @ Hot spring | A great leader who enjoys her days without meetings or decisions. | rest
+w | Leadership | high | 2 | rich idler @ Manor | A great leader who trained others so well that she could stop working. | celebrate
+w | Leadership | high | 3 | governor @ Town hall | A lazy governor who hands her work to capable people, and it goes well. | work
+w | Negotiation | low | 1 | rich idler @ Manor | A lazy woman who is good at getting out of invitations. | talk
+w | Negotiation | low | 2 | landlord @ Town house | An easygoing landlady who does not mind if the rent is late. | idle
+w | Negotiation | low | 3 | retiree @ Hot spring | A lazy woman who likes chatting with the other bathers. | talk
+w | Negotiation | high | 1 | rich idler @ Manor | A great negotiator who lives well and leaves her money to a good banker. | rest
+w | Negotiation | high | 2 | retiree @ Hot spring | A great negotiator who has no wish to argue with anyone anymore. | leisure
+w | Negotiation | high | 3 | antique dealer @ Shop | A lazy dealer who waits patiently until buyers pay her price. | work
+w | Intimidation | low | 1 | toll collector @ Post station | A lazy woman who stops people with one look and never leaves her seat. | rest
+w | Intimidation | low | 2 | retiree @ Hot spring | A lazy woman who scolds anyone who is noisy at the baths. | angry
+w | Intimidation | low | 3 | gatekeeper @ Castle | A lazy woman who turns most people away because it is less trouble. | angry
+w | Intimidation | high | 1 | rich idler @ Manor | A feared woman who is quite harmless as long as she can sleep. | rest
+w | Intimidation | high | 2 | crime lord @ Tavern | A lazy crime boss who has other people do all her dirty work. | work
+w | Intimidation | high | 3 | judge @ Town hall | A lazy judge who sees through excuses because she has used them all. | talk
+w | Roguery | low | 1 | rich idler @ Manor | A lazy woman who always wanted to be rich so she could do nothing. | rest
+w | Roguery | low | 2 | fortune teller @ Circus | A lazy woman who makes up fortunes and finds it easy money. | work
+w | Roguery | low | 3 | retiree @ Hot spring | A former thief who is glad that she no longer has to run. | rest
+w | Roguery | high | 1 | retiree @ Hot spring | A master thief who quit because the planning was too much work. | leisure
+w | Roguery | high | 2 | hypnotist @ Circus | A famous hypnotist who puts people to sleep and envies them a little. | work
+w | Roguery | high | 3 | rich idler @ Manor | A famous rogue who lives as a lady and finds it easy. | walk
+w | Lore | low | 1 | retiree @ Hot spring | A lazy woman who likes to read in peace after a bath. | leisure
+w | Lore | low | 2 | rich idler @ Manor | A lazy woman who owns many books and has read few of them. | idle
+w | Lore | low | 3 | librarian @ Library | A lazy librarian who would rather read than put the books away. | work
+w | Lore | high | 1 | rich idler @ Manor | A great scholar who studies only what she likes, and only after noon. | work
+w | Lore | high | 2 | librarian @ Library | A famous librarian who guards the silence because she likes to nap. | rest
+w | Lore | high | 3 | star watcher @ Wizard’s tower | A lazy scholar who loves the long, quiet nights alone with the stars. | work
+w | Doctor | low | 1 | bath keeper @ Hot spring | A lazy woman who likes a job where everybody comes to rest. | idle
+w | Doctor | low | 2 | retiree @ Hot spring | A former medic who sleeps well now that nobody calls her at night. | rest
+w | Doctor | low | 3 | apothecary @ Shop | A lazy apothecary who likes slow days with few customers. | rest
+w | Doctor | high | 1 | royal physician @ Castle | A lazy physician who takes good care of one patient instead of hundreds. | work
+w | Doctor | high | 2 | apothecary @ Shop | A lazy woman who is known everywhere for her excellent sleeping medicine. | work
+w | Doctor | high | 3 | rich idler @ Manor | A great doctor who still helps when it is serious, after some complaining. | work
+w | Alchemy | low | 1 | retiree @ Hot spring | A lazy woman who enjoys soaking in water that somebody else heats. | rest
+w | Alchemy | low | 2 | food taster @ Castle | A lazy woman who thinks tasting food is the easiest job in the castle. | leisure
+w | Alchemy | low | 3 | brewer @ Temple | A lazy brewer who likes temple life except for getting up early. | work
+w | Alchemy | high | 1 | rich idler @ Manor | A great alchemist who made her gold and now sleeps until noon. | rest
+w | Alchemy | high | 2 | retiree @ Hot spring | A great alchemist who thinks a hot bath is better than any potion. | leisure
+w | Alchemy | high | 3 | brewer @ Tavern | A famous brewer who has good helpers and mostly does the tasting. | work
+w | Athletics | low | 1 | artist’s model @ Art studio | A lazy woman who is happy to be paid for lying on a couch. | rest
+w | Athletics | low | 2 | rich idler @ Manor | A lazy woman whose only exercise is a slow walk in her garden. | walk
+w | Athletics | low | 3 | retiree @ Fishing village | A lazy woman who likes to float in the sea on her back. | leisure
+w | Athletics | high | 1 | rich idler @ Manor | A great athlete who has given up training and feels wonderful. | celebrate
+w | Athletics | high | 2 | surfer @ Fishing village | A lazy woman who loves surfing because the waves carry her. | work
+w | Athletics | high | 3 | retiree @ Hot spring | A famous athlete who was always tired and can finally sleep enough. | rest
+w | Survival | low | 1 | retiree @ Hot spring | A lazy woman who loves being warm and dry after hard years outdoors. | rest
+w | Survival | low | 2 | lighthouse keeper @ Harbour | A lazy woman who likes the lighthouse but hates the stairs. | walk
+w | Survival | low | 3 | fisher @ Fishing village | A lazy woman who fishes just enough to live and then stops. | leisure
+w | Survival | high | 1 | retiree @ Hot spring | A great survivor who has found the most comfortable place she knows. | rest
+w | Survival | high | 2 | rich idler @ Manor | A tough woman who enjoys having a full pantry and a warm house. | idle
+w | Survival | high | 3 | wanderer @ Open road | A lazy traveller who has no plans and takes many breaks. | rest
+w | Nature | low | 1 | retiree @ Hot spring | A lazy woman who enjoys listening to the birds from the bath. | rest
+w | Nature | low | 2 | rich idler @ Manor | A lazy woman who likes to lie in the grass and watch the clouds. | leisure
+w | Nature | low | 3 | mushroom grower @ Cave home | A lazy woman who likes mushrooms because they need little care. | work
+w | Nature | high | 1 | retiree @ Fishing village | A great nature expert who lets her garden grow as it likes. | idle
+w | Nature | high | 2 | forest sage @ Sacred grove | A lazy sage whose slow answers make people think she is very wise. | talk
+w | Nature | high | 3 | tea master @ Terraced hill | A lazy tea master who loves that tea makes people sit down. | work
+w | Animal Handling | low | 1 | shepherd @ Ranch | A lazy woman who likes sheep because they mostly just stand and eat. | idle
+w | Animal Handling | low | 2 | retiree @ Hot spring | A lazy woman who likes to doze next to her old dog. | rest
+w | Animal Handling | low | 3 | goose keeper @ Village | A lazy woman whose loud geese never let her sleep. | angry
+w | Animal Handling | high | 1 | rich idler @ Manor | A great animal trainer who keeps only animals that like to sleep. | leisure
+w | Animal Handling | high | 2 | dragon keeper @ Cave home | A lazy woman who gets on well with a dragon that sleeps all day. | work
+w | Animal Handling | high | 3 | retiree @ Hot spring | A great animal trainer who misses her animals but not the early mornings. | idle
+w | Cooking | low | 1 | bath keeper @ Hot spring | A lazy bath keeper who is friendly to guests but slow to clean. | talk
+w | Cooking | low | 2 | rich idler @ Manor | A lazy woman who loves eating her breakfast in bed. | rest
+w | Cooking | low | 3 | food taster @ Castle | A lazy cook who found that eating is easier than cooking. | talk
+w | Cooking | high | 1 | retiree @ Hot spring | A great cook who is happy to be out of the hot, busy kitchen. | rest
+w | Cooking | high | 2 | tea master @ Terraced hill | A great cook who prefers tea because it is quiet, slow work. | work
+w | Cooking | high | 3 | rich idler @ Manor | A great cook who taught her servant to cook so she can stay seated. | rest
+w | Mining | low | 1 | retiree @ Hot spring | A former miner who is resting her sore back in the hot water. | rest
+w | Mining | low | 2 | rich idler @ Manor | A lazy woman who found some gold and is making it last. | leisure
+w | Mining | low | 3 | gold digger @ Open road | A lazy woman who hopes for one big find so she can stop working. | work
+w | Mining | high | 1 | retiree @ Hot spring | A great miner who has done her share of hard work and enjoys the quiet. | idle
+w | Mining | high | 2 | rich idler @ Manor | A great miner who loves big windows and late mornings after years underground. | rest
+w | Mining | high | 3 | mine owner @ Manor | A lazy owner who pays her miners well so that they never bother her. | talk
+w | Smithing | low | 1 | retiree @ Hot spring | A former smith who now likes heat only when she can lie in it. | rest
+w | Smithing | low | 2 | locksmith @ Shop | A lazy locksmith who is good at her work but opens the shop late. | work
+w | Smithing | low | 3 | rich idler @ Manor | A former smith who is a little surprised that she never gets bored. | leisure
+w | Smithing | high | 1 | enchanter @ Workshop | A great enchanter who does little each day, but does it very well. | work
+w | Smithing | high | 2 | inventor @ Laboratory | A lazy inventor who hates housework and builds machines to do it. | work
+w | Smithing | high | 3 | rich idler @ Manor | A master smith who grew rich and gladly let the forge go cold. | idle
+w | Crafting | low | 1 | retiree @ Hot spring | A lazy woman who came to the hot spring for a rest and stayed. | rest
+w | Crafting | low | 2 | rich idler @ Manor | A lazy woman who starts a new hobby often and drops it soon. | leisure
+w | Crafting | low | 3 | candle maker @ Workshop | A lazy woman who likes candle making because it is slow and quiet. | work
+w | Crafting | high | 1 | golem maker @ Laboratory | A lazy master who is trying to make a golem that makes golems. | work
+w | Crafting | high | 2 | retiree @ Hot spring | A great crafter who likes having empty hands for once. | idle
+w | Crafting | high | 3 | inventor @ Laboratory | A famous inventor who thinks up the machines and lets helpers build them. | talk
+w | Tailoring | low | 1 | rich idler @ Manor | A lazy woman who sees no reason to get dressed before evening. | rest
+w | Tailoring | low | 2 | retiree @ Hot spring | A lazy woman who loves having no work and no deadlines. | celebrate
+w | Tailoring | low | 3 | net mender @ Fishing village | A lazy net mender who likes to sit and talk with the fishers. | talk
+w | Tailoring | high | 1 | retiree @ Hot spring | A great tailor who wears nothing but a bathrobe now and loves it. | walk
+w | Tailoring | high | 2 | rich idler @ Manor | A great tailor who now sews only cushions and blankets for herself. | work
+w | Tailoring | high | 3 | hat maker @ Shop | A famous hat maker who works slowly, and people wait for months. | work
+w | Artistry | low | 1 | rich idler @ Manor | A lazy woman who likes to play a little music when she is alone. | work
+w | Artistry | low | 2 | artist’s model @ Art studio | A lazy woman who likes being painted more than painting. | idle
+w | Artistry | low | 3 | musician @ Tavern | A lazy musician who plays slow songs that calm the whole tavern. | work
+w | Artistry | high | 1 | rich idler @ Manor | A famous artist who hides from her admirers because they tire her. | rest
+w | Artistry | high | 2 | retiree @ Hot spring | A great artist who feels no need to make anything anymore. | rest
+w | Artistry | high | 3 | musician @ Nomad camp | A famous musician who likes travelling with people who take their time. | work

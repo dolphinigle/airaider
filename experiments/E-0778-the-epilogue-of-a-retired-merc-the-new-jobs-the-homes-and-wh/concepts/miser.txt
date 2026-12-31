@@ -1,0 +1,252 @@
+m | Melee | low | 1 | weaponsmith @ Workshop | A thrifty man who makes plain, solid swords and wastes no steel. | work
+m | Melee | low | 2 | night watchman @ Town hall | A suspicious man who is good at guarding the town’s money at night. | walk
+m | Melee | low | 3 | gatekeeper @ Castle | A distrustful man who thinks everyone at the gate is a thief. | angry
+m | Melee | high | 1 | weaponsmith @ Workshop | A famous weaponsmith who charges a fortune and hates spending any of it. | work
+m | Melee | high | 2 | pirate @ Ship | A feared pirate who loves treasure and never spends his share. | celebrate
+m | Melee | high | 3 | arena trainer @ Arena | A great trainer who teaches champions to fight without wasting any strength. | work
+m | Ranged | low | 1 | trapper @ Cabin in the woods | A frugal man who likes the woods because living there costs almost nothing. | walk
+m | Ranged | low | 2 | gatekeeper @ Castle | A stingy man who likes a job with free bed and board. | idle
+m | Ranged | low | 3 | gunsmith @ Workshop | A thrifty man who repairs old guns that others would throw away. | work
+m | Ranged | high | 1 | gunsmith @ Workshop | A master gunsmith whose guns are expensive and last a lifetime. | work
+m | Ranged | high | 2 | bowyer @ Workshop | A renowned bowyer who finds it hard to part with his best bows. | idle
+m | Ranged | high | 3 | shooting champion @ Arena | A champion who never wastes a shot and saves all his prize money. | celebrate
+m | Magic | low | 1 | fortune teller @ Cave home | A grumbling man who tells fortunes and wants his money first. | talk
+m | Magic | low | 2 | flying carpet weaver @ Shop | A careful man who makes simple flying carpets out of leftover wool. | work
+m | Magic | low | 3 | wizard @ Wizard’s tower | A frugal wizard who uses magic to save on candles and firewood. | work
+m | Magic | high | 1 | enchanter @ Workshop | A great enchanter whose spells keep the treasures of the rich safe. | work
+m | Magic | high | 2 | golem maker @ Laboratory | A distrustful man who makes the best golems for guarding gold. | work
+m | Magic | high | 3 | flying carpet weaver @ Shop | A famous carpet weaver who sells to kings and still lives poorly. | rest
+m | Spirit | low | 1 | hermit @ Cave home | A miser who lives alone so that nobody can get near his gold. | idle
+m | Spirit | low | 2 | gravekeeper @ Graveyard | A suspicious man who likes the graveyard because the dead steal nothing. | walk
+m | Spirit | low | 3 | bell ringer @ Temple | A stingy man who enjoys simple temple life and gets his meals free. | work
+m | Spirit | high | 1 | hermit @ Cave home | A wise hermit who is admired for needing so little. | rest
+m | Spirit | high | 2 | curse breaker @ Town house | A famous curse breaker who loves freeing old treasure from its curses. | work
+m | Spirit | high | 3 | necromancer @ Graveyard | A powerful necromancer who is pleased that his skeletons need no wages. | work
+m | Leadership | low | 1 | harbour master @ Harbour | A strict man who makes sure every boat pays its harbour fee. | talk
+m | Leadership | low | 2 | mine foreman @ Mining town | A grumbling foreman who cannot stand lost tools and wasted lamp oil. | angry
+m | Leadership | low | 3 | farm overseer @ Farm | A thrifty man who runs a small farm where nothing goes to waste. | work
+m | Leadership | high | 1 | guild master @ Town hall | A stingy guild master who has made his guild very rich. | talk
+m | Leadership | high | 2 | mine foreman @ Mining town | The head of a huge gold mine who worries constantly about theft. | walk
+m | Leadership | high | 3 | governor @ Town hall | A frugal governor who spends the people’s money as carefully as his own. | work
+m | Negotiation | low | 1 | pawnbroker @ Shop | A sharp man who knows at a glance what everything is worth. | work
+m | Negotiation | low | 2 | landlord @ Town house | A stingy landlord who loves rent day and hates paying for repairs. | angry
+m | Negotiation | low | 3 | tax collector @ Town hall | A tax collector who understands well how much it hurts to pay. | talk
+m | Negotiation | high | 1 | banker @ Town hall | A great banker whom people trust because he never risks a coin. | work
+m | Negotiation | high | 2 | tax collector @ Town hall | The kingdom’s best tax collector, who finds every coin people try to hide. | work
+m | Negotiation | high | 3 | mine owner @ Mining town | A rich mine owner who still lives like a poor man. | walk
+m | Intimidation | low | 1 | tax collector @ Town hall | A grumpy man who collects small taxes and accepts no excuses. | angry
+m | Intimidation | low | 2 | toll collector @ Post station | A stern man who lets nobody pass without paying the toll. | work
+m | Intimidation | low | 3 | debt collector @ Town house | A stubborn man who keeps coming back until the debt is paid. | walk
+m | Intimidation | high | 1 | tax collector @ Town hall | A feared tax collector who makes even great lords pay in full. | talk
+m | Intimidation | high | 2 | debt collector @ Town house | A famous debt collector who gets lonely because everybody hides from him. | idle
+m | Intimidation | high | 3 | mine foreman @ Mining town | A dreaded foreman from whom no miner dares to steal gold. | angry
+m | Roguery | low | 1 | pawnbroker @ Shop | A sly pawnbroker who pays little and asks a lot. | talk
+m | Roguery | low | 2 | fence @ Shop | A nervous man who buys stolen goods and fears being robbed himself. | idle
+m | Roguery | low | 3 | relic dealer @ Shop | A cunning man who sells doubtful relics and enjoys the easy profit. | talk
+m | Roguery | high | 1 | gem hunter @ Cave home | A brilliant gem hunter who keeps his best finds instead of selling them. | leisure
+m | Roguery | high | 2 | crime lord @ Tavern | A powerful crime lord who trusts none of his men with the money. | angry
+m | Roguery | high | 3 | forger @ Town house | A master forger who knows money so well that his coins fool everyone. | work
+m | Lore | low | 1 | bookseller @ Shop | A thrifty man who sells used books and reads them all for free. | leisure
+m | Lore | low | 2 | relic dealer @ Shop | A knowledgeable man who haggles over old things all day and enjoys it. | talk
+m | Lore | low | 3 | town clerk @ Town hall | An exact man who is happy keeping the accounts of a small town. | work
+m | Lore | high | 1 | antique dealer @ Shop | A famous expert on antiques who likes old things better than new ones. | work
+m | Lore | high | 2 | treasure hunter @ Old ruins | A learned treasure hunter who loves finding gold that others have forgotten. | celebrate
+m | Lore | high | 3 | librarian @ Library | A great librarian who guards rare books as he once guarded his gold. | walk
+m | Doctor | low | 1 | apothecary @ Shop | A grumbling apothecary who measures everything exactly and gives nothing extra. | work
+m | Doctor | low | 2 | herbalist @ Swamp hut | A frugal man who likes healing with herbs because they grow for free. | work
+m | Doctor | low | 3 | bath keeper @ Hot spring | A thrifty man who is glad that the hot water costs him nothing. | rest
+m | Doctor | high | 1 | apothecary @ Shop | A famous apothecary who takes the rich’s money and quietly helps the poor. | talk
+m | Doctor | high | 2 | hospital head @ House of healing | A great hospital head who grumbles about costs but never refuses the sick. | talk
+m | Doctor | high | 3 | herbalist @ Garden cottage | A renowned herbalist who grows everything he needs and buys nothing. | work
+m | Alchemy | low | 1 | candle maker @ Workshop | A stingy man who makes good candles but sits in the dark himself. | rest
+m | Alchemy | low | 2 | moonshiner @ Cabin in the woods | A distrustful man who makes cheap liquor and hides it well. | work
+m | Alchemy | low | 3 | food taster @ Castle | A man used to crusts who now eats fine food for free. | celebrate
+m | Alchemy | high | 1 | alchemist @ Laboratory | A great alchemist who wants nothing more than to make gold. | work
+m | Alchemy | high | 2 | apothecary @ Shop | A famous apothecary who is proud of making strong medicine from cheap things. | work
+m | Alchemy | high | 3 | brewer @ Tavern | A master brewer who makes the best beer and drinks only water. | idle
+m | Athletics | low | 1 | miller @ Farm | A thrifty miller who saves every last bit of flour. | work
+m | Athletics | low | 2 | ferryman @ Village | A grumbling ferryman who rows nobody across for free. | talk
+m | Athletics | low | 3 | charcoal burner @ Cabin in the woods | A hard-working man who lives simply and saves nearly everything he earns. | work
+m | Athletics | high | 1 | pearl diver @ Fishing village | An outstanding pearl diver who still feels a thrill at each pearl. | celebrate
+m | Athletics | high | 2 | wanderer @ Open road | A famous wanderer who walks everywhere because walking is free. | walk
+m | Athletics | high | 3 | mountain guide @ Mountain hut | A celebrated guide who is expensive but brings everybody home safely. | walk
+m | Survival | low | 1 | hermit @ Cave home | A frugal man who is content with very little in his cave. | rest
+m | Survival | low | 2 | gem hunter @ Mining town | A patient man who finds small gems and tells nobody where. | walk
+m | Survival | low | 3 | rat catcher @ Town house | A thrifty man who hates rats because they eat what others have saved. | attack
+m | Survival | high | 1 | gem hunter @ Cave home | A legendary gem hunter who has plenty but cannot stop looking for more. | work
+m | Survival | high | 2 | hermit @ Cave home | A master of living off the land who has stopped needing money. | leisure
+m | Survival | high | 3 | treasure hunter @ Old ruins | A famous treasure hunter who works alone so that he need not share. | work
+m | Nature | low | 1 | miller @ Farm | A suspicious miller who weighs every sack twice and cheats nobody. | work
+m | Nature | low | 2 | mushroom grower @ Cave home | A stingy man who likes mushrooms because they need no light. | work
+m | Nature | low | 3 | truffle hunter @ Cabin in the woods | A happy man who digs up food that is worth good money. | celebrate
+m | Nature | high | 1 | winemaker @ Terraced hill | A great winemaker who can hardly bear to open a good bottle. | idle
+m | Nature | high | 2 | herbalist @ Swamp hut | A famous herbalist who lives in a poor hut and likes it there. | rest
+m | Nature | high | 3 | rare flower breeder @ Garden cottage | A master flower breeder who learns to love something besides money. | leisure
+m | Animal Handling | low | 1 | pig breeder @ Farm | A thrifty man who likes pigs because they eat every scrap. | work
+m | Animal Handling | low | 2 | goose keeper @ Farm | A distrustful man who keeps geese because they are good, cheap guards. | walk
+m | Animal Handling | low | 3 | retiree @ Town house | An old miser who saves on everything except food for his pets. | leisure
+m | Animal Handling | high | 1 | horse breeder @ Ranch | A famous horse breeder who finds it hard to sell his horses. | work
+m | Animal Handling | high | 2 | stable master @ Post station | A great stable master who saves money by keeping every horse healthy. | work
+m | Animal Handling | high | 3 | dragon keeper @ Cave home | A miser who gets on well with dragons because they also hoard gold. | talk
+m | Cooking | low | 1 | innkeeper @ Tavern | A stingy innkeeper who counts the candles and serves small portions. | idle
+m | Cooking | low | 2 | prison cook @ Prison | A frugal cook who can feed many people with very little money. | work
+m | Cooking | low | 3 | butcher @ Market | A thrifty butcher who uses every part of the animal. | work
+m | Cooking | high | 1 | cheese maker @ Farm | A famous cheese maker who saves the rinds for himself. | work
+m | Cooking | high | 2 | innkeeper @ Tavern | A grumpy innkeeper with a famous kitchen who secretly enjoys having company. | talk
+m | Cooking | high | 3 | brewer @ Tavern | A renowned brewer who gets upset over every spilled drop. | angry
+m | Mining | low | 1 | gold digger @ Mining town | A miser who is happy digging for a little gold each day. | work
+m | Mining | low | 2 | gem hunter @ Cave home | A secretive man who digs for gems right where he lives. | work
+m | Mining | low | 3 | mine foreman @ Mining town | A thrifty foreman who keeps old tools working for years. | talk
+m | Mining | high | 1 | mine owner @ Mining town | A wealthy mine owner who still digs himself to save a wage. | work
+m | Mining | high | 2 | gem hunter @ Cave home | A great gem hunter who sleeps badly because he fears thieves. | idle
+m | Mining | high | 3 | gem cutter @ Shop | A master gem cutter who hates losing even the smallest splinter. | work
+m | Smithing | low | 1 | locksmith @ Workshop | A suspicious man who makes good locks because he understands fear of thieves. | work
+m | Smithing | low | 2 | goldsmith @ Workshop | A miser who is happy because he handles gold all day. | work
+m | Smithing | low | 3 | nail and horseshoe maker @ Village | A thrifty man who straightens old nails and sells them again. | work
+m | Smithing | high | 1 | goldsmith @ Workshop | A famous goldsmith who suffers when his finished work leaves the shop. | idle
+m | Smithing | high | 2 | gem cutter @ Workshop | A renowned gem cutter who can tell the price of any stone. | talk
+m | Smithing | high | 3 | blacksmith @ Village | A master blacksmith who would sooner mend a thing than sell a new one. | work
+m | Crafting | low | 1 | candle maker @ Workshop | A thrifty man who makes new candles from old candle ends. | work
+m | Crafting | low | 2 | kettle maker @ Workshop | A grumbling man who makes plain kettles that will last forever. | work
+m | Crafting | low | 3 | coffin maker @ Workshop | A frugal man who makes cheap coffins and thinks fancy ones are waste. | talk
+m | Crafting | high | 1 | clockmaker @ Workshop | A great clockmaker who hates wasted time as much as wasted money. | work
+m | Crafting | high | 2 | tunnel builder @ Mining town | A famous tunnel builder who always finishes below the agreed cost. | work
+m | Crafting | high | 3 | golem maker @ Laboratory | A great golem maker who builds from scrap and buys nothing new. | work
+m | Tailoring | low | 1 | clothes mender @ Market | A thrifty man who believes that no coat is too old to mend. | work
+m | Tailoring | low | 2 | shoemaker @ Workshop | A frugal shoemaker whose own shoes are the oldest in the village. | walk
+m | Tailoring | low | 3 | housekeeper @ Manor | A stingy housekeeper who saves a rich family a lot of money. | talk
+m | Tailoring | high | 1 | tailor @ Workshop | A famous tailor who cuts cloth so well that nothing is left over. | work
+m | Tailoring | high | 2 | weaver @ Workshop | A master weaver who enjoys quiet work and counts every thread. | work
+m | Tailoring | high | 3 | dressmaker to the rich @ Shop | A miser who makes costly dresses and cannot understand who buys them. | idle
+m | Artistry | low | 1 | goldsmith @ Workshop | A careful man who makes simple rings and sweeps up the gold dust. | work
+m | Artistry | low | 2 | theatre owner @ Theatre | A stingy theatre owner who complains about the cost of every play. | angry
+m | Artistry | low | 3 | puppeteer @ Market | A frugal man who likes puppets because they are cheaper than actors. | work
+m | Artistry | high | 1 | goldsmith @ Workshop | A great goldsmith who has always loved the beauty of gold. | leisure
+m | Artistry | high | 2 | forger @ Town house | A brilliant forger who sells false paintings to people who waste their money. | work
+m | Artistry | high | 3 | theatre owner @ Theatre | A grumpy owner of a famous theatre who secretly loves the plays. | leisure
+w | Melee | low | 1 | weaponsmith @ Workshop | A thrifty woman who sharpens old blades so people need not buy new. | work
+w | Melee | low | 2 | night watchman @ Town hall | A wary woman who sleeps little anyway and likes being paid for it. | walk
+w | Melee | low | 3 | caravan guard @ Caravan | A suspicious woman who guards other people’s goods as if they were hers. | attack
+w | Melee | high | 1 | weaponsmith @ Workshop | A renowned weaponsmith who never lowers her prices, even for kings. | talk
+w | Melee | high | 2 | arena trainer @ Arena | A sharp-tongued trainer who makes champions and takes a share of their winnings. | angry
+w | Melee | high | 3 | pirate @ Ship | A famous pirate who counts the loot herself because she trusts nobody. | idle
+w | Ranged | low | 1 | trapper @ Cabin in the woods | A thrifty woman who uses all of what she catches. | work
+w | Ranged | low | 2 | bowyer @ Workshop | A frugal woman who makes good, cheap bows and mends broken ones. | work
+w | Ranged | low | 3 | night watchman @ Town hall | A sharp-eyed woman who enjoys catching thieves at night. | attack
+w | Ranged | high | 1 | bowyer @ Workshop | A master bowyer who makes few bows and sells them at high prices. | work
+w | Ranged | high | 2 | gunsmith @ Workshop | A famous gunsmith who lets nobody touch anything in her workshop. | angry
+w | Ranged | high | 3 | royal huntsman @ Cabin in the woods | A great huntress who serves the king and dislikes his wasteful feasts. | walk
+w | Magic | low | 1 | fortune teller @ Cave home | A thrifty fortune teller who advises everybody to save their money. | talk
+w | Magic | low | 2 | witch @ Swamp hut | A grumbling witch who does no magic without being paid. | angry
+w | Magic | low | 3 | flying carpet weaver @ Shop | A thrifty woman who mends old flying carpets and makes them fly again. | work
+w | Magic | high | 1 | flying carpet weaver @ Shop | A famous carpet weaver who enjoys haggling with rich customers. | talk
+w | Magic | high | 2 | golem maker @ Laboratory | A great golem maker who loves helpers that eat nothing. | work
+w | Magic | high | 3 | wizard @ Wizard’s tower | A powerful wizard who protects her gold with strong spells. | work
+w | Spirit | low | 1 | hermit @ Cabin in the woods | A woman who finds peace alone, far away from prices and thieves. | rest
+w | Spirit | low | 2 | curse breaker @ Town house | A practical woman who frees cursed things because throwing them away is waste. | work
+w | Spirit | low | 3 | bell ringer @ Temple | A frugal woman who is at home in a temple where everyone lives simply. | idle
+w | Spirit | high | 1 | necromancer @ Graveyard | A great necromancer who asks the dead where they hid their money. | work
+w | Spirit | high | 2 | hermit @ Cabin in the woods | A respected hermit who gave up her gold and feels lighter. | leisure
+w | Spirit | high | 3 | exorcist @ Graveyard | A famous exorcist who is stern with ghosts and exact with her bills. | attack
+w | Leadership | low | 1 | harbour master @ Harbour | A watchful woman who checks every load in a small harbour. | walk
+w | Leadership | low | 2 | theatre owner @ Theatre | A stingy woman who keeps a small theatre alive by saving on everything. | talk
+w | Leadership | low | 3 | farm overseer @ Farm | A strict woman who counts the harvest and trusts no one with it. | work
+w | Leadership | high | 1 | harbour master @ Harbour | The master of a great harbour, who is hard to cheat. | work
+w | Leadership | high | 2 | guild master @ Town hall | A powerful guild master who puts an end to expensive banquets. | angry
+w | Leadership | high | 3 | mayor @ Town hall | A stingy mayor who is loved because she keeps taxes low. | celebrate
+w | Negotiation | low | 1 | pawnbroker @ Shop | A grumpy pawnbroker who feels for people who have to give something up. | idle
+w | Negotiation | low | 2 | landlord @ Town house | A strict landlady who watches her tenants but keeps the rent fair. | talk
+w | Negotiation | low | 3 | toll collector @ Post station | A contented woman who likes the sound of coins all day long. | work
+w | Negotiation | high | 1 | banker @ Town hall | A famous banker who loves gold and hates lending it. | idle
+w | Negotiation | high | 2 | tax collector @ Town hall | An honest tax collector who takes exactly what is owed and nothing more. | work
+w | Negotiation | high | 3 | antique dealer @ Shop | A renowned antique dealer whom nobody has ever beaten at haggling. | celebrate
+w | Intimidation | low | 1 | tax collector @ Town hall | A sharp woman who collects taxes and scolds people for wasting money. | angry
+w | Intimidation | low | 2 | toll collector @ Post station | A grumbling woman whom travellers would rather pay than argue with. | talk
+w | Intimidation | low | 3 | debt collector @ Town house | A stern debt collector who teaches people to save once they have paid. | talk
+w | Intimidation | high | 1 | tax collector @ Town hall | A dreaded tax collector who enjoys frightening the rich most of all. | walk
+w | Intimidation | high | 2 | debt collector @ Town house | A famous debt collector who has never written off a single coin. | work
+w | Intimidation | high | 3 | crime lord @ Tavern | A feared crime lord who lives so plainly that nobody suspects her wealth. | rest
+w | Roguery | low | 1 | pawnbroker @ Shop | A crafty pawnbroker who trusts no customer and watches everybody’s hands. | idle
+w | Roguery | low | 2 | fence @ Shop | A sly woman who loves getting good things for very little money. | talk
+w | Roguery | low | 3 | gem hunter @ Cave home | A cunning woman who hides her gems better than she finds them. | walk
+w | Roguery | high | 1 | smuggler @ Bandit hideout | A master smuggler who does it because she hates paying duty. | work
+w | Roguery | high | 2 | gem hunter @ Cave home | A famous gem hunter who misleads everyone who tries to follow her. | walk
+w | Roguery | high | 3 | forger @ Town house | A great forger who thinks real documents are far too expensive. | work
+w | Lore | low | 1 | librarian @ Library | A strict librarian who cannot bear it when books are not returned. | angry
+w | Lore | low | 2 | relic dealer @ Shop | A suspicious relic dealer who is very good at spotting fakes. | work
+w | Lore | low | 3 | town clerk @ Town hall | A thrifty clerk who questions everything the town wants to buy. | talk
+w | Lore | high | 1 | antique dealer @ Shop | A great antique dealer who hates selling and mostly keeps things. | leisure
+w | Lore | high | 2 | lawyer @ Town hall | A famous lawyer who wins back money for people who were cheated. | talk
+w | Lore | high | 3 | map maker @ Library | A renowned map maker who draws small to save paper. | work
+w | Doctor | low | 1 | apothecary @ Shop | A sharp-tongued apothecary who tells people when they do not need medicine. | talk
+w | Doctor | low | 2 | herbalist @ Swamp hut | A frugal woman who gathers her herbs herself and lives on very little. | walk
+w | Doctor | low | 3 | bath keeper @ Hot spring | A stingy bath keeper who grumbles at guests who use too many towels. | angry
+w | Doctor | high | 1 | apothecary @ Shop | A master apothecary who guards her recipes as closely as her gold. | work
+w | Doctor | high | 2 | herbalist @ Swamp hut | A famous healer who is poorly dressed, well paid and very good. | work
+w | Doctor | high | 3 | hospital head @ House of healing | A thrifty hospital head who saves on everything except the patients. | walk
+w | Alchemy | low | 1 | candle maker @ Workshop | A frugal woman who makes candles that burn longer than others. | work
+w | Alchemy | low | 2 | apothecary @ Shop | A careful woman who sells simple medicine and never wastes a drop. | work
+w | Alchemy | low | 3 | food taster @ Castle | A suspicious woman who is suited to looking for poison in food. | work
+w | Alchemy | high | 1 | alchemist @ Laboratory | A great alchemist who can make gold but finds it costs too much. | idle
+w | Alchemy | high | 2 | witch @ Swamp hut | A powerful witch who brews from whatever the swamp gives for free. | work
+w | Alchemy | high | 3 | apothecary @ Shop | A famous apothecary who sells dearly to the vain and cheaply to the sick. | talk
+w | Athletics | low | 1 | miller @ Farm | A hard-working miller who carries the sacks herself to save on helpers. | work
+w | Athletics | low | 2 | ferryman @ Village | A thrifty woman who runs an old ferry and keeps repairing it. | work
+w | Athletics | low | 3 | coconut picker @ Fishing village | A frugal woman who is happy where food grows on trees. | celebrate
+w | Athletics | high | 1 | pearl diver @ Fishing village | A famous pearl diver who saves her pearls and lives on fish. | rest
+w | Athletics | high | 2 | masseur @ Hot spring | A sought-after masseuse who gives exactly as much time as was paid for. | work
+w | Athletics | high | 3 | retiree @ Village | A fit old miser who does everything herself and pays nobody. | walk
+w | Survival | low | 1 | gem hunter @ Cave home | A tough woman who enjoys looking for gems and living cheaply. | work
+w | Survival | low | 2 | truffle hunter @ Cabin in the woods | A stingy woman who sells all her truffles and never eats one. | walk
+w | Survival | low | 3 | frog catcher @ Swamp hut | A frugal woman who likes frogs because they are free meat. | work
+w | Survival | high | 1 | gem hunter @ Cave home | A great gem hunter who loves the search more than she expected. | celebrate
+w | Survival | high | 2 | treasure hunter @ Old ruins | A famous treasure hunter who digs with old tools and spends almost nothing. | work
+w | Survival | high | 3 | hermit @ Cabin in the woods | An expert at living in the wild who needs no shops at all. | leisure
+w | Nature | low | 1 | mushroom grower @ Cave home | A suspicious woman who likes a quiet cave with only one entrance. | work
+w | Nature | low | 2 | farm overseer @ Farm | A thrifty woman who saves seed and scolds anyone who spills it. | angry
+w | Nature | low | 3 | date grower @ Nomad camp | A thrifty woman who fits in well where every drop of water counts. | work
+w | Nature | high | 1 | herbalist @ Swamp hut | A renowned herbalist who keeps the places where rare herbs grow a secret. | walk
+w | Nature | high | 2 | rare flower breeder @ Garden cottage | A famous flower breeder whose flowers are worth more than gold. | work
+w | Nature | high | 3 | potion maker @ Laboratory | A great potion maker who gets the most out of every plant. | work
+w | Animal Handling | low | 1 | goose keeper @ Farm | A grumbling woman who counts her geese every evening. | work
+w | Animal Handling | low | 2 | pigeon keeper @ Town house | A lonely woman who gladly shares her crusts with her pigeons. | leisure
+w | Animal Handling | low | 3 | pig breeder @ Farm | A practical woman who sees her pigs as savings that grow. | work
+w | Animal Handling | high | 1 | stable master @ Post station | A strict stable master who knows the cost of all the hay. | talk
+w | Animal Handling | high | 2 | racehorse trainer @ Ranch | A famous trainer whose horses win, though she never places a bet. | celebrate
+w | Animal Handling | high | 3 | horse breeder @ Ranch | A great horse breeder who spends money on her horses without complaining. | work
+w | Cooking | low | 1 | innkeeper @ Tavern | A sharp innkeeper who makes sure nobody leaves without paying. | talk
+w | Cooking | low | 2 | prison cook @ Prison | A thrifty cook who likes a kitchen where nobody asks for luxury. | work
+w | Cooking | low | 3 | housekeeper @ Manor | A strict housekeeper who cooks good meals from the leftovers. | work
+w | Cooking | high | 1 | sweet maker @ Shop | A famous sweet maker who counts out every sweet but likes happy customers. | work
+w | Cooking | high | 2 | cheese maker @ Farm | A master cheese maker who guards her cellar like a treasure. | idle
+w | Cooking | high | 3 | innkeeper @ Tavern | A renowned innkeeper who earns well and still eats the old bread. | rest
+w | Mining | low | 1 | gold digger @ Mining town | A stubborn woman who digs for gold and spends none of it. | work
+w | Mining | low | 2 | gem hunter @ Cave home | A miser who learns to like gems almost as much as gold. | leisure
+w | Mining | low | 3 | stonemason @ Workshop | A frugal woman who likes stone because it lasts and never needs replacing. | work
+w | Mining | high | 1 | mine owner @ Mining town | A rich mine owner who grumbles about costs but pays wages on time. | talk
+w | Mining | high | 2 | gem cutter @ Workshop | A famous gem cutter who is trusted because she never loses a stone. | work
+w | Mining | high | 3 | gem hunter @ Cave home | A great gem hunter who is rich and has nobody to share it with. | idle
+w | Smithing | low | 1 | tinker @ Market | A thrifty woman who enjoys mending pots that others have given up on. | work
+w | Smithing | low | 2 | goldsmith @ Workshop | A distrustful goldsmith who weighs her gold before and after work. | work
+w | Smithing | low | 3 | locksmith @ Workshop | A suspicious woman who tells everybody they need better locks. | talk
+w | Smithing | high | 1 | goldsmith @ Workshop | A master goldsmith who finally enjoys making something out of her gold. | work
+w | Smithing | high | 2 | gem cutter @ Shop | A great gem cutter who is afraid of thieves and watches every visitor. | idle
+w | Smithing | high | 3 | weaponsmith @ Workshop | A famous weaponsmith who melts down old weapons to make excellent new ones. | work
+w | Crafting | low | 1 | kettle maker @ Workshop | A practical woman who makes kettles that save on firewood. | work
+w | Crafting | low | 2 | candle maker @ Workshop | A miser who sells candles and is glad when others burn many. | talk
+w | Crafting | low | 3 | shoemaker @ Village | A grumbling shoemaker who puts new soles on very old shoes. | work
+w | Crafting | high | 1 | clockmaker @ Workshop | A renowned clockmaker who is as exact with gears as with coins. | work
+w | Crafting | high | 2 | golem maker @ Laboratory | A distrustful golem maker who trusts her golems more than people. | talk
+w | Crafting | high | 3 | carpenter @ Workshop | A master carpenter who makes hidden compartments for people with valuables. | work
+w | Tailoring | low | 1 | clothes mender @ Market | A thrifty woman who is proud of giving old clothes a second life. | work
+w | Tailoring | low | 2 | housekeeper @ Manor | A stingy housekeeper who goes around putting out unneeded candles. | walk
+w | Tailoring | low | 3 | weaver @ Village | A frugal weaver who makes warm, plain cloth for ordinary people. | work
+w | Tailoring | high | 1 | weaver @ Workshop | A famous weaver who sells the finest cloth and wears rags herself. | work
+w | Tailoring | high | 2 | tailor @ Workshop | A great tailor who makes clothes that last for a lifetime. | work
+w | Tailoring | high | 3 | flag and sail maker @ Harbour | A renowned sail maker who complains about wasted cloth and wasted wind. | angry
+w | Artistry | low | 1 | theatre owner @ Theatre | A suspicious theatre owner who counts the audience to check the takings. | walk
+w | Artistry | low | 2 | goldsmith @ Workshop | A thrifty goldsmith who makes pretty jewellery from very little gold. | work
+w | Artistry | low | 3 | novelist @ Town house | A frugal woman who likes writing because it needs only ink and paper. | work
+w | Artistry | high | 1 | goldsmith @ Workshop | A celebrated goldsmith who would never wear jewellery herself. | idle
+w | Artistry | high | 2 | forger @ Town house | A master forger who is always afraid of being paid with false money. | work
+w | Artistry | high | 3 | tapestry weaver @ Workshop | A great tapestry weaver who grumbles about the price of gold thread. | work

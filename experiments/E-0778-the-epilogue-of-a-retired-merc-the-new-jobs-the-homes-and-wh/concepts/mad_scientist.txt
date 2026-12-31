@@ -1,0 +1,252 @@
+m | Melee | low | 1 | weaponsmith @ Workshop | A mad scientist who makes strange new weapons and tests every one himself. | work
+m | Melee | low | 2 | monster hunter @ Open road | A mad scientist who hunts monsters because he wants to study them. | walk
+m | Melee | low | 3 | pirate @ Ship | A curious man who tries out his inventions on a pirate crew. | talk
+m | Melee | high | 1 | weaponsmith @ Workshop | A brilliant man whose strange weapons are now wanted by every army. | work
+m | Melee | high | 2 | monster hunter @ Open road | A famous monster hunter who is always excited to meet a new kind. | attack
+m | Melee | high | 3 | arena trainer @ Arena | A great trainer who tests his wild ideas on the fighters, and they win. | talk
+m | Ranged | low | 1 | gunsmith @ Workshop | An excitable man who builds guns that are a little too powerful. | work
+m | Ranged | low | 2 | falconer @ Beast yard | A curious man who keeps falcons to find out how flying works. | idle
+m | Ranged | low | 3 | beacon keeper @ Mountain hut | A mad scientist who keeps a beacon and always tries to make it brighter. | celebrate
+m | Ranged | high | 1 | gunsmith @ Workshop | A genius who makes the best guns in the world and still wants better ones. | celebrate
+m | Ranged | high | 2 | falconer @ Beast yard | A master falconer who trains his birds by experiment and writes everything down. | work
+m | Ranged | high | 3 | monster hunter @ Open road | A famous hunter who tests his new guns on the biggest monsters. | attack
+m | Magic | low | 1 | wizard @ Wizard’s tower | A wizard who is happy to have a tower where he can experiment all day. | celebrate
+m | Magic | low | 2 | enchanter @ Workshop | An enchanter who puts magic on everyday things just to see what happens. | work
+m | Magic | low | 3 | furnace mage @ Workshop | A furnace mage who loves big fires and often loses his eyebrows. | work
+m | Magic | high | 1 | golem maker @ Laboratory | A mad scientist who makes living golems and is terribly proud of them. | celebrate
+m | Magic | high | 2 | necromancer @ Graveyard | A brilliant man who raises the dead because he wants to know how it works. | work
+m | Magic | high | 3 | furnace mage @ Workshop | A great furnace mage who wants to make the hottest fire in the world. | work
+m | Spirit | low | 1 | curse breaker @ Graveyard | A curious man who breaks curses and finds every one of them fascinating. | work
+m | Spirit | low | 2 | hermit @ Cave home | A mad scientist who lives alone in a cave and experiments on himself. | leisure
+m | Spirit | low | 3 | druid @ Sacred grove | A druid who treats the holy grove as one big experiment. | work
+m | Spirit | high | 1 | necromancer @ Graveyard | A famous necromancer who is glad that the dead always have time for him. | talk
+m | Spirit | high | 2 | curse breaker @ Graveyard | A great curse breaker who tries curses on himself to learn how they work. | work
+m | Spirit | high | 3 | cult leader @ Old ruins | A mad scientist whose followers believe in him and volunteer for everything. | talk
+m | Leadership | low | 1 | mine foreman @ Mining town | A foreman who is always trying new machines and explosives in his mine. | work
+m | Leadership | low | 2 | theatre owner @ Theatre | A theatre owner who cares most about the smoke, thunder and fire. | celebrate
+m | Leadership | low | 3 | ringmaster @ Circus | An excitable ringmaster who shows his experiments to a cheering crowd. | talk
+m | Leadership | high | 1 | hospital head @ House of healing | The head of a great hospital who is always looking for volunteers. | talk
+m | Leadership | high | 2 | architect @ Town house | A brilliant architect who plans buildings that everybody else calls impossible. | work
+m | Leadership | high | 3 | lord @ Castle | A lord who fills his castle with experiments and worries his people. | talk
+m | Negotiation | low | 1 | shopkeeper @ Shop | A shopkeeper who sells his own inventions and asks customers how they worked. | talk
+m | Negotiation | low | 2 | landlord @ Town house | A landlord who asks low rent from people who help with his experiments. | talk
+m | Negotiation | low | 3 | barkeep @ Tavern | A barkeep who mixes strange drinks and watches what they do to people. | work
+m | Negotiation | high | 1 | mine owner @ Mining town | A rich mine owner who spends all the money on his experiments. | leisure
+m | Negotiation | high | 2 | royal adviser @ Castle | A royal adviser with brilliant ideas that frighten the whole court. | talk
+m | Negotiation | high | 3 | shipowner @ Harbour | A great shipowner who has his ships bring him strange things to study. | idle
+m | Intimidation | low | 1 | mine foreman @ Mining town | A foreman whose miners work hard so he won’t pick them for his tests. | angry
+m | Intimidation | low | 2 | masked avenger @ Town house | A mad scientist who frightens criminals at night with his inventions. | attack
+m | Intimidation | low | 3 | ringmaster @ Circus | A ringmaster with a mad laugh who enjoys giving people a good scare. | celebrate
+m | Intimidation | high | 1 | cult leader @ Old ruins | A feared cult leader who promises his followers a whole new world. | celebrate
+m | Intimidation | high | 2 | beast tamer @ Beast yard | A famous beast tamer whose animals are more afraid of him than he is of them. | work
+m | Intimidation | high | 3 | crime lord @ Manor | A crime lord who only wants money and quiet for his experiments. | leisure
+m | Roguery | low | 1 | hypnotist @ Circus | A hypnotist who is really studying the people he puts to sleep. | work
+m | Roguery | low | 2 | locksmith @ Workshop | A locksmith who makes clever locks that are much too complicated. | work
+m | Roguery | low | 3 | stage magician @ Theatre | A stage magician whose tricks are dangerous because they are real experiments. | celebrate
+m | Roguery | high | 1 | hypnotist @ Circus | A world-famous hypnotist who wants to know everything about the human mind. | talk
+m | Roguery | high | 2 | stage magician @ Theatre | A great stage magician who never runs out of volunteers. | celebrate
+m | Roguery | high | 3 | gem hunter @ Cave home | A master gem hunter who needs rare stones for his machines. | walk
+m | Lore | low | 1 | archaeologist @ Old ruins | An archaeologist who switches on every old machine he digs up. | celebrate
+m | Lore | low | 2 | relic dealer @ Old ruins | A relic dealer who tries out every relic before he sells it. | work
+m | Lore | low | 3 | detective @ Town house | A detective who solves his cases with experiments, and they mostly work. | work
+m | Lore | high | 1 | monster scholar @ Beast yard | A famous scholar who loves monsters and gets bitten a lot. | work
+m | Lore | high | 2 | star watcher @ Wizard’s tower | A great star watcher who is up all night, talking to his notes. | talk
+m | Lore | high | 3 | archaeologist @ Old ruins | A famous archaeologist who wants to bring back the lost science of the ancients. | work
+m | Doctor | low | 1 | apothecary @ Shop | An apothecary who tests all of his medicines on himself first. | work
+m | Doctor | low | 2 | herbalist @ Swamp hut | A herbalist who eats unknown swamp plants to find out what they do. | work
+m | Doctor | low | 3 | doctor @ House of healing | A doctor who is a bit too happy when somebody has a strange illness. | celebrate
+m | Doctor | high | 1 | surgeon @ House of healing | A brilliant surgeon who saves lives with operations nobody else would dare. | work
+m | Doctor | high | 2 | herbalist @ Swamp hut | A great herbalist who looks for a plant that cures everything. | walk
+m | Doctor | high | 3 | apothecary @ House of healing | A famous apothecary whose new medicines work but have odd side effects. | work
+m | Alchemy | low | 1 | potion maker @ Laboratory | A potion maker who is happy among his bottles and never labels them. | work
+m | Alchemy | low | 2 | firework maker @ Laboratory | A firework maker who loves a loud bang more than anything. | celebrate
+m | Alchemy | low | 3 | moonshiner @ Cabin in the woods | A moonshiner who experiments far from town, where nobody complains about explosions. | work
+m | Alchemy | high | 1 | alchemist @ Laboratory | A great alchemist who is sure he is close to changing the world. | work
+m | Alchemy | high | 2 | firework maker @ Laboratory | A world-famous firework maker who always wants the next one to be bigger. | celebrate
+m | Alchemy | high | 3 | potion maker @ Laboratory | A master potion maker who enjoys showing everybody that he was right. | talk
+m | Athletics | low | 1 | charcoal burner @ Cabin in the woods | A charcoal burner who likes watching fires and learning how things burn. | idle
+m | Athletics | low | 2 | miller @ Farm | A miller who keeps rebuilding his mill to make it run faster. | work
+m | Athletics | low | 3 | gravekeeper @ Graveyard | A gravekeeper who has a quiet place for his night experiments. | walk
+m | Athletics | high | 1 | acrobat @ Circus | A famous acrobat who uses his own body to test how far people can fly. | work
+m | Athletics | high | 2 | pearl diver @ Fishing village | A great pearl diver who tests how long a man can stay under water. | work
+m | Athletics | high | 3 | masseur @ Hot spring | A master masseur who is fascinated by how the human body fits together. | work
+m | Survival | low | 1 | frog catcher @ Swamp hut | A frog catcher who needs a lot of frogs for his own research. | work
+m | Survival | low | 2 | gem hunter @ Cave home | A gem hunter who likes finding out what each stone can do. | leisure
+m | Survival | low | 3 | hermit @ Cave home | A hermit who lives far away so his experiments bother nobody. | rest
+m | Survival | high | 1 | dragon keeper @ Cave home | A famous dragon keeper who gets burned often and does not mind. | work
+m | Survival | high | 2 | explorer @ Ship | A great explorer who sails to unknown lands because he must know everything. | celebrate
+m | Survival | high | 3 | hermit @ Cave home | A famous hermit who tests on himself how little a man needs to live. | idle
+m | Nature | low | 1 | potion maker @ Laboratory | A potion maker who tries to make plants grow much too fast. | work
+m | Nature | low | 2 | mushroom grower @ Cave home | A mushroom grower who tastes every new kind himself, whatever it does. | work
+m | Nature | low | 3 | beekeeper @ Farm | A beekeeper who feeds his bees odd things to get new kinds of honey. | work
+m | Nature | high | 1 | potion maker @ Laboratory | A great potion maker who believes nature holds the answer to everything. | work
+m | Nature | high | 2 | rare flower breeder @ Garden cottage | A famous flower breeder who makes flowers that nature never meant to be. | work
+m | Nature | high | 3 | falconer @ Beast yard | A master falconer who wants to breed the fastest bird in the world. | talk
+m | Animal Handling | low | 1 | animal doctor @ Farm | An animal doctor whose odd cures scare the farmers but help the animals. | work
+m | Animal Handling | low | 2 | pig breeder @ Farm | A pig breeder who is trying to make the cleverest pig there is. | work
+m | Animal Handling | low | 3 | beekeeper @ Farm | A beekeeper who counts his bee stings and calls it science. | rest
+m | Animal Handling | high | 1 | dragon keeper @ Cave home | A master dragon keeper who wants to learn how dragons make fire. | talk
+m | Animal Handling | high | 2 | griffin keeper @ Beast yard | A famous griffin keeper who truly loves his strange and dangerous animals. | work
+m | Animal Handling | high | 3 | snake charmer @ Market | A great snake charmer who lets snakes bite him to study the poison. | work
+m | Cooking | low | 1 | sweet maker @ Shop | A sweet maker who asks his customers to test all his new flavours. | talk
+m | Cooking | low | 2 | brewer @ Tavern | A brewer who never makes the same beer twice because he keeps experimenting. | work
+m | Cooking | low | 3 | frog catcher @ Swamp hut | A frog catcher who cooks frogs in every way he can think of. | leisure
+m | Cooking | high | 1 | brewer @ Tavern | A famous brewer whose beer is the best and also a bit dangerous. | celebrate
+m | Cooking | high | 2 | sweet maker @ Shop | A great sweet maker who treats sugar as a serious science. | work
+m | Cooking | high | 3 | cheese maker @ Farm | A master cheese maker who is fascinated by all the kinds of mould. | work
+m | Mining | low | 1 | quarry worker @ Mining town | A quarry worker who enjoys blowing up rock and always uses too much powder. | celebrate
+m | Mining | low | 2 | gem hunter @ Cave home | A gem hunter who digs for stones to pay for his research. | work
+m | Mining | low | 3 | archaeologist @ Old ruins | An archaeologist who has no patience for slow digging and uses explosives. | work
+m | Mining | high | 1 | tunnel builder @ Mining town | A great tunnel builder who digs with huge machines he made himself. | work
+m | Mining | high | 2 | gem hunter @ Cave home | A famous gem hunter who goes deeper than anyone because he is so curious. | work
+m | Mining | high | 3 | archaeologist @ Old ruins | A famous archaeologist who opens every sealed door, though people warn him not to. | walk
+m | Smithing | low | 1 | furnace mage @ Workshop | A furnace mage who melts everything he can find to see what comes out. | work
+m | Smithing | low | 2 | gunsmith @ Workshop | A gunsmith who makes good guns and tells everybody to stand back. | talk
+m | Smithing | low | 3 | enchanter @ Wizard’s tower | An enchanter who tries to put magic and machines together. | work
+m | Smithing | high | 1 | inventor @ Laboratory | A famous inventor who was called mad and is now called a genius. | celebrate
+m | Smithing | high | 2 | furnace mage @ Workshop | A master furnace mage who is trying to create a completely new metal. | work
+m | Smithing | high | 3 | enchanter @ Wizard’s tower | A great enchanter who works all night and forgets to sleep. | rest
+m | Crafting | low | 1 | glassblower @ Workshop | A glassblower who makes odd bottles and tubes, mostly for himself. | work
+m | Crafting | low | 2 | kettle maker @ Workshop | A kettle maker who is excited about steam and what it could do. | celebrate
+m | Crafting | low | 3 | toymaker @ Workshop | A toymaker whose toys do much more than anyone asked for. | work
+m | Crafting | high | 1 | inventor @ Laboratory | A great inventor who starts the next machine before the last one is finished. | work
+m | Crafting | high | 2 | golem maker @ Wizard’s tower | A famous golem maker who builds himself helpers that never refuse a test. | work
+m | Crafting | high | 3 | tunnel builder @ Town house | A great tunnel builder who wants to join all the cities under the ground. | talk
+m | Tailoring | low | 1 | flying carpet weaver @ Shop | A carpet weaver who looks for customers brave enough to test his flying carpets. | talk
+m | Tailoring | low | 2 | hat maker @ Shop | A hat maker who puts a useful invention into every hat. | work
+m | Tailoring | low | 3 | shoemaker @ Workshop | A shoemaker who makes shoes that should let people jump very high. | work
+m | Tailoring | high | 1 | flying carpet weaver @ Shop | A famous carpet weaver who wants the whole world to fly. | celebrate
+m | Tailoring | high | 2 | hat maker @ Shop | A great hat maker who believes the right hat can make people cleverer. | talk
+m | Tailoring | high | 3 | costume maker @ Theatre | A famous costume maker whose costumes smoke, glow and move by themselves. | work
+m | Artistry | low | 1 | sculptor @ Art studio | A sculptor who would really like his statues to come alive. | work
+m | Artistry | low | 2 | goldsmith @ Workshop | A goldsmith who makes tiny machines and sells them as jewels. | work
+m | Artistry | low | 3 | puppeteer @ Theatre | A puppeteer who is trying to make puppets that move without strings. | work
+m | Artistry | high | 1 | instrument maker @ Workshop | A great instrument maker who invents instruments with sounds nobody has heard before. | work
+m | Artistry | high | 2 | sculptor @ Art studio | A famous sculptor who studies bodies closely and makes statues that look alive. | work
+m | Artistry | high | 3 | tattooist @ Art studio | A famous tattooist who tries all his new inks on his own skin. | work
+w | Melee | low | 1 | weaponsmith @ Castle | A mad scientist who makes odd weapons for the soldiers of a small castle. | work
+w | Melee | low | 2 | monster hunter @ Open road | A monster hunter who takes home pieces of everything she kills for research. | walk
+w | Melee | low | 3 | pirate @ Ship | A pirate who is more interested in strange cargo than in gold. | celebrate
+w | Melee | high | 1 | weaponsmith @ Workshop | A world-famous weaponsmith who thinks a plain sword is boring. | work
+w | Melee | high | 2 | arena trainer @ Arena | A famous trainer who studies her fighters and writes down every injury. | idle
+w | Melee | high | 3 | monster hunter @ Village | A great monster hunter who would rather catch monsters alive and study them. | attack
+w | Ranged | low | 1 | gunsmith @ Workshop | A gunsmith who is always covered in soot and very happy. | work
+w | Ranged | low | 2 | trapper @ Cabin in the woods | A trapper who loves inventing traps and sometimes walks into them. | work
+w | Ranged | low | 3 | falconer @ Beast yard | A falconer who talks to her birds about her ideas. | talk
+w | Ranged | high | 1 | gunsmith @ Workshop | A brilliant gunsmith who changed how the whole world makes guns. | work
+w | Ranged | high | 2 | falconer @ Beast yard | A great falconer who builds herself wings by studying her birds. | leisure
+w | Ranged | high | 3 | trick archer @ Circus | A famous trick archer who shoots exploding arrows and needs brave volunteers. | work
+w | Magic | low | 1 | wizard @ Wizard’s tower | A wizard whose neighbours are used to the bangs from her tower. | work
+w | Magic | low | 2 | enchanter @ Workshop | An enchanter whose work is good, but never quite what people ordered. | work
+w | Magic | low | 3 | witch @ Swamp hut | A witch who enjoys throwing new things into her pot. | work
+w | Magic | high | 1 | golem maker @ Laboratory | A famous golem maker who wants to build a golem that can think. | work
+w | Magic | high | 2 | necromancer @ Graveyard | A great necromancer who sees death as a problem she can solve. | work
+w | Magic | high | 3 | wizard @ Wizard’s tower | A great wizard who does the magic that all the others forbid. | celebrate
+w | Spirit | low | 1 | ghost keeper @ Graveyard | A ghost keeper who asks the ghosts endless questions about being dead. | talk
+w | Spirit | low | 2 | curse breaker @ Town house | A curse breaker who is a little sad when a good curse is gone. | idle
+w | Spirit | low | 3 | shaman @ Sacred grove | A shaman who calls the spirits and then tries to measure them. | work
+w | Spirit | high | 1 | necromancer @ Graveyard | A famous necromancer who is kind to her dead and finds them very useful. | talk
+w | Spirit | high | 2 | curse breaker @ Town house | A great curse breaker who takes the cases that everyone else fears. | work
+w | Spirit | high | 3 | hermit @ Cave home | A famous hermit who experiments on her own mind in peace. | rest
+w | Leadership | low | 1 | mine foreman @ Mining town | A forewoman who gets her miners excited about her dangerous new ideas. | talk
+w | Leadership | low | 2 | farm overseer @ Farm | An overseer who turns a plain farm into a place for experiments. | work
+w | Leadership | low | 3 | ringmaster @ Circus | A ringmaster who is always asking the crowd for volunteers. | talk
+w | Leadership | high | 1 | architect @ Town house | A famous architect who builds houses that move and is very proud of them. | celebrate
+w | Leadership | high | 2 | hospital head @ House of healing | A brilliant hospital head who lets her doctors try what others forbid. | work
+w | Leadership | high | 3 | mine foreman @ Mining town | The head of the biggest mine, who runs it with her own machines. | work
+w | Negotiation | low | 1 | shopkeeper @ Shop | A shopkeeper who sells useful inventions and warns people about the side effects. | talk
+w | Negotiation | low | 2 | pawnbroker @ Shop | A pawnbroker who takes apart everything that people leave with her. | leisure
+w | Negotiation | low | 3 | barkeep @ Tavern | A barkeep who has to tell her guests which drinks are safe. | talk
+w | Negotiation | high | 1 | mine owner @ Mining town | A rich mine owner who mostly wants the rare metals for herself. | idle
+w | Negotiation | high | 2 | royal adviser @ Castle | A royal adviser who is happy that the crown pays for her research. | celebrate
+w | Negotiation | high | 3 | antique dealer @ Shop | A famous antique dealer who cannot stop herself from improving the antiques. | leisure
+w | Intimidation | low | 1 | mine foreman @ Mining town | A forewoman whose loud cackle makes the whole mine work faster. | celebrate
+w | Intimidation | low | 2 | detective @ Town house | A detective whose suspects confess because her methods scare them. | talk
+w | Intimidation | low | 3 | ringmaster @ Circus | A ringmaster who runs a circus of frightening and wonderful things. | celebrate
+w | Intimidation | high | 1 | beast tamer @ Beast yard | A great beast tamer who looks at wild beasts with hungry curiosity. | work
+w | Intimidation | high | 2 | cult leader @ Old ruins | A cult leader who only wanted helpers and now is worshipped. | idle
+w | Intimidation | high | 3 | mine foreman @ Mining town | A feared forewoman who gets angry when people are too careful. | angry
+w | Roguery | low | 1 | hypnotist @ Circus | A hypnotist who likes her work because people volunteer every night. | celebrate
+w | Roguery | low | 2 | stage magician @ Theatre | A stage magician who explains her tricks because she is so proud of them. | talk
+w | Roguery | low | 3 | rat catcher @ Harbour | A rat catcher who keeps the rats because she needs them for tests. | work
+w | Roguery | high | 1 | hypnotist @ Theatre | A great hypnotist who tried it on herself and found it fascinating. | work
+w | Roguery | high | 2 | stage magician @ Circus | A famous magician who amazes everyone with science and calls it magic. | work
+w | Roguery | high | 3 | treasure hunter @ Old ruins | A famous treasure hunter who likes the old traps more than the treasure. | work
+w | Lore | low | 1 | archaeologist @ Library | An archaeologist who searches old books for forgotten experiments to try again. | work
+w | Lore | low | 2 | detective @ Town house | A detective who loves clues and forgets that the people have feelings. | work
+w | Lore | low | 3 | relic dealer @ Shop | A relic dealer who likes the cursed relics best. | talk
+w | Lore | high | 1 | monster scholar @ Beast yard | A great monster scholar who finds even the ugliest monster beautiful. | work
+w | Lore | high | 2 | star watcher @ Wizard’s tower | A famous star watcher who is planning a way to reach the stars. | work
+w | Lore | high | 3 | explorer @ Ship | A famous explorer who touches and tastes everything new she finds. | walk
+w | Doctor | low | 1 | herbalist @ Swamp hut | A herbalist who is happy in a swamp full of poisonous plants. | walk
+w | Doctor | low | 2 | doctor @ House of healing | A good doctor who asks her patients to describe their pain in detail. | talk
+w | Doctor | low | 3 | apothecary @ Shop | An apothecary who gives free medicine to people who will test it. | talk
+w | Doctor | high | 1 | surgeon @ House of healing | A famous surgeon who wants to improve people, not just heal them. | work
+w | Doctor | high | 2 | apothecary @ Shop | A great apothecary who found a real cure by testing it on herself. | celebrate
+w | Doctor | high | 3 | herbalist @ Swamp hut | A master herbalist who knows every poison because she has tried them all. | work
+w | Alchemy | low | 1 | potion maker @ Laboratory | A potion maker who has her own small laboratory and wants nothing else. | work
+w | Alchemy | low | 2 | firework maker @ Laboratory | A firework maker who is glad that people finally cheer at her explosions. | celebrate
+w | Alchemy | low | 3 | perfume maker @ Laboratory | A perfume maker who cares more about strange smells than nice ones. | work
+w | Alchemy | high | 1 | alchemist @ Laboratory | A great alchemist who could make gold but finds other things more interesting. | work
+w | Alchemy | high | 2 | potion maker @ Laboratory | A famous potion maker who drinks every new potion herself before anyone else. | work
+w | Alchemy | high | 3 | witch @ Swamp hut | A feared witch who is really just a scientist with a big pot. | work
+w | Athletics | low | 1 | charcoal burner @ Cabin in the woods | A charcoal burner who has plenty of fuel for her own experiments. | work
+w | Athletics | low | 2 | masseur @ Hot spring | A masseuse who tries out new grips on guests who lie still. | work
+w | Athletics | low | 3 | builder @ Village | A builder who tries a new way of building with every house. | work
+w | Athletics | high | 1 | masseur @ Hot spring | A famous masseuse whose strange methods hurt a lot and really work. | work
+w | Athletics | high | 2 | acrobat @ Circus | A famous acrobat who has herself shot into the air by her own machines. | celebrate
+w | Athletics | high | 3 | mountain guide @ Mountain hut | A great mountain guide who climbs in storms to study the lightning. | walk
+w | Survival | low | 1 | frog catcher @ Swamp hut | A frog catcher who is excited about every new kind of frog. | celebrate
+w | Survival | low | 2 | swamp guide @ Swamp hut | A swamp guide who leads people past the dangers she would like to study. | walk
+w | Survival | low | 3 | monster hunter @ Village | A monster hunter who protects a village with strange homemade weapons. | attack
+w | Survival | high | 1 | dragon keeper @ Beast yard | A famous dragon keeper who uses dragon fire for her experiments. | work
+w | Survival | high | 2 | gem hunter @ Cave home | A great gem hunter who looks for stones that hold power. | work
+w | Survival | high | 3 | treasure hunter @ Old ruins | A great treasure hunter who seeks lost inventions instead of gold. | walk
+w | Nature | low | 1 | potion maker @ Laboratory | A potion maker who picks her own plants and guesses what they do. | work
+w | Nature | low | 2 | mushroom grower @ Cave home | A mushroom grower who likes the dark, the quiet and the glowing mushrooms. | idle
+w | Nature | low | 3 | fruit grower @ Farm | A fruit grower who crosses her trees to make fruit nobody knows. | work
+w | Nature | high | 1 | potion maker @ Laboratory | A great potion maker who wants to cure old age with plants. | talk
+w | Nature | high | 2 | rare flower breeder @ Garden cottage | A famous flower breeder who loves the flowers that bite. | work
+w | Nature | high | 3 | herbalist @ Swamp hut | A great herbalist who lives in the swamp because the best plants grow there. | work
+w | Animal Handling | low | 1 | snake charmer @ Market | A snake charmer who came for the poison and grew fond of the snakes. | work
+w | Animal Handling | low | 2 | cattle breeder @ Farm | A cattle breeder who tries out new feed to get bigger cows. | work
+w | Animal Handling | low | 3 | animal doctor @ Farm | An animal doctor who is gentler with animals than she is with people. | work
+w | Animal Handling | high | 1 | dragon keeper @ Beast yard | A great dragon keeper who treats her dragons as fellow scientists. | talk
+w | Animal Handling | high | 2 | griffin keeper @ Beast yard | A famous griffin keeper who wants to know how such an animal is possible. | work
+w | Animal Handling | high | 3 | horse breeder @ Ranch | A famous horse breeder who is trying to breed a horse with wings. | work
+w | Cooking | low | 1 | cheese maker @ Farm | A cheese maker who watches her cheeses go mouldy with great joy. | work
+w | Cooking | low | 2 | brewer @ Tavern | A brewer whose guests are happy to test everything she makes. | celebrate
+w | Cooking | low | 3 | frog catcher @ Swamp hut | A frog catcher who eats the frogs she has finished studying. | rest
+w | Cooking | high | 1 | sweet maker @ Shop | A famous sweet maker whose sweets do strange things to people. | work
+w | Cooking | high | 2 | brewer @ Temple | A great brewer who experiments in a temple and worries the calm priests. | work
+w | Cooking | high | 3 | cake maker @ Bakery | A famous cake maker who bakes like a scientist and measures everything. | work
+w | Mining | low | 1 | gem hunter @ Cave home | A gem hunter who gets so excited about crystals that she forgets to sell them. | celebrate
+w | Mining | low | 2 | archaeologist @ Old ruins | An archaeologist who digs all day and talks to her notes all evening. | talk
+w | Mining | low | 3 | miner @ Mining town | A miner who is always testing a new kind of explosive. | work
+w | Mining | high | 1 | tunnel builder @ Town house | A famous tunnel builder who says no mountain can stop her. | talk
+w | Mining | high | 2 | gem cutter @ Workshop | A master gem cutter who studies how light moves through stones. | work
+w | Mining | high | 3 | archaeologist @ Old ruins | A famous archaeologist who wants to wake whatever sleeps under the ruins. | work
+w | Smithing | low | 1 | furnace mage @ Workshop | A furnace mage who always makes the fire hotter than she should. | work
+w | Smithing | low | 2 | enchanter @ Wizard’s tower | An enchanter who tests her magic rings on her own fingers. | work
+w | Smithing | low | 3 | gunsmith @ Workshop | A gunsmith who repairs simple guns and secretly improves them. | work
+w | Smithing | high | 1 | inventor @ Laboratory | A great inventor who is finally taken seriously and enjoys it very much. | celebrate
+w | Smithing | high | 2 | gunsmith @ Workshop | A famous gunsmith who cares about the science, not about the wars. | work
+w | Smithing | high | 3 | enchanter @ Wizard’s tower | A great enchanter who wants to give metal a mind of its own. | work
+w | Crafting | low | 1 | glassblower @ Workshop | A glassblower who breaks a lot of glass and learns from it. | work
+w | Crafting | low | 2 | candle maker @ Workshop | A candle maker who tries to make a candle that never burns out. | work
+w | Crafting | low | 3 | kettle maker @ Workshop | A kettle maker whose kettles boil fast and sometimes explode. | work
+w | Crafting | high | 1 | inventor @ Laboratory | A famous inventor who has too many ideas and too little sleep. | rest
+w | Crafting | high | 2 | golem maker @ Wizard’s tower | A great golem maker who is less lonely with her golems around. | talk
+w | Crafting | high | 3 | toymaker @ Workshop | A world-famous toymaker who has as much fun with her toys as anyone. | leisure
+w | Tailoring | low | 1 | flying carpet weaver @ Shop | A carpet weaver who tests her flying carpets herself and often falls off. | work
+w | Tailoring | low | 2 | hat maker @ Shop | A hat maker who studies the heads of her customers with great interest. | talk
+w | Tailoring | low | 3 | weaver @ Workshop | A weaver who built her own loom and keeps making it faster. | work
+w | Tailoring | high | 1 | flying carpet weaver @ Shop | A great carpet weaver who only cares about how fast a carpet can fly. | work
+w | Tailoring | high | 2 | hat maker @ Shop | A famous hat maker whose mad hats are loved by the rich. | celebrate
+w | Tailoring | high | 3 | flag and sail maker @ Harbour | A famous sail maker who wants to make ships fly with her sails. | work
+w | Artistry | low | 1 | tattooist @ Art studio | A tattooist who is always asking people if she may try something new. | talk
+w | Artistry | low | 2 | juggler @ Circus | A juggler who throws bottles that explode when she drops them. | work
+w | Artistry | low | 3 | painter @ Art studio | A painter who mixes her own colours and cares little about the pictures. | work
+w | Artistry | high | 1 | cake maker @ Bakery | A famous cake maker who builds huge cakes that people thought were impossible. | celebrate
+w | Artistry | high | 2 | instrument maker @ Workshop | A great instrument maker who studies what sounds do to people. | work
+w | Artistry | high | 3 | tattooist @ Art studio | A famous tattooist who makes tattoos that move and calls people her best material. | work
