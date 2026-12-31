@@ -23,7 +23,7 @@ if __name__ == '__main__':
     print(len(done), 'sets', round(sum(f.stat().st_size for f in P.glob('*.json'))/1e6), 'MB')
 G = {}
 for p, d in V.voices.DOC.items(): G.setdefault(d['family'], []).append([texts.who(p), d['who'], *[(lambda s: [s, bulk.say((p, g)), [[[t, x] if x else [t] for t, x in write_[k]] for k in V.KINDS]] if s in done else None)(bulk.slug((p, g))) if (write_ := bulk.S.get((p, g))) else None for g in ('man', 'woman')]])
-TAB = dict(pack={s: n for n, L in PACK.items() for s in L if s in done}, id='all', name='Hear everybody', kind='hear', lead=f'{len(done)} of the 383 voices, 50 clips each. Pick a person and press a line, or Play all. Without a person: everybody says the same kind of thing, to compare the voices.', noises=list(V.KINDS), across=ACROSS, groups=list(G.items()))
+TAB = dict(pack={s: n for n, L in PACK.items() for s in L if s in done}, id='all', name='Hear everybody', kind='hear', lead=f'{len(done)} of the 377 voices, 50 clips each. Pick a person and press a line, or Play all. Without a person: everybody says the same kind of thing, to compare the voices.', noises=list(V.KINDS), across=ACROSS, groups=list(G.items()))
 JS = r"""
 const HE={w:'',n:'Hello',c:{}};let AC,HS,HT;
 const hload=async f=>{if(!HE.c[f]){const u=HE.p[f]||f;HE.r=HE.r||{};if(!HE.r[u]){const r=await fetch('h/'+u+'.json');if(!r.ok)throw 0;HE.r[u]=await r.json()}const j=HE.r[u][f],b=Uint8Array.from(atob(j.a),c=>c.charCodeAt(0));AC=AC||new AudioContext();HE.c[f]={b:await AC.decodeAudioData(b.buffer),o:j.o}}return HE.c[f]};

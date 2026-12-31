@@ -40,3 +40,12 @@ Round 1:
 Measured: every popup fits (898 of 1,080 at most, Straight with 43 people), nothing cut. Haiku: no sign hides a face or a name; the "not built" card's words were pale (darkened) and one label wrapped (shortened).
 
 Round 2 (point 4121), waiting for the designer: no headings over the two columns, no "Gets on with", nothing about converted captives, no split by workplace, "Morale" alone; one carving for all traits (the dialog's leaves stand in until it is drawn). New: an attribute (what a point gives, the skills, the best twelve), a skill (attribute, buildings, who has it), a person (the whole splash and the facts of the Roster's right card). Everything in a popup opens the next, with Back. The core document is the page's first button.
+
+Round 3 (points 4124, 4128), waiting for the designer:
+
+- **Accepted:** the list of popups and the mock's trait and attribute popups; no popup for envoys, faction leaders, lands, places, weather, seasons.
+- **A person's popup is the unit page itself** (E-0732's code, packed for all 48 people by `mock/unitpage.py`), 1800 px wide over the darkened paper, without the list of what makes the Morale, the round buttons and the row of faces; one button "Open page". A press on an attribute, a skill or a trait opens it in its place, with Back. The lists now use that page's facts, so both agree. With the Morale list gone, 250 to 519 px of the right column stay empty.
+- **A skill shows every building that works with it;** `build.py` checks all jobs of `ledger.json`. Nine were missing: the needs' buildings, the Inn, the Captive Market.
+- **The eleven carvings are drawn** (`carvings/`, two sheets on Codex, 53 and 75 s, the merc's laurel attached): all recognised by Haiku at 50 px, no join seen. Two pairs shared a colour and looked alike: Faction is teal now, Decoration rose. Haiku can't guess "Attribute" from an ox and a fox. The page shows them side by side under "The carvings".
+- Checked: `look.mjs` (150 popups) and `lookunit.mjs` (48 people, every click): nothing cut, nothing missing, no errors.
+

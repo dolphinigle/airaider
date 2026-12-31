@@ -189,3 +189,7 @@ if __name__ == '__main__':
     if c[0] == 'plan': print('kept', init()); print(collections.Counter(x['state'] for x in ST['sets'].values()), sum(1 for s in W for c in clips(s) if not (O/s/f'{c}.wav').exists()), 'clips to record')
     if c[0] == 'run': run(int(c[1]) if c[1:] else None)
     if c[0] == 'report': report()
+    if c[0] == 'redo':   # bulk.py redo SET ...: the voice is wrong (other sex): old takes aside, out of the game's folder, first in the next run
+        import shutil; from pathlib import Path; A = Path('/mnt/work/airaider/assets/v6/voices'); I = json.loads((A/'index.json').read_text()); w = O.parent/'voices-wrong-sex'; w.mkdir(exist_ok=True)
+        for s in c[1:]: (O/s).rename(w/f'{s}-{int(time.time())}'); (O/s).mkdir(); ST['sets'][s] = dict(say=ST['sets'][s]['say'], heard=False, state='new', first=True); I.pop(s, None); shutil.rmtree(A/s, ignore_errors=True)
+        (A/'index.json').write_text(json.dumps(I, ensure_ascii=False, indent=1)+'\n'); save(); print('again:', c[1:])

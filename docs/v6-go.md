@@ -7,7 +7,7 @@
 **Rewrite these lines whenever they change; they are the first thing the next session reads.**
 
 - **Next task: 2.1** ([v6-work.md](design/v6-work.md) section 2). Nothing is built yet; `v6/` holds only pictures, sounds and music.
-- **PAUSED by the designer (31 December 2026, point 4086): how a captive becomes a merc or a thrall is settled now (point 4099). Build nothing until they say go again;** then all begins at 2.1. The code of the first try was thrown away.
+- **PAUSED by the designer (31 December 2026, point 4086): how a captive becomes a merc or a thrall is settled now (point 4099). Build nothing until the popups are done (v6-todo A10, point 4126) and they say go again;** then all begins at 2.1. The code of the first try was thrown away.
 - In work: nothing.
 - Shown to the designer and accepted: nothing yet.
 
