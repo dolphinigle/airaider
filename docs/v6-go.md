@@ -7,7 +7,7 @@
 **Rewrite these lines whenever they change; they are the first thing the next session reads.**
 
 - **Next task: 2.1** ([v6-work.md](design/v6-work.md) section 2). Nothing is built yet; `v6/` holds only pictures, sounds and music.
-- In work: nothing.
+- In work: **step 2 (the core), folder 3, since 31 December 2026**; one session's, by v6-work.md section 8. Now 2.1.
 - Shown to the designer and accepted: nothing yet.
 
 ## 1. Begin

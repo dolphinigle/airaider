@@ -21,7 +21,7 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 
 | | Task | Read | Done when |
 |---|---|---|---|
-| 2.1 | **The empty house:** the projects of v6-build section 2, one command that builds and checks everything, warnings as errors, the forbidden names, module borders | build 2, foundations 8 | a deliberate wrong use of each kind (Godot in the rules, a ring, a decimal, a clock) fails the build |
+| 2.1 *(in work, folder 3)* | **The empty house:** the projects of v6-build section 2, one command that builds and checks everything, warnings as errors, the forbidden names, module borders | build 2, foundations 8 | a deliberate wrong use of each kind (Godot in the rules, a ring, a decimal, a clock) fails the build |
 | 2.2 | **Core, the state:** numbers and rounding, ids, dice, `Part`, `Table`, `Pen`, `Change`, facts and steps, commands with check and doing, `If`, `Derived`, `Index` | foundations 2; the sketch in E-0750 | the sketch's twenty awkward rules pass again, written anew; **`Unseen` and the test dice, which are newer than the sketch, are tried here** |
 | 2.3 | **Core, the languages:** bonus, effect, condition (`Told`, `AnyOf`, `Not`), cost, line | foundations 4; content 3 | the example rows of v6-content.md part 3 are read and carried out with made-up words |
 | 2.4 | **Saving and playing again:** save any state, load it, replay a seed with its commands | build 9 | saved, loaded, replayed: the same state, byte for byte |
