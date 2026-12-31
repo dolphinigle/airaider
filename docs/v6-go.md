@@ -6,8 +6,8 @@
 
 **Rewrite these lines whenever they change; they are the first thing the next session reads.**
 
-- **2.0, planning again, is done (folder 1, 1 January 2027):** every feature settled after the plan has its place and its task ([v6-work.md](design/v6-work.md) section 1a); a fresh reader's 40 findings are mended. **What is missing is only the designer's "go".**
-- **Next: 2.1** (section 2). Nothing is built yet; `v6/` holds only pictures, sounds and music. The code of the first try was thrown away.
+- **The designer said go on 1 January 2027 (4243).** It holds for the whole plan: go on from the first task that is not done, ask nothing back.
+- **In work: 2.1, folder 1.** `v6/` holds only pictures, sounds and music so far. Folder 1 gives folders 3 and 5 their first tasks as soon as 2.1 stands (the designer, 4243: "remember you can ask /3/ and /5/ to assist you").
 - **Who (point 4146, the last word; not 4141 to 4145): folder 1 is the main implementor** and leads the building. **Folders 3 and 5 help it once the designer has said go,** with the tasks folder 1 gives them.
 - Shown to the designer and accepted: nothing yet.
 

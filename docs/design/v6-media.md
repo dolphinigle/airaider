@@ -301,7 +301,7 @@ If *seen* and *kept* alone go over the limit, small copies take the place of ful
 
 **The sums on the weakest computer:** far 130 + 170 + 290 + 45 = 635 MB. Close, everything at its worst: 635 + 189 + 57 + 382 + 14 = 1,277 MB, just under the limit. On a quest the fort keeps its land, pieces and small copies: 635 + 300 = 935 MB, so coming home needs no loading.
 
-*Where the numbers come from:* 55 buildings from `rooms.json`, each at most once (a Dormitory has several places and one picture). 72 people: a manpower limit of 36 (D-1161), a thrall counting half. A place shows its upper or its underground picture. 30 rooms: 1920 × 1080 at 444 pixels a room. A walk: at most 12 rooms, three in the squad, three enemies a fight ([Fight.md](v6-modules/Fight.md)).
+*Where the numbers come from:* 55 buildings from `rooms.json`, each at most once (a Dormitory has several places and one picture). 72 people: about what the full fort has (63; 40 manpower, 42 on Easy, a thrall counting half). With 42 manpower in thralls only it would be 84, 64 MB more than the 382: then small copies take the place of the smallest on the screen, as above. A place shows its upper or its underground picture. 30 rooms: 1920 × 1080 at 444 pixels a room. A walk: at most 12 rooms, three in the squad, three enemies a fight ([Fight.md](v6-modules/Fight.md)).
 
 ### How the loader works
 

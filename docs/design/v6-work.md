@@ -1,6 +1,6 @@
 # The work: v6 in tasks
 
-**What is done in which order, by whom at the same time, and how each task proves that it is finished.** Item 7 of [v6-build.md](v6-build.md) section 14; it cuts that page's seven steps (section 12) into tasks one session can finish. *All of it is Claude's.* **No task begins before the designer says go** (D-1103 point 3856); 2.0, planning again (4133), is done (section 1a). Step 1 is the plan itself.
+**What is done in which order, by whom at the same time, and how each task proves that it is finished.** Item 7 of [v6-build.md](v6-build.md) section 14; it cuts that page's seven steps (section 12) into tasks one session can finish. *All of it is Claude's.* **The designer said go on 1 January 2027** (4243); 2.0, planning again (4133), is done (section 1a). Step 1 is the plan itself.
 
 ## 1. How a session works on a task
 
@@ -46,7 +46,7 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 
 | | Task | Read | Done when |
 |---|---|---|---|
-| 2.1 | **The empty house:** the projects of v6-build section 2, one command that builds and checks everything, warnings as errors, the forbidden names, module borders | build 2, foundations 8 | a deliberate wrong use of each kind (Godot in the rules, a ring, a decimal, a clock) fails the build |
+| 2.1 | *In work, folder 1.* **The empty house:** the projects of v6-build section 2, one command that builds and checks everything, warnings as errors, the forbidden names, module borders | build 2, foundations 8 | a deliberate wrong use of each kind (Godot in the rules, a ring, a decimal, a clock) fails the build |
 | 2.2 | **Core, the state:** numbers and rounding, ids, dice, `Part`, `Table`, `Pen`, `Change`, facts and steps, commands with check and doing, `If`, `Derived`, `Index` | foundations 2; the sketch in E-0750 | the sketch's twenty awkward rules pass again, written anew; **`Unseen` and the test dice, which are newer than the sketch, are tried here** |
 | 2.3 | **Core, the languages:** bonus, effect, condition (`Told`, `AnyOf`, `Not`), cost, line | foundations 4; content 3 | the example rows of v6-content.md part 3 are read and carried out with made-up words |
 | 2.4 | **Saving and playing again:** save any state, load it, replay a seed with its commands | build 9 | saved, loaded, replayed: the same state, byte for byte |
@@ -143,8 +143,9 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 | 6.11 | **Screens:** the Mail Room, a merc retires or comes back in the paper, the epilogue's sheet, Retire on a unit's page, "They're back!"; the envelope, letter paper and stamp drawn on Codex first (4216) | after 6.8 | beside `mail-room-2-letters`, `paper-8`, `paper-9`, `epilogue-1`, `-2`; with 100 retired |
 | 6.12 | **Popups III:** a faction, a condition on a quest, an epithet | after 6.9 | as 3.20 |
 | S4 | The AI's events, comments, epithets, tiers, epilogues and returns | | as S3; samples of the letters to the designer |
+| 6.13 | **Balance, once, before the designer first plays the whole game** (4243; v6-todo C25)**:** what v6 changed, with what the table doesn't know yet: the 4-week winter, the Holiday Room, the Mail Room's price, what recovering costs, and the older faults ([balancer-todo.md](../balancer-todo.md)). **Every number is derived by [balance.md](balance.md), none invented:** also the sizes no source gives ([Quests](v6-modules/Quests.md) rule 7, [Events](v6-modules/Events.md) part 12, 2 and 3; Records' "enough food") | [balance.md](balance.md)'s own proofs |
 
-**Then the designer plays.**
+**Then the designer plays,** on the other PC, by the starter of 2.10.
 
 ## 7. Step 7: beginning and finishing
 
@@ -155,7 +156,7 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 | 7.3 | **Options** (orientations, men or women in the pictures, the AI's switches, the rooms' shading: C27, C48), saves, credits, the help of an error report | an error made on purpose is played again from its report |
 | 7.4 | **Drawing and voices** (S5: part 7, D, E, F): Character whole, AI credit | a look drawn, kept, thrown away, saved; a voice too |
 | 7.5 | **Weather, seasons, night, ships and birds (C21); decorations on the screen, Decorate and a decoration's popup (C41); animations (C12)** | beside their notes; no lag |
-| 7.6 | **Balance** (v6-todo C25), with what the table doesn't know yet: the Holiday Room, the Mail Room's price, what recovering costs, and the older faults ([balancer-todo.md](../balancer-todo.md)) | [balance.md](balance.md)'s own proofs |
+| 7.6 | **Balance after play:** what the designer finds when they play; the pass itself is 6.13 (4243) | [balance.md](balance.md)'s own proofs |
 | 7.7 | **All content in:** what was still growing (converters run once more), every finished picture in its pack (C28), last words of the screens; `docs/v6-add-content.md` read once whole by somebody new | the check is green, no yellow without a reason |
 | 7.8 | **Older saves open; packs as Steam wants them** | a save of an older build; one changed picture sends under 5 MB |
 | 7.9 | **Steam** (S6: part 7, G; C31, C32)**:** account, sign-in, payment, page, trailer, demo, the questions on AI and age, terms and privacy policy | a real purchase of our own; the game starts from Steam on Windows and on Linux |
