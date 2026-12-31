@@ -28,7 +28,13 @@
    - **the big disasters** that take half or 90% of a need's or a building's goods (4131);
    - **ten small things from v5** (4149, 4151): [v6-rules.md](v6-rules.md), last group; each already stands at its screen in v6-screens.md, but not in a task: 3.12 (saves), 3.15, 3.16, 3.17, 5.9, 5.10;
    - **memories** ([memories.md](memories.md), 4166): the list and the lines in Records (6.7), the page on Character (step 7), the tie told by Relations before a leaver's pairs go;
-   - **voices of the envoys, cries of the enemies, grunts at the curios** (4101, 4120, 4123).
+   - **voices of the envoys, cries of the enemies, grunts at the curios** (4101, 4120, 4123);
+   - **the Holiday Room** ([holiday-room.md](holiday-room.md), 4154 to 4167, 4195, 4230): places, needs, no levels, tier 6 for everybody idle, its screen;
+   - **the Mail Room and retiring** ([mail-room.md](mail-room.md), 4156 to 4176, 4190): retire, rehire, cut contact, pairs kept, the mood; one a week each way (4215, 4228); both buildings stand behind the Inn, with a goal each (4161), and need prices on paper;
+   - **the epilogue and the paper on that day** ([epilogue.md](epilogue.md) "The paper on that day" and "For the builder"; concept-art.md "A merc retires, and comes back"; 4214 to 4228): it takes the week's event slot and stands beside a MUST, so Events, Records and Views change; the envelope, letter paper and stamp frame are drawn by the builder;
+   - **cards or rows in every list of people,** one card in the code with a paper for each kind (concept-art.md "Cards or rows", 4173 to 4186);
+   - **the new names** (4210): Units step 16 has the rule.
+   *This list may miss what other folders settled: item 1 is still every point from 4075 on.*
 2. **Take each through the whole plan:** rule, module page, [all-words.md](v6-modules/all-words.md), content table, screen, pictures and sounds, AI, balance. Mend what is missing or still says the old thing.
 3. **Give each a task:** a row of its own or a line in one that is there, with its proof. Then look at the order, at what can go side by side (section 8) and at tasks grown too big.
 4. **Clear out what is old:** rows, notes and boards that still wait for finished work.
