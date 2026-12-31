@@ -145,17 +145,17 @@ A **room** has its room of the place and one of: a **fight** (its foes, HP facto
 
 | Table | Fields | Today |
 |---|---|---|
-| Places, 360 | name, enemy, land, 12 rooms, 13 curios | E-0676 `final/<place>.json`; land on the map and point: [world-map.json](../world-map.json) |
-| The map | 9 kingdoms, 44 lands (land kind, city or not, bonus), 360 places (country, land or none, point, outline). It stands here since rule 7 asks in which land or country a place lies; Factions, Events and NewGame read it | [world-map.json](../world-map.json) |
+| Places, 360 | enemy, kind of place, country, land, 12 rooms, 13 curios, what is heard there | `quests/places.jsonl`; all their words but name and short text are taken from the disk when asked for (`QuestWords` in `packages/content`) |
+| The map | 9 kingdoms, 44 lands (land kind, city or not, bonus), 360 places (country, land or none, point, outline). It stands here since rule 7 asks in which land or country a place lies; Factions, Events and NewGame read it | `quests/countries.json`, `lands.json`, `land-kinds.json`; points and outlines from [world-map.json](../world-map.json) |
 | Rooms | name, what it is, floor, cover (outdoors, indoors, half covered), what may happen there: 10 a fight or a curio, 2 a fight or the boss | the same |
-| Curios | name, thing, person or animal, 2 or 3 skills with what somebody does and in which pose, one thing it holds, in which rooms, how it looks after | the same |
-| Lands, 10 | which weathers they may have | v5 `data/locations.json` `types`; its ten types are v6's ten lands |
-| Difficulties, 4 | mult, fights, checks, hazard size, pack, gold share, length, stars of foe mods | `P.quest`, `P.foes`, `P.loot.questGold` |
-| Mixes, 7 | name, difficulties, what opens it | v5 `quest/board.ts:48` |
+| Curios | name, thing, person or animal, 2 or 3 skills with what somebody does and in which pose, one thing it holds, in which rooms, how it looks after | the same. **A curio with a person has a second one of the other sex** (721), with a picture and words of their own, the same skills and sounds |
+| Kinds of place, 10 | which weathers they may have | `quests/place-kinds.json`; 13 weathers in `quests/weathers.json` |
+| Difficulties, 4 | mult, fights, checks, hazard size, pack, gold share, length, stars of foe mods | the four themselves `fight/difficulties.json`; their numbers `P.quest`, `P.foes`, `P.loot.questGold` |
+| Mixes, 7 | name, difficulties, what opens it | `quests/mixes.json` |
 | Hazards, 6 | rule 27, as effects | |
-| Quest conditions, 7 | name, of what, what each changes, one line of text, badge, banner | rule 7. Badges: E-0670 `where.json`, all seven; how it looks on the screen: Blood Moon and Dread Fog ([concept-art.md](../concept-art.md) "The mid-quest screen"), and the badge on a card in `screens/quest-4-complications.jpg` |
-| Quest texts | place, who asks, text | E-0683 `quest-texts.jsonl`, 7,740 |
-| Envoys' first words; what a merc answers | place, faction, line; archetype, line with its expression | E-0725 `lines.json`; E-0684 `final/`, expressions E-0754 `final/` |
+| Quest conditions, 7 | name, of what, what each changes, one line of text, badge, banner | `quests/conditions.json`; the line is made from the numbers of rule 7 *(Claude's)*. Badges: E-0670 `where.json`, all seven; how it looks on the screen: Blood Moon and Dread Fog ([concept-art.md](../concept-art.md) "The mid-quest screen"), and the badge on a card in `screens/quest-4-complications.jpg` |
+| Notices | place, who asks, text: four from ordinary people, two from each faction but the enemy itself | `big/en/quests/notices/`, 7,740; who asks: `askers.json`, 3,823 |
+| Envoys' first words; what a merc answers | place, faction, line; archetype, line with its expression | `big/en/quests/openings/`, one for each notice, 6,300, with its expression; E-0684 `final/`, expressions E-0754 `final/` |
 | Wound stars and their fees | | Units; `roster/injury.ts` |
 
 **The 13 things a curio may hold,** each once a place: gold, goods, relic *(the files say "material")*, item, chest, recruit, captive; heals the squad, next fight easier; everybody hurt, next fight harder, one wound, the quest ends.
