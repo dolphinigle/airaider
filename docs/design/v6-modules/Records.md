@@ -213,7 +213,8 @@ None of them is a home step.
 
 | v5 | v6 | |
 |---|---|---|
-| Chronicle, memorial, memories, relations as screens | None. The year's page is the chronicle | 3462, 3464 |
+| Chronicle, memorial, relations as screens | None. The year's page is the chronicle | 3462, 3464 |
+| Memories: a plain list | A page of Character: [memories.md](../memories.md) | 4149 to 4166 |
 | The report lists everything in lines | Pictures; only what the paper doesn't tell | 2130 to 2167 |
 | A short strip of hints | 54 goals | 2566 |
 | No achievements | 106, hidden until the first | 3723, 3729 |
