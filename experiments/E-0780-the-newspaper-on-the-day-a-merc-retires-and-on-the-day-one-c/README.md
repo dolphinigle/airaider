@@ -26,4 +26,6 @@ No drawing. `nice python3 mock/build.py [code]` -> `raw/play/`: the accepted pap
 
 **Round 3, waits for the designer** (4219; version `1798735647-5379`): Dagg at home in the retirement picture too; pressing the letter opens the epilogue: the letter (E-0778's accepted sample, its ranch made a farm), then the Memories page of E-0775 on an invented life of 71 weeks, 23 memories, 11 of them Uncommon or rarer. `look.cjs` presses through it (`raw/look/ep-*.jpg`): nothing cut, every picture there. Haiku: letter clear 6, pretty 7; memories 8 and 6 (painted portraits beside flat icons, as on the accepted page).
 
-**Next:** `prompts/letter.txt` on Codex from 6 January (E-0779 RESUME.md, 4b).
+**Painted, waits for the designer** (4227; version `1798736447-e01e`, tab Painted). Four on Codex, 77 to 116 s each, one by one in `draw.sh`, prompts in `prompts/`: `retire` (the envelope's design), `letter`, `memories` (with the merc's card), `return`. Attached each time: the layout (`raw/look/`), the figure (`raw/ref/dagg.png`), the Mail Room's letters; for `memories` the painted letter, the Memories page and the painted Roster cards. `join.py` lays the paper's constant parts back over the two papers. Haiku: every word and number as in the layout, Dagg himself in all of them; clear 8 to 9, pretty 8. The week's Codex limit still said 99% used afterwards.
+
+**Next:** accepted, they go into `docs/img/concept-art/screens/` and concept-art.md; the envelope and letter paper for the game are drawn as parts of their own (4191).

@@ -5,6 +5,8 @@ import numpy as np
 from PIL import Image, ImageFilter
 os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); X = lambda n: glob.glob(f'../E-{n}-*')[0] + '/'; O = 'raw/play/'
 shutil.copy('mock/index.html', O + 'index.html')
+for k, f in dict(retire='retire-j', letter='letter', memories='memories', **{'return': 'return-j'}).items():
+    if os.path.exists(f'raw/pics/{f}.png'): Image.open(f'raw/pics/{f}.png').convert('RGB').save(O + f'painted-{k}.webp', quality=92)
 if 'code' in sys.argv: sys.exit()
 for f in ('mw.woff2', 'mwi.woff2'): shutil.copy(X('0777') + 'raw/play/' + f, O + f)
 def paper(src, L, T, R, B):
@@ -42,3 +44,6 @@ t = open(X('0776') + 'raw/play/room-splash.js').read()
 for i, n in ((9, 'dagg'), (23, 'thessa'), (22, 'zhibiao')):
     im = Image.open(io.BytesIO(base64.b64decode(re.search(rf'"s{i}":\s*"data:[^,]+,([^"]+)"', t)[1]))).convert('RGB'); w, h = im.size; print(n, w, h); im.crop((int(w * .12), 0, int(w * .88), int(w * .76 * .72))).resize((480, 346), Image.LANCZOS).save(O + f'p-{n}.webp', quality=90)
 f = Image.open(O + 'farm.webp').convert('RGBA'); p = Image.open(O + 'dagg-home.webp'); W0, H0, z, gx, gy, cm = P['dagg-home']; k = f.height * .7 / 190 / z; q = p.resize((round(W0 * k), round(H0 * k)), Image.LANCZOS); f.alpha_composite(q, (round(f.width / 2 - gx * q.width), round(f.height * .955 - gy * q.height))); f.convert('RGB').crop((250, 0, 1150, 700)).resize((600, 467), Image.LANCZOS).save(O + 'ev-retired.webp', quality=90)
+
+for k in 'ws-merc-uncommon ra-orc ra-man at-str at-dex at-int at-cha at-con tr-official tr-temperate tr-reckless sk-leadership sk-melee sk-negotiation sk-nature sk-athletics'.split():
+    im = Image.open(io.BytesIO(base64.b64decode(re.search(rf'"{k}":\s*"data:[^,]+,([^"]+)"', s)[1]))); im.save(O + f'c-{k}.webp', quality=92); print(k, im.size, end=' ')
