@@ -83,7 +83,7 @@ tr.on{background:var(--mercbg)}td.col,th.col{font-weight:700;color:var(--ink)}tr
 <p>Both start full, shrink by the same step each week, and end together.</p>
 <div class="two">
 <div><h3>Half the work</h3><ul><li>50% of their work points (WP) are lost at first, before traits.</li><li>So it counts wherever WP count.</li><li>It does not count in fights and skill checks.</li><li>On their page: “Newly converted: works at 63%, 9 weeks left”.</li></ul></div>
-<div><h3>A bad mood</h3><ul><li>−50% of the Morale or Terror their own level needs, before traits.</li><li>That is −6 at level 5, −23 at level 11, −86 at level 21.</li><li>It can bring a new thrall down to 0 Terror. They then work at level 1 until it wears off.</li><li>For a merc it is called “Taken prisoner”, for a thrall “Lost their freedom”.</li></ul></div>
+<div><h3>A bad mood</h3><ul><li>−50% of the Morale or Terror their own level needs, before traits.</li><li>That is −6 at level 5, −23 at level 11, −86 at level 21.</li><li>It can bring a new thrall down to 0 Terror. They then work at level 1 until it wears off.</li><li>For a merc it is called “Taken prisoner”, for a thrall “Recently converted”.</li></ul></div>
 </div></div></div></section>
 
 <section class="band" id="goals"><div class="in"><h2>All goals about captives and thralls</h2>
@@ -99,7 +99,7 @@ tr.on{background:var(--mercbg)}td.col,th.col{font-weight:700;color:var(--ink)}tr
 
 <section class="band" id="ask"><div class="in"><h2>Still mine: fine, or change?</h2>
 <div class="ask">
-<div><h3>1. The goal names</h3><p><b>Changing sides</b> and <b>One of us</b> for mercs, <b>Introduction to thralls</b> and <b>A new master</b> for thralls.</p></div>
+<div><h3>1. The goal names</h3><p><b>Changing sides</b> and <b>One of us</b> for mercs, <b>Introduction to thralls</b> and <b>Thrall recovery</b> for thralls.</p></div>
 <div><h3>2. Count to Ten: 20 weeks or less</h3><p>A 5★ now needs 16 weeks even with the best trainer, so 10 would only work with the right traits.</p></div>
 </div></div></section>
 <script>
@@ -112,8 +112,8 @@ merc:[['How long it takes','the weeks',[['Stubborn','Fickle',50,'holds on to the
 ['How much work is lost','the 50% lost',[['Lazy','Diligent',50,'was never going to hurry','cannot leave a job undone'],['Deceitful','Honest',25,'only looks busy','said they would work, so they do'],['Reckless','Patient',25,'breaks things','learns the work step by step']]],
 ['How much Morale is lost','the −50%',[['Wrathful','Calm',50,'is furious about it','takes it as it comes'],['Craven','Brave',25,'afraid of everybody here','is not afraid of a new start'],['Cruel','Kind',25,'never forgives','forgives']]]],
 thrall:[['How long it takes','the weeks',[['Stubborn','Fickle',50,'will not give in','gives in, for today'],['Proud','Humble',50,'was somebody before this','never thought much of themselves'],['Zealous','Cynical',25,'waits to be rescued','expected nothing better']]],
-['How much work is lost','the 50% lost',[['Lazy','Diligent',50,'now has a good reason','cannot leave a job undone'],['Deceitful','Honest',25,'only looks busy','does not know how to pretend'],['Reckless','Patient',25,'breaks tools and rules','learns the work step by step']]],
-['How much Terror is lost','the −50%',[['Brave','Craven',50,'refuses to be afraid','is afraid already'],['Wrathful','Calm',25,'too angry to be afraid','does not fight it'],['Cruel','Kind',25,'knows all these tricks','gives in so nobody else gets hurt']]]]};
+['How much work is lost','the 50% lost',[['Lazy','Diligent',50,'no hurry here either','cannot leave a job undone'],['Deceitful','Honest',25,'only looks busy','does not know how to pretend'],['Reckless','Patient',25,'breaks tools and rules','learns the work step by step']]],
+['How much Terror is lost','the −50%',[['Brave','Craven',50,'refuses to be afraid','is careful anyway'],['Wrathful','Calm',25,'too angry to be afraid','does not fight it'],['Cruel','Kind',25,'is hard to impress','gets along with everybody']]]]};
 let way='merc',T=WAY.merc;
 const mul=k=>T[k][2].reduce((a,[p,q,n])=>a*(on.has(p)?1+n/100:on.has(q)?1-n/100:1),1);
 $('tables').innerHTML=`<table><thead><tr><th class="name">Level</th><th>Work</th>${SW.map((_,h)=>`<th>${1+(h>>1)}${h%2?'½':''}★</th>`).join('')}</tr></thead><tbody>${WP.map((w,k)=>`<tr data-i="${k}"><td class="name">${k+1}</td><td>${w}</td>${SW.map((_,h)=>`<td>${base(k,h)}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
@@ -139,7 +139,7 @@ goals('g1',[
 ['One of us (hard)','After “Changing sides”. Any order.','Mercs who were your captives need time to get over their captivity and make new friends. Until then they are unhappy and do only half their usual work. A more skilled trainer makes this time shorter; rare captives need longer.',[['Have a converted merc who has fully recovered'],['Convert a captive to a merc who needs 4 weeks or less to recover','You see the weeks before you start.']],'New.']]);
 goals('g2',[
 ['Introduction to thralls','After “The first captive”. Appears when you take in your first captive. In order.','Thralls are completely optional: you can play the whole game with only mercs. A thrall takes half the manpower of a merc, gets no wage and uses fewer goods, but needs Thrallmasters to be kept under control.',[['Build the Thrall Exercise Yard'],['Assign a merc to convert a captive to a thrall','Choose a trainer with Intimidation in the Thrall Exercise Yard.'],['Wait a week for the conversion to complete']],'Changed, was “The first thrall”.'],
-['A new master (hard)','After “Introduction to thralls”. Any order.','New thralls still dream of freedom, and need time to learn who their master is. Until then they fear you less and do only half their usual work. A more skilled trainer makes this time shorter; rare captives need longer.',[['Have a thrall who has fully recovered'],['Convert a captive to a thrall who needs 4 weeks or less to recover','You see the weeks before you start.'],['Convert a thrall back into a captive','Use “Back to the pens” on the thrall’s page. It needs a free pen.']],'New.']]);
+['Thrall recovery (hard)','After “Introduction to thralls”. Any order.','Newly converted thralls need time to adjust. Until then they have less Terror and do only half their usual work. A more skilled trainer makes this time shorter; rare captives need longer.',[['Have a thrall who has fully recovered'],['Convert a captive to a thrall who needs 4 weeks or less to recover','You see the weeks before you start.'],['Convert a thrall back into a captive','Use “Back to the pens” on the thrall’s page. It needs a free pen.']],'New.']]);
 goals('g3',[
 ['Under control','After “Introduction to thralls”. Appears when you have your first thrall.','Every thrall has Defiance, which grows with their level. If it is higher than your Control, Terror falls.',[['Build any Control building','Build the Torture Room, Whipping Yard or Guard Post.'],['Assign a worker to a Control building']]],
 ['More Control','After “Under control”. Any order.','More thralls mean more Defiance, so you need more Control.',[['Buy a toggle for a Control building'],['Build a second Control building'],['Assign a worker to the second Control building']]],

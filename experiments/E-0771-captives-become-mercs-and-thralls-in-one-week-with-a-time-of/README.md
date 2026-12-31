@@ -25,7 +25,7 @@ By hand, on paper. The page: https://claude.ai/artifact/CRV1MJhBTWGo7SKmHt3WbJ, 
 
 ## Result
 
-On the page and in point 4091, with what is still Claude's. 54 goals in all, 202 points; three new ones (Changing sides, One of us, A new master), Introduction to thralls changed; "Give a thrall a job" taken out. All 13 captive and thrall goals stand on the page.
+On the page and in point 4091, with what is still Claude's. 54 goals in all, 202 points; three new ones (Changing sides, One of us, Thrall recovery), Introduction to thralls changed; "Give a thrall a job" taken out. All 13 captive and thrall goals stand on the page.
 
 ## Next
 
