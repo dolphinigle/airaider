@@ -9,13 +9,13 @@ ASK = ['e2785-1', 'e2785-2', 'e2785-3', 'e2785-4', 'e5707-4']; TWO = ['e1321-1',
 out, th, no = set(X['out']), set(W['thrall new']), set(W['rest new']); assert not out & (th | no) and all(i in ALL for i in list(th | no) + CM + TWO) and not set(CM) & (th | no)
 bad = out | th | no | set(CM) | set(TWO) | set(ASK); size = C(map(ev, ALL)); n = C(map(ev, bad)); full = {e for e in n if n[e] == size[e]}; most = {e for e in n if size[e] == 4 and n[e] == 3}; cme = {ev(i) for i in CM}
 mix = re.compile(r'any mix|by the merc|by disposition|by the thrall|Two traits|Opposite|Personality|by people|by past|by body', re.I)
-src = lambda x: LIVE.get(x) or GONE[x]; isset = lambda x: bool(src(x).get('thing')) and not mix.search(src(x)['row'])
+src = lambda x: LIVE.get(x) or GONE[x]; isset = lambda x: not mix.search(src(x)['row'])  # a job at a building, a need, a switch, all the thralls, an epithet, news, family: a category event always stays (the designer: "only random ones get thronw out")
 key = lambda e: (e['row'], e.get('thing'), e.get('side')); rest = C(key(e) for e in LIVE.values() if e['id'] not in full | {x for x in most if not isset(x)})
 drop, back = [x for x in sorted(most) if not isset(x)], []; three = list(drop)  # three of four rejected, and in no set: the whole event goes (point 4063)
 for x in sorted(full):
     e = src(x)
     if x in cme: back.append(x); continue  # the designer: rewritten
-    if e.get('thing') and not mix.search(e['row']) and key(e) not in {key(src(b)) for b in back if b not in cme} and not rest[key(e)] or x.startswith('n') or e.get('cat') == 'Family': back.append(x)
+    if isset(x): back.append(x)
     else: drop.append(x)
 new = sorted(i for i in bad if ev(i) not in drop); lost = sorted(i for i in bad if ev(i) in drop); good = sorted(i for i in ALL if ev(i) in drop and i not in bad); P = '/mnt/work/airaider-events/pics/'; has = lambda i: os.path.exists(P + i + '.webp')
 anyc = sorted(i for i in card if ev(i) in ANY and ev(i) not in drop and i not in bad)
