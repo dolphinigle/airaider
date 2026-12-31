@@ -2,7 +2,7 @@
 import re
 from paths import PATHS
 START=['Gate','Dormitory','Work Yard','Map Room'] # they stand when a company starts
-NAMES=['Mess Hall','Taproom','Wash House','Infirmary','Contracts Office','Supply Room','Hostel','Training Hall','Market','Relic Room','Warehouse','Prison','Captive Market','Obedience Classroom','Thrall Exercise Yard','Envoy’s Office']+START
+NAMES=['Mess Hall','Taproom','Wash House','Infirmary','Contracts Office','Supply Room','Hostel','Training Hall','Market','Relic Room','Warehouse','Prison','Captive Market','Obedience Classroom','Thrall Exercise Yard','Envoy’s Office','Holiday Room','Mail Room']+START
 P={p[0]:p for p in PATHS}
 def before(i,seen): # every path that must be done first
     for j in P[i][2].split():
@@ -10,7 +10,7 @@ def before(i,seen): # every path that must be done first
     return seen
 built=lambda s:[n for n in sorted(NAMES,key=len,reverse=True) if re.match('Build the '+n+r'\b',s)][:1]
 bad=0
-FIRST={'Warehouse':'Relic Room','Contracts Office':'Map Room'} # a building that waits for another one (point 2798)
+FIRST={'Warehouse':'Relic Room','Holiday Room':'Hostel','Mail Room':'Hostel','Contracts Office':'Map Room'} # a building that waits for another one (point 2798)
 for i,p in P.items():
     have=set(START)
     for j in before(i,set()): have|={b for s,_ in P[j][5] for b in built(s)}

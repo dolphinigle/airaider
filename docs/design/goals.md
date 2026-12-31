@@ -14,7 +14,7 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 - **Unlocked is not appearing** (3017). Unlocked: it stands in the menu. Each family has its moment (3007); inside a family a path is unlocked when the one before it is done. Appears: the game opens the card by itself, once, unless the path is completed.
 - **"The first quest" is active when a game starts; up to five goals are active** at the top right with their steps (3014). A card that appears becomes active if there is room; the player can put any goal there or take it away. One card a week at most.
 - **Every step counts at any time, also before its path opens, and stays done in every later company** (2987). The deeds are tallied from week 1 and kept outside the saves.
-- **Every path pays the same** (2998): 3 points for making your own character, once. A company starts with 40, so any 20 paths reach the target of 100, and all 54 reach 202.
+- **Every path pays the same** (2998): 3 points for making your own character, once. A company starts with 40, so any 20 paths reach the target of 100, and all 56 reach 208.
 - **Hard** is only a mark. Some paths are done in any order, others in the order written (3001).
 - **The paths never lock the game:** everything can be built and done without them.
 - **A menu of its own, "Goals"** (3077): the open goals as cards, scrolling, and the player's list of up to five at the side; a finished goal is gone from it (3074).
@@ -232,6 +232,17 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 1. Grow your company to 20 manpower
 1. Grow your company to 30 manpower
 1. Grow your company to 40 manpower
+
+**The first vacation**: unlocked when 6 of your manpower is first in use; in order. Appears: when 6 of your manpower is first in use.
+"Mercs without a job still use goods. On vacation they use almost none, but gain no XP."
+1. Build the Holiday Room. *Build the Hostel first.*
+1. Have a merc on vacation for a week
+
+**Old friends**: unlocked when 6 of your manpower is first in use; in order. Appears: when 6 of your manpower is first in use.
+"A merc who retires leaves the fort, but stays in touch. You can rehire them later."
+1. Build the Mail Room. *Build the Hostel first.*
+1. Retire a merc. *Only mercs who have been with you for 16 weeks can retire.*
+1. Rehire a retired merc
 
 ## Gold and the Market
 
