@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <!-- refused/ must not build: refused.sh tries it on a copy. -->
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../packages/**/Tests/*.cs" LinkBase="Beside" />
+    <PackageReference Include="xunit.v3.mtp-v2" Version="4.0.4" />
+    <ProjectReference Include="../packages/simulation/**/*.csproj" />
+    <ProjectReference Include="../packages/session/Session.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,6 +1,6 @@
 # Voices (core document)
 
-**Read this before writing or recording any voice.** How every merc, thrall and enemy of v6 gets a voice: the model, the price, what a set holds, how to write the three texts Gemini gets, and how to record. Accepted by the designer on 2026-12-29 ("ok all sounds good! pls record and save the principles", point 3839) after six rounds of listening (E-0747, E-0748, [E-0749](../../experiments/E-0749-the-voices-of-v6-which-noises-and-how-every-personality-soun/README.md)). When a clip plays in the game: [sound.md](sound.md).
+**Read this before writing or recording any voice.** The one document for every voice of v6. **Sections 1 to 10: how a voice is made, and the sets of the mercs and thralls. Section 11: everybody else,** the envoys, the enemies, the people at curios and the cheers; the model, the way of writing and the recording are the same for them. Accepted by the designer on 2026-12-29 ("ok all sounds good! pls record and save the principles", point 3839) after six rounds of listening (E-0747, E-0748, [E-0749](../../experiments/E-0749-the-voices-of-v6-which-noises-and-how-every-personality-soun/README.md)). When a clip plays in the game: [sound.md](sound.md).
 
 ## 1. In short
 
@@ -231,8 +231,75 @@ Leave `speechMetadata` out where there is no direction. Whole code: E-0747 [`gem
 
 *The loudness numbers are Claude's, taken from the first 34 sets; nobody has heard them in play yet. To change them: `KIND` and `LOUD` in the tool, then `--again`.*
 
-## 11. Still open
+## 11. Everybody else
+
+**A proposal of Claude's (31 December 2026, point 4082, [E-0770](../../experiments/E-0770-the-voices-of-everybody-but-mercs-and-thralls-envoys-enemies/README.md)); only what carries a point number is settled.** What sections 2, 3, 5, 6, 7, 9 and 10 say holds here too. Counts and prices: `count.py` there. The to-dos on a page: https://claude.ai/artifact/8DN3hnsfrR5c9d9N5bCfxY
+
+| Who | Voices | Clips each | Clips | Where they are heard |
+|---|---|---|---|---|
+| **Envoys** (B39) | 18: nine factions, him and her | 30 | 540 | their faction's page; a faction quest's start |
+| **Enemies** (B36) | 106 | 12 | 1,272 | fights |
+| **People at curios** (B41) | 24 | 8 | 192 | when the squad's check on them passes or fails |
+| **Cheers** | none of their own | | 48 | the squad marches out; a new Prestige tier |
+| **All** | **148** | | **2,052** | about $5 at the prices of January 2027 |
+
+**The order:** envoys, enemies, curios, cheers. Google lets about 100 voices a day be made for everybody together, so each voice here moves one of the mercs' and thralls' (B18) back by one place: pilots whenever they are wanted, the bulk after B18.
+
+### Envoys
+
+- **One voice for a faction's four men, one for its four women:** the eight share one personality (E-0725). It is the faction's card in [factions.artifact.html](factions.artifact.html), `personality` and `says`; never `voice`, `form` or `line`, which are the paper's.
+- **The greeting on their page** (points 3865, 3881, FT-178): ten clips, five for favour under 10 and five from 10 on, one at random over whichever greeting is shown.
+- **At a quest's start** each of their lines opens with one short noise, as a merc's does (FT-178: "envoy should also have grunts for when they give the quest starting dialogues"; it came after point 3881 and replaces its "nothing else is heard"). The kinds are section 4's, only those an envoy needs: about 20 clips.
+- **First Haiku reads the 6,300 lines** for their expression (E-0725 `openings.jsonl`; the way: E-0754 `expr.py`), about $0.20 on the subscription. What it finds says which kinds to record.
+- **An accent only where the person is made of it** (section 5, rule 3): the Isles' pirate.
+
+### Enemies
+
+Of the 4,608 enemies, **2,710 are people** (bandits, knights, elves, orcs ...), **677 are monsters in human shape** (ghosts, zombies, demons, imps, big brutes), **1,221 are animals and things.** Until they have voices, people borrow a merc's, and all others use library cries ([sound.md](sound.md), "Fights").
+
+- **People:** two men's and two women's voices for each of the 24 enemy types that have at least 20 people. So two bandits in one fight can differ, and one type never sounds like another. The 72 people of the other types borrow from the type nearest to them.
+- **Monsters:** ghost, zombie, demon, imp and brute, him and her, if the pilot beats the library's cries.
+- **Animals and things keep the library's cries:** Gemini is made for speech.
+- **Twelve clips:**
+
+| Noise | Clips | When |
+|---|---|---|
+| **Battle cry** | 3 | The fight opens: the boss, else the first enemy |
+| **Threat** | 2 | Words: the boss comes on, with their picture across the screen |
+| **Big blow** | 2 | An elite's or a boss's heavy move |
+| **Hurt** | 3 | A heavy hit on them |
+| **Falls** | 2 | They go down |
+
+- **Words only in Threat and Battle cry, and they fit any quest:** "You die here.", never what the quest is about. The type is in the voice and the manner: soldiers call orders, fae laugh, the ensorcelled are blank.
+- **Which of the two voices** an enemy gets goes by their own key, so the same enemy always sounds the same; bigger is lower, as now.
+- **Written from** the type's row in [enemy-types.md](enemy-types.md), never from the name alone.
+- **Tried already** (E-0748): an orc with twelve noises, a goblin with eight.
+
+### People at curios
+
+- **1,457 curios are people,** and 721 of them have a second person of the other sex. They have no written lines: "for 12 its just the voice right, we dont have dialogues for those" (point 3963).
+- **They answer once, when the check is over.** *What is at stake says which clip*, so no AI has to choose:
+
+| Clip | Clips | When |
+|---|---|---|
+| **Glad** | 2 | It passes: they join us (360 curios), or give or help (264) |
+| **Caught** | 2 | It passes: they are our captive (360) |
+| **Calmed** | 2 | It passes: they were a danger (473) |
+| **No** | 2 | It fails |
+
+- **A stock of twelve manners, him and her,** shared by all: frightened, gruff, sly, jolly, haughty, gentle, stern guard, mad, old, weary, brutish, little pest. A ghost or a demon takes the enemies' voice.
+- **Who gets which:** picked once from the curio's text (Opus low, as all text sorting), a new column of the curio tables.
+- **Animals at curios** keep the library's cries.
+
+### Cheers
+
+A cheer is a human noise, so it belongs here (point 3928). Two moments have one: **the squad marches out**, and **the hall cheers at a new Prestige tier.** Each of the 24 curio voices shouts "Hooray!" and "Yeah!"; code mixes them into a small cheer (men, women, both) and a big one.
+
+### Nobody speaks
+
+The calendar, goals, menus, the opening story, the stories in the paper, clients who are ordinary people: text only.
+
+## 12. Still open
 
 - **All 383 sets are written** (2026-12-30; E-0751 `sets/`, with E-0749 `sets.txt`, E-0751 `table.txt` and `full.txt`; to read: tab "All texts" of the page) and being recorded (point 3885), 132 done by 31 December; Google allowed about 95 new voices that day. Checked by code (`write.py all`), by a fresh reader against the real lines of E-0684 (`sense.py`) and by a guesser without the names (`guess.py`: 369 of 379 right at once).
-- **Enemies** (B36): the same way; an orc and a goblin were tried in E-0748.
 - **A voice for one merc, made in the game's menu** and paid from the AI credit (C43): Gemini too *(Claude's reading)*.

@@ -61,7 +61,7 @@ Tiers 5 and 6 have outside pieces but no rooms (C1 of [v6-todo.md](../v6-todo.md
 
 | Set | How many | Pixels | On disk now | Where | Still to do | Its data |
 |---|---|---|---|---|---|---|
-| **Events** | 28,154, and growing | 1536 × 1024 | WebP, 17,097 MB (607 KB each) | `W/airaider-events/pics/e0001-1.webp` | about 4,300 more *est.* (below) | E-0553 `table/final/`: `four.jsonl`, `one.jsonl`, `fame.jsonl` |
+| **Events** | 30,253, and growing | 1536 × 1024 | WebP, 17,097 MB (607 KB each) | `W/airaider-events/pics/e0001-1.webp` | about 4,300 more *est.* (below) | E-0553 `table/final/`: `four.jsonl`, `one.jsonl`, `fame.jsonl` |
 | **Drawings on paper** of people | 810: 18 × 45 | 1254 × 1254 | WebP, 504 MB | `A/paper-drawings` | nothing | none: `<race>-<man or woman>/<skill or style>` |
 | **Newspaper:** adverts, fillers | 709 | 0.35 million | WebP, 102.5 MB | `A/newspaper` | nothing | `newspaper.json` |
 | **Woodcuts** of buildings, of factions | 106; 9 | 1536 × 1024; 2172 × 700 | WebP, 53 MB | `A/building-woodcuts`, `A/faction-woodcuts` | nothing | none; one JSON |
