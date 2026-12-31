@@ -6,4 +6,5 @@ for a, b in (('Holiday Room', 'Suite'), ('Mail Room', 'Post Office')): Z.K.setde
 Z.SLOT = re.compile(r'\{(' + '|'.join(map(re.escape, Z.K)) + r')(?:\|([^|{}]*)\|([^|{}]*))?\}')
 EV = json.load(open('table/rooms/pilot.json')); ID = [f"{e['id']}-{e['draw']}" for e in EV]; A.everything = lambda: EV
 G.scene = lambda: {f"{e['id']}-{e['draw']}": e['scene'] for e in EV}
-if __name__ == '__main__': G.plan('rooms', *ID) if sys.argv[1] == 'plan' else G.prompts('rooms', '4164', sys.argv[2])
+NEW = [i for i in ID if i[:4] >= 'h005']  # drawn after the designer's first look
+if __name__ == '__main__': G.plan('rooms2', *NEW) if sys.argv[1] == 'plan' else G.prompts('rooms2', '4164', sys.argv[2])

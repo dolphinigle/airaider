@@ -1,0 +1,85 @@
+[
+ {
+  "id": "h003",
+  "set": "The Mail Room",
+  "row": "Buildings where nobody works",
+  "thing": "Mail Room",
+  "star": 2,
+  "side": "good",
+  "needs": "our {mail room} stands",
+  "when": [
+   {
+    "t": "building",
+    "is": "mail room"
+   }
+  ],
+  "general": "Something in our {mail room} was hard to deliver. We took the trouble, and a faction likes us better for it.",
+  "effect": "favour up with one faction",
+  "draw": 3,
+  "scene": "mercs, men and women, crowd round a table in the mail room over one open love letter, guessing, amused and touched; shelves with letters behind them, a white pigeon on a shelf",
+  "cards": [
+   {
+    "v": 1,
+    "who": "men",
+    "title": "The Letter Under the Table",
+    "text": "A soldier's letter to his old father had lain under the table in our {mail room} for weeks. Our messenger was ashamed and rode all night to bring it. The old man told everybody, and his faction likes us better now.",
+    "sprites": {
+     "all": "walk"
+    }
+   },
+   {
+    "v": 2,
+    "who": "women",
+    "title": "Always Too Late",
+    "text": "A letter for a travelling singer always came too late. Then it reached our {mail room}, and our women asked at every inn until they found her. Now she sings about us, and one faction likes us better.",
+    "sprites": {
+     "all": "talk"
+    }
+   },
+   {
+    "v": 3,
+    "who": "men and women",
+    "title": "Which Lady Is It?",
+    "text": "A letter in our {mail room} had no name on it. Inside, a knight asked a lady to marry him. We guessed which lady it was, and took it to her. She said yes, and their faction likes us better.",
+    "sprites": {
+     "all": "talk"
+    }
+   },
+   {
+    "v": 4,
+    "who": "men and women",
+    "title": "The Parcel Moved",
+    "text": "A parcel in our {mail room} moved, and nobody wanted to touch it. One merc opened it, and a kitten looked out. It was a present for a queen. We took it to her, and her faction likes us better.",
+    "sprites": {
+     "all": "surprised"
+    }
+   }
+  ]
+ },
+ {
+  "id": "h004",
+  "set": "The Mail Room is built",
+  "row": "A new building stands",
+  "thing": "Mail Room",
+  "star": 3,
+  "side": "",
+  "needs": "",
+  "when": null,
+  "general": "",
+  "effect": "",
+  "draw": 5,
+  "head": "MAIL ROOM BUILT",
+  "scene": "in the new mail room a grinning merc peeks round a shelf full of pigeonholes while his friend, surprised and pleased, opens the letter",
+  "cards": [
+   {
+    "v": 5,
+    "who": "two of our mercs, men; a woman may be behind",
+    "title": "A Letter to the Next Bed",
+    "text": "Our {mail room} is open, with a shelf for the letters and a little house for the pigeons. One merc was so happy that he wrote to his friend in the next bed. He got an answer the same evening.",
+    "sprites": {
+     "all": "celebrate"
+    }
+   }
+  ]
+ }
+]
