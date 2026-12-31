@@ -1,4 +1,4 @@
-# airaider names: the final design (E-0418 rounds 3 to 5)
+# airaider names: the final design (E-0418 rounds 3 to 6)
 
 The name system the real game ships (D-1103 points 730-740, 747-750, 762-763; decision D-1186). Engine-neutral: the data is plain JSON in `lists/`, the rules are
 below. v5 may build it as a prototype; the real game recodes it from scratch from this file and `lists/`.
@@ -13,7 +13,7 @@ below. v5 may build it as a prototype; the real game recodes it from scratch fro
   One envoy per faction per game, the same person each visit; the leader is shown with the faction's title ("Jarl Halvard
   Torsvik", "Warchief Grosh Ironjaw").
 - **Renaming:** the real game lets the player rename anyone (point 737); the shown name changes, the dealt name stays in the
-  chronicle ("Bryn, called Wren"). v5 has no renaming (the real game's).
+  chronicle ("Bryn, called Wren"), and a name the player gives counts as used (round 6). v5 has no renaming (the real game's).
 - **Human names are real names, dealt from lists; the five non-human races' names are made in the game** (round 5, points 762-763,
   the designer: "why not put the generator in instead?", "endless variety better"): section 3a.
 
@@ -22,12 +22,11 @@ below. v5 may build it as a prototype; the real game recodes it from scratch fro
 - One JSON array of names per file: `lists/<race>-<strand>-<kind>.json` for the four human races, `lists/<race>-<kind>.json`
   for the five others. `kind` is `men`, `women` or `family`. Every name is one word, capitalised, English letters only.
 - Strands: Northern (nordic, slavic), Western (castle, romangreek), Eastern (japanese, chinese, korean), Southern (persian,
-  polynesian, island; Island-style added in round 4, point 748). Wolfkin, catfolk, elf, dragonkin and orc have one voice each.
+  polynesian, desert, mediterranean; the island one is out again, round 6, point 4200). Wolfkin, catfolk, elf, dragonkin and orc have one voice each.
 - **Size (point 747, "like 1000 names per game", per race):** each race holds about 1,000 given names or more per gender, its
   strands together, so a game meets that many people of a race and gender before a given name could come back. The counts per
-  race and the lists still short of it, with why: `lists/README.md`. Round 5: every race holds 1,000 or more per gender but Southern
-  humans, 667 men and 506 women (Persian-style 247 / 178, Polynesian-style 58 / 90, Island-style 362 / 238) after point 762 let the
-  common names of Arabic origin in; the five non-human races are made in the game, so they never run dry (section 3a).
+  race and the lists still short of it, with why: `lists/README.md`. Round 6: every race holds 1,000 or more per gender, Southern 1,781 men
+  and 1,130 women; the five non-human races are made in the game, so they never run dry (section 3a).
 - **No name is in two lists** (built that way; the build drops a name from every list that shares it), so a name tells the
   strand, the race and the gender.
 - Family names of wolfkin, elves, orcs and dragonkin are compounds of a prefix and a suffix, joined at deal time by the join rules
@@ -62,7 +61,8 @@ glance: wolfkin carry a pack compound (Frostpelt), Northern humans a real surnam
 
 ## 3. Dealing a name
 
-1. The person's race comes from the game (recruit roll, faction, kin). A human picks one strand of the race in proportion to the
+1. The person's race comes from the game (recruit roll, faction, kin). **In v6 the strand follows the heritage of the
+   person's picture (round 6; the table: `docs/design/v6-modules/Units.md` step 16).** Without a picture a human picks one strand of the race in proportion to the
    size of the strand's list for that gender (round 4: so a small strand, Polynesian-style, is met less often and never runs dry
    before its race does), unless the game weights it (a faction's home region).
 2. **Given name:** uniform from the strand's list for the person's gender, never one already dealt in this game (to anyone,
@@ -70,7 +70,8 @@ glance: wolfkin carry a pack compound (Frostpelt), Northern humans a real surnam
    family name.
 3. **Family name:**
    - **Kin** (point 448-449) take the family name of their family. A shared family name always means kin.
-   - **Anyone else** draws from the strand's family list, never a family name already held by anyone in this game.
+   - **Anyone else** draws from the strand's family list, never a family name already held by anyone in this game; when all are
+     used, the one dealt longest ago (round 6).
 4. The full name is "Given Family". Given name first for every race and strand, Eastern included.
 5. The deal is offline data plus a seeded random: the same seed deals the same names. Each person's deal is its own stream (the game's
    seed and the person's key: a unit's id, a kin's, a faction's envoy), never the game's main dice, so no other system's rolls move.

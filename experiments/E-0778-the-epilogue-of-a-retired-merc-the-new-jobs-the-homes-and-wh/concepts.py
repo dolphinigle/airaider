@@ -8,12 +8,12 @@ from concurrent.futures import ThreadPoolExecutor
 from lists import CELL, IDLE, SKILLS
 from lives import ENT, LOOK
 H = os.path.dirname(os.path.abspath(__file__)); RAW = H + '/raw/concepts'; OUT = H + '/concepts'; os.makedirs(RAW, exist_ok=True); os.makedirs(OUT, exist_ok=True)
-SAMPLES = [('klutz', 'm', 'trick archer', 'He falls over in every show, and the crowd loves him for it, so for once it does not matter.'),
- ('shrinking violet', 'm', 'tax collector', 'He says sorry to everyone he collects from, and they pay because they feel bad for him.'),
- ('loyal retainer', 'm', 'food taster', 'He has served all his life, and tasting his lord’s food first is the plainest way he knows to keep his word.'),
- ('workaholic', 'w', 'court wizard', 'She does the work of three court wizards, and the king has to order her to go to bed.'),
- ('ojou-sama', 'w', 'noodle cook', 'A haughty lady who finds out that cooking for people is rewarding, and would never admit it.'),
- ('gentle giant', 'm', 'shepherd', 'A huge man with sheep that sleep against his back, happy that something small is not afraid of him.')]
+SAMPLES = [('ojou-sama', 'w', 'noodle cook', 'A haughty lady who learns that cooking for people is rewarding.'),
+ ('klutz', 'm', 'trick archer', 'A clumsy man who falls over in his shows, and the crowd loves him for it.'),
+ ('shrinking violet', 'm', 'tax collector', 'A shy man who hates asking people for money, but has to do it every day.'),
+ ('loyal retainer', 'm', 'food taster', 'A loyal man who is proud to keep his lord safe.'),
+ ('workaholic', 'w', 'court wizard', 'A woman who cannot stop working, and does far more than the king asks.'),
+ ('gentle giant', 'm', 'shepherd', 'A huge, gentle man who is happy that the sheep are not afraid of him.')]
 KID = re.compile(r"\b(child(ren|hood)?|kids?|orphans?|cradles?|bab(y|ies)|boys?|girls?|sons?|daughters?|toddlers?|goose girls?|teen\w*|cubs?|puppies|kittens?|foals?|lambs?|calf|calves|chicks|mothers?)\b", re.I)
 POSE = dict(work='at the craft of their best skill, with its tools: a cook at the pot, a smith at the anvil, a leader giving orders', leisure='enjoying a hobby of their own', rest='sitting or dozing, worn out and comfortable', talk='on their feet, in the middle of a sentence', walk='walking along', celebrate='cheering, a moment of triumph', idle='standing quietly', angry='cross, telling somebody off', attack='striking with their weapon')
 def file(a): return a.replace(' ', '_').replace('/', '~')
@@ -22,7 +22,7 @@ def lives(a):
 def prompt(a):
     L = lives(a); homes = {x['job']: x['homes'] for c in CELL.values() for x in c} | {x['job']: x['homes'] for x in IDLE}
     who = {'mw': 'a man and a woman of this kind', 'm': 'a man of this kind', 'w': 'a woman of this kind'}[ENT[a][0]]
-    p = f"""A fantasy game about a mercenary company. When a mercenary retires, a letter comes from them: what they do now, and what they remember. Before the letters are written, each new life gets **a concept: one plain sentence that says who this person is in this job, and why it is right for them.** You write the concepts for one kind of person.
+    p = f"""A fantasy game about a mercenary company. When a mercenary retires, a letter comes from them: what they do now, and what they remember. Before the letters are written, each new life gets **a concept: one simple sentence that gives the writer of the letter the idea.** Another writer turns it into the letter and thinks up everything that happens in it. You write the concepts for one kind of person.
 
 # The person
 
@@ -34,15 +34,13 @@ This is their whole entry in the game's core document. Read it closely; everythi
 
 {chr(10).join(f'- {x[0]} ({"man" if x[1] == "m" else "woman"}), {x[2]}: {x[3]}' for x in SAMPLES if x[0] != a)}
 
-- **It makes sense.** Whoever knows this person nods: of course that is how they would do this job. It says what is usually so in this life, day after day, and what this person gets from it.
-- **It is particular to this person and to this job.** With another kind of person or another job the sentence would no longer be true.
-- **It is about something that belongs to the job:** the people who come, the thing they make, the hours, the place. The reader sees one small real picture.
-- **They have several sides.** The entry names more than one thing about them: what they want, what they fear, how they treat people, what they are soft about. Go through all of them over the lives, so that the {len(L)} concepts show a whole person and not one joke told again and again.
-- **Their faults are part of them.** Some of these lives are right because of what is difficult about this person, and it stays difficult: they did not all turn kind.
-- **They were a mercenary for years.** In some lives it shows in how they do the new job; in most it need not be said.
+- **ALWAYS plain, NEVER clever.** No witty turn, no surprising detail, no little story. If a sentence sounds neat, write the plain thing.
+- **It says one thing: what this job is like for this person.** They love it, or it is hard for them, or they found something in it that they did not expect, or they do it in their own way. Say it straight, as you would answer a friend who asks "and how is that going?"
+- **It makes sense.** Whoever knows this person nods: of course.
+- **Only the idea, in plain, general words.** What they say, what they own, who comes by and what happened one day are for the letter.
+- **They have several sides.** The entry names more than one thing about them: what they want, what they fear, how they treat people, what they are soft about, what is difficult about them. Go through all of them over the lives, so that the {len(L)} concepts show a whole person, and the three of one skill are three different ideas.
 - **"low" is somebody good enough to live from the skill,** in a small place with ordinary work. **"high" is one of the best in the world** at it, with a famous name or a high post.
-- **Plain words, 12 to 25 of them,** as one would tell a friend. The world is a medieval fantasy one.
-- **Everybody in the concepts is a grown-up:** the pupils, helpers, customers and neighbours are grown men and women, the animals are full-grown, and what this person remembers is from their grown years.
+- **8 to 16 simple words.** Everybody in it is a grown-up, and the animals are full-grown.
 
 # The picture
 

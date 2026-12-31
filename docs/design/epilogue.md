@@ -486,7 +486,7 @@
 | 1 | New jobs | a job, its homes, skills, level | 262 | **final** |
 | 2 | Home types | a home, what it looks like, its zones | 43 | **final** |
 | 3 | Who gets which life | archetype, gender, top skill, under 15 or 15+, version: job and home; **no zone** (4187) | 39,690 | **made** (E-0778 `lives.py`, `lives/`), a skill and level at a time |
-| 4 | **The concept of each life** (the designer, 4194) | a row of table 3: one plain sentence, who this person is in this job and why it is right for them: "a haughty ojou-sama who learns that cooking is rewarding" | 39,690 | after 3; a few by the real writer first |
+| 4 | **The concept of each life** (the designer, 4194) | a row of table 3: one plain sentence, who this person is in this job and why it is right for them: "a haughty ojou-sama who learns that cooking is rewarding". **Only the simple idea, no clever details; those are the letter's** (4207) | 39,690 | after 3; a few by the real writer first |
 | 5 | A trial | a few whole letters of very different mercs, by the real writer | about 5 | three by hand set the tone, accepted (4187; E-0778 `letters.txt`); then the real writer, before any big run |
 | 6 | Greetings, farewells | archetype, gender, version | 6,300 | on the designer's go |
 | 7 | What I do now | a row of table 4, written from its concept | 39,690 | the same run |
@@ -502,6 +502,7 @@
 **What is left is content, not rules:** build it with the texts there are; the rest arrives as rows of the same tables.
 
 - **When:** the merc leaves at End week ([mail-room.md](mail-room.md)); the epilogue is made then, once, and kept on them as it was written, with its job, home, zone and pose. The newspaper and their letter in the Mail Room show that same one.
+- **Retiring a second time uses the same epilogue again** (the designer, 4209): the same letter, job, home, zone and pose; nothing is drawn or written anew, by the AI neither. So it stays on them while they are back at the fort. *Test:* a baker comes back, serves 16 weeks more, retires: a baker in the same bakery, the same letter; only the Memories page under it has grown.
 - **AI off, in this order:** the life, one of three by archetype, gender, best skill and that skill under 15 or 15+; the zone, any that has such a home; a greeting and a farewell, one of ten each; three or four memories, the rarest first, one of a kind, shown from the oldest; one of two texts for each. Then {name}, {place}, {skill}, {zone} are filled in.
 - **AI on:** one call gives job, home (one of the 43), zone, pose and the whole letter. No answer in time, or a home that is not on the list: the way above.
 - **The tables:** jobs and homes (E-0778 `jobs.txt`, `homes.txt`), lives (`lives/`), then the concepts with the pose (`concepts/`, only for the writer; the game needs the pose), then the texts.
@@ -509,6 +510,5 @@
 
 ## Still to design
 
-- What a second retirement does. *Claude's, until the designer says otherwise:* a new life and a new letter; the old one is gone.
 - The epilogue's own screen: no concept picture yet.
 - The picture when they come back (4164: the same place or an alternate one); letters and visits afterwards: written, one event a home (4199; E-0553 `table/homes/`).
