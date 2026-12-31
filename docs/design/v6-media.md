@@ -29,6 +29,7 @@
 | **Figures** of mercs and thralls, 14 poses a sheet | 6,222; E-0763's 325 are not drawn yet | about 1.32 million, cut and packed | WebP, 2,760 MB with the data | `W/airaider-sprites-v6/cast` | nothing | `<sheet>.json` beside each picture: sheet size, boxes, height, points, held things, effects ([E-0737](../../experiments/E-0737-the-sprite-pass-every-v6-sprite-sheet-cut-out-measured-and-i/README.md) "Next" 4) |
 | **Enemies' splashes** | 4,608: 2,304 normal, 1,152 elite, 1,152 boss | 1254 × 1254, a few 1024 | WebP, 2,958 MB | `W/airaider-enemies-v6/splash` | nothing | none |
 | **Enemies' figures,** 7 poses a sheet | 4,608 | about 1.0 million, cut and packed | WebP, 1,710 MB with the data | `W/airaider-sprites-v6/enemy` | nothing | `<sheet>.json` beside each picture, the same form |
+| **What sways** on mercs, thralls, enemies and envoys: hair, capes, tails | 7,298 of 10,902 sheets, 8,695 pieces | the sprite's own | WebP, 430 MB with the data | `W/airaider-sprites-v6/sway` | nothing | `<sheet>.json`: size, and for each piece its box, root, curve, reach, seconds, lag. `<sheet>.webp` is the standing picture without the pieces, `-1.webp` a piece, `-1-move.webp` how far each point moves. The shader: E-0744 `swayplay.js`. A sheet with no file here stands still |
 | **Envoys** | 72 pictures; 72 sheets | 1024 × 1536; about 1390 × 1020 | WebP, 34.6 and 33.6 MB | `A/envoys`, `A/envoys/sprites` | nothing: sheets with their data in the one form are in `W/airaider-sprites-v6/envoy` | `envoys.json`, `sprites.json` |
 | **Covers of the unopened** | 1,623 | about 0.18 million | WebP, 58.6 MB | `A/covers` | nothing | `set.json` |
 
@@ -396,14 +397,15 @@ The form is particles.md section 8. The game reads only that; the packer turns t
 | Fort rooms, other seasons | `A/fort/rooms/effects.json` | **done** |
 | Lands | `A/land/effects.json` | **done** |
 | Cloth of the fort | `A/fort/cloth/cloth.json` | its own form, kept: a wave, not an effect |
-| Quest rooms | `X/E-0744-*/raw/bulk/quest`, 32,252 marks | to export |
-| Curios | `X/E-0744-*/raw/bulk/curio`, with E-0676 `points.json` for shadow and hits | to export: before and after |
-| Decorations | `decorations.json`: `type` and old names | stay in the content row; its converter renames them |
-| People | E-0737 `raw/data2`, `raw/pairs` | second reading still running (B32); then export |
-| Enemies, envoys | E-0744 `raw/units/data`, `raw/bulk/envoy` | the same |
+| Quest rooms | `A/quests/effects.json`, 4,320 rooms | **done** |
+| Curios | in `A/quests/effects.json` too, 5,401, 35,646 marks; E-0676 `points.json` for shadow and hits | **done** |
+| Decorations | `A/decorations/effects.json`, 157, 718 marks | **done** |
+| People | `W/airaider-sprites-v6/cast`, one file a sheet | **done** |
+| Enemies, envoys | `W/airaider-sprites-v6/enemy`, `envoy` | **done** |
+| What sways on people | `W/airaider-sprites-v6/sway` | **done** |
 | The reveal's hall | E-0744 `hall/hall.json` | by hand; six foyers |
 
-- **The exporter** is E-0744 `export.py`, one more part a set (B35).
+- **The exporter** is E-0744 `export.py`, one more part a set; for people, enemies and envoys `unitgame.py`, for what sways `swaygame.py`.
 - **One data file a person or enemy:** boxes, height, pairs, body points, effects, attack, sounds. As JSON 18 KB; as a plain table of numbers perhaps a fifth *est.* Start with JSON *(Claude's)*.
 - **Which way a blow swings:** `swing-cases.json` is the test.
 
@@ -429,7 +431,7 @@ Six stand in a fight at most, plus blood, weather and the room. *(Claude's, to m
 - **The Little Water Wheel's stream:** its three marks are places, not enough for water that runs; by hand.
 - **Rooms and enemies whose cloth isn't cut out** don't sway; only two quest rooms do.
 - **Tiers 5 and 6:** no rooms, no marks.
-- **People and enemies whose second reading isn't finished** have no trail and no place where a shot leaves. The player draws the burst at the chest until then.
+- **A new character before `add.sh` has run** has no trail and no place where a shot leaves. The player draws the burst at the chest until then.
 - **People drawn in play without the AI's reading** take the numbers of a cast figure of that body ([Asks.md](v6-modules/Asks.md)).
 
 ## 7. To be measured in step 2, before anything is fixed

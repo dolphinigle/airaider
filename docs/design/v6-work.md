@@ -105,7 +105,7 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 | 5.5 | **Quests I:** places, board, squad, packing | after 5.3, 5.4 | the page's tests |
 | 5.6 | **Quests II:** the walk, checks, curios, wounds, prizes, what lies on the quests | after 5.3 | a recorded walk is the same in both games |
 | 5.7 | **Quests III:** the success chance, Auto | after 5.6 | within its limits of time on the full fort; near the truth of a thousand real walks |
-| 5.8 | **The effects** (v6-media.md part 6; the marks of B32 and B35 by the media tool)**:** one player for all, first **one fight and one room for the designer's eye,** then the 59 kinds | after 5.3 | the designer's yes on the first; then the list of particles.md |
+| 5.8 | **The effects** (v6-media.md part 6; the marks are made, the media tool packs them)**:** one player for all, first **one fight and one room for the designer's eye,** then the 59 kinds | after 5.3 | the designer's yes on the first; then the list of particles.md |
 | 5.9 | **Playback:** leaving, rooms, fight, homecoming, skipping, sound, music, voices | after 5.6 | watched, skipped, or closed in the middle and played again: the same end |
 | 5.10 | **Screens:** quest board, squad, battle items, mid-quest, with Skip battle and Skip quest; War Room, Arsenal | 5.9 | beside their pictures |
 | 5.11 | **Screens:** Fortune, the reveal with its sounds by star (C26), chests, any other prize, who stays; Recruit building, Captive Market | after 5.4 | the same |
