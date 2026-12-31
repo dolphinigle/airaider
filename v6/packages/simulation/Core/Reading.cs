@@ -1,0 +1,184 @@
+using System.Collections.Immutable;
+
+namespace Misfits.Core;
+
+/// <summary>What was found by trying something, or why it can't be done.</summary>
+public readonly record struct Tried<T>(Refusal? Refused, T? Found);
+
+/// <summary>What a preview may look at: the game as it would be, and what would have happened.</summary>
+public sealed record After(Reading Now, Seq<Fact> Facts);
+
+/// <summary>
+/// The only way to read the state. It notes what each derived value reads, so nobody has to say when a value is out of date.
+/// One thread each: whoever works beside the game has a reading of its own.
+/// </summary>
+public sealed class Reading
+{
+    // A preview inside a preview inside a preview: beyond this it is a value that never comes to an end.
+    private const int DeepestPreview = 8;
+    private readonly Rules _rules;
+    private readonly bool _isBeside;
+    private readonly Stack<List<Read>?> _notes = new(); // null on top: nobody takes notes
+    private Scope _scope = new(null);
+
+    internal Reading(Rules rules, GameState state, bool isBeside)
+    {
+        _rules = rules;
+        State = state;
+        _isBeside = isBeside;
+    }
+
+    internal GameState State { get; private set; }
+    internal bool IsChanging { get; set; }
+    /// <summary>How many values were worked out, for tests and for finding what is slow.</summary>
+    internal int WorkedOut { get; private set; }
+    /// <summary>Nobody is in the middle of a value, a preview or a change.</summary>
+    internal bool IsIdle => _notes.Count == 0 && !IsChanging;
+
+    public T Of<T>(Part<T> part) where T : class
+    {
+        T now = State.Get(part);
+        Notes?.Add(new ReadOfPart(part, now));
+        return now;
+    }
+
+    public TRow? Row<TId, TRow>(Table<TId, TRow> table, TId id) where TId : notnull where TRow : class
+    {
+        ImmutableSortedDictionary<TId, TRow> rows = State.Get(table);
+        TRow? now = rows.GetValueOrDefault(id);
+        Notes?.Add(new ReadOfRow<TId, TRow>(table, id, now, rows));
+        return now;
+    }
+
+    /// <summary>A row of content. It never changes while the game runs, so it isn't noted.</summary>
+    public TDef Def<TDef>(Key<TDef> key) where TDef : class => _rules.Content<TDef>()[key];
+
+    public ImmutableSortedDictionary<Key<TDef>, TDef> Defs<TDef>() where TDef : class => _rules.Content<TDef>();
+
+    public TValue Get<TValue>(Derived<TheGame, TValue> what) => Get(what, default);
+
+    public TValue Get<TKey, TValue>(Derived<TKey, TValue> what, TKey key) where TKey : notnull
+    {
+        if (what.IsEstimate && (!_isBeside || IsChanging || _scope.Below is not null))
+            throw new InvalidOperationException($"'{what.Name}' is an estimate: only the session may ask for it, beside the game.");
+        Kept<TValue> kept = StillRight(what, key) ?? WorkOut(what, key);
+        kept.WasUsed = true;
+        Notes?.Add(new ReadOfValue<TKey, TValue>(what, key, kept.Value));
+        return kept.Value;
+    }
+
+    /// <summary>The rows an index has under this key.</summary>
+    public Seq<TRow> At<TKey, TRow>(Index<TKey, TRow> index, TKey key) where TKey : notnull => Get(index.Picks, key);
+
+    public Refusal? Refuse(Command command) => _rules.Refuse(this, command);
+
+    /// <summary>What the player could do with this subject, each with its reason when it can't be done.</summary>
+    public Seq<Choice> Choices<TSubject>(TSubject subject) where TSubject : notnull =>
+        _rules.Offers(this, subject).Select(command => new Choice(command, Refuse(command))).ToSeq();
+
+    /// <summary>A preview: the command itself, carried out on the side, then one look. So it can't disagree with what will happen.</summary>
+    public Tried<T> If<T>(Command command, Func<After, T> look) => Aside(() =>
+    {
+        if (Refuse(command) is { } no) return new Tried<T>(no, default);
+        return new(null, look(Carry([_rules.StepOf(command)])));
+    });
+
+    /// <summary>The same for steps without dice, such as the week at home.</summary>
+    public T If<T>(IEnumerable<Step> steps, Func<After, T> look) => Aside(() => look(Carry(steps)));
+
+    /// <summary>Whether these can be done one after the other.</summary>
+    internal Refusal? RefuseInTurn(Seq<Command> commands) => Aside(() =>
+    {
+        Change change = new(this, isPreview: true);
+        foreach (Command command in commands)
+        {
+            if (Refuse(command) is { } no) return no;
+            change.Step(_rules.StepOf(command));
+        }
+        return null;
+    });
+
+    /// <summary>Drops what nobody has asked for since the last time.</summary>
+    internal void DropUnused() => _scope.DropUnused();
+    /// <summary>Looks at another state of the same game from now on. What still holds is kept.</summary>
+    internal void MoveTo(GameState state) => State = state;
+    internal Rules Rules => _rules;
+
+    private List<Read>? Notes => _notes.TryPeek(out List<Read>? notes) ? notes : null;
+
+    private Kept<TValue>? StillRight<TKey, TValue>(Derived<TKey, TValue> what, TKey key) where TKey : notnull
+    {
+        Shelf<TKey, TValue> shelf = _scope.ShelfOf(what);
+        if (shelf.Find(key) is { } own)
+        {
+            if (own.IsBeingWorkedOut) throw new InvalidOperationException($"'{what.Name}' of {key} needs itself.");
+            if (own.RightFor != State.Stamp && !ReadsTheSame(own.Reads)) return null;
+            own.RightFor = State.Stamp;
+            return own;
+        }
+        if (_scope.FindBelow(what, key) is not { } real || real.RightFor != State.Stamp && !ReadsTheSame(real.Reads)) return null;
+        // A copy, so that the real one goes on being known as right for the real state.
+        Kept<TValue> copy = new(real.Reads) { Value = real.Value, RightFor = State.Stamp };
+        shelf.Put(key, copy);
+        return copy;
+    }
+
+    // In the order in which they were read: what hangs on a room is only looked at while the room is still there.
+    private bool ReadsTheSame(List<Read> reads)
+    {
+        _notes.Push(null);
+        try
+        {
+            foreach (Read read in reads)
+                if (!read.IsStillSo(this)) return false;
+            return true;
+        }
+        finally { _notes.Pop(); }
+    }
+
+    private Kept<TValue> WorkOut<TKey, TValue>(Derived<TKey, TValue> what, TKey key) where TKey : notnull
+    {
+        Shelf<TKey, TValue> shelf = _scope.ShelfOf(what);
+        Kept<TValue> fresh = new([]) { IsBeingWorkedOut = true };
+        shelf.Put(key, fresh);
+        _notes.Push(fresh.Reads);
+        try
+        {
+            fresh.Value = what.Work(this, key);
+            fresh.RightFor = State.Stamp;
+            fresh.IsBeingWorkedOut = false;
+            WorkedOut++;
+        }
+        finally
+        {
+            _notes.Pop();
+            if (fresh.IsBeingWorkedOut) shelf.Drop(key);
+        }
+        return fresh;
+    }
+
+    private After Carry(IEnumerable<Step> steps)
+    {
+        Change change = new(this, isPreview: true);
+        foreach (Step step in steps) change.Step(step);
+        return new(this, change.Facts.ToSeq());
+    }
+
+    private T Aside<T>(Func<T> look)
+    {
+        if (_scope.Depth == DeepestPreview) throw new InvalidOperationException("A preview that needs its own preview.");
+        GameState before = State;
+        _scope = new(_scope);
+        _notes.Push(null);
+        T found;
+        try { found = look(); }
+        finally
+        {
+            _notes.Pop();
+            _scope = _scope.Below!;
+            State = before;
+        }
+        Notes?.Add(new ReadOfState(before.Stamp));
+        return found;
+    }
+}

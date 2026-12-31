@@ -1,0 +1,52 @@
+namespace Misfits.Core;
+
+/// <summary>Hands out dice for a purpose and what they are about: the subject, then the count. The game's own or, for an estimate, test dice.</summary>
+public delegate Dice DiceBox(string purpose, params ReadOnlySpan<long> about);
+
+/// <summary>
+/// Our own dice. The same game, purpose, subject and count always throw the same, so more dice in one system never change another's.
+/// A class, not a value: whoever is handed the dice goes on where the last one stopped.
+/// </summary>
+public sealed class Dice
+{
+    private const ulong Stride = 0x9E3779B97F4A7C15;
+    private ulong _state;
+
+    internal Dice(ulong seed, string purpose, ReadOnlySpan<long> about)
+    {
+        _state = Mix(seed ^ HashOf(purpose));
+        foreach (long number in about) _state = Mix(_state + Stride ^ (ulong)number);
+    }
+
+    /// <summary>A whole number from 0 up to, not including, this one.</summary>
+    public int Below(int number)
+    {
+        ArgumentOutOfRangeException.ThrowIfNegativeOrZero(number);
+        // The last, incomplete round of numbers is thrown again, or the low ones would come a little more often.
+        ulong end = ulong.MaxValue - ulong.MaxValue % (ulong)number, thrown;
+        do thrown = Next(); while (thrown >= end);
+        return (int)(thrown % (ulong)number);
+    }
+
+    public bool Chance(Share share) => Below(Share.Whole) < share.Parts;
+
+    public T Pick<T>(IReadOnlyList<T> from) => from[Below(from.Count)];
+
+    private ulong Next() => Mix(_state += Stride);
+
+    // SplitMix64.
+    private static ulong Mix(ulong z)
+    {
+        z = (z ^ z >> 30) * 0xBF58476D1CE4E5B9;
+        z = (z ^ z >> 27) * 0x94D049BB133111EB;
+        return z ^ z >> 31;
+    }
+
+    // FNV-1a: .NET's own hash of a text differs from one start to the next.
+    private static ulong HashOf(string text)
+    {
+        ulong hash = 14695981039346656037;
+        foreach (char letter in text) hash = (hash ^ letter) * 1099511628211;
+        return hash;
+    }
+}
