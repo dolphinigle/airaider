@@ -209,7 +209,7 @@ Where each system's rules stand, and in which step it is built. The modules they
 - **What this can't prove:** Steam's login and payment, the way over the internet, many players at once.
 - **When:** a throwaway trial worked on 30 December 2026 ([E-0760](../../experiments/E-0760-throwaway-a-windows-game-built-on-this-linux-pc-and-started-/README.md)); the real starter, written from scratch, in step 2, with the first thing that draws; the server from step 3, as section 12 says.
 - **Later:** Steam's beta branch takes the starter's place; the game itself doesn't change.
-- **We ship Windows only, for now** (3948). No Linux or Mac version of our own; the Linux build is only our tool here. *Claude's:* so every check that can differ by system (the start, saving, files, speed) is also done on the Windows PC, and the build fails if the game's own DLL is missing from it (E-0760).
+- **We ship for Windows and Linux** (4071, replaces 3948), no Mac version. *Claude's:* one command builds both from the same code, and the build fails if the game's own DLL is missing from either (E-0760); every check that can differ by system (the start, saving, files, speed) is done on both, Linux on this PC and Windows on the designer's; file names keep to small letters, since Linux tells them from capitals and Windows doesn't; the Linux version runs in Steam's own Linux surroundings, tried once Steam opens.
 
 ## 11. How it is checked
 

@@ -139,7 +139,7 @@ From [Valve's page on uploading](https://partner.steamgames.com/doc/sdk/uploadin
 - Things in a pack must **keep their order and place.** Whatever moves is sent again. A table of places inside the pack changes everywhere at once.
 - No times or file names inside, no compression over the whole pack, no encryption: Steam does both by itself.
 
-**One depot** for Windows *(Claude's)*. Languages need none: there is no text in the pictures (v6-build section 6). A depot of its own only for an extra download from the table above.
+**Three depots** *(Claude's; Windows and Linux, 4071):* the packs, one for both systems and nearly all of the size; the program for Windows; the program for Linux (about 0.2 GB each). Languages need none: there is no text in the pictures (v6-build section 6). A depot of its own only for an extra download from the table above.
 
 ## 3. Names and packs
 

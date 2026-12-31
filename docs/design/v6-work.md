@@ -30,7 +30,7 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands.
 | 2.7 | **The text game:** one printer for all views, buttons with numbers, previews | screens 5 | the made-up module can be played whole |
 | 2.8 | **The app and the Kit, first part:** `Screen`, words, paper, button, list, popup, dialog, tooltip ...; menu, save, load, an empty Options box | screens 3 "First", 4 | the page that shows every piece in every state stands beside the accepted pictures, also in the long made-up language |
 | 2.9 | **Pictures and sounds:** `sets.json`, packer, loader, sound player | media 3, 4, 5, 7 | **the twelve measurements of v6-media.md part 7 are made,** on this PC and on one with built-in graphics, and the open choices there are settled in that page |
-| 2.10 | **The Windows starter, and version numbers** (C44): every build has its number, in the game, in each save and error report | build 9, 10a | one command here, and the designer's other PC has the new build |
+| 2.10 | **The Windows starter, and version numbers** (C44): every build has its number, in the game, in each save and error report | build 9, 10a | one command here builds the Windows and the Linux game (4071), and the designer's other PC has the new build |
 | 2.11 | **The lag test:** a script that plays and measures every frame | build 1 | it catches a pause of 20 ms put in on purpose |
 | 2.12 | **The hardest picture first:** the fort with its paper sheets, still, with real art | concept-art "The fort screen" | a fresh look finds no difference that matters; the designer sees it |
 | 2.13 | **The made-up module through everything** | | v6-build section 12, step 2; then it is deleted |
@@ -122,7 +122,7 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands.
 | 7.6 | **Balance** (v6-todo C25) | [balance.md](balance.md)'s own proofs |
 | 7.7 | **All content in:** what was still growing (converters run once more), the gap B48, every finished picture in its pack (C28), last words of the screens | the check is green, no yellow without a reason |
 | 7.8 | **Older saves open; packs as Steam wants them** | a save of an older build; one changed picture sends under 5 MB |
-| 7.9 | **Steam** (S6: part 7, G; C31, C32)**:** account, sign-in, payment, page, trailer, demo, the questions on AI and age, terms and privacy policy | a real purchase of our own |
+| 7.9 | **Steam** (S6: part 7, G; C31, C32)**:** account, sign-in, payment, page, trailer, demo, the questions on AI and age, terms and privacy policy | a real purchase of our own; the game starts from Steam on Windows and on Linux |
 | 7.10 | **Testers play** | the designer says it is good |
 
 **The account at Steam takes weeks,** so its papers begin when step 3 does.
