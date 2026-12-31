@@ -23,7 +23,7 @@
 
 | Part | What |
 |---|---|
-| **The story** | the letter. AI on: written by the AI from their traits, bio and memories (the rarer ones only when there are too many). AI off: made from what we write ahead. How: "The letter" below |
+| **The story** | the letter. AI on: written by the AI from their traits, bio and memories (the same 3 to 5 as with the AI off, 4251). AI off: made from what we write ahead. How: "The letter" below |
 | **New job** | what they do now; "retiree" is a job too |
 | **New home** | one of the nine faction zones |
 | **Home type** | farm, village and so on: the list below |
@@ -38,15 +38,16 @@
 |---|---|---|---|
 | **Greetings** | hello, in their own way; half the time the life's own, half the time a common one (4246) | each life: 1; and common ones: archetype, gender | 39,690 + 315 × 30 = 49,140 |
 | **What I do now** | the new job, the home, the zone, how it goes | archetype, top skill when they leave, that skill under 15 or 15 and more, gender | 315 × 21 × 2 × 3 versions = 39,690 |
-| **Memories of your fort** | their top 3 or 4 memories | archetype, kind of memory, gender | 315 × 44 *(Claude's count)* × 2 versions, 10 for joining = 30,240 |
+| **Memories of your fort** | 3 to 5 memories, Epic and rarer (4251) | archetype, kind of memory, gender | 315 × 44 *(Claude's count)* × 2 versions, 10 for joining = 30,240 |
 | **Farewell** | goodbye, in their own way, going with the new life (4246; no common ones) | each life: 1 | 39,690 |
 
 315 = 150 archetypes for both genders, 15 for one. **158,760 texts** (the versions: the designer, 4178), against 47,880 background stories.
 
 *Claude's proposals, wait for the designer:*
 
-- **44 kinds of memory, not 68** (E-0778 `letters.py`, `MEM`): only Uncommon and rarer, as on the page under the letter; not one's own leaving; not one's own coming back, since the second letter is the first one (4209); events and free text stand on that page only, since nothing true can be written ahead about a title.
-- **At most one memory of a kind in a letter,** oldest first; each is a whole short paragraph that can stand beside any other.
+- **44 kinds of memory, not 68** (E-0778 `letters.py`, `MEM`): only Uncommon and rarer, as on the page under the letter; not one's own leaving; not one's own coming back, since the second letter is the first one (4209); events and free text stand on that page only (the designer, 4252), since nothing true can be written ahead about a title. With the AI on they may be told.
+- **3 to 5 memories, Epic and rarer** (the designer, 4251). More than five: the five rarest, by chance among equals. Fewer than three: their next rarest, Rare and then Uncommon, up to three *(Claude's reading)*. *Test:* a merc with one Legendary, one Epic and four Rare tells the two and one of the Rare.
+- **At most one memory of a kind in a letter;** the rarest stands first, the oldest first among equals (4251); each is a whole short paragraph that can stand beside any other.
 - **All versions are written together** (the designer, 4179): a writer who sees them side by side makes them differ. *Claude's:* one writer writes a whole archetype, his and hers: all jobs, all memories, then every greeting and farewell from the finished lives. The three versions of *What I do now* are three different jobs.
 - **"Joined the company" gets 10 versions,** like the greeting: it is Legendary, so it stands in every letter.
 - **The writer is told first of all: this is written by a retired MERCENARY** (the designer, 4188). *Claude's reading:* they fought for pay for a living, and that shows in how they live and what they compare things with: the baker still sits facing the door, the shepherd keeps watch over the sheep as on a camp night. The fighting is behind them, they look back on it, and they do not write as if they still worked here. Shown through what they do, never as a joke in every line. **Never "I was a thrall and I retired"** (4189, 4190): thralls never retire; only a merc does, after 16 weeks as a merc. A merc who came as a captive may write about that, as Vildrid does in the sample: they became a mercenary, and it is the mercenary who retires.
@@ -518,7 +519,7 @@
 
 - **When:** the merc leaves at End week ([mail-room.md](mail-room.md)); the epilogue is made as Retire is pressed, so that the AI has time, and unseen until the paper ([Retirement.md](v6-modules/Retirement.md)); once, and kept on them as it was written, with its job, home, zone and pose. The newspaper and their letter in the Mail Room show that same one.
 - **Retiring a second time uses the same epilogue again** (the designer, 4209): the same letter, job, home, zone and pose; nothing is drawn or written anew, by the AI neither. So it stays on them while they are back at the fort. *Test:* a baker comes back, serves 16 weeks more, retires: a baker in the same bakery, the same letter; only the Memories page under it has grown.
-- **AI off, in this order:** the life, one of three by archetype, gender, best skill and that skill under 15 or 15+; the zone, any that has such a home; the greeting, by a coin: the life's own or one of the 30 common ones, none twice before all were used; the farewell, the life's own (4246); three or four memories, the rarest first, one of a kind, shown from the oldest; one of two texts for each. Then {name}, {place}, {skill}, {zone} are filled in. The newspaper's title: one of the job's five (4212), with the name in; on coming back one of the five of the job they leave (4221).
+- **AI off, in this order:** the life, one of three by archetype, gender, best skill and that skill under 15 or 15+; the zone, any that has such a home; the greeting, by a coin: the life's own or one of the 30 common ones, none twice before all were used; the farewell, the life's own (4246); three to five memories, picked and ordered by rarity (4251), one of a kind; one of two texts for each. Then {name}, {place}, {skill}, {zone} are filled in. The newspaper's title: one of the job's five (4212), with the name in; on coming back one of the five of the job they leave (4221).
 - **AI on:** titles, letter and comments are the AI's (4223). One call gives job, home (one of the 43), zone, pose and the whole letter. No answer in time, or a home that is not on the list: the way above.
 - **Who comments in the paper** on somebody retiring or coming back (the designer, 4245): somebody close to them (partner, family, best friend) with the lines for that, else a comrade who gets on with them; never somebody who cannot stand them. *Test:* Dagg retires, only a sworn enemy is left at the fort: no comment. The retiree's own words stand there too.
 - **The tables:** jobs and homes (E-0778 `jobs.txt`, `homes.txt`), lives (`lives/`), then the concepts with the pose (`concepts/`, only for the writer; the game needs the pose), then the texts.

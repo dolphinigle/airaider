@@ -19,7 +19,7 @@ This is their whole entry in the game's core document. Read it closely; everythi
 
 {ENT[a][1]}
 
-**The letter is written by a retired MERCENARY** to the leader of the company and the comrades who still live at the fort. Its parts, in order: a greeting, what I do now, three or four memories of the fort, the farewell. **What I do now and the memories are written. You write the beginning and the end: for each life its own greeting and its own farewell,** so that the whole letter belongs to that life. Then twenty common greetings, which can stand before any life.
+**The letter is written by a retired MERCENARY** to the leader of the company and the comrades who still live at the fort. Its parts, in order: a greeting, what I do now, three to five memories of the fort, the farewell. **What I do now and the memories are written. You write the beginning and the end: for each life its own greeting and its own farewell,** so that the whole letter belongs to that life. Then twenty common greetings, which can stand before any life.
 
 # The tone
 

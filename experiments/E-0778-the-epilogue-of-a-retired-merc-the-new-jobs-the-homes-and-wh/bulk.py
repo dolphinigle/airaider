@@ -29,7 +29,7 @@ This is their whole entry in the game's core document. Read it closely; everythi
 
 # How the game uses it
 
-A letter has four parts: a greeting, what I do now, three or four memories of the fort, a farewell. The game puts them together from what you write: **any greeting, any one life, any memories and any farewell can meet in one letter.** So each part is whole by itself. Greetings and farewells say nothing of the new job, and a memory says nothing of the other memories.
+A letter has four parts: a greeting, what I do now, three to five memories of the fort, a farewell. The game puts them together from what you write: **any greeting, any one life, any memories and any farewell can meet in one letter.** So each part is whole by itself. Greetings and farewells say nothing of the new job, and a memory says nothing of the other memories.
 
 # The tone
 
