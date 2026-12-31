@@ -74,7 +74,7 @@ Tiers 5 and 6 have outside pieces but no rooms (C1 of [v6-todo.md](../v6-todo.md
 | **Goals; treasure chests; papers of a new tier; carved strips; foyers of the reveal** | 55, 2 more with B61; 36; 24; 108, 2 more; 34 | up to 2048 × 2048 | WebP, about 38 MB | `R/docs/img/concept-art/`: `goals`, `lootbox/boxes`, `prestige`, `merc/strips` and `building-strips` and `dialog-strips`, `opening/samples` | a home. Which foyers are final: six (E-0744 `hall/`) | `boxes.json`; `hall.json` |
 | **The interface's own pieces** | not counted | | not drawn yet | | C37 of v6-todo; with it the letter: open envelope, letter paper with its airmail edge, the stamp's frame, the wax heart (4216, 4228) | |
 
-**The events still missing *(est.)*:** the tables hold about 33,500 stories, and every one gets a picture of its own in the end (4065): × 607 KB = 20.4 GB. Without one today: 1,670 new stories (C55), 937 older ones, and the rest of the men-only and women-only ones (B25). Drawing stands still until the designer says so.
+**The events still missing *(est.)*:** the tables hold about 33,500 stories, and every one gets a picture of its own in the end (4065): × 607 KB = 20.4 GB. Without one today: 1,790 new stories (C55), 937 older ones, and the rest of the men-only and women-only ones (B25). Drawing stands still until the designer says so.
 
 ### Sound, music, fonts, effects
 

@@ -126,5 +126,6 @@ if __name__ == '__main__':
     import rooms_in; rooms_in.put_in()  # the Holiday Room's and the Mail Room's events, e8088 on (D-1103 point 4164)
     import homes_in; homes_in.put_in()  # one for each home of a retired merc, e8099 on (D-1103 point 4199)
     import past_in; past_in.put_in()  # 30 for the backgrounds Mercenary and Shaman, e8142 on (D-1103 point 4225)
+    import raids_in; raids_in.put_in()  # raiders are coming, five more a kind, e8172 on (D-1103 point 4238)
     import poses; poses.put_in()  # every named person has a sprite pose (D-1103 point 4080)
     subprocess.run([sys.executable, 'weights.py'], check=True, stdout=subprocess.DEVNULL)  # how likely each random event is (points 3984, 3985)

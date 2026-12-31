@@ -98,7 +98,7 @@ Every week the newspaper brings one kind of news: what must come (raiders, debt 
 
 | Table | Rows today | Fields |
 |---|---|---|
-| `final/four.jsonl` | 7,307 (1 January 2027): 61 must, 356 queued, 6,890 random; the category events, disasters, recovery, pairs, homes and the two new buildings are in it | id, slot, star, good or bad, conditions (`when`), effects (`does`), four stories; `weight` *(comes with the import, rule 8)* |
+| `final/four.jsonl` | 7,337 (1 January 2027): 91 must, 356 queued, 6,890 random; the category events, disasters, recovery, pairs, homes and the two new buildings are in it | id, slot, star, good or bad, conditions (`when`), effects (`does`), four stories; `weight` *(comes with the import, rule 8)* |
 | `final/one.jsonl`, queued part | 1,118: 749 of the family (pregnancy, birth, first birthday, return, wedding), 369 of brewing, starts and ends between factions, first times and *may raid* | the same with one or two stories |
 | **Retired; came back** | 2 rows of our own, no list: 3★ for every purpose (4214). Title, letter and comments come from Retirement's `Epilogue`; the picture is the home with the merc's own sprite in it | |
 | `final/fame.jsonl` | 342: tiers 2 to 20 × 9 countries × kind faction or other | tier, country, stories |
@@ -134,7 +134,7 @@ A story: who it is written for (men, women, both; `A` and `B` a man or a woman),
 | `favour` 90, `debt` 9, `envoy` 11 | of faction `f` | hates us, cold, friendly, trusts us, honours us | Factions `LikesUs`, `MayCollect`, `SendsFirstEnvoy` |
 | `relation` 162, `brewing` 60 | between `f` and `g` | six shapes | Factions `InRelation`, `RelationIsBrewing` |
 | `famous` 25 | tier | | Prestige `TierAtLeast` |
-| `raid_coming` 30, `raid_lost` 12 | by whom | 6 raiders | own `RaidIsComing`, `RaidWasLost` |
+| `raid_coming` 60, `raid_lost` 12 | by whom | 6 raiders | own `RaidIsComing`, `RaidWasLost` |
 | `vacation` 4 | is on vacation | | Vacation `OnVacation` |
 | `retired` 47 | somebody is retired (4 rows, nobody named); or lives in this home, and is `A`, named (43 rows, one a home) | 43 homes | Retirement `SomebodyRetired`, `RetiredLivesIn`. **The only words that see somebody who isn't here** |
 | `any_of` 3 | one of two | | Core `AnyOf` |

@@ -389,7 +389,7 @@ Decorations' marks stay in the row, since people wrote them. The old field `type
 | Source | What is coming | Converter |
 |---|---|---|
 | Events | no more are planned; whatever a session still adds comes in the same form. **The family's 749** are in `one.jsonl` with `fits` (which couple the picture shows); they come by Relations' facts, not by conditions; `{C}` is the child's name | 10 |
-| Events' pictures | 1,670 new stories without one (C55); men only and women only (B25): a telling "both" gets two more pictures, not two more tellings | the check |
+| Events' pictures | 1,790 new stories without one (C55); men only and women only (B25): a telling "both" gets two more pictures, not two more tellings | the check |
 | Looks | the sheets of the 325 new (B50, from 6 January); rows, backgrounds and who gets them are there; then sounds and marks | 7 |
 | The retired | letters and lives, archetype by archetype (B60); the 42 homes' pictures (B61) | 9 |
 | Decorations, goals' drawings | one of each for the two new goals (B61) | 11 |
@@ -427,6 +427,6 @@ Known and listed in [v6-todo.md](../v6-todo.md): B17, B18, B25, B39, C1, C2, C28
 | 7 | **Goal p4** can't be finished before prestige tiers 22 to 25 exist | nobody: "A great name" stays as it is; its last steps can't be reached at Early Access (3845) | the check lets this one pass by name |
 | 8 | **Goal n2,** "Store enough food before winter": enough is nowhere measured | [Records.md](v6-modules/Records.md) | one number |
 | 9 | **The 41 special upgrades** (Medium quests, Strong lean, Do not drop, …) are names without data; what they do is in v5's code and on the modules' pages | the implementor | 41 rows by hand |
-| 11 | **937 older and 1,670 new stories have no picture of their own yet** (beside the men-only and women-only ones). Every story is meant to have one (4065, [events.md](events.md)); nine events have none at all until then | folder 2, with B25 and C55 | the import leaves such a story out until its picture is there *(Claude's)*, and the check counts them |
+| 11 | **937 older and 1,790 new stories have no picture of their own yet** (beside the men-only and women-only ones). Every story is meant to have one (4065, [events.md](events.md)); 339 events have none at all until then | folder 2, with B25 and C55 | the import leaves such a story out until its picture is there *(Claude's)*, and the check counts them |
 | 13 | **A look's row is spread over six places,** two of them only on this machine (`raw:E-0737/people.json`, `data2`) | converter 7, soon | lost disk = lost list. The finished file belongs in the repo now |
 | 15 | **No list of the screens' own words.** The moments at which somebody speaks are the groups and names in E-0684's files; which one is said when: [Quests.md](v6-modules/Quests.md) rule 34a, [Records.md](v6-modules/Records.md) | the implementor, with the screens | grows with them |
