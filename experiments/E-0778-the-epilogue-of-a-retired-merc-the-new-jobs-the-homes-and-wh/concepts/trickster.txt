@@ -1,0 +1,252 @@
+m | Melee | low | 1 | masked avenger @ Town house | A playful man who fights small crooks by making fools of them. | attack
+m | Melee | low | 2 | pirate @ Ship | A prankster who likes the pirate life because the crew laughs a lot. | celebrate
+m | Melee | low | 3 | night watchman @ Town hall | A joker who finds the night watch too quiet. | walk
+m | Melee | high | 1 | masked avenger @ Town house | A famous masked hero who enjoys that nobody suspects him. | idle
+m | Melee | high | 2 | pirate @ Ship | A famous pirate who wins his fights with tricks and hurts few people. | attack
+m | Melee | high | 3 | arena champion @ Arena | A champion who fools his opponents and makes the whole arena laugh. | celebrate
+m | Ranged | low | 1 | trapper @ Cabin in the woods | A sly man who enjoys setting traps but misses having people to prank. | work
+m | Ranged | low | 2 | trick archer @ Circus | A playful man who likes surprising people with his trick shots. | work
+m | Ranged | low | 3 | gatekeeper @ Castle | A cheeky man who jokes with everyone who comes through the gate. | talk
+m | Ranged | high | 1 | trick archer @ Circus | A famous archer who pretends to miss and then hits everything. | work
+m | Ranged | high | 2 | royal huntsman @ Castle | A great hunter who has to behave himself around the king. | idle
+m | Ranged | high | 3 | arena champion @ Arena | A champion archer who loves to keep the crowd guessing. | celebrate
+m | Magic | low | 1 | stage magician @ Circus | A prankster who is happy that people now pay to be fooled. | work
+m | Magic | low | 2 | hypnotist @ Circus | A playful man who makes people do silly things and laugh about it afterwards. | work
+m | Magic | low | 3 | fortune teller @ Market | A joker who tells people funny fortunes and sends them off smiling. | talk
+m | Magic | high | 1 | stage magician @ Circus | A world-famous magician who still giggles at his own tricks. | celebrate
+m | Magic | high | 2 | flying carpet weaver @ Caravan | A master weaver who makes flying carpets with a playful mind of their own. | work
+m | Magic | high | 3 | hypnotist @ Circus | A great hypnotist who takes care never to embarrass anyone badly. | talk
+m | Spirit | low | 1 | ghost keeper @ Graveyard | A prankster who gets on well with ghosts because they like scaring people too. | talk
+m | Spirit | low | 2 | fortune teller @ Circus | A joker with a real gift whom nobody quite believes. | talk
+m | Spirit | low | 3 | shaman @ Nomad camp | A cheerful shaman who believes that the spirits like a good joke. | work
+m | Spirit | high | 1 | ghost keeper @ Graveyard | A famous ghost keeper who cheers up sad ghosts with pranks. | celebrate
+m | Spirit | high | 2 | shaman @ Nomad camp | A great shaman who is respected by everyone and still plays tricks on them. | leisure
+m | Spirit | high | 3 | curse breaker @ Town house | A clever man who beats nasty curses by tricking them. | work
+m | Leadership | low | 1 | ringmaster @ Circus | A playful man who loves telling the crowd that something is about to happen. | talk
+m | Leadership | low | 2 | theatre owner @ Theatre | A joker who runs a small theatre and puts on only comedies. | work
+m | Leadership | low | 3 | night watch sergeant @ Town hall | A prankster who keeps his watchmen awake with jokes. | work
+m | Leadership | high | 1 | ringmaster @ Circus | A man who runs the most famous circus and plays pranks on his performers. | work
+m | Leadership | high | 2 | bandit chief @ Bandit hideout | A bandit chief who robs the rich with tricks and never with blood. | work
+m | Leadership | high | 3 | theatre owner @ Theatre | A famous theatre owner who is proudest when the whole house laughs. | celebrate
+m | Negotiation | low | 1 | shopkeeper @ Shop | A cheeky man who runs a small shop for jokes and pranks. | work
+m | Negotiation | low | 2 | market trader @ Market | A playful trader who sells well because he makes people laugh. | talk
+m | Negotiation | low | 3 | auctioneer @ Market | A lively man who likes keeping the bidders in suspense. | work
+m | Negotiation | high | 1 | auctioneer @ Market | A famous auctioneer whose sales are as much fun as a show. | work
+m | Negotiation | high | 2 | innkeeper @ Tavern | A popular innkeeper whose guests expect a prank and come back anyway. | talk
+m | Negotiation | high | 3 | envoy @ Castle | A playful envoy who makes peace by getting enemies to laugh together. | work
+m | Intimidation | low | 1 | ringmaster @ Circus | A joker who enjoys giving the crowd a little fright before the fun. | work
+m | Intimidation | low | 2 | masked avenger @ Town house | A prankster who scares petty crooks into behaving. | walk
+m | Intimidation | low | 3 | pirate @ Ship | A pirate who plays the terrible villain and tries not to giggle. | work
+m | Intimidation | high | 1 | ringmaster @ Circus | A famous ringmaster who runs a scary show that ends in laughter. | celebrate
+m | Intimidation | high | 2 | bandit chief @ Bandit hideout | A feared bandit chief who is really a big joker at home. | leisure
+m | Intimidation | high | 3 | pirate @ Ship | A dreaded pirate who wins by bluffing and hardly ever has to fight. | idle
+m | Roguery | low | 1 | stage magician @ Circus | A man with quick hands who enjoys doing small tricks every evening. | work
+m | Roguery | low | 2 | court jester @ Castle | A prankster who is glad to have pranks as his job. | celebrate
+m | Roguery | low | 3 | smuggler @ Harbour | A sly man who smuggles mostly for the fun of looking innocent. | walk
+m | Roguery | high | 1 | court jester @ Castle | A famous jester who is the only one allowed to fool the king. | work
+m | Roguery | high | 2 | stage magician @ Circus | A master of tricks who has trouble finding anyone who can fool him. | idle
+m | Roguery | high | 3 | thief @ Town house | A master thief who steals for fun and gives most of it back. | walk
+m | Lore | low | 1 | map maker @ Harbour | A playful man who makes good maps and hides small jokes in them. | work
+m | Lore | low | 2 | storyteller @ Tavern | A joker who tells tall stories and loves it when people believe them. | work
+m | Lore | low | 3 | relic dealer @ Shop | A known prankster who has trouble convincing people that his relics are real. | talk
+m | Lore | high | 1 | treasure hunter @ Old ruins | A famous treasure hunter who admires the people who built the old traps. | work
+m | Lore | high | 2 | novelist @ Town house | A famous writer who loves to fool his readers until the last page. | work
+m | Lore | high | 3 | lawyer @ Town hall | A brilliant lawyer who knows every trick and finds the court too serious. | talk
+m | Doctor | low | 1 | bath keeper @ Hot spring | A cheerful man who runs a bath where guests relax and laugh. | rest
+m | Doctor | low | 2 | apothecary @ Shop | A joker who has learned to be serious when it comes to medicine. | work
+m | Doctor | low | 3 | ship’s doctor @ Ship | A playful doctor who distracts sailors with jokes while he treats them. | work
+m | Doctor | high | 1 | apothecary @ Shop | A famous apothecary who enjoys making bad medicine taste good. | work
+m | Doctor | high | 2 | nurse @ House of healing | A wonderful nurse who believes that laughing helps sick people. | talk
+m | Doctor | high | 3 | herbalist @ Swamp hut | A great herbalist who lives far out and is glad of every visitor. | walk
+m | Alchemy | low | 1 | firework maker @ Laboratory | A mischievous man who loves a job full of loud bangs. | celebrate
+m | Alchemy | low | 2 | potion maker @ Swamp hut | A prankster who makes harmless potions with funny effects. | work
+m | Alchemy | low | 3 | moonshiner @ Bandit hideout | A sly man who enjoys brewing in secret for a merry crowd. | work
+m | Alchemy | high | 1 | firework maker @ Laboratory | A famous firework maker who always keeps a surprise for the end. | work
+m | Alchemy | high | 2 | potion maker @ Laboratory | A great potion maker whose helpers never dare to drink anything he offers. | idle
+m | Alchemy | high | 3 | witch @ Swamp hut | A powerful witch who uses his brews for pranks and never for harm. | work
+m | Athletics | low | 1 | juggler @ Circus | A playful juggler who likes pretending that he is about to drop everything. | work
+m | Athletics | low | 2 | coconut picker @ Fishing village | A joker who likes sitting up in the trees and teasing people below. | leisure
+m | Athletics | low | 3 | acrobat @ Circus | An excitable man who is happy tumbling about with other funny people. | work
+m | Athletics | high | 1 | juggler @ Circus | One of the best jugglers in the world, who still does it for laughs. | celebrate
+m | Athletics | high | 2 | acrobat @ Circus | A star acrobat who loves scaring the crowd with falls that are not real. | work
+m | Athletics | high | 3 | surfer @ Fishing village | A famous surfer who mostly likes fooling around in the waves. | leisure
+m | Survival | low | 1 | frog catcher @ Swamp hut | A prankster who is happy to have all the frogs he could want. | celebrate
+m | Survival | low | 2 | trapper @ Cabin in the woods | A sly man who respects any animal that manages to fool him. | walk
+m | Survival | low | 3 | swamp guide @ Swamp hut | A joker who leads people safely through the swamp and spooks them a little. | work
+m | Survival | high | 1 | treasure hunter @ Old ruins | A great treasure hunter who leaves small pranks for those who come after him. | walk
+m | Survival | high | 2 | wanderer @ Open road | A wandering prankster who always finds new people to fool. | walk
+m | Survival | high | 3 | griffin keeper @ Beast yard | A great keeper who loves griffins because they are as playful as he is. | work
+m | Nature | low | 1 | mushroom grower @ Cave home | A joker who grows mushrooms and enjoys startling visitors in the dark. | idle
+m | Nature | low | 2 | coconut picker @ Fishing village | A cheerful man who has an easy life among people who like his jokes. | rest
+m | Nature | low | 3 | truffle hunter @ Village | A sly man who loves sending the other truffle hunters the wrong way. | walk
+m | Nature | high | 1 | druid @ Sacred grove | A powerful druid who thinks that nature is full of jokes. | work
+m | Nature | high | 2 | potion maker @ Laboratory | A great potion maker who knows every plant that makes people sneeze or giggle. | work
+m | Nature | high | 3 | gardener @ Manor | A famous gardener who built a maze to get the guests lost. | leisure
+m | Animal Handling | low | 1 | snake charmer @ Circus | A playful man who enjoys frightening people with a harmless snake. | work
+m | Animal Handling | low | 2 | goose keeper @ Village | A prankster who likes geese because they are naughty too. | walk
+m | Animal Handling | low | 3 | bird keeper @ Castle | A cheeky man who teaches the castle birds to say rude things. | work
+m | Animal Handling | high | 1 | snake charmer @ Market | A famous snake charmer who loves the moment when the crowd jumps. | celebrate
+m | Animal Handling | high | 2 | beast tamer @ Circus | A great tamer who never bullies his beasts and plays with them instead. | work
+m | Animal Handling | high | 3 | stable master @ Post station | A fine stable master who jokes with tired travellers and spoils their horses. | talk
+m | Cooking | low | 1 | sweet maker @ Shop | A prankster who sells good sweets, with an odd one now and then. | work
+m | Cooking | low | 2 | barkeep @ Tavern | A cheeky barkeep who plays small tricks on his regular guests. | talk
+m | Cooking | low | 3 | ship’s cook @ Ship | A joker who cooks well, though the crew always looks twice at the food. | work
+m | Cooking | high | 1 | sweet maker @ Shop | A famous sweet maker whose sweets never taste the way they look. | work
+m | Cooking | high | 2 | innkeeper @ Tavern | A great cook who runs a merry inn and laughs all day. | celebrate
+m | Cooking | high | 3 | feast master @ Manor | A famous feast master who loves surprising his guests with every dish. | work
+m | Mining | low | 1 | treasure hunter @ Old ruins | A cheerful man who digs for treasure and does not mind finding little. | work
+m | Mining | low | 2 | sculptor @ Art studio | A joker who carves funny figures and makes a small living from them. | work
+m | Mining | low | 3 | builder @ Village | A builder who works well and plays pranks on the others all day. | leisure
+m | Mining | high | 1 | tunnel builder @ Town house | A master builder who makes secret passages for people who love surprises. | work
+m | Mining | high | 2 | treasure hunter @ Old ruins | A famous digger who is delighted when an old tomb tricks him. | celebrate
+m | Mining | high | 3 | sculptor @ Art studio | A great sculptor whose statues look so real that people greet them. | work
+m | Smithing | low | 1 | locksmith @ Shop | A sly man who knows locks well and is teased about it by his customers. | talk
+m | Smithing | low | 2 | enchanter @ Workshop | A playful enchanter who gives everyday things small and silly spells. | work
+m | Smithing | low | 3 | tinker @ Market | A joker who mends pots and chats with everyone at the market. | work
+m | Smithing | high | 1 | inventor @ Laboratory | A famous inventor who started out wanting to build better pranks. | work
+m | Smithing | high | 2 | enchanter @ Workshop | A great enchanter who finds serious orders a little boring. | idle
+m | Smithing | high | 3 | gem cutter @ Shop | A master gem cutter who finds it hard to sit still for so long. | work
+m | Crafting | low | 1 | toymaker @ Shop | A playful man who makes toys and tries them all out himself. | leisure
+m | Crafting | low | 2 | puppeteer @ Market | A joker who lets his puppets be as cheeky as he is. | work
+m | Crafting | low | 3 | carpenter @ Workshop | A mischievous carpenter who likes building furniture with hidden drawers. | work
+m | Crafting | high | 1 | toymaker @ Shop | A famous toymaker who is glad that grown people play with his toys. | work
+m | Crafting | high | 2 | inventor @ Laboratory | A brilliant inventor who builds clever machines that do silly things. | celebrate
+m | Crafting | high | 3 | architect @ Town house | A famous architect who puts false doors in serious houses. | walk
+m | Tailoring | low | 1 | hat maker @ Shop | A cheeky man who sells silly hats and says they look wonderful. | talk
+m | Tailoring | low | 2 | flying carpet weaver @ Caravan | A playful weaver whose small carpets fly well but wobble a bit. | leisure
+m | Tailoring | low | 3 | shoemaker @ Workshop | A prankster who has a quiet life making good, honest shoes. | work
+m | Tailoring | high | 1 | costume maker @ Theatre | A great costume maker who loves turning people into somebody else. | work
+m | Tailoring | high | 2 | flying carpet weaver @ Caravan | A famous carpet weaver who loves taking nervous customers for a ride. | celebrate
+m | Tailoring | high | 3 | hat maker @ Shop | A famous hat maker who gets fine people to wear ridiculous hats. | work
+m | Artistry | low | 1 | court jester @ Castle | A jester who loves his job, even when a joke falls flat. | work
+m | Artistry | low | 2 | puppeteer @ Market | A giggling man who hides behind his puppets and teases people passing by. | leisure
+m | Artistry | low | 3 | juggler @ Circus | A funny juggler who gets more laughs than applause and likes it that way. | work
+m | Artistry | high | 1 | court jester @ Castle | A great jester who can make even the gloomiest court laugh. | celebrate
+m | Artistry | high | 2 | forger @ Art studio | A master forger who fools the experts and then happily tells them. | work
+m | Artistry | high | 3 | juggler @ Circus | A famous juggler who can no longer surprise people so easily. | rest
+w | Melee | low | 1 | masked avenger @ Town house | A mischievous woman who goes out at night and plays tricks on bullies. | walk
+w | Melee | low | 2 | pirate @ Ship | A playful woman who likes outsmarting other ships more than fighting them. | celebrate
+w | Melee | low | 3 | sword teacher @ Fighting school | A sly woman who teaches her students not to fall for tricks. | work
+w | Melee | high | 1 | pirate @ Ship | A famous pirate whose victims laugh about her tricks later. | talk
+w | Melee | high | 2 | masked avenger @ Town house | A famous masked fighter who has great fun making powerful villains look silly. | attack
+w | Melee | high | 3 | sword teacher @ Fighting school | A great sword teacher whose students must always be ready for a prank. | leisure
+w | Ranged | low | 1 | trick archer @ Circus | A cheeky woman who enjoys making the crowd nervous with her bow. | work
+w | Ranged | low | 2 | trapper @ Cabin in the woods | A prankster who likes making clever traps in the quiet woods. | work
+w | Ranged | low | 3 | forest warden @ Sacred grove | A playful warden who chases poachers away by spooking them. | walk
+w | Ranged | high | 1 | trick archer @ Circus | A star archer who invents a new trick whenever people know the old one. | work
+w | Ranged | high | 2 | royal huntsman @ Cabin in the woods | A royal hunter who loves outwitting animals that are hard to fool. | walk
+w | Ranged | high | 3 | archery teacher @ Fighting school | A famous teacher who keeps her archery lessons fun. | work
+w | Magic | low | 1 | stage magician @ Circus | A mischievous woman who loves the surprised faces at her little magic show. | work
+w | Magic | low | 2 | hypnotist @ Circus | A giggling woman who has trouble keeping a straight face while hypnotizing people. | celebrate
+w | Magic | low | 3 | witch @ Swamp hut | A playful witch whom people like once they get used to her jokes. | talk
+w | Magic | high | 1 | stage magician @ Theatre | A famous magician who fills the theatre and never tells how it is done. | work
+w | Magic | high | 2 | witch @ Swamp hut | A mighty witch who uses her great power mostly for mischief. | leisure
+w | Magic | high | 3 | hypnotist @ Circus | A famous hypnotist whom her friends never look in the eye. | idle
+w | Spirit | low | 1 | ghost keeper @ Graveyard | A prankster who is happy to live with ghosts who prank her back. | celebrate
+w | Spirit | low | 2 | fortune teller @ Market | A sly woman who hints at the future and loves the curious faces. | work
+w | Spirit | low | 3 | druid @ Sacred grove | A playful druid who tries to be solemn in the grove and often giggles. | idle
+w | Spirit | high | 1 | ghost keeper @ Graveyard | A great ghost keeper who teaches cruel ghosts to play kinder tricks. | work
+w | Spirit | high | 2 | druid @ Sacred grove | A great druid who has finally learned to enjoy some peace and quiet. | rest
+w | Spirit | high | 3 | exorcist @ Graveyard | A famous exorcist who tricks evil spirits into leaving. | work
+w | Leadership | low | 1 | ringmaster @ Circus | A lively woman who feels at home leading a small and silly circus. | work
+w | Leadership | low | 2 | theatre owner @ Theatre | A prankster who runs a small theatre where the actors never feel safe. | leisure
+w | Leadership | low | 3 | caravan leader @ Caravan | A cheerful leader who shortens the long road with jokes. | walk
+w | Leadership | high | 1 | bandit chief @ Bandit hideout | A famous bandit chief who plans every robbery like a big prank. | work
+w | Leadership | high | 2 | ringmaster @ Circus | A great ringmaster who loves her circus people like a family. | talk
+w | Leadership | high | 3 | feast master @ Manor | A famous feast master who gets stiff nobles to have fun. | work
+w | Negotiation | low | 1 | shopkeeper @ Shop | A cheeky shopkeeper who teases her customers but never cheats them. | talk
+w | Negotiation | low | 2 | barkeep @ Tavern | A playful barkeep who enjoys having a new crowd to fool every night. | work
+w | Negotiation | low | 3 | auctioneer @ Market | A lively woman who sells odd things and makes them sound exciting. | work
+w | Negotiation | high | 1 | matchmaker @ Town house | A sly matchmaker who tricks shy people into meeting each other. | work
+w | Negotiation | high | 2 | caravan trader @ Caravan | A famous trader who looks so innocent that she gets the best prices. | idle
+w | Negotiation | high | 3 | auctioneer @ Market | A great auctioneer who loves teasing rich people into bidding more. | work
+w | Intimidation | low | 1 | ringmaster @ Circus | A mischievous woman who likes telling the crowd how dangerous everything is. | talk
+w | Intimidation | low | 2 | masked avenger @ Town house | A prankster who pretends to be a ghost to frighten off crooks. | leisure
+w | Intimidation | low | 3 | detective @ Town house | A detective who gets the truth out of people with bluffs. | work
+w | Intimidation | high | 1 | bandit chief @ Bandit hideout | A bandit chief who is feared because nobody knows what she will do next. | idle
+w | Intimidation | high | 2 | ringmaster @ Circus | A famous ringmaster who can make a whole crowd scream and then laugh. | work
+w | Intimidation | high | 3 | masked avenger @ Town house | A masked woman who scares even the worst villains and giggles about it. | celebrate
+w | Roguery | low | 1 | court jester @ Castle | A cheeky jester who gets blamed for everything, and usually it was her. | talk
+w | Roguery | low | 2 | thief @ Town house | A playful thief who only takes things that nobody will cry over. | walk
+w | Roguery | low | 3 | hypnotist @ Circus | A prankster whose hypnosis is mostly a trick, but people enjoy it. | work
+w | Roguery | high | 1 | stage magician @ Circus | A famous magician who practises her tricks on everyone she meets. | leisure
+w | Roguery | high | 2 | court jester @ Castle | A great jester who plays pranks on proud nobles and gets away with it. | work
+w | Roguery | high | 3 | hypnotist @ Circus | A master hypnotist who could fool anyone but only does it for fun. | work
+w | Lore | low | 1 | storyteller @ Tavern | A playful storyteller who mixes true stories with nonsense. | work
+w | Lore | low | 2 | novelist @ Town house | A joker who writes funny books and finds the writing a bit lonely. | work
+w | Lore | low | 3 | postmaster @ Post station | A curious prankster who likes a job where every day brings surprises. | work
+w | Lore | high | 1 | treasure hunter @ Open road | A famous treasure hunter who sends her rivals off with false clues. | walk
+w | Lore | high | 2 | antique dealer @ Shop | A great antiques expert who spots every fake because she knows all the tricks. | work
+w | Lore | high | 3 | map maker @ Harbour | A famous map maker who enjoys putting one made-up island on her maps. | leisure
+w | Doctor | low | 1 | bath keeper @ Hot spring | A mischievous bath keeper who likes splashing guests who are too serious. | celebrate
+w | Doctor | low | 2 | herbalist @ Swamp hut | A joker who lives simply and helps people with good herbs. | walk
+w | Doctor | low | 3 | nurse @ House of healing | A playful nurse who is loved by the patients and scolded by the doctors. | talk
+w | Doctor | high | 1 | apothecary @ Shop | A famous apothecary who never jokes about medicine but jokes about everything else. | work
+w | Doctor | high | 2 | herbalist @ Swamp hut | A great herbalist who cures people and makes them laugh on the same day. | work
+w | Doctor | high | 3 | nurse @ House of healing | A famous nurse who tricks stubborn patients into getting well. | work
+w | Alchemy | low | 1 | firework maker @ Laboratory | A playful woman who loves making people jump and then cheer. | work
+w | Alchemy | low | 2 | witch @ Swamp hut | A mischievous witch whose brews turn people funny colours for a day. | work
+w | Alchemy | low | 3 | potion maker @ Laboratory | A prankster who sells useful potions and saves the silly ones for her friends. | leisure
+w | Alchemy | high | 1 | firework maker @ Laboratory | A famous firework maker who is happiest when everybody looks up and laughs. | celebrate
+w | Alchemy | high | 2 | witch @ Swamp hut | A great witch who is known for the best prank potions in the world. | work
+w | Alchemy | high | 3 | potion maker @ Laboratory | A great potion maker who has to test her pranks on herself. | work
+w | Athletics | low | 1 | juggler @ Circus | A cheeky juggler who likes borrowing things from the crowd to throw about. | work
+w | Athletics | low | 2 | acrobat @ Circus | A playful acrobat who enjoys the pranks behind the stage most of all. | leisure
+w | Athletics | low | 3 | coconut picker @ Fishing village | A lively woman who is a good climber and gives everyone a little fright. | work
+w | Athletics | high | 1 | juggler @ Circus | A star juggler who makes very hard tricks look like a joke. | work
+w | Athletics | high | 2 | acrobat @ Circus | A famous acrobat who is sore every evening but would not stop. | rest
+w | Athletics | high | 3 | dancer @ Theatre | A famous dancer who brings mischief into very serious dances. | work
+w | Survival | low | 1 | treasure hunter @ Open road | A playful woman who enjoys the search more than the treasure. | walk
+w | Survival | low | 2 | frog catcher @ Swamp hut | A prankster who catches frogs for a living and keeps some for jokes. | work
+w | Survival | low | 3 | guide @ Caravan | A sly guide who pretends to be lost and always knows the way. | work
+w | Survival | high | 1 | wanderer @ Open road | A wandering joker who is remembered with a smile wherever she has been. | walk
+w | Survival | high | 2 | treasure hunter @ Open road | A great treasure hunter who thinks like the people who hid the treasure. | celebrate
+w | Survival | high | 3 | explorer @ Ship | A famous explorer who is not believed at home because she jokes so much. | talk
+w | Nature | low | 1 | coconut picker @ Fishing village | A joker who loves her lazy life by the sea. | rest
+w | Nature | low | 2 | potion maker @ Laboratory | A playful woman who mixes plants to see what funny thing happens. | work
+w | Nature | low | 3 | flower seller @ Market | A cheeky flower seller who likes brightening up grumpy people. | talk
+w | Nature | high | 1 | forest sage @ Sacred grove | A wise woman of the forest who likes to answer serious questions with jokes. | talk
+w | Nature | high | 2 | potion maker @ Laboratory | A famous potion maker who hides great skill behind a lot of silliness. | work
+w | Nature | high | 3 | gardener @ Manor | A great gardener who cuts the hedges of a serious manor into funny shapes. | work
+w | Animal Handling | low | 1 | bird keeper @ Castle | A playful bird keeper who gets the birds to join in her pranks. | leisure
+w | Animal Handling | low | 2 | snake charmer @ Market | A cheeky snake charmer who is fond of her snake and of startled people. | work
+w | Animal Handling | low | 3 | dog trainer @ Village | A mischievous woman who teaches dogs more tricks than manners. | work
+w | Animal Handling | high | 1 | snake charmer @ Circus | A famous snake charmer who acts scared to give the crowd a thrill. | work
+w | Animal Handling | high | 2 | dog trainer @ Village | A great dog trainer who treats all her training as a game. | celebrate
+w | Animal Handling | high | 3 | beast tamer @ Circus | A star tamer who makes dangerous beasts do very silly things. | work
+w | Cooking | low | 1 | sweet maker @ Shop | A mischievous woman who likes watching people try her strange new sweets. | idle
+w | Cooking | low | 2 | frog catcher @ Swamp hut | A joker who cooks frogs well and enjoys not saying what it is. | work
+w | Cooking | low | 3 | maid @ Castle | A playful maid who makes the hard work in the castle more fun. | leisure
+w | Cooking | high | 1 | sweet maker @ Shop | A famous sweet maker who puts a surprise inside everything. | work
+w | Cooking | high | 2 | cake maker @ Bakery | A great cake maker whose cakes look like anything but cake. | work
+w | Cooking | high | 3 | ship’s cook @ Ship | A brilliant cook who keeps a homesick crew fed and laughing. | talk
+w | Mining | low | 1 | treasure hunter @ Open road | A prankster who digs for treasure and buries jokes for others to find. | leisure
+w | Mining | low | 2 | sculptor @ Art studio | A playful sculptor who makes stone faces of people she knows. | work
+w | Mining | low | 3 | miner @ Mining town | A joker who keeps the other miners cheerful in the dark. | celebrate
+w | Mining | high | 1 | tunnel builder @ Town house | A famous tunnel builder who loves popping up where nobody expects her. | walk
+w | Mining | high | 2 | treasure hunter @ Old ruins | A great treasure hunter who finds hidden rooms because she would hide them too. | work
+w | Mining | high | 3 | sculptor @ Art studio | A famous sculptor who is asked for serious statues and always adds a joke. | work
+w | Smithing | low | 1 | enchanter @ Wizard’s tower | A mischievous enchanter who livens up a tower full of serious wizards. | leisure
+w | Smithing | low | 2 | locksmith @ Shop | A sly locksmith who makes good locks and likes puzzling her customers. | work
+w | Smithing | low | 3 | tinker @ Market | A cheerful tinker who repairs things well and sometimes adds a silly extra. | talk
+w | Smithing | high | 1 | enchanter @ Wizard’s tower | A great enchanter who loves making things that are not what they seem. | work
+w | Smithing | high | 2 | inventor @ Laboratory | A famous inventor who laughs loudest when her machines go wrong. | celebrate
+w | Smithing | high | 3 | bell founder @ Workshop | A playful master who loves making bells loud enough to startle a whole town. | work
+w | Crafting | low | 1 | puppeteer @ Market | A playful puppeteer who loves making tired market people laugh. | work
+w | Crafting | low | 2 | toymaker @ Shop | A mischievous toymaker who likes toys that jump out at people. | work
+w | Crafting | low | 3 | potter @ Workshop | A joker who makes plain pots and a few cups that spill on purpose. | work
+w | Crafting | high | 1 | toymaker @ Shop | A famous toymaker who never had to stop playing. | leisure
+w | Crafting | high | 2 | clockmaker @ Workshop | A great clockmaker whose clocks do something funny every hour. | work
+w | Crafting | high | 3 | inventor @ Laboratory | A great inventor who wants people to laugh first and be amazed second. | talk
+w | Tailoring | low | 1 | maid @ Castle | A maid who sews well and looks innocent whenever something odd happens. | idle
+w | Tailoring | low | 2 | hat maker @ Shop | A playful hat maker who tries on more hats than she sells. | leisure
+w | Tailoring | low | 3 | flying carpet weaver @ Caravan | A cheerful weaver who likes travelling and making simple flying carpets. | work
+w | Tailoring | high | 1 | costume maker @ Theatre | A famous costume maker who sometimes sneaks on stage in disguise. | walk
+w | Tailoring | high | 2 | flying carpet weaver @ Caravan | A master weaver whose flying carpets are the most fun to ride. | work
+w | Tailoring | high | 3 | tailor @ Shop | A great tailor whose customers check their clothes for jokes before they pay. | talk
+w | Artistry | low | 1 | clown @ Circus | A prankster who has found the right job as a clown. | work
+w | Artistry | low | 2 | court jester @ Castle | A jester who likes cheering up the servants more than the nobles. | talk
+w | Artistry | low | 3 | puppeteer @ Market | A mischievous woman whose puppets play the pranks she cannot play herself. | work
+w | Artistry | high | 1 | court jester @ Castle | A famous jester who knows exactly how far a joke can go. | work
+w | Artistry | high | 2 | juggler @ Circus | A great juggler who makes the crowd laugh and gasp at the same time. | work
+w | Artistry | high | 3 | forger @ Town house | A brilliant forger who copies famous paintings as a joke on proud collectors. | work

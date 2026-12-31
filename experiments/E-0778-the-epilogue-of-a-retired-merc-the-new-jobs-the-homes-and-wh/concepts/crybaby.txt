@@ -1,0 +1,252 @@
+m | Melee | low | 1 | weaponsmith @ Workshop | A timid man who is glad to make swords instead of fighting with them. | idle
+m | Melee | low | 2 | gatekeeper @ Castle | A friendly man who likes guarding the gate by day but is frightened at night. | talk
+m | Melee | low | 3 | sword teacher @ Fighting school | A friendly man who teaches beginners and is patient when they are scared. | work
+m | Melee | high | 1 | sword teacher @ Fighting school | A famous swordsman who teaches his students that everybody gets scared. | talk
+m | Melee | high | 2 | weaponsmith @ Workshop | A timid man whose swords are famous, and who enjoys his safe, quiet work. | rest
+m | Melee | high | 3 | wrestling coach @ Fighting school | A great coach who is friendly with his wrestlers and cries when they get hurt. | celebrate
+m | Ranged | low | 1 | bowyer @ Workshop | An ordinary man who makes good bows and is happy with a peaceful job. | idle
+m | Ranged | low | 2 | gatekeeper @ Castle | A timid man who feels safe up on the castle wall. | idle
+m | Ranged | low | 3 | falconer @ Castle | A timid man who was scared of the falcons at first and now loves them. | talk
+m | Ranged | high | 1 | bowyer @ Workshop | A famous bow maker who is friendly to everyone who comes to him. | talk
+m | Ranged | high | 2 | shooting champion @ Arena | A champion who loves shooting at targets, because targets are not scary. | celebrate
+m | Ranged | high | 3 | archery teacher @ Fighting school | A great archer who is a gentle teacher and never frightens his students. | work
+m | Magic | low | 1 | flying carpet weaver @ Shop | A man who makes flying carpets but is scared of flying high himself. | idle
+m | Magic | low | 2 | village wizard @ Village | A friendly wizard who helps his neighbours with small, everyday magic. | talk
+m | Magic | low | 3 | enchanter @ Workshop | A timid man who likes making lamps that keep the dark away. | work
+m | Magic | high | 1 | flying carpet weaver @ Shop | A master weaver whose carpets are famous for being safe. | talk
+m | Magic | high | 2 | star watcher @ Wizard’s tower | A man who is scared of the dark but loves looking at the stars. | leisure
+m | Magic | high | 3 | enchanter @ Workshop | A famous enchanter who is still startled when his own spells make a bang. | work
+m | Spirit | low | 1 | bell ringer @ Temple | A man who likes ringing the bells but hates the spiders in the tower. | idle
+m | Spirit | low | 2 | shaman @ Nomad camp | A friendly shaman who is happy that he is never alone in the camp. | talk
+m | Spirit | low | 3 | druid @ Sacred grove | A timid man who loves the forest by day and fears it at night. | walk
+m | Spirit | high | 1 | tea master @ Terraced hill | A great tea master who enjoys a calm life where nothing startles him. | leisure
+m | Spirit | high | 2 | druid @ Sacred grove | A wise druid who has learned that most noises in the woods are harmless. | walk
+m | Spirit | high | 3 | abbot @ Temple | A respected abbot who is kind to frightened people because he knows how it feels. | talk
+m | Leadership | low | 1 | farm overseer @ Farm | A friendly overseer who gets on well with everybody on the farm. | work
+m | Leadership | low | 2 | village elder @ Village | A young elder whom the villagers like, even though he cries easily. | talk
+m | Leadership | low | 3 | harbour master @ Harbour | A friendly man who runs a small harbour and is frightened by storms. | work
+m | Leadership | high | 1 | mayor @ Town hall | A popular mayor who has lamps put up in all the dark streets. | talk
+m | Leadership | high | 2 | village elder @ Village | A respected elder who makes sure that everybody in his village feels safe. | walk
+m | Leadership | high | 3 | theatre owner @ Theatre | A famous theatre owner who puts on happy plays because sad ghosts scare him. | work
+m | Negotiation | low | 1 | shopkeeper @ Shop | An ordinary, friendly man who likes chatting with his customers. | talk
+m | Negotiation | low | 2 | flower seller @ Market | A friendly man who likes selling flowers but is scared of the bees. | talk
+m | Negotiation | low | 3 | guild receptionist @ Town hall | A friendly man who welcomes adventurers and is glad to stay behind himself. | work
+m | Negotiation | high | 1 | innkeeper @ Tavern | A well-known innkeeper who loves a house full of light and people. | talk
+m | Negotiation | high | 2 | dressmaker to the rich @ Shop | A soft-hearted man whom rich ladies like because he is friendly and honest. | talk
+m | Negotiation | high | 3 | matchmaker @ Town house | A famous matchmaker who is good with shy people and cries at weddings. | talk
+m | Intimidation | low | 1 | toll collector @ Post station | A timid man who is relieved when travellers pay without shouting at him. | idle
+m | Intimidation | low | 2 | gatekeeper @ Castle | A man who tries to look stern at the gate but is easily startled. | work
+m | Intimidation | low | 3 | tax collector @ Town hall | A friendly tax collector who is afraid of people’s big dogs. | walk
+m | Intimidation | high | 1 | ship’s captain @ Ship | A famous captain who cries in storms but always brings his crew home. | work
+m | Intimidation | high | 2 | judge @ Town hall | A respected judge who is friendly to people because the court frightens them. | talk
+m | Intimidation | high | 3 | auctioneer @ Market | A famous auctioneer whose loud voice comes from years of wailing. | work
+m | Roguery | low | 1 | locksmith @ Shop | A timid man who likes giving people good locks so they can sleep well. | work
+m | Roguery | low | 2 | pawnbroker @ Shop | A friendly pawnbroker who is scared that some of the old things are haunted. | idle
+m | Roguery | low | 3 | card dealer @ Tavern | A friendly man who enjoys dealing cards but is frightened when players fight. | work
+m | Roguery | high | 1 | stage magician @ Circus | A great magician who sometimes gets a fright from his own tricks. | celebrate
+m | Roguery | high | 2 | forger @ Art studio | A master forger who jumps at every knock on the door. | idle
+m | Roguery | high | 3 | retiree @ Village | A former master thief who is happy that he never has to sneak in the dark again. | rest
+m | Lore | low | 1 | letter writer @ Market | A friendly man who writes letters for people and cries over the sad ones. | work
+m | Lore | low | 2 | town clerk @ Town hall | An ordinary man who likes his safe job but not the dark cellar of old papers. | work
+m | Lore | low | 3 | bookseller @ Shop | A friendly bookseller who does not dare to read the ghost stories he sells. | talk
+m | Lore | high | 1 | librarian @ Library | A learned man who loves the great library but not when it is empty at night. | walk
+m | Lore | high | 2 | map maker @ Harbour | A famous map maker who marks the dangerous places so that others stay safe. | work
+m | Lore | high | 3 | novelist @ Town house | A famous writer of scary stories who frightens himself while writing. | work
+m | Doctor | low | 1 | apothecary @ Shop | A friendly man who likes helping people without having to see blood. | talk
+m | Doctor | low | 2 | animal doctor @ Farm | A gentle man who calms scared animals because he knows how they feel. | work
+m | Doctor | low | 3 | nurse @ House of healing | A kind nurse who is still frightened by blood but stays with his patients. | work
+m | Doctor | high | 1 | herbalist @ Garden cottage | A great healer who likes his quiet cottage and is always glad of visitors. | leisure
+m | Doctor | high | 2 | animal doctor @ Village | A famous animal doctor who can treat anything but cries when it bites. | work
+m | Doctor | high | 3 | apothecary @ Shop | A famous apothecary who makes a medicine that helps people sleep without fear. | work
+m | Alchemy | low | 1 | candle maker @ Workshop | A man who is scared of the dark and likes making candles. | work
+m | Alchemy | low | 2 | herbalist @ Garden cottage | A timid man who grows herbs at home so he need not enter the forest. | leisure
+m | Alchemy | low | 3 | brewer @ Tavern | An ordinary man who brews good beer and likes the cheerful company. | celebrate
+m | Alchemy | high | 1 | perfume maker @ Shop | A famous perfume maker who is glad that perfume does not explode. | work
+m | Alchemy | high | 2 | herbalist @ Garden cottage | A master herbalist who makes the best calming tea and drinks plenty himself. | rest
+m | Alchemy | high | 3 | brewer @ Tavern | A famous brewer who only goes down to the beer cellar with somebody beside him. | talk
+m | Athletics | low | 1 | miller @ Farm | A strong, friendly man who likes the mill but is startled when it creaks. | rest
+m | Athletics | low | 2 | builder @ Village | A friendly man who is a good builder but afraid of high roofs. | idle
+m | Athletics | low | 3 | coconut picker @ Fishing village | A man who climbs up easily but gets scared when he looks down. | rest
+m | Athletics | high | 1 | masseur @ Hot spring | A famous masseur who is happy in a place where everybody is relaxed. | talk
+m | Athletics | high | 2 | surfer @ Fishing village | A great surfer who screams on every big wave and loves it anyway. | celebrate
+m | Athletics | high | 3 | juggler @ Circus | A star juggler who loves the applause but stays away from the circus lions. | celebrate
+m | Survival | low | 1 | ferryman @ Village | A friendly ferryman who likes having people with him all day. | talk
+m | Survival | low | 2 | truffle hunter @ Village | A timid man who feels brave in the woods because his pig is with him. | walk
+m | Survival | low | 3 | fisher @ Farm | An ordinary man who likes fishing at a quiet pond with nothing dangerous in it. | leisure
+m | Survival | high | 1 | griffin keeper @ Beast yard | A great griffin keeper who cried every day until the griffins got used to him. | idle
+m | Survival | high | 2 | mountain guide @ Mountain hut | A famous guide whom people trust because he never takes a dangerous path. | walk
+m | Survival | high | 3 | retiree @ Village | A man who survived every wilderness and now enjoys sleeping behind a locked door. | rest
+m | Nature | low | 1 | fruit grower @ Farm | An ordinary man who likes growing fruit and sharing it with his neighbours. | work
+m | Nature | low | 2 | farmer @ Farm | A friendly farmer who likes the days but finds the farm very dark at night. | work
+m | Nature | low | 3 | tea grower @ Terraced hill | A timid man who enjoys picking tea together with the other growers. | talk
+m | Nature | high | 1 | gardener @ Garden cottage | A famous gardener who loves his garden and still screams at spiders. | work
+m | Nature | high | 2 | herbalist @ Garden cottage | A great herbalist who is glad that plants never jump out at him. | leisure
+m | Nature | high | 3 | tea master @ Terraced hill | A famous tea master who makes nervous guests feel at home. | talk
+m | Animal Handling | low | 1 | shepherd @ Ranch | A shepherd who loves his sheep and is very afraid of wolves. | idle
+m | Animal Handling | low | 2 | dog trainer @ Village | A timid man who feels safe with his dogs around him. | work
+m | Animal Handling | low | 3 | pigeon keeper @ Town house | A friendly man who likes pigeons because they are small and gentle. | leisure
+m | Animal Handling | high | 1 | horse breeder @ Ranch | A famous breeder whose horses are known for being calm. | work
+m | Animal Handling | high | 2 | dog trainer @ Village | A great trainer who is especially good with frightened dogs. | work
+m | Animal Handling | high | 3 | riding teacher @ Ranch | A famous riding teacher who helps people who are scared of horses. | talk
+m | Cooking | low | 1 | baker @ Bakery | A friendly baker who dislikes getting up in the dark but loves the warm bakery. | work
+m | Cooking | low | 2 | sweet maker @ Shop | A man who gives people a sweet when they are sad or scared. | talk
+m | Cooking | low | 3 | noodle cook @ Market | An ordinary, friendly man who enjoys cooking for the market crowd. | work
+m | Cooking | high | 1 | baker @ Bakery | A famous baker who still leads a simple, ordinary life. | work
+m | Cooking | high | 2 | sweet maker @ Shop | A great sweet maker who is proud that his sweets cheer people up. | celebrate
+m | Cooking | high | 3 | cheese maker @ Farm | A famous cheese maker who is afraid of the mice in his cellar. | idle
+m | Mining | low | 1 | builder @ Village | A former miner who is happy to work out in the daylight. | work
+m | Mining | low | 2 | quarry worker @ Mining town | A quarry worker who likes his workmates but cries out at every blast. | work
+m | Mining | low | 3 | stonemason @ Workshop | A timid man who does good stonework but dislikes delivering gravestones. | work
+m | Mining | high | 1 | gem cutter @ Shop | A master gem cutter who is happy that others go down the mines. | idle
+m | Mining | high | 2 | stonemason @ Workshop | A great stonemason who builds strong walls that make people feel safe. | work
+m | Mining | high | 3 | sculptor @ Art studio | A famous sculptor who gets frightened by his own statues in the dark. | work
+m | Smithing | low | 1 | kettle maker @ Workshop | An ordinary man who likes making useful things for people’s kitchens. | work
+m | Smithing | low | 2 | nail and horseshoe maker @ Village | A friendly smith who likes simple work and is wary of kicking horses. | work
+m | Smithing | low | 3 | locksmith @ Shop | A locksmith who has more locks on his own door than anybody else. | idle
+m | Smithing | high | 1 | goldsmith @ Workshop | A famous goldsmith who worries about nothing until he hears a noise at night. | work
+m | Smithing | high | 2 | blacksmith @ Village | A master smith who still yelps when the sparks fly. | work
+m | Smithing | high | 3 | enchanter @ Workshop | A great enchanter who makes armour that keeps frightened people safe. | work
+m | Crafting | low | 1 | shoemaker @ Village | A friendly shoemaker who likes sitting in his shop and chatting. | talk
+m | Crafting | low | 2 | candle maker @ Workshop | A candle maker who enjoys having the brightest house in town. | rest
+m | Crafting | low | 3 | carpenter @ Village | A good carpenter who cries when he hits his thumb. | work
+m | Crafting | high | 1 | toymaker @ Shop | A famous toymaker who makes only friendly toys and never scary ones. | work
+m | Crafting | high | 2 | carpenter @ Village | A master carpenter who builds solid houses that do not creak at night. | work
+m | Crafting | high | 3 | instrument maker @ Workshop | A great instrument maker who plays music when he feels scared. | leisure
+m | Tailoring | low | 1 | clothes mender @ Village | An ordinary man who likes mending clothes and hearing the village news. | work
+m | Tailoring | low | 2 | weaver @ Village | A weaver who enjoys his quiet work until a spider turns up. | work
+m | Tailoring | low | 3 | tailor @ Shop | A friendly tailor who is embarrassed when he cries in front of customers. | idle
+m | Tailoring | high | 1 | tailor @ Shop | A famous tailor who is friendly and a little timid with his grand customers. | work
+m | Tailoring | high | 2 | hat maker @ Shop | A great hat maker who is happy to have such a harmless job. | celebrate
+m | Tailoring | high | 3 | weaver @ Village | A master weaver who makes thick, warm blankets that people love to hide under. | work
+m | Artistry | low | 1 | painter @ Art studio | A timid man who likes painting sunny, peaceful places. | work
+m | Artistry | low | 2 | puppeteer @ Market | A puppeteer who is good at funny plays and afraid of his monster puppet. | talk
+m | Artistry | low | 3 | musician @ Theatre | A musician who is frightened before every show and happy once he plays. | leisure
+m | Artistry | high | 1 | cake maker @ Bakery | A famous cake maker who bursts into tears when a cake falls. | idle
+m | Artistry | high | 2 | singer @ Theatre | A famous singer who moves people to tears and often cries himself. | celebrate
+m | Artistry | high | 3 | instrument maker @ Workshop | A master instrument maker who enjoys making soft and gentle sounds. | leisure
+w | Melee | low | 1 | weaponsmith @ Workshop | A timid woman who likes making weapons for people braver than she is. | talk
+w | Melee | low | 2 | caravan guard @ Caravan | A guard who likes travelling with friends but is scared of camping in the dark. | walk
+w | Melee | low | 3 | sword teacher @ Fighting school | A friendly teacher who shows timid people how to defend themselves. | work
+w | Melee | high | 1 | sword teacher @ Fighting school | A famous swordswoman who still cries out when a student surprises her. | attack
+w | Melee | high | 2 | royal champion @ Castle | A royal champion who cries before every fight and wins anyway. | attack
+w | Melee | high | 3 | weaponsmith @ Castle | A master weaponsmith who feels very safe behind the castle walls. | idle
+w | Ranged | low | 1 | bowyer @ Workshop | A soft-spoken woman who makes good bows and enjoys the quiet. | rest
+w | Ranged | low | 2 | caravan guard @ Caravan | A guard who sees danger early because she is always the first to get scared. | walk
+w | Ranged | low | 3 | retiree @ Village | A timid woman who has put away her bow and enjoys a peaceful life. | rest
+w | Ranged | high | 1 | bowyer @ Workshop | A famous bow maker who is happier in her workshop than on a battlefield. | leisure
+w | Ranged | high | 2 | archery teacher @ Fighting school | A master archer who teaches her students to shoot even with shaking hands. | work
+w | Ranged | high | 3 | falconer @ Castle | A great falconer who feels braver when her falcon is with her. | idle
+w | Magic | low | 1 | flying carpet weaver @ Shop | A friendly carpet weaver who hates it when a carpet takes off by surprise. | talk
+w | Magic | low | 2 | village wizard @ Village | A village wizard who is happy to help, as long as there are no ghosts. | work
+w | Magic | low | 3 | enchanter @ Workshop | An ordinary, friendly woman who likes putting useful magic into household things. | work
+w | Magic | high | 1 | flying carpet weaver @ Shop | A famous carpet weaver who only sells carpets that fly slowly and low. | idle
+w | Magic | high | 2 | magic teacher @ Wizard’s tower | A great wizard who is a kind teacher but frightened by her students’ mistakes. | work
+w | Magic | high | 3 | enchanter @ Workshop | A master enchanter who makes charms against everything she is afraid of. | work
+w | Spirit | low | 1 | shrine keeper @ Temple | A shrine keeper who likes greeting visitors and dislikes being there alone at night. | talk
+w | Spirit | low | 2 | shaman @ Nomad camp | A shaman who can talk to spirits but is scared when they answer. | work
+w | Spirit | low | 3 | retiree @ Village | A friendly woman who is glad to have ordinary neighbours and no more spirits. | talk
+w | Spirit | high | 1 | tea master @ Terraced hill | A famous tea master whose quiet tea house calms her guests and herself. | leisure
+w | Spirit | high | 2 | abbot @ Temple | A respected abbot who likes living with many people under one roof. | walk
+w | Spirit | high | 3 | shaman @ Nomad camp | A great shaman who has found that most spirits are friendly. | work
+w | Leadership | low | 1 | farm overseer @ Terraced hill | A friendly overseer who asks nicely, and people are glad to work for her. | work
+w | Leadership | low | 2 | harbour master @ Harbour | A harbour master who does her work well but is timid with rough sailors. | idle
+w | Leadership | low | 3 | theatre owner @ Theatre | A woman who loves her small theatre but thinks it is haunted. | walk
+w | Leadership | high | 1 | village elder @ Village | A respected elder whom people trust with their own fears. | talk
+w | Leadership | high | 2 | architect @ Town house | A famous architect who designs bright houses without any dark corners. | idle
+w | Leadership | high | 3 | feast master @ Manor | A great feast master who loves cheerful parties and is startled by the fireworks. | work
+w | Negotiation | low | 1 | flower seller @ Market | A soft-spoken woman who likes selling flowers to friendly people. | talk
+w | Negotiation | low | 2 | shopkeeper @ Shop | A shopkeeper who jumps every time the door opens, then greets people warmly. | talk
+w | Negotiation | low | 3 | postmaster @ Post station | A friendly postmaster who likes having travellers around her all day. | work
+w | Negotiation | high | 1 | innkeeper @ Tavern | A famous innkeeper who takes good care of tired and frightened travellers. | talk
+w | Negotiation | high | 2 | dressmaker to the rich @ Town house | A friendly dressmaker who is popular with the rich but nervous in their big houses. | walk
+w | Negotiation | high | 3 | banker @ Town hall | A great banker whom people trust because she never takes big risks. | work
+w | Intimidation | low | 1 | toll collector @ Post station | A toll collector who is friendly to everyone and cries if somebody yells. | talk
+w | Intimidation | low | 2 | gatekeeper @ Castle | A gatekeeper whose loud wailing is the best alarm the castle has. | idle
+w | Intimidation | low | 3 | auctioneer @ Market | A timid woman who found that she likes being loud at auctions. | work
+w | Intimidation | high | 1 | auctioneer @ Market | A famous auctioneer who enjoys her work because nobody there wants to hurt her. | celebrate
+w | Intimidation | high | 2 | captain of the guard @ Castle | A respected captain who gets scared like everybody else and does not hide it. | work
+w | Intimidation | high | 3 | detective @ Town house | A famous detective who solves frightening cases and cries through most of them. | walk
+w | Roguery | low | 1 | locksmith @ Shop | A friendly locksmith who is happy to do honest work in daylight. | work
+w | Roguery | low | 2 | fortune teller @ Market | A fortune teller who only tells good fortunes because bad ones frighten her. | talk
+w | Roguery | low | 3 | pawnbroker @ Shop | A soft-hearted pawnbroker who finds it hard to refuse people. | idle
+w | Roguery | high | 1 | forger @ Art studio | A master forger who loves the work but is terrified of being caught. | leisure
+w | Roguery | high | 2 | stage magician @ Theatre | A famous magician who performs without knives or fire, because they scare her. | work
+w | Roguery | high | 3 | retiree @ Town house | A former master thief who enjoys an honest life and a good night’s sleep. | rest
+w | Lore | low | 1 | librarian @ Library | A friendly librarian who enjoys helping people find a good book. | talk
+w | Lore | low | 2 | language teacher @ Town house | A patient teacher who understands students who are afraid to speak. | work
+w | Lore | low | 3 | postmaster @ Post station | An ordinary woman who likes sorting letters and living a quiet life. | idle
+w | Lore | high | 1 | librarian @ Library | A great librarian who knows every book but avoids the ones about monsters. | walk
+w | Lore | high | 2 | antique dealer @ Shop | A famous antique dealer who loves old things but refuses anything cursed. | talk
+w | Lore | high | 3 | historian @ Library | A famous historian who cries over the terrible things in her books. | work
+w | Doctor | low | 1 | herbalist @ Garden cottage | A gentle herbalist who likes making simple remedies for her neighbours. | work
+w | Doctor | low | 2 | nurse @ House of healing | A kind nurse who holds her patients’ hands when they are afraid. | work
+w | Doctor | low | 3 | animal doctor @ Village | An animal doctor who loves small pets and is nervous around bulls. | talk
+w | Doctor | high | 1 | nurse @ House of healing | A famous nurse who stays calm for her patients and cries afterwards. | rest
+w | Doctor | high | 2 | apothecary @ Shop | A famous apothecary who is friendly to everybody and explains things without scaring them. | talk
+w | Doctor | high | 3 | herbalist @ Garden cottage | A great healer who found that helping others makes her forget her fear. | work
+w | Alchemy | low | 1 | candle maker @ Workshop | A candle maker who makes candles that last through the whole night. | work
+w | Alchemy | low | 2 | herbalist @ Garden cottage | A timid woman who is happy with her herbs but not with the insects. | work
+w | Alchemy | low | 3 | perfume maker @ Shop | A soft-spoken woman who enjoys working with nice smells all day. | work
+w | Alchemy | high | 1 | herbalist @ Garden cottage | A famous herbalist who lives near the village because she hates being alone. | walk
+w | Alchemy | high | 2 | perfume maker @ Shop | A great perfume maker who is proud that her work makes people happy. | celebrate
+w | Alchemy | high | 3 | winemaker @ Terraced hill | A famous winemaker who loves the sunny hill and fears the dark wine cellar. | leisure
+w | Athletics | low | 1 | miller @ Farm | An ordinary woman who works hard at the mill and sleeps well. | rest
+w | Athletics | low | 2 | coconut picker @ Fishing village | A coconut picker who likes the beach but is scared of falling coconuts. | walk
+w | Athletics | low | 3 | masseur @ Hot spring | A friendly woman who likes helping people relax and is relaxed herself. | talk
+w | Athletics | high | 1 | dancer @ Theatre | A famous dancer who is timid until the music starts. | work
+w | Athletics | high | 2 | masseur @ Hot spring | A great masseur who can feel at once when somebody is tense with fear. | rest
+w | Athletics | high | 3 | surfer @ Fishing village | A great surfer who loves the waves but is terrified of sharks. | idle
+w | Survival | low | 1 | reindeer herder @ Nomad camp | A timid woman who likes the gentle reindeer and the evenings by the fire. | rest
+w | Survival | low | 2 | fisher @ Fishing village | A fisher who enjoys the sea on calm days and stays home in storms. | work
+w | Survival | low | 3 | truffle hunter @ Village | A truffle hunter who is good at finding truffles but jumps at every rustle. | walk
+w | Survival | high | 1 | mountain guide @ Mountain hut | A famous guide who is good at comforting people who are scared of heights. | talk
+w | Survival | high | 2 | griffin keeper @ Beast yard | A great griffin keeper who loves her griffins but not their loud screeching. | work
+w | Survival | high | 3 | retiree @ Garden cottage | A woman who has seen enough wild places and is happy in a small garden. | leisure
+w | Nature | low | 1 | flower seller @ Market | A friendly woman who grows her own flowers and is proud of them. | idle
+w | Nature | low | 2 | tea grower @ Terraced hill | An ordinary woman who enjoys a peaceful life among the tea bushes. | work
+w | Nature | low | 3 | fruit grower @ Farm | A fruit grower who loves her orchard but screams at worms in the apples. | work
+w | Nature | high | 1 | gardener @ Garden cottage | A famous gardener who is happiest outside on a bright, sunny day. | work
+w | Nature | high | 2 | herbalist @ Garden cottage | A great herbalist who would find more rare plants if caves were not so dark. | idle
+w | Nature | high | 3 | winemaker @ Terraced hill | A famous winemaker who loves harvest time, when many friendly people come to help. | celebrate
+w | Animal Handling | low | 1 | dog trainer @ Village | A dog trainer who likes dogs but still jumps when they bark. | work
+w | Animal Handling | low | 2 | goose keeper @ Village | A goose keeper who is a little afraid of her own geese. | walk
+w | Animal Handling | low | 3 | horse breeder @ Ranch | A gentle woman who understands horses because they are easily scared too. | work
+w | Animal Handling | high | 1 | dog trainer @ Village | A famous trainer who raises brave guard dogs and feels safe with them. | rest
+w | Animal Handling | high | 2 | horse breeder @ Ranch | A great horse breeder who cries whenever she has to sell a horse. | idle
+w | Animal Handling | high | 3 | animal doctor @ Farm | A famous animal doctor who is braver with sick animals than with anything else. | work
+w | Cooking | low | 1 | maid @ Manor | A maid who likes cooking for the house but fears its dark corridors. | work
+w | Cooking | low | 2 | baker @ Bakery | A friendly baker who knows all her customers and enjoys her simple life. | talk
+w | Cooking | low | 3 | cheese maker @ Farm | An ordinary woman who makes good cheese and has got used to the cows. | rest
+w | Cooking | high | 1 | cake maker @ Bakery | A famous cake maker who is always scared that a big cake will fall. | work
+w | Cooking | high | 2 | baker @ Bakery | A great baker who loves company and always has somebody helping her. | work
+w | Cooking | high | 3 | sweet maker @ Bakery | A famous sweet maker who eats her own sweets after every fright. | leisure
+w | Mining | low | 1 | builder @ Village | A builder who likes making homes where people can feel safe. | work
+w | Mining | low | 2 | archaeologist @ Library | An archaeologist who likes studying old finds but is afraid of tombs. | idle
+w | Mining | low | 3 | sculptor @ Art studio | A soft-spoken sculptor who likes carving friendly faces in stone. | work
+w | Mining | high | 1 | gem cutter @ Shop | A master gem cutter who needs quiet, because one fright can ruin a stone. | idle
+w | Mining | high | 2 | archaeologist @ Library | A famous archaeologist who screamed in every tomb and still made great discoveries. | talk
+w | Mining | high | 3 | tunnel builder @ Town house | A great tunnel builder who makes her tunnels wide, safe and well lit. | walk
+w | Smithing | low | 1 | goldsmith @ Workshop | An ordinary woman who enjoys making wedding rings for happy couples. | work
+w | Smithing | low | 2 | locksmith @ Shop | A timid locksmith who understands well why people want a strong lock. | talk
+w | Smithing | low | 3 | nail and horseshoe maker @ Village | A village smith who is good at her plain work and content with it. | work
+w | Smithing | high | 1 | gem cutter @ Shop | A famous gem cutter who is timid about keeping so many jewels in the shop. | idle
+w | Smithing | high | 2 | enchanter @ Workshop | A great enchanter who makes lights that warn people of danger. | work
+w | Smithing | high | 3 | blacksmith @ Village | A master blacksmith who is friendly, strong and still afraid of spiders. | work
+w | Crafting | low | 1 | candle maker @ Workshop | A woman who makes candles and never has to sit in the dark. | rest
+w | Crafting | low | 2 | toymaker @ Shop | A friendly toymaker who likes making soft toys to hold at night. | work
+w | Crafting | low | 3 | shoemaker @ Village | An ordinary shoemaker who likes her work and her kind neighbours. | work
+w | Crafting | high | 1 | toymaker @ Shop | A famous toymaker who is startled by her own jumping toys. | idle
+w | Crafting | high | 2 | clockmaker @ Workshop | A great clockmaker who jumps whenever all her clocks strike at once. | work
+w | Crafting | high | 3 | carpenter @ Village | A master carpenter who likes working with others and being useful. | talk
+w | Tailoring | low | 1 | maid @ Manor | A maid who enjoys sewing for the family and feels at home there. | work
+w | Tailoring | low | 2 | clothes mender @ Village | A soft-spoken woman who likes mending clothes in good company. | talk
+w | Tailoring | low | 3 | weaver @ Village | A weaver who likes calm, steady work after a frightening life. | work
+w | Tailoring | high | 1 | tailor @ Shop | A famous tailor who cries out loud every time she pricks her finger. | work
+w | Tailoring | high | 2 | weaver @ Village | A master weaver who is known everywhere but lives quietly among friends. | leisure
+w | Tailoring | high | 3 | dressmaker to the rich @ Shop | A great dressmaker who is gentle with customers who feel unsure of themselves. | talk
+w | Artistry | low | 1 | singer @ Theatre | A soft-voiced singer who is scared of the crowd but loves to sing. | work
+w | Artistry | low | 2 | puppeteer @ Market | A timid woman who likes performing because she can hide behind the puppets. | leisure
+w | Artistry | low | 3 | goldsmith @ Workshop | A friendly goldsmith who enjoys making pretty things in peace. | rest
+w | Artistry | high | 1 | actor @ Theatre | A famous actress who is praised for her crying scenes. | celebrate
+w | Artistry | high | 2 | cake maker @ Bakery | A great cake maker who loves making beautiful cakes for happy occasions. | talk
+w | Artistry | high | 3 | painter @ Art studio | A famous painter who paints the things she fears, and it helps her. | work

@@ -1,0 +1,252 @@
+m | Melee | low | 1 | bouncer @ Tavern | A merry drinker who guards the door and would rather let everyone in. | talk
+m | Melee | low | 2 | pirate @ Ship | A drinking man who fits in well with a small pirate crew. | celebrate
+m | Melee | low | 3 | wrestling coach @ Fighting school | A cheerful coach who goes drinking with his students after training. | work
+m | Melee | high | 1 | pirate @ Ship | A feared pirate who mostly enjoys the feasts after the fights. | celebrate
+m | Melee | high | 2 | wrestling coach @ Fighting school | A famous coach whose wobbly way of wrestling really works. | work
+m | Melee | high | 3 | sword teacher @ Fighting school | A great sword teacher who forgets his lessons but never his swordplay. | attack
+m | Ranged | low | 1 | night watchman @ Town house | A sociable man who finds the night watch lonely without a drinking companion. | walk
+m | Ranged | low | 2 | retiree @ Village | A retired archer who spends his days drinking with the neighbours. | leisure
+m | Ranged | low | 3 | caravan guard @ Caravan | A caravan guard who likes the evenings around the fire best. | talk
+m | Ranged | high | 1 | trick archer @ Circus | A famous archer who sways on his feet and still never misses. | work
+m | Ranged | high | 2 | retiree @ Village | A great archer who is happy to do nothing but sit with friends. | rest
+m | Ranged | high | 3 | arena champion @ Arena | A champion who loves the crowd and drinks with those he beats. | celebrate
+m | Magic | low | 1 | fortune teller @ Circus | A merry fortune teller who only likes to give people good news. | talk
+m | Magic | low | 2 | stage magician @ Circus | A tipsy magician whose tricks go wrong, and people laugh anyway. | work
+m | Magic | low | 3 | village wizard @ Village | A friendly village wizard who helps everyone and is paid in drink. | work
+m | Magic | high | 1 | stage magician @ Circus | A famous magician who enjoys every show as if it were a party. | celebrate
+m | Magic | high | 2 | wizard @ Wizard’s tower | A great wizard who finds his tower too quiet and wants visitors. | idle
+m | Magic | high | 3 | retiree @ Village | A powerful old wizard who now leads a lazy and cheerful life. | rest
+m | Spirit | low | 1 | pilgrim @ Open road | A pilgrim who is in no hurry and makes friends at every inn. | walk
+m | Spirit | low | 2 | ghost keeper @ Graveyard | A man who hates drinking alone and is glad of the ghosts’ company. | talk
+m | Spirit | low | 3 | monk @ Temple | A drinker who tries to live soberly as a monk and finds it hard. | idle
+m | Spirit | high | 1 | abbot @ Temple | A merry abbot whose temple is open to everybody. | talk
+m | Spirit | high | 2 | shaman @ Nomad camp | A great shaman who drinks with the spirits and gets on well with them. | work
+m | Spirit | high | 3 | retiree @ Fishing village | A holy man who has found his peace by the sea. | rest
+m | Leadership | low | 1 | farm overseer @ Terraced hill | An easygoing overseer who works with his people and drinks with them afterwards. | talk
+m | Leadership | low | 2 | dock foreman @ Harbour | A dock foreman who is well liked but forgets what goes where. | work
+m | Leadership | low | 3 | retiree @ Village | A retired leader who is glad that nobody needs his orders any more. | rest
+m | Leadership | high | 1 | feast master @ Manor | A born host who runs the greatest feasts in the land. | work
+m | Leadership | high | 2 | ship’s captain @ Ship | A famous captain whose crew loves him and keeps an eye on him. | work
+m | Leadership | high | 3 | abbot @ Temple | A respected abbot who is gentle with the weak, knowing his own weakness. | talk
+m | Negotiation | low | 1 | barkeep @ Tavern | A barkeep who drinks along with his guests and earns little. | celebrate
+m | Negotiation | low | 2 | innkeeper @ Tavern | A small innkeeper who is happy because he always has company. | talk
+m | Negotiation | low | 3 | rich idler @ Manor | A rich man who has all the wine he wants and invites everyone. | leisure
+m | Negotiation | high | 1 | innkeeper @ Tavern | The host of a famous inn where every stranger is welcomed as a friend. | celebrate
+m | Negotiation | high | 2 | envoy @ Castle | A great envoy who makes peace by drinking with both sides. | talk
+m | Negotiation | high | 3 | auctioneer @ Market | A famous auctioneer whose good mood makes people spend more. | work
+m | Intimidation | low | 1 | bouncer @ Tavern | A bouncer who throws people out and feels sorry for them afterwards. | angry
+m | Intimidation | low | 2 | pirate @ Ship | A loud pirate who is really far too friendly for the job. | talk
+m | Intimidation | low | 3 | arena announcer @ Arena | A loud, merry announcer who cheers for both sides. | work
+m | Intimidation | high | 1 | pirate @ Ship | A pirate everyone fears, because nobody knows what a drunk will do next. | attack
+m | Intimidation | high | 2 | debt collector @ Tavern | A feared debt collector who prefers to settle things over a drink. | talk
+m | Intimidation | high | 3 | auctioneer @ Market | A famous auctioneer with a mighty voice that nobody dares to interrupt. | angry
+m | Roguery | low | 1 | pirate @ Ship | A pirate who joined for the rum and stayed for his shipmates. | leisure
+m | Roguery | low | 2 | gambler @ Tavern | A small gambler who spends his winnings on drinks for the table. | celebrate
+m | Roguery | low | 3 | smuggler @ Harbour | A wine smuggler who drinks too much of his own goods. | walk
+m | Roguery | high | 1 | smuggler @ Harbour | A master smuggler whom the guards take for a harmless drunk. | walk
+m | Roguery | high | 2 | gambler @ Tavern | A famous gambler who wins because everyone thinks he is too drunk. | work
+m | Roguery | high | 3 | pirate @ Ship | A famous pirate who steals the best wines and shares them gladly. | celebrate
+m | Lore | low | 1 | storyteller @ Tavern | A storyteller who loses the thread, but people enjoy listening to him. | work
+m | Lore | low | 2 | wanderer @ Open road | A wanderer who often loses his way and does not mind. | walk
+m | Lore | low | 3 | novelist @ Town house | A writer who would rather go out drinking than sit and write. | idle
+m | Lore | high | 1 | wanderer @ Open road | A learned wanderer who learns the most from people he drinks with. | talk
+m | Lore | high | 2 | novelist @ Town house | A famous novelist who writes about the people he meets in taverns. | work
+m | Lore | high | 3 | map maker @ Harbour | A great map maker who still gets lost on his way home. | work
+m | Doctor | low | 1 | ship’s doctor @ Ship | A ship’s doctor who treats most things with rum and a kind word. | work
+m | Doctor | low | 2 | herbalist @ Swamp hut | A herbalist who finds the swamp lonely and is glad of every patient. | talk
+m | Doctor | low | 3 | retiree @ Fishing village | A retired healer who should drink less, and knows it. | rest
+m | Doctor | high | 1 | herbalist @ Swamp hut | A famous herbalist who is known everywhere for his hangover cure. | work
+m | Doctor | high | 2 | village healer @ Village | A great healer who stays sober because sick people need him. | work
+m | Doctor | high | 3 | retiree @ Village | A great doctor who has stopped working and enjoys good company again. | leisure
+m | Alchemy | low | 1 | brewer @ Tavern | A brewer who loves his work and tastes a little too often. | work
+m | Alchemy | low | 2 | moonshiner @ Cabin in the woods | A moonshiner who has plenty to drink but misses having company. | idle
+m | Alchemy | low | 3 | food taster @ Castle | A food taster who enjoys the king’s wine and ignores the danger. | celebrate
+m | Alchemy | high | 1 | brewer @ Tavern | A master brewer whose beer brings people together from far away. | work
+m | Alchemy | high | 2 | winemaker @ Terraced hill | A famous winemaker who has learned to drink slowly and enjoy it. | leisure
+m | Alchemy | high | 3 | retiree @ Village | A master alchemist who now only makes drinks for himself and his friends. | leisure
+m | Athletics | low | 1 | sailor @ Ship | A sailor who walks steadier on a rolling ship than on land. | walk
+m | Athletics | low | 2 | dock worker @ Harbour | A dock worker who works hard all day and looks forward to evening. | work
+m | Athletics | low | 3 | wanderer @ Open road | A man who wanders from tavern to tavern and feels at home nowhere. | walk
+m | Athletics | high | 1 | juggler @ Circus | A great juggler who looks ready to drop everything and never does. | work
+m | Athletics | high | 2 | surfer @ Fishing village | A famous surfer who finds the waves as good as any wine. | work
+m | Athletics | high | 3 | strongman @ Circus | A famous strongman who is friends with the whole circus. | celebrate
+m | Survival | low | 1 | fisher @ Fishing village | A fisherman who catches little and enjoys the lazy hours. | rest
+m | Survival | low | 2 | retiree @ Village | A retired scout who no longer goes farther than the tavern. | walk
+m | Survival | low | 3 | ferryman @ Fishing village | A chatty ferryman who likes his passengers and is sorry when they leave. | talk
+m | Survival | high | 1 | ship’s captain @ Ship | A great captain who finds his way through any storm, drunk or not. | work
+m | Survival | high | 2 | wanderer @ Open road | A famous wanderer who can live anywhere but always looks for company. | walk
+m | Survival | high | 3 | gem hunter @ Mining town | A top gem hunter who finds fortunes and drinks them away. | celebrate
+m | Nature | low | 1 | fruit grower @ Terraced hill | A fruit grower who turns most of his harvest into wine. | work
+m | Nature | low | 2 | retiree @ Village | A retired man who sits under his trees and is content. | rest
+m | Nature | low | 3 | coconut picker @ Fishing village | A coconut picker who has an easy life and likes palm wine. | leisure
+m | Nature | high | 1 | winemaker @ Terraced hill | A master winemaker who loves his vines even more than the wine. | work
+m | Nature | high | 2 | potion maker @ Laboratory | A great potion maker who has to be careful what he drinks. | work
+m | Nature | high | 3 | retiree @ Fishing village | A man who knew all about plants and now just enjoys the sea. | idle
+m | Animal Handling | low | 1 | pig breeder @ Farm | A pig breeder who finds his pigs very good company. | talk
+m | Animal Handling | low | 2 | retiree @ Village | A retired man whose old dog brings him home at night. | walk
+m | Animal Handling | low | 3 | beekeeper @ Farm | A beekeeper who makes mead and has become calmer among his bees. | work
+m | Animal Handling | high | 1 | stable master @ Post station | A great stable master who also has a drink ready for every rider. | talk
+m | Animal Handling | high | 2 | beast tamer @ Circus | A famous beast tamer who is too merry to be afraid. | work
+m | Animal Handling | high | 3 | retiree @ Village | A great animal trainer who grows old happily among his animals. | rest
+m | Cooking | low | 1 | brewer @ Tavern | A small brewer who makes simple beer and drinks it with his customers. | celebrate
+m | Cooking | low | 2 | barkeep @ Tavern | A barkeep who listens kindly to anyone with troubles. | idle
+m | Cooking | low | 3 | food taster @ Castle | A food taster who eats and drinks well but has to do it alone. | rest
+m | Cooking | high | 1 | brewer @ Tavern | A famous brewer who is never quite satisfied and always tries one more. | work
+m | Cooking | high | 2 | winemaker @ Terraced hill | A great winemaker who hates to sell his best wine. | idle
+m | Cooking | high | 3 | innkeeper @ Tavern | A famous innkeeper who cooks well and sits down with his guests. | work
+m | Mining | low | 1 | gold digger @ Mining town | A gold digger who spends whatever he finds on the same evening. | celebrate
+m | Mining | low | 2 | miner @ Mining town | A miner who does hard work and is proud of his workmates. | work
+m | Mining | low | 3 | quarry worker @ Mining town | A quarry worker who finds the hammering hard to bear in the morning. | rest
+m | Mining | high | 1 | mine foreman @ Mining town | A great mine foreman who jokes a lot and brings everyone home safely. | talk
+m | Mining | high | 2 | treasure hunter @ Open road | A famous treasure hunter who is happiest finding old wine cellars. | walk
+m | Mining | high | 3 | retiree @ Hot spring | A great miner who rests his tired back in the warm water. | rest
+m | Smithing | low | 1 | kettle maker @ Workshop | A kettle maker who would rather make mugs. | work
+m | Smithing | low | 2 | farrier @ Post station | A farrier who likes travellers and chats with all of them. | talk
+m | Smithing | low | 3 | tinker @ Open road | A tinker who mends pots in return for a drink and some company. | walk
+m | Smithing | high | 1 | blacksmith @ Village | A master blacksmith whose hands only stop shaking when he works. | work
+m | Smithing | high | 2 | bell founder @ Workshop | A great bell founder who celebrates every bell he finishes. | celebrate
+m | Smithing | high | 3 | furnace mage @ Workshop | A master of fire whose work makes him very thirsty. | work
+m | Crafting | low | 1 | glassblower @ Workshop | A glassblower who makes bottles and is glad to see them filled. | work
+m | Crafting | low | 2 | boat builder @ Fishing village | A boat builder whose boats are a bit crooked but float well. | work
+m | Crafting | low | 3 | retiree @ Hot spring | A retired craftsman who drinks in the hot bath and talks to everyone. | talk
+m | Crafting | high | 1 | instrument maker @ Workshop | A great instrument maker who loves the merry music people play. | leisure
+m | Crafting | high | 2 | carpenter @ Village | A master carpenter who likes building tables where many people can sit. | work
+m | Crafting | high | 3 | tunnel builder @ Mining town | A great tunnel builder who walks crooked but digs perfectly straight. | work
+m | Tailoring | low | 1 | net mender @ Fishing village | A net mender who enjoys sitting and chatting with the fishermen. | work
+m | Tailoring | low | 2 | flag and sail maker @ Harbour | A sail maker who spends his pay in the harbour taverns. | walk
+m | Tailoring | low | 3 | shoemaker @ Village | A cheerful shoemaker who is often late with his work. | leisure
+m | Tailoring | high | 1 | flag and sail maker @ Harbour | A famous sail maker who drinks to every ship that leaves. | celebrate
+m | Tailoring | high | 2 | costume maker @ Theatre | A great costume maker who loves the parties with the actors. | celebrate
+m | Tailoring | high | 3 | retiree @ Village | A great tailor who rests now and has given up drinking alone. | idle
+m | Artistry | low | 1 | singer @ Tavern | A tavern singer who knows every drinking song and gets everyone to join in. | work
+m | Artistry | low | 2 | storyteller @ Tavern | A storyteller who tells of his old company because he misses them. | talk
+m | Artistry | low | 3 | clown @ Circus | A clown who plays a drunk and does not have to act much. | work
+m | Artistry | high | 1 | singer @ Tavern | A famous singer who could sing anywhere but prefers a full tavern. | work
+m | Artistry | high | 2 | musician @ Tavern | A great musician who cannot bear the quiet after the music ends. | rest
+m | Artistry | high | 3 | poet @ Art studio | A famous poet who finds something to praise in everything. | talk
+w | Melee | low | 1 | bouncer @ Tavern | A friendly bouncer who sees that every drunk gets home safely. | walk
+w | Melee | low | 2 | pirate @ Ship | A cheerful pirate who has found a crew that drinks as she does. | celebrate
+w | Melee | low | 3 | night watchman @ Town house | A night guard who drinks to keep warm and then falls asleep. | rest
+w | Melee | high | 1 | pirate @ Ship | A famous pirate who fights best when she is a little drunk. | attack
+w | Melee | high | 2 | arena champion @ Arena | A champion whose unsteady fighting style nobody can work out. | attack
+w | Melee | high | 3 | retiree @ Fishing village | A great fighter who is glad to have only small worries now. | leisure
+w | Ranged | low | 1 | trick archer @ Circus | A merry archer who misses now and then and laughs about it. | celebrate
+w | Ranged | low | 2 | night watchman @ Town house | A night guard who chats with everyone who comes home late. | talk
+w | Ranged | low | 3 | caravan guard @ Caravan | A caravan guard who enjoys travelling because there is always somebody to talk to. | walk
+w | Ranged | high | 1 | trick archer @ Circus | A famous archer who has to drink less to keep her hands steady. | work
+w | Ranged | high | 2 | monster hunter @ Village | A great monster hunter who drinks because the work frightens her. | attack
+w | Ranged | high | 3 | shooting champion @ Arena | A shooting champion who loves the victory party more than the victory. | celebrate
+w | Magic | low | 1 | fortune teller @ Circus | A fortune teller who makes things up and cheers people with them. | work
+w | Magic | low | 2 | stage magician @ Circus | A stage magician who forgets how her own tricks work. | idle
+w | Magic | low | 3 | witch @ Swamp hut | A sociable witch who wishes people were not afraid to visit her. | idle
+w | Magic | high | 1 | witch @ Swamp hut | A powerful witch whose brews are strong and whose guests stay long. | work
+w | Magic | high | 2 | stage magician @ Circus | A famous magician who charms the crowd with her good humour. | talk
+w | Magic | high | 3 | flying carpet weaver @ Caravan | A master weaver whose fine carpets fly a little unsteadily, as she does. | work
+w | Spirit | low | 1 | shaman @ Nomad camp | A shaman who leads the camp’s feasts and enjoys them most of all. | celebrate
+w | Spirit | low | 2 | ghost keeper @ Graveyard | A kind woman who keeps the ghosts company so they are not lonely. | talk
+w | Spirit | low | 3 | fortune teller @ Circus | A fortune teller who really sees the future and drinks to forget it. | idle
+w | Spirit | high | 1 | shaman @ Nomad camp | A great shaman whose people trust her though she is seldom sober. | work
+w | Spirit | high | 2 | ghost keeper @ Graveyard | A famous ghost keeper who calms angry ghosts with a friendly drink. | work
+w | Spirit | high | 3 | abbot @ Temple | A great abbess who has stopped drinking and is still just as merry. | talk
+w | Leadership | low | 1 | farm overseer @ Terraced hill | An overseer who is not strict enough, but the work gets done. | rest
+w | Leadership | low | 2 | ringmaster @ Circus | A merry ringmaster who mixes up the acts and carries on. | work
+w | Leadership | low | 3 | dock foreman @ Harbour | A dock boss who treats her workers well and drinks with them. | celebrate
+w | Leadership | high | 1 | ship’s captain @ Ship | A famous captain who never lets anyone aboard feel alone. | talk
+w | Leadership | high | 2 | feast master @ Manor | A famous feast master who hates it when the guests go home. | work
+w | Leadership | high | 3 | bandit chief @ Bandit hideout | A great bandit chief who holds her band together with good cheer. | celebrate
+w | Negotiation | low | 1 | barkeep @ Tavern | A warm-hearted barkeep who gives away too many free drinks. | work
+w | Negotiation | low | 2 | innkeeper @ Tavern | An innkeeper who sleeps late and leaves the guests to help themselves. | rest
+w | Negotiation | low | 3 | market trader @ Market | A wine trader who lets everybody taste and sells enough to live. | talk
+w | Negotiation | high | 1 | innkeeper @ Tavern | A famous innkeeper who finally has a home full of people. | celebrate
+w | Negotiation | high | 2 | shipowner @ Harbour | A rich shipowner who makes all her best deals in the tavern. | talk
+w | Negotiation | high | 3 | matchmaker @ Town house | A great matchmaker who does not want anyone to be alone. | work
+w | Intimidation | low | 1 | bouncer @ Tavern | A bouncer who is strict with others about drinking, but not with herself. | angry
+w | Intimidation | low | 2 | pirate @ Ship | A noisy pirate who likes shouting more than robbing. | angry
+w | Intimidation | low | 3 | auctioneer @ Market | A loud auctioneer who sometimes loses count of the bids. | work
+w | Intimidation | high | 1 | pirate @ Ship | A dreaded pirate who is kind to anyone who drinks with her. | talk
+w | Intimidation | high | 2 | crime lord @ Tavern | A merry crime lord who is most dangerous when the bottle is empty. | angry
+w | Intimidation | high | 3 | bandit chief @ Bandit hideout | A feared bandit chief who treats her prisoners like guests. | talk
+w | Roguery | low | 1 | pirate @ Ship | A pirate who likes the free life and seldom gets rich. | leisure
+w | Roguery | low | 2 | card dealer @ Tavern | A friendly card dealer who feels sorry for the losers. | work
+w | Roguery | low | 3 | smuggler @ Harbour | A small smuggler who talks too much when she has been drinking. | talk
+w | Roguery | high | 1 | pirate @ Ship | A cunning pirate who gets other crews drunk and then robs them. | work
+w | Roguery | high | 2 | gambler @ Tavern | A famous gambler who plays for the company and not for the money. | leisure
+w | Roguery | high | 3 | smuggler @ Bandit hideout | A master smuggler who supplies half the country with wine. | work
+w | Lore | low | 1 | storyteller @ Tavern | A storyteller who tells each story differently because she forgets how it went. | talk
+w | Lore | low | 2 | letter writer @ Market | A letter writer who has a soft heart for lonely customers. | work
+w | Lore | low | 3 | novelist @ Town house | A novelist who writes merry books that sell just well enough. | work
+w | Lore | high | 1 | explorer @ Ship | A famous explorer who makes friends in every new land. | celebrate
+w | Lore | high | 2 | novelist @ Town house | A great novelist who writes well at night and regrets it by morning. | rest
+w | Lore | high | 3 | detective @ Town house | A great detective because people tell a merry drinker everything. | talk
+w | Doctor | low | 1 | ship’s doctor @ Ship | A ship’s doctor who keeps the sailors healthy and cheerful. | work
+w | Doctor | low | 2 | village healer @ Village | A village healer who tells others to drink less and does not. | talk
+w | Doctor | low | 3 | bath keeper @ Hot spring | A bath keeper who likes seeing tired people relax. | work
+w | Doctor | high | 1 | apothecary @ Shop | A famous apothecary whose strong medicines are very popular. | work
+w | Doctor | high | 2 | herbalist @ Garden cottage | A great herbalist who is slowly getting better at drinking tea. | leisure
+w | Doctor | high | 3 | village healer @ Village | A great healer who helps other drinkers and never looks down on them. | work
+w | Alchemy | low | 1 | moonshiner @ Cabin in the woods | A moonshiner who makes strong drink and is proud of it. | work
+w | Alchemy | low | 2 | brewer @ Tavern | A brewer who drinks part of her profit and lives happily. | leisure
+w | Alchemy | low | 3 | food taster @ Castle | A food taster who loves the job and always asks for a second glass. | talk
+w | Alchemy | high | 1 | brewer @ Tavern | A master brewer who takes beer seriously and nothing else. | work
+w | Alchemy | high | 2 | winemaker @ Terraced hill | A famous winemaker who finds it hard to wait for the wine. | idle
+w | Alchemy | high | 3 | potion maker @ Swamp hut | A great potion maker who forgets which potion is which. | work
+w | Athletics | low | 1 | sailor @ Ship | A sailor who works well at sea and drinks hard on land. | work
+w | Athletics | low | 2 | dock worker @ Harbour | A dock worker who likes unloading the wine barrels best. | work
+w | Athletics | low | 3 | juggler @ Circus | A juggler who drops things often and stays in good spirits. | work
+w | Athletics | high | 1 | juggler @ Circus | A famous juggler who tours the world and is happy in any company. | celebrate
+w | Athletics | high | 2 | wanderer @ Open road | A tireless wanderer who gets to know every tavern in the world. | walk
+w | Athletics | high | 3 | wrestling champion @ Arena | A wrestling champion who hugs everyone she has beaten. | celebrate
+w | Survival | low | 1 | fisher @ Fishing village | A fisherwoman who likes company in the boat more than the fish. | talk
+w | Survival | low | 2 | rat catcher @ Harbour | A rat catcher who does a dirty job and stays cheerful. | work
+w | Survival | low | 3 | retiree @ Village | A retired woman who is trying to have a day without drinking. | idle
+w | Survival | high | 1 | retiree @ Fishing village | A great survivor who now enjoys a warm bed and an easy life. | rest
+w | Survival | high | 2 | ship’s captain @ Ship | A great captain who insists that it is the ship that sways. | talk
+w | Survival | high | 3 | treasure hunter @ Open road | A famous treasure hunter who gives most of her treasure to friends. | walk
+w | Nature | low | 1 | fruit grower @ Terraced hill | A fruit grower who enjoys the harvest because everyone comes to help. | celebrate
+w | Nature | low | 2 | date grower @ Nomad camp | A date grower who makes date wine for the whole camp. | work
+w | Nature | low | 3 | retiree @ Hot spring | A retired woman who spends her days in warm water with a drink. | leisure
+w | Nature | high | 1 | winemaker @ Terraced hill | A famous winemaker who has made her weakness into her life’s work. | work
+w | Nature | high | 2 | potion maker @ Laboratory | A great potion maker who tests everything on herself. | celebrate
+w | Nature | high | 3 | retiree @ Village | A plant expert who has a peaceful garden and many visitors. | leisure
+w | Animal Handling | low | 1 | camel driver @ Caravan | A camel driver who finds long dry journeys hard. | walk
+w | Animal Handling | low | 2 | retiree @ Fishing village | A retired woman who is less lonely since she has cats. | rest
+w | Animal Handling | low | 3 | stable master @ Post station | A stable master who sometimes sleeps in the hay with the horses. | rest
+w | Animal Handling | high | 1 | snake charmer @ Circus | A famous snake charmer who sways as much as her snakes. | work
+w | Animal Handling | high | 2 | stable master @ Post station | A great stable master who is gentle with tired horses. | work
+w | Animal Handling | high | 3 | beast tamer @ Circus | A great beast tamer who treats wild beasts like old friends. | talk
+w | Cooking | low | 1 | brewer @ Tavern | A brewer who does not get rich but never goes thirsty. | work
+w | Cooking | low | 2 | barkeep @ Tavern | A barkeep who gets sad every night at closing time. | idle
+w | Cooking | low | 3 | innkeeper @ Tavern | An innkeeper who cooks plain food and keeps the evenings merry. | work
+w | Cooking | high | 1 | winemaker @ Terraced hill | A great winemaker who loves tasting days with lots of guests. | celebrate
+w | Cooking | high | 2 | brewer @ Tavern | A famous brewer who says she only drinks for work. | talk
+w | Cooking | high | 3 | ship’s cook @ Ship | A famous ship’s cook who puts wine in every dish. | work
+w | Mining | low | 1 | gold digger @ Open road | A gold digger who finds little but always hopes for more. | work
+w | Mining | low | 2 | quarry worker @ Mining town | A quarry worker who sweats out at work what she drank at night. | work
+w | Mining | low | 3 | retiree @ Village | A retired miner who likes sitting in the sun with the neighbours. | talk
+w | Mining | high | 1 | gem hunter @ Mining town | A great gem hunter who shares her luck with the whole town. | celebrate
+w | Mining | high | 2 | sculptor @ Art studio | A famous sculptor who carves happy people because she likes them best. | work
+w | Mining | high | 3 | retiree @ Fishing village | A great miner who enjoys the open air after years underground. | walk
+w | Smithing | low | 1 | kettle maker @ Workshop | A kettle maker who does decent work once her headache is gone. | work
+w | Smithing | low | 2 | blacksmith @ Village | A village blacksmith who is liked by all and cheap to hire. | talk
+w | Smithing | low | 3 | tinker @ Open road | A travelling tinker who is welcome everywhere because of her good mood. | walk
+w | Smithing | high | 1 | bell founder @ Workshop | A famous bell founder who loves bells, except in the morning. | work
+w | Smithing | high | 2 | blacksmith @ Village | A master blacksmith who never drinks until the fire is out. | work
+w | Smithing | high | 3 | inventor @ Laboratory | A great inventor who gets her best ideas drunk and then forgets them. | idle
+w | Crafting | low | 1 | potter @ Village | A potter who makes cups and jugs that lean a little. | work
+w | Crafting | low | 2 | glassblower @ Workshop | A glassblower who takes the most care over wine glasses. | work
+w | Crafting | low | 3 | boat builder @ Fishing village | A boat builder who enjoys the party when a boat is finished. | celebrate
+w | Crafting | high | 1 | instrument maker @ Workshop | A famous instrument maker who also likes to play and sing. | leisure
+w | Crafting | high | 2 | inventor @ Laboratory | A great inventor who builds machines for brewing and pouring drinks. | work
+w | Crafting | high | 3 | carpenter @ Village | A master carpenter who has at last settled down among good neighbours. | work
+w | Tailoring | low | 1 | net mender @ Fishing village | A net mender who works slowly, talks a lot and is content. | talk
+w | Tailoring | low | 2 | flag and sail maker @ Harbour | A sail maker who likes the harbour for its many thirsty sailors. | leisure
+w | Tailoring | low | 3 | clothes mender @ Market | A clothes mender who sews crooked but is kind to poor customers. | work
+w | Tailoring | high | 1 | flag and sail maker @ Harbour | A famous sail maker whose work is straight even when she is not. | work
+w | Tailoring | high | 2 | costume maker @ Theatre | A great costume maker who is a good friend to all the actors. | talk
+w | Tailoring | high | 3 | hat maker @ Shop | A famous hat maker whose cheerful hats suit her cheerful nature. | work
+w | Artistry | low | 1 | singer @ Tavern | A tavern singer who forgets the words and lets the guests help. | work
+w | Artistry | low | 2 | musician @ Tavern | A tavern musician who is paid in drinks and thinks that is fair. | work
+w | Artistry | low | 3 | poet @ Art studio | A poet who is merry in company and sad in her poems. | idle
+w | Artistry | high | 1 | singer @ Tavern | A famous singer with a husky voice that people love. | work
+w | Artistry | high | 2 | opera singer @ Theatre | A great opera singer who may not drink before she sings. | work
+w | Artistry | high | 3 | painter @ Art studio | A famous painter who paints taverns and the people in them. | work

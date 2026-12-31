@@ -1,0 +1,252 @@
+m | Melee | low | 1 | retiree @ Hot spring | A sleepy man who is glad nobody wakes him for a fight anymore. | rest
+m | Melee | low | 2 | gatekeeper @ Castle | A drowsy guard at a quiet gate who naps until somebody comes. | rest
+m | Melee | low | 3 | caravan guard @ Caravan | A sleepy guard who likes napping beside the travellers he protects. | rest
+m | Melee | high | 1 | retiree @ Hot spring | A famous swordsman who now only wants to sleep in the warmth. | rest
+m | Melee | high | 2 | royal champion @ Castle | A royal champion who sleeps most of the day and wakes to win his duels. | attack
+m | Melee | high | 3 | sword teacher @ Fighting school | A great sword teacher who is gentle with his students and often dozes off. | work
+m | Ranged | low | 1 | retiree @ Hot spring | A sleepy man who has made friends he can nap beside. | rest
+m | Ranged | low | 2 | falconer @ Beast yard | A soft-spoken man whose birds feel calm around him. | work
+m | Ranged | low | 3 | forest warden @ Sacred grove | A drowsy warden who loves how quiet his forest is. | walk
+m | Ranged | high | 1 | retiree @ Hot spring | A famous archer who does not miss the fame, only his friends. | idle
+m | Ranged | high | 2 | falconer @ Beast yard | One of the best falconers alive, who is very tender with his birds. | work
+m | Ranged | high | 3 | shooting champion @ Arena | A champion who is half asleep until it is his turn to shoot. | attack
+m | Magic | low | 1 | hypnotist @ Theatre | A drowsy man whose sleepy voice makes him a good hypnotist. | work
+m | Magic | low | 2 | flying carpet weaver @ Shop | A sleepy man who makes soft flying carpets that people can nap on. | work
+m | Magic | low | 3 | retiree @ Hot spring | A clingy man who has found somebody warm to live with. | talk
+m | Magic | high | 1 | star watcher @ Wizard’s tower | A great star watcher who sleeps all day and wakes for the stars. | work
+m | Magic | high | 2 | hypnotist @ Theatre | A famous hypnotist who gives tired people a good rest. | work
+m | Magic | high | 3 | retiree @ Town house | A great wizard who has given up magic because it made him tired. | rest
+m | Spirit | low | 1 | retiree @ Hot spring | A sleepy man who has a calm life and wants nothing more. | rest
+m | Spirit | low | 2 | shrine keeper @ Sacred grove | A drowsy man who keeps a small shrine where visitors come to rest. | idle
+m | Spirit | low | 3 | hermit @ Cave home | A man who sleeps well alone but misses having somebody to lean on. | rest
+m | Spirit | high | 1 | retiree @ Hot spring | A famous holy man who is happy to be just a sleepy guest. | rest
+m | Spirit | high | 2 | shaman @ Sacred grove | A great shaman who talks with the spirits in his sleep. | work
+m | Spirit | high | 3 | druid @ Sacred grove | A great druid who sleeps among the forest animals because they trust him. | rest
+m | Leadership | low | 1 | retiree @ Hot spring | A sleepy man who is relieved that nobody waits for his orders. | rest
+m | Leadership | low | 2 | rich idler @ Manor | A rich man who stays in bed most of the day and enjoys it. | rest
+m | Leadership | low | 3 | farm overseer @ Farm | A kind overseer who lets his workers take long naps, as he does. | rest
+m | Leadership | high | 1 | retiree @ Hot spring | A great leader whose old followers still come to sit beside him. | talk
+m | Leadership | high | 2 | abbot @ Temple | A respected abbot who falls asleep at prayer, and his monks love him anyway. | rest
+m | Leadership | high | 3 | rich idler @ Manor | A rich man who fills his big house with people he likes. | talk
+m | Negotiation | low | 1 | retiree @ Hot spring | A sweet, sleepy man who gets along with all the other guests. | talk
+m | Negotiation | low | 2 | toll collector @ Post station | A drowsy toll collector on a quiet road with plenty of time to nap. | rest
+m | Negotiation | low | 3 | rich idler @ Manor | A rich man who is happily married and naps beside his wife. | rest
+m | Negotiation | high | 1 | antique dealer @ Shop | A famous antique dealer who is never in a hurry to sell. | work
+m | Negotiation | high | 2 | retiree @ Hot spring | A great negotiator who is glad he can stop talking and sleep. | rest
+m | Negotiation | high | 3 | rich idler @ Manor | A very rich man who has nothing to do and likes it that way. | leisure
+m | Intimidation | low | 1 | retiree @ Hot spring | A man who once scared people and now sleeps peacefully beside them. | rest
+m | Intimidation | low | 2 | gatekeeper @ Castle | A gatekeeper who is sweet to everybody unless they wake him. | angry
+m | Intimidation | low | 3 | toll collector @ Post station | A sleepy toll collector whom people pay quickly so he can sleep again. | work
+m | Intimidation | high | 1 | retiree @ Hot spring | A man who was feared everywhere and is now simply cosy. | rest
+m | Intimidation | high | 2 | beast tamer @ Beast yard | A great beast tamer who trusts his beasts enough to sleep beside them. | rest
+m | Intimidation | high | 3 | judge @ Town hall | A powerful judge who looks asleep but listens and judges fairly. | work
+m | Roguery | low | 1 | hypnotist @ Circus | A sleepy man who sometimes falls asleep before the people he hypnotises. | rest
+m | Roguery | low | 2 | retiree @ Hot spring | A man who is happy to sleep without having to hide from anybody. | rest
+m | Roguery | low | 3 | fortune teller @ Cave home | A drowsy fortune teller who says kind things to everybody. | talk
+m | Roguery | high | 1 | hypnotist @ Theatre | A famous hypnotist who does one short show a day and sleeps the rest. | work
+m | Roguery | high | 2 | retiree @ Hot spring | A master thief who now lives honestly because it is more restful. | idle
+m | Roguery | high | 3 | rich idler @ Manor | A rich man who enjoys his soft bed more than all his money. | rest
+m | Lore | low | 1 | retiree @ Hot spring | A sleepy man who reads a little and naps a lot. | leisure
+m | Lore | low | 2 | librarian @ Library | A drowsy librarian who loves the silence of his small library. | work
+m | Lore | low | 3 | bookseller @ Shop | A sweet, sleepy bookseller whose customers do not mind waiting for him. | talk
+m | Lore | high | 1 | star watcher @ Wizard’s tower | A famous star watcher who likes company on his long, quiet nights. | talk
+m | Lore | high | 2 | librarian @ Library | The head of a great library, who often sleeps among his books. | rest
+m | Lore | high | 3 | retiree @ Hot spring | A famous scholar who is happy to stop thinking and rest. | rest
+m | Doctor | low | 1 | bath keeper @ Hot spring | A soft-spoken man who helps tired people relax in warm water. | work
+m | Doctor | low | 2 | retiree @ Ranch | A sleepy man who lives on a ranch and naps beside the animals. | rest
+m | Doctor | low | 3 | herbalist @ Garden cottage | A drowsy herbalist who helps people who cannot sleep. | work
+m | Doctor | high | 1 | masseur @ Hot spring | A famous masseur whose guests all fall asleep, and sometimes he does too. | work
+m | Doctor | high | 2 | herbalist @ Garden cottage | A great herbalist who tells almost everybody to get more rest. | talk
+m | Doctor | high | 3 | retiree @ Hot spring | A great doctor who cared for others and now lets others care for him. | rest
+m | Alchemy | low | 1 | retiree @ Hot spring | A sleepy man who needs the neighbours to wake him for meals. | rest
+m | Alchemy | low | 2 | herbalist @ Garden cottage | A sleepy man who grows a few herbs and works very slowly. | work
+m | Alchemy | low | 3 | candle maker @ Temple | A gentle man who makes candles in a warm and peaceful temple. | work
+m | Alchemy | high | 1 | retiree @ Hot spring | A great alchemist who has stopped working and sleeps better than ever. | rest
+m | Alchemy | high | 2 | herbalist @ Garden cottage | A famous herbalist whose sleeping teas are the best in the world. | work
+m | Alchemy | high | 3 | potion maker @ Swamp hut | A famous potion maker who naps while his potions cook slowly. | rest
+m | Athletics | low | 1 | artist’s model @ Art studio | A sleepy man who is paid to lie still, which suits him well. | rest
+m | Athletics | low | 2 | retiree @ Hot spring | A strong man who sees no reason to exercise ever again. | rest
+m | Athletics | low | 3 | ferryman @ Fishing village | A drowsy ferryman who takes people over calm water without any hurry. | work
+m | Athletics | high | 1 | retiree @ Hot spring | A famous athlete who now takes one slow walk a day. | walk
+m | Athletics | high | 2 | surfer @ Fishing village | A great surfer who spends most of his day dozing on the beach. | rest
+m | Athletics | high | 3 | masseur @ Hot spring | A famous masseur who likes being close to people and making them comfortable. | talk
+m | Survival | low | 1 | retiree @ Hot spring | A man who is happy to sleep somewhere warm instead of on the ground. | rest
+m | Survival | low | 2 | reindeer herder @ Nomad camp | A clingy man who loves sleeping close together with the whole camp. | rest
+m | Survival | low | 3 | fisher @ Farm | A sleepy man who likes fishing because he can nap while he waits. | rest
+m | Survival | high | 1 | retiree @ Hot spring | A great survivor who no longer has to sleep with one eye open. | rest
+m | Survival | high | 2 | dragon keeper @ Cave home | A great dragon keeper who loves how warm his dragon is. | rest
+m | Survival | high | 3 | griffin keeper @ Beast yard | A famous griffin keeper who has patiently earned the trust of wild griffins. | work
+m | Nature | low | 1 | retiree @ Hot spring | A sleepy man who enjoys dozing outside in every season. | rest
+m | Nature | low | 2 | beekeeper @ Garden cottage | A slow, quiet man whose bees stay calm around him. | work
+m | Nature | low | 3 | mushroom grower @ Cave home | A sleepy man who likes a crop that grows quietly in the dark. | work
+m | Nature | high | 1 | forest sage @ Sacred grove | A wise man who sleeps under the trees and gives short, kind advice. | talk
+m | Nature | high | 2 | retiree @ Hot spring | A man who knows nature well and likes to rest in it with a friend. | talk
+m | Nature | high | 3 | herbalist @ Garden cottage | A famous herbalist who works one hour a day and does it perfectly. | work
+m | Animal Handling | low | 1 | shepherd @ Ranch | A sleepy shepherd who uses his sheep as pillows. | rest
+m | Animal Handling | low | 2 | retiree @ Hot spring | A sleepy man who shares his bed with an old dog. | rest
+m | Animal Handling | low | 3 | cattle breeder @ Farm | A drowsy man who likes cows because they are slow and warm. | work
+m | Animal Handling | high | 1 | dragon keeper @ Cave home | A famous dragon keeper who is as sleepy as his dragons. | rest
+m | Animal Handling | high | 2 | retiree @ Hot spring | A great animal keeper who misses having warm animals to sleep against. | idle
+m | Animal Handling | high | 3 | griffin keeper @ Beast yard | A great griffin keeper who tells his griffins how much he loves them. | talk
+m | Cooking | low | 1 | bath keeper @ Hot spring | A sleepy bath keeper who likes the warm steam and the friendly guests. | idle
+m | Cooking | low | 2 | retiree @ Hot spring | A man who only wakes up to eat something good and sleep again. | leisure
+m | Cooking | low | 3 | cheese maker @ Ranch | A sleepy man who makes cheese because most of the work is waiting. | work
+m | Cooking | high | 1 | retiree @ Hot spring | A famous cook who now cooks only for the people he likes. | work
+m | Cooking | high | 2 | brewer @ Temple | A famous brewer who enjoys the slow, quiet days with the monks. | work
+m | Cooking | high | 3 | cheese maker @ Ranch | A man whose cheese is famous because he never hurries it. | work
+m | Mining | low | 1 | retiree @ Hot spring | A tired miner who can finally sleep as long as he wants. | rest
+m | Mining | low | 2 | gem hunter @ Cave home | A sleepy man who finds enough gems to live on and sleeps in the dark. | rest
+m | Mining | low | 3 | archaeologist @ Library | A sleepy archaeologist who prefers quiet study to digging. | leisure
+m | Mining | high | 1 | retiree @ Hot spring | A famous miner who enjoys resting beside his old workmates. | rest
+m | Mining | high | 2 | gem hunter @ Cave home | A great gem hunter who works for an hour and finds more than others. | work
+m | Mining | high | 3 | archaeologist @ Library | A famous archaeologist who falls asleep in the middle of his own talks. | talk
+m | Smithing | low | 1 | retiree @ Hot spring | A smith who is happy that his mornings are quiet now. | rest
+m | Smithing | low | 2 | farrier @ Ranch | A soft-spoken farrier who keeps nervous horses calm. | work
+m | Smithing | low | 3 | locksmith @ Shop | A sleepy locksmith with a small, quiet shop and few customers. | rest
+m | Smithing | high | 1 | enchanter @ Wizard’s tower | A great enchanter who makes things that stay warm all night. | work
+m | Smithing | high | 2 | furnace mage @ Workshop | A great furnace mage who loves to doze beside his warm furnace. | rest
+m | Smithing | high | 3 | retiree @ Hot spring | A master smith who has found love and shows it openly. | talk
+m | Crafting | low | 1 | retiree @ Hot spring | A sleepy man who makes small things for his friends when he is awake. | work
+m | Crafting | low | 2 | lighthouse keeper @ Harbour | A man who sleeps by day and tries hard to stay awake at night. | idle
+m | Crafting | low | 3 | candle maker @ Workshop | A drowsy candle maker who likes soft light and slow work. | work
+m | Crafting | high | 1 | golem maker @ Wizard’s tower | A great golem maker whose golems do the work while he sleeps. | rest
+m | Crafting | high | 2 | carpenter @ Workshop | A master carpenter who makes the most comfortable beds in the land. | work
+m | Crafting | high | 3 | retiree @ Hot spring | A famous craftsman who turns down all orders because he would rather sleep. | rest
+m | Tailoring | low | 1 | net mender @ Fishing village | A sleepy man who mends nets in the sun beside the other villagers. | work
+m | Tailoring | low | 2 | retiree @ Hot spring | A sleepy man who sews a pillow now and then for fun. | leisure
+m | Tailoring | low | 3 | weaver @ Village | A drowsy weaver who makes warm blankets for his village. | work
+m | Tailoring | high | 1 | retiree @ Fishing village | A famous tailor who likes to fall asleep to the sound of the sea. | rest
+m | Tailoring | high | 2 | flying carpet weaver @ Shop | A master weaver who tests every flying carpet by sleeping on it. | rest
+m | Tailoring | high | 3 | weaver @ Village | A weaver whose soft blankets are famous all over the world. | work
+m | Artistry | low | 1 | artist’s model @ Art studio | A sleepy model who has grown very fond of the painter. | talk
+m | Artistry | low | 2 | retiree @ Hot spring | A sleepy man who hums softly in the bath and dozes off. | rest
+m | Artistry | low | 3 | poet @ Garden cottage | A drowsy man who writes short, sweet poems about people he likes. | work
+m | Artistry | high | 1 | retiree @ Hot spring | A famous artist who is happy that nobody waits for his next work. | rest
+m | Artistry | high | 2 | rich idler @ Manor | A rich artist who only makes something when he feels awake enough. | work
+m | Artistry | high | 3 | poet @ Garden cottage | A famous poet who writes about his dreams when he wakes up. | work
+w | Melee | low | 1 | retiree @ Hot spring | A sleepy woman who has put her sword away and rests her old wounds. | rest
+w | Melee | low | 2 | gatekeeper @ Castle | A drowsy gatekeeper who leans on the other guard while they keep watch. | rest
+w | Melee | low | 3 | caravan guard @ Caravan | A sleepy guard who stays calm when there is trouble on the road. | idle
+w | Melee | high | 1 | retiree @ Hot spring | A famous fighter who finally feels safe enough to sleep deeply. | rest
+w | Melee | high | 2 | arena champion @ Arena | A sleepy champion who wins her fights quickly to get back to bed. | attack
+w | Melee | high | 3 | royal champion @ Castle | A royal champion who is very fond of the queen she protects. | idle
+w | Ranged | low | 1 | retiree @ Garden cottage | A sleepy woman who enjoys long naps in her own garden. | rest
+w | Ranged | low | 2 | falconer @ Beast yard | A drowsy falconer who likes sitting quietly with her birds. | rest
+w | Ranged | low | 3 | caravan guard @ Caravan | A guard who sleeps in the wagon and wakes up when she is needed. | rest
+w | Ranged | high | 1 | rich idler @ Manor | A famous archer who got rich and now stays in bed. | rest
+w | Ranged | high | 2 | retiree @ Hot spring | A great archer who is awake for an hour a day and spends it with friends. | talk
+w | Ranged | high | 3 | falconer @ Beast yard | A great falconer whose birds have learned to wake her up. | work
+w | Magic | low | 1 | hypnotist @ Circus | A drowsy hypnotist who only needs to yawn to make people sleepy. | work
+w | Magic | low | 2 | flying carpet weaver @ Shop | A sleepy weaver who is always late with her carpets, but they are good. | work
+w | Magic | low | 3 | retiree @ Garden cottage | A sleepy woman who uses a little magic to keep her cottage warm. | work
+w | Magic | high | 1 | flying carpet weaver @ Shop | A famous weaver whose carpets fly slowly, softly and safely. | work
+w | Magic | high | 2 | hypnotist @ Theatre | A famous hypnotist whom people trust because she is so gentle. | talk
+w | Magic | high | 3 | retiree @ Garden cottage | A great wizard who wants a small, quiet life and has it. | leisure
+w | Spirit | low | 1 | fortune teller @ Cave home | A sleepy fortune teller who sees the future in her dreams. | rest
+w | Spirit | low | 2 | retiree @ Garden cottage | A sleepy woman who lives with a good friend and leans on her. | rest
+w | Spirit | low | 3 | ghost keeper @ Graveyard | A drowsy woman who likes ghosts because they are quiet company. | talk
+w | Spirit | high | 1 | retiree @ Hot spring | A great holy woman who believes that rest is good for everybody. | talk
+w | Spirit | high | 2 | shaman @ Sacred grove | A famous shaman who finds answers for people while she dreams. | rest
+w | Spirit | high | 3 | ghost keeper @ Graveyard | A great ghost keeper who gently helps restless ghosts to sleep. | work
+w | Leadership | low | 1 | retiree @ Fishing village | A sleepy woman whose neighbours look after her and like doing it. | talk
+w | Leadership | low | 2 | rich idler @ Manor | A rich woman who has a bed in every room. | rest
+w | Leadership | low | 3 | farm overseer @ Terraced hill | A sleepy overseer whose workers do well because she trusts them. | work
+w | Leadership | high | 1 | rich idler @ Manor | A great leader who has given away her duties to sleep more. | rest
+w | Leadership | high | 2 | retiree @ Village | A famous leader who is now just a sweet, sleepy neighbour. | walk
+w | Leadership | high | 3 | lord @ Manor | A sleepy lord who has good helpers and is loved by her people. | work
+w | Negotiation | low | 1 | shopkeeper @ Shop | A sleepy shopkeeper whose customers have to wake her up to pay. | rest
+w | Negotiation | low | 2 | retiree @ Hot spring | A clingy woman who quickly becomes close to the other guests. | talk
+w | Negotiation | low | 3 | flower seller @ Garden cottage | A drowsy flower seller who gives flowers away to people she likes. | talk
+w | Negotiation | high | 1 | retiree @ Fishing village | A famous negotiator who enjoys days when nothing has to be decided. | rest
+w | Negotiation | high | 2 | antique dealer @ Shop | A great antique dealer who cannot part with the comfortable old sofas. | rest
+w | Negotiation | high | 3 | rich idler @ Manor | A rich woman who mostly wants her husband to stay in bed longer. | talk
+w | Intimidation | low | 1 | retiree @ Village | A sleepy woman whose village keeps quiet when she naps. | rest
+w | Intimidation | low | 2 | gatekeeper @ Castle | A sleepy gatekeeper who is only scary when she has just woken up. | angry
+w | Intimidation | low | 3 | rich idler @ Manor | A rich woman who is very sweet, except before noon. | angry
+w | Intimidation | high | 1 | retiree @ Village | A once feared woman who is glad that people now come close to her. | talk
+w | Intimidation | high | 2 | beast tamer @ Beast yard | A famous beast tamer whose wild beasts lie down when she does. | rest
+w | Intimidation | high | 3 | cult leader @ Old ruins | A sleepy woman with many followers who believe in rest and naps. | talk
+w | Roguery | low | 1 | rich idler @ Manor | A woman who has enough money now and sees no reason to get up. | rest
+w | Roguery | low | 2 | hypnotist @ Circus | A drowsy hypnotist who sleeps happily among her circus friends. | rest
+w | Roguery | low | 3 | fortune teller @ Cave home | A sleepy fortune teller who often dozes off before the end. | rest
+w | Roguery | high | 1 | hypnotist @ Circus | A famous hypnotist who can put a whole circus crowd to sleep. | work
+w | Roguery | high | 2 | retiree @ Hot spring | A master thief who has at last found people she can trust. | talk
+w | Roguery | high | 3 | gem hunter @ Cave home | A great gem hunter who likes her peaceful cave more than the gems. | rest
+w | Lore | low | 1 | retiree @ Fishing village | A sleepy woman who brings a book to the beach and never finishes it. | leisure
+w | Lore | low | 2 | librarian @ Library | A drowsy librarian who lets people nap in her library. | idle
+w | Lore | low | 3 | novelist @ Garden cottage | A sleepy novelist who writes sweet love stories a little at a time. | work
+w | Lore | high | 1 | star watcher @ Wizard’s tower | A famous star watcher who is happiest at night, when everything is quiet. | work
+w | Lore | high | 2 | monster scholar @ Beast yard | A famous scholar who studies how monsters sleep. | work
+w | Lore | high | 3 | retiree @ Fishing village | A great scholar who enjoys a simple life by the sea. | walk
+w | Doctor | low | 1 | bath keeper @ Hot spring | A sleepy bath keeper who takes gentle care of tired guests. | work
+w | Doctor | low | 2 | herbalist @ Garden cottage | A drowsy herbalist who tries her sleeping herbs herself. | rest
+w | Doctor | low | 3 | retiree @ Hot spring | A sleepy woman who no longer has to get up for the sick. | rest
+w | Doctor | high | 1 | masseur @ Hot spring | A famous masseuse with warm hands and a very calming voice. | work
+w | Doctor | high | 2 | animal doctor @ Ranch | A great animal doctor who sleeps beside sick animals until they are better. | rest
+w | Doctor | high | 3 | retiree @ Garden cottage | A great doctor who lives with somebody she loves and rests a lot. | rest
+w | Alchemy | low | 1 | retiree @ Hot spring | A sleepy woman who likes nice bath scents and warm water. | leisure
+w | Alchemy | low | 2 | herbalist @ Garden cottage | A sleepy herbalist who fills pillows with herbs for her neighbours. | work
+w | Alchemy | low | 3 | perfume maker @ Shop | A drowsy woman who makes soft, calming perfumes in a small shop. | work
+w | Alchemy | high | 1 | retiree @ Hot spring | A famous alchemist who never found a cure for being sleepy and does not mind. | rest
+w | Alchemy | high | 2 | perfume maker @ Shop | A famous perfume maker whose scents help people sleep well. | work
+w | Alchemy | high | 3 | herbalist @ Garden cottage | A great herbalist who is visited by many people and likes them near. | talk
+w | Athletics | low | 1 | artist’s model @ Art studio | A sleepy model whom artists like because she hardly ever moves. | rest
+w | Athletics | low | 2 | retiree @ Hot spring | A sleepy woman who moves only when the water gets cold. | rest
+w | Athletics | low | 3 | rich idler @ Manor | A rich woman who is glad that others do the running for her. | rest
+w | Athletics | high | 1 | retiree @ Hot spring | A famous athlete who has discovered how good it is to lie down. | rest
+w | Athletics | high | 2 | masseur @ Hot spring | A famous masseuse who sometimes falls asleep on her guests. | rest
+w | Athletics | high | 3 | surfer @ Fishing village | A great surfer who loves being gently rocked by the sea. | work
+w | Survival | low | 1 | retiree @ Fishing village | A woman who slept in many hard places and now has a soft bed. | rest
+w | Survival | low | 2 | reindeer herder @ Nomad camp | A sleepy herder who keeps warm at night among her reindeer. | rest
+w | Survival | low | 3 | fisher @ Farm | A drowsy fisher who does not mind if nothing bites. | work
+w | Survival | high | 1 | dragon keeper @ Cave home | A famous dragon keeper who is not afraid to sleep beside a dragon. | rest
+w | Survival | high | 2 | retiree @ Hot spring | A great survivor who lets other people look after her now. | rest
+w | Survival | high | 3 | hermit @ Cabin in the woods | A hermit who loves the quiet but is happy when friends stay over. | talk
+w | Nature | low | 1 | retiree @ Garden cottage | A sleepy woman whose garden grows wild because she naps in it. | rest
+w | Nature | low | 2 | flower seller @ Garden cottage | A drowsy flower seller who likes working slowly in the sun. | work
+w | Nature | low | 3 | mushroom grower @ Cave home | A sleepy mushroom grower who has little work and a cool, dark home. | rest
+w | Nature | high | 1 | druid @ Sacred grove | A great druid who sleeps through the winter like the forest does. | rest
+w | Nature | high | 2 | retiree @ Hot spring | A sleepy woman who feels at home among quiet hills and warm water. | walk
+w | Nature | high | 3 | rare flower breeder @ Garden cottage | A famous breeder who grows rare flowers that only open at night. | work
+w | Animal Handling | low | 1 | shepherd @ Ranch | A drowsy shepherd whose dog does most of the work. | rest
+w | Animal Handling | low | 2 | retiree @ Garden cottage | A sleepy woman who lives with several cats and naps with them. | rest
+w | Animal Handling | low | 3 | reindeer herder @ Nomad camp | A sleepy herder who rides along half asleep and trusts her reindeer. | rest
+w | Animal Handling | high | 1 | griffin keeper @ Beast yard | A great griffin keeper who loves lying against soft feathers. | rest
+w | Animal Handling | high | 2 | dragon keeper @ Cave home | A famous dragon keeper whose gentle voice calms angry dragons. | work
+w | Animal Handling | high | 3 | retiree @ Garden cottage | A great animal keeper whose old animals came to live with her. | leisure
+w | Cooking | low | 1 | bath keeper @ Hot spring | A sleepy bath keeper who enjoys the baths as much as her guests do. | rest
+w | Cooking | low | 2 | rich idler @ Manor | A rich woman who likes having breakfast in bed every day. | rest
+w | Cooking | low | 3 | cheese maker @ Farm | A drowsy cheese maker who lives a slow and simple farm life. | work
+w | Cooking | high | 1 | retiree @ Garden cottage | A famous cook who sleeps late and makes one good meal a day. | work
+w | Cooking | high | 2 | tea master @ Terraced hill | A famous tea master whose tea makes people calm and sleepy. | work
+w | Cooking | high | 3 | winemaker @ Terraced hill | A famous winemaker who gladly sleeps while her wine gets older. | rest
+w | Mining | low | 1 | retiree @ Fishing village | A sleepy woman who enjoys warm sand after years under the ground. | rest
+w | Mining | low | 2 | archaeologist @ Library | A drowsy archaeologist who does her work slowly but carefully. | work
+w | Mining | low | 3 | gem hunter @ Cave home | A sleepy gem hunter who always wants five more minutes before digging. | rest
+w | Mining | high | 1 | rich idler @ Manor | A woman who found great riches and spends her days sleeping. | rest
+w | Mining | high | 2 | gem hunter @ Cave home | A famous gem hunter who gives her best gems to people she loves. | talk
+w | Mining | high | 3 | retiree @ Garden cottage | A famous miner who now likes to nap in the sunlight. | rest
+w | Smithing | low | 1 | retiree @ Hot spring | A sleepy smith who misses the warm forge but likes the warm baths. | rest
+w | Smithing | low | 2 | kettle maker @ Workshop | A sleepy woman who makes good kettles whenever she is awake. | work
+w | Smithing | low | 3 | enchanter @ Wizard’s tower | A drowsy enchanter who makes small charms for good dreams. | work
+w | Smithing | high | 1 | enchanter @ Workshop | A great enchanter who makes charms to protect the people she loves. | work
+w | Smithing | high | 2 | gem cutter @ Workshop | A great gem cutter who does very little work, but all of it perfect. | work
+w | Smithing | high | 3 | retiree @ Garden cottage | A master smith who has let her fire go out and sleeps soundly. | rest
+w | Crafting | low | 1 | retiree @ Garden cottage | A sleepy woman who starts many small projects and naps before finishing them. | leisure
+w | Crafting | low | 2 | candle maker @ Temple | A drowsy candle maker who often falls asleep in the quiet temple. | rest
+w | Crafting | low | 3 | potter @ Village | A sleepy potter who likes slow work with soft clay. | work
+w | Crafting | high | 1 | toymaker @ Workshop | A famous toymaker who makes soft toys to hug in bed. | work
+w | Crafting | high | 2 | golem maker @ Wizard’s tower | A great golem maker who builds big, soft golems to lean on. | work
+w | Crafting | high | 3 | retiree @ Hot spring | A famous craftswoman who sleeps all day and feels no guilt about it. | rest
+w | Tailoring | low | 1 | weaver @ Village | A drowsy weaver who works beside her friends and leans on them. | work
+w | Tailoring | low | 2 | retiree @ Hot spring | A sleepy woman who is happy with a warm bath and a soft robe. | rest
+w | Tailoring | low | 3 | rich idler @ Manor | A rich woman who collects soft pillows and uses them all. | leisure
+w | Tailoring | high | 1 | retiree @ Hot spring | A famous tailor who now wears only sleeping clothes. | rest
+w | Tailoring | high | 2 | flying carpet weaver @ Caravan | A famous weaver who travels the world asleep on her own carpet. | rest
+w | Tailoring | high | 3 | weaver @ Village | A great weaver who stays in her village because she loves the people there. | talk
+w | Artistry | low | 1 | artist’s model @ Art studio | A sleepy model who likes the work because the studio is warm and quiet. | rest
+w | Artistry | low | 2 | rich idler @ Manor | A rich woman who paints a little between her naps. | work
+w | Artistry | low | 3 | retiree @ Hot spring | A sleepy woman who sings softly to help other guests fall asleep. | work
+w | Artistry | high | 1 | retiree @ Garden cottage | A famous artist who has left the busy world for a quiet bed. | rest
+w | Artistry | high | 2 | poet @ Garden cottage | A famous poet who says openly and simply whom she loves. | talk
+w | Artistry | high | 3 | tapestry weaver @ Workshop | A great tapestry weaver who weaves the things she sees in her dreams. | work

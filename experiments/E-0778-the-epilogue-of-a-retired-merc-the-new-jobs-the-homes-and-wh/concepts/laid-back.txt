@@ -1,0 +1,252 @@
+m | Melee | low | 1 | retiree @ Fishing village | An easygoing man who has put down his sword and enjoys the quiet. | rest
+m | Melee | low | 2 | caravan guard @ Caravan | A calm guard who keeps the travellers from panicking when there is trouble. | walk
+m | Melee | low | 3 | gatekeeper @ Castle | A relaxed man who likes standing at a gate and greeting people. | idle
+m | Melee | high | 1 | retiree @ Fishing village | A famous swordsman who is happy that nobody needs him to fight anymore. | leisure
+m | Melee | high | 2 | sword teacher @ Fighting school | A patient master who lets every student learn at their own speed. | work
+m | Melee | high | 3 | weaponsmith @ Workshop | A great swordsman who makes excellent swords, but always delivers them late. | talk
+m | Ranged | low | 1 | retiree @ Fishing village | A laid-back man who spends his days fishing and does not mind catching nothing. | leisure
+m | Ranged | low | 2 | bowyer @ Cabin in the woods | A slow, careful man who makes good bows in the quiet of the woods. | idle
+m | Ranged | low | 3 | beacon keeper @ Harbour | A calm man who likes watching the sea and the stars at night. | idle
+m | Ranged | high | 1 | retiree @ Fishing village | A famous archer who would rather sit by the sea than be admired. | rest
+m | Ranged | high | 2 | bowyer @ Cabin in the woods | A master bowyer whose customers wait years, because he will not rush a bow. | talk
+m | Ranged | high | 3 | archery teacher @ Fighting school | A great archer who teaches his students to stay calm and take their time. | work
+m | Magic | low | 1 | retiree @ Fishing village | A relaxed man who only uses his magic to make life a little easier. | leisure
+m | Magic | low | 2 | flying carpet weaver @ Caravan | An easygoing man who makes slow, comfortable flying carpets. | rest
+m | Magic | low | 3 | village wizard @ Village | A friendly wizard who calms people down when they bring him their problems. | talk
+m | Magic | high | 1 | flying carpet weaver @ Caravan | A famous carpet weaver who is always behind with his orders and never worried. | rest
+m | Magic | high | 2 | star watcher @ Wizard’s tower | A man who loves the stars and gets to look at them every night. | idle
+m | Magic | high | 3 | retiree @ Fishing village | A powerful wizard who turned down every high post for a quiet life. | rest
+m | Spirit | low | 1 | retiree @ Fishing village | A peaceful man who is content with a bench and a view of the sea. | rest
+m | Spirit | low | 2 | hermit @ Cave home | An easygoing hermit who likes the quiet, but is glad when someone visits. | talk
+m | Spirit | low | 3 | druid @ Sacred grove | A calm man who looks after old trees and feels at home among them. | work
+m | Spirit | high | 1 | tea master @ Terraced hill | A famous tea master who teaches busy people to slow down. | talk
+m | Spirit | high | 2 | retiree @ Fishing village | A wise man whom people visit when they need to feel calm again. | talk
+m | Spirit | high | 3 | druid @ Sacred grove | A great druid who trusts nature to take care of most things by itself. | idle
+m | Leadership | low | 1 | retiree @ Fishing village | A man who is glad that he no longer has to give any orders. | rest
+m | Leadership | low | 2 | farm overseer @ Terraced hill | A relaxed overseer who gives his workers long breaks and still gets good harvests. | rest
+m | Leadership | low | 3 | village elder @ Village | A friendly elder who lets people talk until they stop being angry. | talk
+m | Leadership | high | 1 | village elder @ Village | A respected elder who everyone turns to when something goes badly wrong. | work
+m | Leadership | high | 2 | retiree @ Fishing village | A famous leader who now lives simply among fishermen and likes it. | walk
+m | Leadership | high | 3 | harbour master @ Harbour | A calm harbour master who keeps order while all the captains are in a hurry. | work
+m | Negotiation | low | 1 | barkeep @ Tavern | A friendly barkeep who always has time to listen to his guests. | talk
+m | Negotiation | low | 2 | toll collector @ Post station | An easygoing toll collector who chats with travellers while the line gets longer. | talk
+m | Negotiation | low | 3 | retiree @ Fishing village | A sociable man who enjoys long talks with his neighbours. | talk
+m | Negotiation | high | 1 | innkeeper @ Tavern | A well-known innkeeper whose guests always stay longer than they planned. | work
+m | Negotiation | high | 2 | retiree @ Fishing village | A great negotiator who has no more deals to make and does not miss them. | rest
+m | Negotiation | high | 3 | caravan trader @ Caravan | A rich trader who gets the best prices because he is never in a hurry. | work
+m | Intimidation | low | 1 | retiree @ Fishing village | A man who no longer has to scare anyone and is much happier for it. | leisure
+m | Intimidation | low | 2 | toll collector @ Post station | A man who quietly waits until people give up arguing and pay. | idle
+m | Intimidation | low | 3 | gatekeeper @ Castle | A gatekeeper who turns troublemakers away without ever raising his voice. | idle
+m | Intimidation | high | 1 | retiree @ Fishing village | A once feared man whose new neighbours only know him as friendly. | talk
+m | Intimidation | high | 2 | ship’s captain @ Ship | A famous captain who stays calm in every storm, so his crew does too. | work
+m | Intimidation | high | 3 | mine foreman @ Mining town | A respected foreman who never lets anyone rush, because rushing in a mine is dangerous. | work
+m | Roguery | low | 1 | retiree @ Fishing village | A former thief who has found that honest quiet suits him well. | idle
+m | Roguery | low | 2 | gem hunter @ Cave home | A patient man who finds a few gems, and that is enough for him. | rest
+m | Roguery | low | 3 | card dealer @ Tavern | A relaxed card dealer who likes slow games and good company. | work
+m | Roguery | high | 1 | smuggler @ Harbour | A famous smuggler who never gets caught, because he never looks nervous. | walk
+m | Roguery | high | 2 | retiree @ Fishing village | A master thief who has all he needs and wants nothing more. | rest
+m | Roguery | high | 3 | gambler @ Tavern | A great gambler who wins because losing does not worry him. | work
+m | Lore | low | 1 | bookseller @ Shop | A friendly bookseller who lets people sit and read as long as they like. | talk
+m | Lore | low | 2 | storyteller @ Nomad camp | A slow storyteller whose stories take all evening, and nobody minds. | work
+m | Lore | low | 3 | retiree @ Fishing village | A man who finally has the time to read all his books slowly. | leisure
+m | Lore | high | 1 | retiree @ Fishing village | A great scholar who has been meaning to finish his book for years. | rest
+m | Lore | high | 2 | star watcher @ Wizard’s tower | A famous star watcher who likes work that cannot be hurried. | work
+m | Lore | high | 3 | map maker @ Harbour | A master map maker whose maps are very exact and always late. | work
+m | Doctor | low | 1 | bath keeper @ Hot spring | A relaxed man who runs a bath where people forget their worries. | idle
+m | Doctor | low | 2 | animal doctor @ Ranch | A calm animal doctor whose slow manner makes frightened animals quiet. | work
+m | Doctor | low | 3 | retiree @ Ranch | A former healer who enjoys slow days in the country. | walk
+m | Doctor | high | 1 | masseur @ Hot spring | A famous masseur who helps tense and busy people relax. | work
+m | Doctor | high | 2 | herbalist @ Garden cottage | A great herbalist who tells most people that they simply need rest. | talk
+m | Doctor | high | 3 | retiree @ Fishing village | A famous doctor who is glad that nobody wakes him at night anymore. | rest
+m | Alchemy | low | 1 | moonshiner @ Cabin in the woods | An easygoing man who makes strong drink and shares it with his visitors. | work
+m | Alchemy | low | 2 | brewer @ Tavern | A patient brewer who likes that good beer takes its time. | work
+m | Alchemy | low | 3 | retiree @ Fishing village | A man who has given up mixing potions and taken up doing very little. | rest
+m | Alchemy | high | 1 | winemaker @ Terraced hill | A famous winemaker who is happy to wait years for a good wine. | idle
+m | Alchemy | high | 2 | retiree @ Fishing village | A master alchemist who is happier without orders to finish on time. | leisure
+m | Alchemy | high | 3 | brewer @ Tavern | A master brewer who likes best to sit and drink with his guests. | celebrate
+m | Athletics | low | 1 | surfer @ Fishing village | A relaxed man who spends his days waiting for good waves. | work
+m | Athletics | low | 2 | ferryman @ Fishing village | A slow ferryman who gets everybody across, but never quickly. | talk
+m | Athletics | low | 3 | coconut picker @ Fishing village | A man who picks coconuts at an easy pace and rests in the shade. | rest
+m | Athletics | high | 1 | surfer @ Fishing village | One of the best surfers in the world, who only does it for fun. | celebrate
+m | Athletics | high | 2 | mountain guide @ Mountain hut | A famous mountain guide who walks slowly and brings everyone home safe. | walk
+m | Athletics | high | 3 | retiree @ Fishing village | A great athlete who has stopped training and enjoys being lazy sometimes. | rest
+m | Survival | low | 1 | fisher @ Fishing village | A patient fisherman who enjoys the waiting as much as the catch. | work
+m | Survival | low | 2 | ferryman @ Fishing village | A calm ferryman who makes nervous passengers feel safe on the water. | talk
+m | Survival | low | 3 | retiree @ Fishing village | A man who slept outdoors for years and now enjoys a soft bed. | rest
+m | Survival | high | 1 | retiree @ Fishing village | A famous survivor of the wilds who now takes short walks on the beach. | walk
+m | Survival | high | 2 | wanderer @ Open road | A man who wanders wherever he likes and never has to be anywhere. | walk
+m | Survival | high | 3 | mountain guide @ Mountain hut | A great guide who stays calm when people are lost or in danger. | work
+m | Nature | low | 1 | coconut picker @ Fishing village | A contented man who has a simple job in a warm, sunny place. | work
+m | Nature | low | 2 | retiree @ Fishing village | A man who keeps a small garden and lets most of it grow wild. | leisure
+m | Nature | low | 3 | fruit grower @ Farm | A patient man who likes waiting for the fruit to ripen. | idle
+m | Nature | high | 1 | winemaker @ Terraced hill | A master winemaker who never picks his grapes before they are ready. | work
+m | Nature | high | 2 | gardener @ Garden cottage | A famous gardener who made a garden for people to sit in. | rest
+m | Nature | high | 3 | retiree @ Fishing village | A man who knows everything about nature and now simply enjoys it. | idle
+m | Animal Handling | low | 1 | shepherd @ Ranch | An easygoing shepherd who is as unhurried as his sheep. | work
+m | Animal Handling | low | 2 | retiree @ Fishing village | A relaxed man who enjoys the company of the village cats and dogs. | leisure
+m | Animal Handling | low | 3 | camel driver @ Nomad camp | A patient man who gets along well with stubborn camels. | walk
+m | Animal Handling | high | 1 | horse breeder @ Ranch | A famous breeder whose horses are as calm as he is. | work
+m | Animal Handling | high | 2 | snake charmer @ Market | A great snake charmer who is so relaxed that the snakes relax too. | work
+m | Animal Handling | high | 3 | retiree @ Fishing village | A master with animals who now lives quietly with one old dog. | walk
+m | Cooking | low | 1 | bath keeper @ Hot spring | A friendly bath keeper who cooks for his guests and never rushes them out. | talk
+m | Cooking | low | 2 | cheese maker @ Ranch | A patient man who likes making cheese, because cheese needs time. | work
+m | Cooking | low | 3 | retiree @ Fishing village | A man who enjoys cooking slow meals for himself and his neighbours. | work
+m | Cooking | high | 1 | brewer @ Tavern | A famous brewer who tells impatient customers that the beer is not ready yet. | talk
+m | Cooking | high | 2 | retiree @ Fishing village | A great cook who is happy to have no hungry guests waiting. | rest
+m | Cooking | high | 3 | cheese maker @ Ranch | A master cheese maker whose cheeses age longer than anyone else’s. | idle
+m | Mining | low | 1 | gold digger @ Open road | A cheerful gold digger who does not mind that he finds very little. | work
+m | Mining | low | 2 | retiree @ Fishing village | A man who worked underground and now enjoys the sun every day. | rest
+m | Mining | low | 3 | stonemason @ Workshop | A slow stonemason whose walls take long to build and stand firm. | work
+m | Mining | high | 1 | retiree @ Fishing village | A famous miner who has done enough digging and likes sitting still. | rest
+m | Mining | high | 2 | stonemason @ Workshop | A master stonemason who cannot say when anything will be finished. | talk
+m | Mining | high | 3 | gem hunter @ Cave home | A great gem hunter who finds the best stones because he takes his time. | work
+m | Smithing | low | 1 | farrier @ Ranch | A calm farrier who waits until a nervous horse is ready. | idle
+m | Smithing | low | 2 | retiree @ Fishing village | A former smith who enjoys the cool sea air after years of heat. | idle
+m | Smithing | low | 3 | nail and horseshoe maker @ Village | A contented man who likes simple work that is the same every day. | work
+m | Smithing | high | 1 | blacksmith @ Village | A famous blacksmith who prefers to live and work in a sleepy village. | work
+m | Smithing | high | 2 | goldsmith @ Workshop | A master goldsmith who makes even the richest customers wait their turn. | work
+m | Smithing | high | 3 | retiree @ Fishing village | A great smith who left the noise of the forge for the sound of the sea. | rest
+m | Crafting | low | 1 | boat builder @ Fishing village | A slow boat builder who makes boats that people can trust. | work
+m | Crafting | low | 2 | retiree @ Fishing village | A man who makes small things from wood when he feels like it. | leisure
+m | Crafting | low | 3 | potter @ Village | An easygoing potter who does not get upset when a pot breaks. | work
+m | Crafting | high | 1 | instrument maker @ Workshop | A master instrument maker who works on one instrument for as long as it needs. | work
+m | Crafting | high | 2 | retiree @ Fishing village | A famous craftsman who has plenty of plans and no hurry to start. | rest
+m | Crafting | high | 3 | carpenter @ Village | A great carpenter who is best known for his comfortable benches and chairs. | rest
+m | Tailoring | low | 1 | net mender @ Fishing village | A friendly man who mends nets by the sea and chats with the fishermen. | work
+m | Tailoring | low | 2 | weaver @ Village | A slow weaver who makes good cloth, but never by the promised day. | work
+m | Tailoring | low | 3 | retiree @ Fishing village | A relaxed man who has all day and is happy to help his neighbours. | talk
+m | Tailoring | high | 1 | flag and sail maker @ Fishing village | A master sail maker whose sails are worth the long wait. | work
+m | Tailoring | high | 2 | weaver @ Village | A famous weaver who finds the slow work at the loom peaceful. | work
+m | Tailoring | high | 3 | retiree @ Fishing village | A great tailor who now wears old, comfortable clothes and does what he likes. | walk
+m | Artistry | low | 1 | retiree @ Fishing village | A man who plays a little music in the evening for whoever is around. | work
+m | Artistry | low | 2 | musician @ Nomad camp | An easygoing musician who loves playing by the fire under the stars. | work
+m | Artistry | low | 3 | painter @ Art studio | A slow painter who sells few pictures and does not worry about it. | work
+m | Artistry | high | 1 | musician @ Nomad camp | A famous musician whose gentle songs help people rest after a hard day. | work
+m | Artistry | high | 2 | instrument maker @ Workshop | A master instrument maker who spends much of the day playing what he makes. | leisure
+m | Artistry | high | 3 | retiree @ Fishing village | A famous artist who left the busy city and is glad he did. | idle
+w | Melee | low | 1 | retiree @ Fishing village | An easygoing woman who has had enough fights and now enjoys the peace. | rest
+w | Melee | low | 2 | caravan guard @ Caravan | A relaxed guard who likes the slow pace of the caravan. | walk
+w | Melee | low | 3 | bouncer @ Tavern | A friendly bouncer who calms most fights down before they start. | talk
+w | Melee | high | 1 | pirate @ Ship | A famous pirate who never panics and likes the lazy days at sea. | rest
+w | Melee | high | 2 | wrestling coach @ Fighting school | A great coach who teaches wrestlers to stay loose and wait for their chance. | work
+w | Melee | high | 3 | retiree @ Hot spring | A famous fighter who rests her old wounds in warm water. | rest
+w | Ranged | low | 1 | retiree @ Fishing village | A laid-back woman who sleeps late and likes having no plans. | rest
+w | Ranged | low | 2 | forest warden @ Cabin in the woods | A calm woman who enjoys long, slow walks through her forest. | walk
+w | Ranged | low | 3 | caravan guard @ Caravan | A calm guard whom the travellers feel safe with. | idle
+w | Ranged | high | 1 | retiree @ Ranch | A famous archer who now only shoots when she is in the mood. | attack
+w | Ranged | high | 2 | falconer @ Beast yard | A great falconer who gives every bird the time it needs to trust her. | idle
+w | Ranged | high | 3 | bowyer @ Cabin in the woods | A famous bowyer who moved to the woods so that nobody would rush her. | leisure
+w | Magic | low | 1 | retiree @ Hot spring | A relaxed woman who has swapped magic for long warm baths. | rest
+w | Magic | low | 2 | witch @ Swamp hut | A friendly witch whom people find surprisingly easy to talk to. | talk
+w | Magic | low | 3 | flying carpet weaver @ Caravan | A slow weaver who tests her flying carpets by taking naps on them. | rest
+w | Magic | high | 1 | flying carpet weaver @ Caravan | A master carpet weaver who believes travelling should be comfortable, not fast. | talk
+w | Magic | high | 2 | enchanter @ Workshop | A famous enchanter whose magic lasts because she never hurries it. | work
+w | Magic | high | 3 | retiree @ Hot spring | A powerful mage who thinks most problems solve themselves without magic. | rest
+w | Spirit | low | 1 | shaman @ Nomad camp | A calm shaman who comforts people when they are afraid. | talk
+w | Spirit | low | 2 | retiree @ Hot spring | A peaceful woman who enjoys sitting quietly and thinking about nothing. | rest
+w | Spirit | low | 3 | pilgrim @ Open road | An easygoing pilgrim who does not care how long the journey takes. | walk
+w | Spirit | high | 1 | tea master @ Terraced hill | A famous tea master who welcomes everyone and lets them stay all day. | rest
+w | Spirit | high | 2 | shaman @ Nomad camp | A great shaman who stays calm even when the spirits are angry. | work
+w | Spirit | high | 3 | retiree @ Hot spring | A wise woman who found the peace she always told others about. | idle
+w | Leadership | low | 1 | village elder @ Village | A relaxed elder who believes that most quarrels sort themselves out. | rest
+w | Leadership | low | 2 | caravan leader @ Nomad camp | An easygoing leader whose caravan arrives late, but always in good spirits. | walk
+w | Leadership | low | 3 | retiree @ Ranch | A former leader who enjoys being responsible only for herself. | leisure
+w | Leadership | high | 1 | ship’s captain @ Ship | A famous captain who is at her best when everything goes wrong. | work
+w | Leadership | high | 2 | village elder @ Village | A respected elder who takes her time to decide and usually decides well. | idle
+w | Leadership | high | 3 | retiree @ Hot spring | A great commander who turned down a high post to rest. | rest
+w | Negotiation | low | 1 | innkeeper @ Tavern | A friendly innkeeper whose food comes late, but nobody feels unwelcome. | talk
+w | Negotiation | low | 2 | toll collector @ Post station | A patient toll collector who stays friendly when travellers are rude. | work
+w | Negotiation | low | 3 | retiree @ Fishing village | A friendly woman who has a place on her bench for everyone. | talk
+w | Negotiation | high | 1 | caravan trader @ Caravan | A famous trader who becomes friends with people before she sells them anything. | talk
+w | Negotiation | high | 2 | antique dealer @ Shop | A respected dealer who waits patiently for the right buyer to come. | idle
+w | Negotiation | high | 3 | retiree @ Ranch | A famous negotiator who now only settles small quarrels between neighbours. | talk
+w | Intimidation | low | 1 | retiree @ Fishing village | A tough-looking woman who turns out to be the easiest neighbour of all. | idle
+w | Intimidation | low | 2 | bouncer @ Tavern | A calm bouncer who only has to stand up to end a fight. | idle
+w | Intimidation | low | 3 | toll collector @ Post station | A toll collector who does not care how important or hurried the travellers are. | idle
+w | Intimidation | high | 1 | retiree @ Hot spring | A once feared woman who only wants to be warm and left in peace. | rest
+w | Intimidation | high | 2 | beast tamer @ Beast yard | A great tamer who calms wild beasts because she is not afraid of them. | work
+w | Intimidation | high | 3 | judge @ Town hall | A famous judge who hears everyone out, however long it takes. | talk
+w | Roguery | low | 1 | retiree @ Hot spring | A former thief who is glad that she never has to run away again. | rest
+w | Roguery | low | 2 | relic dealer @ Old ruins | A relaxed dealer who sells old things and does not mind quiet days. | rest
+w | Roguery | low | 3 | hypnotist @ Circus | A hypnotist whose slow voice makes people sleepy very easily. | work
+w | Roguery | high | 1 | treasure hunter @ Open road | A famous treasure hunter who enjoys the road more than the treasure. | walk
+w | Roguery | high | 2 | retiree @ Fishing village | A master thief who retired rich and lives like everybody else. | leisure
+w | Roguery | high | 3 | hypnotist @ Circus | A famous hypnotist who can make a whole audience feel calm. | work
+w | Lore | low | 1 | storyteller @ Nomad camp | A friendly storyteller who loves long evenings around the fire. | talk
+w | Lore | low | 2 | map maker @ Harbour | A careful map maker whom the sailors are always waiting for. | work
+w | Lore | low | 3 | retiree @ Ranch | A well-read woman who likes a good book and a shady tree. | leisure
+w | Lore | high | 1 | retiree @ Hot spring | A great scholar who no longer has to finish anything on time. | rest
+w | Lore | high | 2 | wanderer @ Open road | A famous scholar who learns by travelling slowly and talking to people. | walk
+w | Lore | high | 3 | archaeologist @ Old ruins | A great archaeologist who digs slowly, because old things can wait. | work
+w | Doctor | low | 1 | masseur @ Hot spring | A relaxed woman who is good at loosening stiff backs. | work
+w | Doctor | low | 2 | village healer @ Village | A calm healer who makes sick people feel better just by being there. | work
+w | Doctor | low | 3 | retiree @ Fishing village | A former healer who now takes the rest she always told others to take. | rest
+w | Doctor | high | 1 | masseur @ Hot spring | A famous masseuse who is booked for months and still takes her time. | work
+w | Doctor | high | 2 | village healer @ Village | A great healer whose hands stay steady when everyone else panics. | work
+w | Doctor | high | 3 | retiree @ Ranch | A famous doctor who chose a quiet ranch over a royal court. | idle
+w | Alchemy | low | 1 | herbalist @ Garden cottage | An easygoing woman who grows herbs and makes simple, soothing remedies. | work
+w | Alchemy | low | 2 | brewer @ Tavern | A friendly brewer who enjoys seeing people relax over her beer. | talk
+w | Alchemy | low | 3 | retiree @ Fishing village | A relaxed woman who makes a little drink at home for her friends. | work
+w | Alchemy | high | 1 | retiree @ Fishing village | A master alchemist who no longer cares about making gold. | rest
+w | Alchemy | high | 2 | herbalist @ Garden cottage | A famous herbalist whose best remedy is one that helps people sleep. | work
+w | Alchemy | high | 3 | winemaker @ Terraced hill | A great winemaker who likes sharing her best wine with friends. | celebrate
+w | Athletics | low | 1 | ferryman @ Fishing village | A friendly ferrywoman who enjoys the slow trips and the talk. | talk
+w | Athletics | low | 2 | surfer @ Fishing village | A laid-back woman who loves the sea and lives on very little. | work
+w | Athletics | low | 3 | retiree @ Fishing village | A woman who likes a slow swim and a long rest afterwards. | rest
+w | Athletics | high | 1 | surfer @ Fishing village | A famous surfer who stays calm on even the biggest waves. | work
+w | Athletics | high | 2 | masseur @ Hot spring | A strong woman with a famous massage that puts everyone to sleep. | idle
+w | Athletics | high | 3 | retiree @ Fishing village | A famous athlete who has found that she never needed to win. | walk
+w | Survival | low | 1 | reindeer herder @ Nomad camp | A contented herder who goes wherever the reindeer go, at their pace. | walk
+w | Survival | low | 2 | fisher @ Farm | A relaxed woman who looks after a quiet fish pond. | rest
+w | Survival | low | 3 | retiree @ Ranch | A woman who still likes to lie in the grass and look at the stars. | rest
+w | Survival | high | 1 | griffin keeper @ Beast yard | A famous griffin keeper who stays relaxed around dangerous animals. | idle
+w | Survival | high | 2 | retiree @ Fishing village | A great explorer who is happy to stay in one place now. | idle
+w | Survival | high | 3 | wanderer @ Open road | A famous wanderer who takes the long way and rests often. | rest
+w | Nature | low | 1 | tea grower @ Terraced hill | A patient tea grower who likes the slow work and the quiet hills. | work
+w | Nature | low | 2 | retiree @ Ranch | An easygoing woman who enjoys watching the seasons go by. | idle
+w | Nature | low | 3 | coconut picker @ Fishing village | A relaxed woman who works in the cool morning and rests all afternoon. | rest
+w | Nature | high | 1 | winemaker @ Terraced hill | A famous winemaker who does not worry when a year brings bad weather. | work
+w | Nature | high | 2 | herbalist @ Garden cottage | A great herbalist who lets her plants grow slowly and naturally. | work
+w | Nature | high | 3 | druid @ Sacred grove | A great druid who feels that the old trees live at the right speed. | rest
+w | Animal Handling | low | 1 | cattle breeder @ Nomad camp | A calm woman who likes cows because they never hurry either. | work
+w | Animal Handling | low | 2 | retiree @ Ranch | A relaxed woman who spends her days with a few old horses. | leisure
+w | Animal Handling | low | 3 | beekeeper @ Garden cottage | A calm beekeeper who moves slowly, so the bees do not mind her. | work
+w | Animal Handling | high | 1 | horse breeder @ Ranch | A famous breeder who never sells a horse before it is ready. | talk
+w | Animal Handling | high | 2 | riding teacher @ Ranch | A great riding teacher who takes away people’s fear of horses. | work
+w | Animal Handling | high | 3 | retiree @ Hot spring | A great animal trainer who now lets her animals do as they please. | rest
+w | Cooking | low | 1 | barkeep @ Tavern | A slow barkeep whose guests have learned to be patient. | talk
+w | Cooking | low | 2 | cheese maker @ Ranch | An easygoing woman who is happy with her cows and her cheese. | work
+w | Cooking | low | 3 | bath keeper @ Hot spring | A friendly bath keeper who makes good simple food for tired guests. | work
+w | Cooking | high | 1 | innkeeper @ Tavern | A famous cook whose stew takes all day and is worth waiting for. | work
+w | Cooking | high | 2 | retiree @ Village | A great cook who enjoys long dinners with her neighbours. | celebrate
+w | Cooking | high | 3 | cheese maker @ Ranch | A master cheese maker who has never sent out a cheese too early. | work
+w | Mining | low | 1 | retiree @ Hot spring | A former miner who is letting her tired back recover in no hurry. | rest
+w | Mining | low | 2 | gold digger @ Open road | A hopeful gold digger who is sure that she will find something someday. | walk
+w | Mining | low | 3 | builder @ Village | A steady builder who finishes every house, but long after the promised day. | talk
+w | Mining | high | 1 | retiree @ Hot spring | A famous miner who kept everyone calm underground and now lives in peace. | idle
+w | Mining | high | 2 | treasure hunter @ Open road | A great treasure hunter who shrugs and moves on when she finds nothing. | walk
+w | Mining | high | 3 | sculptor @ Art studio | A famous sculptor who looks at a stone for a long time before starting. | idle
+w | Smithing | low | 1 | tinker @ Open road | A friendly tinker who mends pots and stays wherever she likes the people. | walk
+w | Smithing | low | 2 | kettle maker @ Workshop | A relaxed woman who makes good kettles and drinks a lot of tea. | rest
+w | Smithing | low | 3 | retiree @ Hot spring | A former smith who now only likes heat when it comes with water. | rest
+w | Smithing | high | 1 | blacksmith @ Village | A master blacksmith who stays friendly when customers complain about the wait. | talk
+w | Smithing | high | 2 | bell founder @ Workshop | A famous bell founder who is glad that a bell must cool slowly. | work
+w | Smithing | high | 3 | retiree @ Fishing village | A famous smith who let the fire go out and does not miss it. | walk
+w | Crafting | low | 1 | boat builder @ Fishing village | A friendly boat builder who works outside and stops to talk to everyone. | talk
+w | Crafting | low | 2 | potter @ Village | A calm potter who finds that working with clay suits her. | work
+w | Crafting | low | 3 | carpenter @ Village | A steady carpenter who works slowly and does the job properly. | work
+w | Crafting | high | 1 | instrument maker @ Workshop | A master instrument maker whom famous musicians keep asking when it will be ready. | work
+w | Crafting | high | 2 | retiree @ Fishing village | A great craftswoman who mends things for her neighbours whenever she gets to it. | work
+w | Crafting | high | 3 | bowyer @ Cabin in the woods | A master bowyer who lets her wood dry for years before using it. | work
+w | Tailoring | low | 1 | net mender @ Fishing village | A contented woman who likes sitting in the sun and mending nets. | work
+w | Tailoring | low | 2 | flag and sail maker @ Fishing village | An easygoing sail maker who keeps sailors waiting, but they like her. | talk
+w | Tailoring | low | 3 | retiree @ Ranch | A relaxed woman who has been sewing the same blanket for a long time. | work
+w | Tailoring | high | 1 | flag and sail maker @ Fishing village | A famous sail maker who prefers a small village to the big harbours. | work
+w | Tailoring | high | 2 | weaver @ Village | A master weaver who takes a year for one cloth and enjoys it. | work
+w | Tailoring | high | 3 | flying carpet weaver @ Caravan | A famous carpet weaver who likes working slowly while the caravan moves along. | work
+w | Artistry | low | 1 | retiree @ Hot spring | A woman who hums and paints a little and is happy with her days. | leisure
+w | Artistry | low | 2 | musician @ Nomad camp | A relaxed musician who plays slow songs and lets everyone join in. | work
+w | Artistry | low | 3 | sculptor @ Art studio | An easygoing sculptor who has many unfinished works and is not worried. | rest
+w | Artistry | high | 1 | retiree @ Ranch | A famous artist who now makes art only when she feels like it. | leisure
+w | Artistry | high | 2 | painter @ Art studio | A famous painter who is good at making nervous people relax for their portraits. | work
+w | Artistry | high | 3 | musician @ Tavern | A famous musician who would rather play in a cosy tavern than a palace. | work

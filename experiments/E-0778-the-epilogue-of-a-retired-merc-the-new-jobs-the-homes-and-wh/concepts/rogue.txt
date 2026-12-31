@@ -1,0 +1,252 @@
+m | Melee | low | 1 | pirate @ Ship | A charming pirate who only robs ships that can afford it. | attack
+m | Melee | low | 2 | masked avenger @ Town house | A thief with a conscience who protects his poor neighbours at night. | attack
+m | Melee | low | 3 | caravan guard @ Caravan | A former thief who guards other people’s goods and finds it funny. | walk
+m | Melee | high | 1 | pirate @ Ship | A famous pirate who loves the freedom of the sea. | celebrate
+m | Melee | high | 2 | masked avenger @ Town house | A famous masked hero who would never admit that he cares. | idle
+m | Melee | high | 3 | captain of the guard @ Castle | A former thief who guards a castle well because he knows how thieves think. | talk
+m | Ranged | low | 1 | night watchman @ Town house | A man of the night who likes the quiet streets after dark. | walk
+m | Ranged | low | 2 | trick archer @ Circus | A charming archer who enjoys showing off for a small crowd. | attack
+m | Ranged | low | 3 | caravan guard @ Caravan | A guard who is easy company and likes always being on the move. | talk
+m | Ranged | high | 1 | trick archer @ Circus | A star archer who loves the applause and winks at the crowd. | celebrate
+m | Ranged | high | 2 | royal huntsman @ Cabin in the woods | A quiet-footed man who is very good at stalking game for the king. | attack
+m | Ranged | high | 3 | captain of the guard @ Castle | A captain who is easy on petty thieves because he was one. | idle
+m | Magic | low | 1 | stage magician @ Theatre | A man with quick hands who enjoys fooling people honestly. | work
+m | Magic | low | 2 | fortune teller @ Market | A charmer who tells people nice fortunes because he likes cheering them up. | talk
+m | Magic | low | 3 | flying carpet weaver @ Caravan | A restless man who makes simple flying carpets and travels with them. | work
+m | Magic | high | 1 | stage magician @ Circus | A famous magician who makes things vanish and always gives them back. | celebrate
+m | Magic | high | 2 | curse breaker @ Graveyard | A master curse breaker who helps grave robbers who took the wrong thing. | work
+m | Magic | high | 3 | flying carpet weaver @ Caravan | A man who makes the fastest carpets in the world, perfect for getting away. | rest
+m | Spirit | low | 1 | fortune teller @ Market | A fortune teller who feels bad about taking money from worried people. | idle
+m | Spirit | low | 2 | curse breaker @ Graveyard | A light-hearted man who frees ordinary people from small curses. | work
+m | Spirit | low | 3 | pilgrim @ Open road | A former thief who walks to holy places to ease his conscience. | walk
+m | Spirit | high | 1 | curse breaker @ Town house | A great curse breaker who charges the rich and helps the poor for free. | talk
+m | Spirit | high | 2 | exorcist @ Graveyard | A famous exorcist who charms ghosts into leaving instead of fighting them. | work
+m | Spirit | high | 3 | pilgrim @ Open road | A well-known pilgrim who has found peace and still likes to joke. | rest
+m | Leadership | low | 1 | sheriff @ Town hall | A small-town sheriff who would rather talk to thieves than lock them up. | talk
+m | Leadership | low | 2 | caravan leader @ Caravan | A caravan leader who always knows a quicker way. | work
+m | Leadership | low | 3 | harbour master @ Harbour | A friendly harbour master who knows all the smugglers’ tricks. | idle
+m | Leadership | high | 1 | bandit chief @ Bandit hideout | A famous bandit chief who forbids his men to rob the poor. | angry
+m | Leadership | high | 2 | harbour master @ Harbour | A man who runs a great harbour with charm and sharp eyes. | work
+m | Leadership | high | 3 | ship’s captain @ Ship | A captain who worries about his crew more than he lets on. | idle
+m | Negotiation | low | 1 | fence @ Shop | A man who sells stolen goods but refuses anything taken from the poor. | work
+m | Negotiation | low | 2 | pawnbroker @ Shop | A soft-hearted pawnbroker who hates keeping things that people need back. | idle
+m | Negotiation | low | 3 | barkeep @ Tavern | A charming barkeep who likes chatting with his guests all evening. | talk
+m | Negotiation | high | 1 | antique dealer @ Shop | A famous dealer who loves beautiful old things and now pays for them. | work
+m | Negotiation | high | 2 | shipowner @ Harbour | A rich shipowner who is not used to having things worth stealing. | idle
+m | Negotiation | high | 3 | innkeeper @ Tavern | A popular innkeeper who makes sure his guests’ purses are safe. | talk
+m | Intimidation | low | 1 | pirate @ Ship | A pirate who scares people into giving up so nobody gets hurt. | attack
+m | Intimidation | low | 2 | masked avenger @ Town house | A man who enjoys giving local bullies a good fright. | angry
+m | Intimidation | low | 3 | detective @ Town house | A former thief who catches thieves and sometimes feels sorry for them. | idle
+m | Intimidation | high | 1 | bandit chief @ Bandit hideout | A feared bandit chief who is kind to everyone in his hideout. | rest
+m | Intimidation | high | 2 | pirate @ Ship | A pirate so feared that he hardly ever has to fight. | work
+m | Intimidation | high | 3 | masked avenger @ Town house | A masked man who makes the rich and cruel afraid of the dark. | attack
+m | Roguery | low | 1 | thief @ Town house | A small-time thief who often feels guilty and gives things back. | walk
+m | Roguery | low | 2 | smuggler @ Harbour | A smuggler who brings cheap goods to people who need them. | work
+m | Roguery | low | 3 | treasure hunter @ Old ruins | A thief who prefers ruins because nobody there misses anything. | work
+m | Roguery | high | 1 | thief @ Town house | A master thief who only robs the very rich and loves the challenge. | work
+m | Roguery | high | 2 | smuggler @ Bandit hideout | A master smuggler who knows every secret path and never gets caught. | walk
+m | Roguery | high | 3 | gambler @ Tavern | A famous gambler who lets people win when they cannot afford to lose. | leisure
+m | Lore | low | 1 | treasure hunter @ Old ruins | A treasure hunter who enjoys working out how to get into old places. | work
+m | Lore | low | 2 | relic dealer @ Old ruins | A charming seller of old relics who is mostly honest about them. | talk
+m | Lore | low | 3 | detective @ Town house | A detective who likes finding stolen things and giving them back. | work
+m | Lore | high | 1 | treasure hunter @ Old ruins | A famous treasure hunter who cares more about the search than the gold. | celebrate
+m | Lore | high | 2 | antique dealer @ Shop | A great expert who can tell at once what is real and what is fake. | work
+m | Lore | high | 3 | detective @ Town house | A famous detective who solves thefts by thinking like the thief. | idle
+m | Doctor | low | 1 | ship’s doctor @ Ship | A cheerful ship’s doctor who jokes with sailors while he treats them. | work
+m | Doctor | low | 2 | apothecary @ Shop | An apothecary who lets poor people have their medicine for free. | talk
+m | Doctor | low | 3 | village healer @ Village | A former thief who is moved that a whole village trusts him. | walk
+m | Doctor | high | 1 | apothecary @ Shop | A famous apothecary who charges rich customers far too much. | work
+m | Doctor | high | 2 | village healer @ Village | A great healer who stays in a village because people need him there. | idle
+m | Doctor | high | 3 | surgeon @ House of healing | A thief’s light fingers make him one of the best surgeons. | work
+m | Alchemy | low | 1 | moonshiner @ Bandit hideout | A man who makes strong drink in secret and enjoys breaking the rules. | work
+m | Alchemy | low | 2 | brewer @ Tavern | A brewer who likes making good beer and drinking it with friends. | rest
+m | Alchemy | low | 3 | potion maker @ Swamp hut | A sociable man who makes good potions but finds the swamp too quiet. | idle
+m | Alchemy | high | 1 | brewer @ Tavern | A famous brewer who is proud to have earned something honestly. | celebrate
+m | Alchemy | high | 2 | potion maker @ Laboratory | A master potion maker who specialises in potions for sneaking about. | work
+m | Alchemy | high | 3 | perfume maker @ Shop | A charming man whose perfumes are loved by rich ladies everywhere. | talk
+m | Athletics | low | 1 | acrobat @ Circus | A man who used to climb walls and now does it for applause. | work
+m | Athletics | low | 2 | sailor @ Ship | A nimble sailor who feels free high up in the rigging. | work
+m | Athletics | low | 3 | juggler @ Circus | A light-fingered man who has fun juggling for ordinary people. | work
+m | Athletics | high | 1 | acrobat @ Circus | A famous acrobat who loves the danger and hides his sore bones. | rest
+m | Athletics | high | 2 | juggler @ Circus | A world-famous juggler who borrows things from the crowd to juggle. | celebrate
+m | Athletics | high | 3 | wanderer @ Open road | A man who never stays anywhere long and likes it that way. | walk
+m | Survival | low | 1 | treasure hunter @ Old ruins | A treasure hunter who finds just enough to live on and is content. | rest
+m | Survival | low | 2 | wanderer @ Open road | A wanderer who gets by on his charm and a few borrowed things. | walk
+m | Survival | low | 3 | swamp guide @ Swamp hut | A guide who knows every safe way in and out of the swamp. | walk
+m | Survival | high | 1 | treasure hunter @ Old ruins | A master treasure hunter who gets out of every trap alive. | celebrate
+m | Survival | high | 2 | wanderer @ Open road | A famous wanderer who is free but sometimes misses having company. | rest
+m | Survival | high | 3 | ship’s captain @ Ship | A captain who is known for slipping out of every danger at sea. | work
+m | Nature | low | 1 | forest warden @ Cabin in the woods | A forest warden who looks away when hungry people poach. | walk
+m | Nature | low | 2 | truffle hunter @ Cabin in the woods | A man who likes finding hidden things that belong to nobody. | work
+m | Nature | low | 3 | fruit grower @ Farm | A former thief who does not mind when people take his fruit. | work
+m | Nature | high | 1 | winemaker @ Terraced hill | A famous winemaker who enjoys the good life he used to steal. | rest
+m | Nature | high | 2 | falconer @ Castle | A master falconer who admires birds that are as quick as he is. | work
+m | Nature | high | 3 | royal huntsman @ Castle | A royal huntsman who likes the woods better than the fine company. | walk
+m | Animal Handling | low | 1 | coach driver @ Post station | A coach driver who chats with his passengers and knows every shortcut. | talk
+m | Animal Handling | low | 2 | snake charmer @ Market | A charming man who finds snakes as easy to charm as people. | work
+m | Animal Handling | low | 3 | horse breeder @ Ranch | A restless man who has settled down for the love of horses. | work
+m | Animal Handling | high | 1 | snake charmer @ Market | A famous snake charmer who loves a bit of danger and a big crowd. | celebrate
+m | Animal Handling | high | 2 | racehorse trainer @ Ranch | A top trainer who wins fairly and is surprised how good that feels. | celebrate
+m | Animal Handling | high | 3 | falconer @ Beast yard | A great falconer who is much softer with his birds than he admits. | work
+m | Cooking | low | 1 | barkeep @ Tavern | A barkeep who cooks simple food and never lets anyone go hungry. | work
+m | Cooking | low | 2 | ship’s cook @ Ship | A ship’s cook who enjoys good company and seeing new harbours. | work
+m | Cooking | low | 3 | butler @ Manor | A former thief who serves a rich family and steals nothing. | idle
+m | Cooking | high | 1 | innkeeper @ Tavern | An innkeeper with famous food who gives poor travellers a free meal. | work
+m | Cooking | high | 2 | ship’s cook @ Ship | A brilliant cook who could work in a palace but prefers the sea. | work
+m | Cooking | high | 3 | winemaker @ Terraced hill | A great winemaker who loves pouring his wine for guests. | talk
+m | Mining | low | 1 | treasure hunter @ Old ruins | A man who digs for treasure and finds it harder than stealing. | rest
+m | Mining | low | 2 | gem hunter @ Mining town | A man who loves shiny things and is happy digging for them. | work
+m | Mining | low | 3 | gold digger @ Open road | A gold digger who always believes that his luck is about to change. | work
+m | Mining | high | 1 | treasure hunter @ Old ruins | A famous treasure hunter who can dig his way into any tomb. | work
+m | Mining | high | 2 | gem cutter @ Shop | A man with fine, steady fingers who cuts the best gems in the world. | work
+m | Mining | high | 3 | tunnel builder @ Town house | A master builder of secret tunnels for people who need a way out. | work
+m | Smithing | low | 1 | locksmith @ Shop | A man who used to open locks and now makes good ones. | work
+m | Smithing | low | 2 | tinker @ Open road | A friendly tinker who mends pots and never stays in one place. | walk
+m | Smithing | low | 3 | goldsmith @ Workshop | A goldsmith who is happy to work with gold all day, even other people’s. | work
+m | Smithing | high | 1 | goldsmith @ Workshop | A famous goldsmith who is proud of making rings instead of taking them. | work
+m | Smithing | high | 2 | inventor @ Laboratory | A clever man who invents tools for getting into difficult places. | work
+m | Smithing | high | 3 | gem cutter @ Shop | A master gem cutter who finds it hard to let the best stones go. | idle
+m | Crafting | low | 1 | carpenter @ Workshop | A carpenter who likes building furniture with secret drawers. | work
+m | Crafting | low | 2 | puppeteer @ Market | A man with quick fingers who likes making people in the market laugh. | work
+m | Crafting | low | 3 | boat builder @ Harbour | A boat builder who likes the work but often dreams of sailing away. | idle
+m | Crafting | high | 1 | tunnel builder @ Town house | A great tunnel builder who thinks that every house needs a second exit. | talk
+m | Crafting | high | 2 | clockmaker @ Workshop | A famous clockmaker who loves small parts and needs his light fingers. | work
+m | Crafting | high | 3 | bowyer @ Cabin in the woods | A master bowyer who has learned to enjoy a quiet, honest life. | work
+m | Tailoring | low | 1 | flying carpet weaver @ Caravan | A carpet weaver who charms every customer and loves to travel. | talk
+m | Tailoring | low | 2 | tailor @ Shop | A tailor who sews good, deep pockets that are hard to pick. | work
+m | Tailoring | low | 3 | clothes mender @ Market | A kind mender who often forgets to charge people with little money. | work
+m | Tailoring | high | 1 | tailor @ Shop | A famous tailor who enjoys looking smart and making others look smart. | work
+m | Tailoring | high | 2 | flying carpet weaver @ Caravan | A master carpet weaver who tests every carpet himself because he loves flying. | celebrate
+m | Tailoring | high | 3 | dressmaker to the rich @ Town house | A charming dressmaker who takes money from the rich in an honest way. | talk
+m | Artistry | low | 1 | juggler @ Circus | A juggler who is a bit of a show-off and loves the circus life. | work
+m | Artistry | low | 2 | goldsmith @ Workshop | A goldsmith who likes making pretty rings that ordinary people can afford. | work
+m | Artistry | low | 3 | storyteller @ Tavern | A storyteller who tells his own old crimes as someone else’s. | work
+m | Artistry | high | 1 | forger @ Art studio | A master forger who only cheats rich people who will never notice. | work
+m | Artistry | high | 2 | singer @ Tavern | A famous singer with a smoky voice who loves singing in taverns. | work
+m | Artistry | high | 3 | juggler @ Circus | A great juggler who practises hard but pretends that it is easy. | work
+w | Melee | low | 1 | pirate @ Ship | A cheeky pirate who enjoys the adventure more than the loot. | attack
+w | Melee | low | 2 | masked avenger @ Town house | A woman who fights street robbers because they rob the wrong people. | attack
+w | Melee | low | 3 | bouncer @ Tavern | A bouncer who spots every pickpocket and throws them out with a grin. | idle
+w | Melee | high | 1 | masked avenger @ Town house | A famous masked woman who takes back what the powerful have stolen. | celebrate
+w | Melee | high | 2 | pirate @ Ship | A famous pirate who never harms anyone who gives up. | idle
+w | Melee | high | 3 | sword teacher @ Fighting school | A great sword teacher who teaches dirty tricks along with the proper moves. | work
+w | Ranged | low | 1 | trick archer @ Circus | A woman who likes the thrill of a difficult shot before a crowd. | work
+w | Ranged | low | 2 | caravan guard @ Caravan | A sharp-eyed guard who knows where thieves would hide along the road. | walk
+w | Ranged | low | 3 | night watchman @ Town house | A former thief who watches over sleeping people and likes them being safe. | idle
+w | Ranged | high | 1 | trick archer @ Circus | A star of the circus who makes very hard shots look easy. | celebrate
+w | Ranged | high | 2 | monster hunter @ Open road | A famous monster hunter who sneaks up and shoots from behind. | attack
+w | Ranged | high | 3 | captain of the guard @ Castle | A captain who still finds it strange to be on the side of the law. | idle
+w | Magic | low | 1 | stage magician @ Theatre | A young magician who loves it when nobody sees how she did it. | work
+w | Magic | low | 2 | fortune teller @ Circus | A fortune teller who gets by on a little magic and plenty of charm. | talk
+w | Magic | low | 3 | curse breaker @ Graveyard | A curse breaker who learned the job after stealing too many cursed things. | work
+w | Magic | high | 1 | stage magician @ Theatre | A famous magician who fills the theatre and loves being looked at. | celebrate
+w | Magic | high | 2 | curse breaker @ Town house | A great curse breaker who enjoys opening curses the way she opened locks. | work
+w | Magic | high | 3 | hypnotist @ Circus | A famous hypnotist who could make people do anything but is careful not to. | work
+w | Spirit | low | 1 | fortune teller @ Circus | A fortune teller who really sees the future but softens the bad news. | work
+w | Spirit | low | 2 | curse breaker @ Town house | A woman who quietly takes curses off her neighbours and asks for little. | walk
+w | Spirit | low | 3 | shrine keeper @ Temple | A former thief who looks after a shrine and never touches the offerings. | idle
+w | Spirit | high | 1 | curse breaker @ Graveyard | A famous curse breaker who is braver than she feels among the graves. | work
+w | Spirit | high | 2 | ghost keeper @ Graveyard | A warm-hearted woman who jokes with ghosts and keeps them company. | talk
+w | Spirit | high | 3 | pilgrim @ Open road | A respected pilgrim who travels around making up for her old thefts. | walk
+w | Leadership | low | 1 | night watch sergeant @ Town hall | A sergeant who teaches the night watch how thieves really work. | work
+w | Leadership | low | 2 | caravan leader @ Caravan | A caravan leader who likes the open road and pays everyone fairly. | walk
+w | Leadership | low | 3 | ringmaster @ Circus | A ringmaster who loves the show and looks after her performers. | work
+w | Leadership | high | 1 | bandit chief @ Bandit hideout | A famous bandit chief who robs the rich and shares with the poor. | celebrate
+w | Leadership | high | 2 | ship’s captain @ Ship | A famous captain who is happiest when she can sail wherever she likes. | work
+w | Leadership | high | 3 | captain of the guard @ Castle | A captain who hires old thieves because she believes in second chances. | talk
+w | Negotiation | low | 1 | fence @ Shop | A friendly fence who asks no questions but sometimes feels bad about it. | idle
+w | Negotiation | low | 2 | market trader @ Market | A market trader who loves haggling and flirting with her customers. | work
+w | Negotiation | low | 3 | pawnbroker @ Shop | A pawnbroker who gives poor people more than their things are worth. | work
+w | Negotiation | high | 1 | antique dealer @ Shop | A charming dealer who can sell an old vase to anyone. | talk
+w | Negotiation | high | 2 | banker @ Town hall | A former thief who is trusted with everyone’s money and keeps it safe. | work
+w | Negotiation | high | 3 | shipowner @ Harbour | A successful shipowner who misses going on adventures herself. | idle
+w | Intimidation | low | 1 | masked avenger @ Town house | A woman who scares crooked landlords and enjoys it a little too much. | angry
+w | Intimidation | low | 2 | pirate @ Ship | A pirate who acts more dangerous than she really is. | work
+w | Intimidation | low | 3 | auctioneer @ Market | A loud, cheeky auctioneer who enjoys getting high prices from rich people. | work
+w | Intimidation | high | 1 | bandit chief @ Bandit hideout | A feared bandit chief who gets angry when her people rob the poor. | angry
+w | Intimidation | high | 2 | crime lord @ Tavern | A crime lord who keeps the city’s thieves in line and protects the weak. | idle
+w | Intimidation | high | 3 | detective @ Town house | A famous detective who gets the truth with a smile and a threat. | talk
+w | Roguery | low | 1 | thief @ Town house | A thief who lives simply and only takes what she needs. | rest
+w | Roguery | low | 2 | masked avenger @ Town house | A woman who steals things back for people who have been robbed. | work
+w | Roguery | low | 3 | gambler @ Tavern | A gambler who cheats a little, but only against other cheats. | leisure
+w | Roguery | high | 1 | thief @ Town house | The best thief in the world, who steals mostly for the fun of it. | work
+w | Roguery | high | 2 | smuggler @ Harbour | A master smuggler who also helps people in danger get away safely. | work
+w | Roguery | high | 3 | treasure hunter @ Old ruins | A famous treasure hunter who loves getting past traps and old locks. | work
+w | Lore | low | 1 | treasure hunter @ Old ruins | A treasure hunter who has come to like the history of old places. | work
+w | Lore | low | 2 | relic dealer @ Shop | A relic dealer who loves her small shop and its strange old things. | idle
+w | Lore | low | 3 | detective @ Town house | A curious detective who knows the bad parts of town very well. | walk
+w | Lore | high | 1 | treasure hunter @ Old ruins | A famous treasure hunter who gives her finds back to the people they belong to. | walk
+w | Lore | high | 2 | antique dealer @ Shop | A respected expert who is glad to be known for what she knows. | work
+w | Lore | high | 3 | explorer @ Ship | A famous explorer who always wants to see what is behind the next coast. | celebrate
+w | Doctor | low | 1 | ship’s doctor @ Ship | A ship’s doctor who likes the rough crew and patches them up gladly. | work
+w | Doctor | low | 2 | masseur @ Hot spring | A woman with skilled hands who enjoys an easy life at the hot spring. | work
+w | Doctor | low | 3 | apothecary @ Shop | A caring apothecary who hides her worry for the sick behind jokes. | talk
+w | Doctor | high | 1 | surgeon @ House of healing | A great surgeon who stays calm because her hands never shake. | work
+w | Doctor | high | 2 | apothecary @ Shop | A famous apothecary who still opens her door to people in trouble at night. | work
+w | Doctor | high | 3 | masseur @ Hot spring | A famous masseur who hears many secrets and keeps them all. | work
+w | Alchemy | low | 1 | moonshiner @ Bandit hideout | A moonshiner who has fun hiding from the law with good friends. | celebrate
+w | Alchemy | low | 2 | perfume maker @ Shop | A woman who likes making fine scents that ordinary people can afford. | work
+w | Alchemy | low | 3 | brewer @ Tavern | A brewer who is content with her beer and her regular guests. | work
+w | Alchemy | high | 1 | perfume maker @ Shop | A famous perfume maker who enjoys being welcome in the finest houses. | talk
+w | Alchemy | high | 2 | brewer @ Tavern | A great brewer who keeps her recipes secret because she knows thieves. | work
+w | Alchemy | high | 3 | firework maker @ Laboratory | A famous firework maker who loves noise, danger and a good show. | work
+w | Athletics | low | 1 | acrobat @ Circus | An acrobat who has found a kind of family at the circus. | celebrate
+w | Athletics | low | 2 | sailor @ Ship | A sailor who works hard and likes waking up somewhere new. | work
+w | Athletics | low | 3 | pearl diver @ Fishing village | A woman who likes taking pearls from the sea, where nobody owns them. | work
+w | Athletics | high | 1 | acrobat @ Circus | A famous acrobat who feels most alive high above the ground. | work
+w | Athletics | high | 2 | juggler @ Circus | A star juggler with the quickest hands in the world. | work
+w | Athletics | high | 3 | surfer @ Fishing village | A famous surfer who loves the waves and has no worries. | work
+w | Survival | low | 1 | treasure hunter @ Open road | A treasure hunter who follows old maps and rarely finds much. | walk
+w | Survival | low | 2 | gem hunter @ Mining town | A gem hunter who has a good eye for anything that sparkles. | work
+w | Survival | low | 3 | ferryman @ Fishing village | A woman who enjoys chatting with people while she takes them across. | talk
+w | Survival | high | 1 | treasure hunter @ Open road | A famous treasure hunter who goes where nobody else dares to go. | walk
+w | Survival | high | 2 | gem hunter @ Mining town | A great gem hunter who shares her luck with poor miners. | celebrate
+w | Survival | high | 3 | ship’s captain @ Ship | A daring captain who always brings her crew home alive. | idle
+w | Nature | low | 1 | truffle hunter @ Cabin in the woods | A truffle hunter who guards her secret places and lives quietly. | work
+w | Nature | low | 2 | flower seller @ Market | A flower seller who charms people and gives flowers to those who are sad. | talk
+w | Nature | low | 3 | date grower @ Nomad camp | A woman who grows dates and likes that the camp keeps no locks. | rest
+w | Nature | high | 1 | falconer @ Castle | A famous falconer who feels at home with her birds, not with nobles. | work
+w | Nature | high | 2 | rare flower breeder @ Terraced hill | A famous flower breeder who now worries about thieves herself. | idle
+w | Nature | high | 3 | potion maker @ Swamp hut | A great potion maker who likes living where nobody can find her. | work
+w | Animal Handling | low | 1 | bird keeper @ Castle | A woman who loves the castle’s birds and feels sorry for the caged ones. | work
+w | Animal Handling | low | 2 | snake charmer @ Market | A snake charmer who enjoys making the crowd nervous. | work
+w | Animal Handling | low | 3 | camel driver @ Caravan | A patient camel driver who likes her stubborn animals and the long road. | walk
+w | Animal Handling | high | 1 | snake charmer @ Market | A famous snake charmer who never lets anyone see that she is afraid. | work
+w | Animal Handling | high | 2 | dog trainer @ Village | A former thief who trains the best guard dogs in the world. | work
+w | Animal Handling | high | 3 | beast tamer @ Circus | A famous beast tamer who uses charm instead of a whip. | work
+w | Cooking | low | 1 | barkeep @ Tavern | A cheeky barkeep who feeds her guests well and hears all the gossip. | talk
+w | Cooking | low | 2 | maid @ Manor | A maid who is tempted by the silver but likes the family too much. | idle
+w | Cooking | low | 3 | innkeeper @ Tavern | An innkeeper who runs a small inn and is happy to stay put. | work
+w | Cooking | high | 1 | ship’s cook @ Ship | A famous ship’s cook who loves tasting the food of every harbour. | work
+w | Cooking | high | 2 | innkeeper @ Tavern | A famous innkeeper who welcomes rich guests and penniless ones alike. | talk
+w | Cooking | high | 3 | cake maker @ Bakery | A great cake maker whose light fingers make the finest decorations. | work
+w | Mining | low | 1 | treasure hunter @ Open road | A treasure hunter who digs a lot and laughs when she finds nothing. | work
+w | Mining | low | 2 | gem hunter @ Cave home | A gem hunter who enjoys having a cave and its treasures to herself. | rest
+w | Mining | low | 3 | archaeologist @ Old ruins | A former thief who digs up old treasures and does not keep them. | work
+w | Mining | high | 1 | treasure hunter @ Open road | A famous treasure hunter who soon spends or gives away what she finds. | celebrate
+w | Mining | high | 2 | tunnel builder @ Town house | A great tunnel builder who loves going under walls instead of over them. | work
+w | Mining | high | 3 | gem hunter @ Cave home | A famous gem hunter who keeps the most beautiful stones for herself. | leisure
+w | Smithing | low | 1 | locksmith @ Workshop | A locksmith who helps people who are locked out, day or night. | work
+w | Smithing | low | 2 | tinker @ Open road | A tinker who likes fixing things and moving on before it gets dull. | work
+w | Smithing | low | 3 | goldsmith @ Workshop | A goldsmith who is tempted by the gold every day but stays honest. | idle
+w | Smithing | high | 1 | gem cutter @ Shop | A great gem cutter who loves holding the finest stones in the world. | work
+w | Smithing | high | 2 | gunsmith @ Workshop | A famous gunsmith who is careful about who gets her guns. | work
+w | Smithing | high | 3 | inventor @ Laboratory | A famous inventor who makes locks that even she cannot open. | work
+w | Crafting | low | 1 | shoemaker @ Workshop | A former thief who makes very good, very quiet shoes. | work
+w | Crafting | low | 2 | toymaker @ Shop | A toymaker who is too soft to charge poor families. | idle
+w | Crafting | low | 3 | boat builder @ Harbour | A woman who builds small, fast boats and enjoys harbour life. | work
+w | Crafting | high | 1 | tunnel builder @ Town house | A famous tunnel builder who is good at keeping her customers’ secrets. | idle
+w | Crafting | high | 2 | inventor @ Laboratory | A clever inventor who enjoys solving tricky problems all day. | work
+w | Crafting | high | 3 | toymaker @ Shop | A famous toymaker who loves toys with tricks and hidden parts. | work
+w | Tailoring | low | 1 | maid @ Manor | A maid who sews well and finds honest work more tiring than stealing. | rest
+w | Tailoring | low | 2 | clothes mender @ Market | A clothes mender who likes the busy market and its people. | talk
+w | Tailoring | low | 3 | flying carpet weaver @ Caravan | A weaver who makes plain carpets that fly well enough. | work
+w | Tailoring | high | 1 | dressmaker to the rich @ Town house | A famous dressmaker who finds her rich customers vain but likes their money. | work
+w | Tailoring | high | 2 | flying carpet weaver @ Caravan | A great carpet weaver who loves the freedom that her carpets give people. | work
+w | Tailoring | high | 3 | costume maker @ Theatre | A famous costume maker who has always been good at disguises. | work
+w | Artistry | low | 1 | actor @ Theatre | A charming actor who enjoys pretending to be someone else. | work
+w | Artistry | low | 2 | juggler @ Circus | A juggler who earns little but has a good time. | celebrate
+w | Artistry | low | 3 | goldsmith @ Workshop | A quiet life making simple jewellery suits this former thief well. | work
+w | Artistry | high | 1 | forger @ Town house | A brilliant forger who is proud of her work but cannot tell anyone. | work
+w | Artistry | high | 2 | dancer @ Theatre | A famous dancer who is light on her feet and loves the stage. | work
+w | Artistry | high | 3 | goldsmith @ Workshop | A famous goldsmith whose jewellery is so fine that thieves want it. | work

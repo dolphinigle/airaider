@@ -1,0 +1,252 @@
+m | Melee | low | 1 | weaponsmith @ Workshop | A man who thinks only of blades and now makes them all day. | idle
+m | Melee | low | 2 | night watchman @ Town hall | A watchman who likes the quiet nights because nobody interrupts his thoughts. | walk
+m | Melee | low | 3 | monster hunter @ Open road | A hunter who only takes the job for the monsters’ teeth he collects. | attack
+m | Melee | high | 1 | weaponsmith @ Workshop | A famous swordmaker who can never call a blade finished. | angry
+m | Melee | high | 2 | monster hunter @ Open road | A great hunter who has followed one kind of monster for years. | walk
+m | Melee | high | 3 | sword teacher @ Fighting school | A famous teacher who makes his students practise one single stroke. | attack
+m | Ranged | low | 1 | gunsmith @ Workshop | A gunsmith who loves the small parts inside a gun and forgets the time. | idle
+m | Ranged | low | 2 | bowyer @ Cabin in the woods | A man who lives alone in the woods, looking for the right wood for bows. | walk
+m | Ranged | low | 3 | falconer @ Castle | A falconer who cares about the falcons and hardly notices the castle’s people. | idle
+m | Ranged | high | 1 | gunsmith @ Workshop | A master gunsmith who tests every gun far more often than he needs to. | attack
+m | Ranged | high | 2 | bowyer @ Cabin in the woods | A famous bowyer who finds it hard to let his bows go. | idle
+m | Ranged | high | 3 | falconer @ Beast yard | A great falconer who knows every feather of his birds. | talk
+m | Magic | low | 1 | enchanter @ Workshop | A small-town enchanter who will only enchant buttons, and does it well. | work
+m | Magic | low | 2 | flying carpet weaver @ Shop | A carpet weaver who counts every knot and starts again if one is wrong. | angry
+m | Magic | low | 3 | wizard @ Wizard’s tower | A minor wizard who studies one spell and is happy with that. | work
+m | Magic | high | 1 | enchanter @ Wizard’s tower | A famous enchanter who works through the night because he cannot stop. | rest
+m | Magic | high | 2 | star watcher @ Wizard’s tower | A great star watcher who has eyes for only one star. | idle
+m | Magic | high | 3 | flying carpet weaver @ Shop | A master weaver who asks his buyers too many questions about their carpets. | talk
+m | Spirit | low | 1 | curse breaker @ Town house | A curse breaker who cannot leave a curse alone until it is solved. | work
+m | Spirit | low | 2 | gravekeeper @ Graveyard | A gravekeeper who counts the graves every day and finds it calming. | walk
+m | Spirit | low | 3 | bell ringer @ Temple | A man who loves the temple bell and is happy to live beside it. | celebrate
+m | Spirit | high | 1 | curse breaker @ Town house | A famous curse breaker who finds curses more interesting than the people who have them. | talk
+m | Spirit | high | 2 | hermit @ Cave home | A holy hermit who finally has all day to think about one thing. | rest
+m | Spirit | high | 3 | cult leader @ Old ruins | A man whose obsession has won him a great crowd of followers. | talk
+m | Leadership | low | 1 | harbour master @ Harbour | A harbour master who knows every ship and cannot stop counting them. | walk
+m | Leadership | low | 2 | caravan leader @ Caravan | A caravan leader who chooses his routes by where he can find buttons. | work
+m | Leadership | low | 3 | theatre owner @ Theatre | A theatre owner who cares more about the curtain than the plays. | idle
+m | Leadership | high | 1 | architect @ Town house | A famous architect who puts all his thought into the stairs. | work
+m | Leadership | high | 2 | guild master @ Town hall | The head of the button makers’ guild, who is right where he belongs. | celebrate
+m | Leadership | high | 3 | harbour master @ Harbour | The master of a great port, who is strict because every number must be right. | angry
+m | Negotiation | low | 1 | pawnbroker @ Shop | A pawnbroker who hopes that everyone who comes in has brought him buttons. | work
+m | Negotiation | low | 2 | shopkeeper @ Shop | A shopkeeper who sells only buttons and makes just enough to live. | idle
+m | Negotiation | low | 3 | auctioneer @ Market | An auctioneer who talks too long about the things he loves. | talk
+m | Negotiation | high | 1 | antique dealer @ Shop | A great antique dealer who keeps the best pieces for himself. | leisure
+m | Negotiation | high | 2 | dressmaker to the rich @ Shop | A famous dressmaker who stares at his customers’ clothes and not their faces. | talk
+m | Negotiation | high | 3 | auctioneer @ Market | A famous auctioneer who is trusted because he knows every detail of what he sells. | work
+m | Intimidation | low | 1 | detective @ Town house | A detective who gets answers because he never stops asking the same question. | talk
+m | Intimidation | low | 2 | auctioneer @ Market | An auctioneer who gets cross when people touch the goods without care. | angry
+m | Intimidation | low | 3 | toll collector @ Post station | A toll collector who likes the coins and looks closely at each one. | leisure
+m | Intimidation | high | 1 | detective @ Town house | A feared detective who cannot sleep while a case is open. | walk
+m | Intimidation | high | 2 | auctioneer @ Market | A famous auctioneer whose intense stare makes people bid higher. | work
+m | Intimidation | high | 3 | tax collector @ Town hall | A high tax collector who will search for days over one missing coin. | angry
+m | Roguery | low | 1 | relic dealer @ Shop | A relic dealer who believes in his relics and hates to sell them. | idle
+m | Roguery | low | 2 | gem hunter @ Cave home | A gem hunter who looks for one kind of stone and ignores the rest. | walk
+m | Roguery | low | 3 | thief @ Town house | A thief who steals only buttons and does not think it is wrong. | work
+m | Roguery | high | 1 | thief @ Town house | A master thief who leaves the gold behind and takes only what he collects. | leisure
+m | Roguery | high | 2 | detective @ Town house | A great detective who solves crimes by noticing the smallest things. | idle
+m | Roguery | high | 3 | gem hunter @ Cave home | A famous gem hunter who is always sure that a better stone is out there. | walk
+m | Lore | low | 1 | relic dealer @ Shop | A relic dealer who tells every visitor far more than they wanted to know. | talk
+m | Lore | low | 2 | archaeologist @ Library | A scholar of old buttons who is content among his books. | work
+m | Lore | low | 3 | map maker @ Library | A map maker who draws the same coast again and again to get it right. | work
+m | Lore | high | 1 | antique dealer @ Shop | An antique dealer who can tell the age of anything by its buttons. | idle
+m | Lore | high | 2 | archaeologist @ Old ruins | A famous archaeologist who digs only for the thing he loves. | walk
+m | Lore | high | 3 | map maker @ Library | A great map maker who cannot bear a blank space on a map. | work
+m | Doctor | low | 1 | herbalist @ Swamp hut | A herbalist who lives in a swamp because his favourite plant grows there. | walk
+m | Doctor | low | 2 | apothecary @ House of healing | An apothecary who counts every pill twice, so people trust him. | work
+m | Doctor | low | 3 | masseur @ Hot spring | A masseur who only thinks about backs and is good at easing them. | talk
+m | Doctor | high | 1 | apothecary @ Shop | A famous apothecary who has spent years on one single medicine. | work
+m | Doctor | high | 2 | surgeon @ House of healing | A great surgeon who is only interested in hands and saves many of them. | work
+m | Doctor | high | 3 | herbalist @ Garden cottage | A great herbalist who is gentler with his plants than with his patients. | leisure
+m | Alchemy | low | 1 | perfume maker @ Laboratory | A perfume maker who chases one smell and cannot quite get it. | work
+m | Alchemy | low | 2 | candle maker @ Workshop | A candle maker who loves watching his candles burn. | rest
+m | Alchemy | low | 3 | herbalist @ Swamp hut | A herbalist who collects moss and does not notice that he is alone. | leisure
+m | Alchemy | high | 1 | perfume maker @ Laboratory | A famous perfume maker who sniffs strangers and sees nothing odd in it. | talk
+m | Alchemy | high | 2 | alchemist @ Laboratory | A great alchemist who forgets to eat and sleep over his one experiment. | work
+m | Alchemy | high | 3 | herbalist @ Garden cottage | A great herbalist who grows one herb and knows all its uses. | idle
+m | Athletics | low | 1 | pearl diver @ Fishing village | A pearl diver who keeps too many pearls and stays poor but happy. | leisure
+m | Athletics | low | 2 | charcoal burner @ Cabin in the woods | A charcoal burner who cannot take his eyes off the fire. | idle
+m | Athletics | low | 3 | bell ringer @ Temple | A bell ringer who counts every stroke and is never wrong. | rest
+m | Athletics | high | 1 | pearl diver @ Fishing village | One of the best pearl divers, who goes deeper than is safe. | celebrate
+m | Athletics | high | 2 | juggler @ Circus | A famous juggler who practises all day and always wants one more ball. | work
+m | Athletics | high | 3 | wanderer @ Open road | A man who walks the whole world to complete his button collection. | walk
+m | Survival | low | 1 | gem hunter @ Cave home | A gem hunter who lives in a cave to be close to his stones. | rest
+m | Survival | low | 2 | treasure hunter @ Old ruins | A treasure hunter who has searched the same ruins for years and will not stop. | walk
+m | Survival | low | 3 | frog catcher @ Swamp hut | A frog catcher who likes frogs so much that he lets many go. | leisure
+m | Survival | high | 1 | gem hunter @ Cave home | A famous gem hunter who goes where nobody else dares, just for a stone. | celebrate
+m | Survival | high | 2 | treasure hunter @ Old ruins | A great treasure hunter who wants the finding and not the money. | walk
+m | Survival | high | 3 | hermit @ Cabin in the woods | A man who left everyone behind so he could be alone with his collection. | leisure
+m | Nature | low | 1 | mushroom grower @ Cave home | A mushroom grower who sits in the dark and watches his mushrooms grow. | rest
+m | Nature | low | 2 | bird keeper @ Sacred grove | A bird keeper who counts his birds and worries when one is missing. | walk
+m | Nature | low | 3 | tea grower @ Terraced hill | A tea grower who checks every leaf himself and trusts no one else. | work
+m | Nature | high | 1 | rare flower breeder @ Garden cottage | A famous breeder who has given his life to one flower. | work
+m | Nature | high | 2 | tea master @ Terraced hill | A great tea master who can talk about one tea for hours. | talk
+m | Nature | high | 3 | falconer @ Beast yard | A great falconer who thinks of his falcons even when he is asleep. | rest
+m | Animal Handling | low | 1 | pigeon keeper @ Town house | A pigeon keeper who has too many pigeons and wants more. | work
+m | Animal Handling | low | 2 | beekeeper @ Garden cottage | A beekeeper who gets stung often because he always wants a closer look. | work
+m | Animal Handling | low | 3 | farrier @ Ranch | A farrier who loves horseshoes and does careful work. | idle
+m | Animal Handling | high | 1 | horse breeder @ Ranch | A great horse breeder who has only ever wanted to breed the perfect horse. | work
+m | Animal Handling | high | 2 | falconer @ Castle | A lord’s falconer who gets angry when guests come too near his birds. | angry
+m | Animal Handling | high | 3 | snake charmer @ Market | A famous snake charmer who adores snakes and does not understand why others are afraid. | talk
+m | Cooking | low | 1 | cheese maker @ Farm | A cheese maker who gets up at night to look at his cheeses. | walk
+m | Cooking | low | 2 | frog catcher @ Swamp hut | A man who thinks only of frogs and has found the right place. | celebrate
+m | Cooking | low | 3 | brewer @ Tavern | A brewer who watches people drink and asks them about every sip. | talk
+m | Cooking | high | 1 | cheese maker @ Farm | A famous cheese maker who makes only one cheese and makes it perfectly. | work
+m | Cooking | high | 2 | tea master @ Terraced hill | A great tea master who is calm at last because tea takes all his attention. | rest
+m | Cooking | high | 3 | winemaker @ Terraced hill | A famous winemaker who would like to keep every bottle himself. | idle
+m | Mining | low | 1 | gem hunter @ Cave home | A gem hunter who keeps digging long after he should have gone to bed. | work
+m | Mining | low | 2 | archaeologist @ Library | A man who sorts and counts old finds all day and loves it. | leisure
+m | Mining | low | 3 | treasure hunter @ Old ruins | A treasure hunter who finds little of value but is delighted with small things. | celebrate
+m | Mining | high | 1 | gem hunter @ Cave home | A famous gem hunter who tells no one where he digs. | work
+m | Mining | high | 2 | archaeologist @ Library | A great archaeologist who argues with everyone about one old question. | angry
+m | Mining | high | 3 | gem cutter @ Workshop | A master gem cutter who studies a stone for months before he cuts it. | idle
+m | Smithing | low | 1 | locksmith @ Workshop | A locksmith who cannot walk past a lock without looking inside it. | walk
+m | Smithing | low | 2 | goldsmith @ Workshop | A goldsmith who makes fine buttons and wishes people ordered more of them. | work
+m | Smithing | low | 3 | kettle maker @ Workshop | A kettle maker who thinks about kettles all day and makes good ones. | work
+m | Smithing | high | 1 | gem cutter @ Workshop | A famous gem cutter who is afraid of making one wrong cut. | idle
+m | Smithing | high | 2 | goldsmith @ Workshop | A great goldsmith who visits his buyers to see if his work is treated well. | talk
+m | Smithing | high | 3 | inventor @ Laboratory | A famous inventor who keeps improving the same machine. | work
+m | Crafting | low | 1 | shoemaker @ Workshop | A shoemaker who looks at people’s shoes first and asks to hold them. | talk
+m | Crafting | low | 2 | bowyer @ Workshop | A bowyer who works slowly because every bow must be exactly right. | work
+m | Crafting | low | 3 | toymaker @ Workshop | A toymaker who makes only spinning tops and still finds them exciting. | leisure
+m | Crafting | high | 1 | clockmaker @ Workshop | A great clockmaker who cannot stand a clock that is a second late. | angry
+m | Crafting | high | 2 | toymaker @ Workshop | A famous toymaker who cares more about the tiny details than anyone who buys them. | work
+m | Crafting | high | 3 | instrument maker @ Workshop | A great instrument maker who has always been looking for one perfect sound. | work
+m | Tailoring | low | 1 | tailor @ Workshop | A tailor who does his work mostly for the buttons. | work
+m | Tailoring | low | 2 | weaver @ Workshop | A weaver who counts threads all day and finds peace in it. | work
+m | Tailoring | low | 3 | clothes mender @ Market | A mender who is happy because people bring him their old buttons. | celebrate
+m | Tailoring | high | 1 | tailor @ Shop | A famous tailor who chooses the buttons first and then makes the coat. | work
+m | Tailoring | high | 2 | tapestry weaver @ Workshop | A great weaver who has worked on the same tapestry for years. | rest
+m | Tailoring | high | 3 | court tailor @ Shop | The court’s tailor, who scolds nobles for treating their clothes badly. | angry
+m | Artistry | low | 1 | goldsmith @ Workshop | A goldsmith who makes the same ring over and over to improve it. | idle
+m | Artistry | low | 2 | painter @ Art studio | A painter who paints only buttons and never gets tired of it. | work
+m | Artistry | low | 3 | novelist @ Garden cottage | A novelist whose stories all end up being about the same thing. | leisure
+m | Artistry | high | 1 | goldsmith @ Workshop | A famous goldsmith whose tiny details nobody else would even notice. | talk
+m | Artistry | high | 2 | instrument maker @ Workshop | A famous violin maker who hates to hear his violins played badly. | angry
+m | Artistry | high | 3 | sculptor @ Art studio | A great sculptor who only makes hands and asks strangers to show him theirs. | talk
+w | Melee | low | 1 | weaponsmith @ Workshop | A woman who loves sword handles and makes them better than the blades. | idle
+w | Melee | low | 2 | night watchman @ Town house | A watchwoman who checks every lock again and again, and nobody gets in. | walk
+w | Melee | low | 3 | gatekeeper @ Castle | A gatekeeper who looks closely at everybody’s buttons before she lets them in. | talk
+w | Melee | high | 1 | weaponsmith @ Workshop | A great swordmaker who knows every blade she has ever made. | attack
+w | Melee | high | 2 | sword teacher @ Fighting school | A famous teacher who forgets that her students need to rest. | angry
+w | Melee | high | 3 | rich idler @ Manor | A rich woman who spends all her money and time on her collection. | leisure
+w | Ranged | low | 1 | bowyer @ Workshop | A bowyer who cares only about the strings and tries every kind. | attack
+w | Ranged | low | 2 | gunsmith @ Workshop | A gunsmith who takes guns apart for fun and puts them back together. | leisure
+w | Ranged | low | 3 | trapper @ Cabin in the woods | A trapper who has been after the same fox for a long time. | walk
+w | Ranged | high | 1 | bowyer @ Workshop | A famous bowyer who asks archers very personal questions before she makes a bow. | talk
+w | Ranged | high | 2 | gunsmith @ Workshop | A famous gunsmith who is never satisfied with how straight her guns shoot. | attack
+w | Ranged | high | 3 | shooting champion @ Arena | A champion who thinks about nothing but the middle of the target. | attack
+w | Magic | low | 1 | enchanter @ Wizard’s tower | An enchanter who tries one spell on everything she can find. | work
+w | Magic | low | 2 | flying carpet weaver @ Shop | A carpet weaver who loves patterns and sometimes forgets that the carpet must fly. | idle
+w | Magic | low | 3 | curse breaker @ Town house | A curse breaker who is a little sad when a good curse is gone. | rest
+w | Magic | high | 1 | golem maker @ Laboratory | A great golem maker who gives all her golems beautiful buttons. | work
+w | Magic | high | 2 | enchanter @ Wizard’s tower | A famous enchanter who wants to know everything about one kind of magic. | work
+w | Magic | high | 3 | flying carpet weaver @ Shop | A famous weaver who checks her carpets again even after they are sold. | walk
+w | Spirit | low | 1 | bell ringer @ Temple | A bell ringer who polishes her bell every day and talks to it. | talk
+w | Spirit | low | 2 | ghost keeper @ Graveyard | A ghost keeper who likes ghosts because they have time to listen to her. | talk
+w | Spirit | low | 3 | hermit @ Cabin in the woods | A hermit who does not feel lonely because she has her buttons. | leisure
+w | Spirit | high | 1 | curse breaker @ Town house | A great curse breaker who takes risks because she must know how curses work. | work
+w | Spirit | high | 2 | tea master @ Terraced hill | A great tea master who does every small step exactly the same each time. | idle
+w | Spirit | high | 3 | necromancer @ Graveyard | A feared necromancer who only wakes the dead to ask about their buttons. | work
+w | Leadership | low | 1 | theatre owner @ Theatre | A theatre owner who puts on the same play over and over because she loves it. | celebrate
+w | Leadership | low | 2 | harbour master @ Harbour | A harbour master who writes down everything about every ship and enjoys it. | work
+w | Leadership | low | 3 | dock foreman @ Harbour | A dock foreman who makes her workers count everything again. | work
+w | Leadership | high | 1 | guild master @ Town hall | A guild master who turns every meeting to her favourite subject. | talk
+w | Leadership | high | 2 | architect @ Town house | A great architect who cares about door handles as much as whole buildings. | walk
+w | Leadership | high | 3 | theatre owner @ Theatre | The owner of a famous theatre, who is hard on everyone about small mistakes. | angry
+w | Negotiation | low | 1 | shopkeeper @ Shop | A shopkeeper who is delighted when a customer shares her love of buttons. | celebrate
+w | Negotiation | low | 2 | pawnbroker @ Shop | A pawnbroker who pays too much for the things she likes. | work
+w | Negotiation | low | 3 | market trader @ Market | A button seller who drives some customers away by talking too much. | talk
+w | Negotiation | high | 1 | dressmaker to the rich @ Shop | A famous dressmaker whose rich customers put up with her strange questions. | talk
+w | Negotiation | high | 2 | antique dealer @ Shop | An antique dealer who never gives up until she gets the piece she wants. | work
+w | Negotiation | high | 3 | banker @ Town hall | A powerful banker who loves the coins more than being rich. | leisure
+w | Intimidation | low | 1 | auctioneer @ Market | An auctioneer who will not sell to people who do not care enough. | angry
+w | Intimidation | low | 2 | detective @ Town house | A detective who follows people too closely and is surprised when they mind. | walk
+w | Intimidation | low | 3 | tax collector @ Town hall | A tax collector who enjoys the exact numbers and does not notice the complaints. | idle
+w | Intimidation | high | 1 | detective @ Town house | A famous detective who has never let go of one old case. | walk
+w | Intimidation | high | 2 | auctioneer @ Market | A great auctioneer who makes a whole crowd want what she loves. | work
+w | Intimidation | high | 3 | cult leader @ Old ruins | A cult leader who is glad that other people finally see how important it is. | celebrate
+w | Roguery | low | 1 | relic dealer @ Shop | A relic dealer who handles her relics so often that they wear out. | leisure
+w | Roguery | low | 2 | treasure hunter @ Open road | A treasure hunter who follows every rumour about the one thing she wants. | walk
+w | Roguery | low | 3 | fence @ Market | A fence who asks thieves too many questions about what they bring. | talk
+w | Roguery | high | 1 | treasure hunter @ Old ruins | A famous treasure hunter who cannot rest while one piece is still missing. | walk
+w | Roguery | high | 2 | thief @ Town house | A master thief who steals things because she thinks their owners neglect them. | work
+w | Roguery | high | 3 | forger @ Art studio | A master forger who gets every tiny detail right because she cannot help it. | idle
+w | Lore | low | 1 | relic dealer @ Shop | A relic dealer who knows a lot about her relics and sells very few. | idle
+w | Lore | low | 2 | archaeologist @ Old ruins | An archaeologist who is happiest on her knees looking for tiny things. | celebrate
+w | Lore | low | 3 | librarian @ Library | A librarian who recommends books about buttons to everybody. | talk
+w | Lore | high | 1 | antique dealer @ Shop | A famous antique dealer who can never forget a piece that she let go. | rest
+w | Lore | high | 2 | historian @ Library | A great historian who is writing the complete history of the button. | work
+w | Lore | high | 3 | detective @ Town house | A great detective whose knowledge of buttons solves more crimes than people expect. | idle
+w | Doctor | low | 1 | apothecary @ Shop | An apothecary who keeps her shelves in perfect order and loves them that way. | work
+w | Doctor | low | 2 | herbalist @ Garden cottage | A herbalist who recommends the same herb for almost everything. | talk
+w | Doctor | low | 3 | masseur @ Hot spring | A masseuse who cannot stop until every knot in a back is gone. | rest
+w | Doctor | high | 1 | apothecary @ House of healing | A great apothecary who measures everything more exactly than anyone else. | work
+w | Doctor | high | 2 | herbalist @ Swamp hut | A famous herbalist who tests every plant on herself and thinks that is normal. | work
+w | Doctor | high | 3 | surgeon @ House of healing | A great surgeon who is proud of her neat stitches and always counts them. | work
+w | Alchemy | low | 1 | perfume maker @ Laboratory | A perfume maker who loves roses and makes only rose perfume. | work
+w | Alchemy | low | 2 | potion maker @ Laboratory | A potion maker who cares more about the bottles than what is in them. | leisure
+w | Alchemy | low | 3 | candle maker @ Workshop | A candle maker who has a quiet life and thinks only about wax. | idle
+w | Alchemy | high | 1 | perfume maker @ Laboratory | A famous perfume maker who remembers people only by their smell. | talk
+w | Alchemy | high | 2 | potion maker @ Swamp hut | A great potion maker who moved to a swamp for one rare ingredient. | walk
+w | Alchemy | high | 3 | alchemist @ Laboratory | A great alchemist who is wearing herself out and has never been happier. | rest
+w | Athletics | low | 1 | pearl diver @ Fishing village | A pearl diver who dives every day for a match to one pearl. | walk
+w | Athletics | low | 2 | juggler @ Circus | A juggler who counts her catches aloud and hates to drop one. | angry
+w | Athletics | low | 3 | wanderer @ Open road | A wanderer who asks everyone she meets to show her their buttons. | talk
+w | Athletics | high | 1 | pearl diver @ Fishing village | A famous pearl diver who is only truly calm under water. | rest
+w | Athletics | high | 2 | juggler @ Circus | A great juggler who performs for crowds but hardly notices that they are there. | work
+w | Athletics | high | 3 | dancer @ Theatre | A famous dancer who practises one step until her feet hurt. | rest
+w | Survival | low | 1 | gem hunter @ Cave home | A gem hunter who earns enough to live but keeps her favourite stones. | leisure
+w | Survival | low | 2 | truffle hunter @ Cabin in the woods | A truffle hunter who talks and dreams of nothing but truffles. | walk
+w | Survival | low | 3 | treasure hunter @ Old ruins | A treasure hunter who lives in the ruins because going home wastes time. | rest
+w | Survival | high | 1 | treasure hunter @ Old ruins | A great treasure hunter who found what she wanted and now needs the next one. | celebrate
+w | Survival | high | 2 | gem hunter @ Cave home | A famous gem hunter who does not mind cold and hunger when gems are near. | walk
+w | Survival | high | 3 | dragon keeper @ Cave home | A dragon keeper who loves dragon scales and gets dangerously close to them. | idle
+w | Nature | low | 1 | beekeeper @ Garden cottage | A beekeeper who watches her bees all day and is never bored. | idle
+w | Nature | low | 2 | bird keeper @ Castle | A bird keeper who collects feathers and is always looking for new ones. | walk
+w | Nature | low | 3 | truffle hunter @ Cabin in the woods | A truffle hunter who guards her secret places and trusts nobody near them. | angry
+w | Nature | high | 1 | rare flower breeder @ Garden cottage | A famous flower breeder who worries about her flowers all night. | work
+w | Nature | high | 2 | tea master @ Terraced hill | A great tea master who is happy that people come to hear about tea. | talk
+w | Nature | high | 3 | potion maker @ Laboratory | A great potion maker who tries to make everything from one plant. | leisure
+w | Animal Handling | low | 1 | bird keeper @ Castle | A bird keeper who knows each bird but none of her neighbours. | work
+w | Animal Handling | low | 2 | pigeon keeper @ Town house | A pigeon keeper who cannot settle until every pigeon is home. | idle
+w | Animal Handling | low | 3 | horse breeder @ Ranch | A horse breeder who brushes her horses’ manes far more than they need. | work
+w | Animal Handling | high | 1 | dragon keeper @ Cave home | A great dragon keeper who thinks only of dragons and has forgotten to be afraid. | work
+w | Animal Handling | high | 2 | racehorse trainer @ Ranch | A famous trainer who only thinks about making her horses a little faster. | celebrate
+w | Animal Handling | high | 3 | falconer @ Beast yard | A famous falconer who treats her falcons better than she treats herself. | work
+w | Cooking | low | 1 | cheese maker @ Farm | A cheese maker who is fascinated by the holes in her cheese. | idle
+w | Cooking | low | 2 | sweet maker @ Shop | A sweet maker who makes all her sweets look like buttons. | work
+w | Cooking | low | 3 | baker @ Bakery | A baker who only cares about the crust, and it is very good. | work
+w | Cooking | high | 1 | sweet maker @ Shop | A famous sweet maker who throws away every sweet that is not perfect. | angry
+w | Cooking | high | 2 | tea master @ Terraced hill | A great tea master who tastes tea all day and hardly sleeps. | leisure
+w | Cooking | high | 3 | cake maker @ Bakery | A famous cake maker who hates to see her cakes being cut. | idle
+w | Mining | low | 1 | archaeologist @ Old ruins | An archaeologist who digs very slowly because she is afraid of breaking something. | work
+w | Mining | low | 2 | gem hunter @ Mining town | A gem hunter who bothers all the miners about the stones they find. | talk
+w | Mining | low | 3 | sculptor @ Art studio | A sculptor who loves one kind of stone and will not use any other. | idle
+w | Mining | high | 1 | gem cutter @ Workshop | A master gem cutter who finds it hard to give the finished gems back. | leisure
+w | Mining | high | 2 | archaeologist @ Old ruins | A great archaeologist who has dug in one place for years and still loves it. | work
+w | Mining | high | 3 | treasure hunter @ Old ruins | A famous treasure hunter who will dig through anything to reach what she wants. | work
+w | Smithing | low | 1 | goldsmith @ Workshop | A goldsmith who loves tiny work and is content at her bench. | work
+w | Smithing | low | 2 | locksmith @ Workshop | A locksmith who collects keys and always wants to know what they open. | leisure
+w | Smithing | low | 3 | enchanter @ Workshop | An enchanter who makes magic rings and asks to see everybody’s hands. | talk
+w | Smithing | high | 1 | goldsmith @ Workshop | A famous goldsmith who would rather make buttons than crowns. | work
+w | Smithing | high | 2 | gem cutter @ Workshop | A great gem cutter who loves how light moves in a stone. | idle
+w | Smithing | high | 3 | enchanter @ Wizard’s tower | A great enchanter who shut herself in a tower to work without visitors. | angry
+w | Crafting | low | 1 | toymaker @ Shop | A toymaker who sews dolls and worries about who takes them home. | talk
+w | Crafting | low | 2 | potter @ Workshop | A potter who makes only bowls and is always sure the next will be better. | work
+w | Crafting | low | 3 | shoemaker @ Workshop | A shoemaker who takes great care over buckles and forgets to send the bill. | work
+w | Crafting | high | 1 | clockmaker @ Workshop | A famous clockmaker who feels at home among hundreds of tiny wheels. | work
+w | Crafting | high | 2 | toymaker @ Workshop | A great toymaker who refuses to sell a toy with even one small fault. | angry
+w | Crafting | high | 3 | golem maker @ Laboratory | A great golem maker who built golems to help her search for buttons. | work
+w | Tailoring | low | 1 | tailor @ Workshop | A tailor who puts more buttons on clothes than people ask for. | work
+w | Tailoring | low | 2 | clothes mender @ Market | A mender who cannot see a loose button without wanting to fix it. | talk
+w | Tailoring | low | 3 | weaver @ Workshop | A weaver who thinks about one colour and tries to get it right. | work
+w | Tailoring | high | 1 | tailor @ Shop | A famous tailor who is always busy and glad that it is with buttons. | work
+w | Tailoring | high | 2 | dressmaker to the rich @ Shop | A famous dressmaker who loves lace and hardly cares who wears it. | idle
+w | Tailoring | high | 3 | costume maker @ Theatre | A great costume maker who watches only the costumes during the play. | leisure
+w | Artistry | low | 1 | goldsmith @ Workshop | A goldsmith who draws buttons all day and makes the best ones in gold. | leisure
+w | Artistry | low | 2 | sculptor @ Art studio | A sculptor who carves the same face again and again. | idle
+w | Artistry | low | 3 | poet @ Art studio | A poet who writes only about buttons and means every word. | talk
+w | Artistry | high | 1 | goldsmith @ Workshop | A great goldsmith who forgets her friends when she has a new piece. | idle
+w | Artistry | high | 2 | tapestry weaver @ Workshop | A famous tapestry weaver who knows the number of stitches in all her works. | talk
+w | Artistry | high | 3 | forger @ Art studio | A great forger who copies one painter because she loves that painter’s work. | work

@@ -1,0 +1,252 @@
+m | Melee | low | 1 | bouncer @ Tavern | A bouncer who watches the pretty guests more than the troublemakers. | idle
+m | Melee | low | 2 | pirate @ Ship | A pirate who joined because he admires the strong women in the crew. | attack
+m | Melee | low | 3 | retiree @ Hot spring | An old fighter who enjoys warm water and good-looking company. | rest
+m | Melee | high | 1 | wrestling coach @ Fighting school | A famous coach who loves strong arms and knows how to train them. | work
+m | Melee | high | 2 | retiree @ Hot spring | A great swordsman who is happy that nobody hits him now, except for staring. | leisure
+m | Melee | high | 3 | arena trainer @ Arena | A top trainer who is proud of how good his fighters look. | talk
+m | Ranged | low | 1 | retiree @ Hot spring | A retired archer whose sharp eyes are now only for the bathers. | idle
+m | Ranged | low | 2 | gatekeeper @ Castle | A gatekeeper who likes his job because everybody has to walk past him. | idle
+m | Ranged | low | 3 | trick archer @ Circus | A small circus archer who shows off for the pretty faces in the crowd. | work
+m | Ranged | high | 1 | trick archer @ Circus | A famous archer who never misses, even while he is staring at somebody. | attack
+m | Ranged | high | 2 | retiree @ Hot spring | A master archer who has put down his bow and does not miss it. | rest
+m | Ranged | high | 3 | arena champion @ Arena | A champion who loves being looked at for a change. | celebrate
+m | Magic | low | 1 | fortune teller @ Market | A fortune teller who likes holding hands and looking into people’s eyes. | talk
+m | Magic | low | 2 | stage magician @ Theatre | A modest magician who is easily distracted by his lovely assistant. | work
+m | Magic | low | 3 | retiree @ Hot spring | A retired mage who makes bad excuses for being at the baths all day. | talk
+m | Magic | high | 1 | stage magician @ Theatre | A great magician who fills the theatre and enjoys the admiring looks. | celebrate
+m | Magic | high | 2 | court wizard @ Castle | A powerful court wizard whom the ladies of the court do not take seriously. | talk
+m | Magic | high | 3 | retiree @ Hot spring | A great wizard who gave up his high post for an easy life. | leisure
+m | Spirit | low | 1 | fortune teller @ Market | A fortune teller who sees love for everyone and hopes for some himself. | work
+m | Spirit | low | 2 | retiree @ Hot spring | A man who tries to look at the scenery and find peace. | idle
+m | Spirit | low | 3 | pilgrim @ Open road | A pilgrim who wants to stop staring, but it is very hard. | walk
+m | Spirit | high | 1 | retiree @ Hot spring | A wise holy man who has accepted that he likes to look. | rest
+m | Spirit | high | 2 | shaman @ Nomad camp | A great shaman whom the whole camp trusts and teases. | work
+m | Spirit | high | 3 | tea master @ Terraced hill | A famous tea master who stays calm until a beautiful guest arrives. | idle
+m | Leadership | low | 1 | theatre owner @ Theatre | The owner of a small theatre who is his actors’ biggest admirer. | talk
+m | Leadership | low | 2 | dock foreman @ Harbour | A cheerful foreman who admires the strong shoulders of his dock workers. | work
+m | Leadership | low | 3 | retiree @ Hot spring | A former leader who is glad he has nobody to look after now. | rest
+m | Leadership | high | 1 | theatre owner @ Theatre | The owner of a famous theatre who treats his beautiful stars with respect. | work
+m | Leadership | high | 2 | arena trainer @ Arena | A respected trainer whose fighters laugh at him and win for him. | celebrate
+m | Leadership | high | 3 | retiree @ Hot spring | A famous commander who is now just the funny man at the baths. | talk
+m | Negotiation | low | 1 | retiree @ Hot spring | A friendly man who likes chatting with every new guest. | talk
+m | Negotiation | low | 2 | barkeep @ Tavern | A barkeep who gives too many free drinks to attractive guests. | talk
+m | Negotiation | low | 3 | matchmaker @ Town house | A matchmaker who is good at finding love for others, not for himself. | work
+m | Negotiation | high | 1 | dressmaker to the rich @ Shop | A famous dressmaker who gives honest compliments, and rich ladies love to hear them. | talk
+m | Negotiation | high | 2 | retiree @ Hot spring | A great dealmaker who still cannot talk his way out of a slap. | walk
+m | Negotiation | high | 3 | innkeeper @ Tavern | The host of a famous inn who is delighted by every guest. | talk
+m | Intimidation | low | 1 | bouncer @ Tavern | A bouncer who gets angry when somebody does not accept a no. | angry
+m | Intimidation | low | 2 | arena announcer @ Arena | An announcer who talks more about the fighters’ looks than the fight. | talk
+m | Intimidation | low | 3 | retiree @ Hot spring | A man who used to scare people and now makes them roll their eyes. | idle
+m | Intimidation | high | 1 | arena trainer @ Arena | A feared trainer who goes soft when somebody smiles at him. | angry
+m | Intimidation | high | 2 | ringmaster @ Circus | A famous ringmaster with a loud voice who adores his performers. | work
+m | Intimidation | high | 3 | retiree @ Hot spring | A once feared man who is happy that people come close to him now. | rest
+m | Roguery | low | 1 | retiree @ Hot spring | A former sneak who still gets caught every time he looks. | walk
+m | Roguery | low | 2 | fortune teller @ Circus | A fake fortune teller who promises everyone a handsome stranger and means himself. | talk
+m | Roguery | low | 3 | card dealer @ Tavern | A card dealer who loses track when somebody pretty sits down. | work
+m | Roguery | high | 1 | court jester @ Castle | A famous jester who makes the court laugh about his own staring. | celebrate
+m | Roguery | high | 2 | retiree @ Hot spring | A master thief who has stopped stealing and simply enjoys the baths. | leisure
+m | Roguery | high | 3 | stage magician @ Theatre | A famous trickster who can hide anything except where he is looking. | work
+m | Lore | low | 1 | bookseller @ Shop | A bookseller who mostly sells love stories and has read them all. | talk
+m | Lore | low | 2 | novelist @ Town house | A writer of simple romances who spends a long time describing shoulders. | work
+m | Lore | low | 3 | archaeologist @ Old ruins | A man who digs for old statues because he finds them beautiful. | work
+m | Lore | high | 1 | retiree @ Hot spring | A famous scholar who would rather look at people than at books. | rest
+m | Lore | high | 2 | novelist @ Town house | A world-famous romance writer who still has little luck in love. | work
+m | Lore | high | 3 | archaeologist @ Old ruins | A leading expert on ancient statues who is happy that they never slap him. | idle
+m | Doctor | low | 1 | bath keeper @ Hot spring | A bath keeper who likes his work and tries hard to keep his eyes down. | work
+m | Doctor | low | 2 | ship’s doctor @ Ship | A ship’s doctor who is happy among strong, tanned sailors. | work
+m | Doctor | low | 3 | retiree @ Hot spring | A retired healer who takes good care of his own back now. | rest
+m | Doctor | high | 1 | masseur @ Hot spring | A famous masseur who is completely serious when he works. | work
+m | Doctor | high | 2 | nurse @ House of healing | An excellent nurse who is kind to everyone, pretty or not. | work
+m | Doctor | high | 3 | retiree @ Hot spring | A great doctor who believes that hot water and a nice view keep him healthy. | leisure
+m | Alchemy | low | 1 | perfume maker @ Shop | A perfume maker who likes to see his customers feel attractive. | work
+m | Alchemy | low | 2 | retiree @ Hot spring | A retired alchemist who has given up on making a love potion. | idle
+m | Alchemy | low | 3 | brewer @ Tavern | A brewer who makes decent beer and enjoys the lively company. | work
+m | Alchemy | high | 1 | perfume maker @ Shop | A famous perfume maker whose work makes everyone nice to him. | talk
+m | Alchemy | high | 2 | retiree @ Hot spring | A great alchemist who knows all about the water and stays for the people. | talk
+m | Alchemy | high | 3 | brewer @ Tavern | A master brewer whose beer is loved more than his compliments. | work
+m | Athletics | low | 1 | artist’s model @ Art studio | A model who finds out how it feels to be stared at. | idle
+m | Athletics | low | 2 | surfer @ Fishing village | A surfer who falls off because he keeps looking at the beach. | leisure
+m | Athletics | low | 3 | retiree @ Hot spring | A man who pulls in his belly when somebody walks past. | idle
+m | Athletics | high | 1 | surfer @ Fishing village | A famous surfer who loves the sea and the people on the beach. | work
+m | Athletics | high | 2 | dancer @ Theatre | A great dancer who is a perfect gentleman to his partners on stage. | work
+m | Athletics | high | 3 | retiree @ Hot spring | A former top athlete who is slower now and gets slapped more easily. | walk
+m | Survival | low | 1 | guide @ Caravan | A guide who knows the way but is often distracted by the travellers. | walk
+m | Survival | low | 2 | ferryman @ Fishing village | A ferryman who rows slowly when he has a charming passenger. | talk
+m | Survival | low | 3 | retiree @ Hot spring | A man who slept outdoors for years and now loves his comfort. | rest
+m | Survival | high | 1 | retiree @ Hot spring | A great explorer who has decided that this is the best place of all. | celebrate
+m | Survival | high | 2 | explorer @ Ship | A famous explorer who is eager to meet new people in every land. | work
+m | Survival | high | 3 | mountain guide @ Mountain hut | A great mountain guide who admires strong legs and is lonely in winter. | idle
+m | Nature | low | 1 | retiree @ Hot spring | A quiet nature lover who spends his days in the garden by the baths. | leisure
+m | Nature | low | 2 | coconut picker @ Fishing village | A coconut picker who enjoys the good view from the trees. | work
+m | Nature | low | 3 | flower seller @ Market | A flower seller who gives away too many flowers to pretty people. | talk
+m | Nature | high | 1 | winemaker @ Terraced hill | A famous winemaker who loves harvest time, when many helpers come. | work
+m | Nature | high | 2 | retiree @ Hot spring | A great plant expert who now walks in the hills and bathes. | walk
+m | Nature | high | 3 | potion maker @ Laboratory | A master potion maker who works well because he is alone and undistracted. | work
+m | Animal Handling | low | 1 | retiree @ Hot spring | A man whose old dog is better at making friends than he is. | leisure
+m | Animal Handling | low | 2 | farrier @ Post station | A farrier who likes horses and the many riders passing through. | work
+m | Animal Handling | low | 3 | riding teacher @ Ranch | A patient riding teacher who is a little too generous with praise. | talk
+m | Animal Handling | high | 1 | riding teacher @ Ranch | A famous riding teacher who thinks everyone looks good on a horse. | work
+m | Animal Handling | high | 2 | retiree @ Hot spring | A great animal tamer who never learned to control his own eyes. | idle
+m | Animal Handling | high | 3 | beast tamer @ Circus | A famous beast tamer who must not look at the audience while working. | work
+m | Cooking | low | 1 | bath keeper @ Hot spring | A bath keeper who cooks for the guests, so that he may stay near them. | work
+m | Cooking | low | 2 | barkeep @ Tavern | A barkeep who serves simple food and clumsy compliments. | talk
+m | Cooking | low | 3 | retiree @ Hot spring | A man who likes eating well and sitting in warm water. | rest
+m | Cooking | high | 1 | innkeeper @ Tavern | An innkeeper whose wonderful food makes people forgive his staring. | work
+m | Cooking | high | 2 | feast master @ Manor | A great feast master who loves seeing everyone dressed up. | celebrate
+m | Cooking | high | 3 | retiree @ Hot spring | A master cook who now cooks only for people he likes. | leisure
+m | Mining | low | 1 | sculptor @ Art studio | A former miner who carves arms and shoulders and is getting better. | work
+m | Mining | low | 2 | retiree @ Hot spring | A miner who is happy to see daylight and people every day. | rest
+m | Mining | low | 3 | quarry worker @ Mining town | A quarry worker who likes working beside strong people. | work
+m | Mining | high | 1 | sculptor @ Art studio | A famous sculptor who is finally allowed to look as long as he likes. | work
+m | Mining | high | 2 | retiree @ Hot spring | A master miner who found this hot spring and never wants to leave. | celebrate
+m | Mining | high | 3 | gem cutter @ Shop | A famous gem cutter who likes seeing his gems on beautiful people. | work
+m | Smithing | low | 1 | retiree @ Hot spring | A retired smith who hopes that somebody will notice his strong arms. | idle
+m | Smithing | low | 2 | goldsmith @ Workshop | A goldsmith who makes simple rings and dreams of giving one away. | work
+m | Smithing | low | 3 | farrier @ Post station | A farrier who hits his thumb when he looks at the travellers. | angry
+m | Smithing | high | 1 | goldsmith @ Workshop | A master goldsmith who makes beautiful necklaces and blushes when customers try them on. | work
+m | Smithing | high | 2 | blacksmith @ Workshop | A great blacksmith who is only sensible when he stands at the forge. | work
+m | Smithing | high | 3 | retiree @ Hot spring | A famous smith who traded the heat of the forge for hot water. | rest
+m | Crafting | low | 1 | shoemaker @ Workshop | A shoemaker who likes nice legs and makes good, honest shoes. | work
+m | Crafting | low | 2 | stonemason @ Workshop | A stonemason who would rather carve beautiful figures than plain blocks. | work
+m | Crafting | low | 3 | retiree @ Hot spring | A handy man who repairs things at the baths to be useful. | leisure
+m | Crafting | high | 1 | stonemason @ Workshop | A master stonemason whose stone figures stand in the greatest cities. | work
+m | Crafting | high | 2 | retiree @ Hot spring | A great craftsman who built a good bench and sits on it all day. | rest
+m | Crafting | high | 3 | carpenter @ Village | A famous carpenter who does favours for every charming neighbour. | work
+m | Tailoring | low | 1 | tailor @ Shop | A tailor who is nervous when he has to measure attractive customers. | work
+m | Tailoring | low | 2 | shoemaker @ Workshop | A shoemaker who chats too long with his customers and works late. | talk
+m | Tailoring | low | 3 | retiree @ Hot spring | A former tailor who admires the clothes too, or says he does. | talk
+m | Tailoring | high | 1 | costume maker @ Theatre | A great costume maker who is happy to make actors look wonderful. | work
+m | Tailoring | high | 2 | hat maker @ Shop | A famous hat maker who has learned to look people in the face. | work
+m | Tailoring | high | 3 | retiree @ Hot spring | A famous tailor who dresses very well now and hopes to impress somebody. | walk
+m | Artistry | low | 1 | painter @ Art studio | A portrait painter who makes everyone a bit more beautiful than they are. | work
+m | Artistry | low | 2 | theatre owner @ Theatre | A theatre owner who puts on love stories and cries at the end. | celebrate
+m | Artistry | low | 3 | tattooist @ Art studio | A tattooist who gets to see arms and shoulders all day. | work
+m | Artistry | high | 1 | sculptor @ Art studio | A great sculptor who finds beauty in every kind of body. | work
+m | Artistry | high | 2 | painter @ Art studio | A famous painter whose long looks are now called art. | work
+m | Artistry | high | 3 | theatre owner @ Theatre | A famous theatre owner who watches every show from the front row. | idle
+w | Melee | low | 1 | bouncer @ Tavern | A bouncer who lets handsome guests in far too easily. | talk
+w | Melee | low | 2 | pirate @ Ship | A pirate who enjoys the free life and the bare arms of the crew. | attack
+w | Melee | low | 3 | retiree @ Hot spring | A retired fighter who has found the perfect place for staring. | leisure
+w | Melee | high | 1 | wrestling coach @ Fighting school | A famous coach who is strict in training and stares only afterwards. | work
+w | Melee | high | 2 | arena trainer @ Arena | A top trainer who loves muscles and never gets tired of her job. | work
+w | Melee | high | 3 | retiree @ Hot spring | A great fighter who is tired of battles but not of handsome people. | rest
+w | Ranged | low | 1 | retiree @ Hot spring | A former archer who pretends to watch the birds. | idle
+w | Ranged | low | 2 | trick archer @ Circus | A circus archer who gets excited when good-looking volunteers come up. | work
+w | Ranged | low | 3 | caravan guard @ Caravan | A caravan guard who should watch the road, not the drivers. | walk
+w | Ranged | high | 1 | retiree @ Hot spring | A famous archer who enjoys having nothing to aim at. | rest
+w | Ranged | high | 2 | captain of the guard @ Castle | A great captain who is very fond of guards in uniform and stays fair. | talk
+w | Ranged | high | 3 | arena champion @ Arena | A champion archer who winks at the crowd after every win. | celebrate
+w | Magic | low | 1 | fortune teller @ Market | A fortune teller who gives the handsome customers extra time. | work
+w | Magic | low | 2 | witch @ Swamp hut | A witch who gets few visitors and is thrilled by each one. | talk
+w | Magic | low | 3 | retiree @ Hot spring | A retired mage who has made friends with the other regular bathers. | talk
+w | Magic | high | 1 | stage magician @ Circus | A star magician who works best when somebody handsome is watching. | work
+w | Magic | high | 2 | enchanter @ Workshop | A master enchanter who does fine work and is distracted by every customer. | work
+w | Magic | high | 3 | retiree @ Hot spring | A great mage who could do anything and chooses to sit in the bath. | rest
+w | Spirit | low | 1 | fortune teller @ Market | A fortune teller who truly wants her customers to find love. | talk
+w | Spirit | low | 2 | retiree @ Hot spring | A woman who came for quiet prayer and was soon distracted. | idle
+w | Spirit | low | 3 | shaman @ Nomad camp | A shaman who loves the camp dances most of all. | celebrate
+w | Spirit | high | 1 | retiree @ Hot spring | A great spirit healer who is at peace with her one weakness. | rest
+w | Spirit | high | 2 | curse breaker @ Town house | A famous curse breaker who is brave with curses and silly with handsome clients. | work
+w | Spirit | high | 3 | shaman @ Nomad camp | A great shaman who is wise about everything except her own staring. | work
+w | Leadership | low | 1 | dock foreman @ Harbour | A forewoman who likes watching her strong crew lift heavy things. | work
+w | Leadership | low | 2 | drill sergeant @ Fighting school | A drill sergeant who shouts at recruits to hide that she was staring. | angry
+w | Leadership | low | 3 | retiree @ Hot spring | A former leader who organises small parties for the other bathers. | celebrate
+w | Leadership | high | 1 | arena trainer @ Arena | A famous trainer who really cares about her handsome fighters. | work
+w | Leadership | high | 2 | retiree @ Hot spring | A great commander who no longer has to set a good example. | leisure
+w | Leadership | high | 3 | harbour master @ Harbour | A respected harbour master who greets every ship and every sailor herself. | work
+w | Negotiation | low | 1 | retiree @ Hot spring | A chatty woman who is never short of a bad excuse. | talk
+w | Negotiation | low | 2 | barkeep @ Tavern | A barkeep who flirts badly, and the regulars like her for it. | talk
+w | Negotiation | low | 3 | flower seller @ Market | A flower seller who likes helping shy people in love. | talk
+w | Negotiation | high | 1 | dressmaker to the rich @ Shop | A famous dressmaker who knows exactly what makes a person look good. | work
+w | Negotiation | high | 2 | retiree @ Hot spring | A rich dealmaker who spends her money on long days at the baths. | leisure
+w | Negotiation | high | 3 | harbour master @ Harbour | A tough harbour master who is too kind to good-looking captains. | talk
+w | Intimidation | low | 1 | bouncer @ Tavern | A bouncer who protects guests from people who do not back off. | angry
+w | Intimidation | low | 2 | arena announcer @ Arena | An excited announcer who cheers for the best-looking fighter. | celebrate
+w | Intimidation | low | 3 | retiree @ Hot spring | A loud woman who is trying to be less obvious. | walk
+w | Intimidation | high | 1 | arena trainer @ Arena | A feared trainer who sometimes forgets to shout because she is admiring somebody. | idle
+w | Intimidation | high | 2 | pirate @ Ship | A feared pirate who is very polite to handsome prisoners. | talk
+w | Intimidation | high | 3 | retiree @ Hot spring | A woman with a frightening name who only wants a nice bath. | rest
+w | Roguery | low | 1 | retiree @ Hot spring | A former thief who is caught more often now than when she stole. | idle
+w | Roguery | low | 2 | fortune teller @ Market | A fake fortune teller who reads palms because she likes nice hands. | work
+w | Roguery | low | 3 | stage magician @ Circus | A small-time magician who drops her cards when she sees a handsome face. | work
+w | Roguery | high | 1 | retiree @ Hot spring | A master thief who is glad that she no longer has to hide. | leisure
+w | Roguery | high | 2 | pirate @ Ship | A famous pirate who has admired people in every harbour of the world. | celebrate
+w | Roguery | high | 3 | forger @ Art studio | A master forger who likes copying portraits of beautiful people best. | work
+w | Lore | low | 1 | novelist @ Town house | A romance writer who calls her staring research. | work
+w | Lore | low | 2 | bookseller @ Shop | A bookseller who hides behind a book to look at customers. | idle
+w | Lore | low | 3 | letter writer @ Market | A letter writer who is happiest when she writes love letters. | work
+w | Lore | high | 1 | retiree @ Hot spring | A famous scholar who reads very little since she moved to the baths. | leisure
+w | Lore | high | 2 | novelist @ Town house | A celebrated novelist whose handsome heroes are loved all over the world. | celebrate
+w | Lore | high | 3 | antique dealer @ Shop | A leading antique dealer who cannot bear to sell her favourite statues. | talk
+w | Doctor | low | 1 | bath keeper @ Hot spring | A bath keeper who has her dream job and does not want to lose it. | work
+w | Doctor | low | 2 | ship’s doctor @ Ship | A ship’s doctor whom the sailors tease and trust. | work
+w | Doctor | low | 3 | herbalist @ Garden cottage | A herbalist who lives quietly and is excited about every visitor. | work
+w | Doctor | high | 1 | masseur @ Hot spring | A famous masseuse who loves her work and always respects a no. | work
+w | Doctor | high | 2 | doctor @ House of healing | A great doctor who thinks only of healing when somebody is ill. | work
+w | Doctor | high | 3 | retiree @ Hot spring | A great doctor who worked hard for years and now does nothing useful. | rest
+w | Alchemy | low | 1 | perfume maker @ Shop | A perfume maker who wears too much of it to impress people. | work
+w | Alchemy | low | 2 | retiree @ Hot spring | A retired alchemist who makes bath salts for fun. | leisure
+w | Alchemy | low | 3 | potion maker @ Laboratory | A potion maker who refuses to make love potions, because love must be free. | work
+w | Alchemy | high | 1 | perfume maker @ Shop | A famous perfume maker who gets her ideas from attractive people. | work
+w | Alchemy | high | 2 | retiree @ Hot spring | A great alchemist who is content to grow old in warm water. | rest
+w | Alchemy | high | 3 | potion maker @ Laboratory | A master potion maker who misses having people to look at. | idle
+w | Athletics | low | 1 | artist’s model @ Art studio | A model who likes being admired as much as she likes admiring. | idle
+w | Athletics | low | 2 | dock worker @ Harbour | A dock worker who bumps into things because she watches the others. | work
+w | Athletics | low | 3 | retiree @ Hot spring | An active woman who goes for walks to see who is around. | walk
+w | Athletics | high | 1 | surfer @ Fishing village | A famous surfer who loves sun, waves and tanned shoulders. | work
+w | Athletics | high | 2 | juggler @ Circus | A great juggler who never drops anything unless somebody smiles at her. | work
+w | Athletics | high | 3 | dancer @ Theatre | A star dancer who is happy that she works with beautiful people. | work
+w | Survival | low | 1 | fisher @ Fishing village | A fisher who catches little because she keeps watching the swimmers. | work
+w | Survival | low | 2 | retiree @ Hot spring | A former scout who is happy that she never has to sleep outside. | rest
+w | Survival | low | 3 | guide @ Caravan | A guide who is always glad to help good-looking travellers. | talk
+w | Survival | high | 1 | ship’s captain @ Ship | A great captain who runs a good ship and admires her crew quietly. | idle
+w | Survival | high | 2 | retiree @ Hot spring | A famous adventurer who has seen the world and likes it best here. | leisure
+w | Survival | high | 3 | gem hunter @ Mining town | A great gem hunter who has an eye for beauty of every kind. | work
+w | Nature | low | 1 | retiree @ Hot spring | A woman who says she comes for the flowers, and nobody believes her. | talk
+w | Nature | low | 2 | fruit grower @ Terraced hill | A fruit grower who enjoys working outdoors with strong helpers. | work
+w | Nature | low | 3 | coconut picker @ Fishing village | A coconut picker who likes easy work and life by the beach. | work
+w | Nature | high | 1 | winemaker @ Terraced hill | A famous winemaker who gets even more obvious after a glass of wine. | celebrate
+w | Nature | high | 2 | retiree @ Hot spring | A great gardener who now lets others do the work and watches. | idle
+w | Nature | high | 3 | gardener @ Castle | A castle gardener with a famous garden, where handsome nobles like to walk. | work
+w | Animal Handling | low | 1 | retiree @ Hot spring | A woman who keeps an old cat and enjoys a lazy life. | leisure
+w | Animal Handling | low | 2 | stable master @ Castle | A stable master who likes the horses and also the knights. | work
+w | Animal Handling | low | 3 | coach driver @ Post station | A coach driver who is delighted when somebody handsome sits beside her. | talk
+w | Animal Handling | high | 1 | retiree @ Hot spring | A great animal trainer who enjoys being the lazy one now. | rest
+w | Animal Handling | high | 2 | stable master @ Post station | A famous stable master who loves her horses more than any handsome rider. | work
+w | Animal Handling | high | 3 | beast tamer @ Circus | A star beast tamer who fears no beast, only a cold look. | work
+w | Cooking | low | 1 | bath keeper @ Hot spring | A bath keeper who brings the guests snacks so that she can chat. | walk
+w | Cooking | low | 2 | ship’s cook @ Ship | A ship’s cook who gives bigger portions to her favourite sailors. | work
+w | Cooking | low | 3 | barkeep @ Tavern | A barkeep who makes good stew and looks after lonely guests. | work
+w | Cooking | high | 1 | innkeeper @ Tavern | A famous innkeeper who loves a full house and a handsome guest. | work
+w | Cooking | high | 2 | retiree @ Hot spring | A master cook who would like to have somebody to cook for. | idle
+w | Cooking | high | 3 | ship’s cook @ Ship | A great cook who chose the sea because she likes sailors. | work
+w | Mining | low | 1 | sculptor @ Art studio | A beginner in art who is already very good at carving legs. | work
+w | Mining | low | 2 | quarry worker @ Mining town | A quarry worker who works harder when somebody handsome is near. | work
+w | Mining | low | 3 | retiree @ Hot spring | A former miner whose sore back is happy in the hot water. | rest
+w | Mining | high | 1 | sculptor @ Art studio | A famous sculptor whose models feel safe and respected with her. | work
+w | Mining | high | 2 | mine foreman @ Mining town | A great mine boss who admires her miners and keeps them safe. | work
+w | Mining | high | 3 | retiree @ Hot spring | A famous miner who is glad to have good light for looking. | leisure
+w | Smithing | low | 1 | retiree @ Hot spring | A former smith who is a little lonely but always hopeful. | idle
+w | Smithing | low | 2 | blacksmith @ Workshop | A blacksmith who likes it when customers admire her arms for once. | work
+w | Smithing | low | 3 | tinker @ Market | A tinker who loves the market because so many people pass by. | work
+w | Smithing | high | 1 | weaponsmith @ Castle | A great weaponsmith who likes seeing brave knights carry her swords. | work
+w | Smithing | high | 2 | blacksmith @ Workshop | A famous blacksmith who has to send her handsome helper away to get work done. | angry
+w | Smithing | high | 3 | retiree @ Hot spring | A master smith who has worked enough and wants some fun. | celebrate
+w | Crafting | low | 1 | shoemaker @ Workshop | A shoemaker who loves it when her shoes make somebody walk proudly. | work
+w | Crafting | low | 2 | retiree @ Hot spring | A woman who carves little wooden figures of people she likes. | leisure
+w | Crafting | low | 3 | builder @ Village | A builder who enjoys the work and the strong people around her. | work
+w | Crafting | high | 1 | stonemason @ Workshop | A master stonemason who makes the most handsome statues in the land. | work
+w | Crafting | high | 2 | retiree @ Hot spring | A famous craftswoman who has slapped-red cheeks and no regrets. | celebrate
+w | Crafting | high | 3 | tunnel builder @ Mining town | A great tunnel builder who finds that in the dark she can concentrate. | work
+w | Tailoring | low | 1 | tailor @ Shop | A tailor who loves dressing people, and blushes at every fitting. | work
+w | Tailoring | low | 2 | flag and sail maker @ Harbour | A sail maker who picked the harbour because of the sailors. | work
+w | Tailoring | low | 3 | retiree @ Hot spring | A former seamstress who knits and looks up whenever somebody walks by. | leisure
+w | Tailoring | high | 1 | tailor @ Shop | A famous tailor who can guess anyone’s size with one look. | work
+w | Tailoring | high | 2 | costume maker @ Theatre | A great costume maker who is a big admirer of her actors. | work
+w | Tailoring | high | 3 | flag and sail maker @ Harbour | A master sail maker whose sails are famous and whose compliments are awful. | talk
+w | Artistry | low | 1 | sculptor @ Art studio | A sculptor who is slow because she looks at her models too long. | idle
+w | Artistry | low | 2 | painter @ Art studio | A painter who earns a simple living with portraits of handsome people. | work
+w | Artistry | low | 3 | tattooist @ Art studio | A tattooist who is excited about each new customer but has a steady hand. | work
+w | Artistry | high | 1 | sculptor @ Art studio | A great sculptor who is thankful that her weakness became her work. | work
+w | Artistry | high | 2 | tattooist @ Art studio | A famous tattooist who has strong warriors coming to her from everywhere. | work
+w | Artistry | high | 3 | painter @ Art studio | A famous painter who asks before she looks, and most people say yes. | talk

@@ -1,0 +1,252 @@
+m | Melee | low | 1 | gatekeeper @ Castle | A romantic man who hopes his future wife will come through the gate. | idle
+m | Melee | low | 2 | caravan guard @ Caravan | A dreamy guard who looks for a wife in every town on the road. | walk
+m | Melee | low | 3 | weaponsmith @ Workshop | An eager man who makes simple swords and saves up for his wedding. | leisure
+m | Melee | high | 1 | royal champion @ Castle | A famous champion who fights for the kingdom but dreams of a quiet marriage. | attack
+m | Melee | high | 2 | weaponsmith @ Workshop | A great weaponsmith who wants his swords to bring people home to their loved ones. | attack
+m | Melee | high | 3 | monster hunter @ Village | A great hunter who is careful now because he has a wife at home. | attack
+m | Ranged | low | 1 | bowyer @ Workshop | A dreamy man who makes good bows and thinks about love while he works. | work
+m | Ranged | low | 2 | gatekeeper @ Castle | A friendly gatekeeper who falls in love with visitors far too quickly. | talk
+m | Ranged | low | 3 | forest warden @ Cabin in the woods | A romantic man who keeps a cabin ready for two and is a little lonely. | walk
+m | Ranged | high | 1 | royal champion @ Castle | A celebrated archer who has many admirers and takes every one of them seriously. | celebrate
+m | Ranged | high | 2 | bowyer @ Workshop | A master bowyer who has learned patience from slow work. | work
+m | Ranged | high | 3 | monster hunter @ Village | A famous hunter who keeps a village safe and wants to settle there. | attack
+m | Magic | low | 1 | enchanter @ Workshop | A romantic man who puts small charms on rings for couples. | work
+m | Magic | low | 2 | village wizard @ Village | A helpful wizard who wants to be a good husband and a good neighbour. | walk
+m | Magic | low | 3 | fortune teller @ Market | A fortune teller who sees a wedding in everybody’s future. | talk
+m | Magic | high | 1 | flying carpet weaver @ Shop | A master weaver whose flying carpets are loved by newlyweds. | work
+m | Magic | high | 2 | curse breaker @ Town house | A great curse breaker who cares most about freeing people to love again. | work
+m | Magic | high | 3 | court wizard @ Castle | A powerful wizard who gives the court too much advice about marriage. | talk
+m | Spirit | low | 1 | priest @ Temple | A cheerful priest who loves holding weddings more than anything else. | celebrate
+m | Spirit | low | 2 | fortune teller @ Market | A man who believes in signs and enjoys reading them for others. | work
+m | Spirit | low | 3 | shaman @ Nomad camp | A warm man who has found the big family he wanted among the nomads. | rest
+m | Spirit | high | 1 | high priest @ Temple | A beloved high priest whose blessing every couple in the land wants. | work
+m | Spirit | high | 2 | tea master @ Terraced hill | An eager man who has become calm through making tea. | idle
+m | Spirit | high | 3 | shaman @ Nomad camp | A famous shaman who reads the signs for his people and is trusted. | work
+m | Leadership | low | 1 | village elder @ Village | A young elder who treats the whole village as his family. | talk
+m | Leadership | low | 2 | farm overseer @ Farm | An overseer who runs a farm well and wants one of his own someday. | work
+m | Leadership | low | 3 | theatre owner @ Theatre | A romantic man who only puts on plays that end in a wedding. | celebrate
+m | Leadership | high | 1 | village elder @ Village | A widely respected elder who is always planning for the village’s future. | work
+m | Leadership | high | 2 | feast master @ Manor | A famous feast master who gives other people the weddings he dreams of. | work
+m | Leadership | high | 3 | lord @ Manor | A kind lord with a big house and nobody yet to share it with. | idle
+m | Negotiation | low | 1 | matchmaker @ Town house | A matchmaker who means well but wants couples to marry too soon. | work
+m | Negotiation | low | 2 | flower seller @ Garden cottage | A romantic man who likes helping shy people choose flowers. | talk
+m | Negotiation | low | 3 | innkeeper @ Tavern | A happily married man who runs a small inn with his wife. | leisure
+m | Negotiation | high | 1 | matchmaker @ Town house | The best matchmaker in the land, who is still looking for his own wife. | talk
+m | Negotiation | high | 2 | dressmaker to the rich @ Town house | A man who sells the finest wedding dresses and loves every wedding. | celebrate
+m | Negotiation | high | 3 | innkeeper @ Tavern | A famous innkeeper who makes every guest feel like part of the family. | work
+m | Intimidation | low | 1 | toll collector @ Post station | A toll collector whose sudden proposals make travellers pay and hurry on. | talk
+m | Intimidation | low | 2 | gatekeeper @ Castle | A gentle romantic who has to act stern at the gate. | angry
+m | Intimidation | low | 3 | ringmaster @ Circus | An excited ringmaster who loves the show and is devoted to his troupe. | celebrate
+m | Intimidation | high | 1 | ship’s captain @ Ship | A feared captain who misses his wife whenever he is at sea. | idle
+m | Intimidation | high | 2 | ringmaster @ Circus | A famous ringmaster with a mighty voice who loves the applause. | work
+m | Intimidation | high | 3 | beast tamer @ Beast yard | An eager man who has learned from wild beasts not to rush. | work
+m | Roguery | low | 1 | fortune teller @ Market | A fortune teller who makes things up but honestly wants people to find love. | work
+m | Roguery | low | 2 | pawnbroker @ Shop | A soft-hearted pawnbroker who hates it when people sell their wedding rings. | idle
+m | Roguery | low | 3 | gem hunter @ Mining town | A hopeful man who is looking for a stone for his future wife’s ring. | walk
+m | Roguery | high | 1 | gem hunter @ Mining town | A famous gem hunter who is rich now but still wants to be loved. | idle
+m | Roguery | high | 2 | stage magician @ Theatre | A great magician who enjoys performing with his wife beside him. | celebrate
+m | Roguery | high | 3 | retiree @ Garden cottage | A master thief who has given up stealing to be an honest husband. | rest
+m | Lore | low | 1 | letter writer @ Market | A romantic man who writes love letters for people who cannot find the words. | work
+m | Lore | low | 2 | novelist @ Garden cottage | A novelist who writes simple love stories and enjoys the quiet life. | work
+m | Lore | low | 3 | town clerk @ Town hall | A clerk who finds the work dull except when he registers a marriage. | rest
+m | Lore | high | 1 | novelist @ Garden cottage | A famous romance writer who finds real love slower than in his books. | leisure
+m | Lore | high | 2 | star watcher @ Wizard’s tower | A great star watcher who looks for signs of love in the sky. | work
+m | Lore | high | 3 | lawyer @ Town hall | A top lawyer who is the best at marriage contracts and hates divorces. | talk
+m | Doctor | low | 1 | village healer @ Village | A caring healer who holds his patients’ hands and often falls in love. | work
+m | Doctor | low | 2 | nurse @ House of healing | A devoted nurse who is good at looking after people every day. | work
+m | Doctor | low | 3 | animal doctor @ Farm | A gentle man who treats farm animals and has married into a farming family. | walk
+m | Doctor | high | 1 | village healer @ Village | A great healer who chose a small village because he wants a home. | idle
+m | Doctor | high | 2 | doctor @ House of healing | A famous doctor who fights hard to send people back to those they love. | work
+m | Doctor | high | 3 | herbalist @ Garden cottage | A renowned herbalist who lives quietly with a wife who is never in a hurry. | rest
+m | Alchemy | low | 1 | perfume maker @ Shop | A romantic man who makes sweet perfumes and tells buyers they will find love. | talk
+m | Alchemy | low | 2 | candle maker @ Temple | A dreamy man who makes the candles for the temple weddings. | work
+m | Alchemy | low | 3 | firework maker @ Laboratory | An excitable man who makes fireworks for village weddings. | celebrate
+m | Alchemy | high | 1 | perfume maker @ Shop | A famous perfume maker whose scents people wear when they fall in love. | work
+m | Alchemy | high | 2 | winemaker @ Terraced hill | A great winemaker who has learned that good things take years. | idle
+m | Alchemy | high | 3 | firework maker @ Laboratory | A master firework maker who works for royal weddings and enjoys every one. | work
+m | Athletics | low | 1 | bell ringer @ Temple | A happy bell ringer who rings loudest when somebody gets married. | work
+m | Athletics | low | 2 | builder @ Village | A strong man who is building a house for the family he hopes for. | work
+m | Athletics | low | 3 | miller @ Farm | A hard-working miller who wants to be a husband people can rely on. | rest
+m | Athletics | high | 1 | mountain rescuer @ Mountain hut | A brave rescuer who cannot bear anybody losing the person they love. | walk
+m | Athletics | high | 2 | dancer @ Theatre | A famous dancer who puts all his romantic feelings into the dance. | work
+m | Athletics | high | 3 | surfer @ Fishing village | A great surfer who is happy by the sea and thinks less about marriage. | celebrate
+m | Survival | low | 1 | ferryman @ Village | A dreamy ferryman who gets to know his passengers a little too fast. | talk
+m | Survival | low | 2 | gem hunter @ Mining town | An optimistic man who finds few gems but believes luck is coming. | rest
+m | Survival | low | 3 | truffle hunter @ Village | A simple truffle hunter who likes bringing good food home to his wife. | walk
+m | Survival | high | 1 | gem hunter @ Mining town | A top gem hunter who goes to dangerous places and always promises to return. | work
+m | Survival | high | 2 | mountain guide @ Mountain hut | A famous guide who likes taking couples up to see the view. | walk
+m | Survival | high | 3 | retiree @ Garden cottage | A tough traveller who finally stays home and enjoys doing the housework. | leisure
+m | Nature | low | 1 | farmer @ Farm | A married farmer who loves the plain daily life with his wife. | work
+m | Nature | low | 2 | flower seller @ Market | A flower seller who gives away too many flowers to people he likes. | celebrate
+m | Nature | low | 3 | gardener @ Garden cottage | A romantic man who grows the garden he wants to be married in. | work
+m | Nature | high | 1 | rare flower breeder @ Garden cottage | A famous breeder who names his new flowers after people he has loved. | idle
+m | Nature | high | 2 | winemaker @ Terraced hill | A respected winemaker whose vineyard is a favourite place for weddings. | talk
+m | Nature | high | 3 | herbalist @ Garden cottage | A great herbalist who came to love plants while waiting for a wife. | work
+m | Animal Handling | low | 1 | pigeon keeper @ Town house | A romantic man who is proud that his pigeons carry love letters. | work
+m | Animal Handling | low | 2 | goose keeper @ Farm | A goose keeper who admires how geese stay with one partner. | idle
+m | Animal Handling | low | 3 | coach driver @ Post station | A cheerful driver who likes driving newlyweds best of all. | talk
+m | Animal Handling | high | 1 | horse breeder @ Ranch | A famous horse breeder who is good at planning families of horses. | work
+m | Animal Handling | high | 2 | riding teacher @ Ranch | A great teacher who is patient with riders but not with love. | talk
+m | Animal Handling | high | 3 | animal doctor @ Village | A famous animal doctor who is moved by how much people love their animals. | work
+m | Cooking | low | 1 | baker @ Bakery | A baker who rises early and enjoys working beside his wife. | work
+m | Cooking | low | 2 | sweet maker @ Bakery | A romantic man who makes sweets for people to give their sweethearts. | work
+m | Cooking | low | 3 | innkeeper @ Tavern | An innkeeper who cooks for guests as if they were already family. | work
+m | Cooking | high | 1 | cake maker @ Bakery | The most famous wedding cake maker, who loves being part of each wedding. | celebrate
+m | Cooking | high | 2 | baker @ Bakery | A master baker who works hard and wants somebody to share breakfast with. | rest
+m | Cooking | high | 3 | innkeeper @ Tavern | A well-known innkeeper whose cooking brings many couples together. | work
+m | Mining | low | 1 | builder @ Village | A steady builder who likes making homes for young couples. | walk
+m | Mining | low | 2 | gem hunter @ Mining town | A man who digs for gems and imagines the rings they will become. | work
+m | Mining | low | 3 | gold digger @ Mining town | An eager man who digs for enough gold to start a family. | work
+m | Mining | high | 1 | gem cutter @ Shop | A master gem cutter who loves meeting the couples who buy his stones. | talk
+m | Mining | high | 2 | stonemason @ Workshop | A great stonemason who wants his houses and marriages to last forever. | leisure
+m | Mining | high | 3 | tunnel builder @ Town house | A famous tunnel builder who is glad to come home to his wife. | rest
+m | Smithing | low | 1 | goldsmith @ Workshop | A goldsmith who makes plain wedding rings and is happy doing it. | work
+m | Smithing | low | 2 | blacksmith @ Village | A village blacksmith who wants to be a good provider for his new wife. | work
+m | Smithing | low | 3 | kettle maker @ Workshop | A homely man who makes good kettles for newly married couples. | talk
+m | Smithing | high | 1 | goldsmith @ Workshop | A world-famous ring maker who still has no ring of his own. | idle
+m | Smithing | high | 2 | bell founder @ Workshop | A master bell founder who is proud when his bells ring for weddings. | work
+m | Smithing | high | 3 | gem cutter @ Shop | A great gem cutter who has to work slowly and finds it hard. | leisure
+m | Crafting | low | 1 | carpenter @ Village | A carpenter who makes furniture for couples setting up their first home. | work
+m | Crafting | low | 2 | toymaker @ Workshop | A toymaker who loves his work because he wants a family so much. | work
+m | Crafting | low | 3 | builder @ Village | A builder who gives people more rooms than they asked for. | talk
+m | Crafting | high | 1 | carpenter @ Village | A master carpenter who lives simply with his wife in a house he built. | rest
+m | Crafting | high | 2 | toymaker @ Shop | A famous toymaker who is glad to be part of so many families. | celebrate
+m | Crafting | high | 3 | architect @ Town house | A great architect who is good at planning homes for other people’s futures. | work
+m | Tailoring | low | 1 | tailor @ Shop | A tailor who likes making wedding suits for nervous grooms. | work
+m | Tailoring | low | 2 | weaver @ Village | A dreamy weaver who makes blankets for a home he does not have yet. | work
+m | Tailoring | low | 3 | housekeeper @ Manor | A man who loves housework and keeps a manor in good order. | walk
+m | Tailoring | high | 1 | dressmaker to the rich @ Shop | A celebrated maker of wedding dresses who gets happily carried away. | work
+m | Tailoring | high | 2 | tailor @ Shop | A famous tailor who falls for his customers and has learned to wait. | idle
+m | Tailoring | high | 3 | weaver @ Village | A master weaver who works at home and enjoys his peaceful marriage. | leisure
+m | Artistry | low | 1 | goldsmith @ Workshop | A romantic goldsmith who makes small presents for lovers. | idle
+m | Artistry | low | 2 | poet @ Garden cottage | A poet who writes about love all day and earns just enough. | leisure
+m | Artistry | low | 3 | singer @ Theatre | A singer of love songs who means every word he sings. | talk
+m | Artistry | high | 1 | goldsmith @ Workshop | A master goldsmith who listens to each couple’s story before making their rings. | talk
+m | Artistry | high | 2 | cake maker @ Bakery | A great cake maker whose wedding cakes are too beautiful to cut. | celebrate
+m | Artistry | high | 3 | poet @ Art studio | A famous love poet whom many admire but few dare to marry. | idle
+w | Melee | low | 1 | gatekeeper @ Castle | A friendly gatekeeper who takes every polite visitor for her future husband. | talk
+w | Melee | low | 2 | caravan guard @ Caravan | A loyal guard who married a trader and travels with him. | walk
+w | Melee | low | 3 | retiree @ Town house | A fighter who has put down her sword and enjoys being a wife. | rest
+w | Melee | high | 1 | royal champion @ Arena | A famous champion who wants a husband more than another victory. | celebrate
+w | Melee | high | 2 | sword teacher @ Fighting school | A great sword teacher who wants all her students to come home alive. | work
+w | Melee | high | 3 | captain of the guard @ Castle | A capable captain who worries about her guards’ love lives. | talk
+w | Ranged | low | 1 | gatekeeper @ Castle | A dreamy woman who has plenty of time on the gate to plan her wedding. | idle
+w | Ranged | low | 2 | beacon keeper @ Harbour | A romantic woman who keeps the light burning so that sailors come home. | idle
+w | Ranged | low | 3 | bowyer @ Workshop | A bowyer who shares her small workshop with the husband she wanted. | work
+w | Ranged | high | 1 | bowyer @ Workshop | A master bowyer who puts the devotion of a wife into her bows. | work
+w | Ranged | high | 2 | royal champion @ Castle | A celebrated archer who proposes to people too quickly, even at court. | attack
+w | Ranged | high | 3 | retiree @ Garden cottage | A famous archer who has a quiet home and is content at last. | leisure
+w | Magic | low | 1 | flying carpet weaver @ Shop | A romantic woman who makes small flying carpets that seat two. | work
+w | Magic | low | 2 | fortune teller @ Market | A fortune teller who gets more excited about love than her customers do. | celebrate
+w | Magic | low | 3 | witch @ Swamp hut | A hopeful witch who finds it hard to meet a husband in a swamp. | idle
+w | Magic | high | 1 | witch @ Swamp hut | A powerful witch who refuses to make love potions because love must be real. | angry
+w | Magic | high | 2 | flying carpet weaver @ Shop | A famous carpet weaver who dreams of flying away on her own honeymoon. | work
+w | Magic | high | 3 | curse breaker @ Town house | A great curse breaker who works happily together with her husband. | work
+w | Spirit | low | 1 | priest @ Temple | A sweet priest who always cries at the weddings she holds. | work
+w | Spirit | low | 2 | fortune teller @ Market | A woman who sees good signs everywhere and gives people hope. | work
+w | Spirit | low | 3 | curse breaker @ Town house | A kind woman who helps people who think they are cursed in love. | talk
+w | Spirit | high | 1 | high priest @ Temple | A great high priest who teaches that marriage is the holiest thing. | talk
+w | Spirit | high | 2 | tea master @ Terraced hill | A famous tea master who is good at making two strangers feel close. | work
+w | Spirit | high | 3 | curse breaker @ Town house | A renowned curse breaker who learned that not everything is a sign. | idle
+w | Leadership | low | 1 | village elder @ Village | A young elder who is always asking the villagers when they will marry. | talk
+w | Leadership | low | 2 | farm overseer @ Farm | An overseer who looks after her workers like a big family. | work
+w | Leadership | low | 3 | harbour master @ Harbour | A harbour master who is happiest when ships bring husbands and wives home. | celebrate
+w | Leadership | high | 1 | mayor @ Town hall | A popular mayor who loves her town and plans far ahead for it. | work
+w | Leadership | high | 2 | feast master @ Manor | A famous wedding planner who has been planning weddings all her life. | work
+w | Leadership | high | 3 | abbot @ Temple | A respected abbot who leads her temple warmly and holds many weddings. | walk
+w | Negotiation | low | 1 | matchmaker @ Town house | A matchmaker who is happy for others and only a little jealous. | work
+w | Negotiation | low | 2 | flower seller @ Market | A flower seller who believes every bouquet she sells will lead to marriage. | work
+w | Negotiation | low | 3 | shopkeeper @ Shop | A shopkeeper who sells household goods and enjoys talking about married life. | talk
+w | Negotiation | high | 1 | matchmaker @ Town house | A famous matchmaker who has finally found a patient husband for herself. | celebrate
+w | Negotiation | high | 2 | dressmaker to the rich @ Town house | A successful dressmaker who persuades rich brides to follow their hearts. | talk
+w | Negotiation | high | 3 | innkeeper @ Tavern | A famous innkeeper who runs the inn while her husband takes things slowly. | work
+w | Intimidation | low | 1 | toll collector @ Post station | A toll collector who is cross with people who travel without their wives. | angry
+w | Intimidation | low | 2 | auctioneer @ Market | A lively auctioneer whose eagerness makes people buy quickly. | work
+w | Intimidation | low | 3 | gatekeeper @ Castle | A gatekeeper who is strict with everybody except couples in love. | work
+w | Intimidation | high | 1 | judge @ Town hall | A stern judge who takes promises, above all marriage promises, very seriously. | angry
+w | Intimidation | high | 2 | ship’s captain @ Ship | A feared captain who likes marrying couples on board her ship. | work
+w | Intimidation | high | 3 | retiree @ Garden cottage | A once frightening woman who is now a very gentle wife. | rest
+w | Roguery | low | 1 | fortune teller @ Market | A fortune teller who tricks people a little but only with good news. | work
+w | Roguery | low | 2 | pawnbroker @ Shop | A pawnbroker who keeps old wedding rings because she cannot bear to sell them. | idle
+w | Roguery | low | 3 | gem hunter @ Cave home | A woman who hunts gems from a cave and makes it a cosy home. | leisure
+w | Roguery | high | 1 | gem hunter @ Mining town | A famous gem hunter who runs her business with the partner she married. | talk
+w | Roguery | high | 2 | retiree @ Village | A former master thief who only wants to be an ordinary village wife. | walk
+w | Roguery | high | 3 | detective @ Town house | A great detective who is best at finding lost sweethearts. | walk
+w | Lore | low | 1 | town clerk @ Town hall | A cheerful clerk who loves filling in the marriage papers. | work
+w | Lore | low | 2 | novelist @ Garden cottage | A dreamy novelist whose characters always marry in the first chapter. | work
+w | Lore | low | 3 | letter writer @ Market | A letter writer who makes every letter sound like a proposal. | talk
+w | Lore | high | 1 | novelist @ Garden cottage | A famous romance writer who is as happy in marriage as her heroines. | work
+w | Lore | high | 2 | star watcher @ Wizard’s tower | A great star watcher who is asked to choose lucky wedding days. | idle
+w | Lore | high | 3 | antique dealer @ Shop | A leading antique dealer who loves old things from long marriages. | leisure
+w | Doctor | low | 1 | nurse @ House of healing | A kind nurse who must learn that a held hand is not a proposal. | work
+w | Doctor | low | 2 | village healer @ Village | A village healer who fusses over everybody as a loving wife would. | walk
+w | Doctor | low | 3 | herbalist @ Garden cottage | A calm herbalist who shares a small cottage and a simple life with her husband. | leisure
+w | Doctor | high | 1 | nurse @ House of healing | A famous nurse who never gives up on a patient. | work
+w | Doctor | high | 2 | village healer @ Village | A great healer who is loved by a whole village and feels less lonely. | celebrate
+w | Doctor | high | 3 | animal doctor @ Farm | A top animal doctor who married a quiet farmer and is very happy. | work
+w | Alchemy | low | 1 | perfume maker @ Shop | A perfume maker who tries every new scent in the hope of romance. | leisure
+w | Alchemy | low | 2 | candle maker @ Temple | A gentle woman who makes temple candles and prays for a good husband. | work
+w | Alchemy | low | 3 | potion maker @ Laboratory | An impatient potion maker who has to learn to let things brew. | work
+w | Alchemy | high | 1 | perfume maker @ Shop | A famous perfume maker who creates a special scent for each bride. | work
+w | Alchemy | high | 2 | potion maker @ Laboratory | A master potion maker who does her best work to keep loved ones alive. | work
+w | Alchemy | high | 3 | herbalist @ Garden cottage | A renowned herbalist who gives advice about marriage along with her remedies. | talk
+w | Athletics | low | 1 | bell ringer @ Temple | A bell ringer who watches other people’s weddings and dreams of her own. | rest
+w | Athletics | low | 2 | pearl diver @ Fishing village | A pearl diver who is saving her best pearls for her wedding dress. | work
+w | Athletics | low | 3 | miller @ Farm | A strong miller who runs the mill together with her easygoing husband. | walk
+w | Athletics | high | 1 | dancer @ Theatre | A famous dancer who feels a little in love with every partner. | work
+w | Athletics | high | 2 | surfer @ Fishing village | A great surfer who fell in love with a slow-going fisherman. | celebrate
+w | Athletics | high | 3 | masseur @ Hot spring | A famous masseur who likes taking care of tired couples. | talk
+w | Survival | low | 1 | lighthouse keeper @ Harbour | A lonely lighthouse keeper who believes the right man will come by sea. | idle
+w | Survival | low | 2 | fisher @ Farm | An eager woman who is slowly learning patience from fishing. | rest
+w | Survival | low | 3 | gem hunter @ Mining town | A cheerful gem hunter who takes every small find for a sign of love. | celebrate
+w | Survival | high | 1 | retiree @ Garden cottage | A great adventurer who has settled down and loves cooking for two. | leisure
+w | Survival | high | 2 | gem hunter @ Mining town | A famous gem hunter who goes on every trip with her husband. | walk
+w | Survival | high | 3 | griffin keeper @ Beast yard | A great griffin keeper who gives her griffins all the devotion she has. | work
+w | Nature | low | 1 | flower seller @ Garden cottage | A woman who grows and sells flowers for weddings and loves it. | work
+w | Nature | low | 2 | farmer @ Farm | A hard-working farmer who hopes to find a husband who likes the country. | work
+w | Nature | low | 3 | beekeeper @ Garden cottage | A sweet-natured beekeeper who enjoys a quiet life with her bees. | walk
+w | Nature | high | 1 | rare flower breeder @ Garden cottage | A famous flower breeder who wants to grow the perfect bridal flower. | work
+w | Nature | high | 2 | winemaker @ Temple | A respected winemaker who makes the wine that couples drink at the temple. | idle
+w | Nature | high | 3 | herbalist @ Garden cottage | A great herbalist who is content with her garden and still hopes for love. | rest
+w | Animal Handling | low | 1 | pigeon keeper @ Town house | A pigeon keeper who waits eagerly for every letter that comes back. | idle
+w | Animal Handling | low | 2 | goose keeper @ Farm | A goose keeper who talks to her geese about her wedding plans. | talk
+w | Animal Handling | low | 3 | beekeeper @ Garden cottage | A busy beekeeper who loves keeping house and bees with her husband. | work
+w | Animal Handling | high | 1 | horse breeder @ Ranch | A leading horse breeder who is just as eager to match people. | talk
+w | Animal Handling | high | 2 | animal doctor @ Farm | A famous animal doctor who is tender with both animals and their owners. | work
+w | Animal Handling | high | 3 | dog trainer @ Village | A great dog trainer who loves how faithful dogs are. | work
+w | Cooking | low | 1 | sweet maker @ Bakery | A romantic woman who makes sweets for engagements and weddings. | work
+w | Cooking | low | 2 | housekeeper @ Manor | A housekeeper who treats running a manor as practice for her own home. | walk
+w | Cooking | low | 3 | innkeeper @ Tavern | A warm innkeeper who hopes one of her guests will stay for good. | work
+w | Cooking | high | 1 | cake maker @ Bakery | A famous cake maker who finally baked the cake for her own wedding. | celebrate
+w | Cooking | high | 2 | sweet maker @ Shop | A master sweet maker whose sweets people buy when they want to propose. | work
+w | Cooking | high | 3 | feast master @ Manor | A great feast master who cares about every detail of a wedding meal. | work
+w | Mining | low | 1 | gem hunter @ Mining town | A gem hunter who works hard and finds the miners shy of her proposals. | talk
+w | Mining | low | 2 | builder @ Village | A builder who is making a home with her husband, bit by bit. | work
+w | Mining | low | 3 | sculptor @ Art studio | A dreamy sculptor who makes statues of happy couples. | leisure
+w | Mining | high | 1 | gem cutter @ Shop | A famous gem cutter who cuts stones for engagement rings and loves her work. | celebrate
+w | Mining | high | 2 | gem hunter @ Mining town | A top gem hunter who has every jewel she wants but no proposal. | rest
+w | Mining | high | 3 | tunnel builder @ Town house | A great tunnel builder who is proud to bring distant sweethearts closer. | idle
+w | Smithing | low | 1 | goldsmith @ Workshop | A goldsmith who made her own wedding ring long before she needed it. | work
+w | Smithing | low | 2 | kettle maker @ Workshop | A practical woman who makes kettles and thinks of the homes they go to. | work
+w | Smithing | low | 3 | nail and horseshoe maker @ Village | A cheerful smith who makes horseshoes and believes they bring luck in love. | work
+w | Smithing | high | 1 | goldsmith @ Workshop | A great goldsmith whose rings are said to bring happy marriages. | work
+w | Smithing | high | 2 | bell founder @ Workshop | A famous bell founder who wants every village to have a wedding bell. | work
+w | Smithing | high | 3 | gem cutter @ Shop | A master gem cutter who helps nervous people choose the right stone. | talk
+w | Crafting | low | 1 | candle maker @ Temple | A candle maker who enjoys making the temple look lovely for weddings. | work
+w | Crafting | low | 2 | toymaker @ Shop | A toymaker who hopes to have a family but is happy with her shop. | work
+w | Crafting | low | 3 | potter @ Village | A potter who makes her cups and plates in pairs. | work
+w | Crafting | high | 1 | toymaker @ Shop | A famous toymaker who runs the shop with her calm husband. | leisure
+w | Crafting | high | 2 | architect @ Town house | A great architect who designs family homes and always thinks of the future. | work
+w | Crafting | high | 3 | instrument maker @ Workshop | A master instrument maker who loves hearing her instruments at weddings. | work
+w | Tailoring | low | 1 | tailor @ Shop | A tailor who does ordinary mending but likes wedding clothes best. | work
+w | Tailoring | low | 2 | maid @ Manor | An eager maid who falls in love with somebody new every week. | idle
+w | Tailoring | low | 3 | weaver @ Village | A village weaver who makes good linen and has a happy marriage. | work
+w | Tailoring | high | 1 | dressmaker to the rich @ Shop | A famous dressmaker who gives every bride the dress she dreams of. | work
+w | Tailoring | high | 2 | hat maker @ Shop | A celebrated hat maker who loves making veils and hats for weddings. | work
+w | Tailoring | high | 3 | weaver @ Village | A master weaver who has grown patient through her long, slow work. | rest
+w | Artistry | low | 1 | goldsmith @ Workshop | A goldsmith who gets too excited when a couple comes in for rings. | celebrate
+w | Artistry | low | 2 | novelist @ Garden cottage | A novelist who writes about the marriage she would like to have. | leisure
+w | Artistry | low | 3 | dancer @ Theatre | A dancer who loves playing the bride on stage. | celebrate
+w | Artistry | high | 1 | cake maker @ Bakery | A great cake maker who puts her love of weddings into each cake. | idle
+w | Artistry | high | 2 | goldsmith @ Workshop | A famous goldsmith who is now married and still loves making wedding rings. | talk
+w | Artistry | high | 3 | novelist @ Garden cottage | A famous novelist who has learned to let her love stories take their time. | rest

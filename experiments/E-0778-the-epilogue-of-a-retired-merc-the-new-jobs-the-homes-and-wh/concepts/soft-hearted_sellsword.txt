@@ -1,0 +1,252 @@
+m | Melee | low | 1 | monster hunter @ Village | A gruff man who hunts monsters for poor villages and rarely gets paid. | attack
+m | Melee | low | 2 | masked avenger @ Town house | A man who likes the mask because nobody can thank him. | idle
+m | Melee | low | 3 | caravan guard @ Caravan | A businesslike man who is happy with steady guard work and honest pay. | walk
+m | Melee | high | 1 | monster hunter @ Village | A famous monster hunter who names a high price and then waives it. | talk
+m | Melee | high | 2 | masked avenger @ Town house | A great fighter who protects the poor and tells nobody about it. | attack
+m | Melee | high | 3 | weaponsmith @ Workshop | A master of weapons who likes making them more than using them. | idle
+m | Ranged | low | 1 | monster hunter @ Village | A good shot who keeps the monsters away from the village children. | attack
+m | Ranged | low | 2 | caravan guard @ Caravan | A gruff guard who also looks after travellers who cannot pay. | walk
+m | Ranged | low | 3 | bowyer @ Workshop | A gruff man who makes good, plain bows and enjoys the quiet. | work
+m | Ranged | high | 1 | monster hunter @ Village | A famous hunter who takes the jobs that nobody else will do for the pay. | attack
+m | Ranged | high | 2 | bowyer @ Workshop | A famous bow maker who charges the rich a lot and the poor very little. | work
+m | Ranged | high | 3 | archery teacher @ Fighting school | A strict archery teacher who cares a lot about his students. | angry
+m | Magic | low | 1 | curse breaker @ Town house | A man who breaks curses for a fee and often forgets the fee. | work
+m | Magic | low | 2 | village wizard @ Village | A grumpy village wizard who helps everybody who knocks. | talk
+m | Magic | low | 3 | furnace mage @ Workshop | A practical man who likes warm, simple work with his fire magic. | work
+m | Magic | high | 1 | curse breaker @ Town house | A great curse breaker who cannot turn away anybody who is suffering. | work
+m | Magic | high | 2 | furnace mage @ Workshop | A master of fire who earns well and gives most of it away. | work
+m | Magic | high | 3 | enchanter @ Workshop | A famous enchanter who is proud of his work but hates being praised. | angry
+m | Spirit | low | 1 | curse breaker @ Town house | A gruff man who is gentle with frightened people who have been cursed. | talk
+m | Spirit | low | 2 | exorcist @ Graveyard | A man who drives out ghosts so that poor families can sleep. | work
+m | Spirit | low | 3 | bell ringer @ Temple | A tired fighter who enjoys a simple job with few people around. | rest
+m | Spirit | high | 1 | exorcist @ Graveyard | A famous exorcist who feels sorry for the ghosts too. | work
+m | Spirit | high | 2 | curse breaker @ Town house | A great curse breaker who makes rich clients pay for the poor ones. | talk
+m | Spirit | high | 3 | ghost keeper @ Graveyard | A man who says ghosts are only work, but takes good care of them. | idle
+m | Leadership | low | 1 | caravan leader @ Caravan | A gruff leader who never leaves a slow traveller behind. | walk
+m | Leadership | low | 2 | sheriff @ Town hall | A stern sheriff who is too kind to fine poor people. | angry
+m | Leadership | low | 3 | dock foreman @ Harbour | A loud foreman who makes sure his workers are paid fairly. | work
+m | Leadership | high | 1 | bandit chief @ Bandit hideout | A bandit chief who robs the rich and never touches the poor. | work
+m | Leadership | high | 2 | village elder @ Village | A respected elder who acts annoyed when people ask for help, and always helps. | talk
+m | Leadership | high | 3 | guild master @ Town hall | A powerful guild master who gets good prices for small craftsmen. | work
+m | Negotiation | low | 1 | pawnbroker @ Shop | A pawnbroker who pays too much and earns very little. | idle
+m | Negotiation | low | 2 | landlord @ Town house | A gruff landlord who cannot throw out a family that is late with the rent. | angry
+m | Negotiation | low | 3 | toll collector @ Post station | A toll collector who lets poor travellers through for free. | talk
+m | Negotiation | high | 1 | tax collector @ Town hall | A feared tax collector who is hard on the rich and easy on the poor. | work
+m | Negotiation | high | 2 | lawyer @ Town hall | A famous lawyer who takes on people who cannot afford him. | work
+m | Negotiation | high | 3 | banker @ Town hall | A serious banker who likes numbers and lends to people others refuse. | work
+m | Intimidation | low | 1 | debt collector @ Tavern | A frightening debt collector who ends up paying some of the debts himself. | idle
+m | Intimidation | low | 2 | toll collector @ Post station | A stern man whose voice keeps the troublemakers off the road. | angry
+m | Intimidation | low | 3 | masked avenger @ Town house | A man who scares bullies away from people who cannot defend themselves. | work
+m | Intimidation | high | 1 | debt collector @ Town house | A famous debt collector who only goes after rich people who will not pay. | work
+m | Intimidation | high | 2 | masked avenger @ Town house | An avenger feared by every criminal, who is secretly a very kind man. | idle
+m | Intimidation | high | 3 | bandit chief @ Bandit hideout | A feared bandit chief who does not let his men hurt anybody. | angry
+m | Roguery | low | 1 | pawnbroker @ Shop | A pawnbroker who keeps poor people’s things safe until they can buy them back. | idle
+m | Roguery | low | 2 | masked avenger @ Town house | A man who secretly takes back what was stolen from poor people. | work
+m | Roguery | low | 3 | smuggler @ Harbour | A smuggler who brings in cheap medicine and says it is just business. | work
+m | Roguery | high | 1 | smuggler @ Harbour | A master smuggler who takes people to safety and asks little for it. | talk
+m | Roguery | high | 2 | thief @ Bandit hideout | A great thief who steals from the rich and keeps almost nothing. | work
+m | Roguery | high | 3 | masked avenger @ Town house | A famous masked man who would be embarrassed if people knew who he was. | idle
+m | Lore | low | 1 | lawyer @ Town hall | A plain-spoken lawyer who helps ordinary people with their small troubles. | talk
+m | Lore | low | 2 | detective @ Town house | A gruff detective who looks for missing people and often works for free. | walk
+m | Lore | low | 3 | letter writer @ Market | A businesslike man who writes letters for people and is touched by them. | work
+m | Lore | high | 1 | lawyer @ Town hall | A famous lawyer who knows every law that can protect the poor. | work
+m | Lore | high | 2 | detective @ Town house | A great detective who enjoys hard cases and complains about the pay. | work
+m | Lore | high | 3 | treasure hunter @ Open road | A famous treasure hunter who finds a lot of gold and stays poor. | walk
+m | Doctor | low | 1 | village healer @ Village | A gruff healer who treats the whole village and forgets to send bills. | work
+m | Doctor | low | 2 | doctor @ House of healing | A stern doctor who scolds his patients because he worries about them. | angry
+m | Doctor | low | 3 | animal doctor @ Farm | A gruff man who is gentle with sick animals. | work
+m | Doctor | high | 1 | village healer @ Village | A great healer who could be rich, but stays where he is needed. | work
+m | Doctor | high | 2 | doctor @ House of healing | A famous doctor who works too much because he cannot say no. | rest
+m | Doctor | high | 3 | apothecary @ Shop | A famous apothecary who sells good medicine at a price everybody can pay. | talk
+m | Alchemy | low | 1 | apothecary @ Shop | A shopkeeper who writes down what sick people owe and never collects it. | work
+m | Alchemy | low | 2 | moonshiner @ Cabin in the woods | A man who enjoys making strong drink and living alone in the woods. | leisure
+m | Alchemy | low | 3 | candle maker @ Workshop | A gruff man who makes simple candles and finds the work calming. | work
+m | Alchemy | high | 1 | apothecary @ Shop | A master of medicine who gets cross when his patients thank him. | angry
+m | Alchemy | high | 2 | brewer @ Tavern | A famous brewer who is glad to earn honest money with good beer. | work
+m | Alchemy | high | 3 | potion maker @ Swamp hut | A great potion maker who hides in the swamp, but people still come for help. | work
+m | Athletics | low | 1 | ferryman @ Village | A ferryman who takes people across even when they have no money. | talk
+m | Athletics | low | 2 | builder @ Village | A strong man who likes building homes for people who need them. | walk
+m | Athletics | low | 3 | mountain guide @ Mountain hut | A gruff guide who gets everybody over the mountain safely. | walk
+m | Athletics | high | 1 | mountain rescuer @ Mountain hut | A man who said he did no rescues and now does nothing else. | walk
+m | Athletics | high | 2 | mountain guide @ Mountain hut | A famous guide who is well paid by rich climbers and loves the mountains. | idle
+m | Athletics | high | 3 | strongman @ Circus | A gruff strongman who secretly enjoys making the audience happy. | work
+m | Survival | low | 1 | monster hunter @ Village | A man who tracks monsters and is glad when the village is safe. | walk
+m | Survival | low | 2 | ferryman @ Village | A quiet ferryman who likes the river and does not earn much. | rest
+m | Survival | low | 3 | trapper @ Cabin in the woods | A trapper who gives a lot of his meat to hungry neighbours. | work
+m | Survival | high | 1 | monster hunter @ Village | A great monster hunter who worries about the people more than the reward. | walk
+m | Survival | high | 2 | mountain guide @ Mountain hut | A famous guide who leads poor travellers over the mountains for nothing. | walk
+m | Survival | high | 3 | treasure hunter @ Open road | A treasure hunter who really wants to get rich but keeps giving it away. | idle
+m | Nature | low | 1 | farmer @ Farm | A tired sellsword who is happy to grow food instead of fighting. | work
+m | Nature | low | 2 | herbalist @ Garden cottage | A gruff man who grows healing herbs and gives many of them away. | work
+m | Nature | low | 3 | miller @ Farm | A miller who asks poor farmers for less than he should. | talk
+m | Nature | high | 1 | herbalist @ Swamp hut | A famous herbalist who works hard to find cures for poor people. | work
+m | Nature | high | 2 | royal huntsman @ Cabin in the woods | A royal huntsman who looks away when hungry people hunt in the forest. | idle
+m | Nature | high | 3 | winemaker @ Terraced hill | A master winemaker who bargains hard with rich buyers and enjoys it. | talk
+m | Animal Handling | low | 1 | animal doctor @ Village | A man who heals the villagers’ animals and is too kind to charge properly. | work
+m | Animal Handling | low | 2 | farrier @ Post station | A businesslike farrier who does quick, good work and likes the horses. | work
+m | Animal Handling | low | 3 | horse breeder @ Ranch | A horse breeder who finds it hard to sell his horses. | idle
+m | Animal Handling | high | 1 | animal doctor @ Village | A famous animal doctor who also takes in animals that nobody wants. | work
+m | Animal Handling | high | 2 | horse breeder @ Ranch | A great horse breeder who only sells to people who treat horses well. | talk
+m | Animal Handling | high | 3 | riding teacher @ Ranch | A famous riding teacher who is strict, patient and never lets anybody get hurt. | work
+m | Cooking | low | 1 | innkeeper @ Tavern | A gruff innkeeper who never sends a hungry person away. | talk
+m | Cooking | low | 2 | noodle cook @ Market | A gruff cook who gives poor people bigger portions. | work
+m | Cooking | low | 3 | butcher @ Market | A businesslike butcher who likes a steady trade and regular hours. | work
+m | Cooking | high | 1 | innkeeper @ Tavern | A famous innkeeper who feeds rich guests for money and poor guests for free. | work
+m | Cooking | high | 2 | baker @ Bakery | A master baker who bakes too much on purpose and gives away the rest. | work
+m | Cooking | high | 3 | ship’s cook @ Ship | A great cook who grumbles at the crew and feeds them very well. | angry
+m | Mining | low | 1 | builder @ Village | A man who repairs poor people’s houses and asks almost nothing. | walk
+m | Mining | low | 2 | gold digger @ Mining town | A man who digs for gold and shares it with unlucky miners. | work
+m | Mining | low | 3 | stonemason @ Workshop | A quiet stonemason who enjoys solid work and few words. | work
+m | Mining | high | 1 | mine owner @ Mining town | A rich mine owner who pays his miners more than he has to. | idle
+m | Mining | high | 2 | stonemason @ Workshop | A famous stonemason who is proud of building things that last. | work
+m | Mining | high | 3 | treasure hunter @ Open road | A famous treasure hunter who gives his finds to poor villages in secret. | work
+m | Smithing | low | 1 | blacksmith @ Village | A village smith who mends poor farmers’ tools for free. | work
+m | Smithing | low | 2 | tinker @ Open road | A travelling tinker who likes the road and helps wherever he stops. | walk
+m | Smithing | low | 3 | locksmith @ Shop | A locksmith who wants poor families to have a safe door too. | work
+m | Smithing | high | 1 | blacksmith @ Village | A master smith who could work for kings but prefers a small village. | work
+m | Smithing | high | 2 | gunsmith @ Workshop | A famous gunsmith who is careful about who gets his guns. | idle
+m | Smithing | high | 3 | goldsmith @ Workshop | A famous goldsmith who handles gold all day and has little himself. | work
+m | Crafting | low | 1 | builder @ Village | A gruff builder who likes to see a family under a good roof. | work
+m | Crafting | low | 2 | toymaker @ Shop | A gruff man who loves making toys but would never admit it. | work
+m | Crafting | low | 3 | carpenter @ Village | A carpenter who is happy with plain work and a quiet life. | work
+m | Crafting | high | 1 | carpenter @ Village | A master carpenter who secretly fixes things for his neighbours. | work
+m | Crafting | high | 2 | toymaker @ Shop | A famous toymaker who makes sure poor children get toys too. | idle
+m | Crafting | high | 3 | bowyer @ Workshop | A famous bow maker who has more orders than he can manage. | rest
+m | Tailoring | low | 1 | shoemaker @ Village | A shoemaker who cannot bear to see anybody go barefoot. | work
+m | Tailoring | low | 2 | clothes mender @ Village | A gruff man who is surprised how much he likes sewing. | work
+m | Tailoring | low | 3 | tailor @ Workshop | A tailor who makes warm coats and sells them too cheaply. | talk
+m | Tailoring | high | 1 | tailor @ Workshop | A famous tailor who does not flatter his customers, and they trust him. | talk
+m | Tailoring | high | 2 | flag and sail maker @ Fishing village | A master sail maker who wants every fisherman to come home safely. | work
+m | Tailoring | high | 3 | weaver @ Village | A famous weaver who gives blankets away and denies it. | work
+m | Artistry | low | 1 | tattooist @ Art studio | A gruff tattooist who is very careful not to hurt his customers. | work
+m | Artistry | low | 2 | puppeteer @ Market | A gruff puppeteer who lets children watch without paying. | talk
+m | Artistry | low | 3 | goldsmith @ Workshop | A goldsmith who makes cheap wedding rings for poor couples. | work
+m | Artistry | high | 1 | goldsmith @ Workshop | A famous goldsmith who asks rich customers for very high prices. | talk
+m | Artistry | high | 2 | cake maker @ Bakery | A famous cake maker with a rough manner and a soft heart. | work
+m | Artistry | high | 3 | tattooist @ Art studio | A famous tattooist who loves his art more than the money. | work
+w | Melee | low | 1 | monster hunter @ Village | A tough woman who protects a poor village and calls it a job. | attack
+w | Melee | low | 2 | masked avenger @ Town house | A woman who helps people in secret and denies everything. | idle
+w | Melee | low | 3 | bouncer @ Tavern | A tough bouncer who makes sure drunk guests get home safely. | idle
+w | Melee | high | 1 | masked avenger @ Town house | A great fighter who defends the weak and never takes a reward. | attack
+w | Melee | high | 2 | monster hunter @ Village | A famous monster hunter who earns a lot and never has any money. | rest
+w | Melee | high | 3 | wrestling coach @ Fighting school | A famous coach who is hard in training and proud of her wrestlers. | angry
+w | Ranged | low | 1 | monster hunter @ Village | A good shot who risks her life for people who can pay very little. | attack
+w | Ranged | low | 2 | caravan guard @ Caravan | A gruff guard who likes the road and gets fond of the travellers. | walk
+w | Ranged | low | 3 | night watchman @ Town house | A woman who guards the street at night so that others sleep well. | walk
+w | Ranged | high | 1 | monster hunter @ Village | A famous hunter who comes to any village where children are in danger. | walk
+w | Ranged | high | 2 | gunsmith @ Workshop | A famous gunsmith who likes exact work and clear prices. | work
+w | Ranged | high | 3 | captain of the guard @ Castle | A strict captain who cares about her guards and hides it. | angry
+w | Magic | low | 1 | curse breaker @ Town house | A businesslike curse breaker who charges less when the client is sad. | talk
+w | Magic | low | 2 | witch @ Swamp hut | A gruff witch who acts scary but helps everybody who comes. | work
+w | Magic | low | 3 | enchanter @ Workshop | A woman who enchants simple household things and likes being useful. | work
+w | Magic | high | 1 | curse breaker @ Town house | A great curse breaker who takes the worst cases, whatever they pay. | work
+w | Magic | high | 2 | witch @ Swamp hut | A powerful witch who wants to be left alone but is too kind. | angry
+w | Magic | high | 3 | golem maker @ Laboratory | A famous golem maker who builds golems to do dangerous work for people. | work
+w | Spirit | low | 1 | curse breaker @ Town house | A woman who frees people from curses and leaves before they can thank her. | walk
+w | Spirit | low | 2 | druid @ Sacred grove | A gruff druid who finds peace in the grove after years of fighting. | rest
+w | Spirit | low | 3 | ghost keeper @ Graveyard | A gruff woman who keeps lonely ghosts company. | talk
+w | Spirit | high | 1 | exorcist @ Graveyard | A famous exorcist who frees poor villages from ghosts without charging. | work
+w | Spirit | high | 2 | curse breaker @ Town house | A great curse breaker who is worn out because she helps everybody. | rest
+w | Spirit | high | 3 | pilgrim @ Open road | A famous pilgrim who owns little and helps people along the way. | walk
+w | Leadership | low | 1 | sheriff @ Town hall | A stern sheriff who would rather help people than lock them up. | talk
+w | Leadership | low | 2 | mine foreman @ Mining town | A gruff foreman who puts the safety of her miners first. | work
+w | Leadership | low | 3 | village elder @ Village | A businesslike elder who keeps a small village running well. | work
+w | Leadership | high | 1 | hospital head @ House of healing | A strict hospital head who never lets a poor patient be turned away. | work
+w | Leadership | high | 2 | bandit chief @ Bandit hideout | A bandit chief who takes from the greedy and feeds the hungry. | work
+w | Leadership | high | 3 | mayor @ Town hall | A gruff mayor who does a lot of good and hates being praised. | angry
+w | Negotiation | low | 1 | pawnbroker @ Shop | A pawnbroker who talks tough and then gives people a good price. | work
+w | Negotiation | low | 2 | landlord @ Town house | A landlady who always finds an excuse not to take the rent. | talk
+w | Negotiation | low | 3 | shopkeeper @ Shop | A businesslike woman who likes running her own small shop. | idle
+w | Negotiation | high | 1 | lawyer @ Town hall | A famous lawyer who charges the rich so she can defend the poor. | work
+w | Negotiation | high | 2 | innkeeper @ Tavern | A famous innkeeper who runs a good business despite her soft heart. | talk
+w | Negotiation | high | 3 | banker @ Town hall | A powerful banker who quietly forgives the debts of poor families. | idle
+w | Intimidation | low | 1 | debt collector @ Town house | A tough debt collector who feels sorry for most people she visits. | walk
+w | Intimidation | low | 2 | sheriff @ Town hall | A sheriff who frightens crooks and makes ordinary people feel safe. | work
+w | Intimidation | low | 3 | bouncer @ Tavern | A bouncer who only has to raise her voice to keep the peace. | angry
+w | Intimidation | high | 1 | debt collector @ Tavern | A feared debt collector who gets poor people’s money back from cheats. | work
+w | Intimidation | high | 2 | bandit chief @ Bandit hideout | A feared bandit chief who protects the villages around her. | idle
+w | Intimidation | high | 3 | prison warden @ Prison | A feared prison warden who treats her prisoners fairly. | walk
+w | Roguery | low | 1 | pawnbroker @ Shop | A shrewd pawnbroker who cheats cheaters and is kind to the poor. | talk
+w | Roguery | low | 2 | masked avenger @ Town house | A woman who secretly leaves money for families in trouble. | walk
+w | Roguery | low | 3 | detective @ Town house | A practical detective who likes finding out the truth for people. | work
+w | Roguery | high | 1 | thief @ Bandit hideout | A master thief who says she steals for herself, but never does. | work
+w | Roguery | high | 2 | detective @ Town house | A famous detective who sometimes lets a hungry thief go. | idle
+w | Roguery | high | 3 | smuggler @ Harbour | A famous smuggler who brings food to people who have none. | work
+w | Lore | low | 1 | detective @ Town house | A patient detective who takes small cases from people with little money. | work
+w | Lore | low | 2 | letter writer @ Market | A gruff woman who writes kind letters for people who cannot write. | work
+w | Lore | low | 3 | lawyer @ Town hall | A lawyer who gets angry when poor people are treated unfairly. | angry
+w | Lore | high | 1 | lawyer @ Town hall | A famous lawyer who wins big cases and gives her fees away. | talk
+w | Lore | high | 2 | detective @ Town house | A great detective who cannot rest while somebody is missing. | work
+w | Lore | high | 3 | antique dealer @ Shop | A famous antique dealer who tells people honestly what their old things are worth. | talk
+w | Doctor | low | 1 | village healer @ Village | A gruff healer who visits the sick at any hour. | walk
+w | Doctor | low | 2 | apothecary @ Shop | An apothecary who names a price and then gives the medicine away. | talk
+w | Doctor | low | 3 | animal doctor @ Farm | A tough woman who likes animals because they never thank her. | work
+w | Doctor | high | 1 | doctor @ House of healing | A famous doctor who treats rich and poor people the same. | work
+w | Doctor | high | 2 | village healer @ Village | A great healer who lives simply and is happy among the villagers. | idle
+w | Doctor | high | 3 | mountain rescuer @ Mountain hut | A famous rescuer who goes out in any weather and complains every time. | angry
+w | Alchemy | low | 1 | apothecary @ Shop | A businesslike woman who runs a small, honest medicine shop. | work
+w | Alchemy | low | 2 | witch @ Swamp hut | A grumpy witch whose potions cost almost nothing. | work
+w | Alchemy | low | 3 | potion maker @ Swamp hut | A woman who enjoys brewing potions far away from any fighting. | work
+w | Alchemy | high | 1 | apothecary @ House of healing | A master apothecary who makes sure there is medicine for everybody. | work
+w | Alchemy | high | 2 | witch @ Swamp hut | A famous witch who makes rich people pay well for their potions. | talk
+w | Alchemy | high | 3 | herbalist @ Swamp hut | A famous herbalist who shares her best cures with everybody. | work
+w | Athletics | low | 1 | ferryman @ Village | A strong woman who likes rowing and forgets to ask for the fare. | idle
+w | Athletics | low | 2 | builder @ Village | A strong builder who fixes old people’s roofs and will not take money. | walk
+w | Athletics | low | 3 | miller @ Farm | A hard-working miller who sleeps well after a long, honest day. | rest
+w | Athletics | high | 1 | mountain rescuer @ Mountain hut | A famous rescuer who is secretly happy about every person she saves. | celebrate
+w | Athletics | high | 2 | wrestling coach @ Fighting school | A famous wrestling coach who trains poor students for nothing. | work
+w | Athletics | high | 3 | pearl diver @ Fishing village | A great pearl diver who loves the sea and shares what she earns. | leisure
+w | Survival | low | 1 | monster hunter @ Village | A careful hunter who asks for payment and settles for a warm meal. | walk
+w | Survival | low | 2 | mountain guide @ Mountain hut | A gruff guide who worries about every traveller in her care. | talk
+w | Survival | low | 3 | rat catcher @ Town house | A practical woman who does not mind dirty work if it helps people. | walk
+w | Survival | high | 1 | monster hunter @ Village | A famous monster hunter who stays in a poor village because it needs her. | idle
+w | Survival | high | 2 | ship’s captain @ Ship | A stern captain who never leaves anybody in danger at sea. | idle
+w | Survival | high | 3 | griffin keeper @ Beast yard | A famous griffin keeper who is gruff with people and tender with griffins. | idle
+w | Nature | low | 1 | herbalist @ Swamp hut | A herbalist who picks herbs for the sick and earns just enough. | work
+w | Nature | low | 2 | fruit grower @ Farm | A fruit grower who lets hungry people pick what they need. | idle
+w | Nature | low | 3 | farmer @ Farm | A tough woman who works hard on her farm and likes it. | work
+w | Nature | high | 1 | herbalist @ Swamp hut | A great herbalist who is cross when people wait too long to ask for help. | angry
+w | Nature | high | 2 | royal huntsman @ Cabin in the woods | A royal huntswoman who enjoys the quiet forest and her good pay. | leisure
+w | Nature | high | 3 | rare flower breeder @ Garden cottage | A gruff woman who grows famous flowers and is embarrassed to love them. | work
+w | Animal Handling | low | 1 | animal doctor @ Farm | An animal doctor who helps poor farmers keep their animals healthy. | work
+w | Animal Handling | low | 2 | coach driver @ Post station | A gruff coach driver who gives free rides to tired people. | talk
+w | Animal Handling | low | 3 | farrier @ Ranch | A firm, calm woman whom even nervous horses trust. | work
+w | Animal Handling | high | 1 | animal doctor @ Farm | A famous animal doctor who cares for a farm horse like a king’s horse. | work
+w | Animal Handling | high | 2 | dog trainer @ Village | A famous dog trainer who trains dogs to help people in need. | work
+w | Animal Handling | high | 3 | stable master @ Post station | A strict stable master who does not let anybody overwork the horses. | angry
+w | Cooking | low | 1 | baker @ Bakery | A baker who gives bread away and says it was old. | talk
+w | Cooking | low | 2 | innkeeper @ Tavern | A gruff innkeeper who always has a bed for somebody without money. | idle
+w | Cooking | low | 3 | noodle cook @ Market | A brisk noodle cook who enjoys the busy market. | work
+w | Cooking | high | 1 | baker @ Bakery | A famous baker who feeds the poor of her town every day. | work
+w | Cooking | high | 2 | innkeeper @ Tavern | A famous innkeeper who works hard and is proud of her good food. | work
+w | Cooking | high | 3 | sweet maker @ Shop | A famous sweet maker who cannot say no to a child. | idle
+w | Mining | low | 1 | builder @ Village | A practical builder who is glad to build things instead of fighting. | walk
+w | Mining | low | 2 | treasure hunter @ Open road | A treasure hunter who never keeps her money for long. | walk
+w | Mining | low | 3 | mine foreman @ Mining town | A tough foreman who argues with the owner for better pay for her miners. | angry
+w | Mining | high | 1 | gem cutter @ Shop | A famous gem cutter who likes the calm, careful work. | idle
+w | Mining | high | 2 | mine foreman @ Mining town | A famous foreman who goes in herself when miners are trapped. | work
+w | Mining | high | 3 | tunnel builder @ Town house | A famous tunnel builder who is happy that her tunnels make travel safer. | work
+w | Smithing | low | 1 | blacksmith @ Village | A gruff smith who lets poor customers pay whenever they can. | work
+w | Smithing | low | 2 | tinker @ Market | A tinker who mends old pots for very little money. | work
+w | Smithing | low | 3 | farrier @ Post station | A practical farrier who likes honest work and few questions. | work
+w | Smithing | high | 1 | blacksmith @ Village | A master smith who gives her village the best tools and wants no thanks. | angry
+w | Smithing | high | 2 | weaponsmith @ Workshop | A famous weaponsmith who will not sell to cruel people. | work
+w | Smithing | high | 3 | enchanter @ Workshop | A famous enchanter who makes armour that keeps soldiers alive. | work
+w | Crafting | low | 1 | shoemaker @ Village | A businesslike shoemaker who makes strong shoes that last. | work
+w | Crafting | low | 2 | builder @ Village | A builder who helps poor families and says she needed the practice. | talk
+w | Crafting | low | 3 | toymaker @ Shop | A gruff toymaker who sells her toys for less than they cost. | work
+w | Crafting | high | 1 | carpenter @ Village | A master carpenter who lives well from her work and likes the village. | work
+w | Crafting | high | 2 | toymaker @ Shop | A famous toymaker who is softer than she wants people to know. | idle
+w | Crafting | high | 3 | stonemason @ Workshop | A famous stonemason who builds for the rich and repairs for the poor. | work
+w | Tailoring | low | 1 | clothes mender @ Village | A gruff woman who mends poor people’s clothes and hardly charges. | work
+w | Tailoring | low | 2 | shoemaker @ Village | A former sellsword who enjoys sitting down to quiet work. | work
+w | Tailoring | low | 3 | net mender @ Fishing village | A net mender who knows the fishermen are poor and asks for little. | idle
+w | Tailoring | high | 1 | tailor @ Shop | A famous tailor who also makes good clothes for people without money. | work
+w | Tailoring | high | 2 | weaver @ Village | A master weaver who is happy with her loom and a quiet life. | work
+w | Tailoring | high | 3 | dressmaker to the rich @ Shop | A famous dressmaker who finally takes money easily, because her customers are rich. | talk
+w | Artistry | low | 1 | goldsmith @ Workshop | A goldsmith who repairs old family jewellery and is moved by it. | work
+w | Artistry | low | 2 | theatre owner @ Theatre | A theatre owner who lets poor people in for free and earns little. | idle
+w | Artistry | low | 3 | puppeteer @ Market | A gruff puppeteer who loves to hear the children laugh. | celebrate
+w | Artistry | high | 1 | cake maker @ Bakery | A famous cake maker who bakes for the rich and spoils poor children. | work
+w | Artistry | high | 2 | instrument maker @ Workshop | A famous instrument maker who helps poor musicians get a good instrument. | idle
+w | Artistry | high | 3 | tattooist @ Art studio | A famous tattooist who says little and does beautiful work. | work
