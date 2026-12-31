@@ -26,10 +26,10 @@ Round 2, after point 4180. *Claude's, to be judged, where the designer did not s
 - **A card has everything its row has:** strip, level, name, people, XP, weeks to recover, workplace or where they are, traits, attributes, skills with stars, Morale or Terror, relic (at the picture's lower left), hurt, AWAY / BUSY / SOLD. A captive's: how it stands, training with its weeks, price or the request that pays more, whether it is marked for sale.
 - **The picture needs no drawing:** the unit's own sprite at work in their room; no job, resting in the Common Room; a captive in the Prison.
 - **A press on a card opens it at the right,** the accepted card there, unchanged (mercs and thralls: Open; captives: Sell, Let go, Make a thrall, Win over), on the kind's paper.
-- **Told by the look alone:** merc, a white form with blue printed boxes and a paper clip, the workplace stamped on; thrall, brown board with a corner cut off and holes along the foot; captive, dark-edged torn parchment, ribbon, the price on the wax seal; retired, the letter.
+- **Told by the look alone, and only at the edges (point 4182: light plain paper under every text, no boxes round the fields):** merc, a white form with a blue printed frame and a paper clip, the workplace stamped on; thrall, a brown rim with a corner cut off and holes along the foot; captive, a darker torn parchment edge, ribbon, the price on the wax seal; retired, the letter.
 - **Six whole cards in the Roster,** four and a half in the captive list (its foot stays), nine to ten rows.
 
-**Checks:** nothing leaves its card and no text lies on another; every button in `page.cjs` works. Haiku gave the likeness 4 to 6 of 10 (form 5, work card 6, writ 4): CSS paper; the painting is to give them the real one.
+**Checks:** nothing leaves its card and no text lies on another; every button in `page.cjs` works. Haiku gave the likeness 4 to 6 of 10 before the paper became plain; the painting is to give the edges their real look.
 
 ## Next
 
