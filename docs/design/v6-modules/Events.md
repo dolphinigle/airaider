@@ -147,6 +147,8 @@ A story: who it is written for (men, women, both; `A` and `B` a man or a woman),
 | the family events | a wedding; a child's next stage | Relations `Marry`, `ChildGoesOn` |
 | `xp` 201, `training` 39 | skill XP: in the skill the row names, for everybody who knows it (21 rows, `who: skill`), else in the main skill of whoever it names *(main skill: Claude's)*; captives' training sooner or later | Units `GiveXp`, Captives `AddObedience` |
 | `recovery` 12 *(new, 4106 to 4118)* | a former captive, merc or thrall, recovers sooner or later: 4 weeks at 1★, 8 at 2★, off the weeks left or added to them; with fewer left they have recovered at once. A longer recovery never brings back more than was lost at first *(Claude's)* | Captives, on `Recovery.Left` |
+| `need_goods` 17 *(new, 4084, 4129)* | takes a part of every good that meets one need of the mercs or the thralls: a quarter of what is held at 4★, half at 5★ | Stock `TakeUpTo`; Needs says which goods |
+| `building_goods` 52 *(new, 4084, 4129)* | the same for every good made at one production building. The `output` row beside it in the same event has its own size, below | Stock `TakeUpTo`; Work says which goods |
 | `recruit` 162, `captive` 117, `relic` 77, `lootbox` 80 | one, unopened. 36 name the people: a sure lean. 18 name the faction it comes from | Finds `AddCovered` |
 | `skill_item` 62, `potion` 41 | one; 21 name the skill, else thrown | Items `GiveItem` |
 | `quest_pay` 146, `quest_harder` 8 | this week's quest, whichever the squad goes on | own `BonusForAWhile` on Quests' `QuestGold`; on `FoeHp` and `Reward` |
@@ -204,6 +206,7 @@ Every worked example is worked out by hand from the code, the list and its numbe
 | | 1★ | 2★ | 3★ | 4★ | 5★ |
 |---|---|---|---|---|---|
 | a building's output | 10% | 100% | 80%, 2 weeks | 100%, 3 weeks | 100%, 6 weeks |
+| a building's output, in an event with `building_goods` (4084) | | | | 25%, 1 week | 50%, 2 weeks |
 | one unit's work | 30% | 70% | 70%, 2 weeks | 100%, 3 weeks | 100%, 6 weeks |
 | two units' work, each | 15% | 35% | 70% | | |
 | everybody's work | | 6% | 12% | 12%, 2 weeks | 25%, 2 weeks |
@@ -220,6 +223,7 @@ Every worked example is worked out by hand from the code, the list and its numbe
 **How strong** a Blood Moon, a Dread Fog, a land in danger and the like are stands in Quests rule 7; the star only makes them last longer. The extra favour is rule 11's favour of that star *(Claude's; [events.md](../events.md) row 43: "the size is still to set")*. Skill XP for several is shared evenly among them *(Claude's: the star fixes what the event is worth)*. *Test:* 2★ at level 9, four of ours can cook: 12 XP each.
 
 Morale is worth nothing in rule 11's sense (events.md, rows 36 to 38). An unopened recruit, captive, relic or chest has the event's star. Captives' training moves by 1★ 3%, 2★ 6% of C; an extra quest is 2★ or 3★ only.
+    **A big disaster never costs more than its star** *(Claude's, 4084: "not too big")*: the goods taken by `need_goods` or `building_goods`, with the output that `building_goods` costs, are together worth at most 25% (4★) or 50% (5★) of the company's week; above that, fewer of each good are taken, all by the same share. *Test:* level 14, 5★, C = 283.5, so at most 141.75 WP; half of the Smithy's goods is worth 200 and the lost output 41.75: 100 of the 200 are taken, a quarter of each good.
 13. **Nothing is taken that isn't there:** gold and goods end at 0. (D-0406) *Test:* 26 gold to lose, 10 held: 10 gone. **Never by an event:** Prestige, a finished relic, a wound, a trait, prices, a sale's pay. (events.md "Removed")
 14. **An event's change to work acts on that unit's share of the building's output.** *Test:* two alike at the Farm make 40.00 grain; one with +30%: 46.00.
 
