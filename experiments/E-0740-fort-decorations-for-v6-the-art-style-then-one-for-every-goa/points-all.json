@@ -2251,40 +2251,6 @@
 "h": 26
 }
 ],
-"silver-wind-chimes": [
-{
-"name": "silver pipes",
-"x": 50.5,
-"y": 51.5,
-"w": 43.3,
-"h": 46.5
-}
-],
-"tall-bookcase": [
-{
-"name": "candle flame",
-"x": 82.4,
-"y": 4.4,
-"w": 8.7,
-"h": 8.8
-},
-{
-"name": "books",
-"x": 50.5,
-"y": 54.3,
-"w": 71.5,
-"h": 53.7
-}
-],
-"strawberry-pot": [
-{
-"name": "strawberry plants",
-"x": 51,
-"y": 47.5,
-"w": 90,
-"h": 89
-}
-],
 "golden-carousel": [
 {
 "name": "small lamp",
@@ -2320,6 +2286,40 @@
 "y": 60.8,
 "w": 95,
 "h": 34.5
+}
+],
+"hanging-cage": [
+{
+"name": "red lantern",
+"x": 74,
+"y": 52,
+"w": 18,
+"h": 16
+},
+{
+"name": "iron cage",
+"x": 73,
+"y": 57,
+"w": 52,
+"h": 57
+}
+],
+"flower-cage": [
+{
+"name": "roses",
+"x": 41.5,
+"y": 42,
+"w": 81,
+"h": 62
+}
+],
+"friends-bench": [
+{
+"name": "lantern",
+"x": 93.8,
+"y": 34.6,
+"w": 12.4,
+"h": 27.2
 }
 ]
 }

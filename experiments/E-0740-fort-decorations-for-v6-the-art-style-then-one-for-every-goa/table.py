@@ -13,7 +13,7 @@ def rows():
         R.append({'id':slug(f[1]),'name':f[1],'group':g,'from':frm,'what':w_,'moves':mv,'wall':w=='W','unlimited':u=='U','parts':P,'motion':None if f[3]=='-' else f[3],'paint':f[4] if len(f)>4 else w_})
     assert not G,G; ids=[r['id'] for r in R]+[slug(v[2]) for v in epic.L.values()]+['star-globe']; d={i for i in ids if ids.count(i)>1}; assert not d,d
     return R
-LATER=['silver-wind-chimes','tall-bookcase','strawberry-pot','golden-carousel']  # v6-todo B58, sheet all16
+LATER=['flower-cage','friends-bench','hanging-cage','golden-carousel']  # v6-todo B58, sheets all16, all17
 DAY=['iron-lantern','brass-oil-lamp','mosaic-lamps','red-silk-lamp','standing-torch','crystal-candelabra','dragon-lanterns','pot-of-lavender','bunch-of-red-roses']
 def write(S,R):
     for n,ids in S.items():

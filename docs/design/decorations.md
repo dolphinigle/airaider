@@ -6,7 +6,7 @@
 
 ## The rules
 
-- **One decoration for every completed goal (54) and every achievement (107).** (3770) The newest four, of 31 December, are not accepted: Strawberry Pot is turned down (4112), Silver Wind Chimes and Tall Bookcase are thought up again, Golden Carousel waits for the designer's look (v6-todo B58).
+- **One decoration for every completed goal (54) and every achievement (107).** (3770) The newest four, of 31 December, wait for the designer's look: Hanging Cage (their idea, 4113), Flower Cage, Friends' Bench, Golden Carousel (v6-todo B58).
 - **A decoration changes nothing in the game but the look.** (2894, 3736)
 - **Two kinds of slot: one in every room, one in front of every wall between two rooms.** (3769, 3785)
 - **In front of a wall, the wall turns into the tier's plain wall** while something stands there, and gets its own look back when the slot is empty again. (3785)
@@ -127,7 +127,7 @@ Read this before thinking up a decoration, then show the designer the concept, o
 | New mercs | the tavern and the search | Barrel Table, Great Drinking Horn |
 | Fortune, relics, items | wonders: gold, glass, light | Wheel of Fortune, Three Orbs |
 | Captives | warm red and iron, the trader's riches | Fire Basket, Bright Parrot, Red Silk Lamp |
-| **Thralls** | **dark: black iron, thorns, red glow, fire** | Black Thorn Lamp, Red Hourglass, Iron Hound, Black Roses, Bronze Bull |
+| **Thralls** | **dark: black iron, thorns, red glow, fire** | Hanging Cage, Black Thorn Lamp, Red Hourglass, Iron Hound, Black Roses, Bronze Bull |
 | Factions | gifts from far away, many colours | Nine Flags, Painted Elephant, Tea Table |
 
 ## Drawing one again, or a new one
@@ -140,7 +140,7 @@ Read this before thinking up a decoration, then show the designer the concept, o
 
 ## All 161
 
-Written by E-0740 `doctable.py` from `decorations.json`; change it there. The names and the sentences are *Claude’s*, on the accepted list; Changing sides, One of us, Thrall recovery and Already Friends (31 December, v6-todo B58) the designer has not seen yet.
+Written by E-0740 `doctable.py` from `decorations.json`; change it there. The names and the sentences are *Claude’s*, on the accepted list; the Hanging Cage is the designer’s (31 December); it, the Flower Cage, the Friends’ Bench and the Golden Carousel are drawn and wait for the designer’s look (v6-todo B58).
 
 ### Goals: everyday things (54)
 
@@ -184,12 +184,12 @@ Written by E-0740 `doctable.py` from `decorations.json`; change it there. The na
 | The finest relics | Jeweled Egg | A jeweled golden egg as big as a barrel, standing open, light pouring out. | one | room |
 | The first items | Potion Shelf | A shelf of potion bottles that glow in every color. | unlimited | room |
 | The first captive | Fire Basket | A tall iron fire basket full of burning logs. | unlimited | room, wall |
-| Changing sides | Silver Wind Chimes | Silver wind chimes hanging in a tall carved wooden frame. | unlimited | room, wall |
-| One of us | Tall Bookcase | A tall bookcase full of colorful old books, a burning candle on top. | unlimited | room, wall |
+| Changing sides | Flower Cage | A tall iron birdcage with its door open, red roses growing out through the bars. | unlimited | room, wall |
+| One of us | Friends’ Bench | A wide carved bench with furs and red cushions, a lantern hanging from its arm. | unlimited | room |
 | The captive trade | Bright Parrot | A red and green parrot on a tall brass perch. | one | room, wall |
 | A captive request | Red Silk Lamp | A standing lamp with a red silk shade and golden tassels. | unlimited | room, wall |
-| Introduction to thralls | Black Thorn Lamp | A tall black iron lamp with a thorny stem and red glass. | unlimited | room, wall |
-| Thrall recovery | Strawberry Pot | A tall clay pot with ripe strawberries hanging down all around it. | unlimited | room, wall |
+| Introduction to thralls | Hanging Cage | An iron cage hanging on a chain from a tall black post, a red lantern burning inside it. | unlimited | room, wall |
+| Thrall recovery | Black Thorn Lamp | A tall black iron lamp with a thorny stem and red glass. | unlimited | room, wall |
 | Under control | Red Hourglass | A tall hourglass in a black frame, glowing red sand running through it. | one | room, wall |
 | More Control | Iron Hound | A black iron hound sitting upright, a lantern in its teeth. | one | room, wall |
 | Introduction to Terror | Black Roses | A pot of black roses with glowing red hearts. | unlimited | room, wall |
