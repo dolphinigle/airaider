@@ -1,0 +1,53 @@
+using Godot;
+using Misfits.Core;
+
+namespace Misfits.Game.Kit.Pieces;
+
+/// <summary>The one big step of the game, on a carved board: End Week, Next Week (point 2934).</summary>
+public sealed partial class WoodenBoard : Pressable
+{
+    private const float Wide = 280, Across = .62f, Outline = 6;
+    private static ImageTexture? _board;
+    private readonly string _words;
+
+    public WoodenBoard(KitTools kit, Line words, Action does) : base(kit, does)
+    {
+        _words = kit.Book.Say(words);
+        _board ??= WithSmallerCopies();
+        CustomMinimumSize = new(Wide, MathF.Round(Wide * _board.GetHeight() / _board.GetWidth()));
+        (SizeFlagsHorizontal, SizeFlagsVertical) = (SizeFlags.ShrinkCenter, SizeFlags.ShrinkCenter);
+        TextureFilter = TextureFilterEnum.LinearWithMipmaps;
+    }
+
+    protected override string PressSound => "confirm";
+
+    protected override void Changed()
+    {
+        Material = State == PressState.Impossible ? Colours.Locked : null;
+        QueueRedraw();
+    }
+
+    public override void _Draw()
+    {
+        Rect2 box = new(0, State switch { PressState.Under => -1, PressState.Pressed => 2, _ => 0 }, Size);
+        Color light = State switch { PressState.Under => new(1.12f, 1.12f, 1.12f), PressState.Pressed => new(.82f, .82f, .82f), _ => Colors.White };
+        DrawTextureRect(_board, box, false, light);
+
+        // Between the two branches; a longer word in another language gets smaller.
+        Font font = Type.Of(Weight.Heavy);
+        float room = Size.X * Across;
+        int size = (int)TextSize.Heading;
+        while (size > (int)TextSize.Small && font.GetStringSize(_words, fontSize: size).X > room) size--;
+        Vector2 at = new((Size.X - room) / 2, box.Position.Y + (Size.Y - font.GetHeight(size)) / 2 + font.GetAscent(size));
+        DrawStringOutline(font, at, _words, HorizontalAlignment.Center, room, size, (int)Outline, Colours.Ink);
+        DrawString(font, at, _words, HorizontalAlignment.Center, room, size, Colours.Card);
+        DrawFocus(box);
+    }
+
+    private static ImageTexture WithSmallerCopies()
+    {
+        Image board = GD.Load<Texture2D>("res://Kit/drawn/board.webp").GetImage();
+        board.GenerateMipmaps();
+        return ImageTexture.CreateFromImage(board);
+    }
+}

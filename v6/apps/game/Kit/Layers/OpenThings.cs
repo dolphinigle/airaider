@@ -1,0 +1,91 @@
+using Godot;
+
+namespace Misfits.Game.Kit.Layers;
+
+public enum Layer { Page, Popup, Dialog }
+
+/// <summary>
+/// The one stack of what is open (v6-screens.md section 1). Each thing lies on what it was opened from; closing it shows that again as it was, down to
+/// what the keys stood on.
+/// </summary>
+public sealed partial class OpenThings : Control
+{
+    private sealed record Opened(Control Room, Layer Layer, Control? KeysWere, Action? OnEscape);
+
+    private readonly List<Opened> _all = [];
+    private readonly Control _ground;
+    private readonly Action<string> _sound;
+
+    /// <param name="ground">The title or the fort. Nothing closes it.</param>
+    public OpenThings(Control ground, Action<string> sound)
+    {
+        (_ground, _sound) = (ground, sound);
+        SetAnchorsPreset(LayoutPreset.FullRect);
+        ground.SetAnchorsPreset(LayoutPreset.FullRect);
+        AddChild(ground);
+    }
+
+    /// <summary>Escape was pressed and nothing was open.</summary>
+    public event Action? EscapeOnGround;
+
+    public bool IsGroundOnTop => _all.Count == 0;
+
+    /// <param name="keysOn">What the keys stand on at first.</param>
+    /// <param name="onEscape">What Escape does instead of closing it.</param>
+    public void Open(Control what, Layer layer, Control? keysOn = null, Action? onEscape = null)
+    {
+        Control? keysWere = GetViewport()?.GuiGetFocusOwner();
+        Control room = new() { MouseFilter = MouseFilterEnum.Stop };
+        room.SetAnchorsPreset(LayoutPreset.FullRect);
+        if (layer == Layer.Page)
+        {
+            what.SetAnchorsPreset(LayoutPreset.FullRect);
+            room.AddChild(what);
+        }
+        else
+        {
+            ColorRect dark = new() { Color = Colours.Behind, MouseFilter = MouseFilterEnum.Ignore };
+            dark.SetAnchorsPreset(LayoutPreset.FullRect);
+            CenterContainer middle = new() { MouseFilter = MouseFilterEnum.Ignore };
+            middle.SetAnchorsPreset(LayoutPreset.FullRect);
+            middle.AddChild(what);
+            room.AddChild(dark);
+            room.AddChild(middle);
+        }
+        Under().FocusBehaviorRecursive = FocusBehaviorRecursiveEnum.Disabled;
+        _all.Add(new(room, layer, keysWere, onEscape));
+        AddChild(room);
+        _sound("open");
+        keysOn?.GrabFocus(true);
+    }
+
+    public void CloseTop()
+    {
+        if (_all.Count == 0) return;
+        Opened top = _all[^1];
+        _all.RemoveAt(_all.Count - 1);
+        RemoveChild(top.Room);
+        top.Room.QueueFree();
+        Under().FocusBehaviorRecursive = FocusBehaviorRecursiveEnum.Inherited;
+        // As hidden as it was: the ring around it shows only to those who use the keys.
+        if (top.KeysWere is { } was && IsInstanceValid(was) && was.IsInsideTree()) was.GrabFocus(true);
+        _sound("close");
+    }
+
+    /// <summary>Closes all that lies on the ground: after loading, the player stands on the fort.</summary>
+    public void CloseAll()
+    {
+        while (_all.Count > 0) CloseTop();
+    }
+
+    public override void _UnhandledInput(InputEvent happened)
+    {
+        if (!happened.IsActionPressed("ui_cancel")) return;
+        GetViewport().SetInputAsHandled();
+        if (_all.Count == 0) EscapeOnGround?.Invoke();
+        else if (_all[^1].OnEscape is { } instead) instead();
+        else CloseTop();
+    }
+
+    private Control Under() => _all.Count == 0 ? _ground : _all[^1].Room;
+}

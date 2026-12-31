@@ -1,0 +1,91 @@
+using Godot;
+using Misfits.Core;
+
+namespace Misfits.Game.Kit.Pieces;
+
+/// <summary>Live text. Where a name is too long for its place it gets smaller, then breaks into lines; it is never cut.</summary>
+public sealed partial class Words : Control
+{
+    private const int Smallest = 13;
+    private const float LeastBeforeBreaking = .72f;
+    private readonly TextParagraph _set = new();
+    private readonly TextSize _size;
+    private readonly Weight _weight;
+    private string _text;
+    private int _shown;
+    private float _needs;
+
+    /// <summary>Text that is already in the player's words: a name they typed, a number.</summary>
+    public Words(string text, TextSize size = TextSize.Plain, Weight weight = Weight.Plain)
+    {
+        (_text, _size, _weight, _shown) = (text, size, weight, (int)size);
+        MouseFilter = MouseFilterEnum.Ignore;
+        Resized += Fit;
+    }
+
+    public Words(KitTools kit, Line line, TextSize size = TextSize.Plain, Weight weight = Weight.Plain) : this(kit.Book.Say(line), size, weight) { }
+
+    public Color Ink { get; set { field = value; QueueRedraw(); } } = Colours.Ink;
+    public HorizontalAlignment Align { get; init; } = HorizontalAlignment.Left;
+    /// <summary>Takes as many lines as it needs. Otherwise it wants one line and as much room as that needs.</summary>
+    public bool Wraps { get; init; }
+    /// <summary>In one line that may be shorter than the text: the text gives way, not what stands beside it.</summary>
+    public bool GivesWay { get; init; }
+    public bool IsSlanted { get; init; }
+
+    public string Text
+    {
+        get => _text;
+        set
+        {
+            if (_text == value) return;
+            _text = value;
+            UpdateMinimumSize();
+            Fit();
+        }
+    }
+
+    public static float WidthOf(string text, TextSize size, Weight weight) => MathF.Ceiling(Type.Of(weight).GetStringSize(text, HorizontalAlignment.Left, -1, (int)size).X) + 1;
+
+    public override Vector2 _GetMinimumSize()
+    {
+        float line = Type.Of(_weight, IsSlanted).GetHeight((int)_size);
+        if (!Wraps) return new(GivesWay ? 0 : WidthOf(_text, _size, _weight), Math.Max(line, _needs));
+        Set((int)_size, Math.Max(Size.X, CustomMinimumSize.X));
+        return new(0, Math.Max(line, _set.GetSize().Y));
+    }
+
+    public override void _Ready() => Fit();
+
+    public override void _Draw()
+    {
+        float down = Wraps ? 0 : (Size.Y - _set.GetSize().Y) / 2;
+        _set.Draw(GetCanvasItem(), new(0, MathF.Max(0, down)), Ink);
+    }
+
+    private void Fit()
+    {
+        if (Size.X <= 0) return;
+        if (Wraps) UpdateMinimumSize();
+        _shown = (int)_size;
+        Set(_shown, Size.X);
+        if (!Wraps)
+        {
+            int least = Math.Max(Smallest, (int)((int)_size * LeastBeforeBreaking));
+            while (_shown > least && _set.GetLineCount() > 1) Set(--_shown, Size.X);
+            // Two lines want more height; where there is none to be had, they get smaller still.
+            if (_needs != (_needs = _set.GetLineCount() > 1 ? _set.GetSize().Y : 0)) UpdateMinimumSize();
+            while (_shown > Smallest && _set.GetSize().Y > Size.Y + 1) Set(--_shown, Size.X);
+        }
+        QueueRedraw();
+    }
+
+    private void Set(int size, float width)
+    {
+        _set.Clear();
+        _set.Width = width <= 0 ? -1 : width;
+        _set.Alignment = Align;
+        _set.BreakFlags = TextServer.LineBreakFlag.Mandatory | TextServer.LineBreakFlag.WordBound | TextServer.LineBreakFlag.Adaptive;
+        _set.AddString(_text, Type.Of(_weight, IsSlanted), size);
+    }
+}

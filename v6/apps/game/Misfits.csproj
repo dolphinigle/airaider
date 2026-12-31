@@ -9,7 +9,12 @@
   </PropertyGroup>
   <ItemGroup>
     <ProjectReference Include="../../packages/session/Session/Session.csproj" />
+    <ProjectReference Include="../../packages/content/Content/Content.csproj" />
+    <ProjectReference Include="../../packages/simulation/Core/Core.csproj" />
     <ProjectReference Include="../../tools/media/Media/Media.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="Misfits.Game.Tests" />
   </ItemGroup>
   <!-- The tests lie beside what they test; they are a project of their own. -->
   <ItemGroup>

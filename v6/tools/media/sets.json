@@ -62,6 +62,7 @@
       { "folder": "assets/newspaper", "files": "(.+)\\.webp", "key": "paper/news/$1" },
       { "folder": "assets/building-woodcuts", "files": "$1.webp", "key": "paper/buildings/$1", "names": "names/building-woodcuts.json" },
       { "folder": "assets/faction-woodcuts", "files": "(.+)\\.webp", "key": "paper/factions/$1" },
+      { "folder": "repo/docs/img/concept-art/prestige/pieces", "files": "menu-gallery\\.webp", "key": "paper/gallery" },
       { "folder": "repo/docs/img/concept-art/prestige/papers", "files": "\\d\\d-(.+)\\.webp", "key": "paper/prestige/$1" }
     ] },
     { "set": "relics", "group": "relics", "from": [

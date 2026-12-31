@@ -1,0 +1,28 @@
+using System.Globalization;
+using Misfits.Core;
+
+namespace Misfits.Game.Kit;
+
+/// <summary>The one function of all screens that writes a number (Views.md, "Rules for every screen").</summary>
+public static class Numbers
+{
+    private const long Whole = 100;
+
+    /// <summary>9.2 reads 9, and an amount that would round to 0 reads &lt;1 (point 3744). The details show the exact one.</summary>
+    public static string Rounded(Amount amount)
+    {
+        long whole = Rounding.Divide(amount.Hundredths, Whole);
+        if (whole != 0 || amount == Amount.Zero) return InDigits(whole);
+        return amount > Amount.Zero ? "<1" : "−<1";
+    }
+
+    public static string Exact(Amount amount) => WithMinus(((decimal)amount.Hundredths / Whole).ToString("#,0.##", CultureInfo.InvariantCulture));
+
+    /// <summary>With its plus or minus.</summary>
+    public static string Change(Amount amount) => amount > Amount.Zero ? "+" + Rounded(amount) : Rounded(amount);
+
+    private static string InDigits(long whole) => WithMinus(whole.ToString("#,0", CultureInfo.InvariantCulture));
+
+    // The sign as wide as the plus, not the short hyphen.
+    private static string WithMinus(string number) => number.Replace('-', '−');
+}
