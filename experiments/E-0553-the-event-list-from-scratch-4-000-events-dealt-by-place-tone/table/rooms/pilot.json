@@ -1,0 +1,203 @@
+[
+ {
+  "id": "h001",
+  "set": "Somebody is resting",
+  "row": "Somebody is on vacation",
+  "thing": "",
+  "star": 1,
+  "side": "good",
+  "needs": "{A} is one of our people and is on vacation; {B} is another of our people",
+  "when": [
+   {
+    "t": "vacation",
+    "who": "A"
+   }
+  ],
+  "general": "{A} is on vacation and has a lot of free time, and what {A} does with it brings in a little gold.",
+  "effect": "+ gold",
+  "draw": 3,
+  "scene": "he lies comfortably in a hammock in the sun, barefoot, braiding a leather belt; she sits beside him, laughing, with a pile of finished belts",
+  "cards": [
+   {
+    "v": 1,
+    "who": "{A} a man, {B} a man",
+    "title": "Tea with the Trader",
+    "text": "{B} had an old saddle for sale, but the trader could not decide. {A} is on vacation, so he had time to drink tea with him until evening. Then the trader bought it, and we have a little more gold.",
+    "sprites": {
+     "A": "leisure",
+     "B": "talk"
+    }
+   },
+   {
+    "v": 2,
+    "who": "{A} a woman, {B} a woman",
+    "title": "A Song in the Sun",
+    "text": "{A} is on vacation, so she sat in the sun at our gate and played the flute. {B} sat down beside her and sang. Travellers stopped and gave them coins, and we have a little more gold.",
+    "sprites": {
+     "A": "leisure",
+     "B": "celebrate"
+    }
+   },
+   {
+    "v": 3,
+    "who": "{A} a man, {B} a woman",
+    "title": "Belts from the Hammock",
+    "text": "{A} is on vacation, and he lay in his hammock and braided leather belts all week. {B} sat with him after work and told him the news. She sold the belts, and we have a little more gold.",
+    "sprites": {
+     "A": "leisure",
+     "B": "talk"
+    }
+   },
+   {
+    "v": 4,
+    "who": "{A} a woman, {B} a man",
+    "title": "Flowers on Old Plates",
+    "text": "{A} is on vacation and wanted to do nothing at all. After two days she was bored and began to paint flowers on old plates. {B} sold them, and we have a little more gold.",
+    "sprites": {
+     "A": "leisure",
+     "B": "talk"
+    }
+   }
+  ]
+ },
+ {
+  "id": "h002",
+  "set": "The Holiday Room",
+  "row": "Buildings where nobody works",
+  "thing": "Holiday Room",
+  "star": 1,
+  "side": "good",
+  "needs": "our {holiday room} stands",
+  "when": [
+   {
+    "t": "building",
+    "is": "holiday room"
+   }
+  ],
+  "general": "After work the mercs like to sit and lie in our {holiday room}, and leave their games and books alone.",
+  "effect": "the mercs' leisure goods are used up slower this week",
+  "draw": 3,
+  "scene": "five mercs, men and women, fast asleep on big cushions and rugs after work, leaning on each other; one more tiptoes in with a blanket",
+  "cards": [
+   {
+    "v": 1,
+    "who": "men",
+    "title": "Five in One Hammock",
+    "text": "There is a very big hammock in our {holiday room}, and five men can lie in it together. After work they climb in and talk until they fall asleep. Nobody gets up to play, so our board games last longer this week.",
+    "sprites": {
+     "all": "leisure"
+    }
+   },
+   {
+    "v": 2,
+    "who": "women",
+    "title": "Feet in the Tub",
+    "text": "Somebody put a tub of warm water in our {holiday room}, and after work the women sit with their feet in it. They talk until bedtime and nobody reads, so our books last longer this week.",
+    "sprites": {
+     "all": "leisure"
+    }
+   },
+   {
+    "v": 3,
+    "who": "men and women",
+    "title": "Only a Short Nap",
+    "text": "A merc lay down in our {holiday room} after work for a short nap, and soon half the company was asleep on the cushions. They do it every evening now, so our smokeleaf and board games last longer this week.",
+    "sprites": {
+     "all": "rest"
+    }
+   },
+   {
+    "v": 4,
+    "who": "men and women",
+    "title": "The Beach on the Wall",
+    "text": "A merc painted a sunny beach on the wall of our {holiday room}. Every evening the others sit in front of it and dream of the sea. Nobody wants to play, so our board games last longer this week.",
+    "sprites": {
+     "all": "leisure"
+    }
+   }
+  ]
+ },
+ {
+  "id": "h003",
+  "set": "The Mail Room",
+  "row": "Buildings where nobody works",
+  "thing": "Mail Room",
+  "star": 2,
+  "side": "good",
+  "needs": "our {mail room} stands",
+  "when": [
+   {
+    "t": "building",
+    "is": "mail room"
+   }
+  ],
+  "general": "Something in our {mail room} was hard to deliver. We took the trouble, and a faction likes us better for it.",
+  "effect": "favour up with one faction",
+  "draw": 3,
+  "scene": "mercs, men and women, crowd round a table in the mail room over one open love letter, guessing, amused and touched; shelves with letters behind them, a white pigeon on a shelf",
+  "cards": [
+   {
+    "v": 1,
+    "who": "men",
+    "title": "The Letter Under the Table",
+    "text": "A soldier's letter to his old father had lain under the table in our {mail room} for weeks. Our messenger was ashamed and rode all night to bring it. The old man told everybody, and his faction likes us better now.",
+    "sprites": {
+     "all": "walk"
+    }
+   },
+   {
+    "v": 2,
+    "who": "women",
+    "title": "Always Too Late",
+    "text": "A letter for a travelling singer always came too late. Then it reached our {mail room}, and our women asked at every inn until they found her. Now she sings about us, and one faction likes us better.",
+    "sprites": {
+     "all": "talk"
+    }
+   },
+   {
+    "v": 3,
+    "who": "men and women",
+    "title": "Which Lady Is It?",
+    "text": "A letter in our {mail room} had no name on it. Inside, a knight asked a lady to marry him. We guessed which lady it was, and took it to her. She said yes, and their faction likes us better.",
+    "sprites": {
+     "all": "talk"
+    }
+   },
+   {
+    "v": 4,
+    "who": "men and women",
+    "title": "The Parcel Moved",
+    "text": "A parcel in our {mail room} moved, and nobody wanted to touch it. One merc opened it, and a kitten looked out. It was a present for a queen. We took it to her, and her faction likes us better.",
+    "sprites": {
+     "all": "surprised"
+    }
+   }
+  ]
+ },
+ {
+  "id": "h004",
+  "set": "The Mail Room is built",
+  "row": "A new building stands",
+  "thing": "Mail Room",
+  "star": 3,
+  "side": "",
+  "needs": "",
+  "when": null,
+  "general": "",
+  "effect": "",
+  "draw": 5,
+  "head": "MAIL ROOM BUILT",
+  "scene": "in the new mail room a grinning merc peeks round a shelf full of pigeonholes while his friend, surprised and pleased, opens the letter",
+  "cards": [
+   {
+    "v": 5,
+    "who": "two of our mercs, men; a woman may be behind",
+    "title": "A Letter to the Next Bed",
+    "text": "Our {mail room} is open, with a shelf for the letters and a little house for the pigeons. One merc was so happy that he wrote to his friend in the next bed. He got an answer the same evening.",
+    "sprites": {
+     "all": "celebrate"
+    }
+   }
+  ]
+ }
+]

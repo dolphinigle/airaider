@@ -481,3 +481,9 @@ Page: https://claude.ai/artifact/A1H4YWh59gqdZ5RGvZJ7Kj (`lands_page2.py`): the 
 - Checks: fresh readers on all 840 flagged 22, on the 94 written again 5, all mended; compared with the whole list, 94 told what another tells and were written again. `finalize.py` against the list before: 215 new, nothing else changed.
 - *Learned:* five writers side by side with "gold" as the effect all find old coins in a hidden place; say in the brief that gold comes from something the two make, mend, tidy or sell.
 - **Pictures:** accepted ("looks fine."). 15 are drawn and filed: e7873-3, e7874-4, e7875-4, e7876-3, e7877-3, e7915-1, e8032-1, e7983-1, e8000-1, e8074-1, e7918-2, e7973-2, e7968-2, e7923-2, e7953-2. The other 845 carry `new` and wait with the rest ("To draw the rest", above; plan them as `pairs_art10.py` does, so that nobody is called a merc or a thrall).
+
+## 31 December 2026: the Holiday Room, the Mail Room and people on vacation (D-1103 point 4164)
+
+- 25 events, 94 stories: 3 of somebody on vacation (1★), 11 a building (built 1, tiers 2 to 4 two each, the place itself 4). Pilot of four, not in the final list: `table/rooms/pilot.json` (h001 to h004), `rooms_new.py` (plan, prompts), `rooms_page.py`. Pictures h001-3, h002-3, h003-3, h004-5 in `raw/gentle/pics/`; two were drawn twice (a third hand), the first tries in `raw/rooms/first/`.
+- New for the game: the trigger `vacation` ("somebody is on vacation").
+- **To do after a yes:** the other 21. The 12 tier-ups need the two buildings' tier names and what stands in the room at each tier (E-0648 `tiers.txt`, E-0691 `layouts.txt`), which don't exist yet; then both go into `table/buildings.json`.
