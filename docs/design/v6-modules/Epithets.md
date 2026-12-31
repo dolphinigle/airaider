@@ -31,7 +31,7 @@ It notes the deeds people do as they do them, and once a week, when the week end
 
 **Part `Kinds`:** epithet → the first person to earn it and the week, in this game. Kept, since that person may leave: "once" stays used up, and the Guild Hall goes on counting it (FT-149).
 
-*(Claude's)* `Deeds` starts when somebody becomes a merc or thrall, for a child of ours the week they come home: `BestStarOnArrival` is what they come with, the twenty years count from then (`Began`). Who goes from thrall to merc keeps `Deeds` and `Earned`. When somebody leaves, `Deeds` goes and their names are free again; **`Earned` and `Picked` stay for good,** so their page, an old paper and a memory still say the name. **Who retires keeps all,** wears their name on, which stays taken, earns nothing and counts nothing until they are back, and the weeks away don't count for the twenty years *(Claude's)*.
+*(Claude's)* `Deeds` starts when somebody becomes a merc or thrall, for a child of ours the week they come home: `BestStarOnArrival` is what they come with, the twenty years count from then (`Began`). Who goes from thrall to merc keeps `Deeds` and `Earned`. When somebody leaves, `Deeds` goes and their names are free again; **`Earned` and `Picked` stay as long as Units keeps the person** (`UnitForgotten`), so their page, an old paper and a memory still say the name. **Who retires keeps all,** wears their name on, which stays taken, earns nothing and counts nothing until they are back, and the weeks away don't count for the twenty years *(Claude's)*.
 
 ## 3. Commands
 

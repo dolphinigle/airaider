@@ -39,7 +39,7 @@ The chain is always the same (435): **chemistry** (never changes much) decides h
 | `Unit` | the unit's id, or nothing for a relative outside |
 | `Name`, `Gender`, `People`, `WhyGone` | only for a relative outside, and for a child born here from the birth until they are home *(Claude's)*: Units has no row then, and `Phrase` needs them. For everybody who was ever here Units knows, also once they left (4233) |
 
-A person is never taken out: somebody who left stays father or sister.
+**Whoever leaves stays in the tree** as father, sister or former wife, with name and face, and goes on counting for `MayPair` and for later kin (4239). A family goes out only as a whole: when nobody of it is here or retired and nothing else leads to any of them (`UnitForgotten`, Records part 8). *Test:* Ann's brother is dismissed in week 20 and her mother sold in week 30: in week 700 both still stand in Ann's tree, and in the tree of Ann's grown daughter after Ann has gone too.
 
 **Table `Children`, by number:** a child on the way or growing up. The row goes when they join.
 
