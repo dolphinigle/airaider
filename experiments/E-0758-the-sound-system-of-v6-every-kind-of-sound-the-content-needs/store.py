@@ -4,7 +4,7 @@
 import json, pathlib, shutil, sys
 H = pathlib.Path(__file__).resolve().parent; ROOT = H.parents[1]; O = H / 'raw/cut'; S = (ROOT.parent / 'assets/v6/sound').resolve(); L = json.loads((H / 'list.json').read_text())
 POOLS = {'effect': L['effects'], 'ambience': L['ambience']}; flat = lambda k: [n for v in L[k].values() for n in v]
-def wanted(): return [f"{p}/{x['name']}" for p, v in POOLS.items() for x in v] + [f'{p}/{n}' for p, k in (('start', 'attack starts'), ('blow', 'attack lands'), ('along', 'materials'), ('struck', 'materials')) for n in flat(k)] + [f'air/{n}' for n in ('whistle', 'whirr', 'tumble', 'flutter', 'fizz', 'rush')] + [f'element/{e} {n}' for e in ('fire', 'frost', 'lightning', 'dark', 'spirit') for n in ('cast', 'hold', 'linger', 'quick', 'piercing', 'big', 'snapping', 'long')] + [f'element/plain magic {n}' for n in ('cast', 'hold', 'quick', 'big', 'long')] + ['element/bleeding linger', 'element/poison hit', 'element/poison linger']
+def wanted(): return [f'{p}/{k}' for p in ('cry', 'fall') for k in __import__('recipes').CRIES] + [f"{p}/{x['name']}" for p, v in POOLS.items() for x in v] + [f'{p}/{n}' for p, k in (('start', 'attack starts'), ('blow', 'attack lands'), ('along', 'materials'), ('struck', 'materials')) for n in flat(k)] + [f'air/{n}' for n in ('whistle', 'whirr', 'tumble', 'flutter', 'fizz', 'rush')] + [f'element/{e} {n}' for e in ('fire', 'frost', 'lightning', 'dark', 'spirit') for n in ('cast', 'hold', 'linger', 'quick', 'piercing', 'big', 'snapping', 'long')] + [f'element/plain magic {n}' for n in ('cast', 'hold', 'quick', 'big', 'long')] + ['element/bleeding linger', 'element/poison hit', 'element/poison linger']
 def licence(path):
     p = path.lower()
     if 'kenney' in p: return 'CC0 1.0 (Kenney)'

@@ -54,6 +54,8 @@ The page, tabs Demo and The system: https://claude.ai/artifact/NPi2mm6FmUbRP1L5c
 
 **The list is accepted (point 3939).** `categories.py`: 19 categories, checked for gaps and doubles, writes `list.json`, the finished lists as data.
 
+**The enemies' cries and falls** (31 December, point 4120): `CRIES` in `recipes.py`, cut by `cries.py` in three parts side by side, 46 sounds for 23 kinds, 74 recordings, 0.3 to 1.9 s. The cutter's way for blows chopped the start of a cry; `whoosh=True` keeps it whole. `store.py check`: 509 of 509.
+
 ## Next
 
 - **Steps 4 and 5, done (30 December):** `fill.py` → `sounds/<kind>.json`, 20,907 things by id, every sound name a listed one. From the full reading of the same day, whose reader found 7 of 250 wrong; 14 people looked at again by chance: right but for cymbals ("great bell or gong") and shadow fists on a crystal ("tapping glass").
