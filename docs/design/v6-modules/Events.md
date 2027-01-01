@@ -265,7 +265,7 @@ Every worked example is worked out by hand from the code, the list and its numbe
 
 Morale is worth nothing in rule 11's sense (events.md, rows 36 to 38). An unopened recruit, captive, relic or chest has the event's star. Captives' training moves by 1★ 3%, 2★ 6% of C; an extra quest is 2★ or 3★ only.
     **A big disaster takes a fixed part of the goods, whatever they are worth** (D-1103 point 4131: "4* should be half, 5* should be 90%"): half of what is held of each good at 4★, 90% at 5★. No upper limit by the star's worth: 4084 had one, and the designer's shares replace it. *Test:* 5★ on the Smithy with 40 iron and 10 steel: 4 and 1 are left.
-13. **Nothing is taken that isn't there:** gold and goods end at 0. (D-0406) *Test:* 26 gold to lose, 10 held: 10 gone. **Never by an event:** Prestige, a finished relic, a wound, a trait, prices, a sale's pay. (events.md "Removed")
+13. **Nothing is taken that isn't there:** gold and goods end at 0. (D-0406) *Test:* 26 gold to lose, 10 held: 10 gone. **Never by an event:** Prestige, a finished relic, a trait, prices, a sale's pay. (events.md "Removed") **A wound may be given since point 4317; its star is worked out: events.md row 48.**
 14. **An event's change to work acts on that unit's share of the building's output.** *Test:* two alike at the Farm make 40.00 grain; one with +30%: 46.00.
 
 **Raids** (`P.threats`)
