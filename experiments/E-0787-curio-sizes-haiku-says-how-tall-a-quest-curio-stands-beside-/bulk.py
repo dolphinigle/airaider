@@ -1,0 +1,251 @@
+#!/usr/bin/env python3
+"""E-0787: every curio of v6 gets its height (after the trial, size.py). Can be stopped and started again: an answer once given is kept (raw/bulk.jsonl).
+
+bulk.py run all|crypts|things|persons|trial15|trial60|slanted30     asks what is missing and writes sizes.json as it goes
+bulk.py write                                 sizes.json from the answers there are
+bulk.py show N FOLDER                         N by chance from what is done, as a page
+
+sizes.json: {curio id: {"height": cm of the whole BEFORE picture, "ground": {x, y, w, h, tilt?}, "stand": {y, skew}?}}. The ground is as E-0676 has it (fractions of the picture); its middle lies on the floor line.
+Only the ones drawn slantwise have "stand": the point (ground.x, stand.y) lies on the floor line instead, and the picture is skewed by `skew` degrees about it (y += x * tan(skew): below nothing the left end comes down), so that both its ends are on the road."""
+import itertools, json, os, random, re, statistics as st, sys, threading, time
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+import size as S
+from size import CM, CUTS, HERE, HIGHEST, apart, mean, read
+
+KEPT, LOCK, START = HERE / 'raw/bulk.jsonl', threading.Lock(), time.time()
+LIMIT = re.compile(r'(usage|session|weekly|rate|hit your|5-hour).{0,20}limit|limit reached|overloaded|429|529|/login', re.I)
+CRYPTS = ('q159', 'q009')  # The crypt (the film's: v6/tools/saves) and The robbed crypt
+# How high somebody in this pose is, as a share of their standing height: the game's people have big heads, so a little more than in life (Claude's).
+POSES = {'sitting': (.66, .84), 'kneeling': (.58, .78), 'crouching': (.5, .72), 'lying': (.18, .5)}
+
+
+def rows():
+    out = []
+    for place in S.places():
+        about, words = (read(S.REPO / f'v6/content/big/{at}/quests/places/{place["key"]}.json') for at in ('about', 'en'))
+        for one in place['curios']:
+            for key in [one['key']] + [one[other] for other in ('other',) if one.get('other')]:
+                out.append({'id': f'{place["picture"]}-{key}', 'place': place['key'], 'name': words[key]['name'], 'concept': about[key], 'is': one['is'], 'holds': one['holds'],
+                            'prize': one['holds'][0] in ('gold', 'goods', 'relic', 'item', 'chest', 'recruit', 'captive')})
+    return out
+
+
+def with_wide(one):
+    if 'wide' not in one:
+        wide, high = S.cut(one['id']).size
+        one['wide'] = wide / high
+    return one
+
+
+# ---------- asking
+ANSWERS = {}
+
+
+def recall():
+    """Every answer there is, those of another part running beside this one too."""
+    for line in KEPT.read_text().splitlines() if KEPT.exists() else []:
+        try: got = json.loads(line); ANSWERS[got['q']] = got
+        except ValueError: pass  # a line cut off when it was stopped
+
+
+recall()
+GATE, BUSY, STOP = threading.Condition(), [0], []
+
+
+def at_once():
+    """Fewer at a time when the machine is full."""
+    load = os.getloadavg()[0]
+    return 14 if load < 30 else 11 if load < 60 else 8
+
+
+def told(one, way, turn):
+    """An answer of Haiku, asked for only once."""
+    key = f'{way}{turn}/{one["id"]}'
+    if key in ANSWERS: return ANSWERS[key]['said']
+    make, question = S.question(way, turn, one)
+    for again in range(6):
+        with GATE:
+            while BUSY[0] >= at_once(): GATE.wait(3)
+            BUSY[0] += 1
+        try: got = S.call(make(), question)
+        except Exception as wrong:
+            got = None; why = repr(wrong)
+            if LIMIT.search(why): print(time.strftime('%H:%M'), 'limit, ten minutes of rest', why[-160:], flush=True); time.sleep(600)
+            else: time.sleep(5)
+        finally:
+            with GATE: BUSY[0] -= 1; GATE.notify()
+        if got and got['said'] and S.usable(way, got['said']):
+            got = {'q': key, **{field: got[field] for field in ('said', 'seconds', 'usd', 'in', 'out')}}
+            with LOCK:
+                ANSWERS[key] = got
+                with KEPT.open('a') as f: f.write(json.dumps(got, ensure_ascii=False) + '\n')
+            return got['said']
+        if got and again >= 2: break
+    print('no answer', key, got and (got['said'] or got['raw']), flush=True)
+
+
+# ---------- what they come to
+def thing(one, ask):
+    """K guarded by L (README): None while something is missing."""
+    guess = S.now(one)
+    ks = [S.part(said) for turn in (1, 2) if (said := ask(one, 'K', turn))]
+    if len(ks) < 2 or apart(ks) > 1.25: ks += [S.part(said) for said in [ask(one, 'K', 3)] if said]
+    ls = [S.rung(said, turn) for turn in (3, 4) if (said := ask(one, 'L', turn))]
+    if not ks or not ls: return None
+    pair = min(itertools.combinations(ks, 2), key=apart) if len(ks) > 1 else ks
+    if len(pair) == 2 and apart(pair) <= 1.25 and apart([mean(pair), mean(ls)]) <= 1.5: return {'real': mean(pair), 'sure': True}
+    if len(ks) < 3: ks += [S.part(said) for said in [ask(one, 'K', 3)] if said]
+    ls += [S.rung(said, turn) for turn in (1, 2) if (said := ask(one, 'L', turn))]
+    every = ks + ls
+    return {'real': held(st.median(every), guess, every), 'sure': False}
+
+
+def held(cm, guess, every):
+    """Never farther from today's guess than what two readings agree on, on that side of it."""
+    side = lambda value: (value > guess) == (cm > guess)
+    agreed = [mean(two) for two in itertools.combinations([value for value in every if side(value)], 2) if apart(two) <= 1.25]
+    if not agreed: return guess
+    far = max(agreed, key=lambda value: apart([value, guess]))
+    return far if apart([cm, guess]) > apart([far, guess]) else cm
+
+
+def person(one, ask):
+    """Only somebody with something larger around, above or under them is measured; for all others a fresh look likes today's height as well or better (README, the two trials)."""
+    first = ask(one, 'B', 1)
+    if not first: return None
+    stays = {'real': float(CM), 'sure': True, 'stays': group(first)}
+    if group(first) != 'around': return stays
+    second = ask(one, 'B', 2)
+    if not second: return None
+    if group(second) != 'around': return stays | {'sure': False}
+    cms = [body(first), body(second)]
+    if apart(cms) > 1.15 and (third := ask(one, 'B', 3)): cms.append(body(third))
+    near = min(itertools.combinations(cms, 2), key=apart)
+    real = st.median(cms) if len(cms) == 3 else mean(cms)
+    return {'real': real, 'sure': apart(near) <= 1.15} if real > CM else stays  # lower than today: only low poses come to that, and there today's height won
+
+
+def group(said):
+    return 'monster or tiny' if not .9 <= times(said) <= 1.1 else 'lying' if said['pose'] == 'lying' else 'low' if said['pose'] in POSES else 'around' if float(said['lowest']) - float(said['top']) < 595 else 'plain'
+
+
+times = lambda said: min(2., max(.4, float(said['times'])))
+plain = lambda said: said['pose'] == 'standing' and .9 <= times(said) <= 1.1 and float(said['lowest']) - float(said['top']) >= 595
+
+
+def body(said):
+    """The height of the whole picture, from one answer about the person in it."""
+    span, his = float(said['lowest']) - float(said['top']), MAN_HEAD
+    natural = CM * times(said)
+    seen = st.median([float(said['seen_cm']), natural * span / float(said['standing']), his * times(said) * span / max(8., float(said['chin']) - float(said['skull']))])
+    if said['pose'] == 'standing': seen = natural if span >= .8 * float(said['standing']) else seen
+    if said['pose'] in POSES: low, high = POSES[said['pose']]; seen = min(natural * high, max(natural * low, seen))
+    return seen * 700 / span
+
+
+MAN_HEAD = 37.9  # cm, the merc's head from skull to chin: two readings of H in the trial
+
+
+def settle(one, ask):
+    got = (person if one['is'] == 'person' else thing)(one, ask)
+    return got and {**got, 'height': round(min(got['real'], HIGHEST)), 'real': round(got['real'])}
+
+
+kept = lambda one, way, turn: (ANSWERS.get(f'{way}{turn}/{one["id"]}') or {}).get('said')
+ground = lambda id: read(CUTS / f'{id}a.points.json').get('ground')
+
+
+def stands_of(out):
+    """Where the slanting ones stand (slanted.py stand()); what is known for a height is kept."""
+    import slanted
+    path = HERE / 'raw/stands.json'; known = read(path) if path.exists() else {}; stands = {}
+    for one in rows():
+        if one['id'] in out and abs((ground(one['id']) or {}).get('tilt') or 0) >= 12:
+            key = f'{one["id"]}@{out[one["id"]]["height"]}'
+            if key not in known: known[key] = slanted.stand(with_wide(one), out[one['id']]['height'])
+            stands[one['id']] = known[key]
+    new = HERE / f'raw/stands.{os.getpid()}'; new.write_text(json.dumps(known)); os.replace(new, path)
+    return stands
+
+
+def write(what=None):
+    """What has all its answers, and only that; a curio with half of them waits."""
+    recall(); out = {}
+    for one in rows():
+        if any(f'{way}1/{one["id"]}' in ANSWERS for way in 'KB'):
+            missing = []
+            got = settle(with_wide(one), lambda o, w, t: kept(o, w, t) or missing.append(w))
+            if got and not missing: out[one['id']] = got
+    stands = stands_of(out)
+    lines = lambda make: '{\n' + ',\n'.join(f'{json.dumps(id)}: {json.dumps(make(id, got))}' for id, got in sorted(out.items())) + '\n}\n'
+    for name, text in (('sizes.json', lines(lambda id, got: {'height': got['height'], 'ground': ground(id)} | ({'stand': stands[id]} if id in stands else {}))), ('raw/how.json', lines(lambda id, got: got))):
+        (HERE / f'{name}.{os.getpid()}').write_text(text); os.replace(HERE / f'{name}.{os.getpid()}', HERE / name)
+    return out
+
+
+def run(what):
+    every = rows()
+    by_chance = {'trial15': TRIAL, 'trial60': FRESH, 'slanted30': SLANTED}
+    todo = by_chance[what](every) if what in by_chance else [one for one in every if {'crypts': one['id'][:4] in CRYPTS, 'things': one['is'] != 'person', 'persons': one['is'] == 'person', 'all': True}[what]]
+    done = [0]
+
+    def each(one):
+        try: settle(with_wide(one), told)
+        except Exception as wrong: print('failed', one['id'], repr(wrong)[:300], flush=True)
+        with LOCK: done[0] += 1; number = done[0]
+        if number % 100 == 0: print(time.strftime('%H:%M'), number, 'of', len(todo), what, '| load', round(os.getloadavg()[0]), '| usd', round(sum(got['usd'] for got in list(ANSWERS.values())), 2), flush=True)
+        if number % 200 == 0: write()
+    random.Random(1).shuffle(todo)
+    with ThreadPoolExecutor(16) as pool: list(pool.map(each, todo))
+    print(time.strftime('%H:%M'), what, 'done:', len(todo), '| in sizes.json', len(write()), '| seconds', round(time.time() - START), flush=True)
+
+
+def TRIAL(every):
+    """Fifteen persons: the three known from the trial, and twelve by chance."""
+    known = ('q297-w13-1', 'q057-c1-3-2', 'q337-c8-11-2')
+    people = [one for one in every if one['is'] == 'person']
+    return [one for one in people if one['id'] in known] + random.Random(15).sample([one for one in people if one['id'] not in known], 12)
+
+
+def SLANTED(every):
+    """Thirty barriers by chance that are drawn slantwise (slanted.py)."""
+    return random.Random(30).sample([one for one in every if one['is'] != 'person' and abs((ground(one['id']) or {}).get('tilt') or 0) >= 12], 30)
+
+
+def FRESH(every):
+    """Sixty other persons by chance: the second trial, its groups and its bar written down before it ran (README)."""
+    seen = {one['id'] for one in TRIAL(every)}
+    return random.Random(60).sample([one for one in every if one['is'] == 'person' and one['id'] not in seen and one['id'][:4] not in CRYPTS], 60)
+
+
+def show(many, folder):
+    """So many of the measured ones by chance, on the page: left as the game guessed, right as measured, its ground's middle on the floor line."""
+    how, sizes, folder = read(HERE / 'raw/how.json'), read(HERE / 'sizes.json'), Path(folder)
+    some = [with_wide(one) for one in random.Random(len(how)).sample([one for one in rows() if one['id'] in how and not how[one['id']].get('stays')], many)]
+    for old in (folder / 'img').glob('*.webp'): old.unlink()
+    (folder / 'img').mkdir(parents=True, exist_ok=True)
+    small = lambda picture, name: S.fit(picture, min(picture.height, 420)).save(folder / 'img' / f'{name}.webp', quality=84, method=6)
+    small(S.MAN, 'merc')
+    man, under, gap = S.MAN.height / S.PER_CM, 79 / 2.45, 14
+    wide = max(S.MAN.width / S.PER_CM + 3 * gap + max(how[one['id']]['height'], S.now(one)) * one['wide'] for one in some)
+    share = lambda cm: f'{cm / wide * 100:.2f}cqw'
+
+    def scene(one, cm, says, g, at=None):
+        cm = min(cm, S.WIDEST / one['wide']); y, skew = (at['y'], at['skew']) if at else (g['y'] if g else 1, 0); low = under - (1 - y) * cm
+        style = f'height:{share(cm)};bottom:{share(low)};left:{share(S.MAN.width / S.PER_CM + 2 * gap)}' + (f';transform:skewY({skew:.1f}deg);transform-origin:{g["x"] * 100:.0f}% {y * 100:.0f}%' if skew else '')
+        return (f'<figure><div class="scene"><img src="img/merc.webp" alt="" style="height:{share(man)};bottom:{share(under)};left:{share(gap)}"><img src="img/{one["id"]}.webp" alt="{S.html.escape(one["name"])}" style="{style}"></div>'
+                f'<figcaption>{says} <b>{cm / CM:.2f}</b></figcaption></figure>')
+    cards = []
+    for one in some:
+        small(S.cut(one['id']), one['id']); its = how[one['id']]
+        cards.append(f'<article><h2>{S.html.escape(one["name"])}</h2><div class="two">{scene(one, S.now(one), "Guessed", None)}{scene(one, its["height"], "Measured", ground(one["id"]), sizes[one["id"]].get("stand"))}</div>' + ('' if its['sure'] else '<p>The readings disagreed on this one.</p>') + '</article>')
+    page = (HERE / 'page-bulk.html').read_text()
+    for name, value in (('rows', '\n'.join(cards)), ('high', share(HIGHEST + under + 14)), ('road', share(under + 203 / 2.45)), ('count', str(len(how))), ('many', str(many))): page = page.replace('{{' + name + '}}', value)
+    (folder / 'index.html').write_text(page)
+    files = [{'as': str(one.relative_to(folder)), 'path': str(one)} for one in [folder / 'index.html', *sorted((folder / 'img').iterdir())]]
+    (HERE / 'raw/page-files.json').write_text(json.dumps(files)); print(len(files), 'files, listed in', HERE / 'raw/page-files.json')
+
+
+if __name__ == '__main__':
+    {'run': lambda: run(sys.argv[2]), 'write': lambda: print(len(write())), 'show': lambda: show(int(sys.argv[2]), sys.argv[3])}[sys.argv[1]]()
