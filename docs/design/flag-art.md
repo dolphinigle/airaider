@@ -51,7 +51,7 @@ The six picks: pattern, emblem, two cloth colours, the emblem's colour, **the em
 | The fort, tiers 2 to 6 | with each tier's bare poles; tiers 2 and 3 still have painted flags |
 | The Gate, tiers 1 to 4, usual and winter (points 3908, 3926) | bare rods and ropes, no flag of their own; **the long banner** hangs there (point 3909); places in `v6/fort/rooms/flags.json` (the cloth's upper edge, sheared on a slanted rod, and the wind there). Tier 4 has two rods painted in since point 3926 |
 | The Guild Hall, tiers 2 and 3 (point 3926) | the player's flag in place of the painted company banners: tier 2 two long ones and a `flying` one over the fireplace, tier 3 four long ones. `flags.json` gives each its format and height; the underground versions have shields and a tapestry, no flags |
-| The middle of the building tree (E-0685) | a plain red stand-in; `test-on-pole.webp` can take its place |
+| The middle of the building tree (E-0685) | its own drawn banner, blank, dyed by the game (pt 4373); no pole |
 | New company screen: choosing the flag | designed ([new-company.md](new-company.md)); the picker is modelled on the flag page |
 
 ## The older test flag

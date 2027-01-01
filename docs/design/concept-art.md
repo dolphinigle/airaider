@@ -644,7 +644,7 @@ Playable: [The build screens](https://claude.ai/artifact/CZKV9Bf9bPEXoXrQBTaqo7)
 - **The panel says correctly what the building does** (pt 3713): the words come from the game's own rules, checked building by building, not from the painting. The goods in it can be pressed.
 - **Vivid woodcuts fill the blank paper and divide the families** (pts 2799, 2808): signs, names and lines stand on clean paper, never on a picture; no boxes or tinted panels.
 - **A line never runs through a building it does not belong to** (pt 2802; `mock/lines.mjs` checks it).
-- **The middle is the company's flag**, standing free, no circle (pt 2812); the red one is a stand-in (FT-143).
+- **The middle is a drawn banner in the company's colours with its emblem**, no pole, no circle (pts 2812, 4373): the blank `tree-flag.webp`, dyed by the game.
 - **All words are live text** (pt 2804).
 - **"Smithy built!"** (pt 2814): `screens/build-1-it-stands.jpg`. What it makes, who can work there, Look inside or Later; the company celebrates in vivid woodcuts left and right of the building. One pair of woodcuts serves every building; between them stands the building's tier picture, `increase-tier/<building>-t<tier>`, not its room (4370).
 - **Faults of the painting, not of the design:** Smithy is painted in full colour (it is sepia), Infirmary and Garden keep a little green, and the band between Morale and Prestige has a gap.
@@ -705,7 +705,8 @@ Playable: [The build screens](https://claude.ai/artifact/CZKV9Bf9bPEXoXrQBTaqo7)
 
 - **Each room's plate** ends with its Effectiveness (×1.8).
 - **Its toggles stand on its floor:** the good and its strength. A press on the plate switches it, a press on the % takes the next strength the building's tier allows.
-- **Six looks:** on (green), off (grey), run out (red stripes, and a red edge round the room), nobody at work so it takes nothing (Zz), not bought (dashed, its price), a higher tier needed (dashed, padlock and tier).
+- **Hovering one says what it is** (pt 4376).
+- **Six looks:** on (green), off (grey), run out (red stripes, and a red edge round the room), nobody at work so it takes nothing (Zz), not bought (dashed, its price), a higher tier needed (dashed and pale, its tier; no padlock, pt 4376).
 - **Morale rooms stay dark** (pt 2870): their goods are needs, not toggles (pt 1014). So do the rooms without a job (Gate, War Room, Prison).
 - **The goods column** lists only what the bought toggles take, the shortest-lived first; a good pressed lights its rooms.
 - **A room pressed:** its toggles large in the goods column's place, every strength, what each takes a week, what is left; one not bought is bought there.
