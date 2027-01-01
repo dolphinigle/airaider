@@ -14,6 +14,7 @@ if (args.Length < 2)
     Console.Error.WriteLine(Usage);
     return 2;
 }
+const long Spare = 20_000_000_000; // what stays free on this disk, for everybody who works on it
 var table = SetTable.Read(args[1]);
 return args[0] switch
 {
@@ -33,6 +34,11 @@ int PackAll(string folder)
     if (Grown(wanted, before) is { Count: > 0 } grown)
     {
         Console.Error.WriteLine($"Grown by more than a tenth: {string.Join(", ", grown)}. If that is meant: --grown {string.Join(',', grown)}");
+        return 1;
+    }
+    if (new DriveInfo(Directory.CreateDirectory(folder).FullName).AvailableFreeSpace - packer.Growth(wanted) is var left && left < Spare)
+    {
+        Console.Error.WriteLine($"The packs would leave {left / 1_000_000_000} GB free on this disk; {Spare / 1_000_000_000} GB have to stay.");
         return 1;
     }
     var added = packer.Bring(wanted);

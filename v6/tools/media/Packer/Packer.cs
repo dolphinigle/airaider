@@ -39,6 +39,13 @@ public sealed class Packer
         return sizes;
     }
 
+    /// <summary>How much the packs will grow by these files, small copies left out.</summary>
+    public long Growth(IEnumerable<Wanted> files)
+    {
+        var packed = _packs.SelectMany(p => p.Entries).ToDictionary(e => e.Key, e => e.Value.Length);
+        return files.Select(w => (w.File.Key, new FileInfo(w.File.Path).Length)).Where(f => packed.GetValueOrDefault(f.Key) != f.Length).Sum(f => f.Length);
+    }
+
     /// <summary>Packs exactly these files; returns how many were added or changed.</summary>
     public int Bring(IEnumerable<Wanted> files)
     {

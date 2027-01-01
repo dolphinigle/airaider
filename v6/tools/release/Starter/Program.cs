@@ -1,4 +1,5 @@
 using System.Diagnostics;
+using System.Text;
 using Misfits.Builds;
 
 namespace Misfits.Starter;
@@ -42,6 +43,7 @@ internal static class Program
         }
 
         var here = new InstalledBuilds(Path.Combine(FolderFor(Environment.SpecialFolder.LocalApplicationData), "FortMisfits"));
+        if (home is not null) await Tell(home, here.Room());
         var build = args.Contains(Before) ? here.All.ElementAtOrDefault(1) : await Newest(home, here);
         if (build is null) throw new InvalidOperationException(args.Contains(Before) ? "There is no build before this one here." : "No build is here yet.");
         if (here.All.Count > 1) itself.OfferTheBuildBefore();
@@ -57,9 +59,20 @@ internal static class Program
         if (here.All.Any(build => build.Version == newest.Version)) here.Choose(newest);
         else
         {
-            Console.WriteLine($"Fetching {newest.Version}.");
-            await new Fetch(home!, here, (done, all) => Console.Write($"\r  {done / 1_000_000} of {all / 1_000_000} MB   ")).Run(newest);
-            Console.WriteLine();
+            Console.WriteLine($"Fetching {newest.Version}. You can close this window at any time; the next start goes on from there.");
+            try
+            {
+                await new Fetch(home!, here, here.Room, (done, all) => Console.Write($"\r  {done / 1_000_000} of {all / 1_000_000} MB   ")).Run(newest);
+                Console.WriteLine();
+            }
+            // No room, the network gone, a damaged piece: whoever has a build plays that one.
+            catch (Exception fault) when (fault is IOException or HttpRequestException or TaskCanceledException or InvalidDataException or UnauthorizedAccessException
+                && here.All.FirstOrDefault() is not null)
+            {
+                Console.WriteLine($"\n{newest.Version} could not be fetched: {fault.Message}\nThe build that is here starts instead. Press Enter.");
+                Console.ReadLine();
+                return here.All[0];
+            }
         }
         return newest;
     }
@@ -75,6 +88,13 @@ internal static class Program
             await back.Send();
         }
         await closed;
+    }
+
+    /// <summary>So that the PC at home can see, before a large build goes up, that this starter is there and how much room it has.</summary>
+    private static async Task Tell(HomePc home, long room)
+    {
+        try { await home.Send(Environment.MachineName, "starter.txt", new MemoryStream(Encoding.UTF8.GetBytes($"{DateTime.UtcNow:u} {room / 1e9:0.0} GB free\n"))); }
+        catch (Exception unsent) when (unsent is HttpRequestException or TaskCanceledException) { } // it only informs
     }
 
     private static string FolderFor(Environment.SpecialFolder folder) => Environment.GetFolderPath(folder);

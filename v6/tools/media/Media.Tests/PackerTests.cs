@@ -54,6 +54,13 @@ public sealed class PackerTests : IDisposable
     }
 
     [Fact]
+    public void HowMuchThePacksWillGrowIsKnownBefore()
+    {
+        Pack("packs", File("a", 1, 2), File("b", 4));
+        Assert.Equal(4, new Packer.Packer(_folder["packs"], Quarter).Growth([File("a", 1, 2), File("b", 4, 5, 6), File("c", 7)]));
+    }
+
+    [Fact]
     public void AFullPackIsFollowedByTheNext()
     {
         Pack("packs", File("a", 1, 2, 3), File("b", 4, 5, 6), File("c", 7));
