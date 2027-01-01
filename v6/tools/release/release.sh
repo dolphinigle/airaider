@@ -26,10 +26,11 @@ build() { # system, program
 build windows FortMisfits.exe
 build linux FortMisfits
 # Beside each game: the words and tables, and the packs of the sets in packs.txt. Packs are only added to, so that an update stays small.
+# They lie on this disk once, however many builds have them (cp -l): the packer gives a pack that changes a file of its own.
 dotnet build tools/media/Packer -c Release -v q -clp:NoSummary 9>&-
 packs=/mnt/work/airaider/airaider-data/v6-packs; mkdir -p "$packs"
 dotnet .build/bin/Packer/release/Misfits.Packer.dll pack tools/media/sets.json "$packs" --only tools/release/packs.txt "$@" 9>&-
-for system in windows linux; do cp -r content "$made/$system/content"; mkdir "$made/$system/packs"; cp "$packs"/* "$made/$system/packs"; done
+for system in windows linux; do cp -r content "$made/$system/content"; mkdir "$made/$system/packs"; cp -l "$packs"/* "$made/$system/packs"; done
 # Without a screen: Godot shows some faults in a window even when it runs headless.
 env -u DISPLAY -u WAYLAND_DISPLAY timeout 120 "$made/linux/FortMisfits" --headless -- --once 9>&- > "$PWD/.build/release-start.log" 2>&1 || true
 grep "Fort Misfits $version+" .build/release-start.log && ! grep -E "ERROR|Unhandled" .build/release-start.log || stop "the game does not start, or has another number."

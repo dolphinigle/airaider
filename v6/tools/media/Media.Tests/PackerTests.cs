@@ -43,6 +43,17 @@ public sealed class PackerTests : IDisposable
     }
 
     [Fact]
+    public void ABuildThatSharesThePacksKeepsThemAsTheyWere()
+    {
+        Pack("packs", File("a", 1, 2), File("b", 4));
+        // Whoever holds the old file open has the same as a build it is linked into.
+        using var old = new FileStream(_folder["packs/group-01.pack"], FileMode.Open, FileAccess.Read, FileShare.ReadWrite | FileShare.Delete);
+        Pack("packs", File("a", 1, 2), File("b", 4), File("c", 7));
+        Assert.Equal(3, old.Length);
+        Assert.Equal([1, 2, 4, 7], System.IO.File.ReadAllBytes(_folder["packs/group-01.pack"]));
+    }
+
+    [Fact]
     public void AFullPackIsFollowedByTheNext()
     {
         Pack("packs", File("a", 1, 2, 3), File("b", 4, 5, 6), File("c", 7));

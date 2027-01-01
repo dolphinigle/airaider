@@ -46,6 +46,15 @@ public sealed class Pack
     public static Pack New(string folder, string group, int number) =>
         new(Path.Combine(folder, $"{group}-{number:00}"), new SortedDictionary<string, Entry>(StringComparer.Ordinal));
 
+    /// <summary>A file of its own, before anything is added: builds that were put up share the old one with these packs, and theirs must stay as it was sent.</summary>
+    public void PartFromOlder()
+    {
+        if (!File.Exists(Data)) return;
+        var beside = _path + ".new";
+        File.Copy(Data, beside, overwrite: true);
+        File.Move(beside, Data, overwrite: true);
+    }
+
     /// <summary>Written beside the old one, then put in its place: whoever is interrupted keeps an index that is true.</summary>
     public void WriteIndex()
     {

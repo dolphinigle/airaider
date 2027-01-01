@@ -17,7 +17,7 @@ public sealed class Packer
     private readonly long _most;
     private readonly Func<byte[], byte[]> _quarter;
     private readonly List<Pack> _packs;
-    private readonly HashSet<Pack> _changed = [];
+    private readonly HashSet<Pack> _changed = [], _own = [];
 
     public Packer(string folder, Func<byte[], byte[]> quarter, long most = 512_000_000)
     {
@@ -91,6 +91,8 @@ public sealed class Packer
         var last = _packs.Where(p => p.Group == made.Group).MaxBy(p => p.Number);
         if (last is null || last.Length + made.Bytes.Length > _most)
             _packs.Add(last = Pack.New(_folder, made.Group, (last?.Number ?? 0) + 1));
+        if (_own.Add(last))
+            last.PartFromOlder();
         var (width, height) = Shape.Of(made.Bytes);
         var entry = new Entry(last.Length, made.Bytes.Length, width, height, Entry.SumOf(made.Bytes));
         using (var data = new FileStream(last.Data, FileMode.Append))
