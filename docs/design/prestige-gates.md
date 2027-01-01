@@ -1,6 +1,6 @@
 # Buildings that open at a Prestige tier
 
-**Draft, folder 4, 2 January 2027; the designer has not said yes yet.** The ruling: D-1103 points 4371, 4372 and the one of 2 January ("do not swap recruit and potion"). Page: https://claude.ai/artifact/49e1VsGjJupbprKXUpEJjh. **The ladder's rewards stay exactly as they are.** Each building opens on the first step of its tier. Weeks are the balance paper's.
+**ON HOLD (2 January 2027): the designer first settles with folder 2 how the queued opening events (4398) and the Prestige rewards fit together; don't ask, don't build.** Draft of folder 4. The ruling: D-1103 points 4371, 4372 and the one of 2 January ("do not swap recruit and potion"). Page: https://claude.ai/artifact/49e1VsGjJupbprKXUpEJjh. **The ladder's rewards stay exactly as they are.** Each building opens on the first step of its tier. Weeks are the balance paper's.
 
 | Prestige | Tier | About week | Opens | What goes with it | Goal that appears |
 |---|---|---|---|---|---|

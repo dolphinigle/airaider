@@ -1,0 +1,204 @@
+{
+ "groups": {
+  "work-toggle": [
+   "Uses {good}",
+   "Increases Effectiveness"
+  ],
+  "need-toggle": [
+   "Uses {good}",
+   "Improves {need}"
+  ],
+  "makes": [
+   "Can make {good}"
+  ],
+  "supplies": [
+   "Uses more of its goods",
+   "Increases Effectiveness further"
+  ],
+  "seat": [
+   "One more {job} can work here"
+  ]
+ },
+ "stats": {
+  "Effectiveness": [
+   "Increases Effectiveness"
+  ],
+  "BattleItemUpkeep": [
+   "Battle items use fewer goods"
+  ],
+  "RelicStrength": [
+   "Relics are stronger"
+  ],
+  "Keeping": [
+   "Fewer goods go bad"
+  ],
+  "EscapeGap": [
+   "Escapes happen less often"
+  ]
+ },
+ "menu": {
+  "auto": [
+   "Chooses by itself",
+   "what each tile makes"
+  ],
+  "gold-level": "as the stat the building raises",
+  "tier": "as the stat the building raises, where it has one; then \"New upgrades to buy\""
+ },
+ "own": {
+  "infirmary/seat-patient": [
+   "One more bed for the wounded"
+  ],
+  "dormitory/room": [
+   "Beds for 4 more mercs"
+  ],
+  "prison/room": [
+   "Room for 4 more thralls",
+   "and 4 more captives"
+  ],
+  "inn/mercs-wanted-sign": [
+   "Choose a skill",
+   "Recruits are more likely to have it"
+  ],
+  "inn/races-wanted-notice": [
+   "Choose races and genders",
+   "Recruits are likely to match"
+  ],
+  "inn/sketched-notice": [
+   "Recruits are very likely to match",
+   "the races and genders you choose"
+  ],
+  "inn/painted-notice": [
+   "Recruits nearly always match",
+   "the races and genders you choose"
+  ],
+  "captive-market/captive-order-book": [
+   "Choose a skill",
+   "Captives are more likely to have it"
+  ],
+  "captive-market/catch-list": [
+   "Choose races and genders",
+   "Captives are likely to match"
+  ],
+  "captive-market/captive-sketches": [
+   "Captives are very likely to match",
+   "the races and genders you choose"
+  ],
+  "captive-market/traffickers-map": [
+   "Captives nearly always match",
+   "the races and genders you choose"
+  ],
+  "contracts-office/captive-buyers-board": [
+   "One more side quest about captives"
+  ],
+  "contracts-office/second-notice-board": [
+   "One more side quest about goods or loans"
+  ],
+  "dormitory/own-comforts": [
+   "Gives each merc a comfort of their own",
+   "Improves Quarters"
+  ],
+  "dormitory/fine-own-comforts": [
+   "Gives each merc a finer comfort",
+   "Improves Quarters further"
+  ],
+  "dormitory/lavish-own-comforts": [
+   "Gives each merc a lavish comfort",
+   "Improves Quarters further"
+  ],
+  "holiday-room/thralls-welcome": [
+   "Thralls can go on vacation too"
+  ],
+  "market/winter-stall": [
+   "You can buy goods in winter",
+   "at twice the price"
+  ],
+  "war-room/region-map": [
+   "Medium quests appear"
+  ],
+  "war-room/danger-map": [
+   "Hard quests appear"
+  ],
+  "war-room/nightmare-map": [
+   "Nightmare quests appear"
+  ],
+  "war-room/scout-reports": [
+   "Choose a reward you want",
+   "Quests offer it 4 times as often"
+  ],
+  "war-room/informants-letters": [
+   "Quests offer the reward you want",
+   "6 times as often"
+  ],
+  "war-room/spymaster-s-desk": [
+   "Quests offer the reward you want",
+   "8 times as often"
+  ],
+  "war-room/captain-s-orders": [
+   "Choose a reward you don't want",
+   "Quests seldom offer it"
+  ],
+  "warehouse/relic-combining-bench": [
+   "Make one relic out of two"
+  ],
+  "arsenal/smoke-bombs": [
+   "New battle item:",
+   "{item:blinding-smoke}"
+  ],
+  "arsenal/chilling-elixirs": [
+   "New battle item:",
+   "{item:chilling-elixir}"
+  ],
+  "arsenal/climbing-ropes": [
+   "New battle item:",
+   "{item:climbing-rope}"
+  ],
+  "arsenal/weapon-coating-jars": [
+   "New battle items:",
+   "{item:corrosive-coating}",
+   "{item:soulbane-coating}",
+   "{item:venom-coating}"
+  ],
+  "arsenal/bomb-bins": [
+   "New battle items:",
+   "{item:dark-bomb}",
+   "{item:shrapnel-bomb}",
+   "{item:spirit-bomb}"
+  ],
+  "arsenal/healing-draughts": [
+   "New battle item:",
+   "{item:healing-draught}"
+  ],
+  "arsenal/map-shelf": [
+   "New battle item:",
+   "{item:map}"
+  ],
+  "arsenal/scroll-rack": [
+   "New battle items:",
+   "{item:fire-ward-scroll}",
+   "{item:frost-ward-scroll}",
+   "{item:storm-ward-scroll}"
+  ],
+  "arsenal/acid-weapon-coating": [
+   "New battle item:",
+   "{item:melting-coating}"
+  ],
+  "arsenal/blessing-bowl": [
+   "New battle items:",
+   "{item:null-ward}",
+   "{item:vigil-charm}",
+   "{item:withering-rite}"
+  ],
+  "arsenal/padded-jackets": [
+   "New battle item:",
+   "{item:padded-jack}"
+  ],
+  "arsenal/smelling-salts": [
+   "New battle item:",
+   "{item:smelling-salts}"
+  ],
+  "arsenal/turn-undead-scrolls": [
+   "New battle item:",
+   "{item:turn-undead-scroll}"
+  ]
+ }
+}
