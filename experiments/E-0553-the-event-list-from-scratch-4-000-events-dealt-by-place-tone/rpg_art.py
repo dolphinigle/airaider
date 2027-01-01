@@ -4,7 +4,7 @@ python3 rpg_art.py draw SET [LANES]   -> raw/gentle/pics/ID.png"""
 import glob, json, os, re, subprocess, sys
 from concurrent.futures import ThreadPoolExecutor
 import rest_art as R
-FIRST = 8204; PT, WORDS = (4322, 'the 4 pictures look ok') if not os.environ.get('PILOT') else {'1': (4325, 'pilot some images pls'), '2': (4328, 'create one piecture from ALL of thoese'), '3': (4329, 'pls add a 3* event'), '4': (4331, 'some of them are stil missing sample images'), '5': (4332, 'it should be obvious the bystanders are gawking at their bodies')}[os.environ['PILOT']]
+FIRST = 8204; PT, WORDS = (4322, 'the 4 pictures look ok') if not os.environ.get('PILOT') else {'1': (4325, 'pilot some images pls'), '2': (4328, 'create one piecture from ALL of thoese'), '3': (4329, 'pls add a 3* event'), '4': (4331, 'some of them are stil missing sample images'), '5': (4332, 'it should be obvious the bystanders are gawking at their bodies'), '6': (4334, 'go ahead and write and draw them all')}[os.environ['PILOT']]
 EV = [{'id': f'e{FIRST + n}', 'kind': 'drawn', 'cat': 'Classic adventures', 'row': 'One of our company', 'thing': '', **json.loads(l)} for n, l in enumerate(list(open('table/rpg/written.jsonl')) + list(open('table/rpg/written2.jsonl')) + list(open('table/rpg/written3.jsonl')))]
 R.ALL = R.ALL + EV; R.E.update({e['id']: R.free(e) for e in EV})
 NOTE = ". A classic of role-playing games, light, warm and a little sexy, safe for work. Our own people are the picture: grown, very attractive adults of popular peoples with hot bodies, seen from head to knee at least. Who is bare-chested or in underclothes is so because the story says it, and everything that must be covered is covered by opaque cloth. Simple poses: every person has their own two arms free of the others'"
@@ -34,6 +34,10 @@ For each card: two to four plain sentences, 35 to 75 words. Say what {A} (and {B
 - An injury: the moment of the accident, startled, no blood and no wound.
 - No writing anywhere. All are grown adults.
 - Somebody who is being caught never smiles. A dead or cooked dragon or lizard shows no head.
+- A captive is furious and ashamed and strains against the rope, while our own people are hot, busy and in charge. People who gawk are drawn with their faces to us and their eyes fixed on the bodies.
+- Hips and backsides are always covered by trousers, a skirt or a thick towel, and you say so when somebody is half dressed. Nobody is tiny or childlike: a small demon or sprite has an old, bearded or plainly grown-up face and body.
+- Where the card says that a figure is always a woman or a man (the Lady of the Lake, the witch), keep it.
+- "Already drawn" under a card tells you the picture of a sister version: same story, same things in it, but choose another view or another second of it.
 - The four versions of one event: the same story, each another moment or view of it, so that the pictures differ.
 Answer only with JSON lines: {"id": "...", "moment": "...", "keep": N}, where N is how many of the story's first sentences the picture needs (usually up to the one that tells the moment; leave off what came after and what it paid).
 The cards:
@@ -41,9 +45,10 @@ The cards:
 def ask_moments(*want):
     """python3 rpg_art.py ask_moments [ID..]  -> moments.json for every story without one, or only for these"""
     L = [(f"{e['id']}-{c['v']}", c, e) for e in EV for c in e['cards'] if f"{e['id']}-{c['v']}" not in MO and (not want or f"{e['id']}-{c['v']}" in want) and not os.path.exists(f"raw/gentle/pics/{e['id']}-{c['v']}.png")]
-    half = [L] if len(L) < 40 else [L[:len(L)//2//4*4], L[len(L)//2//4*4:]]
-    def go(X): return subprocess.run(['claude', '-p', '--model', 'opus', '--effort', 'medium'], input=ASK + '\n'.join(f"{i} | {c['who']} | {c['title']}: {c['text']}" for i, c, e in X), capture_output=True, text=True).stdout
-    with ThreadPoolExecutor(2) as ex: out = '\n'.join(ex.map(go, half))
+    ev = list(dict.fromkeys(e['id'] for i, c, e in L)); half = [[x for x in L if x[2]['id'] in ev[k:k + 8]] for k in range(0, len(ev), 8)]
+    def sis(e): return ''.join(f"\n   Already drawn, {e['id']}-{c['v']}: {MO[e['id'] + '-' + str(c['v'])][0]}" for c in e['cards'] if f"{e['id']}-{c['v']}" in MO)
+    def go(X): return subprocess.run(['claude', '-p', '--model', 'opus', '--effort', 'medium'], input=ASK + '\n'.join(f"{i} | {c['who']} | {c['title']}: {c['text']}" + (sis(e) if n + 1 == len(X) or X[n + 1][2] is not e else '') for n, (i, c, e) in enumerate(X)), capture_output=True, text=True).stdout
+    with ThreadPoolExecutor(4) as ex: out = '\n'.join(ex.map(go, half))
     for l in out.split('\n'):
         if l.strip().startswith('{"id"'): r = json.loads(l); MO[r['id']] = [r['moment'], r['keep']]
     json.dump(MO, open('table/rpg/moments.json', 'w'), indent=1, ensure_ascii=False); print(len(L), 'asked,', [i for i, c, e in L if i not in MO], 'missing')
