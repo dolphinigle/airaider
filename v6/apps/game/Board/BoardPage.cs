@@ -4,6 +4,8 @@ using Misfits.Game.Fort.Page.Held;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Pieces;
 using Misfits.Quests;
+using Misfits.Stock;
+using Misfits.Trade;
 using Misfits.Views;
 
 namespace Misfits.Game.Board;
@@ -12,8 +14,9 @@ namespace Misfits.Game.Board;
 /// The quest board (picture quest-1-selection): the week's notices three across, and at the right the map with the place above it where the side quests hang
 /// once there is a Contracts Office. The board is the same from the first week on.
 /// </summary>
+/// <param name="stock">What the fort's page knows of a good.</param>
 /// <param name="opens">The squad for the one that is pressed: nothing is to be confirmed (D-1103 point 4390).</param>
-internal sealed partial class BoardPage(KitTools kit, Playing playing, QuestAnswers answers, Action<Id<Quest>> opens, Action closes) : Screen<QuestBoardView>
+internal sealed partial class BoardPage(KitTools kit, Playing playing, QuestAnswers answers, Func<Key<Good>, GoodView?> stock, Action<Id<Quest>> opens, Action closes) : Screen<QuestBoardView>
 {
     private const int Across = 3;
     private const float Edge = 16, Gap = 20, HeadHigh = 52, Bar = 60, MapShape = 9f / 16, Frame = 18;
@@ -26,12 +29,13 @@ internal sealed partial class BoardPage(KitTools kit, Playing playing, QuestAnsw
     private readonly SignButton _close = new(kit, "cross", Line.Of("kit/close"), closes);
     private readonly Ornament _plaque = new(kit, "week-plaque"), _frame = new(kit, "map-frame");
     private readonly PictureBox _wood = new(kit, Wood, fills: true);
+    private readonly SideBoard _sides = new(kit, playing, stock);
     private ScrollList? _list;
 
     public override void _Ready()
     {
         _list = new(kit, NoticeSlot.High, () => new NoticeSlot(new(kit, opens), new(kit, Line.Of("board/call-back"), () => playing.Does(new ClearSquad()), size: ButtonSize.Small)), Fill, Line.Of("board/nothing")) { Columns = Across };
-        foreach (Control part in new Control[] { _wood, _title, _plaque, _week, _list, _map, _frame, _close }) AddChild(part);
+        foreach (Control part in new Control[] { _wood, _title, _plaque, _week, _list, _map, _frame, _sides, _close }) AddChild(part);
         Resized += Place;
         Place();
     }
@@ -40,7 +44,14 @@ internal sealed partial class BoardPage(KitTools kit, Playing playing, QuestAnsw
     {
         // A chance may have been found since, which no view knows of.
         if (!Show(game.QuestBoardView())) _list?.Show(View.Notices.Count);
+        _sides.ShowNow(game);
     }
+
+    /// <summary>The drawer of this side quest.</summary>
+    public void OpenSide(Id<SideQuest> quest) => _sides.Open(quest);
+
+    /// <summary>Escape: first the drawer.</summary>
+    public bool StepBack() => _sides.Close();
 
     protected override void Lay(QuestBoardView? before)
     {
@@ -70,5 +81,8 @@ internal sealed partial class BoardPage(KitTools kit, Playing playing, QuestAnsw
         (_list.Position, _list.Size) = (new(Edge, HeadHigh), new(left, Size.Y - HeadHigh));
         (_frame.Position, _frame.Size) = (new(right, Size.Y - Edge - high), new(wide, high));
         (_map.Position, _map.Size) = (_frame.Position + new Vector2(Frame, Frame), _frame.Size - 2 * new Vector2(Frame, Frame));
+        // The side quests hang over the map, and their drawer comes in under the title.
+        (_sides.Position, _sides.Size) = (new(0, HeadHigh), new(Size.X, Size.Y - HeadHigh));
+        _sides.Wood = new(right, 0, wide, _frame.Position.Y - HeadHigh - 4);
     }
 }

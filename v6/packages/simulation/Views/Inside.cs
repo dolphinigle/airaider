@@ -5,6 +5,7 @@ using Misfits.Items;
 using Misfits.Needs;
 using Misfits.Quests;
 using Misfits.Relics;
+using Misfits.Trade;
 using Misfits.Training;
 using Misfits.Units;
 using Misfits.Vacation;
@@ -38,6 +39,8 @@ public sealed record InsideView(Key<BuildingKind> Building, Line Name, Line Abou
     public WarRoomView? WarRoom { get; init; }
     /// <summary>None: it opens no battle items.</summary>
     public ArsenalView? Arsenal { get; init; }
+    /// <summary>None: nobody asks for anything here.</summary>
+    public ContractsView? Contracts { get; init; }
 }
 
 /// <param name="Without">Of those who should have one.</param>
@@ -73,6 +76,7 @@ public static class InsideShown
             Holiday = Has<GivesVacation>() ? reading.HolidayView() : null,
             WarRoom = Has<OpensBoard>() ? reading.WarRoomView() : null,
             Arsenal = Has<OpensBattleItems>() ? reading.ArsenalView() : null,
+            Contracts = Has<BringsSideQuests>() ? reading.ContractsView(building) : null,
         };
 
         bool Has<T>() where T : Ability => reading.Def(building).Can.OfType<T>().Any();
