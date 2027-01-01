@@ -18,6 +18,8 @@ public sealed record Playing(Func<Reading?> Game, Func<Command, bool> Does, Acti
 {
     /// <summary>Opens the teaching screen, with this lesson beside its list. None: whatever is best.</summary>
     public Action<LessonAsked?> Teaches { get; init; } = _ => { };
+    /// <summary>Opens the popup of something that was asked about.</summary>
+    public Action<Topic> AsksOf { get; init; } = _ => { };
 }
 
 /// <summary>

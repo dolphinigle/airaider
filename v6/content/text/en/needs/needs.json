@@ -1,12 +1,12 @@
 {
-  "clothing": {"name": "Clothing"},
-  "discipline": {"name": "Discipline"},
-  "drink": {"name": "Drink"},
-  "entertainment": {"name": "Entertainment"},
-  "food": {"name": "Food"},
-  "hygiene": {"name": "Hygiene"},
-  "medicine": {"name": "Medicine"},
-  "quarters": {"name": "Quarters"},
-  "thrall-food": {"name": "Food"},
-  "wellbeing": {"name": "Wellbeing"}
+  "clothing": {"name": "Clothing", "flavor": "Something warm, and without holes."},
+  "discipline": {"name": "Discipline", "flavor": "They remember who gives the orders."},
+  "drink": {"name": "Drink", "flavor": "A cup of something at the end of the day."},
+  "entertainment": {"name": "Entertainment", "flavor": "Something to do in the evening."},
+  "food": {"name": "Food", "flavor": "Nobody fights well on an empty stomach."},
+  "hygiene": {"name": "Hygiene", "flavor": "Soap, hot water and clean sheets."},
+  "medicine": {"name": "Medicine", "flavor": "Somebody looks after them when they are ill."},
+  "quarters": {"name": "Quarters", "flavor": "A room with a door that shuts."},
+  "thrall-food": {"name": "Food", "flavor": "Enough to work on, and no more."},
+  "wellbeing": {"name": "Wellbeing", "flavor": "A little air and a little rest."}
 }

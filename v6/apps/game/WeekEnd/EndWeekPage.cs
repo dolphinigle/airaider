@@ -90,7 +90,7 @@ internal sealed partial class EndWeekPage : Control, IOpenPage
     private void LayLeft(EndOfWeekView view)
     {
         Clear(_left);
-        Lie(_left, new Words(_kit, Line.Of("end-week/title", ("week", Amount.Of(view.Week))), TextSize.Key, Weight.Heavy) { GivesWay = true }, new(0, 22, LeftWide, 74));
+        Lie(_left, new Words(_kit, Line.Of("end-week/title", ("week", Amount.Of(view.Week))), TextSize.Key, Weight.Heavy) { GivesWay = true, Least = 24 }, new(0, 22, LeftWide, 74));
         float y = RowsTop;
         foreach (BigTrouble what in view.Big)
         {

@@ -69,7 +69,7 @@ internal sealed partial class BigRow : Control
     private void Says(string sign, Line what, Control? under)
     {
         Put(new Icon(_kit, sign, null), new(0, (High - Sign) / 2, Sign, Sign));
-        Put(new Words(_kit, what, TextSize.Heading, Weight.Heavy) { Ink = Colours.Bad, GivesWay = true }, new(Said, under is null ? High / 2 - 24 : High / 2 - 44, SaidWide, 48));
+        Put(new Words(_kit, what, TextSize.Heading, Weight.Heavy) { Ink = Colours.Bad, GivesWay = true, Least = 18 }, new(Said, under is null ? High / 2 - 24 : High / 2 - 44, SaidWide, 48));
         if (under is not null) Put(under, new(Said, High / 2 + 4, SaidWide, 36));
     }
 
@@ -89,7 +89,7 @@ internal sealed partial class BigRow : Control
             Put(thing, new(x, (High - thing.Size.Y) / 2, thing.Size.X, thing.Size.Y));
             x += thing.Size.X + Gap;
         }
-        if (more > 0) Put(new Words(_kit, Line.Of("end-week/more", ("many", Amount.Of(more))), TextSize.Plain, Weight.Heavy) { GivesWay = true }, new(x + 2, High / 2 - 20, Size.X - ButtonWide - x - 8, 40));
+        if (more > 0) Put(new Words(Numbers.Change(Amount.Of(more)), TextSize.Strong, Weight.Heavy) { GivesWay = true }, new(x + 2, High / 2 - 20, Size.X - ButtonWide - x - 8, 40));
     }
 
     private UnitCard Person(PersonView who) => new(_kit, SortBy.Level, who, () => _ways.Person(who.Unit), Card);
@@ -192,7 +192,7 @@ internal sealed partial class SmallRow : Pressable
         Put(new Icon(kit, sign, null), new(10, 10, 56, 56));
         if (what is not SmallTrouble.SideQuestEnds ends)
         {
-            Put(new Words(kit, says, TextSize.Plain, Weight.Bold) { Wraps = true, GivesWay = true }, new(76, 6, wide - 126, High - 12));
+            Put(new Words(kit, says, TextSize.Plain, Weight.Bold) { GivesWay = true }, new(76, 6, wide - 126, High - 12));
             return;
         }
         Put(new Words(kit, says, TextSize.Plain, Weight.Bold) { GivesWay = true }, new(76, 6, wide - 90, 32));

@@ -2,6 +2,7 @@ using Godot;
 using Misfits.Calendar;
 using Misfits.Content;
 using Misfits.Core;
+using Misfits.Game.Asked;
 using Misfits.Fort;
 using Misfits.Game.Board;
 using Misfits.Game.Fort;
@@ -31,6 +32,7 @@ using Misfits.Modules;
 using Misfits.Quests;
 using Misfits.Records;
 using Misfits.Session;
+using Misfits.Needs;
 using Misfits.Stock;
 using Misfits.Units;
 using Misfits.Views;
@@ -100,7 +102,7 @@ internal sealed partial class OpenGame : Node
         _page = new(kit, Go);
         _page.SetAnchorsPreset(Control.LayoutPreset.FullRect);
         // While the week is being worked out nobody is moved: it goes on from the fort as it was.
-        _playing = new(() => _game is { IsWeekPlaying: false } game ? game.Reading : null, Do, SaysToWork, Inside, ShowGood) { Teaches = OpenTeaching };
+        _playing = new(() => _game is { IsWeekPlaying: false } game ? game.Reading : null, Do, SaysToWork, Inside, ShowGood) { Teaches = OpenTeaching, AsksOf = Ask };
         _page.CanPlay(_playing);
         _page.Built += (building, picture) => { if (_game is { } game) BuiltBox.Open(kit, open, game.Reading.Built(building), picture, () => Inside(building)); };
         ground.AddChild(_page);
@@ -300,6 +302,13 @@ internal sealed partial class OpenGame : Node
     private void ShowGood(Key<Good> good)
     {
         if (_game is { } game) GoodPopup.Open(_kit, _open, one => game.Reading.GoodPopup(one, _coming), good);
+    }
+
+    /// <summary>The popup of anything that was pressed while reading something else (popups.md, "Popup or page").</summary>
+    private void Ask(Topic topic)
+    {
+        if (_game is not { } game) return;
+        TopicPopups.Open(_kit, _open, new(one => game.Reading.TopicView(one, game.Reading.FortPageView(_coming), _coming), OpenPerson, ShowGood, Inside, OpenSpirits, need => (game.Reading.BuildingFor(need), game.Reading.Def(need).Whose)), topic);
     }
 
     /// <summary>A page over the fort. It is opened once: asked for again from itself, it stays.</summary>

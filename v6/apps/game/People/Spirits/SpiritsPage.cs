@@ -158,7 +158,7 @@ internal sealed partial class SpiritsPage : Control, IOpenPage
             SignButton place = SignButton.WithIcon(_kit, Signs.Of(row.Building), row.Name, () => _playing.Inside(row.Building), side);
             if (row.Page is null) place.WhyNot = [Line.Of("spirits/not-built")];
             Lie(_needs, place, new(4, y + (high - side) / 2, side, side));
-            Lie(_needs, new Words(_kit, row.Name, TextSize.Strong, Weight.Heavy) { GivesWay = true }, new(side + 14, y + high / 2 - 38, NameWide - side - 20, 36));
+            Lie(_needs, new Words(_kit, row.Name, TextSize.Strong, Weight.Heavy) { GivesWay = true, Least = 14 }, new(side + 14, y + high / 2 - 38, NameWide - side - 20, 36));
             Lie(_needs, row.Page is null ? new Words(_kit, Line.Of("spirits/not-built"), TextSize.Small, Weight.Bold) { GivesWay = true, Ink = Colours.Faint }
                 : row.Page.IsFree ? new Words(_kit, Line.Of("spirits/free"), TextSize.Small, Weight.Bold) { GivesWay = true, Ink = Colours.High }
                 : new Words(Numbers.Change(row.Gives), TextSize.Heading, Weight.Heavy) { Ink = row.Gives > Amount.Zero ? Colours.High : Colours.Bad }, new(side + 14, y + high / 2 - 2, NameWide - side - 20, 40));

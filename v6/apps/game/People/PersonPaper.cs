@@ -71,6 +71,9 @@ internal abstract partial class PersonPaper : Pressable
     /// <summary>Lays out who is shown.</summary>
     protected abstract void Lay(PersonView person);
 
+    /// <summary>Here stands something that has a popup. On a card and in a row a press is for the person, so there it is nothing.</summary>
+    protected virtual void Stands(Topic what, Rect2 where) { }
+
     protected string Say(Line line) => Kit.Book.Say(line);
 
     protected void Sign(string key, Line? name, Rect2 where)
@@ -162,6 +165,7 @@ internal abstract partial class PersonPaper : Pressable
             {
                 Rect2 place = places[i];
                 on.Frame(place, Colours.Card, Colours.Ink.Lerp(Colours.Card, .45f), 1.5f, 8);
+                Stands(new Topic.OfMark(person.Marks[i].Kind, person.Marks[i].Key, person.Gender), place);
                 Sign(Signs.Of(person.Marks[i], person.Gender), null, new(place.Position + new Vector2(Inside - 3, 2), high - 4, high - 4));
                 on.Text(Say(person.Marks[i].Name), new(place.Position.X + Inside + high, place.Position.Y, place.Size.X - high - Inside - 2, high), size, Colours.Ink, Weight.Bold);
             }
@@ -181,6 +185,7 @@ internal abstract partial class PersonPaper : Pressable
             float sign = isTall ? own.Size.Y * .55f : own.Size.Y;
             if (Sort is { Kind: SortKind.Attribute } sort && sort.Of == of.Attribute.Name) Under.Frame(own.Grow(-1), Colours.PickedCard, Sorted, 3, 6);
             Sign(Signs.Of(of.Attribute), Line.Of($"units/attributes/{of.Attribute}/name"), new(own.Position.X + (isTall ? (wide - sign) / 2 : 2), own.Position.Y, sign, sign));
+            Stands(new Topic.OfAttribute(of.Attribute), own);
             Rect2 number = isTall ? new(own.Position.X, own.Position.Y + sign, wide, own.Size.Y - sign) : new(own.Position.X + sign + 5, own.Position.Y, wide - sign - 7, own.Size.Y);
             int size = (int)(isTall ? number.Size.Y * .72f : number.Size.Y * .76f);
             if (isExact) Exact(of.Born, of.Bonus, number, size);

@@ -13,7 +13,7 @@ public sealed record OwnComforts(int Tier) : Ability;
 
 /// <param name="Whose">Mercs have needs of their own, thralls others.</param>
 /// <param name="Missed">What it takes from Morale when somebody gets nothing at all of it.</param>
-[Words("name")]
+[Words("name", "flavor")]
 public sealed record Need(Key<Need> Key, int Order, Standing Whose, [property: FromBalance] Amount Missed) : IRow<Need>
 {
     public bool IsBasic { get; init; }
@@ -41,7 +41,7 @@ public sealed record Comfort(Key<Comfort> Key, int Tier) : IRow<Comfort>
 }
 
 /// <summary>Something that weighs on somebody or lifts them. Whoever gives it may say other points and weeks.</summary>
-[Words("name")]
+[Words("name", "flavor")]
 public sealed record MoodKind(Key<MoodKind> Key) : IRow<MoodKind>
 {
     /// <summary>In hundredths of what the next level of the merc or thrall needs.</summary>

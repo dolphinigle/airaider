@@ -34,8 +34,8 @@ public sealed partial class Words : Control
     /// <summary>In one line that may be shorter than the text: the text gives way, not what stands beside it.</summary>
     public bool GivesWay { get; init; }
     public bool IsSlanted { get; init; }
-    /// <summary>How small the letters may get before a line is broken. For a name that has one line and no more.</summary>
-    public int Least { get; init; } = Smallest;
+    /// <summary>How small the letters may get before a line is broken. None: not very small. For a name that has one line and no more.</summary>
+    public int? Least { get; init; }
     /// <summary>How much of it is written already, 0 to 1, letter by letter. Its place is that of the whole text.</summary>
     public float Written { get; set { if (field != value) { field = value; QueueRedraw(); } } } = 1;
 
@@ -120,7 +120,7 @@ public sealed partial class Words : Control
         Set(_shown, Size.X);
         if (!Wraps)
         {
-            int least = Math.Max(Least, (int)((int)_size * (Least < Smallest ? 0 : LeastBeforeBreaking)));
+            int least = Least ?? Math.Max(Smallest, (int)((int)_size * LeastBeforeBreaking));
             while (_shown > least && _set.GetLineCount() > 1) Set(--_shown, Size.X);
             // Two lines want more height; where there is none to be had, they get smaller still.
             if (_needs != (_needs = _set.GetLineCount() > 1 ? _set.GetSize().Y : 0)) UpdateMinimumSize();

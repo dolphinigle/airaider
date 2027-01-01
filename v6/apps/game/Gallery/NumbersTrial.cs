@@ -1,4 +1,7 @@
 using Misfits.Core;
+using Misfits.Fort;
+using Misfits.Game.Asked;
+using Misfits.Needs;
 using Misfits.Game.Fort.Page.Held;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Layers;
@@ -29,6 +32,32 @@ internal static class NumbersTrial
         open.Open(page, Layer.Page);
         Forecast coming = game.Forecast();
         page.Show(game.FortPageView(coming), coming);
+    }
+
+    /// <summary>"topic-trait" and so on: somebody of the company has it, or it stands in the fort.</summary>
+    public static void OpenTopic(KitTools kit, OpenThings open, string view)
+    {
+        Reading game = Company(kit, view == "topic-not-built" ? null : "full");
+        Forecast coming = game.Forecast();
+        PersonView avatar = game.Roster()[0];
+        Topic topic = view["topic-".Length..] switch
+        {
+            "trait" => new Topic.OfMark(MarkKind.Character, "brave", Units.Gender.Man),
+            "love" => new Topic.OfMark(MarkKind.Character, "lustful", Units.Gender.Woman),
+            "looks" => new Topic.OfMark(MarkKind.Body, "handsome", Units.Gender.Woman),
+            "background" => new Topic.OfMark(MarkKind.Background, avatar.Marks[0].Key, avatar.Gender),
+            "style" => new Topic.OfMark(MarkKind.Style, "melee/two-handed-heavy", Units.Gender.Man),
+            "people" => new Topic.OfPeople(new("elf")),
+            "attribute" => new Topic.OfAttribute(new("charisma")),
+            "skill" => new Topic.OfSkill(new("cooking")),
+            "injury" => new Topic.OfInjury(new("chest"), new(8), 1),
+            "mood" => new Topic.OfMood(new("got-married"), null),
+            "need" => new Topic.OfNeed(new("food")),
+            "not-built" => new Topic.OfBuilding(game.Defs<Misfits.Fort.BuildingKind>().First(kind => game.Standing(kind.Key) is null).Key),
+            "service" => new Topic.OfBuilding(new("mess-hall")),
+            _ => new Topic.OfBuilding(new("kitchen")),
+        };
+        TopicPopups.Open(kit, open, new(one => game.TopicView(one, game.FortPageView(coming), coming), _ => { }, _ => { }, _ => { }, _ => { }, need => (game.BuildingFor(need), game.Def(need).Whose)), topic);
     }
 
     private static Playing Of(Reading game) => new(() => game, _ => false, (_, _, _) => { }, _ => { }, _ => { });
