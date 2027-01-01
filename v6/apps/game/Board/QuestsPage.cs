@@ -59,6 +59,9 @@ internal sealed partial class QuestsPage : Control, IOpenPage
         ShowSquad(true);
     }
 
+    /// <summary>What this one of the squad could carry.</summary>
+    internal void OpenItems(int place) => _squad.OpenItems(place);
+
     private void ShowSquad(bool isOpen)
     {
         // What is covered isn't drawn.
