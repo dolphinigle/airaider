@@ -254,7 +254,6 @@ The numbers themselves, with sources and limits, stand on the owner's page.
 | Quests | `QuestGold` | 100% | Quests (Charisma, conditions); Units (traits); Events (pays more; harder for more) |
 | Quests | `FoeHp` | 100% | Quests (conditions); Events (this week's quest is harder) |
 | Quests | `LeadsSquad` | 100% | Relics (Squad leader) |
-| Prestige | `PrestigeMade` | 10 for each WP | nobody today |
 | Events | `EscapeGap` | 36 weeks | Fort (three locks) |
 
 A squad's friend, rival, leader and odd-quest factors are no `Stat`: Quests hands them to Fight (`SquadFactors`). So are loot weights: whoever pulls hands them to Finds.
@@ -270,7 +269,6 @@ A squad's friend, rival, leader and odd-quest factors are no `Stat`: Quests hand
 | Units | `Wound` | Quests |
 | Units | `GiveXp` | Events |
 | Fort | `Win` | Records |
-| Items | `GiveItem` | Events |
 | Needs | `GivesMood` | Events |
 | Needs | `MeetsFree` | Events |
 | Captives | `MovesObedience` | Events |
@@ -278,6 +276,7 @@ A squad's friend, rival, leader and odd-quest factors are no `Stat`: Quests hand
 | Relations | `BecomeTied` | Events |
 | Relations | `Marry` | Events |
 | Relations | `ChildGoesOn` | Events |
+| Items | `GiveItem` | Prestige, Events |
 | Finds | `AddCovered` | Prestige, Events |
 | Quests | `AddCard` | Events |
 | Quests | `BeginQuestCondition` | Events |
@@ -392,7 +391,7 @@ Why each stands where it stands: [Week.md](Week.md) part 8. The forecast runs th
 | 8 | `ConversionsGoOn` | Captives | no | yes |
 | 9 | `TrainCaptives` | Captives | no | yes |
 | 10 | `SalesDone` | Trade | no | yes |
-| 11 | `Recount` | Prestige | no | yes |
+| 11 | `Count` | Prestige | no | yes |
 | 12 | `CountIdle`, then `Use` | Vacation, Needs | no | yes |
 | 13 | `CountHunger` | Needs | no | yes |
 | 14 | `PeopleMeet` | Relations | yes | no |

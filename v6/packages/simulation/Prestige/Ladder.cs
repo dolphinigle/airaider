@@ -1,0 +1,83 @@
+using Misfits.Calendar;
+using Misfits.Captives;
+using Misfits.Core;
+using Misfits.Finds;
+using Misfits.Fort;
+using Misfits.Stock;
+using Misfits.Work;
+
+namespace Misfits.Prestige;
+
+/// <summary>At least this well known, as it stands now.</summary>
+public sealed record TierAtLeast(Key<Tier> Tier) : Condition;
+
+/// <summary>The rungs, and what they bring: rewards once, people and a harder world for as long as they are reached.</summary>
+public static class Ladder
+{
+    private static readonly Derived<TheGame, Seq<Rung>> InOrder = new("the ladder", (reading, _) => reading.Defs<Rung>().OrderBy(rung => rung.At).ToSeq());
+    private static readonly Derived<TheGame, Seq<Tier>> TiersInOrder = new("tiers", (reading, _) => reading.Defs<Tier>().OrderBy(tier => tier.Order).ToSeq());
+    private static readonly Derived<TheGame, Tier> Now = new("tier of the company", (reading, _) => reading.Tiers().Last(tier => tier.From is not { } from || IsReached(reading, reading.Def(from))));
+
+    /// <summary>All rungs, the lowest first.</summary>
+    public static Seq<Rung> Rungs(this Reading reading) => reading.Get(InOrder);
+
+    public static Seq<Tier> Tiers(this Reading reading) => reading.Get(TiersInOrder);
+
+    /// <summary>None: it was never reached.</summary>
+    public static PaidRung? Paid(this Reading reading, Key<Rung> rung) => reading.Row(PrestigeState.Rungs.Table, rung);
+
+    /// <summary>The next one that gives something. None: all were reached once.</summary>
+    public static Rung? NextRung(this Reading reading) => reading.Rungs().FirstOrDefault(rung => reading.Paid(rung.Key) is null);
+
+    /// <summary>It falls when Prestige falls.</summary>
+    public static Tier TierNow(this Reading reading) => reading.Get(Now);
+
+    /// <summary>Those whose first reward waits for their event, the lowest first.</summary>
+    public static Seq<Key<Tier>> TiersWaiting(this Reading reading) => reading.Tiers().Where(tier => tier.From is { } from && reading.Paid(from) is { IsWaiting: true }).Select(tier => tier.Key).ToSeq();
+
+    /// <summary>With its event.</summary>
+    public static void GiveTierReward(this Change change, Key<Tier> tier)
+    {
+        if (change.Now.Def(tier).From is not { } from || change.Now.Paid(from) is not { IsWaiting: true } paid) throw new InvalidOperationException($"Nothing waits for {tier}.");
+        change.Put(PrestigeState.Rungs, from, paid with { IsWaiting = false });
+        change.Give(change.Now.Def(from));
+    }
+
+    /// <summary>How many its rungs carry. Somebody on a quest costs none of them, and neither does a week of grace.</summary>
+    internal static IEnumerable<Bonus> Give(Reading reading, Stat stat)
+    {
+        if (stat == WorkModule.Manpower && reading.ManpowerOfRungs(rung => reading.Of(PrestigeState.Renown.Part).OnGrace || IsReached(reading, rung)) is { Hundredths: > 0 } more)
+            yield return new(Line.Of("prestige/ladder"), new WholeGame()) { Plus = more.Hundredths };
+        if (stat == FindsModule.WorldLevel && reading.TierNow() is { Order: > 1 } tier)
+            yield return new(reading.NameOf(tier.Key), new WholeGame()) { Plus = Amount.Of(tier.Order - 1).Hundredths };
+    }
+
+    /// <summary>Too little is left for people whom it once carried.</summary>
+    internal static bool CarriesFewer(this Reading reading) => reading.ManpowerOfRungs(rung => IsReached(reading, rung)) < reading.ManpowerOfRungs(_ => true);
+
+    /// <summary>All that are reached for the first time, in order.</summary>
+    internal static void PayRungs(this Change change)
+    {
+        Amount held = change.Now.Held(Holdings.Prestige);
+        while (change.Now.NextRung() is { } rung && rung.At <= held)
+        {
+            Tier? begins = change.Now.Tiers().FirstOrDefault(tier => tier.From == rung.Key);
+            change.Put(PrestigeState.Rungs, rung.Key, new(change.Now.Week(), IsWaiting: begins is not null));
+            change.Tell(new RungReached(rung.Key, IsWaiting: begins is not null));
+            if (begins is null) change.Give(rung);
+            else change.Tell(new TierReached(begins.Key));
+        }
+    }
+
+    private static void Give(this Change change, Rung rung)
+    {
+        bool takesCaptives = change.Now.Able<HoldsCaptives>().Count > 0;
+        Seq<Effect> gives = rung.Gives.Select(gift => gift is AddCovered { Kind: FindKind.Captive } captive && !takesCaptives ? captive with { Kind = FindKind.Recruit } : gift).ToSeq();
+        change.Do(gives, Cast.Nobody, Line.Of("prestige/rung", ("at", rung.At)));
+    }
+
+    private static Amount ManpowerOfRungs(this Reading reading, Func<Rung, bool> counts) =>
+        reading.Rungs().Where(rung => reading.Paid(rung.Key) is not null && counts(rung)).Aggregate(Amount.Zero, (sum, rung) => sum + rung.Manpower);
+
+    private static bool IsReached(Reading reading, Rung rung) => reading.Paid(rung.Key) is not null && rung.At <= reading.Of(PrestigeState.Renown.Part).AtHome;
+}

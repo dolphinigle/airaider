@@ -6,6 +6,7 @@ using Misfits.Epithets;
 using Misfits.Factions;
 using Misfits.Finds;
 using Misfits.Needs;
+using Misfits.Prestige;
 using Misfits.Quests;
 using Misfits.Relations;
 using Misfits.Relics;
@@ -46,6 +47,7 @@ internal static class Order
         Home(CaptivesModule.TrainCaptives),
         Home(TradeModule.SalesDone),
         Home(VacationModule.CountIdle),
+        Home(PrestigeModule.Count),
         Home(NeedsModule.Use),
         Home(NeedsModule.CountHunger),
         Hidden(RelationsModule.PeopleMeet),

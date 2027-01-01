@@ -39,10 +39,10 @@ Not here: a squad's packed battle items. They are part of the plan for a quest (
 | `GiveItem(item, howMany)` | Finds (loot, chests), Prestige, Events |
 | `GiveDrawnItem(dice, least, most)`: one item between two rarities | Prestige, the Warehouse's gift. An `Unseen` part of the step that asks |
 | `DealSkillFor(dice, kind, star)`: the skill one is for, where it is for one | Finds |
-| `WorthOf(item)`, `RarityOf(item)`, `NameOf(item)`, `EverGained` | Finds, Prestige |
+| `WorthOf(item)`, `RarityOf(item)`, `NameOf(item)` | Finds |
 | `OpenBattleItems`, `MayCarry(unit, item)`, `UpkeepOf(item, questWork)` | Quests, Fight |
 
-**Its own language, `Use`:** what an item does, one word in content for each way, each with its own check, its own list of what it can be pointed at (`Aim`: `AtUnit`), what can come of it with its chance, and whether its page is open. Relics adds two (`RerollsRelic`, `ExaltsRelic`) and `AtRelic`, so Items runs an orb without knowing what a relic is. The effect `GiveItem` of the shared language comes with its first user (Events).
+**Its own language, `Use`:** what an item does, one word in content for each way, each with its own check, its own list of what it can be pointed at (`Aim`: `AtUnit`), what can come of it with its chance, and whether its page is open. Relics adds two (`RerollsRelic`, `ExaltsRelic`) and `AtRelic`, so Items runs an orb without knowing what a relic is. The effect `GiveItem` of the shared language gives one by its name; the content check refuses one that doesn't come with such stars, or for a skill when it is for none.
 
 ## 5. Facts
 

@@ -11,13 +11,10 @@ public static class Inventory
     private static Refusal NotOpen => Refusal.Because("items/not-open");
 
     /// <summary>In the order of the kinds, each with the most stars first.</summary>
-    public static Seq<(Item Item, int HowMany)> Inventoried(this Reading reading) => reading.Of(ItemState.Piles.Table).Where(pile => pile.Value.Held > 0)
-        .OrderBy(pile => reading.Def(pile.Key.Kind).Order).ThenByDescending(pile => pile.Key.Star).Select(pile => (pile.Key, pile.Value.Held)).ToSeq();
+    public static Seq<(Item Item, int HowMany)> Inventoried(this Reading reading) => reading.Of(ItemState.Piles.Table)
+        .OrderBy(pile => reading.Def(pile.Key.Kind).Order).ThenByDescending(pile => pile.Key.Star).Select(pile => (pile.Key, pile.Value.HowMany)).ToSeq();
 
-    public static int CountOf(this Reading reading, Item item) => reading.Row(ItemState.Piles.Table, item)?.Held ?? 0;
-
-    /// <summary>Every item there ever was, each star and each skill by itself.</summary>
-    public static Seq<Item> EverGained(this Reading reading) => reading.Of(ItemState.Piles.Table).Keys.ToSeq();
+    public static int CountOf(this Reading reading, Item item) => reading.Row(ItemState.Piles.Table, item)?.HowMany ?? 0;
 
     public static Amount WorthOf(this Reading reading, Item item) => reading.Def(item.Kind) is var kind ? kind.Worths[PlaceOf(kind, item)] : default;
 
@@ -36,8 +33,7 @@ public static class Inventory
     {
         ArgumentOutOfRangeException.ThrowIfNegativeOrZero(howMany);
         PlaceOf(change.Now.Def(item.Kind), item);
-        Pile pile = change.Now.Row(ItemState.Piles.Table, item) ?? Pile.None;
-        change.Put(ItemState.Piles, item, new(pile.Held + howMany, pile.Gained + howMany));
+        change.Put(ItemState.Piles, item, new(change.Now.CountOf(item) + howMany));
         change.Tell(new ItemGained(item, howMany));
     }
 
@@ -68,17 +64,15 @@ public static class Inventory
 
     private static void TakeOne(Change change, Item item)
     {
-        Pile pile = change.Now.Row(ItemState.Piles.Table, item)!;
-        change.Put(ItemState.Piles, item, pile with { Held = pile.Held - 1 });
+        if (change.Now.CountOf(item) is > 1 and var many) change.Put(ItemState.Piles, item, new(many - 1));
+        else change.Drop(ItemState.Piles, item);
     }
 
     /// <summary>Where its star stands among those of its kind. An item that can't be is a fault of whoever made it.</summary>
-    private static int PlaceOf(ItemKind kind, Item item)
-    {
-        int place = item.Star is { } star ? kind.Stars.TakeWhile(one => one != star).Count() : 0;
-        bool isOne = item.Star is null ? kind.Stars.Count == 0 : place < kind.Stars.Count;
-        if (!isOne || kind.NamesSkill == NamesSkill.Always && item.Skill is null || kind.NamesSkill == NamesSkill.Never && item.Skill is not null)
-            throw new ArgumentException($"There is no such item: {item}.");
-        return place;
-    }
+    private static int PlaceOf(ItemKind kind, Item item) => !IsOne(kind, item) ? throw new ArgumentException($"There is no such item: {item}.")
+        : item.Star is { } star ? kind.Stars.TakeWhile(one => one != star).Count() : 0;
+
+    /// <summary>Whether it comes in these stars, and for a skill or for none.</summary>
+    internal static bool IsOne(ItemKind kind, Item item) => (item.Star is { } star ? kind.Stars.Contains(star) : kind.Stars.Count == 0)
+        && kind.NamesSkill != (item.Skill is null ? NamesSkill.Always : NamesSkill.Never);
 }

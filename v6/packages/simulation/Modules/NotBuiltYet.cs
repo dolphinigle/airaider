@@ -1,6 +1,7 @@
 using Misfits.Calendar;
 using Misfits.Core;
 using Misfits.Factions;
+using Misfits.Prestige;
 using Misfits.Retirement;
 using Misfits.Units;
 
@@ -19,10 +20,6 @@ internal sealed class NotBuiltYet : Module
     {
         foreach (string name in Numbers) Number(name);
 
-        to.Says<GivesPrestige>();
-        to.Says<EarnsPrestige>();
-        to.Condition<TierAtLeast>((_, _, _) => false);
-        to.Condition<OwnBonusAtLeast>((_, _, _) => false);
         to.Fact<UnitCaughtAgain>();
         to.Condition<FoodLastsTheWinter>((_, _, _) => false);
         to.Condition<NobodyHungryAllWinter>((_, _, _) => false);
@@ -37,6 +34,7 @@ internal sealed class NotBuiltYet : Module
         to.Hear<WeekTurned>((change, _) => change.Unseen(unseen =>
         {
             foreach ((Key<Faction> faction, FirstTime what) in unseen.Now.FirstsWaiting()) unseen.GiveFirst(faction, what);
+            foreach (Key<Tier> tier in unseen.Now.TiersWaiting()) unseen.GiveTierReward(tier);
             foreach (Relation relation in unseen.Now.Relations())
                 if (relation.Stage == RelationStage.Due) unseen.BeginRelation(relation.Id);
                 else if (relation.Stage == RelationStage.Ending) unseen.EndRelation(relation.Id);

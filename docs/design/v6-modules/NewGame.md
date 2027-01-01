@@ -112,7 +112,7 @@ No step. Difficulty and flag may change between two weeks only.
 | 6 | A bed for each | Work, hearing `UnitJoined` | | |
 | 7 | First statuses between the three | Relations, hearing `UnitJoined` | | silently: a first impression is no news. **No family among them** (v5 rolls kin for later people only) |
 | 8 | The steps of goals and the decorations from the Profile; "The first quest" is followed | Records, Fort | | |
-| 9 | `Recount`: Prestige is counted for the first time | Prestige | | v5 `recountPrestige` |
+| 9 | nothing to call: Prestige counts itself when the Gate is built (Prestige part 4) | Prestige | | v5 `recountPrestige` |
 | 10 | The first quest board (`DealBoard`), the first paper (`Print`) | Quests, Records | yes | as in [Week.md](Week.md) |
 | 11 | `Draft` is emptied | NewGame | | |
 

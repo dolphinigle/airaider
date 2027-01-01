@@ -12,7 +12,7 @@ public sealed partial class FortLayout
     /// the fort"). The palisade runs on to there, so a fort never stands lost on empty ground (4288).
     /// </summary>
     public const float LandEnd = 836 * LandPicture.Unit;
-    private const float PalisadeFrom = 860, PalisadeApart = 1350;
+    private const float PalisadeFrom = 860, PalisadeOver = 40;
 
     // What stands before the palisade: which, how far from the fort's wall, and whether it is mirrored.
     private static readonly (string Name, float Away, bool IsFlipped)[] OnTheLeft =
@@ -103,17 +103,26 @@ public sealed partial class FortLayout
             _flags.Add(new(new(at + 7, 22 - foot.Y + 42), 520, IsHanging: false, 0));
         }
 
-        // From the fort's wall until nobody can see it any more; every other one turned round.
+        // From the fort's wall until nobody can see it any more; every other one turned round. The Gate's is narrower than the rest, and each reaches over the one before.
         void Palisade(string first, float wall, int outwards, float reaches)
         {
-            for (int piece = 0; piece * PalisadeApart < reaches; piece++)
-                Stand(piece == 0 ? first : "pal-wide", wall + outwards * (PalisadeFrom + piece * PalisadeApart), isFlipped: piece % 2 == 1);
+            string name = first;
+            float away = PalisadeFrom;
+            for (bool isFlipped = false; away - PalisadeFrom < reaches; isFlipped = !isFlipped)
+            {
+                Stand(name, wall + outwards * away, isFlipped);
+                away += (Wide(name) + Wide("pal-wide")) / 2 - PalisadeOver;
+                name = "pal-wide";
+            }
         }
+
+        float Wide(string name) => _pieces.Bare(name).Size.X * ScaleOf(name)!.Value;
+
+        float? ScaleOf(string name) => _pieces.Tall(name) / _pieces.Bare(name).Size.Y;
 
         void Stand(string name, float at, bool isFlipped)
         {
-            if (_pieces.Find(name) is not { } piece || _pieces.Tall(name) is not { } tall) return;
-            float scale = tall / _pieces.Bare(name).Size.Y;
+            if (_pieces.Find(name) is null || ScaleOf(name) is not { } scale) return;
             Put(Band.Yard, name, new(at, 22), new() { Scale = scale, IsFlipped = isFlipped });
         }
     }

@@ -3,6 +3,7 @@ using Misfits.Fort;
 using Misfits.TestCompany;
 using Misfits.Testing;
 using Misfits.Units;
+using Misfits.Week;
 using Misfits.Work;
 using Xunit;
 using static Misfits.TestCompany.Company;
@@ -75,5 +76,16 @@ public sealed class FortTests
         TopBarView bar = game.Now.FortPageView(coming: null).Bar;
         Assert.True(bar is { Morale: not null, Terror: not null, Hold: not null });
         Assert.Equal(1, bar.Injured);
+    }
+
+    [Fact]
+    public void TheBarShowsHowFarTheNextRewardIs()
+    {
+        TestGame game = New();
+        game.Hold(("prestige", 5.5));
+        Assert.Equal((1, 3, new RewardView(Share.Percent(50), Share.Percent(50))), Bar(coming: null)); // the first is at 11
+        Assert.Equal(new RewardView(Share.Percent(50), Share.Percent(91)), Bar(game.Now.Forecast()).Next); // the Gate gives 10
+
+        (int Tier, int Grace, RewardView Next) Bar(Forecast? coming) => game.Now.FortPageView(coming).Bar is var bar ? (bar.Tier, bar.Prestige.Grace, bar.Prestige.Next!) : default;
     }
 }

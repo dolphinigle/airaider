@@ -8,6 +8,7 @@ using Misfits.Fort;
 using Misfits.Items;
 using Misfits.Modules;
 using Misfits.Needs;
+using Misfits.Prestige;
 using Misfits.Quests;
 using Misfits.Relics;
 using Misfits.Stock;
@@ -25,7 +26,7 @@ namespace Misfits.TestCompany;
 public static class FullFort
 {
     public const int Mercs = 21, Thralls = 42, Retired = 100, Gone = 2_000;
-    private const int Tiles = 36, OnVacation = 4, Relics = 60, SpareRooms = 5, Unopened = 40, Waiting = 10, Weeks = 4, LowestSkill = 8, HighestSkill = 21, PlentyInStock = 5_000, Squad = 4;
+    private const int Tiles = 36, OnVacation = 4, Relics = 60, SpareRooms = 5, Unopened = 40, Waiting = 10, Weeks = 4, LowestSkill = 8, HighestSkill = 21, PlentyInStock = 5_000, EnoughForAll = 100_000_000, Squad = 4;
 
     private static readonly Lazy<TestGame> Model = new(() => Fill(new([.. GameModules.All(), new AllHandsModule()])));
     private static readonly Lazy<TestGame> OldModel = new(() => Age(Model.Value.Copy()));
@@ -38,7 +39,7 @@ public static class FullFort
     private static TestGame Fill(TestGame game)
     {
         game.Do(change => change.Found([Company.Dormitory, Company.WorkYard, new("gate"), new("war-room")]));
-        Stock(game, 100_000_000);
+        Stock(game, EnoughForAll);
         TheFactionsTeachUs(game);
         BuildAll(game);
         TheFactionsLikeUs(game);
@@ -49,6 +50,7 @@ public static class FullFort
         ThingsHappen(game);
         Stock(game, PlentyInStock);
         FillTheBoard(game);
+        BecomeFamous(game);
         return game;
     }
 
@@ -60,6 +62,7 @@ public static class FullFort
         {
             if (game.Now.Standing(building.Key) is null) game.Do(change => Build(change, building.Key));
             while (game.Now.Refuse(new RaiseTier(building.Key)) is null) game.Must(new RaiseTier(building.Key));
+            Stock(game, EnoughForAll); // with each tier of the Gate Prestige is counted anew
             if (building.HasTiles) game.Must(new BuyTiles([new(building.Key, Tiles)]));
         }
         // Some need another first.
@@ -197,6 +200,14 @@ public static class FullFort
         PromiseAll(game);
     }
 
+    /// <summary>The whole ladder is paid, and nearly everything there is was met once: each new thing is one among as many as there can be.</summary>
+    private static void BecomeFamous(TestGame game) => game.Do(change =>
+    {
+        foreach (Rung rung in change.Now.Rungs()) change.Put(PrestigeState.Rungs, rung.Key, new(change.Now.Week(), IsWaiting: false));
+        foreach (Measure collection in Enum.GetValues<Measure>().Where(collection => collection is not (Measure.PrestigeInUse or Measure.MoraleOrTerror)))
+            change.Put(PrestigeState.Collections, collection, new(Collection.Empty.Things.AddRange(Enumerable.Range(1, change.Now.HowManyThereAre(collection) - 1).Select(number => KeyValuePair.Create($"test-{number}", 1)))));
+    });
+
     /// <summary>Every side quest that somebody or something fits has its promise.</summary>
     private static void PromiseAll(TestGame game)
     {
@@ -251,7 +262,7 @@ public static class FullFort
         return game;
     }
 
-    /// <summary>Until Prestige and its rungs are built, the rest of the manpower comes from here.</summary>
+    /// <summary>A fort put together by a script doesn't earn what carries them all. Nobody has to stop working over that.</summary>
     public sealed class AllHandsModule : Module
     {
         public override void Add(Registry to) => to.Gives((_, stat) => stat.Name == WorkModule.Manpower.Name ? [new Bonus(Line.Of("test/all-hands"), new WholeGame()) { Plus = Amount.Of(Mercs + Thralls).Hundredths }] : []);

@@ -19,11 +19,8 @@ internal sealed partial class PrestigePart : Control
         _row.AddThemeConstantOverride("separation", 4);
         _row.AddChild(BarThing.Number(prestige.Free));
         if (BarThing.Change(prestige.Change) is { } change) _row.AddChild(change);
-        if (prestige.Grace is { } grace)
-        {
-            _row.AddChild(new Icon(kit, "time/grace-weeks", null) { CustomMinimumSize = new(22, 22) });
-            _row.AddChild(new Words(Numbers.Rounded(Amount.Of(grace)), TextSize.Small, Weight.Bold));
-        }
+        _row.AddChild(new Icon(kit, "time/grace-weeks", null) { CustomMinimumSize = new(22, 22) });
+        _row.AddChild(new Words(Numbers.Rounded(Amount.Of(prestige.Grace)), TextSize.Small, Weight.Bold));
         AddChild(_row);
         if (prestige.Next is null)
         {

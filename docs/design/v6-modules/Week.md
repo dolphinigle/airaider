@@ -77,7 +77,7 @@ None.
 | 8 | `ConversionsGoOn`: who recovers is a week further; then this week's conversions happen, to a merc or a thrall, the weeks to recover by the teacher's work | Captives | no | **yes** | After the work it lives on; before the needs and the wages, since the new merc eats and is paid this week (v5 week/index.ts:104) |
 | 9 | `TrainCaptives`: Obedience from the Classroom's work | Captives | no | **yes** | Before 10: who is trained this week can be sold this week |
 | 10 | `SalesDone`: captives sold and handed over, relics and goods delivered, their gold | Trade | no | **yes** | At End week, not before (2221). *Claude's:* before wages, so the gold can pay them |
-| 11 | `Recount`: Prestige is counted from what ran; the grace week is used if it is short | Prestige | no | **yes** | It hangs on 6, and Morale hangs on it (1291) |
+| 11 | `Count`: Prestige is counted from what ran; the grace week is used if it is short | Prestige | no | **yes** | It hangs on 6, and Morale hangs on it (1291) |
 | 12 | `CountIdle`: who of the idle is on vacation (Vacation); then `Use`: needs and dreads draw their goods | Vacation, Needs | no | **yes** | After 6 and 8; `CountIdle` first, since who is on vacation uses 90% less |
 | 13 | `CountHunger`: hunger and thirst are counted; whoever was short three weeks in a row leaves, one a week at most | Needs | no | **yes** | Straight after 12. Before the wages: who leaves draws none |
 | 14 | `PeopleMeet`: friends, rivals, couples; whose wedding, birth, first birthday or return falls in the coming week; their moods | Relations | **yes** | no | After the quest and the work (who was together), before Morale, so the moods count now |

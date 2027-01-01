@@ -26,7 +26,6 @@ public sealed class InventoryTests
         Assert.Equal(new ItemSold(item, Amount.Of(gold)), Assert.Single(_game.Must(new SellItem(item)).OfType<ItemSold>()));
         Assert.Equal(before + Amount.Of(gold), _game.Now.Held(Holdings.Gold));
         Assert.Equal(0, _game.Now.CountOf(item));
-        Assert.Equal([item], _game.Now.EverGained());
     }
 
     [Fact]

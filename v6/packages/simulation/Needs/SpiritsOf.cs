@@ -105,7 +105,7 @@ public static class SpiritsOf
         List<Entry> reasons = [.. sum.Why.Where(bonus => bonus.Plus != 0).Select(bonus => new Entry(new(bonus.Plus), bonus.Why))];
         Amount before = reasons.Aggregate(basis, (all, one) => all + one.Amount), now = before;
         foreach (Bonus bonus in sum.Why.Where(bonus => bonus.Share != Share.None && before > Amount.Zero)) Add(before * bonus.Share, bonus.Why);
-        foreach (Bonus bonus in sum.Why.Where(bonus => bonus.Times != Share.All)) Add(now * bonus.Times - now, bonus.Why);
+        foreach (Bonus bonus in sum.Why.Where(bonus => bonus.Times != Share.All && now > Amount.Zero)) Add(now * bonus.Times - now, bonus.Why);
         if (now != sum.Total && reasons.Count > 0) reasons[^1] = reasons[^1] with { Amount = reasons[^1].Amount + sum.Total - now };
         return reasons;
 

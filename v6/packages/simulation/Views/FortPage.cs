@@ -4,6 +4,7 @@ using Misfits.Core;
 using Misfits.Finds;
 using Misfits.Fort;
 using Misfits.Needs;
+using Misfits.Prestige;
 using Misfits.Stock;
 using Misfits.Training;
 using Misfits.Units;
@@ -17,14 +18,15 @@ public sealed record FortPageView(FortView Fort, TopBarView Bar, Seq<MenuView> M
 
 /// <summary>It has only what the company has: what is null isn't on the bar.</summary>
 /// <param name="RaidIn">Weeks until the next raid. No rule knows of one yet (Quests).</param>
-/// <param name="Tier">The company's; its rules are still to come (Prestige), as the next reward's and the weeks of grace.</param>
+/// <param name="Tier">How well known the company is, from 1.</param>
 /// <param name="Working">Manpower in use.</param>
 /// <param name="Leaving">How many go this week, or say that they will soon.</param>
-public sealed record TopBarView(int Week, Key<Season> Season, int? RaidIn, int? Tier, Amount Gold, PrestigeView Prestige, SpiritsView? Morale, Amount Working, Amount Manpower, SpiritsView? Terror, PensView? Pens, HoldView? Hold, int Injured, int Leaving);
+public sealed record TopBarView(int Week, Key<Season> Season, int? RaidIn, int Tier, Amount Gold, PrestigeView Prestige, SpiritsView? Morale, Amount Working, Amount Manpower, SpiritsView? Terror, PensView? Pens, HoldView? Hold, int Injured, int Leaving);
 
 /// <param name="Free">What isn't used by a building.</param>
 /// <param name="Grace">Weeks that are left before too little of it hurts.</param>
-public sealed record PrestigeView(Amount Free, Amount Change, int? Grace, RewardView? Next);
+/// <param name="Next">None: every reward was reached once.</param>
+public sealed record PrestigeView(Amount Free, Amount Change, int Grace, RewardView? Next);
 
 /// <param name="ToNext">How far the way to the next reward is gone, and how far it will be after this week.</param>
 public sealed record RewardView(Share ToNext, Share AfterWeek);
@@ -111,11 +113,20 @@ public static class FortPageShown
     {
         int places = reading.AllPens();
         Seq<Id<Unit>> thralls = reading.Thralls(), captives = reading.Captives();
-        return new(reading.Week(), reading.SeasonOf(reading.Week()).Key, RaidIn: null, Tier: null, reading.Held(Holdings.Gold),
-            new(reading.Free(Holdings.Prestige), Change(reading, Holdings.Prestige, coming), Grace: null, Next: null),
+        return new(reading.Week(), reading.SeasonOf(reading.Week()).Key, RaidIn: null, reading.TierNow().Order, reading.Held(Holdings.Gold),
+            new(reading.Free(Holdings.Prestige), Change(reading, Holdings.Prestige, coming), reading.GraceLeft(), NextReward(reading, coming)),
             Spirits(reading, reading.Mercs(), coming), reading.ManpowerAtWork(), reading.ManpowerLimit().Total, Spirits(reading, thralls, coming),
             places > 0 || captives.Count > 0 ? new(captives.Count, places) : null, thralls.Count > 0 ? new(reading.Control(), reading.Defiance()) : null,
             reading.Company().Count(unit => reading.WoundsOf(unit).Count > 0), Leaving(reading, coming));
+    }
+
+    private static RewardView? NextReward(Reading reading, Forecast? coming)
+    {
+        if (reading.NextRung() is not { } next) return null;
+        Amount from = reading.Rungs().LastOrDefault(rung => rung.At < next.At)?.At ?? Amount.Zero, held = reading.Held(Holdings.Prestige);
+        return new(Gone(held), Gone(held + Change(reading, Holdings.Prestige, coming)));
+
+        Share Gone(Amount prestige) => prestige <= from ? Share.None : prestige >= next.At ? Share.All : ((prestige - from) / (next.At - from)).AsShare();
     }
 
     private static SpiritsView? Spirits(Reading reading, Seq<Id<Unit>> people, Forecast? coming)

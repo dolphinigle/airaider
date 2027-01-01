@@ -90,8 +90,8 @@ public sealed class Aspect<TSubject>
 public static class Bonuses
 {
     /// <summary>
-    /// All plusses first, then all shares together, then what multiplies; rounded once. Below zero no share counts, or "10% more" would make a
-    /// bad number worse.
+    /// All plusses first, then all shares together, then what multiplies; rounded once. Below zero neither shares nor those count, or "10% more"
+    /// would make a bad number worse, and "half of it" a better one.
     /// </summary>
     /// <param name="besides">What would count too, were it so: an item somebody is only tried with.</param>
     public static Sum<TNumber> Raise<TSubject, TNumber>(this Reading reading, Stat<TSubject, TNumber> stat, TSubject subject, TNumber basis, Seq<Bonus>? besides = null)
@@ -108,7 +108,7 @@ public static class Bonuses
         }
         if (number > 0) (number, below) = (number * Math.Max(0, shares.Parts), Share.Whole);
         foreach (Bonus bonus in why)
-            if (bonus.Times != Share.All) (number, below) = checked((number * bonus.Times.Parts, below * Share.Whole));
+            if (bonus.Times != Share.All && number > 0) (number, below) = checked((number * bonus.Times.Parts, below * Share.Whole));
         return new(TNumber.FromParts(Rounding.Divide(number, below)), why);
     }
 

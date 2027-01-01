@@ -48,7 +48,6 @@ The AI's name comes in as every AI answer does (Asks), not as a command of this 
 | Step `EpithetsModule.Look` | | Week |
 | `EpithetOf(unit)` | the one that shows, or nothing | Views, Events, Records |
 | `EpithetsOf(unit)` | all of theirs, the oldest first | Views |
-| `EpithetsEarned()` | how many different ones in this game | Prestige (Guild Hall, full at 10) |
 | `FirstOf(epithet)` | who and when | Views (achievements), Records |
 | `DeedsOf(unit)` | what is noted of them | Records |
 | `EpithetWords.NameOf(reading, name)` (`packages/content`) | the name as it is read: "Slow Simmer" | every screen |

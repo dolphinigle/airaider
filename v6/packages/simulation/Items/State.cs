@@ -11,12 +11,8 @@ public readonly record struct Item(Key<ItemKind> Kind, Star? Star = null, Key<Sk
     public int CompareTo(Item other) => (Kind, Star, Skill).CompareTo((other.Kind, other.Star, other.Skill));
 }
 
-/// <param name="Held">None are left, and the row stays: that there was one is known for good.</param>
-/// <param name="Gained">All there ever were.</param>
-internal sealed record Pile(int Held, int Gained)
-{
-    public static readonly Pile None = new(0, 0);
-}
+/// <param name="HowMany">At least one.</param>
+internal sealed record Pile(int HowMany);
 
 /// <param name="Uses">It numbers the dice, so the same item used after a save was loaded does the same.</param>
 /// <param name="HadFirstGift">The one that comes with the inventory came.</param>

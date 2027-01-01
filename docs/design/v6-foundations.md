@@ -128,7 +128,7 @@ Each has its core in `Core`, a few words in each module, and is written in conte
 
 | Language | Says | Example | Who adds words |
 |---|---|---|---|
-| **Bonus** | who gives it, which number, whom it touches, how much: `plus`, `share` (added up with all other shares), or `times` (multiplied at the very end) | the Garden: every room's output, times 1.03 | The number (`Stat`) belongs to the module that uses it; whoever gives a bonus need not know that module |
+| **Bonus** | who gives it, which number, whom it touches, how much: `plus`, `share` (added up with all other shares), or `times` (multiplied at the very end). Below zero only `plus` counts | the Garden: every room's output, times 1.03 | The number (`Stat`) belongs to the module that uses it; whoever gives a bonus need not know that module |
 | **Effect** | something that happens once | gain 20 bread; a wound; a recruit | the module that owns what changes |
 | **Condition** | true or false about the game | a Kitchen stands; it is winter; Ann loves Bob | the module that knows |
 | **Cost** | what it takes, in amounts; what it only keeps in use | 40 wood, 10 Prestige | Stock alone. A command says its cost where it is added, so what the button shows is what is taken |

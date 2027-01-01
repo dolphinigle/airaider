@@ -31,6 +31,7 @@ public sealed class ItemsModule : Module
         to.Part(ItemState.Piles.Table);
         to.Part(ItemState.Counts.Part);
         to.Stat(BattleItemUpkeep);
+        to.Effect<GiveItem>((change, give, _, _) => change.GiveItem(new(give.Item, give.Star, give.Skill)));
         to.Fact<ItemGained>();
         to.Fact<ItemUsed>();
         to.Fact<ItemSold>();

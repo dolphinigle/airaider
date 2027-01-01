@@ -2,8 +2,10 @@ using Misfits.Asks;
 using Misfits.Calendar;
 using Misfits.Core;
 using Misfits.Epithets;
+using Misfits.Finds;
 using Misfits.Fort;
 using Misfits.Needs;
+using Misfits.Prestige;
 using Misfits.Relations;
 using Misfits.Stock;
 using Misfits.TestCompany;
@@ -32,21 +34,34 @@ public sealed class WeekTests
             company.PlayAWeek();
             Forecast foreseen = company.Game.Now.Forecast();
             Seq<Fact> told = company.Game.Must(new EndWeek());
-            Assert.Equal(Foreseeable(foreseen.Told), Foreseeable(told.TakeWhile(fact => fact is not WeekEnded)));
+            Assert.Equal(Foreseeable(foreseen.Told), Foreseeable(told.TakeWhile(fact => fact is not WeekEnded).ToSeq()));
             Assert.Equal(foreseen.Stock, company.Game.Now.Everything().Select(what => new Outlook(what, company.Game.Now.Held(what), company.Game.Now.LastWeek(what))));
         }
     }
 
-    private static IEnumerable<Fact> Foreseeable(IEnumerable<Fact> told) => told.Where(fact => !IsAmongPeople(fact) && !IsAnEpithet(fact)).Select(ButForMoods);
+    /// <summary>Words are asked for somebody under a cover, too, and no forecast tells that there is somebody.</summary>
+    private static IEnumerable<Fact> Foreseeable(Seq<Fact> told)
+    {
+        bool isShort = told.OfType<PrestigeShort>().Any(one => one.Covered != Share.All);
+        return told.Where(fact => !IsAmongPeople(fact) && !IsAnEpithet(fact) && fact is not Asked).Select(fact => ButForWhatIsHidden(fact, isShort));
+    }
 
     /// <summary>What people are to each other only shows when the week is over.</summary>
     private static bool IsAmongPeople(Fact fact) => fact.GetType().Assembly == typeof(RelationsModule).Assembly;
 
     /// <summary>Nor does who earned a name, and which.</summary>
-    private static bool IsAnEpithet(Fact fact) => fact is EpithetEarned or Asked { Subject: NicknameOf };
+    private static bool IsAnEpithet(Fact fact) => fact is EpithetEarned or CollectionGrew { Collection: Measure.Epithets };
 
-    /// <summary>Nor do the moods it brings. They weigh whole points, so the rest must be as foreseen.</summary>
-    private static Fact ButForMoods(Fact fact) => fact is SpiritsSet set ? set with { Now = new((set.Now.Hundredths % 100 + 100) % 100), Level = 0 } : fact;
+    /// <summary>
+    /// Nor do the moods it brings. They weigh whole points, so the rest must be as foreseen, unless only a part of all is left. And who is under a cover takes a number, which the
+    /// next find then hasn't.
+    /// </summary>
+    private static Fact ButForWhatIsHidden(Fact fact, bool isShort) => fact switch
+    {
+        SpiritsSet set => set with { Now = isShort ? Amount.Zero : new((set.Now.Hundredths % 100 + 100) % 100), Level = 0 },
+        FindCame came => came with { Find = default },
+        _ => fact,
+    };
 
     [Fact]
     public void TheForecastChangesNothing()

@@ -33,7 +33,7 @@ public sealed partial class TopBar(KitTools kit, Action<Goes> goes) : Screen<Top
         _groups.Clear();
         TopBarView bar = View;
         Group(Week(bar), bar.RaidIn is { } raid ? Thing("fort-page/bar/raid", Goes.Raid, new PrintedBox("swords", 34), new Words(kit, Line.Of("fort-page/bar/weeks", ("weeks", Amount.Of(raid))), TextSize.Plain, Weight.Heavy) { Ink = Colours.Bad }) : null);
-        Group(bar.Tier is { } tier ? Thing("fort-page/bar/tier", Goes.Prestige, new TierShield(tier)) : null, Thing("fort-page/bar/gold", Goes.WeekReport, new PrintedBox("coin", 37), BarThing.Number(bar.Gold)),
+        Group(Thing("fort-page/bar/tier", Goes.Prestige, new TierShield(bar.Tier)), Thing("fort-page/bar/gold", Goes.WeekReport, new PrintedBox("coin", 37), BarThing.Number(bar.Gold)),
             Thing("fort-page/bar/prestige", Goes.Prestige, new PrintedBox("gem", 34), new PrestigePart(kit, bar.Prestige)));
         Group(Thing("fort-page/bar/manpower", Goes.Jobs, new PrintedBox("pair", 40), BarThing.Number($"{Numbers.Exact(bar.Working)}/{Numbers.Rounded(bar.Manpower)}")),
             bar.Morale is { } morale ? Thing("fort-page/bar/morale", Goes.Morale, new PrintedBox("sun", 42), Both(morale)) : null);

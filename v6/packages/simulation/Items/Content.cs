@@ -61,6 +61,11 @@ public sealed record HelpsAtChecks : BattlePart
     public Share Times { get; init; } = Share.All;
 }
 
+/// <summary>An item that content gives by its name: a rung's, an event's.</summary>
+/// <param name="Star">None, where the kind has none.</param>
+/// <param name="Skill">Only of one for a single skill.</param>
+public sealed record GiveItem(Key<ItemKind> Item, Star? Star = null, Key<Skill>? Skill = null) : Effect;
+
 /// <param name="SellShare">Of what an item is worth.</param>
 /// <param name="FirstGift">So rare is the one that comes with the first building that opens the inventory.</param>
 /// <param name="BattleItemWork">What a battle item of each tier uses up, as a share of the work of one person's part in the quest.</param>

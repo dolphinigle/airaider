@@ -164,7 +164,7 @@ None of them is a home step.
 - **"Hidden until then"** are the six goals that a moment alone opens (Healing wounds, Defend the fort, Runaways, The first winter, The first vacation, Old friends): they aren't in the menu before it. Any other goal with a moment stands there once what it comes after is done.
 - **Five families open with a moment** (Manpower, Fortune, Relics, Items, Captives); the others with their first goal.
 - **Each step's button names a page of the game:** `quests`, `building/war-room`, `build/infirmary`, `jobs/prestige` ... The check knows the list; the screens give each its place (7.3).
-- **Still to come:** Prestige's `TierAtLeast`, `OwnBonusAtLeast`; Events' `UnitCaughtAgain`; here `FoodLastsTheWinter` and `NobodyHungryAllWinter` (part 10). They stand in `Modules/ConditionsToCome.cs` and are never true. Four steps of "A great name" say `NotYet`, until there are more Prestige tiers (v6-todo C2).
+- **Still to come:** Events' `UnitCaughtAgain`; here `FoodLastsTheWinter` and `NobodyHungryAllWinter` (part 10). They stand in `Modules/ConditionsToCome.cs` and are never true. Four steps of "A great name" say `NotYet`, until there are more Prestige tiers (v6-todo C2).
 - **Two goals win no decoration yet,** "The first vacation" and "Old friends": none is drawn (v6-todo B61).
 
 ## 10. Rules and tests

@@ -25,7 +25,6 @@ public sealed class EarningTests
         Assert.Equal([new EpithetEarned(ann, Jack, IsFirst: true)], earned.Where(one => one.Epithet == Jack));
         Assert.DoesNotContain(_game.Ends(), one => one.Epithet == Jack);
         Assert.Equal(ann, _game.Now.FirstOf(Jack)!.Unit);
-        Assert.Equal(earned.Count(one => one.IsFirst), _game.Now.EpithetsEarned());
     }
 
     [Fact]

@@ -14,7 +14,7 @@ public sealed class BonusTests
     [InlineData(0, 6_000, 0, 0)] // times 0 beats everything
     [InlineData(0, -150_000, 100_000, 0)] // never less than nothing because of shares
     [InlineData(-1100, 50_000, 100_000, -100)] // below zero no share counts
-    [InlineData(-1100, 50_000, 50_000, -50)]
+    [InlineData(-1100, 50_000, 50_000, -100)] // and nothing makes half of it
     public void ANumberIsRaised(long plus, long share, long times, long gives)
     {
         Game game = WithCookInKitchen();

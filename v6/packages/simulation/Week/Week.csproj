@@ -8,6 +8,7 @@
     <ProjectReference Include="../Factions/Factions.csproj" />
     <ProjectReference Include="../Trade/Trade.csproj" />
     <ProjectReference Include="../Epithets/Epithets.csproj" />
+    <ProjectReference Include="../Prestige/Prestige.csproj" />
     <ProjectReference Include="../Finds/Finds.csproj" />
     <ProjectReference Include="../Fort/Fort.csproj" />
     <ProjectReference Include="../Work/Work.csproj" />

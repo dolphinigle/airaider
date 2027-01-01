@@ -21,6 +21,7 @@
     <ProjectReference Include="../Trade/Trade.csproj" />
     <ProjectReference Include="../Epithets/Epithets.csproj" />
     <ProjectReference Include="../Records/Records.csproj" />
+    <ProjectReference Include="../Prestige/Prestige.csproj" />
     <ProjectReference Include="../Retirement/Retirement.csproj" />
     <ProjectReference Include="../Week/Week.csproj" />
   </ItemGroup>
