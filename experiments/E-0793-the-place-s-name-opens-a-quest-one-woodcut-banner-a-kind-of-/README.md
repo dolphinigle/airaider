@@ -37,7 +37,7 @@ Same strip, style, length and rules as the five titles (E-0791 `FIVE.md`): cut-o
 | cave | A dark cave mouth has stone teeth above and below. | Bats fly out of it. | bats |
 | ruins | Broken columns and an arch are overgrown with ivy. | A stone falls from the arch. | pebbles |
 | temple | A temple front has columns, steps and two fire bowls. | The fires flicker. | small bell |
-| town | Narrow timber houses stand side by side. | Smoke rises from the chimneys and a window lights up. | church bell |
+| town | Narrow timber houses stand side by side. | Smoke rises from the chimneys. | church bell |
 | castle | Grey towers stand on either side of a gate. | Flags stream from the towers. | flags flapping |
 | otherworld | Pieces of land with strange trees float in the air, a great moon behind them. | The pieces rise and sink slowly. | bright shimmer |
 
