@@ -2,10 +2,10 @@
 id: E-0794
 title: "The curio check mocked anew: one merc at work on one thing, close and lit"
 date: 2027-01-01
-status: running
+status: done
 type: lab
 question: What does a curio check have to look like so that the designer likes it, the whole room with the thing large and lit, or a close picture of the merc and the thing?
-verdict:
+verdict: "Accepted as a moving mock: the whole room, a blade sharpened, three blows that drive the spark along a burning bar, painted fire, sound."
 decisions: [D-1103]
 commit:
 ---
@@ -30,6 +30,8 @@ Sounds: the archive behind E-0758 (`sound/by-hand/0833` sharpening knife against
 
 ## Verdict
 
+Accepted (D-1103 point 4354): "yup thats good and satisfying." What was missing was never the layout but the blows, the fire and the sound.
+
 ## Next
 
-The designer judges the moving mock. For the game: the blows are the skill's own strokes and sounds (a blade is sharpened, a hammer rings, a talker has none of it), so a small table by skill. Then the accepted one goes to `docs/img/concept-art/screens` with measures for folder 3, who leaves the look of the check alone until then.
+Folder 3 builds it. Pieces and the seven new sounds: `assets/v6/quest-ui/check`; times and places: `mock.html` in `airaider-data/curio-check-page/`; by skill: `skills.json` here (sounds of v6's own `effect` pool, chosen by name, unheard by the designer but for the blade's).
