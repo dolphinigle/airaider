@@ -125,7 +125,7 @@ public static class JobsShown
         BuildingGroup group = reading.Def(building).Group;
         if (group is BuildingGroup.Gatherers or BuildingGroup.Workshops)
         {
-            Amount net = reading.Unlocked(building).Select(recipe => Holdings.Of(recipe.Makes)).Distinct().Aggregate(Amount.Zero, (all, what) => all + after.GetValueOrDefault(what, reading.Held(what)) - reading.Held(what));
+            Amount net = reading.Unlocked(building).Select(recipe => recipe.Makes).Distinct().Aggregate(Amount.Zero, (all, what) => all + after.GetValueOrDefault(what, reading.Held(what)) - reading.Held(what));
             return new(PlateKind.Goods, net, net < Amount.Zero);
         }
         PlateKind kind = group switch { BuildingGroup.Prestige => PlateKind.Prestige, BuildingGroup.Morale => PlateKind.Spirits, _ when reading.Def(building).Can.Any(can => can is GivesControl) => PlateKind.Control, _ => PlateKind.Output };
