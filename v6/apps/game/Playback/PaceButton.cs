@@ -14,9 +14,10 @@ internal enum PaceSign { Word, Auto, Pause, SkipBattle, SkipQuest, Log }
 internal sealed partial class PaceButton : Pressable
 {
     public const float Small = 58, Large = 70;
-    private static readonly Color Bronze = new("#a9763f"), Ember = new("#ff9a33"), Glass = new("#211a20f0");
+    private static readonly Color Ember = new("#ff9a33");
     private readonly PaceSign _sign;
     private readonly string _word;
+    private readonly Ornament _rest, _lit;
 
     /// <param name="name">What it says under the pointer; of a speed and of Auto it stands on the button too.</param>
     public PaceButton(KitTools kit, PaceSign sign, Line name, Action does) : base(kit, does)
@@ -24,7 +25,9 @@ internal sealed partial class PaceButton : Pressable
         (_sign, _word, Tip) = (sign, kit.Book.Say(name), new Tip(name));
         float wide = sign is PaceSign.Auto or PaceSign.Log ? Large : Small;
         (Size, CustomMinimumSize) = (new(wide, wide), new(wide, wide));
-        if (sign == PaceSign.Log) AddChild(new Icon(kit, "buttons/quest-log", null) { CustomMinimumSize = Vector2.Zero, Position = new(15, 15), Size = new(wide - 30, wide - 30) });
+        AddChild(_rest = new(kit, "round") { Size = Size, ShowBehindParent = true });
+        AddChild(_lit = new(kit, "round-lit") { Size = Size, ShowBehindParent = true, Visible = false });
+        if (sign == PaceSign.Log) AddChild(new Icon(kit, "buttons/quest-log", null) { CustomMinimumSize = Vector2.Zero, Position = new(15, 15), Size = new(wide - 30, wide - 30), Material = Colours.Edged });
     }
 
     /// <summary>Just so it is being played now.</summary>
@@ -35,6 +38,7 @@ internal sealed partial class PaceButton : Pressable
         {
             if (field == value) return;
             field = value;
+            (_lit.Visible, _rest.Visible) = (value, !value);
             QueueRedraw();
         }
     }
@@ -44,9 +48,7 @@ internal sealed partial class PaceButton : Pressable
         Vector2 middle = Size / 2;
         float round = Size.X / 2 - 3;
         Color ink = State == PressState.Impossible ? Colours.OnDark with { A = .35f } : Colours.OnDark;
-        if (IsLit) for (int ring = 4; ring > 0; ring--) DrawCircle(middle, round + ring * 2.5f, Ember with { A = .13f }, antialiased: true);
-        DrawCircle(middle, round, State == PressState.Under ? Glass.Lightened(.18f) : State == PressState.Pressed ? Glass.Darkened(.4f) : Glass, antialiased: true);
-        DrawArc(middle, round, 0, MathF.Tau, 64, IsLit ? Ember : Bronze, IsLit ? 4 : 3, antialiased: true);
+        if (IsLit) for (int ring = 4; ring > 0; ring--) DrawArc(middle, round + ring * 2.5f, 0, MathF.Tau, 48, Ember with { A = .13f }, 5, antialiased: true);
         DrawFocus(new Rect2(Vector2.Zero, Size).Grow(-4));
         switch (_sign)
         {
@@ -82,5 +84,9 @@ internal sealed partial class PaceButton : Pressable
         }
     }
 
-    protected override void Changed() => QueueRedraw();
+    protected override void Changed()
+    {
+        _rest.Modulate = _lit.Modulate = State switch { PressState.Under => new(1.3f, 1.3f, 1.3f), PressState.Pressed => new(.72f, .72f, .72f), _ => Colors.White };
+        QueueRedraw();
+    }
 }

@@ -16,6 +16,7 @@ internal sealed partial class LootTile : Control
     private readonly Star _rarity;
     private readonly string _below;
     private readonly Half _left, _right;
+    private readonly Ornament _place;
 
     public LootTile(KitTools kit, LootView loot)
     {
@@ -26,6 +27,7 @@ internal sealed partial class LootTile : Control
         MouseEntered += () => kit.Tips.Show(kit, tip, this);
         MouseExited += () => kit.Tips.Hide(this);
         TreeExiting += () => kit.Tips.Hide(this);
+        AddChild(_place = new(kit, "place") { Size = Whole });
         AddChild(_left = new(this, kit, loot, isLeft: true));
         AddChild(_right = new(this, kit, loot, isLeft: false));
     }
@@ -35,7 +37,9 @@ internal sealed partial class LootTile : Control
         set
         {
             bool isLost = value == PrizeStands.Lost;
-            _isEmpty = value == PrizeStands.Ahead;
+            if (value == PrizeStands.Won && _stands is (PrizeStands.Ahead or PrizeStands.AtStake)) Jolts.Land(this);
+            _stands = value;
+            (_isEmpty, _place.Visible) = (value == PrizeStands.Ahead, value == PrizeStands.Ahead);
             Modulate = value == PrizeStands.AtStake ? new(.62f, .62f, .66f) : Colors.White;
             foreach (Half half in new[] { _left, _right }) (half.Material, half.Visible) = (isLost ? Colours.Locked : null, !_isEmpty);
             (_left.Position, _left.Rotation) = isLost ? (new Vector2(-Torn, 2), -.06f) : (Vector2.Zero, 0f);
@@ -46,16 +50,10 @@ internal sealed partial class LootTile : Control
 
     private bool IsShining { get; set { field = value; QueueRedraw(); } }
     private bool _isEmpty = true;
+    private PrizeStands _stands = PrizeStands.Won;
 
     public override void _Draw()
     {
-        if (_isEmpty)
-        {
-            StyleBoxFlat place = new() { BgColor = new("#211a24"), BorderColor = new("#5b4a44"), AntiAliasing = true };
-            place.SetBorderWidthAll(3);
-            place.SetCornerRadiusAll(12);
-            DrawStyleBox(place, new(Vector2.Zero, Size));
-        }
         if (!IsShining) return;
         StyleBoxFlat glow = new() { BgColor = Colors.Transparent, ShadowColor = Colours.Lit with { A = .55f }, ShadowSize = 9 };
         glow.SetCornerRadiusAll(12);
@@ -73,7 +71,7 @@ internal sealed partial class LootTile : Control
             (_of, Size, MouseFilter, ClipContents, UseParentMaterial) = (of, Whole, MouseFilterEnum.Ignore, false, false);
             Control window = new() { ClipContents = true, MouseFilter = MouseFilterEnum.Ignore, UseParentMaterial = true, Position = new(isLeft ? -6 : Whole.X / 2, -6), Size = new(Whole.X / 2 + 6, Whole.Y + 12) };
             AddChild(window);
-            window.AddChild(_face = new(_of) { Position = -window.Position, Size = Whole, MouseFilter = MouseFilterEnum.Ignore, UseParentMaterial = true });
+            window.AddChild(_face = new(_of) { Position = -window.Position, Size = Whole, MouseFilter = MouseFilterEnum.Ignore, UseParentMaterial = true, TextureFilter = TextureFilterEnum.LinearWithMipmaps });
             _face.AddChild(new Icon(kit, LootSigns.Of(loot), null) { CustomMinimumSize = Vector2.Zero, Position = new(18, 12), Size = new(Whole.X - 36, Whole.X - 36), UseParentMaterial = true });
         }
     }
@@ -84,10 +82,7 @@ internal sealed partial class LootTile : Control
 
         public override void _Draw()
         {
-            StyleBoxFlat paper = new() { BgColor = Colours.Card, AntiAliasing = true };
-            paper.SetCornerRadiusAll(12);
-            DrawStyleBox(paper, new(Vector2.Zero, Size));
-            RarityRim.Draw(this, new(Vector2.Zero, Size), of._rarity, 5, 12);
+            RarityRim.Draw(this, new(Vector2.Zero, Size), of._rarity);
             Font font = Type.Of(Weight.Heavy);
             bool isStars = of._below.StartsWith('★');
             DrawStringOutline(font, new(6, Size.Y - 16), of._below, HorizontalAlignment.Center, Size.X - 12, (int)TextSize.Strong, 5, isStars ? Colours.Ink : Colours.Card);

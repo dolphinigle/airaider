@@ -20,6 +20,7 @@ internal sealed partial class SquadStrip : Control
     private readonly MercCard[] _cards;
     private readonly LootTile[] _prizes;
     private readonly Words _gold;
+    private Amount _was;
     private readonly WinRing _ring;
     private readonly Control _right = new() { MouseFilter = MouseFilterEnum.Ignore };
 
@@ -34,10 +35,12 @@ internal sealed partial class SquadStrip : Control
             card.Position = new(CardsFrom + (_cards.Length - 1 - place) * Each, Down);
             AddChild(card);
         }
+        for (int card = 1; card <= _cards.Length; card++) AddChild(new Ornament(kit, "divider") { Position = new(CardsFrom + card * Each - 24, 10), Size = new(8, High - 24) });
         AddChild(_right);
+        _right.AddChild(new Ornament(kit, "divider") { Position = new(-RingFromRight - 96, 10), Size = new(8, High - 24) });
         _right.AddChild(new Words(kit, Line.Of("playback/loot"), TextSize.Plain, Weight.Bold) { Ink = Colours.OnDark, Align = HorizontalAlignment.Center, Position = new(-LootFrom, 14), Size = new(118, 34) });
         _right.AddChild(new Icon(kit, "company-numbers/gold", null) { CustomMinimumSize = Vector2.Zero, Position = new(-LootFrom - 4, 56), Size = new(42, 42) });
-        _right.AddChild(_gold = new("0", TextSize.Heading, Weight.Heavy) { Ink = Colours.OnDark, GivesWay = true, Position = new(-LootFrom + 42, 54), Size = new(84, 46) });
+        _right.AddChild(_gold = new("0", TextSize.Heading, Weight.Heavy) { Ink = Colours.OnDark, GivesWay = true, Position = new(-LootFrom + 42, 54), Size = new(84, 46), PivotOffset = new(30, 23) });
         _prizes = [.. show.Prizes.Select(prize => new LootTile(kit, prize.Loot))];
         float scale = Math.Min(1, (LootWide + 12) / Math.Max(1, _prizes.Length) / (LootTile.Whole.X + 12));
         foreach ((int number, LootTile tile) in _prizes.Index())
@@ -46,7 +49,7 @@ internal sealed partial class SquadStrip : Control
             tile.Position = new Vector2(-LootFrom + 132 + number * (LootTile.Whole.X + 12) * scale, Down) - LootTile.Whole / 2 * (1 - scale);
             _right.AddChild(tile);
         }
-        _right.AddChild(_ring = new(kit) { Position = new(-RingFromRight - 73.5f, 4) });
+        _right.AddChild(_ring = new(kit) { Position = new(-RingFromRight - 76, 6) });
         _right.AddChild(_goesOn = new(kit, Line.Of("playback/on"), goesOn, Deed.Plain, ButtonSize.Large) { Visible = false });
         _goesOn.Position = new(-_goesOn.CustomMinimumSize.X - 22, (High - _goesOn.CustomMinimumSize.Y) / 2);
         Resized += () => _right.Position = new(Size.X, 0);
@@ -76,20 +79,18 @@ internal sealed partial class SquadStrip : Control
     {
         DrawTextureRect(Melting, new(0, -Melts, Size.X, Melts), false);
         DrawRect(new(0, 0, Size.X, Size.Y), Ground with { A = .96f });
-        for (int card = 1; card <= _cards.Length; card++) Between(CardsFrom + card * Each - 20);
-        Between(Size.X - RingFromRight - 92);
     }
 
     /// <summary>Where something won flies to, on the stage.</summary>
     public static readonly Vector2 LootAt = new(BattleStage.Wide - LootFrom + 190, BattleStage.High - High / 2);
 
-    private void Between(float at) => DrawLine(new(at, 12), new(at, High - 14), Colours.Gilt with { A = .45f }, 2);
-
     private void Update()
     {
         foreach ((int place, MercCard card) in _cards.Index()) card.Show(_tally.Squad[place]);
         foreach ((int number, LootTile tile) in _prizes.Index()) tile.Stands = _tally.Prizes[number];
-        _gold.Text = Kit.Numbers.Rounded(_tally.Gold);
+        string gold = Kit.Numbers.Rounded(_tally.Gold);
+        if (_gold.Text != gold && _tally.Gold > _was) Jolts.Land(_gold);
+        (_gold.Text, _was) = (gold, _tally.Gold);
         _ring.Chance = _tally.Chance;
         // The ring gives its place to the button once everything is won.
         (_ring.Visible, _goesOn.Visible) = (!_tally.IsComplete, _tally.IsComplete);

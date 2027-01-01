@@ -33,6 +33,12 @@ public static class Colours
         Shader = new() { Code = "shader_type canvas_item; void fragment() { float grey = dot(COLOR.rgb, vec3(.3, .59, .11)); COLOR.rgb = mix(vec3(.36, .23, .12), vec3(1., .95, .82), smoothstep(.02, .8, grey)); }" },
     };
 
+    /// <summary>A woodcut on a dark ground: a pale edge around it, so that its ink is seen.</summary>
+    public static readonly ShaderMaterial Edged = new()
+    {
+        Shader = new() { Code = "shader_type canvas_item; void fragment() { vec4 seen = texture(TEXTURE, UV); float near = 0.0; vec2 far = vec2(0.032) ; for (int way = 0; way < 12; way++) { float angle = float(way) * 0.5236; near = max(near, texture(TEXTURE, UV + vec2(cos(angle), sin(angle)) * far).a); } COLOR = vec4(mix(vec3(0.98, 0.94, 0.84), seen.rgb, seen.a), max(seen.a, near)) * COLOR.a; }" },
+    };
+
     /// <summary>Takes the colours out of a coloured picture: what isn't built or can't be done yet.</summary>
     public static readonly ShaderMaterial Locked = new()
     {

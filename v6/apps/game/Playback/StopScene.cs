@@ -19,6 +19,7 @@ internal abstract partial class StopScene : Scene
     {
         (_stop, _next) = (stop, tools.Show.Stops.SkipWhile(one => one != stop).Skip(1).FirstOrDefault());
         Time.At(0, () => Tools.Heard?.At("room-changes"));
+        if (tools.Show.Conditions.Any(on => on.What.Name == "dread-fog")) Stage.AddBehind(new DreadFog(tools.Kit));
         At = Fades / 2;
         WalkIn();
         if (stop.Number == 0 && tools.Show.Envoy is { } envoy && tools.Words.Opening is { } opening) Hear(envoy, opening, foes.Count);

@@ -31,6 +31,10 @@
     { "set": "enemies", "group": "enemies", "from": [
       { "folder": "work/airaider-enemies-v6/splash", "files": "(.+)\\.webp", "key": "enemies/$1" }
     ] },
+    { "set": "quest-ui", "group": "icons", "from": [
+      { "folder": "assets/quest-ui", "files": "(.+)\\.webp", "key": "quest-ui/$1" },
+      { "folder": "assets/quest-ui", "files": "(pieces)\\.json", "key": "quest-ui/$1" }
+    ] },
     { "set": "banners", "group": "paper", "from": [
       { "folder": "assets/banners", "files": "(.+)\\.webp", "key": "banners/$1" }
     ] },
@@ -55,7 +59,7 @@
     { "set": "places", "group": "fort", "from": [
       { "folder": "assets/fort", "files": "(t\\d|shared)/kit\\.json", "key": "places/fort/$1" },
       { "folder": "assets/fort/rooms", "files": "(rooms|effects)\\.json", "key": "places/fort/$1" },
-      { "folder": "assets/quests", "files": "(effects)\\.json", "key": "places/quests/$1" },
+      { "folder": "assets/quests", "files": "(effects|curio-sizes)\\.json", "key": "places/quests/$1" },
       { "folder": "assets/decorations", "files": "(decorations)\\.json", "key": "places/$1" },
       { "folder": "assets/flag", "files": "(flags)\\.json", "key": "places/$1" },
       { "folder": "assets/land", "files": "(lands)\\.json", "key": "places/$1" }

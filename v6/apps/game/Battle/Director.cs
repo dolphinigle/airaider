@@ -13,7 +13,7 @@ namespace Misfits.Game.Battle;
 internal sealed class Director
 {
     // Seconds. The blow's own are those of the accepted live page (D-1103 points 3352, 3398).
-    private const float WindUp = .3f, Strikes = .07f, Back = .32f, Between = .16f, HeldGreat = .42f, HeldMedium = .16f, HeldSmall = .09f, AfterEach = .07f, First = .8f, SlowWhileHeld = .3f, BombFlies = .5f, OneAfterTheOther = .05f;
+    private const float WindUp = .3f, Strikes = .07f, Back = .32f, Between = .16f, HeldGreat = .42f, HeldMedium = .16f, HeldSmall = .09f, AfterEach = .07f, First = .25f, SlowWhileHeld = .3f, BombFlies = .5f, OneAfterTheOther = .05f;
     // Centimetres.
     private const float Overlap = 10, Nearest = 88, HitWide = 95, ShotSteps = 14;
     private const int MostAtOnce = 5;
@@ -75,7 +75,7 @@ internal sealed class Director
         bool isShot = FromAfar.Contains(way.Way), isGreat = acted.Struck.Any(one => one.Force == Force.Big);
         bool isKill = _moments?.IsKillOfBoss(acted) == true, isFall = _moments is not null && Moments.FellsOneOfOurs(acted);
         float held = isKill ? Moments.Kills : isFall ? Moments.Falls : isGreat ? HeldGreat : acted.Struck.Any(one => one.Force == Force.Medium) ? HeldMedium : HeldSmall;
-        _next += _moments?.Announce(acted, _next) ?? 0;
+        _moments?.Announce(acted, _next);
         Actor first = _stage[struck[0]];
         double begins = _next, strikes = begins + WindUp, lands = strikes + (isShot ? FlightOf(way, by, first) : Strikes * .6f);
 

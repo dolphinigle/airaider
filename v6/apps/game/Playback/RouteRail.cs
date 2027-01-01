@@ -12,8 +12,9 @@ namespace Misfits.Game.Playback;
 internal sealed partial class RouteRail : Control
 {
     private const float Long = 570, Coin = 44, Line = 46, Face = 32, FacesHigh = 36;
-    private static readonly Color Ahead = new("#9a98a0"), Gold = new("#f0b73a"), Ember = new("#ffb53d"), Ground = new("#fbf4e2"), Dull = new("#c9c5c4");
+    private static readonly Color Ahead = new("#9a98a0"), Gold = new("#f0b73a"), Ember = new("#ffb53d");
     private readonly List<Icon> _icons = [];
+    private readonly List<Ornament[]> _coins = [];
     private readonly Control _faces;
     private readonly string[] _far;
     private readonly float _each;
@@ -29,6 +30,9 @@ internal sealed partial class RouteRail : Control
         {
             Icon icon = Icon.OfPicture(kit, SignOf(stop), null, new(MiddleOf(number) - Vector2.One * 15, Vector2.One * 30));
             _icons.Add(icon);
+            Ornament[] coins = [.. new[] { "coin-gold", "round-lit", "coin-iron" }.Select(name => new Ornament(kit, name) { Position = MiddleOf(number) - Vector2.One * Coin / 2, Size = Vector2.One * Coin })];
+            _coins.Add(coins);
+            foreach (Ornament coin in coins) AddChild(coin);
             AddChild(icon);
         }
         AddChild(_faces = new Pill(kit, [.. show.Squad.Select(goer => goer.Look.Name)]));
@@ -38,7 +42,12 @@ internal sealed partial class RouteRail : Control
     public void Goes(int stop)
     {
         _at = Math.Min(stop, _icons.Count - 1);
-        foreach ((int number, Icon icon) in _icons.Index()) icon.IsGrey = number > _at;
+        foreach ((int number, Icon icon) in _icons.Index())
+        {
+            icon.IsGrey = number > _at;
+            if (number == _at) icon.Material = Colours.Edged;
+            for (int look = 0; look < 3; look++) _coins[number][look].Visible = look == (number < _at ? 0 : number == _at ? 1 : 2);
+        }
         _faces.Position = MiddleOf(_at) - new Vector2(_faces.Size.X / 2, Coin / 2 + FacesHigh - 4);
         QueueRedraw();
     }
@@ -56,9 +65,6 @@ internal sealed partial class RouteRail : Control
         {
             Vector2 middle = MiddleOf(number);
             if (number == _at) for (int ring = 4; ring > 0; ring--) DrawCircle(middle, Coin / 2 + ring * 3, Ember with { A = .16f }, antialiased: true);
-            DrawCircle(middle, Coin / 2 + 2, Colours.Ink, antialiased: true);
-            DrawCircle(middle, Coin / 2, number <= _at ? Gold : Ahead, antialiased: true);
-            DrawCircle(middle, Coin / 2 - 4, number <= _at ? Ground : Dull, antialiased: true);
         }
         Font font = Type.Of(Weight.Heavy);
         Vector2 at = new(Long + 22, Line + 11);
@@ -82,15 +88,8 @@ internal sealed partial class RouteRail : Control
         public Pill(KitTools kit, string[] looks)
         {
             (Size, MouseFilter) = (new(looks.Length * (Face + 2) + 6, FacesHigh), MouseFilterEnum.Ignore);
+            AddChild(new Ornament(kit, "plate") { Position = new(-5, -3), Size = Size + new Vector2(10, 6) });
             foreach ((int place, string look) in looks.Index()) AddChild(new Clipped(kit, look, new(Face, Face), Face / 2) { Position = new(4 + (looks.Length - 1 - place) * (Face + 2), 2) });
-        }
-
-        public override void _Draw()
-        {
-            StyleBoxFlat pill = new() { BgColor = Colours.Ink, BorderColor = Gold, AntiAliasing = true };
-            pill.SetBorderWidthAll(2);
-            pill.SetCornerRadiusAll((int)(FacesHigh / 2));
-            DrawStyleBox(pill, new(Vector2.Zero, Size));
         }
     }
 }

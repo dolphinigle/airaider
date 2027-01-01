@@ -15,9 +15,10 @@ internal sealed partial class HazardTile : Control
 
     public HazardTile(KitTools kit, Holds hazard)
     {
-        (Size, MouseFilter) = (new(122, 122), MouseFilterEnum.Pass);
+        (Size, MouseFilter) = (new(124, 145), MouseFilterEnum.Pass);
+        AddChild(new Ornament(kit, "place") { Size = Size, ShowBehindParent = true });
         (string sign, Line says) = LooksOf(hazard);
-        AddChild(new Icon(kit, sign, null) { CustomMinimumSize = Vector2.Zero, Position = new(20, 20), Size = new(82, 82) });
+        AddChild(new Icon(kit, sign, null) { CustomMinimumSize = Vector2.Zero, Position = new(20, 30), Size = new(84, 84), Material = Colours.Edged });
         MouseEntered += () => kit.Tips.Show(kit, new Tip(says), this);
         MouseExited += () => kit.Tips.Hide(this);
         TreeExiting += () => kit.Tips.Hide(this);
@@ -27,10 +28,8 @@ internal sealed partial class HazardTile : Control
 
     public override void _Draw()
     {
-        StyleBoxFlat plate = new() { BgColor = Happens ? new("#4a1416") : Colours.Card with { A = .9f }, BorderColor = Happens ? Burns : new("#a9763f"), AntiAliasing = true, ShadowColor = Happens ? Burns with { A = .6f } : Colors.Transparent, ShadowSize = Happens ? 14 : 0 };
-        plate.SetBorderWidthAll(4);
-        plate.SetCornerRadiusAll(14);
-        DrawStyleBox(plate, new(Vector2.Zero, Size));
+        if (!Happens) return;
+        for (int ring = 4; ring > 0; ring--) DrawCircle(Size / 2, Size.X * (.38f + ring * .07f), Burns with { A = .16f }, antialiased: true);
     }
 
     private static (string Sign, Line Says) LooksOf(Holds hazard) => hazard switch

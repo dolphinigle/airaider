@@ -31,6 +31,8 @@ internal sealed partial class BossAppears : Node2D
         melting.SetShaderParameter("side", Side);
         AddChild(_boss = new(kit, $"enemies/{boss.Drawn.Name}", fills: true) { Size = new(Side, Side), Position = new(From, Down), Material = melting });
         AddChild(_words);
+        // Fine golden lines over and under his name: the upright one of the strip, laid down.
+        foreach (float line in new[] { Top - 20, Top + 122 }) _words.AddChild(new Ornament(kit, "divider") { Position = new(Left + Wide, line), Size = new(10, Wide), Rotation = MathF.PI / 2 });
         float down = Top + 190;
         Says(MoveSigns.Of(boss.Move.Name), boss.MoveName, boss.AboutMove, 84, TextSize.Title);
         foreach (ModView mod in boss.Mods.Concat(all)) Says(MoveSigns.OfMod(mod), mod.Name, mod.About, 70, TextSize.Heading, mod.Star);
@@ -38,7 +40,8 @@ internal sealed partial class BossAppears : Node2D
 
         void Says(string icon, Line what, Line about, float side, TextSize size, Star? star = null)
         {
-            _words.AddChild(new Icon(kit, icon, null) { CustomMinimumSize = Vector2.Zero, Position = new(Left + 10, down), Size = new(side, side) });
+            _words.AddChild(new Ornament(kit, "round") { Position = new(Left + 10, down), Size = new(side, side) });
+            _words.AddChild(new Icon(kit, icon, null) { CustomMinimumSize = Vector2.Zero, Position = new(Left + 10 + side * .17f, down + side * .17f), Size = new(side * .66f, side * .66f), Material = Colours.Edged });
             string called = star is { } stars ? $"{kit.Book.Say(what)}  {stars}★" : kit.Book.Say(what);
             _words.AddChild(new Words(called, size, Weight.Heavy) { Ink = Gold, GivesWay = true, Position = new(Left + side + 34, down - 4), Size = new(Wide - side, (int)size + 14) });
             _words.AddChild(new Words(kit, about, TextSize.Strong, Weight.Bold) { Ink = Colours.OnDark, GivesWay = true, Position = new(Left + side + 34, down + (int)size + 6), Size = new(Wide - side, 36) });
@@ -64,31 +67,12 @@ internal sealed partial class BossAppears : Node2D
         DrawRect(new(0, 0, BattleStage.Wide, BattleStage.High), new(.02f, .02f, .06f, .35f));
         // Red smoke comes from behind him.
         DrawTextureRect(Smoke, new(From - 420, Down - 260, Side + 840, Side + 520), false);
-        Rule(Top - 20, .8f);
         Write(_kind, new(Left + 34, Top + 20), TextSize.Heading, new("#e8c9a4"), Weight.Bold);
         Write(_name, new(Left, Top + 92), Fitting(), Gold, Weight.Heavy);
-        Rule(Top + 122, 1);
-        DrawCircle(new(Left + Wide / 2, Top + 122), 7, Gold, antialiased: true);
-        foreach (int side in new[] { -1, 1 }) for (int leaf = 1; leaf < 5; leaf++) Leaf(new(Left + Wide / 2 + side * leaf * 15, Top + 122 - leaf * 2.5f), side);
         Vector2 bar = new(Left + 120, _barDown);
         Write(_auto, new(Left + 34, _barDown + 13), TextSize.Plain, Colours.OnDark, Weight.Bold);
         DrawRect(new(bar, new(Bar, 8)), new("#4b4450"));
         DrawRect(new(bar, new(Bar * TimeLeft, 8)), Gold);
-
-        void Rule(float down, float strong)
-        {
-            const int Parts = 16;
-            for (int part = 0; part < Parts; part++)
-            {
-                float clear = MathF.Sin((part + .5f) / Parts * MathF.PI) * strong;
-                DrawLine(new(Left - 30 + (Wide + 60) * part / Parts, down), new(Left - 30 + (Wide + 60) * (part + 1) / Parts, down), Gold with { A = clear }, 3);
-            }
-        }
-
-        void Leaf(Vector2 at, int side)
-        {
-            foreach (int up in new[] { -1, 1 }) DrawColoredPolygon([at, at + new Vector2(side * 10, up * 11), at + new Vector2(side * 20, up * 9), at + new Vector2(side * 11, up * 2)], Gold);
-        }
     }
 
     private int Fitting()

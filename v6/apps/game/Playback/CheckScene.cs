@@ -13,8 +13,8 @@ namespace Misfits.Game.Playback;
 /// <summary>A room in which one of them tries a skill at something (docs/design/sound.md, "Curios").</summary>
 internal sealed partial class CheckScene : StopScene
 {
-    private const float Beside = 130, FarthestAlong = 1180;
-    private const double Goes = .7, Stroke = .95, Footfall = .44, Rolls = 1.9, Answers = .2, Shown = 1.5, Comes = .25;
+    private const float Beside = 130, FarthestAlong = 1380, ShowsDown = 520;
+    private const double Goes = .7, Stroke = .95, Footfall = .44, Rolls = 1.9, Answers = .2, Shown = 1.5, AfterIt = .5, Comes = .25;
     private readonly CheckStop _stop;
     private readonly int _by;
     private readonly CurioPicture? _curio;
@@ -28,18 +28,21 @@ internal sealed partial class CheckScene : StopScene
         LootTile? prize = stop.Prize is { } loot ? new(tools.Kit, loot) { Stands = PrizeStands.Won } : null;
         HazardTile? danger = stop.Hazard is { } hazard ? new(tools.Kit, hazard) : null;
         CheckBand band = new(tools.Kit, tools.Show.Squad[_by], stop, skill, prize ?? (Control)danger!);
-        Step(band);
+        CheckBars bars = new(Stage, tools.Tally, _by, LineOf(stop));
+        Step(band, bars);
 
         Actor by = Ours(_by);
-        float to = Math.Min(FarthestAlong, (_curio?.Left ?? FarthestAlong) - Beside) - by.Home.X;
+        // So that hand or tool is at the thing. Whoever only talks to it keeps a step away.
+        (string doing, Vector2? touches) = TouchOf(by);
+        float reach = touches is { } hand ? by.From(Vector2.Zero, doing, hand).X : 0, edge = _curio is { } there ? there.Left + Math.Min(there.Wide * .16f, 70) : FarthestAlong + Beside;
+        float to = Math.Min(FarthestAlong, touches is null ? edge - Beside : edge - reach) - by.Home.X;
         WalkOne(by, 0, to, Goes, At);
         Steps(At, Goes, to);
         At += Goes;
-        Work(by);
-        // Dice for show: the rules have thrown theirs, and the spark only has to end on the right side of the line.
-        float line = 1 - (float)stop.Chance.Parts / Share.Whole, ends = stop.IsPassed ? Mathf.Lerp(line, 1, .15f + .8f * Random.Shared.NextSingle()) : line * (.1f + .8f * Random.Shared.NextSingle());
-        Time.Over(At, Rolls, share => band.Roll = ends * (1 - MathF.Pow(1 - share, 2)));
-        At += Rolls;
+        // Where it is done, on the stage.
+        Vector2 work = by.Home + new Vector2(to, 0) + (touches is { } tip ? by.From(Vector2.Zero, doing, tip) : new(Beside, -by.Tall * by.Centimetre * .55f));
+        Work(by, work);
+        Roll(band, bars, work);
         Time.At(At, () =>
         {
             band.Ends(stop.IsPassed);
@@ -48,23 +51,17 @@ internal sealed partial class CheckScene : StopScene
             tools.Log.Tried(tools.Show.Squad[_by].Name, skill, stop.IsPassed);
             if (!stop.IsPassed) prize?.Stands = PrizeStands.Lost;
             danger?.Happens = !stop.IsPassed;
-            tools.Tally.Decides(stop.IsPassed);
-            if (stop is { IsPassed: true, Prize: { Kind: LootKind.Gold, HowMuch: { } gold } }) tools.Tally.Finds(gold);
+            // What is won is theirs when it has landed in the strip.
+            if (!stop.IsPassed || stop.Prize is null) tools.Tally.Decides(stop.IsPassed);
+            Stage.Air.Play(new("sparks", new(work - new Vector2(60, 60), new(120, 120)), BattleStage.Centimetre) { IsBlow = true, Colour = stop.IsPassed ? new("#ffd76a") : new("#ff5a3c") });
         });
-        Time.At(At + Answers, Answer);
-        if (stop.IsPassed && _curio is { } changes) Time.Over(At + Answers, .4, share => changes.Done = share);
-        At += Answers;
-        if (stop.Xp is { } xp) Gain(_by, new(tools.Kit, "company-numbers/experience", $"{Numbers.Change(xp)} {tools.Kit.Book.Say(Line.Of("playback/xp"))}"), "xp-counts");
-        foreach (int place in Places) if (stop.HpAfter[place] - stop.Hp[place] is var change && change != Amount.Zero)
-        {
-            Time.At(At, () => tools.Tally.Has(place, stop.HpAfter[place]));
-            Gain(place, new(tools.Kit, "company-numbers/hp", Numbers.Change(change), isBad: change < Amount.Zero), change < Amount.Zero ? "wounded" : "healed");
-        }
+        Brings(work);
         Time.Step(At, At + Shown);
         At += Shown;
         Time.At(At, () =>
         {
             band.QueueFree();
+            bars.QueueFree();
             by.Take("idle");
         });
         WalkOne(by, to, 0, Goes, At);
@@ -72,21 +69,77 @@ internal sealed partial class CheckScene : StopScene
         GoOn();
     }
 
+    /// <summary>From there on it is passed.</summary>
+    private static float LineOf(CheckStop stop) => 1 - (float)stop.Chance.Parts / Share.Whole;
+
+    /// <summary>The spark runs along the bar, and a thread of fire hangs from it down to the work.</summary>
+    private void Roll(CheckBand band, CheckBars bars, Vector2 work)
+    {
+        // Dice for show: the rules have thrown theirs, and the spark only has to end on the right side of the line.
+        float line = LineOf(_stop), ends = _stop.IsPassed ? Mathf.Lerp(line, 1, .15f + .8f * Random.Shared.NextSingle()) : line * (.1f + .8f * Random.Shared.NextSingle());
+        EmberThread thread = new() { To = work };
+        Time.At(At, () =>
+        {
+            Front.AddChild(thread);
+            Front.MoveChild(band, -1);
+        });
+        // It slows down towards its end, where everybody looks.
+        Time.Over(At, Rolls, share =>
+        {
+            band.Roll = bars.Roll = ends * (1 - MathF.Pow(1 - share, 2.6f));
+            thread.From = band.Tip;
+        });
+        At += Rolls;
+        Time.At(At + .12, thread.QueueFree);
+        Time.Over(At, .6, share => band.Settles = share);
+    }
+
+    /// <summary>What comes of it: the thing changes or refuses, a prize is launched, somebody learns, is healed or hurt.</summary>
+    private void Brings(Vector2 work)
+    {
+        Time.At(At + Answers, Answer);
+        if (_stop.IsPassed && _curio is { } changes) Time.Over(At + Answers, .4, share => changes.Done = share);
+        if (!_stop.IsPassed && _curio is { } refuses) Time.Over(At, .45, share => refuses.Shakes = (1 - share) * MathF.Sin(share * 46) * 13);
+        At += Answers;
+        if (_stop is { IsPassed: true, Prize: { } won })
+            At = Launched.Fly(Tools, Time, Front, won, At, _curio?.Middle ?? work, new(Math.Clamp(_curio?.Middle.X ?? work.X, 300, BattleStage.Wide - 300), ShowsDown), () =>
+            {
+                Tools.Tally.Decides(isWon: true);
+                if (won is { Kind: LootKind.Gold, HowMuch: { } gold }) Tools.Tally.Finds(gold);
+            }) - Shown + AfterIt;
+        if (_stop.Xp is { } xp) Gain(_by, new(Tools.Kit, "company-numbers/experience", $"{Numbers.Change(xp)} {Tools.Kit.Book.Say(Line.Of("playback/xp"))}"), "xp-counts");
+        foreach (int place in Places) if (_stop.HpAfter[place] - _stop.Hp[place] is var change && change != Amount.Zero)
+        {
+            Time.At(At, () => Tools.Tally.Has(place, _stop.HpAfter[place]));
+            Gain(place, new(Tools.Kit, "company-numbers/hp", Numbers.Change(change), isBad: change < Amount.Zero), change < Amount.Zero ? "wounded" : "healed");
+        }
+    }
+
     public override void _ExitTree() => _waits?.End();
 
-    private void Step(Control band)
+    private void Step(Control band, Node2D bars)
     {
         Time.At(At, () =>
         {
             Tools.Heard?.At("check-begins");
             Tools.Heard?.Say(Tools.Show.Squad[_by].Voice?.Name, "leave-it-to-me");
+            Front.AddChild(bars);
             Front.AddChild(band);
         });
-        Time.Over(At, Comes, share => band.Modulate = new(1, 1, 1, share));
+        Time.Over(At, Comes, share => band.Modulate = bars.Modulate = new(1, 1, 1, share));
     }
 
+    /// <summary>In which picture they do it, and what of it touches the thing. None: nothing does.</summary>
+    private (string Pose, Vector2? At) TouchOf(Actor by) => _stop.How.Pose switch
+    {
+        CurioPose.Attack => ("attack", by.Marks.Weapon("attack")?.Held.Tip ?? by.Marks.Point("attack", "handR")),
+        CurioPose.Work => ("work-b", by.Marks.Poses["work-b"].Contact is { } lands ? by.Marks.In("work-b", lands.At) : by.Marks.Point("work-b", "handR")),
+        _ => ("idle", null),
+    };
+
     /// <summary>What they do there, stroke by stroke, and what is heard of it.</summary>
-    private void Work(Actor by)
+    /// <param name="at">Where it is done.</param>
+    private void Work(Actor by, Vector2 at)
     {
         string? sound = _stop.How.Work;
         bool runsOn = sound is not null && Hearing.RunsOn(Tools.Heard?.About(sound)?.Plays);
@@ -140,6 +193,8 @@ internal sealed partial class CheckScene : StopScene
         void Stroked()
         {
             if (sound is not null && !runsOn) Tools.Heard?.Play(sound, loud);
+            Vector2 size = new(150, 110);
+            Stage.Air.Play(new("sparks", new(at - size / 2, size), BattleStage.Centimetre) { Way = -90 });
         }
     }
 

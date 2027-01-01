@@ -12,7 +12,6 @@ namespace Misfits.Game.Playback;
 internal sealed partial class BrokenMod : Node2D
 {
     private const float Side = 112, Down = 226;
-    private static readonly Color Bronze = new("#a9763f");
     private readonly Control[] _halves = [new(), new()];
     private readonly string _says;
 
@@ -23,8 +22,8 @@ internal sealed partial class BrokenMod : Node2D
         foreach ((int number, Control half) in _halves.Index())
         {
             (half.ClipContents, half.Size, half.MouseFilter) = (true, new(Side / 2, Side), Control.MouseFilterEnum.Ignore);
-            Coin coin = new() { Size = new(Side, Side), Position = new(-number * Side / 2, 0), MouseFilter = Control.MouseFilterEnum.Ignore };
-            coin.AddChild(new Icon(kit, MoveSigns.OfMod(mod), null) { CustomMinimumSize = Vector2.Zero, Position = new(18, 18), Size = new(Side - 36, Side - 36) });
+            Ornament coin = new(kit, "round") { Size = new(Side, Side), Position = new(-number * Side / 2, 0) };
+            coin.AddChild(new Icon(kit, MoveSigns.OfMod(mod), null) { CustomMinimumSize = Vector2.Zero, Position = new(18, 18), Size = new(Side - 36, Side - 36), Material = Colours.Edged });
             half.AddChild(coin);
             AddChild(half);
         }
@@ -49,15 +48,5 @@ internal sealed partial class BrokenMod : Node2D
         Vector2 at = new(Side / 2 + 34, 15);
         DrawStringOutline(font, at, _says, fontSize: (int)TextSize.Title, size: 13, modulate: Colours.Ink);
         DrawString(font, at, _says, fontSize: (int)TextSize.Title, modulate: Colours.OnDark);
-    }
-
-    private sealed partial class Coin : Control
-    {
-        public override void _Draw()
-        {
-            DrawCircle(Size / 2, Side / 2, Colours.Ink, antialiased: true);
-            DrawCircle(Size / 2, Side / 2 - 3, Bronze, antialiased: true);
-            DrawCircle(Size / 2, Side / 2 - 8, Colours.Card, antialiased: true);
-        }
     }
 }

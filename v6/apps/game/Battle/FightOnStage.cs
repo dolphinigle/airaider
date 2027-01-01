@@ -30,7 +30,7 @@ internal sealed class FightOnStage
         if (cast?.Boss is { } name)
         {
             _boss = new(Side.Foes, record.Blows.OfType<Began>().Single().Bout.Foes.Index().First(foe => foe.Item.Rank == Rank.Boss).Index);
-            _bossBar = new(name);
+            _bossBar = new(kit, name);
         }
         Moments? moments = cast is null ? null : new(kit, stage, time, cast.Squad, _bossBar, record, sharpness);
         _director = new(stage, record, madeOf, time, begins, moments);

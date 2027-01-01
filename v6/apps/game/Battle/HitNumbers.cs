@@ -8,13 +8,13 @@ using Type = Misfits.Game.Kit.Type;
 namespace Misfits.Game.Battle;
 
 /// <summary>
-/// The number over whoever is struck, larger the harder the blow, edged in the colour of its damage; CRIT above it, and a ribbon across its corner when they
+/// The number over whoever is struck, larger the harder the blow, edged in the colour of its damage; CRIT above it, and a ribbon at its corner when they
 /// are weak to it or resist it (accepted: D-1103 points 3352, 3398, from experiments/E-0716).
 /// </summary>
 internal sealed partial class HitNumbers(KitTools kit, BattleStage stage) : Node2D
 {
     // The accepted page is 1600 wide, this stage 1920.
-    private const float OfPage = BattleStage.Wide / 1600, Tilt = -.09f, RibbonTilt = .38f;
+    private const float OfPage = BattleStage.Wide / 1600, Tilt = -.09f;
     private const double Great = 1.15, Small = .8, Fades = .24, RibbonAfter = .07, RibbonPops = .13;
     private const float Crit = 205, CritResisted = 170, Weak = 132, Plain = 104, Resisted = 84, Least = 62;
     private static readonly Color Ink = new("#17100c"), White = new("#ffffff"), Paper = new("#fffaf2"), Green = new("#2c8a37"), Red = new("#b52a20"), Heals = new("#4fae3a");
@@ -105,7 +105,7 @@ internal sealed partial class HitNumbers(KitTools kit, BattleStage stage) : Node
         return wide;
     }
 
-    /// <summary>Across the number's top right corner, running down to the right; it covers a corner of the last digit and nothing else.</summary>
+    /// <summary>Straight beside the number's top right corner (D-1103 point 4335; before that it ran down slanted, point 3398).</summary>
     private void Ribbon(One one, Vector2 number, float wide, float wordWide, float clear)
     {
         bool isWeak = one.Match == Match.Weak;
@@ -114,8 +114,8 @@ internal sealed partial class HitNumbers(KitTools kit, BattleStage stage) : Node
         float size = (one.Word is null ? isWeak ? 40 : 36 : 52) * OfPage * .78f, text = font.GetStringSize(word, fontSize: (int)size).X, arrow = size * .62f, length = text + arrow + size * 1.05f, high = size * 1.34f, slant = size * .24f;
         float pops = 1 + .7f * (1 - Ease((float)((one.Age - RibbonAfter) / RibbonPops)));
         Vector2 corner = new(Math.Max(wide / 2 - one.Size * .22f, wordWide / 2 + size * .62f), -one.Size * (one.Word is null ? .92f : .84f));
-        Vector2 middle = number + new Vector2(corner.X + corner.Y * .09f, corner.Y - corner.X * .09f) + new Vector2(length / 2, 0).Rotated(RibbonTilt);
-        DrawSetTransform(middle, RibbonTilt, new(pops, pops));
+        Vector2 middle = number + new Vector2(corner.X + corner.Y * .09f, corner.Y - corner.X * .09f) + new Vector2(length / 2, 0);
+        DrawSetTransform(middle, 0, new(pops, pops));
         Plate(size * .2f, Paper);
         Plate(size * .11f, Ink);
         Plate(0, isWeak ? Green : Red);

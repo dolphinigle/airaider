@@ -45,7 +45,7 @@ public static class QuestShown
     {
         if (reading.Defs<Faction>().FirstOrDefault(one => one.Country == client.Country) is not { } faction) return null;
         Envoy[] all = [.. reading.Defs<Envoy>().Where(one => one.Faction == faction.Key && one.Gender == client.Envoy)];
-        return new(all[telling % all.Length].Key.Name, reading.NameOf(faction.Key), faction.Cloth, $"envoy-{faction.Key}-{(client.Envoy == Gender.Man ? "him" : "her")}") { Faction = faction.Key };
+        return new(all[telling % all.Length].Key.Name, reading.NameOf(faction.Country), faction.Cloth, $"envoy-{faction.Key}-{(client.Envoy == Gender.Man ? "him" : "her")}") { Faction = faction.Key };
     }
 
     private static GoerView Goer(Reading reading, Walker walker, EnemyKind against)

@@ -27,6 +27,9 @@ internal static class QuestTrial
         QuestShow show = before.QuestShow(after, facts) ?? throw new InvalidOperationException("Nobody went on a quest.");
         ShowWords words = ShowWords.Of(show, before, new PeopleWords(ContentHere.Folder, "en"), new QuestWords(ContentHere.Folder, "en"), new EnemyWords(ContentHere.Folder, "en")).Result;
         GameSession beside = SomeCompany.SessionOf(company);
+        // What the eye should see, to compare with the film: every line, how it is said, and the face that goes with it.
+        foreach (Spoken line in show.Leaving.Concat(show.Stops.SelectMany(stop => stop.Before.Concat(stop.After))).Concat(show.Home.Says))
+            if (words[line] is { } said) Godot.GD.Print($"{line.When} {line.Remark.Moment} | {said.Says} | {said.Expression} -> {Faces.Of(said.Expression?.Name)}");
         IMediaSource files = MediaHere.Open(out _);
         SoundPlayer heard = new(files);
         PlaySounds sounds = new(heard, new(files), new(heard, files), Fort: null);

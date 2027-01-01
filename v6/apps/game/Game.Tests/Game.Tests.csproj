@@ -3,6 +3,8 @@
     <ProjectReference Include="../Misfits.csproj" />
     <ProjectReference Include="../../../packages/simulation/Core/Core.csproj" />
     <ProjectReference Include="../../../packages/session/Session/Session.csproj" />
+    <ProjectReference Include="../../../packages/simulation/Factions/Factions.csproj" />
+    <ProjectReference Include="../../../packages/content/Content/Content.csproj" />
     <ProjectReference Include="../../../packages/simulation/Captives/Captives.csproj" />
     <ProjectReference Include="../../../packages/simulation/Fight/Fight.csproj" />
     <ProjectReference Include="../../../packages/simulation/Fort/Fort.csproj" />

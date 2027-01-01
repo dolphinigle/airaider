@@ -8,12 +8,14 @@ namespace Misfits.Game.Playback;
 internal sealed partial class Clipped : Control
 {
     private readonly float _round;
+    private readonly bool _hasGround;
     private readonly PictureBox _face;
 
     /// <param name="round">Of its corners. Half its width: it is a circle.</param>
-    public Clipped(KitTools kit, string look, Vector2 size, float round)
+    /// <param name="hasGround">Paper behind it. Otherwise it is cut out, and what lies there is seen around it.</param>
+    public Clipped(KitTools kit, string look, Vector2 size, float round, bool hasGround = true)
     {
-        (_round, Size, CustomMinimumSize, MouseFilter, ClipChildren) = (round, size, size, MouseFilterEnum.Ignore, ClipChildrenMode.AndDraw);
+        (_round, _hasGround, Size, CustomMinimumSize, MouseFilter, ClipChildren) = (round, hasGround, size, size, MouseFilterEnum.Ignore, hasGround ? ClipChildrenMode.AndDraw : ClipChildrenMode.Only);
         AddChild(_face = new(kit, $"people/{look}/face-1", fills: true) { Size = size });
     }
 
@@ -21,7 +23,7 @@ internal sealed partial class Clipped : Control
 
     public override void _Draw()
     {
-        StyleBoxFlat ground = new() { BgColor = Colours.Sunk, AntiAliasing = true };
+        StyleBoxFlat ground = new() { BgColor = _hasGround ? Colours.Sunk : Colors.White, AntiAliasing = true };
         ground.SetCornerRadiusAll((int)_round);
         DrawStyleBox(ground, new(Vector2.Zero, Size));
     }

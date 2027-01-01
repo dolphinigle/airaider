@@ -11,8 +11,8 @@ namespace Misfits.Game.Battle;
 internal sealed record HeroLook(string Sheet, string Name, string Move, Color Rim);
 
 /// <summary>
-/// The great moments of a fight, in which everything stands still: the blow that fells a boss, one of ours who falls, a move that is announced
-/// (pictures midquest-4, 5, 6 and 8). The director says when; here is only what is seen. When a move is announced is Claude's: the first
+/// The great moments of a fight: the blow that fells a boss and one of ours who falls, in which everything stands still, and a great move, whose picture
+/// lies over the stage while the fight goes on (pictures midquest-4, 5, 6 and 8). The director says when; here is only what is seen. When a move is announced is Claude's: the first
 /// critical blow of each of ours that hits hard, once a fight.
 /// </summary>
 internal sealed class Moments(KitTools kit, BattleStage stage, Timeline time, IReadOnlyList<HeroLook> squad, BossBar? bossBar, BattleRecord record, float sharpness)
@@ -36,14 +36,11 @@ internal sealed class Moments(KitTools kit, BattleStage stage, Timeline time, IR
         if (shown is { Part: ShownPart.Lands, Blow: Fell fell } && IsForGood(fell.Who, fell.At) && bossBar is { Broken: 0 }) time.Over(time.Now, 1.5, share => bossBar.Broken = share);
     }
 
-    /// <summary>How much later the blow begins, as it is announced first.</summary>
-    public double Announce(Acted acted, double begins)
+    /// <summary>A great move has its picture over the stage while it is done: nothing waits for it and nothing gets darker (D-1103 point 4337).</summary>
+    public void Announce(Acted acted, double begins)
     {
-        if (acted.By.Side != Side.Squad || !acted.IsCritical || acted.Struck.All(one => one.Force != Force.Big) || IsKillOfBoss(acted) || !_announced.Add(acted.By)) return 0;
-        CutIn cut = Made(acted.By, CutInShape.Across);
-        Night(begins, Announces, VeilLook.Night, []);
-        Goes(cut, begins, Announces);
-        return Announces;
+        if (acted.By.Side != Side.Squad || !acted.IsCritical || acted.Struck.All(one => one.Force != Force.Big) || IsKillOfBoss(acted) || !_announced.Add(acted.By)) return;
+        Goes(Made(acted.By, CutInShape.Across), begins, Announces);
     }
 
     /// <param name="lands">The blow has just landed.</param>
@@ -68,11 +65,10 @@ internal sealed class Moments(KitTools kit, BattleStage stage, Timeline time, IR
         // The comic lines of the blow let go of time when they are gone; it is held on.
         time.At(lands + Red, () => stage.Speed = Still);
         Holds(lands, Kills);
-        if (bossBar is not null)
-        {
-            time.At(lands + Red, () => stage.MoveChild(bossBar, -1));
-            time.Over(lands + Red, 1.9, share => bossBar.Broken = share);
-        }
+        if (bossBar is null) return;
+        // It makes room for the picture in the corner, and breaks there.
+        time.Over(lands + Red, ComesIn, share => bossBar.Aside = share);
+        time.Over(lands + Red + ComesIn, 1.8, share => bossBar.Broken = share);
     }
 
     public void GoesDown(Who by, Who who, double lands)

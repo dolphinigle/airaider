@@ -1,6 +1,7 @@
 using Godot;
 using Misfits.Core;
 using Misfits.Game.Kit;
+using Misfits.Game.Kit.Pieces;
 using Misfits.Game.Sound;
 using Misfits.Views;
 using Type = Misfits.Game.Kit.Type;
@@ -36,7 +37,7 @@ internal sealed partial class PlayHead : Control
         Add(_pause = new(kit, PaceSign.Pause, Line.Of("playback/pause"), () => Set(() => pace.IsPaused = !pace.IsPaused)), 294);
         Add(new(kit, PaceSign.Log, Line.Of("playback/log"), showsLog), 57);
         Add(new(kit, PaceSign.SkipQuest, Line.Of("playback/skip-quest"), skipQuest), 152);
-        _buttons.Draw += () => { foreach (float at in new[] { 658f, 106f }) _buttons.DrawLine(new(-at, 16), new(-at, 82), Colours.Gilt with { A = .7f }, 2); };
+        foreach (float at in new[] { 662f, 110f }) _buttons.AddChild(new Ornament(kit, "divider") { Position = new(-at, 12), Size = new(8, 74) });
         AddChild(_buttons);
         Resized += Place;
         Lights();

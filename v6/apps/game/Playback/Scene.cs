@@ -28,6 +28,7 @@ internal abstract partial class Scene : Control
 {
     protected const double Fades = .35;
     private const double BetweenTwo = .09, AfterALine = .12, EachGain = 1.1;
+    private const float MoonWide = 560;
     // They walk so many points of the stage in a second, a step is so many centimetres long, and so wide is somebody with all they carry.
     private const float Speed = 750, StepLong = 84, Broad = 260;
     private const float OverTheBars = 70, Edge = 24, StepVolume = .5f;
@@ -170,7 +171,7 @@ internal abstract partial class Scene : Control
     protected void Cheer(IEnumerable<int> whom)
     {
         const double Long = 4.5;
-        WonRibbon ribbon = new(Tools.Kit.Book.Say(Line.Of("playback/won")));
+        WonRibbon ribbon = new(Tools.Kit, Tools.Kit.Book.Say(Line.Of("playback/won")));
         Time.At(At, () =>
         {
             Front.AddChild(new Snips());
@@ -193,6 +194,7 @@ internal abstract partial class Scene : Control
         sky.Look(new(BattleStage.Wide, BattleStage.High), tools.Sharpness);
         Node2D all = new();
         all.AddChild(sky);
+        if (tools.Show.Conditions.Any(on => on.What.Name == "blood-moon")) all.AddChild(new Ornament(tools.Kit, "red-moon") { Position = new(1240, 60), Size = new(MoonWide, MoonWide * 500 / 496) });
         if (land is not null) all.AddChild(land);
         return all;
     }

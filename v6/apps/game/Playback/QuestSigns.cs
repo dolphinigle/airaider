@@ -18,6 +18,7 @@ internal sealed partial class QuestSigns : Control
         foreach (ModView mod in show.Mods.AsEnumerable()) Add(MoveSigns.OfMod(mod), new(mod.Name, mod.About));
         foreach (ConditionOnNotice on in show.Conditions.AsEnumerable()) Add(Signs.Of(on.What), new(on.Name, on.About));
         (Size, MouseFilter) = (new(at, Round), MouseFilterEnum.Ignore);
+        if (at > 0) AddChild(new Ornament(kit, "divider") { Position = new(at - 2, -4), Size = new(8, Round + 8) });
 
         void Add(string icon, Tip tip)
         {
@@ -26,30 +27,16 @@ internal sealed partial class QuestSigns : Control
         }
     }
 
-    public override void _Draw()
-    {
-        if (Size.X > 0) DrawLine(new(Size.X + 2, -2), new(Size.X + 2, Round + 2), Colours.Gilt with { A = .7f }, 2);
-    }
-
     private sealed partial class Sign : Control
     {
-        private static readonly Color Bronze = new("#a9763f");
-
         public Sign(KitTools kit, string icon, Tip tip)
         {
             (Size, MouseFilter) = (new(Round, Round), MouseFilterEnum.Pass);
-            AddChild(new Icon(kit, icon, null) { CustomMinimumSize = Vector2.Zero, Position = new(12, 12), Size = new(Round - 24, Round - 24) });
+            AddChild(new Ornament(kit, "round") { Size = Size });
+            AddChild(new Icon(kit, icon, null) { Material = Colours.Edged, CustomMinimumSize = Vector2.Zero, Position = new(12, 12), Size = new(Round - 24, Round - 24) });
             MouseEntered += () => kit.Tips.Show(kit, tip, this);
             MouseExited += () => kit.Tips.Hide(this);
             TreeExiting += () => kit.Tips.Hide(this);
-        }
-
-        public override void _Draw()
-        {
-            Vector2 middle = Size / 2;
-            DrawCircle(middle, Round / 2, Colours.Ink, antialiased: true);
-            DrawCircle(middle, Round / 2 - 2, Bronze, antialiased: true);
-            DrawCircle(middle, Round / 2 - 6, Colours.Card, antialiased: true);
         }
     }
 }

@@ -23,6 +23,7 @@ internal sealed partial class FightScene : StopScene
         FoeView? boss = stop.Foes.FirstOrDefault(foe => foe.Rank == Rank.Boss);
         string? name = boss is null ? null : tools.Words.NameOf(boss, tools.Kit.Book) ?? tools.Kit.Book.Say(tools.Show.Foes);
         if (boss is not null) Appears(new(tools.Kit, boss, name!, tools.Show.Foes, tools.Show.Mods), () => sounds?.Open());
+        At = CombatStart.Play(tools, Time, Stage, Front, At);
         (_record, _begins) = (stop.Record, At);
         if (boss is null) Time.At(_begins, () => sounds?.Open());
         FightCast cast = new([.. tools.Show.Squad.Select((goer, place) => new HeroLook(tools.Squad[place], goer.Name, tools.Kit.Book.Say(goer.MoveName), RarityRim.Light(Math.Clamp((goer.Star.Halves + 1) / 2, 1, 5))))], name);
