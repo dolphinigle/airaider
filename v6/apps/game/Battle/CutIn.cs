@@ -12,16 +12,18 @@ namespace Misfits.Game.Battle;
 /// <param name="Head">Where the middle of their head is.</param>
 internal sealed record CutInShape(float Wide, float High, float LeftTop, float Slant, Vector2 Head, float Larger, bool Burns)
 {
+    /// <summary>So wide is the drawn band of fire: whatever they swing isn't cut off before its end.</summary>
+    public const float FireWide = 1240;
     /// <summary>A move is announced: across the whole stage (picture midquest-6).</summary>
     public static readonly CutInShape Across = new(BattleStage.Wide, 152, 244, -.079f, new(520, 226), 2.5f, Burns: false);
     /// <summary>Beside a killing blow: in the upper left corner, its edges on fire (picture midquest-5).</summary>
-    public static readonly CutInShape Corner = new(880, 94, 346, -.101f, new(400, 214), 1.65f, Burns: true);
+    public static readonly CutInShape Corner = new(FireWide, 94, 346, -.101f, new(400, 214), 1.65f, Burns: true);
 }
 
 /// <summary>One of ours bursts out of a slanted band as they strike, with the move's name.</summary>
 internal sealed partial class CutIn : Node2D
 {
-    private const float Lines = 5, FireWide = 1240, FireDown = 146;
+    private const float Lines = 5, FireDown = 146;
     private const int Motes = 26, MoveLetters = 78, CornerLetters = 60, NameLetters = 36;
     private static readonly Color Gold = new("#ffd97a");
     private readonly string _name, _move;
@@ -37,7 +39,7 @@ internal sealed partial class CutIn : Node2D
         (_name, _move, _rim, _shape, Visible) = (look.Name, look.Move, look.Rim, shape, false);
         _who = new(kit, look.Sheet, 3, BattleStage.Centimetre * shape.Larger, looksLeft: false, sharpness);
         // The band itself is drawn: a dark one laid slantwise, or one on fire that rises by itself.
-        AddChild(shape.Burns ? new Ornament(kit, "fire-band") { Position = new(-30, FireDown), Size = new(FireWide, FireWide * 408 / 1487), ShowBehindParent = true }
+        AddChild(shape.Burns ? new Ornament(kit, "fire-band") { Position = new(-30, FireDown), Size = new(shape.Wide, shape.Wide * 408 / 1487), ShowBehindParent = true }
             : new Ornament(kit, "band") { Position = new(-90, shape.LeftTop - 8), Size = new(shape.Wide + 190, shape.High + 16), Rotation = MathF.Atan(shape.Slant), ShowBehindParent = true });
         // Seen only over the band and above it: they break out of its upper edge.
         Polygon2D window = new() { Polygon = [new(0, -400), new(shape.Wide, -400), new(shape.Wide, Down(shape.Wide) + shape.High), new(0, Down(0) + shape.High)], ClipChildren = ClipChildrenMode.Only };

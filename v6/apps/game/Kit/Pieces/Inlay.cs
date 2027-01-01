@@ -64,6 +64,16 @@ public sealed class Inlay : IDisposable
         if (_picture.Texture is { } open && where.Size is { X: > .01f, Y: > .01f } && of.Size is { X: > 0, Y: > 0 }) on.DrawTextureRectRegion(open, where, _picture.Piece(of), dye ?? Colors.White);
     }
 
+    /// <summary>A piece broken out of it, of any shape.</summary>
+    /// <param name="of">Its corners in the points of the picture, as many as it has where it is drawn.</param>
+    public void Shard(CanvasItem on, Vector2[] where, Vector2[] of)
+    {
+        if (_picture.Texture is not { } open) return;
+        Color[] plain = [Colors.White];
+        Vector2[] shares = [.. of.Select(point => point / Whole)];
+        on.DrawPolygon(where, plain, shares, open);
+    }
+
     public void Dispose()
     {
         _picture.Changed -= _changed;

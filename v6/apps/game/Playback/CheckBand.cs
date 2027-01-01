@@ -1,5 +1,6 @@
 using Godot;
 using Misfits.Core;
+using Misfits.Game.Battle;
 using Misfits.Game.Board;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Pieces;
@@ -34,7 +35,7 @@ internal sealed partial class CheckBand : Control
         AddChild(new RarityFace(kit, who.Look.Name, who.Star, new(Face, Face)) { Position = new(58, (High - Face) / 2) });
         foreach (float split in new[] { 432f, 1138f }) AddChild(new Ornament(kit, "divider") { Position = new(split, 22), Size = new(8, High - 44) });
         // The rod of iron lies in its frame, which is drawn around it.
-        AddChild(new Ornament(kit, "iron") { Position = Bar.Position - new Vector2(15.4f, 10.2f), Size = new(Bar.Size.X + 30.8f, 66.5f) });
+        AddChild(new Ornament(kit, "iron") { Position = Rod.Around(Bar).Position, Size = Rod.Around(Bar).Size });
         AddChild(new Words(kit, skill, TextSize.Title, Weight.Heavy) { Ink = Colours.OnDark, GivesWay = true, Position = new(196, 20), Size = new(228, 54) });
         bool isBetter = stop.Level >= Amount.Of(stop.Against);
         string level = Numbers.Rounded(stop.Level), against = kit.Book.Say(Line.Of("playback/against")), other = $"{stop.Against}";

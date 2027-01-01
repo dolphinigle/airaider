@@ -15,7 +15,8 @@ internal sealed record HeroLook(string Sheet, string Name, string Move, Color Ri
 /// lies over the stage while the fight goes on (pictures midquest-4, 5, 6 and 8). The director says when; here is only what is seen. When a move is announced is Claude's: the first
 /// critical blow of each of ours that hits hard, once a fight.
 /// </summary>
-internal sealed class Moments(KitTools kit, BattleStage stage, Timeline time, IReadOnlyList<HeroLook> squad, BossBar? bossBar, BattleRecord record, float sharpness)
+/// <param name="bars">Shows or hides the bars over their heads.</param>
+internal sealed class Moments(KitTools kit, BattleStage stage, Timeline time, IReadOnlyList<HeroLook> squad, BossBar? bossBar, BattleRecord record, Action<bool> bars, float sharpness)
 {
     /// <summary>So long a killing blow stands in black and red, and so long it is held in all after that.</summary>
     public const float Red = 1.05f, Kills = 2.6f, Falls = 1.05f;
@@ -52,6 +53,7 @@ internal sealed class Moments(KitTools kit, BattleStage stage, Timeline time, IR
         {
             stage.Add(burst);
             burst.Position = stage[boss].PointOf("chest");
+            bars(false);
             // Black, white and red, and only the blow in gold.
             (stage.Lines.Colour, stage.Lines.Dims) = (Colors.White, false);
         });
@@ -63,7 +65,11 @@ internal sealed class Moments(KitTools kit, BattleStage stage, Timeline time, IR
         CutIn cut = Made(by, CutInShape.Corner);
         Goes(cut, lands + Red, Kills - Red);
         // The comic lines of the blow let go of time when they are gone; it is held on.
-        time.At(lands + Red, () => stage.Speed = Still);
+        time.At(lands + Red, () =>
+        {
+            stage.Speed = Still;
+            bars(true);
+        });
         Holds(lands, Kills);
         if (bossBar is null) return;
         // It makes room for the picture in the corner, and breaks there.

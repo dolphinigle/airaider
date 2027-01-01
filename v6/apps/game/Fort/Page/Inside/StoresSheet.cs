@@ -4,6 +4,7 @@ using Misfits.Game.Fort.Page.Goods;
 using Misfits.Game.Fort.Page.Held;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Pieces;
+using Misfits.Game.People;
 using Misfits.Views;
 
 namespace Misfits.Game.Fort.Page.Inside;

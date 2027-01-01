@@ -2,6 +2,7 @@ using Godot;
 using Misfits.Core;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Pieces;
+using Misfits.Game.People;
 using Misfits.Items;
 using Misfits.Views;
 
@@ -24,9 +25,11 @@ internal sealed partial class LootCard : Control
         float side = size.X * .62f, high = isLarge ? 62 : 48;
         AddChild(new Icon(kit, LootSigns.Of(loot), null) { CustomMinimumSize = Vector2.Zero, Position = new((size.X - side) / 2, size.Y * .1f), Size = new(side, side) });
         string name = kit.Book.Say(loot.Name);
-        AddChild(new Words(loot.Star is { } star ? $"{name}  {star}★" : name, isLarge ? TextSize.Plain : TextSize.Small, Weight.Bold) { Align = HorizontalAlignment.Center, Wraps = true, Position = new(12, size.Y - high * 1.75f), Size = new(size.X - 24, high) });
+        AddChild(new Words(name, isLarge ? TextSize.Plain : TextSize.Small, Weight.Bold) { Align = HorizontalAlignment.Center, Wraps = true, Position = new(12, size.Y - high * 1.75f), Size = new(size.X - 24, high) });
         if (loot.HowMuch is { } amount)
             AddChild(new Words(Numbers.Change(amount), isLarge ? TextSize.Heading : TextSize.Strong, Weight.Heavy) { Align = HorizontalAlignment.Center, Position = new(12, size.Y - high * .85f), Size = new(size.X - 24, high * .75f) });
+        else if (loot.Star is { } star)
+            AddChild(new StarRow(star) { IsCentred = true, Position = new(12, size.Y - high * .82f), Size = new(size.X - 24, high * .6f) });
     }
 
     /// <summary>0: not there yet, 1: it lies there.</summary>
