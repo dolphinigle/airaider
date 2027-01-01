@@ -30,14 +30,26 @@ internal static class SomeCompany
         return ended.Refused is { } no ? throw new InvalidOperationException($"The week of \"{name}\" doesn't end: {no}") : (game, ended.Facts);
     }
 
+    /// <summary>Its game as the week ends, and the game and all that happened once it is over.</summary>
+    public static (Reading Before, Reading After, Seq<Fact> Facts) Week(string name)
+    {
+        (Rules rules, Reading game) = Opened(name);
+        Result ended = rules.Apply(game, new EndWeek());
+        return (game, rules.Read(ended.State), ended.Facts);
+    }
+
+    /// <summary>Where tools/saves wrote it.</summary>
+    public static string SaveOf(string name) => Directory.GetFiles(Path.Combine(Written, name), "*.save").FirstOrDefault() ?? throw new FileNotFoundException("Run tools/saves first (tools/kit.sh, tools/lag.sh and tools/try.sh do).");
+
+    private static string Written => Path.GetFullPath(Path.Combine(ContentHere.Folder, "..", ".build", "saves"));
+
     private static (Rules Rules, Reading Game) Opened(string name)
     {
-        string folder = Path.GetFullPath(Path.Combine(ContentHere.Folder, "..", ".build", "saves"));
+        string folder = Written;
         ContentFiles files = ContentFolder.Read(ContentHere.Folder);
         SessionPlace place = new(folder, Path.Combine(folder, "reports"), "", ContentFolder.Fingerprint(files), WeekOf: reading => reading.Week());
-        string save = Directory.GetFiles(Path.Combine(folder, name), "*.save").FirstOrDefault() ?? throw new FileNotFoundException("Run tools/saves first (tools/kit.sh and tools/lag.sh do).");
         // It isn't closed: closing would save it.
         Rules rules = new(files, GameModules.All());
-        return (rules, GameSession.Open(rules, save, Profile.Open(Path.Combine(folder, "profile.json")), place).Reading);
+        return (rules, GameSession.Open(rules, SaveOf(name), Profile.Open(Path.Combine(folder, "profile.json")), place).Reading);
     }
 }

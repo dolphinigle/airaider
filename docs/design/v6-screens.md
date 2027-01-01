@@ -328,6 +328,14 @@ Every row of Views has its entry here, but "A unit's card", which is a piece of 
 **Quest complete, homecoming** · step 5 · `screens/midquest-11-quest-complete`, `loot/quest-end` · [The mid-quest screen](concept-art.md#the-mid-quest-screen-15), [Loot on cards everywhere](concept-art.md#loot-on-cards-everywhere-notes-for-the-v6-implementor-ft-119)
 - **Reads:** gold, prizes, who learned what and how far (told 14 steps later in the week: section 6), wounds, what each says (`TalkNow()`, *home*). **Sends:** nothing; a prize's button opens its page.
 
+**How a quest is watched, as built (5.9).** `reading.QuestShow(after, facts)` (Views) turns the week's facts into what there is to see: leaving, every stop with its fight, check or treasure, home. `apps/game/Playback` plays it, one scene for each, every scene laid down on one clock that only the player moves. *(All of it Claude's until the designer has seen it.)*
+- **Nothing that is watched changes the game.** The week is worked out before the first picture, and becomes the game when the player goes on from the homecoming; whoever closes the game in the middle finds the week's start and gets the same quest again.
+- **A press, Space or Enter** ends what there is to read and nothing else. **Auto** is on at the start; off, each thing to read waits for the press. **1×, 2×, 4×**, Auto: kept with the company's `Desk`. **Pause** or Escape: all stands still. **Skip battle** ends the fight; **Skip quest** goes straight to the homecoming, which always waits for Continue.
+- **The leaving plays as the week ends.** With the button "Send" (5.10) it is watched there, and the quest then begins with its first room (`QuestPlayer.First`).
+- **Where further effects go in** (5.8: weather, conditions, what blocks and shields look like): `Battle/FightOnStage`, which hears everything that is shown; for a place, `BattleStage`.
+- **Not there yet:** the rail of the route, the chance to win now, the strip with the squad's cards, the log and the boss's entrance come with 5.10.
+- **The curios' sizes are guessed by kind** (a person 1 man high, a thing 1.25, a prize .9, an animal .8): no table says how large they are.
+
 ### The week's end
 
 **End the week?** · step 3; each line with its module · `screens/end-week-1-busy`, `screens/end-week-2-calm` · [End the week?](concept-art.md#end-the-week-2-notes-for-the-v6-implementor)

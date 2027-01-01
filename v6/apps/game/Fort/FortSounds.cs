@@ -40,11 +40,27 @@ internal sealed partial class FortSounds : Node
         Listen();
     }
 
+    /// <summary>The player is somewhere else, on a quest.</summary>
+    public bool IsQuiet
+    {
+        set
+        {
+            SetProcess(!value);
+            if (value) End();
+        }
+    }
+
     public override void _ExitTree()
     {
         _stage.Posed -= Blow;
+        End();
+    }
+
+    private void End()
+    {
         foreach (Loop loop in _running.Values.Where(IsInstanceValid)) loop.End();
         _running.Clear();
+        _heard.Clear();
         _player.UnderARoof = false;
     }
 

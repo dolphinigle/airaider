@@ -1,0 +1,89 @@
+using Godot;
+using Misfits.Game.Kit.Pieces;
+using Misfits.Game.Playback;
+using Misfits.Game.Screens;
+
+namespace Misfits.Game.Gallery;
+
+internal sealed partial class KitTrial
+{
+    private const int LongestWait = 2400;
+
+    /// <summary>The same week, its quest watched to the end, skipped, and closed in the middle and skipped the next time: the company is the same after all three.</summary>
+    private async Task AQuest()
+    {
+        string watched = await EndOf("watched", async player =>
+        {
+            await Key(Godot.Key.Escape);
+            int stands = player.At;
+            await Settle(30);
+            Must(player.At == stands && All<PaceButton>().Any(button => button.IsLit), "Escape lets the quest stand still");
+            await Key(Godot.Key.Escape);
+            await Click(Middle(All<PaceButton>()[Pace.Speeds.Count - 1]));
+            HashSet<int> seen = [];
+            for (int frame = 0; frame < LongestWait && player.At < player.Parts - 1; frame++)
+            {
+                seen.Add(player.At);
+                // Whoever presses reads fast; a fight has nothing to read, and goes by its button.
+                await Key(Godot.Key.Space);
+                if (frame % 3 == 0 && All<PaceButton>() is { Count: > 2 } buttons) await Click(Middle(buttons[^2]));
+            }
+            Must(seen.Count == player.Parts - 1, "every part of the quest was watched", seen.Count);
+        });
+        string skipped = await EndOf("skipped", SkipAll);
+        string closed = await EndOf("closed", SkipAll, closesFirst: true);
+        Must(watched == skipped, "a skipped quest ends as a watched one");
+        Must(closed == skipped, "a quest that was closed in the middle ends the same the next time");
+    }
+
+    private async Task SkipAll(QuestPlayer player)
+    {
+        await Settle(20);
+        await Click(Middle(All<PaceButton>()[^1]));
+        Must(player.At == player.Parts - 1, "Skip quest goes straight home", player.At);
+    }
+
+    /// <returns>The company after the week, as it would be saved.</returns>
+    private async Task<string> EndOf(string name, Func<QuestPlayer, Task> watches, bool closesFirst = false)
+    {
+        string folder = Path.Combine(Path.GetTempPath(), "misfits-kit-quest", name), company = Path.Combine(folder, "saves", "quest");
+        if (Directory.Exists(folder)) Directory.Delete(folder, recursive: true);
+        Directory.CreateDirectory(company);
+        File.Copy(SomeCompany.SaveOf("quest"), Path.Combine(company, "now.save"));
+        (Control ground, OpenGame game) = await Opened(folder);
+        int week = game.Week;
+        QuestPlayer player = await Leaves();
+        if (closesFirst)
+        {
+            await Settle(30);
+            Close();
+            open.CloseAll();
+            await Settle();
+            (ground, game) = await Opened(folder);
+            Must(game.Week == week, "closed in the middle of a quest the week is still to be played", game.Week);
+            player = await Leaves();
+        }
+        Must(game.Week == week, "while the quest is watched it is still the week before", game.Week);
+        await watches(player);
+        for (int press = 0; press < LongestWait && !open.IsGroundOnTop; press++) await Key(Godot.Key.Escape);
+        await Settle();
+        Must(open.IsGroundOnTop && game.Week == week + 1, "from the homecoming one comes back to the fort, a week later", game.Week);
+        Close();
+        await Settle();
+        // A line about the save, one for the desk, then the company itself.
+        return File.ReadLines(Path.Combine(company, "now.save")).ElementAt(2);
+
+        async Task<QuestPlayer> Leaves()
+        {
+            await Click(Middle((WoodenBoard)ground.FindChildren("*", owned: false).First(node => node is WoodenBoard)));
+            for (int frame = 0; frame < LongestWait && All<QuestPlayer>().Count == 0; frame++) await on.ToSignal(on.GetTree(), SceneTree.SignalName.ProcessFrame);
+            return All<QuestPlayer>().Single();
+        }
+
+        void Close()
+        {
+            game.Leave();
+            ground.QueueFree();
+        }
+    }
+}

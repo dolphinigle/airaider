@@ -5,6 +5,7 @@ internal sealed class Timeline
 {
     private readonly PriorityQueue<Action, (double When, int Number)> _coming = new();
     private readonly List<(double From, double For, Action<float> Each)> _going = [];
+    private readonly List<(double From, double Until)> _steps = [];
     private int _number;
 
     public double Now { get; private set; }
@@ -19,6 +20,23 @@ internal sealed class Timeline
         _going.Add((when, Math.Max(seconds, .001), each));
     });
 
+    /// <summary>Something the player takes in, from then until then. Whoever doesn't let it run by itself ends it with a press.</summary>
+    public void Step(double from, double until) => _steps.Add((from, until));
+
+    /// <summary>When what is to be taken in now, or next, is over. None: nothing more is.</summary>
+    public double? StepEnds => _steps.Count == 0 ? null : _steps.Min(step => step.Until);
+
+    /// <summary>The player has taken it in: on to its end. Nothing happens while nothing is to be taken in, as in the middle of a fight.</summary>
+    public bool EndStep()
+    {
+        if (_steps.Count == 0) return false;
+        (double from, double until) = _steps.MinBy(step => step.Until);
+        if (Now < from) return false;
+        _steps.Remove((from, until));
+        Pass(Math.Max(0, until - Now));
+        return true;
+    }
+
     public void Pass(double seconds)
     {
         double until = Now + seconds;
@@ -30,6 +48,7 @@ internal sealed class Timeline
         }
         Now = until;
         Go();
+        _steps.RemoveAll(step => step.Until < Now);
     }
 
     private void Go()

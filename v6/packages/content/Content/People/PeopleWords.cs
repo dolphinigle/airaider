@@ -32,13 +32,23 @@ public sealed class PeopleWords(string contentFolder, string language)
         (_words.Find<Dictionary<string, string[][]>>(FileOf(tongue), LineKey(moment, does))?.GetValueOrDefault(NameOf(gender)) ?? []).Select(ToLine).ToSeq();
 
     /// <summary>What was said, and how it sounds.</summary>
-    public SpokenLine? SaidIn(Reading reading, Remark remark)
+    public SpokenLine? SaidIn(Reading reading, Remark remark) => SaidFor(reading, remark)();
+
+    /// <summary>The same in two steps: what is asked of the game now, and the lines, which lie on the disk, whenever one likes and on any thread.</summary>
+    public Func<SpokenLine?> SaidFor(Reading reading, Remark remark)
     {
-        if (remark.Says is { } says) return new(says, remark.Sounds);
-        Seq<SpokenLine> lines = LinesOf(remark.Tongue, reading.Unit(remark.By).Gender, reading.Def(remark.Moment));
-        if (lines.Count == 0) return null;
-        SpokenLine line = lines[remark.Line % lines.Count];
-        return remark.About is { } about ? line with { Says = line.Says.Replace(TheOther, reading.Unit(about).Name.Given, StringComparison.Ordinal) } : line;
+        if (remark.Says is { } says) return () => new(says, remark.Sounds);
+        Gender gender = reading.Unit(remark.By).Gender;
+        Moment moment = reading.Def(remark.Moment);
+        string? about = remark.About is { } other ? reading.Unit(other).Name.Given : null;
+        return () =>
+        {
+            Seq<SpokenLine> lines = LinesOf(remark.Tongue, gender, moment);
+            if (lines.Count == 0) return null;
+            SpokenLine line = lines[remark.Line % lines.Count];
+            line = line with { Expression = moment.Clip ?? line.Expression };
+            return about is null ? line : line with { Says = line.Says.Replace(TheOther, about, StringComparison.Ordinal) };
+        };
     }
 
     /// <summary>The one line of a captive as they are uncovered.</summary>

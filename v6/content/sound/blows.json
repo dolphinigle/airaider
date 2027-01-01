@@ -1,0 +1,22 @@
+[
+  {"key": "blow/cut", "shape": "quick"},
+  {"key": "blow/chop", "shape": "quick"},
+  {"key": "blow/claw", "shape": "quick"},
+  {"key": "blow/bite", "shape": "quick"},
+  {"key": "blow/slap", "shape": "quick", "hearsTouch": true},
+  {"key": "blow/punch", "shape": "quick"},
+  {"key": "blow/ring", "shape": "quick"},
+  {"key": "blow/stab", "shape": "piercing"},
+  {"key": "blow/swarm", "shape": "piercing", "hearsTouch": true},
+  {"key": "blow/insects", "shape": "piercing"},
+  {"key": "blow/smash", "shape": "big", "hearsTouch": true},
+  {"key": "blow/thump", "shape": "big", "hearsTouch": true},
+  {"key": "blow/burst", "shape": "big", "hearsTouch": true},
+  {"key": "blow/erupt", "shape": "big"},
+  {"key": "blow/lash", "shape": "snapping", "hearsTouch": true},
+  {"key": "blow/wrap", "shape": "snapping", "hearsTouch": true},
+  {"key": "blow/sear", "shape": "long"},
+  {"key": "blow/wave", "shape": "long"},
+  {"key": "blow/splash", "shape": "long"},
+  {"key": "blow/touch", "shape": "long"}
+]

@@ -2,6 +2,7 @@ using Godot;
 using Misfits.Fight;
 using Misfits.Game.Effects;
 using Side = Misfits.Fight.Side;
+using Time = Misfits.Fight.Time;
 
 namespace Misfits.Game.Battle;
 
@@ -19,24 +20,36 @@ internal sealed class Director
     private static readonly HashSet<string> FromAfar = ["shoot", "throw", "cast", "breathe", "sound", "creature"];
 
     private readonly BattleStage _stage;
-    private readonly BattleView _view;
-    private readonly Timeline _time = new();
+    private readonly IReadOnlyList<string> _madeOf;
+    private readonly Timeline _time;
+    private readonly FightClock _clock = new();
     private readonly HashSet<Who> _down = [];
-    private double _next = First;
+    private double _next;
 
-    public Director(BattleStage stage, BattleView view)
+    /// <param name="madeOf">What each foe is made of: that flies off when it is struck.</param>
+    /// <param name="begins">When on this timeline.</param>
+    public Director(BattleStage stage, BattleRecord record, IReadOnlyList<string> madeOf, Timeline time, double begins)
     {
-        (_stage, _view) = (stage, view);
-        foreach (Blow blow in view.Record.Blows) Take(blow);
+        (_stage, _madeOf, _time, _next) = (stage, madeOf, time, begins + First);
+        _clock.Mark(begins, Time.Start);
+        foreach (Blow blow in record.Blows) Take(blow);
+        _clock.Mark(_next, record.Length);
     }
 
-    public double Lasts => _next;
-    public bool IsOver => _time.IsOver;
+    /// <summary>At the moment it is seen.</summary>
+    public event Action<Shown>? Shows;
 
-    public void Pass(double seconds) => _time.Pass(seconds);
+    /// <summary>When on its timeline.</summary>
+    public double Ends => _next;
+    /// <summary>How late it is in the fight.</summary>
+    public double Clock => _clock.At(_time.Now);
+
+    private void Tell(double when, ShownPart part, Blow blow, int number = 0) => _time.At(when, () => Shows?.Invoke(new(part, blow, number)));
 
     private void Take(Blow blow)
     {
+        // What only happens to somebody, and nobody moves for it, is seen with the blow before it.
+        if (blow is Healed or Shielded or StruckBack or Ticked or ModBroken or ClockStarted) Tell(_next - Between, ShownPart.Lands, blow);
         switch (blow)
         {
             case Acted { Struck.Count: > 0 } acted: Strike(acted); break;
@@ -46,9 +59,9 @@ internal sealed class Director
             case BombThrown bomb: Throw(bomb); break;
             case StruckBack back: HitBack(back); break;
             case Ticked ticked: Tick(ticked); break;
-            case Fell fell: Fall(fell.Who); break;
-            case Rose rose: Rise(rose.Who); break;
-            case StoodUp up: Rise(up.Who); break;
+            case Fell fell: Fall(fell); break;
+            case Rose rose: Rise(rose, rose.Who); break;
+            case StoodUp up: Rise(up, up.Who); break;
         }
     }
 
@@ -64,6 +77,9 @@ internal sealed class Director
         double begins = _next, strikes = begins + WindUp, lands = strikes + (isShot ? FlightOf(way, by, first) : Strikes * .6f);
 
         Vector2 stands = isShot ? by.Home + new Vector2(Forward(by) * ShotSteps * by.Centimetre, 0) : Reaching(by, first);
+        Tell(begins, ShownPart.Begins, acted);
+        Tell(strikes, ShownPart.Leaves, acted);
+        _clock.Mark(strikes, acted.At);
         _time.At(begins, () =>
         {
             _stage.Forward([.. struck, acted.By]);
@@ -78,7 +94,11 @@ internal sealed class Director
         });
         if (isShot) Shoot(by, struck, way, element, strikes, lands);
         else Sweep(by, stands, way, element, isGreat, strikes, held);
-        for (int number = 0; number < struck.Length; number++) Hit(acted.Struck[number], by, element, lands + number * AfterEach, held);
+        for (int number = 0; number < struck.Length; number++)
+        {
+            Hit(acted.Struck[number], by, element, lands + number * AfterEach, held);
+            Tell(lands + number * AfterEach, ShownPart.Lands, acted, number);
+        }
         double after = lands + (struck.Length - 1) * AfterEach + held;
         if (acted.IsCritical && isGreat) Critical(first, element, lands, held);
         _time.Over(after, Back, share =>
@@ -86,6 +106,7 @@ internal sealed class Director
             if (share > .25f && by.Pose != "idle" && !_down.Contains(acted.By)) by.Take("idle");
             by.Position = stands.Lerp(by.Home, Ease(share));
         });
+        Tell(after + Back * .7f, ShownPart.Ends, acted);
         _next = after + Back * .7f + Between;
     }
 
@@ -154,7 +175,7 @@ internal sealed class Director
             Vector2 at = one.PointOf("chest");
             if (!_down.Contains(struck.Who)) one.Take(isOurs ? "surprised" : "hurt");
             Place($"hit/{element.Name}", at, HitWide * strong, away > 0 ? -25 : -155, element, isBlow: true);
-            if (struck.Match != Match.Resisted) Place(BitsOf(isOurs ? "flesh" : _view.Foes[struck.Who.Number].MadeOf), at, 24, away > 0 ? -35 : -145, null, isBlow: false);
+            if (struck.Match != Match.Resisted) Place(BitsOf(isOurs ? "flesh" : _madeOf[struck.Who.Number]), at, 24, away > 0 ? -35 : -145, null, isBlow: false);
             if (struck.Force == Force.Big) Place("dust", new(at.X, BattleStage.Floor), 70, null, null, isBlow: false);
             if (element.Stays is { } stays && struck.Force != Force.Small) OnBody(struck.Who, new(stays, default, 0) { For = .8f });
         });
@@ -194,6 +215,10 @@ internal sealed class Director
     {
         Actor by = _stage[acted.By];
         double begins = _next;
+        Tell(begins, ShownPart.Begins, acted);
+        Tell(begins + WindUp, ShownPart.Leaves, acted);
+        Tell(begins + WindUp, ShownPart.Lands, acted);
+        _clock.Mark(begins + WindUp, acted.At);
         _time.At(begins, () => by.Take("windup"));
         _time.At(begins + WindUp, () =>
         {
@@ -211,8 +236,15 @@ internal sealed class Director
         Actor by = _stage[bomb.By];
         Who[] struck = [.. bomb.Struck.Select(one => one.Who)];
         double lands = _next + BombFlies;
+        Tell(_next, ShownPart.Leaves, bomb);
+        if (struck.Length == 0) Tell(lands, ShownPart.Lands, bomb);
+        _clock.Mark(lands, bomb.At);
         if (struck.Length > 0) Fling(new("bomb", 1, "arc", null), element, null, by, struck[struck.Length / 2], _next, lands);
-        for (int number = 0; number < struck.Length; number++) Hit(bomb.Struck[number], by, element, lands + number * AfterEach / 2, HeldMedium);
+        for (int number = 0; number < struck.Length; number++)
+        {
+            Hit(bomb.Struck[number], by, element, lands + number * AfterEach / 2, HeldMedium);
+            Tell(lands + number * AfterEach / 2, ShownPart.Lands, bomb, number);
+        }
         _next = lands + HeldMedium + Back + Between;
     }
 
@@ -230,11 +262,13 @@ internal sealed class Director
         });
     }
 
-    private void Fall(Who who)
+    private void Fall(Fell fell)
     {
+        Who who = fell.Who;
         Actor one = _stage[who];
         float away = who.Side == Side.Squad ? -1 : 1;
         double falls = _next - Between - Back * .7f;
+        Tell(falls, ShownPart.Lands, fell);
         _time.At(falls, () =>
         {
             _down.Add(who);
@@ -250,8 +284,9 @@ internal sealed class Director
         _time.At(falls + .3, () => Place("dust", new(one.Position.X + 30 * away * one.Centimetre, BattleStage.Floor), 90, null, null, isBlow: false));
     }
 
-    private void Rise(Who who)
+    private void Rise(Blow blow, Who who)
     {
+        Tell(_next, ShownPart.Lands, blow);
         Actor one = _stage[who];
         _time.At(_next, () =>
         {

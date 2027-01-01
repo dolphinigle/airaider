@@ -82,13 +82,16 @@ public sealed class SessionTests : IDisposable
     {
         using GameSession session = Begin(out _);
         GameState before = session.Reading.State;
+        Assert.Throws<InvalidOperationException>(() => session.WeekReading);
         Assert.Null(session.BeginWeek(new EndWeek()));
         Assert.Equal("session/week-is-playing", session.Do(new EarnGold(1)).Refused?.Why.Key);
         Assert.Equal("session/week-is-playing", session.Save("Mine")?.Why.Key);
         Assert.Equal("session/week-is-playing", session.BeginWeek(new EndWeek())?.Why.Key);
         WaitFor(() => session.Week is not null);
         Assert.Contains(session.Week!.Facts, fact => fact is Made);
+        // Whoever shows the week sees it from both sides, and the game stays where it was until they are home.
         Assert.Same(before, session.Reading.State);
+        Assert.Equal(2, session.WeekReading.Of(WeekModule.Date).Week);
         session.ArriveHome();
         Assert.Equal(2, session.Reading.Of(WeekModule.Date).Week);
         Assert.Null(session.Do(new EarnGold(1)).Refused);

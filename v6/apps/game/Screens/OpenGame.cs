@@ -10,9 +10,11 @@ using Misfits.Game.Fort.Page.Held;
 using Misfits.Game.Fort.Page.Inside;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Layers;
+using Misfits.Game.Playback;
 using Misfits.Game.Sound;
 using Misfits.Media;
 using Misfits.Modules;
+using Misfits.Quests;
 using Misfits.Session;
 using Misfits.Units;
 using Misfits.Views;
@@ -46,6 +48,7 @@ internal sealed partial class OpenGame : Node
     private readonly Rules _rules;
     private readonly Profile _profile;
     private readonly PeopleWords _words = new(ContentHere.Folder, "en");
+    private readonly WeekPlayback _playback;
     private MusicPlayer? _music;
     private SoundPlayer? _sounds;
     private GameSession? _game;
@@ -57,8 +60,10 @@ internal sealed partial class OpenGame : Node
     public void Sounds(SoundPlayer sounds, IMediaSource files)
     {
         _sounds = sounds;
-        AddChild(new FortSounds(sounds, files, _page.Stage));
+        FortSounds fort = new(sounds, files, _page.Stage);
+        AddChild(fort);
         AddChild(_music = new(files));
+        _playback.Sounds = new(sounds, _music, new(sounds, files), fort);
         _music.Changed += () => _page.Plays(_music.Piece is { } piece ? new(piece.Title, piece.Artist) : null);
     }
 
@@ -69,6 +74,7 @@ internal sealed partial class OpenGame : Node
         _files = ContentFolder.Read(ContentHere.Folder);
         _rules = new(_files, GameModules.All());
         _profile = Profile.Open(Path.Combine(folder, "profile.json"));
+        _playback = new(kit, open, _words);
         _boxes = new(kit, open, saves, Load, TimeProvider.System);
         _page = new(kit, Go);
         _page.SetAnchorsPreset(Control.LayoutPreset.FullRect);
@@ -141,12 +147,15 @@ internal sealed partial class OpenGame : Node
             return;
         }
         if (week is null) return;
-        // Whoever is new is met with their words, if these come soon.
-        OneUnit[] met = [.. week.Facts.OfType<UnitJoined>().Select(joined => new OneUnit(joined.Unit))];
+        // Whoever is new is met with their words, and the squad has its own, if these come soon.
+        Whom[] met = [.. week.Facts.OfType<UnitJoined>().Select(joined => new OneUnit(joined.Unit)), .. week.Facts.OfType<SquadLeft>().Select(left => new TalkOf(left.Quest.Id))];
         _waited += delta;
         if (_waited < LongestWait && game.IsWaitingFor(met)) return;
         game.Shows(met);
-        game.ArriveHome();
+        bool isOver = _playback.IsOver(game, week.Facts);
+        // The fort isn't drawn behind what covers it.
+        _page.Visible = !_playback.IsOpen;
+        if (isOver) game.ArriveHome();
     }
 
     private bool Do(Command command)

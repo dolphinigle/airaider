@@ -37,6 +37,7 @@ internal sealed partial class KitTrial(Node on, KitTools kit, OpenThings open)
         await SavingAndLoading();
         await PopupGoesBack();
         await AGame();
+        await AQuest();
     }
 
     /// <summary>A company is founded, plays some weeks with the board, is left, and is there again as it was.</summary>
@@ -45,8 +46,7 @@ internal sealed partial class KitTrial(Node on, KitTools kit, OpenThings open)
         const int Weeks = 3, Longest = 1200;
         string folder = Path.Combine(Path.GetTempPath(), "misfits-kit-game");
         if (Directory.Exists(folder)) Directory.Delete(folder, recursive: true);
-        Saves saves = new(Path.Combine(folder, "saves"));
-        (Control ground, OpenGame game) = await Opened();
+        (Control ground, OpenGame game) = await Opened(folder);
         await MovingPeople((FortPage)ground.FindChildren("*", owned: false).First(node => node is FortPage), game);
         await Building((FortPage)ground.FindChildren("*", owned: false).First(node => node is FortPage), game);
         await AllJobs((FortPage)ground.FindChildren("*", owned: false).First(node => node is FortPage), game);
@@ -59,30 +59,31 @@ internal sealed partial class KitTrial(Node on, KitTools kit, OpenThings open)
             Must(game.Week == week + 1, "the board ends the week", game.Week);
         }
         Close();
-        (ground, game) = await Opened();
+        (ground, game) = await Opened(folder);
         Must(game.Week == Weeks + 1, "the game goes on where it was left", game.Week);
         Close();
-
-        async Task<(Control, OpenGame)> Opened()
-        {
-            Control under = new();
-            under.SetAnchorsPreset(Control.LayoutPreset.FullRect);
-            // The pages lie over it, as in the game.
-            open.GetChild(0).AddChild(under);
-            Toasts toasts = new();
-            under.AddChild(toasts);
-            OpenGame opened = new(kit, open, toasts, under, saves, folder);
-            under.AddChild(opened);
-            opened.GoOn();
-            await Settle();
-            return (under, opened);
-        }
 
         void Close()
         {
             game.Leave();
             ground.QueueFree();
         }
+    }
+
+    /// <summary>The game goes on from the last save in the folder, or a company is founded.</summary>
+    private async Task<(Control, OpenGame)> Opened(string folder)
+    {
+        Control under = new();
+        under.SetAnchorsPreset(Control.LayoutPreset.FullRect);
+        // The pages lie over it, as in the game.
+        open.GetChild(0).AddChild(under);
+        Toasts toasts = new();
+        under.AddChild(toasts);
+        OpenGame opened = new(kit, open, toasts, under, new Saves(Path.Combine(folder, "saves")), folder);
+        under.AddChild(opened);
+        opened.GoOn();
+        await Settle();
+        return (under, opened);
     }
 
     /// <summary>Somebody gets a job by a drag, loses it by presses, can't work at the gate, and Escape lets them go home.</summary>

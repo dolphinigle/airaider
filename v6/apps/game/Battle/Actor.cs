@@ -18,6 +18,7 @@ internal sealed partial class Actor : Node2D
     private readonly Body _body;
     private readonly Picture _picture;
     private readonly long _number;
+    private readonly float _high;
     private Pose _pose = null!;
 
     /// <param name="sheet">"people/orc-man/cooking-2", "enemies/bandits-rogue-boss-a".</param>
@@ -30,6 +31,7 @@ internal sealed partial class Actor : Node2D
         PerPoint = centimetre / _figures.OnSheet(sheet, "idle").PerCentimetre;
         _picture = kit.Pictures.Show($"figures/{sheet}", PerPoint * sharpness);
         _picture.Changed += Fill;
+        _high = (FeetOf("idle").Y - Math.Max(0, Marks.Point("idle", "crown")?.Y ?? 0)) * PerPoint;
         AddChild(new Shade { Wide = 46 * centimetre });
         AddChild(_body = new(_picture) { Material = _look, TextureFilter = TextureFilterEnum.LinearWithMipmaps });
         AddChild(Aura);
@@ -45,6 +47,11 @@ internal sealed partial class Actor : Node2D
     public string Pose { get; private set; } = "";
     /// <summary>How many units of the stage a point of the sheet is.</summary>
     public float PerPoint { get; }
+    /// <summary>In centimetres, as they stand at rest.</summary>
+    public float Tall => _high / Centimetre;
+
+    /// <summary>Just over their head as they stand at rest: there their bars are, whatever they do.</summary>
+    public Vector2 Above => Position + _body.Position - new Vector2(0, _high);
 
     public float White { set => _look.SetShaderParameter("white", value); }
     public Color Tint { set => _look.SetShaderParameter("tint", value); }

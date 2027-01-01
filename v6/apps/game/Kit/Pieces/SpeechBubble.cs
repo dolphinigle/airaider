@@ -17,20 +17,30 @@ public sealed partial class SpeechBubble : Control
         float natural = Words.WidthOf(says, TextSize.Plain, Weight.Bold), wide = Math.Min(natural, Widest);
         Words words = new(says, TextSize.Plain, Weight.Bold) { Wraps = natural > Widest, Align = HorizontalAlignment.Center, Position = new(Edge, Down), CustomMinimumSize = new(wide, 0), Size = new(wide, 0) };
         AddChild(words);
-        Size = new(wide + 2 * Edge, words.GetCombinedMinimumSize().Y + 2 * Down);
+        // Asked of the words themselves: what Godot remembers of it outside the tree is from before they had their width.
+        Size = new(wide + 2 * Edge, words._GetMinimumSize().Y + 2 * Down);
     }
 
     /// <param name="mouth">Where they speak, on the page.</param>
     /// <param name="within">What it must not leave.</param>
     public void Speak(Vector2 mouth, Rect2 within)
     {
+        Stand(mouth, within);
+        Tween goes = CreateTween();
+        goes.TweenInterval(Stays(_says));
+        goes.TweenProperty(this, "modulate:a", 0.0, Fades);
+        goes.TweenCallback(Callable.From(QueueFree));
+    }
+
+    /// <summary>How long one reads, in seconds.</summary>
+    public static double Stays(string says) => ShortestStay + says.Length * EachLetter;
+
+    /// <summary>The same for whoever takes it away themselves.</summary>
+    public void Stand(Vector2 mouth, Rect2 within)
+    {
         float left = Math.Clamp(mouth.X - Size.X / 2, within.Position.X, Math.Max(within.Position.X, within.End.X - Size.X));
         Position = new Vector2(left, Math.Max(within.Position.Y, mouth.Y - Size.Y - TailHigh)).Round();
         _mouth = Math.Clamp(mouth.X - left, Edge + TailWide / 2, Size.X - Edge - TailWide / 2);
-        Tween goes = CreateTween();
-        goes.TweenInterval(ShortestStay + _says.Length * EachLetter);
-        goes.TweenProperty(this, "modulate:a", 0.0, Fades);
-        goes.TweenCallback(Callable.From(QueueFree));
     }
 
     public override void _Draw()

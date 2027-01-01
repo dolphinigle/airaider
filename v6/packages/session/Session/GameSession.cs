@@ -176,6 +176,9 @@ public sealed class GameSession : IDisposable
         }
     }
 
+    /// <summary>The game as it is once the week is over, beside <see cref="Reading"/>, which still shows it as it was. Only while <see cref="Week"/> is there.</summary>
+    public Reading WeekReading => _week is { Result: not null } ? _weekReading : throw new InvalidOperationException("No week has ended.");
+
     /// <summary>The player is back on the fort: only now does the new state become the game.</summary>
     public void ArriveHome()
     {

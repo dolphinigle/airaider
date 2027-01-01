@@ -342,7 +342,9 @@ If *seen* and *kept* alone go over the limit, small copies take the place of ful
 
 `v6/content/sound/sounds.json`, 801 rows, **made by `v6/tools/media/sound_lists.py`** out of the two older lists *(Claude's)*, never by hand: key, files, bus, volume and pitch (least and most), whether it runs on, whether it is a tune, how it comes back (`plays`), licences. A content sound's key is its pool and its name (`effect/small-bell`), since "small bell" is in two pools; the older ones (interface, fights, steps, weather) keep their one word (`paper`, `coin`). v5's 230 backgrounds of its places are left out: every place and land of v6 has its own three lists of ambience (E-0758).
 
-**The players are built** (`v6/apps/game/Sound`): `SoundPlayer` (once, running on, tunes, voices, under a roof) and `MusicPlayer`. They know no fact and no screen. Still to come, with their own tasks: `Playback`'s table (5.9), ambience by zoom (3.15).
+**The players are built** (`v6/apps/game/Sound`): `SoundPlayer` (once, running on, tunes, voices, under a roof) and `MusicPlayer`. They know no fact and no screen. Ambience by zoom is `Fort/Hearing` (3.15).
+
+**`Playback`'s tables are built** (5.9), all in `v6/content/sound`, and `Sound/Heard` plays them: `moments.json` (what happens → its sound: a hit blocked, a mod broken, a check failed, `loot/<rarity>`), `blows.json` (what each weapon's hit is, sharp or blunt, and whether it is heard by what it meets), `flying.json` (what flies and what is heard of it). A test finds every sound that is named there and not recorded, and every moment the code names without a row. The commands that tell no fact (`Seat`, `Pack`, `Lend`) get their rows in the same table with 5.10. The place's own ambience and its weather run on from room to room where both have them (`Playback/PlaceSounds`).
 
 ### Buses
 

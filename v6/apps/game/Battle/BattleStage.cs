@@ -8,11 +8,13 @@ using Side = Misfits.Fight.Side;
 
 namespace Misfits.Game.Battle;
 
-/// <summary>A fight to be shown.</summary>
-/// <param name="Room">The picture of the room: "q108-r6".</param>
-/// <param name="Squad">Their sheets, front to back: "people/orc-man/cooking-2".</param>
-/// <param name="Foes">The same: "enemies/bandits-rogue-boss-a", and what each is made of.</param>
-internal sealed record BattleView(string Room, IReadOnlyList<string> Squad, IReadOnlyList<(string Sheet, string MadeOf)> Foes, BattleRecord Record);
+/// <summary>Where a quest is seen.</summary>
+/// <param name="Picture">"rooms/q108-r6".</param>
+/// <param name="Marks">The table that says what moves in it, and its name there.</param>
+internal sealed record StagePlace(string Picture, string Marks, string Name)
+{
+    public static StagePlace OnTheWay(string room) => new($"rooms/{room}", "places/quests/effects", room);
+}
 
 /// <summary>The stage of a quest: a room, the squad on the left, the foes on the right, and everything that flies between them.</summary>
 internal sealed partial class BattleStage : Control
@@ -27,16 +29,20 @@ internal sealed partial class BattleStage : Control
     private readonly EffectPlayer _inRoom = new() { MostLasting = 24 }, _air = new();
     private readonly Dictionary<Who, Actor> _actors = [];
 
-    public BattleStage(KitTools kit, BattleView view, float sharpness)
+    /// <param name="squad">Their sheets, front to back: "people/orc-man/cooking-2".</param>
+    /// <param name="foes">The same: "enemies/bandits-rogue-boss-a".</param>
+    /// <param name="behind">What is seen where the picture is open: the land.</param>
+    public BattleStage(KitTools kit, StagePlace place, IReadOnlyList<string> squad, IReadOnlyList<string> foes, float sharpness, Node2D? behind = null)
     {
         (ClipContents, Size) = (true, new(Wide, High));
-        _room = kit.Pictures.Show($"rooms/{view.Room}", High * 2 / 1774 * sharpness);
-        _room.Changed += QueueRedraw;
+        _room = kit.Pictures.Show(place.Picture, High * 2 / 1774 * sharpness);
+        if (behind is not null) _all.AddChild(behind);
+        _all.AddChild(new Backdrop(_room, _lies));
         foreach (Node part in new Node[] { _inRoom, _people, _air }) _all.AddChild(part);
         AddChild(_all);
-        foreach (Effect effect in Marks.On(_room, _lies, Centimetre, Marks.Of(kit.Tables, "places/quests/effects", view.Room), isWorking: false)) _inRoom.Play(effect);
-        for (int place = view.Squad.Count - 1; place >= 0; place--) Add(new(Side.Squad, place), view.Squad[place], Ours[place]);
-        for (int place = view.Foes.Count - 1; place >= 0; place--) Add(new(Side.Foes, place), view.Foes[place].Sheet, Theirs[place]);
+        foreach (Effect effect in Marks.On(_room, _lies, Centimetre, Marks.Of(kit.Tables, place.Marks, place.Name), isWorking: false)) _inRoom.Play(effect);
+        for (int number = squad.Count - 1; number >= 0; number--) Add(new(Side.Squad, number), squad[number], Ours[number]);
+        for (int number = foes.Count - 1; number >= 0; number--) Add(new(Side.Foes, number), foes[number], Theirs[number]);
         _people.AddChild(Lines);
         Lines.In = 0;
 
@@ -50,6 +56,13 @@ internal sealed partial class BattleStage : Control
 
     public CritLines Lines { get; } = new();
     public EffectPlayer Air => _air;
+    /// <summary>Nobody stands nearer to the player than those who fight.</summary>
+    public void AddBehind(Node2D drawing)
+    {
+        _people.AddChild(drawing);
+        _people.MoveChild(drawing, 0);
+    }
+
     public Actor this[Who who] => _actors[who];
     public Vector2 Shake { set => _all.Position = value; }
 
@@ -72,14 +85,24 @@ internal sealed partial class BattleStage : Control
 
     public void Add(Node2D drawing) => _people.AddChild(drawing);
 
-    public override void _ExitTree()
-    {
-        _room.Changed -= QueueRedraw;
-        _room.Dispose();
-    }
+    public override void _ExitTree() => _room.Dispose();
 
-    public override void _Draw()
+    private sealed partial class Backdrop : Node2D
     {
-        if (_room.Texture is { } open) DrawTextureRect(open, _lies, false);
+        private readonly Picture _room;
+        private readonly Rect2 _lies;
+
+        public Backdrop(Picture room, Rect2 lies)
+        {
+            (_room, _lies) = (room, lies);
+            room.Changed += QueueRedraw;
+        }
+
+        public override void _ExitTree() => _room.Changed -= QueueRedraw;
+
+        public override void _Draw()
+        {
+            if (_room.Texture is { } open) DrawTextureRect(open, _lies, false);
+        }
     }
 }

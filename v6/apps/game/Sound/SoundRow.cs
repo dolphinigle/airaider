@@ -28,6 +28,19 @@ public sealed record RoomSounds(string Key, IReadOnlyList<string> Heard);
 /// <param name="Key">The land and the season, "forest/winter".</param>
 public sealed record LandSounds(string Key, IReadOnlyList<string> Air, IReadOnlyList<string> Life, IReadOnlyList<string> Far);
 
+/// <summary>What is heard as something happens. Whoever shows it says what happens, and only this table says how that sounds.</summary>
+/// <param name="Key">"squad-leaves", "loot/epic".</param>
+public sealed record MomentSound(string Key, string Sound);
+
+/// <summary>What belongs to a kind of blow besides its own sound.</summary>
+/// <param name="Shape">Which of an element's hits goes with it: "quick", "big".</param>
+/// <param name="HearsTouch">It sounds of what the weapon is made of too; a cut or a stab sounds of its edge only.</param>
+public sealed record BlowSound(string Key, string Shape, bool HearsTouch = false);
+
+/// <summary>What is heard of something on its way through the air.</summary>
+/// <param name="Sound">None: it sounds of its element.</param>
+public sealed record FlyingSound(string Key, string? Sound = null);
+
 /// <summary>Reads the tables, which lie in the packs beside the sounds.</summary>
 public static class SoundTables
 {
@@ -40,6 +53,12 @@ public static class SoundTables
     public static IReadOnlyList<RoomSounds> Rooms(IMediaSource files) => Read<RoomSounds>(files, "tables/fort-rooms");
 
     public static IReadOnlyList<LandSounds> Lands(IMediaSource files) => Read<LandSounds>(files, "tables/lands");
+
+    public static IReadOnlyList<MomentSound> Moments(IMediaSource files) => Read<MomentSound>(files, "tables/moments");
+
+    public static IReadOnlyList<BlowSound> Blows(IMediaSource files) => Read<BlowSound>(files, "tables/blows");
+
+    public static IReadOnlyList<FlyingSound> Flying(IMediaSource files) => Read<FlyingSound>(files, "tables/flying");
 
     private static List<T> Read<T>(IMediaSource files, string key) =>
         files.Find(key) is { } file ? JsonSerializer.Deserialize<List<T>>(file.Read(), Form)! : [];
