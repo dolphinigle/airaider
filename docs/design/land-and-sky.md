@@ -46,7 +46,7 @@ What stands behind, under and over the fort in v6. **The pictures are finished: 
 
 **As built in v6** (`Fort/LandPicture`, `GroundPicture`, `Mist`; 2 January 2027, points 4360, 4364, 4365): at rest and nearer the game lies within one unit of the mock. *Claude's:* past size 3, the mock's nearest, what is behind the fort grows no more (on one ground the rows at the horizon would climb over each other); the mock never looks up, so behind each layer lies a strip that goes on below its painted edge (`<season>-<layer>-under.webp`, made by `v6/tools/media/land_under.py`); the mist lies in the air and moves with its layer; the nearer a layer, the darker and cooler. The road ends at the Gate wherever that stands; the widest view is the mock's, for a larger fort as far as the land is painted. Each land's clear mist is in `lands.json`.
 
-**Redesigned and accepted on the Taiga in summer (pt 4413):** [E-0797](../../experiments/E-0797-the-panorama-close-up-every-room-beautiful-before-its-land/README.md), [the page](https://claude.ai/artifact/SxSCTADm8ySXvx2AZrtvN6); its `new.js` is the working model. The other lands and seasons are not drawn yet.
+**Redesigned and accepted (pts 4413, 4433):** how the game draws it is the next section; the other lands and seasons are being drawn the same way.
 
 **The faults it was redesigned for (4387):** the land is coarse when one goes near a building; the parallax; its colours are too like the fort's; a line cuts between the ground and the underground; two small dark wedges at the sides of the Mountains seen from high up. It touches no rule.
 
@@ -63,6 +63,43 @@ What stands behind, under and over the fort in v6. **The pictures are finished: 
 The Gate view has sizes of its own, below. The same numbers are in `lands.json`.
 
 **The ground goes at least ten floors down (pt 3170).** The rock is the same all year; it grows darker with depth by code, and no rain, snow or fog falls in it (C).
+
+## The land close up: how v6 draws the new pictures (pt 4433)
+
+**The same land, sharp enough for one room over the whole screen.** Each land and season is its accepted painting, painted again piece by piece. What it is, where it lies and how it moves stay as they were; only the pictures are larger and come in pieces. Accepted on the Taiga in summer: [the page](https://claude.ai/artifact/SxSCTADm8ySXvx2AZrtvN6).
+
+**Files:** assets `v6/land/near/<land>-<season>/`: WebP pictures and **`near.json`, the only list the game reads for it.** A file named `land/...` there is one of the old pictures, in `v6/land`. The old pictures stay until the new ones are in the game. `lands.json` keeps what is not about pictures (weathers, the Gate view, winter roofs).
+
+**One formula places everything, and it is the one the game has: `LandPlace.Put(at, share)`, `ScaleOf(share)`.** Every piece has `at` (its upper left corner) and `size` in the land's page units (1,672 x 941 at rest), and a share. Its corner lies at `Put(at, share)`, its size is `size * ScaleOf(share)`. **No piece, layer or kind of land gets an offset, a speed or a case of its own, sideways or up and down.**
+
+**The up-and-down parallax is part of that formula: `Sunk * share`.** It was lost in v6 once. When the camera goes up by 100 points of the screen, the fort and the front sink by 100, the close layer by 50, the middle by 30, the far by 12, the horizon by 0. **The test for it:** [put-check.json](../../experiments/E-0797-the-panorama-close-up-every-room-beautiful-before-its-land/all/put-check.json), 270 points worked out by the accepted page's own code: for 9 places of the camera (two high up, one deep down) and 2 screens, where points of each share lie. `Put` as it stands in the code agrees with all of them to a thousandth of a point (checked 2 January 2027). Keep it as a unit test of `LandPlace`, with `Zoom`, `Slide` and `Sunk` worked out from the camera by the code that draws, not by the test.
+
+**Layers, back to front, as `near.json` lists them:**
+
+| `name` | What it is | Share |
+|---|---|---|
+| `far`, `middle`, `close` | a layer of a land in layers | its `share`: .12, .3, .5 |
+| `ground` | a land of one ground. Its `rows` are the old `ground_rows`; each row of a piece has the share of its own row, `ShareOf(y + 47)` with `y` in page units | by row |
+| `standing` | what stands on that ground, each one whole. `s` is its box on the sheet, in points. Drawn in the order of the list | its `share` if it has one, else `ShareOf(row)` |
+| `mist` | the air between two layers | its `share` |
+| `front` | the ground at the fort's foot and the trees beside it | 1 |
+| `deep` | the deep ground, **drawn over the front**, as the game does | 1 |
+
+`under`, where a layer has it, is the strip below its painted edge, drawn before the layer's own pieces, as now.
+
+**The colours** (`look` in `near.json`; they make the fort stand out), for each point, in this order:
+
+1. times the tint, `1 - (1 - near) * min(1, share)^1.4` for red, green and blue: the nearer, the darker and cooler;
+2. mixed with `haze` by `air` at this share (between two entries a straight line; 0 at share 1): the farther, the paler;
+3. its saturation times `sat`, .86 (the sky's too).
+
+The hour, the weather and fog come after that, as now.
+
+**Memory:** a land and season is about 10 to 15 MB on the disk, but large once unpacked. Load a piece when it comes into view, let it go a while after it has left, and give every picture mipmaps. At the widest view all pieces are in view at once: a half-size copy of each is enough there.
+
+**Size:** behind the fort nothing grows past zoom 3, as the game has it; the pieces are drawn for that.
+
+**How it must look:** `look/` beside each `near.json` has pictures of the same land made from that list alone, by [see.py](../../experiments/E-0797-the-panorama-close-up-every-room-beautiful-before-its-land/all/see.py), a short program that reads nothing else: each is named after its place of the camera (`look.json`). Put the game's camera there, hide the fort, the weather and the clouds, and compare. [near.js](../../experiments/E-0797-the-panorama-close-up-every-room-beautiful-before-its-land/all/near.js) does the same in a shader.
 
 ## The Gate view: the squad comes home
 

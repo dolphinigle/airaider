@@ -10,15 +10,16 @@ def split(path):   # colour and how solid: magenta out, but only near real magen
     c[...,2]=np.where(e,np.minimum(c[...,2],np.maximum(g*1.15+.06,c[...,2]*(1-np.clip(m*4,0,1)))),c[...,2]); c[...,0]=np.where(e,np.minimum(c[...,0],g*1.35+.1),c[...,0]); return c,al.astype(np.float32)
 def low(c,al):
     s=8; h,w=H//s*s,W//s*s; q=lambda v:v[:h,:w].reshape(h//s,s,w//s,s).mean((1,3)); a=G(q(al),9)+1e-4; L=[G(q(c[...,i]*al),9)/a for i in range(3)]; return np.stack([np.asarray(Image.fromarray(v.astype(np.float32)).resize((W,H),Image.BICUBIC)) for v in L],2)
+pic=lambda p:next((p+e for e in('.png','.webp') if os.path.exists(p+e)),None)
 class Job:
     def __init__(s,l,season):
-        s.l,s.s=l,season; s.D=f'{DATA}{l}-{season}/'; s.v=C.table()['lands'][l]; s.F=s.v['seasons'][season]; s.J=json.load(open(s.D+'pieces.json')); s.notes=[]; s.glow=l=='volcanic'; s.old=[os.remove(f) for f in glob.glob(s.D+'out/*')]
+        s.l,s.s=l,season; s.D=f'{DATA}{l}-{season}/'; s.v=C.table()['lands'][l]; s.F=s.v['seasons'][season]; s.J=json.load(open(s.D+'pieces.json')); s.notes=[]; s.glow=l=='volcanic'; os.makedirs(s.D+'out',exist_ok=True); [os.remove(f) for f in glob.glob(s.D+'out/*')]
         s.piece=functools.lru_cache(maxsize=14)(s._piece)
-    def has(s,n): return os.path.exists(f'{s.D}raw/pics/{n}.png')
+    def has(s,n): return bool(pic(f'{s.D}raw/pics/{n}'))
     def _piece(s,n):   # the repaint in the old picture's broad colours; not drawn: the old one, enlarged
-        q,qa=split(f'{s.D}ask/{n}.png')
+        q,qa=split(pic(f'{s.D}ask/{n}'))
         if not s.has(n): return q,qa
-        c,al=split(f'{s.D}raw/pics/{n}.png'); return np.clip(c+np.clip(low(q,qa)-low(c,al),-.12,.12),0,1),al
+        c,al=split(pic(f'{s.D}raw/pics/{n}')); return np.clip(c+np.clip(low(q,qa)-low(c,al),-.12,.12),0,1),al
     def save(s,a,n): Image.fromarray((np.clip(a,0,1)*255).round().astype('uint8'),'RGBA').save(f'{s.D}out/{n}.webp',quality=90,method=4,exact=False); return n+'.webp'
     def block(s,ps,w,h,pos,after=None,name='',tile=2048):   # ps laid at pos(p) in a canvas of w x h, faded where they overlap, in tiles
         P=[(p,*[round(t) for t in pos(p)]) for p in ps]; xs=sorted({x for _,x,_ in P}); ys=sorted({y for *_,y in P}); out=[]
