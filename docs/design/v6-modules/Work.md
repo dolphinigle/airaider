@@ -30,7 +30,7 @@ All happen at once and cost nothing. All can be done again another way until End
 | `TakeOffJob(unit)` | no job; on the run |
 | `Paint(building, tile, recipe or none)` | no such tile; the building is on Auto; its good isn't unlocked |
 | `SetAuto(building, by hand or Auto)` | Auto isn't bought |
-| `MakeUntil(building, good, number or none)` | the good isn't unlocked; under 0 |
+| `MakeUntil(building, good, number or none)` | Auto II isn't bought (4444); the good isn't unlocked; under 0 |
 | `AutoMay(building, recipe, yes or no)` | Auto isn't bought |
 | `LowerLimit`, `Prioritize` | Auto II isn't bought; under 0; not 1 to 3 |
 
