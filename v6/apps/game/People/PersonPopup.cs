@@ -31,7 +31,7 @@ internal sealed partial class PersonPopup : Control
     public PersonPopup(KitTools kit, Playing playing, PeopleWords words, Id<Unit> who, Action closes)
     {
         (_kit, _playing, _words, _who, CustomMinimumSize, Size, ClipContents) = (kit, playing, words, who, Whole, Whole, true);
-        _paper = new(kit) { Size = Whole };
+        _paper = new(kit, playing.AsksOf) { Size = Whole };
         _faces = new(kit, Turn) { Position = new(0, Whole.Y - Foot), Size = new(Whole.X, Foot) };
         _life = new("", TextSize.Small) { Wraps = true, Ink = Colours.Faint, Position = new(OwnPaper.Left, 788), Size = new(790, 130) };
         _character = new("", TextSize.Small) { Ink = Colours.Faint, GivesWay = true, Align = HorizontalAlignment.Right, Position = new(Whole.X - Edge - 220, 886), Size = new(220, 30) };

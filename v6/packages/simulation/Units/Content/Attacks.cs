@@ -48,7 +48,7 @@ public sealed record DamageKind(Key<DamageKind> Key) : IRow<DamageKind>
 }
 
 /// <summary>How somebody of a class fights, to look at and to write about. It changes nothing but, for a few, the kind of damage.</summary>
-[Words("name")]
+[Words("name", "flavor")]
 public sealed record Style(Key<Style> Key, Key<Skill> Class) : IRow<Style>
 {
     /// <summary>Only these; none: all.</summary>

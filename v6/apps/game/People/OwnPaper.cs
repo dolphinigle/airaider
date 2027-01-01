@@ -1,5 +1,6 @@
 using Godot;
 using Misfits.Core;
+using Misfits.Game.Asked;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Pieces;
 using Misfits.Views;
@@ -15,14 +16,18 @@ internal sealed partial class OwnPaper : PersonPaper
     public const float SplashWide = 697, SplashHigh = 929, Strip = 50, Left = 772, MiddleWide = 516, Right = 1316, RightWide = 456;
     private const float Most = 92, Gap = 8, SkillsFrom = 122, SkillsHigh = 430;
     private readonly PictureBox _splash;
+    private readonly Action<Topic> _asks;
+    private readonly Control _spots = new() { MouseFilter = MouseFilterEnum.Ignore };
     private PersonPageView? _page;
     private string? _epithet, _attack;
 
-    public OwnPaper(KitTools kit) : this(kit, new(kit, "icons/" + Signs.Is + "merc", fills: true)) { }
+    /// <param name="asks">Something on it was pressed.</param>
+    public OwnPaper(KitTools kit, Action<Topic> asks) : this(kit, asks, new(kit, "icons/" + Signs.Is + "merc", fills: true)) { }
 
-    private OwnPaper(KitTools kit, PictureBox splash) : base(kit, splash, _ => { })
+    private OwnPaper(KitTools kit, Action<Topic> asks, PictureBox splash) : base(kit, splash, _ => { })
     {
-        _splash = splash;
+        (_splash, _asks) = (splash, asks);
+        AddChild(_spots);
         (FocusMode, MouseDefaultCursorShape, MouseFilter) = (FocusModeEnum.None, CursorShape.Arrow, MouseFilterEnum.Pass);
     }
 
@@ -40,6 +45,7 @@ internal sealed partial class OwnPaper : PersonPaper
 
     protected override void Lay(PersonView person)
     {
+        foreach (Node old in _spots.GetChildren()) old.QueueFree();
         if (_page is not { } page) return;
         Rect2 splash = new(0, 0, SplashWide, SplashHigh);
         StripPlace = new(SplashWide, 0, Strip, SplashHigh);
@@ -54,6 +60,8 @@ internal sealed partial class OwnPaper : PersonPaper
         else if (person.Captive is { } captive) Taken(captive);
     }
 
+    protected override void Stands(Topic what, Rect2 where) => _spots.AddChild(new Spot(Kit, () => _asks(what)) { Position = where.Position, Size = where.Size });
+
     /// <summary>Over the foot of the splash: what they are called and are like.</summary>
     private void Called(PersonPageView page, PersonView person)
     {
@@ -65,6 +73,7 @@ internal sealed partial class OwnPaper : PersonPaper
         if (_epithet is not null) Between.Text($"“{_epithet}”", new(Words, From + 68, SplashWide - Words - Edge, 34), 26, Colours.Picked, Weight.Bold);
         float row = From + 108;
         Sign(Signs.Of(person.People), Line.Of($"units/peoples/{person.People}/name"), new(Edge, row, 34, 34));
+        Stands(new Topic.OfPeople(person.People), new(Edge, row, 34, 34));
         Sign(Signs.Of(person.Gender), person.Gender == Units.Gender.Man ? Line.Of("people/man") : Line.Of("people/woman"), new(Edge + 38, row, 34, 34));
         Between.Text(Say(Line.Of("people/height", ("centimetres", Amount.Of(page.Height)), ("body", page.Body))), new(Edge + 82, row, 250, 34), 21, Colours.OnDark, Weight.Bold);
         Between.Text(Say(page.Since), new(SplashWide - Edge - 330, row, 330, 34), 21, Colours.OnDark, Weight.Bold, HorizontalAlignment.Right);
@@ -79,6 +88,7 @@ internal sealed partial class OwnPaper : PersonPaper
         SkillView of = line.Skill;
         Color rarity = Colours.Rarity(of.Star.Whole);
         Under.Frame(row, Colours.Card.Lerp(rarity, .12f), at == 0 ? rarity.Lerp(Colours.Ink, .25f) : Colours.Low, at == 0 ? 3 : 2);
+        Stands(new Topic.OfSkill(of.Skill), row);
         float sign = high - 14, from = row.Position.X + sign + 18, number = 150, words = row.End.X - number - from - 10;
         Sign(Signs.Of(of.Skill), Line.Of($"units/skills/{of.Skill}/name"), new(row.Position.X + 9, row.Position.Y + 7, sign, sign));
         int size = (int)Math.Min(26, high * .34f);
@@ -128,6 +138,7 @@ internal sealed partial class OwnPaper : PersonPaper
         float y = Below + 112;
         foreach (WoundLine wound in page.Wounds.Take(3))
         {
+            Stands(wound.Is, new(Right - 4, y - 1, RightWide + 4, 31));
             Sign(Signs.Is + "hurt", Line.Of("people/hurt"), new(Right, y, 28, 28));
             float name = Under.Text(Say(wound.Name), new(Right + 36, y, 260, 28), 20, Colours.Bad, Weight.Bold);
             Under.Stars(new(Right + 46 + name, y + 4), 19, wound.Star);
@@ -150,7 +161,8 @@ internal sealed partial class OwnPaper : PersonPaper
             Vector2 where = new(Right + at % 2 * (half + 20), List + at / 2 * Row);
             string points = Numbers.Change(reason.Points);
             float number = WidthAt(points, 20) + 2;
-            Sign(reason.Need is { } need ? "needs/" + SignOf(need) : Signs.Numbers + "morale", reason.Why, new(where, 30, 30));
+            if (reason.Is is { } thing) Stands(thing, new(where - new Vector2(4, 2), new(half + 8, 34)));
+            Sign(reason.Is is { } own ? TopicSigns.Of(own, reason.Points > Amount.Zero) : Signs.Numbers + "morale", reason.Why, new(where, 30, 30));
             Under.Text(Say(reason.Why), new(where + new Vector2(36, 0), new(half - 40 - number, 30)), 19, Colours.Ink, Weight.Bold);
             Under.Text(points, new(where.X + half - number, where.Y, number, 30), 20, reason.Points > Amount.Zero ? Colours.High : Colours.Bad);
         }
@@ -168,6 +180,14 @@ internal sealed partial class OwnPaper : PersonPaper
     /// <summary>Hundredths of Morale are of no use to anybody here.</summary>
     private static Amount Whole(Amount of) => Amount.Of((int)(of.Hundredths / 100));
 
-    /// <summary>The icons of the needs have names of their own.</summary>
-    private static string SignOf(Key<Misfits.Needs.Need> need) => need.Name switch { "hygiene" => "baths", "clothing" => "clothes", "entertainment" => "fun", "quarters" => "room", "thrall-food" => "thralls-food", var name => name };
+    /// <summary>What lies over something printed that can be pressed: a light when the pointer is on it.</summary>
+    private sealed partial class Spot(KitTools kit, Action asks) : Pressable(kit, asks)
+    {
+        public override void _Draw()
+        {
+            Rect2 box = new(Vector2.Zero, Size);
+            if (State is PressState.Under or PressState.Pressed) DrawRect(box, Colours.Picked with { A = .28f });
+            DrawFocus(box.Grow(-2));
+        }
+    }
 }

@@ -1,0 +1,63 @@
+using Misfits.Core;
+using Misfits.Game.People;
+using Misfits.Views;
+
+namespace Misfits.Game.Asked;
+
+/// <summary>The woodcut and the carving of everything that has a popup.</summary>
+internal static class TopicSigns
+{
+    private static readonly HashSet<string> OwnMoods =
+        ["a-friend-is-gone", "at-the-wedding", "broke-it-off", "divorced", "dumped", "family-is-gone", "fell-in-love", "good-riddance", "heartbroken", "kin-in-chains", "raided"];
+
+    /// <param name="isGood">Of a mood without a picture of its own: whether it lifts them.</param>
+    public static string Of(Topic thing, bool isGood = true) => thing switch
+    {
+        Topic.OfMark mark => Signs.Of(new MarkView(mark.Kind, mark.Key, default!), mark.Of),
+        Topic.OfPeople people => Signs.Of(people.People),
+        Topic.OfAttribute attribute => Signs.Of(attribute.Attribute),
+        Topic.OfSkill skill => Signs.Of(skill.Skill),
+        Topic.OfInjury injury => "injuries/" + injury.Kind,
+        Topic.OfMood mood => OwnMoods.Contains(mood.Mood.Name) ? "moodlets/" + mood.Mood : Signs.Numbers + (isGood ? "good-mood" : "bad-mood"),
+        Topic.OfBuilding building => Signs.Of(building.Building),
+        Topic.OfNeed need => Of(need.Need),
+        _ => throw new ArgumentOutOfRangeException(nameof(thing), thing, "It has no sign."),
+    };
+
+    /// <summary>The icons of the needs have names of their own.</summary>
+    public static string Of(Key<Misfits.Needs.Need> need) =>
+        "needs/" + need.Name switch { "hygiene" => "baths", "clothing" => "clothes", "entertainment" => "fun", "quarters" => "room", "thrall-food" => "thralls-food", var name => name };
+
+    public static string Of(FactSign sign) => sign switch
+    {
+        FactSign.Work => Signs.Numbers + "work",
+        FactSign.Effectiveness => Signs.Numbers + "effectiveness",
+        FactSign.Tiles => "parts-of-the-build-menu-and-tabs/tiles",
+        FactSign.Morale => Signs.Numbers + "morale",
+        FactSign.Terror => Signs.Numbers + "terror",
+        FactSign.Wage => Signs.Numbers + "wages",
+        FactSign.Gold => Signs.Numbers + "gold",
+        FactSign.Damage => Signs.Numbers + "damage",
+        FactSign.Cooldown or FactSign.Weeks => "time/weeks-left",
+        FactSign.Crit => Signs.Numbers + "critical-hit",
+        FactSign.Hp => Signs.Numbers + "hp",
+        FactSign.Love => "bonds/lovers",
+        FactSign.BreakUp => "bonds/broke-up",
+        FactSign.Child => "bonds/family",
+        FactSign.Liked => "bonds/friends",
+        FactSign.Clash => "bonds/rivals",
+        FactSign.People => Signs.Is + "merc",
+        _ => throw new ArgumentOutOfRangeException(nameof(sign), sign, "It has no sign."),
+    };
+
+    /// <param name="building">Whose carving a need has.</param>
+    public static string CarvingOf(Topic thing, Key<Misfits.Fort.BuildingKind>? building) => thing switch
+    {
+        Topic.OfMark or Topic.OfPeople => "popups/trait",
+        Topic.OfAttribute => "popups/attribute",
+        Topic.OfSkill => "popups/skill",
+        Topic.OfInjury => "popups/injury",
+        Topic.OfMood => "popups/mood",
+        _ => "buildings/" + building,
+    };
+}

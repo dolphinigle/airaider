@@ -1,0 +1,111 @@
+using Godot;
+using Misfits.Core;
+using Misfits.Fort;
+using Misfits.Game.Kit;
+using Misfits.Game.Kit.Layers;
+using Misfits.Game.Kit.Pieces;
+using Misfits.Needs;
+using Misfits.Stock;
+using Misfits.Units;
+using Misfits.Views;
+
+namespace Misfits.Game.Asked;
+
+/// <summary>Where a popup leads beside the next one.</summary>
+/// <param name="Asks">What is known of a thing now.</param>
+internal sealed record TopicWays(Func<Topic, TopicView> Asks, Action<Id<Unit>> Person, Action<Key<Good>> Good, Action<Key<BuildingKind>> Inside, Action<Units.Standing> Spirits, Func<Key<Need>, (Key<BuildingKind> Building, Units.Standing Whose)> ServedBy);
+
+/// <summary>The popup of anything that can be asked about (popups.md): its facts at the left, at the right who has it. What is pressed in it opens in its place.</summary>
+internal static partial class TopicPopups
+{
+    private const int Wide = 1340, WideBuilding = 1748, Around = 168, Gap = 28, Faces = 5, FaceRows = 4, High = 62, Low = 50, ManyRows = 9;
+
+    public static ThingPopup Open(KitTools kit, OpenThings open, TopicWays ways, Topic thing)
+    {
+        ThingPopup? popup = null;
+        return popup = ThingPopup.Open(kit, open, Of(thing));
+
+        PopupOf Of(Topic one)
+        {
+            TopicView view = ways.Asks(one);
+            Key<BuildingKind>? building = one switch { Topic.OfBuilding of => of.Building, Topic.OfNeed of => ways.ServedBy(of.Need).Building, _ => null };
+            return new(TopicSigns.CarvingOf(one, building), view.Name, view.Kind)
+            {
+                Wide = one is Topic.OfBuilding ? WideBuilding : Wide,
+                Tier = view.Tier,
+                Flavor = view.Flavor,
+                Picture = () => new FramedSign(kit, TopicSigns.Of(one, view.Facts.Any(fact => fact.Feel == Feel.Good)), view is { Topic: Topic.OfBuilding, Tier: null }),
+                Beside = one is Topic.OfBuilding or Topic.OfNeed ? null : () => HowMany(kit, view.Who.Count),
+                Cards = () => [Body(view)],
+                ToPage = one switch
+                {
+                    Topic.OfBuilding of when view.Tier is not null => (Line.Of("things/open-building", ("building", view.Name)), () => ways.Inside(of.Building)),
+                    Topic.OfNeed of => ways.ServedBy(of.Need).Whose is var whose && whose == Units.Standing.Merc ? (Line.Of("things/to-morale"), () => ways.Spirits(whose)) : (Line.Of("things/to-terror"), () => ways.Spirits(whose)),
+                    _ => null,
+                },
+            };
+        }
+
+        Control Body(TopicView view)
+        {
+            float whole = (view.Topic is Topic.OfBuilding ? WideBuilding : Wide) - Around, faces = Faces * HolderFace.Whole.X;
+            bool hasRight = view.Who.Count + view.More.Count > 0;
+            // A building's second column needs as much room as its first; everywhere else the faces take what they need.
+            float right = view.More.Count > 0 ? (whole - Gap) / 2 : faces, left = hasRight && view.Facts.Count > 0 ? whole - Gap - right : whole;
+            Control body = new() { MouseFilter = Control.MouseFilterEnum.Ignore };
+            float down = Column(body, view.Facts, 0, left), x = view.Facts.Count > 0 ? left + Gap : 0;
+            float beside = Column(body, view.More, x, right);
+            if (view.Who.Count > 0) beside = People(body, view.Who, x, beside > 0 ? beside + 8 : 0, (int)(right / HolderFace.Whole.X));
+            body.CustomMinimumSize = new(whole, Math.Max(down, beside));
+            return body;
+        }
+
+        float Column(Control on, Seq<FactView> facts, float x, float wide)
+        {
+            float high = facts.Count > ManyRows ? Low : High, y = 0;
+            foreach (FactView fact in facts)
+            {
+                Action? opens = fact.Is is { } next ? () => popup!.Show(Of(next)) : fact.Good is { } good ? () => ways.Good(good) : null;
+                on.AddChild(new FactRow(kit, fact, new(wide, high), opens) { Position = new(x, y) });
+                y += high + 6;
+            }
+            return y;
+        }
+
+        float People(Control on, Seq<HolderView> who, float x, float y, int inARow)
+        {
+            int most = inARow * FaceRows, shown = who.Count > most ? most - 1 : who.Count;
+            foreach ((int at, HolderView one) in who.Take(shown).Index()) on.AddChild(new HolderFace(kit, one, () => ways.Person(one.Who.Unit)) { Position = new(x + at % inARow * HolderFace.Whole.X, y + at / inARow * HolderFace.Whole.Y) });
+            if (shown < who.Count)
+                on.AddChild(new Words(Numbers.Change(Amount.Of(who.Count - shown)), TextSize.Heading, Weight.Heavy)
+                {
+                    Position = new(x + shown % inARow * HolderFace.Whole.X, y + shown / inARow * HolderFace.Whole.Y + 20),
+                    Size = new(HolderFace.Whole.X, 44),
+                    Align = HorizontalAlignment.Center,
+                });
+            return y + ((Math.Min(who.Count, most) + inARow - 1) / inARow * HolderFace.Whole.Y);
+        }
+    }
+
+    private static VBoxContainer HowMany(KitTools kit, int many)
+    {
+        VBoxContainer both = new() { SizeFlagsVertical = Control.SizeFlags.ShrinkCenter };
+        both.AddThemeConstantOverride("separation", 0);
+        both.AddChild(new Words($"{many}", TextSize.Key, Weight.Heavy) { Align = HorizontalAlignment.Center });
+        both.AddChild(new Words(kit, Line.Of("things/in-the-company"), TextSize.Plain) { Align = HorizontalAlignment.Center });
+        return both;
+    }
+
+    private sealed partial class FramedSign : Control
+    {
+        public FramedSign(KitTools kit, string sign, bool isGrey)
+        {
+            SizeFlagsVertical = SizeFlags.ShrinkCenter;
+            Icon icon = new(kit, sign, null) { CustomMinimumSize = Vector2.Zero, IsGrey = isGrey };
+            AddChild(icon);
+            Resized += () => (icon.Position, icon.Size) = (new(10, 10), Size - new Vector2(20, 20));
+        }
+
+        public override void _Draw() => Framed.Card(this, new(Vector2.Zero, Size), Colours.Card, Colours.Low);
+    }
+}

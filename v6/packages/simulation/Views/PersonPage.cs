@@ -27,7 +27,8 @@ public sealed record PersonPageView(PersonView Who, Said? Epithet, Line Characte
 public sealed record SpiritsPageView(Amount Now, Amount Needed, Seq<SpiritsReason> Why);
 
 /// <param name="Need">None: something that isn't a need, such as a trait or a mood.</param>
-public sealed record SpiritsReason(Line Why, Key<Need>? Need, Amount Points);
+/// <param name="Is">What it is, where that has a popup: a need, a mood, a trait.</param>
+public sealed record SpiritsReason(Line Why, Key<Need>? Need, Amount Points, Topic? Is);
 
 /// <param name="Every">Seconds.</param>
 public sealed record AttackView(Key<Skill> Class, Line Name, Amount Hit, Amount Every, Amount ASecond, Seq<Line> Mods);
@@ -35,7 +36,7 @@ public sealed record AttackView(Key<Skill> Class, Line Name, Amount Hit, Amount 
 /// <param name="Cap">Its stars carry it no further. None: as far as it likes.</param>
 public sealed record SkillLine(SkillView Skill, Share ToNext, int? Cap);
 
-public sealed record WoundLine(Line Name, Star Star);
+public sealed record WoundLine(Line Name, Star Star, Topic Is);
 
 public enum DeedKind { Leaves, GoesFree, Stays, Retires }
 
@@ -55,7 +56,7 @@ public static class PersonPageShown
         return new(reading.PersonView(id), reading.EpithetOf(id) is { } earned ? new OwnEpithet(id, earned.Epithet) : null,
             unit.Standing == Standing.Merc ? reading.NameOf(unit.Archetypes[0]) : reading.NameOf(reading.DispositionOf(id)), Since(reading, unit), unit.Height, reading.NameFor(unit.Body, unit.Gender),
             isCaptive ? null : Spirits(reading, unit), isCaptive ? null : Attack(reading, id), isCaptive ? null : reading.FighterOf(id).MaxHp, reading.WageOf(id) is var wage && wage > Amount.Zero ? wage : null,
-            reading.PersonView(id).Skills.Select(skill => Learned(reading, id, skill)).ToSeq(), reading.WoundsOf(id).Select(wound => new WoundLine(Wounds.NameOf(wound), wound.Star)).ToSeq(), Deeds(reading, id));
+            reading.PersonView(id).Skills.Select(skill => Learned(reading, id, skill)).ToSeq(), reading.WoundsOf(id).Select(wound => new WoundLine(Wounds.NameOf(wound), wound.Star, new Topic.OfInjury(wound.Kind, wound.Star, wound.Name))).ToSeq(), Deeds(reading, id));
     }
 
     private static SkillLine Learned(Reading reading, Id<Unit> unit, SkillView skill)
@@ -81,10 +82,14 @@ public static class PersonPageShown
         {
             ofNeeds.UnionWith(met.Points);
             Amount all = met.Points.Aggregate(Amount.Zero, (sum, entry) => sum + entry.Amount);
-            if (all != Amount.Zero) reasons.Add(new(reading.NameOf(met.Need), met.Need, all));
+            if (all != Amount.Zero) reasons.Add(new(reading.NameOf(met.Need), met.Need, all, new Topic.OfNeed(met.Need)));
         }
-        reasons.AddRange(why.Where(entry => !ofNeeds.Contains(entry)).Select(entry => new SpiritsReason(entry.Why, null, entry.Amount)));
+        reasons.AddRange(why.Where(entry => !ofNeeds.Contains(entry)).Select(entry => new SpiritsReason(entry.Why, null, entry.Amount, IsOf(entry.Why))));
         return new(points, reading.NeededFor(unit.Standing, reading.LevelOf(unit.Id)), reasons.OrderByDescending(reason => reason.Points).ToSeq());
+
+        // A reason says only its words: whose name it is, that is what it is.
+        Topic? IsOf(Line said) => reading.Defs<MoodKind>().Where(mood => reading.NameOf(mood.Key) == said).Select(mood => (Topic)new Topic.OfMood(mood.Key, unit.Id))
+            .Concat(unit.Traits.Where(trait => reading.NameOf(trait) == said).Select(trait => new Topic.OfMark(reading.TraitMark(trait).Kind, trait.Name, unit.Gender))).FirstOrDefault();
     }
 
     private static AttackView Attack(Reading reading, Id<Unit> id)

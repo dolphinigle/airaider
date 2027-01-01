@@ -1,11 +1,11 @@
 {
-  "catfolk": {"name": "Catfolk"},
-  "dragonkin": {"name": "Dragonkin"},
-  "easterner": {"name": "Eastern human"},
-  "elf": {"name": "Elf"},
-  "northerner": {"name": "Northern human"},
-  "orc": {"name": "Orc"},
-  "southerner": {"name": "Southern human"},
-  "westerner": {"name": "Western human"},
-  "wolfkin": {"name": "Wolfkin"}
+  "catfolk": {"name": "Catfolk", "flavor": "Cat ears, a tail and nine lives."},
+  "dragonkin": {"name": "Dragonkin", "flavor": "Horns, scales and a dragon’s blood."},
+  "easterner": {"name": "Eastern human", "flavor": "From the great empire in the east."},
+  "elf": {"name": "Elf", "flavor": "Pointed ears and a very long life."},
+  "northerner": {"name": "Northern human", "flavor": "From the cold north, snow and all."},
+  "orc": {"name": "Orc", "flavor": "Green skin, tusks and big muscles."},
+  "southerner": {"name": "Southern human", "flavor": "From warm coasts, deserts and islands."},
+  "westerner": {"name": "Western human", "flavor": "From the lands of castles and kings."},
+  "wolfkin": {"name": "Wolfkin", "flavor": "Wolf ears, a tail and a good nose."}
 }

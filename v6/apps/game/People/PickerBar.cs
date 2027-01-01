@@ -19,7 +19,7 @@ internal sealed partial class PickerBar : HBoxContainer
     private readonly Action<bool>? _asCards;
     private readonly Func<Seq<PersonView>> _all;
     private readonly List<(PersonFilter Filter, Toggle Button)> _filters = [];
-    private readonly Words _count = new("", TextSize.Plain, Weight.Heavy) { Align = HorizontalAlignment.Right, SizeFlagsHorizontal = SizeFlags.ExpandFill, GivesWay = true, Least = 15 };
+    private readonly Words _count = new("", TextSize.Plain, Weight.Heavy) { Align = HorizontalAlignment.Right, SizeFlagsHorizontal = SizeFlags.ExpandFill, GivesWay = true, Least = 14 };
     private readonly Toggle _cards, _rows, _only, _sort;
     private PickedBy _by = PickedBy.Everybody;
 
@@ -71,7 +71,7 @@ internal sealed partial class PickerBar : HBoxContainer
         (_cards.IsOn, _rows.IsOn, _only.IsOn) = (isCards, !isCards, by.Only is not null);
         _only.Beside = by.Only is { } only ? SignOf(only) : null;
         _sort.Beside = Choices.SignOf(by.Sort);
-        if (HasCount) _count.Text = _kit.Book.Say(Line.Of("people/count", ("shown", Amount.Of(shown)), ("all", Amount.Of(all))));
+        if (HasCount) _count.Text = shown == all ? $"{all}" : _kit.Book.Say(Line.Of("people/count", ("shown", Amount.Of(shown)), ("all", Amount.Of(all))));
     }
 
     public void CloseMenu()

@@ -15,7 +15,6 @@ Left:
 | A3 | **The key art:** the one big picture of the game | once the game is playable (pt 3792) |
 | A4 | **The game's logo:** Fort Misfits | once the game is playable (pt 3792) |
 | A5 | **The Steam page's pictures,** made from the key art | once the game is playable (pt 3792) |
-| A6 | **The Pasture as a half-outdoor barn** (pts 4414, 4429 to 4432): its four rooms above and four below ground are drawn, its animals plain; then its seasons, the assets, its new names to folder 1 | drawn 2 January, wait for the designer: https://claude.ai/artifact/2TZdLp3A6djeJRbzfapEw2 |
 
 Not drawn, and nothing to draw: they follow an accepted screen (*Claude's reading*): "skip battle" (C11), the warning before building (C9), the switch for sharing art (C8), changing the flag later (the picker of the new company), the credits for music and fonts (a general dialog). A bedroom (C5) gets a picture once it is designed.
 
@@ -95,7 +94,7 @@ The game itself, from the accepted screens and rules. The designer's notes that 
 | C56 | **The Holiday Room, the Mail Room with retiring and the epilogue, memories, popups, cards or rows** (pts 4104 to 4234) | all accepted; every one has its page and its task: [v6-work.md](design/v6-work.md) section 1a |
 | C45 | **Who likes whom:** a list on the unit's page, read only, after RimWorld's social list; no concept art | rules: [Relations.md](design/v6-modules/Relations.md) part 10, "The list on the unit's page" (pts 3845, 4035) |
 | C63 | **Buildings open by Prestige, and the start with one person** (pts 4403 to 4419): the whole table, with rewards and goals, is [prestige-gates.md](design/prestige-gates.md), accepted | folder 1, in work; tier 1's and tier 2's events: folder 2 |
-| C64 | **The Pasture on any floor, below ground too** (pts 4414, 4430): `stands` of `pasture` in `content/fort/buildings.json` is `on-ground` today | folder 1; best together with A6's pictures |
+| C64 | **The Pasture on any floor, below ground too** (pts 4414, 4430): `stands` of `pasture` in `content/fort/buildings.json` is `on-ground` today | folder 1, which has the names and the pictures (point 4434) |
 | C65 | **Goals for the new start** (pt 4421), each appearing when its building opens: (a) build the War Room and go on a quest: *The first quest*, at the start; (b) bring a merc with a combat skill on a quest, which teaches improvised attacks against combat skills: new, at 10 Prestige, when the recruit with a combat skill comes; (c) build the Work Yard: at 10 Prestige, as the first step of *Introduction to Production* or a goal of its own; then every other goal by the same rule ([prestige-gates.md](design/prestige-gates.md), last column) | folder 1, which has E-0696 `paths.py` open and has done (a) and most of the rule; the words of (b) from folder 4, shown to the designer |
 
 ### To release

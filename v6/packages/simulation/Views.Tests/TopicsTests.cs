@@ -1,0 +1,71 @@
+using Misfits.Core;
+using Misfits.Fort;
+using Misfits.Needs;
+using Misfits.Testing;
+using Misfits.Units;
+using Xunit;
+using static Misfits.TestCompany.Company;
+
+namespace Misfits.Views.Tests;
+
+public sealed class TopicsTests
+{
+    [Fact]
+    public void EverythingThatCanBeAskedAboutHasAnAnswer()
+    {
+        TestGame game = New(Farm, Prison);
+        game.Joins(Standing.Merc, "nature");
+        Reading now = game.Now;
+        Topic[] all =
+        [
+            .. now.Defs<Trait>().Select(trait => new Topic.OfMark(now.TraitMark(trait.Key).Kind, trait.Key.Name, Gender.Woman)),
+            .. now.Defs<Background>().Select(was => new Topic.OfMark(MarkKind.Background, was.Key.Name, Gender.Man)),
+            .. now.Defs<Style>().Select(style => new Topic.OfMark(MarkKind.Style, style.Key.Name, Gender.Man)),
+            .. now.Defs<People>().Select(people => new Topic.OfPeople(people.Key)),
+            .. now.Defs<AttributeKind>().Select(attribute => new Topic.OfAttribute(attribute.Key)),
+            .. now.Defs<Skill>().Select(skill => new Topic.OfSkill(skill.Key)),
+            .. now.Defs<InjuryKind>().Select(injury => new Topic.OfInjury(injury.Key, Star.Lowest, 1)),
+            .. now.Defs<MoodKind>().Select(mood => new Topic.OfMood(mood.Key, null)),
+            .. now.Defs<BuildingKind>().Select(building => new Topic.OfBuilding(building.Key)),
+            .. now.Defs<Need>().Select(need => new Topic.OfNeed(need.Key)),
+        ];
+        FortPageView page = now.FortPageView(null);
+        Assert.All(all, topic => Assert.Equal(topic, now.TopicView(topic, page, null).Topic));
+    }
+
+    [Fact]
+    public void ATraitSaysWhatItChangesAndWhomItClashesWith()
+    {
+        TestGame game = New(Farm);
+        TopicView brave = game.Now.TopicView(new Topic.OfMark(MarkKind.Character, "brave", Gender.Man), game.Now.FortPageView(null), null);
+        Assert.Equal([Feel.Good, Feel.Bad, Feel.Good, Feel.Plain], brave.Facts.Select(fact => fact.Feel));
+        Assert.Equal(new Topic.OfMark(MarkKind.Character, "craven", Gender.Man), brave.Facts[^1].Is);
+        // The Colosseum isn't built.
+        Assert.True(brave.Facts[2].IsLocked);
+    }
+
+    [Fact]
+    public void WhoHasASkillStandsThereTheBestFirst()
+    {
+        TestGame game = New(Farm);
+        game.JoinsPlain(Standing.Merc, "nature", 3);
+        Id<Unit> best = game.JoinsPlain(Standing.Merc, "nature", 12);
+        TopicView nature = game.Now.TopicView(new Topic.OfSkill(new("nature")), game.Now.FortPageView(null), null);
+        Assert.Equal(best, nature.Who[0].Who.Unit);
+        Assert.Contains(nature.Facts, fact => fact is { Is: Topic.OfBuilding { Building: var farm }, IsLocked: false } && farm == Farm);
+    }
+
+    [Fact]
+    public void AMoodIsAskedAboutAsItWeighsOnThem()
+    {
+        TestGame game = New(Farm);
+        Id<Unit> sad = game.JoinsPlain(Standing.Merc, "nature", 8);
+        game.Do(change => change.GiveMood(sad, new("divorced")));
+        game.Do(NeedsModule.SetSpirits);
+        SpiritsReason why = Assert.Single(game.Now.PersonPage(sad).Spirits!.Why, reason => reason.Is is Topic.OfMood);
+        TopicView mood = game.Now.TopicView(why.Is!, game.Now.FortPageView(null), null);
+        Assert.Equal(new FactNumber.Change(why.Points), mood.Facts[0].Number);
+        Assert.Equal(Feel.Bad, mood.Facts[0].Feel);
+        Assert.Equal(sad, Assert.Single(mood.Who).Who.Unit);
+    }
+}

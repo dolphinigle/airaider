@@ -255,23 +255,27 @@ Farmers grow vegetables, grain, flax, fruit, flowers and smokeleaf. Its gold lev
 5. **Royal Farmstead.** Tall golden wheat and rows of prize flowers between marble channels of running water. A golden sundial.
 6. **Enchanted Farmstead.** Crops of all four seasons grow side by side. Giant glowing blossoms, a mithril rain wheel, an emerald pool.
 
-### Pasture / Ranch
+### Barn / Livestock Hall
 
-Herders keep animals for eggs, milk, meat, wool and silk. Its gold level: Fatter Herds.
+Herders keep animals for eggs, milk, meat, wool and silk. Its gold level: Fatter Herds. Half outdoors, on any floor and below ground (points 4429 to 4434); the animals are plain background.
 
-1. **Pasture.**
-   - **Ground floor.** A small log barn with straw on the floor, its wide door open onto a fenced meadow with goats and hens. *Space:* the inside of a log barn, its wide door open onto a small fenced meadow. *Mood:* homely and gentle. *Some of its things:* a milking stool, a heap of hay, egg baskets, a wooden pail.
-2. **Green Pasture.**
-   - **Ground floor.** A sheepfold with a low wall of brown stone at the back, its timber gate open onto rolling green pasture full of sheep. *Space:* a sheepfold, the gate in its low back wall open onto rolling green pasture. *Mood:* calm and woolly. *Some of its things:* a shearing bench, sacks of wool, a water trough, a shepherd's cart.
+1. **Barn.**
+   - **Upper floors.** A snug log barn, open at the back; two brown cows and a goat eat from a long manger of golden hay, nests full of eggs on a shelf. *Space:* a snug log barn, its whole back open to the air. *Mood:* homely and gentle. *Some of its things:* a milking stool, egg baskets, a wooden pail, a hay fork.
+   - **Underground.** A warm stable dug in the earth, two brown cows and a goat at a long manger of golden hay, nests full of eggs on a shelf. *Space:* a warm earth stable held up by thick log props. *Mood:* homely and gentle. *Some of its things:* a milking stool, egg baskets, a wooden pail, a hay fork.
+2. **Warm Barn.**
+   - **Upper floors.** A brown stone and timber barn, open at the back; sheep eat in a long pen behind big baskets of wool, a little red hen house on the left. *Space:* a brown stone and timber barn, its whole back open to the air. *Mood:* calm and woolly. *Some of its things:* a stone water trough, a shearing bench, sacks of wool, egg baskets.
+   - **Underground.** A dry brown rock cave; sheep eat in a long pen behind big baskets of wool, a little red hen house on the left. *Space:* a dry brown rock cave with a round hollow for the sheep. *Mood:* calm and woolly. *Some of its things:* a stone water trough, a shearing bench, sacks of wool, egg baskets.
    - *Warm Animal Feed:* a trough of warm mash
-3. **Lush Pasture.**
-   - **Ground floor.** A grey stone stable yard with a row of cattle stalls on one side, and a rich meadow with a stream behind iron gates. *Space:* a paved stable yard, stalls along one side and a stream through the grass behind. *Mood:* rich and healthy. *Some of its things:* tall milk cans, a big white salt block on a post, hay racks, copper cowbells.
+3. **Fine Barn.**
+   - **Upper floors.** A high grey stone barn, open at the back; two red-brown cows and a brown horse eat in three roomy stalls, a big salt block on a post. *Space:* a high grey stone barn, its whole back open to the air. *Mood:* rich and healthy. *Some of its things:* tall milk cans, copper cowbells, a carved stone trough, tied bundles of hay.
+   - **Underground.** A broad grey stone stable under the ground; two cows and a brown horse eat in three arched stalls, a big salt block on a post. *Space:* a broad grey stone stable under the ground, arched stalls across its back. *Mood:* rich and healthy. *Some of its things:* tall milk cans, copper cowbells, a carved stone trough, tied bundles of hay.
    - *Salt Lick:* a big white salt block on a post
-4. **Ranch.**
-   - **Ground floor.** A covered walk of white brick arches and hardwood beams, looking out onto a wide meadow of glossy white cattle. *Space:* a covered walk of arches looking out onto a wide meadow. *Mood:* elegant and peaceful. *Some of its things:* trays of silkworms, hanging skeins of silk, a bronze bell, brushes and ribbons.
+4. **Livestock Hall.**
+   - **Upper floors.** A white brick barn with slender columns, open at the back; three white cows eat in gilded stalls, a rack of silkworms and bright silk on the left. *Space:* a grand white brick barn, its whole back open to the air. *Mood:* elegant and peaceful. *Some of its things:* a bronze bell, brushes and ribbons, silver milk cans, a marble trough.
+   - **Underground.** A grand white brick stable under the ground; three white cows eat in gilded stalls, a rack of silkworms and bright silk on the left. *Space:* a grand white brick stable under the ground, carved stalls along its back. *Mood:* elegant and peaceful. *Some of its things:* a bronze bell, brushes and ribbons, silver milk cans, a marble trough.
    - *Holy Bell:* a softly glowing bell over the stalls
-5. **Royal Ranch.** Rams with golden fleece in marble stalls. A golden bell, a trough of black granite, spotless straw.
-6. **Enchanted Ranch.** Pale deer with glowing antlers graze among ordinary sheep by a pale stone barn. A silver stream, an emerald trough, shining flowers.
+5. **Royal Livestock Hall.** Rams with golden fleece in marble stalls. A golden bell, a trough of black granite, spotless straw.
+6. **Enchanted Livestock Hall.** Pale deer with glowing antlers and ordinary sheep in stalls of pale stone. An emerald trough, silver lamps, shining flowers.
 
 ### Hunter's Hut / Hunter's Lodge
 
