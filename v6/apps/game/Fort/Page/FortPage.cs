@@ -60,7 +60,8 @@ public sealed partial class FortPage : Screen<FortPageView>
         _tree = new(kit, _stage, BuildFromTree, CloseTree) { Visible = false };
         _stage.IsPressable = at => _layer == Goes.Build ? _build.CanPress(at) : _stage.RoomAt(at)?.Room.Building is not null;
         _stage.Pressed += Press;
-        _build.Built += building => Built?.Invoke(building, PictureOf(_playing!.Game()!, building));
+        _build.PictureOf = building => PictureOf(_playing!.Game()!, building);
+        _build.Built += building => Built?.Invoke(building);
         _bar = new(kit, goes);
         _menu = new(kit, to => { if (to == Goes.Build) Switch(to); else goes(to); });
         _goods = new(kit, good => _playing?.ShowsGood(good));
@@ -116,7 +117,17 @@ public sealed partial class FortPage : Screen<FortPageView>
     private async void OneByOne(FortPageView? before)
     {
         FortPageView now = View;
-        if (now.Fort != before?.Fort && await _stage.Show(now.Fort)) _kit.Turns.Take(_names, () => _names.Show(_kit, View.Fort.Rooms));
+        if (now.Fort != before?.Fort)
+        {
+            // What was just built is seen coming first.
+            await _build.Came;
+            if (!IsInstanceValid(this)) return;
+            if (await _stage.Show(View.Fort))
+            {
+                _build.Stands();
+                _kit.Turns.Take(_names, () => _names.Show(_kit, View.Fort.Rooms));
+            }
+        }
         if (now.People == before?.People) return;
         if (before is not null) await ToSignal(GetTree(), SceneTree.SignalName.ProcessFrame);
         // Always the newest: meanwhile there may be another one, which found nothing changed.
@@ -151,8 +162,8 @@ public sealed partial class FortPage : Screen<FortPageView>
     internal DataLayer Data => _data;
     internal BuildLayer Build => _build;
 
-    /// <summary>The first room of a building stands: with its picture, as it looks there.</summary>
-    public event Action<Key<BuildingKind>, string>? Built;
+    /// <summary>The first room of a building stands.</summary>
+    public event Action<Key<BuildingKind>>? Built;
 
     internal BuildingTree Tree => _tree;
     internal Hand? Hand => _hand;

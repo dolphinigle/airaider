@@ -3,6 +3,7 @@ using Misfits.Core;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Pieces;
 using Misfits.Game.People;
+using Misfits.Game.Playback;
 using Misfits.Views;
 
 namespace Misfits.Game.Board;
@@ -36,7 +37,7 @@ internal sealed partial class SeatColumn : Control
             AddChild(new Words(_kit, Line.Of("board/free-seat"), TextSize.Plain) { Ink = Colours.Faint, Align = HorizontalAlignment.Center, Wraps = true, Position = new(24, Whole.Y / 2 + 24), Size = new(Whole.X - 48, 70) });
             return;
         }
-        AddChild(new PictureBox(_kit, $"people/{who.Look}/face-1", fills: true) { Position = new(Edge, Edge), Size = new(Face, Face) });
+        AddChild(new RarityFace(_kit, who.Look.Name, who.Star, new(Face, Face * 1.14f)) { Position = new(Edge, Edge) });
         float left = Edge + Face + 10, wide = Whole.X - left - Edge;
         AddChild(new Words(who.Name, TextSize.Strong, Weight.Heavy) { GivesWay = true, Position = new(left, Edge - 2), Size = new(wide, 34) });
         Number("company-numbers/hp", Line.Of("board/hp"), Numbers.Rounded(who.Hp), Edge + 34, null);
@@ -72,7 +73,7 @@ internal sealed partial class SeatColumn : Control
         const float Each = 79;
         foreach ((int number, CheckOfSeat check) in who.Checks.Take(6).Index())
         {
-            Vector2 at = new(Edge + number % 3 * Each, Edge + Face + 12 + number / 3 * 40);
+            Vector2 at = new(Edge + number % 3 * Each, Edge + Face * 1.14f + 8 + number / 3 * 38);
             AddChild(new Icon(_kit, Signs.Of(check.Skill), Line.Of("board/check", ("skill", nameOf(check.Skill)), ("level", check.Level))) { CustomMinimumSize = Vector2.Zero, Position = at, Size = new(32, 32) });
             AddChild(new Words(NoticeCard.Percent(check.Chance), TextSize.Small, Weight.Heavy) { GivesWay = true, Position = at + new Vector2(34, 2), Size = new(Each - 37, 28) });
         }

@@ -12,21 +12,23 @@ namespace Misfits.Game.Board;
 /// The quest board (picture quest-1-selection): the week's notices three across, and at the right the map with the place above it where the side quests hang
 /// once there is a Contracts Office. The board is the same from the first week on.
 /// </summary>
-/// <param name="opens">The squad for this one.</param>
+/// <param name="opens">The squad for the one that is pressed: nothing is to be confirmed (D-1103 point 4390).</param>
 internal sealed partial class BoardPage(KitTools kit, Playing playing, QuestAnswers answers, Action<Id<Quest>> opens, Action closes) : Screen<QuestBoardView>
 {
     private const int Across = 3;
     private const float Edge = 16, Gap = 20, HeadHigh = 60, Bar = 60, MapShape = 9f / 16;
-    internal static readonly Color Wood = new(.42f, .36f, .33f);
+    /// <summary>The round cross in the corner, at the same place on the board and on the squad's page (D-1103 point 4391).</summary>
+    internal const float CloseSide = 52;
+    internal const string Wood = "quest-ui/board";
     private readonly WorldMap _map = new(kit);
     private readonly Words _title = new(kit, Line.Of("board/board"), TextSize.Title, Weight.Heavy) { Ink = Colours.OnDark }, _week = new("", TextSize.Heading, Weight.Heavy) { Ink = Colours.Gilt, Align = HorizontalAlignment.Right };
     private readonly SignButton _close = new(kit, "cross", Line.Of("kit/close"), closes);
-    private readonly PictureBox _wood = new(kit, "paper/gallery", fills: true) { Modulate = Wood };
+    private readonly PictureBox _wood = new(kit, Wood, fills: true);
     private ScrollList? _list;
 
     public override void _Ready()
     {
-        _list = new(kit, NoticeSlot.High, () => new NoticeSlot(new(kit, Pick), new(kit, Line.Of("board/choose"), () => { if (HasView && View.Planned is { } quest) opens(quest); }, Deed.Main)), Fill, Line.Of("board/nothing")) { Columns = Across };
+        _list = new(kit, NoticeSlot.High, () => new NoticeSlot(new(kit, opens), new(kit, Line.Of("board/call-back"), () => playing.Does(new ClearSquad()))), Fill, Line.Of("board/nothing")) { Columns = Across };
         foreach (Control part in new Control[] { _wood, _title, _week, _list, _map, _close }) AddChild(part);
         Resized += Place;
         Place();
@@ -52,20 +54,13 @@ internal sealed partial class BoardPage(KitTools kit, Playing playing, QuestAnsw
         ((NoticeSlot)row).Show(notice, View.Season, answers.Chance(notice.Id).Last, View.Planned == notice.Id, skill => game.NameOf(skill), GetViewport().GetStretchTransform().Scale.X);
     }
 
-    // A press on the one that is picked goes on to its squad, as its button does.
-    private void Pick(Id<Quest> quest)
-    {
-        if (View.Planned == quest) opens(quest);
-        else playing.Does(new PickQuest(quest));
-    }
-
     private void Place()
     {
         if (_list is null || Size.X <= 0) return;
         float left = Across * (NoticeCard.Whole.X + Gap) + Bar, right = Edge + left + Gap, wide = Size.X - right - Edge, high = wide * MapShape;
         _wood.Size = Size;
         (_title.Position, _title.Size) = (new(Edge + 8, 4), new(560, HeadHigh - 8));
-        (_close.Position, _close.Size) = (new(Size.X - Edge - 52, 6), new(52, 52));
+        (_close.Position, _close.Size) = (new(Size.X - Edge - CloseSide, 6), new(CloseSide, CloseSide));
         (_week.Position, _week.Size) = (new(right, 8), new(wide - 64, HeadHigh - 16));
         (_list.Position, _list.Size) = (new(Edge, HeadHigh), new(left, Size.Y - HeadHigh));
         (_map.Position, _map.Size) = (new(right, Size.Y - Edge - high), new(wide, high));

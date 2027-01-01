@@ -33,4 +33,19 @@ public sealed class StageTests
 
         float At(Vector2 on) => dark[(int)((on.Y - lies.Position.Y) / Shadow.Coarse) * size.X + (int)((on.X - lies.Position.X) / Shadow.Coarse)];
     }
+
+    [Fact]
+    public void NoNumberIsWrittenOverAnother()
+    {
+        const float high = 100;
+        List<(float Top, float Line)> there = [];
+        for (int number = 0; number < 5; number++)
+        {
+            float line = HitNumbers.Free(420, high, there);
+            Assert.DoesNotContain(there, other => other.Top < line && other.Line > line - high);
+            Assert.True(line - high >= 100);
+            there.Add((line - high, line));
+        }
+        Assert.Equal(420, there[0].Line);
+    }
 }
