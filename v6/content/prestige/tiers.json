@@ -9,6 +9,7 @@
   {"key": "legendary", "order": 20, "from": "rung-94"},
   {"key": "legends-tier-1", "order": 21, "from": "rung-100"},
   {"key": "mentioned", "order": 4, "from": "rung-5"},
+  {"key": "nameless", "order": 0},
   {"key": "noticed", "order": 3, "from": "rung-3"},
   {"key": "obscure", "order": 2, "from": "rung-1"},
   {"key": "popular", "order": 10, "from": "rung-34"},
@@ -17,7 +18,7 @@
   {"key": "renowned", "order": 13, "from": "rung-52"},
   {"key": "reputable", "order": 8, "from": "rung-23"},
   {"key": "respected", "order": 9, "from": "rung-29"},
-  {"key": "unknown", "order": 1},
+  {"key": "unknown", "order": 1, "from": "rung-0"},
   {"key": "well-known", "order": 7, "from": "rung-18"},
   {"key": "world-famous", "order": 18, "from": "rung-82"}
 ]

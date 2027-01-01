@@ -19,15 +19,13 @@ public static class Constructing
         for (int number = 0; number < others.Length; number++) change.Place(others[number], tier: 1, number < fort.Middle ? new(first + number, Spot.Ground) : upstairs);
     }
 
-    /// <summary>Nothing but these can be built until the next week opens the rest (D-1103 point 4403).</summary>
-    public static void BuildOnly(this Change change, Seq<Key<BuildingKind>> these) => change.Set(FortState.Beginning, new(these));
+    /// <summary>It can't be built until somebody opens it.</summary>
+    public static void Close(this Change change, Key<BuildingKind> building, Line until) => change.Put(FortState.Closed, building, new(until));
 
-    public static void BuildAnything(this Change change)
-    {
-        if (change.Now.Of(FortState.Beginning.Part).Only.Count > 0) change.BuildOnly([]);
-    }
+    public static void Open(this Change change, Key<BuildingKind> building) => change.Drop(FortState.Closed, building);
 
-    public static bool OpensNextWeek(this Reading reading, Key<BuildingKind> building) => reading.Of(FortState.Beginning.Part).Only is { Count: > 0 } only && !only.Contains(building);
+    /// <summary>None: it is open.</summary>
+    public static Line? ClosedUntil(this Reading reading, Key<BuildingKind> building) => reading.Row(FortState.Closed.Table, building)?.Until;
 
     /// <summary>Puts it there without a price, and opens the place for it: the building, or one more room of it.</summary>
     /// <param name="tier">Of the building. One that stands has its own.</param>
@@ -95,7 +93,7 @@ public static class Constructing
     private static Refusal? WhyNotBuild(Reading reading, Build build)
     {
         if (reading.Standing(build.Building) is not null) return Refusal.Because("fort/stands-already", ("building", reading.BuildingName(build.Building)));
-        if (reading.OpensNextWeek(build.Building)) return Refusal.Because("fort/opens-next-week");
+        if (reading.ClosedUntil(build.Building) is { } until) return new(until);
         foreach (Seq<Key<BuildingKind>> anyOf in reading.Def(build.Building).Needs)
             if (!anyOf.Any(needed => reading.Standing(needed) is not null))
                 return Refusal.Because("fort/needs-first", ("buildings", anyOf.Select(reading.BuildingName).Aggregate((first, next) => Line.Of("fort/or", ("first", first), ("next", next)))));

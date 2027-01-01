@@ -29,13 +29,13 @@ public sealed class FirstCompanyTests
     [Fact]
     public void InItsFirstWeekOnlyTheWarRoomCanBeBuilt()
     {
-        Assert.Equal("fort/opens-next-week", _game.Refused(Building(WorkYard)));
+        Assert.Equal("prestige/opens-at", _game.Refused(Building(WorkYard)));
         SignView[] signs = [.. _game.Now.BuildView().Families.SelectMany(family => family.Signs).Where(sign => sign.Tier is null)];
         Assert.Equal([WarRoom], signs.Where(sign => sign.State == SignState.CanBuild).Select(sign => sign.Building));
-        Assert.All(signs.Where(sign => sign.Building != WarRoom), sign => Assert.Equal((SignState.Locked, "fort/opens-next-week"), (sign.State, sign.Opens?.Key)));
+        Assert.All(signs.Where(sign => sign.Building != WarRoom), sign => Assert.Equal((SignState.Locked, "prestige/opens-at"), (sign.State, sign.Opens?.Key)));
 
         _game.Must(Building(WarRoom));
-        Assert.Equal("fort/opens-next-week", _game.Refused(Building(WorkYard)));
+        Assert.Equal("prestige/opens-at", _game.Refused(Building(WorkYard)));
         _game.Must(new EndWeek());
         _game.Must(Building(WorkYard));
     }

@@ -14,9 +14,10 @@ internal static class ToTheFort
     /// <summary>Of the event's stars, and covered.</summary>
     public static Deed Bring(Doing doing, BringsFind find)
     {
-        NewFind wanted = new(find.Kind, doing.Row.Star) { Level = doing.Now.WorldLevel() };
+        NewFind wanted = new(find.Kind, doing.Row.Star) { Level = doing.Now.WorldLevel(), OneOf = find.OneOf };
         if (find.From is { } faction) wanted = wanted with { Leans = doing.Now.LeansOf(faction), Taste = doing.Now.TasteOf(faction) };
         if (find.People is { } people) wanted = wanted with { Leans = [new Units.PeopleLean(doing.Now.The<FindNumbers>().Sure, people)] };
+        if (find.Gender is { } gender) wanted = wanted with { Leans = [.. wanted.Leans, new Units.GenderLean(doing.Now.The<FindNumbers>().Sure, gender)] };
         doing.Change.AddCovered(wanted, new(Doing.Why(doing.Now), WeWereThere: false));
         (string, Said) stars = ("stars", Amount.Of(wanted.Star.Whole));
         return new(find, find.Kind switch

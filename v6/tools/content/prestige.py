@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Prestige's ladder, its tiers and its numbers (after fort.py, items.py, finds.py):
 
-    content/prestige/rungs.json                 110 rungs: what each asks, adds to the manpower and gives is the paper's (balance.json)
-    content/prestige/tiers.json                 21 tiers, each from a rung on; the first from nothing
+    content/prestige/rungs.json                 111 rungs: what each opens; what it asks, adds to the manpower and gives is the paper's (balance.json)
+    content/prestige/tiers.json                 22 tiers, each from a rung on; the first, 0, from nothing
     content/prestige/numbers.json
     content/text/en/prestige/tiers.json
 
@@ -10,7 +10,7 @@ The ladder is that which v5 works out from five lists of its paper (v5/ladder.mt
 """
 import json
 
-from rows import HERE, hundredths, key, share, star, stop, write_balance, write_rows, write_words
+from rows import CONTENT, HERE, hundredths, key, share, star, stop, write_balance, write_rows, write_words
 
 LADDER = json.loads((HERE / 'v5' / 'ladder.json').read_text())
 # What v5's items are called here. "generic" is for any skill, "best" for the main one.
@@ -44,15 +44,38 @@ def rung_key(number):
     return f'rung-{number}'
 
 
+# The start of a game (D-1103 points 4403 to 4416, prestige-gates.md). The first tier comes with the gate's Prestige, at the end of week 1. Its event brings a worker for a
+# Prestige building and a fighter, a man and a woman as in its pictures, both of the country's people.
+BUILDINGS = json.loads((CONTENT / 'fort/buildings.json').read_text())
+SKILLS = [row['key'] for row in json.loads((CONTENT / 'units/skills.json').read_text()) if row['group'] == 'combat']
+FROM_START = {row['key'] for row in BUILDINGS if row.get('fromStart')} | {'war-room'}
+
+
+def of_group(*groups):
+    return [row['key'] for row in BUILDINGS if row['group'] in groups and row['key'] not in FROM_START]
+
+
+AT_PRESTIGE = sorted({job['skill'] for row in BUILDINGS if row['group'] == 'prestige' for job in row.get('jobs', [])} - set(SKILLS))
+
+
+def ticket(gender, skills):
+    return {'AddCovered': {'kind': 'recruit', 'star': star(2), 'weWereThere': False, 'oneOf': skills, 'leans': [{'GenderLean': {'strength': 'guaranteed', 'gender': gender}}]}}
+
+
+FIRST = {'rung-0': {'at': hundredths(LADDER['gate'][0]), 'manpower': 0, 'gives': [ticket('man', AT_PRESTIGE), ticket('woman', SKILLS)]}}
+LADDER['boxes'][0]['at'] = 15  # halfway to the second tier; it was 11
+OPENS = {'rung-0': ['farm', 'work-yard', *of_group('prestige')], 'chest-1': of_group('morale')}
+OPENS['rung-1'] = [row['key'] for row in BUILDINGS if row['key'] not in FROM_START and not any(row['key'] in opened for opened in OPENS.values())]  # not decided yet: all others
+TIERS = [(None, 'Nameless'), (0, LADDER['standings'][0][1]), *LADDER['standings'][1:]]
 rungs = {rung_key(number): {'at': hundredths(rung['at']), 'manpower': hundredths(rung['manpower']), 'gives': gives(rung)} for number, rung in enumerate(LADDER['rungs'], 1)}
 chests = {f'chest-{number}': {'at': hundredths(box['at']), 'manpower': 0, 'gives': [find('box', box['star'], box['worth'])]} for number, box in enumerate(LADDER['boxes'], 1)}
-ladder = rungs | chests
+ladder = FIRST | rungs | chests
 if len({row['at'] for row in ladder.values()}) != len(ladder):
     stop('two rungs ask for the same')
 
-write_rows('prestige/rungs.json', [{'key': one} for one in ladder], 110)
+write_rows('prestige/rungs.json', [{'key': one, 'opens': OPENS.get(one, []), 'isOfOurCountry': one in FIRST} for one in ladder], 111)
 write_balance('prestige/rungs', ladder)
-write_rows('prestige/tiers.json', [{'key': key(name), 'order': order, 'from': rung_key(first) if first else None} for order, (first, name) in enumerate(LADDER['standings'], 1)], 21)
-write_words('prestige/tiers.json', {key(name): {'name': name} for _, name in LADDER['standings']})
+write_rows('prestige/tiers.json', [{'key': key(name), 'order': order, 'from': None if first is None else rung_key(first)} for order, (first, name) in enumerate(TIERS)], 22)
+write_words('prestige/tiers.json', {key(name): {'name': name} for _, name in TIERS})
 write_rows('prestige/numbers.json', [{'key': 'prestige', 'epithetsForAll': EPITHETS_FOR_ALL, 'graceWeeks': LADDER['grace']['weeks'], 'graceBackEvery': LADDER['grace']['refillWeeks']}], 1)
 write_balance('prestige/numbers', {'prestige': {'forWork': hundredths(LADDER['buildingPerW']), 'ownBonus': share(LADDER['bonusEff'])}})

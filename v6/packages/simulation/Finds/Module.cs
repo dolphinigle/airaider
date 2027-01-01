@@ -52,7 +52,7 @@ public sealed class FindsModule : Module
         to.Fact<UnitTiredOfWaiting>();
         to.Fact<LootGiven>();
         to.Effect<AddCovered>((change, add, _, why) => change.AddCovered(
-            new(add.Kind, add.Star) { Worth = add.Worth, Leans = add.Leans, HasMoreLeans = add.HasMoreLeans, Level = change.Now.WorldLevel() }, new(why, add.WeWereThere)));
+            new(add.Kind, add.Star) { Worth = add.Worth, Leans = add.Leans, OneOf = add.OneOf, HasMoreLeans = add.HasMoreLeans, Level = change.Now.WorldLevel() }, new(why, add.WeWereThere)));
         Opening.Add(to);
         WhoStays.Add(to);
         Searching.Add(to);

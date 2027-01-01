@@ -100,7 +100,7 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 
 *How famous your company is. You need it for upgrades. As it grows it brings prizes, room for more people, and harder quests with better rewards.* **Unlocked:** from the start.
 
-**Introduction to Fame**: open from the start; in order. Appears: when the first week is over.
+**Introduction to Fame**: opens at Prestige tier 1; in order. Appears: then.
 "Prestige is used on upgrades, and makes quests harder and more rewarding."
 1. Build any Prestige building. *Build the Reading Room, Garden, Exhibit Room or another.*
 1. Assign a worker to a Prestige building
@@ -129,7 +129,7 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 
 *Your buildings make goods from other goods. You need them for meals, upgrades, quests and clients.* **Unlocked:** when “The first quest” is done.
 
-**Introduction to Production**: after The first quest; any order.
+**Introduction to Production**: opens at Prestige tier 1; any order. Appears: then.
 "Each tile makes one good. With too few tiles, work is lost."
 - Swap a production tile with another
 - Buy more tiles for a building
@@ -186,7 +186,7 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 
 *Morale decides how far your people can level up. It comes from their needs: the better you serve them, the higher it gets.* **Unlocked:** when “Introduction to Fame” is done.
 
-**Introduction to Morale**: after Introduction to Fame; any order. Appears: the first time somebody could level up but lacks Morale.
+**Introduction to Morale**: opens at 15 Prestige, with the Morale buildings; any order. Appears: then.
 "Morale is needed to level up. Serving needs increases it. People who go three weeks without food or drink leave."
 - Serve any need of your mercs. *Build the Mess Hall, Taproom or Wash House.*
 - Serve three needs of your mercs
@@ -259,7 +259,7 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 
 *What you win comes covered. It waits on Fortune until you open it.* **Unlocked:** when you win your first covered prize.
 
-**Introduction to Fortune**: after Introduction to Fame; any order. Appears: when you win your first covered prize.
+**Introduction to Fortune**: opens with the first find (the two recruits of tier 1 at the latest); any order. Appears: when you win your first covered prize.
 "Chests, recruits and relics you win wait in Fortune until you open them."
 - Open a treasure chest in Fortune
 - Reveal a recruit in Fortune

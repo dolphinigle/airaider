@@ -16,7 +16,7 @@ namespace Misfits.Records.Tests;
 /// <summary>Goals are done step by step, open one another and come up on their own, one a week.</summary>
 public sealed class FollowingTests
 {
-    private static readonly Key<Goal> Quest = new("the-first-quest"), Fame = new("introduction-to-fame"), Relic = new("the-first-relic"), Fortune = new("introduction-to-fortune"), Wounds = new("healing-wounds");
+    private static readonly Key<Goal> Quest = new("the-first-quest"), Fame = new("introduction-to-fame"), Relic = new("the-first-relic"), Fortune = new("introduction-to-fortune"), Wounds = new("healing-wounds"), Market = new("the-market");
     private static readonly Key<BuildingKind> RelicRoom = new("reliquary");
 
     private readonly TestGame _game = New();
@@ -60,10 +60,10 @@ public sealed class FollowingTests
     public void AGoalThatIsDoneOpensTheNextAndIsFollowedNoMore()
     {
         Begin();
-        Assert.Equal("records/goal-not-open", _game.Refused(new FollowGoal(new("introduction-to-production"))));
+        Assert.Equal("records/goal-not-open", _game.Refused(new FollowGoal(Market)));
         foreach (string step in StepsOf(Quest)) _game.Do(change => change.Finish(Quest, step));
         Assert.Empty(_game.Now.FollowedGoals());
-        _game.Must(new FollowGoal(new("introduction-to-production")));
+        _game.Must(new FollowGoal(Market));
         Assert.Equal("records/goal-done", _game.Refused(new FollowGoal(Quest)));
     }
 
@@ -98,10 +98,10 @@ public sealed class FollowingTests
     public void AMomentThatCameTooEarlyIsNotForgotten()
     {
         Begin();
-        _game.Do(change => change.Tell(new FirstFind()));
+        _game.Do(change => change.Tell(new RelicGained(new(1))));
         Assert.Empty(CardsOfAWeek());
         foreach (string step in StepsOf(Fame)) _game.Do(change => change.Finish(Fame, step));
-        Assert.Equal([Fortune], CardsOfAWeek());
+        Assert.Equal([Relic], CardsOfAWeek());
     }
 
     [Fact]

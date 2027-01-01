@@ -331,7 +331,7 @@ public sealed class DoingsTests
     private TestGame OfLevel(int level)
     {
         TestGame game = Company.New().HasReadAll();
-        Prestige.Tier tier = Prestige.Ladder.Tiers(game.Now)[level - 1];
+        Prestige.Tier tier = Prestige.Ladder.Tiers(game.Now)[level];
         game.IsKnown((int)Math.Ceiling(game.Now.Def(tier.From!.Value).At.Hundredths / 100.0));
         Assert.Equal(level, game.Now.WorldLevel());
         return game;

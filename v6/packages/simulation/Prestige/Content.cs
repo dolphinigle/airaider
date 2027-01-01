@@ -14,10 +14,16 @@ public enum Measure { Epithets, EnemiesBeaten, PlacesWon, CuriosMet, GoodsMade, 
 
 /// <summary>A step of the ladder. It is paid once, when there is so much Prestige for the first time.</summary>
 /// <param name="Manpower">On top of that of all before it, for as long as it is reached.</param>
-public sealed record Rung(Key<Rung> Key, [property: FromBalance] Amount At, [property: FromBalance] Amount Manpower, [property: FromBalance] Seq<Effect> Gives) : IRow<Rung>;
+public sealed record Rung(Key<Rung> Key, [property: FromBalance] Amount At, [property: FromBalance] Amount Manpower, [property: FromBalance] Seq<Effect> Gives) : IRow<Rung>
+{
+    /// <summary>Until then a new company can't build these. It stays so when Prestige falls again.</summary>
+    public Seq<Key<BuildingKind>> Opens { get; init; } = [];
+    /// <summary>Whoever it brings is of the people of the country our fort stands in.</summary>
+    public bool IsOfOurCountry { get; init; }
+}
 
 /// <summary>How well known the company is: Unknown, Obscure, Noticed.</summary>
-/// <param name="Order">From 1. It is the level of the world, too.</param>
+/// <param name="Order">0: nobody has heard of us. From 1 on it is the level of the world, too.</param>
 [Words("name")]
 public sealed record Tier(Key<Tier> Key, int Order) : IRow<Tier>
 {

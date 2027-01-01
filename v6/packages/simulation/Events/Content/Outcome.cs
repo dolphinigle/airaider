@@ -73,6 +73,10 @@ public sealed record BringsFind(FindKind Kind) : Outcome
 {
     public Key<People>? People { get; init; }
     public Key<Faction>? From { get; init; }
+    /// <summary>As the picture shows them. None: either.</summary>
+    public Gender? Gender { get; init; }
+    /// <summary>The skill they surely have, with the event's stars, is one of these. None: any.</summary>
+    public Seq<Key<Skill>> OneOf { get; init; } = [];
 }
 
 /// <param name="Skill">None: it is thrown.</param>

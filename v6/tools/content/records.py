@@ -203,8 +203,8 @@ LEADS_TO = {
 AN_ORB = [told('ItemGained', item__kind=one) for one in ('reroll-orb', 'exalt-orb')]
 APPEARS = {
     'q2': [said('QuestAsksForSkill')], 'q6': [told('Wounded')], 'q7': [tier('Recognized')], 'q8': [told('DutyBegan', kind='escaped')],
-    'p1': [told('WeekEnded')], 'p2': [said('PrestigeIsShort')], 'w1': [told('TierRaised')],
-    'n1': [told('XpGained', unit='A', why='full'), a('merc')], 'n2': [said('SeasonIs', season='autumn')],
+    'p1': [told('TierReached', tier='unknown')], 'i1': [told('TierReached', tier='unknown')], 'p2': [said('PrestigeIsShort')], 'w1': [told('TierRaised')],
+    'n1': [told('RungReached', rung='chest-1')], 'n2': [said('SeasonIs', season='autumn')],
     'e1': [told('FindCame', kind='recruit')], 'e2': [said('SkillIsMissing')], 'e4': [manpower(6)], 'e5': [manpower(6)],
     'm1': [any_of(told('RanOut'), told('NeedShort'), told('TileStarved'))], 'o1': [told('FirstFind')], 'r1': [told('RelicGained')], 'r2': [any_of(*AN_ORB)], 'x1': [told('ItemGained')],
     'c2': [HAS_CAPTIVE], 'c4': [HAS_CAPTIVE], 't1': [HAS_CAPTIVE], 't3': [HAS_THRALL], 't2': [told('XpGained', unit='A', why='full'), a('thrall')], 'f2': [said('FactionsAreAtOdds')],

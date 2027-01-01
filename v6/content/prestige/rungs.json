@@ -1,10 +1,11 @@
 [
-  {"key": "chest-1"},
+  {"key": "chest-1", "opens": ["bathhouse", "common-room", "infirmary", "laundry", "mess-hall", "tavern"]},
   {"key": "chest-2"},
   {"key": "chest-3"},
   {"key": "chest-4"},
   {"key": "chest-5"},
-  {"key": "rung-1"},
+  {"key": "rung-0", "opens": ["farm", "work-yard", "armory", "colosseum", "garden", "guild-hall", "library", "museum", "port", "salon", "tournament-grounds", "zoo"], "isOfOurCountry": true},
+  {"key": "rung-1", "opens": ["alchemy-lab", "apothecary", "arsenal", "atelier", "brewery", "broker-s-hall", "captive-market", "captive-yard", "contracts-office", "discipline-yard", "embassy", "holiday-room", "hunter-s-lodge", "inn", "kitchen", "mage-tower", "mail-room", "market", "mine", "pasture", "pillory-hall", "prison", "reliquary", "scriptorium", "shrine", "smithy", "tailor", "thrall-mess", "torture-chamber", "training-ground", "training-pit", "warehouse", "watchtower", "workshop"]},
   {"key": "rung-10"},
   {"key": "rung-100"},
   {"key": "rung-101"},

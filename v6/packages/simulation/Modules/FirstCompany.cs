@@ -1,7 +1,7 @@
-using Misfits.Calendar;
 using Misfits.Core;
 using Misfits.Factions;
 using Misfits.Fort;
+using Misfits.Prestige;
 using Misfits.Quests;
 using Misfits.Records;
 using Misfits.Stock;
@@ -18,7 +18,6 @@ public sealed record BeginCompany : Command;
 internal sealed class FirstCompany : Module
 {
     private static readonly Seq<Key<BuildingKind>> Buildings = [new("dormitory"), new("gate")];
-    private static readonly Seq<Key<BuildingKind>> InTheFirstWeek = [new("war-room")];
     /// <summary>Until D-1103 point 4406 these stood there from the start. They are given what these cost, so that they are as rich afterwards as the balance has them.</summary>
     private static readonly Seq<Key<BuildingKind>> BuiltFirst = [new("work-yard"), new("war-room")];
     private static readonly Seq<(Holding What, int HowMuch)> Stores =
@@ -29,13 +28,12 @@ internal sealed class FirstCompany : Module
 
     public override void Add(Registry to)
     {
-        to.Hear<WeekTurned>((change, _) => change.BuildAnything());
         to.Command<BeginCompany>(
         (reading, _) => reading.Buildings().Any() ? Refusal.Because("session/company-is-there") : null,
         (change, _) =>
         {
             change.Found(Buildings);
-            change.BuildOnly(InTheFirstWeek);
+            change.CloseWhatRungsOpen();
             change.SettleAt(change.Dice("where the fort stands").Pick([.. change.Now.Defs<Place>().Select(place => place.Key).Where(place => change.Now.CantSettle(place) is null)]));
             foreach ((Holding what, int howMuch) in Stores) change.SetHeld(what, Amount.Of(howMuch));
             foreach ((Holding what, Amount howMuch) in BuiltFirst.SelectMany(building => change.Now.Def(building).Build.Pays)) change.SetHeld(what, change.Now.Held(what) + howMuch);

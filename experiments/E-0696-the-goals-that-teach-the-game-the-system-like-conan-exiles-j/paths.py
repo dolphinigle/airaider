@@ -34,7 +34,7 @@ PATHS=[
 ('p2','More Prestige','p1',0,0,[('Build a second Prestige building',''),('Raise the special bonus of a Prestige building to +5%','Its page shows what makes it grow.'),('Raise the Gate to tier II',''),('Buy an upgrade that takes up Prestige','')]),
 ('p3','A name for yourself','p1',1,1,[('Raise your Prestige to “Familiar”',''),('Raise your Prestige to “Popular”',''),('Raise your Prestige to “Celebrated”',''),('Raise your Prestige to “Legendary”','')]),
 ('p4','A great name','p3',1,1,[('Raise your Prestige to “Legends Tier 1”',''),('Raise your Prestige to “Legends Tier 2”',''),('Raise your Prestige to “Legends Tier 3”',''),('Raise your Prestige to “Legends Tier 4”',''),('Raise your Prestige to “Legends Tier 5”','')]),
-('i1','Introduction to Production','q1',0,0,[('Swap a production tile with another',''),('Buy more tiles for a building',''),('Build another production building',''),('Make a good out of another good','')]),
+('i1','Introduction to Production','',0,0,[('Swap a production tile with another',''),('Buy more tiles for a building',''),('Build another production building',''),('Make a good out of another good','')]),
 ('i2','Better goods','i1 b2',0,1,[('Make a good of tier II',''),('Make a good of tier III',''),('Make a good of tier IV','')]),
 ('b1','Introduction to Building','p1',0,1,[('Open a new building spot in the fort',''),('Build something in a new spot','')]),
 ('b2','The first upgrades','b1 i1',0,0,[('Buy an upgrade that unlocks a new good',''),('Give a building room for a second worker',''),('Move a building to another place',''),('Raise any building to tier II','')]),
@@ -42,7 +42,7 @@ PATHS=[
 ('w1','Introduction to Efficiency','i1',0,1,[('Buy a toggle for any building',''),('Reach +70% efficiency in a production building',''),('Reach +70% efficiency in a Prestige building','')]),
 ('w2','Full speed','w1',0,0,[('Buy a second toggle for the same building',''),('Make a toggle stronger','')]),
 ('w3','Gold levels','w2',1,0,[('Buy a gold level for any building',''),('Reach +250% efficiency in any building','')]),
-('n1','Introduction to Morale','p1',0,0,[('Serve any need of your mercs','Build the Mess Hall, Taproom or Wash House.'),('Serve three needs of your mercs',''),('Get a merc to level 4','')]),
+('n1','Introduction to Morale','',0,0,[('Serve any need of your mercs','Build the Mess Hall, Taproom or Wash House.'),('Serve three needs of your mercs',''),('Get a merc to level 4','')]),
 ('n2','The first winter','n1',0,1,[('Store enough food before winter',''),('Get through winter with nobody hungry','')]),
 ('n3','A better life','n1 b2',0,0,[('Assign a worker to a Morale building',''),('Unlock a new good that serves a need',''),('Stop serving one good to your mercs',''),('Get a merc to level 7','')]),
 ('n4','Rising higher','n3',1,1,[('Get a merc to level 10',''),('Get a merc to level 15',''),('Get a merc to level 20','')]),
@@ -52,7 +52,7 @@ PATHS=[
 ('e4','The first vacation','e1',0,1,[('Build the Holiday Room','Build the Hostel first.'),('Have a merc on vacation for a week','')]),
 ('e5','Old friends','e1',0,1,[('Build the Mail Room','Build the Hostel first.'),('Retire a merc','Only mercs who have been with you for 16 weeks can retire.'),('Rehire a retired merc','')]),
 ('m1','The Market','q1',0,0,[('Build the Market',''),('Buy a good at the Market',''),('Raise the Market to tier II','')]),
-('o1','Introduction to Fortune','p1',0,0,[('Open a treasure chest in Fortune',''),('Reveal a recruit in Fortune',''),('Reveal a relic in Fortune','')]),
+('o1','Introduction to Fortune','',0,0,[('Open a treasure chest in Fortune',''),('Reveal a recruit in Fortune',''),('Reveal a relic in Fortune','')]),
 ('o2','Five stars','o1',1,0,[('Open a 5★ treasure chest',''),('Reveal a 5★ recruit',''),('Reveal a 5★ relic','')]),
 ('r1','The first relic','p1',0,1,[('Build the Relic Room',''),('Give a relic to a merc or thrall','')]),
 ('r2','Better relics','r1',0,0,[('Use a reroll orb on a relic','It changes all bonuses of the relic.'),('Use an exalt orb on a relic','It adds one more bonus to the relic.'),('Build the Warehouse and raise it to tier II',''),('Buy the Relic Combining Bench in the Warehouse',''),('Combine two relics into one','')]),
@@ -80,17 +80,17 @@ REST=[('Each single building','Its own page says what it does, who works there a
 ('Weddings, quarrels','Their own events explain them when they come.'),('Menus and screens','Found by using them.'),('The Bestiary','A collection. It is of no use in play.'),]
 PAY=3
 # Two different things (point 3017). UNLOCK: from when a family stands in the menu; inside it, a path is unlocked when the one before it is done.
-UNLOCK={'q':'From the start','s':'When “The first quest” is done','p':'From the start','i':'When “The first quest” is done','b':'When “Introduction to Fame” is done','w':'When “Introduction to Production” is done',
-'n':'When “Introduction to Fame” is done','e':'When your first recruit comes','m':'When “The first quest” is done','o':'When you win your first covered prize','r':'When you get your first relic','x':'When you get your first item',
+UNLOCK={'q':'From the start','s':'When “The first quest” is done','p':'When you reach Prestige tier 1','i':'When you reach Prestige tier 1','b':'When “Introduction to Fame” is done','w':'When “Introduction to Production” is done',
+'n':'When you reach 15 Prestige','e':'When your first recruit comes','m':'When “The first quest” is done','o':'When you win your first covered prize','r':'When you get your first relic','x':'When you get your first item',
 'c':'When you become “Noticed”','t':'When “The first captive” is done','f':'When “The Market” is done'}
 # APPEAR: when the game opens a card by itself, once, unless it is completed. Only for a need or a first; every other path just waits in the menu.
-# The designer's: q1, n1, m1 (any good, whether you could make it or not), c2 and t1; none for i1 and b1. The others are Claude's.
-APPEAR={'q6':'The first time somebody comes home hurt','q7':'When you first reach Prestige rung 6','q8':'The first time somebody runs away','q1':'When the game starts','q2':'The first time a quest asks for a skill','p1':'When the first week is over','p2':'The first time you lack the Prestige for an upgrade',
-'w1':'When a building first reaches tier II','n1':'The first time somebody could level up but lacks Morale','n2':'When your first autumn begins',
+# The designer's: q1, n1, m1 (any good, whether you could make it or not), c2 and t1; none for b1. p1, i1 and n1 open along with the buildings they are about (D-1103 point 4416). The others are Claude's.
+APPEAR={'q6':'The first time somebody comes home hurt','q7':'When you first reach Prestige rung 6','q8':'The first time somebody runs away','q1':'When the game starts','q2':'The first time a quest asks for a skill','p1':'When you reach Prestige tier 1','i1':'When you reach Prestige tier 1','p2':'The first time you lack the Prestige for an upgrade',
+'w1':'When a building first reaches tier II','n1':'When you reach 15 Prestige','n2':'When your first autumn begins',
 'e1':'When your first recruit comes','e2':'The first time nobody has the skill for a job','e4':'When 6 of your manpower is first in use','e5':'When 6 of your manpower is first in use','m1':'The first time you lack a good',
 'o1':'When you win your first covered prize','r1':'When you get your first relic','r2':'When you get your first orb','x1':'When you get your first item','c2':'When you take in your first captive','c4':'When you take in your first captive','t1':'When you take in your first captive','t3':'When you have your first thrall','t2':'The first time a thrall could level up but lacks Terror','f2':'The first time two factions quarrel'}
 # unlocked only when they appear; their 'opened by' is just the play-through's stand-in
-EVENT=['q6','q7','q8','n2','e4','e5'] # e4, e5: 6 manpower USED, not the most allowed (point 4161). q7, the raid: raids start at rung 6 (point 3190). n2, the first winter: with the first autumn, whether Introduction to Morale is done or not (point 3186)
+EVENT=['p1','i1','n1','q6','q7','q8','n2','e4','e5'] # e4, e5: 6 manpower USED, not the most allowed (point 4161). q7, the raid: raids start at rung 6 (point 3190). n2, the first winter: with the first autumn, whether Introduction to Morale is done or not (point 3186)
 # TOP: what a card says at its top, under its name; none where the name and the steps say it. Its words and the steps' are the designer's or accepted by them (E-0701, points 3077 to 3088).
 # FAM's texts are not shown in the game: they say what each subject is for whoever works on this. Every step must make sense alone, out of its card.
 TOP={'q1': 'The big weekly adventure.', 'q2': '', 'q3': 'Medium quests are harder and pay better.', 'q4': 'Hard quests pay even better, but require specific battle items.', 'q5': 'Nightmare quests are the hardest. Each stays on the board for four weeks, so you can prepare.', 'q6': 'Injured units have decreased attributes.', 'q7': 'From now on, raiders sometimes come for your gold. A raid waits on the quest board for four weeks: send a squad to fight it off. If you lose or do nothing, you lose gold and Morale.', 'q8': 'Captives and thralls can run away. You have three weeks to catch them.',

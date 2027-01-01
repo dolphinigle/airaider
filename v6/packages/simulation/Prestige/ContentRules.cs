@@ -24,12 +24,13 @@ internal static class ContentRules
         if (rung.At <= Amount.Zero) yield return "it must ask for some Prestige.";
         if (rung.Gives.Count == 0) yield return "it gives nothing.";
         if (rung.Gives.Any(gift => gift is not (GiveItem or AddCovered))) yield return "a rung gives items and finds, and nothing else.";
+        if (rung.Opens.FirstOrDefault(building => reading.Defs<Rung>().Any(other => other != rung && other.Opens.Contains(building))) is { Name: not null } twice) yield return $"another one opens {twice}, too.";
         if (reading.Defs<Rung>().Any(other => other != rung && other.At == rung.At)) yield return $"another one is at {rung.At}, too.";
     }
 
     private static IEnumerable<string> OfTier(Reading reading, Tier tier)
     {
-        if (tier.Order == 1 != tier.From is null) yield return "the first tier, and only that, begins with nothing.";
+        if (tier.Order == 0 != tier.From is null) yield return "the first tier, and only that, begins with nothing.";
         if (reading.Defs<Tier>().Count(other => other.Order == tier.Order) != 1) yield return $"two have the order {tier.Order}.";
         if (tier.From is { } from && reading.Defs<Tier>().FirstOrDefault(other => other.Order == tier.Order - 1)?.From is { } before && reading.Def(before).At >= reading.Def(from).At) yield return "it begins lower than the one before.";
     }
