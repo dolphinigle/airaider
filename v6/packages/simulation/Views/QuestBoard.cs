@@ -2,6 +2,7 @@ using Misfits.Calendar;
 using Misfits.Core;
 using Misfits.Factions;
 using Misfits.Fight;
+using Misfits.Fort;
 using Misfits.Quests;
 using Misfits.Units;
 
@@ -9,7 +10,8 @@ namespace Misfits.Views;
 
 /// <summary>The week's board: every quest that can be taken, and which one the squad is for.</summary>
 /// <param name="Planned">None: nobody goes this week.</param>
-public sealed record QuestBoardView(int Week, Seq<QuestNotice> Notices, Id<Quest>? Planned);
+/// <param name="Home">Where the fort stands on the map. None: it has no place there yet.</param>
+public sealed record QuestBoardView(int Week, Key<Season> Season, Seq<QuestNotice> Notices, Id<Quest>? Planned, MapPoint? Home);
 
 /// <summary>A quest's notice on the board. Its chance isn't here: that is found beside the game (Chances.OfCard).</summary>
 /// <param name="Called">What it is called; its place, where it has no name of its own.</param>
@@ -22,9 +24,10 @@ public sealed record QuestBoardView(int Week, Seq<QuestNotice> Notices, Id<Quest
 /// <param name="Stops">In the order in which the squad walks them, the treasure last.</param>
 /// <param name="Gold">What lies with the treasure and with the foes.</param>
 /// <param name="Loot">What lies with the treasure. What the checks hold stands at their stops.</param>
+/// <param name="Begins">Where they come in.</param>
 /// <param name="Squad">Who is planned for it, front to back.</param>
 public sealed record QuestNotice(Id<Quest> Id, Origin Origin, Line Called, Line Place, Key<Difficulty> Difficulty, int Skulls, int Level, int Size, string Picture, MapPoint? Point, Key<Weather> Weather, int WeeksLeft,
-    EnemyOnNotice Enemy, Seq<Key<FoeMod>> Mods, Seq<StopOnNotice> Stops, Amount Gold, Seq<LootView> Loot, Seq<ConditionOnNotice> Conditions, Seq<Id<Unit>> Squad)
+    EnemyOnNotice Enemy, Seq<Named<FoeMod>> Mods, Seq<StopOnNotice> Stops, Amount Gold, Seq<LootView> Loot, Seq<ConditionOnNotice> Conditions, RoomOnNotice Begins, Seq<Id<Unit>> Squad)
 {
     /// <summary>None: the company's own work.</summary>
     public AskedBy? Client { get; init; }
@@ -36,7 +39,13 @@ public sealed record QuestNotice(Id<Quest> Id, Origin Origin, Line Called, Line 
 
 /// <param name="WeakTo">Takes much of this kind of damage.</param>
 /// <param name="Resists">Takes little of it.</param>
-public sealed record EnemyOnNotice(Key<EnemyKind> Kind, Line Name, Key<DamageKind>? WeakTo, Key<DamageKind>? Resists);
+/// <param name="Drawn">Who waits in the last fight, its leader first.</param>
+/// <param name="Where">Where they wait.</param>
+public sealed record EnemyOnNotice(Key<EnemyKind> Kind, Line Name, Named<DamageKind>? WeakTo, Named<DamageKind>? Resists, Seq<Key<Enemy>> Drawn, RoomOnNotice Where);
+
+/// <param name="Picture">Of the place's room: "q108-r6". None: it is in the fort.</param>
+/// <param name="Building">The room of the fort, and its tier.</param>
+public sealed record RoomOnNotice(string? Picture, (Key<BuildingKind> Kind, int Tier)? Building);
 
 /// <summary>The faction that asks.</summary>
 /// <param name="Cloth">Its colour, "#8a2f22".</param>
@@ -60,7 +69,7 @@ public abstract record StopOnNotice
 public static class QuestBoards
 {
     private static readonly Derived<TheGame, QuestBoardView> View = new("the quest board's view", (reading, _) =>
-        new(reading.Week(), reading.Board().Select(quest => Notice(reading, quest)).ToSeq(), reading.PlanNow().Quest));
+        new(reading.Week(), reading.SeasonOf(reading.Week()).Key, reading.Board().Select(quest => Notice(reading, quest)).ToSeq(), reading.PlanNow().Quest, reading.HomePlace()?.Point));
 
     public static QuestBoardView QuestBoardView(this Reading reading) => reading.Get(View);
 
@@ -73,15 +82,26 @@ public static class QuestBoards
         TreasureRoom? treasure = quest.Rooms.OfType<TreasureRoom>().FirstOrDefault();
         return new(quest.Id, quest.Origin, reading.CalledOf(quest), reading.NameOf(place.Key), quest.Difficulty, reading.Def(quest.Difficulty).Order, quest.Level, quest.Size, place.Picture,
             quest.Origin == Origin.AtHome ? null : place.Point, quest.Weather, quest.LastWeek - reading.Week() + 1,
-            new(enemy.Key, reading.NameOf(enemy.Key), enemy.WeakTo, enemy.Resists), quest.Mods, quest.Rooms.Select(room => Stop(reading, room)).ToSeq(),
+            Enemy(reading, quest, place, enemy), quest.Mods.Select(mod => new Named<FoeMod>(mod, reading.NameOf(mod))).ToSeq(), quest.Rooms.Select(room => Stop(reading, room)).ToSeq(),
             quest.Rooms.OfType<FightRoom>().Aggregate(treasure?.Gold ?? Amount.Zero, (sum, fight) => sum + fight.Gold), (treasure?.Loot ?? []).Select(loot => LootView.Of(reading, loot)).ToSeq(),
-            quest.Conditions.Select(on => new ConditionOnNotice(on.What, reading.NameOf(on.What), reading.WordOf(on.What, "about"), on.Favour)).ToSeq(), isPlanned ? plan.Squad.Select(goer => goer.Unit).ToSeq() : [])
+            quest.Conditions.Select(on => new ConditionOnNotice(on.What, reading.NameOf(on.What), reading.WordOf(on.What, "about"), on.Favour)).ToSeq(), Room(reading, place, quest.Rooms[0]), isPlanned ? plan.Squad.Select(goer => goer.Unit).ToSeq() : [])
         {
             Client = quest.Client is { } client && reading.Defs<Faction>().FirstOrDefault(one => one.Country == client.Country) is { } faction ? new(faction.Key, reading.NameOf(faction.Key), faction.Cloth) : null,
             IsReady = isPlanned && reading.IsSquadReady(),
             Odd = quest.Odd,
         };
     }
+
+    private static EnemyOnNotice Enemy(Reading reading, Quest quest, Place place, EnemyKind enemy)
+    {
+        FightRoom last = quest.Rooms.OfType<FightRoom>().Last();
+        return new(enemy.Key, reading.NameOf(enemy.Key), Kind(enemy.WeakTo), Kind(enemy.Resists), last.Foes.OrderByDescending(foe => foe.Rank).Select(foe => foe.Drawn!.Value).ToSeq(), Room(reading, place, last));
+
+        Named<DamageKind>? Kind(Key<DamageKind>? kind) => kind is { } key ? new(key, reading.NameOf(key)) : null;
+    }
+
+    private static RoomOnNotice Room(Reading reading, Place place, QuestRoom room) =>
+        new(room.Where.OfPlace is { } own ? $"{place.Picture}-{own}" : null, room.Where.OfFort is { } building ? (building, reading.Standing(building)?.Tier ?? 1) : null);
 
     private static StopOnNotice Stop(Reading reading, QuestRoom room) => room switch
     {

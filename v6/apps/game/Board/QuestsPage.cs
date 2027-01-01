@@ -1,0 +1,85 @@
+using Godot;
+using Misfits.Core;
+using Misfits.Game.Fort.Page;
+using Misfits.Game.Fort.Page.Held;
+using Misfits.Game.Kit;
+using Misfits.Game.Screens;
+using Misfits.Quests;
+using Misfits.Session;
+using Misfits.Views;
+using Misfits.Week;
+
+namespace Misfits.Game.Board;
+
+/// <summary>What takes a moment to work out about a quest.</summary>
+/// <param name="Chance">With the squad that is planned for it, or the one that fits best.</param>
+/// <param name="Fits">That squad.</param>
+internal sealed record QuestAnswers(Func<Id<Quest>, Answer<QuestChance?>> Chance, Func<Id<Quest>, Answer<Seq<Goer>>> Fits);
+
+/// <summary>The quest board, and over it the page of the squad for the quest that is picked.</summary>
+internal sealed partial class QuestsPage : Control, IOpenPage
+{
+    private readonly TopBar _bar;
+    private readonly BoardPage _board;
+    private readonly SquadPage _squad;
+    private readonly Playing _playing;
+
+    public QuestsPage(KitTools kit, Playing playing, QuestAnswers answers, Action<Goes> goes, Action closes)
+    {
+        _playing = playing;
+        _bar = new(kit, goes);
+        _board = new(kit, playing, answers, OpenSquad, closes);
+        _squad = new(kit, playing, answers, () => goes(Goes.People), () => ShowSquad(false)) { Visible = false };
+    }
+
+    public override void _Ready()
+    {
+        foreach (Control part in new Control[] { _board, _squad, _bar }) AddChild(part);
+        Resized += Place;
+        Place();
+    }
+
+    void IOpenPage.Show(FortPageView fort, Forecast? coming)
+    {
+        _bar.Show(fort.Bar);
+        ShowNow();
+    }
+
+    public bool StepBack()
+    {
+        if (!_squad.Visible) return false;
+        if (!_squad.StepBack()) ShowSquad(false);
+        return true;
+    }
+
+    /// <summary>For this quest, which is picked first if it isn't yet.</summary>
+    internal void OpenSquad(Id<Quest> quest)
+    {
+        if (_playing.Game()?.PlanNow().Quest != quest && !_playing.Does(new PickQuest(quest))) return;
+        ShowSquad(true);
+    }
+
+    private void ShowSquad(bool isOpen)
+    {
+        // What is covered isn't drawn.
+        (_squad.Visible, _board.Visible) = (isOpen, !isOpen);
+        ShowNow();
+    }
+
+    private void ShowNow()
+    {
+        if (_playing.Game() is not { } game) return;
+        if (_squad.Visible && game.SquadSheet() is not null) _squad.ShowNow(game);
+        else
+        {
+            (_squad.Visible, _board.Visible) = (false, true);
+            _board.ShowNow(game);
+        }
+    }
+
+    private void Place()
+    {
+        _bar.Size = new(Size.X, TopBar.High);
+        foreach (Control part in new Control[] { _board, _squad }) (part.Position, part.Size) = (new(0, TopBar.High), new(Size.X, Size.Y - TopBar.High));
+    }
+}

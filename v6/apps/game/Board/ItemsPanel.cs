@@ -1,0 +1,192 @@
+using Godot;
+using Misfits.Core;
+using Misfits.Game.Fort.Page.Build;
+using Misfits.Game.Fort.Page.Held;
+using Misfits.Game.Kit;
+using Misfits.Game.Kit.Pieces;
+using Misfits.Quests;
+using Misfits.Views;
+
+namespace Misfits.Game.Board;
+
+/// <summary>
+/// The battle items over the list of people (picture quest-5-battle-items): the squad side by side, under each what only their way to fight can carry, and
+/// below that what anyone can. The item for anyone goes to whoever is picked above.
+/// </summary>
+internal sealed partial class ItemsPanel : Control
+{
+    private const float Edge = 16, Gap = 10, HeadHigh = 56, WhoHigh = 92;
+    private readonly KitTools _kit;
+    private readonly Playing _playing;
+    private readonly SignButton _close;
+    private readonly Words _title;
+    private readonly Control _all = new() { MouseFilter = MouseFilterEnum.Ignore };
+    private SquadSheet? _sheet;
+    private int _for = 1;
+
+    public ItemsPanel(KitTools kit, Playing playing, Action closes)
+    {
+        (_kit, _playing) = (kit, playing);
+        _close = new(kit, "cross", Line.Of("kit/close"), closes);
+        _title = new(kit, Line.Of("board/items"), TextSize.Heading, Weight.Heavy) { Position = new(Edge + 4, 10), Size = new(420, 42) };
+        foreach (Control part in new Control[] { _title, _close, _all }) AddChild(part);
+        Resized += () =>
+        {
+            (_close.Position, _close.Size) = (new(Size.X - Edge - 46, 8), new(46, 46));
+            Lay();
+        };
+    }
+
+    /// <param name="place">Whose box was pressed.</param>
+    public void For(int place)
+    {
+        _for = place;
+        Lay();
+    }
+
+    public void Show(SquadSheet sheet)
+    {
+        if (sheet.Equals(_sheet)) return;
+        _sheet = sheet;
+        if (sheet.Seats.FirstOrDefault(seat => seat.Place == _for)?.Who is null) _for = sheet.Seats.FirstOrDefault(seat => seat.Who is not null)?.Place ?? 1;
+        Lay();
+    }
+
+    public override void _Draw() => DrawStyleBox(Sheet.LookOf(SheetKind.Sheet), new(Vector2.Zero, Size));
+
+    private void Lay()
+    {
+        foreach (Node old in _all.GetChildren()) old.QueueFree();
+        if (_sheet is not { } sheet || Size.X <= 0) return;
+        const int Columns = 3;
+        float wide = (Size.X - 2 * Edge - (Columns - 1) * Gap) / Columns, lowest = 0;
+        // As they stand on the stage: the first of them foremost, at the right.
+        SquadSeat[] seats = [.. sheet.Seats.Reverse()];
+        foreach ((int column, SquadSeat seat) in seats.Index())
+        {
+            float left = Edge + column * (wide + Gap), down = HeadHigh + 6;
+            if (seat.Who is not { } who) continue;
+            _all.AddChild(new ItemSeat(_kit, seat, seat.Place == _for, () => For(seat.Place), () => _playing.Does(new Unpack(who.Unit))) { Position = new(left, down), Size = new(wide, WhoHigh) });
+            down += WhoHigh + Gap;
+            foreach (ItemChoice item in seat.Items.Where(item => !item.IsForAll))
+            {
+                Put(item, seat, new(left, down), wide);
+                down += ItemTile.High + Gap;
+            }
+            lowest = Math.Max(lowest, down);
+            if (column + 1 < seats.Length && seats[column + 1].Who is { } next) Swap(who, next, new(left + wide + Gap / 2, HeadHigh + 6 + WhoHigh / 2));
+        }
+
+        if (sheet.Seats.FirstOrDefault(seat => seat.Place == _for) is not { Who: not null } taker) return;
+        _all.AddChild(new Words(_kit, Line.Of("board/for-anyone"), TextSize.Plain, Weight.Heavy) { Position = new(Edge + 4, lowest + 2), Size = new(400, 30) });
+        foreach ((int at, ItemChoice item) in taker.Items.Where(item => item.IsForAll).Index())
+            Put(item, taker, new(Edge + at % Columns * (wide + Gap), lowest + 36 + at / Columns * (ItemTile.High + Gap)), wide);
+    }
+
+    private void Put(ItemChoice item, SquadSeat seat, Vector2 at, float wide) => _all.AddChild(new ItemTile(_kit, item, seat.Place, Does(item, seat)) { Position = at, Size = new(wide, ItemTile.High) });
+
+    /// <summary>A press takes it along, buys what is missing for it first, or puts it back.</summary>
+    private Action Does(ItemChoice item, SquadSeat seat) => () =>
+    {
+        if (item.CarriedBy == seat.Place) _playing.Does(new Unpack(seat.Who!.Unit));
+        else if (item.Does is { } pack) _playing.Does(pack);
+        else if (item.Buys is { } buys) _playing.Does(buys.Does);
+    };
+
+    /// <summary>Only where both may carry what the other has.</summary>
+    private void Swap(SquadMember one, SquadMember other, Vector2 middle)
+    {
+        if (one.Item is null && other.Item is null) return;
+        (SquadMember to, SquadMember from) = other.Item is null ? (other, one) : (one, other);
+        Pack swap = new(to.Unit, from.Item!.Value, from.Unit);
+        const float Side = 44;
+        _all.AddChild(new SignButton(_kit, "sort", Line.Of("board/swap"), () => _playing.Does(swap), Side)
+        {
+            Position = middle - new Vector2(Side, Side) / 2,
+            Size = new(Side, Side),
+            WhyNot = _playing.Game()?.Refuse(swap) is { } no ? [no.Why] : [],
+            ZIndex = 1,
+        });
+    }
+}
+
+/// <summary>One of the squad over their items: face, seat, and what they carry. A press picks them for the items anyone can carry.</summary>
+internal sealed partial class ItemSeat : Pressable
+{
+    private readonly bool _isPicked;
+
+    public ItemSeat(KitTools kit, SquadSeat seat, bool isPicked, Action picks, Action putsBack) : base(kit, picks)
+    {
+        _isPicked = isPicked;
+        SquadMember who = seat.Who!;
+        AddChild(new PictureBox(kit, $"people/{who.Look}/face-1", fills: true) { Position = new(7, 7), Size = new(78, 78) });
+        AddChild(new Plate(Colours.Dark with { A = 1 }) { Position = new(4, 4), Size = new(32, 32) });
+        AddChild(new Words($"{seat.Place}", TextSize.Plain, Weight.Heavy) { Ink = Colours.Gilt, Align = HorizontalAlignment.Center, Position = new(4, 4), Size = new(32, 32) });
+        if (seat.Items.FirstOrDefault(item => item.Item == who.Item) is not { } carried) return;
+        Tip = new(carried.Name);
+        AddChild(new Icon(kit, "battle-items/" + carried.Item, carried.Name) { CustomMinimumSize = Vector2.Zero, Position = new(94, 12), Size = new(66, 66) });
+        AddChild(new SignButton(kit, "cross", Line.Of("board/take-off"), putsBack, 32) { Position = new(164, 7), Size = new(32, 32) });
+    }
+
+    public override void _Draw()
+    {
+        StyleBoxFlat look = Sheet.LookOf(SheetKind.Card, _isPicked ? Colours.Picked : null);
+        look.BgColor = _isPicked ? Colours.PickedCard : Colours.Card;
+        look.SetBorderWidthAll(_isPicked ? 4 : 2);
+        DrawStyleBox(look, new(Vector2.Zero, Size));
+        if (Tip is null)
+        {
+            Rect2 box = new(97, 15, 62, 62);
+            Vector2[] corners = [box.Position, new(box.End.X, box.Position.Y), box.End, new(box.Position.X, box.End.Y)];
+            for (int side = 0; side < corners.Length; side++) DrawDashedLine(corners[side], corners[(side + 1) % corners.Length], Colours.Faint, 3, 8);
+        }
+        DrawFocus(new(Vector2.Zero, Size));
+    }
+}
+
+/// <summary>A battle item: its picture, its name, what it does, the good it uses up, and the foes' mod it is made against, green where these foes have it.</summary>
+internal sealed partial class ItemTile : Pressable
+{
+    public const float High = 132;
+    private readonly ItemChoice _item;
+    private readonly bool _isTheirs;
+
+    /// <param name="place">Of whoever would carry it.</param>
+    public ItemTile(KitTools kit, ItemChoice item, int place, Action does) : base(kit, does)
+    {
+        (_item, _isTheirs) = (item, item.CarriedBy == place);
+        if (item.WhyNot is { } why && item.Buys is null) WhyNot = [why];
+        Tip = item.Buys is null ? null : new(Line.Of("board/buys"));
+        bool isUsed = item.CarriedBy is not null && !_isTheirs;
+        Control inside = new() { MouseFilter = MouseFilterEnum.Ignore, Modulate = Colors.White with { A = isUsed ? .5f : 1 } };
+        AddChild(inside);
+        inside.AddChild(new Icon(kit, "battle-items/" + item.Item, null) { CustomMinimumSize = Vector2.Zero, Position = new(6, 6), Size = new(54, 54) });
+        inside.AddChild(new Words(kit, item.Name, TextSize.Small, Weight.Heavy) { Wraps = true, Position = new(64, 5), Size = new(140, 54) });
+        // What it is made against comes first; what it does besides is small under it.
+        float down = 64;
+        if (item.Beats is { } beats)
+        {
+            inside.AddChild(new Plate(item.BeatsHere ? Colours.Good : Colours.Faint) { Position = new(8, down), Size = new(36, 36) });
+            inside.AddChild(new Icon(kit, "quest-and-elite-mods/" + beats.Key, Line.Of(item.BeatsHere ? "board/beats-here" : "board/beats", ("mod", beats.Name))) { CustomMinimumSize = Vector2.Zero, Position = new(11, down + 3), Size = new(30, 30) });
+        }
+        if (item.About.Count > 0) inside.AddChild(new Words(string.Join(". ", item.About.Select(kit.Book.Say)), TextSize.Small) { Wraps = true, Position = new(item.Beats is null ? 10 : 50, down - 2), Size = new(item.Beats is null ? 190 : 152, 40) });
+        float at = 8;
+        foreach (PriceView price in item.Price.AsEnumerable())
+        {
+            inside.AddChild(new Icon(kit, Prices.IconOf(price), price.Name) { CustomMinimumSize = Vector2.Zero, Position = new(at, High - 31), Size = new(25, 25) });
+            inside.AddChild(new Words(Numbers.Rounded(price.HowMuch), TextSize.Small, Weight.Heavy) { Ink = price.IsShort ? Colours.Bad : Colours.Ink, Position = new(at + 28, High - 32), Size = new(44, 26) });
+            at += 74;
+        }
+        if (isUsed) AddChild(new Words($"{item.CarriedBy}", TextSize.Heading, Weight.Heavy) { Align = HorizontalAlignment.Right, Position = new(140, High - 42), Size = new(60, 38) });
+    }
+
+    public override void _Draw()
+    {
+        Color line = _isTheirs ? Colours.Picked : _item.BeatsHere ? Colours.Good : Colours.Faint;
+        StyleBoxFlat look = Sheet.LookOf(SheetKind.Card, line);
+        look.BgColor = _isTheirs || State is PressState.Under or PressState.Pressed ? Colours.PickedCard : State == PressState.Impossible ? Colours.Sunk : Colours.Card;
+        look.SetBorderWidthAll(_isTheirs || _item.BeatsHere ? 4 : 2);
+        DrawStyleBox(look, new(Vector2.Zero, Size));
+        DrawFocus(new(Vector2.Zero, Size));
+    }
+}

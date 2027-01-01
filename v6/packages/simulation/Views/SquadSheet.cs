@@ -22,19 +22,20 @@ public sealed record SquadSeat(int Place, SquadMember? Who, Seq<ItemChoice> Item
 /// <param name="Damage">What they do in a second, with what they carry.</param>
 /// <param name="Hp">All of it, with what they carry.</param>
 /// <param name="Match">What the enemy thinks of their kind of damage.</param>
-/// <param name="Checks">The stops at which it is them who try, with the level they try it at.</param>
+/// <param name="Checks">The stops at which it is them who try, with the level they try it at and how likely they pass.</param>
 public sealed record SquadMember(Id<Unit> Unit, string Name, Key<Look> Look, Star Star, Key<Skill> Class, Amount Damage, Amount Hp, Key<DamageKind> Element, Match Match, Seq<CheckOfSeat> Checks, Key<BattleItem>? Item);
 
 /// <param name="Stop">Its number on the notice, from 0.</param>
-public sealed record CheckOfSeat(int Stop, Key<Skill> Skill, Amount Level);
+public sealed record CheckOfSeat(int Stop, Key<Skill> Skill, Amount Level, Share Chance);
 
+/// <param name="About">What it does besides what it is made against.</param>
 /// <param name="Price">The goods it uses up, of all that is here.</param>
 /// <param name="Beats">The foes' mod it is made against.</param>
 /// <param name="BeatsHere">And these foes have it.</param>
 /// <param name="CarriedBy">The place of whoever has it now.</param>
 /// <param name="Does">None: they carry it, or can't.</param>
 /// <param name="Buys">What is missing for it, and then the item, in one press.</param>
-public sealed record ItemChoice(Key<BattleItem> Item, Line Name, int Tier, bool IsForAll, Seq<PriceView> Price, Key<FoeMod>? Beats, bool BeatsHere, int? CarriedBy, Line? WhyNot, Pack? Does, BuysMissingView? Buys);
+public sealed record ItemChoice(Key<BattleItem> Item, Line Name, int Tier, bool IsForAll, Seq<Line> About, Seq<PriceView> Price, Named<FoeMod>? Beats, bool BeatsHere, int? CarriedBy, Line? WhyNot, Pack? Does, BuysMissingView? Buys);
 
 public static class SquadSheets
 {
@@ -57,9 +58,7 @@ public static class SquadSheets
         Unit unit = reading.Unit(goer.Unit);
         Fighter fighter = reading.FighterOf(goer.Unit, goer.Item);
         EnemyKind enemy = reading.Def(reading.EnemyOf(quest));
-        Seq<Id<Unit>> squad = plan.Squad.Select(one => one.Unit).ToSeq();
-        IEnumerable<CheckOfSeat> checks = quest.Rooms.Index().Where(room => room.Item is CheckRoom check && reading.GoesFor(check.Skill, squad) == goer.Unit)
-            .Select(room => ((CheckRoom)room.Item).Skill is var skill ? new CheckOfSeat(room.Index, skill, reading.WorkingLevel(goer.Unit, skill).Total) : null!);
+        IEnumerable<CheckOfSeat> checks = reading.ChecksAhead(quest, plan.Squad).Where(check => check.By == goer.Unit).Select(check => new CheckOfSeat(check.Room, check.Skill, reading.WorkingLevel(goer.Unit, check.Skill).Total, check.Chance));
         Match match = fighter.Element == enemy.WeakTo ? Match.Weak : fighter.Element == enemy.Resists ? Match.Resisted : Match.Usual;
         return new(place + 1, new(goer.Unit, unit.Name.Given, unit.Look, reading.StarOf(goer.Unit), fighter.Class, fighter.Damage, fighter.MaxHp, fighter.Element, match, checks.ToSeq(), goer.Item), Choices(reading, quest, plan, goer));
     }
@@ -76,7 +75,7 @@ public static class SquadSheets
         BuyMissing missing = new(pack);
         int carrier = plan.Squad.ToList().FindIndex(one => one.Item == item.Key);
         Key<FoeMod>? beats = item.Does.OfType<Answers>().FirstOrDefault()?.Mod;
-        return new(item.Key, reading.NameOf(item.Key), item.Tier, item.OnlyFor is null, BuildShown.Price(reading, new() { Pays = reading.ItemCost(quest, item.Key) }), beats, beats is { } mod && HasIt(quest, mod),
+        return new(item.Key, reading.NameOf(item.Key), item.Tier, item.OnlyFor is null, reading.AboutItem(item), BuildShown.Price(reading, new() { Pays = reading.ItemCost(quest, item.Key) }), beats is { } against ? new(against, reading.NameOf(against)) : null, beats is { } mod && HasIt(quest, mod),
             hasIt ? plan.Squad.ToList().IndexOf(goer) + 1 : carrier < 0 ? null : carrier + 1, whyNot, hasIt || whyNot is not null ? null : pack,
             whyNot is not null && reading.Refuse(missing) is null ? new(missing, reading.StallPrice(reading.MissingFor(pack))) : null);
     }

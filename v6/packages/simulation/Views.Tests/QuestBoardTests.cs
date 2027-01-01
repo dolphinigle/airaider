@@ -54,7 +54,11 @@ public sealed class QuestBoardTests
         // Every check of the way is somebody's, and only one's.
         Assert.Equal(sheet.Notice.Stops.Index().Where(stop => stop.Item is StopOnNotice.Check).Select(stop => stop.Index), sheet.Seats.SelectMany(seat => seat.Who!.Checks).Select(check => check.Stop).Order());
         Assert.All(sheet.Seats, seat => Assert.Contains(seat.Items, item => item.IsForAll));
-        Assert.All(sheet.Seats.SelectMany(seat => seat.Items), item => Assert.NotEmpty(item.Price));
+        Assert.All(sheet.Seats.SelectMany(seat => seat.Items), item =>
+        {
+            Assert.NotEmpty(item.Price);
+            Assert.True(item.Beats is not null || item.About.Count > 0, $"Nobody is told what {item.Item} does.");
+        });
 
         SquadSeat first = sheet.Seats[0];
         ItemChoice choice = first.Items.First(item => item.Does is not null);

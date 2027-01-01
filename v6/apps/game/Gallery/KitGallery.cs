@@ -28,6 +28,7 @@ internal static class KitGallery
             else if (view.StartsWith("people", StringComparison.Ordinal)) open.Open(PeopleTrial.Of(kit, view), Layer.Page);
             else if (view.StartsWith("effects", StringComparison.Ordinal)) open.Open(EffectTrial.Of(kit, view), Layer.Page);
             else if (view.StartsWith("quest", StringComparison.Ordinal)) open.Open(QuestTrial.Of(kit, view, open.CloseTop), Layer.Page);
+            else if (view is "board" or "squad") BoardTrial.Open(kit, open, isSquad: view == "squad");
             else if (view == "battle") open.Open(BattleTrial.Of(kit), Layer.Page);
             else Show(kit, open, toasts, view);
             if (folder is null) return;

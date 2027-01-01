@@ -1,0 +1,106 @@
+using Godot;
+using Misfits.Core;
+using Misfits.Game.Kit;
+using Misfits.Game.Kit.Pieces;
+using Misfits.Game.People;
+using Misfits.Views;
+
+namespace Misfits.Game.Board;
+
+/// <summary>Everything about one place of the squad: who has it, what they hit with and take, the checks they try, and what they carry.</summary>
+internal sealed partial class SeatColumn : Control
+{
+    public static readonly Vector2 Whole = new(262, 316);
+    private const float Edge = 12, Face = 104, ItemHigh = 74;
+    private readonly KitTools _kit;
+    private readonly Action<int> _items;
+    private SquadSeat? _seat;
+
+    /// <param name="items">Opens what they could carry, by their place.</param>
+    public SeatColumn(KitTools kit, Action<int> items) => (_kit, _items, Size, CustomMinimumSize, MouseFilter) = (kit, items, Whole, Whole, MouseFilterEnum.Pass);
+
+    public SquadSeat? Seat => _seat;
+    /// <summary>Somebody is held over it.</summary>
+    public bool IsAsked { get; set { if (field == value) return; field = value; QueueRedraw(); } }
+
+    public void Show(SquadSeat seat, Func<Key<Units.Skill>, Line> nameOf)
+    {
+        if (seat.Equals(_seat)) return;
+        _seat = seat;
+        foreach (Node old in GetChildren()) old.QueueFree();
+        QueueRedraw();
+        AddChild(new Plate(Colours.Dark with { A = 1 }) { Position = new(Edge - 4, Edge - 4), Size = new(36, 36), ZIndex = 1 });
+        AddChild(new Words($"{seat.Place}", TextSize.Strong, Weight.Heavy) { Ink = Colours.Gilt, Align = HorizontalAlignment.Center, Position = new(Edge - 4, Edge - 4), Size = new(36, 36), ZIndex = 1 });
+        if (seat.Who is not { } who)
+        {
+            AddChild(new Words(_kit, Line.Of("board/free-seat"), TextSize.Plain) { Ink = Colours.Faint, Align = HorizontalAlignment.Center, Wraps = true, Position = new(24, Whole.Y / 2 + 24), Size = new(Whole.X - 48, 70) });
+            return;
+        }
+        AddChild(new PictureBox(_kit, $"people/{who.Look}/face-1", fills: true) { Position = new(Edge, Edge), Size = new(Face, Face) });
+        float left = Edge + Face + 10, wide = Whole.X - left - Edge;
+        AddChild(new Words(who.Name, TextSize.Strong, Weight.Heavy) { GivesWay = true, Position = new(left, Edge - 2), Size = new(wide, 34) });
+        Number("company-numbers/hp", Line.Of("board/hp"), Numbers.Rounded(who.Hp), Edge + 34, null);
+        Number("damage-types/" + who.Element, Line.Of("board/damage"), Numbers.Rounded(who.Damage), Edge + 70, who.Match switch { Fight.Match.Weak => true, Fight.Match.Resisted => false, _ => null });
+        Checks(who, nameOf);
+        ItemChoice? carries = seat.Items.FirstOrDefault(item => item.Item == who.Item);
+        AddChild(new ItemBox(_kit, carries, () => _items(seat.Place)) { Position = new(Edge, Whole.Y - ItemHigh - Edge), Size = new(Whole.X - 2 * Edge, ItemHigh) });
+
+        void Number(string icon, Line name, string says, float top, bool? match)
+        {
+            AddChild(new Icon(_kit, icon, name) { CustomMinimumSize = Vector2.Zero, Position = new(left, top), Size = new(32, 32) });
+            AddChild(new Words(says, TextSize.Strong, Weight.Heavy) { GivesWay = true, Position = new(left + 38, top - 1), Size = new(wide - 60, 34) });
+            if (match is { } isGood) AddChild(new UpOrDown(isGood) { Position = new(Whole.X - Edge - 20, top + 9), Size = new(17, 15) });
+        }
+    }
+
+    public override void _Draw()
+    {
+        bool isFree = _seat?.Who is null;
+        StyleBoxFlat look = Sheet.LookOf(SheetKind.Card, IsAsked ? Colours.Picked : _seat?.Who is { } who ? Colours.Rarity(Math.Clamp((who.Star.Halves + 1) / 2, 1, 5)) : Colours.Faint);
+        look.BgColor = IsAsked ? Colours.PickedCard : isFree ? Colours.Sunk : Colours.Card;
+        look.SetBorderWidthAll(4);
+        DrawStyleBox(look, new(Vector2.Zero, Whole));
+        if (!isFree) return;
+        Vector2 middle = new(Whole.X / 2, Whole.Y / 2 - 20);
+        DrawLine(middle - new Vector2(24, 0), middle + new Vector2(24, 0), Colours.Faint, 7);
+        DrawLine(middle - new Vector2(0, 24), middle + new Vector2(0, 24), Colours.Faint, 7);
+    }
+
+    /// <summary>Each with how likely they pass.</summary>
+    private void Checks(SquadMember who, Func<Key<Units.Skill>, Line> nameOf)
+    {
+        const float Each = 79;
+        foreach ((int number, CheckOfSeat check) in who.Checks.Take(6).Index())
+        {
+            Vector2 at = new(Edge + number % 3 * Each, Edge + Face + 12 + number / 3 * 40);
+            AddChild(new Icon(_kit, Signs.Of(check.Skill), Line.Of("board/check", ("skill", nameOf(check.Skill)), ("level", check.Level))) { CustomMinimumSize = Vector2.Zero, Position = at, Size = new(32, 32) });
+            AddChild(new Words(NoticeCard.Percent(check.Chance), TextSize.Small, Weight.Heavy) { GivesWay = true, Position = at + new Vector2(34, 2), Size = new(Each - 37, 28) });
+        }
+    }
+}
+
+/// <summary>What somebody carries, or an empty box for it. A press shows what there is.</summary>
+internal sealed partial class ItemBox : Pressable
+{
+    private readonly ItemChoice? _item;
+
+    public ItemBox(KitTools kit, ItemChoice? item, Action opens) : base(kit, opens)
+    {
+        _item = item;
+        if (item is not null) AddChild(new Icon(kit, "battle-items/" + item.Item, null) { CustomMinimumSize = Vector2.Zero, Position = new(7, 7), Size = new(60, 60) });
+        AddChild(new Words(kit, item?.Name ?? Line.Of("board/no-item"), TextSize.Plain, item is null ? Weight.Plain : Weight.Bold) { Ink = item is null ? Colours.Faint : Colours.Ink, Wraps = true, Position = new(item is null ? 20 : 74, 8), Size = new(item is null ? 198 : 156, 58) });
+    }
+
+    public override void _Draw()
+    {
+        Rect2 box = new(Vector2.Zero, Size);
+        DrawRect(box, State is PressState.Under or PressState.Pressed ? Colours.PickedCard : _item is null ? Colours.Sunk : Colours.Paper);
+        if (_item is not null) DrawRect(box.Grow(-1.5f), Colours.Picked, false, 3);
+        else
+        {
+            Vector2[] corners = [box.Position, new(box.End.X, box.Position.Y), box.End, new(box.Position.X, box.End.Y)];
+            for (int side = 0; side < corners.Length; side++) DrawDashedLine(corners[side], corners[(side + 1) % corners.Length], Colours.Faint, 3, 9);
+        }
+        DrawFocus(box);
+    }
+}

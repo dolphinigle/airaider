@@ -16,7 +16,7 @@ internal sealed partial class PickerBar : HBoxContainer
     public const float High = 54;
     private readonly KitTools _kit;
     private readonly Action<PickedBy> _pick;
-    private readonly Action<bool> _asCards;
+    private readonly Action<bool>? _asCards;
     private readonly Func<Seq<PersonView>> _all;
     private readonly List<(PersonFilter Filter, Toggle Button)> _filters = [];
     private readonly Words _count = new("", TextSize.Plain, Weight.Heavy) { Align = HorizontalAlignment.Right, SizeFlagsHorizontal = SizeFlags.ExpandFill, GivesWay = true };
@@ -24,8 +24,9 @@ internal sealed partial class PickerBar : HBoxContainer
     private PickedBy _by = PickedBy.Everybody;
 
     /// <param name="all">Everybody there is, filtered or not: the funnel offers only what somebody has.</param>
+    /// <param name="asCards">None: it can't be shown as rows.</param>
     /// <param name="over">Where the menus of the funnel and the order lie: over the list.</param>
-    public PickerBar(KitTools kit, Seq<Seq<PersonFilter>> filters, Func<Seq<PersonView>> all, Control over, Action<PickedBy> pick, Action<bool> asCards)
+    public PickerBar(KitTools kit, Seq<Seq<PersonFilter>> filters, Func<Seq<PersonView>> all, Control over, Action<PickedBy> pick, Action<bool>? asCards)
     {
         (_kit, _pick, _all, _asCards) = (kit, pick, all, asCards);
         CustomMinimumSize = new(0, High);
@@ -47,6 +48,7 @@ internal sealed partial class PickerBar : HBoxContainer
         _only = new(kit, null, Line.Of("people/only"), () => Open(over, Only())) { DrawnSign = "funnel" };
         _sort = new(kit, null, Line.Of("people/sort"), () => Open(over, Orders())) { DrawnSign = "sort" };
         foreach (Toggle button in new[] { _cards, _rows, _only, _sort }) AddChild(button);
+        _cards.Visible = _rows.Visible = asCards is not null;
     }
 
     internal Toggle RowsButton => _rows;
@@ -73,7 +75,7 @@ internal sealed partial class PickerBar : HBoxContainer
     private void AsCards(bool isCards)
     {
         CloseMenu();
-        _asCards(isCards);
+        _asCards?.Invoke(isCards);
     }
 
     private void Open(Control over, IEnumerable<Control> choices)
