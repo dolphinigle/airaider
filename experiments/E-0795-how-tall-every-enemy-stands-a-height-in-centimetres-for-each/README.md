@@ -24,10 +24,16 @@ The twelve (`trial.json`, by chance, one of each sort): https://claude.ai/artifa
 
 The designer on the twelve: "yes excellent." Then asked for something huge: `huge.py` sets a dragon against three mercs on the whole stage. A height up to the crown fails for beasts that carry the head low (the marsh dragon: 183 points at the crown, 609 wide): they are sized by width, 1,060 and 1,120 points, crown at 220 and 138 cm.
 
-**All: unit `airaider-enemy-heights`** (`raw/ask.log`, then `raw/bent.log`, 3 lanes), started 22:23. To do after it: final height = height x bent; where it has no two legs, no wider than 1,120 points for a boss, about 600 for others.
+**All 4,608:** `heights.json` (asked), `bent.json` (Haiku: 2,143 upright, 1,025 bent, 573 crouched, 867 no two legs), **`sizes.json` (the result, `final.py`):** a sheet's `cm` from the ground to the crown as it stands in its picture, and `pxPerCm`, the sheet's pixels for one of those cm. Three rules beyond height x how upright it stands (*Claude's*):
+
+- No wider than 1,120 points for a boss, 660 for an elite, 600 for others, where it has no two legs; no higher as a whole figure than 1,020, 760, 700 (wings, tail and weapon too). 197 are held back by it. The dragon the designer liked is 1,020 high.
+- Where the head is below the chest (on its hands, hanging, six of them), the height is the whole figure's. Without it a boss bat stood 26 cm.
+- Middle of each rank: 168 cm for ordinary ones, 184 elites, 222 bosses.
+
+Twenty by chance (`twenty.py`), https://claude.ai/artifact/HpN9VDkHdSStqqxmgrGQ8B: waits for the designer's look. Haiku found none floating, tiny or cut off but the titan beetle's horns at the top edge.
 
 ## Verdict
 
 ## Next
 
-When the unit has ended: the final table, a look at 20 by chance, and the table to folder 3 as `pxPerCm` by sheet.
+On the designer's word: `sizes.json` to folder 3 (a picture is drawn at points a cm / `pxPerCm`; the stage has 2.45 points a cm), then done.
