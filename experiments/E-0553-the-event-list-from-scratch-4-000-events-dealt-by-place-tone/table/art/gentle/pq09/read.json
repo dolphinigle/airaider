@@ -1,0 +1,40 @@
+[
+ {
+  "id": "e8274-4",
+  "fault": "The two saluting guards in front are men, but the cast says everybody else in the picture is a woman unless the story calls them he, and the story does not.",
+  "set": {
+   "people": [
+    [
+     "Sigrun, the tall merc in a guard's uniform",
+     "northerner",
+     "woman",
+     "voluptuous",
+     ""
+    ],
+    [
+     "a castle guard, saluting",
+     "southerner",
+     "woman",
+     "curvy",
+     ""
+    ],
+    [
+     "a castle guard, saluting",
+     "wolfkin",
+     "woman",
+     "toned",
+     "grey wolf, long grey hair"
+    ]
+   ]
+  },
+  "serious": 4
+ },
+ {
+  "id": "e8278-4",
+  "fault": "The merman's friends, whom he calls to see the feet, are planned only as a few elves and westerners, with nothing to say they are merfolk; they would be drawn with legs and feet of their own, against the story.",
+  "set": {
+   "behind": "a few mermaids with colourful fish tails, the merman's friends, in the shallow water"
+  },
+  "serious": 3
+ }
+]

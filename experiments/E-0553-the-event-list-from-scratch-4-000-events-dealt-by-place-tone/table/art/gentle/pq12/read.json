@@ -1,0 +1,140 @@
+[
+ {
+  "id": "e8289-4",
+  "fault": "The goat's owner is a man, but the story never calls the owner \"he\" and the cast says everybody else is a woman.",
+  "set": {
+   "people": [
+    [
+     "Tamsin, the farm worker, standing in the bog",
+     "wolfkin",
+     "woman",
+     "curvy",
+     "fox, long copper hair"
+    ],
+    [
+     "the goat's owner, waiting on the bank beside her goat",
+     "catfolk",
+     "woman",
+     "toned",
+     "white tiger, long white hair"
+    ]
+   ]
+  },
+  "serious": 4
+ },
+ {
+  "id": "e8290-1",
+  "fault": "Borgan laughs on the tower, but the place is the inside of the sleeping hut, so he would be drawn among the beds or not be seen on the tower at all.",
+  "set": {
+   "place": "a wooden sleeping hut with an open front and rows of beds, the fort's low stone tower rising right behind it",
+   "view": "from the front, a little low, the thralls in their beds below and Borgan laughing on top of the tower above them"
+  },
+  "serious": 4
+ },
+ {
+  "id": "e8290-2",
+  "fault": "The two thralls are in bed in a room below the tower top, so a close view of Mirren from above cannot show them, or puts their beds on the tower.",
+  "set": {
+   "place": "the flat top of a low stone tower, with a candlelit bedroom with two beds right below it, open to the front through a wide arch",
+   "view": "from the front, Mirren on the tower top above, the two thralls in their beds in the open room below"
+  },
+  "serious": 4
+ },
+ {
+  "id": "e8291-3",
+  "fault": "The captive beside her is a man, but the story speaks of the women and the cast says everybody except Anselm is a woman.",
+  "set": {
+   "people": [
+    [
+     "Anselm, the teacher",
+     "wolfkin",
+     "man",
+     "hunk",
+     "German shepherd"
+    ],
+    [
+     "a giggling captive",
+     "elf",
+     "woman",
+     "slender",
+     ""
+    ],
+    [
+     "the captive beside her",
+     "orc",
+     "woman",
+     "voluptuous",
+     ""
+    ]
+   ]
+  },
+  "serious": 4
+ },
+ {
+  "id": "e8292-1",
+  "fault": "The stone guard, on whom the whole story turns, is missing from the people and from the rest of the plan.",
+  "set": {
+   "people": [
+    [
+     "Faelin, the humble merc",
+     "elf",
+     "man",
+     "lean",
+     ""
+    ],
+    [
+     "the stone guard in front of the treasure chest",
+     "westerner",
+     "man",
+     "bara",
+     "living statue, skin and armour all of grey mossy stone"
+    ],
+    [
+     "a tired man of the squad",
+     "dragonkin",
+     "man",
+     "hunk",
+     "blue dragon, tail with fins"
+    ]
+   ]
+  },
+  "serious": 4
+ },
+ {
+  "id": "e8292-3",
+  "fault": "The stone guard, on whom the whole story turns, is missing from the people and from the rest of the plan.",
+  "set": {
+   "people": [
+    [
+     "Halvar, the humble merc",
+     "northerner",
+     "man",
+     "bara",
+     ""
+    ],
+    [
+     "the stone guard, stepping aside from the chest",
+     "westerner",
+     "woman",
+     "toned",
+     "living statue, skin and armour all of grey stone"
+    ],
+    [
+     "a woman of the squad",
+     "southerner",
+     "woman",
+     "toned",
+     ""
+    ]
+   ],
+   "behind": "a few",
+   "others": [
+    [
+     "catfolk",
+     "leopard, snow leopard, lynx"
+    ]
+   ]
+  },
+  "serious": 4
+ }
+]

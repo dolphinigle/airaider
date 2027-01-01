@@ -1,0 +1,55 @@
+[
+ {
+  "id": "e8235-1",
+  "fault": "The monster who lifts the veil and is knocked out is missing from people; only the orc bride is in front, so the story's punchline cannot be seen.",
+  "set": {
+   "people": [
+    [
+     "Gorbag, the orc in the wedding dress",
+     "orc",
+     "man",
+     "bara",
+     ""
+    ],
+    [
+     "the monster, knocked out flat on his back",
+     "dragonkin",
+     "man",
+     "musclegut",
+     "black dragon, big curved horns, heavy spiked tail"
+    ]
+   ]
+  },
+  "serious": 5
+ },
+ {
+  "id": "e8235-4",
+  "fault": "The monster whom Morgha throws over the church wall is missing from people; only a priest, whom the story does not mention, is with her.",
+  "set": {
+   "people": [
+    [
+     "Morgha, the orc in the wedding dress",
+     "orc",
+     "woman",
+     "muscular",
+     ""
+    ],
+    [
+     "the monster, flying over the churchyard wall",
+     "dragonkin",
+     "man",
+     "musclegut",
+     "dark green dragon, big curved horns, heavy spiked tail"
+    ],
+    [
+     "the village priest",
+     "easterner",
+     "man",
+     "slender",
+     ""
+    ]
+   ]
+  },
+  "serious": 5
+ }
+]

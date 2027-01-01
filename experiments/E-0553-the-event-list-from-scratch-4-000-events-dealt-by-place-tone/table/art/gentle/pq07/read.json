@@ -1,0 +1,168 @@
+[
+ {
+  "id": "e8265-2",
+  "fault": "The story says the admirer is a young woman, but the plan makes her a mature woman of forty.",
+  "set": {
+   "people": [
+    [
+     "Mei, the quiet merc",
+     "easterner",
+     "woman",
+     "toned",
+     ""
+    ],
+    [
+     "her eager admirer, a young adult woman",
+     "westerner",
+     "woman",
+     "slender",
+     ""
+    ]
+   ]
+  },
+  "serious": 4
+ },
+ {
+  "id": "e8266-3",
+  "fault": "The thrall is a man, but the cast makes everybody a woman whom the story does not call he, and the story does not call the thrall he.",
+  "set": {
+   "people": [
+    [
+     "the proud ghost of an old soldier",
+     "westerner",
+     "man",
+     "mature",
+     ""
+    ],
+    [
+     "a woman of the watch",
+     "orc",
+     "woman",
+     "curvy",
+     ""
+    ],
+    [
+     "a thrall with an iron collar and a small bundle",
+     "elf",
+     "woman",
+     "slender",
+     ""
+    ]
+   ]
+  },
+  "serious": 2
+ },
+ {
+  "id": "e8266-4",
+  "fault": "The ghost is a man in the story (\"he\"), but the plan makes him an old woman soldier.",
+  "set": {
+   "people": [
+    [
+     "a guard laughing at his own joke",
+     "orc",
+     "man",
+     "musclegut",
+     ""
+    ],
+    [
+     "a guard sitting by the fire",
+     "wolfkin",
+     "man",
+     "bara",
+     "husky"
+    ],
+    [
+     "the ghost of an old soldier",
+     "northerner",
+     "man",
+     "mature",
+     ""
+    ]
+   ]
+  },
+  "serious": 5
+ },
+ {
+  "id": "e8267-1",
+  "fault": "The tiny demon, whom the whole story turns on, is missing from people.",
+  "set": {
+   "people": [
+    [
+     "Leander, the cook",
+     "catfolk",
+     "man",
+     "bara",
+     "lion"
+    ],
+    [
+     "a demon as small as a cat, standing on the table with a spoon in his hand",
+     "demon",
+     "man",
+     "lean",
+     "small horns, thin tail"
+    ]
+   ]
+  },
+  "serious": 5
+ },
+ {
+  "id": "e8267-2",
+  "fault": "The tiny demon, whom the whole story turns on, is missing from people, though the view looks over its shoulder.",
+  "set": {
+   "people": [
+    [
+     "Runa, the cook",
+     "wolfkin",
+     "woman",
+     "curvy",
+     "grey wolf, long silver-grey hair in a braid"
+    ],
+    [
+     "a tiny demon as small as a cat, standing on the table with a spoon in her hand",
+     "demon",
+     "woman",
+     "slender",
+     "small horns, thin tail"
+    ],
+    [
+     "a kitchen woman peeping round the door",
+     "southerner",
+     "woman",
+     "slender",
+     ""
+    ]
+   ]
+  },
+  "serious": 5
+ },
+ {
+  "id": "e8267-4",
+  "fault": "The small demon in the soup pot, whom the whole story turns on, is missing from people.",
+  "set": {
+   "people": [
+    [
+     "Liriel, the cook",
+     "elf",
+     "woman",
+     "voluptuous",
+     ""
+    ],
+    [
+     "a demon as small as a cat, sitting in the soup pot",
+     "demon",
+     "woman",
+     "slender",
+     "small horns, thin tail"
+    ],
+    [
+     "a fleeing merc",
+     "dragonkin",
+     "man",
+     "hunk",
+     "red dragon, smooth tail"
+    ]
+   ]
+  },
+  "serious": 5
+ }
+]

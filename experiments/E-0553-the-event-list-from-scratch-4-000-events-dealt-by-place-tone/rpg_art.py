@@ -19,12 +19,15 @@ R.G.rows = rows
 MO = json.load(open('table/rpg/moments.json')) if os.path.exists('table/rpg/moments.json') else {}
 old_scene = R.G.scene; R.G.scene = lambda: {**old_scene(), **{i: m[0] for i, m in MO.items()}}
 GROWN = ' Everybody is visibly a mature, fully grown adult: the people in front are in their thirties or older, with grown-up faces, strong cheekbones and adult proportions. Every person has exactly two arms, and both are easy to follow from the shoulder to the hand.'
+CROWD = {'e8269-3': 'women', 'e8268-4': 'men', 'e8294-4': 'men'}
 def moments(SET, ids):
     for i in ids:
         if i not in MO: continue
         f = f'raw/gentle/prompts/{i}.txt'; t = open(f).read(); m, n = MO[i]; names = next(json.loads(l) for l in open(glob.glob(f'{R.D}{SET}/set.jsonl')[0]) if json.loads(l)['id'] == i).get('names') or {}; m = re.sub(r'\{([AB])\}', lambda k: names[k[1]], m); a = t.index('The event: '); b = t.index('\n', a); q = t[a:b].split('". ', 1); st = re.split(r'(?<=[.!?]) ', q[1])
         t = t[:a] + q[0] + '". ' + ' '.join(st[:n]) + '\n\nThe moment shown, happening right now: ' + m + GROWN + t[b:]
         if i[:5] in ('e8230', 'e8231'): t = t.replace('between twenty and sixty years old', 'between thirty and ninety years old')  # the old heroes
+        if i in CROWD and 'further back, a ' in t:  # the scene's crowd is of one sex
+            a = t.index('further back, a '); b = t.index('.', a); h, q = t[a:b].split(' of: ', 1); q = '; '.join((x.split(' and grown women ')[0] if CROWD[i] == 'men' else 'grown women ' + x.split(' and grown women ')[1]) if ' and grown women ' in x else x.split(' and ')[CROWD[i] == 'women'] for x in q.split('; ')); t = t[:a] + h + ' of: ' + q + '. Nobody in the crowd is a ' + {'men': 'woman', 'women': 'man'}[CROWD[i]] + t[b:]
         open(f, 'w').write(t)
 ASK = """You write, for an illustrator, the ONE moment that each event card of a fantasy mercenary game shows. The picture shows the thing that the story is about WHILE IT HAPPENS, never what came after: a man who drank a strength potion is drawn mid-gulp, his shirt tearing on him right now.
 For each card: two to four plain sentences, 35 to 75 words. Say what {A} (and {B}) does at this very second with the hands and the body, what the face shows, the one or two objects that make the story clear at a glance, and what the one or two other people do. Somebody who sees only the picture should guess the story.
