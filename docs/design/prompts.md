@@ -91,6 +91,26 @@ Worked out with the designer one event at a time (points 1938-1945). They come b
 - **A personality gets two 1★ events, one good and one bad** (point 1940).
 - **A Prestige tier-up event has its own rules:** "Prestige tier-ups" below.
 
+#### Ideas: how they are written
+
+For ideas shown to the designer before any story is written. The designer on the two rounds of RPG classics (point 4324, E-0553 `table/rpg/ideas.txt`, `ideas2.txt`): "psl record this way of writing btw, they are all very good in gneral". 64 of the 107 were picked.
+
+- **The shape: a title, two or three short sentences (20 to 45 words), then the star and the effect.** Nothing else: no trigger, no versions, no numbers. It reads in five seconds.
+- **The title is the moment,** in plain words: "The Orc in the Wedding Dress", "The Horse on the Roof", "At Her Own Funeral".
+- **First sentence: the situation everybody knows** from games, fairy tales or anime (a monster takes a bride every year; a locked last door; a stranger in the dark corner of the inn). **Then the one thing that is different because it happens to us:** the bride is our biggest orc; the door was never locked. One turn, never two.
+- **It is told as a fact, with a straight face.** The situation is funny, not the wording: no pun, no comment, no exclamation. It ends on what the people then do ("He holds up his trousers and asks for a lesson"; "he hides under the table").
+- **One or two things you can see** (white lace and a veil over his tusks; forty wheels of cheese), and all of them belong to the situation.
+- **It could be one of ours:** our biggest orc, a lazy merc, our healer, our squad. Hot ones come from the situation (lost clothes, a model, a magic mirror), adult and safe for work, and romance is hardly ever what comes of it.
+- **The effect is what would really come of it,** and varies through the set. Most are 1★.
+- **How a set is made:** research first (quest lists, tabletop tables, anime and romance tropes; one agent with a web search), then every theme is looked up in our own list (`rpg_find.py`), and what we have is dropped. Half hot, half ordinary. The designer ticks them on a page; then they are written as events by the rules below, with a trigger that makes each personal (point 4320), and a fresh reader checks them for sense (point 4321).
+
+Four of those picked:
+
+- **The Orc in the Wedding Dress** (2★ good, a faction's favour): "Every year a monster takes a bride from the village. This year the bride is our biggest orc, in white lace, with a veil over his tusks. The monster lifts the veil, and our orc knocks him out."
+- **The Stranger in the Dark Corner** (2★ good, an extra quest): "For three weeks a stranger in a hood has sat in the darkest corner of the inn, waiting for a hero to speak to him. Our merc only wants to borrow the salt, and comes home with a quest."
+- **Who Is the Hottest of Them All?** (1★ bad, all mercs work less): "A merc brings home a magic mirror that says who is the hottest in the fort. It changes its mind every day. Everybody combs their hair and asks it again before they start work."
+- **He Forgot That He Was Lazy** (1★ good, he works more): "A lazy merc gets a knock on the head and forgets who he is. The others tell him that he is the hardest-working man in the fort. He believes it for a whole week."
+
 #### What the stars mean
 
 The designer agreed this on 2026-12-22 (point 2029), after a plain sale to a proud faction had been dealt five stars. **The rarer the event, the bigger it is.** A star says both at once:
