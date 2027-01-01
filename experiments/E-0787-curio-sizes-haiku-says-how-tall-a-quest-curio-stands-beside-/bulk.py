@@ -3,12 +3,12 @@
 
 bulk.py run all|crypts|things|persons|trial15|trial60|slanted30     asks what is missing and writes sizes.json as it goes
 bulk.py write                                 sizes.json from the answers there are
-bulk.py three FOLDER                          the page before / measured / new
+bulk.py ask FOLDER                            the page "Which of these should be smaller?" (24 at three sizes)
 bulk.py show N FOLDER                         N by chance from what is done, as a page
 
 sizes.json: {curio id: {"height": cm of the whole BEFORE picture as the game shows it (shown()), "ground": {x, y, w, h, tilt?}, "stand": {y, skew}?}}. The ground is as E-0676 has it (fractions of the picture); its middle lies on the floor line.
 Only the ones drawn slantwise have "stand": the point (ground.x, stand.y) lies on the floor line instead, and the picture is skewed by `skew` degrees about it (y += x * tan(skew): below nothing the left end comes down), so that both its ends are on the road."""
-import itertools, json, os, random, re, statistics as st, sys, threading, time
+import itertools, json, math, os, random, re, statistics as st, sys, threading, time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 import size as S
@@ -153,14 +153,17 @@ def settle(one, ask):
     return got and {**got, 'height': shown(one, got['real']), 'measured': round(min(got['real'], HIGHEST)), 'real': round(got['real'])}
 
 
-# The designer's own words on the trial page, as shares of a man's height; the chest's and the cart's number is Claude's reading of them.
-WORD = {'q163-c5-11-1': .9, 'q109-c2-7-1': .9, 'q001-c1-4-1': .68, 'q177-c8-11-1': 1.1}
-SHRINK = .3
+# The designer's own words on the trial page, as shares of a man's height; the cart's number is Claude's reading of them.
+WORD = {'q163-c5-11-1': .9, 'q109-c2-7-1': .9, 'q177-c8-11-1': 1.1}
+# And plain treasure chests standing in the open: .7 (D-1103 point 4341). Plain: nothing on, under or around it that makes the picture larger than the chest.
+CHEST = .7
+CHESTS = {'q001-c1-4-1', 'q009-c1-3-1', 'q012-c1-3-1', 'q057-c1-3-1', 'q073-c1-3-1', 'q004-c1-2-1', 'q228-c1-6-1', 'q254-c1-2-1', 'q080-c1-3-1', 'q346-c1-2-1', 'q276-c2-3-2', 'q180-c1-4-1'}
 
 
 def shown(one, real):
-    """Not the real height counts but whether it looks fine, and large is the default (the designer): what is larger than today's guess stands as measured, what is smaller goes only a part of the way down."""
+    """Not the real height counts but whether it looks fine, and large is the default (the designer): what is larger than today's guess stands as measured, what is smaller stays as today unless the designer names it."""
     if one['id'] in WORD: return round(WORD[one['id']] * CM)
+    if one['id'] in CHESTS: return round(CHEST * CM)
     guess = S.now(one)
     return round(min(real, HIGHEST) if real >= guess else guess)
 
@@ -169,35 +172,57 @@ kept = lambda one, way, turn: (ANSWERS.get(f'{way}{turn}/{one["id"]}') or {}).ge
 ground = lambda id: read(CUTS / f'{id}a.points.json').get('ground')
 
 
-def three(folder):
-    """For the designer: the four they named and twenty others by chance that measured smaller than today: now, as measured, and new."""
-    how, trial, folder = read(HERE / 'raw/how.json'), read(HERE / 'heights.json'), Path(folder)
-    every = [one for one in rows() if one['id'] in WORD or one['id'] in how and one['is'] != 'person' and abs((ground(one['id']) or {}).get('tilt') or 0) < 12]
-    named = [with_wide(next(one for one in every if one['id'] == id)) for id in WORD]
-    others = []
-    for one in random.Random(24).sample(every, len(every)):
-        if one['id'] not in WORD and one['id'] not in trial and len(others) < 20 and how[one['id']]['measured'] < .9 * S.now(with_wide(one)): others.append(one)
-    others.sort(key=lambda one: how[one['id']]['measured'] / S.now(one))
-    old = lambda one: (trial[one['id']] if one['id'] in WORD else how[one['id']])['measured']
-    new = lambda one: shown(one, old(one))
-    for file in (folder / 'img').glob('*.webp'): file.unlink()
+# The page's 24, by kind, all measured well below today's size.
+ASKED = {'Coffins': ['q159-c7-11-2', 'q009-w10-1'],
+         'Dangers': ['q302-w10-1', 'q144-w10-1', 'q013-w10-1', 'q341-w12-1', 'q306-w12-1'],
+         'Food, drink and rest': ['q126-c3-8-2', 'q079-c4-8-2', 'q168-c5-8-2', 'q047-c8-9-1', 'q123-c3-9-2', 'q009-c8-9-1'],
+         'Loot boxes': ['q094-c2-7-1', 'q122-c3-4-2', 'q013-c2-4-1', 'q058-c2-3-1'],
+         'Prizes': ['q188-c1-3-1', 'q124-c2-3-2', 'q231-c3-7-2', 'q060-c7-11-1'],
+         'Animals': ['q239-c2-6-1', 'q123-w12-1', 'q161-c4-7-2']}
+
+
+def ask(folder):
+    """The designer says which look bad: the four they named as they stand now, then 24 at today's size, three quarters and half; a click chooses, the line at the bottom collects."""
+    how, sizes, folder = read(HERE / 'raw/how.json'), read(HERE / 'sizes.json'), Path(folder)
+    every = {one['id']: one for one in rows()}; take = lambda id: with_wide(every[id])
+    for file in (folder / 'img').glob('*.webp'):
+        if file.stem not in {'merc', *WORD, *CHESTS, *itertools.chain(*ASKED.values())}: file.unlink()
     (folder / 'img').mkdir(parents=True, exist_ok=True)
-    small = lambda picture, name: S.fit(picture, min(picture.height, 420)).save(folder / 'img' / f'{name}.webp', quality=84, method=6)
+    def small(picture, name):
+        if not (path := folder / 'img' / f'{name}.webp').exists(): S.fit(picture, min(picture.height, 560)).save(path, quality=84, method=4)
     small(S.MAN, 'merc')
-    man, gap = S.MAN.height / S.PER_CM, 14
-    wide = max(S.MAN.width / S.PER_CM + 3 * gap + S.now(one) * one['wide'] for one in named + others)
-    share = lambda cm: f'{cm / wide * 100:.2f}cqw'
-    scene = lambda one, cm, says: (f'<figure><div class="scene"><img src="img/merc.webp" alt="" style="height:{share(man)}"><img src="img/{one["id"]}.webp" alt="{S.html.escape(one["name"])}" style="height:{share(cm)}"></div>'
-                                   f'<figcaption>{says} <b>{cm / CM:.2f}</b></figcaption></figure>')
-    def card(one):
-        small(S.cut(one['id']), one['id'])
-        return f'<article><h2>{S.html.escape(one["name"])}</h2><div class="three">{scene(one, S.now(one), "Before")}{scene(one, old(one), "Measured")}{scene(one, new(one), "New")}</div></article>'
-    page = (HERE / 'page-three.html').read_text()
-    for name, value in (('named', '\n'.join(map(card, named))), ('others', '\n'.join(map(card, others))), ('high', share(max(max(S.now(one) for one in named + others), man) + 14)), ('gap', share(gap))): page = page.replace('{{' + name + '}}', value)
+    man, gap, width = S.MAN.height / S.PER_CM, 12, S.MAN.width / S.PER_CM
+    def room(list): return max(width + 3 * gap + cm * one['wide'] for one, cm in list)
+    def stand(one):
+        at, g = (sizes.get(one['id']) or {}).get('stand'), ground(one['id']) or {'x': .5, 'y': 1}
+        return g['x'], (at or g)['y'], at['skew'] if at else 0
+    def lowest(one, cm):  # how far its nearest end comes below the floor line
+        x, y, skew = stand(one); return (1 - y) * cm + abs(math.tan(math.radians(skew))) * max(x, 1 - x) * one['wide'] * cm * .6 + 8
+    def scene(one, cm, wide, high, under):
+        share = lambda length: f'{length / wide * 100:.2f}cqw'; x, y, skew = stand(one)
+        slant = f';transform:skewY({skew:.1f}deg);transform-origin:{x * 100:.0f}% {y * 100:.0f}%' if skew else ''
+        return (f'<span class="scene" style="height:{share(high)};--road:{share(under + 24)}"><img src="img/merc.webp" alt="" style="height:{share(man)};bottom:{share(under)};left:{share(gap)}">'
+                f'<img src="img/{one["id"]}.webp" alt="" style="height:{share(cm)};bottom:{share(under - (1 - y) * cm)};left:{share(width + 2 * gap)}{slant}"></span>')
+    name = lambda one: S.html.escape(one['name'])
+    first = [(take(id), shown(every[id], 0)) for id in ('q163-c5-11-1', 'q109-c2-7-1', 'q001-c1-4-1', 'q177-c8-11-1')]
+    wide, under = room(first), max(22, *(lowest(*pair) for pair in first)); high = max(man, *(cm for _, cm in first)) + under + 10; done = []
+    for one, cm in first:
+        small(S.cut(one['id']), one['id']); done.append(f'<figure>{scene(one, cm, wide, high, under)}<figcaption>{name(one)}</figcaption></figure>')
+    parts, number = [], 0
+    for kind, ids in ASKED.items():
+        parts.append(f'<h2>{kind}</h2>')
+        for id in ids:
+            one = take(id); number += 1; today = S.now(one); small(S.cut(id), id)
+            wide, under = max(room([(one, today)]), 330), max(22, lowest(one, today)); high = max(man, today) + under + 10
+            print(number, id, one['name'], today, how[id]['measured'], f'wide {wide:.0f} tilt {(ground(id) or {}).get("tilt")}')
+            buttons = ''.join(f'<button type="button" data-number="{number}" data-size="{size}" aria-pressed="false" aria-label="{number}, {name(one)}: {size}">{scene(one, today * part, wide, high, under)}<span class="says">{label}</span></button>'
+                              for size, part, label in (('as now', 1, 'As now'), ('three quarters', .75, 'Three quarters'), ('half', .5, 'Half')))
+            parts.append(f'<article><h3><b>{number}</b> {name(one)}</h3><div class="three">{buttons}</div></article>')
+    page = (HERE / 'page-ask.html').read_text()
+    for key, value in (('done', ''.join(done)), ('asked', '\n'.join(parts))): page = page.replace('{{' + key + '}}', value)
     (folder / 'index.html').write_text(page)
     files = [{'as': str(one.relative_to(folder)), 'path': str(one)} for one in [folder / 'index.html', *sorted((folder / 'img').iterdir())]]
     (HERE / 'raw/page-files.json').write_text(json.dumps(files)); print(len(files), 'files')
-    for one in named + others: print(f'{one["name"][:32]:32} {S.now(one) / CM:.2f} {old(one) / CM:.2f} {new(one) / CM:.2f}')
 
 
 def stands_of(out):
@@ -292,4 +317,4 @@ def show(many, folder):
 
 
 if __name__ == '__main__':
-    {'run': lambda: run(sys.argv[2]), 'write': lambda: print(len(write())), 'three': lambda: three(sys.argv[2]), 'show': lambda: show(int(sys.argv[2]), sys.argv[3])}[sys.argv[1]]()
+    {'run': lambda: run(sys.argv[2]), 'write': lambda: print(len(write())), 'ask': lambda: ask(sys.argv[2]), 'show': lambda: show(int(sys.argv[2]), sys.argv[3])}[sys.argv[1]]()
