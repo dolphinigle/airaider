@@ -17,6 +17,7 @@ internal sealed class JobsMoves(KitTools kit, JobsPage page, UnitTray tray, Play
     private Key<BuildingKind>? _goesTo;
 
     public Rect2 Free => page.FreeForWords;
+    public CardSide? ShowsCard => CardSide.Right;
 
     public PersonView? PersonAt(Vector2 at)
     {

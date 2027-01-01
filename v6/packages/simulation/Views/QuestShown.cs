@@ -23,7 +23,7 @@ public static class QuestShown
         if (talk.Quest != left.Quest.Id) talk = Talk.None;
         Place place = before.Def(left.Quest.Place);
         return new(left.Quest, before.CalledOf(left.Quest), before.NameOf(place.Key), place.Picture, place.Enemy, left.Squad.Select(walker => Goer(before, walker, before.Def(place.Enemy))).ToSeq(),
-            [.. talk.Lines.Where(line => line.When is SaidWhen.ToEnvoy or SaidWhen.Shout or SaidWhen.Leaving)],
+            [.. talk.Lines.Where(line => line.When is SaidWhen.ToEnvoy or SaidWhen.Shout)],
             new Stops(before, left, ended.Walk, place, talk, facts).All(),
             new(ended.Walk.End!.Value, ended.Gold, ended.Walk.Loot.Select(loot => LootView.Of(before, loot)).ToSeq(), Learned(before, after, left, facts).ToSeq(), talk.SaidAt(SaidWhen.Home)))
         {

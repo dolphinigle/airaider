@@ -37,4 +37,21 @@ public sealed class LandTests
         Assert.Equal(new Vector2(960 - 200, 700), place.Put(new(LandPlace.PageMiddle, 700), 1));
         Assert.Equal(new Vector2(960, 700), place.Put(new(LandPlace.PageMiddle, 700), 0));
     }
+
+    /// <summary>The fort went down the page, as it does when one looks up: what is far away goes less, as it does sideways (point 4360).</summary>
+    [Fact]
+    public void FarThingsGoUpAndDownLess()
+    {
+        LandPlace place = new(960, 700, 1, 1, 0, 700) { Sunk = 100 };
+        Assert.Equal(new[] { 800f, 750, 700 }, new[] { 1, .5f, 0 }.Select(share => place.Put(new(0, 700), share).Y));
+    }
+
+    /// <summary>Else the rows near the horizon would climb over each other.</summary>
+    [Fact]
+    public void BehindTheFortNothingGrowsPastTheNearestViewOfTheLand()
+    {
+        LandPlace near = new(960, 700, 1, 3, 0, 700), nearer = near with { Zoom = 9 };
+        Assert.Equal((3, 9), (near.ScaleOf(1), nearer.ScaleOf(1)));
+        Assert.Equal(near.ScaleOf(.5f), nearer.ScaleOf(.5f));
+    }
 }

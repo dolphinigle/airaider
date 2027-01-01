@@ -21,7 +21,7 @@ internal abstract partial class GateScene(PlayTools tools, IEnumerable<float> sq
     /// <summary>The land is laid out for a gate whose floor is where a page without a strip has it.</summary>
     private static Node2D Land(PlayTools tools)
     {
-        LandPicture land = new(tools.Kit.Pictures, tools.Kit.Tables, tools.Fort, middle: 0);
+        LandPicture land = new(tools.Kit.Pictures, tools.Kit.Tables, tools.Fort, gateAt: 0);
         land.LookThroughTheGate(tools.Fort.GateTier, new(BattleStage.Wide, BattleStage.High), tools.Sharpness);
         Node2D higher = new() { Position = new(0, BattleStage.Floor - Standing.FloorOfAPage) };
         higher.AddChild(land);

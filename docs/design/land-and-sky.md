@@ -44,6 +44,10 @@ What stands behind, under and over the fort in v6. **The pictures are finished: 
 
 1 moves with the fort, 0 stands still. **Only far things have parallax** (pt 3107): the front moves with the fort, so its road stays at the Gate. Going closer enlarges each layer by the same share, so the far land stays far and sharp.
 
+**As built in v6** (`Fort/LandPicture`, `GroundPicture`, `Mist`; 2 January 2027, points 4360, 4364, 4365): at rest and nearer the game lies within one unit of the mock. *Claude's:* past size 3, the mock's nearest, what is behind the fort grows no more (on one ground the rows at the horizon would climb over each other); the mock never looks up, so behind each layer lies a strip that goes on below its painted edge (`<season>-<layer>-under.webp`, made by `v6/tools/media/land_under.py`); the mist lies in the air and moves with its layer; the nearer a layer, the darker and cooler. The road ends at the Gate wherever that stands; the widest view is the mock's, for a larger fort as far as the land is painted. Each land's clear mist is in `lands.json`.
+
+**To be redesigned (4387), with these faults in mind:** the land is coarse when one goes near a building; the parallax; its colours are too like the fort's; a line cuts between the ground and the underground; two small dark wedges at the sides of the Mountains seen from high up. It touches no rule.
+
 **The land behind moves in one of two ways:**
 
 - **Layers** (pt 3248), for hills, woods and mountains: near .5, middle .3, far .12.

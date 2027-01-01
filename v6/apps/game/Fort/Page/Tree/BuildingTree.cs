@@ -5,7 +5,6 @@ using Misfits.Game.Fort.Page.Build;
 using Misfits.Game.Fort.Page.Held;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Pieces;
-using Misfits.Game.Screens;
 using Misfits.Views;
 
 namespace Misfits.Game.Fort.Page.Tree;
@@ -112,7 +111,7 @@ internal sealed partial class BuildingTree : Control
             else if (about.Sign.State == SignState.CanBuild) _builds(picked);
             else _playing.Inside(picked);
         }, _closes, isOnPaper: true);
-        _carving = new(_kit, new(BuiltBox.CarvingFor(picked.Name), (about.Sign.Tier ?? 1) - 1, 6), Strip, isMirrored: false);
+        _carving = new(_kit, new($"carvings/buildings/{picked}", (about.Sign.Tier ?? 1) - 1, 6), Strip, isMirrored: false);
         AddChild(_carving);
         AddChild(_panel);
         Place();

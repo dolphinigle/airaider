@@ -43,7 +43,7 @@ internal sealed partial class GroundPicture : Node2D
         {
             float share = one.IsOnASlope ? GroundRows.Slope : _rows.ShareOf(one.Foot);
             Vector2 corner = _place.Put(new Vector2(LandPlace.Left, LandPlace.Top) + one.At, share);
-            DrawTextureRectRegion(cutouts, new(corner, one.From.Size * _unit * _place.ScaleOf(share)), _cutouts.Piece(one.From));
+            DrawTextureRectRegion(cutouts, new(corner, one.From.Size * _unit * _place.ScaleOf(share)), _cutouts.Piece(one.From), LandPicture.LightOf(share));
         }
     }
 
@@ -59,6 +59,7 @@ internal sealed partial class GroundPicture : Node2D
     private void Ground(Texture2D ground)
     {
         List<Vector2> knots = [], places = [];
+        List<Color> lights = [];
         List<int> cells = [];
         for (int row = 0; row <= Rows; row++)
         {
@@ -67,11 +68,12 @@ internal sealed partial class GroundPicture : Node2D
             {
                 knots.Add(_place.Put(new(LandPlace.Left + side * LandPlace.Wide, LandPlace.Top + down * _high), share));
                 places.Add(new(side, down));
+                lights.Add(LandPicture.LightOf(share));
             }
             if (row == Rows) continue;
             int first = row * 2;
             cells.AddRange([first, first + 1, first + 2, first + 1, first + 3, first + 2]);
         }
-        RenderingServer.CanvasItemAddTriangleArray(GetCanvasItem(), cells.ToArray(), knots.ToArray(), [Colors.White], places.ToArray(), texture: ground.GetRid());
+        RenderingServer.CanvasItemAddTriangleArray(GetCanvasItem(), cells.ToArray(), knots.ToArray(), lights.ToArray(), places.ToArray(), texture: ground.GetRid());
     }
 }

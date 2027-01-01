@@ -24,6 +24,7 @@ internal abstract partial class InsideSheet : Control
         { Pens: not null } => new PrisonSheet(kit, goes),
         { Beds: not null } => new BedsSheet(kit),
         { Control: not null } => new ControlSheet(kit, playing),
+        { Holiday: not null } => new HolidaySheet(kit),
         { Classroom: not null } => new ClassroomSheet(kit, playing),
         { Lessons: not null } => new LessonsSheet(kit, playing),
         _ => new PlainSheet(kit, playing),

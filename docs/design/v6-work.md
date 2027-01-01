@@ -102,10 +102,10 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 | 4.3 | *Done.* **Relations I:** meetings, opinion, status, love, break-up, kin, moods, `MayPair` | 4.1 | v5's shares of friends and couples over many games, but for the rules that changed; no forbidden pair in any of them |
 | 4.4 | *Done.* **Relations II:** Love Interest, Propose, marriage; pregnancy to return; what stands still while a friend is retired, `CloseTo` | 4.5 | **the worked family of Relations.md part 10, week by week,** with the events made up by the test: also when a parent leaves, when the queue is long, saved and loaded at every stage; the three tests of "A friend retires"; **two of one sex and the setting `SetChildren`** (Relations part 10; `RollChild` in `Units/Making/Children.cs` throws the gender evenly so far: two men a son, two women a daughter) |
 | 4.5a | **Screens:** teaching with converting, the lesson buildings, Obedience Classroom | 4.4 | beside their pictures (`converting-guide/`) |
-| 4.5b | **Screens:** captive list in cards and rows, newest first; Prison, the Control buildings, the thralls' need buildings, Terror; a thrall's and a captive's page, recovering | after 4.5a | the same |
+| 4.5b *All but Terror and the page of a thrall and a captive: after 3.18* | **Screens:** captive list in cards and rows, newest first; Prison, the Control buildings, the thralls' need buildings, Terror; a thrall's and a captive's page, recovering | after 4.5a | the same |
 | 4.5c | **Screens:** who likes whom, the courting buttons | after 4.4 | the look of their neighbours |
 | 4.6 | *Done.* **Retirement:** retire, take back, rehire, cut contact, the written epilogue (its converter brings homes, jobs, titles and all 158,719 texts of the letters), the request to the AI | after 4.4: Relations keeps the pairs | **Dagg's whole life of Retirement.md part 10,** saved and loaded at each stage; the weeks before and after are the same for everybody else |
-| 4.7 | **Screen:** the Holiday Room | 4.5a | beside `holiday-guide/` |
+| 4.7 *Done.* | **Screen:** the Holiday Room | 4.5a | beside `holiday-guide/` |
 | S2 | Server: all texts (part 7, C) | | samples to the designer |
 
 ## 5. Step 5: quests
@@ -159,6 +159,7 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 | 7.3 | **Options** (orientations, men or women in the pictures, the AI's switches, the rooms' shading: C27, C48), saves, credits, the help of an error report | an error made on purpose is played again from its report |
 | 7.4 | **Drawing and voices** (S5: part 7, D, E, F): Character whole, AI credit | a look drawn, kept, thrown away, saved; a voice too |
 | 7.5 | **Weather, seasons, night, ships and birds (C21); decorations on the screen, Decorate and a decoration's popup (C41); animations (C12)** | beside their notes; no lag |
+| 7.5b | **The panorama redesigned (4387, low priority):** coarse when one goes near a building, parallax, contrast with the fort, the line between the ground and the underground. What stands now: [land-and-sky.md](land-and-sky.md), "As built in v6" | the designer's design | accepted by the designer |
 | 7.6 | **Balance after play:** what the designer finds when they play; the pass itself is 6.13 (4243) | [balance.md](balance.md)'s own proofs |
 | 7.7 | **All content in:** what was still growing (converters run once more), every finished picture in its pack (C28), last words of the screens; `docs/v6-add-content.md` read once whole by somebody new | the check is green, no yellow without a reason |
 | 7.8 | **Older saves open; packs as Steam wants them** | a save of an older build; one changed picture sends under 5 MB |

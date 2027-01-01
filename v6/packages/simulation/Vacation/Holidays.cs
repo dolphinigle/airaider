@@ -38,6 +38,12 @@ public static class Holidays
     /// <summary>For how many weeks. Whoever became idle in this one: none yet.</summary>
     public static int IdleWeeks(this Reading reading, Id<Unit> unit) => reading.Week() - IdleSince(reading, unit);
 
+    /// <summary>For how many weeks somebody has been on vacation. Whoever went in this one: none yet.</summary>
+    public static int VacationWeeks(this Reading reading, Id<Unit> unit) => reading.Week() - (reading.Row(VacationState.Stays.Table, unit)?.Since ?? reading.Week());
+
+    /// <summary>Whether thralls may go as well.</summary>
+    public static bool TakesThralls(this Reading reading) => reading.Able<TakesThrallsOnVacation>().Count > 0;
+
     public static int VacationPlaces(this Reading reading) =>
         reading.Able<GivesVacation>().Sum(room => room.Ability.ByTier[Math.Min(room.Building.Tier, room.Ability.ByTier.Count) - 1]);
 
@@ -100,7 +106,7 @@ public static class Holidays
     {
         int places = reading.VacationPlaces();
         if (places == 0) return [];
-        bool takesThralls = reading.Able<TakesThrallsOnVacation>().Count > 0;
+        bool takesThralls = reading.TakesThralls();
         int[] free = [.. Enumerable.Repeat(Halves, places)];
         List<Guest> guests = [];
         foreach ((Id<Unit> unit, Stay stay) in reading.Of(VacationState.Stays.Table))
@@ -126,7 +132,7 @@ public static class Holidays
     {
         if (!reading.IsIdle(give.Unit)) return Refusal.Because("vacation/not-idle", ("who", new Somebody(give.Unit)));
         if (give.Place < 1 || give.Place > reading.VacationPlaces()) return Refusal.Because("vacation/no-such-place");
-        if (reading.Unit(give.Unit).Standing == Standing.Thrall && reading.Able<TakesThrallsOnVacation>().Count == 0) return Refusal.Because("vacation/no-thralls");
+        if (reading.Unit(give.Unit).Standing == Standing.Thrall && !reading.TakesThralls()) return Refusal.Because("vacation/no-thralls");
         Guest[] there = [.. reading.OnVacation().Where(guest => guest.Place == give.Place)];
         if (there.Any(guest => guest.Unit == give.Unit)) return Refusal.Because("vacation/is-there-already", ("who", new Somebody(give.Unit)));
         if (give.InPlaceOf is { } other && !there.Any(guest => guest.Unit == other)) return Refusal.Because("vacation/not-their-place", ("who", new Somebody(other)));

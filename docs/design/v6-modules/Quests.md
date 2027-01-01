@@ -39,7 +39,7 @@ A **room** has its room of the place and one of: a **fight** (its foes, HP facto
 
 **Part `Reach`:** yes once 5 manpower were in use; then easy quests take two for good (rule 4).
 
-**Part `Talk`:** all that is said on the last quest, in the order in which it is heard: when (to the envoy, the shout, as they leave, before or after which room, at home), who, about whom, the moment, which of their lines, and the AI's own words if they came; what the AI calls the foes of each room. It stands until the next squad could leave. (rules 34, 34a)
+**Part `Talk`:** all that is said on the last quest, in the order in which it is heard: when (to the envoy, the shout as they leave, before or after which room, at home), who, about whom, the moment, which of their lines, and the AI's own words if they came; what the AI calls the foes of each room. It stands until the next squad could leave. (rules 34, 34a)
 
 **Part `Orders`:** next week's mix of difficulties; the kinds of loot targeted, any number; the one kind not wanted. They stand until changed.
 
@@ -64,7 +64,7 @@ A **room** has its room of the place and one of: a **fight** (its foes, HP facto
 
 The names are those of the code: `Seat` is Work's. *(Claude's)*
 
-- **There is no "go".** The green button "Send" (3324) only plays the leaving; that it was watched is kept on the session's `Desk`. End Week sends the squad if it is full and has at least one Merc (2200); else the week passes without a quest. ([Week.md](Week.md))
+- **There is no "go".** The green button "Send" (3324) changes nothing in the rules: it is when the squad's one shout is heard, in the fort (4348; no scene at the gate). The week's forecast throws the same dice, so the line is known then *(Claude's)*. End Week sends the squad if it is full and has at least one Merc (2200); else the week passes without a quest. ([Week.md](Week.md))
 - Thralls may go, with no penalty (1247, 1374).
 - Another quest picked: the squad stays, cut to the new size; items stay on their people.
 - **The squad never turns back** and nobody decides anything on the way. (D-0730)
@@ -269,13 +269,13 @@ Checks lie between fights, spread out, never after the boss. The treasure is las
 
    | When | Who | What |
    |---|---|---|
-   | **As they leave** | one of the squad by dice shouts, a line for the kind of land they go to (4333); then one of the squad, by dice as in v5, says what is special, and another answers | group `out`, one of all that is true, by dice; a plain job only if nothing is *(by dice and not always the first: Claude's, or a company that takes hard quests would hear the same every week)* |
+   | **As they leave** | one of the squad, by dice, says one line, and nobody answers (4339). It is heard in the fort as the player sends them, not in a scene (4348) | group `out`: by dice the general shout or one of all that is true; a plain job only if nothing is *(by dice and not always the first: Claude's, or a company that takes hard quests would hear the same every week)*. The place's own line, the land's, and three for each quest mod and odd quest join this draw as they are written (v6-todo C62) |
    | **Before a room:** each with a check, the last one, and each of the others half the time | at a fight the front one; at a check whoever does it | `boss` or `foes`, by the enemy; before the first room, if it is a fight, as often `lands`, by the kind of place *(Claude's: those lines are about getting there)*; at a check `curio` |
    | **After a room:** the same ones, and each where somebody fell or a one-off item was used up | one or two: the one it is about, or a mate who names them | group `after`, the first that are true: to the first who fell; the boss felled; the fight's great moment; a one-off item that helped; very close; who did most (nobody fell, or it was half of all); I got hurt; another item that helped; then one of nobody hurt, long, quick, a plain win. Lost: I got hurt, we ran |
    | **At home** | each of the squad one line | group `home`, one of all that is true, by dice: no two on the same thing, one at most on the pay, nobody praises their own fighting |
 
    - **What is special as they leave:** the fort attacked, a hard or nightmare quest, Blood Moon, Dread Fog or a land in danger, foes with mods; an odd quest that asks for their skill or people, or for others; no fighter, a packed item, standing in the wrong place, good or bad against these foes. **The danger:** the quest is walked without luck, as for the chance (rule 41): somebody falls even against softer foes: *surely*; as it is: *likely*; only against harder ones: *could get rough*.
-   - **Own people, their enemies, a side in a conflict:** Factions knows that. It hears `SquadLeft` and calls `HasSomethingToSay(unit, moment)`: that one speaks then instead, and another answers.
+   - **Own people, their enemies, a side in a conflict:** Factions knows that. It hears `SquadLeft` and calls `HasSomethingToSay(unit, moment)`: that one speaks then instead.
    - **The great moment** (`FightSummary.Great`), one a won fight, by weight: several felled with one blow 6, blocked for another 6, stands with under 5% 6, healed another who was about to fall 5, the last one felled with the last strength 4, a perfect blow that fells 3, three or more felled 3, a perfect blow 2, all struck 2, worn down by poison 2, a perfect blow taken 2, a huge blow taken 1.
    - **After a check** the archetypes have no lines yet; they come with those of the curios ([v6-todo.md](../../v6-todo.md) B17). Until then only a wound and a rope or map that helped are spoken of, and the AI isn't asked for more either *(Claude's)*.
    - **Nobody says the same line twice** on one quest, nor does another with the same archetype. **Stepping up to a curio** (2787) has two moments, one for a person and one for everything else, animals too, by the curio's `is`; 8 and 12 lines a voice. Whoever tries a second one speaks again.

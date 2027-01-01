@@ -118,6 +118,7 @@ internal sealed partial class KitTrial
         Must(page.View.Tiles.Tiles[0].Brush == other, "the good in hand is painted on a tile", page.View.Tiles.Tiles[0].Brush);
         await Key(Godot.Key.Escape);
         Must(tiles.Brush is null && !open.IsGroundOnTop, "Escape puts the good back");
+        await Vacation(page);
         page.Open(InsidePage.Part.Upgrades);
         await Settle();
         page.GoTo(page.View.Next);
@@ -129,6 +130,27 @@ internal sealed partial class KitTrial
         await Roster(game);
 
         int Working() => page.View!.Seats.Count(seat => seat.Who is not null);
+    }
+
+    /// <summary>In the Holiday Room somebody idle is dragged onto a guest, and a press picks the guest up again and another puts them back: each time the two swap.</summary>
+    private async Task Vacation(InsidePage page)
+    {
+        page.GoTo(new("holiday-room"));
+        await Settle(40);
+        HolidaySheet sheet = (HolidaySheet)page.Sheet!;
+        Id<Unit> waits = page.View!.Holiday!.Idle[0].Who.Unit, rests = page.View.Holiday.Places[0].Guests[0].Who.Unit;
+        await Drag(Middle(page.Idlers.CardOf(waits)!), Middle(sheet.CardOf(rests)!));
+        Must(page.Hand.Says is { Does: not null } && page.Idlers.Held?.Unit == waits, "a guest's card says that it can be had", page.Hand.Says);
+        await Hold(Middle(sheet.CardOf(rests)!), false);
+        await Settle(90);
+        Must((Guest(), sheet.CardOf(waits) is not null, page.Idlers.CardOf(rests) is not null) == (waits, true, true), "whoever was idle is on vacation, and the other is idle", Guest());
+        await Click(Middle(sheet.CardOf(waits)!));
+        await Settle();
+        await Click(Middle(page.Idlers.CardOf(rests)!));
+        await Settle(90);
+        Must(Guest() == rests && page.Hand.Holds is null, "picked up by a press and put onto somebody idle they swap back", Guest());
+
+        Id<Unit> Guest() => page.View!.Holiday!.Places[0].Guests[0].Who.Unit;
     }
 
     /// <summary>Everybody of the company is in the Roster; whoever is pressed stands large beside it, and the way it was left is kept.</summary>

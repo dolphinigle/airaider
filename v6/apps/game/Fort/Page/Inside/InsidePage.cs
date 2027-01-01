@@ -30,6 +30,8 @@ internal sealed partial class InsidePage : Control, IOpenPage
     private readonly TopBar _bar;
     private readonly RoomStage _stage;
     private readonly Crew _crew;
+    private readonly IdleStrip _idle;
+    private readonly Hand _hand;
     private readonly PictureBox _above, _below;
     private readonly SignButton _close;
     private readonly Control _name = new() { MouseFilter = MouseFilterEnum.Ignore };
@@ -56,6 +58,8 @@ internal sealed partial class InsidePage : Control, IOpenPage
         _bar = new(kit, goes);
         _stage = new(kit);
         _crew = new(kit, Ask, Do);
+        _idle = new(kit) { Visible = false };
+        _hand = new(kit, new HolidayMoves(this, _idle, () => _sheet as HolidaySheet, playing));
         _above = Print();
         _below = Print();
         _close = new(kit, "cross", Line.Of("kit/close"), closes);
@@ -65,10 +69,12 @@ internal sealed partial class InsidePage : Control, IOpenPage
 
     internal InsideView? View => _view;
     internal InsideSheet? Sheet => _sheet;
+    internal Hand Hand => _hand;
+    internal IdleStrip Idlers => _idle;
 
     public override void _Ready()
     {
-        foreach (Control part in new Control[] { _stage, _crew, _above, _below, _name, _close, _bar }) AddChild(part);
+        foreach (Control part in new Control[] { _stage, _crew, _idle, _above, _below, _name, _close, _bar, _hand }) AddChild(part);
         Resized += Place;
         Place();
     }
@@ -121,8 +127,9 @@ internal sealed partial class InsidePage : Control, IOpenPage
         InsideView view = _view = game.InsideView(_building, _fort!, _coming);
         if (_asked is { } asked && !view.Seats.Contains(asked)) Choose(null);
         _kit.Turns.Forget(this);
-        _kit.Turns.Take(this, () => _stage.Show(view.Room, _fort!.Fort.Season));
-        _kit.Turns.Take(this, () => _crew.Show(view));
+        _kit.Turns.Take(this, () => _stage.Show(view.Room, _fort!.Fort.Season, isClose: view.Holiday is not null));
+        (_crew.Visible, _idle.Visible) = (view.Holiday is null, view.Holiday is not null);
+        _kit.Turns.Take(this, () => { if (view.Holiday is { } holiday) _idle.Show(holiday); else _crew.Show(view); });
         if (_framed != (view.Building, view.Tier)) _kit.Turns.Take(this, () => LayFrame(view, game));
         _kit.Turns.Take(this, () => LaySheet(view));
     }
@@ -132,7 +139,7 @@ internal sealed partial class InsidePage : Control, IOpenPage
     {
         foreach (Node? old in new Node?[] { _carving, _before, _next }) old?.QueueFree();
         foreach (Node old in _name.GetChildren()) old.QueueFree();
-        AddChild(_carving = new(_kit, new(BuiltBox.CarvingFor(view.Building.Name), view.Tier - 1, TierColumns), Strip, isMirrored: false));
+        AddChild(_carving = new(_kit, new($"carvings/buildings/{view.Building}", view.Tier - 1, TierColumns), Strip, isMirrored: false));
         AddChild(_before = new(_kit, "arrow", Line.Of("fort-page/inside/before", ("building", game.BuildingName(view.Before))), () => GoTo(view.Before)));
         AddChild(_next = new(_kit, "arrow", Line.Of("fort-page/inside/next", ("building", game.BuildingName(view.Next))), () => GoTo(view.Next)) { IsMirrored = true });
         NamePlate plate = new(_kit, view.Name, view.Tier);
@@ -168,6 +175,8 @@ internal sealed partial class InsidePage : Control, IOpenPage
             _sheet = _part switch { Part.Upgrades => new UpgradesSheet(_kit, _open, _playing), Part.Beds => new BedsSheet(_kit), _ => InsideSheet.For(view, _kit, _playing, _goes) };
             AddChild(_sheet);
         }
+        // Whoever is in hand hangs over everything.
+        MoveChild(_hand, -1);
         Place();
         _kit.Turns.Take(this, () => _sheet!.Show(view));
     }
@@ -182,6 +191,7 @@ internal sealed partial class InsidePage : Control, IOpenPage
         (_, { Lessons: not null }) => Signs.Is + "teaching",
         (_, { Classroom: not null }) => Signs.Numbers + "captives-held",
         (_, { Control: not null }) => Signs.Numbers + "control",
+        (_, { Holiday: not null }) => Signs.Is + "on-vacation",
         _ => "buildings/" + view.Building,
     };
 
@@ -189,7 +199,7 @@ internal sealed partial class InsidePage : Control, IOpenPage
     {
         Part.Upgrades => new(Line.Of("fort-page/inside/upgrades"), view.Upgrades.CanBuy > 0 ? view.Upgrades.CanBuy : null),
         Part.Beds => new(Line.Of("fort-page/inside/beds")),
-        _ => new(view switch { { Tiles: not null } => Line.Of("fort-page/inside/tiles"), { Lessons: not null } => Line.Of("fort-page/inside/lessons"), { Classroom: not null } => Line.Of("fort-page/inside/captives"), { Pens: not null } => Line.Of("fort-page/inside/cells"), { Control: not null } => Line.Of("fort-page/inside/control"), _ => Line.Of("fort-page/inside/room") }),
+        _ => new(view switch { { Tiles: not null } => Line.Of("fort-page/inside/tiles"), { Lessons: not null } => Line.Of("fort-page/inside/lessons"), { Classroom: not null } => Line.Of("fort-page/inside/captives"), { Pens: not null } => Line.Of("fort-page/inside/cells"), { Control: not null } => Line.Of("fort-page/inside/control"), { Holiday: not null } => Line.Of("fort-page/inside/on-vacation"), _ => Line.Of("fort-page/inside/room") }),
     };
 
     private HBoxContainer Auto(AutoView auto)
@@ -224,6 +234,7 @@ internal sealed partial class InsidePage : Control, IOpenPage
         Lie(_bar, new(0, 0, Size.X, TopBar.High));
         Lie(_stage, new(0, TopBar.High, left, room));
         Lie(_crew, new(0, TopBar.High + room, left, Crew.High));
+        Lie(_idle, new(0, TopBar.High + room, left, Crew.High));
         Lie(_name, new(16, TopBar.High + 14, left - 32, 64));
         Lie(_carving, new(left, TopBar.High, Strip, high));
         Lie(_above, new(left + Strip, TopBar.High, Size.X - left - Strip, high * .45f));
