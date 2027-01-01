@@ -22,6 +22,17 @@ Folder 5 helps folder 1 build v6. Its session is called "V6 coordinator": find i
   Foot: the bio, grey, y 855 to 947, at most 930 wide; the archetype at the bottom right.
 - **The buttons** come from the offers: `Retire` or `Dismiss` in one place, `LetGo`, `Stay`; each says why not (`Refusal`).
 
+**State, 1 January 23:55:** written and being compiled: `Views/PersonPage.cs` with its tests, `People/OwnPaper.cs`, `People/PersonPopup.cs`, `OpenGame.OpenPerson`, `Gallery/PersonTrial.cs` (views `person`, `person-thrall`, `person-captive`, `person-hurt`, `person-full`). Next: pictures, a look by Haiku, the app's trial, push; then one line to folder 1, who wires the right-click. Not in it yet: changing the epithet, the small figure with its bubble, Love Interest, a captive's conversion.
+
+## Job 0b, after it: a building's page (from folder 1, points of D-1103 after playing 0.6.3)
+
+**Pull folder 1's next push first** (Holiday Room; it changes `InsidePage`, `InsideSheet`, `RoomStage`, `IdleStrip`). 4358, the card of whoever is held, is folder 1's (`HeldCard`).
+- **4378:** the tabs flat, as in E-0675 `mock/play/farm.html` (`Kit/Pieces/Tabs.cs`, so every page with tabs changes). The workers' frieze comes from folder 4 later.
+- **4379:** "Empty a tile" goes; Auto and its toggles are seen only once the upgrade is bought.
+- **4380:** "one more worker" leaves the Upgrades sheet and the tab's count; it is bought at the free place beside the workers.
+- **4382:** every tier's row begins with the building's picture of that tier. **4383:** until folder 4's mock is accepted, a plain question before an upgrade is bought.
+- **4367:** "Who works here?" with the job's skill, "level of cap" and stars, in v5's order: level, then stars, then work (`WorkerCard`, `Chooser`).
+
 ## Job 1: the drawn pieces (points 4337, 4340)
 
 Folder 4 drew all of [PIECES.md](PIECES.md) (E-0790). They are in the Kit and on the fort's pages on the **branch `code/pieces`** (worktree `/mnt/work/airaider/airaider-data/folder-5-pieces`, only v6/apps/game), **never compiled or looked at.** New: `Kit/Framed.cs` (plate, card, stitched edge, discs). Merge folder 1's push first (ListRow and TeacherRow have the StyleBoxFlat now; SmallDisc and DoneSeal should use the disc and the tick), compile, pictures by `tools/kit.sh`, a look by Haiku, the lag test, push, remove worktree and branch.
