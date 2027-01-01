@@ -8597,3 +8597,5 @@ Next: the remaining concept art (concept-art.md section 7).
 4325. **Pilot pictures of the 34 new RPG events, and a third round of ideas** (1 January 2027, the designer, to folder 2, after the page with the 34). Verbatim: "pilot some images pls. also can you do more ideas in a subagent? smae procedure, reasearch etc".
 
 4326. **RPG pilot: the armour falls off in the middle of a battle with bandits, and the women who play maids are not muscular** (1 January 2027, the designer, to folder 2). Verbatim: "down to his underpants is wrong vibe, it should be mid battle against bandits not... that", "the girl variant of maid should NOT use muscular". All four versions share one trigger, so the maids come from a stubborn merc now; the first event needs a quest against bandits.
+
+4327. **The third round of RPG ideas is 100, and the truth potion pictures had three arms** (1 January 2027, the designer, to folder 2). Verbatim: "just make it 100 ideas", "truth potion at supper fix three arms". The ideas: E-0553 `table/rpg/ideas3.txt`, where each was looked for in our list: `tropes3.md`.
