@@ -56,7 +56,7 @@ internal sealed partial class PersonPopup : Control
         _life.Text = _words.StoryOf(game, _who)?.Says ?? "";
         _character.Text = _kit.Book.Say(page.Character);
         foreach (Node old in _deeds.GetChildren()) old.QueueFree();
-        foreach (PersonDeed deed in page.Deeds) _deeds.AddChild(ButtonFor(deed));
+        foreach (PersonDeed deed in page.Deeds) _deeds.AddChild(DeedButtons.Of(_kit, deed, page.Who, () => { if (_playing.Does(deed.Does)) Again(); }, ButtonSize.Small));
     }
 
     public override void _UnhandledKeyInput(InputEvent happened)
@@ -73,18 +73,6 @@ internal sealed partial class PersonPopup : Control
         _who = who;
         _kit.Sound("page");
         Again();
-    }
-
-    private WordButton ButtonFor(PersonDeed deed)
-    {
-        (Line says, string sign, Deed look) = deed.Kind switch
-        {
-            DeedKind.Retires => (Line.Of("people/retire"), "buttons/let-go", Deed.Plain),
-            DeedKind.Leaves => (Line.Of("people/dismiss"), "buttons/dismiss", Deed.Plain),
-            DeedKind.GoesFree => (Line.Of("people/let-go"), "buttons/let-go", Deed.Plain),
-            _ => (Line.Of("people/stay"), "buttons/let-go", Deed.Main),
-        };
-        return new(_kit, says, () => { if (_playing.Does(deed.Does)) Again(); }, look, ButtonSize.Small, sign) { WhyNot = deed.WhyNot is { } why ? [why] : [] };
     }
 
     /// <summary>Everybody's face in one row, whoever is shown in the middle of it as far as it goes.</summary>

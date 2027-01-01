@@ -58,7 +58,7 @@ public static class FortuneShown
     }
 
     // Who gives something for a side quest or a step of the Prestige ladder says so themselves; what is left comes from an event.
-    private static SourceView From(Source from) => from switch
+    internal static SourceView From(Source from) => from switch
     {
         { Building: { } building } => new(SourceKind.Building, building.Name, from.Says),
         { Giver: { } giver } => new(SourceKind.Faction, giver, from.Says),

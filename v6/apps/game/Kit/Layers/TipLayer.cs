@@ -16,7 +16,8 @@ public sealed partial class TipLayer : CanvasLayer
     {
         Clear();
         _of = of;
-        _sheet = new(SheetKind.Tip) { MouseFilter = Control.MouseFilterEnum.Ignore };
+        // Nothing on it either: in a corner of the screen it lies over the pointer, and the press is for what is under it.
+        _sheet = new(SheetKind.Tip) { MouseFilter = Control.MouseFilterEnum.Ignore, MouseBehaviorRecursive = Control.MouseBehaviorRecursiveEnum.Disabled };
         _sheet.Inside.AddThemeConstantOverride("separation", 4);
         _sheet.Inside.AddChild(Short(kit.Book.Say(tip.Name), Weight.Bold));
         if (tip.Says is { } says) _sheet.Inside.AddChild(Short(kit.Book.Say(says), Weight.Plain));
