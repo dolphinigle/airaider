@@ -11,10 +11,11 @@ N = lambda n, say, f, most=3.5, **k: add('ambience', n, say, f, most, **k)
 # ---- the first twenty
 S('heavy swing', 'a heavy weapon swung through the air, deep whoosh', ['v6-swing-axe-1', 'v6-swing-blunt-1', 'SWSH_Swing 3 Large', 'broom long stick slow', 'Woodstick Swish'], .8)
 S('light swing', 'a quick light whoosh of a thin blade', ['v6-swing-knife-1', 'v6-swing-blade-1', 'whoosh_weapon_knife_swing', 'NormalSwings'], .5)
-S('thrust', 'a short fast whoosh', ['v6-swing-spear-1', 'whoosh_weapon_knife_swing', 'Woodstick Swish'], .4)
+S('thrust', 'a quick thin whoosh of a sword', ['whoosh_weapon_knife_swing', 'Melee_Sword_Swing', 'NormalSwings', 'Sword Swing'], .35, band=(200, None))
 S('rush', 'a big fast whoosh of a body rushing past', ['Whoosh_Cloth_Leather_Fight', 'Power Whoosh Large', 'v6-swing-slam-1'], .9, least=.3)
 B('smash', 'a hard heavy blunt impact', ['v6-land-blunt-1', 'v6-land-slam-1', 'impactPunch_heavy', 'Deep Punch'], .6)
-B('stab', 'a knife stabs into flesh', ['v6-land-spear-1', 'v6-land-knife-1', 'Stab_Punch_Hit', 'stab dagger in bodyparts'], .45)
+# Made anew on 1 January 2027: the designer heard it with a fencer, "bad and have to be replaced" (D-1103 point 4289); one of the old takes was all hiss.
+B('stab', 'a sword stabs into a body', ['Melee_Sword_Attack', 'large metal blade wet stab slash and remove from flesh - hard', 'Sword Slash Impact V2'], .4, band=(90, 7500))
 B('cut', 'a sword slashes and cuts flesh', ['v6-land-blade-1', 'Melee_Deep_Wound', 'knifeSlice'], .5)
 B('punch', 'a fist punches a body', ['v6-land-fists-1', 'punch_general_body_impact', 'impactPunch_medium'], .4)
 M('metal', 'a hard hit on solid metal, a clang', ['Metal_Plate_Hit', 'metal_hit_004', 'v6-body-metal-1', 'impactMetal_heavy', 'Weapon_Impact_Parry', 'SWORD Hit Metal', 'Hit_Impact_Metal'], .8)
