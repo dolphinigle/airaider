@@ -2,6 +2,7 @@ using Misfits.Captives;
 using Misfits.Core;
 using Misfits.Fort;
 using Misfits.Items;
+using Misfits.Needs;
 using Misfits.Relics;
 using Misfits.Training;
 using Misfits.Units;
@@ -23,10 +24,23 @@ namespace Misfits.Views;
 /// <param name="Relics">Only of the Reliquary.</param>
 /// <param name="Lessons">None: nobody learns here.</param>
 /// <param name="Classroom">None: nobody is taught to obey here.</param>
-public sealed record InsideView(Key<BuildingKind> Building, Line Name, Line About, int Tier, Key<BuildingKind> Before, Key<BuildingKind> Next, RoomView Room, Seq<SeatView> Seats, Seq<UpgradeView> ForSale, WorkSumView? Sum, UpgradesView Upgrades, TogglesOfView? Toggles, Seq<GoodView> ToggleGoods, TilesView? Tiles, NeedPageView? Need, BedsView? Beds, StoresView? Stores, ReliquaryView? Relics, LessonsView? Lessons, ClassroomView? Classroom);
+public sealed record InsideView(Key<BuildingKind> Building, Line Name, Line About, int Tier, Key<BuildingKind> Before, Key<BuildingKind> Next, RoomView Room, Seq<SeatView> Seats, Seq<UpgradeView> ForSale, WorkSumView? Sum, UpgradesView Upgrades, TogglesOfView? Toggles, Seq<GoodView> ToggleGoods, TilesView? Tiles, NeedPageView? Need, BedsView? Beds, StoresView? Stores, ReliquaryView? Relics, LessonsView? Lessons, ClassroomView? Classroom)
+{
+    /// <summary>None: it does nothing to keep thralls in line.</summary>
+    public ControlView? Control { get; init; }
+    /// <summary>The captives held here. None: it has no pens.</summary>
+    public CaptivesView? Pens { get; init; }
+}
 
 /// <param name="Without">Of those who should have one.</param>
-public sealed record BedsView(Standing Whose, int Beds, Seq<PersonView> Who, Seq<PersonView> Without);
+public sealed record BedsView(Standing Whose, int Beds, Seq<LodgerView> Who, Seq<LodgerView> Without);
+
+/// <summary>Somebody in their own room or cell.</summary>
+/// <param name="Needs">The Morale or Terror at which they could work at one level more than they have.</param>
+public sealed record LodgerView(PersonView Who, Amount Needs)
+{
+    public bool CouldRise => Who.Spirits >= Needs;
+}
 
 /// <param name="Faster">How much faster than in a bare building lessons go.</param>
 public sealed record LessonsView(Seq<LessonView?> Places, Share Faster);
@@ -44,7 +58,11 @@ public static class InsideShown
             page.Jobs.FirstOrDefault(plate => plate.Building == building)?.Seats ?? [], upgrades.SeatsForSale(), reading.Def(building).Jobs.Any(job => job.IsWork) ? reading.WorkSum(building) : null, upgrades, toggles,
             toggles is null ? [] : page.Toggles.Goods.Where(good => toggles.Toggles.Any(toggle => toggle.Good.Key == good.Good)).ToSeq(), reading.TilesView(building, upgrades, coming),
             reading.NeedPage(building, upgrades), Beds(reading, building), Has<OpensInventory>() ? reading.StoresView() : null, Has<OpensRelics>() ? reading.ReliquaryView() : null,
-            Has<Teaches>() ? new(reading.TeachingView().Schools.First(school => school.Building == building).Places, reading.EffectivenessOf(building).Total - Share.All) : null, Has<TrainsCaptives>() ? reading.ClassroomView() : null);
+            Has<Teaches>() ? new(reading.TeachingView().Schools.First(school => school.Building == building).Places, reading.EffectivenessOf(building).Total - Share.All) : null, Has<TrainsCaptives>() ? reading.ClassroomView() : null)
+        {
+            Control = Has<GivesControl>() ? reading.ControlView(building) : null,
+            Pens = Has<HoldsCaptives>() ? reading.CaptivesView() : null,
+        };
 
         bool Has<T>() where T : Ability => reading.Def(building).Can.OfType<T>().Any();
     }
@@ -53,6 +71,8 @@ public static class InsideShown
     {
         if (reading.Def(building).Can.OfType<Houses>().FirstOrDefault() is not { Whom: var whose }) return null;
         Seq<Id<Unit>> without = reading.WithoutBed(whose);
-        return new(whose, reading.Beds(whose), (whose == Standing.Merc ? reading.Mercs() : reading.Thralls()).Where(unit => !without.Contains(unit)).Select(reading.PersonView).ToSeq(), without.Select(reading.PersonView).ToSeq());
+        return new(whose, reading.Beds(whose), (whose == Standing.Merc ? reading.Mercs() : reading.Thralls()).Where(unit => !without.Contains(unit)).Select(Lodger).ToSeq(), without.Select(Lodger).ToSeq());
+
+        LodgerView Lodger(Id<Unit> unit) => new(reading.PersonView(unit), reading.NeededFor(whose, reading.LevelOf(unit) + 1));
     }
 }

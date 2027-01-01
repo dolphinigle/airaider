@@ -42,6 +42,9 @@
     { "set": "envoys", "group": "paper", "from": [
       { "folder": "assets/envoys", "files": "([^/]+)\\.webp", "key": "envoys/$1" }
     ] },
+    { "set": "lodgings", "group": "fort", "from": [
+      { "folder": "assets/lodgings", "files": "((?:room|cell)/.+)\\.webp", "key": "lodgings/$1" }
+    ] },
     { "set": "covers", "group": "paper", "from": [
       { "folder": "assets/covers", "files": "((?:cut|open)/.+)\\.webp", "key": "covers/$1" }
     ] },

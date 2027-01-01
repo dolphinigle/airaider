@@ -1,9 +1,12 @@
+using Misfits.Captives;
 using Misfits.Core;
 using Misfits.Fort;
+using Misfits.Needs;
 using Misfits.Stock;
 using Misfits.TestCompany;
 using Misfits.Testing;
 using Misfits.Units;
+using Misfits.Work;
 using Xunit;
 using static Misfits.TestCompany.Company;
 
@@ -83,6 +86,46 @@ public sealed class NeedPageTests
         BedsView beds = Inside(game, Dormitory).Beds!;
         Assert.Equal(game.Now.Mercs().Count, beds.Who.Count + beds.Without.Count);
         Assert.Equal(game.Now.Beds(Standing.Merc), beds.Beds);
+    }
+
+    [Fact]
+    public void WhoHasEnoughMoraleForOneLevelMoreIsMarked()
+    {
+        TestGame game = New();
+        Id<Unit> ann = game.JoinsPlain(Standing.Merc, "melee", 4);
+        LodgerView Ann() => Inside(game, Dormitory).Beds!.Who.Single(one => one.Who.Unit == ann);
+        Assert.Equal(game.Now.NeededFor(Standing.Merc, 5), Ann().Needs);
+        Assert.Equal(Ann().Who.Spirits >= Ann().Needs, Ann().CouldRise);
+    }
+
+    [Fact]
+    public void ThePrisonHasCellsForThrallsAndPensForCaptives()
+    {
+        TestGame game = New(Prison);
+        Id<Unit> dag = game.JoinsPlain(Standing.Thrall, "melee", 3), captive = game.Joins(Standing.Captive);
+        InsideView prison = Inside(game, Prison);
+        Assert.Equal((Standing.Thrall, dag), (prison.Beds!.Whose, Assert.Single(prison.Beds.Who).Who.Unit));
+        Assert.Equal((captive, game.Now.AllPens()), (Assert.Single(prison.Pens!.Captives).Who.Unit, prison.Pens.Pens));
+        Assert.Null(Inside(game, Dormitory).Pens);
+    }
+
+    [Fact]
+    public void ControlIsTheSumOfItsPartsAndEachThrallHasAShareOfTheDefiance()
+    {
+        Key<BuildingKind> tower = new("watchtower");
+        TestGame game = New(Prison, Torture, tower);
+        Id<Unit> tor = game.JoinsPlain(Standing.Merc, "intimidation", 6), eye = game.JoinsPlain(Standing.Merc, "ranged", 4), dag = game.JoinsPlain(Standing.Thrall, "melee", 3), eve = game.JoinsPlain(Standing.Thrall, "melee", 5);
+        game.Must(new GiveJob(tor, Torturer));
+        game.Must(new GiveJob(eye, new(tower, "overseer")));
+        ControlView control = Inside(game, Torture).Control!;
+        Assert.Equal((game.Now.Control(), game.Now.Defiance()), (control.Control, control.Defiance));
+        Assert.Equal(control.Control, control.Parts.Aggregate(Amount.Zero, (sum, part) => sum + part.Gives));
+        Assert.NotNull(control.Parts[0].Work);
+        Assert.Equal(tower, control.Parts[^1].Building);
+        Assert.Equal([dag, eve], control.Thralls.Select(one => one.Who.Unit).Order());
+        Assert.Equal(control.Defiance, control.Thralls.Aggregate(Amount.Zero, (sum, one) => sum + one.Defiance));
+        Assert.Null(Inside(game, tower).Control!.Parts[0].Building);
+        Assert.Null(Inside(game, Prison).Control);
     }
 
     [Fact]
