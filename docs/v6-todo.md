@@ -15,7 +15,7 @@ Left:
 | A3 | **The key art:** the one big picture of the game | once the game is playable (pt 3792) |
 | A4 | **The game's logo:** Fort Misfits | once the game is playable (pt 3792) |
 | A5 | **The Steam page's pictures,** made from the key art | once the game is playable (pt 3792) |
-| A6 | **The Pasture as an indoor barn** (pt 4414): a new concept for its six tiers, then the rooms drawn again, with a picture for upper floors. Its names (Green Pasture, Lush Pasture, Ranch) say outdoors: to look at with it | to do |
+| A6 | **The Pasture as an indoor barn** (pt 4414): a new concept for its six tiers, then the rooms drawn again, with a picture for upper floors. Its names (Green Pasture, Lush Pasture, Ranch) say outdoors: to look at with it; **and Farm 3 and 4 without a far field** (pt 4428) | drawn 2 January, wait for the designer: https://claude.ai/artifact/2TZdLp3A6djeJRbzfapEw2 |
 
 Not drawn, and nothing to draw: they follow an accepted screen (*Claude's reading*): "skip battle" (C11), the warning before building (C9), the switch for sharing art (C8), changing the flag later (the picker of the new company), the credits for music and fonts (a general dialog). A bedroom (C5) gets a picture once it is designed.
 

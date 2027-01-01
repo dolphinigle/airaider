@@ -442,6 +442,7 @@ Rules:
 - **Things that fly in a fight are drawn twelve to a sheet on flat magenta, in the sprites' own style words with one fight attached: all 24 whole, level and of one style at the first try.** Name them by their cell, so that five loose coins stay one picture (E-0792, D-1103)
 - **When a moment lacks force, mock it moving and with sound; a better still does not answer it.** Two new paintings of the curio check got "the core issue is lack of Oomph"; the same painting as three plates with three blows, each driving the bar on, was accepted at the first look ("good and satisfying"). Fire made by code alone read as a glow to Haiku in nine stills of nine; painted tongues of flame, changed ten times a second, read as fire. (E-0794)
 - **Haiku judges where people stand in a room well when it compares two to four finished pictures of the same room.** Facing (each place turned both ways) and order (best pair, then the third) for 419 rooms; numbers alone only sort out the worst. (E-0796, D-1103)
+- **One enemy, one height: a writer gives each of thousands of figures a height from what it is, a cheap viewer says how upright it stands, code multiplies.** Two rules were needed on top: a limit on width and full height for beasts, and the whole figure's height where the head is below the chest. (E-0795, D-1103)
 
 ## Doesn't work
 

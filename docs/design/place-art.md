@@ -37,7 +37,7 @@ The method every table shares is in [tables.md](tables.md). How a room or a ques
 - **"Along its edge" put a battlement at the front edge,** people standing on it (pt 2997): say "at the back".
 - **A room is only one floor, with no way up or down to another** (pt 3018); steps and ladders inside it, such as to a bunk or an altar, are fine.
 - **A production room shows what the building makes** (pt 3008), at its tier or lower: E-0691 `made.txt`; the Farm many crops, the Pasture many kinds of animals. *Claude's:* `sense.py` checks the rows.
-- **To change (pt 4414): the Pasture becomes an indoor barn and may stand on upper floors;** not designed or drawn yet, so what this page says of it is the old look.
+- **The Pasture is an indoor barn and may stand on upper floors** (pts 4414, 4427): Barn, Warm Barn, Fine Barn, Livestock Hall; what this page says below of its meadow is the old look. **The Farm never runs on to the horizon** (pt 4428): a shallow plot with a low wall or fence close behind it, as at tier 1, since the panorama shows past it.
 - **The Farm and the Pasture are outdoors** (pt 3094, replaces pt 3018): open ground, no walls, a low fence at the back. **Every other room is indoors with a back wall, unless being outside is its point** (pt 3094): the yards, the Shrine, the Laundry, the Garden. Half outdoors means a row of posts from edge to edge, never two bits of wall that lead nowhere; a terrace is seen through one framed opening in a full back wall. **Rooms do not share one layout:** the main things of like rooms stand in different places. **The floor fits what the people do there:** the Farm's is dirt all the way to the front, since farmers shovel; *Claude's:* the Work Yard's too.
 - **Red and gold lion banners come in by themselves** and turn every room into a throne room from afar: "no banners, flags or coats of arms", unless the row has them.
 
@@ -302,7 +302,7 @@ The first name (tiers 1 to 3) and the second (4 to 6) in bold; what each room lo
 | v5's name | 1 | 2 | 3 | 4 | 5 | 6 | Where | The one foreground | Background people | What the worker's sprite brings |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Farm | **Farm** | Orchard Farm | Bountiful Farm | **Farmstead** | Royal Farmstead | Enchanted Farmstead | ground floor | none | none | hoe, watering can, a patch of soil |
-| Pasture | **Pasture** | Green Pasture | Lush Pasture | **Ranch** | Royal Ranch | Enchanted Ranch | ground floor | none | none | a sheep to shear, a goat to milk |
+| Pasture | **Barn** | Warm Barn | Fine Barn | **Livestock Hall** | Royal Livestock Hall | Enchanted Livestock Hall | ground and upper floors | none | none | a sheep to shear, a goat to milk |
 | Hunter's Lodge | **Hunter's Hut** | Skilled Hunter's Hut | Master Hunter's Hut | **Hunter's Lodge** | Royal Hunter's Lodge | Dragon Hunter's Lodge | open to the air | none | none | a hide on a frame, scraping knife |
 | Work Yard | **Work Yard** | Busy Work Yard | Orderly Work Yard | **Supply Yard** | Royal Supply Yard | Legendary Supply Yard | open to the air | none | none | chopping block and axe, a shovel |
 | Mine | **Quarry** | Busy Quarry | Deep Quarry | **Mine** | Gold Mine | Mithril Mine | below ground | none | none | a rock face and pickaxe |

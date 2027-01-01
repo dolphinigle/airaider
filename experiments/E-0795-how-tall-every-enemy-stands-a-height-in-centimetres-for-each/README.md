@@ -2,10 +2,10 @@
 id: E-0795
 title: How tall every enemy stands: a height in centimetres for each of the 4,608, by what it is
 date: 2027-01-01
-status: running
+status: done
 type: lab
 question: What height should each of the 4,608 enemies have beside a merc of 180 cm?
-verdict:
+verdict: Every one of the 4,608 enemies has its own height, from what it is and how it stands in its picture; accepted 2 January 2027.
 decisions: [D-1103]
 commit:
 ---
@@ -30,10 +30,12 @@ The designer on the twelve: "yes excellent." Then asked for something huge: `hug
 - Where the head is below the chest (on its hands, hanging, six of them), the height is the whole figure's. Without it a boss bat stood 26 cm.
 - Middle of each rank: 168 cm for ordinary ones, 184 elites, 222 bosses.
 
-Twenty by chance (`twenty.py`), https://claude.ai/artifact/HpN9VDkHdSStqqxmgrGQ8B: waits for the designer's look. Haiku found none floating, tiny or cut off but the titan beetle's horns at the top edge.
+Twenty by chance (`twenty.py`), https://claude.ai/artifact/HpN9VDkHdSStqqxmgrGQ8B: the designer: "enemy sizes are great" (D-1103 point 4427). Haiku found none floating, tiny or cut off but the titan beetle's horns at the top edge.
 
 ## Verdict
 
+Yes: a height from what an enemy is, times how upright it stands, looks right; only wide beasts and heads below the chest needed a rule of their own.
+
 ## Next
 
-On the designer's word: `sizes.json` to folder 3 (a picture is drawn at points a cm / `pxPerCm`; the stage has 2.45 points a cm), then done.
+Nothing: `sizes.json` is with folder 3 (a picture is drawn at points a cm / `pxPerCm`; the stage has 2.45 points a cm).

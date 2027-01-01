@@ -5,7 +5,7 @@
 import sys, os, json, glob, io, base64, subprocess, re, itertools
 from concurrent.futures import ThreadPoolExecutor
 from PIL import Image, ImageDraw, ImageFont
-H = os.path.dirname(os.path.realpath(__file__)); A = '/mnt/work/airaider/assets/v6/fort/rooms/'; R = json.load(open(A + 'rooms.json'))
+H = os.path.dirname(os.path.realpath(__file__)); A = os.environ.get('ROOMS', '/mnt/work/airaider/assets/v6/fort/rooms/'); R = json.load(open(A + 'rooms.json'))
 N = glob.glob(H + '/../E-0674-*')[0]; F = json.load(open(N + '/newrooms.json')); WIDE, HIGH, BX, BY = 1440, 720, 48, 27
 # each building's own people, as they stood in the finished forts
 OWN = {}
