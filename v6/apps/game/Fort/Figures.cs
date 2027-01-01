@@ -1,4 +1,5 @@
 using Godot;
+using Misfits.Game.People;
 using Misfits.Game.Pictures;
 
 namespace Misfits.Game.Fort;
@@ -15,6 +16,10 @@ public sealed record Pose(string Key, Rect2 Box, Vector2 Feet, float PerCentimet
 {
     /// <summary>What it needs to breathe.</summary>
     public required Frame Frame { get; init; }
+    /// <summary>What it needs to move.</summary>
+    public required Limbs Limbs { get; init; }
+    /// <summary>A blow lands in it: the work is done in strokes, not to and fro.</summary>
+    public bool Strikes { get; init; }
 
     /// <summary>How large it is when a centimetre is this long.</summary>
     public Vector2 SizeAt(float centimetre) => Box.Size * centimetre / PerCentimetre;
@@ -32,10 +37,20 @@ public sealed class Figures(Tables tables)
 {
     // The enemies' sheets don't say it: they are drawn so much larger than people (E-0716).
     private const float OfEnemies = 2.06f;
+    /// <summary>The drawings that are two ends of one movement.</summary>
+    public static readonly IReadOnlyDictionary<string, string> FirstOf = new Dictionary<string, string> { ["work-b"] = "work", ["attack"] = "windup" };
 
-    private sealed record Sheet(float? PxPerCm, Dictionary<string, Marks> Poses);
-    private sealed record Marks(float[] Box, float Low, Dictionary<string, float[]> Points, Item[]? Items);
-    private sealed record Item(float[]? Grip, float[]? Base, float[]? Tip, float[]? Rests);
+    /// <summary>What flies where something hard is struck. Water splashes and dough crumbles without a blow.</summary>
+    private static readonly HashSet<string> Hard = ["sparks", "wood chips", "stone chips", "shards", "earth", "dust", "straw", "leaves", "scraps"];
+
+    private sealed record Sheet(float? PxPerCm, Dictionary<string, Marks> Poses, Dictionary<string, float[]>? Shift);
+    private sealed record Marks(float[] Box, float Low, Dictionary<string, float[]> Points, Item[]? Items, Lands? Contact);
+    private sealed record Lands(string Flies);
+    private sealed record Item(float[]? Grip, float[]? Base, float[]? Tip, float[]? End, float[]? Head, float[]? Emit, float[]? Rests)
+    {
+        // Which end strikes is called by what it is: the tip of a blade, the head of a hammer.
+        public float[]? Far => End ?? Tip ?? Head ?? Emit;
+    }
 
     public Pose Of(FigureView person)
     {
@@ -48,7 +63,27 @@ public sealed class Figures(Tables tables)
         Sheet drawn = tables.Read<Sheet>($"marks/{sheet}");
         Marks marks = drawn.Poses[pose];
         Rect2 box = new(marks.Box[0], marks.Box[1], marks.Box[2] - marks.Box[0], marks.Box[3] - marks.Box[1]);
-        return new($"figures/{sheet}", box, new(.5f, marks.Low), drawn.PxPerCm ?? OfEnemies) { Frame = FrameOf(marks, box.Size) };
+        Frame frame = FrameOf(marks, box.Size);
+        return new($"figures/{sheet}", box, FeetOf(drawn, pose), drawn.PxPerCm ?? OfEnemies) { Frame = frame, Limbs = LimbsOf(marks, box.Size, frame), Strikes = marks.Contact is { } lands && Hard.Contains(lands.Flies) };
+    }
+
+    /// <summary>The second drawing of a pair stands where the first does, so that nobody jumps between them.</summary>
+    private static Vector2 FeetOf(Sheet drawn, string pose)
+    {
+        Marks marks = drawn.Poses[pose];
+        if (!FirstOf.TryGetValue(pose, out string? first) || drawn.Shift?.GetValueOrDefault(first) is not [var x, var y]) return new(.5f, marks.Low);
+        Vector2 before = SizeOf(drawn.Poses[first]), size = SizeOf(marks);
+        return (new Vector2(before.X / 2, drawn.Poses[first].Low * before.Y) - new Vector2(x, y)) / size;
+
+        static Vector2 SizeOf(Marks of) => new(of.Box[2] - of.Box[0], of.Box[3] - of.Box[1]);
+    }
+
+    private static Limbs LimbsOf(Marks marks, Vector2 size, Frame frame)
+    {
+        return new(frame.Neck, Point("crown") ?? frame.Neck - new Vector2(0, size.Y * .2f), frame.Waist, [Point("footL"), Point("footR")], frame.Held) { Arms = [ArmOf("L"), ArmOf("R")] };
+
+        Arm? ArmOf(string side) => Point("shoulder" + side) is { } shoulder && Point("hand" + side) is { } hand ? new(shoulder, hand) : null;
+        Vector2? Point(string name) => marks.Points.TryGetValue(name, out float[]? at) ? new Vector2(at[0], at[1]) * size : null;
     }
 
     /// <summary>
@@ -71,7 +106,7 @@ public sealed class Figures(Tables tables)
         Vector2 neck = Point("neck") ?? (Point("shoulderL") is { } left && Point("shoulderR") is { } right ? (left + right) / 2 : Point("head")?.Lerp(low, .1f) ?? Point("crown")?.Lerp(low, .2f) ?? new(low.X, size.Y * .22f));
         Vector2 ground = new(neck.X, low.Y);
         return new(neck, Point("chest") ?? neck.Lerp(ground, .14f), Point("waist") ?? neck.Lerp(ground, .32f),
-            [.. (marks.Items ?? []).Where(item => item is { Grip: not null, Tip: not null }).Select(item => new HeldThing(At(item.Base ?? item.Grip!), At(item.Tip!), At(item.Grip!), item.Rests is not null))]);
+            [.. (marks.Items ?? []).Where(item => item is { Grip: not null, Far: not null }).Select(item => new HeldThing(At(item.Base ?? item.Grip!), At(item.Far!), At(item.Grip!), item.Rests is not null))]);
 
         Vector2? Point(string name) => marks.Points.TryGetValue(name, out float[]? at) ? At(at) : null;
         Vector2 At(float[] share) => new Vector2(share[0], share[1]) * size;

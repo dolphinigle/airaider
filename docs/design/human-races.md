@@ -9,12 +9,12 @@ There is no plain "human" any more. A human is one of four races, each a proper 
 | **Northern human** | Cold climate: Nordic and Viking, Slavic or Russian. The men are hairy (body hair). Includes the "Russian lady" archetype of gacha rosters. | Nordic or Slavic human | Rustic |
 | **Western human** | The castle cultures (medieval European), Roman and Greek cultures, and the like. Not olive-skinned Mediterranean (that is Southern). Gothic or Victorian dress is a fashion and sits here. | European or Greco-Roman human | Medieval |
 | **Eastern human** | Japanese, Chinese or Korean. | East Asian human | Japanese |
-| **Southern human** | Desert, beach, tribal and olive-skinned Mediterranean looks, and looks of that kind. Skin often but not always tanned, olive or brown, **never black**. Indian-style looks sit here. No real-world region names it. | Persian or Polynesian human | Tropical |
+| **Southern human** | Desert and tribal looks, **Mediterranean** ones (Spanish and Italian, olive-skinned, with names like Esperanza), and looks of that kind. **No new Polynesian, island or beach looks** (D-1103 point 4295); those already made stay. Skin often but not always tanned, olive or brown, **never black**. Indian-style looks sit here. No real-world region names it. | Persian or Mediterranean human | Tropical |
 
 ## Rules
 
 - **Game name and mask** (D-0821, D-0825): the player sees the game name; wherever a race is sent to the AI (the recruit call's race word, any list of choices) the mask is sent in its place, and the engine maps the answer back. Every mask ends with the word "human". The player never sees a mask.
-- **No religious cue** in any mask, flavor line or name list (D-0823: "Arabian" was dropped for that reason). If a model brings modern or religious content in under "Persian", the mask changes (next candidate: "ancient Egyptian or Polynesian human"), not the game name.
+- **No religious cue** in any mask, flavor line or name list (D-0823: "Arabian" was dropped for that reason). If a model brings modern or religious content in under "Persian", the mask changes (next candidate: "ancient Egyptian or Mediterranean human"), not the game name.
 - **The reference for looks is gacha character art** (the designer: "almost no gachas have literal black colored skin"); the standing character-art rules apply unchanged (hot but SFW, adults only, and so on).
 - **A modern or uniform outfit with no cue of a people is not a race matter**: it comes from the archetype and background.
 - **One linked Style each** (D-0299): a human's room relic slot wants its race's Style.

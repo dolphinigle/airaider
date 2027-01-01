@@ -89,7 +89,7 @@ internal sealed class Director
         _time.Over(begins, WindUp * .8f, share => by.Position = by.Home.Lerp(stands, Ease(share)));
         _time.At(strikes, () =>
         {
-            by.Take("attack", like: "windup");
+            by.Take("attack");
             Smoulder(by, "attack", element, held + .2f);
         });
         if (isShot) Shoot(by, struck, way, element, strikes, lands);
@@ -222,7 +222,7 @@ internal sealed class Director
         _time.At(begins, () => by.Take("windup"));
         _time.At(begins + WindUp, () =>
         {
-            by.Take("attack", like: "windup");
+            by.Take("attack");
             foreach (Who who in acted.Does.Select(done => done.To).Distinct()) OnBody(who, new("magic", default, 0) { Colour = new("#ffd76a"), For = .9f });
         });
         _time.At(begins + WindUp + .5, () => by.Take("idle"));

@@ -26,6 +26,7 @@ internal sealed partial class FortPeople : Node2D, ISeen
         foreach (FortPerson person in layout.People)
         {
             Dweller dweller = new(pictures, figures, person);
+            dweller.Changed += pose => Posed?.Invoke(person, pose);
             _all.Add(dweller);
             _here.Take(dweller);
         }
@@ -71,12 +72,18 @@ internal sealed partial class FortPeople : Node2D, ISeen
                 (isOnTheWay ? _away : _here).Take(dweller);
                 dweller.IsOnTheWay = isOnTheWay;
             }
-            if (away is { } where) dweller.Stand(where.IsVisiting ? "idle" : Rhythm.Walking(where.Far), where.Feet, where.Centimetre, where.GoesLeft);
+            if (away is not { } where)
+            {
+                dweller.Stand(dweller.Person.Feet, dweller.Person.Centimetre, dweller.Person.IsMirrored);
+                dweller.Do(_walks.IsCheering(unit) ? "celebrate" : Rhythm.PoseOf(dweller.Person.Who, _time));
+            }
             else
             {
-                string pose = _walks.IsCheering(unit) ? "celebrate" : Rhythm.PoseOf(dweller.Person.Who, _time);
-                if (dweller.Stand(pose, dweller.Person.Feet, dweller.Person.Centimetre, dweller.Person.IsMirrored)) Posed?.Invoke(dweller.Person, pose);
+                dweller.Stand(where.Feet, where.Centimetre, where.GoesLeft);
+                if (where.IsVisiting) dweller.Do("idle");
+                else dweller.Walk(Rhythm.Steps(where.Far));
             }
+            dweller.Pass((float)delta);
         }
     }
 
@@ -105,12 +112,12 @@ internal sealed partial class FortPeople : Node2D, ISeen
 internal static class Rhythm
 {
     private const float LegLong = Walks.Speed * .44f;
-    private static readonly (string Pose, float Seconds)[] Working = [("work", 1.1f), ("work-b", .5f)], Fighting = [("idle", 1.5f), ("windup", .9f), ("attack", .45f)],
+    private static readonly (string Pose, float Seconds)[] Fighting = [("idle", 1.5f), ("windup", .9f), ("attack", .45f)],
         Drilled = [("surprised", 2.2f), ("rest", 3.4f), ("work", 1.6f), ("angry", 2.4f), ("idle", 2.8f)];
 
     public static string PoseOf(ResidentView who, double time) => who.Doing switch
     {
-        Doing.Works => At(Working, who.Unit.Number, time),
+        Doing.Works => "work",
         Doing.Fights => At(Fighting, who.Unit.Number, time),
         Doing.IsDrilled => At(Drilled, who.Unit.Number, time),
         Doing.Rests => "rest",
@@ -118,9 +125,8 @@ internal static class Rhythm
         _ => "idle",
     };
 
-    /// <summary>The legs change once a step.</summary>
     /// <param name="far">How far they have walked.</param>
-    public static string Walking(float far) => (int)(far / LegLong) % 2 == 0 ? "walk" : "walk-b";
+    public static float Steps(float far) => far / LegLong;
 
     private static string At((string Pose, float Seconds)[] all, long number, double time)
     {

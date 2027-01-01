@@ -1,27 +1,22 @@
-using System.Text.Json;
 using Godot;
 using Misfits.Game.Pictures;
 using Misfits.Views;
 
 namespace Misfits.Game.Fort;
 
-/// <summary>
-/// The land behind and under the fort, in its layers: the farther one is, the less it moves (land-and-sky.md). For now the lands in layers and those of one
-/// ground stand still in the same way; the ground that bends with its depth comes with everything that moves.
-/// </summary>
+/// <summary>The land behind and under the fort, in its layers: the farther one is, the less it moves (docs/design/land-and-sky.md).</summary>
 internal sealed partial class LandPicture : Node2D
 {
-    private sealed record Land(Dictionary<string, Dictionary<string, string>> Seasons, Dictionary<string, string> Deep, float DeepHeight);
-
-    /// <summary>A picture of a land is this many of the land's own units wide, and its corner lies here on the 1672 x 941 page it was laid out for.</summary>
-    private const float Wide = 2332, Left = -325, Top = -47, DeepTop = 805, PageWide = 1672, PageMiddle = 836, Pivot = 700;
+    private const float DeepTop = 805, Pivot = 700, Endless = 12_000;
     /// <summary>One of the land's units in the fort's: a storey has 91.</summary>
     public const float Unit = FortLayout.Storey / 91;
-    /// <summary>The fort's floor lies on this line of that page.</summary>
+    /// <summary>The fort's floor lies on this line of the page the land was laid out for.</summary>
     private const float FloorLine = 716;
-    private static readonly (string Name, float Share)[] Layers = [("far", .12f), ("ground", .3f), ("middle", .3f), ("close", .5f), ("front", 1)];
+    private static readonly (string Name, float Share, Func<LandFiles, string?> FileOf)[] Layers = [("far", .12f, files => files.Far), ("middle", .3f, files => files.Middle), ("close", .5f, files => files.Close), ("front", 1, files => files.Front)];
 
-    private readonly List<(Pass Pass, float Share)> _layers = [];
+    private readonly List<(Pass Pass, string Name, float Share)> _layers = [];
+    private readonly GroundPicture? _ground;
+    private readonly GateLook _gate;
     private readonly float _middle;
 
     /// <param name="middle">The fort's middle, where the road ends.</param>
@@ -29,10 +24,15 @@ internal sealed partial class LandPicture : Node2D
     {
         _middle = middle;
         string season = view.Season.Name;
-        Land land = Read(tables, view.Land);
-        foreach ((string name, float share) in Layers)
-            if (land.Seasons[season].TryGetValue(name, out string? file)) Add(pictures, file, Top, share);
-        if (land.Deep.TryGetValue(season, out string? deep)) Add(pictures, deep, DeepTop, 1);
+        LandTable all = LandTable.Of(tables);
+        Land land = all.Lands[view.Land];
+        _gate = all.GateView;
+        LandFiles files = land.Seasons[season];
+        if (files is { Ground: { } ground, Cutouts: { } cutouts })
+            AddChild(_ground = new(pictures, KeyOf(ground), KeyOf(cutouts), land.Standing(season), land.GroundRows!));
+        foreach ((string name, float share, Func<LandFiles, string?> fileOf) in Layers)
+            if (fileOf(files) is { } file) Add(pictures, name, file, LandPlace.Top, share);
+        if (land.Deep?.GetValueOrDefault(season) is { } deep) Add(pictures, "deep", deep, DeepTop, 1);
         // In units of the fort: the land is painted wider, but so far the palisade goes; and down to where the deep ground ends.
         Painted = new(middle - FortLayout.LandEnd, -Endless, FortLayout.LandEnd * 2, Endless + (DeepTop + land.DeepHeight - FloorLine) * Unit);
     }
@@ -40,44 +40,52 @@ internal sealed partial class LandPicture : Node2D
     /// <summary>How far one can look.</summary>
     public Rect2 Painted { get; }
 
-    private const float Endless = 12_000;
-
+    /// <summary>From the fort's camera.</summary>
     public void Look(FortCamera camera, Vector2 page, float sharpness)
     {
-        float rest = page.X / PageWide, zoom = camera.Scale * Unit / rest;
+        float rest = page.X / LandPlace.PageWide;
         // The line around which everything grows lies a little above the fort's floor.
         float pivot = camera.OnPage(Vector2.Zero, page).Y - camera.Scale * Unit * (FloorLine - Pivot);
-        foreach ((Pass pass, float share) in _layers)
+        LandPlace place = new(page.X / 2, pivot, rest, camera.Scale * Unit / rest, (camera.Middle.X - _middle) / Unit, Pivot);
+        _ground?.Look(place, sharpness);
+        foreach ((Pass pass, _, float share) in _layers) Lay(pass, place, share, page, sharpness);
+    }
+
+    /// <summary>Through the Gate, which fills the page (land-and-sky.md, "The Gate view").</summary>
+    public void LookThroughTheGate(int tier, Vector2 page, float sharpness)
+    {
+        float rest = page.X / LandPlace.PageWide;
+        LandPlace place = new(page.X / 2, page.Y * _gate.FloorEndOf(tier) / LandPlace.PageHigh, rest, 1, 0, _gate.LandLine);
+        _ground?.Look(place with { Size = _gate.Size["one ground"] }, sharpness);
+        foreach ((Pass pass, string name, float share) in _layers)
         {
-            float scale = rest * (1 + (zoom - 1) * share);
-            pass.Scale = new(scale, scale);
-            pass.Position = new(page.X / 2 - scale * (PageMiddle + (camera.Middle.X - _middle) / Unit * share), pivot - scale * Pivot);
-            pass.Look(new(-pass.Position / scale, page / scale), scale * sharpness);
+            pass.Visible = _gate.Size.TryGetValue(name, out float size);
+            if (pass.Visible) Lay(pass, place with { Size = size }, share, page, sharpness);
         }
     }
 
-    private void Add(PictureLoader pictures, string file, float top, float share)
+    private static void Lay(Pass pass, LandPlace place, float share, Vector2 page, float sharpness)
     {
-        string key = $"land/{file[..file.LastIndexOf('.')]}";
-        // The height follows from the picture; every one is laid out by its width.
-        Pass pass = new(pictures, [new(key, new(Left, top, Wide, Wide * HeightFor(pictures, key)), false, Colors.White)], null);
-        AddChild(pass);
-        _layers.Add((pass, share));
+        float scale = place.ScaleOf(share);
+        pass.Scale = new(scale, scale);
+        pass.Position = place.Put(Vector2.Zero, share);
+        pass.Look(new(-pass.Position / scale, page / scale), scale * sharpness);
     }
+
+    private void Add(PictureLoader pictures, string name, string file, float top, float share)
+    {
+        string key = KeyOf(file);
+        // The height follows from the picture; every one is laid out by its width.
+        Pass pass = new(pictures, [new(key, new(LandPlace.Left, top, LandPlace.Wide, LandPlace.Wide * HeightFor(pictures, key)), false, Colors.White)], null);
+        AddChild(pass);
+        _layers.Add((pass, name, share));
+    }
+
+    private static string KeyOf(string file) => $"land/{file[..file.LastIndexOf('.')]}";
 
     private static float HeightFor(PictureLoader pictures, string key)
     {
         using Picture picture = pictures.Show(key, .01f);
         return (float)picture.Size.Y / picture.Size.X;
-    }
-
-    private static Land Read(Tables tables, string land)
-    {
-        JsonElement row = tables.Read<JsonDocument>("places/lands").RootElement.GetProperty("lands").GetProperty(land);
-        Dictionary<string, Dictionary<string, string>> seasons = [];
-        foreach (JsonProperty season in row.GetProperty("seasons").EnumerateObject())
-            seasons[season.Name] = season.Value.EnumerateObject().Where(layer => layer.Value.ValueKind == JsonValueKind.String).ToDictionary(layer => layer.Name, layer => layer.Value.GetString()!);
-        Dictionary<string, string> deep = row.TryGetProperty("deep", out JsonElement under) ? under.EnumerateObject().ToDictionary(layer => layer.Name, layer => layer.Value.GetString()!) : [];
-        return new(seasons, deep, row.TryGetProperty("deep_height", out JsonElement high) ? high.GetSingle() : 0);
     }
 }

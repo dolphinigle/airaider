@@ -7,10 +7,14 @@ using Misfits.Game.Pictures;
 
 namespace Misfits.Game.Battle;
 
-/// <summary>Somebody on the stage, in one of the poses of their sheet. They stand on their own origin; who looks to the left is mirrored, since every sheet looks right.</summary>
+/// <summary>Somebody on the stage. They move from one drawing of their sheet to the next (<see cref="Mover"/>), by the clock of the stage. They stand on their own origin; who looks to the left is mirrored, since every sheet looks right.</summary>
 internal sealed partial class Actor : Node2D
 {
     private const float Around = .06f;
+    // Whoever speaks moves a little with every word: so many times a second, and so much higher and narrower.
+    private const float Words = 2.6f, WithEach = .016f;
+    /// <summary>In the middle of a blow or a step nobody breathes.</summary>
+    private static readonly HashSet<string> Held = ["walk", "walk-b", "windup", "attack", "hurt", "defeated"];
     private static readonly Shader Shader_ = GD.Load<Shader>("res://Battle/actor.gdshader");
     private readonly Figures _figures;
     private readonly string _sheet;
@@ -19,7 +23,10 @@ internal sealed partial class Actor : Node2D
     private readonly Picture _picture;
     private readonly long _number;
     private readonly float _high;
+    private readonly Bending _bending;
+    private readonly Mover _mover;
     private Pose _pose = null!;
+    private float _spoken;
 
     /// <param name="sheet">"people/orc-man/cooking-2", "enemies/bandits-rogue-boss-a".</param>
     /// <param name="number">Theirs. No two breathe in step.</param>
@@ -35,16 +42,47 @@ internal sealed partial class Actor : Node2D
         AddChild(new Shade { Wide = 46 * centimetre });
         AddChild(_body = new(_picture) { Material = _look, TextureFilter = TextureFilterEnum.LinearWithMipmaps });
         AddChild(Aura);
+        _bending = new(_look);
+        _mover = new(pose => _figures.OnSheet(_sheet, pose), FeetOf) { StrikesAtWork = () => _figures.OnSheet(_sheet, "work-b").Strikes };
+        _mover.Changed += pose =>
+        {
+            Dress(pose);
+            Changed?.Invoke(pose);
+        };
         Take("idle");
     }
+
+    /// <summary>Another drawing of them is seen: the moment of a blow.</summary>
+    public event Action<string>? Changed;
 
     public Sheet Marks { get; }
     /// <summary>What lies on them and goes where they go.</summary>
     public EffectPlayer Aura { get; } = new() { MostLasting = 2 };
     public Vector2 Home { get; init; }
     public float Centimetre { get; }
-    public bool LooksLeft { get; }
-    public string Pose { get; private set; } = "";
+    public bool LooksLeft
+    {
+        get;
+        set
+        {
+            field = value;
+            if (_body is not null) Lie();
+        }
+    }
+    /// <summary>What they do; while they work, which drawing of it is seen.</summary>
+    public string Pose => _mover.Pose == "work" ? _mover.Now.Pose : _mover.Pose;
+    /// <summary>How fast they work.</summary>
+    public float Pace { set => _mover.Pace = value; }
+    public bool IsSpeaking
+    {
+        private get;
+        set
+        {
+            field = value;
+            _spoken = 0;
+            Lie();
+        }
+    }
     /// <summary>How many units of the stage a point of the sheet is.</summary>
     public float PerPoint { get; }
     /// <summary>In centimetres, as they stand at rest.</summary>
@@ -59,27 +97,53 @@ internal sealed partial class Actor : Node2D
     public float Lean { set => _body.Rotation = value; }
     public Vector2 Off { set => (_body.Position, Aura.Position) = (value, value); }
 
-    /// <param name="like">The place of this picture is that of another one of a pair, so that nobody jumps: the blow lies where the wind-up says.</param>
-    public void Take(string pose, string? like = null)
+    public void Take(string pose)
     {
-        Pose = pose;
+        _mover.Take(pose);
+        _bending.Show(_pose, _mover.Now);
+    }
+
+    /// <param name="steps">How many they have gone.</param>
+    public void Walk(float steps)
+    {
+        _mover.Step(steps);
+        _bending.Show(_pose, _mover.Now);
+    }
+
+    public void Pass(float seconds)
+    {
+        _mover.Pass(seconds);
+        _bending.Show(_pose, _mover.Now);
+        if (!IsSpeaking) return;
+        _spoken += seconds;
+        Lie();
+    }
+
+    private void Lie()
+    {
+        float higher = IsSpeaking ? WithEach * MathF.Abs(MathF.Sin(_spoken * Words * MathF.PI)) : 0;
+        _body.Scale = new Vector2(LooksLeft ? -PerPoint : PerPoint, PerPoint) * new Vector2(1 - higher / 2, 1 + higher);
+    }
+
+    private void Dress(string pose)
+    {
         _pose = _figures.OnSheet(_sheet, pose);
-        Vector2 size = _pose.Box.Size, feet = like is null ? FeetOf(pose) : FeetOf(like) - Marks.ShiftOf(like);
+        Vector2 size = _pose.Box.Size;
         _body.Area = new Rect2(Vector2.Zero, size).Grow(Math.Max(size.X, size.Y) * Around);
-        _body.Feet = feet;
-        _body.Scale = new(LooksLeft ? -PerPoint : PerPoint, PerPoint);
+        (_body.Feet, _body.Pose) = (FeetOf(pose), pose);
+        Lie();
         Breathing.Dress(_look, _pose, _number);
         _look.SetShaderParameter("box", new Vector4(0, 0, size.X, size.Y));
         _look.SetShaderParameter("area", new Vector4(_body.Area.Position.X, _body.Area.Position.Y, _body.Area.Size.X, _body.Area.Size.Y));
-        _look.SetShaderParameter("breathes", pose == "idle" ? 1f : 0);
+        _look.SetShaderParameter("breathes", Held.Contains(pose) ? 0 : 1f);
         Fill();
     }
 
-    /// <summary>A place in the picture they show now, on the stage.</summary>
+    /// <summary>A place in the picture of what they do, on the stage, even while they are still on their way to it.</summary>
     /// <param name="at">In the points of the picture.</param>
-    public Vector2 OnStage(Vector2 at) => Position + _body.Position + (at - _body.Feet) * _body.Scale;
+    public Vector2 OnStage(Vector2 at) => Position + _body.Position + (at - FeetOf(Pose)) * new Vector2(LooksLeft ? -PerPoint : PerPoint, PerPoint);
 
-    public Vector2 PointOf(string name) => OnStage(Marks.Point(Pose, name) ?? Marks.Point(Pose, "chest") ?? _pose.Box.Size / 2);
+    public Vector2 PointOf(string name) => OnStage(Marks.Point(Pose, name) ?? Marks.Point(Pose, "chest") ?? _figures.OnSheet(_sheet, Pose).Box.Size / 2);
 
     /// <summary>The same from where they will stand, in another picture of a pair.</summary>
     public Vector2 From(Vector2 stands, string pose, Vector2 at) => stands + (at - FeetOf(pose)) * new Vector2(LooksLeft ? -PerPoint : PerPoint, PerPoint);
@@ -90,7 +154,9 @@ internal sealed partial class Actor : Node2D
         _picture.Dispose();
     }
 
-    private Vector2 FeetOf(string pose) => new(Marks.Point(pose, "ground")?.X ?? Marks.Poses[pose].Size[0] / 2, Marks.Poses[pose].Low * Marks.Poses[pose].Size[1]);
+    /// <summary>The second drawing of a pair stands where the first does, so that nobody jumps: the blow lies where the wind-up says.</summary>
+    private Vector2 FeetOf(string pose) => Figures.FirstOf.TryGetValue(pose, out string? first) ? FeetOf(first) - Marks.ShiftOf(first)
+        : new(Marks.Point(pose, "ground")?.X ?? Marks.Poses[pose].Size[0] / 2, Marks.Poses[pose].Low * Marks.Poses[pose].Size[1]);
 
     private void Fill()
     {
@@ -104,10 +170,11 @@ internal sealed partial class Actor : Node2D
     {
         public Rect2 Area { get; set; }
         public Vector2 Feet { get; set; }
+        public string Pose { get; set; } = "";
 
         public override void _Draw()
         {
-            if (picture.Texture is { } open) DrawTextureRect(open, new(Area.Position - Feet, Area.Size), false);
+            if (picture.Texture is { } open) Bending.Draw(this, open, new(Area.Position - Feet, Area.Size), Pose);
         }
     }
 

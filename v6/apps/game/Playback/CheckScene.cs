@@ -5,6 +5,7 @@ using Misfits.Game.Battle;
 using Misfits.Game.Fort;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Pieces;
+using Misfits.Game.People;
 using Misfits.Game.Sound;
 using Misfits.Quests;
 using Misfits.Views;
@@ -15,7 +16,7 @@ namespace Misfits.Game.Playback;
 internal sealed partial class CheckScene : StopScene
 {
     private const float Beside = 130, FarthestAlong = 1180;
-    private const double Goes = .7, Stroke = .6, Rolls = 1.9, Answers = .2, Shown = 1.5, Comes = .25;
+    private const double Goes = .7, Stroke = .95, Footfall = .44, Rolls = 1.9, Answers = .2, Shown = 1.5, Comes = .25;
     private readonly CheckStop _stop;
     private readonly int _by;
     private readonly CurioPicture? _curio;
@@ -34,7 +35,7 @@ internal sealed partial class CheckScene : StopScene
         Actor by = Ours(_by);
         float to = Math.Min(FarthestAlong, (_curio?.Left ?? FarthestAlong) - Beside) - by.Home.X;
         WalkOne(by, 0, to, Goes, At);
-        Steps(At, Goes);
+        Steps(At, Goes, to);
         At += Goes;
         Work(by);
         // Dice for show: the rules have thrown theirs, and the spark only has to end on the right side of the line.
@@ -85,33 +86,59 @@ internal sealed partial class CheckScene : StopScene
     /// <summary>What they do there, stroke by stroke, and what is heard of it.</summary>
     private void Work(Actor by)
     {
-        (string first, string then) = _stop.How.Pose switch
-        {
-            CurioPose.Attack => ("windup", "attack"),
-            CurioPose.Talk => ("talk", "talk"),
-            CurioPose.Angry => ("angry", "angry"),
-            CurioPose.Walk => ("walk", "walk-b"),
-            _ => ("work", "work-b"),
-        };
         string? sound = _stop.How.Work;
         bool runsOn = sound is not null && Hearing.RunsOn(Tools.Heard?.About(sound)?.Plays);
         float loud = Hearing.Of(_stop.How.Loud);
-        int number = 0;
-        for (double gone = 0; gone < Rolls; gone += Stroke / 2, number++)
+        switch (_stop.How.Pose)
         {
-            string pose = number % 2 == 0 ? first : then;
-            bool isStroke = number % 2 == 1;
-            Time.At(At + gone, () =>
-            {
-                if (by.Pose != pose) by.Take(pose, like: pose == "attack" ? "windup" : null);
-                if (sound is not null && !runsOn && isStroke) Tools.Heard?.Play(sound, loud);
-                if (isStroke && _stop.How.Pose == CurioPose.Attack) Tools.Heard?.Play($"struck/{_stop.About?.Sounds.Struck ?? "wood"}", loud);
-            });
+            case CurioPose.Attack:
+                for (double gone = 0; gone + Stroke <= Rolls; gone += Stroke)
+                {
+                    Time.At(At + gone, () => by.Take("windup"));
+                    Time.At(At + gone + Stroke / 2, () => by.Take("attack"));
+                }
+                break;
+            case CurioPose.Talk or CurioPose.Angry:
+                Time.At(At, () =>
+                {
+                    by.Take(_stop.How.Pose == CurioPose.Talk ? "talk" : "angry");
+                    by.IsSpeaking = true;
+                });
+                for (double gone = Stroke / 2; gone < Rolls; gone += Stroke) Time.At(At + gone, Stroked);
+                break;
+            case CurioPose.Walk:
+                Time.Over(At, Rolls, share => by.Walk((float)(share * Rolls / Footfall)));
+                break;
+            default:
+                Time.At(At, () =>
+                {
+                    by.Pace = (float)(Strokes.Blow / Stroke);
+                    by.Take("work");
+                });
+                break;
         }
+        // A stroke is heard when it is seen.
+        Time.At(At, () => by.Changed += IsSeen);
+        Time.At(At + Rolls, () =>
+        {
+            by.Changed -= IsSeen;
+            by.IsSpeaking = false;
+        });
         if (!runsOn) return;
         Loop? heard = null;
         Time.At(At, () => heard = Tools.Heard?.Run(sound!, loud));
         Time.At(At + Rolls, () => heard?.End());
+
+        void IsSeen(string pose)
+        {
+            if (pose is "work-b" or "walk-b" or "attack") Stroked();
+            if (pose == "attack") Tools.Heard?.Play($"struck/{_stop.About?.Sounds.Struck ?? "wood"}", loud);
+        }
+
+        void Stroked()
+        {
+            if (sound is not null && !runsOn) Tools.Heard?.Play(sound, loud);
+        }
     }
 
     /// <summary>What the curio says to it: a sound of its own, an animal's cry, a grunt (D-1103 point 4123).</summary>
