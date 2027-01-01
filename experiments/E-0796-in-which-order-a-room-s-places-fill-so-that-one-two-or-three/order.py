@@ -65,6 +65,15 @@ def crowd(name, turned={}):
     for _ in range(3):
         a = ask(im, t); m = re.search(r'\b([A-E])\b', a)
         if m and m[1] in L: out = L.index(m[1]); return {'order': [*min(itertools.permutations(four[out]), key=cost), out], 'of': out, 'why': a.strip()[:200], 'two': 1, 'crowd': 1}
+def third(name, q, turned, known):
+    """The pair stands; Haiku picks the place of the third (optimize for 2, should look ok with 3)."""
+    n = len(R[name]['people']); rest = [i for i in range(n) if i not in q[:2]]; L = 'ABC'[:len(rest)]; best = q[2]
+    t = (f'A room of a fort in a game, {len(L)} times, with the same three people at work; only the third stands somewhere else each time. In which picture, {", ".join(L)}, do the three look best: '
+         'all seen whole, nobody close on another, nobody before the thing the room is about? '
+         f'Answer with one letter ({", ".join(L)}), then a dash and the reason in at most 15 words.')
+    a = ask(sheet([scene(name, [*q[:2], i], 760, turned) for i in rest], list(L), 2), t); m = re.search(r'\b([A-C])\b', a)
+    if m and m[1] in L: best = rest[L.index(m[1])]
+    return {'order': [*q[:2], best, *(i for i in rest if i != best)], **known, 'third': a.strip()[:200]}
 def order(name, turned={}):
     if name.startswith(CROWDED): return crowd(name, turned)
     T = fits(name); L = 'ABCD'[:len(T)]; n = len(R[name]['people'])
@@ -74,7 +83,7 @@ def order(name, turned={}):
          f'Answer with one letter ({", ".join(L)}), then a dash and the reason in at most 15 words.')
     for _ in range(3):
         a = ask(im, t); m = re.search(r'\b([A-D])\b', a)
-        if m and m[1] in L: q = T[L.index(m[1])]; return {'order': [*q, *(i for i in range(n) if i not in q)], 'of': L.index(m[1]), 'why': a.strip()[:200], 'two': 1}
+        if m and m[1] in L: return third(name, T[L.index(m[1])], turned, {'of': L.index(m[1]), 'why': a.strip()[:200], 'two': 1})
 def faces(name):
     """For each place: 1 mirrored, 0 not. Haiku sees everybody turned both ways, close by."""
     P = R[name]['people']; panels = []
@@ -97,7 +106,7 @@ def after(name, o, m):
     sheet([scene(name, q[:n], 560, t) for q, t in ((old, {}), (o, m)) for n in (1, 2, 3)], [f'{w}, {n}' for w in ('now', 'new') for n in (1, 2, 3)], 3).save(f'{H}/raw/after/{name}.jpg', quality=88)
 if __name__ == '__main__':
     trial = sys.argv[1] == 'trial'; P = H + ('/raw/trial.json' if trial else '/orders.json'); D = json.load(open(P)) if os.path.exists(P) else {}
-    todo = [n for n in (['work-yard-t1', 'work-yard-t2', 'smithy-t1', 'kitchen-t1', 'dormitory-t1', 'library-t3', 'tavern-t2', 'farm-t1'] if trial else R) if not D.get(n, {}).get('two')]
+    todo = [n for n in (['work-yard-t1', 'work-yard-t2', 'smithy-t1', 'kitchen-t1', 'dormitory-t1', 'library-t3', 'tavern-t2', 'farm-t1'] if trial else R) if not (D.get(n, {}).get('third') or D.get(n, {}).get('crowd'))]
     with ThreadPoolExecutor(int(sys.argv[2]) if len(sys.argv) > 2 else 3) as pool:
         for i, (n, o) in enumerate(zip(todo, pool.map(both, todo))):
             if o: D[n] = o; json.dump(D, open(P, 'w'), indent=0)
