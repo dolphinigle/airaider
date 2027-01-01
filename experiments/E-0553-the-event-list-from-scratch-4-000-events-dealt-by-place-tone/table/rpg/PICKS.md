@@ -1,6 +1,6 @@
-# The 30 picked (D-1103 point 4317): to write next
+# The 30 picked (D-1103 point 4317): all written
 
-The designer picked these from `ideas.txt` (18 not picked: leave them). **Not written yet.** Rules from the same message: the fake couple brings gold only; fewer 2 stars, small ones are 1 star; an injury is a new effect, to a merc or a thrall (4318), and the lever gives one; the four versions of each tell roughly the same story. Stars and the other effects are Claude's, to be shown with the first few stories. Before writing: `docs/design/prompts.md`, `docs/design/events.md`, and each theme once more through `rpg_find.py`. Next free id: e8204, shared with the 135 same-sex events.
+The designer picked these from `ideas.txt` (18 not picked: leave them). **All written (`write1.py`, `write2.py` -> `written.jsonl`), ids e8204 to e8233.** Rules from the same message: the fake couple brings gold only; fewer 2 stars, small ones are 1 star; an injury is a new effect, to a merc or a thrall (4318), and the lever gives one; the four versions of each tell roughly the same story. Stars and the other effects are Claude's, to be shown with the first few stories. Before writing: `docs/design/prompts.md`, `docs/design/events.md`, and each theme once more through `rpg_find.py`. Next free id for the 135 same-sex events: e8234.
 
 | Title | Star | Effect | Idea |
 |---|---|---|---|
