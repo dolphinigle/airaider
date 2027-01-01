@@ -6,5 +6,5 @@ while :; do
   L=(); left=0; for l in $ORDER; do [[ -f $D/$l/drawn ]] && continue; left=$((left+1)); [[ -f $D/$l/todo.txt ]] && ! grep -qx "${l%-*}" $D/HOLD && ((${#L[@]}<2)) && L+=($l); done
   ((left)) || break; [[ -f $D/STOP ]] && { echo stopped; break; }; ((${#L[@]})) || { sleep 30; continue; }
   echo "== $(date +%H:%M) ${L[*]}"; "$H/drawall.sh" $n "${L[@]}"; for l in "${L[@]}"; do python3 "$H/like.py" $l move; done; [[ -f $D/STOP ]] && break; "$H/drawall.sh" $n "${L[@]}"
-  for l in "${L[@]}"; do touch $D/$l/drawn; done; (for l in "${L[@]}"; do nice -n 12 python3 "$H/join.py" ${l%-*} ${l#*-}; python3 "$H/small.py" $l; done >> $D/join.log 2>&1 &)
+  for l in "${L[@]}"; do touch $D/$l/drawn; done; (for l in "${L[@]}"; do rm -f $D/$l/joined $D/$l/looked; nice -n 12 python3 "$H/join.py" ${l%-*} ${l#*-} && touch $D/$l/joined; python3 "$H/small.py" $l; done >> $D/join.log 2>&1 &)
 done
