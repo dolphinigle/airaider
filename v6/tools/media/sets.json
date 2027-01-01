@@ -24,7 +24,7 @@
       { "folder": "work/airaider-sprites-v6/cast", "files": "(.+?)--(.+)\\.json", "key": "marks/people/$1/$2" },
       { "folder": "work/airaider-sprites-v6/enemy", "files": "(.+)\\.json", "key": "marks/enemies/$1" },
       { "folder": "work/airaider-sprites-v6/envoy", "files": "(.+)\\.json", "key": "marks/envoys/$1" },
-      { "folder": "assets/figures", "files": "(edges)\\.json", "key": "marks/$1" },
+      { "folder": "assets/figures", "files": "(edges|sizes)\\.json", "key": "marks/$1" },
       { "folder": "work/airaider-sprites-v6/sway", "files": "(.+?)--(.+)\\.json", "key": "marks/sway/people/$1/$2" },
       { "folder": "work/airaider-sprites-v6/sway", "files": "((?!.*--).+-(?:normal|elite|boss)-[a-z])\\.json", "key": "marks/sway/enemies/$1" },
       { "folder": "work/airaider-sprites-v6/sway", "files": "((?!.*--).+-(?:man|woman)\\d)\\.json", "key": "marks/sway/envoys/$1" }

@@ -36,7 +36,18 @@ internal sealed partial class Shadow : Node2D
             float wide = 46 * centimetre;
             return new(Round, new(-wide, -wide * .17f, wide * 2, wide * .34f));
         }
-        Touch[] touches = [.. OnGround([.. edge.Chunk(2).Select(at => onStage(new Vector2(at[0], at[1]) / 1000)).OrderBy(at => at.X)])];
+        return Under([.. OnGround([.. edge.Chunk(2).Select(at => onStage(new Vector2(at[0], at[1]) / 1000)).OrderBy(at => at.X)])]);
+    }
+
+    /// <summary>Of a thing that lies across the floor from one place to another.</summary>
+    public static Shadow Between(Vector2 from, Vector2 to)
+    {
+        int steps = Math.Max(1, (int)(from.DistanceTo(to) / Apart));
+        return Under([.. Enumerable.Range(0, steps + 1).Select(step => new Touch(from.Lerp(to, (float)step / steps), 1)).OrderBy(touch => touch.At.X)]);
+    }
+
+    private static Shadow Under(Touch[] touches)
+    {
         Rect2 lies = Around(touches);
         Vector2I size = new((int)MathF.Ceiling(lies.Size.X / Coarse), (int)MathF.Ceiling(lies.Size.Y / Coarse));
         byte[] points = new byte[size.X * size.Y * 4];

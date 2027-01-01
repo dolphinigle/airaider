@@ -47,7 +47,7 @@ internal abstract partial class Scene : Control
 
     /// <param name="step">How steps sound here.</param>
     /// <param name="behind">What is seen before the sky where the place's picture is open.</param>
-    protected Scene(PlayTools tools, StagePlace place, IReadOnlyList<StageFoe> foes, string? step, Node2D? behind = null, Standing? stands = null)
+    protected Scene(PlayTools tools, StagePlace place, IReadOnlyList<string> foes, string? step, Node2D? behind = null, Standing? stands = null)
     {
         (Tools, _step) = (tools, step);
         (Size, MouseFilter) = (new(BattleStage.Wide, BattleStage.High), MouseFilterEnum.Ignore);

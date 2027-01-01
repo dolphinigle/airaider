@@ -19,7 +19,7 @@ internal abstract partial class StopScene : Scene
     private readonly StopView? _next;
     private readonly int _foes;
 
-    protected StopScene(PlayTools tools, StopView stop, IReadOnlyList<StageFoe> foes) : base(tools, tools.PlaceOf(stop.Where), foes, StepOf(tools.Show.Quest, stop.Where))
+    protected StopScene(PlayTools tools, StopView stop, IReadOnlyList<string> foes) : base(tools, tools.PlaceOf(stop.Where), foes, StepOf(tools.Show.Quest, stop.Where))
     {
         (_foes, _stop, _next) = (foes.Count, stop, tools.Show.Stops.SkipWhile(one => one != stop).Skip(1).FirstOrDefault());
         Time.At(0, () => Tools.Heard?.At("room-changes"));

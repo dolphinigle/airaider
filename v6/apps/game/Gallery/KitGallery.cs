@@ -47,6 +47,7 @@ internal static class KitGallery
             else if (view.StartsWith("reveal", StringComparison.Ordinal)) RevealTrial.Open(kit, open, view);
             else if (view.StartsWith("stays", StringComparison.Ordinal)) StaysTrial.Open(kit, open, view);
             else if (view.Split('@') is ["battle", .. var room]) open.Open(BattleTrial.Of(kit, room.FirstOrDefault()), Layer.Page);
+            else if (view.Split('@') is ["stages", var shown]) open.Open(new StageTrial(kit, shown), Layer.Page);
             else if (view == "coming") open.Open(new ComingTrial(kit), Layer.Page);
             else Show(kit, open, toasts, view);
             if (folder is null) return;

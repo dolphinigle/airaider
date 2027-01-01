@@ -35,8 +35,8 @@ public sealed record HeldThing(Vector2 From, Vector2 To, Vector2 Grip, bool Stan
 /// <summary>Finds a pose by whose it is.</summary>
 public sealed class Figures(Tables tables)
 {
-    // The enemies' sheets don't say it: they are drawn so much larger than people (E-0716).
-    private const float OfEnemies = 2.06f;
+    // The envoys' sheets don't say it: they are drawn so much larger than people (E-0716).
+    private const float OfEnvoys = 2.06f;
     /// <summary>The drawings that are two ends of one movement.</summary>
     public static readonly IReadOnlyDictionary<string, string> FirstOf = new Dictionary<string, string> { ["work-b"] = "work", ["attack"] = "windup" };
 
@@ -64,8 +64,11 @@ public sealed class Figures(Tables tables)
         Marks marks = drawn.Poses[pose];
         Rect2 box = new(marks.Box[0], marks.Box[1], marks.Box[2] - marks.Box[0], marks.Box[3] - marks.Box[1]);
         Frame frame = FrameOf(marks, box.Size);
-        return new($"figures/{sheet}", box, FeetOf(drawn, pose), drawn.PxPerCm ?? OfEnemies) { Frame = frame, Limbs = LimbsOf(marks, box.Size, frame), Strikes = marks.Contact is { } lands && Hard.Contains(lands.Flies) };
+        return new($"figures/{sheet}", box, FeetOf(drawn, pose), drawn.PxPerCm ?? SizeOf(sheet)) { Frame = frame, Limbs = LimbsOf(marks, box.Size, frame), Strikes = marks.Contact is { } lands && Hard.Contains(lands.Flies) };
     }
+
+    /// <summary>Every enemy has a height of its own, by what it is (E-0795, D-1103 point 4427).</summary>
+    private float SizeOf(string sheet) => tables.Find<Dictionary<string, float>>("marks/sizes")?.GetValueOrDefault(sheet) is { } points and > 0 ? points : OfEnvoys;
 
     /// <summary>The second drawing of a pair stands where the first does, so that nobody jumps between them.</summary>
     private static Vector2 FeetOf(Sheet drawn, string pose)

@@ -1,5 +1,4 @@
 using Godot;
-using Misfits.Core;
 using Misfits.Fight;
 using Misfits.Game.Effects;
 using Misfits.Game.Kit;
@@ -32,20 +31,13 @@ internal sealed record Standing(float Centimetre, IReadOnlyList<float>? Squad)
     public static readonly Standing InAFight = new(BattleStage.Centimetre, Squad: null) { Floor = BattleStage.Floor, Room = BattleStage.Centimetre / 2.35f };
 }
 
-/// <param name="Sheet">"enemies/bandits-rogue-boss-a".</param>
-/// <param name="Larger">Than it is drawn: a boss stands a head and more over everybody (pictures midquest-3 to 5).</param>
-internal sealed record StageFoe(string Sheet, float Larger = 1)
-{
-    public static StageFoe Of(Key<Enemy> drawn, Rank rank) => new($"enemies/{drawn.Name}", rank switch { Rank.Boss => 1.45f, Rank.Elite => 1.1f, _ => 1 });
-}
-
 /// <summary>The stage of a quest: a room, the squad on the left, the foes on the right, and everything that flies between them.</summary>
 internal sealed partial class BattleStage : Control
 {
     // Measured from the accepted pictures of this screen (docs/design/v6-midquest-measures.md), on a stage of 1920 x 1080. Below the floor lies the strip.
     public const float Wide = 1920, High = 1080, Floor = 815, Centimetre = 2.45f;
     /// <summary>A painted room has its floor line here, as a share of its height.</summary>
-    private const float RoomFloor = .93f, Edge = 56, Between = 110, Highest = 640;
+    private const float RoomFloor = .93f, Edge = 56, Between = 110;
     /// <summary>A huge one stands so much nearer to us, and its foremost claw so far before the others' (D-1103 point 4356).</summary>
     private const float Nearer = 30, ForwardMost = 85;
 
@@ -58,9 +50,9 @@ internal sealed partial class BattleStage : Control
     private CanvasItem? _before;
 
     /// <param name="squad">Their sheets, front to back: "people/orc-man/cooking-2".</param>
-    /// <param name="foes">The same, the front first.</param>
+    /// <param name="foes">The same, the front first: "enemies/bandits-rogue-boss-a".</param>
     /// <param name="behind">What is seen where the picture is open: the land.</param>
-    public BattleStage(KitTools kit, StagePlace place, IReadOnlyList<string> squad, IReadOnlyList<StageFoe> foes, float sharpness, Node2D? behind = null, Standing? stands = null)
+    public BattleStage(KitTools kit, StagePlace place, IReadOnlyList<string> squad, IReadOnlyList<string> foes, float sharpness, Node2D? behind = null, Standing? stands = null)
     {
         stands ??= Standing.InAFight;
         _floor = stands.Floor;
@@ -73,8 +65,8 @@ internal sealed partial class BattleStage : Control
         foreach (Node part in new Node[] { _inRoom, _people, _air }) _all.AddChild(part);
         AddChild(_all);
         foreach (Effects.Effect effect in Marks.On(_room, lies, Centimetre, Marks.Of(kit.Tables, place.Marks, place.Name), isWorking: false)) _inRoom.Play(effect);
-        for (int number = squad.Count - 1; number >= 0; number--) Add(new(Side.Squad, number), squad[number], stands.Centimetre, 1);
-        for (int number = foes.Count - 1; number >= 0; number--) Add(new(Side.Foes, number), foes[number].Sheet, Centimetre, foes[number].Larger);
+        for (int number = squad.Count - 1; number >= 0; number--) Add(new(Side.Squad, number), squad[number], stands.Centimetre);
+        for (int number = foes.Count - 1; number >= 0; number--) Add(new(Side.Foes, number), foes[number], Centimetre);
         if (stands.Squad is { } places) for (int number = 0; number < squad.Count; number++) Stand(_actors[new(Side.Squad, number)], places[number]);
         else LineUp(Side.Squad, squad.Count, Edge, Wide / 2 - Between / 2);
         LineUp(Side.Foes, foes.Count, Wide / 2 + Between / 2, Wide - Edge);
@@ -82,10 +74,9 @@ internal sealed partial class BattleStage : Control
         _people.AddChild(Veil);
         Lines.In = 0;
 
-        void Add(Who who, string sheet, float centimetre, float larger)
+        void Add(Who who, string sheet, float centimetre)
         {
-            float most = Highest / (Actor.TallOf(kit.Tables, sheet) * centimetre);
-            Actor actor = new(kit, sheet, who.Number * 2 + (int)who.Side, centimetre * Math.Min(larger, Math.Max(1, most)), looksLeft: who.Side == Side.Foes, sharpness);
+            Actor actor = new(kit, sheet, who.Number * 2 + (int)who.Side, centimetre, looksLeft: who.Side == Side.Foes, sharpness);
             _actors[who] = actor;
             _people.AddChild(actor);
         }

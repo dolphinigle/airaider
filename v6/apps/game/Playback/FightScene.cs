@@ -21,7 +21,7 @@ internal sealed partial class FightScene : StopScene
     private readonly Misfits.Fight.Bout _bout;
 
     /// <param name="won">The last foe of the quest has fallen.</param>
-    public FightScene(PlayTools tools, FightStop stop, Action won) : base(tools, stop, [.. stop.Foes.Select(foe => StageFoe.Of(foe.Drawn, foe.Rank))])
+    public FightScene(PlayTools tools, FightStop stop, Action won) : base(tools, stop, [.. stop.Foes.Select(foe => $"enemies/{foe.Drawn.Name}")])
     {
         _bout = stop.Bout;
         // Behind the last of them their treasure is seen from the beginning.
