@@ -96,7 +96,7 @@ The game itself, from the accepted screens and rules. The designer's notes that 
 | C63 | **Buildings open by Prestige, and the start with one person** (pts 4403 to 4419): the whole table, with rewards and goals, is [prestige-gates.md](design/prestige-gates.md), accepted | folder 1, in work; tier 1's and tier 2's events: folder 2 |
 | C64 | **The Pasture on any floor, below ground too** (pts 4414, 4430): `stands` of `pasture` in `content/fort/buildings.json` is `on-ground` today | folder 1, which has the names and the pictures (point 4434) |
 | C65 | **The final goals go into the game** (pts 4421, 4435, 4436): 61, one after another from the start; the file is ready (`airaider-data/goals-page/paths_final.py`, in place of E-0696 `paths.py`), with two new keys, `e7` and `i3`, and their woodcuts. Left: the file in, each card at its moment, `doc.py` again; decorations for the goals that have none (B61) | folder 1 |
-| C66 | **The building tree as rich as its painting** (pts 4373, 4438): the big colour woodcuts between the families, closed buildings pale with no padlock or number, what they need in the panel at the right | folder 1, with the designer's other screen points after the playable week; the look: `screens/build-2-building-tree-day-one.jpg`, [concept-art.md](design/concept-art.md) |
+| C66 | **The building tree as rich as its painting** (pts 4373, 4438, 4446): the big colour woodcuts between the families, closed buildings pale with no padlock or number, what they need, and who works there, in the panel at the right | folder 1, with the designer's other screen points after the playable week; the look: `screens/build-2-building-tree-day-one.jpg`, [concept-art.md](design/concept-art.md) |
 
 ### To release
 

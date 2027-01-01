@@ -38,7 +38,7 @@ Every screen of the game: how the player gets there, what it reads, what it send
 | **Layer switch,** top right | plain, Data view, Jobs layer, Toggles layer, Decorate |
 | **Top bar** *(Claude's, but for the gems and the settings)* | season and week: Calendar · next raid: quest board, that card picked · shield, free Prestige: Prestige menu · gold: last week's report · manpower: Jobs screen · Morale: Morale · Terror, Control against Defiance: Terror · captives: captive list · injured, about to leave: Roster, filtered to them · gems: AI credit (3476) · settings: the menu |
 | **Goods bar** | a good's popup; its heading: the full goods list |
-| **A room pressed** | plain fort: that building's page. Jobs, Toggles: that room's details in the goods bar's place. Build: the room is picked up |
+| **A room** | plain fort and Build: double click for that building's page, a single click opens nothing (4441). Jobs, Toggles: press for that room's details in the goods bar's place. Build: held down, the room is dragged (4385) |
 | **A person,** in a room or on a card | press: into the hand, or their page *(see "Dragging")*; right-click: always their popup (4369) |
 | **A goal's seal** | press: its step to do now; its line: the goal's card |
 | **The board "End Week"** | End the week? |
@@ -64,7 +64,7 @@ Every screen of the game: how the player gets there, what it reads, what it send
 | A trait's, an attribute's, a skill's, a person's popup, and every other | popup | their icon or face where it is only mentioned (4104, 4121); where the player wants to go there, the page at once (4137): [popups.md](popups.md) "Popup or page" |
 | Data view | dress | layer switch |
 | Build layer | dress | left menu "Build"; a goal's step; "Build one first" on other pages |
-| Building tree | page | *a button on the Build layer's shelf* |
+| Building tree | page | *a button on the Build layer's shelf*; a button on every building's page (4445) |
 | "Smithy built!" | popup | by itself after a new building; Look inside, Later |
 | Decorate | dress | layer switch |
 | Jobs layer | dress | layer switch; by itself while a person is held on the fort (3286) |

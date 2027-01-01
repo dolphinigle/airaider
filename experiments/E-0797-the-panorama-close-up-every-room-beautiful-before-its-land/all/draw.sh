@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 # draw.sh <land-season> <id>: one piece painted again on the ChatGPT subscription through codex exec; what is there is skipped
 set -uo pipefail
-cd "/mnt/work/airaider/airaider-data/panorama-all/$1" || exit 1; id=$2; here=$(pwd); [[ -f raw/pics/$id.png || -f raw/pics/$id.webp || -f /mnt/work/airaider/airaider-data/panorama-all/STOP ]] && exit 0
+cd "/mnt/work/airaider/airaider-data/panorama-all/$1" || exit 1; id=$2; here=$(pwd); [[ -f raw/pics/$id.png || -f raw/pics/$id.webp || ( -z ${TRIAL:-} && -f /mnt/work/airaider/airaider-data/panorama-all/STOP ) ]] && exit 0
+[[ -f ask/$id.png ]] || python3 -c "import sys;from PIL import Image;Image.open(sys.argv[1]+'.webp').convert('RGB').save(sys.argv[1]+'.png')" "ask/$id" || exit 1
 unset OPENAI_API_KEY CODEX_API_KEY OPENAI_BASE_URL CODEX_THREAD_ID
 brief="Use the built-in Codex image tool once on the ChatGPT subscription. Read \"$here/prompts/$id.txt\" and pass its whole text verbatim as the prompt. The tool has no size argument: give it only the prompt and the referenced images. Pass the attached picture as the only referenced image. Locate the generated PNG from output_hint and copy its unmodified bytes to \"$here/raw/pics/$id.png\". Report the saved path or the exact provider error."
 t0=$(date +%s)
