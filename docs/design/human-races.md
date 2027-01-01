@@ -9,7 +9,7 @@ There is no plain "human" any more. A human is one of four races, each a proper 
 | **Northern human** | Cold climate: Nordic and Viking, Slavic or Russian. The men are hairy (body hair). Includes the "Russian lady" archetype of gacha rosters. | Nordic or Slavic human | Rustic |
 | **Western human** | The castle cultures (medieval European), Roman and Greek cultures, and the like. Not olive-skinned Mediterranean (that is Southern). Gothic or Victorian dress is a fashion and sits here. | European or Greco-Roman human | Medieval |
 | **Eastern human** | Japanese, Chinese or Korean. | East Asian human | Japanese |
-| **Southern human** | Desert, beach, tribal and olive-skinned Mediterranean looks, and looks of that kind. Skin often but not always tanned, olive or brown, **never black**. Indian-style looks sit here. No real-world region names it. | Persian or Polynesian human | Tropical |
+| **Southern human** | Desert, beach and tribal looks, **Mediterranean** ones (Spanish and Italian, olive-skinned, with names like Esperanza), and looks of that kind. Skin often but not always tanned, olive or brown, **never black**. Indian-style looks sit here. No real-world region names it. | Persian or Polynesian human | Tropical |
 
 ## Rules
 

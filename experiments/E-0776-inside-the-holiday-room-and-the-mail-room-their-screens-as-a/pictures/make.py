@@ -20,8 +20,7 @@ for b in ROOMS:
         for u in (False, True):
             r = F.row(b, t, u); s = 'solo-'+F.slug(b, t, u); x = F.words(O.text(r, t), r); out(s, x); O.mark(b, r, t, f'{H}/plan/{s}.png'); im = Image.open(f'{H}/plan/{s}.png'); F.fore(im, r); im.save(f'{H}/plan/{s}.png'); T.append(dict(id=s, concept=f"{C[b, t][0]}: {r['space']}", artConcept=f"{r['big']}. Walls: {r['walls']}. {r['things']}. {r['mood']}")); J.append((s, r['open'] or 'closed', len(x.split())))
 # 2. the pictures of the next tier: E-0709. A box has no terrace
-B.CUT.append((', one wide arch at its back on the right open onto a terrace', '')); B.CUT.append((', a wide arch at the back on the right with a grand bedroom just behind it', ''))
-B.CUT.append((' beside the arch', ' on the right'))
+for p in ('log posts', 'carved wooden posts', 'slender stone columns', 'a row of tall white columns'): B.CUT.append((f', {p} along its back and the open air behind them', ''))
 for b in ROOMS: k = 'room-'+B.slug(b); x = B.prompt(b); out(k, x); T.append(dict(id=k, concept=f'{b}, tiers 1 to 4, for the upgrade screen', artConcept=x.split('\n\n')[3])); J.append((k, '', len(x.split())))
 # 3. everything small
 S = [[c.strip() for c in l.split(' | ')] for l in open(H+'/small.txt') if l[0] not in '#\n']; K = lambda k: [r for r in S if r[0] == k]
