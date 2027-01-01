@@ -11,6 +11,8 @@ namespace Misfits.Game.Fort.Page.Goods;
 internal sealed partial class GoodCard : Pressable
 {
     private const int SmallestName = 15, LargestName = 23, Smallest = 13, LeastLetters = 9;
+    private const int MostNames = 3000;
+    private static readonly Dictionary<(string, int, float), (string[] Lines, int Letters)> Names = [];
     private readonly GoodCardView _card;
     private readonly int _letters;
     private readonly float _picture;
@@ -66,6 +68,14 @@ internal sealed partial class GoodCard : Pressable
 
     /// <summary>In one line, a little smaller if need be; otherwise in two at a blank; smaller still rather than cut.</summary>
     private static (string[] Lines, int Letters) Set(string name, int letters, float wide)
+    {
+        // Measuring letters is dear, and the same names come again in the same few sizes.
+        if (Names.TryGetValue((name, letters, wide), out (string[], int) known)) return known;
+        if (Names.Count > MostNames) Names.Clear();
+        return Names[(name, letters, wide)] = Measured(name, letters, wide);
+    }
+
+    private static (string[] Lines, int Letters) Measured(string name, int letters, float wide)
     {
         for (int size = letters; size >= Math.Max(Smallest, letters * .8f); size--) if (Fits(name, size)) return ([name], size);
         string[][] ways = [.. Enumerable.Range(1, name.Length - 1).Where(at => name[at] == ' ').Select(at => new[] { name[..at], name[(at + 1)..] }).OrderBy(way => Math.Max(way[0].Length, way[1].Length)), [name]];

@@ -22,7 +22,8 @@ internal sealed partial class GoodsPage : Control, IOpenPage
     private readonly Playing _playing;
     private readonly TopBar _bar;
     private readonly HBoxContainer _row = new();
-    private readonly Control _list = new() { MouseFilter = MouseFilterEnum.Ignore }, _over = new() { MouseFilter = MouseFilterEnum.Ignore };
+    private readonly Control _over = new() { MouseFilter = MouseFilterEnum.Ignore };
+    private Control _list = new() { MouseFilter = MouseFilterEnum.Ignore };
     private readonly SignButton _close;
     private readonly HashSet<string> _closed = [];
     private GoodsPageView? _view;
@@ -98,7 +99,8 @@ internal sealed partial class GoodsPage : Control, IOpenPage
         Lie(_over, new(Edge, TopBar.High + RowHigh + 8, Math.Min(820, Size.X - 2 * Edge), Size.Y - TopBar.High - RowHigh - 8));
         if (_view is not { } view) return;
         LayRow(view);
-        LayList(view);
+        _kit.Turns.Forget(this);
+        _kit.Turns.Take(this, () => LayList(view));
         QueueRedraw();
     }
 
@@ -132,7 +134,13 @@ internal sealed partial class GoodsPage : Control, IOpenPage
 
     private void LayList(GoodsPageView view)
     {
-        foreach (Node old in _list.GetChildren()) old.QueueFree();
+        // All goods are far more cards than one picture has time for: the new ones are laid down one after the other, and the old ones go when the page has turned.
+        Control gone = _list;
+        gone.Visible = false;
+        _kit.Turns.Forget(gone);
+        AddChild(_list = new() { MouseFilter = MouseFilterEnum.Ignore });
+        MoveChild(_list, 0);
+        _kit.Turns.Take(gone, gone.QueueFree);
         const float top = TopBar.High + RowHigh + 20;
         Lie(_list, new(Edge, top, Size.X - 2 * Edge, Size.Y - top - 10));
         Seq<GoodsGroup> groups = Choice.Groups(view, _kit.Book.Say);
@@ -154,8 +162,9 @@ internal sealed partial class GoodsPage : Control, IOpenPage
             else
                 foreach ((int place, GoodCardView card) in group.Goods.Index())
                 {
-                    Vector2 size = new(fit.CardWide, fit.CardHigh);
-                    _list.AddChild(new GoodCard(_kit, card, size, () => _playing.ShowsGood(card.Good.Good)) { Position = (at + new Vector2(place % fit.InARow * (fit.CardWide + GoodsFit.Gap), place / fit.InARow * (fit.CardHigh + GoodsFit.RowGap))).Round() });
+                    (Control list, Vector2 size) = (_list, new(fit.CardWide, fit.CardHigh));
+                    Vector2 where = (at + new Vector2(place % fit.InARow * (fit.CardWide + GoodsFit.Gap), place / fit.InARow * (fit.CardHigh + GoodsFit.RowGap))).Round();
+                    _kit.Turns.Take(list, () => list.AddChild(new GoodCard(_kit, card, size, () => _playing.ShowsGood(card.Good.Good)) { Position = where }));
                 }
         }
 
@@ -171,7 +180,10 @@ internal sealed partial class GoodsPage : Control, IOpenPage
     {
         int inALine = (int)((wide + GoodsFit.SignGap) / (GoodsFit.SignSize + GoodsFit.SignGap));
         foreach ((int place, GoodCardView card) in group.Troubled.Index())
-            _list.AddChild(new TroubledSign(_kit, card, () => _playing.ShowsGood(card.Good.Good)) { Position = at + new Vector2(place % inALine, place / inALine) * (GoodsFit.SignSize + GoodsFit.SignGap) });
+        {
+            (Control list, Vector2 where) = (_list, at + new Vector2(place % inALine, place / inALine) * (GoodsFit.SignSize + GoodsFit.SignGap));
+            _kit.Turns.Take(list, () => list.AddChild(new TroubledSign(_kit, card, () => _playing.ShowsGood(card.Good.Good)) { Position = where }));
+        }
     }
 
     private bool IsClosed(GoodsGroup group) => group.HasHead && _closed.Contains(group.Key);
