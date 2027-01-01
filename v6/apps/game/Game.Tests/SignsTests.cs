@@ -1,12 +1,15 @@
 using System.Text.Json;
 using Misfits.Core;
+using Misfits.Fight;
 using Misfits.Fort;
-using Misfits.Game.People;
+using Misfits.Game.Playback;
 using Misfits.Modules;
+using Misfits.Quests;
 using Misfits.Testing;
 using Misfits.Units;
 using Misfits.Views;
 using Xunit;
+using Signs = Misfits.Game.People.Signs;
 
 namespace Misfits.Game.Tests;
 
@@ -23,6 +26,7 @@ public sealed class SignsTests
         IEnumerable<string> used =
         [
             .. genders.Select(Signs.Of),
+            .. reading.Defs<QuestCondition>().Select(of => Signs.Of(of.Key)),
             .. reading.Defs<Skill>().Select(of => Signs.Of(of.Key)),
             .. reading.Defs<AttributeKind>().Select(of => Signs.Of(of.Key)),
             .. reading.Defs<BuildingKind>().Select(of => Signs.Of(of.Key)),
@@ -32,8 +36,17 @@ public sealed class SignsTests
             .. from gender in genders from of in reading.Defs<Trait>() from kind in new[] { of.Group is TraitGroup.Personality or TraitGroup.Mood ? MarkKind.Character : MarkKind.Body } select Signs.Of(new MarkView(kind, of.Key.Name, reading.NameOf(of.Key)), gender),
             .. new[] { "idle", "in-a-sickbed", "on-vacation", "hurt", "merc", "thrall", "on-a-quest", "captive", "trained-captive", "in-the-squad" }.Select(of => Signs.Is + of),
             .. new[] { "morale", "terror", "gold", "experience", "work", "obedience" }.Select(of => Signs.Numbers + of),
+            .. reading.Defs<Move>().Select(of => MoveSigns.Of(of.Key.Name)),
+            .. reading.Defs<FoeMod>().Select(of => MoveSigns.OfMod(new(of.Key, reading.NameOf(of.Key), reading.AboutMod(of.Key)))),
             "time/weeks-left", "time/calendar",
         ];
         Assert.Equal([], used.Except(drawn));
+    }
+
+    [Fact]
+    public void EveryKindOfEnemyHasItsPicture()
+    {
+        string folder = Path.Combine(TestGame.Folder, "..", "..", "docs", "img", "concept-art", "enemy-type-icons");
+        Assert.Equal([], new TestGame(GameModules.All()).Now.Defs<EnemyKind>().Select(of => of.Key.Name).Except(Directory.GetFiles(folder).Select(Path.GetFileNameWithoutExtension)));
     }
 }

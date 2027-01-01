@@ -31,6 +31,8 @@ internal abstract partial class Scene : Control
     // They walk so many points of the stage in a second, a step is so many centimetres long, and so wide is somebody with all they carry.
     private const float Speed = 750, StepLong = 84, Broad = 260;
     private const float OverTheBars = 70, Edge = 24, StepVolume = .5f;
+    // Between the route and the strip with the squad; where there is neither, all of the page.
+    private static readonly Rect2 OnTheWay = new(Edge, 150, BattleStage.Wide - 2 * Edge, BattleStage.Floor - 150);
     protected static readonly Rect2 Page = new(Edge, 96, BattleStage.Wide - 2 * Edge, BattleStage.High - 96 - Edge);
 
     private readonly ColorRect _dark = new() { Color = Colors.Black, Size = new(BattleStage.Wide, BattleStage.High), MouseFilter = MouseFilterEnum.Ignore };
@@ -39,7 +41,7 @@ internal abstract partial class Scene : Control
     /// <param name="step">How steps sound here.</param>
     /// <param name="behind">What is seen before the sky where the place's picture is open.</param>
     /// <param name="near">How near one looks as it begins.</param>
-    protected Scene(PlayTools tools, StagePlace place, IReadOnlyList<string> foes, string? step, Node2D? behind = null, Standing? stands = null, float near = 1)
+    protected Scene(PlayTools tools, StagePlace place, IReadOnlyList<StageFoe> foes, string? step, Node2D? behind = null, Standing? stands = null, float near = 1)
     {
         (Tools, _step) = (tools, step);
         (Size, MouseFilter) = (new(BattleStage.Wide, BattleStage.High), MouseFilterEnum.Ignore);
@@ -142,7 +144,7 @@ internal abstract partial class Scene : Control
     /// <summary>How large what they say is written here.</summary>
     protected virtual BubbleSize Bubbles => BubbleSize.Large;
     /// <summary>What they say must not leave this.</summary>
-    protected virtual Rect2 RoomFor(Actor who) => Page;
+    protected virtual Rect2 RoomFor(Actor who) => HasBars ? OnTheWay : Page;
     /// <summary>Over their heads are the health bars.</summary>
     protected virtual bool HasBars => true;
 
@@ -167,12 +169,14 @@ internal abstract partial class Scene : Control
     /// <summary>Everything is won: the words on a red ribbon, and all of them celebrate.</summary>
     protected void Cheer(IEnumerable<int> whom)
     {
-        const double Long = 2.6;
+        const double Long = 4.5;
         WonRibbon ribbon = new(Tools.Kit.Book.Say(Line.Of("playback/won")));
         Time.At(At, () =>
         {
+            Front.AddChild(new Snips());
             Front.AddChild(ribbon);
             foreach (int place in whom) Ours(place).Take("celebrate");
+            Tools.Tally.Complete();
         });
         Time.Over(At, .3, share => ribbon.In = share);
         Time.Step(At, At + Long);

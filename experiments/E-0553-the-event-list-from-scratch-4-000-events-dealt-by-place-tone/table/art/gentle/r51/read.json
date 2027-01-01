@@ -1,0 +1,152 @@
+[
+ {
+  "id": "n0099-2",
+  "fault": "The story says the cloud rains on \"his bunk\", so the soaked merc is a man, but the plan shows a woman.",
+  "set": {
+   "people": [
+    [
+     "the soaked merc with the scroll",
+     "catfolk",
+     "man",
+     "slender",
+     "grey cat"
+    ]
+   ]
+  },
+  "serious": 5
+ },
+ {
+  "id": "e8171-4",
+  "fault": "The story turns on the ghosts of the duke's ancestors, made to sit down and talk, but no ghost is in the plan and nobody is behind, so the table would be empty.",
+  "set": {
+   "place": "a ruined palace dining hall, pale see-through ghosts seated along a long table",
+   "behind": "a few",
+   "others": [
+    "elf"
+   ],
+   "people": [
+    [
+     "Ravena, the former shaman, at the head of the table",
+     "wolfkin",
+     "woman",
+     "slender",
+     "wolf, long black hair"
+    ],
+    [
+     "the duke, peeking in",
+     "elf",
+     "man",
+     "hunk",
+     ""
+    ],
+    [
+     "a sulking ghost ancestor, pale blue and see-through, seated at the table",
+     "elf",
+     "woman",
+     "mature",
+     ""
+    ]
+   ]
+  },
+  "serious": 4
+ },
+ {
+  "id": "e6555-2",
+  "fault": "The furious one who pays is the dressmaker, but the plan makes her despairing and puts a furious queen in the shop, who is not there in the story.",
+  "set": {
+   "people": [
+    [
+     "the furious dressmaker, shaking a chewed gown",
+     "wolfkin",
+     "woman",
+     "curvy",
+     "Samoyed, curly white hair"
+    ],
+    [
+     "our merc, listening to her",
+     "elf",
+     "woman",
+     "slender",
+     ""
+    ]
+   ]
+  },
+  "serious": 3
+ },
+ {
+  "id": "n0045-1",
+  "fault": "The cast says everybody except Julien is a woman, and the story calls nobody else \"he\", but the head of one family is a man.",
+  "set": {
+   "people": [
+    [
+     "Julien, the negotiator",
+     "westerner",
+     "man",
+     "hunk",
+     ""
+    ],
+    [
+     "the mother of one family",
+     "orc",
+     "woman",
+     "muscular",
+     ""
+    ],
+    [
+     "the mother of the other family",
+     "southerner",
+     "woman",
+     "mature",
+     ""
+    ]
+   ]
+  },
+  "serious": 2
+ },
+ {
+  "id": "n0045-2",
+  "fault": "The cast says everybody in the picture is a woman, and the story does not call the cook \"he\", but the cook is a man.",
+  "set": {
+   "people": [
+    [
+     "Sigrun, the hoarse bargainer",
+     "northerner",
+     "woman",
+     "curvy",
+     ""
+    ],
+    [
+     "the cook, ladle in hand",
+     "wolfkin",
+     "woman",
+     "plump",
+     "wolf, short brown hair"
+    ]
+   ]
+  },
+  "serious": 2
+ },
+ {
+  "id": "n0045-3",
+  "fault": "The cast says everybody except Faelar is a woman, and the story does not call any sailor \"he\", but the sailor in front is a man.",
+  "set": {
+   "people": [
+    [
+     "Faelar, the bargainer, tasting the old soup",
+     "elf",
+     "man",
+     "hunk",
+     ""
+    ],
+    [
+     "a sailor with crossed arms",
+     "southerner",
+     "woman",
+     "muscular",
+     ""
+    ]
+   ]
+  },
+  "serious": 2
+ }
+]

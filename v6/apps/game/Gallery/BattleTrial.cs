@@ -19,7 +19,7 @@ internal sealed partial class BattleTrial(BattleStage stage, Timeline time, Figh
         FightEnded fight = facts.OfType<FightEnded>().First();
         Figures figures = new(kit.Tables);
         BattleStage stage = new(kit, StagePlace.OnTheWay($"{game.Def(quest.Place).Picture}-{quest.Rooms[fight.Room].Where.OfPlace}"),
-            [.. fight.Bout.Squad.Select(one => $"people/{figures.DrawnAs(game.Unit(one.Unit).Look.Name)}")], [.. fight.Bout.Foes.Select(one => $"enemies/{one.Drawn!.Value.Name}")], sharpness: 1);
+            [.. fight.Bout.Squad.Select(one => $"people/{figures.DrawnAs(game.Unit(one.Unit).Look.Name)}")], [.. fight.Bout.Foes.Select(one => StageFoe.Of(one.Drawn!.Value, one.Rank))], sharpness: 1);
         // What the eye should see, to compare with the film.
         foreach (Blow blow in fight.Record.Blows.Where(blow => blow is not Began)) GD.Print($"{blow}"[..Math.Min(230, $"{blow}".Length)]);
         Timeline time = new();

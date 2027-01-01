@@ -1,0 +1,42 @@
+[
+ {
+  "id": "e6977-2",
+  "fault": "The story has only arachne, the spider women, in the ravine, but the plan puts ordinary human women behind her.",
+  "set": {
+   "behind": "nobody",
+   "others": []
+  },
+  "serious": 2
+ },
+ {
+  "id": "e7961-2",
+  "fault": "The handsome scribe everybody looks at is missing from people, so the gazers behind have nobody to gaze at and the joke is lost.",
+  "set": {
+   "view": "on the two writers, scribe and gazers behind",
+   "people": [
+    [
+     "Astrid, the patient one",
+     "northerner",
+     "woman",
+     "slender",
+     ""
+    ],
+    [
+     "Mirelle, the chaste one",
+     "catfolk",
+     "woman",
+     "curvy",
+     "snow leopard, short white hair"
+    ],
+    [
+     "the handsome scribe, admired by everybody behind",
+     "elf",
+     "woman",
+     "toned",
+     ""
+    ]
+   ]
+  },
+  "serious": 3
+ }
+]

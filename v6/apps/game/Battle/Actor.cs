@@ -39,7 +39,10 @@ internal sealed partial class Actor : Node2D
         _picture = kit.Pictures.Show($"figures/{sheet}", PerPoint * sharpness);
         _picture.Changed += Fill;
         _high = (FeetOf("idle").Y - Math.Max(0, Marks.Point("idle", "crown")?.Y ?? 0)) * PerPoint;
+        float feet = FeetOf("idle").X, whole = Marks.Poses["idle"].Size[0];
+        (Wide, Leftmost) = (whole * PerPoint, (looksLeft ? feet - whole : -feet) * PerPoint);
         AddChild(new Shade { Wide = 46 * centimetre });
+        AddChild(Surround = new() { Body = new(Wide * .8f, _high) });
         AddChild(_body = new(_picture) { Material = _look, TextureFilter = TextureFilterEnum.LinearWithMipmaps });
         AddChild(Aura);
         _bending = new(_look);
@@ -56,9 +59,10 @@ internal sealed partial class Actor : Node2D
     public event Action<string>? Changed;
 
     public Sheet Marks { get; }
+    public Around Surround { get; }
     /// <summary>What lies on them and goes where they go.</summary>
     public EffectPlayer Aura { get; } = new() { MostLasting = 2 };
-    public Vector2 Home { get; init; }
+    public Vector2 Home { get; set; }
     public float Centimetre { get; }
     public bool LooksLeft
     {
@@ -87,6 +91,29 @@ internal sealed partial class Actor : Node2D
     public float PerPoint { get; }
     /// <summary>In centimetres, as they stand at rest.</summary>
     public float Tall => _high / Centimetre;
+
+    /// <summary>How wide they are at rest, with what they hold, and where that begins beside their feet.</summary>
+    public float Wide { get; }
+    public float Leftmost { get; }
+
+    /// <summary>How far they can be pushed aside in this pose before some of it leaves the stage.</summary>
+    public float Within(float push, string pose)
+    {
+        const float Rim = 14;
+        float feet = FeetOf(pose).X, whole = Marks.Poses[pose].Size[0], left = Home.X + (LooksLeft ? feet - whole : -feet) * PerPoint, right = left + whole * PerPoint;
+        float least = Math.Min(0, Rim - left), most = Math.Max(0, BattleStage.Wide - Rim - right);
+        // Who is too wide for where they stand in this pose is drawn in, whether or not they are pushed.
+        if (right > BattleStage.Wide - Rim) return BattleStage.Wide - Rim - right;
+        if (left < Rim) return Rim - left;
+        return Math.Clamp(push, least, most);
+    }
+
+    /// <summary>In centimetres, of somebody who isn't there yet.</summary>
+    public static float TallOf(Tables tables, string sheet)
+    {
+        Sheet marks = Battle.Sheet.Of(tables, sheet);
+        return (marks.Poses["idle"].Low * marks.Poses["idle"].Size[1] - Math.Max(0, marks.Point("idle", "crown")?.Y ?? 0)) / new Figures(tables).OnSheet(sheet, "idle").PerCentimetre;
+    }
 
     /// <summary>Just over their head as they stand at rest: there their bars are, whatever they do.</summary>
     public Vector2 Above => Position + _body.Position - new Vector2(0, _high);

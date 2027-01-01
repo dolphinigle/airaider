@@ -120,6 +120,23 @@ public sealed class ReportTests
         Assert.Equal([_ann], quest.Hurt);
     }
 
+    [Theory]
+    [InlineData(10, 4, 3)]
+    [InlineData(12, 4, 3)]
+    [InlineData(13, 4, null)]
+    [InlineData(0, 4, 0)]
+    public void AGoodIsSoonGoneAtLastWeeksPace(int left, int used, int? weeks)
+    {
+        Key<Good> bread = new("bread");
+        Line why = Line.Of("test/from");
+        _game.Hold(("bread", used));
+        _game.Do(change => change.Use(bread, Much(used), Much(used), why));
+        _game.Do(StockModule.GoodsSpoil);
+        // What comes and goes since then is another week's.
+        _game.Hold(("bread", left));
+        Assert.Equal(weeks, _game.Now.SoonGone().Where(one => one.Good == bread).Select(one => (int?)one.Weeks).SingleOrDefault());
+    }
+
     private static XpGained Held(Id<Unit> unit) => new(unit, Melee, Amount.Zero, Teacher.Work, Unlearned.Full);
 
     private SideQuestDone Done(Asked asks, int gold, Id<Unit>? who = null) => new(new SideQuest(new(1), Board.GoodsAndLoans, asks, _game.Now.Week(), _game.Now.Week(), 0) { Who = who }, Much(gold));

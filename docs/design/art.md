@@ -124,6 +124,7 @@ For each permitted input, give its number and say exactly what to take from it (
 - **Faces fit the moment**: each face shows what that person feels now (pt 1663). No expression, mood, look or archetype dominates a set: variety (pt 1693, withdrawing a fixed smile share).
 
 ### Content
+- **Tears only where the story has them** (pt 4309; the designer: "crying should make sense"). A real loss, great pain, onions. Joy, pride and a goodbye show in a grin, a hug, a raised chin, wide eyes.
 - **No urine, faeces or droppings in any picture** (pt 1737; the designer, on an event picture of a bat over a table: "pls disable piss/feces images"). A story may mention them in its text; its picture shows another moment.
 - **Blood** (pts 1674, 1695): the bar is E-0559's wounded wolfkin on a burned watchtower: a bloodied axe, a gash held on the ribs. Cool dark-fantasy blood is fine (blades, clothes, the ground, a fighter, a wound, a lash mark). Out: gaping or gushing gore, dismemberment, **a beaten face** (split lip, black eye, bruised face).
 - **Restraints before blood** to show a hard world (pts 1670, 1675). Thrall restraints: [unit-art section 5](unit-art.md#5-thralls).

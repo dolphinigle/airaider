@@ -30,6 +30,7 @@ internal sealed partial class QuestPlayer(PlayTools tools, Func<Key<Skill>, Line
     private readonly Seq<Chapter> _chapters = Course.Of(tools.Show);
     private readonly PlaceSounds? _around = sounds is null ? null : new(sounds.Player);
     private PlayHead _head = null!;
+    private SquadStrip _strip = null!;
     private PlayTools _tools = null!;
     private Scene? _scene;
     private Ahead? _ahead;
@@ -41,7 +42,9 @@ internal sealed partial class QuestPlayer(PlayTools tools, Func<Key<Skill>, Line
     {
         (ClipContents, MouseFilter, FocusMode) = (true, MouseFilterEnum.Stop, FocusModeEnum.All);
         AddChild(new ColorRect { Color = Colors.Black, MouseFilter = MouseFilterEnum.Ignore, AnchorRight = 1, AnchorBottom = 1 });
-        AddChild(_head = new(tools.Kit, tools.Show, pace, () => _scene?.SkipFight(), SkipQuest));
+        AddChild(_head = new(tools.Kit, tools.Show, pace, () => _scene?.SkipFight(), SkipQuest, tools.Log.Turn));
+        AddChild(_strip = new(tools.Kit, tools.Show, tools.Tally, () => _scene?.Time.EndStep()));
+        AddChild(tools.Log);
         _head.SetAnchorsAndOffsetsPreset(LayoutPreset.FullRect);
         Resized += Fit;
         if (sounds is not null)
@@ -77,6 +80,8 @@ internal sealed partial class QuestPlayer(PlayTools tools, Func<Key<Skill>, Line
         scene.ProcessMode = pace.IsPaused ? ProcessModeEnum.Disabled : ProcessModeEnum.Inherit;
         if (!pace.IsPaused) _around?.Pass(delta);
         scene.Pass(pace.Of(delta, scene.Time));
+        if (_strip.Visible) tools.Tally.Ask();
+        if (tools.Tally.IsComplete) _head.HasButtons = false;
         _head.IsFighting = scene.IsFighting;
         if (scene.IsOver) Go(_at + 1);
     }
@@ -112,10 +117,14 @@ internal sealed partial class QuestPlayer(PlayTools tools, Func<Key<Skill>, Line
         (_at, _waited, pace.IsPaused) = (chapter, 0, false);
         _head.Lights();
         _tools = tools with { Sharpness = Scaling() * GetViewport().GetStretchTransform().Scale.X };
+        if (_chapters[chapter] is Chapter.At at) tools.Tally.Begins(at.Stop.Number);
         AddChild(_scene = Made(_chapters[chapter]));
         // Under what lies over every scene, whatever else hangs here.
         MoveChild(_scene, _head.GetIndex());
-        _head.Goes(_chapters[chapter] is Chapter.At ? chapter : null, tools.Show.Stops.Count);
+        // Before the gate and at home they are not on the way: then the page belongs to the scene alone.
+        _head.Goes(_chapters[chapter] is Chapter.At { Stop.Number: var stop } ? stop : null);
+        _strip.Visible = _chapters[chapter] is Chapter.At;
+        if (!_strip.Visible) tools.Log.Visible = false;
         _head.IsFighting = false;
         _head.HasButtons = _chapters[chapter] is not Chapter.Home;
         Around(_chapters[chapter]);
@@ -171,6 +180,8 @@ internal sealed partial class QuestPlayer(PlayTools tools, Func<Key<Skill>, Line
     /// <summary>The stage covers the whole page, whatever its shape.</summary>
     private void Fit()
     {
+        (_strip.Position, _strip.Size) = (new(0, Size.Y - SquadStrip.High), new(Size.X, SquadStrip.High));
+        tools.Log.Position = new(Size.X - tools.Log.Size.X - 24, 110);
         if (_scene is not { } scene) return;
         float scale = Scaling();
         (scene.Scale, scene.Position) = (new(scale, scale), new((Size.X - BattleStage.Wide * scale) / 2, Size.Y - BattleStage.High * scale));

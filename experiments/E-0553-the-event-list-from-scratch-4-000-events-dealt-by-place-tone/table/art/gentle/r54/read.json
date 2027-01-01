@@ -1,0 +1,48 @@
+[
+ {
+  "id": "n0898t3b-2",
+  "fault": "The story calls the bowing friend \"she\" (\"Then she asked if the lady would now come\"), but the plan makes the friend a man.",
+  "set": {
+   "people": [
+    [
+     "the merc playing the lady",
+     "catfolk",
+     "woman",
+     "curvy",
+     "tiger, short orange hair"
+    ],
+    [
+     "her friend, bowing",
+     "orc",
+     "woman",
+     "toned",
+     ""
+    ]
+   ]
+  },
+  "serious": 4
+ },
+ {
+  "id": "n0315-1",
+  "fault": "The healer is a man in the plan, but the story does not give the healer's sex and the cast says everybody except {A} is a woman.",
+  "set": {
+   "people": [
+    [
+     "Bashir, leaping over the bench",
+     "catfolk",
+     "man",
+     "hunk",
+     "white tiger"
+    ],
+    [
+     "the startled healer",
+     "westerner",
+     "woman",
+     "curvy",
+     ""
+    ]
+   ]
+  },
+  "serious": 3
+ }
+]

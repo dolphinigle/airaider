@@ -7,49 +7,57 @@ using Type = Misfits.Game.Kit.Type;
 
 namespace Misfits.Game.Playback;
 
-/// <summary>What lies over every scene: the quest's name and how far they are, the music's name, and how it is played. Nothing of it hides anybody.</summary>
+/// <summary>What lies over the top of every scene: what lies on the quest, its name and its way, and how it is played (picture midquest-1; its measures: v6-midquest-measures.md).</summary>
 internal sealed partial class PlayHead : Control
 {
-    private const float Edge = 20, Apart = 8, BetweenGroups = 20;
-    private const int Outline = 8;
+    private const float Edge = 22, Middle = 49, PieceDown = 124, TitleDown = 38, PlaceDown = 66, RailDown = 68;
+    private const int Outline = 9;
     private readonly string _title, _place;
-    private readonly KitTools _kit;
     private readonly Pace _pace;
     private readonly Recording _none = new("", "", "", 0, "", "", "", "");
-    private readonly HBoxContainer _buttons = new() { MouseFilter = MouseFilterEnum.Ignore };
+    private readonly Control _buttons = new() { MouseFilter = MouseFilterEnum.Ignore };
     private readonly Dictionary<int, PaceButton> _speeds = [];
     private readonly PaceButton _auto, _pause, _battle;
+    private readonly QuestSigns _signs;
+    private readonly RouteRail _rail;
     private Recording? _piece;
-    private string _far = "";
 
-    public PlayHead(KitTools kit, QuestShow show, Pace pace, Action skipBattle, Action skipQuest)
+    public PlayHead(KitTools kit, QuestShow show, Pace pace, Action skipBattle, Action skipQuest, Action showsLog)
     {
-        (_kit, _pace, _title, _place, MouseFilter) = (kit, pace, kit.Book.Say(show.Called), kit.Book.Say(show.Place), MouseFilterEnum.Ignore);
-        _buttons.AddThemeConstantOverride("separation", (int)Apart);
-        // At the free end of the row, as it is only there in a battle.
-        Add(_battle = new(kit, Line.Of("playback/skip-battle"), skipBattle));
-        foreach (int speed in Pace.Speeds) Add(_speeds[speed] = new(kit, new Line("playback/speed", [new("times", Amount.Of(speed))]), () => Set(() => pace.Speed = speed)));
-        Add(_auto = new(kit, Line.Of("playback/auto"), () => Set(() => pace.IsAuto = !pace.IsAuto)));
-        Add(_pause = new(kit, Line.Of("playback/pause"), () => Set(() => pace.IsPaused = !pace.IsPaused)));
-        _buttons.AddChild(new Control { CustomMinimumSize = new(BetweenGroups, 0), MouseFilter = MouseFilterEnum.Ignore });
-        Add(new(kit, Line.Of("playback/skip-quest"), skipQuest));
+        (_pace, _title, _place, MouseFilter) = (pace, kit.Book.Say(show.Called), kit.Book.Say(show.Place), MouseFilterEnum.Ignore);
+        AddChild(_signs = new(kit, show) { Position = new(Edge, Middle - 36) });
+        AddChild(_rail = new(kit, show));
+        // From the right edge, as on the picture; the battle's own button stands before the quest's.
+        Add(_battle = new(kit, PaceSign.SkipBattle, Line.Of("playback/skip-battle"), skipBattle), 222);
+        float[] speeds = [608, 542, 476];
+        foreach ((int number, int speed) in Pace.Speeds.Index())
+            Add(_speeds[speed] = new(kit, PaceSign.Word, new Line("playback/speed", [new("times", Amount.Of(speed))]), () => Set(() => pace.Speed = speed)), speeds[number]);
+        Add(_auto = new(kit, PaceSign.Auto, Line.Of("playback/auto"), () => Set(() => pace.IsAuto = !pace.IsAuto)), 376);
+        Add(_pause = new(kit, PaceSign.Pause, Line.Of("playback/pause"), () => Set(() => pace.IsPaused = !pace.IsPaused)), 294);
+        Add(new(kit, PaceSign.Log, Line.Of("playback/log"), showsLog), 57);
+        Add(new(kit, PaceSign.SkipQuest, Line.Of("playback/skip-quest"), skipQuest), 152);
+        _buttons.Draw += () => { foreach (float at in new[] { 658f, 106f }) _buttons.DrawLine(new(-at, 16), new(-at, 82), Colours.Gilt with { A = .7f }, 2); };
         AddChild(_buttons);
         Resized += Place;
-        _buttons.Resized += Place;
         Lights();
 
-        void Add(PaceButton button) => _buttons.AddChild(button);
+        void Add(PaceButton button, float fromRight)
+        {
+            button.Position = new(-fromRight - button.Size.X / 2, Middle - button.Size.Y / 2);
+            _buttons.AddChild(button);
+        }
     }
 
     /// <summary>There is something to skip and to hurry.</summary>
     public bool HasButtons { set => _buttons.Visible = value; }
     /// <summary>Only then there is a battle to skip. No other button moves for it.</summary>
-    public bool IsFighting { set => (_battle.Modulate, _battle.MouseFilter) = value ? (Colors.White, MouseFilterEnum.Stop) : (Colors.Transparent, MouseFilterEnum.Ignore); }
+    public bool IsFighting { set => (_battle.Modulate, _battle.MouseFilter) = value ? (Colors.White, MouseFilterEnum.Stop) : (new(1, 1, 1, .3f), MouseFilterEnum.Ignore); }
 
-    /// <param name="stop">From 1. None: they are not on the way.</param>
-    public void Goes(int? stop, int of)
+    /// <param name="stop">From 0. None: they are not on the way.</param>
+    public void Goes(int? stop)
     {
-        _far = stop is { } at ? _kit.Book.Say(new Line("playback/far", [new("stop", Amount.Of(at)), new("of", Amount.Of(of))])) : "";
+        (_rail.Visible, _signs.Visible) = (stop is not null, stop is not null);
+        if (stop is { } at) _rail.Goes(at);
         QueueRedraw();
     }
 
@@ -63,19 +71,24 @@ internal sealed partial class PlayHead : Control
 
     public override void _Draw()
     {
-        Write(_title, Weight.Heavy, TextSize.Title, 50, Colours.Card, HorizontalAlignment.Center);
-        string below = (_title == _place, _far) switch { (true, var far) => far, (_, "") => _place, _ => $"{_place} · {_far}" };
-        Write(below, Weight.Bold, TextSize.Plain, 80, Colours.Gilt, HorizontalAlignment.Center);
-        if (_piece is not { Title: not "" } piece) return;
-        Write($"♪ {piece.Title}", Weight.Bold, TextSize.Plain, 36, Colours.Card, HorizontalAlignment.Left);
-        Write(piece.Artist, Weight.Plain, TextSize.Small, 60, Colours.Card, HorizontalAlignment.Left);
+        // So that the writing is read on any sky.
+        DrawTextureRect(Shade, new(0, 0, Size.X, 210), false);
+        Write(_title, Weight.Heavy, TextSize.Title, TitleDown, Colours.OnDark, HorizontalAlignment.Center);
+        if (_title != _place) Write(_place, Weight.Bold, TextSize.Strong, PlaceDown, Colours.Gilt, HorizontalAlignment.Center);
+        if (_piece is { Title: not "" } piece) Write($"♪ {piece.Title}  {piece.Artist}", Weight.Bold, TextSize.Small, PieceDown, Colours.OnDark, HorizontalAlignment.Left);
     }
+
+    private static readonly GradientTexture2D Shade = new() { Width = 8, Height = 128, FillFrom = Vector2.Zero, FillTo = new(0, 1), Gradient = new() { Colors = [new(.05f, .03f, .08f, .62f), new(.05f, .03f, .08f, 0)], Offsets = [0, 1] } };
 
     private void Write(string text, Weight weight, TextSize size, float down, Color ink, HorizontalAlignment align)
     {
         Font font = Type.Of(weight);
-        DrawStringOutline(font, new(Edge, down), text, align, Size.X - 2 * Edge, (int)size, Outline, Colours.Ink);
-        DrawString(font, new(Edge, down), text, align, Size.X - 2 * Edge, (int)size, ink);
+        // Between the signs and the buttons; a long name of a quest gets smaller.
+        float room = align == HorizontalAlignment.Center ? Size.X - 2 * 670 : Size.X / 3, left = align == HorizontalAlignment.Center ? 670 : Edge;
+        int tall = (int)size;
+        while (tall > (int)TextSize.Small && font.GetStringSize(text, fontSize: tall).X > room) tall--;
+        DrawStringOutline(font, new(left, down), text, align, room, tall, Outline, Colours.Ink);
+        DrawString(font, new(left, down), text, align, room, tall, ink);
     }
 
     private void Set(Action choice)
@@ -91,5 +104,9 @@ internal sealed partial class PlayHead : Control
         (_auto.IsLit, _pause.IsLit) = (_pace.IsAuto, _pace.IsPaused);
     }
 
-    private void Place() => _buttons.Position = new(Size.X - _buttons.Size.X - Edge, Edge);
+    private void Place()
+    {
+        _buttons.Position = new(Size.X, 0);
+        _rail.Position = new((Size.X - 570) / 2 - 20, RailDown);
+    }
 }

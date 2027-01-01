@@ -1,0 +1,132 @@
+[
+ {
+  "id": "n0123-18",
+  "fault": "The story's moment is {A} with the father, who laughs and shows her the letter. He is missing from the picture, and Neva, who had only written to him, stands there instead.",
+  "set": {
+   "view": "medium, from the side, the letter between them",
+   "people": [
+    [
+     "Samira, the merc who walked for two days, staring at the letter",
+     "southerner",
+     "woman",
+     "toned",
+     ""
+    ],
+    [
+     "the laughing old father of her lover, showing her the letter",
+     "catfolk",
+     "man",
+     "mature",
+     "snow leopard"
+    ]
+   ]
+  },
+  "serious": 4
+ },
+ {
+  "id": "n0576-1",
+  "fault": "The guard is a man, but the story never calls the guard he, so by the cast the guard must be a woman.",
+  "set": {
+   "people": [
+    [
+     "Tavi, the new thrall",
+     "catfolk",
+     "man",
+     "bara",
+     "snow leopard"
+    ],
+    [
+     "the guard asking him",
+     "easterner",
+     "woman",
+     "toned",
+     ""
+    ]
+   ]
+  },
+  "serious": 3
+ },
+ {
+  "id": "e1917-4",
+  "fault": "The despairing merc is a man, but the story calls only the tax collector he, so by the cast the merc must be a woman.",
+  "set": {
+   "people": [
+    [
+     "Yuna, the resentful thrall",
+     "easterner",
+     "woman",
+     "slender",
+     ""
+    ],
+    [
+     "the tax collector",
+     "elf",
+     "man",
+     "slender",
+     ""
+    ],
+    [
+     "the despairing merc",
+     "northerner",
+     "woman",
+     "curvy",
+     ""
+    ]
+   ]
+  },
+  "serious": 3
+ },
+ {
+  "id": "n0064-3",
+  "fault": "The two woken mercs are men, but the story calls only {A} he, so by the cast they must be women.",
+  "set": {
+   "people": [
+    [
+     "Mogrim, the whispering new merc",
+     "orc",
+     "man",
+     "bara",
+     ""
+    ],
+    [
+     "a startled merc in her bunk",
+     "dragonkin",
+     "woman",
+     "toned",
+     "short red hair, dark dragon horns and a thick red dragon tail covered in scales, with a blade tip"
+    ],
+    [
+     "a sleepy merc in the next bunk",
+     "easterner",
+     "woman",
+     "slender",
+     ""
+    ]
+   ]
+  },
+  "serious": 3
+ },
+ {
+  "id": "n0064-4",
+  "fault": "The captain is a man, but the story never calls the captain he, so by the cast the captain must be a woman.",
+  "set": {
+   "people": [
+    [
+     "Ghazra, the cheering orc",
+     "orc",
+     "woman",
+     "curvy",
+     ""
+    ],
+    [
+     "the captain",
+     "northerner",
+     "woman",
+     "muscular",
+     ""
+    ]
+   ]
+  },
+  "serious": 3
+ }
+]

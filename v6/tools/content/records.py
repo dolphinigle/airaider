@@ -144,7 +144,7 @@ STEPS = {
     'w2': [some_upgrades('work-toggle', 'need-toggle', atLeast=2, inOneBuilding=True), some_upgrades('supplies')],
     'w3': [told('GoldLevelRaised'), efficiency(2.5)],
     'n1': [said('NeedsServed', whose='merc', atLeast=1), said('NeedsServed', whose='merc', atLeast=3), level('merc', 4)],
-    'n2': [said('FoodLastsTheWinter'), said('NobodyHungryAllWinter')],
+    'n2': [[said('SeasonIs', season='autumn'), said('FoodLastsThrough', season='winter')], [told('SeasonTurned'), said('NobodyWentHungryIn', season='winter')]],
     'n3': [somebody_works_in(MORALE), some_upgrades('need-toggle', **{'for': MORALE}), said('SomeGoodIsOff', whose='merc'), level('merc', 7)],
     'n4': [level('merc', number) for number in (10, 15, 20)],
     'e1': [told('UnitHired'), stands('inn'), stands('dormitory', rooms=2), manpower(6)],
@@ -212,7 +212,6 @@ APPEARS = {
 # The families that don't simply open with their first goal (UNLOCK).
 OPENS = {'e': [told('FindCame', kind='recruit')], 'o': [told('FirstFind')], 'r': [told('RelicGained')], 'x': [told('ItemGained')], 'c': [tier('Noticed')]}
 FROM_START = 'q1'
-NOT_DRAWN = {'The first vacation', 'Old friends'}  # v6-todo B61: no decoration is drawn for them yet
 
 # Title, what is added up, who it is for (events.md, "Eight awards").
 AWARDS = [('Best Fighter', 'damageDealt', None), ('Best Worker', 'workDone', 'merc'), ('Best Thrall', 'workDone', 'thrall'), ('Toughest', 'damageTaken', None), ('Quick Thinker', 'checksPassed', None),
@@ -229,7 +228,7 @@ def goals():
         if not len(steps) == len(whens) == len(leads):
             stop(f'{name}: {len(steps)} steps, {len(whens)} conditions, {len(leads)} buttons')
         steps_in_all += len(steps)
-        if (name not in wins) != (name in NOT_DRAWN):
+        if name not in wins:
             stop(f'{name}: which decoration?')
         made = [{'name': key(text.replace('’', '')), 'when': when if isinstance(when, list) else [when], 'leadsTo': leads_to, **({'isExplained': True} if how else {})}
                 for (text, how), when, leads_to in zip(steps, whens, leads)]

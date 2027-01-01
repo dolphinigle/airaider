@@ -1,46 +1,85 @@
 using Godot;
 using Misfits.Core;
 using Misfits.Game.Kit;
+using Misfits.Game.Kit.Layers;
 using Misfits.Game.Kit.Pieces;
+using Type = Misfits.Game.Kit.Type;
 
 namespace Misfits.Game.Playback;
 
-/// <summary>A small dark button over the stage that says in words what it does.</summary>
+/// <summary>What is drawn on a round button of a watched quest.</summary>
+internal enum PaceSign { Word, Auto, Pause, SkipBattle, SkipQuest, Log }
+
+/// <summary>A round dark button with a bronze rim over a painted scene, which burns while what it stands for is so (picture midquest-1).</summary>
 internal sealed partial class PaceButton : Pressable
 {
-    private const float High = 42, Beside = 14;
-    private readonly Words _words;
+    public const float Small = 58, Large = 70;
+    private static readonly Color Bronze = new("#a9763f"), Ember = new("#ff9a33"), Glass = new("#211a20f0");
+    private readonly PaceSign _sign;
+    private readonly string _word;
 
-    public PaceButton(KitTools kit, Line says, Action does) : base(kit, does)
+    /// <param name="name">What it says under the pointer; of a speed and of Auto it stands on the button too.</param>
+    public PaceButton(KitTools kit, PaceSign sign, Line name, Action does) : base(kit, does)
     {
-        AddChild(_words = new(kit, says, TextSize.Plain, Weight.Bold) { Ink = Colours.OnDark, Align = HorizontalAlignment.Center });
-        CustomMinimumSize = new(Words.WidthOf(_words.Text, TextSize.Plain, Weight.Bold) + 2 * Beside, High);
-        // The space bar belongs to the whole page.
-        FocusMode = FocusModeEnum.None;
-        Resized += () => _words.Size = Size;
+        (_sign, _word, Tip) = (sign, kit.Book.Say(name), new Tip(name));
+        float wide = sign is PaceSign.Auto or PaceSign.Log ? Large : Small;
+        (Size, CustomMinimumSize) = (new(wide, wide), new(wide, wide));
+        if (sign == PaceSign.Log) AddChild(new Icon(kit, "buttons/quest-log", null) { CustomMinimumSize = Vector2.Zero, Position = new(15, 15), Size = new(wide - 30, wide - 30) });
     }
 
-    protected override string PressSound => "toggle";
-
+    /// <summary>Just so it is being played now.</summary>
     public bool IsLit
     {
         get;
         set
         {
             if (field == value) return;
-            (field, _words.Ink) = (value, value ? Colours.Ink : Colours.OnDark);
+            field = value;
             QueueRedraw();
         }
     }
 
     public override void _Draw()
     {
-        StyleBoxFlat plate = new() { BgColor = IsLit ? Colours.Lit : Colours.Plate, BorderColor = IsLit ? Colours.Ink : Colours.Gilt, AntiAliasing = true };
-        if (State == PressState.Under) plate.BgColor = plate.BgColor.Lightened(.16f);
-        if (State == PressState.Pressed) plate.BgColor = plate.BgColor.Darkened(.16f);
-        plate.SetBorderWidthAll(2);
-        plate.SetCornerRadiusAll(10);
-        DrawStyleBox(plate, new(Vector2.Zero, Size));
+        Vector2 middle = Size / 2;
+        float round = Size.X / 2 - 3;
+        Color ink = State == PressState.Impossible ? Colours.OnDark with { A = .35f } : Colours.OnDark;
+        if (IsLit) for (int ring = 4; ring > 0; ring--) DrawCircle(middle, round + ring * 2.5f, Ember with { A = .13f }, antialiased: true);
+        DrawCircle(middle, round, State == PressState.Under ? Glass.Lightened(.18f) : State == PressState.Pressed ? Glass.Darkened(.4f) : Glass, antialiased: true);
+        DrawArc(middle, round, 0, MathF.Tau, 64, IsLit ? Ember : Bronze, IsLit ? 4 : 3, antialiased: true);
+        DrawFocus(new Rect2(Vector2.Zero, Size).Grow(-4));
+        switch (_sign)
+        {
+            case PaceSign.Word: Write(_word, TextSize.Plain, middle.Y); break;
+            case PaceSign.Auto:
+                DrawArc(middle - new Vector2(0, 6), 19, MathF.PI * 1.05f, MathF.PI * 1.9f, 24, ink, 3.5f, antialiased: true);
+                Play(middle + new Vector2(1, -7), 9);
+                Write(_word, TextSize.Small, Size.Y - 17);
+                break;
+            case PaceSign.Pause:
+                DrawRect(new(middle + new Vector2(-9, -10), new(6, 20)), ink);
+                DrawRect(new(middle + new Vector2(3, -10), new(6, 20)), ink);
+                break;
+            case PaceSign.SkipBattle:
+                Play(middle + new Vector2(-7, 0), 10);
+                Play(middle + new Vector2(8, 0), 10);
+                break;
+            case PaceSign.SkipQuest:
+                Play(middle + new Vector2(-11, 0), 9);
+                Play(middle + new Vector2(2, 0), 9);
+                DrawRect(new(middle + new Vector2(11, -10), new(4, 20)), ink);
+                break;
+        }
+
+        void Play(Vector2 at, float half) => DrawColoredPolygon([at + new Vector2(-half * .7f, -half), at + new Vector2(half * .9f, 0), at + new Vector2(-half * .7f, half)], ink);
+
+        void Write(string text, TextSize size, float down)
+        {
+            Font font = Type.Of(Weight.Heavy);
+            Vector2 at = new(0, down + font.GetAscent((int)size) / 2 - 3);
+            DrawStringOutline(font, at, text, HorizontalAlignment.Center, Size.X, (int)size, 6, Colours.Ink);
+            DrawString(font, at, text, HorizontalAlignment.Center, Size.X, (int)size, ink);
+        }
     }
 
     protected override void Changed() => QueueRedraw();

@@ -42,6 +42,37 @@ public sealed class QuestShowTests
     }
 
     [Fact]
+    public void TheWayIsRetracedAsItWasWalked()
+    {
+        foreach (bool isHopeless in new[] { false, true })
+        {
+            (QuestShow show, _, Seq<Fact> facts) = Watched(isHopeless);
+            Walk walk = facts.OfType<QuestEnded>().Single().Walk, traced = show.Walks[^1];
+            Assert.Equal(show.Stops.Count + 1, show.Walks.Count);
+            Assert.Equal((walk.Rooms, walk.Strength, walk.Gold, walk.Loot, walk.End, walk.Squad), (traced.Rooms, traced.Strength, traced.Gold, traced.Loot, traced.End, traced.Squad));
+            Assert.Equal(walk.Fights.Select(fight => fight.Squad), traced.Fights.Select(fight => fight.Squad));
+            Assert.Equal(show.Stops.Select(stop => stop.Hp), show.Walks.SkipLast(1).Select(one => one.Squad.Select(walker => walker.Hp).ToSeq()));
+        }
+    }
+
+    [Fact]
+    public void TheChanceGoesOnFromWhereTheyAre()
+    {
+        (QuestShow show, _, _) = Watched();
+        TestGame game = FullFort.LeavingFor(new("the-captured-fort"), Fighters);
+        Reading beside = game.Beside();
+        Assert.Equal(beside.Get(Chances.OfSquad, (show.Quest.Id, show.Walks[0].Squad.Select(walker => new Goer(walker.Unit, walker.Item)).ToSeq()))!.Won, beside.Get(Chances.OnTheWay, new(show.Walks[0])));
+        Assert.Equal(show.Home.IsWon ? Share.All : Share.None, beside.Get(Chances.OnTheWay, new(show.Walks[^1])));
+        int last = show.Stops.AsEnumerable().Index().Last(stop => stop.Item is FightStop).Index;
+        Walk at = show.Walks[last];
+        int foes = ((FightStop)show.Stops[last]).Foes.Count;
+        Share Won(Share left) => beside.Get(Chances.OnTheWay, new(at, Enumerable.Repeat(left, foes).ToSeq()));
+        Assert.True(Won(Share.Percent(1)) >= Won(Share.All));
+        // Nobody of them stands any more.
+        Assert.Equal(Share.None, beside.Get(Chances.OnTheWay, new(at with { Squad = at.Squad.Select(walker => walker with { Hp = Amount.Zero }).ToSeq() }, Enumerable.Repeat(Share.All, foes).ToSeq())));
+    }
+
+    [Fact]
     public void EveryWordIsHeardOnce()
     {
         (QuestShow show, TestGame game, _) = Watched();

@@ -1,0 +1,108 @@
+[
+ {
+  "id": "e0710-3",
+  "fault": "The healer is a man, but the story never calls the healer \"he\", so by the cast she must be a woman.",
+  "set": {
+   "people": [
+    [
+     "Amara, the thrall in the sickbed",
+     "southerner",
+     "woman",
+     "curvy",
+     ""
+    ],
+    [
+     "the worried healer",
+     "wolfkin",
+     "woman",
+     "voluptuous",
+     "white wolf, long white hair"
+    ]
+   ]
+  },
+  "serious": 3
+ },
+ {
+  "id": "e4915-3",
+  "fault": "The guard under the bedsheet is a man, but the story never calls the guard \"he\", so by the cast she must be a woman.",
+  "set": {
+   "people": [
+    [
+     "Ghara, the defiant thrall",
+     "orc",
+     "woman",
+     "toned",
+     ""
+    ],
+    [
+     "Thalion, the thrall who was a priest",
+     "elf",
+     "man",
+     "lean",
+     ""
+    ],
+    [
+     "the embarrassed guard, half out of her bedsheet",
+     "northerner",
+     "woman",
+     "curvy",
+     ""
+    ]
+   ]
+  },
+  "serious": 3
+ },
+ {
+  "id": "e6604-1",
+  "fault": "Death, whom the whole story turns on and who waits beside Kenji, is missing from the people.",
+  "set": {
+   "people": [
+    [
+     "Kenji, the overseer, politely sharing his bench with Death",
+     "easterner",
+     "man",
+     "hunk",
+     ""
+    ],
+    [
+     "Death, waiting on the bench, a pale gaunt figure in a hooded black robe with a scythe",
+     "westerner",
+     "man",
+     "lean",
+     ""
+    ]
+   ]
+  },
+  "serious": 5
+ },
+ {
+  "id": "e4811-4",
+  "fault": "The guard at the table and the thrall in the doorway are men, but the story calls neither \"he\", so by the cast both must be women.",
+  "set": {
+   "people": [
+    [
+     "a smug guard at the table",
+     "orc",
+     "woman",
+     "voluptuous",
+     ""
+    ],
+    [
+     "a thrall frozen in the doorway",
+     "southerner",
+     "woman",
+     "toned",
+     ""
+    ],
+    [
+     "Mei, the brainwashed thrall, standing blankly by the guards",
+     "easterner",
+     "woman",
+     "slender",
+     ""
+    ]
+   ]
+  },
+  "serious": 3
+ }
+]

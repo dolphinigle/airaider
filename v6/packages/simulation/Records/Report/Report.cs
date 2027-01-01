@@ -1,5 +1,6 @@
 using Misfits.Calendar;
 using Misfits.Core;
+using Misfits.Events;
 using Misfits.Fight;
 using Misfits.Finds;
 using Misfits.Fort;
@@ -45,7 +46,7 @@ public sealed record WorkedElsewhere(Id<Unit> Unit, Amount Gold);
 
 /// <param name="Where">What it is called where it happened.</param>
 /// <param name="MostValuable">None: they were alone, or nobody did anything.</param>
-public sealed record QuestInBrief(Key<Place> Place, Line Where, Key<Difficulty> Difficulty, bool IsWon, Seq<Id<Unit>> Squad, Id<Unit>? MostValuable, Seq<Id<Unit>> Hurt, Amount Gold, Seq<Loot> Loot);
+public sealed record QuestInBrief(Key<Place> Place, Line Where, Key<Difficulty> Difficulty, bool IsRaid, bool IsWon, Seq<Id<Unit>> Squad, Id<Unit>? MostValuable, Seq<Id<Unit>> Hurt, Amount Gold, Seq<Loot> Loot);
 
 public static class Reports
 {
@@ -62,10 +63,10 @@ public static class Reports
         Seq<HeardFact> heard = now.HeardSoFar();
         Seq<Fact> facts = heard.Select(one => one.Of).Where(Hearing.IsForReport).ToSeq();
         IEnumerable<FittingComment> worthAWord = heard.Where(one => one.News.Count == 0).SelectMany(one => one.Comments).Concat(Hearing.OnHowThingsStand(now));
-        change.Set(RecordState.Report, new(new(week, facts, now.Comment(change.Dice("who speaks in the report", week), worthAWord, now.The<RecordNumbers>().CommentsInReport))));
+        change.Set(RecordState.Report, new(new(week, facts, now.Comment(change.Dice("who speaks in the report", week), worthAWord.Select(one => (one, one)), now.The<RecordNumbers>().CommentsInReport, spoke: []).Select(one => one.Says).ToSeq())));
         change.Put(RecordState.Weeks, week, Brief(now, facts));
         // The newspaper takes what is left.
-        change.Set(RecordState.Heard, new(heard.Where(one => one.News.Count > 0).ToSeq()));
+        change.Set(RecordState.Heard, new(heard.Where(one => one.News.Count > 0).Select(one => one with { IsReported = true }).ToSeq()));
     }
 
     private static WeekInBrief Brief(Reading reading, Seq<Fact> facts)
@@ -100,7 +101,7 @@ public static class Reports
     {
         (Walk walk, Quest quest) = (ended.Walk, ended.Walk.Quest);
         Seq<Id<Unit>> squad = walk.Squad.Select(walker => walker.Unit).ToSeq();
-        return new(quest.Place, reading.CalledOf(quest), quest.Difficulty, walk.IsWon, squad, walk.MostValuable, facts.OfType<Wounded>().Select(one => one.Unit).Where(squad.Contains).Distinct().ToSeq(), ended.Gold, walk.Loot);
+        return new(quest.Place, reading.CalledOf(quest), quest.Difficulty, reading.StoryOfCard(quest.Id)?.Of is RaidCame or CollectorsCame, walk.IsWon, squad, walk.MostValuable, facts.OfType<Wounded>().Select(one => one.Unit).Where(squad.Contains).Distinct().ToSeq(), ended.Gold, walk.Loot);
     }
 
     private static Amount? Average(Reading reading, Seq<Id<Unit>> of) => of.Count == 0 ? null : SumOf(of.Select(unit => reading.SpiritsNow(unit).Points)) / Amount.Of(of.Count);

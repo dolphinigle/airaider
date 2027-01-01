@@ -19,4 +19,8 @@ internal static class RecordState
     public static readonly Pen<Heard> Heard = new("heard", 1, new([]));
     public static readonly Pen<ReportKept> Report = new("report", 1, new(Last: null));
     public static readonly TablePen<int, WeekInBrief> Weeks = new("weeks", 1);
+    public static readonly TablePen<int, Paper> Papers = new("papers", 1);
+    public static readonly TablePen<int, YearRemarks> SaidOnYears = new("said-on-years", 1);
+    public static readonly TablePen<Key<News>, TimesTold> NewsTold = new("small-news-told", 1);
+    public static readonly TablePen<Key<Engraving>, Printed> Engraved = new("engravings-printed", 1);
 }

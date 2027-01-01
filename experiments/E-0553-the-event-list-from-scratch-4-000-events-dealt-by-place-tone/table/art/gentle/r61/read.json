@@ -1,0 +1,42 @@
+[
+ {
+  "id": "n0675-1",
+  "fault": "The cast says everybody except Halvard is a woman, and the story calls nobody else \"he\", but the roommate in front is a man.",
+  "set": {
+   "people": [
+    [
+     "Halvard, the new merc, brush still in hand, embarrassed",
+     "northerner",
+     "man",
+     "bara",
+     ""
+    ],
+    [
+     "a delighted roommate holding her boots",
+     "catfolk",
+     "woman",
+     "curvy",
+     "snow leopard, long silver hair"
+    ]
+   ]
+  },
+  "serious": 4
+ },
+ {
+  "id": "e6969-1",
+  "fault": "The story says the new moon is still two weeks away, so the moon must be about full, but the plan shows a thin waning moon.",
+  "set": {
+   "hour": "night, bright full moon, silver mist"
+  },
+  "serious": 3
+ },
+ {
+  "id": "e6554-1",
+  "fault": "The story says the coffin maker came to us with his savings, but the plan sets the scene in his own workshop among the coffins.",
+  "set": {
+   "place": "a plain fort office with a heavy table and weapons on the wall",
+   "view": "waist-up, across the table"
+  },
+  "serious": 4
+ }
+]

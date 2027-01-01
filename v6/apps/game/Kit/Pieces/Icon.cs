@@ -1,3 +1,4 @@
+using Godot;
 using Misfits.Core;
 using Misfits.Game.Kit.Layers;
 
@@ -12,7 +13,9 @@ public sealed partial class Icon : PictureBox
 {
     /// <param name="key">Which: "company-numbers/gold".</param>
     /// <param name="name">Null: it stands beside it.</param>
-    public Icon(KitTools kit, string key, Line? name, IconSize size = IconSize.Usual) : base(kit, "icons/" + key)
+    public Icon(KitTools kit, string key, Line? name, IconSize size = IconSize.Usual) : this(name, kit, "icons/" + key, size) { }
+
+    private Icon(Line? name, KitTools kit, string picture, IconSize size) : base(kit, picture)
     {
         CustomMinimumSize = new((float)size, (float)size);
         SizeFlagsVertical = SizeFlags.ShrinkCenter;
@@ -22,6 +25,9 @@ public sealed partial class Icon : PictureBox
         TreeExiting += () => kit.Tips.Hide(this);
         Says = name;
     }
+
+    /// <summary>A small picture that isn't among the woodcuts: "types/bandits".</summary>
+    public static Icon OfPicture(KitTools kit, string picture, Line? name, Rect2 place) => new(name, kit, picture, IconSize.Usual) { CustomMinimumSize = Vector2.Zero, Position = place.Position, Size = place.Size };
 
     /// <summary>What it says under the pointer.</summary>
     public Line? Says

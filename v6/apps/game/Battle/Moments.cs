@@ -1,0 +1,107 @@
+using Godot;
+using Misfits.Fight;
+using Misfits.Game.Kit;
+using Side = Misfits.Fight.Side;
+using Time = Misfits.Fight.Time;
+
+namespace Misfits.Game.Battle;
+
+/// <summary>What a fighter of ours is shown by when the picture is held for them.</summary>
+/// <param name="Move">What their attack is called.</param>
+internal sealed record HeroLook(string Sheet, string Name, string Move, Color Rim);
+
+/// <summary>
+/// The great moments of a fight, in which everything stands still: the blow that fells a boss, one of ours who falls, a move that is announced
+/// (pictures midquest-4, 5, 6 and 8). The director says when; here is only what is seen. When a move is announced is Claude's: the first
+/// critical blow of each of ours that hits hard, once a fight.
+/// </summary>
+internal sealed class Moments(KitTools kit, BattleStage stage, Timeline time, IReadOnlyList<HeroLook> squad, BossBar? bossBar, BattleRecord record, float sharpness)
+{
+    /// <summary>So long a killing blow stands in black and red, and so long it is held in all after that.</summary>
+    public const float Red = .75f, Kills = 2.1f, Falls = 1.05f;
+    private const float Announces = 1.25f, ComesIn = .16f, GoesOut = .2f, Settles = .1f, Still = .06f;
+    private readonly HashSet<Who> _announced = [];
+    private readonly Who[] _bosses = [.. record.Blows.OfType<Began>().Single().Bout.Foes.Index().Where(foe => foe.Item.Rank == Rank.Boss).Select(foe => new Who(Side.Foes, foe.Index))];
+
+    /// <summary>A boss who falls by it, and doesn't get up again.</summary>
+    public bool IsKillOfBoss(Acted acted) => acted.By.Side == Side.Squad && acted.Struck.Any(one => one.IsKill && IsForGood(one.Who, acted.At));
+    public static bool FellsOneOfOurs(Acted acted) => acted.Struck.Any(one => one.IsKill && one.Who.Side == Side.Squad);
+
+    /// <summary>It is a boss, and this is the last time he falls.</summary>
+    private bool IsForGood(Who who, Time when) => _bosses.Contains(who) && !record.Blows.OfType<Rose>().Any(rose => rose.Who == who && rose.At >= when);
+
+    /// <summary>A boss who bled to death or fell by a bomb: nobody's blow is held, but his bar breaks.</summary>
+    public void Take(Shown shown)
+    {
+        if (shown is { Part: ShownPart.Lands, Blow: Fell fell } && IsForGood(fell.Who, fell.At) && bossBar is { Broken: 0 }) time.Over(time.Now, 1.5, share => bossBar.Broken = share);
+    }
+
+    /// <summary>How much later the blow begins, as it is announced first.</summary>
+    public double Announce(Acted acted, double begins)
+    {
+        if (acted.By.Side != Side.Squad || !acted.IsCritical || acted.Struck.All(one => one.Force != Force.Big) || IsKillOfBoss(acted) || !_announced.Add(acted.By)) return 0;
+        CutIn cut = Made(acted.By);
+        Night(begins, Announces, VeilLook.Night, []);
+        time.At(begins, () => cut.Takes("windup"));
+        time.At(begins + Announces * .36, () => cut.Takes("attack"));
+        Goes(cut, begins, Announces);
+        return Announces;
+    }
+
+    /// <param name="lands">The blow has just landed.</param>
+    public void KillingBlow(Who by, Who boss, double lands)
+    {
+        Night(lands, Red, VeilLook.Kills, [boss, by]);
+        CutIn cut = Made(by);
+        time.At(lands + Red, () => cut.Takes("attack"));
+        Goes(cut, lands + Red, Kills - Red);
+        // The comic lines of the blow let go of time when they are gone; it is held on.
+        time.At(lands + Red, () => stage.Speed = Still);
+        Holds(lands, Kills);
+        if (bossBar is not null) time.Over(lands + Red, 1.5, share => bossBar.Broken = share);
+    }
+
+    public void GoesDown(Who by, Who who, double lands)
+    {
+        Night(lands, Falls, VeilLook.Falls, [who, by]);
+        Holds(lands, Falls);
+    }
+
+    /// <summary>A moment after the blow everybody stands still.</summary>
+    private void Holds(double lands, double lasts)
+    {
+        time.At(lands + Settles, () => stage.Speed = Still);
+        time.At(lands + lasts, () => stage.Speed = 1);
+    }
+
+    private CutIn Made(Who who)
+    {
+        HeroLook look = squad[who.Number];
+        CutIn cut = new(kit, look.Sheet, look.Name, look.Move, look.Rim, sharpness);
+        stage.AddChild(cut);
+        return cut;
+    }
+
+    private void Goes(CutIn cut, double begins, double lasts)
+    {
+        // Over the bars, which were laid down after it.
+        time.At(begins, () => stage.MoveChild(cut, -1));
+        time.Over(begins, ComesIn, share => cut.In = Math.Max(.01f, 1 - MathF.Pow(1 - share, 3)));
+        time.Over(begins + lasts - GoesOut, GoesOut, share =>
+        {
+            cut.Gone = share;
+            if (share >= 1) cut.QueueFree();
+        });
+    }
+
+    private void Night(double begins, double lasts, VeilLook look, Who[] about)
+    {
+        time.At(begins, () =>
+        {
+            stage.Veil.Look = look;
+            stage.Veiled(about);
+        });
+        time.Over(begins, .05, share => stage.Veil.In = share);
+        time.Over(begins + lasts - .18, .18, share => stage.Veil.In = 1 - share);
+    }
+}

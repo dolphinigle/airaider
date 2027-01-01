@@ -159,7 +159,7 @@ public static class Walks
         change.Tell(new TreasureFound(room.Gold, room.Loot));
     }
 
-    private static Walk With(this Walk walk, Loot prize) => prize is HoldingLoot { What: var what } gold && what == Holdings.Gold ? walk with { Gold = walk.Gold + gold.HowMuch } : walk with { Loot = [.. walk.Loot, prize] };
+    internal static Walk With(this Walk walk, Loot prize) => prize is HoldingLoot { What: var what } gold && what == Holdings.Gold ? walk with { Gold = walk.Gold + gold.HowMuch } : walk with { Loot = [.. walk.Loot, prize] };
 
     private static void Wound(Change change, Walk walk, Id<Unit> unit) => change.Wound(change.Dice(Hurt, walk.Quest.Id.Number, walk.Rooms, unit.Number), unit, change.Now.WoundStar(walk.Quest));
 

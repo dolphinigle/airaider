@@ -1,4 +1,5 @@
 using Godot;
+using Misfits.Core;
 using Misfits.Fight;
 using Misfits.Game.Effects;
 using Misfits.Game.Kit;
@@ -16,22 +17,36 @@ internal sealed record StagePlace(string Picture, string Marks, string Name)
     public static StagePlace OnTheWay(string room) => new($"rooms/{room}", "places/quests/effects", room);
 }
 
-/// <summary>Where the squad stands, front to back, and how long a centimetre of them is.</summary>
-internal sealed record Standing(float Centimetre, IReadOnlyList<float> Squad)
+/// <summary>Where the squad stands, and how long a centimetre of them is.</summary>
+/// <param name="Squad">Front to back. None: they share out their half of the stage among them.</param>
+internal sealed record Standing(float Centimetre, IReadOnlyList<float>? Squad)
 {
-    /// <summary>On the left, with the foes before them: the places of the accepted live page (E-0716).</summary>
-    public static readonly Standing InAFight = new(BattleStage.Centimetre, [654, 400, 176]);
+    /// <summary>Where their feet are; a painted room lies so that its floor line is there.</summary>
+    public float Floor { get; init; } = 1004;
+    /// <summary>How much higher than the stage the painted room is.</summary>
+    public float Room { get; init; } = 1;
+
+    /// <summary>On the left, with the foes before them, over the strip with their cards (docs/design/v6-midquest-measures.md).</summary>
+    public static readonly Standing InAFight = new(BattleStage.Centimetre, Squad: null) { Floor = BattleStage.Floor, Room = BattleStage.Centimetre / 2.35f };
+}
+
+/// <param name="Sheet">"enemies/bandits-rogue-boss-a".</param>
+/// <param name="Larger">Than it is drawn: a boss stands a head and more over everybody (pictures midquest-3 to 5).</param>
+internal sealed record StageFoe(string Sheet, float Larger = 1)
+{
+    public static StageFoe Of(Key<Enemy> drawn, Rank rank) => new($"enemies/{drawn.Name}", rank switch { Rank.Boss => 1.45f, Rank.Elite => 1.1f, _ => 1 });
 }
 
 /// <summary>The stage of a quest: a room, the squad on the left, the foes on the right, and everything that flies between them.</summary>
 internal sealed partial class BattleStage : Control
 {
-    // On a stage of 1920 x 1080.
-    public const float Wide = 1920, High = 1080, Floor = 1004, Centimetre = 2.35f;
-    private static readonly float[] Theirs = [1158, 1470, 1740, 1610];
+    // Measured from the accepted pictures of this screen (docs/design/v6-midquest-measures.md), on a stage of 1920 x 1080. Below the floor lies the strip.
+    public const float Wide = 1920, High = 1080, Floor = 815, Centimetre = 2.5f;
+    /// <summary>A painted room has its floor line here, as a share of its height.</summary>
+    private const float RoomFloor = .93f, Edge = 72, Between = 110, Highest = 640;
 
     private readonly Picture _room;
-    private readonly Rect2 _lies = new((Wide - High * 2) / 2, 0, High * 2, High);
+    private readonly float _floor;
     private readonly Node2D _all = new(), _people = new();
     private readonly EffectPlayer _inRoom = new() { MostLasting = 24 }, _air = new();
     private readonly Dictionary<Who, Actor> _actors = [];
@@ -39,35 +54,67 @@ internal sealed partial class BattleStage : Control
     private double _speed = 1;
 
     /// <param name="squad">Their sheets, front to back: "people/orc-man/cooking-2".</param>
-    /// <param name="foes">The same: "enemies/bandits-rogue-boss-a".</param>
+    /// <param name="foes">The same, the front first.</param>
     /// <param name="behind">What is seen where the picture is open: the land.</param>
-    public BattleStage(KitTools kit, StagePlace place, IReadOnlyList<string> squad, IReadOnlyList<string> foes, float sharpness, Node2D? behind = null, Standing? stands = null)
+    public BattleStage(KitTools kit, StagePlace place, IReadOnlyList<string> squad, IReadOnlyList<StageFoe> foes, float sharpness, Node2D? behind = null, Standing? stands = null)
     {
         stands ??= Standing.InAFight;
+        _floor = stands.Floor;
+        float high = High * stands.Room;
+        Rect2 lies = new(Wide / 2 - high, _floor - RoomFloor * high, high * 2, high);
         (ClipContents, Size) = (true, new(Wide, High));
-        _room = kit.Pictures.Show(place.Picture, High * 2 / 1774 * sharpness);
+        _room = kit.Pictures.Show(place.Picture, high * 2 / 1774 * sharpness);
         if (behind is not null) _all.AddChild(behind);
-        _all.AddChild(new Backdrop(_room, _lies));
+        _all.AddChild(new Backdrop(_room, lies));
         foreach (Node part in new Node[] { _inRoom, _people, _air }) _all.AddChild(part);
         AddChild(_all);
-        foreach (Effect effect in Marks.On(_room, _lies, Centimetre, Marks.Of(kit.Tables, place.Marks, place.Name), isWorking: false)) _inRoom.Play(effect);
-        for (int number = squad.Count - 1; number >= 0; number--) Add(new(Side.Squad, number), squad[number], stands.Squad[number], stands.Centimetre);
-        for (int number = foes.Count - 1; number >= 0; number--) Add(new(Side.Foes, number), foes[number], Theirs[number], Centimetre);
+        foreach (Effects.Effect effect in Marks.On(_room, lies, Centimetre, Marks.Of(kit.Tables, place.Marks, place.Name), isWorking: false)) _inRoom.Play(effect);
+        for (int number = squad.Count - 1; number >= 0; number--) Add(new(Side.Squad, number), squad[number], stands.Centimetre, 1);
+        for (int number = foes.Count - 1; number >= 0; number--) Add(new(Side.Foes, number), foes[number].Sheet, Centimetre, foes[number].Larger);
+        if (stands.Squad is { } places) for (int number = 0; number < squad.Count; number++) Stand(_actors[new(Side.Squad, number)], places[number]);
+        else LineUp(Side.Squad, squad.Count, Edge, Wide / 2 - Between / 2);
+        LineUp(Side.Foes, foes.Count, Wide / 2 + Between / 2, Wide - Edge);
         _people.AddChild(Lines);
+        _people.AddChild(Veil);
         Lines.In = 0;
 
-        void Add(Who who, string sheet, float x, float centimetre)
+        void Add(Who who, string sheet, float centimetre, float larger)
         {
-            Actor actor = new(kit, sheet, who.Number * 2 + (int)who.Side, centimetre, looksLeft: who.Side == Side.Foes, sharpness) { Position = new(x, Floor), Home = new(x, Floor) };
+            float most = Highest / (Actor.TallOf(kit.Tables, sheet) * centimetre);
+            Actor actor = new(kit, sheet, who.Number * 2 + (int)who.Side, centimetre * Math.Min(larger, Math.Max(1, most)), looksLeft: who.Side == Side.Foes, sharpness);
             _actors[who] = actor;
             _people.AddChild(actor);
         }
     }
 
+    /// <summary>They fill their half: each has as much of it as they are wide, and the rest is shared out evenly. Who stands in front is next to the middle.</summary>
+    private void LineUp(Side side, int count, float from, float to)
+    {
+        if (count == 0) return;
+        Actor[] line = [.. Enumerable.Range(0, count).Select(number => _actors[new(side, number)])];
+        float free = (to - from - line.Sum(one => one.Wide)) / count, at = from;
+        foreach (Actor one in side == Side.Squad ? line.Reverse() : line)
+        {
+            Stand(one, at + free / 2 - one.Leftmost);
+            at += one.Wide + free;
+        }
+    }
+
+    public Veil Veil { get; } = new();
+    /// <summary>It falls over everybody but these.</summary>
+    public void Veiled(IEnumerable<Who> but)
+    {
+        _people.MoveChild(Veil, -1);
+        _people.MoveChild(Lines, -1);
+        foreach (Who who in but) _people.MoveChild(_actors[who], -1);
+    }
+
+    private void Stand(Actor one, float at) => one.Home = one.Position = new(at, _floor);
+
     public CritLines Lines { get; } = new();
     public EffectPlayer Air => _air;
     /// <summary>Nobody stands nearer to the player than those who fight.</summary>
-    public void AddBehind(Node2D drawing)
+    public void AddBehind(CanvasItem drawing)
     {
         _people.AddChild(drawing);
         _people.MoveChild(drawing, 0);
@@ -85,7 +132,7 @@ internal sealed partial class BattleStage : Control
     private void Look(float near, Vector2 shakes)
     {
         _near = near;
-        (_all.Scale, _all.Position) = (new(near, near), new Vector2(Wide / 2, Floor) * (1 - near) + shakes);
+        (_all.Scale, _all.Position) = (new(near, near), new Vector2(Wide / 2, _floor) * (1 - near) + shakes);
     }
 
     /// <summary>Everybody on it moves by the clock of what is shown.</summary>

@@ -1,0 +1,93 @@
+[
+ {
+  "id": "n0574-2",
+  "fault": "The cook is a man, but the story never calls the cook \"he\" and the cast says everybody else is a woman.",
+  "set": {
+   "people": [
+    [
+     "Ilyana, the new thrall, singing at the wash tub",
+     "elf",
+     "woman",
+     "slender",
+     ""
+    ],
+    [
+     "the cook, listening in the doorway",
+     "catfolk",
+     "woman",
+     "curvy",
+     "white tiger, long white hair"
+    ]
+   ]
+  },
+  "serious": 4
+ },
+ {
+  "id": "e2908-2",
+  "fault": "The thralls who build the tower are missing from people; only the trainer is listed, and the crowd behind is the mercs who watch.",
+  "set": {
+   "people": [
+    [
+     "Yasmina, the trainer, arms raised",
+     "southerner",
+     "woman",
+     "toned",
+     ""
+    ],
+    [
+     "a strong thrall at the bottom of the tower, others standing on her shoulders",
+     "orc",
+     "woman",
+     "muscular",
+     ""
+    ],
+    [
+     "the thrall at the very top of the tower, balancing",
+     "elf",
+     "woman",
+     "slender",
+     ""
+    ]
+   ]
+  },
+  "serious": 4
+ },
+ {
+  "id": "e2908-4",
+  "fault": "The losing mercenary is a man, but the story never calls this merc \"he\" and the cast says everybody else is a woman.",
+  "set": {
+   "people": [
+    [
+     "the winning thrall",
+     "catfolk",
+     "woman",
+     "muscular",
+     "tiger, short orange hair"
+    ],
+    [
+     "the losing mercenary",
+     "wolfkin",
+     "woman",
+     "toned",
+     "husky, short black and white hair"
+    ],
+    [
+     "Sigrun, the cheering trainer",
+     "northerner",
+     "woman",
+     "curvy",
+     ""
+    ]
+   ]
+  },
+  "serious": 4
+ },
+ {
+  "id": "e7070-2",
+  "fault": "The story says our mercs drink from our own well, but the place is a well on a village green.",
+  "set": {
+   "place": "an old stone well in a fort's yard"
+  },
+  "serious": 2
+ }
+]

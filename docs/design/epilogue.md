@@ -510,7 +510,7 @@
 | 9 | **Newspaper titles** (the designer, 4212) | a job, five general titles: "{name} Retires and Takes Up Farming" | 1,310 | **written** (E-0778 `titles.py`, `titles.txt`), **accepted** (4221) |
 | 9b | Newspaper titles for coming back (4221) | a job they leave, five general titles: "{name} Leaves the Farm and Rejoins the Company" | 1,310 | **written** (`titles-back.txt`), **accepted** (4250) |
 | 9c | Merc comments on retiring and coming back (4222, 4245): six moments | archetype, gender, moment: three lines | 6,414 | **written** (E-0684, group `retire`, in `final/`) |
-| 10 | Home pictures: what each shows | a home, one picture for the event and the Mail Room (4203) | 43 | **written** ([E-0779](../../experiments/E-0779-the-homes-of-the-retired-a-picture-behind-each-in-the-fort-r/README.md)); drawn from 6 January 2027 |
+| 10 | Home pictures: what each shows | a home, one picture for the event and the Mail Room (4203) | 43 | **written** ([E-0779](../../experiments/E-0779-the-homes-of-the-retired-a-picture-behind-each-in-the-fort-r/README.md)); **all 43 drawn and accepted** (4297, 4299, 4302), in the assets `v6/homes` with `homes.json` |
 | 11 | The AI's prompt | the call that writes job, home and letter | 1 | with the build |
 
 6 to 8 are about three and a half hours at the pace of E-0761 (47,880 stories in two hours), on the Claude subscription. How that run was done: E-0761 README, `stories.py`, `go_stories.sh`.

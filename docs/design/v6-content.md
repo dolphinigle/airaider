@@ -96,7 +96,7 @@ The check runs over the result of 1 to 3. *Mercenary company* replaces nothing t
 | Small news → `records/news.jsonl`, `records/news-kinds.json` | Records | **752** of 39 kinds | E-0553 `table/final/one.jsonl` (`slot` minor) | jsonl | `week_news.py`: each kind, how often it is told, and its fact | done (6.1a) |
 | Epithets → `epithets/epithets.json` | Epithets | 87, with the 21 Masters 107 | only the tables of [epithets.md](epithets.md) | md | deed and "also true" to words and `about`; **conditions written by hand** | **missing** as data |
 | Goals → `records/goals.json` | Records | 56 with 184 steps, 15 families | E-0696 `paths.py` (`PATHS`, `FAM`); buttons E-0701 `mock/play/go.js` (`GO`) | py, js | "q2 b2" → keys; **conditions written by hand** | partly |
-| Decorations → `fort/decorations.json` | Fort | 161, and 2 to be drawn (B61) | `assets:decorations/decorations.json` | json | gift by key; marks in the new form: `assets:v6/decorations/effects.json` | ready |
+| Decorations → `fort/decorations.json` | Fort | 163 | `assets:decorations/decorations.json` | json | gift by key; marks in the new form: `assets:v6/decorations/effects.json` | ready |
 | Memories, awards, comments' ranks → `records/*.json` | Records | 70 lines, 52 tie phrases; 8; one list | [memories.json](memories.json), `events.md`, `v5:week/notes.ts` | json, ts, md | | ready |
 | What a captive loses on becoming one of us → `captives/recovery.json` | Captives | 21 levels × 9 people; and what a trait adds | the tables of [Captives.md](v6-modules/Captives.md) part 10 (4088 to 4099) | md | | ready |
 | The retired: homes, jobs, lives → `retirement/homes.json`, `retirement/jobs.json`, `retirement/lives.jsonl` | Retirement | 43 homes with their zones; 262 jobs; 39,690 lives (315 pairs of archetype and gender × 21 skills × 2 levels × 3: job, home, pose) | E-0778 `homes.txt`, `jobs.txt`, `lives/`, and the pose in `concepts/` | txt, json | a life's job, home and pose must be in the lists; every zone has a home for every job it can bring | partly: the lives and letters are being written (B60) |
@@ -393,8 +393,8 @@ Its marks stay in that row, since people wrote them. The old field `type` become
 | Events | no more are planned; whatever a session still adds comes in the same form. **The family's 749** are in `one.jsonl` with `fits` (which couple the picture shows); they come by Relations' facts, not by conditions; `{C}` is the child's name | 10 |
 | Events' pictures | 1,790 new stories without one (C55); men only and women only (B25): a telling "both" gets two more pictures, not two more tellings | the check |
 | Looks | the sheets of the 325 new (B50, from 6 January); rows, backgrounds and who gets them are there; then sounds and marks | 7 |
-| The retired | letters and lives, archetype by archetype (B60); the 42 homes' pictures (B61) | 9 |
-| Decorations, goals' drawings | one of each for the two new goals (B61) | 11 |
+| The retired | letters and lives, archetype by archetype (B60); the 43 homes' pictures (drawn, `A/homes`) | 9 |
+| Decorations, goals' drawings | one of each for the two new goals (drawn) | 11 |
 | Marks | done: `/mnt/work/airaider/airaider-sprites-v6` (people, enemies, envoys, what sways); `effects.json` in `assets:v6/` `fort/rooms`, `land`, `quests`, `decorations` | the media tool |
 | Voices | 135 sets (B18) and the last envoys' clips (B39), both by themselves until 3 January | 8 |
 

@@ -1,0 +1,97 @@
+[
+ {
+  "id": "e6947-1",
+  "fault": "The skeleton army marching through the wheat, which the story turns on, is nowhere in the plan, and \"behind\" says nobody, so the farmer would be looking at an empty field.",
+  "set": {
+   "place": "a wheat field beside a small farmhouse, a long column of armed skeletons marching through the trampled wheat",
+   "view": "wide, from behind the farmer's fence, the farmer in front, the skeleton army crossing the field beyond"
+  },
+  "serious": 4
+ },
+ {
+  "id": "e5213-4",
+  "fault": "The friendly guard is a man, but the cast says everybody except Haruto is a woman; the view also says \"the men beyond\".",
+  "set": {
+   "view": "Yrsa in front, Haruto and the guard beyond",
+   "people": [
+    [
+     "Yrsa, the kind merc",
+     "wolfkin",
+     "woman",
+     "voluptuous",
+     "brown wolf, long wavy brown hair"
+    ],
+    [
+     "Haruto, the thrall under a spell",
+     "easterner",
+     "man",
+     "hunk",
+     ""
+    ],
+    [
+     "a friendly guard",
+     "northerner",
+     "woman",
+     "curvy",
+     ""
+    ]
+   ]
+  },
+  "serious": 4
+ },
+ {
+  "id": "n0212-1",
+  "fault": "The merc in the doorway is a man, but the cast says everybody except Faelar is a woman.",
+  "set": {
+   "people": [
+    [
+     "Faelar, the runaway, only his face out of the hay",
+     "elf",
+     "man",
+     "lean",
+     ""
+    ],
+    [
+     "a merc turning round in the doorway",
+     "dragonkin",
+     "woman",
+     "muscular",
+     "short black hair, dark dragon horns and a thick blue dragon tail covered in scales, with fins along the top"
+    ]
+   ]
+  },
+  "serious": 4
+ },
+ {
+  "id": "n0212-3",
+  "fault": "The merc at the next table is a man, but the cast says everybody except Rusk is a woman.",
+  "set": {
+   "people": [
+    [
+     "Rusk, the runaway in the stolen cloak",
+     "wolfkin",
+     "man",
+     "hunk",
+     "red fox"
+    ],
+    [
+     "a merc at the next table, looking at the cloak",
+     "orc",
+     "woman",
+     "muscular",
+     ""
+    ]
+   ]
+  },
+  "serious": 4
+ },
+ {
+  "id": "e6832-1",
+  "fault": "The two dead armies, which the story turns on, are nowhere in the plan, and \"behind\" says nobody, so the mercenary would be looking at an empty plain.",
+  "set": {
+   "place": "a grey wasteland plain of broken towers and rusted weapons, two armies of the risen dead facing each other across it",
+   "view": "very wide, over the mercenary's shoulder, down onto the two dead armies"
+  },
+  "serious": 4
+ }
+]

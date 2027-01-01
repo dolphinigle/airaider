@@ -1,0 +1,52 @@
+[
+ {
+  "id": "n0136-2",
+  "fault": "The story is about sailors of the Northern Jarldom, but one of the two sailors in front is an elf and some of those behind are orcs, so they do not look like a northern crew.",
+  "set": {
+   "people": [
+    [
+     "a sailor settling into the straw",
+     "northerner",
+     "man",
+     "bara",
+     ""
+    ],
+    [
+     "a sailor wringing out his shirt",
+     "northerner",
+     "man",
+     "hunk",
+     ""
+    ]
+   ],
+   "others": [
+    "northerner"
+   ]
+  },
+  "serious": 2
+ },
+ {
+  "id": "n0325-2",
+  "fault": "The story turns on the lord who orders her to sign and throws her out, but he is missing from people, and those behind would all be drawn as women.",
+  "set": {
+   "people": [
+    [
+     "Meilin, the official putting down the pen",
+     "easterner",
+     "woman",
+     "slender",
+     ""
+    ],
+    [
+     "the angry lord pushing the false tax bill at her",
+     "westerner",
+     "man",
+     "mature",
+     ""
+    ]
+   ],
+   "view": "from the side, the desk between them, slightly from below"
+  },
+  "serious": 3
+ }
+]

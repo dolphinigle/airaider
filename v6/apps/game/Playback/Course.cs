@@ -22,6 +22,7 @@ internal static class Course
     [
         tools.PlaceOf(stop.Where).Picture,
         .. SheetsOf(chapter).Select(sheet => $"figures/{sheet}"),
+        .. stop is FightStop fight ? fight.Foes.Where(foe => foe.Rank == Fight.Rank.Boss).Select(foe => $"enemies/{foe.Drawn.Name}") : [],
         .. stop is CheckStop { Curio: { } curio } ? new[] { $"curios/{curio}/before", $"curios/{curio}/after" } : [],
     ];
 

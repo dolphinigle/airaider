@@ -84,6 +84,7 @@ internal static class Order
         Hidden(QuestsModule.DealBoard),
         Hidden(TradeModule.SideQuestsCome),
         Hidden(FindsModule.NewcomersCome),
+        Hidden(RecordsModule.Print),
         Hidden(RecordsModule.OpenAGoal),
         Hidden(new("a week begins", change => change.Tell(new WeekBegan(change.Now.Week())))),
         Hidden(AsksModule.OldOnesClose),

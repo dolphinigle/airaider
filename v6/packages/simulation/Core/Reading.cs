@@ -42,6 +42,8 @@ public sealed class Reading
         return now;
     }
 
+    internal IEnumerable<object> AllParts() => _rules.Parts.Select(part => State.Get(part));
+
     public TRow? Row<TId, TRow>(Table<TId, TRow> table, TId id) where TId : notnull where TRow : class
     {
         ImmutableSortedDictionary<TId, TRow> rows = State.Get(table);

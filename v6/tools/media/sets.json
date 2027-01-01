@@ -31,6 +31,9 @@
     { "set": "enemies", "group": "enemies", "from": [
       { "folder": "work/airaider-enemies-v6/splash", "files": "(.+)\\.webp", "key": "enemies/$1" }
     ] },
+    { "set": "banners", "group": "paper", "from": [
+      { "folder": "assets/banners", "files": "(.+)\\.webp", "key": "banners/$1" }
+    ] },
     { "set": "envoys", "group": "paper", "from": [
       { "folder": "assets/envoys", "files": "([^/]+)\\.webp", "key": "envoys/$1" }
     ] },

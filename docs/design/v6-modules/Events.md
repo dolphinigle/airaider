@@ -125,6 +125,7 @@ A story: who it is written for (men, women, both; `A` and `B` a man or a woman),
 | `family` | which step, and whether the child is a girl or a boy, where the stories say it. Each of its stories has `fits`: the peoples it is written for. It has no conditions: the two are found by what happens to them |
 | `does` | below. **What the fact behind it brings by itself doesn't stand in a row:** a raid's card and the gold it takes, the hunt for a runaway, a faction's first gift, a family's moods |
 | `romantic` | the parts the player's own character and whom they love are never cast in (E-0767) |
+| `remark` | what somebody says of it under the front of the paper: a moment of E-0684 "paper/", and, where it happened to one of the two, that they say it themselves and with which moment *(Claude's: `tools/content/front_remarks.py`; if they are gone, anybody who isn't in the story says the other)* |
 | `stories` | for each: who `A`, `B`, `C` are, man or woman, or the crowd that is seen; poses; `off`; `notForAvatar`, `onlyForAvatar` (the epithet *Lustful*). A story's number is its place in the row, for its picture and its words (`big/en/events/`); so none ever leaves a row |
 
 **No story for a man, or none for a woman,** only where a row asks for looks: a story tells how somebody looks. A man with a woman's body type isn't there to be cast.

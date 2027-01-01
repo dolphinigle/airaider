@@ -199,7 +199,7 @@ internal sealed partial class QuestTab : Pressable
     public QuestTab(KitTools kit, QuestNotice notice, QuestChance? chance, bool isOpen, Action opens) : base(kit, opens)
     {
         (_isOpen, _cloth, CustomMinimumSize) = (isOpen, notice.Client is { } client ? new(client.Cloth) : Colours.Faint, new(Wide, High));
-        AddChild(new Icon(kit, "types/" + notice.Enemy.Kind, null) { CustomMinimumSize = Vector2.Zero, Position = new(9, 9), Size = new(40, 40) });
+        AddChild(Icon.OfPicture(kit, "types/" + notice.Enemy.Kind, null, new(new Vector2(9, 9), new Vector2(40, 40))));
         AddChild(new Words(kit, notice.Called, TextSize.Small, Weight.Bold) { Wraps = true, Position = new(54, 5), Size = new(Wide - 54 - 62, High - 10) });
         AddChild(new Words(chance is null ? "…" : NoticeCard.Percent(chance.Won), TextSize.Plain, Weight.Heavy) { Align = HorizontalAlignment.Right, GivesWay = true, Position = new(Wide - 64, 12), Size = new(54, 34) });
     }

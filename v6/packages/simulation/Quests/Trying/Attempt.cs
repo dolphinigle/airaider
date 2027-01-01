@@ -23,12 +23,18 @@ internal sealed class Attempt
     private readonly Seq<Amount> _most;
     private readonly Seq<CheckAhead> _checks;
     private readonly Bout?[] _bouts;
+    private readonly Seq<Share>? _foesLeft;
     private readonly Share _rest, _costs;
 
-    public Attempt(Reading reading, Quest quest, Seq<Goer> squad)
+    public Attempt(Reading reading, Quest quest, Seq<Goer> squad) : this(reading, reading.SetOut(quest, squad), foesLeft: null) { }
+
+    /// <param name="start">They are on the way already.</param>
+    /// <param name="foesLeft">They are in the middle of a fight, and its foes have so much left of their HP. None: they stand at the next room's door.</param>
+    public Attempt(Reading reading, Walk start, Seq<Share>? foesLeft)
     {
-        _reading = reading;
-        _start = reading.SetOut(quest, squad);
+        (_reading, _start, _foesLeft) = (reading, start, foesLeft);
+        Quest quest = start.Quest;
+        Seq<Goer> squad = start.Squad.Select(walker => new Goer(walker.Unit, walker.Item)).ToSeq();
         _ready = reading.Ready(_start);
         _most = _ready.Select(fighter => fighter.MaxHp).ToSeq();
         _checks = reading.ChecksAhead(quest, squad);
@@ -38,8 +44,8 @@ internal sealed class Attempt
 
     public Seq<CheckAhead> Checks => _checks;
 
-    /// <summary>How likely they get past every check that could end the quest.</summary>
-    public Unrounded Gates => _checks.Where(check => _start.Quest.Rooms[check.Room] is HazardRoom { Hazard: Holds.Gate }).Aggregate(Unrounded.One, (all, check) => all * check.Chance);
+    /// <summary>How likely they get past every check ahead that could end the quest.</summary>
+    public Unrounded Gates => _checks.Where(check => check.Room >= _start.Rooms && _start.Quest.Rooms[check.Room] is HazardRoom { Hazard: Holds.Gate }).Aggregate(Unrounded.One, (all, check) => all * check.Chance);
 
     /// <summary>How much of all their HP they have left.</summary>
     public Unrounded LeftOf(Walk walk) => Unrounded.Sum(walk.Squad.Select(walker => Unrounded.Of(walker.Hp))) / Unrounded.Sum(_most.Select(Unrounded.Of));
@@ -57,11 +63,12 @@ internal sealed class Attempt
         int? fellIn = null;
         bool isHurt = false, isShut = false;
         Amount dealt = Amount.Zero;
-        for (int room = 0; room < walk.Quest.Rooms.Count && walk.End is null; room++)
+        for (int room = walk.Rooms; room < walk.Quest.Rooms.Count && walk.End is null; room++)
             switch (walk.Quest.Rooms[room])
             {
                 case FightRoom fight:
                     Bout bout = _bouts[room]!;
+                    if (_foesLeft is { } left && room == _start.Rooms) bout = bout with { Foes = bout.Foes.Zip(left, (foe, has) => foe with { Hp = foe.Hp * has }).Where((_, number) => left[number] > Share.None).ToSeq() };
                     if (foesHit != Share.All) bout = bout with { Foes = bout.Foes.Select(foe => foe with { Hit = foe.Hit * foesHit }).ToSeq() };
                     BattleRecord record = _reading.TryFight(bout with { Squad = walk.Line(_ready) }, luckIn(room));
                     dealt = record.Squad.Aggregate(Amount.Zero, (sum, one) => sum + one.Dealt);

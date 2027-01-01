@@ -1,0 +1,63 @@
+[
+ {
+  "id": "e2648-2",
+  "fault": "The trader is a man, but the cast is women only and the story never calls the trader \"he\".",
+  "set": {
+   "people": [
+    [
+     "Hildegard, the zealous merc",
+     "northerner",
+     "woman",
+     "toned",
+     ""
+    ],
+    [
+     "Sayuri, the thrall who was a priest",
+     "easterner",
+     "woman",
+     "slender",
+     ""
+    ],
+    [
+     "the frightened trader",
+     "southerner",
+     "woman",
+     "voluptuous",
+     ""
+    ]
+   ]
+  },
+  "serious": 4
+ },
+ {
+  "id": "e8007-4",
+  "fault": "The enemy scout who fell into the ditch, whom the story turns on, is missing from people, so the two laugh at an empty ditch.",
+  "set": {
+   "people": [
+    [
+     "Saphra, the cruel one, roaring with laughter",
+     "catfolk",
+     "woman",
+     "voluptuous",
+     "black panther, long black hair"
+    ],
+    [
+     "Edric, the temperate one, smiling",
+     "westerner",
+     "man",
+     "hunk",
+     ""
+    ],
+    [
+     "the enemy scout, sprawled in the muddy ditch",
+     "northerner",
+     "man",
+     "lean",
+     ""
+    ]
+   ],
+   "view": "low in the ditch, past the fallen scout, looking up at the two on the wall"
+  },
+  "serious": 4
+ }
+]
