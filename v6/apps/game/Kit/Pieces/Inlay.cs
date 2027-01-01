@@ -17,7 +17,7 @@ public sealed class Inlay : IDisposable
     private readonly Picture _picture;
     private readonly float _left, _top, _right, _bottom;
 
-    /// <param name="name">"ribbon": a row of quest-ui/pieces.json.</param>
+    /// <param name="name">"ribbon-small": a row of quest-ui/pieces.json.</param>
     /// <param name="changed">It is there, or sharper: draw it again.</param>
     /// <param name="large">How many points of the page one of the picture has.</param>
     public Inlay(KitTools kit, string name, Action changed, float large = .6f)

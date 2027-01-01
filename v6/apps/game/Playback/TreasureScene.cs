@@ -13,7 +13,7 @@ internal sealed partial class TreasureScene : Scene
     private const float ChestHigh = 520, ChestWide = 430, HeapWide = 760, Middle = 1150, Apart = 24, CardsDown = 365;
     private const double Crouches = .28, Opens = .16, Each = .16;
 
-    public TreasureScene(PlayTools tools, TreasureStop stop, FightStop? before) : base(tools, tools.PlaceOf(stop.Where), [.. (before?.Foes ?? []).Select(foe => StageFoe.Of(foe.Drawn, foe.Rank))], step: null)
+    public TreasureScene(PlayTools tools, TreasureStop stop, FightStop? before) : base(tools, tools.PlaceOf(stop.Where), [.. (before?.Foes ?? []).Select(foe => StageFoe.Of(foe.Drawn, foe.Rank))], step: null, goesOn: before is not null)
     {
         // They lie where they fell.
         for (int foe = 0; foe < (before?.Foes.Count ?? 0); foe++) Stage[new(Side.Foes, foe)].Take("defeated");

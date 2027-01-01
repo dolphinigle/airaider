@@ -12,7 +12,7 @@ namespace Misfits.Game.Playback;
 /// <summary>Before the last fight the boss is there alone: his splash, which melts into the dark at its edges, with his name and all that he can do; the others are shadows (D-1103 point 184; picture midquest-3).</summary>
 internal sealed partial class BossAppears : Node2D
 {
-    private const float Side = 850, From = 1070, Down = 72, Left = 300, Wide = 700, Top = 218, Bar = 268;
+    private const float Side = 850, From = 1070, Down = 72, Left = 300, Wide = 700, Top = 282, Bar = 268, Apart = 24, Lowest = 800;
     private static readonly Color Gold = new("#f6c453");
     private static readonly GradientTexture2D Smoke = new() { Width = 128, Height = 128, Fill = GradientTexture2D.FillEnum.Radial, FillFrom = new(.5f, .5f), FillTo = new(1, .5f), Gradient = new() { Colors = [new("#d01530"), new("#8e0f24c0"), new("#5a0a1800")], Offsets = [0, .55f, 1] } };
     private readonly string _kind, _name, _auto;
@@ -22,6 +22,7 @@ internal sealed partial class BossAppears : Node2D
         Code = "shader_type canvas_item; uniform float side; varying vec2 at; void vertex() { at = VERTEX / side; } void fragment() { COLOR.a *= smoothstep(0.0, 0.3, at.x) * smoothstep(1.0, 0.86, at.y) * smoothstep(0.0, 0.24, at.y); }",
     };
     private readonly Node2D _words = new();
+    private readonly BossBar _bar;
     private readonly float _barDown;
 
     /// <param name="all">What all foes of the quest have.</param>
@@ -32,9 +33,10 @@ internal sealed partial class BossAppears : Node2D
         melting.SetShaderParameter("side", Side);
         AddChild(_boss = new(kit, $"enemies/{boss.Drawn.Name}", fills: true) { Size = new(Side, Side), Position = new(From, Down), Material = melting });
         AddChild(_words);
+        AddChild(_bar = new(kit, name) { Stands = new(Amount.Of(1), Amount.Of(1), Amount.Zero, IsDown: false) });
         // Fine golden lines over and under his name: the upright one of the strip, laid down.
         foreach (float line in new[] { Top - 20, Top + 122 }) _words.AddChild(new Ornament(kit, "divider") { Position = new(Left + Wide, line), Size = new(10, Wide), Rotation = MathF.PI / 2 });
-        float down = Top + 190;
+        float down = Top + 180, apart = Math.Min(Apart, (Lowest - down - 84 - 70 * (boss.Mods.Count + all.Count)) / (1 + boss.Mods.Count + all.Count));
         Says(MoveSigns.Of(boss.Move.Name), boss.MoveName, boss.AboutMove, 84, TextSize.Title);
         foreach (ModView mod in boss.Mods.Concat(all)) Says(MoveSigns.OfMod(mod), mod.Name, mod.About, 70, TextSize.Heading, mod.Star);
         _barDown = Math.Min(down + 18, BattleStage.High - SquadStrip.High - 60);
@@ -47,7 +49,7 @@ internal sealed partial class BossAppears : Node2D
             if (star is { } stars) _words.AddChild(new StarRow(stars) { Position = new(Left + side + 52 + Words.WidthOf(called, size, Weight.Heavy), down + 2), Size = new(5 * (float)size, (float)size) });
             _words.AddChild(new Words(called, size, Weight.Heavy) { Ink = Gold, GivesWay = true, Position = new(Left + side + 34, down - 4), Size = new(Wide - side, (int)size + 14) });
             _words.AddChild(new Words(kit, about, TextSize.Strong, Weight.Bold) { Ink = Colours.OnDark, GivesWay = true, Position = new(Left + side + 34, down + (int)size + 6), Size = new(Wide - side, 36) });
-            down += side + 24;
+            down += side + apart;
         }
     }
 
@@ -59,6 +61,12 @@ internal sealed partial class BossAppears : Node2D
             float here = 1 - MathF.Pow(1 - value, 3);
             (Modulate, _boss.Position, _words.Position) = (new(1, 1, 1, Math.Min(1, value * 2)), new(From + 420 * (1 - here), Down), new(-240 * (1 - here), 0));
         }
+    }
+
+    /// <summary>1: he and his words are gone. His bar stays.</summary>
+    public void Goes(float share)
+    {
+        SelfModulate = _boss.Modulate = _words.Modulate = new(1, 1, 1, 1 - share);
     }
 
     /// <summary>How much of the time to read is left.</summary>

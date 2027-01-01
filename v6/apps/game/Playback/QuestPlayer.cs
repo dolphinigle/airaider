@@ -121,7 +121,7 @@ internal sealed partial class QuestPlayer(PlayTools tools, Func<Key<Skill>, Line
         AddChild(_scene = Made(_chapters[chapter]));
         // Under what lies over every scene, whatever else hangs here.
         MoveChild(_scene, _head.GetIndex());
-        // Before the gate and at home they are not on the way: then the page belongs to the scene alone.
+        // At home they are not on the way any more: then the page belongs to the scene alone.
         _head.Goes(_chapters[chapter] is Chapter.At { Stop.Number: var stop } ? stop : null);
         _strip.Visible = _chapters[chapter] is Chapter.At;
         if (!_strip.Visible) tools.Log.Visible = false;
@@ -139,8 +139,7 @@ internal sealed partial class QuestPlayer(PlayTools tools, Func<Key<Skill>, Line
         Chapter.At { Stop: FightStop fight } => new FightScene(_tools, fight, () => sounds?.Music.Victory(tools.Show.Kind, tools.Fort.Season.Name)),
         Chapter.At { Stop: CheckStop check } => new CheckScene(_tools, check, skillName(check.Skill)),
         Chapter.At { Stop: TreasureStop treasure, Before: var before } => new TreasureScene(_tools, treasure, before as FightStop),
-        Chapter.Home => new HomeScene(_tools, skillName, Over),
-        _ => new LeavingScene(_tools),
+        _ => new HomeScene(_tools, skillName, Over),
     };
 
     private void Over()

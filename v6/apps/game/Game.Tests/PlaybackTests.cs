@@ -22,13 +22,12 @@ public sealed class PlaybackTests
     private static readonly string Sounds = Path.Combine(TestGame.Folder, "sound");
 
     [Fact]
-    public void EveryStopIsWatchedOnceBetweenLeavingAndHome()
+    public void EveryStopIsWatchedOnceAndThenHome()
     {
         TestGame game = FullFort.LeavingFor(new("the-captured-fort"), [new("melee"), new("ranged"), new("magic")]);
         Reading before = game.Copy().Now;
         QuestShow show = before.QuestShow(game.Now, game.Must(new EndWeek()))!;
         Seq<Chapter> chapters = Course.Of(show);
-        Assert.IsType<Chapter.Leaving>(chapters[0]);
         Assert.IsType<Chapter.Home>(chapters[^1]);
         Assert.Equal(show.Stops, chapters.OfType<Chapter.At>().Select(chapter => chapter.Stop));
         // The treasure lies behind the last foes, and they lie there too.

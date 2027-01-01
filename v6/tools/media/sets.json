@@ -33,7 +33,7 @@
     ] },
     { "set": "quest-ui", "group": "icons", "from": [
       { "folder": "assets/quest-ui", "files": "(.+)\\.webp", "key": "quest-ui/$1" },
-      { "folder": "assets/quest-ui", "files": "(pieces)\\.json", "key": "quest-ui/$1" }
+      { "folder": "assets/quest-ui", "files": "(pieces|titles)\\.json", "key": "quest-ui/$1" }
     ] },
     { "set": "banners", "group": "paper", "from": [
       { "folder": "assets/banners", "files": "(.+)\\.webp", "key": "banners/$1" }
@@ -116,6 +116,7 @@
     ] },
     { "set": "sound", "group": "sound", "from": [
       { "folder": "assets/sound", "files": "(.+)\\.ogg", "key": "sound/$1" },
+      { "folder": "assets/quest-ui/titles/sound", "files": "(.+)\\.ogg", "key": "sound/title/$1" },
       { "folder": "assets/apps/game/sound/audio", "files": "((?!bed-).+)\\.ogg", "key": "sound/game/$1" }
     ] },
     { "set": "music", "group": "music", "from": [

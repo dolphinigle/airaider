@@ -4,6 +4,7 @@ using Misfits.Fight;
 using Misfits.Game.Battle;
 using Misfits.Game.Kit;
 using Misfits.Views;
+using Misfits.Game.Playback.Titles;
 using Side = Misfits.Fight.Side;
 
 namespace Misfits.Game.Playback;
@@ -23,7 +24,7 @@ internal sealed partial class FightScene : StopScene
         FoeView? boss = stop.Foes.FirstOrDefault(foe => foe.Rank == Rank.Boss);
         string? name = boss is null ? null : tools.Words.NameOf(boss, tools.Kit.Book) ?? tools.Kit.Book.Say(tools.Show.Foes);
         if (boss is not null) Appears(new(tools.Kit, boss, name!, tools.Show.Foes, tools.Show.Mods), () => sounds?.Open());
-        At = CombatStart.Play(tools, Time, Stage, Front, At);
+        At = Title.Play(tools, Time, Front, At, "combat-start", tools.Kit.Book.Say(Line.Of("playback/combat-start")));
         (_record, _begins) = (stop.Record, At);
         if (boss is null) Time.At(_begins, () => sounds?.Open());
         FightCast cast = new([.. tools.Show.Squad.Select((goer, place) => new HeroLook(tools.Squad[place], goer.Name, tools.Kit.Book.Say(goer.MoveName), RarityRim.Light(Math.Clamp((goer.Star.Halves + 1) / 2, 1, 5))))], name);
@@ -85,8 +86,11 @@ internal sealed partial class FightScene : StopScene
         Time.Over(begins + Long, Goes, share =>
         {
             Stage.Veil.In = 1 - share;
-            boss.Modulate = new(1, 1, 1, 1 - share);
-            if (share >= 1) boss.QueueFree();
+            boss.Goes(share);
+            if (share < 1) return;
+            // His bar stays where it came in with him.
+            _fight.HasBossBar = true;
+            boss.QueueFree();
         });
         At = begins + Long + Goes;
     }
