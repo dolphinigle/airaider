@@ -1,12 +1,27 @@
 using System.Globalization;
 using System.Text.RegularExpressions;
 using Misfits.Core;
+using Misfits.Epithets;
+using Misfits.Events;
 
 namespace Misfits.Content;
 
 /// <summary>Turns a line of the game into the player's words.</summary>
 public sealed partial class Teller(Texts texts)
 {
+    private readonly Dictionary<Type, Func<Reading, Said, string?>> _inBigFiles = [];
+
+    /// <summary>With all words of a language, also those that lie in the big files: an epithet, the title of a story.</summary>
+    public static Teller Of(string contentFolder, string language)
+    {
+        Teller teller = new(Texts.Read(contentFolder, language));
+        EpithetWords epithets = new(contentFolder, language, teller);
+        EventWords stories = new(contentFolder, language);
+        teller.Learn<OwnEpithet>((reading, own) => reading.EpithetsOf(own.Unit).FirstOrDefault(earned => earned.Epithet == own.Epithet) is { } earned ? epithets.NameOf(reading, earned.Name) : null);
+        teller.Learn<StoryTitle>((reading, title) => reading.NewsStory(title.Story) is { } story ? stories.StoryOf(story.Event, story.Story)?.Title : null);
+        return teller;
+    }
+
     /// <summary>A text that is missing shows its key, so it is seen and can be mended; the check finds it before that.</summary>
     public string Tell(Reading reading, Line line) => TellWith(reading, line);
 
@@ -14,6 +29,9 @@ public sealed partial class Teller(Texts texts)
     public string Tell(Line line) => TellWith(null, line);
 
     public string Says(Reading reading, Said said) => SaysWith(reading, said);
+
+    /// <param name="says">None: it has no words there, and is said as the rules say it.</param>
+    private void Learn<T>(Func<Reading, T, string?> says) where T : Said => _inBigFiles.Add(typeof(T), (reading, said) => says(reading, (T)said));
 
     private string TellWith(Reading? reading, Line line)
     {
@@ -39,7 +57,7 @@ public sealed partial class Teller(Texts texts)
         Number number => InShort(number.Amount.Hundredths, 100),
         Percentage percentage => InShort(percentage.Share.Parts, Share.Whole / 100) + "%",
         Phrase phrase => TellWith(reading, phrase.Line),
-        _ => SaysWith(reading, Needed(reading, said.GetType().Name).Plainly(said)),
+        _ => _inBigFiles.GetValueOrDefault(said.GetType())?.Invoke(Needed(reading, said.GetType().Name), said) ?? SaysWith(reading, Needed(reading, said.GetType().Name).Plainly(said)),
     };
 
     private static Reading Needed(Reading? reading, string what) => reading ?? throw new InvalidOperationException($"'{what}' in a text needs an open game.");

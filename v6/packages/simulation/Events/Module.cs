@@ -31,6 +31,7 @@ public sealed class EventsModule : Module
         to.Says<Raiders>();
         to.Says<Collectors>();
         to.Says<Runaway>();
+        to.Said<StoryTitle>((reading, title) => new Word($"[{reading.NewsStory(title.Story)?.Event}]"));
         to.Stat(EscapeGap);
         AddFacts(to);
         NewsToCome.Add(to);

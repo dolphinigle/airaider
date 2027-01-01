@@ -14,6 +14,7 @@
     <ProjectReference Include="../Fort/Fort.csproj" />
     <ProjectReference Include="../Work/Work.csproj" />
     <ProjectReference Include="../Quests/Quests.csproj" />
+    <ProjectReference Include="../Records/Records.csproj" />
     <ProjectReference Include="../Relations/Relations.csproj" />
     <ProjectReference Include="../Retirement/Retirement.csproj" />
     <ProjectReference Include="../Relics/Relics.csproj" />

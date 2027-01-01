@@ -25,7 +25,7 @@ public sealed record Find(Id<Find> Id, FindKind Kind, Star Star, Source From, in
 
 /// <summary>Somebody we have seen and not yet taken in.</summary>
 /// <param name="WeeksLeft">With this one.</param>
-public sealed record Waiting(int WeeksLeft, Seq<Id<Unit>> BroughtBy)
+public sealed record Waiting(int WeeksLeft, Source From)
 {
     /// <summary>They go at the end of the week.</summary>
     public bool IsTurnedAway { get; init; }

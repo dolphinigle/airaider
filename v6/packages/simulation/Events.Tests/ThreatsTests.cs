@@ -149,6 +149,7 @@ public sealed class ThreatsTests
         (Id<Unit> thrall, UnitRanAway ran) = SomebodyRan();
         Assert.Equal((DutyKind.Escaped, _game.Now.Week() + 2), (_game.Now.WhyAway(thrall), _game.Now.Quest(ran.Card)!.LastWeek));
         _game.SaveAndLoad();
+        _game.ComesHome(_game.AQuest(new("easy"), _game.Joins(Standing.Merc)) with { Quest = _game.Now.Quest(ran.Card)! });
         Seq<Fact> told = _game.Ends(ran.Card, Ending.Won);
         Assert.Contains(new UnitCaughtAgain(thrall), told);
         Assert.Equal((null, true), (_game.Now.WhyAway(thrall), _game.Now.IsHere(thrall)));

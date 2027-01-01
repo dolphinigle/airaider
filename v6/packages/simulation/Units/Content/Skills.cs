@@ -36,7 +36,14 @@ public sealed record InjuryKind(Key<InjuryKind> Key, Key<AttributeKind> Attribut
     public IEnumerable<string> Words =>
         from star in Star.All
         from name in Enumerable.Range(1, NamesPerStar)
-        select NameOf(star, name);
+        from word in new[] { NameOf(star, name), GotOf(star, name), HealedOf(star, name) }
+        select word;
 
     public static string NameOf(Star star, int name) => $"{star.Whole}{(star.IsHalf ? "-and-a-half" : "")}/{name}";
+
+    /// <summary>"Broke an arm".</summary>
+    public static string GotOf(Star star, int name) => $"got/{NameOf(star, name)}";
+
+    /// <summary>"Broken arm healed".</summary>
+    public static string HealedOf(Star star, int name) => $"healed/{NameOf(star, name)}";
 }

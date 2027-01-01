@@ -86,7 +86,7 @@ Finds deals loot, keeps what is still covered on the Fortune page, opens it, and
 | `Opened` | the finds, in the order to show them, with everything on each card (rule 21) |
 | `ChestOpened` | its contents |
 | `RareFound` | who or what, star; rule 22 |
-| `UnitHired`, `UnitCaptured`, `UnitTurnedAway`, `UnitTiredOfWaiting` | unit; the first two also who brought them: the Recruiter, or the squad |
+| `UnitHired`, `UnitCaptured`, `UnitTurnedAway`, `UnitTiredOfWaiting` | unit; the first two also where from: who brought them (the Recruiter, or the squad), and what that place is called |
 | `LootGiven` | list, from |
 
 **Hears:** nothing it must act on. Finds is always called.

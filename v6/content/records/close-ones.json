@@ -1,0 +1,15 @@
+[
+  {"key": "best-friend", "bond": "bestFriends"},
+  {"key": "child", "tie": "child"},
+  {"key": "cousin", "tie": "cousin"},
+  {"key": "engaged", "bond": "engaged"},
+  {"key": "grandchild", "tie": "grandchild"},
+  {"key": "grandparent", "tie": "grandparent"},
+  {"key": "kin", "tie": "further"},
+  {"key": "lovers", "bond": "lovers"},
+  {"key": "nephew", "tie": "sibling-s-child"},
+  {"key": "parent", "tie": "parent"},
+  {"key": "sibling", "tie": "sibling"},
+  {"key": "spouse", "bond": "married"},
+  {"key": "uncle", "tie": "parent-s-sibling"}
+]

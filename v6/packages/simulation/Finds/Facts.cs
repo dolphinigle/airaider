@@ -19,9 +19,9 @@ public sealed record ChestOpened(Id<Find> Chest, Seq<Loot> Ours, Seq<Id<Find>> C
 /// <param name="Star">Their own, not their cover's.</param>
 public sealed record RareFound(Find Find, Star Star) : Fact;
 
-public sealed record UnitHired(Id<Unit> Unit, Seq<Id<Unit>> BroughtBy) : Fact;
+public sealed record UnitHired(Id<Unit> Unit, Source From) : Fact;
 
-public sealed record UnitCaptured(Id<Unit> Unit, Seq<Id<Unit>> BroughtBy) : Fact;
+public sealed record UnitCaptured(Id<Unit> Unit, Source From) : Fact;
 
 /// <summary>They are gone.</summary>
 public sealed record UnitTurnedAway(Id<Unit> Unit) : Fact;

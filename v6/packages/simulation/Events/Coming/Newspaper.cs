@@ -1,6 +1,7 @@
 using Misfits.Calendar;
 using Misfits.Core;
 using Misfits.Prestige;
+using Misfits.Quests;
 using Misfits.Relations;
 using Misfits.Retirement;
 
@@ -11,6 +12,8 @@ public static class Newspaper
 {
     private static readonly Index<int, NewsStory> ByWeek = new("events by week", reading => reading.Of(EventState.Told.Table).Values, story => story.Week);
 
+    private static readonly Index<Id<Quest>, NewsStory> ByCard = new("events by their quest", reading => reading.Of(EventState.Told.Table).Values.Where(story => CardOf(story) is not null), story => CardOf(story)!.Value);
+
     private static readonly Derived<(Star Star, Side Side), Seq<Event>> Random = new("random events", (reading, of) =>
         reading.Defs<Event>().Where(row => row.Comes == Comes.Random && row.Star == of.Star && row.Side == of.Side).ToSeq());
 
@@ -18,6 +21,11 @@ public static class Newspaper
     public static Seq<NewsStory> StoriesOf(this Reading reading, int week) => reading.At(ByWeek, week).ToSeq();
 
     public static NewsStory? NewsStory(this Reading reading, Id<NewsStory> id) => reading.Row(EventState.Told.Table, id);
+
+    /// <summary>The one that told of those who wait at this quest: raiders, collectors, somebody who ran away.</summary>
+    public static NewsStory? StoryOfCard(this Reading reading, Id<Quest> card) => reading.At(ByCard, card) is [var story, ..] ? story : null;
+
+    private static Id<Quest>? CardOf(NewsStory story) => story.Of switch { RaidCame raid => raid.Card, CollectorsCame came => came.Card, UnitRanAway ran => ran.Card, _ => null };
 
     /// <summary>The last week in which it came. None: it never did.</summary>
     internal static int? LastTold(this Reading reading, Key<Event> row) => reading.Row(EventState.LastTold.Table, row)?.Week;

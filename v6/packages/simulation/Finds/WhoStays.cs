@@ -48,12 +48,12 @@ public static class WhoStays
 
     private static Refusal DoesntWait(Id<Unit> unit) => Refusal.Because("finds/doesnt-wait", ("who", new Somebody(unit)));
 
-    private static Seq<Id<Unit>> TakeIn(Change change, Id<Unit> unit, Standing standing, Arrival from)
+    private static Source TakeIn(Change change, Id<Unit> unit, Standing standing, Arrival by)
     {
-        Seq<Id<Unit>> broughtBy = change.Now.WaitingOf(unit)!.BroughtBy;
+        Source from = change.Now.WaitingOf(unit)!.From;
         change.Drop(FindState.Waiting, unit);
-        change.Join(unit, standing, from);
-        return broughtBy;
+        change.Join(unit, standing, by);
+        return from;
     }
 
     private static Refusal? WhyNotMark(Reading reading, Seq<Id<Unit>> units, bool isTurnedAway)

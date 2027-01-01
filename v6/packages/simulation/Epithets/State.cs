@@ -39,6 +39,9 @@ public sealed record NameInTheList(Key<Epithet> Epithet) : Nickname;
 
 public sealed record NicknameFromAi(string Says) : Nickname;
 
+/// <summary>What somebody is called for it, in a text. Only who reads the written names knows; for anybody else it is what the list says.</summary>
+public sealed record OwnEpithet(Id<Unit> Unit, Key<Epithet> Epithet) : Said;
+
 public sealed record Earned(Key<Epithet> Epithet, int Week, Nickname Name);
 
 /// <param name="All">The oldest first.</param>

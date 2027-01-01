@@ -1,6 +1,7 @@
 using System.Collections.Immutable;
 using Misfits.Calendar;
 using Misfits.Core;
+using Misfits.Fight;
 using Misfits.Prestige;
 using Misfits.Quests;
 using Misfits.Testing;
@@ -44,4 +45,20 @@ public static class Deeds
 
     /// <summary>This tier was reached, and its first reward comes with the news of it.</summary>
     public static void RewardWaits(this TestGame game, Tier tier) => game.Do(change => change.Put(PrestigeState.Rungs, tier.From!.Value, new(change.Now.Week(), IsWaiting: true)));
+
+    /// <summary>A quest of theirs, with one fight against bandits and its boss. Ours win unhurt, and nobody does anything.</summary>
+    public static Walk AQuest(this TestGame game, Key<Difficulty> difficulty, params Id<Unit>[] squad)
+    {
+        RoomAt room = new("r1", null);
+        Id<Quest> id = default;
+        game.Do(change => id = change.NewId<Quest>());
+        Quest quest = new(id, Origin.Ordinary, difficulty, 9, squad.Length, game.PlaceAgainst("bandits"), game.Now.Defs<Weather>()[0].Key, 12, Amount.Of(100), Amount.Of(100), [new FightRoom(room, [], Amount.Zero) { IsLast = true }], game.Now.Week());
+        return new(quest, squad.Select(unit => new Walker(unit, null, Amount.Of(100), game.Now.WoundsOf(unit))).ToSeq(), 1, Share.All, Amount.Zero, []) { End = WalkEnd.Won, Fights = [AFight(game, squad)] };
+    }
+
+    /// <summary>The first place of the map where this enemy is.</summary>
+    public static Key<Place> PlaceAgainst(this TestGame game, string enemy) => game.Now.Defs<Place>().First(place => place.Enemy.Name == enemy).Key;
+
+    private static FightSummary AFight(TestGame game, Id<Unit>[] squad) =>
+        new(0, Outcome.Won, default, squad.Select(unit => new InFight(unit, game.Now.AttackOf(unit).Class, game.Now.AttackOf(unit).IsImprovised, [], Amount.Of(60), Amount.Of(100))).ToSeq()) { IsLast = true };
 }

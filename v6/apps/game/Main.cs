@@ -26,7 +26,7 @@ public sealed partial class Main : Control
         IMediaSource media = MediaHere.Open(out _);
         PictureLoader pictures = new(media, PictureLimits.Usual);
         SoundPlayer sounds = new(media);
-        Phrasebook book = new(new Teller(Texts.Read(ContentHere.Folder, "en")), isStretched: asked.Contains("--long"));
+        Phrasebook book = new(Teller.Of(ContentHere.Folder, "en"), isStretched: asked.Contains("--long"));
         KitTools kit = new(book, pictures, new(media), tips, sound => sounds.Play(sound));
 
         string? piece = After(asked, Kit + "=");

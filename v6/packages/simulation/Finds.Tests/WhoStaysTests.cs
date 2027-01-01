@@ -72,11 +72,12 @@ public sealed class WhoStaysTests
     [Fact]
     public void HiredTheyAreOneOfUs()
     {
-        Id<Unit> scout = _game.Joins(Standing.Merc), unit = _game.Seen(FindKind.Recruit, from: Looting.Gift with { BroughtBy = [scout] });
+        Source from = Looting.Gift with { BroughtBy = [_game.Joins(Standing.Merc)] };
+        Id<Unit> unit = _game.Seen(FindKind.Recruit, from: from);
         Assert.Equal("finds/doesnt-wait", _game.Refused(new Capture(unit)));
         _game.Must(new TurnAway([unit])); // changing one's mind is free
         Seq<Fact> told = _game.Must(new Hire(unit));
-        Assert.Contains(new UnitHired(unit, [scout]), told);
+        Assert.Contains(new UnitHired(unit, from), told);
         Assert.Contains(new UnitJoined(unit, Standing.Merc, Arrival.Hired), told);
         Assert.Equal((Standing.Merc, null), (_game.Now.Unit(unit).Standing, _game.Now.WaitingOf(unit)));
         Assert.Empty(WeekPasses());

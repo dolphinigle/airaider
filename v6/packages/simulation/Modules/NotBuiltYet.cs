@@ -1,6 +1,4 @@
 using Misfits.Core;
-using Misfits.Retirement;
-using Misfits.Units;
 
 namespace Misfits.Modules;
 
@@ -14,11 +12,5 @@ internal sealed class NotBuiltYet : Module
     {
         to.Condition<FoodLastsTheWinter>((_, _, _) => false);
         to.Condition<NobodyHungryAllWinter>((_, _, _) => false);
-
-        // Records knows what they lived through; until then a letter tells no memory.
-        to.Hear<LeavingSet>((change, leaving) =>
-        {
-            if (leaving.By == Departure.Retired) change.WriteEpilogue(leaving.Unit, []);
-        });
     }
 }

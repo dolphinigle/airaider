@@ -30,6 +30,7 @@ A converter for each group of tables. It reads what is settled, writes `content/
 | `epithets.py` (after `units.py`, `attacks.py`, `fight.py`, `lines.py`) | the 107 epithets with their deeds as conditions; half a million names (`big/en/`) | epithets.md, E-0714 |
 | `prestige.py` (after `fort.py`, `items.py`, `finds.py`) | the ladder: 110 rungs with what each asks and gives (`balance.json`), the 21 tiers, the numbers | `v5/ladder.json` |
 | `records.py` (after `fort.py`, `items.py`) | the 56 goals: when each opens and appears, the conditions of their 184 steps, where each button leads, which decoration each wins; the eight awards of a year | goals.md, E-0696 `paths.py`, E-0701 `go.js`, events.md |
+| `memories.py` (after `units.py`, `retirement.py`) | the 55 kinds of memory: who tells it, how rare, with which picture, what a letter calls it; what the close are called | `docs/design/memories.json` |
 | `needs.py` (after `fort.py`) | needs, what meets them, comforts, moods | v5's lists, Relations.md, Captives.md, Retirement.md |
 | `event_numbers.py` (after `needs.py`, `prestige.py`) | what one to five stars of an event are, how often what comes, raids, debt collectors, escapes | v5's lists, Events.md rules 4, 5, 11, 12, 15 to 23 |
 | `week_news.py` (after all others; `events.py` holds the list's words) | the 8,723 events and the small news: what each asks, does, and who plays in it; their stories (`big/en/`) | E-0553 `table/final/`, `weights.py`; E-0767 `roles.json` |

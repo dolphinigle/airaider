@@ -102,13 +102,4 @@ internal static class PeopleGame
         while (!game.Now.StillDue(child)) game.MeetAWeek();
         game.Do(change => change.ChildGoesOn(child));
     }
-
-    public static void IsParentOf(this TestGame game, Id<Unit> parent, params Id<Unit>[] children) => game.Do(change =>
-    {
-        foreach (Id<Unit> child in children)
-        {
-            (Id<Person> person, Id<Person> above) = (change.PlaceOnTree(child), change.PlaceOnTree(parent));
-            change.Put(RelationState.Kin, person, change.Now.Person(person) with { Parents = [.. change.Now.Person(person).Parents, above] });
-        }
-    });
 }

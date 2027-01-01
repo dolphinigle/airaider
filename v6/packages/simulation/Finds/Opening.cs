@@ -38,7 +38,7 @@ internal static class Opening
             }
             if (find.Unit is { } unit)
             {
-                change.Put(FindState.Waiting, unit, new(change.Now.The<FindNumbers>().WaitWeeks, find.From.BroughtBy));
+                change.Put(FindState.Waiting, unit, new(change.Now.The<FindNumbers>().WaitWeeks, find.From));
                 SayIfRare(change, find, change.Now.StarOf(unit));
             }
         }

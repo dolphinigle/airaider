@@ -14,17 +14,19 @@ It listens to everything and remembers what will be told: this week in the repor
 
 ## 2. Owns
 
-**Table `History`: one row for each thing that happened,** facts only, never a sentence. It is never shortened. (v5's chronicle.)
+**Table `History`, by week: the memories of that week, one for each thing that happened,** facts only, never a sentence. It is never shortened. (v5's chronicle.)
 
 | Field | What |
 |---|---|
-| `Week`, `Kind` | kind: a row of content (part 9) |
-| `People` | everybody in it, each with their role, and for somebody close the tie of that week. **One row for all of them:** every page reads the same row (4160) |
-| `Place` | the quest's place, or none |
-| `About` | a key and what goes with it: star, difficulty, kind of enemy |
+| `Kind` | a row of content (part 9) |
+| `People` | everybody in it, each with their role, and for somebody close the tie of that week. **One memory for all of them:** every page reads the same one (4160) |
+| `Place`, `Where` | of a quest: the place, for its picture, and what it is called where it happened; or none |
+| `About` | what the kind needs, one shape each: a skill with its level, a wound, a good, an award, an epithet, years; or free words (4155), nearly never, with the rarity whoever writes them gives; no rule reads those |
 | `Story` | the event it came with, or none; its picture is the memory's picture (4160) |
-| `Text` | one free sentence, nearly always empty; no rule reads it (4155) |
-| `Rarity` | only for a free text, set by whoever writes it. For every other kind it is **not kept**: kind, role and `About` (or the story's stars) give it when the page is shown, as they give the sentence *(Claude's, 4160)* |
+
+**How rare it is, is not kept:** kind and role (or the story's stars) give it when the page is shown, as they give the sentence *(Claude's, 4160)*. A memory has no number of its own: nothing points at one *(Claude's)*.
+
+**Part `Firsts`:** which difficulties were won, and which skills a merc brought to 10 and to 20. Only the first of the company has those memories.
 
 **No card of those who left:** Units keeps the person for good (4233), so an old paper, a memory and the year's page ask it for name and face as for anybody.
 
@@ -65,8 +67,9 @@ Reading a paper or a report changes nothing in the game. "New" marks in the Jour
 | `Print(change)` | the new week's paper | Week |
 | `OpenAGoal(change)` | at most one card | Week |
 | `Report(week)`, `Paper(week)`, `YearPage(year)`, `GoalsNow` | views' values | Views |
-| `MemoriesOf(unit, year or all, filters)` | rows with line, colour and picture made ready, by week; the twelve rarest for Greatest | Views |
-| `StoryOf(unit)` | their rows, the rarest first | the twenty years' epithet; own ear for a retirement (below) |
+| `MemoriesOf(unit)` | theirs with line, second line, rarity and picture made ready, the oldest first; years and filters are the screen's | Views |
+| `GreatestOf(unit)` | the twelve rarest, Epic and up | Views, the twenty years' epithet |
+| `RememberInWords(change, unit, text, rarity)` | writes down what no kind covers | the AI's talk, later |
 
 ## 5. Facts
 

@@ -19,6 +19,7 @@ public sealed class EpithetsModule : Module
         to.Says<WrittenNickname>();
         to.Says<NameInTheList>();
         to.Says<NicknameFromAi>();
+        to.Said<OwnEpithet>((reading, own) => reading.NameOf(own.Epithet));
         to.Part(EpithetState.Deeds.Table);
         to.Part(EpithetState.Earned.Table);
         to.Part(EpithetState.First.Table);

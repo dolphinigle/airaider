@@ -49,8 +49,13 @@ def injuries():
     kinds = WORDS['INJURY_KINDS']
     write_rows('units/injuries.json', [{'key': kind, 'attribute': ATTRIBUTES[of['attr']]} for kind, of in kinds.items()], expect=5)
     stars = [f'{1 + half // 2}{"-and-a-half" if half % 2 else ""}' for half in range(9)]
+    told = json.loads((HERE / 'names' / 'wound-memories.json').read_text())
+
+    def by_star(of, says):
+        return {star: {str(number): says(name) for number, name in enumerate(names, 1)} for star, names in zip(stars, of['names'], strict=True)}
+
     write_words('units/injuries.json', {
-        kind: {star: {str(number): name for number, name in enumerate(names, 1)} for star, names in zip(stars, of['names'], strict=True)}
+        kind: {**by_star(of, lambda name: name), 'got': by_star(of, lambda name: told[kind][name][0]), 'healed': by_star(of, lambda name: told[kind][name][1])}
         for kind, of in kinds.items()})
 
 

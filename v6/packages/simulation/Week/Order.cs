@@ -9,6 +9,7 @@ using Misfits.Finds;
 using Misfits.Needs;
 using Misfits.Prestige;
 using Misfits.Quests;
+using Misfits.Records;
 using Misfits.Relations;
 using Misfits.Relics;
 using Misfits.Retirement;
@@ -71,6 +72,7 @@ internal static class Order
         Home(TradeModule.SideQuestsLapse),
         Hidden(QuestsModule.OldCardsGo),
         Hidden(EpithetsModule.Look),
+        Hidden(RecordsModule.CloseWeek),
         Hidden(new("the week is over", change => change.Tell(new WeekEnded(change.Now.Week())))),
         // The next one
         Hidden(CalendarModule.WeekTurns),

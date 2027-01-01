@@ -30,6 +30,9 @@ public sealed record NewsStory(Id<NewsStory> Id, int Week, Key<Event> Event, int
     public Seq<Deed> Did { get; init; } = [];
 }
 
+/// <summary>Its title, in a text. Only who reads the stories knows it.</summary>
+public sealed record StoryTitle(Id<NewsStory> Story) : Said;
+
 /// <summary>One thing that it did, for the player to read.</summary>
 /// <param name="What">As the event's row says it. None: the fact behind the event brought it.</param>
 /// <param name="Weeks">So long it lasts, with this one. None: it is done.</param>
