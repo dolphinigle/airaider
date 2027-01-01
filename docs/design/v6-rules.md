@@ -62,7 +62,7 @@ Every rule in which v6 differs from the v5 prototype, read and approved by the d
 ## Buildings and Prestige
 
 - **No building costs Prestige to build. That Prestige moves into its upgrades.** (2793)
-- **All Prestige buildings and the Market can be built from the start. The Warehouse needs the Relic Room, the Contracts Office needs the Map Room. No other building waits for the first Prestige building.** *v5: Some of them wait for another building first, and all others for the first Prestige building.* (2798, 3845)
+- **A company starts alone at Prestige tier 0, and buildings open by Prestige:** first the War Room, at 10 Farm, Work Yard and Prestige buildings, at 15 the Morale buildings, and on to tier 8 ([prestige-gates.md](prestige-gates.md)). The Contracts Office needs the Map Room; the Warehouse no longer needs the Relic Room. *v5: Some of them wait for another building first, and all others for the first Prestige building.* (4403 to 4418; replaces 2798)
 - **The Infirmary heals as soon as it is built, for its fee. The Patient Beds upgrade is gone.** *v5: An upgrade opens the beds.* (3845)
 - **A toggle bought with Prestige can be undone. The Prestige comes back, the gold and goods don’t, and buying it again is free. Nothing else can be undone.** So these stay for good: tiers, goods, battle item supplies and the gold levels that cost Prestige. *v5: Nothing can be undone.* (2533, 3738)
 - **Only a Dormitory or a Prison can be demolished, and only while another one of the same kind stands. Nothing comes back. It is there so that nobody gets stuck.** *v5: The same, but the last Prison can go too.* (2841, 3737)
