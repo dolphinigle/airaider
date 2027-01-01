@@ -305,12 +305,26 @@
 "man": [
 "Could turn nasty. Walk behind me, and no arguing.",
 "Did you all sleep? You'll need it today.",
-"Anyone gets hurt, I'll grumble for a month."
+"Anyone gets hurt, I'll grumble for a month.",
+"Tie your boots properly. We may have to run.",
+"Bah. Somebody's going to do something brave, I can feel it.",
+"If you're hurt, shout. No suffering quietly.",
+"You're all too cheerful for a job this dangerous.",
+"Bah. I'd turn us all round if I could.",
+"Anyone feeling poorly? Say so now, before it's dangerous.",
+"Bah. I've a nasty itch about this one. Eyes open."
 ],
 "woman": [
 "I've brought bandages. Don't make me use them.",
 "Nobody be clever out there. I mean it.",
-"Stand on my left. I hear you better there."
+"Stand on my left. I hear you better there.",
+"Did everyone eat? You can't face this sort of thing hungry.",
+"Bah. Why is it never a safe job?",
+"If I yell, get down. Ask questions later.",
+"I'm worried, so I'll be snapping at everyone. Sorry.",
+"Bah. I've a whistle with me. Blow it if you're cornered.",
+"Is anybody carrying a grudge? Settle it now, before this gets ugly.",
+"I don't care who wins today's bravery prize. Use your shields."
 ]
 },
 "out/Somebody will likely get hurt": {
@@ -329,12 +343,26 @@
 "man": [
 "Let it be me. I'm used to aching.",
 "Bah! Can't we all just come back walking?",
-"Bah. Stay close, all of you. I don't like this one."
+"Bah. Stay close, all of you. I don't like this one.",
+"We all know somebody's getting hurt. So walk slower.",
+"I was rude to some of you. I didn't mean it.",
+"I've made up a bed at home for whoever needs it.",
+"Bah. It's bound to be somebody I like.",
+"Nobody say it'll be fine. It won't.",
+"Somebody's coming home on a stretcher. I've brought the poles.",
+"I asked them to send fewer of us. Nobody listened."
 ],
 "woman": [
 "I hardly slept. Which of you will it be?",
 "I can't stop it this time. Bah, I hate that.",
-"Whoever gets hurt is having my good pillow."
+"Whoever gets hurt is having my good pillow.",
+"Somebody gets hurt today. I'll never get used to it.",
+"Bah. Not the young ones. That's all I ask.",
+"Bah. Wounds I can nurse. Just nobody die on me.",
+"I nearly hid your boots, all of you. I should have.",
+"Walk where I can see you. Every one of you.",
+"Bah. I keep counting us, and I don't want to.",
+"I snapped at the client. They knew one of us would bleed."
 ]
 },
 "out/A hard quest | One of the hard ones on the board": {
@@ -365,24 +393,52 @@
 "man": [
 "I'm the right man for this. Worse luck.",
 "Bah. I've no excuse this time. I know this work.",
-"This one I can do with a bad back."
+"This one I can do with a bad back.",
+"Bah. For once they've sent the proper person.",
+"They want exactly what I do. I don't trust it.",
+"Bah. Now everyone will expect something from me.",
+"I know all the ways this goes wrong. Good thing, too.",
+"Bah. They'll want me to explain it all, won't they?",
+"This is my sort of work. My knee's even behaving.",
+"You youngsters watch how I do this one. Then copy it."
 ],
 "woman": [
 "I can do this one. Don't make a fuss.",
 "Right up my street, this. Bah, stop looking so pleased.",
-"At last, a job I needn't learn on the way."
+"At last, a job I needn't learn on the way.",
+"Bah. Do well at this, and they'll always send me.",
+"Rest your legs on this one. I'll manage it.",
+"Who said I'm good at this? I never did.",
+"I know just what this needs. Listen to me, please.",
+"Bah. I've been practising for this. Nobody noticed.",
+"My stomach's calm. It's never calm. This job suits me.",
+"Any questions, ask me. I know this sort of thing."
 ]
 },
 "out/It worries me | They're bad against this": {
 "man": [
 "I'm no use against this lot. I hate that.",
 "All that practice, and they'll shrug it off. Bah!",
-"I'll be slow work today. Cover me, would you?"
+"I'll be slow work today. Cover me, would you?",
+"Bah. Of all the people to send against these.",
+"They'll hardly feel me. What a waste of a walk.",
+"Somebody think of something. My way's no good here.",
+"Bah. I'll only be in everyone's way out there.",
+"I'll draw them off. You do the damage.",
+"All night I thought how to beat them. Nothing.",
+"If I can't hurt them, I can at least annoy them."
 ],
 "woman": [
 "What am I supposed to do against that lot?",
 "You'll have to hit them for me. Properly, please.",
-"If I'm useless out there, don't be nice about it."
+"If I'm useless out there, don't be nice about it.",
+"Don't count on me today. There, I've said it.",
+"Bah. Everything I'm good at, and none of it helps.",
+"Has anybody like me ever managed this? Honestly?",
+"I'll try it my way twice. Then I'm asking you.",
+"Bah. Couldn't they pick enemies I can actually hurt?",
+"If I get stuck with one, come and help. Please.",
+"Bah. I'd swap this job for a week of scrubbing pots."
 ]
 },
 "out/The client wants my skill | An odd job, just right for them": {
@@ -437,12 +493,26 @@
 "man": [
 "I've a trade, you know. Fighting isn't it.",
 "Never learned to fight. I can shout at them.",
-"Bah. My hands are for work, not for hitting people."
+"Bah. My hands are for work, not for hitting people.",
+"Bah. Who thought I'd be any use in a fight?",
+"I'll carry the bags. You lot do the fighting.",
+"Bah. A beginner, at my age. In a fight!",
+"If I get in your way out there, shove me.",
+"I broke up a fight once. They both hit me.",
+"Bah. I came to mend things, and they want a fight.",
+"I've packed plasters for a fight. Is that what people pack?"
 ],
 "woman": [
 "A fight? I've only ever chased off geese.",
 "My trade never needed a helmet. Bah.",
-"Bah. I can't fight. I'm not staying home worrying, either."
+"Bah. I can't fight. I'm not staying home worrying, either.",
+"I'd sooner be at work. Nobody swings at me there.",
+"Bah. Everyone else had fighting lessons. I had a job.",
+"Don't wait for me to hit anything. I shan't.",
+"I don't want to hurt anybody. I've never had to.",
+"Bah. I can't even win a pillow fight.",
+"Is there a polite way out of a fight? I'm asking.",
+"I've argued with everyone I know. Never once with fists."
 ]
 },
 "out/A job for my own people": {
@@ -1645,24 +1715,52 @@
 "man": [
 "We won. Don't cheer, my ears still hurt.",
 "Check your straps. I'm not picking up after you.",
-"All that noise, and now I want soup."
+"All that noise, and now I want soup.",
+"Bah. That's that lot beaten. How many more?",
+"Is that all of them? Somebody look behind us.",
+"Bah. We won, and I've got grit in my teeth.",
+"We beat them. Pass the water round.",
+"Good work. Now pick your feet up, we're not done.",
+"They're beaten, and my heart's still going like mad.",
+"I never enjoy a fight, even when we win."
 ],
 "woman": [
 "Won, have we? Then why's everybody standing about?",
 "I'll smile about winning when I'm home.",
-"Is there more of this? My feet are asking."
+"Is there more of this? My feet are asking.",
+"That's them beaten. Who's out of breath besides me?",
+"Bah. They could've saved us the trouble and stayed away.",
+"A short rest, everyone. I'm not asking.",
+"I've gone hoarse from shouting at that lot.",
+"Bah. Fighting always gives me hiccups.",
+"Decent work, that. I've no complaints. Well, two.",
+"Who was yelling in my ear? We've won, hush now."
 ]
 },
 "after/Nobody was hurt": {
 "man": [
 "Not one bruise? And I lay awake over this.",
 "Nobody to carry home. My back's grateful.",
-"No wounds. Quick, home, while it lasts."
+"No wounds. Quick, home, while it lasts.",
+"Bah. I packed all that ointment for nothing.",
+"Why can't every fight be like that? Nobody hurt.",
+"You listened to me for once. Not a scratch.",
+"Not a scratch on anyone. Don't go tripping over now.",
+"Bah. Even I'm not hurt, and I'm always hurt.",
+"Not one wound. I'll have to complain about the walk.",
+"No wounds? Then that's only my knee I can hear."
 ],
 "woman": [
 "No bandages to wash. That's my evening back.",
 "Stay unhurt till we're home, you hear?",
-"Nobody's bleeding. Bah, I'm nearly cheerful."
+"Nobody's bleeding. Bah, I'm nearly cheerful.",
+"Is anybody hiding a cut from me? Swear you're not.",
+"Not a scratch. I can breathe out now.",
+"Bah. Unhurt, all of you. See what being careful does?",
+"I shouted myself silly, and you were all fine.",
+"Bah. Not even a nosebleed. I was so sure.",
+"All of you unhurt. I need a minute. Don't look.",
+"Not a scratch, and I'd been so short with you all."
 ]
 },
 "after/Over quickly": {
@@ -1693,36 +1791,78 @@
 "man": [
 "I've got you, {n}. Moan all you like.",
 "Don't you dare, {n}. I'm not eating alone.",
-"Are you cold, {n}? Say so, for once."
+"Are you cold, {n}? Say so, for once.",
+"Stay put, {n}. There's nothing worth getting up for.",
+"Bah. You frightened me, {n}. Breathe. Slowly.",
+"You can't go, {n}. I haven't finished shouting at you.",
+"Bah. Who said you could get up, {n}? Lie down.",
+"Grip my arm, {n}. As hard as you like.",
+"I'm staying here with you, {n}. The others can wait.",
+"Bah. You weigh more than you look, {n}. Hang on."
 ],
 "woman": [
 "Keep talking, {n}. Any old rubbish. I'm listening.",
 "You'll mend, {n}. I'll nag you till you do.",
-"I'm carrying you, {n}. Not a word about my back."
+"I'm carrying you, {n}. Not a word about my back.",
+"I'm here, {n}. I'm cross, but I'm here.",
+"Does it hurt when I press, {n}? Swear at me, then.",
+"Bah. Don't be polite about it, {n}. Where's the pain?",
+"You don't have to be brave with me, {n}.",
+"Bah. My hands are shaking, {n}. Take no notice.",
+"Don't you drop off, {n}. I'll pinch you.",
+"Bah. I've got my hand on it, {n}. I'm not letting go."
 ]
 },
 "after/I got hurt": {
 "man": [
 "I'm up. Don't help me. Oh, all right, help.",
 "That ground's harder than my bed. Just about.",
-"Did you manage without me? Good. Annoying, but good."
+"Did you manage without me? Good. Annoying, but good.",
+"Bah. I'm too old to be knocked flat.",
+"Everything hurts, even the bits they never hit.",
+"Did anyone pick up my bag while I was down?",
+"I was frightened, lying there. I don't mind saying so.",
+"Bah. I'm bleeding, and it's a nuisance.",
+"Don't fuss over me. Just walk slower than usual.",
+"That wound's going to ache every winter now."
 ],
 "woman": [
 "Bah. Nobody's carrying me. I'll walk.",
 "I'm up. Which of you needs seeing to?",
-"It hurts, and I'm in a foul temper."
+"It hurts, and I'm in a foul temper.",
+"They flattened me. I'm still furious about it.",
+"I'm hurt, not deaf. You needn't shout.",
+"How long was I down? Did I miss much?",
+"Quit staring. I fell, and I got up again.",
+"Bah. I'm always telling people to duck. I didn't.",
+"It's a bad one. I want somebody slow beside me.",
+"They knocked me down, and I'd only just got warm."
 ]
 },
 "after/It was very close | Nearly fell": {
 "man": [
 "Too close, that. I've gone cold all over.",
 "Nearly had me. And I've still a chair to mend.",
-"That scared me, bah. Happy now?"
+"That scared me, bah. Happy now?",
+"My knees went. Somehow the rest of me didn't.",
+"Bah. I saw the ground coming up at me.",
+"I very nearly left you lot without a goodbye.",
+"I'm getting too slow. That almost cost me.",
+"Bah. My ears were ringing. I thought that was my lot.",
+"I've still got both feet under me. I'm as surprised as you.",
+"I started a prayer just then. I never pray."
 ],
 "woman": [
 "Bah. I nearly went down just then.",
 "That was nearly it for me. Stand closer, somebody.",
-"So close, and I thought of my unmade bed."
+"So close, and I thought of my unmade bed.",
+"Bah. I don't want another one that close. Ever.",
+"Ask me later how close that was. I'm still shaking.",
+"I'd have been so cross to end here.",
+"Somebody hold my hand. Briefly. I almost fell.",
+"Bah. I had about one good breath left in me.",
+"Bah. I was down to stubbornness, and not much of that.",
+"My teeth won't stop chattering. They very nearly had me."
 ]
 },
 "after/Barely standing | On their last strength": {
@@ -1741,24 +1881,52 @@
 "man": [
 "Their leader's down. Now can I have some quiet?",
 "Somebody had to get their leader. Always me, isn't it?",
-"Leader's beaten, job's done. I want my soup."
+"Leader's beaten, job's done. I want my soup.",
+"Bah. Their leader took some felling. I need a chair.",
+"Their leader's finished. Don't make a song of it.",
+"I hit their leader so hard my teeth rattled.",
+"Leader's down. Check you've got everything, we're going home.",
+"If anyone asks, we all got their leader. Together.",
+"Bah. I got their leader, and I've pulled something.",
+"That was for my knee. Their leader won't get up again."
 ],
 "woman": [
 "Their leader's beaten. Right, who needs patching up?",
 "Bah, that leader had me worried. There, I've said it.",
-"Their leader's down. Can I be left alone tomorrow?"
+"Their leader's down. Can I be left alone tomorrow?",
+"I felled their leader. My old neighbours would faint.",
+"Bah. That leader picked a bad day to annoy me.",
+"I beat their leader. Me, with this hip. Hmph.",
+"I thought that leader would never fall. Did you?",
+"Bah. I'll be hearing about that leader for weeks, won't I?",
+"Bah. I was only trying to shut their leader up.",
+"That leader went for my squad, so I lost my temper."
 ]
 },
 "after/Torv did most of it": {
 "man": [
 "Let {n} at the soup first. They've earned it.",
 "Has anyone thanked {n} yet? Well, go on, then.",
-"Bah, {n}, leave some of the work for me."
+"Bah, {n}, leave some of the work for me.",
+"Bah. I'd just got going, and {n} had finished them.",
+"Budge up, give {n} some room. They did the fighting.",
+"I'm going in before you next time, {n}.",
+"You make me feel old, {n}. Well fought.",
+"Bah. {n} does the fighting, and we all get the credit.",
+"Catch your breath, {n}. We'll see to the next lot.",
+"Are you hungry, {n}? You must be, after all that fighting."
 ],
 "woman": [
 "{n} did the lot while we puffed along. Bah.",
 "Does {n} ever get tired? I'm tired from watching.",
-"Who let {n} do all that alone? Shame on us."
+"Who let {n} do all that alone? Shame on us.",
+"Bah. {n} did the work. The rest of us made noise.",
+"{n} did most of that. Everyone else, buck up.",
+"Take the compliment, {n}. You nearly won that alone.",
+"Bah. I meant to get to you sooner, {n}.",
+"Your hands must be raw, {n}, after all that. Show me.",
+"{n} fought most of them. I want that said at home.",
+"Bah. {n}, you've shown me up, and I was trying hard."
 ]
 },
 "after/Torv felled one after another": {
@@ -1813,12 +1981,26 @@
 "man": [
 "What was that one made of? Old boots?",
 "They should've fallen. I'd have had the decency.",
-"A hit like that, and still more work. Bah."
+"A hit like that, and still more work. Bah.",
+"I felt that hit down to my boots. Didn't they?",
+"A perfect hit, and I waited ages for them to fall.",
+"My best hit, and they took it like a sneeze.",
+"How hard must I hit somebody? That was perfect!",
+"Bah. I hit them beautifully, and they only got crosser.",
+"I put my bad back into that hit. For what?",
+"I'd already said good riddance. Then they came at me again."
 ],
 "woman": [
 "Still up? Get behind me, the lot of you.",
 "Bah! A perfect hit, and they wanted another?",
-"Don't praise that hit. They didn't even fall over."
+"Don't praise that hit. They didn't even fall over.",
+"Bah. Years of practice for that hit, and they didn't drop.",
+"I put everything into that hit. I'd nothing left.",
+"They took my finest hit and carried on. The cheek.",
+"I heard that hit land. Lovely. Why didn't they fall?",
+"Bah. I thought I'd finished them. It was a perfect hit!",
+"I'll be awake tonight over that hit. It was perfect.",
+"Somebody remember that hit for me. It deserved more."
 ]
 },
 "after/Worn down at last | Poison, fire or bleeding did it": {
@@ -1909,24 +2091,52 @@
 "man": [
 "Move! Grumble later, that's my job!",
 "Run! I'm going last, and don't you argue!",
-"I hate running. Faster!"
+"I hate running. Faster!",
+"Don't look round! I'll do the looking! Run!",
+"Who's lagging? Give me your hand! Run!",
+"My knees can complain tomorrow! Run!",
+"Stay together, you fools! Run together!",
+"Bah! I've had enough of this! Everybody away, now!",
+"Bah! Hang the job! Get those legs moving!",
+"Somebody grab the slow one! No, not me! Go!"
 ],
 "woman": [
 "Bah, we've lost this! Off, all of you!",
 "Run! I'll shout at you when we're safe!",
-"Is everybody with me? Don't stop, run!"
+"Is everybody with me? Don't stop, run!",
+"Legs! Use them! Go!",
+"Bah! Forget the pay! Run!",
+"They've beaten us! Sulk about it at home! Run!",
+"Shift yourselves! We can't win this!",
+"Bah! I'm not stitching all of you! Run!",
+"They can have it! It's not worth one of you! Go!",
+"Bah! I know when we're licked! Run, you stubborn lot!"
 ]
 },
 "home/A good quest": {
 "man": [
 "I'd a good moan ready, and it all went well.",
 "Everybody in one piece? Good. Off to bed.",
-"Don't sing about it. It's only a win."
+"Don't sing about it. It's only a win.",
+"Bah. It went well. Now you'll all want another.",
+"Not even a broken finger between us? Let me check.",
+"We won. I'm having a second helping tonight.",
+"Bah. We win, and still nobody offers to carry my bag.",
+"That went nicely. It makes me nervous.",
+"Nobody needs the healer? Then I'm having a bath.",
+"Bah. Won, and home before my knee seized up."
 ],
 "woman": [
 "Bah. I'd braced myself for bandaging the lot of you.",
 "No wounds to wash? I'll sleep tonight, then.",
-"I worried all day, and you've barely a scratch. Typical."
+"I worried all day, and you've barely a scratch. Typical.",
+"I counted everyone three times. All here. We won.",
+"Bah. We won, and no broken bones. Show-offs.",
+"I'm putting my feet up. We've earned it.",
+"Bah. Winning makes everyone so noisy. Go on, then.",
+"No one needs nursing. What'll I do with my evening?",
+"We won. Now will you all sit down and rest?",
+"That's how I like a job. Dull, and everyone home."
 ]
 },
 "home/We won, but it cost us": {
@@ -1945,12 +2155,26 @@
 "man": [
 "We lost. And I've got blisters for it.",
 "Don't pat my shoulder. We lost, that's all.",
-"I'm not sulking. I'm working out how we lost."
+"I'm not sulking. I'm working out how we lost.",
+"Bah. All that way, for nothing.",
+"Nobody's to blame. I'll shout at anyone who says otherwise.",
+"Bah. I was slow out there. I'm sorry.",
+"Who's going to face the client? I'll come with you.",
+"I gave it all I had. It wasn't much, was it?",
+"Bah. I'll be chopping wood till I've stopped being angry.",
+"We lost. Leave your packs, I'll see to them."
 ],
 "woman": [
 "Bah. We lost, and now everyone's being nice to me.",
 "We should've won that. Bah.",
-"I hate that walk home when we've lost. Nobody talks."
+"I hate that walk home when we've lost. Nobody talks.",
+"Bah. I'd promised myself a nice evening after winning.",
+"We lost. Don't anybody go off and brood alone.",
+"My legs are twice as heavy when we've lost.",
+"I'll be unbearable for a day or two. We lost.",
+"Bah. Beaten. I've no patience for it.",
+"Bah. I keep thinking of what I should've shouted.",
+"Somebody was counting on us. That's what I can't swallow."
 ]
 },
 "home/We turned back in time": {
@@ -2029,60 +2253,130 @@
 "man": [
 "You'll ache for a week, {n}, fighting all that yourself.",
 "Did I ask you to fight nearly all of them, {n}?",
-"Hmph. {n} fought most of them. Somebody say well done."
+"Hmph. {n} fought most of them. Somebody say well done.",
+"Bah. {n} left me hardly anybody to fight.",
+"I was coming to help, {n}. You're too quick.",
+"Bah. {n} did all that fighting, and I'm the tired one.",
+"When did you last rest, {n}? You fought nearly everyone.",
+"Anyone teasing {n} tonight answers to me. They fought hardest.",
+"{n}, I'm cleaning your boots. You fought, I mostly watched.",
+"I'll rub your shoulders, {n}. They must be in knots."
 ],
 "woman": [
 "Bah. Share the fighting, {n}. That's why we're here.",
 "Shout for me, {n}, when you're fighting that many. I'd come.",
-"Give me your night watch, {n}. You did the fighting."
+"Give me your night watch, {n}. You did the fighting.",
+"{n} beat most of them. I'll argue with anyone who doubts it.",
+"Bah. You needn't prove anything, {n}. Fight a bit less.",
+"I'm proud of you, {n}. All that fighting. Now shoo.",
+"Bah. {n} fought them all, and I only got muddy.",
+"Bah. {n} fights all day, and I get the stiff neck.",
+"Were you frightened, {n}, with so many of them on you?",
+"I grumbled you were slow once, {n}. Not after that fighting."
 ]
 },
 "home/Torv took the blows for us": {
 "man": [
 "Who asked you to be a wall, {n}?",
 "{n} took our blows. Find them the soft chair.",
-"You shielded us all, {n}. I'm doing your chores. Don't argue."
+"You shielded us all, {n}. I'm doing your chores. Don't argue.",
+"Bah. Let somebody else stand in front, {n}.",
+"I yelled at you to get back, {n}. Are you deaf?",
+"One blow was plenty, {n}. You took the lot.",
+"{n} took our blows. Nobody else complains tonight. Only me.",
+"Bah. I've seen gateposts take less of a battering, {n}.",
+"You're having my pudding, {n}. Those blows were ours.",
+"I'm beating the dents out for you, {n}. Sit still."
 ],
 "woman": [
 "{n} took all those blows and never grumbled. Unnatural.",
 "I could've hugged {n} for taking those blows. I didn't.",
-"Horrible job. I had to watch {n} take our blows."
+"Horrible job. I had to watch {n} take our blows.",
+"You're not made of stone, {n}. Don't take every blow.",
+"Somebody carry the bags for {n}. They took our blows.",
+"Bah. I told {n} to duck. They stood there for us.",
+"I'm not worth a bruise, {n}. You took several.",
+"{n}, you shielded me, and I'd been snappy with you.",
+"Bah. {n} stood there like a barn door. For us.",
+"I'll bring your breakfast up, {n}. You took our knocks."
 ]
 },
 "home/What a moment Torv had": {
 "man": [
 "What in blazes was that, {n}?",
 "I've seen plenty of fights, {n}. I'd not seen that.",
-"We'll never hear the last of what {n} did. Good."
+"We'll never hear the last of what {n} did. Good.",
+"Bah. I blinked. Did {n} really do that?",
+"Do that again some time, {n}. I'd like to watch.",
+"I clapped, {n}. Me. I actually clapped.",
+"Bah. {n} frightened the life out of me. Magnificent.",
+"Don't go modest on me, {n}. That was extraordinary.",
+"I'll lie awake tonight thinking about what {n} did.",
+"I thought I had {n} worked out. Bah. I hadn't."
 ],
 "woman": [
 "{n}, I forgot to complain. That's how good you were.",
 "Bah. Now everyone'll want to try that, {n}.",
-"I swore out loud, {n}. That was marvellous."
+"I swore out loud, {n}. That was marvellous.",
+"Bah. {n} does a thing like that, and I've no words.",
+"I've never been so impressed, {n}. It's uncomfortable.",
+"Bah. I nearly missed it, {n}. I'd never have forgiven myself.",
+"{n}, you gave me goose bumps. At my age!",
+"Bah. I dropped my bag when {n} did that.",
+"I'd got used to you, {n}. Now I'll have to stare.",
+"{n}, I've been telling the story all the way home."
 ]
 },
 "home/I'm hurt": {
 "man": [
 "I'm bleeding. Don't all crowd round.",
 "That healer's stuff always stinks. Bah. Bring it.",
-"If anyone's worse, see to them first. I'll wait."
+"If anyone's worse, see to them first. I'll wait.",
+"Bah. Fetch the healer. And don't look at me like that.",
+"Can somebody get the healer? I don't want to shout.",
+"Will this wound need stitching? I can't abide needles.",
+"Healer, please. Yes, I said please. It's that bad.",
+"Bah. I'll be stuck in bed for days with this wound.",
+"It's a proper wound. I'm not making it up.",
+"Take me to the healer before I change my mind."
 ],
 "woman": [
 "Healer! And warm your hands first.",
 "I'm hurt. I didn't want to say so out there.",
-"Bah. It hurts. It really does hurt."
+"Bah. It hurts. It really does hurt.",
+"Get me a healer. One who doesn't chat.",
+"I need a healer, and I don't like it one bit.",
+"I'm a terrible patient. Warn the healer.",
+"I'm wounded. Who'll do my chores while I'm laid up?",
+"Bah. I've bled on everything. Where's the healer?",
+"I fuss over everyone else. I'm wounded, so fuss over me.",
+"Is the healer sober? Good. I need sewing up."
 ]
 },
 "home/Torv is hurt": {
 "man": [
 "Out of the way! {n}'s hurt.",
 "Where's that healer got to? {n} needs seeing to.",
-"Hurt, and still walking about, {n}? Sit down."
+"Hurt, and still walking about, {n}? Sit down.",
+"{n}'s wounded. Put them in my bed. I'll manage.",
+"Gently with {n}! That's a wound, not a parcel.",
+"Stay awake for the healer, {n}. Then you can sleep.",
+"I'm waiting outside while the healer mends {n}. Don't shoo me.",
+"Hold that cloth tight, {n}. The healer's slower than I am.",
+"I've sent for the healer, {n}. Twice. I was rude about it.",
+"The healer's going to hurt you a bit, {n}. Swear at me."
 ],
 "woman": [
 "{n}'s bleeding, and you're all standing about. Healer!",
 "Stop saying sorry, {n}. Let the healer look at you.",
-"Grumble all you like, {n}. Wounds hurt. I'll listen."
+"Grumble all you like, {n}. Wounds hurt. I'll listen.",
+"Lie back, {n}. The healer's going to scold you anyway.",
+"Has anyone fetched a blanket for {n}? They're wounded.",
+"I'm staying with {n} tonight, whatever the healer says.",
+"Don't you touch that wound, {n}. Wait for the healer.",
+"Healer, please, be quick. It's {n}.",
+"You're allowed to cry, {n}. That wound looks horrible.",
+"Healer, do {n} before anyone else. I'll argue with the queue."
 ]
 },
 "home/I nearly died": {
@@ -2113,12 +2407,26 @@
 "man": [
 "Full pay, and nothing to moan about. Bah.",
 "They paid the lot. Now fix that draughty window.",
-"The whole pay. Good. Buy decent boots for everyone."
+"The whole pay. Good. Buy decent boots for everyone.",
+"Bah. They paid it all. What are they after?",
+"An honest client. I thought they'd died out.",
+"Lock that money up before somebody buys a trumpet.",
+"Full pay. Put some by for winter, will you?",
+"Full pay. Somebody buy the cook something nice.",
+"Full pay? Then nobody's patching that old kettle again.",
+"They paid the lot, and in small coins. My poor pockets."
 ],
 "woman": [
 "Count it again. Nobody ever pays me properly first time.",
 "Bah. Full pay, and it weighs a ton.",
-"All of it? I was ready for a row."
+"All of it? I was ready for a row.",
+"They never even haggled. I feel a bit cheated.",
+"All of it, and no excuses. Write that down.",
+"Is everyone getting a fair share? I'll be checking.",
+"Full pay. Buy decent candles. I'm tired of squinting.",
+"Is that really all of it? I'd budgeted for half.",
+"Full pay. Now settle up with the baker, before I'm embarrassed.",
+"Bah. Full pay, and not one button slipped in among it."
 ]
 },
 "home/Part of the pay": {
@@ -3827,6 +4135,88 @@
 "Other people's houses are draughty. I was glad of ours.",
 "They wanted me cheerful as well. That costs extra.",
 "Bah. I missed your racket. Don't repeat that."
+]
+},
+"skill/own-page | On their own page, whatever they are good at": {
+"man": [
+"Bah. I was nearly in a good mood.",
+"Somebody thanked me yesterday. In front of everyone!",
+"My bed creaks. I've learned to lie very still.",
+"Bah. I've lost an argument with my own blanket.",
+"That bell's off-key. Am I the only one who hears it?",
+"I oiled your door. It was getting on my nerves.",
+"Do you play draughts? I'm a dreadful loser, mind."
+],
+"woman": [
+"Bah. Go on, have a moan. I'm listening.",
+"I've saved you the good chair. Don't make a fuss.",
+"The young ones are copying my walk. Cheek.",
+"I want one quiet evening. Is that so much?",
+"Bah. My feet are cold and nobody's sorry.",
+"Is anything broken? Give it to me before it's worse.",
+"Bah. I dreamt about turnips again. All night, turnips."
+]
+},
+"skill/put-to-work | The leader gives them a job, whichever it is": {
+"man": [
+"Bah. I suppose everyone else is busy.",
+"How long has this been waiting? You should've said.",
+"I'd only just got comfortable. Fine, I'm up.",
+"Nobody stands behind me watching. I can't bear it.",
+"Bah. My elbows won't like this. I'm going.",
+"Never mind the please. Where do you want me?",
+"I'll moan all through it. It'll still get done."
+],
+"woman": [
+"Bah. I knew you'd come to me with that.",
+"Yes, yes, I'm going. No need to smile about it.",
+"Is there somewhere to sit, at least?",
+"Bah. It had better not be noisy work.",
+"I'll do it properly, so don't come hurrying me.",
+"Go and rest. This is my trouble now.",
+"Don't you dare praise me for it afterwards."
+]
+},
+"skill/sent-on-a-quest | Put in the squad, whatever they are good at": {
+"man": [
+"Bah. How far is it? No, don't answer that.",
+"Somebody's going to snore. I just know it.",
+"I'm packing a spare blanket. Somebody always forgets theirs.",
+"I'll want a decent breakfast before we leave.",
+"All that walking. Fine, put me down for it.",
+"Bah. I'd just got my mattress how I like it.",
+"Strange beds, strange noises. All right, I'm coming."
+],
+"woman": [
+"Bah. Outside. What's wrong with inside?",
+"I'm not singing on the road. Make that clear.",
+"I'll count everyone out, and I'll count everyone home.",
+"Don't wait up for me. You'll only catch cold.",
+"Bah. Hills. There are always hills.",
+"Better my feet than somebody else's. When do we go?",
+"If anyone walks too fast, they'll hear from me."
+]
+},
+"skill/everyday-remark | Now and then, in the fort": {
+"man": [
+"Who stamps about at night? I want a name.",
+"Bah. Somebody's moved my cushion.",
+"I fixed that squeaky hinge. Nobody's noticed. Good.",
+"Must everybody run on the stairs?",
+"Bah. I've stubbed my toe, and there's nobody to blame.",
+"I'd like one bath without anybody knocking.",
+"They called me kind. Bah. To my face!",
+"I was too sharp with somebody yesterday. I'll say sorry."
+],
+"woman": [
+"I want a pillow that isn't all lumps.",
+"Whose birthday is next? Somebody ought to know.",
+"Doors have handles. Why does everyone use their foot?",
+"I used to shout at our geese. I miss them.",
+"Bah. My hip aches, and there's still plenty to do.",
+"I'll put a candle in that dark corner. Somebody'll trip.",
+"Back home, I was the cheerful one. Imagine that.",
+"Somebody's been skipping meals. I'll be having a word."
 ]
 }
 },

@@ -305,12 +305,26 @@
 "man": [
 "If I drop, drag me by the feet!",
 "No scars yet? This job might fix that!",
-"Bad one, maybe. Grr! Nobody dies on me!"
+"Bad one, maybe. Grr! Nobody dies on me!",
+"If they hurt one of us, I go mad.",
+"Rough? Then we stay in a pack!",
+"Anybody scared? Shout it out! It helps!",
+"I've got a bad feeling. Right in the belly.",
+"If it gets nasty, I'm coming for you!",
+"Could be a hard one. Good! Wake up!",
+"I asked the sky to go easy on us."
 ],
 "woman": [
 "Rough, maybe? Good. I was getting soft.",
 "You get cut, you yell for me!",
-"Might be blood today. Keep your ears up."
+"Might be blood today. Keep your ears up.",
+"Could hurt, this one. Stamp your feet! Get warm!",
+"Tribe rule. Nobody gets left in the snow.",
+"Danger? My skin's gone all tight!",
+"If I get hurt, don't you dare cry!",
+"Hard fight coming, maybe. I want meat first.",
+"I don't like that sky. Be careful, all of you.",
+"It might get ugly. I can be uglier!"
 ]
 },
 "out/Somebody will likely get hurt": {
@@ -329,12 +343,26 @@
 "man": [
 "Whoever gets hurt sleeps nearest the fire.",
 "It's certain, then? Grr. I hate certain.",
-"When it hurts, roar! I cry, too."
+"When it hurts, roar! I cry, too.",
+"We all know it's coming. Why's nobody shouting?",
+"Back home we'd drum before a day like this.",
+"Hurt is hurt. Just come home breathing!",
+"I look at you all and my chest aches.",
+"Touch my bear tooth, all of you. For luck!",
+"I can't howl it away. Somebody's getting hurt.",
+"Tear up my shirt for bandages! Go on!"
 ],
 "woman": [
 "Blood today, and some of it ours. Grr.",
 "Who's it going to be? Look at me!",
-"I know which moss stops blood. I'll find it."
+"I know which moss stops blood. I'll find it.",
+"I'll drag you home by my teeth!",
+"Hit me, sky! Leave the others alone!",
+"Somebody's going to bleed. I can't laugh today.",
+"Eat! Hurt people need fat on them!",
+"I've buried friends in frozen ground. Not today!",
+"Stay awake if you're hurt. I'll shout at you!",
+"Everybody, tell me your favourite song. Before somebody's hurt."
 ]
 },
 "out/A hard quest | One of the hard ones on the board": {
@@ -365,24 +393,52 @@
 "man": [
 "I know this in my bones. Follow me.",
 "This job? I could do it half frozen!",
-"Finally! Something I don't need explained! Ha!"
+"Finally! Something I don't need explained! Ha!",
+"My kind of job! Eat my dust!",
+"The tribe raised me for jobs like this!",
+"I'm good at this one. Watch me!",
+"Oh, they'll hate me! Good!",
+"I'm so happy I could howl! My job!",
+"Even the sky wants me on this one!",
+"Ask me anything. This one I know!"
 ],
 "woman": [
 "This job's got my smell on it!",
 "Let me off the rope! This one's mine!",
-"Ha! For once my way is the right way!"
+"Ha! For once my way is the right way!",
+"Who else can do this? Nobody! Me!",
+"I've waited all winter for a job like this.",
+"No plan needed. I know what to do!",
+"They need somebody wild? Here I am!",
+"Stay near me. I'm strong in this one.",
+"I'll show you how hill people do this one!",
+"They said too wild. This job wants wild!"
 ]
 },
 "out/It worries me | They're bad against this": {
 "man": [
 "I feel like a bear on ice.",
 "All my strength, and it's no use? Bah!",
-"If I can't hurt them, I'll sit on them!"
+"If I can't hurt them, I'll sit on them!",
+"I'd sooner fight a blizzard than this lot.",
+"I'm no good for this. I hate saying it.",
+"Gods of my tribe, look my way today!",
+"I'm strong as an ox. Wrong animal today.",
+"Bah! It's like wrestling fog, this job.",
+"I didn't sing this morning. This job bothers me.",
+"If I get stuck, throw me a rope!"
 ],
 "woman": [
 "Hitting them my way does nothing? Grr!",
 "I hate this job. My hands feel stupid.",
-"Wrong prey for me. Somebody else lead."
+"Wrong prey for me. Somebody else lead.",
+"Why send me? I'm wrong for this!",
+"I need a new trick before we get there.",
+"Somebody stronger at this, walk beside me.",
+"My way's no good? It always was before!",
+"The tribe would've left me home for this.",
+"My gods don't know this kind of enemy either.",
+"I'm chewing my own hair. This job's all wrong!"
 ]
 },
 "out/The client wants my skill | An odd job, just right for them": {
@@ -437,12 +493,26 @@
 "man": [
 "They all think I can hit. I can't!",
 "I've only thrown snowballs. Is it like that?",
-"Growling's all I've got. Is it enough?"
+"Growling's all I've got. Is it enough?",
+"Me, in a fight? I only know work!",
+"I never learned fighting. Don't tell my tribe!",
+"My belly's jumping. I'm no fighter!",
+"The tribe's hunters always left me at camp.",
+"No fighter, me. I'll throw rocks!",
+"I can skin a hare. I can't fight people!",
+"What if my war cry comes out squeaky? I can't fight!"
 ],
 "woman": [
 "I've only ever wrestled goats. Will that do?",
 "Never learned to hit properly. I'll just bite!",
-"Where do I hit them? Show me, quick!"
+"Where do I hit them? Show me, quick!",
+"First fight ever! My heart's drumming!",
+"I'm no warrior. I'll bring the noise!",
+"Winter never killed me. Will a fight?",
+"Push me forward if I freeze. Hard!",
+"I can't fight! Raaah! Did that sound right?",
+"I've chased off crows. Never people with weapons.",
+"If I scream in there, it's not a war cry."
 ]
 },
 "out/A job for my own people": {
@@ -1645,24 +1715,52 @@
 "man": [
 "Ha! Better than sitting behind walls!",
 "Good scrap. Nobody made me follow any rules!",
-"We won! Shout it! Scare the crows!"
+"We won! Shout it! Scare the crows!",
+"We won! My arms are still shaking. Good shaking!",
+"I want to climb something and yell! We won!",
+"They fought all right. We fought louder!",
+"Everybody drink water. Then we find more!",
+"That one's for the tribe! Raaah!",
+"Did you hear me roar? Did it help?",
+"I like you lot when you fight!"
 ],
 "woman": [
 "Ha! My blood's warm now. More!",
 "Who's next? Don't hide from me!",
-"Sniff about. There could be more."
+"Sniff about. There could be more.",
+"Ha! They thought we'd run!",
+"Hands up, who's having fun? Me!",
+"We beat them! Now I'm starving!",
+"That felt like breaking river ice! Crack!",
+"I lost my temper. It helped us win!",
+"Can we sing now? A short one?",
+"I thank my gods. Loudly. Raaah!"
 ]
 },
 "after/Nobody was hurt": {
 "man": [
 "Nobody limping? Good pack. Strong pack.",
 "Not a scratch! The sky likes us!",
-"Show me your arms. All whole? Ha!"
+"Show me your arms. All whole? Ha!",
+"All of us standing! Lift me up!",
+"Nobody hurt? Then let's go again!",
+"Not one wound! I was scared for nothing!",
+"We're fast as hares! Nobody got hit!",
+"Even winter scratches us more than they did!",
+"Is this what winning clean is? I like it!",
+"No bandages! Use them to tie up your hair!"
 ],
 "woman": [
 "Crows get nothing from us today!",
 "All our blood stayed in! Good!",
-"No new scar? Bah. Next time."
+"No new scar? Bah. Next time.",
+"They missed! All of them! All day!",
+"No wounds to tie! My hands are free!",
+"Jump! All of you! See? Nothing broken!",
+"Not a bruise! Who'll believe us?",
+"My old tribe never fought this clean!",
+"I packed all that moss. Nobody needs any!",
+"Nobody's crying, nobody's bleeding! Is this really a fight?"
 ]
 },
 "after/Over quickly": {
@@ -1693,36 +1791,78 @@
 "man": [
 "Bite my arm if it hurts, {n}.",
 "I've seen deer get up from worse, {n}.",
-"Breathe, {n}! Big, like cold morning air!"
+"Breathe, {n}! Big, like cold morning air!",
+"Hey! {n}! Eyes on my ugly face!",
+"Swear at me, {n}! Any bad word!",
+"You fell, {n}, and my heart fell too.",
+"I'll carry you, {n}. All night, if I must.",
+"Stay, {n}! We haven't howled together yet!",
+"I'll drum on the ground, {n}. Breathe with it.",
+"Curse the mountain gods with me, {n}! They like that!"
 ],
 "woman": [
 "Growl at me, {n}! Let me hear it!",
 "Death's not having you, {n}. I bite!",
-"You're warm, {n}. Warm is good. Stay warm."
+"You're warm, {n}. Warm is good. Stay warm.",
+"No sleeping, {n}! I'll sing badly at you!",
+"I've got my hands on it, {n}. Hold still.",
+"You're tougher than winter, {n}. Show me!",
+"Get angry, {n}! Angry people live!",
+"Take my furs, {n}. You're shaking.",
+"Who did this, {n}? Did we get them?",
+"Hear my heart, {n}? Make yours do that!"
 ]
 },
 "after/I got hurt": {
 "man": [
 "Ate some dirt. Good dirt! I'm up.",
 "Leave the blood. It dries.",
-"Did I yelp? I think I yelped."
+"Did I yelp? I think I yelped.",
+"Who got me up? You? Good friend!",
+"Ha... it hurts to laugh. Don't make me.",
+"I was down. I hated it down there.",
+"Hit me and leave me lying? Rude!",
+"Is that hole in me deep? Tell me straight.",
+"I saw my old valley, lying there. All white.",
+"I'm up! The ground's still moving, though."
 ],
 "woman": [
 "Who hit me? I want them again!",
 "Don't carry me! I've got legs!",
-"Back off, all of you! I need air!"
+"Back off, all of you! I need air!",
+"Down, yes. Dead, no! Ha!",
+"Snow. I want snow on this. Now!",
+"Ow! Owww! There. That's better.",
+"Don't tell my tribe I fell over!",
+"Did you keep fighting? Good. That's right.",
+"I'm standing. Nobody push me!",
+"It burns! Like sitting in the campfire!"
 ]
 },
 "after/It was very close | Nearly fell": {
 "man": [
 "Thought I'd be a wolf's dinner. Truly.",
 "I'm alive! Ha! Smell that air!",
-"Too near. My neck's still prickling."
+"Too near. My neck's still prickling.",
+"I nearly fell. Who'd have shouted for you then?",
+"Ha! Death tripped over its own feet!",
+"I want to hug a tree. I nearly died!",
+"I fell through ice once. This was closer.",
+"Let me sit. Nearly lost me, you know.",
+"I heard my ancestors calling. I said not yet!",
+"Ha... I nearly met my gods with muddy feet."
 ],
 "woman": [
 "Ha... I felt the cold breath on me.",
 "My heart's kicking like a hare!",
-"They nearly got me! Me!"
+"They nearly got me! Me!",
+"One more breath, they'd have had me.",
+"I saw my gods. They waved me off!",
+"Everything went quiet. I hate quiet.",
+"That was close! Somebody shout with me!",
+"I'm not ready to die! I'm still hungry!",
+"I bit my own tongue, it was that close!",
+"I'd already picked my last words! Rude ones!"
 ]
 },
 "after/Barely standing | On their last strength": {
@@ -1741,24 +1881,52 @@
 "man": [
 "Who's the biggest beast now? Me!",
 "Strong, that chief. I'll remember them.",
-"I'll dream of that chief tonight. Good dream!"
+"I'll dream of that chief tonight. Good dream!",
+"I looked that chief in the eye and struck!",
+"No chief, no pack! It's finished!",
+"In my tribe, I'd be their chief now!",
+"I want a drum! I beat their chief!",
+"My arms hurt. Big chief. Good pain!",
+"You lot wore them down. I finished it.",
+"Tell our chief I got their chief!"
 ],
 "woman": [
 "Big chief, hard fall! Ha!",
 "Back home they'd sing this till dawn!",
-"Too loud to hunt, they said! Look, a chief!"
+"Too loud to hunt, they said! Look, a chief!",
+"Chief's down! Now who speaks first? Me!",
+"I got their leader! Lift me up! High!",
+"That last blow came from my toes!",
+"I shook all over, but their chief fell!",
+"It's done. Their leader fought well. So did I!",
+"I'm putting this on my skin! In ink!",
+"One chief less! Can we rest now?"
 ]
 },
 "after/Torv did most of it": {
 "man": [
 "Lead the hunt tomorrow, {n}. I'll follow.",
 "I thought I was the wild one, {n}!",
-"Make room! {n} gets the best sleeping spot!"
+"Make room! {n} gets the best sleeping spot!",
+"{n}! Who let you out of your cage?",
+"{n}, you're an avalanche with legs!",
+"I'm glad you're in my pack, {n}.",
+"How's your belly, {n}? Fighting like that empties it!",
+"My tribe would fight over you, {n}!",
+"Show me your teeth, {n}! That's a winner's grin!",
+"{n}, I'm carving you a bone whistle for that!"
 ],
 "woman": [
 "You left me scraps, {n}! Scraps!",
 "{n} hunts like something starving. I like it.",
-"Sit, {n}. I'll growl at anything that comes."
+"Sit, {n}. I'll growl at anything that comes.",
+"Beat me at fighting, {n}? I'll train harder!",
+"Were you angry, {n}? You fought like ten!",
+"They were all looking at {n}. I don't blame them.",
+"{n} did our work. We carry {n}'s pack!",
+"Let me shake those hands, {n}! Strong hands!",
+"Next time I go in before you, {n}!",
+"You fight like thunder, {n}! I love thunder!"
 ]
 },
 "after/Torv felled one after another": {
@@ -1813,12 +1981,26 @@
 "man": [
 "Good bones on that one! Good bones!",
 "Hah? I hit you right! I felt it!",
-"Stay up, then. I've got plenty left!"
+"Stay up, then. I've got plenty left!",
+"I hit one so well I cheered! Too early!",
+"I hit that one perfectly. They looked annoyed!",
+"My whole arm sang! They still stood there!",
+"I've never hit harder. It worried me.",
+"The tribe would've gasped at that hit!",
+"I gave my gods a perfect hit! They wanted two!",
+"Perfect hit, and no fall? I'll ask my ancestors!"
 ],
 "woman": [
 "Tough hide! I want that hide!",
 "That would've dropped an ox! What are you?",
-"You stood through that? I like you!"
+"You stood through that? I like you!",
+"Right where I wanted! And they stayed up!",
+"I put my whole winter into that hit!",
+"They took it standing. I'd be proud of that.",
+"That was my good hit! I've only got one!",
+"Perfect! And they kept coming! Brr!",
+"I yelled, I hit, they stood. Strange beast!",
+"Like hitting a frozen lake! No crack!"
 ]
 },
 "after/Worn down at last | Poison, fire or bleeding did it": {
@@ -1909,24 +2091,52 @@
 "man": [
 "Too many teeth! Get out! Out!",
 "Leave it! Drop it! Legs! Go!",
-"Don't stop! They'll chase like hungry dogs!"
+"Don't stop! They'll chase like hungry dogs!",
+"Too strong! Run! I hate this!",
+"Up! On my back, if you're slow!",
+"Run now! Be angry later!",
+"Faster! Like the mountain's falling!",
+"We're beaten! Go! Go! Go!",
+"Hold on to my belt! Run where I run!",
+"My gods say run! I never argue with them!"
 ],
 "woman": [
 "Run! Run like deer!",
 "Go! I'll growl behind you!",
-"Wolves run too! No shame! Move!"
+"Wolves run too! No shame! Move!",
+"We're losing! Everybody out! Now!",
+"Throw your boots if you must! Run!",
+"No last stand! No songs! Run!",
+"They're stronger! Run till your lungs burn!",
+"Forget the fight! Follow my voice! Run!",
+"Howl as you run! Then I know you're there!",
+"Forget being brave! Be a hare! Go!"
 ]
 },
 "home/A good quest": {
 "man": [
 "We won! Throw me in a river!",
 "You lot are hard to kill. I like that!",
-"What a win! I could run it all again!"
+"What a win! I could run it all again!",
+"Light the biggest fire! We won!",
+"Did you hear us win? The hills did!",
+"No big wounds! The gods like us!",
+"We won! Meat! Now! Lots!",
+"Good hunt, good pack! All home!",
+"I'm not even tired! Who'll race me?",
+"My war cry worked! They dropped everything!"
 ],
 "woman": [
 "Ha! Too easy! Where's the next?",
 "We won! Who wants to wrestle?",
-"All our blood's still in us. Good!"
+"All our blood's still in us. Good!",
+"Raaah! That's how you win!",
+"I counted heads. All home! Ha!",
+"My throat's raw from cheering. We won!",
+"We won! I'm dancing till I fall over!",
+"Nobody's limping? Good! Then we feast!",
+"They ran like rabbits! We're all fine!",
+"The tribe would drum all night for this win!"
 ]
 },
 "home/We won, but it cost us": {
@@ -1945,12 +2155,26 @@
 "man": [
 "Don't talk to me. We lost.",
 "Beaten! I'll sleep outside till I'm not angry.",
-"Beaten! Where's a tree I can punch?"
+"Beaten! Where's a tree I can punch?",
+"We lost. I've got no roar left.",
+"I shouted my loudest. We still lost.",
+"Lost! I don't deserve meat tonight.",
+"We ran. Me! I ran!",
+"It's too quiet. Losing's always quiet.",
+"We lost. Sit with me. No talking.",
+"Lost! Even the crows went quiet for us."
 ],
 "woman": [
 "Grr! We lost! Let me bite something!",
 "I hate going home beaten.",
-"We lost? My old clan would spit!"
+"We lost? My old clan would spit!",
+"Bah! They were stronger. This time!",
+"I want to howl. We lost!",
+"No songs tonight. We didn't earn any.",
+"I lost hunts back home. This feels worse.",
+"Give me one night. Then we go again!",
+"Lost! My belly's full of stones.",
+"We lost. I'm going up a hill to scream."
 ]
 },
 "home/We turned back in time": {
@@ -2029,60 +2253,130 @@
 "man": [
 "Slow down, {n}! I've got arms too!",
 "You did it all, {n}! Sleep like a bear!",
-"I ran fast, {n}. You'd already flattened them!"
+"I ran fast, {n}. You'd already flattened them!",
+"{n}! You fight like a winter storm!",
+"I only got one! {n} got the rest!",
+"{n}, in my tribe you'd speak first now!",
+"You were hungry for that fight, {n}! I saw!",
+"{n} fought like a bull in spring!",
+"I'll drum for {n} tonight! They fought them all!",
+"Did you eat lightning, {n}? You flattened everybody!"
 ],
 "woman": [
 "{n}, you left me crumbs! Crumbs!",
 "Biggest bowl goes to {n}! You earned it!",
-"My hands are still clean, {n}. Shame on me!"
+"My hands are still clean, {n}. Shame on me!",
+"{n} went through them like fire through grass!",
+"Ha! {n} fought! I mostly cheered!",
+"Sit, {n}! I'll pull your boots off!",
+"I've known chiefs who fought less than {n}.",
+"I was jealous, {n}. You got all of them!",
+"{n} charged, and the ground shook! I felt it!",
+"I'll scratch {n}'s fights on my wall! All of them!"
 ]
 },
 "home/Torv took the blows for us": {
 "man": [
 "Climb on my back, {n}. You took enough.",
 "Eat before me tonight, {n}. You took our blows.",
-"Bears drop from fewer blows than that, {n}!"
+"Bears drop from fewer blows than that, {n}!",
+"{n}! Why didn't you duck? You mad thing!",
+"Take my furs, {n}. You took our beating.",
+"You're one of my tribe now, {n}. You shielded us.",
+"{n}, I'll keep your fire going all night.",
+"I'm giving {n} my bear tooth. They shielded us.",
+"I'll catch you a fat trout, {n}. You shielded us!",
+"{n}, teach me to stand still like that! I'd have bolted!"
 ],
 "woman": [
 "{n} stood like a rock in a flood!",
 "Some of those blows were mine, {n}. Share!",
-"You bled for us, {n}. I'd bleed for you."
+"You bled for us, {n}. I'd bleed for you.",
+"I couldn't reach you, {n}. I hated that!",
+"{n}! You've got a skull like a ram!",
+"I'd be flat in the mud without {n}.",
+"Stop jumping in front of me, {n}! And thanks!",
+"You stood in that hailstorm for us, {n}!",
+"I'll chew your food for you, {n}! You shielded us!",
+"I roared at them to hit me, not {n}!"
 ]
 },
 "home/What a moment Torv had": {
 "man": [
 "I stopped hitting people to watch {n}!",
 "{n}! Teach me that! Now!",
-"My people would carve that on a cliff, {n}!"
+"My people would carve that on a cliff, {n}!",
+"{n}! Ha! Do it again!",
+"I thought only gods did that, {n}!",
+"{n}, I'll shout about you on every hill!",
+"One more like that, {n}, and I'll call you chief!",
+"I'm naming a mountain after you, {n}!",
+"{n} did that sober? Ha! Wild thing!",
+"I want {n}'s face on my drum! What a fighter!"
 ],
 "woman": [
 "{n}! What beast raised you?",
 "My neck prickled! {n}, what was that?",
-"Tonight I stamp and sing about {n}!"
+"Tonight I stamp and sing about {n}!",
+"{n}! You mad, beautiful beast!",
+"I've seen avalanches, {n}. You were better!",
+"I grabbed somebody and yelled, look at {n}!",
+"I'd have paid meat to see that, {n}!",
+"And I called you soft, {n}! Never again!",
+"You've got wild in you, {n}! I knew it!",
+"I'll tell {n}'s story when I'm old. Loudly!"
 ]
 },
 "home/I'm hurt": {
 "man": [
 "Healer! Got a strap I can chew?",
 "I'm hurt. Leave the door open, healer.",
-"Healer! I can't lick this one better!"
+"Healer! I can't lick this one better!",
+"Healer! Do it quick! I hate waiting!",
+"I walked back with this. Now I need help.",
+"Tell the healer I kick. Sorry, healer!",
+"It's gone hot. Hot's bad. Get the healer!",
+"Healer, no soft talk! Just fix me!",
+"Don't put me in a soft bed! I'm only hurt!",
+"Will it scar, healer? Make it a good one!"
 ],
 "woman": [
 "Healer! I'm leaking!",
 "Stitch me under the sky. Not in there.",
-"Grr. This needs more than spit and moss."
+"Grr. This needs more than spit and moss.",
+"Where's the healer? I'm seeing two of everybody!",
+"Healer! Use the stuff that stings!",
+"No soap in it, healer! Well... a bit.",
+"I'll yell, healer. Don't stop for that!",
+"Our old shaman used hot mud. What've you got?",
+"Patch me up, healer! I want to run again!",
+"I tried singing it shut. Healer, you try!"
 ]
 },
 "home/Torv is hurt": {
 "man": [
 "Who's got moss? {n} won't stop bleeding!",
 "Move! {n} is hurt!",
-"That's too much blood, {n}. I'm scared."
+"That's too much blood, {n}. I'm scared.",
+"Healer! Fix {n}! I'll chop you a forest!",
+"{n} stopped talking. Healer! Now!",
+"Put my furs under {n}! All of them!",
+"Healer, {n} is pack. You save pack!",
+"Everybody out of the healer's way! {n} needs them!",
+"Nearly there, {n}! The healer's got strong hands!",
+"Why {n}? Why not me? Healer!"
 ],
 "woman": [
 "Healer! Run! {n} is bleeding!",
 "Get {n} warm! Cold kills the wounded!",
-"Growl at it, {n}! Growl! Good!"
+"Growl at it, {n}! Growl! Good!",
+"{n} is hurt bad! Kick the healer's door!",
+"Hold on to my neck, {n}! Healer's close!",
+"I tied {n} up with my belt. Healer, look!",
+"Somebody boil water! {n} is hurt!",
+"Be gentle with {n}, healer. I can't be.",
+"{n} is pale as frost! Healer!",
+"I'm asking all my gods for {n}. Healer, hurry!"
 ]
 },
 "home/I nearly died": {
@@ -2113,12 +2407,26 @@
 "man": [
 "Full pay! Heavy! What do I do with it?",
 "The whole pay! Let's buy a whole ox!",
-"All the pay! That client shakes hands properly!"
+"All the pay! That client shakes hands properly!",
+"All the coin! And nobody cheated us! Ha!",
+"Full pay! That's meat all winter!",
+"At home they'd pay us in goats. This shines!",
+"All of it? City people can be honest!",
+"I shook the bag. It's all there!",
+"Full pay! Everybody eats till they can't stand!",
+"I bit every coin. All good!"
 ],
 "woman": [
 "All of it? No growling needed? Ha!",
 "All that coin! How much honey is that?",
-"Full pay! Can I throw it in the air?"
+"Full pay! Can I throw it in the air?",
+"They kept their word. My tribe respects that.",
+"Full pay! I'm buying a whole cheese!",
+"I slept on the bag. Nobody touched it!",
+"They paid! All! I hugged them!",
+"So much coin, and you can't eat any!",
+"I glared till they'd paid it all. Ha!",
+"They paid it all! I'll wear coins in my hair!"
 ]
 },
 "home/Part of the pay": {
@@ -3827,6 +4135,88 @@
 "A whole week of manners! I nearly burst!",
 "Best Loaner? Ha! Even goats get lent back home!",
 "Lend me somewhere cold next time!"
+]
+},
+"skill/own-page | On their own page, whatever they are good at": {
+"man": [
+"I want to shout. Can I shout?",
+"Sit on the ground with me. It's good.",
+"These walls itch today.",
+"I ate snow for breakfast once. Good breakfast!",
+"You think too long. Stamp and decide!",
+"Teach me a city song. A rude one!",
+"Nobody here beats a drum at sunrise. Why not?"
+],
+"woman": [
+"Ha! You again! Good!",
+"My tribe would like you. After a fight.",
+"Come outside. We'll look at the sky.",
+"Do you ever howl? You should.",
+"People whisper here. Are they ill?",
+"You never roar at us. How does it work?",
+"Eat more fat! Winter takes the thin ones."
+]
+},
+"skill/put-to-work | The leader gives them a job, whichever it is": {
+"man": [
+"Yes! Everybody out of my way!",
+"You're chief. You say it, I do it.",
+"I'll sing the tribe's work song. Loud!",
+"If I break it, I'll tell you.",
+"Done before my meat's cold!",
+"Is there a rule? Don't tell me!",
+"I'll beat my chest first. Then I start."
+],
+"woman": [
+"Show me once. Hands, not words!",
+"You picked me? Ha! Brave chief!",
+"Feed me after. A whole leg!",
+"Two hands, full belly. I'm ready!",
+"At home we yell before work. Raaah!",
+"I'll do it the tribe's way. Don't faint.",
+"Ha! The tribe never trusted me with this!"
+]
+},
+"skill/sent-on-a-quest | Put in the squad, whatever they are good at": {
+"man": [
+"Tonight I eat enough for three days!",
+"I'll sleep by the gate. Wake me!",
+"I'll teach the squad our war cry.",
+"Good choice! I'd pick me too!",
+"No tents! We sleep like people!",
+"I'm going! I'll paint my face tonight!",
+"I'll eat what we catch. Leave the bread!"
+],
+"woman": [
+"Raaah! Me! I'm going!",
+"Why wait? Let's go now!",
+"Real ground to sleep on! At last!",
+"Nobody touch my meat while I'm gone!",
+"Rain, hills, cold, I want all of it!",
+"Yes! I'll howl when it's time to leave!",
+"No maps! I'll ask the wind!"
+]
+},
+"skill/everyday-remark | Now and then, in the fort": {
+"man": [
+"Raaah! Nothing's wrong. It just felt good.",
+"Tiny forks! How does anybody get full?",
+"My bed's too soft. I sink!",
+"Nobody sings with their mouth full here. Sad.",
+"I want marrow. A big hot bone!",
+"Somebody told me to hush. Me!",
+"A song here made me cry. Good song!",
+"Locks! Just sit on your things!"
+],
+"woman": [
+"They queue here. At home, we pushed.",
+"Soap got in my eye. I hate soap!",
+"I was the loudest girl in four valleys.",
+"Hungry again! Good!",
+"First snow, I'm rolling in it. Who's coming?",
+"Who shouts loudest back home now, I wonder?",
+"I like these soft people. Don't tell them.",
+"Too many corners in this place. Makes me dizzy."
 ]
 }
 },

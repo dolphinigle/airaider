@@ -2,8 +2,8 @@
 """E-0787: the walls (-w, what bars the way or threatens) whose ground E-0676 gave no tilt. Nobody had asked whether they reach across the road: then their far end hangs over the back wall.
 walls.py look all|pilot|control|ID..   Haiku on the cut-out, before and (if it reaches across) after: one spot, or two ends on the ground, and where (raw/walls.jsonl)
 walls.py count                         what came out
-walls.py stage all|pilot|ID..          Haiku on the finished stage picture, now and new, without saying which
-walls.py page FOLDER                   the twelve of the pilot, before and now"""
+walls.py stage pilot|ID..               how each stands now (best()), and what Haiku sees on the stage
+walls.py page FOLDER                   the twelve of the pilot and the mask gate, as it was and now"""
 import json, math, random, re, sys, time
 from concurrent.futures import ThreadPoolExecutor
 from PIL import Image, ImageDraw
@@ -83,29 +83,28 @@ def ends(id, how='a'):
 def slope(id, two): return (two[1][1] - two[0][1]) / ((two[1][0] - two[0][0]) * B.with_wide(ALL[id])['wide'])   # above 0: the left end is the far one
 
 
-# How far a picture may be skewed: a thing a little less than the two that looked pushed out of shape (39 and 41 degrees); with a person or an animal in it only so far that they do not seem to lean (Claude's).
-MOST = {False: 36, True: 12}
-LOW, FAR = 76, 160   # points: nothing of it lies lower than LOW under the floor line (there the cards begin), and no foot higher than FAR above it (the road ends at 203, but a foot on its very edge looks as if it stood at the wall)
+# The designer: never skew, turn or stretch a picture, only its size and its offset; push a wall far forward, until its far foot is on the road; what then lies under the strip with the cards is cut off, and that is wanted.
+STRIP, BACK = 90, 110   # points: the strip begins this far under the floor line (y 905; the line is y 815); a far foot stands this far above it (the road ends at 203, but a foot on its very edge looks as if it stood at the wall)
 
 
-def lay(id, height):
-    """How a wall with two ends stands on the road: None if it is none or both ends are on the road already; else {height, ground, stand, enough}.
-    The smallest skew that brings both feet and the lowest point of all between LOW and FAR; what has depth gets lower in its middle the more it is skewed, so the best skew may be less than the most; then, if it still doesn't fit, smaller."""
+def far(id):
+    """How far its far foot is above the picture's lower edge, as a share of the picture before; the higher one of before and after, for both get the same offset."""
     two = ends(id)
     if isinstance(two, str): return None
-    one = B.with_wide(ALL[id]); g = ground(id); wide, high = height * L.PT * one['wide'], height * L.PT; (x1, y1), (x2, y2) = two
-    down = lambda y: (y - g['y']) * high   # under the floor line, as it stands today
-    if max(down(y1), down(y2)) <= L.DOWN + 4 and min(down(y1), down(y2)) >= -L.UP + 15: return None
-    rise, run, living = (y2 - y1) * high, (x2 - x1) * wide, one['is'] != 'thing'; x = (x1 + x2) / 2
-    small = S.cut(id).getchannel('A').point(lambda v: 255 * (v > 128)).resize((200, 400)); under = [(small.crop((n, 0, n + 1, 400)).getbbox() or (0, 0, 0, 0))[3] / 400 * high for n in range(200)]   # the lowest point of each column
-    tries = []
-    for degrees in range(0, MOST[living] + 1):
-        by = math.tan(math.radians(degrees)) * (-1 if rise > 0 else 1); moved = lambda at, y: y + (at - x) * wide * by
-        low = max(moved((n + .5) / 200, y) for n, y in enumerate(under) if y); far = min(moved(x1, y1 * high), moved(x2, y2 * high)); tries.append((low - far, degrees, low, by))
-        if low - far <= LOW + FAR: break
-    span, degrees, low, by = tries[-1] if tries[-1][0] <= LOW + FAR else min(tries); smaller = max(.5, min(1, (LOW + FAR) / span)); near = min(LOW, max(span * smaller / 2, span * smaller - FAR))
-    return {'height': round(height * smaller), 'ground': {'x': round(x, 3), 'y': round((y1 + y2) / 2, 3), 'w': round(x2 - x1, 2), 'h': .09, 'tilt': round(max(-42, min(42, math.degrees(math.atan(rise / run)))))},
-            'stand': {'y': round((low - near / smaller) / high, 3), 'skew': round(math.degrees(math.atan(by)), 1)}, 'enough': span * smaller <= LOW + FAR + 4, 'smaller': round(smaller, 2)}
+    found = [max(1 - y for _, y in two)]; after = ends(id, 'b')
+    if not isinstance(after, str): found.append(max(1 - y for _, y in after) * trimmed(id).height / S.cut(id).height)
+    return max(found)
+
+
+def lay(id, height, share=1):
+    """Where a wall with two ends stands, at this share of its height: None if its far foot is on the road already; else {height, ground, stand, hidden, touched}. hidden: how much of it is cut off. touched: every place a skill lands on is in sight; where it is not, the game can show the blow at the strip's edge instead, so it costs no size."""
+    up = far(id)
+    if up is None: return None
+    if id not in TRIES and (up - (1 - ground(id)['y'])) * height * L.PT <= L.UP - 15: return None
+    (x1, y1), (x2, y2) = ends(id); high = height * share * L.PT; wide = high * B.with_wide(ALL[id])['wide']; y = 1 - up + BACK / high   # this height of the picture lies on the line
+    path = S.CUTS / f'{id}a.points.json'; hits = B.read(path).get('hits', []) if path.exists() else []
+    return {'height': round(height * share), 'ground': {'x': round((x1 + x2) / 2, 3), 'y': round((y1 + y2) / 2, 3), 'w': round(x2 - x1, 2), 'h': .09, 'tilt': round(max(-42, min(42, math.degrees(math.atan((y2 - y1) * high / ((x2 - x1) * wide))))))},
+            'stand': {'y': round(y, 3), 'skew': 0}, 'share': share, 'hidden': round(max(0, 1 - y - STRIP / high), 2), 'touched': all((hit['y'] - y) * high < STRIP - 30 for hit in hits)}
 
 
 def now(id):
@@ -114,52 +113,73 @@ def now(id):
     return its if its.get('ground') else its | {'ground': ground(id)}
 
 
-def stage(id, its, how='a', wall=False):
-    """As the game shows it: the road, the wall behind it, a merc on the line; one point is one pixel."""
-    man = S.fit(S.MAN, S.MAN.height / S.PER_CM * L.PT); g = its['ground']; at = its.get('stand') or {'y': g['y'], 'skew': 0}; before = S.cut(id); scale = its['height'] * L.PT / before.height
-    thing = before if how == 'a' else trimmed(id); thing = thing.resize((round(thing.width * scale), round(thing.height * scale)), Image.LANCZOS); size = before.width * scale, before.height * scale
-    foot = (size[0] * (.5 - g['x']), size[1] * (1 - at['y'])); W, floor = 1500, 760; out = Image.new('RGB', (W, floor + L.DOWN + 110), (150, 160, 172)); d = ImageDraw.Draw(out); middle = 860
-    d.rectangle([0, floor - L.UP, W, floor + L.DOWN], fill=(190, 166, 120)); d.line([(0, floor), (W, floor)], fill=(150, 120, 80), width=3)
-    share = .5 - foot[0] / thing.width; new, pad = L.skewed(thing, share, at['skew']) if at['skew'] else (thing, 0)
-    left = round(middle + foot[0] - thing.width / 2); out.paste(man, (max(10, min(left - man.width - 30, 420)), floor - man.height + 4), man)
-    out.paste(new, (left, round(floor + foot[1] - thing.height) - pad), new); d.rectangle([0, floor + L.DOWN, W, out.height], fill=(38, 34, 40)); return out
+VIEW = (700, 130, 1920, 905)   # what the page and Haiku see of the game's stage of 1920 x 1080: to its right edge and down to the strip
 
 
-STAGE = """A scene of a game. The light brown band is a road, seen from a little above: its upper edge is far away, its lower edge near. A man stands on the line along it. The dark band under the road covers everything. To the right of him, across the road: {what}
-Look at where it stands. Its far end: does its foot stand on the brown road, or higher up, in front of the grey-blue wall above the road? Its near end: does its foot stand on the brown road, or is it cut off by the dark band below? Does anything in it lean or look pushed out of shape (a person, an animal, a post, a door)?
-Answer with JSON only: {{"far_foot": "road or wall", "near_foot": "road or cut off", "stands": "yes, nearly or no", "leans": "what leans, in five words, or nothing", "shape": "natural or distorted"}}"""
-staged = lambda id, its, name, how='a': keep(f'stage-{name}-{how}@{its["height"]},{(its.get("stand") or {}).get("skew", 0)}/{id}', lambda: stage(id, its, how), STAGE.format(what=S.what(ALL[id])))
+def places(id, its, how='a'):
+    """Where the game puts it and whoever tries it (CurioPicture.cs, CheckScene.cs), on the stage: left, top, wide, high; the man's left, top, high."""
+    before = S.cut(id); thing = before if how == 'a' else trimmed(id); scale = its['height'] * L.PT / before.height; g = its['ground']; y = (its.get('stand') or g)['y']
+    middle, low = .74 * 1920 + before.width * scale * (.5 - g['x']), 815 + before.height * scale * (1 - y); wide, high = thing.width * scale, thing.height * scale
+    left = middle - before.width * scale / 2; edge = left + min(before.width * scale * .16, 70); path = S.CUTS / f'{id}a.points.json'; hits = B.read(path).get('hits', []) if path.exists() else []
+    if hits: edge = min(max(left + hits[0]['x'] * before.width * scale, edge), max(edge, left + before.width * scale * .4))   # as near to the marked place as leaves most of the thing in sight
+    man = S.MAN.height / S.PER_CM * L.PT; return (middle - wide / 2, low - high, wide, high), (edge - S.MAN.width / S.PER_CM * L.PT, 815 - man, man)
+
+
+def stage(id, its, how='a'):
+    (left, top, wide, high), (at, head, man) = places(id, its, how); x0, y0, x1, y1 = VIEW; out = Image.new('RGB', (x1 - x0, y1 - y0), (150, 160, 172)); ImageDraw.Draw(out).rectangle([0, 815 - L.UP - y0, x1, y1], fill=(190, 166, 120))
+    thing = (S.cut(id) if how == 'a' else trimmed(id)).resize((round(wide), round(high)), Image.LANCZOS); out.paste(thing, (round(left - x0), round(top - y0)), thing); who = S.fit(S.MAN, man); out.paste(who, (round(at - x0), round(head - y0)), who)
+    for n in range(34): out.paste((23, 19, 31), (0, y1 - y0 - 34 + n, x1 - x0, y1 - y0 - 33 + n), Image.new('L', (x1 - x0, 1), round(n / 34 * 245)))   # the strip's upper edge melts into the picture (SquadStrip.cs)
+    return out
+
+
+STAGE = """A scene of a game. The light brown band is a road that runs from left to right. At the left stands a man on it. What stands to the right of him bars the road; it may be cut off at the lower edge of the picture, that is meant.
+First say what you see there, without guessing at what is cut off. Then look at where it stands: its far end, higher up in the picture: does its foot stand on the brown road, or in front of the grey-blue wall above the road? Does it look as if it reached across the road, from the back to the front? Is its drawing natural, or squeezed, stretched or skewed? If there is a person, an animal or a statue in it: is their face cut off or hidden?
+Answer with JSON only: {"see": "what it is, in eight words", "plain": "yes if one sees at once what it is, hard if too much is cut off", "far_foot": "road or wall", "across": "yes, nearly or no", "shape": "natural or distorted", "face": "whole, cut, or none"}"""
+staged = lambda id, its, how='a': keep(f'moved-{how}@{its["height"]},{its["stand"]["y"]}/{id}', lambda: stage(id, its, how), STAGE)
+fine = lambda said: bool(said) and said.get('plain') == 'yes' and said.get('face') != 'cut'
+
+
+SEEN = {'q026-w10-1': .9, 'q030-w10-1': .7, 'q108-w10-1': .8}   # where Haiku, not told what it is, names it rightly (the bomb, the spring's machine) or at least best (the stove) only from this size down; at full size what matters lies under the strip
+
+
+def best(id, height):
+    """At its full size if one can see what it is, and every face; else smaller, a tenth at a time, never under half. (how it stands, before, after)"""
+    last = None
+    for share in [one for one in (1, .9, .8, .7, .6, .5) if one <= SEEN.get(id, 1)]:
+        its = lay(id, height, share)
+        if not its: return None
+        two = staged(id, its), staged(id, its, 'b'); last = (its, *two)
+        if all(map(fine, two)): return last
+    return last
 
 
 # The pilot: the spring and eleven others that change, by chance (random.Random(4345)) of the first 165 that were looked at.
 CHOSEN = ['q030-w10-1', 'q182-w10-1', 'q149-w10-1', 'q185-w12-1', 'q258-w13-1', 'q026-w10-1', 'q050-w13-1', 'q260-w12-1', 'q271-w10-1', 'q250-w10-1', 'q108-w10-1', 'q258-w10-1']
+HIGH_OF_GATE = 247   # so that the guard, .72 of it, is as tall as a man
 def chosen(): return CHOSEN
 
 
 def page(folder):
-    """A second tab on the page with the sizes (bulk.py show): twelve walls before and now, and the mask gate before and after, old and new. Its first tab stays as it is."""
+    """The first tab on the page with the sizes (bulk.py show): twelve walls and the mask gate, as it was and now, each as the game's stage shows it. Its other tab stays as it is."""
     folder = B.Path(folder); text = (folder / 'index.html').read_text(); text = re.sub(r'<!--walls-->.*?<!--/walls-->', '', text, flags=re.S)
-    man, under, gap, width = S.MAN.height / S.PER_CM, L.DOWN / L.PT, 14, S.MAN.width / S.PER_CM
+    for old in (folder / 'img').glob('*-[0-9][ab].webp'): old.unlink()
     def small(picture, name): S.fit(picture, min(picture.height, 560)).save(folder / 'img' / f'{name}.webp', quality=84, method=4)
-    def scene(id, its, says, wide, how='a'):
-        share = lambda cm: f'{cm / wide * 100:.2f}cqw'; g = its['ground']; at = its.get('stand') or {'y': g['y'], 'skew': 0}; before = S.cut(id); thing = before if how == 'a' else trimmed(id); cm = its['height'] * thing.height / before.height
-        small(thing, f'{id}{how}'); foot = before.width / before.height * its['height'] * (.5 - g['x']); own = cm * thing.width / thing.height; x = .5 - foot / own; low = under - its['height'] * (1 - at['y'])
-        left = width + 2 * gap + (before.width / before.height * its['height'] - own) / 2; y = 1 - (under - low) / cm
-        slant = f';transform:skewY({at["skew"]:.1f}deg);transform-origin:{x * 100:.1f}% {y * 100:.1f}%' if at['skew'] else ''
-        return (f'<figure><div class="scene"><img src="img/merc.webp" alt="" style="height:{share(man)};bottom:{share(under)};left:{share(gap)}"><img src="img/{id}{how}.webp" alt="" style="height:{share(cm)};bottom:{share(low)};left:{share(max(width + gap, left))}{slant}"></div><figcaption>{says}</figcaption></figure>')
-    cards, twelve = [], chosen(); room = lambda ids: max(width + 3 * gap + max(its['height'] * B.with_wide(ALL[id])['wide'], its['height'] * trimmed(id).width / S.cut(id).height) for id, its in ids)
-    wide = room([(id, now(id)) for id in twelve]); gate = {'height': 247} | {k: v for k, v in lay(NEW, 247).items() if k in ('ground', 'stand', 'height')}; old = now('q037-w13-1'); wide = max(wide, room([(NEW, gate), ('q037-w13-1', old)]))
-    for n, id in enumerate(twelve, 1): cards.append(f'<article><h2>{n}. {S.html.escape(ALL[id]["name"])}</h2><div class="two">{scene(id, now(id), "Before", wide)}{scene(id, lay(id, now(id)["height"]), "Now", wide)}</div></article>')
-    cards.append(f'<article><h2>13. Guard at the mask gate, as it was</h2><div class="two">{scene("q037-w13-1", old, "Closed", wide)}{scene("q037-w13-1", old, "Open", wide, "b")}</div></article>')
-    cards.append(f'<article><h2>14. Guard at the mask gate, drawn anew</h2><div class="two">{scene(NEW, gate, "Closed", wide)}{scene(NEW, gate, "Open", wide, "b")}</div></article>')
-    share = lambda cm: f'{cm / wide * 100:.2f}cqw'; css = ('<!--walls--><style>.tabs { display: flex; gap: 8px; margin-top: 20px; } .tabs button { font: inherit; font-weight: 700; color: var(--ink); background: none; border: 2px solid var(--line); border-radius: 8px; padding: 8px 18px; cursor: pointer; } .tabs button[aria-selected="true"] { background: var(--ink); color: var(--page); border-color: var(--ink); } '
-        f'#walls .scene {{ height: {share(S.HIGHEST + under + 30)}; background: linear-gradient(var(--wall) calc(100% - {share(under + L.UP / L.PT)}), var(--floor) 0); }} [hidden] {{ display: none !important; }}</style><!--/walls-->')
+    x0, y0, x1, y1 = VIEW; W, H = x1 - x0, y1 - y0
+    def scene(id, its, says, how='a'):
+        (left, top, wide, high), (at, head, man) = places(id, its, how); small(S.cut(id) if how == 'a' else trimmed(id), f'{id}{how}'); put = lambda x, y, h: f'left:{(x - x0) / W * 100:.2f}%;top:{(y - y0) / H * 100:.2f}%;height:{h / H * 100:.2f}%'
+        return f'<figure><div class="scene"><img src="img/{id}{how}.webp" alt="" style="{put(left, top, high)}"><img src="img/merc.webp" alt="" style="{put(at, head, man)}"></div><figcaption>{says}</figcaption></figure>'
+    cards = []
+    for n, id in enumerate([*chosen(), NEW], 1):
+        old = 'q037-w13-1' if id == NEW else id; its = best(id, HIGH_OF_GATE if id == NEW else now(id)['height'])[0]; less = '' if its['share'] == 1 else f', at {its["share"]} of its size'
+        name = S.html.escape(ALL[id]['name']) + (', the new drawing' if id == NEW else ''); cards.append(f'<article><h2>{n}. {name}</h2><div class="two">{scene(old, now(old), "As it was")}{scene(id, its, "Now" + less)}</div>' + (f'<div class="two">{scene(old, now(old), "Open, as it was", "b")}{scene(id, its, "Open, now", "b")}</div>' if id == NEW else '') + '</article>')
+    css = ('<!--walls--><style>.tabs { display: flex; gap: 8px; margin-top: 20px; } .tabs button { font: inherit; font-weight: 700; color: var(--ink); background: none; border: 2px solid var(--line); border-radius: 8px; padding: 8px 18px; cursor: pointer; } .tabs button[aria-selected="true"] { background: var(--ink); color: var(--page); border-color: var(--ink); } '
+        f'#walls .scene {{ height: auto; aspect-ratio: {W} / {H}; background: linear-gradient(var(--wall) {(815 - L.UP - y0) / H * 100:.1f}%, var(--floor) 0); }} #walls .scene img {{ max-width: none; }} #walls .scene::after {{ content: ""; position: absolute; inset: auto 0 0; height: {34 / H * 100:.2f}%; background: linear-gradient(#17131f00, #17131ff5); }} [hidden] {{ display: none !important; }}</style><!--/walls-->')
     text = text.replace('</head>', css + '</head>', 1)
     tabs = '<!--walls--><div class="tabs" role="tablist"><button type="button" role="tab" aria-selected="true" data-for="walls">Walls on the road</button><button type="button" role="tab" aria-selected="false" data-for="sizes">Sizes</button></div><!--/walls-->'
-    text = re.sub(r'<section[^>]*class="list"[^>]*>', '<section class="list" id="sizes">', text, count=1); intro = re.search(r'<header>.*?</header>', text, re.S)[0]; bare = re.sub(r'\s*<!--sizes-intro-->|<!--/sizes-intro-->', '', intro)
+    text = re.sub(r'<section[^>]*class="list"[^>]*>', '<section class="list" id="sizes">', text, count=1); text = text.replace('</header>', '</header>' + tabs, 1)
     walls = '<!--walls--><section class="list" id="walls">' + '\n'.join(cards) + '</section><script>const tabs = [...document.querySelectorAll(".tabs button")], open = name => { for (const tab of tabs) { const on = tab.dataset.for === name; tab.setAttribute("aria-selected", on); document.getElementById(tab.dataset.for).hidden = !on; } document.querySelector("header p").hidden = name !== "sizes"; }; tabs.forEach(tab => tab.addEventListener("click", () => open(tab.dataset.for))); open("walls");</script><!--/walls-->'
-    text = text.replace(intro, bare + tabs, 1).replace('</main>', walls + '</main>', 1); (folder / 'index.html').write_text(text)
-    files = [{'as': str(one.relative_to(folder)), 'path': str(one)} for one in [folder / 'index.html', *sorted((folder / 'img').iterdir())]]; (B.HERE / f'raw/files-{folder.name}.json').write_text(json.dumps(files)); print(len(files), 'files', twelve)
+    text = text.replace('</main>', walls + '</main>', 1); (folder / 'index.html').write_text(text)
+    files = [{'as': str(one.relative_to(folder)), 'path': str(one)} for one in [folder / 'index.html', *sorted((folder / 'img').iterdir())]]; (B.HERE / f'raw/files-{folder.name}.json').write_text(json.dumps(files)); print(len(files), 'files')
 
 
 def many(what): return OPEN if what == ['all'] else CHOSEN if what == ['pilot'] else CONTROL if what == ['control'] else what
@@ -181,11 +201,7 @@ if __name__ == '__main__':
             new = lay(id, now(id)['height'])
             if new: print(id, ALL[id]['is'], ALL[id]['name'], now(id)['height'], new, flush=True)
     if do == 'stage':
-        jobs = []
-        for id in chosen() if what == ['pilot'] else many(what):
-            new = lay(id, 247 if id in TRIES else now(id)['height'])
-            if new: jobs += [(id, now(id), 'now', 'a')] * (id not in TRIES) + [(id, new, 'new', 'a'), (id, new, 'new', 'b')]
-        with ThreadPoolExecutor(LANES) as pool: said = list(pool.map(lambda job: staged(job[0], job[1], job[2], job[3]), jobs))
-        for (id, its, name, how), one in zip(jobs, said): print(id, ALL[id]['name'], '|', name, how, its['height'], (its.get('stand') or {}).get('skew', 0), '' if its.get('enough', True) else 'NOT ENOUGH', '|', *(one or {}).values())
+        with ThreadPoolExecutor(LANES) as pool: said = list(pool.map(lambda id: best(id, HIGH_OF_GATE if id in TRIES else now(id)['height']), many(what)))
+        for id, got in zip(many(what), said): print(id, ALL[id]['name'], '|', *([got[0]['height'], 'share', got[0]['share'], 'hidden', got[0]['hidden'], '' if got[0]['touched'] else 'blow under the strip', '' if fine(got[1]) and fine(got[2]) else 'NOT PLAIN', '\n   ', *got[1].values(), '\n   ', *got[2].values()] if got else ['as it is']))
     if do == 'chosen': print(chosen())
     if do == 'page': page(what[0])

@@ -305,12 +305,26 @@
 "man": [
 "If it gets ugly, get behind me. I shan't enjoy it.",
 "Nobody show off today. Please.",
-"I've a bad feeling. I'd love to be wrong."
+"I've a bad feeling. I'd love to be wrong.",
+"Has everybody had something to eat? It may get rough.",
+"I'd like us all to come back with no holes in.",
+"Keep your heads down in there. I like them where they are.",
+"Somebody could get hurt. We could still go and pick apples.",
+"Rough, they said. They never say gentle, do they?",
+"Be careful. I don't want to do anything heroic today.",
+"If I say run, run. I'll catch you up."
 ],
 "woman": [
 "This may get rough. I'll go in ahead of you.",
 "Could we try not to bleed today?",
-"Rough work, maybe. I'd much sooner be pulling weeds."
+"Rough work, maybe. I'd much sooner be pulling weeds.",
+"Check your straps, everyone. This could hurt.",
+"No heroes in there today. That includes me, I hope.",
+"I'd give a lot for a dull fight today.",
+"If you get hurt, call me. Don't be polite about it.",
+"Couldn't it be a gentle one, just for once?",
+"Let's be careful, and slow, and dreadfully dull about it.",
+"If anybody's hurt today, I'm never saying yes again."
 ]
 },
 "out/Somebody will likely get hurt": {
@@ -329,12 +343,26 @@
 "man": [
 "I'd call this off if I could. Get behind me.",
 "There's no getting through this unhurt, is there? ...Come on, then.",
-"I've packed extra bandages. I'd so like to bring them back unused."
+"I've packed extra bandages. I'd so like to bring them back unused.",
+"One of us won't walk back easily. I can't stop thinking it.",
+"Let it be me, then. I was due a lie down.",
+"Someone's going to be hurt. Why did we all say yes?",
+"Look at us, walking into it. We all know.",
+"Somebody will bleed for this. I hope it's worth it.",
+"One of us is in for a bad day. I'd swap, truly.",
+"If I knew who'd be hurt, I'd send them back now."
 ],
 "woman": [
 "Whoever it is, you're getting my chair by the fire.",
 "Can't we turn down just this one? ...No. Come on.",
-"Somebody's getting hurt, and we're going anyway. I hate that."
+"Somebody's getting hurt, and we're going anyway. I hate that.",
+"If it has to be somebody, I'd rather it wasn't you.",
+"Whoever gets hurt, I'll bring your supper up. For weeks.",
+"One of us will be hurt today. Nobody be brave about it.",
+"I don't want to wonder who. I'll just stand in front.",
+"When one of us falls, I'm going back for them.",
+"There'll be wounds today. Don't you dare hide yours.",
+"It's going to hurt one of us. I'm so angry about it."
 ]
 },
 "out/A hard quest | One of the hard ones on the board": {
@@ -365,24 +393,52 @@
 "man": [
 "So I'm the best one for it. What rotten luck.",
 "Let me handle this. I'll grumble, but let me.",
-"I know what to do here. Follow me, I suppose."
+"I know what to do here. Follow me, I suppose.",
+"I was so hoping to be useless on this one.",
+"Who let slip that I'm good at this?",
+"All right, I'm the right one. I'll go in front.",
+"For once I know I can do it. Strange feeling.",
+"Right up my street. I'd rather live on another street.",
+"If it has to be done, I'd sooner it was me.",
+"They say it's made for me. I'd have preferred a cake."
 ],
 "woman": [
 "Just the job for me, is it? Oh, bother.",
 "I know how this is done. I wish I didn't.",
-"No excuse this time. I really am good at this."
+"No excuse this time. I really am good at this.",
+"I can do this one. Let's have it over by supper.",
+"I'd be cross if they'd sent anybody else. Isn't that awful?",
+"It suits me perfectly. I shan't be smug.",
+"They needed exactly me. I did look for somebody else.",
+"I've tried to forget how this is done. I can't.",
+"Keep close. This is the one thing I'm sure of.",
+"I'm made for this, apparently. I'd thought I was made for gardens."
 ]
 },
 "out/It worries me | They're bad against this": {
 "man": [
 "I'm honestly frightened of this one. I'm still going.",
 "What if I'm no use in there? ...Oh, keep walking.",
-"Not this job. ...Oh, come on, feet."
+"Not this job. ...Oh, come on, feet.",
+"Anyone else would suit this job better. Anyone. ...Coming.",
+"Nothing I do will bother them. I'll do it anyway.",
+"I've got a knot in my stomach. It's this job.",
+"I may not hurt them. I can get in their way.",
+"I don't like my chances. I like yours better with me there.",
+"I lay awake over this one. I'm not made for it.",
+"Watch me in there. I might need help this time."
 ],
 "woman": [
 "I'm the wrong person for this. I'll still go in.",
 "For once I've got a proper excuse. And here I am.",
-"Did nobody notice I'm wrong for this one?"
+"Did nobody notice I'm wrong for this one?",
+"Somebody else had better shine today. It won't be me.",
+"I've never felt so badly chosen. Which way now?",
+"I'll need you all more than usual on this one.",
+"Could we swap this job for one I can do?",
+"I'm out of my depth here. I'll keep paddling.",
+"It'll be twice as hard for me. I'm not turning round.",
+"This one's hard for me. If I'm slow, don't wait."
 ]
 },
 "out/The client wants my skill | An odd job, just right for them": {
@@ -437,12 +493,26 @@
 "man": [
 "I've never hit anybody. I'd hoped to finish that way.",
 "Tell me where to stand. I'll try not to run.",
-"They'll see I can't fight. I'm going in anyway."
+"They'll see I can't fight. I'm going in anyway.",
+"I don't know one end of a fight from the other.",
+"Is it too late to learn fighting? ...I thought so.",
+"I said I can't fight. They said, lovely, come along.",
+"I've only ever lost arguments. Now it's a real fight.",
+"I can't fight, so I'll carry whoever needs carrying.",
+"My trade never once tried to kill me. This might.",
+"I can't fight. Don't wait for me to feel ready."
 ],
 "woman": [
 "I've got a trade. Why am I walking to a fight?",
 "I can't fight. I can't sit at the fort either.",
-"My hands know work, not this. ...Well, lead on."
+"My hands know work, not this. ...Well, lead on.",
+"Do you just...hit them? Is that all there is to it?",
+"I'm not a fighter. I do wish that counted for something.",
+"I can shout. Does shouting help in a fight?",
+"I'd rather not fight anyone. I don't even know how.",
+"You all look so sure of yourselves. I've never fought anyone.",
+"Somebody could've mentioned the fighting when I joined. I can't do it.",
+"I even lose pillow fights. Which way is it, then?"
 ]
 },
 "out/A job for my own people": {
@@ -1645,24 +1715,52 @@
 "man": [
 "We won. I wish I felt happier about it.",
 "Well, that's done. I was hoping they'd just go home.",
-"Is that all of them? Let's get on, I suppose."
+"Is that all of them? Let's get on, I suppose.",
+"It's over. I never know what to do with my hands.",
+"We won. Nobody cheer, it only brings more of them.",
+"My knees are still shaking. We did win, didn't we?",
+"I was hoping to be bored today. Well, we won.",
+"Well done, you. I was dreading that one.",
+"I'm no hero. I just didn't stop.",
+"Can we stand here a minute and listen to nothing?"
 ],
 "woman": [
 "There's more of this, isn't there? ...Come on, then.",
 "I could have been planting beans today.",
-"I still say I'd have made a good beekeeper."
+"I still say I'd have made a good beekeeper.",
+"That's those beaten. I'd like to be excused from the rest.",
+"We won. I'd forgotten to breathe.",
+"I always think it'll be the last lot. It never is.",
+"Did I shout? I think I shouted. How embarrassing.",
+"They could've had a nice day. So could we.",
+"It went our way. Let's not linger over it.",
+"I don't hate them, even now. I'd just rather be gardening."
 ]
 },
 "after/Nobody was hurt": {
 "man": [
 "Look at you, not a scratch. I worried for nothing.",
 "I'd do it again for this. We're all unhurt.",
-"No wounds at all. Could we go home while that's true?"
+"No wounds at all. Could we go home while that's true?",
+"Not one of us hurt. I may actually smile.",
+"Nobody's hurt. That's the only part I care about.",
+"I was ready to carry somebody. Nobody needs it. Good.",
+"Not a scratch. Can we make a habit of that?",
+"They never touched us. I kept waiting for it.",
+"All of you unhurt. I couldn't ask for a better day.",
+"Even me? Not a scratch? That's not like me."
 ],
 "woman": [
 "Nobody's bleeding? Then I'll stop grumbling until supper.",
 "Not one bruise? I'd got myself all ready for one.",
-"You're all unhurt. I hate this less today."
+"You're all unhurt. I hate this less today.",
+"Nobody's limping. I keep checking, and nobody's limping.",
+"Not a scratch, and I was so gloomy on the way.",
+"Every one of you unhurt. My shoulders have come down at last.",
+"Unhurt, all of us. I'll remember this one kindly.",
+"No bandages? None? Oh, how lovely.",
+"Is anyone hiding a scratch from me? No? Truly?",
+"We're all unhurt. I didn't know it could go like this."
 ]
 },
 "after/Over quickly": {
@@ -1693,36 +1791,78 @@
 "man": [
 "Not you, {n}. Please, not you.",
 "It should've been me, {n}. I'm so sorry.",
-"You're coming home with me, {n}. I won't argue about it."
+"You're coming home with me, {n}. I won't argue about it.",
+"Breathe, {n}. That's all you've got to do now.",
+"I'm no healer, {n}, but I'm not leaving you.",
+"You've done your share, {n}. I'll see to the rest.",
+"{n}, I'd never have said yes if I'd known.",
+"Don't talk, {n}. I'll talk. I've a pond planned, you know.",
+"I can't do this without you, {n}. I don't want to.",
+"There's a chair in my garden for you, {n}. Hold on."
 ],
 "woman": [
 "Don't you dare go, {n}. I came out here for you.",
 "Lie still, {n}. For once, I'm not trying to leave.",
-"{n}, look at me. I'll carry you, and I won't sigh."
+"{n}, look at me. I'll carry you, and I won't sigh.",
+"I turned round and you were down, {n}. I felt sick.",
+"Hush, {n}. I've nowhere better to be.",
+"{n}, you're going to come and see my roses. Understand?",
+"Oh, {n}. This is what I was afraid of.",
+"Be as cross as you like, {n}. Just keep breathing.",
+"I have to press on it, {n}. It'll hurt. I'm sorry.",
+"{n}, you're not finished. I won't have it."
 ]
 },
 "after/I got hurt": {
 "man": [
 "I'm up. I'd really like to go home now.",
 "That hurt. I knew I should've said no.",
-"Down there, I could almost see my little house."
+"Down there, I could almost see my little house.",
+"I fell down. I got up. I'm not sure why.",
+"It hurts everywhere. I'm still coming, don't look like that.",
+"I'm up, I'm up. Nobody call it brave.",
+"I've been knocked down. Somebody else can go in front a while.",
+"Am I still bleeding? I'd rather not look.",
+"Getting knocked down was bad. Getting up was worse.",
+"I thought, good, a rest. Then I saw you needed me."
 ],
 "woman": [
 "Yes, I'm up. I did think about staying down there.",
 "That's what I get for going in ahead.",
-"Ow. Who'll do my weeding now?"
+"Ow. Who'll do my weeding now?",
+"I heard you all still at it. I couldn't lie there.",
+"It does hurt. I'll be sensible about it later.",
+"Help me along a bit? I'm not too proud.",
+"I went down. I'm sorry if I frightened anyone.",
+"This will ache when it rains, for years, I expect.",
+"I've had enough of being hit. Is it far now?",
+"Who knocked me down? No, never mind. I'd rather not know."
 ]
 },
 "after/It was very close | Nearly fell": {
 "man": [
 "Too close. I haven't even picked a spot for my house.",
 "That nearly finished me. Why do I always go in front?",
-"I don't want to die out here. I very nearly did."
+"I don't want to die out here. I very nearly did.",
+"My hands won't stop shaking. That was so nearly me.",
+"One more like that, and you'd have carried me back.",
+"I saw it coming, and all I thought was, not yet.",
+"They nearly got me. I'd have been so annoyed.",
+"Did you see how near that was? I wish I hadn't.",
+"I nearly fell just then. I wasn't ready. I'm never ready.",
+"That could've been the last of me. I had plans for spring."
 ],
 "woman": [
 "I nearly never got my little house, just then.",
 "Oh dear. I've still got bulbs to plant.",
-"Let me stand here a moment. That scared me badly."
+"Let me stand here a moment. That scared me badly.",
+"I'm still here. Am I? Yes. Oh, good.",
+"Another step and I'd have been gone. I feel cold.",
+"I'd like to grow old. I nearly didn't.",
+"My heart's going like a rabbit's. That was too near.",
+"No more being brave for a bit. That nearly killed me.",
+"So that's how close it can get. I didn't need to know.",
+"I swayed, didn't I? I really thought I'd fall."
 ]
 },
 "after/Barely standing | On their last strength": {
@@ -1741,24 +1881,52 @@
 "man": [
 "Their leader's finished. Somebody had to, and you all looked at me.",
 "Their leader's beaten. I'm going fishing, and don't fetch me.",
-"That was their leader. I didn't enjoy it one bit."
+"That was their leader. I didn't enjoy it one bit.",
+"I got their leader. Don't carry me about on your shoulders.",
+"That's their leader done for. No more after this, surely?",
+"I struck down their leader. My hand won't unclench.",
+"Their leader won't trouble anyone now. That's something, I suppose.",
+"That leader's given their last order. I wish it hadn't been me.",
+"That was their leader I hit. Stop looking at me like that.",
+"I asked their leader to give up. I did ask."
 ],
 "woman": [
 "Their leader's down. Now may I be left alone?",
 "Don't put my name on it. Say their leader tripped.",
-"I kept hoping their leader would run. I'd have let them."
+"I kept hoping their leader would run. I'd have let them.",
+"That was their leader, and it was me. Oh, no.",
+"They'll all want me for the next leader now, won't they?",
+"I brought their leader down. I'll think about it tomorrow.",
+"I beat their leader. I don't know why I'm shaking now.",
+"Their leader's down. Don't bow, don't clap, just walk.",
+"So much trouble, and one blow ended their leader. I feel odd.",
+"I've just felled a leader. I only ever meant to grow leeks."
 ]
 },
 "after/Torv did most of it": {
 "man": [
 "Are you all right, {n}? You did most of that.",
 "I only grumbled, {n}. The hard work was all yours.",
-"{n} did the fighting today. Let them sleep in, will you?"
+"{n} did the fighting today. Let them sleep in, will you?",
+"I was coming to help, {n}. You were always one ahead.",
+"How are you still upright, {n}, after all of those?",
+"{n} beat most of them. I won't pretend I helped much.",
+"Lean on something, {n}. You've done enough for three.",
+"I wish you hadn't had to do so much, {n}.",
+"I counted yours, {n}, then I counted mine. I'm sorry.",
+"It was mostly you, {n}. I know how heavy that gets."
 ],
 "woman": [
 "You did nearly all of that, {n}. I feel quite spoiled.",
 "{n}, you left me hardly anything. How kind of you.",
-"It's tiring, being the one who does it. Thank you, {n}."
+"It's tiring, being the one who does it. Thank you, {n}.",
+"{n}, I'll carry your pack. You carried the rest of us.",
+"Nobody should have to do that much, {n}. Not even you.",
+"I'd just got myself ready, {n}, and you'd done it all.",
+"Do you ever wish they'd ask somebody else, {n}? You did everything.",
+"{n} did all that, and I'm the one who's puffed out.",
+"Save some strength, {n}. Let me do the next lot.",
+"You took on nearly all of them, {n}. Are you always like this?"
 ]
 },
 "after/Torv felled one after another": {
@@ -1813,12 +1981,26 @@
 "man": [
 "Why wouldn't they fall? I can't hit any better.",
 "A perfect hit, and they just stood there. I nearly went home.",
-"That hit was perfect. I'd truly hoped it was over."
+"That hit was perfect. I'd truly hoped it was over.",
+"I hit them exactly right. They didn't seem to know it.",
+"My best hit ever, and it still wasn't the end.",
+"You saw that hit? Flawless. And on it went.",
+"A perfect hit should be the end of it. I'd like to complain.",
+"I'd already turned to go. Perfect hit, and still standing.",
+"I felt sorry for them after that hit. They weren't even finished.",
+"Lovely hit, wasn't it? I'd have swapped it for a short day."
 ],
 "woman": [
 "A perfect hit, and I still had to go back.",
 "I'd have stayed down, after a hit like that.",
-"Still standing, after that? I nearly sat down and cried."
+"Still standing, after that? I nearly sat down and cried.",
+"I hit them beautifully. I said, there. And they weren't done.",
+"Such a lovely hit. They might've had the manners to fall.",
+"One perfect hit, I thought, and then I can rest. No.",
+"I don't often hit that well. It seems a shame.",
+"They were still up after my best hit. My heart sank.",
+"Did I do it wrong? It felt like a perfect hit.",
+"I never even liked practising. Perfect hit, and they stayed up."
 ]
 },
 "after/Worn down at last | Poison, fire or bleeding did it": {
@@ -1909,24 +2091,52 @@
 "man": [
 "Run! It's only a job. Let them have it!",
 "Don't be brave now! Run for home!",
-"Leave it, we've lost! I'll carry anybody who can't run!"
+"Leave it, we've lost! I'll carry anybody who can't run!",
+"That's enough! Everybody out! I'll come last!",
+"We can't win this! Legs, everybody, legs!",
+"I'm no hero! Run!",
+"At last, something sensible! Run!",
+"Has everybody got away? Then I'm going too! Run!",
+"Go round them! Go! I'll hold this side a moment!",
+"I can't save this one! Out, all of you!"
 ],
 "woman": [
 "I did say we shouldn't have come! Move!",
 "Go on, go! I'm not losing any of you here.",
-"For once I want to stay, and we can't. Run!"
+"For once I want to stay, and we can't. Run!",
+"We're beaten! Off you go, I'll follow!",
+"I won't bury anybody over a job! Run!",
+"Let them call us cowards! Run!",
+"Faster! I want you all to get old and grumpy!",
+"I'd love to argue about it! Later! Run!",
+"Not that way! After me, quickly!",
+"Oh, I hate this! Run, all of you, run!"
 ]
 },
 "home/A good quest": {
 "man": [
 "That went well. I'd still have said no, mind you.",
 "We won. Please forget my name for a week.",
-"If we must have jobs, let them go like that."
+"If we must have jobs, let them go like that.",
+"I thought it'd be awful. It wasn't awful at all.",
+"Everyone's walking on their own feet. That'll do me.",
+"I'm no hero. It just went well. Leave it there.",
+"I suppose you'll send me again, now we've won.",
+"That was nearly pleasant. Don't hold me to it.",
+"I was wrong to dread it. I'm glad I was wrong.",
+"We've won, everyone's well, and I'm off to look at some flowers."
 ],
 "woman": [
 "I grumbled all the way there, and it went well.",
 "That went nicely. Don't give me another one for it.",
-"All of us safe? Oh, I am glad."
+"All of us safe? Oh, I am glad.",
+"We won. I think I enjoyed it. Oh dear.",
+"We won. I'm going to sit down and not move.",
+"They were all so good out there. I'm rather proud.",
+"That's how I like them. Over, and everybody whole.",
+"A win, and no bad wounds. I've nothing to complain about.",
+"I'd almost do that again. Almost.",
+"Somebody pinch me. Nothing went wrong."
 ]
 },
 "home/We won, but it cost us": {
@@ -1945,12 +2155,26 @@
 "man": [
 "People always think I'll manage it. Today I didn't.",
 "I got out of bed for this, and we lost.",
-"We lost. I'd hoped I wouldn't mind so much."
+"We lost. I'd hoped I wouldn't mind so much.",
+"I went through the door, and it wasn't enough.",
+"I said I was no hero. I'd hoped to be wrong.",
+"Beaten. I'd like to sit down for a while.",
+"We lost. I keep going over it, step by step.",
+"I didn't even sigh on the way back. It went that badly.",
+"I'm used to not wanting to go. I'm not used to losing.",
+"They got the better of us. I hope nobody suffers for it."
 ],
 "woman": [
 "I didn't want to go. I did want to win.",
 "Oh, dear. I really did try.",
-"All that way, and the job's still not done. Sorry."
+"All that way, and the job's still not done. Sorry.",
+"We lost. I haven't got a sigh big enough.",
+"I don't mind the walk. I mind losing at the end.",
+"Should you have sent somebody else? I keep wondering.",
+"We couldn't do it. I'm sorry, I did hope.",
+"Somebody still has to do it. It'll be me, won't it?",
+"I complained so much, and then we lost. I feel awful.",
+"Lost. Give me one night, then I'll try again."
 ]
 },
 "home/We turned back in time": {
@@ -2029,60 +2253,130 @@
 "man": [
 "Careful, {n}. Fight that well and they'll always send you.",
 "I'll do your chores tonight, {n}. You did the fighting.",
-"{n} fought most of them. I feel guilty, and quite rested."
+"{n} fought most of them. I feel guilty, and quite rested.",
+"I looked round for somebody to fight, {n}. You'd finished.",
+"Could you come every time, {n}? I'd fight so much less.",
+"I should've fought more, {n}. I'm sorry you had to.",
+"Have my pudding, {n}. You fought for the lot of us.",
+"You can say no sometimes, {n}. You needn't fight them all.",
+"You must be sick of fighting, {n}. I was, just watching you.",
+"Have you eaten, {n}? Nobody should fight that much on nothing."
 ],
 "woman": [
 "You did nearly all the fighting, {n}. I know that feeling.",
 "All that fighting, {n}, and not one complaint? How?",
-"You're allowed to leave me some, {n}. I'd only sigh."
+"You're allowed to leave me some, {n}. I'd only sigh.",
+"{n} fought the most. There goes my turn as the dependable one.",
+"{n}, do you actually like fighting? You did so much of it.",
+"I barely fought at all, {n}. It was heavenly. Thank you.",
+"{n} did the hard part. I only fought the leftovers.",
+"Do your arms ache, {n}? You fought nearly all of them.",
+"I saw how many you fought, {n}. I'd have cried.",
+"Who asked you to fight so many, {n}? I'd like a word."
 ]
 },
 "home/Torv took the blows for us": {
 "man": [
 "Who told you to stand in front, {n}? Nobody? Me neither.",
 "Sit down, {n}. You stood in front far too long.",
-"It was odd, being looked after. Thank you for shielding us, {n}."
+"It was odd, being looked after. Thank you for shielding us, {n}.",
+"{n}, don't make a habit of taking our blows. I did.",
+"I'd have stood there, {n}. I was only sighing about it.",
+"{n} shielded all of us. I'd like to give them my garden.",
+"{n} stood there and took every blow. I couldn't look.",
+"Why didn't you duck, {n}? I'd have forgiven you.",
+"Breakfast in bed for {n}. They were hit so we weren't.",
+"I never asked to be worth all those bruises, {n}."
 ],
 "woman": [
 "{n} took all those blows. I'll go in front again.",
 "I didn't know what to do, behind {n}. I hated it.",
-"I grumbled the whole way, {n}. You still shielded me."
+"I grumbled the whole way, {n}. You still shielded me.",
+"I usually take the blows, {n}. I know what it costs.",
+"Why is it always the kind ones in front, {n}?",
+"I've hardly a scratch, {n}. That's your doing.",
+"Lean on me, {n}. You stood between us and all of that.",
+"{n} got hit instead of me. It doesn't feel fair.",
+"I shouted at you to step back, {n}. They kept hitting you.",
+"Now you know why I sigh, {n}. Being in front hurts."
 ]
 },
 "home/What a moment Torv had": {
 "man": [
 "They'll tell stories about {n} now. Better them than me.",
 "Can you teach me that, {n}? It might save me trouble.",
-"I felt quite brave, {n}, just watching you do that."
+"I felt quite brave, {n}, just watching you do that.",
+"What on earth was that, {n}? I nearly clapped.",
+"You'll never have a peaceful day again, {n}. Not after that.",
+"{n} did that on purpose? I'd have closed my eyes.",
+"I'm no hero. {n} might be, after that.",
+"I saw what {n} did. I'd walk all that way again.",
+"Do that again some day, {n}. I'll even come and watch.",
+"If I could do that, {n}, I'd keep it a secret."
 ],
 "woman": [
 "{n}, I stopped complaining when you did that. Completely.",
 "Did {n} really do that? And I'm the one you call?",
-"I'm glad I came, {n}. I'd have missed that."
+"I'm glad I came, {n}. I'd have missed that.",
+"{n}, I'd like to be brave the way you just were.",
+"Don't be modest, {n}. Leave that to me. That was astonishing.",
+"{n}, does your heart ever slow down after something like that?",
+"I gasped, {n}. I haven't gasped in years.",
+"When I'm old and dull, I'll still talk about {n} doing that.",
+"I've been dragged to plenty of fights, {n}. Never saw that before.",
+"You made it look easy, {n}. I rather envied you."
 ]
 },
 "home/I'm hurt": {
 "man": [
 "I'm hurt, and I'm fed up with being brave about it.",
 "Healer, please. I've got onions to lift.",
-"Would the healer mind if I groaned a bit?"
+"Would the healer mind if I groaned a bit?",
+"Healer? I'm sorry to be a bother. It's rather bad.",
+"If I'm hurt, I can't be sent anywhere. Can I?",
+"I didn't like to mention it out there. I'm bleeding.",
+"Will it need stitches? I'd rather not, but go on.",
+"See to me last, healer. But do see to me.",
+"I want the healer, and then my own pillow.",
+"It's a nasty wound. I kept hoping it wasn't."
 ],
 "woman": [
 "I said I didn't want to go. Where's the healer?",
 "Will the healer let me dig again soon?",
-"It hurts quite badly. Could somebody walk with me?"
+"It hurts quite badly. Could somebody walk with me?",
+"I'm hurt. Yes, I know, I went in front again.",
+"Healer, I'll hold still. I won't like it.",
+"I've been pretending it's nothing. It isn't. Find the healer.",
+"I'm wounded, and it hurts to sigh. That's hard on me.",
+"Somebody hold the door. I'm not steady, and I need mending.",
+"Is the healer feeling gentle? I could do with gentle.",
+"I was all right until the gate. Now I need a healer."
 ]
 },
 "home/Torv is hurt": {
 "man": [
 "I hate this part. Hold on to me, {n}.",
 "I'll sit outside the healer's door until {n}'s mended.",
-"Where's the healer? {n} can't wait, and neither can I."
+"Where's the healer? {n} can't wait, and neither can I.",
+"{n}'s hurt. I don't care who's next, it's {n}.",
+"I'm no use at healing. Who is? {n} needs you.",
+"You'll be in bed for a while, {n}. I'm almost jealous.",
+"I meant to bring you back whole, {n}. I'm sorry.",
+"Healer, {n} took a bad one. I'll do anything you need.",
+"{n} hasn't complained once. That frightens me. Healer!",
+"I'll bring you whatever you fancy, {n}. Just get mended."
 ],
 "woman": [
 "Come along, {n}. I'm taking you to the healer myself.",
 "Why you, {n}? I'm the one who goes in front.",
-"Lie still, {n}. Let me do the worrying."
+"Lie still, {n}. Let me do the worrying.",
+"Somebody run for the healer. I'm not letting go of {n}.",
+"Easy, {n}. The healer's hands are better than mine.",
+"I'd go out there ten times rather than see {n} hurt.",
+"Don't send {n} out again until they're well. Send me.",
+"{n}, I'm going to sit by your bed and grumble.",
+"Will {n} be all right, healer? Be honest with me.",
+"Mind how you lift {n}. No, let me do it."
 ]
 },
 "home/I nearly died": {
@@ -2113,12 +2407,26 @@
 "man": [
 "Full pay. Now I can't even grumble about that.",
 "All of it? I'm putting mine by for a pond.",
-"They paid it all. I'd settled on being disappointed."
+"They paid it all. I'd settled on being disappointed.",
+"Full pay. That's an apple tree, at least.",
+"They paid every coin. Does that mean they'll ask again?",
+"All the money, just like that? I'll take it, thank you.",
+"Every coin. I can nearly hear my garden gate.",
+"The pay's all there. Buy something silly, everybody. I'm buying seeds.",
+"Full pay. How many more until I can retire?",
+"The whole pay. At least my sore feet earned something."
 ],
 "woman": [
 "All the pay? That's a few more bricks for my house.",
 "Full pay. What does a small field cost now?",
-"Oh, lovely. All of it, and nobody to chase."
+"Oh, lovely. All of it, and nobody to chase.",
+"Full pay. I'd still rather have had the day off.",
+"It's all there. I counted it slowly. I enjoyed that.",
+"Full pay! ...Sorry. I got carried away.",
+"With all that pay, could we skip the next one?",
+"They paid the lot. I'll have hens yet.",
+"All the pay, and it doesn't make me any keener.",
+"Full pay. My share might stretch to a proper wheelbarrow."
 ]
 },
 "home/Part of the pay": {
@@ -3827,6 +4135,88 @@
 "I'd rather not go again. When do I leave?",
 "Did the gold help? Then I'll stop complaining about it.",
 "I'm no hero. I just turn up when I'm hired."
+]
+},
+"skill/own-page | On their own page, whatever they are good at": {
+"man": [
+"Oh, it's you. What's gone wrong now?",
+"I'm no hero, you know. I thought I'd mention it again.",
+"Somebody thanked me earlier. I didn't know where to look.",
+"Do you ever wish you'd said no? To all of it?",
+"I've chosen a name for my cottage. I only need the cottage.",
+"Tell me you only want a chat. I'd love a chat.",
+"You've got that look. All right, tell me."
+],
+"woman": [
+"People keep expecting me to be brave. Do you get that?",
+"If there's ever a statue, leave me off it.",
+"When I've got my little house, you're invited for soup.",
+"Could somebody else be the dependable one for a week?",
+"How are you? I'd much rather hear that than orders.",
+"I turned down a medal once. They sent it anyway.",
+"Nobody needs saving? Are you sure?"
+]
+},
+"skill/put-to-work | The leader gives them a job, whichever it is": {
+"man": [
+"I'd rather not, honestly. But I will.",
+"Did everybody else hide? ...Fine, I'll do it.",
+"I had such plans for doing nothing. Oh, very well.",
+"At least it isn't dragons. Yes, I'll do it.",
+"I nearly said no that time. Did you notice?",
+"I was halfway to a nap. It can wait, I suppose.",
+"Yes, all right. I only wish I could say no nicely."
+],
+"woman": [
+"Oh. I'd hoped you were only saying hello. Very well.",
+"Give me a moment to be cross. ...Right, I'm on my way.",
+"I don't want it. I'll do it well, though.",
+"They always volunteered me at home, too. I'm going.",
+"If I do this, may I have tomorrow to myself?",
+"Don't tell anyone I said yes so quickly.",
+"It has to be somebody, I suppose."
+]
+},
+"skill/sent-on-a-quest | Put in the squad, whatever they are good at": {
+"man": [
+"I'd just got my bed comfortable. When do we leave?",
+"I'm no hero. You do know that? ...I'll pack.",
+"No speeches at the gate. I'll just go.",
+"Is it far? My feet are complaining already.",
+"Count me in, quickly, before I think of an excuse.",
+"Save my chair. I mean to come back to it.",
+"I don't want any songs about this. I'll go, but no songs."
+],
+"woman": [
+"Out of the gate again. Oh, well. I'm coming.",
+"I came here for a dull life. Fine, I'll pack.",
+"If there's a dark doorway, I'll go first. I usually do.",
+"Can we be home by supper? I'll go either way.",
+"I'd rather walk the other way. I won't, don't worry.",
+"If anyone out there calls me a hero, I'm turning round.",
+"I did think about hiding. Oh, I'll go."
+]
+},
+"skill/everyday-remark | Now and then, in the fort": {
+"man": [
+"I only meant to be here for one winter.",
+"Somewhere there's a pear tree I should've planted by now.",
+"They tell that story as if I wasn't terrified.",
+"I'd like a garden gate that squeaks, and nobody coming through it.",
+"My brother got the sensible life. I hope he's enjoying it.",
+"If anybody shouts for help, I'll go. I won't like it.",
+"I keep a list of excuses. I never use any.",
+"Some day I'll have a goat, and nobody else will need me."
+],
+"woman": [
+"A little house with two windows. Is that so much?",
+"I wonder who's got my old vegetable patch now.",
+"Nobody shout for me. I'm thinking about roses.",
+"I miss neighbours who only wanted to borrow an egg.",
+"I should've learned to look busy.",
+"They wanted a hero at home, too. I hid in the orchard.",
+"What was that noise? ...Oh, I'll go and look.",
+"One day I'll be old and terribly dull. I can't wait."
 ]
 }
 },

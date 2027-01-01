@@ -180,7 +180,14 @@
 "man": [
 "Anyone touches you lot, they answer to me.",
 "Fight dirty today. I won't judge.",
-"I'm a bit worried. Don't you dare repeat that."
+"I'm a bit worried. Don't you dare repeat that.",
+"If I say run, don't argue with me.",
+"Anyone scared? Walk with me.",
+"It could get ugly. Not my face, please.",
+"Somebody could get hurt. Insult me so I stop thinking.",
+"Might get rough. I'm not grinning, am I?",
+"Nasty one ahead. Any last confessions? I'm listening.",
+"If it gets bloody, I'm biting. Fair warning."
 ]
 },
 "out/Somebody will likely get hurt": {
@@ -194,7 +201,14 @@
 "man": [
 "They'll hurt one of us. They'll regret it.",
 "Can't I talk one of you into staying home?",
-"Someone's getting hurt, and I can't charm it away."
+"Someone's getting hurt, and I can't charm it away.",
+"One of us gets hurt, and we're just walking there?",
+"Someone's bleeding today. I've got no joke for that.",
+"Whoever it is, scream all you like. I won't tell.",
+"Somebody's getting hurt. Stop being brave at me.",
+"Bad odds for somebody today. I'd rather not play.",
+"Blood today, for certain. Walk slower, will you?",
+"Which of you is it going to be? Don't answer."
 ]
 },
 "out/A hard quest | One of the hard ones on the board": {
@@ -215,14 +229,28 @@
 "man": [
 "Oh, this one's mine.",
 "All my bad habits, useful at last.",
-"Stand back and let me show off properly."
+"Stand back and let me show off properly.",
+"They need somebody wicked. Here I am.",
+"Somebody actually needs me for this. Feels odd.",
+"This one's made for me. Try not to swoon.",
+"Nervous? Don't be. I'm exactly what this needs.",
+"Stay close, sweethearts. I know just what to do.",
+"Towns threw me out for this. Now I'm wanted.",
+"I've been practising for this job since my first arrest."
 ]
 },
 "out/It worries me | They're bad against this": {
 "man": [
 "None of my tricks will work. I hate that.",
 "This job's wrong for me. Keep it quiet.",
-"Bad job for me. When did that stop me?"
+"Bad job for me. When did that stop me?",
+"This one scares me. Tell me I'm pretty.",
+"What I do won't hurt them. Got a plan?",
+"Smile at me, somebody. I'm wrong for this job.",
+"I'd swap with any of you for this one.",
+"I'm no good for this one. Stop looking at me.",
+"I've got a bluff for this one. Only a bluff.",
+"If I wink on this job, I'm lost. Help me."
 ]
 },
 "out/The client wants my skill | An odd job, just right for them": {
@@ -257,7 +285,14 @@
 "man": [
 "All that swagger, and I can't throw a punch.",
 "I always ran from fights. Fast, too.",
-"I can't fight. If I look cocky, I'm scared."
+"I can't fight. If I look cocky, I'm scared.",
+"Fighting's the one bad thing I never learned.",
+"I talk my way out. What if they won't listen?",
+"I've been slapped plenty. Never hit back.",
+"Any of you gorgeous fighters want a shadow?",
+"I can't fight. Laugh and I'll kiss you.",
+"I can't fight. I'll insult them for you.",
+"Can't fight. Still want me along?"
 ]
 },
 "out/A job for my own people": {
@@ -962,14 +997,28 @@
 "man": [
 "I cheated a bit. Nobody minds, do they?",
 "They squared up to me. People never learn.",
-"Won that. Now I'm restless."
+"Won that. Now I'm restless.",
+"Anyone else want to try it on with us?",
+"That felt good. Should it feel that good?",
+"Who was watching me? Somebody must have been.",
+"Where's the next trouble? I'm in the mood.",
+"Beaten. I'd say sorry, but I'm not.",
+"We beat them. Nobody hug me. All right, quickly.",
+"Come on, move. Winning makes me want mischief."
 ]
 },
 "after/Nobody was hurt": {
 "man": [
 "Nobody's bleeding? Good. Forget I asked.",
 "Not one scratch. My old gang never managed that.",
-"I was watching your backs. Keep it quiet."
+"I was watching your backs. Keep it quiet.",
+"Untouched, all of you. It's indecent.",
+"Nobody's hurt. I can breathe now. Don't look.",
+"Look at you lot. Not a mark. Gorgeous.",
+"Not even a scratch to show off. Typical.",
+"All of you whole? Then I'm happy. Shut up.",
+"No blood on any of us. Do that again.",
+"Not one bruise to kiss better. What a waste."
 ]
 },
 "after/Over quickly": {
@@ -990,21 +1039,42 @@
 "man": [
 "Stay, {n}. I'm asking nicely. I never do.",
 "Everyone says I leave, {n}. I'm not leaving.",
-"I'll steal you a healer if I must, {n}."
+"I'll steal you a healer if I must, {n}.",
+"{n}, swear at me. Anything. Just talk.",
+"Don't you dare, {n}. I'd only started liking you.",
+"Breathe, {n}. Slowly. That's it, gorgeous.",
+"{n}, you can't go. You haven't slapped me yet.",
+"Stop bleeding, {n}. That's an order. I hate orders.",
+"I'm no good at this, {n}. Help me. Stay.",
+"Be stubborn, {n}. Be worse than me."
 ]
 },
 "after/I got hurt": {
 "man": [
 "Miss me? I wasn't down long.",
 "They wanted me to stay down. So I didn't.",
-"That one hit me hard. I'm almost impressed."
+"That one hit me hard. I'm almost impressed.",
+"Ow. No, don't fuss. Well, a bit.",
+"It hurts. I'd like to swear for a while.",
+"I'm bleeding. Who's kissing it better?",
+"Down there, I wanted somebody to come. Pathetic.",
+"I've had worse from lovers. Not much worse.",
+"Somebody say something rude. I'm hurting here.",
+"Bleeding again. My own fault, I was showing off."
 ]
 },
 "after/It was very close | Nearly fell": {
 "man": [
 "I thought of somebody just then. Never mind who.",
 "I almost said a prayer. Me!",
-"Nearly had me. Stand by me a minute, sweetheart."
+"Nearly had me. Stand by me a minute, sweetheart.",
+"I nearly fell. You'd have caught me, right?",
+"Don't laugh. My knees have gone.",
+"One more knock and I was down. Somebody swear.",
+"They nearly dropped me. I've got debts to dodge yet.",
+"Too close, that. Flirt with me, I need it.",
+"That close, and I was still winking at them.",
+"Nearly finished me, that. I want to be held. What?"
 ]
 },
 "after/Barely standing | On their last strength": {
@@ -1018,14 +1088,28 @@
 "man": [
 "I never did get on with people in charge.",
 "I dropped their leader. Now I want a kiss.",
-"Leader's down, job's done. Let's go celebrate badly."
+"Leader's down, job's done. Let's go celebrate badly.",
+"That was their leader? I just didn't like them.",
+"I finished their leader. Tell everyone who warned you.",
+"Their leader's done. I thought I'd feel bigger.",
+"I beat their leader. My teachers said I'd hang.",
+"Their leader's mine. Fight me for it.",
+"Their leader's beaten. By me, the bad example.",
+"I felled their leader. Careful, I'll want a crown."
 ]
 },
 "after/Torv did most of it": {
 "man": [
 "All that was you, {n}? I'm a bad influence.",
 "First drink's yours, {n}. I'll even pay for it.",
-"I hung back and watched you, {n}. No regrets."
+"I hung back and watched you, {n}. No regrets.",
+"You fight filthy, {n}. I mean that nicely.",
+"{n} did most of that. I'm walking with them.",
+"I had a plan, {n}. You got there first.",
+"Rest, {n}. Let me misbehave for the next one.",
+"And they warned everyone about me? Look at {n}.",
+"{n} fought that lot like they owed money.",
+"You did the hard part, {n}. I'll do the boasting."
 ]
 },
 "after/Torv felled one after another": {
@@ -1060,7 +1144,14 @@
 "man": [
 "That usually sweeps them off their feet.",
 "My best, and you stayed up? I like you.",
-"I landed that perfectly. Fall over, damn you!"
+"I landed that perfectly. Fall over, damn you!",
+"That hit was lovely. You could've pretended.",
+"I hit them just right. Still standing. I'm offended.",
+"I hit them perfectly. I felt it in my teeth.",
+"Right where I wanted it. Why didn't they drop?",
+"Perfect hit, and still on your feet? Tease.",
+"Best hit of my life, and I got turned down.",
+"My one honest hit, and it didn't drop them."
 ]
 },
 "after/Worn down at last | Poison, fire or bleeding did it": {
@@ -1116,14 +1207,28 @@
 "man": [
 "Leg it! Like the watch is coming!",
 "Follow me! I've run from worse, and angrier!",
-"Go! I'll annoy them, then catch you up!"
+"Go! I'll annoy them, then catch you up!",
+"Run, gorgeous! Look at me later!",
+"Out! Now! I'm not asking!",
+"Forget your pride! I've dropped mine!",
+"Over, under, through, I don't care! Run!",
+"Slap me later! Just run!",
+"Run ahead! I'm right behind you, I swear!",
+"Scarper! They don't deserve a goodbye!"
 ]
 },
 "home/A good quest": {
 "man": [
 "Everyone's walking. Don't thank me, I'll deny it.",
 "Who bet against us? Pay up.",
-"We won, all in one piece. Let's misbehave."
+"We won, all in one piece. Let's misbehave.",
+"We won. Come on, say you're proud of me.",
+"Not one good scar between us. Shame.",
+"We won. Who's going to scold me now?",
+"Good job, that. Send me out again.",
+"Nobody's badly hurt. I checked. Don't call me sweet.",
+"They lost, we didn't. I'll be unbearable.",
+"I was good out there. Say it slowly."
 ]
 },
 "home/We won, but it cost us": {
@@ -1137,7 +1242,14 @@
 "man": [
 "We lost. I can't even grin about it.",
 "Blame me for losing. I'm used to it.",
-"I swore we'd win. I hate that."
+"I swore we'd win. I hate that.",
+"Let me go back. Just me.",
+"I bet they're laughing at us now. Bastards.",
+"Don't be nice about it. We lost.",
+"Job's not done. I don't want to talk.",
+"I gave them my worst. It wasn't enough.",
+"We lost. Nobody flirt with me for an hour.",
+"We lost. I'm going up on the roof. Alone."
 ]
 },
 "home/We turned back in time": {
@@ -1186,35 +1298,70 @@
 "man": [
 "You did all my fighting, {n}. I owe you.",
 "Hang the rules, {n} sleeps late. They did the fighting.",
-"{n} fought hardest. I'm doing their chores. Shut up."
+"{n} fought hardest. I'm doing their chores. Shut up.",
+"{n}, you left me nothing to show off with.",
+"Remind me never to cheat {n} at dice.",
+"{n} did the fighting. I'm a little in love.",
+"Don't let me take the credit, {n}. I'll try.",
+"{n}, you were meaner than me out there.",
+"Somebody rub {n}'s shoulders. Fine, I'll do it.",
+"After all that fighting, {n}, take my blanket. It's stolen."
 ]
 },
 "home/Torv took the blows for us": {
 "man": [
 "Don't shield me again, {n}. I'm not worth bruises.",
 "Every blow {n} took for us, I'm paying back.",
-"{n} stood in front. Reckless is my job."
+"{n} stood in front. Reckless is my job.",
+"{n}, you idiot. You lovely idiot.",
+"Who told you to be so brave, {n}?",
+"Lean on me, {n}. Make it look like flirting.",
+"You took my bruises, {n}. Give them back.",
+"{n} shielded us all. I've gone soft. Disgusting.",
+"Took my beating for me, {n}? Now I have to behave.",
+"All those blows, {n}. Where do I kiss first?"
 ]
 },
 "home/What a moment Torv had": {
 "man": [
 "{n}, that should be against the law.",
 "I've seen wild things. Never that, {n}.",
-"I'll be bragging about {n} all night."
+"I'll be bragging about {n} all night.",
+"{n}, who are you, and are you busy later?",
+"I'd pay to watch {n} again. I never pay.",
+"{n}, I'm supposed to be the one they stare at.",
+"{n}, that was filthy. I loved it.",
+"I've lied about smaller things than what {n} did.",
+"{n} did that sober? I've got questions.",
+"Careful, {n}. Do that again and I'll fall for you."
 ]
 },
 "home/I'm hurt": {
 "man": [
 "Fetch the healer. I'll behave, I swear.",
 "I'm bleeding, and I've run out of charm.",
-"Everyone expects a grin. I just want the healer."
+"Everyone expects a grin. I just want the healer.",
+"Is the healer pretty? Never mind, just hurry.",
+"Get me the healer before I start being honest.",
+"Healer, be rough. I can't stand being fussed over.",
+"No flirting today. I need the healer.",
+"Which healer haven't I upset? I need that one.",
+"I can't even swagger. Somebody get the healer.",
+"Tell the healer I'm trouble, and I'm leaking."
 ]
 },
 "home/Torv is hurt": {
 "man": [
 "Healer! See {n} first, or I kick doors in.",
 "Who let {n} get hurt? Was it me?",
-"Curse all you like, {n}. The healer won't mind."
+"Curse all you like, {n}. The healer won't mind.",
+"{n}'s hurt. I'm not moving until they're mended.",
+"Nearly there, {n}. Lean on me, bite me, whatever.",
+"Don't tell me {n} will be fine. Get the healer.",
+"Healer, mend {n} and I'll owe you anything.",
+"{n}'s bleeding and you're all staring? Fetch the healer!",
+"I can't make {n} laugh. Get the healer.",
+"I've sworn at every god for {n}. Where's that healer?"
 ]
 },
 "home/I nearly died": {
@@ -1235,7 +1382,14 @@
 "man": [
 "The whole pay. Honest work feels strange.",
 "Every coin they promised. Who wants to gamble?",
-"All the pay! Hide my share from me."
+"All the pay! Hide my share from me.",
+"Full pay. Now spoil me.",
+"The client paid everything. Did they fancy me?",
+"I had such a good threat ready. They paid up.",
+"Whole pay. I'm buying something useless with mine.",
+"All the pay, and nobody chased us out.",
+"Every penny's there. You thought I'd pinch some?",
+"The lot! My last client set the dogs on me."
 ]
 },
 "home/Part of the pay": {
@@ -2230,6 +2384,51 @@
 "I came back, didn't I? Don't ask why.",
 "Lend me out again. I need new rules to break.",
 "They paid for me. You get the trouble free."
+]
+},
+"skill/own-page | On their own page, whatever they are good at": {
+"man": [
+"Who's been telling tales about me?",
+"Sneak out with me later. I know a way.",
+"I behaved all day yesterday. Horrible.",
+"Fathers used to bolt the door when I walked by.",
+"Which of my sins have you heard about?",
+"Whatever it was, I was with you all night. Agreed?",
+"Lend me your key. I'll look surprised later."
+]
+},
+"skill/put-to-work | The leader gives them a job, whichever it is": {
+"man": [
+"Me? On purpose?",
+"My last boss gave me a day. Be nicer.",
+"Stand over me, then. I like being watched.",
+"I had a no ready. Then you looked at me.",
+"Forbid me to do it. I'll be finished sooner.",
+"Work? And I had such a wicked day planned.",
+"All right. But I'm climbing in through the window."
+]
+},
+"skill/sent-on-a-quest | Put in the squad, whatever they are good at": {
+"man": [
+"Finally. These walls were getting on my nerves.",
+"Out through the front gate, for a change?",
+"I'll get the others home. Don't tell them I said.",
+"No kiss for luck? Cold.",
+"Is anyone out there still angry with me?",
+"Don't come to the gate. I hate goodbyes.",
+"You'll miss me. Go on, admit it."
+]
+},
+"skill/everyday-remark | Now and then, in the fort": {
+"man": [
+"It's too quiet. I should fix that.",
+"Who told the cook to hide the honey from me?",
+"I carved my name somewhere. Nobody's found it yet.",
+"Anyone fancy a swim where we shouldn't?",
+"I wasn't humming. You heard nothing.",
+"They used to count the spoons after I left.",
+"I could've left by now. Don't ask why I haven't.",
+"I want to sit in the leader's chair."
 ]
 }
 },

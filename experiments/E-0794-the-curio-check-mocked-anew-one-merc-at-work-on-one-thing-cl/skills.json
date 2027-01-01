@@ -1,0 +1,23 @@
+[
+{"skill": "alchemy", "ready": "effect/glass-clinks", "stroke": "effect/liquid-boiling-and-bubbling", "shakes": 0.4},
+{"skill": "animal-handling", "ready": "effect/whistle-blown", "stroke": "effect/animal-is-stroked", "shakes": 0.3},
+{"skill": "artistry", "ready": "effect/wet-paintbrush-strokes", "stroke": "effect/plucked-strings", "shakes": 0.3},
+{"skill": "athletics", "ready": "effect/jump-and-land", "stroke": "effect/heavy-thump-on-wood", "shakes": 1},
+{"skill": "cooking", "ready": "effect/sharpening-a-blade", "stroke": "effect/knife-slicing-something-hard", "shakes": 0.5},
+{"skill": "crafting", "ready": "effect/whittling-wood", "stroke": "effect/hammer-on-wood", "shakes": 0.8},
+{"skill": "doctor", "ready": "effect/cloth-tears", "stroke": "effect/cloth-tied-or-wrapped", "shakes": 0.3},
+{"skill": "intimidation", "ready": "effect/weapon-swished-through-the-air", "stroke": "effect/heavy-thump-on-wood", "shakes": 0.9},
+{"skill": "leadership", "ready": "effect/clapping-hands", "stroke": "effect/drum-beat", "shakes": 0.6},
+{"skill": "lore", "ready": "effect/page-or-letter-unfolded", "stroke": "effect/heavy-book-claps-shut", "shakes": 0.4},
+{"skill": "magic", "ready": "effect/spell-humming", "stroke": "effect/electric-sparks-crackle", "shakes": 0.9},
+{"skill": "melee", "ready": "effect/sharpening-a-blade", "stroke": "effect/axe-into-wood", "shakes": 1},
+{"skill": "mining", "ready": "effect/grinding-stone", "stroke": "effect/chisel-or-pick-on-stone", "shakes": 1},
+{"skill": "nature", "ready": "effect/leaves-rustling", "stroke": "effect/shears-through-leaves", "shakes": 0.4},
+{"skill": "negotiation", "ready": "effect/coins-dropped-one-by-one", "stroke": "effect/bag-of-coins-drops", "shakes": 0.3},
+{"skill": "ranged", "ready": "effect/string-or-wire-twangs", "stroke": "effect/bowstring", "shakes": 0.7},
+{"skill": "roguery", "ready": "effect/keys-or-chain-jingle", "stroke": "effect/lockpick-scratching-in-a-lock", "shakes": 0.3},
+{"skill": "smithing", "ready": "effect/tapping-metal", "stroke": "effect/hammer-on-metal", "shakes": 1},
+{"skill": "spirit", "ready": "effect/small-bell", "stroke": "effect/holy-light-rings", "shakes": 0.6},
+{"skill": "survival", "ready": "effect/sharpening-a-blade", "stroke": "effect/axe-into-wood", "shakes": 1},
+{"skill": "tailoring", "ready": "effect/scissors-through-cloth", "stroke": "effect/thread-pulled-through-cloth", "shakes": 0.3}
+]

@@ -305,12 +305,26 @@
 "man": [
 "If I scream today, you heard somebody else.",
 "Has anybody packed bandages? Clean ones?",
-"This may get ugly. Stand near me. Quietly."
+"This may get ugly. Stand near me. Quietly.",
+"Will there be blood? I go quite faint.",
+"No heroics, please. Leave those to the ballads.",
+"Must it be rough? Couldn't we be civil first?",
+"Mind your teeth today. One can't buy good ones.",
+"Swear if you must today. I shan't comment.",
+"I dislike danger. Everybody sweats.",
+"It could turn rough. I'm being brave. Notice it."
 ],
 "woman": [
 "Rough work. I don't care for it.",
 "They'll fight dirty. That sort always does.",
-"You may have my good handkerchief, if you bleed."
+"You may have my good handkerchief, if you bleed.",
+"Is my hand shaking? Don't look at it.",
+"I bruise like a good pear. Mind me.",
+"Rough, they say. How rough? Tavern rough?",
+"No biting, whatever they do. We're better than that.",
+"I don't want a scar. One gets asked about them.",
+"If I'm knocked down, help me up quickly.",
+"Danger ahead, and no decent inn to faint in."
 ]
 },
 "out/Somebody will likely get hurt": {
@@ -329,12 +343,26 @@
 "man": [
 "One of us, for certain. How perfectly vulgar.",
 "If it's me, fetch a proper physician.",
-"I've been rude to you all. Don't get hurt."
+"I've been rude to you all. Don't get hurt.",
+"Who's it to be? No, don't answer.",
+"I've looked at each of you. I'd miss everyone.",
+"If it's me, say I didn't whimper.",
+"Somebody's going to be carried home. I feel sick.",
+"One of us will bleed. I shan't look away.",
+"If it's me, no crowd round my bed.",
+"Let it not be me. Ungentlemanly, but true."
 ],
 "woman": [
 "If it's me, I won't be slung like a sack.",
 "Somebody will be hurt. I can't be haughty about that.",
-"You'll have my good pillow, whoever gets hurt."
+"You'll have my good pillow, whoever gets hurt.",
+"Whoever it is, scream if you like. I'll allow it.",
+"One of you, hurt. I'd got used to you.",
+"If I'm hurt, I talk in fevers. Don't listen.",
+"Somebody will bleed for certain. And for wages!",
+"Nobody volunteer to be the one hurt. I mean it.",
+"If I'm the one hurt, I'd like flowers. Bought ones.",
+"One of us won't walk home. Find a decent cart."
 ]
 },
 "out/A hard quest | One of the hard ones on the board": {
@@ -365,24 +393,52 @@
 "man": [
 "Finally, a job that deserves me.",
 "This one needs me. Do try to look grateful.",
-"I know exactly how this is done. Properly."
+"I know exactly how this is done. Properly.",
+"They'll need my touch today. Yours is rather rough.",
+"I've longed for a job this fitting.",
+"Who told you this was my strength? I'm flattered.",
+"How refreshing. A job that needs my refinement.",
+"Useful at last. I was tired of being tolerated.",
+"Did you hear? It's precisely my kind of thing.",
+"My odd little skills, wanted! I'm rather moved."
 ],
 "woman": [
 "At this, I have no betters.",
 "Watch my hands. You'll see breeding.",
-"One is either raised to this or not. I was."
+"One is either raised to this or not. I was.",
+"Finally, I'm not being wasted.",
+"You'll want me near the front for this.",
+"Do take notes. I shan't do it twice.",
+"For once, I needn't pretend to be confident.",
+"They chose well, sending me. Somebody has taste.",
+"No advice, please. This one is mine.",
+"If this goes well, mention my name first."
 ]
 },
 "out/It worries me | They're bad against this": {
 "man": [
 "I'm quite wrong for this. Don't spread it about.",
 "Must I look useless in front of you all?",
-"My talents will be wasted on them. Truly wasted."
+"My talents will be wasted on them. Truly wasted.",
+"Somebody better suited should have had my place.",
+"I'd like to be good at this. I'm not.",
+"Will you still respect me after this one?",
+"Give me something small to do. Something I can manage.",
+"They'll laugh at my best efforts. Laugh!",
+"This job could cost me my good name.",
+"I've nothing in me that suits this job."
 ],
 "woman": [
 "Could you do my share? Discreetly.",
 "This job will show me up. I dread it.",
-"They won't even notice me hitting them. The insolence."
+"They won't even notice me hitting them. The insolence.",
+"I'm out of my depth. Do I look it?",
+"All my practice, and it's no use here.",
+"I'd sooner muck out pigs than do this one.",
+"This one's not for me. My stomach knows it.",
+"My best won't be enough today. I loathe that.",
+"My usual way won't do. What else is there?",
+"Why send me? There were coarser ones available."
 ]
 },
 "out/The client wants my skill | An odd job, just right for them": {
@@ -437,12 +493,26 @@
 "man": [
 "I learned a trade, not brawling. Don't repeat that.",
 "Fighting? I've never so much as slapped anyone.",
-"How does one hit a person? Is there a form?"
+"How does one hit a person? Is there a form?",
+"I've only ever quarrelled by letter.",
+"Must I hold a weapon? In front of everyone?",
+"Do they make exceptions for the untrained?",
+"I shall stand at the back and disapprove.",
+"Me, in a brawl. My old schoolmaster would faint.",
+"I've only read about battles. In a comfortable chair.",
+"Could I be introduced as an observer?"
 ],
 "woman": [
 "My trade is respectable. Fighting is not.",
 "If I hide, call it something nicer.",
-"Nobody taught me fighting. They taught me to curtsey."
+"Nobody taught me fighting. They taught me to curtsey.",
+"Would they stop if I spoke to them firmly?",
+"Let me mind the bags. I can't fight.",
+"No fighting lessons now. Not on a public road.",
+"I pinched a girl once. That's all my fighting.",
+"Give me something to do there that isn't hitting.",
+"I've never even shouted in a street.",
+"I'm frightened, and I've no training. There. I've said it."
 ]
 },
 "out/A job for my own people": {
@@ -1645,24 +1715,52 @@
 "man": [
 "Nobody even bowed first. Dreadful company.",
 "Must we meet more of them today?",
-"So one simply walks on now? How coarse."
+"So one simply walks on now? How coarse.",
+"That's them done. Are we expected to cheer?",
+"We beat them. I've grit in my teeth.",
+"I expected a better show from them.",
+"What a horrid noise that was. Well. We won.",
+"They're beaten. I'd quite run out of insults.",
+"I do hope the next ones wash.",
+"Is that all of them beaten? Then I'll unclench."
 ],
 "woman": [
 "We won. Kindly don't whoop about it.",
 "They swore at me. In that accent!",
-"Beaten, the lot. I feel slightly less cross."
+"Beaten, the lot. I feel slightly less cross.",
+"We've won. May one sit down anywhere clean?",
+"It's over. My heart is making a vulgar noise.",
+"Did I pull a face while fighting? Tell me.",
+"Straighten yourselves up before the next lot.",
+"I won't pretend I enjoyed that. We won, though.",
+"We did that rather well. Don't get chatty.",
+"More of them ahead? I'd like to be warned."
 ]
 },
 "after/Nobody was hurt": {
 "man": [
 "Not one of us bled. How civilised.",
 "All unharmed. I may even shake hands.",
-"Look at us, no blood. We're almost respectable."
+"Look at us, no blood. We're almost respectable.",
+"Nobody hurt? Check again. I don't trust luck.",
+"Unhurt, every one. I was worried, you know.",
+"Not a graze on us. The royal guard does worse.",
+"No blood at all. My stomach is grateful.",
+"Nobody's bleeding. I could kiss somebody's hand.",
+"All unhurt. Let's not get careless now.",
+"Not one bruise? Then why am I shaking?"
 ],
 "woman": [
 "Not a scratch? Somebody raised you all properly.",
 "Let me look at you. Unhurt? Good. Chins up.",
-"No wounds. I'd have been useless with bandages."
+"No wounds. I'd have been useless with bandages.",
+"Nobody hurt. I'd prepared myself for something horrid.",
+"Untouched, all of us. It's almost showing off.",
+"Not one scratch. Stay like that, please.",
+"I'd like every fight to be this bloodless.",
+"Truly unhurt, all of you? Nobody's hiding anything?",
+"You're all unhurt. I shan't say how glad I am.",
+"No wounds. And they call us rabble!"
 ]
 },
 "after/Over quickly": {
@@ -1693,36 +1791,78 @@
 "man": [
 "Don't you dare, {n}. I've grown used to you.",
 "Lean on me, {n}. Never mind the blood.",
-"{n}? Say something. Say it badly, I don't care."
+"{n}? Say something. Say it badly, I don't care.",
+"Take my hand, {n}. I don't offer it often.",
+"Breathe, {n}. In. Out. Nobody's judging.",
+"Who'll argue with me if you go, {n}?",
+"I was never kind enough to you, {n}. Stay.",
+"Insult me, {n}. Go on. Just keep talking.",
+"Bleed on me, {n}. I don't mind. Truly.",
+"Forget what I said about your manners, {n}. Just live."
 ],
 "woman": [
 "You're not dying among this riffraff, {n}.",
 "I'm on my knees for you, {n}. Live.",
-"Is it bad, {n}? Cry, then. I shan't sniff."
+"Is it bad, {n}? Cry, then. I shan't sniff.",
+"{n}, don't sleep. It's rude when I'm talking.",
+"Not you, {n}. Anybody but you.",
+"Your hand's cold, {n}. Give me the other.",
+"Live, {n}, and I'll call you my friend. In public.",
+"Shall I talk about dukes, {n}? I know plenty.",
+"I've been cross with you, {n}. I'm not now.",
+"I'll get you a proper bed, {n}. Just hold on."
 ]
 },
 "after/I got hurt": {
 "man": [
 "Did I cry out? In what accent?",
 "I'm up. We shan't discuss it.",
-"Flat in the dirt, like a turnip picker."
+"Flat in the dirt, like a turnip picker.",
+"I can stand. Take your hands away. Slowly.",
+"I bleed like anybody else. It's a shock.",
+"It hurts to be dignified. I'm trying.",
+"Knocked down in public. I'll feel that for weeks.",
+"I'm hurt. Speak softly and don't crowd me.",
+"I've been hit. Is one supposed to sit down?",
+"They floored me. I felt about six years old."
 ],
 "woman": [
 "I fell like a sack. Ladies sink.",
 "It hurts. And don't you call me delicate.",
-"Lying there, I wanted home. The real one."
+"Lying there, I wanted home. The real one.",
+"I said a dreadful word when I fell.",
+"Knocked flat. I could hear myself whimpering.",
+"I'm hurt. Give me your arm. Pretend we're strolling.",
+"From down there, you all look quite noble.",
+"Nobody's ever struck me like that. Not even at school.",
+"Is it worse to be hurt, or seen falling?",
+"Everything aches, and you all saw why."
 ]
 },
 "after/It was very close | Nearly fell": {
 "man": [
 "I nearly died here. Here, of all places.",
 "That close? And my old letters not yet burnt.",
-"You'd have buried me somewhere cheap, wouldn't you?"
+"You'd have buried me somewhere cheap, wouldn't you?",
+"My knees won't behave. I nearly went down.",
+"I almost died without ever owning a carriage.",
+"Too close. I want to be somewhere with curtains.",
+"Who'd have spoken at my funeral? I nearly had one.",
+"Talk to me about something dull. That was close.",
+"I'm still standing. Barely. Nobody touch me.",
+"I nearly fell. I'd have hated you seeing it."
 ],
 "woman": [
 "Nearly killed, and by somebody with that grammar.",
 "I'm frightened. There. Don't repeat it.",
-"That close. You'd have gone looking for my family."
+"That close. You'd have gone looking for my family.",
+"I almost fell. I'd started praying. In plain words.",
+"Feel my pulse. No, don't. It's galloping.",
+"I was nearly finished, and I've hardly been anywhere.",
+"So that's nearly dying. I don't recommend it.",
+"They almost had me. I shall be nicer. Till supper.",
+"Too close. Somebody stand beside me. Not for long.",
+"One more blow and you'd be dividing my things."
 ]
 },
 "after/Barely standing | On their last strength": {
@@ -1741,24 +1881,52 @@
 "man": [
 "Their leader, felled by me. Do write that down.",
 "I've beaten their leader. May I dine first tonight?",
-"Leader down. My doing. Now nobody need ask about grandfather."
+"Leader down. My doing. Now nobody need ask about grandfather.",
+"I bested somebody in charge. I feel taller.",
+"My blow ended it. Their leader's down. Home, please.",
+"Somebody important, beaten by me. I must sit.",
+"I finished their leader. What's the correct thing to say?",
+"I struck their leader down. I feel slightly ill.",
+"They gave the orders here. Then they met me.",
+"I've just beaten their chief. Pardon me, I'm giddy."
 ],
 "woman": [
 "Some leader. No bearing whatsoever. I saw to it.",
 "Did anybody important see me fell their leader?",
-"Their leader's done for. I've faced worse at dinner."
+"Their leader's done for. I've faced worse at dinner.",
+"Their leader underestimated me. See where that went.",
+"So that's what beating a leader is like. Lovely.",
+"Even their chief couldn't stand up to me. Me!",
+"The one in charge looked so surprised when I won.",
+"I went straight for the top one. Naturally.",
+"Was that really their best? I beat their best.",
+"I'd like to sit where their chief sat. I won it."
 ]
 },
 "after/Torv did most of it": {
 "man": [
 "You work too hard, {n}. It looks poor.",
 "Who taught you to work like that, {n}?",
-"We owe this to {n}. I'll admit it once."
+"We owe this to {n}. I'll admit it once.",
+"{n} fought most of them. I held my own. Slightly.",
+"Let {n} catch their breath. They did the most.",
+"You've a gift for brawling, {n}. That's praise.",
+"{n} did the heavy part. I can admit it.",
+"That was mostly your fight, {n}. I merely attended.",
+"Save your strength, {n}. You've beaten more than your share.",
+"{n} hardly left me any. I was secretly grateful."
 ],
 "woman": [
 "I felt rather idle beside you, {n}.",
 "Thank {n} properly, all of you. Stand up straight.",
-"Sit, {n}. You've earned better company than us."
+"Sit, {n}. You've earned better company than us.",
+"You did most of that, {n}. Is it temper?",
+"I hid my surprise, {n}. You fought nearly all of them.",
+"You did nearly all that, {n}. Were we in your way?",
+"That was mostly {n}. Let's not pretend otherwise.",
+"I'd curtsey, {n}, but I ache. You did the most.",
+"Tired, {n}? You should be. You did the most.",
+"What's your secret, {n}? You beat most of them."
 ]
 },
 "after/Torv felled one after another": {
@@ -1813,12 +1981,26 @@
 "man": [
 "Such a beautiful hit. Quite wasted on them.",
 "Perfect, and still they stood? No manners.",
-"Sturdy stock, that one. Farmers, I expect."
+"Sturdy stock, that one. Farmers, I expect.",
+"My finest hit, and they simply carried on.",
+"I placed that hit exactly. They might have noticed.",
+"I'll never hit like that again. And for what?",
+"One perfect hit ought to be enough. It's only polite.",
+"Not even a stagger? I hit them perfectly!",
+"I felt that perfect hit in my teeth. They didn't.",
+"I'd have fallen from that hit, out of courtesy."
 ],
 "woman": [
 "Flawless, that hit. I expected a better reception.",
 "What do they feed them? That was my best!",
-"That was perfect! Anybody of quality would have fallen."
+"That was perfect! Anybody of quality would have fallen.",
+"I hit them beautifully. Not so much as a wobble.",
+"Such precision, and they stayed upright. I'm offended.",
+"I've dreamt of landing a hit like that. They shrugged.",
+"My one perfect hit, and no proper ending.",
+"It was a lovely hit. Do say you saw.",
+"I nearly apologised, it was such a good hit.",
+"Some enemies simply can't appreciate a perfect hit."
 ]
 },
 "after/Worn down at last | Poison, fire or bleeding did it": {
@@ -1909,24 +2091,52 @@
 "man": [
 "Run! Dignity later!",
 "Don't watch me running. Just run!",
-"We're leaving. At once. Move!"
+"We're leaving. At once. Move!",
+"Push me if you must! Go!",
+"I'm running! I'm actually running! Hurry!",
+"No farewells! Run!",
+"My lungs! Don't stop for me! Run!",
+"Not like this! Not to them! Run!",
+"Save yourselves! And me! Run!",
+"I've a stitch! Keep going! We're beaten!"
 ],
 "woman": [
 "Stop gawping! We've lost! Run!",
 "Don't wait for me to go first! Run!",
-"Beaten, by nobodies! Go, go!"
+"Beaten, by nobodies! Go, go!",
+"Away, quickly! I refuse to be captured!",
+"Lost! Is everybody coming? Run!",
+"Faster, you slugs! They're coming!",
+"I shan't die here! Run!",
+"Keep together and run! No stragglers!",
+"Drop it, whatever it is! Run!",
+"Let them jeer! Keep running!"
 ]
 },
 "home/A good quest": {
 "man": [
 "Clean work. One could mention it at dinner.",
 "We won. Do try to walk like it.",
-"Nobody badly hurt? How very well bred of us."
+"Nobody badly hurt? How very well bred of us.",
+"All of us home, and all upright. Splendid.",
+"Did anybody see us win? Anybody of note?",
+"I'd like it written down. We won handsomely.",
+"We won, and I didn't embarrass myself. I checked.",
+"Everybody's well, and we won. I'm absurdly relieved.",
+"You were all nearly elegant. What a win.",
+"Somebody should ring a bell. We won. One ring."
 ],
 "woman": [
 "Won, and no wounds worth mentioning. Quite proper.",
 "Nobody limping? I could almost introduce you lot.",
-"We won. I'd like to be congratulated properly."
+"We won. I'd like to be congratulated properly.",
+"We won so neatly. I wish a duchess had watched.",
+"Won. I found almost nothing to criticise.",
+"Which of you doubted us? I did. I apologise.",
+"Winning suits us. We should do it oftener.",
+"No bad wounds, and a win. I've no complaints.",
+"I'm proud of us. Don't make me repeat it.",
+"Tell everybody we won. I'll pretend to be modest."
 ]
 },
 "home/We won, but it cost us": {
@@ -1945,12 +2155,26 @@
 "man": [
 "We lost. Must we use the front gate?",
 "What will the client say of us?",
-"Beaten. I'd already prepared some modest remarks."
+"Beaten. I'd already prepared some modest remarks.",
+"I looked down on them, and they won.",
+"We lost. Could we say we were outnumbered?",
+"It isn't done. I'm ashamed, if you must know.",
+"They beat us. They'll be telling everybody.",
+"I'd rather not be looked at. We failed.",
+"No excuses from me. We were second best.",
+"We failed. I'll dine alone, thank you."
 ],
 "woman": [
 "Failure. It's so dreadfully ordinary.",
 "Beaten, by that sort. I could weep.",
-"Backs straight, please. Losing is no excuse to slouch."
+"Backs straight, please. Losing is no excuse to slouch.",
+"Did they laugh as we lost? I heard laughing.",
+"Send us again. I won't leave it like this.",
+"It went badly. Don't ask me at dinner.",
+"Losers. Us. Who'll receive us now?",
+"We failed. I was rude to everybody going home. Sorry.",
+"We failed. I can feel my chin wobbling.",
+"Is there a gracious way to say we lost?"
 ]
 },
 "home/We turned back in time": {
@@ -2029,60 +2253,130 @@
 "man": [
 "{n} did the fighting. We were merely guests.",
 "Let {n} through first. They did the work.",
-"So much fighting, {n}. Were your lot soldiers?"
+"So much fighting, {n}. Were your lot soldiers?",
+"{n} did most of it. I find I'm envious.",
+"You've fought enough, {n}. Have my seat by the fire.",
+"Do you never tire of fighting, {n}? It's unsettling.",
+"Leave us some next time, {n}. It looks bad.",
+"You fought more than all of us, {n}. Almost greedy.",
+"{n} fought the most. I shall write them a reference.",
+"Next to your fighting, {n}, mine was a hobby."
 ],
 "woman": [
 "You worked like three, {n}. Do sit down.",
 "You fought like a carthorse, {n}. I mean it kindly.",
-"I dislike discussing money, but {n} fought most. Pay them."
+"I dislike discussing money, but {n} fought most. Pay them.",
+"I shan't correct you today, {n}. You fought the most.",
+"{n} did our fighting. Nobody is to wake them.",
+"You fought the most, {n}. I hate owing anybody.",
+"Next to {n}, I hardly fought. It's mortifying.",
+"May I tell visitors I know you, {n}? Such fighting!",
+"{n} fought most. I mainly held my breath.",
+"I'll say it before everyone, {n}. You outfought us all."
 ]
 },
 "home/Torv took the blows for us": {
 "man": [
 "Nobody of rank ever shielded me, {n}. You did.",
 "Why shield me, {n}? I've insulted your boots.",
-"I called {n} common once. They took our blows."
+"I called {n} common once. They took our blows.",
+"{n} stood in front for us. I can't sniff at that.",
+"Knights swear to shield others, {n}. You actually did it.",
+"You were hit in my place, {n}. I feel small.",
+"{n} got between me and a beating. I'm speechless.",
+"Paid guards would have stepped aside, {n}. You stood there.",
+"Lean on my shoulder, {n}. You were hit for us.",
+"Should one send flowers, {n}? You were hit for me."
 ],
 "woman": [
 "Are you bruised, {n}? You took all our knocks.",
 "I stood behind {n}. One felt quite safe.",
-"I'll fetch your supper myself, {n}. You took our blows."
+"I'll fetch your supper myself, {n}. You took our blows.",
+"{n} was hit so I wasn't. I feel dreadful.",
+"{n} took our blows. Stop staring and help them.",
+"Who asked you to stand in front, {n}? Thank you.",
+"I owe you, {n}. Those blows were mine.",
+"You shielded me, {n}. I'll learn your birthday.",
+"I never asked to be protected, {n}. I'm glad I was.",
+"Nobody complain of aches tonight. {n} was hit for us."
 ]
 },
 "home/What a moment Torv had": {
 "man": [
 "Extraordinary, {n}. I don't use the word lightly.",
 "Who are you really, {n}? Nobody ordinary does that.",
-"One pays good money to see that sort of thing, {n}."
+"One pays good money to see that sort of thing, {n}.",
+"I forgot to look bored, {n}. That was astonishing.",
+"That deserved a better audience, {n}.",
+"Was that luck, {n}? Say it wasn't.",
+"I'll tell that story as if I'd helped, {n}.",
+"{n} astonished me. I don't usually allow that.",
+"There should be a painting of that, {n}.",
+"I saw what {n} did. I'm still not calm."
 ],
 "woman": [
 "{n}, that was magnificent. I gasped. Out loud.",
 "I must write to somebody about what {n} did.",
-"After that, {n}, I take back my remarks."
+"After that, {n}, I take back my remarks.",
+"I clutched somebody's sleeve, {n}. What a thing to do!",
+"I've sat in theatres and seen less, {n}.",
+"I wanted to cheer, {n}. I think I did.",
+"I'm jealous of {n}. I'll never have a moment like that.",
+"Who called {n} ordinary? Me. I was quite wrong.",
+"Tell it at dinner, {n}. Every bit. I'll hush them.",
+"{n}, half the court would faint at that."
 ]
 },
 "home/I'm hurt": {
 "man": [
 "Healer. Clean hands, if such a thing exists here.",
 "If I babble, healer, you heard nothing.",
-"It hurts. No, it really does."
+"It hurts. No, it really does.",
+"I've been wounded. I'd like a screen, please.",
+"Healer, be honest with me. But gently.",
+"I need the healer. Not the whole fort watching.",
+"Help me to the healer. By the back way.",
+"I'm wounded. No leeches. I've heard about leeches.",
+"Will I limp, healer? Will it be noticeable?",
+"I'm hurt. I don't ask often. Please."
 ],
 "woman": [
 "I'm wounded. Kindly stop staring.",
 "Somebody stitch me up. Small stitches, neat ones.",
-"They taught us to faint nicely. This just hurts."
+"They taught us to faint nicely. This just hurts.",
+"The healer, please. I've been brave long enough.",
+"Healer, don't ask me questions. Only mend me.",
+"It's deep, I think. I don't want to look.",
+"Warm your hands first, healer. I'm sore enough.",
+"I'd accept a horse doctor by now. I'm hurt.",
+"Walk me to the healer. Talk about anything else.",
+"I'm wounded, and I want fussing over. Properly."
 ]
 },
 "home/Torv is hurt": {
 "man": [
 "{n} is hurt. Fetch the healer, not some barber.",
 "Healer, {n} goes first. I insist.",
-"Groan all you like, {n}. I shan't judge."
+"Groan all you like, {n}. I shan't judge.",
+"{n} is wounded! Must I shout? I'll shout!",
+"Give {n} the best sickbed. Mine, if need be.",
+"{n} is hurt. I'll pay for the good ointment.",
+"Careful with {n}'s wound. They're not a sack of oats.",
+"Shall I sit with you, {n}, while they stitch?",
+"Tell me {n} will mend, healer. Look at me.",
+"{n} is wounded. One doesn't keep the wounded waiting."
 ],
 "woman": [
 "Make way, {n} is bleeding. Move, you oafs.",
 "Don't be brave, {n}. It's only us here.",
-"Who's stitching {n}? Are they any good?"
+"Who's stitching {n}? Are they any good?",
+"{n} is hurt. I feel no use at all.",
+"Hush, everybody. {n} is wounded and needs quiet.",
+"You'll be mended, {n}. I'll watch the healer closely.",
+"Does it throb, {n}? I'll complain on your behalf.",
+"I'll bring you a decent book, {n}. Get mended first.",
+"Why is it {n} who's hurt? I like them.",
+"Who let {n} walk home wounded? Shame on us."
 ]
 },
 "home/I nearly died": {
@@ -2113,12 +2407,26 @@
 "man": [
 "The full sum. I shall order boots.",
 "All of it? I had them down as swindlers.",
-"Full pay. I do like not having to beg."
+"Full pay. I do like not having to beg.",
+"Every coin of it. Somebody was well brought up.",
+"Count it all again. Slowly. I enjoy the sound.",
+"The full amount. So they did take us seriously.",
+"Full pay. I may finally buy a decent chair.",
+"Full pay. Don't wave it about like farmers.",
+"All of it, and no sulking. A model client.",
+"The full pay. I'd rehearsed being insulted."
 ],
 "woman": [
 "The whole sum? I may smile at that client.",
 "Full pay. Real candles tonight, not tallow.",
-"All of it, and promptly. That's a good house."
+"All of it, and promptly. That's a good house.",
+"Not a coin short. I did check. Twice.",
+"Coin, and all of it. I've been paid in eggs.",
+"Full pay. So that's what we're worth. Good.",
+"All of it. May I hold the purse a moment?",
+"The whole sum. I shall buy proper soap.",
+"I had a sharp letter ready. They paid everything.",
+"Full pay. I'd been quietly worrying about that."
 ]
 },
 "home/Part of the pay": {
@@ -3827,6 +4135,88 @@
 "Strangers believe whatever I say about my family.",
 "A week of strangers' soup. Do feel sorry for me.",
 "Tell me what they paid. I'll pretend to be shocked."
+]
+},
+"skill/own-page | On their own page, whatever they are good at": {
+"man": [
+"Has anybody been asking about me?",
+"You may sit. Not quite so close.",
+"Do you say supper or dinner? Think carefully.",
+"Somebody called me mate. Do something about it.",
+"Ah, you. Finally, somebody worth talking to.",
+"One knocks, you know. Even here.",
+"Could they learn to bow? Just slightly."
+],
+"woman": [
+"A decent handshake, yours. Who taught you?",
+"Don't stare. Market people stare.",
+"I'd like a chair with arms. Only one.",
+"We might dine together. Away from them.",
+"Good day. Not hello. Good day.",
+"I've been ranking everybody's table manners. You're third.",
+"Ask me anything. Well. Not anything."
+]
+},
+"skill/put-to-work | The leader gives them a job, whichever it is": {
+"man": [
+"Very well. But I shan't whistle.",
+"Who refused it before you came to me?",
+"Nobody is to call me handy.",
+"How do the better sort go about this?",
+"I'll do it. Don't tell them I was willing.",
+"Couldn't we call it an appointment?",
+"I'll need a moment to lower my expectations."
+],
+"woman": [
+"Put me somewhere visitors won't look.",
+"Next time, ask me in private.",
+"Honest work, they call it. We'll see.",
+"I'll start. Kindly don't clap my shoulder.",
+"My old neighbours mustn't hear of this.",
+"Is this what you think I'm fit for?",
+"I'll do it slowly. Hurrying looks so desperate."
+]
+},
+"skill/sent-on-a-quest | Put in the squad, whatever they are good at": {
+"man": [
+"Will we be sleeping in a barn?",
+"You chose me. Naturally. Who was second?",
+"I'm not sharing a blanket with anybody.",
+"If we meet gentry, let me speak.",
+"Which road? Not past my old village, please.",
+"Warn the others. I don't sing on roads.",
+"If I die, nothing vulgar on the stone."
+],
+"woman": [
+"I'll walk in front. Away from the smell.",
+"Somebody out there might recognise me. Must I?",
+"I do want to come back. Even to this lot.",
+"Keep my seat at the table. Nobody common in it.",
+"I'm not just filling a gap, I hope?",
+"Nobody calls me love on the road. Understood?",
+"Must I sit in the back of a cart?"
+]
+},
+"skill/everyday-remark | Now and then, in the fort": {
+"man": [
+"Somebody here slurps. I'll find out who.",
+"I nearly said ta. Nobody heard.",
+"They laugh with their mouths wide open.",
+"A stroll, I think. Slowly. Like a landowner.",
+"Why must everybody here shout good morning?",
+"I rather like it here. How embarrassing.",
+"I knew a baron's cousin. Slightly. We nodded.",
+"Elbows on the table. Every single meal."
+],
+"woman": [
+"I dreamt I was pulling turnips. Dreadful.",
+"Somebody patted my back. Like a cow.",
+"I should like one letter with a wax seal.",
+"Nobody here says pardon. They say what.",
+"I could teach them to eat peas. Properly.",
+"Was I too sharp with them? Surely not.",
+"A countess once asked me the way. Me.",
+"Who taught these people to yawn?"
 ]
 }
 },

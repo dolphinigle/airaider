@@ -305,12 +305,26 @@
 "man": [
 "If I fall, don't let them take the arm.",
 "The eye's been itching since dawn. Go carefully, please.",
-"Danger ahead! Everyone, stay inside my dread aura!"
+"Danger ahead! Everyone, stay inside my dread aura!",
+"No heroic sacrifices today. I mean it. Not even me.",
+"I smell peril. I don't like it as much as I'd hoped.",
+"My arm's gone cold. One of us might get hurt.",
+"Who wants my lucky bone? This may get ugly.",
+"If I cry out my full title, come and help me.",
+"They may be lying in wait. Keep your guard up.",
+"We might bleed today. I've got a healing chant ready."
 ],
 "woman": [
 "If I shout in the ancient tongue, just run.",
 "I drew warding signs in our boots. Don't rub them off.",
-"Nobody get hurt. The beast would fret."
+"Nobody get hurt. The beast would fret.",
+"Fate's in a bad mood. Watch your heads.",
+"Swear it with me. We all come back on our feet.",
+"Somebody could be hurt. I won't let doom have any of you.",
+"It could turn grim. I used to like that word.",
+"There's danger ahead. Walk on my cursed side, it scares things.",
+"I'll skip my grand entrance today. It's too dangerous.",
+"If you're wounded, shout. I can't really sense it."
 ]
 },
 "out/Somebody will likely get hurt": {
@@ -329,12 +343,26 @@
 "man": [
 "Even the eye can't see which of us gets hurt.",
 "Strike me, fate! Spare my sworn companions!",
-"I've practised being wounded. Let it be me."
+"I've practised being wounded. Let it be me.",
+"Take me, curse. You know me already.",
+"Let the wound find me. I've got the bandage already.",
+"Is there a ritual that moves the hurt to me?",
+"Whoever's struck down, I'll bind the wound myself.",
+"I wanted a tragic tale. I never wanted one of you hurt.",
+"It's me they want. Why must one of you get hurt?",
+"Fate's picked one of us. I'd fight it if I could."
 ],
 "woman": [
 "I begged the abyss to let us all off. It won't.",
 "I don't feel like an Empress. Somebody's going to be hurt.",
-"Left arm, can't you stop this one?"
+"Left arm, can't you stop this one?",
+"Doom's really walking with us today. I wish I'd made it up.",
+"Whoever's wounded gets my grandest title. I hope I can keep it.",
+"I offered fate my patch to spare us all. No answer.",
+"Blood will be spilled. I used to say that for fun.",
+"The cards showed a wound. I shuffled again. It's still there.",
+"Can we cheat fate? I don't want any of you bleeding.",
+"I lit a candle for each of us. One went out."
 ]
 },
 "out/A hard quest | One of the hard ones on the board": {
@@ -365,24 +393,52 @@
 "man": [
 "I foresaw this job! Ask anyone, I foresaw it!",
 "Send for the Lord of Midnight, they said. Surely they did.",
-"Stand back and watch. I've truly mastered this art."
+"Stand back and watch. I've truly mastered this art.",
+"A job made for the Howling Comet! That's me.",
+"The stars drew this job around me. I can feel it.",
+"I know just what to do here. What a strange feeling.",
+"I needn't exaggerate today. I really am right for this.",
+"Fate, you remembered me! This job is perfect.",
+"My legend starts today. I'm good at this one.",
+"The arm can sleep in. I can do this one myself."
 ],
 "woman": [
 "Make way for the Raven Empress! I actually know this!",
 "Even the beast says I'm good at this.",
-"I trained for exactly this, alone, by moonlight. It was cold."
+"I trained for exactly this, alone, by moonlight. It was cold.",
+"My hour has come! I'm really good at this.",
+"Who's laughing at my strange studies now? We need them!",
+"This is my chapter. Let me go in front.",
+"My patched eye sees it clearly. This job is mine.",
+"I hope my rivals hear who got this job.",
+"No curses needed. I know how to do this.",
+"Follow the Moon's Left Hand! I'm the right one today."
 ]
 },
 "out/It worries me | They're bad against this": {
 "man": [
 "None of my nine secret techniques will work on these.",
 "So I've met my natural enemy. Every dread lord has one.",
-"Don't tell the enemy, but I'm weak against them."
+"Don't tell the enemy, but I'm weak against them.",
+"This wasn't in my prophecy. I'm wrong for this job.",
+"I'm no use against these. Arm, it's really time to wake.",
+"Fate's sent me to the wrong battle. I feel sick.",
+"My titles won't help here. Nor will my skills, I'm afraid.",
+"Can a curse wear off? I feel powerless against these.",
+"They chose this job to trap me. It's all my weak spots.",
+"What good is a hero who can't even scratch them?"
 ],
 "woman": [
 "My finest attack will only annoy them. What do I do?",
 "The evil eye looked at this job and looked away.",
-"I'm the wrong Empress for this. I'm still coming."
+"I'm the wrong Empress for this. I'm still coming.",
+"My omens are all bad. This job doesn't suit me.",
+"This one's beyond me. Let me be mysterious at the back.",
+"I've no chant for this sort of enemy. Has anyone?",
+"Even with both eyes open, I can't see how I'd help.",
+"Heroes aren't meant to worry. I think this job's wrong for me.",
+"I drew the Fool card for this job. Twice.",
+"My powers shrink just thinking of this lot. Keep me near you."
 ]
 },
 "out/The client wants my skill | An odd job, just right for them": {
@@ -437,12 +493,26 @@
 "man": [
 "I've only ever fought invisible foes, in my room.",
 "I know eleven battle poses. Does one of them hit?",
-"Arm, I never learned to fight. You'll have to."
+"Arm, I never learned to fight. You'll have to.",
+"My legend never mentions that I can't fight.",
+"Fate, you've picked a strange hero. I've never fought anyone.",
+"Somebody teach me one real blow before we get there.",
+"In the prophecy I win. It doesn't say how you fight.",
+"They'll see at once that I can't fight. Keep my titles quiet.",
+"I'm a mighty warrior in my diary. Only there.",
+"If I faint at the first blow, call it a trance."
 ],
 "woman": [
 "I've got a battle cry. I haven't got the rest.",
 "I'm scared. Empresses usually have people for this.",
-"The beast in my arm's never hit anyone. Neither have I."
+"The beast in my arm's never hit anyone. Neither have I.",
+"I've cursed plenty of people. I've never had to fight one.",
+"I talk like a warlord, but I've never fought in my life.",
+"What if they challenge me to a duel? I can't fight!",
+"Would they believe I'm too powerful to fight?",
+"I never had a wise old master. Nobody taught me fighting.",
+"In my daydreams the enemy always falls over by itself.",
+"I've claimed I slew a giant. I've never even slapped anyone."
 ]
 },
 "out/A job for my own people": {
@@ -1645,24 +1715,52 @@
 "man": [
 "The Lord of Midnight wins again. Has anyone got a biscuit?",
 "Hush. The arm slept through that. Let's not wake it.",
-"Were those the hunters sent for me? They never said."
+"Were those the hunters sent for me? They never said.",
+"Victory is ours! Should we leave a warning sign behind?",
+"Keep my titles quiet for now. There may be more of them.",
+"Is it over? I held my breath for that whole battle.",
+"We won! My heart's beating like a war drum.",
+"I'll leap in from somewhere higher next time.",
+"Did I whirl? It felt as if I whirled.",
+"Onward! My legend's only just warming up."
 ],
 "woman": [
 "If one of them got away, my hunters know I'm here.",
 "Was my victory laugh frightening enough? I've been working on it.",
-"Quick, what shall the bards call this battle?"
+"Quick, what shall the bards call this battle?",
+"I said the victory chant too early. It still worked!",
+"Run and warn your masters! We won!",
+"I feel taller after a battle. Do you?",
+"That's one battle fewer in the prophecy.",
+"I pointed at them and they fell. Did somebody help?",
+"My throat's sore from all those battle cries. We won, though!",
+"We won! That battle only needed some thunder."
 ]
 },
 "after/Nobody was hurt": {
 "man": [
 "Nobody's hurt! So the ward I drew this morning works.",
 "No scratches. The Black Flame is pleased. I am too.",
-"All of you unhurt? I was ready to awaken for you."
+"All of you unhurt? I was ready to awaken for you.",
+"Not one wound! Fate must've been looking elsewhere.",
+"Untouched, all of us! We're a company of phantoms!",
+"I didn't need my spare bandage for anyone. Good.",
+"I counted us twice. All whole. I'm so relieved.",
+"Our luck held, and so did my curse. Nobody's hurt!",
+"No heroic scars for any of us. I'm happy with that.",
+"Even my shadow's unharmed. How's yours?"
 ],
 "woman": [
 "The Ash Empress forbade any bleeding, and you all listened!",
 "No wounds, my loyal knights? Let me hug somebody.",
-"My crimson eye sees no blood on us. Lovely."
+"My crimson eye sees no blood on us. Lovely.",
+"Not a scratch! My lucky moonstone's earned a polish.",
+"Did one of you make a pact? Nobody got a scratch!",
+"Not one drop spilled. The spirits will have to go hungry.",
+"You're all whole! Stand close, I want to enjoy it.",
+"I felt a magic shield around us. Was that one of you?",
+"All of us unhurt? Quick, touch wood, the spirits are listening.",
+"I was saving my last healing potion. Nobody needs it!"
 ]
 },
 "after/Over quickly": {
@@ -1693,36 +1791,78 @@
 "man": [
 "Don't go through the black gate, {n}. Stay and talk to me.",
 "I'd wake the beast for you, {n}. I'm trying. I'm trying!",
-"I've told Death to go away, {n}. Keep breathing."
+"I've told Death to go away, {n}. Keep breathing.",
+"This isn't how your tale ends, {n}. Stay.",
+"{n}, I don't know a spell for this. I'm here.",
+"Fight it, {n}! You're the real hero, not me.",
+"Look at my good eye, {n}. Only at me.",
+"My saga's nothing without you, {n}. Breathe.",
+"Fate can't have you, {n}. I've said no.",
+"Curse me instead! {n}, can you hear me?"
 ],
 "woman": [
 "Take half of my thousand years, {n}. I mean it.",
 "{n}, my eye sees you old and grumpy. So stay.",
-"You're my sworn knight, {n}. I haven't dismissed you."
+"You're my sworn knight, {n}. I haven't dismissed you.",
+"The patch is coming off, {n}. I need both eyes for you.",
+"I can't do my grand voice, {n}. I'm frightened. Stay.",
+"Can you hear my chant, {n}? Follow it back to me.",
+"My bandage is yours, {n}. Keep still while I tie it.",
+"{n}, no hero dies in my saga. Hold on.",
+"Your star's still shining, {n}. I can see it from here.",
+"Laugh at my curse, {n}. Be cross with me. Anything!"
 ]
 },
 "after/I got hurt": {
 "man": [
 "Down there I called on the arm. It didn't answer.",
 "I have returned from the underworld. It was cold.",
-"Did I say anything grand when I fell?"
+"Did I say anything grand when I fell?",
+"I rise again! Slowly. Give me your hand.",
+"So that's a real wound. I've been acting it all wrong.",
+"I thought my saga ended there. I wasn't ready.",
+"It hurts, but my legend goes on. Wait for me.",
+"I fell like an ancient tower. Did the ground shake?",
+"There's real blood on me. I don't like it after all.",
+"Was I down for a hundred years? It felt like it."
 ],
 "woman": [
 "Is that my blood? I thought it'd be black.",
 "Check the seal for me. I daren't look.",
-"I always wanted a mysterious scar. Not like this, though."
+"I always wanted a mysterious scar. Not like this, though.",
+"Behold, I stand! Don't let go of me yet.",
+"I lay there and didn't feel chosen at all.",
+"Nobody's supposed to hit the chosen one. That really hurt.",
+"I've risen from the grave! Have you got any water?",
+"I've practised swooning. It never hurt like that.",
+"Did you think you'd lost your prophet? I thought so too.",
+"Fate knocked me down and I got up. I'm rather proud."
 ]
 },
 "after/It was very close | Nearly fell": {
 "man": [
 "The arm nearly woke just then. Or I nearly fainted.",
 "I saw the black gate. I didn't like it.",
-"I'm immortal, I think. I don't want to check."
+"I'm immortal, I think. I don't want to check.",
+"Fate had me by the collar. Then it let go.",
+"I nearly fell there. My saga's only half written!",
+"I almost fell, and I hadn't planned any last words.",
+"I nearly went down. There wasn't even any thunder.",
+"Somebody pinch me. I might be a ghost already.",
+"That was nearly my doom. I'd like it much later.",
+"They almost finished me. Leave that out of the legend."
 ],
 "woman": [
 "They almost had me. Me, the Deathless Witch! I'm trembling.",
 "My crimson eye never saw that coming. It's supposed to.",
-"I forgot every one of my titles just then."
+"I forgot every one of my titles just then.",
+"My doom brushed right past me. I felt the draught.",
+"Stand near me for a bit. I almost joined the spirits.",
+"So close! My heart's trying to flee without me.",
+"The reaper missed me! Did you see? By a hair!",
+"How many lives have I got left? I nearly used one.",
+"They almost got me! Is my soul still in there? Check.",
+"For a moment I saw my own ghost. It waved."
 ]
 },
 "after/Barely standing | On their last strength": {
@@ -1741,24 +1881,52 @@
 "man": [
 "I beat their chief! My brother has to believe me now.",
 "I felled the great enemy! I'd only practised on fence posts.",
-"Their master is beaten! Tremble! Then we can go home."
+"Their master is beaten! Tremble! Then we can go home.",
+"Their overlord fell to me! Somebody must've seen it!",
+"I struck down their chief! Me! And I wasn't dreaming!",
+"Their leader fell by my hand. I feel strangely quiet.",
+"Find me a high rock! I've beaten their leader!",
+"So ends their reign! I did that. I really did that.",
+"Their chief is down! From now on I'm the Doom of Warlords!",
+"Their leader looked me in the patch and lost!"
 ],
 "woman": [
 "Their master met my crimson eye and fell. Job's done!",
 "Kneel, their chief is beaten! Oh, my hands won't stop shaking.",
-"Their leader has fallen, and my seal never slipped!"
+"Their leader has fallen, and my seal never slipped!",
+"I finished their leader. So I'm not all talk.",
+"I landed the last blow on their chief! Bow, mortals!",
+"Somebody paint that blow! Their leader fell like a tree!",
+"They laughed at my curse back home. I just felled a chief!",
+"I toppled a warlord! Somebody hold me, I'm floating.",
+"So that's what my destiny was for. Their chief is down.",
+"At nine I vowed to topple a tyrant. I've just done it!"
 ]
 },
 "after/Torv did most of it": {
 "man": [
 "{n}, are you hiding an ancient beast too? You can say.",
 "Rest, {n}. The Black Flame will carry your things.",
-"I name you Star of Ruin, {n}. You did the most."
+"I name you Star of Ruin, {n}. You did the most.",
+"{n}, the battlefield bowed to you. So do I.",
+"I'll be your herald, {n}. You've earned one after that fight.",
+"Nearly all of them fell to {n}. What's left for a hero?",
+"Sit, {n}. You fought for us all. I'll watch for my hunters.",
+"Is there a storm in you, {n}? You hardly stopped.",
+"Share my victory pose, {n}. Most of this win is yours.",
+"{n} fought like a whole army. I was the banner."
 ],
 "woman": [
 "{n} fought the way I do in my daydreams.",
 "They'll start hunting you instead, {n}. I'll teach you to hide.",
-"My crimson eye watched you do it all, {n}. I'm jealous."
+"My crimson eye watched you do it all, {n}. I'm jealous.",
+"{n}, you've beaten most of my foes. Leave me my nemesis.",
+"Were you raised by wolves, {n}? You fought nearly all of them!",
+"I bring tribute, {n}! Half my bread, for all that fighting.",
+"{n}, you won us that fight. My arm's ashamed of itself.",
+"{n} is the hero of this tale. They did the most.",
+"Aren't you tired, {n}? Even demons rest between fights.",
+"Which moon were you born under, {n}? You beat nearly everyone."
 ]
 },
 "after/Torv felled one after another": {
@@ -1813,12 +1981,26 @@
 "man": [
 "That was my Final Strike. I haven't got another one.",
 "You stood up to Heaven's End? What are you made of?",
-"It was perfect! Doom must be running late."
+"It was perfect! Doom must be running late.",
+"The perfect blow, and they just stood there! Why?",
+"I even shouted the technique's title! They should've dropped.",
+"Destiny guided that hit. So why didn't they fall?",
+"They shrugged off my masterpiece. I could cry.",
+"Did you all see that hit? They should've burst into flames!",
+"I'd dreamt of landing that one. They didn't fall!",
+"A flawless strike! Must I really do it twice?"
 ],
 "woman": [
 "That was flawless! Why won't you fall for the Ash Empress?",
 "My finest strike, and you're standing? Are you the chosen one?",
-"I hit you perfectly! Did the curse not take?"
+"I hit you perfectly! Did the curse not take?",
+"I struck perfectly, and the heavens did nothing.",
+"Fall down! That was my ultimate technique!",
+"After a hit like that, you gasp and topple! Everyone knows that!",
+"Were they wearing a charm? My strike was perfect.",
+"The stars lined up for that hit. My foe didn't notice.",
+"Perfect aim, perfect pose! And my foe just carried on.",
+"That hit was perfect! Does it only work at full moon?"
 ]
 },
 "after/Worn down at last | Poison, fire or bleeding did it": {
@@ -1909,24 +2091,52 @@
 "man": [
 "Run! I'll unleash the arm another day!",
 "It's me they want! Run, and don't stop for anything!",
-"The Dread Lord does not flee! He's... just go, go!"
+"The Dread Lord does not flee! He's... just go, go!",
+"Flee! Legends can run too!",
+"Into the shadows! Any shadows! Go!",
+"The prophecy says run! Trust me, run!",
+"This isn't our last stand! I refuse! Run!",
+"Vanish! All of you, vanish! Faster!",
+"We'll be avenged! By us! Later! Run!",
+"Drop the relics! Drop everything! Run!"
 ],
 "woman": [
 "Retreat, my knights! Your Empress commands it! Go!",
 "Don't look back! They can smell a sealed arm!",
-"Deathless or not, I'm frightened! Run!"
+"Deathless or not, I'm frightened! Run!",
+"Fall back! My curses aren't working!",
+"Nobody dies in my saga! Run!",
+"No time for a mysterious exit! Run!",
+"Fate says no! Run, run!",
+"Grab my good hand! Don't let go! Run!",
+"Awaken, legs! Forget the arm! Go!",
+"Keep up, sworn companions! I won't lose you! Run!"
 ]
 },
 "home/A good quest": {
 "man": [
 "Victory, and the arm never even woke. Good.",
 "Did they who hunt me see us win? I hope so.",
-"We won unhurt! I'm doing my victory laugh. Mwahaha!"
+"We won unhurt! I'm doing my victory laugh. Mwahaha!",
+"It went just as I foretold. Nobody's badly hurt!",
+"We won! Send for the bards. I'm ready.",
+"We won, and my curse didn't touch any of you.",
+"Fate smiled at us today! I think it likes us.",
+"Triumph! I want to relive it all over supper.",
+"This victory needs a chronicle! I'll start one tonight.",
+"We won without one tragic wound. I don't mind at all."
 ],
 "woman": [
 "The stars warned of doom. I'm so glad they were wrong.",
 "All in one piece! My evil eye kept watch.",
-"Can destiny do that again tomorrow?"
+"Can destiny do that again tomorrow?",
+"Doom came for us and we beat it! We're all fine!",
+"Make way for the victors! Is there anything to eat?",
+"They'll think twice about hunting me now. We won!",
+"I had a tragic farewell ready. I'm glad I didn't need it.",
+"My rituals worked! We won, and we're all safe.",
+"Victory! Hug me, but mind the cursed arm.",
+"Did I look legendary when we won? Be truthful."
 ]
 },
 "home/We won, but it cost us": {
@@ -1945,12 +2155,26 @@
 "man": [
 "You could have woken, arm. We lost!",
 "We lost. I'll train at midnight. Is anyone else coming?",
-"Fate, you cheat! We nearly had that job!"
+"Fate, you cheat! We nearly had that job!",
+"This is the sad chapter. We lost.",
+"Was it my curse? Did I make us lose?",
+"We failed. Leave me to brood. Come by later, though.",
+"We'll have our revenge for this! I'm so tired.",
+"Heroes always lose once. That was our once.",
+"Don't use my titles tonight. We lost.",
+"We were beaten. My great destiny feels a long way off."
 ],
 "woman": [
 "They who hunt me will hear we lost. How mortifying.",
 "Defeat? The Empress of Ruin is so cross!",
-"We lost. I'll be in my lair."
+"We lost. I'll be in my lair.",
+"I told them to tremble. They didn't, and we lost.",
+"I lay a curse on that whole job! It beat us.",
+"We lost. Was it my patch? Did I miss something?",
+"I can't be mysterious today. I'm just sad we lost.",
+"We failed. I'll light a candle for our pride.",
+"We lost. By the next moon we'll be ready for them.",
+"They beat us fairly. I can't even blame unseen forces."
 ]
 },
 "home/We turned back in time": {
@@ -2029,60 +2253,130 @@
 "man": [
 "I was guarding the rear, {n}. You did the fighting.",
 "Most of our foes fell to {n}. I kept count.",
-"My power slept all through it. {n} did the fighting."
+"My power slept all through it. {n} did the fighting.",
+"I narrated while {n} fought. It was quite a tale.",
+"Be my rival, {n}! You fought enough for two.",
+"They should be hunting {n}, not me. What a fighter!",
+"{n} did most of the fighting. I'm envious, I admit it.",
+"How do you fight for so long, {n}? Is it a pact?",
+"{n} won most of that battle. It's going in my saga.",
+"Did time slow down for you, {n}? You fought almost all of them."
 ],
 "woman": [
 "{n}, you fought like ten spirits. Have my pudding.",
 "Rest, {n}, Storm of the Battlefield. I'll carry your things.",
-"I looked up from my incantation, and {n} had beaten most of them."
+"I looked up from my incantation, and {n} had beaten most of them.",
+"You did the fighting, {n}. I was your loyal sidekick today.",
+"{n}, take my throne tonight. You fought for all of us.",
+"{n} fought, I loomed. We're a good pair.",
+"Will you train me, {n}? You did almost all the fighting.",
+"I had a grand duel planned. {n} got to them first.",
+"Our foes will have nightmares about {n} now, not me.",
+"Let me weave you a victor's crown, {n}. You did most of it."
 ]
 },
 "home/Torv took the blows for us": {
 "man": [
 "They were my enemies, {n}. You stood in front anyway.",
 "You shielded us, {n}. I'll guard your door tonight.",
-"{n}, you shielded us without one spell. I was frightened for you."
+"{n}, you shielded us without one spell. I was frightened for you.",
+"{n} can have my spare bandages. They shielded us.",
+"Lean on my good arm, {n}. You took enough for us.",
+"Is there a giant in you, {n}? You shielded us all.",
+"I'd rehearsed shielding everyone, {n}. You just went and did it.",
+"Supper comes to you, {n}. A living fortress doesn't queue.",
+"Have my lucky bone, {n}. You shielded us, so you've earned it.",
+"I shouted a protection spell at {n}. They still took our blows."
 ],
 "woman": [
 "The Empress of Ruin owes you, {n}. You took our blows.",
 "I'll draw a warding circle for {n}. They shielded us all.",
-"You took all those hits, {n}. Are you made of starstone?"
+"You took all those hits, {n}. Are you made of starstone?",
+"{n}, you stood before us like a castle gate. Rest now.",
+"I call myself unbreakable, {n}. You're the one who stood there.",
+"My curse should've taken those blows, {n}. Not you.",
+"{n} shielded me, and I forgot all my grand words.",
+"Why did you shield us, {n}? I'm meant to be the doomed one.",
+"I owe you a life debt, {n}. A real one.",
+"Doom was coming for us, and {n} stood in the way."
 ]
 },
 "home/What a moment Torv had": {
 "man": [
 "What was that technique, {n}? Does it have a name?",
 "I've practised for years to look like that, {n}.",
-"For a moment {n} wasn't mortal. I got goosebumps."
+"For a moment {n} wasn't mortal. I got goosebumps.",
+"My patch nearly fell off, {n}! How did you do that?",
+"The prophecy was about {n} all along. I saw it today.",
+"{n}, there should've been thunder when you did that.",
+"I've made up moments like that, {n}. I'd never seen one.",
+"Did you feel destiny just then, {n}? I did, just watching.",
+"Teach me what you did, {n}. I'll swear any oath you like.",
+"I forgot my own legend for a moment. {n} was incredible."
 ],
 "woman": [
 "{n}, my evil eye went wide! So did the ordinary one.",
 "How long have you hidden that gift, {n}? I'm so jealous.",
-"That goes in my black book, {n}. You were glorious."
+"That goes in my black book, {n}. You were glorious.",
+"Are they hunting you as well, {n}? After that, they will be.",
+"What did you trade the spirits for that, {n}? It was amazing.",
+"{n} did what I only do in front of the mirror.",
+"I'm acting that out tonight, {n}. I'll be you.",
+"Bow to {n}! Did you all see what they did?",
+"Time stopped for {n}. I swear I felt it.",
+"Is that what an awakening looks like, {n}? It was beautiful."
 ]
 },
 "home/I'm hurt": {
 "man": [
 "Healer! It's real blood this time. Please hurry.",
 "Mortal flesh, you've failed me. Where's the healer?",
-"It truly hurts. I'm not acting. Fetch the healer."
+"It truly hurts. I'm not acting. Fetch the healer.",
+"Healer! My curse is nothing next to this wound.",
+"Mend me, healer, but leave the seal alone.",
+"Will I live, healer? My prophecy isn't finished.",
+"I came home bleeding, like in the sagas. It's awful. Healer!",
+"Healer, have you got a potion for this? It needn't glow.",
+"Send for the healer. Then sit with me, faithful friend.",
+"I bandaged it myself, healer. I only know how for show."
 ],
 "woman": [
 "I always thought a wound would feel grander. Fetch the healer.",
 "Will it scar, healer? A small, mysterious one would be nice.",
-"Get me to the healer. I can't be fearless much longer."
+"Get me to the healer. I can't be fearless much longer.",
+"Be gentle, healer. I'm much less immortal than I say.",
+"Don't let my hunters hear I'm wounded. Just bring the healer.",
+"Even my shadow aches. I need the healer.",
+"I need stitches, healer. Will you hold the cursed hand?",
+"Healer! I know I'm always groaning, but I'm really hurt!",
+"I promised the moon I'd be brave. Healer, be quick!",
+"Healer, may I scream in the ancient tongue while you work?"
 ]
 },
 "home/Torv is hurt": {
 "man": [
 "Hold on, {n}. I forbid you to enter the abyss.",
 "I'd give {n} healing light, if I had any. Healer!",
-"Does it hurt, {n}? I'll tell you about my nemesis."
+"Does it hurt, {n}? I'll tell you about my nemesis.",
+"Healer! A hero's wounded! It's {n}!",
+"{n} is hurt. Make way for us, or face my wrath!",
+"I've guarded {n} all the way home. Healer, it's your turn.",
+"The healer's stronger than any curse, {n}. You'll see.",
+"Your tale isn't done, {n}. Healer, over here!",
+"I'll scare off the bad dreams, {n}. Let the healer work.",
+"Did my bad luck hurt {n}? Healer, hurry!"
 ],
 "woman": [
 "Healer! My evil eye doesn't like the look of {n}.",
 "I'll walk you to the healer, {n}. Destiny can wait.",
-"Spirits, stay away from {n}! Healer, come here!"
+"Spirits, stay away from {n}! Healer, come here!",
+"Healer, save {n}! I'll swear you any oath you want.",
+"I'll put my lucky charm by {n}'s bed. Where's the healer?",
+"Don't be fearless for me, {n}. I never am. Healer!",
+"I'll stand guard at your sickbed, {n}. No reaper gets past me.",
+"Which herbs does {n} need, healer? I'll pick them by moonlight.",
+"While the healer stitches you, {n}, I'll read you my saga.",
+"Healer, {n} is bleeding! Do you need unicorn hair? I'll find some."
 ]
 },
 "home/I nearly died": {
@@ -2113,12 +2407,26 @@
 "man": [
 "All of it! The client must have sensed my aura.",
 "The pact was honoured. Every coin is there.",
-"Is that all our pay? Hide it. They have spies."
+"Is that all our pay? Hide it. They have spies.",
+"Full pay for the Lord of Comets! And for all of you.",
+"The whole sum! My altar's getting new candles.",
+"All of it? No trick, no trap? Are we sure?",
+"Our full pay! Now I can afford a proper spell book.",
+"A dragon would envy this heap! It's our full pay!",
+"The whole fee! How much does a statue of me cost?",
+"All our pay! I'll have my prophecy bound in real leather."
 ],
 "woman": [
 "Full pay! The Empress of Ruin shall have honey cakes.",
 "All our pay! Let me hold the treasure, just for a bit.",
-"Full pay! I'm getting proper bandages for the arm. The soft ones."
+"Full pay! I'm getting proper bandages for the arm. The soft ones.",
+"Tribute, and the full amount! I feel like royalty.",
+"All our pay! I'm getting a crystal ball at last.",
+"It's all here. Is it cursed gold? Somebody sniff it.",
+"Full pay! Let's bury some and draw a map.",
+"They gave us all of it. I bowed far too low.",
+"Full pay! Now I can hire a bard to follow me about.",
+"Our whole fee! I saw it in the tea leaves this morning."
 ]
 },
 "home/Part of the pay": {
@@ -3827,6 +4135,88 @@
 "Strange roofs make the beast restless. I sing to it.",
 "Do they still speak of me there? The stranger with the patch?",
 "Lend me out at new moon. I'm safer then."
+]
+},
+"skill/own-page | On their own page, whatever they are good at": {
+"man": [
+"You came alone? Good. Then they can't have followed you.",
+"Do I look doomed today? Be honest.",
+"My arm twitched this morning! I think it's nearly time.",
+"Ah, my fated ally. Did you sleep well?",
+"I need a longer title. Have you got any ideas?",
+"If the arm ever takes me over, you must stop me. Promise?",
+"People here listen to my prophecies. I'd like to stay."
+],
+"woman": [
+"I sensed you coming. Well, I hoped.",
+"Would you like a grand title? I've thought of three for you.",
+"What if it never wakes? The arm, I mean.",
+"You've never once laughed at my curse. I noticed that.",
+"Stand on my right. The left side is cursed.",
+"Somebody here has a real scar. I'm sick with envy.",
+"Fate and I have quarrelled. May I sit with you tonight?"
+]
+},
+"skill/put-to-work | The leader gives them a job, whichever it is": {
+"man": [
+"So that's what the prophecy meant! I'll start at once.",
+"The arm objects. I don't. Show me where.",
+"Will it need both hands? One of them is sealed.",
+"Very well. But they mustn't find out I'm doing this.",
+"My destiny can wait until supper.",
+"Watch me, fate! I'm going to do this one properly.",
+"A trial! I knew you'd set me one."
+],
+"woman": [
+"Hear that, sealed arm? We're needed.",
+"Has a chosen one ever done this before?",
+"I'd hoped for a throne, but I'll gladly do this.",
+"Consider it doomed! Done, I mean. Consider it done.",
+"If my eye starts burning, somebody else must finish it.",
+"At home they called me a dreamer. I'll show them work.",
+"I swear on my curse, you'll be pleased with it."
+]
+},
+"skill/sent-on-a-quest | Put in the squad, whatever they are good at": {
+"man": [
+"So it begins. Have I got time to eat?",
+"They'll be looking for me out there. Stay close, all of you.",
+"If the seal breaks out there, run. Don't wait for me.",
+"I'll need a spare bandage. Two, if it's far.",
+"Is the world outside ready for me? I'm not sure I am.",
+"My eye foresaw this! It didn't say where we're going.",
+"Let me say a grim farewell to my bed first."
+],
+"woman": [
+"The Crimson Comet rides out! Or are we walking?",
+"Will there be ruins? I've always wanted to stand in some.",
+"I've practised my entrance for this. May I go in first?",
+"My curse is coming too. I can't leave it here.",
+"If I don't return, say I vanished into the mist.",
+"I was afraid you'd only pick the normal ones.",
+"They'll never expect me to leave by the front gate."
+]
+},
+"skill/everyday-remark | Now and then, in the fort": {
+"man": [
+"Nobody's hunted me for days. Have they forgotten me?",
+"My arm's tingling. This could be it!",
+"I wish I had a nemesis. We'd write to each other.",
+"A crow followed me once. It was the best week of my life.",
+"I need somewhere high up to brood.",
+"When my power wakes, I'll still do my share here.",
+"Does anybody else hear whispering? Only me, then. Good.",
+"It itches under the seal. I mustn't. I mustn't."
+],
+"woman": [
+"Who moved my ritual candle? I need it for reading.",
+"I walked into the door again. Curse this patch.",
+"Tonight I'll draw a summoning circle. Only a small one.",
+"I'd love somebody to gasp when I come in.",
+"Sleep, my arm. Not here. Not among friends.",
+"Are curses catching? I've grown fond of everyone here.",
+"They'll sing about me one day. I hope it's a slow one.",
+"I used to duel my shadow behind our barn. I miss that."
 ]
 }
 },

@@ -1,0 +1,105 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>The curio check, moving</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@500;800&family=Grenze:wght@700&display=swap">
+<style>*{box-sizing:border-box}body{margin:0;background:#14181a;color:#eef0e6;font:700 16px 'Alegreya Sans',system-ui,sans-serif}canvas{display:block;width:100%;height:auto;max-height:calc(100vh - 66px);object-fit:contain;cursor:pointer}div{display:flex;flex-wrap:wrap;gap:8px;padding:10px 16px}button{font:inherit;min-height:44px;padding:8px 18px;border:1px solid #3d4a47;border-radius:6px;background:#222b2b;color:#eef0e6;cursor:pointer}#pass,#fail{background:#f0b73a;color:#1d1505;border-color:#f0b73a}button:focus-visible{outline:3px solid #fff;outline-offset:2px}</style></head><body>
+<canvas id="c" width="1672" height="941" role="img" aria-label="A mercenary forces a cabinet open while a burning bar shows the roll"></canvas>
+<div><button id="pass">Play: passes</button><button id="fail">Play: fails</button><button id="slow">Slowly</button></div>
+<script>{
+const W=1672,H=941,PI=Math.PI,cl=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),inn=(t,a,d)=>cl((t-a)/d),out=v=>1-(1-cl(v))**3,fast=v=>cl(v)**2.6,back=v=>{v=cl(v)-1;return 1+2.7*v**3+1.7*v**2},mix=(a,b,v)=>a+(b-a)*v;
+const g=document.getElementById('c').getContext('2d'),I={};let seed=1;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647,R=(a,b)=>a+(b-a)*rnd();
+// ---- when what happens (seconds) and where (points of the stage)
+const BAND=.28,HITS=[1.0,1.42,1.95],END=5.2,STILL=2.7,AT=[1262,485],BAR={x:606,y:238,w:560,h:46},LINE=.32,CHANCE=68;
+let passes=true;const P=()=>passes?[0,.17,.29,.74]:[0,.14,.24,.3];
+// How far the spark is: each blow drives it on, it brakes, and creeps until the next one.
+const front=t=>{const p=P();let v=0;for(let i=0;i<3;i++){const a=HITS[i],q=out((t-a)/(i==2?.5:.3));if(t>a)v=mix(p[i],p[i+1],q)}return v+(t>HITS[0]&&t<HITS[2]?.006*Math.sin(t*50):0)};
+const bx=v=>BAR.x+BAR.w*v;
+// ---- bits: each has a birth, a place, a speed, a weight, a life; what is seen at t is worked out from t alone
+let bits=[];const bit=(at,x,y,vx,vy,o)=>bits.push({at,x,y,vx,vy,w:0,life:.6,s:3,c:'spark',d:1.5,...o});
+const build=()=>{bits=[];seed=7;const last=HITS[2];
+ // the blade is sharpened: two strokes, sparks off its edge
+ for(const a of [.1,.42])for(let i=0;i<26;i++){const k=rnd();bit(a+k*.2,mix(1010,965,k),mix(395,310,k),R(60,420),R(-320,60),{w:900,life:R(.2,.5),s:R(1.5,3.4)})}
+ // each blow: sparks, splinters, dust; the last one most
+ HITS.forEach((a,i)=>{const much=i==2?(passes?1.9:.8):.8+i*.25;
+  for(let n=0;n<46*much;n++){const d=PI+R(-1.25,1.25),v=R(200,1050)*(.8+.2*much);bit(a,...AT,Math.cos(d)*v,Math.sin(d)*v-180,{w:1300,life:R(.25,.85),s:R(1.6,4.6)})}
+  for(let n=0;n<13*much;n++){const d=PI+R(-1.2,1.1),v=R(160,620);bit(a,AT[0]+R(-8,8),AT[1]+R(-26,26),Math.cos(d)*v,Math.sin(d)*v-240,{w:1500,life:R(.6,1.1),s:R(7,17),c:'chip',turn:R(-14,14),d:.6})}
+  for(let n=0;n<9;n++)bit(a,AT[0]+R(-20,20),AT[1]+R(-20,40),R(-120,60),R(-90,-10),{life:R(.5,1),s:R(26,54),c:'dust',d:2})
+  // the bar answers: a spray from the spark
+  for(let n=0;n<26*much;n++)bit(a+.02+rnd()*.1,-1,BAR.y+R(0,BAR.h),R(-520,160),R(-420,160),{w:700,life:R(.25,.6),s:R(1.5,3.6),on:1})});
+ // the spark throws embers as long as it runs, the fire behind it burns
+ const stop=passes?4.2:last+.1;
+ for(let t=HITS[0];t<last+.6;t+=.007)if(t<stop)bit(t,-1,BAR.y+BAR.h/2+R(-16,16),R(-260,-20),R(-190,40),{w:260,life:R(.25,.7),s:R(1.3,3.2),on:1});
+ for(let t=HITS[0];t<stop;t+=.0042){const f=front(t),from=passes||f>LINE?0:0,x=R(from,f);const hot=x>LINE;if(!hot&&rnd()<.72)continue;bit(t,bx(x),BAR.y+R(6,hot?20:30),R(-26,26),hot?R(-150,-50):R(-50,-15),{life:hot?R(.3,.62):R(.3,.5),s:hot?R(15,31):R(5,10),c:'flame',d:0})}
+ for(let t=HITS[2];t<stop;t+=.03)if(passes)bit(t,bx(R(LINE,.74)),BAR.y,R(-40,60),R(-170,-70),{w:-60,life:R(.7,1.4),s:R(1.3,2.8),d:.4,sway:R(8,22)});
+ if(passes){ // light and gold out of the open cabinet
+  for(let n=0;n<90;n++){const d=R(-PI,PI),v=R(200,900);bit(last+.05,1300,455,Math.cos(d)*v,Math.sin(d)*v*.8-120,{w:500,life:R(.5,1.3),s:R(1.8,4.6)})}
+  for(let n=0;n<7;n++)bit(last+.03,1290+R(-60,60),460+R(-90,90),R(-900,100),R(-620,-120),{w:1500,life:1.2,s:R(28,54),c:'chip',turn:R(-11,11),d:.5});
+  for(let t=last+.2;t<4.4;t+=.03)bit(t,R(1120,1480),R(360,700),R(-16,16),R(-60,-18),{life:R(.9,1.7),s:R(1.3,2.9),d:0,sway:R(6,16)})}
+ else for(let n=0;n<46;n++)bit(last+.1+rnd()*.5,bx(R(0,.3)),BAR.y+12,R(-16,16),R(-90,-36),{life:R(.7,1.5),s:R(14,34),c:'smoke',d:.3})};
+const blob=(c0,c1)=>{const k=document.createElement('canvas');k.width=k.height=64;const q=k.getContext('2d'),r=q.createRadialGradient(32,32,0,32,32,32);r.addColorStop(0,c0);r.addColorStop(.35,c1);r.addColorStop(1,'rgba(0,0,0,0)');q.fillStyle=r;q.fillRect(0,0,64,64);return k};
+const B={hot:blob('rgba(255,250,214,1)','rgba(255,196,74,.75)'),mid:blob('rgba(255,178,56,.95)','rgba(244,98,22,.6)'),low:blob('rgba(226,64,18,.8)','rgba(128,22,10,.42)'),white:blob('rgba(255,255,255,1)','rgba(255,226,150,.8)'),dust:blob('rgba(150,120,90,.5)','rgba(110,86,66,.26)'),smoke:blob('rgba(96,98,104,.5)','rgba(70,72,80,.28)')};
+const ball=(b,x,y,r,a=1)=>{if(a<=0||r<=0)return;g.globalAlpha=cl(a);g.drawImage(B[b],x-r,y-r,r*2,r*2)};
+const drawBits=(t,where)=>{for(const b of bits){const a=t-b.at;if(a<0||a>b.life)continue;const isBar=b.y<330;if((where=='bar')!==isBar)continue;const q=a/b.life,k=b.d?(1-Math.exp(-b.d*a))/b.d:a,x0=b.on?bx(front(b.at)):b.x,x=x0+b.vx*k+(b.sway?Math.sin(a*5+b.at*40)*b.sway:0),y=b.y+b.vy*k+b.w*a*a/2;
+ if(b.c=='spark'){g.globalCompositeOperation='lighter';const vx=b.vx*Math.exp(-b.d*a),vy=b.vy*Math.exp(-b.d*a)+b.w*a,l=.022;g.globalAlpha=cl((1-q)*2.2);g.strokeStyle=q<.35?'#fff6cf':q<.7?'#ffc24a':'#f2701f';g.lineWidth=b.s*(1-.5*q);g.lineCap='round';g.beginPath();g.moveTo(x-vx*l,y-vy*l);g.lineTo(x,y);g.stroke();ball('mid',x,y,b.s*3.4,(1-q)*.45)}
+ else if(b.c=='flame'){g.globalCompositeOperation='lighter';const r=b.s*(1-q*.75);ball(q<.28?'mid':'low',x+Math.sin(a*9+b.at*60)*5*q,y,r,(1-q)*.3)}
+ else if(b.c=='chip'){g.globalCompositeOperation='source-over';g.globalAlpha=cl((1-q)*4);g.save();g.translate(x,y);g.rotate(b.turn*a);const p=I['bit-'+(b.s>27?5+Math.floor(b.turn*7+99)%4:1+Math.floor(b.turn*7+99)%4)],z=b.s*(b.s>27?3.4:3)/Math.max(p.width,p.height);g.drawImage(p,-p.width*z/2,-p.height*z/2,p.width*z,p.height*z);g.restore()}
+ else{g.globalCompositeOperation='source-over';ball(b.c,x,y,b.s*(.6+q),(1-q)*.8)}}g.globalCompositeOperation='source-over';g.globalAlpha=1};
+const word=(s,x,y,px,fill,{font='Alegreya Sans',w=800,align='left',rim='#150c0a',r=5}={})=>{g.font=`${w} ${px}px "${font}",sans-serif`;g.textAlign=align;g.textBaseline='middle';g.lineJoin='round';g.lineWidth=r;g.strokeStyle=rim;g.strokeText(s,x,y);g.fillStyle=fill;g.fillText(s,x,y)};
+const three=(n,x,y,w,h,end)=>{const p=I[n],z=h/p.height,e=end*z;g.drawImage(p,0,0,end,p.height,x,y,e,h);g.drawImage(p,end,0,p.width-2*end,p.height,x+e,y,w-2*e,h);g.drawImage(p,p.width-end,0,end,p.height,x+w-e,y,e,h)};
+// Living fire from x0 to x1: every tongue changes its drawing ten times a second, each at its own moment, and breathes.
+const fire=(t,x0,x1,y,high,a,shift)=>{const n=Math.ceil((x1-x0)/26);if(x1-x0<6)return;g.globalCompositeOperation='lighter';for(let i=0;i<n;i++){const x=x0+(i+.5)*(x1-x0)/n,e=Math.min(1,(x-x0+18)/60),tip=.72+.5*cl((x-x0)/(x1-x0))**2,k=1+(Math.floor(t*10+i*3.7+shift)*5+i*3)%8,p=I['flames-'+k],h=high*e*tip*(.78+.3*Math.sin(t*11+i*2.4+shift)),w=Math.min(66,h*p.width/p.height*1.15);g.globalAlpha=a;g.save();g.translate(x,y);g.scale((i+k)%2?1:-1,1);g.transform(1,0,.12*Math.sin(t*7+i),1,0,0);g.drawImage(p,-w/2,-h,w,h);g.restore()}g.globalAlpha=1;g.globalCompositeOperation='source-over'};
+const burst=(k,x,y,wide,turn,a)=>{const p=I['burst-'+k];if(a<=0)return;g.globalCompositeOperation='lighter';g.globalAlpha=cl(a);g.save();g.translate(x,y);g.rotate(turn);g.drawImage(p,-wide*.58,-wide*p.height/p.width*.55,wide,wide*p.height/p.width);g.restore();g.globalAlpha=1;g.globalCompositeOperation='source-over'};
+// ---- the band
+const band=t=>{const q=inn(t,BAND,.2);if(q<=0)return;const last=HITS[2],drop=(1-fast(q))*-260,gone=fast(inn(t,4.15,.25)),land=t>BAND+.2?Math.exp(-(t-BAND-.2)*14)*Math.sin((t-BAND-.2)*60)*9:0;let jolt=0;for(const h of HITS)if(t>h)jolt+=Math.exp(-(t-h)*15)*Math.sin((t-h)*75)*(h==last?13:7);
+ g.save();g.translate(0,drop+land+jolt-gone*300);g.globalAlpha=1;three('band',236,168,1214,160,244);
+ const won=t>last+.12&&passes,lost=t>last+.12&&!passes;
+ g.save();g.beginPath();g.arc(322,248,56,0,7);g.clip();g.drawImage(I.work,868,345,170,170,262,188,120,120);g.restore();g.drawImage(I.ring,258,184,128,128);
+ word('Survival',402,222,34,'#f7ecd2');word('9',402,268,32,'#a5e05a');word('against',428,269,25,'#d9c9ae',{w:500,r:4});word('7',508,268,32,'#f7ecd2');
+ // the bar: cold iron, molten behind the spark
+ three('iron',BAR.x-16,BAR.y-12,BAR.w+32,BAR.h+24,78);
+ const f=front(t),hot=t>HITS[0];
+ if(hot){g.save();g.beginPath();g.roundRect(BAR.x,BAR.y,BAR.w,BAR.h,15);g.clip();
+  const cold=Math.min(f,LINE);let m=g.createLinearGradient(0,BAR.y,0,BAR.y+BAR.h);m.addColorStop(0,'#8a7f78');m.addColorStop(.5,'#5a504c');m.addColorStop(1,'#2b2422');g.fillStyle=m;g.fillRect(BAR.x,BAR.y,BAR.w*cold,BAR.h);
+  // iron glows red just behind the spark
+  const glow=g.createLinearGradient(bx(f)-130,0,bx(f),0);glow.addColorStop(0,'rgba(255,90,20,0)');glow.addColorStop(1,lost?`rgba(255,110,30,${.7*Math.exp(-(t-last)*3)})`:'rgba(255,140,40,.95)');g.fillStyle=glow;if(f<=LINE||1)g.fillRect(BAR.x,BAR.y,BAR.w*cold,BAR.h);
+  if(f>LINE){m=g.createLinearGradient(0,BAR.y,0,BAR.y+BAR.h);m.addColorStop(0,'#ffd65c');m.addColorStop(.45,'#ff9420');m.addColorStop(1,'#a82408');g.fillStyle=m;g.fillRect(bx(LINE),BAR.y,BAR.w*(f-LINE),BAR.h);g.globalCompositeOperation='lighter';for(let i=0;i<15;i++){const x=bx(LINE)+((i*97+t*(120+i*23))%Math.max(1,BAR.w*(f-LINE)));ball(i%3?'mid':'hot',x,BAR.y+BAR.h*(.3+.5*Math.abs(Math.sin(i*2.1+t*4))),18+i%4*6,.5)}g.globalCompositeOperation='source-over'}
+  g.restore()}
+ if(lost){const k=out(inn(t,last+.12,.12));g.strokeStyle='#0e0807';g.lineWidth=5;g.globalAlpha=k;for(const s of [[.3,0,.27,.5,.31,1],[.29,.5,.2,.35,.14,.7],[.3,.55,.38,.4,.45,.8]]){g.beginPath();g.moveTo(bx(s[0]),BAR.y+BAR.h*s[1]);g.lineTo(bx(s[2]),BAR.y+BAR.h*s[3]);g.lineTo(bx(s[4]),BAR.y+BAR.h*s[5]);g.stroke()}g.globalAlpha=1}
+ if(hot&&f>LINE&&!lost){const blow=HITS.reduce((v,h)=>v+(t>h?Math.exp(-(t-h)*5):0),0);fire(t,bx(LINE),bx(f),BAR.y+12,66+46*blow,.85,0);fire(t,bx(LINE),bx(f),BAR.y+BAR.h-2,58+20*blow,.8,5)}
+ if(hot&&f<=LINE&&!lost)fire(t,bx(Math.max(0,f-.1)),bx(f),BAR.y+BAR.h*.7,46,.7,2);
+ // the line to beat
+ const near=t>HITS[1]&&t<last?.5+.5*Math.sin(t*26):won?1:.2;g.globalCompositeOperation='lighter';ball('mid',bx(LINE),BAR.y+BAR.h/2,62,near*.7);g.globalCompositeOperation='source-over';g.fillStyle='#1b0f08';g.fillRect(bx(LINE)-6,BAR.y-16,12,BAR.h+32);g.fillStyle=won?'#fff0ae':'#f0b93a';g.fillRect(bx(LINE)-3,BAR.y-13,6,BAR.h+26);
+ drawBits(t,'bar');
+ if(hot&&t<last+.75&&!(lost&&t>last+.2)){const big=1+1.5*HITS.reduce((v,h)=>v+(t>h?Math.exp(-(t-h)*9):0),0)+.15*Math.sin(t*70);g.globalCompositeOperation='lighter';ball('mid',bx(f),BAR.y+BAR.h/2,64*big,.9);ball('white',bx(f),BAR.y+BAR.h/2,27*big,1);g.globalAlpha=.9;g.strokeStyle='#fff3c0';g.lineWidth=3;for(let i=0;i<6;i++){const a=i*PI/3+t*5,r=(24+10*Math.sin(t*60+i*2))*big;g.beginPath();g.moveTo(bx(f)+Math.cos(a)*9,BAR.y+BAR.h/2+Math.sin(a)*9);g.lineTo(bx(f)+Math.cos(a)*r,BAR.y+BAR.h/2+Math.sin(a)*r);g.stroke()}g.globalAlpha=1;g.globalCompositeOperation='source-over'}
+ if(!won&&!lost)word(CHANCE+'%',bx(.68),BAR.y-30,31,'#ffd76a',{align:'center'});
+ if(!won)word('At stake',1208,222,26,'#f7ecd2',{w:500,r:4});if(t<last+.15||!passes){const torn=lost?out(inn(t,last+.15,.3)):0;g.save();g.globalAlpha=1-.45*torn;if(lost)g.filter='grayscale(1)';const jar=(dx,r,clip)=>{g.save();g.translate(1352+dx,248);g.rotate(r);g.beginPath();clip();g.clip();g.fillStyle='#eadbb8';g.fillRect(-46,-56,92,112);g.strokeStyle='#8a5a22';g.lineWidth=5;g.strokeRect(-44,-54,88,108);const p=I.jar,z=84/Math.max(p.width,p.height);g.drawImage(p,-p.width*z/2,-p.height*z/2,p.width*z,p.height*z);g.restore()};jar(-16*torn,-.14*torn,()=>{g.moveTo(-60,-70);g.lineTo(14,-70);g.lineTo(-6,-10);g.lineTo(8,70);g.lineTo(-60,70)});jar(16*torn,.16*torn,()=>{g.moveTo(60,-70);g.lineTo(14,-70);g.lineTo(-6,-10);g.lineTo(8,70);g.lineTo(60,70)});g.restore()}
+ if(won||lost){const q=inn(t,last+.14,.15),z=mix(3.2,1,fast(q))*(1+.05*Math.exp(-Math.max(0,t-last-.29)*9)*Math.sin(t*60));g.save();g.translate(bx(.5),BAR.y+BAR.h/2-2);g.rotate(-.06);g.scale(z,z);g.globalAlpha=cl(q*2);word(won?'Passed!':'Failed',0,0,78,won?'#fff1b0':'#ff5a3c',{font:'Grenze',w:700,align:'center',rim:won?'#6b2a06':'#2a0605',r:14});g.restore();g.globalAlpha=1}
+ g.restore()};
+// ---- the whole stage
+function draw(t){const last=HITS[2],hit=HITS.findLastIndex(h=>t>=h),since=hit<0?9:t-HITS[hit];
+ let pose='ready';if(hit>=0&&since<(hit==2?9:.24))pose='work';if(passes&&t>last+.1)pose='empty';
+ let sx=0,sy=0,zoom=1+.05*out(inn(t,.1,.9));if(hit>=0){const big=[9,14,passes?30:16][hit],k=Math.exp(-since*(hit==2?6:11));sx=Math.sin(since*95)*big*k;sy=Math.cos(since*83)*big*.6*k;zoom+=[.012,.02,.045][hit]*Math.exp(-since*8)}zoom-=.05*out(inn(t,4.1,.4));
+ g.setTransform(1,0,0,1,0,0);g.globalAlpha=1;g.globalCompositeOperation='source-over';g.save();g.beginPath();g.rect(0,92,W,690);g.clip();
+ g.translate(1150+sx,500+sy);g.scale(zoom,zoom);g.translate(-1150,-500);g.drawImage(I[pose],0,0);
+ // the room goes dark round the two that matter
+ const dim=.55*out(inn(t,.1,.35))*(1-out(inn(t,last+.05,.15))*(passes?.65:.2))*(1-inn(t,4.1,.4));const v=g.createRadialGradient(1130,500,210,1130,500,780);v.addColorStop(0,'rgba(6,8,20,0)');v.addColorStop(1,`rgba(6,8,20,${cl(dim*1.45)})`);g.fillStyle=v;g.fillRect(-100,-100,W+200,H+200);
+ g.globalCompositeOperation='lighter';
+ // a gleam runs along the blade as it is sharpened
+ for(const a of [.1,.42]){const q=inn(t,a,.22);if(q>0&&q<1){const x=mix(1010,962,q),y=mix(398,304,q);ball('white',x,y,20+26*Math.sin(q*PI),1);ball('mid',x,y,80*Math.sin(q*PI),.6)}}
+ // each blow flashes where the blade bites; the crack glows more with each
+ if(hit>=0&&!(passes&&t>last+.1)){ball('mid',...AT,60+60*hit,(.25+.2*hit)*(passes?1:.7));ball('mid',...AT,250*Math.exp(-since*7),.9*Math.exp(-since*9));ball('white',...AT,90*Math.exp(-since*10),Math.exp(-since*12))}
+ if(passes&&t>last+.06){const q=t-last-.06,a=cl(q*8)*(1-.55*inn(q,.3,1.2))*(1-inn(t,4.1,.5));g.save();g.translate(1300,455);for(let i=0;i<11;i++){g.rotate(2*PI/11);const r=g.createLinearGradient(0,0,620,0);r.addColorStop(0,`rgba(255,214,110,${.34*a})`);r.addColorStop(1,'rgba(255,170,60,0)');g.fillStyle=r;const w=.075+.03*Math.sin(i*2.3+t*2);g.save();g.rotate(t*.22);g.beginPath();g.moveTo(0,0);g.lineTo(620*Math.cos(w),620*Math.sin(w));g.lineTo(620*Math.cos(w),-620*Math.sin(w));g.fill();g.restore()}g.restore();ball('mid',1300,455,330,.5*a);ball('hot',1300,455,160,.5*a)}
+ g.globalCompositeOperation='source-over';if(hit>=0&&since<.2)burst(since>.11?4:hit+1,...AT,[250,370,passes?640:420][hit]*(.75+since*3),[0,.25,-.1][hit],1.3-since*6);drawBits(t,'room');g.restore();
+ if(passes&&t>last+.05&&t<last+.3){g.globalAlpha=.85*(1-inn(t,last+.05,.25));g.fillStyle='#fff6d8';g.fillRect(0,92,W,690);g.globalAlpha=1}
+ g.drawImage(I.ready,0,0,W,92,0,0,W,92);g.drawImage(I.ready,0,782,W,159,0,782,W,159);
+ g.save();g.beginPath();g.rect(0,92,W,690);g.clip();band(t);g.restore();
+ // the prize is flung out, hangs for a blink, is pulled into the strip and lands with a knock
+ if(passes&&t>last+.12){const a=last+.12,up=inn(t,a,.3),go=inn(t,a+.75,.42),p=I.jar,slot=[1303,859];if(go<1){const u=out(up),k=fast(go),x=mix(mix(1300,1180,u),slot[0],k),y=mix(mix(455,560,u)-210*Math.sin(u*PI*.72),slot[1],k),s=mix(mix(.25,1,back(up)),.3,k)*230/Math.max(p.width,p.height);g.save();g.globalCompositeOperation='lighter';ball('mid',x,y,190*(1-k*.7),.75);ball('hot',x,y,100*(1-k*.7),.5);g.restore();g.save();g.globalAlpha=1;g.translate(x,y+Math.sin(t*5)*4*(1-k));g.rotate((1-u)*-.7+k*.5);g.scale(s,s);g.drawImage(p,-p.width/2,-p.height/2);g.restore();if(go<=0)word('+20',x+92,y+62,46,'#fff1b0',{r:9})}
+  else{const q=t-a-1.17,k=Math.exp(-q*9);g.save();g.globalCompositeOperation='lighter';ball('mid',...slot,150*k+20,k);ball('white',...slot,70*k,k);g.restore();g.globalAlpha=cl(k*1.6);g.strokeStyle='#ffd76a';g.lineWidth=5*k+1;g.beginPath();g.arc(...slot,40+q*190,0,7);g.stroke();g.globalAlpha=1;if(q<1)word('+20',slot[0],slot[1]-62-out(q*2)*26,36,'#fff1b0',{align:'center',r:8})}}
+}
+const CUES=()=>{const [a,b,c]=HITS;return[['sharp-1',.08,.9],['sharp-2',.4,1],['thump',BAND+.18,.55],['whoosh',a-.14,.5],['chop-003',a,.9],['clang',a,.35],['sharp-run',a+.03,.3],['burn',a+.02,.45,passes?4.1:c+.1],['whoosh',b-.14,.6],['chop-004',b,1],['clang',b,.45],['whoosh',c-.16,.8],...(passes?[['break',c,1],['chop-003',c,1],['blast',c+.04,1],['thump',c+.28,.8],['crackle',c+.4,.5,4.2],['whoosh',c+.84,.5],['land',c+1.28,1]]:[['clang',c,1],['chop-004',c,.7],['break',c+.14,.5],['thump',c+.28,.9]])]};
+let snd=[],me=0;const files=['sharp-1','sharp-2','sharp-run','thump','whoosh','chop-003','chop-004','clang','burn','break','blast','crackle','land'],load={};
+const play=(pass,k=1)=>{passes=pass;build();const id=++me,t0=performance.now();snd.forEach(a=>a.pause());snd=CUES().map(([f,at,vol,stop])=>{const a=load[f].cloneNode();a.volume=vol;return Object.assign(a,{at,stop,isDue:true})});
+ const f=()=>{if(id!==me)return;const t=(performance.now()-t0)/1000*k;for(const a of snd){if(a.isDue&&t>=a.at){a.isDue=false;a.play().catch(()=>{})}if(a.stop&&t>=a.stop&&!a.paused)a.pause()}draw(t);if(t<END)requestAnimationFrame(f);else draw(0)};f()};
+let was=true;document.getElementById('pass').onclick=()=>play(was=true);document.getElementById('fail').onclick=()=>play(was=false);document.getElementById('slow').onclick=()=>play(was,.3);document.getElementById('c').onclick=()=>play(was);
+Promise.all([...['ready','work','empty','band','iron','ring','jar',...[1,2,3,4,5,6,7,8].flatMap(i=>['flames-'+i,'bit-'+i]),'burst-1','burst-2','burst-3','burst-4'].map(n=>new Promise(r=>{const p=new Image;p.onload=()=>{I[n]=p;r()};p.onerror=()=>{console.error('missing '+n);r()};p.src=n+'.webp'})),document.fonts.load('800 30px "Alegreya Sans"').catch(()=>{}),document.fonts.load('700 78px Grenze').catch(()=>{})]).then(()=>{for(const f of files){load[f]=new Audio(f+'.ogg');load[f].preload='auto'}build();draw(STILL);window.__ready=1});
+window.__draw=(t,pass=true)=>{if(pass!==passes){passes=pass;build()}draw(t)}
+}</script></body></html>

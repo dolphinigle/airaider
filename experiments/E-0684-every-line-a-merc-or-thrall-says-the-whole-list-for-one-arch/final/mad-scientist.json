@@ -305,12 +305,26 @@
 "man": [
 "If you lose a finger, pick it up for me.",
 "Guard your heads. I need those brains working!",
-"It could go badly. My salve's nearly tested. Nearly!"
+"It could go badly. My salve's nearly tested. Nearly!",
+"Anyone who feels cold suddenly, shout for me!",
+"Stay in one piece! I've no spare pieces with me!",
+"This might hurt. I wish I'd finished my numbing drops.",
+"If I get knocked silly, how will you know?",
+"Might be nasty. Who here faints? Be honest!",
+"No heroics! That's an order from a madman!",
+"I've packed bandages. And some things that are nearly bandages."
 ],
 "woman": [
 "Could be rough. Cover your eyebrows.",
 "Be careful, all of you. I've grown used to your heartbeats.",
-"Tell me if you go dizzy out there. Promise?"
+"Tell me if you go dizzy out there. Promise?",
+"It could get ugly. Who has the thickest skull?",
+"If I'm hurt, don't let me treat myself!",
+"Could be a rough one. Breathe! Breathing helps, I've tested it!",
+"I take risks with myself. I don't like it with you.",
+"Keep your insides inside, everybody!",
+"If something cracks, don't move it! Call me!",
+"Any old injuries? I should know before it gets rough."
 ]
 },
 "out/Somebody will likely get hurt": {
@@ -329,12 +343,26 @@
 "man": [
 "I did the sum again. One of us still gets hurt.",
 "Who's it going to be? I've boiled the needles already.",
-"Somebody will bleed today, and I can't invent a way out."
+"Somebody will bleed today, and I can't invent a way out.",
+"Someone's getting hurt. I've never wanted so badly to be wrong.",
+"Let it be me! I've been blown up before!",
+"There must be a way nobody bleeds. Think, you old fool!",
+"I can regrow eyebrows. I can't regrow any of you!",
+"I don't want a volunteer. Not for this.",
+"I've packed every bandage I own. I wish I hadn't needed to.",
+"I've watched a thousand things go wrong. Never to friends."
 ],
 "woman": [
 "If it's me, finish my experiment. Gently!",
 "No blood, please. Just once, spoil my prediction.",
-"Somebody will be hurt out there. I can't even giggle."
+"Somebody will be hurt out there. I can't even giggle.",
+"Let me look at you all. Whole. Good. Remember that.",
+"If it's me, you may study the wound. Properly, mind!",
+"Whoever it is, hold on until I reach you!",
+"I'd trade every discovery I have to get us all home.",
+"It'll be one of us. Has anybody checked the stretcher?",
+"They call me heartless. Then why does this hurt already?",
+"Scratch your names on your boots. I hate that I'm asking."
 ]
 },
 "out/A hard quest | One of the hard ones on the board": {
@@ -365,24 +393,52 @@
 "man": [
 "All those burnt fingers, and this job needs me!",
 "It wants exactly my kind of madness! Hehehe!",
-"At last, my theory gets a proper enemy!"
+"At last, my theory gets a proper enemy!",
+"They called me mad for practising this! Who's mad now?",
+"Oh, they're perfect for me! I could hug them!",
+"I was made for this job! Possibly by accident!",
+"All my strangest habits are useful today!",
+"Nobody else try anything! This one's mine!",
+"I know just what to do! It's a new feeling!",
+"Somebody watch me closely! This is what I'm for!"
 ],
 "woman": [
 "Finally, nobody will tell me to put it down!",
 "This job needs exactly me? Mwahaha! Say it again!",
-"I know this sort of job! Ask me anything! Quickly!"
+"I know this sort of job! Ask me anything! Quickly!",
+"My palms are itching! This job is so very me!",
+"I've got nine ideas for this one, and they're all good!",
+"May I go ahead? I know exactly how this goes!",
+"I lay awake inventing enemies like these!",
+"Oh, I hope they last! I've so much to try!",
+"Stay close and learn! This job's my favourite subject!",
+"Right job, right brain! Let me loose!"
 ]
 },
 "out/It worries me | They're bad against this": {
 "man": [
 "My best work won't even dent them. I checked.",
 "I'm the wrong ingredient for this one.",
-"This job's bad for me. I've half a theory. Half!"
+"This job's bad for me. I've half a theory. Half!",
+"I keep working it through, and I keep losing.",
+"Can we swap these enemies for some others?",
+"Has anyone got a weakness of theirs? I'll take a small one!",
+"I hate a problem I can't set fire to.",
+"I'm the wrong man for this. Let me think! Think!",
+"Everything that works for me fails on them. Why?",
+"If I mutter all the way, I'm looking for an answer."
 ],
 "woman": [
 "What if I just fizzle out there?",
 "I need a new idea before we get there. Anybody?",
-"Everything I know is useless there. How horribly interesting!"
+"Everything I know is useless there. How horribly interesting!",
+"They're proof against me! Who made them like that?",
+"I'm scared of this one. Write that down, somebody.",
+"It's all wrong for me! I want to go anyway!",
+"Could you hold one still for me? I'll need longer.",
+"I've thrown out eleven plans since breakfast.",
+"I'm never this quiet. It's this job. It's wrong for me.",
+"What would a sane person do against them?"
 ]
 },
 "out/The client wants my skill | An odd job, just right for them": {
@@ -437,12 +493,26 @@
 "man": [
 "I've never fought. Which end of them do I avoid?",
 "I've only read about punching. The drawings were poor.",
-"Put me behind somebody solid. I never learned fighting."
+"Put me behind somebody solid. I never learned fighting.",
+"I can't fight. Could I shout chemistry at them?",
+"How do fighters know when to duck? Is there a sign?",
+"Fifty years of thinking, and not one punch thrown!",
+"Somebody teach me one blow. Only one! I'll improve it!",
+"Do they wait if I'm not ready?",
+"I've survived explosions. Is fighting much worse?",
+"My heart's racing! Is that what fighters feel?"
 ],
 "woman": [
 "I've only ever been hit by my own experiments.",
 "I can't fight. Show me a punch, I'll take notes.",
-"My hands are for measuring. They've never made a fist."
+"My hands are for measuring. They've never made a fist.",
+"I skipped every fighting lesson to dissect a newt.",
+"I can't fight! My mind can't bear not knowing things!",
+"If I scream, ignore it. It's my debut in battle!",
+"They said I'd need fighting someday. I hate that!",
+"I can't fight! Could I just smell alarming?",
+"Where does one aim? I only know where the organs are!",
+"I've fought mould, and I lost. Now it's people?"
 ]
 },
 "out/A job for my own people": {
@@ -1645,24 +1715,52 @@
 "man": [
 "We won! Now, again, with one small change!",
 "Did anybody collect a sample? Anybody?",
-"Good, we won. I've an idea for the next lot!"
+"Good, we won. I've an idea for the next lot!",
+"Ha! That went nearly the way I drew it!",
+"We've won! Why are my ears still ringing?",
+"One fight done! I've thought of something nastier!",
+"Don't step there! I want to study the footprints!",
+"I shouted something clever in that fight. Did anyone hear?",
+"Won! Keep moving, before my head cools down!",
+"Madness wins again! Who's with me?"
 ],
 "woman": [
 "One win proves nothing. I want a dozen!",
 "Victory! I'm telling my jars about this tonight.",
-"We won! And the academy wanted me writing labels!"
+"We won! And the academy wanted me writing labels!",
+"They're down! May I look in their pockets? For science!",
+"We won! I've got a whole new question now!",
+"Was it the noise that beat them? I think it was!",
+"Good! Are there more? I was just getting warm!",
+"It's over? I had another trick ready!",
+"I bit my tongue from excitement. We won, though!",
+"Oh, I do like it when things work!"
 ]
 },
 "after/Nobody was hurt": {
 "man": [
 "No wounds? But I've a new ointment to try!",
 "Nobody's hurt. I must have measured something wrong.",
-"Even my eyebrows survived that one!"
+"Even my eyebrows survived that one!",
+"Not one scratch! Could we be getting harder?",
+"Everybody untouched! I didn't think that was possible!",
+"You're all in perfect condition! Stay like that!",
+"No wounds! Did anybody rub something on beforehand?",
+"Nobody's even limping! I feel like a proper doctor!",
+"Nobody's hurt! I'd like to keep this squad in a cabinet!",
+"All unhurt! Which of you made a bargain with something?"
 ],
 "woman": [
 "No blood on us? Check behind your ears!",
 "Unhurt, all of us! My experiments never go this kindly.",
-"Not a scratch! So that's what being careful looks like!"
+"Not a scratch! So that's what being careful looks like!",
+"Not one drop spilled! You're the tidiest squad alive!",
+"Is everybody really unhurt? Jump up and down for me!",
+"No wounds! I can keep my good thread for the octopus!",
+"We're all unbroken! I'm usually the one who breaks things!",
+"Nobody's hurt! I was so afraid I'd have to choose somebody!",
+"Not even a bruise? I'm a little bit in awe!",
+"Everyone's skin is where it should be! Lovely!"
 ]
 },
 "after/Over quickly": {
@@ -1693,36 +1791,78 @@
 "man": [
 "{n}, how many fingers? Any number will do!",
 "Keep breathing, {n}. In, out. Beautiful. Again.",
-"None of my potions, {n}. You need a proper healer."
+"None of my potions, {n}. You need a proper healer.",
+"{n}, squeeze my hand. Harder. That's very good.",
+"I'm not studying you, {n}. I'm just frightened.",
+"Your heart's still going, {n}! I can hear it! Clever heart!",
+"What's seven and five, {n}? Take all the time you like.",
+"You're not finished, {n}! I say when things are finished!",
+"Don't sleep, {n}! I'll explain magnets until help comes!",
+"Stay, {n}. I've lost enough in my life."
 ],
 "woman": [
 "{n}, don't you dare become an interesting case.",
 "Talk to me, {n}. Tell me I'm mad. Anything.",
-"Hold still, {n}. I've sewn up smaller things than you."
+"Hold still, {n}. I've sewn up smaller things than you.",
+"{n}, what's the worst thing you've ever smelled? Think hard!",
+"I'm pressing down, {n}. Shout at me all you want.",
+"{n}, I'd swap places with you. I heal strangely well.",
+"Wake up, {n}! You can have anything in my workshop!",
+"I've restarted a frog, {n}. I can certainly keep you going!",
+"Growl at me, {n}! Groan! Any noise will do!",
+"{n}, you promised me nothing, so promise me now. Stay."
 ]
 },
 "after/I got hurt": {
 "man": [
 "I saw colours down there! New ones!",
 "Don't bury me yet! I've something on the boil!",
-"Is that my blood? Save me a drop!"
+"Is that my blood? Save me a drop!",
+"I've been knocked down by better explosions than that!",
+"Ow! Oh, that's a completely new sort of ow!",
+"Something's rattling in me. Was it always rattling?",
+"Did my heart stop? Be honest! I've always wondered!",
+"I'm standing! My legs disagree, but I'm standing!",
+"I thought of my unfinished work down there. I got angry!",
+"Which one of you dragged me up? I owe you an invention!"
 ],
 "woman": [
 "I fell over! Which way? Did I spin?",
 "I'm up! Nobody is to give away my bench!",
-"Somebody check me for holes."
+"Somebody check me for holes.",
+"It hurts when I laugh. It hurts when I don't!",
+"I can walk! Watch me! Is this straight?",
+"Ask me something difficult! I need to know I'm still clever!",
+"I hated that. I don't want to know any more about it.",
+"Ow. My own fault. I was staring at how they moved.",
+"I'm up, I'm up! Everything's still attached, only crooked!",
+"They put me down like a wet sack! How dare they!"
 ]
 },
 "after/It was very close | Nearly fell": {
 "man": [
 "My heart's racing! Somebody count the beats!",
 "I nearly died with my great work half done!",
-"Too close! Nobody else can read my handwriting!"
+"Too close! Nobody else can read my handwriting!",
+"I saw my whole life! So much of it was smoke!",
+"I almost fell! I'd never have known how it ends!",
+"That nearly killed me, and I didn't learn a thing!",
+"I've cheated death again! It must be furious!",
+"I smelled burnt almonds! Is that what dying smells like?",
+"I very nearly became a ghost! I'm not ready to haunt!",
+"Oh, that was close! My own pulse is deafening me!"
 ],
 "woman": [
 "I forgot to be curious. I was just scared.",
 "That close? My rival would have got my jars!",
-"I'm trembling! Is it fear? I think it's fear!"
+"I'm trembling! Is it fear? I think it's fear!",
+"A hair closer and you'd be carrying my bag home!",
+"I could hear my own blood! It was so loud!",
+"I don't want to die before I've made something fly!",
+"I was almost done for! I want cake and a microscope!",
+"They nearly had me! I'm too unfinished to die!",
+"Keep talking, somebody. I came too close just now.",
+"Ha! Still here! Again! How do I keep doing this?"
 ]
 },
 "after/Barely standing | On their last strength": {
@@ -1741,24 +1881,52 @@
 "man": [
 "Did their leader leave any papers? I must see!",
 "Somebody fetch my old professor! I beat their leader!",
-"Note the hour! Their leader fell by my hand!"
+"Note the hour! Their leader fell by my hand!",
+"I've beaten their leader! What does one do afterwards?",
+"Who'd have put money on me against their leader? Nobody!",
+"Their leader underestimated me. Everybody does! I adore it!",
+"Their leader's finished! I shall be unbearable for a week!",
+"I toppled their leader! With these twitchy old hands!",
+"Their leader's finished, and my ears are popping! Is that glory?",
+"Is their leader really finished? I never trust my own successes!"
 ],
 "woman": [
 "Did I do that? To their leader? What did I do?",
 "Mwahaha! Their leader's down! Who's calling me harmless now?",
-"Quick, feel my pulse! I've just felled their leader!"
+"Quick, feel my pulse! I've just felled their leader!",
+"That was me! I ended it! Can we go home and celebrate loudly?",
+"I struck their leader down! My arm's still buzzing!",
+"Somebody else saw that, yes? I really felled their leader?",
+"They ran all those people, and I stopped them! Little mad me!",
+"Their leader's done for! Is there a bigger one somewhere?",
+"I finished off their leader! Quick, somebody sketch me!",
+"I only meant to try something, and down went their leader!"
 ]
 },
 "after/Torv did most of it": {
 "man": [
 "You hardly needed us, {n}! May I measure your arms?",
 "I only helped. {n} was the main ingredient!",
-"Such output, {n}! Sit, before you overheat!"
+"Such output, {n}! Sit, before you overheat!",
+"{n}, what goes on in you when you fight like that?",
+"I tried to keep up with {n}! My lungs are on fire!",
+"Drink some water, {n}! You've been boiling that whole fight!",
+"I've built engines that tire sooner than {n}!",
+"I had such plans, {n}, and you'd beaten them all already!",
+"{n} went off like a whole shelf of my bottles!",
+"I'd hardly rolled my sleeves up, {n}, and you'd nearly finished!"
 ],
 "woman": [
 "If only I could bottle {n}! We'd need nobody else!",
 "That was {n}'s win! Don't let anybody else claim it!",
-"Mostly you, {n}! Shall I brew you something? It's safe."
+"Mostly you, {n}! Shall I brew you something? It's safe.",
+"I kept losing count of yours, {n}! That never happens!",
+"{n} went through them like acid through a tablecloth!",
+"You left me so little, {n}! I'm sulking! I'm also grateful!",
+"Why aren't you out of breath, {n}? Breathe on this glass!",
+"I want to be {n} when I've finished being me!",
+"Were you born like that, {n}, or did something happen?",
+"{n} won that one! I mostly stood about, amazed!"
 ]
 },
 "after/Torv felled one after another": {
@@ -1813,12 +1981,26 @@
 "man": [
 "A perfect hit, and you're standing? What are you made of?",
 "That should have worked! I checked it twice!",
-"Flawless! So why are they still upright? I'm worried."
+"Flawless! So why are they still upright? I'm worried.",
+"My best ever, and it took them so long to notice!",
+"That hit was perfect! I want to shake somebody's hand anyway!",
+"Did you see it land? Perfect! And still they stood!",
+"Nobody should stay up after a hit like that! Nobody!",
+"I'll never hit better than that. What more did they want?",
+"A perfect hit, and they kept going! I nearly applauded!",
+"It landed just right! I'd swear they were made of oak!"
 ],
 "woman": [
 "Perfect, and they didn't fall over. I could cry.",
 "A flawless hit, and they stayed standing! I need stronger everything!",
-"That was perfect! Give it a moment, it has to work!"
+"That was perfect! Give it a moment, it has to work!",
+"I'd even started my cackle, and they were still standing!",
+"My hit was perfect. Their body was wrong!",
+"I did everything right! Why wasn't it over?",
+"They kept standing after my finest hit! I want their bones!",
+"A hit like that would stop a furnace! It didn't stop them!",
+"I've never been so exact! They should've folded up like paper!",
+"Such a beautiful hit, wasted on somebody who wouldn't lie down!"
 ]
 },
 "after/Worn down at last | Poison, fire or bleeding did it": {
@@ -1909,24 +2091,52 @@
 "man": [
 "Run! Like when my laboratory caught fire! Run!",
 "This has failed! Out, out, out!",
-"Retreat! I'll work out what went wrong later!"
+"Retreat! I'll work out what went wrong later!",
+"Leave the samples! Leave everything! Run!",
+"It's hopeless! I've seen enough! Run!",
+"Faster! My old legs can do it, so can yours!",
+"Don't stop to look! I want to, and I'm not!",
+"Go! Go! We can be brilliant tomorrow!",
+"Run, you wonderful fools! I need you living!",
+"Is everybody running? Count heads! Keep running!"
 ],
 "woman": [
 "I can't brew another you! Run!",
 "We're losing! Follow me, I always know the exits!",
-"Run! I can tell when something's about to blow!"
+"Run! I can tell when something's about to blow!",
+"Run crooked! It's harder to hit us!",
+"I'm not curious how this ends! Go!",
+"Away! Away! We can't win this!",
+"Don't argue with me! Legs! Use them!",
+"I've outrun three explosions! Come on, keep up!",
+"Nobody stays behind! I'd never forgive myself! Run!",
+"It's gone bad! All of it! Get out!"
 ]
 },
 "home/A good quest": {
 "man": [
 "A win with no side effects! How?",
 "We won unharmed! Let's repeat it exactly!",
-"I predicted smoke. We simply won!"
+"I predicted smoke. We simply won!",
+"Everybody's whole! Count your fingers anyway, to be sure!",
+"It went right! All of it! I feel quite dizzy!",
+"Nobody change your socks! Those are winning socks!",
+"I've never had anything go this well. I'm suspicious!",
+"Ha! They called me mad, and we won without a limp!",
+"We won! I've a bag of unused bandages and I'm delighted!",
+"Quick, what did we do right? Before we forget!"
 ],
 "woman": [
 "We won! May I borrow somebody's unbruised arm?",
 "Victory, and all our limbs still attached!",
-"Write this down! A clean win! Underline clean!"
+"Write this down! A clean win! Underline clean!",
+"Everyone came back in the right order! Head, body, legs!",
+"Can we win like that every time? I'd like to check!",
+"It worked! Us, I mean! We work!",
+"We won! I want to run around the fort shrieking!",
+"I brought everybody back alive, and a beetle!",
+"We won, and everybody's still speaking to me! That's new!",
+"We won! I'm teaching my leeches a victory song!"
 ]
 },
 "home/We won, but it cost us": {
@@ -1945,12 +2155,26 @@
 "man": [
 "We lost? Change one thing and go again!",
 "It failed. I was so sure this time.",
-"My old professor would enjoy this defeat. Curse him!"
+"My old professor would enjoy this defeat. Curse him!",
+"We lost. Nobody speak to me until I know why.",
+"I've failed a thousand times. This one stings.",
+"Ask everybody what they saw! The mistake's in there somewhere!",
+"I had such a good feeling. I'll never trust it again!",
+"We were beaten. Let me go and break something small.",
+"Send us back! I know what went wrong! I think!",
+"They'll say the madman spoiled it. Did I?"
 ],
 "woman": [
 "We lost! Don't tell the academy. They'd throw a party.",
 "Failed! Good. No, not good. I'm furious!",
-"Wrong result! I want a different one!"
+"Wrong result! I want a different one!",
+"We failed, and nothing even exploded. What a dreary way to lose!",
+"I'll be up all night fighting that one again in my head.",
+"Lost! And I'd already planned my victory cackle!",
+"Blame me if you like, but let me try it again!",
+"It's not done. It's not done, and I can't leave it!",
+"So that doesn't work. Oh, I could bite something!",
+"Scrub it all out! We lost, so we start from nothing!"
 ]
 },
 "home/We turned back in time": {
@@ -2029,60 +2253,130 @@
 "man": [
 "You did the fighting, {n}. I'll brew you something. Harmless!",
 "Aren't you tired, {n}? After all that? Not even slightly?",
-"Leave me a few to fight, {n}! I've things to test!"
+"Leave me a few to fight, {n}! I've things to test!",
+"You did nearly all the fighting, {n}. Does it ache anywhere interesting?",
+"Could we make two of {n}? We'd never need to fight!",
+"{n} kept on fighting! Where does all that heat go?",
+"I'm ashamed, {n}. You fought, and I had ideas.",
+"Sleep, {n}! Then explain how you fought so long!",
+"Did you swallow one of my tonics, {n}? You never stopped fighting!",
+"My brain's worn out from watching {n} fight!"
 ],
 "woman": [
 "{n} fought like a furnace! The rest of us just smoked.",
 "I'll fight more next job, {n}. I was busy observing!",
-"I'll build you a helper, {n}. You fought for six!"
+"I'll build you a helper, {n}. You fought for six!",
+"{n}, lend me your pulse! You did all that fighting!",
+"Were there any left for me, {n}? I looked!",
+"I owe you, {n}. You fought so I could think.",
+"{n} never ran down! I kept looking for the spring!",
+"Eat something salty, {n}! You've fought yourself dry!",
+"You fought like a storm in a jar, {n}! Who let you out?",
+"{n}, your fighting gave me an idea for an engine!"
 ]
 },
 "home/Torv took the blows for us": {
 "man": [
 "{n}, you took our blows! I'll invent you some padding!",
 "Don't shield us like that, {n}. I can't rebuild you yet.",
-"Those blows were ours, {n}! Where did you put them?"
+"Those blows were ours, {n}! Where did you put them?",
+"Why would you do that, {n}? Those were meant for me!",
+"Sit, {n}! Does it hurt when I hum?",
+"I've never had anyone stand in front of me, {n}.",
+"Nobody touch {n}! I want every bruise looked at properly!",
+"{n} took it all and stayed standing! How?",
+"{n} stood between me and the end of my work. Thank you.",
+"Follow my finger, {n}! You took far too many hits!"
 ],
 "woman": [
 "{n}, after all that battering, let me see your pupils!",
 "{n} stopped blows I never even saw coming!",
-"You're too useful to be a wall, {n}!"
+"You're too useful to be a wall, {n}!",
+"Does everything still bend, {n}? You took such a beating!",
+"You may have my best ointment, {n}. The one that works!",
+"I'm unhurt because of you, {n}. What a strange debt!",
+"{n} got my bruises! I want them back!",
+"Stay awake and talk to me, {n}! You took too many knocks!",
+"I'd have shattered like a flask, {n}. You just stood there!",
+"Let me listen to your ribs, {n}! They saved us all!"
 ]
 },
 "home/What a moment Torv had": {
 "man": [
 "{n}, that was impossible! I've done the sums!",
 "Ha! {n} just ruined three of my theories! Wonderful!",
-"I won't sleep until I know how {n} did that."
+"I won't sleep until I know how {n} did that.",
+"{n}, had you ever done that before? Ever?",
+"They call me mad, {n}, and then you do that!",
+"Nobody can do that! {n} did that!",
+"{n}, I must see the inside of your head! Someday!",
+"Draw it for me, {n}! Every step of it!",
+"I've waited my whole life to see something like that, {n}!",
+"Did it hurt, {n}? It looked as if it should!"
 ],
 "woman": [
 "What {n} did in that fight deserves its own page!",
 "Eureka! No, wait, that was {n}! Astonishing!",
-"Never show the academy that move, {n}. They'll steal it."
+"Never show the academy that move, {n}. They'll steal it.",
+"I shrieked when {n} did that! With joy!",
+"Was that luck, {n}? Let's do it a hundred times and see!",
+"{n} did that without any potion? Are we certain?",
+"I'd give my best microscope to see {n} do that again!",
+"How, {n}? How? How?",
+"I've made lightning, {n}, and you still beat it!",
+"You frightened me, {n}! Nothing frightens me! Do it again!"
 ]
 },
 "home/I'm hurt": {
 "man": [
 "Healer! And a mirror, I want to watch!",
 "It's throbbing in threes! Is that normal, healer?",
-"Stitch me up, healer. Something's still simmering in my workshop!"
+"Stitch me up, healer. Something's still simmering in my workshop!",
+"I need a healer! I tried my own salve. It's gone green!",
+"Healer! Do whatever you like, I've no objections!",
+"I've bled on my sleeves the whole way. Where's the healer?",
+"I'm hurt! Could the healer use the curved needle? I'm fond of it!",
+"I know what's under there, healer. That's why I'm worried.",
+"Quick, a healer! I'm starting to see two of everybody!",
+"I've been the experiment long enough. Get me a healer."
 ],
 "woman": [
 "I'm bleeding! Save some, I may need it!",
 "This stings worse than acid. Get me stitched, please!",
-"Healer, be honest. Will I still hold a flask?"
+"Healer, be honest. Will I still hold a flask?",
+"Healer! It's deep! I put a finger in to check!",
+"I need a healer! May I ask questions while they work?",
+"I know every bone in me, and something's wrong with one!",
+"I stitched myself on the road. Badly. Get the healer!",
+"Call the healer! I'm being brave, and it's running out!",
+"Don't let the healer throw anything away! It's all mine!",
+"Healer! I'm leaking, and I've run out of corks!"
 ]
 },
 "home/Torv is hurt": {
 "man": [
 "Healer for {n}! A proper one! Not me!",
 "What colour is the pain, {n}? Healer, hurry!",
-"Don't fade on me, {n}! I haven't finished the cure!"
+"Don't fade on me, {n}! I haven't finished the cure!",
+"{n} went quiet on the way home. I don't like it. Healer!",
+"Healer! {n} needs you far more than I need answers!",
+"Lean on me, {n}. I'm bonier than I look. Healer!",
+"Where's the healer? {n} is as pale as candle wax!",
+"Use anything in my stores, healer! Just save {n}!",
+"Be careful with {n}, healer! There's only one!",
+"Healer! Take my blood for {n}, if it's any use!"
 ],
 "woman": [
 "Get {n} to the healer! Run! I'll clear the way!",
 "{n}'s wounded! I know eleven poisons and no cure! Help!",
-"My hands are steady, {n}. I'll press, you swear."
+"My hands are steady, {n}. I'll press, you swear.",
+"Healer! {n} is hurt, and for once I'm not exaggerating!",
+"May I stay while the healer works on {n}? I'll be silent!",
+"Healer! {n} has a fever coming! I felt their forehead!",
+"Healer! {n} won't even argue with me! That's serious!",
+"I've padded it with moss, {n}. Now we need the healer!",
+"No experiments, {n}, I swear. Only the healer touches you.",
+"Die on that healer, {n}, and I'll bring you back furious!"
 ]
 },
 "home/I nearly died": {
@@ -2113,12 +2407,26 @@
 "man": [
 "Full pay! Do you know what copper tubing costs?",
 "The full sum! Mwahaha! Now, who wants to fund me?",
-"They paid all of it! I can replace what I melted!"
+"They paid all of it! I can replace what I melted!",
+"The whole sum! Nobody's ever paid me for being right!",
+"Every coin! May I melt just one?",
+"Full pay! Somebody hide my share from me!",
+"The whole pay! I can stop borrowing your spoons!",
+"All the money! At last, glass that isn't cracked!",
+"The whole pay! I can buy a brain in a jar!",
+"All of it! Now I can pay the glassblower to forgive me!"
 ],
 "woman": [
 "Full pay! Let's spend it on something that hums!",
 "The whole pay! Mwahaha! May I have lightning now?",
-"The whole pay! Please, can my workshop have a roof that opens?"
+"The whole pay! Please, can my workshop have a roof that opens?",
+"The whole pay! How many magnets is that?",
+"All of it! I'll finally pay for that roof I lost!",
+"We got the lot! I'm ordering something forbidden!",
+"All that money! It's making my ears ring!",
+"The whole pay! My poor old furnace can retire!",
+"All of it! I want a telescope, and something to point it at!",
+"So much money! Which metal shall I ruin next?"
 ]
 },
 "home/Part of the pay": {
@@ -3827,6 +4135,88 @@
 "A week is too short! Nothing hatches in a week!",
 "Who feeds my mould when I'm lent out?",
 "Strangers let me try things you lot won't!"
+]
+},
+"skill/own-page | On their own page, whatever they are good at": {
+"man": [
+"I'm so close to something! I can hardly sleep!",
+"May I borrow one of your teeth? Only overnight!",
+"You haven't thrown me out yet. I do notice.",
+"Ask me what went wrong! I'm dying to explain!",
+"At my age, they expected me to calm down. Ha!",
+"Would you swallow something small for me? It's mostly mint!",
+"Does thunder make you hungry too? Or is that only me?"
+],
+"woman": [
+"Is one of your ears warmer than the other?",
+"I need somebody brave for a minute. Are you busy?",
+"You hardly ever ask if it's safe. I like that!",
+"I've had an idea! It's horrible! I love it!",
+"Would you sneeze into a jar for me?",
+"Are you afraid of me? Just a little?",
+"If I glow tonight, don't worry."
+]
+},
+"skill/put-to-work | The leader gives them a job, whichever it is": {
+"man": [
+"Good! Which rules may I ignore?",
+"I'll do it seven ways and keep the strangest!",
+"Who did it before me? Did they survive?",
+"How much may I spoil before you mind?",
+"Give me a day and you won't recognise it!",
+"Oh, I have theories about this! Terrible ones!",
+"Must it look the same afterwards?"
+],
+"woman": [
+"Do I get an assistant? A sturdy one?",
+"They said I was unfit for honest work! Watch me!",
+"Yes! I've already thought of an improvement!",
+"It sounds dull. I'll soon cure that!",
+"I'll time it, measure it, then do it faster!",
+"And if it starts to hum, do I stop?",
+"Can I run a small experiment on the side?"
+]
+},
+"skill/sent-on-a-quest | Put in the squad, whatever they are good at": {
+"man": [
+"Outside! New people! Nobody's warned them about me!",
+"Who's coming? I need to know how much they weigh.",
+"Bring empty jars! As many as you can carry!",
+"Will it be dangerous? I want to measure my own fear!",
+"Can we stop if I see an odd mushroom?",
+"If I fall, open me up and have a look!",
+"Pack light? Never! I might need the big funnel!"
+],
+"woman": [
+"I want a hair from everyone before we leave.",
+"I'll walk at the back and study everybody's knees!",
+"Can I bring something home? Alive, I mean?",
+"Do I get to keep whatever I discover?",
+"My teacher never dared leave the study. I'm going!",
+"Is it a bumpy road? My mixture hates bumps!",
+"Yes! I've run out of things to test in here!"
+]
+},
+"skill/everyday-remark | Now and then, in the fort": {
+"man": [
+"Why does nobody stand next to me for long?",
+"Could a soup have a pulse?",
+"I tasted purple once. I want it back.",
+"Sleep is such a waste. I'll cure it this week!",
+"Oh! Oh, it could run on onions!",
+"They laughed at my talking turnip. It heard them!",
+"I need a volunteer. Who has a toe to spare?",
+"At twenty I promised them a flying cow. I'm late."
+],
+"woman": [
+"Bigger. It needs to be much bigger.",
+"Does anybody here heal unusually fast?",
+"I hope it's only asleep. I've grown fond of it.",
+"They wanted me to make perfume. Perfume! With my mind!",
+"Wait... what if the leech was right?",
+"Someday they'll name a disease after me!",
+"I swallowed a spark once. I still feel it sometimes.",
+"Has anyone seen my thumb? The spare one, I mean."
 ]
 }
 },

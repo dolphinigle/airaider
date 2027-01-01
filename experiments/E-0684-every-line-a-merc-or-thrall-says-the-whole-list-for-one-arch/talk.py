@@ -1,7 +1,7 @@
 """One writer = one voice, in ONE conversation (big-write): its fixed part, with the whole entry of docs/design/archetypes.md, is the system prompt and comes from the cache; each turn writes one pack of moments (lines.py PACK), his and hers.
 nice -n 19 python3 -u talk.py TAG PACK,PACK [--voices "a;b"] [--lanes 7] [--dollars 500]   -> raw/TAG; resumes
 A voice: its packs, a turn each; a turn for what code refused; then Opus (low) reads every line cold once, and what it fails is written again in the same conversation, three rounds at most.
-Stops by itself (no new call) at 85% of the week, at more than $0.0035 a line kept, or at --dollars; touch raw/TAG/STOP stops it too. Then: left.py TAG PACK,PACK --packs; final.py more TAG PACK,PACK"""
+Stops by itself (no new call) at 85% of the week, at more than $0.0035 a line kept, or at --dollars; touch raw/TAG/STOP stops it too. Then: left.py TAG PACK,PACK --packs PACK,PACK; final.py more TAG PACK,PACK"""
 import sys
 T, P = sys.argv[1], sys.argv[2]; sys.argv += ['--packs', P, '--base', 'final'] + [x for o, d in (('--effort', 'medium'), ('--cap', '14')) if o not in sys.argv for x in (o, d)]
 import json, os, pathlib, re, time, uuid, subprocess, tempfile, collections, random

@@ -180,7 +180,14 @@
 "man": [
 "Rough like wrestling, or rough like really rough?",
 "Careful out there, all right? I like you lot whole.",
-"If you fall over, I'll pick you up!"
+"If you fall over, I'll pick you up!",
+"Could be a rough one. Have you all had enough to eat?",
+"If anything hurts, yell my name! I'll come running!",
+"Somebody might get hurt? Then I'll go in front!",
+"Who's scared it'll get rough? You can squeeze my hand.",
+"If I get a bump, don't worry. I've had loads!",
+"They said it's dangerous. I nodded, but now I'm thinking about it.",
+"Watch your heads out there! I never do, and look at me."
 ]
 },
 "out/Somebody will likely get hurt": {
@@ -194,7 +201,14 @@
 "man": [
 "Somebody's going to get hurt, and my arms can't stop it.",
 "Can I hug you all now, before anyone's sore?",
-"People think I never worry. I'm worried about you lot."
+"People think I never worry. I'm worried about you lot.",
+"I'll sleep on the floor by whoever gets hurt.",
+"Who's going to get hurt? No, don't say. I like you all.",
+"Let's be extra kind today. One of us is getting hurt.",
+"Does the one who'll get hurt know yet? Should we warn them?",
+"I learned a get well song. I don't want to need it today.",
+"There'll be blood on this one, they say. I wish they'd fibbed.",
+"Which of you would I want wounded? None of you! Not one!"
 ]
 },
 "out/A hard quest | One of the hard ones on the board": {
@@ -215,14 +229,28 @@
 "man": [
 "I actually know what to do! Is this how you feel?",
 "I'm perfect for this one? Me? Say it again!",
-"They said this one's made for me. I nearly cried!"
+"They said this one's made for me. I nearly cried!",
+"It's my sort of job! I've gone all tingly!",
+"You need what I do? I'd have done it for nothing!",
+"Ask me things about this one! I might know them!",
+"I get this job! Nobody has to explain it twice!",
+"Just my thing, this! I'm skipping all the way!",
+"They need me for this. I'm standing up ever so straight!",
+"I'd have picked this job myself! How did they know?"
 ]
 },
 "out/It worries me | They're bad against this": {
 "man": [
 "My usual thing won't work? But that's my only thing!",
 "If I can't hurt them, can I hold them still?",
-"Somebody clever, walk with me? I need a new idea."
+"Somebody clever, walk with me? I need a new idea.",
+"What I do won't bother them? Not even a bit?",
+"My way's no good on these ones. Can I borrow yours?",
+"This job doesn't suit me. My tummy's gone funny.",
+"Nobody be cross if I'm useless today. Please?",
+"Everyone always says I'll be fine. Nobody's said it today.",
+"This job's wrong for me. I've been thinking, and it hurts!",
+"Wrong job for me? Oh. I was so excited."
 ]
 },
 "out/The client wants my skill | An odd job, just right for them": {
@@ -257,7 +285,14 @@
 "man": [
 "People think I can fight. It's just the arms!",
 "Can I hug them until they stop? I can't fight.",
-"You hit, I'll carry. I never learned the hitting bit."
+"You hit, I'll carry. I never learned the hitting bit.",
+"I don't know how to fight. Do I just run at them?",
+"Does fighting have rules? Nobody ever taught me any.",
+"I've never had a fight. Everyone's always been so nice!",
+"Can't fight. Still coming!",
+"Lads used to pick fights with me. I just made friends.",
+"What if they want to fight me? I'll say no, thank you.",
+"I never learned fighting. Somebody shout when I should duck!"
 ]
 },
 "out/A job for my own people": {
@@ -962,14 +997,28 @@
 "man": [
 "We won! Does anyone want carrying to the next bit?",
 "Good job, us! Hug? I've got room for all of you.",
-"Where to now? Just point me at it."
+"Where to now? Just point me at it.",
+"Did we win? Everyone's stopped, so I think we won!",
+"We beat them! Slap my hand, everybody! Hard as you like!",
+"That's them beaten! Is anyone else hungry?",
+"I'm all sweaty and happy. We won!",
+"Can I do my winning roar? I've been saving it!",
+"Won! Again! Let's win again!",
+"I feel a bit bad for them. But we won!"
 ]
 },
 "after/Nobody was hurt": {
 "man": [
 "No blood on anyone! Come here, I'm hugging the lot of you!",
 "You're all in one piece! You're so good at this!",
-"I was worried about you. Now I'm not!"
+"I was worried about you. Now I'm not!",
+"Not a scratch! Did they miss every one of us?",
+"I checked you all for holes. No holes!",
+"Not one ouch! Well done, everybody!",
+"I'm usually the one with a bump. Not even me today!",
+"Nobody's bleeding! I could pick you all up at once!",
+"You all ducked so well! Nobody's hurt!",
+"Not a scratch on us! My tummy's stopped flipping!"
 ]
 },
 "after/Over quickly": {
@@ -990,21 +1039,42 @@
 "man": [
 "I've got you, {n}. I'll carry you all the way home.",
 "Don't go to sleep, {n}! Talk to me about soup! Anything!",
-"What do I do, {n}? Say it and I'll do it."
+"What do I do, {n}? Say it and I'll do it.",
+"I'm staying here, {n}. They can shout at me all they like.",
+"I don't know about wounds, {n}. But I know you're tough!",
+"I'm not crying, {n}. Well, I am. Don't you mind me.",
+"Does this hurt, {n}? I'll be ever so gentle.",
+"I'm going to sing to you, {n}. You don't have to clap.",
+"Lie still, {n}. I'll keep the wind off you.",
+"You got knocked down, {n}. That's all. I do it all the time!"
 ]
 },
 "after/I got hurt": {
 "man": [
 "Ow. Can somebody tell me which bit's bleeding?",
 "That hurt! I'm fine! Is everyone else fine?",
-"They knocked me over! Me! That was a good one!"
+"They knocked me over! Me! That was a good one!",
+"I fell over! I'm up again! Did I miss much?",
+"Everything went dark. I thought it was bedtime!",
+"Ow, ow, ow. Somebody say something cheerful.",
+"They thought I'd stay down! I thought so too.",
+"Can someone blow on it? My brother always did.",
+"My legs went all soup. They're legs again now!",
+"I was on the floor! I didn't even choose to be!"
 ]
 },
 "after/It was very close | Nearly fell": {
 "man": [
 "Whoa! That nearly got me!",
 "I got scared just then. Can I have a hug?",
-"Who'd carry you all home if I went down?"
+"Who'd carry you all home if I went down?",
+"My knees went! Then they came back! Good knees!",
+"Oof! One more of those and I'd be lying down!",
+"I saw stars! I thought that was just a saying!",
+"Feel my heart! It's going like mad! I nearly went down!",
+"Nobody told me I could lose! I nearly did!",
+"I nearly didn't get home for supper. Phew!",
+"That was so close! I forgot I could get hurt!"
 ]
 },
 "after/Barely standing | On their last strength": {
@@ -1018,14 +1088,28 @@
 "man": [
 "That was the important one? I just hit whoever was nearest!",
 "They were in charge of all that? They must've been clever.",
-"Sorry, enemy boss! You were really good at it!"
+"Sorry, enemy boss! You were really good at it!",
+"Their leader's down! Our boss is going to be so pleased!",
+"I beat their leader! Do I have to be their leader now?",
+"Their leader's beaten! Everyone can stop fighting now!",
+"I did the last hit! On their leader! Can I sit down?",
+"Their chief went down, and everybody looked at me! I waved!",
+"Did I just finish the job? Me? By hitting their chief?",
+"The top one's beaten! I gave it my biggest, happiest whack!"
 ]
 },
 "after/Torv did most of it": {
 "man": [
 "You're so strong, {n}! Can I feel your muscles?",
 "I kept running over to help, {n}, and you'd finished!",
-"Everyone clap for {n}! I'll start!"
+"Everyone clap for {n}! I'll start!",
+"You were everywhere, {n}! Are there two of you?",
+"You're the best one, {n}! Don't be shy about it!",
+"Was there a trick to it, {n}? You beat so many!",
+"{n} got most of them! I got one. I'm happy with one!",
+"Do you want a lie down, {n}? You fought enough for ten!",
+"{n} fought so many! I'm so glad they're on our side!",
+"Phew! I'm tired just from watching you fight, {n}!"
 ]
 },
 "after/Torv felled one after another": {
@@ -1060,7 +1144,14 @@
 "man": [
 "Wow, you're strong! What do you eat?",
 "That one usually works. Shall I do it again?",
-"They didn't fall! Did I leave a bit out?"
+"They didn't fall! Did I leave a bit out?",
+"Best hit I've ever done! They just stood there!",
+"I thought they'd fall over. I'd even stepped back!",
+"They stayed up! I nearly said well done!",
+"I did it perfectly! Why were they still standing?",
+"What a hit! My teeth shook! Theirs didn't!",
+"Perfect hit, that! They didn't fall, but I'm still proud!",
+"Did I hit them too politely? It felt perfect!"
 ]
 },
 "after/Worn down at last | Poison, fire or bleeding did it": {
@@ -1116,14 +1207,28 @@
 "man": [
 "Run! If you can't run, jump on my back!",
 "We're running away! Go on, I'll stay at the back!",
-"I don't like losing, but I like you lot more! Run!"
+"I don't like losing, but I like you lot more! Run!",
+"Is everybody running? Shout if you're not!",
+"Faster, you lot! I'll push!",
+"Get in front of me! They can hit my back!",
+"I've never run away before! Am I doing it properly?",
+"Leave them! They're winning! Run!",
+"Somebody run in front! I'll only get us lost!",
+"Grab on to me and run! I won't slow down!"
 ]
 },
 "home/A good quest": {
 "man": [
 "We won! Group hug! Come on, all of you, in!",
 "Was that the whole job? I've got loads left!",
-"You're all in one piece! Let me look at you!"
+"You're all in one piece! Let me look at you!",
+"We won, and nobody's crying! Not even me!",
+"Nobody's badly hurt! I'm kissing everybody on the forehead!",
+"We won! Who wants to be thrown in the air?",
+"That went well, didn't it? Everyone's happy, so I think so!",
+"My mates back home won't believe we won. I was there!",
+"We won, and everyone came home on their own legs!",
+"We won! Ask me what happened! I remember nearly all of it!"
 ]
 },
 "home/We won, but it cost us": {
@@ -1137,7 +1242,14 @@
 "man": [
 "So we didn't win? Oh. I was already cheering.",
 "We lost. Does anyone need a hug? I do.",
-"I pushed as hard as I could. Was it the wrong way?"
+"I pushed as hard as I could. Was it the wrong way?",
+"Did we lose because of me? You can say.",
+"We lost, so nobody eats alone tonight. Sit with me!",
+"I promised everyone we'd win. I believed it, too!",
+"They beat us. I said well done to them.",
+"We lost. Is there anything fluffy I could stroke?",
+"I smiled all the way home. We'd still lost.",
+"Will the client be sad we lost? I could go and cuddle them."
 ]
 },
 "home/We turned back in time": {
@@ -1186,35 +1298,70 @@
 "man": [
 "You did my bit as well, {n}! Thank you!",
 "Wherever I ran, {n} had already won!",
-"You must be starving, {n}. I'll fetch you a whole chicken!"
+"You must be starving, {n}. I'll fetch you a whole chicken!",
+"You beat nearly all of them, {n}! Shall I rub your shoulders?",
+"I hardly got a go! {n} is so good at this!",
+"Can you teach me, {n}? I want to fight like that!",
+"Up on my shoulders, {n}! You've fought enough for today!",
+"Aren't you tired, {n}? You fought so many! I lost count!",
+"Everyone looks at me, but {n} did the fighting!",
+"So much fighting, {n}! You're my hero!"
 ]
 },
 "home/Torv took the blows for us": {
 "man": [
 "Where can I hug you, {n}, that isn't sore?",
 "I'm good at being hit, {n}. We can take turns!",
-"{n} is like a wall! A really kind wall!"
+"{n} is like a wall! A really kind wall!",
+"You got hit instead of me, {n}. Why are you so nice?",
+"{n} took all the hits! Who's got a soft pillow?",
+"That one was meant for me, {n}! We're friends for ever now!",
+"Mates usually hide behind me. {n} stood in front!",
+"Bed, {n}! You kept us safe, so I'll bring you soup!",
+"{n} got all bashed up so I wouldn't. I want to cry.",
+"I haven't got one bruise, {n}! You've got all of mine!"
 ]
 },
 "home/What a moment Torv had": {
 "man": [
 "I don't know what that was, {n}, but wow!",
 "Was that allowed, {n}? It was amazing!",
-"I stopped fighting to clap for {n}. Sorry!"
+"I stopped fighting to clap for {n}. Sorry!",
+"{n}! Do it again! Do it again!",
+"I'm going to try what {n} did. Stand back, everybody!",
+"I forgot to breathe, {n}! You were that good!",
+"I'll be talking about you all week, {n}! What a move!",
+"Does that thing you did have a name, {n}? Can I name it?",
+"I yelled so loud when {n} did that, I've gone croaky!",
+"I'm friends with {n}! The one who did that amazing thing!"
 ]
 },
 "home/I'm hurt": {
 "man": [
 "Something hurts. Can the healer find out which bit?",
 "I flexed and it got worse. Healer, please!",
-"It's quite sore. Will the healer hold my hand?"
+"It's quite sore. Will the healer hold my hand?",
+"I need the healer. I was brave till we got home.",
+"Will the healer be cross? I got hurt again.",
+"Patch me up, please! I'll sit ever so still!",
+"Everyone thinks I'll shake it off. I can't. Healer?",
+"I'm leaking a bit. Where's the healer?",
+"I don't want to stay in bed. Can the healer be quick?",
+"I got home! I'm hurt, though. Can I fall over now?"
 ]
 },
 "home/Torv is hurt": {
 "man": [
 "Hold on to me, {n}. I know where the healer is!",
 "I'll do the running, {n}. You just do the breathing.",
-"Don't be hurt, {n}. I don't like it."
+"Don't be hurt, {n}. I don't like it.",
+"Healer! Quick! It's {n}! My friend's hurt!",
+"Make {n} better, please! I'll give you anything I've got!",
+"{n} is hurt. Can I swap with them?",
+"You'll be fine, {n}! The healer's ever so clever!",
+"Have my blanket, {n}. The healer's going to make you better.",
+"You can shout if it hurts, {n}. I'll shout with you!",
+"Healer, be gentle with {n}! They're one of my favourites!"
 ]
 },
 "home/I nearly died": {
@@ -1235,7 +1382,14 @@
 "man": [
 "All of it? Give me the heavy bag!",
 "They paid the whole lot! I'm going to hug that client!",
-"They said they'd pay, and they did! What nice people!"
+"They said they'd pay, and they did! What nice people!",
+"They gave us all of it! Is it a lot?",
+"Full pay! I shook the client's hand for ages!",
+"Nobody kept any of it back! I knew they were nice!",
+"The whole pay! I tried counting it. Somebody else had better.",
+"We got everything they promised! Cake for everybody!",
+"Mates always check my change for me. It's all there!",
+"All the money came! Can I hold it for a minute?"
 ]
 },
 "home/Part of the pay": {
@@ -2230,6 +2384,51 @@
 "Was I on loan? I thought I was visiting!",
 "I make a friend there, then I have to leave. It's hard.",
 "All that gold, and they fed me too! Such nice folk!"
+]
+},
+"skill/own-page | On their own page, whatever they are good at": {
+"man": [
+"Do you want a hug? I've got loads.",
+"I had a thought this morning. It's gone now, but it was nice.",
+"Are we best friends yet? I've been saying we are.",
+"Go on, punch my belly! I like it!",
+"What's a tax? Everyone's cross about it, so I'm cross too.",
+"You've got a good face. I look for it at breakfast.",
+"Am I in trouble, or are we just standing here?"
+]
+},
+"skill/put-to-work | The leader gives them a job, whichever it is": {
+"man": [
+"Yes! I don't know what that is, but yes!",
+"Should I do it hard or gently? I can do both!",
+"Who's there with me? I bet I'll love them!",
+"Do I have to count anything? I can get to twenty.",
+"If I break something, I'll hug whoever it belonged to.",
+"Can I hum while I do it? I'm better with humming.",
+"Will somebody clap when it's done?"
+]
+},
+"skill/sent-on-a-quest | Put in the squad, whatever they are good at": {
+"man": [
+"Will you miss me? I'm going to miss you loads!",
+"Put me next to whoever's scared. I'm good to hold on to.",
+"Is it far? I'll sing, then it won't be!",
+"Who are we cross with? Or is it a nice trip?",
+"Somebody point me the way. I always go the other one.",
+"Anybody who gets cold out there can cuddle up to me.",
+"What do I pack? I can only think of a spoon."
+]
+},
+"skill/everyday-remark | Now and then, in the fort": {
+"man": [
+"Old ladies at the market always squeeze my muscles. I don't mind!",
+"Do worms have a front? I want to say hi to it.",
+"I can't wink. Both eyes go.",
+"My mates always send me in to check for spiders. I like spiders!",
+"What did I come here for? Nice spot, though!",
+"I hope there's pudding later. I'd share mine, even the middle.",
+"A bee sat on me once. I stood still till it was done.",
+"I know everybody's name here! It took me ages!"
 ]
 }
 },

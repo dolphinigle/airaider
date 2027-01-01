@@ -305,12 +305,26 @@
 "man": [
 "Get your hands up early today, kid.",
 "Might get rough. I'd rather take the knock myself.",
-"My neck's prickling. Be careful on this job."
+"My neck's prickling. Be careful on this job.",
+"Tie down anything that rattles. This could get rough.",
+"Who's got the bandages? Say it out loud.",
+"If it gets rough, kid, put a wall behind you.",
+"No showing off on this one. I mean you, kid.",
+"Learn the way back as we walk. We may need it.",
+"This could go badly. I wish I'd taught you more.",
+"It might turn rough. Loosen your shoulders, kid."
 ],
 "woman": [
 "Bend your knees today, kid. It saves ribs.",
 "This could get rough. Did you all eat something?",
-"I got my bad elbow on a job like this."
+"I got my bad elbow on a job like this.",
+"Look behind you today, kid. Then look again.",
+"You're too cheerful, kid. This could go badly.",
+"If it turns rough, drop the packs and move.",
+"Somebody may get hurt. Stop and help them, you hear?",
+"I don't like this one. Talk to me, kid.",
+"I've seen jobs like this turn bad quickly.",
+"Could be rough. I'll be nagging you all the way."
 ]
 },
 "out/Somebody will likely get hurt": {
@@ -329,12 +343,26 @@
 "man": [
 "Press hard on a wound, kid. Harder than feels kind.",
 "There'll be a sickbed after this. I'll sit up.",
-"Somebody will bleed today. Shake my hand first."
+"Somebody will bleed today. Shake my hand first.",
+"When somebody goes down, kid, don't stare. Move.",
+"I've warned you all I can. Somebody will still get hurt.",
+"Who's fastest? You run for help when it happens.",
+"Never pull a blade out of a wound, kid. Leave it.",
+"I never got used to this. One of us will bleed.",
+"If it's you, kid, keep talking to me.",
+"Shout my name when you're hit, kid. I'll come."
 ],
 "woman": [
 "Can you tie off a wound, kid? Show me now.",
 "Whoever gets hit, lie still until I reach you.",
-"I lost my teacher on a day like this."
+"I lost my teacher on a day like this.",
+"If it's me, kid, don't you dare blame yourself.",
+"Keep the hurt one warm, kid. People forget that.",
+"I'd swap places with whoever it is.",
+"Don't hide a wound from me today. I'll find it.",
+"I've sat by too many sickbeds. Here comes another.",
+"Scream if you're hit, kid. Nobody will mind.",
+"If you get hit, kid, roll clear of the fight."
 ]
 },
 "out/A hard quest | One of the hard ones on the board": {
@@ -365,24 +393,52 @@
 "man": [
 "My sort of fight. My back's stopped aching.",
 "Usually I only teach this. Today I get to do it.",
-"Let me go first. This is what I'm for."
+"Let me go first. This is what I'm for.",
+"I've made every mistake there is on jobs like this.",
+"Somebody remembered what I'm good at. That's nice.",
+"Walk beside me, kid. I'll explain this one.",
+"My old captain always saved these jobs for me.",
+"This one's mine. Save your strength.",
+"Watch closely today. I won't always be here to do it.",
+"Don't fuss over me today. This job suits me."
 ],
 "woman": [
 "Finally, something these old bones are good for.",
 "Stand on my left, kid. You'll see it done right.",
-"I've practised half my life for a job like this."
+"I've practised half my life for a job like this.",
+"For once I won't be the one catching up.",
+"I hoped a job like this would come up again.",
+"I'm right for this one. I mustn't get cocky.",
+"Easy, kid. I know how these ones go.",
+"I feel half my age. This job's made for me.",
+"If I do something odd today, ask me why.",
+"I've got three plans for this one, kid. Want them?"
 ]
 },
 "out/It worries me | They're bad against this": {
 "man": [
 "I'm the weak spot today, kid. Cover me.",
 "I don't like asking, but I'll need help today.",
-"This job doesn't suit me. Should I have said no?"
+"This job doesn't suit me. Should I have said no?",
+"If my way doesn't work, don't wait for me.",
+"A job like this went badly for me once.",
+"Somebody younger would suit this better. I know it.",
+"My old tricks won't work on these. Got any new ones?",
+"I'm not much use against this lot. That stings.",
+"Don't look to me today, kid. Look to each other.",
+"I may be slow to reach you today. Remember that."
 ],
 "woman": [
 "All these years, and I'm the wrong woman for it.",
 "I'm worried. Don't copy me on this job.",
-"You do the hitting today. I'll guard your back."
+"You do the hitting today. I'll guard your back.",
+"Tell me if I'm slowing you down on this one.",
+"I keep going over it. I've no good plan for these.",
+"I know when I'm outmatched. I am today.",
+"Honestly, I'd have left me at home for this.",
+"I nearly asked you to swap me out, kid.",
+"I've beaten plenty, but never this sort. I'm uneasy.",
+"Look in on me halfway through the fight, kid. Please."
 ]
 },
 "out/The client wants my skill | An odd job, just right for them": {
@@ -437,12 +493,26 @@
 "man": [
 "Give me one thing to remember in a fight, kid.",
 "You teach me this time, kid. I can't fight.",
-"If I'm in the way out there, shout at me."
+"If I'm in the way out there, shout at me.",
+"I've dodged fighting all my life, kid. Until today.",
+"How do you lot stop your knees shaking before a fight?",
+"Old as I am, and I'm the beginner today.",
+"They teased me for learning a trade instead of fighting.",
+"I've never fought. Tell me when to duck, kid.",
+"Nobody get hurt minding me. I know I can't fight.",
+"Do I shout in a fight, or keep quiet?"
 ],
 "woman": [
 "Years at my trade, and I can't throw a punch.",
 "Where do I put my feet in a fight, kid?",
-"I've got steady hands and no idea how to fight."
+"I've got steady hands and no idea how to fight.",
+"Don't tell the young ones I'm scared of fighting.",
+"I was always the one waiting at home. Now I'm going.",
+"Is a fight as loud as they say?",
+"If I freeze when it starts, kid, pull my arm.",
+"I can't hit anybody. I can shout a warning.",
+"I'd sooner do a month's work than one fight.",
+"Where's the safest place in a fight?"
 ]
 },
 "out/A job for my own people": {
@@ -1645,24 +1715,52 @@
 "man": [
 "Count your fingers, kid. Then we'll move.",
 "I've seen worse. I've trained worse, too.",
-"Ask me what you did wrong. Go on."
+"Ask me what you did wrong. Go on.",
+"That's them beaten. Catch your breath, kid.",
+"You rushed in, kid. It worked. Don't rely on it.",
+"Pick up anything you dropped. We may fight again.",
+"I like the quiet after a fight.",
+"Talk to each other more in the next fight.",
+"Won that. My knees aren't happy about it.",
+"You held your nerve in there, kid."
 ],
 "woman": [
 "Dry your palms, kid. More of them may come.",
 "Fair work. Your left side's still wide open.",
-"My old teacher would've grumbled at that. I'm satisfied."
+"My old teacher would've grumbled at that. I'm satisfied.",
+"We won. Why am I still cross with them?",
+"Have some water before the next fight. Small sips.",
+"Stay sharp. I've been caught out after a win before.",
+"That fight went how I hoped. They seldom do.",
+"You looked round for me in that fight. I liked that.",
+"Did anybody else hate that fight? I did.",
+"Good win. Do it again next time, only calmer."
 ]
 },
 "after/Nobody was hurt": {
 "man": [
 "No stitches for me to sew. Lovely.",
 "Everyone's whole. I can stop frowning now.",
-"I rarely had a fight this clean at your age."
+"I rarely had a fight this clean at your age.",
+"Not a scratch? Turn round, kid. Let me see.",
+"I've been telling you to duck. You all ducked!",
+"No bandages needed. Pack them away dry.",
+"Not a scratch. My old captain never managed that.",
+"Nobody's hurt. I'm proud of you, kid. There.",
+"Not even a bruise? I always get a bruise.",
+"No wounds. So the drilling did some good, kid."
 ],
 "woman": [
 "Nobody's bleeding? Somebody's been listening to me, then.",
 "Remember how you stood today, kid. Not a mark on you.",
-"I've seen easier fights cost us a friend."
+"I've seen easier fights cost us a friend.",
+"No blood, no limping. Let me enjoy it a moment.",
+"Not a scratch on me either. I did check.",
+"Not a scratch. I worried myself sick for that?",
+"Untouched, kid. You moved your feet at last.",
+"I've no wounds to clean. What do I do now?",
+"Did they even touch you, kid? No? Good.",
+"We came through without a scratch. Enjoy it, kid."
 ]
 },
 "after/Over quickly": {
@@ -1693,36 +1791,78 @@
 "man": [
 "You're not done, {n}. I've plenty more to show you.",
 "I've had worse, {n}, and I'm still grumbling.",
-"Let me press on it, {n}. This will hurt."
+"Let me press on it, {n}. This will hurt.",
+"Talk to me, {n}. Tell me anything at all.",
+"Don't look at the wound, {n}. Tell me about home.",
+"You did nothing wrong, {n}. They were quick.",
+"I've seen people walk again after worse, {n}.",
+"What's the best meal you've had, {n}? Tell me slowly.",
+"What were you going to do tomorrow, {n}? Tell me.",
+"I'll tell you about my worst fight, {n}. Listen to me."
 ],
 "woman": [
 "Small breaths, {n}. Small. That's the way.",
 "I've buried enough friends, {n}. I won't bury you.",
-"Don't try to sit up, {n}. I've got you."
+"Don't try to sit up, {n}. I've got you.",
+"Hold my wrist, {n}. Tight as you like.",
+"I was frightened too, {n}, when it was me lying there.",
+"Groan all you want, {n}. Just don't sleep yet.",
+"No apologising, {n}. Anybody can get knocked down.",
+"I've got all day, {n}. Just lie still.",
+"Can you hear me, {n}? Say something rude.",
+"Be as scared as you like, {n}. I'm holding on."
 ]
 },
 "after/I got hurt": {
 "man": [
 "I'm up, kid. Go and see to the others.",
 "That'll ache whenever it rains.",
-"You didn't panic when I fell. I noticed."
+"You didn't panic when I fell. I noticed.",
+"Down I went. I thought that was it, kid.",
+"I warned you all about that. Then I fell for it.",
+"How long was I on the ground? Be honest.",
+"Don't tell the recruits I got knocked down.",
+"I heard you calling me, kid. That got me up.",
+"I fell like a sack. Never fall like that, kid.",
+"I nearly stayed down, kid. It was tempting."
 ],
 "woman": [
 "Don't fuss. Just pass me a bandage.",
 "See how I fell, kid? Chin tucked. Do that.",
-"Getting up took longer this time. I don't like it."
+"Getting up took longer this time. I don't like it.",
+"I'm hurt, but I'm standing. Where's my pack?",
+"Getting knocked flat still embarrasses me.",
+"I was scared down there, kid. I don't mind saying.",
+"Did I say anything foolish while I was down?",
+"Walk behind me a while, kid. I might wobble.",
+"I left myself wide open. I know better than that.",
+"I lay there listening for you lot. You sounded all right."
 ]
 },
 "after/It was very close | Nearly fell": {
 "man": [
 "Did you see what I did wrong, kid? Good.",
 "I thought of my old friends just then. Nearly joined them.",
-"Ten years ago I'd have dodged that."
+"Ten years ago I'd have dodged that.",
+"My hands are shaking. That nearly finished me.",
+"I got lazy. It nearly cost me.",
+"They nearly had me. Stand closer next time, kid.",
+"I nearly went down. Can we walk slowly for a bit?",
+"I nearly died with a letter still unsent.",
+"Too close. I'm training with the recruits tomorrow.",
+"I can still hear my heart. They almost had me."
 ],
 "woman": [
 "I stepped late, kid. Don't you ever step late.",
 "Too near, that. I lost my teacher that way.",
-"They nearly had me, and you're only half trained."
+"They nearly had me, and you're only half trained.",
+"They almost got me. I'm angry about it.",
+"I felt that go right past me. Too close.",
+"I nearly fell, and I was too proud to shout.",
+"Hold my arm a moment. They almost had me.",
+"They nearly dropped me. I'll hang back a bit.",
+"I saw it coming and nearly couldn't move. Nasty feeling.",
+"They nearly got me. Show me how you dodge, kid."
 ]
 },
 "after/Barely standing | On their last strength": {
@@ -1741,24 +1881,52 @@
 "man": [
 "I was frightened of that leader, kid. You're allowed to be.",
 "Their leader's down. I wish my old mates had seen.",
-"Their leader's beaten. Is everybody up? Count again."
+"Their leader's beaten. Is everybody up? Count again.",
+"I got their leader. Let's go home, kid.",
+"I waited till their leader got tired. Try it, kid.",
+"That last blow on their leader was mine. My shoulder knows.",
+"You wore their leader down, kid. I only finished it.",
+"I beat their leader. I don't feel like cheering.",
+"Their leader's done. Nobody else has to get hurt today.",
+"Their leader went down, and I nearly said sorry."
 ],
 "woman": [
 "Their leader's down. The next one's yours, kid.",
 "Another leader I've outlived. We can go now.",
-"Strike a leader while they're giving orders, kid. It works."
+"Strike a leader while they're giving orders, kid. It works.",
+"Their leader thought I was too old. I wasn't.",
+"Their leader was good, kid. I got lucky at the end.",
+"I felled their leader, kid. Ask me how, later.",
+"I shouted when I hit their leader. I never shout.",
+"I've a bruise from their leader. They got worse from me.",
+"I'll dream about that leader tonight. I always do, after.",
+"My old captain's trick still works on leaders. I'll teach you."
 ]
 },
 "after/Torv did most of it": {
 "man": [
 "I'm running out of things to teach you, {n}.",
 "Did you all watch {n}? Do it like that.",
-"Show me your hands, {n}. You'll have blisters after that."
+"Show me your hands, {n}. You'll have blisters after that.",
+"You can stop now, {n}. You've beaten nearly all of them.",
+"Did you hear me shouting, {n}? You fought better without it.",
+"Let {n} set the pace now. They fought hardest.",
+"I'd trust you with my back, {n}, after that fight.",
+"Hang back in the next fight, {n}. We'll manage.",
+"{n} fought for three. I'm glad they're ours.",
+"{n} did most of it. I've never been so idle."
 ],
 "woman": [
 "You left me nothing to correct, {n}. Annoying.",
 "I hardly had to lift my arm, {n}. Suits me.",
-"{n} carried us today. See that they eat something, kid."
+"{n} carried us today. See that they eat something, kid.",
+"I used to fight like {n}. I miss it a bit.",
+"Look round, {n}. Most of this is your doing.",
+"{n} did nearly all that. We should help more, kid.",
+"Call us over, {n}. You needn't fight them all yourself.",
+"I was watching {n} fight and nearly forgot my own.",
+"You've got stronger, {n}. You beat most of them yourself.",
+"Thank {n}, all of you. They did most of it."
 ]
 },
 "after/Torv felled one after another": {
@@ -1813,12 +1981,26 @@
 "man": [
 "In my day they fell down for that.",
 "Don't lose heart, kid. A good hit shows later.",
-"I put everything in that hit, and they stood there."
+"I put everything in that hit, and they stood there.",
+"Best hit I've landed in ages. They barely blinked.",
+"I hit them clean, kid. Some just take longer.",
+"My old captain would've cheered that hit. They didn't fall.",
+"Did you see my hit, kid? Learn it anyway.",
+"I hit them perfectly, then stood waiting for the fall.",
+"Lovely hit, that. I did expect them to fall over.",
+"Perfect hit, and I turned away too soon. Don't, kid."
 ],
 "woman": [
 "I've nothing better than that, kid. Help me.",
 "Hit where I hit, kid. They felt that.",
-"Don't stop to admire it, kid. They're still standing."
+"Don't stop to admire it, kid. They're still standing.",
+"Hit twice, kid. My best didn't drop them.",
+"They were tough, kid. I couldn't have hit them better.",
+"Somebody tell me that was a good hit. They stayed up.",
+"I thought I'd missed. No, I hit them perfectly.",
+"I was sure that hit had finished them. I'd have bet.",
+"Nothing wrong with that hit. I've gone over it twice.",
+"When I land a hit like that, kid, finish them."
 ]
 },
 "after/Worn down at last | Poison, fire or bleeding did it": {
@@ -1909,24 +2091,52 @@
 "man": [
 "Run, kid! I'll grumble about it later!",
 "Faster! If I can do it, you can!",
-"Elbows in, kid, breathe, and run!"
+"Elbows in, kid, breathe, and run!",
+"Don't look back, kid! Run!",
+"Run now! I'm right behind you!",
+"Get ahead of me, kid! Run!",
+"Short steps, quick steps! Run, all of you!",
+"Never mind my knees! Run!",
+"We'll try them another day! Run, kid!",
+"I've seen enough! Turn round and run!"
 ],
 "woman": [
 "Drop the pack, kid! Run!",
 "I got old by running, kid. Move!",
-"Nobody's being brave today! Off, the lot of you!"
+"Nobody's being brave today! Off, the lot of you!",
+"Leave them, kid! Run!",
+"Watch your feet and run!",
+"Don't wait for me, kid! Go!",
+"Who's still fighting? Stop it! Run!",
+"Help whoever's limping! Now run!",
+"You can be ashamed tomorrow! Run!",
+"Save your breath, kid! No talking, run!"
 ]
 },
 "home/A good quest": {
 "man": [
 "Note what went right today, kid. People only note mistakes.",
 "I've nothing to grumble about. Worrying.",
-"Won it clean. Same drill tomorrow, kid."
+"Won it clean. Same drill tomorrow, kid.",
+"You listened out there, kid. It won us the job.",
+"I worried for nothing. I like that.",
+"I saw you look behind you, kid. Good win.",
+"That's how we used to win, in my old company.",
+"Won, and nobody badly hurt. Don't get careless now, kid.",
+"Good win. Who wants to talk it through with me?",
+"Good job, that. I'd have hired you lot myself."
 ],
 "woman": [
 "You've stopped rushing, kid. That's why we won.",
 "My teachers would've enjoyed that win.",
-"Good win. Stretch now, or you'll be stiff."
+"Good win. Stretch now, or you'll be stiff.",
+"We won. You hardly needed me, kid. I'm pleased.",
+"You waited for each other out there. That won it.",
+"I had a telling-off ready. I don't need it.",
+"That was a tidy win. Nearly tidy.",
+"We won. Go and tell the young ones how.",
+"I kept waiting for it to go wrong. It didn't.",
+"Enjoy this win, kid. I never used to let myself."
 ]
 },
 "home/We won, but it cost us": {
@@ -1945,12 +2155,26 @@
 "man": [
 "We got beaten. Sleep first, kid, then blame.",
 "Beaten. I hated that walk back.",
-"I wanted that win for you, kid."
+"I wanted that win for you, kid.",
+"Don't hang your head, kid. They beat me too.",
+"We lost. Tomorrow we'll walk through it, step by step.",
+"Nobody blames the young ones for this. Hear me?",
+"I'm sore about losing. Leave me be a while.",
+"I thought I knew how to win that one.",
+"It still hurts to lose, kid. Even at my age.",
+"We lost. Come and sit with me, kid."
 ],
 "woman": [
 "We lost. Eat something anyway, kid.",
 "What would you change, kid? We lost that somewhere.",
-"I've lost bigger jobs."
+"I've lost bigger jobs.",
+"We lost, kid. Don't go off by yourself tonight.",
+"I told you wrong for that one. I'm sorry.",
+"I used to cry when we lost, kid. Go on.",
+"We failed. I'll tell the others. You rest.",
+"I keep seeing the moment I lost us that one.",
+"No quarrelling over who lost it. I won't have it.",
+"You'll lose again, kid. I'll sit with you then too."
 ]
 },
 "home/We turned back in time": {
@@ -2029,60 +2253,130 @@
 "man": [
 "Did you even stop for breath, {n}? You fought nonstop.",
 "Give {n} an easy day, kid. They fought for everyone.",
-"I was ready to step in, {n}. You just kept fighting."
+"I was ready to step in, {n}. You just kept fighting.",
+"You fight like you're alone, {n}. You're not.",
+"All that fighting, {n}. Sit before your legs go.",
+"I felt old watching {n} do all that fighting.",
+"Leave some of the fighting for me, {n}. I'll rust.",
+"I'd have been proud to fight like that, {n}.",
+"{n} fought so many, I forgot to be nervous.",
+"I owe you a quiet day, {n}. You did the fighting."
 ],
 "woman": [
 "Rest your arms, {n}. You did most of the fighting.",
 "I used to do all the fighting too, {n}. Pace yourself.",
-"Share the fighting out, kid. {n} had far too much."
+"Share the fighting out, kid. {n} had far too much.",
+"You may shake later, {n}. That's only the fighting.",
+"{n} won most of that for us. Has anyone told them?",
+"Don't fight that hard every time, {n}. You'll wear out.",
+"I had advice for {n}. They were too busy fighting.",
+"Were you protecting me, {n}? You hardly let me fight.",
+"The recruits should hear how {n} fought. I'll tell them tonight.",
+"Somebody in my old company fought like {n}. I miss them."
 ]
 },
 "home/Torv took the blows for us": {
 "man": [
 "You'll ache tomorrow, {n}. Blows like that come back late.",
 "That used to be me in front, {n}. Thank you.",
-"After the third blow, {n}, step back. Let me in."
+"After the third blow, {n}, step back. Let me in.",
+"{n} took those blows for us. Carry their pack, somebody.",
+"Did you think I couldn't take a blow, {n}?",
+"I never asked {n} to take my blows. They just did.",
+"You kept the blows off us, {n}. I saw.",
+"I shouted at {n} to get back. They stayed in front.",
+"You can shield us and still duck, {n}. Try it.",
+"I saw {n} shielding us. I couldn't get there in time."
 ],
 "woman": [
 "Bend your knees, {n}, when you take blows for us.",
 "I've buried friends who stood in front, {n}. Be careful.",
-"I'm supposed to shield you, {n}. Not the other way."
+"I'm supposed to shield you, {n}. Not the other way.",
+"{n} took what was coming to me. I feel awful.",
+"Tell us when you've had enough blows, {n}. Please.",
+"Nobody hurry {n} today. They shielded all of us.",
+"{n} got hit so we didn't. Remember it, kid.",
+"I've a good salve for bruises, {n}. You shielded us all.",
+"When you shield us, {n}, roll with the blows. I'll show you.",
+"{n} shielded the lot of us. Has anybody said thank you?"
 ]
 },
 "home/What a moment Torv had": {
 "man": [
 "Do it slower, {n}. I want to see how.",
 "I forgot to shout advice at {n}. That was something.",
-"I'm stealing that move, {n}."
+"I'm stealing that move, {n}.",
+"{n}, I stood there with my mouth open.",
+"I'll still be talking about {n} when I'm ninety.",
+"How long have you been practising that, {n}?",
+"I wish my old friends had seen that, {n}.",
+"Did you see {n}, kid? Tell me you saw.",
+"The young ones will all try that now, {n}.",
+"Remember how that felt, {n}. You'll want it again."
 ],
 "woman": [
 "All my years, {n}, and I've never seen that done.",
 "Don't try that again, {n}. My heart won't take it.",
-"I never taught you that, {n}. Who did?"
+"I never taught you that, {n}. Who did?",
+"{n}, that was better than I ever managed.",
+"You frightened me, {n}. Then you amazed me.",
+"After that, I'll worry less about {n}. A little less.",
+"You'll be teaching me soon, {n}, if you fight like that.",
+"What were you thinking, {n}, just before you did that?",
+"My old company would've bought you supper for that, {n}.",
+"I'm too old to learn that, {n}. I still want to."
 ]
 },
 "home/I'm hurt": {
 "man": [
 "I'm bleeding, kid. Walk slowly beside me.",
 "Press hard on the wound, kid. Harder.",
-"I've patched myself up too often. Get me somebody proper."
+"I've patched myself up too often. Get me somebody proper.",
+"I need the healer. I'll even do as I'm told.",
+"I've lost some blood, kid. Talk to me.",
+"I hid this wound half the way home. Stupid.",
+"Get me to the healer before I turn stubborn.",
+"Will you stay while the healer sews me up, kid?",
+"I'm hurt. Don't let the recruits crowd round.",
+"I'm bleeding, and I'm tired. Help me to the healer."
 ],
 "woman": [
 "Fetch the healer, kid. And don't fuss.",
 "I was slow, kid. Now I need the healer.",
-"This won't mend by itself. Healer, please."
+"This won't mend by itself. Healer, please.",
+"I'm hurt worse than I told the others.",
+"Don't send me to bed, kid. Send me the healer.",
+"I need the healer, and I need you calm.",
+"Wounds hurt more than they used to. Where's the healer?",
+"I'm wounded, kid. Somebody can fuss over me now.",
+"Wounded again. I really thought I'd dodged that.",
+"Tell the healer it's deep. I'm not exaggerating."
 ]
 },
 "home/Torv is hurt": {
 "man": [
 "Sit {n} down, kid, and press that cloth tight.",
 "Somebody run ahead. {n} needs stitching.",
-"I should've stopped that, {n}. I'm sorry you're hurt."
+"I should've stopped that, {n}. I'm sorry you're hurt.",
+"You'll mend, {n}. I've seen worse wounds close up.",
+"Hot water for {n}, and wake the healer.",
+"Mind the doorway, kid. {n} is badly hurt.",
+"I'll sit with {n} tonight. Where's the healer?",
+"Don't believe {n} if they say they're fine. They're bleeding.",
+"{n} got hurt right beside me. I was too slow.",
+"Wash {n}'s wound before you wrap it, kid."
 ],
 "woman": [
 "Stop being brave, {n}. Go to the healer.",
 "Healer for {n}, and be quick about it!",
-"Breathe slowly, {n}. We'll get you to the healer."
+"Breathe slowly, {n}. We'll get you to the healer.",
+"I tied up {n}'s wound. The healer should do it properly.",
+"You scared me, {n}. Let the healer see you.",
+"Stay with {n}, kid. I'll find the healer.",
+"Don't say sorry for bleeding, {n}. Come to the healer.",
+"I won't eat until the healer's seen {n}.",
+"{n} usually walks it off. Not this time. Healer!",
+"I'll do {n}'s chores till the healer says they've mended."
 ]
 },
 "home/I nearly died": {
@@ -2113,12 +2407,26 @@
 "man": [
 "Full pay, kid. Count it again anyway.",
 "The full pay! Keep that client, kid.",
-"Full pay, kid. You struck a decent bargain there."
+"Full pay, kid. You struck a decent bargain there.",
+"I was ready for an argument. They paid it all.",
+"Full pay. Lock it away before you celebrate.",
+"All of it. Somebody thinks we're worth it, kid.",
+"I've been cheated often enough. Not today. Full pay.",
+"The whole sum. Now settle what we owe, kid.",
+"Full pay. I used to have to beg for half.",
+"Full pay. Let the recruits hold the purse a minute."
 ],
 "woman": [
 "Full pay. Put some by for new boots, kid.",
 "All of it? My old company seldom saw that.",
-"Full pay. I can stop fretting about winter."
+"Full pay. I can stop fretting about winter.",
+"Full pay. Write and thank them, kid. It helps.",
+"Full pay. Next time, ask for more, kid.",
+"They paid us properly. I've stopped scowling.",
+"Did you bite one, kid? Full pay makes me suspicious.",
+"They paid all of it. That's good manners.",
+"Full pay. Put a bit aside for the healer, kid.",
+"The whole pay's here. I held the purse all the way."
 ]
 },
 "home/Part of the pay": {
@@ -3827,6 +4135,88 @@
 "Learn the cook's name first. The week goes easier.",
 "I worry about you lot when I'm lent out.",
 "You go next time, kid. It'll do you good."
+]
+},
+"skill/own-page | On their own page, whatever they are good at": {
+"man": [
+"You're carrying too much alone, kid. Hand some over.",
+"Are the young ones scared of me? Be honest.",
+"Ask me things while I'm still here, kid.",
+"I dreamt about my old captain again. Still shouting.",
+"I was wrong about you. Don't make me say how.",
+"Learn what the quiet ones like to talk about.",
+"Stand still, kid. You're tiring me out."
+],
+"woman": [
+"Breathe out, kid. You're holding it in again.",
+"Nobody tells me the gossip any more. What've you heard?",
+"Who looks after you, kid? I do wonder.",
+"They've gone all polite around me. Make them stop.",
+"Which recruit do you worry about most? I've got mine.",
+"Teach me something today, kid. I'd like a change.",
+"I'm practising being patient. Go on, test me."
+]
+},
+"skill/put-to-work | The leader gives them a job, whichever it is": {
+"man": [
+"I'll do it slowly. Then it stays done.",
+"That was a clear order, kid. You're learning.",
+"Give me a moment. My back needs to warm up.",
+"Still trust me with work, do you? Good.",
+"Don't hover, kid. I'll shout if I'm stuck.",
+"If there's a newer way, show me. I'll try it.",
+"I'll get started. You go and rest your voice."
+],
+"woman": [
+"Next time, tell me why as well. It helps.",
+"Good. I go stiff when nobody needs me.",
+"I'll ask the young ones for help. They like that.",
+"Yes. And I'll sit down when I need to.",
+"If I get it wrong, kid, watch how I fix it.",
+"All right. I'm fussy, mind.",
+"Give the easy jobs to whoever's tired. I'm not."
+]
+},
+"skill/sent-on-a-quest | Put in the squad, whatever they are good at": {
+"man": [
+"You still pick me. I'd wondered, kid.",
+"Fill the water skins the night before. Everybody forgets.",
+"We go at my pace. Nobody gets blisters that way.",
+"I'll be back. You've still got things to learn.",
+"Good. I sleep better on the ground.",
+"I've lost friends on easy jobs. I'll be careful.",
+"Show me the map before I go, kid."
+],
+"woman": [
+"Tell me the worst part now, kid. Not later.",
+"I'm slow uphill. Plan for it.",
+"I won't be brave out there, kid. I'll be careful.",
+"I'll tell you everything we did wrong, after.",
+"Wake me early. I hate setting off in a rush.",
+"I said I was done with the road. I lied, kid.",
+"Is anybody nervous about going? Send them to me."
+]
+},
+"skill/everyday-remark | Now and then, in the fort": {
+"man": [
+"I'm older than my captain ever got. Feels strange.",
+"When the young ones whisper, something's broken.",
+"I ought to learn that new card game.",
+"Somebody asked my advice. Then they actually took it.",
+"No running on the stairs. I mean it.",
+"That was meant to be a short nap.",
+"I heard a good joke. My old friend would've loved it.",
+"I slammed doors too, at their age."
+],
+"woman": [
+"Some kid asked if I ever get scared. Often.",
+"I was going to tell somebody something. Who was it?",
+"If you get lost, kid, stop walking. Then think.",
+"They sing that old marching song all wrong.",
+"I was too hard on one of them. I'll say sorry.",
+"Should I let them win at dice? No. They'd notice.",
+"I want a long sit in the sun.",
+"My old tent mate snored. I sleep badly without it."
 ]
 }
 },

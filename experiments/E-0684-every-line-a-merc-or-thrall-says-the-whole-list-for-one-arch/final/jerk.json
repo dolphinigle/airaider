@@ -305,12 +305,26 @@
 "man": [
 "This could hurt. Don't come crying to me.",
 "Keep your guard up, butterfingers. I mean it.",
-"If I go down, don't stand there gawping."
+"If I go down, don't stand there gawping.",
+"If it gets nasty, don't hide behind me.",
+"Who's the slowest? I'm worried about you, you slug.",
+"This could go badly. I blame you already.",
+"Get hurt and you're still walking home.",
+"Somebody might bleed. Not on my things, please.",
+"Look where you're going today. You never do.",
+"Rough job. Did any of you even sleep?"
 ],
 "woman": [
 "You bruise like a pear. Get behind me.",
 "Tell me to be careful and I'll bite.",
-"Did you pack bandages? Of course you didn't."
+"Did you pack bandages? Of course you didn't.",
+"Nervous? You should be. You're all careless.",
+"If you get hurt showing off, not my problem.",
+"Anyone who faints, I'm stepping over you.",
+"Less chatter, more looking. This one's risky.",
+"One scratch on me and you'll all hear about it.",
+"This one smells like trouble. So do you lot.",
+"Who's watching my back? Not you. Somebody decent."
 ]
 },
 "out/Somebody will likely get hurt": {
@@ -329,12 +343,26 @@
 "man": [
 "I'm not sorry for anything I've said. Stay upright.",
 "Stop eyeing me like I'm already bleeding, you ghoul.",
-"Shout if you're hit, you proud donkey."
+"Shout if you're hit, you proud donkey.",
+"One of us gets hurt. It'd better not be me.",
+"Don't you dare be brave today, any of you.",
+"Who agreed to this? Somebody's going to bleed.",
+"If it's me, no weeping. You'd sound awful.",
+"I don't like any of you. Come back anyway.",
+"If it's me, nobody gets my bed.",
+"I've been foul to all of you. Don't die on that."
 ],
 "woman": [
 "If it's you, I'll be furious.",
 "Somebody's getting carried home. Eat less, all of you.",
-"Get hurt and I'm never speaking to you again."
+"Get hurt and I'm never speaking to you again.",
+"If you're the one hit, scream. Don't be polite.",
+"If it's me, I'll moan at you for weeks.",
+"I've still got insults for all of you. Come back.",
+"If I'm hurt, no clumsy hands on me.",
+"Somebody'll get hurt, and I'll have to be nice. Ugh.",
+"Not you. You still owe me an argument.",
+"There's a knot in my stomach. Shut up."
 ]
 },
 "out/A hard quest | One of the hard ones on the board": {
@@ -365,24 +393,52 @@
 "man": [
 "They said I'd never be any use. Idiots.",
 "Don't help me. You'll ruin it.",
-"I've waited ages for one like this. Hurry up!"
+"I've waited ages for one like this. Hurry up!",
+"My kind of job. Try to look grateful.",
+"Watch closely. You'll never be this good.",
+"Who laughed at how I do things? Laugh now.",
+"This one's mine. Hands off.",
+"They need what I know. Hurts, doesn't it?",
+"For once you've brought the right person. Me.",
+"I almost pity them. They're getting me."
 ],
 "woman": [
 "Don't explain it to me. I know this.",
 "I'm the best here. Argue, I dare you.",
-"Finally, you need me. Say it."
+"Finally, you need me. Say it.",
+"I was born for this job. You're just company.",
+"Made for me, this. Try not to sulk.",
+"My job, my rules.",
+"If I botch one this easy, don't you dare laugh.",
+"This job's got my name on it. Yours isn't.",
+"At last, a job that isn't beneath me.",
+"Pity the rest of you. This one only suits me."
 ]
 },
 "out/It worries me | They're bad against this": {
 "man": [
 "You'll have to do my share. Don't botch it.",
 "Why send me? I'm rubbish against these.",
-"I'm no good here. Don't you pat me."
+"I'm no good here. Don't you pat me.",
+"I'll look a fool out there. Enjoy it, vultures.",
+"You could've brought anybody else. Anybody!",
+"I'm not scared. I'm just no use here.",
+"Somebody have a better idea than mine. For once.",
+"Wrong job. Not my fault.",
+"When I fail at this, blame whoever picked me.",
+"I slept badly over this job. Thanks for that."
 ],
 "woman": [
 "I'm useless on this one. Laugh and I'll kick you.",
 "Wrong job for me. Whose stupid idea was it?",
-"This lot won't feel a thing from me. Happy?"
+"This lot won't feel a thing from me. Happy?",
+"I hate this job. It makes me look bad.",
+"Anyone who counts my misses gets a slap.",
+"I'd be brilliant anywhere else. Remember that.",
+"Go on, say it. I'm the weak one today.",
+"I should've refused this one.",
+"One clever remark about my chances and I'm going home.",
+"Whoever said I'd manage this lot needs a slap."
 ]
 },
 "out/The client wants my skill | An odd job, just right for them": {
@@ -437,12 +493,26 @@
 "man": [
 "Send me back to my work, you dolt!",
 "I can't fight, so quit slapping my back.",
-"I'll shout at them. You do the hitting, brute."
+"I'll shout at them. You do the hitting, brute.",
+"Whoever put me in a fight needs their head examined.",
+"I hit somebody once. I broke my own thumb.",
+"I can't fight. Laugh now, get it over with.",
+"You lot fight. I'll point out your mistakes.",
+"Fighting's your job. Why am I here?",
+"My hands are shaking. Mention it and you're dead.",
+"If I die, it's your fault."
 ],
 "woman": [
 "I can't fight. What's your excuse?",
 "You're sending me to fight? Are you drunk?",
-"I learned a trade, not punching. Stand in front."
+"I learned a trade, not punching. Stand in front.",
+"I can't fight. Anyone smirking can walk home.",
+"I'll be hiding. Don't you dare point at me.",
+"I've only ever slapped people. Does that count?",
+"What if they come at me first, genius?",
+"I'm worth more than you brutes. Protect me.",
+"Fight? Me? Rubbish idea.",
+"Nobody ever bothered to show me how to fight. Typical."
 ]
 },
 "out/A job for my own people": {
@@ -1645,24 +1715,52 @@
 "man": [
 "We won. Wipe that look off your face.",
 "Sloppy, the lot of you. Sloppy!",
-"Who taught you to fight? Get your money back."
+"Who taught you to fight? Get your money back.",
+"We won, but you were all in my way.",
+"Somebody screamed in my ear. Who was it?",
+"Were you aiming at them or at me?",
+"I've won fights with better company than this.",
+"Done. Hurry up, I want my supper.",
+"They had the nerve to attack me. Me!",
+"Don't grin yet. There could be more, you clot."
 ],
 "woman": [
 "You lot breathe like cows. It's embarrassing.",
 "Which one of you kept shoving me?",
-"I carried you. Again."
+"I carried you. Again.",
+"Won it. You're welcome.",
+"One of them spat at me. I'm still cross.",
+"Who shouted orders at me? Never do that again.",
+"We won, and it took you lot forever.",
+"Is that the best they had? I got dressed for this?",
+"Don't hug me. We only won a fight.",
+"I had a plan. You all trampled it."
 ]
 },
 "after/Nobody was hurt": {
 "man": [
 "No wounds? Then you can walk faster, lazybones.",
 "Nobody hurt. I wasn't worried, so don't ask.",
-"All in one piece. Pity about your faces."
+"All in one piece. Pity about your faces.",
+"Not a scratch. So what was all the screaming about?",
+"I expected at least one of you to trip.",
+"Turn round. No blood? Fine, be smug.",
+"No wounds. Don't get cocky, you turnips.",
+"You're all unhurt. I won't say I'm pleased.",
+"Not one wound. They must've been half blind.",
+"Nobody got hit. Now I can be rude again."
 ],
 "woman": [
 "Not one scratch? Were you lot hiding?",
 "Nobody's bleeding, so nobody gets to moan.",
-"You're all fine? Even you?"
+"You're all fine? Even you?",
+"All that worrying, and you're all fine. Selfish.",
+"Not a drop of blood. Who taught you that? Me.",
+"Nobody's limping? Check again. I don't trust you.",
+"I bet money one of you would bleed. Thanks.",
+"I didn't get hit. The rest of you copied me.",
+"No blood on anyone? Then why do you smell so bad?",
+"I've looked you all over. Not one bruise. Annoying."
 ]
 },
 "after/Over quickly": {
@@ -1693,36 +1791,78 @@
 "man": [
 "Who told you to be brave, {n}? Blockhead.",
 "I'm not leaving, {n}. Moan all you like.",
-"Lie still, {n}. I'm trying to help, you dolt."
+"Lie still, {n}. I'm trying to help, you dolt.",
+"Look at me, {n}. Not them. Me.",
+"Die and I'll say awful things about you, {n}.",
+"Insult me, {n}. Come on, anything. Talk.",
+"You frightened the life out of me, {n}, you pig.",
+"I take back the last thing I called you, {n}.",
+"You're heavy, {n}. Help me a bit.",
+"Shut up and hold on to me, {n}."
 ],
 "woman": [
 "Get up, {n}. You look ridiculous down there.",
 "{n}, you idiot, why didn't you duck?",
-"Breathe, {n}. Even you can manage that."
+"Breathe, {n}. Even you can manage that.",
+"Don't you close your eyes on me, {n}. Rude.",
+"{n}, you're bleeding. Let me look, and don't argue.",
+"I'll be so angry if you die, {n}.",
+"Quit apologising, {n}. Just lie there.",
+"I was mean to you, {n}. Live, and I'll continue.",
+"I'm not carrying your bag for ever, {n}. Get better.",
+"Quit bleeding, {n}. You're scaring me, you selfish lump."
 ]
 },
 "after/I got hurt": {
 "man": [
 "Took you long enough to notice I was down!",
 "Did I yell? You heard nothing. Understood?",
-"Enough fussing, you hens. I'm on my feet."
+"Enough fussing, you hens. I'm on my feet.",
+"I got flattened while you lot admired the view.",
+"Who stepped over me? I felt that.",
+"It hurts. Somebody be useful.",
+"I was down there ages. Were you having a chat?",
+"Give me your arm. Don't make a thing of it.",
+"I thought I'd had it. Shut up, I did.",
+"They hit me from behind, the cowards."
 ],
 "woman": [
 "Not one of you caught me. Typical.",
 "What are you staring at? I got up.",
-"I went down. Say one word. Go on."
+"I went down. Say one word. Go on.",
+"Ow. Nobody touch me. Ow!",
+"I got knocked flat covering for you lot.",
+"Laugh at my fall and you'll have one too.",
+"I'm bleeding, and it's ruined my whole mood.",
+"I'm up. I feel sick. Walk slower.",
+"That's the last time I trust any of you.",
+"They got lucky with me. Once."
 ]
 },
 "after/It was very close | Nearly fell": {
 "man": [
 "Lose that worried face. It doesn't suit you.",
 "I'm not shaking. You're shaking.",
-"Fat lot of use you were! I almost dropped!"
+"Fat lot of use you were! I almost dropped!",
+"My legs have gone soft. Look somewhere else.",
+"I nearly died looking at your ugly faces.",
+"Did anyone even see how close that was?",
+"Give me a minute. Not a word.",
+"I was nearly down, and you were miles away.",
+"I got careless. Repeat that and I'll deny it.",
+"Too close. I want somebody better beside me."
 ],
 "woman": [
 "Where were you? I needed you there!",
 "Don't pat me. I didn't fall, did I?",
-"One more inch, you clowns. One inch!"
+"One more inch, you clowns. One inch!",
+"My heart's going like mad. Don't listen to it.",
+"Somebody give me some water. I nearly fell. Hurry!",
+"I'm still up. Were you hoping for my blanket?",
+"I nearly called for help. I'm disgusted with myself.",
+"You'd have cried if I'd gone down. Admit it.",
+"Close. Far too close. I blame all of you.",
+"I nearly fell, and my last words would've been filthy."
 ]
 },
 "after/Barely standing | On their last strength": {
@@ -1741,24 +1881,52 @@
 "man": [
 "Worthless, am I? I got their leader!",
 "Big boss, soft as butter. Embarrassing.",
-"Their leader's finished. I did that, not you."
+"Their leader's finished. I did that, not you.",
+"Last blow, mine. Argue about the rest.",
+"Anyone who says you softened them up first is lying.",
+"Who's beaten their leader? Say my name.",
+"Their leader's dead, and my hands won't settle. Don't look.",
+"Everyone who called me all talk, I beat their leader.",
+"You all said leave their boss to somebody better. Ha!",
+"One blow from me and their boss shut up for good."
 ],
 "woman": [
 "Their leader was worse than ours. Just about.",
 "Tell everybody I got their leader. Spell me right.",
-"Useless leader. Went down like the rest."
+"Useless leader. Went down like the rest.",
+"Their boss never even looked at me. Big mistake.",
+"Write home about it. I killed their leader.",
+"Job's over. I ended it. You dawdled.",
+"Their leader was all shouting. I shout better.",
+"I hit their leader last, so I get paid first.",
+"My old neighbours should've seen me beat that leader.",
+"I want a statue for beating their leader. A big one."
 ]
 },
 "after/Torv did most of it": {
 "man": [
 "Fine, {n}. You were good. Don't make me repeat it.",
 "You made me look slow, {n}. I hate you.",
-"{n} carried you lot. Me too, so shut up."
+"{n} carried you lot. Me too, so shut up.",
+"{n} fought. The rest of you got under my feet.",
+"Leave me a few, {n}. I'm getting bored.",
+"Get your breath back, {n}. You sound dreadful.",
+"Look at {n}, then look at yourselves. Shameful.",
+"Nobody likes a swot, {n}. Good fighting, though.",
+"Give {n} some water, you idle lot.",
+"I blinked and {n} had beaten half of them. Disgusting."
 ],
 "woman": [
 "Nearly all your work, {n}. Don't get smug.",
 "Now {n} will be unbearable all week.",
-"Why did {n} do all the work, you slugs?"
+"Why did {n} do all the work, you slugs?",
+"Were we even needed, {n}? Don't answer that.",
+"Ease off, {n}. You'll be useless in the next fight.",
+"Who made {n} so angry? Do it again.",
+"I was fighting too, {n}. Did you notice? No.",
+"{n} worked. You lot waved your arms about.",
+"You pushed past me to get at them, {n}. Manners!",
+"Fight beside me next time, {n}. The others are hopeless."
 ]
 },
 "after/Torv felled one after another": {
@@ -1813,12 +1981,26 @@
 "man": [
 "Fall over, you great pudding! That was perfect!",
 "Wipe off that smirk. You couldn't have dropped it either.",
-"I've dropped better than you with worse hits!"
+"I've dropped better than you with worse hits!",
+"I hit it perfectly. It just stood there, the cheat.",
+"Did you see my hit? Of course you didn't.",
+"Best hit of my life, wasted on that lump.",
+"That should've flattened anything. What was it made of?",
+"One perfect hit, and it had the cheek to carry on.",
+"I did everything right. Blame the enemy.",
+"Perfect hit, no result. Like working with you."
 ],
 "woman": [
 "Don't you laugh. That hit was perfect.",
 "Were you propping that one up? I hit it perfectly!",
-"Should've dropped. I'm furious, so keep away from me."
+"Should've dropped. I'm furious, so keep away from me.",
+"Perfect hit, and it didn't even say ouch.",
+"That one was too thick to know I'd hit it.",
+"Somebody say my hit was perfect. I'm waiting.",
+"Whoever finished that one, I'd done the hard part.",
+"You'd have missed it. I hit it dead centre.",
+"I hit it beautifully. Why was it still walking about?",
+"I want that hit remembered. Forget that it stayed up."
 ]
 },
 "after/Worn down at last | Poison, fire or bleeding did it": {
@@ -1909,24 +2091,52 @@
 "man": [
 "Legs, you lumps! Use them!",
 "Keep up, wheezy! I'm not coming back for you!",
-"Faster, you puddings! I'm not dying with you!"
+"Faster, you puddings! I'm not dying with you!",
+"Move, or I'll run right over you!",
+"I said run, not jog!",
+"Fight's lost! Argue about it later, you donkeys!",
+"Get off my heels and run!",
+"Quit looking back! They're ugly, we know!",
+"We're beaten! Out of my way!",
+"Anyone who trips, I'm blaming you! Run!"
 ],
 "woman": [
 "Run, you snails! Move!",
 "Whose stupid idea was this fight? Run!",
-"Don't wait for me, you fool! Run!"
+"Don't wait for me, you fool! Run!",
+"It's lost, you mules! Get out of here!",
+"Leave your rubbish behind and run!",
+"You run like you're asleep! Faster!",
+"Who's still fighting? Are you deaf? Run!",
+"Don't push me! Just run!",
+"I'm not getting killed for your pride! Go!",
+"Not that way, you dunce! Away from them!"
 ]
 },
 "home/A good quest": {
 "man": [
 "Even you couldn't ruin that one.",
 "Don't slap my back. We won, that's all.",
-"All in one piece? You lot got lucky."
+"All in one piece? You lot got lucky.",
+"We won and nobody's whining. Make it a habit.",
+"Home, whole, and still sick of your faces.",
+"That was almost fun. Shame about the company.",
+"We won. Now leave me alone till tomorrow.",
+"Too easy. Find us a proper job.",
+"You were all less awful than usual.",
+"I want a bath. Winners first, so move."
 ],
 "woman": [
 "Nobody's bleeding? You lot must've been hiding.",
 "Easy win. Now say I was brilliant.",
-"Not a scratch worth moaning about. You'll moan anyway."
+"Not a scratch worth moaning about. You'll moan anyway.",
+"We won. Where's my welcome, you lazy lot?",
+"They were rubbish. We were slightly less rubbish.",
+"Somebody fetch me a chair. I've been winning.",
+"It all went right. What am I meant to criticise?",
+"Clean win. Remember it, you won't get many.",
+"I'm unbearable when I win. Get used to it.",
+"No bad wounds, no excuses. You're all unpacking."
 ]
 },
 "home/We won, but it cost us": {
@@ -1945,12 +2155,26 @@
 "man": [
 "You lost it. I was just there.",
 "I told you we'd lose. Did you listen?",
-"We lost. Save your pity for somebody soft."
+"We lost. Save your pity for somebody soft.",
+"I hate walking home a loser.",
+"We were rubbish. Even me.",
+"They'll be laughing at us now. I can't stand it.",
+"I'd have won it with a better squad.",
+"Job's not done. So send us back, coward.",
+"I bragged about this job to everyone. Now look.",
+"We got beaten, and you're asking about my day?"
 ],
 "woman": [
 "You lot fight like wet bread.",
 "We lost! Whose brilliant plan was that?",
-"I hate losing. I hate losing with you more."
+"I hate losing. I hate losing with you more.",
+"We failed. Try cheering me up and I'll scratch.",
+"You picked the wrong squad. Look at them.",
+"I did my bit. Ask the others about theirs.",
+"We lost. I'm going to bed. Don't knock.",
+"I'm going over every mistake. Yours first.",
+"I made one mistake out there. You lot made hundreds.",
+"They beat us! Them! I'm ashamed of us."
 ]
 },
 "home/We turned back in time": {
@@ -2029,60 +2253,130 @@
 "man": [
 "What are you trying to prove, {n}? Fighting everybody?",
 "You made me look lazy, {n}. I'm not lazy.",
-"Fighting them all yourself, {n}? You'll drop dead, fool."
+"Fighting them all yourself, {n}? You'll drop dead, fool.",
+"{n}'s going to be unbearable after all that fighting.",
+"I had them, {n}. You barged in.",
+"Somebody feed {n}. They did your fighting for you.",
+"{n} fought nearly all of them. Cancel my compliments to you.",
+"I'm not polishing your boots for it, {n}. Good fighting.",
+"Pay {n} extra for all that fighting. Out of your purse.",
+"My weapon's hardly dirty, {n}. That's your fault."
 ],
 "woman": [
 "{n} fought. You lot were decoration.",
 "Greedy pig, {n}. I can fight too.",
-"Don't expect thanks for all that fighting, {n}."
+"Don't expect thanks for all that fighting, {n}.",
+"{n} does all the fighting and we're paid the same?",
+"Tired, {n}? Serves you right for hogging the fight.",
+"{n} fought like mad. Who upset them?",
+"I never got a turn, {n}.",
+"Without {n} you'd have lost. Say thank you.",
+"I'm not jealous of {n}. Who wants to fight that much?",
+"I was saving my strength, {n}. You wasted yours."
 ]
 },
 "home/Torv took the blows for us": {
 "man": [
 "Nobody stands in front of me, {n}. Why you?",
 "Let somebody else get hit for once, {n}, you show-off.",
-"Now I owe you, {n}. I hate that, you lump."
+"Now I owe you, {n}. I hate that, you lump.",
+"What were you thinking, {n}? Those weren't your blows.",
+"{n} got hit because you lot can't duck.",
+"I'd have dodged, {n}. You just stood there.",
+"Sit down before you drop, {n}, you daft lump.",
+"Get {n} a drink. Move, you useless lot.",
+"Did it hurt, {n}? Good. Learn to step aside.",
+"{n} took my blows. Now I've got to be polite."
 ],
 "woman": [
 "I didn't need shielding, {n}. Get that straight.",
 "{n} took your beating, you ungrateful lumps.",
-"You make a decent wall, {n}. Thick enough."
+"You make a decent wall, {n}. Thick enough.",
+"Who's looking after {n}? Must I do everything?",
+"Why get hit for me, {n}? I'm horrible to you.",
+"Shield me again, {n}, and I'll hit you myself.",
+"You're an idiot, {n}. I'm glad you're standing.",
+"{n} gets the best bed tonight. Argue with me.",
+"I'm saying this once, {n}. Thanks. Now go away.",
+"{n} took every blow. Did none of you think to help?"
 ]
 },
 "home/What a moment Torv had": {
 "man": [
 "I want to see that again, {n}. Slower, show-off.",
 "Pure luck, {n}. Nobody's that good. Are you?",
-"Everybody's going to praise you, {n}. It'll be unbearable."
+"Everybody's going to praise you, {n}. It'll be unbearable.",
+"Do that every time, {n}, or don't bother.",
+"{n} made the rest of you look like turnips.",
+"Don't bow, {n}. It was one good moment.",
+"Show me how, {n}. Privately. No smirking.",
+"Who are you, {n}, and where's the clumsy one?",
+"I've bored three people with your big moment already, {n}.",
+"You'll never manage that twice, {n}. Prove me wrong."
 ],
 "woman": [
 "Damn it, {n}, that was actually good.",
 "Where were you hiding that, {n}? I called you useless.",
-"Fine, {n}, you beat me today. Don't get comfortable."
+"Fine, {n}, you beat me today. Don't get comfortable.",
+"One great moment, {n}, and we'll hear about it for years.",
+"{n} was amazing. I know, I was shocked too.",
+"Did you practise that, {n}? You did, you sneak.",
+"I'd have done it better, {n}. Maybe. Probably not.",
+"{n} can do that, and you lot can't even march.",
+"I clapped once, {n}. That's all you're getting.",
+"That was wonderful, {n}. Ugh, I feel ill."
 ]
 },
 "home/I'm hurt": {
 "man": [
 "Don't just stand there. Stitch me up!",
 "Careful, butterfingers! That's the bit that hurts.",
-"Yes, it hurts. Did you think I was stone?"
+"Yes, it hurts. Did you think I was stone?",
+"Where's the healer? Having a nap, I suppose?",
+"I got hurt on your job. You're paying for it.",
+"If this leaves me limping, I'm blaming you.",
+"The healer had better have clean hands.",
+"Somebody get me to a bed. Gently, you ox.",
+"I'm wounded, you dawdlers. Clear me a path.",
+"I held my tongue the whole way. It really hurts."
 ],
 "woman": [
 "I'm bleeding, genius. Get the healer.",
 "Healer, skip the soothing voice. It hurts.",
-"Quit staring and hold me up, idiot."
+"Quit staring and hold me up, idiot.",
+"I've been bleeding for miles. Nobody asked.",
+"Healer first. Your questions can rot.",
+"I'm hurt, and it's your fault for sending me.",
+"I don't want a brave face. I want the healer.",
+"How long does it take to find one healer?",
+"If I faint, don't drop me, you oaf.",
+"Say it'll heal. Lie if you have to."
 ]
 },
 "home/Torv is hurt": {
 "man": [
 "Out of the way, you gawpers! {n}'s bleeding!",
 "Hold still, {n}. You're worse than a goat.",
-"Who let {n} get hurt? I want a name."
+"Who let {n} get hurt? I want a name.",
+"{n} can hardly stand. Are you all blind?",
+"Fix {n}. I'm not breaking in somebody new.",
+"You look terrible, {n}. Go to the healer.",
+"Wake the healer for {n}. I don't care who's sleeping.",
+"Healer first, {n}. You can thank me later.",
+"I told {n} to be careful. Well, I shouted it.",
+"Don't crowd {n}, you vultures. Fetch the healer."
 ],
 "woman": [
 "Healer! Move your lazy feet! {n} is hurt.",
 "Quit acting brave, {n}. You need the healer.",
-"{n} forgot to duck. Patch them up."
+"{n} forgot to duck. Patch them up.",
+"{n} needs a healer, not your long faces.",
+"Walk, {n}. The healer won't come to you, will they?",
+"{n}'s hurt. Who's going to argue with me now?",
+"Don't say you're fine, {n}. You're a rotten liar.",
+"Give {n} my blanket. I want it back.",
+"I'm sitting with {n} till they're mended. Don't comment.",
+"Somebody take {n}'s other arm. Must I do everything?"
 ]
 },
 "home/I nearly died": {
@@ -2113,12 +2407,26 @@
 "man": [
 "All of it? Bite the coins, you trusting fool.",
 "Full pay. So somebody thinks you're worth it.",
-"The whole pay! Supper's on you, tightwad."
+"The whole pay! Supper's on you, tightwad.",
+"Whole pay. Where's my share? Don't dawdle.",
+"Every coin. Hide it from the others.",
+"Paid properly for once. I don't trust it.",
+"All of it. Now settle your debts, you leeches.",
+"The client paid up. Scared of me, I expect.",
+"All that money, and you'll only buy turnips.",
+"Full pay, and I earned most of it."
 ],
 "woman": [
 "Full pay? I came ready for a row.",
 "The whole pay! What did you do, beg?",
-"It's all there. I counted, because you can't."
+"It's all there. I counted, because you can't.",
+"All the money, no moaning? What's wrong with that client?",
+"It's all there. Hands off, you'd drop it.",
+"Full pay! Now get me a better pillow.",
+"That's the whole pay. Don't waste it on candles.",
+"I like this client. They pay and shut up.",
+"The full amount? Then why are my wages so pathetic?",
+"The whole pay, and you're still wearing that miserable face?"
 ]
 },
 "home/Part of the pay": {
@@ -3827,6 +4135,88 @@
 "Who touched my things while I was away?",
 "Charge them double next time. You're too soft.",
 "Their beds were softer than yours. Sort it out."
+]
+},
+"skill/own-page | On their own page, whatever they are good at": {
+"man": [
+"Staring's rude. Even I know that.",
+"Come to apologise? Go on, then.",
+"You laugh too late at jokes. Everyone's noticed.",
+"Who's been saying I cheat at dice? Names.",
+"Oh good, you. I was nearly happy.",
+"Name one fault of mine. See? You can't.",
+"If you're bored, that's not my problem."
+],
+"woman": [
+"You again. Haven't you got any friends?",
+"I was right yesterday. You may say so.",
+"Who did you visit first? It'd better be me.",
+"You nod when you haven't understood. I've noticed.",
+"Ask how I am. Properly, you lump.",
+"Lost, are you?",
+"Tell me some gossip. Something nasty, or don't bother."
+]
+},
+"skill/put-to-work | The leader gives them a job, whichever it is": {
+"man": [
+"Did everyone else say no? Thought so.",
+"And what'll you be doing? Pointing?",
+"You explain like a drunk goose. Again, slower.",
+"I'll do it my way. Yours is wrong.",
+"If I'm bored, I'm blaming you.",
+"If it breaks, it was your idea.",
+"I had plans today. Not that you'd care."
+],
+"woman": [
+"Say please. Go on, it won't kill you.",
+"I want the credit. All of it.",
+"Anyone who corrects me gets an earful.",
+"You had this planned, you weasel.",
+"Fine! Let me sulk first.",
+"I'll be done before you've finished explaining.",
+"Who got the easy job? Your favourite, I bet."
+]
+},
+"skill/sent-on-a-quest | Put in the squad, whatever they are good at": {
+"man": [
+"Who else is going? I hate them already.",
+"I'm not carrying anybody's bags. Tell them.",
+"I walk in front. The rest of you dawdle.",
+"Anyone who gets blisters, not my problem.",
+"You'll miss me. Don't get soppy about it.",
+"I'm choosing where we camp. You lot have no taste.",
+"Who turned this job down before you got to me?"
+],
+"woman": [
+"About time. I was rotting in here.",
+"It'd better pay well. I'm not cheap.",
+"No speech, please. Yours are dreadful.",
+"I'm not waiting for anyone's weak bladder.",
+"Save me some supper, or there'll be trouble.",
+"Try running this place without me. I dare you.",
+"If we get lost, it's your rotten directions."
+]
+},
+"skill/everyday-remark | Now and then, in the fort": {
+"man": [
+"Somebody here snores like a sick pig. Own up.",
+"Who ate my cheese? I'll smell your breath.",
+"I said sorry once. Horrible.",
+"Why does it go quiet when I walk in?",
+"I'm not lonely. You're all just boring.",
+"My brother still owes me money, the rat.",
+"Dice tonight. Bring money, losers.",
+"I corrected my teacher once. He cried. Good."
+],
+"woman": [
+"Was I too harsh yesterday? No. They deserved it.",
+"Who's had my comb? I hope you've got fleas.",
+"Everybody forgot my birthday. Not that I care.",
+"I've thought of a better insult. Where'd they go?",
+"Whatever it is, not my problem.",
+"Gossip about me louder. I can't hear it.",
+"Whose boots smell like that? Burn them.",
+"I had a friend once. She was always wrong."
 ]
 }
 },

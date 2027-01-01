@@ -305,12 +305,26 @@
 "man": [
 "Eyes open, everyone... mm... mine too.",
 "If I go quiet in there, check on me.",
-"If someone's hurt... mm... I can carry them."
+"If someone's hurt... mm... I can carry them.",
+"Stay close together... like in a cold bed...",
+"Did somebody bring bandages? Lots... soft ones...",
+"It might hurt, this one... let's rest first...",
+"Mm... I'm too worried to yawn.",
+"Let's all get home... and pile up by the fire...",
+"Who's got my back? I'm... mm... slow to turn.",
+"No heroes today... just come back with me..."
 ],
 "woman": [
 "No dozing today. Pinch me if I do.",
 "Mind your shoulders out there. I need them.",
-"Mm... might be nasty. I'll skip my nap."
+"Mm... might be nasty. I'll skip my nap.",
+"Hold hands till we get there... it could be bad...",
+"I feel all shivery... is it going to be bad?",
+"Duck early... mm... I always duck late.",
+"I'm properly up now... I don't like this road.",
+"Mm... my toes have gone cold. They do before trouble...",
+"I want all of you snoring round me tonight... all...",
+"I've a knot in my tummy... naps don't shift it..."
 ]
 },
 "out/Somebody will likely get hurt": {
@@ -329,12 +343,26 @@
 "man": [
 "It's certain, then... mm... I wish I'd dreamt it.",
 "Let's walk slower... mm... nobody's hurt yet.",
-"Not badly hurt... mm... please, just not badly."
+"Not badly hurt... mm... please, just not badly.",
+"Who'll it be? Mm... I can't stop wondering.",
+"If it's me, leave me somewhere soft... then come back...",
+"Can't we all just... stay here instead?",
+"I've yawned all morning... now I just feel sick.",
+"I know how you all snore... I'd miss any one...",
+"Mm... can't we draw lots for nobody?",
+"I'll give up my naps... if it's only a scratch..."
 ],
 "woman": [
 "One of us, for certain... mm... I hate knowing.",
 "Whoever's hurt gets my blanket. The good one.",
-"If it's me who's hurt... carry me softly..."
+"If it's me who's hurt... carry me softly...",
+"Let me lean on each of you... just in case...",
+"Whoever it is... I'll lie beside you till you're better.",
+"Does it hurt long? Mm... don't answer.",
+"I'm frightened... somebody hum something...",
+"We all know, don't we? Mm... stay close, then.",
+"I'd make us all late... if that would help...",
+"Mm... my tummy hurts already. For whoever it is..."
 ]
 },
 "out/A hard quest | One of the hard ones on the board": {
@@ -365,24 +393,52 @@
 "man": [
 "Just my thing... somebody walk me there.",
 "You'll see me move quickly today. Once.",
-"Finally... aah... something I'm good at."
+"Finally... aah... something I'm good at.",
+"This one's mine... mm... I feel almost brisk.",
+"Let me go first... before I get drowsy...",
+"I've been yawning for days... this, I'll stay up for.",
+"They'll see I'm not just lazy... mm... today they will.",
+"So that's why you got me up... good choice.",
+"Mm... this one. I'd have got up for it unasked.",
+"My kind of job... I've done it in dreams... often..."
 ],
 "woman": [
 "They need me? Mm... then I'm getting up.",
 "I'm the right one? Say it again... slowly...",
-"My sort of job... I'll keep my yawns short."
+"My sort of job... I'll keep my yawns short.",
+"I'm not even nervous... mm... this one fits me.",
+"Stay by me. I'm good at these...",
+"Mm... this one's cosy. Like my own bed.",
+"Somebody finally needs what I've got... mm... happy...",
+"Me, useful... all day long...",
+"I've walked this whole way without stopping. I'm keen...",
+"You can all rest a bit... I've got this one."
 ]
 },
 "out/It worries me | They're bad against this": {
 "man": [
 "Anyone but these ones... I've gone all cold.",
 "Couldn't I guard the blankets on this one?",
-"This lot's got me wide awake... I hate it."
+"This lot's got me wide awake... I hate it.",
+"Can we turn round? I'm not made for this...",
+"Somebody swap with me... mm... anybody?",
+"My stomach's in knots... I can't even doze.",
+"Walk next to me... I've got a bad feeling...",
+"If I'm no help, I'll... mm... hold the bags.",
+"I'd pretend to snore... if it got me out of this...",
+"These ones... mm... they'll walk straight over me..."
 ],
 "woman": [
 "I'll be no use... and I got up early.",
 "Mm... I had a bad dream about this lot.",
-"Wrong job for me... may I stand behind you?"
+"Wrong job for me... may I stand behind you?",
+"I'm the wrong one for this... hold my hand?",
+"Mm... I want my bed. This one scares me.",
+"Does anyone know another way to beat them?",
+"I keep yawning... I do that when I'm frightened.",
+"I'd swap this for ten early mornings...",
+"Help me with this one... I can't do it alone.",
+"Mm... not these. Anything but..."
 ]
 },
 "out/The client wants my skill | An odd job, just right for them": {
@@ -437,12 +493,26 @@
 "man": [
 "Never learnt to fight... everyone thought I had.",
 "When they swing... mm... do I duck?",
-"I always napped through sword practice... mm... sorry."
+"I always napped through sword practice... mm... sorry.",
+"A real fight? Mm... nobody showed me how...",
+"Which end do I... mm... hold?",
+"Somebody teach me one thing. A slow one...",
+"I only know how to work... not hit people...",
+"Could I lie down and look beaten already?",
+"Mm... I'm scared. I've never hit anybody.",
+"I'd sooner hug them... I don't know fighting."
 ],
 "woman": [
 "I've never fought... only over blankets.",
 "Mm... do fights take long? I've never had one.",
-"I can't fight... can I hold onto you?"
+"I can't fight... can I hold onto you?",
+"Mm... I'm no fighter. Is that all right?",
+"If I freeze, pull me along... I'm new to fighting.",
+"My heart's so loud... is that how fighters feel?",
+"Shout left or right... I won't know which.",
+"Mm... what if they start before I'm ready? I can't fight...",
+"Fighters get up at dawn to train... mm... I never could...",
+"My bed never taught me fighting... mm... will it show?"
 ]
 },
 "out/A job for my own people": {
@@ -1645,24 +1715,52 @@
 "man": [
 "Is there another lot? Tell me gently...",
 "Quiet again... lovely...",
-"My old captain bet I'd sleep through these..."
+"My old captain bet I'd sleep through these...",
+"Can we stay here a bit? My knees say so...",
+"That was loud... my ears want a rest.",
+"Well fought, everybody... mm... who's comfy to lean on?",
+"I fought the whole way through... I'm a bit proud.",
+"They've stopped... so I can stop...",
+"Don't march off yet... let me get my breath...",
+"Mm... I'd like a stretch. A long one..."
 ],
 "woman": [
 "Did I yawn at them? Sorry...",
 "My hour's nearly up... good timing...",
-"Nap first... then the next lot..."
+"Nap first... then the next lot...",
+"We beat them... mm... now somebody hold me up.",
+"Mm... we won. Come here, you.",
+"How many more today? I'm... counting my strength...",
+"My arms feel like wet wool... but we won.",
+"That's them done... is there any soft moss about?",
+"You fight so well, all of you... I felt safe...",
+"I was cross with them... it's going off now..."
 ]
 },
 "after/Nobody was hurt": {
 "man": [
 "I lost sleep over you lot... all unhurt...",
 "No groaning tonight... good...",
-"Everyone's fine? Then come and sit close..."
+"Everyone's fine? Then come and sit close...",
+"Not a scratch... mm... I could hum.",
+"Let me pat each of you... yes... all whole.",
+"I was so worried... now I've gone all floppy...",
+"Mm... all of us. Not one bruise.",
+"Can we always fight like that? So... smoothly...",
+"I didn't get hurt either... I keep checking...",
+"You all looked after each other... mm... I saw..."
 ],
 "woman": [
 "Nobody's hurt... I can doze off happy...",
 "No bandages? Mm... then there's time to snooze...",
-"You're all fine... now shh..."
+"You're all fine... now shh...",
+"Not one scratch... I want to squeeze you all.",
+"I'm slow, and even I didn't get scratched...",
+"Is it true? Nobody's hiding a cut?",
+"Then nobody's sore... we can all pile up tonight...",
+"Lovely... not even a plaster... mm... good fight...",
+"Mm... not a scratch. I've gone soft as butter...",
+"All unhurt... I'll drop off before I've finished saying..."
 ]
 },
 "after/Over quickly": {
@@ -1693,36 +1791,78 @@
 "man": [
 "I'll sit up all night, {n}... me. I promise...",
 "You're cold, {n}... come here, I'm warm...",
-"Keep talking, {n}... I won't drift off..."
+"Keep talking, {n}... I won't drift off...",
+"{n}... mm... I've got you. Don't get up.",
+"You're alive, {n}... oh... you're alive.",
+"Don't be brave, {n}... just lie here with me.",
+"We're not leaving, {n}... not till you can...",
+"I've made you a nest of coats, {n}... stay in it...",
+"Mm... {n}... I'm curling up right here beside you.",
+"You always let me lean, {n}... now it's your turn..."
 ],
 "woman": [
 "{n}... no napping. That's my job...",
 "Mm... use my lap, {n}. Lie still...",
-"I'm not even drowsy, {n}... you scared me..."
+"I'm not even drowsy, {n}... you scared me...",
+"{n}... I'm here. I'm right here...",
+"Lie against me, {n}... I won't move an inch.",
+"Hush, {n}... the fight's over... it's just us now...",
+"I don't like you lying there, {n}... that's my spot...",
+"Can you hear me, {n}? Mm... blink, then.",
+"You're staying with us, {n}... I've decided...",
+"I'll hum to you, {n}... you just breathe..."
 ]
 },
 "after/I got hurt": {
 "man": [
 "You all knew... I wasn't napping there?",
 "Ow... it hurts when I yawn...",
-"Can somebody warm sit with me?"
+"Can somebody warm sit with me?",
+"Who helped me up? Stay there...",
+"I got knocked down... and I couldn't get comfy...",
+"Is it bad? You look... I'll look later...",
+"The ground came up so quickly... I'm never that quick...",
+"Go slowly with me now... I'm sore all over...",
+"I can stand... if somebody stands very close...",
+"Mm... I'm hurt. Can I be babied a bit?"
 ],
 "woman": [
 "Mm... who woke me? Thank you...",
 "Ow... that ground's horrid to lie on...",
-"Next time I'm down... sit by me..."
+"Next time I'm down... sit by me...",
+"I'm standing... mm... nearly. Am I?",
+"They hurt me... I didn't do anything... much...",
+"I could hear you all from down there... it helped...",
+"First time I ever wanted to get up... mm... ow...",
+"Everything's swaying... like a hammock... a horrid one...",
+"I'm bleeding on things... sorry... mm...",
+"Lying down's spoilt for me today..."
 ]
 },
 "after/It was very close | Nearly fell": {
 "man": [
 "Too close... sleep near me tonight, somebody...",
 "It all went dark... I wasn't even tired...",
-"That's not a yawn... I'm shaking..."
+"That's not a yawn... I'm shaking...",
+"Mm... one more hit and... no...",
+"My legs want to fold... let them... just for now...",
+"I thought of my bed... and all of you in it...",
+"I don't want to fight the next one... not yet...",
+"Somebody say my name... I want to hear it...",
+"Stand in front of me next time? I nearly fell...",
+"Mm... I nearly fell. And nobody near to fall on..."
 ],
 "woman": [
 "Mm... I nearly dozed off for good...",
 "That scared the yawns out of me...",
-"Not yet... I've naps left to take..."
+"Not yet... I've naps left to take...",
+"I almost went... mm... catch me if I do?",
+"Oh... I don't want to let go of you now.",
+"That was close... my teeth are chattering...",
+"Mm... I'm still here... I think...",
+"Let me sit in the middle... I nearly went down...",
+"I nearly left you all... and it's still daytime...",
+"Count to ten with me... I almost fell there..."
 ]
 },
 "after/Barely standing | On their last strength": {
@@ -1741,24 +1881,52 @@
 "man": [
 "Their leader's down... who's carrying me to bed?",
 "That was me... I got their leader...",
-"Tell my old sergeant... I got their leader..."
+"Tell my old sergeant... I got their leader...",
+"Did I do that? Their leader... mm... really?",
+"Mm... their leader's down. Home, everyone...",
+"I only meant to lean on them... down they went...",
+"That was my whole week's strength... on their leader...",
+"You believed in me... mm... and their leader's down...",
+"Mm... I got their leader. Pat my head?",
+"Mm... was that the big one? I just swung..."
 ],
 "woman": [
 "They called me lazy... I felled their leader...",
 "Leader's done... job's done... night night...",
-"Beat their leader... now my heart won't settle..."
+"Beat their leader... now my heart won't settle...",
+"Their leader fell... and I was the last one swinging...",
+"I've beaten their leader... I'd like a cuddle.",
+"I stayed up till the very end... and got their leader...",
+"Their leader's down... mm... catch me, I'm going too...",
+"Their leader looked so tired at the end... like me...",
+"Their leader's finished... I'll be snoring by the gate...",
+"I was so frightened of their leader... mm... hold me now..."
 ]
 },
 "after/Torv did most of it": {
 "man": [
 "Sit, {n}... I'll keep watch. Really, I will...",
 "{n} gets the warm spot tonight...",
-"Wake me sooner, {n}... I'd have helped more..."
+"Wake me sooner, {n}... I'd have helped more...",
+"I was coming, {n}... you'd finished before I got there...",
+"You're puffing, {n}... breathe out... slowly...",
+"{n} fights like it's morning all day...",
+"Mm... good work, {n}. So much of it...",
+"Give me your bag, {n}... you fought for five.",
+"Mm... {n} did the lot. I'd like to hug them.",
+"{n}, you fought so much... I got sleepy for you..."
 ],
 "woman": [
 "Mm... {n} fought for both of us...",
 "{n}, lean on me... you did nearly all that.",
-"Every time I blinked... {n} had another one down."
+"Every time I blinked... {n} had another one down.",
+"Where do you get it all from, {n}?",
+"Flop down by me, {n}... you fought the most.",
+"{n} beat most of them... mm... I'm so fond of {n}.",
+"I'd need a month in bed after that, {n}...",
+"Mm... clever {n}.",
+"Let {n} catch their breath... I'll hush the others...",
+"I'll walk behind you, {n}... and push, if you're tired..."
 ]
 },
 "after/Torv felled one after another": {
@@ -1813,12 +1981,26 @@
 "man": [
 "That was all I had... please fall over...",
 "Aren't you tired? I'm so tired...",
-"My best one... and they're still up... mm..."
+"My best one... and they're still up... mm...",
+"I hit it just right... it should've lain down...",
+"It took my best... and just stood there... why?",
+"I'd already started to sit down after that hit...",
+"That was perfect... I felt it in my toes...",
+"A hit like that... I'd have stayed down for days...",
+"My arm's still humming... and it didn't even fall...",
+"I did it all properly... mm... it wouldn't drop..."
 ],
 "woman": [
 "Mm... perfect hit... why aren't they drowsy?",
 "I woke up specially for that hit...",
-"Still up? After that? I'm jealous..."
+"Still up? After that? I'm jealous...",
+"I hit it so well... then had to go on...",
+"Mm... my best hit ever. Did it notice?",
+"I put all of me into that one... I'm empty now...",
+"Right where I wanted it... and still it stood...",
+"Be proud of me... that hit was perfect...",
+"Everything went slow... and I hit it perfectly...",
+"So that's my very best... mm... I hoped it'd do..."
 ]
 },
 "after/Worn down at last | Poison, fire or bleeding did it": {
@@ -1909,24 +2091,52 @@
 "man": [
 "I can run... I just never do... go!",
 "Don't let me sit down... keep shouting at me...",
-"Go, go... I'll sleep when we're safe..."
+"Go, go... I'll sleep when we're safe...",
+"Up... everybody up... run!",
+"I'm behind you... mm... don't look back, go!",
+"Too many... I don't want to lose you... run!",
+"Run home... all the way home...",
+"Mm... no... no... run!",
+"Is everyone coming? Count as you run!",
+"My legs... come on, legs... not now..."
 ],
 "woman": [
 "Running? Now? Mm... don't let go of me...",
 "No nap... just run...",
-"Leave my blanket... run!"
+"Leave my blanket... run!",
+"Don't stop for breath... I won't either... go!",
+"We can't beat them... mm... pull me along!",
+"Faster... I know... me too...",
+"Leave it all... just bring each other!",
+"Stay together... hold on to somebody... and run!",
+"I'll cry later... run now...",
+"Not that way... mm... this way... quick!"
 ]
 },
 "home/A good quest": {
 "man": [
 "Won, and no bandages... carry me to bed?",
 "So it's done...? We can all lie down?",
-"Good job, all... goodni..."
+"Good job, all... goodni...",
+"Everyone's whole... mm... come here, group hug...",
+"We did it... my legs can stop now...",
+"Mm... won. So comfy, winning...",
+"I was worried about you all... I can yawn again.",
+"Nobody's limping home... that's the best bit...",
+"I'm proud of us... mm... so proud... so sleepy...",
+"All safe... now who's sharing my blanket?"
 ],
 "woman": [
 "Mm... we won. Nobody wake the healer.",
 "All of us fine? Then I can nod off...",
-"I counted us twice... not one bad wound..."
+"I counted us twice... not one bad wound...",
+"Listen... nobody's groaning. Mm... lovely.",
+"Mm... good job, everyone. Budge up.",
+"I stayed up for the whole fight... were you watching?",
+"All of you came back in one piece... I'm so glad...",
+"That went softly... mm... for a fight...",
+"We won... let's all lie in tomorrow...",
+"No one's hurt? Then lean on me, all of you..."
 ]
 },
 "home/We won, but it cost us": {
@@ -1945,12 +2155,26 @@
 "man": [
 "We didn't win... let me sulk under a blanket.",
 "Would we have won... if I'd been quicker?",
-"Beaten... haah... let's try again, rested."
+"Beaten... haah... let's try again, rested.",
+"We lost... mm... my chest feels heavy.",
+"Mm... don't be cross. We're tired.",
+"All that walking... and it's still not done...",
+"Did I nod off at the wrong moment? Be honest...",
+"I'll lie there tonight, going over it... I never do that.",
+"Mm... we lost. Leave the lamp on tonight...",
+"I don't even want my bed... that's how lost we are..."
 ],
 "woman": [
 "I really tried today... and we still lost.",
 "Mm... we lost. Can I lean on someone?",
-"Lost... let's not talk till morning."
+"Lost... let's not talk till morning.",
+"It didn't work... mm... hug me anyway?",
+"Are you disappointed in us? Mm... say it gently.",
+"Nobody's talking... come on, lean in, everyone...",
+"Stroke my hair till I stop minding that we lost...",
+"I'll dream we won... mm... it won't help, will it?",
+"Mm... I'm too sad to get my boots off...",
+"They beat us... budge up, I'm coming in the middle..."
 ]
 },
 "home/We turned back in time": {
@@ -2029,60 +2253,130 @@
 "man": [
 "Wake me sooner, {n}... you fought too much alone.",
 "Mm... {n} fought most of them. Dim the lamps.",
-"Most of the fighting, {n}... mm... my shoulder's free."
+"Most of the fighting, {n}... mm... my shoulder's free.",
+"Hush, everyone... {n} fought hardest. Let them rest.",
+"Mm... thank you, {n}. For all that fighting.",
+"{n} gets my blanket tonight... they did the fighting.",
+"I was still yawning... and {n} had beaten them...",
+"{n} fought and fought... mm... somebody take their boots off.",
+"I'll be quiet as snow tomorrow, {n}... you lie in.",
+"Mm... {n} fought so long, my feet got tired standing..."
 ],
 "woman": [
 "I'll take your watch, {n}... you've fought enough.",
 "Next job, {n}... I'll fight more. Prom... haah... promise.",
-"So much fighting, {n}... aren't your eyes heavy?"
+"So much fighting, {n}... aren't your eyes heavy?",
+"{n} hardly stopped for breath... I got tired watching...",
+"Mm... {n} did nearly all of it. Carry them?",
+"{n}, you fight... I'll hold you up after...",
+"I feel lazy next to {n}... lazier than usual...",
+"You were everywhere, {n}... I lost track... mm...",
+"I like fighting near you, {n}... it's so restful...",
+"I'll comb the knots from your hair, {n}... you fought plenty..."
 ]
 },
 "home/Torv took the blows for us": {
 "man": [
 "{n}, wake me before you block everything...",
 "{n} took every blow... save them the soft chair.",
-"They kept hitting you, {n}... I hated it."
+"They kept hitting you, {n}... I hated it.",
+"{n}, you're softer than a wall... don't be one...",
+"I'd have been too slow... {n} wasn't.",
+"Let me stay by you tonight, {n}... you're all bruised...",
+"Mm... {n} got hit, and I didn't. Feels wrong.",
+"{n}, I'll learn to dodge... so you needn't...",
+"{n}, I'll plump up the whole bed for your bruises...",
+"You stood there like a big door, {n}... I felt so snug..."
 ],
 "woman": [
 "You took our blows, {n}... nap beside me?",
 "Behind {n}, I felt safe enough to doze...",
-"Mm... let me fuss, {n}. You got hit for us."
+"Mm... let me fuss, {n}. You got hit for us.",
+"Why'd you stand there, {n}? Mm... you're too sweet.",
+"Get {n} a blanket... they stood in front for us...",
+"I heard every blow land, {n}... I won't doze tonight.",
+"Mm... {n}... you're braver than all of us...",
+"Don't do that every time, {n}... I need you...",
+"Nothing even touched me... {n} saw to that.",
+"I'd have liked to help you, {n}... mm... I froze."
 ]
 },
 "home/What a moment Torv had": {
 "man": [
 "{n}... my eyes opened all the way.",
 "Tell it at bedtime, {n}... what you did.",
-"Did everyone see {n}...? I didn't even blink."
+"Did everyone see {n}...? I didn't even blink.",
+"Do that again, {n}... mm... slower, so I can follow.",
+"I was half asleep, {n}... then you did that...",
+"{n}... mm... wow.",
+"{n}, I won't nod off for hours now...",
+"I even stood up straight... because of {n}...",
+"Let me lean on you, {n}... maybe it rubs off...",
+"Mm... I'm so glad I was up for that, {n}."
 ],
 "woman": [
 "{n}... did I dream that, or did you?",
 "I'll dream about that one, {n}... I hope.",
-"Somebody pinch me. {n} really did that?"
+"Somebody pinch me. {n} really did that?",
+"I stopped mid-yawn, {n}... I never do that...",
+"I nearly missed it... mm... {n}, you were amazing.",
+"{n}, sit by me... I want to hear it again...",
+"I cheered for you, {n}... out loud... me...",
+"I'd get up at dawn to see that again, {n}...",
+"Mm... I want to be you when I get up, {n}...",
+"Stay there, {n}... let me look at you a while..."
 ]
 },
 "home/I'm hurt": {
 "man": [
 "This wound's bad... don't let me drift off.",
 "Not tired this time... it's the wound.",
-"Can someone see to this wound...? It's throbbing."
+"Can someone see to this wound...? It's throbbing.",
+"Healer... mm... I don't feel right...",
+"I need patching up... will you stay while they do?",
+"I walked home holding it shut... healer, quick...",
+"Is the healer gentle? I need gentle today...",
+"I'm hurt... I can't lie on either side...",
+"Mm... it's bleeding again. Get the healer...",
+"I'm shivery... and it hurts... who's good with wounds?"
 ],
 "woman": [
 "Healer... please. It hurts too much to nap.",
 "Fetch the healer... I've got a wound, truly.",
-"Mm... it stings. Healer, are you up?"
+"Mm... it stings. Healer, are you up?",
+"I'm hurt... mm... I didn't want to worry you.",
+"Sit with me till the healer's done? I'm frightened...",
+"I want my bed... but the healer first...",
+"Mm... I'm all sticky. Is that blood?",
+"If I drop off now... it isn't a nap. Healer...",
+"I got home... now somebody mend me...",
+"I've bled all down the path... mm... somebody mop me up..."
 ]
 },
 "home/Torv is hurt": {
 "man": [
 "Somebody help {n}... I can't yawn through this.",
 "Put my pillow under {n}... and get the healer.",
-"Don't you nod off, {n}... not before the healer."
+"Don't you nod off, {n}... not before the healer.",
+"{n} can have my bed... healer, over here...",
+"It's {n}... mm... it's bad. Healer!",
+"I'm no good at hurrying... you go... {n} needs help...",
+"Nearly there, {n}... the healer's coming... lean in...",
+"{n} isn't even grumbling at me for leaning... get the healer...",
+"I'll bring the healer myself, {n}... I'll run... really run...",
+"Mm... don't send me to bed. {n} needs a healer."
 ],
 "woman": [
 "Healer, quick. {n}'s hurt... I can hurry too.",
 "Mm... {n}'s wounded. Who's fetching the healer?",
-"I'll sit up with {n}... just get the healer."
+"I'll sit up with {n}... just get the healer.",
+"{n}'s bleeding... mm... who's got clean cloths?",
+"{n} held my hand so tight... they need the healer...",
+"{n}'s wound has soaked right through... mm... I feel sick...",
+"Lay {n} down in my bed... mind the wound... gently...",
+"Mm... who knows about wounds? {n} can't wait till morning...",
+"I've never seen {n} so pale... do something... quickly...",
+"{n}, you daft thing... you walked home with that wound?"
 ]
 },
 "home/I nearly died": {
@@ -2113,12 +2407,26 @@
 "man": [
 "All the pay...? Then supper... then bed...",
 "The whole pay... for once, worth getting up.",
-"Full pay... wake me for my share."
+"Full pay... wake me for my share.",
+"Mm... hear it clink? Like a lullaby...",
+"Full pay... can we have a whole day off?",
+"Good client... I'd get up for them again.",
+"The lot... mm... well done, us...",
+"Hide it under my blanket... nobody looks there...",
+"Not a coin short... now I can doze in peace.",
+"Mm... full pay. Let's sit and do nothing, richly..."
 ],
 "woman": [
 "Mm... they paid it all. New mattress...",
 "All of it? Count it slowly... I'm listening...",
-"Full pay... mm... so heavy. You carry it."
+"Full pay... mm... so heavy. You carry it.",
+"Mm... let's buy goose feathers. Sacks of them.",
+"All the pay... you look less tired already...",
+"Every coin? Mm... good people.",
+"I've never stayed up for a full purse before...",
+"Is that enough for thick curtains? And cake?",
+"I used to get half pay... for half days... mm...",
+"The whole pay... I'm all... soft inside..."
 ]
 },
 "home/Part of the pay": {
@@ -3827,6 +4135,88 @@
 "Did I earn enough to stay in this week?",
 "I stay up whole days for them. Whole days...",
 "Mm... home smells right. Don't lend me out tomorrow..."
+]
+},
+"skill/own-page | On their own page, whatever they are good at": {
+"man": [
+"Mm... your voice is nice. Say anything.",
+"You look tired too. Mm... budge in beside me.",
+"I had a question for you... mm... it's gone.",
+"Hold still... I'm resting my head.",
+"I know your footsteps. I don't even look up...",
+"You were in my dream... you were kind there, too.",
+"I've been saving you half the bench... mm... sit..."
+],
+"woman": [
+"Is that you? My eyes aren't... open yet...",
+"Five more minutes... then I'm all yours.",
+"Did you eat today? I think I... forgot to...",
+"Mm... hello, you.",
+"Lend me your arm. You'll get it back... later...",
+"Everybody talks so fast. You go slowly... with me...",
+"I get one good hour. Mm... you have it."
+]
+},
+"skill/put-to-work | The leader gives them a job, whichever it is": {
+"man": [
+"Now? Mm... now, now?",
+"All right... but help me up first.",
+"For you... mm... I'll even stand.",
+"Say it again... I lost the middle.",
+"I'll be slow... but I'll get it done.",
+"Nobody trusts me with much. Mm... thank you.",
+"Five more... no. I'm up. I'm up..."
+],
+"woman": [
+"Give me your hand... and... up. There.",
+"I'll do it... then I'm coming to find you.",
+"Let me rub my eyes first... mm... ready.",
+"Mm... put me down for the quiet half.",
+"Walk me there? I get lost when I'm drowsy...",
+"A job... mm... and I'd planned such a lovely nothing...",
+"I'll start as soon as my legs... mm... arrive."
+]
+},
+"skill/sent-on-a-quest | Put in the squad, whatever they are good at": {
+"man": [
+"Out? Out of the gate? Mm...",
+"Is it far? Somebody could carry me...",
+"I'll go... if there's somebody to lean on.",
+"You're sure? Me? Mm... I'll try hard.",
+"I'll miss my corner... and you... mm...",
+"Not leaving yet? Good... five more minutes.",
+"Do we get a cart? I love carts..."
+],
+"woman": [
+"Let me walk in the middle... I drift.",
+"Mm... all right. Hug first.",
+"Will there be hills? I don't... like hills...",
+"Count us at the gate... I might be missing.",
+"I'll come straight home to you... mm... straight home.",
+"I hope they've got nice shoulders out there...",
+"Nudge me when we're off... I'll be right here."
+]
+},
+"skill/everyday-remark | Now and then, in the fort": {
+"man": [
+"Who took my blanket? I was... in it...",
+"Mm... this corner likes me.",
+"I know everybody here by their shoulders now...",
+"I dreamt about soup. Now I want soup.",
+"I think I missed a meal... maybe two...",
+"Where was I going? Mm... never mind.",
+"My foot's gone numb... lucky foot.",
+"The other boys ran races... I lay in the grass."
+],
+"woman": [
+"Anybody free to be leant on?",
+"Mm... just resting... my eyes...",
+"I said something sweet to somebody... mm... who?",
+"I'd love some rain. Rain on the roof... mm...",
+"They wanted me up with the larks. Mm... no.",
+"It's nice, hearing you all... mm... mumble about...",
+"Tonight I'll stay up and see the stars... all... of...",
+"There's crumbs in my blanket again..."
 ]
 }
 },

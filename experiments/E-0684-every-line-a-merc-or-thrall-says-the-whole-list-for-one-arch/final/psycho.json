@@ -305,12 +305,26 @@
 "man": [
 "Could get rough. Please, please, please!",
 "If you lose a tooth, can I keep it?",
-"Stay in one piece. I'll be counting."
+"Stay in one piece. I'll be counting.",
+"Rough? How rough? Tell me slowly!",
+"Bags I the first bruise!",
+"If I go down giggling, I'm still all right.",
+"I've brought string. For anything that comes loose!",
+"Hee! My scabs had only just healed!",
+"It might get nasty, so stay near me. I'm nastier.",
+"I'm allowed to get hurt. You lot aren't!"
 ],
 "woman": [
 "Ooh, somebody might bleed. Might be me!",
 "If you get cut, can I look?",
-"Don't break, you lot. I've got attached."
+"Don't break, you lot. I've got attached.",
+"If it gets rough, hide behind my laugh!",
+"I'd hate it if somebody broke you. I'd sulk!",
+"Might hurt, might not. I can't bear waiting!",
+"Nobody die, please. I'd have to learn new faces.",
+"Anyone who hurts you has to play with me.",
+"Who's squeamish? Walk on my other side!",
+"Might be a rough one. I've put my lucky tooth in!"
 ]
 },
 "out/Somebody will likely get hurt": {
@@ -329,12 +343,26 @@
 "man": [
 "Pick me! I heal funny, but I heal.",
 "It's certain? Hee... don't let it be you.",
-"When it hurts, look at me. I'll pull faces."
+"When it hurts, look at me. I'll pull faces.",
+"Somebody's getting hurt, and I keep giggling. Sorry!",
+"I'll be nice to everyone, just in case. Hee!",
+"If it's me, tell me what it looks like!",
+"If you're the one, I'll carry you. And skip!",
+"Hee... I've packed needles. I hope I packed enough.",
+"Not the one who shares their biscuits. Anyone else!",
+"I don't want a turn at digging graves. Be careful!"
 ],
 "woman": [
 "If it's you, squeeze my arm. Hard!",
 "One of us gets opened up today. Hee!",
-"One of us gets hurt, then I get horrid."
+"One of us gets hurt, then I get horrid.",
+"I want it to be me. I'd enjoy it!",
+"Hee... I don't like knowing. Surprises are nicer.",
+"It'll be one of you, and I'll go quiet. Ugh.",
+"If I'm hurt, save me the bandage!",
+"They're going to hurt one of my people? Rude!",
+"If they cut me, I'm keeping the knife!",
+"I've kissed you all for luck. Some of you flinched!"
 ]
 },
 "out/A hard quest | One of the hard ones on the board": {
@@ -365,24 +393,52 @@
 "man": [
 "This job needs all my bad habits!",
 "Just my sort of awful! Let me, let me!",
-"They said I'd never be useful. Look now!"
+"They said I'd never be useful. Look now!",
+"Hee! Finally, a job with my name scratched in!",
+"This is what I do when nobody's looking!",
+"I'm perfect for this. My knees won't stop!",
+"It's like they planned my birthday!",
+"Hee! I've had wicked dreams about jobs like this!",
+"I've been giggling since they told me what we're doing!",
+"Ooh, this job! I'd have sulked for a year without it!"
 ],
 "woman": [
 "Settle down, girl, they always said. Not today!",
 "I'm just right for this. Don't calm me down.",
-"Ooh, it's made for me! Stand back, sweethearts."
+"Ooh, it's made for me! Stand back, sweethearts.",
+"I've practised for this one on turnips!",
+"All my nasty little tricks will work!",
+"Don't wait for me. I'll be enjoying myself!",
+"I could kiss whoever wanted this job done!",
+"This one's so me. I've gone all shivery!",
+"For once I'm the sensible choice. Isn't that frightening?",
+"I got picked for being peculiar! I'm so happy!"
 ]
 },
 "out/It worries me | They're bad against this": {
 "man": [
 "I'm bad at this. Hee. Hee? Help.",
 "They don't break? But I break everything!",
-"Where do these ones hurt? Somebody tell me!"
+"Where do these ones hurt? Somebody tell me!",
+"Hee... why am I laughing? I hate this one.",
+"I'll hit them and they'll yawn. I know it.",
+"I keep picking at my thumb. Bad job, this.",
+"Swap me for somebody boring. Boring might work!",
+"I had such nasty plans. None of them will work!",
+"This lot make me feel ordinary. I hate it!",
+"Pinch me if I start crying. I'm no good here."
 ],
 "woman": [
 "They won't even scream for me. Not fair.",
 "My usual fun won't work. What do I do?",
-"I'm wrong for this. It makes me bitey."
+"I'm wrong for this. It makes me bitey.",
+"I'll only make this lot cross, won't I?",
+"Is this what worried is? It's itchy!",
+"Tell me a nasty story. I'm nervous.",
+"They'll laugh at me. Me! I do the laughing!",
+"Hee... I don't want to play this one.",
+"I've no idea how to spoil their day.",
+"I'd sooner fight all of you than these."
 ]
 },
 "out/The client wants my skill | An odd job, just right for them": {
@@ -437,12 +493,26 @@
 "man": [
 "Everyone thinks I've killed loads. I can't even punch!",
 "Can I just scream at them?",
-"Never had a fight. I'm all tingly!"
+"Never had a fight. I'm all tingly!",
+"I only know pinching. Will pinching do?",
+"Hee! I can't fight. Don't tell my hands!",
+"Someone show me one punch. On me!",
+"What if I'm good at killing? Ooh. What if?",
+"No training! I won't know when to stop!",
+"I make things all day. Today I'll unmake somebody!",
+"I can't fight, but I'm very hard to get off!"
 ],
 "woman": [
 "I never learned fighting. I just like watching!",
 "Nobody would teach me to fight. They looked scared.",
-"Where do I hit? Everywhere? Hee!"
+"Where do I hit? Everywhere? Hee!",
+"I can't fight. I've got elbows, though!",
+"Is biting allowed? Nobody's told me the rules!",
+"I've never fought. My tummy's full of wasps!",
+"I don't know how to block. Is it important?",
+"Push me at somebody and see what happens!",
+"I can't fight. I'll run at them laughing!",
+"First fight ever! Should I have brought a present?"
 ]
 },
 "out/A job for my own people": {
@@ -1645,24 +1715,52 @@
 "man": [
 "Stop backing away. I'm finished. Mostly.",
 "Hahaha! They really thought they'd win!",
-"We won! My feet won't stop! Hee!"
+"We won! My feet won't stop! Hee!",
+"Hee! Who wants to see my favourite bit again?",
+"Shh. I like it when it goes all still.",
+"I want a souvenir. Something small and pointy!",
+"That one said please. I did think about it.",
+"More? Are there more? Say there are more!",
+"We beat them! Somebody slap me, I'm floating!",
+"I'm going to whistle now. Nobody mind me."
 ],
 "woman": [
 "Hee! Can we do another one?",
 "I've still got wriggles left over.",
-"Aww, all finished. I was behaving so well."
+"Aww, all finished. I was behaving so well.",
+"Hold my hand. It's still trying to hit things.",
+"We won! Let's leave them a nasty note!",
+"I got one right in the middle! Lovely!",
+"Was I too much? I felt like too much.",
+"Hee! That last one tried to reason with me!",
+"Next time, I want the big cross one.",
+"Wipe my chin? I think I dribbled."
 ]
 },
 "after/Nobody was hurt": {
 "man": [
 "Nobody needs stitches? I'd be ever so gentle.",
 "Not one bruise! May I give you one?",
-"Nobody's hurt. So why am I itchy?"
+"Nobody's hurt. So why am I itchy?",
+"All of us are fine? Did they even try?",
+"I like you all better with your insides in.",
+"I stuck my arm out and everything. Not a nick!",
+"Everyone's whole. Now I'm frightened somebody will trip.",
+"No blood on us? It feels like cheating!",
+"You're all so clean. It's making me nervous.",
+"Somebody pinch me. I want one little mark!"
 ],
 "woman": [
 "Nobody's leaking! Not even you!",
 "Hee! You're all still so smooth.",
-"I checked everyone for holes. None!"
+"I checked everyone for holes. None!",
+"I'd picked who I'd cry over. Not needed!",
+"Everybody's fine. My tummy's stopped biting me.",
+"They didn't hurt even one of you. I'm touched!",
+"No wounds! What'll we pick at tonight?",
+"You're all in one piece! I could bite you!",
+"Hee! No holes in us, plenty in them!",
+"Nobody even limping? I do a lovely limp. Watch!"
 ]
 },
 "after/Over quickly": {
@@ -1693,36 +1791,78 @@
 "man": [
 "Which one did this, {n}? I'll wake them.",
 "You're not allowed to stop, {n}.",
-"Ooh, {n}, that's deep. I mean, it's lovely!"
+"Ooh, {n}, that's deep. I mean, it's lovely!",
+"Hee... {n}, get up. This game's rubbish.",
+"Squeeze my thumb, {n}. Break it, I don't mind!",
+"{n}, I'm pressing hard. It's meant to hurt.",
+"Stay and be rude to me, {n}. Please?",
+"{n}, blink! Good. Now another one!",
+"You're going a funny colour, {n}. Stop it!",
+"I've tied it tight, {n}. I'm good at knots."
 ],
 "woman": [
 "Don't go quiet, {n}. I hate quiet.",
 "Look at me, {n}. No, not down there.",
-"Hee... {n}, I'm not laughing. It just comes out."
+"Hee... {n}, I'm not laughing. It just comes out.",
+"{n}, bite my sleeve. It helps. I've tried it.",
+"Who'll be scared of me if you go, {n}?",
+"Keep your insides in, {n}. I'm holding them!",
+"{n}, swear at me! The filthiest one you know!",
+"{n}, I only like seeing other people's blood. Not yours!",
+"I've sat on worse than this, {n}. Breathe!",
+"No sleeping, {n}! I'll pinch you. I'm a good pincher!"
 ]
 },
 "after/I got hurt": {
 "man": [
 "Is all this mine? There's so much!",
 "Don't sew it yet. I'm still looking.",
-"Hahaha! Then the ground hit me too!"
+"Hahaha! Then the ground hit me too!",
+"They put me on the floor! I felt so wanted!",
+"I was down. I bit an ankle, I think.",
+"Ooh, there's a hole! Hello, hole!",
+"I want to hit back, and there's nobody left.",
+"Did it look good when I fell?",
+"Ow. Hee! Ow. Hee! Ow!",
+"The sky went round and round. I want another go!"
 ],
 "woman": [
 "Who knocked me over? I'm not cross. Hee!",
 "Did I giggle when I fell? Be honest.",
-"Up I get! Ooh, that stings. Ooh!"
+"Up I get! Ooh, that stings. Ooh!",
+"It throbs! Like a tiny drum! Feel it!",
+"I don't like being stepped on. Write that down.",
+"Was I asleep? I dreamt I was a puddle.",
+"They got me! Me! I'm so proud of them!",
+"That hurt my feelings. And the rest of me!",
+"I'm up! I'm leaking, but I'm up!",
+"This'll make such a pretty scar."
 ]
 },
 "after/It was very close | Nearly fell": {
 "man": [
 "Again! No. Wait. Not again.",
 "Was that me being scared? Ugh. Horrid.",
-"Hahaha! My heart's trying to climb out!"
+"Hahaha! My heart's trying to climb out!",
+"One more tap and I'd have popped!",
+"I saw my own funeral. Nobody had brought cake!",
+"Who'd have got my pins if I'd died?",
+"Everything went far away. I didn't like it there.",
+"Ooh, so that's what the edge looks like!",
+"I forgot to laugh. It must've been bad.",
+"Check I'm here. Poke me. Harder!"
 ],
 "woman": [
 "Hee! I nearly got dead!",
 "My knees are giggling without me.",
-"Ooh, I saw spots! Pretty ones!"
+"Ooh, I saw spots! Pretty ones!",
+"Did anybody else hear bells? Just me? Hee!",
+"I want to hold something. Not a hand. Something sharp.",
+"My legs have gone to soup. Nobody push me!",
+"They nearly finished me. I nearly let them. Weird!",
+"I can taste pennies. Was it that close?",
+"I was this close to being a stain!",
+"Hee... I winked at death. It winked back. Ugh!"
 ]
 },
 "after/Barely standing | On their last strength": {
@@ -1741,24 +1881,52 @@
 "man": [
 "Am I their leader now? Ooh, please!",
 "Their leader stared at me. Then, hahaha, thud!",
-"I got their boss! Now give me cake."
+"I got their boss! Now give me cake.",
+"I did it! The big one! With my own hands!",
+"They were still giving orders when I got them. Hee!",
+"Job's done! I killed the bossy one!",
+"Did their leader have a hat? I want it!",
+"Nobody's ever let me finish the big one before!",
+"Write home! No, don't. But I got their leader!",
+"I poked their leader after. Twice! Definitely dead!"
 ],
 "woman": [
 "I broke their boss! Can I have another?",
 "Their leader squeaked! Did you hear?",
-"Boss is down. Must I behave now?"
+"Boss is down. Must I behave now?",
+"I got the top one! Put me on your shoulders!",
+"I whispered goodnight to their leader. I'm not a monster!",
+"I want their leader's chair. Did they have one?",
+"Aww, now there's nobody left to shout at us.",
+"Tell everyone it was me. Say I was smiling!",
+"Their leader's all floppy now! Lift an arm, it's funny!",
+"I saved my nastiest one for their leader. Worth it!"
 ]
 },
 "after/Torv did most of it": {
 "man": [
 "And they warn people about me, {n}!",
 "{n} did nearly all that? I'm in love.",
-"{n}, you went wild! Do it again! Again!"
+"{n}, you went wild! Do it again! Again!",
+"{n}, you've got somebody on your boots! Hee!",
+"What were you thinking about, {n}? Something nasty?",
+"{n}, you never even smiled! What a waste!",
+"I was cheering for {n}. I forgot to fight!",
+"Shh, don't startle {n}. They might not be finished!",
+"You missed a bit, {n}. No, you didn't! Hee!",
+"{n} got nearly everyone. I got one. A small one."
 ],
 "woman": [
 "{n}, you hogged them all! Meanie!",
 "I just watched {n}. I got goosebumps!",
-"All that was you, {n}? Let me smell you!"
+"All that was you, {n}? Let me smell you!",
+"Breathe, {n}! In, out. That's what they tell me!",
+"{n}, which one was your favourite?",
+"Nobody stand behind {n} just yet. I would!",
+"I want {n} to be cross for me. Always!",
+"Look at all this mess! {n}, you artist!",
+"{n}, you were horrible! I'm so proud!",
+"They were all looking at {n}. Nobody was scared of me!"
 ]
 },
 "after/Torv felled one after another": {
@@ -1813,12 +1981,26 @@
 "man": [
 "Ooh, you're sturdy! Can we keep you?",
 "That always works! Why are you standing?",
-"I did it perfectly. I want to cry."
+"I did it perfectly. I want to cry.",
+"Right in the soft bit! And they just blinked at me!",
+"What are they stuffed with? I want to see!",
+"Did you see it go in? It went right in!",
+"I felt it crunch! They should've felt it too!",
+"Ooh, I wanted to hit that one forever!",
+"They were only being polite, staying up like that.",
+"They wouldn't drop! I nearly asked them nicely!"
 ],
 "woman": [
 "They took my best hit standing. I'm smitten.",
 "Fall down when I'm perfect! It's rude!",
-"Hee! Such a good hit, and still wriggling!"
+"Hee! Such a good hit, and still wriggling!",
+"My whole arm went ping! And they stayed up!",
+"I'd like to hit that one again. Same spot!",
+"Perfect hit! They stood there like a fence post!",
+"I stopped to admire it. They didn't fall! Cheek!",
+"They should've folded up like a chair!",
+"I hit it so beautifully! It just burped!",
+"Ooh, it stayed up! I got to hit it twice!"
 ]
 },
 "after/Worn down at last | Poison, fire or bleeding did it": {
@@ -1909,24 +2091,52 @@
 "man": [
 "Run, run, run! I'll bite the slow ones!",
 "But I wasn't finished with them! Fine! Coming!",
-"Legs, go! Hahaha! Go, go!"
+"Legs, go! Hahaha! Go, go!",
+"Run! I'll stop and wave at them! No? Fine!",
+"I hate this game! Run anyway!",
+"Leave them! Leave them! Oh, but that one's so close!",
+"Hee! I've never been chased before! Run!",
+"Go, go! I'll throw things behind us!",
+"We're losing! Run! I'll be angry later!",
+"Quick, over there! Mind my pointy bits!"
 ],
 "woman": [
 "Run! Follow the giggling!",
 "Aww, do we have to run? Fine! Running!",
-"They're chasing us! Hee! Faster!"
+"They're chasing us! Hee! Faster!",
+"Run! If you fall, I'm jumping over you!",
+"Bye! Bye! We'll come back and be awful!",
+"I don't want to go! My legs do!",
+"Run like I'm behind you! I am!",
+"Too many! Even for me! Out, out, out!",
+"Hahaha! I can't breathe! Keep going!",
+"Stop hitting them and run! I'm talking to me!"
 ]
 },
 "home/A good quest": {
 "man": [
 "Hee! All that fun and nobody cried!",
 "We won! My teeth are buzzing!",
-"I'm too happy to sleep. Who'll stay up?"
+"I'm too happy to sleep. Who'll stay up?",
+"We won! Was I frightening? Say I was!",
+"Not one bad cut. I checked everybody twice!",
+"I saved a button from our win. Want to smell?",
+"That was the nicest violence I've had in ages!",
+"I waved goodbye to them. Nobody waved back.",
+"I only got scratched. I'll make it last!",
+"I was good at being bad today! Hee! We won!"
 ],
 "woman": [
 "We won! I can't sit still! Chase me!",
 "Hee! Again! Can we go again?",
-"I behaved, mostly. We won, didn't we?"
+"I behaved, mostly. We won, didn't we?",
+"We won! I've got somebody's hair in my teeth!",
+"Everybody's fine! I don't have to avenge anyone. Boo!",
+"I'm so happy I could break a window!",
+"All that stabbing and I'm still not sleepy!",
+"We won! Somebody spin me till I'm sick!",
+"I'd like to send them flowers. They lost beautifully!",
+"Nobody's badly hurt? Then I'll hug you all. Hard!"
 ]
 },
 "home/We won, but it cost us": {
@@ -1945,12 +2155,26 @@
 "man": [
 "Don't pat me. I bite when we lose.",
 "Lost! Lost, lost, lost. Horrible word.",
-"They're laughing at us. That's my job!"
+"They're laughing at us. That's my job!",
+"We lost. I've nothing left to break.",
+"I laughed when we lost. It came out wrong.",
+"Give me a pillow. I need to stab something.",
+"They won? They weren't even enjoying it!",
+"I didn't get to finish. I hate not finishing!",
+"I'm going to sit in a cupboard now.",
+"Hee. We lost. Hee. It won't stop. Make it stop."
 ],
 "woman": [
 "We lost? But I was having such fun!",
 "Hee... no. Losing isn't funny.",
-"Can I go back tonight? Just me?"
+"Can I go back tonight? Just me?",
+"We lost, and they kept all their fingers!",
+"Did they really beat us? Us? Me?",
+"I was so sure they'd be scared of me.",
+"Hide the plates. I'm in a losing mood.",
+"I'm still smiling. Don't believe it. We lost.",
+"Give me another go! I'll be much, much worse!",
+"They told us to go home, and we did. Yuck!"
 ]
 },
 "home/We turned back in time": {
@@ -2029,60 +2253,130 @@
 "man": [
 "I just stood there, {n}! Me! Standing!",
 "Got any anger left, {n}? Lend me some.",
-"Fight me next, {n}! Just a little one!"
+"Fight me next, {n}! Just a little one!",
+"{n}, you left me one! Just one! Meanie!",
+"Teach me that face you fight with, {n}!",
+"How did it feel, {n}? Tell me every bit!",
+"I'd hate to be on {n}'s list. Ooh, I'd love it!",
+"{n}, are your arms wobbly? Let me poke one!",
+"{n}, I was growling at them, and you'd already finished!",
+"They'll have bad dreams about you, {n}. Lucky thing!"
 ],
 "woman": [
 "You greedy thing, {n}! You fought them all!",
 "People say I'm scary. Have they watched {n} fight?",
-"Hee! {n} fights like I dream!"
+"Hee! {n} fights like I dream!",
+"I saved you the last one, {n}. Then you took it!",
+"{n}, do you ever fight just for fun?",
+"Sleep near me, {n}. I want your dreams!",
+"{n} did my share too. What do I do now?",
+"Who made you so cross, {n}? I'd like to thank them!",
+"I got bored waiting, {n}! Leave some over!",
+"I'm putting a dead moth on your pillow, {n}. For winning!"
 ]
 },
 "home/Torv took the blows for us": {
 "man": [
 "Stop getting hit for us, {n}! I mean it!",
 "{n} kept getting hit, and I stopped giggling! Me!",
-"{n}, you took our blows! I'd bite for you!"
+"{n}, you took our blows! I'd bite for you!",
+"Who hit you most, {n}? I'll go back!",
+"{n}, you stood there like a door! A lovely door!",
+"Hee! {n}, you rattle now! Sit down, sit down!",
+"I've never been looked after before, {n}. It's horrible. Thanks.",
+"You're all dented, {n}! I'll be gentle. I'll try.",
+"I counted every blow, {n}. I'll pay them all back!",
+"Nobody poke {n} tonight. Not even me!"
 ],
 "woman": [
 "{n} took my bruises! Give them back!",
 "Does it tickle, {n}, taking all our blows?",
-"Let me kiss every bump, {n}! You took ours!"
+"Let me kiss every bump, {n}! You took ours!",
+"{n}, show me where. I'll blow on it!",
+"Hee... {n}, I thought you'd snap. Don't ever snap.",
+"I'll guard your bed tonight, {n}. With something sharp!",
+"Anyone who bumps {n} tonight gets bitten!",
+"{n}, you didn't fall over once! I'd have let go!",
+"You can have my best pin, {n}. You earned it!",
+"I've made a list of everyone who hit you, {n}!"
 ]
 },
 "home/What a moment Torv had": {
 "man": [
 "{n}! Your eyes! You looked just like me!",
 "Ooh, {n}, I'll be acting that out all night!",
-"Be my best friend, {n}. After that? Please!"
+"Be my best friend, {n}. After that? Please!",
+"{n}, I bit my own hand watching that!",
+"Hee! {n}, you're not right in the head either!",
+"Where were you hiding that, {n}? What else is there?",
+"Do it to me, {n}! Only slower!",
+"I'm a tiny bit afraid of {n} now. Lovely!",
+"My heart fell over when you did that, {n}!",
+"{n}, I want that on my wall! In red!"
 ],
 "woman": [
 "{n}! I squeaked! Did you hear me squeak?",
 "What was that, {n}? My toes curled!",
-"Hee! Nobody blink when {n} gets going!"
+"Hee! Nobody blink when {n} gets going!",
+"I want to live inside that moment, {n}!",
+"{n}, you beautiful, horrible thing! How?",
+"Did it hurt them lots, {n}? It looked wonderful!",
+"I'd have paid to see {n} do that. In teeth!",
+"{n}, I laughed so hard I got hiccups!",
+"I tried doing what {n} did. I hit a tree!",
+"Keep that up, {n}, and they'll hide the knives from you!"
 ]
 },
 "home/I'm hurt": {
 "man": [
 "Healer, be quick. I don't do lying still.",
 "Tell the healer I'll be good. I'm hurting.",
-"Something's wrong. I've stopped laughing. Get the healer."
+"Something's wrong. I've stopped laughing. Get the healer.",
+"It's gone hot and it smells. Healer, please.",
+"I don't want to be brave. I want the healer.",
+"Does the healer have the long needle? Ooh!",
+"I kept laughing so nobody would look. I need help.",
+"Somebody hold me down for the healer. I wriggle.",
+"The healer can keep any bits that fall off!",
+"I'm hurt, and it's not even the fun kind."
 ],
 "woman": [
 "Healer! I've sprung a leak! Hee!",
 "Can I watch you sew me up?",
-"It hurts when I giggle. Fetch the healer?"
+"It hurts when I giggle. Fetch the healer?",
+"Will it need the saw? Just asking!",
+"I don't feel funny any more. Healer?",
+"Healer, I'd like big stitches. Ones that show!",
+"I'm hurt. Don't let me pick it. Get the healer!",
+"Hee... everybody's got two heads. I need the healer.",
+"I tried fixing it with a hairpin. Get the healer.",
+"I asked the wound to stop. It won't listen. Healer!"
 ]
 },
 "home/Torv is hurt": {
 "man": [
 "I don't like {n}'s blood. Put it back!",
 "Shout at me, {n}! Loudly! Until the healer comes.",
-"Healer! Mend {n}, or I'll get upset! Really upset!"
+"Healer! Mend {n}, or I'll get upset! Really upset!",
+"{n}'s hurt, and I can't laugh it better.",
+"Healer, use the clean needle on {n}. I licked the others.",
+"{n}, whoever hurt you, I've remembered their face.",
+"Is {n} meant to be that pale? Healer!",
+"Nobody touch {n} but the healer. I'm watching!",
+"Hurt me instead, {n} doesn't even like it! Healer!",
+"{n}, if you die I'll be so rude about you!"
 ],
 "woman": [
 "Healer! {n}'s coming undone!",
 "Who did that to you, {n}? Describe them.",
-"I'll hum while they stitch you, {n}."
+"I'll hum while they stitch you, {n}.",
+"{n} won't laugh at me. Get the healer, quick!",
+"I'll hold {n} still. Healer, you do the sharp bit.",
+"{n}'s bleeding, and I don't even want to look.",
+"Healer! Why are you walking? {n} needs you! Run!",
+"Healer, give {n} the nice stitches. Not like my ones!",
+"{n}, I'll be quiet all night if you get better.",
+"Hee... I hate this. Somebody fix {n}. Please fix {n}."
 ]
 },
 "home/I nearly died": {
@@ -2113,12 +2407,26 @@
 "man": [
 "All our pay! I want to lick a coin.",
 "Ooh, the client paid up! I like them alive.",
-"Every coin? Hee! What did you threaten?"
+"Every coin? Hee! What did you threaten?",
+"Hee! Throw the coins at me! Harder!",
+"All of it! Honest people give me the creeps.",
+"Paid for that? I'd have paid them!",
+"The whole pay! Let me bite each one.",
+"They paid up so fast. Was I smiling again?",
+"No shaking anybody upside down? They paid it all? Oh.",
+"Put my share in my boot. I like the jab!"
 ],
 "woman": [
 "Aww, they paid. I'd practised my scary smile.",
 "Shake the purse! I like how full pay sounds.",
-"All of it? I didn't even growl!"
+"All of it? I didn't even growl!",
+"All the pay! I want it in a sock. Swingy!",
+"Hee! Full pay, and I called them a toad!",
+"They counted it out with shaky hands. So sweet!",
+"I'll buy a mousetrap with my share. Two!",
+"Full pay! Do I still get to visit them?",
+"They didn't cheat us? I'd written them a poem!",
+"It's all there? Count it again. I want somebody cheating!"
 ]
 },
 "home/Part of the pay": {
@@ -3827,6 +4135,88 @@
 "I behaved for whole weeks! My face hurts.",
 "Was it too quiet without me? Hee!",
 "Would they pay more to send me back?"
+]
+},
+"skill/own-page | On their own page, whatever they are good at": {
+"man": [
+"Do your knees only bend one way?",
+"I like you. Isn't that awful?",
+"Hee! Guess what's in my pocket. It's sharp!",
+"Give me a new rule. I've worn mine out!",
+"Which ear would you miss least?",
+"You came closer! Nobody comes closer!",
+"Tell me something sad. I'll try not to laugh!"
+],
+"woman": [
+"Who hid the good scissors from me?",
+"Let's play chase. You run!",
+"Hee! My heart's going so fast. Feel it!",
+"Do your cross face! Please, please!",
+"People say I smile too long. Do I?",
+"Hold this pin. No, the other end!",
+"You left me alone for hours. Brave!"
+]
+},
+"skill/put-to-work | The leader gives them a job, whichever it is": {
+"man": [
+"And nobody's going to stop me? Hee!",
+"Is there a sharp bit?",
+"I'll behave. Until it gets boring!",
+"Who gets the blame if something snaps?",
+"You trust me with it? Oh, that's so funny!",
+"Yes! Yes! What did you say?",
+"I'll need somebody to hide the matches."
+],
+"woman": [
+"Has anybody lost a thumb doing it?",
+"For you? I'd do it barefoot on nails!",
+"Count the knives afterwards, if you like.",
+"I'll do it nicely. Nicely-ish!",
+"Hee! My last boss cried when I finished.",
+"What happens if I do it wrong? Ooh!",
+"All right, but I'm singing the nasty songs."
+]
+},
+"skill/sent-on-a-quest | Put in the squad, whatever they are good at": {
+"man": [
+"Must I bring everybody back?",
+"Promise me somebody out there gets nasty.",
+"I'm all fizzy! Somebody sit on me!",
+"I'll pack light. Just the pointy things!",
+"Oh, I hope they beg. I love begging!",
+"Lovely! I'll go and say goodbye to the rats.",
+"Is it far? I get strange on long walks!"
+],
+"woman": [
+"You picked me! Oh, poor them!",
+"Don't let them give up too quickly.",
+"If they're nice, must I be nice?",
+"Are we going now? How about now?",
+"I'll smile at them first. That's the worst bit!",
+"I've been saving up for this. Feel my hands shake!",
+"Hee! I'll need a bag. For keepsakes!"
+]
+},
+"skill/everyday-remark | Now and then, in the fort": {
+"man": [
+"It's too quiet. Somebody fall over!",
+"I wonder what my elbow looks like inside.",
+"They've stopped lending me forks.",
+"Sit still, legs. Sit!",
+"I'm giving all my scabs names.",
+"I said sorry to somebody. It felt horrible.",
+"I put a beetle in the sugar. Good luck, everyone!",
+"Hee! I've just remembered what I did to that scarecrow."
+],
+"woman": [
+"Being nice makes my jaw ache.",
+"Snip, snip, snip. Best sound there is!",
+"Won't anybody play the knife game?",
+"What was I laughing at? Hee! Never mind.",
+"I had a pet wasp once. We both stung!",
+"Who keeps giving me the blunt knife?",
+"Broken plates sound so happy.",
+"I miss my stitches. They tickled!"
 ]
 }
 },

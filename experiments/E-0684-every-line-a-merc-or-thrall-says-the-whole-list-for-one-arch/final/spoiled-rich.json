@@ -305,12 +305,26 @@
 "man": [
 "If you're hurt, the best doctor's on me.",
 "How rough? I've only ever fallen off ponies.",
-"Do be careful, all of you. I can't replace you."
+"Do be careful, all of you. I can't replace you.",
+"Rough? Nobody mentioned rough when I said yes!",
+"Could we ask them to be a bit gentler?",
+"Might I get a scar? I want one. A small one.",
+"Have we got bandages? Soft ones?",
+"Will it be rough straight away, or after lunch?",
+"I want everyone home for supper, unhurt. I insist.",
+"My tummy aches. It does that before anything rough."
 ],
 "woman": [
 "Rough, is it? They only taught me how to faint.",
 "Everyone calls me delicate. We'll see today, won't we?",
-"Does anyone need better armour? I'll buy it now!"
+"Does anyone need better armour? I'll buy it now!",
+"Isn't there a less rough way to do this?",
+"It could get nasty. Talk to me about cakes.",
+"Should we have brought a doctor? One each?",
+"Rough, then. I shan't scream. I might squeal.",
+"Rough or not, I'm staying. I'm tired of being kept safe.",
+"I've packed smelling salts for everyone. It does sound rough.",
+"If it turns nasty, I'll bite. I bit my dancing master once."
 ]
 },
 "out/Somebody will likely get hurt": {
@@ -329,12 +343,26 @@
 "man": [
 "Whoever gets hurt can have my good pillows. All of them.",
 "If I'm the one hurt, do make a fuss.",
-"One of us will bleed, and my purse can't stop it."
+"One of us will bleed, and my purse can't stop it.",
+"If I'm the one hurt, will somebody read to me?",
+"I feel cold all over. One of us will be hurt.",
+"I had a nurse for every scratch. Who'll nurse us today?",
+"Nobody be brave about it. If you're hurt, shout for me.",
+"Let them hurt me, then. I've had an easy life so far.",
+"I want a doctor waiting at the gate. We'll need one.",
+"Who decided one of us must get hurt? I want their name."
 ],
 "woman": [
 "Somebody will be wounded. Can't we hire more people first?",
 "If I'm carried back, nobody say you warned me.",
-"Somebody's sure to bleed. I feel quite sick."
+"Somebody's sure to bleed. I feel quite sick.",
+"If I get hurt, I'll cry. I'm warning you all now.",
+"Whoever's wounded, I'll do all your chores. Badly, but all.",
+"I want everybody whole tonight. Why can't I have that?",
+"I'm ordering grapes. One of us will be in bed tomorrow.",
+"One of us will be hurt, and I've been so happy here.",
+"I'd give my whole inheritance to bring us all home well.",
+"One of us won't be dancing this week. I can't bear it."
 ]
 },
 "out/A hard quest | One of the hard ones on the board": {
@@ -365,24 +393,52 @@
 "man": [
 "At last, all those expensive lessons come in useful!",
 "Finally, something I know and the servants don't!",
-"Stand back, everyone. I'm actually good at this one!"
+"Stand back, everyone. I'm actually good at this one!",
+"This job suits me perfectly. Did somebody order it?",
+"I'm just right for this. I want to go first.",
+"My old tutor called me hopeless. I'm perfect for this one!",
+"It's my kind of job! I'll have another tomorrow.",
+"Don't anyone help me. This one's mine!",
+"A job that's made for me! It isn't even my birthday!",
+"I hardly slept. I'm going to be good at this one!"
 ],
 "woman": [
 "Nobody fetch me a chair! This job's made for me!",
 "They called it unladylike. Today it's just what we need!",
-"I'm the right person? Not just the richest?"
+"I'm the right person? Not just the richest?",
+"I want this one! It fits me exactly.",
+"I shan't pout once today. This job suits me.",
+"I'm really good at this? You're not being polite?",
+"This job's right for me. May I give the orders?",
+"Somebody watch me today. I'll be doing it right!",
+"This job's perfect for me! I'd have paid to come.",
+"No swapping! This job suits me, and I'm keeping it."
 ]
 },
 "out/It worries me | They're bad against this": {
 "man": [
 "My best won't work on them? But it was expensive!",
 "I'm quite wrong for this one. Is there a spare me?",
-"Stay by me, would you? I'm no use against these."
+"Stay by me, would you? I'm no use against these.",
+"This one's wrong for me. Can we swap it?",
+"They don't mind what I do? How rude of them!",
+"Who chose this job? Next time I want an easier one.",
+"Tell me what to do today. My own way's useless.",
+"I hate being bad at things. Must everyone watch?",
+"This job's hopeless for me. I'd still rather come than wait.",
+"I don't like it. Nobody asked what would suit me!"
 ],
 "woman": [
 "I'll be decoration today, and I do so hate that.",
 "What I do won't bother them. I feel so silly.",
-"My usual way won't work? Quick, teach me another!"
+"My usual way won't work? Quick, teach me another!",
+"Can't we ask for different enemies? These won't suit me.",
+"You'll have to do my part. I'll be terribly grateful.",
+"What if they laugh at me? My way won't hurt them.",
+"Couldn't you have found me a job I'm good at?",
+"I'll only be in the way. Shall I mind the bags?",
+"They'll see at once that I'm useless here. How mortifying!",
+"Nothing I know will help. I'll have to rely on being lucky."
 ]
 },
 "out/The client wants my skill | An odd job, just right for them": {
@@ -437,12 +493,26 @@
 "man": [
 "I've never hit anybody. We had guards for that!",
 "I learned one trade, and everybody was amazed. Now fighting too?",
-"Could somebody do my share of the fighting? I'll pay."
+"Could somebody do my share of the fighting? I'll pay.",
+"Has anybody told the enemy that I don't fight?",
+"I'm no fighter. Put me somewhere with a view.",
+"I was promised I'd never have to fight. Who changed it?",
+"I can't fight, and I don't want to. There!",
+"If I can't hit anyone, may I shout at them?",
+"Does fighting make your hands sore? I've never tried it.",
+"They taught me dancing instead of fighting. Will that do?"
 ],
 "woman": [
 "Nobody ever let me fight. What if I'm dreadful?",
 "Can I buy a fighting lesson before we get there?",
-"I've never fought. May I sit down if I'm tired?"
+"I've never fought. May I sit down if I'm tired?",
+"Who goes first in a fight? Do we take turns?",
+"I've never fought, and I want to be good at it. Today.",
+"I always left the room when a fight started.",
+"I'm all fluttery. I've never fought anybody!",
+"I'll fight if you show me how. Slowly, and no shouting.",
+"I never even fought over cake. They simply gave it to me.",
+"Is it rude to hit somebody first? I've never fought."
 ]
 },
 "out/A job for my own people": {
@@ -1645,24 +1715,52 @@
 "man": [
 "Splendid! Does somebody bring refreshments now?",
 "We won! Whom does one tip?",
-"Is there more of this? I'd only planned a morning."
+"Is there more of this? I'd only planned a morning.",
+"We won! May I keep something from here? A souvenir?",
+"That's them beaten. I want a sit-down and a biscuit.",
+"We won! Was I good? Do say I was good.",
+"Let's find some more of them! Nicer ones, if possible.",
+"I like winning. It's nicer when one has to work for it.",
+"My heart's thumping! We won! Is it meant to thump?",
+"Are we allowed to cheer? I'm going to cheer."
 ],
 "woman": [
 "We won! I simply must give a party.",
 "Lovely, we won. Who tidies all this up?",
-"My suitors would never believe I won this."
+"My suitors would never believe I won this.",
+"We won! I want to write to everyone I know.",
+"We won, so I want a rest. A whole hour.",
+"I was quite fierce just then! Did you hear me?",
+"My knees are wobbling, but we beat them!",
+"I didn't hide once! Somebody remember that.",
+"So that's how one wins. I'd like the next one shorter.",
+"Hooray for us! Louder! We won!"
 ]
 },
 "after/Nobody was hurt": {
 "man": [
 "Nobody's hurt, not even me! My old nurse would faint.",
 "None of you hurt! I'm happier than at any ball.",
-"No doctor's bill? Then the cakes are on me!"
+"No doctor's bill? Then the cakes are on me!",
+"All of us unhurt? I want it like this every time.",
+"Not one scratch? Check again. I want to be sure.",
+"I got through it without a single ouch! We all did!",
+"We're all perfect! Not a mark on us!",
+"Not a scratch, and I didn't have to pay for it!",
+"Not one wound! I want a big dinner with nobody missing.",
+"I packed so many bandages! Nobody wants one? Not even you?"
 ],
 "woman": [
 "All of you quite whole? Oh, I'm so relieved.",
 "Not a scratch on anyone! Presents for all of you!",
-"Everyone's in one piece! You're the one thing I can't replace."
+"Everyone's in one piece! You're the one thing I can't replace.",
+"Not a scratch? Then I needn't be brave about anything!",
+"We're all unhurt! I'd like to keep us exactly like this.",
+"Not a scratch! We can all go dancing tonight!",
+"No one's hurt. I was holding my breath, I think.",
+"No wounds at all? I needn't spare my good handkerchief!",
+"Not a bruise among us! I'm keeping you all forever.",
+"Is everybody well? Truly? Then I can be silly again."
 ]
 },
 "after/Over quickly": {
@@ -1693,36 +1791,78 @@
 "man": [
 "{n}, I'll buy you the best doctor there is. Stay.",
 "Don't you dare go, {n}. I can't buy another you.",
-"What does one do, {n}? Somebody always did this for me."
+"What does one do, {n}? Somebody always did this for me.",
+"You're not leaving, {n}. I won't allow it.",
+"Keep breathing, {n}. You can have anything of mine.",
+"I don't know where to put my hands, {n}. Tell me.",
+"Are you cold, {n}? Take my blanket. Take everyone's.",
+"I don't want anything else, {n}. Only this. Stay.",
+"You still haven't seen my house, {n}. You've got to get up.",
+"I've shouted for help, {n}. I'm not used to waiting. Stay."
 ],
 "woman": [
 "Is this how one holds a wound, {n}?",
 "Please, {n}. I only had hired friends until you.",
-"I've never nursed anybody, {n}, but I'm staying right here."
+"I've never nursed anybody, {n}, but I'm staying right here.",
+"Keep looking at me, {n}. I hate being ignored.",
+"{n}, I've learned to hear no. Not this time.",
+"I'm not crying, {n}. All right, I am. Stay with me.",
+"I'll carry you home myself, {n}. I've never carried anyone.",
+"Who'll tell me off if you go, {n}? Stay.",
+"My nurse sang when I was poorly, {n}. I'll sing it.",
+"Does this help, {n}? I'm only holding your hand."
 ]
 },
 "after/I got hurt": {
 "man": [
 "I lay there feeling about for the bell.",
 "Up again, and no footman helped me!",
-"Ow. I want feather pillows and a very expensive doctor."
+"Ow. I want feather pillows and a very expensive doctor.",
+"I called for my nurse down there. Nobody mention it.",
+"I've been wounded! Properly! Does it look bad?",
+"I don't like being hit. I didn't like it at all.",
+"I got knocked flat, and I got up. Did you see?",
+"I fell so hard! Somebody should've put a cushion there.",
+"It hurts. I want to go home. No, I don't.",
+"They didn't even say sorry for knocking me down!"
 ],
 "woman": [
 "Is the ground always that hard?",
 "I've fainted at parties. This was far worse.",
-"Somebody hit me! On purpose!"
+"Somebody hit me! On purpose!",
+"I'm hurt, and I'm furious. Nobody's allowed to do that!",
+"Is it over? I was lying down. Not by choice.",
+"This wound stings! Somebody blow on it.",
+"I was knocked down, and I wanted my old doll.",
+"I'm hurt. I'd like to be carried. No? An arm, then.",
+"They hit me and down I went. How embarrassing!",
+"I've got a real wound! I'll be unbearable about it."
 ]
 },
 "after/It was very close | Nearly fell": {
 "man": [
 "I nearly died! Me! With my allowance!",
 "Money wouldn't have stopped that one, would it?",
-"Too close! I must see my lawyer about a will."
+"Too close! I must see my lawyer about a will.",
+"I was so close to falling. Somebody hug me. Now.",
+"I almost died! I'd like the next fight to be easier.",
+"My legs have gone silly. I was nearly finished there.",
+"I almost went down. You'd have come for me, wouldn't you?",
+"I'm still here! Only just! Somebody pinch me.",
+"I thought I'd never hear music again. That was horribly close.",
+"I was nearly killed, and I just stood there thinking of breakfast."
 ],
 "woman": [
 "They really meant to kill me! How could they?",
 "Hold my hand, somebody. I've never been so frightened.",
-"I might have died just then. Nobody ever warned me."
+"I might have died just then. Nobody ever warned me.",
+"I can't stop shaking! They almost got me!",
+"I've never wanted anything so much as to stay standing.",
+"I don't care about being rich just now. I'm alive!",
+"That was so nearly me on the ground. I want hot milk.",
+"Everything went slow, and I thought, oh, bother, this is it.",
+"I've decided I like being alive. I very nearly wasn't!",
+"Is my heart still going? Somebody listen. They nearly stopped it."
 ]
 },
 "after/Barely standing | On their last strength": {
@@ -1741,24 +1881,52 @@
 "man": [
 "I finished their leader! I've never finished anything before!",
 "Does beating a leader come with a castle?",
-"That was their leader! Father must hang my portrait now."
+"That was their leader! Father must hang my portrait now.",
+"I beat their leader! Who writes the songs? I want one.",
+"I brought their leader down. I feel a bit sorry now.",
+"I did the last bit! The important bit! Their leader!",
+"Do I get their leader's chair now? I'd like it.",
+"I've beaten a real leader! I'll be impossible at parties.",
+"I want to do that again! Have they got another leader?",
+"My hands won't stop trembling. That was their leader, and I won."
 ],
 "woman": [
 "Was that their leader? I expected somebody grander.",
 "They raised me to pour tea. I felled their leader!",
-"Their leader's beaten! I want the whole day named after me."
+"Their leader's beaten! I want the whole day named after me.",
+"Their leader's down, and I did that. Not my money. Me.",
+"Ask me about their leader at supper. Ask me twice!",
+"Their leader tried to stare me down. Nobody stares me down!",
+"I want something of their leader's for my wall. I won!",
+"No more leader! I did that! May we go home now?",
+"Who'll give their orders now? I've gone and flattened their leader!",
+"Their leader could've surrendered to me. I'd have been terribly nice."
 ]
 },
 "after/Torv did most of it": {
 "man": [
 "I've had ten servants do less than you, {n}.",
 "All that work, {n}, and nobody even rang for you?",
-"I should've helped more, {n}. Nobody ever taught me how."
+"I should've helped more, {n}. Nobody ever taught me how.",
+"Sit down, {n}. I'll fan you. You fought most of that.",
+"Was that tiring, {n}? I got tired watching you fight.",
+"I'll name a horse after {n}. They did most of that!",
+"Boss me about all evening, {n}. You did most of that.",
+"{n} beat most of them, and I only got in the way.",
+"How many was that, {n}? I ran out of fingers!",
+"Next to {n} I feel like a cushion. All those enemies!"
 ],
 "woman": [
 "You fought nearly all of them, {n}! Take a holiday.",
 "{n} did practically all of it! Whatever we pay, double it.",
-"You did almost all the fighting, {n}! I felt like a guest."
+"You did almost all the fighting, {n}! I felt like a guest.",
+"Nearly all of them, {n}! And I'm hardly even tired.",
+"You shan't lift a finger tonight, {n}. You did most of that.",
+"Save some strength for supper, {n}. You've beaten almost all of them!",
+"After that many enemies, {n}, I'd want a month in bed.",
+"You must think me awfully lazy, {n}. You beat so many!",
+"{n} works harder than our whole kitchen did! All those enemies!",
+"I'd barely started on one, {n}. You'd finished the rest!"
 ]
 },
 "after/Torv felled one after another": {
@@ -1813,12 +1981,26 @@
 "man": [
 "Such a perfect hit! It's only polite to fall down.",
 "What do they feed them? That hit was flawless!",
-"In my lessons, they always fell when I hit that well."
+"In my lessons, they always fell when I hit that well.",
+"It was my best hit! Why were they still standing?",
+"I hit them perfectly! I was waiting to be congratulated.",
+"They stayed up after that hit? I've half a mind to sulk.",
+"I gave them my very best hit. They didn't want it!",
+"How many perfect hits do they need? I only had one!",
+"Somebody paint that hit for me. Leave out the standing up.",
+"A hit like that, and they didn't fall? I want another go."
 ],
 "woman": [
 "That hit was flawless. Whom do I speak to?",
 "But I hit you perfectly! Do be fair.",
-"You can't refuse a hit like that! Nobody refuses me."
+"You can't refuse a hit like that! Nobody refuses me.",
+"I hit them exactly right! Somebody explain it to me.",
+"They took my perfect hit and carried on. How unkind!",
+"My teacher would've wept with joy. They didn't even fall!",
+"I want to do that hit again, on somebody who'll fall.",
+"It was a lovely hit! They could've pretended, at least.",
+"Is that usual? I hit them perfectly and nothing happened!",
+"I did the hit perfectly! Falling over was their part!"
 ]
 },
 "after/Worn down at last | Poison, fire or bleeding did it": {
@@ -1909,24 +2091,52 @@
 "man": [
 "They won't take money! Run!",
 "I've never had to run before! Am I doing it right?",
-"Faster! I'll buy us all a long holiday after this!"
+"Faster! I'll buy us all a long holiday after this!",
+"Run! Leave the bags! I'll buy new ones!",
+"I don't want to lose! Oh, all right, run!",
+"Wait for me! Nobody leaves without me!",
+"Which way's home? Somebody point! Run!",
+"Can't we run a bit slower? No? No!",
+"They're not stopping! Why aren't they stopping? Run!",
+"We give up! Did they hear? They didn't hear! Run!"
 ],
 "woman": [
 "Run! Why did nobody order the carriage?",
 "Is somebody holding them off? No? Then run!",
-"I don't care how it looks! Run!"
+"I don't care how it looks! Run!",
+"Run! I'm far too young for this!",
+"Out of my way! No, sorry, you first! Run!",
+"I can't run any more! Yes, I can! Go!",
+"Somebody pull me! I've only run on lawns!",
+"Is everyone here? Count while you run!",
+"Let them win! I don't want it any more! Go!",
+"Not that way! Any other way! Just run!"
 ]
 },
 "home/A good quest": {
 "man": [
 "We won, and nobody even needs a doctor! Marvellous!",
 "Can one buy a win like that?",
-"All safe, and we won! Who do I tip?"
+"All safe, and we won! Who do I tip?",
+"We won! I was so sure we'd be carried home.",
+"Let's do that one again tomorrow! We won so nicely.",
+"We won! I want a parade. A short one. Today.",
+"Ring a bell, somebody! We won and we're all well!",
+"We won! You may congratulate me now. Take your time.",
+"Hardly a bandage between us, and we won. I'm so relieved.",
+"Did you miss us? We won!"
 ],
 "woman": [
 "We won! Send everybody flowers. Send me some too.",
 "My governess swore I wouldn't last a morning. We won!",
-"Everybody's safe and we won! No ball was ever this good."
+"Everybody's safe and we won! No ball was ever this good.",
+"We won! I want to hug all of you. Stand still.",
+"Is winning always this lovely? I want another.",
+"Fetch everyone! We won, and I want to tell it.",
+"We should all have tomorrow off. We won!",
+"I'm so happy I could carry my own bags. We won!",
+"Nobody's badly hurt, and we won. I got both!",
+"My friends win ribbons for their ponies. I won a battle!"
 ]
 },
 "home/We won, but it cost us": {
@@ -1945,12 +2155,26 @@
 "man": [
 "We lost? But I'm not accustomed to that!",
 "Could we buy the job back and try again?",
-"Nobody ever let me lose before. It's horrid."
+"Nobody ever let me lose before. It's horrid.",
+"It went wrong, and I can't send anyone to fix it.",
+"We lost. I don't want supper. Not even pudding.",
+"We lost? But I'd already planned the party!",
+"Are you going to shout at us? We didn't manage it.",
+"Will the client be awfully upset? I'll send them a ham.",
+"We didn't win. I'm going to my room to pout.",
+"How do you all bear it? Losing, I mean."
 ],
 "woman": [
 "Everybody said I'd fail. I do hate them being right.",
 "We failed? Surely somebody can have a word.",
-"I always get what I want. I feel quite sick."
+"I always get what I want. I feel quite sick.",
+"We lost! It isn't fair! It simply isn't!",
+"It didn't work. And I wanted that one so much.",
+"Can't we say it was a draw?",
+"We didn't do it. I'll pay the client for their trouble.",
+"We failed, and I'm still glad I went. How odd.",
+"We lost, and pouting won't change it. I've tried.",
+"I've never had to come home with nothing before."
 ]
 },
 "home/We turned back in time": {
@@ -2029,60 +2253,130 @@
 "man": [
 "You fought for all of us, {n}. What do I owe you?",
 "Did I do anything, {n}? You fought nearly everybody!",
-"{n} fought the most. They must have my good pillow."
+"{n} fought the most. They must have my good pillow.",
+"You fought so many, {n}! I forgot to do my share.",
+"I thought I was tired. Then I saw how much {n} fought.",
+"Is {n} paid more than me? After that fighting, they should be.",
+"I'm hardly tired at all. {n} did my fighting for me!",
+"Do you charge by the enemy, {n}? You'd be richer than me!",
+"{n} gets the first bath. They fought far more than I did.",
+"I'd like to fight half as many as {n} did. Someday."
 ],
 "woman": [
 "Ask me to fight too, {n}. People never think to.",
 "{n} did most of the fighting. Somebody run about for them!",
-"I'd have hired three fighters for what {n} just did."
+"I'd have hired three fighters for what {n} just did.",
+"{n} beat most of them! I'm rather jealous, actually.",
+"I'm bad at thank yous, {n}. But you fought so much!",
+"{n} did all that fighting, and I moaned about the walk.",
+"Is that what hard work looks like, {n}? All that fighting!",
+"Write home about it, {n}! You fought practically the whole lot!",
+"My arms don't even ache, {n}. Yours must be dropping off!",
+"{n} beat so many that I stopped counting and started clapping."
 ]
 },
 "home/Torv took the blows for us": {
 "man": [
 "My bodyguards always ducked, {n}. You didn't.",
 "{n}, nobody's stood in front of me without wages before.",
-"Does it hurt much, {n}? You can have my bed."
+"Does it hurt much, {n}? You can have my bed.",
+"Let me fetch you things, {n}. You took all those blows.",
+"Stop being brave, {n}, and lie down. They hit you so much!",
+"{n} kept them off us. Somebody bring the good doctor!",
+"Weren't you frightened, {n}? You stood right in front!",
+"I couldn't look, {n}. They kept hitting you instead of us.",
+"What made you stand there, {n}? I'd have hidden behind a tree.",
+"You're sore for our sakes, {n}. You must have the softest chair."
 ],
 "woman": [
 "{n} needs thicker armour. The best. Send me the bill.",
 "Those were meant for me, {n}! Why did you do that?",
-"Nobody asked {n} to stand there. They just did it!"
+"Nobody asked {n} to stand there. They just did it!",
+"They hit {n} over and over. I wanted it to stop.",
+"I shan't complain all week. {n} took the blows for us.",
+"May I be your nurse, {n}? You got hurt shielding us.",
+"Nobody hits {n} for us again! I simply forbid it.",
+"I heard every one of those blows land on you, {n}. Horrid!",
+"{n} gets my place by the fire all winter. They shielded us!",
+"I let you be hit for me, {n}. I shan't sleep."
 ]
 },
 "home/What a moment Torv had": {
 "man": [
 "Do that again, {n}! I'll buy tickets!",
 "I've seen the royal acrobats, {n}. You were better.",
-"I'd like a painting of {n} doing that. A huge one."
+"I'd like a painting of {n} doing that. A huge one.",
+"I had the best view of {n} doing that. Ask me!",
+"I always yawned at the theatre, {n}. Not at you!",
+"You were astonishing, {n}! I'm not just being polite.",
+"They ought to name a day after you, {n}, for that!",
+"I forgot to be frightened when {n} did that.",
+"I'd swap my whole education for that one trick, {n}!",
+"They'll want you at court after that, {n}. Do take me along."
 ],
 "woman": [
 "Who taught you that, {n}? I only got the harp!",
 "I want to learn that, {n}. Tomorrow. After breakfast.",
-"Come to dinner, {n}, and show my friends that!"
+"Come to dinner, {n}, and show my friends that!",
+"{n}! I screamed! That was wonderful!",
+"I nearly fainted when you did that, {n}. Properly, this time.",
+"Fireworks are nothing next to you, {n}!",
+"Do you know what you did, {n}? It was glorious!",
+"I'd give my best necklace to have done that, {n}.",
+"{n} just did it, without asking anyone if they could!",
+"That would've silenced a whole ballroom, {n}!"
 ]
 },
 "home/I'm hurt": {
 "man": [
 "Healer! I'm hurt, and I'd like your best room.",
 "There's blood, and it's mine! Is that allowed?",
-"I'm hurt. Why is nobody fussing?"
+"I'm hurt. Why is nobody fussing?",
+"Healer! You'll have to come to me. I'm wounded.",
+"I'm wounded, and I want my supper in bed.",
+"I walked all the way home like this! Fetch the healer!",
+"I need the healer. Now. Not in a minute.",
+"It hurts, and I can't make it stop. Where's the healer?",
+"I'm hurt. I tried being quiet about it. I can't.",
+"I'm hurt. I'll go first, unless somebody's worse."
 ],
 "woman": [
 "I'm bleeding! My maid always saw to these things.",
 "Healer, be gentle. I once cried over a splinter.",
-"Healer! I'll pay extra if it doesn't sting."
+"Healer! I'll pay extra if it doesn't sting.",
+"I'm wounded! I want everybody to visit me. With flowers.",
+"Healer! Everything's gone swimmy. I need you now.",
+"I'm hurt. I was so good about it on the road.",
+"I'm hurt. Will I still be able to dance? Tell me truthfully.",
+"Ow, ow, ow! Healer! I can't be brave any longer!",
+"I've got a hole in me! Somebody mend it!",
+"I thought I'd be braver about bleeding. I'm not. Help me!"
 ]
 },
 "home/Torv is hurt": {
 "man": [
 "{n}'s hurt! Which bell do I ring?",
 "Does it hurt awfully, {n}? I'll buy you anything.",
-"Don't you dare faint, {n}. I'm hopeless in a sickroom."
+"Don't you dare faint, {n}. I'm hopeless in a sickroom.",
+"{n} needs the healer! Open all the doors! Quickly!",
+"Somebody take {n}'s other arm! They need the healer!",
+"Be nice to {n}, healer. They're a friend of mine.",
+"{n}'s wounded. I'd swap places with them. I really would.",
+"Healer, use whatever's dearest on {n}. Don't ask the price.",
+"May I stay while they mend you, {n}? I'll be quiet.",
+"Swear if you like, {n}. A wound like that deserves it."
 ],
 "woman": [
 "Get the healer for {n}! I'll pay double for running!",
 "What does one do, {n}? Press on it? Show me.",
-"Healer! {n} goes first. I don't say that often."
+"Healer! {n} goes first. I don't say that often.",
+"{n} is bleeding! Somebody who knows things, come here!",
+"Healer, I want {n} better by morning. Can you do that?",
+"Where's the healer? {n} can wait, but I can't!",
+"{n} is hurt, and I feel so useless. Healer!",
+"Shall I chatter while you're mended, {n}? It always helped me.",
+"Your wound looks nasty, {n}. I shan't look away, though.",
+"Let me hold the bowl, healer. I want to help {n}."
 ]
 },
 "home/I nearly died": {
@@ -2113,12 +2407,26 @@
 "man": [
 "It's all here! Is that a lot of money?",
 "I've earned money! Me! Somebody frame a coin!",
-"Full pay! My tailor would faint. I always owe him."
+"Full pay! My tailor would faint. I always owe him.",
+"All the pay! I want to spend mine today.",
+"Every coin they promised! I never paid a bill that nicely.",
+"The full pay's so heavy! Our steward always carried ours.",
+"Full pay! How long does one make it last?",
+"We got the lot. Do you think they'd hire us again?",
+"I counted the pay myself. Twice! It's all there!",
+"They didn't even try to pay less. What nice manners!"
 ],
 "woman": [
 "All of it! My allowance never felt half so nice.",
 "The whole pay! Which bit is mine? May I hold it?",
-"All our pay came! I'm keeping mine under my pillow."
+"All our pay came! I'm keeping mine under my pillow.",
+"The whole pay! I'll buy something with my very own money.",
+"They paid us everything! I feel terribly grown up.",
+"It's the whole sum! I was ready to pout at them.",
+"All of it, and it wasn't a present. We earned it!",
+"Nobody spend it yet! I want to look at our full pay.",
+"We got every penny! I know what a penny buys now.",
+"Do we get this every time? The full amount?"
 ]
 },
 "home/Part of the pay": {
@@ -3827,6 +4135,88 @@
 "Which door does a hired hand use? I took the front.",
 "So I earned the gold, and you kept it? How odd!",
 "I never used to thank the hired help. I do now."
+]
+},
+"skill/own-page | On their own page, whatever they are good at": {
+"man": [
+"You look tired. Shall I buy you a holiday?",
+"How much did this fort cost? Roughly?",
+"I'd like a nickname. Could I have one today?",
+"Somebody told me no this morning. Just like that!",
+"Am I in the way? Nobody would tell me at home.",
+"I open my own doors now. You do get used to it.",
+"Which of us is your favourite? Take your time."
+],
+"woman": [
+"Oh good, it's you! I'm bored. Entertain me.",
+"I asked for breakfast in bed. They laughed!",
+"Somebody borrowed money from me. I felt so useful!",
+"I'm told I interrupt. Do I? Sorry, go on.",
+"Let's have fireworks tonight! I'll pay. Do say yes.",
+"I saved you my last sugared almond. That's rare, you know.",
+"May I rename the fort? I'd like something with roses in it."
+]
+},
+"skill/put-to-work | The leader gives them a job, whichever it is": {
+"man": [
+"Work? Today? But I'd planned on doing nothing!",
+"How long until I may stop?",
+"Can't I pay somebody to do it? Not even double?",
+"Will somebody clap when I've finished?",
+"My brother won't believe I've got a job.",
+"Fine, I'll do it. But I'm pouting the whole time.",
+"Is there a bell, in case I need help?"
+],
+"woman": [
+"Must I? What if I say please?",
+"I'll want the best of everything for it. Today.",
+"And I do that every day? The same thing?",
+"When do we stop for cake?",
+"I was never allowed to be useful at home. Watch me!",
+"Be gentle. I'm terribly new to being told.",
+"No, thank you. Oh. It wasn't a question?"
+]
+},
+"skill/sent-on-a-quest | Put in the squad, whatever they are good at": {
+"man": [
+"Do we sleep outdoors? On the actual ground?",
+"I'll need pocket money for the road. Lots, please.",
+"What if they're rude to me out there?",
+"Do warn the others that I can't put up a tent.",
+"I'm bringing my own pillow. Don't argue.",
+"Will there be a hot bath at the other end?",
+"Oh, but I'd planned a nap! Can't they wait?"
+],
+"woman": [
+"Out there? I wasn't even allowed past our gates!",
+"Will there be shops on the way? Open ones?",
+"If it's horrid, may I come home early?",
+"Couldn't they come here instead? We'd give them cake.",
+"I'm going, and without a single cushion. Be proud of me.",
+"How many nights is it? I've only packed for parties before.",
+"Me? Then I'll need a map. One with pretty pictures on."
+]
+},
+"skill/everyday-remark | Now and then, in the fort": {
+"man": [
+"It's too quiet. I ought to hire a band.",
+"I waited in a queue today. Right to the end!",
+"I want a fountain. Just a small one. Today.",
+"The shop was closed. I knocked and knocked!",
+"I miss having my pillow turned over for me.",
+"I had a whole tower of toys. Nobody came to play.",
+"I'm going to learn to whistle. I'll hire a teacher.",
+"Nobody lets me win at cards here. I rather like it."
+],
+"woman": [
+"I want a peacock. A loud one. Today.",
+"Somebody here says goodnight to me. I don't even pay them!",
+"I said sorry today. It didn't hurt a bit.",
+"The shop wouldn't take my promise. They wanted actual coins!",
+"How do they all wake up without being woken?",
+"My old friends would faint if they saw me now. Good!",
+"I carried something heavy, and nobody took it from me!",
+"I hate being told no. It makes my nose prickle."
 ]
 }
 },

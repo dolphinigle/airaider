@@ -180,7 +180,14 @@
 "woman": [
 "Any grudges, drop them until we're back.",
 "I've got you all just right. Don't get hurt.",
-"Don't be too brave. It doesn't suit everyone."
+"Don't be too brave. It doesn't suit everyone.",
+"Everyone pick a partner. Nobody gets left out today.",
+"If you're frightened, come and walk by me.",
+"I don't want an empty seat at my table.",
+"It may get ugly. Keep your manners and your heads.",
+"No showing off for me today. Please.",
+"Bruises I'll forgive. Nothing worse, understood?",
+"I'm being bossy because I'm nervous. There."
 ]
 },
 "out/Somebody will likely get hurt": {
@@ -194,7 +201,14 @@
 "woman": [
 "One of us, then. I hate not choosing.",
 "Be nice today. One of you is getting hurt.",
-"If it's me, tell everyone I was graceful."
+"If it's me, tell everyone I was graceful.",
+"Whoever it is gets my seat by the fire.",
+"Not one of my favourites. Please.",
+"I've been sharp with some of you. I'm sorry. Quickly, now.",
+"If it's me, visit. Every day. I'll be counting.",
+"I can't protect everyone in my circle. I hate it.",
+"I've made up with everyone this morning. Just in case.",
+"I want each of you to say something kind. Now."
 ]
 },
 "out/A hard quest | One of the hard ones on the board": {
@@ -215,14 +229,28 @@
 "woman": [
 "Watch closely. I don't teach this to just anyone.",
 "They really need me for this. I do love that.",
-"Stand near me today. You'll look better."
+"Stand near me today. You'll look better.",
+"Finally, a job with some taste.",
+"They'd be lost without me on this one. Poor loves.",
+"This job's made for me. Do try to keep up.",
+"I know exactly how this goes. Follow my lead.",
+"I hope the whole fort hears who they needed.",
+"Don't be jealous. You'll get your own job someday.",
+"I was right for this before they even asked."
 ]
 },
 "out/It worries me | They're bad against this": {
 "woman": [
 "I'm no use today. Don't you dare agree.",
 "Someone else will have to shine. How odd.",
-"Is this how the rest of you feel?"
+"Is this how the rest of you feel?",
+"They won't even notice me. I can't bear that.",
+"Whoever picked me for this, we'll be having words.",
+"I'm not worried. Why, do I look worried?",
+"I may need a favour today. Don't make me beg.",
+"This isn't my sort of job. Be kind about it.",
+"What if you all see me fail?",
+"You lead the way this time. I mean it."
 ]
 },
 "out/The client wants my skill | An odd job, just right for them": {
@@ -257,7 +285,14 @@
 "woman": [
 "I've never hit anyone. I had friends for that.",
 "Fighting? I usually just stop inviting them.",
-"I can't fight. Who's going to look after me?"
+"I can't fight. Who's going to look after me?",
+"Somebody strong, walk beside me. I'm asking politely.",
+"Teach me one good blow. Where nobody can see.",
+"I can't fight. That stays between us, please.",
+"Don't laugh if I scream when it starts.",
+"My tongue won't stop a sword, will it?",
+"I've won every quarrel I ever had. Never with fists.",
+"Which of you fights best? You're my new friend."
 ]
 },
 "out/A job for my own people": {
@@ -962,14 +997,28 @@
 "woman": [
 "Nicely done. I'd have stood elsewhere, but nicely done.",
 "You may all walk with me now.",
-"Did everyone see how well I did?"
+"Did everyone see how well I did?",
+"There. They should've been politer to us.",
+"Won. Now, who wants to walk in front with me?",
+"Stand up straight, we've just won.",
+"I do love it when they stop arguing.",
+"That's them finished. Did they really think we'd be easy?",
+"One of you hung back. We'll have a little chat.",
+"Well fought. I'm keeping all of you."
 ]
 },
 "after/Nobody was hurt": {
 "woman": [
 "No empty seats at my table. Good.",
 "Look at you all, unhurt. I'm almost proud.",
-"Not one bruise. You're finally worth being seen with."
+"Not one bruise. You're finally worth being seen with.",
+"Nobody's hurt? Then nobody gets to complain tonight.",
+"Not a scratch. They'll be sick with envy at home.",
+"Let me look you over. Perfect, every one.",
+"Everyone's unhurt, even the clumsy ones. Well done, loves.",
+"All my people, all in one piece.",
+"Untouched! Let's walk home like we planned it.",
+"All unhurt. I shan't have to be nice to anybody."
 ]
 },
 "after/Over quickly": {
@@ -990,21 +1039,42 @@
 "woman": [
 "{n}, your seat beside me stays yours. Hear me?",
 "You look dreadful, {n}. Stay and let me say so.",
-"Who'll I gossip with, {n}? Stay."
+"Who'll I gossip with, {n}? Stay.",
+"Everyone stand back. {n} needs air, not an audience.",
+"I take back every mean word, {n}. Every one.",
+"Don't try to be charming, {n}. Just breathe.",
+"I'm not crying, {n}. Don't you spread that.",
+"Don't go quiet on me, {n}. I can't stand it.",
+"You're allowed to lean on me, {n}. Only you.",
+"I saw you fall, {n}. I forgot everybody watching."
 ]
 },
 "after/I got hurt": {
 "woman": [
 "I fell. We shan't bring it up at supper.",
 "Which of you came running? I'll remember that.",
-"It hurts. Tell the others I was graceful."
+"It hurts. Tell the others I was graceful.",
+"They struck me down. Me! Have they no manners?",
+"Was anybody worried? You may say so.",
+"I looked up and saw only boots. Horrid.",
+"I'm standing, aren't I? Then I'm perfectly well.",
+"Nobody's knocked me down since I was a girl.",
+"I've been hurt, and my hands won't stop shaking. Look away.",
+"Two of you walk beside me. Close, so it doesn't show."
 ]
 },
 "after/It was very close | Nearly fell": {
 "woman": [
 "That was close. Would you all have cried?",
 "I nearly fell, in front of everyone.",
-"You nearly lost me. Who'd have taken my chair?"
+"You nearly lost me. Who'd have taken my chair?",
+"I thought of everyone I've been rude to. Long list.",
+"I nearly went down. Where were my friends?",
+"I'm still up. Just. Don't crowd me.",
+"Another moment and they'd have had me. I felt it.",
+"I was truly frightened just then. There, gossip about that.",
+"Too close. Next time two of you stand by me.",
+"They almost had me. I've gone cold all over."
 ]
 },
 "after/Barely standing | On their last strength": {
@@ -1018,14 +1088,28 @@
 "woman": [
 "I've put their leader down. Do tell everyone.",
 "Leader, were they? Not near me.",
-"Their leader had no manners. I've corrected that."
+"Their leader had no manners. I've corrected that.",
+"Their leader's down. Who do they follow now? Me?",
+"I finished their leader. You may applaud.",
+"I did that. The last blow was all me.",
+"I hope somebody writes this down. Spell my name properly.",
+"Their leader's beaten. I almost felt sorry. Lonely job.",
+"They always said I'd bring somebody down one day.",
+"That was their best? I've met worse at weddings."
 ]
 },
 "after/Torv did most of it": {
 "woman": [
 "Sit by me at supper, {n}. You've earned it.",
 "You did nearly all that, {n}? I misjudged you.",
-"Don't outshine me every time, {n}, will you?"
+"Don't outshine me every time, {n}, will you?",
+"{n} did most of that. I'd like lessons, in private.",
+"I'm jealous of you, {n}. Enjoy it, it's rare.",
+"Who fought hardest? {n}. Who noticed first? I did.",
+"Keep that up, {n}, and I'll need a new chair.",
+"Did you leave us any, {n}? How greedy. How lovely.",
+"{n} did the lot, and some of you just watched.",
+"Let {n} catch their breath. The questions can wait."
 ]
 },
 "after/Torv felled one after another": {
@@ -1060,7 +1144,14 @@
 "woman": [
 "Such a perfect hit, and they ignored me.",
 "Nobody stands up to my best. Who were they?",
-"That hit was perfect. Copy it, if you can."
+"That hit was perfect. Copy it, if you can.",
+"My finest hit, and still they stood there. The cheek.",
+"Please say somebody saw that hit.",
+"I couldn't have struck that one any nicer.",
+"I landed it perfectly, and they didn't even curtsey.",
+"One perfect hit, and I felt fifteen and adored again.",
+"Perfect, that hit. Why did they need telling twice?",
+"Did my friends see that hit? It was faultless."
 ]
 },
 "after/Worn down at last | Poison, fire or bleeding did it": {
@@ -1116,14 +1207,28 @@
 "woman": [
 "Run! I'll decide whose fault it is later.",
 "I never leave early! Oh, just run!",
-"Move, sweet thing, you're in my way!"
+"Move, sweet thing, you're in my way!",
+"Nobody gets left! I'm counting heads!",
+"Leave the bags! Leave everything! Come on!",
+"I can't be seen running! Oh, I don't care!",
+"Stay close to me! Don't look back!",
+"Out, out, out! Push if you must!",
+"Slow ones in the middle! Quick, quick!",
+"Not that way, darling! Follow me! Run!"
 ]
 },
 "home/A good quest": {
 "woman": [
 "You all behaved beautifully. I'm almost suspicious.",
 "We won, and nobody's limping. I did worry, you know.",
-"Let me tell the others we won. I'll tell it better."
+"Let me tell the others we won. I'll tell it better.",
+"All of you back in one piece. Good. I counted.",
+"I'd take this same lot again. Yes, even you.",
+"Everyone who came may sit with me tonight.",
+"I was ready to fuss over somebody. Not needed!",
+"I had doubts about one of you. I take them back.",
+"A win, and no tears. I'm rather fond of you.",
+"Good job, safe home. Now, who flirted with whom?"
 ]
 },
 "home/We won, but it cost us": {
@@ -1137,7 +1242,14 @@
 "woman": [
 "We lost. Chins up, they'll all be looking.",
 "I don't lose. I don't know how to.",
-"Whose plan was this? I'll remember."
+"Whose plan was this? I'll remember.",
+"We lost. Not a word until I've sat down.",
+"They beat us. Us! Do they know who I am?",
+"Nobody whispers about this. If you've something to say, say it.",
+"I can hear the gossip already.",
+"Was it me? Be honest. No, be gentle.",
+"Losing in front of people. I feel sick.",
+"They'll be kind to us about losing. I can't bear kind."
 ]
 },
 "home/We turned back in time": {
@@ -1186,35 +1298,70 @@
 "woman": [
 "{n} fought while certain others watched. I noticed who.",
 "Fetch {n} a chair. They did your fighting.",
-"You did all the fighting, {n}. Was I any use?"
+"You did all the fighting, {n}. Was I any use?",
+"{n} sits next to me tonight. They've earned it.",
+"Move over, everyone. {n} did the work.",
+"I misjudged you, {n}. I thought you were only pretty good.",
+"Leave some fighting for me, {n}. People will talk.",
+"Was {n} always this fierce? Why wasn't I informed?",
+"Rest, {n}. I'll keep the admirers away.",
+"I'm so glad {n} is on my side."
 ]
 },
 "home/Torv took the blows for us": {
 "woman": [
 "You took that for me, {n}? Nobody ever does.",
 "{n} took your blows. Say thank you, all of you.",
-"Standing in front, {n}? So brave. So silly."
+"Standing in front, {n}? So brave. So silly.",
+"{n}, I've been unkind about you. I'm ashamed now.",
+"Let {n} through first. They stood in front for us.",
+"{n} is in my circle now. For good.",
+"Why would you do that for us, {n}? For me?",
+"You shielded even the ones you don't like, {n}. I couldn't.",
+"Would I have taken those blows for you, {n}? I wonder.",
+"I ask my friends for loyalty, {n}. Never for bruises."
 ]
 },
 "home/What a moment Torv had": {
 "woman": [
 "I actually gasped, {n}. I never gasp.",
 "That was {n}? Our {n}? Well, well.",
-"I'm telling everyone what you did, {n}. With improvements."
+"I'm telling everyone what you did, {n}. With improvements.",
+"I saw it first. {n} was always my favourite.",
+"For once they all looked at {n}. I didn't mind.",
+"Stand by me, {n}. I want to be seen with you.",
+"They'll all want to know {n} now. I knew them first.",
+"That was magnificent, {n}. No, I've nothing to add.",
+"I've gone quiet, {n}. You did that. Enjoy it.",
+"{n} was astonishing, and I'd put them at the far end."
 ]
 },
 "home/I'm hurt": {
 "woman": [
 "Fetch the healer. Quietly. No audience.",
 "I'm hurt. Walk beside me and look cheerful.",
-"Tell them I'm resting. Tell the healer the truth."
+"Tell them I'm resting. Tell the healer the truth.",
+"Healer, please. And shut the door behind us.",
+"I'm wounded. Who's going to sit with me?",
+"Be gentle with me today. I'm properly hurt.",
+"It's worse than I let on. Call the healer.",
+"Put me somewhere quiet, before they all come to look.",
+"I want visitors, but only after the healer's been.",
+"I'm hurt, darling. Give me your arm to the healer."
 ]
 },
 "home/Torv is hurt": {
 "woman": [
 "You look dreadful, {n}. I'm staying with you.",
 "Who was meant to be watching {n}? Get the healer.",
-"Cry if it hurts, {n}. I'll send them away."
+"Cry if it hurts, {n}. I'll send them away.",
+"Make way! {n} needs the healer before any of you.",
+"{n} is hurt. Nobody bothers them without asking me.",
+"Lean on me, {n}. We'll go past everybody together.",
+"I'll choose your visitors, {n}. Only the quiet ones.",
+"Healer! Look after {n} as if they were me.",
+"I should've kept you closer, {n}. I'm sorry.",
+"{n} is hurt, and you're all standing about. Fetch somebody!"
 ]
 },
 "home/I nearly died": {
@@ -1235,7 +1382,14 @@
 "woman": [
 "The full pay. See how nicely they behave for me?",
 "All of it? I had such a nasty letter planned.",
-"They paid us everything. What a well trained client."
+"They paid us everything. What a well trained client.",
+"Full pay! That client may invite us again.",
+"They paid the lot, and said thank you. Did you hear?",
+"Not a coin short. I'm almost disappointed.",
+"The whole sum. Now let the other companies gossip.",
+"All of it, darling. You may praise me now.",
+"So they did keep their promise. I'd heard things.",
+"We got everything we were promised. What shall I want first?"
 ]
 },
 "home/Part of the pay": {
@@ -2230,6 +2384,51 @@
 "One week, darling, and they're all asking my permission.",
 "I come back with all their secrets. Sit down.",
 "They pay gold for me. You get me free."
+]
+},
+"skill/own-page | On their own page, whatever they are good at": {
+"woman": [
+"Do they like me, or just agree with me?",
+"Two of my friends aren't speaking. I'm thrilled.",
+"I've forgiven the cook. Do pass it on.",
+"Walk with me later. Slowly, so everybody sees.",
+"Ask my advice about something. I miss it.",
+"I had a falling out this morning. Take my side.",
+"You've been seen laughing with somebody. I want details."
+]
+},
+"skill/put-to-work | The leader gives them a job, whichever it is": {
+"woman": [
+"Give me a week and I'll be running it.",
+"What a firm little order. You're learning.",
+"Who else wanted this job? I need names.",
+"Do mention at supper that I said yes.",
+"Consider it done, darling.",
+"If I'm dreadful at it, you saw nothing.",
+"I'm going. Save any gossip until I'm finished."
+]
+},
+"skill/sent-on-a-quest | Put in the squad, whatever they are good at": {
+"woman": [
+"Who else is going? Think before you answer.",
+"Strangers! They don't even know to be afraid of me.",
+"See me off, darling. Bring a crowd.",
+"My friends will be lost by noon. Look in on them.",
+"I'll have that squad sitting where I want by nightfall.",
+"Oh, good. I've run out of gossip in here.",
+"Two of them will be jealous. Let them, darling."
+]
+},
+"skill/everyday-remark | Now and then, in the fort": {
+"woman": [
+"I know every birthday here. Nobody's asked about my own.",
+"Somebody laughed without me. What was funny?",
+"That one's out. Until supper, at least.",
+"I owe somebody an apology. Not today, though.",
+"Mothers used to warn their daughters about me. Quite right.",
+"One real friend would do. Just one.",
+"I promised not to repeat it. Oh, it's hard.",
+"Those two sat together again. Well, well."
 ]
 }
 },

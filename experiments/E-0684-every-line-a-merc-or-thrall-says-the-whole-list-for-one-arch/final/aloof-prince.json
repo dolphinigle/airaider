@@ -180,7 +180,14 @@
 "man": [
 "If I'm hurt, no crowding round me.",
 "Should you need help, call. I'll come without comment.",
-"I find I'd rather you all came back unharmed."
+"I find I'd rather you all came back unharmed.",
+"Who carries the bandages? It may get rough.",
+"If it goes badly, leave my things and run.",
+"Somebody may be hurt today. I can't stop counting you.",
+"It could be rough. I was taught not to look worried.",
+"Is everybody rested? This one could be dangerous.",
+"It may be rough. I've left my letters in order.",
+"If it gets rough, use my name. Titles take too long."
 ]
 },
 "out/Somebody will likely get hurt": {
@@ -194,7 +201,14 @@
 "man": [
 "Someone will be hurt. I shall sit with them.",
 "If it must be me, don't send word home.",
-"If I'm hurt, I'll say so. You have my word."
+"If I'm hurt, I'll say so. You have my word.",
+"One of us will be hurt. I'd prefer it were me.",
+"Somebody will be carried back today. They may have my bed.",
+"Whoever gets hurt, I'll read to them. I read quite well.",
+"We know somebody will be hurt. Why does nobody turn back?",
+"Somebody will be in pain tonight. I hate knowing it already.",
+"If I'm the one hurt, talk to me. About anything.",
+"One of us will be hurt. Forgive me if I've been cold."
 ]
 },
 "out/A hard quest | One of the hard ones on the board": {
@@ -215,14 +229,28 @@
 "man": [
 "For once, I know precisely what I'm doing here.",
 "I had tutors for this. They were never satisfied.",
-"This one suits me. You may rely on me."
+"This one suits me. You may rely on me.",
+"This job might have been made for me. I'm... pleased.",
+"You may watch me on this one. I don't object.",
+"Ask me about this job. I'd enjoy answering, for a change.",
+"How pleasant, to be wanted for something I can do.",
+"I'm the right choice today. It isn't vanity.",
+"I've waited a long while for a job like this.",
+"It's my sort of job. I even slept well."
 ]
 },
 "out/It worries me | They're bad against this": {
 "man": [
 "I'm ill suited to this. Better you hear it now.",
 "My best won't trouble them. That's... uncomfortable.",
-"I may need help today. I'm not practised at asking."
+"I may need help today. I'm not practised at asking.",
+"Nobody is to rely on me today. I'm sorry.",
+"These enemies will barely notice me. I'm not accustomed to that.",
+"I dislike being useless. Today I may be.",
+"Give me something small to do. This job isn't for me.",
+"I look calm, I know. I'm quite wrong for this.",
+"I may embarrass myself today. Look elsewhere, if you would.",
+"Somebody else should have been sent. I didn't like to say."
 ]
 },
 "out/The client wants my skill | An odd job, just right for them": {
@@ -257,7 +285,14 @@
 "man": [
 "Everyone assumes I can fight. I never could.",
 "I know a trade, not a sword. Where should I stand?",
-"I never learned to fight. It was considered unnecessary."
+"I never learned to fight. It was considered unnecessary.",
+"I can dance and bow. Neither will help me in a fight.",
+"I'm no fighter. I'd be grateful if nobody watched.",
+"Do one's hands always shake before a first fight?",
+"I have no training for battle. I won't run, however.",
+"I can't fight, and I'm frightened. That stays between us.",
+"I've only seen fights from a cushioned seat.",
+"I can't fight. At court, somebody always did it for me."
 ]
 },
 "out/A job for my own people": {
@@ -962,14 +997,28 @@
 "man": [
 "Satisfactory. I have no remarks.",
 "Is a speech expected? I would rather not.",
-"Well fought, all of you. Shall we continue?"
+"Well fought, all of you. Shall we continue?",
+"We've won. May I have a moment without conversation?",
+"That's settled. Is there much further to go?",
+"I'm glad that fight is over. I never enjoy them.",
+"Good. Nobody has to thank me.",
+"Drink some water, everyone. We may have to fight again.",
+"My tutors would have found fault with that win. I don't.",
+"You all fought well. I'm told I should say so more."
 ]
 },
 "after/Nobody was hurt": {
 "man": [
 "No injuries. I find I am relieved. How odd.",
 "You are all unharmed. I did check. Twice.",
-"At home they would have rung bells for this."
+"At home they would have rung bells for this.",
+"Nobody's hurt. I didn't know I was holding my breath.",
+"Is anybody bleeding and being polite about it? No? Good.",
+"No one was touched. How well you all move.",
+"We're all unhurt. Thank you. I mean each of you.",
+"Not one wound among us. I could almost embrace somebody.",
+"Everybody's whole. I had prepared something comforting to say.",
+"All of you unharmed. I'd like that every time."
 ]
 },
 "after/Over quickly": {
@@ -990,21 +1039,42 @@
 "man": [
 "Do not get up for me, {n}.",
 "I am not good at this, {n}. Are you cold?",
-"{n}, I should mind losing you. Rather a lot."
+"{n}, I should mind losing you. Rather a lot.",
+"You're badly hurt, {n}. I won't lie to you.",
+"Don't be brave for my sake, {n}. Shout if it hurts.",
+"Talk to me, {n}. I'll answer properly this time.",
+"What do I do, {n}? Tell me where it hurts.",
+"You're not to die, {n}. I haven't many friends.",
+"I must press on the wound, {n}. Forgive my cold hands.",
+"Call me anything you like, {n}. Only stay awake."
 ]
 },
 "after/I got hurt": {
 "man": [
 "Yes, I fell. We need not discuss it.",
 "No, I can stand unaided. I always have.",
-"It hurts, since you ask. That is all."
+"It hurts, since you ask. That is all.",
+"I was knocked down. Did I cry out?",
+"I'm up. You may all stop looking at me.",
+"That hurt more than I was led to expect.",
+"They struck me down. Nobody ever dared, when I was a boy.",
+"I fell badly. I'd have liked a hand up.",
+"Don't slow down for me. The wound can wait.",
+"My legs aren't steady since I fell. Walk beside me, would you?"
 ]
 },
 "after/It was very close | Nearly fell": {
 "man": [
 "My heart is being very loud. Do excuse it.",
 "I nearly died just then. At least I had company.",
-"Nobody saw my face just then, I hope."
+"Nobody saw my face just then, I hope.",
+"That was too close. Give me a moment, and don't talk.",
+"Is my voice steady? I was almost finished there.",
+"Somebody say something ordinary. I nearly went down.",
+"I almost fell. I couldn't think whom you'd write to.",
+"I came very close to falling. Did I look frightened?",
+"Nearly. I don't want to talk about it. Perhaps tonight.",
+"That nearly finished me. There are so many letters I never answered."
 ]
 },
 "after/Barely standing | On their last strength": {
@@ -1018,14 +1088,28 @@
 "man": [
 "Their leader has fallen. Our business here is finished.",
 "That leader fought well. I ought to have said so.",
-"No cheering for me. It was only their leader."
+"No cheering for me. It was only their leader.",
+"I beat their leader. Would somebody tell me I did well?",
+"Did you see? Their leader. I did that myself.",
+"I brought down their leader. My hands won't stop shaking.",
+"I felled their leader. I thought I'd feel prouder.",
+"Their leader looked straight at me, then fell. I won't sleep.",
+"I struck their leader down. Don't bow, I couldn't bear it.",
+"The last blow was mine. Their leader never asked my name."
 ]
 },
 "after/Torv did most of it": {
 "man": [
 "Most of that was your work, {n}. Allow me to bow.",
 "They all look at me. They should look at {n}.",
-"{n}, you did far more than I. My congratulations."
+"{n}, you did far more than I. My congratulations.",
+"Sit down, {n}. You fought for the rest of us.",
+"{n} fought the most. See that they drink something.",
+"I was watching you fight, {n}. I should have been helping.",
+"That was mostly {n}. I'm a little envious.",
+"You did most of it, {n}. Let me carry your pack.",
+"Don't praise me. {n} did the hard part.",
+"I felt safe with you fighting there, {n}. Thank you."
 ]
 },
 "after/Torv felled one after another": {
@@ -1060,7 +1144,14 @@
 "man": [
 "That was flawless. Why are you still standing?",
 "I did that correctly. They should have fallen.",
-"Perfect, and still not enough. I know that feeling."
+"Perfect, and still not enough. I know that feeling.",
+"My finest blow, and they simply carried on.",
+"I struck exactly where I meant to. They took ages to fall.",
+"Such a clean hit. They might have had the manners to fall.",
+"I hit them beautifully. They didn't so much as nod.",
+"That was my best hit. Nobody has ever ignored me so completely.",
+"Such a perfect hit. I lowered my guard too soon. Foolish of me.",
+"I aimed that perfectly. For a moment I was entirely happy."
 ]
 },
 "after/Worn down at last | Poison, fire or bleeding did it": {
@@ -1116,14 +1207,28 @@
 "man": [
 "We are going. Quickly, if you would.",
 "Princes do not run, they said. Run!",
-"Are you all with me? Don't stop, just answer!"
+"Are you all with me? Don't stop, just answer!",
+"Drop the baggage! I'll buy you all new things!",
+"Take my hand! Never mind manners!",
+"Who's slowest? Run beside me!",
+"I can't breathe... No, don't stop! Run!",
+"We can't win this. I'm sorry. Go, go!",
+"This is beyond us. Leave, all of you, now!",
+"Run! I'll apologise to the client myself!"
 ]
 },
 "home/A good quest": {
 "man": [
 "No serious wounds. Quite correct.",
 "A clean victory. I shall write that down tonight.",
-"A good win. I enjoyed walking home with you all."
+"A good win. I enjoyed walking home with you all.",
+"We won, and everybody can walk. I made certain.",
+"Well fought. You may slap my back, if you must.",
+"We won. I believe I shouted. Did anybody hear?",
+"I'd like to eat with everybody tonight. We won, after all.",
+"Somebody hugged me when we won. I allowed it.",
+"As a boy I was cheered for waving. Today we won.",
+"What do people do here after a win? I'd like to join."
 ]
 },
 "home/We won, but it cost us": {
@@ -1137,7 +1242,14 @@
 "man": [
 "We lost. I should prefer not to discuss it.",
 "The job is not done. My apologies.",
-"At home, a defeat meant dinner in silence."
+"At home, a defeat meant dinner in silence.",
+"We failed. Nobody is to blame anybody in my hearing.",
+"Who tells the client we lost? I'll do it.",
+"I've never lost in front of people before. It's horrid.",
+"It went badly. I can't stop thinking about my mistakes.",
+"Are you angry that we lost? You may say so.",
+"I was taught how to win politely. Nobody mentioned losing.",
+"We failed. I don't know how to face everybody at supper."
 ]
 },
 "home/We turned back in time": {
@@ -1186,35 +1298,70 @@
 "man": [
 "You carried that fight, {n}. I ought to have done more.",
 "Most of the credit belongs to {n}. Kindly note it.",
-"So much fighting, {n}. You'll want quiet. I know a corner."
+"So much fighting, {n}. You'll want quiet. I know a corner.",
+"{n} did most of the fighting. Serve them first tonight.",
+"You left us very little to fight, {n}. I'm impressed.",
+"I tried to match you in that fight, {n}. I couldn't.",
+"{n} did the fighting. I felt like a guest.",
+"I'm told I'm hard to impress. {n} fought nearly everybody.",
+"I had a compliment ready, {n}. You fought too fast for it.",
+"I hardly got my hands dirty. {n} saw to that."
 ]
 },
 "home/Torv took the blows for us": {
 "man": [
 "At home, guards were paid to shield me. {n} simply did.",
 "You took our blows, {n}. Why would you do that?",
-"I am in your debt, {n}. You shielded all of us."
+"I am in your debt, {n}. You shielded all of us.",
+"Don't do that again, {n}. I was frightened for you.",
+"See to {n} first. They were struck in our place.",
+"You shielded us, {n}. I'd like to know you better.",
+"What may I bring you, {n}? You were hit for all of us.",
+"I thanked {n} for shielding us. It came out too stiffly.",
+"I didn't ask you to be hit for me, {n}. Thank you.",
+"{n} was hit for all of us. I'll cut up their supper."
 ]
 },
 "home/What a moment Torv had": {
 "man": [
 "{n}, that was extraordinary. I don't say so often.",
 "Forgive me for staring, {n}. That was remarkable.",
-"Royal champions have shown me less than {n} did today."
+"Royal champions have shown me less than {n} did today.",
+"{n}, would you show me how you did that?",
+"Did everybody see {n}? Tell me somebody else saw.",
+"People always look at me. Today I looked at {n}.",
+"{n} ought to be painted doing that. I'd hang it.",
+"I gasped, {n}. Quite loudly, I'm afraid.",
+"I'd like to hear {n} tell it. From the beginning.",
+"I've forgotten what I meant to say, {n}. You were astonishing."
 ]
 },
 "home/I'm hurt": {
 "man": [
 "The healer, when convenient. I appear to be wounded.",
 "I'm wounded. Kindly don't gather round.",
-"Would somebody sit with me at the healer's? No matter."
+"Would somebody sit with me at the healer's? No matter.",
+"Is the healer gentle? I'd like to know beforehand.",
+"I'm wounded. I told the others it was nothing.",
+"I can't hide it any longer. I need a healer.",
+"It's a bad wound. I'm... a little afraid of the needle.",
+"Tell the healer I won't make a sound.",
+"I need a healer. Your arm, if I may.",
+"I'm hurt. As a boy I was told princes don't cry."
 ]
 },
 "home/Torv is hurt": {
 "man": [
 "{n} is wounded. Fetch the healer, quickly.",
 "{n}, you're wounded. There's no need to be polite about it.",
-"The healer must see {n} first. I insist."
+"The healer must see {n} first. I insist.",
+"{n} is hurt. I don't care who's ahead of us.",
+"I'll walk slowly with you, {n}. The healer isn't far.",
+"Will {n} be all right? Healer, I want a plain answer.",
+"Clear the way for {n}. They need the healer.",
+"{n} is bleeding, and I can't help. Where's the healer?",
+"May I visit you at the healer's, {n}? I'd be brief.",
+"Put your weight on me, {n}. I'll take you to the healer."
 ]
 },
 "home/I nearly died": {
@@ -1235,7 +1382,14 @@
 "man": [
 "The full sum, as agreed. That is how it's done.",
 "The whole pay is here. You needn't worry.",
-"They paid us everything. I should like a new book."
+"They paid us everything. I should like a new book.",
+"So these are wages. The whole sum, too.",
+"All the pay, and some of it mine. What do people buy?",
+"We have the full pay. Order something good for supper.",
+"I had an allowance as a boy. Full pay feels much better.",
+"All of the pay. May I treat somebody to dinner? Anybody?",
+"The full pay. At court, one never mentioned money aloud.",
+"Full pay. I'd assumed they would argue, and I'd practised being stern."
 ]
 },
 "home/Part of the pay": {
@@ -2230,6 +2384,51 @@
 "When I'm lent out, keep my chair empty.",
 "Strangers stare at me all week. Here, you've mostly stopped.",
 "They paid for good manners. Those cost me nothing."
+]
+},
+"skill/own-page | On their own page, whatever they are good at": {
+"man": [
+"Good day. You look tired. Forgive me, that was personal.",
+"Was I curt with somebody? It wasn't intended.",
+"People here touch one's arm when they talk. Is that usual?",
+"I slept adequately, thank you.",
+"Do I have ink on my face? Everybody looks.",
+"I meant to call on you. I couldn't think of a reason.",
+"I'm told I nod too much. Is a wave friendlier?"
+]
+},
+"skill/put-to-work | The leader gives them a job, whichever it is": {
+"man": [
+"Certainly. To whom do I report?",
+"If they talk to me while we work, must I answer?",
+"No, don't tell me why you chose me. I accept.",
+"Nobody is to bow while I'm working. It slows things down.",
+"Useful work. I was brought up to wave from balconies.",
+"Should I do it badly, tell me in private.",
+"Agreed. Have they been warned that I'm coming?"
+]
+},
+"skill/sent-on-a-quest | Put in the squad, whatever they are good at": {
+"man": [
+"Understood. Who wakes me, and at what hour?",
+"Do the others mind a silent journey? I hope not.",
+"Must we share tents? I only ask.",
+"I used to travel with twelve attendants. I don't miss them.",
+"I'll go. My room stays locked until I return.",
+"Am I to be sociable on the road? I can try.",
+"Very good. Put me at the back, away from the singing."
+]
+},
+"skill/everyday-remark | Now and then, in the fort": {
+"man": [
+"There's always an empty chair beside mine. How considerate of them.",
+"Somebody left flowers at my door. The wrong door, I expect.",
+"How does one join a card game? Does one bow?",
+"I laughed earlier. I don't believe anybody saw.",
+"When I was a boy, they shook my hand at bedtime.",
+"I'd like to be teased, I think. A little.",
+"Everybody hums here. I only know the anthem.",
+"Every painter told me the same thing. Don't smile, Your Highness."
 ]
 }
 },

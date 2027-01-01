@@ -180,7 +180,14 @@
 "woman": [
 "Might get rough. Tuck your elbows in.",
 "Any bruises going? I call first!",
-"You get knocked over, I'll pull you up. Deal?"
+"You get knocked over, I'll pull you up. Deal?",
+"Could get rough. Tie your boots tight.",
+"If you're knocked flat, roll. Don't lie there.",
+"No showing off if it's rough. I mean me.",
+"Don't put me somewhere safe if it gets nasty.",
+"Bet we all walk home, rough or not.",
+"Who's never been properly hurt? Stick by me.",
+"Rough, is it? Good. I've been too comfy."
 ]
 },
 "out/Somebody will likely get hurt": {
@@ -194,7 +201,14 @@
 "woman": [
 "Whoever gets hurt, I'll carry you. No arguing.",
 "If I'm the one hurt, no fussing. Swear it.",
-"Somebody's getting hurt, and I can't outrun that."
+"Somebody's getting hurt, and I can't outrun that.",
+"One of us won't be running tomorrow.",
+"Bet it's me. I'd rather it was.",
+"If I'm hurt, tell me how bad. Straight.",
+"What if it's my legs? I need my legs.",
+"Someone's going down today. Stay close, all of you.",
+"If I'm the one hurt, sneak me outdoors sometimes.",
+"One of us gets hurt today. Stretch properly, everyone."
 ]
 },
 "out/A hard quest | One of the hard ones on the board": {
@@ -215,14 +229,28 @@
 "woman": [
 "This one's mine. Try not to get bored.",
 "Finally, my kind of job! Stand back!",
-"I've been good at this since I was six."
+"I've been good at this since I was six.",
+"Bet I'm the most use today.",
+"Ha! Exactly what I'm best at.",
+"I've wanted a job like this for ages.",
+"Keep my score today. I want it high.",
+"They said this was no use to a girl. Ha!",
+"This is what I skipped all those dancing lessons for!",
+"My turn to show off. You lot just watch."
 ]
 },
 "out/It worries me | They're bad against this": {
 "woman": [
 "I'm rubbish against this sort. Don't laugh.",
 "My best won't do much today. I hate that.",
-"You'll outdo me today. Don't get used to it."
+"You'll outdo me today. Don't get used to it.",
+"Anyone got a better trick? Mine won't work.",
+"Bet I still find some way to hurt them.",
+"If I'm no use today, let me carry things.",
+"I'm outmatched this time. My mouth's gone dry.",
+"Somebody else lead. I'm wrong for this one.",
+"It's like racing through a bog, this job.",
+"Don't send me home. I know I'm wrong for it."
 ]
 },
 "out/The client wants my skill | An odd job, just right for them": {
@@ -257,7 +285,14 @@
 "woman": [
 "I've had scraps. Never a real fight.",
 "I can't fight, but I can dodge. Use that.",
-"Nobody showed me how to fight. Show me now."
+"Nobody showed me how to fight. Show me now.",
+"I've only ever wrestled for fun. This isn't fun.",
+"I can outrun them. Beating them's another thing.",
+"No training. Good lungs, though.",
+"Me, in a battle! My stomach's doing cartwheels.",
+"I'm the worst one here at this. That's new.",
+"Everyone thinks I'm tough. I've never been in a battle.",
+"Bet I learn to swing by the time we arrive."
 ]
 },
 "out/A job for my own people": {
@@ -962,14 +997,28 @@
 "woman": [
 "Bet I'm quicker in the next one.",
 "Proper scrap, that! My legs are still buzzing.",
-"Anyone fancy a wrestle? I'm all warmed up."
+"Anyone fancy a wrestle? I'm all warmed up.",
+"Beat them! They were slower than me.",
+"I'm hardly sweating. Where's the next lot?",
+"Did anyone see my good bit?",
+"That's one to us. Keep counting.",
+"I love winning. Can we keep going?",
+"Up, up! Don't let your legs go cold.",
+"They should've run when they saw me coming."
 ]
 },
 "after/Nobody was hurt": {
 "woman": [
 "No bruises? Not one? I feel cheated.",
 "Not even a grazed knee. We're getting good.",
-"Stop checking me over. Nobody got touched."
+"Stop checking me over. Nobody got touched.",
+"Nobody hurt! Bet we can't do that twice.",
+"We were too quick for them. Not one scratch!",
+"Arms, legs, all working? Everyone? Brilliant.",
+"Nobody's limping? Then nobody's got an excuse. Race me!",
+"None of us hurt. I was worried, you know.",
+"We dodged the lot. Lovely footwork, everyone!",
+"Not a scratch on us! Pile on, everybody!"
 ]
 },
 "after/Over quickly": {
@@ -990,21 +1039,42 @@
 "woman": [
 "Look at me, {n}. First to blink loses.",
 "You're not quitting, {n}. Get angry. Get up.",
-"I'm rubbish at this, {n}. Where does it hurt?"
+"I'm rubbish at this, {n}. Where does it hurt?",
+"I'm not running off, {n}. I'm staying put.",
+"You're tougher than me, {n}. I never told you.",
+"I don't know what to do, {n}. Tell me.",
+"I'm scared, {n}. I don't say that much. Stay.",
+"Don't be polite, {n}. Yell if it hurts.",
+"Lie still, {n}. I know. I'd loathe it too.",
+"We're wrestling once you're better, {n}. Promise me."
 ]
 },
 "after/I got hurt": {
 "woman": [
 "I slipped. All right, I didn't slip.",
 "Ooh, that'll be a brilliant scar.",
-"One fall. Doesn't count if you get up."
+"One fall. Doesn't count if you get up.",
+"I got up by myself. Remember that bit.",
+"My legs just went. They never do that.",
+"How bad is it? Don't be nice about it.",
+"I've fallen off roofs softer than that.",
+"Went down hard. I'll be quicker next time.",
+"Bet you'd have stayed down after that one.",
+"They flattened me! Nobody's done that since I was ten."
 ]
 },
 "after/It was very close | Nearly fell": {
 "woman": [
 "I nearly lost. I really hate that.",
 "Don't hug me. Punch my arm or something.",
-"Too close. Give me a second. Just one."
+"Too close. Give me a second. Just one.",
+"My knees are shaking. Stop it, knees.",
+"I was scared. Only for a bit.",
+"Bet you thought I was done for. Me too.",
+"How did I stay up? I honestly don't know.",
+"Another inch and you'd be carrying me. Ugh.",
+"Whoa. I've never come that close to losing.",
+"I only stayed up because I'm stubborn."
 ]
 },
 "after/Barely standing | On their last strength": {
@@ -1018,14 +1088,28 @@
 "woman": [
 "Their leader's mine! Top that!",
 "I got the chief! Somebody lift me up!",
-"I wanted their leader, and I got their leader."
+"I wanted their leader, and I got their leader.",
+"Did everyone see? I flattened their leader!",
+"Beat their leader. Now I want a bigger one.",
+"Their chief's down. Job done. Race you home!",
+"I got their chief. My hands won't stop shaking.",
+"Who bet I couldn't? Their chief's down. Pay up!",
+"I finished their leader! Carry me home. No, don't.",
+"Their leader looked straight past me. So I got them!"
 ]
 },
 "after/Torv did most of it": {
 "woman": [
 "Fine, {n}. You win today. Only today.",
 "Arm wrestle me, {n}. Now, while you're tired.",
-"How'd you get so good, {n}? Show me."
+"How'd you get so good, {n}? Show me.",
+"Did you leave me any, {n}? I hardly got one.",
+"I went flat out, and {n} still beat me.",
+"{n} got most of them. I'm training tonight.",
+"What do you eat, {n}? You beat nearly everyone.",
+"You did loads, {n}. Slap my hand. Hard!",
+"{n} beat more than me. A lot more. Ugh.",
+"Bet {n} isn't even tired. After all those!"
 ]
 },
 "after/Torv felled one after another": {
@@ -1060,7 +1144,14 @@
 "woman": [
 "That was my best hit! Why didn't you drop?",
 "I couldn't have hit harder. That bothers me.",
-"Press-ups tonight. That hit should've floored them."
+"Press-ups tonight. That hit should've floored them.",
+"Did you see that hit? Perfect! And they stayed up!",
+"My arm's still humming from that one. They barely wobbled.",
+"Anybody else would've gone flat from that hit.",
+"Fair play to them. That was my hardest hit.",
+"Bet nobody here can hit cleaner than that.",
+"Perfect hit, and they kept coming! I'm insulted.",
+"I was already cheering that hit. They hadn't even fallen!"
 ]
 },
 "after/Worn down at last | Poison, fire or bleeding did it": {
@@ -1116,14 +1207,28 @@
 "woman": [
 "Faster! You can be sick later!",
 "Leg it! Slowest one carries my pack!",
-"I hate losing! Run anyway!"
+"I hate losing! Run anyway!",
+"Move your legs! Don't look back!",
+"Run! I'll stay at the back!",
+"Knees up! Come on, knees up!",
+"We're losing! Out, out, out!",
+"They're quick! Be quicker!",
+"Bet they can't catch us! Go!",
+"Don't be proud! Run!"
 ]
 },
 "home/A good quest": {
 "woman": [
 "Is that it? I'm not even puffed!",
 "We won! Again tomorrow?",
-"Go on, somebody bet against us next time."
+"Go on, somebody bet against us next time.",
+"Won it, and we're all still on our feet!",
+"We won! Last one in fetches supper!",
+"I want to run round the fort, shouting. We won!",
+"Did you see us win? We were so quick!",
+"We beat them! Somebody slap my back. Hard!",
+"That's a win! Chalk it up somewhere big.",
+"We won. Let anyone call me missy now."
 ]
 },
 "home/We won, but it cost us": {
@@ -1137,7 +1242,14 @@
 "woman": [
 "Rematch. Name the day.",
 "Don't pat me. We lost.",
-"I'm running laps until this stops stinging."
+"I'm running laps until this stops stinging.",
+"They beat us. That's hard to say out loud.",
+"I wasn't quick enough. We lost it.",
+"Nobody tell me it's the trying that counts.",
+"Wake me at sunrise. I'm training until we win.",
+"Where did we go wrong? I want to know.",
+"I'm not crying. I'm angry. We lost.",
+"I owe you a win. I'll get it."
 ]
 },
 "home/We turned back in time": {
@@ -1186,35 +1298,70 @@
 "woman": [
 "You hogged that whole fight, {n}!",
 "How are you still standing, {n}? You fought nearly everyone.",
-"Rest up, {n}. Tomorrow I'm catching you up."
+"Rest up, {n}. Tomorrow I'm catching you up.",
+"I kept count, {n}. You beat me by miles.",
+"How do you train, {n}? You beat nearly all of them.",
+"I'll take your pack, {n}. You did the hard work.",
+"{n} won that for us. I just ran about.",
+"Nobody outdoes me like that, {n}. Well, you did.",
+"I barely got a turn, {n}. Were you always this good?",
+"Every time I got there, {n}, you'd already won."
 ]
 },
 "home/Torv took the blows for us": {
 "woman": [
 "{n}, I can take my own hits, you know!",
 "I bet you've got great bruises, {n}. I'm jealous.",
-"You took my hits, {n}. I owe you some."
+"You took my hits, {n}. I owe you some.",
+"{n}, that was meant for me. Why'd you do it?",
+"Did you think I'd break, {n}? I wouldn't have.",
+"{n}, you're a wall. A proper wall.",
+"I'd be flat on my back without you, {n}.",
+"You should've ducked, {n}! I was worried sick.",
+"{n} got hit for all of us. Fetch them a chair!",
+"Bet I couldn't take half those knocks, {n}."
 ]
 },
 "home/What a moment Torv had": {
 "woman": [
 "All right, {n}, I'm impressed. Don't make me repeat it.",
 "That was you, {n}? That was brilliant!",
-"I'd have given my boots to do that, {n}!"
+"I'd have given my boots to do that, {n}!",
+"I thought I was good. Then {n} did that.",
+"{n}, I've got goose bumps. Feel my arm!",
+"I'm sick with envy, {n}. What a move!",
+"I fell over my own feet watching you, {n}.",
+"I tried copying you, {n}. I pulled something.",
+"I'm telling everyone I know you, {n}. After that!",
+"Nobody's topping that this year, {n}. Not even me."
 ]
 },
 "home/I'm hurt": {
 "woman": [
 "Healer. Quick. And no cooing over me.",
 "It's only a... no. Get the healer.",
-"Bet I'm training again before the healer says so."
+"Bet I'm training again before the healer says so.",
+"Tell the healer I don't need it pretty.",
+"I can't even run. Where's the healer?",
+"Will the healer make me stay in bed?",
+"Healer! Bet you've seen worse. Have you?",
+"Mend me fast. I'm terrible at lying still.",
+"Healer, how many days till I can climb again?",
+"I'm hurt. Healer, just don't show me the needle."
 ]
 },
 "home/Torv is hurt": {
 "woman": [
 "I'll run for the healer, {n}. I'm quickest.",
 "Swear all you like, {n}. I won't blush.",
-"Get mended, {n}. I want you back sparring."
+"Get mended, {n}. I want you back sparring.",
+"Arm round my neck, {n}. We're finding the healer.",
+"Healer! {n}'s hurt. What can I fetch?",
+"Don't walk it off, {n}. That's my trick.",
+"Bet the healer has you up in a week, {n}.",
+"I'm no good at sitting by beds, {n}. I'll try.",
+"Healer, hurry! {n} didn't even want to race home.",
+"No being tough, {n}. You're seeing the healer."
 ]
 },
 "home/I nearly died": {
@@ -1235,7 +1382,14 @@
 "woman": [
 "Full pay! Lunch is on me, if you catch me.",
 "The whole lot! Bet you thought they'd wriggle.",
-"Heavy, all that pay. Let me carry it!"
+"Heavy, all that pay. Let me carry it!",
+"All of it! Who's quickest at counting?",
+"Every coin! I'd have chased them for the last.",
+"Full pay! I'm getting boots I can run in.",
+"We earned all that money. My legs say so.",
+"All that money! Can we get a climbing rope?",
+"The lot! Bet the next one pays double.",
+"They paid up. I was all ready to argue."
 ]
 },
 "home/Part of the pay": {
@@ -2230,6 +2384,51 @@
 "After a hire, I always run the last mile home.",
 "All that gold's ours. Go on, top it!",
 "Who kept my races going while I was lent out?"
+]
+},
+"skill/own-page | On their own page, whatever they are good at": {
+"woman": [
+"Somebody called me pretty. What do I say back?",
+"Do people here let me win? Tell me straight.",
+"You need a good run. Come with me.",
+"Who's the fastest here? Besides me.",
+"Stop asking if I'm tired. I'm not.",
+"I bet you were a good climber once.",
+"Can you whistle with two fingers? I'll teach you."
+]
+},
+"skill/put-to-work | The leader gives them a job, whichever it is": {
+"woman": [
+"Who's quickest at it? I'll beat them.",
+"Good. Sitting still was driving me mad.",
+"Done by supper, or I owe you a coin.",
+"If I'm bad at it, just say so.",
+"I'm running there. Walking's too slow.",
+"Bet you thought I'd moan. Not me!",
+"Don't pick me the easy bit."
+]
+},
+"skill/sent-on-a-quest | Put in the squad, whatever they are good at": {
+"woman": [
+"You picked me! Who came second?",
+"Don't stick me at the back. I'll go mad.",
+"Nobody out there calls me sweetheart. Warn them.",
+"I'll race the whole squad to the gate.",
+"Yes! Can we go the hilly way?",
+"Tell the squad I don't stop for rests.",
+"If they wanted somebody dainty, they're out of luck."
+]
+},
+"skill/everyday-remark | Now and then, in the fort": {
+"woman": [
+"Jumped five stairs yesterday. I want six.",
+"My best bruise is fading. I'll miss it.",
+"Somebody held a door for me. What for?",
+"Anyone want a race? Anyone?",
+"I never could curtsy. I always fell over.",
+"The boys back home stopped racing me. Cowards.",
+"I lost a race. Don't ask.",
+"Bet I could get up on that roof."
 ]
 }
 },

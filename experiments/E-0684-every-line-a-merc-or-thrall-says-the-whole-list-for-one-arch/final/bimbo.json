@@ -180,7 +180,14 @@
 "woman": [
 "Mind your faces, all of you! I like them as they are!",
 "Rough? Like, broken nail rough, or ouch rough?",
-"If I squeal, it's not always a spider. Do come!"
+"If I squeal, it's not always a spider. Do come!",
+"Ooh, rough? Can't we ask them to be gentle?",
+"Cuddle up close, everybody! I don't want anybody getting hurt!",
+"No being brave just to impress me, all right?",
+"Everybody hug before it gets nasty! Come on, squish in!",
+"My heart's going pitter patter, and nobody's even flirting!",
+"If it gets scary, think of kittens. That's what I do!",
+"Duck when they swing, sweeties! Even if it ruins your hair!"
 ]
 },
 "out/Somebody will likely get hurt": {
@@ -194,7 +201,14 @@
 "woman": [
 "One of us? But I can't spare any of you!",
 "Ooh, my tummy's gone funny. Somebody's getting hurt, aren't they?",
-"If you get a scar, I'll tell them all it's gorgeous."
+"If you get a scar, I'll tell them all it's gorgeous.",
+"Whoever gets hurt can have my softest pillow. The fluffy one!",
+"Can't we all just get a tiny bit hurt instead?",
+"If it's me, somebody do my lips before the healer comes!",
+"I counted us twice. I want the same number coming back!",
+"Whoever it is, I'll sit by your bed and chatter all day!",
+"I keep looking at everybody and wondering who. I hate it!",
+"Somebody's getting hurt today? Then I'm being extra sweet to everyone!"
 ]
 },
 "out/A hard quest | One of the hard ones on the board": {
@@ -215,14 +229,28 @@
 "woman": [
 "Ooh, it's my kind of job! Do I get to show off?",
 "I know about this one! Me! Isn't that wild?",
-"Stick with me, sweetie. I'm the clever one this time!"
+"Stick with me, sweetie. I'm the clever one this time!",
+"Ooh, this job's so me! It's like it was made to measure!",
+"They need what I do? Little me? I'm blushing!",
+"Wait, I'm the right person? Say that again, slower!",
+"My old teacher should see me now. I'm perfect for this!",
+"I actually understood the plan! It's the bit I'm good at!",
+"This one fits me like a silk glove. Ooh, so snug!",
+"Can I go in front? I'm really, really good at this kind!"
 ]
 },
 "out/It worries me | They're bad against this": {
 "woman": [
 "What if I do my best bit and they just yawn?",
 "My best tricks won't work? Not even if I wink?",
-"Somebody clever, walk by me. I'm no good at this one."
+"Somebody clever, walk by me. I'm no good at this one.",
+"Can we swap this job for one that suits me?",
+"I'm all wrong for this. Like boots at a ball!",
+"Everybody went quiet when I said I'd come. Is it that hard?",
+"Somebody explain again why I'm bad for this. Use small words!",
+"I'm scared I'll be in everybody's way this time.",
+"If I'm useless out there, will you still like me?",
+"Ooh, my tummy says this job's too hard for me. It's never wrong!"
 ]
 },
 "out/The client wants my skill | An odd job, just right for them": {
@@ -257,7 +285,14 @@
 "woman": [
 "I've never had a fight. Do we say hello first?",
 "Do I have to hit them? Couldn't I just distract them?",
-"I only ever learned my trade. Nobody said there'd be hitting!"
+"I only ever learned my trade. Nobody said there'd be hitting!",
+"I can't fight! I can scream really, really high, though!",
+"Is it all right if I shut my eyes while you fight?",
+"Ooh, I've never even slapped anybody! Does it sting your hand?",
+"Somebody show me a fighting pose! A cute one!",
+"I can't fight, so I'll cheer. I know all your names!",
+"I only know my trade, sweetie. Can I hide behind your bottom?",
+"I practised looking fierce for the fight. Everybody just said aww!"
 ]
 },
 "out/A job for my own people": {
@@ -962,14 +997,28 @@
 "woman": [
 "Blow them a kiss, darlings, we won!",
 "Is there more fighting? I'll need a mirror first.",
-"I want something sparkly for winning that."
+"I want something sparkly for winning that.",
+"Wait for me, darlings! I've got to fix my hair!",
+"We won! Somebody squeal with me!",
+"My knees are all jelly, but the winning kind!",
+"Phew! Who's got something sweet to nibble?",
+"Everybody say hooray! Louder! I can't hear you!",
+"I'd like to win the next one too. It feels so yummy!",
+"Yay, we beat them! Group cuddle, even if you're sweaty!"
 ]
 },
 "after/Nobody was hurt": {
 "woman": [
 "Look at you all, still gorgeous! Not one scratch!",
 "No bandages? Good, they never go with anything.",
-"Ooh, nobody's bleeding! Come here, kisses for each of you!"
+"Ooh, nobody's bleeding! Come here, kisses for each of you!",
+"Not even a teeny bruise? Ooh, check again, I love hearing it!",
+"Spin round, everybody! Perfect, perfect, perfect!",
+"Nobody's hurt! I'm so happy I could wee!",
+"Did they all miss us? Every time? Poor loves!",
+"We're all as good as new! Like we never left the shop!",
+"Not one ouch from anybody! I was listening out!",
+"Are we magic? Nobody's got a single scratch!"
 ]
 },
 "after/Over quickly": {
@@ -990,21 +1039,42 @@
 "woman": [
 "Look at me, {n}! I'm nice to look at! Keep looking!",
 "I don't know where to press, {n}! Show me where!",
-"You're still so good-looking, {n}. Just stay awake for me."
+"You're still so good-looking, {n}. Just stay awake for me.",
+"{n}! No sleeping! I'm going to talk and talk and talk!",
+"What's your favourite colour, {n}? Come on, say it out loud!",
+"Ooh, {n}, that's a lot of red. Somebody clever, come quick!",
+"You're going to be fine, {n}. I decided, just now.",
+"{n}, stay with me! I'll sing, and you can say it's awful!",
+"Don't be scared, {n}! I'm scared enough for both of us!",
+"Ooh, {n}, blink at me! Once for yes, twice for pretty!"
 ]
 },
 "after/I got hurt": {
 "woman": [
 "I'm up! Did I at least fall nicely?",
 "Ooh, I saw so many sparkles! Then I was lying down.",
-"Will it scar? Tell me it'll be a cute one."
+"Will it scar? Tell me it'll be a cute one.",
+"Ow! Who does that to somebody like me?",
+"They hit me! And I'd been smiling at them!",
+"I'm all wobbly. Can I borrow somebody's shoulder?",
+"Ooh, the ground's so hard! Somebody should put cushions down!",
+"It really, really hurts. Can everybody be extra sweet to me?",
+"Did anybody scream when I fell? I'd have screamed for you!",
+"I'm bleeding, aren't I? Don't let me look, I'll faint!"
 ]
 },
 "after/It was very close | Nearly fell": {
 "woman": [
 "I nearly died, and I've still got a new dress coming!",
 "I don't want to be a ghost. They only get white!",
-"Too close, too close! Somebody cuddle me, quick!"
+"Too close, too close! Somebody cuddle me, quick!",
+"Feel my heart! It's going like a little bunny!",
+"Ooh, I nearly fell over for good! I don't like that!",
+"Am I still here? Somebody pinch me and check!",
+"I need to sit down and be told I'm pretty. That was close!",
+"Ooh, I went all floaty! I really thought I was a goner!",
+"I'm too pretty to die! I kept saying so, and they kept hitting!",
+"I'm still shaking! Look, even my giggle's gone wobbly!"
 ]
 },
 "after/Barely standing | On their last strength": {
@@ -1018,14 +1088,28 @@
 "woman": [
 "Ooh, I got the important one! Do I get a crown?",
 "They told me I'd just be decoration. I got their leader!",
-"I'm telling every shopkeeper I know that I beat their leader!"
+"I'm telling every shopkeeper I know that I beat their leader!",
+"Was that their leader? Ooh, I thought they were just dressed up!",
+"I got the big boss! Me! With these little hands!",
+"Their leader's down, so we can go home and have bubbles!",
+"Do I have to be the leader of them now?",
+"I beat the one in charge! I want a song about it!",
+"No one's calling me silly today. I got their leader!",
+"Their leader went down, and I did it! I've gone all giggly!"
 ]
 },
 "after/Torv did most of it": {
 "woman": [
 "You worked so hard, {n}! I'll rub your shoulders tonight.",
 "All the hard bits were {n}. I did the squealing!",
-"Somebody buy {n} something shiny! Ooh, no, I will!"
+"Somebody buy {n} something shiny! Ooh, no, I will!",
+"{n}, you were everywhere! Are there two of you?",
+"Ooh, {n}, you did heaps! Save some puff for walking home!",
+"Everybody clap for {n}! They did practically the whole fight!",
+"{n}, you fought so much, you're positively glowing!",
+"Did you even need us, {n}? Say yes, or I'll pout!",
+"Ooh, {n}, you fought and fought! I got dizzy just following you!",
+"{n}, you did the most by miles! I'm naming a hairdo after you!"
 ]
 },
 "after/Torv felled one after another": {
@@ -1060,7 +1144,14 @@
 "woman": [
 "Ooh, you're still up! Didn't you like it?",
 "Such a gorgeous hit! You could've at least swooned.",
-"Do I do it again? I thought perfect meant finished."
+"Do I do it again? I thought perfect meant finished.",
+"My hit was perfect! Why didn't they fall over?",
+"Did anybody see my perfect hit? Before they kept on fighting?",
+"Ooh, I hit that one just right! They didn't even say ow!",
+"I did it exactly like they showed me! And they stayed up!",
+"That was my prettiest hit, and they just carried on!",
+"I'd already started my victory wiggle! Then they kept fighting!",
+"Can I be proud of that hit? Even if they stayed standing?"
 ]
 },
 "after/Worn down at last | Poison, fire or bleeding did it": {
@@ -1116,14 +1207,28 @@
 "woman": [
 "Run! I'll be gorgeous later!",
 "Ooh, wait for me! I'm not built for running!",
-"Don't let them catch me! I'd be hopeless in a dungeon!"
+"Don't let them catch me! I'd be hopeless in a dungeon!",
+"Eek! Go, go, go! Everybody go!",
+"Are they still behind us? I'm not looking!",
+"Shoes off, everybody! It's so much faster!",
+"I don't like this fight any more! Run!",
+"Run, darlings, run! Jiggle if you have to!",
+"Leave us alone! We're going! We're going!",
+"Not that way! That's where the mean people are!"
 ]
 },
 "home/A good quest": {
 "woman": [
 "Ooh, I feel all sparkly! Is that what winning does?",
 "Somebody twirl me! We won and nobody's poorly!",
-"Did you see me wave when we won? I waved lots!"
+"Did you see me wave when we won? I waved lots!",
+"We won! And not one of us needs sewing up!",
+"Yay, us! Can we have a parade? Just a little one?",
+"Everybody's still in one piece! Ooh, I could squish you all!",
+"Did we really win? I thought we were still warming up!",
+"I want a winning dance! Who's making one up with me?",
+"That went so well! Can we only do that kind now?",
+"Ooh, I'm too happy to sleep! Who wants to stay up giggling?"
 ]
 },
 "home/We won, but it cost us": {
@@ -1137,7 +1242,14 @@
 "woman": [
 "I smiled at them, and we still lost!",
 "Does losing show on my face? Be kind.",
-"Cuddles, please. We lost, and I feel all plain."
+"Cuddles, please. We lost, and I feel all plain.",
+"We lost? Are you sure? Did somebody count properly?",
+"Can we go back and ask for another turn?",
+"Nobody look at me. I cried, and I'm all blotchy!",
+"I was going to wear ribbons for the winning party. Oh, well.",
+"Don't be sad, sweetie! You lost ever so handsomely!",
+"They were so mean! They didn't even let us win a little!",
+"I need a bubble bath and a big sulk. We lost!"
 ]
 },
 "home/We turned back in time": {
@@ -1186,35 +1298,70 @@
 "woman": [
 "Feet up, {n}! I'll paint your toenails. You fought loads!",
 "Ooh, {n}, was some of that fighting for me? So sweet!",
-"Was I meant to help, {n}? You looked so busy fighting!"
+"Was I meant to help, {n}? You looked so busy fighting!",
+"I got tired just watching you fight, {n}!",
+"Ooh, {n}, leave some baddies for the rest of us!",
+"Somebody fan {n}! They fought practically everybody!",
+"How do you fight that much and still look so good, {n}?",
+"{n}, you can have my pudding. You did all the hard fighting!",
+"I lost count of how many {n} fought. It was past six!",
+"Three cheers for {n}, who did all the sweaty bits!"
 ]
 },
 "home/Torv took the blows for us": {
 "woman": [
 "{n}, you got hit so we wouldn't! I'm all fluttery.",
 "Men hold doors for me. {n} took a whole beating!",
-"Come here, {n}. One kiss for every knock you took!"
+"Come here, {n}. One kiss for every knock you took!",
+"{n}, does it hurt? You stood there and took all of it!",
+"Ooh, {n}, you were like a big, lovely wall!",
+"{n}, I wanted to cry every time they hit you!",
+"You can lean on me now, {n}. I'm ever so soft!",
+"Weren't you scared up front, {n}? I'd have run off squeaking!",
+"{n}, you get the comfy chair for a year! You shielded us all!",
+"I hid behind {n} the whole time! It felt so safe and cosy!"
 ]
 },
 "home/What a moment Torv had": {
 "woman": [
 "Ooh, {n}! I squealed so loud I scared myself!",
 "I didn't understand it, {n}, but it was gorgeous!",
-"They all stared at {n} instead of me. I didn't mind!"
+"They all stared at {n} instead of me. I didn't mind!",
+"{n}, do it again! I blinked in the middle!",
+"Ooh, {n}, I got goosebumps! Real ones, all the way up!",
+"How did you even think of that, {n}? I'd need a week!",
+"{n}, you were so dazzling! I forgot we were in a fight!",
+"Somebody should put {n} on a stage! With curtains and everything!",
+"I clapped for you, {n}! Right in the middle of the fight!",
+"Was that magic, {n}, or are you just like that?"
 ]
 },
 "home/I'm hurt": {
 "woman": [
 "Will the healer kiss it better? I'd like that.",
 "Healer, please! And something sparkly to look at!",
-"Ow, ow! Is it ugly? Don't tell me."
+"Ow, ow! Is it ugly? Don't tell me.",
+"Ooh, I've gone all swimmy. Is the healer in?",
+"I need mending! Can the stitches be pink?",
+"Will it hurt? Say no, even if it does!",
+"Somebody carry me to the healer! Like a princess!",
+"I was so brave all the way home. Can I cry now?",
+"I don't feel pretty. I feel poorly. Where's the healer?",
+"I want the healer, and then I want soup in bed!"
 ]
 },
 "home/Torv is hurt": {
 "woman": [
 "Healer! Quick! {n} is leaking!",
 "You still look gorgeous, {n}. The healer won't be long.",
-"Squeeze my lucky bead, {n}. It's sparkly, so it helps."
+"Squeeze my lucky bead, {n}. It's sparkly, so it helps.",
+"Mind out, everybody! {n} needs the healer, and I'm pushing!",
+"I'll bring you flowers, {n}! Big silly ones, all round your bed!",
+"Somebody fix {n}! I don't know how people work inside!",
+"{n} went all pale, and it's not powder! Where's the healer?",
+"Nearly at the healer, {n}! Think about fluffy slippers!",
+"Does it hurt lots, {n}? You can scream, I do!",
+"{n}'s hurt, and I can't stop sniffling. Healer, hurry!"
 ]
 },
 "home/I nearly died": {
@@ -1235,7 +1382,14 @@
 "woman": [
 "All of it? Ooh, listen to it jingle!",
 "So much shiny! Is the whole pay always this heavy?",
-"They paid the lot! I only winked once."
+"They paid the lot! I only winked once.",
+"The whole pay! Can I run my hands through it? Just once?",
+"Everything they promised! I could squeeze that client!",
+"Full pay! Ooh, we could get a fountain!",
+"They didn't keep any back? I'd have kept the shiniest coin!",
+"We got every single coin! Ooh, they're like teeny gold buttons!",
+"All of it's ours? Pinch me! Not hard!",
+"We got the whole lot! New earrings for everybody, even the grumpy ones!"
 ]
 },
 "home/Part of the pay": {
@@ -2230,6 +2384,51 @@
 "They paid to borrow me? Ooh, I'm like a necklace!",
 "Was it lots of gold? Ooh, let me see it shine!",
 "Send me again! I'll pack my little perfume bottles tonight!"
+]
+},
+"skill/own-page | On their own page, whatever they are good at": {
+"woman": [
+"Ooh, it's you! My tummy's gone all fizzy!",
+"Quick, give me a compliment! Any size!",
+"People always explain everything to me twice. Isn't that sweet of them?",
+"Say something clever! I love how it sounds.",
+"You work too hard. Come and look at sparkly buttons with me!",
+"Ooh, I named a cloud after you! It was ever so fluffy!",
+"What do you think about all day? I mostly think about glitter!"
+]
+},
+"skill/put-to-work | The leader gives them a job, whichever it is": {
+"woman": [
+"Ooh, you picked me? I've gone all tingly!",
+"Say it again, slowly? I got lost in your eyes.",
+"Yay, a job! Do I get a little badge?",
+"Is there counting in it? I've only got ten fingers.",
+"I'll do it so prettily, everybody will want to watch!",
+"I'm nodding, sweetie, but I didn't follow. Show me?",
+"Ooh, yes! I'll hum the whole time, so you'll know I'm busy!"
+]
+},
+"skill/sent-on-a-quest | Put in the squad, whatever they are good at": {
+"woman": [
+"Ooh, am I going? I'm bringing three outfits!",
+"Will we pass any shops? Even a teeny one?",
+"I'm in the squad! Squad! Isn't that a cute word?",
+"If I get a scar, promise you'll say it's pretty.",
+"Ooh, sleeping under the stars! Who's sharing my blanket?",
+"Ooh, me? I'll practise my dramatic goodbye at the gate!",
+"Yay, I'm going! Which smile should I bring, sweet or saucy?"
+]
+},
+"skill/everyday-remark | Now and then, in the fort": {
+"woman": [
+"This fort needs curtains. Big, swishy, pink ones!",
+"What's a siege? Everybody says it so grumpily.",
+"I had a thought just now! Ooh, where did it go?",
+"Nobody's called me pretty for ages. Is everybody all right?",
+"I used to stand in a shop window. They sold so many hats!",
+"Tonight I'm doing everybody's hair. Make a queue!",
+"Do ducks know how pretty they are? Somebody should say.",
+"Women ask me how I do it. I just wake up, sweetie!"
 ]
 }
 },

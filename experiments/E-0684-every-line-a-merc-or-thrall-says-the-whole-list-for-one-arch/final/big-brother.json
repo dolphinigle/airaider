@@ -180,7 +180,14 @@
 "man": [
 "Show me your guard once more. Elbows in.",
 "Call me early, not late. All right?",
-"I'd sooner take the bruises than you lot."
+"I'd sooner take the bruises than you lot.",
+"If you're hurt, shout. Don't be brave about it.",
+"Could be nasty. Did everybody sleep properly?",
+"Anybody reckless today gets an earful from me.",
+"Nobody wanders off. Stay where I can see you.",
+"Let your big brother go in first today.",
+"Duck first, be clever later. Promise me?",
+"My stomach's in knots. You lot be careful."
 ]
 },
 "out/Somebody will likely get hurt": {
@@ -194,7 +201,14 @@
 "man": [
 "Sorry, I've got no jokes for this one.",
 "I can't keep all of you safe. I hate that.",
-"Scared? Me too. Hold on to my arm."
+"Scared? Me too. Hold on to my arm.",
+"Whoever goes down, I'm coming to get you.",
+"Come here, all of you. I need a hug first.",
+"If I fall, you run. Don't argue with me.",
+"I can't stop looking at you all. I'm scared.",
+"Whoever gets hurt, it isn't your fault. Hear me?",
+"Can't we turn back? I don't want anybody hurt.",
+"Cry if you need to. Your big brother might, too."
 ]
 },
 "out/A hard quest | One of the hard ones on the board": {
@@ -215,14 +229,28 @@
 "man": [
 "Finally, something I can really teach you!",
 "Leave this one to your big brother.",
-"This is my kind of job. Rest your arms, buddy."
+"This is my kind of job. Rest your arms, buddy.",
+"Anybody nervous? Don't be. I'm good at this.",
+"Let me show off a little today. Please?",
+"This job fits me. You lot can breathe easy.",
+"Stay close and watch your big brother work.",
+"I want you all proud of me today.",
+"I'm made for this one. Lean on me, all of you.",
+"You've helped me plenty. This job's my turn."
 ]
 },
 "out/It worries me | They're bad against this": {
 "man": [
 "I may need your help today. Feels odd, asking.",
 "My usual tricks won't work. Don't copy me today.",
-"Don't laugh, but could you watch my back?"
+"Don't laugh, but could you watch my back?",
+"You'll have to be the big brother today, champ.",
+"If I get stubborn today, drag me back.",
+"Who's good at this? You lead, I'll follow.",
+"I joke more when I'm worried. This job worries me.",
+"I'm no use against this lot. Stay sharp, pal.",
+"How do I look out for you on this one?",
+"Let me help somehow, even if I can't hurt them."
 ]
 },
 "out/The client wants my skill | An odd job, just right for them": {
@@ -257,7 +285,14 @@
 "man": [
 "I only know shoulder punches. Will that do?",
 "I'm older, and you're the one protecting me. Thanks.",
-"They always expect me to fight. I never learned."
+"They always expect me to fight. I never learned.",
+"I can't fight, but I can drag you clear.",
+"If I freeze up in there, shout at me.",
+"You do the fighting. I'll watch for anybody in trouble.",
+"No fighter here, just a worried big brother.",
+"Somebody younger had better give me orders today.",
+"My hands are shaking. Fighting isn't my trade, champ.",
+"I've broken up plenty of fights. Never been in one."
 ]
 },
 "out/A job for my own people": {
@@ -962,14 +997,28 @@
 "man": [
 "Good work. Now drink some water, all of you.",
 "See? You listened, and it worked.",
-"You're getting good at this. I'm a bit jealous."
+"You're getting good at this. I'm a bit jealous.",
+"We won! Fists up, champ, bump mine.",
+"Anybody feeling shaky? That's normal. We won, breathe.",
+"That's them beaten. Stay near me, there may be more.",
+"You were brave in there. I noticed, you know.",
+"Who was that reckless? We won, but we're having words.",
+"I was nervous for you. Silly me, we won!",
+"We beat them. Don't get cocky now, pal."
 ]
 },
 "after/Nobody was hurt": {
 "man": [
 "Not one scratch? Let me check you again.",
 "You all ducked when I said duck!",
-"No bandages. I'm so proud of you lot."
+"No bandages. I'm so proud of you lot.",
+"Not a scratch! Who wants the first hug?",
+"No blood, no limping. I could kiss the lot of you.",
+"You looked out for each other. Nobody got a scratch!",
+"Nobody hurt at all? I worried myself sick over nothing.",
+"Fight like that always, please. Not one bruise!",
+"Not a scratch, champ! Come here, messy hair for you.",
+"I had a whole lecture ready, and nobody got hurt!"
 ]
 },
 "after/Over quickly": {
@@ -990,21 +1039,42 @@
 "man": [
 "{n}, look at me. You did nothing wrong.",
 "I should've been closer, {n}. I'm sorry.",
-"Arms round my neck, {n}. I'll carry you."
+"Arms round my neck, {n}. I'll carry you.",
+"Squeeze my fingers, {n}. Harder. That's it.",
+"Don't you try getting up, {n}. I mean it.",
+"Stay with me, {n}. I still owe you an earful.",
+"It's all right to cry, {n}. I won't laugh.",
+"You frightened me, {n}. I thought we'd lost you.",
+"Hurts, doesn't it, {n}? Swear at me if it helps.",
+"We're getting you home, {n}. You just rest."
 ]
 },
 "after/I got hurt": {
 "man": [
 "Don't look so scared. I'm up, see?",
 "You managed without me? Good. That's good.",
-"Keep your guard higher than I kept mine."
+"Keep your guard higher than I kept mine.",
+"Ouch. I went down so fast, I'm embarrassed.",
+"I'm back up. Is everybody else all right?",
+"Stop fussing, you lot. I can stand. Just about.",
+"I was reckless. Go on, give me the earful.",
+"Who stood over me when I fell? Thank you.",
+"Sorry I scared you all, going down like that.",
+"I've scolded you for less. That really hurt."
 ]
 },
 "after/It was very close | Nearly fell": {
 "man": [
 "Phew. Don't ever copy what I just did.",
 "Too close. My knees are still shaking.",
-"Did you see me wobble? No? Good."
+"Did you see me wobble? No? Good.",
+"That nearly had me. Who'd scold you lot then?",
+"I'm all right, champ. Only just, though.",
+"Don't be cross. I know I nearly went down.",
+"I was this close to falling. I'm sorry, you lot.",
+"Stay near me a bit. I almost didn't make it.",
+"All I thought was, I can't go down before them.",
+"Did I go pale? I really thought I was going down."
 ]
 },
 "after/Barely standing | On their last strength": {
@@ -1018,14 +1088,28 @@
 "man": [
 "Their leader's down. You're safe now, all of you.",
 "Got their leader! Please say you were watching.",
-"See how I got their leader? I'll teach you that."
+"See how I got their leader? I'll teach you that.",
+"I got their leader! Come here, all of you!",
+"That was for scaring my friends. Their leader's done.",
+"Their leader's beaten. Let's get you lot home to bed.",
+"I was scared of their leader. I can say it now.",
+"Job done, champ! I got the big boss myself.",
+"My legs went to jelly when their leader fell. Anybody else's?",
+"Ha, got their leader! Ruffle my hair for a change!"
 ]
 },
 "after/Torv did most of it": {
 "man": [
 "{n}, you did my share too. I owe you.",
 "When did you get better than me, {n}?",
-"The fort's going to hear all about you, {n}."
+"The fort's going to hear all about you, {n}.",
+"Look at you, {n}! You hardly needed any of us.",
+"Catch your breath, {n}. You fought for the whole squad.",
+"You've got so strong, {n}. I'm a bit choked up.",
+"Hey, {n}, leave me a few! I feel useless.",
+"I'd follow {n} anywhere, fighting like that.",
+"Did you get hurt, {n}? You took on so many.",
+"I was going to protect {n}. They did it all themselves!"
 ]
 },
 "after/Torv felled one after another": {
@@ -1060,7 +1144,14 @@
 "man": [
 "Still up? Get behind me, this one's tough.",
 "I can't hit better than that. Help me out?",
-"Careful, that one can take a real knock."
+"Careful, that one can take a real knock.",
+"I hit it perfectly, and it came on at you lot!",
+"Did you see that hit? Why was it still standing?",
+"I was already cheering, and it was still up!",
+"Such a lovely hit, and it just stood there.",
+"What does that thing eat? I hit it perfectly!",
+"Don't be discouraged, champ. Mine was perfect, and it stood.",
+"Perfect hit, and I still needed you lot. Thanks."
 ]
 },
 "after/Worn down at last | Poison, fire or bleeding did it": {
@@ -1116,14 +1207,28 @@
 "man": [
 "Leave it, buddy! Just run!",
 "You did your best. Now run, all of you!",
-"We're beaten! Race you home, go on, run!"
+"We're beaten! Race you home, go on, run!",
+"Go, go! I'll be behind you!",
+"Run, champ! You can be angry with me later!",
+"No heroes! Everybody out, now!",
+"Don't look back, I'm here! Run!",
+"We can't win this! Get out, all of you!",
+"Hold hands if you must, just run!",
+"Move your legs, pal! I'm not leaving you!"
 ]
 },
 "home/A good quest": {
 "man": [
 "See? Stick with me and you all come home.",
 "I counted heads twice. All here, all grinning.",
-"Good work, you lot. Shoulders out, you've each earned a punch."
+"Good work, you lot. Shoulders out, you've each earned a punch.",
+"Come here, winners! Everybody gets their hair ruffled.",
+"You lot were careful out there. Thank you.",
+"You made your big brother proud today. Good win.",
+"All that worrying, and we won so nicely!",
+"You've grown, you know. That was a proper win.",
+"What a good job! I hardly had to shout at anybody.",
+"I'd go out with you lot again tomorrow. Lovely win."
 ]
 },
 "home/We won, but it cost us": {
@@ -1137,7 +1242,14 @@
 "man": [
 "Chin up. I've lost plenty, and I'm still here.",
 "If anyone asks, blame me. I'm the oldest.",
-"We lost. Sit with me a bit, all of you."
+"We lost. Sit with me a bit, all of you.",
+"Nobody sulks alone tonight. We lost together.",
+"I said we'd win. I'm sorry, you lot.",
+"I should have called us back sooner.",
+"Don't you dare say we lost because of you.",
+"I hate that you lot saw me lose.",
+"Losing stings. Come here, let me ruffle your hair.",
+"We'll beat them someday. Get some sleep first."
 ]
 },
 "home/We turned back in time": {
@@ -1186,35 +1298,70 @@
 "man": [
 "Save some for me, {n}! I'm meant to look after you.",
 "When did {n} get better than me?",
-"Look at {n} and learn, you lot. I certainly did."
+"Look at {n} and learn, you lot. I certainly did.",
+"Are your arms sore, {n}? You hardly stopped fighting.",
+"{n} hardly needed me out there. That stings a bit.",
+"Somebody get {n} a drink. They did the fighting.",
+"No more arm wrestling with {n}. I saw them fight.",
+"I turned round to help {n}, and they'd beaten them all.",
+"You can stop now, {n}. The fighting's done, you did plenty.",
+"Little help I was! {n} beat nearly all of them."
 ]
 },
 "home/Torv took the blows for us": {
 "man": [
 "Hey, {n}, taking the knocks is my job.",
 "You scared me, {n}, standing there taking all that.",
-"Swap with me next job, {n}. I'll go in front."
+"Swap with me next job, {n}. I'll go in front.",
+"Never do that again, {n}. And thank you.",
+"That was reckless, {n}! You could have died for us.",
+"So that's how it feels, being protected. Thanks, {n}.",
+"Be gentle with {n}, everybody. They took our blows.",
+"You were the big brother out there, {n}.",
+"Why didn't you let me take some, {n}?",
+"{n} got battered for our sake. Spoil them rotten, please."
 ]
 },
 "home/What a moment Torv had": {
 "man": [
 "{n}, I'm going to brag about you for weeks.",
 "And I used to give {n} tips! Ha!",
-"Were you all looking? Tell me you saw {n}!"
+"Were you all looking? Tell me you saw {n}!",
+"My heart stopped, {n}! Then I cheered.",
+"I yelled your name, {n}! Did you hear me?",
+"{n}, you mad thing! Your big brother nearly fainted.",
+"{n}, you absolute marvel! I nearly dropped everything.",
+"Everybody, make {n} blush! That was incredible out there.",
+"How are you so calm, {n}? I'm still shouting about it!",
+"Pinch me, {n}. Did you really just do that out there?"
 ]
 },
 "home/I'm hurt": {
 "man": [
 "Healer, please. And don't let the others fuss.",
 "Lend me a shoulder, buddy. I need the healer.",
-"It's bad, this one. I can't laugh without it hurting."
+"It's bad, this one. I can't laugh without it hurting.",
+"Somebody hold my hand while the healer does this.",
+"I got hurt. Don't be cross with the others.",
+"I said it was nothing. I lied. Get the healer.",
+"Ow. Fetch the healer, and don't look so worried.",
+"I need stitching up. Will somebody sit and chat with me?",
+"Patch me up quickly, please. I've got people to look out for.",
+"This wound needs seeing to. Learn from me, champ, don't wait."
 ]
 },
 "home/Torv is hurt": {
 "man": [
 "Healer! {n} needs you, and I'm not leaving till it's done.",
 "Shout all you like, {n}. I yell when I'm hurt too.",
-"I said I'd watch out for {n}. Please, get the healer."
+"I said I'd watch out for {n}. Please, get the healer.",
+"Easy, {n}, lean on me. Where's that healer?",
+"{n} is hurt. I should have been in front.",
+"You're going straight to the healer, {n}. No arguing.",
+"I'll hold your hand, {n}. The healer won't be long.",
+"Somebody run for the healer! I've got {n}.",
+"You did well getting home, {n}. Let the healer help.",
+"I'll scold {n} when they're better. Healer first."
 ]
 },
 "home/I nearly died": {
@@ -1235,7 +1382,14 @@
 "man": [
 "All of it! Hold out your hands, I'll share it fairly.",
 "Full pay! Put some by. I never did at your age.",
-"Sweet buns for the squad, out of my share!"
+"Sweet buns for the squad, out of my share!",
+"Full pay! What would you like, champ? I'm buying.",
+"Every coin! Don't spend it all tonight, hear me?",
+"Full pay! Anybody in debt? Come and see me.",
+"The whole pay? I had my scolding ready for them.",
+"We got the lot! Treat yourselves, you never do.",
+"The client didn't hold back a penny. See, manners work!",
+"Not a coin short! Put your purses somewhere safe, you lot."
 ]
 },
 "home/Part of the pay": {
@@ -2230,6 +2384,51 @@
 "Somebody wants to hire one of us? Ask me first.",
 "I hope that gold buys you all something warm.",
 "Strangers are fine, but I missed bossing you about."
+]
+},
+"skill/own-page | On their own page, whatever they are good at": {
+"man": [
+"Hold still, I'm ruffling your hair.",
+"Am I too bossy with everybody? Be honest.",
+"I can't sleep until everybody's home. Silly, isn't it?",
+"People think I'm never scared. I am, you know.",
+"Who looks out for you? Your big brother, that's who.",
+"You've got that frown on again. Who do I talk to?",
+"I've been saving a bad joke for you, champ."
+]
+},
+"skill/put-to-work | The leader gives them a job, whichever it is": {
+"man": [
+"Sure, but you take a break. Deal?",
+"Anybody struggling with theirs? Send them over to me.",
+"Happy to. I hate sitting about while others work.",
+"Don't hover, pal. I've got this.",
+"I'd better do it properly. The younger lot copy me.",
+"Fine, but come and nag me if I dawdle.",
+"Good, I was getting restless. Off you pop, pal."
+]
+},
+"skill/sent-on-a-quest | Put in the squad, whatever they are good at": {
+"man": [
+"Don't look so worried. Your big brother's going.",
+"Nobody plays the hero out there. That includes me.",
+"I'm a bit nervous. Don't let the others know.",
+"Count me in. Whoever comes along, I'll bring them home.",
+"I'm off, then? Be nice to each other without me.",
+"Thanks for trusting me out there. I won't be reckless.",
+"Does anybody going need cheering up? I'll start on them now."
+]
+},
+"skill/everyday-remark | Now and then, in the fort": {
+"man": [
+"Too quiet. What are you lot up to?",
+"Somebody called me old today. Me!",
+"Whoever's sulking, come and sit with your big brother.",
+"I was too hard on somebody yesterday. I'll say sorry.",
+"Who does a big brother go to when he's low?",
+"My brother used to copy my walk. I miss that.",
+"They hardly need my help lately. I'm proud, honest.",
+"If you two have quarrelled, make up before bed."
 ]
 }
 },

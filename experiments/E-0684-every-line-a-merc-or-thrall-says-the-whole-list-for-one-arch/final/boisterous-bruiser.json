@@ -305,12 +305,26 @@
 "man": [
 "Might get rough? Ha! Now I'm properly awake!",
 "If you catch a big punch, roll with it.",
-"Send the big hitters my way, would you?"
+"Send the big hitters my way, would you?",
+"Eat something first! You can't scrap on an empty belly!",
+"I do hope they've brought their best!",
+"Who's never had a broken nose? Stay by me.",
+"Keep your chins tucked in, all of you!",
+"I once fought nine in a cellar. Twelve, maybe!",
+"Shout if it hurts! It helps, honestly!",
+"I want every one of you at supper tonight."
 ],
 "woman": [
 "Rough? Good. They'd better not hold back with me.",
 "If your knees wobble, lean on me.",
-"Ha! I can feel a lovely black eye coming!"
+"Ha! I can feel a lovely black eye coming!",
+"My blood's up already! Feel how warm my hands are!",
+"I lost a tooth in one like this. Lovely day!",
+"Oh, good, a proper rumpus!",
+"I'll be singing. Follow the noise if you're in trouble!",
+"Let's get stuck in before I burst!",
+"You get knocked flat, I'll pick you up!",
+"Don't be polite with them. They won't mind!"
 ]
 },
 "out/Somebody will likely get hurt": {
@@ -329,12 +343,26 @@
 "man": [
 "One of us gets flattened today. Pick me, I say!",
 "No back slaps tonight. Somebody's going to be sore.",
-"My own bruises I don't mind. It's yours I'm dreading."
+"My own bruises I don't mind. It's yours I'm dreading.",
+"Hug me now, while nobody's ribs are broken.",
+"I'm only this loud because I'm frightened for you.",
+"Couldn't I fight them all on my own?",
+"Whoever's hurt gets my bed. It's the soft one.",
+"I've sat up with hurt mates before. I'll do it again.",
+"No showing off today. That means me too.",
+"It's no fun when it's one of you."
 ],
 "woman": [
 "I can't laugh this one off. Come here, all of you.",
 "Let them hit me. I know how to fall.",
-"Anyone goes down, bellow for me! I'll come crashing through!"
+"Anyone goes down, bellow for me! I'll come crashing through!",
+"Stay close enough that I can grab you!",
+"If it's me, no long faces round my bed!",
+"I'd crack my own ribs to keep yours whole.",
+"Shout if you're scared. I'll shout with you!",
+"Somebody'll get hurt. The softest of you walks beside me.",
+"Hit first and hit hard! No being polite today, please!",
+"Ha... my big voice has gone small. I'm scared for you."
 ]
 },
 "out/A hard quest | One of the hard ones on the board": {
@@ -365,24 +393,52 @@
 "man": [
 "My kind of trouble, this! I could kiss the client!",
 "I've done this since I was a lad. Watch!",
-"Stand back and cheer! This one's made for me!"
+"Stand back and cheer! This one's made for me!",
+"Ha! Who do I thank for this one?",
+"I've been begging for a job like this!",
+"I hardly slept! This job's too good!",
+"I hope they're good. I'll be at my best!",
+"This job and me, we'll get on famously!",
+"My brother should see me on this one!",
+"Ha! They need me! Me, of all people!"
 ],
 "woman": [
 "They need somebody just like me? Say it louder!",
 "Calm down, they always said. Not on this job!",
-"Stick with me! I know just how this goes!"
+"Stick with me! I know just how this goes!",
+"Exactly my sort of rumpus! Let's walk faster!",
+"I did one like this once. Twenty of them! Thirty!",
+"I almost feel sorry for them. I'm good at this.",
+"Watch how I do it, then you have a go!",
+"Whoever picked me for this gets a hug!",
+"I've been grinning since I heard. This one's mine!",
+"At last, a job that wants me just as I am!"
 ]
 },
 "out/It worries me | They're bad against this": {
 "man": [
 "What if I hit them and they don't even notice?",
 "You do the walloping today. I'll cheer you on.",
-"Ha... I've never been the useless one before."
+"Ha... I've never been the useless one before.",
+"Give me something to carry. Let me be useful.",
+"Can't we swap them for somebody I can wallop?",
+"Ha... My laugh isn't fooling anybody, is it?",
+"I met their sort once. I went home limping.",
+"I'll be loud, then! They can chase me about!",
+"This isn't my dance at all.",
+"I hate having to be careful!"
 ],
 "woman": [
 "I'll hit them with all I've got. It won't do much.",
 "I'm no good for this one. Can you cover me?",
-"Don't laugh. I'm scared of letting you down."
+"Don't laugh. I'm scared of letting you down.",
+"All my strength, and it's the wrong sort!",
+"I won't enjoy this one. That's new for me.",
+"If I go charging in, grab hold of me!",
+"I've scrapped with all sorts. Why did it have to be these?",
+"Walloping's all I've got! What else is there?",
+"Would you still bring me along if I'm useless?",
+"Could I hold them still while you do the rest?"
 ]
 },
 "out/The client wants my skill | An odd job, just right for them": {
@@ -437,12 +493,26 @@
 "man": [
 "I've only ever cheered from the benches. Now look at me!",
 "Everybody takes me for a brawler. I only know my trade.",
-"I can't throw a punch yet. Where do my feet go?"
+"I can't throw a punch yet. Where do my feet go?",
+"Which bit of them do I aim for?",
+"Could we arm wrestle them instead? That I know!",
+"My trade's no help here. I'm shaking, feel that!",
+"I'll shout at them! Shouting I can do!",
+"Don't tell them I'm new at this!",
+"I always wanted to join in. Now my stomach's in knots.",
+"Stay near me, you lovely lot!"
 ],
 "woman": [
 "I love a good fight! I've just never been in one!",
 "Ha! Never had a lesson! Teach me one wallop, quick!",
-"I'm loud, but I've never hit a soul. Help me?"
+"I'm loud, but I've never hit a soul. Help me?",
+"Tonight you're giving me fighting lessons, every one of you!",
+"I've cracked ribs hugging. Never once on purpose!",
+"Ha! My heart's thumping like a barn dance!",
+"I tell grand fight stories. They're all somebody else's!",
+"If I charge the wrong way, turn me round.",
+"I walloped a flour sack last night. Is that enough?",
+"What if I freeze? Give me a good hard shove!"
 ]
 },
 "out/A job for my own people": {
@@ -1645,24 +1715,52 @@
 "man": [
 "Ha! Lovely scrap! I'm only just warm!",
 "What a decent lot! I'd drink with them tonight.",
-"Somebody over there had a cracking swing. Did you see?"
+"Somebody over there had a cracking swing. Did you see?",
+"Bring it in, all of you! Big squeeze!",
+"By tonight I'll say there were fifty of them!",
+"Did I hit anybody too hard? I do wonder.",
+"Oh, I love this job!",
+"You, my friend! You were marvellous back there!",
+"Ha! Listen to me puffing! Wonderful!",
+"I hope they're not sore at us."
 ],
 "woman": [
 "Ha! I could do that again before supper!",
 "Chins up, losers! You gave us a proper go!",
-"My blood's singing! Come on, keep walking!"
+"My blood's singing! Come on, keep walking!",
+"Beats any wedding dance I've been to!",
+"Right, who's next? I've still got both arms!",
+"We won! Everybody bump shoulders with me!",
+"Knocking heads with total strangers! Bliss!",
+"Ha! One of them tried to trip me! Cheeky!",
+"You're the best brawlers I've ever stood with.",
+"Shame it's over. I was getting to know them!"
 ]
 },
 "after/Nobody was hurt": {
 "man": [
 "Not one bruise? What'll we compare at supper?",
 "Ha! Look at you, fresh as morning bread!",
-"I can slap all your backs tonight! Nobody'll wince!"
+"I can slap all your backs tonight! Nobody'll wince!",
+"Did they even try? I feel a bit sorry.",
+"Ha! Everybody in one piece! Come here, you beauties!",
+"I've had worse from a game of skittles!",
+"Count again. Nobody hurt? Really nobody?",
+"I'll have to invent a wound for the story.",
+"Last time I came out this clean, I was twelve!",
+"Well dodged, my friends! I never learned how!"
 ],
 "woman": [
 "Were they being polite? Nobody's even limping!",
 "Ha! I've got all my teeth! You too?",
-"I do worry about you lot. Not today!"
+"I do worry about you lot. Not today!",
+"Somebody bump into me, I feel left out!",
+"The healer gets a night off! Let's invite them drinking!",
+"Ha! Untouched! Who are we, dancers?",
+"Arms up, everybody! Any ouches? None? Lovely!",
+"Not one of you hurt! I'm so proud I could burst!",
+"Ha! Not even a split lip! Is that allowed?",
+"All of you unhurt! I want us painted, just like this!"
 ]
 },
 "after/Over quickly": {
@@ -1693,36 +1791,78 @@
 "man": [
 "You took a proper wallop, {n}. Now stay with me.",
 "Don't you dare sleep, {n}! You owe me a drink!",
-"{n}! Big breath! That's it! And another!"
+"{n}! Big breath! That's it! And another!",
+"I'm here, {n}. Big ugly hand, right here. Hold it.",
+"Who's going to sing with me, {n}? Stay!",
+"You stood up to that, {n}. I saw you.",
+"Easy, {n}. Lie still and let me do the shouting.",
+"I've been where you are, {n}. You get up again.",
+"{n}, my friend, don't go quiet on me.",
+"I should've been standing there, {n}. I'm sorry."
 ],
 "woman": [
 "I'm carrying you, {n}. No arguing, up we go!",
 "I'm being gentle, {n}. See? I can be.",
-"Stay awake, {n}! I need you to argue with!"
+"Stay awake, {n}! I need you to argue with!",
+"Hey, {n}. It's only me. I've got you.",
+"Swear at me, {n}! Loud as you like!",
+"{n}, I'll tell you about the time I fought nine.",
+"That one was meant for somebody my size, {n}.",
+"Does it hurt, {n}? Good, that means you're still here.",
+"I'm not leaving this spot, {n}. Let them try me.",
+"You're tougher than I am, {n}. Prove it now!"
 ]
 },
 "after/I got hurt": {
 "man": [
 "Which of them floored me? I owe them a beer!",
 "You all thought I couldn't be floored, didn't you?",
-"Up again! Ooh. Slap me gently today, please."
+"Up again! Ooh. Slap me gently today, please.",
+"Ha! What a wallop! I saw my grandmother!",
+"Was I out long? Did I miss the best bit?",
+"That one goes straight into my stories!",
+"Ow. No, really. Ow.",
+"I've floored hundreds. So this is how it feels!",
+"Did I fall well? Tell me it was loud!",
+"I'm hurt, my friends, but I'm not done!"
 ],
 "woman": [
 "Ha! So that's what the floor's like!",
 "I went down like a tree! Ooh, my everything.",
-"Don't you go fussing. Well... a bit of fussing."
+"Don't you go fussing. Well... a bit of fussing.",
+"Ha! They had to work for it, though!",
+"Oof. I'll feel that one till spring.",
+"Stop looking so worried! I'm standing, aren't I?",
+"I hate lying down while you lot have the fun.",
+"Nobody hug me. I never thought I'd say that!",
+"They got me fair and square. Good for them.",
+"Did anybody catch me? No? Next time, please!"
 ]
 },
 "after/It was very close | Nearly fell": {
 "man": [
 "Ha! Nearly had me! Oh, that was close!",
 "I stopped grinning for a moment there. Did you notice?",
-"One of them almost put me to bed! Splendid!"
+"One of them almost put me to bed! Splendid!",
+"Let me lean on you, my friend. Just a bit.",
+"I haven't wobbled like that since my first brawl!",
+"I thought of you lot, and I stayed standing.",
+"Phew. I'd have hated to leave you one short.",
+"Hoo! I nearly dropped! There's stars everywhere! Pretty ones!",
+"Nearly flattened, me! Give me a hand to squeeze.",
+"I had to hang on to them to stay up!"
 ],
 "woman": [
 "I nearly went over! Whoever that was, bravo!",
 "Phew! I felt my knees think about it.",
-"Easy on the back slaps! I'm barely standing!"
+"Easy on the back slaps! I'm barely standing!",
+"Ha! Another tap and I'd have been flat!",
+"Did you see me sway? I saw two of everybody!",
+"Somebody prop me up. Don't tell the others.",
+"I was this close to lying down for them!",
+"Ooh, that got my heart banging! Feel it!",
+"Who was that? They're better than me! Nearly!",
+"Let me get my wind back. Then I'll laugh."
 ]
 },
 "after/Barely standing | On their last strength": {
@@ -1741,24 +1881,52 @@
 "man": [
 "Ha! I dropped their chief! What a scrapper!",
 "Their chief's down, job's done, and I'm buying tonight!",
-"What a chief! I'd have followed that one myself!"
+"What a chief! I'd have followed that one myself!",
+"I hope their chief wakes up with no hard feelings.",
+"Their own chief, toe to toe with me! What an honour!",
+"I've waited twenty years for a chief like that!",
+"Somebody remember this! I felled their chief!",
+"When I tell it, their chief will be nine feet tall.",
+"Their leader's beaten! Ha! Let me help them up!",
+"I gave their chief my very best. They deserved it!"
 ],
 "woman": [
 "Ha! Their chief went down swinging! Good for them!",
 "I flattened their chief! My brother won't believe it!",
-"I got the chief! Who wants to carry me home?"
+"I got the chief! Who wants to carry me home?",
+"Boss against bruiser, and the bruiser won!",
+"I'm telling this one till I'm ninety! Their chief! Me!",
+"Job done! I finished their leader, so you lot sing!",
+"Oh, I'll miss that chief. Nobody's hit me like that.",
+"Their leader never once backed off. Respect!",
+"I beat their chief, and now I've gone all weepy!",
+"I was so nervous of that chief! Did it show?"
 ]
 },
 "after/Torv did most of it": {
 "man": [
 "{n}, you greedy thing! You might've saved me some!",
 "Ha! {n}, that was my share you flattened too!",
-"And I'm supposed to be the bruiser! Well done, {n}!"
+"And I'm supposed to be the bruiser! Well done, {n}!",
+"Come here, {n}! I'm going to crack your ribs!",
+"{n}, next time I'm standing wherever you're standing!",
+"Did you eat thunder this morning, {n}?",
+"{n}, my friend, never ever be cross with me!",
+"Shoulders, {n}! Up you go! You've earned the ride!",
+"I only got the crumbs, {n}! Delicious crumbs, though!",
+"Who needs me? We've got {n}! Ha!"
 ],
 "woman": [
 "{n}, show me how you do that! Please!",
 "I'm jealous, {n}! Properly jealous! Well done!",
-"Make room, {n}! I like a scrap too!"
+"Make room, {n}! I like a scrap too!",
+"I've found my new favourite, and it's {n}!",
+"Were you holding back all this time, {n}?",
+"{n}, that lot will dream about you!",
+"I could hardly get near them for {n}!",
+"Most of them were yours, {n}! Give me that hand!",
+"I was cheering {n} so hard, I forgot to hit!",
+"Who did you learn from, {n}? I want to wrestle them!"
 ]
 },
 "after/Torv felled one after another": {
@@ -1813,12 +1981,26 @@
 "man": [
 "My best wallop, and they stayed up! What a hero!",
 "What do they feed them? I gave that everything!",
-"Doors have come down with less! Well stood!"
+"Doors have come down with less! Well stood!",
+"Ha! I hit them perfectly, and they just blinked!",
+"I want that one in our company!",
+"My whole back went into that! And still standing!",
+"Did you hear that hit land? Like a church bell!",
+"I've only ever landed three like that. Three!",
+"They took my finest and came back for more. Lovely!",
+"What a chin on that one!"
 ],
 "woman": [
 "Ha! Finally, somebody who can take it!",
 "That floors everyone! How are you still up?",
-"Oh, that was a beauty! You felt that, didn't you?"
+"Oh, that was a beauty! You felt that, didn't you?",
+"I'd have bet my boots that one would drop!",
+"Ha! Right on the button, and they kept coming!",
+"I've been practising that hit for years! Did you see?",
+"Oh, you sturdy thing! I could've hugged you!",
+"Nobody's ever stayed up after that one. Nobody!",
+"That one would've made a grand drinking partner.",
+"Should I have hit harder? I can't hit harder!"
 ]
 },
 "after/Worn down at last | Poison, fire or bleeding did it": {
@@ -1909,24 +2091,52 @@
 "man": [
 "Well scrapped, you lot! We're off!",
 "Ha! They've beaten us fair! Move, move, move!",
-"Get in front of me! I can take the knocks!"
+"Get in front of me! I can take the knocks!",
+"Drop it and run! I'll buy you a new one!",
+"I hate this bit! Run anyway!",
+"Hurry up, or I'll throw you over my shoulder!",
+"Ha! We'll come back and try you again!",
+"Is everybody with me? Shout if you're with me!",
+"They're too strong! I never say that! Run!",
+"Go on, go on! I'll slow them down!"
 ],
 "woman": [
 "Ha! Too good for us! Legs, everybody, legs!",
 "Can't keep up? Climb on my back! Go!",
-"You win! Lovely scrap! Please don't chase us!"
+"You win! Lovely scrap! Please don't chase us!",
+"I want to stay! I know, I know! Running!",
+"We're licked! Off we go, quick as you like!",
+"Hold on to my belt and don't let go!",
+"Oh, they're good! Run, you lovely fools!",
+"Out of my way! I don't stop easily!",
+"I've never run from a brawl before! Which foot first?",
+"Who's missing? Nobody? Then run!"
 ]
 },
 "home/A good quest": {
 "man": [
 "Ha! Good punches all day, and no stitches!",
 "Did they enjoy that as much as I did?",
-"I'd take on that lot again tomorrow!"
+"I'd take on that lot again tomorrow!",
+"We won! Now I could eat a whole sheep!",
+"All of us still standing! Come here and be squashed!",
+"I hope they're not too sore, the ones we walloped.",
+"I'm telling this one tonight. There'll be forty of them!",
+"One of them hit beautifully! Did you see?",
+"Not one of you limping! I could cry!",
+"We were magnificent! Say it with me!"
 ],
 "woman": [
 "Nobody went easy on me today. Bliss!",
 "I liked that lot! Shame we had to beat them!",
-"We won! I want to dance! Any takers?"
+"We won! I want to dance! Any takers?",
+"We won! Who wants lifting up? I'll lift anybody!",
+"Hardly a bruise on me! I feel cheated!",
+"I shook hands with one of them. Lovely grip!",
+"We won! I'm singing till somebody stops me!",
+"I'm still bouncing! I won't sleep a wink!",
+"You were splendid, you ruffians! Every last one of you!",
+"They fought well. I hope somebody tells them."
 ]
 },
 "home/We won, but it cost us": {
@@ -1945,12 +2155,26 @@
 "man": [
 "Beaten! Well, I'd still buy them a drink.",
 "Can we have another go at it? Please?",
-"Ha! We got thumped! I'm sore about it, mind."
+"Ha! We got thumped! I'm sore about it, mind.",
+"They were good, that lot! I want to know how.",
+"Sorry, everybody. I wanted to bring home a win.",
+"Who's feeling low? Come and be hugged.",
+"No singing from me tonight. We lost.",
+"Losers get a drink too! That's us, this time!",
+"I keep thinking I should've hit harder.",
+"Don't be cross with the others. Bellow at me."
 ],
 "woman": [
 "Lost! Somebody hug me, and squeeze hard!",
 "Fair's fair. They thumped us properly.",
-"We lost. Even my laugh's come out small."
+"We lost. Even my laugh's come out small.",
+"I was so sure we had them!",
+"Did they cheer when we left? I would have.",
+"I need to wrestle somebody. I'm that cross!",
+"Where did we go wrong? I was swinging like mad!",
+"I'd got a victory song ready and everything.",
+"Tomorrow I'm training till I drop. Who's with me?",
+"Tell the client I'm sorry. I walloped all I could."
 ]
 },
 "home/We turned back in time": {
@@ -2029,60 +2253,130 @@
 "man": [
 "{n} had all the fun today! I'm jealous!",
 "Ha! You brawl like a whole tavern, {n}!",
-"I barely bruised a knuckle, {n}. That's your doing."
+"I barely bruised a knuckle, {n}. That's your doing.",
+"{n}, I want you beside me in every tavern!",
+"Fight me tomorrow, {n}! I have to know!",
+"I got there late every time! {n} was too quick!",
+"{n} fought nearly the lot! I'll say it was fifty!",
+"Any fight left in you, {n}? I've got plenty!",
+"All that fighting! I'm rubbing your shoulders tonight, {n}!",
+"I thought I was the greedy one, {n}!"
 ],
 "woman": [
 "Ha! I've gone stiff from standing about, {n}!",
 "You fought for ten, {n}! What did you eat?",
-"Most of that fighting was {n}. I'm so proud!"
+"Most of that fighting was {n}. I'm so proud!",
+"How do you keep swinging that long, {n}? Show me!",
+"All that fighting, {n}! Tell me you enjoyed it!",
+"I just stood and cheered, {n}! I'm hoarse!",
+"Nobody outfights me, {n}! Well, you did today!",
+"You met them all, {n}! Which one hit hardest?",
+"Come here, {n}! I'm hugging you, tired or not!",
+"Race you to them next time, {n}!"
 ]
 },
 "home/Torv took the blows for us": {
 "man": [
 "{n}, those were my bruises! I was looking forward to them!",
 "Ha! {n} stands like a tavern door!",
-"How many did you take for us, {n}?"
+"How many did you take for us, {n}?",
+"I don't like you hurting for me, {n}. Thank you.",
+"Lean on me, {n}. I'll go gently, I promise.",
+"Nobody buys {n} a drink but me tonight!",
+"{n} kept us all in one piece! Cheer, you lot!",
+"You stubborn, wonderful ox, {n}! Thank you!",
+"Why didn't you bellow for me, {n}? I'd have come!",
+"Getting hit is my job, {n}! I felt quite lost!"
 ],
 "woman": [
 "Ha! {n}, you took all that for us! Marvellous!",
 "You took our knocks, {n}. I owe you a hug.",
-"Still standing after all those blows, {n}? Teach me that!"
+"Still standing after all those blows, {n}? Teach me that!",
+"Only a gentle hug for {n} today. I'll try.",
+"Let me look at you, {n}. Where's it sorest?",
+"Ha! They hit and hit, and {n} just stood there!",
+"I love a good knock too, {n}. Share them!",
+"{n}, did you even blink? I'd have blinked!",
+"Anybody who grumbles at {n} answers to me!",
+"You took the lot, {n}! Weren't you frightened?"
 ]
 },
 "home/What a moment Torv had": {
 "man": [
 "I stopped mid-punch to watch you, {n}!",
 "{n}, even the other side must've enjoyed that!",
-"I'll bore the whole tavern with that one, {n}!"
+"I'll bore the whole tavern with that one, {n}!",
+"Do it again, {n}! I want to see it closer!",
+"{n}! How? No, really, how?",
+"For once I needn't make anything up, {n}!",
+"I nearly hugged the enemy when {n} did that!",
+"Teach me that, {n}! I'll break something trying!",
+"I want a song about {n}! Who can rhyme?",
+"Oh, {n}, that was beautiful!"
 ],
 "woman": [
 "Ha! I whooped so loud, {n}! Did I startle you?",
 "I've been in a hundred fights, {n}. Never seen that!",
-"Somebody tell {n} they're marvellous! I've lost my voice!"
+"Somebody tell {n} they're marvellous! I've lost my voice!",
+"I was there! I saw {n} do it!",
+"Let me shake that hand, {n}! Both of them!",
+"{n}, I'd have taken a black eye to see that!",
+"I'm jealous, {n}! I want to do one of those!",
+"I've gone all wobbly, {n}! That was gorgeous!",
+"When I'm old I'll still bellow about that, {n}!",
+"Tell me how it felt, {n}! Leave nothing out!"
 ]
 },
 "home/I'm hurt": {
 "man": [
 "Ha! They got me good! Healer, please!",
 "I usually walk these off. Not this one.",
-"It's a beautiful wound. Could the healer look, though?"
+"It's a beautiful wound. Could the healer look, though?",
+"No hugs at the gate, my friends. I'm hurt.",
+"Healer! I've brought you something to sew!",
+"It only hurts when I laugh. That's all day!",
+"Whoever gave me this was good. Too good. Healer?",
+"Ha! Still here! Leaking a bit, though.",
+"I told them all I was fine. I'm not.",
+"How long will the healer keep me from brawling?"
 ],
 "woman": [
 "I'm laughing, but I do need the healer. Honest.",
 "Ha! Ow! Right, this one needs a healer.",
-"Healer, I'm hurt. I'll try to sit still."
+"Healer, I'm hurt. I'll try to sit still.",
+"Somebody get the healer before I hug anybody!",
+"I walked home on pure cheek. Now I need help.",
+"Ha! You should see them! No, really, get the healer.",
+"Don't make me sit out the next job. Just mend me.",
+"Big ones like me yell when it's stitched. Be warned!",
+"I don't like how this one feels.",
+"Thought it was sweat. It's blood! Oh, that's a lot!"
 ]
 },
 "home/Torv is hurt": {
 "man": [
 "Healer! {n} took a real thumper!",
 "I'd swap with you, {n}. I bruise happily.",
-"No brave face, {n}. Off to the healer!"
+"No brave face, {n}. Off to the healer!",
+"Gently with {n}! Gently! I mean it!",
+"{n} never even yelled! Get them a healer, quick!",
+"Healer first, {n}. Then you can tell it your way.",
+"Can you mend {n}? Please? I'll fetch anything you need.",
+"Ha! Tough as an ox, {n}! Now let them stitch you.",
+"I'll sit with you, {n}. I'll even whisper.",
+"I'd carry {n} to the healer, but I squeeze too hard."
 ],
 "woman": [
 "Make way! {n}'s hurt and needs the healer!",
 "I won't slap your back till you're mended, {n}.",
-"I'm not laughing, {n}. That wound worries me."
+"I'm not laughing, {n}. That wound worries me.",
+"Shout all you want in there, {n}. I always do.",
+"Get well fast, {n}. Nobody else wrestles me properly!",
+"I keep looking at {n}'s wound. Somebody do something!",
+"You're hurt, {n}, and you're still walking? Ha! Magnificent!",
+"Don't rush {n}! They'll get there. Just open the door!",
+"I should've got to them sooner, {n}. Let's get you mended.",
+"Healer, be kind to {n}. I'm fond of that one."
 ]
 },
 "home/I nearly died": {
@@ -2113,12 +2407,26 @@
 "man": [
 "Ha! Full pay, for what I'd do free!",
 "Full pay! The losers drink on me tonight!",
-"All of it? Can we get the big barrel?"
+"All of it? Can we get the big barrel?",
+"Every coin! Somebody hug that client for me!",
+"That'll pay for all the benches I've broken!",
+"I've never held on to money. You keep mine!",
+"The whole pay! Who needs something? Ask me, quick!",
+"Full pay! Now can we have a wrestling ring?",
+"Is that all ours? Pinch me! Harder!",
+"Paid in full, and nobody had to be shaken!"
 ],
 "woman": [
 "Full pay! I'm having a feast, and you're coming!",
 "All the money! Listen to it jingle!",
-"All that pay! And they called my fighting a bad habit!"
+"All that pay! And they called my fighting a bad habit!",
+"The whole pay! Let me carry it, please!",
+"They kept their word! I do like that client!",
+"I'll bet my share on an arm wrestle! Anybody?",
+"All of it, without a row? I'm almost disappointed!",
+"Full pay! You earned that, you beautiful ruffians!",
+"I used to fight for soup! Now it's full pay!",
+"They paid the lot! Let's wallop for them again!"
 ]
 },
 "home/Part of the pay": {
@@ -3827,6 +4135,88 @@
 "Strangers never hug back hard enough. I missed you!",
 "Who did you wrestle while I was away?",
 "I always teach them our songs before I leave!"
+]
+},
+"skill/own-page | On their own page, whatever they are good at": {
+"man": [
+"I've behaved myself all day. It's horrible!",
+"You look tired. Shall I carry you about?",
+"That bear I wrestled? It was two bears, I remember now!",
+"Somebody called me gentle yesterday. I nearly cried!",
+"Do the new ones think I'm angry? I'm only loud!",
+"Who'd win, you or me? Be honest now!",
+"I patted somebody's back and they sat down. Poor thing!"
+],
+"woman": [
+"Ha! There you are! I was about to bellow for you!",
+"Try and lift me! Go on, everybody should have a go!",
+"My knuckles itch. Is anybody free?",
+"Did I hug you too hard last time?",
+"The fellow who cracked my tooth still writes to me!",
+"You never shout. Let it out, I'll join in!",
+"Let's have a feast and invite everybody we've beaten!"
+]
+},
+"skill/put-to-work | The leader gives them a job, whichever it is": {
+"man": [
+"Ha! I'll get it in a headlock!",
+"Will there be anybody to bump into?",
+"I'll try to be gentle. No promises about the door!",
+"If I break something, I'll tell you myself. Loudly!",
+"Can I roar while I do it? It helps!",
+"Done! Shake on it! Harder than that!",
+"Ha! You trust me with that? Come here, you!"
+],
+"woman": [
+"Yes! Stand back, I'm rolling my shoulders!",
+"Who had it before me? I owe them a drink!",
+"Ha! I was about to start wrestling the furniture!",
+"Bet you a barrel I don't get bored!",
+"Tell me slowly. I've been hit on the head plenty!",
+"I'll go at it like it owes me ale!",
+"Will you come and cheer? I work harder with a crowd!"
+]
+},
+"skill/sent-on-a-quest | Put in the squad, whatever they are good at": {
+"man": [
+"Me? Ha! Hold still, I'm lifting you up!",
+"Do they hit hard out there? Please say yes!",
+"I'll pack a spare bottle for the other side!",
+"Strangers! I'll shake every hand till it hurts!",
+"I won't sleep now! It's like waiting for a wedding!",
+"Tell them I'm coming! It's only polite!",
+"If I come back limping, ask me all about it!"
+],
+"woman": [
+"They'll send their biggest at me. They always do. Lovely!",
+"I want a black eye to show off at supper!",
+"Ha! My fists have been so lonely!",
+"I'll ask their names before I knock them over!",
+"Put me in front! I hate missing the first shove!",
+"Long road or short? I've got wrestling stories for both!",
+"Keep my supper warm! A good scrap leaves me starving!"
+]
+},
+"skill/everyday-remark | Now and then, in the fort": {
+"man": [
+"Nobody's thrown me in ages. I miss it.",
+"Ha! Six of them, there were! No, nine!",
+"I hugged the cook. Now they hide from me.",
+"I should knock more softly. That's two doors now.",
+"Somebody argue with me! About anything!",
+"I cry at wrestling matches. Everybody's trying so hard!",
+"What a lovely headbutt that was...",
+"People whisper so much here. What's wrong with roaring?"
+],
+"woman": [
+"Whoever bit me in that tavern, I hope you're happy!",
+"Ha! Still got all my teeth! Nearly all!",
+"I only patted them on the back! They flew!",
+"I want to go dancing. The kind where people fall over!",
+"Did I tell anybody about the ogre? Sit down, then!",
+"My old rival's poorly. I should send them a ham.",
+"I used to practise holds on my pillow. Poor pillow!",
+"There's a ditch back home named for me. Good throw!"
 ]
 }
 },

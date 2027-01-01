@@ -305,12 +305,26 @@
 "man": [
 "If I shout jump, don't look down. Jump.",
 "Dangerous, is it? Walk faster!",
-"If I start laughing out there, duck."
+"If I start laughing out there, duck.",
+"It might turn bad. Who's fast on their feet?",
+"Somebody might get hurt. Tie your boots tight, all of you.",
+"Ooh, my ears are ringing. It's going to be rough!",
+"How rough, exactly? Broken bones rough?",
+"Danger makes me hungry. Has anybody got bread?",
+"Could be nasty. Yell for me and I'll come running.",
+"Might get bloody. I've got that top of the cliff feeling."
 ],
 "woman": [
 "Might get rough. You're all awake now, aren't you?",
 "I'll go in first and see how bad it is.",
-"If I whoop, I'm fine. If I'm quiet, come."
+"If I whoop, I'm fine. If I'm quiet, come.",
+"Rough is fine. Just don't let it be slow.",
+"I can taste metal. It's going to get rough.",
+"Might be nasty. Don't you dare send me to the back!",
+"If it gets too hot, I'll draw them off. I'm quick.",
+"Dangerous? Good. Stay alive, though!",
+"Could be a nasty one. I'd hate to have missed it.",
+"If it gets wild out there, keep your knees bent."
 ]
 },
 "out/Somebody will likely get hurt": {
@@ -329,12 +343,26 @@
 "man": [
 "My hands are shaking. It's not the good kind.",
 "If it's me, say I jumped. Never say I tripped.",
-"I love a risk. Not when it's one of you hurt."
+"I love a risk. Not when it's one of you hurt.",
+"If it's me, tell my brother I wasn't bored.",
+"If it's you, I'll carry you. I'm quick on bad ground.",
+"I wanted danger. I didn't want it picking one of you.",
+"I'd take the wound now, if that settled it.",
+"Somebody's getting carried home. I can't make that exciting.",
+"I gamble with my own neck. Today it's all of ours.",
+"If it's my turn to be hurt, keep me talking."
 ],
 "woman": [
 "One of us is getting hurt. My mouth's gone dry.",
 "Broken bones mend. I've had plenty. Don't be scared.",
-"Somebody gets hurt today. Why do I still want to go?"
+"Somebody gets hurt today. Why do I still want to go?",
+"Let them aim at me. I'll make lots of noise.",
+"If I'm the one, tell me how close it was.",
+"If I'm the one hurt, I don't want whispering.",
+"It's like thin ice, this. One of us goes through.",
+"I'd rather be hurt than watch. Is that selfish?",
+"Bad luck's coming for one of us. Over here, you!",
+"I've dodged everything so far. Maybe it's my turn to bleed."
 ]
 },
 "out/A hard quest | One of the hard ones on the board": {
@@ -365,24 +393,52 @@
 "man": [
 "The right man for it? Me? Say that again!",
 "I've got bruises from practising this. Come on!",
-"They swore my way would kill me. Now it's needed!"
+"They swore my way would kill me. Now it's needed!",
+"Just my sort of job. I could run there!",
+"I know this sort of trouble. I've missed it!",
+"Made for me, this one. I hope it still scares me.",
+"Somebody finally needs what I do. Hurry up!",
+"They need me? Tell everybody who said be careful!",
+"This is my kind of job. Give me the worst bit.",
+"It suits me down to my toes!"
 ],
 "woman": [
 "This job's made for me! Can I make it harder?",
 "For once my bad habits are exactly right!",
-"I know just how to do this one. Follow close!"
+"I know just how to do this one. Follow close!",
+"They need my way today. My fast, horrible way!",
+"I know this one. Can I show you the risky bit?",
+"It suits me so well, I'm worried it'll be easy.",
+"My sort of job! Don't anybody slow me down.",
+"All those years of near misses, and today they're useful!",
+"Oh, this one's mine! Mine!",
+"This job's so me. Pinch me if I get cocky."
 ]
 },
 "out/It worries me | They're bad against this": {
 "man": [
 "Bad match for me. Ooh, my neck's gone cold.",
 "They'll laugh at my best hit. You hit them, quick!",
-"I hate being careful. This lot might make me."
+"I hate being careful. This lot might make me.",
+"Wrong job for me. So why are my feet hurrying?",
+"What I do won't work. Anybody got a worse idea?",
+"I'm no use against this lot. Let me be the bait!",
+"This one's all wrong for me. Talk to me, somebody.",
+"Everything I'm good at, useless. Ugh!",
+"I like bad odds. These are a bit much.",
+"If my way fails, I'll need somebody quick beside me."
 ],
 "woman": [
 "Nothing I do will hurt them? Oh, that's new!",
 "My usual way's useless. I'll make something up halfway down!",
-"My best trick's no good today. I feel wide awake."
+"My best trick's no good today. I feel wide awake.",
+"This job doesn't suit me. Don't let me show off.",
+"I've been in over my head. This feels deeper.",
+"Hitting them won't work. Can I make them chase me?",
+"Wrong enemies for me. I still want a close look.",
+"This job's too steep for me. I'll need a hand.",
+"So my way won't hurt them. What are they scared of?",
+"Badly matched, me and them. It's like crossing a rotten bridge!"
 ]
 },
 "out/The client wants my skill | An odd job, just right for them": {
@@ -437,12 +493,26 @@
 "man": [
 "Quick, how do I duck? Show me while we walk.",
 "My very own fight! And I don't know how!",
-"I can't fight. How near can I get before they swing?"
+"I can't fight. How near can I get before they swing?",
+"No fighting lessons, not one. I feel so awake!",
+"I can't fight, so I'll be hard to catch.",
+"I've never fought. What does a near miss sound like?",
+"Never been in a fight. Don't tell me it's dull!",
+"I can't fight. Shall I run about and annoy them?",
+"A trade and no training. This is madness. Lovely!",
+"So I can't fight. Don't you dare leave me behind!"
 ],
 "woman": [
 "I can't fight at all. Why am I grinning?",
 "I never learned fighting. Is the thumb in or out?",
-"All I've got is a trade. Can I still go first?"
+"All I've got is a trade. Can I still go first?",
+"I'm no fighter. That's why I had to see a fight.",
+"I learned a trade. It never made my knees shake.",
+"Can't fight. Can dodge, I think!",
+"Where's the exciting end of a fight? I'm new.",
+"Never fought in my life. Keep walking, don't let me think.",
+"I can climb, swim and fall. Nobody showed me fighting.",
+"I've no idea how to fight. It's like leaning over a cliff!"
 ]
 },
 "out/A job for my own people": {
@@ -1645,24 +1715,52 @@
 "man": [
 "I whooped again, didn't I? I always whoop.",
 "My ears are humming. I love that hum.",
-"I'll scout ahead. Alone, if you'll let me."
+"I'll scout ahead. Alone, if you'll let me.",
+"Won! Whose turn is it to pick the scary way?",
+"We won that. I'd hoped it would last longer.",
+"What's round the next corner? Come on, we've won here!",
+"Did you see them miss me? We won!",
+"That's them done. Don't let me wander off alone.",
+"Won it! I want to shout down something deep.",
+"I stopped thinking halfway through. Best bit of winning!"
 ],
 "woman": [
 "Is there a worse lot further on? I hope so.",
 "I'm wide awake now. Come on, more!",
-"I used to dive off cliffs to feel like this."
+"I used to dive off cliffs to feel like this.",
+"We won! Everything smells stronger, doesn't it?",
+"That's them beaten. I liked it when it got crowded.",
+"We beat them! Now who'll go ahead with me?",
+"I got a bit too close there. We won, though!",
+"They're beaten. What's down there, past where they stood?",
+"Won! Don't make me stand about.",
+"I held my nerve! Did anybody see? We won!"
 ]
 },
 "after/Nobody was hurt": {
 "man": [
 "Nobody hurt? Good. Then I can enjoy it properly.",
 "Me, without a scratch? My brother won't believe it.",
-"No new scars! What will I show off tonight?"
+"No new scars! What will I show off tonight?",
+"Not a scratch on anybody! We can be bolder, then!",
+"All of you untouched? Let me look. Oh, good.",
+"Not a scratch? I leaned in and everything!",
+"Nobody's bleeding! We're lucky today, let's use it quickly.",
+"Not a bruise between us. It's almost unsettling.",
+"Not one of us hurt. I'd risk that again.",
+"They missed us all! Every single time!"
 ],
 "woman": [
 "Not one bruise? We stood too far back.",
 "No blood at all. Did we even wake up?",
-"Go on, somebody must have a scratch to show me."
+"Go on, somebody must have a scratch to show me.",
+"How did they miss me? I was so close!",
+"We got away with it! All of us!",
+"Not a scratch on us. Were we good or lucky?",
+"They swung, we weren't there! Not a scratch!",
+"No wounds, none? I danced about in there like a fool!",
+"Nobody's limping! Good, you can all keep up with me.",
+"No blood, no bruises. So why's my heart still galloping?"
 ]
 },
 "after/Over quickly": {
@@ -1693,36 +1791,78 @@
 "man": [
 "You don't get to go first, {n}. Breathe.",
 "{n}, I'm holding still. See? I'll hold still all night.",
-"I hate this, {n}. This isn't the fun kind."
+"I hate this, {n}. This isn't the fun kind.",
+"{n}, stay here. I've got dares saved up for you.",
+"I fell a long way once, {n}. I got up. You will.",
+"You scared me, {n}. Nothing scares me like that.",
+"Shall I run for help, {n}? No. I'm staying.",
+"Shout at me, {n}. Call me an idiot. Anything.",
+"Easy, {n}. No heroics. Listen to me, saying that!",
+"Hold on, {n}. I've hung on by less than this."
 ],
 "woman": [
 "I'm the reckless one, {n}! It should've been me.",
 "{n}, I'm scared, and I don't like it this time.",
-"We'll take the dull road home, {n}. I promise."
+"We'll take the dull road home, {n}. I promise.",
+"Your heart's going, {n}. I can hear it. Good.",
+"Be careful, {n}. Don't move. I mean it.",
+"What'll we do when you're up, {n}? You choose. Anything!",
+"I was too far ahead, {n}. I ran straight back.",
+"Grip my arm, {n}. Like we're hanging off a cliff.",
+"You're not finished, {n}. I've a waterfall to show you.",
+"I take back every dare, {n}. Just keep looking at me."
 ]
 },
 "after/I got hurt": {
 "man": [
 "No lectures, all right? I've heard them in nine languages.",
 "Will it scar? I hope it's a good one.",
-"I didn't like lying there. Too quiet."
+"I didn't like lying there. Too quiet.",
+"They got me. I didn't see it coming at all!",
+"I leaned in too far. My own fault. Ow.",
+"Ow, ow. Who's got me? I'm still spinning.",
+"I'm standing. Don't let go of me, though.",
+"I thought I was too quick for them. I wasn't.",
+"That hurt more than falling off the mill.",
+"I went down hard. I'm a bit ashamed, honestly."
 ],
 "woman": [
 "Went over the edge a bit there. I'm back!",
 "So that's what too far feels like. Ow.",
-"I've fallen off worse. Help me find my feet."
+"I've fallen off worse. Help me find my feet.",
+"I'm up. My legs don't agree, but I'm up.",
+"It went dark, and I was furious! I was missing it!",
+"Did I scare you, going down? I scared myself.",
+"I heard you all shouting. I got up for that.",
+"It hurts everywhere. I'd still do most of it again.",
+"Knocked down, got up. Give me a second.",
+"Hit me that hard, did they? I'm almost impressed."
 ]
 },
 "after/It was very close | Nearly fell": {
 "man": [
 "Don't scold me yet. Let me enjoy it.",
 "That was closer than the bulls. Much closer!",
-"Somebody pinch me. Am I really still here?"
+"Somebody pinch me. Am I really still here?",
+"Nearly! Look at my hands go!",
+"Another inch. Just an inch! Did you see?",
+"I went too near the edge that time. I know it.",
+"Ha! Still standing! How am I still standing?",
+"Nearly gone! I thought of all the hills I haven't climbed.",
+"My foot slipped, and that's what saved me! My foot!",
+"I nearly went. Everything got slow and very pretty."
 ],
 "woman": [
 "Did you see how close? Oh, I'm so awake!",
 "Everything's so bright. Is it bright for you too?",
-"I should be frightened. Why do I want to laugh?"
+"I should be frightened. Why do I want to laugh?",
+"That nearly finished me. Somebody hug me, quick.",
+"I was going down. I grabbed at nothing and stayed up!",
+"That's close enough, even for me.",
+"I want to sing, and I want to be sick. So close!",
+"Nearly down! I've never stood so hard in my life.",
+"How many near misses does one person get?",
+"Nobody shout at me. I know how close it was."
 ]
 },
 "after/Barely standing | On their last strength": {
@@ -1741,24 +1881,52 @@
 "man": [
 "Their leader's finished! Did you hear me yell?",
 "I wanted the most dangerous one. Got them, too!",
-"Leader's down, job's done. I'm a bit sad it's over."
+"Leader's down, job's done. I'm a bit sad it's over.",
+"Nobody even dared me! I brought their leader down!",
+"Their leader's beaten. Can we go home the long way?",
+"One last hit, and I shut my eyes! Leader's down!",
+"Down goes the leader! Somebody lift me up!",
+"Their leader nearly had me. I was quicker. Just.",
+"I had one chance at their leader. One! I took it!",
+"Their leader's down! What's left to be scared of?"
 ],
 "woman": [
 "I went straight for the leader. Of course I did!",
 "Their leader's down! Where do we find a scarier one?",
-"And I was meant to be a clerk! I felled their leader!"
+"And I was meant to be a clerk! I felled their leader!",
+"It was me or their leader. What a moment!",
+"I got their leader! And people say hang back!",
+"Their leader's down, and my ears are still roaring.",
+"I came that close to their leader. That close!",
+"Their leader fell to me! I'll be awake for a week!",
+"Their leader was frightening. I'll miss that, honestly.",
+"Their leader terrified me. So I kept going till they dropped."
 ]
 },
 "after/Torv did most of it": {
 "man": [
 "{n}, teach me to go in like that. Today!",
 "Usually I'm the one they shout at, {n}. Enjoy it.",
-"{n} did most of that. And not even on a dare!"
+"{n} did most of that. And not even on a dare!",
+"You never stopped, {n}. Were you afraid to?",
+"That was nearly all {n}. I hardly got near anybody!",
+"{n} went through them like it was all downhill!",
+"You took on most of them, {n}. Greedy!",
+"You were so deep in there, {n}. It worried me.",
+"Who knew {n} had that in them? I want some!",
+"{n} beat nearly all of them. Just watching woke me up!"
 ],
 "woman": [
 "I'm following {n} from now on. That's where the danger is.",
 "You were in the thick of it, {n}. I'm jealous.",
-"How did it feel in the middle of that, {n}?"
+"How did it feel in the middle of that, {n}?",
+"{n}, you beat most of them! Are your hands shaking?",
+"I ran at one, and {n} already had them!",
+"You didn't hang back once, {n}. I noticed.",
+"Most of those were yours, {n}. I counted. I was cross.",
+"I thought I was reckless. {n} took nearly all of them!",
+"Don't cool down now, {n}! You were just getting going!",
+"You had them all round you, {n}! I'd have loved that!"
 ]
 },
 "after/Torv felled one after another": {
@@ -1813,12 +1981,26 @@
 "man": [
 "I'd have bet my supper on that hit finishing them.",
 "How did they stand through that? I must know.",
-"Perfect hit, and still up! My stomach dropped. Wonderful!"
+"Perfect hit, and still up! My stomach dropped. Wonderful!",
+"Couldn't have hit them better! And they stayed up!",
+"Perfect hit! And they looked at me. Ooh, that look!",
+"I hit them just so, and nothing! I nearly laughed.",
+"What are they made of? That hit was perfect!",
+"Dead centre! They staggered, then came on. I yelped!",
+"I held my breath for that hit. They wouldn't drop!",
+"Perfect, that hit! Then they got angry. Even better!"
 ],
 "woman": [
 "I hit them perfectly and they kept coming! What a feeling!",
 "They took my best and stood there. I got goosebumps.",
-"That hit was perfect. I'll have to stand closer next time."
+"That hit was perfect. I'll have to stand closer next time.",
+"I hit them dead on! Why didn't they fall?",
+"I shook all over from that hit. They stayed standing!",
+"I've never hit anything so well. They didn't even sit down!",
+"That beautiful hit should've ended it. I got careless after.",
+"I put everything into that hit. Then I had to dodge!",
+"So they can take a perfect hit. What can't they take?",
+"Beautiful hit! I stood there admiring it. Bad idea."
 ]
 },
 "after/Worn down at last | Poison, fire or bleeding did it": {
@@ -1909,24 +2091,52 @@
 "man": [
 "Take the steep way! They won't dare follow!",
 "Go! I'll shout and draw them off!",
-"I'm running, I'm running! I don't have to like it!"
+"I'm running, I'm running! I don't have to like it!",
+"Through the narrowest bit! Squeeze! Go!",
+"They're close! Oh, they're really close! Run!",
+"Leave it! We've lost, run!",
+"I'll go last! I'm quickest! Move!",
+"Don't wait for me! I like being chased!",
+"I've run from bulls! Do what I do!",
+"I don't want to go! Somebody drag me!"
 ],
 "woman": [
 "Run! Faster! Don't you feel alive?",
 "I hate this! I wanted to see how it ended!",
-"Jump if you have to! Just don't stop!"
+"Jump if you have to! Just don't stop!",
+"Go, go! Whatever's down there, it's better than this!",
+"No, don't stop and think! Run!",
+"Behind me! I'll find us a gap!",
+"One more go at them? No? All right, running!",
+"Head for the rough ground! They'll trip!",
+"We're beaten! Legs, come on, legs!",
+"Is everybody running? Why aren't you running?"
 ]
 },
 "home/A good quest": {
 "man": [
 "Smooth job. I kept hoping the floor would give way.",
 "We won! Race you up the tower!",
-"Come swimming in the dark! We've a win to celebrate."
+"Come swimming in the dark! We've a win to celebrate.",
+"Won it, and all of us walking! What's next?",
+"We won! I can still hear my own heart.",
+"A win, and not one good scar to show.",
+"We won! Nobody send me to bed.",
+"Everybody's whole, and we won. I was worried, actually.",
+"We beat them! Can I tell it with more danger in?",
+"All won, all well. Let's do it backwards next time!"
 ],
 "woman": [
 "We won, and I'm hardly out of breath. More!",
 "Good job, that. Is there a nastier one?",
-"My hands have stopped shaking already. Pity."
+"My hands have stopped shaking already. Pity.",
+"We won! I can't sit down, don't ask me to.",
+"I took one silly risk, and we still won!",
+"Won, and nobody's badly hurt. Now I've gone all wobbly.",
+"That was over too soon! I was enjoying winning.",
+"We won! Who'll stay up all night with me?",
+"We won, and you all kept up with me!",
+"Not one bad wound! My luck rubbed off on you."
 ]
 },
 "home/We won, but it cost us": {
@@ -1945,12 +2155,26 @@
 "man": [
 "I was flying out there! How did we lose?",
 "Lost. I need a cold river, right now.",
-"Twice the danger next go. I mean it."
+"Twice the danger next go. I mean it.",
+"We lost. I keep thinking I stopped one step short.",
+"We lost, and now I've got to sit still with it.",
+"We lost. Did I take one risk too many?",
+"We were that close! That close!",
+"We lost. Somebody dare me to cheer up.",
+"We lost. Even the scary parts seem grey now.",
+"I had one more mad idea, and then we'd lost."
 ],
 "woman": [
 "We lost. Can we go back tonight, in the dark?",
 "All that danger and no win. I feel flat.",
-"We lost? We should've tried my mad way."
+"We lost? We should've tried my mad way.",
+"We lost. My heart's gone all slow and heavy.",
+"Lost, and my legs still want to run. I can't bear it.",
+"I took the safe way once today, and we lost.",
+"It didn't work. I want to scream down a well.",
+"We failed. I'm not climbing anything tonight.",
+"We lost. Was it me? I do run ahead.",
+"Where did we lose it? Show me the exact moment."
 ]
 },
 "home/We turned back in time": {
@@ -2029,60 +2253,130 @@
 "man": [
 "{n}, you hog! I was itching to fight!",
 "Toss you for the first fight next job, {n}?",
-"So that's what standing back feels like. Dreadful, {n}."
+"So that's what standing back feels like. Dreadful, {n}.",
+"How have you any breath left, {n}, after all that fighting?",
+"All that fighting, {n}, and I mostly got the walk.",
+"I'm jealous, {n}. You were fighting the whole time!",
+"You fought like you were late for something, {n}.",
+"Did you leave your nerves at home, {n}? All that fighting!",
+"{n} was up to the neck in fighting. Lucky thing!",
+"I kept shouting my turn, {n}! You just fought on!"
 ],
 "woman": [
 "{n}, you had all the danger! Share it out!",
 "You took every fight, {n}! I barely got a scratch.",
-"You did most of the fighting, {n}. Is your heart pounding?"
+"You did most of the fighting, {n}. Is your heart pounding?",
+"Tell me all of it, {n}. You did the fighting!",
+"You're quicker into a fight than me, {n}. I don't like it!",
+"I loved watching you fight, {n}. I hated only watching.",
+"{n} got the fighting. I got itchy feet.",
+"Nearly every one of them ran at you, {n}. What's your secret?",
+"I only got the leftovers, {n}. You'd fought all the rest!",
+"You did the fighting, {n}, so you choose tonight's dare."
 ]
 },
 "home/Torv took the blows for us": {
 "man": [
 "What went through your head, {n}, taking all those blows?",
 "You took my bruises, {n}. I was looking forward to those!",
-"Save me a space in front next job, {n}."
+"Save me a space in front next job, {n}.",
+"{n}, you stood still for that? I never could.",
+"Those were coming straight at me, {n}. You got in front!",
+"I run at danger, {n}. You let it hit you!",
+"You can't have all the blows, {n}. Take turns!",
+"{n} stood there like a cliff. They just kept hitting!",
+"I dodge, {n}. You let it land, for us. Why?",
+"No more shielding me, {n}. I'd rather take the bang."
 ],
 "woman": [
 "{n}, that was my spot! I like it in front!",
 "Those blows were meant for us, {n}. Weren't you scared?",
-"You just stood and took it, {n}. I'd have jumped."
+"You just stood and took it, {n}. I'd have jumped.",
+"{n}, I heard every one of those hit you.",
+"{n} kept us safe. I'm not used to being safe!",
+"I take my own knocks, {n}. You scared me.",
+"Did you know you'd stay standing, {n}? You didn't, did you!",
+"I owe you some bruises, {n}.",
+"{n} stood between us and all that. I couldn't look.",
+"You got in front of me, {n}! Nobody's that quick!"
 ]
 },
 "home/What a moment Torv had": {
 "man": [
 "{n}, teach me that before I try it alone!",
 "When you did that, {n}, I got goosebumps all over!",
-"I owe {n} a dare. That beat all of mine."
+"I owe {n} a dare. That beat all of mine.",
+"{n}! Do it again! Slower, I want to see!",
+"I'd have broken my neck trying that, {n}.",
+"I won't sleep tonight, {n}. I'll keep seeing you do that.",
+"{n}, were you frightened? I was, and I loved it!",
+"What you did, {n}... I want to feel that.",
+"I actually screamed, {n}. A happy scream!",
+"I've got to try that, {n}. Where do I put my feet?"
 ],
 "woman": [
 "{n}, that was madder than anything I've done!",
 "My stomach dropped when you did that, {n}. Lovely!",
-"And I'm called the mad one! {n}, that was glorious!"
+"And I'm called the mad one! {n}, that was glorious!",
+"What did it feel like, {n}? Tell me everything!",
+"{n}, I nearly told you to be careful. Me!",
+"I've chased that feeling for years, and {n} just did it.",
+"{n}, you looked so calm doing it. How?",
+"My legs went weak watching {n}. That never happens!",
+"Bet you couldn't do that twice, {n}. Go on!",
+"One slip, {n}, and that was it! Oh, well done!"
 ]
 },
 "home/I'm hurt": {
 "man": [
 "I'm wounded, yes. No, I'm not sorry.",
 "Patch me up fast. I've got a wall to climb.",
-"Ow. This one isn't fun any more."
+"Ow. This one isn't fun any more.",
+"Is the healer quick? I'm no good at lying still.",
+"I'm hurt. I kept going on it, like a fool.",
+"I got too close. Can somebody find the healer?",
+"I'm going cold. I don't like that. Healer!",
+"Sew me up, and I'll be good for two days.",
+"I need mending. Will I still be able to climb?",
+"Healer, can I watch while you stitch me?"
 ],
 "woman": [
 "Healer! And don't say you warned me.",
 "It only hurts now I've stopped. Where's the healer?",
-"I felt wonderful until I looked. Healer?"
+"I felt wonderful until I looked. Healer?",
+"Healer! I'm more frightened of bed than of the wound.",
+"I need a healer. Walk me there, I'm all sideways.",
+"I thought I'd dodged that. Healer?",
+"It's a deep one. And I was having such fun.",
+"I need healing now. Scolding can come later.",
+"Healer! It's me. I did something silly.",
+"It's throbbing like a drum. Can the healer hurry?"
 ]
 },
 "home/Torv is hurt": {
 "man": [
 "{n}'s hurt. I don't feel brave at all.",
 "Stay awake, {n}. I'll list every bone I've broken.",
-"{n} needs stitching! My heart's pounding, and I hate it."
+"{n} needs stitching! My heart's pounding, and I hate it.",
+"{n} needs the healer. I'd swap places, I really would.",
+"I'm walking slowly for you, {n}. We'll reach the healer.",
+"Will {n} climb again? Healer, don't say wait and see.",
+"{n}'s bleeding. I can't sit down until the healer comes.",
+"It's only the healer, {n}. You've faced worse today.",
+"Healer! {n} is hurt! Why is nobody running?",
+"I take the silly risks, and {n} gets hurt. It's wrong."
 ],
 "woman": [
 "I know the quickest way to the healer, {n}. Hold on.",
 "I don't mind my own blood. {n}'s makes me dizzy.",
-"I know all the healer's tricks, {n}. I'll stay with you."
+"I know all the healer's tricks, {n}. I'll stay with you.",
+"{n}'s wound is bad. I know bad ones.",
+"Gently to the healer, {n}. See how careful I'm being?",
+"Shall I run ahead for the healer, {n}? I'm fast.",
+"I like danger. I don't like {n} bleeding.",
+"Use the strong stuff on {n}, healer. It stings, but it works.",
+"Lie flat, {n}. I never do, and the healer hates it.",
+"Do {n} neatly, healer. I don't mind crooked stitches. They might."
 ]
 },
 "home/I nearly died": {
@@ -2113,12 +2407,26 @@
 "man": [
 "The whole lot! Hide my share, I've got ideas.",
 "Full pay! Dares are on me tonight.",
-"Full pay! I'm buying the fastest horse alive."
+"Full pay! I'm buying the fastest horse alive.",
+"All of it, and nobody argued? I was ready to!",
+"All that money for having fun? Don't tell them!",
+"Full pay! I want a tiny boat and a huge sea.",
+"Paid in full! Who sells fireworks?",
+"The whole pay! Don't let me save any.",
+"All the pay! My brother said I'd only earn bruises.",
+"The lot! I'll race you to spend it."
 ],
 "woman": [
 "Full pay! Now find us something deadlier.",
 "All of it! I'm off to bet mine on something stupid.",
-"Every coin, and I got to risk my neck too!"
+"Every coin, and I got to risk my neck too!",
+"They paid everything! Did we scare them a bit?",
+"Full pay. Counting it is the dull part.",
+"It's all there? I thought we'd have to chase them!",
+"All the pay! What does a trip up a volcano cost?",
+"Full pay! Somebody hold mine, I do silly things.",
+"The full sum! I want supper that bites back.",
+"All the money! I want to ride something that hates me."
 ]
 },
 "home/Part of the pay": {
@@ -3827,6 +4135,88 @@
 "A week with strangers, and anything could happen. Lovely!",
 "Charge them double if it's safe. I'll be bored.",
 "They pay well for someone who'll go down the hole."
+]
+},
+"skill/own-page | On their own page, whatever they are good at": {
+"man": [
+"I slept all night. What a waste!",
+"Who's the fastest one here? I want to race them.",
+"You've got a worried face. Is it me?",
+"Tell me about the worst fall you've had.",
+"I'm bored, and that's when things get broken.",
+"Which stair here is the most rotten?",
+"Hide something of mine somewhere awful. I'll fetch it!"
+],
+"woman": [
+"Nine languages, and everybody taught me the word careful.",
+"Feel my pulse. Hear how slow that is? Awful!",
+"You look tired. A good fright would help.",
+"Too quiet! Shall we fix that?",
+"Don't say be careful. You were about to!",
+"Lend me your keys for an hour. Only an hour!",
+"I've got pins and needles from sitting nicely."
+]
+},
+"skill/put-to-work | The leader gives them a job, whichever it is": {
+"man": [
+"What's the worst that could happen? Tell me slowly!",
+"Fine. But I'm racing the clock.",
+"Has anybody been hurt doing that? Just asking.",
+"That sounds safe. Have I upset you?",
+"Give me half the time. Then it's interesting!",
+"All right, but stand well back.",
+"I'll do it. Somebody keep me awake!"
+],
+"woman": [
+"Is there a quicker way nobody's allowed to use?",
+"Could it go badly wrong? Then yes!",
+"You trust me with that? Brave of you!",
+"The same thing, day after day? Now I'm frightened.",
+"Don't tell me the safe way. I'll only forget.",
+"On it! What mustn't I touch?",
+"If I start yawning, give me something worse."
+]
+},
+"skill/sent-on-a-quest | Put in the squad, whatever they are good at": {
+"man": [
+"Don't tell me what's out there. I want the surprise.",
+"Can we go by the worst bridge?",
+"Yes! Out of that gate at last!",
+"Put me wherever it's likely to go wrong.",
+"Has anybody turned this job down? I hope so!",
+"I'll be scared silly out there. I can't wait!",
+"Out there, with no walls? Oh, pick me twice!"
+],
+"woman": [
+"What's out there? No, let me find out!",
+"If there's a cliff path, I'm walking the edge.",
+"We leave later? Waiting's the only part I can't do.",
+"I'm coming back with a good scar, you'll see.",
+"Warn the squad. I like short cuts nobody takes.",
+"Swamp, cave or mountain? Don't say road!",
+"Outside! I was starting to count the bricks."
+]
+},
+"skill/everyday-remark | Now and then, in the fort": {
+"man": [
+"How far down does the well go? I need to know.",
+"I held my breath till I saw stars. Again!",
+"My brother tests the ice. I just run.",
+"Handrails. Who needs handrails?",
+"I'd love to see lightning hit something really close.",
+"Ice that creaks. I miss that sound.",
+"I'll be old one day. How do people manage it?",
+"Tonight I'm walking the cellar with no light."
+],
+"woman": [
+"They wanted me to grow up sensible. I did try!",
+"Is anybody else's heart this slow? I hate it.",
+"There must be a secret tunnel here. There must!",
+"I ate a strange berry once. My tongue went blue!",
+"I miss having a really good bruise.",
+"I used to be scared of the dark. I miss it.",
+"I want to swim where I can't see the bottom.",
+"Somebody told me to settle down. I felt quite ill."
 ]
 }
 },

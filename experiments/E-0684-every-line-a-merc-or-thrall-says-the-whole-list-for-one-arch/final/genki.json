@@ -305,12 +305,26 @@
 "man": [
 "Might get rough! Duck when I yell duck!",
 "Eyes open, all right? I like all of you!",
-"If you get tired out there, swap with me!"
+"If you get tired out there, swap with me!",
+"If you go down, shout! I'll come running!",
+"I'll try not to jump in first! I'll try!",
+"Everybody stretch! I don't want anyone getting hurt!",
+"Could be nasty! Let's go and get it over with!",
+"Nobody be brave by themselves! Call me! Me!",
+"Promise we'll all race home after! All of us!",
+"If I get carried away in there, grab my belt!"
 ],
 "woman": [
 "If I run too far ahead, whistle me back!",
 "I'll be careful! There, I said it! You too!",
-"Could get rough! Nobody stand still out there!"
+"Could get rough! Nobody stand still out there!",
+"Stay near me! I've got enough go for two!",
+"I don't like it when people get hurt! Be careful!",
+"My tummy's jumping! Is it going to be bad?",
+"Come on, close together! Closer! It could get rough!",
+"If it goes wrong, we all run! Together!",
+"Who's nervous? Me, me! Let's sing something!",
+"Somebody hold my sleeve! I rush in when it's rough!"
 ]
 },
 "out/Somebody will likely get hurt": {
@@ -329,12 +343,26 @@
 "man": [
 "I'm never this quiet! I hate this one!",
 "Can't it be nobody? Just this once?",
-"Hug! All of you! Now, before it happens!"
+"Hug! All of you! Now, before it happens!",
+"Can we slow down? I never say that!",
+"I'll run for help! The moment it happens! I'll fly!",
+"Who's going to get hurt? I keep looking at everyone!",
+"Don't let it be one of you! Please!",
+"I don't want to be first there! Not today!",
+"Somebody talk! I keep thinking who'll be hurt!",
+"Whoever it is, I'll sit with them! Sit! Me!"
 ],
 "woman": [
 "I want to run the other way! I won't!",
 "I'll carry whoever gets hurt! On my back! I can!",
-"Someone'll get hurt! I feel sick! Walk next to me!"
+"Someone'll get hurt! I feel sick! Walk next to me!",
+"Not you! Or you! Or you! I won't have it!",
+"My feet have gone heavy! They never do that!",
+"One of us will be hurt! I could scream!",
+"Come on, we'll look after each other! Won't we?",
+"Couldn't we just all go home? All of us?",
+"I can't outrun this one! I've tried all morning!",
+"Stay close, everyone! Closer! I'm scared for you!"
 ]
 },
 "out/A hard quest | One of the hard ones on the board": {
@@ -365,24 +393,52 @@
 "man": [
 "Finally, a job shaped like me!",
 "All that practice, and it's for today! Today!",
-"Ooh, I know just what to do there! Hurry!"
+"Ooh, I know just what to do there! Hurry!",
+"Me, me! This one's mine! Come on!",
+"Can we run there? I'm perfect for this one!",
+"I've waited ages for a job like this!",
+"Let me go first! I know this stuff!",
+"Everybody rest today! I've got this one!",
+"I did a little dance when I heard what we're doing!",
+"I've got so many ideas for this one! Walk faster!"
 ],
 "woman": [
 "Ooh, ooh, me! I know this! Pick me!",
 "They used to say, what use is that? This!",
-"Give me the busy bit! I'm good at this!"
+"Give me the busy bit! I'm good at this!",
+"I'll be useful all day! All day long!",
+"I hope they've got plenty for me to do there!",
+"Stay close, I'll show you my favourite bit!",
+"My old teacher should see me on this job!",
+"Oh, I can't wait! It's just my sort of thing!",
+"It's my turn to be handy! I've waited so long!",
+"I know how to do this one! I'm skipping there!"
 ]
 },
 "out/It worries me | They're bad against this": {
 "man": [
 "Bad job for me? I'm still coming! Try me!",
 "What if I'm no use? I hate being no use!",
-"Wrong job for me, they say! My stomach agrees!"
+"Wrong job for me, they say! My stomach agrees!",
+"Don't leave me out because it's hard for me! Please!",
+"I don't know how to help on this one! Ideas?",
+"I've got all this go, and it's no good here!",
+"Somebody swap jobs with me when we get there!",
+"I'm worried! I'm walking in circles! Can we hurry?",
+"Can I learn another way before we get there?",
+"I'll wear them out, then! I can't beat them!"
 ],
 "woman": [
 "So I can't hurt them? Fine! I'll distract them!",
 "Ugh, wrong job for me! I'll try twice as hard!",
-"I'm wrong for this one! Give me errands! Anything!"
+"I'm wrong for this one! Give me errands! Anything!",
+"They won't even feel me! That's so unfair!",
+"I've never dreaded a job before! It's horrible!",
+"Somebody walk with me! This one's bad for me!",
+"What I'm good at won't help! What else is there?",
+"Come on, feet! I know it's the wrong job!",
+"I said yes before I heard who we're fighting!",
+"I'll be in the way! Where do you want me?"
 ]
 },
 "out/The client wants my skill | An odd job, just right for them": {
@@ -437,12 +493,26 @@
 "man": [
 "Do I yell before I hit them, or after?",
 "Everyone thinks I can fight! I can't! Not a bit!",
-"My legs want this fight! My hands haven't a clue!"
+"My legs want this fight! My hands haven't a clue!",
+"Somebody show me how to make a fist! Hurry!",
+"First fight ever! I feel sick and happy!",
+"Teach me one good hit on the way! Just one!",
+"Fighting's the one thing I never tried! Let's go!",
+"I was too fidgety for fighting lessons! I'm sorry now!",
+"Can I hold somebody's coat? I can't fight!",
+"Come on, before I remember I can't fight!"
 ],
 "woman": [
 "I can run! Does running count as fighting?",
 "I've never hit anyone! What if I'm good at it?",
-"Stand by me! I've never fought! Never ever!"
+"Stand by me! I've never fought! Never ever!",
+"Me, in a fight? I said yes! Why did I?",
+"Can we practise as we walk? I can't fight yet!",
+"I don't know how to fight! I'll be loud instead!",
+"Do fights take long? I've never been in one!",
+"Somebody swing at me! I need to learn ducking!",
+"If I freeze in there, push me! I've never fought!",
+"I can't fight, and I'm still walking faster than you!"
 ]
 },
 "out/A job for my own people": {
@@ -1645,24 +1715,52 @@
 "man": [
 "Yes! Got them! Where's the rest? Come on!",
 "Hands up, all of you! I'm slapping every one!",
-"My feet won't stand still! Can we go?"
+"My feet won't stand still! Can we go?",
+"We did it! I'm still all fizzy! Who else is?",
+"More! Is there any more? I've only just warmed up!",
+"That went by so fast! I want another!",
+"Who's tired? Nobody? Good! On we go!",
+"I think I shouted the whole way through! We won!",
+"You were all so good! All of you!",
+"Ha! I'd run ten miles now! Who's coming?"
 ],
 "woman": [
 "We won! Come here, I'm lifting somebody up!",
 "Sit nicely, they used to say! Look at me now!",
-"Keep moving, you lot! Don't get cold!"
+"Keep moving, you lot! Don't get cold!",
+"Did everybody hear me cheering? I can cheer louder!",
+"My hands are shaking! The good sort of shaking!",
+"That was us! We're getting so good at this!",
+"Come on, up! We can rest when we're home!",
+"I love this squad! I had to say it!",
+"Can I go and look what's ahead? Please?",
+"I got so hot! Somebody fan me! We won!"
 ]
 },
 "after/Nobody was hurt": {
 "man": [
 "Nobody's limping! Oh, that's brilliant! Look at us!",
 "Not one bandage! I was ready to fetch them all!",
-"Nobody's hurt? Then nobody's got an excuse! Come on!"
+"Nobody's hurt? Then nobody's got an excuse! Come on!",
+"All of us! All fine! Come on, jump about!",
+"Did we really all get through that? Every one?",
+"Can it be like that every time? Please?",
+"I fell over twice and I'm still not hurt!",
+"No carrying anybody! We can run all the way!",
+"You're fine! You're fine! And me, I'm fine!",
+"We were too fast for them! They never touched us!"
 ],
 "woman": [
 "Show me your arms! And yours! Not a scratch!",
 "We're all fine! I could squeal!",
-"I worried about all of you! For nothing! Hooray!"
+"I worried about all of you! For nothing! Hooray!",
+"Everybody wiggle everything! Does it all work? Yes!",
+"Nobody's bleeding! I love today! I love it!",
+"Even me! Even I didn't get hurt!",
+"Pinch me! Are we all really fine?",
+"Skip with me! We've all got working legs!",
+"They missed! They missed every one of us! Ha!",
+"Hands in, everyone! Not one of us hurt!"
 ]
 },
 "after/Over quickly": {
@@ -1693,36 +1791,78 @@
 "man": [
 "See, {n}? I'm sitting still for you! Perfectly still!",
 "Don't you sleep, {n}! Talk to me! Anything!",
-"You and me, {n}, up a hill, once you're mended!"
+"You and me, {n}, up a hill, once you're mended!",
+"I'll carry you home, {n}! I won't bounce, I swear!",
+"You're still here, {n}! That's all I want!",
+"{n}, look at me! I'm pulling faces! Look!",
+"It's all right, {n}! It's over! They can't get you!",
+"Please get better, {n}! I can't do this without you!",
+"I've got all this strength, {n}! I wish you could have it!",
+"Remember our stupid races, {n}? I'll let you win them all!"
 ],
 "woman": [
 "{n}! I'm here! I ran! I'm here now!",
 "I'm only talking this much because I'm scared, {n}!",
-"You stay down, {n}! I'll do all the running!"
+"You stay down, {n}! I'll do all the running!",
+"I saw you fall, {n}! I've never run so hard!",
+"Who am I going to race, {n}? You've got to mend!",
+"Shall I sing, {n}? I'll do it softly! I can!",
+"Hold on to me, {n}! Tight as you like!",
+"You're going home, {n}! I'll run ahead for the healer!",
+"I'm not going anywhere, {n}! Me! Not one step!",
+"You were so brave, {n}! You can stop now! Rest!"
 ]
 },
 "after/I got hurt": {
 "man": [
 "Back up! Did I miss much?",
 "Ow, ow! Walking it off! It's not walking off!",
-"Don't make me lie down again! I hated it!"
+"Don't make me lie down again! I hated it!",
+"I'm up, I'm up! Don't go without me!",
+"I went down! Me! I can't believe it!",
+"Somebody give me a pull! And off we go!",
+"Everything's spinning! I like spinning! Not this much!",
+"How long was I down? It felt like all week!",
+"Did somebody stand over me? Thank you! Whoever it was!",
+"The ground came up so fast! Faster than me!"
 ],
 "woman": [
 "Will it stop me running? Say it won't!",
 "Lying there was awful! You were all running without me!",
-"That hurt! That hurt a lot! Where are we going?"
+"That hurt! That hurt a lot! Where are we going?",
+"Up again! See? You can't get rid of me!",
+"Ooh, that stings! Talk to me! Take my mind off it!",
+"I fell so hard! Did it look awful?",
+"Nobody fuss! Well, a bit! A little bit!",
+"I can't hop! I tried! Ow, ow!",
+"I was scared down there! Can I walk beside you?",
+"Come on, body! Up we got! On we go!"
 ]
 },
 "after/It was very close | Nearly fell": {
 "man": [
 "I'm alive! Somebody thump my back! I'm alive!",
 "Whoa! Not yet! I've got so much left to do!",
-"Rushed in too far! Nearly didn't come back out!"
+"Rushed in too far! Nearly didn't come back out!",
+"I saw it coming and my legs just stopped!",
+"Is everything still on me? Everything? Phew!",
+"I need to run about! I nearly died!",
+"I nearly went down! Somebody hold on to me!",
+"Another hit and that was me done! Just one!",
+"Phew! I want breakfast tomorrow! A huge one!",
+"Who pulled me out of that? Was it you?"
 ],
 "woman": [
 "I went quiet! Did you notice? I never go quiet!",
 "I want to see the sea again! I'm going to!",
-"Was that close? That was close! Oh, I feel sick!"
+"Was that close? That was close! Oh, I feel sick!",
+"My knees have gone! My knees never go!",
+"I'm here! I'm here! I thought I wouldn't be!",
+"I'll be more careful! I will! That was horrible!",
+"I thought about my brother! Just then! Isn't that odd?",
+"Ooh, air! Lovely air! I nearly ran out of it!",
+"I'm going to learn to swim! And juggle! I'm still here!",
+"I tripped, and it just missed me! Hooray for clumsy feet!"
 ]
 },
 "after/Barely standing | On their last strength": {
@@ -1741,24 +1881,52 @@
 "man": [
 "I got their boss! Me! Did you see?",
 "Job done! Their chief's down! I could climb a mountain!",
-"Their boss is beaten! Can I tell it at supper?"
+"Their boss is beaten! Can I tell it at supper?",
+"I ran straight at their boss! And it worked!",
+"It was me! The last hit! It was really me!",
+"Home, everybody! I got their boss! I'll race you!",
+"I want to ring a bell! Their leader's beaten!",
+"I can't believe I got there first! Their boss! Me!",
+"We got them! I hit last, but we got them!",
+"What a day! Their boss! I'll never sleep!"
 ],
 "woman": [
 "Too loud for a fighter, was I? I got their boss!",
 "The job's done! I want cake! I want music!",
-"Somebody pick me up and spin me! I got their boss!"
+"Somebody pick me up and spin me! I got their boss!",
+"That was their leader! I did that! Whoo!",
+"Their chief's beaten! Everybody shout! Louder than that!",
+"Can I be the one who says we won? Please?",
+"My arms are like jelly! I felled their leader!",
+"I was so scared of their boss! Not any more!",
+"Nobody else to fight? Their leader's down? Oh! Hooray!",
+"They always said slow down! I'd have missed their boss!"
 ]
 },
 "after/Torv did most of it": {
 "man": [
 "{n}, that was amazing! Teach me! Now! Right now!",
 "You did nearly all that, {n}! Aren't you tired?",
-"Leave me some, {n}! I was bursting to help!"
+"Leave me some, {n}! I was bursting to help!",
+"{n}! You were here, there, everywhere!",
+"Did you even stop to breathe, {n}?",
+"{n} got to them all first! That's usually me!",
+"Phew, {n}! I got tired just chasing after you!",
+"You did my bit and yours, {n}! Thank you!",
+"You didn't leave me a single one, {n}! Not one!",
+"{n}, you never stood still! I thought that was only me!"
 ],
 "woman": [
 "Up on my shoulders, {n}! You're not walking!",
 "I thought I had energy! Then there's {n}!",
-"How do you do that, {n}? What do you eat?"
+"How do you do that, {n}? What do you eat?",
+"{n}! {n}! {n}! Come on, everyone, shout it!",
+"You're a whirlwind, {n}! I want to be one too!",
+"Were you showing off, {n}? Do it again!",
+"Drink something, {n}! You've fought for the lot of us!",
+"Race me to the next one, {n}! You won that!",
+"Nobody's ever worn me out but you, {n}!",
+"{n} did the most! I did the most shouting!"
 ]
 },
 "after/Torv felled one after another": {
@@ -1813,12 +1981,26 @@
 "man": [
 "You took that? Wow! Come on, again!",
 "Fall over! That was a brilliant hit! Fall over!",
-"I put everything into that! Everything! And you're still standing!"
+"I put everything into that! Everything! And you're still standing!",
+"I hit it perfectly! Why didn't they go down?",
+"I'd already started cheering! They were still up!",
+"Did anyone see my hit? It was perfect! Anyone?",
+"They just stood there! After that! How?",
+"I felt that one down to my toes! What a hit!",
+"I want to hit like that every time!",
+"One more like that! I know I've got one!"
 ],
 "woman": [
 "Oh, you're tough! I like you! Stay there!",
 "But that was my best one! Fine! Another!",
-"All that, and only a wobble? I'll hit harder!"
+"All that, and only a wobble? I'll hit harder!",
+"Did you hear that one land? So good! So loud!",
+"What are they made of? That was my best!",
+"It went just how I'd practised! And they stayed up!",
+"How do I do that again? I wasn't even thinking!",
+"They didn't fall! I'm a bit cross! It was perfect!",
+"Me! I did that! They wobbled, didn't they?",
+"My whole arm's singing! What a hit! Still standing, though!"
 ]
 },
 "after/Worn down at last | Poison, fire or bleeding did it": {
@@ -1909,24 +2091,52 @@
 "man": [
 "Go, go, go! I'll come last! Move!",
 "Run! I'm good at this bit! Follow me!",
-"Can't run? Climb on my back! Come on!"
+"Can't run? Climb on my back! Come on!",
+"Out! Everybody out! Come on, come on!",
+"Drop your bags! Just run!",
+"This way! No, this way! Run!",
+"Don't be brave! Run! Be brave tomorrow!",
+"Pretend it's a race! Win it! Go!",
+"Who's behind me? Shout if you're there! Run!",
+"I could've fought more! All right, I'm running!"
 ],
 "woman": [
 "Don't stop to look! Legs! Use your legs!",
 "Are we all here? Keep up! Stay with me!",
-"I hate running away! Faster! Go!"
+"I hate running away! Faster! Go!",
+"Run, run, run! Don't think! Run!",
+"Big steps! Big ones! We can do it!",
+"We've lost it! Go! Be sad later!",
+"Jump it! Whatever's in the way, jump it!",
+"Come on, I'll push you! Go, go!",
+"Faster than that! I know you can! Please!",
+"Breathe and run! Breathe and run! Nearly out!"
 ]
 },
 "home/A good quest": {
 "man": [
 "Yes! Yes! All of us, and we won!",
 "I've still got legs left! Got another job?",
-"We won! Somebody lift me up!"
+"We won! Somebody lift me up!",
+"That was so good! When's the next one?",
+"We won! Come on, race you to supper!",
+"I shouted so much I've gone croaky! We won!",
+"We were brilliant! Me too! Me too!",
+"Who's got a drum? We won! Make some noise!",
+"I ran ahead to say it! We won!",
+"Nobody limping! Let's all go jumping!"
 ],
 "woman": [
 "We won! I'm shouting it up all the stairs!",
 "Didn't we do well? Group hug! Get in!",
-"Won it! I could dance till morning!"
+"Won it! I could dance till morning!",
+"We won! Open all the windows! Let everybody hear!",
+"Look at us! All on our feet! All of us!",
+"Don't go to bed! We won! Stay up with me!",
+"You should've come! It was so much fun!",
+"I'm so proud of us I could pop!",
+"Us! That was us! We did that!",
+"Come on, a big cheer! Louder! We earned it!"
 ]
 },
 "home/We won, but it cost us": {
@@ -1945,12 +2155,26 @@
 "man": [
 "Can we go back? Right now? I'm not tired!",
 "We lost. I don't even feel like skipping.",
-"Give us another try! Come on!"
+"Give us another try! Come on!",
+"I ran as hard as I could! It wasn't enough!",
+"We lost! I hate it! I want to stamp!",
+"I walked home! Walked! That's how bad it was!",
+"Come on, chins up! Mine too! It's hard!",
+"I gave my word we'd do it! I feel rotten!",
+"All that running about, and we still lost!",
+"I don't want supper! We lost! That's never happened!"
 ],
 "woman": [
 "We lost! I'm going to run till I'm not cross!",
 "Nobody sulk alone! We lost together! Come here!",
-"I'd already planned the victory dance! And we lost!"
+"I'd already planned the victory dance! And we lost!",
+"I nearly cried on the road! We were so close!",
+"Don't look sad! I can't bear it! We'll get them!",
+"Let me go again! Me, me! I'll do better!",
+"We didn't do it! I wanted it so much!",
+"Somebody race me! I need to stop thinking about it!",
+"I don't know what to do when we lose!",
+"First thing tomorrow, we train! Everybody! Me first!"
 ]
 },
 "home/We turned back in time": {
@@ -2029,60 +2253,130 @@
 "man": [
 "{n}, you did it all! Aren't you even tired?",
 "Couldn't get near the fight! {n} was everywhere!",
-"Share, {n}! I was hopping about back there!"
+"Share, {n}! I was hopping about back there!",
+"{n}, what do you eat? You never stopped fighting!",
+"Sit down, {n}! You did it all! I'll fetch everything!",
+"I still want to fight, {n}! You finished them!",
+"I thought nobody had more go than me, {n}! You do!",
+"{n}, wait for me next time! I was coming!",
+"I was getting worn out just watching you fight, {n}!",
+"Who wound {n} up? They fought and fought!"
 ],
 "woman": [
 "{n}, you fought like there were six of you!",
 "{n} fought more than me! More than me! How?",
-"Next job I'm out in front, {n}! You've fought enough!"
+"Next job I'm out in front, {n}! You've fought enough!",
+"{n}, you beat me to every single one!",
+"Were you having fun, {n}? You did all the fighting!",
+"I shouted your name the whole fight, {n}! Did it help?",
+"Let me train with you, {n}! I want to keep up!",
+"I'm a bit jealous, {n}! You fought so well!",
+"{n} fought and fought! I got told to wait!",
+"I made up a cheer for you, {n}! You fought so much!"
 ]
 },
 "home/Torv took the blows for us": {
 "man": [
 "{n}, you took all those hits! Swap with me!",
 "You stood there and took it, {n}! For us!",
-"Hardly a blow got past {n}!"
+"Hardly a blow got past {n}!",
+"Weren't you scared, {n}? You stood in front of everybody!",
+"I'd have moved, {n}! You just stayed there and took it!",
+"{n}, I owe you! Want carrying anywhere? Anywhere at all?",
+"Come on, three cheers for {n}! They kept us safe!",
+"{n}, how do you stand still when they're hitting you?",
+"You're tougher than a barn door, {n}! Nothing got by!",
+"I was yelling at them to pick on me, {n}! Me!"
 ],
 "woman": [
 "You got hit for me, {n}? For me? Oh, you!",
 "I hated watching you get hit for us, {n}! Hated it!",
-"All those blows, {n}! Sit! I'll run your errands all week!"
+"All those blows, {n}! Sit! I'll run your errands all week!",
+"{n}, I want to hug you! Where doesn't it hurt?",
+"That one was coming for me! {n} took it!",
+"I kept shouting move, {n}! You wouldn't move!",
+"Thank you, {n}! Thank you, thank you! For all of us!",
+"I'm not hurt at all! That's because of {n}!",
+"Let's take turns in front, {n}! You, then me! Promise?",
+"I'm baking you the biggest pie ever, {n}! You shielded us!"
 ]
 },
 "home/What a moment Torv had": {
 "man": [
 "Tell it again, {n}! From the start! With the noises!",
 "I'm telling the cook what {n} did! Right now!",
-"Tried to copy you, {n}! Fell over!"
+"Tried to copy you, {n}! Fell over!",
+"I jumped up and down, {n}! In the middle of a fight!",
+"Everybody, come here! You won't believe what {n} did!",
+"I want to be {n}! Just for one day!",
+"I saw it, {n}! I was the closest! Me!",
+"{n} should have a song for that! A loud one!",
+"I've acted it out four times already, {n}! I'm always you!",
+"{n}, I threw my arms up and hit somebody! What a moment!"
 ],
 "woman": [
 "{n}, I screamed! Did you notice? That was amazing!",
 "Teach me that, {n}! I'll be up at dawn! Earlier!",
-"{n}, how? How? How did you do that?"
+"{n}, how? How? How did you do that?",
+"I can't stop talking about it, {n}! You were incredible!",
+"Were you there? Did you see {n}? Did you?",
+"I want to see it again, {n}! Slowly this time!",
+"{n}, I grabbed somebody and shook them! You were amazing!",
+"Come on, {n}, take a bow! Everyone's got to clap!",
+"I thought I'd seen everything! Then {n} did that!",
+"Did it feel as good as it looked, {n}?"
 ]
 },
 "home/I'm hurt": {
 "man": [
 "Healer! Over here! Ow! Hurry, I've got things to do!",
 "Patch me up! But don't make me lie down!",
-"Ow, ow! It's worse when I bounce!"
+"Ow, ow! It's worse when I bounce!",
+"Healer! Me, me! I'm the one that's hurt!",
+"I'll be up by morning! Won't I, Healer?",
+"Ow! I can't even laugh! Where's the healer?",
+"I want to go out again! Mend me! Hurry!",
+"I've run out of bounce! I need the healer!",
+"I tried to skip through the gate! Bad idea! Healer!",
+"Give me the nasty medicine, Healer! The strongest! I'll gulp it!"
 ],
 "woman": [
 "How long till I can run? Healer? How long?",
 "It really hurts! I'm not being loud for fun! Healer!",
-"Healer, talk to me while you do it! Ow!"
+"Healer, talk to me while you do it! Ow!",
+"Come on, Healer! I'll be good! I'll hold still!",
+"Ow! Who's going to wake everybody up if I'm in bed?",
+"I hate being the hurt one! I hate it!",
+"Do your worst, Healer! Just do it fast!",
+"Visit me! All of you! I'll go mad in bed!",
+"I didn't cry on the road! Can I now? Ow!",
+"Can I get mended standing up? Please, Healer?"
 ]
 },
 "home/Torv is hurt": {
 "man": [
 "Healer! Now! {n}'s hurt!",
 "Hold on, {n}! I'll get the healer! Don't move!",
-"I'll do the bouncing for both of us, {n}! Get better!"
+"I'll do the bouncing for both of us, {n}! Get better!",
+"I'll visit every hour, {n}! Every half hour! Healer!",
+"Carry {n} with me! Gently! Gently, I said!",
+"It should've been me, {n}! I mend so fast!",
+"Please be all right, {n}! I'll be so quiet!",
+"I'd give {n} both my legs if it helped! Healer!",
+"Once you're mended, {n}, we'll do a lap together! A slow one!",
+"I've never walked so slowly as I did beside {n}! Healer!"
 ],
 "woman": [
 "I'll stay right here, {n}! I won't even fidget! Healer!",
 "{n} needs a healer now! Not in a minute! Now!",
-"Lean on me, {n}! I'll go slowly! I promise!"
+"Lean on me, {n}! I'll go slowly! I promise!",
+"I hate seeing you hurt, {n}! I can't stand still!",
+"We're home, {n}! We made it! Healer's next!",
+"I've been chattering to {n} all the way! Healer, please!",
+"We'll go running again, {n}! You'll see! Healer!",
+"Nobody shout near {n}! Not even me! Get the healer!",
+"I'll sleep on your floor, {n}! You only have to shout!",
+"Healer, be nice to {n}! They've had a horrible day!"
 ]
 },
 "home/I nearly died": {
@@ -2113,12 +2407,26 @@
 "man": [
 "All of it! Every coin! Can I shake the bag?",
 "Full pay! What'll we spend it on? Boots?",
-"Full pay! Drinks! Cake! Both!"
+"Full pay! Drinks! Cake! Both!",
+"All the money! I want to throw it in the air!",
+"I ran home with the good news! Full pay!",
+"Is that what it all looks like? So much!",
+"They paid us everything! They must've liked us!",
+"Full pay! Who wants to go out? Everybody?",
+"Can I carry the pay in? Me, me! Please!",
+"Full pay! Let's buy a ball! A big one!"
 ],
 "woman": [
 "Count it again! Out loud! It's all there!",
 "Full pay! Market, first thing! Come with me!",
-"Full pay! I want to buy you all presents!"
+"Full pay! I want to buy you all presents!",
+"They paid up! All of it! I squealed!",
+"I'm no good at saving! Hide my share! Hurry!",
+"Full pay! Can we go to a fair? Please?",
+"It jingles when I hop! Full pay! Listen!",
+"The whole pay! Wake everyone up! They'll want to know!",
+"Full pay! I'm going to do cartwheels down the corridor!",
+"They didn't hold back a single coin! I kissed the purse!"
 ]
 },
 "home/Part of the pay": {
@@ -3827,6 +4135,88 @@
 "Did they ask for me again? Did they?",
 "I wear them all out, and they still pay!",
 "I ran all the way back to you lot!"
+]
+},
+"skill/own-page | On their own page, whatever they are good at": {
+"man": [
+"There you are! Come on, walk with me! Faster!",
+"Do you ever just want to shout? I do!",
+"Me, me! Whatever you're about to ask, me!",
+"I bet I could carry you to the gate!",
+"I've been round the walls six times! Come for seven!",
+"I ate breakfast standing up again! Sitting takes ages!",
+"What's the furthest you've ever walked in a day?"
+],
+"woman": [
+"You came! Let's do something! You pick!",
+"I learned to walk late! I've been catching up since!",
+"My legs are itching to go! Aren't yours?",
+"Let's all go swimming one day! Even the grumpy ones!",
+"I've got a new way of skipping! It goes sideways!",
+"Can we have a sports day? I'll paint the prizes!",
+"You've been thinking too long! Come outside with me!"
+]
+},
+"skill/put-to-work | The leader gives them a job, whichever it is": {
+"man": [
+"Yes! Yes! Wait, what was it again? Yes!",
+"Come on, then! Why are we still standing here?",
+"I'll do it twice if you like!",
+"How long does it usually take? I'll halve it!",
+"I won't skip the slow bits! I promise!",
+"I hope they like singing in there!",
+"Good! I get grumpy with nothing to do!"
+],
+"woman": [
+"Let's go, let's go! Which way is it?",
+"Finally! I was going to burst!",
+"Can I stay late? Please?",
+"Can somebody come too? It's more fun with two!",
+"And after that? What do I do after that?",
+"Me, me! I'll do it! I'm already going!",
+"Ooh, a new one! I'm hopping already!"
+]
+},
+"skill/sent-on-a-quest | Put in the squad, whatever they are good at": {
+"man": [
+"Out! We're going out! Let's go!",
+"How far is it? Please say far!",
+"Do we have to wait? Can't we leave now?",
+"I'll wake everybody up when it's time! Leave it to me!",
+"If anyone gets tired, I'll carry their bags!",
+"I won't run too far ahead! I'll keep coming back!",
+"I'm going to say goodbye to everybody! Twice round the fort!"
+],
+"woman": [
+"New road! New people! Come on, come on!",
+"Who else is coming? I'll go and hurry them up!",
+"I won't sleep a wink before we go!",
+"I hope there's a hill we can roll down!",
+"Bit scared! Mostly excited! Let's go!",
+"Thank you! These walls were getting so small!",
+"I always got left at the gate! Not this time!"
+]
+},
+"skill/everyday-remark | Now and then, in the fort": {
+"man": [
+"Me, me! Oh. Nobody was asking.",
+"Is anything happening? Anywhere? I'll come!",
+"I still can't whistle and hop! I've tried all week!",
+"No yawning near me! It's catching!",
+"One more lap round the yard! Then one more!",
+"I used to race the carts through our village!",
+"Come on, who wants a piggyback? I'm strong!",
+"My knee won't stop bouncing! Down, knee!"
+],
+"woman": [
+"Let's have a party! What for? Who cares!",
+"Ow, a stitch! Keep moving! Come on, legs!",
+"I know everybody's footsteps now! Mine are the fastest!",
+"Does anyone else want to climb on the roof?",
+"I was always sent outside to play! I still go!",
+"Tonight I'm staying up! All the way to sunrise!",
+"I hate queues! Can't we all go in at once?",
+"Tug of war! Me against everybody! Who's in?"
 ]
 }
 },

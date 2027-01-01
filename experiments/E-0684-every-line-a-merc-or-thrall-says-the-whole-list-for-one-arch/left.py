@@ -1,5 +1,5 @@
 """What is still short after the last reading, with what was tried: python3 left.py TAG group,group   -> raw/TAG/left.txt
-python3 left.py TAG shout,click --packs: packs of lines.py PACK, the lines in final/ counted"""
+python3 left.py TAG shout,click --packs shout,click: packs of lines.py PACK, the lines in final/ counted"""
 import json, sys, collections, lines as L
 from write import RAW, slug, finished
 d = RAW / sys.argv[1]; G = sys.argv[2].split(','); D = collections.defaultdict(list); out = []; n = m = 0

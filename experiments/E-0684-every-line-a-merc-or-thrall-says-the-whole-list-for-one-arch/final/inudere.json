@@ -305,12 +305,26 @@
 "man": [
 "If somebody goes for you, I'll bite them. Truly.",
 "Don't go off alone in there. Take me.",
-"I get jumpy when it's rough. Talk to me nicely?"
+"I get jumpy when it's rough. Talk to me nicely?",
+"Somebody might get hurt. Let me count us again.",
+"Are you scared too? I'll walk closer, then.",
+"It might go badly. I want my pat now, not after.",
+"If it's rough, I won't run. Only towards you.",
+"Don't get hurt, all right? I wouldn't know what to do.",
+"Is it going to be nasty? Say no, even if it is.",
+"I'm nervous about this one. You're not disappointed in me?"
 ],
 "woman": [
 "Rough or not, I'm sticking to your side.",
 "I'll be brave today. Will you say so after?",
-"Don't send me back if it gets nasty."
+"Don't send me back if it gets nasty.",
+"Promise you'll shout for me if it turns nasty!",
+"If you need me in there, I'll be quick. So quick!",
+"If I get knocked down, I'll get up. Watch for it!",
+"Could we all stay close together? Really close?",
+"It might get rough. I'll listen to every word you say.",
+"I'm shaking a little. Say I'm being good?",
+"If it gets bad, I might whimper. I'll still come with you."
 ]
 },
 "out/Somebody will likely get hurt": {
@@ -329,12 +343,26 @@
 "man": [
 "I cried a bit before we left. I'm ready now.",
 "If you fall, I'm not leaving. Don't order me to.",
-"Somebody's going to bleed. Can I hold your hand?"
+"Somebody's going to bleed. Can I hold your hand?",
+"Not you. Somebody gets hurt, but not you.",
+"If it's me, say I was good. Even if I wasn't.",
+"Could it be me? I'd rather me than you.",
+"I'll yelp if it's me. Don't be frightened.",
+"Whoever it is, I'll sit by their bed and behave.",
+"Why does anyone have to bleed? I'd give up every pat.",
+"I don't want to find out who it'll be. Walk slower?"
 ],
 "woman": [
 "Nobody has to praise me today. Just come home.",
 "If it's you, I'll sleep outside your door.",
-"If it's me, will you sit with me?"
+"If it's me, will you sit with me?",
+"I've said something nice to everyone. Just in case.",
+"If I'm the one, don't be angry with me.",
+"I can't stop thinking it'll be you.",
+"Could we go back? No. I'm coming. I'm coming.",
+"When it happens, shout my name. I'll be there first.",
+"Will it hurt much, if it's me? Be honest.",
+"I'm so afraid for you all, I've forgotten to show off."
 ]
 },
 "out/A hard quest | One of the hard ones on the board": {
@@ -365,24 +393,52 @@
 "man": [
 "Get your patting hand ready. I'm made for this!",
 "Ooh, I know all about this! Ask me! Ask me!",
-"Finally, a job where you'll really need me!"
+"Finally, a job where you'll really need me!",
+"This one's right for me! Stand where you can see!",
+"They said I'm just right for this! Me! Just right!",
+"I've waited so long for a job like this one!",
+"I know what to do this time! I really know!",
+"Keep your eyes on me for this one. Promise?",
+"You'll say well done after this one. I just know it!",
+"I'm the best one for this? Say that again!"
 ],
 "woman": [
 "I've practised this for ages, hoping you'd see.",
 "They need me! Me! Did you hear?",
-"I'm going to do this so well you'll hug me!"
+"I'm going to do this so well you'll hug me!",
+"Did you pick this job for me? It feels like it!",
+"You can lean on me this time! I know how it goes!",
+"I'm so right for this, my knees won't keep still.",
+"If this goes well, I want two pats. Two!",
+"I couldn't sleep for joy. This job's mine!",
+"This job's just my sort! I've been skipping since the gate!",
+"I already know what this job needs! Aren't I useful?"
 ]
 },
 "out/It worries me | They're bad against this": {
 "man": [
 "This one's wrong for me. I don't want to disappoint you.",
 "Can I be useful some other way? Any way?",
-"I wanted to shine for you. Not on this one..."
+"I wanted to shine for you. Not on this one...",
+"This sort will hardly notice me. Will you still notice me?",
+"What if I do badly and you pick somebody else?",
+"I'm the wrong one for this. You won't send me home?",
+"I don't like this job. I like being good at things.",
+"If nothing I do works, just give me another order.",
+"Everyone else will do better at this. I can't bear it.",
+"This one's bad for me. Could I have the pat first?"
 ],
 "woman": [
 "I'm bad against this sort. Don't watch me today.",
 "Could you praise me just for trying?",
-"I'll try twice as hard. It still might not work."
+"I'll try twice as hard. It still might not work.",
+"Don't remember me by this job, all right?",
+"I'll be the worst one there. Will you mind?",
+"I feel very small about this job.",
+"Stay near me? This sort doesn't care what I do.",
+"Next time, a job I'm good at? I'd be so happy.",
+"Give me the smallest part in this. I'll do it well!",
+"I might need a lot of kind words on this job."
 ]
 },
 "out/The client wants my skill | An odd job, just right for them": {
@@ -437,12 +493,26 @@
 "man": [
 "I only know my trade. Point, and I'll run there.",
 "I've never hit anybody. Will you mind if I'm rubbish?",
-"I can't fight. I just couldn't let you go without me."
+"I can't fight. I just couldn't let you go without me.",
+"If I just keep out of the way, is that good?",
+"I'm no fighter. You still wanted me along, didn't you?",
+"Say go left, and I'll go left. I don't know fighting.",
+"My first fight! Nod at me if I'm getting it right.",
+"I only ever learned my trade. Don't laugh at me out there?",
+"I've never fought. If I get one thing good, will you say?",
+"I can't fight. Don't leave me at the back by myself?"
 ],
 "woman": [
 "I can't fight. Is cheering for you any help?",
 "Show me how to stand. I'll stand just like that!",
-"I've never fought. Can I hold on to your belt?"
+"I've never fought. Can I hold on to your belt?",
+"Pick somebody for me to copy. I can't fight.",
+"I'm useless in a fight. Like me anyway?",
+"Will it be loud? I've never been in a fight.",
+"I can't hit anyone. I could fetch things for you!",
+"I know my trade, not this. Stay where I can see you?",
+"One little pat before the fighting? I've never fought before.",
+"I never learned fighting. I'd have learned it for you!"
 ]
 },
 "out/A job for my own people": {
@@ -1645,24 +1715,52 @@
 "man": [
 "We won! Which bit of mine did you like best?",
 "I looked for you the moment we'd won.",
-"Was that good? You haven't said yet."
+"Was that good? You haven't said yet.",
+"We won! I did what you said, didn't I?",
+"Was I close enough to you in there?",
+"Hands up, who saw me? Anybody?",
+"We won, and my heart's still galloping! Feel it!",
+"I got a bit muddled in the middle. Sorry. We won, though!",
+"Where do you want me now the fight's over?",
+"I heard you shout in there, and I went faster!"
 ],
 "woman": [
 "We won! Is anybody going to say well done?",
 "Say I was good and I'll fight another.",
-"I'm saving this win to report at the gate!"
+"I'm saving this win to report at the gate!",
+"We won! Jump up and down with me!",
+"I did it just how you showed me! Nearly.",
+"Did I get under your feet in that fight?",
+"I didn't run off once! Not even when it got loud!",
+"One nod, that's all. We did win.",
+"I was so nervous, and then we won! We won!",
+"Should I do anything differently next fight? I'll remember it!"
 ]
 },
 "after/Nobody was hurt": {
 "man": [
 "You're not hurt! Oh, I can breathe again!",
 "Everyone's safe! Was I a good guard?",
-"Let me check you again. No cuts? Really none?"
+"Let me check you again. No cuts? Really none?",
+"Nobody's hurt! I want to hug each of you. Twice!",
+"All of us, good as new! Let's stay like this!",
+"I stuck to you like glue, and nobody got scratched!",
+"Not one scratch! Is this what being good at it feels like?",
+"Nobody needs bandaging? I'd got all ready to be helpful!",
+"No one got hurt! I'd have cried, you know. Loudly.",
+"Everybody's whole! You'd say that's good work, wouldn't you?"
 ],
 "woman": [
 "Not a scratch on you! I kept peeking.",
 "No one's bleeding! Was that partly me?",
-"I worried about you, and you're fine! You're fine!"
+"I worried about you, and you're fine! You're fine!",
+"All of you, safe! Come here, all of you!",
+"I was ready to jump in front of you. I didn't need to!",
+"We're all fine! I can't stop grinning at you!",
+"Hold out your hands. Both sides. Good! Not a scratch!",
+"No wounds to fuss over! May I fuss anyway?",
+"You're all in one piece! I'd like to pat everybody!",
+"Not one wound! I watched over you so hard, my eyes ache."
 ]
 },
 "after/Over quickly": {
@@ -1693,36 +1791,78 @@
 "man": [
 "Pat my head, {n}. Just lift your hand. Try.",
 "What can I fetch, {n}? Water? A blanket? Tell me!",
-"Breathe, {n}. That's it. Good. Now another one."
+"Breathe, {n}. That's it. Good. Now another one.",
+"I'm here, {n}. I'm not going anywhere. Not one step.",
+"Squeeze my finger, {n}. Yes! That was really good!",
+"You can't go, {n}. I haven't shown you I'm useful yet.",
+"I'm sorry, {n}. I should have been next to you.",
+"Does it help if I talk, {n}? I can talk for hours.",
+"I'll carry you the whole way, {n}. I won't bump you.",
+"{n}, I'm not crying. I am. Don't mind me."
 ],
 "woman": [
 "You did so well, {n}. So, so well.",
 "{n}, I'll sit outside your door till you're better.",
-"Don't go quiet, {n}. Scold me if you like."
+"Don't go quiet, {n}. Scold me if you like.",
+"I came as fast as I could, {n}. I'm here now.",
+"Give me a job, {n}. Anything that makes it hurt less.",
+"Blink twice if you can hear me, {n}. Oh, good! Good!",
+"You'll get all my pats for a month, {n}. Just stay.",
+"Am I pressing too hard, {n}? I want to do this right.",
+"Nobody's leaving you, {n}. They'd have to drag me off.",
+"You're going to get better, {n}. I'll be there every day."
 ]
 },
 "after/I got hurt": {
 "man": [
 "Did I let you down? I got up quickly.",
 "My brother says I cry too easily. Not today!",
-"Don't send me home! I'll do better, I will!"
+"Don't send me home! I'll do better, I will!",
+"I fell over in front of everyone. Was it awful?",
+"Ow. Ow. I'm all right if you're looking at me.",
+"I'm hurt, but I'm up! That's good, isn't it?",
+"Could I lean on you? Only till my legs behave.",
+"They got me. I was trying to be too clever for you.",
+"Did you come looking for me when I went down?",
+"I can still fetch things! Slowly. But I can!"
 ],
 "woman": [
 "I got up again! All by myself! See?",
 "It hurts. Would you pat me very gently?",
-"Don't leave me behind. I can still keep up."
+"Don't leave me behind. I can still keep up.",
+"I thought you'd gone on without me. I got up so fast!",
+"I went down. I'm sorry. I did try not to.",
+"Does a wound count as trying hard? I think it does.",
+"I'm wobbly. Walk slowly and I'll stay right by you.",
+"Blow on it for me? It really stings.",
+"Don't fuss over me. Well, a bit. A bit more.",
+"I'm hurt, but I didn't let go of my things! Look!"
 ]
 },
 "after/It was very close | Nearly fell": {
 "man": [
 "I nearly went down. Stay near me a minute?",
 "Still here! Only just. Say my name?",
-"I was almost a goner... Were you worried?"
+"I was almost a goner... Were you worried?",
+"That was so close. My hands won't stop shaking.",
+"I thought I'd never get another pat. Ever!",
+"I nearly fell! Did I still look brave?",
+"I was so close to falling. I thought of the fort.",
+"Everything went dark at the edges. Then I saw you.",
+"I'm on my feet! I nearly wasn't! Is that good enough?",
+"They almost had me! Don't scold me yet, I'm still trembling."
 ],
 "woman": [
 "I nearly didn't get to walk home with you.",
 "Don't be angry. I'll be more careful, I promise.",
-"If I'd gone, who'd wait at the gate for you?"
+"If I'd gone, who'd wait at the gate for you?",
+"I thought, not yet, I haven't made you smile enough.",
+"I almost went down, and I hadn't even said goodbye.",
+"My knees nearly went! I told them no! They listened!",
+"I'm still standing! Somebody say good girl, quick!",
+"They nearly had me. I'll stand closer to you next time.",
+"So close! Was I silly? I was only trying to impress you.",
+"I very nearly dropped. Pat me, so I know I'm here."
 ]
 },
 "after/Barely standing | On their last strength": {
@@ -1741,24 +1881,52 @@
 "man": [
 "Their leader's beaten! Both hands on my head, quick!",
 "Are you proud? I got their leader! Are you?",
-"Their leader fell, and I looked straight round for you!"
+"Their leader fell, and I looked straight round for you!",
+"Their chief's down! May I be your favourite now?",
+"I've never done anything this big. Their leader! Me!",
+"Let's go home! I beat their chief and I want to report!",
+"I was the good one this time! I felled their chief!",
+"I beat their chief! I'll behave for a whole year now!",
+"It was me who stopped their chief! Will you write that down?",
+"Their chief is finished! Look at me! Look at me first!"
 ],
 "woman": [
 "I got their leader! Me! Pat me, hurry!",
 "I used to get picked last. I beat their leader!",
-"Let me be the one who reports this! Their leader's down!"
+"Let me be the one who reports this! Their leader's down!",
+"Say well done slowly. I beat their chief. I want to enjoy it.",
+"Was that the last one? Their chief? And I got them?",
+"I was shaking all over, and I still got their chief!",
+"Their chief was so scary! I got them anyway, for one smile!",
+"I was only trying to help, and down went their chief!",
+"Their chief looked so surprised it was me! So was I!",
+"I've gone all shy. I beat their chief, and everyone knows!"
 ]
 },
 "after/Torv did most of it": {
 "man": [
 "Did you need me at all, {n}? Even a little?",
 "I want to be as good as {n} by next year.",
-"You can have my pat today, {n}. You earned it."
+"You can have my pat today, {n}. You earned it.",
+"{n} got nearly all of them! I got one! Nearly!",
+"Was I any help, {n}, or did I just shout a lot?",
+"{n}, you're amazing! Would you say I'm all right?",
+"I kept trying to catch up with {n}. I never did.",
+"Everyone, clap for {n}! And then maybe for me?",
+"I'd feel so safe with you, {n}. You fought them all!",
+"{n} did my bit as well. I'll do better, honest."
 ],
 "woman": [
 "{n}, you were wonderful. Was I a bit useful?",
 "Everyone's going to praise {n}. I'm only a little jealous.",
-"Teach me to fight like that, {n}. I'll practise daily."
+"Teach me to fight like that, {n}. I'll practise daily.",
+"Does your arm ache, {n}? You hardly stopped!",
+"I saw how hard you worked, {n}. Somebody should say so.",
+"{n}! So many! How do you get that good?",
+"Do you like being praised, {n}? You fought so well!",
+"I stayed near {n} so I'd look good too.",
+"Next fight, {n}, could we share them? Half each?",
+"You were everywhere, {n}! I got dizzy following you!"
 ]
 },
 "after/Torv felled one after another": {
@@ -1813,12 +1981,26 @@
 "man": [
 "What did I do wrong? That hit felt so good!",
 "I'll hit harder tomorrow. Will you watch me practise?",
-"It was perfect! You liked it anyway, didn't you?"
+"It was perfect! You liked it anyway, didn't you?",
+"Did you see that hit? Before they spoiled it?",
+"I got it exactly right! They were supposed to fall over!",
+"My best hit, and they just stood there. That's not fair.",
+"I'd already turned round for my pat. They were still standing!",
+"That hit was for you! I wish it had felled them.",
+"It landed just right! Doesn't that count for something?",
+"They didn't fall, but ooh, that hit! I want another go!"
 ],
 "woman": [
 "It was a good hit, even if they stayed up.",
 "They stayed up after that? I wanted to impress you!",
-"Half a pat, then? The hit was perfect."
+"Half a pat, then? The hit was perfect.",
+"Somebody say they saw it! It was a perfect hit!",
+"Was it not hard enough? I thought you'd cheer.",
+"Perfect! It was perfect! Oh, why wouldn't they fall?",
+"I smiled too early. That hit didn't even drop them.",
+"My teacher would've clapped for that hit. They just stood there!",
+"You'd count that one, wouldn't you? Even though they stayed up?",
+"My hit was perfect, and they only blinked! I felt tiny."
 ]
 },
 "after/Worn down at last | Poison, fire or bleeding did it": {
@@ -1909,24 +2091,52 @@
 "man": [
 "Be cross with me later! Go, go!",
 "Are you tired? I'll carry you! Just say!",
-"Tell me where, and I'll run there!"
+"Tell me where, and I'll run there!",
+"This way! No, that way! Just follow me!",
+"You first! I won't move till you're running!",
+"Go! I'll bark at them if they get close!",
+"Don't look back! I'll look back for you!",
+"I'm sorry we're losing! I'm sorry! Run!",
+"Run! I'll be good, I'll be quick, just run!",
+"Go on ahead! I'll catch you up! I always do!"
 ],
 "woman": [
 "Run! I'm not going without you!",
 "Faster! I'll stay at your heels!",
-"Are you behind me? Shout so I know!"
+"Are you behind me? Shout so I know!",
+"We can't win this! Please, please, just run!",
+"I can hear them! Quicker! You can do it!",
+"You said run, so I'm running! You run too!",
+"Nearly there! You're doing so well! Keep going!",
+"Don't stop to praise me! Run!",
+"Where you go, I go! So go! Go!",
+"Am I running fast enough? Don't answer! Run!"
 ]
 },
 "home/A good quest": {
 "man": [
 "We won! My head's here, if you've a hand free!",
 "Can I tell you how we won? From the start?",
-"Not a limp among us! Well done, me?"
+"Not a limp among us! Well done, me?",
+"We won! I looked out for you the whole way home.",
+"I was useful! We won and I was useful!",
+"We're back, we won! Did you miss me? A bit?",
+"I did everything you said, and we won!",
+"Nobody scolded me once! And we won!",
+"I was brave the whole job! We won! Ask the others!",
+"All of us back, and a win! Is that what you wanted?"
 ],
 "woman": [
 "We won! Say I was good. Say it!",
 "All the way back I practised saying it. We won!",
-"I ran the last bit, to bring you our win."
+"I ran the last bit, to bring you our win.",
+"We won! Quick, a pat, before I burst!",
+"It all went right! I couldn't wait for you to hear!",
+"Somebody said I helped. Me! We won and I helped!",
+"I'd win you another one tomorrow, for one smile!",
+"We won! Are you smiling? I can't look. Are you?",
+"They're all safe. I brought them all back to you!",
+"Winning's lovely. Coming home to you is even better."
 ]
 },
 "home/We won, but it cost us": {
@@ -1945,12 +2155,26 @@
 "man": [
 "We lost. Could you still say my name nicely?",
 "I'd practised my good news face. We lost.",
-"Send me back out! I'll win it for you!"
+"Send me back out! I'll win it for you!",
+"I walked home last. I didn't want to say we'd lost.",
+"I did my best. It wasn't enough, was it?",
+"No pat for me. We didn't win.",
+"We lost. I'll be in the corner if you want me.",
+"Sorry. Sorry. We didn't manage it. Sorry.",
+"You were counting on me, and we lost.",
+"We lost... You're still keeping me, aren't you?"
 ],
 "woman": [
 "We failed. Can I still sit by you tonight?",
 "Go on, scold me. I'll stand still for it.",
-"Don't go quiet on me. I'll try harder, I promise!"
+"Don't go quiet on me. I'll try harder, I promise!",
+"We didn't win. I haven't got anything good to report.",
+"I'd rather you shouted than sighed. We lost.",
+"I kept hoping it'd turn round. It didn't. I'm sorry.",
+"I always run home to you. Not after losing, though.",
+"Look at me? Just once? I know we lost.",
+"We lost, and I was still longing to see you. Sorry.",
+"We lost. Will you like me less now? Only a little?"
 ]
 },
 "home/We turned back in time": {
@@ -2029,60 +2253,130 @@
 "man": [
 "{n} fought and fought. I only got a little go.",
 "So much fighting, {n}! I watched every bit!",
-"I was ready, honest! {n} kept getting to them before me."
+"I was ready, honest! {n} kept getting to them before me.",
+"{n} fought the most. I came second, maybe?",
+"How do you keep fighting like that, {n}? Teach me?",
+"{n} earned the first pat. I'll queue.",
+"All that fighting, {n}! Come and sit by me!",
+"I kept up with {n} for a bit! A little bit!",
+"{n} hardly left any for me. I'd saved my strength!",
+"Next time, {n}, shout, and I'll take half!"
 ],
 "woman": [
 "Leave some for me, {n}! I want praise too!",
 "Praise {n} lots today. I'll only sulk a little.",
-"You fought so much, {n}. Shall I fetch you some water?"
+"You fought so much, {n}. Shall I fetch you some water?",
+"{n} never stopped fighting! I got tired just cheering!",
+"{n} did most of it. I helped! Ask {n}!",
+"All that fighting, {n}! Did you notice me next to you?",
+"I'll fight as much as {n} one day. You'll see!",
+"So much fighting! Well done, {n}! Doesn't that feel nice?",
+"Rest, {n}! You've fought enough. I'll do the running about.",
+"{n} fought more than me. Do you like {n} more now?"
 ]
 },
 "home/Torv took the blows for us": {
 "man": [
 "{n} took all those blows for us. Say well done, quick!",
 "I yelled at you to duck, {n}! You stayed for us!",
-"Lean on me, {n}! I'll carry your things too!"
+"Lean on me, {n}! I'll carry your things too!",
+"{n} got hit instead of me. I feel awful.",
+"Are you sore, {n}? I'll stay until you're not.",
+"Give {n} my pat. They took every blow for us.",
+"{n} wouldn't move, however hard they hit!",
+"I should have been in front, {n}. I'm sorry.",
+"{n} kept us all safe! Be extra nice to {n}!",
+"I stayed behind {n} the whole time. Was that bad of me?"
 ],
 "woman": [
 "You took my knocks, {n}. I'll bring you breakfast all week.",
 "{n} stood in front of us. I want to be that brave.",
-"Why did you do that for me, {n}? Nobody does."
+"Why did you do that for me, {n}? Nobody does.",
+"I tried to count the blows {n} took. I lost count.",
+"Next time, {n}, let me take one. Just one!",
+"I cried when they hit you, {n}. I'm still a bit wobbly.",
+"{n} shielded us! They get the best chair. I'll guard it!",
+"You were so brave for us, {n}! Well done! Well done!",
+"I'll be good to you for ever, {n}. You shielded us!",
+"Nobody was looking after {n} out there. {n} was looking after us."
 ]
 },
 "home/What a moment Torv had": {
 "man": [
 "{n}, that was amazing! I've gone all wriggly!",
 "I ran ahead to tell you what {n} did! Unbelievable!",
-"Nobody's ever stared at me like we stared at {n}."
+"Nobody's ever stared at me like we stared at {n}.",
+"Show us again, {n}! I'll sit and watch properly!",
+"Did anyone else see {n}? I nearly fell over!",
+"I forgot to be jealous, {n}. You were that good!",
+"If I did what {n} did, would you pat me twice?",
+"I'm going to talk about {n} all through supper!",
+"I was right there when {n} did it! Right there!",
+"I saw it, {n}! The whole thing! You're wonderful!"
 ],
 "woman": [
 "I want to do what {n} did! Can I practise?",
 "You'll be so proud of {n}. I'm proud, and jealous.",
-"I clapped in the middle of a fight, {n}! For you!"
+"I clapped in the middle of a fight, {n}! For you!",
+"{n}, you were wonderful! Did it feel wonderful?",
+"Ask me what {n} did! Go on, ask me!",
+"{n} gets the big well done. I'll say it too!",
+"I'll never do anything like {n} did. Will I?",
+"Were you hoping somebody saw that, {n}? I saw!",
+"I tried to copy {n} the whole way home!",
+"Let me walk next to you, {n}! You were amazing!"
 ]
 },
 "home/I'm hurt": {
 "man": [
 "Ow. Say I'm brave? It helps more than bandages.",
 "I'm bleeding a bit. Don't send me away.",
-"I told everyone I was fine. I need the healer."
+"I told everyone I was fine. I need the healer.",
+"I'm home. I'm hurt. Were you waiting for me?",
+"The healer will fix me, and then I'm all yours again!",
+"Does the healer give pats? I could do with one.",
+"I got wounded, but I didn't complain once! Until now. Ow.",
+"Will you come and see me while I'm mending?",
+"Don't worry about me! Worry a little. I need the healer.",
+"How long will it take to mend? I'll miss following you."
 ],
 "woman": [
 "I'm hurt. Will you sit with me at the healer's?",
 "It hurts. Be nice to me?",
-"I walked home and didn't cry. Can I see the healer?"
+"I walked home and didn't cry. Can I see the healer?",
+"I came straight to you. I should've gone to the healer.",
+"I'm wounded. You won't give my place to somebody else?",
+"Is the healer in? I'm trying hard not to cry.",
+"Walk me to the healer? I'll lean on you very lightly.",
+"If I lie still for the healer, will you be pleased?",
+"I'm hurt, but I was good! Ask anybody! Ow.",
+"Say there, there. Just once. Then I'll go to the healer."
 ]
 },
 "home/Torv is hurt": {
 "man": [
 "I'm staying with you, {n}, even if the healer shoos me.",
 "{n}'s wounded. Tell them they did well. It really helps.",
-"Can the healer mend {n}? Say yes!"
+"Can the healer mend {n}? Say yes!",
+"Quick, {n} needs the healer! I've kept them awake for you!",
+"{n} is hurt, and I can't do anything! Give me something to do!",
+"Lean harder, {n}. The healer's close, and I'm strong enough.",
+"I'll fetch your supper till you're mended, {n}. Every night!",
+"Healer! {n} first! Before anybody!",
+"You'll soon be mended, {n}. I'll wait outside. I'm good at waiting.",
+"{n} got wounded, and I was right there. I'm so sorry."
 ],
 "woman": [
 "{n}'s hurt! I'll run for the healer! I'm fast!",
 "You're being so good, {n}. The healer won't be long.",
-"See to {n}! I'll hold the door, the bowl, anything!"
+"See to {n}! I'll hold the door, the bowl, anything!",
+"I've talked to {n} all the way home. I'm nearly hoarse.",
+"{n} is wounded. Give them a pat from me? I daren't.",
+"Shall I warm a blanket for you, {n}? The healer's coming.",
+"You don't have to walk another step, {n}. I'll bring the healer!",
+"Make {n} better, and I'll do anything you ask!",
+"Don't be scared of the healer, {n}. I'll be right beside you.",
+"I don't need praise. I need somebody to help {n}!"
 ]
 },
 "home/I nearly died": {
@@ -2113,12 +2407,26 @@
 "man": [
 "Count it! It's every coin they promised! I'll wait!",
 "Here's all the pay! Hold out your hands!",
-"Full pay! I've been bursting to tell you since the gate!"
+"Full pay! I've been bursting to tell you since the gate!",
+"The whole pay! Look how good we were!",
+"They paid all of it! Does that make you happy?",
+"I watched the pay all the way home. It's all here!",
+"Full pay! I don't need a share. Just a pat!",
+"They paid the lot! Was that because of me? A little?",
+"Full pay! I stood up so straight when they paid us!",
+"I counted the pay twice, so you wouldn't have to!"
 ],
 "woman": [
 "All the pay, and I didn't drop a single coin!",
 "It's the full pay! Are you pleased with me?",
-"They paid us all of it! We must've been good!"
+"They paid us all of it! We must've been good!",
+"Guess how much they paid! All of it! Sorry, I couldn't wait!",
+"All the pay's here! Are you gladder of it or me?",
+"I've never brought anyone such good news! Full pay!",
+"Every coin! I thanked them three times, from you!",
+"Not one coin short! You'll send me again, won't you?",
+"Full pay! I wouldn't let anybody else bring you the news!",
+"All the pay! Does that make up for my silly mistakes?"
 ]
 },
 "home/Part of the pay": {
@@ -3827,6 +4135,88 @@
 "I behave for them, so they'll say nice things to you.",
 "You'll always want me back, won't you?",
 "Once I'm through that gate, I run straight to you."
+]
+},
+"skill/own-page | On their own page, whatever they are good at": {
+"man": [
+"My head's free, if your hand is.",
+"Where are you off to next? I'll come too!",
+"They tease me for trailing after you. I don't mind.",
+"Did you sleep enough? I do worry about you.",
+"One kind word from you lasts me a week.",
+"Ask me for something! Anything! Something small!",
+"Was I in your way earlier? I'll stand further back."
+],
+"woman": [
+"You stopped! For me! Hello!",
+"I've thought of three nice things about you. Want them?",
+"Say my name again? You say it nicely.",
+"Somebody else got a pat on the head. I saw.",
+"I always save you the seat next to mine.",
+"Is there anything I do that you like best?",
+"You looked at me! I'll be happy till supper now!"
+]
+},
+"skill/put-to-work | The leader gives them a job, whichever it is": {
+"man": [
+"Me? You want me for it? Yes!",
+"How do you like it best? I'll do it that way.",
+"Running! I'm already running!",
+"If I get it wrong, I'll start over. Just don't sigh.",
+"Does it matter to you? Then it matters to me!",
+"Say well done at the end, and I'll do anything.",
+"Will you be nearby? I work better when you're nearby."
+],
+"woman": [
+"Yes! Yes! Sorry, what was it? I got too happy.",
+"Stay for the first bit? Just until I've started?",
+"One pat on the head, and I'll work twice as long.",
+"I'll be so careful, you'll want to show everyone!",
+"I won't stop to chat with anybody. Except you!",
+"Back soon! I'll report before you miss me!",
+"Was I quick to say yes? I tried to be quick."
+]
+},
+"skill/sent-on-a-quest | Put in the squad, whatever they are good at": {
+"man": [
+"You picked me! Say it once more?",
+"I'll miss you before I'm even past the gate.",
+"One pat for luck? Right here, on top.",
+"I'll remember everything, so you can hear it all after!",
+"Is there somebody I should look after? I'll stick to them!",
+"I'm really on the squad? I'll go and stand by the gate!",
+"What should I do out there to make you smile?"
+],
+"woman": [
+"I'm going? I'm really going? I'll be so good!",
+"Give me one order for the road. I'll keep to it!",
+"I'll bring you back the nicest stone I find.",
+"I always used to get left behind. You chose me!",
+"Should I be brave or careful? I'll be whichever you like.",
+"When I'm back, I want both hands on my head!",
+"Wave me off? I'll keep looking back until you do."
+]
+},
+"skill/everyday-remark | Now and then, in the fort": {
+"man": [
+"I patted my own head once. It isn't the same.",
+"I got scolded. I'm fine. I'm nearly fine.",
+"I'm not following anyone. We're just going the same way.",
+"As a boy, I put my hand up for everything.",
+"Somebody else got a well done. I want one.",
+"I tidied up a bit. Will anybody notice?",
+"I've been good for ages. Somebody ought to mention it.",
+"I'm saving up good deeds. That's four so far!"
+],
+"woman": [
+"That frown wasn't about me. Was it about me?",
+"I used to carry my teacher's books. Both ways!",
+"Somebody called me a puppy. That's nice, isn't it?",
+"Next time I'll wait to be asked. I'll try, anyway.",
+"I dreamt I got a pat on the head. Then I woke up.",
+"Does anybody need anything fetched? I'm quick! I'm free!",
+"One cross word and I hide. Then I miss everybody.",
+"I sat still for ages just now. Nobody saw!"
 ]
 }
 },

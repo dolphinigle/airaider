@@ -180,7 +180,14 @@
 "woman": [
 "My guards stay close today. That's all of you.",
 "If it gets nasty, I expect to be rescued first.",
-"Who's protecting me? Hands up."
+"Who's protecting me? Hands up.",
+"I don't do rough! Did nobody tell the client?",
+"If I get so much as a scratch, I'm telling everyone.",
+"You're all to be careful. I've only just trained you.",
+"If I shriek, you come running. Understood?",
+"You may walk closer. I'm not scared, it's just... nicer.",
+"I want it written down that I asked for something easier.",
+"Will it hurt much, if it goes badly? Be honest."
 ]
 },
 "out/Somebody will likely get hurt": {
@@ -194,7 +201,14 @@
 "woman": [
 "It had better not be me. Or...any of you.",
 "If it's me, I expect you all at my bedside.",
-"Nobody gets hurt without my permission!"
+"Nobody gets hurt without my permission!",
+"Somebody will get hurt, and I can't forbid it. I hate that!",
+"I want everyone back whole. Why can't I have that?",
+"Whoever gets hurt may borrow my best blanket. Once.",
+"Why did we agree to this? One of us will bleed!",
+"Everybody look at me. I want to remember you all unhurt.",
+"I'm too precious to get hurt! And you... you're useful.",
+"I've been horrid to all of you. Please don't get hurt."
 ]
 },
 "out/A hard quest | One of the hard ones on the board": {
@@ -215,14 +229,28 @@
 "woman": [
 "This one's mine. Stand back and admire me.",
 "I'm perfect for this. You're late in noticing.",
-"Spoilt girl, they called me. Watch me do this one."
+"Spoilt girl, they called me. Watch me do this one.",
+"You need me for this one. Say it. Slowly.",
+"You all think I can do this? I... of course I can.",
+"You may thank me now. This one suits me perfectly.",
+"Did the client ask for me by name? They should have.",
+"Nobody help me with this one. I know exactly how.",
+"For once I shan't complain. This job suits me.",
+"I hope somebody writes this down. I'll be wonderful at it."
 ]
 },
 "out/It worries me | They're bad against this": {
 "woman": [
 "It's not fair! Make them fight me properly!",
 "I'll be no use today. Don't...don't look at me.",
-"You'll still wait on me if I'm useless, won't you?"
+"You'll still wait on me if I'm useless, won't you?",
+"Who picked this job? They owe me an apology!",
+"I want different enemies. These ones don't suit me at all.",
+"What if they don't even notice I'm attacking them?",
+"You do the hard part. I'll allow it, just this once.",
+"I'm not frightened! I just don't like this job.",
+"Tell me I'll manage. Go on, that's an order.",
+"Couldn't we swap this for a job I'm good at?"
 ]
 },
 "out/The client wants my skill | An odd job, just right for them": {
@@ -257,7 +285,14 @@
 "woman": [
 "I never learned to fight. Stand round me, everyone.",
 "Nobody ever showed me how to hit. Show me. Nicely.",
-"Who makes a princess fight? I only know my trade!"
+"Who makes a princess fight? I only know my trade!",
+"I can't fight! Go back and fetch somebody who can!",
+"You may fight for me. I'd be... grateful.",
+"I want to wait somewhere clean until it's over.",
+"I'll shout the orders. That counts as fighting, doesn't it?",
+"Nobody laugh if I scream. I'm not trained for this!",
+"I have a trade! Why must I have enemies too?",
+"What if they don't care that I can't fight?"
 ]
 },
 "out/A job for my own people": {
@@ -962,14 +997,28 @@
 "woman": [
 "Good. Now somebody find me a seat.",
 "Where's my applause? I'm still waiting.",
-"We won, so I get the best bed tonight."
+"We won, so I get the best bed tonight.",
+"We won. You may all tell me how splendid I was.",
+"Is that all of them? I'm not doing this twice.",
+"Somebody fix my hair before we go on.",
+"You all fought nicely. I... I thought you should know.",
+"They should have surrendered when they saw me.",
+"My arms are tired. Who's going to rub them?",
+"Do we get a rest now? I want one."
 ]
 },
 "after/Nobody was hurt": {
 "woman": [
 "Not one scratch on me. Keep me like this.",
 "I wasn't worried about any of you! ...Much.",
-"Nobody's hurt? Good. I'd have been furious."
+"Nobody's hurt? Good. I'd have been furious.",
+"Nobody's bleeding! You may take the credit. Some of it.",
+"I want every fight to be like that one.",
+"Did they even try to hit us? How insulting!",
+"Hold out your hands, everyone. Good. All perfect.",
+"I had a scream ready, and nobody needed it.",
+"Not one of us hurt! I'll allow a small cheer.",
+"You kept them all off me? Every one? Oh..."
 ]
 },
 "after/Over quickly": {
@@ -990,21 +1039,42 @@
 "woman": [
 "{n}, I haven't dismissed you. You're staying here.",
 "Please, {n}. See? I even said please.",
-"Have my good pillow, {n}. Just hold on."
+"Have my good pillow, {n}. Just hold on.",
+"Who's going to spoil me if you don't get up, {n}?",
+"Don't you dare leave me, {n}! I won't have it!",
+"I'll fetch you water, {n}. Me. I'll go myself.",
+"I'm not letting go of you, {n}. Complain all you want.",
+"You're going home on the softest blanket we have, {n}.",
+"{n}, I'll never call you my servant again. Just live.",
+"Lie still, {n}. I'll wait on you, for once."
 ]
 },
 "after/I got hurt": {
 "woman": [
 "Nobody caught me! What are you all for?",
 "I was on the ground! Me! On the ground!",
-"Help me sit. Gently! Gentler than that!"
+"Help me sit. Gently! Gentler than that!",
+"It hurts, it hurts! Why isn't anybody making a fuss?",
+"I want to be carried. This time I really mean it.",
+"Did you see me fall? Was it at least graceful?",
+"You came to help me up? I... I didn't even call.",
+"Wipe the mud off me. I can't bear it.",
+"I don't want to get knocked down ever again!",
+"I'm wounded! I want my own bed, and I want it here!"
 ]
 },
 "after/It was very close | Nearly fell": {
 "woman": [
 "Everybody stand closer to me. Closer. Please.",
 "I nearly died without ever getting my crown.",
-"I'm not crying. Look over there, all of you."
+"I'm not crying. Look over there, all of you.",
+"One more hit and I'd have fallen! Where were you all?",
+"Is my voice shaking? It isn't. Don't answer.",
+"I want to go home. That was much too close.",
+"My knees won't listen to me. How dare they?",
+"Somebody hug me. That's an order. A quick one.",
+"They almost got me, and I hadn't even said goodbye!",
+"Feel how fast my heart's going! I don't like it!"
 ]
 },
 "after/Barely standing | On their last strength": {
@@ -1018,14 +1088,28 @@
 "woman": [
 "Their leader wouldn't bow to me. Well, now look.",
 "I beat their leader myself. Nobody did it for me!",
-"That one gave the orders? Not to me."
+"That one gave the orders? Not to me.",
+"Their leader's beaten! You may carry me home on your shoulders.",
+"I did it? The last blow? You're all... looking at me.",
+"I want their leader's chair. I won it fairly.",
+"Now who gives the orders round here? I do!",
+"Write home, everyone. Say I finished their leader.",
+"Their leader was terribly rude to me. Not any more.",
+"Kneel, everyone. I've just beaten their leader. Only for a moment!"
 ]
 },
 "after/Torv did most of it": {
 "woman": [
 "{n}, you worked so hard for me. It's...nice.",
 "Quite right, {n}. I shouldn't have to do it all.",
-"I'm making you my royal champion, {n}. Say thank you."
+"I'm making you my royal champion, {n}. Say thank you.",
+"{n}, you may lean on me. Just this once.",
+"Somebody give {n} some water. They did nearly everything!",
+"{n} worked harder than anyone. I want them beside me next time.",
+"You're not hurt, are you, {n}? After all that fighting?",
+"Kiss my hand, {n}. You've earned it more than anybody.",
+"That was nearly all you, {n}. I feel a bit useless.",
+"Boast about it, {n}. You did the most. I'll allow it."
 ]
 },
 "after/Torv felled one after another": {
@@ -1060,7 +1144,14 @@
 "woman": [
 "That was perfect! You're supposed to fall over!",
 "They got my very best, and they stayed up!",
-"Such a lovely hit, and no respect for it."
+"Such a lovely hit, and no respect for it.",
+"Did everybody see that hit? Somebody say yes!",
+"I'll never hit anyone that well again. It's not fair!",
+"I want that hit counted twice. It was flawless.",
+"They didn't even say ouch! I hit them beautifully!",
+"What more did they want from me? That was my best!",
+"You liked my hit? Really? Even though they didn't fall?",
+"I'm offended. Anyone with manners would have dropped."
 ]
 },
 "after/Worn down at last | Poison, fire or bleeding did it": {
@@ -1116,14 +1207,28 @@
 "woman": [
 "Wait for me! You can't leave me behind!",
 "Somebody pull me along! I can't run this fast!",
-"Keep them away from me! Run behind me, not ahead!"
+"Keep them away from me! Run behind me, not ahead!",
+"Carry me! I'll be light, I promise!",
+"I don't run! Oh, they're coming! I'm running!",
+"Tell them to stop chasing me! Somebody tell them!",
+"My shoe's coming off! Don't you dare slow down!",
+"Out of my way! No, wait, come with me!",
+"This is so undignified! Faster, all of you!",
+"You came back for me? Don't just look at me, run!"
 ]
 },
 "home/A good quest": {
 "woman": [
 "Where are my trumpets? We won!",
 "All my servants came home whole. Good. I mean it.",
-"Line up. I'm pleased with every one of you."
+"Line up. I'm pleased with every one of you.",
+"We won, and I'm hardly even dusty. Well done, all.",
+"You may cheer for me now. I'll wait.",
+"Why is nobody throwing petals? We beat them!",
+"No bad wounds, and we won. That's how I like it.",
+"Somebody run ahead and announce us! We've won!",
+"I was worried about you all. There, I said it. Once.",
+"We won! Now rub my feet, they've earned it."
 ]
 },
 "home/We won, but it cost us": {
@@ -1137,7 +1242,14 @@
 "woman": [
 "Losing is for other people! Not for me!",
 "We lost. Nobody look at my face.",
-"I'd practised my winning wave. Now what?"
+"I'd practised my winning wave. Now what?",
+"We lost? But I was there! How could we lose?",
+"Send the client a note. Say I'm not receiving visitors.",
+"It's horrible, losing. Somebody be nice to me.",
+"Don't you dare be kind about it. I'll cry.",
+"I told them to surrender! They didn't even listen!",
+"I'm going to bed, and I'm sulking until we win.",
+"Nobody is to mention this job at supper. Nobody!"
 ]
 },
 "home/We turned back in time": {
@@ -1186,35 +1298,70 @@
 "woman": [
 "Did I ask you to do all the fighting, {n}?",
 "You fought almost all of them, {n}... Was that for me?",
-"{n} did the most fighting. They get my good cushion."
+"{n} did the most fighting. They get my good cushion.",
+"You left me hardly anyone to beat, {n}. How rude!",
+"{n}, you may sleep late tomorrow. You fought for all of us.",
+"Are you tired, {n}? You fought so many. I'm only asking.",
+"I want {n} on every job. They do all the work!",
+"{n} fought the most, and never once complained. How strange.",
+"I should have helped you more, {n}. Don't make me repeat it.",
+"You may go through the door first, {n}. You fought the most."
 ]
 },
 "home/Torv took the blows for us": {
 "woman": [
 "{n} stood in front of me. Nobody even ordered it.",
 "Don't you shield me again without asking, {n}!",
-"You shielded us, {n}. I've always wanted a guard."
+"You shielded us, {n}. I've always wanted a guard.",
+"Somebody see to {n} first! Yes, before me!",
+"You got hit instead of me, {n}? I... I don't know what to say.",
+"{n}, you may ask me for one favour. You shielded us.",
+"Silly {n}! Those blows weren't even meant for you!",
+"I want the softest bed given to {n}. They protected us.",
+"Nobody's ever been hit for me before, {n}. Why did you?",
+"I'll plump your pillows myself, {n}. You took our blows."
 ]
 },
 "home/What a moment Torv had": {
 "woman": [
 "{n}, that was fit for my court! Take a bow!",
 "Applaud {n}, all of you! I've never seen fighting like it!",
-"I forgot to look bored, {n}. You were astonishing."
+"I forgot to look bored, {n}. You were astonishing.",
+"{n}, you may teach me that. I'll even listen.",
+"Why wasn't I the one who did that? It's not fair, {n}!",
+"I want a painting of what {n} did. A huge one.",
+"I clapped for you, {n}. Me! My hands still sting.",
+"How did you do that, {n}? Tell me all of it!",
+"I nearly hugged you, {n}, after what you did. Nearly!",
+"{n} was marvellous out there. I'm a tiny bit jealous."
 ]
 },
 "home/I'm hurt": {
 "woman": [
 "Bring the healer to me. I'm not walking there.",
 "Healer! Your most important patient is here!",
-"I was brave until the gate. Now I want the healer."
+"I was brave until the gate. Now I want the healer.",
+"Carry me to the healer. Slowly. No bumps.",
+"It really hurts. I'm not making it up this time.",
+"Tell the healer to warm their hands first.",
+"I want the healer, and I want you to come too.",
+"Will it leave a scar? Ask the healer. I daren't.",
+"You'd sit with me at the healer's? I... yes. Please.",
+"I'm wounded! Everybody else can wait their turn!"
 ]
 },
 "home/Torv is hurt": {
 "woman": [
 "Healer! {n} is hurt, and I won't be kept waiting!",
 "Put {n} in my bed. It's the softest.",
-"I forbid you to faint, {n}. Not until you're stitched."
+"I forbid you to faint, {n}. Not until you're stitched.",
+"{n} can go before me. I don't mind. Just hurry!",
+"You may have my blanket, {n}. Bleed on it if you must.",
+"Healer, be gentle with {n}. Gentler than you are with me.",
+"I want {n} healed by morning. Please. Can you do that?",
+"I'm staying with {n} until the healer's done. Don't argue.",
+"Somebody take {n}'s bags! No, give them here. Fetch the healer!",
+"I've never nursed anybody, {n}. Show me where the bandage goes."
 ]
 },
 "home/I nearly died": {
@@ -1235,7 +1382,14 @@
 "woman": [
 "Every coin! Somebody finally knows how to treat me.",
 "The whole pay! Now I can have a proper chair.",
-"Full pay is the least I expect. But... well done, everyone."
+"Full pay is the least I expect. But... well done, everyone.",
+"Full pay! You may spend my share on me.",
+"Did they bow when they paid? They paid all of it.",
+"I want to count it. Pour it out on a cushion.",
+"The whole pay! I want silk sheets. Two pairs.",
+"That client may hire me again. They paid properly.",
+"I had a tantrum ready, and they paid every bit!",
+"Count it again. Nobody ever gives me everything I ask for."
 ]
 },
 "home/Part of the pay": {
@@ -2230,6 +2384,51 @@
 "You rented out a princess? I hope I was expensive!",
 "They paid for me, and still expected me to work!",
 "Was it too quiet here without my orders? Say yes."
+]
+},
+"skill/own-page | On their own page, whatever they are good at": {
+"woman": [
+"You're late. I've been waiting to be visited.",
+"I want a chair taller than yours.",
+"Don't be nice to me so suddenly. I'll go red.",
+"Will you carry me to supper later?",
+"Why does the cook get more thanks than me?",
+"Guess what I want. No, guess properly!",
+"Pay me a compliment. Not about my hair, something harder."
+]
+},
+"skill/put-to-work | The leader gives them a job, whichever it is": {
+"woman": [
+"Me? Haven't we got servants for this?",
+"Say please. Then I'll think about it.",
+"Fine! But you may not watch me.",
+"But I was going to nap! It isn't fair!",
+"You think I'd be good at it? Oh... all right.",
+"A princess does not hurry. I'll start when I'm ready.",
+"Who's going to fan me while I work?"
+]
+},
+"skill/sent-on-a-quest | Put in the squad, whatever they are good at": {
+"woman": [
+"Finally! You should have picked me first.",
+"Will there be an inn? With proper sheets?",
+"You may wave from the gate until I'm gone.",
+"Will you miss me? Don't answer! Forget I asked!",
+"Must I go? My feet hurt already!",
+"I want to walk in front, where everyone sees me.",
+"If I'm not back by supper, come and fetch me."
+]
+},
+"skill/everyday-remark | Now and then, in the fort": {
+"woman": [
+"I rang my little bell twice. Nobody came!",
+"Somebody tucked a blanket round me. I... I never ordered that.",
+"I want breakfast in bed. Tomorrow, and every day after.",
+"Where's my throne? I asked for it weeks ago.",
+"They call me Your Highness, then they giggle. Why?",
+"I'm bored! Somebody amuse me!",
+"When I was little, I made the geese bow to me.",
+"You may all ask how I slept. Badly!"
 ]
 }
 },

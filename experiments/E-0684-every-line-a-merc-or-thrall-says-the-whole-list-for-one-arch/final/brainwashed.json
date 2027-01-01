@@ -305,12 +305,26 @@
 "man": [
 "Bandages. Who has...the bandages?",
 "My jaw is tight. I...didn't do that.",
-"The spell won't duck. Shout duck...for me."
+"The spell won't duck. Shout duck...for me.",
+"If I am hurt, I may not...notice. Look.",
+"I do not want...anyone hurt. I want that.",
+"Rough? How...rough?",
+"The humming went flat. It...knows something.",
+"Should I feel...brave now?",
+"If I freeze there...push me.",
+"This smile is...the wrong face for today."
 ],
 "woman": [
 "Someone may bleed. I am...calm.",
 "My hands are cold. Why...are they?",
-"The spell says walk on. I...gulped."
+"The spell says walk on. I...gulped.",
+"Careful, everyone. I...mean it.",
+"I have a bad feeling. A real...one.",
+"Who gets hurt...if I just stand there?",
+"If somebody falls, I turn back. Orders...or not.",
+"I keep holding my breath. Since...the gate.",
+"It may hurt. I will...feel it later.",
+"Everybody, eyes...open. Me too."
 ]
 },
 "out/Somebody will likely get hurt": {
@@ -329,12 +343,26 @@
 "man": [
 "Nobody is joking. I miss...the joking.",
 "Let me go first. Please.",
-"My smile...slipped. Give me a moment."
+"My smile...slipped. Give me a moment.",
+"Who will it be? I cannot...ask.",
+"I cannot feel calm. The calm...is broken.",
+"Why do we...keep walking?",
+"I want to say something kind. I...have no words.",
+"Whoever it is, I will...sit with you.",
+"My eyes are wet. Is that...allowed?",
+"Somebody, talk. About...anything."
 ],
 "woman": [
 "We all know. We are...still walking.",
 "I looked at every face. Just...in case.",
-"Don't be hurt. That is...an order?"
+"Don't be hurt. That is...an order?",
+"Somebody will be hurt. My head...hums anyway.",
+"I am angry about it. At...nobody.",
+"Could we...turn back? I am asking.",
+"The fog says do not worry. I...worry.",
+"If it is me...wake me gently.",
+"Somebody will be hurt. I cannot...smile it away.",
+"It should not be...any of us."
 ]
 },
 "out/A hard quest | One of the hard ones on the board": {
@@ -365,24 +393,52 @@
 "man": [
 "Watch me. I never...say that.",
 "This smile is...mine. I checked.",
-"Let me at them. Was that...rude?"
+"Let me at them. Was that...rude?",
+"The humming is slow today. I am...quick.",
+"I look forward to this. So that is...how it feels.",
+"Let me lead...a little way.",
+"Ask me how. I have...an answer!",
+"My hands know this job. They...are eager.",
+"Good. This one...I would have chosen.",
+"For once I am...not just nodding."
 ],
 "woman": [
 "This one is...mine. Mine. Odd word.",
 "Something woke up. It wants...to go.",
-"The spell can rest. I know...this one."
+"The spell can rest. I know...this one.",
+"I am walking faster. Nobody...ordered it.",
+"I have a plan. It...came from me.",
+"Follow me. Oh. I gave...an order.",
+"Was I always...good at this?",
+"My head is clear. This job...clears it.",
+"I want them to see me...do this one.",
+"I know what to do there. The humming...asks me."
 ]
 },
 "out/It worries me | They're bad against this": {
 "man": [
 "Could somebody else...go first?",
 "I am smiling. Don't...believe it.",
-"I obey. My legs...are thinking about it."
+"I obey. My legs...are thinking about it.",
+"What I do...will not work on them.",
+"The voice in my head says fine. I...disagree.",
+"I have doubts. They are new...and large.",
+"I will try. It may...not help.",
+"Who is better at this? Stand...near me.",
+"The humming got louder. It is...covering something.",
+"This job...does not fit me."
 ],
 "woman": [
 "This will not...work well. I obey.",
 "I am the wrong one. Still...walking.",
-"My stomach says no. It never...speaks."
+"My stomach says no. It never...speaks.",
+"I said yes. I should have...thought.",
+"Bad job for me. I...noticed that myself.",
+"They will not even...feel me.",
+"I want to turn round. My feet...will not listen.",
+"I worry. It goes round...and round.",
+"Watch over me...on this one.",
+"I have no trick...for these ones."
 ]
 },
 "out/The client wants my skill | An odd job, just right for them": {
@@ -437,12 +493,26 @@
 "man": [
 "I want my workbench. I...want it now.",
 "When they run at us...what do I do?",
-"The spell never learned fighting either. We're...stuck."
+"The spell never learned fighting either. We're...stuck.",
+"Can I...carry things instead?",
+"Nobody put fighting...in my head.",
+"My knees...want to go home.",
+"If I shout charge...do not believe me.",
+"I only know...my trade. Is that enough?",
+"Fighters look...so awake. I envy them.",
+"I will hide. Is hiding...a job?"
 ],
 "woman": [
 "Which end of a fight...do I hold?",
 "Keep me behind you. I...ask that.",
-"My hands make things. Today they...shake."
+"My hands make things. Today they...shake.",
+"I can work. I cannot...fight.",
+"Do I duck first...or scream first?",
+"Somebody order me to run. In...good time.",
+"The fog says fight. It does not say...how.",
+"I have never fought. Will they...wait for me?",
+"I learned one trade. It has...no enemies in it.",
+"If I faint in the fight...prop me up."
 ]
 },
 "out/A job for my own people": {
@@ -1645,24 +1715,52 @@
 "man": [
 "We won. Should I...cheer? Hey.",
 "Is there...another one? I can go.",
-"I want...soup. That's my own want."
+"I want...soup. That's my own want.",
+"Wait. Am I...allowed to rest now?",
+"We won. The humming...missed it.",
+"Which way...is next?",
+"Good. Nobody...is shouting now.",
+"We won. I only woke up...for the end.",
+"Won. I feel...tall.",
+"Somebody say well done. I want...to hear it."
 ],
 "woman": [
 "It is over. I am...happy.",
 "Do we...stand here now?",
-"My hands are...still fighting. Stop, hands."
+"My hands are...still fighting. Stop, hands.",
+"We won. What was...the middle like?",
+"I fought back. That was...me, I think.",
+"Breathe in. Breathe...out. We won.",
+"They are beaten. My head...is humming again.",
+"Well done, all. I...thought of saying that.",
+"I need a moment. A whole...one.",
+"Won. Now I am...so sleepy."
 ]
 },
 "after/Nobody was hurt": {
 "man": [
 "Nobody fell. I'll...remember today.",
 "Not one scratch. Are we...lucky?",
-"Look at us. All...standing."
+"Look at us. All...standing.",
+"I felt for holes. None. Good...arms.",
+"Nobody hurt. I feel...like skipping.",
+"Nobody bled. My shoulders...came down.",
+"Everyone is fine. Say it...again.",
+"All well. Even the humming...sounds pleased.",
+"I was worried for you. For...nothing. Good.",
+"No wounds. Can every fight...be this?"
 ],
 "woman": [
 "All of you are...whole. I like that.",
 "No blood. What do I...do now?",
-"Everyone is well. This gladness is...mine."
+"Everyone is well. This gladness is...mine.",
+"We kept each other safe. I...helped.",
+"No one is hurt. My head feels...wide open.",
+"Stay like this. All...unhurt.",
+"No bandages today. They can...stay rolled up.",
+"Even my elbows are fine. Hello...elbows.",
+"We all came through clean. Let me...count that twice.",
+"Not one bruise. Can I keep...this feeling?"
 ]
 },
 "after/Over quickly": {
@@ -1693,36 +1791,78 @@
 "man": [
 "Who did this, {n}? I feel...hot. Angry?",
 "{n}. Blink if you...hear me.",
-"Not you, {n}. No. I say...no."
+"Not you, {n}. No. I say...no.",
+"I am scared, {n}. Properly...scared.",
+"You may complain, {n}. Loud...ly.",
+"Do not drift off, {n}. I know...that place.",
+"{n}, listen to me. Only...me.",
+"My head went silent when you fell, {n}.",
+"Stay, {n}. I am only...getting to know you.",
+"{n}, talk to me. Any...words."
 ],
 "woman": [
 "Don't smile, {n}. You don't...have to.",
 "{n}, you are breathing. I am...counting.",
-"I'm staying, {n}. The spell said...walk on."
+"I'm staying, {n}. The spell said...walk on.",
+"{n}, do not go empty. I need...you here.",
+"I ran to you, {n}. I did not...think.",
+"Hush, {n}. No...talking. Just breathe.",
+"You are shivering, {n}. Take...my warmth.",
+"{n}, wake up. I know it is...hard.",
+"My eyes are dripping on you, {n}. Sorry.",
+"You are coming home, {n}. I...decided it."
 ]
 },
 "after/I got hurt": {
 "man": [
 "I saw...the sky. Then boots.",
 "Is this blood...all mine?",
-"I went down. The spell said...up. Up."
+"I went down. The spell said...up. Up.",
+"I am up. Who...got me up?",
+"The pain came late. It...is here now.",
+"Down there, I remembered...a kitchen. Why?",
+"Am I standing? Check...for me.",
+"Ow. That was...a real ow.",
+"Stay near. I fell once. I am...wobbling.",
+"I did not like the ground. I...got up."
 ],
 "woman": [
 "The ground was...quiet. I liked it.",
 "I shouted. Was that...my voice?",
-"I fell. The spell...fell off, for a moment."
+"I fell. The spell...fell off, for a moment.",
+"I got up again. Nobody...ordered that.",
+"It hurts. So I am...awake.",
+"Down I went. I was...so angry.",
+"Give me your arm. I am...not steady.",
+"I thought of home, down there. My...bed.",
+"They hurt me. I do not...forgive it.",
+"I am bleeding. I should...mention that."
 ]
 },
 "after/It was very close | Nearly fell": {
 "man": [
 "One more step back and...no. No.",
 "Still...here. Me.",
-"They always say I'm...solid. I wasn't."
+"They always say I'm...solid. I wasn't.",
+"Hold me up. Just...a moment.",
+"I almost fell. Did anyone...see?",
+"The humming sang me to sleep. I...said no.",
+"Too close. I forgot...to breathe.",
+"That was too near. Walk in front of me...a while.",
+"They had me beaten. Then my arm...disagreed.",
+"Talk to me, somebody. I was...almost gone."
 ],
 "woman": [
 "Almost. I did not...want to fall.",
 "Somebody inside said...move. So I moved.",
-"I nearly fell. The humming went...so faint."
+"I nearly fell. The humming went...so faint.",
+"So near. Everything looked...so bright.",
+"Nearly. Stand with me...next time.",
+"I almost went down. Some...body hug me.",
+"My teeth are chattering. It was...that close.",
+"You almost lost me. I only just...turned up.",
+"I swayed. The humming swayed. We...held on.",
+"One more blow and I...go out. Like a candle."
 ]
 },
 "after/Barely standing | On their last strength": {
@@ -1741,24 +1881,52 @@
 "man": [
 "They sounded like...my old master. Not now.",
 "Me? You're all...looking at me.",
-"I didn't wait for...the word. I just hit."
+"I didn't wait for...the word. I just hit.",
+"I ended it. With...my own hand.",
+"I beat their leader. Am I...brave?",
+"Their leader is down. No more...orders for them.",
+"I struck last. It was...my idea.",
+"My hand did it. I...agreed with it.",
+"Remember it was me. I might...not.",
+"I finished their leader. My hand...wants holding."
 ],
 "woman": [
 "The job is...done. I am happy to serve.",
 "I looked them in the eye. I'm...not supposed to.",
-"Their leader is down. The humming...went away."
+"Their leader is down. The humming...went away.",
+"Their leader is beaten. Who do they...follow now?",
+"I chose the moment. I never...choose.",
+"Somebody say it was me. Out...loud.",
+"I brought them down. My knees...noticed after.",
+"It was their leader or us. I...picked us.",
+"I was so awake for that. So...awake.",
+"The last blow. My arm...feels new."
 ]
 },
 "after/Torv did most of it": {
 "man": [
 "Teach me that, {n}. I learn...quickly.",
 "{n} worked. I...held my place.",
-"{n}, sit. That is...my first order."
+"{n}, sit. That is...my first order.",
+"I kept looking at {n}. I forgot...to fight.",
+"Are you well, {n}? That was...a lot.",
+"Good work, {n}. Nobody...made me say so.",
+"{n} was everywhere. I was...here.",
+"{n} did my share too. I am...a bit ashamed.",
+"Without {n}, I would still be...waiting for a signal.",
+"You hum when you fight, {n}. Or was that...me?"
 ],
 "woman": [
 "Leave some for me, {n}. I am...here to serve.",
 "Nobody had to...tell {n} anything.",
-"{n} did nearly all of it. I'm...jealous? Me?"
+"{n} did nearly all of it. I'm...jealous? Me?",
+"{n}, you were fast. My eyes...got tired.",
+"Is it fun, {n}? You looked...so alive.",
+"{n} fought hardest. It made me...braver.",
+"Stay beside me next time, {n}. I...like it there.",
+"I want to be as sure...as you, {n}.",
+"I owe you a rest, {n}. A long...one.",
+"Did you hear me cheer, {n}? It was...small."
 ]
 },
 "after/Torv felled one after another": {
@@ -1813,12 +1981,26 @@
 "man": [
 "Strong, that one. I was...impressed.",
 "Fall, I thought. They...didn't hear.",
-"Did I...miss? No. I didn't miss."
+"Did I...miss? No. I didn't miss.",
+"That was perfect. Why were they...still up?",
+"My best hit. I felt it...in my teeth.",
+"I hit so well. It was not...enough. Hm.",
+"A perfect hit. Did somebody...see it?",
+"I wanted them to fall. I...really wanted.",
+"They stayed up. I felt...insulted. How new.",
+"I cannot hit better. I...did try."
 ],
 "woman": [
 "You were meant to...fall. I waited.",
 "Perfect hit. They did not...follow the order.",
-"It was my best. They...needed more."
+"It was my best. They...needed more.",
+"So clean a hit. My head...went clear.",
+"They would not go down. Stub...born.",
+"Was somebody ordering them...to stand?",
+"That hit was beautiful. I can...say that.",
+"I hit them, and said sorry. Still...standing.",
+"My finest hit. I want...another like it.",
+"I hit perfectly, then waited. They were...slow to notice."
 ]
 },
 "after/Worn down at last | Poison, fire or bleeding did it": {
@@ -1909,24 +2091,52 @@
 "man": [
 "Leave it! Just...run!",
 "I don't want to...die here.",
-"You first. I'll...block them."
+"You first. I'll...block them.",
+"Go. Go! I am...going!",
+"Run! That is...my order!",
+"Legs, faster. Fast...er!",
+"Is everyone...running? Everyone?",
+"My head says stand. No! Run!",
+"Away! Any...where!",
+"Do not fight them! Just...come!"
 ],
 "woman": [
 "Run. Yes. My legs...agree.",
 "Don't leave me...standing here!",
-"They're shouting stop. I am...not stopping."
+"They're shouting stop. I am...not stopping.",
+"We cannot win! Move...move!",
+"I want to live! Run!",
+"Somebody shout left...or right!",
+"Faster! They are...close!",
+"Do not wait for orders! Go!",
+"Wake up, feet! Run!",
+"Home! I want...home! Run!"
 ]
 },
 "home/A good quest": {
 "man": [
 "We won. Every...body is walking.",
 "I obeyed. It went...well.",
-"Is this...pride? It is warm."
+"Is this...pride? It is warm.",
+"We did well. I...did well.",
+"May we...do that again?",
+"The humming sounds...almost like a song.",
+"All of us. Home. I like...all of us.",
+"I would have done that...without orders.",
+"I will keep this day. I...lose many.",
+"I feel so light. Hold on...to me."
 ],
 "woman": [
 "I want to tell...somebody. Anybody.",
 "I serve. Today it was...nearly fun.",
-"Nobody is limping. I...checked twice."
+"Nobody is limping. I...checked twice.",
+"That went well. My smile...fits.",
+"We won. I felt it...before my head did.",
+"I laughed on the way home. You all...heard?",
+"I want to dance. Badly. With...somebody.",
+"Good. So...good.",
+"Ask me how it went. I have...a real answer.",
+"We should...celebrate. I have never suggested that."
 ]
 },
 "home/We won, but it cost us": {
@@ -1945,12 +2155,26 @@
 "man": [
 "We lost. I am still...smiling. Sorry.",
 "I obeyed. It was not...enough.",
-"We lost. The spell says...fine. It isn't."
+"We lost. The spell says...fine. It isn't.",
+"We lost. I am sad. All...by myself.",
+"Send us again. I want...to fix it.",
+"My head hums as if...we won.",
+"Are you...disappointed? I am.",
+"I did as I was told. Why...did we lose?",
+"We lost. Somebody sigh with me. One...two.",
+"The client will be sad. I...thought of that."
 ],
 "woman": [
 "Supper will be...very quiet.",
 "Tell me what I...did wrong.",
-"I obey. Only...do not send me away."
+"I obey. Only...do not send me away.",
+"We lost. I want...to shout.",
+"It is not fine. I said...not fine.",
+"Somebody ought to cry. I...will try.",
+"I came back. The job...did not get done.",
+"Losing got through to me. Most things...do not.",
+"I am ashamed. Is this...what that is?",
+"Sit with me. We...lost."
 ]
 },
 "home/We turned back in time": {
@@ -2029,60 +2253,130 @@
 "man": [
 "I await orders. {n} just...goes.",
 "So many. {n} took...nearly all.",
-"{n}, your arms must...ache."
+"{n}, your arms must...ache.",
+"I waited for my turn. {n}...had it.",
+"Rest now, {n}. I...insist. Me.",
+"{n} never looks...sleepy in a fight.",
+"I was half dreaming. {n} fought...for both.",
+"Thank you, {n}. From me. Not...from the humming.",
+"Most of that was {n}. Write...it down.",
+"After all that, {n}, do your ears...hum too?"
 ],
 "woman": [
 "{n} can have...my supper. The good half.",
 "I serve. {n} served...more.",
-"Did you count them, {n}? I...lost count."
+"Did you count them, {n}? I...lost count.",
+"How do you decide...so fast, {n}?",
+"I followed {n} all day. No one...told me to.",
+"Wake me sooner next time, {n}. I can...help.",
+"All that fighting, {n}. Were you ever...scared?",
+"Nobody steers {n} in a fight. I...looked for strings.",
+"Let {n} sleep late. I can...guard the door.",
+"Nearly every fight was {n}. I know...their footsteps now."
 ]
 },
 "home/Torv took the blows for us": {
 "man": [
 "{n} stood in front. That is...my place.",
 "Nobody ordered {n} to. I...checked.",
-"{n} was hit. I was...not. Strange."
+"{n} was hit. I was...not. Strange.",
+"You were hurt for us, {n}. I...felt it.",
+"{n} took them all. My smile...went away.",
+"I will carry your things, {n}. For...a week.",
+"I reached for {n}. My arms...were late.",
+"{n} chose that. I want to...choose like that.",
+"You are not...a wall, {n}.",
+"I owe {n}. Nobody put that...in my head."
 ],
 "woman": [
 "I heard every blow. {n} never...moved.",
 "Let me look, {n}. Do not...say fine.",
-"I shouted move, {n}. You...did not listen."
+"I shouted move, {n}. You...did not listen.",
+"{n} stood there for us. I...cried. A little.",
+"I was cross with you, {n}. I was...scared.",
+"Each blow woke me...a bit more, {n}.",
+"{n} gets the soft chair. I...decided.",
+"Thank you, {n}. It is too small...a word.",
+"Even the humming went...still for {n}.",
+"{n} got hit for me. Am I...worth that?"
 ]
 },
 "home/What a moment Torv had": {
 "man": [
 "I saw {n}. I forgot...my orders.",
 "Everyone saw that? What {n}...did?",
-"{n} amazed me. The spell...let go a moment."
+"{n} amazed me. The spell...let go a moment.",
+"I said wow, {n}. Nobody...made me.",
+"I keep seeing it, {n}. Over...and over.",
+"My heart jumped, {n}. It is still...up there.",
+"{n} did that. With no orders...at all.",
+"I forget so much. Not...that, {n}.",
+"I thought I was dreaming, {n}. Was...I?",
+"Were you surprised...too, {n}?"
 ],
 "woman": [
 "{n}! Oh. That was...my loud voice.",
 "I will dream of it. {n}...doing that.",
-"I serve beside {n}. I will...boast of it."
+"I serve beside {n}. I will...boast of it.",
+"The humming had...no word for it, {n}.",
+"Goosebumps, {n}. You gave me...goosebumps.",
+"People will ask about {n}. I will...talk and talk.",
+"Bow, {n}. You...should bow.",
+"For once I was all there, {n}. Watch...ing.",
+"What {n} did...I hummed it all the way home.",
+"My fog has a hole in it, {n}. You...made it."
 ]
 },
 "home/I'm hurt": {
 "man": [
 "I am...leaking. Is there a healer?",
 "I serve. But...slowly today.",
-"It hurts. I would like it...to stop."
+"It hurts. I would like it...to stop.",
+"I need a healer. I...need. Odd word.",
+"Somebody is wounded. Oh. It is...me.",
+"Do not let me say...I am fine.",
+"I got hurt. I am...cross about it.",
+"Healer. Soon. The floor...is moving.",
+"Will it hurt...the healing?",
+"I bled all the way home. Nobody...told me not to."
 ],
 "woman": [
 "I said I was fine. That was...a lie.",
 "Healer. I am asking...for myself.",
-"I obey. Tell me...stay awake."
+"I obey. Tell me...stay awake.",
+"The humming cannot cover it. It...hurts.",
+"Where is the healer? I came...all this way.",
+"Wounded. May I...make a fuss?",
+"I do not want to be brave. Fetch...the healer.",
+"I feel every step. Every...one.",
+"Healer, be gentle. I...feel things now.",
+"I am hurt. If I nod off...wake me."
 ]
 },
 "home/Torv is hurt": {
 "man": [
 "{n} is hurt. My smile...went away.",
 "{n} got hurt. Why not...me?",
-"I will wait by {n}. All...night."
+"I will wait by {n}. All...night.",
+"{n} is hurt. Who...is quickest? Run.",
+"Healer! That was me...shouting. For {n}.",
+"Look at {n} first. Not...me.",
+"{n} is in pain. I can...see that now.",
+"Mend {n}. I want them...laughing again.",
+"{n} came home like that. I...could not.",
+"How do I help {n}? Some...body order me."
 ],
 "woman": [
 "Make room. {n} needs...a bed.",
 "{n} says it is nothing. I say that...too.",
-"I obey the healer. So will...you, {n}."
+"I obey the healer. So will...you, {n}.",
+"{n} is wounded. My calm...is all gone.",
+"Nobody rests until {n}...is seen to.",
+"Hold on to me, {n}. We are...nearly there.",
+"Poor {n}. I keep...wanting to cry.",
+"Do not be brave, {n}. Say...ow.",
+"{n} hurts. I wish I could...take half.",
+"Be careful with {n}. I am...fond of them."
 ]
 },
 "home/I nearly died": {
@@ -2113,12 +2407,26 @@
 "man": [
 "It is heavy. I like...this heavy.",
 "Is some of it...mine? Really?",
-"I counted the coins. None...missing."
+"I counted the coins. None...missing.",
+"All of it. They kept...their word.",
+"I will spend my share. On...a silly thing.",
+"I never...wanted money. I might start.",
+"They paid it all. Even...the last coin.",
+"So we are worth...that much. Good.",
+"All that money. Can it buy...a kite?",
+"The fog lifts...for gold. Interesting."
 ],
 "woman": [
 "They tried to pay me...in compliments. Before. This is better.",
 "I obey. Shall I...carry it in?",
-"Listen. It...jingles."
+"Listen. It...jingles.",
+"The whole pay. I...stared at it.",
+"I nearly said never mind. They...paid anyway.",
+"We are paid. I want sweets. A whole...bag.",
+"Let me choose something. With...my share.",
+"I will save a little. For...later me.",
+"Is this what...rich feels like?",
+"They owed us. They paid. That is...tidy."
 ]
 },
 "home/Part of the pay": {
@@ -3827,6 +4135,88 @@
 "Away from here, the humming is...louder.",
 "I earned gold. Buy...something that sings.",
 "I go where I am lent. I...look back."
+]
+},
+"skill/own-page | On their own page, whatever they are good at": {
+"man": [
+"Hello. I said that...by myself.",
+"The humming in my head likes you. So...do I.",
+"You came. My smile...was already on.",
+"Ask me something. I might...have an opinion.",
+"I nearly...frowned today. It felt good.",
+"Was I funny...before the magic?",
+"No orders? How...roomy."
+],
+"woman": [
+"Good day. Or is it...evening?",
+"People ask me things twice. To...be sure.",
+"The magic greeted you. Now I do. Hello.",
+"I have...a favourite person here. It is secret.",
+"I am bored. Is that...allowed?",
+"Say my name...again. It wakes me a little.",
+"Your voice...gets through the fog."
+]
+},
+"skill/put-to-work | The leader gives them a job, whichever it is": {
+"man": [
+"I will do it. Gladly. That word...is new.",
+"May I grumble...a little? To try it.",
+"At once. Or...after a breath?",
+"Work. Good. My head...hums along.",
+"If I drift off...clap your hands.",
+"I had a thought. It can wait. Job...first.",
+"A job. The humming...perks up. Me too."
+],
+"woman": [
+"It shall...be done.",
+"I waited for a no. It...did not come.",
+"Can I do it...my way? I may have one.",
+"Understood. I am...a bit nervous. How odd.",
+"Yes. And yes. One was...really me.",
+"I nearly asked why. So...why?",
+"Starting now. Remind me...to eat."
+]
+},
+"skill/sent-on-a-quest | Put in the squad, whatever they are good at": {
+"man": [
+"I will go. My heart...is going faster.",
+"Outside. The magic feels...thinner out there.",
+"You chose me. I felt...that.",
+"Will there be...a view?",
+"I march well. I cannot...help it.",
+"I am afraid. The magic...is not.",
+"Keep me away...from strangers with orders."
+],
+"woman": [
+"I will follow. Who...goes first?",
+"Yes. My mouth was...faster than me.",
+"If I smile at the enemy...ignore it.",
+"If my eyes go empty out there...shake me.",
+"Is it far? Perhaps I...have been there.",
+"Ready. No. Now...ready.",
+"I will bring you...a pebble. My own idea."
+]
+},
+"skill/everyday-remark | Now and then, in the fort": {
+"man": [
+"The humming missed a note. I...looked around.",
+"I sneezed. For a moment...nobody was in charge.",
+"I think I...dislike turnips.",
+"Somebody said jump. They were...only joking.",
+"Was I...a loud man, before?",
+"I forgot to nod. The roof...stayed up.",
+"Today I will choose...my own chair.",
+"If the magic goes...who will I be?"
+],
+"woman": [
+"They said rest. Hours ago. Am I...done?",
+"I got cross today. Properly...cross.",
+"There was a green door. Where...was that?",
+"Somebody tickled me. The magic...let go.",
+"I miss somebody. I do not...know who.",
+"They bet I cannot say no. N...no.",
+"Cold water on my face. Then...I was awake.",
+"I dreamed...I was rude. It was lovely."
 ]
 }
 },

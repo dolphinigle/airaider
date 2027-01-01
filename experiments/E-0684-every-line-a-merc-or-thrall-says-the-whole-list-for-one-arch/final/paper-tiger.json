@@ -305,12 +305,26 @@
 "man": [
 "If they swing at us, I'm swinging back! Probably!",
 "Hit my friends and I'll... just don't hit my friends!",
-"Let it get rough! My knees always do this."
+"Let it get rough! My knees always do this.",
+"Nobody gets hurt without asking me!",
+"Did anybody pack bandages? I'm only asking!",
+"I'll put on my worst face. It might save us trouble.",
+"Is it too late to send them a nasty letter?",
+"I keep clearing my throat. It's not nerves!",
+"I'll bloody their noses! Does anyone mind if I go pale?",
+"If I yelp out there, it's a war cry!"
 ],
 "woman": [
 "Rough? I'll show them rough! You start.",
 "I'll flatten the lot! Unless they're quick.",
-"Rough doesn't frighten me! Why, did I look frightened?"
+"Rough doesn't frighten me! Why, did I look frightened?",
+"I'm going to growl the whole way there. It helps.",
+"If I grab your sleeve, say nothing.",
+"They might hurt us? I might hurt them! I might!",
+"Let's make a dreadful noise and hope they leave.",
+"Keep your guard up! And mine, if you've a moment.",
+"I'll be a nightmare out there! Just don't let go of my belt!",
+"Nobody say the word blood to me until we arrive!"
 ]
 },
 "out/Somebody will likely get hurt": {
@@ -329,12 +343,26 @@
 "man": [
 "Practise ducking, all of you! Start now!",
 "I'd scare the wound off if I could.",
-"I'm too worried about you lot to threaten a soul."
+"I'm too worried about you lot to threaten a soul.",
+"I'll fight anyone who gets hurt! No, that's wrong.",
+"Let's turn back! I'll say it was my idea.",
+"I've bluffed all my life. This one won't be bluffed.",
+"Everybody come home whole, or I'll never forgive you!",
+"Hurt one of us and I'll haunt you! I'm not even dead!",
+"I'd swap all my noise for one good shield today.",
+"Nobody be a hero! That's an order from a coward!"
 ],
 "woman": [
 "Someone's getting hurt, and I can't yell it away.",
 "Not my squad! Pick on... no, don't pick anybody!",
-"Don't you dare get hurt! Any of you!"
+"Don't you dare get hurt! Any of you!",
+"It'll be me, won't it? I've annoyed enough folk.",
+"Stop being so quiet, all of you! It scares me.",
+"Hurt one of mine and I'll... I'll cry, probably.",
+"Swear at me, somebody. I need to feel normal.",
+"We all know it. Can't we all go home?",
+"I want to be brave today. Properly, for one of you.",
+"I'd knock you all out and leave you home, if I could!"
 ]
 },
 "out/A hard quest | One of the hard ones on the board": {
@@ -365,24 +393,52 @@
 "man": [
 "Let me at them! No, really, let me!",
 "Out of my way, I know this! Follow me! ...Closely.",
-"Ha! Who's all mouth now? Not me! Not today!"
+"Ha! Who's all mouth now? Not me! Not today!",
+"Finally, a job where I'm as bad as I look!",
+"They picked the wrong day to meet me!",
+"I'm not even sweating! Feel my hands! Dry!",
+"This is my sort of job. I'd better not faint.",
+"Nobody rescue me this time! I've got this!",
+"For once I hope they don't run away.",
+"I'm made for this one! Why's my stomach turning?"
 ],
 "woman": [
 "They'd best run! I can actually do this one!",
 "Mine! This job's mine! ...May I?",
-"Everyone tells me to pipe down. Well, I know this job!"
+"Everyone tells me to pipe down. Well, I know this job!",
+"Of all the jobs, I can back my growl on this one.",
+"Today I'd even fight without an audience!",
+"This one's made for me! No excuses left, then.",
+"They should be scared of me. Properly, this time.",
+"I want everybody watching when I do this one!",
+"Did you hear? I'm the dangerous one today!",
+"I've bragged for less! Let me at this job!"
 ]
 },
 "out/It worries me | They're bad against this": {
 "man": [
 "Don't send me at these ones! I mean it!",
 "Big voice, no use. That's me on this one.",
-"I'll roar at this lot, but you do the hitting."
+"I'll roar at this lot, but you do the hitting.",
+"Who put me on this one? I want their name!",
+"I'll snarl at them, but my heart's not in it.",
+"Can we swap? I'll take anybody's next job!",
+"Everything I've got, this lot just shrugs off.",
+"Of all the enemies to threaten, why these?",
+"This one's got me beaten already, and we've only set off.",
+"I'd turn round, but you'd all see me do it."
 ],
 "woman": [
 "This lot won't even flinch at me. Stay close?",
 "I'll crush them! ...How, if nothing I do works?",
-"Wrong job for me. Growl along, would you?"
+"Wrong job for me. Growl along, would you?",
+"You're all tougher than me on this one. Happy now?",
+"Grr! No. Even I don't believe that one today.",
+"I'll keep them busy being rude. You do the rest.",
+"Put me on any other job and I'll behave for a month!",
+"I feel about as scary as a wet kitten today.",
+"This lot could snore through my best threats!",
+"I want to go home and frighten the pigeons instead!"
 ]
 },
 "out/The client wants my skill | An odd job, just right for them": {
@@ -437,12 +493,26 @@
 "man": [
 "I usually shout until they leave. What comes after that?",
 "My trade never hit me back!",
-"I've always walked off before the punching part."
+"I've always walked off before the punching part.",
+"I make a fist like this. Is the thumb wrong?",
+"Forty-odd years of threats, and not one fighting lesson!",
+"I can't fight! Keep that from the enemy, all of you!",
+"I've a trade! What am I doing out here?",
+"They'll see I'm no fighter. My feet give me away.",
+"I've only ever wrestled a stuck door. It won.",
+"If they see through me, I've no second plan."
 ],
 "woman": [
 "I've threatened hundreds. I've never hit a single one.",
 "Fists up! ...Is that how it goes?",
-"Hold me back! Truly, I never learned how to do this."
+"Hold me back! Truly, I never learned how to do this.",
+"I'll bite somebody! That's all I've got!",
+"Do I hit them, or wait until they hit me?",
+"I should've taken lessons instead of pulling faces.",
+"I know how to look like a fighter. Only look.",
+"Can I surrender early, if it's my first fight?",
+"Show me how you stand. I'll copy you.",
+"Back home I won every fight by slamming the door."
 ]
 },
 "out/A job for my own people": {
@@ -1645,24 +1715,52 @@
 "man": [
 "My heart's still banging. Is yours?",
 "I'm going first next time! Or third. Third's good.",
-"That'll teach you! ...Can we skip the next lot?"
+"That'll teach you! ...Can we skip the next lot?",
+"Stay down! That's it. Lovely. Stay there.",
+"I called them some awful names. I feel bad now.",
+"We beat them! Let's look mean in case there's more.",
+"Give me a minute. My growl's gone hoarse.",
+"I nearly ran. Then I saw none of you were running.",
+"I want to sit somewhere with a wall behind me.",
+"They had me worried! For a moment! A long one!"
 ],
 "woman": [
 "Did my voice wobble at the start? Be honest.",
 "Quick, move on, before somebody wants a rematch.",
-"I had a much worse threat ready, you know."
+"I had a much worse threat ready, you know.",
+"Did I look dangerous? I felt sick the whole time.",
+"Somebody poke one. Make sure they've finished.",
+"I forgot every threat I knew. I just screamed.",
+"Now they know who they're dealing with! Who are they?",
+"I'm keeping this scowl on until we're home.",
+"That's one lot beaten! Let's not go looking for more.",
+"You all looked so calm. Do you practise that?"
 ]
 },
 "after/Nobody was hurt": {
 "man": [
 "You're all in one piece! Don't you dare change that!",
 "Not a mark! And I stood quite near the front!",
-"Everybody all right? Let's stop there for today."
+"Everybody all right? Let's stop there for today.",
+"Not one scratch! Was I that frightening?",
+"No blood anywhere? Good. I go funny at blood.",
+"Look at us! Not a dent! Let's go home like this.",
+"I was braced for it the whole time. Nothing came!",
+"Untouched! Me! I'll have to invent a limp.",
+"Nobody hurt at all? Then stop frightening me with that silence!",
+"I swore I'd bring you through unhurt. I didn't think I could."
 ],
 "woman": [
 "Not one bruise on us! They heard me coming!",
 "I've checked myself twice. Not a scratch!",
-"See? Growl early and nobody gets hurt."
+"See? Growl early and nobody gets hurt.",
+"They couldn't lay a finger on me! Thank goodness!",
+"Anyone hiding a wound gets a thump! Nobody? Oh, lovely.",
+"I screamed for nothing. Nobody even got scratched!",
+"Untouched, the lot of us! Can it always be like this?",
+"I was ready to be hurt. I'm glad I wasn't asked.",
+"Look, no blood! I'd picked out who I'd faint on!",
+"No bandages? None? I could howl, I'm so happy!"
 ]
 },
 "after/Over quickly": {
@@ -1693,36 +1791,78 @@
 "man": [
 "I'm not angry, {n}. This is just me frightened.",
 "Who do I threaten to get you better, {n}? Tell me!",
-"You're not dying, {n}! I forbid it! ...Can I forbid it?"
+"You're not dying, {n}! I forbid it! ...Can I forbid it?",
+"Breathe, {n}! In! Out! Do as you're bid!",
+"You can call me a coward, {n}. Just keep talking.",
+"{n}, I'm here. I'm not running off this time.",
+"It should've been me down there, {n}. I ducked.",
+"Close your eyes and I'll bellow, {n}! You know I will!",
+"I'll never raise my voice at you again, {n}. Wake up!",
+"Don't you leave me alone with my big mouth, {n}!"
 ],
 "woman": [
 "Get up, {n}, or else! ...Or else I'll cry.",
 "Whoever did this, I'll flatten them! {n}, stay with me.",
-"I'm all noise, {n}. I need you awake."
+"I'm all noise, {n}. I need you awake.",
+"{n}! Growl at me! Let me hear you growl!",
+"You're bleeding, {n}! Stop it! Stop it this minute!",
+"I haven't got a brave voice for this, {n}.",
+"You're tougher than me, {n}. You always were. Prove it!",
+"I'll be nice to you for a month, {n}! Just stay!",
+"Bite me if it hurts, {n}! I mean it! Bite!",
+"I'm scowling at that wound, {n}. It had better close!"
 ]
 },
 "after/I got hurt": {
 "man": [
 "Right, which one did that? ...Don't point them out.",
 "Is that my blood? Don't answer.",
-"I was always told I'd get thumped one day. Ow."
+"I was always told I'd get thumped one day. Ow.",
+"I'm up! I'm up! Nobody help me! Somebody help me.",
+"I'm wounded! Be gentle with me, or else!",
+"I thought I'd cry out for help. I only squeaked.",
+"Forty years of dodging this! It hurts!",
+"I bleed like anybody else. I'd hoped I wouldn't.",
+"I got knocked down, and nobody even said sorry!",
+"I want to go back to when nobody had ever hit me."
 ],
 "woman": [
 "They really hit me. People don't usually hit me.",
 "Nobody saw me fall! ...Did you all see?",
-"Help me look fierce again. My knees won't."
+"Help me look fierce again. My knees won't.",
+"Ow! Ow! I mean, is that your best?",
+"I got up again! Me! Did anyone see that bit?",
+"It stings! Nobody warned me it would sting!",
+"I went down like a sack. Don't make a song of it.",
+"I'm fine! Don't touch me! Is it deep?",
+"I glared straight at them, and they hit me anyway!",
+"Next one who knocks me down gets... no, there's no next one."
 ]
 },
 "after/It was very close | Nearly fell": {
 "man": [
 "Let me at... no. Let me sit down.",
 "One more and they'd have had me. Don't let on!",
-"I was about to say sorry to them. Out loud!"
+"I was about to say sorry to them. Out loud!",
+"I saw that blow coming and couldn't even squeak.",
+"Too close! Everybody go away! No, come back!",
+"My legs have gone. Keep chatting, as if nothing's wrong.",
+"Ha! Missed me! Oh, they nearly didn't.",
+"I'm too old to come that close. Let me breathe.",
+"They had me cornered, and all I did was whimper.",
+"Somebody pinch me. Not hard! I've nearly died once today!"
 ],
 "woman": [
 "Come on, try that again! ...No, don't. Don't.",
 "They very nearly found me out.",
-"Feel my hands, they're ice cold. Don't laugh."
+"Feel my hands, they're ice cold. Don't laugh.",
+"Nearly had me! Nearly! Say it was only nearly!",
+"I wanted my own bed so badly just then.",
+"Stand near me a moment. Don't ask why.",
+"I'd already shut my eyes and given up.",
+"Did I scream? It's all a blur.",
+"I'm furious! I'm alive! I'm going to be sick.",
+"I promised my pillow to somebody, I was that sure I'd die!"
 ]
 },
 "after/Barely standing | On their last strength": {
@@ -1741,24 +1881,52 @@
 "man": [
 "Their leader believed me! Right to the end!",
 "Don't make me do another leader. Not ever.",
-"Big bad leader, was it? Oh, I feel sick."
+"Big bad leader, was it? Oh, I feel sick.",
+"Who wants to cross me now? I beat their leader!",
+"Don't all look at me like that. I only meant to scare them.",
+"I'll be expected to do that again, won't I?",
+"Their leader was louder than me! And I still won!",
+"Forty-odd, and I've finally done something I boasted about!",
+"Mothers will scare their babies with my name! I got their leader!",
+"Was that their leader? I thought it was the cook!"
 ],
 "woman": [
 "Your leader's down! Any complaints? ...No? Oh, good.",
 "I threatened their leader, and then I actually did it!",
-"Their leader came closer, and I didn't run!"
+"Their leader came closer, and I didn't run!",
+"They called that a leader? I was terrified!",
+"I swung with my eyes shut, and their leader fell!",
+"Nobody will ever laugh at my scowl again!",
+"Their leader looked scared of me. Properly scared. I felt awful.",
+"Without their leader they'll leave us alone, won't they?",
+"I hit their leader, and they stayed down! I kept waiting!",
+"Their leader's finished, and I did it! Me, the noisy one!"
 ]
 },
 "after/Torv did most of it": {
 "man": [
 "How do you do it all, {n}? I just get loud.",
 "I'm standing behind {n} from now on. Right behind.",
-"You must be worn out, {n}. I feel awful about it."
+"You must be worn out, {n}. I feel awful about it.",
+"Leave some glory for an old growler, {n}!",
+"They were all looking at me, and {n} got on with it!",
+"I'll carry your things, {n}. It's the least I can do.",
+"Nobody mention how little I did! {n} knows.",
+"{n} went through them like a bull! I hopped aside.",
+"Promise me we'll never fall out, {n}.",
+"I was busy looking dangerous, {n}. You were busy being it."
 ],
 "woman": [
 "I did the growling, {n}. You did everything else.",
 "I was about to step in, {n}! Honestly, I was.",
-"Nobody touches {n}! Or you'll answer to... well, to {n}."
+"Nobody touches {n}! Or you'll answer to... well, to {n}.",
+"Stop making me look bad, {n}! No, don't stop!",
+"{n}, can I borrow some of whatever you've got?",
+"Anyone want to argue with {n}? I didn't think so!",
+"I blinked and {n} had cleared the lot!",
+"I'm jealous, {n}! I'm grateful too, but I'm jealous!",
+"I'll do your growling for life, {n}, if you do that.",
+"{n} makes it look easy. It isn't! My knees know!"
 ]
 },
 "after/Torv felled one after another": {
@@ -1813,12 +1981,26 @@
 "man": [
 "I put everything in that! Somebody take over!",
 "Perfect, that was! Don't look at me like that!",
-"Best hit of my life, and now you're angrier!"
+"Best hit of my life, and now you're angrier!",
+"I hit them beautifully. Then I wanted to run.",
+"I've never hit anything that well. They hardly noticed!",
+"How were they still standing? I want an answer!",
+"I was all ready to gloat! They wouldn't fall!",
+"I'd have surrendered after a hit like that!",
+"After a hit like that, it's only polite to fall over!",
+"Next time I hit someone that well, fall down! I'm begging!"
 ],
 "woman": [
 "Fall over! I haven't got a bigger one!",
 "You're supposed to drop now! That's how it goes!",
-"Even that didn't scare you? What does?"
+"Even that didn't scare you? What does?",
+"My finest hit ever, and they stayed up to spite me!",
+"I'd turned round to bow, and they were still up!",
+"Was it my arm or my face that let me down?",
+"Fine, stay standing! See if I care! I did care.",
+"I landed it perfectly, and then I had no plan.",
+"A hit like that, and not even a wince! I winced!",
+"I felt so strong for a moment. Then they stayed standing."
 ]
 },
 "after/Worn down at last | Poison, fire or bleeding did it": {
@@ -1909,24 +2091,52 @@
 "man": [
 "Don't chase us! I'll get very cross!",
 "Forget what I said about never running! Run!",
-"This is your last chance! Oh, leg it!"
+"This is your last chance! Oh, leg it!",
+"We're leaving because we want to! Run!",
+"I know how to do this bit! Follow me!",
+"They're not scared of us! Go! Go!",
+"My poor knees! Don't leave me behind!",
+"I surrender! No, I don't! Run!",
+"We'll be back! We won't! Keep going!",
+"Big lads run too! Everybody does! Move!"
 ],
 "woman": [
 "Lucky for you we're busy! Run, everybody!",
 "They didn't believe me! Go, go!",
-"Wait for me! I can't be last!"
+"Wait for me! I can't be last!",
+"Stop following us! I'm warning you! Run!",
+"I've changed my mind! Everybody out!",
+"You win! Happy now? Leave us alone!",
+"Next time you're finished! Legs, don't fail me!",
+"Somebody growl at them while I run!",
+"Move, move, or I'll run straight over you!",
+"I can't scare them! I've tried everything! Go!"
 ]
 },
 "home/A good quest": {
 "man": [
 "That's what you get! We're all fine? All of us?",
 "We won! Is my voice still shaking?",
-"I want a quiet week after that. Quiet, I said!"
+"I want a quiet week after that. Quiet, I said!",
+"I stood my ground! Did you see? I stayed!",
+"We won! Somebody thump my back. Gently!",
+"I'm shaking because I'm happy! Mind your own business!",
+"Everyone's home safe. I'll be unbearable all evening!",
+"I won a fight. At my age! Me!",
+"Let them come back for more! Actually, bar the gate.",
+"I'd have wept if one of you was hurt. Forget that."
 ],
 "woman": [
 "Next lot will get worse from me! ...Is there a next lot?",
 "They believed every word I yelled!",
-"Not one bad wound? I can unclench my fists!"
+"Not one bad wound? I can unclench my fists!",
+"We beat them! I'm as tough as I sound!",
+"Anybody hurt? Speak up or I'll thump you! Good!",
+"I've got no growl left. Somebody else growl.",
+"Make way for the terror of... where were we?",
+"I was scared stiff, and we still won!",
+"All of us in one piece! Nobody spoil it!",
+"I was horrible to them, and it worked! Nobody's badly hurt!"
 ]
 },
 "home/We won, but it cost us": {
@@ -1945,12 +2155,26 @@
 "man": [
 "We lost. Are you going to throw me out?",
 "Go on, shout at me for losing! ...Not too loud.",
-"We lost! I'll smash something! ...Something small."
+"We lost! I'll smash something! ...Something small.",
+"They called my bluff. All of it.",
+"Don't anybody be nice to me! I'll crack.",
+"It was my fault! Argue with me, somebody!",
+"They weren't even angry with us. They just won.",
+"I'll stand at the back of the yard for a bit.",
+"I promised them a beating. We took it home instead.",
+"Will they come after us? Is the gate shut?"
 ],
 "woman": [
 "They didn't believe me. They always believe me.",
 "I'll go back and finish them! Talk me out of it.",
-"Yes, we lost! Want trouble? ...No, me neither."
+"Yes, we lost! Want trouble? ...No, me neither.",
+"What are you looking at? We lost! That's all!",
+"I ran out of threats before they ran out of fight.",
+"Next time I'll be twice as nasty! Will there be one?",
+"I don't want to be fierce tonight. We failed.",
+"Blame me and I'll bite! Or blame me. It's fine.",
+"I'd kick something, but everything here is harder than me.",
+"We lost, and my big mouth said we couldn't."
 ]
 },
 "home/We turned back in time": {
@@ -2029,60 +2253,130 @@
 "man": [
 "{n} did the hard part! I guarded the rear. Fiercely.",
 "You did my share too, {n}. Don't let on.",
-"Sit down, {n}, or I'll make you! You must be exhausted."
+"Sit down, {n}, or I'll make you! You must be exhausted.",
+"Is {n} always like that? I've been rude to them!",
+"I loosened them up for you, {n}!",
+"Anybody who wakes {n} tonight has me to deal with!",
+"I owe you, {n}. Scowl at me whenever you like.",
+"I'm sitting beside {n} from now on. For their protection!",
+"{n} did it all without a single threat. How?",
+"I picked the quarrel, {n} finished it. I'm a bit ashamed."
 ],
 "woman": [
 "I was still warming up my voice, {n}! You'd finished!",
 "Cross us and you'll get {n}! Not me. {n}!",
-"I do the threats, {n} does the fighting! Fair's fair!"
+"I do the threats, {n} does the fighting! Fair's fair!",
+"{n}, teach me that! No, teach me half of it!",
+"Nobody pick a fight with {n}! I'm begging you!",
+"I looked tough, {n} was tough. I saw the difference.",
+"Can I say we did it together, {n}?",
+"Put your feet up, {n}! Anyone who objects can face me!",
+"Next to {n} I'm a yapping puppy!",
+"I'm putting it about that {n} is my best friend!"
 ]
 },
 "home/Torv took the blows for us": {
 "man": [
 "{n}, you took all that and never even shouted?",
 "I said I'd go in front! {n} actually went.",
-"Get out of the way, I yelled! {n} wouldn't budge."
+"Get out of the way, I yelled! {n} wouldn't budge.",
+"Never do that again, {n}! My heart nearly stopped!",
+"Some of those were mine, {n}. I know which.",
+"Everybody be quiet, {n} needs rest! Me included!",
+"I'm twice as loud as {n} and half as brave.",
+"Hit me, {n}! Just once, so we're even! Softly!",
+"I saw you take those blows, {n}. I couldn't move.",
+"Whoever hit {n}, I'll find you! Once {n} can come along."
 ],
 "woman": [
 "Why did you just stand there, {n}? You could've ducked!",
 "You took my knocks, {n}. Who can I yell at for you?",
-"Who asked you to take my blows, {n}? ...Was it me?"
+"Who asked you to take my blows, {n}? ...Was it me?",
+"I'd have cried at the very first blow, {n}.",
+"Out of the way, {n} is coming through! Move, or else!",
+"{n} didn't threaten anybody. They only stood there and took it.",
+"I'm so angry with you, {n}! Thank you!",
+"How do you not run, {n}? I want to know.",
+"I'm never calling {n} soft again. Did I? I'm sorry.",
+"I've got a big mouth, {n}. You've got a big heart. Idiot!"
 ]
 },
 "home/What a moment Torv had": {
 "man": [
 "What you did, {n}... that's me, in my head.",
 "Were you angry, {n}, or is that just you?",
-"After that, {n}, you're walking me home from the tavern!"
+"After that, {n}, you're walking me home from the tavern!",
+"{n}, were you scared? Say you were a bit scared.",
+"I stopped mid-threat to watch you, {n}!",
+"Stay on my side, {n}. That's an order! Is that all right?",
+"I'd give my whole voice to do that once, {n}.",
+"I saw {n} do that, and I've gone off fighting.",
+"The enemy gasped, {n}! I gasped louder!",
+"Forty years I've acted tough, {n}. Then you go and do that!"
 ],
 "woman": [
 "{n}! I take back every threat I ever made you!",
 "I've threatened to do that for years. {n} just did it!",
-"You really did that, {n}? So it can be done?"
+"You really did that, {n}? So it can be done?",
+"What was that, {n}? I've got goosebumps! Angry ones!",
+"I want to be you, {n}! Just for one fight!",
+"{n}, you frightened me! And I was on your side!",
+"I squeaked when {n} did that. Nobody heard, did they?",
+"Everybody back away from {n}! No, come and look!",
+"Ha! Beat that! Not me, I can't. {n} can!",
+"I'd have boasted for a year, {n}! You haven't said a word!"
 ]
 },
 "home/I'm hurt": {
 "man": [
 "Will it need a needle? I'll faint! I warn you!",
 "Back off, all of you! ...Not the healer. Healer, stay.",
-"It's only a scratch! ...Healer, is it only a scratch?"
+"It's only a scratch! ...Healer, is it only a scratch?",
+"Fetch the healer! And don't let anyone watch me.",
+"Healer! Be quick, before I start whimpering!",
+"Will there be a scar? A small one would suit me.",
+"Put me to bed! And leave the door open.",
+"I'm hurt, and I want soup, and I want sympathy!",
+"Don't you cut anything off, healer! I use all of it!",
+"I'm bleeding, and I'd like my blanket and no questions!"
 ],
 "woman": [
 "Healer! Now! ...Gently, I mean. Very gently.",
 "Touch that wound and I'll bite! ...All right, touch it.",
-"Somebody actually hit me! Where's the healer?"
+"Somebody actually hit me! Where's the healer?",
+"Who's laughing? I'm wounded! I'll bleed on you!",
+"Healer, lie to me! Say it's nothing!",
+"Hurry up, healer! I'm trying not to howl!",
+"I've threatened others with worse than this. I'm so sorry now.",
+"Don't make me look at it! Just mend it!",
+"Stay with me while I'm mended, or I'll sulk!",
+"Healer! If I kick you, it's only fright!"
 ]
 },
 "home/Torv is hurt": {
 "man": [
 "Don't you dare faint, {n}! I'll faint too.",
 "They hurt you, {n}, and I only stood there shouting.",
-"Out of the way! {n}'s bleeding! Move, I beg you!"
+"Out of the way! {n}'s bleeding! Move, I beg you!",
+"Healer! {n} needs you, and I've no patience left!",
+"Mend {n}! I'll give you anything! Name it!",
+"I'm guarding {n}'s bed tonight. Try and shift me!",
+"Don't be tough about it, {n}. I never am.",
+"I can't scare this better, {n}. I did try.",
+"Quiet, everyone! {n} is hurt! Quiet! Sorry, that was me.",
+"Take {n} before me, healer, or there'll be trouble!"
 ],
 "woman": [
 "Which of them hurt you, {n}? How big were they?",
 "Healer, fix {n} or answer to me! I'm begging you.",
-"I'll fight that wound myself, {n}! ...Does it hurt much?"
+"I'll fight that wound myself, {n}! ...Does it hurt much?",
+"You yell as loud as you like, {n}. I'll join in.",
+"Don't you frown at {n}, healer! Is it bad?",
+"I growled at {n} only yesterday. I wish I hadn't.",
+"You're hurt, {n}, and you're comforting me! Stop that!",
+"Anyone who wakes {n} tonight will hear me whisper very angrily!",
+"I'd take half that wound off you, {n}! The smaller half!",
+"Hurry with {n}, healer! I'm no good at waiting, I break things!"
 ]
 },
 "home/I nearly died": {
@@ -2113,12 +2407,26 @@
 "man": [
 "Count it again! ...No, sorry, it's all there. Lovely.",
 "All the pay's here! Hands off! ...Unless you're short.",
-"Nobody cheats us! ...They didn't even try, did they?"
+"Nobody cheats us! ...They didn't even try, did they?",
+"The full sum! And I was polite the whole time!",
+"Good thing they paid! I'd have had to frown!",
+"Full pay! Who wants to walk beside me and guard it?",
+"Anyone who touches that pay meets me! And my friends!",
+"Should I thank the client, or would that spoil me?",
+"Full pay! I even smiled at the client. My face aches.",
+"Hear that chinking? That's all of it! Nobody breathe on it!"
 ],
 "woman": [
 "Every coin! And I'd been practising my growl.",
 "Full pay! Good! I'd have had to go round there.",
-"All of it? So I needn't bang on the table?"
+"All of it? So I needn't bang on the table?",
+"Full pay! I'll be insufferable until supper!",
+"All of it, without a fuss? What are they up to?",
+"I want to bite one! Just to look tough!",
+"Nobody argued about the pay. I was dreading that.",
+"All that pay, and I'm the one who looks like a robber.",
+"The whole pay! I'm buying something with spikes on!",
+"All that pay! I'm walking in the middle, so nobody robs me!"
 ]
 },
 "home/Part of the pay": {
@@ -3827,6 +4135,88 @@
 "A week's perfect. Nobody finds me out in a week.",
 "I'm worth good gold, so don't you dare damage me!",
 "I'm nobody's to lend! ...Were they pleased?"
+]
+},
+"skill/own-page | On their own page, whatever they are good at": {
+"man": [
+"Come any closer and I'll... how are you, anyway?",
+"Is anyone bothering you? I'll glare at them.",
+"Stand next to me a while. Nobody tries anything then.",
+"My throat's sore from all this growling.",
+"Did I frighten you just now? Even a bit?",
+"I've been nice all day! Don't let it get about!",
+"Argue with me about something! Nothing I'd lose, mind!"
+],
+"woman": [
+"What are you staring at? Is it bad?",
+"I'm in a foul mood! Stay and talk to me.",
+"Call me dangerous. Loudly, when there are people about.",
+"Fists up! No, not yours. Only mine.",
+"You'd step in, wouldn't you? If somebody hit back?",
+"I'm working on a new snarl. Want to hear it?",
+"Nobody's picked a fight with me lately. Keep it quiet."
+]
+},
+"skill/put-to-work | The leader gives them a job, whichever it is": {
+"man": [
+"You'll regret this! I'll get started, then.",
+"Do I look like a servant? ...Where do I begin?",
+"Make me! ...No, no, I'm going.",
+"If anybody laughs at my work, I'll flatten them! Will they?",
+"I'll do it, but I'm stamping all the way there.",
+"I was going to refuse. You looked so sure.",
+"Leave it to me! And stay where I can call you."
+],
+"woman": [
+"Over my dead body! ...Is it hard work?",
+"That job's going to beg me for mercy!",
+"Say please, or else! ...Never mind, I'm going.",
+"Clear the way, I've got work! Excuse me. Sorry.",
+"You'll get your work, and you'll get scowling with it!",
+"Don't test me on it afterwards. I'm warning you!",
+"Grr. Yes. Fine."
+]
+},
+"skill/sent-on-a-quest | Put in the squad, whatever they are good at": {
+"man": [
+"Give me somebody enormous to stand beside.",
+"Pick me again and I'll... when do we leave?",
+"Are they the sort who run away? Please say yes.",
+"I'll go! Just don't look at my knees.",
+"Somebody hold me back! Quickly, before I have to leave!",
+"I need an hour alone to practise my glare.",
+"I'm too old to be punched. They'd better back down."
+],
+"woman": [
+"I'm not scared! Why, do I look scared?",
+"What if they don't back down? People always have.",
+"One scratch on me and there'll be trouble!",
+"Out of my way, I'm off to war! Is it war?",
+"You picked me because I look fierce? Oh no.",
+"They've no idea what's coming! Please don't let them find out.",
+"I'm going to need a war name by the time we leave!"
+]
+},
+"skill/everyday-remark | Now and then, in the fort": {
+"man": [
+"Whoever's creeping about, I've got fists! Two of them!",
+"I'm getting too old to be this loud.",
+"The young ones think I've killed someone. I let them.",
+"I'd love one quiet day without threatening anybody.",
+"Touch my blanket and you're finished! It's my good one.",
+"I once lost a staring match with a goose.",
+"My voice cracked in the middle of a threat. Who heard?",
+"Tonight I'm wedging a chair against my door."
+],
+"woman": [
+"Next one to pat my head loses a hand!",
+"Keep walking! Yes, you! ...Thank you!",
+"I need a scarier laugh. Ha! No. Haaa!",
+"If there's ever a brawl here, I'm under the table.",
+"I want a scar. One that doesn't hurt.",
+"I promised somebody a thrashing. I hope they've forgotten.",
+"I learned growling from our old dog. He never bit either.",
+"Bigger boots, that's what I need. Stompy ones."
 ]
 }
 },

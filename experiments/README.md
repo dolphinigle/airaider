@@ -668,5 +668,6 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0791](E-0791-the-quest-s-big-banners-as-one-set-combat-start-the-boss-que/) | The quest's big banners as one set: Combat Start, the boss, Quest Complete, Quest Failed, Blood Moon and Dread Fog, moving and with sound | lab | running |  | 2027-01-01 |
 | [E-0792](E-0792-what-flies-in-a-fight-drawn-arrows-knives-bottles-and-the-re/) | "What flies in a fight, drawn: arrows, knives, bottles and the rest in place of code's strokes" | lab | done | yes by Haiku on all 24; the designer sees them in folder 3's next film | 2027-01-01 |
 | [E-0793](E-0793-the-place-s-name-opens-a-quest-one-woodcut-banner-a-kind-of-/) | The place's name opens a quest: one woodcut banner a kind of area, 18 of them | lab | running |  | 2027-01-01 |
-| [E-0794](E-0794-the-curio-check-mocked-anew-one-merc-at-work-on-one-thing-cl/) | "The curio check mocked anew: one merc at work on one thing, close and lit" | lab | running |  | 2027-01-01 |
+| [E-0794](E-0794-the-curio-check-mocked-anew-one-merc-at-work-on-one-thing-cl/) | "The curio check mocked anew: one merc at work on one thing, close and lit" | lab | done | "Accepted as a moving mock: the whole room, a blade sharpened, three blows that drive the spark along a burning bar, painted fire, sound." | 2027-01-01 |
+| [E-0795](E-0795-how-tall-every-enemy-stands-a-height-in-centimetres-for-each/) | How tall every enemy stands: a height in centimetres for each of the 4,608, by what it is | lab | running |  | 2027-01-01 |
 <!-- index:end -->

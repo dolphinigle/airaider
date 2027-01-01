@@ -305,12 +305,26 @@
 "man": [
 "Nobody be brave. Just be hard to catch.",
 "If they grab you, go limp. It works.",
-"I've a bad itch about this one."
+"I've a bad itch about this one.",
+"If it gets ugly, leave the loot. I mean it.",
+"I've written down my debts. Just in case.",
+"If anybody shouts for help, I'm coming back.",
+"Look out for good ditches. We might need one.",
+"I go quiet when I'm worried. Notice how quiet?",
+"It could go badly. I've grown fond of you lot.",
+"I don't like these odds, and I've played crooked dice."
 ],
 "woman": [
 "If I whistle, run. Don't ask why.",
 "Find two ways out before you swing.",
-"I slipped a bandage in your pocket. Keep it."
+"I slipped a bandage in your pocket. Keep it.",
+"If I say hide, you hide. No pride, please.",
+"This could hurt. I'd rather we cheated.",
+"Guard your backs. I know how easy backs are.",
+"This one smells like a trap to me.",
+"If it turns sour, follow me. I'll find a gap.",
+"Let's pick a hiding place, in case we scatter.",
+"Danger was more fun when I worked alone."
 ]
 },
 "out/Somebody will likely get hurt": {
@@ -329,12 +343,26 @@
 "man": [
 "If it's me, give back what's under my bed.",
 "Can't we slip away from this one?",
-"Somebody's getting hurt. No heroes, please. Hide behind things."
+"Somebody's getting hurt. No heroes, please. Hide behind things.",
+"If it's me, say I was braver than I was.",
+"Somebody's getting hit today. Stay in the shadows, all right?",
+"I hate this. I'm walking a friend towards a wound.",
+"I'd pay a ransom now, if it spared us the wound.",
+"Can I swap places with whoever's getting hurt?",
+"There's a wound waiting for one of us. Walk slower.",
+"I've stolen clean linen for the wound. I hate needing it."
 ],
 "woman": [
 "Whoever gets hurt has my share. No arguing.",
 "If you fall, I'll sneak you out myself.",
-"Somebody's bleeding today. Let me scout first, please?"
+"Somebody's bleeding today. Let me scout first, please?",
+"If we draw straws for it, I'm cheating. For you.",
+"If I'm the one hurt, nobody search my bags.",
+"I hope whoever stitches us forgives my thieving.",
+"Be sly today, all of you. One wound's too many.",
+"Did I swindle you? Forgive me before somebody's hurt.",
+"I know we'll have wounded. I'm still hoping to cheat.",
+"Whoever bleeds today, I'm stealing you grapes. Good ones."
 ]
 },
 "out/A hard quest | One of the hard ones on the board": {
@@ -365,24 +393,52 @@
 "man": [
 "Finally! Somebody tell my old gaoler!",
 "This one's mine. Step where I step.",
-"Oh, I like this job. It's practically unlocked."
+"Oh, I like this job. It's practically unlocked.",
+"Whoever picked me for this knows me too well.",
+"A job that suits me? What's the catch?",
+"I hardly slept, I was so keen on this one.",
+"This job wants somebody crooked. Here I am.",
+"My old teacher in crime would've loved this job.",
+"Trust me on this one. I really do know.",
+"They need a scoundrel for this? I'm honoured."
 ],
 "woman": [
 "Oh, this job's mine. Try to look surprised.",
 "I've practised for this since my first pocket.",
-"All those bad habits, and now they're needed!"
+"All those bad habits, and now they're needed!",
+"They're exactly my sort of enemy. Poor things.",
+"You brought the right scoundrel for this.",
+"I can't stop grinning. This job's perfect.",
+"Copy me today. This is my sort of trouble.",
+"I'd like to show off on this one. May I?",
+"For this job, my bad reputation's actually useful.",
+"They should've locked up better. This one's made for me."
 ]
 },
 "out/It worries me | They're bad against this": {
 "man": [
 "Could I just mind the bags this time?",
 "None of my tricks fit this job. Got any?",
-"I'd sneak out of this one, if you weren't going."
+"I'd sneak out of this one, if you weren't going.",
+"I don't like this one. Where's the back door?",
+"I always crossed the street to avoid this sort.",
+"If my way doesn't work, somebody shout another.",
+"I only grin this much when a job worries me.",
+"I've run from this sort before. Now I'm visiting?",
+"I've got a plan for most people. Not for these.",
+"This sort can smell a cheat. I'm a bit worried."
 ],
 "woman": [
 "I can't charm my way round this lot.",
 "They'll see me coming, won't they?",
-"I'm scared of this one. No trick, I am."
+"I'm scared of this one. No trick, I am.",
+"Somebody else lead. I'm out of my depth here.",
+"I can't find the trick to this lot.",
+"My grin won't help me with these, will it?",
+"I nearly hid when you called me for this.",
+"Tell me some gossip. This job's making me nervous.",
+"If I'm no use out there, send me for help.",
+"I've never got the better of that sort. Never."
 ]
 },
 "out/The client wants my skill | An odd job, just right for them": {
@@ -437,12 +493,26 @@
 "man": [
 "I can run, hide and climb. Not fight.",
 "Do they take bribes? I really can't fight.",
-"I always talked my way out. I can't fight."
+"I always talked my way out. I can't fight.",
+"I can't fight. Could I steal their boots instead?",
+"I've dodged plenty of punches. Never thrown one.",
+"When the fighting starts, I'll be up a tree.",
+"I'd sooner break into a gaol than fight.",
+"They think I'm a fighter. I may have hinted.",
+"I can forge a duke's signature. I can't fight.",
+"Put me down as a lookout. Fighting's beyond me."
 ],
 "woman": [
 "I can't fight. Which way's out?",
 "Can't we just rob them? I can't fight.",
-"Nobody ever caught me, so I never learned to fight."
+"Nobody ever caught me, so I never learned to fight.",
+"Fighting's not my trade. I could distract them.",
+"Don't count on my punches. Count on my lies.",
+"They think I fight dirty. I can't fight at all.",
+"I can wink at them. That's all my fighting.",
+"You lot fight. I'll pick up whatever they drop.",
+"I can't fight, but I can scream very convincingly.",
+"I can't fight. Would they believe I'm just passing?"
 ]
 },
 "out/A job for my own people": {
@@ -1645,24 +1715,52 @@
 "man": [
 "We won fair. That's still new to me.",
 "Hush a moment. Let me listen for more.",
-"I used to be gone before this part."
+"I used to be gone before this part.",
+"Anybody see one of them run off? I worry.",
+"We beat them. Let's not hang about.",
+"They can have their boots. I only want the purses.",
+"I thought they'd be sneakier. We won easily enough.",
+"That's them beaten. Which of us made that awful noise?",
+"Check behind things. I'd be hiding, if I'd lost.",
+"I don't rob the beaten. Well, not the poor ones."
 ],
 "woman": [
 "We won. I'd still like a quick way out.",
 "I'll scout ahead. I'm quieter than you lot.",
-"Anything shiny lying about?"
+"Anything shiny lying about?",
+"We won! Did anybody see my good trick?",
+"Leave them their wedding rings. I'm serious.",
+"My heart's going like I've robbed a bishop.",
+"We beat them, and I didn't even cheat much.",
+"Somebody will have heard that fight. Shall we move?",
+"I want to sit on a roof for an hour.",
+"They fought hard. I'm sorry they picked us."
 ]
 },
 "after/Nobody was hurt": {
 "man": [
 "I wasn't fretting about you all. Much.",
 "Nobody touched us. Keep it that way, please.",
-"Nobody bleeding. I can stop looking for the way out."
+"Nobody bleeding. I can stop looking for the way out.",
+"Not a scratch! Who've we bribed?",
+"I'd planned to steal a cart for the wounded. Lovely.",
+"No blood at all. That's my favourite sort of fight.",
+"I want us this slippery next time, too.",
+"Not one scratch. You lot would make fine burglars.",
+"Nobody's limping? Then we can leave without a trail.",
+"They swung at us and got nothing. Poor, clumsy souls."
 ],
 "woman": [
 "All of you untouched. Come here, you beauties.",
 "I counted you twice. Nobody's hurt.",
-"We slipped right through that, didn't we?"
+"We slipped right through that, didn't we?",
+"Not a scratch, and I was braced for worse.",
+"Who taught you all to dodge like that? Me?",
+"We're all fine. Why am I shaking?",
+"Did they even try? There's not a mark on us.",
+"Not a scratch! Quick, before our luck notices.",
+"They only hit air. I do love being air.",
+"They didn't land one blow. It's like robbing a sleeping miser."
 ]
 },
 "after/Over quickly": {
@@ -1693,36 +1791,78 @@
 "man": [
 "Take my hand, {n}. Nothing up my sleeve.",
 "Keep talking, {n}. Tell me where you hide things.",
-"Stay with me, {n}. I can't steal you back."
+"Stay with me, {n}. I can't steal you back.",
+"{n}, listen to my voice. It's a nice voice.",
+"You've still got to catch me cheating, {n}. Wake up.",
+"Breathe slowly, {n}. Nobody's chasing us now.",
+"{n}, I owe you money. You'll want to collect it.",
+"I should've pulled you aside, {n}. I'm so sorry.",
+"Does it hurt, {n}? Swear at me. I've heard worse.",
+"I've talked my way past death, {n}. Let me try."
 ],
 "woman": [
 "Don't you slip off, {n}. That's my trick.",
 "{n}, I've stopped smiling. That's how worried I am.",
-"Easy, {n}. I'm getting you out of here."
+"Easy, {n}. I'm getting you out of here.",
+"Can you hear me, {n}? Wink if you can.",
+"You're not leaving by that door, {n}. I've locked it.",
+"I'd give back all I ever stole, {n}. Just breathe.",
+"{n}, your purse is safe. So are you. Lie still.",
+"I've patched up thieves in cellars, {n}. I'll manage you.",
+"I'm scared too, {n}. Squeeze my wrist.",
+"{n}, squeeze twice if you've hidden any treasure."
 ]
 },
 "after/I got hurt": {
 "man": [
 "Caught, for once. I didn't like it.",
 "I ducked the wrong way. Give me a moment.",
-"I've fallen off roofs and felt better than this."
+"I've fallen off roofs and felt better than this.",
+"Ow. I've had gentler welcomes from prison guards.",
+"I'm bleeding, and there's no charming way to do it.",
+"I can walk. I can't sneak, but I can walk.",
+"They got me. Don't let the town guard hear.",
+"I played dead down there. It was nearly too easy.",
+"I went down like a dropped candlestick. I'm up now.",
+"I'm up, I'm up. Does my grin still work?"
 ],
 "woman": [
 "Down I went. Me, the quick one!",
 "Lend me a shoulder. You'll get it back.",
-"I'm up. Where's my purse?"
+"I'm up. Where's my purse?",
+"That hurt. I want whoever did it robbed.",
+"Did I scream? Be honest. I'd rather know.",
+"I'm all right. That was a lie. Help me.",
+"I got up by myself. I'm rather proud of that.",
+"I can't climb like this. Nobody ask me to.",
+"I thought you'd all left me. People have.",
+"They hit me! I hadn't even stolen anything yet!"
 ]
 },
 "after/It was very close | Nearly fell": {
 "man": [
 "I've had nooses miss me by more than that.",
 "Stand near me a while. I'll behave.",
-"I had a wink ready. It's gone."
+"I had a wink ready. It's gone.",
+"I should've been flat on the ground. I cheated somehow.",
+"I started praying back there. I don't even know how.",
+"Nobody joke yet, please. That nearly finished me.",
+"I've used up my luck. Can I have some of yours?",
+"I felt that one part my hair. Too close.",
+"That nearly had me. I'm giving up cheating for a week.",
+"My mouth's gone dry. I was that close to falling."
 ],
 "woman": [
 "Too close. I couldn't see a way out.",
 "If I drop, everything under my bed goes back.",
-"I nearly didn't wriggle free."
+"I nearly didn't wriggle free.",
+"I'm fine. I nearly wasn't. Give me a minute.",
+"I felt death try the handle. I didn't like it.",
+"That was nearer than any gaoler ever got.",
+"I was one hit from the floor. Did it show?",
+"I don't want to be that lucky again. Ever.",
+"They so nearly had me. I'm going to be sick.",
+"I almost went down owing three people money."
 ]
 },
 "after/Barely standing | On their last strength": {
@@ -1741,24 +1881,52 @@
 "man": [
 "Their leader's down. Me! I normally do windows.",
 "I'd rather have robbed their leader, you know.",
-"That's their leader done. Now, who did they rob?"
+"That's their leader done. Now, who did they rob?",
+"Their leader's finished, and I didn't even use the back way.",
+"I beat their leader! Who'll believe a thief?",
+"Their leader's down. Let the rest run. I always did.",
+"Write it down, somebody. I felled their leader, fair and square.",
+"Their leader's down! I was aiming for the purse.",
+"Their leader's down! I'll be unbearable at cards tonight.",
+"I've dodged big names all my life. I just felled one!"
 ],
 "woman": [
 "Their leader never looked twice at me. Silly.",
 "Put my price up. I just dropped their leader!",
-"Leader's down. Now let's vanish, nice and quiet."
+"Leader's down. Now let's vanish, nice and quiet.",
+"I did it! Their leader's down, and I'm still here.",
+"Bold of me, wasn't it? Their leader never saw it.",
+"That was their leader? I thought leaders were harder.",
+"Their leader's down, and I've got witnesses. Lovely.",
+"Their leader's down. I feel a bit sad, honestly.",
+"Did you all see? I got their leader! Say you saw!",
+"Their leader's down. I'd only meant to be a distraction!"
 ]
 },
 "after/Torv did most of it": {
 "man": [
 "{n} did the heavy lifting. I only do light.",
 "Mostly you, {n}. I'll buy supper. Properly buy it.",
-"That was nearly all {n}. Alone, I'd have run."
+"That was nearly all {n}. Alone, I'd have run.",
+"I got in one sly kick. {n} did the rest.",
+"Most of the loot should go to {n}. I'm serious.",
+"I wouldn't want {n} guarding a house I fancied.",
+"I was still looking for an opening. {n} made six.",
+"{n}, I picked one. You picked all the others.",
+"I'd hate to owe {n} money. Did you see that fighting?",
+"{n}, if I ever go straight, I'll blame your example."
 ],
 "woman": [
 "{n} did the work. I'm not stealing the credit.",
 "{n}, were you showing off for me?",
-"Mostly {n}, that. I just lurked."
+"Mostly {n}, that. I just lurked.",
+"{n}, sit. I'll search the place. You fought enough.",
+"You could've shared, {n}. I had a trick all ready.",
+"Watching {n} fight, I was glad I'm honest these days.",
+"Somebody give {n} a drink. They fought for all of us.",
+"I picked a good one to hide behind. Thanks, {n}.",
+"I'd have needed a week and a ladder, {n}. You didn't.",
+"You did my share, {n}. I'll do your chores."
 ]
 },
 "after/Torv felled one after another": {
@@ -1813,12 +1981,26 @@
 "man": [
 "That opens every lock I know. Not this one.",
 "I'd started sneaking off. They were still standing!",
-"My old teacher swore that hit drops anyone. Liar."
+"My old teacher swore that hit drops anyone. Liar.",
+"I was about to bow. They were still up!",
+"I'll never land one that good again. And they stood!",
+"I thought that hit had settled it. I'd relaxed.",
+"They stayed up after that? They must've been bluffing.",
+"I'll be sulking about that hit all week. Still standing!",
+"I'd have sworn in court that hit would drop them.",
+"Lovely hit, wasn't it? So why were they still swinging?"
 ],
 "woman": [
 "Found the perfect spot. They didn't even wobble.",
 "Perfect hit, and still up? I feel cheated.",
-"No, no. That always works!"
+"No, no. That always works!",
+"I even winked after that hit. How embarrassing.",
+"Somebody saw that hit, yes? Before they carried on standing?",
+"They took that hit and stayed up? I'm insulted.",
+"I had them. I know I had them. Still standing!",
+"Right spot, right moment, and they stood there. Rude.",
+"I want that hit back. They didn't deserve it.",
+"I'd have fallen over, out of politeness. What a hit!"
 ]
 },
 "after/Worn down at last | Poison, fire or bleeding did it": {
@@ -1909,24 +2091,52 @@
 "man": [
 "This way! Heads down, no heroes!",
 "I'll count you as you pass. Go!",
-"Go, go! I'll lead them the wrong way."
+"Go, go! I'll lead them the wrong way.",
+"Drop the loot! Drop it and run!",
+"Split up if they get close! Run!",
+"Run like you've stolen something!",
+"Anybody slow, grab my belt! Move!",
+"Not the road! They'll watch the road! Run!",
+"Bribes won't work! Run!",
+"Forget your pride! I left mine years ago! Run!"
 ],
 "woman": [
 "Keep close and turn when I turn!",
 "Running I'm good at. Follow me!",
-"We've lost! Out, any way you can!"
+"We've lost! Out, any way you can!",
+"Run! I'll throw something to distract them!",
+"Get out of sight! Go, go!",
+"Stop fighting! Run, you lovely idiots!",
+"Out the back! There's always a back!",
+"Run! No shame in it, I do it weekly!",
+"Quick, before they work out we're leaving! Run!",
+"I've outrun better than these! Come on!"
 ]
 },
 "home/A good quest": {
 "man": [
 "Smooth work, you lot. I'd rob a palace with you.",
 "Did we just win that cleanly? Us?",
-"We won, and all of us came back. That's new."
+"We won, and all of us came back. That's new.",
+"We won, and I've nothing to apologise for!",
+"Everyone's on their feet? Then I can stop fretting.",
+"We won! Can I use the front gate now?",
+"It went so well, I got suspicious.",
+"Job done, nobody badly hurt. Who's for cards? I'll cheat.",
+"We won! I want to brag in every tavern.",
+"I'd like every job to go like that, please."
 ],
 "woman": [
 "In, out, hardly a scratch. Lovely.",
 "I kept counting us. It always came out right.",
-"We won, and I never needed my way out."
+"We won, and I never needed my way out.",
+"We won. Ask me anything, I've nothing to hide.",
+"I liked winning with you lot. I usually work alone.",
+"We won! Hug me, and mind your purses.",
+"We were sly, we were quick, and we won.",
+"They never saw us coming. Oh, I enjoyed that.",
+"We won so neatly. Can we go again?",
+"I was all set to run. We won instead."
 ]
 },
 "home/We won, but it cost us": {
@@ -1945,12 +2155,26 @@
 "man": [
 "We lost. I keep thinking of another way in.",
 "I promised you this one. I'm sorry.",
-"We lost. Should've brought an honest man, eh?"
+"We lost. Should've brought an honest man, eh?",
+"We failed, and I can't grin my way out.",
+"We lost. I nearly sneaked in round the back.",
+"They beat us. I missed something, and it's bothering me.",
+"We failed. Somebody else tell the client. I'd only lie.",
+"I hate losing to people I could've robbed.",
+"I was so sure we'd fool them. We didn't.",
+"We lost. I can't even look the gate guard in the eye."
 ],
 "woman": [
 "No wink tonight. We lost.",
 "Let me go back alone, in the dark. Please?",
-"I hate coming home with empty pockets."
+"I hate coming home with empty pockets.",
+"We failed. I won't make up an excuse.",
+"If you want me, I'm on the roof. We lost.",
+"We didn't get it done. Are you angry?",
+"I thought I had them fooled. Then we lost.",
+"I've failed before, but nobody was counting on me.",
+"We failed. I'd give my best loot for another try.",
+"It's not done. I picked the wrong moment, I think."
 ]
 },
 "home/We turned back in time": {
@@ -2029,60 +2253,130 @@
 "man": [
 "{n} fought. I tidied up round the edges.",
 "Where do you keep all that fight, {n}?",
-"We leaned on you too much, {n}. Sorry."
+"We leaned on you too much, {n}. Sorry.",
+"I'm glad you're not a guard, {n}. What fighting!",
+"Give {n} my pudding. They did my fighting.",
+"I went looking for a fight. {n} had them all.",
+"I've run from people who fight like {n}.",
+"I hid behind a barrel, {n}. You fought the lot.",
+"{n} fought so loudly, nobody noticed me. Perfect.",
+"Put your feet up, {n}. I'll pinch you some cake."
 ],
 "woman": [
 "You hardly left me a back to stab, {n}.",
 "I owe {n}. They fought my share too.",
-"You fought them all face to face, {n}. Teach me?"
+"You fought them all face to face, {n}. Teach me?",
+"If the law asks who did the fighting, not {n}.",
+"I felt lazy beside you, {n}. You never stopped fighting.",
+"It's easy being sneaky while {n} does the fighting.",
+"{n} fought so many, I felt sorry for the enemy.",
+"{n} did the fighting. I'd like them on my next burglary.",
+"You fought for both of us, {n}. I'm slightly ashamed.",
+"I blinked, {n}, and you'd fought half of them."
 ]
 },
 "home/Torv took the blows for us": {
 "man": [
 "Those were meant for me, {n}. Why'd you do it?",
 "My old mates stepped aside, {n}. You stepped in front.",
-"{n} got hit for us. Be nice to them."
+"{n} got hit for us. Be nice to them.",
+"Nobody's ever taken a beating for me before, {n}.",
+"I had somewhere to hide, {n}. You didn't. Thank you.",
+"You shielded us, {n}. Name anything, I'll get it.",
+"You're allowed to dodge, {n}. I do it constantly.",
+"I feel like a thief, {n}. Those were my bruises.",
+"You got the bruises, {n}. You get my secret brandy.",
+"I've let people take the blame, {n}. Never the blows."
 ],
 "woman": [
 "You took every blow, {n}. I'll teach you to duck.",
 "{n} took my hits. I feel guilty. Shh.",
-"I was hiding, {n}. You just stood there for us!"
+"I was hiding, {n}. You just stood there for us!",
+"I wanted to drag you into cover, {n}.",
+"I'm stealing {n} the softest pillow here. They shielded us.",
+"Did those blows hurt, {n}? Don't fib to a fibber.",
+"I slipped past because you took the blows, {n}.",
+"Why didn't you hide behind me for a change, {n}?",
+"You took the beating, {n}. I'm doing your night watch.",
+"{n} got battered for a thief like me. Imagine that."
 ]
 },
 "home/What a moment Torv had": {
 "man": [
 "I'd sell tickets to that, {n}. We'd split it.",
 "Did you plan that, {n}? Tell me you planned it.",
-"{n}, that was beautiful. I'm a bit jealous."
+"{n}, that was beautiful. I'm a bit jealous.",
+"They'll call me a liar when I tell this, {n}.",
+"After that, {n}, I'd trust you with my loot.",
+"What got into you, {n}? Can I have some?",
+"I've known brilliant cheats, {n}. None of them did that.",
+"I still can't work out how you did that, {n}.",
+"Somebody write a song about {n}. I'll spread it round.",
+"I'll never bet against you again, {n}. What a moment!"
 ],
 "woman": [
 "Do that again, {n}. Slower. I'm stealing it.",
 "I stopped mid-sneak to stare at you, {n}.",
-"I thought I knew every trick, {n}. That one's new."
+"I thought I knew every trick, {n}. That one's new.",
+"Were you ever a thief, {n}? That was slick.",
+"I cheered out loud, {n}. I never make a noise!",
+"How did you pull that off, {n}? I won't tell.",
+"I'd have bet my lockpicks against that, {n}. Well done!",
+"My jaw dropped, {n}. I had a toffee in it.",
+"{n}, they'll be whispering about that in the thieves' dens.",
+"I owe you an apology, {n}. I'd bet against you."
 ]
 },
 "home/I'm hurt": {
 "man": [
 "Bandages. The clean ones. I know where they're kept.",
 "Stitch me up neat, would you? I'm vain.",
-"I need patching up. No jokes, it's bad."
+"I need patching up. No jokes, it's bad.",
+"Healer? I've brought you some trouble. It's me.",
+"I'm wounded. I'd rather not say how badly.",
+"Nothing for the pain? I know you've got some. Please.",
+"I've sprung a leak. Where's the healer?",
+"Healer! I'll return your good scissors, I swear.",
+"I've been stabbed by friends and it hurt less. Healer!",
+"Healer, I'll play you for the bill. Just hurry."
 ],
 "woman": [
 "Will I still climb? Ask the healer for me.",
 "Healer, please. I was too slow for once.",
-"I can't sneak off from this one. Healer?"
+"I can't sneak off from this one. Healer?",
+"I tried to walk this wound off. Get the healer.",
+"I grinned all the way home. I'm really hurt.",
+"Will it scar? I'm too easy to recognise already. Healer!",
+"I need healing, and I can actually pay for it.",
+"Don't let me slip out before the healer's seen me.",
+"Healer? I've got a hole that wasn't there this morning.",
+"Fetch the healer. I'll lie here and behave, honest."
 ]
 },
 "home/Torv is hurt": {
 "man": [
 "Don't you slip off on me, {n}. Keep bleeding quietly.",
 "{n}'s bleeding. Move, clear the way!",
-"Grumble all you like, {n}. You're getting stitched."
+"Grumble all you like, {n}. You're getting stitched.",
+"I'd steal the best healer alive for you, {n}.",
+"Healer! It's {n}. Put it on my bill.",
+"I've had that sort of wound, {n}. Let the healer look.",
+"Don't you dare climb out of the sickroom, {n}.",
+"I've stopped joking. {n} needs a healer, quickly.",
+"You're hurt, {n}. I'll smuggle you something sweet later.",
+"I've unlocked the sickroom, {n}. In you go."
 ],
 "woman": [
 "I won't touch your purse, {n}. Go get healed.",
 "Healer! {n}'s hurt, and I can't fix that.",
-"Wake the healer for {n}. I'll pick the lock."
+"Wake the healer for {n}. I'll pick the lock.",
+"I know a short cut to the healer, {n}. Come on.",
+"Don't pretend with me, {n}. It hurts. Get healed.",
+"I'll sneak in and sit with you tonight, {n}. Rest that wound.",
+"Healer, name your price. Just mend {n}.",
+"Let them fuss over that wound, {n}. I'd love it.",
+"{n} needs stitches. I'll hold the candle, healer.",
+"Stop arguing, {n}. I'll drag you to the healer."
 ]
 },
 "home/I nearly died": {
@@ -2113,12 +2407,26 @@
 "man": [
 "All of it's there. I'm ashamed I checked.",
 "Full pay! Can I carry it? Why not?",
-"The whole lot? I'd like to shake that client's hand."
+"The whole lot? I'd like to shake that client's hand.",
+"Full pay. Lock it up before I look again.",
+"We got the lot! Supper's on me, and I'm paying.",
+"All the pay, and every coin's real. I bit them.",
+"A client who pays it all! Let's go back there.",
+"They handed over the whole sum. In front of me!",
+"All of it? I'd brought a crowbar, just in case.",
+"They paid the lot. I even signed my real name."
 ],
 "woman": [
 "Full pay. Count it. My fingers behaved.",
 "We earned every coin? It feels odd. I like it.",
-"Full pay, and nobody's chasing us. Lovely."
+"Full pay, and nobody's chasing us. Lovely.",
+"I had my threats ready. They just paid it all.",
+"Full pay! I'm sending some to somebody I robbed.",
+"I love a client who doesn't cheat. All of it!",
+"Full pay! Hear that clink? I could fall asleep to it.",
+"They paid the lot. I'm taking them off my list.",
+"All the money, and it's legal. I feel giddy.",
+"They gave us the lot. I said thank you and meant it."
 ]
 },
 "home/Part of the pay": {
@@ -3827,6 +4135,88 @@
 "Lent out again? Leave my window unlatched.",
 "I charm them, you get the gold. Fair?",
 "I was good all week. It nearly killed me."
+]
+},
+"skill/own-page | On their own page, whatever they are good at": {
+"man": [
+"You left your door unlocked again. I locked it.",
+"Check your pockets. Go on, I'll wait.",
+"I like it here. Don't spread that about.",
+"Lend me a coin? You'll see it again.",
+"People hug their purses when I yawn.",
+"Your signet ring would fetch forty. I asked around.",
+"Got a minute? I want to confess something small."
+],
+"woman": [
+"Is anybody missing a spoon? Just asking.",
+"Teach me your signature? Only for fun.",
+"I'd love a window with an easier drop.",
+"Tell me a secret. I've run out.",
+"They expect me to flirt. I'd rather play cards.",
+"If a candlestick turns up, I found it.",
+"Do I look honest to you? I've been practising."
+]
+},
+"skill/put-to-work | The leader gives them a job, whichever it is": {
+"man": [
+"Honest work? You'll ruin my name.",
+"You're trusting me with that? Really?",
+"Count everything before I start. I'd feel better.",
+"I was nearly out the window. All right.",
+"Will anybody be watching me? I'd rather not.",
+"All right, but show me the back door.",
+"Give me an hour, and don't check the silver."
+],
+"woman": [
+"Deal. Shake on it, and mind your rings.",
+"I had my excuse ready, too. Oh, go on.",
+"My old gang mustn't hear about this.",
+"You've caught me. I'll go quietly.",
+"What's it worth? No, I'd do it anyway.",
+"Tell them you sent me. They'll think I'm prowling.",
+"Good. I was about to get into trouble."
+]
+},
+"skill/sent-on-a-quest | Put in the squad, whatever they are good at": {
+"man": [
+"I hope nobody out there remembers my face.",
+"I'll find us two ways out. Maybe three.",
+"Me? You must want something sneaky.",
+"If I'm arrested, act surprised.",
+"I'll get everyone home. I'm not joking about that.",
+"Put my share in the poor box. Quietly.",
+"Finally, some pockets I don't know!"
+],
+"woman": [
+"We leave poor folk alone out there. Promise me.",
+"I'm bad at goodbyes. I usually climb out.",
+"Any wanted posters where we're going?",
+"They'll be warned about charming men. Not about me.",
+"Am I going as myself, or under a false name?",
+"Lovely. I'll go and say sorry to my creditors.",
+"You picked me? I thought you'd want somebody respectable."
+]
+},
+"skill/everyday-remark | Now and then, in the fort": {
+"man": [
+"Old ladies trust me. Their sons count the silver.",
+"Somebody oiled my favourite hinge. I miss the squeak.",
+"I put a purse back. Nobody even noticed.",
+"I wonder if that baker ever found my coins.",
+"I should write to that poor locksmith.",
+"My brother thinks I sell carpets.",
+"I've been practising my innocent face. It needs work.",
+"I sent that widow her brooch back. Hope it arrived."
+],
+"woman": [
+"Somebody saved me a biscuit. What do they want?",
+"That judge was kind to me. I still feel bad.",
+"Found a loose brick. Lovely little hiding place.",
+"Who's been warning the newcomers about me?",
+"I'd like a key of my own. A real one.",
+"Every rogue in the ballads is a man. Rude.",
+"Nobody here checks the cellar window. I do.",
+"I must slip that ring back before they miss it."
 ]
 }
 },
