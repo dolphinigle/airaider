@@ -2,7 +2,7 @@
 redraw.json: {ID: {"why": "..", "n": 1, "who"|"surprised"|..: new line}}"""
 import json,os,sprites as S; H=S.ME; D=json.load(open(H+'/redraw.json')); f=H+'/sprites/mend.json'; M=json.load(open(f)); os.makedirs(H+'/raw/pics/out',exist_ok=True); go=[]
 def heads(t,d):     # `heads`: taller than the style's 2.5, for who kept coming out as a child
-    a='2.5 heads tall, expressive mature faces, broad compact torsos'; assert t.count(a)==1; return t.replace(a,f"{d['heads']} heads tall, mature adult faces with defined jaws and cheekbones, broad adult torsos, long legs") if d.get('heads') else t
+    a='2.5 heads tall, expressive mature faces, broad compact torsos'; assert t.count(a)==1; return t.replace(a,f"{d['heads']} heads tall, grown faces of people in their thirties with defined cheekbones and jaws and narrow eyes, broad adult torsos, long legs").replace('In every picture the face, the size','In every picture the character is plainly a grown adult in their thirties. In every picture the face, the size') if d.get('heads') else t
 for n,d in D.items():
     o=f"{H}/raw/pics/out/sheet-{n}-try{d['n']}.png"; p=f'{H}/raw/pics/sheet-{n}.png'
     if os.path.exists(o) or d.get('refused') and os.path.exists(p): continue
