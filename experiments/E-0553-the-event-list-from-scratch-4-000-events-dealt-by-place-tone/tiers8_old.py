@@ -11,7 +11,7 @@ for f in sorted(glob.glob(B + '*.webp')):
 def one(j):
     c, r = j; p = f'{W}/{c}.jpg'; Image.open(f'{B}{c}.webp').convert('RGB').save(p)
     q = f'''Look at the picture {p}. It was drawn for this story: "{r['title']}: {r['text']}" The room or place was designed anew later, and should be: "{T.ROOM[r['to']]}" Does the picture still pass for that place: the same kind of space, the same wall colour where walls are seen, nothing large that contradicts it? If the story plays somewhere else than in this room, say elsewhere. One JSON line only: {{"place":"what the picture shows, under 25 words","passes":0-10,"elsewhere":true or false,"men":n,"women":n,"why":"under 15 words"}}'''
-    o = subprocess.run(['claude', '-p', q, '--model', 'haiku', '--allowedTools', 'Read', '--add-dir', W], stdin=subprocess.DEVNULL, capture_output=True, text=True).stdout; m = re.search(r'\{.*\}', o, re.S)
+    o = subprocess.run(['claude', '-p', '--no-session-persistence', q, '--model', 'haiku', '--allowedTools', 'Read', '--add-dir', W], stdin=subprocess.DEVNULL, capture_output=True, text=True).stdout; m = re.search(r'\{.*\}', o, re.S)
     try: return dict(card=c, to=r['to'], v=used.get(c), title=r['title'], **json.loads(m[0]))
     except Exception: return dict(card=c, to=r['to'], title=r['title'], error=o[:200])
 with ThreadPoolExecutor(3) as ex: X = list(ex.map(one, J))

@@ -50,7 +50,7 @@ def ask_moments(*want):
     L = [(f"{e['id']}-{c['v']}", c, e) for e in EV for c in e['cards'] if f"{e['id']}-{c['v']}" not in MO and (not want or f"{e['id']}-{c['v']}" in want) and not os.path.exists(f"raw/gentle/pics/{e['id']}-{c['v']}.png")]
     ev = list(dict.fromkeys(e['id'] for i, c, e in L)); half = [[x for x in L if x[2]['id'] in ev[k:k + 8]] for k in range(0, len(ev), 8)]
     def sis(e): return ''.join(f"\n   Already drawn, {e['id']}-{c['v']}: {MO[e['id'] + '-' + str(c['v'])][0]}" for c in e['cards'] if f"{e['id']}-{c['v']}" in MO)
-    def go(X): return subprocess.run(['claude', '-p', '--model', 'opus', '--effort', 'medium'], input=ASK + '\n'.join(f"{i} | {c['who']} | {c['title']}: {c['text']}" + (sis(e) if n + 1 == len(X) or X[n + 1][2] is not e else '') for n, (i, c, e) in enumerate(X)), capture_output=True, text=True).stdout
+    def go(X): return subprocess.run(['claude', '-p', '--no-session-persistence', '--model', 'opus', '--effort', 'medium'], input=ASK + '\n'.join(f"{i} | {c['who']} | {c['title']}: {c['text']}" + (sis(e) if n + 1 == len(X) or X[n + 1][2] is not e else '') for n, (i, c, e) in enumerate(X)), capture_output=True, text=True).stdout
     with ThreadPoolExecutor(4) as ex: out = '\n'.join(ex.map(go, half))
     for l in out.split('\n'):
         if l.strip().startswith('{"id"'): r = json.loads(l); MO[r['id']] = [r['moment'], r['keep']]

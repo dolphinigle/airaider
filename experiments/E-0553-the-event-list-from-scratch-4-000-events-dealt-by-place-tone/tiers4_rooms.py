@@ -11,7 +11,7 @@ def one(j):
 The room of that story looks like this in the game: {R.CARD[i].split('Now it has: ')[1]}
 Does the picture show that room, or a corner of it? Small things may be missing or stand elsewhere. "clash" is how surely a player who knows the room would say "that is another room": 0 none, 10 surely (other walls and colours, indoors instead of outdoors, its big thing replaced by another). If the moment happens elsewhere (at supper, in the yard), clash is 0. Answer with one JSON line only: {{"seen":"the walls' colour and the big things you see, under 20 words","clash":0-10,"why":"under 15 words"}}'''
     for _ in range(3):
-        o = subprocess.run(['claude', '-p', q, '--model', 'haiku', '--allowedTools', 'Read', '--add-dir', W], stdin=subprocess.DEVNULL, capture_output=True, text=True).stdout; m = re.search(r'\{.*\}', o, re.S)
+        o = subprocess.run(['claude', '-p', '--no-session-persistence', q, '--model', 'haiku', '--allowedTools', 'Read', '--add-dir', W], stdin=subprocess.DEVNULL, capture_output=True, text=True).stdout; m = re.search(r'\{.*\}', o, re.S)
         try: a = json.loads(m[0]); break
         except Exception: a = None
     if a: open(F, 'a').write(json.dumps(dict(id=i, card=r['card'], **a), ensure_ascii=False) + '\n')

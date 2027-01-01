@@ -27,7 +27,7 @@ def small(i):
 def call(b):
     q = Q % (len(b), '\n'.join(f'{k}. {small(i)}' for k, i in enumerate(b, 1))); env = {k: v for k, v in os.environ.items() if k != 'ANTHROPIC_API_KEY' and not k.startswith('CLAUDE')}
     for _ in range(5):
-        try: o = subprocess.run(['claude', '-p', q, '--model', 'sonnet', '--allowedTools', 'Read', '--add-dir', W], stdin=subprocess.DEVNULL, capture_output=True, text=True, cwd=W, timeout=400, env=env).stdout
+        try: o = subprocess.run(['claude', '-p', '--no-session-persistence', q, '--model', 'sonnet', '--allowedTools', 'Read', '--add-dir', W], stdin=subprocess.DEVNULL, capture_output=True, text=True, cwd=W, timeout=400, env=env).stdout
         except subprocess.TimeoutExpired: continue
         R = {}
         for l in re.findall(r'\{[^{}]*\}', o):

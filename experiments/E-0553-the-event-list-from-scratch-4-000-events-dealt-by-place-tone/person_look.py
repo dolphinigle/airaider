@@ -14,7 +14,7 @@ Step 2: for each, say whose it is by colour and by following it up to a shoulder
 Step 3: this person's head: which way does the chest face, which way the face, does the neck join the shoulders in the right place, could a real neck do it?
 Step 4: this person's legs: at most two, joined at the hips.
 Last line exactly: ARMS n; NECK ok or broken; LEGS n; then at most 15 words on the fault, if any."""
-    r = subprocess.run(['claude', '-p', t, '--model', 'haiku', '--allowedTools', 'Read', '--add-dir', os.path.dirname(png), '--add-dir', d], stdin=subprocess.DEVNULL, capture_output=True, text=True).stdout
+    r = subprocess.run(['claude', '-p', '--no-session-persistence', t, '--model', 'haiku', '--allowedTools', 'Read', '--add-dir', os.path.dirname(png), '--add-dir', d], stdin=subprocess.DEVNULL, capture_output=True, text=True).stdout
     m = re.findall(r'ARMS\W*(\d)\W+NECK\W*(ok|broken)\W+LEGS\W*(\d)(.*)', r, re.I)
     if not m: return None
     a, n, l, w = m[-1]; bad = [x for x, c in ((f'{a} arms', int(a) > 2), ('neck', n.lower() == 'broken'), (f'{l} legs', int(l) > 2)) if c]

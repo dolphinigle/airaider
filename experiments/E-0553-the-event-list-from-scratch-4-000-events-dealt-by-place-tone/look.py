@@ -7,7 +7,7 @@ seen = {i for f in os.listdir(W) if f.endswith('.json') for i in json.load(open(
 L = [i for i, v in json.load(open('table/art/drawn.json')).items() if v in ('run', 'men', 'mixed') and i not in seen]; L = random.Random(seed).sample(L, min(n, len(L)))
 if sys.argv[3:]: L = sys.argv[3:]  # these stories instead
 CHILD = '''Read the picture %s. Is there a child in it, in front or behind? Judge by the body, not by a smooth or pretty anime face, which every grown woman here has: a child is clearly shorter than the grown-ups standing at the same distance, with a large head on a small body, narrow shoulders and no grown-up figure. Somebody who is sitting, kneeling, bending, far away or half hidden is not a child for that reason. Answer first CHILD or NO CHILD, then who and where in at most 25 words.'''  # never ask Haiku for an age (point 2193); tested: 8 of 8 on two pictures with a child, 0 of 20 false alarms
-def ask(q): return subprocess.run(['claude', '-p', q, '--model', 'haiku', '--allowedTools', 'Read', '--add-dir', B], stdin=subprocess.DEVNULL, capture_output=True, text=True, cwd=W, timeout=240).stdout.strip()
+def ask(q): return subprocess.run(['claude', '-p', '--no-session-persistence', q, '--model', 'haiku', '--allowedTools', 'Read', '--add-dir', B], stdin=subprocess.DEVNULL, capture_output=True, text=True, cwd=W, timeout=240).stdout.strip()
 def child(i):
     o = ask(CHILD % final(i)); return i, 'no' if re.match(r'\W*NO CHILD', o) else o or 'no answer'
 def places():
@@ -21,7 +21,7 @@ Go through the people in it one by one, first the main ones, then those behind. 
 A hidden or cropped arm or hand is no fault, and neither is a tail, a low neckline or a bare midriff. Report only what a player would notice as wrong.
 Answer with one JSON object only, short: {{"people": [{{"who": "a few words", "arms": 2, "hands": 2, "legs_ok": true}}], "stray_or_extra_limbs": "none, or what and where", "contradicts_the_event": "no, or what in the picture contradicts the event or its place, in one sentence (something merely not shown is no fault)", "text_or_letters": "none, or what", "other_fault": "none, or what"}}'''
     for _ in range(2):
-        o = subprocess.run(['claude', '-p', q, '--model', 'haiku', '--allowedTools', 'Read', '--add-dir', B], stdin=subprocess.DEVNULL, capture_output=True, text=True, cwd=W, timeout=240).stdout
+        o = subprocess.run(['claude', '-p', '--no-session-persistence', q, '--model', 'haiku', '--allowedTools', 'Read', '--add-dir', B], stdin=subprocess.DEVNULL, capture_output=True, text=True, cwd=W, timeout=240).stdout
         m = re.search(r'\{.*\}', o, re.S)
         try: return i, json.loads(m[0])
         except Exception: pass

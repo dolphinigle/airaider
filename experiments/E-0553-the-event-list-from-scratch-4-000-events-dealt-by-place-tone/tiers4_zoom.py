@@ -6,7 +6,7 @@ from PIL import Image
 B = os.environ.get('PICS', 'raw/tiers/all/'); W = tempfile.mkdtemp(); R = {r['id']: r for f in glob.glob('table/art/t[uw]?.jsonl') for r in map(json.loads, open(f))}
 def ask(q):
     for _ in range(3):
-        o = subprocess.run(['claude', '-p', q, '--model', 'haiku', '--allowedTools', 'Read', '--add-dir', W], stdin=subprocess.DEVNULL, capture_output=True, text=True).stdout; m = re.search(r'\{.*\}', o, re.S)
+        o = subprocess.run(['claude', '-p', '--no-session-persistence', q, '--model', 'haiku', '--allowedTools', 'Read', '--add-dir', W], stdin=subprocess.DEVNULL, capture_output=True, text=True).stdout; m = re.search(r'\{.*\}', o, re.S)
         try: return json.loads(m[0])
         except Exception: pass
 def walls(i):

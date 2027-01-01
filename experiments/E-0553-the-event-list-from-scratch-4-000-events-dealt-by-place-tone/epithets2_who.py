@@ -13,7 +13,7 @@ def one(i):
 The place: {r['place']}.
 Answer with one JSON object only: {{"people":[{{"n":1,"there":true,"right_kind":true,"does_it":true,"note":"what is different, under 12 words, or empty"}}],"extra":"somebody who should not be in front, or is doubled, or does a main person's work; or empty","broken":"a wrong number of arms, hands, legs, heads or tails, a floating thing, two bodies grown together; or empty","writing":"readable letters or words in the picture, or empty","young":"anybody who looks under 20, or empty","bare":"bare breasts, bottom or crotch, or empty"}}"""
     for _ in range(2):
-        o = subprocess.run(['claude', '-p', q, '--model', 'haiku', '--allowedTools', 'Read', '--add-dir', D], stdin=subprocess.DEVNULL, capture_output=True, text=True).stdout; m = re.search(r'\{.*\}', o, re.S)
+        o = subprocess.run(['claude', '-p', '--no-session-persistence', q, '--model', 'haiku', '--allowedTools', 'Read', '--add-dir', D], stdin=subprocess.DEVNULL, capture_output=True, text=True).stdout; m = re.search(r'\{.*\}', o, re.S)
         try: return dict(json.loads(m[0]), id=i)
         except Exception: pass
     return dict(id=i, unread=True)

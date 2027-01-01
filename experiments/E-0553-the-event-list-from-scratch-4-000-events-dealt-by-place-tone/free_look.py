@@ -8,7 +8,7 @@ L = [(r, s, w) for r, s in ok if (w := T.free(r, s))]; print(len(L), 'with a fre
 def one(x):
     r, s, w = x; who = next((', '.join(filter(None, p)) for p in r['people'] if w in p[0]), w); t = s['text'].replace('{A}', r['names'].get('A') or 'A').replace('{B}', r['names'].get('B') or 'B')
     q = f"Read the picture {final(r['id'])}. It shows this story: {t}\nLook only at {w} ({who}). Does {w} wear a slave's collar (a plain iron or leather band with a ring or a lock round the neck), manacles or cuffs on the wrists, or a chain? Jewellery, a scarf, bracers and normal clothes are not meant. Answer with one word, YES or NO, then in ten words what you see."
-    return r['id'], subprocess.run(['claude', '-p', q, '--model', 'haiku', '--allowedTools', 'Read', '--add-dir', '/mnt/work/airaider-events'], stdin=subprocess.DEVNULL, capture_output=True, text=True, timeout=240).stdout.strip()[:200]
+    return r['id'], subprocess.run(['claude', '-p', '--no-session-persistence', q, '--model', 'haiku', '--allowedTools', 'Read', '--add-dir', '/mnt/work/airaider-events'], stdin=subprocess.DEVNULL, capture_output=True, text=True, timeout=240).stdout.strip()[:200]
 todo = [x for x in L if x[0]['id'] in D and x[0]['id'] not in got]
 with ThreadPoolExecutor(6) as ex: got.update(ex.map(one, todo))
 json.dump(got, open(F, 'w'), indent=1); S = {s['id']: s for _, s, _ in L}; print(sum(bool(re.match(r'\W*yes', v, re.I)) for v in got.values()), 'yes of', len(got))

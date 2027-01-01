@@ -5,7 +5,7 @@ B = '/mnt/work/airaider-events/'
 def one(a):
     i, kind, who = (a.split(':', 2) + [''])[:3]
     q = 'Is there a child in it, in front or behind? A child is clearly shorter than the grown-ups at the same distance, with a large head on a small body and no grown-up figure. Somebody sitting, bending, carried or far away is not a child for that reason. Answer first CHILD or NO CHILD, then who and why in at most 25 words.' if kind == 'child' else f'Look at {who}. Trace every hand to an arm and a shoulder. Is there a hand that belongs to nobody, or somebody with more than two hands? Answer first EXTRA HAND or FINE, then where every hand is in at most 30 words.'
-    try: return subprocess.run(['claude', '-p', f'Read the picture {B}pics/{i}.webp. ' + q, '--model', 'haiku', '--allowedTools', 'Read', '--add-dir', B], stdin=subprocess.DEVNULL, capture_output=True, text=True, timeout=100).stdout.strip().replace('\n', ' ')
+    try: return subprocess.run(['claude', '-p', '--no-session-persistence', f'Read the picture {B}pics/{i}.webp. ' + q, '--model', 'haiku', '--allowedTools', 'Read', '--add-dir', B], stdin=subprocess.DEVNULL, capture_output=True, text=True, timeout=100).stdout.strip().replace('\n', ' ')
     except Exception as e: return repr(e)[:60]
 if __name__ == '__main__':
     L = sys.argv[1:]
