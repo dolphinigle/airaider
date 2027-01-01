@@ -270,6 +270,7 @@ public static class TopicsShown
             more.Add(new(FactSign.Work, null, null, Line.Of("things/work"), Line.Of("things/of-all"), new FactNumber.Much(sum.Work), Feel.Plain));
             more.Add(new(FactSign.Effectiveness, null, null, Line.Of("things/effectiveness"), null, new FactNumber.Part(sum.Effectiveness), FeelOf(sum.Effectiveness >= Share.All)));
         }
+        if (inside.WarRoom is { } room) more.Add(new(FactSign.Effectiveness, null, null, Line.Of("things/effectiveness"), Line.Of("things/of-quests"), new FactNumber.Part(Share.All + room.Effectiveness), FeelOf(room.Effectiveness >= Share.None)));
         if (inside.Beds is { } beds) more.Add(new(FactSign.People, null, null, beds.Whose == Standing.Merc ? Line.Of("things/rooms-taken") : Line.Of("things/cells-taken"), null, new FactNumber.OutOf(beds.Who.Count, beds.Beds), Feel.Plain));
         if (inside.Tiles is { } tiles) more.Add(new(FactSign.Tiles, null, null, Line.Of("things/tiles-at-work"), null, new FactNumber.OutOf(tiles.Tiles.Count(tile => tile.State is TileState.Worked or TileState.Comes), tiles.Tiles.Count), Feel.Plain));
         foreach (Need need in reading.Defs<Need>().Where(need => reading.BuildingFor(need.Key) == of.Building)) more.Add(new(null, new Topic.OfNeed(need.Key), null, reading.NameOf(need.Key), Line.Of("things/its-need"), null, Feel.Plain));
@@ -323,7 +324,7 @@ public static class TopicsShown
         }
     }
 
-    /// <summary>What it would bring, what has to stand before it, and its price.</summary>
+    /// <summary>What it would bring, and what it waits for: Prestige, or what has to stand before it, and its price.</summary>
     private static TopicView NotBuilt(Reading reading, Topic.OfBuilding of, Seq<FactView> skills)
     {
         BuildingToBuildView build = reading.ToBuild(of.Building);
@@ -334,8 +335,10 @@ public static class TopicsShown
                 .. build.Goods.SelectMany(tier => tier.Goods.Select(good => new FactView(null, null, good.Key, good.Name, Line.Of("things/from-tier", ("tier", Amount.Of(tier.Tier))), null, Feel.Plain))),
             ],
             [
+                .. (build.Sign.Opens is { } opens ? new[] { new FactView(FactSign.Prestige, null, null, opens, null, null, Feel.Plain) } : []),
                 .. build.Sign.First.Select(first => Building(reading, first, Line.Of("things/first"), null)),
                 .. build.Sign.Price.Select(price => Price(reading, price)),
+                .. (build.Sign is { State: SignState.CanBuild, Price.Count: 0 } ? new[] { new FactView(FactSign.Gold, null, null, Line.Of("things/costs-nothing"), null, null, Feel.Good) } : []),
             ], []);
     }
 

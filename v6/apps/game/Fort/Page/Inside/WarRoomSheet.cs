@@ -140,7 +140,7 @@ internal sealed partial class WarRoomSheet : InsideSheet
             (_strong, _ink) = (strong, ink);
             _isLocked = isLocked;
             AddChild(_sign = new(kit, SignOf(kind), null) { CustomMinimumSize = Vector2.Zero, IsGrey = isLocked });
-            AddChild(_name = new(kit, Line.Of($"fort-page/inside/reward/{kind}"), TextSize.Plain, Weight.Heavy) { Align = HorizontalAlignment.Center, GivesWay = true, Ink = isLocked ? Colours.Faint : Colours.Ink });
+            AddChild(_name = new(kit, NameOf(kind), TextSize.Plain, Weight.Heavy) { Align = HorizontalAlignment.Center, GivesWay = true, Ink = isLocked ? Colours.Faint : Colours.Ink });
             if (isLocked) AddChild(new Icon(kit, "states-of-things-and-buildings/locked", null) { CustomMinimumSize = Vector2.Zero, Position = new(8, 8), Size = new(32, 32) });
             if (strong is not null) AddChild(new Words(strong, TextSize.Plain, Weight.Heavy) { Ink = ink, Position = new(10, 4), Size = new(80, 30) });
             Resized += () =>
@@ -169,6 +169,15 @@ internal sealed partial class WarRoomSheet : InsideSheet
             DrawStyleBox(look, new(Vector2.Zero, Size));
             DrawFocus(new(Vector2.Zero, Size));
         }
+
+        private static Line NameOf(Key<LootRow> kind) => kind.Name switch
+        {
+            "recruit" => Line.Of("fort-page/inside/reward/recruit"),
+            "captive" => Line.Of("fort-page/inside/reward/captive"),
+            "relic" => Line.Of("fort-page/inside/reward/relic"),
+            "goods" => Line.Of("fort-page/inside/reward/goods"),
+            _ => throw new ArgumentOutOfRangeException(nameof(kind)),
+        };
 
         private static string SignOf(Key<LootRow> kind) => kind.Name switch { "relic" => "menus-and-layers/relics", "goods" => "menus-and-layers/goods", var name => "prizes-and-items/" + name };
     }
