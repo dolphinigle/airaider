@@ -12,7 +12,17 @@ public abstract record UseTarget;
 public sealed record AtUnit(Id<Unit> Unit, Key<Skill>? Skill = null, Id<Injury>? Wound = null) : UseTarget;
 
 /// <summary>Something that can come of a use, and how surely.</summary>
-public sealed record May(Line What, Share Chance);
+public sealed record May(Line What, Share Chance)
+{
+    /// <summary>The skill or the attribute it is about, if it is about one.</summary>
+    public Key<Skill>? Skill { get; init; }
+    public Key<AttributeKind>? Attribute { get; init; }
+    /// <summary>The stars of the skill before and after. Of one that is learned only after, and then it is the least.</summary>
+    public Star? From { get; init; }
+    public Star? To { get; init; }
+    /// <summary>Nobody would wish for it.</summary>
+    public bool IsLoss { get; init; }
+}
 
 /// <summary>
 /// What an item does, written in content with its numbers. It says itself on whom it can be used, why not, and what can come of it, so the

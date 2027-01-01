@@ -16,6 +16,9 @@ public static class Numbers
         return amount > Amount.Zero ? "<1" : "−<1";
     }
 
+    /// <summary>With one place behind the point, where halves count: 9.2.</summary>
+    public static string Fine(Amount amount) => WithMinus(((decimal)amount.Hundredths / Whole).ToString("#,0.#", CultureInfo.InvariantCulture));
+
     public static string Exact(Amount amount) => WithMinus(((decimal)amount.Hundredths / Whole).ToString("#,0.##", CultureInfo.InvariantCulture));
 
     /// <summary>For a place too small for five digits: from ten thousand on in thousands, never more than there is. 20,950 reads 20k.</summary>

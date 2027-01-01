@@ -9,7 +9,12 @@ namespace Misfits.Views;
 /// <param name="Does">What a press does here. None: nothing can be done, and <paramref name="WhyNot"/> says why.</param>
 public sealed record RelicCardView(Id<Relic> Relic, Key<RelicThing> Thing, Line Name, Star Star, Amount Value, Seq<EffectView> Effects, PersonView? Holder, Command? Does, Line? WhyNot);
 
-public sealed record EffectView(Line Name, Star Star);
+/// <summary>One thing a relic does.</summary>
+/// <param name="Plus">So much more. Zero: it is a share.</param>
+public sealed record EffectView(NumberView What, Star Star, Amount Plus, Share Share)
+{
+    public Line Name => What.Name;
+}
 
 /// <summary>What of a holding goes bad as the week ends.</summary>
 /// <param name="Good">None: it is gold.</param>
@@ -67,7 +72,7 @@ public static class StoresShown
             reading.Relics().Where(relic => relic.Holder is null && !on.Contains(relic)).OrderBy(relic => relic.Value).ThenBy(relic => relic.Id).Select(relic => reading.RelicCard(relic, new PutOnCombinator(relic.Id))).ToSeq());
     }
 
-    private static Seq<EffectView> Effects(Reading reading, Relic relic) => relic.Effects.Select(effect => new EffectView(Line.Of("kit/name", ("name", reading.NameOfEffect(effect.Effect))), effect.Star)).ToSeq();
+    private static Seq<EffectView> Effects(Reading reading, Relic relic) => relic.Effects.Select(reading.EffectView).ToSeq();
 
     private static SpoilView Spoil(Reading reading, Named<Good>? good, Holding what) => new(good, reading.Held(what), reading.WillSpoil(what), reading.SpoilRate(what));
 }

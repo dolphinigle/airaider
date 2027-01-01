@@ -26,6 +26,13 @@ public static class Inventory
         ? Line.Of($"items/items/{item.Kind}/name-with-skill", ("skill", reading.NameOf(skill)))
         : reading.NameOf(item.Kind);
 
+    /// <summary>What it is good for, in a sentence or two.</summary>
+    public static Line WhatItDoes(this Reading reading, Item item)
+    {
+        Seq<Slot> slots = item.Star is { } star ? [new("star", star.ToString())] : [];
+        return item.Skill is { } skill ? new($"items/items/{item.Kind}/does-with-skill", [.. slots, new("skill", reading.NameOf(skill))]) : new($"items/items/{item.Kind}/does", slots);
+    }
+
     /// <summary>Everything that can come of using it so, and how surely.</summary>
     public static Seq<May> MayCome(this Reading reading, UseItem use) => reading.Def(use.Item.Kind).Does.MayCome(reading, use.Item, use.On).ToSeq();
 

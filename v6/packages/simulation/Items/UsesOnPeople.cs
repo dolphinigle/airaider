@@ -32,7 +32,7 @@ public abstract record UseOnSomebody : Use
     protected abstract void RunOn(Change change, Dice dice, Item item, AtUnit at);
 
     /// <summary>One of these, each equally likely.</summary>
-    protected static IEnumerable<May> OneOf<T>(IReadOnlyCollection<T> all, Func<T, Line> what) => all.Select(one => new May(what(one), Part(all.Count)));
+    protected static IEnumerable<May> OneOf<T>(IReadOnlyCollection<T> all, Func<T, Line> what, Func<May, T, May> about) => all.Select(one => about(new(what(one), Part(all.Count)), one));
 
     protected static Share Part(int of) => new(Rounding.Divide(Share.Whole, of));
 
@@ -81,11 +81,16 @@ public sealed record RaisesStar(Which Which) : UseOnSkill(Which)
     {
         Key<Skill> skill = SkillOf(reading, item, at)!.Value;
         Star has = reading.SkillsOf(at.Unit)[skill].Star;
-        yield return new(Becomes(new(has.Halves + 1)), Share.All - Fails);
+        yield return Becomes(new(has.Halves + 1), Share.All - Fails);
         if (Fails == Share.None) yield break;
-        yield return new(has > reading.Def(skill).LeastStar ? Becomes(new(has.Halves - 1)) : Line.Of("items/star-stays", ("skill", reading.NameOf(skill)), ("star", Say(has))), Fails);
+        yield return Becomes(has > reading.Def(skill).LeastStar ? new(has.Halves - 1) : has, Fails) with { IsLoss = true };
 
-        Line Becomes(Star star) => Line.Of("items/star-becomes", ("skill", reading.NameOf(skill)), ("from", Say(has)), ("to", Say(star)));
+        May Becomes(Star star, Share chance)
+        {
+            Line what = star == has ? Line.Of("items/star-stays", ("skill", reading.NameOf(skill)), ("star", Say(has)))
+                : Line.Of("items/star-becomes", ("skill", reading.NameOf(skill)), ("from", Say(has)), ("to", Say(star)));
+            return new(what, chance) { Skill = skill, From = has, To = star };
+        }
     }
 
     protected override void RunOn(Change change, Dice dice, Item item, AtUnit at)
@@ -105,8 +110,8 @@ public sealed record GivesXp(Which Which) : UseOnSkill(Which)
         Learned(reading, item, unit, skill).Counted == Amount.Zero ? Refusal.Because("items/learns-nothing", ("who", new Somebody(unit))) : null;
 
     protected override IEnumerable<May> MayComeOf(Reading reading, Item item, AtUnit at) =>
-        SkillOf(reading, item, at) is { } one ? [new(Learns(reading, item, at.Unit, one), Share.All)]
-            : OneOf([.. reading.SkillsOf(at.Unit).Keys], skill => Learns(reading, item, at.Unit, skill));
+        SkillOf(reading, item, at) is { } one ? [new(Learns(reading, item, at.Unit, one), Share.All) { Skill = one }]
+            : OneOf([.. reading.SkillsOf(at.Unit).Keys], skill => Learns(reading, item, at.Unit, skill), (may, skill) => may with { Skill = skill });
 
     protected override void RunOn(Change change, Dice dice, Item item, AtUnit at) =>
         change.GiveXp(at.Unit, SkillOf(change.Now, item, at) ?? dice.Pick([.. change.Now.SkillsOf(at.Unit).Keys]), change.Now.WorthOf(item), Teacher.Item);

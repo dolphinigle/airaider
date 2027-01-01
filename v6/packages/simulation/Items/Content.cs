@@ -31,8 +31,8 @@ public sealed record ItemKind(Key<ItemKind> Key, int Order, Seq<Star> Stars, Use
 
     public IEnumerable<string> Words =>
     [
-        .. NamesSkill == NamesSkill.Always ? Array.Empty<string>() : ["name"],
-        .. NamesSkill == NamesSkill.Never ? Array.Empty<string>() : ["name-with-skill"],
+        .. NamesSkill == NamesSkill.Always ? Array.Empty<string>() : ["name", "does"],
+        .. NamesSkill == NamesSkill.Never ? Array.Empty<string>() : ["name-with-skill", "does-with-skill"],
     ];
 }
 

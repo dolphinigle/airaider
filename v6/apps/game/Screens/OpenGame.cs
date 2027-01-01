@@ -18,6 +18,8 @@ using Misfits.Game.Paper.Old;
 using Misfits.Game.Paper.Year;
 using Misfits.Game.People;
 using Misfits.Game.People.Captives;
+using Misfits.Game.People.Items;
+using Misfits.Game.People.Relics;
 using Misfits.Game.People.Teaching;
 using Misfits.Game.Playback;
 using Misfits.Game.Report;
@@ -225,6 +227,8 @@ internal sealed partial class OpenGame : Node
             case Goes.Goods: OpenPage(() => new GoodsPage(_kit, _playing, Go, _open.CloseTop)); break;
             case Goes.People: OpenPage(() => new RosterPage(_kit, _playing, game.Desk.Get(Roster, KeptList.From(PeopleListState.AtFirst)).State, left => game.Desk.Set(Roster, KeptList.From(left)), OpenPerson, Go, _open.CloseTop)); break;
             case Goes.Teaching: OpenTeaching(null); break;
+            case Goes.Relics: OpenPage(() => new RelicsPage(_kit, _open, _playing, (item, relic) => OpenPage(() => new InventoryPage(_kit, _open, _playing, Go, _open.CloseTop, (item, relic))), Go, _open.CloseTop)); break;
+            case Goes.Inventory: OpenPage(() => new InventoryPage(_kit, _open, _playing, Go, _open.CloseTop)); break;
             case Goes.Captives: OpenPage(() => new CaptivesPage(_kit, _playing, game.Desk.Get(Captives, KeptList.From(CaptivesPage.AtFirst)).State, left => game.Desk.Set(Captives, KeptList.From(left)), Go, _open.CloseTop)); break;
             case Goes.Quests: OpenPage(() => new QuestsPage(_kit, _playing, new(quest => _game!.Ask(Chances.OfCard, quest), quest => _game!.Ask(Fitting.OfCard, quest)), Go, _open.CloseTop)); break;
             // Once a year lies in the cellar, all of them are there, this week's with them.

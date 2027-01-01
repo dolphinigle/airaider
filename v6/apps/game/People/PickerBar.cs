@@ -53,6 +53,12 @@ internal sealed partial class PickerBar : HBoxContainer
 
     internal Toggle RowsButton => _rows;
 
+    /// <summary>It can also be sorted by who gains most of what is in hand.</summary>
+    public bool HasGain { get; init; }
+
+    /// <summary>In a narrow column: without the funnel, and without how many are shown.</summary>
+    public bool IsNarrow { init => (_count.Modulate, _only.Visible) = (value ? Colors.Transparent : Colors.White, !value); }
+
     /// <summary>Its open menu, if there is one.</summary>
     private Control? _menu;
 
@@ -85,7 +91,7 @@ internal sealed partial class PickerBar : HBoxContainer
         if (!wasOpen) _menu = Choices.Open(over, choices, CloseMenu);
     }
 
-    private IEnumerable<Control> Orders() => Choices.Orders(_all()).Select(order => Choice(Choices.SignOf(order), Choices.NameOf(order), order == _by.Sort, () => _pick(_by with { Sort = order })));
+    private IEnumerable<Control> Orders() => (HasGain ? Choices.Orders(_all()).Prepend(new(SortKind.Gain)) : Choices.Orders(_all())).Select(order => Choice(Choices.SignOf(order), Choices.NameOf(order), order == _by.Sort, () => _pick(_by with { Sort = order })));
 
     private IEnumerable<Control> Only()
     {

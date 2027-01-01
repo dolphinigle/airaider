@@ -17,8 +17,10 @@ public sealed record TeachesSkill(Seq<SkillsToLearn> From) : UseOnSomebody
 
     protected override IEnumerable<May> MayComeOf(Reading reading, Item item, AtUnit at)
     {
-        IEnumerable<May> learns = OneOf(CanLearn(reading, at.Unit), skill => Line.Of("items/learns", ("skill", reading.NameOf(skill.Key)), ("star", Say(skill.LeastStar > item.Star!.Value ? skill.LeastStar : item.Star.Value))));
+        IEnumerable<May> learns = OneOf(CanLearn(reading, at.Unit), skill => Line.Of("items/learns", ("skill", reading.NameOf(skill.Key)), ("star", Say(LeastOf(skill)))), (may, skill) => may with { Skill = skill.Key, To = LeastOf(skill) });
         return LosesOne ? learns.Concat(MakesForget.Forgets(reading, at.Unit)) : learns;
+
+        Star LeastOf(Skill skill) => skill.LeastStar > item.Star!.Value ? skill.LeastStar : item.Star.Value;
     }
 
     protected override void RunOn(Change change, Dice dice, Item item, AtUnit at)
@@ -41,7 +43,7 @@ public sealed record TeachesSkill(Seq<SkillsToLearn> From) : UseOnSomebody
 /// <param name="AtLeast">... of so many stars.</param>
 public sealed record MakesForget(int Needs, Star AtLeast) : UseOnSomebody
 {
-    public static IEnumerable<May> Forgets(Reading reading, Id<Unit> unit) => OneOf(reading.CanForget(unit), skill => Line.Of("items/forgets", ("skill", reading.NameOf(skill))));
+    public static IEnumerable<May> Forgets(Reading reading, Id<Unit> unit) => OneOf(reading.CanForget(unit), skill => Line.Of("items/forgets", ("skill", reading.NameOf(skill))), (may, skill) => may with { Skill = skill, IsLoss = true });
 
     protected override Refusal? WhyNotThem(Reading reading, Item item, AtUnit at) =>
         reading.SkillsOf(at.Unit).Values.Count(skill => skill.Star >= AtLeast) < Needs || reading.CanForget(at.Unit).Count == 0
@@ -60,8 +62,8 @@ public sealed record TradesAttributes : UseOnSomebody
     protected override IEnumerable<May> MayComeOf(Reading reading, Item item, AtUnit at)
     {
         Seq<AttributeOdds> odds = reading.OddsToMove(at.Unit);
-        return odds.Select(one => new May(Line.Of("items/attribute-up", ("attribute", reading.NameOf(one.Attribute))), one.Up))
-            .Concat(odds.Select(one => new May(Line.Of("items/attribute-down", ("attribute", reading.NameOf(one.Attribute))), one.Down)))
+        return odds.Select(one => new May(Line.Of("items/attribute-up", ("attribute", reading.NameOf(one.Attribute))), one.Up) { Attribute = one.Attribute })
+            .Concat(odds.Select(one => new May(Line.Of("items/attribute-down", ("attribute", reading.NameOf(one.Attribute))), one.Down) { Attribute = one.Attribute, IsLoss = true }))
             .Where(may => may.Chance > Share.None);
     }
 
