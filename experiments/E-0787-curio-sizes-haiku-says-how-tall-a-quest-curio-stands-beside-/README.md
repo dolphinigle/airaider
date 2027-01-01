@@ -143,3 +143,11 @@ They are on the page of the sizes as its first tab (`walls.py page`, folder `air
 - The mask gate's particle and touch points are made (`raw/cuts/q037-w13o-1a`, `b`; the two touch points set by Claude at the guard, for at the gate the one who tries would stand in front of the guard). It goes into the game together with the walls.
 
 **Still skewed:** the 554 walls with a tilt in `sizes.json`. They are done by the new rule as soon as the designer has answered.
+
+**How a wall stands, for good (D-1103 point 4355; `place.py`; the sample `one_wall.py`).** The thirteen above were "too much": half of each was cut off. Now each stands in its own room, laid as the game lays it.
+- **The back edge of the floor** is read from the room without a curio (Haiku, heights at the side, three times): 35 rooms, the three readings at most 4 hundredths of the strip apart. It differs a lot from room to room: y 532 to 667 on the stage. So the game needs it room by room, no one number will do.
+- **The sum:** the far foot 8 points below that edge; 27% of the height under the strip; the height that gives both is (905 - foot) / (how far the foot is above the picture's lower edge - .27), at most the accepted size, at least half of it. Large ones that reach their full size first are cut less (well pole 22%, shelter 21%, stove 24%, mask gate 6%).
+- **What proves it:** the foot is a point of the outline and the edge is read beside it once more (two readings): all thirteen feet are on the floor. Haiku's look at the finished scene is weak for that: four scenes raised 90 points on purpose were all called "on the floor"; side by side it took the right one 22 of 26 times. Its word is used only where it says "floats": hammer, dart trap, judge's hammer and stove stand 20 to 30 points farther down for it.
+- Soft shadows lie under both feet, along the body and under the merc. The merc stands left of it, so that the far foot is seen.
+- **Seen on the way:** the game draws the 16:9 rooms (1672 x 941) into a 2:1 frame (`BattleStage.cs` lines 63, 65), 12% too wide. The pictures here do the same, to show what the game shows.
+- The four pilot settings in `TRY` are by hand; the 556 need the same loop.
