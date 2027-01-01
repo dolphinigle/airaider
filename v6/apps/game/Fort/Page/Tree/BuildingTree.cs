@@ -40,6 +40,24 @@ internal sealed partial class BuildingTree : Control
         VisibilityChanged += () => { if (IsVisibleInTree()) Open(); };
     }
 
+    /// <summary>Where one came from. None: from the fort.</summary>
+    public Action? Back { get; set; }
+
+    /// <param name="picks">Which is picked as it opens. None: the one before.</param>
+    public void Open(Key<BuildingKind>? picks, Action? back)
+    {
+        Back = back;
+        if (picks is { } building) Pick(building);
+        Visible = true;
+    }
+
+    /// <summary>It is closed: to where one came from, once.</summary>
+    public void GoBack()
+    {
+        (Action? back, Back) = (Back, null);
+        back?.Invoke();
+    }
+
     public void Play(Playing playing) => _playing = playing;
 
     /// <summary>What stayed the same isn't made anew. The rest is made in the pictures that follow, also while nobody sees it: so it opens at once.</summary>

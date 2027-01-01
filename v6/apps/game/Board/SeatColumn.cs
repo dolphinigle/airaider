@@ -40,15 +40,16 @@ internal sealed partial class SeatColumn : Control
         AddChild(new RarityFace(_kit, who.Look.Name, who.Star, new(Face, Face * 1.14f)) { Position = new(Edge, Edge) });
         float left = Edge + Face + 10, wide = Whole.X - left - Edge;
         AddChild(new Words(who.Name, TextSize.Strong, Weight.Heavy) { GivesWay = true, Position = new(left, Edge - 2), Size = new(wide, 34) });
-        Number("company-numbers/hp", Line.Of("board/hp"), Numbers.Rounded(who.Hp), Edge + 34, null);
-        Number("damage-types/" + who.Element, Line.Of("board/damage"), Numbers.Rounded(who.Damage), Edge + 70, who.Match switch { Fight.Match.Weak => true, Fight.Match.Resisted => false, _ => null });
+        Number("company-numbers/hp", Line.Of("board/hp"), Numbers.Rounded(who.Hp), Edge + 34, null, null);
+        Number("damage-types/" + who.Element, Line.Of("board/damage"), Numbers.Rounded(who.Damage), Edge + 70, who.Match switch { Fight.Match.Weak => true, Fight.Match.Resisted => false, _ => null }, new Topic.OfDamage(who.Element));
         Checks(who, nameOf);
         ItemChoice? carries = seat.Items.FirstOrDefault(item => item.Item == who.Item);
         AddChild(new ItemBox(_kit, carries, () => _items(seat.Place)) { Position = new(Edge, Whole.Y - ItemHigh - Edge), Size = new(Whole.X - 2 * Edge, ItemHigh) });
 
-        void Number(string icon, Line name, string says, float top, bool? match)
+        void Number(string icon, Line name, string says, float top, bool? match, Topic? thing)
         {
-            AddChild(new Icon(_kit, icon, name) { CustomMinimumSize = Vector2.Zero, Position = new(left, top), Size = new(32, 32) });
+            Icon sign = new(_kit, icon, name) { CustomMinimumSize = Vector2.Zero, Position = new(left, top), Size = new(32, 32) };
+            AddChild(thing is null ? sign : sign.Asking(_kit, thing, onLeft: true));
             AddChild(new Words(says, TextSize.Strong, Weight.Heavy) { GivesWay = true, Position = new(left + 38, top - 1), Size = new(wide - 60, 34) });
             if (match is { } isGood) AddChild(new UpOrDown(isGood) { Position = new(Whole.X - Edge - 20, top + 9), Size = new(17, 15) });
         }

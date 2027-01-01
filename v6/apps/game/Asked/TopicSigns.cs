@@ -26,6 +26,12 @@ internal static class TopicSigns
         Topic.OfUpgrade => "buttons/upgrade",
         Topic.OfRelic => "menus-and-layers/relics",
         Topic.OfItem item => ItemLook.SignOf(item.Item.Kind.Name, item.Item.Star),
+        Topic.OfDamage damage => "damage-types/" + damage.Kind,
+        Topic.OfEnemyType type => "types/" + type.Type,
+        Topic.OfMove move => FightSigns.Of(move.Move),
+        Topic.OfChange change => FightSigns.Of(change.Mod),
+        Topic.OfFoeMod mod => FightSigns.Of(mod.Mod),
+        Topic.OfBattleItem item => "battle-items/" + item.Item,
         _ => throw new ArgumentOutOfRangeException(nameof(thing), thing, "It has no sign."),
     };
 
@@ -64,6 +70,9 @@ internal static class TopicSigns
         Topic.OfInjury => "popups/injury",
         Topic.OfMood => "popups/mood",
         Topic.OfRelic or Topic.OfItem => "popups/item",
+        Topic.OfDamage or Topic.OfMove or Topic.OfChange => "popups/fighting",
+        Topic.OfEnemyType or Topic.OfFoeMod => "popups/enemy",
+        Topic.OfBattleItem => "buildings/arsenal",
         _ => "buildings/" + building,
     };
 }

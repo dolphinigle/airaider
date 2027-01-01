@@ -33,6 +33,8 @@ public sealed class TopicsTests
         ];
         FortPageView page = now.FortPageView(null);
         Assert.All(all, topic => Assert.Equal(topic, now.TopicView(topic, page, null).Topic));
+        // Whatever is asked about says more than its name. What stands from the first day is never asked about before it is built.
+        Assert.All(all.OfType<Topic.OfBuilding>().Where(topic => !now.Def(topic.Building).FromStart), topic => Assert.NotEqual(0, now.TopicView(topic, page, null) is var view ? view.Facts.Count + view.More.Count : 0));
     }
 
     [Fact]

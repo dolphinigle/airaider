@@ -81,7 +81,7 @@ internal sealed partial class LagTest
         return new("the building with the most tiles: a good in hand, its upgrades, a free place pressed, the next building", async () =>
         {
             open.CloseAll();
-            page = new(kit, open, new(() => _company, _ => false, (_, _, _) => { }, _ => { }, _ => { }), largest, _ => { }, () => { });
+            page = new(kit, open, new(() => _company, _ => false, (_, _, _) => { }, _ => { }, _ => { }), largest, _ => { }, _ => { }, () => { });
             open.Open(page, Layer.Page);
             page.Show(Full, null);
             await Wait(60);

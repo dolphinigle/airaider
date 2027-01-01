@@ -19,14 +19,11 @@ Folder 5 helps folder 1 build v6. Its session is called "V6 coordinator": find i
 
 **The designer's order (point 4392, by folder 1, 2 January 00:05): first all that a whole week of play needs, the small points of the screens after that, together** (one list: v6-work.md section 7b). So: the rest of 3.18 (Inventory, relics, Morale with Terror), then 3.19 "End the week?", then 3.20 the popups. Job 0b and the drawn pieces' leftovers wait for that list. No release is urgent; the next when a week can be played.
 
-## Job 0b, later, with the list of small points: a building's page (from folder 1, points of D-1103 after playing 0.6.3)
+## Job 0b: a building's page and the tree (folder 1 gave it, 2 January 03:00)
 
-**Pull folder 1's next push first** (Holiday Room; it changes `InsidePage`, `InsideSheet`, `RoomStage`, `IdleStrip`). 4358, the card of whoever is held, is folder 1's (`HeldCard`).
-- **4378:** the tabs flat, as in E-0675 `mock/play/farm.html` (`Kit/Pieces/Tabs.cs`, so every page with tabs changes). The workers' frieze comes from folder 4 later.
-- **4379:** "Empty a tile" goes; Auto and its toggles are seen only once the upgrade is bought.
-- **4380:** "one more worker" leaves the Upgrades sheet and the tab's count; it is bought at the free place beside the workers.
-- **4382:** every tier's row begins with the building's picture of that tier. **4383:** until folder 4's mock is accepted, a plain question before an upgrade is bought.
-- **4367:** "Who works here?" with the job's skill, "level of cap" and stars, in v5's order: level, then stars, then work (`WorkerCard`, `Chooser`).
+- **Done, on main:** the workers' frieze (4378; the flat tabs come with folder 1's push), 4367, 4379, 4380, 4382/4383/4394, 4400/4401, 4445. How it is built: v6-screens.md "A building from inside" and "Upgrades". Not seen yet: the large next tier and a sheet with price and Buy, as the gallery's company owns everything; look at them with folder 1's save "young" (`fort-inside-...:young`).
+- **Next, the building tree:** 4438 (closed = pale, no numbers, banners or padlocks; what it needs at the right), 4373 (the accepted banner in the middle), 4446 (who works there, what it gives), 4447 (a building that stands opens from there).
+- **Then a build for the designer,** when folder 1's push is in (they write). It needs `--grown sound,tables,paper`: the frieze is a new picture in the set "paper".
 
 ## Job 1b: the lag test
 

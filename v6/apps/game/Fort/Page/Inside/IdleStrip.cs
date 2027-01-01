@@ -23,7 +23,7 @@ internal sealed partial class IdleStrip : Control
     public IdleStrip(KitTools kit)
     {
         (_kit, MouseFilter) = (kit, MouseFilterEnum.Ignore);
-        AddChild(_land = new(kit, "paper/buildings/holiday-room/br", fills: true) { Modulate = Colors.White with { A = .2f } });
+        AddChild(_land = new(kit, "paper/workers", fills: true) { Modulate = Colors.White with { A = .3f } });
         Resized += Lay;
     }
 

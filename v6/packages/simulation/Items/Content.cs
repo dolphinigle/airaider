@@ -41,7 +41,7 @@ public sealed record FoundAs(Key<Rarity> Rarity, Seq<Star> Stars);
 
 /// <summary>One a person, taken along to a quest. It is never stocked: the goods for it are used up as the squad leaves.</summary>
 /// <param name="Goods">The same worth of each.</param>
-[Words("name")]
+[Words("name", "flavor")]
 public sealed record BattleItem(Key<BattleItem> Key, int Tier, Seq<Key<Good>> Goods, Seq<BattlePart> Does) : IRow<BattleItem>
 {
     /// <summary>Only for who fights so; none: for everybody.</summary>

@@ -45,7 +45,9 @@ public sealed record UpgradeKind(Key<UpgradeKind> Key, Key<BuildingKind> Buildin
 
     /// <summary>What a good, a seat or a room is called says the good, the job, the building.</summary>
     public bool HasOwnName => IsToggle || Group == UpgradeGroup.Special && !NeedsBlueprint;
-    public IEnumerable<string> Words => HasOwnName ? ["name"] : [];
+    /// <summary>What it does is told of it alone; of all others the game works it out.</summary>
+    public bool HasOwnWords => Can.Count > 0 || Group == UpgradeGroup.Room;
+    public IEnumerable<string> Words => [.. HasOwnName ? ["name"] : Array.Empty<string>(), .. HasOwnWords ? ["does"] : Array.Empty<string>()];
 
     /// <summary>Past the last price that is written, a room goes on getting dearer as the rooms before it did; anything else costs the same again.</summary>
     /// <param name="copy">Counted from 1.</param>

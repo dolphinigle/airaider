@@ -25,6 +25,7 @@ internal sealed partial class SquadPage : Screen<SquadSheet>
     private readonly Ornament _bar, _frame;
     private readonly SignButton _close;
     private readonly WordButton _clear, _auto, _send;
+    private const int TabGap = 8;
     private readonly HBoxContainer _tabs = new() { ClipContents = true, MouseFilter = MouseFilterEnum.Pass };
     private readonly NoticeCard _notice;
     private readonly Control _middle = new() { MouseFilter = MouseFilterEnum.Ignore };
@@ -51,7 +52,7 @@ internal sealed partial class SquadPage : Screen<SquadSheet>
         _picker = new(kit, columns: 4);
         _items = new(kit, playing, () => OpenItems(null)) { Visible = false };
         _hand = new(kit, new SquadMoves(this, _picker, playing));
-        _tabs.AddThemeConstantOverride("separation", 8);
+        _tabs.AddThemeConstantOverride("separation", TabGap);
     }
 
     public override void _Ready()
@@ -135,8 +136,10 @@ internal sealed partial class SquadPage : Screen<SquadSheet>
     private void Tabs(Reading game)
     {
         foreach (Node old in _tabs.GetChildren()) old.QueueFree();
-        foreach (QuestNotice notice in game.QuestBoardView().Notices.AsEnumerable())
-            _tabs.AddChild(new QuestTab(_kit, notice, _answers.Chance(notice.Id).Last, notice.Id == View.Notice.Id, () => _playing.Does(new PickQuest(notice.Id))));
+        Seq<QuestNotice> notices = game.QuestBoardView().Notices;
+        float wide = QuestTab.WideOf(notices.Count, _tabs.Size.X, TabGap);
+        foreach (QuestNotice notice in notices)
+            _tabs.AddChild(new QuestTab(_kit, notice, _answers.Chance(notice.Id).Last, notice.Id == View.Notice.Id, wide, () => _playing.Does(new PickQuest(notice.Id))));
     }
 
     private void Place()
@@ -147,7 +150,9 @@ internal sealed partial class SquadPage : Screen<SquadSheet>
         (_bar.Position, _bar.Size) = (new(middle - 6, Size.Y - BarHigh + 2), new(seats + 12, BarHigh - 6));
         (_frame.Position, _frame.Size) = (new(middle, HeadHigh), new(seats, stageHigh));
         (_close.Position, _close.Size) = (new(Size.X - Edge - BoardPage.CloseSide, 3), new(BoardPage.CloseSide, BoardPage.CloseSide));
+        float room = _tabs.Size.X;
         (_tabs.Position, _tabs.Size) = (new(Edge, 7), new(_close.Position.X - Edge - Gap, QuestTab.High));
+        if (_tabs.Size.X != room && HasView && _playing.Game() is { } now) Tabs(now);
         _notice.Position = new(Edge, HeadHigh + 8);
         (_middle.Position, _middle.Size) = (new(middle, HeadHigh), new(seats, Size.Y - HeadHigh));
         (_picker.Position, _picker.Size) = (new(right, HeadHigh), new(Size.X - right - Edge, Size.Y - HeadHigh - Edge));

@@ -1,4 +1,5 @@
 using Misfits.Core;
+using Misfits.Fight;
 using Misfits.Fort;
 using Misfits.Items;
 using Misfits.Needs;
@@ -7,7 +8,6 @@ using Misfits.Relics;
 using Misfits.Stock;
 using Misfits.Units;
 using Misfits.Week;
-using Misfits.Work;
 
 namespace Misfits.Views;
 
@@ -29,6 +29,14 @@ public abstract record Topic
     public sealed record OfUpgrade(Key<UpgradeKind> Upgrade) : Topic;
     public sealed record OfRelic(Id<Relic> Relic, Key<RelicThing> Thing) : Topic;
     public sealed record OfItem(Item Item) : Topic;
+    public sealed record OfDamage(Key<DamageKind> Kind) : Topic;
+    public sealed record OfEnemyType(Key<EnemyKind> Type) : Topic;
+    /// <summary>What an attack does: "Cleave".</summary>
+    public sealed record OfMove(Key<Move> Move) : Topic;
+    /// <summary>A change of an attack: "Keen".</summary>
+    public sealed record OfChange(Key<Mod> Mod) : Topic;
+    public sealed record OfFoeMod(Key<FoeMod> Mod) : Topic;
+    public sealed record OfBattleItem(Key<BattleItem> Item) : Topic;
 }
 
 /// <summary>What a fact is about, where it isn't a thing of its own.</summary>
@@ -57,10 +65,18 @@ public abstract record FactNumber
     public sealed record Much(Amount HowMuch) : FactNumber;
     public sealed record Part(Share Of) : FactNumber;
     public sealed record OutOf(int HowMany, int Of) : FactNumber;
+    /// <summary>×2, ×0.5.</summary>
+    public sealed record Times(Share Of) : FactNumber;
 }
 
 /// <param name="Number">What they have of it. None: their level says enough.</param>
-public sealed record HolderView(PersonView Who, FactNumber? Number);
+public sealed record HolderView(PersonView Who, FactNumber? Number)
+{
+    /// <summary>The skill they fight with. None: it isn\'t about fighting.</summary>
+    public Key<Skill>? FightsWith { get; init; }
+    /// <summary>They have no skill for fighting, and make do.</summary>
+    public bool MakesDo { get; init; }
+}
 
 /// <summary>A popup of a thing.</summary>
 /// <param name="Kind">What kind of thing it is.</param>
@@ -100,6 +116,12 @@ public static class TopicsShown
         {
             Have = reading.Inventoried().Where(pile => pile.Item == item.Item).Sum(pile => pile.HowMany),
         },
+        Topic.OfDamage damage => FightTopics.OfDamage(reading, damage),
+        Topic.OfEnemyType type => FightTopics.OfEnemyType(reading, type),
+        Topic.OfMove move => FightTopics.OfMove(reading, move),
+        Topic.OfChange change => FightTopics.OfChange(reading, change),
+        Topic.OfFoeMod mod => FightTopics.OfFoeMod(reading, mod),
+        Topic.OfBattleItem item => FightTopics.OfItem(reading, item),
         _ => throw new ArgumentOutOfRangeException(nameof(thing), thing, "It has no popup."),
     };
 
@@ -220,7 +242,7 @@ public static class TopicsShown
         BuildingKind kind = reading.Def(of.Building);
         Seq<FactView> skills = kind.Jobs.Select(job => job.Skill).OfType<Key<Skill>>().Distinct().Select(skill => Skill(reading, skill, Line.Of("things/used-here"))).ToSeq();
         if (reading.Standing(of.Building) is not { } stands)
-            return new(of, reading.BuildingName(of.Building), Line.Of("things/not-built"), reading.WordOf(of.Building, "about"), null, skills, [], []);
+            return NotBuilt(reading, of, skills);
         InsideView inside = reading.InsideView(of.Building, page, coming);
         List<FactView> makes = [], more = [.. skills];
         foreach (BrushView brush in inside.Tiles?.Brushes ?? [])
@@ -236,6 +258,7 @@ public static class TopicsShown
             more.Add(new(FactSign.Work, null, null, Line.Of("things/work"), Line.Of("things/of-all"), new FactNumber.Much(sum.Work), Feel.Plain));
             more.Add(new(FactSign.Effectiveness, null, null, Line.Of("things/effectiveness"), null, new FactNumber.Part(sum.Effectiveness), FeelOf(sum.Effectiveness >= Share.All)));
         }
+        if (inside.Beds is { } beds) more.Add(new(FactSign.People, null, null, beds.Whose == Standing.Merc ? Line.Of("things/rooms-taken") : Line.Of("things/cells-taken"), null, new FactNumber.OutOf(beds.Who.Count, beds.Beds), Feel.Plain));
         if (inside.Tiles is { } tiles) more.Add(new(FactSign.Tiles, null, null, Line.Of("things/tiles-at-work"), null, new FactNumber.OutOf(tiles.Tiles.Count(tile => tile.State is TileState.Worked or TileState.Comes), tiles.Tiles.Count), Feel.Plain));
         foreach (Need need in reading.Defs<Need>().Where(need => reading.BuildingFor(need.Key) == of.Building)) more.Add(new(null, new Topic.OfNeed(need.Key), null, reading.NameOf(need.Key), Line.Of("things/its-need"), null, Feel.Plain));
         return new(of, inside.Name, Line.Of("things/building"), inside.About, stands.Tier, makes.ToSeq(), more.ToSeq(), inside.Seats.Select(seat => seat.Who).OfType<PersonView>().Select(who => new HolderView(who, null)).ToSeq());
@@ -248,19 +271,10 @@ public static class TopicsShown
         List<FactView> facts = [];
         if (kind.Good is { } good)
             facts.Add(new(null, null, good, reading.NameOf(good), kind.IsToggle ? Line.Of("things/uses-it") : Line.Of("things/lets-make"), null, Feel.Plain));
-        // Not bought yet, it says what the weakest step gives.
-        if (kind.Group == UpgradeGroup.WorkToggle)
-        {
-            int step = reading.Upgrade(of.Upgrade)?.Toggle?.Step ?? kind.Tier;
-            facts.Add(new(FactSign.Effectiveness, null, null, Line.Of("things/effectiveness"), null, new FactNumber.ByShare(reading.The<WorkNumbers>().Toggles.Single(one => one.Step == step).Gives), Feel.Good));
-        }
+        // How much it gives is chosen where toggles are used, and stands there (point 4401).
+        if (kind.Group == UpgradeGroup.WorkToggle) facts.Add(new(FactSign.Effectiveness, null, null, Line.Of("fort-page/upgrade/works-better"), null, null, Feel.Good));
         foreach (NeedItem item in reading.Defs<NeedItem>().Where(item => item.Upgrade == of.Upgrade))
-        {
-            Standing whose = reading.Def(item.Need).Whose;
-            facts.Add(new(whose == Standing.Merc ? FactSign.Morale : FactSign.Terror, null, null, whose == Standing.Merc ? Line.Of("people/morale") : Line.Of("people/terror"), Line.Of("things/for-each"),
-                new FactNumber.Change(reading.The<NeedNumbers>().Of(whose).Points), Feel.Good));
-            facts.Add(new(null, new Topic.OfNeed(item.Need), null, reading.NameOf(item.Need), Line.Of("things/its-need"), null, Feel.Plain));
-        }
+            facts.Add(new(null, new Topic.OfNeed(item.Need), null, reading.NameOf(item.Need), Line.Of("things/improves-it"), null, Feel.Plain));
         facts.Add(Building(reading, kind.Building, null, null));
         UpgradeView? forSale = isBought || reading.Standing(kind.Building) is null ? null
             : reading.UpgradesView(kind.Building).Tiers.SelectMany(tier => tier.Upgrades).FirstOrDefault(one => one.Kind == of.Upgrade && one.State != UpgradeState.Bought);
@@ -295,6 +309,22 @@ public static class TopicsShown
             };
             return new(null, opens, null, effect.Name, null, number, Feel.Good) { Changes = opens is null ? effect.What : null };
         }
+    }
+
+    /// <summary>What it would bring, what has to stand before it, and its price.</summary>
+    private static TopicView NotBuilt(Reading reading, Topic.OfBuilding of, Seq<FactView> skills)
+    {
+        BuildingToBuildView build = reading.ToBuild(of.Building);
+        return new(of, reading.BuildingName(of.Building), Line.Of("things/not-built"), build.About, null,
+            [
+                .. skills,
+                .. reading.Defs<Need>().Where(need => reading.BuildingFor(need.Key) == of.Building).Select(need => new FactView(null, new Topic.OfNeed(need.Key), null, reading.NameOf(need.Key), Line.Of("things/its-need"), null, Feel.Plain)),
+                .. build.Goods.SelectMany(tier => tier.Goods.Select(good => new FactView(null, null, good.Key, good.Name, Line.Of("things/from-tier", ("tier", Amount.Of(tier.Tier))), null, Feel.Plain))),
+            ],
+            [
+                .. build.Sign.First.Select(first => Building(reading, first, Line.Of("things/first"), null)),
+                .. build.Sign.Price.Select(price => Price(reading, price)),
+            ], []);
     }
 
     // ---- one line each

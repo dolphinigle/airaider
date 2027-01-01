@@ -3,6 +3,7 @@ using Misfits.Core;
 using Misfits.Fort;
 using Misfits.Items;
 using Misfits.Needs;
+using Misfits.Quests;
 using Misfits.Relics;
 using Misfits.Training;
 using Misfits.Units;
@@ -33,6 +34,10 @@ public sealed record InsideView(Key<BuildingKind> Building, Line Name, Line Abou
     public CaptivesView? Pens { get; init; }
     /// <summary>None: nobody goes on vacation here.</summary>
     public HolidayView? Holiday { get; init; }
+    /// <summary>None: no quests are planned here.</summary>
+    public WarRoomView? WarRoom { get; init; }
+    /// <summary>None: it opens no battle items.</summary>
+    public ArsenalView? Arsenal { get; init; }
 }
 
 /// <param name="Without">Of those who should have one.</param>
@@ -66,6 +71,8 @@ public static class InsideShown
             Control = Has<GivesControl>() ? reading.ControlView(building) : null,
             Pens = Has<HoldsCaptives>() ? reading.CaptivesView() : null,
             Holiday = Has<GivesVacation>() ? reading.HolidayView() : null,
+            WarRoom = Has<OpensBoard>() ? reading.WarRoomView() : null,
+            Arsenal = Has<OpensBattleItems>() ? reading.ArsenalView() : null,
         };
 
         bool Has<T>() where T : Ability => reading.Def(building).Can.OfType<T>().Any();

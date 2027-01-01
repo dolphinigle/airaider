@@ -15,6 +15,19 @@ namespace Misfits.Views.Tests;
 public sealed class InsideTests
 {
     [Fact]
+    public void APressedUpgradeSaysWhatItDoesWhateverItIs()
+    {
+        TestGame game = FullFort.New();
+        Reading now = game.Now;
+        (Key<BuildingKind> Building, int Tier, UpgradeView Upgrade)[] all = [.. now.Buildings().SelectMany(one => now.UpgradesView(one.Kind).Tiers.SelectMany(tier => tier.Upgrades.Select(upgrade => (one.Kind, tier.Tier, upgrade))))];
+        Assert.All(all, one => Assert.NotEmpty(now.UpgradeSheet(one.Building, one.Upgrade, one.Tier).Does.Key));
+        UpgradeView chains = Of(now.UpgradesView(Smithy), "smithy/chains");
+        Assert.Equal(["iron"], now.UpgradeSheet(Smithy, chains, 2).From[0].Select(good => good.Key.Name));
+        // What needs no upgrade stands in the first row, bought.
+        Assert.Contains(now.UpgradesView(Smithy).Tiers[0].Upgrades, one => one is { Kind: null, Good.Key.Name: "iron", State: UpgradeState.Bought });
+    }
+
+    [Fact]
     public void FromBuildingToBuildingOneComesRoundToTheFirst()
     {
         TestGame game = New(Kitchen);

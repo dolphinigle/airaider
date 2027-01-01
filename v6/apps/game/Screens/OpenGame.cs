@@ -67,6 +67,7 @@ internal sealed partial class OpenGame : Node
     private readonly Rules _rules;
     private readonly Profile _profile;
     private readonly PeopleWords _words = new(ContentHere.Folder, "en");
+    private readonly EnemyWords _enemies = new(ContentHere.Folder, "en");
     private readonly PaperTools _paper;
     private readonly WeekPlayback _playback;
     private MusicPlayer? _music;
@@ -103,6 +104,7 @@ internal sealed partial class OpenGame : Node
         _page.SetAnchorsPreset(Control.LayoutPreset.FullRect);
         // While the week is being worked out nobody is moved: it goes on from the fort as it was.
         _playing = new(() => _game is { IsWeekPlaying: false } game ? game.Reading : null, Do, SaysToWork, Inside, ShowGood) { Teaches = OpenTeaching, AsksOf = Ask };
+        (kit.Asks, kit.AsksFoe) = (Ask, Meet);
         _page.CanPlay(_playing);
         _page.Built += building => { if (_game is { } game) BuiltBox.Open(kit, open, game.Reading.Built(building), () => Inside(building)); };
         ground.AddChild(_page);
@@ -293,10 +295,17 @@ internal sealed partial class OpenGame : Node
     private void NotYet() => _toasts.Say(_kit, Line.Of("fort-page/not-yet"), Tone.Plain);
 
     /// <summary>A building's page. From another page it lies over that one, and closing goes back there.</summary>
-    private void Inside(Key<BuildingKind> building)
+    internal void Inside(Key<BuildingKind> building)
     {
         if (_pages is [.., InsidePage open] && IsInstanceValid(open) && open.IsInsideTree()) open.GoTo(building);
-        else OpenPage(() => new InsidePage(_kit, _open, _playing, building, Go, _open.CloseTop));
+        else OpenPage(() => new InsidePage(_kit, _open, _playing, building, Go, ToTree, _open.CloseTop));
+    }
+
+    /// <summary>From a building's page to its sign in the tree; closing that leads back to the page (point 4445).</summary>
+    private void ToTree(Key<BuildingKind> building)
+    {
+        _open.CloseAll();
+        _page.ShowTree(building, () => Inside(building));
     }
 
     private void ShowGood(Key<Good> good)
@@ -310,6 +319,9 @@ internal sealed partial class OpenGame : Node
         if (_game is not { } game) return;
         TopicPopups.Open(_kit, _open, new(one => game.Reading.TopicView(one, game.Reading.FortPageView(_coming), _coming), OpenPerson, ShowGood, Inside, OpenSpirits, need => (game.Reading.BuildingFor(need), game.Reading.Def(need).Whose), one => game.Reading.Def(one), Go), topic);
     }
+
+    /// <summary>An enemy's own page, over the quest it waits on.</summary>
+    private EnemyPopup? Meet(EnemyPageView enemy) => _game is { } game ? EnemyPopup.Open(_kit, _open, game.Reading, _enemies, enemy) : null;
 
     /// <summary>A page over the fort. It is opened once: asked for again from itself, it stays.</summary>
     private void OpenPage<TPage>(Func<TPage> make) where TPage : Control, IOpenPage
