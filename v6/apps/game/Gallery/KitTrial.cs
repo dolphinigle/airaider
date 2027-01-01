@@ -314,7 +314,7 @@ internal sealed partial class KitTrial(Node on, KitTools kit, OpenThings open)
     private async Task Settle(int frames = 4)
     {
         Stopwatch clock = Stopwatch.StartNew();
-        for (int frame = 0; frame < frames || clock.Elapsed.TotalSeconds < frames / 60f; frame++) await on.ToSignal(on.GetTree(), SceneTree.SignalName.ProcessFrame);
+        for (int frame = 0; frame < frames || clock.Elapsed.TotalSeconds < frames / 60f || !kit.Turns.IsIdle; frame++) await on.ToSignal(on.GetTree(), SceneTree.SignalName.ProcessFrame);
     }
 
     /// <summary>Waits for what comes from the disk, from another thread or at the end of a flight, however busy the PC is. Whether it came is for <see cref="Must"/> to say.</summary>

@@ -22,7 +22,7 @@ internal sealed partial class ChainDrawing : Control
         CustomMinimumSize = new(room.X, Head + _plan.High);
         Put(new Words(kit, Line.Of("fort-page/goods/chain"), TextSize.Plain, Weight.Heavy) { Ink = Colours.Low }, new(0, 0, room.X, 32));
         Dictionary<Key<Good>, GoodCardView> cards = chain.Cards.ToDictionary(card => card.Good.Good);
-        foreach ((Key<Good> good, Vector2 at) in _plan.All) AddChild(new GoodCard(kit, cards[good], _plan.CardSize, () => opens(good)) { Position = at + new Vector2(0, Head) });
+        foreach ((Key<Good> good, Vector2 at) in _plan.All) kit.Turns.Take(this, () => AddChild(new GoodCard(kit, cards[good], _plan.CardSize, () => opens(good)) { Position = at + new Vector2(0, Head) }));
         GoodCardView middle = cards[chain.Of];
         _tier = middle.Tier;
         Rect2 centre = new(_plan.Centre.Position + new Vector2(0, Head), _plan.Centre.Size);
