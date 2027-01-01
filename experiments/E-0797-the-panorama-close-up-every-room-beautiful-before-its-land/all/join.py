@@ -101,6 +101,11 @@ class Job:
         R={'land':s.l,'season':s.s,'look':{'sat':.86,'air':[[0,.30],[.12,.24],[.3,.12],[.5,.06],[.62,.03]],'haze':'cfe3f2' if mist['colour']=='dcecf6' else mist['colour'],'near':[.70,.70,.76],'mist':mist},'layers':L}
         s.back=[1,1,1]; json.dump(R,open(s.D+'out/near.json','w')); s.back=s.meet()
         L+=[{'name':'front','share':1,'pieces':s.front()},{'name':'deep','share':1,'pieces':[{'f':'land/'+d,'at':[-325,805],'size':[2332,v['deep_height']],'share':1}]}]
+        if s.glow:   # what glows by night: the old masks lie right, the layout is the same; each belongs to its own layer, under what stands before it
+            g=s.F['glow']; c0=v['cutouts']; c0=c0[s.s] if isinstance(c0,dict) else c0; im=Image.open(A+g['cutouts']).convert('RGBA'); k=im.width/Image.open(A+s.F['cutouts']).width; u=2332/3840
+            for l in L:
+                if l['name'] in('ground','front'): i=Image.open(A+g[l['name']]); l['glow']={'f':'land/'+g[l['name']],'at':[-325,-47],'size':[2332,2332*i.height/i.width]}
+                if l['name']=='standing': l['glow']=[{'f':'land/'+g['cutouts'],'s':[q*k for q in c[:4]],'at':[-325+c[4],-47+c[5]],'size':[c[2]*u,c[3]*u],**({'share':.5} if c[7] else {}),'row':c[6]} for c in c0 if np.asarray(im.crop([round(q*k) for q in(c[0],c[1],c[0]+c[2],c[1]+c[3])]))[...,:].max()>20]
         rnd=lambda o:round(o,3) if isinstance(o,float) else [rnd(i) for i in o] if isinstance(o,list) else {k:rnd(i) for k,i in o.items()} if isinstance(o,dict) else o
         R['tone']=s.back; json.dump(rnd(R),open(s.D+'out/near.json','w')); mb=sum(os.path.getsize(f) for f in glob.glob(s.D+'out/*'))/1e6
         t=[q for q in open(s.D+'todo.txt').read().split() if not s.has(q)]; print(f'{s.l} {s.s}: {len(glob.glob(s.D+"out/*.webp"))} files, {mb:.0f} MB, tone {[round(b,2) for b in s.back]}, not drawn {t or 0}; '+'; '.join(s.notes),flush=True)

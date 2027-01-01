@@ -68,7 +68,7 @@ The Gate view has sizes of its own, below. The same numbers are in `lands.json`.
 
 **The same land, sharp enough for one room over the whole screen.** Each land and season is its accepted painting, painted again piece by piece. What it is, where it lies and how it moves stay as they were; only the pictures are larger and come in pieces. Accepted on the Taiga in summer: [the page](https://claude.ai/artifact/SxSCTADm8ySXvx2AZrtvN6).
 
-**Files:** assets `v6/land/near/<land>-<season>/`: WebP pictures and **`near.json`, the only list the game reads for it.** A file named `land/...` there is one of the old pictures, in `v6/land`. The old pictures stay until the new ones are in the game. `lands.json` keeps what is not about pictures (weathers, the Gate view, winter roofs).
+**Files:** assets `v6/land-near/<land>-<season>/`: WebP pictures and **`near.json`, the only list the game reads for it.** A file named `land/...` there is one of the old pictures, in `v6/land`. They lie outside `v6/land` so that the packer leaves them out until the game draws them; it then needs a set for them (without `look/`), and the old pictures that no `near.json` names can go. `lands.json` keeps what is not about pictures (weathers, the Gate view, winter roofs).
 
 **One formula places everything, and it is the one the game has: `LandPlace.Put(at, share)`, `ScaleOf(share)`.** Every piece has `at` (its upper left corner) and `size` in the land's page units (1,672 x 941 at rest), and a share. Its corner lies at `Put(at, share)`, its size is `size * ScaleOf(share)`. **No piece, layer or kind of land gets an offset, a speed or a case of its own, sideways or up and down.**
 
@@ -84,6 +84,8 @@ The Gate view has sizes of its own, below. The same numbers are in `lands.json`.
 | `mist` | the air between two layers | its `share` |
 | `front` | the ground at the fort's foot and the trees beside it | 1 |
 | `deep` | the deep ground, **drawn over the front**, as the game does | 1 |
+
+`glow` (the Volcanic land only) is what glows by night on that layer: the old masks, lying by the same formula; on `standing` a list of its own, each with its box `s`. Draw each right after its own layer, so that what stands before it covers it.
 
 `under`, where a layer has it, is the strip below its painted edge, drawn before the layer's own pieces, as now.
 
