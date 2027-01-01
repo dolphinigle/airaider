@@ -4,7 +4,7 @@ RUN=1 python3 rest_art.py run N   the sets that are not finished, N at a time: p
 Mended here, not in the shared files: an event for "a merc or a thrall" is told to the writer as one of our people (a thrall's collar came from there); southerners and westerners by unit-art.md as of 1 January 2027; numbers of one.jsonl without "v" are no sexes."""
 import glob, hashlib, io, json, os, re, sys, contextlib, subprocess
 import art_lean as A, gentle_art as G
-D = A.D + 'gentle/'; B = '/mnt/work/airaider-events/'; WORDS = 'pls also write anything required for all the events so we can draw their iamges'; PT = 4301
+D = A.D + 'gentle/'; B = '/mnt/work/airaider-events/'; WORDS = 'you may draw them.'; PT = 4310
 def free(e):  # nobody in it is known to be a merc or a thrall
     n = e.get('needs') or ''
     if not re.search(r'merc or (a )?thrall', n): return e
