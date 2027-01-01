@@ -20,7 +20,6 @@ Each folder's live work is in `docs/now/<folder>.md` (`~/airaider/<n>`), printed
 ## Branches and worktrees
 
 - `code/balance-quick` (branch only): the stopped pass 1, WIP 8765fea16; its simulator is reused, its numbers are not.
-- `code/starter-room` (branch only, folder 5, 1 January 2027): the starter looks at the free room first; not compiled or tested yet. See docs/now/5.md.
 - `code/quest-lines` (branch only, b51613b00; D-0751, D-0752, E-0330): stale (point 892), to delete or rebuild on the designer's word.
 - The old worktrees (`airaider-fix`, `-foe`, `-unit`, `-rec` and the agents') are removed, their branches kept; ten agent worktrees in folder 1's `.claude/worktrees` are still locked by a running Claude session (all merged and clean): remove them with `git worktree remove` once it ends.
 - The v3 reference: tag `v3-final`. The v5 reference: tag `v5-final`.

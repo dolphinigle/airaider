@@ -2,12 +2,13 @@
 
 Folder 5 helps folder 1 build v6. Its session is called "V6 coordinator": find it with ListAgents; the old addresses are gone after the restart. It gives the tasks; the designer does not want to be asked about them.
 
-## First, after the restart
+## Where it stands (1 January, 17:00)
 
-1. Is the graphics card back (`nvidia-smi`)? Then `v6/tools/lag.sh`, with nothing else running: the lag tests of 3.15, 3.16, 3.17 and the Roster were never measured.
-2. `git pull`. The new `check.sh` and `tools/env.sh` are on main: builds and checks run at the lowest priority and wait for each other (the designer's PC had lagged, load 90). Folder 1 has not run the new check as a whole: look closely at the first run. No check beside anything else.
-3. Compile with `/mnt/work/airaider/airaider-data/folder-5-v6-tools/build.sh` (takes out needless usings, prints only what is wrong; no output = clean).
-4. Pictures of our own app are looked at by a Haiku agent, never by Claude itself. The old one is gone: start a new one.
+- **The graphics card works.** The lag test ran on it and found six slow places; five are mended and the Goods page nearly. How: `kit.Turns` (v6-build.md, "What is too much for one frame"), and `WhoCouldWork` no longer tries everybody out.
+- **Measure one place:** `airaider-data/folder-5-v6-tools/lag1.sh "Goods page|layers"`. It compiles without the lock, then waits for it. A measurement is only worth something when little else runs: the line "others used" says so.
+- **Never edit v6 while a check or a release of this folder runs:** the check compiles the files as they lie there.
+- **The lock:** folder 3 and folder 4 queue there too; `/proc/locks` says who holds it, `fuser` also lists those who only wait.
+- **Everything for the designer goes through folder 4** (one short message with the link and the one question).
 
 ## Job 1: the build for the designer's starter
 
@@ -21,14 +22,9 @@ Folder 5 helps folder 1 build v6. Its session is called "V6 coordinator": find i
 
 What is left, in this order:
 
-1. **The starter: branch `code/starter-room`, written, never compiled or tested.** It looks at the free room first and says how much is missing, starts the build that is there when a fetch fails, and its count reaches the whole size after an interruption. Merge it into main when its tests (Release.Tests) are green, then the check.
-2. **Put the mended starter up alone,** with 0.6.2 still the newest (folder 1 said yes, once the tests and the check are green). release.sh can't do that yet: it only puts up starter and build together. The starter on the designer's PC replaces itself before it asks for a build; that is covered by a test here and was not seen on their PC.
-3. **packs.txt:** the two lines above in place of the single people.
-4. **release.sh:** stop when the disk would fall under 20 GB free (48 GB were free on 1 January); found a new company several times from the packs and stop at any missing picture or sound (today it starts once); make a build without putting it up. The links between builds are in (`cp -l`, commit 8769cdb1ea, media tests green), but release.sh has not run with them yet.
-   How a new company was founded from packs: an empty `XDG_DATA_HOME`, then `"$GODOT" --headless --path apps/game -- --once --packs=<folder>`, and no line with ERROR in the log.
-5. **The large build goes up only when the designer's PC has the new starter and has enough room.** If that can't be seen from here (`airaider-data/releases/from/<PC>/logs`), leave it ready and write so in docs/now/5.md.
-
-The notes for the build ([v6-play.md](../../docs/v6-play.md)) already say that the game can close by itself now and then.
+1. **The starter is up** (16:18). It writes `airaider-data/releases/from/<PC>/starter.txt` with the free room when the designer opens it; folder 4 has asked them to.
+2. **Make the build:** `folder-5-v6-tools/goods-then-build.sh` measures the Goods page and then runs `tools/release/release.sh --ready --grown people,figures,sway,marks,music,paper,land,relics`. Its log: `release-063.log`. packs.txt, the 20 GB stop and the five companies are in release.sh.
+3. **Put it up:** `tools/release/release.sh --up`, once starter.txt shows at least 13 GB free. Then one line to folder 4 and folder 1.
 
 ## Job 2: 3.18, then 3.19
 
@@ -50,6 +46,7 @@ After each: its row in v6-work.md, v6-go.md, docs/now/5.md, "As built" in v6-scr
 
 ## Small things
 
+- **Before the restart `code/starter-room` was a branch; it is merged** and can be deleted.
 - Look at the walkway's end at the palisade (`fort-new`, x 1635 to 1697) when passing there.
 - Open: what a battle item does (5.10, folder 3), the storehouse woodcut behind the Goods page's top row, `BuyMissing` (6.9), carved strips for the Mail Room and the Holiday Room (v6-todo B61).
 - The PNG originals of E-0783 go to the archive with the next `/cleanup`.
