@@ -8,13 +8,22 @@ namespace Misfits.Needs;
 public sealed record SpiritsAreLow(Role<Id<Unit>> Who) : Condition;
 
 /// <summary>Somebody's was just set: so much higher than before, or so much lower.</summary>
-public sealed record SpiritsMoved(bool Up, Amount AtLeast) : Condition;
+public sealed record SpiritsMoved(bool Up, Amount AtLeast) : Condition
+{
+    protected override string IsAbout => nameof(SpiritsSet);
+}
 
 /// <summary>Somebody's was just set: a level they could use last week is out of their reach.</summary>
-public sealed record SpiritsCarryLess : Condition;
+public sealed record SpiritsCarryLess : Condition
+{
+    protected override string IsAbout => nameof(SpiritsSet);
+}
 
 /// <summary>What was just served for the first time is for this need.</summary>
-public sealed record GoodWasFor(Key<Need> Need) : Condition;
+public sealed record GoodWasFor(Key<Need> Need) : Condition
+{
+    protected override string IsAbout => nameof(FirstServed);
+}
 
 /// <summary>Everybody who has this need got something of it last week.</summary>
 public sealed record NeedWasMet(Key<Need> Need) : Condition;

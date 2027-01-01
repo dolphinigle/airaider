@@ -52,6 +52,12 @@ internal sealed partial class QuestsPage : Control, IOpenPage
         return true;
     }
 
+    /// <summary>The one of which the newspaper told.</summary>
+    internal void Pick(Id<Quest> quest)
+    {
+        if (_playing.Game()?.PlanNow().Quest != quest) _playing.Does(new PickQuest(quest));
+    }
+
     /// <summary>For this quest, which is picked first if it isn't yet.</summary>
     internal void OpenSquad(Id<Quest> quest)
     {

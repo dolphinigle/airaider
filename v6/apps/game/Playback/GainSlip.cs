@@ -1,5 +1,6 @@
 using Godot;
 using Misfits.Core;
+using Misfits.Game.Battle;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Pieces;
 using Misfits.Game.People;
@@ -30,7 +31,7 @@ internal sealed partial class GainSlip : Control
         set
         {
             if (float.IsNaN(_from)) _from = Position.Y;
-            (Position, Modulate) = (new(Position.X, _from - Far * (1 - MathF.Pow(1 - value, 3))), new(1, 1, 1, Math.Clamp((1 - value) * 4, 0, 1)));
+            (Position, Modulate) = (new(Position.X, _from - Far * Curves.Lands(value)), new(1, 1, 1, Math.Clamp((1 - value) * 4, 0, 1)));
         }
     }
 }

@@ -95,12 +95,17 @@ public static class Stall
 
     private static long WholesIn(Amount amount) => amount <= Amount.Zero ? 0 : (amount.Hundredths + Amount.Of(1).Hundredths - 1) / Amount.Of(1).Hundredths;
 
-    /// <summary>The price is rounded, so the last one is tried.</summary>
+    /// <summary>The price is rounded, so each number is asked for its own: the most whose price isn't above the gold.</summary>
     private static long AffordedBy(Reading reading, Key<Good> good, Amount gold)
     {
         if (gold <= Amount.Zero) return 0;
-        long many = gold.Hundredths / Math.Max(1, reading.WorthInGold(good).Hundredths);
-        while (many > 0 && reading.StallPrice(good, Amount.Of(many)) is var price && price > gold) many = Math.Min(many - 1, many * gold.Hundredths / price.Hundredths);
-        return many;
+        (long can, long cannot) = (0, gold.Hundredths / Math.Max(1, reading.WorthInGold(good).Hundredths) + 2);
+        while (cannot - can > 1)
+        {
+            long many = (can + cannot) / 2;
+            if (reading.StallPrice(good, Amount.Of(many)) <= gold) can = many;
+            else cannot = many;
+        }
+        return can;
     }
 }

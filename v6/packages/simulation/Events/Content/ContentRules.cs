@@ -7,6 +7,8 @@ namespace Misfits.Events;
 
 internal static class ContentRules
 {
+    /// <summary>The designer's (D-1103 point 4319).</summary>
+    private static readonly Star LeastThatHurts = Star.Of(2);
     private static readonly (Gender A, Gender B)[] Pairs = [(Gender.Man, Gender.Man), (Gender.Woman, Gender.Woman), (Gender.Man, Gender.Woman), (Gender.Woman, Gender.Man)];
 
     public static void Add(Registry to) => to.Check<Event>((reading, row) => [.. OfHowItComes(row), .. OfStories(reading, row), .. row.Does.SelectMany(what => OfOutcome(reading, row, what))]);
@@ -67,9 +69,13 @@ internal static class ContentRules
             MovesTerror terror => terror.Of,
             TeachesThem xp => xp.Of,
             MovesRecoveryOf recovery => recovery.Of,
+            HurtsThem hurts => hurts.Of,
             _ => null,
         };
         if (of is Affects.A or Affects.AAndB && row.Cast.A is null || of is Affects.B or Affects.AAndB && row.Cast.B is null) yield return $"it is done to {of}, and nobody is cast.";
+        if (what is HurtsThem && of is not (Affects.A or Affects.B)) yield return "it hurts one: A or B.";
+        if (what is HurtsThem && (row.Star < LeastThatHurts || row.Does.OfType<HurtsThem>().Count() > 1)) yield return $"one wound, and only from {LeastThatHurts} up.";
+        if (what is HealsSomebody && !row.When.OfType<SomebodyIsHurt>().Any()) yield return "it heals somebody: ask SomebodyIsHurt.";
         if (what is MovesFavour favour && favour.Of is null == favour.OrOf is null) yield return "favour is a faction's, or else that of any or of our land's.";
         if (what is BringsQuest quest && quest.Prize == Prize.Good != quest.Good is not null) yield return "a quest for a good says which.";
         if (what is TiesThem ties && !row.When.OfType<CouldBecomeTied>().Any(asked => asked.As == ties.As)) yield return "two become so only when they are halfway there: ask CouldBecomeTied.";

@@ -107,10 +107,10 @@ def lay(id, height, share=1):
             'stand': {'y': round(y, 3), 'skew': 0}, 'share': share, 'hidden': round(max(0, 1 - y - STRIP / high), 2), 'touched': all((hit['y'] - y) * high < STRIP - 30 for hit in hits)}
 
 
+HOW = B.read(B.HERE / 'raw/how.json')
 def now(id):
-    """Height, ground and stand as sizes.json has them; before the bulk has come to it: today's guess."""
-    its = B.read(B.HERE / 'sizes.json').get(id) or {'height': round(S.now(B.with_wide(ALL[id]))), 'ground': ground(id)}
-    return its if its.get('ground') else its | {'ground': ground(id)}
+    """Its accepted size, before its room makes it smaller (raw/how.json; sizes.json has the smaller one), and its ground; before the bulk has come to it: today's guess."""
+    return {'height': (HOW.get(id) or {'height': round(S.now(B.with_wide(ALL[id])))})['height'], 'ground': ground(id)}
 
 
 VIEW = (700, 130, 1920, 905)   # what the page and Haiku see of the game's stage of 1920 x 1080: to its right edge and down to the strip

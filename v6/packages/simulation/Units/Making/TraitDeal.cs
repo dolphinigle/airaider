@@ -14,7 +14,7 @@ internal static class TraitDeal
             return plain.Opposite is { } other && other.CompareTo(plain.Key) < 0 ? other : plain.Key;
         }));
 
-    public static Seq<Key<Trait>> Throw(Reading reading, Dice dice, Seq<Key<Trait>> promised, Taste taste) =>
+    public static Seq<Key<Trait>> Throw(Reading reading, Dice dice, Promises promised, Taste taste) =>
     [
         .. reading.The<UnitNumbers>().Traits.SelectMany(odds => OfGroups(reading, dice, odds, promised, taste)),
         Orientation(reading, dice),
@@ -23,14 +23,14 @@ internal static class TraitDeal
     /// <summary>All that are thrown; the stronger ones come only in the place of one of these.</summary>
     private static readonly Derived<TheGame, Seq<Trait>> Plain = new("plain traits", (reading, _) => reading.Defs<Trait>().Where(trait => WeakerOf(reading, trait) is null).ToSeq());
 
-    private static List<Key<Trait>> OfGroups(Reading reading, Dice dice, TraitOdds odds, Seq<Key<Trait>> promised, Taste taste)
+    private static List<Key<Trait>> OfGroups(Reading reading, Dice dice, TraitOdds odds, Promises promised, Taste taste)
     {
         int howMany = dice.Pick(odds.HowMany);
         ImmutableSortedDictionary<Key<Trait>, Key<Trait>> subjects = reading.Get(Subjects);
         List<Key<Trait>> has = [];
-        foreach (Key<Trait> trait in promised.Where(trait => odds.Groups.Contains(reading.Def(trait).Group)))
+        foreach (Key<Trait> trait in promised.Traits.Where(trait => odds.Groups.Contains(reading.Def(trait).Group)))
             if (has.Count < odds.Most && IsOpen(trait)) has.Add(trait);
-        foreach (Trait trait in dice.OneByOne(reading.Get(Plain).Where(trait => odds.Groups.Contains(trait.Group)), trait => taste.WeightOf(trait.Key)))
+        foreach (Trait trait in dice.OneByOne(reading.Get(Plain).Where(trait => odds.Groups.Contains(trait.Group) && !(promised.IsBaby && trait.IsNotInherited)), trait => taste.WeightOf(trait.Key)))
         {
             if (has.Count >= howMany) break;
             if (IsOpen(trait.Key)) has.Add(trait.Stronger is { } stronger && dice.Chance(reading.The<UnitNumbers>().Stronger) ? stronger : trait.Key);

@@ -9,6 +9,7 @@ using Misfits.Stock;
 using Misfits.TestCompany;
 using Misfits.Testing;
 using Misfits.Units;
+using Misfits.Vacation;
 using Misfits.Week;
 using Misfits.Work;
 using Xunit;
@@ -65,6 +66,14 @@ public sealed class GoalTests
         Assert.False(IsDone(game, "introduction-to-production", "swap-a-production-tile-with-another", new TilePainted(new("embassy"), 0, game.Now.Defs<Recipe>()[0].Key)));
     }
 
+    /// <summary>A step that asks about a fact and is written without it would wait for ever: nothing calls it.</summary>
+    [Fact]
+    public void EveryStepThatAsksAboutADeedIsCalledByIt()
+    {
+        TestGame game = New();
+        Assert.Contains("FightEnded", game.Now.Def(new Key<Goal>("well-prepared")).Steps.First(step => step.Name == "hit-an-enemy-with-its-weak-element").When.AwaitedFacts());
+    }
+
     [Fact]
     public void AWeekOfAFullFortGoesIntoTheGoals()
     {
@@ -79,6 +88,15 @@ public sealed class GoalTests
         Assert.True(IsDone(game, "five-stars", "reveal-a-5-relic", new Opened([.. found])));
         // The recruit isn't the one with five.
         Assert.False(IsDone(game, "five-stars", "reveal-a-5-recruit", new Opened([.. found])));
+    }
+
+    [Theory]
+    [InlineData(Standing.Merc, true)]
+    [InlineData(Standing.Thrall, false)]
+    public void TheVacationIsAMercs(Standing standing, bool isDone)
+    {
+        TestGame game = New();
+        Assert.Equal(isDone, IsDone(game, "the-first-vacation", "have-a-merc-on-vacation-for-a-week", new WasOnVacation(game.JoinsPlain(standing, "melee", 5), 1)));
     }
 
     [Theory]

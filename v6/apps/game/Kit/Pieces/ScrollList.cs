@@ -8,14 +8,13 @@ namespace Misfits.Game.Kit.Pieces;
 /// </summary>
 public sealed partial class ScrollList : Control
 {
-    private const float Bar = 24, Gap = 12, LeastHandle = 60;
     private readonly Func<Control> _make;
     private readonly Action<Control, int> _fill;
     private readonly float _rowHigh;
     private readonly List<(Control Row, int Holds)> _rows = [];
     private readonly Control _sight = new() { ClipContents = true, MouseFilter = MouseFilterEnum.Pass };
     private readonly Words _empty;
-    private float? _heldAt;
+    private readonly Rail _rail;
 
     /// <param name="make">One empty row.</param>
     /// <param name="fill">Puts what stands at a place into a row that may have held another.</param>
@@ -26,12 +25,14 @@ public sealed partial class ScrollList : Control
         SizeFlagsHorizontal = SizeFlags.ExpandFill;
         SizeFlagsVertical = SizeFlags.ExpandFill;
         _empty = new(kit, ifEmpty, TextSize.Plain) { Align = HorizontalAlignment.Center, Ink = Colours.Faint, GivesWay = true, Visible = false };
-        AddChild(_sight);
-        AddChild(_empty);
+        _rail = new(ScrollTo);
+        foreach (Control part in new Control[] { _sight, _empty, _rail }) AddChild(part);
         Resized += LayOut;
     }
 
     public int Columns { get; init; } = 1;
+    /// <summary>How far they are from each other.</summary>
+    public float Gap { get; init; } = 12;
     public int Count { get; private set; }
     /// <summary>The first that is seen for the most part.</summary>
     public int First => Math.Clamp((int)((Place + _rowHigh / 2) / Each) * Columns, 0, Math.Max(0, Count - 1));
@@ -54,7 +55,7 @@ public sealed partial class ScrollList : Control
     {
         Place = Math.Clamp(place, 0, Farthest);
         PlaceRows();
-        QueueRedraw();
+        _rail.Show(Place, Size.Y, Lines * Each - Gap);
         Scrolled?.Invoke();
     }
 
@@ -67,50 +68,20 @@ public sealed partial class ScrollList : Control
 
     public override void _GuiInput(InputEvent happened)
     {
-        if (happened is InputEventMouseButton { Pressed: true, ButtonIndex: MouseButton.WheelUp or MouseButton.WheelDown } wheel && Farthest > 0)
-        {
-            ScrollTo(Place + (wheel.ButtonIndex == MouseButton.WheelDown ? 1 : -1) * Each);
-            AcceptEvent();
-        }
-        else if (happened is InputEventMouseButton { ButtonIndex: MouseButton.Left } press) Hold(press);
-        else if (happened is InputEventMouseMotion motion && _heldAt is { } held) ScrollTo((motion.Position.Y - held) / (Size.Y - Handle) * Farthest);
-    }
-
-    public override void _Draw()
-    {
-        if (Farthest <= 0) return;
-        // The bar is drawn lying down: turned by a quarter it stands.
-        DrawSetTransform(new(Size.X, 0), MathF.PI / 2);
-        Drawn.Of("scroll-bar").Print(this, new(0, 0, Size.Y, Bar), Colours.Rest with { Ground = Colours.Sunk });
-        Rect2 handle = new(HandleAt, 1, Handle, Bar - 2);
-        Drawn.Of("scroll-handle").Print(this, handle, _heldAt is null ? Colours.Rest : Colours.Pressed);
-        Drawn.Of("scroll-grip").Stamp(this, new Rect2(handle.GetCenter() - new Vector2(14, 6), 28, 12), Colours.Ink);
-        DrawSetTransform(Vector2.Zero);
+        if (happened is not InputEventMouseButton { Pressed: true, ButtonIndex: MouseButton.WheelUp or MouseButton.WheelDown } wheel || Farthest <= 0) return;
+        ScrollTo(Place + (wheel.ButtonIndex == MouseButton.WheelDown ? 1 : -1) * Each);
+        AcceptEvent();
     }
 
     private float Each => _rowHigh + Gap;
     private int Lines => (Count + Columns - 1) / Columns;
     private float Farthest => Math.Max(0, Lines * Each - Gap - Size.Y);
-    private float Handle => Math.Max(LeastHandle, Size.Y * Size.Y / (Farthest + Size.Y));
-    private float HandleAt => Farthest <= 0 ? 0 : Place / Farthest * (Size.Y - Handle);
-
-    private void Hold(InputEventMouseButton press)
-    {
-        _heldAt = null;
-        if (press.Pressed && Farthest > 0 && press.Position.X >= Size.X - Bar)
-        {
-            bool isOnHandle = press.Position.Y >= HandleAt && press.Position.Y <= HandleAt + Handle;
-            _heldAt = isOnHandle ? press.Position.Y - HandleAt : Handle / 2;
-            if (!isOnHandle) ScrollTo((press.Position.Y - Handle / 2) / (Size.Y - Handle) * Farthest);
-        }
-        AcceptEvent();
-        QueueRedraw();
-    }
 
     private void LayOut()
     {
         if (Size.Y <= 0) return;
-        _sight.Size = new(Size.X - (Farthest > 0 ? Bar + Gap : 0), Size.Y);
+        _sight.Size = new(Size.X - (Farthest > 0 ? Rail.Wide + Gap : 0), Size.Y);
+        (_rail.Position, _rail.Size) = (new(Size.X - Rail.Wide, 0), new(Rail.Wide, Size.Y));
         _empty.Size = Size;
         // One line more than fits, for the two that are half in sight.
         int wanted = Math.Min(Count, ((int)(Size.Y / Each) + 2) * Columns);

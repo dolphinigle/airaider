@@ -1,8 +1,11 @@
 using Misfits.Core;
 using Misfits.Fort;
+using Misfits.Needs;
+using Misfits.Prestige;
 using Misfits.TestCompany;
 using Misfits.Testing;
 using Misfits.Units;
+using Misfits.Week;
 using Misfits.Work;
 using Xunit;
 using static Misfits.TestCompany.Company;
@@ -91,5 +94,26 @@ public sealed class JobsTests
         Assert.Empty(Plate(Dormitory).Seats); // its place is bought later
 
         BuildingPlateView Plate(Key<BuildingKind> building) => game.Now.JobPlates(coming: null).First(plate => plate.Building == building);
+    }
+
+    /// <summary>Beside the sign of Prestige, Control or Morale stands what the fort gets of it, and not the work behind it.</summary>
+    [Fact]
+    public void APlateShowsWhatItsSignSays()
+    {
+        Key<BuildingKind> library = new("library"), gate = new("gate"), mess = new("mess-hall");
+        TestGame game = New(library, Torture, mess);
+        Id<Unit> lore = game.Joins(Standing.Merc, "lore"), torturer = game.Joins(Standing.Merc, "intimidation");
+        game.Joins(Standing.Thrall, "melee");
+        game.Must(new GiveJob(lore, new(library, "librarian")));
+        game.Must(new GiveJob(torturer, Torturer));
+        (PlateKind, Amount) ofLibrary = Plate(library);
+        Amount? inData = game.Now.RoomData(coming: null).First(room => room.Building == gate).Numbers.First(number => number.Of == DataOf.Prestige).Number;
+        Assert.Equal((PlateKind.Control, game.Now.Control()), Plate(Torture));
+        Assert.Equal((PlateKind.Spirits, game.Now.StaffPoints(new Key<Need>("food"))), Plate(mess));
+        Seq<PrestigeFrom> counted = Assert.Single(game.Must(new EndWeek()).OfType<PrestigeCounted>()).From;
+        Assert.Equal(((PlateKind.Prestige, Of(library)), Of(gate)), (ofLibrary, inData));
+
+        (PlateKind, Amount) Plate(Key<BuildingKind> building) => game.Now.JobPlates(coming: null).First(plate => plate.Building == building).Number is { } number ? (number.Kind, number.HowMuch) : default;
+        Amount Of(Key<BuildingKind> building) => counted.First(one => one.Building == building).Amount;
     }
 }

@@ -25,7 +25,7 @@ internal static class WhatTheyDid
             if (done.SideQuest is { Asks: AsksLoan, Who: { } lent }) change.Remember(Happening.LentOut, [new(lent, RoleIn.Subject)]);
         });
         to.Hear<Wounded>((change, wounded) => change.Remember(Happening.Wounded, [new(wounded.Unit, RoleIn.Subject)], memory =>
-            change.Now.WalkNow() is { } walk && walk.Has(wounded.Unit) ? At(change.Now, memory with { About = Of(wounded.Wound) }, walk.Quest) : memory with { About = Of(wounded.Wound) }));
+            !wounded.IsAtHome && change.Now.WalkNow() is { } walk && walk.Has(wounded.Unit) ? At(change.Now, memory with { About = Of(wounded.Wound) }, walk.Quest) : memory with { About = Of(wounded.Wound) }));
         to.Hear<Healed>((change, healed) => change.Remember(Happening.Healed, WithHelper(healed.Unit, healed.By), memory => memory with { About = Of(healed.Wound) }));
         to.Hear<LessonFinished>((change, lesson) => change.Remember(Happening.LessonFinished, WithHelper(lesson.Pupil, lesson.Teacher), memory => memory with { About = new AboutSkill(lesson.Skill) }));
         to.Hear<SkillLevelRose>((change, rose) => ReachLevel(change, rose));

@@ -31,7 +31,8 @@ internal static class Printing
             Beside(change.Now, numbers, week) is { } room ? Engravings.Print(change, dice, room).ToSeq() : [],
             numbers.AtTheSide.SelectMany(what => Engravings.Print(change, dice, what)).ToSeq()));
         LeaveForTheReport(change, news.Select(one => one.Of));
-        CommentsFromAi.Ask(change, dice, week, [.. spoke, .. comments.Select(comment => comment.Says.By)]);
+        OnTheYear.Say(change, dice, week, [.. spoke, .. comments.Select(comment => comment.Says.By)]);
+        CommentsFromAi.Ask(change, week);
         change.Tell(new PaperPrinted(week));
     }
 

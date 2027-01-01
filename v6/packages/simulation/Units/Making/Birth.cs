@@ -7,6 +7,9 @@ namespace Misfits.Units;
 /// <param name="Traits">In the order in which they are to be kept: of two opposites the first one.</param>
 internal sealed record Promises(Key<People>? People, Gender? Gender, Seq<(Key<Skill> Skill, Star AtLeast)> Skills, Seq<Key<Trait>> Traits, Key<Background>? Background)
 {
+    /// <summary>A baby has nothing yet that only life brings, as a scar.</summary>
+    public bool IsBaby { get; init; }
+
     public static Promises That(Reading reading, Dice dice, Seq<Lean> leans)
     {
         Seq<Lean> hold = leans.Where(lean => dice.Chance(reading.Def(lean.Strength).Chance)).ToSeq();
@@ -29,7 +32,7 @@ internal static class Birth
         promised.People ?? dice.Pick(reading.Defs<People>(), people => people.Weight).Key,
         reading.Defs<AttributeKind>().ToImmutableSortedDictionary(attribute => attribute.Key, _ => Attribute(reading, dice)),
         SkillDeal.Throw(reading, dice, promised.Skills),
-        TraitDeal.Throw(reading, dice, promised.Traits, taste));
+        TraitDeal.Throw(reading, dice, promised, taste));
 
     private static Amount Attribute(Reading reading, Dice dice)
     {

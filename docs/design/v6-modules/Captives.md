@@ -45,6 +45,7 @@ All free, only while planning.
 
 - **Another teacher** is Training's `ChangeTeacher`, with the checks of this table.
 - **While they are being converted nobody lets them go:** stop the lesson first *(Claude's)*.
+- `Convert … instead of` a running lesson (`converting-guide/03-instead-of`): that one stops. Whoever was to become the same gives up the bed or cell held for them, and nobody who waits for one comes in between *(Claude's)*. So a captive on the way to be a merc can become a thrall instead.
 - `Convert` to a thrall will also have Units ask the AI for their words as a thrall (`AskThrallWords`), so they are here when the lesson ends. *It comes with the asks, which are not built yet.*
 - `TrainFirst` clears a `DontTrain`.
 - **Both can run in the same week,** one new merc and one new thrall at most. (4099)
@@ -80,7 +81,8 @@ Effects for the shared language: `MovesObedience`, `MovesRecovery`. Conditions: 
 |---|---|
 | Units `UnitJoined`, `StandingChanged` to captive | a new row, Obedience 0 |
 | Units `StandingChanged` from captive, `UnitLeft` | the row goes |
-| Units `StandingChanged` to captive, `UnitLeft` | the `Recovery` row goes, with its mood |
+| Units `StandingChanged` to captive, `UnitLeft` | the `Recovery` row goes, with its mood. **Whoever retires keeps it** (4157, 4159: "everything but their relic"): it stands still meanwhile *(Claude's)* |
+| Units `UnitJoined` of somebody with a `Recovery` | they are back from retirement: the mood comes back with them |
 | Training `LessonStopped` of a conversion | Work's `GiveUpBed` |
 
 ## 6. Numbers others may raise
@@ -100,7 +102,7 @@ The training work is Work's output of the Obedience Classroom, with that buildin
 - `WhyNotTrained`: obeys, marked, being converted, on the run.
 - `AftermathFor(captive, merc or thrall, teacher)`: weeks to recover, work and mood lost at first, **with the reasons (the teacher's work, every trait that counts)**.
 - `RecoveryOf(unit)`: weeks left, work and mood lost now, the same reasons.
-- `CouldConvert(captive, merc or thrall)`: every teacher who could now, the best first: somebody at home before somebody away; then the most work in Intimidation or Leadership.
+- `CouldConvert(captive, merc or thrall)`: every teacher who could, if there were a place and a bed (the list stays on the screen without them), the best first: somebody at home before somebody away; then the most work in Intimidation or Leadership.
 
 ## 8. In the week
 
@@ -218,7 +220,7 @@ Building abilities in Fort's table: *trains captives* (Obedience Classroom), *ho
 
 **Back to the pens** (D-0857): free, at once, needs a pen. Converted again, they recover anew, by the new teacher. A captive again: Obedience 0, `Train`. Their relic goes to the stock, their cell, job and lesson are free. *A 3★ thrall sent back needs all 30 again.*
 
-**On the run** (a `Duty` *escaped* in Work, written by Events): nothing can be done with them until the quest for them is over (1080). Training, conversion, sale and letting go all ask Work's `IsAway`.
+**On the run** (a `Duty` *escaped* in Work, written by Events): nothing can be done with them until the quest for them is over (1080). Training, conversion, sale and letting go all ask Work's `IsAway`; items and relics are refused too (`WhyOnTheRun`).
 
 ## 11. Changed from v5
 

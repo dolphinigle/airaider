@@ -29,9 +29,11 @@ public sealed class PlaybackTests
         QuestShow show = before.QuestShow(game.Now, game.Must(new EndWeek()))!;
         Seq<Chapter> chapters = Course.Of(show);
         Assert.IsType<Chapter.Home>(chapters[^1]);
-        Assert.Equal(show.Stops, chapters.OfType<Chapter.At>().Select(chapter => chapter.Stop));
-        // The treasure lies behind the last foes, and they lie there too.
-        Assert.All(chapters.OfType<Chapter.At>().Where(chapter => chapter.Stop is TreasureStop), chapter => Assert.IsType<FightStop>(chapter.Before));
+        Assert.Equal(show.Stops.Where(stop => stop is not TreasureStop), chapters.OfType<Chapter.At>().Select(chapter => chapter.Stop));
+        // The treasure stands behind the last foes, in their room.
+        Chapter.At last = Assert.Single(chapters.OfType<Chapter.At>(), chapter => chapter.Behind is not null);
+        Assert.IsType<FightStop>(last.Stop);
+        Assert.Equal(show.Stops[^1], last.Behind);
     }
 
     /// <summary>What stands in the strip is counted blow by blow as it is seen, and at the next door it must be what the quest says.</summary>
@@ -137,6 +139,17 @@ public sealed class PlaybackTests
         foreach (string element in new[] { "fire", "frost", "lightning", "dark", "spirit" })
             Assert.All(blows, blow => Assert.Contains($"element/{element}-{blow.Shape}", recorded));
         Assert.All(Table<FlyingSound>("flying").Select(one => one.Sound).OfType<string>(), sound => Assert.Contains(sound, recorded));
+    }
+
+    [Fact]
+    public void WhoeverTriesASkillIsHeard()
+    {
+        HashSet<string> recorded = [.. Table<SoundRow>("sounds").Select(row => row.Key)];
+        CheckSound[] checks = Table<CheckSound>("checks");
+        Assert.All(checks.SelectMany(check => check.Ready.Concat(check.Strokes)), sound => Assert.Contains(sound, recorded));
+        Assert.All(checks, check => Assert.InRange(check.Shakes, 0, 1));
+        string[] skills = [.. new TestGame(GameModules.All()).Now.Defs<Misfits.Units.Skill>().Select(skill => skill.Key.Name)];
+        Assert.DoesNotContain(skills, skill => checks.All(check => check.Key != skill));
     }
 
     private static T[] Table<T>(string name) => JsonSerializer.Deserialize<T[]>(File.ReadAllText(Path.Combine(Sounds, name + ".json")), new JsonSerializerOptions(JsonSerializerDefaults.Web))!;

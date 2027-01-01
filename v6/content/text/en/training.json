@@ -15,5 +15,9 @@
   "one-at-a-time": "One at a time here",
   "teaches-already": "{who} teaches this already",
   "teaches-themselves": "Nobody teaches themselves",
-  "too-high": "{who} can teach up to level {level}"
+  "too-high": "{who} can teach up to level {level}",
+  "waits": {
+    "away": "{who} is away",
+    "in-bed": "{who} lies in a sickbed"
+  }
 }

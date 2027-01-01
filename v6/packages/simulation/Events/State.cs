@@ -13,7 +13,7 @@ namespace Misfits.Events;
 internal sealed record Waiting(Fact Of, int Since, Rank Rank);
 
 /// <summary>In this order what came up in the same week is told. The first never waits.</summary>
-internal enum Rank { Must, OfYou, BuildingOpens, NewTier, FirstTime, MayRaid, Brewing, Begins, Ends, Epithet, Wedding, Child }
+internal enum Rank { Must, OfYou, BuildingOpens, EmbassyOpens, NewTier, FirstTime, MayRaid, Brewing, Begins, Ends, Epithet, Wedding, Child }
 
 /// <summary>One event as the newspaper told it.</summary>
 /// <param name="Story">Its number in the row, the first is 1.</param>

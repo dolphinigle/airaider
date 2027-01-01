@@ -21,7 +21,7 @@ internal sealed partial class WorkerCard : Pressable
     /// <param name="at">Where they work now, if that isn't here.</param>
     public WorkerCard(KitTools kit, PersonView who, Amount? level, string sign, string? number, Color ink, bool isAway, Line says, Key<BuildingKind>? at, Action does) : base(kit, does)
     {
-        (_paper, _isAway) = (UnitCard.PaperOf(who), isAway);
+        (_paper, _isAway) = (UnitCard.PaperOf(who.Star), isAway);
         CustomMinimumSize = Size = Whole;
         TextureFilter = TextureFilterEnum.LinearWithMipmaps;
         Tip = new(Line.Of("kit/name", ("name", who.Name)), says);

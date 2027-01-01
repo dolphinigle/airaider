@@ -17,7 +17,9 @@ from rows import CONTENT, HERE, experiment, key, stop, write_rows
 
 # The moments the Character screen shows, and how many lines of each the AI writes for somebody (Asks.md part 9).
 FROM_AI = {"skill/greeting": 1, "orders/hired": 1, "orders/put-to-bed": 1, "skill/own-page": 2, "skill/everyday-remark": 2, "skill/put-to-work": 2, "skill/sent-on-a-quest": 2, "skill/given-a-relic": 2}
-MOMENTS = {row["moment"]: row for row in json.loads((HERE / "names/moments.json").read_text())}
+ALL = json.loads((HERE / "names/moments.json").read_text())
+MOMENTS = {row["moment"]: row for row in ALL if "gone" not in row}
+GONE = {row["moment"] for row in ALL if "gone" in row}  # written, and no longer said
 
 read = lambda path: json.loads(Path(path).read_text())
 said = lambda line: line.replace("{n}", "{B}")
@@ -56,6 +58,8 @@ def main():
         if key(spoken["voice"].replace("thrall: ", "thrall-")) != voice:
             stop(f"{voice}.json is of {spoken['voice']}")
         for moment, genders in spoken["lines"].items():
+            if moment in GONE:
+                continue
             source = f"lines/{moment}"
             words[MOMENTS[moment]["key"]] = {gender: together(voice, moment, source, ones, shown.get(source, {}).get(gender)) for gender, ones in genders.items()}
         for name, genders in spoken["own"].items():

@@ -84,6 +84,33 @@ public sealed class YourMarriageTests
         Assert.Equal((new(null, false, false), false), (_game.Now.Courtship(), _game.Now.StillDue(_you, _love)));
     }
 
+    /// <summary>Their parents marry, and the two are step-family: nobody is a couple with their own.</summary>
+    [Theory]
+    [InlineData(false)]
+    [InlineData(true)]
+    public void WhoBecomesFamilyIsCourtedNoMore(bool hasProposed)
+    {
+        Id<Unit> mother = _game.Comes(Gender.Woman), father = _game.Comes(Gender.Man);
+        _game.IsParentOf(mother, _you);
+        _game.IsParentOf(father, _love);
+        _game.Must(new ChooseLoveInterest(_love));
+        _game.Are(_you, _love, new() { Status = Status.Friends });
+        if (hasProposed) _game.Must(new Propose());
+        _game.Do(change => change.Marry(mother, father));
+        Assert.Equal((new(null, false, false), false), (_game.Now.Courtship(), _game.Now.StillDue(_you, _love)));
+        Assert.Equal("relations/is-family", _game.Refused(new ChooseLoveInterest(_love)));
+    }
+
+    /// <summary>Whoever they marry next hasn't been asked.</summary>
+    [Fact]
+    public void WithANewSpouseNobodyTriesForAChildUntilToldTo()
+    {
+        _game.AreMarried(_you, _love, opinion: 50, since: 10);
+        _game.Must(new TryForAChild(true));
+        _game.Do(change => change.Leave(_love, Departure.Dismissed));
+        Assert.False(_game.Now.Courtship().TriesForAChild);
+    }
+
     [Fact]
     public void NobodyMarriesYouUnasked()
     {

@@ -19,6 +19,8 @@ public sealed class FactionsModule : Module
     {
         to.Says<MeetsFactions>();
         to.Content<Faction>("factions/factions");
+        // "The Elven Woods", as on the map.
+        to.Named<Faction>("faction", (reading, faction) => reading.NameOf(reading.Def(faction).Country));
         to.Content<FavourStep>("factions/steps");
         to.Content<RelationKind>("factions/relations");
         to.Content<TheirRow>("factions/loot");

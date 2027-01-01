@@ -218,7 +218,7 @@ public static class FullFort
     });
 
     /// <summary>Every side quest that somebody or something fits has its promise.</summary>
-    private static void PromiseAll(TestGame game)
+    public static void PromiseAll(TestGame game)
     {
         Seq<Id<Unit>> resting = game.Now.Mercs().Take(OnVacation).ToSeq();
         game.Do(TradeModule.SideQuestsCome);
@@ -355,7 +355,10 @@ public static class FullFort
                     Hungry = 0,
                     Levels = mercs.Take(Squad).Select(unit => new LevelReached(unit, new("melee"), HighestSkill)).ToSeq(),
                     LentOut = [new(mercs[0], Amount.Of(99))],
-                    Quest = new(quest.Place, game.Now.CalledOf(quest), quest.Difficulty, IsRaid: false, IsWon: true, mercs.Take(Squad).ToSeq(), mercs[0], [mercs[1]], Amount.Of(321), [new HoldingLoot(Holdings.Of(new Key<Good>("wood")), Amount.Of(12), Rarity: null)]),
+                    Quest = new(quest.Place, game.Now.CalledOf(quest), quest.Difficulty, IsRaid: false, IsWon: true, mercs.Take(Squad).ToSeq(), mercs[0], [mercs[1]], Amount.Of(321), [new HoldingLoot(Holdings.Of(new Key<Good>("wood")), Amount.Of(12), Rarity: null)])
+                    {
+                        LastFight = quest.Rooms.OfType<FightRoom>().Last().Where,
+                    },
                 });
         });
     }

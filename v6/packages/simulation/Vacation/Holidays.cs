@@ -29,7 +29,7 @@ public static class Holidays
 {
     private const int Halves = 2;
 
-    private static readonly Derived<TheGame, Seq<Guest>> Now = new("who is on vacation", (reading, _) => Fill(reading));
+    private static readonly Derived<TheGame, Seq<Guest>> Now = new("who is on vacation", (reading, _) => reading.Of(VacationState.Counted.Part).Week == reading.Week() ? InOrder(reading.Of(VacationState.Stays.Table).Select(row => new Guest(row.Key, row.Value.Place))) : Fill(reading));
 
     /// <summary>A merc or thrall without a job, a sickbed or anything else to do.</summary>
     public static bool IsIdle(this Reading reading, Id<Unit> unit) =>
@@ -82,7 +82,10 @@ public static class Holidays
             if (!change.Now.IsIdle(unit)) change.Drop(VacationState.Idle, unit);
             else if (change.Now.Row(VacationState.Idle.Table, unit) is null) change.Put(VacationState.Idle, unit, new(week));
         foreach ((Id<Unit> unit, Stay stay) in change.Now.Of(VacationState.Stays.Table)) change.Tell(new WasOnVacation(unit, week - stay.Since + 1));
+        change.Set(VacationState.Counted, new(week));
     }
+
+    private static Seq<Guest> InOrder(IEnumerable<Guest> guests) => guests.OrderBy(guest => guest.Place).ThenBy(guest => guest.Unit).ToSeq();
 
     private static void WriteDown(Change change)
     {
@@ -110,7 +113,7 @@ public static class Holidays
             int takes = Takes(reading, unit), place = 1 + (takes < Halves && Array.IndexOf(free, takes) is var half and >= 0 ? half : Array.IndexOf(free, Halves));
             if (place > 0) Give(unit, place);
         }
-        return guests.OrderBy(guest => guest.Place).ThenBy(guest => guest.Unit).ToSeq();
+        return InOrder(guests);
 
         void Give(Id<Unit> unit, int place)
         {

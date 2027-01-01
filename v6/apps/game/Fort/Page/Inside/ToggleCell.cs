@@ -30,7 +30,6 @@ internal sealed partial class ToggleCell : Control
     /// <summary>The good, whether it runs, and what it takes of what is there.</summary>
     private sealed partial class Main : Pressable
     {
-        private const int SmallestNumber = 12;
         private readonly ToggleView _toggle;
 
         public Main(KitTools kit, ToggleView toggle, GoodView? good, Vector2 size, Action does) : base(kit, does)
@@ -65,7 +64,7 @@ internal sealed partial class ToggleCell : Control
             else
             {
                 Color ink = toggle.State == ToggleState.Out ? Colours.Bad : toggle.State == ToggleState.On ? Colours.Ink : Colours.Faint;
-                AddChild(new Words(Numbers.Rounded(good?.Stock ?? Amount.Zero), TextSize.Strong, Weight.Heavy) { Ink = ink, GivesWay = true, Least = SmallestNumber, Position = new(left, 8), Size = new(wide, 36) });
+                AddChild(new Words(Numbers.Short(good?.Stock ?? Amount.Zero), TextSize.Strong, Weight.Heavy) { Ink = ink, GivesWay = true, Position = new(left, 8), Size = new(wide, 36) });
                 AddChild(new Words(toggle.State == ToggleState.Off ? kit.Book.Say(Line.Of("fort-page/inside/off")) : Numbers.Change(-toggle.Now.Takes), TextSize.Small, Weight.Bold) { Ink = ink, GivesWay = true, Position = new(left, 42), Size = new(wide, 28) });
             }
         }

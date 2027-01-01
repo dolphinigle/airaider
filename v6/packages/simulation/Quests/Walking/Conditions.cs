@@ -20,7 +20,10 @@ public sealed record NobodyWasHurt : Condition;
 public sealed record HadTheRightItem : Condition;
 
 /// <summary>What was told is a fight in which a foe was hit where it is weak.</summary>
-public sealed record WeakSpotWasHit : Condition;
+public sealed record WeakSpotWasHit : Condition
+{
+    protected override string IsAbout => nameof(FightEnded);
+}
 
 /// <summary>A quest on the board asks for a skill.</summary>
 public sealed record QuestAsksForSkill : Condition;

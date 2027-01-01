@@ -70,6 +70,22 @@ public sealed class BattlesTests
         Assert.Equal(["6.7 S1: F1 -36.00, F1 poisoned by 26.64 for 3", "7.0 F1 hurts 8.88 by S1", "8.0 F1 hurts 8.88 by S1", "9.0 F1 hurts 8.88 by S1"], record.Told(1, 12));
     }
 
+    /// <summary>The second's damage is told once, by whoever did the most of it; whose poison took the last HP has felled them.</summary>
+    [Fact]
+    public void TheLastPoisonFells()
+    {
+        string[] told = TwoPoisons(hp: 82).Told(7, 7);
+        Assert.Equal(["7.0 F1 hurts 10.00 by S1", "7.0 F1 falls by S2"], told);
+    }
+
+    [Fact]
+    public void WhoRisesFeelsTheRestOfThePoison() =>
+        Assert.Equal(["7.0 F1 hurts 5.00 by S1", "7.0 F1 rises with 77.00", "7.0 F1 hurts 8.88 by S2"], TwoPoisons(hp: 77, "undying").Told(7, 7));
+
+    // Each strikes for 36, and has 8.88 a second more in them.
+    private static BattleRecord TwoPoisons(double hp, params string[] mods) =>
+        Fights.Fought([Fights.Ours(hit: 60, move: "dot", cooldown: 10_000), Fights.Ours(hit: 60, move: "dot", cooldown: 10_000)], [Fights.Theirs(hp: hp, cooldown: 60_000)], mods, first: 30_000);
+
     [Fact]
     public void WhoIsPushedAwayWaits()
     {

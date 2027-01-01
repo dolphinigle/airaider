@@ -81,7 +81,7 @@ The spoiling rate is **divided** by it: with 150% a third less spoils.
 
 - `HeldShare`: Prestige held ÷ in use, at most 100%; 100% when nothing is in use. Needs asks it; whether a week of grace covers it, Prestige decides.
 - `SpoilRate(holding)`, `WillSpoil(holding)`: with today's stock, for the details.
-- `ThisWeek(good)`, `LastWeek(good)`: the page of the book, with its entries in order for the goods bar. **How much of a good is needed is `Wanted`,** never less than `Used` (1232: a short good's use stops at what was there).
+- `ThisWeek(good)`, `LastWeek(good)`: the page of the book, with its entries in order for the goods bar. **How much of a good is needed is `Wanted`,** never less than `Used` (1232: a short good's use stops at what was there). A toggle or a tile that found nothing of it still says how much it wanted, a tile as if nothing had been short and the tiles before it had taken their work.
 
 **Not here:** "lasts 3 weeks" and "buy a week more" come from Week's forecast, in Views.
 

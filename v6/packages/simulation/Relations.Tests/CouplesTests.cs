@@ -10,6 +10,35 @@ namespace Misfits.Relations.Tests;
 
 public sealed class CouplesTests
 {
+    /// <summary>Step-brothers and step-sisters are no lovers; and two whose children are married are family already.</summary>
+    [Fact]
+    public void AWeddingPartsTheLoversItMakesFamilyOf()
+    {
+        TestGame game = Company.New();
+        Id<Unit> mother = game.Comes(Gender.Woman), father = game.Comes(Gender.Man), hers = game.Comes(Gender.Woman), his = game.Comes(Gender.Man);
+        game.IsParentOf(mother, hers);
+        game.IsParentOf(father, his);
+        game.Are(hers, his, game.Lovers());
+        Seq<Fact> told = game.Do(change => change.Marry(mother, father));
+        BrokeUp parted = Assert.Single(told.OfType<BrokeUp>());
+        Assert.Equal(PairOf.These(hers, his), PairOf.These(parted.Leaver, parted.Left));
+        Assert.Equal((RomanceStage.FormerLovers, false), (game.Now.PairAt(hers, his).Romance!.Stage, game.Now.MayPair(hers, his)));
+    }
+
+    [Fact]
+    public void WhoseChildrenAreMarriedAreNoCouple()
+    {
+        TestGame game = Company.New();
+        Id<Unit> mother = game.Comes(Gender.Woman), father = game.Comes(Gender.Man), hers = game.Comes(Gender.Woman), his = game.Comes(Gender.Man);
+        game.IsParentOf(mother, hers);
+        game.IsParentOf(father, his);
+        Assert.True(game.Now.MayPair(mother, father));
+        game.Do(change => change.Marry(hers, his));
+        Assert.Equal((false, false), (game.Now.MayPair(mother, father), game.Now.MayPair(father, mother)));
+        game.Are(mother, father, game.Lovers(stage: RomanceStage.Engaged));
+        Assert.False(game.Now.StillDue(mother, father));
+    }
+
     private const int Weeks = 600;
     private readonly TestGame _game = Company.New();
 

@@ -247,4 +247,28 @@ public sealed class GrowingUpTests
     {
         while (_game.Now.Week() < week) _game.Do(CalendarModule.WeekTurns);
     }
+
+    /// <summary>From the roll to the day they come home, whoever the other parent was.</summary>
+    [Fact]
+    public void YouHaveOneChildAwayAtATime()
+    {
+        Id<Unit> you = _game.YouCome(Gender.Man), first = _game.Comes(Gender.Woman), second = _game.Comes(Gender.Woman);
+        _game.AreMarried(you, first, opinion: 90, since: 10);
+        _game.Must(new TryForAChild(true));
+        Id<Child> child = Until<ExpectingDue>(() => _game.Think(you, first, 100)).Child;
+        for (int stage = 0; stage < 3; stage++)
+        {
+            _game.Do(change => change.ChildGoesOn(child));
+            if (stage < 2) _ = stage == 0 ? (Fact)Until<BirthDue>() : Until<BirthdayDue>();
+        }
+        Assert.Equal(ChildStage.Away, _game.Now.Child(child).Stage);
+        _game.Do(change => change.Leave(first, Departure.Dismissed));
+        _game.AreMarried(you, second, opinion: 90, since: 10);
+        _game.Must(new TryForAChild(true));
+        for (int week = 0; week < 40; week++)
+        {
+            _game.Think(you, second, 100);
+            Assert.Empty(_game.MeetAWeek().OfType<ExpectingDue>());
+        }
+    }
 }

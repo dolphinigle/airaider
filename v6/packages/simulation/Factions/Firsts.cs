@@ -39,7 +39,10 @@ public static class Firsts
         return true;
     }
 
-    /// <summary>It is there or on its way.</summary>
-    internal static bool IsSent(this Bond bond, Teaches what) =>
-        bond.Blueprints.ContainsKey(what) || bond.Firsts.Any(first => first.What.Kind == (what == Teaches.People ? FirstKind.PeopleBlueprint : FirstKind.BuildingBlueprint));
+    /// <summary>It is there or on its way, and be it that it was begun for more favour than there is now.</summary>
+    internal static bool IsSent(this Bond bond, Teaches what)
+    {
+        (FirstKind first, RewardKind reward) = what == Teaches.People ? (FirstKind.PeopleBlueprint, RewardKind.PeopleBlueprint) : (FirstKind.BuildingBlueprint, RewardKind.BuildingBlueprint);
+        return bond.Blueprints.ContainsKey(what) || bond.Firsts.Any(one => one.What.Kind == first) || bond.People.Saved.Any(one => one.Kind == reward);
+    }
 }

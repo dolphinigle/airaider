@@ -65,10 +65,11 @@ public static class RelicMaking
     }
 
     /// <summary>A thing of its strongest effect; of two as strong, of the one that comes more seldom.</summary>
-    internal static Key<RelicThing> DealThing(this Reading reading, Dice dice, Seq<OwnEffect> effects)
+    /// <param name="instead">What it was until now: it becomes another.</param>
+    internal static Key<RelicThing> DealThing(this Reading reading, Dice dice, Seq<OwnEffect> effects, Key<RelicThing>? instead = null)
     {
         OwnEffect shown = effects.OrderByDescending(own => own.Star).ThenBy(own => reading.Def(own.Effect).Weight).First();
-        return dice.Pick(reading.At(Things, (shown.Effect, Math.Max(FewestOfThing, shown.Star.Whole)))).Key;
+        return dice.Pick(reading.At(Things, (shown.Effect, Math.Max(FewestOfThing, shown.Star.Whole))).Where(thing => thing.Key != instead).ToSeq()).Key;
     }
 
     private static Rarity RarityAt(Reading reading, Star star) => reading.Defs<Rarity>().Single(rarity => rarity.Order == star.Halves - Star.Lowest.Halves + 1);

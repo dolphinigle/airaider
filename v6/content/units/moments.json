@@ -58,7 +58,8 @@
   {"key": "boss/western-kingdom", "who": ["merc", "thrall"], "about": "Western Kingdom"},
   {"key": "boss/wolfkin-tribes", "who": ["merc", "thrall"], "about": "Wolfkin Tribes"},
   {"key": "boss/zombies", "who": ["merc", "thrall"], "about": "Zombies"},
-  {"key": "curio/step-up", "who": ["merc", "thrall"], "clip": "leave-it-to-me", "about": "Stepping up to a curio | Whatever it is: a chest, a person, an animal"},
+  {"key": "curio/person", "who": ["merc", "thrall"], "clip": "leave-it-to-me", "about": "road/A person | Said to them, face to face"},
+  {"key": "curio/thing", "who": ["merc", "thrall"], "clip": "leave-it-to-me", "about": "road/A thing or an animal | Anything in the road that is no person"},
   {"key": "envoy/catfolk", "who": ["merc"], "about": "Catfolk envoy | A charming dealer"},
   {"key": "envoy/dragon-throne", "who": ["merc"], "about": "Dragon Throne envoy | Very haughty"},
   {"key": "envoy/eastern-empire", "who": ["merc"], "about": "Eastern Empire envoy | Too polite to say it's bad"},
@@ -317,5 +318,15 @@
   {"key": "week/week-without-a-job", "who": ["merc", "thrall"], "about": "A week without a job"},
   {"key": "week/winter-comes", "who": ["merc", "thrall"], "about": "Winter comes"},
   {"key": "week/worse-mood", "who": ["thrall"], "about": "A worse mood | A thrall's fear went up"},
-  {"key": "week/you-sent-somebody-away", "who": ["merc", "thrall"], "about": "You sent somebody away"}
+  {"key": "week/you-sent-somebody-away", "who": ["merc", "thrall"], "about": "You sent somebody away"},
+  {"key": "year/best-fighter", "who": ["merc", "thrall"], "clip": "pleased", "about": "I am Best Fighter | They dealt the most damage"},
+  {"key": "year/best-loaner", "who": ["merc"], "clip": "pleased", "about": "I am Best Loaner | A merc, lent out for the most gold"},
+  {"key": "year/best-thrall", "who": ["thrall"], "clip": "pleased", "about": "I am Best Thrall | A thrall, the most work done"},
+  {"key": "year/best-worker", "who": ["merc"], "clip": "pleased", "about": "I am Best Worker | A merc, the most work done"},
+  {"key": "year/good", "who": ["merc", "thrall"], "clip": "pleased", "about": "A good year | On the front, beside READ MORE"},
+  {"key": "year/hard", "who": ["merc", "thrall"], "clip": "sad", "about": "A hard year | On the front, beside READ MORE"},
+  {"key": "year/most-hurt", "who": ["merc", "thrall"], "clip": "telling", "about": "I am Most Hurt | They were wounded the most"},
+  {"key": "year/quick-thinker", "who": ["merc", "thrall"], "clip": "pleased", "about": "I am Quick Thinker | They passed the most checks on the way"},
+  {"key": "year/rising-star", "who": ["merc", "thrall"], "clip": "pleased", "about": "I am Rising Star | They learned the most"},
+  {"key": "year/toughest", "who": ["merc", "thrall"], "clip": "pleased", "about": "I am Toughest | They took the most damage"}
 ]

@@ -72,6 +72,7 @@ Effect: none. Condition: `IsInLesson` (as pupil or teacher).
 |---|---|
 | Units `UnitLeft`, `StandingChanged` | their lessons end |
 | Units `LaidUp` | their lessons end (1422) |
+| Units `SkillForgotten` | the lesson ends if it was taught with that skill |
 
 ## 6. Numbers others may raise
 
@@ -84,9 +85,10 @@ Effect: none. Condition: `IsInLesson` (as pupil or teacher).
 ## 7. Worked out
 
 - `ProspectOf(lesson)`: runs, or why it waits; how far it can come; XP a week; weeks left. A conversion's is Captives' own.
-- `CouldTeach(pupil, skill)`: everybody who could, how far, how long, whose work stops.
+- `CouldTeach(pupil, skill, goal)`: everybody who could, how far, how long, whose work stops; with a goal, no further than that. Whoever teaches the pupil already is one of them.
+- `WhyNotThem` (why it can't be these two), `WhyNoRoom` (why there is no place, or no bed) and `CouldStopFor`: each running lesson that would make room by stopping.
 - `BestTeacher(pupil, skill)`: takes them furthest; then quickest; then has no job; then is the least skilled *(Claude's, accepted: 3424)*.
-- `CouldLearn(unit)`: for each skill the level a lesson could reach now, or why none (star, Morale or Terror, nobody better).
+- `CouldLearn(unit)`: for each skill the level a lesson could reach now, or why none (star, Morale or Terror, nobody better). **It is offered as far as the stars carry it easily,** above that one level at a time; `Most` is how far it could go at all *(Claude's: [v6-screens.md](../v6-screens.md) "Teaching")*.
 - `BestLesson(unit)`: the one that brings most work a week; the main skill counts 3 times, a fighting skill 2 *(Claude's, accepted)*.
 - `MostToGain`: the opening order of the teaching screen, by that.
 
@@ -123,7 +125,7 @@ The two buildings carry the ability `Teaches` in Fort's table; `content/training
 - **XP** = 10 × the teacher's work, never more than needed to reach the goal, never multiplied by 4. Past the pupil's star cap it is cut like all XP.
 - **Goal** = the lower of target and teacher's own level.
 - *The teacher's work is 5.5, the Exercise Yard at tier 3 gives × 1.2: 6.6, so 66 XP. A pupil from 5 to 8 needs 108 − 39 = 69: two weeks, the second gives 3.*
-- **What Morale or Terror carries** is read from Units' `Carried`, the higher of `Now` and `Next` (1088). *In planning,* the screens ask these values on the state as it is after `ForeseeSpirits`, so what they promise is what End week does. *Carried 6 now, 8 next week: a lesson from 6 runs.*
+- **What Morale or Terror carries** is read from Units' `Carried`, the higher of `Now` and `Next` (1088). The lesson is paid by what was carried as it was seated (`Carried`), though Morale may have fallen when the week ends. *In planning,* the screens ask these values on the state as it is after `ForeseeSpirits`, so what they promise is what End week does. *Carried 6 now, 8 next week: a lesson from 6 runs.*
 - Both jobs stand empty that week; both go back to them by themselves (3428).
 - **It ends** at End week, when the pupil has reached the goal. No popup: a row in the week's report (3386, 3438). The report has a row for every lesson, finished or going on.
 

@@ -11,7 +11,7 @@ public static class Pairing
         a != b && reading.IsOfTheCompany(a) && reading.IsOfTheCompany(b)
         && (reading.Unit(a).Standing == Standing.Merc || reading.Unit(b).Standing == Standing.Merc)
         && reading.KinTie(a, b) is null
-        && !IsStepFamily(reading, a, b) && !IsStepFamily(reading, b, a)
+        && !reading.AreStepFamily(a, b) && !AreTheirChildrenMarried(reading, a, b)
         && !SawThemLeave(reading, a, b) && !SawThemLeave(reading, b, a);
 
     /// <summary>Who shares their life now, here in the company.</summary>
@@ -19,6 +19,16 @@ public static class Pairing
 
     /// <summary>A couple, and be it with somebody who is retired: they want nobody else.</summary>
     internal static bool IsTaken(this Reading reading, Id<Unit> unit) => reading.EverySideOf(unit).Any(side => side.Pair.IsCouple);
+
+    internal static bool AreStepFamily(this Reading reading, Id<Unit> a, Id<Unit> b) => IsStepFamily(reading, a, b) || IsStepFamily(reading, b, a);
+
+    /// <summary>A wedding of these two would make step-family of a married couple.</summary>
+    private static bool AreTheirChildrenMarried(Reading reading, Id<Unit> a, Id<Unit> b)
+    {
+        if (reading.PersonOf(a) is not { } one || reading.PersonOf(b) is not { } other) return false;
+        Seq<Id<Person>> theirs = reading.ChildrenOf(other);
+        return reading.ChildrenOf(one).Any(child => reading.Person(child).MarriedTo.Any(theirs.Contains));
+    }
 
     /// <summary>The other is or was a partner of one of their parents, or a child of such a partner.</summary>
     private static bool IsStepFamily(Reading reading, Id<Unit> child, Id<Unit> other)

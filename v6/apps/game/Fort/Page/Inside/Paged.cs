@@ -11,6 +11,17 @@ internal static class Paged
 {
     private const float Gap = 10, Foot = 56, Sign = 48;
 
+    /// <summary>How many have room there without pages.</summary>
+    public static int Holds(Vector2 where, Vector2 each) => Math.Max(1, (int)((where.X + Gap) / (each.X + Gap))) * (int)((where.Y + Gap) / (each.Y + Gap));
+
+    /// <summary>How high cards are that may stretch: as high as there is room for, when as many of them are seen as can be.</summary>
+    public static float HighOf(int count, float wide, float least, float most, Vector2 where)
+    {
+        float left = where.Y - (Holds(where, new(wide, least)) < count ? Foot : 0);
+        int inARow = Holds(new(where.X, least), new(wide, least)), rows = Math.Min((int)((left + Gap) / (least + Gap)), (count + inARow - 1) / inARow);
+        return rows < 1 ? least : Math.Min(most, (left + Gap) / rows - Gap);
+    }
+
     /// <param name="first">The first that is seen.</param>
     /// <param name="make">The card of one of them.</param>
     public static void Lay(KitTools kit, Control on, int count, Vector2 each, Rect2 where, int first, Action<int> turns, Func<int, Control> make)

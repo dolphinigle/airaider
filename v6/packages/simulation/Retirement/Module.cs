@@ -33,6 +33,11 @@ public sealed class RetirementModule : Module
             // Their epilogue is kept for the day they do retire, and its answer still comes in.
             if (back.By == Departure.Retired) change.ChangeNews(news => news with { Leaver = null });
         });
+        to.Hear<UnitLeft>((change, left) =>
+        {
+            // They were to retire as the week ends, and something else came first.
+            if (left.By != Departure.Retired) change.ChangeNews(news => news.Leaver?.Unit == left.Unit ? news with { Leaver = null } : news);
+        });
         to.Hear<UnitForgotten>((change, gone) => change.Drop(RetirementState.Epilogues, gone.Unit));
         AddRequests(to);
     }

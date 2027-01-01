@@ -32,7 +32,7 @@ public static class QuestShown
             Route = left.Quest.Rooms.Select(room => QuestBoards.Stop(before, room)).ToSeq(),
             Prizes = left.Quest.Rooms.Index().SelectMany(room => Prizes(before, room.Item).Select(loot => new PrizeView(room.Index, loot))).ToSeq(),
             Mods = left.Quest.Mods.Select(mod => Mod(before, mod)).ToSeq(),
-            Conditions = left.Quest.Conditions.Select(on => QuestBoards.Condition(before, on)).ToSeq(),
+            Conditions = left.Quest.Conditions.Select(on => QuestBoards.Condition(before, left.Quest, on)).ToSeq(),
             Walks = before.Retrace(left, facts),
             Foes = before.NameOf(place.Enemy),
         };
@@ -62,7 +62,7 @@ public static class QuestShown
         };
     }
 
-    private static ModView Mod(Reading reading, Key<FoeMod> mod, Star? star = null) => new(mod, reading.NameOf(mod), reading.AboutMod(mod), star);
+    private static ModView Mod(Reading reading, Key<FoeMod> mod, Star? star = null) => new(mod, reading.NameOf(mod), reading.AboutMod(mod, star), star);
 
     private static IEnumerable<LearnedView> Learned(Reading before, Reading after, SquadLeft left, Seq<Fact> facts)
     {
@@ -145,13 +145,12 @@ public static class QuestShown
             SkillUsed used = new(tried.By, tried.Skill);
             _used++;
             Amount? xp = !_counted.Add(used) ? null : facts.OfType<XpGained>().FirstOrDefault(one => one.Unit == tried.By && one.Skill == tried.Skill && one.From == Teacher.Quest)?.Xp;
-            // In the fort there stands nothing of that place.
-            Curio? curio = left.Quest.Origin == Origin.AtHome ? null : place.Curios.First(one => one.Key == room.Curio || one.Other == room.Curio);
+            Curio? curio = reading.CurioAt(left.Quest, room);
             CurioSkill how = curio?.Skills.FirstOrDefault(one => one.Skill == room.Skill) ?? new(room.Skill, CurioPose.Work);
             return new(tried.Room, Where(room), Said(SaidWhen.BeforeRoom, tried.Room), Said(SaidWhen.AfterRoom, tried.Room), _hp, tried.HpAfter,
                 curio is null ? null : $"{place.Picture}-{room.Curio}", curio is null ? null : new(curio.Is, curio.Sounds, VoiceOf(curio, room.Curio)), how, tried.By, tried.Skill, tried.Chance, tried.IsPassed, xp > Amount.Zero ? xp : null)
             {
-                Level = reading.WorkingLevel(tried.By, tried.Skill).Total,
+                Level = tried.Level,
                 Against = left.Quest.Level,
                 Prize = room is PrizeRoom prize ? LootView.Of(reading, prize.Prize) : null,
                 Hazard = (room as HazardRoom)?.Hazard,

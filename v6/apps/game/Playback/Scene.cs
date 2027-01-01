@@ -15,9 +15,7 @@ internal enum Afterwards
 {
     /// <summary>They stand as before, and the bubble goes.</summary>
     Nothing,
-    /// <summary>They stay in the pose they said it in.</summary>
-    ThePoseRemains,
-    /// <summary>And what they said stays there to read.</summary>
+    /// <summary>They stay in the pose they said it in, and what they said stays there to read.</summary>
     ItRemains,
 }
 
@@ -27,11 +25,13 @@ internal enum Afterwards
 /// </summary>
 internal abstract partial class Scene : Control
 {
-    protected const double Fades = .35;
-    private const double BetweenTwo = .09, AfterALine = .12, EachGain = 1.1;
+    protected const double Fades = .15;
+    private const double BetweenTwo = .06, AfterALine = .06, EachGain = .9, SpeaksAfter = .3, StillReads = .5;
     private const float MoonWide = 560;
     // They walk so many points of the stage in a second, a step is so many centimetres long, and so wide is somebody with all they carry.
-    private const float Speed = 750, StepLong = 84, Broad = 260;
+    private const float Speed = 1450, StepLong = 130, Broad = 260;
+    // So much of a walk they take to be as fast as they go, and to stop.
+    private const float Starts = .18f, Brakes = .35f;
     private const float OverTheBars = 70, Edge = 24, StepVolume = .5f;
     // Between the route and the strip with the squad; where there is neither, all of the page.
     private static readonly Rect2 OnTheWay = new(Edge, 150, BattleStage.Wide - 2 * Edge, BattleStage.Floor - 150);
@@ -39,19 +39,21 @@ internal abstract partial class Scene : Control
 
     private readonly ColorRect _dark = new() { Color = Colors.Black, Size = new(BattleStage.Wide, BattleStage.High), MouseFilter = MouseFilterEnum.Ignore };
     private readonly string? _step;
+    // Where each of them stands when they have stopped, and when that is.
+    private readonly Dictionary<Actor, (float X, double When)> _stops = [];
+    private double _spoken = -1, _written, _last, _stays;
+    private bool _isLeaving;
 
     /// <param name="step">How steps sound here.</param>
     /// <param name="behind">What is seen before the sky where the place's picture is open.</param>
-    /// <param name="goesOn">It is the room one has been looking at: it doesn't get light anew.</param>
-    protected Scene(PlayTools tools, StagePlace place, IReadOnlyList<StageFoe> foes, string? step, Node2D? behind = null, Standing? stands = null, bool goesOn = false)
+    protected Scene(PlayTools tools, StagePlace place, IReadOnlyList<StageFoe> foes, string? step, Node2D? behind = null, Standing? stands = null)
     {
         (Tools, _step) = (tools, step);
         (Size, MouseFilter) = (new(BattleStage.Wide, BattleStage.High), MouseFilterEnum.Ignore);
         AddChild(Stage = new(tools.Kit, place, tools.Squad, foes, tools.Sharpness, Outside(tools, behind), stands) { MouseFilter = MouseFilterEnum.Ignore });
         AddChild(Front);
         AddChild(_dark);
-        if (goesOn) _dark.Modulate = Colors.Transparent;
-        else Time.Over(0, Fades, share => _dark.Modulate = new(1, 1, 1, 1 - share));
+        Time.Over(0, Fades, share => _dark.Modulate = new(1, 1, 1, 1 - share));
     }
 
     public Timeline Time { get; } = new();
@@ -61,6 +63,10 @@ internal abstract partial class Scene : Control
     protected BattleStage Stage { get; }
     /// <summary>What lies before everybody: words, cards.</summary>
     protected Control Front { get; } = new() { MouseFilter = MouseFilterEnum.Ignore };
+    /// <summary>One has come to that stop of the way, in the same room.</summary>
+    public event Action<int>? Comes;
+    protected void ComesTo(int stop) => Comes?.Invoke(stop);
+
     /// <summary>When the next thing happens, as the scene is made.</summary>
     protected double At { get; set; }
 
@@ -78,31 +84,80 @@ internal abstract partial class Scene : Control
     protected Actor Ours(int place) => Stage[new(Side.Squad, place)];
     protected IEnumerable<int> Places => Enumerable.Range(0, Tools.Squad.Count);
 
-    /// <summary>They come from the left to where they stand.</summary>
-    protected void WalkIn()
+    /// <summary>They come from the left to where they stand. What comes next begins while they still walk (D-1103 point 4350).</summary>
+    /// <param name="ahead">Who goes on beyond their place, and how far.</param>
+    protected void WalkIn((int Place, float By)? ahead = null)
     {
         float from = -(Places.Max(place => Ours(place).Home.X) + Broad);
-        // From the first picture on: while it gets light nobody stands where they haven't come to yet (D-1103 point 4345).
-        foreach (int place in Places) Ours(place).Position = Ours(place).Home + new Vector2(from, 0);
-        Walk(from, 0);
+        double last = At;
+        foreach (int place in Places)
+        {
+            // From the first picture on: while it gets light nobody stands where they haven't come to yet (D-1103 point 4345).
+            Ours(place).Position = Ours(place).Home + new Vector2(from, 0);
+            last = Math.Max(last, Walk(Ours(place), from, ahead is var (one, by) && one == place ? by : 0, At + place * BetweenTwo, starts: 0, Brakes));
+        }
+        Steps(At, last - At, from);
+        At += SpeaksAfter;
     }
 
-    /// <summary>They go on to the right until nobody is left on the screen.</summary>
-    protected void WalkOut() => Walk(0, BattleStage.Wide - Places.Min(place => Ours(place).Home.X) + Broad);
-
-    protected void WalkOne(Actor who, float from, float to, double seconds, double begins) => Time.Over(begins, seconds, share =>
+    /// <summary>They go on to the right. As soon as the first is at the edge one looks at the next place; what was said last is read to its end meanwhile.</summary>
+    protected void WalkOut()
     {
-        who.Position = new(who.Home.X + Mathf.Lerp(from, to, share), who.Home.Y);
-        if (share >= 1) who.Take("idle");
-        else
+        float first = Places.Max(place => StopOf(Ours(place))), last = Places.Min(place => StopOf(Ours(place))), far = BattleStage.Wide + Broad - last;
+        // As far as the first has to go, at full speed but for how they start.
+        double takes = (BattleStage.Wide - first) / Speed + far / Speed * Starts / 2, begins = At == _spoken ? Math.Max(Math.Min(_written, At), At - takes) : At;
+        begins = Math.Max(Math.Max(begins, _stays), Places.Max(place => _stops.TryGetValue(Ours(place), out (float X, double When) stop) ? stop.When : 0));
+        Time.At(begins, () => _isLeaving = true);
+        foreach (int place in Places)
         {
-            who.LooksLeft = to < from;
-            who.Walk(share * Math.Abs(to - from) / who.Centimetre / StepLong);
+            float from = StopOf(Ours(place)) - Ours(place).Home.X;
+            Walk(Ours(place), from, from + far, begins, Starts, brakes: 0);
         }
-    });
+        Steps(begins, takes, far);
+        At = Math.Max(At, begins + takes);
+    }
+
+    /// <summary>One of them goes to another place from where they are, as soon as they stand there.</summary>
+    protected void GoesTo(int place, float beside)
+    {
+        Actor who = Ours(place);
+        float from = StopOf(who) - who.Home.X;
+        double begins = Math.Max(At, StopsAt(who));
+        Steps(begins, Walk(who, from, beside, begins, Starts, Brakes) - begins, beside - from);
+    }
+
+    /// <summary>Nobody leaves before then.</summary>
+    protected void StayUntil(double when) => _stays = Math.Max(_stays, when);
+
+    private float StopOf(Actor who) => _stops.TryGetValue(who, out (float X, double When) stop) ? stop.X : who.Home.X;
+    /// <summary>When they have stopped walking.</summary>
+    protected double StopsAt(Actor who) => _stops.TryGetValue(who, out (float X, double When) stop) ? stop.When : 0;
+
+    /// <returns>When they are there.</returns>
+    private double Walk(Actor who, float from, float to, double begins, float starts, float brakes)
+    {
+        double seconds = Math.Max(.01, Math.Abs(to - from) / (Speed * Curves.OfFullSpeed(starts, brakes)));
+        _stops[who] = (who.Home.X + to, begins + seconds);
+        Time.Over(begins, seconds, share =>
+        {
+            float gone = Curves.Walks(share, starts, brakes);
+            who.Position = new(who.Home.X + Mathf.Lerp(from, to, gone), who.Home.Y);
+            if (share >= 1) who.Take("idle");
+            else
+            {
+                who.LooksLeft = to < from;
+                who.Walk(gone * Math.Abs(to - from) / who.Centimetre / StepLong);
+            }
+        });
+        return begins + seconds;
+    }
+
+    /// <summary>The scene isn't over before then, though the next thing may already happen.</summary>
+    protected void LastsUntil(double when) => _last = Math.Max(_last, when);
 
     protected void GoDark()
     {
+        At = Math.Max(At, _last);
         Time.Over(At, Fades, share => _dark.Modulate = new(1, 1, 1, share));
         At += Fades;
     }
@@ -128,26 +183,36 @@ internal abstract partial class Scene : Control
     {
         SpeechBubble? bubble = null;
         double stays = SpeechBubble.Stays(words.Says), until = At + stays;
+        // Whoever still walks takes the face that goes with it as they stop.
+        double stops = StopsAt(who);
+        if (pose is not null) Time.At(Math.Min(Math.Max(At, stops), until), () => who.Take(pose));
         Time.At(At, () =>
         {
-            if (pose is not null) who.Take(pose);
             bubble = new(words.Says, Bubbles);
             Front.AddChild(bubble);
-            bubble.Stand(Stage.OnPage(who.Above) - new Vector2(0, HasBars ? OverTheBars : 0), RoomFor(who));
+            Stand(StopOf(who) - who.Position.X);
             who.IsSpeaking = true;
             if (ribbon is var (name, cloth)) bubble.AddChild(new NameRibbon(name, cloth, bubble.Size.X));
             if (words.Expression is { } how) Tools.Heard?.Say(voice, how.Name, cutsIn: true);
         });
         double last = then == Afterwards.ItRemains ? stays - SpeechBubble.Goes : stays;
-        Time.Over(At, stays, share => bubble!.Live(Math.Min(share * stays, last)));
+        Time.Over(At, stays, share =>
+        {
+            bubble!.Live(Math.Min(share * stays, last));
+            if (_isLeaving && share < 1) Stand(0);
+        });
         Time.At(At + SpeechBubble.Grows + SpeechBubble.WritesFor(words.Says), () => who.IsSpeaking = false);
         Time.Step(At, until);
         Time.At(until, () =>
         {
             if (then != Afterwards.ItRemains) bubble!.QueueFree();
-            if (pose is not null && then == Afterwards.Nothing) who.Take("idle");
+            if (pose is not null && then == Afterwards.Nothing && !_isLeaving) who.Take("idle");
         });
-        At = until + AfterALine;
+        _written = At + SpeechBubble.Grows + SpeechBubble.WritesFor(words.Says) + StillReads;
+        _spoken = At = until + AfterALine;
+
+        // Over where they will stand, or where they are as they leave.
+        void Stand(float ahead) => bubble!.Stand(Stage.OnPage(who.Above + new Vector2(ahead, 0)) - new Vector2(0, HasBars ? OverTheBars : 0), RoomFor(who));
     }
 
     /// <summary>How large what they say is written here.</summary>
@@ -157,28 +222,29 @@ internal abstract partial class Scene : Control
     /// <summary>Over their heads are the health bars.</summary>
     protected virtual bool HasBars => true;
 
-    /// <summary>It stands over one of them for a moment.</summary>
+    /// <summary>It stands over one of them for a moment, and nothing waits for it.</summary>
+    /// <param name="at">When.</param>
     /// <param name="sound">A row of content/sound/moments.json.</param>
-    protected void Gain(int place, GainSlip slip, string sound)
+    protected void Gain(int place, GainSlip slip, string sound, double at)
     {
-        Time.At(At, () =>
+        Time.At(at, () =>
         {
             Tools.Heard?.At(sound);
             Front.AddChild(slip);
             slip.Position = (Stage.OnPage(Ours(place).Above) - new Vector2(slip.Size.X / 2, slip.Size.Y + 46)).Round();
         });
-        Time.Over(At, EachGain, share =>
+        Time.Over(at, EachGain, share =>
         {
             slip.Rises = share;
             if (share >= 1) slip.QueueFree();
         });
-        At += EachGain * .6;
+        LastsUntil(at + EachGain * .7);
     }
 
     /// <summary>Everything is won: the words on a red ribbon, and all of them celebrate.</summary>
     protected void Cheer(IEnumerable<int> whom)
     {
-        const double Long = 4.5;
+        const double Long = 3.6;
         Title.Play(Tools, Time, Front, At, "quest-complete", Tools.Kit.Book.Say(Line.Of("playback/won")), stays: Long);
         Time.At(At, () =>
         {
@@ -205,14 +271,5 @@ internal abstract partial class Scene : Control
         if (tools.Show.Conditions.Any(on => on.What.Name == "blood-moon")) all.AddChild(new Ornament(tools.Kit, "red-moon") { Position = new(1240, 60), Size = new(MoonWide, MoonWide * 500 / 496) });
         if (land is not null) all.AddChild(land);
         return all;
-    }
-
-    private void Walk(float from, float to)
-    {
-        double seconds = Math.Abs(to - from) / Speed;
-        foreach (int place in Places) WalkOne(Ours(place), from, to, seconds, At + place * BetweenTwo);
-        double last = seconds + (Tools.Squad.Count - 1) * BetweenTwo;
-        Steps(At, last, to - from);
-        At += last;
     }
 }

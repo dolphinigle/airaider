@@ -90,6 +90,8 @@ internal sealed partial class LagTest(Node on, KitTools kit, OpenThings open)
             yield return AllJobs();
             yield return Inside();
             yield return Goods();
+            yield return Teaching();
+            yield return Captives();
             foreach (string heavy in Heaviest) yield return ComesIn(heavy);
         }
     }

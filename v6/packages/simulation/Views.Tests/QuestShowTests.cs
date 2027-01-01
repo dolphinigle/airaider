@@ -1,4 +1,5 @@
 using Misfits.Core;
+using Misfits.Fight;
 using Misfits.Quests;
 using Misfits.TestCompany;
 using Misfits.Testing;
@@ -39,6 +40,26 @@ public sealed class QuestShowTests
         }
         Assert.Equal(walk.Squad.Select(walker => walker.Hp), hp);
         Assert.Equal(walk.End, show.Home.End);
+    }
+
+    /// <summary>With three stars it does 65% of what the content says.</summary>
+    [Fact]
+    public void AStarredComplicationSaysWhatItDoesWithItsStars()
+    {
+        Reading reading = Company.New().Now;
+        FoeMod tough = reading.Defs<FoeMod>().First(mod => mod.Does[0] is MoreHp), resistant = reading.Defs<FoeMod>().First(mod => mod.Does[0] is TakesLess { From.Count: 0 });
+        Share with = reading.The<FoeNumbers>().With(Star.Of(3)) - Share.All;
+        Assert.Equal(Line.Of("battle/mod/more-hp", ("more", ((MoreHp)tough.Does[0]).By * with)), reading.AboutMod(tough.Key, Star.Of(3)));
+        Assert.Equal(Line.Of("battle/mod/takes-less", ("share", (Unrounded.One / (Share.All + ((TakesLess)resistant.Does[0]).By * with)).ToShare())), reading.AboutMod(resistant.Key, Star.Of(3)));
+    }
+
+    [Fact]
+    public void AnAmbushSaysBothHowLongItLasts()
+    {
+        Reading reading = Company.New().Now;
+        FoeMod ambush = reading.Defs<FoeMod>().Single(mod => mod.Does[0] is Ambushes);
+        Ambushes does = (Ambushes)ambush.Does[0];
+        Assert.Equal(Line.Of("battle/mod/ambushes", ("seconds", Amount.Of(does.Seconds)), ("withBoss", Amount.Of(does.SecondsWithBoss))), reading.AboutMod(ambush.Key));
     }
 
     [Fact]

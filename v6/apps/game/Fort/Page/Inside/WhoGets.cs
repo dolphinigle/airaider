@@ -86,7 +86,7 @@ internal sealed partial class WhoGets : Control
 
         public FaceTick(KitTools kit, ServedView one, Action does) : base(kit, does)
         {
-            (_one, _paper, TextureFilter) = (one, UnitCard.PaperOf(one.Who), TextureFilterEnum.LinearWithMipmaps);
+            (_one, _paper, TextureFilter) = (one, UnitCard.PaperOf(one.Who.Star), TextureFilterEnum.LinearWithMipmaps);
             Line name = Line.Of("kit/name", ("name", one.Who.Name));
             Tip = new(name, one.Wish?.Name);
             if (one.IsKept) WhyNot = [Line.Of("fort-page/inside/last-of-it")];

@@ -55,9 +55,13 @@ GATE, BUSY, STOP, WRITING = threading.Condition(), [0], [], threading.Lock()
 
 
 def at_once():
-    """Fewer at a time when the machine is full, or as many as raw/lanes says: it can be changed while this runs."""
-    try: return max(1, int((HERE / 'raw/lanes').read_text()))
-    except (OSError, ValueError): pass
+    """Fewer at a time when the machine is full, or as many as raw/lanes says: it can be changed while this runs. raw/borrowed: so many of them another script here uses for now."""
+    number = lambda name: int((HERE / name).read_text())
+    try: lanes = number('raw/lanes')
+    except (OSError, ValueError): lanes = 0
+    if lanes:
+        try: return max(1, lanes - number('raw/borrowed'))
+        except (OSError, ValueError): return lanes
     load = os.getloadavg()[0]
     return 14 if load < 30 else 11 if load < 60 else 8
 
@@ -234,18 +238,20 @@ def ask(folder):
 
 
 def stands_of(out):
-    """Where the slanting ones stand (slanted.py stand()); what is known for a height is kept."""
-    import slanted
-    path = HERE / 'raw/stands.json'; known = read(path) if path.exists() else {}; stands = {}
-    for one in rows():
-        if one['id'] in out and abs((ground(one['id']) or {}).get('tilt') or 0) >= 12:
-            key = f'{one["id"]}@{out[one["id"]]["height"]}'
-            if key not in known: known[key] = slanted.stand(with_wide(one), out[one['id']]['height'])
-            stands[one['id']] = known[key]
-        elif one['id'] in out and (g := ground(one['id'])) and (1 - g['y']) * out[one['id']]['height'] * 2.45 > 76:   # straight, but so large that its near foot would lie under the cards: a little further back
-            stands[one['id']] = {'y': round(1 - 76 / (out[one['id']]['height'] * 2.45), 3), 'skew': 0}
-    new = HERE / f'raw/stands.{os.getpid()}'; new.write_text(json.dumps(known)); os.replace(new, path)
+    """Where the large ones stand that are no walls, and the walls place.py has not come to: with their near foot above the cards. Nothing is skewed (D-1103 points 4353, 4355)."""
+    stands = {}
+    for id, its in out.items():
+        if (g := ground(id)) and (1 - g['y']) * its['height'] * 2.45 > 76: stands[id] = {'y': round(1 - 76 / (its['height'] * 2.45), 3), 'skew': 0}
     return stands
+
+
+AS_SHOWN = {'q037-w13-1', 'q182-w10-1', 'q026-w10-1', 'q260-w12-1', 'q250-w10-1'}   # accepted from another size than the run's (place.py FULL, the mask gate's new drawing)
+def walled(id, got, walls):
+    """A wall as place.py lays it: in its first room, and in each of its rooms (height, y and x as in walls-stand.json)."""
+    its = walls.get(id)
+    if not its: return None
+    if got and its['full'] != got['height'] and id not in AS_SHOWN: print('place.py table again:', id, 'is', got['height'], 'now', flush=True)
+    first = its['rooms'][its['first']]; return {'height': first['height'], 'ground': ground(id), 'stand': {'y': first['y'], 'x': first['x'], 'skew': 0}, 'rooms': its['rooms']}
 
 
 def write(what=None):
@@ -256,9 +262,9 @@ def write(what=None):
             missing = []
             got = settle(with_wide(one), lambda o, w, t: kept(o, w, t) or missing.append(w))
             if got and not missing: out[one['id']] = got
-    stands = stands_of(out)
-    lines = lambda make: '{\n' + ',\n'.join(f'{json.dumps(id)}: {json.dumps(make(id, got))}' for id, got in sorted(out.items())) + '\n}\n'
-    for name, text in (('sizes.json', lines(lambda id, got: {'height': got['height'], 'ground': ground(id)} | ({'stand': stands[id]} if id in stands else {}))), ('raw/how.json', lines(lambda id, got: got))):
+    stands = stands_of(out); path = HERE / 'walls-stand.json'; walls = read(path) if path.exists() else {}
+    lines = lambda make, more=(): '{\n' + ',\n'.join(f'{json.dumps(id)}: {json.dumps(make(id, out.get(id)))}' for id in sorted({*out, *more})) + '\n}\n'
+    for name, text in (('sizes.json', lines(lambda id, got: walled(id, got, walls) or {'height': got['height'], 'ground': ground(id)} | ({'stand': stands[id]} if id in stands else {}), walls)), ('raw/how.json', lines(lambda id, got: got))):
         (HERE / f'{name}.{os.getpid()}').write_text(text); os.replace(HERE / f'{name}.{os.getpid()}', HERE / name)
     return out
 
@@ -278,7 +284,7 @@ def run(what):
             try: write()
             except Exception as wrong: print('not written', repr(wrong)[:300], flush=True)
             finally: WRITING.release()
-    random.Random(1).shuffle(todo)
+    random.Random(1).shuffle(todo); todo.sort(key=lambda one: '-w' not in one['id'])   # the walls first: how they stand waits for their sizes
     with ThreadPoolExecutor(16) as pool: list(pool.map(each, todo))
     print(time.strftime('%H:%M'), what, 'done:', len(todo), '| in sizes.json', len(write()), '| seconds', round(time.time() - START), flush=True)
 

@@ -11,6 +11,9 @@ uniform float swing_seconds = 4.0;
 uniform float lag = 1.0;
 uniform float swing_phase = 0.0;
 
+uniform float outline = 0.0;        // the layer is no drawing but the pale line round it, so many of its points wide
+uniform vec3 pale : source_color = vec3(0.984, 0.957, 0.886);
+
 varying flat vec4 ink;
 
 void vertex() { ink = COLOR; }
@@ -34,6 +37,14 @@ void fragment() {
 	vec2 at = (q - box.xy) / box.zw;
 	vec4 picture = texture(TEXTURE, cell.xy + clamp(at, 0.0, 1.0) * cell.zw);
 	vec2 inside = step(vec2(0.0), at) * step(at, vec2(1.0));
+	if (outline > 0.0) {
+		float near = 0.0;
+		for (int i = 0; i < 16; i++) {
+			vec2 by = (q + outline * vec2(cos(TAU * float(i) / 16.0), sin(TAU * float(i) / 16.0)) - box.xy) / box.zw, in_it = step(vec2(0.0), by) * step(by, vec2(1.0));
+			near = max(near, texture(TEXTURE, cell.xy + clamp(by, 0.0, 1.0) * cell.zw).a * in_it.x * in_it.y);
+		}
+		COLOR = vec4(pale, near * ink.a);
+	} else
 	// They stand out from their room: a little lighter than they are drawn, as in the fort (Fort/shaders/people.gdshader).
 	COLOR = vec4(1.0 - (1.0 - picture.rgb) * (1.0 - 0.24 * picture.rgb), picture.a * inside.x * inside.y * ink.a);
 }

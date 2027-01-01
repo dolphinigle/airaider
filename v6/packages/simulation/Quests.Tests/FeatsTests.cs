@@ -62,6 +62,18 @@ public sealed class FeatsTests
         Assert.Null(Feats.Of(bout, record with { Outcome = Outcome.WipedOut }, _game.Now.Telling(), () => throw new InvalidOperationException("no dice are needed")));
     }
 
+    [Theory]
+    [InlineData(true)]
+    [InlineData(false)]
+    public void ABossCanFallToSomebodyWhoIsDown(bool isFirst)
+    {
+        Blow down = new Fell(Time.Start, A, Y);
+        Blow[] boss = [new Ticked(Time.Start, X, A, Hp(5), Hp(0), IsKill: true), new Fell(Time.Start, X, A)];
+        (Bout bout, BattleRecord record) = Written(isFirstDown: true, isFirst ? [down, .. boss] : [.. boss, down]);
+        FightSummary fight = FightSummary.Of(0, bout with { Foes = [Foe with { Rank = Rank.Boss }, Foe, Foe] }, record);
+        Assert.Equal(new LastBlow(Ann, KilledBy.Poison, Hp(5), Hp(100), WasDown: isFirst), fight.OnBoss);
+    }
+
     private GreatMoment[] Found(params Blow[] blows) => Found(down: false, blows);
 
     private GreatMoment[] Found(bool down, params Blow[] blows)

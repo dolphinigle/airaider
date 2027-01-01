@@ -2,6 +2,7 @@
 """Joins today's lists of sounds and music into the game's two tables, and stops when a file is missing or belongs to nothing:
 
     content/sound/sounds.json       every sound: the older set (interface, fights, steps, weather) and the 509 of the content
+    content/sound/checks.json       what is heard as somebody tries a skill at something, by skill (E-0794)
     content/sound/recordings.json   every piece of music that plays, where it plays, and its credit
     content/sound/fort-rooms.json   what sounds in each room of the fort, by its picture (E-0758)
     content/sound/lands.json        what one hears around the fort: the air, what lives there, what is far off, by land and season (E-0758)
@@ -18,6 +19,20 @@ ASSETS = Path("/mnt/work/airaider/assets/v6")
 OLDER, CONTENT, MUSIC = ASSETS / "apps/game/sound/audio", ASSETS / "sound", ASSETS / "apps/game/music/audio"
 PLACES = glob.glob(str(V6.parent / "experiments/E-0676-*"))[0]
 OLD_LANDS = {"mountains-frozen-north": "mountains", "caves-undercity": "caves"}
+
+# What each sound of a great title was cut from.
+TITLES = {"hooves": "effect/hooves-on-the-ground", "lance": "effect/wood-breaks", "steel": "effect/swords-clash", "paper": "effect/paper-or-cards-rustling", "thump": "effect/heavy-thump-on-earth",
+          "s-cart": "effect/heap-of-wood-falls", "s-failed": "effect/great-bell-or-gong", "s-cheer": "ambience/cheering-crowd", "s-fog": "ambience/ghostly-moan", "s-moon": "ambience/wolves",
+          "s-complete": "victory-settlement-randommind-medieval-victory-theme",
+          "f-fire": "effect/fire-crackling", "f-bell": "ambience/church-bell", "f-merry": "hold-peritune-folk-dance", "f-cheer": "ambience/cheering-crowd", "f-drum": "effect/drum-beat",
+          "f-drums-far": "ambience/war-drums-far-off", "f-nail": "effect/hammer-on-wood", "f-purse": "effect/bag-of-coins-drops", "f-coins": "effect/coins-dropped-one-by-one",
+          "f-horn": "effect/horn-blown", "f-horn-2": "effect/horn-blown", "p-leaves": "ambience/leaves-rustling", "p-wings": "ambience/wings"}
+
+# Those of a check, made for it (E-0794), and where they are from.
+SARDIN, KENNEY = "BigSoundBank (Joseph Sardin), free and royalty free", "CC0 1.0 (Kenney)"
+CHECKS = {"sharp-1": SARDIN, "sharp-2": SARDIN, "sharp-run": SARDIN, "whoosh": SARDIN, "chop-003": KENNEY, "chop-004": KENNEY, "clang": KENNEY}
+# Whoever strikes with a blade sounds as in the accepted mock.
+BLADES = {"melee", "survival"}
 
 read = lambda path: json.loads(Path(path).read_text())
 key = lambda name: re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
@@ -57,10 +72,22 @@ def sounds():
                      **({"plays": new["plays"]} if "plays" in new else {}), "licences": sorted(set(new["made of"].values()))})
     assert not (left := unused(CONTENT, used)), f"no sound uses {left}"
     assert all((CONTENT / f).exists() for f in used)
-    # Those of a watched quest's great titles lie beside their pictures, each played as its title's row says.
+    # Those of a watched quest's great titles lie beside their pictures, each played as its title's row says. Each is cut from a sound or a piece of music of ours (E-0791 HANDOVER.md, E-0793).
+    licences_of = {row["key"]: row["licences"] for row in rows} | {piece["id"]: [f"{piece['license']}, {piece['artist']}"] for pieces in ("victory", "hold") for piece in read(V6 / "apps/game/music/library.json")[pieces]}
     for file in sorted((ASSETS / "quest-ui/titles/sound").glob("*.ogg")):
-        rows.append({"key": f"title/{file.stem}", "files": [f"sound/title/{file.stem}"], "bus": "effects", "volume": [100, 100], "pitch": [100, 100], "loop": False, "tune": False, "licences": ["made for the titles in E-0791"]})
+        rows.append({"key": f"title/{file.stem}", "files": [f"sound/title/{file.stem}"], "bus": "effects", "volume": [100, 100], "pitch": [100, 100], "loop": False, "tune": False, "licences": licences_of[TITLES[file.stem]]})
+    for file in sorted((ASSETS / "quest-ui/check").glob("*.ogg")):
+        rows.append({"key": f"check/{file.stem}", "files": [f"sound/check/{file.stem}"], "bus": "effects", "volume": [100, 100], "pitch": [97, 103], "loop": False, "tune": False, "licences": [CHECKS[file.stem]]})
     write("sounds.json", rows)
+
+
+def checks():
+    known = {row["key"] for row in read(V6 / "content/sound/sounds.json")}
+    rows = [{"key": row["skill"], "ready": ["check/sharp-1", "check/sharp-2"] if row["skill"] in BLADES else [row["ready"]],
+             "strokes": ["check/chop-003", "check/chop-004", "check/chop-003"] if row["skill"] in BLADES else [row["stroke"]], "shakes": row["shakes"]}
+            for row in read(glob.glob(str(V6.parent / "experiments/E-0794-*/skills.json"))[0])]
+    assert not (missing := {name for row in rows for name in row["ready"] + row["strokes"]} - known), f"no such sounds: {missing}"
+    write("checks.json", rows)
 
 
 def heard():
@@ -116,5 +143,6 @@ def recordings():
 
 
 sounds()
+checks()
 heard()
 recordings()

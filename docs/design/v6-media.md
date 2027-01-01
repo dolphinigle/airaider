@@ -31,6 +31,7 @@
 | **Enemies' figures,** 7 poses a sheet | 4,608 | about 1.0 million, cut and packed | WebP, 1,710 MB with the data | `W/airaider-sprites-v6/enemy` | nothing | `<sheet>.json` beside each picture, the same form |
 | **What sways** on mercs, thralls, enemies and envoys: hair, capes, tails | 7,298 of 10,902 sheets, 8,695 pieces | the sprite's own | WebP, 430 MB with the data | `W/airaider-sprites-v6/sway` | nothing | `<sheet>.json`: size, and for each piece its box, root, curve, reach, seconds, lag. `<sheet>.webp` is the standing picture without the pieces, `-1.webp` a piece, `-1-move.webp` how far each point moves. The shader: E-0744 `swayplay.js`. A sheet with no file here stands still |
 | **Envoys** | 72 pictures; 72 sheets | 1024 × 1536; about 1390 × 1020 | WebP, 34.6 and 33.6 MB | `A/envoys`, `A/envoys/sprites` | nothing: sheets with their data in the one form are in `W/airaider-sprites-v6/envoy` | `envoys.json`, `sprites.json` |
+| **Rooms and cells,** one a people and gender | 36 | about 405 × 612 | WebP, 4.3 MB | `A/lodgings/room`, `A/lodgings/cell` | nothing: split from the six accepted sheets by E-0642 `cut_rooms.py` | none |
 | **Covers of the unopened** | 1,623 | about 0.18 million | WebP, 58.6 MB | `A/covers` | nothing | `set.json` |
 
 **Sheets as WebP, how estimated:** the 72 envoy sheets take 0.333 byte a pixel; × 1.32 million for a person, × 1.0 million for an enemy.
@@ -171,7 +172,7 @@ From [Valve's page on uploading](https://partner.steamgames.com/doc/sdk/uploadin
 | `events` | `events/e0001-1` | event, version |
 | `fort` | `fort/rooms/alchemy-lab-t1-below`, `fort/t3/crown-1` | building, tier, above or below; the piece |
 | `land` | `land/taiga/winter-front` | land, season, layer |
-| `icons`, `relics`, `paper`, `flag`, `covers`, `decorations`, `goals`, `chests`, `foyers`, `homes`, `types`, `carvings`, `map` | `icons/goods/cheese`, `relics/<id>`, `paper/buildings/<id>` | the row's id |
+| `icons`, `relics`, `paper`, `flag`, `covers`, `decorations`, `goals`, `chests`, `foyers`, `homes`, `lodgings`, `types`, `carvings`, `map` | `icons/goods/cheese`, `relics/<id>`, `paper/buildings/<id>` | the row's id |
 | `music`, `sound`, `voices`, `tables` | `voices/grump-him/hello-2`; `tables/sounds`, the catalogue itself | the catalogue's id |
 | `small` | `small/<key>`: the small copy of a picture (below). Only the loader asks for it | |
 | `drawn` | `drawn/<number>/splash` | made in play |
@@ -207,7 +208,7 @@ From [Valve's page on uploading](https://partner.steamgames.com/doc/sdk/uploadin
 | `enemies` | their splashes | 6 |
 | `quests` | rooms, curios | 11 |
 | `music` | music that plays | 5 |
-| `relics`, `icons`, `land`, `fort`, `paper`, `marks`, `voices`, `sound`, `small` | what they say; `fort` has the decorations, the flag and the foyers, `paper` everything on paper, the covers and the map | 13 |
+| `relics`, `icons`, `land`, `fort`, `paper`, `marks`, `voices`, `sound`, `small` | what they say; `fort` has the decorations, the flag, the foyers and the rooms and cells, `paper` everything on paper, the covers and the map | 13 |
 
 ### Is it quick to find one picture?
 

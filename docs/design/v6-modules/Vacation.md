@@ -43,7 +43,7 @@ Condition: `OnVacation`. Effect: none.
 
 **Tells:** `WasOnVacation(unit, weeks)`, once a week for each. Records needs it for the goal.
 
-**Hears:** Units `UnitLeft` (both rows go). *Whoever is new needs no row: without one they are idle since this week (Claude's).*
+**Hears:** Units `UnitLeft` (both rows go; the place stays empty while the week ends). *Whoever is new needs no row: without one they are idle since this week (Claude's).*
 
 ## 6. Numbers others may raise
 
@@ -61,7 +61,7 @@ Somebody who gets a job loses the place in this list at once; is the job taken a
 |---|---|---|---|
 | **`CountIdle`,** straight before Needs' `Use`: what `OnVacation` shows is written into `Stay`, the fact is told; who isn't idle loses their `Idle`, who is new to it gets this week | the conversions (a new merc is idle too) and the lessons' and squads' `Duty` rows | no | yes |
 
-From here to the end of the learning nothing changes who is idle, so needs, Morale, wages and learning all see the same.
+From here until the week turns the guests stay as they were counted (`Counted`, the week), also when one of them leaves hungry: needs, Morale, wages and learning all see the same, and who waits for the place has it from the next week.
 
 ## 9. Content
 

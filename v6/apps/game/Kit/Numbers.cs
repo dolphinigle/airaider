@@ -18,6 +18,9 @@ public static class Numbers
 
     public static string Exact(Amount amount) => WithMinus(((decimal)amount.Hundredths / Whole).ToString("#,0.##", CultureInfo.InvariantCulture));
 
+    /// <summary>For a place too small for five digits: from ten thousand on in thousands, never more than there is. 20,950 reads 20k.</summary>
+    public static string Short(Amount amount) => amount >= Amount.Of(10_000) ? InDigits(amount.Hundredths / Whole / 1000) + "k" : Rounded(amount);
+
     /// <summary>With its plus or minus.</summary>
     public static string Change(Amount amount) => amount > Amount.Zero ? "+" + Rounded(amount) : Rounded(amount);
 

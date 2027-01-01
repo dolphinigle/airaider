@@ -130,6 +130,21 @@ public sealed class StallTests
         Assert.Equal("trade/never-made", _game.Refused(new BuyMissing(new RaiseTier(new("work-yard")))));
     }
 
+    /// <summary>Two water are 8 gold and three are 11, for prices are rounded: all 11 are spent.</summary>
+    [Fact]
+    public void StockingUpLeavesNoGoldThatWouldBuyOneMore()
+    {
+        _game.Do(change => change.StartAt(LastOfAutumn));
+        StockUp winter = new([new(Holdings.Of(Water), Amount.Of(10))]);
+        for (int gold = 1; gold <= 60; gold++)
+        {
+            _game.Hold(("water", 0), ("gold", gold));
+            Amount buys = _game.Now.StoresFor(winter.AWeek).Sum(one => one.HowMuch.Hundredths) is var all ? new Amount(all) : default;
+            Assert.True(_game.Now.StallPrice(Water, buys) <= Amount.Of(gold));
+            Assert.True(_game.Now.StallPrice(Water, buys + Amount.Of(1)) > Amount.Of(gold), $"{gold} gold buy more than {buys} water.");
+        }
+    }
+
     [Fact]
     public void StockingUpBuysAWholeWinterAsFarAsTheGoldGoes()
     {

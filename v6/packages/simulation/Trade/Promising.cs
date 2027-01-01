@@ -89,6 +89,10 @@ public static class Promising
         Forbids(to);
         to.Hear<UnitLeft>((change, left) => change.Forget(left.Unit));
         to.Hear<StandingChanged>((change, changed) => change.Forget(changed.Unit));
+        to.Hear<SkillForgotten>((change, forgotten) =>
+        {
+            if (change.Now.SideQuestOf(forgotten.Unit)?.Asks is AsksLoan asks && asks.Skill == forgotten.Skill) change.Forget(forgotten.Unit);
+        });
     }
 
     internal static Refusal Gone => Refusal.Because("trade/gone");

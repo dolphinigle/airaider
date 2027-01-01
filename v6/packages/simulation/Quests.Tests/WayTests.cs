@@ -168,6 +168,29 @@ public sealed class WayTests
         static Gender Other(Gender gender) => gender == Gender.Man ? Gender.Woman : Gender.Man;
     }
 
+    /// <summary>The prize and the first hazard may take the rooms the next one needs, and some curios show people who are switched off.</summary>
+    [Fact]
+    public void AtEveryPlaceThereIsSomethingLeftForEachCheck()
+    {
+        const int Fights = 3;
+        QuestShape hard = _game.Now.Def(new Key<QuestShape>(Hard.Name));
+        foreach (Seq<Gender> shown in new Seq<Gender>[] { [Gender.Man], [Gender.Woman], [Gender.Man, Gender.Woman] })
+        {
+            if (!_game.Now.ShownPeople().SequenceEqual(shown)) _game.Must(new SetShownPeople(shown));
+            _game.Do(change =>
+            {
+                foreach ((int number, Place place) in change.Now.Defs<Place>().Index())
+                    for (int time = 0; time < 20; time++)
+                    {
+                        Dice dice = change.Dice("every place", number * 100 + time);
+                        Checks checks = new(change.Now, new(dice, Origin.Outside, Hard, hard, QuestWish.None, 4, 10, 5) { Place = place }, new RoomsOfPlace(place, dice), Fights);
+                        HashSet<RoomAt> rooms = [checks.ForPrize(new HoldingLoot(time % 2 == 0 ? Holdings.Gold : Holdings.Of(new Key<Good>("wood")), Amount.Of(10), null)).Where];
+                        for (int before = 0; before < hard.Checks.Max() - 1; before++) Assert.True(rooms.Add(checks.Hazard(before).Where));
+                    }
+            });
+        }
+    }
+
     [Fact]
     public void AHazardIsBigButNotBeforeTheBoss()
     {
@@ -212,5 +235,5 @@ public sealed class WayTests
         int Found(FindKind kind, TestGame where) => where.ManyCome(150, Medium).Sum(quest => quest.Rooms.OfType<PrizeRoom>().Select(room => room.Prize).Concat(((TreasureRoom)quest.Rooms[^1]).Loot).OfType<CoveredLoot>().Count(loot => loot.Find.Kind == kind));
     }
 
-    private static Curio CurioOf(Place place, CheckRoom room) => place.Curios.Single(curio => curio.Key == room.Curio || curio.Other == room.Curio);
+    private static Curio CurioOf(Place place, CheckRoom room) => place.CurioCalled(room.Curio)!;
 }

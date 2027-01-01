@@ -64,8 +64,8 @@ public sealed class Reading
     /// <summary>All rows of a kind, by their key.</summary>
     public Seq<TDef> Defs<TDef>() where TDef : class, IRow<TDef> => _rules.Content<TDef>().Rows;
 
-    /// <summary>The name of a row in the player's language, ready to go into a text.</summary>
-    public Line NameOf<TDef>(Key<TDef> key) where TDef : class, IRow<TDef> => WordOf(key, "name");
+    /// <summary>What a row is called at this moment, ready to go into a text: by its own name, or as its module says it (<see cref="Registry.Named"/>).</summary>
+    public Line NameOf<TDef>(Key<TDef> key) where TDef : class, IRow<TDef> => _rules.All.NameOf<TDef>() is { } name ? name(this, key) : WordOf(key, "name");
 
     /// <summary>One of the other words that rows of its kind have or may have.</summary>
     public Line WordOf<TDef>(Key<TDef> key, string word) where TDef : class, IRow<TDef> => Line.Of($"{_rules.Content<TDef>().Path}/{key}/{word}");

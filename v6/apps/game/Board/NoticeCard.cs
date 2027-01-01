@@ -52,7 +52,7 @@ internal sealed partial class NoticeCard : Pressable
         }
         float wide = Whole.X - 2 * Edge;
         Banner(notice);
-        _inside.AddChild(new NoticePicture(Kit, notice.Enemy, season, new(wide, PictureHigh), sharpness) { Position = new(Edge, PictureTop) });
+        _inside.AddChild(new NoticePicture(Kit, notice.Enemy.Where, notice.Enemy.Drawn, season, new(wide, PictureHigh), sharpness) { Position = new(Edge, PictureTop) });
         Level(notice);
         Conditions(notice);
 

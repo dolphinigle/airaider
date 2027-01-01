@@ -29,7 +29,11 @@ public sealed record SkillUsed(Id<Unit> Unit, Key<Skill> Skill);
 /// <summary>How a check went.</summary>
 /// <param name="Room">Its number, from 0.</param>
 /// <param name="HpAfter">Of the squad, in their order: a hazard can hurt or heal them all.</param>
-public sealed record Tried(int Room, Id<Unit> By, Key<Skill> Skill, Share Chance, bool IsPassed, Seq<Amount> HpAfter);
+public sealed record Tried(int Room, Id<Unit> By, Key<Skill> Skill, Share Chance, bool IsPassed, Seq<Amount> HpAfter)
+{
+    /// <summary>What they could do as they tried: whoever was hurt on the way is worse at it than they were at home.</summary>
+    public Amount Level { get; init; }
+}
 
 /// <summary>A squad on its quest, and once it is home, how it went. It is kept until the next board is dealt.</summary>
 /// <param name="Rooms">So many they have been in.</param>

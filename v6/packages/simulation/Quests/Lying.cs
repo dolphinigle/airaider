@@ -17,8 +17,8 @@ public sealed record BeginQuestCondition(Key<QuestCondition> What, int Weeks) : 
 /// <summary>What lies on the quests, and on which.</summary>
 public static class Lying
 {
-    /// <summary>Now, the oldest first.</summary>
-    public static Seq<LyingOn> LyingOnQuests(this Reading reading) => reading.Of(QuestState.Lying.Table).Values.ToSeq();
+    /// <summary>Now, the oldest first. What ended with the last week is still written down until the board is dealt, and touches nobody who comes before.</summary>
+    public static Seq<LyingOn> LyingOnQuests(this Reading reading) => reading.Of(QuestState.Lying.Table).Values.Where(one => one.LastWeek >= reading.Week()).ToSeq();
 
     public static void Lay(this Change change, LyingOn what)
     {

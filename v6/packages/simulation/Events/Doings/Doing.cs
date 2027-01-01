@@ -44,6 +44,8 @@ internal sealed class Doing(Change change, Telling telling, Dice dice)
         TeachesThem teaches => ToPeople.Teach(this, teaches),
         MovesTraining training => [ToPeople.Move(this, training)],
         MovesRecoveryOf recovery => ToPeople.Move(this, recovery),
+        HurtsThem hurts => ToPeople.Hurt(this, hurts),
+        HealsSomebody heals => [ToPeople.Heal(this, heals)],
         BringsFind find => [ToTheFort.Bring(this, find)],
         BringsItem item => [ToTheFort.Bring(this, item)],
         BringsQuest quest => [ToTheFort.Bring(this, quest)],

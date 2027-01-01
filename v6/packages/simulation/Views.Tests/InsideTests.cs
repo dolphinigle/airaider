@@ -3,6 +3,7 @@ using Misfits.Fort;
 using Misfits.Stock;
 using Misfits.TestCompany;
 using Misfits.Testing;
+using Misfits.Training;
 using Misfits.Units;
 using Misfits.Work;
 using Xunit;
@@ -151,6 +152,21 @@ public sealed class InsideTests
         Assert.Equal((false, Amount.Of(30)), (Tiles(game).Brushes[0].Auto.May, Tiles(game).Brushes[0].Auto.Until));
     }
 
+    /// <summary>One is bought after the other: pressing the second must not sell the first.</summary>
+    [Fact]
+    public void AutoWithLimitsWaitsForAuto()
+    {
+        TestGame game = Rich(Farm);
+        for (int tier = 2; tier <= 4; tier++) game.Must(new RaiseTier(Farm));
+        Assert.Equal([UpgradeState.CanBuy, UpgradeState.Waits], Autos().Select(one => one.State));
+        Assert.Equal((null, true), (Autos()[1].Does, Autos()[1].WhyNot is not null));
+        Assert.NotEqual(Autos()[0].Price, Autos()[1].Price);
+        game.Must(Autos()[0].Does!);
+        Assert.Equal([UpgradeState.Bought, UpgradeState.CanBuy], Autos().Select(one => one.State));
+
+        UpgradeView[] Autos() => [.. game.Now.UpgradesView(Farm).Tiers.SelectMany(tier => tier.Upgrades).Where(one => one.Sort == UpgradeSort.Auto)];
+    }
+
     [Fact]
     public void EveryBuildingOfTheFullFortHasItsPage()
     {
@@ -162,6 +178,24 @@ public sealed class InsideTests
             Assert.Equal(game.Now.Def(building.Kind).HasTiles && building.Kind.Name != "embassy", inside.Tiles is not null);
             Assert.NotEmpty(inside.Upgrades.Tiers);
         }
+    }
+
+    [Fact]
+    public void WhereLessonsAreHeldItShowsItsPlacesAndHowMuchFasterTheyGo()
+    {
+        Key<BuildingKind> hall = new("training-ground");
+        TestGame game = Rich(hall);
+        Assert.Null(Inside(Rich(Smithy), Smithy).Lessons);
+        LessonsView bare = Inside(game, hall).Lessons!;
+        Assert.Equal((Share.None, 2), (bare.Faster, bare.Places.Count(place => place is null)));
+        Id<Unit> ann = game.JoinsPlain(Standing.Merc, "melee", 8), bob = game.JoinsPlain(Standing.Merc, "melee", 3);
+        game.Must(new Teach(bob, new("melee"), ann, 8));
+        game.Must(new RaiseTier(hall));
+        game.Must(new RaiseTier(hall));
+        game.Must(new BuyUpgrade(new("training-ground/sparring-ring")));
+        LessonsView now = Inside(game, hall).Lessons!;
+        Assert.Equal([bob, null], now.Places.Select(place => place?.Pupil.Unit));
+        Assert.True(now.Faster > bare.Faster);
     }
 
     private static TestGame Rich(Key<BuildingKind> building)

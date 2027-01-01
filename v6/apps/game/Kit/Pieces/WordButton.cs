@@ -19,7 +19,7 @@ public sealed partial class WordButton : Pressable
     private readonly (Icon Icon, Words HowMuch)? _price;
     private readonly Working _working;
 
-    /// <param name="icon">Which icon says the same as the words.</param>
+    /// <param name="icon">Which icon says the same as the words; or somebody's face: "people/…/face-1".</param>
     /// <param name="price">What it takes: an icon and how much.</param>
     public WordButton(KitTools kit, Line words, Action does, Deed deed = Deed.Plain, ButtonSize size = ButtonSize.Usual, string? icon = null, (string Icon, Amount HowMuch)? price = null) : base(kit, does)
     {
@@ -74,18 +74,25 @@ public sealed partial class WordButton : Pressable
         QueueRedraw();
     }
 
-    private static Icon Beside(KitTools kit, string key, float high) => new(kit, key, null) { CustomMinimumSize = new Vector2(high, high) * IconShare };
+    private static Icon Beside(KitTools kit, string key, float high)
+    {
+        Icon icon = key.StartsWith("people/", StringComparison.Ordinal) ? Icon.OfPicture(kit, key, null, default) : new(kit, key, null);
+        icon.CustomMinimumSize = new Vector2(high, high) * IconShare;
+        return icon;
+    }
 
     private float Down() => State switch { PressState.Under => -1, PressState.Pressed => 2, _ => 0 };
 
-    private Print Look()
+    private Print Look() => LookOf(_deed, State);
+
+    internal static Print LookOf(Deed deed, PressState state)
     {
-        Print rest = _deed switch { Deed.Main => Colours.Deed, Deed.Loss => Colours.Loss, _ => Colours.Rest };
-        return State switch
+        Print rest = deed switch { Deed.Main => Colours.Deed, Deed.Loss => Colours.Loss, _ => Colours.Rest };
+        return state switch
         {
             PressState.Impossible => Colours.Impossible,
-            PressState.Under => _deed == Deed.Plain ? Colours.Under : rest.Lighter(),
-            PressState.Pressed => _deed == Deed.Plain ? Colours.Pressed : rest.Darker(),
+            PressState.Under => deed == Deed.Plain ? Colours.Under : rest.Lighter(),
+            PressState.Pressed => deed == Deed.Plain ? Colours.Pressed : rest.Darker(),
             _ => rest,
         };
     }

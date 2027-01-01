@@ -71,7 +71,7 @@ Trade forbids for whoever or whatever is promised: dismissing, letting go, conve
 | `CaptiveSold` | captive, gold |
 | `MarketShutsSoon`, `MarketOpens` | said 3 weeks ahead; said when it opens |
 
-**Hears from below:** `UnitLeft`, `StandingChanged` (a promise falls; the side quest is open again), `RelationBegan` (rule 17), `BuildingBuilt` (rule 22; the dealing is an `Unseen` part of it). Trained captives need no ear: `SalesDone` looks at everybody who is fully trained and promised or marked "sell" (Captives' `IsTrained`, `MarkOf`).
+**Hears from below:** `UnitLeft`, `StandingChanged` (a promise falls; the side quest is open again), `SkillForgotten` (so does a loan for that skill), `RelationBegan` (rule 17), `BuildingBuilt` (rule 22; the dealing is an `Unseen` part of it). Trained captives need no ear: `SalesDone` looks at everybody who is fully trained and promised or marked "sell" (Captives' `IsTrained`, `MarkOf`).
 
 ## 6. Numbers others may raise
 

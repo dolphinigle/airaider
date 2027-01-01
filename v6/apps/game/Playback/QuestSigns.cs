@@ -34,9 +34,7 @@ internal sealed partial class QuestSigns : Control
             (Size, MouseFilter) = (new(Round, Round), MouseFilterEnum.Pass);
             AddChild(new Ornament(kit, "round") { Size = Size });
             AddChild(new Icon(kit, icon, null) { Material = Colours.Edged, CustomMinimumSize = Vector2.Zero, Position = new(12, 12), Size = new(Round - 24, Round - 24) });
-            MouseEntered += () => kit.Tips.Show(kit, tip, this);
-            MouseExited += () => kit.Tips.Hide(this);
-            TreeExiting += () => kit.Tips.Hide(this);
+            this.Tells(kit, tip);
         }
     }
 }

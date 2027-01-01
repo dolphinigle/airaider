@@ -55,7 +55,7 @@ public sealed class GrowthTests
         Carry(8); // three below: times four; at 7 only one below
         Seq<Fact> told = Give(Amount.Of(20), Teacher.Quest);
         // 4.5 fill level 5, 6 fill level 6, the last 9.5 count once.
-        Assert.Equal([new SkillLevelRose(_cook, Cooking, 7), new LevelRose(_cook, 7)], told.Where(fact => fact is not XpGained));
+        Assert.Equal([new SkillLevelRose(_cook, Cooking, 6), new SkillLevelRose(_cook, Cooking, 7), new LevelRose(_cook, 7)], told.Where(fact => fact is not XpGained));
         Assert.Equal(new(Star.Of(3), 7, new(950)), Own());
         Assert.Equal(new(18_00 + 24_00 + 950), Counted(told));
         Assert.Equal(1, _game.Now.Unit(_cook).LevelRoseIn);

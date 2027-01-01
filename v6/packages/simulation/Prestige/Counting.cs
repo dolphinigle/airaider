@@ -60,6 +60,10 @@ public static class Counting
             .Concat(reading.Able<EarnsPrestige>().Select(one => new PrestigeFrom(one.Building.Kind, output(one.Building.Kind) * forWork)).Where(one => one.Amount > Amount.Zero));
     }
 
+    /// <summary>What a building gives with so much output: of its own, and for its work.</summary>
+    public static Amount PrestigeOf(this Reading reading, Key<BuildingKind> building, Amount output) =>
+        Sources(reading, _ => output).Where(one => one.Building == building).Aggregate(Amount.Zero, (sum, one) => sum + one.Amount);
+
     private static Amount Together(IEnumerable<PrestigeFrom> from) => new(Rounding.DownToWhole(from.Sum(one => one.Amount.Hundredths), 1).Hundredths);
 
     private static void SeeWhetherItIsEnough(Change change)

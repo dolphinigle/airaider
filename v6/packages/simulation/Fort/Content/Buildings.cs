@@ -10,7 +10,11 @@ public enum BuildingGroup { Prestige, Gatherers, Workshops, Morale, Captives, Qu
 public enum Stands { Anywhere, OnGround, BelowGround, OnGroundOrBelow, InTheMiddle }
 
 /// <summary>What a building or an upgrade makes possible. Each system adds those it knows, so no rule asks for a building by its name.</summary>
-public abstract record Ability;
+public abstract record Ability
+{
+    /// <summary>Any merc or thrall may be at work here without having a job, as who teaches.</summary>
+    public virtual bool HasWorkForAnybody => false;
+}
 
 /// <summary>Beds or cells in every room of it.</summary>
 public sealed record Houses(Standing Whom, int Each) : Ability;

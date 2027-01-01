@@ -87,10 +87,8 @@ public static class Seating
                select new GiveJob(unit, seat),
             .. reading.SeatOf(unit) is null ? Array.Empty<Command>() : [new TakeOffJob(unit)],
         ]);
-        to.Hear<StandingChanged>((change, changed) =>
-        {
-            if (change.Now.SeatOf(changed.Unit) is { } seat && change.Now.WhyUnfit(changed.Unit, change.Now.JobOf(seat)!) is not null) change.LeaveJob(changed.Unit);
-        });
+        to.Hear<StandingChanged>((change, changed) => LeaveIfUnfit(change, changed.Unit));
+        to.Hear<SkillForgotten>((change, forgotten) => LeaveIfUnfit(change, forgotten.Unit));
         to.Hear<UnitLeft>((change, left) =>
         {
             if (change.Now.SeatOf(left.Unit) is not null) change.LeaveJob(left.Unit);
@@ -103,10 +101,19 @@ public static class Seating
         to.Condition<IsPatient>((reading, asked, cast) => reading.IsPatient(cast.Who(asked.Who)));
         to.Condition<IsWithoutJob>((reading, asked, cast) => IsIdle(reading, cast.Who(asked.Who)));
         to.Condition<HasJob>((reading, asked, cast) => reading.SeatOf(cast.Who(asked.Who)) is not null);
-        to.Condition<MayWorkIn>((reading, asked, cast) => reading.Def(asked.Building).Jobs.Any(job => job.IsWork && reading.WhyUnfit(cast.Who(asked.Who), job) is null));
+        to.Condition<MayWorkIn>((reading, asked, cast) => reading.MayWorkIn(cast.Who(asked.Who), reading.Def(asked.Building)));
         to.Condition<SomebodyWorksIn>((reading, asked, _) => asked.Of.Count(building => reading.Workers(building).Count > 0) >= asked.AtLeast);
         to.Condition<SkillIsMissing>((reading, _, _) => reading.Buildings().Any(building => reading.MissingSkill(building.Kind) is not null));
         to.Condition<WorksIn>((reading, asked, cast) => reading.SeatOf(cast.Who(asked.Who))?.Building == asked.Building);
+    }
+
+    private static bool MayWorkIn(this Reading reading, Id<Unit> unit, BuildingKind building) =>
+        building.Jobs.Any(job => job.IsWork && reading.WhyUnfit(unit, job) is null) || reading.IsOfTheCompany(unit) && building.Can.Any(ability => ability.HasWorkForAnybody);
+
+    /// <summary>They aren't any more what their job asks for.</summary>
+    private static void LeaveIfUnfit(Change change, Id<Unit> unit)
+    {
+        if (change.Now.SeatOf(unit) is { } seat && change.Now.WhyUnfit(unit, change.Now.JobOf(seat)!) is not null) change.LeaveJob(unit);
     }
 
     public static Job? JobOf(this Reading reading, Seat seat) => reading.Def(seat.Building).Jobs.FirstOrDefault(job => job.Name == seat.Job);

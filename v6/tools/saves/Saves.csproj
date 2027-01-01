@@ -4,6 +4,9 @@
     <OutputType>Exe</OutputType>
   </PropertyGroup>
   <ItemGroup>
+    <ProjectReference Include="../../packages/simulation/Events/Events.csproj" />
+    <ProjectReference Include="../../packages/simulation/Records/Records.csproj" />
+    <ProjectReference Include="../../packages/simulation/Week/Week.csproj" />
     <ProjectReference Include="../../packages/content/Content/Content.csproj" />
     <ProjectReference Include="../../packages/session/Session/Session.csproj" />
     <ProjectReference Include="../../packages/simulation/Calendar/Calendar.csproj" />

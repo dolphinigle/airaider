@@ -9,7 +9,7 @@ namespace Misfits.Game.People;
 /// <summary>The woodcut of everything a person is or has. Most are called as in the content.</summary>
 internal static class Signs
 {
-    public const string Skills = "skills-and-attributes/", Is = "what-a-unit-is-or-does/", Numbers = "company-numbers/", Peoples = "peoples-bodies-marks/";
+    public const string Skills = "skills-and-attributes/", Is = "what-a-unit-is-or-does/", Numbers = "company-numbers/", Tabs = "parts-of-the-build-menu-and-tabs/", Peoples = "peoples-bodies-marks/";
 
     public static string Of(Key<Skill> skill) => Skills + skill;
     public static string Of(Key<AttributeKind> attribute) => Skills + attribute;

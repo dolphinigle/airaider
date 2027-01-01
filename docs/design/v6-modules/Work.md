@@ -67,6 +67,7 @@ Conditions it adds: `HasJob`, `IsPatient`, `IsWithoutJob` (could work and has no
 | `UnitJoined` | Units | a bed for a merc, a cell for a thrall. Somebody `Unmet` has told nothing yet, so they have no bed, cell or seat, and are in no list here |
 | `StandingChanged` | Units | leaves the job if the kind no longer fits; changes the bed |
 | `UnitLeft` | Units | clears seat, duty, bed; a merc without a bed gets it |
+| `SkillForgotten` | Units | leaves the job that asks for it |
 | `LaidUp` | Units | leaves the job; takes a free Patient bed (roster/index.ts:1526) |
 | `Healed` | Units | without injuries left, leaves the Patient bed |
 | `RoomDemolished` | Fort | nothing: beds have no numbers, and four are free by then |
@@ -196,7 +197,7 @@ Numbers worked out by hand from the code.
 
 **Against v5:** 240 weeks of goods, thrown at random and planned by v5's own code (`v6/tools/content/v5/weeks.mts`), come to the same recipes and amounts (`V5WeeksTests`).
 
-**Missing tiles.** (2165; week/views.ts `missingTiles`) Counts only tiles that would really be worked. Test: work 3.50, two tiles, both worked: 1.50 wasted, 2 more tiles, 10 + 11 = 21 gold. If a tile of the same good would only be passed over (winter, no input), 0.
+**Missing tiles.** (2165; week/views.ts `missingTiles`) Counts only tiles that would really be worked. Test: work 3.50, two tiles, both worked: 1.50 wasted, 2 more tiles, 10 + 11 = 21 gold. A tile that stops early (Make until) takes less than a week's work, so there can be more of them than weeks of work wasted. If a tile of the same good would only be passed over (winter, no input), 0.
 
 **The Infirmary treats one injury a week in each bed, the worst first, whole, for its fee.** (week.ts:175; `P.roster.injuryFee` by half stars 20, 38, 74, 145, 280, 543, 1,051, 2,035, 3,939) No Doctor is needed (D-0671); thralls too (1124). From the first day (3845). Too little gold: nothing happens, they keep the bed. Test: injuries 2★ and 1★, 80 gold: the 2★ goes for 74; 6 gold are not enough next week; the bed stays theirs.
 

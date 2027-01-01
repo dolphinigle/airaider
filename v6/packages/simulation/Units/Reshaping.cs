@@ -56,9 +56,10 @@ public static class Reshaping
     {
         MovingWeight[] weights = WeightsToMove(reading, reading.Unit(unit));
         int up = weights.Sum(one => one.Up), down = weights.Sum(one => one.Down);
+        if (up == 0) return [];
         // Down comes after up, and is another one.
         return weights.Select(one => new AttributeOdds(one.Attribute, Part(one.Up, up),
-            weights.Where(other => other.Attribute != one.Attribute).Aggregate(Share.None, (sum, other) => sum + Part(other.Up, up) * Part(one.Down, down - other.Down)))).ToSeq();
+            weights.Where(other => other.Attribute != one.Attribute && other.Up > 0).Aggregate(Share.None, (sum, other) => sum + Part(other.Up, up) * Part(one.Down, down - other.Down)))).ToSeq();
 
         static Share Part(int of, int all) => new(Rounding.Divide((Int128)of * Share.Whole, all));
     }
@@ -86,7 +87,12 @@ public static class Reshaping
     {
         ImmutableSortedDictionary<Amount, int> thrown = reading.The<UnitNumbers>().Attributes;
         Amount one = Amount.Of(1), least = thrown.Keys.First(), most = thrown.Keys.Last();
-        return [.. who.Attributes.Select(own => new MovingWeight(own.Key, own.Value + one <= most ? Squared(most + one - own.Value) : 0, own.Value - one >= least ? Squared(own.Value - least + one) : 0))];
+        // One goes up only where another can go down.
+        return [.. who.Attributes.Select(own => new MovingWeight(own.Key,
+            own.Value + one <= most && who.Attributes.Any(other => other.Key != own.Key && CanFall(other.Value)) ? Squared(most + one - own.Value) : 0,
+            CanFall(own.Value) ? Squared(own.Value - least + one) : 0))];
+
+        bool CanFall(Amount value) => value - one >= least;
     }
 
     private readonly record struct MovingWeight(Key<AttributeKind> Attribute, int Up, int Down);

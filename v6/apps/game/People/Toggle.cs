@@ -32,6 +32,10 @@ internal sealed partial class Toggle : Pressable
     public bool IsOn { get; set { field = value; Changed(); } }
     /// <summary>Its name stands on it, so the pointer needn't say it.</summary>
     public bool HasName { get; init; }
+    /// <summary>Its edge is seen though it isn't on: it stands by itself, not in a menu.</summary>
+    public bool HasEdge { get; init; }
+    /// <summary>What stands before its name, where it has no icon: a face, a colour.</summary>
+    public Control? Before { get; init; }
     /// <summary>A sign of the Kit in the place of an icon: funnel, sort.</summary>
     public string? DrawnSign { get; init; }
 
@@ -64,7 +68,12 @@ internal sealed partial class Toggle : Pressable
             AddChild(new TierBanner(tier, 22) { Position = new((High - 22) / 2, 6) });
             return;
         }
-        float from = _icon is null ? 14 : High + 2, wide = Words.WidthOf(_name, TextSize.Small, Weight.Bold);
+        if (Before is { } before)
+        {
+            (before.CustomMinimumSize, before.Position, before.Size) = (Vector2.Zero, new(Inside, Inside), new(High - 2 * Inside, High - 2 * Inside));
+            AddChild(before);
+        }
+        float from = _icon is null && Before is null ? 14 : High + 2, wide = Words.WidthOf(_name, TextSize.Small, Weight.Bold);
         Words words = new(_name, TextSize.Small, Weight.Bold) { GivesWay = true, Position = new(from, 0), CustomMinimumSize = Vector2.Zero };
         words.SetAnchorsPreset(LayoutPreset.FullRect);
         (words.OffsetLeft, words.OffsetRight, words.OffsetTop, words.OffsetBottom) = (from, -8, 0, 0);
@@ -76,7 +85,7 @@ internal sealed partial class Toggle : Pressable
     public override void _Draw()
     {
         Print look = State switch { PressState.Under => Colours.Under, PressState.Pressed => Colours.Pressed, _ => Colours.Rest };
-        bool isBare = HasName && !IsOn;
+        bool isBare = HasName && !HasEdge && !IsOn;
         Framed.Card(this, new(Vector2.Zero, Size), IsOn ? Colours.Picked.Lerp(Colours.Card, .35f) : isBare && State == PressState.Rest ? Colors.Transparent : look.Ground, IsOn ? Colours.Ink : isBare ? Colors.Transparent : Colours.Ink.Lerp(Colours.Card, .45f));
         if (DrawnSign is { } sign) Drawn.Of(sign).Stamp(this, new Rect2(0, 0, High, High).Grow(-11), Colours.Ink);
         DrawFocus(new Rect2(Vector2.Zero, Size).Grow(-4));

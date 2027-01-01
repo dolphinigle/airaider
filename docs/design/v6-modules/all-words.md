@@ -157,7 +157,8 @@ Fight tells none: Quests tells `FightEnded` with its record. The playback of the
 | Units | `XpGained`, `SkillLevelRose`, `LevelRose`, `SkillAdded`, `StarChanged`, `Wounded` | Records |
 | Units | `LeavingSet` | Records (a retirement) |
 | Units | `LeavingTakenBack` | Retirement |
-| Units | `SkillForgotten`, `AttributeMoved`, `AttackDealt` | the screens only |
+| Units | `SkillForgotten` | Work, Training, Trade: the job, lesson or loan that asked for it ends |
+| Units | `AttributeMoved`, `AttackDealt` | the screens only |
 | Fort | `BuildingBuilt` | Work, Items, Factions, Trade, Prestige, Events, Records |
 | Fort | `TierRaised` | Prestige, Records |
 | Fort | `RoomDemolished` | Work |

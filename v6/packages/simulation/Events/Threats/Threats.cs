@@ -21,6 +21,7 @@ public static class Threats
 
     internal static void Add(Registry to)
     {
+        Escapes.Add(to);
         to.Hear<QuestGone>((change, gone) => Settle(change, gone.Quest, gone.How));
         // Whoever is gone for good needs nobody to look for them.
         to.Hear<UnitLeft>((change, left) =>

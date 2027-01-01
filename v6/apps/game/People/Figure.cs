@@ -24,6 +24,9 @@ public sealed partial class Figure : Control
 
     public Figure(KitTools kit) => (_kit, MouseFilter) = (kit, MouseFilterEnum.Ignore);
 
+    /// <summary>Cut out of paper: a pale line of so many pixels round them. 0: none.</summary>
+    public float Outline { get; init; }
+
     /// <param name="number">Theirs. No two breathe in step.</param>
     /// <param name="centimetre">How long one is here.</param>
     /// <param name="feet">Where they stand.</param>
@@ -37,16 +40,23 @@ public sealed partial class Figure : Control
         Loose? loose = who.Pose == Standing ? _kit.Tables.Find<Loose>($"marks/sway/people/{look}") : null;
         Piece[] pieces = loose?.Pieces ?? [];
         int used = 0;
-        for (int i = 0; i < pieces.Length; i++) if (pieces[i].Behind) Add(i);
-        // Where pieces sway by themselves, the body is a drawing of its own without them.
-        Next().Show(pieces.Length > 0 ? new($"sway/people/{look}") : new(pose.Key, pose.Box), new(Vector2.Zero, pose.Box.Size), scale, at, Breath(pose, number));
-        for (int i = 0; i < pieces.Length; i++) if (!pieces[i].Behind) Add(i);
+        // The line lies behind all pieces, or that of the hair would be seen on the body.
+        if (Outline > 0) All(Outline / scale);
+        All(outline: 0);
         for (int i = used; i < _layers.Count; i++) _layers[i].Visible = false;
 
-        void Add(int i)
+        void All(float outline)
+        {
+            for (int i = 0; i < pieces.Length; i++) if (pieces[i].Behind) Add(i, outline);
+            // Where pieces sway by themselves, the body is a drawing of its own without them.
+            Next().Show(pieces.Length > 0 ? new($"sway/people/{look}") : new(pose.Key, pose.Box), new(Vector2.Zero, pose.Box.Size), scale, at, Breath(pose, number, outline));
+            for (int i = 0; i < pieces.Length; i++) if (!pieces[i].Behind) Add(i, outline);
+        }
+
+        void Add(int i, float outline)
         {
             Piece piece = pieces[i];
-            ShaderMaterial material = Breath(pose, number);
+            ShaderMaterial material = Breath(pose, number, outline);
             material.SetShaderParameter("is_loose", true);
             material.SetShaderParameter("root", new Vector2(piece.Root[0], piece.Root[1]));
             material.SetShaderParameter("reach", piece.Reach * Wind);
@@ -68,9 +78,10 @@ public sealed partial class Figure : Control
         }
     }
 
-    private static ShaderMaterial Breath(Pose pose, long number)
+    private static ShaderMaterial Breath(Pose pose, long number, float outline)
     {
         ShaderMaterial material = new() { Shader = Shaders.Figure };
+        material.SetShaderParameter("outline", outline);
         Breathing.Dress(material, pose, number);
         return material;
     }

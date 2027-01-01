@@ -63,6 +63,9 @@ internal sealed partial class KitTrial(Node on, KitTools kit, OpenThings open)
             await Click(Middle(board));
             await Until(() => game.Week > week);
             Must(game.Week == week + 1, "the board ends the week", game.Week);
+            await Until(() => !open.IsGroundOnTop);
+            Must(!open.IsGroundOnTop, "its report lies there");
+            await ToTheFort();
         }
         Close();
         (ground, game) = await Opened(folder);
@@ -318,6 +321,18 @@ internal sealed partial class KitTrial(Node on, KitTools kit, OpenThings open)
     }
 
     /// <summary>Waits for what comes from the disk, from another thread or at the end of a flight, however busy the PC is. Whether it came is for <see cref="Must"/> to say.</summary>
+    /// <summary>Whatever lies over the fort is put away: the report, then the newspaper.</summary>
+    private async Task ToTheFort()
+    {
+        const int Most = 20;
+        for (int press = 0; press < Most && !open.IsGroundOnTop; press++)
+        {
+            await Key(Godot.Key.Escape);
+            await Settle();
+        }
+        Must(open.IsGroundOnTop, "Escape leads back to the fort");
+    }
+
     private async Task Until(Func<bool> isSo)
     {
         const double Longest = 15;

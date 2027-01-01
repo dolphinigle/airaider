@@ -58,7 +58,9 @@
   {"moment": "boss/Western Kingdom", "key": "boss/western-kingdom"},
   {"moment": "boss/Wolfkin Tribes", "key": "boss/wolfkin-tribes"},
   {"moment": "boss/Zombies", "key": "boss/zombies"},
-  {"moment": "curio/Stepping up to a curio | Whatever it is: a chest, a person, an animal", "key": "curio/step-up", "clip": "leave-it-to-me"},
+  {"moment": "curio/Stepping up to a curio | Whatever it is: a chest, a person, an animal", "gone": "the curio/ lines for a thing and for a person took its place"},
+  {"moment": "road/A person | Said to them, face to face", "key": "curio/person", "clip": "leave-it-to-me"},
+  {"moment": "road/A thing or an animal | Anything in the road that is no person", "key": "curio/thing", "clip": "leave-it-to-me"},
   {"moment": "envoy/Catfolk envoy | A charming dealer", "key": "envoy/catfolk"},
   {"moment": "envoy/Dragon Throne envoy | Very haughty", "key": "envoy/dragon-throne"},
   {"moment": "envoy/Eastern Empire envoy | Too polite to say it's bad", "key": "envoy/eastern-empire"},
@@ -317,5 +319,15 @@
   {"moment": "week/A week without a job", "key": "week/week-without-a-job"},
   {"moment": "week/Winter comes", "key": "week/winter-comes"},
   {"moment": "week/A worse mood | A thrall's fear went up", "key": "week/worse-mood"},
-  {"moment": "week/You sent somebody away", "key": "week/you-sent-somebody-away"}
+  {"moment": "week/You sent somebody away", "key": "week/you-sent-somebody-away"},
+  {"moment": "year/A good year | On the front, beside READ MORE", "key": "year/good", "clip": "pleased"},
+  {"moment": "year/A hard year | On the front, beside READ MORE", "key": "year/hard", "clip": "sad"},
+  {"moment": "year/I am Best Fighter | They dealt the most damage", "key": "year/best-fighter", "clip": "pleased"},
+  {"moment": "year/I am Best Loaner | A merc, lent out for the most gold", "key": "year/best-loaner", "clip": "pleased"},
+  {"moment": "year/I am Best Thrall | A thrall, the most work done", "key": "year/best-thrall", "clip": "pleased"},
+  {"moment": "year/I am Best Worker | A merc, the most work done", "key": "year/best-worker", "clip": "pleased"},
+  {"moment": "year/I am Most Hurt | They were wounded the most", "key": "year/most-hurt", "clip": "telling"},
+  {"moment": "year/I am Quick Thinker | They passed the most checks on the way", "key": "year/quick-thinker", "clip": "pleased"},
+  {"moment": "year/I am Rising Star | They learned the most", "key": "year/rising-star", "clip": "pleased"},
+  {"moment": "year/I am Toughest | They took the most damage", "key": "year/toughest", "clip": "pleased"}
 ]

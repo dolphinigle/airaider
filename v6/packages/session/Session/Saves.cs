@@ -5,7 +5,7 @@ namespace Misfits.Session;
 /// <summary>A save in the folder: where it is, and what is known about it, or why it can't be read.</summary>
 public sealed record FoundSave(string Path, AboutSave? About, string? Fault);
 
-/// <summary>The folder of saves: a folder for each company, in it the game as it is now, the starts of the last weeks, and the player's own saves.</summary>
+/// <summary>The folder of saves: a folder for each company, also for two of one name, in it the game as it is now, the starts of the last weeks, and the player's own saves.</summary>
 public sealed class Saves(string folder)
 {
     /// <summary>1288, 4149: so many starts of a week stay.</summary>
@@ -13,17 +13,18 @@ public sealed class Saves(string folder)
 
     public string Folder => folder;
     private const string Ending = ".save", Now = "now", Week = "week-", Own = "own-";
+    private const int NumberInName = 8;
 
     /// <summary>All saves, the newest first.</summary>
     public IReadOnlyList<FoundSave> All() => !Directory.Exists(folder) ? [] :
-        [.. Directory.EnumerateFiles(folder, "*" + Ending, SearchOption.AllDirectories).Select(Find).OrderByDescending(save => save.About?.SavedAt).ThenBy(save => save.Path, StringComparer.Ordinal)];
+        [.. Directory.EnumerateFiles(folder, "*" + Ending, SearchOption.AllDirectories).Concat(HalfSwapped()).Select(Find).OrderByDescending(save => save.About?.SavedAt).ThenBy(save => save.Path, StringComparer.Ordinal)];
 
-    /// <summary>The game goes on from here; when that file is broken, from the one before it.</summary>
+    /// <summary>The game goes on from here; when that file is broken or gone, from the one before it.</summary>
     /// <exception cref="UnreadableSave">Neither can be read.</exception>
     public static T Open<T>(string path, Func<string, T> open)
     {
         try { return open(path); }
-        catch (UnreadableSave) when (File.Exists(SaveFile.Before(path))) { return open(SaveFile.Before(path)); }
+        catch (UnreadableSave fault) when (fault is not SaveOfAnotherBuild && File.Exists(SaveFile.Before(path))) { return open(SaveFile.Before(path)); }
     }
 
     /// <summary>The player threw it away.</summary>
@@ -35,22 +36,28 @@ public sealed class Saves(string folder)
 
     internal DateTimeOffset? OldestOf(string number) => All().Where(save => save.About?.Number == number).Min(save => save.About?.SavedAt);
 
-    internal string PathOf(AboutSave about) => Path.Combine(folder, NameFor(about.Company), about.Kind switch
+    internal string PathOf(AboutSave about) => Path.Combine(FolderOf(about), about.Kind switch
     {
         SaveKind.Now => Now,
         SaveKind.WeekStart => $"{Week}{about.Week:0000}",
         _ => Own + NameFor(about.Title),
     } + Ending);
 
-    internal void DropOldWeekStarts(string company)
+    /// <summary>By when they were written: whoever went back to an older save begins the same weeks again.</summary>
+    internal void DropOldWeekStarts(AboutSave of)
     {
-        string own = Path.Combine(folder, NameFor(company));
-        foreach (string old in Directory.EnumerateFiles(own, $"{Week}*{Ending}").OrderDescending(StringComparer.Ordinal).Skip(WeekStartsKept)) Delete(new(old, null, null));
+        foreach (FoundSave old in Directory.EnumerateFiles(FolderOf(of), $"{Week}*{Ending}").Select(Find).OrderByDescending(save => save.About?.SavedAt).ThenByDescending(save => save.Path, StringComparer.Ordinal).Skip(WeekStartsKept)) Delete(old);
     }
+
+    private string FolderOf(AboutSave about) => Path.Combine(folder, $"{NameFor(about.Company)}-{about.Number[..Math.Min(about.Number.Length, NumberInName)]}");
+
+    /// <summary>The PC stopped between the two halves of a swap: only the one before is left, and the save is still there.</summary>
+    private IEnumerable<string> HalfSwapped() =>
+        Directory.EnumerateFiles(folder, SaveFile.Before("*" + Ending), SearchOption.AllDirectories).Select(before => before[..^SaveFile.Before("").Length]).Where(path => !File.Exists(path));
 
     private static FoundSave Find(string path)
     {
-        try { return new(path, SaveFile.ReadAbout(path), null); }
+        try { return new(path, SaveFile.ReadAbout(File.Exists(path) ? path : SaveFile.Before(path)), null); }
         catch (UnreadableSave fault) { return new(path, null, fault.Message); }
     }
 

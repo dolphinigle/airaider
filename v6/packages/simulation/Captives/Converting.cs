@@ -17,14 +17,14 @@ public sealed record Become(Standing As) : Aim
     public override Refusal? WhyNot(Reading reading, Id<Unit> pupil, Id<Unit> teacher)
     {
         Key<Skill> with = TaughtWith(reading);
-        if (reading.WhyNotCaptive(pupil) is { } no) return no;
-        if (reading.LeavesBy(pupil) is not null) return Pens.Leaves(pupil);
-        if (reading.IsForBuyer(pupil)) return Refusal.Because("captives/for-a-buyer", ("who", new Somebody(pupil)));
+        if (reading.WhyNotConverted(pupil) is { } no) return no;
         if (reading.Unit(teacher).Standing != Standing.Merc) return Refusal.Because("captives/only-mercs");
-        if (!reading.SkillsOf(teacher).ContainsKey(with)) return Refusal.Because("training/lacks-skill", ("who", new Somebody(teacher)), ("skill", reading.NameOf(with)));
-        // Whoever is at it already has a bed held for them.
-        return reading.LessonOf(pupil) is null && reading.FreeBeds(As) == 0 ? Refusal.Because(As == Standing.Merc ? "captives/no-bed" : "captives/no-cell") : null;
+        return reading.SkillsOf(teacher).ContainsKey(with) ? null : Refusal.Because("training/lacks-skill", ("who", new Somebody(teacher)), ("skill", reading.NameOf(with)));
     }
+
+    /// <summary>A bed or a cell. Who is at it already has one held for them, and gives it up to whoever takes their place.</summary>
+    public override Refusal? WhyNoRoom(Reading reading, Lesson? stops) => reading.FreeBeds(As) > 0 || (stops?.Aim is Become other && other.As == As) ? null
+        : Refusal.Because(As == Standing.Merc ? "captives/no-bed" : "captives/no-cell");
 }
 
 /// <summary>What becomes of a captive who is made one of us by somebody this good.</summary>
@@ -48,12 +48,16 @@ public static class Converting
         return AftermathOf(reading, captive, becomes, reading.PlaceOf(captive, aim) is { } place ? reading.TeacherWork(teacher, place.Building.Kind, aim.TaughtWith(reading)) : Amount.Zero);
     }
 
-    /// <summary>Everybody who could now: first who is at home, then who gets most done.</summary>
+    /// <summary>Everybody who could, if there is room for it: first who is at home, then who gets most done. Whoever is at it with them already is one of them.</summary>
     public static Seq<Converter> CouldConvert(this Reading reading, Id<Unit> captive, Standing becomes) => reading.Mercs()
-        .Where(teacher => reading.WhyNoLesson(captive, teacher, new Become(becomes)) is null)
+        .Where(teacher => reading.WhyNotThem(captive, teacher, new Become(becomes), reading.LessonOf(captive)?.Id) is null)
         .Select(teacher => new Converter(teacher, reading.AftermathFor(captive, becomes, teacher), reading.IsAway(teacher), reading.SeatOf(teacher)))
         .OrderBy(one => one.IsAway).ThenByDescending(one => one.Aftermath.Work).ThenBy(one => one.LeavesJob is not null).ThenBy(one => one.Teacher)
         .ToSeq();
+
+    /// <summary>Why nobody could make them one of us, however good.</summary>
+    public static Refusal? WhyNotConverted(this Reading reading, Id<Unit> captive) => reading.WhyNotCaptive(captive)
+        ?? (reading.LeavesBy(captive) is not null ? Pens.Leaves(captive) : reading.IsForBuyer(captive) ? Refusal.Because("captives/for-a-buyer", ("who", new Somebody(captive))) : null);
 
     internal static Conversion WayTo(this Reading reading, Standing standing) => reading.Defs<Conversion>().Single(way => way.As == standing);
 
@@ -67,20 +71,22 @@ public static class Converting
     internal static void Add(Registry to)
     {
         to.Command<Convert>(
-            (reading, convert) => convert.As is Standing.Merc or Standing.Thrall ? reading.WhyNoLesson(convert.Captive, convert.Teacher, new Become(convert.As)) : throw new ArgumentException($"Nobody is made a {convert.As}."),
+            (reading, convert) => convert.As is Standing.Merc or Standing.Thrall ? reading.WhyNoLesson(convert.Captive, convert.Teacher, new Become(convert.As), convert.InsteadOf) : throw new ArgumentException($"Nobody is made a {convert.As}."),
             (change, convert) =>
             {
-                change.HoldBed(convert.Captive, convert.As);
-                change.BeginLesson(convert.Captive, convert.Teacher, new Become(convert.As));
+                change.HoldBed(convert.Captive, convert.As, from: convert.InsteadOf is { } other && change.Now.Lesson(other) is { Aim: Become } stops ? stops.Pupil : null);
+                change.BeginLesson(convert.Captive, convert.Teacher, new Become(convert.As), convert.InsteadOf);
                 // So it is written before they are one.
                 if (convert.As == Standing.Thrall) change.AskThrallWords(convert.Captive);
             });
         to.Forbid<LetGo>((reading, free) => reading.LessonOf(free.Unit)?.Aim is Become ? Refusal.Because("training/in-a-lesson", ("who", new Somebody(free.Unit))) : null);
         to.Offer<Id<Unit>>((reading, unit) => reading.Unit(unit).Standing != Standing.Captive ? []
-            : new[] { Standing.Merc, Standing.Thrall }.SelectMany(becomes => reading.CouldConvert(unit, becomes).Take(1).Select(best => new Convert(unit, becomes, best.Teacher))));
+            : new[] { Standing.Merc, Standing.Thrall }.SelectMany(becomes => reading.CouldConvert(unit, becomes)
+                .Where(best => reading.WhyNoLesson(unit, best.Teacher, new Become(becomes)) is null).Take(1).Select(best => new Convert(unit, becomes, best.Teacher))));
         to.Hear<LessonStopped>((change, stopped) =>
         {
-            if (stopped.Lesson.Aim is Become && change.Now.IsHere(stopped.Lesson.Pupil)) change.GiveUpBed(stopped.Lesson.Pupil);
+            // Unless they began another at once, and have the bed for that one.
+            if (stopped.Lesson.Aim is Become && change.Now.IsHere(stopped.Lesson.Pupil) && change.Now.LessonOf(stopped.Lesson.Pupil)?.Aim is not Become) change.GiveUpBed(stopped.Lesson.Pupil);
         });
     }
 

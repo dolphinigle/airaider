@@ -141,6 +141,26 @@ public sealed class EarningTests
         Request Asked(Id<Unit> unit) => _game.Now.RequestOf<NicknameDealt>(new NicknameOf(unit, MasterCook))!;
     }
 
+    /// <summary>It is earned while a week ends, and the week after is the one that waits for the name.</summary>
+    [Fact]
+    public void TheAiHasAWeekForIt()
+    {
+        Id<Unit> ann = Cook();
+        EndOfWeek();
+        Assert.Equal(RequestState.Open, Asked()!.State);
+        EndOfWeek();
+        Assert.Null(Asked());
+
+        void EndOfWeek()
+        {
+            _game.Do(AsksModule.RoundBegins);
+            _game.Ends();
+            _game.Do(AsksModule.OldOnesClose);
+        }
+
+        Request? Asked() => _game.Now.RequestOf<NicknameDealt>(new NicknameOf(ann, MasterCook));
+    }
+
     [Fact]
     public void WhoTheyAreIsNotWhatTheyDid()
     {

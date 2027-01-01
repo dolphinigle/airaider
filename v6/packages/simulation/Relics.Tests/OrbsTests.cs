@@ -25,6 +25,19 @@ public sealed class OrbsTests
         Assert.Equal(changed.After, _game.Now.RelicOf(merc));
     }
 
+    /// <summary>Also where the same effect comes again, and it does now and then.</summary>
+    [Fact]
+    public void ARerolledRelicIsNeverTheThingItWas()
+    {
+        for (int number = 0; number < 300; number++)
+        {
+            Id<Relic> relic = _game.Has(1, 1, ("cooking", 1));
+            Key<RelicThing> before = _game.Now.Relic(relic).Thing;
+            _game.Must(Use("reroll-orb", 2, relic));
+            Assert.NotEqual(before, _game.Now.Relic(relic).Thing);
+        }
+    }
+
     [Fact]
     public void AnExaltAddsOneWhereThereIsAPlaceAndTheThingStays()
     {

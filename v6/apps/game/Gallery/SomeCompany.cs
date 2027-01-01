@@ -26,25 +26,30 @@ internal static class SomeCompany
     public static (Reading After, Seq<Fact> Facts) AfterTheWeek(string name)
     {
         (Rules rules, Reading game) = Opened(name);
-        Result ended = rules.Apply(game, new EndWeek());
-        return ended.Refused is { } no ? throw new InvalidOperationException($"The week of \"{name}\" doesn't end: {no}") : (game, ended.Facts);
+        return (game, Ended(rules, game, name).Facts);
     }
 
     /// <summary>Its game as the week ends, and the game and all that happened once it is over.</summary>
     public static (Reading Before, Reading After, Seq<Fact> Facts) Week(string name)
     {
         (Rules rules, Reading game) = Opened(name);
-        Result ended = rules.Apply(game, new EndWeek());
+        Result ended = Ended(rules, game, name);
         return (game, rules.Read(ended.State), ended.Facts);
     }
 
+    private static Result Ended(Rules rules, Reading game, string name) =>
+        rules.Apply(game, new EndWeek()) is var ended && ended.Refused is { } no ? throw new InvalidOperationException($"The week of \"{name}\" doesn't end: {no}") : ended;
+
     /// <summary>Where tools/saves wrote it.</summary>
-    public static string SaveOf(string name) => Directory.GetFiles(Path.Combine(Written, name), "*.save").FirstOrDefault() ?? throw new FileNotFoundException("Run tools/saves first (tools/kit.sh, tools/lag.sh and tools/try.sh do).");
+    public static string SaveOf(string name) => Directory.GetFiles(Path.Combine(Written, name), "*.save", SearchOption.AllDirectories).FirstOrDefault() ?? throw new FileNotFoundException("Run tools/saves first (tools/kit.sh, tools/lag.sh and tools/try.sh do).");
 
     private static string Written => Path.GetFullPath(Path.Combine(ContentHere.Folder, "..", ".build", "saves"));
 
     /// <summary>In a session of its own, for what has to be asked beside the game. It isn't closed: closing would save it.</summary>
     public static GameSession SessionOf(string name) => OpenedWith(name).Session;
+
+    /// <summary>With the rules to go on with it.</summary>
+    public static (Rules Rules, Reading Game) ToPlay(string name) => Opened(name);
 
     private static (Rules Rules, Reading Game) Opened(string name) => OpenedWith(name) switch { var (rules, session) => (rules, session.Reading) };
 
