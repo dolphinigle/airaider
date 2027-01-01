@@ -53,4 +53,4 @@ One page, each banner played on its button over the same stage (`airaider-data/c
 
 ## Next
 
-1. The 36 and the sack on the page; the designer's look. 2. The five other conditions ("Five banners: yes do it"): folder 2, by [FIVE.md](FIVE.md). 3. "lets finalize the quest banners so you can give it to 1": all pieces into `assets/v6/quest-ui/titles`, stills into concept-art.md, one message to folders 1 and 3 with `titles.html`.
+1. The 36 and the sack are on the page since 20:47 (six by chance at each Play, no two of one people): the designer's look. 2. The five other conditions ("Five banners: yes do it"): folder 2, by [FIVE.md](FIVE.md). 3. "lets finalize the quest banners so you can give it to 1": all pieces into `assets/v6/quest-ui/titles`, stills into concept-art.md, one message to folders 1 and 3 with `titles.html`.
