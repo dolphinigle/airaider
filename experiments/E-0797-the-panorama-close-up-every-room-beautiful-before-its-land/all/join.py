@@ -108,7 +108,7 @@ class Job:
                 if s.F.get(n): L+=[{'name':n,'share':f,'under':files(n),'pieces':s.set_down(s.sheet(n,k,f,cw),n)},{'name':'mist','share':f,'foot':m[0],'high':m[1],'thick':m[2]}]
         d=v['deep']; d=d[s.s] if isinstance(d,dict) else d
         R={'land':s.l,'season':s.s,'look':{'sat':.86,'air':[[0,.30],[.12,.24],[.3,.12],[.5,.06],[.62,.03]],'haze':'cfe3f2' if mist['colour']=='dcecf6' else mist['colour'],'near':[.70,.70,.76],'mist':mist},'layers':L}
-        s.back=[1,1,1]; json.dump(R,open(s.D+'out/near.json','w')); s.back=s.meet()
+        s.back=[1,1,1]; json.dump(R,open(s.D+'out/near.json','w')); import under; s.notes+=filter(None,[under.go(s.l,s.s,s.D+'out/')]); s.back=s.meet()
         L+=[{'name':'front','share':1,'pieces':s.front()},{'name':'deep','share':1,'pieces':[{'f':'land/'+d,'at':[-325,805],'size':[2332,v['deep_height']],'share':1}]}]
         if s.glow:   # what glows by night: the old masks lie right, the layout is the same; each belongs to its own layer, under what stands before it
             g=s.F['glow']; c0=v['cutouts']; c0=c0[s.s] if isinstance(c0,dict) else c0; im=Image.open(A+g['cutouts']).convert('RGBA'); k=im.width/Image.open(A+s.F['cutouts']).width; u=2332/3840
