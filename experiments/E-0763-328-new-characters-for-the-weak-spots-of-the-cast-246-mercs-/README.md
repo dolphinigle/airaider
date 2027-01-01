@@ -62,4 +62,4 @@ The table is whole (30 December 2026), on the tab "New characters" of https://cl
 - [ ] **6. Cut and effects:** first read `docs/now/1.md` and `docs/now/4.md`: on 31 December folder 1 kept E-0737's `cut2` and `data2` untouched until folder 4's runs ended. Then in E-0738 `bash add.sh race-gender--job-7 ..` (it cuts too; about 2 minutes for one person alone; give it groups). See unit-art.md section 8.
 - [ ] **7. Close:** the sheets' PNGs and the splash PNGs left in `raw/pics` go the way of the others (`/to-webp`, Drive, a row in `docs/archive.md`); tell the designer the count for folder 1's packing; B50 leaves `docs/v6-todo.md`, the line leaves `docs/now/5.md`; verdict and status here, a lesson citing E-0763 in `docs/findings.md`.
 
-Not answered by the designer: the tab "20 groups by chance" (who gets which picture, E-0762) was never accepted in words.
+The tab "20 groups by chance" (who gets which picture, E-0762) is accepted (point 4304).
