@@ -5,6 +5,7 @@ using Misfits.Game.Kit;
 using Misfits.Game.Kit.Layers;
 using Misfits.Game.Kit.Pieces;
 using Misfits.Game.Screens;
+using Misfits.Views;
 
 namespace Misfits.Game.Gallery;
 
@@ -46,6 +47,10 @@ internal static class KitGallery
             case "buttons" or "pieces": open.Open(new AllPieces(kit, isButtons: what == "buttons"), Layer.Page); break;
             case "question":
                 Dialog.Ask(kit, open, new(Line.Of("gallery/ask/title"), Line.Of("gallery/ask/says"), Line.Of("gallery/button/loss")) { Stays = Line.Of("gallery/ask/stays"), Mood = Mood.Loss, About = About.PersonOrName }, () => { });
+                break;
+            case "built":
+                Core.Reading full = SomeCompany.Of("full");
+                BuiltBox.Open(kit, open, full.Built(new("smithy")), new Fort.RoomPictures(kit.Tables).Of(new("smithy"), 1, isBelow: false, new("spring")).Key, () => { });
                 break;
             case "menu" or "menu-page": MenuBox.Open(kit, open, saves, game); break;
             case "save": saves.OpenSave(game.Company, _ => { }); break;

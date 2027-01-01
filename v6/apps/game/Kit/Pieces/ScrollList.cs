@@ -33,6 +33,10 @@ public sealed partial class ScrollList : Control
 
     public int Columns { get; init; } = 1;
     public int Count { get; private set; }
+    /// <summary>The first that is seen for the most part.</summary>
+    public int First => Math.Clamp((int)((Place + _rowHigh / 2) / Each) * Columns, 0, Math.Max(0, Count - 1));
+    /// <summary>Others are in sight now.</summary>
+    public event Action? Scrolled;
     /// <summary>How far it is scrolled, in pixels. Who opens the list again gives back what stood here.</summary>
     public float Place { get; private set; }
 
@@ -51,6 +55,7 @@ public sealed partial class ScrollList : Control
         Place = Math.Clamp(place, 0, Farthest);
         PlaceRows();
         QueueRedraw();
+        Scrolled?.Invoke();
     }
 
     /// <summary>Scrolls just so far that this one is whole in sight.</summary>

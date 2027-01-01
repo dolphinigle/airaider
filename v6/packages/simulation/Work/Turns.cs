@@ -16,9 +16,10 @@ public sealed record ToggleTurn(Key<UpgradeKind> Toggle, Key<Good> Good, Amount 
 
 /// <summary>What a building does in a week, worked out before it is done. The week carries out this and nothing else.</summary>
 /// <param name="Work">What counts of its people's work; where goods are made, what the tiles take of it.</param>
+/// <param name="Helped">The work its toggles help: they are paid on it.</param>
 /// <param name="Effectiveness">With the toggles that run.</param>
 /// <param name="Tiles">Only where goods are made.</param>
-public sealed record Turn(Seq<Worker> Workers, Seq<ToggleTurn> Toggles, Amount Work, Sum<Share> Effectiveness, Amount Output, TilePlan? Tiles);
+public sealed record Turn(Seq<Worker> Workers, Seq<ToggleTurn> Toggles, Amount Work, Amount Helped, Sum<Share> Effectiveness, Amount Output, TilePlan? Tiles);
 
 /// <summary>The week of one building, as it would be if it worked now.</summary>
 public static class Turns
@@ -87,14 +88,14 @@ public static class Turns
         {
             Amount staff = Effort.Together(workers);
             Seq<ToggleTurn> toggles = TogglesOn(reading, kind, staff, shelf);
-            return Turned(toggles, With(reading, kind, toggles), WorksAlone(reading, kind, workers) ? reading.The<WorkNumbers>().Least : staff, null);
+            return Turned(toggles, With(reading, kind, toggles), WorksAlone(reading, kind, workers) ? reading.The<WorkNumbers>().Least : staff, staff, null);
         }
         // What its toggles are paid on is what the tiles take without them.
         Amount taken = reading.UpgradesOf(kind).Any(upgrade => upgrade.Toggle is not null) ? Tiled(reading.WithoutToggles(kind).Total, new(reading)).Taken : Amount.Zero;
         Seq<ToggleTurn> running = TogglesOn(reading, kind, taken, shelf);
         Sum<Share> effectiveness = With(reading, kind, running);
         TilePlan plan = Tiled(effectiveness.Total, shelf);
-        return Turned(running, effectiveness, plan.Taken, plan);
+        return Turned(running, effectiveness, plan.Taken, taken > Amount.Zero ? taken : plan.Taken, plan);
 
         TilePlan Tiled(Share effective, Shelf goods)
         {
@@ -102,8 +103,8 @@ public static class Turns
             return new TilePlanner(reading, building, reading.PaintingWith(kind, moreTiles), workers, pace, goods).Plan(reading.Tiles(kind) + moreTiles);
         }
 
-        Turn Turned(Seq<ToggleTurn> toggles, Sum<Share> effective, Amount work, TilePlan? tiles) =>
-            new(workers, toggles, work, effective, Effort.Together(work, effective.Total, reading.OutputTimes(kind)), tiles);
+        Turn Turned(Seq<ToggleTurn> toggles, Sum<Share> effective, Amount work, Amount helped, TilePlan? tiles) =>
+            new(workers, toggles, work, helped, effective, Effort.Together(work, effective.Total, reading.OutputTimes(kind)), tiles);
     }
 
     /// <summary>Where nobody has a job, the building does by itself what one beginner would.</summary>
@@ -118,13 +119,19 @@ public static class Turns
         {
             if (reading.Def(upgrade.Kind) is not { Group: UpgradeGroup.WorkToggle, Good: { } good }) continue;
             ToggleStep step = reading.The<WorkNumbers>().Toggles.Single(one => one.Step == upgrade.Toggle!.Step);
-            Amount takes = new(Rounding.Divide((Int128)work.Hundredths * step.Takes.Parts, reading.Def(good).Worth.Parts));
+            Amount takes = Takes(reading, work, good, step);
             bool runs = shelf[good] >= takes;
             if (runs) shelf[good] -= takes;
             turns.Add(new(upgrade.Kind, good, takes, step.Gives, runs));
         }
         return turns.ToSeq();
     }
+
+    private static Amount Takes(Reading reading, Amount work, Key<Good> good, ToggleStep step) => new(Rounding.Divide((Int128)work.Hundredths * step.Takes.Parts, reading.Def(good).Worth.Parts));
+
+    /// <summary>What a toggle of a building that stands would take in a week like this one, at each of its steps, bought or not.</summary>
+    public static Seq<(ToggleStep Step, Amount Takes)> StepsOf(this Reading reading, UpgradeKind toggle) => toggle is not { Group: UpgradeGroup.WorkToggle, Good: { } good } || reading.TurnOf(toggle.Building) is not { } turn ? []
+        : reading.The<WorkNumbers>().Toggles.Where(step => step.Step >= toggle.Tier).Select(step => (step, Takes(reading, turn.Helped, good, step))).ToSeq();
 
     private static Sum<Share> With(Reading reading, Key<BuildingKind> building, IEnumerable<ToggleTurn> toggles)
     {

@@ -27,11 +27,22 @@ public static class Colours
         Rest = new(Card, Ink, Ink), Under = new(Of(0xfffcf2), Of(0x7a4a1e), Ink), Pressed = new(Of(0xdecba4), Ink, Ink), Impossible = new(Paper, Of(0x9e8e74), Faint),
         Deed = new(Good, Of(0x163a26), Card), Loss = new(Bad, Of(0x541410), Card);
 
+    /// <summary>A coloured picture as an old brown photograph: what could be built.</summary>
+    public static readonly ShaderMaterial Brown = new()
+    {
+        Shader = new() { Code = "shader_type canvas_item; void fragment() { float grey = dot(COLOR.rgb, vec3(.3, .59, .11)); COLOR.rgb = mix(vec3(.36, .23, .12), vec3(1., .95, .82), smoothstep(.02, .8, grey)); }" },
+    };
+
     /// <summary>Takes the colours out of a coloured picture: what isn't built or can't be done yet.</summary>
     public static readonly ShaderMaterial Locked = new()
     {
         Shader = new() { Code = "shader_type canvas_item; void fragment() { float grey = dot(COLOR.rgb, vec3(.3, .59, .11)); COLOR.rgb = mix(vec3(grey), vec3(.9, .85, .74), .35); }" },
     };
+
+    // The families of buildings, in their order on the shelf: lines and names on the paper of the tree.
+    private static readonly Color[] Families = [Of(0x8a5a00), Of(0x3f6b26), Of(0x8a4320), Of(0x6d3c86), Of(0x2c568a), Of(0x7a2620), Of(0x3f3d42)];
+
+    public static Color Family(int family) => Families[family];
 
     /// <param name="stars">From 1 to 5.</param>
     public static Color Rarity(int stars) => Rarities[stars - 1];

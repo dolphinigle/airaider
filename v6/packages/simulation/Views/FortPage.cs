@@ -13,7 +13,7 @@ using Misfits.Work;
 namespace Misfits.Views;
 
 /// <summary>Everything the fort's page shows (Views.md, "The fort"). Whoever is on its cards is the Roster.</summary>
-public sealed record FortPageView(FortView Fort, TopBarView Bar, Seq<MenuView> Menus, GoodsBarView Goods, Seq<PersonView> People, Seq<BuildingPlateView> Jobs);
+public sealed record FortPageView(FortView Fort, TopBarView Bar, Seq<MenuView> Menus, GoodsBarView Goods, Seq<PersonView> People, Seq<BuildingPlateView> Jobs, BuildView Build, TogglesView Toggles, Seq<RoomDataView> Data);
 
 /// <summary>It has only what the company has: what is null isn't on the bar.</summary>
 /// <param name="RaidIn">Weeks until the next raid. No rule knows of one yet (Quests).</param>
@@ -45,7 +45,7 @@ public enum Goes
 {
     Build, Goods, Quests, People, Goals, Newspaper, Captives, MailRoom, Teaching, Fortune, Market, Inventory, Relics, Embassy, WarRoom, Journal,
     Calendar, Raid, Prestige, WeekReport, Jobs, Morale, Terror, Injured, Leaving, Menu, EndWeek,
-    Rooms, DataView, JobsLayer, Toggles, Decorate,
+    Rooms, DataView, JobsLayer, Toggles, Decorate, BuildingTree, Inside,
 }
 
 /// <param name="Waiting">How many wait there. 0: no number.</param>
@@ -99,7 +99,7 @@ public static class FortPageShown
         .Where(maker => maker.Item2.Count > 0).ToSeq());
 
     /// <param name="coming">What the week will bring. It takes long, so it is asked beside the game (GameSession.Ask); until it is there nothing changes.</param>
-    public static FortPageView FortPageView(this Reading reading, Forecast? coming) => new(reading.FortView(), Bar(reading, coming), reading.Get(Menus), Goods(reading, coming), reading.Roster(), reading.JobPlates(coming));
+    public static FortPageView FortPageView(this Reading reading, Forecast? coming) => new(reading.FortView(), Bar(reading, coming), reading.Get(Menus), Goods(reading, coming), reading.Roster(), reading.JobPlates(coming), reading.BuildView(), reading.TogglesView(coming), reading.RoomData(coming));
 
     private static MenuView Fortune(Reading reading)
     {
@@ -137,12 +137,16 @@ public static class FortPageShown
 
     private static GoodsBarView Goods(Reading reading, Forecast? coming)
     {
-        Dictionary<Holding, Outlook> after = coming?.Stock.ToDictionary(one => one.What) ?? [];
-        return new(reading.Get(Makers).Select(maker => new MakerView(maker.Building, reading.BuildingName(maker.Building), maker.Goods.Select(good =>
-        {
-            Holding what = Holdings.Of(good);
-            return new GoodView(good, reading.NameOf(good), reading.Held(what), Change(reading, what, coming), after.TryGetValue(what, out Outlook? one) ? one.Page.Wanted : Amount.Zero);
-        }).ToSeq())).ToSeq());
+        Dictionary<Holding, Outlook> after = After(coming);
+        return new(reading.Get(Makers).Select(maker => new MakerView(maker.Building, reading.BuildingName(maker.Building), maker.Goods.Select(good => Good(reading, good, after)).ToSeq())).ToSeq());
+    }
+
+    internal static Dictionary<Holding, Outlook> After(Forecast? coming) => coming?.Stock.ToDictionary(one => one.What) ?? [];
+
+    internal static GoodView Good(Reading reading, Key<Good> good, Dictionary<Holding, Outlook> after)
+    {
+        Holding what = Holdings.Of(good);
+        return after.TryGetValue(what, out Outlook? one) ? new(good, reading.NameOf(good), reading.Held(what), one.After - reading.Held(what), one.Page.Wanted) : new(good, reading.NameOf(good), reading.Held(what), Amount.Zero, Amount.Zero);
     }
 
     private static Amount Change(Reading reading, Holding what, Forecast? coming) => coming?.Stock.FirstOrDefault(one => one.What == what) is { } after ? after.After - reading.Held(what) : Amount.Zero;

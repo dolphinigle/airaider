@@ -70,7 +70,11 @@ internal static class WarmUp
             [new(Goes.Build), new(Goes.Fortune, 2), new(Goes.Market, 0, name)],
             new([new(new("work-yard"), name, [new(new("wood"), name, some, some, Amount.Zero), new(new("water"), name, Amount.Zero, Amount.Zero, some), new(new("clay"), name, some, -some, some * 2)])]),
             Anybody().ToSeq(),
-            [new(new("work-yard"), new(1, Spot.Ground), name, 1, new(PlateKind.Goods, some, IsShort: true), IsAuto: false, [new("work", IsBed: false, Anybody().First(), some, IsAway: false), new("work", IsBed: false, null, null, IsAway: false)])]);
+            [new(new("work-yard"), new(1, Spot.Ground), name, 1, new(PlateKind.Goods, some, IsShort: true), IsAuto: false, [new("work", IsBed: false, Anybody().First(), some, IsAway: false), new("work", IsBed: false, null, null, IsAway: false)])],
+            // All seven families: the shelf opens in the third.
+            new([.. Enum.GetValues<BuildFamily>().Select(family => new FamilyView(family, name, [new(new("smithy"), name, 1, SignState.CanBuild, [new(new("gold"), name, some, IsShort: true)], []), new(new("farm"), name, null, SignState.Locked, [], [new("smithy")])]))], [new(new(0, 1), [new(new("gold"), name, some, IsShort: false)], null)]),
+            new([new(new("work-yard"), new(1, Spot.Ground), name, 1, Share.All, [new(new("work-yard/tools"), new(new("wood"), name), ToggleState.On, 2, [new(2, Share.Percent(50), some, IsChosen: true, null)], [], null)])], [new(new("wood"), name, some, some, Amount.Zero)]),
+            [new(new("work-yard"), new(1, Spot.Ground), name, [.. Enum.GetValues<DataOf>().Select(what => new DataNumber(what, RoomState.Good, some))])]);
     }
 
     private static IEnumerable<PersonView> Anybody() => new[] { Units.Standing.Merc, Units.Standing.Thrall, Units.Standing.Captive }.Select(standing => new PersonView(new(1), standing, "Ann", new("northerner"), Gender.Man, new(ForSure), Star.Lowest, 1, Share.All,

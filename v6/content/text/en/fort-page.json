@@ -45,6 +45,12 @@
     "journal": "Opens with your first Prestige building",
     "building": "Build the {building} first"
   },
+  "jobs": {
+    "all": "View all jobs",
+    "wide": "Fill the page with this list",
+    "narrow": "Back to the signs",
+    "none": "No building has a job to give yet"
+  },
   "layer": {
     "rooms": "Rooms",
     "data": "How well each room runs",
@@ -75,5 +81,52 @@
     "no-job": "No job",
     "no-jobs": "No jobs here",
     "works-here": "Works here"
+  },
+  "toggles": {
+    "buy": "Buy",
+    "takes": "Takes {howMuch} a week",
+    "left": "{stock} left",
+    "rests": "Nobody works here"
+  },
+  "data": {
+    "work": "Work",
+    "spirits": "Morale and Terror",
+    "gold": "Gold a week, as its goods are worth",
+    "prestige": "Prestige it gives or uses",
+    "injuries": "Injured"
+  },
+  "built": {
+    "title": "{building} built!",
+    "makes": "Makes",
+    "who": "Who can work here?",
+    "later": "Later"
+  },
+  "build": {
+    "morale": "Morale",
+    "farmland": "Farmland",
+    "industry": "Industry",
+    "prestige": "Prestige",
+    "quests": "Quests",
+    "thralls": "Thralls",
+    "others": "Others",
+    "add": "Add",
+    "dig": "Dig",
+    "build": "Build",
+    "another": "Build another",
+    "not-yet": "Not yet",
+    "inside": "Look inside",
+    "first": "First: {building}",
+    "press-green": "Press a green place",
+    "where-to": "Where does it go?",
+    "put-back": "Put it back",
+    "what-here": "What goes here?",
+    "not-now": "Not now",
+    "swap": "Swap",
+    "demolish": "Demolish",
+    "demolish-which": "Demolish the {building}?",
+    "demolish-place": "Demolish this empty place?",
+    "no": "No",
+    "tree": "View building tree",
+    "nobody": "Nobody here has {skill} yet"
   }
 }

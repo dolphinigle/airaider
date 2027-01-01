@@ -11,6 +11,18 @@ namespace Misfits.Game.Fort.Page;
 public sealed partial class SideMenu(KitTools kit, Action<Goes> goes) : Screen<Shown<MenuView>>
 {
     public const float Wide = 78;
+
+    /// <summary>The menu whose layer lies over the fort now.</summary>
+    public Goes? Lit
+    {
+        get;
+        set
+        {
+            field = value;
+            foreach (MenuPlate plate in GetChildren().OfType<MenuPlate>()) plate.IsLit = plate.To == value;
+        }
+    }
+
     private const float Largest = 58, Gap = 6;
 
     public override void _Ready()
@@ -22,7 +34,7 @@ public sealed partial class SideMenu(KitTools kit, Action<Goes> goes) : Screen<S
     protected override void Lay(Shown<MenuView>? before)
     {
         foreach (Node old in GetChildren()) old.QueueFree();
-        foreach (MenuView menu in View.All) AddChild(new MenuPlate(kit, menu, () => goes(menu.To)));
+        foreach (MenuView menu in View.All) AddChild(new MenuPlate(kit, menu, () => goes(menu.To)) { IsLit = menu.To == Lit });
         Place();
     }
 
@@ -58,6 +70,9 @@ internal sealed partial class MenuPlate : Pressable
         AddChild(_lock = new(kit, "states-of-things-and-buildings/locked", null));
     }
 
+    public Goes To => _menu.To;
+    public bool IsLit { get; set { field = value; QueueRedraw(); } }
+
     /// <summary>How wide and high the plate is without its word.</summary>
     public float Side
     {
@@ -86,7 +101,7 @@ internal sealed partial class MenuPlate : Pressable
         bool isOut = IsOpen && _menu.Opens is null;
         float word = isOut ? Words.WidthOf(_word, TextSize.Plain, Weight.Bold) + 22 : 0;
         Rect2 plate = new(0, 0, Side + word, Side);
-        Plates.Draw(this, plate, isLit: isOut);
+        Plates.Draw(this, plate, isLit: isOut || IsLit);
         Font font = Type.Of(Weight.Bold);
         if (isOut) DrawString(font, new(Side + 8, (Side - font.GetHeight((int)TextSize.Plain)) / 2 + font.GetAscent((int)TextSize.Plain)), _word, fontSize: (int)TextSize.Plain, modulate: Colours.OnDark);
         if (_menu.Waiting > 0) Plates.Count(this, new(Side - 4, 6), _menu.Waiting);

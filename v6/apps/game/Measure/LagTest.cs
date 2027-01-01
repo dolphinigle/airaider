@@ -2,8 +2,10 @@ using System.Diagnostics;
 using System.Globalization;
 using Godot;
 using Misfits.Core;
+using Misfits.Fort;
 using Misfits.Game.Fort;
 using Misfits.Game.Fort.Page;
+using Misfits.Game.Fort.Page.AllJobs;
 using Misfits.Game.Gallery;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Layers;
@@ -85,6 +87,8 @@ internal sealed class LagTest(Node on, KitTools kit, OpenThings open)
             yield return FortChanges();
             yield return FortMoves();
             yield return SomebodyIsCarried();
+            yield return LayersAndTree();
+            yield return AllJobs();
             foreach (string heavy in Heaviest) yield return ComesIn(heavy);
         }
     }
@@ -161,6 +165,66 @@ internal sealed class LagTest(Node on, KitTools kit, OpenThings open)
         });
     }
 
+    /// <summary>One layer of the fort after the other, a room told about in those that do, and the building tree.</summary>
+    private Step LayersAndTree()
+    {
+        FortPage? fort = null;
+        Key<BuildingKind> told = Full.Toggles.Buildings[0].Building;
+        return new("the fort's layers one after the other, and the building tree", async () =>
+        {
+            fort = OpenFort();
+            await Wait(60);
+            while (!kit.Pictures.IsComplete) await Wait(1);
+        }, async () =>
+        {
+            foreach (Goes layer in new[] { Goes.JobsLayer, Goes.Toggles, Goes.DataView, Goes.Build })
+            {
+                fort!.Switch(layer);
+                await Wait(12);
+                if (layer is not (Goes.JobsLayer or Goes.Toggles)) continue;
+                fort.Pick(told);
+                await Wait(10);
+            }
+            fort!.ShowTree();
+            await Wait(20);
+            fort.StepBack();
+            fort.Switch(Goes.Rooms);
+            await Wait(20);
+        });
+    }
+
+    private Step AllJobs()
+    {
+        JobsPage? page = null;
+        return new("the Jobs screen: a building told about, the wide list, somebody carried over it", async () =>
+        {
+            open.CloseAll();
+            page = new(kit, new(() => _company, _ => false, (_, _, _) => { }), _ => { }, () => { });
+            open.Open(page, Layer.Page);
+            page.Show(Full);
+            await Wait(60);
+            while (!kit.Pictures.IsComplete) await Wait(1);
+        }, async () =>
+        {
+            page!.Pick(Full.Jobs[0].Building);
+            await Wait(15);
+            page.StepBack();
+            await Wait(15);
+            page.Widen();
+            await Wait(15);
+            page.StepBack();
+            await Wait(15);
+            page.Hand.Hold(_company.Roster().First(person => person.Place is not null && _company.WhyNotHeld(person.Unit) is null), page.Size / 2);
+            for (int frame = 0; frame < 60; frame++)
+            {
+                page.Hand.Point(page.Size * new Vector2(.1f + frame / 75f, .3f + .3f * MathF.Sin(frame * .2f)));
+                await Wait(1);
+            }
+            page.Hand.PutBack();
+            await Wait(30);
+        });
+    }
+
     /// <summary>All 55 buildings say what they think of the one in hand, and the Jobs layer comes and goes.</summary>
     private Step SomebodyIsCarried()
     {
@@ -189,7 +253,7 @@ internal sealed class LagTest(Node on, KitTools kit, OpenThings open)
     {
         FortPage fort = new(kit, _ => { });
         open.Open(fort, Layer.Page);
-        fort.CanMove(new(() => _company, _ => false, (_, _, _) => { }));
+        fort.CanPlay(new(() => _company, _ => false, (_, _, _) => { }));
         fort.Show(Full);
         return fort;
     }

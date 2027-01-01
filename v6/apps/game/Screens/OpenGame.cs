@@ -4,6 +4,8 @@ using Misfits.Content;
 using Misfits.Core;
 using Misfits.Game.Fort;
 using Misfits.Game.Fort.Page;
+using Misfits.Game.Fort.Page.AllJobs;
+using Misfits.Game.Fort.Page.Held;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Layers;
 using Misfits.Game.Sound;
@@ -33,6 +35,9 @@ internal sealed partial class OpenGame : Node
     private readonly Saves _saves;
     private readonly SaveBoxes _boxes;
     private readonly FortPage _page;
+    private readonly Playing _playing;
+    private readonly List<Control> _pages = [];
+    private FortPageView? _view;
     private readonly string _folder;
     private readonly ContentFiles _files;
     private readonly Rules _rules;
@@ -65,9 +70,11 @@ internal sealed partial class OpenGame : Node
         _page = new(kit, Go);
         _page.SetAnchorsPreset(Control.LayoutPreset.FullRect);
         // While the week is being worked out nobody is moved: it goes on from the fort as it was.
-        _page.CanMove(new(() => _game is { IsWeekPlaying: false } game ? game.Reading : null, Do, SaysToWork));
+        _playing = new(() => _game is { IsWeekPlaying: false } game ? game.Reading : null, Do, SaysToWork);
+        _page.CanPlay(_playing);
+        _page.Built += (building, picture) => { if (_game is { } game) BuiltBox.Open(kit, open, game.Reading.Built(building), picture, () => Go(Goes.Inside)); };
         ground.AddChild(_page);
-        open.EscapeOnGround += Menu;
+        open.EscapeOnGround += Escape;
     }
 
     /// <summary>The game played last, or a new company if there is none that can be opened.</summary>
@@ -98,8 +105,10 @@ internal sealed partial class OpenGame : Node
         _seen = game.Moment;
         if (game.SaveFault is { } fault && fault != _fault) _toasts.Say(_kit, new("session/save-failed", [new Slot("why", fault)]), Tone.Bad);
         _fault = game.SaveFault;
-        FortPageView view = game.Reading.FortPageView(game.Ask(Foreseeing.ThisWeek, default).Last);
+        FortPageView view = _view = game.Reading.FortPageView(game.Ask(Foreseeing.ThisWeek, default).Last);
         _page.Show(view);
+        _pages.RemoveAll(page => !IsInstanceValid(page) || !page.IsInsideTree());
+        foreach (IOpenPage page in _pages.Cast<IOpenPage>()) page.Show(view);
         _music?.AtHome(view.Fort.Season.Name);
     }
 
@@ -110,7 +119,7 @@ internal sealed partial class OpenGame : Node
     {
         _game?.Dispose();
         _game = null;
-        _open.EscapeOnGround -= Menu;
+        _open.EscapeOnGround -= Escape;
     }
 
     /// <summary>For tests: which week it is.</summary>
@@ -163,12 +172,28 @@ internal sealed partial class OpenGame : Node
         switch (to)
         {
             case Goes.Menu: Menu(); break;
+            case Goes.Jobs: OpenPage(() => new JobsPage(_kit, _playing, Go, _open.CloseTop)); break;
             case Goes.EndWeek:
                 _waited = 0;
                 if (game.BeginWeek(new EndWeek()) is { } no) _toasts.Say(_kit, no.Why, Tone.Bad);
                 break;
             default: _toasts.Say(_kit, Line.Of("fort-page/not-yet"), Tone.Plain); break;
         }
+    }
+
+    /// <summary>A page over the fort. It is opened once: asked for again from itself, it stays.</summary>
+    private void OpenPage<TPage>(Func<TPage> make) where TPage : Control, IOpenPage
+    {
+        if (_view is not { } view || _pages is [.., TPage last] && IsInstanceValid(last) && last.IsInsideTree()) return;
+        TPage page = make();
+        _pages.Add(page);
+        _open.Open(page, Layer.Page, onEscape: () => { if (!page.StepBack()) _open.CloseTop(); });
+        page.Show(view);
+    }
+
+    private void Escape()
+    {
+        if (!_page.StepBack()) Menu();
     }
 
     // There is no title yet (7.1): leaving the game saves it and closes the program.

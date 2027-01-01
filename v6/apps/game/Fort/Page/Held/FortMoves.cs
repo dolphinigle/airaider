@@ -3,7 +3,6 @@ using Misfits.Core;
 using Misfits.Fort;
 using Misfits.Game.Fort.Page.Jobs;
 using Misfits.Game.Kit;
-using Misfits.Game.People;
 using Misfits.Units;
 using Misfits.Views;
 
@@ -13,27 +12,20 @@ namespace Misfits.Game.Fort.Page.Held;
 /// <param name="Game">What is open. Null: nothing yet.</param>
 /// <param name="Does">Whether it was done.</param>
 /// <param name="Says">Asks for a line somebody says to their new work. It may come a moment later, or never.</param>
-public sealed record Moving(Func<Reading?> Game, Func<Command, bool> Does, Action<Id<Unit>, Key<Skill>, Action<string>> Says);
+public sealed record Playing(Func<Reading?> Game, Func<Command, bool> Does, Action<Id<Unit>, Key<Skill>, Action<string>> Says);
 
 /// <summary>
-/// Moving people on the fort's page: out of a room, off a card of the row or of the Jobs layer, to another room, onto another worker, or to the row, which
+/// Playing people on the fort's page: out of a room, off a card of the row or of the Jobs layer, to another room, onto another worker, or to the row, which
 /// takes the job away. While somebody is held the Jobs layer is there and says what each place thinks of them.
 /// </summary>
-internal sealed class FortMoves(KitTools kit, FortPage page, FortStage stage, UnitTray tray, JobsLayer layer, Moving moving) : IGround
+internal sealed class FortMoves(KitTools kit, FortPage page, FortStage stage, UnitTray tray, JobsLayer layer, Playing moving) : IGround
 {
-    /// <summary>So long a picture may take over asking the places; there are up to 55.</summary>
-    private const ulong LongestAsking = 5000;
-    private const string TheRow = "row";
     private const float Edge = 70, Drifts = 640, Ghostly = .35f, BeforeItDrifts = .4f;
 
-    private readonly Dictionary<Key<BuildingKind>, PlaceSays> _known = [];
-    private readonly Dictionary<Id<Unit>, PlaceSays> _onto = [];
-    private readonly Queue<Key<BuildingKind>> _toAsk = new();
-    private PersonView? _who;
-    private PlaceSays? _nowhere;
+    private readonly Offers _offers = new(kit, moving.Game);
     private bool _isFromCard;
     private float _atTheEdge;
-    private Key<BuildingKind>? _best, _goesTo;
+    private Key<BuildingKind>? _goesTo;
     private bool _goesToRow;
 
     public Rect2 Free => page.FreeForWords;
@@ -41,7 +33,7 @@ internal sealed class FortMoves(KitTools kit, FortPage page, FortStage stage, Un
     public PersonView? PersonAt(Vector2 at)
     {
         // Only what is really under the pointer: a menu may lie over the fort.
-        Control? under = page.GetViewport().GuiGetHoveredControl();
+        if (page.GetViewport().GuiGetHoveredControl() is not { } under || !page.IsAncestorOf(under)) return null;
         if (under is UnitCard) return tray.PersonAt(page.GetGlobalTransform() * at);
         if (under != stage || moving.Game() is not { } game) return null;
         return layer.Visible ? layer.WorkerAt(at) : stage.PersonAt(at) is { } person ? game.PersonView(person.Who.Unit) : null;
@@ -59,11 +51,8 @@ internal sealed class FortMoves(KitTools kit, FortPage page, FortStage stage, Un
 
     public void Lifted(PersonView who, Vector2 at)
     {
-        (_who, _best, _isFromCard) = (who, null, page.GetViewport().GuiGetHoveredControl() is UnitCard);
-        _known.Clear();
-        _onto.Clear();
-        _toAsk.Clear();
-        foreach (Key<BuildingKind> building in stage.View?.Rooms.Select(room => room.Building).OfType<Key<BuildingKind>>().Distinct() ?? []) _toAsk.Enqueue(building);
+        _isFromCard = page.GetViewport().GuiGetHoveredControl() is UnitCard;
+        _offers.Begin(who, stage.View?.Rooms.Select(room => room.Building).OfType<Key<BuildingKind>>().Distinct() ?? []);
         stage.InHand = who.Unit;
         if (tray.CardOf(who.Unit) is { } card) card.Modulate = Colors.White with { A = Ghostly };
         page.HoldsSomebody = true;
@@ -97,7 +86,7 @@ internal sealed class FortMoves(KitTools kit, FortPage page, FortStage stage, Un
 
     public bool Drop(PersonView who, PlaceSays where)
     {
-        (_goesTo, _goesToRow, _isFromCard) = (where.Place as Key<BuildingKind>?, Equals(where.Place, TheRow), false);
+        (_goesTo, _goesToRow, _isFromCard) = (where.Place as Key<BuildingKind>?, Equals(where.Place, Offers.TheRow), false);
         stage.PutDown(who.Unit);
         return moving.Does(where.Does!);
     }
@@ -120,7 +109,8 @@ internal sealed class FortMoves(KitTools kit, FortPage page, FortStage stage, Un
         stage.InHand = null;
         if (tray.CardOf(who.Unit) is { } card) card.Modulate = Colors.White;
         if (isGlad) stage.Cheer(who.Unit);
-        (_who, _goesTo, _goesToRow) = (null, null, false);
+        (_goesTo, _goesToRow) = (null, false);
+        _offers.End();
     }
 
     public void Ask(PersonView who, Key<Skill> skill, Action<string> says) => moving.Says(who.Unit, skill, says);
@@ -128,69 +118,12 @@ internal sealed class FortMoves(KitTools kit, FortPage page, FortStage stage, Un
 
     private void AskOn()
     {
-        if (_toAsk.Count == 0 || moving.Game() is not { } game) return;
-        for (ulong begun = Time.GetTicksUsec(); _toAsk.TryDequeue(out Key<BuildingKind> building);)
-        {
-            if (!_known.ContainsKey(building)) _known[building] = AsSaid(game, game.PlaceFor(_who!.Unit, building));
-            if (Time.GetTicksUsec() - begun > LongestAsking) break;
-        }
-        if (_toAsk.Count == 0) CrownTheBest();
-        layer.Say(_known);
-    }
-
-    private void CrownTheBest()
-    {
-        KeyValuePair<Key<BuildingKind>, PlaceSays> best = _known.Where(one => one.Value.Welcome == Welcome.Good && one.Value.Gain > Amount.Zero).OrderByDescending(one => one.Value.Gain).FirstOrDefault();
-        if (best.Value is null) return;
-        _best = best.Key;
-        _known[best.Key] = best.Value with { Welcome = Welcome.Best };
+        if (_offers.AskOn()) layer.Say(_offers.Known);
     }
 
     private PlaceSays Found(Vector2 at)
     {
-        if (moving.Game() is not { } game || _who is not { } who) return Nowhere();
-        if (tray.Row.HasPoint(page.GetGlobalTransform() * at))
-            return game.ToNoJob(who.Unit) is not { } leaves ? Nowhere() : new(Welcome.None, [[new NoteIcon(Signs.Is + "idle"), Say(Line.Of("fort-page/hand/no-job"))]], leaves, TheRow);
-        if (!page.FreeForFort.HasPoint(at) || stage.RoomAt(at) is not { Room.Building: { } building }) return Nowhere();
-        if (layer.WorkerAt(at) is { } other && other.Unit != who.Unit)
-        {
-            if (!_onto.TryGetValue(other.Unit, out PlaceSays? onto))
-            {
-                onto = AsSaid(game, game.PlaceFor(who.Unit, building, other.Unit));
-                _onto[other.Unit] = onto;
-            }
-            return onto.Welcome == Welcome.Good && _best == building && _known[building].Gain == onto.Gain ? onto with { Welcome = Welcome.Best } : onto;
-        }
-        if (_known.TryGetValue(building, out PlaceSays? known)) return known;
-        return _known[building] = AsSaid(game, game.PlaceFor(who.Unit, building));
+        if (tray.Row.HasPoint(page.GetGlobalTransform() * at)) return _offers.OnTheRow();
+        return page.FreeForFort.HasPoint(at) && stage.RoomAt(at) is { Room.Building: { } building } ? _offers.At(building, layer.WorkerAt(at)) : _offers.Nowhere();
     }
-
-    /// <summary>Over nothing: who it is and what they do best.</summary>
-    private PlaceSays Nowhere()
-    {
-        if (_nowhere is not null && _nowhere.Place is Id<Unit> of && of == _who?.Unit) return _nowhere;
-        SkillView? best = _who!.Skills.MaxBy(skill => skill.Now);
-        Seq<NotePart> row = best is null ? [new NoteWords(_who.Name)] : [new NoteIcon(Signs.Of(best.Skill)), new NoteWords(Numbers.Rounded(best.Now)), new NoteWords(_who.Name)];
-        return _nowhere = new(Welcome.None, [row], null, _who.Unit);
-    }
-
-    private PlaceSays AsSaid(Reading game, PlaceView place)
-    {
-        NoteIcon building = new(Signs.Of(place.Building));
-        if (place.WhyNot is { } why)
-        {
-            Seq<NotePart> row = place.Skill is { } lacks ? [new NoteIcon(Signs.Of(lacks), IsStruck: true), Say(Line.Of("fort-page/hand/lacks", ("skill", game.NameOf(lacks))))] : [building, Say(why)];
-            return new(Welcome.Refused, [row], null, place.Building);
-        }
-        if (place.Does is null) return new(Welcome.None, [[building, Say(Line.Of("fort-page/hand/works-here"))]], null, place.Building);
-        List<Seq<NotePart>> rows = [[building, place.Gain == Amount.Zero ? Say(Line.Of("fort-page/hand/adds-nothing")) : new NoteGain(place.Gain)]];
-        if (place.Out is { } other)
-        {
-            PersonView goes = game.PersonView(other);
-            rows.Add([new NoteFace(goes.Look.Name), new NoteWords(goes.Name), new NoteArrow(), place.OutGoes is { } to ? new NoteIcon(Signs.Of(to)) : Say(Line.Of("fort-page/hand/no-job"))]);
-        }
-        return new(place.Gain > Amount.Zero ? Welcome.Good : Welcome.None, rows.ToSeq(), place.Does, place.Building) { Gain = place.Gain, Skill = place.Skill };
-    }
-
-    private NoteWords Say(Line line) => new(kit.Book.Say(line));
 }

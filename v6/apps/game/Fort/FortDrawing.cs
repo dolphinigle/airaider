@@ -1,4 +1,5 @@
 using Godot;
+using Misfits.Core;
 using Misfits.Game.Pictures;
 using Misfits.Views;
 
@@ -13,9 +14,10 @@ internal sealed class FortDrawing
     private static readonly Color Dark = new(.086f, .039f, .118f), Edge = new(.118f, .039f, .118f), Roofs = new(.094f, .039f, .125f), Earth = new(.07f, .035f, .05f);
     private readonly List<Func<PictureLoader, CanvasItem>> _layers = [];
 
-    public FortDrawing(FortView view, Tables tables)
+    /// <param name="isBare">Only the building itself (FortStage.IsBare).</param>
+    public FortDrawing(FortView view, Tables tables, bool isBare = false)
     {
-        (View, Layout) = (view, new(view, tables));
+        (View, Layout) = (view, new(isBare ? Bare(view) : view, tables));
         IReadOnlyList<FortRoom> rooms = Layout.Rooms;
         Lay("print", Of(Band.Yard));
         Lay("print", Layout.Items.Where(IsInTheEarth).SelectMany(CellarShadow));
@@ -27,18 +29,20 @@ internal sealed class FortDrawing
         Lay("print", rooms.Where(room => room.Picture.Front is not null).Select(room => new Stroke(room.Picture.Front!, FortLayout.PictureOf(room.Frame), false, Colors.White, room.Frame)));
         Lay("print", Layout.Items.Where(item => item.Band == Band.Front).SelectMany(item => new[] { new Stroke(item) }.Concat(Shades(item))));
         _layers.Add(_ => new Lights(Layout.Windows, .4f));
-        foreach (FlagPlace place in Layout.Flags) _layers.Add(pictures => new FlagCloth(pictures, view.Flag, place));
+        if (!isBare) foreach (FlagPlace place in Layout.Flags) _layers.Add(pictures => new FlagCloth(pictures, view.Flag, place));
         Lay("print", Of(Band.Stairs).SelectMany(stair => stair.Outline(Dark with { A = .5f }, new(24, 18), 10, 8).Append(stair)));
         Lay("print", Of(Band.Walks));
         Lay("thing", Layout.WallThings.SelectMany(thing => Shown(new(thing))));
         _layers.Add(_ => people!.OnTheWay);
-        Lay("print", Of(Band.Rails).Concat(Of(Band.Ends)).Concat(Of(Band.Lamps)));
-        _layers.Add(_ => new Lights(Layout.Lamps, .7f));
+        Lay("print", Of(Band.Rails).Concat(Of(Band.Ends)).Concat(isBare ? [] : Of(Band.Lamps)));
+        if (!isBare) _layers.Add(_ => new Lights(Layout.Lamps, .7f));
     }
 
     public FortView View { get; }
     public FortLayout Layout { get; }
     public IReadOnlyList<Func<PictureLoader, CanvasItem>> Layers => _layers;
+
+    private static FortView Bare(FortView view) => view with { Stairs = [], Rooms = view.Rooms.Select(room => room with { People = [], ComeBy = [], Decoration = null, OnTheWall = null }).ToSeq() };
 
     private void Lay(string look, IEnumerable<Stroke> strokes)
     {

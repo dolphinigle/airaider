@@ -38,6 +38,9 @@ public static class Constructing
         .OrderBy(where => Math.Abs(where.Floor)).ThenByDescending(where => where.Floor).ThenBy(where => where.Column)
         .ToSeq();
 
+    /// <summary>It stands, and its tier allows one more room of it, whatever that costs.</summary>
+    public static bool MayGetRoom(this Reading reading, Key<BuildingKind> building) => NextRoomOf(reading, building) is { } room && reading.Standing(building)!.Tier >= room.Tier;
+
     internal static void Add(Registry to)
     {
         to.Sells<Build>(WhyNotBuild, (reading, build) => reading.Def(build.Building).Build, (reading, build) => Why(reading, "fort/built", build.Building), (change, build, held) => Begin(change, build.Building, tier: 1, build.Where, held));

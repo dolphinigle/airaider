@@ -57,6 +57,8 @@ One black and white drawing serves every state, colour and length. All 18 pieces
 
 **`people`, the papers of the three kinds of people, 1 January:** one call, no refusal (`prompts/people.txt`, the look of `screens/roster-cards` and `captives-cards`): a merc's form, a thrall's work card, a captive's writ, a paper clip, a wax seal, a blue ring, a red square. A fresh look (Haiku): all seven whole and apart, plain inside, no letters. `python3 cut_people.py` puts them into `Kit/printed`.
 
+**`tree` and `built`, the woodcuts of two pages, 1 January:** one call each, 79 seconds for the tree, no refusal. `tree`: seven for the blank places of the building tree (point 2808), each fitted to a gap that was measured; the Jobs screen uses six of them at the blank ends of its rows. `built`: the company that celebrates, left and right of a new building's picture, adults all; one pair for every building. Drawn on pure white: the game multiplies them with its paper (`Kit/Pieces/Woodcut`), so they need no cutting out. `python3 cut_print.py tree|built` puts them into `Kit/printed`. A fresh look (Haiku): all nine whole, no letters, no box round them on the page.
+
 ## Next
 
 1. The designer looks later (point 4247): `python3 page.py` makes a page to try the button.

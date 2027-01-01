@@ -35,6 +35,10 @@ public sealed record SeatView(string? Job, bool IsBed, PersonView? Who, Amount? 
 /// <param name="IsAuto">It chooses by itself what it makes (4149).</param>
 public sealed record BuildingPlateView(Key<BuildingKind> Building, Spot Where, Line Name, int Tier, PlateNumber? Number, bool IsAuto, Seq<SeatView> Seats);
 
+/// <summary>How a building comes to what it puts out, in one line: the work of its people, times its Effectiveness.</summary>
+/// <param name="Skill">What its first job asks for. None: nobody works there.</param>
+public sealed record WorkSumView(Named<Skill>? Skill, Amount Work, Share Effectiveness, Amount Output);
+
 /// <summary>What a building says to somebody who is held over it.</summary>
 /// <param name="Does">Sent when they are let go here. None: it doesn't take them, or it is where they are.</param>
 /// <param name="Gain">What the building puts out more then.</param>
@@ -98,6 +102,15 @@ public static class JobsShown
         }
         return best ?? stays with { Skill = lacks, WhyNot = whyNot ?? Line.Of("fort-page/hand/all-away") };
     }
+
+    /// <summary>None: the building doesn't stand.</summary>
+    public static WorkSumView? WorkSum(this Reading reading, Key<BuildingKind> building) => reading.TurnOf(building) is not { } turn ? null
+        : new(reading.Def(building).Jobs.FirstOrDefault(job => job.IsWork)?.Skill is { } skill ? new(skill, reading.NameOf(skill)) : null, turn.Work, turn.Effectiveness.Total, turn.Output);
+
+    /// <summary>Everybody who could work there and doesn't: who has no job first, and who adds most before the others.</summary>
+    public static Seq<Id<Unit>> WhoCouldWork(this Reading reading, Key<BuildingKind> building) => reading.Roster().Where(person => reading.WhyNotHeld(person.Unit) is null)
+        .Select(person => (person, Place: reading.PlaceFor(person.Unit, building))).Where(one => one.Place.Does is not null)
+        .OrderByDescending(one => one.person.IsIdle).ThenByDescending(one => one.Place.Gain).Select(one => one.person.Unit).ToSeq();
 
     /// <summary>What takes their job away. Null: they have none.</summary>
     public static Command? ToNoJob(this Reading reading, Id<Unit> unit) => reading.SeatOf(unit) is null ? null : new TakeOffJob(unit);

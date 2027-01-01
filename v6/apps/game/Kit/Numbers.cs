@@ -21,6 +21,12 @@ public static class Numbers
     /// <summary>With its plus or minus.</summary>
     public static string Change(Amount amount) => amount > Amount.Zero ? "+" + Rounded(amount) : Rounded(amount);
 
+    /// <summary>What a bonus adds: +90%.</summary>
+    public static string Percent(Share share) => WithMinus(((decimal)share.Parts / Share.Whole * 100).ToString("+#,0;-#,0;0", CultureInfo.InvariantCulture)) + "%";
+
+    /// <summary>How often something counts: ×1.8.</summary>
+    public static string Times(Share share) => "×" + ((decimal)share.Parts / Share.Whole).ToString("0.0", CultureInfo.InvariantCulture);
+
     private static string InDigits(long whole) => WithMinus(whole.ToString("#,0", CultureInfo.InvariantCulture));
 
     // The sign as wide as the plus, not the short hyphen.

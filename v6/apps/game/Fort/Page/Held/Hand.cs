@@ -51,7 +51,7 @@ internal sealed partial class Hand : Control
 
     public override void _Ready()
     {
-        SetAnchorsPreset(LayoutPreset.FullRect);
+        SetAnchorsAndOffsetsPreset(LayoutPreset.FullRect);
         AddChild(_hangs);
         AddChild(_note);
     }

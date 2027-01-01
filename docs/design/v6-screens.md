@@ -223,29 +223,35 @@ Every row of Views has its entry here, but "A unit's card", which is a piece of 
 
 **Data view** · step 3; Prestige with its module in 6 · `screens/fort-5-data-view` · [The fort screen](concept-art.md#the-fort-screen-6)
 - **Reads:** for the chosen subject one colour and one number a room. **Sends:** nothing.
+- **As built** (`Fort/Page/Data`, `Views/RoomData`), *what the colours mean is Claude's:* **Work:** what comes of it; red nothing, amber goods or toggles fall short, grey nobody works. **Spirits:** the Morale or Terror of its people; red nobody's holds the level, amber somebody's doesn't. **Gold:** the worth of what it makes less materials, toggles and wages. **Prestige:** green it gives, amber it uses. **Injuries:** how many of its people are hurt.
 
 **Build layer** · step 3 · `screens/build-3-layer`; animations `screens/build-anim-1-new-place`, `screens/build-anim-2-move`, `screens/build-anim-3-new-building`, `screens/build-anim-4-dig` · [The Build layer and Decorate](concept-art.md#the-build-layer-and-decorate-notes-for-the-v6-implementor), [The fort's animations](concept-art.md#the-forts-animations-notes-for-the-v6-implementor)
 - **Reads:** places that can be opened, with prices; the shelf by family: each building with its cost, what is short, locked by what; for the picked one every place, good or why not; whether anybody can work there (2963); what may be demolished or closed.
 - **Sends:** `OpenPlace`, `ClosePlace`, `Build`, `AddRoom`, `Demolish`, `MoveBuilding`; `BuyMissing`. **Full:** 105 places, no people.
+- **As built** (`Fort/Page/Build`, `Views/Build`), *Claude's:* the warning that nobody can work there is a red line on the panel; the camera leaves room for the cellar that could be dug next; each deed has one of the reveal's sounds (earth, boards, cloth). `BuyMissing` comes with Trade, the animations and Decorate in 7.5.
 
 **Building tree** · step 3 · `screens/build-2-building-tree`; the two new ones behind the Inn: `screens/build-2-building-tree-layout` · [The building tree and a building finished](concept-art.md#the-building-tree-and-a-building-finished-notes-for-the-v6-implementor)
 - **Reads:** every building: built with its tier, can be built, or locked by which; for the picked one what it does, makes, needs, costs. **Sends:** nothing; opens Build with it in hand. **Full:** 55 signs, one page.
 
 **"Smithy built!"** · step 3 · `screens/build-1-it-stands` · [The building tree and a building finished](concept-art.md#the-building-tree-and-a-building-finished-notes-for-the-v6-implementor)
 - **Reads:** what it makes, who can work there. **Sends:** nothing; Look inside, Later.
+- **As built:** `Screens/BuiltBox`, `Views/Built`. *Claude's:* one pair of woodcuts of the company that celebrates serves every building.
 
 **Decorate** · step 7 · `screens/build-4-decorate` · [The Build layer and Decorate](concept-art.md#the-build-layer-and-decorate-notes-for-the-v6-implementor); [decorations.md](decorations.md)
 - **Reads:** free and taken slots of both kinds; the chest by kind, how many of each are left, which fit a wall; the stairs. **Sends:** `PutUp`, `TakeDown`, `Flip`, `MoveStair`. **Full:** 163 decorations, 34 a page.
 
 **Jobs layer** · step 3 · `screens/jobs-layer-1` · [The Jobs layer over the fort](concept-art.md#the-jobs-layer-over-the-fort-notes-for-the-v6-implementor)
 - **Reads:** a `BuildingPlate` a room: tier, its one number, red or not; its workers and free places; a sign when it is on Auto (4149). A room pressed: its people, goods, who could work there. **Sends:** `GiveJob`, `TakeOffJob`; opens the Jobs screen. **Full:** 55 plates, up to five people on each.
+- **As built** (`Fort/Page/Jobs`, `OnRooms`, `Aside`), *Claude's:* whoever is picked up in any layer, this one is there until they are let go; with a room pressed the row of cards has only those who could work there, without a job first, then who adds most.
 
 **Jobs screen** · step 3 · `screens/jobs-1-main` to `screens/jobs-7-free-place` · [The Jobs screen](concept-art.md#the-jobs-screen-notes-for-the-v6-implementor)
 - **Reads:** as the layer, for all buildings; a building pressed: its page's sheet and crew; a free place pressed: the people, who adds most first.
 - **Sends:** `GiveJob`, `TakeOffJob`; from the sheet `Paint`, `SetAuto`, `Priority`, `BuyTiles`, `Switch`, `SetStep`. **Full:** the list at the right scrolls, every building with workplaces.
+- **As built** (`Fort/Page/AllJobs`): the three places and the row share one `Hand` (`JobsMoves`; what the buildings say is `Held/Offers`, the fort's too). *Claude's:* a building pressed shows the layer's panel and offers in the row who could work there, so a free place needs no press of its own. **The building's own sheet takes the panel's place with 3.17.**
 
 **Toggles layer** · step 3 · `screens/toggles-layer-1` · [The Toggles layer over the fort](concept-art.md#the-toggles-layer-over-the-fort-notes-for-the-v6-implementor)
 - **Reads:** a plate a room with its Effectiveness; its toggles, each in one of six states with strength and price; the goods they take, shortest-lived first. **Sends:** `Switch`, `SetStep`, `BuyUpgrade`; a dropped card `GiveJob`.
+- **As built** (`Fort/Page/Toggles`, `Views/Toggles`), *Claude's:* where the goods don't fit in one column a button opens the rest beside it.
 
 ### A building from inside
 

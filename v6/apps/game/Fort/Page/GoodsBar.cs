@@ -157,17 +157,22 @@ internal sealed partial class GoodsRow : Pressable
         (_stock, _change, _isOut, _isShort, _isGood) = (good.Stock, good.Change, good.IsOut, good.IsShort, true);
         AddChild(_icon = new(kit, "icons/goods/" + good.Good));
         Tip = TipOf(good);
-        Resized += () => (_icon.Position, _icon.Size) = (new(22, 1), new(Size.Y - 2, Size.Y - 2));
+        Resized += Place;
     }
+
+    /// <summary>It was pressed, and the page shows where it is used.</summary>
+    public bool IsLit { private get; init; }
 
     public override void _Ready()
     {
-        if (!_isGood) (_icon.Position, _icon.Size) = (Vector2.Zero, new(Size.Y, Size.Y));
+        if (_isGood) Place();
+        else (_icon.Position, _icon.Size) = (Vector2.Zero, new(Size.Y, Size.Y));
     }
 
     public override void _Draw()
     {
         if (State is PressState.Under or PressState.Pressed) DrawRect(new(Vector2.Zero, Size), Colors.White with { A = .13f });
+        if (IsLit) DrawRect(new(Vector2.Zero, Size), Colours.Lit, false, 2.5f);
         if (!_isGood) DrawRect(new(0, 0, Size.X, 1), Colours.OnDark with { A = .2f });
         int size = (int)Math.Min(24, Size.Y - 9);
         Color ink = _isOut ? Colours.OutOnDark : _isShort ? Colours.ShortOnDark : Colours.OnDark;
@@ -184,6 +189,8 @@ internal sealed partial class GoodsRow : Pressable
         else if (_isShort) Marks.Short(this, new(Size.X - 14, Size.Y / 2));
         DrawFocus(new Rect2(Vector2.Zero, Size).Grow(-4));
     }
+
+    private void Place() => (_icon.Position, _icon.Size) = (new(22, 1), new(Size.Y - 2, Size.Y - 2));
 
     private void Write(string text, float at, int size, Color ink, bool isRight)
     {

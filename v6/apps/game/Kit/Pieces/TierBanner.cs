@@ -5,7 +5,7 @@ namespace Misfits.Game.Kit.Pieces;
 /// <summary>The tier of a building or a good: a numeral on a small hanging banner in the tier's colour (points 2208, 2643).</summary>
 public sealed partial class TierBanner : Control
 {
-    private static readonly string[] Numerals = ["I", "II", "III", "IV", "V", "VI"];
+    internal static readonly string[] Numerals = ["I", "II", "III", "IV", "V", "VI"];
     private readonly int _tier;
 
     public TierBanner(int tier, float wide)

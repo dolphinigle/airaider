@@ -7,16 +7,26 @@ namespace Misfits.Game.Fort;
 /// <summary>The fort with its camera: the wheel goes nearer, dragging moves it.</summary>
 public sealed partial class FortStage(KitTools kit) : Control
 {
-    private const float Step = 1.15f;
+    private const float Step = 1.15f, StillAPress = 7;
     private readonly Walks _walks = new(Random.Shared);
     private FortPicture? _picture;
     private FortCamera _camera;
     private float _farthest;
     private int _turn;
     private bool _isDragged, _isMoved;
+    private Vector2 _pressedAt;
 
     /// <summary>What the page's own things cover at its sides: left, top, right, bottom.</summary>
-    public Vector4 Covers { get; set; }
+    public Vector4 Covers
+    {
+        get;
+        set
+        {
+            if (field == value) return;
+            field = value;
+            if (!_isMoved && _picture is not null) Move(Home());
+        }
+    }
 
     /// <summary>Somebody at their place shows another pose.</summary>
     internal event Action<FortPerson, string>? Posed;
@@ -30,6 +40,24 @@ public sealed partial class FortStage(KitTools kit) : Control
 
     /// <summary>They have left their place for a moment.</summary>
     internal bool IsAway(FortPerson person) => _walks.Of(person) is not null;
+
+    /// <summary>A press that didn't move the camera, and where the pointer is.</summary>
+    public event Action<Vector2>? Pressed, Pointed;
+
+    /// <summary>Something can be pressed there.</summary>
+    internal Func<Vector2, bool>? IsPressable { private get; set; }
+
+    /// <summary>Only the building: nobody in it, and nothing that hangs or stands before its walls (points 2794, 2799).</summary>
+    public bool IsBare
+    {
+        get;
+        set
+        {
+            if (field == value) return;
+            field = value;
+            if (View is { } view) _ = Show(view);
+        }
+    }
 
     /// <summary>The camera moved: the place of everything that stands on the fort is another.</summary>
     public event Action? Moved;
@@ -48,8 +76,9 @@ public sealed partial class FortStage(KitTools kit) : Control
     public async Task<bool> Show(FortView view)
     {
         int turn = ++_turn;
+        bool isBare = IsBare;
         FortPicture? before = _picture;
-        FortDrawing drawing = before is null ? new(view, kit.Tables) : await Task.Run(() => new FortDrawing(view, kit.Tables));
+        FortDrawing drawing = before is null ? new(view, kit.Tables, IsBare) : await Task.Run(() => new FortDrawing(view, kit.Tables, isBare));
         if (before is not null && IsInstanceValid(this)) await Frame();
         if (turn != _turn || !IsInstanceValid(this)) return false;
         FortPicture next = new(kit.Pictures, kit.Tables, drawing, _walks);
@@ -97,6 +126,14 @@ public sealed partial class FortStage(KitTools kit) : Control
         Move(Whole());
     }
 
+    /// <summary>A layer with words in every room opens: the ground with the first cellar, as near as the fort's width allows. Who is near enough already stays there.</summary>
+    public void ComeNearer()
+    {
+        if (_picture is null || _camera.Scale >= Widest()) return;
+        _isMoved = true;
+        Move(AtTheGround(Widest()));
+    }
+
     /// <summary>Goes to one place, for what is shown from elsewhere.</summary>
     public void LookAt(Vector2 at, float scale)
     {
@@ -114,13 +151,23 @@ public sealed partial class FortStage(KitTools kit) : Control
     {
         switch (happened)
         {
-            case InputEventMouseButton { ButtonIndex: MouseButton.Left } button: _isDragged = button.Pressed; break;
+            case InputEventMouseButton { ButtonIndex: MouseButton.Left } button:
+                _isDragged = button.Pressed;
+                if (button.Pressed) _pressedAt = button.Position;
+                else if (button.Position.DistanceTo(_pressedAt) < StillAPress)
+                {
+                    Pressed?.Invoke(button.Position);
+                    AcceptEvent();
+                    return;
+                }
+                break;
             case InputEventMouseButton { Pressed: true, ButtonIndex: MouseButton.WheelUp or MouseButton.WheelDown } wheel:
                 Move(_camera.Zoomed(wheel.ButtonIndex == MouseButton.WheelUp ? Step : 1 / Step, wheel.Position, Size, _farthest));
                 break;
             case InputEventMouseMotion motion when _isDragged: Move(_camera with { Middle = _camera.Middle - motion.Relative / _camera.Scale }); break;
             case InputEventMouseMotion motion:
-                MouseDefaultCursorShape = PersonAt(motion.Position) is null ? CursorShape.Arrow : CursorShape.PointingHand;
+                MouseDefaultCursorShape = PersonAt(motion.Position) is null && IsPressable?.Invoke(motion.Position) != true ? CursorShape.Arrow : CursorShape.PointingHand;
+                Pointed?.Invoke(motion.Position);
                 return;
             default: return;
         }
@@ -139,10 +186,19 @@ public sealed partial class FortStage(KitTools kit) : Control
     // fort's width allows, with the first cellar at the bottom.
     private FortCamera Home()
     {
-        const float Nearer = 1.45f, Most = .3f, CellarsSeen = 1.2f;
+        const float Nearer = 1.45f;
+        return AtTheGround(Math.Min(Widest(), Whole().Scale * Nearer));
+    }
+
+    /// <summary>As near as all its columns fit beside each other, but never nearer than people look well.</summary>
+    private float Widest() => Math.Min(.3f, Room.Size.X / _picture!.Layout.Bounds.Size.X);
+
+    private FortCamera AtTheGround(float scale)
+    {
+        const float CellarsSeen = 1.2f;
         Rect2 all = _picture!.Layout.Bounds, free = Room;
-        float scale = Math.Min(Most, Math.Min(Whole().Scale * Nearer, free.Size.X / all.Size.X));
-        float bottom = Math.Min(all.End.Y, CellarsSeen * FortLayout.Storey), top = bottom - free.Size.Y / scale;
+        // Where one builds, the next cellar is dug below what is there.
+        float bottom = IsBare ? CellarsSeen * FortLayout.Storey : Math.Min(all.End.Y, CellarsSeen * FortLayout.Storey), top = bottom - free.Size.Y / scale;
         return FortCamera.Showing(new(all.Position.X, top, all.Size.X, bottom - top), free, Size);
     }
 

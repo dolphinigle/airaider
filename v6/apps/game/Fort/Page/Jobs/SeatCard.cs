@@ -12,9 +12,12 @@ internal sealed partial class SeatCard : Control
     public static readonly Vector2 Whole = new(76, 104);
     private const float Edge = 4, Strip = 30, Round = 7;
     private readonly StyleBoxFlat? _paper;
+    private readonly bool _isOnPaper;
 
-    public SeatCard(KitTools kit, SeatView seat)
+    /// <param name="isOnPaper">Otherwise it lies on the floor of a room.</param>
+    public SeatCard(KitTools kit, SeatView seat, bool isOnPaper = false)
     {
+        _isOnPaper = isOnPaper;
         (View, MouseFilter, CustomMinimumSize, Size, TextureFilter) = (seat, MouseFilterEnum.Ignore, Whole, Whole, TextureFilterEnum.LinearWithMipmaps);
         if (seat.Who is not { } who)
         {
@@ -40,13 +43,14 @@ internal sealed partial class SeatCard : Control
             return;
         }
         Rect2 box = new Rect2(Vector2.Zero, Whole).Grow(-2);
-        DrawRect(box, Colours.Shade);
+        DrawRect(box, _isOnPaper ? Colours.Card : Colours.Shade);
+        Color plus = _isOnPaper ? Colours.Faint : Colours.OnDark;
         Vector2[] corners = [box.Position, new(box.End.X, box.Position.Y), box.End, new(box.Position.X, box.End.Y)];
-        for (int side = 0; side < corners.Length; side++) DrawDashedLine(corners[side], corners[(side + 1) % corners.Length], Colours.Lit, 3.5f, 9);
+        for (int side = 0; side < corners.Length; side++) DrawDashedLine(corners[side], corners[(side + 1) % corners.Length], _isOnPaper ? Colours.Focus : Colours.Lit, 3.5f, 9);
         if (View.IsBed) return;
         Vector2 middle = Whole / 2;
-        DrawLine(middle - new Vector2(13, 0), middle + new Vector2(13, 0), Colours.OnDark, 4.5f);
-        DrawLine(middle - new Vector2(0, 13), middle + new Vector2(0, 13), Colours.OnDark, 4.5f);
+        DrawLine(middle - new Vector2(13, 0), middle + new Vector2(13, 0), plus, 4.5f);
+        DrawLine(middle - new Vector2(0, 13), middle + new Vector2(0, 13), plus, 4.5f);
     }
 
     private void Put(Control part, Rect2 where)

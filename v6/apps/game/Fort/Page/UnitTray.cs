@@ -9,7 +9,8 @@ using Misfits.Views;
 namespace Misfits.Game.Fort.Page;
 
 /// <summary>The people as cards along the bottom, in one row or two, with the filters and the sort at its left (points 2071, 2074, 2077).</summary>
-public sealed partial class UnitTray(KitTools kit, Action<PersonView> shows) : Screen<Shown<PersonView>>
+/// <param name="rows">How many rows of cards at first.</param>
+public sealed partial class UnitTray(KitTools kit, Action<PersonView> shows, int rows = 2) : Screen<Shown<PersonView>>
 {
     private const float FiltersWide = 128, Between = 4, FilterSide = 40, FilterStep = 47, SortHigh = 34, MoreWide = 30;
     private static readonly PersonFilter[] All =
@@ -18,9 +19,12 @@ public sealed partial class UnitTray(KitTools kit, Action<PersonView> shows) : S
     private readonly List<Laid> _cards = [];
     private PickedBy _by = PickedBy.Everybody;
     private Control? _menu;
-    private int _rows = 2, _first;
+    private int _rows = rows, _first;
 
     private sealed record Laid(SortBy Sort, PersonView View, UnitCard Card);
+
+    /// <summary>Only these, in this order, whatever else is picked. Null: everybody.</summary>
+    public Seq<Id<Unit>>? Only { get; set { if (field != value) { (field, _first) = (value, 0); Fill(); } } }
 
     /// <summary>It is higher or lower now, or away.</summary>
     public event Action? HeightChanged;
@@ -60,7 +64,7 @@ public sealed partial class UnitTray(KitTools kit, Action<PersonView> shows) : S
 
     private void Fill(List<Laid> before)
     {
-        AddChild(new SortPlate(kit, _by.Sort, View.All.Count, OpenOrders) { Position = new(FiltersWide, Size.Y - High) });
+        AddChild(new SortPlate(kit, _by.Sort, Only?.Count ?? View.All.Count, OpenOrders) { Position = new(FiltersWide, Size.Y - High) });
         Filters();
         if (_rows == 0) return;
 
@@ -101,7 +105,7 @@ public sealed partial class UnitTray(KitTools kit, Action<PersonView> shows) : S
             AddChild(new RoundButton(kit, Choices.SignOf(filter), Choices.NameOf(filter), FilterSide, () => Switch(filter)) { Position = new(24 + at % 2 * FilterStep, top + 42 + at / 2 * FilterStep), IsOn = _by.Filters.Contains(filter) });
     }
 
-    private Seq<PersonView> Passing() => View.All.By(_by);
+    private Seq<PersonView> Passing() => Only is not { } only ? View.All.By(_by) : only.Select(unit => View.All.FirstOrDefault(person => person.Unit == unit)).OfType<PersonView>().ToSeq();
 
     private void Switch(PersonFilter filter) => Pick(_by.Turned(filter));
 

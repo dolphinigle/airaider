@@ -127,7 +127,7 @@ public static class Upgrading
     };
 
     /// <summary>What meets a need gives one thing to each, so it has no steps.</summary>
-    private static int HighestStep(Reading reading, UpgradeKind toggle) => toggle.Group == UpgradeGroup.NeedToggle ? toggle.Tier : reading.UpgradesOf(toggle.Building)
+    public static int HighestStep(this Reading reading, UpgradeKind toggle) => toggle.Group == UpgradeGroup.NeedToggle ? toggle.Tier : reading.UpgradesOf(toggle.Building)
         .Select(upgrade => reading.Def(upgrade.Kind)).Where(kind => kind.Group == UpgradeGroup.Supplies).Select(kind => kind.Tier)
         .Append(toggle.Tier).Max();
 

@@ -1,0 +1,264 @@
+using Godot;
+using Misfits.Core;
+using Misfits.Fort;
+using Misfits.Game.Fort.Page.Held;
+using Misfits.Game.Kit;
+using Misfits.Game.People;
+using Misfits.Views;
+
+namespace Misfits.Game.Fort.Page.Build;
+
+/// <summary>
+/// The Build layer over the bare fort (concept-art.md): a sign is picked from the shelf and a green place pressed, or an empty place first and then the sign;
+/// a room is pressed and then the place it goes to. What can be done and what it costs, the view says.
+/// </summary>
+internal sealed partial class BuildLayer : Control
+{
+    private const float PanelWide = 456, QuestionHigh = 56, Edge = 12;
+
+    private readonly KitTools _kit;
+    private readonly FortStage _stage;
+    private readonly RoomPictures _rooms;
+    private readonly Action<Goes> _goes;
+    private readonly Control _marks = new() { MouseFilter = MouseFilterEnum.Ignore, ClipContents = true };
+    private readonly Shelf _shelf;
+    private Playing? _playing;
+    private BuildView? _view;
+    private Control? _side;
+    // What the player holds: a sign of the shelf, an empty place, or a room that was lifted.
+    private Key<BuildingKind>? _sign;
+    private Spot? _place, _lifted;
+    private bool _asksAgain;
+
+    public BuildLayer(KitTools kit, FortStage stage, Action<Goes> goes)
+    {
+        (_kit, _stage, _goes, _rooms, MouseFilter, Visible) = (kit, stage, goes, new(kit.Tables), MouseFilterEnum.Ignore, false);
+        AddChild(_marks);
+        AddChild(_shelf = new(kit, Pick, () => goes(Goes.BuildingTree)));
+        stage.Moved += Follow;
+        stage.Pressed += Press;
+        stage.Pointed += at => Under(at);
+        Resized += Place;
+    }
+
+    /// <summary>The first room of a building stands.</summary>
+    public event Action<Key<BuildingKind>>? Built;
+
+    /// <summary>Above it the camera shows the fort.</summary>
+    public static float ShelfHigh => Shelf.High + Edge;
+
+    /// <summary>Where the panel begins from the top.</summary>
+    public float PanelTop { private get; set; }
+
+    public void Play(Playing playing) => _playing = playing;
+
+    /// <summary>The fort is another one, or what it can pay.</summary>
+    public void Show(BuildView view)
+    {
+        _view = view;
+        if (Visible) Lay();
+    }
+
+    public void Begin()
+    {
+        Visible = true;
+        Drop();
+    }
+
+    public void End()
+    {
+        Visible = false;
+        (_sign, _place, _lifted, _asksAgain) = (null, null, null, false);
+    }
+
+    /// <summary>Escape: what is in hand goes back.</summary>
+    /// <returns>Whether there was anything.</returns>
+    public bool PutBack()
+    {
+        if (_sign is null && _place is null && _lifted is null) return false;
+        Drop();
+        return true;
+    }
+
+    /// <summary>A building of the shelf or of the tree in hand; the one in hand pressed again goes back.</summary>
+    public void Pick(Key<BuildingKind> building)
+    {
+        (_sign, _lifted, _asksAgain) = (_sign == building ? null : building, null, false);
+        if (_view is not null) _shelf.GoTo(_view.Families.First(family => family.Signs.Any(sign => sign.Building == building)).Family);
+        // The pressed place stays only if this can stand there.
+        if (_place is { } place && _sign is not null && (_view?.Sign(building).State != SignState.CanBuild || _playing?.Game()?.EmptyPlace(place).WhyNot.Any(no => no.Building == building) == true)) _place = null;
+        Lay();
+    }
+
+    /// <summary>In hand, whatever was there before.</summary>
+    public void Take(Key<BuildingKind> building)
+    {
+        if (_sign != building) Pick(building);
+    }
+
+    /// <summary>For pictures and tests: presses the place, as the player would.</summary>
+    internal void Press(Spot where) => Press(_stage.OnPage(FortLayout.FrameOf(where)).GetCenter());
+
+    internal IEnumerable<MarkOf> Marks => All().Select(mark => mark.Mark);
+
+    private void Drop()
+    {
+        (_sign, _place, _lifted, _asksAgain) = (null, null, null, false);
+        Lay();
+    }
+
+    private void Press(Vector2 at)
+    {
+        if (!Visible || _playing?.Game() is not { } game || MarkAt(at) is not { } mark) return;
+        Spot where = mark.Mark.Where;
+        switch (mark.Mark.Kind)
+        {
+            case PlaceKind.Opening: Do(new OpenPlace(where)); break;
+            case PlaceKind.Empty or PlaceKind.Picked:
+                _kit.Sound("click");
+                (_place, _sign, _asksAgain) = (_place == where ? null : where, null, false);
+                Lay();
+                break;
+            case PlaceKind.Room:
+                _kit.Sound("click");
+                (_lifted, _place, _sign, _asksAgain) = (_lifted == where ? null : where, null, null, false);
+                Lay();
+                break;
+            case PlaceKind.Free when _lifted is { } from:
+                Do(game.Lifted(from).Places.First(place => place.Where == where).Does!);
+                break;
+            case PlaceKind.Free when _sign is { } building:
+                Do(game.ToBuild(building).Places.First(place => place.Where == where).Does!);
+                break;
+            default: _kit.Sound("deny"); break;
+        }
+    }
+
+    // Once it is done the hand is empty; the page brings the new fort.
+    private void Do(Command does)
+    {
+        if (_playing?.Does(does) != true) return;
+        _kit.Sound(SoundOf(does));
+        Drop();
+        if (does is Misfits.Fort.Build { Building: var building }) Built?.Invoke(building);
+    }
+
+    private static string SoundOf(Command does) => does switch
+    {
+        OpenPlace { Where.Floor: < Spot.Ground } => "build-earth",
+        OpenPlace => "build-land",
+        MoveBuilding => "build-cloth",
+        Demolish or ClosePlace => "build-off",
+        _ => "build-tools",
+    };
+
+    private void Lay()
+    {
+        if (_view is not { } view || _playing?.Game() is not { } game) return;
+        // The fort may have changed under what is in hand.
+        if (_lifted is { } gone && game.BuildingAt(gone) is null) _lifted = null;
+        if (_place is { } taken && (!game.IsOpen(taken) || game.BuildingAt(taken) is not null)) _place = null;
+        EmptyPlaceView? place = _place is { } pressed ? game.EmptyPlace(pressed) : null;
+        LiftedRoomView? lifted = _lifted is { } from ? game.Lifted(from) : null;
+        BuildingToBuildView? sign = _sign is { } picked ? game.ToBuild(picked) : null;
+        _shelf.Show(view.Families, _sign, place);
+        foreach (PlaceMark old in All()) old.QueueFree();
+        foreach (MarkOf mark in MarksFor(game, view, sign, lifted)) _marks.AddChild(new PlaceMark(_kit, mark));
+        LaySide(game, sign, place, lifted);
+        Follow();
+        Place();
+    }
+
+    private List<MarkOf> MarksFor(Reading game, BuildView view, BuildingToBuildView? sign, LiftedRoomView? lifted)
+    {
+        string? hangs = lifted is not null ? Signs.Of(lifted.Building) : sign is not null ? Signs.Of(sign.Sign.Building) : null;
+        Seq<ChoiceOfPlace> choices = lifted?.Places ?? (_place is null ? sign?.Places : null) ?? [];
+        Dictionary<Spot, ChoiceOfPlace> says = choices.ToDictionary(choice => choice.Where);
+        List<MarkOf> marks = [];
+        foreach (Spot where in game.OpenPlaces())
+        {
+            bool isEmpty = game.BuildingAt(where) is null;
+            if (says.TryGetValue(where, out ChoiceOfPlace? choice))
+                marks.Add(choice.Does is null ? new(where, PlaceKind.Closed, choice.WhyNot) : new(where, PlaceKind.Free, isEmpty ? null : Line.Of("fort-page/build/swap"), isEmpty ? hangs : null));
+            else if (where == _place || where == _lifted) marks.Add(new(where, PlaceKind.Picked, Sign: where == _lifted ? hangs : null));
+            else marks.Add(new(where, isEmpty ? PlaceKind.Empty : PlaceKind.Room));
+        }
+        // Where the fort can grow is hidden while something is in hand.
+        if (hangs is not null || _place is not null) return marks;
+        foreach (OpeningView opening in view.Openings)
+            marks.Add(new(opening.Where, PlaceKind.Opening, opening.IsDug ? Line.Of("fort-page/build/dig") : Line.Of("fort-page/build/add"), Icon: opening.IsDug ? "buttons/dig" : "buttons/build-here",
+                Price: opening.Price.Select(price => (price.HowMuch, price.IsShort)).FirstOrDefault((Amount.Zero, false))));
+        return marks;
+    }
+
+    private void LaySide(Reading game, BuildingToBuildView? sign, EmptyPlaceView? place, LiftedRoomView? lifted)
+    {
+        _side?.QueueFree();
+        _side = null;
+        if (sign is not null)
+        {
+            Key<BuildingKind> building = sign.Sign.Building;
+            Key<BuildingKind>? first = sign.Sign.First is [var one, ..] ? one : null;
+            bool isBelow = place?.Where.Floor < 0 || place is null && sign.Places.Count > 0 && sign.Places.Where(at => at.Does is not null).All(at => at.Where.Floor < 0);
+            string picture = _rooms.Of(building, sign.Sign.Tier ?? 1, isBelow, _stage.View!.Season).Key;
+            _side = new BuildPanel(_kit, sign, first is { } needed ? game.BuildingName(needed) : null, picture, place is not null, () =>
+            {
+                if (first is { } before) Pick(before);
+                else if (place is not null) Do(game.ToBuild(building).Places.First(at => at.Where == place.Where).Does!);
+                else _goes(Goes.Inside);
+            }, () => PutBack());
+        }
+        else if (lifted is not null)
+            _side = _asksAgain ? Again(Line.Of("fort-page/build/demolish-which", ("building", lifted.Name)), lifted.Demolish!)
+                : new BuildQuestion(_kit, Signs.Of(lifted.Building), Line.Of("fort-page/build/where-to"), Line.Of("fort-page/build/put-back"), Drop, lifted.Demolish is null ? null : AskAgain);
+        else if (place is not null)
+            _side = _asksAgain ? Again(Line.Of("fort-page/build/demolish-place"), place.Close!)
+                : new BuildQuestion(_kit, "buttons/build-here", Line.Of("fort-page/build/what-here"), Line.Of("fort-page/build/not-now"), Drop, place.Close is null ? null : AskAgain);
+        if (_side is not null) AddChild(_side);
+    }
+
+    private BuildQuestion Again(Line asks, Command does) => new(_kit, asks, () => Ask(false), () => Do(does));
+
+    private void AskAgain() => Ask(true);
+
+    private void Ask(bool again)
+    {
+        _asksAgain = again;
+        Lay();
+    }
+
+    private void Place()
+    {
+        if (Size.X <= 0) return;
+        (_shelf.Position, _shelf.Size) = (new(SideMenu.Wide + 6, Size.Y - Shelf.High - Edge), new(Size.X - SideMenu.Wide - 6 - Edge, Shelf.High));
+        // What is said over a place doesn't shine through the shelf.
+        _marks.Size = new(Size.X, _shelf.Position.Y);
+        if (_side is null) return;
+        float high = _side is BuildPanel ? _shelf.Position.Y - 14 - PanelTop : QuestionHigh, wide = _side is BuildPanel ? PanelWide : Math.Max(PanelWide, _side.GetCombinedMinimumSize().X);
+        (_side.Position, _side.Size) = (new(Size.X - Edge - wide, PanelTop), new(wide, high));
+    }
+
+    private void Follow()
+    {
+        if (!Visible) return;
+        foreach (PlaceMark mark in All())
+        {
+            Rect2 place = _stage.OnPage(FortLayout.FrameOf(mark.Mark.Where));
+            mark.Visible = new Rect2(Vector2.Zero, Size).Intersects(place);
+            if (mark.Visible) mark.Lie(place);
+        }
+    }
+
+    private void Under(Vector2 at)
+    {
+        if (!Visible) return;
+        PlaceMark? under = MarkAt(at);
+        foreach (PlaceMark mark in All()) mark.IsUnder = mark == under && mark.CanBePressed;
+    }
+
+    internal bool CanPress(Vector2 at) => Visible && MarkAt(at) is { CanBePressed: true };
+
+    private PlaceMark? MarkAt(Vector2 at) => All().FirstOrDefault(mark => mark.Visible && new Rect2(mark.Position, mark.Size).HasPoint(at));
+
+    private IEnumerable<PlaceMark> All() => _marks.GetChildren().OfType<PlaceMark>().Where(mark => !mark.IsQueuedForDeletion());
+}

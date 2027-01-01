@@ -2,6 +2,8 @@ using Godot;
 using Misfits.Core;
 using Misfits.Fort;
 using Misfits.Game.Fort.Page;
+using Misfits.Game.Fort.Page.AllJobs;
+using Misfits.Game.Fort.Page.Build;
 using Misfits.Game.Gallery;
 using Misfits.Game.Kit;
 using Misfits.Units;
@@ -9,7 +11,7 @@ using Misfits.Views;
 
 namespace Misfits.Game.Fort;
 
-/// <summary>The largest company's fort for the gallery: "fort", "fort-new" on a company's first day, and "fort-near", "fort-below", "fort-all", "fort-winter"; "fort-jobs" the Jobs layer; "fort-held", "fort-refused", "fort-swap" with somebody in hand; with "-bare" the fort alone.</summary>
+/// <summary>The largest company's fort for the gallery: "fort", "fort-new" on a company's first day, and "fort-near", "fort-below", "fort-all", "fort-winter"; "fort-jobs" the Jobs layer, "fort-toggles" the switches, each with "-room" and a room pressed, "fort-toggles-looks" every look of a switch, "fort-data" and "fort-data-gold" the data view; "fort-build" the Build layer (Build below); "fort-alljobs" the Jobs screen (AllJobs below); "fort-held", "fort-refused", "fort-swap" with somebody in hand; with "-bare" the fort alone.</summary>
 internal static class FortTrial
 {
     public static Control Of(KitTools kit, string view, Action<Goes> goes)
@@ -17,6 +19,8 @@ internal static class FortTrial
         Reading game = kit.Book.Game ?? (view.Contains("new") ? SomeCompany.New() : SomeCompany.Of("full"));
         FortPageView shown = game.FortPageView(coming: null);
         if (view.Contains("winter")) shown = shown with { Fort = shown.Fort with { Season = new("winter"), HasSnow = true } };
+        if (view.Contains("looks")) shown = shown with { Toggles = Looks(shown.Toggles) };
+        if (view.StartsWith("fort-alljobs", StringComparison.Ordinal)) return AllJobs(kit, game, shown, view, goes);
         Control page;
         FortStage stage;
         if (view.EndsWith("-bare", StringComparison.Ordinal))
@@ -28,12 +32,17 @@ internal static class FortTrial
         {
             FortPage whole = new(kit, goes);
             (page, stage) = (whole, whole.Stage);
-            whole.CanMove(new(() => game, _ => false, (_, _, _) => { }));
+            whole.CanPlay(new(() => game, _ => false, (_, _, _) => { }));
             page.Ready += () =>
             {
                 whole.Show(shown);
                 whole.Jobs.MakeAll();
                 if (view.Contains("jobs")) whole.Switch(Goes.JobsLayer);
+                if (view.Contains("toggles")) whole.Switch(Goes.Toggles);
+                if (view.Contains("data")) whole.Switch(Goes.DataView);
+                if (view.Contains("gold")) whole.Data.Pick(DataOf.Gold);
+                if (view.Contains("room")) whole.Pick(view.Contains("toggles") ? shown.Toggles.Buildings[0].Building : shown.Jobs.First(plate => plate.Number?.Kind == PlateKind.Goods).Building);
+                if (view.Contains("build")) Build(whole, game, view);
                 if (view.Contains("held")) Hold(whole, game, place => place.Gain, (_, _) => null);
                 if (view.Contains("refused")) Hold(whole, game, place => place.WhyNot is null ? Amount.Zero : Amount.Of(1), (_, _) => null);
                 if (view.Contains("swap")) Hold(whole, game, place => place.Out is null ? Amount.Zero : Amount.Of(1), (plates, building) => plates.First(plate => plate.Building == building).Seats.Select(seat => seat.Who?.Unit).First(unit => unit is not null));
@@ -46,6 +55,48 @@ internal static class FortTrial
             if (view.Contains("below")) stage.LookAt(new(4000, 700), .4f);
         };
         return page;
+    }
+
+    /// <summary>The Jobs screen: "-wide" with the list over the whole page, "-picked" with a building that is told about, "-held" with somebody in hand.</summary>
+    private static JobsPage AllJobs(KitTools kit, Reading game, FortPageView shown, string view, Action<Goes> goes)
+    {
+        JobsPage page = new(kit, new(() => game, _ => false, (_, _, _) => { }), goes, () => { });
+        page.Ready += async () =>
+        {
+            page.Show(shown);
+            if (view.Contains("wide")) page.Widen();
+            if (view.Contains("picked")) page.Pick(shown.Jobs.First(plate => plate.Number?.Kind == PlateKind.Goods).Building);
+            if (!view.Contains("held")) return;
+            for (int frame = 0; frame < 3; frame++) await page.ToSignal(page.GetTree(), SceneTree.SignalName.ProcessFrame);
+            page.Hand.Hold(game.Roster().First(person => person.Place is not null && game.WhyNotHeld(person.Unit) is null), new(620, 300));
+        };
+        return page;
+    }
+
+    /// <summary>The six looks of a toggle, one after the other.</summary>
+    private static TogglesView Looks(TogglesView all)
+    {
+        int next = 0;
+        return all with
+        {
+            Buildings = all.Buildings.Select(building => building with
+            {
+                Toggles = building.Toggles.Select(toggle => toggle with { State = (ToggleState)(next++ % 6), Price = [new(Stock.Holdings.Gold, toggle.Good.Name, Amount.Of(155), IsShort: next % 4 == 0)] }).ToSeq(),
+            }).ToSeq(),
+        };
+    }
+
+    /// <summary>"fort-build" with nothing in hand, "-sign" with one that can be built, "-locked", "-place" with an empty place pressed, "-lifted" with a room in hand, "-tree" the building tree.</summary>
+    private static async void Build(FortPage page, Reading game, string view)
+    {
+        page.Switch(Goes.Build);
+        for (int frame = 0; frame < 8; frame++) await page.ToSignal(page.GetTree(), SceneTree.SignalName.ProcessFrame);
+        SignView[] signs = [.. game.BuildView().Families.SelectMany(family => family.Signs)];
+        if (view.Contains("sign")) page.Build.Pick((signs.FirstOrDefault(sign => sign.State == SignState.CanBuild) ?? signs.First(sign => sign.State == SignState.Short)).Building);
+        if (view.Contains("tree")) page.ShowTree();
+        if (view.Contains("locked")) page.Build.Pick(signs.Last(sign => sign.State == SignState.Locked).Building);
+        if (view.Contains("place")) page.Build.Press(page.Build.Marks.First(mark => mark.Kind == PlaceKind.Empty).Where);
+        if (view.Contains("lifted")) page.Build.Press(page.Build.Marks.Last(mark => mark.Kind == PlaceKind.Room).Where);
     }
 
     /// <summary>Somebody at work hangs over the seen room of which most can be said.</summary>
