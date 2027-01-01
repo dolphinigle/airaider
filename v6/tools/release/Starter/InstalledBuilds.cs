@@ -10,6 +10,9 @@ internal sealed class InstalledBuilds(string folder)
     /// <summary>What was fetched for a build that is not whole yet. It outlives a break, so nothing is fetched twice.</summary>
     public string Fetching => Path.Combine(folder, "fetching");
 
+    /// <summary>How many bytes are free on the disk the builds lie on.</summary>
+    public long Room() => new DriveInfo(Directory.CreateDirectory(folder).FullName).AvailableFreeSpace;
+
     /// <summary>Only whole ones: a build with a file missing or cut short is as good as not there.</summary>
     public IReadOnlyList<Build> All => !Directory.Exists(Builds) ? [] :
         [.. new DirectoryInfo(Builds).EnumerateFiles("*.json")

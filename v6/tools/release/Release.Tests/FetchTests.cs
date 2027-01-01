@@ -55,7 +55,8 @@ public sealed class FetchTests(TwoPcs pcs) : IClassFixture<TwoPcs>, IDisposable
         pcs.PutUp("0.6.0", ("pack", Pack));
         byte[] half = [.. Pack.AsSpan(0, Piece), .. TwoPcs.Bytes(700, 9)]; // the first piece came whole, the second did not
         TwoPcs.Write(Path.Combine(pcs.Here.Fetching, "pack"), half);
-        Assert.Equal(Piece + 500, await pcs.FetchNewest());
+        // The first piece is asked for no more, but it counts: the number reaches the whole size.
+        Assert.Equal(Pack.Length, await pcs.FetchNewest());
         Assert.Equal(Pack, pcs.Installed("0.6.0", "pack"));
         Assert.False(Directory.Exists(pcs.Here.Fetching));
     }
@@ -66,8 +67,23 @@ public sealed class FetchTests(TwoPcs pcs) : IClassFixture<TwoPcs>, IDisposable
         pcs.PutUp("0.6.0", ("game", Game));
         var newest = (await pcs.Home.Newest())!;
         File.WriteAllBytes(pcs.Store.FileOf("0.6.0", "game"), TwoPcs.Bytes(1000, 8));
-        await Assert.ThrowsAsync<InvalidDataException>(() => new Fetch(pcs.Home, pcs.Here, (_, _) => { }).Run(newest));
+        await Assert.ThrowsAsync<InvalidDataException>(() => new Fetch(pcs.Home, pcs.Here, () => long.MaxValue, (_, _) => { }).Run(newest));
         Assert.Empty(pcs.Here.All);
+    }
+
+    [Fact]
+    public async Task WithTooLittleRoomNothingIsFetchedAndTheBuildHereStays()
+    {
+        pcs.PutUp("0.6.0", ("game", Game));
+        await pcs.FetchNewest();
+        pcs.PutUp("0.6.1", ("game", Game), ("pack", Pack));
+        var newest = (await pcs.Home.Newest())!;
+        Task Run(long room) => new Fetch(pcs.Home, pcs.Here, () => room, (_, _) => { }).Run(newest);
+        await Assert.ThrowsAsync<NoRoomException>(() => Run(Fetch.Spare + Pack.Length - 1));
+        Assert.False(Directory.Exists(pcs.Here.Fetching));
+        Assert.Equal("0.6.0", pcs.Here.All.Single().Version);
+        await Run(Fetch.Spare + Pack.Length);
+        Assert.Equal("0.6.1", pcs.Here.All[0].Version);
     }
 
     [Fact]

@@ -9,19 +9,21 @@
 - **Saves, error reports and logs** come to this PC by themselves while you play.
 - **The Linux PC off, or not in the network:** the starter says so and starts the newest build it has.
 - **Known: the game can close by itself now and then,** without a message. Seen in about 5 of 135 automatic trials of a minute or two, on this Linux PC without a screen and under heavy load, never in 80 mere starts; on Windows nobody has tried yet. The fault happens inside .NET, which the game runs on, and every build so far has it. It is being looked into. Start the game again: it goes on from its last save, which while playing is at most about a minute old.
+- **Too little room on the disk:** the starter says how much is missing and starts the build that is there. A fetch can be broken off at any time; the next start goes on from there.
 - **Something is broken for good:** delete the folder `%LOCALAPPDATA%\FortMisfits` and start again; it fetches everything anew. Saves lie elsewhere (`%APPDATA%\FortMisfits`) and stay.
 
 ---
 
 ## For the builders
 
-**`v6/tools/release/release.sh` makes a build and puts it up:** the checks, Windows and Linux, a start of the Linux one, up, then the number is raised by one for the next. It wants everything in `v6/` committed, and stops at the first fault, with nothing put up. A build that has a fault after all: delete its folder in `airaider-data/releases/builds`, and the one before is the newest again.
+**`v6/tools/release/release.sh` makes a build and puts it up:** the checks, Windows and Linux, a start of the Linux one, up, then the number is raised by one for the next. It wants everything in `v6/` committed, and stops at the first fault, with nothing put up. `--ready` makes and tries a build without putting it up, and `--up` puts that one up later; `--starter` puts up the starter alone. Five new companies are founded from the packs each time, and a missing picture or sound stops it; so does a disk that would have less than 20 GB free. A build that has a fault after all: delete its folder in `airaider-data/releases/builds`, and the one before is the newest again.
 
 | What | Where |
 |---|---|
 | The number | `<Version>` in `v6/Directory.Build.props`, the only place. In the game: `BuildNumber.Short` for the player, `BuildNumber.Full` with the commit for saves and error reports |
 | The builds, the newest two | `/mnt/work/airaider/airaider-data/releases/builds/<number>/windows` and `linux` (the Linux one starts from there: `FortMisfits`) |
 | What came back from the other PC | `airaider-data/releases/from/<its name>/saves`, `reports`, `logs` |
+| Whether its starter is the new one, and its free room | `airaider-data/releases/from/<its name>/starter.txt`, written anew at each start |
 | Who gives them out | the service `airaider-v6-home`, port 8610, the home network only (`systemctl --user status airaider-v6-home`) |
 | The code | `v6/tools/release`: `Builds` (a build as a list of files and pieces), `Home` (this PC), `Starter` (the other one), `Release.Tests` |
 

@@ -46,7 +46,7 @@ public sealed class TwoPcs : IAsyncLifetime
     internal async Task<long> FetchNewest()
     {
         toldLast = 0;
-        await new Fetch(Home, Here, (done, _) => toldLast = done).Run((await Home.Newest())!);
+        await new Fetch(Home, Here, () => long.MaxValue, (done, _) => toldLast = done).Run((await Home.Newest())!);
         return toldLast;
     }
 
