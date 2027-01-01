@@ -10,6 +10,18 @@ Folder 5 helps folder 1 build v6. Its session is called "V6 coordinator": find i
 - **Never edit v6 while a check or a release of this folder runs:** it compiles the files as they lie there.
 - **Everything for the designer goes through folder 4.**
 
+## Job 0, before all others: a right-click on a person opens their page (point 4369; asked by folder 1, 1 January 23:20)
+
+- **The page** is the accepted one (point 3698, `merc/unit-page-1-merc.jpg`; 4128: at 94% of the screen over what one was doing; closing it leaves everything as it was). It is step 3.18's "a unit's page": `v6/apps/game/People/` (new), the view in `packages/simulation/Views/PersonPage.cs` (new).
+- **Folder 1 makes the one rule that hears the right-click** and calls `OpenGame.OpenPerson(Id<Unit>)`; until the page is there it opens the Roster's large sheet. **My part is the real page in that place.**
+- **With it, point 4358:** whoever is held shows their card at the right (the large sheet; it takes no presses, covers no room that could take them). Folder 1 has it on its list; ask before building it.
+- **Measures of the picture, for a page of 1920 x 1080** (seen once, don't look again): splash 0 to 804, whole, 3:4; the carved strip 800 to 856 (`merc/strips/KIND-RARITY.webp`); paper from 854; the faces along the bottom from y 983.
+  Left: shield (46, 626, 86 x 107), level in a ring (190, 680, r 44), name from x 258, y 600, 62 high, epithet in quotes y 694, stars y 744, traits as tags in rows from y 780, "195 cm, massive" and the date y 947; the small figure (677 to 809, 643 to 928) with its bubble above it.
+  Middle (880 to 1381): five attributes, y 29 to 132, the main one framed; divider y 166; a framed row a skill, 98 high, 109 apart from y 203 (smaller when there are more than four): sign, name, stars, ruler, level, grey cap, bonus in green; divider y 650; the attack y 700 to 815: sign, name, "81 every 3s, 28 a second", its words.
+  Right (1410 to 1895): three round buttons y 57; ruler of XP y 143, of Morale y 204 with "49 to 51/52"; what makes the Morale, two columns, y 270 to 562; the relic's place y 643 to 720; HP and wage as chips y 746 to 798, the workplace's sign (1670, 735, 110 high).
+  Foot: the bio, grey, y 855 to 947, at most 930 wide; the archetype at the bottom right.
+- **The buttons** come from the offers: `Retire` or `Dismiss` in one place, `LetGo`, `Stay`; each says why not (`Refusal`).
+
 ## Job 1: the drawn pieces (points 4337, 4340)
 
 Folder 4 drew all of [PIECES.md](PIECES.md) (E-0790). They are in the Kit and on the fort's pages on the **branch `code/pieces`** (worktree `/mnt/work/airaider/airaider-data/folder-5-pieces`, only v6/apps/game), **never compiled or looked at.** New: `Kit/Framed.cs` (plate, card, stitched edge, discs). Merge folder 1's push first (ListRow and TeacherRow have the StyleBoxFlat now; SmallDisc and DoneSeal should use the disc and the tick), compile, pictures by `tools/kit.sh`, a look by Haiku, the lag test, push, remove worktree and branch.
