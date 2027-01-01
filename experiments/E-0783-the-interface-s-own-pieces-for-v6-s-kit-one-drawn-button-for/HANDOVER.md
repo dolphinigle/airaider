@@ -5,7 +5,7 @@ Folder 5 helps folder 1 build v6. Its session is called "V6 coordinator": find i
 ## First, after the restart
 
 1. Is the graphics card back (`nvidia-smi`)? Then `v6/tools/lag.sh`, with nothing else running: the lag tests of 3.15, 3.16, 3.17 and the Roster were never measured.
-2. `git pull`. Folder 1 was changing `check.sh` and `tools/env.sh` so that builds and checks run at the lowest priority and wait for each other (the designer's PC lagged, load 90). Until that is on main: no check beside anything else, and builds with `nice -n 19`.
+2. `git pull`. The new `check.sh` and `tools/env.sh` are on main: builds and checks run at the lowest priority and wait for each other (the designer's PC had lagged, load 90). Folder 1 has not run the new check as a whole: look closely at the first run. No check beside anything else.
 3. Compile with `/mnt/work/airaider/airaider-data/folder-5-v6-tools/build.sh` (takes out needless usings, prints only what is wrong; no output = clean).
 4. Pictures of our own app are looked at by a Haiku agent, never by Claude itself. The old one is gone: start a new one.
 
@@ -43,6 +43,7 @@ After each: its row in v6-work.md, v6-go.md, docs/now/5.md, "As built" in v6-scr
 ## Job 3: the game closes by itself now and then
 
 - **Seen:** about 5 of 135 automatic trials under heavy load, never in 80 plain starts. A crash inside .NET (libcoreclr, on a worker thread, while the background collector runs); no unsafe code of ours. Alike: dotnet/runtime issue 139872, the same version 10.0.16. The cause is not proven.
+- **Seen by folder 1 too (1 January, load about 90):** "Handle is not initialized" in `GCHandleBridge.FreeGCHandle`, once in the app's trial, which itself ended well; the same trial alone was clean. Folder 5's check had the same message once. Whether it belongs to the crash is not known.
 - **The comparison was ended for the restart:** as usual 8 runs, 1 crashed (exit 134); without the background collector 8 runs, none crashed, 1 ended with a fault of the trial itself ("the gate has no job for them"). Too few to say anything. Nothing was changed in the game for it.
 - **To go on:** `folder-5-v6-tools/crash/ab2.sh` (its `S=` names a folder in /tmp: give it a new one) with the copy of the built game in `airaider-data/v6-hunt`. If it helps, measure the pauses first; only then `<ConcurrentGarbageCollection>false</ConcurrentGarbageCollection>` in the app's csproj, and tell folder 1.
 - **When this is over, delete `airaider-data/v6-hunt`** (2.5 GB, made by folder 5).
