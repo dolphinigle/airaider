@@ -8,7 +8,30 @@ def front(l,s,v):   # the old front, mended
     f=Image.open(A+v['seasons'][s]['front']).convert('RGBA')
     if l=='hills' and s in('spring','summer'):   # the road that stood up over the grass (point 4426)
         a=np.asarray(f).copy(); y=np.arange(1100,1200)[:,None]; x=np.arange(1915,2065)[None]; k=np.clip((y-(1176+3*np.sin(x/7.)+2*np.sin(x/3.1)))/3.,0,1); a[1100:1200,1915:2065,3]=(a[1100:1200,1915:2065,3]*k).astype('uint8'); f=Image.fromarray(a)
+    if l=='desert' and s!='summer': f=clear(f,Image.open(A+v['seasons']['summer']['front']).convert('RGBA'))
+    if s in LOW.get(l,{}): f=lower(f,LOW[l][s])
     return f
+# the near ground behind the Gate: how high it stands there, in storeys; it is laid down to .42 (the designer: a fifth to a half of the opening, point 4443)
+ALL=lambda m:{s:m for s in('spring','summer','autumn','winter')}
+LOW={'plains':ALL(.80),'riverlands':ALL(.89),'forest':ALL(.68),'mountains':ALL(.58),'tundra':{'winter':.71}}
+def clear(f,g):   # the Desert's palms stood before the whole Gate but in summer: the summer's sand there, in this season's colours; the grove begins right of the Gate
+    a,b=np.asarray(f).astype(np.float32),np.asarray(g).astype(np.float32); n=int(py(-10)); r=slice(int(py(-230)),int(py(-20))),slice(int(px(1700)),int(px(3100))); m=lambda q:q[r][q[r][...,3]>200][:,:3]; A_,B_=m(a),m(b); b[...,:3]=(b[...,:3]-B_.mean(0))*np.clip(A_.std(0)/B_.std(0),.6,1.5)+A_.mean(0)
+    X=(np.arange(f.width)/K-1161)*U+4000; h=np.clip((py(0)-np.arange(n))/K*U/784,0,3)[:,None]; e=5250+330*h**1.3+70*np.sin(h*9)+40*np.sin(h*23); w=(np.clip((X[None]-2900)/350,0,1)*np.clip((e-X[None])/60,0,1))[...,None]; w=w*w*(3-2*w); low=np.clip((h-.03)/.1,0,1)[...,None]; w=w*low
+    p,q=a[:n].copy(),b[:n].copy(); p[...,:3]*=p[...,3:]/255; q[...,:3]*=q[...,3:]/255; o=p*(1-w)+q*w; o[...,:3]/=np.maximum(o[...,3:]/255,1/255); a[:n]=o; return Image.fromarray(np.clip(a,0,255).round().astype('uint8'),'RGBA')
+def lower(f,m,over=.07):   # what lies above the floor's line is pressed down, all of it up to the fort's sides; what stands higher than the ground ends low above it
+    a=np.asarray(f).astype(np.float32); h0=py(0); n=int(h0); P=a.copy(); P[...,:3]*=a[...,3:]/255; X=(np.arange(f.width)/K-1161)*U+4000; w=np.clip(np.minimum(X+500,8500-X)/1300,0,1); w=w*w*(3-2*w); q_=np.clip(abs(X-4000)/2600,0,1); to=.36+.11*q_**1.5+.014*np.sin(X/210)+.009*np.sin(X/83)   # a shallow bowl, lowest at the Gate
+    H_=np.linspace(0,1,2000)*(h0/K*U/784); rows=np.arange(n); hd=(h0-rows)/K*U/784
+    key=np.round(w,2)*1000+np.round(to/.004)
+    for z in np.unique(key):
+        c=np.where(key==z)[0]; w_,t_=w[c].mean(),to[c].mean(); k=t_/m
+        if w_<.005: continue
+        F=np.where(H_<=m,k*H_,t_+over*(1-np.exp(-(H_-m)*k/over))); G_=(1-w_)*H_+w_*F; src=np.interp(hd,G_,H_,right=99); y=h0-src*784/U*K; ok=y>=0; y=np.clip(y,0,n-1); i=np.floor(y).astype(int); t=(y-i)[:,None,None]; q=P[:,c]; r=q[i]*(1-t)+q[np.minimum(i+1,f.height-1)]*t
+        # where much is pressed into one row, the mean of it
+        st=np.maximum(1,np.abs(np.gradient(y))); 
+        if st.max()>1.5:
+            acc=np.concatenate([np.zeros((1,len(c),4)),np.cumsum(q[:n+2].astype(np.float64),0)]); lo=np.clip(np.floor(y-st/2),0,n).astype(int); hi=np.maximum(lo+1,np.clip(np.ceil(y+st/2),0,n+1).astype(int)); m_=(acc[hi]-acc[lo])/(hi-lo)[:,None,None]; r=np.where((st>1.5)[:,None,None],m_,r)
+        r[~ok]=0; a[:n,c]=r
+    b=a[:n]; b[...,:3]=b[...,:3]/np.maximum(b[...,3:]/255,1/255); a[:n]=b; return Image.fromarray(np.clip(a,0,255).round().astype('uint8'),'RGBA')
 def deep(l,s,v): d=v['deep']; return Image.open(A+(d[s] if isinstance(d,dict) else d)).convert('RGBA')
 def main(l,s):
     v=table()['lands'][l]; F=v['seasons'][s]; D=f'{DATA}{l}-{s}/'; [os.makedirs(D+d,exist_ok=True) for d in('ask','prompts','raw/pics','raw/logs','out')]; J=[]; todo=[]
@@ -21,7 +44,7 @@ def main(l,s):
     def box(x,y): return [round(t) for t in(px(x),py(y),px(x+1536),py(y+768))]
     for i,x in enumerate(XS):
         save(f'm-{i}',B.crop(box(x,-560)),'m',words.meadow(l,s),x=x,y=-560)
-        for j,y in enumerate(ROWS): save(f'f-{i}-{j}',B.crop(box(x,y)),'f',words.front(l,s),x=x,y=y)
+        for j,y in enumerate(ROWS): save(f'f-{i}-{j}',B.crop(box(x,y)),'f',words.front(l,s)+(words.GROVE if l=='desert' and s!='summer' and x<6000<x+1900 else ''),x=x,y=y)
     def grid(im,kind,text,cw,cols=None,extra=None,**w):
         iw,ih=im.size; ch=cw//2; lap=.16; n=lambda a,c:1 if a<=c else int(np.ceil((a-c)/(c*(1-lap)))+1); nx,ny=cols or n(iw,cw),n(ih,ch); q=im
         if iw<cw or ih<ch: q=Image.new('RGBA',(max(iw,cw),max(ih,ch))); q.paste(im,(0,0)); 

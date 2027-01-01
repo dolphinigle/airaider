@@ -48,3 +48,4 @@ def big(l,s): return f'''The attached picture is a piece of our own painting on 
 
 It lies far behind brightly painted rooms, so it must be calm: clear simple shapes with clean edges, soft contrast. Seen from so far, no single leaf or blade of grass can be told apart: crowns are masses of small soft clumps.{PALMS if l=="waterside" else ""} Add nothing else.'''
 NOPATH=''' One change: the narrow winding path in this piece is gone. In its place grow the same bushes, trees and undergrowth as beside it, in the same colours, so that the wood is closed all along. No path, no road, no bare strip of earth or snow anywhere.'''
+GROVE=''' One change: where palms or bushes are cut off at the left end of the grove, finish them naturally, with whole crowns that hang over on both sides; left of them only open sand and air.'''
