@@ -19,7 +19,7 @@ internal sealed partial class PickerBar : HBoxContainer
     private readonly Action<bool>? _asCards;
     private readonly Func<Seq<PersonView>> _all;
     private readonly List<(PersonFilter Filter, Toggle Button)> _filters = [];
-    private readonly Words _count = new("", TextSize.Plain, Weight.Heavy) { Align = HorizontalAlignment.Right, SizeFlagsHorizontal = SizeFlags.ExpandFill, GivesWay = true };
+    private readonly Words _count = new("", TextSize.Plain, Weight.Heavy) { Align = HorizontalAlignment.Right, SizeFlagsHorizontal = SizeFlags.ExpandFill, GivesWay = true, Least = 15 };
     private readonly Toggle _cards, _rows, _only, _sort;
     private PickedBy _by = PickedBy.Everybody;
 

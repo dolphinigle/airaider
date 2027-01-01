@@ -65,7 +65,7 @@ internal sealed partial class RelicRow : Pressable
             return;
         }
         const float Side = 28;
-        float each = Math.Min(112, (Size.X - x - 10) / Math.Max(1, of.Effects.Count));
+        float each = Math.Min(112, (Size.X - x - (of.Holder is null ? 10 : 62)) / Math.Max(1, of.Effects.Count));
         foreach ((int at, EffectView effect) in of.Effects.Index())
         {
             _signs[at].Key = "icons/" + RelicSigns.Of(effect.What);

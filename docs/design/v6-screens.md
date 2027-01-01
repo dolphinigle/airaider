@@ -383,6 +383,7 @@ Every row of Views has its entry here, but "A unit's card", which is a piece of 
 - **Reads:** `EndOfWeek`: at most four big lines, worst first, each with faces or goods and its mending; small lines; the quest going out; next week's event.
 - **Sends:** `BuyMissing`, `Deliver`, `Tick`, `BuyTiles`, `EndWeek`; opens Jobs, quest board. **Moves:** a mended line goes away.
 - **Over the manpower limit** the first line says how many too many, its button opens the Jobs screen, and the board is grey (1121, 1763).
+- **As built** (`v6/apps/game/WeekEnd/`, its facts `Views/EndOfWeek`): what goes short is what work and needs want more than they use in the forecast; the Morale lost is counted as when they eat. *Claude's:* "Buy" buys all that the Market sells of it, and where it sells none the button leads to the goods; over the manpower limit is the first line; raiders who strike as the week ends stand in the place of next week's event; small lines also for a goodbye, thralls who slip and captives without a cell; at most six. *Not in it:* Prestige that dims, gold that will not cover the wages, a side quest's asker by name.
 
 **Report** · step 6 · `screens/week-1-merc-company`, `screens/week-2-thrall-company` · [The end-of-week screen](concept-art.md#the-end-of-week-screen-2)
 - **Reads:** gold and its sources, Prestige, Morale, Terror with ten weeks each; Control, Defiance; new levels, skills, held back and why; the buildings' net; quest, side quests, lessons, captives, goods running out; at most four comments.
@@ -419,6 +420,7 @@ Every row of Views has its entry here, but "A unit's card", which is a piece of 
 
 **Roster** · step 3 · `roster-guide/01-painted` to `roster-guide/10-away-and-busy` · [The Roster](concept-art.md#the-roster-notes-for-the-v6-implementor); converting: `converting-guide/`, [Converting a captive](concept-art.md#converting-a-captive-notes-for-the-v6-implementor)
 - **Reads:** a `UnitRow` for everybody: number sorted by, workplace, **traits before attributes and skills (4117)**, skills with cap, weeks to recover, on vacation, Morale or Terror, relic, hurt, stamp with reason and weeks; the highlighted one's own values and bonuses. **Sends:** nothing. **Full:** 50 rows, ten in sight.
+- **As built** (`v6/apps/game/People/RosterPage.cs`; a person's own page `OwnPaper`, `PersonPopup`, its facts `Views/PersonPage`): cards or rows, opened as it was left; the page of anybody lies over whatever is open and everything is as it was when it closes (`OpenGame.OpenPerson`). Not in it yet: changing the epithet, the small figure with its bubble, Love Interest, a captive's conversion.
 
 **A unit's page** · step 3; thrall and captive 4 · `merc/unit-page-1-merc`, `merc/unit-page-3-thrall`, `merc/unit-page-5-captive` · [A unit's own page](concept-art.md#a-units-own-page-notes-for-the-v6-implementor-ft-124); converting: `converting-guide/`, [Converting a captive](concept-art.md#converting-a-captive-notes-for-the-v6-implementor)
 - **Reads:** all of one person, with the date they joined, were converted, enthralled or became a captive (4127); what makes their Morale; what the next level needs; while recovering, the weeks left and what is lost (`RecoveryOf`); for a captive price, Obedience, who asks for them; each button or why not; whether they can retire, and in how many weeks. **Somebody retired or gone opens on the same page,** without what only somebody here has and without buttons (4233).
@@ -444,6 +446,7 @@ Every row of Views has its entry here, but "A unit's card", which is a piece of 
 
 **Morale; Terror** · step 3; 4 · `screens/mood-1-morale`, `screens/mood-3-morale-tier-vi`; `screens/mood-2-terror`, `screens/mood-4-terror-tier-vi` · [Morale and Terror](concept-art.md#morale-and-terror-2-notes-for-the-v6-implementor-ft-131)
 - **Reads:** average now and next week, levels it carries, what else adds; every good of every need in its state, who gets it; who is held back; everybody. **Sends:** `Tick`, `SetMode`, `Newcomers`. **Full:** 50 people, seven needs in six tiers.
+- **As built** (`v6/apps/game/People/Spirits/`, its facts `Views/CompanySpirits`): one page for both. A good that is there opens who gets it in the place of the people; one that isn't leads to its building. V is seen from the first building at IV, VI from the first at V, and then a need has two lines. *Claude's:* what isn't a need is added up in two numbers, good and bad. *Not in it yet:* the tug of war between the two numbers, the woodcut behind the top row, a good's stock where who gets it is shown.
 
 ### Things and finds
 
@@ -458,9 +461,11 @@ Every row of Views has its entry here, but "A unit's card", which is a piece of 
 
 **Relics** · step 3; orbs with Items · `relics/relic-page-1-relic-picked`, `relics/relic-page-2-person-picked` · [The relic page](concept-art.md#the-relic-page-notes-for-the-v6-implementor)
 - **Reads:** all relics; the picked one; for everybody the net change of the swap; for a picked person every relic's gain. **Sends:** `GiveRelic`, `TakeOffRelic`, `SellRelic`, `UseItem` (orbs). **Full:** both lists recycled; 50 changes are worked out per press.
+- **As built** (`v6/apps/game/People/Relics/`, its facts `Views/RelicsPage`): left every relic with what it does and who has it, in the middle the one in hand, right everybody with what the swap changes, who gains most first. Reroll and Exalt open the Inventory with the orb and the relic in hand. *Not in it:* the chips of the kinds with their numbers, and a person picked first with every relic's gain.
 
 **Inventory, using an item** · step 3 · `inventory-guide/01-page` to `inventory-guide/09-selling` · [The Inventory, and using an item](concept-art.md#the-inventory-and-using-an-item-notes-for-the-v6-implementor)
 - **Reads:** a row a kind with its number; for the item in hand everybody, what it would do or why not, all that chance could pick. **Sends:** `UseItem`, `SellItem`. **Moves:** the item flies in, a light runs over the chances and stops. **Full:** 16 kinds by half stars, 50 people.
+- **As built** (`v6/apps/game/People/Items/`, its facts `Views/InventoryPage`; what came of it is told from `BeforeUse`, as the game's state is always the newest): a shelf for each family, the item in hand with what it may do, everybody it could be for or why not. *Claude's:* users stand by level, tiles narrower than 74 show no stars, the pointer tells them. *Not in it yet:* the item that flies in, confetti, the level's bar that fills, the new attack swung, the relic that spins.
 
 **Any other prize** · step 5 · `loot/any-other-prize` · [Loot on cards everywhere](concept-art.md#loot-on-cards-everywhere-notes-for-the-v6-implementor-ft-119)
 - **Reads:** one `LootCard`, where it comes from. **Sends:** nothing: it is theirs already; "Take" closes.

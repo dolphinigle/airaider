@@ -157,7 +157,7 @@ public static class TeachingShown
         return levels <= Amount.Zero ? Share.None : levels >= all ? Share.All : (levels / all).AsShare();
     }
 
-    private static Line WhyWaits(Lesson lesson, Waits waits) => waits switch
+    internal static Line WhyWaits(Lesson lesson, Waits waits) => waits switch
     {
         Waits.PupilAway => Line.Of("training/waits/away", ("who", new Somebody(lesson.Pupil))),
         Waits.TeacherAway => Line.Of("training/waits/away", ("who", new Somebody(lesson.Teacher))),
