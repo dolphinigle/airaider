@@ -90,7 +90,7 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 | 3.17 | *Done, folder 5; but for the lag test, as 3.15. The sheets of later steps come with their rows; until then those buildings show what they are for, their sum and toggles.* **Screens C:** the buildings' pages with their right descriptions and workplace icons (C10, C22), the buttons to the building before and the next (4149), goods list and page, a good's popup | 3.15 | the same |
 | 3.18 | **Screens D:** Roster in cards and rows, a unit's page with its dates, Dismiss and later Retire, Morale, Terror, relics, Inventory, Character without drawing. *Done 2 January but for Character and what v6-screens.md "As built" names as missing* | 3.15 | the same |
 | 3.19 | **Screens E:** End the week? (with Week's `EndOfWeek`), a plain report. *Done 2 January* | 3.15 | weeks can be played by hand |
-| 3.20 | **Popups I** ([popups.md](popups.md)): the one component from a good's; a person, attribute, skill, trait, injury, mood; building, toggle, need; relic, item. Their few words are written with them | after 3.17, 3.18 | beside `popup-guide/`; every place of the table "Popup or page" that exists by then opens the right one; a thing pressed inside goes there and Back |
+| 3.20 | *Done.* **Popups I** ([popups.md](popups.md)): the one component from a good's; a person, attribute, skill, trait, injury, mood; building, toggle, need; relic, item. Their few words are written with them | after 3.17, 3.18 | beside `popup-guide/`; every place of the table "Popup or page" that exists by then opens the right one; a thing pressed inside goes there and Back |
 | S1 | **The AI server begins:** contracts, door, credit, one text (v6-ai.md part 7, A and B1) | all of step 3 | its proofs there |
 
 ## 4. Step 4: life in it
@@ -124,7 +124,7 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 | 5.9 | *Done.* **Playback:** leaving, rooms, fight with the gold bars and the blue shield (4151), homecoming, skipping, sound, music and its name, voices; what enemies cry and how they fall, the grunts at curios (4101, 4120) | after 5.6 | watched, skipped, or closed in the middle and played again: the same end |
 | 5.10 | *In work, folder 3.* **Screens:** quest board with the icons of enemy types and a quest's level (4135, 4149), squad with "buy and pack", battle items, mid-quest, with Skip battle and Skip quest and a check's XP; War Room, Arsenal | 5.9 | beside their pictures |
 | 5.11 | **Screens:** Fortune, the reveal with its sounds by star (C26), chests, any other prize, who stays; Recruit building, Captive Market | after 5.4 | the same |
-| 5.12 | **Popups II:** an ability, a mod of an attack, a kind of damage, an enemy, an enemy type, a mod of an enemy, a battle item; the enemy's in place of a card | after 5.10 | as 3.20 |
+| 5.12 | *In work, folder 3.* **Popups II:** an ability, a mod of an attack, a kind of damage, an enemy, an enemy type, a mod of an enemy, a battle item; the enemy's in place of a card | after 5.10 | as 3.20 |
 | S3 | The AI's quest lines, recruits and attacks join the game | | the game with the server pulled out in the middle of a week |
 
 ## 6. Step 6: the world
@@ -184,7 +184,6 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 | 4368 | the order in which a room's places fill | folder 4 (`rooms.json`) |
 | 4369 | a right-click on anybody, everywhere, opens their page over what one was doing | with 3.18 |
 | 4371, 4372 | some buildings open at a Prestige tier | the table from folder 4 |
-| 4373 | the building tree: a drawn banner in place of the pole | the picture from folder 4 |
 | 4376 | a switch says what it is when one hovers it; no padlock on a locked one | |
 | 4377 | the idle sign on a small card, where the workplace's is | |
 | 4378 | the tabs flat, as E-0675 mock/play/farm.html | built, comes with folder 1's push |
@@ -196,8 +195,6 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 | 4388 | the flag's pole and cloth drawn | the pictures from folder 4 |
 | 4390 | the quest screens as their concept pictures; a press on a quest opens its squad | folder 3, with 5.10 |
 | 4391, 4442 | one way back everywhere: on every full screen the same Back arrow at the top left (4442), on a popup or dialog the round cross at its own top right; a test that every page has it | |
-| 4446 | the building tree's details: "Who works here" (job, skill, places; the workers' faces, or the three best for it) and "What it gives" (goods by tier, or Morale, Prestige, its use) | |
-| 4447 | the building tree is the menu of all buildings: one that stands opens from there too (button, or double click on its sign), each of several Dormitories by itself | |
 
 ## 7a. Noted for later tasks
 

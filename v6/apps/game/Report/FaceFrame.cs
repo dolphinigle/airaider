@@ -20,6 +20,7 @@ internal sealed partial class FaceFrame : Control
     {
         (Size, MouseFilter) = (new(side, side), MouseFilterEnum.Pass);
         this.Tells(kit, new Tip(Line.Of("report/who", ("who", new Somebody(who.Unit)))));
+        this.Meets(kit, who.Unit, onLeft: true);
         AddChild(new RarityFace(kit, who.Look.Name, who.Star, Size) { IsHurt = isHurt });
     }
 

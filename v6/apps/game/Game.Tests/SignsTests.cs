@@ -2,7 +2,8 @@ using System.Text.Json;
 using Misfits.Core;
 using Misfits.Fight;
 using Misfits.Fort;
-using Misfits.Game.Playback;
+using Misfits.Game.Asked;
+using Misfits.Items;
 using Misfits.Modules;
 using Misfits.Quests;
 using Misfits.Testing;
@@ -36,8 +37,11 @@ public sealed class SignsTests
             .. from gender in genders from of in reading.Defs<Trait>() from kind in new[] { of.Group is TraitGroup.Personality or TraitGroup.Mood ? MarkKind.Character : MarkKind.Body } select Signs.Of(new MarkView(kind, of.Key.Name, reading.NameOf(of.Key)), gender),
             .. new[] { "idle", "in-a-sickbed", "on-vacation", "hurt", "merc", "thrall", "on-a-quest", "captive", "trained-captive", "in-the-squad" }.Select(of => Signs.Is + of),
             .. new[] { "morale", "terror", "gold", "experience", "work", "obedience" }.Select(of => Signs.Numbers + of),
-            .. reading.Defs<Move>().Select(of => MoveSigns.Of(of.Key.Name)),
-            .. reading.Defs<FoeMod>().Select(of => MoveSigns.OfMod(new(of.Key, reading.NameOf(of.Key), reading.AboutMod(of.Key)))),
+            .. reading.Defs<Move>().Select(of => FightSigns.Of(of.Key)),
+            .. reading.Defs<Mod>().Select(of => FightSigns.Of(of.Key)),
+            .. reading.Defs<DamageKind>().Select(of => "damage-types/" + of.Key),
+            .. reading.Defs<BattleItem>().Select(of => "battle-items/" + of.Key),
+            .. reading.Defs<FoeMod>().Select(of => FightSigns.Of(of.Key)),
             "time/weeks-left", "time/calendar",
         ];
         Assert.Equal([], used.Except(drawn));

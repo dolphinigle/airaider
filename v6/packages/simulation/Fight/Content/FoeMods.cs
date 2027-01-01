@@ -16,7 +16,7 @@ public enum FoeModGroup
 
 /// <summary>What sets foes apart from plain ones.</summary>
 /// <param name="Does">With stars, each size is a share of what the stars give.</param>
-[Words("name")]
+[Words("name", "flavor")]
 public sealed record FoeMod(Key<FoeMod> Key, FoeModGroup Group, Seq<FoePart> Does) : IRow<FoeMod>;
 
 /// <summary>One thing a mod does for the foes who have it.</summary>

@@ -59,6 +59,8 @@ One black and white drawing serves every state, colour and length. All 18 pieces
 
 **`tree` and `built`, the woodcuts of two pages, 1 January:** one call each, 79 seconds for the tree, no refusal. `tree`: seven for the blank places of the building tree (point 2808), each fitted to a gap that was measured; the Jobs screen uses six of them at the blank ends of its rows. `built`: the company that celebrates, left and right of a new building's picture, adults all; one pair for every building. Drawn on pure white: the game multiplies them with its paper (`Kit/Pieces/Woodcut`), so they need no cutting out. `python3 cut_print.py tree|built` puts them into `Kit/printed`. A fresh look (Haiku): all nine whole, no letters, no box round them on the page.
 
+**The tree's woodcuts anew, 2 January 2027 (point 4438: the big colour woodcuts of the painting fill the paper again):** three calls on Codex, 128, 119 and 72 seconds, none refused, in `airaider-data/folder-5-tree/`. First the whole page from a plan of the game's own places (`tree_plan.py`, `prompts/tree-ground-1.txt`) with the accepted painting for the look: beautiful, but 34% of what had to stay bare was printed on. Then again with those places covered in grey (`tree-ground-2.txt`): 20%. Last, the same woodcuts as single pieces in the proportions of the gaps (`tree-pieces-1.txt`): whole and clean. `cut_tree.py` cuts them and measures every place of `TreePlan.cs`: at most 0.3% of a piece lies over a sign, a name or a line. **Learnt: a backdrop around a fixed layout is drawn as single pieces to measured proportions, never as one page.** The seven of 1 January are out.
+
 ## Next
 
 1. The designer looks later (point 4247): `python3 page.py` makes a page to try the button.

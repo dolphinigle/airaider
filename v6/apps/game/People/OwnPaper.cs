@@ -109,8 +109,17 @@ internal sealed partial class OwnPaper : PersonPaper
         Sign(Signs.Of(attack.Class), Line.Of($"units/skills/{attack.Class}/name"), new(Left + 6, From + 8, 84, 84));
         Under.Text(_attack ?? Say(attack.Name), new(Left + 106, From + 2, MiddleWide - 110, 36), 28, Colours.Ink);
         Under.Text(Say(Line.Of("people/hits", ("hit", attack.Hit), ("every", attack.Every), ("second", attack.ASecond))), new(Left + 106, From + 38, MiddleWide - 110, 28), 20, Colours.Ink, Weight.Bold);
-        string mods = string.Join(" · ", new[] { attack.Name }.Where(_ => _attack is not null).Concat(attack.Mods).Select(Say));
-        if (mods != "") Under.Text(mods, new(Left + 106, From + 68, MiddleWide - 110, 26), 19, Colours.Faint, Weight.Bold);
+        Stands(new Topic.OfMove(attack.Move), new(Left, From, MiddleWide, 66));
+        // What it is called in the rules, if it has a name of its own, and what changes it: each can be asked about.
+        float x = Left + 106;
+        foreach ((Topic thing, Line name) in attack.Mods.Select(mod => ((Topic)new Topic.OfChange(mod.Key), mod.Name)).Prepend((new Topic.OfMove(attack.Move), attack.Name)).Skip(_attack is null ? 1 : 0))
+        {
+            float wide = Math.Min(WidthAt(Say(name), 19) + 4, Left + MiddleWide - x);
+            if (wide < 30) break;
+            Under.Text(Say(name), new(x, From + 68, wide, 26), 19, Colours.Faint, Weight.Bold);
+            Stands(thing, new(x - 4, From + 68, wide + 6, 27));
+            x += wide + 18;
+        }
     }
 
     /// <summary>XP, and under what makes their spirits: the relic, health, wage and where they work.</summary>

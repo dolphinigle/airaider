@@ -126,7 +126,7 @@ internal sealed partial class ReportRight : ReportPart
 
     private void Says(SaidBeside where, float y)
     {
-        if (_words.At(where) is var (by, line)) Put(new Paper.RemarkBox(Kit, by.Look, line, 66), 0, y, Wide, Remark - 8);
+        if (_words.At(where) is var (by, line)) Put(new Paper.RemarkBox(Kit, by, line, 66), 0, y, Wide, Remark - 8);
     }
 
     private void More(int many, float y, Func<IReadOnlyList<Control>> all)

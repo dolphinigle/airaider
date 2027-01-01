@@ -1,4 +1,5 @@
 using Misfits.Core;
+using Misfits.Fight;
 using Misfits.Fort;
 using Misfits.Items;
 using Misfits.Needs;
@@ -28,6 +29,14 @@ public abstract record Topic
     public sealed record OfUpgrade(Key<UpgradeKind> Upgrade) : Topic;
     public sealed record OfRelic(Id<Relic> Relic, Key<RelicThing> Thing) : Topic;
     public sealed record OfItem(Item Item) : Topic;
+    public sealed record OfDamage(Key<DamageKind> Kind) : Topic;
+    public sealed record OfEnemyType(Key<EnemyKind> Type) : Topic;
+    /// <summary>What an attack does: "Cleave".</summary>
+    public sealed record OfMove(Key<Move> Move) : Topic;
+    /// <summary>A change of an attack: "Keen".</summary>
+    public sealed record OfChange(Key<Mod> Mod) : Topic;
+    public sealed record OfFoeMod(Key<FoeMod> Mod) : Topic;
+    public sealed record OfBattleItem(Key<BattleItem> Item) : Topic;
 }
 
 /// <summary>What a fact is about, where it isn't a thing of its own.</summary>
@@ -56,10 +65,18 @@ public abstract record FactNumber
     public sealed record Much(Amount HowMuch) : FactNumber;
     public sealed record Part(Share Of) : FactNumber;
     public sealed record OutOf(int HowMany, int Of) : FactNumber;
+    /// <summary>×2, ×0.5.</summary>
+    public sealed record Times(Share Of) : FactNumber;
 }
 
 /// <param name="Number">What they have of it. None: their level says enough.</param>
-public sealed record HolderView(PersonView Who, FactNumber? Number);
+public sealed record HolderView(PersonView Who, FactNumber? Number)
+{
+    /// <summary>The skill they fight with. None: it isn\'t about fighting.</summary>
+    public Key<Skill>? FightsWith { get; init; }
+    /// <summary>They have no skill for fighting, and make do.</summary>
+    public bool MakesDo { get; init; }
+}
 
 /// <summary>A popup of a thing.</summary>
 /// <param name="Kind">What kind of thing it is.</param>
@@ -99,6 +116,12 @@ public static class TopicsShown
         {
             Have = reading.Inventoried().Where(pile => pile.Item == item.Item).Sum(pile => pile.HowMany),
         },
+        Topic.OfDamage damage => FightTopics.OfDamage(reading, damage),
+        Topic.OfEnemyType type => FightTopics.OfEnemyType(reading, type),
+        Topic.OfMove move => FightTopics.OfMove(reading, move),
+        Topic.OfChange change => FightTopics.OfChange(reading, change),
+        Topic.OfFoeMod mod => FightTopics.OfFoeMod(reading, mod),
+        Topic.OfBattleItem item => FightTopics.OfItem(reading, item),
         _ => throw new ArgumentOutOfRangeException(nameof(thing), thing, "It has no popup."),
     };
 

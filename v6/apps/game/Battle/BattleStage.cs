@@ -98,6 +98,9 @@ internal sealed partial class BattleStage : Control
         return new((Wide - wide) / 2, stands.Floor - RoomFloor * high, wide, high);
     }
 
+    /// <summary>Which of the foes stands there, the front one first. None: nobody.</summary>
+    public int? FoeAt(Vector2 at) => _actors.Where(one => one.Key.Side == Side.Foes && one.Value.Modulate.A > .5f && one.Value.Covers(at)).Select(one => (int?)one.Key.Number).Min();
+
     /// <summary>They fill their half: each has as much of it as they are wide, and the rest is shared out evenly. Who stands in front is next to the middle.</summary>
     private void LineUp(Side side, int count, float from, float to)
     {

@@ -31,7 +31,10 @@ public sealed record SpiritsPageView(Amount Now, Amount Needed, Seq<SpiritsReaso
 public sealed record SpiritsReason(Line Why, Key<Need>? Need, Amount Points, Topic? Is);
 
 /// <param name="Every">Seconds.</param>
-public sealed record AttackView(Key<Skill> Class, Line Name, Amount Hit, Amount Every, Amount ASecond, Seq<Line> Mods);
+public sealed record AttackView(Key<Skill> Class, Line Name, Amount Hit, Amount Every, Amount ASecond, Seq<Named<Mod>> Mods)
+{
+    public required Key<Move> Move { get; init; }
+}
 
 /// <param name="Cap">Its stars carry it no further. None: as far as it likes.</param>
 public sealed record SkillLine(SkillView Skill, Share ToNext, int? Cap);
@@ -46,6 +49,9 @@ public static class PersonPageShown
 {
     private const int MillisecondsInAHundredth = 10, MillisecondsInASecond = 1000;
     private static readonly Derived<Id<Unit>, PersonPageView> One = new("a person's page", View);
+
+    /// <summary>They are one of the company, or a captive of it.</summary>
+    public static bool HasPage(this Reading reading, Id<Unit> unit) => reading.Roster().Concat(reading.CaptiveList()).Any(one => one.Unit == unit);
 
     public static PersonPageView PersonPage(this Reading reading, Id<Unit> unit) => reading.Get(One, unit);
 
@@ -96,7 +102,7 @@ public static class PersonPageShown
     {
         Fighter fighter = reading.FighterOf(id);
         Amount every = new(fighter.Cooldown.Milliseconds / MillisecondsInAHundredth);
-        return new(fighter.Class, reading.NameOf(fighter.Move), fighter.Hit, every, new(Rounding.Divide((Int128)fighter.Hit.Hundredths * MillisecondsInASecond, fighter.Cooldown.Milliseconds)), fighter.Mods.Select(mod => reading.NameOf(mod)).ToSeq());
+        return new(fighter.Class, reading.NameOf(fighter.Move), fighter.Hit, every, new(Rounding.Divide((Int128)fighter.Hit.Hundredths * MillisecondsInASecond, fighter.Cooldown.Milliseconds)), fighter.Mods.Select(mod => new Named<Mod>(mod, reading.NameOf(mod))).ToSeq()) { Move = fighter.Move };
     }
 
     // Retiring takes the place of dismissing as soon as it can be done; until then its reason would only be in the way.

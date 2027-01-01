@@ -67,6 +67,7 @@ internal sealed partial class OpenGame : Node
     private readonly Rules _rules;
     private readonly Profile _profile;
     private readonly PeopleWords _words = new(ContentHere.Folder, "en");
+    private readonly EnemyWords _enemies = new(ContentHere.Folder, "en");
     private readonly PaperTools _paper;
     private readonly WeekPlayback _playback;
     private MusicPlayer? _music;
@@ -102,7 +103,8 @@ internal sealed partial class OpenGame : Node
         _page = new(kit, Go);
         _page.SetAnchorsPreset(Control.LayoutPreset.FullRect);
         // While the week is being worked out nobody is moved: it goes on from the fort as it was.
-        _playing = new(() => _game is { IsWeekPlaying: false } game ? game.Reading : null, Do, SaysToWork, Inside, ShowGood) { Teaches = OpenTeaching, AsksOf = Ask, OpensPerson = OpenPerson };
+        _playing = new(() => _game is { IsWeekPlaying: false } game ? game.Reading : null, Do, SaysToWork, Inside, ShowGood) { Teaches = OpenTeaching };
+        (kit.Asks, kit.AsksFoe, kit.Meets) = (Ask, Meet, OpenPerson);
         _page.CanPlay(_playing);
         _page.Built += building => { if (_game is { } game) BuiltBox.Open(kit, open, game.Reading.Built(building), () => Inside(building)); };
         ground.AddChild(_page);
@@ -285,7 +287,8 @@ internal sealed partial class OpenGame : Node
     /// <summary>Somebody's own page over whatever is open (4128, 4369); closed, everything is as it was. A right-click on any face, card, row or figure comes here.</summary>
     internal void OpenPerson(Id<Unit> unit)
     {
-        if (_game is null) return;
+        // Old papers also show who isn't here any more.
+        if (_game is not { } game || !game.Reading.HasPage(unit)) return;
         _person = new(_kit, _playing, _words, unit, _open.CloseTop);
         _open.Open(_person, Layer.Popup);
     }
@@ -317,6 +320,9 @@ internal sealed partial class OpenGame : Node
         if (_game is not { } game) return;
         TopicPopups.Open(_kit, _open, new(one => game.Reading.TopicView(one, game.Reading.FortPageView(_coming), _coming), OpenPerson, ShowGood, Inside, OpenSpirits, need => (game.Reading.BuildingFor(need), game.Reading.Def(need).Whose), one => game.Reading.Def(one), Go), topic);
     }
+
+    /// <summary>An enemy's own page, over the quest it waits on.</summary>
+    private EnemyPopup? Meet(EnemyPageView enemy) => _game is { } game ? EnemyPopup.Open(_kit, _open, game.Reading, _enemies, enemy) : null;
 
     /// <summary>A page over the fort. It is opened once: asked for again from itself, it stays.</summary>
     private void OpenPage<TPage>(Func<TPage> make) where TPage : Control, IOpenPage

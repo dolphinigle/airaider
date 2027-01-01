@@ -1,6 +1,7 @@
 using Godot;
 using Misfits.Calendar;
 using Misfits.Core;
+using Misfits.Game.Asked;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Pieces;
 using Misfits.Quests;
@@ -28,6 +29,18 @@ internal sealed partial class NoticeCard : Pressable
     }
 
     protected override string PressSound => "paper";
+
+    /// <summary>The right mouse button on its picture opens whoever waits there.</summary>
+    public override void _GuiInput(InputEvent happened)
+    {
+        if (happened is InputEventMouseButton { Pressed: true, ButtonIndex: MouseButton.Right } button && button.Position.Y > PictureTop && button.Position.Y < PictureEnds && _notice is { } notice && Kit.Book.Game?.LeaderPage(notice.Id) is { } enemy)
+        {
+            AcceptEvent();
+            Kit.Sound("click");
+            Kit.AsksFoe(enemy);
+        }
+        else base._GuiInput(happened);
+    }
 
     public Id<Quest>? Id => _notice?.Id;
     /// <summary>On the squad's page the two gauges say it, so the notice doesn't (point 2981).</summary>
@@ -71,7 +84,8 @@ internal sealed partial class NoticeCard : Pressable
         if (HasChance) _inside.AddChild(_hurt);
         down += 42;
         _inside.AddChild(new RouteRow(Kit, notice, nameOf, new(wide - 6, 50)) { Position = new(Edge + 3, down) });
-        Rewards(notice, MathF.Round(Whole.Y * _paper.To) - Reward);
+        // Of the one that is ready "Call Back" stands at the foot, and the rewards make room.
+        Rewards(notice, MathF.Max(down + 50, MathF.Round(Whole.Y * _paper.To) - Reward - (notice.IsReady && HasChance ? 22 : 0)));
         QueueRedraw();
     }
 
@@ -134,14 +148,14 @@ internal sealed partial class NoticeCard : Pressable
         if (notice.Enemy.Resists is { } resists) Kind(resists, isGood: false);
         foreach (Named<Fight.FoeMod> mod in notice.Mods.AsEnumerable())
         {
-            _inside.AddChild(new Icon(Kit, "quest-and-elite-mods/" + mod.Key, mod.Name) { CustomMinimumSize = Vector2.Zero, Position = new(at, down), Size = new(34, 34) });
+            _inside.AddChild(new Icon(Kit, FightSigns.Of(mod.Key), mod.Name) { CustomMinimumSize = Vector2.Zero, Position = new(at, down), Size = new(34, 34) }.Asking(Kit, new Topic.OfFoeMod(mod.Key)));
             at += 40;
         }
 
         void Kind(Named<Units.DamageKind> kind, bool isGood)
         {
             Line says = new(isGood ? "board/weak" : "board/resists", [new("enemy", notice.Enemy.Name), new("kind", kind.Name)]);
-            _inside.AddChild(new Icon(Kit, "damage-types/" + kind.Key, says) { CustomMinimumSize = Vector2.Zero, Position = new(at, down), Size = new(34, 34) });
+            _inside.AddChild(new Icon(Kit, "damage-types/" + kind.Key, says) { CustomMinimumSize = Vector2.Zero, Position = new(at, down), Size = new(34, 34) }.Asking(Kit, new Topic.OfDamage(kind.Key)));
             _inside.AddChild(new UpOrDown(isGood) { Position = new(at + 34, down + 11), Size = new(14, 14) });
             at += 58;
         }

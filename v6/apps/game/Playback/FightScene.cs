@@ -18,10 +18,12 @@ internal sealed partial class FightScene : StopScene
     private readonly BattleRecord? _record;
     private readonly double _begins;
     private readonly Treasure? _treasure;
+    private readonly Misfits.Fight.Bout _bout;
 
     /// <param name="won">The last foe of the quest has fallen.</param>
     public FightScene(PlayTools tools, FightStop stop, Action won) : base(tools, stop, [.. stop.Foes.Select(foe => StageFoe.Of(foe.Drawn, foe.Rank))])
     {
+        _bout = stop.Bout;
         // Behind the last of them their treasure is seen from the beginning.
         if (tools.Show.Stops.SkipWhile(one => one != stop).Skip(1).FirstOrDefault() is TreasureStop guarded) Stage.AddBehind(_treasure = new(tools.Kit, Treasure.StarsOf(guarded)));
         ComeIn();
@@ -48,6 +50,8 @@ internal sealed partial class FightScene : StopScene
         if (stop.Record.IsWon) Won(stop);
         GoOn();
     }
+
+    public override EnemyPageView? EnemyAt(Vector2 place) => Stage.FoeAt(place) is { } foe ? Tools.Kit.Book.Game?.EnemyPage(_bout.Foes[foe], _bout.Kind, _bout.Level, _bout.Mods) : null;
 
     /// <summary>The fallen are gone after a moment, what they were worth flies to those who stand, and nothing waits for either.</summary>
     private void Won(FightStop stop)

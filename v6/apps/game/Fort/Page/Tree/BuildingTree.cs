@@ -131,7 +131,7 @@ internal sealed partial class BuildingTree : Control
         SignView sign = about.Build.Sign;
         Key<BuildingKind>? first = sign.First is [var one, ..] ? one : null;
         string picture = _rooms.Of(picked, sign.Tier ?? 1, isBelow: false, _stage.View!.Season).Key;
-        _panel = new(_kit, about, first is { } needed ? game.BuildingName(needed) : null, picture, new(() => { if (first is { } before) Pick(before); else _builds(picked); }, () => GoInside(picked), _closes, _playing.AsksOf, _playing.ShowsGood, _playing.OpensPerson));
+        _panel = new(_kit, about, first is { } needed ? game.BuildingName(needed) : null, picture, new(() => { if (first is { } before) Pick(before); else _builds(picked); }, () => GoInside(picked), _closes, _playing.ShowsGood));
         _carving = new(_kit, new($"carvings/buildings/{picked}", (sign.Tier ?? 1) - 1, 6), Strip, isMirrored: false);
         AddChild(_carving);
         AddChild(_panel);

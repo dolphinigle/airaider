@@ -15,14 +15,16 @@ internal sealed partial class Crew : Control
     private readonly KitTools _kit;
     private readonly Action<SeatView> _asks;
     private readonly Action<Command> _does;
+    private readonly Action _toSquad;
     private readonly PictureBox _land;
     private readonly HBoxContainer _cards = new() { MouseFilter = MouseFilterEnum.Ignore };
     private InsideView? _view;
 
     /// <param name="asks">A place is pressed: who should have it?</param>
-    public Crew(KitTools kit, Action<SeatView> asks, Action<Command> does)
+    /// <param name="toSquad">Somebody of the squad that waits in the War Room is pressed.</param>
+    public Crew(KitTools kit, Action<SeatView> asks, Action<Command> does, Action toSquad)
     {
-        (_kit, _asks, _does, MouseFilter, ClipContents) = (kit, asks, does, MouseFilterEnum.Ignore, true);
+        (_kit, _asks, _does, _toSquad, MouseFilter, ClipContents) = (kit, asks, does, toSquad, MouseFilterEnum.Ignore, true);
         AddChild(_land = new(kit, "paper/workers", fills: true) { Modulate = Colors.White with { A = .3f } });
         _cards.AddThemeConstantOverride("separation", (int)Between);
         AddChild(_cards);
@@ -31,7 +33,7 @@ internal sealed partial class Crew : Control
 
     public void Show(InsideView view)
     {
-        if (_view is { } before && before.Building == view.Building && before.Seats == view.Seats && before.ForSale == view.ForSale) return;
+        if (_view is { } before && before.Building == view.Building && before.Seats == view.Seats && before.ForSale == view.ForSale && before.WarRoom?.Squad == view.WarRoom?.Squad) return;
         _view = view;
         foreach (Node old in _cards.GetChildren())
         {
@@ -41,7 +43,9 @@ internal sealed partial class Crew : Control
         _kit.Turns.Forget(this);
         foreach (SeatView seat in view.Seats) _kit.Turns.Take(this, () => _cards.AddChild(Of(seat)));
         foreach (UpgradeView place in view.ForSale) _kit.Turns.Take(this, () => _cards.AddChild(new EmptyPlace(_kit, Line.Of("fort-page/inside/buy-place"), isBed: false, place, () => { if (place.Does is { } buys) _does(buys); })));
-        if (view.Seats.Count + view.ForSale.Count == 0) _cards.AddChild(new Words(_kit, view.About, TextSize.Strong) { Wraps = true, CustomMinimumSize = new(Size.X - 2 * Edge, WorkerCard.Whole.Y), SizeFlagsHorizontal = SizeFlags.ExpandFill });
+        Seq<PersonView> squad = view.WarRoom?.Squad ?? [];
+        foreach (PersonView who in squad) _kit.Turns.Take(this, () => _cards.AddChild(new WorkerCard(_kit, who, null, Signs.Is + "on-a-quest", "", Colours.Ink, isAway: false, Line.Of("fort-page/inside/waits-to-leave"), null, _toSquad)));
+        if (view.Seats.Count + view.ForSale.Count + squad.Count == 0) _cards.AddChild(new Words(_kit, view.About, TextSize.Strong) { Wraps = true, CustomMinimumSize = new(Size.X - 2 * Edge, WorkerCard.Whole.Y), SizeFlagsHorizontal = SizeFlags.ExpandFill });
         Place();
     }
 
@@ -72,7 +76,7 @@ internal sealed partial class Crew : Control
     {
         if (Size.X <= 0 || _view is null) return;
         (_land.Position, _land.Size) = (Vector2.Zero, Size);
-        int count = Math.Max(1, _view.Seats.Count + _view.ForSale.Count);
+        int count = Math.Max(1, _view.Seats.Count + _view.ForSale.Count + (_view.WarRoom?.Squad.Count ?? 0));
         float wide = count * (WorkerCard.Whole.X + Between) - Between, scale = Math.Min(1, (Size.X - 2 * Edge) / wide);
         _cards.Scale = new(scale, scale);
         _cards.Size = new((Size.X - 2 * Edge) / scale, WorkerCard.Whole.Y);

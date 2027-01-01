@@ -1,5 +1,6 @@
 using Godot;
 using Misfits.Core;
+using Misfits.Game.Asked;
 using Misfits.Game.Battle;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Pieces;
@@ -37,8 +38,8 @@ internal sealed partial class BossAppears : Node2D
         // Fine golden lines over and under his name: the upright one of the strip, laid down.
         foreach (float line in new[] { Top - 20, Top + 122 }) _words.AddChild(new Ornament(kit, "divider") { Position = new(Left + Wide, line), Size = new(10, Wide), Rotation = MathF.PI / 2 });
         float down = Top + 180, apart = Math.Min(Apart, (Lowest - down - 84 - 70 * (boss.Mods.Count + all.Count)) / (1 + boss.Mods.Count + all.Count));
-        Says(MoveSigns.Of(boss.Move.Name), boss.MoveName, boss.AboutMove, 84, TextSize.Title);
-        foreach (ModView mod in boss.Mods.Concat(all)) Says(MoveSigns.OfMod(mod), mod.Name, mod.About, 70, TextSize.Heading, mod.Star);
+        Says(FightSigns.Of(boss.Move), boss.MoveName, boss.AboutMove, 84, TextSize.Title);
+        foreach (ModView mod in boss.Mods.Concat(all)) Says(FightSigns.Of(mod.Mod), mod.Name, mod.About, 70, TextSize.Heading, mod.Star);
         _barDown = Math.Min(down + 18, BattleStage.High - SquadStrip.High - 60);
 
         void Says(string icon, Line what, Line about, float side, TextSize size, Star? star = null)
@@ -100,37 +101,4 @@ internal sealed partial class BossAppears : Node2D
         DrawStringOutline(font, at, text, fontSize: size, size: 12, modulate: Colours.Ink);
         DrawString(font, at, text, fontSize: size, modulate: ink);
     }
-}
-
-/// <summary>Which woodcut stands for a foe's move or mod. Those that nobody has drawn have the one that says nearest the same.</summary>
-internal static class MoveSigns
-{
-    private static readonly Dictionary<string, string> Moves = new()
-    {
-        ["area-dot"] = "abilities/area-damage-over-time",
-        ["pure-dot"] = "abilities/pure-damage-over-time",
-        ["slow-pure-dot"] = "abilities/slow-damage-over-time",
-        ["dot"] = "abilities/pure-damage-over-time",
-        ["berserk"] = "attack-changes/berserking",
-        ["execute"] = "attack-changes/executioner",
-        ["guard"] = "attack-changes/guarded",
-        ["heal"] = "quest-and-route/heals",
-        ["empower"] = "abilities/inspire",
-        ["mark"] = "marks-in-a-fight/marked",
-        ["spikes"] = "quest-and-elite-mods/thorns",
-        ["stun"] = "marks-in-a-fight/stunned",
-        ["weaken"] = "marks-in-a-fight/weakened",
-    };
-
-    private static readonly Dictionary<string, string> Mods = new()
-    {
-        ["fast"] = "attack-changes/quick",
-        ["poisonous"] = "attack-changes/poisonous",
-        ["resistant"] = "quest-and-elite-mods/ironclad",
-        ["strong"] = "attack-changes/potent",
-        ["tough"] = "company-numbers/hp",
-    };
-
-    public static string Of(string move) => Moves.GetValueOrDefault(move, "abilities/" + move);
-    public static string OfMod(ModView mod) => Mods.GetValueOrDefault(mod.Mod.Name, "quest-and-elite-mods/" + mod.Mod);
 }

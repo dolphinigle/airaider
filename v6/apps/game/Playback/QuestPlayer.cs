@@ -88,9 +88,23 @@ internal sealed partial class QuestPlayer(PlayTools tools, Func<Key<Skill>, Line
 
     public override void _GuiInput(InputEvent happened)
     {
+        if (happened is InputEventMouseButton { ButtonIndex: MouseButton.Right, Pressed: true } button && _scene is { } scene && scene.EnemyAt((button.Position - scene.Position) / scene.Scale) is { } enemy)
+        {
+            AcceptEvent();
+            Meets(enemy);
+            return;
+        }
         if (happened is not (InputEventMouseButton { ButtonIndex: MouseButton.Left, Pressed: true } or InputEventKey { Pressed: true, Echo: false, Keycode: Key.Space or Key.Enter })) return;
         AcceptEvent();
         if (!pace.IsPaused) _scene?.Time.EndStep();
+    }
+
+    /// <summary>An enemy's page lies over the fight, and the fight waits until it is closed.</summary>
+    internal void Meets(EnemyPageView enemy)
+    {
+        if (tools.Kit.AsksFoe(enemy) is not { } page || pace.IsPaused) return;
+        _head.PauseOrGoOn();
+        page.TreeExited += () => { if (IsInstanceValid(this) && IsInsideTree() && pace.IsPaused) _head.PauseOrGoOn(); };
     }
 
     /// <summary>It goes on to that part, from 0.</summary>

@@ -96,6 +96,9 @@ internal sealed partial class Actor : Node2D
     }
     /// <summary>How many units of the stage a point of the sheet is.</summary>
     public float PerPoint { get; }
+    /// <summary>Whether that place of the stage is on them, as they stand at rest.</summary>
+    public bool Covers(Vector2 at) => at.X >= Position.X + Leftmost && at.X <= Position.X + Leftmost + Wide && at.Y >= Position.Y - _high && at.Y <= Position.Y;
+
     /// <summary>In centimetres, as they stand at rest.</summary>
     public float Tall => _high / Centimetre;
 

@@ -8,14 +8,13 @@ using Misfits.Game.Kit;
 using Misfits.Game.Kit.Pieces;
 using Misfits.Game.People;
 using Misfits.Stock;
-using Misfits.Units;
 using Misfits.Views;
 
 namespace Misfits.Game.Fort.Page.Tree;
 
 /// <summary>What the panel's parts open.</summary>
 /// <param name="Next">Builds it, goes to what has to stand first, or looks inside.</param>
-internal sealed record TreePanelWays(Action Next, Action Inside, Action Closes, Action<Topic> Asks, Action<Key<Good>> ShowsGood, Action<Id<Unit>> OpensPerson);
+internal sealed record TreePanelWays(Action Next, Action Inside, Action Closes, Action<Key<Good>> ShowsGood);
 
 /// <summary>The picked building of the tree, from top to bottom: how it looks, what it does, who works there, what it gives, and what comes next (point 4446).</summary>
 internal sealed partial class TreePanel : SidePanel
@@ -49,7 +48,7 @@ internal sealed partial class TreePanel : SidePanel
         Line places = work.Works ? Line.Of("fort-page/tree/taken", ("skill", work.Skill.Name), ("taken", Amount.Of(work.Who.Count)), ("places", Amount.Of(work.Places)))
             : Line.Of("fort-page/tree/places", ("skill", work.Skill.Name), ("places", Amount.Of(work.Places)));
         Topic.OfSkill skill = new(work.Skill.Key);
-        Rows.AddChild(new FactRow(_kit, new(null, skill, null, work.Job, places, null, Feel.Plain), new(0, 58), () => _ways.Asks(skill)));
+        Rows.AddChild(new FactRow(_kit, new(null, skill, null, work.Job, places, null, Feel.Plain), new(0, 58), () => _kit.Asks(skill)));
         if (!work.Works)
         {
             Line says = work.Who.Count > 0 ? Line.Of("fort-page/tree/best") : Line.Of("fort-page/build/nobody", ("skill", work.Skill.Name));
@@ -60,7 +59,7 @@ internal sealed partial class TreePanel : SidePanel
         GridContainer faces = new() { Columns = FacesInARow };
         faces.AddThemeConstantOverride("h_separation", -6);
         faces.AddThemeConstantOverride("v_separation", 4);
-        foreach (WorkerThere one in work.Who.Take(MostFaces)) faces.AddChild(new WorkerFace(_kit, one, () => _ways.OpensPerson(one.Who.Unit)));
+        foreach (WorkerThere one in work.Who.Take(MostFaces)) faces.AddChild(new WorkerFace(_kit, one, () => _kit.Meets(one.Who.Unit)));
         for (int place = work.Who.Count; place < Math.Min(MostFaces, work.Places) && work.Works; place++) faces.AddChild(new FreePlace());
         Rows.AddChild(faces);
     }
