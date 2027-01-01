@@ -1573,3 +1573,8 @@ Dropped the same day (D-1103 points 4087, 4088). The idea's words: points 4085, 
 ## FT-185: A font for the languages Merriweather can't write (Claude, 2027-01-01)
 
 Counted in the file the game uses: Merriweather has German, Polish, Turkish, Vietnamese and Russian; it has no Greek, Chinese, Japanese, Korean, Arabic or Thai. Those need a second font that Godot falls back to (a free one with the same weight on paper), and Arabic also runs from right to left. Nothing to do until the designer names the languages; no text is in a picture (D-1103 points 2804, 4247), so nothing has to be drawn again.
+
+## FT-186: A scarier late game (the designer, 2027-01-02)
+
+- **The designer,** asked whether random events should turn worse late: "not planned yet, maybe after EA" (D-1103 point 4440).
+- Today: 60% good, 40% bad from Prestige tier 4 to the end, each star equally rare throughout. *Claude's suggestion then:* slowly to about 50% good at the highest tiers. The older note: balance.md section 6 point 17.

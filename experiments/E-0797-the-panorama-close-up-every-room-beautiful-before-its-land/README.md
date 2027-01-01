@@ -5,7 +5,7 @@ date: 2027-01-02
 status: running
 type: lab
 question: Does a land repainted in pieces make every room beautiful when that room fills the whole screen?
-verdict: accepted on the Taiga in summer; other lands to come
+verdict: accepted on the Taiga in summer (D-1103 points 4413, 4433); all lands and seasons being drawn the same way
 decisions: [D-1103]
 commit:
 ---
@@ -49,3 +49,18 @@ All 32 pieces drawn (none failed; likeness .90 to 1.00, shift 0) and joined by `
 
 - The stone tile with its detail is out: the accepted `deep.webp` lies there as it is. The sharp meadow fades into the old front's cut earth over its last 80 units (colour and sharpness measured row by row: no step), and the old front ends at 1,000, where it is the same as the deep picture to 1.6 of 255; at its own end, 2,177, the two differed by 49.
 - "Hide the fort" (or F) on the page. Seen without it, the near grass stood yellow against the far meadow's blue-green: it now begins in that colour and grows warm towards the rooms' feet (`back` in `new.js`).
+
+## All lands and seasons (from 2 January 2027; point 4433): `all/`
+
+One pipeline for every land. Work folder `airaider-data/panorama-all/<land>-<season>/` (`ask`, `prompts`, `raw`, `out`, `look`).
+
+| Script | Does |
+|---|---|
+| `cutall.sh`, `cut.py LAND SEASON`, `words.py` | cuts the old painting into pieces, writes each one's prompt, and `todo.txt` |
+| `bulk.sh LANES` | the whole run: two lands at a time, `drawall.sh` draws (Codex only), `like.py` holds each piece against its old one and has it drawn once more under .8, `join.py` joins, `small.py` turns the working pictures into WebP. **Stops at 94% of the Codex week** (`STOP`). A land's name in `HOLD` makes it wait. Start it again and it goes on where it was |
+| `join.py LAND SEASON` | `out/*.webp` and `near.json`, the one list for the game and the page |
+| `see.py`, `check.py LAND SEASON` | the land from `near.json` alone; six views, each looked at by Haiku (`look/`) |
+| `vectors.mjs` | `put-check.json`, the test numbers for the game's `LandPlace` |
+| `near.js` | the page that shows any land from `near.json` |
+
+About 800 pictures a season, 3,200 in all, a minute each. Old faults mended on the way: the Hills' road that stuck out (`cut.py`), the Forest's path on its second layer (`words.py`, NOPATH), the Waterside's palms (PALMS).

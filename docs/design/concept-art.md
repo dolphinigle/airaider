@@ -641,7 +641,8 @@ Of 1920 x 1080:
 
 Playable: [The build screens](https://claude.ai/artifact/CZKV9Bf9bPEXoXrQBTaqo7), tabs "Building tree" and "Built" (E-0685 `mock/play/`: places, lines and labels in `game.js` `TREE`, `LINES`, `LABEL`; what opens what in `data.js`, corrected from v5 by points 2798 and 2802).
 
-- **The sign's colour is its state** (pt 2818): built = full colour with its tier in a round seal (big Roman numeral, the tier's colour); can be built = sepia, pale like an old photograph; locked behind another building = greyscale with a padlock. A building the player can have several of (Dormitory, Prison) is in colour once one stands. The game tints one picture; no other marks, no legend (pt 2813).
+- **The sign's colour is its state** (pts 2818, 4438): built = full colour with its tier in a round seal (big Roman numeral, the tier's colour); can be built = full colour, no seal, also while something for it is still lacking; closed = clearly pale, like an old washed-out photograph, its name still crisp. No number, banner or padlock on a sign, no legend (pt 2813). The game tints one picture. **What a closed building needs stands in the panel at the right,** where the Build button would be: "Opens at 25 Prestige", or which building comes first.
+- **The first day:** `screens/build-2-building-tree-day-one.jpg` (pt 4438) has the newest look of signs, woodcuts and panel; the places, lines and names stay those of the layout mock (the painting misspells Training Hall).
 - **The picked sign** lies on a small raised paper card and its panel is open at the right; it is no fourth state.
 - **The panel says correctly what the building does** (pt 3713): the words come from the game's own rules, checked building by building, not from the painting. The goods in it can be pressed.
 - **Vivid woodcuts fill the blank paper and divide the families** (pts 2799, 2808): signs, names and lines stand on clean paper, never on a picture; no boxes or tinted panels.
