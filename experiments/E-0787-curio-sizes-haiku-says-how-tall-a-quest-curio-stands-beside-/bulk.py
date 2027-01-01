@@ -7,7 +7,7 @@ bulk.py ask FOLDER                            the page "Which of these should be
 bulk.py show N FOLDER                         N by chance from what is done, as a page
 
 sizes.json: {curio id: {"height": cm of the whole BEFORE picture as the game shows it (shown()), "ground": {x, y, w, h, tilt?}, "stand": {y, skew}?}}. The ground is as E-0676 has it (fractions of the picture); its middle lies on the floor line.
-Only the ones drawn slantwise have "stand": the point (ground.x, stand.y) lies on the floor line instead, and the picture is skewed by `skew` degrees about it (y += x * tan(skew): below nothing the left end comes down), so that both its ends are on the road."""
+The ones drawn slantwise have "stand", and the few so large that their near foot would lie under the cards (skew 0): the point (ground.x, stand.y) lies on the floor line instead, and the picture is skewed by `skew` degrees about it (y += x * tan(skew): below nothing the left end comes down), so that both its ends are on the road."""
 import itertools, json, math, os, random, re, statistics as st, sys, threading, time
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -159,12 +159,18 @@ WORD = {'q163-c5-11-1': .9, 'q109-c2-7-1': .9, 'q177-c8-11-1': 1.1}
 CHEST = .7
 CHESTS = {'q001-c1-4-1', 'q009-c1-3-1', 'q012-c1-3-1', 'q057-c1-3-1', 'q073-c1-3-1', 'q004-c1-2-1', 'q228-c1-6-1', 'q254-c1-2-1', 'q080-c1-3-1', 'q346-c1-2-1', 'q276-c2-3-2', 'q180-c1-4-1'}
 
+# The designer's answer on the page of 24: these to three quarters of today's size, the other fourteen as now; and food, drink and their vessels as a kind (kinds.py food), but none below its measured size.
+THREE = {'q159-c7-11-2', 'q341-w12-1', 'q126-c3-8-2', 'q079-c4-8-2', 'q168-c5-8-2', 'q047-c8-9-1', 'q123-c3-9-2', 'q094-c2-7-1', 'q122-c3-4-2', 'q161-c4-7-2'}
+FOOD = read(HERE / 'food.json')
+
 
 def shown(one, real):
     """Not the real height counts but whether it looks fine, and large is the default (the designer): what is larger than today's guess stands as measured, what is smaller stays as today unless the designer names it."""
     if one['id'] in WORD: return round(WORD[one['id']] * CM)
     if one['id'] in CHESTS: return round(CHEST * CM)
     guess = S.now(one)
+    if one['id'] in THREE: return round(.75 * guess)
+    if one['id'] in FOOD and real < guess: return round(max(real, .75 * guess))
     return round(min(real, HIGHEST) if real >= guess else guess)
 
 
@@ -222,7 +228,7 @@ def ask(folder):
     for key, value in (('done', ''.join(done)), ('asked', '\n'.join(parts))): page = page.replace('{{' + key + '}}', value)
     (folder / 'index.html').write_text(page)
     files = [{'as': str(one.relative_to(folder)), 'path': str(one)} for one in [folder / 'index.html', *sorted((folder / 'img').iterdir())]]
-    (HERE / 'raw/page-files.json').write_text(json.dumps(files)); print(len(files), 'files')
+    (HERE / f'raw/files-{folder.name}.json').write_text(json.dumps(files)); print(len(files), 'files')
 
 
 def stands_of(out):
@@ -234,6 +240,8 @@ def stands_of(out):
             key = f'{one["id"]}@{out[one["id"]]["height"]}'
             if key not in known: known[key] = slanted.stand(with_wide(one), out[one['id']]['height'])
             stands[one['id']] = known[key]
+        elif one['id'] in out and (g := ground(one['id'])) and (1 - g['y']) * out[one['id']]['height'] * 2.45 > 76:   # straight, but so large that its near foot would lie under the cards: a little further back
+            stands[one['id']] = {'y': round(1 - 76 / (out[one['id']]['height'] * 2.45), 3), 'skew': 0}
     new = HERE / f'raw/stands.{os.getpid()}'; new.write_text(json.dumps(known)); os.replace(new, path)
     return stands
 
@@ -289,9 +297,11 @@ def FRESH(every):
 
 
 def show(many, folder):
-    """So many of the measured ones by chance, on the page: left as the game guessed, right as measured, its ground's middle on the floor line."""
+    """So many by chance of those that change (another height, or a slantwise one's stand), on the page: left as the game guessed, right as it stands now."""
     how, sizes, folder = read(HERE / 'raw/how.json'), read(HERE / 'sizes.json'), Path(folder)
-    some = [with_wide(one) for one in random.Random(len(how)).sample([one for one in rows() if one['id'] in how and not how[one['id']].get('stays')], many)]
+    done = [one for one in rows() if one['id'] in how and not how[one['id']].get('stays')]
+    changes = lambda one: abs(how[one['id']]['height'] - S.now(one)) > 9 or sizes[one['id']].get('stand')
+    some = list(itertools.islice(filter(changes, map(with_wide, random.Random(len(how)).sample(done, len(done)))), many))
     for old in (folder / 'img').glob('*.webp'): old.unlink()
     (folder / 'img').mkdir(parents=True, exist_ok=True)
     small = lambda picture, name: S.fit(picture, min(picture.height, 420)).save(folder / 'img' / f'{name}.webp', quality=84, method=6)
@@ -308,12 +318,12 @@ def show(many, folder):
     cards = []
     for one in some:
         small(S.cut(one['id']), one['id']); its = how[one['id']]
-        cards.append(f'<article><h2>{S.html.escape(one["name"])}</h2><div class="two">{scene(one, S.now(one), "Guessed", None)}{scene(one, its["height"], "Measured", ground(one["id"]), sizes[one["id"]].get("stand"))}</div>' + ('' if its['sure'] else '<p>The readings disagreed on this one.</p>') + '</article>')
+        cards.append(f'<article><h2>{S.html.escape(one["name"])}</h2><div class="two">{scene(one, S.now(one), "Before", None)}{scene(one, its["height"], "Now", ground(one["id"]), sizes[one["id"]].get("stand"))}</div>' + ('' if its['sure'] else '<p>The readings disagreed on this one.</p>') + '</article>')
     page = (HERE / 'page-bulk.html').read_text()
     for name, value in (('rows', '\n'.join(cards)), ('high', share(HIGHEST + under + 14)), ('road', share(under + 203 / 2.45)), ('count', str(len(how))), ('many', str(many))): page = page.replace('{{' + name + '}}', value)
     (folder / 'index.html').write_text(page)
     files = [{'as': str(one.relative_to(folder)), 'path': str(one)} for one in [folder / 'index.html', *sorted((folder / 'img').iterdir())]]
-    (HERE / 'raw/page-files.json').write_text(json.dumps(files)); print(len(files), 'files, listed in', HERE / 'raw/page-files.json')
+    (HERE / f'raw/files-{folder.name}.json').write_text(json.dumps(files)); print(len(files), 'files, listed in', HERE / f'raw/files-{folder.name}.json')
 
 
 if __name__ == '__main__':
