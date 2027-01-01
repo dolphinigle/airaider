@@ -10,12 +10,12 @@ Folder 5 helps folder 1 build v6. Its session is called "V6 coordinator": find i
 - **Never edit v6 while a check or a release of this folder runs:** it compiles the files as they lie there.
 - **Everything for the designer goes through folder 4.**
 
-## Where 3.18 stands (2 January, 00:30)
+## Where 3.18 to 3.20 stand (2 January, 02:00)
 
-- **On main:** the Roster; **a person's own page** (`Views/PersonPage.cs`, `People/OwnPaper.cs`, `PersonPopup.cs`, `OpenGame.OpenPerson`, gallery `person`, `person-thrall`, `person-captive`, `person-hurt`, `person-full`); the drawn pieces of E-0790 (`Kit/Framed.cs`). Folder 1 wires the right-click (4369).
-- **To look at on the page:** Morale's reasons with a company that has played weeks (the trial takes "report" now; no picture of it seen yet), and an epithet. **Not in it:** changing the epithet, the small figure with its bubble, Love Interest, a captive's conversion.
-- **Next, in this order:** Inventory (concept-art.md "The Inventory, and using an item"; mock E-0711 `mock/play/`), the relic page ("The relic page", E-0657), Morale with Terror ("Morale and Terror (2)"); then 3.19 "End the week?", then 3.20 the popups.
-- **The app's trial was red at 00:20 for one thing of folder 1's** (`KitTrial.Vacation`, no Holiday Room in a new company); told them.
+- **On main:** the Roster, a person's page, Inventory, relics, Morale with Terror, "End the week?". What each lacks beside its picture: v6-screens.md, the lines "As built".
+- **3.20, the popups, in work:** the facts of everything that can be asked about are `packages/simulation/Views/Topics.cs` (a `Topic` a kind of thing, one `TopicView` for all), the look is `apps/game/Asked/` (`TopicPopups`, `FactRow`, `HolderFace`, `TopicSigns`) on the kit's `ThingPopup`. Opened through `Playing.AsksOf`. Pressed so far: all on a person's page (traits, people, attributes, skills, wounds, what makes their Morale or Terror) and everything inside a popup. Gallery `topic-trait`, `-love`, `-looks`, `-background`, `-style`, `-people`, `-attribute`, `-skill`, `-injury`, `-mood`, `-need`, `-building`, `-service`, `-not-built`. The words: E-0774's accepted lines; those of moods, needs and injuries are Claude's.
+- **Left of 3.20:** a toggle or upgrade, a relic and an item named elsewhere; a building named in a good's popup; faces and names in the paper, the report and stories.
+- **The app's trial** presses on through `KitTrial.Fort.cs`; its `Vacation` needs a Holiday Room, which a new company hasn't (folder 1 told).
 
 **The designer's order (point 4392, by folder 1, 2 January 00:05): first all that a whole week of play needs, the small points of the screens after that, together** (one list: v6-work.md section 7b). So: the rest of 3.18 (Inventory, relics, Morale with Terror), then 3.19 "End the week?", then 3.20 the popups. Job 0b and the drawn pieces' leftovers wait for that list. No release is urgent; the next when a week can be played.
 

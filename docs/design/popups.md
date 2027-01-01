@@ -18,6 +18,8 @@
 8. **A press that already does something keeps doing it** *(Claude's)*: it lifts a person on the fort and in Jobs, picks a row in a list, puts a good in the Market's basket. There the right mouse button opens the popup, a person's too (4369).
 9. **An icon says its name when the pointer rests on it** (4121: "most icons should also have text when hovered, e.g., morale icon when hovered say Morale"), in a popup and on every other screen, also those that open nothing. Not where the name already stands beside it *(Claude's)*. No fact stands only there.
 
+**As built** (v6 `apps/game/Asked/`, its facts `packages/simulation/Views/Topics.cs`): one popup for all kinds, a list of facts at the left, who has it at the right, at most twenty faces and then "+12". Every number comes from the same rows the rules use, so a popup can't say anything else than the game does. Beyond the mock, *Claude's*: a mood without an icon of its own has the good or the bad mood's; a fact about a building that doesn't stand has the dashed card with the lock. Not yet in it: "improvised" and all of fighting (5.12), a toggle or upgrade, a relic and an item named elsewhere.
+
 ## Popup or page
 
 **Asked for by the designer** (point 4137: "make sure the game chooses wisely whether each should open the popup or the page. having to open popup then click open cookhouse for the important places (eg clicking from fort menu) is going to be really annoying"). The test and the table are *Claude's*.
