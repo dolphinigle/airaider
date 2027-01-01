@@ -5,6 +5,7 @@ python3 trial.py sum"""
 import json, glob, os, random, re, subprocess, sys, tempfile, time, collections, pathlib
 from concurrent.futures import ThreadPoolExecutor
 H = pathlib.Path(__file__).resolve().parent; T = H / 'raw/trial'; T.mkdir(parents=True, exist_ok=True)
+EMPTY = tempfile.gettempdir() + '/airaider-empty'; os.makedirs(EMPTY, exist_ok=True)  # where the calls start: an empty folder, for each of them lists the one it stands in
 KINDS = {'Telling': 'any plain statement ("So.", "Listen.")', 'Asking': 'the line asks a question ("Hm?")', 'Thinking': 'not sure, weighing it, looking closely ("Hmm...")', 'Agreeing': 'yes, all right, will do ("Fine.")',
  'Leave it to me': 'stepping up, sure of themselves ("I\'ll do it.")', 'Refusing': 'no, never, stop that', 'Calling out': 'turning to somebody, saying hello ("Hey, you!")', 'Pleased': 'good news, praise, something done well ("Not bad.")',
  'Laughing': 'a joke, a win ("Haha!")', 'Thankful': 'a thank-you', 'Flustered': 'praise, love, caught at something ("W-what?!")', 'Annoyed': 'grumbling, teasing, a small complaint ("Hmph.")', 'Angry': 'real anger, a threat ("Enough!")',
@@ -12,7 +13,7 @@ KINDS = {'Telling': 'any plain statement ("So.", "Listen.")', 'Asking': 'the lin
 LIST = '\n'.join(f'- {k}: {v}' for k, v in KINDS.items())
 def ask(s, u, model):
     env = {k: x for k, x in os.environ.items() if k != 'ANTHROPIC_API_KEY' and not k.startswith('CLAUDE')}; env['DISABLE_PROMPT_CACHING'] = '1'; t = time.time()
-    p = subprocess.run(['nice', os.path.expanduser('~/.local/bin/claude'), '-p', '--model', model, '--effort', 'low', '--system-prompt', s, '--output-format', 'json', '--tools', '', '--no-session-persistence', '--setting-sources', '', '--strict-mcp-config', '--disable-slash-commands'], input=u, capture_output=True, text=True, timeout=900, env=env, cwd=tempfile.gettempdir())
+    p = subprocess.run(['nice', os.path.expanduser('~/.local/bin/claude'), '-p', '--model', model, '--effort', 'low', '--system-prompt', s, '--output-format', 'json', '--tools', '', '--no-session-persistence', '--setting-sources', '', '--strict-mcp-config', '--disable-slash-commands'], input=u, capture_output=True, text=True, timeout=900, env=env, cwd=EMPTY)
     j = json.loads(p.stdout); j = next(x for x in j if x['type'] == 'result') if isinstance(j, list) else j
     if j.get('is_error'): raise RuntimeError(str(j)[:300])
     return j['result'], dict(sec=time.time() - t, usd=j.get('total_cost_usd', 0), out=j['usage']['output_tokens'], inp=j['usage']['input_tokens'])
