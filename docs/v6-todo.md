@@ -15,6 +15,7 @@ Left:
 | A3 | **The key art:** the one big picture of the game | once the game is playable (pt 3792) |
 | A4 | **The game's logo:** Fort Misfits | once the game is playable (pt 3792) |
 | A5 | **The Steam page's pictures,** made from the key art | once the game is playable (pt 3792) |
+| A6 | **The Pasture as an indoor barn** (pt 4414): a new concept for its six tiers, then the rooms drawn again, with a picture for upper floors. Its names (Green Pasture, Lush Pasture, Ranch) say outdoors: to look at with it | to do |
 
 Not drawn, and nothing to draw: they follow an accepted screen (*Claude's reading*): "skip battle" (C11), the warning before building (C9), the switch for sharing art (C8), changing the flag later (the picker of the new company), the credits for music and fonts (a general dialog). A bedroom (C5) gets a picture once it is designed.
 
@@ -94,6 +95,7 @@ The game itself, from the accepted screens and rules. The designer's notes that 
 | C56 | **The Holiday Room, the Mail Room with retiring and the epilogue, memories, popups, cards or rows** (pts 4104 to 4234) | all accepted; every one has its page and its task: [v6-work.md](design/v6-work.md) section 1a |
 | C45 | **Who likes whom:** a list on the unit's page, read only, after RimWorld's social list; no concept art | rules: [Relations.md](design/v6-modules/Relations.md) part 10, "The list on the unit's page" (pts 3845, 4035) |
 | C63 | **Buildings that open at a Prestige tier** (pt 4371): Holiday Room, Mail Room, Training Hall, on top of the buildings they need; a cell in `content/fort/buildings.json`, grey in the tree with "Opens at Prestige tier N" | the build: folder 1; the numbers: with the balance; which building at which tier, as a reward of that tier: a table from folder 4 for the designer first |
+| C64 | **The Pasture on upper floors too** (pt 4414): `stands` of `pasture` in `content/fort/buildings.json` is `on-ground` today | folder 1; best together with A6's pictures |
 
 ### To release
 

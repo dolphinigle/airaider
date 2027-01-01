@@ -5,7 +5,7 @@ date: 2027-01-02
 status: running
 type: lab
 question: Does a land repainted in pieces make every room beautiful when that room fills the whole screen?
-verdict:
+verdict: accepted on the Taiga in summer; other lands to come
 decisions: [D-1103]
 commit:
 ---
@@ -31,8 +31,8 @@ The repainting in pieces works: nine meadow pieces fit the old painting with no 
 
 ## Verdict
 
-Open until the designer has seen the page.
+Accepted (D-1103 point 4413): "yes very good ... very clear even if i zoomed all the way in". Left: the other lands and seasons; counted by this method, about 40 pictures a land and season.
 
 ## The first page (2 January 2027)
 
-All 32 pieces drawn (none failed; likeness .90 to 1.00, shift 0) and joined by `work/build.py`; the page draws them in `new.js`. In Chrome: no errors, all pictures load. Found and mended: no grass between the new trees and the new meadow's ends at both sides of the fort (the old front's grass stands there now). `work/shots.mjs OUT mode:what:key …` takes pictures of the page; `work/all.py` makes the small whole fort. [The fort and its land, close up](https://claude.ai/artifact/SxSCTADm8ySXvx2AZrtvN6) waits for the designer.
+All 32 pieces drawn (none failed; likeness .90 to 1.00, shift 0) and joined by `work/build.py`; the page draws them in `new.js`. In Chrome: no errors, all pictures load. Found and mended: no grass between the new trees and the new meadow's ends at both sides of the fort (the old front's grass stands there now). `work/shots.mjs OUT mode:what:key …` takes pictures of the page; `work/all.py` makes the small whole fort. [The fort and its land, close up](https://claude.ai/artifact/SxSCTADm8ySXvx2AZrtvN6) is accepted.
