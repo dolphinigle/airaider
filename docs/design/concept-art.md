@@ -646,7 +646,7 @@ Playable: [The build screens](https://claude.ai/artifact/CZKV9Bf9bPEXoXrQBTaqo7)
 - **A line never runs through a building it does not belong to** (pt 2802; `mock/lines.mjs` checks it).
 - **The middle is the company's flag**, standing free, no circle (pt 2812); the red one is a stand-in (FT-143).
 - **All words are live text** (pt 2804).
-- **"Smithy built!"** (pt 2814): `screens/build-1-it-stands.jpg`. What it makes, who can work there, Look inside or Later; the company celebrates in vivid woodcuts left and right of the building. One pair of woodcuts serves every building, the building's own picture stands between them *(Claude's reading)*.
+- **"Smithy built!"** (pt 2814): `screens/build-1-it-stands.jpg`. What it makes, who can work there, Look inside or Later; the company celebrates in vivid woodcuts left and right of the building. One pair of woodcuts serves every building; between them stands the building's tier picture, `increase-tier/<building>-t<tier>`, not its room (4370).
 - **Faults of the painting, not of the design:** Smithy is painted in full colour (it is sepia), Infirmary and Garden keep a little green, and the band between Morale and Prestige has a gap.
 
 ### The Build layer and Decorate: notes for the v6 implementor
