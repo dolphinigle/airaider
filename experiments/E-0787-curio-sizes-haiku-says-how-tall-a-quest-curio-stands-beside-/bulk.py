@@ -51,11 +51,13 @@ def recall():
 
 
 recall()
-GATE, BUSY, STOP = threading.Condition(), [0], []
+GATE, BUSY, STOP, WRITING = threading.Condition(), [0], [], threading.Lock()
 
 
 def at_once():
-    """Fewer at a time when the machine is full."""
+    """Fewer at a time when the machine is full, or as many as raw/lanes says: it can be changed while this runs."""
+    try: return max(1, int((HERE / 'raw/lanes').read_text()))
+    except (OSError, ValueError): pass
     load = os.getloadavg()[0]
     return 14 if load < 30 else 11 if load < 60 else 8
 
@@ -272,7 +274,10 @@ def run(what):
         except Exception as wrong: print('failed', one['id'], repr(wrong)[:300], flush=True)
         with LOCK: done[0] += 1; number = done[0]
         if number % 100 == 0: print(time.strftime('%H:%M'), number, 'of', len(todo), what, '| load', round(os.getloadavg()[0]), '| usd', round(sum(got['usd'] for got in list(ANSWERS.values())), 2), flush=True)
-        if number % 200 == 0: write()
+        if number % 200 == 0 and WRITING.acquire(blocking=False):   # one at a time: after a restart the known ones fly by, and two writes took each other's file
+            try: write()
+            except Exception as wrong: print('not written', repr(wrong)[:300], flush=True)
+            finally: WRITING.release()
     random.Random(1).shuffle(todo)
     with ThreadPoolExecutor(16) as pool: list(pool.map(each, todo))
     print(time.strftime('%H:%M'), what, 'done:', len(todo), '| in sizes.json', len(write()), '| seconds', round(time.time() - START), flush=True)
