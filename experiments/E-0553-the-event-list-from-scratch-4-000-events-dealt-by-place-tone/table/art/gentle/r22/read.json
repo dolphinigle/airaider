@@ -1,0 +1,105 @@
+[
+ {
+  "id": "e7924-4",
+  "fault": "The messenger, a man whose horse is calmed and who is thankful for the truth, is missing from people; those behind are all women, so he would be absent or drawn as a woman.",
+  "set": {
+   "people": [
+    [
+     "Ingrid, the calm merc, stroking the nervous horse",
+     "northerner",
+     "woman",
+     "curvy",
+     ""
+    ],
+    [
+     "Varg, the honest one, pointing at the bad horseshoe",
+     "wolfkin",
+     "man",
+     "hunk",
+     "black wolf"
+    ],
+    [
+     "the thankful messenger, holding his horse's reins",
+     "westerner",
+     "man",
+     "lean",
+     ""
+    ]
+   ],
+   "view": "medium, the horse in the middle, its head and one raised hoof in sight, the three around it"
+  },
+  "serious": 3
+ },
+ {
+  "id": "e7991-1",
+  "fault": "The story has them shelling beans in the cookhouse, but the plan puts them outside on the back step, seen from the garden.",
+  "set": {
+   "place": "inside the cookhouse, at a plain wooden table with baskets of bean pods",
+   "view": "straight on, across the table",
+   "hour": "mild morning, soft misty light through the window"
+  },
+  "serious": 2
+ },
+ {
+  "id": "e7919-3",
+  "fault": "The trader, a man whose scale showed too little and who has to pay more, is missing from people; those behind are all women, so he would be absent or drawn as a woman.",
+  "set": {
+   "people": [
+    [
+     "Brugar, the calm one",
+     "orc",
+     "man",
+     "musclegut",
+     ""
+    ],
+    [
+     "Tigra, the distrustful one",
+     "catfolk",
+     "woman",
+     "voluptuous",
+     "tiger, long orange hair"
+    ],
+    [
+     "the embarrassed scrap trader, caught with his false scale",
+     "westerner",
+     "man",
+     "chubby",
+     ""
+    ]
+   ],
+   "view": "medium, the big scale in the middle, the two mercs on one side and the trader on the other"
+  },
+  "serious": 3
+ },
+ {
+  "id": "e6938-2",
+  "fault": "The statues that wake up and chase the guests are only scenery in the place; no living statue is among the people, so nobody is doing the chasing.",
+  "set": {
+   "place": "a terraced garden with overturned party tables and empty statue pedestals",
+   "people": [
+    [
+     "the rich lady, horrified",
+     "easterner",
+     "woman",
+     "voluptuous",
+     ""
+    ],
+    [
+     "a fleeing guest",
+     "catfolk",
+     "woman",
+     "curvy",
+     "cat, curled white hair"
+    ],
+    [
+     "a living grey stone temple statue, chasing the guests",
+     "westerner",
+     "woman",
+     "toned",
+     ""
+    ]
+   ]
+  },
+  "serious": 4
+ }
+]

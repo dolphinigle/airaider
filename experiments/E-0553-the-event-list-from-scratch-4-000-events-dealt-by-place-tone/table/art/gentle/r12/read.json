@@ -1,0 +1,43 @@
+[
+ {
+  "id": "n0730-1",
+  "fault": "The guard is drawn as a man, but the story never calls the guard he, and the cast says everybody except Azhar is a woman.",
+  "set": {
+   "people": [
+    [
+     "Azhar, the new thrall, perfectly calm",
+     "catfolk",
+     "man",
+     "bara",
+     "lion"
+    ],
+    [
+     "the puzzled guard",
+     "northerner",
+     "woman",
+     "toned",
+     ""
+    ]
+   ]
+  },
+  "serious": 4
+ },
+ {
+  "id": "e6547-2",
+  "fault": "The queen stands in her old home village hugging her neighbours, but in the story she is away in her new kingdom and sends the gold home by ship.",
+  "set": {
+   "place": "a royal harbour below a great palace",
+   "view": "from the quay, ship heaped with gold behind her",
+   "people": [
+    [
+     "the fisherwoman queen in her new crown, waving off a ship full of gold",
+     "westerner",
+     "woman",
+     "curvy",
+     ""
+    ]
+   ]
+  },
+  "serious": 3
+ }
+]

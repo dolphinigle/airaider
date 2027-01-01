@@ -1,0 +1,56 @@
+[
+ {
+  "id": "e2791-3",
+  "fault": "The captive at the table is a man, but the cast makes everybody except Torvald a woman, and the story never calls a captive \"he\".",
+  "set": {
+   "people": [
+    [
+     "Zahra, the cheerful merc with the soup",
+     "southerner",
+     "woman",
+     "voluptuous",
+     ""
+    ],
+    [
+     "Torvald, the former jailer in the doorway",
+     "northerner",
+     "man",
+     "bear",
+     ""
+    ],
+    [
+     "a smiling captive at the table",
+     "elf",
+     "woman",
+     "toned",
+     ""
+    ]
+   ]
+  },
+  "serious": 3
+ },
+ {
+  "id": "e6956-2",
+  "fault": "The story turns on ghouls digging up noble graves, but the plan has no ghoul anywhere, only the countess with a lantern.",
+  "set": {
+   "people": [
+    [
+     "the old countess in black, holding a lantern, watching in fear",
+     "westerner",
+     "woman",
+     "mature",
+     ""
+    ],
+    [
+     "a grey-skinned ghoul with long claws, digging up a noble grave",
+     "westerner",
+     "woman",
+     "slender",
+     ""
+    ]
+   ],
+   "view": "from behind a tombstone, the ghoul at the open grave in front, the countess further back"
+  },
+  "serious": 4
+ }
+]

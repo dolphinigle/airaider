@@ -1,0 +1,93 @@
+[
+ {
+  "id": "n0602-2",
+  "fault": "The story says of the recruit \"She has joined us\", but the plan shows the recruit as a man.",
+  "set": {
+   "people": [
+    [
+     "the proud new recruit",
+     "wolfkin",
+     "woman",
+     "toned",
+     "grey wolf, long grey hair"
+    ],
+    [
+     "the merc who welcomes her",
+     "southerner",
+     "man",
+     "hunk",
+     ""
+    ]
+   ]
+  },
+  "serious": 5
+ },
+ {
+  "id": "e8020-2",
+  "fault": "In the story Minka got up at noon, so she cannot still be asleep on the hay in the late afternoon.",
+  "set": {
+   "hour": "late morning, bright light through the boards"
+  },
+  "serious": 3
+ },
+ {
+  "id": "e3299-3",
+  "fault": "The cast makes everybody but Azhural a woman and the story calls no merc \"he\", but one merc pulling a face is a man.",
+  "set": {
+   "people": [
+    [
+     "Azhural, the perfect thrall",
+     "dragonkin",
+     "man",
+     "hunk",
+     "blue dragon, tail with a fin along the top"
+    ],
+    [
+     "a merc pulling a face",
+     "wolfkin",
+     "woman",
+     "toned",
+     "husky, short grey hair"
+    ],
+    [
+     "a merc pulling a face",
+     "southerner",
+     "woman",
+     "curvy",
+     ""
+    ]
+   ]
+  },
+  "serious": 3
+ },
+ {
+  "id": "e5707-3",
+  "fault": "The cast makes everybody but Halvard a woman and the story calls no robber \"he\", but the frightened robber is a man.",
+  "set": {
+   "people": [
+    [
+     "Halvard Millbane, the disappointed merc, in his late forties",
+     "northerner",
+     "man",
+     "mature",
+     ""
+    ],
+    [
+     "the laughing merc",
+     "wolfkin",
+     "woman",
+     "curvy",
+     "white wolf, short blonde hair"
+    ],
+    [
+     "a frightened robber",
+     "easterner",
+     "woman",
+     "toned",
+     ""
+    ]
+   ]
+  },
+  "serious": 3
+ }
+]

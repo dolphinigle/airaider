@@ -1,0 +1,41 @@
+[
+ {
+  "id": "n0474-3",
+  "fault": "The gate guard is drawn as a man, but the cast makes everybody except Azhar a woman, and the story never calls a guard \"he\".",
+  "set": {
+   "people": [
+    [
+     "Azhar, the new merc, shaking himself",
+     "catfolk",
+     "man",
+     "bara",
+     "lion"
+    ],
+    [
+     "a dripping gate guard",
+     "westerner",
+     "woman",
+     "thick",
+     ""
+    ]
+   ]
+  },
+  "serious": 3
+ },
+ {
+  "id": "e6879-1",
+  "fault": "The view looks up from far below, but the place is the crater rim with the small towns far below it; both cannot be seen in one picture, and the god would be tiny.",
+  "set": {
+   "view": "low, from the crater rim, the god towering, the towns small in the valley behind him"
+  },
+  "serious": 3
+ },
+ {
+  "id": "e7987-1",
+  "fault": "Haruto went up to the attic alone and came back with the book, but the picture has Cassiel up in the attic with him at the handover.",
+  "set": {
+   "place": "a small prayer corner in the fort, with a simple altar and the foot of the attic stairs beside it"
+  },
+  "serious": 3
+ }
+]

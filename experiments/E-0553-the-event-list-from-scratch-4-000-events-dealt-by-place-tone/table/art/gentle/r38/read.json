@@ -1,0 +1,202 @@
+[
+ {
+  "id": "n0179-4",
+  "fault": "The mercs carrying their wounded friend, the sight that made her choose us, are missing from people, and a view over her shoulder hides her face and the hand on her heart.",
+  "set": {
+   "view": "from the side, Sigrun near at the milestone, the mercs coming along the road",
+   "people": [
+    [
+     "Sigrun, the famous merc, watching with her hand on her heart",
+     "northerner",
+     "woman",
+     "voluptuous",
+     ""
+    ],
+    [
+     "a tired merc carrying her wounded friend on her back",
+     "orc",
+     "woman",
+     "muscular",
+     ""
+    ],
+    [
+     "the wounded friend, a bandaged leg, arms around the merc's neck",
+     "easterner",
+     "woman",
+     "slender",
+     ""
+    ]
+   ]
+  },
+  "serious": 3
+ },
+ {
+  "id": "n0179-5",
+  "fault": "The old merc is a man, but the story gives no sex and the cast says everybody else is a woman; the view also says both men.",
+  "set": {
+   "view": "from the side, both of them in full",
+   "people": [
+    [
+     "Haruto, the famous merc, waiting with a small bundle",
+     "easterner",
+     "man",
+     "hunk",
+     ""
+    ],
+    [
+     "the old merc, mouth open",
+     "westerner",
+     "woman",
+     "mature",
+     ""
+    ]
+   ]
+  },
+  "serious": 4
+ },
+ {
+  "id": "n0179-7",
+  "fault": "The captain is a man, but the story gives the captain no sex and the cast says everybody else is a woman.",
+  "set": {
+   "people": [
+    [
+     "Ragnulf, the famous merc, holding out his hand",
+     "wolfkin",
+     "man",
+     "bara",
+     "grey wolf"
+    ],
+    [
+     "the captain, hardly believing it",
+     "southerner",
+     "woman",
+     "toned",
+     ""
+    ]
+   ]
+  },
+  "serious": 4
+ },
+ {
+  "id": "n0179-9",
+  "fault": "The guard sharing a blanket is a man, but the story gives the guards no sex and the cast says everybody else is a woman.",
+  "set": {
+   "people": [
+    [
+     "Sobar, the famous merc, warming his hands",
+     "dragonkin",
+     "man",
+     "bara",
+     "crocodile, dark olive scales, a pale yellow belly, a heavy ridged tail"
+    ],
+    [
+     "a guard sharing her blanket",
+     "wolfkin",
+     "woman",
+     "toned",
+     "black wolf, long black hair"
+    ]
+   ]
+  },
+  "serious": 4
+ },
+ {
+  "id": "n0179-11",
+  "fault": "The old teacher is a man, but the story gives the teacher no sex and the cast says everybody else is a woman.",
+  "set": {
+   "people": [
+    [
+     "Leandro, the famous merc",
+     "catfolk",
+     "man",
+     "bara",
+     "lion"
+    ],
+    [
+     "his old teacher, beaming",
+     "orc",
+     "woman",
+     "mature",
+     ""
+    ]
+   ]
+  },
+  "serious": 4
+ },
+ {
+  "id": "n0179-12",
+  "fault": "The merc thanking her is a man, but the story names no man and the cast says everybody else is a woman.",
+  "set": {
+   "people": [
+    [
+     "Meilin, the famous merc, in a patched dress with two water buckets",
+     "easterner",
+     "woman",
+     "slender",
+     ""
+    ],
+    [
+     "a merc thanking her, cup in hand",
+     "northerner",
+     "woman",
+     "curvy",
+     ""
+    ]
+   ]
+  },
+  "serious": 4
+ },
+ {
+  "id": "e6451-2",
+  "fault": "The two brothers, on whom the whole story turns, are missing; a woman of the company stands in their place.",
+  "set": {
+   "people": [
+    [
+     "Zerina, the gregarious merc, laughing with a fresh loaf in her arms",
+     "dragonkin",
+     "woman",
+     "curvy",
+     "short copper hair, dark curved dragon horns and a thick teal dragon tail covered in smooth scales"
+    ],
+    [
+     "one brother, carrying one end of a long tray of bread, arguing",
+     "westerner",
+     "man",
+     "bear",
+     ""
+    ],
+    [
+     "the other brother, carrying the other end of the tray, arguing back",
+     "westerner",
+     "man",
+     "lean",
+     ""
+    ]
+   ]
+  },
+  "serious": 5
+ },
+ {
+  "id": "e5753-3",
+  "fault": "The traveller is a man, but the story gives the traveller no sex and the cast says everybody else is a woman.",
+  "set": {
+   "people": [
+    [
+     "Solveig, the merc, enjoying a pie",
+     "northerner",
+     "woman",
+     "plump",
+     ""
+    ],
+    [
+     "the traveller, turning in her chair",
+     "elf",
+     "woman",
+     "slender",
+     ""
+    ]
+   ]
+  },
+  "serious": 4
+ }
+]

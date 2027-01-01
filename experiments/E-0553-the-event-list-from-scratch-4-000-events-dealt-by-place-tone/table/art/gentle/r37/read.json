@@ -1,0 +1,63 @@
+[
+ {
+  "id": "n0163-1",
+  "fault": "The ghost the story turns on is missing: Grom sits alone, with nobody to listen to.",
+  "set": {
+   "people": [
+    [
+     "Grom, the patient listener",
+     "orc",
+     "man",
+     "bara",
+     ""
+    ],
+    [
+     "the ghost of the mill, pale and see-through, telling her sorrows",
+     "westerner",
+     "woman",
+     "slender",
+     ""
+    ]
+   ]
+  },
+  "serious": 4
+ },
+ {
+  "id": "e6906-1",
+  "fault": "The dead hero is nowhere in the plan, so the picture shows only an ordinary rowing trip, not his last voyage.",
+  "set": {
+   "place": "a carved longship on a grey fjord, the old hero lying in state amidships under a fur cloak, his shield and sword on his chest"
+  },
+  "serious": 3
+ },
+ {
+  "id": "n0894-2",
+  "fault": "The two thralls at the door are men, but the cast wants everybody else to be a woman and the story calls neither of them he.",
+  "set": {
+   "people": [
+    [
+     "Sunniva, calmly lying down to sleep",
+     "northerner",
+     "woman",
+     "curvy",
+     ""
+    ],
+    [
+     "a whispering thrall at the door",
+     "catfolk",
+     "woman",
+     "slender",
+     "snow leopard, long white hair"
+    ],
+    [
+     "the second thrall, beckoning",
+     "easterner",
+     "woman",
+     "toned",
+     ""
+    ]
+   ]
+  },
+  "serious": 4
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "id": "e6952-2",
+  "fault": "The story turns on angry spirits chasing the women from the well, but the plan shows no spirits, so the women run from nothing.",
+  "set": {
+   "view": "the women running towards us, angry glowing see-through spirits rushing after them from the well behind"
+  },
+  "serious": 3
+ },
+ {
+  "id": "n0365-3",
+  "fault": "The shivering gate guard is a man, but the story does not call the guard \"he\" and the cast says everybody except Eirik is a woman.",
+  "set": {
+   "people": [
+    [
+     "Eirik, the new merc",
+     "northerner",
+     "man",
+     "hunk",
+     ""
+    ],
+    [
+     "a shivering gate guard in a thick cloak",
+     "southerner",
+     "woman",
+     "slender",
+     ""
+    ]
+   ]
+  },
+  "serious": 3
+ },
+ {
+  "id": "n0200-3",
+  "fault": "The friend telling the joke is a man, but the story does not call any friend \"he\" and the cast says everybody except Rafiq is a woman.",
+  "set": {
+   "people": [
+    [
+     "Rafiq, his face healed and bare, helpless with laughter",
+     "southerner",
+     "man",
+     "hunk",
+     ""
+    ],
+    [
+     "a friend telling the joke",
+     "elf",
+     "woman",
+     "slender",
+     ""
+    ],
+    [
+     "a laughing friend",
+     "catfolk",
+     "woman",
+     "voluptuous",
+     "tiger, short orange hair"
+    ]
+   ]
+  },
+  "serious": 3
+ },
+ {
+  "id": "n0055-3",
+  "fault": "The story says the men of the squad lined up the swords, but the squad members behind would be drawn as women.",
+  "set": {
+   "behind": "nobody",
+   "others": []
+  },
+  "serious": 2
+ }
+]

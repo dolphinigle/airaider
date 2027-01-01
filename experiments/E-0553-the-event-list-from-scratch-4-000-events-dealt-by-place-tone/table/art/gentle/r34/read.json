@@ -1,0 +1,20 @@
+[
+ {
+  "id": "e6940-1",
+  "fault": "The story turns on golems that will not stop digging, but the plan has no golem anywhere (not in place, people or behind), so the ditch would be drawn without its diggers. The ditch also already reaches the steps, while the story says it has only almost reached the house.",
+  "set": {
+   "place": "a country house garden, big clay golems with glowing runes digging a huge ditch that has almost reached the house steps",
+   "view": "from inside the ditch, looking up past the digging golems to the two men at its edge, the house behind them"
+  },
+  "serious": 4
+ },
+ {
+  "id": "e6940-2",
+  "fault": "The story turns on iron golems pounding on the wall, but the plan has no golem anywhere (not in place, people or behind), so the wall would seem to crack by itself and the threat is missing.",
+  "set": {
+   "place": "a rose garden behind a cracking stone wall, huge iron golems pounding on it from the other side, their heads and fists showing above it and through a gap",
+   "view": "wide, the two women in front, the wall and the iron golems towering behind them"
+  },
+  "serious": 4
+ }
+]

@@ -4,7 +4,10 @@ The painter gets the scene, not the story: the story's words are for the player,
 import json, os, re, sys
 import art_lean as A
 O = A.D + 'ritual/'; P = 'raw/ritual/prompts/'; R = json.load(open(O + 'samples.json'))
-def look(p): return A.beast(p[1], p[2], p[4]) if p[1] in A.ANIMAL else A.AP.SEEN[p[1]].format(g=p[2]) + (f', {p[4]}' if p[4] else '')
+def look(p):  # southerners and westerners by unit-art.md (4295)
+    if p[1] == 'southerner': return f"{'an olive-skinned' if 'editerranean' in p[4] else 'a brown-skinned'} southern {p[2]}" + (f', {p[4]}' if p[4] else '')
+    if p[1] == 'westerner': return f'a fair-skinned European {p[2]}' + (f', {p[4]}' if p[4] else '')
+    return A.beast(p[1], p[2], p[4]) if p[1] in A.ANIMAL else A.AP.SEEN[p[1]].format(g=p[2]) + (f', {p[4]}' if p[4] else '')
 # sexy and artistic (the designer, 1 January): the shared style's setting and light lines, which bring banners, maps and helmets, give way to an intimate place, for these pictures only
 STYLE = re.sub(r'Setting:.*\nLighting:.*', 'Setting: An intimate, uncluttered place, rich dark colours, soft out of focus behind the couple.\nLighting: Sensual low light: a warm glow sliding over skin and muscle, a bright rim along the bodies, deep velvety shadows, a little haze in the air.', A.AP.STYLE); assert 'Sensual low light' in STYLE
 TONE = 'They are a married couple, two grown adults in their thirties, very attractive and deeply in love: a hot, sensual and artistic picture, composed like a fine art painting of two lovers: long flowing lines through both bodies, still safe for work. Nothing explicit: what must be covered is covered, as the scene says.'
@@ -21,4 +24,4 @@ if __name__ == '__main__':
     else:
         os.makedirs(P, exist_ok=True); [open(f"{P}{r['id']}.txt", 'w').write(prompt(r)) for r in R]
         json.dump([dict(id=r['id'], concept=f"{r['title']}: {r['text']}", artConcept=f"{r['scene']} {'; '.join(', '.join(filter(None, p)) for p in r['people'])}; {r['hour']}; {r['view']}") for r in R], open(O + 'gate.json', 'w'), ensure_ascii=False, indent=1)
-        json.dump(dict(table='gate.json', reader='Claude; the samples the designer ordered', pilot=dict(ids=[r['id'] for r in R], point=4301, words='then pilot 4 when done')), open(O + 'art-table.json', 'w')); print(len(R), 'prompts')
+        json.dump(dict(table='gate.json', reader="Claude. The designer saw all stories and twelve pictures, not this table of scenes: asked 'Are these four good, apart from redrawing the birth? If so, I'll write the scenes for the other 258 pictures and draw them', they answered with the words below (point 4303)", approved=dict(point=4303, words='the rest looks fine')), open(O + 'art-table.json', 'w')); print(len(R), 'prompts')
