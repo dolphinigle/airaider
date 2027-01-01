@@ -6,16 +6,26 @@ namespace Misfits.Fort;
 /// <summary>What stands where, and how it gets there.</summary>
 public static class Constructing
 {
-    /// <summary>The start of a fort: the ground is open, the gate in the middle of it, the others from the left, and the last one upstairs beside the gate.</summary>
+    /// <summary>The start of a fort: the ground is open and one place upstairs beside the gate; the gate is in the middle, the others at its left, and whoever finds no room there is upstairs.</summary>
     public static void Found(this Change change, Seq<Key<BuildingKind>> buildings)
     {
         FortNumbers fort = change.Now.The<FortNumbers>();
         foreach (int column in Enumerable.Range(0, fort.Columns)) change.OpenUp(new(column, Spot.Ground));
+        Spot upstairs = new(fort.Middle - 1, Spot.Ground + 1);
+        change.OpenUp(upstairs);
         Key<BuildingKind>[] others = [.. buildings.Where(kind => change.Now.Def(kind).Stands != Stands.InTheMiddle)];
         foreach (Key<BuildingKind> gate in buildings.Except(others)) change.Place(gate, tier: 1, new(fort.Middle, Spot.Ground));
-        for (int number = 0; number < others.Length; number++)
-            change.Place(others[number], tier: 1, number == others.Length - 1 ? new(fort.Middle - 1, Spot.Ground + 1) : new(number < fort.Middle ? number : number + 1, Spot.Ground));
+        int first = Math.Max(0, fort.Middle - others.Length);
+        for (int number = 0; number < others.Length; number++) change.Place(others[number], tier: 1, number < fort.Middle ? new(first + number, Spot.Ground) : upstairs);
     }
+
+    /// <summary>It can't be built until somebody opens it.</summary>
+    public static void Close(this Change change, Key<BuildingKind> building, Line until) => change.Put(FortState.Closed, building, new(until));
+
+    public static void Open(this Change change, Key<BuildingKind> building) => change.Drop(FortState.Closed, building);
+
+    /// <summary>None: it is open.</summary>
+    public static Line? ClosedUntil(this Reading reading, Key<BuildingKind> building) => reading.Row(FortState.Closed.Table, building)?.Until;
 
     /// <summary>Puts it there without a price, and opens the place for it: the building, or one more room of it.</summary>
     /// <param name="tier">Of the building. One that stands has its own.</param>
@@ -83,6 +93,7 @@ public static class Constructing
     private static Refusal? WhyNotBuild(Reading reading, Build build)
     {
         if (reading.Standing(build.Building) is not null) return Refusal.Because("fort/stands-already", ("building", reading.BuildingName(build.Building)));
+        if (reading.ClosedUntil(build.Building) is { } until) return new(until);
         foreach (Seq<Key<BuildingKind>> anyOf in reading.Def(build.Building).Needs)
             if (!anyOf.Any(needed => reading.Standing(needed) is not null))
                 return Refusal.Because("fort/needs-first", ("buildings", anyOf.Select(reading.BuildingName).Aggregate((first, next) => Line.Of("fort/or", ("first", first), ("next", next)))));

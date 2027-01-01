@@ -18,14 +18,17 @@ public sealed class TestGame
 
     public TestGame(params IEnumerable<Module> modules) : this(new Rules(Content, [.. modules, new TryingModule()])) { }
 
+    private const ulong Usual = 7;
+
     private TestGame(Rules rules, GameState? at = null)
     {
         _rules = rules;
-        Now = _rules.Read(at ?? _rules.Start(seed: 7));
+        Now = _rules.Read(at ?? _rules.Start(Usual));
     }
 
     /// <summary>A new game by the same rules. Reading all content takes far longer than a test.</summary>
-    public TestGame Again() => new(_rules);
+    /// <param name="seed">With another seed everything that is left to chance comes otherwise.</param>
+    public TestGame Again(ulong seed = Usual) => new(_rules, _rules.Start(seed));
 
     /// <summary>Another game that begins where this one is now. What was worked out here isn't known there. Tests that run side by side may copy the same one.</summary>
     public TestGame Copy()

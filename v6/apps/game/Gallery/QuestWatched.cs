@@ -46,12 +46,12 @@ internal sealed partial class KitTrial
     }
 
     /// <returns>A folder of its own, with the company "quest" in it.</returns>
-    private static string SavedIn(string name)
+    private static string SavedIn(string name, string of = "quest")
     {
-        string folder = Path.Combine(Path.GetTempPath(), "misfits-kit-quest", name), company = Path.Combine(folder, "saves", "quest");
+        string folder = Path.Combine(Path.GetTempPath(), "misfits-kit-quest", name), company = Path.Combine(folder, "saves", of);
         if (Directory.Exists(folder)) Directory.Delete(folder, recursive: true);
         Directory.CreateDirectory(company);
-        File.Copy(SomeCompany.SaveOf("quest"), Path.Combine(company, "now.save"));
+        File.Copy(SomeCompany.SaveOf(of), Path.Combine(company, "now.save"));
         return folder;
     }
 

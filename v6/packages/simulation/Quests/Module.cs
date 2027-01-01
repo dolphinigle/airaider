@@ -28,6 +28,7 @@ public sealed class QuestsModule : Module
 
     /// <summary>In the new week: after whatever wants something of the board.</summary>
     public static readonly Step DealBoard = new("the board is dealt", Boards.Deal, ThrowsDice: true);
+    public static readonly Step DealFirstBoard = new("the first board is dealt", Boards.DealTheFirst, ThrowsDice: true);
 
     /// <summary>One each, once the squad has left. When the last of them comes, they are on their way home.</summary>
     public static IEnumerable<Step> Rooms(Reading reading) => reading.Rooms();

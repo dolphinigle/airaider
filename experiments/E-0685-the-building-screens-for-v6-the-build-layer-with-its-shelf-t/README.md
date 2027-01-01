@@ -68,3 +68,5 @@ The Build layer shows a bare fort, nobody and no decorations in it; a ninth stat
 Claude's own, for the designer to judge: the shelf, the "who works here?" on the reveal, the pale drawing. Sample numbers. Not shown: taking an empty place down again (FT-139), choosing between two forts of different size, a full fort of 85 places.
 
 **After round 18 (point 2855): demolish.** A pressed building or an empty place has a small button beside the question at the top right, asked twice; no animation. The mock's own foundations at the start cannot be taken down there (the painted fort stands behind them), only opened ones.
+
+**The side quests' small notes (2 January 2027, for folder 3):** ten landscape papers and the red ribbon of a new one, in the hand of the notices: `prompts/side-*.txt`, `draw.sh` with the notice and the plain note attached, `cut_side.py file` puts them into assets `v6/quest-ui`. Haiku: all empty, middles light, no fringe; the ornament of four reaches a little past the sheet, as on the large notices.

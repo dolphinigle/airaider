@@ -165,6 +165,17 @@ public sealed class DoingsTests
         Assert.Equal((Star.Of(4), people), (find.Star, _game.Now.Unit(find.Unit!.Value).People));
     }
 
+    /// <summary>The picture of each telling shows a man or a woman, and one of the two surely leads.</summary>
+    [Fact]
+    public void WhoComesIsAsThePictureShowsThem()
+    {
+        NewsStory story = _game.Tells("e8431");
+        Seq<Gender> shown = _game.Now.Def(story.Event).Stories[story.Story - 1].Brings;
+        Find[] come = [.. _game.Now.Unopened()];
+        Assert.Equal(shown, come.Select(find => find.Leans.OfType<GenderLean>().Single().Gender));
+        Assert.Contains(new SkillLean(_game.Now.The<FindNumbers>().Sure, new("leadership"), Star.Of(2)), come[0].Leans);
+    }
+
     [Fact]
     public void AnItemIsABookOfItsSkillAndStars()
     {
@@ -331,7 +342,7 @@ public sealed class DoingsTests
     private TestGame OfLevel(int level)
     {
         TestGame game = Company.New().HasReadAll();
-        Prestige.Tier tier = Prestige.Ladder.Tiers(game.Now)[level - 1];
+        Prestige.Tier tier = Prestige.Ladder.Tiers(game.Now)[level];
         game.IsKnown((int)Math.Ceiling(game.Now.Def(tier.From!.Value).At.Hundredths / 100.0));
         Assert.Equal(level, game.Now.WorldLevel());
         return game;

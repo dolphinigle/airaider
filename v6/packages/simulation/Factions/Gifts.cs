@@ -72,5 +72,5 @@ public static class Gifts
             ? Refusal.Because("factions/no-blueprint-of-people") : null);
     }
 
-    private static Source From(Reading reading, Key<Faction> faction) => new(Line.Of("factions/gift", ("faction", reading.NameOf(faction))), WeWereThere: false);
+    private static Source From(Reading reading, Key<Faction> faction) => new(Line.Of("factions/gift", ("faction", reading.NameOf(faction))), WeWereThere: false) { Giver = faction.Name };
 }

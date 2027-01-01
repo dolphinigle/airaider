@@ -19,6 +19,8 @@ internal sealed class Draft(Dice dice, Origin origin, Key<Difficulty> difficulty
     public Line? Says { get; set; }
     public Seq<Finds.Loot>? Loot { get; set; }
     public Seq<Finds.Loot> Besides { get; set; } = [];
+    /// <summary>Besides those its difficulty brings.</summary>
+    public Seq<Key<FoeMod>> Mods { get; init; } = [];
 
     public Place Place { get; set; } = null!;
     public Key<Weather> Weather { get; set; }

@@ -5,6 +5,7 @@ using Misfits.Factions;
 using Misfits.Fort;
 using Misfits.Modules;
 using Misfits.Quests;
+using Misfits.Prestige;
 using Misfits.Stock;
 using Misfits.Testing;
 using Misfits.Units;
@@ -37,9 +38,28 @@ public static class Company
         {
             change.Found([Dormitory, WorkYard, new("gate"), new("war-room")]);
             foreach (Key<BuildingKind> building in more.Prepend(Prison)) change.Build(building);
+            change.HasHadItsFirstWeek();
         });
         return game;
     }
+
+    /// <summary>What the gate brings is paid, and nobody waits for it.</summary>
+    public static void HasHadItsFirstWeek(this Change change)
+    {
+        change.Put(PrestigeState.Rungs, change.Now.Rungs()[0].Key, new(change.Now.Week(), IsWaiting: false));
+        Counting.CountNow(change);
+    }
+
+    /// <summary>The step of the ladder that stands at so much is reached, and has given what it gives.</summary>
+    public static void HasReached(this Change change, int prestige)
+    {
+        Key<Rung> rung = change.Now.Rungs().Single(one => one.At == Amount.Of(prestige)).Key;
+        change.Put(PrestigeState.Rungs, rung, new(change.Now.Week(), IsWaiting: false));
+        change.Tell(new RungReached(rung, IsWaiting: false));
+    }
+
+    /// <summary>Both steps of Auto are bought, though the building's tier wouldn't allow it yet. It isn't on.</summary>
+    public static void HasAutoWithLimits(this Change change, Key<BuildingKind> building) => change.Put(FortState.Buildings, building, change.Now.Standing(building)! with { AutoLevel = 2 });
 
     /// <summary>The same, with this building at this tier, and enough gold and Prestige for everything.</summary>
     public static TestGame With(Key<BuildingKind> building, int tier, params Key<UpgradeKind>[] upgrades)

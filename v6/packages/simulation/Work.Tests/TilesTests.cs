@@ -70,6 +70,7 @@ public sealed class TilesTests
         TestGame game = New(Farm);
         game.Works(Farmer, 3);
         game.Hold(("vegetables", 38));
+        game.Do(change => change.HasAutoWithLimits(Farm));
         game.Must(new MakeUntil(Farm, new("vegetables"), Much(40)));
         Assert.Equal((new Share(38_100), Much(2), TileStop.Reached), (game.TilesOf(Farm)[0].Filled, game.TilesOf(Farm)[0].Makes, game.TilesOf(Farm)[0].Stop));
         Assert.Equal(Share.None, game.TilesOf(Farm)[1].Filled);
@@ -130,10 +131,11 @@ public sealed class TilesTests
         TestGame game = New(Farm);
         Assert.Equal("work/cant-make", game.Refused(new Paint(Farm, 0, new("farm/flax"))));
         Assert.Equal("work/cant-make", game.Refused(new Paint(Farm, 0, new("tailor/linen"))));
+        Assert.Equal("work/auto-not-bought", game.Refused(new SetAuto(Farm, IsAuto: true)));
         Assert.Equal("work/no-such-tile", game.Refused(new Paint(Farm, 2, new("farm/vegetables"))));
+        game.Do(change => change.HasAutoWithLimits(Farm));
         Assert.Equal("work/cant-make", game.Refused(new MakeUntil(Farm, new("flax"), Much(3))));
         Assert.Equal("work/less-than-nothing", game.Refused(new MakeUntil(Farm, new("vegetables"), Much(-1))));
-        Assert.Equal("work/auto-not-bought", game.Refused(new SetAuto(Farm, IsAuto: true)));
     }
 
     [Fact]
@@ -154,6 +156,7 @@ public sealed class TilesTests
         TestGame game = With(Farm, 2, new("farm/flax"), new("farm/grain"), new("farm/fruit"));
         game.Hold(("gold", 1000));
         game.Must(new BuyAuto(Farm));
+        game.Do(change => change.HasAutoWithLimits(Farm));
         game.Works(Farmer, 3);
         foreach (string good in new[] { "vegetables", "flax", "grain", "fruit" }) game.Must(new MakeUntil(Farm, new(good), Much(3)));
         int missing = game.Now.MissingTiles(Farm);

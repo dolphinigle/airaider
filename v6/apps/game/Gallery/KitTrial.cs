@@ -36,7 +36,10 @@ internal sealed partial class KitTrial(Node on, KitTools kit, OpenThings open)
 
     private async Task All()
     {
-        foreach (Func<Task> part in new[] { Buttons, Lists, Tooltips, SavingAndLoading, PopupGoesBack, AGame, AQuest, AChosenQuest })
+        string[] only = OS.GetCmdlineUserArgs();
+        Func<Task>[] parts = [Buttons, Lists, Tooltips, SavingAndLoading, PopupGoesBack, AGame, AYoungFort, Vacation, AQuest, AChosenQuest];
+        // Behind --try the parts that are wanted, or all of them.
+        foreach (Func<Task> part in parts.Where(part => !parts.Any(one => only.Contains(one.Method.Name)) || only.Contains(part.Method.Name)))
         {
             try { await part(); }
             catch (Exception broken)
@@ -56,12 +59,7 @@ internal sealed partial class KitTrial(Node on, KitTools kit, OpenThings open)
         string folder = Path.Combine(Path.GetTempPath(), "misfits-kit-game");
         if (Directory.Exists(folder)) Directory.Delete(folder, recursive: true);
         (Control ground, OpenGame game) = await Opened(folder);
-        await MovingPeople((FortPage)ground.FindChildren("*", owned: false).First(node => node is FortPage), game);
-        await Building((FortPage)ground.FindChildren("*", owned: false).First(node => node is FortPage), game);
-        await AllJobs((FortPage)ground.FindChildren("*", owned: false).First(node => node is FortPage), game);
-        await Inside((FortPage)ground.FindChildren("*", owned: false).First(node => node is FortPage), game);
-        await Asking(game);
-        await PressingAnUpgrade(game);
+        await TheFirstRoom(PageOn(ground), game);
         WoodenBoard board = (WoodenBoard)ground.FindChildren("*", owned: false).First(node => node is WoodenBoard);
         for (int week = 1; week <= Weeks; week++)
         {
@@ -83,6 +81,21 @@ internal sealed partial class KitTrial(Node on, KitTools kit, OpenThings open)
             ground.QueueFree();
         }
     }
+
+    /// <summary>In the second week there are a few people and a yard for them to work in.</summary>
+    private async Task AYoungFort()
+    {
+        (Control ground, OpenGame game) = await Opened(SavedIn("young", of: "young"));
+        FortPage page = PageOn(ground);
+        foreach (Func<FortPage, OpenGame, Task> part in new[] { MovingPeople, Building, AllJobs, Inside }) await part(page, game);
+        await Asking(game);
+        await PressingAnUpgrade(game);
+        game.Leave();
+        ground.QueueFree();
+        await Settle();
+    }
+
+    private static FortPage PageOn(Control ground) => (FortPage)ground.FindChildren("*", owned: false).First(node => node is FortPage);
 
     /// <summary>The game goes on from the last save in the folder, or a company is founded.</summary>
     private async Task<(Control, OpenGame)> Opened(string folder)

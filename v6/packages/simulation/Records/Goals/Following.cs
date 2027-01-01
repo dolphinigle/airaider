@@ -15,8 +15,8 @@ internal enum Counting
 /// <param name="Followed">In the order in which the player took them.</param>
 /// <param name="Called">The moment of their card has come.</param>
 /// <param name="Shown">Their card has opened by itself. It does so once.</param>
-/// <param name="Families">Those with a moment of their own, once it has come.</param>
-internal sealed record GoalsHere(Counting Count, Seq<Key<Goal>> Followed, Seq<Key<Goal>> Called, Seq<Key<Goal>> Shown, Seq<Key<GoalFamily>> Families);
+/// <param name="Later">Their card could open, but another one did at the same moment.</param>
+internal sealed record GoalsHere(Counting Count, Seq<Key<Goal>> Followed, Seq<Key<Goal>> Called, Seq<Key<Goal>> Shown, Seq<Key<Goal>> Later);
 
 /// <summary>Of one goal. An earlier company may have brought them.</summary>
 internal sealed record StepsDone(Seq<string> Names);
@@ -49,7 +49,7 @@ public static class Following
     public static void BeginGoals(this Change change, IEnumerable<(Key<Goal> Goal, Seq<string> Steps)> before)
     {
         foreach ((Key<Goal> goal, Seq<string> steps) in before) change.Put(RecordState.Steps, goal, new(steps));
-        change.Set(RecordState.Goals, new(Counting.FromNowOn, change.Now.Defs<Goal>().Where(goal => goal.FromStart && !change.Now.IsDone(goal.Key)).Select(goal => goal.Key).ToSeq(), Called: [], Shown: [], Families: []));
+        change.Set(RecordState.Goals, new(Counting.FromNowOn, change.Now.Defs<Goal>().Where(goal => goal.FromStart && !change.Now.IsDone(goal.Key)).Select(goal => goal.Key).ToSeq(), Called: [], Shown: [], Later: []));
     }
 
     internal static GoalsHere Goals(this Reading reading) => reading.Of(RecordState.Goals.Part);
@@ -64,19 +64,27 @@ public static class Following
         change.Tell(new GoalDone(goal));
     }
 
-    /// <summary>At most one card a week, and none for what is done already. It is followed if there is room.</summary>
-    internal static void OpenACard(Change change)
+    /// <summary>A card opens at its moment, but never two at once: the others wait for the next week. None opens for what is done already. It is followed if there is room.</summary>
+    internal static void OpenACard(this Change change)
     {
         Reading now = change.Now;
         GoalsHere goals = now.Goals();
-        if (now.OpenGoals().FirstOrDefault(goal => goals.Called.Contains(goal.Key) && !goals.Shown.Contains(goal.Key)) is not { Key: var next }) return;
-        change.Set(RecordState.Goals, goals with { Shown = [.. goals.Shown, next] });
+        Key<Goal>[] due = [.. goals.Called.Where(goal => !goals.Shown.Contains(goal) && !goals.Later.Contains(goal)).Select(now.Def).Where(goal => now.WhyNotOpen(goal) is null).OrderBy(goal => goal.Order).Select(goal => goal.Key)];
+        if (due is not [var next, .. var others]) return;
+        change.Set(RecordState.Goals, goals with { Shown = [.. goals.Shown, next], Later = [.. goals.Later, .. others] });
         if (now.WhyNotFollow(next) is null) change.Follow(next);
         change.Tell(new GoalOpened(next));
     }
 
+    /// <summary>A new week: what waited for it opens, again one at a time.</summary>
+    internal static void OpenWhatWaited(Change change)
+    {
+        if (change.Now.Goals() is { Later.Count: > 0 } goals) change.Set(RecordState.Goals, goals with { Later = [] });
+    }
+
     internal static void Add(Registry to)
     {
+        to.Condition<GoalIsDone>((reading, asked, _) => reading.IsDone(asked.Goal));
         to.Command<FollowGoal>((reading, follow) => reading.WhyNotFollow(follow.Goal), (change, follow) => change.Follow(follow.Goal));
         to.Command<DropGoal>((reading, drop) => reading.FollowedGoals().Contains(drop.Goal) ? null : Refusal.Because("records/goal-not-followed"), (change, drop) => change.Drop(drop.Goal));
         to.Offer<Key<Goal>>((reading, goal) => [reading.FollowedGoals().Contains(goal) ? new DropGoal(goal) : new FollowGoal(goal)]);
@@ -90,7 +98,7 @@ public static class Following
     {
         if (reading.IsDone(goal.Key)) return Refusal.Because("records/goal-done");
         bool isOpen = goal.After.All(reading.IsDone) && (!goal.HiddenUntilThen || reading.Goals().Called.Contains(goal.Key))
-            && (reading.Def(goal.Family).OpensWhen.Count == 0 || reading.Goals().Families.Contains(goal.Family));
+            && reading.Holds(goal.OpensWhen, Cast.Nobody);
         return isOpen ? null : Refusal.Because("records/goal-not-open");
     }
 

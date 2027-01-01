@@ -161,8 +161,7 @@ public sealed class InsideTests
         game.Must(Tiles(game).Auto.Buy!.Does!);
         Assert.Equal((1, true), (Tiles(game).Auto.Level, Tiles(game).Auto.IsOn));
         game.Must(Tiles(game).May(0, false));
-        game.Must(Tiles(game).Until(0, Amount.Of(30)));
-        Assert.Equal((false, Amount.Of(30)), (Tiles(game).Brushes[0].Auto.May, Tiles(game).Brushes[0].Auto.Until));
+        Assert.False(Tiles(game).Brushes[0].Auto.May);
     }
 
     /// <summary>One is bought after the other: pressing the second must not sell the first.</summary>
@@ -176,6 +175,10 @@ public sealed class InsideTests
         Assert.NotEqual(Autos()[0].Price, Autos()[1].Price);
         game.Must(Autos()[0].Does!);
         Assert.Equal([UpgradeState.Bought, UpgradeState.CanBuy], Autos().Select(one => one.State));
+        game.Refused(Tiles(game).Until(0, Amount.Of(30)));
+        game.Must(Autos()[1].Does!);
+        game.Must(Tiles(game).Until(0, Amount.Of(30)));
+        Assert.Equal(Amount.Of(30), Tiles(game).Brushes[0].Auto.Until);
 
         UpgradeView[] Autos() => [.. game.Now.UpgradesView(Farm).Tiers.SelectMany(tier => tier.Upgrades).Where(one => one.Sort == UpgradeSort.Auto)];
     }

@@ -36,7 +36,7 @@ internal static class Leaving
         if (quest.Origin == Origin.AtHome) yield return moments.FortAttacked;
         if (moments.ByDifficulty.TryGetValue(quest.Difficulty, out Key<Moment> hard)) yield return hard;
         if (quest.Conditions.Any(one => moments.Strange.Contains(one.What))) yield return moments.StrangeTime;
-        if (quest.Mods.Count > 0) yield return moments.ToughFoes;
+        if (quest.Mods.Any(mod => now.Def(mod).Group != FoeModGroup.Easier)) yield return moments.ToughFoes;
         if (Danger(now, moments, walk) is { } danger) yield return danger;
         if (quest.Odd is { Skill: { } skill }) yield return skill == now.FightsWith(unit) ? moments.WantsMySkill : moments.WantsAnotherSkill;
         if (quest.Odd is { People: { } people }) yield return people == now.Unit(unit).People ? moments.WantsMyPeople : moments.WantsOthers;

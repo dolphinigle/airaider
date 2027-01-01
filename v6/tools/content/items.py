@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """The sixteen kinds of items and the 22 battle items: v5's lists, the plain names of Items.md, worths by the paper's levels."""
+import json
 import math
 
-from rows import experiment, hundredths, key, share, star, stop, v5, write_balance, write_rows, write_words
+from rows import CONTENT, experiment, hundredths, key, share, star, stop, v5, write_balance, write_rows, write_words
 
 V5 = v5()
 LOOT = V5['params']['loot']
@@ -131,7 +132,7 @@ def rarities_of(old, stars):
 
 
 def numbers():
-    write_rows('items/numbers.json', [{'key': 'items', 'sellShare': share(INVENTORY['sellShare']), 'firstGift': RARITY_KEYS[INVENTORY['giftTier']]}], expect=1)
+    write_rows('items/numbers.json', [{'key': 'items', 'sellShare': share(INVENTORY['sellShare'])}], expect=1)
     write_balance('items/numbers', {'items': {'battleItemWork': [share(work) for work in V5['params']['quest']['itemWp']]}})
 
 
@@ -148,7 +149,9 @@ def items():
         worths[one] = {'worths': [hundredths(worth) for worth in by_star.values()]}
         words[one] = says
     write_rows('items/items.json', rows, expect=16, may_be_empty=['stars'])
-    write_words('items/items.json', words)
+    # What each does is written there by hand, and stays.
+    was = json.loads((CONTENT / 'text/en/items/items.json').read_text())
+    write_words('items/items.json', {one: {**was.get(one, {}), **says} for one, says in words.items()})
     write_balance('items/items', worths)
 
 

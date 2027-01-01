@@ -17,6 +17,7 @@ public static class Printed
         "scribe-week", "scribe-0", "scribe-1", "scribe-2", "scribe-3", "scribe-4", "scribe-5", "scribe-6", "scribe-7", "scribe-8", "scribe-9",
         "old-paper", "old-paper-year", "parchment", "cat", "sign", "pennant", "medallion", "plate", "ribbon-blue", "ribbon-cream",
         "divider-coins", "divider-castle", "divider-tools", "divider-cart", "divider-chain", "divider-book", "divider-logs", "divider-down",
+        "fortune-wheel", "fortune-procession", "button-open",
         "scene-tavern", "scene-castle", "scene-forest", "scene-dog", "scene-gate", "scene-road", "scene-yard",
     ];
     private static readonly Dictionary<string, Texture2D> Made = [];

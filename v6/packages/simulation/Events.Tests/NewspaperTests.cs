@@ -69,7 +69,7 @@ public sealed class NewspaperTests
     public void WhatWasHeldBackComesWithItsStory()
     {
         _game.Do(change => change.SettleAt(change.Now.Defs<Quests.Place>().First(place => change.Now.CantSettle(place.Key) is null).Key));
-        Tier second = _game.Now.Tiers()[1];
+        Tier second = _game.Now.Tiers()[2];
         _game.Hold(("prestige", 0));
         _game.RewardWaits(second);
         _game.Do(change => change.Tell(new TierReached(second.Key)));

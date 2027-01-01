@@ -15,7 +15,6 @@ internal static class ContentRules
         to.Check<ItemNumbers>((reading, numbers) =>
         [
             .. reading.Defs<BattleItem>().Max(item => item.Tier) == numbers.BattleItemWork.Count ? Array.Empty<string>() : ["\"battleItemWork\" needs one for each tier of battle items."],
-            .. reading.Defs<ItemKind>().Any(item => item.Found.Any(found => found.Rarity == numbers.FirstGift)) ? Array.Empty<string>() : [$"nothing is found as {numbers.FirstGift}."],
         ]);
         to.Check<GiveItem>((reading, give) => Inventory.IsOne(reading.Def(give.Item), new(give.Item, give.Star, give.Skill)) ? [] : [$"{give.Item} doesn't come so: with these stars, for this skill or for none."]);
         to.Check<BattleItem>(OfBattleItem);

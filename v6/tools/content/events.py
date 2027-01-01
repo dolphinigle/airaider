@@ -41,6 +41,9 @@ UPGRADES = json.loads((CONTENT / 'text/en/fort/upgrades.json').read_text())
 TOGGLES = {(row['building'], squashed(UPGRADES[row['key']]['name'])): row['key'] for row in content_rows('fort/upgrades.json') if row['group'].endswith('toggle')}
 
 
+EVENT_STARS = range(1, 6)  # an event has whole stars; what it brings may have half a star more
+
+
 class LeftOut(Exception):
     """It can't happen, or it gives nothing."""
 
@@ -166,7 +169,7 @@ def asked_of(row):
     return after, when, dict(sorted(cast.items()))  # whoever a set named first: the file stays the same
 
 
-def outcome(word, row):
+def outcome(word, row, sure=None):
     kind, way = word['t'], word.get('by')
     of = GROUPS.get(word.get('who'))
     words = {inner['t'] for inner in row['does']}
@@ -191,11 +194,10 @@ def outcome(word, row):
         case 'recruit' | 'captive' | 'relic' | 'lootbox':
             if word.get('star', row['star']) != row['star']:
                 stop(f'{row["id"]} brings something of other stars')
-            return one('BringsFind', kind='chest' if kind == 'lootbox' else kind, people=people(word['people']) if 'people' in word else None, **{'from': faction(word['f']) if 'f' in word else None})
+            return one('BringsFind', kind='chest' if kind == 'lootbox' else kind, oneOf=[skill(sure['skill'])] if sure else None, people=people(word['people']) if 'people' in word else None, **{'from': faction(word['f']) if 'f' in word else None})
         # All their texts speak of a book, or of what is written in one.
         case 'skill_item': return one('BringsItem', kind='book-of-skill', skill=skill(word['skill']) if 'skill' in word else None)
-        case 'potion': return one('BringsItem', kind='healing-potion')
-        case 'item': return one('BringsItem', kind=word['is'])
+        case 'potion' | 'item': return one('BringsItem', kind=word.get('is', 'healing-potion'), star=None if row['star'] in EVENT_STARS else row['star'])
         case 'favour':
             named = word['f'] not in NAMES['any faction']
             return one('MovesFavour', way=way, of=faction(word['f']) if named else None, orOf=None if named else NAMES['any faction'][word['f']])
@@ -231,6 +233,8 @@ def asked_besides(when, does):
             where = fields['of']
         elif word == 'RuinsGoodsOfBuilding':
             where = fields['building']
+        elif word == 'BringsFind' and fields['kind'] == 'captive':
+            where = 'prison'
         elif word in ('MovesFavour', 'FillsBoard') or word == 'LaysOnQuests' and ('country' in fields or fields.get('enemy') in FACTIONS):
             where = 'embassy'
         if where and where not in stand:
@@ -272,7 +276,7 @@ def story(card):
         stop(f'{card["title"]}: {strangers} has a pose, and it is about {who!r}')
     if poses:
         made['poses'] = {part.lower(): pose for part, pose in poses.items()}
-    return {**made, **({'off': card['off']} if 'off' in card else {})}
+    return {**made, **{field: card[field] for field in ('brings', 'off') if card.get(field)}}
 
 
 def named(text):

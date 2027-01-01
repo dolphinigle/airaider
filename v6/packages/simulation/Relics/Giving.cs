@@ -33,6 +33,13 @@ public static class Giving
             : reading.BuildingName(new Key<BuildingKind>(of));
     }
 
+    /// <summary>What an effect does for whoever it serves, number by number.</summary>
+    public static Seq<Difference> Does(this Reading reading, OwnEffect effect)
+    {
+        Share size = reading.SizeOf(effect);
+        return reading.Def(effect.Effect).Bonuses.Select(row => new Difference(row.Stat, row.Of, Rounding.Divide((Int128)row.Plus * size.Parts, Share.Whole), row.Share * size)).ToSeq();
+    }
+
     /// <summary>What this relic in place of the one they carry would change for them, number by number. Nothing where it stays the same.</summary>
     public static Seq<Difference> NetChange(this Reading reading, Relic relic, Id<Unit> unit)
     {
@@ -44,9 +51,8 @@ public static class Giving
 
         IEnumerable<Difference> Rows(Relic one, int times) =>
             from effect in ServingOf(reading, one, unit)
-            let size = reading.SizeOf(effect)
-            from row in reading.Def(effect.Effect).Bonuses
-            select new Difference(row.Stat, row.Of, times * Rounding.Divide((Int128)row.Plus * size.Parts, Share.Whole), row.Share * size * times);
+            from row in reading.Does(effect)
+            select row with { Plus = times * row.Plus, Share = row.Share * times };
     }
 
     /// <summary>For sorting only, and never shown: how many stars of it do anything for them.</summary>

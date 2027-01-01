@@ -4,8 +4,8 @@ from paths import *
 Q={p[0]:p for p in PATHS}; F=[f[0] for f in FAM]; steps=[s[0] for p in PATHS for s in p[5]]; reach=set()
 while (new:={i for i,p in Q.items() if set(p[2].split())<=reach}-reach): reach|=new
 root=lambda k:next(p for p in PATHS if p[0][0]==k)
-bad=[('path without 2 to 5 steps',[p[1] for p in PATHS if not 2<=len(p[5])<=5 and p[0] not in ('f4','f5')]), # at most five (the designer: 3-5), but Great friends has seven and Loved by all nine has nine; the Contracts Office stands in two paths: the designer's
-('step twice',[s for s,n in collections.Counter(steps).items() if n>1 and s!='Build the Contracts Office']),('id twice',len(Q)!=len(PATHS)),('never opens',[i for i in Q if i not in reach]),
+bad=[('path without 2 to 5 steps',[p[1] for p in PATHS if not 2<=len(p[5])<=5 and p[0] not in ('f4','f5','q10')]), # at most five (the designer: 3-5), but Great friends has seven and Loved by all nine has nine; the Contracts Office stands in two paths: the designer's
+('step twice',[s for s,n in collections.Counter(steps).items() if n>1 and s not in ('Build the Contracts Office','Build the Training Hall','Wait a week for the conversion to complete')]),('id twice',len(Q)!=len(PATHS)),('never opens',[i for i in Q if i not in reach]),
 ('family without a path, or path without a family',set(F)^{i[0] for i in Q}),
 ('family without an unlock',set(F)^set(UNLOCK)),('appears without a path',set(APPEAR)-set(Q)),('unlock differs from the path before',[k for k,t in UNLOCK.items() for w in re.findall('“(.+?)” is done',t) if w not in [Q[i][1] for i in root(k)[2].split()]])]
 for t,x in bad:

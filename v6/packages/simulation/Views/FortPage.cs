@@ -72,19 +72,19 @@ public sealed record GoodView(Key<Good> Good, Line Name, Amount Stock, Amount Ch
 
 public static class FortPageShown
 {
+    private static readonly Key<BuildingKind> Prison = new("prison"), Gate = new("gate"), WarRoom = new("war-room");
+
     /// <summary>The buildings whose menu comes with them.</summary>
     private static readonly Seq<(Goes To, Key<BuildingKind> Building)> ComesWith =
-        [(Goes.Market, new("market")), (Goes.Inventory, new("warehouse")), (Goes.Relics, new("reliquary")), (Goes.Embassy, new("embassy")), (Goes.WarRoom, new("war-room"))];
-
-    private static readonly Key<BuildingKind> Prison = new("prison"), Gate = new("gate");
+        [(Goes.Market, new("market")), (Goes.Inventory, new("warehouse")), (Goes.Relics, new("reliquary")), (Goes.Embassy, new("embassy")), (Goes.WarRoom, WarRoom)];
 
     private static readonly Derived<TheGame, Seq<MenuView>> Menus = new("menus of the fort", (reading, _) =>
     [
-        new(Goes.Build), new(Goes.Goods), new(Goes.Quests), new(Goes.People), new(Goes.Goals), new(Goes.Newspaper),
+        new(Goes.Build), new(Goes.Goods), With(reading, Goes.Quests, WarRoom), new(Goes.People), new(Goes.Goals), new(Goes.Newspaper),
         new(Goes.Captives, 0, reading.Captives().Count > 0 || reading.Standing(Prison) is not null ? null : Line.Of("fort-page/opens/captives")),
         new(Goes.Teaching, 0, reading.Able<Teaches>().Count > 0 ? null : Line.Of("fort-page/opens/teaching")),
         Fortune(reading),
-        .. ComesWith.Select(menu => new MenuView(menu.To, 0, reading.Standing(menu.Building) is not null ? null : Line.Of("fort-page/opens/building", ("building", reading.BuildingName(menu.Building))))),
+        .. ComesWith.Select(menu => With(reading, menu.To, menu.Building)),
         // Every Prestige building opens a chapter (FT-149).
         new(Goes.Journal, 0, reading.Buildings().Any(building => building.Kind != Gate && reading.Def(building.Kind).Group == BuildingGroup.Prestige) ? null : Line.Of("fort-page/opens/journal")),
         // Nobody can retire yet (Retirement).
@@ -104,6 +104,10 @@ public static class FortPageShown
 
     /// <param name="coming">What the week will bring. It takes long, so it is asked beside the game (GameSession.Ask); until it is there nothing changes.</param>
     public static FortPageView FortPageView(this Reading reading, Forecast? coming) => new(reading.FortView(), Bar(reading, coming), reading.Get(Menus), Goods(reading, coming), reading.Roster(), reading.JobPlates(coming), reading.BuildView(), reading.TogglesView(coming), reading.RoomData(coming));
+
+    /// <summary>Locked until the building stands.</summary>
+    private static MenuView With(Reading reading, Goes to, Key<BuildingKind> building) =>
+        new(to, 0, reading.Standing(building) is not null ? null : Line.Of("fort-page/opens/building", ("building", reading.BuildingName(building))));
 
     private static MenuView Fortune(Reading reading)
     {

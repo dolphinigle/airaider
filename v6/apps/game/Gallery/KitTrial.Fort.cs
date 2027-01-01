@@ -8,6 +8,7 @@ using Misfits.Game.Fort.Page.Goods;
 using Misfits.Game.Fort.Page.Inside;
 using Misfits.Game.Fort.Page.Build;
 using Misfits.Game.People;
+using Misfits.Game.Kit.Layers;
 using Misfits.Game.Kit.Pieces;
 using Misfits.Game.Screens;
 using Misfits.Units;
@@ -27,25 +28,11 @@ internal sealed partial class KitTrial
         page.Switch(Goes.Build);
         await Settle(60);
         int places = game.Reading!.OpenPlaces().Count;
-        await Click(On(page.Build.Marks.First(mark => mark.Kind == PlaceKind.Opening && Clear(mark.Where)).Where));
+        await Click(PlaceOn(page, page.Build.Marks.First(mark => mark.Kind == PlaceKind.Opening && IsClear(page, mark.Where)).Where));
         await Settle(60);
         Must(game.Reading!.OpenPlaces().Count == places + 1, "a press opens a place", game.Reading!.OpenPlaces().Count);
 
-        page.ShowTree();
-        await Settle();
-        Key<BuildingKind> wanted = game.Reading!.BuildView().Families.SelectMany(family => family.Signs).First(sign => sign.State == SignState.CanBuild && sign.Tier is null).Building;
-        page.Tree.Pick(wanted);
-        await Settle();
-        await Click(Middle((WordButton)page.Tree.FindChildren("*", owned: false).Last(node => node is WordButton)));
-        await Settle(20);
-        Must(!page.Tree.Visible && page.Build.Marks.Any(mark => mark.Kind == PlaceKind.Free), "the tree puts the sign in hand, and places turn green");
-        await Click(On(page.Build.Marks.First(mark => mark.Kind == PlaceKind.Free && Clear(mark.Where)).Where));
-        await Settle(20);
-        Must(game.Reading!.Standing(wanted) is not null && open.IsGroundOnTop, "pressed on green it is built, and is seen coming", wanted);
-        await Settle(140);
-        Must(!open.IsGroundOnTop, "and then its box opens");
-        await Key(Godot.Key.Escape);
-        Must(open.IsGroundOnTop, "Escape closes the box");
+        await Build(page, game, game.Reading!.BuildView().Families.SelectMany(family => family.Signs).First(sign => sign.State == SignState.CanBuild && sign.Tier is null).Building);
         await Key(Godot.Key.Escape);
         Must(open.IsGroundOnTop && !page.Build.Visible, "and then the layer");
 
@@ -58,9 +45,44 @@ internal sealed partial class KitTrial
         Must(page.Jobs is { Picked: null, Visible: true }, "Escape lets go of the room");
         await Key(Godot.Key.Escape);
         Must(!page.Jobs.Visible && open.IsGroundOnTop, "and then closes the layer");
+    }
 
-        Vector2 On(Spot where) => page.Stage.OnPage(FortLayout.FrameOf(where)).GetCenter();
-        bool Clear(Spot where) => page.FreeForFort.Grow(-20).HasPoint(page.Stage.OnPage(FortLayout.FrameOf(where)).GetCenter());
+    /// <summary>With the Build layer open: picked in the tree, and put into the first green place.</summary>
+    private async Task Build(FortPage page, OpenGame game, Key<BuildingKind> wanted)
+    {
+        page.ShowTree();
+        await Settle();
+        page.Tree.Pick(wanted);
+        await Settle();
+        await Click(Middle((WordButton)page.Tree.FindChildren("*", owned: false).Last(node => node is WordButton)));
+        await Settle(20);
+        Must(!page.Tree.Visible && page.Build.Marks.Any(mark => mark.Kind == PlaceKind.Free), "the tree puts the sign in hand, and places turn green");
+        await Click(PlaceOn(page, page.Build.Marks.First(mark => mark.Kind == PlaceKind.Free && IsClear(page, mark.Where)).Where));
+        await Settle(20);
+        Must(game.Reading!.Standing(wanted) is not null && open.IsGroundOnTop, "pressed on green it is built, and is seen coming", wanted);
+        await Settle(140);
+        Must(!open.IsGroundOnTop, "and then its box opens");
+        await Key(Godot.Key.Escape);
+        Must(open.IsGroundOnTop, "Escape closes the box");
+    }
+
+    private static Vector2 PlaceOn(FortPage page, Spot where) => page.Stage.OnPage(FortLayout.FrameOf(where)).GetCenter();
+    private static bool IsClear(FortPage page, Spot where) => page.FreeForFort.Grow(-20).HasPoint(PlaceOn(page, where));
+
+    /// <summary>A new company can build one thing, and until it stands there is no quest board (D-1103 points 4406, 4417).</summary>
+    private async Task TheFirstRoom(FortPage page, OpenGame game)
+    {
+        game.Go(Goes.Quests);
+        await Settle();
+        Must(open.IsGroundOnTop, "without a War Room there is no quest board");
+        page.Switch(Goes.Build);
+        await Settle(60);
+        await Build(page, game, new("war-room"));
+        await Key(Godot.Key.Escape);
+        game.Go(Goes.Quests);
+        await Settle();
+        Must(!open.IsGroundOnTop, "with one there is");
+        await Key(Godot.Key.Escape);
     }
 
     /// <summary>The Jobs screen: somebody is dragged from the row onto a building's sign and back; then a building is told about, the list takes the page, and Escape undoes each.</summary>
@@ -120,7 +142,6 @@ internal sealed partial class KitTrial
         Must(page.View.Tiles.Tiles[0].Brush == other, "the good in hand is painted on a tile", page.View.Tiles.Tiles[0].Brush);
         await Key(Godot.Key.Escape);
         Must(tiles.Brush is null && !open.IsGroundOnTop, "Escape puts the good back");
-        await Vacation(page);
         page.Open(InsidePage.Part.Upgrades);
         await Settle();
         page.GoTo(page.View.Next);
@@ -135,9 +156,14 @@ internal sealed partial class KitTrial
     }
 
     /// <summary>In the Holiday Room somebody idle is dragged onto a guest, and a press picks the guest up again and another puts them back: each time the two swap.</summary>
-    private async Task Vacation(InsidePage page)
+    private async Task Vacation()
     {
-        page.GoTo(new("holiday-room"));
+        // A new company has no such room yet.
+        PlayedCompany company = new(kit, "full");
+        InsidePage page = new(kit, open, company.Playing, new("holiday-room"), _ => { }, _ => { }, open.CloseTop);
+        page.SetAnchorsPreset(Control.LayoutPreset.FullRect);
+        open.Open(page, Layer.Page);
+        company.Shows(page);
         await Settle(40);
         HolidaySheet sheet = (HolidaySheet)page.Sheet!;
         Id<Unit> waits = page.View!.Holiday!.Idle[0].Who.Unit, rests = page.View.Holiday.Places[0].Guests[0].Who.Unit;
@@ -147,10 +173,12 @@ internal sealed partial class KitTrial
         await Settle(90);
         Must((Guest(), sheet.CardOf(waits) is not null, page.Idlers.CardOf(rests) is not null) == (waits, true, true), "whoever was idle is on vacation, and the other is idle", Guest());
         await Click(Middle(sheet.CardOf(waits)!));
-        await Settle();
+        await Point(Middle(page.Idlers.CardOf(rests)!));
+        await Until(() => page.Hand.HasFollowed);
         await Click(Middle(page.Idlers.CardOf(rests)!));
         await Settle(90);
         Must(Guest() == rests && page.Hand.Holds is null, "picked up by a press and put onto somebody idle they swap back", Guest());
+        open.CloseTop();
 
         Id<Unit> Guest() => page.View!.Holiday!.Places[0].Guests[0].Who.Unit;
     }

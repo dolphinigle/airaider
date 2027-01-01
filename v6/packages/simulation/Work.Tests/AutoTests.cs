@@ -42,6 +42,7 @@ public sealed class AutoTests
         TestGame game = Yard(auto: 1);
         Assert.Equal("work/auto-not-bought", game.Refused(new LowerLimit(WorkYard, new("wood"), Much(20))));
         Assert.Equal("work/auto-not-bought", game.Refused(new Prioritize(WorkYard, new("wood"), 2)));
+        Assert.Equal("work/auto-not-bought", game.Refused(new MakeUntil(WorkYard, new("wood"), Much(20))));
     }
 
     [Fact]
@@ -59,7 +60,7 @@ public sealed class AutoTests
     [Fact]
     public void MakeUntilCountsWhatTheComingWeekUses()
     {
-        TestGame game = Yard(auto: 1);
+        TestGame game = Yard(auto: 2);
         game.Must(new MakeUntil(WorkYard, new("wood"), Much(8))); // 30 are there, 5 will be left
         Assert.Equal((Wood, Much(3), TileStop.Reached), (game.TilesOf(WorkYard)[0].Recipe, game.TilesOf(WorkYard)[0].Makes, game.TilesOf(WorkYard)[0].Stop));
         Assert.Equal(Water, game.TilesOf(WorkYard)[1].Recipe);

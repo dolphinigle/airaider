@@ -14,8 +14,8 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 - **A tutorial first, achievements second; never tedious** (3013). Every step teaches something needed to play. No counting chores, no repeating.
 - **No step forces a way to play** (3013): "any Prestige building", never which. A building is named only when no other does the job.
 - **No step is done by itself** (3026), like serving a need. **No step needs a building or an upgrade that no step told the player to get** (3044, 3051); `needs.py` checks it.
-- **Unlocked is not appearing** (3017). Unlocked: it stands in the menu. Each family has its moment (3007); inside a family a path is unlocked when the one before it is done. Appears: the game opens the card by itself, once, unless the path is completed.
-- **"The first quest" is active when a game starts; up to five goals are active** at the top right with their steps (3014). A card that appears becomes active if there is room; the player can put any goal there or take it away. One card a week at most.
+- **Unlocked is not appearing** (3017). Unlocked: it stands in the menu. A path is unlocked once its building can be built (`OPENS`, by Prestige) and the path before it is done (4435). Appears: the game opens the card by itself, once, unless the path is completed.
+- **"The first quest" is active when a game starts; up to five goals are active** at the top right with their steps (3014). A card that appears becomes active if there is room; the player can put any goal there or take it away. **A card comes at its moment** (4435, 4437); where two are due at the same moment, the second comes the next week.
 - **Every step counts at any time, also before its path opens, and stays done in every later company** (2987). The deeds are tallied from week 1 and kept outside the saves.
 - **Every path pays the same** (2998): {PAY} points for making your own character, once. A company starts with 40, so any 20 paths reach the target of 100, and all {len(PATHS)} reach {top}.
 - **Hard** is only a mark. Some paths are done in any order, others in the order written (3001).
@@ -29,7 +29,7 @@ for k,name,text in FAM:
     o.append(f'## {name}\n\n*{text}* **Unlocked:** {UNLOCK[k][0].lower()+UNLOCK[k][1:]}.\n')
     for i,n,by,hard,order,steps in PATHS:
         if i[0]!=k: continue
-        after='unlocked '+APPEAR[i][0].lower()+APPEAR[i][1:] if i in EVENT else 'after '+' and '.join(P[b][1] for b in by.split()) if by else 'open from the start'
+        after='unlocked '+APPEAR[i][0].lower()+APPEAR[i][1:] if i in EVENT else ', '.join([f'from {OPENS.get(i)} Prestige']*(OPENS.get(i,0)>0)+['after '+' and '.join(P[b][1] for b in by.split())]*(by!='')) or 'open from the start'
         o.append(f"**{n}**"+(' (hard)' if hard else '')+f": {after}; {'in order' if order else 'any order'}."+(f' Appears: {APPEAR[i][0].lower()+APPEAR[i][1:]}.' if i in APPEAR else '')+(f'\n"{TOP[i]}"' if TOP[i] else ''))
         o+=[('1.' if order else '-')+f' {s}'+(f'. *{t}*' if t else '') for s,t in steps]+['']
 o.append('## Not taught by a goal\n')

@@ -82,9 +82,9 @@ public sealed class FortTests
     public void TheBarShowsHowFarTheNextRewardIs()
     {
         TestGame game = New();
-        game.Hold(("prestige", 5.5));
-        Assert.Equal((1, 3, new RewardView(Share.Percent(50), Share.Percent(50))), Bar(coming: null)); // the first is at 11
-        Assert.Equal(new RewardView(Share.Percent(50), Share.Percent(91)), Bar(game.Now.Forecast()).Next); // the Gate gives 10
+        game.Hold(("prestige", 12.5));
+        Assert.Equal((1, 3, new RewardView(Share.Percent(50), Share.Percent(50))), Bar(coming: null)); // from 10 to 15
+        Assert.Equal(new RewardView(Share.Percent(50), Share.None), Bar(game.Now.Forecast()).Next); // the Gate gives 10 and nobody more
 
         (int Tier, int Grace, RewardView Next) Bar(Forecast? coming) => game.Now.FortPageView(coming).Bar is var bar ? (bar.Tier, bar.Prestige.Grace, bar.Prestige.Next!) : default;
     }

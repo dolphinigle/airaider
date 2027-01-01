@@ -56,7 +56,7 @@ public static class Squads
     internal static void Add(Registry to)
     {
         to.Command<PickQuest>(
-            (reading, pick) => pick.Quest is { } quest && reading.Quest(quest) is null ? Refusal.Because("quests/gone") : null,
+            (reading, pick) => pick.Quest is not { } quest ? null : reading.Quest(quest) is null ? Refusal.Because("quests/gone") : reading.HasBoard() ? null : Refusal.Because("quests/no-board"),
             (change, pick) => change.SetPlan(pick.Quest is { } quest ? new(quest, change.Now.PlanNow().Squad.Take(change.Now.Quest(quest)!.Size).ToSeq()) : Plan.None));
         to.Command<PutInSquad>(WhyNotPut, Put);
         to.Command<TakeFromSquad>((reading, take) => WhyNotInSquad(reading, take.Unit), (change, take) => change.StaysHome(take.Unit));

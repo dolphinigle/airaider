@@ -8,6 +8,7 @@ using Misfits.Needs;
 using Misfits.Stock;
 using Misfits.TestCompany;
 using Misfits.Testing;
+using Misfits.Trade;
 using Misfits.Units;
 using Misfits.Vacation;
 using Misfits.Week;
@@ -34,7 +35,7 @@ public sealed class GoalTests
     public void AsThingsStandAStepIsDoneOnceWhatItAsksForIsThere()
     {
         TestGame game = New(Farm);
-        Assert.True(IsDone(game, "introduction-to-production", "build-another-production-building"));
+        Assert.True(IsDone(game, "more-production", "build-another-production-building"));
         Assert.False(IsDone(game, "introduction-to-fame", "build-any-prestige-building"));
         game.Do(change => change.Build(Colosseum));
         Assert.True(IsDone(game, "introduction-to-fame", "build-any-prestige-building"));
@@ -81,13 +82,22 @@ public sealed class GoalTests
         FullFort.PlanTheHardest(game);
         Seq<Fact> week = game.Must(new EndWeek());
         foreach ((string goal, string step) in new[] { ("the-first-quest", "end-the-week-to-send-the-squad"), ("the-first-contract", "complete-a-contract-for-a-client"), ("more-contracts", "complete-a-contract-for-goods"),
-            ("more-contracts", "lend-a-merc-to-a-client-for-a-week"), ("the-first-vacation", "have-a-merc-on-vacation-for-a-week"), ("introduction-to-production", "make-a-good-out-of-another-good") })
+            ("the-first-vacation", "have-a-merc-on-vacation-for-a-week"), ("more-production", "make-a-good-out-of-another-good") })
             Assert.True(IsDone(game, goal, step) || week.Any(fact => IsDone(game, goal, step, fact)), $"{goal}: {step}");
         Find[] found = [new(new(1), FindKind.Recruit, Stars(3), default!, 1), new(new(2), FindKind.Relic, Stars(5), default!, 1)];
-        Assert.True(IsDone(game, "introduction-to-fortune", "reveal-a-recruit-in-fortune", new Opened([.. found])));
+        Assert.True(IsDone(game, "the-first-recruit", "reveal-a-recruit-in-fortune", new Opened([.. found])));
         Assert.True(IsDone(game, "five-stars", "reveal-a-5-relic", new Opened([.. found])));
         // The recruit isn't the one with five.
         Assert.False(IsDone(game, "five-stars", "reveal-a-5-recruit", new Opened([.. found])));
+    }
+
+    [Fact]
+    public void AContractCountsForWhatItAskedFor()
+    {
+        TestGame game = New();
+        SideQuestDone lent = new(new(new(1), Board.GoodsAndLoans, new AsksLoan(new("nature"), 3, Share.All), Week: 1, LastWeek: 5, Telling: 1), Much(10));
+        Assert.True(IsDone(game, "more-contracts", "lend-a-merc-to-a-client-for-a-week", lent));
+        Assert.False(IsDone(game, "more-contracts", "complete-a-contract-for-goods", lent));
     }
 
     [Theory]

@@ -17,6 +17,8 @@ public sealed record Source(Line Says, bool WeWereThere)
     public Seq<Id<Unit>> BroughtBy { get; init; } = [];
     /// <summary>The one that looked for them. What only its own notice asks goes for them.</summary>
     public Key<BuildingKind>? Building { get; init; }
+    /// <summary>The key of the faction that gave it. Factions knows the finds and not they the factions.</summary>
+    public string? Giver { get; init; }
 }
 
 /// <summary>Something wanted under a cover.</summary>
@@ -30,6 +32,8 @@ public sealed record NewFind(FindKind Kind, Star Star)
     public Key<Difficulty>? WonAt { get; init; }
     /// <summary>What is promised about somebody, besides the skill that goes with their stars.</summary>
     public Seq<Lean> Leans { get; init; } = [];
+    /// <summary>The skill that goes with their stars is one of these. None: any.</summary>
+    public Seq<Key<Skill>> OneOf { get; init; } = [];
     /// <summary>What somebody is likelier to have been or to be like. Nobody is told.</summary>
     public Taste Taste { get; init; } = Taste.None;
     /// <summary>And more is dealt, as many as their stars deserve: the Prestige ladder's.</summary>
@@ -53,5 +57,7 @@ public sealed record AddCovered(FindKind Kind, Star Star, bool WeWereThere) : Ef
 {
     public Amount? Worth { get; init; }
     public Seq<Lean> Leans { get; init; } = [];
+    /// <summary>As of every find.</summary>
+    public Seq<Key<Skill>> OneOf { get; init; } = [];
     public bool HasMoreLeans { get; init; }
 }

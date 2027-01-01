@@ -13,6 +13,9 @@ public static class Homes
 
     public static Land? HomeLand(this Reading reading) => reading.HomePlace()?.Land is { } land ? reading.Def(land) : null;
 
+    /// <summary>Whose country the fort stands in.</summary>
+    public static Key<Faction>? FactionAtHome(this Reading reading) => reading.HomeLand() is { } land ? reading.Defs<Faction>().Single(faction => faction.Country == land.Country).Key : null;
+
     public static Refusal? CantSettle(this Reading reading, Key<Place> place) => reading.Def(place).Land is not { } land ? Refusal.Because("factions/no-land-there") : reading.Def(land).IsCity ? Refusal.Because("factions/in-a-city") : null;
 
     /// <summary>Once, for good.</summary>

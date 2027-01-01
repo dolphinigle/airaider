@@ -1,15 +1,20 @@
 using Misfits.Calendar;
 using Misfits.Captives;
 using Misfits.Core;
+using Misfits.Factions;
 using Misfits.Finds;
 using Misfits.Fort;
 using Misfits.Stock;
+using Misfits.Units;
 using Misfits.Work;
 
 namespace Misfits.Prestige;
 
 /// <summary>At least this well known, as it stands now.</summary>
 public sealed record TierAtLeast(Key<Tier> Tier) : Condition;
+
+/// <summary>Once at least, whatever became of the Prestige since.</summary>
+public sealed record RungWasReached(Key<Rung> Rung) : Condition;
 
 /// <summary>The rungs, and what they bring: rewards once, people and a harder world for as long as they are reached.</summary>
 public static class Ladder
@@ -37,6 +42,16 @@ public static class Ladder
 
     /// <summary>Those whose first reward waits for their event, the lowest first.</summary>
     public static Seq<Key<Tier>> TiersWaiting(this Reading reading) => reading.Tiers().Where(tier => tier.From is { } from && reading.Paid(from) is { IsWaiting: true }).Select(tier => tier.Key).ToSeq();
+
+    /// <summary>The one a company's first week brings it.</summary>
+    public static bool IsFirstReached(this Reading reading, Key<Tier> tier) => reading.Def(tier).Order == 1;
+
+    /// <summary>A company begins: what a rung opens can't be built before.</summary>
+    public static void CloseWhatRungsOpen(this Change change)
+    {
+        foreach (Rung rung in change.Now.Rungs())
+            foreach (Key<BuildingKind> building in rung.Opens) change.Close(building, Line.Of("prestige/opens-at", ("at", rung.At)));
+    }
 
     /// <summary>With its event.</summary>
     public static void GiveTierReward(this Change change, Key<Tier> tier)
@@ -66,6 +81,7 @@ public static class Ladder
         {
             Tier? begins = change.Now.Tiers().FirstOrDefault(tier => tier.From == rung.Key);
             change.Put(PrestigeState.Rungs, rung.Key, new(change.Now.Week(), IsWaiting: begins is not null));
+            foreach (Key<BuildingKind> building in rung.Opens) change.Open(building);
             change.Tell(new RungReached(rung.Key, IsWaiting: begins is not null));
             if (begins is null) change.Give(rung);
             else change.Tell(new TierReached(begins.Key));
@@ -75,7 +91,8 @@ public static class Ladder
     private static void Give(this Change change, Rung rung)
     {
         bool takesCaptives = change.Now.Able<HoldsCaptives>().Count > 0;
-        Seq<Effect> gives = rung.Gives.Select(gift => gift is AddCovered { Kind: FindKind.Captive } captive && !takesCaptives ? captive with { Kind = FindKind.Recruit } : gift).ToSeq();
+        Seq<Lean> ours = rung.IsOfOurCountry && change.Now.FactionAtHome() is { } faction ? change.Now.LeansOf(faction) : [];
+        Seq<Effect> gives = rung.Gives.Select(gift => gift is AddCovered find ? find with { Kind = find.Kind == FindKind.Captive && !takesCaptives ? FindKind.Recruit : find.Kind, Leans = [.. find.Leans, .. ours] } : gift).ToSeq();
         change.Do(gives, Cast.Nobody, Line.Of("prestige/rung", ("at", rung.At)));
     }
 

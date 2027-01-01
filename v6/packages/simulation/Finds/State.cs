@@ -15,7 +15,7 @@ public sealed record Find(Id<Find> Id, FindKind Kind, Star Star, Source From, in
     public Id<Relic>? Relic { get; init; }
     /// <summary>Of a relic or a chest, in gold.</summary>
     public Amount? Worth { get; init; }
-    /// <summary>Which of the chests of its star it looks like, from 0.</summary>
+    /// <summary>What it looks like, kept as it was thrown: a chest which of those of its star, from 0; whatever is covered one of its covers (<see cref="Covering.CoversOf"/>).</summary>
     public int Picture { get; init; }
     /// <summary>In a chest: what is ours as soon as it is opened.</summary>
     public Seq<Loot> Inside { get; init; } = [];

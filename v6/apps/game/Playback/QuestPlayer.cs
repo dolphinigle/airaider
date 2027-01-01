@@ -77,7 +77,7 @@ internal sealed partial class QuestPlayer(PlayTools tools, Func<Key<Skill>, Line
             return;
         }
         _waited = LongestWait;
-        scene.ProcessMode = pace.IsPaused ? ProcessModeEnum.Disabled : ProcessModeEnum.Inherit;
+        scene.IsPaused = pace.IsPaused;
         if (!pace.IsPaused) _around?.Pass(delta);
         scene.Pass(pace.Of(delta, scene.Time));
         if (_strip.Visible) tools.Tally.Ask();

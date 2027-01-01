@@ -100,6 +100,8 @@ public sealed record Story
     /// <summary>None: somebody is named, or nobody at all is seen.</summary>
     public Crowd? Crowd { get; init; }
     public Poses Poses { get; init; } = new();
+    /// <summary>Who comes with this telling, as its picture shows them: one for each recruit and captive that the event brings, in their order. None: either.</summary>
+    public Seq<Gender> Brings { get; init; } = [];
     /// <summary>Why it never comes again.</summary>
     public string? Off { get; init; }
     /// <summary>Only of a family's.</summary>

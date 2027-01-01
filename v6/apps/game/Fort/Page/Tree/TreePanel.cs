@@ -76,11 +76,17 @@ internal sealed partial class TreePanel : SidePanel
             .. sign.State switch
             {
                 SignState.Built => Array.Empty<WordButton>(),
+                SignState.Locked when sign.Opens is not null => Array.Empty<WordButton>(),
                 SignState.Locked => [new(_kit, Line.Of("fort-page/build/first", ("building", first!)), _ways.Next, icon: Signs.Of(sign.First[0]))],
                 SignState.Short => [new(_kit, Line.Of("fort-page/build/not-yet"), _ways.Next, Deed.Main, icon: "buttons/build-here") { WhyNot = [BuildPanel.ShortOf(sign)] }],
                 _ => [new(_kit, Line.Of(sign.Tier is null ? "fort-page/build/build" : "fort-page/build/another"), _ways.Next, Deed.Main, icon: "buttons/build-here")],
             },
         ];
+        if (sign.Opens is { } opens)
+        {
+            Rows.AddChild(new Notice(_kit, opens));
+            return;
+        }
         // As wide as the panel has room, whatever their words: these give way.
         foreach (WordButton one in ways) (one.SizeFlagsHorizontal, one.CustomMinimumSize) = (SizeFlags.ExpandFill, one.CustomMinimumSize with { X = 0 });
         Rows.AddChild(Row(ways));
@@ -103,6 +109,17 @@ internal sealed partial class TreePanel : SidePanel
         Gift.Cells => Signs.Of(new Key<BuildingKind>("prison")),
         _ => Signs.Numbers + gift.ToString().ToLowerInvariant(),
     };
+
+    /// <summary>In the place of the button, and clearly none: at which Prestige it opens (point 4438).</summary>
+    private sealed partial class Notice : PanelContainer
+    {
+        public Notice(KitTools kit, Line says)
+        {
+            CustomMinimumSize = new(0, 58);
+            AddThemeStyleboxOverride("panel", new StyleBoxFlat { BgColor = Colours.Sunk, ContentMarginLeft = 14, ContentMarginRight = 14 });
+            AddChild(Row(new Icon(kit, Signs.Numbers + "prestige", null), new Words(kit, says, TextSize.Plain, Weight.Bold) { GivesWay = true, SizeFlagsHorizontal = SizeFlags.ExpandFill }));
+        }
+    }
 
     /// <summary>A face with the level in the skill of the work, and its stars under it.</summary>
     private sealed partial class WorkerFace : Control

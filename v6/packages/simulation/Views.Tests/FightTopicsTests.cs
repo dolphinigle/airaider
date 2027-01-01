@@ -70,7 +70,7 @@ public sealed class FightTopicsTests
             Assert.Equal((notice.Enemy.Kind, notice.Enemy.Drawn[0], notice.Level), (enemy.Type, enemy.Drawn, enemy.Level));
             Assert.True(enemy.Hp > Amount.Zero && enemy.Hit > Amount.Zero && enemy.ASecond > Amount.Zero && enemy.Place >= 1);
             Assert.NotEmpty(enemy.Attack);
-            Assert.All(notice.Mods, mod => Assert.Contains(enemy.Against, fact => fact.Is == new Topic.OfFoeMod(mod.Key)));
+            Assert.All(notice.Mods, mod => Assert.Contains(enemy.Against, fact => fact.Is == new Topic.OfFoeMod(mod.Mod)));
         }
     }
 

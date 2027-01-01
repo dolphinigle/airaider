@@ -27,7 +27,7 @@ public sealed record QuestBoardView(int Week, Key<Season> Season, Seq<QuestNotic
 /// <param name="Begins">Where they come in.</param>
 /// <param name="Squad">Who is planned for it, front to back.</param>
 public sealed record QuestNotice(Id<Quest> Id, Origin Origin, Line Called, Line Place, Key<Difficulty> Difficulty, int Skulls, int Level, int Size, string Picture, MapPoint? Point, Key<Weather> Weather, int WeeksLeft,
-    EnemyOnNotice Enemy, Seq<Named<FoeMod>> Mods, Seq<StopOnNotice> Stops, Amount Gold, Seq<LootView> Loot, Seq<ConditionOnNotice> Conditions, RoomOnNotice Begins, Seq<Id<Unit>> Squad)
+    EnemyOnNotice Enemy, Seq<ModView> Mods, Seq<StopOnNotice> Stops, Amount Gold, Seq<LootView> Loot, Seq<ConditionOnNotice> Conditions, RoomOnNotice Begins, Seq<Id<Unit>> Squad)
 {
     /// <summary>None: the company's own work.</summary>
     public AskedBy? Client { get; init; }
@@ -93,7 +93,7 @@ public static class QuestBoards
         TreasureRoom? treasure = quest.Rooms.OfType<TreasureRoom>().FirstOrDefault();
         return new(quest.Id, quest.Origin, reading.CalledOf(quest), reading.NameOf(place.Key), quest.Difficulty, reading.Def(quest.Difficulty).Order, quest.Level, quest.Size, place.Picture,
             quest.Origin == Origin.AtHome ? null : place.Point, quest.Weather, quest.LastWeek - reading.Week() + 1,
-            Enemy(reading, quest, place, enemy), quest.Mods.Select(mod => new Named<FoeMod>(mod, reading.NameOf(mod))).ToSeq(), quest.Rooms.Select(room => Stop(reading, room)).ToSeq(),
+            Enemy(reading, quest, place, enemy), quest.Mods.Select(mod => reading.ModView(mod)).ToSeq(), quest.Rooms.Select(room => Stop(reading, room)).ToSeq(),
             quest.Rooms.OfType<FightRoom>().Aggregate(treasure?.Gold ?? Amount.Zero, (sum, fight) => sum + fight.Gold), (treasure?.Loot ?? []).Select(loot => LootView.Of(reading, loot)).ToSeq(),
             quest.Conditions.Select(on => Condition(reading, quest, on)).ToSeq(), Room(reading, place, quest.Rooms[0]), isPlanned ? plan.Squad.Select(goer => goer.Unit).ToSeq() : [])
         {
