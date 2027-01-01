@@ -8593,3 +8593,5 @@ Next: the remaining concept art (concept-art.md section 7).
 4323. **34 of the 59 new classic RPG ideas are picked; There Were Two of Her is a 3 star event** (1 January 2027, the designer, to folder 2). Verbatim: "there were two of her should be 3*", then the list, " good picks though!". The list: E-0553 `table/rpg/PICKS2.md`. Ids e8234 to e8267, so the same-sex events begin at e8268.
 
 4324. **The way the RPG ideas are written is the way to write event ideas** (1 January 2027, the designer, to folder 2, on the two pages of ideas). Verbatim: "psl record this way of writing btw, they are all very good in gneral" / "for ideas*". Written down in [prompts.md](../design/prompts.md), "Ideas: how they are written".
+
+4325. **Pilot pictures of the 34 new RPG events, and a third round of ideas** (1 January 2027, the designer, to folder 2, after the page with the 34). Verbatim: "pilot some images pls. also can you do more ideas in a subagent? smae procedure, reasearch etc".

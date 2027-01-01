@@ -1,11 +1,11 @@
-"""Pictures of the classic RPG events (D-1103 points 4317, 4320), by the steps of rest_art.py. Ids e8204 to e8233, in the order of table/rpg/written.jsonl.
+"""Pictures of the classic RPG events (D-1103 points 4317, 4320), by the steps of rest_art.py. Ids e8204 to e8267, in the order of table/rpg/written.jsonl and written2.jsonl.
 python3 rpg_art.py prompts SET ID..   plan, reader, prompts -> table/art/gentle/SET, raw/gentle/prompts/ID.txt (SET never starts with r and a figure: rest_draw.py would draw it)
 python3 rpg_art.py draw SET [LANES]   -> raw/gentle/pics/ID.png"""
 import glob, json, os, re, subprocess, sys
 from concurrent.futures import ThreadPoolExecutor
 import rest_art as R
-FIRST = 8204; PT = 4322; WORDS = 'the 4 pictures look ok'
-EV = [{'id': f'e{FIRST + n}', 'kind': 'drawn', 'cat': 'Classic adventures', 'row': 'One of our company', 'thing': '', **json.loads(l)} for n, l in enumerate(open('table/rpg/written.jsonl'))]
+FIRST = 8204; PT, WORDS = (4322, 'the 4 pictures look ok') if not os.environ.get('PILOT') else (4325, 'pilot some images pls')
+EV = [{'id': f'e{FIRST + n}', 'kind': 'drawn', 'cat': 'Classic adventures', 'row': 'One of our company', 'thing': '', **json.loads(l)} for n, l in enumerate(list(open('table/rpg/written.jsonl')) + list(open('table/rpg/written2.jsonl')))]
 R.ALL = R.ALL + EV; R.E.update({e['id']: R.free(e) for e in EV})
 NOTE = ". A classic of role-playing games, light, warm and a little sexy, safe for work. Our own people are the picture: grown, very attractive adults of popular peoples with hot bodies, seen from head to knee at least. Who is bare-chested or in underclothes is so because the story says it, and everything that must be covered is covered by opaque cloth. Simple poses: every person has their own two arms free of the others'"
 old = R.G.rows
@@ -34,10 +34,10 @@ For each card: two to four plain sentences, 35 to 75 words. Say what {A} (and {B
 Answer only with JSON lines: {"id": "...", "moment": "...", "keep": N}, where N is how many of the story's first sentences the picture needs (usually up to the one that tells the moment; leave off what came after and what it paid).
 The cards:
 """
-def ask_moments(*evs):
-    """python3 rpg_art.py ask_moments  -> moments.json for every story without one"""
-    L = [(f"{e['id']}-{c['v']}", c, e) for e in EV for c in e['cards'] if f"{e['id']}-{c['v']}" not in MO and not os.path.exists(f"raw/gentle/pics/{e['id']}-{c['v']}.png")]
-    half = [L[:len(L)//2//4*4], L[len(L)//2//4*4:]]
+def ask_moments(*want):
+    """python3 rpg_art.py ask_moments [ID..]  -> moments.json for every story without one, or only for these"""
+    L = [(f"{e['id']}-{c['v']}", c, e) for e in EV for c in e['cards'] if f"{e['id']}-{c['v']}" not in MO and (not want or f"{e['id']}-{c['v']}" in want) and not os.path.exists(f"raw/gentle/pics/{e['id']}-{c['v']}.png")]
+    half = [L] if len(L) < 40 else [L[:len(L)//2//4*4], L[len(L)//2//4*4:]]
     def go(X): return subprocess.run(['claude', '-p', '--model', 'opus', '--effort', 'medium'], input=ASK + '\n'.join(f"{i} | {c['who']} | {c['title']}: {c['text']}" for i, c, e in X), capture_output=True, text=True).stdout
     with ThreadPoolExecutor(2) as ex: out = '\n'.join(ex.map(go, half))
     for l in out.split('\n'):
