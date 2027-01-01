@@ -21,8 +21,10 @@ internal sealed record StagePlace(string Picture, string Marks, string Name)
 /// <param name="Squad">Front to back. None: they share out their half of the stage among them.</param>
 internal sealed record Standing(float Centimetre, IReadOnlyList<float>? Squad)
 {
+    /// <summary>Where the floor is when nothing lies under it.</summary>
+    public const float FloorOfAPage = 1004;
     /// <summary>Where their feet are; a painted room lies so that its floor line is there.</summary>
-    public float Floor { get; init; } = 1004;
+    public float Floor { get; init; } = FloorOfAPage;
     /// <summary>How much higher than the stage the painted room is.</summary>
     public float Room { get; init; } = 1;
 
@@ -51,6 +53,7 @@ internal sealed partial class BattleStage : Control
     private readonly EffectPlayer _inRoom = new() { MostLasting = 24 }, _air = new();
     private readonly Dictionary<Who, Actor> _actors = [];
     private double _speed = 1;
+    private CanvasItem? _before;
 
     /// <param name="squad">Their sheets, front to back: "people/orc-man/cooking-2".</param>
     /// <param name="foes">The same, the front first.</param>
@@ -105,6 +108,7 @@ internal sealed partial class BattleStage : Control
     /// <summary>It falls over everybody but these.</summary>
     public void Veiled(IEnumerable<Who> but)
     {
+        if (_before is { } before) _people.MoveChild(before, -1);
         _people.MoveChild(Veil, -1);
         _people.MoveChild(Lines, -1);
         foreach (Who who in but) _people.MoveChild(_actors[who], -1);
@@ -119,6 +123,13 @@ internal sealed partial class BattleStage : Control
     {
         _people.AddChild(drawing);
         _people.MoveChild(drawing, 0);
+    }
+
+    /// <summary>It lies before everybody, and under what falls over them in the great moments.</summary>
+    public void AddBefore(CanvasItem drawing)
+    {
+        _people.AddChild(drawing);
+        _before = drawing;
     }
 
     public Actor this[Who who] => _actors[who];
@@ -149,6 +160,7 @@ internal sealed partial class BattleStage : Control
     {
         _people.MoveChild(Lines, -1);
         foreach (Who who in whom) _people.MoveChild(_actors[who], -1);
+        if (_before is { } before) _people.MoveChild(before, -1);
     }
 
     public void Add(Node2D drawing) => _people.AddChild(drawing);

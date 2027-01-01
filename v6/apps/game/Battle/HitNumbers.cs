@@ -129,5 +129,5 @@ internal sealed partial class HitNumbers(KitTools kit, BattleStage stage) : Node
         DrawString(font, at, word, fontSize: (int)size, modulate: White with { A = clear });
     }
 
-    private static float Ease(float share) => 1 - MathF.Pow(1 - Math.Clamp(share, 0, 1), 3);
+    private static float Ease(float share) => Curves.Lands(Math.Clamp(share, 0, 1));
 }

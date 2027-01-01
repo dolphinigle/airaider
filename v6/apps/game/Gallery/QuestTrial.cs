@@ -34,6 +34,8 @@ internal static class QuestTrial
         SoundPlayer heard = new(files);
         PlaySounds sounds = new(heard, new(files), new(heard, files), Fort: null);
         QuestPlayer player = new(PlayTools.Of(kit, show, before.FortView(), words, sounds.Heard, now => beside.Ask(Chances.OnTheWay, now) is { IsKnown: true } known ? known.Last : null), skill => before.NameOf(skill), new Pace { Speed = asked is [var speed, ..] ? speed : 1 }, sounds, over) { First = asked is [_, var first, ..] ? first : 0 };
+        // How long each part is, by the pictures of a film.
+        player.Goes += part => Godot.GD.Print($"part {part} begins at picture {Godot.Engine.GetProcessFrames()}");
         player.AddChild(sounds.Player);
         player.AddChild(sounds.Music);
         return player;

@@ -1,5 +1,6 @@
 using Godot;
 using Misfits.Core;
+using Misfits.Game.Battle;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Pieces;
 using Misfits.Game.People;
@@ -33,7 +34,7 @@ internal sealed partial class LootCard : Control
     }
 
     /// <summary>0: not there yet, 1: it lies there.</summary>
-    public float In { set => (Scale, Modulate) = (Vector2.One * (.6f + .4f * (1 - MathF.Pow(1 - value, 3))), new(1, 1, 1, Math.Min(1, value * 2))); }
+    public float In { set => (Scale, Modulate) = (Vector2.One * (.6f + .4f * Curves.Springs(value)), new(1, 1, 1, Math.Min(1, value * 2))); }
 
     /// <summary>It is lost: grey, and askew.</summary>
     public bool IsLost { set => (Material, Rotation) = (value ? Colours.Locked : null, value ? -.07f : 0); }

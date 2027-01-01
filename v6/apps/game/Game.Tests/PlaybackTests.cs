@@ -29,9 +29,11 @@ public sealed class PlaybackTests
         QuestShow show = before.QuestShow(game.Now, game.Must(new EndWeek()))!;
         Seq<Chapter> chapters = Course.Of(show);
         Assert.IsType<Chapter.Home>(chapters[^1]);
-        Assert.Equal(show.Stops, chapters.OfType<Chapter.At>().Select(chapter => chapter.Stop));
-        // The treasure lies behind the last foes, and they lie there too.
-        Assert.All(chapters.OfType<Chapter.At>().Where(chapter => chapter.Stop is TreasureStop), chapter => Assert.IsType<FightStop>(chapter.Before));
+        Assert.Equal(show.Stops.Where(stop => stop is not TreasureStop), chapters.OfType<Chapter.At>().Select(chapter => chapter.Stop));
+        // The treasure stands behind the last foes, in their room.
+        Chapter.At last = Assert.Single(chapters.OfType<Chapter.At>(), chapter => chapter.Behind is not null);
+        Assert.IsType<FightStop>(last.Stop);
+        Assert.Equal(show.Stops[^1], last.Behind);
     }
 
     /// <summary>What stands in the strip is counted blow by blow as it is seen, and at the next door it must be what the quest says.</summary>

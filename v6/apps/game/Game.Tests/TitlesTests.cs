@@ -1,4 +1,5 @@
 using System.Text.Json;
+using Misfits.Core;
 using Misfits.Game.Playback.Titles;
 using Misfits.Game.Sound;
 using Misfits.Media;
@@ -42,5 +43,14 @@ public sealed class TitlesTests
     {
         HashSet<string> conditions = [.. new TestGame(GameModules.All()).Now.Defs<QuestCondition>().Select(condition => condition.Key.Name)];
         Assert.Equal([], new[] { "blood-moon", "dread-fog" }.Except(conditions));
+    }
+
+    /// <summary>A title has room for two things a condition changes, and each condition changes something.</summary>
+    [Fact]
+    public void EachConditionSaysWhatItChanges()
+    {
+        TestGame game = new(GameModules.All());
+        foreach (QuestCondition condition in game.Now.Defs<QuestCondition>())
+            Assert.InRange(new[] { condition.FoeHp != Share.None, condition.StartHp != Share.None, condition.Reward != Share.None, condition.Gold != Share.None, condition.PaysFavour }.Count(changes => changes), 1, 2);
     }
 }

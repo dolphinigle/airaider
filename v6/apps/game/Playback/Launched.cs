@@ -13,7 +13,7 @@ namespace Misfits.Game.Playback;
 /// </summary>
 internal sealed partial class Launched : Control
 {
-    private const double Shoots = .2, Springs = .22, Hangs = 1.05, Snaps = .2;
+    private const double Shoots = .2, Springs = .22, Hangs = .55, Snaps = .2;
     private const float Bows = 120, TooLarge = 1.28f, InStrip = .34f;
     private const int Sparks = 22, Rays = 12;
     private static readonly Color Light = new("#ffe08a"), White = new("#fffbe8");

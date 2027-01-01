@@ -52,7 +52,16 @@ public sealed record RoomOnNotice(string? Picture, (Key<BuildingKind> Kind, int 
 public sealed record AskedBy(Key<Faction> Faction, Line Name, string Cloth);
 
 /// <param name="Favour">What the faction gives for it when it is won.</param>
-public sealed record ConditionOnNotice(Key<QuestCondition> What, Line Name, Line About, Amount Favour);
+public sealed record ConditionOnNotice(Key<QuestCondition> What, Line Name, Line About, Amount Favour)
+{
+    /// <summary>What it changes, by the rules.</summary>
+    public required Seq<ChangeOnNotice> Changes { get; init; }
+}
+
+public enum Changed { FoeHp, StartHp, Reward, Gold, Favour }
+
+/// <param name="By">So much more; below nothing, less. Nothing for favour, which is no share.</param>
+public sealed record ChangeOnNotice(Changed What, Share By);
 
 /// <summary>One stop of the way, as small as it stands on a notice.</summary>
 public abstract record StopOnNotice
@@ -103,7 +112,15 @@ public static class QuestBoards
     private static RoomOnNotice Room(Reading reading, Place place, QuestRoom room) =>
         new(room.Where.OfPlace is { } own ? $"{place.Picture}-{own}" : null, room.Where.OfFort is { } building ? (building, reading.Standing(building)?.Tier ?? 1) : null);
 
-    internal static ConditionOnNotice Condition(Reading reading, OnCard on) => new(on.What, reading.NameOf(on.What), reading.WordOf(on.What, "about"), on.Favour);
+    internal static ConditionOnNotice Condition(Reading reading, OnCard on)
+    {
+        QuestCondition rules = reading.Def(on.What);
+        (Changed What, Share By)[] all = [(Changed.FoeHp, rules.FoeHp), (Changed.StartHp, rules.StartHp), (Changed.Reward, rules.Reward), (Changed.Gold, rules.Gold)];
+        return new(on.What, reading.NameOf(on.What), reading.WordOf(on.What, "about"), on.Favour)
+        {
+            Changes = [.. all.Where(one => one.By != Share.None).Select(one => new ChangeOnNotice(one.What, one.By)), .. rules.PaysFavour ? [new ChangeOnNotice(Changed.Favour, Share.None)] : Array.Empty<ChangeOnNotice>()],
+        };
+    }
 
     internal static StopOnNotice Stop(Reading reading, QuestRoom room) => room switch
     {

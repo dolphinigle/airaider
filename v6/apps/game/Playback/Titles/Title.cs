@@ -31,7 +31,7 @@ internal sealed partial class Title : CanvasGroup
 
     /// <summary>Lays it down on the clock, over the stage and under what is read.</summary>
     /// <param name="stays">How long it stands at least, if it doesn't end by itself: then it is there until its scene is over.</param>
-    /// <returns>When it has been seen.</returns>
+    /// <returns>When it has been seen: as it begins to fade, the next thing may begin.</returns>
     public static double Play(PlayTools tools, Timeline time, Control front, double at, string name, string says, IReadOnlyList<Under>? under = null, double stays = 4.5)
     {
         Title one = new(tools.Kit, name, says, under ?? []);
@@ -39,12 +39,12 @@ internal sealed partial class Title : CanvasGroup
         // It is there from the beginning, so that its pictures are open when it comes.
         front.AddChild(one);
         foreach (Cue cue in row.Sounds ?? []) time.At(at + cue.At, () => tools.Heard?.Play($"title/{cue.Sound}", cue.Loud, cue.Pitch));
-        double lasts = row.Lasts ?? stays;
+        double lasts = row.Lasts ?? stays, seen = at + (row.Fades ?? lasts);
         time.At(at, () => one.Visible = true);
         if (row.Lasts is not null) time.Over(at, lasts, share => one.Goes((float)(share * lasts), isOver: share >= 1));
         else time.At(at, () => one._runs = true);
-        time.Step(at, at + lasts);
-        return at + lasts;
+        time.Step(at, seen);
+        return seen;
     }
 
     private bool _runs;
@@ -83,7 +83,7 @@ internal sealed partial class Title : CanvasGroup
             _dealt = (row.Deals ?? []).ToDictionary(deal => deal.Key, deal => Drawn(deal.Value));
             string[] all = [.. row.Pieces.Select(piece => NameOf(piece.Picture)), .. row.Pieces.Select(piece => piece.Or).OfType<string>(), .. (row.Throws ?? []).SelectMany(PicturesOf), "w-strip"];
             foreach (string name in all.Distinct()) Hold($"quest-ui/titles/{name}");
-            foreach (Under one in under) Hold(one.Icon);
+            foreach (Under one in under) Hold($"icons/{one.Icon}");
         }
 
         public float Now { private get; set { field = value; QueueRedraw(); } }
@@ -140,8 +140,8 @@ internal sealed partial class Title : CanvasGroup
             float share = Math.Clamp(((move.IsStepped ? stepped : Now) - move.At) / move.Lasts, 0, 1);
             return move.By * (move.How switch
             {
-                How.Out => 1 - MathF.Pow(1 - share, 3),
-                How.Back => Back(share),
+                How.Out => Curves.Lands(share),
+                How.Back => Curves.Springs(share),
                 How.Gallop => MathF.Pow(share, 1.25f),
                 How.Pulse => MathF.Sin(share * MathF.PI),
                 _ => share,
@@ -153,9 +153,6 @@ internal sealed partial class Title : CanvasGroup
             float swings = MathF.Sin(stepped * wave.Speed + wave.Phase);
             return wave.By * (wave.Beat switch { Beat.Hops => -Math.Abs(swings), Beat.Nods => Math.Max(0, swings), _ => swings });
         }
-
-        /// <summary>A little too far, and back.</summary>
-        private static float Back(float share) => 1 + 2.4f * MathF.Pow(share - 1, 3) + 1.4f * MathF.Pow(share - 1, 2);
 
         private (Vector2 By, float Turn, float Grows) JoltOf(Shaken? shaken)
         {
@@ -197,7 +194,7 @@ internal sealed partial class Title : CanvasGroup
         private void Words()
         {
             Strip strip = _row.Strip;
-            float open = Back(Math.Clamp((Now - strip.At) / Opens, 0, 1)), usual = 820 / strip.Wide;
+            float open = Curves.Springs(Math.Clamp((Now - strip.At) / Opens, 0, 1)), usual = 820 / strip.Wide;
             if (Now <= strip.At || open < .01f || _pictures["quest-ui/titles/w-strip"] is not { Texture: { } paper } picture) return;
             Vector2 whole = picture.Size, size = new(strip.Wide, whole.Y * strip.Wide / whole.X * usual * (_under.Count > 0 ? 1.13f : 1));
             DrawSetTransform(new Vector2(800, strip.Y + (strip.Dips is { } dips ? Moved(dips, Now) : 0)) * Large, 0, new Vector2(open, 1) * Large);
@@ -212,7 +209,7 @@ internal sealed partial class Title : CanvasGroup
             DrawSetTransform(new Vector2(800, strip.Y + 31) * Large, 0, new Vector2(open, 1) * Large * fits);
             foreach (Under one in _under)
             {
-                if (_pictures[one.Icon].Texture is { } sign) DrawTextureRect(sign, new(left, -SignWide / 2, SignWide, SignWide), false);
+                if (_pictures[$"icons/{one.Icon}"].Texture is { } sign) DrawTextureRect(sign, new(left, -SignWide / 2, SignWide, SignWide), false);
                 DrawString(bold, new(left + SignWide + 8, Small * .35f), one.Says, fontSize: (int)Small, modulate: Ink);
                 left += WideOf(one) + Beside;
             }

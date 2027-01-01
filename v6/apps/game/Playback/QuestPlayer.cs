@@ -93,6 +93,9 @@ internal sealed partial class QuestPlayer(PlayTools tools, Func<Key<Skill>, Line
         if (!pace.IsPaused) _scene?.Time.EndStep();
     }
 
+    /// <summary>It goes on to that part, from 0.</summary>
+    internal event Action<int>? Goes;
+
     /// <summary>The part that is being watched, from 0.</summary>
     internal int At => _at;
     internal int Parts => _chapters.Count;
@@ -115,10 +118,17 @@ internal sealed partial class QuestPlayer(PlayTools tools, Func<Key<Skill>, Line
     {
         _scene?.QueueFree();
         (_at, _waited, pace.IsPaused) = (chapter, 0, false);
+        Goes?.Invoke(chapter);
         _head.Lights();
         _tools = tools with { Sharpness = Scaling() * GetViewport().GetStretchTransform().Scale.X };
         if (_chapters[chapter] is Chapter.At at) tools.Tally.Begins(at.Stop.Number);
         AddChild(_scene = Made(_chapters[chapter]));
+        // The treasure lies in the room of the last foes: one comes to it without going anywhere.
+        _scene.Comes += stop =>
+        {
+            tools.Tally.Begins(stop);
+            _head.Goes(stop);
+        };
         // Under what lies over every scene, whatever else hangs here.
         MoveChild(_scene, _head.GetIndex());
         // At home they are not on the way any more: then the page belongs to the scene alone.
@@ -138,7 +148,6 @@ internal sealed partial class QuestPlayer(PlayTools tools, Func<Key<Skill>, Line
     {
         Chapter.At { Stop: FightStop fight } => new FightScene(_tools, fight, () => sounds?.Music.Victory(tools.Show.Kind, tools.Fort.Season.Name)),
         Chapter.At { Stop: CheckStop check } => new CheckScene(_tools, check, skillName(check.Skill)),
-        Chapter.At { Stop: TreasureStop treasure, Before: var before } => new TreasureScene(_tools, treasure, before as FightStop),
         _ => new HomeScene(_tools, skillName, Over),
     };
 
@@ -156,7 +165,7 @@ internal sealed partial class QuestPlayer(PlayTools tools, Func<Key<Skill>, Line
         if (chapter is Chapter.At { Stop: var stop })
         {
             _around!.Go(stop.Where.Heard, stop.Where.Building is null ? tools.Show.Quest.Weather.Name : null, stop.Where.Cover);
-            if (stop is TreasureStop || stop.Number > 0) return;
+            if (stop.Number > 0) return;
             if (tools.Show.IsAtHome) sounds.Music.InRaid(tools.Show.Against.Name);
             else sounds.Music.OnQuest(tools.Show.Picture);
         }

@@ -14,7 +14,7 @@ namespace Misfits.Game.Playback;
 internal sealed partial class CheckScene : StopScene
 {
     private const float Beside = 130, FarthestAlong = 1380, ShowsDown = 520;
-    private const double Goes = .7, Stroke = .95, Footfall = .44, Rolls = 1.9, Answers = .2, Shown = 1.5, AfterIt = .5, Comes = .25;
+    private const double Stroke = .6, Footfall = .3, Rolls = 1.2, Shown = .6, Opens = .2;
     private readonly CheckStop _stop;
     private readonly int _by;
     private readonly CurioPicture? _curio;
@@ -29,7 +29,6 @@ internal sealed partial class CheckScene : StopScene
         HazardTile? danger = stop.Hazard is { } hazard ? new(tools.Kit, hazard) : null;
         CheckBand band = new(tools.Kit, tools.Show.Squad[_by], stop, skill, prize ?? (Control)danger!);
         CheckBars bars = new(tools.Kit, Stage, tools.Tally, _by, LineOf(stop));
-        Step(band, bars);
 
         Actor by = Ours(_by);
         // So that hand or tool is at the thing. Whoever only talks to it keeps a step away.
@@ -39,13 +38,18 @@ internal sealed partial class CheckScene : StopScene
         // As near to the marked place as leaves most of the thing in sight.
         if (hit is { } marked && _curio is { } thing) edge = Math.Clamp(marked.At.X, edge, Math.Max(edge, thing.Left + thing.Wide * .4f));
         float to = Math.Min(FarthestAlong, touches is null ? edge - Beside : edge - reach) - by.Home.X;
-        WalkOne(by, 0, to, Goes, At);
-        Steps(At, Goes, to);
-        At += Goes;
+        // They go to it while it is talked about (D-1103 point 4350), but not past an envoy who stands there.
+        bool isFree = stop.Number > 0 || tools.Show.Envoy is null;
+        ComeIn(isFree ? (_by, to) : null);
+        if (!isFree) GoesTo(_by, to);
+        // The bar opens as they arrive.
+        At = Math.Max(At, StopsAt(by) - Opens);
+        Step(band, bars);
+        At = Math.Max(At + Opens / 2, StopsAt(by));
         // Where it is done, on the stage.
         Vector2 work = by.Home + new Vector2(to, 0) + (touches is { } tip ? by.From(Vector2.Zero, doing, tip) : new(Beside, -by.Tall * by.Centimetre * .55f));
         Work(by, hit?.At ?? work, hit?.Burst, hit?.Colour);
-        Roll(band, bars, work);
+        Roll(band, bars);
         Time.At(At, () =>
         {
             band.Ends(stop.IsPassed);
@@ -58,64 +62,55 @@ internal sealed partial class CheckScene : StopScene
             if (!stop.IsPassed || stop.Prize is null) tools.Tally.Decides(stop.IsPassed);
             Stage.Air.Play(new(stop.IsPassed ? "magic" : "smoke", new(work - new Vector2(60, 60), new(120, 120)), BattleStage.Centimetre) { IsBlow = true, IsStruck = true });
         });
-        Brings(work);
+        double lands = Brings(work);
         Time.Step(At, At + Shown);
-        At += Shown;
-        Time.At(At, () =>
+        Time.At(At + Shown, () =>
         {
             band.QueueFree();
             bars.QueueFree();
             by.Take("idle");
         });
-        WalkOne(by, to, 0, Goes, At);
-        At += Goes;
+        // What they say about it comes as the bar goes, or as the prize does, and nobody walks back: all go on from where they are.
+        At = Math.Max(At + Shown, lands - .2);
         GoOn();
     }
 
     /// <summary>From there on it is passed.</summary>
     private static float LineOf(CheckStop stop) => 1 - (float)stop.Chance.Parts / Share.Whole;
 
-    /// <summary>The spark runs along the bar, and a thread of fire hangs from it down to the work.</summary>
-    private void Roll(CheckBand band, CheckBars bars, Vector2 work)
+    /// <summary>The spark runs along the bar.</summary>
+    private void Roll(CheckBand band, CheckBars bars)
     {
         // Dice for show: the rules have thrown theirs, and the spark only has to end on the right side of the line.
         float line = LineOf(_stop), ends = _stop.IsPassed ? Mathf.Lerp(line, 1, .15f + .8f * Random.Shared.NextSingle()) : line * (.1f + .8f * Random.Shared.NextSingle());
-        EmberThread thread = new() { To = work };
-        Time.At(At, () =>
-        {
-            Front.AddChild(thread);
-            Front.MoveChild(band, -1);
-        });
         // It slows down towards its end, where everybody looks.
-        Time.Over(At, Rolls, share =>
-        {
-            band.Roll = bars.Roll = ends * (1 - MathF.Pow(1 - share, 2.6f));
-            thread.From = band.Tip;
-        });
+        Time.Over(At, Rolls, share => band.Roll = bars.Roll = ends * Curves.Lands(share));
         At += Rolls;
-        Time.At(At + .12, thread.QueueFree);
         Time.Over(At, .6, share => band.Settles = share);
     }
 
     /// <summary>What comes of it: the thing changes or refuses, a prize is launched, somebody learns, is healed or hurt.</summary>
-    private void Brings(Vector2 work)
+    /// <returns>When a prize is in the strip. 0: there is none.</returns>
+    private double Brings(Vector2 work)
     {
-        Time.At(At + Answers, Answer);
-        if (_stop.IsPassed && _curio is { } changes) Time.Over(At + Answers, .4, share => changes.Done = share);
+        Time.At(At, Answer);
+        if (_stop.IsPassed && _curio is { } changes) Time.Over(At, .4, share => changes.Done = share);
         if (!_stop.IsPassed && _curio is { } refuses) Time.Over(At, .45, share => refuses.Shakes = (1 - share) * MathF.Sin(share * 46) * 13);
-        At += Answers;
+        double lands = 0;
         if (_stop is { IsPassed: true, Prize: { } won })
-            At = Launched.Fly(Tools, Time, Front, won, At, _curio?.Middle ?? work, new(Math.Clamp(_curio?.Middle.X ?? work.X, 300, BattleStage.Wide - 300), ShowsDown), () =>
+            lands = Launched.Fly(Tools, Time, Front, won, At, _curio?.Middle ?? work, new(Math.Clamp(_curio?.Middle.X ?? work.X, 300, BattleStage.Wide - 300), ShowsDown), () =>
             {
                 Tools.Tally.Decides(isWon: true);
                 if (won is { Kind: LootKind.Gold, HowMuch: { } gold }) Tools.Tally.Finds(gold);
-            }) - Shown + AfterIt;
-        if (_stop.Xp is { } xp) Gain(_by, new(Tools.Kit, "company-numbers/experience", $"{Numbers.Change(xp)} {Tools.Kit.Book.Say(Line.Of("playback/xp"))}"), "xp-counts");
+            });
+        LastsUntil(lands);
+        if (_stop.Xp is { } xp) Gain(_by, new(Tools.Kit, "company-numbers/experience", $"{Numbers.Change(xp)} {Tools.Kit.Book.Say(Line.Of("playback/xp"))}"), "xp-counts", At);
         foreach (int place in Places) if (_stop.HpAfter[place] - _stop.Hp[place] is var change && change != Amount.Zero)
         {
             Time.At(At, () => Tools.Tally.Has(place, _stop.HpAfter[place]));
-            Gain(place, new(Tools.Kit, "company-numbers/hp", Numbers.Change(change), isBad: change < Amount.Zero), change < Amount.Zero ? "wounded" : "healed");
+            Gain(place, new(Tools.Kit, "company-numbers/hp", Numbers.Change(change), isBad: change < Amount.Zero), change < Amount.Zero ? "wounded" : "healed", At + .15);
         }
+        return lands;
     }
 
     public override void _ExitTree() => _waits?.End();
@@ -129,7 +124,7 @@ internal sealed partial class CheckScene : StopScene
             Front.AddChild(bars);
             Front.AddChild(band);
         });
-        Time.Over(At, Comes, share => band.Modulate = bars.Modulate = new(1, 1, 1, share));
+        Time.Over(At, Opens, share => band.Modulate = bars.Modulate = new(1, 1, 1, share));
     }
 
     /// <summary>In which picture they do it, and what of it touches the thing. None: nothing does.</summary>

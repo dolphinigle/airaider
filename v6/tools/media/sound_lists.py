@@ -19,6 +19,11 @@ OLDER, CONTENT, MUSIC = ASSETS / "apps/game/sound/audio", ASSETS / "sound", ASSE
 PLACES = glob.glob(str(V6.parent / "experiments/E-0676-*"))[0]
 OLD_LANDS = {"mountains-frozen-north": "mountains", "caves-undercity": "caves"}
 
+# What each sound of a great title was cut from.
+TITLES = {"hooves": "effect/hooves-on-the-ground", "lance": "effect/wood-breaks", "steel": "effect/swords-clash", "paper": "effect/paper-or-cards-rustling", "thump": "effect/heavy-thump-on-earth",
+          "s-cart": "effect/heap-of-wood-falls", "s-failed": "effect/great-bell-or-gong", "s-cheer": "ambience/cheering-crowd", "s-fog": "ambience/ghostly-moan", "s-moon": "ambience/wolves",
+          "s-complete": "victory-settlement-randommind-medieval-victory-theme"}
+
 read = lambda path: json.loads(Path(path).read_text())
 key = lambda name: re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
 percent = lambda pair: [round(x * 100) for x in pair]
@@ -57,9 +62,10 @@ def sounds():
                      **({"plays": new["plays"]} if "plays" in new else {}), "licences": sorted(set(new["made of"].values()))})
     assert not (left := unused(CONTENT, used)), f"no sound uses {left}"
     assert all((CONTENT / f).exists() for f in used)
-    # Those of a watched quest's great titles lie beside their pictures, each played as its title's row says.
+    # Those of a watched quest's great titles lie beside their pictures, each played as its title's row says. Each is cut from a sound or a piece of music of ours (E-0791 HANDOVER.md).
+    licences_of = {row["key"]: row["licences"] for row in rows} | {piece["id"]: [piece["license"]] for piece in read(V6 / "apps/game/music/library.json")["victory"]}
     for file in sorted((ASSETS / "quest-ui/titles/sound").glob("*.ogg")):
-        rows.append({"key": f"title/{file.stem}", "files": [f"sound/title/{file.stem}"], "bus": "effects", "volume": [100, 100], "pitch": [100, 100], "loop": False, "tune": False, "licences": ["made for the titles in E-0791"]})
+        rows.append({"key": f"title/{file.stem}", "files": [f"sound/title/{file.stem}"], "bus": "effects", "volume": [100, 100], "pitch": [100, 100], "loop": False, "tune": False, "licences": licences_of[TITLES[file.stem]]})
     write("sounds.json", rows)
 
 

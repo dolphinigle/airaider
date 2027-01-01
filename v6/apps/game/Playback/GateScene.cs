@@ -1,3 +1,4 @@
+using Godot;
 using Misfits.Game.Battle;
 using Misfits.Game.Fort;
 using Misfits.Views;
@@ -15,12 +16,15 @@ internal abstract partial class GateScene(PlayTools tools, IEnumerable<float> sq
 
     private static StagePlace PlaceOf(PlayTools tools) => tools.PlaceOf(new SettingView(null, default, [], null) { Building = (new("gate"), tools.Fort.GateTier) });
 
-    private static Standing Stands(IEnumerable<float> squad) => new(Centimetre, [.. squad.Select(share => share * BattleStage.Wide)]);
+    private static Standing Stands(IEnumerable<float> squad) => new(Centimetre, [.. squad.Select(share => share * BattleStage.Wide)]) { Floor = BattleStage.Floor };
 
-    private static LandPicture Land(PlayTools tools)
+    /// <summary>The land is laid out for a gate whose floor is where a page without a strip has it.</summary>
+    private static Node2D Land(PlayTools tools)
     {
         LandPicture land = new(tools.Kit.Pictures, tools.Kit.Tables, tools.Fort, middle: 0);
         land.LookThroughTheGate(tools.Fort.GateTier, new(BattleStage.Wide, BattleStage.High), tools.Sharpness);
-        return land;
+        Node2D higher = new() { Position = new(0, BattleStage.Floor - Standing.FloorOfAPage) };
+        higher.AddChild(land);
+        return higher;
     }
 }
