@@ -16,20 +16,22 @@ namespace Misfits.Game.Board;
 internal sealed partial class BoardPage(KitTools kit, Playing playing, QuestAnswers answers, Action<Id<Quest>> opens, Action closes) : Screen<QuestBoardView>
 {
     private const int Across = 3;
-    private const float Edge = 16, Gap = 20, HeadHigh = 60, Bar = 60, MapShape = 9f / 16;
+    private const float Edge = 16, Gap = 20, HeadHigh = 60, Bar = 60, MapShape = 9f / 16, Frame = 18;
+    private static readonly Vector2 Plaque = new(172, 52);
     /// <summary>The round cross in the corner, at the same place on the board and on the squad's page (D-1103 point 4391).</summary>
     internal const float CloseSide = 52;
     internal const string Wood = "quest-ui/board";
     private readonly WorldMap _map = new(kit);
-    private readonly Words _title = new(kit, Line.Of("board/board"), TextSize.Title, Weight.Heavy) { Ink = Colours.OnDark }, _week = new("", TextSize.Heading, Weight.Heavy) { Ink = Colours.Gilt, Align = HorizontalAlignment.Right };
+    private readonly Words _title = new(kit, Line.Of("board/board"), TextSize.Title, Weight.Heavy) { Ink = Colours.OnDark }, _week = new("", TextSize.Heading, Weight.Heavy) { Align = HorizontalAlignment.Center };
     private readonly SignButton _close = new(kit, "cross", Line.Of("kit/close"), closes);
+    private readonly Ornament _plaque = new(kit, "week-plaque"), _frame = new(kit, "map-frame");
     private readonly PictureBox _wood = new(kit, Wood, fills: true);
     private ScrollList? _list;
 
     public override void _Ready()
     {
         _list = new(kit, NoticeSlot.High, () => new NoticeSlot(new(kit, opens), new(kit, Line.Of("board/call-back"), () => playing.Does(new ClearSquad()))), Fill, Line.Of("board/nothing")) { Columns = Across };
-        foreach (Control part in new Control[] { _wood, _title, _week, _list, _map, _close }) AddChild(part);
+        foreach (Control part in new Control[] { _wood, _title, _plaque, _week, _list, _map, _frame, _close }) AddChild(part);
         Resized += Place;
         Place();
     }
@@ -61,8 +63,10 @@ internal sealed partial class BoardPage(KitTools kit, Playing playing, QuestAnsw
         _wood.Size = Size;
         (_title.Position, _title.Size) = (new(Edge + 8, 4), new(560, HeadHigh - 8));
         (_close.Position, _close.Size) = (new(Size.X - Edge - CloseSide, 6), new(CloseSide, CloseSide));
-        (_week.Position, _week.Size) = (new(right, 8), new(wide - 64, HeadHigh - 16));
+        (_plaque.Position, _plaque.Size) = (new(_close.Position.X - Gap - Plaque.X, 4), Plaque);
+        (_week.Position, _week.Size) = (_plaque.Position, _plaque.Size);
         (_list.Position, _list.Size) = (new(Edge, HeadHigh), new(left, Size.Y - HeadHigh));
-        (_map.Position, _map.Size) = (new(right, Size.Y - Edge - high), new(wide, high));
+        (_frame.Position, _frame.Size) = (new(right, Size.Y - Edge - high), new(wide, high));
+        (_map.Position, _map.Size) = (_frame.Position + new Vector2(Frame, Frame), _frame.Size - 2 * new Vector2(Frame, Frame));
     }
 }

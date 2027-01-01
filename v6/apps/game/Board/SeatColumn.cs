@@ -30,8 +30,8 @@ internal sealed partial class SeatColumn : Control
         _seat = seat;
         foreach (Node old in GetChildren()) old.QueueFree();
         QueueRedraw();
-        AddChild(new Plate(Colours.Dark with { A = 1 }) { Position = new(Edge - 4, Edge - 4), Size = new(36, 36), ZIndex = 1 });
-        AddChild(new Words($"{seat.Place}", TextSize.Strong, Weight.Heavy) { Ink = Colours.Gilt, Align = HorizontalAlignment.Center, Position = new(Edge - 4, Edge - 4), Size = new(36, 36), ZIndex = 1 });
+        AddChild(new Ornament(_kit, "seat-paper") { Size = Whole, Modulate = seat.Who is null ? new(.86f, .84f, .8f) : Colors.White });
+        AddChild(new SeatNumber(_kit, seat.Place, 42) { Position = new(-4, -6), ZIndex = 1 });
         if (seat.Who is not { } who)
         {
             AddChild(new Words(_kit, Line.Of("board/free-seat"), TextSize.Plain) { Ink = Colours.Faint, Align = HorizontalAlignment.Center, Wraps = true, Position = new(24, Whole.Y / 2 + 24), Size = new(Whole.X - 48, 70) });
@@ -56,15 +56,11 @@ internal sealed partial class SeatColumn : Control
 
     public override void _Draw()
     {
-        bool isFree = _seat?.Who is null;
-        StyleBoxFlat look = Sheet.LookOf(SheetKind.Card, IsAsked ? Colours.Picked : _seat?.Who is { } who ? Colours.Rarity(Math.Clamp((who.Star.Halves + 1) / 2, 1, 5)) : Colours.Faint);
-        look.BgColor = IsAsked ? Colours.PickedCard : isFree ? Colours.Sunk : Colours.Card;
-        look.SetBorderWidthAll(4);
-        DrawStyleBox(look, new(Vector2.Zero, Whole));
-        if (!isFree) return;
-        Vector2 middle = new(Whole.X / 2, Whole.Y / 2 - 20);
-        DrawLine(middle - new Vector2(24, 0), middle + new Vector2(24, 0), Colours.Faint, 7);
-        DrawLine(middle - new Vector2(0, 24), middle + new Vector2(0, 24), Colours.Faint, 7);
+        // A glow behind the paper.
+        if (!IsAsked) return;
+        StyleBoxFlat glow = new() { BgColor = Colours.Picked, AntiAliasing = true };
+        glow.SetCornerRadiusAll(12);
+        DrawStyleBox(glow, new Rect2(Vector2.Zero, Whole).Grow(6));
     }
 
     /// <summary>Each with how likely they pass.</summary>
@@ -77,6 +73,16 @@ internal sealed partial class SeatColumn : Control
             AddChild(new Icon(_kit, Signs.Of(check.Skill), Line.Of("board/check", ("skill", nameOf(check.Skill)), ("level", check.Level))) { CustomMinimumSize = Vector2.Zero, Position = at, Size = new(32, 32) });
             AddChild(new Words(NoticeCard.Percent(check.Chance), TextSize.Small, Weight.Heavy) { GivesWay = true, Position = at + new Vector2(34, 2), Size = new(Each - 37, 28) });
         }
+    }
+}
+
+/// <summary>The number of a place in the squad, on its badge.</summary>
+internal sealed partial class SeatNumber : Ornament
+{
+    public SeatNumber(KitTools kit, int place, float side) : base(kit, "seat-number")
+    {
+        Size = new(side, side);
+        AddChild(new Words($"{place}", side > 36 ? TextSize.Strong : TextSize.Plain, Weight.Heavy) { Ink = Colours.Gilt, Align = HorizontalAlignment.Center, Size = Size });
     }
 }
 

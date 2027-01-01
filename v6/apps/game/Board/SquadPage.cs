@@ -16,12 +16,13 @@ namespace Misfits.Game.Board;
 /// </summary>
 internal sealed partial class SquadPage : Screen<SquadSheet>
 {
-    private const float Edge = 16, Gap = 14, HeadHigh = 102, BarHigh = 172, SeatGap = 11;
+    private const float Edge = 16, Gap = 14, HeadHigh = 102, BarHigh = 172, SeatGap = 11, Inside = 24;
     private readonly KitTools _kit;
     private readonly Playing _playing;
     private readonly QuestAnswers _answers;
     private readonly Action _people;
     private readonly PictureBox _wood;
+    private readonly Ornament _bar, _frame;
     private readonly SignButton _close;
     private readonly WordButton _clear, _auto, _send;
     private readonly HBoxContainer _tabs = new() { ClipContents = true, MouseFilter = MouseFilterEnum.Pass };
@@ -39,6 +40,7 @@ internal sealed partial class SquadPage : Screen<SquadSheet>
     {
         (_kit, _playing, _answers, _people) = (kit, playing, answers, people);
         _wood = new(kit, BoardPage.Wood, fills: true);
+        (_bar, _frame) = (new(kit, "seat-bar"), new(kit, "map-frame") { ZIndex = 1 });
         _close = new(kit, "cross", Line.Of("kit/close"), back);
         _clear = new(kit, Line.Of("board/clear"), () => playing.Does(new ClearSquad()));
         _auto = new(kit, Line.Of("board/auto-pick"), Fill);
@@ -54,7 +56,7 @@ internal sealed partial class SquadPage : Screen<SquadSheet>
 
     public override void _Ready()
     {
-        foreach (Control part in new Control[] { _wood, _close, _tabs, _notice, _middle, _win, _hurt, _clear, _auto, _send, _picker, _items, _hand }) AddChild(part);
+        foreach (Control part in new Control[] { _wood, _close, _tabs, _notice, _bar, _middle, _frame, _win, _hurt, _clear, _auto, _send, _picker, _items, _hand }) AddChild(part);
         Resized += Place;
         Place();
     }
@@ -141,15 +143,17 @@ internal sealed partial class SquadPage : Screen<SquadSheet>
         if (!IsInsideTree() || Size.X <= 0) return;
         float middle = Edge + NoticeCard.Whole.X + Gap, seats = 3 * SeatColumn.Whole.X + 2 * SeatGap, right = middle + seats + Gap, seatTop = Size.Y - BarHigh - SeatColumn.Whole.Y, stageHigh = seatTop - HeadHigh - 10;
         _wood.Size = Size;
+        (_bar.Position, _bar.Size) = (new(middle - 6, Size.Y - BarHigh + 2), new(seats + 12, BarHigh - 6));
+        (_frame.Position, _frame.Size) = (new(middle, HeadHigh), new(seats, stageHigh));
         (_close.Position, _close.Size) = (new(Size.X - Edge - BoardPage.CloseSide, 6), new(BoardPage.CloseSide, BoardPage.CloseSide));
         (_tabs.Position, _tabs.Size) = (new(Edge, 7), new(_close.Position.X - Edge - Gap, QuestTab.High));
         _notice.Position = new(Edge, HeadHigh + 8);
         (_middle.Position, _middle.Size) = (new(middle, HeadHigh), new(seats, Size.Y - HeadHigh));
         (_picker.Position, _picker.Size) = (new(right, HeadHigh), new(Size.X - right - Edge, Size.Y - HeadHigh - Edge));
         (_items.Position, _items.Size) = (_picker.Position, _picker.Size);
-        float bar = Size.Y - BarHigh + 8;
-        (_win.Position, _hurt.Position) = (new(middle, bar), new(middle + Gauge.Wide + 20, bar));
-        float end = middle + seats;
+        float bar = Size.Y - BarHigh + (BarHigh - Gauge.Wide) / 2;
+        (_win.Position, _hurt.Position) = (new(middle + 14, bar), new(middle + Gauge.Wide + 26, bar));
+        float end = middle + seats - 18;
         foreach (WordButton button in new[] { _send, _auto, _clear })
         {
             button.Size = button.CustomMinimumSize;
@@ -179,40 +183,12 @@ internal sealed partial class SquadPage : Screen<SquadSheet>
                 _middle.AddChild(_stage);
                 _middle.MoveChild(_stage, 0);
                 _route?.GetParent().QueueFree();
-                Plate paper = new(Colours.Card) { Position = new(10, 10), Size = new(seats - 20, 62) };
-                paper.AddChild(_route = new(_kit, View.Notice, skill => now.NameOf(skill), new(seats - 60, 50)) { Position = new(20, 6) });
+                Ornament paper = new(_kit, "slip") { Position = new(Inside + 8, Inside + 6), Size = new(seats - 2 * Inside - 16, 66) };
+                paper.AddChild(_route = new(_kit, View.Notice, skill => now.NameOf(skill), new(seats - 2 * Inside - 76, 50)) { Position = new(30, 8) });
                 _middle.AddChild(paper);
             }
-            _stage.Size = size;
-            _stage.Show(View, now.QuestBoardView().Season, Along, sharp);
+            (_stage.Position, _stage.Size) = (new(Inside, Inside), size - 2 * new Vector2(Inside, Inside));
+            _stage.Show(View, now.QuestBoardView().Season, place => Along(place) - Inside, sharp);
         }
-    }
-}
-
-/// <summary>One of the week's quests over the squad's page: its name, how hard it is, its chance.</summary>
-internal sealed partial class QuestTab : Pressable
-{
-    public const float High = 88;
-    private const float Wide = 252;
-    private readonly bool _isOpen;
-    private readonly Color _cloth;
-
-    public QuestTab(KitTools kit, QuestNotice notice, QuestChance? chance, bool isOpen, Action opens) : base(kit, opens)
-    {
-        (_isOpen, _cloth, CustomMinimumSize) = (isOpen, notice.Client is { } client ? new(client.Cloth) : Colours.Faint, new(Wide, High));
-        const float Skull = 20, Seal = 66;
-        AddChild(new Words(kit, notice.Called, TextSize.Plain, Weight.Heavy) { Align = HorizontalAlignment.Center, GivesWay = true, Position = new(10, 6), Size = new(Wide - 20, 32) });
-        for (int skull = 0; skull < notice.Skulls; skull++) AddChild(new Icon(kit, "quest-and-route/difficulty", null) { CustomMinimumSize = Vector2.Zero, Position = new(16 + skull * (Skull + 3), 48), Size = new(Skull, Skull) });
-        AddChild(new WaxSeal { Position = new(Wide - Seal - 12, 30), Size = new(Seal, Seal) });
-        AddChild(new Words(chance is null ? "…" : NoticeCard.Percent(chance.Won), TextSize.Plain, Weight.Heavy) { Ink = Colours.Card, Align = HorizontalAlignment.Center, GivesWay = true, Position = new(Wide - Seal - 6, 46), Size = new(Seal - 12, 34) });
-    }
-
-    public override void _Draw()
-    {
-        StyleBoxFlat look = new() { BgColor = _isOpen ? Colours.PickedCard : State is PressState.Under or PressState.Pressed ? Colours.Card : Colours.Paper.Darkened(.12f), BorderColor = _isOpen ? Colours.Picked : _cloth, AntiAliasing = true };
-        look.SetBorderWidthAll(_isOpen ? 5 : 4);
-        look.SetCornerRadiusAll(9);
-        DrawStyleBox(look, new(Vector2.Zero, Size));
-        DrawFocus(new(Vector2.Zero, Size));
     }
 }

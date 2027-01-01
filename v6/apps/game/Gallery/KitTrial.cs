@@ -45,6 +45,7 @@ internal sealed partial class KitTrial(Node on, KitTools kit, OpenThings open)
         await PopupGoesBack();
         await AGame();
         await AQuest();
+        await AChosenQuest();
     }
 
     /// <summary>A company is founded, plays some weeks with the board, is left, and is there again as it was.</summary>

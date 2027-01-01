@@ -29,10 +29,11 @@ internal sealed partial class SquadPicker : Control
         _list = new(kit, UnitCard.Whole.Y * Large + 4, Made, (slot, at) => ((CardSlot)slot).Show(_by.Sort, _shown[at], _squad.ToList().IndexOf(_shown[at].Unit) + 1), Line.Of("people/nobody")) { Columns = columns };
         _list.SetAnchorsPreset(LayoutPreset.FullRect);
         _below.AddChild(_list);
-        AddChild(_bar);
-        AddChild(_below);
+        Ornament sheet = new(kit, "selector-sheet");
+        foreach (Control part in new Control[] { sheet, _bar, _below }) AddChild(part);
         Resized += () =>
         {
+            sheet.Size = Size;
             (_bar.Position, _bar.Size) = (new(Edge, 10), new(Size.X - 2 * Edge, PickerBar.High));
             (_below.Position, _below.Size) = (new(Edge, 18 + PickerBar.High), new(Size.X - 2 * Edge, Size.Y - PickerBar.High - 18 - Edge));
         };
@@ -48,8 +49,6 @@ internal sealed partial class SquadPicker : Control
     public PersonView? PersonAt(Vector2 at) => _list.GetGlobalRect().HasPoint(at) ? _slots.Find(slot => slot.IsVisibleInTree() && slot.GetGlobalRect().HasPoint(at))?.Who : null;
 
     public Control? CardOf(Id<Unit> unit) => _slots.Find(slot => slot.IsVisibleInTree() && slot.Who?.Unit == unit);
-
-    public override void _Draw() => DrawStyleBox(Sheet.LookOf(SheetKind.Sheet), new(Vector2.Zero, Size));
 
     private CardSlot Made()
     {
@@ -71,16 +70,14 @@ internal sealed partial class SquadPicker : Control
     {
         private readonly KitTools _kit;
         private readonly float _large;
-        private readonly Words _number = new("", TextSize.Strong, Weight.Heavy) { Ink = Colours.Gilt, Align = HorizontalAlignment.Center, Size = new(38, 38) };
-        private readonly Plate _seat = new(Colours.Dark with { A = 1 }) { Size = new(38, 38), ZIndex = 2 };
+        private int _place;
+        private SeatNumber? _seat;
         private (SortBy, PersonView)? _shown;
         private UnitCard? _card;
 
         public CardSlot(KitTools kit, float large)
         {
             (_kit, _large, MouseFilter) = (kit, large, MouseFilterEnum.Pass);
-            _seat.AddChild(_number);
-            AddChild(_seat);
             Resized += Place;
         }
 
@@ -89,7 +86,13 @@ internal sealed partial class SquadPicker : Control
         /// <param name="seat">Their place in the squad. 0: none.</param>
         public void Show(SortBy sort, PersonView who, int seat)
         {
-            (_seat.Visible, _number.Text) = (seat > 0, $"{seat}");
+            if (_place != seat)
+            {
+                _seat?.QueueFree();
+                _seat = null;
+                if (seat > 0) AddChild(_seat = new(_kit, seat, 42) { ZIndex = 2 });
+                _place = seat;
+            }
             if (_shown != (sort, who))
             {
                 _card?.QueueFree();
@@ -110,7 +113,7 @@ internal sealed partial class SquadPicker : Control
         {
             Vector2 whole = UnitCard.Whole * _large, at = new(MathF.Round((Size.X - whole.X) / 2), 0);
             if (_card?.GetParent() is Control scaled) scaled.Position = at;
-            _seat.Position = at + new Vector2(whole.X - 40, 2);
+            if (_seat is not null) _seat.Position = at + new Vector2(whole.X - 40, 2);
         }
     }
 }

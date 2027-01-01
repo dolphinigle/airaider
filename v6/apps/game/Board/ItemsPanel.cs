@@ -29,9 +29,11 @@ internal sealed partial class ItemsPanel : Control
         (_kit, _playing) = (kit, playing);
         _close = new(kit, "cross", Line.Of("kit/close"), closes);
         _title = new(kit, Line.Of("board/items"), TextSize.Heading, Weight.Heavy) { Position = new(Edge + 4, 10), Size = new(420, 42) };
-        foreach (Control part in new Control[] { _title, _close, _all }) AddChild(part);
+        Ornament sheet = new(kit, "seat-paper");
+        foreach (Control part in new Control[] { sheet, _title, _close, _all }) AddChild(part);
         Resized += () =>
         {
+            sheet.Size = Size;
             (_close.Position, _close.Size) = (new(Size.X - Edge - 46, 8), new(46, 46));
             Lay();
         };
@@ -51,8 +53,6 @@ internal sealed partial class ItemsPanel : Control
         if (sheet.Seats.FirstOrDefault(seat => seat.Place == _for)?.Who is null) _for = sheet.Seats.FirstOrDefault(seat => seat.Who is not null)?.Place ?? 1;
         Lay();
     }
-
-    public override void _Draw() => DrawStyleBox(Sheet.LookOf(SheetKind.Sheet), new(Vector2.Zero, Size));
 
     private void Lay()
     {
@@ -120,8 +120,7 @@ internal sealed partial class ItemSeat : Pressable
         _isPicked = isPicked;
         SquadMember who = seat.Who!;
         AddChild(new PictureBox(kit, $"people/{who.Look}/face-1", fills: true) { Position = new(7, 7), Size = new(78, 78) });
-        AddChild(new Plate(Colours.Dark with { A = 1 }) { Position = new(4, 4), Size = new(32, 32) });
-        AddChild(new Words($"{seat.Place}", TextSize.Plain, Weight.Heavy) { Ink = Colours.Gilt, Align = HorizontalAlignment.Center, Position = new(4, 4), Size = new(32, 32) });
+        AddChild(new SeatNumber(kit, seat.Place, 34) { Position = new(0, 0) });
         if (seat.Items.FirstOrDefault(item => item.Item == who.Item) is not { } carried) return;
         Tip = new(carried.Name);
         AddChild(new Icon(kit, "battle-items/" + carried.Item, carried.Name) { CustomMinimumSize = Vector2.Zero, Position = new(94, 12), Size = new(66, 66) });

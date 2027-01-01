@@ -8,7 +8,7 @@ using Misfits.Views;
 
 namespace Misfits.Game.Gallery;
 
-/// <summary>A building comes to the fort, for the eye: <c>--kit=coming</c>. It is a smithy on the first empty place of the company "full" (tools/saves), half a second after the fort is there.</summary>
+/// <summary>A building comes to the fort, for the eye: <c>--kit=coming</c>. It is a smithy on the first empty place, or just the first, of the company "full" (tools/saves), half a second after the fort is there.</summary>
 internal sealed partial class ComingTrial : Control
 {
     private readonly KitTools _kit;
@@ -39,7 +39,8 @@ internal sealed partial class ComingTrial : Control
         if (!begins) return;
         GD.Print($"it comes at picture {Engine.GetProcessFrames()}");
         Reading game = SomeCompany.Of("full");
-        Spot where = game.OpenPlaces().First(place => game.BuildingAt(place) is null);
+        Seq<Spot> places = game.OpenPlaces();
+        Spot where = places.Where(place => game.BuildingAt(place) is null).Append(places[0]).First();
         _stage.LookAt(FortLayout.FrameOf(where).GetCenter(), .5f);
         _coming.Begin(Coming.Building, where, new RoomPictures(_kit.Tables).Of(new("smithy"), 1, where.Floor < Spot.Ground, _stage.View!.Season).Key, () => GD.Print("It has come."));
     }

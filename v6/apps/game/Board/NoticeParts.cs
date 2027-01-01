@@ -74,26 +74,6 @@ internal sealed partial class Seats(int all, int filled) : Control
     }
 }
 
-/// <summary>Red wax for the chance to win.</summary>
-internal sealed partial class WaxSeal : Control
-{
-    private static readonly Color Wax = new("#a3211c"), Deep = new("#6f120f"), Light = new("#cf4038");
-
-    public override void _Ready() => MouseFilter = MouseFilterEnum.Ignore;
-
-    public override void _Draw()
-    {
-        Vector2 middle = Size / 2;
-        float round = Size.X / 2 - 3;
-        Vector2[] edge = [.. Enumerable.Range(0, 48).Select(step => step * MathF.Tau / 48).Select(angle => middle + Vector2.FromAngle(angle) * round * (1 + .045f * MathF.Sin(angle * 7) + .025f * MathF.Sin(angle * 11 + 1)))];
-        DrawColoredPolygon([.. edge.Select(point => point + new Vector2(1, 4))], Colours.Shadow);
-        DrawColoredPolygon(edge, Wax);
-        DrawPolyline([.. edge, edge[0]], Deep, 2, true);
-        DrawArc(middle, round * .78f, 0, MathF.Tau, 40, Deep with { A = .7f }, 2.5f, true);
-        DrawArc(middle, round * .86f, MathF.PI * 1.05f, MathF.PI * 1.6f, 20, Light, 3, true);
-    }
-}
-
 /// <summary>Good for us, or bad.</summary>
 internal sealed partial class UpOrDown(bool isGood) : Control
 {

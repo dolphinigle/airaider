@@ -45,7 +45,7 @@ internal abstract partial class StopScene : Scene
     private double Opens(double at)
     {
         QuestShow show = Tools.Show;
-        at = Title.Play(Tools, Time, Front, at, $"place/{show.Kind}", Tools.Kit.Book.Say(show.Place));
+        at = Title.Play(Tools, Time, Front, at, $"place/{Tools.Kit.Tables.Read<Dictionary<string, string>>("quest-ui/places")[show.Quest.Place.Name]}", Tools.Kit.Book.Say(show.Place));
         foreach (ConditionOnNotice on in show.Conditions.AsEnumerable())
             at = Title.Play(Tools, Time, Front, at, on.Country is { } country ? $"{on.What}/{country}" : on.What.Name, Tools.Kit.Book.Say(on.Name), [.. on.Changes.Select(Told)]);
         return at;
