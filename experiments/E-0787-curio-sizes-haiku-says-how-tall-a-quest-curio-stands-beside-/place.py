@@ -98,7 +98,7 @@ def everything():
 
 
 # Found by looking: another of its rooms than the first; the far foot so many points farther down, where Haiku saw it float at the edge itself (four of them, twice, in two ways of asking; farther down it did not).
-TRY = {'q185-w12-1': {'room': 'q185-r3'}, 'q037-w13o-1': {'room': 'q037-r2', 'down': 6}, 'q258-w13-1': {'down': 20}, 'q271-w10-1': {'down': 26}, 'q250-w10-1': {'down': 30}, 'q108-w10-1': {'down': 30}, 'q176-w12-1': {'down': 46}, 'q179-w10-1': {'down': 46}, 'q046-w12-1': {'down': 46}, 'q227-w13-1': {'down': 46}}
+TRY = {'q185-w12-1': {'room': 'q185-r3'}, 'q037-w13o-1': {'room': 'q037-r2', 'down': 6}, 'q258-w13-1': {'down': 20}, 'q271-w10-1': {'down': 26}, 'q250-w10-1': {'down': 30}, 'q108-w10-1': {'down': 30}, 'q176-w12-1': {'down': 46}, 'q179-w10-1': {'down': 46}, 'q046-w12-1': {'down': 46}, 'q227-w13-1': {'down': 46}, 'q176-w10-1': {'down': 46}, 'q140-w10-1': {'down': 46}, 'q085-w12-1': {'down': 46}}
 
 
 @lru_cache(None)
@@ -110,6 +110,7 @@ def feet(id):
     if not isinstance(two, str): return two, True
     tilt = (B.ground(id) or {}).get('tilt') or 0
     said = (W.HAVE.get(f'ends-a/{id}') or {}).get('said') or {}
+    if two == 'not at the outline' and abs(tilt) < 12 and said and said['right_x'] - said['left_x'] >= 30 and abs(said['right_y'] - said['left_y']) >= 25: return [(said['left_x'] / 100, said['left_y'] / 100), (said['right_x'] / 100, said['right_y'] / 100)], False   # a barrel, a boat: its ends are round, so Haiku's own points
     if two == 'one spot' or abs(tilt) < 12 or said.get('left_y', 0) is None: return None, two == 'one spot'
     picture = S.cut(id); low, far = (y / picture.height for y in L.outline(picture, tilt)); return [(.06, far), (.94, low)] if tilt > 0 else [(.06, low), (.94, far)], False   # Haiku's points lay beside the thing: its outline at both ends
 
@@ -120,7 +121,8 @@ NEAR = 76   # points: a thing without a far foot reaches at most this far under 
 
 
 FULL = {id: 222 for id in ('q182-w10-1', 'q026-w10-1', 'q260-w12-1', 'q250-w10-1')}   # accepted as shown before the sizes' run had come to them: they keep the size they were shown from
-full = lambda id: FULL.get(id) or W.now(id)['height']
+NO_SIZE = {'q128-w13-1', 'q233-w13-1', 'q129-w13-1', 'q007-w13-1', 'q216-w13-1', 'q029-w13-1'}   # five doors and an ant as big as one, where Haiku found nobody to measure by: as high as most of the gates
+full = lambda id: FULL.get(id) or (261 if id in NO_SIZE else W.now(id)['height'])
 
 
 def put(id, room=None):
@@ -138,7 +140,7 @@ TABLE = B.HERE / 'walls-stand.json'
 
 def asked(id):
     """Nothing about it has still to be asked of Haiku: its size, its feet, the floors of its rooms."""
-    return id == 'q037-w13-1' and 'ends-a/' + W.NEW in W.HAVE or (id in W.HOW or id in FULL) and f'{"ends" if W.ALL[id]["is"] == "thing" else "wall"}-a/{id}' in W.HAVE and all(room in floors or f'edge3/{room}' in W.HAVE for room in rooms(id))
+    return id == 'q037-w13-1' and 'ends-a/' + W.NEW in W.HAVE or (id in W.HOW or id in FULL or id in NO_SIZE) and f'{"ends" if W.ALL[id]["is"] == "thing" else "wall"}-a/{id}' in W.HAVE and all(room in floors or f'edge3/{room}' in W.HAVE for room in rooms(id))
 
 
 def table():
