@@ -25,7 +25,13 @@ internal sealed partial class RouteRow : Control
         {
             Vector2 at = new(number * each, top);
             (string icon, string? outcome, Line says) = Looks(notice, stop, nameOf);
-            AddChild(Icon.OfPicture(kit, icon, says, new(at, new Vector2(side, side))));
+            Icon sign = Icon.OfPicture(kit, icon, says, new(at, new Vector2(side, side)));
+            AddChild(stop switch
+            {
+                StopOnNotice.Fight => sign.Asking(kit, new Topic.OfEnemyType(notice.Enemy.Kind)),
+                StopOnNotice.Check check => sign.Asking(kit, new Topic.OfSkill(check.Skill)),
+                _ => sign,
+            });
             if (outcome is not null) AddChild(new Icon(kit, outcome, null) { CustomMinimumSize = Vector2.Zero, Position = at + new Vector2(side * .62f, side * .58f), Size = new(side * Outcome, side * Outcome) });
             if (stop is StopOnNotice.Fight { Leader: not Fight.Rank.Normal }) _strong.Add((at + new Vector2(side, side) / 2, side * .56f));
             if (number > 0) _arrows.Add((new(at.X - (each - side - Arrow) / 2, size.Y / 2), false));

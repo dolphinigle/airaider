@@ -1,5 +1,6 @@
 using Godot;
 using Misfits.Core;
+using Misfits.Game.Fort.Page.Held;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Pieces;
 using Misfits.Game.People;
@@ -13,11 +14,12 @@ internal sealed partial class ArsenalSheet : InsideSheet
 {
     private const float Gap = 10, HeadHigh = 52, SignsWide = 74, MostHigh = 142;
     private readonly KitTools _kit;
+    private readonly Playing _playing;
     private InsideView? _view;
 
-    public ArsenalSheet(KitTools kit)
+    public ArsenalSheet(KitTools kit, Playing playing)
     {
-        (_kit, MouseFilter) = (kit, MouseFilterEnum.Ignore);
+        (_kit, _playing, MouseFilter) = (kit, playing, MouseFilterEnum.Ignore);
         Resized += () => { if (_view is { } view) Lay(view); };
     }
 
@@ -58,7 +60,7 @@ internal sealed partial class ArsenalSheet : InsideSheet
             float wide = (Size.X - SignsWide - (row.Count() - 1) * Gap) / row.Count(), x = SignsWide;
             foreach (ArsenalItem item in row)
             {
-                ItemCard card = new(_kit, item);
+                ItemCard card = new(_kit, item, () => _playing.AsksOf(new Topic.OfBattleItem(item.Item)));
                 AddChild(card);
                 Lie(card, new(x, y, wide, high));
                 x += wide + Gap;
@@ -74,7 +76,7 @@ internal sealed partial class ArsenalSheet : InsideSheet
         }
     }
 
-    /// <summary>Its picture, what it beats or is made of, and its name; what it does stands in its tip.</summary>
+    /// <summary>Its picture, what it beats or is made of, and its name; what it does stands in its tip and in its popup.</summary>
     private sealed partial class ItemCard : Pressable
     {
         private readonly ArsenalItem _item;
@@ -84,10 +86,9 @@ internal sealed partial class ArsenalSheet : InsideSheet
         private readonly Words _name;
         private readonly Words _says;
 
-        public ItemCard(KitTools kit, ArsenalItem item) : base(kit, () => { })
+        public ItemCard(KitTools kit, ArsenalItem item, Action opens) : base(kit, opens)
         {
             _item = item;
-            MouseDefaultCursorShape = CursorShape.Arrow;
             IEnumerable<string> says = item.About.AsEnumerable().Select(kit.Book.Say);
             if (item.Beats is { } beats) says = says.Prepend(kit.Book.Say(Line.Of("board/beats", ("mod", beats.Name))));
             Tip = new(item.Name, Line.Of("fort-page/inside/item-says", ("does", string.Join(". ", says)), ("goods", string.Join(", ", item.Goods.AsEnumerable().Select(good => kit.Book.Say(good.Name))))));
@@ -117,7 +118,7 @@ internal sealed partial class ArsenalSheet : InsideSheet
         private void Place()
         {
             const float NameHigh = 42, Edge = 6, Lock = 34, Word = 24;
-            float side = Math.Min(Size.Y - NameHigh - 2 * Edge, (Size.X - 3 * Edge) * (_beats is null ? .45f : .55f)), rest = Size.X - side - 3 * Edge, left = 2 * Edge + side;
+            float side = Math.Min(Size.Y - NameHigh - 2 * Edge, (Size.X - 3 * Edge) * (_beats is null ? .45f : .55f)), rest = Size.X - side - 3 * Edge, left = Edge + side;
             Lie(_picture, new(Edge, Edge + (Size.Y - NameHigh - 2 * Edge - side) / 2, side, side));
             if (_beats is null) Lie(_says, new(left, Edge, rest, Size.Y - NameHigh - 2 * Edge));
             else

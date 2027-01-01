@@ -6,6 +6,7 @@ using Misfits.Items;
 using Misfits.Quests;
 using Misfits.Stock;
 using Misfits.Units;
+using Misfits.Work;
 
 namespace Misfits.Views;
 
@@ -16,6 +17,8 @@ public sealed record WarRoomView(Seq<MixView> Mixes, Seq<WishView> Wishes, int? 
 {
     /// <summary>Who waits here until the week ends.</summary>
     public Seq<PersonView> Squad { get; init; } = [];
+    /// <summary>So much more every quest is worth, gold and loot together (balance.md R53).</summary>
+    public Share Effectiveness { get; init; }
 }
 
 /// <summary>How hard the quests of a board are.</summary>
@@ -45,6 +48,7 @@ public static class QuestRooms
             reading.Able<AimsReward>() is { Count: > 0 } aims ? aims.Max(able => able.Ability.Times) : null,
             reading.Able<ShunsReward>() is [var shuns, ..] ? Share.All - shuns.Ability.Times : null)
         {
+            Effectiveness = reading.Able<OpensBoard>() is [var room, ..] ? reading.EffectivenessOf(room.Building.Kind).Total - Share.All : Share.None,
             Squad = reading.PlannedQuest() is null ? [] : reading.PlanNow().Squad.Select(goer => reading.PersonView(goer.Unit)).ToSeq(),
         };
     }

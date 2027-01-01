@@ -36,6 +36,12 @@ internal sealed partial class WarRoomSheet : InsideSheet
         foreach (Node old in GetChildren()) old.QueueFree();
         float y = 4;
         Head("quest-and-route/difficulty", Line.Of("fort-page/inside/next-quests"));
+        if (room.Effectiveness != Share.None)
+        {
+            Words worth = new(_kit, Line.Of("fort-page/inside/quests-worth", ("more", Numbers.Percent(room.Effectiveness))), TextSize.Plain, Weight.Bold) { Ink = room.Effectiveness > Share.None ? Colours.Good : Colours.Bad, Align = HorizontalAlignment.Right, GivesWay = true };
+            AddChild(worth);
+            Lie(worth, new(Size.X / 2, y - HeadHigh, Size.X / 2, HeadHigh - 4));
+        }
         foreach (MixView mix in room.Mixes.AsEnumerable())
         {
             MixRow row = new(_kit, mix, () => _playing.Does(new SetMix(mix.Mix)));
@@ -45,7 +51,7 @@ internal sealed partial class WarRoomSheet : InsideSheet
         }
         Head("quest-and-route/target", Line.Of("fort-page/inside/hunt-for"));
         Wishes(room, room.Wanted is { } times ? $"×{times}" : null, Colours.Good, wish => wish.IsWanted, wish => new LookFor(wish.Kind, !wish.IsWanted), new LookFor(room.Wishes[0].Kind, true));
-        Head("buttons/take-off", Line.Of("fort-page/inside/do-not-drop"));
+        Head("upgrades-of-their-own/do-not-drop", Line.Of("fort-page/inside/do-not-drop"));
         Wishes(room, room.Unwanted is { } less ? Numbers.Percent(-less) : null, Colours.Bad, wish => wish.IsUnwanted, wish => new DoNotLookFor(wish.IsUnwanted ? null : wish.Kind), new DoNotLookFor(room.Wishes[0].Kind));
 
         void Head(string sign, Line says)
@@ -66,7 +72,7 @@ internal sealed partial class WarRoomSheet : InsideSheet
             Line? whyNot = strong is null && _playing.Game() is { } game ? game.Refuse(any)?.Why : null;
             foreach (WishView wish in all.Wishes.AsEnumerable())
             {
-                WishTile tile = new(_kit, wish.Kind, isSo(wish) ? strong : null, ink, () => _playing.Does(does(wish))) { WhyNot = whyNot is { } why ? [why] : [] };
+                WishTile tile = new(_kit, wish.Kind, isSo(wish) ? strong : null, ink, strong is null, () => _playing.Does(does(wish))) { WhyNot = whyNot is { } why ? [why] : [] };
                 AddChild(tile);
                 Lie(tile, new(x, y, wide, WishHigh));
                 x += wide + Gap;
@@ -111,7 +117,7 @@ internal sealed partial class WarRoomSheet : InsideSheet
             float wide = (Size.X - 2 * Edge - Sign - MostCards * Between) / MostCards, high = Size.Y - 2 * Edge + 4;
             foreach ((int at, int skulls) in _mix.Skulls.Index())
             {
-                Board.Plate plate = new(Hard[skulls - 1]) { Position = new(Edge + at * (wide + Between), Edge - 2), Size = new(wide, high), Modulate = Colors.White with { A = _mix.WhyNot is null ? 1 : .55f } };
+                Board.Plate plate = new(Hard[skulls - 1]) { Position = new(Edge + at * (wide + Between), Edge - 2), Size = new(wide, high), Modulate = Colors.White with { A = _mix.WhyNot is null ? 1 : .7f } };
                 float left = (wide - skulls * Skull) / 2;
                 for (int skull = 0; skull < skulls; skull++) plate.AddChild(new Icon(Kit, "quest-and-route/difficulty", null) { CustomMinimumSize = Vector2.Zero, Position = new(left + skull * Skull, (high - Skull) / 2), Size = new(Skull, Skull) });
                 AddChild(plate);
@@ -124,15 +130,18 @@ internal sealed partial class WarRoomSheet : InsideSheet
     private sealed partial class WishTile : Pressable
     {
         private readonly string? _strong;
+        private readonly bool _isLocked;
         private readonly Color _ink;
         private readonly Icon _sign;
         private readonly Words _name;
 
-        public WishTile(KitTools kit, Key<LootRow> kind, string? strong, Color ink, Action does) : base(kit, does)
+        public WishTile(KitTools kit, Key<LootRow> kind, string? strong, Color ink, bool isLocked, Action does) : base(kit, does)
         {
             (_strong, _ink) = (strong, ink);
-            AddChild(_sign = new(kit, SignOf(kind), null) { CustomMinimumSize = Vector2.Zero });
-            AddChild(_name = new(kit, Line.Of($"fort-page/inside/reward/{kind}"), TextSize.Plain, Weight.Heavy) { Align = HorizontalAlignment.Center, GivesWay = true });
+            _isLocked = isLocked;
+            AddChild(_sign = new(kit, SignOf(kind), null) { CustomMinimumSize = Vector2.Zero, IsGrey = isLocked });
+            AddChild(_name = new(kit, Line.Of($"fort-page/inside/reward/{kind}"), TextSize.Plain, Weight.Heavy) { Align = HorizontalAlignment.Center, GivesWay = true, Ink = isLocked ? Colours.Faint : Colours.Ink });
+            if (isLocked) AddChild(new Icon(kit, "states-of-things-and-buildings/locked", null) { CustomMinimumSize = Vector2.Zero, Position = new(8, 8), Size = new(32, 32) });
             if (strong is not null) AddChild(new Words(strong, TextSize.Plain, Weight.Heavy) { Ink = ink, Position = new(10, 4), Size = new(80, 30) });
             Resized += () =>
             {
@@ -144,6 +153,12 @@ internal sealed partial class WarRoomSheet : InsideSheet
 
         public override void _Draw()
         {
+            if (_isLocked)
+            {
+                Dashed.Draw(this, new Rect2(Vector2.Zero, Size).Grow(-2), Colours.Low);
+                DrawFocus(new(Vector2.Zero, Size));
+                return;
+            }
             StyleBoxFlat look = Sheet.LookOf(SheetKind.Card, _strong is null ? null : _ink);
             if (_strong is not null)
             {
@@ -151,7 +166,6 @@ internal sealed partial class WarRoomSheet : InsideSheet
                 look.SetBorderWidthAll(4);
             }
             else if (State is PressState.Under or PressState.Pressed) look.BgColor = Colours.Under.Ground;
-            else if (State == PressState.Impossible) look.BgColor = Colours.Sunk;
             DrawStyleBox(look, new(Vector2.Zero, Size));
             DrawFocus(new(Vector2.Zero, Size));
         }

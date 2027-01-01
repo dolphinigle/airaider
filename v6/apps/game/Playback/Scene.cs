@@ -7,6 +7,7 @@ using Misfits.Game.Kit.Pieces;
 using Misfits.Quests;
 using Misfits.Game.Playback.Titles;
 using Side = Misfits.Fight.Side;
+using Misfits.Views;
 
 namespace Misfits.Game.Playback;
 
@@ -80,6 +81,8 @@ internal abstract partial class Scene : Control
     /// <summary>To the end of a fight that is being watched.</summary>
     public virtual bool SkipFight() => false;
     public virtual bool IsFighting => false;
+    /// <summary>The foe that stands there. None: nobody, or nobody to fight with.</summary>
+    public virtual EnemyPageView? EnemyAt(Vector2 place) => null;
 
     protected Actor Ours(int place) => Stage[new(Side.Squad, place)];
     protected IEnumerable<int> Places => Enumerable.Range(0, Tools.Squad.Count);

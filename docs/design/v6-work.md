@@ -124,7 +124,7 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 | 5.9 | *Done.* **Playback:** leaving, rooms, fight with the gold bars and the blue shield (4151), homecoming, skipping, sound, music and its name, voices; what enemies cry and how they fall, the grunts at curios (4101, 4120) | after 5.6 | watched, skipped, or closed in the middle and played again: the same end |
 | 5.10 | *In work, folder 3.* **Screens:** quest board with the icons of enemy types and a quest's level (4135, 4149), squad with "buy and pack", battle items, mid-quest, with Skip battle and Skip quest and a check's XP; War Room, Arsenal | 5.9 | beside their pictures |
 | 5.11 | **Screens:** Fortune, the reveal with its sounds by star (C26), chests, any other prize, who stays; Recruit building, Captive Market | after 5.4 | the same |
-| 5.12 | **Popups II:** an ability, a mod of an attack, a kind of damage, an enemy, an enemy type, a mod of an enemy, a battle item; the enemy's in place of a card | after 5.10 | as 3.20 |
+| 5.12 | *In work, folder 3.* **Popups II:** an ability, a mod of an attack, a kind of damage, an enemy, an enemy type, a mod of an enemy, a battle item; the enemy's in place of a card | after 5.10 | as 3.20 |
 | S3 | The AI's quest lines, recruits and attacks join the game | | the game with the server pulled out in the middle of a week |
 
 ## 6. Step 6: the world

@@ -1,6 +1,7 @@
 using Godot;
 using Misfits.Core;
 using Misfits.Game.Kit.Layers;
+using Misfits.Views;
 
 namespace Misfits.Game.Kit.Pieces;
 
@@ -11,9 +12,12 @@ public enum IconSize { Small = 26, Usual = 36, Large = 52, Huge = 96 }
 /// </summary>
 public sealed partial class Icon : PictureBox
 {
+    /// <summary>The heads of the enemy types are no woodcuts and lie in a folder of their own.</summary>
+    private const string Types = "types/";
+
     /// <param name="key">Which: "company-numbers/gold".</param>
     /// <param name="name">Null: it stands beside it.</param>
-    public Icon(KitTools kit, string key, Line? name, IconSize size = IconSize.Usual) : this(name, kit, "icons/" + key, size) { }
+    public Icon(KitTools kit, string key, Line? name, IconSize size = IconSize.Usual) : this(name, kit, key.StartsWith(Types, StringComparison.Ordinal) ? key : "icons/" + key, size) { }
 
     private Icon(Line? name, KitTools kit, string picture, IconSize size) : base(kit, picture)
     {
@@ -28,6 +32,22 @@ public sealed partial class Icon : PictureBox
 
     /// <summary>A small picture that isn't among the woodcuts: "types/bandits".</summary>
     public static Icon OfPicture(KitTools kit, string picture, Line? name, Rect2 place) => new(name, kit, picture, IconSize.Usual) { CustomMinimumSize = Vector2.Zero, Position = place.Position, Size = place.Size };
+
+    /// <summary>What it stands for: the right mouse button opens its popup (point 4369). The left one does what the thing it stands on does.</summary>
+    /// <param name="onLeft">It stands on nothing that can be pressed, so the left button opens it, too.</param>
+    public Icon Asking(KitTools kit, Topic thing, bool onLeft = false)
+    {
+        if (MouseFilter == MouseFilterEnum.Ignore) MouseFilter = MouseFilterEnum.Pass;
+        if (onLeft) MouseDefaultCursorShape = CursorShape.PointingHand;
+        GuiInput += happened =>
+        {
+            if (happened is not InputEventMouseButton { Pressed: true } button || button.ButtonIndex != MouseButton.Right && !(onLeft && button.ButtonIndex == MouseButton.Left)) return;
+            AcceptEvent();
+            kit.Sound("click");
+            kit.Asks(thing);
+        };
+        return this;
+    }
 
     /// <summary>What it says under the pointer.</summary>
     public Line? Says

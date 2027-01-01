@@ -43,6 +43,9 @@ public static class FightWords
         };
     }
 
+    /// <summary>What a change of an attack adds, a line a part.</summary>
+    public static Seq<Line> AboutChange(this Reading reading, Key<Mod> mod) => reading.Def(mod).Does.Select(OfPart).ToSeq();
+
     /// <summary>Twice as tough takes half.</summary>
     private static Share Left(Share by) => (Unrounded.One / (Share.All + by)).ToShare();
 
@@ -63,6 +66,11 @@ public static class FightWords
         StrengthensFront => Line.Of("battle/move/strengthens-front"),
         HarderOnHurt => Line.Of("battle/move/harder-on-hurt"),
         HarderWhenHurt => Line.Of("battle/move/harder-when-hurt"),
+        HitsHarder harder => Line.Of("battle/mod/hits-more", ("more", harder.Size)),
+        TakesLonger { Size: var size } when size < Share.None => Line.Of("battle/change/sooner", ("less", -size)),
+        TakesLonger longer => Line.Of("battle/change/later", ("more", longer.Size)),
+        MoreCriticals more => Line.Of("battle/change/criticals", ("more", more.Size)),
+        HarderEachUse use => Line.Of("battle/change/each-use", ("from", use.From), ("until", use.Until)),
         _ => throw new UnreachableException($"Nobody says what {part} does."),
     };
 }

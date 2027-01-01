@@ -1,4 +1,5 @@
 using Godot;
+using Misfits.Core;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Pieces;
 using Misfits.Game.People;
@@ -36,6 +37,7 @@ internal sealed partial class FactRow : Pressable
         FactNumber.Fine fine => RelicSigns.Says(fine.By, default),
         FactNumber.Much much => Numbers.Rounded(much.HowMuch),
         FactNumber.Part part => Numbers.PartOf(part.Of),
+        FactNumber.Times times => Numbers.Times(times.Of),
         FactNumber.OutOf of => $"{of.HowMany}/{of.Of}",
         _ => "",
     };
@@ -62,6 +64,7 @@ internal sealed partial class HolderFace : Pressable
 {
     public static readonly Vector2 Whole = new(96, 118);
     private const float Side = 84;
+    private readonly bool _makesDo;
 
     public HolderFace(KitTools kit, HolderView of, Action opens) : base(kit, opens)
     {
@@ -69,17 +72,23 @@ internal sealed partial class HolderFace : Pressable
         float left = (Whole.X - Side) / 2;
         AddChild(new PictureBox(kit, $"people/{of.Who.Look}/face-1", fills: true) { Position = new(left + 3, 3), Size = new(Side - 6, Side - 6) });
         if (of.Who.Place is { } works) AddChild(new Icon(kit, Signs.Of(works), null) { CustomMinimumSize = Vector2.Zero, Position = new(left + Side - 32, Side - 32), Size = new(36, 36), MouseFilter = MouseFilterEnum.Ignore });
+        if (of.FightsWith is { } skill) AddChild(new Icon(kit, Signs.Of(skill), null) { CustomMinimumSize = Vector2.Zero, Position = new(left - 4, Side - 32), Size = new(36, 36), MouseFilter = MouseFilterEnum.Ignore });
+        _makesDo = of.MakesDo;
         string number = of.Number is { } says ? FactRow.SaidOf(says) : $"{of.Who.Level}";
         float wide = Math.Max(30, Words.WidthOf(number, TextSize.Small, Weight.Heavy) + 12);
         AddChild(new ColorRect { Color = Colours.Shade, Position = new(left, 0), Size = new(wide, 26), MouseFilter = MouseFilterEnum.Ignore });
         AddChild(new Words(number, TextSize.Small, Weight.Heavy) { CustomMinimumSize = Vector2.Zero, Position = new(left, 0), Size = new(wide, 26), Align = HorizontalAlignment.Center, Ink = Colours.OnDark });
-        AddChild(new Words(of.Who.Name, TextSize.Small, Weight.Bold) { CustomMinimumSize = Vector2.Zero, Position = new(0, Side + 2), Size = new(Whole.X, 30), Align = HorizontalAlignment.Center, GivesWay = true, Least = 12 });
+        float under = _makesDo ? 20 : 30;
+        AddChild(new Words(of.Who.Name, TextSize.Small, Weight.Bold) { CustomMinimumSize = Vector2.Zero, Position = new(0, Side + (_makesDo ? 0 : 2)), Size = new(Whole.X, under), Align = HorizontalAlignment.Center, GivesWay = true, Least = 12 });
+        // Whoever has no skill for fighting makes do.
+        if (_makesDo) AddChild(new Words(kit, Line.Of("things/improvised"), TextSize.Small, Weight.Bold) { Ink = Colours.Bad, CustomMinimumSize = Vector2.Zero, Position = new(0, Side + 17), Size = new(Whole.X, 18), Align = HorizontalAlignment.Center, GivesWay = true, Least = 12 });
     }
 
     public override void _Draw()
     {
         float left = (Whole.X - Side) / 2;
         DrawRect(new(left, 0, Side, Side), State is PressState.Under or PressState.Pressed ? Colours.Picked : Colours.Ink);
+        if (_makesDo) Dashed.Draw(this, new Rect2(left, 0, Side, Side).Grow(-1), Colours.Bad);
         DrawFocus(new Rect2(left, 0, Side, Side).Grow(-2));
     }
 }

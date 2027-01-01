@@ -74,10 +74,33 @@
   "to-the-building": "Open the building",
   "to-relics": "Open Relics",
   "to-inventory": "Open Inventory",
+<<<<<<< HEAD
   "more": "+{many} more",
   "improves-it": "improves it",
   "from-tier": "from tier {tier}",
   "first": "has to stand first",
   "rooms-taken": "Rooms taken",
   "cells-taken": "Cells taken"
+=======
+  "damage-of": "{kind} damage",
+  "kind-of-damage": "Damage",
+  "nobody-minds": "No enemy is weak to it or resists it",
+  "weak-to-it": "weak to it",
+  "resists-it": "resists it",
+  "weak-to": "Weak to {kind}",
+  "resists": "Resists {kind}",
+  "many-fight-so": "many of them fight so",
+  "enemy-type": "Enemy type",
+  "ability": "Ability",
+  "attack-change": "Attack change",
+  "enemy-change": "Enemy change",
+  "beats-it": "beats it",
+  "beaten": "gone for the whole quest",
+  "made-of": "used up each quest",
+  "only-for": "only they can carry it",
+  "battle-item": "Battle item",
+  "battle-item-locked": "Battle item, bought in the {building}",
+  "improvised": "improvised",
+  "more": "+{many} more"
+>>>>>>> c98738eba4 (v6 5.12: popups of everything about a fight, an enemy's own page; the War Room's Effectiveness)
 }

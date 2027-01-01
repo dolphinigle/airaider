@@ -13,7 +13,7 @@ public abstract record MovePart;
 /// <summary>What an attack is made of. Every attack is one move, with mods upon it.</summary>
 /// <param name="Hit">How much of a plain hit each one struck takes.</param>
 /// <param name="Classes">Whose attack it can be. None: only foes have it.</param>
-[Words("name")]
+[Words("name", "flavor")]
 public sealed record Move(Key<Move> Key, Reach Reach, Share Hit, Seq<Key<Skill>> Classes) : IRow<Move>
 {
     /// <summary>What the second one takes, where it is less.</summary>
@@ -23,7 +23,7 @@ public sealed record Move(Key<Move> Key, Reach Reach, Share Hit, Seq<Key<Skill>>
 }
 
 /// <param name="Does">Added to what the move does.</param>
-[Words("name")]
+[Words("name", "flavor")]
 public sealed record Mod(Key<Mod> Key, Seq<MovePart> Does) : IRow<Mod>
 {
     public Seq<Key<Move>> NotOn { get; init; } = [];
@@ -40,7 +40,7 @@ public sealed record Mod(Key<Mod> Key, Seq<MovePart> Does) : IRow<Mod>
 [Words("name")]
 public sealed record Passive(Key<Passive> Key, Seq<BonusRow> Bonuses) : IRow<Passive>;
 
-[Words("name")]
+[Words("name", "flavor")]
 public sealed record DamageKind(Key<DamageKind> Key) : IRow<DamageKind>
 {
     /// <summary>One of those a Magic fighter is born with.</summary>

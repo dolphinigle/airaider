@@ -42,7 +42,7 @@ internal static partial class TopicPopups
                 Picture = () => PictureOf(one, view),
                 Beside = one switch
                 {
-                    Topic.OfBuilding or Topic.OfNeed or Topic.OfUpgrade => null,
+                    Topic.OfBuilding or Topic.OfNeed or Topic.OfUpgrade or Topic.OfFoeMod or Topic.OfBattleItem => null,
                     Topic.OfRelic => () => new StarRow(view.Star!.Value) { CustomMinimumSize = new(180, 34), SizeFlagsVertical = Control.SizeFlags.ShrinkCenter, IsCentred = true },
                     _ => () => HowMany(kit, view.Have ?? view.Who.Count, view.Have is null ? "things/in-the-company" : "things/in-the-inventory"),
                 },
