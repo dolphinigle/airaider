@@ -42,6 +42,11 @@ NEW = {
 'c4': 'Changing sides | The front of a prison cell is a grid of iron bars, a straw bed lies behind it; a bearded man steps out through its open door and shakes hands with a mercenary woman with a long braid.',
 'c5': 'One of us | A bearded man in mail hangs his shield on a wall beside three other shields, a bearded mercenary claps him on the shoulder. The shields are painted with plain stripes.',
 't7': 'Thrall recovery | A broad bearded man, a plain iron cuff on each wrist and his hands free, sits on a tree stump and drinks from a jug; beside him his spade stands in the earth and a wheelbarrow is half full.'}
+# the three of 2 January (4421): goals-10, its prompt is goals-8's with these
+NEW2 = {
+'q10': 'A real fighter | A woman in a helmet and mail, her long braid out behind her, strikes at a snarling wolf with a sword; at her side a bearded man in an apron lifts a frying pan to help.',
+'q9': 'Battle items | A bearded man in a padded coat swings his arm back to throw a round black bomb with a smoking fuse; flasks and rolled scrolls hang all along his belt.',
+'e6': 'Learning a skill | A bearded man strikes at a straw dummy on a post with a wooden sword, a grey-haired woman with a wooden sword under her arm sets his elbow right.'}
 if __name__ == '__main__':
     import os; os.chdir(os.path.dirname(os.path.abspath(__file__))); assert len(KEYS) == 36
     for n in range(3):

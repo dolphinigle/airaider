@@ -2,7 +2,7 @@
 import os, sys, numpy as np; from PIL import Image
 os.chdir(os.path.dirname(os.path.abspath(__file__))); O = '../../docs/img/concept-art/goals/'
 from scipy import ndimage as nd
-for f, N in (('goals-8', ('c4-changing-sides', 'c5-one-of-us', 't7-thrall-recovery')), ('goals-9', ('e4-the-first-vacation', 'e5-old-friends'))):
+for f, N in (('goals-8', ('c4-changing-sides', 'c5-one-of-us', 't7-thrall-recovery')), ('goals-9', ('e4-the-first-vacation', 'e5-old-friends')), ('goals-10', ('q10-a-real-fighter', 'q9-battle-items', 'e6-learning-a-skill'))):
     A = np.asarray(Image.open(f'raw/pics/{f}.png').convert('RGB')) if not sys.argv[1:] or set(N) & set(sys.argv[1:]) else None
     if A is None: continue
     lab, n = nd.label(nd.binary_dilation(A.min(2) < 200, iterations=3)); B = nd.find_objects(lab); part = [min(len(N) - 1, int((b[1].start + b[1].stop) / 2 / A.shape[1] * len(N))) for b in B]

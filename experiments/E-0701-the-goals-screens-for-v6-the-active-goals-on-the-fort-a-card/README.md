@@ -79,3 +79,7 @@ The goals Changing sides, One of us and Thrall recovery (E-0771). Same style wor
 | **`goals-8`** | all three, taken | a cell with bars and straw, a handshake; four striped shields, a hand on the shoulder; the man at ease with his jug, no chain, cuffs on both wrists. The wheelbarrow is heaped, not half full |
 
 `Introduction to thralls` keeps the picture of The first thrall, its file is now `t1-introduction-to-thralls.webp`. `goal-sheet.py` makes the sheet of all 54 and the star, and stops if a goal of `paths.py` has no drawing. Accepted (point 4114).
+
+## Three more goals (2 January 2027, D-1103 point 4421)
+
+`goals-10`, one drawing, taken: **A real fighter** (q10: a woman with a sword against a wolf, a cook beside her with a frying pan), **Battle items** (q9: a man throwing a bomb, flasks and scrolls on his belt), **Learning a skill** (e6: a teacher sets a pupil's elbow right at a straw dummy). Concepts in `goal-pictures.py` `NEW2`, cut by `goal-cut.py`. Haiku: all adults, nothing wrong or cut off.
