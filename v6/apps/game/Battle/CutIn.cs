@@ -13,7 +13,7 @@ internal sealed record CutInShape(float Wide, float High, float LeftTop, float S
     /// <summary>A move is announced: across the whole stage (picture midquest-6).</summary>
     public static readonly CutInShape Across = new(BattleStage.Wide, 152, 244, -.079f, new(520, 226), 2.5f, Burns: false);
     /// <summary>Beside a killing blow: in the upper left corner, its edges on fire (picture midquest-5).</summary>
-    public static readonly CutInShape Corner = new(840, 220, 190, -.17f, new(430, 232), 1.65f, Burns: true);
+    public static readonly CutInShape Corner = new(880, 236, 196, -.17f, new(390, 214), 1.6f, Burns: true);
 }
 
 /// <summary>One of ours bursts out of a slanted band as they strike, with the move's name.</summary>
@@ -111,8 +111,8 @@ internal sealed partial class CutIn : Node2D
             if (shape.Burns)
             {
                 Font font = Type.Of(Weight.Heavy, isSlanted: true);
-                float wide = font.GetStringSize(of._move, fontSize: CornerLetters).X, from = Math.Max(150, shape.Wide - wide - 40);
-                DrawSetTransform(new(from, of.Down(from) + shape.High - 12), slant);
+                float wide = font.GetStringSize(of._move, fontSize: CornerLetters).X, from = Math.Max(420, shape.Wide - wide - 20);
+                DrawSetTransform(new(from, of.Down(from) + shape.High + 30), slant);
                 DrawColoredPolygon([new(-70, -36), new(wide + 30, -50), new(wide + 74, -18), new(wide + 20, 24), new(-40, 30), new(-96, 4)], Brush);
                 Write(of._move, CornerLetters, Gold, 14);
                 return;
