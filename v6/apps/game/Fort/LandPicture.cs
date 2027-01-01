@@ -15,8 +15,10 @@ internal sealed partial class LandPicture : Node2D
 
     /// <summary>A picture of a land is this many of the land's own units wide, and its corner lies here on the 1672 x 941 page it was laid out for.</summary>
     private const float Wide = 2332, Left = -325, Top = -47, DeepTop = 805, PageWide = 1672, PageMiddle = 836, Pivot = 700;
-    /// <summary>A storey has 91 of the land's units, and the fort's floor lies on this line of that page.</summary>
-    private const float Unit = FortLayout.Storey / 91, FloorLine = 716;
+    /// <summary>One of the land's units in the fort's: a storey has 91.</summary>
+    public const float Unit = FortLayout.Storey / 91;
+    /// <summary>The fort's floor lies on this line of that page.</summary>
+    private const float FloorLine = 716;
     private static readonly (string Name, float Share)[] Layers = [("far", .12f), ("ground", .3f), ("middle", .3f), ("close", .5f), ("front", 1)];
 
     private readonly List<(Pass Pass, float Share)> _layers = [];
@@ -31,8 +33,8 @@ internal sealed partial class LandPicture : Node2D
         foreach ((string name, float share) in Layers)
             if (land.Seasons[season].TryGetValue(name, out string? file)) Add(pictures, file, Top, share);
         if (land.Deep.TryGetValue(season, out string? deep)) Add(pictures, deep, DeepTop, 1);
-        // In units of the fort: as far as the front and the deep ground reach.
-        Painted = new((Left - PageMiddle) * Unit + middle, -Endless, Wide * Unit, Endless + (DeepTop + land.DeepHeight - FloorLine) * Unit);
+        // In units of the fort: the land is painted wider, but so far the palisade goes; and down to where the deep ground ends.
+        Painted = new(middle - FortLayout.LandEnd, -Endless, FortLayout.LandEnd * 2, Endless + (DeepTop + land.DeepHeight - FloorLine) * Unit);
     }
 
     /// <summary>How far one can look.</summary>

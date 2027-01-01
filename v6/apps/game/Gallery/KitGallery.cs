@@ -27,8 +27,8 @@ internal static class KitGallery
             else if (view.StartsWith("people", StringComparison.Ordinal)) open.Open(PeopleTrial.Of(kit, view), Layer.Page);
             else Show(kit, open, toasts, view);
             if (folder is null) return;
-            for (int frame = 0; frame < FramesToSettle; frame++) await on.ToSignal(on.GetTree(), SceneTree.SignalName.ProcessFrame);
-            while (!kit.Pictures.IsComplete) await on.ToSignal(on.GetTree(), SceneTree.SignalName.ProcessFrame);
+            // What has just come may ask for more.
+            for (int calm = 0; calm < FramesToSettle; calm += kit.Pictures.IsComplete ? 1 : 0) await on.ToSignal(on.GetTree(), SceneTree.SignalName.ProcessFrame);
             RenderingServer.ForceDraw();
             on.GetViewport().GetTexture().GetImage().SavePng(Path.Combine(folder, view + (kit.Book.IsStretched ? "-long.png" : ".png")));
         }

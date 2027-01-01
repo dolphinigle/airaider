@@ -7,13 +7,18 @@ namespace Misfits.Game.Fort;
 public sealed partial class FortLayout
 {
     private const float RoofDepth = .3f, Overlap = 36;
-    private const float YardEnd = 7080;
+    /// <summary>
+    /// So far from the fort's middle one can look, to both sides: as wide as the accepted picture of the land with the fort in it (concept-art.md "The land round
+    /// the fort"). The palisade runs on to there, so a fort never stands lost on empty ground (4288).
+    /// </summary>
+    public const float LandEnd = 836 * LandPicture.Unit;
+    private const float PalisadeFrom = 860, PalisadeApart = 1350;
 
-    // What stands beside the fort: which, how far from its wall, and whether it is mirrored.
+    // What stands before the palisade: which, how far from the fort's wall, and whether it is mirrored.
     private static readonly (string Name, float Away, bool IsFlipped)[] OnTheLeft =
-        [("pal-wide", 860, false), ("pal-wide", 2210, true), ("fence", 3900, false), ("yard-2", 560, false), ("cart", 1400, false), ("yard-0", 2110, false), ("yard-4", 2600, false), ("yard-6", 3300, false)];
+        [("yard-2", 560, false), ("cart", 1400, false), ("yard-0", 2110, false), ("yard-4", 2600, false), ("yard-6", 3300, false)];
     private static readonly (string Name, float Away, bool IsFlipped)[] OnTheRight =
-        [("pal-gate", 830, false), ("pal-wide", 2150, false), ("fence", 3900, true), ("yard-1", 1500, false), ("yard-3", 2060, false), ("woodpile", 2580, false), ("yard-5", 3400, false)];
+        [("yard-1", 1500, false), ("yard-3", 2060, false), ("woodpile", 2580, false), ("yard-5", 3400, false)];
 
     private void RoofOn(Roof roof)
     {
@@ -81,6 +86,12 @@ public sealed partial class FortLayout
         if (onGround.Count == 0) return;
         float left = onGround[0] * Column, right = (onGround[^1] + 1) * Column;
         Pole(left - 960);
+        // An open place beside the fort lies before the palisade, so that no gap is left there.
+        List<int> walled = onGround.FindAll(column => _outline.HasWalls(column, 0)) is { Count: > 0 } some ? some : onGround;
+        float from = walled[0] * Column, to = (walled[^1] + 1) * Column;
+        Palisade("pal-wide", from, -1, from - (Middle - LandEnd));
+        // The way into the yard.
+        Palisade("pal-gate", to, 1, Middle + LandEnd - to);
         foreach ((string name, float away, bool isFlipped) in OnTheLeft) Stand(name, left - away, isFlipped);
         foreach ((string name, float away, bool isFlipped) in OnTheRight) Stand(name, right + away, isFlipped);
 
@@ -92,12 +103,18 @@ public sealed partial class FortLayout
             _flags.Add(new(new(at + 7, 22 - foot.Y + 42), 520, IsHanging: false, 0));
         }
 
+        // From the fort's wall until nobody can see it any more; every other one turned round.
+        void Palisade(string first, float wall, int outwards, float reaches)
+        {
+            for (int piece = 0; piece * PalisadeApart < reaches; piece++)
+                Stand(piece == 0 ? first : "pal-wide", wall + outwards * (PalisadeFrom + piece * PalisadeApart), isFlipped: piece % 2 == 1);
+        }
+
         void Stand(string name, float at, bool isFlipped)
         {
             if (_pieces.Find(name) is not { } piece || _pieces.Tall(name) is not { } tall) return;
             float scale = tall / _pieces.Bare(name).Size.Y;
-            // Nothing hangs over the end of the ground.
-            if (Math.Abs(at - Middle) + piece.Size.X * scale / 2 <= YardEnd) Put(Band.Yard, name, new(at, 22), new() { Scale = scale, IsFlipped = isFlipped });
+            Put(Band.Yard, name, new(at, 22), new() { Scale = scale, IsFlipped = isFlipped });
         }
     }
 }
