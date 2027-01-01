@@ -32,10 +32,10 @@ public sealed class PrestigeModule : Module
         to.Gives(Counting.Give);
         to.Gives(OwnBonuses.Give);
         to.Condition<TierAtLeast>((reading, asked, _) => reading.TierNow().Order >= reading.Def(asked.Tier).Order);
+        to.Condition<RungWasReached>((reading, asked, _) => reading.Paid(asked.Rung) is not null);
         to.Condition<OwnBonusAtLeast>((reading, asked, _) => reading.Able<EarnsPrestige>().Any(able => reading.OwnBonusOf(able.Building.Kind)!.Share >= asked.Share));
         Collecting.Add(to);
-        // What gives Prestige by standing there gives it at once. What is earned comes with the next week's work.
-        to.Hear<BuildingBuilt>((change, built) => CountIfItGives(change, built.Building));
+        // Prestige comes with the week's end, so a company begins with none (D-1103 point 4410). What gives it by standing there gives more at once when it is raised.
         to.Hear<TierRaised>((change, raised) => CountIfItGives(change, raised.Building));
     }
 

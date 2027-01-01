@@ -48,7 +48,7 @@ class Job:
         def f(x,y,w,h): return np.asarray(im.resize((w,h),Image.BICUBIC,box=(x/k,y/k,min(im.width,(x+w)/k),min(im.height,(y+h)/k))),np.float32)/255
         return f
     def sheet(s,name,kind,share,cw):   # a whole layer
-        im=Image.open(A+s.F[name]).convert('RGBA'); ps=s.of(kind); k=W/cw; w,h=round(im.width*k),round(im.height*k); get=s.old(im,k); u=2332/w
+        im=Image.open(A+s.F[name]).convert('RGBA'); im=C.unblack(im)[0] if name=='far' else im; ps=s.of(kind); k=W/cw; w,h=round(im.width*k),round(im.height*k); get=s.old(im,k); u=2332/w
         def after(o,x,y):
             q=get(x,y,o.shape[1],o.shape[0]); 
             if name=='ground': o[...,3]=q[...,3]
@@ -98,7 +98,7 @@ class Job:
         def after(o,x,y): v=np.arange(H); o[...,3]*=fade(o,x)*np.minimum(ss(v/(90*S)),ss((H-1-v)/(80*S)))[:,None]; return s.tone(o,x0+(x+np.arange(o.shape[1]))/S,-560+v/S)
         out+=[{'f':n,'at':[X(x0+x/S),Y(-560)],'size':[tw/S/U,th/S/U],'share':1} for n,x,y,tw,th in s.block(s.of('m'),w,H,lambda p:((p['x']-x0)*S,0),after,'ground-near')]; return out
     def tone(s,o,x,y):   # the near ground begins in the colour of the land behind it (point 4431)
-        k=np.clip(np.minimum(x-100,7900-x)/1100,0,1)[None]*np.clip((-60-y)/380,0,1)[:,None]; o[...,:3]*=1+(np.array(s.back,np.float32)-1)*k[...,None]; return o
+        k=np.clip(np.minimum(x-100,7900-x)/1100,0,1)[None]*np.clip((-60-y)/max(120,getattr(s,'high',440)-60),0,1)[:,None]; o[...,:3]*=1+(np.array(s.back,np.float32)-1)*k[...,None]; return o
     def go(s):
         v=s.v; un=s.F.get('under') or {}; mist=v['mist']; L=[]; files=lambda n:{'f':'land/'+un[n]['file'],'top':un[n]['top']+DOWN.get((s.l,n),0)} if n in un else None
         if s.F.get('ground'):
@@ -118,8 +118,15 @@ class Job:
         rnd=lambda o:round(o,3) if isinstance(o,float) else [rnd(i) for i in o] if isinstance(o,list) else {k:rnd(i) for k,i in o.items()} if isinstance(o,dict) else o
         R['tone']=s.back; json.dump(rnd(R),open(s.D+'out/near.json','w')); mb=sum(os.path.getsize(f) for f in glob.glob(s.D+'out/*'))/1e6
         t=[q for q in open(s.D+'todo.txt').read().split() if not s.has(q)]; print(f'{s.l} {s.s}: {len(glob.glob(s.D+"out/*.webp"))} files, {mb:.0f} MB, tone {[round(b,2) for b in s.back]}, not drawn {t or 0}; '+'; '.join(s.notes),flush=True)
-    def meet(s):
+    def meet(s):   # the near ground's upper edge against what lies behind it, at the middle of the fort
         import see
-        if len([p for p in s.of('f') if 1000<p['x']<6500]): return [1,1,1]   # trees stand all along: nothing to soften
-        im=see.render(s.D+'out/near.json',4000,-700,.5); f=np.asarray(C.front(s.l,s.s,s.v),np.float32)/255; y=slice(int(C.py(-400)),int(C.py(-300))); x=slice(int(C.px(1200)),int(C.px(6800))); q=f[y,x]; a=q[...,3:]; n=(q[...,:3]*a).sum((0,1))/a.sum()*np.array([.7,.7,.76]); b=im[int(540+(-440+700)*.5)-30:int(540+(-440+700)*.5)-5,300:1600].mean((0,1)); r=(b/np.maximum(n,.02))**.85; return [float(v) for v in np.clip(r,[.88,.88,.85],[1.15,1.15,1.4])]
+        if len([p for p in s.of('f') if 1000<p['x']<6500]) : return [1,1,1]   # trees stand all along: nothing to soften
+        f=np.asarray(C.front(s.l,s.s,s.v),np.float32)/255; X_=np.linspace(C.px(1200),C.px(6800),60).astype(int); e=[]
+        for x in X_:
+            k=int(C.py(40))
+            while k>0 and f[k-1,x,3]>.5: k-=1
+            e.append(k)
+        s.high=float(np.median([-((k/C.K-757.3)*U) for k in e]))
+        if s.high<130: return [1,1,1]   # next to no near ground
+        d=int(100/U*C.K); q=np.concatenate([f[k+2:k+d,x] for k,x in zip(e,X_)]); q=q[q[:,3]>.5]; n=q[:,:3].mean(0)*np.array([.7,.7,.76]); im=see.render(s.D+'out/near.json',4000,-700,.5); y=int(540+(-(s.high+40)+700)*.5); b=im[y-30:y-5,300:1600].mean((0,1)); r=(b/np.maximum(n,.02))**.85; return [float(v) for v in np.clip(r,[.88,.88,.85],[1.15,1.15,1.4])]
 if __name__=='__main__': Job(*sys.argv[1:3]).go()

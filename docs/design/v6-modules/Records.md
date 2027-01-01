@@ -60,7 +60,7 @@ Whoever was healed, got a star, learned, came or went is in `History` and is not
 
 **Tables `NewsTold`, by small news, and `Engraved`, by engraving:** how often each story and each picture was printed. One of those printed least often comes next, so all are seen once before one comes again; what is told once in a company follows from it too.
 
-**Part `Goals`:** the up to five followed; whose card's moment has come, and whose card has opened; which families have opened. A moment that comes before its goal is open is remembered, so the card opens when its turn comes *(Claude's)*. It says too whether a company has begun: what the founding tells is heard, and not counted. **Table `Steps`,** by goal: the names of the steps done. It begins with what the player's `Profile` brought along (part 12).
+**Part `Goals`:** the up to five followed; whose card's moment has come, and whose card has opened; which cards wait for the next week. A moment that comes before its goal is open is remembered, so the card opens when its turn comes *(Claude's)*. It says too whether a company has begun: what the founding tells is heard, and not counted. **Table `Steps`,** by goal: the names of the steps done. It begins with what the player's `Profile` brought along (part 12).
 
 ## 3. Commands
 
@@ -77,7 +77,7 @@ Reading a paper or a report changes nothing in the game. "New" marks in the Jour
 |---|---|---|
 | `CloseWeek(change)` | the report, the year's sums | Week |
 | `Print(change)` | the new week's paper | Week |
-| `OpenAGoal(change)` | at most one card | Week |
+| `OpenLateGoals` (a step) | the cards that waited for a new week may open | Week |
 | `BeginGoals(change, steps done before)` | a company begins with "The first quest" followed; from now on deeds count | NewGame |
 | `Report(week)`, `Paper(week)`, `YearPage(year)`; `OpenGoals`, `FollowedGoals`, `StepsDone(goal)` | views' values | Views |
 | `MemoriesOf(unit)` | theirs with line, second line, rarity and picture made ready, the oldest first; years and filters are the screen's | Views |
@@ -144,7 +144,7 @@ None.
 |---|---|---|---|
 | `CloseWeek` | the report and who comments it, the `Weeks` row, the year's sums | everything of the old week | yes: who speaks |
 | `Print` | front, small news, engravings, comments; then one request to Asks for all comments, the report's and the small news' (4218); in the year's first week (`FirstWeekOfYear`) the special edition | the new week's event, quests and requests | yes: which telling, which engravings |
-| `OpenAGoal` | the first waiting card opens, if any; it joins the five if there is room | | no |
+| `OpenLateGoals`, as the week begins | the cards that waited come next, one at a time. **Any other card opens at its moment** in Records' `CloseUp`, after whatever brought it, and joins the five if there is room | all that opens others | no |
 
 None of them is a home step.
 
@@ -169,7 +169,7 @@ None of them is a home step.
 | Awards | title, which sum, only if | events.md: eight |
 | Comments | of which fact or state, who may say it, its rank; the written lines with their expressions | `content/records/comments.json`, 104 rows over the `week/` and `home/` moments (`tools/content/comments.py`, ranks: v5 `NOTE_RANK` in `week/notes.ts`); E-0684 "paper/", 49,235 lines, expressions E-0754 `final/`; on a retirement and a return: group `retire`, about 8,600 |
 | The paper's engravings, 709 | kind, line, picture: 105 `large` (no line), 404 `advert`, 200 `news` | assets `v6/newspaper/newspaper.json`; [woodcuts.md](../woodcuts.md) section 4 |
-| Goals | id, name, one plain line, family, opened by which goals or moment, opens its card when, in order or not, hard or not, steps (text, explanation, **condition**, where its button leads), picture | E-0696 `paths.py` (56 goals, 184 steps), E-0701 `mock/play/go.js` for the buttons |
+| Goals | id, name, one plain line, family, opened by which goals or moment, opens its card when, in order or not, hard or not, steps (text, explanation, **condition**, where its button leads), picture | E-0696 `paths.py` (61 goals, 186 steps), E-0701 `mock/play/go.js` for the buttons |
 | Decorations | which goal or achievement gives it | assets `v6/decorations/decorations.json`, field `from`: 161, and 2 for the two new goals |
 
 **The goals are content since 1 January 2027** (`v6/tools/content/records.py` → `records/goals.json`, `goal-families.json`, `awards.json`; 6.1b). The steps' conditions are written by hand from their sentences; most are words of the modules, the rest `Told` (what each means: [all-words.md](all-words.md)). *(Claude's:)*
@@ -178,11 +178,12 @@ None of them is a home step.
 - **A step is asked in two ways,** and either makes it done: as things stand, and of each fact as it is told. Where it says `A`, A is anybody who fits.
 - **No deed of the start counts:** what the command that begins a company tells is not heard here. Else "Open a new building spot" would be done on the first day (3026). *Test: of the 184 steps none is true as a company begins.*
 - **"Grow your company to 10 manpower" means people who have work** (`ManpowerIsUsed`), not the limit: on Easy the limit is 7 from the start, and the step for 6 would do itself.
-- **"Hidden until then"** are the six goals that a moment alone opens (Healing wounds, Defend the fort, Runaways, The first winter, The first vacation, Old friends): they aren't in the menu before it. Any other goal with a moment stands there once what it comes after is done.
-- **Five families open with a moment** (Manpower, Fortune, Relics, Items, Captives); the others with their first goal.
+- **A goal is in the menu once two things are so** (D-1103 point 4435): the goals before it are done, and its Prestige was reached (`OpensWhen`, mostly where its building opens). Without a Prestige of its own it has that of the goals before it, so that what an earlier company did opens nothing too early *(Claude's)*.
+- **"Hidden until then"** are the four goals that a moment alone opens (Healing wounds, Defend the fort, Runaways, The first winter): they aren't in the menu before it, whatever else is done.
+- **Its card comes at its moment** (`Appears`; 4435, 4437): at that Prestige, when the goal before it is done (`GoalIsDone`), or at a first time. Without a moment it has no card (Well prepared, which The first quest's own card names as unlocked).
 - **Each step's button names a page of the game:** `quests`, `building/war-room`, `build/infirmary`, `jobs/prestige` ... The check knows the list; the screens give each its place (7.3).
 - **Winter's two:** `FoodLastsThrough` and `NobodyWentHungryIn` (part 12). Four steps of "A great name" say `NotYet`, until there are more Prestige tiers (v6-todo C2).
-- **Two goals win no decoration yet,** "The first vacation" and "Old friends": none is drawn (v6-todo B61).
+- **Five goals win no decoration yet** (Battle items, A real fighter, Learning a skill, More recruits, More production: `WINS_NOTHING_YET` in records.py).
 
 ## 10. Rules and tests
 
@@ -255,10 +256,10 @@ None of them is a home step.
 **Goals** ([goals.md](../goals.md))
 
 - Every step counts at any time, also before its goal is unlocked, and stays done in every later company (2987).
-- Unlocked is not opened: unlocked goals stand in the menu; the card opens by itself once, at its own moment, one a week (3017), unless it is done by then.
+- Unlocked is not opened: unlocked goals stand in the menu; the card opens by itself once, at its own moment, unless it is done by then. Of two due at the same moment, the second comes the next week (4437).
 - "In order" is the order they are shown in. *(Claude's, from 2987)* A later step already done stays done.
 - "The first quest" is followed from the first day.
-- 3 points a goal, once in a player's life (2998): 56 goals, 168 points. The game itself never reads the points; they are for the next company.
+- 3 points a goal, once in a player's life (2998): 61 goals, 183 points. The game itself never reads the points; they are for the next company.
 
 > *Test:* in an old company the player built a Relic Room. New company: that step of "The first relic" is done from the first day. Giving a relic finishes the goal: 3 points, its decoration, its follow-ups unlocked.
 > *Test:* two cards are due in the same week: the first opens, the other the week after.
@@ -272,7 +273,7 @@ None of them is a home step.
 | Chronicle, memorial, relations as screens | None. The year's page is the chronicle | 3462, 3464 |
 | Memories: a plain list | A page of Character: [memories.md](../memories.md) | 4149 to 4166 |
 | The report lists everything in lines | Pictures; only what the paper doesn't tell | 2130 to 2167 |
-| A short strip of hints | 56 goals | 2566 |
+| A short strip of hints | 61 goals | 2566 |
 | No achievements | 107, hidden until the first | 3723, 3729 |
 | Memories only for mercs | Thralls too; one kind of person *(Claude's)* | |
 | New friends are told | Not told | 3484 |

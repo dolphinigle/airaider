@@ -30,7 +30,7 @@ How famous the company is, counted anew every week from the work in its Prestige
 | `BestTier`, `PrestigeAtHome` | the highest tier ever reached; what would be held with everybody at home | Events: what comes at random, when raiders come |
 | the step `Count` | rule 1, 2 and the shortfall, in one step | Week |
 
-**When the Gate is built or raised it is counted at once** (own ear for `BuildingBuilt` and `TierRaised`): its Prestige is there by standing. So the start of a game has its 10 by itself. What a Prestige building earns comes with the next week's work, so building one changes nothing yet. **Only the week's own count touches the grace pool,** once a week (612; v5 `recountPrestige`, `week`).
+**When the Gate is built or raised it is counted at once** (own ear for `BuildingBuilt` and `TierRaised`): its Prestige is there by standing. **But a new company starts at tier 0** (D-1103 point 4410): its Gate's 10 count with its first End week, which brings tier 1. What a Prestige building earns comes with the next week's work, so building one changes nothing yet. **Only the week's own count touches the grace pool,** once a week (612; v5 `recountPrestige`, `week`).
 
 Effect: none of its own; a rung's rewards are Items' `GiveItem` and Finds' `AddCovered`. **Conditions:** `TierAtLeast` (the tier reached now; Events' "famous"), `OwnBonusAtLeast` (the own bonus of any building that stands, for goals).
 
@@ -99,7 +99,7 @@ Rewards are not opened here, so nothing is thrown: a chest, a recruit, a relic g
 
 | Table | Fields | Where today |
 |---|---|---|
-| Rungs, 110 rows: 105 and the five chests between them | Prestige, manpower, the rewards (effects: `AddCovered`, `GiveItem`); all three are the paper's (`balance.json`) | `P.prestige.ladder`, put together by v5 `base/ladder.ts` (`tools/content/v5/ladder.mts`) |
+| Rungs, 111 rows: 105, tier 1's, the step at 15 and the four chests between them | Prestige, manpower, the rewards (effects: `AddCovered`, `GiveItem`, `Gain`), **the buildings it opens** (`Opens`); all three are the paper's (`balance.json`) | `P.prestige.ladder`, put together by v5 `base/ladder.ts` (`tools/content/v5/ladder.mts`) |
 | Tiers, 21 rows | name, first rung | `P.prestige.standings`; names of 22 to 30 in `.lockedTiers` |
 | What a building counts | the ability `EarnsPrestige` in its row; how many are all is counted from the content (rule 12) | the rules' list |
 | Gate | Prestige by tier: the ability `GivesPrestige` in its row | `P.prestige.gate` |
@@ -110,8 +110,9 @@ Rewards are not opened here, so nothing is thrown: a chest, a recruit, a relic g
 
 | Tier | Name | First rung | Prestige | Manpower limit there | What its event gives |
 |---|---|---|---|---|---|
-| 1 | Unknown | none | 0 | 5 | |
-| 2 | Obscure | 1 | 22 | 5 | 1★ healing potion |
+| 0 | (none) | none | 0 | 5 | |
+| 1 | Unknown | 0 | 10 | 5 | 2 recruits: a man with the skill of a Prestige building, a woman with a fighting skill (4417, 4420) |
+| 2 | Obscure | 1 | 22 | 5 | 10 wood, 10 water, 10 vegetables (4419) |
 | 3 | Noticed | 3 | 28 | 6 | 5★ recruit |
 | 4 | Mentioned | 5 | 34 | 7 | 3★ relic |
 | 5 | Familiar | 9 | 51 | 9 | 3★ recruit |
@@ -132,7 +133,7 @@ Rewards are not opened here, so nothing is thrown: a chest, a recruit, a relic g
 | 20 | Legendary | 94 | 3,999 | 37 | 4★ relic, *Raise any skill* 5★, *Add a fighting skill* 3★, *New attack*, *Forget a skill* |
 | 21 | Legends Tier 1 | 100 | 4,899 | 39 | 4★ relic |
 
-Rungs are counted from 1. **Box rungs stand between these:** a chest at 11, 84, 424, 1,703 and 5,292 Prestige, 1★ to 5★, worth 9, 61, 277, 686 and 2,738 gold; no manpower, and they are not counted in the numbers above.
+Rungs are counted from 1. **Box rungs stand between these:** a chest at 84, 424, 1,703 and 5,292 Prestige, 2★ to 5★, worth 61, 277, 686 and 2,738 gold; no manpower, and they are not counted in the numbers above.
 
 **Which chapter of the Journal each building opens** (FT-149; 2973 to 2995, 3224). The chapter is kept across games by the Profile; the bonus beside it starts at nothing in each game.
 
@@ -165,11 +166,13 @@ Every worked example is worked out by hand from v5's code and numbers.
 
 **The ladder**
 
-5. **When held reaches a rung for the first time, its reward is paid, once.** Losing Prestige takes no reward back. Several at once: all, in order. (D-0367) *Test:* held 0 → 30: rungs 22, 25 and 28 and the box at 11. Limit 6, tier 3. Down to 20 and up to 30 again: nothing.
+**Rungs open buildings** ([prestige-gates.md](../prestige-gates.md), accepted 2 January 2027): what a rung opens can't be built before the rung was paid, and then for good. What the building needs stays needed besides. `RungWasReached(rung)` asks it, `RungReached` tells it; the goals hang on both. A company of tests founds its buildings without asking.
+
+5. **When held reaches a rung for the first time, its reward is paid, once.** Losing Prestige takes no reward back. Several at once: all, in order. (D-0367) *Test:* held 0 → 30: rungs 10, 15, 22, 25 and 28. Limit 6, tier 3. Down to 20 and up to 30 again: nothing.
 6. **The manpower limit is 5, and the manpower of every rung that is paid and still reached by "held at home"** (or, in a grace week, of every rung paid); 40 with all 105. Easy +2, Normal +1, Hard 0. (D-0813, D-1076, 609, 612; `P.prestige.manpower`, `P.difficulty`) A thrall counts half. Over it nobody leaves; the last ones have nothing to do. (1031; Work) *Test:* 50 held: 8 rungs, with 3 manpower: 8. Falls to 40, no grace: 6 rungs, 2 manpower: 7.
 7. **Past the last rung its step repeats.** (D-0815) *Claude's: v6 writes no rule for it until tiers 22 to 30 exist.*
 8. **The tier is that of the highest rung reached now,** by rule 2's count. It sets the level of the world: tier 7 means level 7 quests, requests and raids. It falls when Prestige falls. (1603)
-9. **A new highest tier has its event, and the rewards of its first rung come with it,** not before. Two tiers at once: two events, one a week. The other rungs pay at once. (1604, 1630, 3435) *Test:* 0 → 30 in week 3: tiers 2 and 3. Paid now: the box and the rung of 25. The 1★ potion comes with the first event, the 5★ recruit with the second, a week later at the earliest.
+9. **A new highest tier has its event, and the rewards of its first rung come with it,** not before. Two tiers at once: two events, one a week. The other rungs pay at once. (1604, 1630, 3435) *Test:* 0 → 30 in week 3: tiers 2 and 3. Paid now: the rung of 25, which gives nothing. The goods come with the first event, the 5★ recruit with the second, a week later at the earliest.
 10. **A captive as a reward is a recruit while no Prison stands.** (D-0428)
 
 **Short**

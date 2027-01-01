@@ -15,11 +15,10 @@ public readonly record struct Item(Key<ItemKind> Kind, Star? Star = null, Key<Sk
 internal sealed record Pile(int HowMany);
 
 /// <param name="Uses">It numbers the dice, so the same item used after a save was loaded does the same.</param>
-/// <param name="HadFirstGift">The one that comes with the inventory came.</param>
-internal sealed record ItemCounts(int Uses, bool HadFirstGift);
+internal sealed record ItemCounts(int Uses);
 
 internal static class ItemState
 {
     public static readonly TablePen<Item, Pile> Piles = new("items", 1);
-    public static readonly Pen<ItemCounts> Counts = new("item-counts", 1, new(0, false));
+    public static readonly Pen<ItemCounts> Counts = new("item-counts", 1, new(0));
 }

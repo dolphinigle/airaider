@@ -68,8 +68,8 @@ Everything is filled in when it opens; one click begins (2925).
 
 ### The companions
 
-- Not made, only rolled, as in RimWorld, as many as the scenario gives (906, 2902). Today two.
-- The starters' skills keep Cooking and Leadership covered. A Lore starter and the Library first belong only to the tutorial; in the general scenario any Prestige building may be first (1378).
+- Not made, only rolled, as in RimWorld, as many as the scenario gives (906, 2902). **The mercenary company gives none: the main character starts alone (4403), and two recruits come with Prestige tier 1 (4417).** So this page is skipped there.
+- Where a scenario gives some, it says which skills they surely have. A Lore starter and the Library first belong only to the tutorial; in the general scenario any Prestige building may be first (1378).
 
 ### Difficulty
 

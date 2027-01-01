@@ -1,6 +1,6 @@
 # NewGame
 
-How a company begins: the scenario, the difficulty, the first three people, their home, their name and flag.
+How a company begins: the scenario, the difficulty, the first person, their home, their name and flag.
 
 Uses: all modules above it in the foundations' table.
 
@@ -8,7 +8,7 @@ Uses: all modules above it in the foundations' table.
 
 ## 1. In one sentence
 
-The player makes three people, picks a spot and a name on a few pages, and Begin turns that into the first day of a company.
+The player makes one person, their own, picks a spot and a name on a few pages, and Begin turns that into the first day of a company.
 
 ## 2. Owns
 
@@ -27,8 +27,8 @@ The player makes three people, picks a spot and a name on a few pages, and Begin
 | Field | What |
 |---|---|
 | `Way` | rolled or created |
-| `Rolled` | you, first companion, second companion: each a person not yet met |
-| `Rolls` | for each of the three, how often rolled: the count of the dice |
+| `Rolled` | you, and a companion for each the scenario gives (the mercenary company: none, D-1103 point 4403): each a person not yet met |
+| `Rolls` | for each of them, how often rolled: the count of the dice |
 | `Wishes` | for each: gender and race, or any |
 | `Creation` | the choices of the created self that count: gender, race, fighting style, move, skills with stars, attributes, traits |
 | `Flavor` | what the player wrote or picked of their own self, rolled or created: name, title, background and what it is shown as, orientation, body type, look, voice, life story, who they are in a few words, way of speaking (3996). Empty: what the game dealt |
@@ -94,7 +94,7 @@ The Morale and Terror gained stay whole.
 | `MayBegin` | with a reason if not |
 | `HomeFacts(place)` | land, its plus and minus, whose country |
 
-**The budget is the Profile's:** 40 + 3 × goals done + 1 × epithets ever earned; 315 at most: 40, 168 of 56 goals, 107 (2920, 2998, 3723).
+**The budget is the Profile's:** 40 + 3 × goals done + 1 × epithets ever earned; 330 at most: 40, 183 of 61 goals, 107 (2920, 2998, 3723).
 
 ## 8. In the week
 
@@ -108,12 +108,12 @@ No step. Difficulty and flag may change between two weeks only.
 | 2 | Gold and goods | Stock | | |
 | 3 | The first buildings, tier 1 (`Place`) | Fort | | before the people, who need beds |
 | 4 | The home (`SettleAt`) | Factions | no | The leaders and envoys have no names |
-| 5 | The three join (`Join`), "from the start"; you first, as the avatar, with everything in `Flavor` | Units | no: they were rolled before (`Make`) | |
+| 5 | They join (`Join`), "from the start"; you first, as the avatar, with everything in `Flavor` | Units | no: they were rolled before (`Make`) | |
 | 6 | A bed for each | Work, hearing `UnitJoined` | | |
-| 7 | First statuses between the three | Relations, hearing `UnitJoined` | | silently: a first impression is no news. **No family among them** (v5 rolls kin for later people only) |
+| 7 | First statuses between them, if there are several | Relations, hearing `UnitJoined` | | silently: a first impression is no news. **No family among them** (v5 rolls kin for later people only) |
 | 8 | The steps of goals and the decorations from the Profile; "The first quest" is followed | Records, Fort | | |
-| 9 | nothing to call: Prestige counts itself when the Gate is built (Prestige part 4) | Prestige | | v5 `recountPrestige` |
-| 10 | The first quest board (`DealBoard`), the first paper (`Print`) | Quests, Records | yes | as in [Week.md](Week.md) |
+| 9 | nothing to call: **a company starts at tier 0** (4410); the Gate's 10 Prestige count with the first week's End week, and bring tier 1 with its two recruits (4417) | Prestige | | v5 `recountPrestige` |
+| 10 | The first quest board (`DealBoard`; its foes deal half the damage, 4408), the first paper (`Print`) | Quests, Records | yes | as in [Week.md](Week.md) |
 | 11 | `Draft` is emptied | NewGame | | |
 
 Then the fort opens with the opening story over it.
@@ -132,7 +132,7 @@ Then the fort opens with the opening story over it.
 | Names | 24 ideas | `names/company.ts` |
 | Flags | 100 motifs, 100 emblems, 16 colours | assets `v6/flag` |
 
-**The start of the mercenary company** (`P.start`): 200 gold; 35 vegetables, 25 water, 30 wood, 10 clay; Gate, Dormitory, Work Yard, War Room; two companions.
+**The start of the mercenary company** (`P.start`): Gate and Dormitory (D-1103 point 4406); nobody but the main character (4403); 200 gold, 35 vegetables, 25 water, 30 wood, 10 clay, **and what the Work Yard and the War Room cost** (*Claude's*: 28 gold and 7.36 wood now), which the player builds in the first week. So they are no poorer than when both stood from the start, which the balance was made for. Without a War Room no quest can be picked and the Quests menu is locked.
 
 **What a scenario may change** stands in full in new-company.md, "The scenario". It swaps things of equal worth and sets no number of balance (904). *(Claude's)* A scenario is a list of rows that take the place of the base's rows, nothing else; the check of the content then runs over the result.
 
@@ -158,7 +158,7 @@ Then the fort opens with the opening story over it.
 > *Test:* the most one can get back: five attributes at 5 (50), two weak body traits (6) and Very ugly (5), Depressive (5): 66.
 > Points not spent are lost. They never better a roll.
 
-**A roll of you** (2909, 2912): an ordinary recruit's ticket that promises one skill of 4★ or more, any skill. **A companion's:** plain, but the first promises Cooking, the second Leadership, at any star. Gender and race as wished, always. Everything the AI would pick for a recruit, the game picks (2902). No limit, no price.
+**A roll of you** (2909, 2912): an ordinary recruit's ticket that promises one skill of 4★ or more, any skill. **A companion's,** in a scenario that gives some: plain, each with the skill the scenario promises, at any star. Gender and race as wished, always. Everything the AI would pick for a recruit, the game picks (2902). No limit, no price.
 
 > *Test:* wish "woman, elf", roll 200 times: 200 elf women, each with a 4★ skill or better.
 > *Test:* the same seed and the same presses: the same people.
@@ -177,7 +177,7 @@ Then the fort opens with the opening story over it.
 
 **The companions' flavor** is dealt and can't be changed here; the Character screen can, from the first day.
 
-**The three people's looks and stories** are dealt as anybody's: by archetype, with a merc's written life story (Units, "Which look", "The life story").
+**Everybody's looks and stories** are dealt as anybody's: by archetype, with a merc's written life story (Units, "Which look", "The life story").
 
 **The AI is asked for nothing before Begin** (2902). Afterwards it may add words, and never changes what the player saw.
 
@@ -224,8 +224,8 @@ The names of the workshops are v5's. The bonus itself is given by Factions. A pl
 | v5 | v6 | |
 |---|---|---|
 | One popup: difficulty and name | Seven pages | 2925, 2941 |
-| Three starters dealt; the first with a 4★ fighting skill | You roll or make yourself, and roll the others; no fighting skill is forced | 2912 |
-| Starters get their skill for Cooking and Leadership added afterwards | Their tickets promise it | 2912 |
+| Three starters dealt; the first with a 4★ fighting skill | You roll or make yourself and start alone; no fighting skill is forced | 2912, 4403 |
+| War Room and Work Yard stand | the player builds them | 4406, 4417 |
 | The land by chance | Picked | 2908 |
 | No flag | Flag | 2902 |
 | The founder's words are changed later, on the unit's page | All flavor of your own self, before the game begins | 3996 |
@@ -235,7 +235,7 @@ The names of the workshops are v5's. The bonus itself is given by Factions. A pl
 
 Nothing.
 
-- **Three settings change what the dice do** and so stand in the state: whether couples get children (Relations' `SetChildren`, on at the start; 4272), how common each orientation is (Units' `SetOrientations`) and men or women switched off in the game's pictures (Units' `SetShownPeople`; 273, 3845). The last also settles a child's gender (Units, "A child of two mercs"); your three people are of the gender you wish, whatever it says. The Profile remembers the last choice for the next company. All other settings (sound, language, the switches of the AI) are only the Profile's.
+- **Three settings change what the dice do** and so stand in the state: whether couples get children (Relations' `SetChildren`, on at the start; 4272), how common each orientation is (Units' `SetOrientations`) and men or women switched off in the game's pictures (Units' `SetShownPeople`; 273, 3845). The last also settles a child's gender (Units, "A child of two mercs"); your own person is of the gender you wish, whatever it says. The Profile remembers the last choice for the next company. All other settings (sound, language, the switches of the AI) are only the Profile's.
 - **"Before Begin" is a state without a company.** Every view must bear a state with no units and no rooms; `Draft` present means: only the pages of the start can be shown.
 
 ## 13. Questions for the designer

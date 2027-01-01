@@ -5,17 +5,15 @@ namespace Misfits.Records;
 
 /// <summary>What goals teach about together: quests, Morale.</summary>
 [Words("name")]
-public sealed record GoalFamily(Key<GoalFamily> Key, int Order) : IRow<GoalFamily>
-{
-    /// <summary>None of its goals is there before. None: it is open as soon as one of them is.</summary>
-    public Seq<Condition> OpensWhen { get; init; } = [];
-}
+public sealed record GoalFamily(Key<GoalFamily> Key, int Order) : IRow<GoalFamily>;
 
 /// <summary>A few things to do that teach how the game is played. Done once, a step stays done in every later company.</summary>
 public sealed record Goal(Key<Goal> Key, int Order, Key<GoalFamily> Family, Seq<GoalStep> Steps) : IRow<Goal>, IWorded
 {
     /// <summary>All of these must be done before it is open.</summary>
     public Seq<Key<Goal>> After { get; init; } = [];
+    /// <summary>And this must be so besides: what it is about can be built.</summary>
+    public Seq<Condition> OpensWhen { get; init; } = [];
     /// <summary>Its card opens by itself then, once. None: it waits in the menu.</summary>
     public Seq<Condition> Appears { get; init; } = [];
     /// <summary>It isn't in the menu either before it appears.</summary>
@@ -47,6 +45,9 @@ public sealed record GoalStep(string Name, Seq<Condition> When, string LeadsTo)
     /// <summary>A second line says how.</summary>
     public bool IsExplained { get; init; }
 }
+
+/// <summary>In this company or in an earlier one.</summary>
+public sealed record GoalIsDone(Key<Goal> Goal) : Condition;
 
 /// <summary>It can't be done yet: what it asks for is still to be made.</summary>
 public sealed record NotYet(string WaitsFor) : Condition;

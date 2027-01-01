@@ -59,6 +59,15 @@ internal abstract partial class Scene : Control
 
     public Timeline Time { get; } = new();
     public bool IsOver => Time.Now >= At;
+    public bool IsPaused
+    {
+        set
+        {
+            if (field == value) return;
+            field = value;
+            (ProcessMode, Stage.HasIds) = (value ? ProcessModeEnum.Disabled : ProcessModeEnum.Inherit, value);
+        }
+    }
 
     protected PlayTools Tools { get; }
     protected BattleStage Stage { get; }

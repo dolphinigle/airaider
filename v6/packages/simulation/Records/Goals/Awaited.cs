@@ -2,7 +2,7 @@ using Misfits.Core;
 
 namespace Misfits.Records;
 
-/// <summary>Something that comes once: as things stand, or by a deed. Goals wait for their steps, for the moment of their card, and for that of their family.</summary>
+/// <summary>Something that comes once: as things stand, or by a deed. Goals wait for their steps, and for the moment of their card.</summary>
 internal abstract record Awaited
 {
     public abstract Seq<Condition> When(Reading reading);
@@ -22,13 +22,6 @@ internal sealed record CardAwaited(Key<Goal> Goal) : Awaited
     public override Seq<Condition> When(Reading reading) => reading.Def(Goal).Appears;
     public override bool HasCome(Reading reading) => reading.Goals().Called.Contains(Goal);
     public override void Comes(Change change) => change.Set(RecordState.Goals, change.Now.Goals() is var goals ? goals with { Called = [.. goals.Called, Goal] } : goals);
-}
-
-internal sealed record FamilyAwaited(Key<GoalFamily> Family) : Awaited
-{
-    public override Seq<Condition> When(Reading reading) => reading.Def(Family).OpensWhen;
-    public override bool HasCome(Reading reading) => reading.Goals().Families.Contains(Family);
-    public override void Comes(Change change) => change.Set(RecordState.Goals, change.Now.Goals() is var goals ? goals with { Families = [.. goals.Families, Family] } : goals);
 }
 
 /// <summary>Every step counts at any time, also before its goal is open.</summary>
@@ -59,12 +52,12 @@ internal static class Waiting
         if (goals.Count == Counting.FromNowOn) change.Set(RecordState.Goals, goals with { Count = Counting.Yes });
         foreach (Awaited one in change.Now.Get(StillToSee))
             if (change.Now.Get(IsSo, one)) one.Comes(change);
+        change.OpenACard();
     }
 
     private static IEnumerable<Awaited> All(Reading reading) =>
     [
         .. from goal in reading.Defs<Goal>() from step in goal.Steps select new StepAwaited(goal.Key, step.Name),
         .. from goal in reading.Defs<Goal>() where goal.Appears.Count > 0 select new CardAwaited(goal.Key),
-        .. from family in reading.Defs<GoalFamily>() where family.OpensWhen.Count > 0 select new FamilyAwaited(family.Key),
     ];
 }

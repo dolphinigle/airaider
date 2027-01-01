@@ -97,7 +97,7 @@ The Gate view has sizes of its own, below. The same numbers are in `lands.json`.
 
 The hour, the weather and fog come after that, as now.
 
-**Memory:** a land and season is about 10 to 15 MB on the disk, but 400 to 550 MB once unpacked with mipmaps (a quarter of that in BC7). Load a piece when it comes into view, let it go a while after it has left, and give every picture mipmaps. At the widest view all pieces are in view at once: a half-size copy of each is enough there.
+**Memory:** a land and season is about 9 to 26 MB on the disk, but 400 to 550 MB once unpacked with mipmaps (a quarter of that in BC7). Load a piece when it comes into view, let it go a while after it has left, and give every picture mipmaps. At the widest view all pieces are in view at once: a half-size copy of each is enough there.
 
 **Size:** behind the fort nothing grows past zoom 3, as the game has it; the pieces are drawn for that.
 

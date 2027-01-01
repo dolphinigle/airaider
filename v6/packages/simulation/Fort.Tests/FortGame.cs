@@ -13,7 +13,7 @@ internal static class FortGame
     public static readonly Key<BuildingKind> Gate = new("gate"), Dormitory = new("dormitory"), WorkYard = new("work-yard"), WarRoom = new("war-room"), Farm = new("farm"),
         Kitchen = new("kitchen"), Prison = new("prison"), Mine = new("mine"), Port = new("port"), Tavern = new("tavern"), Reliquary = new("reliquary"), Warehouse = new("warehouse"),
         Smithy = new("smithy"), Embassy = new("embassy");
-    public static readonly Seq<Key<BuildingKind>> FromStart = [Dormitory, WorkYard, Gate, WarRoom];
+    public static readonly Seq<Key<BuildingKind>> Four = [Dormitory, WorkYard, Gate, WarRoom];
 
     /// <summary>Not even the ground is open.</summary>
     public static TestGame Bare() => Model.Again();
@@ -22,7 +22,7 @@ internal static class FortGame
     public static TestGame Started(params (string What, double HowMuch)[] held)
     {
         TestGame game = Bare();
-        game.Do(change => change.Found(FromStart));
+        game.Do(change => change.Found(Four));
         game.Hold(held);
         return game;
     }

@@ -6,7 +6,7 @@ using Misfits.Views;
 
 namespace Misfits.Game.Fort.Page.Inside;
 
-/// <summary>What the player wants of the good that is picked: where its making ends; and, once Auto is bought, whether Auto may make it, how much there should always be, and what goes first.</summary>
+/// <summary>What the player wants of the good that is picked: once Auto is bought, whether Auto may make it; and with its second step where the making ends (D-1103 point 1224), how much there should always be, and what goes first.</summary>
 internal sealed partial class Wishes : Control
 {
     private const int Step = 10;
@@ -16,14 +16,14 @@ internal sealed partial class Wishes : Control
     {
         (Size, MouseFilter) = (size, MouseFilterEnum.Ignore);
         BrushView of = view.Brushes[brush];
-        bool isAuto = view.Auto is { Level: > 0, IsOn: true }, knowsLimits = isAuto && view.Auto.Level > 1;
+        bool isAuto = view.Auto is { Level: > 0, IsOn: true }, knowsLimits = view.Auto.Level > 1;
         HBoxContainer upper = Row(0), lower = Row(High + 4);
         upper.AddChild(new Icon(kit, "goods/" + of.Good.Good, null) { CustomMinimumSize = new(40, 40) });
         upper.AddChild(new Words(kit, of.Good.Name, TextSize.Plain, Weight.Heavy) { GivesWay = true, SizeFlagsHorizontal = SizeFlags.ExpandFill });
-        AddLimit(upper, Line.Of("fort-page/inside/stop-at"), of.Auto.Until, to => does(view.Until(brush, to)), hasNone: true);
+        if (knowsLimits) AddLimit(upper, Line.Of("fort-page/inside/stop-at"), of.Auto.Until, to => does(view.Until(brush, to)), hasNone: true);
         if (isAuto) lower.AddChild(new Tick(kit, Line.Of("fort-page/inside/auto-may"), of.Auto.May, () => does(view.May(brush, !of.Auto.May))));
         lower.AddChild(new Control { SizeFlagsHorizontal = SizeFlags.ExpandFill, MouseFilter = MouseFilterEnum.Ignore });
-        if (!knowsLimits) return;
+        if (!isAuto || !knowsLimits) return;
         AddLimit(lower, Line.Of("fort-page/inside/at-least"), of.Auto.AtLeast, to => does(view.AtLeast(brush, to ?? Amount.Zero)), hasNone: false);
         lower.AddChild(new Words(kit, Line.Of("fort-page/inside/first"), TextSize.Small, Weight.Bold) { GivesWay = false });
         for (int one = 1; one <= view.Auto.HighestPriority; one++)

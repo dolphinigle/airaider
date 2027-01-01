@@ -30,6 +30,7 @@ public sealed class FoeModsTests
     [InlineData("frost-touched", "S1 -60.00", "frost-ward-scroll", "S1 -32.00")]
     [InlineData("storm-touched", "S1 -60.00", "storm-ward-scroll", "S1 -32.00")]
     [InlineData("herculean", "S1 -80.00", "blinding-smoke", "S1 -54.00")]
+    [InlineData("weakened", "S1 -20.00", "blinding-smoke", "S1 -20.00")]
     public void FoesHit(string mod, string without, string item, string with) =>
         Assert.Equal((without, with), (Against(mod, "magic", null).ActsOf(Fights.Foe1, 1), Against(mod, "magic", item).ActsOf(Fights.Foe1, 1)));
 

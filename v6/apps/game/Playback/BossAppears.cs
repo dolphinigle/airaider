@@ -16,7 +16,7 @@ internal sealed partial class BossAppears : Node2D
     private const float Side = 850, From = 1070, Down = 72, Left = 300, Wide = 700, Top = 282, Bar = 268, Apart = 24, Lowest = 800;
     private static readonly Color Gold = new("#f6c453");
     private static readonly GradientTexture2D Smoke = new() { Width = 128, Height = 128, Fill = GradientTexture2D.FillEnum.Radial, FillFrom = new(.5f, .5f), FillTo = new(1, .5f), Gradient = new() { Colors = [new("#d01530"), new("#8e0f24c0"), new("#5a0a1800")], Offsets = [0, .55f, 1] } };
-    private readonly string _kind, _name, _auto;
+    private readonly string _kind, _name, _auto, _id;
     private readonly PictureBox _boss;
     private static readonly Shader Melts = new()
     {
@@ -29,7 +29,7 @@ internal sealed partial class BossAppears : Node2D
     /// <param name="all">What all foes of the quest have.</param>
     public BossAppears(KitTools kit, FoeView boss, string name, Line kind, Seq<ModView> all)
     {
-        (_auto, _name, _kind) = (kit.Book.Say(Line.Of("playback/auto")), name, $"{kit.Book.Say(Line.Of("playback/boss"))} · {kit.Book.Say(kind)}");
+        (_id, _auto, _name, _kind) = (boss.Drawn.Name, kit.Book.Say(Line.Of("playback/auto")), name, $"{kit.Book.Say(Line.Of("playback/boss"))} · {kit.Book.Say(kind)}");
         ShaderMaterial melting = new() { Shader = Melts };
         melting.SetShaderParameter("side", Side);
         AddChild(_boss = new(kit, $"enemies/{boss.Drawn.Name}", fills: true) { Size = new(Side, Side), Position = new(From, Down), Material = melting });
@@ -78,6 +78,8 @@ internal sealed partial class BossAppears : Node2D
         DrawRect(new(0, 0, BattleStage.Wide, BattleStage.High), new(.02f, .02f, .06f, .35f));
         // Red smoke comes from behind him.
         DrawTextureRect(Smoke, new(From - 420, Down - 260, Side + 840, Side + 520), false);
+        // At the edge of his own picture it would melt away.
+        PictureId.Put(this, _id, new(Left + 34, Top - 50));
         Write(_kind, new(Left + 34, Top + 20), TextSize.Heading, new("#e8c9a4"), Weight.Bold);
         Write(_name, new(Left, Top + 92), Fitting(), Gold, Weight.Heavy);
         Vector2 bar = new(Left + 120, _barDown);

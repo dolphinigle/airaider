@@ -17,6 +17,10 @@ internal sealed class Doing(Change change, Telling telling, Dice dice)
     /// <summary>What its text names besides people.</summary>
     public List<Slot> Named { get; } = NamesIn(change.Now, telling.Row);
 
+    /// <summary>Of somebody who comes, as this telling has it. None: either.</summary>
+    public Gender? GenderOf(BringsFind find) =>
+        telling.Story.Brings is { Count: > 0 } told && find.IsSomebody ? told[Row.Does.OfType<BringsFind>().Where(one => one.IsSomebody).TakeWhile(one => !ReferenceEquals(one, find)).Count()] : null;
+
     /// <summary>In the books, and wherever a number says what raised it.</summary>
     public static Line Why(Reading reading) => Line.Of("events/news-of-week", ("week", Amount.Of(reading.Week())));
 

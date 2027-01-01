@@ -421,7 +421,6 @@ Why each stands where it stands: [Week.md](Week.md) part 8. The forecast runs th
 | 40 | `NewcomersCome` | Finds | yes | no |
 | 41 | `SideQuestsCome` | Trade | yes | no |
 | 42 | `Print` | Records | yes | no |
-| 43 | `OpenAGoal` | Records | no | no |
 | 44 | `CloseOld` | Asks | no | no |
 
 Steps 4 and 5 only when a squad left. Step 4 is one step a room, step 6 one a building.

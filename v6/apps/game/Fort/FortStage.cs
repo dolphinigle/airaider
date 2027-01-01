@@ -142,6 +142,18 @@ public sealed partial class FortStage(KitTools kit) : Control
         Move(AtTheGround(Widest()));
     }
 
+    /// <summary>One of these is to be seen whole beside what the page covers: if none is, the camera moves as little as it can.</summary>
+    public void BringIntoView(IEnumerable<Rect2> frames)
+    {
+        Rect2 free = Room;
+        if (_picture is null || frames.Select(frame => Past(OnPage(frame), free)).OrderBy(past => past.LengthSquared()).FirstOrDefault() is var least && least == Vector2.Zero) return;
+        Move(_camera with { Middle = _camera.Middle + least / _camera.Scale });
+    }
+
+    // How far it reaches past the sides of the free part.
+    private static Vector2 Past(Rect2 frame, Rect2 free) =>
+        new(Math.Max(0, frame.End.X - free.End.X) + Math.Min(0, frame.Position.X - free.Position.X), Math.Max(0, frame.End.Y - free.End.Y) + Math.Min(0, frame.Position.Y - free.Position.Y));
+
     /// <summary>Goes to one place, for what is shown from elsewhere.</summary>
     public void LookAt(Vector2 at, float scale)
     {
@@ -162,13 +174,9 @@ public sealed partial class FortStage(KitTools kit) : Control
             case InputEventMouseButton { ButtonIndex: MouseButton.Left } button:
                 _isDragged = button.Pressed;
                 if (button.Pressed) _pressedAt = button.Position;
-                else if (button.Position.DistanceTo(_pressedAt) < StillAPress)
-                {
-                    Pressed?.Invoke(button.Position);
-                    AcceptEvent();
-                    return;
-                }
-                break;
+                else if (button.Position.DistanceTo(_pressedAt) < StillAPress) Pressed?.Invoke(button.Position);
+                AcceptEvent();
+                return;
             case InputEventMouseButton { Pressed: true, ButtonIndex: MouseButton.WheelUp or MouseButton.WheelDown } wheel:
                 Move(_camera.Zoomed(wheel.ButtonIndex == MouseButton.WheelUp ? Step : 1 / Step, wheel.Position, Size, _farthest));
                 break;

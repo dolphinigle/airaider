@@ -104,21 +104,22 @@ public static class PeopleShown
     private static PersonView View(Reading reading, Id<Unit> id)
     {
         Unit unit = reading.Unit(id);
-        bool isCaptive = unit.Standing == Standing.Captive;
+        // Whoever isn't one of us yet is shown as what they will be.
+        bool isOurs = unit.Standing != Standing.Unmet, isCaptive = unit.Standing == Standing.Captive;
         OwnSkill best = reading.SkillsOf(id).Values.MaxBy(skill => (skill.Level, skill.Xp))!;
         Key<BuildingKind>? place = reading.SeatOf(id)?.Building;
-        return new(id, unit.Standing, unit.Name.Given, unit.People, unit.Gender, unit.Look, reading.StarOf(id), best.Level, (best.Xp / reading.XpToRise(best.Level)).AsShare(),
+        return new(id, isOurs ? unit.Standing : unit.MadeAs, unit.Name.Given, unit.People, unit.Gender, unit.Look, reading.StarOf(id), best.Level, (best.Xp / reading.XpToRise(best.Level)).AsShare(),
             Marks(reading, unit), Attributes(reading, id), Skills(reading, unit))
         {
             Place = place,
-            Scene = Scene(reading, isCaptive ? Prison : place ?? CommonRoom),
+            Scene = Scene(reading, isCaptive || !isOurs && unit.MadeAs == Standing.Captive ? Prison : place ?? CommonRoom),
             IsPatient = reading.IsPatient(id),
             IsIdle = reading.IsIdle(id),
             IsOnVacation = reading.IsOnVacation(id),
             IsHurt = reading.WoundsOf(id).Count > 0,
             Stamp = Stamp(reading, id),
             Recovers = reading.RecoveryOf(id)?.Left,
-            Spirits = isCaptive ? null : reading.SpiritsNow(id).Points,
+            Spirits = isCaptive || !isOurs ? null : reading.SpiritsNow(id).Points,
             Relic = reading.RelicOf(id) is { } relic ? new(relic.Id, relic.Thing, relic.Star) : null,
             Captive = isCaptive ? Captive(reading, id) : null,
         };

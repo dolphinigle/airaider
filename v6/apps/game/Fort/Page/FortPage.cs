@@ -61,6 +61,7 @@ public sealed partial class FortPage : Screen<FortPageView>
         _stage.IsPressable = at => _layer == Goes.Build ? _build.CanPress(at) : _stage.RoomAt(at)?.Room.Building is not null;
         _stage.Pressed += Press;
         _build.PictureOf = building => PictureOf(_playing!.Game()!, building);
+        _build.NeedsRoom += Place;
         _build.Built += building => Built?.Invoke(building);
         _bar = new(kit, goes);
         _menu = new(kit, to => { if (to == Goes.Build) Switch(to); else goes(to); });
@@ -308,7 +309,7 @@ public sealed partial class FortPage : Screen<FortPageView>
         if (Size.X <= 0) return;
         float goodsLeft = Size.X - GoodsBar.Wide, trayTop = Size.Y - _tray.High;
         bool builds = _layer == Goes.Build;
-        _stage.Covers = new(SideMenu.Wide, TopBar.High, GoodsBar.Wide, builds ? BuildLayer.ShelfHigh : _tray.High - 34);
+        _stage.Covers = new(SideMenu.Wide, TopBar.High, Math.Max(GoodsBar.Wide, _build.CoversRight), builds ? BuildLayer.ShelfHigh : _tray.High - 34);
         _build.PanelTop = GoodsTop + 6;
         Lie(_stage, new(Vector2.Zero, Size));
         Lie(_names, new(Vector2.Zero, Size));

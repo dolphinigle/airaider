@@ -35,7 +35,7 @@ internal sealed class Filling(Reading reading, Draft card)
         return new(id, card.Origin, card.Difficulty, card.Level, card.Size, card.Place.Key, conditions.Select(one => one.Weather).OfType<Key<Weather>>().Cast<Key<Weather>?>().FirstOrDefault() ?? card.Weather,
             conditions.Select(one => one.Hour).FirstOrDefault(hour => hour is not null) ?? card.Hour, work, budget, Rooms(way, foes, prize, gold, treasure), card.LastWeek)
         {
-            Mods = _shape.Mods.Select(group => _dice.Pick([.. reading.Defs<FoeMod>().Where(mod => mod.Group == group)]).Key).ToSeq(),
+            Mods = [.. _shape.Mods.Select(group => _dice.Pick([.. reading.Defs<FoeMod>().Where(mod => mod.Group == group)]).Key), .. card.Mods],
             Conditions = lying.Select(one => new OnCard(one.What, one.Favour)).ToSeq(),
             Client = card.Wish.Client,
             Odd = card.Wish.Odd,

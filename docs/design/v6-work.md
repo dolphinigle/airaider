@@ -123,7 +123,7 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 | 5.8 | *In work, folder 3.* *The smithy and one fight are made and wait for the designer's yes: [the films](https://claude.ai/artifact/4GZFLFvGH2RX6AKcEW7Lz8).* **The effects** (v6-media.md part 6; the marks are made, the media tool packs them)**:** one player for all, first **one fight and one room for the designer's eye,** then the 59 kinds | after 5.3 | the designer's yes on the first; then the list of particles.md |
 | 5.9 | *Done.* **Playback:** leaving, rooms, fight with the gold bars and the blue shield (4151), homecoming, skipping, sound, music and its name, voices; what enemies cry and how they fall, the grunts at curios (4101, 4120) | after 5.6 | watched, skipped, or closed in the middle and played again: the same end |
 | 5.10 | *In work, folder 3.* **Screens:** quest board with the icons of enemy types and a quest's level (4135, 4149), squad with "buy and pack", battle items, mid-quest, with Skip battle and Skip quest and a check's XP; War Room, Arsenal | 5.9 | beside their pictures |
-| 5.11 | **Screens:** Fortune, the reveal with its sounds by star (C26), chests, any other prize, who stays; Recruit building, Captive Market | after 5.4 | the same |
+| 5.11 | *In work, folder 1: Fortune and the reveal are in, left: who stays, and the two buildings.* **Screens:** Fortune, the reveal with its sounds by star (C26), chests, any other prize, who stays; Recruit building, Captive Market | after 5.4 | the same |
 | 5.12 | *In work, folder 3.* **Popups II:** an ability, a mod of an attack, a kind of damage, an enemy, an enemy type, a mod of an enemy, a battle item; the enemy's in place of a card | after 5.10 | as 3.20 |
 | S3 | The AI's quest lines, recruits and attacks join the game | | the game with the server pulled out in the middle of a week |
 
@@ -140,7 +140,7 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 | 6.6 | *Done.* **Events I:** the queue, the draw, the cast, `StillDue`; **II:** effects that last, raids, debts, escapes, the big disasters, recovery; **who retired or came back takes the event's place** | after 6.5 | a thousand years of events: shares by star and side as asked; nothing impossible shown; **the family's whole chain once more, now with the real events;** nobody who isn't here is ever cast, but the retired one of a home's event |
 | 6.7 | *Done, folder 1 (`packages/simulation/Records`; the paper and the chronicle are values, their screens are 6.8).* **Records I:** history with everybody's memories ([memories.md](memories.md)), report, the paper by stars, old papers, the year; **II:** goals, what goes to the Profile | after 6.6 | a paper of each star, a quiet week, a year's first week, somebody retired: alone, beside a raid, beside two MUST, beside a return, all of them in a year's first week; every kind of the 68 memories once, on both sides; the clearing out of who has no link left, once a year: its tests, and on the forty years old fort |
 | 6.8 | *In work, folder 1.* **Screens:** report, newspaper in all its forms, calendar, the page Memories (4166) | after 6.7 | beside their pictures |
-| 6.9 | **Screens:** Embassy, world map, Market, Contracts Office, side quests with NEW (4149); the envoys' greetings heard; `BuyMissing` (Trade's) put into the screens of step 3 that send it: Build, a building's page, End the week? | after 6.3 | the same |
+| 6.9 | *The Contracts Office and the side quests: folder 3, after 5.12.* **Screens:** Embassy, world map, Market, Contracts Office, side quests with NEW (4149); the envoys' greetings heard; `BuyMissing` (Trade's) put into the screens of step 3 that send it: Build, a building's page, End the week? | after 6.3 | the same |
 | 6.10 | **Screens:** Prestige menu, a new tier, the Prestige buildings | after 6.5 | the same |
 | 6.11 | **Screens:** the Mail Room, a merc retires or comes back in the paper, the epilogue's sheet, Retire on a unit's page, "They're back!"; the envelope, letter paper and stamp drawn on Codex first (4216) | after 6.8 | beside `mail-room-2-letters`, `paper-8`, `paper-9`, `epilogue-1`, `-2`; with 100 retired |
 | 6.12 | **Popups III:** a faction, a condition on a quest, an epithet | after 6.9 | as 3.20 |
@@ -187,8 +187,8 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 | 4373 | the building tree: a drawn banner in place of the pole | the picture from folder 4 |
 | 4376 | a switch says what it is when one hovers it; no padlock on a locked one | |
 | 4377 | the idle sign on a small card, where the workplace's is | |
-| 4378 | the tabs flat, as E-0675 mock/play/farm.html | built, comes with folder 1's push |
-| 4444 | "Stop at" only once Auto II is bought, beside "Always keep"; refused before (Work.md) | |
+| 4378 | the tabs flat, as E-0675 mock/play/farm.html | *Done* (2 January) |
+| 4444 | "Stop at" only once Auto II is bought, beside "Always keep"; refused before (Work.md) | *Done* (2 January) |
 | 4384, 4389 | an empty place has a picture by the Gate's tier, above and below | the pictures from folder 4 (`fort/rooms/site-t1..6[-below]`) |
 | 4385 | in Build a room held down is dragged, a double click opens the building (4441; in place of 4374) | |
 | 4441 | a room on the fort opens its building's page by a double click, in Build too; a single click opens nothing | |

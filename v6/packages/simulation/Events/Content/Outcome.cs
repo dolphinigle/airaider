@@ -73,10 +73,17 @@ public sealed record BringsFind(FindKind Kind) : Outcome
 {
     public Key<People>? People { get; init; }
     public Key<Faction>? From { get; init; }
+    public bool IsSomebody => Kind is FindKind.Recruit or FindKind.Captive;
+    /// <summary>The skill they surely have, with the event's stars, is one of these. None: any.</summary>
+    public Seq<Key<Skill>> OneOf { get; init; } = [];
 }
 
 /// <param name="Skill">None: it is thrown.</param>
-public sealed record BringsItem(Key<ItemKind> Kind, Key<Skill>? Skill = null) : Outcome;
+public sealed record BringsItem(Key<ItemKind> Kind, Key<Skill>? Skill = null) : Outcome
+{
+    /// <summary>None: the event's.</summary>
+    public Star? Star { get; init; }
+}
 
 public enum AnyFaction { Any, OfOurLand }
 

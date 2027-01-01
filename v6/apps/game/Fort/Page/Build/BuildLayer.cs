@@ -43,6 +43,11 @@ internal sealed partial class BuildLayer : Control
         Resized += Place;
     }
 
+    /// <summary>A building is told about at the right: the fort has to fit beside it, or the place for it may lie behind. It stays so until the layer closes, for the camera to be quiet.</summary>
+    public event Action? NeedsRoom;
+    /// <summary>So much it covers at the right.</summary>
+    public float CoversRight { get; private set; }
+
     /// <summary>The first room of a building stands, and was seen coming.</summary>
     public event Action<Key<BuildingKind>>? Built;
 
@@ -77,7 +82,7 @@ internal sealed partial class BuildLayer : Control
 
     public void End()
     {
-        Visible = false;
+        (Visible, CoversRight) = (false, 0);
         _coming.Clear();
         (_sign, _place, _lifted, _asksAgain) = (null, null, null, false);
     }
@@ -253,7 +258,15 @@ internal sealed partial class BuildLayer : Control
         else if (place is not null)
             _side = _asksAgain ? Again(Line.Of("fort-page/build/demolish-place"), place.Close!)
                 : new BuildQuestion(_kit, "buttons/build-here", Line.Of("fort-page/build/what-here"), Line.Of("fort-page/build/not-now"), Drop, place.Close is null ? null : AskAgain);
-        if (_side is not null) AddChild(_side);
+        if (_side is null) return;
+        AddChild(_side);
+        if (_side is not BuildPanel) return;
+        if (CoversRight == 0)
+        {
+            CoversRight = PanelWide + Edge;
+            NeedsRoom?.Invoke();
+        }
+        _stage.BringIntoView(Marks.Where(mark => mark.Kind == PlaceKind.Free).Select(mark => FortLayout.FrameOf(mark.Where)));
     }
 
     private BuildQuestion Again(Line asks, Command does) => new(_kit, asks, () => Ask(false), () => Do(does));

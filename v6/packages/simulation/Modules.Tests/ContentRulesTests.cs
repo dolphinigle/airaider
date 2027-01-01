@@ -145,8 +145,8 @@ public sealed partial class ContentRulesTests
     [InlineData("records/goals", "healing-wounds", "\"name\": \"heal-an-injury-in-the-infirmary\"", "\"name\": \"build-the-infirmary\"", "two of its steps have the same name.")]
     [InlineData("records/goals", "healing-wounds", "[{\"BuildingStands\": {\"building\": \"infirmary\"}}]", "[]", "build-the-infirmary would be done from the start")]
     [InlineData("records/goals", "healing-wounds", "\"leadsTo\": \"items\"", "\"leadsTo\": \"potions\"", "leads to potions, and there is no such page.")]
-    [InlineData("records/goals", "healing-wounds", "\"appears\": [{\"Told\": {\"fact\": \"Wounded\"}}], ", "", "it is hidden for good")]
-    [InlineData("records/goals", "healing-wounds", "\"after\": [\"introduction-to-fame\"]", "\"after\": [\"healing-wounds\"]", "it comes after itself.")]
+    [InlineData("records/goals", "healing-wounds", "\"appears\": [{\"Told\": {\"fact\": \"Wounded\"}}, {\"RungWasReached\": {\"rung\": \"step-15\"}}], ", "", "it is hidden for good")]
+    [InlineData("records/goals", "well-prepared", "\"after\": [\"the-first-quest\"]", "\"after\": [\"well-prepared\"]", "it comes after itself.")]
     [InlineData("records/goals", "higher-tiers", "crystal-candelabra", "pot-of-lavender", "healing-wounds wins the same.")]
     public void AMistakeIsFoundInItsRow(string file, string row, string right, string wrong, string says, string? saidIn = null)
     {

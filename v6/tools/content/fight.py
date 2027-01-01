@@ -54,13 +54,14 @@ def mods():
         'Ambush': {'Ambushes': {'speed': share(fight['ambushSpeed']), 'seconds': lengths['normal'], 'secondsWithBoss': lengths['boss']}},
         **{one: {'HitsMore': {'by': more(counter['touched']), 'with': damage(kind)}} for one, kind in WORDS['TOUCHED'].items()},
         **{one: {'TakesLess': {'by': less(counter['skin'])}} for one in WORDS['SKINNED']},
+        'Weakened': {'HitsMore': {'by': share(-.5)}},  # D-1103 point 4408: "a mod that reduce enemy damage by 50%"
         'Undying': {'RisesOnce': {'hp': share(items['elite']['Undying'][0])}}, 'Ironclad': {'TakesLess': {'by': less(items['elite']['Ironclad'][0])}},
         'Frenzied': {'ActsFaster': {'by': more(items['elite']['Frenzied'][0])}}, 'Herculean': {'HitsMore': {'by': more(items['elite']['Herculean'][0])}}}
-    groups = {'starred': ['Tough', 'Resistant', 'Strong', 'Fast', 'Poisonous'], 'counter': WORDS['BATTLE_MODS'], 'elite': list(items['elite'])}
+    groups = {'starred': ['Tough', 'Resistant', 'Strong', 'Fast', 'Poisonous'], 'counter': WORDS['BATTLE_MODS'], 'elite': list(items['elite']), 'easier': ['Weakened']}
     rows = [{'key': key(name), 'group': group, 'does': [does.pop(name)]} for group, names in groups.items() for name in names]
     if does:
         stop(f'no group has {list(does)}')
-    write_rows('fight/foe-mods.json', rows, expect=21)
+    write_rows('fight/foe-mods.json', rows, expect=22)
     write_words('fight/foe-mods.json', {key(name): {'name': name} for names in groups.values() for name in names})
 
 

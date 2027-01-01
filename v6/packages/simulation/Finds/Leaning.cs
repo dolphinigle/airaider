@@ -12,7 +12,7 @@ internal static class Leaning
         FindNumbers numbers = reading.The<FindNumbers>();
         List<Lean> leans = [.. wanted.Leans];
         if (wanted.Star >= numbers.PromisedFrom && !leans.OfType<SkillLean>().Any(lean => lean.Strength == numbers.Sure))
-            leans.Add(new SkillLean(numbers.Sure, dice.Pick([.. reading.Defs<Skill>().Where(skill => skill.LeastStar <= wanted.Star)]).Key, wanted.Star));
+            leans.Add(new SkillLean(numbers.Sure, dice.Pick([.. reading.Defs<Skill>().Where(skill => skill.LeastStar <= wanted.Star && (wanted.OneOf.Count == 0 || wanted.OneOf.Contains(skill.Key)))]).Key, wanted.Star));
         if (wanted.HasMoreLeans && wanted.Star >= numbers.PromisedFrom) DealMore(reading, dice, wanted.Star, leans);
         AskFor(reading, dice, wanted.Kind, from, leans);
         // As the card shows them: skills first, the most stars before the others.

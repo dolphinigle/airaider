@@ -28,6 +28,7 @@ internal static class ContentRules
         Story[] told = [.. row.Stories.Where(story => story.Off is null && !story.OnlyForAvatar)];
         if (told.Length == 0) yield return "no story of it may come.";
         foreach (string fault in row.Stories.SelectMany(OfStory)) yield return fault;
+        if (row.Stories.Any(story => story.Brings.Count > 0 && story.Brings.Count != row.Does.OfType<BringsFind>().Count(find => find.IsSomebody))) yield return "\"brings\" says man or woman for each who comes, or nothing.";
         if (row.Family is not null != row.Stories.All(story => story.Fits is not null)) yield return "a family's stories say whom they fit, and only they.";
         if (row.Family is not null) yield break;
         if (row.Cast.A is null)
@@ -78,6 +79,8 @@ internal static class ContentRules
         if (what is HealsSomebody && !row.When.OfType<SomebodyIsHurt>().Any()) yield return "it heals somebody: ask SomebodyIsHurt.";
         if (what is MovesFavour favour && favour.Of is null == favour.OrOf is null) yield return "favour is a faction's, or else that of any or of our land's.";
         if (what is BringsQuest quest && quest.Prize == Prize.Good != quest.Good is not null) yield return "a quest for a good says which.";
+        if (what is BringsFind find && find.OneOf.Any(skill => reading.Find(skill)?.LeastStar > row.Star)) yield return "nobody of its stars has one of these skills for sure.";
+        if (what is BringsItem { Star: { } star } item && reading.Find(item.Kind)?.Stars.Contains(star) == false) yield return $"{item.Kind} never has {star}.";
         if (what is TiesThem ties && !row.When.OfType<CouldBecomeTied>().Any(asked => asked.As == ties.As)) yield return "two become so only when they are halfway there: ask CouldBecomeTied.";
         if (what is LaysOnQuests lays && reading.Find(lays.What) is { } condition && (condition.On switch
         {

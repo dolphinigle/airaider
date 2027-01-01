@@ -69,12 +69,13 @@ def family(row):
 def event(row, weight):
     brought = BROUGHT.get(row['row'], set()) | (ENVOYS_BRING if any(word['t'] == 'envoy' for word in row.get('when') or []) else set())
     does = [word for word in row['does'] if word['t'] not in brought]
-    made = {'key': row['id'], 'comes': row['slot'], 'star': star(row['star']), 'side': row.get('side')}
+    made = {'key': row['id'], 'comes': row['slot'], 'star': int(row['star']), 'side': row.get('side')}
     if row['row'] in NAMES['family']:
         made['family'], stories = family(row)
         return {**made, 'stories': stories}
     after, when, cast = of.asked_of(row)
-    made_does = [of.outcome(word, row) for word in does]
+    sure = row.get('sure') or [None] * len(does)
+    made_does = [of.outcome(word, row, skill_of) for word, skill_of in zip(does, sure, strict=True)]
     if row['row'] == 'The raid hit us':
         made_does = [{'RaidersTake': {'good': fields['good']}} if name == 'MovesGood' else {name: fields} for one in made_does for name, fields in one.items()]
     when += [asked for asked in of.asked_besides(when, made_does) if asked not in when]

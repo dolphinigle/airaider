@@ -11,10 +11,10 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 - **A tutorial first, achievements second; never tedious** (3013). Every step teaches something needed to play. No counting chores, no repeating.
 - **No step forces a way to play** (3013): "any Prestige building", never which. A building is named only when no other does the job.
 - **No step is done by itself** (3026), like serving a need. **No step needs a building or an upgrade that no step told the player to get** (3044, 3051); `needs.py` checks it.
-- **Unlocked is not appearing** (3017). Unlocked: it stands in the menu. Each family has its moment (3007); inside a family a path is unlocked when the one before it is done. Appears: the game opens the card by itself, once, unless the path is completed.
-- **"The first quest" is active when a game starts; up to five goals are active** at the top right with their steps (3014). A card that appears becomes active if there is room; the player can put any goal there or take it away. One card a week at most.
+- **Unlocked is not appearing** (3017). Unlocked: it stands in the menu. A path is unlocked once its building can be built (`OPENS`, by Prestige) and the path before it is done (4435). Appears: the game opens the card by itself, once, unless the path is completed.
+- **"The first quest" is active when a game starts; up to five goals are active** at the top right with their steps (3014). A card that appears becomes active if there is room; the player can put any goal there or take it away. **A card comes at its moment** (4435, 4437); where two are due at the same moment, the second comes the next week.
 - **Every step counts at any time, also before its path opens, and stays done in every later company** (2987). The deeds are tallied from week 1 and kept outside the saves.
-- **Every path pays the same** (2998): 3 points for making your own character, once. A company starts with 40, so any 20 paths reach the target of 100, and all 56 reach 208.
+- **Every path pays the same** (2998): 3 points for making your own character, once. A company starts with 40, so any 20 paths reach the target of 100, and all 61 reach 223.
 - **Hard** is only a mark. Some paths are done in any order, others in the order written (3001).
 - **The paths never lock the game:** everything can be built and done without them.
 - **A menu of its own, "Goals"** (3077): the open goals as cards, scrolling, and the player's list of up to five at the side; a finished goal is gone from it (3074).
@@ -28,14 +28,20 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 
 **The first quest**: open from the start; in order. Appears: when the game starts.
 "The big weekly adventure."
+1. Build the Map Room
 1. Pick a quest on the quest board
 1. Choose a squad for the quest
 1. End the week to send the squad
 1. Win a quest
 
-**Well prepared**: after The first quest; any order. Appears: the first time a quest asks for a skill.
+**A real fighter**: after Introduction to Production; any order. Appears: when “Introduction to Production” is done.
+- Bring a merc with a combat skill on a quest. *Anyone can fight, but without Melee, Ranged, Magic or Spirit they deal a third less damage.*
+
+**Well prepared**: after The first quest; any order.
 - Pass a skill check on a quest
 - Hit an enemy with its weak element. *The quest’s card shows it.*
+
+**Battle items**: from 51 Prestige; any order. Appears: when you reach 51 Prestige.
 - Build the Supply Room
 - Unlock a battle item in the Supply Room
 - Win a quest with a battle item
@@ -46,7 +52,7 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 1. Beat the boss of a Medium quest
 1. Buy the Scout Reports in the Map Room
 
-**Hard quests**: after Three together and Higher tiers; in order.
+**Hard quests**: after Three together and Higher tiers and Battle items; in order.
 "Hard quests pay even better, but require specific battle items."
 1. Buy the Danger Map in the Map Room
 1. Buy Bombs, Scrolls, Coatings or Blessings in the Supply Room
@@ -59,7 +65,7 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 1. Win a Nightmare quest
 1. Win a Nightmare quest with nobody injured
 
-**Healing wounds**: unlocked the first time somebody comes home hurt; any order. Appears: the first time somebody comes home hurt.
+**Healing wounds**: unlocked the first time somebody is hurt once the Morale buildings are open; any order. Appears: the first time somebody is hurt once the Morale buildings are open.
 "Injured units have decreased attributes."
 - Build the Infirmary. *Build the Mess Hall, Taproom and Wash House first.*
 - Heal an injury in the Infirmary
@@ -77,9 +83,9 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 
 ## Side quests
 
-*Requests from clients, filled from home while the squad is away. They are how the goods you make become gold.* **Unlocked:** when “The first quest” is done.
+*Requests from clients, filled from home while the squad is away. They are how the goods you make become gold.* **Unlocked:** when you reach 102 Prestige.
 
-**The first contract**: after The first quest; in order.
+**The first contract**: from 102 Prestige; in order. Appears: when you reach 102 Prestige.
 "Clients pay gold for goods or merc services."
 1. Build the Contracts Office
 1. Complete a contract for a client
@@ -97,15 +103,15 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 
 ## Prestige
 
-*How famous your company is. You need it for upgrades. As it grows it brings prizes, room for more people, and harder quests with better rewards.* **Unlocked:** from the start.
+*How famous your company is. You need it for upgrades. As it grows it brings prizes, room for more people, and harder quests with better rewards.* **Unlocked:** when “The first recruit” is done.
 
-**Introduction to Fame**: open from the start; in order. Appears: when the first week is over.
+**Introduction to Fame**: after The first recruit; in order. Appears: when “The first recruit” is done.
 "Prestige is used on upgrades, and makes quests harder and more rewarding."
 1. Build any Prestige building. *Build the Reading Room, Garden, Exhibit Room or another.*
 1. Assign a worker to a Prestige building
-1. Raise your Prestige to “Obscure”
 
 **More Prestige**: after Introduction to Fame; any order. Appears: the first time you lack the Prestige for an upgrade.
+- Raise your Prestige to “Obscure”
 - Build a second Prestige building
 - Raise the special bonus of a Prestige building to +5%. *Its page shows what makes it grow.*
 - Raise the Gate to tier II
@@ -126,16 +132,20 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 
 ## Production
 
-*Your buildings make goods from other goods. You need them for meals, upgrades, quests and clients.* **Unlocked:** when “The first quest” is done.
+*Your buildings make goods from other goods. You need them for meals, upgrades, quests and clients.* **Unlocked:** when “Introduction to Fame” is done.
 
-**Introduction to Production**: after The first quest; any order.
+**Introduction to Production**: after Introduction to Fame; in order. Appears: when “Introduction to Fame” is done.
 "Each tile makes one good. With too few tiles, work is lost."
-- Swap a production tile with another
-- Buy more tiles for a building
+1. Build the Work Yard
+1. Swap a production tile with another
+1. Buy more tiles for a building
+
+**More production**: from 22 Prestige, after Introduction to Production; any order. Appears: when you reach 22 Prestige.
+"Workshops turn goods into better ones."
 - Build another production building
 - Make a good out of another good
 
-**Better goods**: after Introduction to Production and The first upgrades; in order.
+**Better goods**: after More production and The first upgrades; in order.
 "Goods of higher tiers need workers with a higher skill level."
 1. Make a good of tier II
 1. Make a good of tier III
@@ -143,9 +153,9 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 
 ## Buildings
 
-*How to build, and what upgrades and higher tiers give you.* **Unlocked:** when “Introduction to Fame” is done.
+*How to build, and what upgrades and higher tiers give you.* **Unlocked:** when you reach 15 Prestige.
 
-**Introduction to Building**: after Introduction to Fame; in order.
+**Introduction to Building**: from 15 Prestige; in order. Appears: when you reach 15 Prestige.
 "You can dig below the fort or build on top of it."
 1. Open a new building spot in the fort
 1. Build something in a new spot
@@ -183,9 +193,9 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 
 ## Morale
 
-*Morale decides how far your people can level up. It comes from their needs: the better you serve them, the higher it gets.* **Unlocked:** when “Introduction to Fame” is done.
+*Morale decides how far your people can level up. It comes from their needs: the better you serve them, the higher it gets.* **Unlocked:** when “Introduction to Building” is done.
 
-**Introduction to Morale**: after Introduction to Fame; any order. Appears: the first time somebody could level up but lacks Morale.
+**Introduction to Morale**: after Introduction to Building; any order. Appears: when “Introduction to Building” is done.
 "Morale is needed to level up. Serving needs increases it. People who go three weeks without food or drink leave."
 - Serve any need of your mercs. *Build the Mess Hall, Taproom or Wash House.*
 - Serve three needs of your mercs
@@ -210,45 +220,51 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 
 ## Manpower
 
-*Manpower is how many of your people can work at once. A merc takes one, a thrall half.* **Unlocked:** when your first recruit comes.
+*Manpower is how many of your people can work at once. A merc takes one, a thrall half.* **Unlocked:** when you reach 10 Prestige.
 
-**The first recruit**: after Introduction to Fame; any order. Appears: when your first recruit comes.
-"Recruits need a bed and a weekly wage. Manpower is how many units can work at once."
-- Take a recruit into your company
+**The first recruit**: from 10 Prestige; in order. Appears: when your first recruits come.
+"Recruits you win wait in Fortune until you open them. Each needs a bed and a weekly wage."
+1. Reveal a recruit in Fortune
+1. Take a recruit into your company
+
+**More recruits**: from 22 Prestige, after The first recruit; any order. Appears: when you reach 22 Prestige.
+"Manpower is how many units can work at once."
 - Build the Hostel
 - Build another Dormitory
 - Grow your company to 6 manpower
 
-**Looking for a skill**: after The first recruit; any order. Appears: the first time nobody has the skill for a job.
+**Looking for a skill**: after More recruits; any order. Appears: the first time nobody has the skill for a job.
 "Find a recruit with the skill you need."
 - Assign a recruiter to the Hostel
 - Ask for a skill on the Mercs Wanted Sign
+
+**Learning a skill**: from 77 Prestige; any order. Appears: when you reach 77 Prestige.
 - Build the Training Hall
 - Teach somebody in the Training Hall. *New recruits start at level 1. Use the Training Hall to quickly bring them up to speed.*
 
-**A bigger company** (hard): after The first recruit; in order.
+**A bigger company** (hard): after More recruits; in order.
 "Higher Prestige automatically increases your maximum manpower."
 1. Grow your company to 10 manpower
 1. Grow your company to 20 manpower
 1. Grow your company to 30 manpower
 1. Grow your company to 40 manpower
 
-**The first vacation**: unlocked when 6 of your manpower is first in use; in order. Appears: when 6 of your manpower is first in use.
+**The first vacation**: from 143 Prestige; in order. Appears: when you reach 143 Prestige.
 "Mercs without a job still use goods. On vacation they use almost none, but can’t level up."
 1. Build the Holiday Room. *Build the Hostel first.*
 1. Have a merc on vacation for a week
 
-**Old friends**: unlocked when 6 of your manpower is first in use; in order. Appears: when 6 of your manpower is first in use.
-"A merc who retires leaves the fort, but stays in touch. You can rehire them later."
+**Old friends**: from 143 Prestige; in order. Appears: when you reach 143 Prestige.
+"When you run out of manpower, you can retire a merc instead of dismissing them. A merc who retires leaves the fort, but stays in touch. You can rehire them later."
 1. Build the Mail Room. *Build the Hostel first.*
-1. Retire a merc. *Only mercs can retire, after 16 weeks as a merc.*
+1. Retire a merc. *Only mercs who have been with you for 16 weeks can retire.*
 1. Rehire a retired merc
 
 ## Gold and the Market
 
-*Gold pays wages, buildings and upgrades. The Market sells what you lack.* **Unlocked:** when “The first quest” is done.
+*Gold pays wages, buildings and upgrades. The Market sells what you lack.* **Unlocked:** when you reach 25 Prestige.
 
-**The Market**: after The first quest; any order. Appears: the first time you lack a good.
+**The Market**: from 25 Prestige; any order. Appears: when you reach 25 Prestige.
 "The Market sells goods you lack, as long as you have produced them once."
 - Build the Market
 - Buy a good at the Market
@@ -256,12 +272,11 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 
 ## Fortune
 
-*What you win comes covered. It waits on Fortune until you open it.* **Unlocked:** when you win your first covered prize.
+*What you win comes covered. It waits on Fortune until you open it.* **Unlocked:** when “The first recruit” is done.
 
-**Introduction to Fortune**: after Introduction to Fame; any order. Appears: when you win your first covered prize.
-"Chests, recruits and relics you win wait in Fortune until you open them."
+**Introduction to Fortune**: after The first recruit; any order. Appears: when you win your first chest or relic.
+"Chests and relics you win wait in Fortune, like recruits."
 - Open a treasure chest in Fortune
-- Reveal a recruit in Fortune
 - Reveal a relic in Fortune
 
 **Five stars** (hard): after Introduction to Fortune; any order.
@@ -271,17 +286,17 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 
 ## Relics
 
-*A relic makes the one who holds it stronger. Everybody can hold one.* **Unlocked:** when you get your first relic.
+*A relic makes the one who holds it stronger. Everybody can hold one.* **Unlocked:** when you reach 34 Prestige.
 
-**The first relic**: after Introduction to Fame; in order. Appears: when you get your first relic.
+**The first relic**: from 34 Prestige; in order. Appears: when you reach 34 Prestige.
 "Relics make their holder stronger. Every unit can hold one."
 1. Build the Relic Room
 1. Give a relic to a merc or thrall
 
-**Better relics**: after The first relic; any order. Appears: when you get your first orb.
+**Better relics**: after The first relic and The first items; any order. Appears: when you get your first orb.
 - Use a reroll orb on a relic. *It changes all bonuses of the relic.*
 - Use an exalt orb on a relic. *It adds one more bonus to the relic.*
-- Build the Warehouse and raise it to tier II
+- Raise the Warehouse to tier II
 - Buy the Relic Combining Bench in the Warehouse
 - Combine two relics into one
 
@@ -292,24 +307,23 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 
 ## Items
 
-*An item is used up on somebody: it heals a wound, teaches a skill, or adds a star.* **Unlocked:** when you get your first item.
+*An item is used up on somebody: it heals a wound, teaches a skill, or adds a star.* **Unlocked:** when you reach 28 Prestige.
 
-**The first items**: after Introduction to Fame; any order. Appears: when you get your first item.
+**The first items**: from 28 Prestige; any order. Appears: when you reach 28 Prestige.
 "Items have variable effects. Use them from the Items menu."
-- Build the Relic Room
 - Build the Warehouse
 - Use an item on somebody
 
 ## Captives
 
-*People caught on quests. Train them and sell them, make them thralls, or win them over as mercs.* **Unlocked:** when you become “Noticed”.
+*People caught on quests. Train them and sell them, make them thralls, or win them over as mercs.* **Unlocked:** when you reach 77 Prestige.
 
-**The first captive**: after Introduction to Fame; in order.
+**The first captive**: from 77 Prestige; in order. Appears: when you reach 77 Prestige.
 "Captives are your prisoners. Each needs a pen."
 1. Build the Prison
 1. Put a captive in the Prison
 
-**Changing sides**: after The first captive; in order. Appears: when you take in your first captive.
+**Changing sides**: after The first captive; in order. Appears: when a captive has been with you for a week.
 "A captive can leave the cell and join your company as a merc. It takes one week."
 1. Build the Training Hall
 1. Assign a merc to convert a captive to a merc. *Choose a trainer with Leadership in the Training Hall.*
@@ -328,7 +342,7 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 1. Train a captive in the Obedience Classroom
 1. Sell a trained captive
 
-**A captive request**: after The captive trade; in order.
+**A captive request**: after The captive trade and The first contract; in order.
 "Some clients want a captive with a certain skill, and pay more."
 1. Build the Contracts Office
 1. Buy the Captive Buyers’ Board in the Contracts Office
@@ -379,9 +393,9 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 
 ## Factions
 
-*Nine factions live around you. The more one of them likes you, the more they give: quests, gifts, and people of their own.* **Unlocked:** when “The Market” is done.
+*Nine factions live around you. The more one of them likes you, the more they give: quests, gifts, and people of their own.* **Unlocked:** when you reach 102 Prestige.
 
-**The first gift**: after The Market; in order.
+**The first gift**: from 102 Prestige; in order. Appears: when you reach 102 Prestige.
 "The Envoy’s Office increases a faction’s favor. Favor naturally falls over time: the higher it is, the faster it falls."
 1. Build the Envoy’s Office
 1. Assign an envoy to the Envoy’s Office

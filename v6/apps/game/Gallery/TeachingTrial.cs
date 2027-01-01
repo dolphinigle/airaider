@@ -19,32 +19,30 @@ internal static class TeachingTrial
     public static void Open(KitTools kit, OpenThings open, string view)
     {
         string[] parts = view.Split(':');
-        (Rules rules, Reading game) = SomeCompany.ToPlay(parts.ElementAtOrDefault(2) ?? "full");
-        kit.Book.Game = game;
-        TeachingPage? page = null;
-        page = new(kit, new(() => game, Does, (_, _, _) => { }, _ => { }, _ => { }), TeachingPage.AtFirst, _ => { }, asked: null, _ => { }, () => { });
+        PlayedCompany company = new(kit, parts.ElementAtOrDefault(2) ?? "full");
+        TeachingPage page = new(kit, company.Playing, TeachingPage.AtFirst, _ => { }, asked: null, _ => { }, () => { });
         LessonAsked? asked = Prepare(parts.ElementAtOrDefault(1) ?? "");
         page.SetAnchorsPreset(Godot.Control.LayoutPreset.FullRect);
         open.Open(page, Layer.Page);
-        Show();
+        company.Shows(page);
         if (asked is not null) page.Ask(asked);
 
         LessonAsked? Prepare(string how)
         {
-            Seq<Id<Unit>> captives = game.NewestCaptives();
+            Seq<Id<Unit>> captives = company.Game.NewestCaptives();
             switch (how)
             {
                 case "running":
                     return Begin(1) is [var first, ..] ? new(first, null) : null;
                 case "taken":
                     Begin(int.MaxValue);
-                    return Best(game, Units.Standing.Merc) is { } next ? new(next, null) : null;
+                    return Best(company.Game, Units.Standing.Merc) is { } next ? new(next, null) : null;
                 case "captive":
                     return new(captives[0], new LessonWish.Become(Units.Standing.Merc));
                 case "thrall":
                     return new(captives[0], new LessonWish.Become(Units.Standing.Thrall));
                 case "instead":
-                    if (game.LessonCard(new(captives[0], new LessonWish.Become(Units.Standing.Merc))).Start is { } convert) Does(convert);
+                    if (company.Game.LessonCard(new(captives[0], new LessonWish.Become(Units.Standing.Merc))).Start is { } convert) company.Does(convert);
                     return new(captives[1], new LessonWish.Become(Units.Standing.Merc));
                 default:
                     return null;
@@ -54,20 +52,9 @@ internal static class TeachingTrial
         List<Id<Unit>> Begin(int most)
         {
             List<Id<Unit>> begun = [];
-            foreach (Command start in Lessons(() => game).TakeWhile(_ => begun.Count < most)) if (Does(start)) begun.Add(((Teach)start).Pupil);
+            foreach (Command start in Lessons(() => company.Game).TakeWhile(_ => begun.Count < most)) if (company.Does(start)) begun.Add(((Teach)start).Pupil);
             return begun;
         }
-
-        bool Does(Command command)
-        {
-            Result done = rules.Apply(game, command);
-            if (done.Refused is not null) return false;
-            kit.Book.Game = game = rules.Read(done.State);
-            if (page!.IsInsideTree()) Show();
-            return true;
-        }
-
-        void Show() => page.Show(game.FortPageView(coming: null), coming: null);
     }
 
     /// <summary>The best lesson of one after another, as long as there is a free place for it. Each is to be begun before the next is asked for.</summary>

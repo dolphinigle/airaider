@@ -31,9 +31,11 @@ public sealed partial class SpeechBubble : Control
     private readonly StyleBoxFlat _paper;
     private float _mouth;
 
-    public SpeechBubble(string says, BubbleSize size = BubbleSize.Small)
+    /// <param name="widest">How wide its words may be. None: as its size says.</param>
+    public SpeechBubble(string says, BubbleSize size = BubbleSize.Small, float? widest = null)
     {
-        (_says, _looks, MouseFilter) = (says, size == BubbleSize.Large ? Large : Small, MouseFilterEnum.Ignore);
+        Looks looks = size == BubbleSize.Large ? Large : Small;
+        (_says, _looks, MouseFilter) = (says, looks with { Widest = widest ?? looks.Widest }, MouseFilterEnum.Ignore);
         float natural = Words.WidthOf(says, _looks.Letters, Weight.Bold), wide = Math.Min(natural, _looks.Widest);
         _words = new(says, _looks.Letters, Weight.Bold) { Wraps = natural > _looks.Widest, Align = HorizontalAlignment.Center, Position = _looks.Edge, CustomMinimumSize = new(wide, 0), Size = new(wide, 0) };
         AddChild(_words);
