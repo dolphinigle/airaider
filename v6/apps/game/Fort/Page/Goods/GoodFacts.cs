@@ -96,24 +96,27 @@ internal sealed partial class GoodFacts : Control
     {
         HeadOf(Line.Of("fort-page/goods/what-it-does"), UsesFrom, wide);
         float column = (wide - Between) / 2;
-        List<(Control Part, float High, bool IsHead)> all = [];
+        // How high each is, is known before it is made: so the popup has its size at once, and they come one after the other.
+        List<(Func<Control> Make, float High, bool IsHead)> all = [];
         foreach (IGrouping<int, UseView> kind in view.Uses.GroupBy(use => use.Kind switch { UseKind.Morale or UseKind.Terror => 0, UseKind.Toggle => 1, UseKind.Quest => 2, _ => 3 }).OrderBy(kind => kind.Key))
         {
-            all.Add((Small(kind.Key switch { 0 => Line.Of("fort-page/goods/needs"), 1 => Line.Of("fort-page/goods/toggles"), 2 => Line.Of("fort-page/goods/taken-along"), _ => Line.Of("fort-page/goods/made-into") }), KindHigh, true));
-            if (kind.Key < 3) all.AddRange(kind.Select(use => ((Control)new UseRow(_kit, use, new(column, UseHigh - Gap)), UseHigh, false)));
-            else all.AddRange(kind.Chunk(TilesInARow).Select(row => (Row(row), Tile.Y + Gap, false)));
+            Line name = kind.Key switch { 0 => Line.Of("fort-page/goods/needs"), 1 => Line.Of("fort-page/goods/toggles"), 2 => Line.Of("fort-page/goods/taken-along"), _ => Line.Of("fort-page/goods/made-into") };
+            all.Add((() => Small(name), KindHigh, true));
+            if (kind.Key < 3) all.AddRange(kind.Select(use => ((Func<Control>)(() => new UseRow(_kit, use, new(column, UseHigh - Gap))), UseHigh, false)));
+            else all.AddRange(kind.Chunk(TilesInARow).Select(row => ((Func<Control>)(() => Row(row)), Tile.Y + Gap, false)));
         }
         if (view.BuildsTiers.Count > 0)
         {
-            all.Add((Small(Line.Of("fort-page/goods/building")), KindHigh, true));
-            all.Add((new BuildsRow(_kit, view.BuildsTiers, new(column, UseHigh - Gap)), UseHigh, false));
+            all.Add((() => Small(Line.Of("fort-page/goods/building")), KindHigh, true));
+            all.Add((() => new BuildsRow(_kit, view.BuildsTiers, new(column, UseHigh - Gap)), UseHigh, false));
         }
         float high = Lowest(all);
         (float x, float y) = (UsesFrom, Head);
-        foreach ((int at, (Control part, float tall, bool isHead)) in all.Index())
+        foreach ((int at, (Func<Control> make, float tall, bool isHead)) in all.Index())
         {
             if (x == UsesFrom && y > Head && y + tall + (isHead && at + 1 < all.Count ? all[at + 1].High : 0) > Head + high) (x, y) = (UsesFrom + column + Between, Head);
-            Put(part, new(x, y, column, tall));
+            Rect2 where = new(x, y, column, tall);
+            _kit.Turns.Take(this, () => Put(make(), where));
             y += tall;
         }
         return Head + high;
@@ -128,7 +131,7 @@ internal sealed partial class GoodFacts : Control
     }
 
     /// <summary>The least height at which the second column is no longer than the first. A heading never stands alone at the end.</summary>
-    private static float Lowest(List<(Control Part, float High, bool IsHead)> all)
+    private static float Lowest(List<(Func<Control> Make, float High, bool IsHead)> all)
     {
         float whole = all.Sum(one => one.High), first = 0, best = whole;
         for (int at = 0; at < all.Count; at++)
