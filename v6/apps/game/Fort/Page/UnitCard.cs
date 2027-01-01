@@ -27,7 +27,7 @@ internal sealed partial class UnitCard : Pressable
         if (card.Place is { } works) Put(new Icon(kit, Signs.Of(works), null), new(Portrait.End - new Vector2(37, 36), new(38, 38)));
         if (SignOf(card) is { } sign) Put(new Icon(kit, Signs.Is + sign, null), new(74, 2, 32, 32));
         Put(new Words(card.Name, TextSize.Small, Weight.Heavy) { Align = HorizontalAlignment.Center, GivesWay = true }, new(7, 94, 94, 24));
-        Put(new Icon(kit, Choices.SignOf(sort), null), new(27, 114, 24, 24));
+        Put(new Icon(kit, sort.Kind == SortKind.Spirits && card.Standing == Units.Standing.Thrall ? Signs.Numbers + "terror" : Choices.SignOf(sort), null), new(27, 114, 24, 24));
         Put(new Words(card.Lacks(sort) ? "-" : Numbers.Rounded(NumberFor(card, sort)), TextSize.Small, Weight.Heavy), new(56, 113, 40, 24));
         AddChild(new LevelDisc(card.Level) { UseParentMaterial = card.IsHurt });
     }

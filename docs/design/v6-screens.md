@@ -154,6 +154,7 @@ Every row of Views has its entry here, but "A unit's card", which is a piece of 
 - **Reads:** stock, weeks left, this week as a sum (made where +, used where −), the Market's price; every use by kind, also locked ones with their tier; the chain with what is missing.
 - **Sends:** nothing: it only informs (3658).
 - **Full:** the longest chain, and the goods with most uses in two columns.
+- **As built** (`Fort/Page/Goods`: `GoodPopup`, `GoodFacts`, `ChainPlan`; `Views/Goods`; the one popup is `Kit/Layers/ThingPopup`). *Claude's:* the lines of the week are the book's own (`Stock`), so they always add up; a dotted line of the chain isn't used now; of the ways to make a good the chain shows the painted one.
 
 **Every other popup** · step 3 the people's and the fort's, 5 fighting, 6 the world · `popup-guide/01-brave` to `popup-guide/07-zombies` · [popups.md](popups.md) *(accepted, 4124 to 4140)*
 - **One component,** the good's popup; a kind of thing gives it a view of: picture, name, kind, flavor line, cards of icon, name and number, who has it, one button or none. **A person's and an enemy's are the unit page itself** at 94% of the screen.
@@ -217,9 +218,11 @@ Every row of Views has its entry here, but "A unit's card", which is a piece of 
 
 **Full goods list** · step 3 · `screens/fort-2-goods-expanded` · [The fort screen](concept-art.md#the-fort-screen-6)
 - **Reads:** every good by its building: stock, change, weeks left, out, locked. **Sends:** nothing. **Full:** all 121 at once.
+- **As built,** *Claude's:* "Open all" on the goods bar is this list (points 3711, 3809 came later); there is no second one.
 
 **Goods page** · step 3 · `screens/goods-1-by-workplace`, `screens/goods-2-sort`, `screens/goods-3-out-or-short`, `screens/goods-4-some-closed` · [The Goods page](concept-art.md#the-goods-page-notes-for-the-v6-implementor)
 - **Reads:** the same `GoodCard`s, with tier, trend and what each is used for. **Sends:** nothing. **Moves:** cards grow and regroup. **Full:** all 121 without scrolling; the cards take the largest size that fits.
+- **As built** (`GoodsPage`, `GoodsChoice`, `GoodsFit`): it opens from the left menu, and any good on it, on the goods bar, among a building's materials and on the Warehouse's sheet opens its popup.
 
 **Data view** · step 3; Prestige with its module in 6 · `screens/fort-5-data-view` · [The fort screen](concept-art.md#the-fort-screen-6)
 - **Reads:** for the chosen subject one colour and one number a room. **Sends:** nothing.
@@ -288,6 +291,8 @@ Every row of Views has its entry here, but "A unit's card", which is a piece of 
 | **Mail Room** | 6 | below, "The Mail Room" | | |
 | **Contracts Office** | 6 | none: section 6 | work's gold, requests standing, who is lent | opens quest board |
 | **Reliquary** | 3 | none: section 6 | what all relics gain; who wears one | toggles; opens Relics |
+
+**As built, the other sheets of step 3** (`NeedSheet`, `BedsSheet`, `StoresSheet`, `ReliquarySheet`; `Views/NeedPage`, `Stores`). *Claude's:* a plate's switch undoes whatever made it off, the good's toggle or "Nobody"; pressed, the plate opens who gets it over the sheet; own comforts are a plate a tier; who has no bed stands first with red dashes; the rooms have no pictures yet (after Early Access, 3937), so a bed is a person's card; a patient's card shows the fee of the wound that heals this week, and its name under the pointer; the bench says what may come of its two relics.
 
 **As built, Tiles:** painted by pressing or drawing over them, a press without a good in hand takes up the tile's; *Claude's:* a tile that can be bought stands last, with pale ones for what the workers could fill more; a good's limits take the materials' place while it is in hand.
 

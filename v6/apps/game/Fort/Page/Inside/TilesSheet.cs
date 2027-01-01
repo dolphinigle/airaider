@@ -4,21 +4,10 @@ using Misfits.Game.Fort.Page.Held;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Pieces;
 using Misfits.Game.People;
+using Misfits.Stock;
 using Misfits.Views;
 
 namespace Misfits.Game.Fort.Page.Inside;
-
-/// <summary>A part of a building's sheet: it gets the whole page again after every command.</summary>
-internal abstract partial class InsideSheet : Control
-{
-    /// <summary>Lays it anew for another size, or for what has changed.</summary>
-    public abstract void Show(InsideView view);
-
-    /// <returns>Whether Escape had something to put back.</returns>
-    public virtual bool StepBack() => false;
-
-    protected static void Lie(Control part, Rect2 where) => (part.Position, part.Size) = (where.Position, where.Size);
-}
 
 /// <summary>The sheet of a building that makes goods: how its work comes together, its toggles, the tiles, its goods as brushes, and what they are made of.</summary>
 internal sealed partial class TilesSheet : InsideSheet
@@ -26,6 +15,7 @@ internal sealed partial class TilesSheet : InsideSheet
     private const int UsesInARow = 8, FewUses = 6, MostLarge = 12;
     private readonly KitTools _kit;
     private readonly Action<Command> _does;
+    private readonly Action<Key<Good>> _opens;
     private readonly TileGrid _grid;
     private readonly RoundButton _clear;
     private readonly List<BrushRow> _brushes = [];
@@ -38,7 +28,7 @@ internal sealed partial class TilesSheet : InsideSheet
 
     public TilesSheet(KitTools kit, Playing playing)
     {
-        (_kit, _does, MouseFilter) = (kit, does => playing.Does(does), MouseFilterEnum.Ignore);
+        (_kit, _does, _opens, MouseFilter) = (kit, does => playing.Does(does), playing.ShowsGood, MouseFilterEnum.Ignore);
         _grid = new(kit, _does, Take);
         _clear = new(kit, "buttons/clear-a-tile", Line.Of("fort-page/inside/clear"), 50, () => Clear(!_grid.Clears));
         foreach (Control part in new Control[] { _sum, _toggles, _grid, _foot, _clear }) AddChild(part);
@@ -158,18 +148,18 @@ internal sealed partial class TilesSheet : InsideSheet
         float wide = Size.X / inARow, high = tiles.Uses.Count <= inARow ? 54 : 44;
         foreach ((int at, GoodView good) in tiles.Uses.Index())
         {
-            UseCell cell = new(_kit, good, isSmall: tiles.Uses.Count > MostLarge);
+            UseCell cell = new(_kit, good, tiles.Uses.Count > MostLarge, () => _opens(good.Good));
             _foot.AddChild(cell);
             Lie(cell, new(at % inARow * wide, 8 + at / inARow * (high + 2), wide, high));
         }
     }
 
     /// <summary>Something the building's goods are made of: what there is, and how it changes.</summary>
-    private sealed partial class UseCell : Control
+    private sealed partial class UseCell : Pressable
     {
-        public UseCell(KitTools kit, GoodView good, bool isSmall)
+        public UseCell(KitTools kit, GoodView good, bool isSmall, Action opens) : base(kit, opens)
         {
-            MouseFilter = MouseFilterEnum.Pass;
+            Tip = GoodsRow.TipOf(good);
             bool isOut = good.Stock <= Amount.Zero;
             Icon icon = new(kit, "goods/" + good.Good, null) { CustomMinimumSize = Vector2.Zero };
             Words stock = new(Numbers.Rounded(good.Stock), isSmall ? TextSize.Small : TextSize.Plain, Weight.Heavy) { Ink = isOut ? Colours.Bad : Colours.Ink, GivesWay = true };
@@ -182,9 +172,12 @@ internal sealed partial class TilesSheet : InsideSheet
                 Lie(stock, new(side + 3, 0, Size.X - side - 5, Size.Y * .55f));
                 Lie(change, new(side + 3, Size.Y * .5f, Size.X - side - 5, Size.Y * .5f));
             };
-            MouseEntered += () => kit.Tips.Show(kit, GoodsRow.TipOf(good), this);
-            MouseExited += () => kit.Tips.Hide(this);
-            TreeExiting += () => kit.Tips.Hide(this);
+        }
+
+        public override void _Draw()
+        {
+            if (State is PressState.Under or PressState.Pressed) DrawRect(new(Vector2.Zero, Size), Colours.PickedCard);
+            DrawFocus(new(Vector2.Zero, Size));
         }
     }
 }

@@ -63,7 +63,7 @@ public sealed partial class FortPage : Screen<FortPageView>
         _build.Built += building => Built?.Invoke(building, PictureOf(_playing!.Game()!, building));
         _bar = new(kit, goes);
         _menu = new(kit, to => { if (to == Goes.Build) Switch(to); else goes(to); });
-        _goods = new(kit, _ => goes(Goes.Goods));
+        _goods = new(kit, good => _playing?.ShowsGood(good));
         _tray = new(kit, _ => goes(Goes.People));
         _endWeek = new(kit, Line.Of("fort-page/end-week"), () => goes(Goes.EndWeek), BoardWide);
         _allJobs = new(kit, Line.Of("fort-page/jobs/all"), () => goes(Goes.Jobs), size: ButtonSize.Small, icon: "menus-and-layers/jobs") { Visible = false };

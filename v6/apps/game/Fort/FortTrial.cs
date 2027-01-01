@@ -4,15 +4,18 @@ using Misfits.Fort;
 using Misfits.Game.Fort.Page;
 using Misfits.Game.Fort.Page.AllJobs;
 using Misfits.Game.Fort.Page.Build;
+using Misfits.Game.Fort.Page.Goods;
 using Misfits.Game.Fort.Page.Inside;
 using Misfits.Game.Gallery;
 using Misfits.Game.Kit;
+using Misfits.Game.Kit.Layers;
 using Misfits.Units;
 using Misfits.Views;
+using Misfits.Week;
 
 namespace Misfits.Game.Fort;
 
-/// <summary>The largest company's fort for the gallery: "fort", "fort-new" on a company's first day, and "fort-near", "fort-below", "fort-all", "fort-winter"; "fort-jobs" the Jobs layer, "fort-toggles" the switches, each with "-room" and a room pressed, "fort-toggles-looks" every look of a switch, "fort-data" and "fort-data-gold" the data view; "fort-build" the Build layer (Build below); "fort-alljobs" the Jobs screen (AllJobs below); "fort-inside-smithy" a building (Inside below); "fort-held", "fort-refused", "fort-swap" with somebody in hand; with "-bare" the fort alone.</summary>
+/// <summary>The largest company's fort for the gallery: "fort", "fort-new" on a company's first day, and "fort-near", "fort-below", "fort-all", "fort-winter"; "fort-jobs" the Jobs layer, "fort-toggles" the switches, each with "-room" and a room pressed, "fort-toggles-looks" every look of a switch, "fort-data" and "fort-data-gold" the data view; "fort-build" the Build layer (Build below); "fort-alljobs" the Jobs screen (AllJobs below); "fort-inside-smithy" a building (Inside below); "fort-goods", "fort-good-potion" (Goods below); "fort-held", "fort-refused", "fort-swap" with somebody in hand; with "-bare" the fort alone.</summary>
 internal static class FortTrial
 {
     public static Control Of(KitTools kit, string view, Action<Goes> goes)
@@ -23,6 +26,7 @@ internal static class FortTrial
         if (view.Contains("looks")) shown = shown with { Toggles = Looks(shown.Toggles) };
         if (view.StartsWith("fort-alljobs", StringComparison.Ordinal)) return AllJobs(kit, game, shown, view, goes);
         if (view.StartsWith("fort-inside", StringComparison.Ordinal)) return Inside(kit, game, shown, view, goes);
+        if (view.StartsWith("fort-good", StringComparison.Ordinal)) return Goods(kit, game, view, goes);
         Control page;
         FortStage stage;
         if (view.EndsWith("-bare", StringComparison.Ordinal))
@@ -34,7 +38,7 @@ internal static class FortTrial
         {
             FortPage whole = new(kit, goes);
             (page, stage) = (whole, whole.Stage);
-            whole.CanPlay(new(() => game, _ => false, (_, _, _) => { }, _ => { }));
+            whole.CanPlay(new(() => game, _ => false, (_, _, _) => { }, _ => { }, _ => { }));
             page.Ready += () =>
             {
                 whole.Show(shown);
@@ -62,7 +66,7 @@ internal static class FortTrial
     /// <summary>The Jobs screen: "-wide" with the list over the whole page, "-picked" with a building that is told about, "-held" with somebody in hand.</summary>
     private static JobsPage AllJobs(KitTools kit, Reading game, FortPageView shown, string view, Action<Goes> goes)
     {
-        JobsPage page = new(kit, new(() => game, _ => false, (_, _, _) => { }, _ => { }), goes, () => { });
+        JobsPage page = new(kit, new(() => game, _ => false, (_, _, _) => { }, _ => { }, _ => { }), goes, () => { });
         page.Ready += async () =>
         {
             page.Show(shown);
@@ -75,20 +79,61 @@ internal static class FortTrial
         return page;
     }
 
-    /// <summary>A building from inside: "fort-inside-smithy", any building's key; "-upgrades" its other page, "-brush" with a good in hand, "-who" with a place pressed.</summary>
+    /// <summary>A building from inside: "fort-inside-smithy", any building's key; "-upgrades" its other page, "-beds" the Dormitory's rooms, "-brush" with a good in hand, "-plate" with who gets the first good, "-who" with a place pressed.</summary>
     private static InsidePage Inside(KitTools kit, Reading game, FortPageView shown, string view, Action<Goes> goes)
     {
         Key<BuildingKind> building = game.Buildings().Select(one => one.Kind).Where(kind => view.Contains("-" + kind.Name)).OrderByDescending(kind => kind.Name.Length).First();
-        InsidePage page = new(kit, new(new Control(), _ => { }), new(() => game, _ => false, (_, _, _) => { }, _ => { }), building, goes, () => { });
+        InsidePage page = new(kit, new(new Control(), _ => { }), new(() => game, _ => false, (_, _, _) => { }, _ => { }, _ => { }), building, goes, () => { });
         page.Ready += async () =>
         {
             for (int frame = 0; frame < 2; frame++) await page.ToSignal(page.GetTree(), SceneTree.SignalName.ProcessFrame);
             page.Show(shown, null);
-            if (view.Contains("upgrades")) page.OpenUpgrades(true);
+            if (view.Contains("upgrades")) page.Open(InsidePage.Part.Upgrades);
+            if (view.Contains("beds")) page.Open(InsidePage.Part.Beds);
+            if (view.Contains("plate") && page.Sheet is NeedSheet need) need.Ask(page.View!.Need!.Plates[0]);
             if (view.Contains("brush") && page.Sheet is TilesSheet tiles) tiles.Take(0);
             if (view.Contains("who")) page.Ask(page.View!.Seats.First());
         };
         return page;
+    }
+
+    /// <summary>The Goods page with a week that is foreseen: "fort-goods", "-locked" with every good, "-tier" by tier, "-stock" in one run, "-closed" with all groups closed, "-bad" only what is out or short, "-trouble" with many that are; "fort-good-potion" the popup of any good.</summary>
+    private static Control Goods(KitTools kit, Reading game, string view, Action<Goes> goes)
+    {
+        Forecast coming = game.Forecast();
+        if (!view.StartsWith("fort-goods", StringComparison.Ordinal))
+        {
+            OpenThings open = new(new ColorRect { Color = Colours.Low }, _ => { });
+            open.Ready += () => GoodPopup.Open(kit, open, good => game.GoodPopup(good, coming), new(view["fort-good-".Length..].Replace("-new", "")));
+            return open;
+        }
+        GoodsPage page = new(kit, new(() => game, _ => false, (_, _, _) => { }, _ => { }, _ => { }), goes, () => { });
+        page.Ready += () =>
+        {
+            page.Show(game.FortPageView(coming), coming);
+            if (view.Contains("trouble")) page.Show(Troubled(game.GoodsPage(coming)));
+            if (view.Contains("locked")) page.Choose(page.Choice with { ShowsLocked = true });
+            if (view.Contains("tier")) page.Choose(page.Choice.By(GoodsOrder.Tier));
+            if (view.Contains("stock")) page.Choose(page.Choice.By(GoodsOrder.Stock));
+            if (view.Contains("bad")) page.Choose(page.Choice.Turned(GoodsState.OutOrShort));
+            if (view.Contains("closed")) page.Close(true);
+        };
+        return page;
+    }
+
+    /// <summary>Of every four goods one is out, one short and one gone in two weeks.</summary>
+    private static GoodsPageView Troubled(GoodsPageView page)
+    {
+        int next = 0;
+        return new(page.Makers.Select(maker => maker with { Goods = maker.Goods.Select(card => card with { Good = Looks(card.Good) }).ToSeq() }).ToSeq());
+
+        GoodView Looks(GoodView good) => (next++ % 4) switch
+        {
+            0 => good with { Stock = Amount.Zero, Needed = Amount.Of(12), Change = Amount.Zero },
+            1 => good with { Stock = Amount.Of(3), Needed = Amount.Of(20), Change = Amount.Of(-3) },
+            2 => good with { Stock = Amount.Of(25), Needed = Amount.Of(12), Change = Amount.Of(-12) },
+            _ => good,
+        };
     }
 
     /// <summary>The six looks of a toggle, one after the other.</summary>

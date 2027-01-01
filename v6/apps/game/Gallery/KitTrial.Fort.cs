@@ -4,6 +4,7 @@ using Misfits.Fort;
 using Misfits.Game.Fort;
 using Misfits.Game.Fort.Page;
 using Misfits.Game.Fort.Page.AllJobs;
+using Misfits.Game.Fort.Page.Goods;
 using Misfits.Game.Fort.Page.Inside;
 using Misfits.Game.Fort.Page.Build;
 using Misfits.Game.Kit.Pieces;
@@ -91,7 +92,7 @@ internal sealed partial class KitTrial
     }
 
     /// <summary>A room is pressed on the plain fort: its building from inside. Somebody gets a free place, a tile is painted by pressing, the next building comes, and Escape goes back.</summary>
-    private async Task Inside(FortPage fort)
+    private async Task Inside(FortPage fort, OpenGame game)
     {
         Key<BuildingKind> yard = new("work-yard");
         await Settle(20);
@@ -116,14 +117,52 @@ internal sealed partial class KitTrial
         Must(page.View.Tiles.Tiles[0].Brush == other, "the good in hand is painted on a tile", page.View.Tiles.Tiles[0].Brush);
         await Key(Godot.Key.Escape);
         Must(tiles.Brush is null && !open.IsGroundOnTop, "Escape puts the good back");
-        page.OpenUpgrades(true);
+        page.Open(InsidePage.Part.Upgrades);
         await Settle();
         page.GoTo(page.View.Next);
         await Settle(20);
         Must(page.View.Building != yard && page.Sheet is UpgradesSheet, "the next building comes on the same page", page.View.Building);
         await Key(Godot.Key.Escape);
         Must(open.IsGroundOnTop, "and Escape goes back to the fort");
+        await Goods(fort, game);
 
         int Working() => page.View!.Seats.Count(seat => seat.Who is not null);
+    }
+
+    /// <summary>A good on the bar opens its popup, a good in that its own, with the way back. On the Goods page a filter leaves fewer, a closed group only its heading.</summary>
+    private async Task Goods(FortPage fort, OpenGame game)
+    {
+        await Click(Middle(fort.FindChildren("*", owned: false).OfType<GoodsRow>().First()));
+        await Settle();
+        await Click(Middle(fort.FindChildren("*", owned: false).OfType<GoodsRow>().Skip(1).First()));
+        await Settle(20);
+        Must(!open.IsGroundOnTop && Cards() > 0, "a good on the bar opens its popup, with its chain", Cards());
+        await Click(Middle(open.FindChildren("*", owned: false).OfType<GoodCard>().Last(card => card.IsVisibleInTree())));
+        await Settle(20);
+        Must(Cards() > 0, "a good of the chain opens its own", Cards());
+        await Key(Godot.Key.Escape);
+        Must(open.IsGroundOnTop, "and Escape closes all of it");
+
+        const float Highest = 1080;
+        Misfits.Week.Forecast coming = Misfits.Week.Foreseeing.Forecast(game.Reading!);
+        foreach (Stock.Good good in game.Reading!.Defs<Stock.Good>()) Must(GoodPopup.HighOf(kit, game.Reading!.GoodPopup(good.Key, coming)) is var high && high <= Highest, $"the popup of {good.Key} fits on the screen", high);
+
+        game.Go(Goes.Goods);
+        await Settle(20);
+        GoodsPage page = (GoodsPage)open.FindChildren("*", owned: false).Last(node => node is GoodsPage);
+        int all = Cards();
+        page.Choose(page.Choice with { ShowsLocked = true });
+        await Settle();
+        Must(Cards() == page.All, "all goods there are fit on the Goods page", Cards());
+        page.Choose(GoodsChoice.All.Turned(1));
+        await Settle();
+        Must(Cards() > 0 && Cards() <= all, "a filter leaves fewer", Cards());
+        page.Close(true);
+        await Settle();
+        Must(Cards() == 0, "closed groups show no cards", Cards());
+        await Key(Godot.Key.Escape);
+        Must(open.IsGroundOnTop, "and Escape goes back to the fort");
+
+        int Cards() => open.FindChildren("*", owned: false).OfType<GoodCard>().Count(card => !card.IsQueuedForDeletion());
     }
 }

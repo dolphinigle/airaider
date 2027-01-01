@@ -19,7 +19,11 @@ internal sealed partial class InsidePage : Control, IOpenPage
 {
     private const float RoomShare = .602f, Strip = 56, Edge = 18, Head = 62;
     private const int TierColumns = 6;
+    /// <summary>The parts of the sheet.</summary>
+    internal enum Part { Main, Beds, Upgrades }
+
     private readonly KitTools _kit;
+    private readonly Action<Goes> _goes;
     private readonly OpenThings _open;
     private readonly Playing _playing;
     private readonly TopBar _bar;
@@ -33,18 +37,19 @@ internal sealed partial class InsidePage : Control, IOpenPage
     private Control? _auto;
     private SignButton? _before, _next;
     private InsideSheet? _sheet;
+    private Part? _sheetIs;
     private Chooser? _chooser;
     private SeatView? _asked;
     private Key<BuildingKind> _building;
     private InsideView? _view;
     private FortPageView? _fort;
     private Forecast? _coming;
-    private (string Kind, int Waiting)? _tabbed;
-    private bool _isOnUpgrades;
+    private (bool HasBeds, int Waiting)? _tabbed;
+    private Part _part;
 
     public InsidePage(KitTools kit, OpenThings open, Playing playing, Key<BuildingKind> building, Action<Goes> goes, Action closes)
     {
-        (_kit, _open, _playing, _building, ClipContents) = (kit, open, playing, building, true);
+        (_kit, _open, _playing, _building, _goes, ClipContents) = (kit, open, playing, building, goes, true);
         _bar = new(kit, goes);
         _stage = new(kit);
         _crew = new(kit, Ask, Do);
@@ -83,10 +88,10 @@ internal sealed partial class InsidePage : Control, IOpenPage
         Lay(game);
     }
 
-    internal void OpenUpgrades(bool isOpen)
+    internal void Open(Part part)
     {
-        if (_isOnUpgrades == isOpen) return;
-        (_isOnUpgrades, _tabbed) = (isOpen, null);
+        if (_part == part) return;
+        (_part, _tabbed) = (part, null);
         if (_playing.Game() is { } game) Lay(game);
     }
 
@@ -136,28 +141,38 @@ internal sealed partial class InsidePage : Control, IOpenPage
 
     private void LaySheet(InsideView view, bool isOther)
     {
-        string kind = view.Tiles is not null ? "tiles" : "room";
-        if (isOther || _tabbed != (kind, view.Upgrades.CanBuy))
+        // The Prison has only its cells; in the Dormitory they stand beside its comforts.
+        bool hasBeds = view is { Beds: not null, Need: not null };
+        Part[] parts = hasBeds ? [Part.Main, Part.Beds, Part.Upgrades] : [Part.Main, Part.Upgrades];
+        if (!parts.Contains(_part)) _part = Part.Main;
+        if (isOther || _tabbed != (hasBeds, view.Upgrades.CanBuy))
         {
-            _tabbed = (kind, view.Upgrades.CanBuy);
+            _tabbed = (hasBeds, view.Upgrades.CanBuy);
             _tabs?.QueueFree();
-            _tabs = new(_kit, [new(view.Tiles is null ? Line.Of("fort-page/inside/room") : Line.Of("fort-page/inside/tiles")), new(Line.Of("fort-page/inside/upgrades"), view.Upgrades.CanBuy > 0 ? view.Upgrades.CanBuy : null)], _isOnUpgrades ? 1 : 0, at => OpenUpgrades(at == 1));
+            _tabs = new(_kit, parts.Select(part => TabOf(part, view)).ToSeq(), Array.IndexOf(parts, _part), at => Open(parts[at]));
             AddChild(_tabs);
         }
         _auto?.QueueFree();
-        _auto = view.Tiles?.Auto is { } auto && !_isOnUpgrades ? Auto(auto) : null;
+        _auto = view.Tiles?.Auto is { } auto && _part == Part.Main ? Auto(auto) : null;
         if (_auto is not null) AddChild(_auto);
 
-        bool fits = _isOnUpgrades ? _sheet is UpgradesSheet : view.Tiles is null ? _sheet is PlainSheet : _sheet is TilesSheet && !isOther;
-        if (!fits)
+        if (isOther || _sheetIs != _part)
         {
             _sheet?.QueueFree();
-            _sheet = _isOnUpgrades ? new UpgradesSheet(_kit, _open, _playing) : view.Tiles is null ? new PlainSheet(_kit, _playing) : new TilesSheet(_kit, _playing);
+            _sheetIs = _part;
+            _sheet = _part switch { Part.Upgrades => new UpgradesSheet(_kit, _open, _playing), Part.Beds => new BedsSheet(_kit), _ => InsideSheet.For(view, _kit, _playing, _goes) };
             AddChild(_sheet);
             Place();
         }
         _sheet!.Show(view);
     }
+
+    private static TabOf TabOf(Part part, InsideView view) => part switch
+    {
+        Part.Upgrades => new(Line.Of("fort-page/inside/upgrades"), view.Upgrades.CanBuy > 0 ? view.Upgrades.CanBuy : null),
+        Part.Beds => new(Line.Of("fort-page/inside/beds")),
+        _ => new(view.Tiles is null ? Line.Of("fort-page/inside/room") : Line.Of("fort-page/inside/tiles")),
+    };
 
     private HBoxContainer Auto(AutoView auto)
     {

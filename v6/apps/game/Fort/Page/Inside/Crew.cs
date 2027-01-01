@@ -58,10 +58,13 @@ internal sealed partial class Crew : Control
         Line says = seat switch
         {
             { IsAway: true } => Line.Of("fort-page/inside/on-quest"),
+            { Treatment: { Others: 0 } heals } => Line.Of("fort-page/inside/heals", ("wound", heals.Wound), ("gold", heals.Fee)),
+            { Treatment: { } heals } => Line.Of("fort-page/inside/heals-first", ("wound", heals.Wound), ("gold", heals.Fee), ("others", Amount.Of(heals.Others))),
             { IsBed: true } => Line.Of("fort-page/inside/in-bed"),
             { Job: null } => Line.Of("fort-page/inside/teaches"),
             _ => Line.Of("fort-page/inside/does", ("job", Line.Of($"fort/buildings/{_view!.Building}/job/{seat.Job}")), ("work", seat.Work ?? Amount.Zero)),
         };
+        if (seat is { IsBed: true, IsAway: false }) return new WorkerCard(_kit, who, null, seat.Treatment is null ? Signs.Is + "in-a-sickbed" : Signs.Numbers + "gold", seat.Treatment is { } treated ? Numbers.Rounded(treated.Fee) : "", Colours.Ink, isAway: false, says, null, () => _asks(seat));
         return new WorkerCard(_kit, who, seat.Level, seat.Skill is { } skill ? Signs.Of(skill.Key) : Signs.Numbers + "manpower", seat.Work is { } work ? Numbers.Exact(work) : null, Colours.Ink, seat.IsAway, says, null, () => { if (seat.Job is not null) _asks(seat); });
     }
 

@@ -240,7 +240,7 @@ internal sealed partial class JobsPage : Screen<FortPageView>, IOpenPage
         {
             if (_panel is null)
             {
-                AddChild(_panel = new(_kit, _playing, view, () => Pick(null)));
+                AddChild(_panel = new(_kit, _playing, view, _goes, () => Pick(null)));
                 MoveChild(_panel, _signs.GetIndex() + 1);
             }
             else _panel.Show(view);

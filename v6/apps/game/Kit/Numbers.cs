@@ -24,6 +24,9 @@ public static class Numbers
     /// <summary>What a bonus adds: +90%.</summary>
     public static string Percent(Share share) => WithMinus(((decimal)share.Parts / Share.Whole * 100).ToString("+#,0;-#,0;0", CultureInfo.InvariantCulture)) + "%";
 
+    /// <summary>A part of something, small ones too: 0.6%.</summary>
+    public static string PartOf(Share share) => ((decimal)share.Parts / Share.Whole * 100).ToString("#,0.#", CultureInfo.InvariantCulture) + "%";
+
     /// <summary>How often something counts: ×1.8.</summary>
     public static string Times(Share share) => "×" + ((decimal)share.Parts / Share.Whole).ToString("0.0", CultureInfo.InvariantCulture);
 

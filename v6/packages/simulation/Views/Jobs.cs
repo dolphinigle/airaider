@@ -29,7 +29,11 @@ public sealed record PlateNumber(PlateKind Kind, Amount HowMuch, bool IsShort);
 /// <param name="Level">What they work at in the skill of the job. None: a sickbed.</param>
 /// <param name="Skill">What the job asks for.</param>
 /// <param name="Work">What they get done of it in a week.</param>
-public sealed record SeatView(string? Job, bool IsBed, PersonView? Who, Amount? Level, bool IsAway, Named<Skill>? Skill = null, Amount? Work = null);
+public sealed record SeatView(string? Job, bool IsBed, PersonView? Who, Amount? Level, bool IsAway, Named<Skill>? Skill = null, Amount? Work = null, TreatmentView? Treatment = null);
+
+/// <summary>What heals in a bed as the week ends.</summary>
+/// <param name="Others">So many wounds are left then.</param>
+public sealed record TreatmentView(Line Wound, Amount Fee, int Others);
 
 /// <summary>A building where one can work, and who does.</summary>
 /// <param name="Where">Its room.</param>
@@ -63,9 +67,11 @@ public static class JobsShown
         Seat seat = new(of.Building, job.Name);
         return reading.Sitting(seat).Select(unit => job.Skill is { } skill
                 ? new SeatView(job.Name, IsBed: false, reading.PersonView(unit), reading.WorkingLevel(unit, skill).Total, reading.IsAway(unit), new(skill, reading.NameOf(skill)), reading.WorkIn(unit, of.Building, skill).Total)
-                : new SeatView(job.Name, IsBed: true, reading.PersonView(unit), null, reading.IsAway(unit)))
+                : new SeatView(job.Name, IsBed: true, reading.PersonView(unit), null, reading.IsAway(unit), Treatment: Treatment(reading, unit)))
             .Concat(Enumerable.Repeat(new SeatView(job.Name, !job.IsWork, null, null, IsAway: false), Math.Max(0, reading.FreeSeats(seat))));
     }).Concat(reading.Workers(of.Building).Where(unit => reading.DutyOf(unit)?.Teaches is not null).Select(teacher => new SeatView(null, IsBed: false, reading.PersonView(teacher), null, IsAway: false))).ToSeq());
+
+    private static TreatmentView? Treatment(Reading reading, Id<Unit> unit) => reading.WorstWoundOf(unit) is { } wound ? new(Wounds.NameOf(wound), reading.FeeOf(wound.Star), reading.WoundsOf(unit).Count - 1) : null;
 
     /// <param name="coming">What the week will bring; until it is there, goods stand still.</param>
     public static Seq<BuildingPlateView> JobPlates(this Reading reading, Forecast? coming)

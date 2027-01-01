@@ -6,6 +6,7 @@ using Misfits.Fort;
 using Misfits.Game.Fort;
 using Misfits.Game.Fort.Page;
 using Misfits.Game.Fort.Page.AllJobs;
+using Misfits.Game.Fort.Page.Goods;
 using Misfits.Game.Fort.Page.Held;
 using Misfits.Game.Fort.Page.Inside;
 using Misfits.Game.Kit;
@@ -16,6 +17,7 @@ using Misfits.Media;
 using Misfits.Modules;
 using Misfits.Quests;
 using Misfits.Session;
+using Misfits.Stock;
 using Misfits.Units;
 using Misfits.Views;
 using Misfits.Week;
@@ -79,7 +81,7 @@ internal sealed partial class OpenGame : Node
         _page = new(kit, Go);
         _page.SetAnchorsPreset(Control.LayoutPreset.FullRect);
         // While the week is being worked out nobody is moved: it goes on from the fort as it was.
-        _playing = new(() => _game is { IsWeekPlaying: false } game ? game.Reading : null, Do, SaysToWork, Inside);
+        _playing = new(() => _game is { IsWeekPlaying: false } game ? game.Reading : null, Do, SaysToWork, Inside, ShowGood);
         _page.CanPlay(_playing);
         _page.Built += (building, picture) => { if (_game is { } game) BuiltBox.Open(kit, open, game.Reading.Built(building), picture, () => Inside(building)); };
         ground.AddChild(_page);
@@ -179,13 +181,14 @@ internal sealed partial class OpenGame : Node
         if (reading.Unit(unit).Voice is { } voice && (moment.Clip ?? line.Expression) is { } clip) _sounds?.Say(voice.Name, clip.Name, cutsIn: true);
     }
 
-    private void Go(Goes to)
+    internal void Go(Goes to)
     {
         if (_game is not { } game) return;
         switch (to)
         {
             case Goes.Menu: Menu(); break;
             case Goes.Jobs: OpenPage(() => new JobsPage(_kit, _playing, Go, _open.CloseTop)); break;
+            case Goes.Goods: OpenPage(() => new GoodsPage(_kit, _playing, Go, _open.CloseTop)); break;
             case Goes.EndWeek:
                 _waited = 0;
                 if (game.BeginWeek(new EndWeek()) is { } no) _toasts.Say(_kit, no.Why, Tone.Bad);
@@ -199,6 +202,11 @@ internal sealed partial class OpenGame : Node
     {
         if (_pages is [.., InsidePage open] && IsInstanceValid(open) && open.IsInsideTree()) open.GoTo(building);
         else OpenPage(() => new InsidePage(_kit, _open, _playing, building, Go, _open.CloseTop));
+    }
+
+    private void ShowGood(Key<Good> good)
+    {
+        if (_game is { } game) GoodPopup.Open(_kit, _open, one => game.Reading.GoodPopup(one, _coming), good);
     }
 
     /// <summary>A page over the fort. It is opened once: asked for again from itself, it stays.</summary>

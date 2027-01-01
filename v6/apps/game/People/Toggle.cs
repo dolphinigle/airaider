@@ -35,6 +35,9 @@ internal sealed partial class Toggle : Pressable
     /// <summary>A sign of the Kit in the place of an icon: funnel, sort.</summary>
     public string? DrawnSign { get; init; }
 
+    /// <summary>A tier's banner in the place of an icon.</summary>
+    public int? Tier { get; init; }
+
     /// <summary>A smaller icon beside it: what is picked in the menu it opens.</summary>
     public string? Beside
     {
@@ -56,6 +59,11 @@ internal sealed partial class Toggle : Pressable
     {
         if (_isLaid || _icon is not null && !HasName || DrawnSign is not null) return;
         _isLaid = true;
+        if (Tier is { } tier)
+        {
+            AddChild(new TierBanner(tier, 22) { Position = new((High - 22) / 2, 6) });
+            return;
+        }
         float from = _icon is null ? 14 : High + 2, wide = Words.WidthOf(_name, TextSize.Small, Weight.Bold);
         Words words = new(_name, TextSize.Small, Weight.Bold) { GivesWay = true, Position = new(from, 0), CustomMinimumSize = Vector2.Zero };
         words.SetAnchorsPreset(LayoutPreset.FullRect);

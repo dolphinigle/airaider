@@ -6,8 +6,15 @@ namespace Misfits.Game.Kit.Layers;
 
 /// <summary>What a popup shows (popups.md): a picture, what it is called and what kind of thing it is, one line of flavor, cards, and at most the way to its page.</summary>
 /// <param name="Carving">One for each kind of thing: "popups/trait", "buildings/smithy".</param>
-public sealed record PopupOf(string Carving, Line Name, Line Kind)
+/// <param name="Kind">None: its name says it.</param>
+public sealed record PopupOf(string Carving, Line Name, Line? Kind)
 {
+    /// <summary>Most are of one width; who has more to show may take more.</summary>
+    public int Wide { get; init; } = 1340;
+    /// <summary>Its banner beside the name.</summary>
+    public int? Tier { get; init; }
+    /// <summary>At the right end of the head: how much there is of it.</summary>
+    public Func<Control>? Beside { get; init; }
     public Line? Flavor { get; init; }
     public Func<Control>? Picture { get; init; }
     /// <summary>What is on it, card by card. Made when it opens, and again when somebody comes back to it.</summary>
@@ -20,7 +27,7 @@ public sealed record PopupOf(string Carving, Line Name, Line Kind)
 /// </summary>
 public sealed partial class ThingPopup(KitTools kit, OpenThings open) : VBoxContainer
 {
-    private const int Wide = 1340, Top = 32, Bottom = 36, PictureSize = 170;
+    private const int Top = 32, Bottom = 36, PictureSize = 170;
     private readonly Stack<PopupOf> _way = new();
 
     public static ThingPopup Open(KitTools kit, OpenThings open, PopupOf what)
@@ -50,7 +57,7 @@ public sealed partial class ThingPopup(KitTools kit, OpenThings open) : VBoxCont
             RemoveChild(old);
             old.QueueFree();
         }
-        CarvedBox box = new(kit, Wide, new("carvings/" + what.Carving), Top, Bottom);
+        CarvedBox box = new(kit, what.Wide, new("carvings/" + what.Carving), Top, Bottom);
         box.Inside.AddThemeConstantOverride("separation", 18);
         box.Inside.AddChild(Head(what));
         foreach (Control card in what.Cards()) box.Inside.AddChild(card);
@@ -72,11 +79,21 @@ public sealed partial class ThingPopup(KitTools kit, OpenThings open) : VBoxCont
         }
         VBoxContainer says = new() { SizeFlagsHorizontal = SizeFlags.ExpandFill, SizeFlagsVertical = SizeFlags.ShrinkCenter };
         says.AddThemeConstantOverride("separation", 4);
-        says.AddChild(new Words(kit, what.Name, TextSize.Title, Weight.Heavy) { GivesWay = true });
-        says.AddChild(new Words(kit, what.Kind, TextSize.Plain, Weight.Bold) { GivesWay = true });
-        if (what.Flavor is { } flavor) says.AddChild(new Words(kit, flavor, TextSize.Small) { Wraps = true, IsSlanted = true, Ink = Colours.Faint });
+        says.AddChild(what.Tier is { } tier ? WithTier(what.Name, tier) : new Words(kit, what.Name, TextSize.Title, Weight.Heavy) { GivesWay = true });
+        if (what.Kind is { } kind) says.AddChild(new Words(kit, kind, TextSize.Plain, Weight.Bold) { GivesWay = true });
+        if (what.Flavor is { } flavor) says.AddChild(new Words(kit, flavor, what.Kind is null ? TextSize.Plain : TextSize.Small) { Wraps = true, IsSlanted = true, Ink = Colours.Faint });
         head.AddChild(says);
+        if (what.Beside?.Invoke() is { } beside) head.AddChild(beside);
         head.AddChild(new Control { CustomMinimumSize = new(50, 0) }); // room for the cross
         return head;
+    }
+
+    private HBoxContainer WithTier(Line name, int tier)
+    {
+        HBoxContainer both = new();
+        both.AddThemeConstantOverride("separation", 16);
+        both.AddChild(new Words(kit, name, TextSize.Title, Weight.Heavy));
+        both.AddChild(new TierBanner(tier, 34) { SizeFlagsVertical = SizeFlags.ShrinkCenter });
+        return both;
     }
 }

@@ -22,10 +22,10 @@ internal sealed partial class BuildingAside : Control
     private readonly WordButton _inside;
     private InsideView _view;
 
-    public BuildingAside(KitTools kit, Playing playing, InsideView view, Action closes)
+    public BuildingAside(KitTools kit, Playing playing, InsideView view, Action<Goes> goes, Action closes)
     {
         (_kit, _view, MouseFilter) = (kit, view, MouseFilterEnum.Ignore);
-        _sheet = view.Tiles is null ? new PlainSheet(kit, playing) : new TilesSheet(kit, playing);
+        _sheet = InsideSheet.For(view, kit, playing, goes);
         _close = new(kit, "cross", Line.Of("kit/close"), closes, 44);
         _inside = new(kit, Line.Of("fort-page/build/inside"), () => playing.Inside(view.Building), size: ButtonSize.Small, icon: Signs.Of(view.Building));
         foreach (Control part in new Control[] { _head, _close, _inside, _places, _sheet }) AddChild(part);

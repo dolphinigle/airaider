@@ -3,9 +3,11 @@ using Misfits.Core;
 using Misfits.Fort;
 using Misfits.Game.Fort.Page;
 using Misfits.Game.Fort.Page.AllJobs;
+using Misfits.Game.Fort.Page.Goods;
 using Misfits.Game.Fort.Page.Inside;
 using Misfits.Game.Kit.Layers;
 using Misfits.Views;
+using Misfits.Week;
 
 namespace Misfits.Game.Measure;
 
@@ -46,7 +48,7 @@ internal sealed partial class LagTest
         return new("the Jobs screen: a building told about, the wide list, somebody carried over it", async () =>
         {
             open.CloseAll();
-            page = new(kit, new(() => _company, _ => false, (_, _, _) => { }, _ => { }), _ => { }, () => { });
+            page = new(kit, new(() => _company, _ => false, (_, _, _) => { }, _ => { }, _ => { }), _ => { }, () => { });
             open.Open(page, Layer.Page);
             page.Show(Full);
             await Wait(60);
@@ -79,7 +81,7 @@ internal sealed partial class LagTest
         return new("the building with the most tiles: a good in hand, its upgrades, a free place pressed, the next building", async () =>
         {
             open.CloseAll();
-            page = new(kit, open, new(() => _company, _ => false, (_, _, _) => { }, _ => { }), largest, _ => { }, () => { });
+            page = new(kit, open, new(() => _company, _ => false, (_, _, _) => { }, _ => { }, _ => { }), largest, _ => { }, () => { });
             open.Open(page, Layer.Page);
             page.Show(Full, null);
             await Wait(60);
@@ -91,11 +93,41 @@ internal sealed partial class LagTest
             page.Ask(page.View!.Seats[0]);
             await Wait(15);
             page.StepBack();
-            page.OpenUpgrades(true);
+            page.Open(InsidePage.Part.Upgrades);
             await Wait(15);
             page.GoTo(page.View.Next);
             await Wait(20);
-            page.OpenUpgrades(false);
+            page.Open(InsidePage.Part.Main);
+            await Wait(15);
+        });
+    }
+
+    private Step Goods()
+    {
+        GoodsPage? page = null;
+        Forecast coming = _company.Forecast();
+        return new("the Goods page with all goods: by tier, filtered, closed, and a good's popup", async () =>
+        {
+            open.CloseAll();
+            page = new(kit, new(() => _company, _ => false, (_, _, _) => { }, _ => { }, _ => { }), _ => { }, () => { });
+            open.Open(page, Layer.Page);
+            page.Show(Full, coming);
+            await Wait(60);
+            while (!kit.Pictures.IsComplete) await Wait(1);
+        }, async () =>
+        {
+            page!.Choose(page.Choice with { ShowsLocked = true });
+            await Wait(15);
+            page.Choose(page.Choice.By(GoodsOrder.Tier));
+            await Wait(15);
+            page.Choose(GoodsChoice.All.Turned(1));
+            await Wait(15);
+            page.Choose(GoodsChoice.All);
+            page.Close(true);
+            await Wait(15);
+            GoodPopup.Open(kit, open, good => _company.GoodPopup(good, coming), new("potion"));
+            await Wait(20);
+            open.CloseTop();
             await Wait(15);
         });
     }
@@ -128,7 +160,7 @@ internal sealed partial class LagTest
     {
         FortPage fort = new(kit, _ => { });
         open.Open(fort, Layer.Page);
-        fort.CanPlay(new(() => _company, _ => false, (_, _, _) => { }, _ => { }));
+        fort.CanPlay(new(() => _company, _ => false, (_, _, _) => { }, _ => { }, _ => { }));
         fort.Show(Full);
         return fort;
     }

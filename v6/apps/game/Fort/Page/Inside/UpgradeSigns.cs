@@ -50,6 +50,9 @@ internal static class UpgradeSigns
         ["t5"] = Own + "tier-5",
     };
 
+    /// <summary>What mercs wish for themselves, by tier.</summary>
+    public static string Comforts(int tier) => Own + tier switch { 2 => "own-comforts", 3 => "fine-own-comforts", _ => "lavish-own-comforts" };
+
     public static string Of(UpgradeView upgrade, Key<BuildingKind> building) => upgrade switch
     {
         { Good: { } good } => "goods/" + good.Key,
