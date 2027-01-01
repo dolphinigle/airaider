@@ -2,13 +2,32 @@
 id: E-0684
 title: Every line a merc or thrall says: the whole list for one archetype
 date: 2026-12-26
-status: done
+status: running
 type: research
 question: At which moments does a merc or thrall speak, and how many lines does one archetype need?
 verdict: 331 moments; all 569,504 lines written, read and in final/
 decisions: [D-1103]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
+
+## RESUME: all comments of point 4339 (running since 1 January 2027, folder 4)
+
+The designer's settled counts, about 607,000 lines for 377 voices and genders, and after them, **only when the designer allows it**, one line for each of the 1,152 single bosses. `talk.py` writes and reads them: one voice = one conversation with its whole entry from archetypes.md in the cached part, Opus medium; Opus low reads every line once; what is refused is written again in the same conversation. It resumes, stops by itself at 85% of the week or over $0.0035 a line, and `touch raw/TAG/STOP` stops it.
+
+| Group | What | Packs (`lines.py` PACK) | Run | Where it stands |
+|---|---|---|---|---|
+| 1 | clicks to 10, 22 quest moments to 10 | click, quest1, quest2 | `g1`, unit airaider-lines-g1, log `raw/g1.log` | running |
+| 2 | at a curio by skill: likely, risky, worked, failed, five each | check1 to check4 | `g2` | pilot `p24` |
+| 3 | a fight starts, each of 36 enemies, to 10 | foes1 to foes3 | `g3` | pilot `p24` |
+| 4 | quest mods 3, general shouts to 20, five a kind of land, buildings 2, 12 week moments to 10 | mods1, mods2, land, building, week10 | `g4` | pilot `p24` |
+| 5 | one shout for each of the 360 locations | at1 to at4 | `g5` | pilot `p5` |
+| 6 | one line for each single boss | not made | | **not before the designer allows it, not even a pilot** |
+
+- **To go on with a group:** `systemd-run --user --unit=airaider-lines-gN --nice=19 --working-directory=$PWD bash -c "python3 -u talk.py gN PACKS --lanes 14 >> raw/gN.log 2>&1"`. Lines of a pilot count: copy its `raw/pNN/*.jsonl`, `read/` and `talk/` into `raw/gN` first.
+- **When it is done:** `python3 left.py gN PACKS --packs`, the last gaps by hand, thirty lines by chance read beside their entries, `python3 final.py more gN PACKS`, every older line compared with the commit before, then the expressions (E-0754 `expr.py run`, `final`; only for moments without a clip of their own), commit, and tell the main session the keys.
+- **Keys:** old moments keep theirs; new ones are `skill/<own-page...>`, `check/<skill>/<likely|risky|worked|failed>`, `leave/mod/<mod>`, `leave/odd/<skill or people>`, `leave/land/<land kind>`, `leave/at/<place>`, `building/<building>`. Their texts: `more.txt`, made by `more_moments.py` from `v6/content`. The general shout is renamed from "The leader's shout | The front one, as they march" to "The shout as they leave | Anybody of the squad" when group 4 goes in, here and in E-0754.
+
+**The 22 quest moments:** I'm no fighter; It suits me; It worries me; It could get rough; Somebody will surely get hurt; A good quest; It failed; All the pay; Torv did most of the fighting; Torv took the blows for us; What a moment Torv had; Won; Nobody was hurt; Somebody is down; I got hurt; It was very close; I felled the boss; Torv did most of it; A perfect hit; We ran; I'm hurt; Torv is hurt. **The 12 of the week:** I went up a level; I got better at my skill; A week of work; A week without a job; A week in bed; Came home hurt; Healed; Something is running low; A new building; We made something new; A week of lessons; Too little food. Chosen by Claude: the ones that came up most in simulated quests and weeks.
 
 ## Question
 

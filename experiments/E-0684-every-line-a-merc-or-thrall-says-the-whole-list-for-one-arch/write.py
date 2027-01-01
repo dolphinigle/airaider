@@ -66,7 +66,10 @@ MOOD = {'crybaby': {**dict.fromkeys(['prestige', 'week', 'paper', 'retire', 'own
     'foes': "HOW SCARED HERE: this is where they are truly frightened, at once and out loud, of exactly what these enemies are: a yelp, a plea to stay close, a question they don't want answered, a word to the enemy, a small brave thing said in a shaky voice. The fear sounds different every time. Real crying (\"Waah!\") in about one line in eight, at the worst enemies. They stay and fight. Where the enemy is not so terrible, one line of the moment may be steady.",
     'after': "HOW SCARED HERE: the fright is going away. Most lines are relief, surprise at themselves, thanks, care for somebody, getting their breath back. Where they were hurt or came close to it, they are scared and loud about it. Real crying in about one line in fifteen, only where it was terrible; now and then they are embarrassed about having cried."}}
 MOOD['crybaby'] |= {'year': CALM + '. Most Hurt may be one where they are still a little shaken.', 'road': "HOW SCARED HERE: nothing has happened yet, so nobody cries, wails or screams. They step up all the same, friendly and a little jumpy, and it shows lightly in about three lines of four: in what they ask, arrange, promise or are glad of. The fourth is ordinary, friendly and particular."}
-LAST = {'road': "\n\nTRY EACH LINE OUT. About a thing or an animal: would it be true at a shut box, a sleeping bear, a holy stone and a fallen bridge alike? To a person: could it be said to a robber, a prisoner, a pedlar and a ghost alike, by somebody who may be about to help them or to fight them? Name none of these; where the answer is no, say something else. What the squad is doing or feels just now is not known either, so no line says they limp, shiver or whisper. Shaking knees, a racing heart, a deep breath, supper afterwards and the tale told tonight are any writer's first ideas, so each is worth one line in a whole set. And could the person next to them in the squad have said the same? Then it is not yet theirs.", 'year': "\n\nTRY EACH LINE OUT: is it still true if the speaker came to the fort only in autumn, and whatever the year was like? A title is heard in what they say of it, and the title's own name is in one line in three at most. Being surprised to be picked, thanking everybody, hanging up or sending home the picture, asking for a prize and promising to do better next year are what everybody says first, so each is worth one line in the whole set."}  # said at the very end of a call for these groups
+LAST = {'road': "\n\nTRY EACH LINE OUT. About a thing or an animal: would it be true at a shut box, a sleeping bear, a holy stone and a fallen bridge alike? To a person: could it be said to a robber, a prisoner, a pedlar and a ghost alike, by somebody who may be about to help them or to fight them? Name none of these; where the answer is no, say something else. What the squad is doing or feels just now is not known either, so no line says they limp, shiver or whisper. Shaking knees, a racing heart, a deep breath, supper afterwards and the tale told tonight are any writer's first ideas, so each is worth one line in a whole set. And could the person next to them in the squad have said the same? Then it is not yet theirs.", 'leave': "\n\nTRY EACH LINE OUT. Somebody hears it with their eyes shut: do they know which number it belongs to, and who of the company is calling? Take hold of each number by something of its own that exactly this person would pick out, want, dread, mock, ask or plan there. Over all the numbers the lines begin differently and are built differently: a call to one or to all, a question, an order, a wish, a boast, a worry, a promise, a short cry; no turn of phrase comes back with only the place or the danger changed. Keep close, mind your step, last one there, hold your nose, who's coming, and wishing for home or supper are anybody's first ideas, so each is worth one line in the whole set.",
+        'check': "\n\nTRY EACH LINE OUT. Is it true of a shut box, a sleeping bear, a holy stone and a stubborn guard alike, as far as this skill could be used on them? Name none of these. Does one hear which skill it is, and which person? With a good chance they may be easy, glad or careful about it; with a poor one the line is about that it may go wrong; after it, whether it worked or not is heard at once. Over all the skills the lines begin differently and are built differently, and no turn of phrase comes back with only the tool changed. Steady hands, holding one's breath, my old teacher, beginner's luck and nobody saw that are anybody's first ideas, so each is worth one line in the whole set.",
+        'building': "\n\nTRY EACH LINE OUT. Does one hear which building it is, and would only this person say that about it? Over all the buildings the lines begin differently and are built differently. 'I'll do my best', 'when do I start' and 'leave it to me' are anybody's first ideas, so each is worth one line in the whole set.",
+        'year': "\n\nTRY EACH LINE OUT: is it still true if the speaker came to the fort only in autumn, and whatever the year was like? A title is heard in what they say of it, and the title's own name is in one line in three at most. Being surprised to be picked, thanking everybody, hanging up or sending home the picture, asking for a prize and promising to do better next year are what everybody says first, so each is worth one line in the whole set."}  # said at the very end of a call for these groups
 MOOD['crybaby']['boss'] = MOOD['crybaby']['foes'].replace('these enemies are', 'this leader is').replace('the worst enemies', 'the worst leaders').replace('Where the enemy is not so terrible', 'Where the leader is not so terrible')
 PLAIN = {'crybaby'}  # an ordinary person: what the prompt asks of every other kind (heard as that kind in every line, signature words in one of three) would make them cry all day
 def system(v): return SYSTEM if v not in PLAIN else SYSTEM.replace("Somebody who knows the kinds can tell who speaks without being told. The way they talk is in every line; their signature words are in about one line in three.", "With this one it is heard lightly: an ordinary, true, particular thing, said by somebody who scares easily and is good company all the same.")
@@ -80,7 +83,7 @@ def length(v):  # as long as the entry's own six lines (a writer fills whatever 
 def voice(v, writer=True, sex=None):
     e = L.VOICES[v]; n = L.called(v, sex)
     return '\n'.join([f"THE KIND OF PERSON: {n}" + ('' if e['gender'] == 'any' else f" (always a {e['gender']})" if e['gender'] in ('man', 'woman') else ' (an elf or a dragonkin, so a very long life)') + '.', f"Who they are: {e['who']}", f"How they talk: {e['talks']}", *([f"Apart from their neighbours: {e['apart']}"] if e['apart'] else []),
-        'How they sound at other moments. This is the bar for voice and length; the lines and their ideas are taken, so find others:', *(f'- {k}: {x}' for k, x in e['lines'].items()), *([length(v)] if writer else []), *([DOSE[v]] if writer and v in DOSE else [])] + ([thrall_text(v)] if L.thrall(v) else []))
+        *([f"Their recorded voice: {' / '.join(('him: ' if k == 'man' else 'her: ') + x for k, x in e['voice'].items() if x)}"] if e.get('voice') else []), 'How they sound at other moments. This is the bar for voice and length; the lines and their ideas are taken, so find others:', *(f'- {k}: {x}' for k, x in e['lines'].items()), *([length(v)] if writer else []), *([DOSE[v]] if writer and v in DOSE else [])] + ([thrall_text(v)] if L.thrall(v) else []))
 FAST = '--fast' in A
 def last(v, xs, groups=()):
     """said last, where the writer still hears it: the four faults the reader found most in the first twenty voices of the bulk"""
@@ -88,8 +91,8 @@ def last(v, xs, groups=()):
     who = "it is this person who speaks, friendly, plain and easily scared, with something of their own to say: a reason, a plan, a detail, a question. Before a line goes down, ask: could any friendly person say it word for word? Three times in four the answer must be no, and it is never because of tears" if v in PLAIN else f"it is the {n} who speaks, with the {n}'s way of talking and the {n}'s own view of what happens; if any good-humoured person could say it, it is not yet theirs"
     return f"{mood}\n\nIN EVERY LINE: {who}. They mean what they say: most lines are a plain feeling, wish, question, offer, order or worry, with no joke in them, and none is built as a set-up and a punchline. What a picture shows, what is on the table and what somebody is doing at that moment is not known, so no line states it. The player understands the line with nothing before it. It answers this very moment: somebody who hears it could tell which moment it is." + ''.join(LAST.get(g, '') for g in groups) + ("\n\nWrite the lines straight away. Do not plan, draft or check anything first." if FAST else '')
 SPARE = int(opt('--spare', 1))  # one line more a moment than the game needs: what the reader fails is replaced from it
-def spare(k): return SPARE * 2 if L.wants(k) >= 8 else SPARE
-def ask_n(k, had=0): return L.wants(k) + spare(k) if not had else L.wants(k) - had + 1  # a key written again gets one to spare
+def spare(k): return SPARE * 2 if L.wants(k) >= 8 else 0 if PACKS and L.wants(k) <= 5 else SPARE  # in a conversation what is refused is written again at once
+def ask_n(k, had=0): return L.wants(k) + spare(k) if not had else L.wants(k) - had + (2 if L.wants(k) - had > 4 else 1)  # a key written again gets one to spare
 def worn(rows, v):
     n = len(rows)
     if n < 40: return ''
@@ -97,24 +100,32 @@ def worn(rows, v):
     o = [x for x, m in op.most_common(16) if m >= max(3, .02 * n) and x.count(' ')]; p = [x for x, m in ph.most_common(20) if m >= max(3, .004 * n)]; s = [x for x, m in c.most_common(24) if m >= max(4, .015 * n)]
     return ''.join(f'\n\n{h}: ' + '; '.join(x) + '.' for h, x in [('This person has opened too many lines this way already; open otherwise', o), ('Said too often already; say something else', p), ('These words have come up a lot already; leave most of them alone now and find other things to speak of', s)] if x)
 STOP = set("that this with have your from what they them their will just been were more some about like when then than here there very much only good never always would could should come came back know want into over must need make made take said look that's it's don't can't i'll i'm i've you're we're they're everyone somebody nobody something nothing think going again still being where which even also down does doesn't didn't isn't won't well".split())
+def click_old(v, had):
+    """some of what this person says at the same moments by skill, so that the writer keeps clear of it"""
+    g = random.Random(v); o = []
+    for m, n in (('You look in on them', 'own page'), ('Put to work', 'given a job'), ('Sent on a quest', 'picked for a job outside'), ('Everyday remark', 'by themselves')):
+        a = [r['t'] for r in had if r['k'].startswith('own/') and r['k'].split('/', 3)[3].startswith(m)]; o.append(f"{n}: " + ' / '.join(g.sample(a, min(14, len(a)))))
+    return ' They also have lines that go by their trade. Some of those, so that none of their thoughts comes again: ' + '. '.join(o) + '.'
 def pair_text(v, part, had, again):
     """a group of L.PAIR: each moment once, his and hers under it (# 1 man, # 1 woman)"""
-    out, head, by = [], {}, collections.OrderedDict(); [by.setdefault(L.base(k), []).append(k) for k in part]; g0 = None; many = {ask_n(k, sum(r['k'] == k for r in had)) for k in part}
+    out, head, by = [], {}, collections.OrderedDict(); [by.setdefault(L.base(k), []).append(k) for k in part]; g0 = None; many = {ask_n(k, sum(r['k'] == k for r in had)) for k in part}; usual = collections.Counter(ask_n(k, sum(r['k'] == k for r in had)) for k in part).most_common(1)[0][0]
     for i, (b, ks) in enumerate(by.items(), 1):
         g, t = b.split('/', 1); H = {x: [r['t'] for r in had if r['k'] == L.put(b, x)] for x in L.genders(v)}
-        if g != g0: out.append('WHERE THEY ARE. ' + L.M[g][0] + (' Only mercs retire. This speaker is a thrall and stays, and does not ask or wonder about leaving too.' if L.thrall(v) and g == 'retire' else '') + (" Until now this person said one line at all of them, so it is taken: " + ' / '.join(r['t'] for r in had if r['k'].startswith('curio/')) if g == 'road' else '')); g0 = g
+        if g != g0: out.append('WHERE THEY ARE. ' + L.M[g][0] + (' Only mercs retire. This speaker is a thrall and stays, and does not ask or wonder about leaving too.' if L.thrall(v) and g == 'retire' else '') + (" Until now this person said one line at all of them, so it is taken: " + ' / '.join(r['t'] for r in had if r['k'].startswith('curio/')) if g == 'road' else '') + (click_old(v, had) if g == 'skill' else '')); g0 = g
         for k in ks: head[f'{i}{L.sex(k)}'] = k
         if len(L.genders(v)) == 1: head[str(i)] = ks[0]
-        out.append(f"{i}. {re.sub(r'Torv', '{n}', t.split(' | ')[0])}: {L.M[g][1][t]}" + (' (' + ', '.join(f'the {L.sex(k)} {ask_n(k, len(H[L.sex(k)]))} lines' for k in ks) + ')' if len(many) > 1 or len(ks) < len(H) else '') + ''.join(f" The {x} already says, so none of these thoughts again: " + ' / '.join(a) for x, a in H.items() if a)
+        out.append(f"{i}. {L.name(g, t)}: {L.M[g][1][t]}" + (' (' + ', '.join(f'the {L.sex(k)} {ask_n(k, len(H[L.sex(k)]))}' for k in ks) + ' lines)' if len(many) > 1 and {ask_n(k, len(H[L.sex(k)])) for k in ks} != {usual} or len(ks) < len(H) else '') + ''.join(f" The {x} already says, so none of these thoughts again: " + ' / '.join(a) for x, a in H.items() if a)
                    + (' Others of the company have used these ideas up here, so think of something only this person would: ' + ' / '.join(u) if again and (u := again.worn(ks[0], v)) else ''))
-    out.append(('' if len(many) > 1 else f"{max(many)} lines for the man and {max(many)} for the woman at each number. " if len({L.sex(k) for k in part}) == 2 else f"{max(many)} lines at each number. ") + ('The headers are the number and who speaks: # 1 man, then # 1 woman' if len(L.genders(v)) == 2 else ''))
+    x = ' where no other number stands' if len(many) > 1 else ''; out.append((f"{usual} line{'s' * (usual > 1)} for the man and {usual} for the woman at each number{x}. " if len({L.sex(k) for k in part}) == 2 else f"{usual} line{'s' * (usual > 1)} at each number{x}. ") + ('The headers are the number and who speaks: # 1 man, then # 1 woman' if len(L.genders(v)) == 2 else ''))
     return '\n'.join(out), head
 def who_both(v):
     n = L.called(v)
     return f"TWO SPEAKERS, A MAN AND A WOMAN of this kind. They are two different people of the same nature, who talk alike. Each has lived something else and notices other things, so all the lines under one number, his and hers, are different thoughts. Both are {'this friendly person who scares easily first' if v in PLAIN else f'the {n} first: whoever knows the kind hears the kind in every line'}, and only then, here and there, the man or the woman, as somebody of exactly this kind would live it: what was expected of them, what they are teased for, whom they measure themselves against. Most lines need no sign of it, and it is seldom in the word itself. Housework, clothes, drink and shaving are what any writer thinks of first, so they show nothing about these two. In this land women fight, trade and lead, and men cook, sew and cry, and nobody remarks on it. {{n}}, the leader and everybody else stay as open as before."
+PACKS = opt('--packs', '').split(',') if '--packs' in A else []
+paired = lambda part: bool(PACKS) or part[0].split('/')[0] in L.PAIR
 def group_text(v, part, had, again):
     """part: the keys of this call -> the user text and the header each key answers to"""
-    if part[0].split('/')[0] in L.PAIR: return pair_text(v, part, had, again)
+    if paired(part): return pair_text(v, part, had, again)
     out, head = [], {}
     if part[0].startswith('own/'):
         th = L.thrall(v); by = collections.OrderedDict()
@@ -162,8 +173,25 @@ def ask(s, u, model, effort=EFFORT, think=False):
         if not lim and k > 3: raise RuntimeError(m[:300])
         time.sleep((120 if re.search(r'limit reached|usage limit|hit your|resets', m, re.I) else 20 + 40 * random.random()) if lim else 20)
 def finished(v):
-    d = json.loads((L.H / 'final' / f'{slug(v)}.json').read_text())
+    d = json.loads((L.H / 'final' / f'{slug(v)}.json').read_text()); old, new = "out/The leader's shout | The front one, as they march", 'out/The shout as they leave | Anybody of the squad'
+    if old in d['lines']: d['lines'][new] = d['lines'].pop(old)  # its name until group 4 is in final/
     return [dict(k=L.put(b, x), t=t) for b, g in d['lines'].items() for x, ts in g.items() for t in ts] + [dict(k=f'own/{s}/{x}/{m}', t=t) for s, g in d['own'].items() for x, ms in g.items() for m, ts in ms.items() for t in ts]
+class Local:
+    """one turn of phrase over a voice's many lines of one kind (360 locations, 21 skills by four): how it begins, four words in a row, a pattern with one word changed, one uncommon word"""
+    GROUPS = ('leave/at/', 'leave/land/', 'leave/mod/', 'leave/odd/', 'check/', 'building/', 'foes/')
+    def __init__(s, rows, part): s.c = collections.defaultdict(collections.Counter); s.n = collections.Counter(); [s.add(r['t'], r['k']) for r in rows if s.kind(r['k']) in {s.kind(k) for k in part}]
+    def kind(s, k): b = L.base(k); return next(('leave/' if g.startswith('leave') else g for g in s.GROUPS if b.startswith(g)), None)
+    def marks(s, t, k):
+        w = Q.W(t); own = {Q.st(x) for x in Q.W(L.M[L.base(k).split('/')[0]][1][L.base(k).split('/', 1)[1]] + ' ' + L.name(*L.base(k).split('/', 1)))}
+        return [('begins', ' '.join(w[:2])), ('begins', ' '.join(w[:3])), *(('words', ' '.join(w[i:i + 4])) for i in range(len(w) - 3)), *(('pattern', ' '.join(w[i:i + 5][:j] + ['_'] + w[i:i + 5][j + 1:])) for i in range(len(w) - 4) for j in (1, 2, 3)), *(('word', x) for x in {Q.st(x) for x in w} - Q.STOP - own - {'', '{n}'} if x not in Q.Jokes.PLAIN)]
+    def add(s, t, k):
+        g = s.kind(k)
+        if g: s.n[g] += 1; s.c[g].update(set(s.marks(t, k)))
+    def worn(s, t, k):
+        g = s.kind(k); n = g and s.n[g]
+        if not g or n < 30: return None
+        most = dict(begins=max(5, .035 * n), words=max(3, .01 * n), pattern=max(3, .01 * n), word=max(5, .035 * n))
+        return next((f'{a} "{b}"' for a, b in s.marks(t, k) if s.c[g][a, b] >= (most[a] / 2 if a == 'begins' and b.count(' ') > 1 else most[a])), None)
 class Run:
     def __init__(s, tag):
         s.d = RAW / tag; s.d.mkdir(parents=True, exist_ok=True); s.near = Q.Near(); s.jokes = Q.Jokes(); s.jokes.CAP = int(opt('--cap', 8)); s.rows = collections.defaultdict(list); s.lock = threading.Lock(); s.busy = collections.defaultdict(threading.Lock); s.n = 0
@@ -171,9 +199,10 @@ class Run:
         for v, p in [(v, d / f'{slug(v)}.jsonl') for d in ([RAW / opt('--base')] if '--base' in A else []) + [s.d] for v in L.SPEAK if d == s.d or v not in fresh]:  # --base TAG: lines of another run that count as written and are kept clear of, never touched
             if p.exists():
                 for r in map(json.loads, p.read_text().splitlines()): s.rows[v].append(r); s.near.add(r['t'], r['k'], v, True); s.jokes.add(r['t'], r['k'], v)
+        packed = {b for p in PACKS for b in L.PACK[p]}
         if opt('--base') == 'final':  # what the game has now, every voice
             for v in L.SPEAK:
-                for r in finished(v) if v not in fresh and (L.H / 'final' / f'{slug(v)}.json').exists() else []: s.rows[v].append(r); s.near.add(r['t'], r['k'], v, True)
+                for r in finished(v) if v not in fresh and (L.H / 'final' / f'{slug(v)}.json').exists() else []: s.rows[v].append(r); s.near.add(r['t'], r['k'], v, True); L.base(r['k']) in packed and s.jokes.add(r['t'], r['k'], v)
         s.out = collections.defaultdict(list)
         if (s.d / 'dropped.jsonl').exists():
             for r in map(json.loads, (s.d / 'dropped.jsonl').read_text().splitlines()): s.out[r['v'], r['k']].append(r)
@@ -186,9 +215,14 @@ class Run:
         for p in (com, own):
             if p: b, h = group_text(v, p, rows, s.jokes); body += ('\n\n' if body else '') + b; head.update(h)
         if read_out: body += '\nTurned down before, so you know what to keep away from: ' + ' / '.join(read_out)
-        xs = sorted({L.sex(k) for k in part}); u = voice(v, True, xs[0] if len(xs) == 1 else None) + '\n\n' + (who_both(v) if len(xs) == 2 and part[0].split('/')[0] in L.PAIR else '\n\n'.join(who(v, x) for x in xs)) + '\n\n' + body + worn(rows, v) + last(v, xs, list(dict.fromkeys(k.split('/')[0] for k in part))); e = L.VOICES[v]; assert all(x in u for x in (e['who'], e['talks'], e['apart'], *e['lines'].values())), v; o, tok, sec, usd = ask(system(v), u, model, think=not FAST); cur = None; drop = collections.Counter(); kept = raw = 0; lone = collections.Counter(r['k'] for r in rows); lone0 = dict.fromkeys(part, 0) | dict(lone)
-        if part[0].split('/')[0] in L.PAIR: s.log('answers.jsonl', dict(v=v, o=o))
+        xs = sorted({L.sex(k) for k in part}); u = voice(v, True, xs[0] if len(xs) == 1 else None) + '\n\n' + (who_both(v) if len(xs) == 2 and paired(part) else '\n\n'.join(who(v, x) for x in xs)) + '\n\n' + body + worn(rows, v) + last(v, xs, list(dict.fromkeys(k.split('/')[0] for k in part))); e = L.VOICES[v]; assert all(x in u for x in (e['who'], e['talks'], e['apart'], *e['lines'].values())), v; o, tok, sec, usd = ask(system(v), u, model, think=not FAST)
+        return s.take(v, part, head, o, tok, sec, usd, model)
+    def take(s, v, part, head, o, tok, sec, usd, model):
+        """an answer, line by line: what holds is written down, the rest goes to dropped.jsonl; returns the keys still short"""
+        rows = s.rows[v]; xs = sorted({L.sex(k) for k in part}); cur = None; drop = collections.Counter(); kept = raw = 0; lone = collections.Counter(r['k'] for r in rows); lone0 = dict.fromkeys(part, 0) | dict(lone)
+        if paired(part): s.log('answers.jsonl', dict(v=v, o=o))
         op = collections.Counter(' '.join(Q.W(r['t'])[:3]) for r in rows); ph = collections.Counter(p for r in rows for p in Q.grams(r['t'], 4) if len(p) == 4)
+        loc = Local(rows, part)
         for l in o.splitlines():
             l = l.strip()
             if not l: continue
@@ -199,11 +233,12 @@ class Run:
             if not w and lone[cur] >= L.wants(cur) + spare(cur): continue
             if not w and n > 100 and op[o3] >= max(6, .03 * n): w = 'opening worn'
             if not w and n > 100 and any(ph[p] >= max(5, .008 * n) for p in Q.grams(t, 4) if len(p) == 4): w = 'phrase worn'
+            if not w and (x := loc.worn(t, cur)): w = f'said too often over this person\'s moments of this kind: {x}'
             if not w and v in HABIT and habit(v, t) and sum(habit(v, r['t']) for r in rows) >= max(3, HABIT[v][1] * n): w = 'habit worn'
             if not w and (x := s.near.add(t, cur, v)): w = f'too like: {x[0]}, {x[1]}: {x[2]}'
             if not w and (x := s.jokes.full(t, cur, v)): w = f'everybody says it here: {x[0]} + {x[1]}'
             if w: drop[w.split(':')[0]] += 1; r = dict(v=v, k=cur, t=t, why=w); s.log('dropped.jsonl', r); s.out[v, cur].append(r); continue
-            r = dict(k=cur, t=t); rows.append(r); s.jokes.add(t, cur, v); lone[cur] += 1; op[o3] += 1; ph.update(p for p in Q.grams(t, 4) if len(p) == 4); kept += 1; s.log(f'{slug(v)}.jsonl', r)
+            r = dict(k=cur, t=t); rows.append(r); s.jokes.add(t, cur, v); lone[cur] += 1; loc.add(t, cur); op[o3] += 1; ph.update(p for p in Q.grams(t, 4) if len(p) == 4); kept += 1; s.log(f'{slug(v)}.jsonl', r)
         s.log('calls.jsonl', dict(v=v, g=part[0].split('/')[0], x='/'.join(xs), usd=usd, top=bool(any(lone0[k] for k in part)), keys=len(part), raw=raw, kept=kept, drop=drop, tok=tok, inp=ASKED.inp, sec=round(sec, 1), model=model, at=round(time.time())))
         print(time.strftime('%H:%M:%S'), v, '/'.join(xs), part[0].split('/')[0], f'{kept} of {raw}, {tok} tokens, {sec:.0f} s', dict(drop), flush=True)
         return [k for k in part if lone[k] < L.wants(k)]
@@ -228,6 +263,7 @@ class Run:
             if part and (len(part) >= 8 or part == whole or '--top' in A): s.call(v, part, model)  # a few moments left over wait for --top, where all of a voice's go in one call
 def parts(v, groups, skills=None):
     """the calls of one voice, in order"""
+    if PACKS: return [p for p in (L.pack(x, v) for x in PACKS) if p]
     out = []
     for g in groups:
         if g != 'own' and not L.moments(g, v): continue  # a thrall never answers an envoy
@@ -243,7 +279,7 @@ def parts(v, groups, skills=None):
     return out
 if __name__ == '__main__':
     V = [x.strip() for x in opt('--voices', '').split(';') if x.strip()] or L.SPEAK; G = opt('--group', ','.join(g for g, n in L.GROUPS.items() if n or g == 'own')).split(','); K = [x.strip() for x in opt('--skills', '').split(';') if x.strip()] or None
-    if A[1] == 'prompt' and A[3] in L.PAIR: p = parts(A[2], [A[3]], K)[0]; xs = sorted({L.sex(k) for k in p}); print(system(A[2]), '\n\n=====\n\n' + voice(A[2], True, xs[0] if len(xs) == 1 else None) + '\n\n' + (who_both(A[2]) if len(xs) == 2 else who(A[2], xs[0])) + '\n\n' + group_text(A[2], p, [], [])[0] + last(A[2], xs, [A[3]])); sys.exit()
+    if A[1] == 'prompt' and (PACKS or A[3] in L.PAIR): p = parts(A[2], [A[3]], K)[0]; xs = sorted({L.sex(k) for k in p}); print(system(A[2]), '\n\n=====\n\n' + voice(A[2], True, xs[0] if len(xs) == 1 else None) + '\n\n' + (who_both(A[2]) if len(xs) == 2 else who(A[2], xs[0])) + '\n\n' + group_text(A[2], p, finished(A[2]), [])[0] + last(A[2], xs, list(dict.fromkeys(k.split('/')[0] for k in p)))); sys.exit()
     if A[1] == 'prompt': p = parts(A[2], [A[3]], K)[0]; print(system(A[2]), '\n\n=====\n\n' + voice(A[2], True, L.sex(p[0])) + '\n\n' + who(A[2], L.sex(p[0])) + '\n\n' + group_text(A[2], p, [], [])[0] + last(A[2], [L.sex(p[0])], list(dict.fromkeys(k.split('/')[0] for k in p)))); sys.exit()
     r = Run(A[2]); model = opt('--model', 'opus'); jobs = []
     P = {v: parts(v, G, K) for v in V}
@@ -251,6 +287,7 @@ if __name__ == '__main__':
     if '--top' in A:  # what is still short: all of a voice's moments of the run in one call (cut only above 60 moments)
         for v in V: c = collections.Counter(x['k'] for x in r.rows[v]); k = [k for p in P[v] for k in p if c[k] < L.wants(k)]; P[v] = [k[i:i + 60] for i in range(0, len(k), 60)]; jobs += [(v, p) for p in P[v]]
         P = {v: [] for v in V}
+    if PACKS: G = []; jobs += [(v, p) for i in range(len(PACKS)) for v in V for p in P[v][i:i + 1]]
     for g in G:
         q = {v: [p for p in P[v] if p[0].split('/')[0] == g] for v in V}
         while any(q.values()): jobs += [(v, q[v].pop(0)) for v in V if q[v]]

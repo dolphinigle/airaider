@@ -1,0 +1,15 @@
+# what is always true of a kind of land (more_moments.py)
+LANDS = [('desert', 'They are off to the desert: sand and dunes, a hot sun, cold nights, hardly any water.'),
+ ('forest', 'They are off to the forest: trees and more trees, shade, roots, moss and birds.'),
+ ('hills', 'They are off to the hills: green slopes, up and down all day, wide views, sheep.'),
+ ('jungle', 'They are off to the jungle: hot and wet, thick green leaves, creepers, insects, strange noises.'),
+ ('marsh', 'They are off to the marsh: mud, reeds, black water, wet feet, midges and frogs.'),
+ ('mountains', 'They are off to the mountains: steep paths, rock, thin cold air, long drops.'),
+ ('plains', 'They are off to the plains: flat grass to the edge of the sky, wind, a long straight walk.'),
+ ('riverlands', 'They are off to the riverlands: rivers and streams, bridges and fords, green banks, mills and fields.'),
+ ('savanna', 'They are off to the savanna: tall dry grass, a few lone trees, heat, herds and lions.'),
+ ('taiga', 'They are off to the taiga: dark pines without end, snow for half the year, wolves, quiet.'),
+ ('tundra', 'They are off to the tundra: open frozen ground, snow and wind, hardly a bush.'),
+ ('volcanic', 'They are off to volcanic land: black rock, ash, smoke, hot ground, glowing lava.'),
+ ('wasteland', 'They are off to the wasteland: grey, dead ground, old battlefields and broken walls, nothing growing.'),
+ ('waterside', 'They are off to the waterside: a shore with waves, wet sand, wind, salt air, gulls and boats.')]

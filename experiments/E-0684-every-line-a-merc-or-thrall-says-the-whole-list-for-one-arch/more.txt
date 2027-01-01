@@ -1,0 +1,556 @@
+# Written by more_moments.py from v6/content: change it there.
+## check | Out on a job. Something stands in the road, a thing, an animal or a person, and the speaker is the one who deals with it while the squad watches, by the skill the moment names. The player sees what it is. The line can't: each one is said at hundreds of different ones, so it names no thing, no animal and nobody, says nothing of how it looks, and calls it "it", "this" or "that". What is known is the skill and how the chances are. The skill is heard in every line, by something that belongs to it: a tool, a trick, a habit, a smell, a rule, a mistake everybody makes once. How good the speaker is at it is not known: a master, or only the best the squad had. Exactly what they do is not known either, nor what was won, lost or broken by it, nor whether anybody was hurt. Said to the squad, to it, or to nobody.
+alchemy/likely | Alchemy, it will probably work | 5 :: Alchemy: mixing things, and knowing what a powder, a smell or a bubbling bottle will do. Before they try. They have a good chance, and they know it; it is not done yet.
+alchemy/risky | Alchemy, it may well go wrong | 5 :: Before they try. The chance is poor: it may well go wrong, and they know it. They try all the same.
+alchemy/worked | Alchemy, it worked | 5 :: They have just done it, and it worked.
+alchemy/failed | Alchemy, it went wrong | 5 :: They have just tried, and it went wrong.
+animal-handling/likely | Animal Handling, it will probably work | 5 :: Animal Handling: knowing animals: calming, leading, feeding, reading them. Before they try. They have a good chance, and they know it; it is not done yet.
+animal-handling/risky | Animal Handling, it may well go wrong | 5 :: Before they try. The chance is poor: it may well go wrong, and they know it. They try all the same.
+animal-handling/worked | Animal Handling, it worked | 5 :: They have just done it, and it worked.
+animal-handling/failed | Animal Handling, it went wrong | 5 :: They have just tried, and it went wrong.
+artistry/likely | Artistry, it will probably work | 5 :: Artistry: singing, playing, dancing, acting or painting. Before they try. They have a good chance, and they know it; it is not done yet.
+artistry/risky | Artistry, it may well go wrong | 5 :: Before they try. The chance is poor: it may well go wrong, and they know it. They try all the same.
+artistry/worked | Artistry, it worked | 5 :: They have just done it, and it worked.
+artistry/failed | Artistry, it went wrong | 5 :: They have just tried, and it went wrong.
+athletics/likely | Athletics, it will probably work | 5 :: Athletics: a strong body: lifting, pushing, climbing, running, balancing. Before they try. They have a good chance, and they know it; it is not done yet.
+athletics/risky | Athletics, it may well go wrong | 5 :: Before they try. The chance is poor: it may well go wrong, and they know it. They try all the same.
+athletics/worked | Athletics, it worked | 5 :: They have just done it, and it worked.
+athletics/failed | Athletics, it went wrong | 5 :: They have just tried, and it went wrong.
+cooking/likely | Cooking, it will probably work | 5 :: Cooking: cooking: heat, salt, taste and smell, and knowing what can be eaten. Before they try. They have a good chance, and they know it; it is not done yet.
+cooking/risky | Cooking, it may well go wrong | 5 :: Before they try. The chance is poor: it may well go wrong, and they know it. They try all the same.
+cooking/worked | Cooking, it worked | 5 :: They have just done it, and it worked.
+cooking/failed | Cooking, it went wrong | 5 :: They have just tried, and it went wrong.
+crafting/likely | Crafting, it will probably work | 5 :: Crafting: building and mending with wood, rope and nails. Before they try. They have a good chance, and they know it; it is not done yet.
+crafting/risky | Crafting, it may well go wrong | 5 :: Before they try. The chance is poor: it may well go wrong, and they know it. They try all the same.
+crafting/worked | Crafting, it worked | 5 :: They have just done it, and it worked.
+crafting/failed | Crafting, it went wrong | 5 :: They have just tried, and it went wrong.
+doctor/likely | Doctor, it will probably work | 5 :: Doctor: healing: wounds, fevers, bones, bandages, medicine. Before they try. They have a good chance, and they know it; it is not done yet.
+doctor/risky | Doctor, it may well go wrong | 5 :: Before they try. The chance is poor: it may well go wrong, and they know it. They try all the same.
+doctor/worked | Doctor, it worked | 5 :: They have just done it, and it worked.
+doctor/failed | Doctor, it went wrong | 5 :: They have just tried, and it went wrong.
+intimidation/likely | Intimidation, it will probably work | 5 :: Intimidation: frightening with a look, a voice, a step nearer. Before they try. They have a good chance, and they know it; it is not done yet.
+intimidation/risky | Intimidation, it may well go wrong | 5 :: Before they try. The chance is poor: it may well go wrong, and they know it. They try all the same.
+intimidation/worked | Intimidation, it worked | 5 :: They have just done it, and it worked.
+intimidation/failed | Intimidation, it went wrong | 5 :: They have just tried, and it went wrong.
+leadership/likely | Leadership, it will probably work | 5 :: Leadership: taking charge: orders, a calm voice, being listened to. Before they try. They have a good chance, and they know it; it is not done yet.
+leadership/risky | Leadership, it may well go wrong | 5 :: Before they try. The chance is poor: it may well go wrong, and they know it. They try all the same.
+leadership/worked | Leadership, it worked | 5 :: They have just done it, and it worked.
+leadership/failed | Leadership, it went wrong | 5 :: They have just tried, and it went wrong.
+lore/likely | Lore, it will probably work | 5 :: Lore: knowing things out of books: old writing, legends, history. Before they try. They have a good chance, and they know it; it is not done yet.
+lore/risky | Lore, it may well go wrong | 5 :: Before they try. The chance is poor: it may well go wrong, and they know it. They try all the same.
+lore/worked | Lore, it worked | 5 :: They have just done it, and it worked.
+lore/failed | Lore, it went wrong | 5 :: They have just tried, and it went wrong.
+magic/likely | Magic, it will probably work | 5 :: Magic: a spell; what kind of magic the speaker has is not known. Before they try. They have a good chance, and they know it; it is not done yet.
+magic/risky | Magic, it may well go wrong | 5 :: Before they try. The chance is poor: it may well go wrong, and they know it. They try all the same.
+magic/worked | Magic, it worked | 5 :: They have just done it, and it worked.
+magic/failed | Magic, it went wrong | 5 :: They have just tried, and it went wrong.
+melee/likely | Melee, it will probably work | 5 :: Melee: hitting it, or a fight hand to hand; with what, or with bare hands, is not known. Before they try. They have a good chance, and they know it; it is not done yet.
+melee/risky | Melee, it may well go wrong | 5 :: Before they try. The chance is poor: it may well go wrong, and they know it. They try all the same.
+melee/worked | Melee, it worked | 5 :: They have just done it, and it worked.
+melee/failed | Melee, it went wrong | 5 :: They have just tried, and it went wrong.
+mining/likely | Mining, it will probably work | 5 :: Mining: digging and breaking stone, and knowing what rock and earth will do. Before they try. They have a good chance, and they know it; it is not done yet.
+mining/risky | Mining, it may well go wrong | 5 :: Before they try. The chance is poor: it may well go wrong, and they know it. They try all the same.
+mining/worked | Mining, it worked | 5 :: They have just done it, and it worked.
+mining/failed | Mining, it went wrong | 5 :: They have just tried, and it went wrong.
+nature/likely | Nature, it will probably work | 5 :: Nature: knowing plants, roots, soil and seasons. Before they try. They have a good chance, and they know it; it is not done yet.
+nature/risky | Nature, it may well go wrong | 5 :: Before they try. The chance is poor: it may well go wrong, and they know it. They try all the same.
+nature/worked | Nature, it worked | 5 :: They have just done it, and it worked.
+nature/failed | Nature, it went wrong | 5 :: They have just tried, and it went wrong.
+negotiation/likely | Negotiation, it will probably work | 5 :: Negotiation: bargaining and talking: what somebody wants, and what it is worth. Before they try. They have a good chance, and they know it; it is not done yet.
+negotiation/risky | Negotiation, it may well go wrong | 5 :: Before they try. The chance is poor: it may well go wrong, and they know it. They try all the same.
+negotiation/worked | Negotiation, it worked | 5 :: They have just done it, and it worked.
+negotiation/failed | Negotiation, it went wrong | 5 :: They have just tried, and it went wrong.
+ranged/likely | Ranged, it will probably work | 5 :: Ranged: a shot or a throw from far off, a sharp eye and a steady hand; with what is not known. Before they try. They have a good chance, and they know it; it is not done yet.
+ranged/risky | Ranged, it may well go wrong | 5 :: Before they try. The chance is poor: it may well go wrong, and they know it. They try all the same.
+ranged/worked | Ranged, it worked | 5 :: They have just done it, and it worked.
+ranged/failed | Ranged, it went wrong | 5 :: They have just tried, and it went wrong.
+roguery/likely | Roguery, it will probably work | 5 :: Roguery: sly fingers, locks, sneaking, cheating, a charming lie. Before they try. They have a good chance, and they know it; it is not done yet.
+roguery/risky | Roguery, it may well go wrong | 5 :: Before they try. The chance is poor: it may well go wrong, and they know it. They try all the same.
+roguery/worked | Roguery, it worked | 5 :: They have just done it, and it worked.
+roguery/failed | Roguery, it went wrong | 5 :: They have just tried, and it went wrong.
+smithing/likely | Smithing, it will probably work | 5 :: Smithing: working metal: bending, hammering, filing, knowing where it gives. Before they try. They have a good chance, and they know it; it is not done yet.
+smithing/risky | Smithing, it may well go wrong | 5 :: Before they try. The chance is poor: it may well go wrong, and they know it. They try all the same.
+smithing/worked | Smithing, it worked | 5 :: They have just done it, and it worked.
+smithing/failed | Smithing, it went wrong | 5 :: They have just tried, and it went wrong.
+spirit/likely | Spirit, it will probably work | 5 :: Spirit: a prayer, or calling on spirits; whose is not known. Before they try. They have a good chance, and they know it; it is not done yet.
+spirit/risky | Spirit, it may well go wrong | 5 :: Before they try. The chance is poor: it may well go wrong, and they know it. They try all the same.
+spirit/worked | Spirit, it worked | 5 :: They have just done it, and it worked.
+spirit/failed | Spirit, it went wrong | 5 :: They have just tried, and it went wrong.
+survival/likely | Survival, it will probably work | 5 :: Survival: living off the wild: tracks, snares, fire, knots, weather. Before they try. They have a good chance, and they know it; it is not done yet.
+survival/risky | Survival, it may well go wrong | 5 :: Before they try. The chance is poor: it may well go wrong, and they know it. They try all the same.
+survival/worked | Survival, it worked | 5 :: They have just done it, and it worked.
+survival/failed | Survival, it went wrong | 5 :: They have just tried, and it went wrong.
+tailoring/likely | Tailoring, it will probably work | 5 :: Tailoring: needle and thread: cutting, sewing, knotting cloth and leather. Before they try. They have a good chance, and they know it; it is not done yet.
+tailoring/risky | Tailoring, it may well go wrong | 5 :: Before they try. The chance is poor: it may well go wrong, and they know it. They try all the same.
+tailoring/worked | Tailoring, it worked | 5 :: They have just done it, and it worked.
+tailoring/failed | Tailoring, it went wrong | 5 :: They have just tried, and it went wrong.
+## leave | The squad is marching out of the fort on a job, and one of them calls something to the others. Anybody may be the one, by chance, so the speaker is not the leader and need not walk in front; nobody answers. It is a call that goes with setting off, loud enough for everybody, and it is about what the moment tells of this job, seen by exactly this person: named or not, whoever hears it knows what it is about. Everything the moment doesn't tell is not known: the place, the enemy, the client, the weather, the season, the risk, what the speaker or anybody else fights with or is good at. They are not there yet, so nobody sees it: they know it, have heard of it, look forward to it or dread it.
+land/desert | To the desert | 5 :: They are off to the desert: sand and dunes, a hot sun, cold nights, hardly any water.
+land/forest | To the forest | 5 :: They are off to the forest: trees and more trees, shade, roots, moss and birds.
+land/hills | To the hills | 5 :: They are off to the hills: green slopes, up and down all day, wide views, sheep.
+land/jungle | To the jungle | 5 :: They are off to the jungle: hot and wet, thick green leaves, creepers, insects, strange noises.
+land/marsh | To the marsh | 5 :: They are off to the marsh: mud, reeds, black water, wet feet, midges and frogs.
+land/mountains | To the mountains | 5 :: They are off to the mountains: steep paths, rock, thin cold air, long drops.
+land/plains | To the plains | 5 :: They are off to the plains: flat grass to the edge of the sky, wind, a long straight walk.
+land/riverlands | To the riverlands | 5 :: They are off to the riverlands: rivers and streams, bridges and fords, green banks, mills and fields.
+land/savanna | To the savanna | 5 :: They are off to the savanna: tall dry grass, a few lone trees, heat, herds and lions.
+land/taiga | To the taiga | 5 :: They are off to the taiga: dark pines without end, snow for half the year, wolves, quiet.
+land/tundra | To the tundra | 5 :: They are off to the tundra: open frozen ground, snow and wind, hardly a bush.
+land/volcanic | To volcanic land | 5 :: They are off to volcanic land: black rock, ash, smoke, hot ground, glowing lava.
+land/wasteland | To the wasteland | 5 :: They are off to the wasteland: grey, dead ground, old battlefields and broken walls, nothing growing.
+land/waterside | To the waterside | 5 :: They are off to the waterside: a shore with waves, wet sand, wind, salt air, gulls and boats.
+mod/blood-moon | Blood moon | 3 :: A blood-red moon stands over all the land this week. Every enemy is much harder to kill under it, and every job pays better.
+mod/bounty-on-an-enemy | A bounty on the enemy | 3 :: Somebody has put a bounty on just the enemies this job is about, so it pays much more gold. Which enemies is not known.
+mod/dread-fog | Dread fog | 3 :: A dreadful fog lies over all the land this week. It eats at people: the squad will reach the fight with half its strength gone. The reward is twice as big.
+mod/enemy-on-the-rise | An enemy on the rise | 3 :: The enemies this job is about are on the rise: there are more of them about, stronger than usual, and the reward is bigger. Which enemies is not known.
+mod/faction-s-region | In one of the great lands | 3 :: The job lies in the home country of one of the great lands, and doing it well makes that land think better of the company. Which land is not known.
+mod/land-in-danger | A land in danger | 3 :: The part of the country they are off to is in danger: the enemies there are stronger than usual, and the reward is bigger. Which part is not known.
+mod/land-s-good-week | A good week there | 3 :: The part of the country they are off to is having a very good week: everybody there has money, and the job pays much more gold. Which part is not known.
+mod/ambush | Ambush | 3 :: Word is: the enemies lie in wait somewhere and will fall on the squad before it is ready. Which enemies is not known.
+mod/ethereal | Ethereal | 3 :: Word is: the enemies are half made of mist: blades, fists and arrows go halfway through them. Which enemies is not known.
+mod/fast | Fast | 3 :: Word is: the enemies are terribly quick: two blows from them for every one of anybody else. Which enemies is not known.
+mod/fire-touched | Fire-touched | 3 :: Word is: the enemies have fire in them, and every blow of theirs burns. Which enemies is not known.
+mod/frenzied | Frenzied | 3 :: Word is: the enemies are in a mad frenzy and strike twice as fast as anybody should. Which enemies is not known.
+mod/frost-touched | Frost-touched | 3 :: Word is: the enemies have frost in them, and every blow of theirs freezes. Which enemies is not known.
+mod/herculean | Herculean | 3 :: Word is: the enemies are monstrously strong: each blow of theirs is worth two. Which enemies is not known.
+mod/hex-skinned | Hex-skinned | 3 :: Word is: a dark hex lies on the enemies' skin and swallows part of every blow until it is broken. Which enemies is not known.
+mod/iron-skinned | Iron-skinned | 3 :: Word is: the enemies' skin is hard as iron and stops part of every blow until it is broken. Which enemies is not known.
+mod/ironclad | Ironclad | 3 :: Word is: the enemies are in heavy armour from head to foot, so every blow does half. Which enemies is not known.
+mod/mirrored | Mirrored | 3 :: Word is: the enemies throw magic and prayers back: whoever casts something at them gets part of it in the face. Which enemies is not known.
+mod/poisonous | Poisonous | 3 :: Word is: the enemies are poisonous, and one scratch goes on hurting. Which enemies is not known.
+mod/radiant-skinned | Radiant-skinned | 3 :: Word is: a holy light lies on the enemies' skin and stops part of every blow until it is broken. Which enemies is not known.
+mod/regenerating | Regenerating | 3 :: Word is: the enemies' wounds close by themselves, all the time. Which enemies is not known.
+mod/resistant | Resistant | 3 :: Word is: the enemies shrug off half of whatever is done to them. Which enemies is not known.
+mod/storm-touched | Storm-touched | 3 :: Word is: the enemies have lightning in them, and every blow of theirs is a shock. Which enemies is not known.
+mod/strong | Strong | 3 :: Word is: the enemies hit much harder than others. Which enemies is not known.
+mod/thorns | Thorns | 3 :: Word is: the enemies are covered in thorns: whoever strikes or shoots them gets hurt too. Which enemies is not known.
+mod/tough | Tough | 3 :: Word is: the enemies are very tough and take twice as long to bring down. Which enemies is not known.
+mod/undying | Undying | 3 :: Word is: the enemies get up again once after they are killed, as good as new. Which enemies is not known.
+mod/vampiric | Vampiric | 3 :: Word is: the enemies drink life: what they take from the squad makes them whole again. Which enemies is not known.
+odd/alchemy | An odd job for Alchemy | 3 :: An odd job: it can only be done well by people who are good at mixing things, and knowing what a powder, a smell or a bubbling bottle will do. Everybody else is of little use on it, however well they fight. Whether the speaker is good at it is not known.
+odd/animal-handling | An odd job for Animal Handling | 3 :: An odd job: it can only be done well by people who are good at knowing animals: calming, leading, feeding, reading them. Everybody else is of little use on it, however well they fight. Whether the speaker is good at it is not known.
+odd/artistry | An odd job for Artistry | 3 :: An odd job: it can only be done well by people who are good at singing, playing, dancing, acting or painting. Everybody else is of little use on it, however well they fight. Whether the speaker is good at it is not known.
+odd/athletics | An odd job for Athletics | 3 :: An odd job: it can only be done well by people who are good at a strong body: lifting, pushing, climbing, running, balancing. Everybody else is of little use on it, however well they fight. Whether the speaker is good at it is not known.
+odd/cooking | An odd job for Cooking | 3 :: An odd job: it can only be done well by people who are good at cooking: heat, salt, taste and smell, and knowing what can be eaten. Everybody else is of little use on it, however well they fight. Whether the speaker is good at it is not known.
+odd/crafting | An odd job for Crafting | 3 :: An odd job: it can only be done well by people who are good at building and mending with wood, rope and nails. Everybody else is of little use on it, however well they fight. Whether the speaker is good at it is not known.
+odd/doctor | An odd job for Doctor | 3 :: An odd job: it can only be done well by people who are good at healing: wounds, fevers, bones, bandages, medicine. Everybody else is of little use on it, however well they fight. Whether the speaker is good at it is not known.
+odd/intimidation | An odd job for Intimidation | 3 :: An odd job: it can only be done well by people who are good at frightening with a look, a voice, a step nearer. Everybody else is of little use on it, however well they fight. Whether the speaker is good at it is not known.
+odd/leadership | An odd job for Leadership | 3 :: An odd job: it can only be done well by people who are good at taking charge: orders, a calm voice, being listened to. Everybody else is of little use on it, however well they fight. Whether the speaker is good at it is not known.
+odd/lore | An odd job for Lore | 3 :: An odd job: it can only be done well by people who are good at knowing things out of books: old writing, legends, history. Everybody else is of little use on it, however well they fight. Whether the speaker is good at it is not known.
+odd/mining | An odd job for Mining | 3 :: An odd job: it can only be done well by people who are good at digging and breaking stone, and knowing what rock and earth will do. Everybody else is of little use on it, however well they fight. Whether the speaker is good at it is not known.
+odd/nature | An odd job for Nature | 3 :: An odd job: it can only be done well by people who are good at knowing plants, roots, soil and seasons. Everybody else is of little use on it, however well they fight. Whether the speaker is good at it is not known.
+odd/negotiation | An odd job for Negotiation | 3 :: An odd job: it can only be done well by people who are good at bargaining and talking: what somebody wants, and what it is worth. Everybody else is of little use on it, however well they fight. Whether the speaker is good at it is not known.
+odd/roguery | An odd job for Roguery | 3 :: An odd job: it can only be done well by people who are good at sly fingers, locks, sneaking, cheating, a charming lie. Everybody else is of little use on it, however well they fight. Whether the speaker is good at it is not known.
+odd/smithing | An odd job for Smithing | 3 :: An odd job: it can only be done well by people who are good at working metal: bending, hammering, filing, knowing where it gives. Everybody else is of little use on it, however well they fight. Whether the speaker is good at it is not known.
+odd/survival | An odd job for Survival | 3 :: An odd job: it can only be done well by people who are good at living off the wild: tracks, snares, fire, knots, weather. Everybody else is of little use on it, however well they fight. Whether the speaker is good at it is not known.
+odd/tailoring | An odd job for Tailoring | 3 :: An odd job: it can only be done well by people who are good at needle and thread: cutting, sewing, knotting cloth and leather. Everybody else is of little use on it, however well they fight. Whether the speaker is good at it is not known.
+odd/catfolk | An odd job for catfolk | 3 :: An odd job: the client wants it done by catfolk, the sly and quick people with cat ears and tails from the desert market. Anybody else is of little use on it. Whether the speaker is one of them, and who in the squad is, is not known.
+odd/dragonkin | An odd job for dragonkin | 3 :: An odd job: the client wants it done by dragonkin, the big, proud people with horns and scales from the mountain vaults. Anybody else is of little use on it. Whether the speaker is one of them, and who in the squad is, is not known.
+odd/easterner | An odd job for Easterners | 3 :: An odd job: the client wants it done by Easterners, the learned, disciplined people of the old Empire. Anybody else is of little use on it. Whether the speaker is one of them, and who in the squad is, is not known.
+odd/elf | An odd job for elves | 3 :: An odd job: the client wants it done by elves, the proud, quiet people of the great trees who live for centuries. Anybody else is of little use on it. Whether the speaker is one of them, and who in the squad is, is not known.
+odd/northerner | An odd job for Northerners | 3 :: An odd job: the client wants it done by Northerners, the tough people of the snow and the longships. Anybody else is of little use on it. Whether the speaker is one of them, and who in the squad is, is not known.
+odd/orc | An odd job for orcs | 3 :: An odd job: the client wants it done by orcs, the big, loud, strong people of the Horde. Anybody else is of little use on it. Whether the speaker is one of them, and who in the squad is, is not known.
+odd/southerner | An odd job for Southerners | 3 :: An odd job: the client wants it done by Southerners, the warm, loud sailors of the Isles. Anybody else is of little use on it. Whether the speaker is one of them, and who in the squad is, is not known.
+odd/westerner | An odd job for Westerners | 3 :: An odd job: the client wants it done by Westerners, the people of castles, knights and ranks. Anybody else is of little use on it. Whether the speaker is one of them, and who in the squad is, is not known.
+odd/wolfkin | An odd job for wolfkin | 3 :: An odd job: the client wants it done by wolfkin, the people with wolf ears and tails who live as a pack. Anybody else is of little use on it. Whether the speaker is one of them, and who in the squad is, is not known.
+at/skull-island | Skull island | 1 :: A jungle island under a mountain shaped like a skull. The enemies there: sailors and raiders of the Southern Isles.
+at/the-abyss | The Abyss | 1 :: A bottomless black chasm where broken pieces of burned cities hang in thick red fog. The enemies there: demons.
+at/the-alchemists-laboratory | The alchemist's laboratory | 1 :: A wrecked laboratory with smashed glass tanks and bright slime dripping down the shelves. The enemies there: slimes.
+at/the-ancestor-mound | The ancestor mound | 1 :: A huge earth mound with carved posts on top and a stone doorway into rooms of drums, bones and painted masks. The enemies there: a wild tribe.
+at/the-ancestors-hunting-grounds | The ancestors' hunting grounds | 1 :: Endless golden grassland under a night sky, where herds of glowing animals run. The enemies there: a wild tribe.
+at/the-ant-fort | The ant fort | 1 :: An old fort hollowed out by giant ants, with round tunnels through every wall. The enemies there: insects.
+at/the-ash-waste | The ash waste | 1 :: A grey desert under falling ash, where chained captives break rocks beside glowing cracks. The enemies there: demons.
+at/the-auction-house | The auction house | 1 :: A round hall of carved wood, with rings of rugs and low tables around a small golden stage. The enemies there: the knives of the Catfolk Bazaar.
+at/the-bamboo-forest | The bamboo forest | 1 :: A tall green bamboo forest with a stone path, small bridges and a wooden teahouse. The enemies there: guards of the Eastern Empire.
+at/the-beacon-tower | The beacon tower | 1 :: A round tower of rough stones on a bare hill, with a tall blue spirit flame burning on top. The enemies there: spirits.
+at/the-bear-temple | The bear temple | 1 :: A mossy forest temple built around a stone bear as tall as a tower. The enemies there: beasts.
+at/the-bell-temple | The bell temple | 1 :: A wooden hill temple with bells of every size hanging from its roofs and trees. The enemies there: spirits.
+at/the-besieged-city | The besieged city | 1 :: A walled city under attack, with broken gates, burning roofs and ladders against its walls. The enemies there: soldiers.
+at/the-black-courthouse | The black courthouse | 1 :: A stern courthouse of black stone, with a high judge's bench and iron cages for the accused. The enemies there: devils.
+at/the-black-iron-keep | The black iron keep | 1 :: A fortress of black iron spikes and hanging chains, with a great forge in its yard. The enemies there: demons.
+at/the-black-woods | The black woods | 1 :: A forest of black pines around an old hunting lodge full of trophies. The enemies there: vampires.
+at/the-blood-cellars | The blood cellars | 1 :: Old brick wine cellars under a city, with coffins lying between the huge barrels. The enemies there: vampires.
+at/the-blossom-temple | The blossom temple | 1 :: A quiet red temple on a hill covered in pink cherry trees. The enemies there: guards of the Eastern Empire.
+at/the-blue-grotto | The blue grotto | 1 :: Sea caves full of glowing blue water, big enough to sail into. The enemies there: sailors and raiders of the Southern Isles.
+at/the-boar-racetrack | The boar racetrack | 1 :: A dusty round track with log stands, and pens of giant boars behind it. The enemies there: warriors of the Orc Horde.
+at/the-boarded-up-church | The boarded-up church | 1 :: A big old church with planks nailed over its doors and windows, and a tower and crypt full of barricades. The enemies there: zombies.
+at/the-boat-town | The boat town | 1 :: A town of boats and rafts tied together, joined by planks and shaded by colourful sails. The enemies there: sailors and raiders of the Southern Isles.
+at/the-boiling-lake | The boiling lake | 1 :: A steaming red lake with geysers, yellow sulphur shores and rocks like horns. The enemies there: demons.
+at/the-border-wall | The border wall | 1 :: A snowy mountain pass closed by one huge stone wall, with a tall iron gate and cannons along its top. The enemies there: soldiers.
+at/the-brewery-town | The brewery town | 1 :: A snowy timber town built around a big brewery, with stacked barrels and loud beer halls. The enemies there: warriors of the Northern Jarldom.
+at/the-burial-mounds | The burial mounds | 1 :: A dark old forest full of grassy burial mounds, their stone doors standing open. The enemies there: skeletons.
+at/the-buried-colossus | The buried colossus | 1 :: A giant bronze machine man half sunk in the desert, with ladders and doors leading inside. The enemies there: clockwork machines.
+at/the-burned-wizards-college | The burned wizards' college | 1 :: A great old college of magic burned to a shell, with charred lecture halls and spells still sparking. The enemies there: inquisitors.
+at/the-burning-forest | The burning forest | 1 :: A forest that never stops burning, with black trunks and glowing ash underfoot. The enemies there: demons.
+at/the-cage-temple | The cage temple | 1 :: A white hilltop temple turned into a prison, with iron cages hung between its pillars. The enemies there: slavers.
+at/the-canal-palaces | The canal palaces | 1 :: Rich old palaces rising straight out of dark canals, with black boats at their doors. The enemies there: devils.
+at/the-candy-land | The candy land | 1 :: A land of gingerbread houses, candy trees and rivers of bright syrup. The enemies there: slimes.
+at/the-canyon-lands | The canyon lands | 1 :: A maze of deep red canyons with narrow paths, caves and dry riverbeds. The enemies there: beasts.
+at/the-captured-fort | The captured fort | 1 :: An old stone fort taken over by orcs and goblins, and covered in their spikes, rags and tents. The enemies there: greenskins.
+at/the-caravan-pass | The caravan pass | 1 :: A high windy pass with a walled rest stop for traders, full of yaks, bales and tea fires. The enemies there: the knives of the Catfolk Bazaar.
+at/the-carved-cliffs | The carved cliffs | 1 :: A deep green gorge with rows of stone monsters cut into both walls. The enemies there: gargoyles.
+at/the-catacombs | The catacombs | 1 :: Narrow tunnels under a city, their walls stacked from floor to roof with skulls and bones. The enemies there: skeletons.
+at/the-cathedral-spires | The cathedral spires | 1 :: A huge dark cathedral with coloured windows, bell towers and stone monsters along its roof. The enemies there: gargoyles.
+at/the-cave-of-wonders | The cave of wonders | 1 :: A glittering desert cave where the trees grow jewels for fruit, with one old lamp on a high rock. The enemies there: the knives of the Catfolk Bazaar.
+at/the-charcoal-woods | The charcoal woods | 1 :: A dry red pine forest full of smoking charcoal mounds, with small stone fire shrines along its paths. The enemies there: dragonkin guards of the Dragon Throne.
+at/the-city-of-gears | The city of gears | 1 :: A half-ruined brass city where gears still turn under the streets. The enemies there: clockwork machines.
+at/the-city-of-gold | The city of gold | 1 :: A hidden jungle city of stepped temples, with gold on its roofs, doors and statues. The enemies there: a wild tribe.
+at/the-city-of-hell | The city of hell | 1 :: A proud red city under a burning sky, with iron towers, wide stairs and fountains of fire. The enemies there: devils.
+at/the-clay-army-tomb | The clay army tomb | 1 :: An emperor's underground tomb, with thousands of painted clay soldiers standing in rows. The enemies there: guards of the Eastern Empire.
+at/the-clay-pits | The clay pits | 1 :: Wide pits of wet grey clay with wooden cranes and rows of half-made clay men. The enemies there: golems.
+at/the-cliff-city | The cliff city | 1 :: A city of houses and temples cut into red canyon walls, joined by ladders. The enemies there: a wild tribe.
+at/the-cliff-watchtowers | The cliff watchtowers | 1 :: A row of old watchtowers along a cliff edge, joined by narrow stone bridges high in the air. The enemies there: gargoyles.
+at/the-cloud-monastery | The cloud monastery | 1 :: A white monastery on a peak above the clouds, its courtyards joined by thin stone bridges. The enemies there: celestials.
+at/the-cold-morgue | The cold morgue | 1 :: Whitewashed cellars under a city, where covered bodies lie on rows of stone tables. The enemies there: zombies.
+at/the-court-of-heaven | The court of heaven | 1 :: A huge open court of white marble on top of the clouds, with tall thrones in a half circle. The enemies there: celestials.
+at/the-crossroads | The crossroads | 1 :: A lonely crossroads on a dry plain, with a gallows tree, an old inn and a small graveyard. The enemies there: devils.
+at/the-crusade-camp | The crusade camp | 1 :: A dusty plain crowded with tall white banners, wooden chapels on wheels and a burning mountain of books. The enemies there: inquisitors.
+at/the-crypt | The crypt | 1 :: A tall dark chapel above deep burial rooms, with stone knights lying on their tombs. The enemies there: skeletons.
+at/the-crystal-caves | The crystal caves | 1 :: Bright caves full of clear crystals as big as trees. The enemies there: celestials.
+at/the-cult-leaders-manor | The cult leader's manor | 1 :: A rich country manor with animal-shaped hedges, fine salons and a secret altar room. The enemies there: cultists.
+at/the-cursed-city | The cursed city | 1 :: A ruined black city with crooked towers and fire glowing in the cracks of its streets. The enemies there: demons.
+at/the-cursed-fishing-village | The cursed fishing village | 1 :: A grey, rainy village of leaning houses and slimy piers, with nets hung over everything. The enemies there: tentacled things from beyond the world.
+at/the-dark-carnival | The dark carnival | 1 :: A carnival of black and red tents in a dead forest, with a slow carousel and crooked game stalls. The enemies there: devils.
+at/the-dark-convent | The dark convent | 1 :: A walled convent with a black cloister, locked cells and one huge red window. The enemies there: vampires.
+at/the-dark-elf-city | The dark elf city | 1 :: A black city of thin towers in a huge cave, lit by purple lamps. The enemies there: wardens of the Elven Woods.
+at/the-dead-village | The dead village | 1 :: A rotting farm village with boarded windows, overturned carts and muddy footprints leading out of every door. The enemies there: zombies.
+at/the-demon-bazaar | The demon bazaar | 1 :: A market of red tents under a burning sky, where slavers sell chained people to demons. The enemies there: slavers.
+at/the-desert-fort | The desert fort | 1 :: A square mud-brick fort standing alone in the dunes, with a flag on its tower. The enemies there: soldiers.
+at/the-desert-inn | The desert inn | 1 :: A walled inn for caravans, alone in moonlit dunes, with every window sealed. The enemies there: vampires.
+at/the-dragon-graveyard | The dragon graveyard | 1 :: A rocky valley of enormous dragon skeletons, lying in broken stone tombs. The enemies there: dragonkin guards of the Dragon Throne.
+at/the-dragon-nests | The dragon nests | 1 :: A forest of enormous trees, with dragon nests as big as houses in their tops. The enemies there: dragons.
+at/the-dragon-palace | The dragon palace | 1 :: A gilded palace on a black rock, with doors and halls high enough for dragons. The enemies there: dragonkin guards of the Dragon Throne.
+at/the-dragon-stairs | The dragon stairs | 1 :: A stone stair of a thousand steps up a snowy mountain, with a guardhouse at every turn. The enemies there: dragonkin guards of the Dragon Throne.
+at/the-dragons-castle | The dragon's castle | 1 :: A great scorched castle with no roof, and a dragon's nest in its main hall. The enemies there: dragons.
+at/the-dragons-peak | The dragon's peak | 1 :: A bare black mountain peak, burned and clawed, with a dragon's roost at the top. The enemies there: dragons.
+at/the-dream-temple | The dream temple | 1 :: A temple floating in pink clouds, with stairs that lead nowhere, giant candles and huge closed eyes in its walls. The enemies there: cultists.
+at/the-dried-up-sea | The dried-up sea | 1 :: A cracked white sea bed with stranded ships, whale bones and a few last deep pools. The enemies there: mermen.
+at/the-drowned-temple | The drowned temple | 1 :: A half-sunken marble temple overgrown with coral, with the tide washing through its halls and dry air under its domes. The enemies there: mermen.
+at/the-drowning-cove | The drowning cove | 1 :: A dark cove where stone steps go down into the sea between dripping altars. The enemies there: cultists.
+at/the-drum-temple | The drum temple | 1 :: A round temple of hides and tusks, with drums taller than a man along its walls. The enemies there: warriors of the Orc Horde.
+at/the-dungeons | The dungeons | 1 :: Dark cells, chain rooms and narrow stairs deep under a city, lit by glowing coals. The enemies there: inquisitors.
+at/the-dwarf-city | The dwarf city | 1 :: A vast old underground city of square pillars, stone bridges and cold forges, guarded by machines. The enemies there: clockwork machines.
+at/the-dyers-town | The dyers' town | 1 :: A steep town of stairs and balconies, with long coloured cloths drying across every street. The enemies there: the knives of the Catfolk Bazaar.
+at/the-egg-beach | The egg beach | 1 :: A grey beach covered with thousands of insect eggs and wide burrow holes. The enemies there: insects.
+at/the-elder-ruins | The elder ruins | 1 :: Tilted ruins of huge black stones on the edge of a bottomless crack. The enemies there: tentacled things from beyond the world.
+at/the-empty-abbey | The empty abbey | 1 :: A cold old abbey white with frost, its chapel full of candles that nobody lit. The enemies there: ghosts.
+at/the-empty-village | The empty village | 1 :: A village of thatched cottages with every door open, dinner still on the tables and nobody there. The enemies there: fairy folk.
+at/the-enchanters-mansion | The enchanters' mansion | 1 :: A grand mansion of purple carpets and tall mirrors, with captured kings, queens and dancers lined up along its halls. The enemies there: ensorcelled thralls.
+at/the-endless-battlefield | The endless battlefield | 1 :: A muddy battlefield that never ends, full of smoke, torn flags and broken siege towers. The enemies there: soldiers.
+at/the-endless-street | The endless street | 1 :: One long street of broken houses and crooked lamp posts that never ends, under a sickly green sky. The enemies there: zombies.
+at/the-fairy-chimneys | The fairy chimneys | 1 :: A dry valley of tall, thin rocks with pointed caps, and little doors and windows cut into them. The enemies there: fairy folk.
+at/the-fairy-garden | The fairy garden | 1 :: A garden of flowers as tall as houses, with a thorny rose maze and butterflies as big as horses. The enemies there: fairy folk.
+at/the-fairy-woods | The fairy woods | 1 :: A mossy old wood with rings of red mushrooms, tiny lanterns and little doors in the tree trunks. The enemies there: fairy folk.
+at/the-fallen-star | The fallen star | 1 :: A huge crater in the desert, with a glowing purple rock from the sky at its bottom. The enemies there: tentacled things from beyond the world.
+at/the-fallen-tree-city | The fallen tree city | 1 :: An empty elf city carved inside one fallen tree as long as a town. The enemies there: wardens of the Elven Woods.
+at/the-farmstead | The farmstead | 1 :: A lonely farm with smashed fences, a torn-open barn and empty sheepfolds. The enemies there: beasts.
+at/the-festival-village | The festival village | 1 :: A village in the middle of its yearly festival, with a maypole, bonfires and gifts for the spirits at every door. The enemies there: spirits.
+at/the-field-of-swords | The field of swords | 1 :: A quiet green hill where hundreds of old swords stand in the ground around a small white chapel. The enemies there: knights and soldiers of the Western Kingdom.
+at/the-fighting-monks-temple | The fighting monks' temple | 1 :: A red mountain temple with a wide stone training yard, wooden posts and long stairs down the cliff. The enemies there: guards of the Eastern Empire.
+at/the-fire-temple | The fire temple | 1 :: A dark stone temple around a deep bowl of fire that never goes out. The enemies there: dragonkin guards of the Dragon Throne.
+at/the-flooded-mangroves | The flooded mangroves | 1 :: A warm swamp of mangrove trees, with huts and walkways built on their high roots. The enemies there: mermen.
+at/the-flooded-mine | The flooded mine | 1 :: An old mine half full of black water, with rotten ladders and small rowing boats. The enemies there: ghosts.
+at/the-flooded-ruins | The flooded ruins | 1 :: Fallen temples and broken towers standing in thick green slime, with bright jelly dripping from every arch. The enemies there: slimes.
+at/the-flying-castle | The flying castle | 1 :: A white castle on a floating rock, with waterfalls pouring off its edges into the clouds. The enemies there: celestials.
+at/the-forbidden-library | The forbidden library | 1 :: A dark, endless library whose stairs and bookshelves bend in impossible directions. The enemies there: tentacled things from beyond the world.
+at/the-forest-camp | The forest camp | 1 :: A tidy army camp in a pine clearing, with straight rows of tents around a parade ground. The enemies there: soldiers.
+at/the-forest-of-four-seasons | The forest of four seasons | 1 :: One forest where spring, summer, autumn and winter stand side by side. The enemies there: wardens of the Elven Woods.
+at/the-fountain-of-youth | The fountain of youth | 1 :: A white marble fountain in a quiet birch wood, its glowing water spilling into round, still pools. The enemies there: wardens of the Elven Woods.
+at/the-frozen-battlefield | The frozen battlefield | 1 :: An old battlefield under snow and ice, with spears, banners and frozen soldiers sticking out. The enemies there: skeletons.
+at/the-frozen-fjord | The frozen fjord | 1 :: A narrow, half-frozen bay between steep snowy mountains, with boats stuck in the ice. The enemies there: mermen.
+at/the-frozen-quarry | The frozen quarry | 1 :: A deep snowy pit with ropes, cranes and cut blocks of stone and ice. The enemies there: slavers.
+at/the-galley-docks | The galley docks | 1 :: A long stone quay with big rowing ships, piles of chain and cages waiting to be loaded. The enemies there: slavers.
+at/the-gambling-house | The gambling house | 1 :: A grand house full of red carpets, dice tables and crystal lamps. The enemies there: devils.
+at/the-garden-of-thralls | The garden of thralls | 1 :: A walled garden of clipped hedges and purple roses, where thralls in collars stand as still as statues. The enemies there: ensorcelled thralls.
+at/the-genies-palace | The genie's palace | 1 :: A palace of golden domes among the dunes, with silk curtains, blue smoke and giant oil lamps. The enemies there: the knives of the Catfolk Bazaar.
+at/the-ghost-ship | The ghost ship | 1 :: A huge old sailing ship with torn sails and seaweed on its decks, tied up in a foggy, dead harbour. The enemies there: ghosts.
+at/the-ghost-town | The ghost town | 1 :: A dried-up desert town with creaking doors, an empty inn and sand in every house. The enemies there: ghosts.
+at/the-giant-beanstalk | The giant beanstalk | 1 :: A beanstalk as thick as a tower, climbing up past green cliffs into the clouds. The enemies there: plants.
+at/the-giant-birds-nest | The giant bird's nest | 1 :: A nest of whole tree trunks on a sharp mountain peak, with feathers as long as boats. The enemies there: beasts.
+at/the-giant-chessboard | The giant chessboard | 1 :: An endless black and white chessboard, with stone chess pieces as tall as towers. The enemies there: golems.
+at/the-giant-greenhouse | The giant greenhouse | 1 :: A glass hall as big as a palace, whose plants have broken the panes and grown over every path. The enemies there: plants.
+at/the-giants-bridge | The giants' bridge | 1 :: A massive stone bridge over a misty gorge, with a gatehouse at each end and rooms inside its pillars. The enemies there: golems.
+at/the-giants-castle | The giants' castle | 1 :: The ruined castle of giants, with tables as high as houses and hide huts on the floor below. The enemies there: a wild tribe.
+at/the-gladiator-school | The gladiator school | 1 :: A crumbling old school for gladiators, with a sand yard, wooden dummies and rows of small cells. The enemies there: slavers.
+at/the-glass-desert | The glass desert | 1 :: A desert melted into smooth green glass, with frozen waves and sharp glass spikes. The enemies there: dragons.
+at/the-glass-palace | The glass palace | 1 :: A palace of thin coloured glass, as bright as butterfly wings, in the middle of a flower meadow. The enemies there: fairy folk.
+at/the-goblin-caves | The goblin caves | 1 :: A hollow hill full of round goblin holes, ladders and sagging rope bridges. The enemies there: greenskins.
+at/the-goblin-cliff | The goblin cliff | 1 :: A high snowy cliff covered in crooked goblin huts, joined by ladders and rope lifts, with a log wall at its foot. The enemies there: greenskins.
+at/the-gold-vaults | The gold vaults | 1 :: Long polished halls cut into the rock, with arched bronze doors and rows of open gold chests. The enemies there: dragonkin guards of the Dragon Throne.
+at/the-golden-dragon-temple | The golden dragon temple | 1 :: A rich temple on the slope of a volcano, around a golden dragon statue as big as a house. The enemies there: dragons.
+at/the-goldsmiths-town | The goldsmiths' town | 1 :: A rich hill town of smoking chimneys, with a glowing goldsmith's workshop at every door. The enemies there: dragonkin guards of the Dragon Throne.
+at/the-golem-village | The golem village | 1 :: A tidy stone village built for giants, with doors, benches and wells three times the usual size. The enemies there: golems.
+at/the-great-clock | The great clock | 1 :: The inside of a clock as big as a city, with gears for floors and a swinging pendulum. The enemies there: clockwork machines.
+at/the-great-dam | The great dam | 1 :: A high stone dam across a river, with water wheels and pump halls inside it. The enemies there: clockwork machines.
+at/the-great-flower | The great flower | 1 :: The inside of a flower as big as a palace, with soft pink walls and golden stalks like pillars. The enemies there: plants.
+at/the-great-hive | The great hive | 1 :: The inside of a beehive as big as a city, with golden wax walls and pools of honey. The enemies there: insects.
+at/the-great-sphinx | The great sphinx | 1 :: A colossal stone cat lying in the desert, with market tents between its paws and doors in its chest. The enemies there: the knives of the Catfolk Bazaar.
+at/the-great-steppe | The great steppe | 1 :: A sea of tall grass with hundreds of round felt tents and herds of giant boars. The enemies there: warriors of the Orc Horde.
+at/the-great-wall | The great wall | 1 :: An endless stone wall running over dry hills, with a watchtower on every ridge. The enemies there: guards of the Eastern Empire.
+at/the-great-warship | The great warship | 1 :: A huge sailing ship out at sea, with golden carvings, three cannon decks and a forest of ropes and masts. The enemies there: sailors and raiders of the Southern Isles.
+at/the-great-whirlpool | The great whirlpool | 1 :: A giant whirlpool standing open in a black sea, with wet stone ledges and huge tentacles in its walls of water. The enemies there: tentacled things from beyond the world.
+at/the-hall-of-heroes | The hall of heroes | 1 :: A golden feast hall without end, roofed with shields and full of long tables. The enemies there: warriors of the Northern Jarldom.
+at/the-hall-of-sins | The hall of sins | 1 :: White halls without end, lined with desks, sealed doors and shelves of black books. The enemies there: inquisitors.
+at/the-hanging-gardens | The hanging gardens | 1 :: A white hill city whose terraces overflow with flowers, trees and little waterfalls. The enemies there: celestials.
+at/the-harbour-town | The harbour town | 1 :: A busy port town with half its streets under water, where people walk on planks and row from door to door. The enemies there: mermen.
+at/the-haunted-castle | The haunted castle | 1 :: A dusty castle lit by blue candles, where every table is still set for a feast. The enemies there: ghosts.
+at/the-haunted-manor | The haunted manor | 1 :: An old manor in foggy woods, with a wild garden and a family graveyard. The enemies there: ghosts.
+at/the-hawk-cliffs | The hawk cliffs | 1 :: High windy cliffs with wooden ledges, ladders and big nests for hunting hawks. The enemies there: hunters of the Wolfkin Tribes.
+at/the-hidden-valley | The hidden valley | 1 :: A green valley between snowy mountains, with slim white houses beside its waterfalls. The enemies there: wardens of the Elven Woods.
+at/the-hillfort | The hillfort | 1 :: A steep green hill ringed with log walls, with painted totem poles at each gate. The enemies there: a wild tribe.
+at/the-hoard-cavern | The hoard cavern | 1 :: A vast cave with hills of gold coins, crowns and armour. The enemies there: dragons.
+at/the-holy-grotto | The holy grotto | 1 :: A chain of mossy caves with clear springs, and little offerings on every ledge. The enemies there: spirits.
+at/the-holy-lake | The holy lake | 1 :: A still lake with hundreds of tiny candle boats, and a wooden shrine on an island. The enemies there: spirits.
+at/the-hot-springs | The hot springs | 1 :: Steaming blue pools between snowy black rocks, with log bathhouses beside them. The enemies there: warriors of the Northern Jarldom.
+at/the-howling-rock | The howling rock | 1 :: A flat rock on a bare hilltop under the full moon, with bone charms on poles and a ring of dens below. The enemies there: hunters of the Wolfkin Tribes.
+at/the-hungry-oasis | The hungry oasis | 1 :: A desert pool hidden inside a thicket of huge meat-eating plants. The enemies there: plants.
+at/the-hunting-woods | The hunting woods | 1 :: A bright birch forest with fallen trunks, ferns and wide animal trails. The enemies there: beasts.
+at/the-hypnotists-temple | The hypnotist's temple | 1 :: A round hilltop temple with purple spirals on every wall, where thralls stare at a giant swinging pendulum. The enemies there: ensorcelled thralls.
+at/the-ice-caves | The ice caves | 1 :: Clear blue caves under a glacier, with an old longship frozen in the wall. The enemies there: warriors of the Northern Jarldom.
+at/the-ice-palace | The ice palace | 1 :: A glittering palace of blue ice, with frozen banners, a high throne and coffins sealed in the walls. The enemies there: vampires.
+at/the-iceberg-sea | The iceberg sea | 1 :: A dark cold sea crowded with white icebergs, with plank walkways, tents and fishing boats between them. The enemies there: warriors of the Northern Jarldom.
+at/the-iron-foundry | The iron foundry | 1 :: A huge underground foundry with pots of molten iron hanging on chains. The enemies there: golems.
+at/the-iron-shipyard | The iron shipyard | 1 :: A smoky shipyard where red warships with dragon heads stand half built. The enemies there: dragonkin guards of the Dragon Throne.
+at/the-island-abbey | The island abbey | 1 :: A tall white abbey on a rock in the sea, reached by a sand road at low tide. The enemies there: celestials.
+at/the-jarls-hall | The jarl's hall | 1 :: A great timber hall on a hill, standing over a crowd of grass-roofed houses. The enemies there: warriors of the Northern Jarldom.
+at/the-jelly-terraces | The jelly terraces | 1 :: White stone pools stepping down a mountainside, each one full of jelly in a different bright colour. The enemies there: slimes.
+at/the-jungle-temple | The jungle temple | 1 :: A lost stone temple deep in the jungle, with doors like snake mouths, monkeys and thick roots. The enemies there: sailors and raiders of the Southern Isles.
+at/the-junk-town | The junk town | 1 :: A crooked town built from old doors, broken carts and pieces of ships. The enemies there: greenskins.
+at/the-kings-forest | The king's forest | 1 :: A sunny royal forest with wide riding paths, deer and a timbered hunting lodge. The enemies there: knights and soldiers of the Western Kingdom.
+at/the-kings-zoo | The king's zoo | 1 :: A king's old zoo, with broken cages, a lion pit and grand animal houses. The enemies there: beasts.
+at/the-labyrinth | The labyrinth | 1 :: A roofless old stone maze, so big that whole trees grow in its squares. The enemies there: golems.
+at/the-lake-castle | The lake castle | 1 :: A small grey castle on an island in a clear lake, where a hand holds a sword up out of the water. The enemies there: knights and soldiers of the Western Kingdom.
+at/the-land-of-the-dead | The land of the dead | 1 :: Pale meadows of white flowers under a black sky, with tall gates and long lines of lanterns. The enemies there: ghosts.
+at/the-lava-caves | The lava caves | 1 :: Black caves lit by slow streams of lava, with tall columns, long stairs and heavy chains hanging from the roof. The enemies there: demons.
+at/the-lighthouse-cliffs | The lighthouse cliffs | 1 :: An old lighthouse on high sea cliffs, with stone beasts crouching all over it. The enemies there: gargoyles.
+at/the-lily-lake | The lily lake | 1 :: A still green lake with lily pads big enough to walk on. The enemies there: plants.
+at/the-locust-village | The locust village | 1 :: A farm village eaten bare, with chewed roofs, leafless trees and drifts of dead locusts. The enemies there: insects.
+at/the-longhouse-village | The longhouse village | 1 :: A forest village of long bark houses, with painted door posts, drying hides and a wide dancing ground. The enemies there: a wild tribe.
+at/the-longship-graves | The longship graves | 1 :: A grassy hill of half-buried longships, their dragon heads still looking out of the ground. The enemies there: warriors of the Northern Jarldom.
+at/the-longship-harbour | The longship harbour | 1 :: A harbour of dark timber piers between steep cliffs, with longships pulled up beside grass-roofed boathouses. The enemies there: warriors of the Northern Jarldom.
+at/the-looted-temple | The looted temple | 1 :: A great old temple with its treasures torn out and cooking fires burning between its statues. The enemies there: greenskins.
+at/the-lost-camp | The lost camp | 1 :: An explorers' camp frozen into the ice, with fur tents, a wooden lodge and broken sledges. The enemies there: ghosts.
+at/the-lost-woods | The lost woods | 1 :: A misty forest of giant old trees that all look the same, with crossing paths and signposts pointing every way. The enemies there: wardens of the Elven Woods.
+at/the-lost-world | The lost world | 1 :: A hot, wild land of giant ferns and steaming pools under smoking volcanoes. The enemies there: beasts.
+at/the-mad-doctors-tower | The mad doctor's tower | 1 :: A tall stone tower in a storm, with operating tables, jars and a lightning rod through its roof. The enemies there: golems.
+at/the-mammoth-plains | The mammoth plains | 1 :: A frozen yellow plain with herds of mammoths, and tents held up by their bones. The enemies there: hunters of the Wolfkin Tribes.
+at/the-marble-baths | The marble baths | 1 :: A grand marble bathhouse on a snowy mountainside, with steaming purple pools and blank-eyed servants waiting beside them. The enemies there: ensorcelled thralls.
+at/the-masked-town | The masked town | 1 :: A quiet town where everybody wears a painted mask and bonfires burn in the squares. The enemies there: cultists.
+at/the-melted-city | The melted city | 1 :: A ruined city whose towers have melted in dragon fire and run down like candle wax. The enemies there: dragons.
+at/the-mermaid-lagoon | The mermaid lagoon | 1 :: A warm blue lagoon with a waterfall, smooth white rocks and beds of pearls. The enemies there: mermen.
+at/the-mirror-bazaar | The mirror bazaar | 1 :: An endless hall of tall mirrors, with a market stall in front of each one and a different land behind the glass. The enemies there: the knives of the Catfolk Bazaar.
+at/the-misty-gorge | The misty gorge | 1 :: A slow green river between tall misty rock towers, with sailing boats and cliffside houses. The enemies there: guards of the Eastern Empire.
+at/the-misty-lake-isle | The misty lake isle | 1 :: A pale manor on an island in a misty lake, with willows, swans and a black jetty. The enemies there: vampires.
+at/the-misty-village | The misty village | 1 :: A village in thick mist where pale, see-through people still sweep their steps and ring the church bell. The enemies there: ghosts.
+at/the-monsters-belly | The monster's belly | 1 :: The wet red inside of a gigantic monster, with ribs like arches and swallowed ships in dark pools. The enemies there: tentacled things from beyond the world.
+at/the-moon-palace | The moon palace | 1 :: A palace of green jade on the white surface of the moon. The enemies there: guards of the Eastern Empire.
+at/the-moonlit-forest | The moonlit forest | 1 :: An endless night forest under a moon so big that it touches the trees. The enemies there: hunters of the Wolfkin Tribes.
+at/the-moth-temple | The moth temple | 1 :: A tall, dim temple where moths as big as horses circle bright hanging lamps. The enemies there: insects.
+at/the-mountain-altar | The mountain altar | 1 :: A great stone altar on a bare peak, reached through candlelit halls cut inside the mountain. The enemies there: cultists.
+at/the-mountain-herders-village | The mountain herders' village | 1 :: Round stone huts on steep grassy ledges, with long-horned goats and bright woven blankets drying on the walls. The enemies there: a wild tribe.
+at/the-mountain-of-eyes | The mountain of eyes | 1 :: A crooked mountain with huge living eyes in its cliffs and an old observatory on top. The enemies there: tentacled things from beyond the world.
+at/the-mountain-of-skulls | The mountain of skulls | 1 :: A mountain made of skulls under a red sky, with a stone throne on top. The enemies there: warriors of the Orc Horde.
+at/the-mushroom-caves | The mushroom caves | 1 :: Damp brown caves with shelves of fat mushrooms on every wall and thick clouds of drifting spores. The enemies there: plants.
+at/the-mushroom-forest | The mushroom forest | 1 :: A glowing forest of mushrooms as tall as trees, with goblin huts on their caps. The enemies there: greenskins.
+at/the-necromancers-tower | The necromancer's tower | 1 :: A black tower with green light in its windows, above a field of open graves. The enemies there: zombies.
+at/the-necropolis | The necropolis | 1 :: A whole city of grey stone tombs, with paved streets and squares like a real town. The enemies there: skeletons.
+at/the-night-market | The night market | 1 :: A crowded market of silk tents between old trees, lit by hundreds of paper lanterns. The enemies there: the knives of the Catfolk Bazaar.
+at/the-occupied-town | The occupied town | 1 :: A walled town full of soldiers, with barricades in the streets and cannons on the square. The enemies there: soldiers.
+at/the-ogre-bridge | The ogre bridge | 1 :: A huge mossy bridge over a wide river, with ogre dens and heaps of bones under its arches. The enemies there: greenskins.
+at/the-old-aqueduct | The old aqueduct | 1 :: A long line of broken stone arches across a green valley, with cottages built underneath. The enemies there: knights and soldiers of the Western Kingdom.
+at/the-old-asylum | The old asylum | 1 :: A grim walled asylum, with long corridors of locked cells and tentacles growing in at the windows. The enemies there: tentacled things from beyond the world.
+at/the-old-colosseum | The old colosseum | 1 :: A broken old stone arena where orcs hold fights again, with cages under the sand. The enemies there: warriors of the Orc Horde.
+at/the-old-gods-shrine | The old gods' shrine | 1 :: An overgrown hillside shrine, with broken gates, stone foxes and a long mossy stair. The enemies there: spirits.
+at/the-old-graveyard | The old graveyard | 1 :: A crowded village graveyard with crooked stones, an old church and every grave dug open. The enemies there: skeletons.
+at/the-old-hospital | The old hospital | 1 :: An old stone hospital with boarded-up windows, its long halls still full of beds. The enemies there: zombies.
+at/the-old-museum | The old museum | 1 :: A grand ruined museum of cracked glass cases, dusty bones and marble heroes. The enemies there: gargoyles.
+at/the-old-noble-quarter | The old noble quarter | 1 :: A street of ruined mansions with broken balconies and dead rose gardens. The enemies there: vampires.
+at/the-old-observatory | The old observatory | 1 :: A ruined hilltop observatory with a cracked dome and a great brass telescope. The enemies there: celestials.
+at/the-orc-fortress | The orc fortress | 1 :: A huge fortress of sharpened logs, tusks and rough stone, with a spiked gate and red banners on its smoking towers. The enemies there: warriors of the Orc Horde.
+at/the-outlaw-fort | The outlaw fort | 1 :: A square old stone keep on a crag, its broken walls patched with logs, and stolen wagons in its yard. The enemies there: bandits.
+at/the-outlaw-ruins | The outlaw ruins | 1 :: A half-fallen seaside town patched up with planks and sailcloth, where every cellar is a hideout. The enemies there: bandits.
+at/the-overgrown-city | The overgrown city | 1 :: A fallen stone city covered in flowering vines, with trees growing up through its houses. The enemies there: plants.
+at/the-pagoda-ruins | The pagoda ruins | 1 :: A plain of tall grass with dozens of broken old pagodas. The enemies there: guards of the Eastern Empire.
+at/the-painted-caves | The painted caves | 1 :: Big dry caves with every wall covered in paintings of hunters and animals. The enemies there: a wild tribe.
+at/the-peak-shrine | The peak shrine | 1 :: A shrine on a rocky peak under hundreds of prayer flags, with huts and caves along the path up. The enemies there: spirits.
+at/the-petrified-forest | The petrified forest | 1 :: A dry plain of fallen tree trunks that have turned into coloured stone. The enemies there: wardens of the Elven Woods.
+at/the-pharaohs-tomb | The pharaoh's tomb | 1 :: A sandy desert tomb of painted halls, stone coffins and hidden treasure rooms. The enemies there: skeletons.
+at/the-pirate-cove | The pirate cove | 1 :: A hidden bay between high cliffs, with pirate ships at anchor and a rowdy village built from old hulls. The enemies there: bandits.
+at/the-plague-city | The plague city | 1 :: A dead walled city with chained gates and red crosses on its doors, where pale lights move behind the windows. The enemies there: ghosts.
+at/the-plague-pits | The plague pits | 1 :: A bare grey plain of long open burial pits, with broken carts and heaps of white lime. The enemies there: zombies.
+at/the-possessed-town | The possessed town | 1 :: A small burning town with red signs painted on every door, and carts and furniture floating in the air. The enemies there: demons.
+at/the-princes-palace | The prince's palace | 1 :: An open palace of white stone and blue tiles on a cliff above the sea, full of fountains. The enemies there: sailors and raiders of the Southern Isles.
+at/the-princesss-tower | The princess's tower | 1 :: A tall round tower with no door, alone on a green mountain ledge, with roses climbing to its one high window. The enemies there: knights and soldiers of the Western Kingdom.
+at/the-prison-island | The prison island | 1 :: A bleak rock in a stormy sea, with grey cell blocks, a landing stage and a watchtower. The enemies there: inquisitors.
+at/the-prison-pit | The prison pit | 1 :: A round pit going deep into the earth, with a road winding down its walls past hundreds of cell doors. The enemies there: devils.
+at/the-puppet-stage | The puppet stage | 1 :: A giant theatre with red velvet curtains and painted scenery, where blank-eyed thralls dance on long threads of light. The enemies there: ensorcelled thralls.
+at/the-raided-village | The raided village | 1 :: A farm village with burning barns, kicked-in doors and pigs running loose. The enemies there: greenskins.
+at/the-raiders-oasis | The raiders' oasis | 1 :: A desert pool under palm trees, crowded with robbers' tents, mud huts, camels and heaps of loot. The enemies there: bandits.
+at/the-rat-cellars | The rat cellars | 1 :: Old brick cellars under a ruined town, with chewed barrels, holes in every wall and huge nests of rags. The enemies there: beasts.
+at/the-rebuilt-temple | The rebuilt temple | 1 :: A fallen temple half built up again, covered in wooden scaffolding and lit by fires. The enemies there: cultists.
+at/the-red-cathedral | The red cathedral | 1 :: An old cathedral hung with red banners, the faces of its saints cut away. The enemies there: cultists.
+at/the-red-moon-ballroom | The red-moon ballroom | 1 :: A vampire palace of grand ballrooms open to the night, under a red moon that fills half the sky. The enemies there: vampires.
+at/the-river-banks | The river banks | 1 :: A wide forest river with muddy banks, beaver dams and shallow rapids. The enemies there: beasts.
+at/the-river-barges | The river barges | 1 :: Long golden barges on a slow river, with silk-curtained cabins and rows of blank-eyed thralls at the oars. The enemies there: ensorcelled thralls.
+at/the-river-crossing | The river crossing | 1 :: A wide shallow river with a bridge of boats and earth walls on both banks. The enemies there: soldiers.
+at/the-river-of-the-dead | The river of the dead | 1 :: A wide black river under a grey sky, with skeletons crowding the shore beside long rows of empty ferry boats. The enemies there: skeletons.
+at/the-road-of-shrines | The road of shrines | 1 :: A steep, foggy mountain road with a stone shrine at every bend and empty iron cages hanging over the drop. The enemies there: inquisitors.
+at/the-robbed-crypt | The robbed crypt | 1 :: An old stone crypt broken open from above, with ladders, lamps and sacks of loot between the tombs. The enemies there: bandits.
+at/the-robbers-woods | The robbers' woods | 1 :: A thick old oak forest with a muddy cart road through it, and huts and rope bridges hidden up in the trees. The enemies there: bandits.
+at/the-rolling-town | The rolling town | 1 :: A whole town of iron-plated huts on giant wheels, pulled across the plain by teams of war beasts. The enemies there: warriors of the Orc Horde.
+at/the-rooftops | The rooftops | 1 :: The steep slate roofs of an old city, with chimneys, washing lines and narrow walkways high above the streets. The enemies there: gargoyles.
+at/the-ruby-mine | The ruby mine | 1 :: A deep open pit in red desert sand, with ladders and wooden walkways down to the ruby seams. The enemies there: dragonkin guards of the Dragon Throne.
+at/the-ruined-baths | The ruined baths | 1 :: A ruined marble bathhouse, its empty pools now full of rugs, lamps and cushions. The enemies there: the knives of the Catfolk Bazaar.
+at/the-ruined-castle | The ruined castle | 1 :: A crumbling castle on a hill, with fallen towers and ivy over its broken walls. The enemies there: skeletons.
+at/the-ruined-opera-house | The ruined opera house | 1 :: A grand opera house with a fallen roof, rows of torn velvet seats and a smashed chandelier. The enemies there: devils.
+at/the-rune-forest | The rune forest | 1 :: A dark fir forest with glowing runes cut into its trees and boulders. The enemies there: warriors of the Northern Jarldom.
+at/the-sacred-grove | The sacred grove | 1 :: A quiet grove of ancient trees tied with ropes and ribbons, with small lights between them. The enemies there: spirits.
+at/the-salmon-river | The salmon river | 1 :: A fast, cold river full of leaping salmon, with wooden fish traps and smokehouses. The enemies there: hunters of the Wolfkin Tribes.
+at/the-salt-mines | The salt mines | 1 :: White tunnels cut through solid salt, with rail carts and thralls with pickaxes. The enemies there: slavers.
+at/the-sandworm-desert | The sandworm desert | 1 :: A sea of high dunes with giant worm tracks, round tunnels and deep funnels full of jaws. The enemies there: insects.
+at/the-scarecrow-fields | The scarecrow fields | 1 :: Dark fields of tall dead corn under a low moon, with ragged scarecrows on crooked poles. The enemies there: zombies.
+at/the-sea-floor | The sea floor | 1 :: The bright bottom of the sea, with coral towers, forests of seaweed and tunnels of air between them. The enemies there: mermen.
+at/the-sea-fort | The sea fort | 1 :: A round stone fort on the rocks just off the shore, with the sea crashing through its gates. The enemies there: mermen.
+at/the-sea-gods-temple | The sea god's temple | 1 :: A white temple on a rock in the surf, with a giant statue of the sea god holding a trident. The enemies there: sailors and raiders of the Southern Isles.
+at/the-sealed-gate | The sealed gate | 1 :: A round metal door as tall as a castle in a snowy mountainside, with stone guards before it and dark machine halls behind it. The enemies there: clockwork machines.
+at/the-secret-passages | The secret passages | 1 :: Secret tunnels under a great palace, with brick arches, hidden doors and peepholes. The enemies there: knights and soldiers of the Western Kingdom.
+at/the-serpent-cove | The serpent cove | 1 :: A rocky cove full of smashed ships, with a deep sea cave where the serpent sleeps. The enemies there: dragons.
+at/the-sewers | The sewers | 1 :: Wide brick tunnels under a city, with green water running down the middle. The enemies there: slimes.
+at/the-shipwreck-beach | The shipwreck beach | 1 :: A long grey beach with the broken hulls of many ships, and the bones of their crews half buried in the sand. The enemies there: skeletons.
+at/the-shuttered-town | The shuttered town | 1 :: A steep old town with every shutter closed and garlic hanging on every door. The enemies there: vampires.
+at/the-siege-tunnels | The siege tunnels | 1 :: Narrow tunnels dug under a castle, held up by timber and packed with gunpowder barrels. The enemies there: soldiers.
+at/the-silk-ruins | The silk ruins | 1 :: A fallen marble palace hung with purple silk, where thralls in collars hold lamps around a velvet couch. The enemies there: ensorcelled thralls.
+at/the-silver-forest | The silver forest | 1 :: A silent forest of white trees and silver leaves, with marble angels standing among them. The enemies there: celestials.
+at/the-sky-isles | The sky isles | 1 :: Green islands floating in the sky, joined by chain bridges, with burned black peaks where dragons land. The enemies there: dragons.
+at/the-sky-pirates-port | The sky pirates' port | 1 :: Wooden docks floating among the clouds, where flying pirate ships tie up. The enemies there: bandits.
+at/the-slave-market | The slave market | 1 :: A town square with a wooden stage in the middle and barred pens on every side. The enemies there: slavers.
+at/the-slavers-camp | The slavers' camp | 1 :: A mud-brick yard in the desert, with rows of pens around one well and camels tied outside. The enemies there: slavers.
+at/the-sleeping-giants | The sleeping giants | 1 :: A green valley whose hills are sleeping stone giants, with trees growing on their backs. The enemies there: golems.
+at/the-slime-castle | The slime castle | 1 :: An old castle with green jelly filling its moat, drains and cellars and bulging from its windows. The enemies there: slimes.
+at/the-slime-swamp | The slime swamp | 1 :: A bubbling green swamp with rotten trees and narrow plank paths. The enemies there: slimes.
+at/the-slime-town | The slime town | 1 :: A steep cobbled town where coloured slime pours out of every drain and runs down the high street. The enemies there: slimes.
+at/the-smiling-town | The smiling town | 1 :: A spotless little town of identical painted houses, where everybody wears a collar and the same empty smile. The enemies there: ensorcelled thralls.
+at/the-smugglers-caves | The smugglers' caves | 1 :: Dripping sea caves with a secret landing place, and tunnels stacked high with crates and barrels. The enemies there: bandits.
+at/the-snowed-in-inn | The snowed-in inn | 1 :: A big wooden mountain inn, buried in snow up to its windows, with its front door broken in. The enemies there: zombies.
+at/the-snowy-pines | The snowy pines | 1 :: A deep pine forest in snow, with hide tents, sledges and drying racks in its clearings. The enemies there: hunters of the Wolfkin Tribes.
+at/the-soldiers-abbey | The soldiers' abbey | 1 :: An old abbey used as an army base, with horses in the cloister and bunks in the church. The enemies there: soldiers.
+at/the-spice-harbour | The spice harbour | 1 :: A sunny stone quay where striped awnings shade heaps of bright spice. The enemies there: the knives of the Catfolk Bazaar.
+at/the-spider-caves | The spider caves | 1 :: Dark caves thick with webs, where cocoons hang from the roof and egg sacs fill the corners. The enemies there: insects.
+at/the-spirit-tree | The spirit tree | 1 :: A tree as tall as a mountain, with paths and shrines all along its branches. The enemies there: spirits.
+at/the-standing-stones | The standing stones | 1 :: A misty heath with a great ring of old standing stones, and robed people's tents around it. The enemies there: cultists.
+at/the-star-fort | The star fort | 1 :: A star-shaped stone fortress with thick low walls, rows of cannons and a wide drill yard. The enemies there: soldiers.
+at/the-star-islands | The star islands | 1 :: Broken islands of rock floating in space, among bright stars and reaching tentacles. The enemies there: tentacled things from beyond the world.
+at/the-statue-garden | The statue garden | 1 :: An overgrown garden maze with dry fountains and mossy statues at every corner. The enemies there: gargoyles.
+at/the-stilt-village | The stilt village | 1 :: A village of reed huts on tall stilts in a lake, with canoes tied below. The enemies there: a wild tribe.
+at/the-stone-face | The stone face | 1 :: A desert quarry where hundreds of thralls are carving the enormous face of their master out of a cliff. The enemies there: ensorcelled thralls.
+at/the-stone-giants-harbour | The stone giant's harbour | 1 :: A port under a stone giant who stands with one foot on each side of the harbour mouth. The enemies there: golems.
+at/the-stone-portals | The stone portals | 1 :: A grassy mountain ledge with a ring of tall stone gates, each showing a different place inside it. The enemies there: fairy folk.
+at/the-storybook-land | The storybook land | 1 :: A land of folded paper, where castles and forests stand up like the pages of a pop-up book. The enemies there: knights and soldiers of the Western Kingdom.
+at/the-strangling-jungle | The strangling jungle | 1 :: A steaming jungle where thick vines wrap around everything and pull it down. The enemies there: plants.
+at/the-summoning-temple | The summoning temple | 1 :: A burned temple with a glowing purple hole in its floor and magic circles painted around it. The enemies there: demons.
+at/the-sun-forge | The sun forge | 1 :: A forge floating in a burning sky, with a small sun for its fire. The enemies there: dragonkin guards of the Dragon Throne.
+at/the-sun-pyramid | The sun pyramid | 1 :: A stepped stone pyramid in the desert, with steep stairs outside and painted passages inside. The enemies there: cultists.
+at/the-sunken-city | The sunken city | 1 :: A marble city at the bottom of the sea, under one enormous bubble of air. The enemies there: mermen.
+at/the-sunken-machines | The sunken machines | 1 :: A swamp full of huge rusty machines, half sunk in the mud. The enemies there: clockwork machines.
+at/the-swan-lake | The swan lake | 1 :: A moonlit lake full of white swans, with silver boats and a marble dance floor on the water. The enemies there: fairy folk.
+at/the-tar-pits | The tar pits | 1 :: A dry plain of black, bubbling tar pools, with old bones sticking out of them. The enemies there: slimes.
+at/the-tea-town | The tea town | 1 :: A hillside town of narrow stairs, red lanterns and open teahouses. The enemies there: guards of the Eastern Empire.
+at/the-temple-of-contracts | The temple of contracts | 1 :: A rich dark temple with signed contracts all over its walls and giant golden scales on its altar. The enemies there: devils.
+at/the-temple-of-light | The temple of light | 1 :: A great round temple with a hole in its dome, where one beam of sunlight falls to the floor. The enemies there: celestials.
+at/the-temple-under-the-town | The temple under the town | 1 :: A secret stone temple reached through ordinary house cellars, lit by hundreds of candles. The enemies there: cultists.
+at/the-termite-city | The termite city | 1 :: A ruined city where clay termite towers stand taller than the houses. The enemies there: insects.
+at/the-thieves-quarter | The thieves' quarter | 1 :: A crooked slum of dark alleys and dirty canals, full of trapdoors and secret doors. The enemies there: bandits.
+at/the-thorn-castle | The thorn castle | 1 :: A sleeping castle behind a wall of thorns as thick as a man's leg. The enemies there: plants.
+at/the-thrall-prison | The thrall prison | 1 :: A grey prison castle with high walls, long barred halls and a bare yard full of iron posts. The enemies there: slavers.
+at/the-thunder-temple | The thunder temple | 1 :: A tall black wooden temple with dragon heads on its roofs and a great iron hammer inside. The enemies there: warriors of the Northern Jarldom.
+at/the-tide-pools | The tide pools | 1 :: A rocky shore at low tide, with hundreds of pools full of bright jelly. The enemies there: slimes.
+at/the-toll-pass | The toll pass | 1 :: A narrow mountain road blocked by log gates, with a robbers' camp on the ledges above it. The enemies there: bandits.
+at/the-tomb-of-traps | The tomb of traps | 1 :: A stone tomb of swinging blades, spike pits and rolling boulders, watched by carved beasts. The enemies there: gargoyles.
+at/the-totem-plain | The totem plain | 1 :: A bare windy plain with stacks of stones and tall carved poles. The enemies there: spirits.
+at/the-tournament-town | The tournament town | 1 :: A small town hung with flags, with a jousting track, wooden stands and bright striped tents beside its walls. The enemies there: knights and soldiers of the Western Kingdom.
+at/the-tower-to-heaven | The tower to heaven | 1 :: An unfinished white tower rising out of the desert, so high that its top is lost in the clouds. The enemies there: celestials.
+at/the-town-on-trial | The town on trial | 1 :: A frightened town with a courtroom on its square and wooden stakes waiting outside. The enemies there: inquisitors.
+at/the-town-turned-to-stone | The town turned to stone | 1 :: A town where all the people, animals and trees have been turned to stone. The enemies there: gargoyles.
+at/the-toymakers-town | The toymakers' town | 1 :: A bright town of workshops, with wind-up birds on the roofs and walking toys in the streets. The enemies there: clockwork machines.
+at/the-trappers-woods | The trappers' woods | 1 :: A forest full of nets, snares and pit traps, with cage wagons waiting on the road. The enemies there: slavers.
+at/the-tree-palace | The tree palace | 1 :: A palace grown out of living trees, with halls of arched branches and floors of moss. The enemies there: wardens of the Elven Woods.
+at/the-treetop-village | The treetop village | 1 :: A village of round wooden houses high in the trees, joined by rope bridges. The enemies there: wardens of the Elven Woods.
+at/the-tribes-gathering | The tribes' gathering | 1 :: A wide forest meadow where all the tribes camp together, with painted tents, wrestling rings and big fires. The enemies there: hunters of the Wolfkin Tribes.
+at/the-tribute-town | The tribute town | 1 :: A hill town with scorched roofs, and gold heaped in its square for the dragon. The enemies there: dragons.
+at/the-troll-caves | The troll caves | 1 :: Big smoky caves with giant cooking pots, stolen furniture and beds made of whole haystacks. The enemies there: fairy folk.
+at/the-turret-fort | The turret fort | 1 :: A squat iron fort covered in cannons that turn and aim by themselves. The enemies there: clockwork machines.
+at/the-turtle-island | The turtle island | 1 :: A green island on the back of a giant sea turtle, swimming through a sea of stars. The enemies there: sailors and raiders of the Southern Isles.
+at/the-tusk-fort | The tusk fort | 1 :: A round hillfort with walls of mammoth tusks and bones. The enemies there: hunters of the Wolfkin Tribes.
+at/the-twisted-forest | The twisted forest | 1 :: A purple forest of trees twisted into knots, with roots that curl up like tentacles. The enemies there: tentacled things from beyond the world.
+at/the-underground-sea | The underground sea | 1 :: A dark sea inside an endless cave, with black beaches, tall stone pillars and glowing fish. The enemies there: mermen.
+at/the-unicorn-grove | The unicorn grove | 1 :: Sunny flower meadows between huge old oaks, where white unicorns graze around mossy stone shrines. The enemies there: wardens of the Elven Woods.
+at/the-upside-down-castle | The upside-down castle | 1 :: A ruined castle turned upside down, standing on the points of its towers, with stairs across its ceilings. The enemies there: fairy folk.
+at/the-valley-of-statues | The valley of statues | 1 :: A dry valley where rows of stone kings are falling to pieces, with huge heads and hands lying in the sand. The enemies there: gargoyles.
+at/the-vampires-castle | The vampire's castle | 1 :: A tall black castle on a cliff, with long red-carpeted halls and narrow coloured windows. The enemies there: vampires.
+at/the-velvet-dungeon | The velvet dungeon | 1 :: A rich dungeon under a great house, with velvet curtains, silver chains and purple lamps. The enemies there: ensorcelled thralls.
+at/the-volcano | The volcano | 1 :: A black volcano with rivers of lava and iron bridges across them. The enemies there: demons.
+at/the-wagon-camp | The wagon camp | 1 :: A ring of huge spiked wagons on a dry plain, with pens of growling beasts inside it. The enemies there: greenskins.
+at/the-walking-fortress | The walking fortress | 1 :: A stone fortress that walks on four enormous stone legs. The enemies there: golems.
+at/the-war-beast-caves | The war beast caves | 1 :: Big stinking caves closed with iron gates, where the orcs keep their war beasts. The enemies there: warriors of the Orc Horde.
+at/the-war-camp-in-the-woods | The war camp in the woods | 1 :: A muddy forest clearing full of hide tents behind a wall of sharpened logs. The enemies there: greenskins.
+at/the-war-rafts | The war rafts | 1 :: A wide brown river crowded with log rafts as big as villages, carrying tents and catapults. The enemies there: warriors of the Orc Horde.
+at/the-wasp-cliffs | The wasp cliffs | 1 :: High bare cliffs covered with grey paper wasp nests as big as houses. The enemies there: insects.
+at/the-waterfall-cliffs | The waterfall cliffs | 1 :: Steep green cliffs full of waterfalls, with rope bridges in front and caves behind the water. The enemies there: sailors and raiders of the Southern Isles.
+at/the-weapon-forges | The weapon forges | 1 :: Smoky open forges on the ledges of a black mountain, with heaps of axes and armour. The enemies there: warriors of the Orc Horde.
+at/the-webbed-forest | The webbed forest | 1 :: A dark forest wrapped in white spider silk, with webs as big as sails between the trees. The enemies there: insects.
+at/the-white-castle | The white castle | 1 :: A proud white castle with blue roofs, a wide moat and a rose garden inside its walls. The enemies there: knights and soldiers of the Western Kingdom.
+at/the-white-cathedral | The white cathedral | 1 :: A huge, bare white cathedral with tall clear windows and long rows of plain benches. The enemies there: inquisitors.
+at/the-wild-orchard | The wild orchard | 1 :: A fruit-growing village where the trees have broken into the houses and fruit rots in the lanes. The enemies there: plants.
+at/the-windmill-plain | The windmill plain | 1 :: A dry plain of yellow grass, with a long row of old windmills. The enemies there: knights and soldiers of the Western Kingdom.
+at/the-winter-dens | The winter dens | 1 :: Warm round caves lined with furs, joined by low tunnels to one big fire hall. The enemies there: hunters of the Wolfkin Tribes.
+at/the-winter-palace | The winter palace | 1 :: A walled palace of red pillars and curved roofs around wide snowy courtyards. The enemies there: guards of the Eastern Empire.
+at/the-wishing-well | The wishing well | 1 :: A stone well as wide as a house, with stairs winding down inside it past ledges heaped with coins and gifts. The enemies there: fairy folk.
+at/the-witch-hunters-fort | The witch hunters' fort | 1 :: A dark brick fort built in the shape of a cross, with iron doors and a smoking chimney at each end. The enemies there: inquisitors.
+at/the-witch-woods | The witch woods | 1 :: A dark wood of crooked huts, hanging charms and bubbling pots, with wooden stakes set up in its clearings. The enemies there: inquisitors.
+at/the-witches-mountain | The witches' mountain | 1 :: A bald mountaintop with roaring bonfires around a black stone throne, and witches' huts and caves below it. The enemies there: devils.
+at/the-witchs-swamp | The witch's swamp | 1 :: A black swamp with hands reaching out of the mud, around a witch's hut on two giant chicken legs. The enemies there: zombies.
+at/the-wizards-tower | The wizard's tower | 1 :: A tall, thin tower full of moving stairs, ticking machines and a wizard's strange inventions. The enemies there: clockwork machines.
+at/the-wolf-den | The wolf den | 1 :: A huge cave littered with bones, with a dark pool and smaller dens dug into its walls. The enemies there: beasts.
+at/the-wolf-gate | The wolf gate | 1 :: A ruined hill town whose only gate is a huge stone wolf's head with open jaws. The enemies there: hunters of the Wolfkin Tribes.
+at/treasure-island | Treasure island | 1 :: A bare sandy island full of dug-up holes, with broken chests, old shovels and a few bent palm trees. The enemies there: sailors and raiders of the Southern Isles.
+## building | In the fort. The leader has just given the speaker a job in the building the moment names, from today on, and the speaker answers. "You" is the leader. The line is about this very place and its work, seen by this person: whoever hears it knows which building it is, whether it is named or not. Whether the speaker has done such work before, is good at it or is still learning is not known, nor who else works there, how big and fine the building is, or what goes on in it today. The building gets a grander name as it grows, so it is called by what it is, if at all.
+alchemy-lab | The alchemy lab | 2 :: The alchemy lab: soap, oil, dyes, bombs, acid and elixirs are made there, and it smells and bubbles. The job: alchemist.
+apothecary | The apothecary | 2 :: The apothecary: salves, bandages, tea, potions and medicine are made there. The job: apothecary.
+armory | The armory | 2 :: The armory: the company's finest arms hang there, polished and shown off. The job: quartermaster, who cleans and keeps them.
+atelier | The atelier | 2 :: The atelier: paintings, pottery, rugs, figurines, games and jewellery are made there. The job: artist.
+bathhouse | The bathhouse | 2 :: The bathhouse: everybody washes there. The job: attendant, with hot water, soap and towels.
+brewery | The brewery | 2 :: The brewery: juice, mead, beer, grog, wine and liqueur are made there. The job: brewer.
+broker-s-hall | The obedience school | m2 :: The obedience school: captives are taught to obey there before they are sold. The job: handler, who teaches them by being feared.
+captive-market | The captive market | m2 :: The captive market: captives are brought in and sold there. The job: trafficker, who runs the trade.
+colosseum | The arena | 2 :: The arena: gladiators fight there before a cheering crowd. The job: gladiator.
+common-room | The common room | 2 :: The common room: people play, smoke and listen to music there after work. The job: entertainer.
+dormitory | The dormitory | 2 :: The dormitory: the mercenaries sleep there. The job: to keep it tidy, with beds, sheets and floors.
+embassy | The embassy | 2 :: The embassy: envoys go out from there to win the favour of the great lands. The job: envoy.
+farm | The farm | 2 :: The farm: vegetables, grain, flax, fruit and flowers grow there. The job: farmer.
+garden | The garden | 2 :: The garden: visitors come to admire it. The job: gardener.
+guild-hall | The great hall | 2 :: The great hall: the whole company meets there. The job: steward, who runs it.
+hunter-s-lodge | The hunters' hut | 2 :: The hunters' hut: hides, herbs, fish, mushrooms and game are brought in there. The job: hunter.
+infirmary | The infirmary | 2 :: The infirmary: the wounded lie there. The job: doctor, who treats them.
+inn | The inn | m2 :: The inn: new mercenaries are found and signed there. The job: recruiter.
+kitchen | The kitchen | 2 :: The kitchen: bread, soup, cheese, meals and feasts are made there. The job: cook.
+laundry | The laundry | 2 :: The laundry: everybody's clothes are washed, mended and handed out there. The job: launderer.
+library | The library | 2 :: The library: people study there, and new things are found out. The job: librarian.
+mage-tower | The mages' tower | 2 :: The mages' tower: scrolls, wands, runestones and essences are made there. The job: mage.
+mess-hall | The mess hall | 2 :: The mess hall: everybody eats there. The job: server, who brings the food.
+mine | The mine | 2 :: The mine: stone, ore, salt, coal and gems are dug there. The job: miner.
+museum | The museum | 2 :: The museum: old finds are cleaned and shown to visitors there. The job: archaeologist.
+pasture | The pasture | 2 :: The pasture: animals are kept there for eggs, milk, wool and meat. The job: herder.
+pillory-hall | The pillory | m2 :: The pillory: thralls who break the rules are put there, in front of everyone. The job: punisher, who keeps them in line.
+port | The port | 2 :: The port: the company's ships are built and lie there, in a cave by the sea. The job: shipwright.
+salon | The salon | 2 :: The salon: noble guests are entertained there with games, wine and perfume. The job: courtier.
+scriptorium | The scriptorium | 2 :: The scriptorium: parchment, ink and books are made there. The job: scribe.
+shrine | The shrine | 2 :: The shrine: candles, incense, charms, honey and holy water are made there, and people pray. The job: priest.
+smithy | The smithy | 2 :: The smithy: iron, steel, tools, chains, arms and armour are made there. The job: smith.
+tailor | The tailor's | 2 :: The tailor's: linen, clothes, boots and leather are made there. The job: tailor.
+tavern | The tavern | 2 :: The tavern: everybody drinks there. The job: barkeep.
+torture-chamber | The torture chamber | m2 :: The torture chamber: a dark room that thralls are afraid of, and that keeps them in line by fear alone. The job: torturer.
+tournament-grounds | The tournament grounds | 2 :: The tournament grounds: marksmen shoot for prizes there while a crowd watches. The job: marksman.
+watchtower | The watchtower | m2 :: The watchtower: the thralls at work are watched from up there. The job: overseer.
+work-yard | The work yard | 2 :: The work yard: wood, water, sand, clay and bricks are brought in there. The job: labourer.
+workshop | The workshop | 2 :: The workshop: planks, rope, furniture and glass are made there. The job: carpenter.
+zoo | The beast pens | 2 :: The beast pens: strange beasts are kept there and shown to visitors who pay. The job: keeper.

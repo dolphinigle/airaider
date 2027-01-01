@@ -34,19 +34,19 @@ Tier 21 | Greater than any company there ever was | | I'm so proud of you. No, I
 ## out | Setting out on a quest | One or two of the squad, as they leave
 A plain job | | | Stay close to me and nobody gets lost. | How far is it? And how far is it back? | Fresh air! Smell that? That's grass!
 Answering the first one | The second voice | | Such a brave face. Come on, then. | You go first. I'll guard the back. | I'm ready! I was ready yesterday!
-The leader's shout | The front one, as they march | | Off we go, everyone. Hold hands if you're scared. | Come on, before I change my mind! | Off we go! Who knows a song?
-It could get rough | Some risk of getting hurt | | Be careful out there. I'd hate to see that face hurt. | Somebody could get hurt. That somebody could be me. | It might get bumpy. I've had bumpy before!
+The shout as they leave | Anybody of the squad | | Off we go, everyone. Hold hands if you're scared.20 | Come on, before I change my mind! | Off we go! Who knows a song?
+It could get rough | Some risk of getting hurt | 10 | Be careful out there. I'd hate to see that face hurt. | Somebody could get hurt. That somebody could be me. | It might get bumpy. I've had bumpy before!
 Somebody will likely get hurt | | | I packed twice the bandages. Don't ask me why. | One of us gets hurt, and I'm the slowest. Oh no. | A few bruises, then supper. That's how I see it.
-Somebody will surely get hurt | | | Look at me. Everybody comes home. Everybody. | This is a terrible idea. I said so. Remember I said so. | It'll be bad, so let's laugh now while we can.
+Somebody will surely get hurt |  | 10 | Look at me. Everybody comes home. Everybody. | This is a terrible idea. I said so. Remember I said so. | It'll be bad, so let's laugh now while we can.
 A hard quest | One of the hard ones on the board | + | The hard one? Good. The easy ones were putting me to sleep. | The hard one? Did we lose a bet? | The hard one! Somebody thinks a lot of us!
 A nightmare quest | The worst one on the board | + | So we're really doing it. Come here, all of you. One hug first. | I've told the cook who gets my boots. | They all looked at us funny at breakfast. Now I know why!
-It suits me | They're good against this | | Ara. This one is made for me. | I know how to do this one. Nobody is more surprised than me. | Ooh, I'm good at this! Let me, let me!
-It worries me | They're bad against this | | Hmm. I may have to lean on you today. | This is the exact thing I'm bad at. | I'm no good at this. I'll cheer loudly, though!
+It suits me | They're good against this | 10 | Ara. This one is made for me. | I know how to do this one. Nobody is more surprised than me. | Ooh, I'm good at this! Let me, let me!
+It worries me | They're bad against this | 10 | Hmm. I may have to lean on you today. | This is the exact thing I'm bad at. | I'm no good at this. I'll cheer loudly, though!
 The client wants my skill | An odd job, just right for them | | They asked for somebody like me? Such good taste. | They asked for what I do. I should have learned something else. | They want what I can do? I could kiss them!
 The client wants my people | | | They want my people? Then I'll wear my best dress. | They asked for my people. Why? What do they know? | They asked for my people! My mother would be proud!
 The client wants a skill I lack | | | It isn't what I'm good at. I'll hold your coat. | They want somebody else. Shall I wait at home? | I can't do that at all. This will be funny!
 The client wants other people | | | I'm not who they asked for. They'll get over it. | They don't even want me there. I agree with them. | They wanted somebody else and they got me. Surprise!
-I'm no fighter | | | I don't fight, sweetie. You'll have to look after me. | I don't fight! I only work here! Hello? | I've never hit anybody. Which end do I hold?
+I'm no fighter |  | 10 | I don't fight, sweetie. You'll have to look after me. | I don't fight! I only work here! Hello? | I've never hit anybody. Which end do I hold?
 A job for my own people | | | It's for my own people. Best manners, all of you. | It's for my own people. Now I can't run away. | It's for my own people! I wonder who's still there.
 A job for my people's enemies | | | I'll smile at them. It won't be a nice smile. | They hate my people. I'll keep my hood on. | They don't like my people. Well, they'll like me!
 Taking a side in a conflict | | | Two sides fighting, and us in the middle. How rude of them. | So now the other side is angry with us too? | Grown people, fighting like this. Somebody should feed them.
@@ -79,42 +79,42 @@ Another world | | + | Ara, ara. Even I haven't seen this before. | That's not a 
 ## curio | At a curio | A placeholder, to be changed later: one line for each archetype, the same at every curio
 Stepping up to a curio | Whatever it is: a chest, a person, an animal | 1 | Ara, what do we have here? Let your big sister try. | Me? Why me? Fine. Everybody stand back. | Ooh, what's this? Let me, let me!
 ## foes | Before a fight, by the enemy | The game's 36 enemies. Two of the squad's lines are shown at most
-Bandits | | + | Boys, put those knives down. I won't ask twice. | They can have my purse. Give them my purse. | They look hungry. Should we have brought bread?
-Beasts | | + | Big teeth. Don't run, sweetie. They like it when you run. | It's looking at me. Why always me? | Nice doggy? No. Not a nice doggy.
-Celestials | | + | Ara. Angels, and they look cross with us. | Angels are against us? Then who's helping us? | They're so shiny! I can't look at them!
-Constructs | | + | No heart in there to win over. What a pity. | You can't beg a machine. I've tried. | It ticks! I'd like it, if it stopped hitting people.
-Cultists | | + | All those hoods. Your mothers must be worried. | They're singing. It's never good when they sing. | They do have nice robes. Bad ideas, but nice robes.
-Demons | | + | Horns and claws, and no manners at all. | I'd like to go home now, please. Now, please. | That one has more teeth than me and you together!
-Devils | | + | Don't sign anything, sweetie. Whatever he says. | He's smiling. Don't talk to the one who smiles. | A devil with a hat! Good evening, sir!
-Dragons | | + | Ara, ara. That's a very big one. | That's a dragon. That's a dragon! | A real dragon! I'll tell this one for years!
-Eldritch | | + | Don't look at it too long. Look at me instead. | How many eyes is that? No, don't tell me. | I don't know what it is, and it doesn't know either.
-Ensorcelled thralls | | + | Poor things. Be gentle, they don't know what they do. | Their eyes are empty. Hit them softly. No, hard! | Hey, wake up in there! Can you hear me?
-Fae | | + | Pretty wings. Don't eat anything they give you. | They're laughing at us. That's how it starts. | They sparkle! Are they cross? They still sparkle!
-Gargoyles | | + | That statue winked at me. Bad manners. | Was that statue there before? It was not there before. | The statue moved! I said good morning to it!
-Ghosts | | + | Shh. They're only sad. Mostly. | He walked through a wall. I can't hide behind walls now! | Hello, up there! You can come down, we're nice!
-Golems | | + | So big, and nobody ever hugged it. | Where do you even hit that? It's all rock! | It's a walking wall! Hello, wall!
-Greenskins | | + | So loud. Your big sister will calm you down. | There are so many of them, and they're so cheerful. | They're having a party, and we came with swords.
-Inquisitors | | + | They look like they need a warm bath and a laugh. | I confess! Whatever it is, I confess! | They're very serious. I'll smile at them anyway.
-Insects | | + | Ara... I don't like the ones with many legs. | One is on me. Is one on me? Look at my back! | It has six legs and I have two. That's not fair!
-Mermen | | + | Careful, sweetie. The handsome ones pull you under. | They want us in the water. I'm staying up here. | Fish people! Do they mind when we eat fish?
-Plants | | + | The flowers are moving. Don't pick any. | That tree just turned around. Trees don't do that. | The bush growled at me! I'll never eat salad again!
-Skeletons | | + | So thin. Nobody fed you properly. | They're dead already! How do you stop a dead one? | They rattle! It's almost a tune!
-Slavers | | + | Now I'm angry. Stand behind me. | Nobody's putting me in a cage. Run, or fight. Fight? | I know that kind of people. I'd rather be with ours.
-Slimes | | + | Ara, that will never come out of my dress. | It ate his boot! He was wearing it! | It wobbles! Can I poke it? I'll poke it.
-Soldiers | | + | Such neat rows. It's a shame to spoil them. | They've trained for this. I have not trained for this. | Real soldiers! They march so nicely!
-Spirits | | + | It's older than us. Say good evening first. | How do you hit the wind? You can't hit the wind! | It's made of water! It has a face, and it's water!
-Tribesmen | | + | We're standing in their home. I'd be cross too. | They know every bush here. I don't know one. | I like their paint! Do you think they'd do mine?
-Vampires | | + | Such lovely pale skin. Keep your scarf on, sweetie. | He's looking at my neck. Stop looking at my neck! | They never see the sun. I know how that is!
-Zombies | | + | Oh, dear. And I just washed these gloves. | They're slow. Good. I'm fast when I'm scared. | They smell worse than my cell in summer!
-Northern Jarldom | | + | Big men with cold hands. Come here, then. | They drink before a fight. They're not even afraid. | Look at those beards! They have plaits in them!
-Western Kingdom | | + | Knights. They'll bow first, at least. | All that armour, and I have a shirt. | Real knights! Their horses wear skirts!
-Eastern Empire | | + | They're so quiet. I don't like it when it's so quiet. | They didn't blink. Not one of them blinked. | Such clean boots! In all this mud!
-Southern Isles | | + | Warm people. Pity we met like this. | They're smiling, with axes. That's worse. | They came with drums! I like the drums!
-Wolfkin Tribes | | + | Don't bare your teeth at me, young man. | They can smell that I'm scared. Everybody can. | They're howling! Can I howl too?
-Catfolk Bazaar | | + | Hands on your purse, sweetie. Both hands. | Where did the third one go? There were three! | Their tails move when they think! It's lovely!
-Elven Woods | | + | So pretty and so cross. | There's an arrow somewhere, and it has my name on it. | They don't make a sound! I make so many sounds!
-Dragon Throne | | + | Such proud heads. They'll bow in a minute. | They have scales. My arrows don't like scales. | They walk like kings! All of them!
-Orc Horde | | + | Loud boys. Your big sister isn't impressed. | They're cheering because they saw me. I'm the easy one. | They're all shouting hello! I think it's hello.
+Bandits |  | +10 | Boys, put those knives down. I won't ask twice. | They can have my purse. Give them my purse. | They look hungry. Should we have brought bread?
+Beasts |  | +10 | Big teeth. Don't run, sweetie. They like it when you run. | It's looking at me. Why always me? | Nice doggy? No. Not a nice doggy.
+Celestials |  | +10 | Ara. Angels, and they look cross with us. | Angels are against us? Then who's helping us? | They're so shiny! I can't look at them!
+Constructs |  | +10 | No heart in there to win over. What a pity. | You can't beg a machine. I've tried. | It ticks! I'd like it, if it stopped hitting people.
+Cultists |  | +10 | All those hoods. Your mothers must be worried. | They're singing. It's never good when they sing. | They do have nice robes. Bad ideas, but nice robes.
+Demons |  | +10 | Horns and claws, and no manners at all. | I'd like to go home now, please. Now, please. | That one has more teeth than me and you together!
+Devils |  | +10 | Don't sign anything, sweetie. Whatever he says. | He's smiling. Don't talk to the one who smiles. | A devil with a hat! Good evening, sir!
+Dragons |  | +10 | Ara, ara. That's a very big one. | That's a dragon. That's a dragon! | A real dragon! I'll tell this one for years!
+Eldritch |  | +10 | Don't look at it too long. Look at me instead. | How many eyes is that? No, don't tell me. | I don't know what it is, and it doesn't know either.
+Ensorcelled thralls |  | +10 | Poor things. Be gentle, they don't know what they do. | Their eyes are empty. Hit them softly. No, hard! | Hey, wake up in there! Can you hear me?
+Fae |  | +10 | Pretty wings. Don't eat anything they give you. | They're laughing at us. That's how it starts. | They sparkle! Are they cross? They still sparkle!
+Gargoyles |  | +10 | That statue winked at me. Bad manners. | Was that statue there before? It was not there before. | The statue moved! I said good morning to it!
+Ghosts |  | +10 | Shh. They're only sad. Mostly. | He walked through a wall. I can't hide behind walls now! | Hello, up there! You can come down, we're nice!
+Golems |  | +10 | So big, and nobody ever hugged it. | Where do you even hit that? It's all rock! | It's a walking wall! Hello, wall!
+Greenskins |  | +10 | So loud. Your big sister will calm you down. | There are so many of them, and they're so cheerful. | They're having a party, and we came with swords.
+Inquisitors |  | +10 | They look like they need a warm bath and a laugh. | I confess! Whatever it is, I confess! | They're very serious. I'll smile at them anyway.
+Insects |  | +10 | Ara... I don't like the ones with many legs. | One is on me. Is one on me? Look at my back! | It has six legs and I have two. That's not fair!
+Mermen |  | +10 | Careful, sweetie. The handsome ones pull you under. | They want us in the water. I'm staying up here. | Fish people! Do they mind when we eat fish?
+Plants |  | +10 | The flowers are moving. Don't pick any. | That tree just turned around. Trees don't do that. | The bush growled at me! I'll never eat salad again!
+Skeletons |  | +10 | So thin. Nobody fed you properly. | They're dead already! How do you stop a dead one? | They rattle! It's almost a tune!
+Slavers |  | +10 | Now I'm angry. Stand behind me. | Nobody's putting me in a cage. Run, or fight. Fight? | I know that kind of people. I'd rather be with ours.
+Slimes |  | +10 | Ara, that will never come out of my dress. | It ate his boot! He was wearing it! | It wobbles! Can I poke it? I'll poke it.
+Soldiers |  | +10 | Such neat rows. It's a shame to spoil them. | They've trained for this. I have not trained for this. | Real soldiers! They march so nicely!
+Spirits |  | +10 | It's older than us. Say good evening first. | How do you hit the wind? You can't hit the wind! | It's made of water! It has a face, and it's water!
+Tribesmen |  | +10 | We're standing in their home. I'd be cross too. | They know every bush here. I don't know one. | I like their paint! Do you think they'd do mine?
+Vampires |  | +10 | Such lovely pale skin. Keep your scarf on, sweetie. | He's looking at my neck. Stop looking at my neck! | They never see the sun. I know how that is!
+Zombies |  | +10 | Oh, dear. And I just washed these gloves. | They're slow. Good. I'm fast when I'm scared. | They smell worse than my cell in summer!
+Northern Jarldom |  | +10 | Big men with cold hands. Come here, then. | They drink before a fight. They're not even afraid. | Look at those beards! They have plaits in them!
+Western Kingdom |  | +10 | Knights. They'll bow first, at least. | All that armour, and I have a shirt. | Real knights! Their horses wear skirts!
+Eastern Empire |  | +10 | They're so quiet. I don't like it when it's so quiet. | They didn't blink. Not one of them blinked. | Such clean boots! In all this mud!
+Southern Isles |  | +10 | Warm people. Pity we met like this. | They're smiling, with axes. That's worse. | They came with drums! I like the drums!
+Wolfkin Tribes |  | +10 | Don't bare your teeth at me, young man. | They can smell that I'm scared. Everybody can. | They're howling! Can I howl too?
+Catfolk Bazaar |  | +10 | Hands on your purse, sweetie. Both hands. | Where did the third one go? There were three! | Their tails move when they think! It's lovely!
+Elven Woods |  | +10 | So pretty and so cross. | There's an arrow somewhere, and it has my name on it. | They don't make a sound! I make so many sounds!
+Dragon Throne |  | +10 | Such proud heads. They'll bow in a minute. | They have scales. My arrows don't like scales. | They walk like kings! All of them!
+Orc Horde |  | +10 | Loud boys. Your big sister isn't impressed. | They're cheering because they saw me. I'm the easy one. | They're all shouting hello! I think it's hello.
 ## boss | Before the last fight, by whose boss it is | The enemy's leader, last fight of every quest
 Bandits |  | + | You're their leader? Your mother would be so sad. | That's the one on all the posters. Why is he bigger? | He has the best hat! That's how you know!
 Beasts |  | + | Ara. So that's who made the footprints. | That's the mother. That's the mother of all of them! | It's as big as our stable! Good boy? Good boy!
@@ -153,21 +153,21 @@ Elven Woods |  | + | So old, and not one wrinkle. Tell me how you do it. | He wa
 Dragon Throne |  | + | All that gold on you. Isn't it heavy, dear? | He's working out what I'm worth. It's not taking long. | His horns have jewels on them! Little ones!
 Orc Horde |  | + | You had to fight for that seat. I can tell. | He picked up two of his own men to throw at us! | He's the loudest one I ever heard! I'm a bit jealous!
 ## after | After a fight | Two of the squad's lines are shown at most. Torv is a squadmate here
-Won | Nothing special happened | | Well done. Now wipe your faces. | Is it over? I'm opening my eyes. | We did it! We're all still here!
-Nobody was hurt | | | Not one scratch. Come here, all of you. | Nobody's bleeding? Check again. Check me. | Not even a bruise! I counted!
+Won | Nothing special happened | 10 | Well done. Now wipe your faces. | Is it over? I'm opening my eyes. | We did it! We're all still here!
+Nobody was hurt |  | 10 | Not one scratch. Come here, all of you. | Nobody's bleeding? Check again. Check me. | Not even a bruise! I counted!
 Over quickly | | | Already done? I hadn't rolled up my sleeves. | Is that all? Don't say that aloud. | That was it? I was still saying hello!
 It took very long | | | Sit down, everyone. Water first, then we walk. | I can't feel my legs. Are they still there? | That took so long I got hungry twice!
-Somebody is down | To the one who fell | | Torv, look at me. Only at me. Good. | Torv! Get up! I can't do this alone! | Torv! Don't sleep now! Tell me a joke!
-I got hurt | | | Ara... it's only blood. I have more. | I'm dying! No? Are you sure? | Ow! It's all right! It's only my good arm!
-It was very close | Nearly fell | | Don't tell the others how close that was. | I nearly died. I want everybody to know I nearly died. | I saw my grandmother! She said not yet!
+Somebody is down | To the one who fell | 10 | Torv, look at me. Only at me. Good. | Torv! Get up! I can't do this alone! | Torv! Don't sleep now! Tell me a joke!
+I got hurt |  | 10 | Ara... it's only blood. I have more. | I'm dying! No? Are you sure? | Ow! It's all right! It's only my good arm!
+It was very close | Nearly fell | 10 | Don't tell the others how close that was. | I nearly died. I want everybody to know I nearly died. | I saw my grandmother! She said not yet!
 Barely standing | On their last strength | + | Lend me your shoulder. Just for a moment. | I'm standing. Why am I standing? | Still up! Don't push me, though!
-I felled the boss | | | Sleep now. You were very naughty. | I hit him and he fell over. I hit him! | He fell down! Was that me? That was me!
-Torv did most of it | | | Torv, you showed off. I liked it. | From now on I stand next to Torv. | Torv, that was like a dance! With more blood!
+I felled the boss |  | 10 | Sleep now. You were very naughty. | I hit him and he fell over. I hit him! | He fell down! Was that me? That was me!
+Torv did most of it |  | 10 | Torv, you showed off. I liked it. | From now on I stand next to Torv. | Torv, that was like a dance! With more blood!
 Torv felled one after another | | | Slow down, Torv. Leave some for the rest of us. | How many was that, Torv? Remind me to be nice to you. | Torv, I ran out of fingers counting!
 I felled several at once | | | All of you at once? How forward. | They all fell over! I only closed my eyes and swung! | All of them, in one go! Did you see? Did you?
 I hit them all | | | One for each of you. I don't have favourites. | I just wanted them all to go away. | Everybody got one! That's only fair!
 A perfect hit | It felled the enemy | | Right where it hurts. Sorry, sweetie. | I was aiming at the other one. | Right in the middle! I should bake a cake!
-A perfect hit | It did not fell | | Did that sting? I meant it to. | I hit it, and now it's angry. | Got you! Oh, you're still up. Hello!
+A perfect hit | It did not fell | 10 | Did that sting? I meant it to. | I hit it, and now it's angry. | Got you! Oh, you're still up. Hello!
 Worn down at last | Poison, fire or bleeding did it | | There. It only took a little patience. | I just waited. Waiting is what I'm good at. | It fell down by itself! Slowly, but still!
 I felled the last one | Out of strength | | The last one. Now somebody carry my bag. | Was that the last? Say it was the last. | Last one! Now I'll lie down in the grass.
 An enemy's perfect hit | | | Ara. That one knew what he was doing. | He found the one place with no armour! | Oof! Good aim! I hate it, but good aim!
@@ -175,25 +175,25 @@ I took a huge blow | | | That will be blue tomorrow. How annoying. | Everything 
 Torv shielded me | | | You stood in front of me, Torv? Such a good boy. | Thank you, Torv. Please do that every time. | Torv, that was for me? I'll save you my bread!
 Torv healed me | | | Warm hands, Torv. Thank you. | You brought me back, Torv. Don't go far. | It stopped hurting! Torv, you're wonderful!
 What I packed helped | | | See? Your big sister thinks of everything. | I knew it. Always pack for the worst. | It worked! I packed it, and it worked!
-We ran | Beaten, or it could not be won | | Everyone out. I'll come last. | Run! Finally, somebody said it! | This way! Run now, laugh later!
+We ran | Beaten, or it could not be won | 10 | Everyone out. I'll come last. | Run! Finally, somebody said it! | This way! Run now, laugh later!
 ## home | Coming home from a quest | Each of the squad says one line. Torv is a squadmate here
-A good quest | | | You all did so well. Who wants a pat on the head? | I see our gate. I love that gate. | We're back! I missed my mouse!
+A good quest |  | 10 | You all did so well. Who wants a pat on the head? | I see our gate. I love that gate. | We're back! I missed my mouse!
 We won, but it cost us | | | Hot water and bandages first. Then you may be proud. | We won. Why does it feel like this? | We won! We just look terrible!
-It failed | | | Hush. Nobody cries alone tonight. | I told you we should stay home. I told you all. | Next time! There's always a next time!
+It failed |  | 10 | Hush. Nobody cries alone tonight. | I told you we should stay home. I told you all. | Next time! There's always a next time!
 We turned back in time | | | Coming home alive is never wrong. | Best decision of the whole week. | We ran really well, though! All together!
 The boss fell easily | I did it | | He was all noise, that one. | He just fell over. I'm as surprised as he was. | I hardly touched him! Down he went!
 The boss fell easily | Torv did it | | Torv, you made it look like nothing. | Torv did it. I was near him. It counts. | Torv went bonk, and it was over!
 The boss was hard | I did it | | I need a bath, a glass of wine and no questions. | I beat him. I'm never doing it again. | He was so strong! And I was a tiny bit stronger!
 The boss was hard | Torv did it | | Torv, come here. Let me see those hands. | Torv saved us all. Mostly me. | Torv got him at the very end! I screamed!
 The boss beat us | | | He was too much for us. This time. | He's still out there. He knows my face. | He was too strong. He had nice boots, though.
-Torv did most of the fighting | | | Torv worked hardest. He gets the biggest bowl. | I'm sleeping next to Torv's room tonight. | Torv did it all, and I held the bags!
-Torv took the blows for us | | | Torv, sit. You stood in front long enough. | Torv stood in front. I stood behind Torv. | Torv is blue all over! I'll carry his things!
-What a moment Torv had | | | Did you all see Torv? I'm still smiling. | Torv did a thing. I had my eyes shut, but I heard it. | I'll sing about Torv! I need a word for sword!
-I'm hurt | | | A little cut. Don't fuss, that's my job. | I can't feel my toe. Is that where it starts? | I'll limp a bit. It has a nice rhythm!
-Torv is hurt | | | Lean on me, Torv. Yes, all of your weight. | Torv's leg looks wrong. Should legs do that? | Hold on, Torv! I'll tell you about my mouse!
+Torv did most of the fighting |  | 10 | Torv worked hardest. He gets the biggest bowl. | I'm sleeping next to Torv's room tonight. | Torv did it all, and I held the bags!
+Torv took the blows for us |  | 10 | Torv, sit. You stood in front long enough. | Torv stood in front. I stood behind Torv. | Torv is blue all over! I'll carry his things!
+What a moment Torv had |  | 10 | Did you all see Torv? I'm still smiling. | Torv did a thing. I had my eyes shut, but I heard it. | I'll sing about Torv! I need a word for sword!
+I'm hurt |  | 10 | A little cut. Don't fuss, that's my job. | I can't feel my toe. Is that where it starts? | I'll limp a bit. It has a nice rhythm!
+Torv is hurt |  | 10 | Lean on me, Torv. Yes, all of your weight. | Torv's leg looks wrong. Should legs do that? | Hold on, Torv! I'll tell you about my mouse!
 I nearly died | | | I thought of all of you for a moment. That's all. | I'm sleeping under the bed tonight. | I'm so glad I still have a nose! And feet!
 Torv nearly died | | | Never frighten me like that again, Torv. | If Torv can nearly die, what about me? | Torv! You're here! Let me hug you! Gently!
-All the pay | | | A full purse. I'm buying you all something warm. | They paid all of it? What's the catch? | You should have seen the bag! It jingled!
+All the pay |  | 10 | A full purse. I'm buying you all something warm. | They paid all of it? What's the catch? | You should have seen the bag! It jingled!
 Part of the pay | | | Half a purse. We'll eat plain this week. | Half the money, and I was fully scared. | Half is still a lot of soup!
 No pay | | | Nothing? Well. You're home, and that's enough. | All that running, and not one coin. | Empty bag! Easy to carry, at least!
 We found something | | | We brought something home. Close your eyes. | We took something. Will somebody want it back? | Wait till you see! I carried one corner of it!
@@ -205,24 +205,24 @@ Torv did well on the way | | | Clever hands, Torv. Who taught you that? | I'd ha
 I failed on the way | | | My fault, that one. I'll make supper. | I said I couldn't do it. Nobody listens. | I broke it. It broke very nicely, though!
 Torv failed on the way | | | Torv, stop sulking. It happens to everybody. | It wasn't your fault, Torv. I'd have fainted. | Torv, everybody drops things! I drop everything!
 ## week | The end of the week | Up to four speak. Torv is somebody they know
-I went up a level | | | Your big sister got better. Did you notice? | I'm stronger! Don't send me anywhere worse, please. | I got better! Look! Look at this arm!
+I went up a level |  | 10 | Your big sister got better. Did you notice? | I'm stronger! Don't send me anywhere worse, please. | I got better! Look! Look at this arm!
 I could, but my heart isn't in it | Morale too low to level | m | I'm tired, sweetie. Ask me again when I've smiled. | I can't get braver like this. I barely sleep. | -
 I got worse | Morale fell | m | I'm not myself this week. Don't look at me. | I had some courage last week. It's gone. | -
-I got better at my skill | | | Practice, sweetie. That's my whole secret. | I'm getting good at this. Will I have to do more of it? | I hardly dropped anything this week!
+I got better at my skill |  | 10 | Practice, sweetie. That's my whole secret. | I'm getting good at this. Will I have to do more of it? | I hardly dropped anything this week!
 My training is done | | | The teacher ran out of things to teach me. | I passed! Nobody hit me very hard! | I finished! Do I get a hat for that?
-A week of lessons | | | My teacher is strict. I rather like it. | Today I learned how to fall. I was good at it. | I learned such a lot! I forgot half already!
+A week of lessons |  | 10 | My teacher is strict. I rather like it. | Today I learned how to fall. I was good at it. | I learned such a lot! I forgot half already!
 I taught somebody | | | She blushes when I correct her. She learns, though. | I taught him to duck. He'll thank me. | I taught somebody! They wrote it down and everything!
-A week of work | | | My back hurts. Somebody with strong hands, please? | A whole week, and nothing fell on me. | I worked and I sang. Mostly at the same time!
-A week without a job | | | I did nothing all week. My skin looks lovely. | Nobody asked me to do anything. Perfect week. | I counted my wall again. Still the same stones!
-A week in bed | | | Somebody sit with me. I'm bored of the ceiling. | Two more weeks, I think. Maybe ten. | People brought me soup! In bed! Like a king!
-Came home hurt | | | It's only a wound. Pass me that needle. | Don't touch it. Don't look at it either. | It goes purple, then green! It's quite pretty!
-Healed | | | Good as new. Did you miss me? | It healed. Now they'll send me out again. | I can jump again! See? Ow. Almost!
+A week of work |  | 10 | My back hurts. Somebody with strong hands, please? | A whole week, and nothing fell on me. | I worked and I sang. Mostly at the same time!
+A week without a job |  | 10 | I did nothing all week. My skin looks lovely. | Nobody asked me to do anything. Perfect week. | I counted my wall again. Still the same stones!
+A week in bed |  | 10 | Somebody sit with me. I'm bored of the ceiling. | Two more weeks, I think. Maybe ten. | People brought me soup! In bed! Like a king!
+Came home hurt |  | 10 | It's only a wound. Pass me that needle. | Don't touch it. Don't look at it either. | It goes purple, then green! It's quite pretty!
+Healed |  | 10 | Good as new. Did you miss me? | It healed. Now they'll send me out again. | I can jump again! See? Ow. Almost!
 Back from working for a client | | m | Nice people. They didn't want to give me back. | They had a big dog. I spent the week on a table. | -
 Raised spirits | | m | I feel lovely today. Who wants a hug? | I slept all night. With the lamp out! | -
 Low spirits | | m | Come and sit with me. Don't say anything. | I packed my bag. I only looked at it. | -
 A better mood | A thrall's fear went down | t+ | - | - | It's nicer here lately. Did you hear? They laughed!
 A worse mood | A thrall's fear went up | t+ | - | - | I'll sing a bit quieter this week, I think.
-Too little food | | | You're all too thin. This can't go on. | Is there no food? None? Did anybody look twice? | My belly sings louder than me!
+Too little food |  | 10 | You're all too thin. This can't go on. | Is there no food? None? Did anybody look twice? | My belly sings louder than me!
 Nothing to drink | | m | My lips are dry. Water, somebody, please. | No water? People die of that, you know! | -
 No way to wash | | m | Don't stand so close. I haven't had a bath. | I smell. Now they can find me in the dark. | -
 No proper clothes | | m | I've mended this dress three times now. | There's a hole in my shirt. Right over my heart! | -
@@ -242,10 +242,10 @@ Something new for their wellbeing | A rug, soap, a cloak | t+ | - | - | A blanke
 Something new for their discipline | Harder work, more guards | t+ | - | - | New work! It's so hard that I sleep like a stone!
 Enjoyed something this week | Any need | m | Little things, sweetie. That's what makes a week. | For an hour I forgot to be afraid. | -
 We ran out of something | | | Empty. Somebody was greedy, and I know who. | We've run out? What if there's a siege? | All gone! I licked the pot, that was me!
-Something is running low | | | We should buy more, before you all start to pout. | It's nearly gone. I'm hiding some. | Not much left! Small bites, everybody!
-A new building | | | A new room! Let's choose the curtains. | How thick are the walls in the new one? | Something new to look at! I can see it from my bars!
+Something is running low |  | 10 | We should buy more, before you all start to pout. | It's nearly gone. I'm hiding some. | Not much left! Small bites, everybody!
+A new building |  | 10 | A new room! Let's choose the curtains. | How thick are the walls in the new one? | Something new to look at! I can see it from my bars!
 A building got better | | | Much better. You've grown, dear house. | They fixed it up. Does it have a back door now? | It's so big now! Everything echoes!
-We made something new | The one who made it | | I made it myself. You may touch it. | I made it, and it didn't blow up. | I made that! With these! With my own hands!
+We made something new | The one who made it | 10 | I made it myself. You may touch it. | I made it, and it didn't blow up. | I made that! With these! With my own hands!
 We finished somebody's order | | | They were pleased. Of course they were. | They got what they wanted. So they won't come here. | They liked it! I packed it with a ribbon!
 We found a recruit | A new person waits at the door | | Somebody new? I'll make up a bed. | We don't know them. Who checked their bag? | Somebody new! I hope they like singing!
 We took a captive | | | Ara. Be nice to that one. At least at first. | Is that cage locked? Try it again. | Hey, new one! It gets better! The soup does, at least!
@@ -334,8 +334,8 @@ Torv, a good comrade, is back | Somebody they get on with | + | Welcome home, To
 I retire | Their last words as they leave | m+ | Be good to each other. Your big sister will hear of it. | I did it. I'm leaving on my own two legs! | -
 I'm back from retirement | | m+ | Did you eat well without me? I can see you didn't. | I had a safe life. I locked it up and came here. | -
 ## road | At a curio, by what stands there | Said instead of the one line above, as they step up. Twelve lines for a thing or an animal, eight said to a person
-A thing or an animal | Anything in the road that is no person | + | Me first. That's what big sisters are for. | I'm going. Slowly. Nobody push me. | New things are my favourite! Well, most of them!
-A person | Said to them, face to face | + | You look like somebody who needs a good talk. | I'm not here to fight. Are you? Please say no. | Hello! You're the first new face I've seen in ages!
+A thing or an animal | Anything in the road that is no person | +12 | Me first. That's what big sisters are for. | I'm going. Slowly. Nobody push me. | New things are my favourite! Well, most of them!
+A person | Said to them, face to face | +8 | You look like somebody who needs a good talk. | I'm not here to fight. Are you? Please say no. | Hello! You're the first new face I've seen in ages!
 ## year | The year in the special edition | The paper of the year's first week. Somebody comments on the year, and each of the eight people of the year on their own title
 A good year | On the front, beside READ MORE | + | What a lovely year. You've all grown so much. | A whole year, and I'm still here. I've checked. | Best year I ever had in a cell! Easily!
 A hard year | On the front, beside READ MORE | + | That was a long one. Come and sit by me. | Is it over? Really over? Then I'm coming out. | We're still here, aren't we? That's the good bit!
@@ -347,3 +347,8 @@ I am Quick Thinker | They passed the most checks on the way | + | A smile opens 
 I am Rising Star | They learned the most | + | You see? Your big sister can still learn a thing or two. | The more I know, the more I worry. | I learned something new every week! I told everybody!
 I am Most Hurt | They were wounded the most | + | Don't make that face. I let you all fuss over me. | I said it was dangerous! I said it every time! | I've won something! Ow! I've won something!
 I am Best Loaner | A merc, lent out for the most gold | m+ | Everybody wanted to borrow me. Are you jealous? | They were quiet people. I liked quiet people. | -
+## skill | What they say to your clicks, whatever they are good at | Mixed with the two or three that go by skill or style
+own-page | On their own page, whatever they are good at | +7 | Ara, it's you. Come closer, I won't bite. | Did something happen? No? Then why are you here? | Oh, you came by! That makes two nice things today!
+put-to-work | The leader gives them a job, whichever it is | +7 | Leave it to me, sweetie. And eat something meanwhile. | Is it indoors? Then yes. Quickly, before you change your mind. | Me? Yes! Where do I stand?
+sent-on-a-quest | Put in the squad, whatever they are good at | +7 | Me? Then somebody has to promise to behave while I'm away. | Out there? Me? Did everybody else say no? | I get to go outside! Outside! Thank you!
+everyday-remark | Now and then, in the fort | +8 | Somebody has been crying in the pantry. I'll find out who. | Two knocks, then my name. That's how I like a door. | I counted my friends today. I ran out of fingers!

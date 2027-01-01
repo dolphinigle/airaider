@@ -5,7 +5,7 @@ python3 read.py tally TAG"""
 import json, re, sys, random, time, collections, hashlib
 from concurrent.futures import ThreadPoolExecutor
 import lines as L
-from write import RAW, A, opt, slug, ask, voice, late, ASKED
+from write import RAW, A, opt, slug, ask, voice, late, ASKED, finished
 SIZE = 90
 READER = """You read the spoken lines of a fantasy game before it is sold, as a careful player and editor would. The player leads a company of mercenaries and thralls (captives who are made to work) in a fort. A line is shown in a speech bubble over the speaker's head, alone, for a few seconds. You are told who speaks, what is true at each moment, and the lines that may be shown then. The game picks a line by chance whenever that moment comes, in thousands of different games, so the speaker's looks, trade, race and age differ from game to game. {n} is the name of another person of the company, put in by the game.
 
@@ -71,21 +71,22 @@ def read(d, v, part, no, model, POOL, old):
             (h2 if i in trap else h).write(json.dumps(dict(r, v=v, trap=trap[i]) if i in trap else r, ensure_ascii=False) + '\n')
     with open(d / 'read' / 'calls.log', 'a') as h: h.write(json.dumps(dict(v=v, n=len(part), tok=tok, usd=usd, sec=round(sec, 1), at=round(time.time()))) + '\n')
     print(time.strftime('%H:%M:%S'), v, len(part), 'lines', len(f), 'failed', f'{sum(i in f for i in trap)} of {len(trap)} planted seen', tok, 'tokens', f'{sec:.0f} s', flush=True)
+OLD = {}  # (voice, key) -> the lines the game has there already (--old)
 def pack(d, vs, new, no, model, POOL):
     """several voices in one call, for a small group (L.PAIR): the moments once at the top, the line numbers run on; two lines planted a voice"""
     if late(): return
-    ms = list(dict.fromkeys(L.base(k) for v in vs for k, _ in new[v])); out = [f"{len(vs)} SPEAKERS, one after the other, each with lines of their own; judge each only by who they are. The line numbers run on. For each speaker answer first with {{\"speaker\": number, \"talks\": \"..\", \"never\": \"..\"}}, then with the failed lines of that speaker.\n", 'WHERE THEY ARE. ' + L.M[ms[0].split('/')[0]][0], 'THE MOMENTS']; rows = []; trap = {}
-    out += [f"{chr(65 + i)}. {b.split('/', 1)[1].split(' | ')[0].replace('Torv', '{n}')}: {L.M[b.split('/')[0]][1][b.split('/', 1)[1]]}" for i, b in enumerate(ms)]
+    ms = list(dict.fromkeys(L.base(k) for v in vs for k, _ in new[v])); out = [f"{len(vs)} SPEAKERS, one after the other, each with lines of their own; judge each only by who they are. The line numbers run on. For each speaker answer first with {{\"speaker\": number, \"talks\": \"..\", \"never\": \"..\"}}, then with the failed lines of that speaker.\n", *(f'WHERE THEY ARE, {g}. ' + L.M[g][0] for g in dict.fromkeys(b.split('/')[0] for b in ms)), 'THE MOMENTS']; rows = []; trap = {}
+    out += [f"{chr(65 + i)}. {L.name(*b.split('/', 1))}: {L.M[b.split('/')[0]][1][b.split('/', 1)[1]]}" for i, b in enumerate(ms)]
     for j, v in enumerate(vs):
         part = sorted(new[v], key=lambda r: (ms.index(L.base(r[0])), L.sex(r[0]))); g = random.Random(f'{v}{no}{part[0][1]}'); plant = {}
-        for kind in ['voice', 'wrong'] if L.base(part[0][0]).startswith(('road/', 'year/')) else g.sample(['voice', 'moment', 'wrong'], 2):  # there a copy from another moment makes the reader fail the true line as its twin
+        for kind in ['voice', 'wrong']:  # there a copy from another moment makes the reader fail the true line as its twin
             k, t = g.choice(part); b = L.base(k); t2 = g.choice(WRONG) if kind == 'wrong' else None
             if kind == 'voice' and (c := [t for vv, t in POOL.get(b, []) if vv != v and L.thrall(vv) == L.thrall(v)] or [t for vv, t in POOL.get(b, []) if vv != v]): t2 = g.choice(c)
             if kind == 'moment' and (c := [t for kk, t in part if L.base(kk) != b and ('{n}' in t) == ('{n}' in L.M[b.split('/')[0]][1][b.split('/', 1)[1]])]): t2 = g.choice(c)
             if t2: plant[k, t] = (kind, k, t2)
         out.append(f'\n===== SPEAKER {j + 1} =====\n' + voice(v, False).replace('This is the bar for voice and length; the lines and their ideas are taken, so find others:', '') + NOTE.get(v, '')); at = None
         for k, t in part:
-            if (L.base(k), L.sex(k)) != at: at = (L.base(k), L.sex(k)); out.append(f'{chr(65 + ms.index(at[0]))}, {at[1].upper()}')
+            if (L.base(k), L.sex(k)) != at: at = (L.base(k), L.sex(k)); out.append(f'{chr(65 + ms.index(at[0]))}, {at[1].upper()}'); out += [f'* {x}' for x in OLD.get((v, k), [])]
             rows.append((v, k, t)); out.append(f'{len(rows)}. {t}')
             if (k, t) in plant: kind, kk, t2 = plant[k, t]; trap[len(rows)] = kind; rows.append((v, kk, t2)); out.append(f'{len(rows)}. {t2}')
     for _ in range(3):
@@ -122,6 +123,9 @@ if __name__ == '__main__':
         for v, x in R.items():
             for k, t in x: POOL[L.base(k)].append((v, t))
             done = {(r['k'], r['t']) for r in load(d / 'read' / f'{slug(v)}.jsonl')}; new[v] = [r for r in x if r not in done]
+        if '--old' in A:
+            for v in V:
+                ks = {k for k, _ in new[v]}; [OLD.setdefault((v, r['k']), []).append(r['t']) for r in (finished(v) if ks else []) if r['k'] in ks]
         for v in sorted((v for v in V if new[v]), key=L.thrall):  # mercs, then thralls
             if jobs[-1] and sum(len(new[x]) for x in jobs[-1]) + len(new[v]) > size: jobs.append([])
             jobs[-1].append(v)
