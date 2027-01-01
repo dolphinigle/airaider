@@ -49,6 +49,8 @@ One page, each banner played on its button over the same stage (`airaider-data/c
 
 **Five are still without one.** Seven conditions open a quest with a banner (v6-modules/Quests.md part 12); besides Blood Moon and Dread Fog: a land in danger, a land's good week, an enemy on the rise, a bounty on an enemy, a faction's region. Found when the designer asked "these are ALL the banners? no others right?"
 
+**Six of 36 (1 January, later):** the designer: "for quest complete its best if you have 36 possible sprites and its randomly chosen, two for each (race, gender)"; "remove the trumpt et guy, he makes it look weird. instead mimic the treasure chest on the right that appears, find something that works"; "the rest good!" (Combat Start with its harder hit: accepted). `party.py` has the 36 with a sentence each and writes `prompts/party-2..6.txt`, drawn with the first sheet attached; the left side is a loot sack that pops open like the chest and throws out a crown, a goblet and gems (`prompts/pieces-sack.txt`).
+
 ## Next
 
-1. The designer's look at the harder hit of Combat Start and the partying mercs of Quest Complete (on the page since 20:34). 2. The five other conditions, on their word. 3. Done for Quest Failed, Blood Moon and Dread Fog: stills in concept-art.md (midquest-18 to 20), pieces in `assets/v6/quest-ui/titles`, every time and place in `titles.html` here (a copy of the page's player, table `SC`; x and y of each piece are its middle on a 1600 x 900 screen). The other two go in the same way, then one message to folder 3.
+1. The 36 and the sack on the page; the designer's look. 2. The five other conditions ("Five banners: yes do it"): folder 2, by [FIVE.md](FIVE.md). 3. "lets finalize the quest banners so you can give it to 1": all pieces into `assets/v6/quest-ui/titles`, stills into concept-art.md, one message to folders 1 and 3 with `titles.html`.
