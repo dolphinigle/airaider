@@ -32,3 +32,7 @@ The repainting in pieces works: nine meadow pieces fit the old painting with no 
 ## Verdict
 
 Open until the designer has seen the page.
+
+## The first page (2 January 2027)
+
+All 32 pieces drawn (none failed; likeness .90 to 1.00, shift 0) and joined by `work/build.py`; the page draws them in `new.js`. In Chrome: no errors, all pictures load. Found and mended: no grass between the new trees and the new meadow's ends at both sides of the fort (the old front's grass stands there now). `work/shots.mjs OUT mode:what:key …` takes pictures of the page; `work/all.py` makes the small whole fort. [The fort and its land, close up](https://claude.ai/artifact/SxSCTADm8ySXvx2AZrtvN6) waits for the designer.
