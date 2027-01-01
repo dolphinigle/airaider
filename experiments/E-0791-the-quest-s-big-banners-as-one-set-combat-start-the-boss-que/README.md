@@ -27,6 +27,8 @@ One page, each banner played on its button over the same stage (`airaider-data/c
 | Blood Moon, about 2.5 s | the red moon rises behind everybody, the cloth, dyed dark red, rolls down from its rod: name and what it does | wolves |
 | Dread Fog, about 2.5 s | the faces drift through the room, the cloth grey-green | ghostly-moan |
 
+**The designer: "by mock i mean codex mock" (D-1103 point 4340).** So the six are painted as whole screens (`prompts/screens/`, `raw/pics/screens/`; the accepted pictures of each scene attached, `refs/`), looked at by Haiku (`look.py`). Page: https://claude.ai/artifact/8ZfshrEpMtpJJoWmj8UxFQ, source `airaider-data/quest-banners-page/`. The boss's ribbon sloped at first (`boss-sloping.png`) and is painted again.
+
 ## Next
 
-1. Haiku looks at the second emblems sheet. 2. The page; Haiku looks at each banner at four moments. 3. The designer; then the pieces into `assets/v6/quest-ui`, the timings to folder 3.
+1. The designer's word on the page. 2. Then the accepted pictures into concept-art.md, the pieces cut from them (the two sheets here where they fit) into `assets/v6/quest-ui`, the table above as timing to folder 3.
