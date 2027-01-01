@@ -24,7 +24,9 @@ Folder 5 helps folder 1 build v6. Its session is called "V6 coordinator": find i
 
 **State, 1 January 23:55:** written and being compiled: `Views/PersonPage.cs` with its tests, `People/OwnPaper.cs`, `People/PersonPopup.cs`, `OpenGame.OpenPerson`, `Gallery/PersonTrial.cs` (views `person`, `person-thrall`, `person-captive`, `person-hurt`, `person-full`). Next: pictures, a look by Haiku, the app's trial, push; then one line to folder 1, who wires the right-click. Not in it yet: changing the epithet, the small figure with its bubble, Love Interest, a captive's conversion.
 
-## Job 0b, after it: a building's page (from folder 1, points of D-1103 after playing 0.6.3)
+**The designer's order (point 4392, by folder 1, 2 January 00:05): first all that a whole week of play needs, the small points of the screens after that, together** (one list: v6-work.md section 7b). So: the rest of 3.18 (Inventory, relics, Morale with Terror), then 3.19 "End the week?", then 3.20 the popups. Job 0b and the drawn pieces' leftovers wait for that list. No release is urgent; the next when a week can be played.
+
+## Job 0b, later, with the list of small points: a building's page (from folder 1, points of D-1103 after playing 0.6.3)
 
 **Pull folder 1's next push first** (Holiday Room; it changes `InsidePage`, `InsideSheet`, `RoomStage`, `IdleStrip`). 4358, the card of whoever is held, is folder 1's (`HeldCard`).
 - **4378:** the tabs flat, as in E-0675 `mock/play/farm.html` (`Kit/Pieces/Tabs.cs`, so every page with tabs changes). The workers' frieze comes from folder 4 later.
