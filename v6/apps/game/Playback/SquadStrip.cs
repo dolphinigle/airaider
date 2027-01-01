@@ -1,5 +1,6 @@
 using Godot;
 using Misfits.Core;
+using Misfits.Game.Battle;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Pieces;
 using Misfits.Views;
@@ -46,8 +47,8 @@ internal sealed partial class SquadStrip : Control
             _right.AddChild(tile);
         }
         _right.AddChild(_ring = new(kit) { Position = new(-RingFromRight - 73.5f, 4) });
-        _right.AddChild(_goesOn = new(kit, Line.Of("playback/on"), goesOn, Deed.Main, ButtonSize.Large) { Visible = false });
-        _goesOn.Position = new(-RingFromRight - _goesOn.CustomMinimumSize.X / 2 + 8, (High - _goesOn.CustomMinimumSize.Y) / 2);
+        _right.AddChild(_goesOn = new(kit, Line.Of("playback/on"), goesOn, Deed.Plain, ButtonSize.Large) { Visible = false });
+        _goesOn.Position = new(-_goesOn.CustomMinimumSize.X - 22, (High - _goesOn.CustomMinimumSize.Y) / 2);
         Resized += () => _right.Position = new(Size.X, 0);
         tally.Changed += Update;
         tally.Hurt += Hurt;
@@ -78,6 +79,9 @@ internal sealed partial class SquadStrip : Control
         for (int card = 1; card <= _cards.Length; card++) Between(CardsFrom + card * Each - 20);
         Between(Size.X - RingFromRight - 92);
     }
+
+    /// <summary>Where something won flies to, on the stage.</summary>
+    public static readonly Vector2 LootAt = new(BattleStage.Wide - LootFrom + 190, BattleStage.High - High / 2);
 
     private void Between(float at) => DrawLine(new(at, 12), new(at, High - 14), Colours.Gilt with { A = .45f }, 2);
 

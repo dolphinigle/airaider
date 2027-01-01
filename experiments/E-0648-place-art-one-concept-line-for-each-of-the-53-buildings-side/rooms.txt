@@ -2009,6 +2009,56 @@ props: a magician's table of tricks, water pipes, a chessboard, bowls of sweets
 places: 1 42 a bit back right; 2 68 front left; 3 20 front right; 4 90 a bit back left; 5 56 far back left
 art: A cavern lounge with silk canopies pitched like tents over the couches: the lounge deep under a rich mercenary company's castle. The floor is white brick covered in thick carpets, the tent poles dark carved hardwood, the couches red velvet. A magician's table of tricks, water pipes, a chessboard and bowls of sweets help the time pass. The place is lazy and luxurious.
 special: -
+= Holiday Room | windows
+- 1 | above | Holiday Room
+mood: Lazy and carefree.
+props: a fishing rod, a clay jug with cups, a sheepskin, a hat on a peg
+- 1 | underground | Holiday Room
+mood: Lazy and quiet.
+props: a flute, a lantern on a pole, a clay jug with cups, a straw mat
+- 2 | above | Restful Holiday Room
+mood: Restful and easygoing.
+props: a basket of oranges, a lute, clay cups, a round rug
+- 2 | underground | Restful Holiday Room
+mood: Cozy and sleepy.
+props: a pot of tea, a flute, small oil lamps, a bowl of nuts
+- 3 | above | Splendid Holiday Room
+mood: Cheerful and light.
+props: potted lemon trees, iron lanterns, a low stool, a jug of juice
+- 3 | underground | Splendid Holiday Room
+mood: Cheerful and playful.
+props: big shells, a basket of coconuts, iron lanterns, straw mats
+- 4 | above | Suite
+mood: Dreamy and luxurious.
+props: a silver tray of fruit, perfume bottles, a lute, soft slippers
+- 4 | underground | Suite
+mood: Dreamy and still.
+props: a silver tray of sweets, a small harp, bronze lamps, soft furs
+= Mail Room | windows
+- 1 | above | Mail Room
+mood: Homely, busy and very untidy.
+props: a fat sack of grain, an ink pot full of goose quills, balls of string, loose feathers
+- 1 | underground | Mail Room
+mood: Homely, busy and very untidy.
+props: a ball of string, a goose quill and an ink pot, a small stool, a basket
+- 2 | above | Trusty Mail Room
+mood: Friendly and overfull.
+props: a leather post bag, balls of string, sticks of red wax, a timber bench
+- 2 | underground | Trusty Mail Room
+mood: Friendly and overfull.
+props: lanterns, coils of rope, a timber bench, balls of string
+- 3 | above | Swift Mail Room
+mood: Hectic and warm.
+props: brass scales, quills in a jar, sticks of red wax, iron lanterns
+- 3 | underground | Swift Mail Room
+mood: Hectic and funny.
+props: candles, balls of string, quills in a jar, a stool
+- 4 | above | Post Office
+mood: Grand and overfull.
+props: silver inkwells, bronze lamps, a polished post horn, parcels tied with silk ribbon
+- 4 | underground | Post Office
+mood: Warm and gloriously untidy.
+props: silver inkwells, a tray of tea, bronze lamps, letters tied with silk ribbon
 = Dormitory | windows
 - 1 | above | Dormitory
 space: a plank room with a double bunk at each side and an open floor between them

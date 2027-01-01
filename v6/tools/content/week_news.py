@@ -15,6 +15,7 @@ import re
 import events as of
 from big_words import write_big
 from events import EPITHETS, NAMES, ROMANCE, LeftOut, building, enemy, faction, good, named, people, relation, skill, squashed, story
+from front_remarks import remark_on
 from rows import at_least, key, star, stop, told, write_rows
 
 # What the fact behind it brings by itself, and no row repeats: a raid's card and its gold, the hunt, a faction's first gift, a family's moods.
@@ -231,6 +232,8 @@ def convert():
         words[row['id']] = [[named(row['title']), named(row['text'])]]
     for why, ids in left.items():
         print(f'left out, {why}: {len(ids)}: {" ".join(ids)}')
+    for row in made:
+        row['remark'] = remark_on(row)
     write_rows('events/events.jsonl', made, len(made), may_be_empty=('stories',))
     kinds = {kind: tells for kind, tells, _ in KINDS.values() if kind}
     write_rows('records/news-kinds.json', [{'key': kind, 'tells': None if tells == 'always' else tells} for kind, tells in kinds.items()], 39)

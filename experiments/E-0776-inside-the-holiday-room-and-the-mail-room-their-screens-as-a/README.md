@@ -47,3 +47,5 @@ Every name, room, icon, strip, woodcut, goal drawing and decoration of both buil
 ## Next
 
 1. The designer's yes to the names and pictures; then HOWTO.md "Before drawing" 1 and 3, folder 2 told, and from 6 January the drawings.
+**The pictures, 1 January 2027 (points 4292 to 4302): all drawn, accepted, cut and filed.** 16 rooms and the winter one, 2 sheets of boxes, 4 icons, 2 strips, 4 woodcuts, 2 goals, 2 decorations. What the designer changed: the Holiday Room half outdoors was tried and refused ("indoor holiday room looks better"); the Mail Room "a lot messier" but "NOT broken" (the first messy one had a crooked pigeon house), and no letters hanging on strings; the decoration of "Old friends" is a mailbox instead of a pigeon house (E-0740 `all20`, `pick20.py`). *Learned:* words of disorder (crooked, burst, tipped over) draw broken things; for a mess say how MUCH there is and that the furniture is whole.
+

@@ -11,7 +11,7 @@ namespace Misfits.Game.Battle;
 /// </summary>
 internal sealed partial class Bars : Node2D
 {
-    private const float Wide = 170, High = 15, GoldHigh = 8, Gap = 5, Edge = 2.5f, Over = 26, MostOver = 80, Highest = 176;
+    private const float Wide = 170, High = 15, GoldHigh = 8, Gap = 5, Edge = 2.5f, Over = 26, MostOver = 110, Highest = 176;
     private const double Lit = .35, Drains = .5, Flashes = .16;
     private static readonly Color Ours = new("#63c22f"), Theirs = new("#d23325"), Lost = new("#ffd23e"), Shield = new("#3f9bea"), Gold = new("#f0b73a"), White = new("#fffaf2"), Ink = new("#17100c"), Shine = new(1, 1, 1, .28f);
 
@@ -70,9 +70,9 @@ internal sealed partial class Bars : Node2D
     {
         const float wide = Wide;
         Vector2 above = _stage[who].Above;
-        // All of a side on one line, but nobody's far over their head.
-        float line = _vitals.All.Keys.Where(one => one.Side == who.Side && !_bosses.Contains(one)).Min(one => _stage[one].Above.Y);
-        Rect2 health = new(above.X - wide / 2, Math.Max(Highest, Math.Max(line, above.Y - MostOver) - Over - High - Gap - GoldHigh), wide, High);
+        // All on one line as far as heads allow it, and each where they belong, also while they are with somebody else to strike them.
+        float line = _vitals.All.Keys.Where(one => !_bosses.Contains(one)).Min(one => _stage[one].Above.Y);
+        Rect2 health = new(_stage[who].Home.X - wide / 2, Math.Max(Highest, Math.Max(line, above.Y - MostOver) - Over - High - Gap - GoldHigh), wide, High);
         Frame(health, White);
         float shield = vital.Shielded, hp = vital.Share, blue = Math.Min(hp, 1 - shield);
         Fill(health, hp, _lit[who].From, Lost);

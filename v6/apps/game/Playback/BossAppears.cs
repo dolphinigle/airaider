@@ -11,9 +11,10 @@ namespace Misfits.Game.Playback;
 /// <summary>Before the last fight the boss is there alone: his splash, which melts into the dark at its edges, with his name and all that he can do; the others are shadows (D-1103 point 184; picture midquest-3).</summary>
 internal sealed partial class BossAppears : Node2D
 {
-    private const float Side = 930, From = 1000, Left = 300, Wide = 700, Top = 218, Bar = 268;
+    private const float Side = 850, From = 1050, Down = 72, Left = 300, Wide = 700, Top = 218, Bar = 268;
     private static readonly Color Gold = new("#f6c453");
-    private readonly string _kind, _name;
+    private static readonly GradientTexture2D Smoke = new() { Width = 128, Height = 128, Fill = GradientTexture2D.FillEnum.Radial, FillFrom = new(.5f, .5f), FillTo = new(1, .5f), Gradient = new() { Colors = [new("#d01530"), new("#8e0f24c0"), new("#5a0a1800")], Offsets = [0, .55f, 1] } };
+    private readonly string _kind, _name, _auto;
     private readonly PictureBox _boss;
     private static readonly Shader Melts = new()
     {
@@ -25,10 +26,10 @@ internal sealed partial class BossAppears : Node2D
     /// <param name="all">What all foes of the quest have.</param>
     public BossAppears(KitTools kit, FoeView boss, string name, Line kind, Seq<ModView> all)
     {
-        (_name, _kind) = (name, $"{kit.Book.Say(Line.Of("playback/boss"))} · {kit.Book.Say(kind)}");
+        (_auto, _name, _kind) = (kit.Book.Say(Line.Of("playback/auto")), name, $"{kit.Book.Say(Line.Of("playback/boss"))} · {kit.Book.Say(kind)}");
         ShaderMaterial melting = new() { Shader = Melts };
         melting.SetShaderParameter("side", Side);
-        AddChild(_boss = new(kit, $"enemies/{boss.Drawn.Name}", fills: true) { Size = new(Side, Side), Position = new(From, 0), Material = melting });
+        AddChild(_boss = new(kit, $"enemies/{boss.Drawn.Name}", fills: true) { Size = new(Side, Side), Position = new(From, Down), Material = melting });
         AddChild(_words);
         float down = Top + 190;
         Says(MoveSigns.Of(boss.Move.Name), boss.MoveName, boss.AboutMove, 84, TextSize.Title);
@@ -51,7 +52,7 @@ internal sealed partial class BossAppears : Node2D
         set
         {
             float here = 1 - MathF.Pow(1 - value, 3);
-            (Modulate, _boss.Position, _words.Position) = (new(1, 1, 1, Math.Min(1, value * 2)), new(From + 420 * (1 - here), 0), new(-240 * (1 - here), 0));
+            (Modulate, _boss.Position, _words.Position) = (new(1, 1, 1, Math.Min(1, value * 2)), new(From + 420 * (1 - here), Down), new(-240 * (1 - here), 0));
         }
     }
 
@@ -61,6 +62,8 @@ internal sealed partial class BossAppears : Node2D
     public override void _Draw()
     {
         DrawRect(new(0, 0, BattleStage.Wide, BattleStage.High), new(.02f, .02f, .06f, .35f));
+        // Red smoke comes from behind him.
+        DrawTextureRect(Smoke, new(From - 420, Down - 260, Side + 840, Side + 520), false);
         Rule(Top - 20, .8f);
         Write(_kind, new(Left + 34, Top + 20), TextSize.Heading, new("#e8c9a4"), Weight.Bold);
         Write(_name, new(Left, Top + 92), Fitting(), Gold, Weight.Heavy);
@@ -68,6 +71,7 @@ internal sealed partial class BossAppears : Node2D
         DrawCircle(new(Left + Wide / 2, Top + 122), 7, Gold, antialiased: true);
         foreach (int side in new[] { -1, 1 }) for (int leaf = 1; leaf < 5; leaf++) Leaf(new(Left + Wide / 2 + side * leaf * 15, Top + 122 - leaf * 2.5f), side);
         Vector2 bar = new(Left + 120, _barDown);
+        Write(_auto, new(Left + 34, _barDown + 13), TextSize.Plain, Colours.OnDark, Weight.Bold);
         DrawRect(new(bar, new(Bar, 8)), new("#4b4450"));
         DrawRect(new(bar, new(Bar * TimeLeft, 8)), Gold);
 

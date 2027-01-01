@@ -34,7 +34,8 @@ public sealed record Witness(Id<Unit> Unit, RoleIn Role)
 public abstract record About;
 
 /// <param name="Level">None: it isn't about one.</param>
-public sealed record AboutSkill(Key<Skill> Skill, int? Level = null) : About;
+/// <param name="Star">The same.</param>
+public sealed record AboutSkill(Key<Skill> Skill, int? Level = null, Star? Star = null) : About;
 
 /// <param name="Name">Which of the names this kind has at this star, from 1.</param>
 public sealed record AboutWound(Key<InjuryKind> Kind, Star Star, int Name) : About;

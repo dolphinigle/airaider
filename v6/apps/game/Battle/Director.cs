@@ -198,7 +198,7 @@ internal sealed class Director
 
         void Throw(float share)
         {
-            one.Off = new(back * away * share, 0);
+            one.Off = new(one.Within(back * away, isOurs ? "surprised" : "hurt") * share, 0);
             one.Lean = leans * share;
         }
     }
@@ -284,7 +284,7 @@ internal sealed class Director
         _time.Over(falls, .45, share =>
         {
             float gone = Ease(share);
-            one.Off = new((who.Side == Side.Squad ? 50 : 14) * one.Centimetre * away * gone, who.Side == Side.Squad ? -18 * one.Centimetre * gone : 0);
+            one.Off = new((who.Side == Side.Squad ? 50 * one.Centimetre * away : one.Within(14 * one.Centimetre * away, "defeated")) * gone, who.Side == Side.Squad ? -18 * one.Centimetre * gone : 0);
             one.Lean = who.Side == Side.Squad ? 1.35f * away * gone * gone : 0;
         });
         _time.At(falls + .3, () => Place("dust", new(one.Position.X + 30 * away * one.Centimetre, BattleStage.Floor), 90, null, null, isBlow: false));

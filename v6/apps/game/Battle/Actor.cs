@@ -96,6 +96,18 @@ internal sealed partial class Actor : Node2D
     public float Wide { get; }
     public float Leftmost { get; }
 
+    /// <summary>How far they can be pushed aside in this pose before some of it leaves the stage.</summary>
+    public float Within(float push, string pose)
+    {
+        const float Rim = 14;
+        float feet = FeetOf(pose).X, whole = Marks.Poses[pose].Size[0], left = Home.X + (LooksLeft ? feet - whole : -feet) * PerPoint, right = left + whole * PerPoint;
+        float least = Math.Min(0, Rim - left), most = Math.Max(0, BattleStage.Wide - Rim - right);
+        // Who is too wide for where they stand in this pose is drawn in, whether or not they are pushed.
+        if (right > BattleStage.Wide - Rim) return BattleStage.Wide - Rim - right;
+        if (left < Rim) return Rim - left;
+        return Math.Clamp(push, least, most);
+    }
+
     /// <summary>In centimetres, of somebody who isn't there yet.</summary>
     public static float TallOf(Tables tables, string sheet)
     {

@@ -28,10 +28,11 @@ public static class Awards
     public static Seq<AwardGiven> AwardsOf(this Reading reading, int year) => reading.Row(RecordState.Awards.Table, year)?.All ?? [];
 
     /// <summary>At the end of a year's last week. The sums begin anew.</summary>
-    internal static void EndYear(Change change)
+    /// <returns>Whether this was it.</returns>
+    internal static bool EndYear(Change change)
     {
         Reading now = change.Now;
-        if (now.WeekOfYear(now.Week()) != now.WeeksInYear()) return;
+        if (now.WeekOfYear(now.Week()) != now.WeeksInYear()) return false;
         int year = now.Year(now.Week());
         Seq<AwardGiven> given = now.Defs<Award>().OrderBy(award => award.Order).Select(award => WonBy(now, award)).OfType<AwardGiven>().ToSeq();
         change.Put(RecordState.Awards, year, new(given));
@@ -40,6 +41,7 @@ public static class Awards
             if (now.KindOf(Happening.AwardWon) is { } kind) change.Remember(kind, [new(one.To, RoleIn.Subject)], memory => memory with { About = new AboutAward(one.Award) }, now.Week() + 1);
         change.All(RecordState.ThisYear, ImmutableSortedDictionary<Id<Unit>, DoneInYear>.Empty);
         change.Tell(new YearOver(year));
+        return true;
     }
 
     /// <summary>Two have as much: whoever has been here longer.</summary>

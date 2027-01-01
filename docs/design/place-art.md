@@ -244,7 +244,7 @@ Every upgrade is **a thing one can see in the room** of the tier that opens it (
 
 ## The increase-tier pictures
 
-The picture of a building's next tier on its upgrade screen (352 px at most). **All 53 buildings at tiers 1 to 4 are done and accepted for v6** (points 3228 to 3252), in the assets repo `v6/fort/increase-tier`; how they are drawn: [E-0709](../../experiments/E-0709-the-increase-tier-pictures-every-building-as-a-small-island-/README.md) (`rooms_box.py`, `icon_rows.py`).
+The picture of a building's next tier on its upgrade screen (352 px at most). **All 55 buildings at tiers 1 to 4 are done and accepted for v6** (points 3228 to 3252), in the assets repo `v6/fort/increase-tier`; how they are drawn: [E-0709](../../experiments/E-0709-the-increase-tier-pictures-every-building-as-a-small-island-/README.md) (`rooms_box.py`, `icon_rows.py`).
 
 1. **The room as an open box, a colour woodcut**, drawn from scratch, all four tiers of a building on one sheet (3233, 3235).
 2. **The tier's colour is on the walls only**: brown, green, blue, purple. No carpet unless the room's row names one (3235).
@@ -268,7 +268,7 @@ One facade a tier for the whole fort, by the Gate's tier, seamless from bay to b
 | Captives | iron-studded pillars with rings and a hanging chain |
 | Quest and other | plain pillars with a shield or weapons hung on them |
 
-## The buildings (53)
+## The buildings (53, and the Holiday Room and the Mail Room: their rows are in E-0648 `tiers.txt`)
 
 **Final** (pts 2431, 2445, 2448). What is no longer as in v5, beside the names:
 

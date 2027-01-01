@@ -33,7 +33,18 @@ public sealed record Event(Key<Event> Key, Comes Comes, Star Star, Seq<Story> St
     public int Weight { get; init; } = 100;
     /// <summary>In these parts the player's own character, and whom they love, are never cast.</summary>
     public Seq<StoryPart> Romantic { get; init; } = [];
+    /// <summary>What somebody says of it under the front of the newspaper.</summary>
+    public FrontRemark? Remark { get; init; }
 }
+
+/// <param name="Moment">Anybody here says it who isn't in the story.</param>
+public sealed record FrontRemark(Key<Moment> Moment)
+{
+    /// <summary>It happened to one of them, who says so, if they are here and can.</summary>
+    public OwnWords? Own { get; init; }
+}
+
+public sealed record OwnWords(StoryPart Who, Key<Moment> Moment);
 
 /// <summary>The parts of a story: A, B, and C, the child.</summary>
 public enum StoryPart { A, B, C }

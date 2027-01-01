@@ -48,11 +48,11 @@ The sheets the curios were cut from (`q…-c…-…`, `q…-w…`, `q…-o…` i
 
 | Set | How many | Pixels | MB | Where in `A` | Its data |
 |---|---|---|---|---|---|
-| **Rooms,** tiers 1 to 4, above and below ground | 404, 34 front pieces, 85 other seasons; *16 and one winter one of the Holiday Room and the Mail Room are drawn from 6 January (B61)* | 1774 × 887 | 293.6 | `fort/rooms` | `rooms.json`, `effects.json`; what lies outside the Port: `outside/` |
+| **Rooms,** tiers 1 to 4, above and below ground | 420, 34 front pieces, 86 other seasons | 1774 × 887 | 293.6 | `fort/rooms` | `rooms.json`, `effects.json`; what lies outside the Port: `outside/` |
 | **Rooms with cloth that sways** | 375 files | up to 1774 × 887 | 29.9 | `fort/cloth` | `cloth.json` |
 | **Pieces of the fort** | 990 for six tiers, 27 shared | 276 × 941 to 7200 × 1930 | 109.8 | `fort/t1` to `t6`, `fort/shared` | `kit.json` in each |
-| **The next tier, on paper** | 212: 55 buildings × 4; 8 more with B61 | about 600 × 600 | 39.9 | `fort/increase-tier` | none: named by building and tier |
-| **Decorations** | 161, in 171 files; 2 more with B61 | about 0.11 million | 11.5 | `decorations` | `decorations.json` |
+| **The next tier, on paper** | 220: 55 buildings × 4 | about 600 × 600 | 39.9 | `fort/increase-tier` | none: named by building and tier |
+| **Decorations** | 163, in 173 files | about 0.11 million | 11.5 | `decorations` | `decorations.json` |
 | **Lands** | 14 lands, 228 files, and the clouds | mostly 3840 × 1300 to 1663 | 272.2 | `land` | `lands.json`, `effects.json` |
 | **The company's flag** | 100 emblems, 300 patterns, the pole and 8 test pictures of the cloth in motion | up to 960 × 640 | 3.9 | `flag` | `flags.json` |
 
@@ -67,13 +67,13 @@ Tiers 5 and 6 have outside pieces but no rooms (C1 of [v6-todo.md](../v6-todo.md
 | **Events** | 30,253 | 1536 × 1024 | WebP, 17,097 MB (607 KB each) | `W/airaider-events/pics/e0001-1.webp` | about 5,700 more *est.* (below) | E-0553 `table/final/`: `four.jsonl`, `one.jsonl`, `fame.jsonl` |
 | **Drawings on paper** of people | 810: 18 × 45 | 1254 × 1254 | WebP, 504 MB | `A/paper-drawings` | nothing | none: `<race>-<man or woman>/<skill or style>` |
 | **Newspaper:** adverts, fillers | 709 | 0.35 million | WebP, 102.5 MB | `A/newspaper` | nothing | `newspaper.json` |
-| **Woodcuts** of buildings, of factions | 106, 4 more with B61; 9 | 1536 × 1024; 2172 × 700 | WebP, 53 MB | `A/building-woodcuts`, `A/faction-woodcuts` | nothing | none; one JSON |
+| **Woodcuts** of buildings, of factions | 110; 9 | 1536 × 1024; 2172 × 700 | WebP, 53 MB | `A/building-woodcuts`, `A/faction-woodcuts` | nothing | none; one JSON |
 | **Relics** | 2,112 | about 570 × 570 | WebP, 312.3 MB | `A/relics` | nothing | none: named by relic |
 | **Icons** | 1,066 names, 1,062 files | 384 × 384 | WebP, 51.3 MB | `X/E-0670-*/raw/cut` | a home; a sheet of small ones (part 3) | `where.json`: "Goods / Cheese" → `k-0-0` |
 | **World map** | 1 | 4000 × 2250 | WebP, 5.3 MB | `R/docs/img/concept-art/world` | a home | [world-map.json](world-map.json) |
-| **Homes of the retired** | 43 | the fort rooms' size | one drawn, 42 from 6 January (B61, C55's session) | `A/homes` when done; E-0779 | drawing | E-0778 `homes.txt`: zones, and where the figure stands |
+| **Homes of the retired** | 43 | the fort rooms' size | all drawn (4302) | `A/homes`; E-0779 | drawing | E-0778 `homes.txt`: zones, and where the figure stands |
 | **Icons of enemy types; carvings of the popups** | 36; 11 | small; 112 wide | done | `R/docs/img/concept-art/enemy-type-icons`, `popup-strips` | a home | none: named by kind |
-| **Goals; treasure chests; papers of a new tier; carved strips; foyers of the reveal** | 55, 2 more with B61; 36; 24; 108, 2 more; 34 | up to 2048 × 2048 | WebP, about 38 MB | `R/docs/img/concept-art/`: `goals`, `lootbox/boxes`, `prestige`, `merc/strips` and `building-strips` and `dialog-strips`, `opening/samples` | a home. Which foyers are final: six (E-0744 `hall/`) | `boxes.json`; `hall.json` |
+| **Goals; treasure chests; papers of a new tier; carved strips; foyers of the reveal** | 57; 36; 24; 110; 34 | up to 2048 × 2048 | WebP, about 38 MB | `R/docs/img/concept-art/`: `goals`, `lootbox/boxes`, `prestige`, `merc/strips` and `building-strips` and `dialog-strips`, `opening/samples` | a home. Which foyers are final: six (E-0744 `hall/`) | `boxes.json`; `hall.json` |
 | **The interface's own pieces** | 19 for the Kit's first part: buttons, tab, field, switch, scroll bar, signs, the wooden board | up to 1471 × 376 | lossless WebP, 0.5 MB | `v6/apps/game/Kit/drawn`; [E-0783](../../experiments/E-0783-the-interface-s-own-pieces-for-v6-s-kit-one-drawn-button-for/README.md) | later parts of the Kit draw their own (C37); the letter: open envelope, letter paper with its airmail edge, the stamp's frame, the wax heart (4216, 4228) | `pieces.json`: size, and how wide the corners are; between them a frame may be stretched |
 
 **The events still missing *(est.)*:** the tables hold about 33,500 stories, and every one gets a picture of its own in the end (4065): × 607 KB = 20.4 GB. Without one today: 1,790 new stories (C55), 937 older ones, and the rest of the men-only and women-only ones (B25). Drawing stands still until the designer says so.

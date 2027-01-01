@@ -15,6 +15,9 @@ public static class SpokenWords
     public static Seq<Key<Noise>> Ways(Reading reading) => reading.Defs<Noise>().Where(noise => noise.Expresses).Select(noise => noise.Key).ToSeq();
 
     /// <summary>With no answer for it, as it was.</summary>
-    public static Remark With(Remark remark, string name, Request answered) => answered.AnswerTo(name) is not [var says] ? remark
-        : remark with { Says = says, Sounds = answered.AnswerTo(name + How) is [var sounds] ? new(sounds) : null };
+    public static Remark With(Remark remark, string name, Request answered) => Of(name, answered) is { } said ? remark with { Says = said.Says, Sounds = said.Sounds } : remark;
+
+    /// <returns>None: nothing was answered. Without a sound: it wasn't answered how.</returns>
+    public static (string Says, Key<Noise>? Sounds)? Of(string name, Request answered) =>
+        answered.AnswerTo(name) is not [var says] ? null : (says, answered.AnswerTo(name + How) is [var sounds] ? new Key<Noise>(sounds) : null);
 }

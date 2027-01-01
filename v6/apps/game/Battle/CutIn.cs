@@ -7,7 +7,7 @@ namespace Misfits.Game.Battle;
 /// <summary>One of ours bursts out of a slanted band in the colour of their rarity as they strike, with their name and the move's (picture midquest-6).</summary>
 internal sealed partial class CutIn : Node2D
 {
-    private const float LeftTop = 244, RightTop = 92, High = 150, Lines = 5, NameAt = 1020, Larger = 2.7f, FeetBelow = 560, Stands = 420;
+    private const float LeftTop = 244, RightTop = 92, High = 150, Lines = 5, NameAt = 1060, Larger = 2.7f, HeadAt = 92, Stands = 560;
     private const int Motes = 26, MoveLetters = 78, NameLetters = 36;
     private static readonly Color Ground = new("#120c14f2"), Gold = new("#ffd97a");
     private readonly string _name, _move;
@@ -26,6 +26,9 @@ internal sealed partial class CutIn : Node2D
         cut.AddChild(_who);
     }
 
+    /// <summary>1: it has faded away where it stood.</summary>
+    public float Gone { set => Modulate = new(1, 1, 1, 1 - value); }
+
     /// <summary>0: it isn't there, 1: it stands across the stage.</summary>
     public float In
     {
@@ -33,7 +36,7 @@ internal sealed partial class CutIn : Node2D
         {
             _in = value;
             (Visible, Modulate) = (value > 0, new(1, 1, 1, Math.Min(1, value * 1.6f)));
-            _who.Position = new(Stands - 900 * (1 - value), LeftTop + High + FeetBelow - _who.Tall * .1f);
+            _who.Position = new(Stands - 900 * (1 - value), HeadAt + _who.Tall * _who.Centimetre);
             QueueRedraw();
         }
     }

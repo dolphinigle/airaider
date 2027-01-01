@@ -31,7 +31,7 @@ internal static class WhatTheyDid
         to.Hear<SkillLevelRose>((change, rose) => ReachLevel(change, rose));
         to.Hear<StarChanged>((change, changed) =>
         {
-            if (changed.To > changed.From) change.Remember(Happening.StarGained, [new(changed.Unit, RoleIn.Subject)], memory => memory with { About = new AboutSkill(changed.Skill) });
+            if (changed.To > changed.From) change.Remember(Happening.StarGained, [new(changed.Unit, RoleIn.Subject)], memory => memory with { About = new AboutSkill(changed.Skill, Star: changed.To) });
         });
         to.Hear<SkillAdded>((change, added) => change.Remember(Happening.SkillLearned, [new(added.Unit, RoleIn.Subject)], memory => memory with { About = new AboutSkill(added.Skill) }));
         to.Hear<EpithetEarned>((change, earned) => change.Remember(Happening.EpithetEarned, [new(earned.Unit, RoleIn.Subject)], memory => memory with { About = new AboutEpithet(earned.Epithet) }));

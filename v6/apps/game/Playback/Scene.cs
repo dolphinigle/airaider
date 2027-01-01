@@ -173,6 +173,7 @@ internal abstract partial class Scene : Control
         WonRibbon ribbon = new(Tools.Kit.Book.Say(Line.Of("playback/won")));
         Time.At(At, () =>
         {
+            Front.AddChild(new Snips());
             Front.AddChild(ribbon);
             foreach (int place in whom) Ours(place).Take("celebrate");
             Tools.Tally.Complete();

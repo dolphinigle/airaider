@@ -12,7 +12,7 @@ Read this before asking for, drawing or placing any woodcut in v6. It names the 
 | ~~World map~~ | Not a woodcut any more: the world map is in the sprite style (point 3138, E-0704) | | |
 | **Vivid Woodcut, sepia** | Plain decoration: empty space on a sheet, a quiet week, the end of a short list; separators on a report (the end of the week) | The same drawing in one light brown ink | Drawn when a screen needs one |
 | **Background Woodcut** | Faint, behind the facts, on a few pages only: a unit's page, a building's page | The merc card's fine airy line drawing with long curving plants | Units: [art-on-paper.md](art-on-paper.md). **Buildings: done, all 53 (point 3688)** |
-| **Wood Carving** | The narrow strip beside a picture or at a row's left end | Cream ornament cut from a coloured ground: [wood-carvings.md](wood-carvings.md) | Nothing: 53 buildings, mercs, thralls, captives and relics are done |
+| **Wood Carving** | The narrow strip beside a picture or at a row's left end | Cream ornament cut from a coloured ground: [wood-carvings.md](wood-carvings.md) | Nothing: 55 buildings, mercs, thralls, captives and relics are done |
 | **Newspaper Engraving** | The newspaper only | Thin even pen lines, a full scene in a frame | Nothing: 404 adverts, 200 small news, 105 large pictures |
 
 **Choosing, in order:** Is it the newspaper? Engraving. Does it stand behind words and numbers? Background Woodcut, and only on the pages named above; everywhere else the paper behind facts is clean. Does it separate or show something the player reads? Vivid, colour. Does it only fill a gap? Vivid, sepia. Does it stand beside a picture as a narrow strip? Wood Carving.
@@ -88,7 +88,7 @@ All of it is in `experiments/E-0692-woodcut-and-wood-carving-styles-for-v6-the-c
 7. **A Haiku agent looks** at the drawings (what floats, melts together or makes no sense; any person, animal or letter) and at the shown sheets (are all numbers easy to read). Never Opus.
 8. **Where they go:** the accepted `raw/ink/<key>-br.webp` and `-tl.webp` to `/mnt/work/airaider/assets/v6/building-woodcuts/` (commit and push there), with a line `v6/building-woodcuts` both in `tools/assets.txt` and in `.gitignore`. Then FT-141 is updated.
 
-**DONE (points 3684, 3688): all 53, 106 drawings, in the assets repo `v6/building-woodcuts/<key>-br.webp` and `-tl.webp`; look: https://claude.ai/artifact/81rgo7f276DeYKhQmsjAsT.** The steps above are for a new building or a redraw. The Farm, Smithy and Embassy have an older single drawing with plants on every side (E-0675 `wc-*.png`, E-0673); they get the two like the others. The accepted screens keep their pictures *(Claude's)*.
+**DONE (points 3684, 3688): all 55, 110 drawings, in the assets repo `v6/building-woodcuts/<key>-br.webp` and `-tl.webp`; look: https://claude.ai/artifact/81rgo7f276DeYKhQmsjAsT.** The steps above are for a new building or a redraw. The Farm, Smithy and Embassy have an older single drawing with plants on every side (E-0675 `wc-*.png`, E-0673); they get the two like the others. The accepted screens keep their pictures *(Claude's)*.
 
 ### On the screen
 

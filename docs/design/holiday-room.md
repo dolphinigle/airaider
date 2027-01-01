@@ -70,5 +70,5 @@ A new place for a worker at tier 2 pays for itself in about one week as well, so
 |---|---|
 | Its place in the plan of v6 | *done, 1 January 2027:* a module of its own, [Vacation.md](v6-modules/Vacation.md) |
 | Its events (4164) | all written, in E-0553's final list: built 1, random 4, somebody on vacation 3, tier-ups 6 (4199; they lean on nothing that stands in only one of a tier's two rooms). Pictures wait for Codex |
-| Concepts, one sentence a tier | names final (4196); the rooms and every small picture accepted (4201, 4203), on [one page](https://claude.ai/artifact/EAo2ozTpyQHQv4H6rXjfzx); drawn from 6 January 2027: E-0776 [pictures/HOWTO.md](../../experiments/E-0776-inside-the-holiday-room-and-the-mail-room-their-screens-as-a/pictures/HOWTO.md) (v6-todo B61) |
-| Pictures | the room at tiers 1 to 4, its two woodcuts, its icon (v6-todo B61) |
+| Concepts, one sentence a tier | names final (4196); the rooms and every small picture accepted (4201, 4203), on [one page](https://claude.ai/artifact/EAo2ozTpyQHQv4H6rXjfzx); drawn 1 January 2027: E-0776 [pictures/HOWTO.md](../../experiments/E-0776-inside-the-holiday-room-and-the-mail-room-their-screens-as-a/pictures/HOWTO.md) |
+| Pictures | **done and accepted** (4299, 4302), in the assets: 8 rooms and a winter one (`v6/fort/rooms`), boxes (`v6/fort/increase-tier`), two woodcuts; carved strip, goal picture; its decoration, the Potted Palm |

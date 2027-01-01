@@ -24,6 +24,12 @@ internal static class NewAndGone
             if (changed.To == Standing.Captive) Go(change, changed.Unit);
             else if (changed.From == Standing.Captive) MeetEverybody(change, changed.Unit);
         });
+        // Nobody of a tree is forgotten before all of it may be.
+        to.Hear<UnitForgotten>((change, gone) =>
+        {
+            if (change.Now.PersonOf(gone.Unit) is not { } person) return;
+            foreach (Id<Person> one in change.Now.WholeTreeOf(person)) change.Drop(RelationState.Kin, one);
+        });
         to.Hear<UnitLeft>((change, left) =>
         {
             // Whoever is retired was missed when they retired.
