@@ -305,12 +305,26 @@
 "man": [
 "Who's good with splints? Just asking early.",
 "Get behind me if it's nasty. I'm used to bumps.",
-"I don't want you lot getting bruises like mine."
+"I don't want you lot getting bruises like mine.",
+"I fall over a lot. Today, don't copy me.",
+"Tuck your elbows in if you go down.",
+"Are all your straps done up? Check mine too!",
+"Could we all go carefully? I'll try if you will.",
+"If I yelp, don't look round. Watch yourselves!",
+"Who wants my spare padding? It could get rough.",
+"I don't mind falling. I mind you lot falling."
 ],
 "woman": [
 "I've brought bandages. I usually need them.",
 "Bruises I know. Bruises I can do.",
-"Careful, everyone. Yes, me too!"
+"Careful, everyone. Yes, me too!",
+"Roll when you fall. I'll show you how!",
+"Might it be rough? I've got hiccups now.",
+"Cold cloths for bumps. Remember that, everyone.",
+"If I see anything coming, I'll shout. Really shout!",
+"Can we practise running away? I always trip.",
+"Spread out if it gets rough. Away from me, mostly.",
+"I hope it's only bumps. I can cheer up bumps."
 ]
 },
 "out/Somebody will likely get hurt": {
@@ -329,12 +343,26 @@
 "man": [
 "I can glue a jug. I can't glue you.",
 "Don't be brave about it. Yell. I always yell.",
-"I'll sit by your bed. I won't knock it."
+"I'll sit by your bed. I won't knock it.",
+"I laugh at my own bumps. I can't today.",
+"I'd take a hundred bruises to stop this.",
+"Somebody else do the bandages today. I'd fumble them.",
+"Can't we all just turn round?",
+"I packed the splints on top. I hate that I did.",
+"I've put the softest pillow on the sickbed. Just in case.",
+"The healer knows my knock. They'll stay up for us."
 ],
 "woman": [
 "Don't hide it if you're bleeding. I'd know.",
 "I rolled all the bandages. Then I dropped them. Twice.",
-"My hands won't stop shaking. More than usual, I mean."
+"My hands won't stop shaking. More than usual, I mean.",
+"I counted us all. I want the same number back.",
+"I cleared the stairs, for carrying somebody up.",
+"They can have my good cup if nobody's hurt.",
+"Somebody's getting hurt. I can't just say oops.",
+"Hold my hand a minute? I'm frightened for us.",
+"Don't let it be because of me.",
+"Whoever's hurt gets soup in bed. I'll carry it slowly."
 ]
 },
 "out/A hard quest | One of the hard ones on the board": {
@@ -365,24 +393,52 @@
 "man": [
 "No teasing today. I know exactly what I'm doing.",
 "I've got this one! Ow. I've still got this one!",
-"I get to be the steady one today!"
+"I get to be the steady one today!",
+"Watch me today! You can uncover your eyes.",
+"I've made every mistake in this sort of job already.",
+"I can really help today. Not just carry things.",
+"My sort of job! Oops. Was that your toe?",
+"Let me show you lot my good side today!",
+"This job's so me, I hugged the doorpost!",
+"No spills, no bumps. I know this sort of job!"
 ],
 "woman": [
 "Nobody say careful. This one I can do.",
 "It suits me? Me? Oh, let's hurry!",
-"I'm good at this. Really! You'll see!"
+"I'm good at this. Really! You'll see!",
+"I've got bruises from practising for exactly this!",
+"Can I lead? I never get to lead!",
+"You'll all be safe with me today. Fancy that!",
+"At home they'd never believe I'm the right one.",
+"I'm not even nervous! My hands are steady!",
+"Follow me! Ow. I'm all right, follow me!",
+"I want to do this one without a single oops."
 ]
 },
 "out/It worries me | They're bad against this": {
 "man": [
 "This time it isn't clumsiness. They just shrug me off.",
 "What if I do everything right and they don't notice?",
-"Can somebody else go first? I'm useless against these... ow!"
+"Can somebody else go first? I'm useless against these... ow!",
+"I could hit them all day. They'd only yawn.",
+"I wanted to help so much. Not this job!",
+"Tell me what hurts them. I'll try anything.",
+"Even on my best day, I'd struggle with these.",
+"Would anyone swap? I'm wrong for this one.",
+"My tummy hurts. This is my worst sort of job.",
+"My usual muddle won't even slow these ones down."
 ],
 "woman": [
 "Don't send me home! I'll be useful somehow.",
 "I'm all wrong for this. I'll trip them instead.",
-"Oh dear. I'll have to try three times harder."
+"Oh dear. I'll have to try three times harder.",
+"I'd just got good at the other sort!",
+"I may get in your way today. Sorry in advance.",
+"Has anyone got a better plan than me hitting them?",
+"This job feels like the top of a ladder.",
+"I can't hurt these. I can fall over noisily, though.",
+"I don't want to let you down. This one's hard.",
+"What if I make it worse for everyone?"
 ]
 },
 "out/The client wants my skill | An odd job, just right for them": {
@@ -437,12 +493,26 @@
 "man": [
 "I got sent out of sword practice. On day one.",
 "Could somebody teach me fighting? Just a short lesson?",
-"I'm scared of fighting. I'm coming anyway."
+"I'm scared of fighting. I'm coming anyway.",
+"I've never hit anyone on purpose.",
+"Can you say sorry in the middle of a fight?",
+"I practised a punch last night. I hit the wall.",
+"Tell me when to duck. I never learned.",
+"I can't fight, but I get up very fast.",
+"Is it very loud, a fight?",
+"I can't fight. My elbows do it by accident."
 ],
 "woman": [
 "I've only ever fought a stepladder. It won.",
 "If I fall over, does that count as ducking?",
-"I know my trade. Fighting, I've no idea."
+"I know my trade. Fighting, I've no idea.",
+"Nobody's shown me how shields work. Which way up?",
+"Is there a quiet corner in a fight?",
+"I can't fight. I can fetch things, though!",
+"I'd hate to hit one of you by mistake.",
+"How do you all know when to swing?",
+"I never learned to fight. I'll learn today!",
+"Can I hold somebody's hand until the fighting starts?"
 ]
 },
 "out/A job for my own people": {
@@ -1645,24 +1715,52 @@
 "man": [
 "Did I help? I think I helped!",
 "We won! Shake hands? Gently, I squeeze too hard.",
-"I've dropped something. I just don't know what."
+"I've dropped something. I just don't know what.",
+"That's that one done! Is everybody's nose all right?",
+"We beat them! Has anyone got a biscuit?",
+"I swung at a bush first. Then I helped!",
+"Phew! Give me a moment to untangle myself.",
+"Did anyone see where my other glove went?",
+"I said sorry to one of them. Mid-fight!",
+"We did it! Ow. Who left that rock there?"
 ],
 "woman": [
 "Did we win? I was still getting up.",
 "Wait, my boot's come off. Don't go yet!",
-"I'd like to practise standing still now."
+"I'd like to practise standing still now.",
+"They've gone down and I'm still up! Look!",
+"Sorry about the elbow, whoever that was. We won!",
+"Ooh, I'm dizzy. I spun round too many times.",
+"Is this mud or a bruise? Oh, mud!",
+"I didn't get in anyone's way! Did I?",
+"Hooray! Ow. I shouldn't cheer with my arms.",
+"I've got twigs everywhere. Was there a hedge?"
 ]
 },
 "after/Nobody was hurt": {
 "man": [
 "I was so worried I'd hurt one of you.",
 "Not a scratch! Quick, nobody hug me yet.",
-"Can we stay like this until supper?"
+"Can we stay like this until supper?",
+"All of us fine? Oh, I could kiss everybody!",
+"Everyone's whole! I've mended cups with more cracks.",
+"Is that really everybody? And nobody's sore?",
+"Not one ouch! I was listening for them.",
+"I wish every fight left us like this.",
+"Even my shins are fine! And yours? And yours?",
+"Nobody's bleeding! I don't have to thread a needle!"
 ],
 "woman": [
 "No blood? Not even mine? Check again!",
 "I haven't got one new bruise!",
-"Nobody's hurt! Let me sit before I spoil it."
+"Nobody's hurt! Let me sit before I spoil it.",
+"No limping, no moaning! It's so quiet!",
+"You're all unhurt! Mind that root, now. Mind it!",
+"How did we manage that? Even I'm fine!",
+"We're all unharmed! I want to skip. May I?",
+"No bruises, anyone? I feel quite left out. Happily!",
+"I've patted myself all over. Nothing hurts! You too?",
+"All those sharp things, and nobody got poked!"
 ]
 },
 "after/Over quickly": {
@@ -1693,36 +1791,78 @@
 "man": [
 "{n}, it's me. I'll be ever so gentle.",
 "Sorry, sorry, {n}! Was that your sore side?",
-"Getting up's my best trick, {n}. I'll help you."
+"Getting up's my best trick, {n}. I'll help you.",
+"I'll hold still for you, {n}. I can do that.",
+"Don't try to sit up, {n}. I always do. It's awful.",
+"I've moved all the stones, {n}. Lie back.",
+"{n}, I'm not laughing this time. Stay with me.",
+"Somebody steady is coming to lift you, {n}.",
+"I've got water, {n}. Most of it's still in the cup.",
+"Don't you dare copy me, {n}. Stay down a bit."
 ],
 "woman": [
 "I won't drop you, {n}. I swear I won't.",
 "Wait, {n}, I dropped the bandage. Got it!",
-"I've bandaged myself a hundred times, {n}. Trust me."
+"I've bandaged myself a hundred times, {n}. Trust me.",
+"Lie still, {n}. I'll do the fidgeting for both of us.",
+"Is that too tight, {n}? I can do it again.",
+"I'm shaking, {n}, but I've got hold of you.",
+"Don't be embarrassed, {n}. I'm on the ground daily.",
+"I'll tell you about the soup disaster, {n}. Just listen.",
+"You're going to be all right, {n}. You have to be.",
+"Here, {n}, lean on my good shoulder."
 ]
 },
 "after/I got hurt": {
 "man": [
 "Did I squash anybody when I went down?",
 "I'd like somebody steady to patch me up.",
-"They knocked me flat! Did I bleed on anyone?"
+"They knocked me flat! Did I bleed on anyone?",
+"Ow! That's a different sort of ow.",
+"I got up by myself! Ooh. Somebody hold me.",
+"This one's too deep for a cold cloth.",
+"I know how to land. It still hurt!",
+"I was doing so well until they hit me!",
+"Don't look so worried! I've had practice at this.",
+"Can somebody tie this up? I'd only make knots."
 ],
 "woman": [
 "I'm up! I'm up. Nearly. There.",
 "I didn't trip that time. They did that!",
-"Does it look bad? I've had worse from stairs."
+"Does it look bad? I've had worse from stairs.",
+"They got me good and proper. Ow, ow, ow.",
+"I want my bed. And a pillow under everything.",
+"Did I yell very loudly when they got me?",
+"I'm bleeding. I thought I'd spilled something!",
+"It only hurts when I move. Or talk. Ow.",
+"Oops. I think they made a hole in me.",
+"Hello again, everyone. How long was I down?"
 ]
 },
 "after/It was very close | Nearly fell": {
 "man": [
 "Oh, my heart! It's clattering like dropped pans.",
 "I'm going to practise dodging tonight. Outdoors.",
-"Too close! I did try to dodge. I really did."
+"Too close! I did try to dodge. I really did.",
+"I tripped, and it missed me! It missed me!",
+"That was worse than the time on the roof.",
+"I don't want to laugh about that one yet.",
+"Who pulled me back? Was it you? Thank you!",
+"My hands won't do as they're told. Too close.",
+"Ooh, I nearly went! Catch me next time?",
+"Ooh, that one parted my hair! Too close!"
 ],
 "woman": [
 "Oh no. That was nearly me, wasn't it?",
 "My knees won't stop knocking together.",
-"Stay close a bit? I'm very wobbly."
+"Stay close a bit? I'm very wobbly.",
+"I've had near misses before. Never like that.",
+"I thought about my unmade bed. Of all things!",
+"Phew! I wobbled, but I stayed up!",
+"I've bitten my lip. That's how scared I was.",
+"I need to be more careful. I mean it now.",
+"Ooh, I've gone all cold. They almost had me.",
+"I slipped the wrong way and nearly met that blow!"
 ]
 },
 "after/Barely standing | On their last strength": {
@@ -1741,24 +1881,52 @@
 "man": [
 "Can somebody else say it? I beat their leader?",
 "Job's done! Let's go before I break something.",
-"I got their leader! Ow! Bit my tongue."
+"I got their leader! Ow! Bit my tongue.",
+"It was me! On purpose! I got their leader!",
+"I actually finished something! Their leader's down!",
+"Me! The one who breaks the plates! I got them!",
+"Their leader's down! I'm shaking like a jelly.",
+"Is it really over? Did I really end it?",
+"I hope they'll tell this one, not the soup one.",
+"Their leader's down! I'm going to frame these gloves!"
 ],
 "woman": [
 "Was that their leader? I did that? Me?",
 "Nobody ever picks me first. I got their leader!",
-"We can go home! I finished it! Me!"
+"We can go home! I finished it! Me!",
+"I aimed at their leader and I hit their leader!",
+"Was that the last blow? Mine? Oh my goodness!",
+"Now they'll have to let me carry the good plates!",
+"I did it! I need to sit down. I did it!",
+"My brother's never beaten a leader! I have!",
+"I've finished the whole job! Nothing left to spoil!",
+"I got their leader! Ow, I've jumped on my own toe!"
 ]
 },
 "after/Torv did most of it": {
 "man": [
 "How do you stay so steady, {n}? Teach me!",
 "Have my supper tonight, {n}. I'll pass it carefully.",
-"I was trying so hard, and {n} just did it!"
+"I was trying so hard, and {n} just did it!",
+"Let me clean your boots tonight, {n}. You've earned it.",
+"Aren't you even puffed, {n}? I'm worn out!",
+"Did I leave you any easy ones, {n}? Sorry.",
+"I'd have needed a week to do that, {n}.",
+"Three cheers for {n}! Ow. Two cheers!",
+"{n}, you didn't knock into one single tree!",
+"I'd got my sleeve caught, {n}. You'd nearly finished them!"
 ],
 "woman": [
 "{n}, you did all that without tripping once?",
 "I kept out of your way, {n}. That helped, yes?",
-"Sit, {n}! I'll fetch water. I'll only spill half."
+"Sit, {n}! I'll fetch water. I'll only spill half.",
+"{n}, you were everywhere! I was mostly in a bush.",
+"Somebody pat {n} on the back! I might miss.",
+"{n} did my bit as well. I'm a little ashamed.",
+"I'll do better, {n}. I don't want you worn out.",
+"Here, {n}, have my apple. It's hardly bruised.",
+"{n} never gets tangled up! Is it the boots?",
+"You cleared up that whole mess, {n}! I usually make them."
 ]
 },
 "after/Torv felled one after another": {
@@ -1813,12 +1981,26 @@
 "man": [
 "Perfect hit! Still up. Fine. I'll try harder.",
 "It landed just right, and they stayed up? Oh, bother.",
-"My best hit, and no wobble? Teach me that!"
+"My best hit, and no wobble? Teach me that!",
+"My best ever! And they just stood there!",
+"Did you see that hit? Tell me somebody saw!",
+"I hit the bit I aimed at! That never happens!",
+"Ow, my wrist! That was a beauty, though!",
+"I was so pleased, I forgot they were still up.",
+"Can I do that one again, exactly the same?",
+"Not a slip, not a stumble! And they stayed up!"
 ],
 "woman": [
 "But I did it properly! Why didn't you fall?",
 "I'd fall over from much less than that!",
-"Oh, just fall over! It's easy, I do it daily!"
+"Oh, just fall over! It's easy, I do it daily!",
+"Oh, that felt lovely! Why were they still standing?",
+"My first tidy hit, and they hardly noticed!",
+"I nearly asked them if they were all right.",
+"I wanted to bow. They hadn't gone down yet!",
+"That hit was perfect! I'm telling everyone anyway.",
+"All that practising! And they stayed up!",
+"Somebody remember how I did that! I won't!"
 ]
 },
 "after/Worn down at last | Poison, fire or bleeding did it": {
@@ -1909,24 +2091,52 @@
 "man": [
 "This way! No! That way! Follow somebody else!",
 "Go! I'll knock something over behind us!",
-"I'm right behind you! Don't stop suddenly!"
+"I'm right behind you! Don't stop suddenly!",
+"Mind the roots! Run, but mind the roots!",
+"We've lost! Go! Ow! Go!",
+"Is everyone running? Is that everyone?",
+"Jump it! Don't look at it, jump it!",
+"Push me if I'm slow! Go!",
+"Sorry! Sorry! Was that you? Run!",
+"Oh no, it's downhill! Look out below!"
 ],
 "woman": [
 "Run! Don't wait if I trip!",
 "Not now, laces! Not now!",
-"Go, go! I'm up, I'm coming!"
+"Go, go! I'm up, I'm coming!",
+"Run! I'll lose my boots, I don't care!",
+"Not through the brambles! Oh, through the brambles!",
+"Ow! Branch! Duck, everyone! Run!",
+"Grab my belt! Don't let go! Run!",
+"Somebody choose a way! Not me! Quick!",
+"Ouch! I'm fine! I'm fine! Keep going!",
+"Throw the bags away! Run!"
 ]
 },
 "home/A good quest": {
 "man": [
 "We won! Can I hug someone? Gently, I swear!",
 "Nobody's hurt? Even me? Check again!",
-"We won, and my hat's still on! It's all good news!"
+"We won, and my hat's still on! It's all good news!",
+"We won! I want to tell somebody everything!",
+"A win, and hardly any bandages!",
+"I did something right, and we won!",
+"Tell the cook we won! No, let me!",
+"Can we do another? That went so well!",
+"We won! Ow. That was only the doorstep.",
+"Good news! We won! Ow, I've bitten my cheek!"
 ],
 "woman": [
 "We won, and nothing was my fault!",
 "Oh! I had a whole apology ready. We won!",
-"Quick, somebody be proud of us!"
+"Quick, somebody be proud of us!",
+"We won! Mind out, I'm going to jump!",
+"Hardly a bruise to show you! We won!",
+"We won! My legs have gone all silly.",
+"Everyone's home and nobody's broken. I could cry.",
+"I'm telling this one at supper. We won!",
+"Somebody pinch me! Ow! We really won!",
+"I thought I'd spoil it. I didn't! We won!"
 ]
 },
 "home/We won, but it cost us": {
@@ -1945,12 +2155,26 @@
 "man": [
 "We lost? Was it something I knocked?",
 "I so wanted you to be proud. We lost.",
-"I tried so hard! We still lost!"
+"I tried so hard! We still lost!",
+"It all fell apart, and I couldn't catch it.",
+"I'd rather break every plate than lose like that.",
+"Let me tell the client. I'm good at sorry.",
+"Are you very cross? We did lose.",
+"We lost. I can't make a good story of it.",
+"Did anyone see where it went wrong?",
+"I've got bruises, and we still didn't win."
 ],
 "woman": [
 "We lost. I really thought I'd got it this time.",
 "Let's try again tomorrow! I'll practise all night!",
-"Oh no. We lost, and I'd planned a cheer."
+"Oh no. We lost, and I'd planned a cheer.",
+"We nearly had it! It slipped right through!",
+"We lost. I'm sorry. I'm so, so sorry.",
+"I usually laugh when things go wrong. Not today.",
+"We lost. Is there anything I can mend?",
+"Don't send me away. We'll win the next one.",
+"We lost. Does anybody else need a hug?",
+"I'm having a good cry. We lost."
 ]
 },
 "home/We turned back in time": {
@@ -2029,60 +2253,130 @@
 "man": [
 "You did all that fighting, {n}! Was I underfoot?",
 "Next fight, {n}, give me a job. A small one!",
-"All that fighting, {n}! I'll plump your pillow!"
+"All that fighting, {n}! I'll plump your pillow!",
+"All that fighting, {n}, and you never tripped!",
+"I'd like to fight like you one day, {n}.",
+"{n} did the fighting. I did the falling over.",
+"{n} beat nearly all of them! Fetch them a chair!",
+"Shout for me next time, {n}. I'll come running!",
+"I'll oil your straps, {n}. You did the hard fighting.",
+"{n} fought that whole lot, and I've got the bruises!"
 ],
 "woman": [
 "I kept arriving late, {n}! You'd already finished!",
 "Rest, {n}! I'll do your chores. Carefully!",
-"{n}, did I leave you all the fighting? I tried!"
+"{n}, did I leave you all the fighting? I tried!",
+"Sorry, {n}. You had to fight my share too.",
+"How do you fight so long, {n}? I get hiccups.",
+"I'll practise, {n}. You shouldn't have to fight them all.",
+"{n} fights so tidily. I make such a mess.",
+"I got tangled up, {n}, and you fought on without me!",
+"Put your legs up, {n}! You've fought enough for two!",
+"I was aiming for that one too, {n}! You're so quick!"
 ]
 },
 "home/Torv took the blows for us": {
 "man": [
 "I know bruises, {n}. Put something cold on those.",
 "How did you stay standing, {n}? One tap floors me!",
-"You shielded us, {n}! Let me get the door! Ow!"
+"You shielded us, {n}! Let me get the door! Ow!",
+"I'm used to knocks, {n}. You needn't take mine.",
+"{n} stood there like a wall! I'd have wobbled.",
+"Have my pillow, {n}. You took all those blows.",
+"I won't hug you, {n}. You've been hit enough.",
+"Does it hurt to laugh, {n}? I'll be serious.",
+"Was I hard to shield, {n}? I do wander.",
+"I've bruise ointment by the bucket, {n}. Come and share."
 ],
 "woman": [
 "I'm good at bruises, {n}! Let me go in front!",
 "Oh, {n}, did I push you in front?",
-"I've got fewer bruises than usual. Thank you, {n}!"
+"I've got fewer bruises than usual. Thank you, {n}!",
+"Somebody else help {n} sit. I'd only bump them.",
+"You can say ow, {n}. I say it all day.",
+"You'll be stiff tomorrow, {n}. I'll help you up.",
+"You've got all our bruises, {n}. It isn't fair.",
+"Nobody bump into {n}! They've been hit enough. Me included!",
+"{n}, you're more purple than me! That's never happened!",
+"I'll walk in front of you, {n}. Doors, corners, everything."
 ]
 },
 "home/What a moment Torv had": {
 "man": [
 "Oh! Oh, {n}! That was... oh!",
 "I bumped into someone watching you, {n}! What was that?",
-"How many goes did that take to learn, {n}?"
+"How many goes did that take to learn, {n}?",
+"{n}, I'd have broken both legs trying that!",
+"And it worked, {n}! It actually worked!",
+"Did anybody else see {n} do that? Anybody?",
+"I tried to tell the cook, {n}, and knocked the pans down!",
+"If I tried that, {n}, you'd find me in a tree!",
+"{n}, my jaw hit my collar! It actually hurt!",
+"Can I say I was standing next to you, {n}?"
 ],
 "woman": [
 "{n}! I dropped everything when you did that!",
 "Wait, {n}, you did that on purpose?",
-"I just tried what you did, {n}. Ow."
+"I just tried what you did, {n}. Ow.",
+"{n}! I forgot to fall over! That was amazing!",
+"I'd love to do that just once, {n}.",
+"Was that luck, {n}? Mine never goes like that!",
+"I screamed, {n}! The happy sort!",
+"Somebody write down what {n} did! I'd smudge it.",
+"I walked into a tree watching you, {n}! Worth it!",
+"I tried to cheer, {n}, and swallowed a fly!"
 ]
 },
 "home/I'm hurt": {
 "man": [
 "Healer! It's a proper wound, not a bruise!",
 "Ow! Which way's the healer? Somebody point me!",
-"Will the healer want me to sit still? Oh dear."
+"Will the healer want me to sit still? Oh dear.",
+"I need a healer. I can't laugh this one off.",
+"Can the healer see me first, just this once?",
+"It hurts more than the ladder did. Healer!",
+"I tried to bandage it. Now I'm stuck. Healer?",
+"I came home on my own legs! Now, healer!",
+"I'm scared it's a bad one. Where's the healer?",
+"Warn the healer. And move the glass bottles."
 ],
 "woman": [
 "Healer? It's me again!",
 "This one wasn't my own doing! Healer!",
-"Ow, ow. Does the healer still like me?"
+"Ow, ow. Does the healer still like me?",
+"I'd better see the healer. Slowly. Ow.",
+"Healer! Yes, really! I'm not being silly!",
+"I'll be good! I won't touch anything! Healer!",
+"I don't want to make a fuss. Healer!",
+"Will it need stitches? I wriggle. Ask the healer.",
+"I thought I could walk it off. I can't. Healer!",
+"Healer? I've brought my own cushion this time."
 ]
 },
 "home/Torv is hurt": {
 "man": [
 "Healer, quick! {n}'s hurt! I'll clear the way! Oof!",
 "Ask the healer for honey, {n}. I always do.",
-"I wish it were me, {n}. I'm used to healers."
+"I wish it were me, {n}. I'm used to healers.",
+"Open the doors for {n}! All of them! Healer!",
+"{n}'s bleeding! Somebody with steady hands, quick!",
+"{n} needs the healer. I'll sit on my hands.",
+"Careful with {n} on the stairs! Count the steps!",
+"It isn't a bump, {n}. Let the healer see.",
+"Healer, help {n}! I've done all I know.",
+"Lean on the wall, {n}, not me! Healer!"
 ],
 "woman": [
 "Healer! It's {n} this time, not me!",
 "You can have my usual bed at the healer's, {n}.",
-"Oh no, {n}! Did I just bump the sore bit?"
+"Oh no, {n}! Did I just bump the sore bit?",
+"The healer's so gentle, {n}. I should know!",
+"Somebody else carry {n} in! I daren't! Healer!",
+"Nearly there, {n}. One more step. Healer!",
+"Don't be scared, {n}. I've tried every healer's bench.",
+"I've hidden my boots, {n}, so I can't tread on you.",
+"Healer! Take {n}'s other side, mine's the wobbly one!",
+"I told the healer you're much less trouble than me, {n}."
 ]
 },
 "home/I nearly died": {
@@ -2113,12 +2407,26 @@
 "man": [
 "Full pay! Quick, somebody sew up my pocket!",
 "The whole pay? So the client liked us? Even me?",
-"All of it! Ooh, I'm buying everyone cake!"
+"All of it! Ooh, I'm buying everyone cake!",
+"They took nothing off for damage! Not a penny!",
+"Can I hold it? Both hands! The whole pay!",
+"I was sure I'd cost us some. All of it!",
+"We're worth all that? Truly?",
+"The whole pay! Oops, there's one rolling away!",
+"Let's buy a better ladder! We got full pay!",
+"All of it! And I'd practised my sorry face!"
 ],
 "woman": [
 "Somebody else take the pay! I'll drop it!",
 "Full pay! Now I can replace that jug!",
-"They paid us all of it! I nearly hugged them!"
+"They paid us all of it! I nearly hugged them!",
+"It's all here! I carried my share so carefully.",
+"Full pay! Can we get mugs that don't break?",
+"The whole pay! I used to get mine docked.",
+"They paid us properly! I feel so important.",
+"Full pay! I owe half the fort a plate.",
+"All that money! Where can't I lose it?",
+"Full pay! I'm buying a lamp that can't tip over."
 ]
 },
 "home/Part of the pay": {
@@ -3827,6 +4135,88 @@
 "Best Loaner! And nobody's asked for their gold back?",
 "It's nicer here. I know where to duck.",
 "Lend me out again! I'll just pack my... Oops!"
+]
+},
+"skill/own-page | On their own page, whatever they are good at": {
+"man": [
+"Hello! Stand on that side, it's safer.",
+"Want to see my newest bruise? It's enormous!",
+"You never flinch when I wave. I like that.",
+"I owe somebody a mug. Was it you?",
+"Tell me honestly, am I getting any better?",
+"Nothing broken so far today!",
+"I knocked first! Then I knocked something over."
+],
+"woman": [
+"Ask me how I got down the stairs!",
+"I really am trying, you know.",
+"I'd love to be graceful. Just for one day.",
+"Oh, it's you! I nearly hugged you. Shall I?",
+"Ow, my elbow. Hello! How are you?",
+"Yesterday I got all the soup to the table!",
+"Are you cross about the shelf? I'm mending it."
+]
+},
+"skill/put-to-work | The leader gives them a job, whichever it is": {
+"man": [
+"Me? You're sure? Oh, thank you!",
+"I'll start early, so there's time for accidents.",
+"Is there anything breakable near it?",
+"If you hear a crash, I'm all right!",
+"What does everyone get wrong? I'll practise that bit.",
+"On my way! Ow. Still on my way!",
+"I'll clear up after myself, too. I always do."
+],
+"woman": [
+"Yes! Oops. Yes! I'm fine!",
+"I'll fetch some bandages, then I'll start.",
+"Come and look after! I want you to see.",
+"Lovely! Which bits are sharp?",
+"I'll show you when it's done. Even the wonky bits.",
+"Me? Lovely! Ow, table. When do I start?",
+"I'll tie my hair back first. I've learned that one."
+]
+},
+"skill/sent-on-a-quest | Put in the squad, whatever they are good at": {
+"man": [
+"I'll walk behind, so I can't knock anyone over.",
+"How many bandages is too many?",
+"If there's a ditch, I'll find it for you.",
+"I'll practise falling before we go.",
+"They always left me behind at home. Thank you!",
+"Yes! Ow, the door. Yes!",
+"Tell them I'm a hard worker. Say that first."
+],
+"woman": [
+"Are there lots of stairs where we're going?",
+"I'm so happy I could jump! I'd better not.",
+"If there's a bridge, can I cross it last?",
+"I trip more when I'm nervous. I'm quite nervous.",
+"Hide my good cup till I'm back, would you?",
+"I'll pack now! Then I'll pack what I forgot.",
+"No new bruises this time. That's my plan."
+]
+},
+"skill/everyday-remark | Now and then, in the fort": {
+"man": [
+"Who puts a step there? Honestly!",
+"I caught it! Did anyone see? I caught it!",
+"Ooh, that's going to be a purple one.",
+"Yesterday I got stuck in a barrel. Quite cosy, really.",
+"Cats land so nicely. How do they do it?",
+"I said sorry to a coat stand again.",
+"I'm walking to bed tonight. No running.",
+"Somebody padded the corner of my bed. How kind!"
+],
+"woman": [
+"My favourite mug's still whole! Still!",
+"Oh! It bounced. It actually bounced!",
+"One day I'll carry a full tray. All the way.",
+"Sorry! I can mend that. I think.",
+"These doors all open the wrong way.",
+"People are so nice when you fall over.",
+"Nobody shout. I'm being careful.",
+"Where did the other half go?"
 ]
 }
 },

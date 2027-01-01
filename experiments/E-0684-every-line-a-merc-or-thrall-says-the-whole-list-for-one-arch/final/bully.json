@@ -305,12 +305,26 @@
 "man": [
 "Might get rough. Don't you dare cry, runt.",
 "Anybody shoves you, you fetch me. Got it?",
-"Elbows out today, weeds!"
+"Elbows out today, weeds!",
+"Runts in the middle! It could get rough.",
+"If it gets nasty, kick their shins and run.",
+"I like rough. I don't like rough back.",
+"They might hurt us. They'd better not try!",
+"Who bruises easily? Hands up, don't be shy.",
+"Nobody picks on my runts but me. Stay sharp!",
+"Might get ugly. Is anybody else sweating?"
 ],
 "woman": [
 "Could get nasty. Squirt, get behind me.",
 "If they grab me, I bite.",
-"You look breakable, button. Keep your guard up."
+"You look breakable, button. Keep your guard up.",
+"No showing off, tiddlers! This could go badly.",
+"Could be a rough one. Who's holding my hand? Joking!",
+"Get hurt today and I'll never let you forget it.",
+"If it turns nasty, scream. I'll come.",
+"Rough, is it? Good. I'm in a foul mood.",
+"I don't like this one. Walk faster, slugs!",
+"Might get bloody. Look away if you're soft."
 ]
 },
 "out/Somebody will likely get hurt": {
@@ -329,12 +343,26 @@
 "man": [
 "It's always the runt gets hurt. Stand by me.",
 "Somebody's coming back hurt. Nobody laughs. Got that?",
-"Let them hit me. I've had plenty of kickings."
+"Let them hit me. I've had plenty of kickings.",
+"Which one of us will it be? I feel sick.",
+"Somebody's getting hurt. Why's everybody looking at me?",
+"Whoever they hurt, I'm flattening them for it.",
+"We all know it'll hurt somebody. Stay close, weeds!",
+"I bet it's me they hurt. I've earned it.",
+"One of us will bleed. Walk slower, will you?",
+"Somebody's bound to get hurt. I couldn't eat a thing."
 ],
 "woman": [
 "I've been rotten to you. Don't get hurt, sprat.",
 "We all know somebody'll bleed. Quit whispering!",
-"If you're hurt, I'm carrying you. No arguing!"
+"If you're hurt, I'm carrying you. No arguing!",
+"One of us won't walk home. Shut up, me!",
+"Hurt one of mine, will they? I'm furious already.",
+"It'll be one of us. Don't be you, shrimp.",
+"Somebody's in for it today. I hate not knowing who.",
+"Be rude to me, weeds. We'll be bandaging somebody later.",
+"I packed bandages. Me! That's how bad this is.",
+"Who do I shout at to keep you all safe?"
 ]
 },
 "out/A hard quest | One of the hard ones on the board": {
@@ -365,24 +393,52 @@
 "man": [
 "Finally, my sort of work. Watch and weep, shorty.",
 "Made for me, this job. Carry my stuff, sprout!",
-"Good for nothing, am I? This job needs me!"
+"Good for nothing, am I? This job needs me!",
+"Who's laughing now? They need me for this one!",
+"Just my sort of job! Poor them.",
+"Stick with me, titch. I know this sort of job.",
+"Nobody's calling me useless on this job.",
+"I want them all watching. I'm good at this.",
+"You weeds would hate this job. I love it!",
+"They wanted a proper brute for this? Here I am!"
 ],
 "woman": [
 "This job's mine. Sit down, small fry.",
 "They used to pick me last. Not for this!",
-"Go on, ask me how it's done. Beg."
+"Go on, ask me how it's done. Beg.",
+"Perfect job for me! Jealous, are you?",
+"Out of my way, amateurs! I know this stuff.",
+"I'm made for this one. Don't you dare help.",
+"You'd be lost on this job without me, tiddler.",
+"I can't wait! This is what I'm good at.",
+"Hard job for you, shrimp. Not for me!",
+"Don't copy me on this one. Get your own talent!"
 ]
 },
 "out/It worries me | They're bad against this": {
 "man": [
 "I'm no use on this one. Laugh, I dare you.",
 "They won't even feel me shove. I hate that.",
-"You'll have to hit them, twig. I can't."
+"You'll have to hit them, twig. I can't.",
+"Everything I do will bounce off them. Great.",
+"Why pick me for this? I'm all wrong for it!",
+"Any of you softies better at this than me?",
+"Don't leave me alone with them. I mean it.",
+"Half-pint, you might have to save me today.",
+"I'll have to be polite to this lot. Ugh.",
+"My belly's in knots. This job's too hard for me."
 ],
 "woman": [
 "I can't frighten this lot. Now what?",
 "Stick up for me on this one, squirt?",
-"I feel little on this job. Shut up."
+"I feel little on this job. Shut up.",
+"I'm rubbish at this sort. Don't spread it about.",
+"I'll look a right fool on this job.",
+"Swap with me, somebody! This one's all wrong.",
+"I hit, they yawn. That's how it'll go.",
+"Be nice to me today. This job's not for me.",
+"Fine, I need help with this one. Don't gloat!",
+"You're better at this than me, pipsqueak. Ugh."
 ]
 },
 "out/The client wants my skill | An odd job, just right for them": {
@@ -437,12 +493,26 @@
 "man": [
 "They'll hit back, won't they? I never learned this.",
 "Fight? Me? I just shout till they run!",
-"Don't you dare say I can't fight. I can't."
+"Don't you dare say I can't fight. I can't.",
+"I sound like a fighter. That'll do, yeah?",
+"What if they don't back down? I can't fight!",
+"I can't fight. Snigger and you're dead.",
+"I've only ever picked on people who wouldn't fight.",
+"I should've learned fighting, not name-calling.",
+"Me, in a battle? Whose stupid idea was that?",
+"No fighting lessons. None. Quit staring!"
 ],
 "woman": [
 "I pinch. Does pinching count in a battle?",
 "Please say they're small. I never learned battle.",
-"You do the hitting, button. I've got a trade!"
+"You do the hitting, button. I've got a trade!",
+"Battle's not like tripping people up, is it?",
+"I'll call them names. You lot do the fighting.",
+"Who's worse at fighting than me? Anybody? Please?",
+"I work for my keep! I don't do battles!",
+"Can I hide behind you in the fight, lanky?",
+"I've bluffed for years. They'll see I can't fight.",
+"Teach me one dirty trick before we get there."
 ]
 },
 "out/A job for my own people": {
@@ -1645,24 +1715,52 @@
 "man": [
 "I won, so you carry my bag.",
 "Beaten! And I'm keeping your lunch!",
-"Nobody shoves me about. Not these days."
+"Nobody shoves me about. Not these days.",
+"That's them sorted! Who's next, eh?",
+"Run along, losers! We're staying!",
+"I got the last word in. Did you hear it?",
+"They started on the wrong bunch of weeds!",
+"Beat them! Why isn't anybody clapping?",
+"Not bad, titch. I've seen worse fighting.",
+"On your feet, slowcoaches! There might be more."
 ],
 "woman": [
 "That's what you get, pipsqueaks!",
 "Say I'm the toughest. Go on, say it.",
-"Not so mouthy now, are you?"
+"Not so mouthy now, are you?",
+"Ha! Flat as pancakes!",
+"Who wants some more? Nobody? Thought not.",
+"I called them every name I know. It helped!",
+"Did I look mean enough in that fight?",
+"Good riddance, you big bullies!",
+"You fought all right, tiddler. Don't get used to compliments.",
+"Quick, before more come! Who's got water?"
 ]
 },
 "after/Nobody was hurt": {
 "man": [
 "Not one bruise? Come here, weed, I'll fix that.",
 "Nobody touches my lot. Got it?",
-"Couldn't even scratch the weedy ones!"
+"Couldn't even scratch the weedy ones!",
+"No blood? None? You lucky little shrimps!",
+"They hit like kittens!",
+"Count yourselves, weeds! Everybody's fine? Good.",
+"I didn't get a single bruise to show off.",
+"Ha! Was that meant to hurt us?",
+"Not a mark on me! Look! Look properly!",
+"Who was whimpering? Nobody even got hit!"
 ],
 "woman": [
 "All in one piece, runts? Stay that way.",
 "Stop grinning, squirt. You got lucky.",
-"Nobody hurt you, sprat? Shame. I was ready."
+"Nobody hurt you, sprat? Shame. I was ready.",
+"Too slow to hit even you, half-pint!",
+"We're all fine! Somebody pinch me. Not hard!",
+"No scratches, no excuses. Keep up, slugs!",
+"I'd have gone wild if they'd hurt you weeds.",
+"I like a fight where only they get hurt.",
+"All that growling, and they couldn't even bruise us!",
+"Nobody's bleeding! See? I'm good luck, you weeds."
 ]
 },
 "after/Over quickly": {
@@ -1693,36 +1791,78 @@
 "man": [
 "Get up, {n}. Or what? Or... just get up.",
 "Only I knock you about, {n}. Got it?",
-"Oi, {n}! Look at me, runt!"
+"Oi, {n}! Look at me, runt!",
+"I'll never call you names again, {n}. Just wake up.",
+"Call me something nasty, {n}. Go on. Anything.",
+"You're tougher than this, {n}. I should know.",
+"Who'll I tease if you go, {n}? Nobody else!",
+"Stay down, {n}. Nobody thinks you're weak.",
+"I'm rubbish at being gentle, {n}. Does that hurt?",
+"I can't lift you alone, {n}. Help me a bit."
 ],
 "woman": [
 "Who did it, {n}? I'll flatten them twice.",
 "This isn't a shove, {n}. I'm holding you.",
-"Breathe, {n}! Do as you're told!"
+"Breathe, {n}! Do as you're told!",
+"Don't you leave me with these weeds, {n}!",
+"Shout at me, {n}. I deserve it. Shout!",
+"I was mean to you, {n}. Let me make up for it.",
+"Keep still, {n}, you stubborn mule!",
+"I know it hurts, {n}. Swear if you want.",
+"{n}? {n}! Don't play tricks on me!",
+"I'm staying put, {n}. Try and make me leave."
 ]
 },
 "after/I got hurt": {
 "man": [
 "I tripped. Say I tripped!",
 "Laugh and you're next, twig.",
-"Hands off! I get up by myself."
+"Hands off! I get up by myself.",
+"Who hit me? Where are they? Come back!",
+"One kick when I was down. Cowards!",
+"They got me down, and I thought of school.",
+"Somebody lend me a shoulder. Not a word about it.",
+"It hurts to shout. I'm shouting anyway!",
+"You didn't laugh when I fell. Why not?",
+"Does it look bad? Don't lie to me, titch."
 ],
 "woman": [
 "Nobody saw that. Nobody. Got it?",
 "I hate it down there. Everyone looks big.",
-"Quit looking sorry for me, sprat."
+"Quit looking sorry for me, sprat.",
+"Ow! Who said they could hit that hard?",
+"I went down. Me! I'm livid!",
+"Somebody pulled me up. Who was it?",
+"I'm bleeding, and I'm in a filthy temper.",
+"I can stand. See? Let me lean, though.",
+"Is that how it feels when I do it?",
+"Walk slowly, weeds. I got knocked about back there."
 ]
 },
 "after/It was very close | Nearly fell": {
 "man": [
 "They nearly had me crying. Me!",
 "What? I wasn't scared. You were scared.",
-"I nearly begged then. Don't you dare laugh."
+"I nearly begged then. Don't you dare laugh.",
+"Why'd they all pick on me?",
+"I want to sit down. Nobody talk to me.",
+"My legs went all wobbly. Did you see?",
+"Where were you lot? They nearly finished me!",
+"I'm still standing! Ha! Still standing, you rotters!",
+"I called for help. Did anybody hear me?",
+"I kept grinning at them. I felt awful."
 ],
 "woman": [
 "They didn't back off. They always back off.",
 "I felt small again. I hate that.",
-"Phew. Not a word, noodle."
+"Phew. Not a word, noodle.",
+"Another minute and they'd have flattened me.",
+"I nearly went down! Why's nobody making a fuss?",
+"My big mouth nearly got me killed.",
+"Next time you see me wobble, shout at them!",
+"I hung on. Bet you thought I wouldn't.",
+"Ugh, I'm shaking. Look somewhere else, weed.",
+"They had me. Why didn't they finish it?"
 ]
 },
 "after/Barely standing | On their last strength": {
@@ -1741,24 +1881,52 @@
 "man": [
 "I dropped their leader! Wish my street saw it.",
 "Leader's down, so I eat first tonight. Or what?",
-"Oi, shrimp! Who beat their leader? Say it!"
+"Oi, shrimp! Who beat their leader? Say it!",
+"Your leader's had it! Off you trot!",
+"I beat the biggest bully here! Me!",
+"That was for everybody they pushed about.",
+"Who's top dog now? Come on, who?",
+"I want a better nickname. I felled their leader!",
+"I hit their leader, and I didn't run away.",
+"No leader, no job left. Home, weeds!"
 ],
 "woman": [
 "Big boss? Big baby!",
 "Their boss is flat. Call me boss now.",
-"Mouse, they called me. Mouse just flattened their boss!"
+"Mouse, they called me. Mouse just flattened their boss!",
+"Ha! Their leader picked on me. Big mistake!",
+"I got their leader! Scream, somebody! I want screaming!",
+"Who's going to boss them about now?",
+"Their leader talked too much. I know the sort.",
+"I finished their leader! Put that in a song!",
+"I took down their leader! I feel enormous!",
+"That's the job done. I did the big one!"
 ]
 },
 "after/Torv did most of it": {
 "man": [
 "Fine, {n}, I'll carry your bag. Once.",
 "I'm not picking on {n} again. Ever.",
-"{n}, you hogged the lot! Share!"
+"{n}, you hogged the lot! Share!",
+"Look at {n}! And I called them weedy!",
+"You could beat me, {n}. Don't try it.",
+"Oi, {n}, leave me somebody to hit!",
+"How come nobody cheers me like that, {n}?",
+"{n} did our work for us, you lazy lumps!",
+"I was about to help, {n}. Honest I was.",
+"You scare me a bit, {n}. Good fighting."
 ],
 "woman": [
 "Since when are you this tough, {n}?",
 "I take back runt, {n}. And noodle.",
-"{n}, you're with me from now on. Got it?"
+"{n}, you're with me from now on. Got it?",
+"All that by yourself, {n}? Greedy pig!",
+"I hate saying it, {n}. You were the best.",
+"Make room for {n}, weeds! They did your fighting!",
+"You're not even puffed, {n}? I hate you.",
+"Laugh at {n} now, anybody! Go on, I'm waiting.",
+"{n}, you made them cry! I wanted to!",
+"They were frightened of {n}, not me! Not fair!"
 ]
 },
 "after/Torv felled one after another": {
@@ -1813,12 +1981,26 @@
 "man": [
 "Fall over when I hit you!",
 "That was my hardest. Er, no hard feelings?",
-"Fine, you're tough. Somebody else hit them."
+"Fine, you're tough. Somebody else hit them.",
+"That hit would've flattened any of you shrimps.",
+"You saw that hit, didn't you? It was perfect!",
+"They didn't even say ow!",
+"Lovely hit, that! It just made them angrier!",
+"I'm hitting a pillow tonight. Pillows fall over.",
+"Did I go soft? That hit should've dropped them!",
+"Next time my best hit doesn't work, pile on!"
 ],
 "woman": [
 "All right, all right! No need to glare!",
 "I hit you! You're meant to cry!",
-"Bet that hurt! Go on, say it hurt!"
+"Bet that hurt! Go on, say it hurt!",
+"Rude! I hit you perfectly and you stood there!",
+"I was already gloating. Then they didn't fall!",
+"Perfect hit, and no tears. I feel cheated.",
+"I hit them so well. Then I backed off.",
+"Why wouldn't they go down? I did everything properly!",
+"Clap anyway, weeds! That hit was perfect!",
+"They got hit like that and kept coming. Horrible!"
 ]
 },
 "after/Worn down at last | Poison, fire or bleeding did it": {
@@ -1909,24 +2091,52 @@
 "man": [
 "Out of my way! Run!",
 "They're too hard! Leg it!",
-"I ran home every day once. Keep up!"
+"I ran home every day once. Keep up!",
+"Runts first! Move your little legs!",
+"We've lost! Don't look at them, run!",
+"Grab my belt, titch! Run!",
+"I've got a stitch! Don't wait! Yes, wait!",
+"I don't want a beating! Go!",
+"I'm not hitting anybody else! Run!",
+"Who's that behind me? Is it one of ours?"
 ],
 "woman": [
 "Shift, squirt! They're coming!",
 "I'm not scared! Run faster!",
-"They won't back down! Go, go!"
+"They won't back down! Go, go!",
+"Faster, you slugs! Faster!",
+"Don't trip! Don't you dare trip!",
+"I know how to run away! Follow me!",
+"Hide! Where can we hide?",
+"Leave it, noodle! It's not worth it! Run!",
+"Don't cry, run! Cry at home!",
+"Squeeze past me, tiddlers! Run for it!"
 ]
 },
 "home/A good quest": {
 "man": [
 "We flattened them. Got a problem with that?",
 "I went for the weediest one. Lovely day!",
-"Wish my old street had seen us win."
+"Wish my old street had seen us win.",
+"Did you see them run? Ha! Babies!",
+"Not one of you got flattened. Good work, weeds.",
+"Who's weak now? We beat the lot!",
+"We won, and nobody called me names.",
+"Even the runts did well. Don't get cocky.",
+"Beat them! Easy!",
+"Everybody's in one piece? Good. Not that I care."
 ],
 "woman": [
 "We won! Cheer louder, or what?",
 "Easy, that! Budge up, squirt.",
-"Go on, say I was brilliant out there."
+"Go on, say I was brilliant out there.",
+"Ha! I made a rude face as they ran.",
+"All you weeds made it back. I counted.",
+"Line up, losers! Who's next?",
+"I'd go out with you wimps again. Good win.",
+"Winning's lovely. Why can't we do it every day?",
+"They called me shrimp, so we flattened them!",
+"We won, and none of you wimps blubbed!"
 ]
 },
 "home/We won, but it cost us": {
@@ -1945,12 +2155,26 @@
 "man": [
 "What are you smirking at? We lost!",
 "Lost. I feel knee-high again.",
-"One joke about losing and I'll flatten you."
+"One joke about losing and I'll flatten you.",
+"I ran my mouth, and then we lost.",
+"We got picked on and we lost. I hate it.",
+"Flattened, the lot of us. Leave me be.",
+"Nobody's pushing us about like that again!",
+"We lost. Who'll be frightened of me now?",
+"Lost! And I'd already practised my gloating.",
+"I was foul to everybody after we lost. Sorry."
 ],
 "woman": [
 "Lost! Move, squirt.",
 "I hate walking in beaten. Everybody looks.",
-"Beaten! I'm eating alone tonight. Got that?"
+"Beaten! I'm eating alone tonight. Got that?",
+"They won. They even called me names!",
+"I'm kicking something. We should've had them!",
+"Don't sulk, weeds. Sulking about losing is my job.",
+"We lost. Say I wasn't the weak one.",
+"I bragged all the way there. Then we lost.",
+"Go and win it yourself, then, if you're so clever!",
+"I'm slamming every door tonight. We lost!"
 ]
 },
 "home/We turned back in time": {
@@ -2029,60 +2253,130 @@
 "man": [
 "You did all the thumping, {n}! Greedy.",
 "{n} did my share too. Keep it quiet.",
-"Show us your arms, {n}. All that fighting!"
+"Show us your arms, {n}. All that fighting!",
+"Remind me never to pick on {n}. What a fighter!",
+"Anybody bothers {n} tonight, I'm coming over. They've fought enough.",
+"Bravo, {n}! You fought, I watched.",
+"{n} did the hard bit. I'll say it, then.",
+"You made me look lazy, {n}! All that fighting!",
+"{n} beat most of them. I'm being extra polite.",
+"I started it, {n}. You finished nearly all of them!"
 ],
 "woman": [
 "{n} did the lot! What were you doing, shorty?",
 "Stick with me, {n}. You fight, I'll shout.",
-"Want my pudding, {n}? You did all the fighting."
+"Want my pudding, {n}? You did all the fighting.",
+"{n} fought the most. I'm not sulking!",
+"I take back that nickname, {n}. You can really fight.",
+"Oi, {n}! Who said you could win without me?",
+"{n} fought and fought. I got bored of cheering.",
+"Clap for {n}, you lazy lumps! They did the work.",
+"Fight me sometime, {n}. No, don't. I saw you.",
+"Even I got out of {n}'s way in that fight!"
 ]
 },
 "home/Torv took the blows for us": {
 "man": [
 "You took my thumping, {n}. Why?",
 "Wish I'd had you shielding me at ten, {n}.",
-"Hit after hit, {n}! Didn't you want to duck?"
+"Hit after hit, {n}! Didn't you want to duck?",
+"You got battered for us, {n}. I feel rotten.",
+"{n} stood there and took it. I'd have legged it.",
+"I called you soft, {n}. You took all those blows!",
+"Who hit {n}? I want names!",
+"Budge up, everybody! {n} got battered for you lot.",
+"They kept hitting {n}. I couldn't look.",
+"Moan all you like, {n}. Those knocks were ours."
 ],
 "woman": [
 "Took all that for us, {n}? You daft lump!",
 "Don't take my knocks again, {n}. I mean it.",
-"{n} got hit for us. Give them room, squirt!"
+"{n} got hit for us. Give them room, squirt!",
+"{n} took our beating. I could only yell.",
+"You can call me names all week, {n}. You shielded us.",
+"Why'd you stand in front of me, {n}? I'm horrible!",
+"Stubborn lump! You could've moved, {n}!",
+"You're having the best seat, {n}. You took our knocks.",
+"Who asked you to get hit for us, {n}? Thanks.",
+"I've never taken a blow for anybody. {n} did."
 ]
 },
 "home/What a moment Torv had": {
 "man": [
 "Do that again, {n}! Do it, or what?",
 "After that move, {n}, I'm not tripping you.",
-"I'm saying I taught {n} that move. So what?"
+"I'm saying I taught {n} that move. So what?",
+"{n}! You absolute beast! How did you do that?",
+"I shut up, {n}. You actually shut me up!",
+"Teach me that, {n}. Please. I said please!",
+"I want everybody gawping at me like that, {n}.",
+"I've picked on {n}. After that? Never again.",
+"That was mad, {n}! Mad!",
+"You all saw {n}, yeah? I wasn't dreaming?"
 ],
 "woman": [
 "I'm jealous, {n}. That should've been me.",
 "Walk in with me, {n}, after what you did!",
-"{n}, I swore out loud! What was that?"
+"{n}, I swore out loud! What was that?",
+"I screamed, {n}. Happy screaming. Shut up.",
+"{n} needs a better nickname after that. Something huge!",
+"Show-off! That was amazing, {n}!",
+"Did you plan that, {n}, or was it luck?",
+"Anyone who says {n} didn't do it fights me.",
+"And I called {n} a weed! Did you see that?",
+"{n}, you made those brutes look silly! I loved it!"
 ]
 },
 "home/I'm hurt": {
 "man": [
 "Healer! I'm first, or what?",
 "Don't poke it! Please don't poke it.",
-"Fetch the healer, weed! I'm leaking here!"
+"Fetch the healer, weed! I'm leaking here!",
+"Where's the healer? I've been brave long enough!",
+"No needles! Can't the healer just look at it?",
+"Patch me up. I've got people to annoy.",
+"I'm hurt, all right? Be gentle with me.",
+"I didn't moan all the way home. Can I now?",
+"Am I going to be all right, healer? Honest?",
+"Healer! And no calling me a baby!"
 ],
 "woman": [
 "Stitches! Now, or what?",
 "It hurts. Say one word, squirt. One!",
-"If I howl during the stitching, you heard nothing."
+"If I howl during the stitching, you heard nothing.",
+"It's only a little wound. Ow! Get the healer!",
+"I'm wounded, so nobody's allowed to answer me back.",
+"I'm bleeding and you're chatting? Healer!",
+"I can't even shout properly. Get me the healer.",
+"Hurry up and heal me! They'll think I'm soft.",
+"Healer! Sew me up before the weeds see!",
+"I kicked the last healer. I'm sorry already. Ow!"
 ]
 },
 "home/Torv is hurt": {
 "man": [
 "Which one of them hurt you, {n}? Which?",
 "Out the way! {n} needs the healer!",
-"Go on, {n}, cry. I'll thump whoever laughs."
+"Go on, {n}, cry. I'll thump whoever laughs.",
+"Mend {n} properly, healer, or I'm coming back!",
+"You look terrible, {n}. Sorry. Get that seen to.",
+"Nobody tease {n} till they're mended. That includes me.",
+"{n} never made a sound. I'd have bawled.",
+"Hurry up, healer! {n} can't wait all day!",
+"Who wasn't watching out for {n}? Was it me?",
+"Does the healer bite, {n}? I'll come in with you."
 ],
 "woman": [
 "Get stitched, {n}, or I'll sit on you!",
 "Careful with {n}, you clumsy lump! They're bleeding!",
-"I hate seeing {n} hurt. Fix them. Now!"
+"I hate seeing {n} hurt. Fix them. Now!",
+"{n} gets the best bed. Any arguments? No? Good.",
+"I'm fetching the healer, {n}. Don't you move!",
+"Wake the healer! I don't care! {n}'s hurt!",
+"You're not walking, {n}. Don't argue with me.",
+"They hurt {n}. I want to go back there.",
+"Quit saying you're fine, {n}! You're bleeding!",
+"I teased {n} this morning. Now look at them."
 ]
 },
 "home/I nearly died": {
@@ -2113,12 +2407,26 @@
 "man": [
 "Full pay! Hands off my share, twig!",
 "Every coin. They knew not to try it.",
-"Full pay! Who's lending me theirs?"
+"Full pay! Who's lending me theirs?",
+"The client paid up. I didn't even growl!",
+"Not a coin short. I checked it twice.",
+"Full pay! I'm treating the runts. Just this time.",
+"I wanted to argue, but they paid it all.",
+"Loaded! They paid the lot!",
+"They paid the lot! Jingle it again, titch!",
+"All that pay! And I used to nick buns."
 ],
 "woman": [
 "Full pay! I only had to stare.",
 "All of it! Count mine out first, squirt!",
-"All of it? We should've asked for more!"
+"All of it? We should've asked for more!",
+"Whole pay! I'm never sharing. Well, maybe with you.",
+"Full pay! Any of you weeds owe me money?",
+"I get paid properly now. Me! The whole lot!",
+"Full pay! Buy me something, weed. Go on.",
+"They didn't even haggle? Cowards! We got the lot!",
+"All the pay! I'm waving it under people's noses!",
+"Full pay! I'm getting the fattest pie in town."
 ]
 },
 "home/Part of the pay": {
@@ -3827,6 +4135,88 @@
 "I earn it, tiny. You just eat it.",
 "I hate being the new one somewhere.",
 "Who sat in my seat while I was away?"
+]
+},
+"skill/own-page | On their own page, whatever they are good at": {
+"man": [
+"Arm wrestle me, shrimp! Or are you scared?",
+"Want somebody frightened? I'm free.",
+"I've got a nickname for you. Guess.",
+"Nobody laughed at my joke. You'll laugh, won't you?",
+"Make way, half-pint! Oh. It's you.",
+"Bet you can't make me laugh, titch.",
+"You blinked first! I win!"
+],
+"woman": [
+"Ha! You flinched!",
+"Don't pat my head. Ever.",
+"All right, all right! I'll give it back.",
+"Do I look soft to you? Well?",
+"Speak up, mouse! I don't bite. Much.",
+"Nobody sits with me. Why's that, stumpy?",
+"Give us your hand. I'll only squeeze a bit."
+]
+},
+"skill/put-to-work | The leader gives them a job, whichever it is": {
+"man": [
+"Or what? Fine, fine, I'm going.",
+"Say please, short stuff. Go on, say it.",
+"Anyone who laughs is doing it for me.",
+"Out of my way, tiddlers! I'm working!",
+"Beg a bit more. I'm enjoying it.",
+"Do it yourself, lazybones! Oh. You're serious?",
+"Anyone pinches this job off me, they're in trouble."
+],
+"woman": [
+"You asked me before those big lumps? Ha!",
+"Make me! No, wait, I'll do it.",
+"If I mess up, you tell nobody. Got it?",
+"Whoever's in my spot had better move.",
+"Fine, bossy boots.",
+"I'm not slow! Who told you I was slow?",
+"Watch me, weaklings. You might learn something."
+]
+},
+"skill/sent-on-a-quest | Put in the squad, whatever they are good at": {
+"man": [
+"Who's the smallest coming? They're carrying my bag.",
+"Me? You're sure? I mean, obviously me!",
+"Will there be anybody bigger than me?",
+"Tell them I'm nasty. Saves time.",
+"I get the best blanket out there. Any arguments?",
+"If I get homesick, you never saw it.",
+"About time, shorty!"
+],
+"woman": [
+"Bring somebody titchy. I'll need someone to tease.",
+"Miss me, softies! Or else!",
+"Anyone picks on our lot, they get me.",
+"Tell the crybabies to pack a hanky.",
+"You picked me over them? Say it louder!",
+"Ha! I'm going and you're not, weeds!",
+"I'll be horrible company out there. You've been warned."
+]
+},
+"skill/everyday-remark | Now and then, in the fort": {
+"man": [
+"They did laugh, didn't they? I heard laughing.",
+"I need a worse name for that beanpole.",
+"Why does everybody go quiet when I walk in?",
+"They chucked my boots in the river once.",
+"That big one frowned at me. What did I do?",
+"I might say sorry. Might! Don't rush me.",
+"I practise my scary laugh in bed.",
+"Some weed beat me at draughts. I want another game."
+],
+"woman": [
+"I hid in a barrel once. All day.",
+"Lend me a coin, weed. I'm not asking.",
+"I don't snore! Who said I snore?",
+"Who's scared of spiders? No reason.",
+"My brother could still flatten me. Probably.",
+"Swap beds with me, tiddler. Or what? Try me!",
+"Such a big voice on such a little runt!",
+"Nobody's teased me for ages. They'd better not."
 ]
 }
 },

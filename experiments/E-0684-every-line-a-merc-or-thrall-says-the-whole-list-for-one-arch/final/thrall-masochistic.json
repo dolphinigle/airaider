@@ -293,12 +293,26 @@
 "man": [
 "Put me wherever it's going to be roughest.",
 "I've got room for a few more bruises.",
-"If anyone's hurt, I'll carry them home. Uphill, even."
+"If anyone's hurt, I'll carry them home. Uphill, even.",
+"It could get rough? Only could?",
+"They said it might turn nasty. I've been grinning since.",
+"I do hope it's the sort of rough that leaves marks.",
+"If I cheer when I'm hit, don't worry.",
+"Stay behind me if it turns ugly. I'm happy there.",
+"My old bruises have faded. This might do it.",
+"Watch yourselves out there. I'll be too excited to remember."
 ],
 "woman": [
 "Don't shield me, will you? I can take a knock.",
 "Rough, is it? My heart's going already.",
-"Save the bandages for yourselves. I like to feel it."
+"Save the bandages for yourselves. I like to feel it.",
+"How rough? Describe it slowly.",
+"I'd feel let down if it all went smoothly.",
+"Am I the only one excited about the danger?",
+"I might get hurt. You might too. I only like half.",
+"Somebody warned me it's dangerous. Such a nice thing to say.",
+"Keep your heads down. Mine can stay up.",
+"I bit my lip, just thinking about the rough part."
 ]
 },
 "out/Somebody will likely get hurt": {
@@ -317,12 +331,26 @@
 "man": [
 "Whoever gets hurt, squeeze my arm. As tight as you need.",
 "It's certain, then? Let it be my shoulder.",
-"I'd sooner ache for a month than watch you bleed."
+"I'd sooner ache for a month than watch you bleed.",
+"Don't be brave, any of you. That's my treat.",
+"I usually like this feeling. Not today.",
+"Walk on my inside. Let them reach me first.",
+"I can't be glad of it. It might be you.",
+"I know how to hurt. You lot don't. Keep close.",
+"All those times I asked for pain. Let it listen now.",
+"One of you, hurt? I'd be sick about it."
 ],
 "woman": [
 "Pain's fine when it's mine. I'm frightened for you.",
 "I'll make them so angry they only hit me.",
-"Don't hide it if you're hurt. That's my bad habit."
+"Don't hide it if you're hurt. That's my bad habit.",
+"Why can't I have all of it? I'd be so grateful.",
+"Breathe out when it hurts. It helps. I've practised.",
+"I keep hoping it's me, then feeling awful.",
+"Give me the spot you're most afraid of.",
+"It'd be wasted on you lot. You don't even like pain.",
+"Who here bruises easily? Get behind me.",
+"If it's me, carry on. I'll be humming."
 ]
 },
 "out/A hard quest | One of the hard ones on the board": {
@@ -353,24 +381,52 @@
 "man": [
 "I've got blisters from practising exactly this!",
 "You need what I'm good at? Then don't let me rest!",
-"I know just how it's done. Watch me strictly anyway."
+"I know just how it's done. Watch me strictly anyway.",
+"This one needs me? Load it all on!",
+"I'm right for this job. I hope it still hurts.",
+"I've no excuses on this one. Isn't that wonderful?",
+"If I fail at this, I've earned a proper telling-off.",
+"I'm good at this. Somebody be rude, before I get proud.",
+"Just my sort of job. Couldn't they make it harder?",
+"I learned this the painful way. It stuck."
 ],
 "woman": [
 "This is my kind of job! Ask too much of me!",
 "I got shouted at for years to learn this. Lovely years!",
-"Let me do the most of it. I know how."
+"Let me do the most of it. I know how.",
+"They need what I do! I'll go until I drop.",
+"I know this work. Give me the horrid half.",
+"It's my sort of job, so no mercy if I slip.",
+"Suits me, does it? I'd hoped to struggle a bit.",
+"I've failed at this often enough to do it well.",
+"You're counting on me? Oh, that's a nice heavy feeling.",
+"I remember how much this kind of work stings. I've missed it."
 ]
 },
 "out/It worries me | They're bad against this": {
 "man": [
 "This isn't the kind of struggle I like. I'm no use.",
 "I'll hit them all day and they won't notice. That stings.",
-"Can I haul something instead? I can't harm these."
+"Can I haul something instead? I can't harm these.",
+"I like hard. This is just hopeless.",
+"They'll shrug me off. I'd rather they hit back.",
+"Be angry that I'm useless here. It would help.",
+"I'll keep at them, even if I only tire myself out.",
+"It's everything I'm bad at, all in one job. Ouch.",
+"My stomach's in knots about this one. Not the nice sort.",
+"Will they laugh when nothing I do works? I might like that bit."
 ],
 "woman": [
 "All that practice, and it's no good here. I'm ashamed.",
 "Could I let them chase me, at least?",
-"I don't mind getting hurt. I mind being no help."
+"I don't mind getting hurt. I mind being no help.",
+"This one's bad for me. Why am I smiling?",
+"What am I for, if I can't even scratch them?",
+"I'll be the weak one on this job. It's a nasty feeling.",
+"Work me twice as hard, if I'm only half as useful.",
+"Don't be kind about it. I'm the wrong one for this.",
+"I wanted a hard job. Not one I'd spoil for you.",
+"Give me orders, lots of them. I'm lost with this sort."
 ]
 },
 "out/The client wants my skill | An odd job, just right for them": {
@@ -425,12 +481,26 @@
 "man": [
 "Will somebody train me to fight? Be harsh about it.",
 "All my blisters come from my trade, none from fighting.",
-"Fighting's the one hard work I never learned. I'm ashamed."
+"Fighting's the one hard work I never learned. I'm ashamed.",
+"My first real fight! Will it be dreadful?",
+"If I fight badly, shout at me there and then.",
+"Put the clumsy beginner in front. That's me.",
+"My brother did the fighting at home. I only got the thumps.",
+"Work never frightened me. Fighting does. It's rather thrilling.",
+"Nobody's ever tried to kill me before. My hands are shaking!",
+"Which part of a fight has the most shoving? I'm new."
 ],
 "woman": [
 "I can take a hit. I've never landed one.",
 "Am I standing right for a fight? Correct me, quick.",
-"I can't fight. Give me the hardest job that isn't that."
+"I can't fight. Give me the hardest job that isn't that.",
+"I'll be the worst fighter there. Will you be very cross?",
+"Somebody shove me as we walk. I need the practice.",
+"What does a beginner do in a fight? Something painful?",
+"No fighting lessons, ever. What a soft life I've had.",
+"Don't go easy on me because I can't fight.",
+"A training yard would've knocked me into shape. I missed out.",
+"Does fighting ache straight away, or only later? I've never tried it."
 ]
 },
 "out/A job for my own people": {
@@ -1525,24 +1595,52 @@
 "man": [
 "Can we march on now? I'm only just warm.",
 "Was I quick enough? Be strict with me.",
-"If more are coming, put me where it's roughest."
+"If more are coming, put me where it's roughest.",
+"That's them done. My arms are only starting to burn.",
+"Won already? I had a second wind coming.",
+"Did anybody see me stumble? You're allowed to mock me.",
+"I wanted one more good wallop off them.",
+"They fought so nastily. I call that generous.",
+"It's over? My heart hasn't noticed.",
+"Load me up, and let's go and find the rest."
 ],
 "woman": [
 "Good. Now march us somewhere steeper.",
 "Don't let me rest yet. I go soft.",
-"We won, but my grip was sloppy. Tell me off."
+"We won, but my grip was sloppy. Tell me off.",
+"Anybody else tingling after that? Only me?",
+"We won. Don't all go nice on me now.",
+"I'm gasping for breath. It's the best bit of winning.",
+"Are there more of them? Say there are more.",
+"I clenched my teeth all through that. My jaw's throbbing!",
+"Shout at me sooner next fight. I was slow to start.",
+"We beat them, and my legs are trembling nicely."
 ]
 },
 "after/Nobody was hurt": {
 "man": [
 "Not one bruise between us? What a shame.",
 "Nobody's hurt. Then let me stand in front next time.",
-"I stuck my chin out and still got nothing."
+"I stuck my chin out and still got nothing.",
+"They missed me each time. I took it personally.",
+"Nobody's bleeding. The healer will be bored, and so am I.",
+"I'd gritted my teeth and everything. Not one scratch!",
+"You're all whole. Good. I only wanted it for me.",
+"Does a stitch in my side count? It's all we've got.",
+"Nobody got hit. I felt the wind of one. What a tease!",
+"All unhurt? Let's walk home barefoot, to make up for it."
 ],
 "woman": [
 "I'm glad you're all unhurt. I'd have liked a small bruise.",
 "No wounds? Then nobody can excuse me from chores.",
-"Not a mark on me. I'll have nothing to press tonight."
+"Not a mark on me. I'll have nothing to press tonight.",
+"Are you sure nobody scratched me? Check my back.",
+"No scratches. I'll sleep far too well tonight.",
+"Nobody's limping. It looks wrong to me.",
+"Would somebody pinch me? They never touched me.",
+"We're all unhurt. Was I hiding? I hope I wasn't hiding.",
+"I'm pleased nobody's hurt. I'll cheer up in a minute.",
+"Nothing stings. That was barely a fight."
 ]
 },
 "after/Over quickly": {
@@ -1573,36 +1671,78 @@
 "man": [
 "{n}, I'd have taken that blow. It should've been me.",
 "Does it sting, {n}? Good. Hold on to that.",
-"Shout at me, {n}. Call me slow. Just keep talking."
+"Shout at me, {n}. Call me slow. Just keep talking.",
+"I always thought this was fun, {n}. It isn't, on you.",
+"Count the throbs with me, {n}. One. Two. It helps.",
+"You're not to enjoy this, {n}. That's my job.",
+"I've been flattened worse, {n}, and I came up smiling. You will.",
+"I've wished for wounds all my life, {n}. I take it back.",
+"Growl at it, {n}. I always growl, and then it's almost nice.",
+"That's too much pain for one body, {n}. Even I say so."
 ],
 "woman": [
 "You took so much, {n}. Let me do your chores.",
 "Dig your nails into my arm, {n}. Harder than that.",
-"Getting better is hard work, {n}. You'll be good at it."
+"Getting better is hard work, {n}. You'll be good at it.",
+"It comes in waves, {n}. Wait for the small ones.",
+"Yell, {n}. Nobody minds. I'd yell too, only happier.",
+"Don't go quiet, {n}. Quiet frightens me. Pain doesn't.",
+"You'll have a grand scar, {n}. I'll be sick with envy.",
+"I can't smile about this one, {n}. I've tried.",
+"Pinch me each time it hurts, {n}. We'll share it.",
+"You needn't be tough, {n}. I only manage because I like it."
 ]
 },
 "after/I got hurt": {
 "man": [
 "I went down too soon. Scold me for it.",
 "Don't go gentle on me now. I'm standing, look.",
-"Oh, this will throb for a week. I'm quite proud."
+"Oh, this will throb for a week. I'm quite proud.",
+"They flattened me! Did you see how far I went?",
+"Which one knocked me down? I wanted to thank them.",
+"I saw stars. Real ones, lots of them!",
+"That's the best wallop I've had in years.",
+"Lying there, I thought, more. Then I thought, no, that'll do.",
+"I went down and left you short. That part I hated.",
+"Prod it. Is it bad? Prod it again."
 ],
 "woman": [
 "I'm up. Don't you dare lighten my load.",
 "Nobody had to lift me. I got up by myself.",
-"It hurts when I laugh, and I can't stop laughing."
+"It hurts when I laugh, and I can't stop laughing.",
+"They got me! I'd begun to think they never would.",
+"I did say I wanted a wound. That was plenty.",
+"Don't fuss over me. You'll rub the sting off.",
+"I got up too fast, and it hurt twice as much. Ha!",
+"Ask me where it hurts. I want to go through it.",
+"It's a deep one. I'm a little scared, and a little pleased.",
+"My wound's got its own heartbeat. Come and listen."
 ]
 },
 "after/It was very close | Nearly fell": {
 "man": [
 "I almost dropped. Drill me longer after this.",
 "So that's how much I can take. A bit more, even.",
-"I was swaying, wasn't I? But I held."
+"I was swaying, wasn't I? But I held.",
+"Everything went grey at the edges. I rather liked it.",
+"One good shove would have finished me. Nobody shoved!",
+"Was I grinning? I think I was, and I nearly fell.",
+"My legs are jelly. It was that close. Wonderful!",
+"That scared me a bit. I thought I'd like nearly falling.",
+"Scold me. I let them almost have me.",
+"If you'd had to carry me, I'd never have forgiven myself."
 ],
 "woman": [
 "One more and I'd have dropped. What a thrill!",
 "So close! I haven't felt this awake in months.",
-"My knees nearly went. I scolded them, and they listened."
+"My knees nearly went. I scolded them, and they listened.",
+"I asked for more, and I nearly got too much.",
+"I was down to my last breath, and it burned beautifully.",
+"That last one almost had me. What a wallop!",
+"Throw cold water on me. I very nearly fainted.",
+"I could hear my own heart banging. I was nearly gone.",
+"Nearly! I'd have been ashamed to drop and miss the rest.",
+"I was one breath from the ground. I've gone all warm."
 ]
 },
 "after/Barely standing | On their last strength": {
@@ -1621,24 +1761,52 @@
 "man": [
 "Their leader's down, and I'm shaking all over. Wonderful!",
 "Their leader fell to me, a thrall. I'm so proud.",
-"That was their chief? Find me a tougher one!"
+"That was their chief? Find me a tougher one!",
+"Their leader's beaten. I'm almost sorry it's over.",
+"I finished their leader! Somebody slap my back, and mean it.",
+"Their leader's finished, and I've nothing left in me. Bliss!",
+"I'd fight their leader again tomorrow, sore as I am.",
+"I was sure their leader would flatten me. I'd looked forward to it.",
+"Their leader's down, and I can't make a fist any more. Marvellous!",
+"Me, felling their leader? I only went in for the bruises!"
 ],
 "woman": [
 "All that sweat, and their leader's finally down!",
 "Their leader's down! My hands are raw. Look!",
-"Their leader made me work for it. I'm ever so grateful."
+"Their leader made me work for it. I'm ever so grateful.",
+"Their leader glared at me right to the end. What a glare!",
+"I hit their leader with all I had. It hurt me too.",
+"Praise makes me squirm. Yes, I got their leader.",
+"Somebody find fault with how I felled their leader. Quickly.",
+"I finished their leader, and everything hurts. I'm too happy.",
+"At home they scolded me for dawdling. I just felled their leader!",
+"I struck their leader down, and it jarred me to the teeth!"
 ]
 },
 "after/Torv did most of it": {
 "man": [
 "{n}, you took all the heavy part. I'm envious.",
 "I hardly sweated, {n} did it all. Punish me with chores.",
-"Watch how {n} toils. I want to be that tired."
+"Watch how {n} toils. I want to be that tired.",
+"{n} did it all and left me fresh. It's embarrassing.",
+"You can order me about tonight, {n}. You fought most of it.",
+"Go on, {n}, boast about it. Make me squirm.",
+"{n} fought like somebody was yelling at them. Who was it?",
+"I ran to help, {n}, and you'd finished. I could've cried.",
+"What drives you like that, {n}? I need some of it.",
+"{n} did the work of three. Put their pack on me."
 ],
 "woman": [
 "{n} did my share too. I'm ashamed of myself.",
 "Set me {n}'s pace, and shout if I lag.",
-"I thought I was the toiler here, {n}. You beat me."
+"I thought I was the toiler here, {n}. You beat me.",
+"{n}, call me a slacker. You did nearly all of it.",
+"Your arms must be screaming, {n}. Enjoy it for me.",
+"I barely got a knock in, {n}. You had the lot.",
+"Why does {n} get all the nasty ones?",
+"If {n} fights that much, I've no excuse. Push me harder.",
+"You wore them out before my turn, {n}. Save me one.",
+"I'm putting pebbles in my boots, {n}. You did all the work."
 ]
 },
 "after/Torv felled one after another": {
@@ -1693,12 +1861,26 @@
 "man": [
 "My finest blow, and it's not enough. Good, I'll push.",
 "I hit that one perfectly, and they stayed up. I was thrilled.",
-"My teacher never praised a perfect hit. He'd say do it again."
+"My teacher never praised a perfect hit. He'd say do it again.",
+"They took that perfect hit so well. I'm envious.",
+"I had to go on after a perfect hit. What a treat!",
+"Perfect, that hit was. Now mock me, they didn't even fall.",
+"They shrugged off my perfect hit. I could've hugged them.",
+"They swallowed my best hit whole. I could fight them all week.",
+"That perfect hit hurt my hand more than it hurt them.",
+"They made my perfect hit look like a pat. I blushed all over."
 ],
 "woman": [
 "My best hit didn't drop them. Tomorrow I'll practise till dark.",
 "I hit one perfectly, and still had to sweat for it. Lovely.",
-"Such a clean hit, and they stood there! My wrists still ache."
+"Such a clean hit, and they stood there! My wrists still ache.",
+"I hit them just right, and they still fought. Bless them.",
+"A perfect hit, and nothing to show for it. I rather like that.",
+"They didn't fall from my best hit. I got goosebumps.",
+"How much can somebody take? That hit was perfect!",
+"I got smug about that hit. They stayed up. Serves me right.",
+"One perfect hit, and the fight went on. I'd hoped it would.",
+"I'd like to be hit as well as I hit that one."
 ]
 },
 "after/Worn down at last | Poison, fire or bleeding did it": {
@@ -1789,24 +1971,52 @@
 "man": [
 "Run! I'll go at the back, where it's worst.",
 "Faster! My lungs are on fire, keep going!",
-"We're beaten. Shout at me later, just run!"
+"We're beaten. Shout at me later, just run!",
+"Run! I can be ashamed later!",
+"I wanted to stay and be flattened! Fine, run!",
+"Lose your boots if you must! Stones won't kill you! Run!",
+"I can taste blood! We must be running properly!",
+"They've thrashed us! Thoroughly! Run!",
+"We've lost! Grit your teeth and run!",
+"I'm seeing spots! Wonderful! Run!"
 ],
 "woman": [
 "I could've taken more... Fine, I'm running!",
 "Run! Give me your packs, I'll carry the lot!",
-"Take the steep way! They'll tire before I do!"
+"Take the steep way! They'll tire before I do!",
+"Curse me if you like, but run!",
+"No, I'm not enjoying this! Run!",
+"Run till it hurts! Then run some more!",
+"Get in front of me! Let them hit my back!",
+"I hate leaving it half done! I'm coming!",
+"Yell at me! I run faster! Go!",
+"It's no fun if they catch you! Run!"
 ]
 },
 "home/A good quest": {
 "man": [
 "A win already? I was only just sweating.",
 "We won! May I haul the packs in?",
-"My old foreman would've called that win a warm-up."
+"My old foreman would've called that win a warm-up.",
+"Not even a limp among us. Well, next time.",
+"Did we win too easily? Somebody say I was sloppy.",
+"Nobody's badly hurt! I can enjoy my own little aches now.",
+"I'd hoped for worse, but I'm glad you're all whole.",
+"Could we do it all again tonight? I've got strength left.",
+"Winning makes me soft. Somebody give me something heavy.",
+"That went well. I even got winded once!"
 ],
 "woman": [
 "You drove us like mules, and we won. Thank you!",
 "Victory! Pick us a nastier job.",
-"We won! My legs are shaking, and I love it."
+"We won! My legs are shaking, and I love it.",
+"We won, and my feet are ruined. Perfect!",
+"Only scrapes? I'll make the most of mine.",
+"It went well. You can still be cross, if you like.",
+"Don't pat me for winning. Pinch me.",
+"I kept waiting for the terrible part. Then we'd won.",
+"All of us safe. For once, I don't mind missing out.",
+"A win today, and stiff legs tomorrow. Two treats!"
 ]
 },
 "home/We won, but it cost us": {
@@ -1825,12 +2035,26 @@
 "man": [
 "We lost. Be strict with us, I'll listen.",
 "Beaten! Double my drills, would you?",
-"Losing aches in all the wrong places."
+"Losing aches in all the wrong places.",
+"Who's going to shout about this? I'm ready.",
+"We lost, and I've still got strength left. That shames me.",
+"They beat us, and I didn't enjoy it. Not a bit.",
+"Put the blame on me. I carry it well.",
+"I should've hurt more than this. We might have won.",
+"Go on, be angry that we lost. The quiet's worse.",
+"Somebody said never mind about losing. I do mind!"
 ],
 "woman": [
 "All that sweat, and we lost. I feel cheated.",
 "Send us back out! I'm not finished with that job.",
-"We lost. Let me haul water tonight, I can't lie still."
+"We lost. Let me haul water tonight, I can't lie still.",
+"I wanted it hard. I didn't want us to lose.",
+"Where did I go wrong? Don't be nice about it.",
+"Punish me first. Then let me try again.",
+"Even my bruises don't cheer me up. We lost.",
+"I had one more push in me. I'm sure of it.",
+"We failed, and I'll still get fed. It's wrong.",
+"Say it plainly. We weren't good enough."
 ]
 },
 "home/We turned back in time": {
@@ -1909,60 +2133,130 @@
 "man": [
 "You hogged the fighting, {n}! I wanted a bigger share.",
 "{n} fought the most. They can sit, and I'll stand.",
-"Next job, {n}, shout at me. I'll fight more."
+"Next job, {n}, shout at me. I'll fight more.",
+"You must be so sore, {n}. What's it like?",
+"Did I fight too little, {n}? Say it to my face.",
+"{n} got worn out, and I didn't. That isn't fair.",
+"Give me your packs, {n}. You did the fighting.",
+"{n} just kept on fighting. I like somebody who overdoes it.",
+"Does {n} ever stop fighting? I'd love to be trained by them.",
+"Knock me about at practice, {n}. I can't have you outfighting me."
 ],
 "woman": [
 "You fought plenty, {n}. Let me sweat now.",
 "I'm jealous, {n}. You'll ache all over from that fighting.",
-"Show me how you fight so much, {n}. Don't be gentle."
+"Show me how you fight so much, {n}. Don't be gentle.",
+"I'll take your chores, {n}. You've had your fun fighting.",
+"{n} did the most. I feel lazy, and I can't bear it.",
+"Who taught {n} to work that hard? Send me to them.",
+"Don't thank me, {n}. You did the fighting. Glare at me.",
+"I was so busy watching {n} fight, I forgot to get hit.",
+"Too tired to fight, and fighting on anyway. Isn't it bliss, {n}?",
+"{n} fought on when I'd have begged for a breather. Me, begging!"
 ]
 },
 "home/Torv took the blows for us": {
 "man": [
 "{n} took all the blows. I'm a little jealous.",
 "I'm built for being hit, {n}. Let me stand in front.",
-"Show me how you stood so firm, {n}. I'll practise all week."
+"Show me how you stood so firm, {n}. I'll practise all week.",
+"You didn't even enjoy those blows, {n}. What a waste.",
+"{n} took that for me. I feel spoilt, and guilty.",
+"Give me a thump, {n}. Then we're nearly even.",
+"Put something cold on it, {n}. Colder than you'd like.",
+"{n} shielded us all. I kept trying to get round them.",
+"How do you get them all to hit you, {n}?",
+"My brother used to take my blows too, {n}. I sulked for days."
 ],
 "woman": [
 "Which blow was the worst, {n}? Tell me all about it.",
 "I owe you for the blows, {n}. What's your nastiest chore?",
-"People keep stepping in front of me. You too, {n}?"
+"People keep stepping in front of me. You too, {n}?",
+"Poor {n}. Lucky {n}. I can't decide.",
+"Moan to me, {n}. I like hearing about aches.",
+"I'll carry your things, {n}. You carried the beating.",
+"Are you cross we let you take it all, {n}? Say so.",
+"{n} took all that, and I'm fresh as milk. It's shameful.",
+"Don't take my blows, {n}. I like having them.",
+"I saw what {n} took for us. I felt quite faint."
 ]
 },
 "home/What a moment Torv had": {
 "man": [
 "How many years of sweat did that take, {n}?",
 "I'd train till I dropped to do what {n} did.",
-"What {n} did out there! My heart's still thumping."
+"What {n} did out there! My heart's still thumping.",
+"{n}, that was astonishing. I feel so feeble. Thank you!",
+"What {n} did gave me goosebumps. They nearly hurt.",
+"How often did you fail at that first, {n}? Hundreds, I hope.",
+"I forgot I was aching when {n} did that.",
+"Next to {n}, I'm a slouch. It's a marvellous feeling.",
+"You made that look easy, {n}. Say it wasn't.",
+"After what {n} did, nobody should praise me for a month."
 ],
 "woman": [
 "Did that hurt, {n}? It looked like it should hurt.",
 "I thought I pushed myself. Then I saw {n} out there.",
-"Can a body do that, {n}? Mine's going to try!"
+"Can a body do that, {n}? Mine's going to try!",
+"{n}, did somebody bully you into getting that good?",
+"I've never felt so outclassed, {n}. Do it again soon.",
+"Let me try what {n} did. I'm sure to get hurt.",
+"You must be sore after that, {n}. Are you? Very?",
+"Don't be modest, {n}. Rub it in. I can take it.",
+"I'll practise what {n} did until I'm sick.",
+"My back prickled when {n} did that. Like icy water!"
 ]
 },
 "home/I'm hurt": {
 "man": [
 "Use the stuff that stings, healer. I like to feel it.",
 "It throbs with every step. I'm rather proud of it.",
-"I walked all the way on this wound. Did you see?"
+"I walked all the way on this wound. Did you see?",
+"Clean it out properly, healer. Scrub, if you must.",
+"I hate to say it, this one's too much. Healer?",
+"Will it scar? I need the healer to say yes.",
+"Scold me while you bandage it, healer. I was careless.",
+"I hope the healer has cold hands.",
+"Wrap it tight, healer. Tighter than that.",
+"Don't order me to lie in bed, healer. Anything but that."
 ],
 "woman": [
 "I need stitches, I think. May I stay awake for them?",
 "This wound's past enjoying. Get the healer, would you?",
-"People expect me to cry over a wound. I hum."
+"People expect me to cry over a wound. I hum.",
+"Nothing to dull it, healer. I'd miss the best part.",
+"Poke about all you like, healer. I won't wriggle.",
+"Is the healer a rough sort? Do say rough.",
+"It's hot and it's pounding. Even I think that's bad. Healer?",
+"I've got a real wound this time. I'm nearly in tears, happily.",
+"Don't carry me to the healer. I want to limp.",
+"I bled on the floor. Be angry first, then fetch the healer."
 ]
 },
 "home/Torv is hurt": {
 "man": [
 "I'd take that wound off you, {n}. Gladly.",
 "Healer, {n} is hurt! Send me running for anything.",
-"Healer for {n}, quick! I'll stay up all night and help."
+"Healer for {n}, quick! I'll stay up all night and help.",
+"Put {n} in the softest bed. I'd never say that for me.",
+"{n} doesn't even like pain. Why couldn't it come to me?",
+"{n}'s hurt. Shout at me if I'm in the way.",
+"Is that going to sting {n}, healer? Try it on me first.",
+"{n}'s wound has put me right off pain. Where's the healer?",
+"Blame me for that wound, {n}. I ought to have caught it.",
+"I'll do {n}'s work and mine until they've healed."
 ],
 "woman": [
 "Breathe through it, {n}. I know about pain.",
 "Don't be brave like me, {n}. Let the healer fuss.",
-"Where's the healer? {n} has ached enough today."
+"Where's the healer? {n} has ached enough today.",
+"{n} can have my blanket until that heals. I sleep better cold.",
+"I wish for wounds, {n}. I never wished for yours.",
+"Have the softest bandage, {n}. I only like the scratchy ones.",
+"That's a nasty wound, {n}. I used to think nasty was good.",
+"Rest until it heals, {n}. I hate resting, so have mine too.",
+"Swear at the healer, {n}. I'll take the scolding for it.",
+"I'll warm the healer's hands myself. {n} shouldn't get cold ones."
 ]
 },
 "home/I nearly died": {
@@ -1993,12 +2287,26 @@
 "man": [
 "The full pay! Then we must've sweated enough.",
 "All that coin must be heavy. May I lug it in?",
-"You got every coin. Did I do my share?"
+"You got every coin. Did I do my share?",
+"The client was happy with us? How odd that feels.",
+"The whole sum! Buy something heavy. I'll carry it.",
+"You got it all. Now don't go easy on us!",
+"They counted out the lot. I kept waiting to be blamed.",
+"All that coin, and I'd have gone just for the bruises.",
+"Full pay! I'll celebrate with a freezing bath.",
+"All that pay! May I sleep on the coin sacks? They're lumpy."
 ],
 "woman": [
 "All of it, paid! Does that mean a bigger job?",
 "Wake me early tomorrow. Full pay shouldn't make us lazy.",
-"Full pay! Now find us a client who's tougher to please."
+"Full pay! Now find us a client who's tougher to please.",
+"Nothing knocked off for my mistakes? I made several.",
+"All the coin! You won't be cross with me now. Pity.",
+"Don't buy me softer straw with all that pay.",
+"I like a client who snarls. This one just paid up.",
+"You've got the full pay, I've got the blisters. We both win!",
+"The full pay! I pinched myself. Then I pinched myself again.",
+"We got it all, and I'm starving and filthy. I couldn't be happier."
 ]
 },
 "home/Part of the pay": {
@@ -3491,6 +3799,88 @@
 "You put my wounds in the paper? I'm so proud of them.",
 "When it rains, all my old wounds ache. I love rain.",
 "Don't fuss over me. Scold me for not ducking."
+]
+},
+"skill/own-page | On their own page, whatever they are good at": {
+"man": [
+"Who's the harshest one here? I'd like to meet them.",
+"My cell's got a lovely icy draught. Thank you for that.",
+"Say my name the angry way. Go on!",
+"Nobody's growled at me lately. I feel a bit forgotten.",
+"I slept on the bare floor. You should try it!",
+"I let my bread go stale first. It fights back.",
+"Could you lose your temper a little? Just while I'm here."
+],
+"woman": [
+"Am I in trouble? I've been so looking forward to it.",
+"My straw's gone soft. Could I have the prickly sort?",
+"Don't smile. I was hoping for the other face.",
+"Cold water, first thing. I'm still tingling!",
+"Make me stand here a while. I won't even fidget.",
+"You've a wonderful stern voice. Use it more.",
+"I bit my tongue at breakfast. It's still throbbing, lovely thing."
+]
+},
+"skill/put-to-work | The leader gives them a job, whichever it is": {
+"man": [
+"Will it hurt my back? Do say yes.",
+"Let me have the nastiest part of it first.",
+"Oh, I do love being ordered about!",
+"And if I'm slow, no supper for me. Agreed?",
+"I'll skip my rest. I'd only lie there feeling pampered.",
+"Is it horrid? You can be honest, I'm hoping it is.",
+"Point at it and snap your fingers. I like that."
+],
+"woman": [
+"Say it again, but sharper. Then I'll go.",
+"Nobody's to help me. That would spoil it.",
+"Only the one job? Couldn't you think of another?",
+"At home they gave me the easy jobs. I hated it.",
+"If it's too easy, I'll be back to complain.",
+"Set me a finishing time I can't possibly meet.",
+"I hope this makes my neck stiff. Nothing has, lately."
+]
+},
+"skill/sent-on-a-quest | Put in the squad, whatever they are good at": {
+"man": [
+"Will we sleep on stones? I'd love that.",
+"Me? Out there? I could get properly battered!",
+"Half rations will do me on the road. Less, even.",
+"My boots pinch terribly. I'll wear them the whole way.",
+"Load the others' bags on me too. Don't let them argue.",
+"I hope we get lost in something with thorns.",
+"Fine, but who'll shout at me out there?"
+],
+"woman": [
+"Don't wish me an easy journey. Wish me a steep one.",
+"I'll walk at the back, where the mud's all churned up.",
+"Not one scratch last time I travelled. I was so disappointed.",
+"My legs will be screaming by the end. Wonderful!",
+"If somebody tires, they can lean on me. I want the weight.",
+"Wake me first when we camp. Use your boot.",
+"Oh, yes! I was afraid you'd keep me somewhere safe."
+]
+},
+"skill/everyday-remark | Now and then, in the fort": {
+"man": [
+"Somebody patted my shoulder. I'd have preferred a shove.",
+"I stubbed the same toe again. Marvellous!",
+"My cell's got one warm corner. I keep out of it.",
+"I miss our river at home. It was freezing.",
+"Who shouts the loudest here? I'd like to stand nearer.",
+"My old teacher threw chalk at me. Good aim, too.",
+"I've got a splinter. I'm leaving it in till bedtime.",
+"They said sorry for bumping into me. Whatever for? It was lovely."
+],
+"woman": [
+"I wonder if there are nettles near the walls.",
+"I dreamt they gave me a cushion. Horrible!",
+"That knee's gone stiff again. Good old knee.",
+"They forgave me straight away. I felt quite let down.",
+"More pepper next time. My eyes hardly watered.",
+"I'll stand on one leg until it shakes.",
+"Back home, I always climbed the steep side. On my knees, once.",
+"I'm saving the coldest bucket for tonight. Nobody touch it!"
 ]
 }
 },

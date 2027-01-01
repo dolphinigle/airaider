@@ -305,12 +305,26 @@
 "man": [
 "If I go down, somebody shout my name.",
 "Butterflies, anybody? Breathe out slowly. Old stage trick.",
-"Might be a rough crowd. Let me greet them first."
+"Might be a rough crowd. Let me greet them first.",
+"This could be a bruising show. Keep near me!",
+"If it gets ugly, follow my voice!",
+"It may get rough. I've promised myself I won't swoon.",
+"It could get rough. I want the whole cast back!",
+"Somebody may get hurt. I can't make that sound jolly.",
+"No showing off if it gets rough. That includes me.",
+"Could be a nasty one. Who knows a cheerful song?"
 ],
 "woman": [
 "I'm grinning, but my stomach's doing cartwheels.",
 "No heroics without me, do you hear?",
-"It may get rough. I'll sing, so you'll find me."
+"It may get rough. I'll sing, so you'll find me.",
+"It could be rough. Why do I feel so awake?",
+"Mind yourselves out there! I can't sing duets alone.",
+"If I get knocked flat, count to ten. I'll rise!",
+"I don't like this one. Even my humming's gone flat.",
+"It might go badly. Say something nice to each other. Now!",
+"Rough job ahead! Chins up, shoulders back!",
+"We may take a beating. Promise me you'll all dance afterwards!"
 ]
 },
 "out/Somebody will likely get hurt": {
@@ -329,12 +343,26 @@
 "man": [
 "Whoever gets hurt, I'll hold your hand and talk nonsense.",
 "Hurt or not, you're taking the bow with me.",
-"If you're wounded, crawl off. I'll keep their eyes on me!"
+"If you're wounded, crawl off. I'll keep their eyes on me!",
+"Look at us, all pretending! Somebody's going to get hurt.",
+"We'll bring somebody back in bandages. I'll juggle at your bedside.",
+"I've a good scream ready, in case I'm the wounded one.",
+"There'll be wounds today. Shake hands with me, all of you.",
+"If I'm carried home, carry me past the windows.",
+"Someone's coming back on a stretcher. I'd rather be pelted with eggs.",
+"Whoever falls, I'll bring an audience to your sickbed."
 ],
 "woman": [
 "Big embrace, everyone! We all know what's coming.",
 "No heroic death scenes, please! A small wound will do.",
-"Who's getting wounded? I'd cancel this show if I could."
+"Who's getting wounded? I'd cancel this show if I could.",
+"One of us will be hurt. I'll make you laugh through it.",
+"If I'm the one, don't whisper round my bed!",
+"I'd swap all my applause to keep us unhurt.",
+"If I'm the one, send me notes. Flattering ones!",
+"Somebody'll be in bed after this. I'll read to them, with voices.",
+"One of us gets carried home. I'll walk beside you, singing.",
+"If I'm wounded, nobody else sings my solo!"
 ]
 },
 "out/A hard quest | One of the hard ones on the board": {
@@ -365,24 +393,52 @@
 "man": [
 "Would you announce me? This job's right up my street.",
 "I've waited years for a job like this. I could cry.",
-"Finally, the leading part! I know it by heart."
+"Finally, the leading part! I know it by heart.",
+"Save your worries! This job's made for me.",
+"I'm in my element on this one. Stand back and enjoy!",
+"If I'm ever remembered, let it be for this job.",
+"They laughed at my talents at home. This job needs them!",
+"Nobody else could play this one. Nobody!",
+"Put me in the middle! This one's mine.",
+"I wish my old rivals could see me do this job."
 ],
 "woman": [
 "This job was written for me! Let me through!",
 "I held the hoop for years. This job, I jump!",
-"Exactly my sort of job! Should I look modest?"
+"Exactly my sort of job! Should I look modest?",
+"At last, a job that deserves me!",
+"I've never felt so right for a job. I'm tingling!",
+"Walk faster! My best work is waiting!",
+"I'll be bragging about this job when I'm eighty.",
+"Somebody remember it all! I'll be dazzling on this one.",
+"Oh, they'll talk about me after this one!",
+"I could do this job blindfolded. Shall I?"
 ]
 },
 "out/It worries me | They're bad against this": {
 "man": [
 "My whole act falls flat with this lot.",
 "Don't watch me on this one. I'll be awful.",
-"I'll need a new trick by the time we arrive."
+"I'll need a new trick by the time we arrive.",
+"Nothing I do will impress these enemies. Nothing!",
+"I'd be glad of an understudy for this one.",
+"This job's wrong for me. I'll smile, but I know it.",
+"Could you all be brilliant? I can't be, this time.",
+"Wrong job, wrong man! I'm still making an entrance.",
+"If I'm useless out there, don't tease me until tomorrow.",
+"I've gone quiet, I know. This job doesn't suit me."
 ],
 "woman": [
 "I'll be no good against this lot. Say something kind.",
 "Give me a small part this time. I mean it.",
-"Who'll swap with me? This job wants somebody else!"
+"Who'll swap with me? This job wants somebody else!",
+"Don't announce me this time. I'm no use here.",
+"For once, I'd rather stand at the back.",
+"I'll shine on some other job. This one frightens me.",
+"I can usually win anyone over. Not this lot.",
+"Will you still clap if I'm hopeless at this one?",
+"I've asked twice if they really meant me for this job.",
+"I bragged all week, and then I get this job!"
 ]
 },
 "out/The client wants my skill | An odd job, just right for them": {
@@ -437,12 +493,26 @@
 "man": [
 "I've died on stage plenty. I never learned to fight.",
 "I can't fight. Could I bow at them first?",
-"Everybody thinks a big voice can fight. I can't!"
+"Everybody thinks a big voice can fight. I can't!",
+"My fights were always rehearsed. This one isn't, is it?",
+"They'll expect a warrior. I do hope they're not strict.",
+"Where does a man stand if he can't fight?",
+"I can't fight! Who'll whisper me what to do?",
+"I fight like a man swatting bees. Nobody trained me.",
+"Could I be the narrator? I've never fought anybody.",
+"I can't fight. Is it too late to play a tree?"
 ],
 "woman": [
 "I can scream, faint and sing. I can't fight.",
 "I've only swung a painted sword. Is it very different?",
-"I'm hiding behind you. I've never hit a soul!"
+"I'm hiding behind you. I've never hit a soul!",
+"I'm no fighter! Should somebody announce that before we start?",
+"I lost a fight to a curtain once. I'm no warrior.",
+"I can't fight, so I'll cheer until I'm hoarse.",
+"What if I freeze? I never freeze! But I've never fought.",
+"I'd rather face a thousand hecklers. I can't fight!",
+"A real fight, and I haven't had one lesson!",
+"I can't fight. Don't let them laugh at me."
 ]
 },
 "out/A job for my own people": {
@@ -1645,24 +1715,52 @@
 "man": [
 "And bow! All of you, bow with me!",
 "Victory! I do hope somebody was watching.",
-"I'm putting that one in the show."
+"I'm putting that one in the show.",
+"We won! I could do that twice nightly!",
+"Do we take a curtain call, or go straight on?",
+"A win! Quick, everybody strike a pose!",
+"Another triumph! I'm running out of words for them.",
+"I said we'd win! I said it very loudly!",
+"We won! I came in a beat late. Did you notice?",
+"Victory! I want a drummer for these moments."
 ],
 "woman": [
 "Ladies and gentlemen, your winners! That's us!",
 "Too loud, they told me. Well, hear this! We won!",
-"Tonight I'll tell this one with all the voices."
+"Tonight I'll tell this one with all the voices.",
+"We won! Was I fierce? I was trying for fierce.",
+"Victory! I'm fizzing all over!",
+"My war cry cracked in the middle. We won anyway!",
+"We won! I've got a twirl left over!",
+"Well fought, you gorgeous lot!",
+"We won! Will the next ones be a better audience?",
+"Look fierce a bit longer! It suits us, winning."
 ]
 },
 "after/Nobody was hurt": {
 "man": [
 "The whole cast, still on its feet! Magnificent!",
 "Take a bow, you beautiful, unharmed creatures!",
-"I can bow without wincing. What a treat!"
+"I can bow without wincing. What a treat!",
+"Nobody hurt! Did you lot rehearse without me?",
+"Not a scratch! Next time, exactly the same again!",
+"All unhurt! Link arms, everyone, and kick!",
+"No wounds! I can forget my sad speech.",
+"Not a bruise among us! What a graceful company!",
+"Nobody limping, nobody groaning! That's music to me!",
+"I worried for you all. Not a scratch! Silly me."
 ],
 "woman": [
 "Ladies and gentlemen, not a scratch on us!",
 "Turn around, all of you. Slowly. Not a mark! Lovely!",
-"Safer than being sawn in half, and I've done that!"
+"Safer than being sawn in half, and I've done that!",
+"Unscathed! What a lovely word. Unscathed!",
+"Not a scratch on us! Who'll believe it at the inn?",
+"They missed us all! I'd be embarrassed, in their place.",
+"Not one wound! Flawless, my darlings, flawless!",
+"No one's hurt! Let's never change this cast.",
+"Not a drop of blood! My old knife thrower never managed that!",
+"We're all untouched! Quick, somebody paint us just like this!"
 ]
 },
 "after/Over quickly": {
@@ -1693,36 +1791,78 @@
 "man": [
 "No death scenes, {n}! I forbid it!",
 "Eyes on me, {n}. This show's just for you.",
-"I'm not acting now, {n}. I need you to stay."
+"I'm not acting now, {n}. I need you to stay.",
+"I'll be quiet for once, {n}. You just breathe.",
+"I know a hundred stories, {n}. Stay for all of them.",
+"You're not leaving before the end, {n}. Do you understand?",
+"Ignore my voice shaking, {n}. You'll be all right.",
+"You frightened me, {n}. I forgot all my words.",
+"Hold on, {n}. I'll sing if it helps. Softly.",
+"I can't do our double act alone, {n}. Stay."
 ],
 "woman": [
 "Boo me, {n}. Heckle me. Just keep talking.",
 "I need you in my front row, {n}. Stay with me.",
-"Forget the crowd, {n}. I'm staying right here."
+"Forget the crowd, {n}. I'm staying right here.",
+"What's your favourite song, {n}? Don't you drift off!",
+"I'd trade my voice for you, {n}. Hold on.",
+"Who'll laugh at my stories, {n}? Don't you dare go!",
+"That was a terrible fall, {n}. Lie still, darling.",
+"I've got your hand, {n}, and nowhere else to be.",
+"Blink at me, {n}! Wink, if you can manage it!",
+"We've a duet to learn, {n}. You can't leave me now."
 ]
 },
 "after/I got hurt": {
 "man": [
 "That fall was not rehearsed. Ow.",
 "Give me your arm. I want to finish with a bow.",
-"It really hurts. I'm not putting it on."
+"It really hurts. I'm not putting it on.",
+"I went down in front of everybody. I could weep.",
+"I've played dying men. I got it all wrong.",
+"They flattened me! Right in my big scene!",
+"I thought nobody would come. Don't laugh. It hurt.",
+"I'm wounded, I'm wobbling, and I'm back!",
+"You all fought on without me. Lying there was torture.",
+"Clap gently. I'm sore all over."
 ],
 "woman": [
 "It was so quiet down there. I hated it.",
 "I'm hurt. I want a great big fuss made tonight.",
-"Down I went. Now watch me walk, ladies and gentlemen!"
+"Down I went. Now watch me walk, ladies and gentlemen!",
+"That blow knocked the song right out of me.",
+"I got up because I hate being looked down at.",
+"I've taken tumbles all my life. That one was different.",
+"Somebody walk beside me. I may need to lean, elegantly.",
+"Blood! And it's mine! I'd like to sit down.",
+"Ouch! I've never had such a bad landing!",
+"I fell flat, without even a drum roll. It hurts!"
 ]
 },
 "after/It was very close | Nearly fell": {
 "man": [
 "I nearly made my last exit there.",
 "Somebody talk to me. Say anything. Say my name.",
-"My heart's drumming. Can you hear it from there?"
+"My heart's drumming. Can you hear it from there?",
+"One more blow and you'd have needed a new leading man!",
+"I saw the ground coming up. I refused it!",
+"I had my last words ready. They were rather good.",
+"Don't ask me for a song yet. I nearly fell.",
+"Still up! Only just! Only just!",
+"Another inch, and you'd be passing the hat for my funeral.",
+"Prop me up a moment. I almost took my last tumble."
 ],
 "woman": [
 "Too close! Somebody clap, so I know I'm here.",
 "For a moment I couldn't hear any of you. Horrible.",
-"That nearly had me. Look, even my bow's shaking."
+"That nearly had me. Look, even my bow's shaking.",
+"I wobbled! You all saw me wobble!",
+"I was this close to falling. I'd like an embrace.",
+"I've walked a high rope. This was closer.",
+"I'm laughing because I'm terrified. I nearly went down!",
+"I almost went down! I'm staying near you lot now.",
+"I stayed up out of pure vanity. It was that close!",
+"I was swaying like a drunk on stilts. Very nearly over!"
 ]
 },
 "after/Barely standing | On their last strength": {
@@ -1741,24 +1881,52 @@
 "man": [
 "Behold, the villain falls! And by my hand!",
 "They always cast me as the fool. Not today!",
-"Was I good? That was their leader. Was I good?"
+"Was I good? That was their leader. Was I good?",
+"Their leader's down! Somebody write a play about it!",
+"I finished their leader! I must sit down. No, dance!",
+"Their leader fell to me! Will I get a statue?",
+"I had the last word with their leader. I always do!",
+"I got their leader! Why am I shaking?",
+"What a grand finale! I beat their leader!",
+"The big villain's beaten, and I did it! I'm giddy!"
 ],
 "woman": [
 "Ladies and gentlemen, their leader! Beaten by me!",
 "For years I held the hoops. Today I felled their leader!",
-"Their leader's down! Say my name, and say it loudly!"
+"Their leader's down! Say my name, and say it loudly!",
+"I brought their leader down! I want it in a song!",
+"Their leader's down! Job done! Release the doves!",
+"I've rehearsed that blow all my life! Their leader's down!",
+"Out goes their leader! I do love a big ending!",
+"Carry me home on your shoulders! I felled their leader!",
+"I've toppled their leader! Where do I collect my bouquet?",
+"Their leader met me, poor soul! It's all over!"
 ]
 },
 "after/Torv did most of it": {
 "man": [
 "The star of the show, my friends: {n}!",
 "Step forward, {n}. This bow is yours alone.",
-"I was your supporting act today, {n}. I enjoyed it."
+"I was your supporting act today, {n}. I enjoyed it.",
+"Did you see {n} fight? I kept forgetting my own part!",
+"You upstaged me in that fight, {n}. Well done!",
+"{n} won that for us! Stamp your feet, everybody!",
+"I thought I fought well. Then I looked at {n}!",
+"I'd put your name above mine for that fight, {n}.",
+"{n} danced rings round them! I nearly sat down to watch.",
+"What's your secret, {n}? You beat them almost single-handed!"
 ],
 "woman": [
 "Louder, all of you! That was {n}'s win!",
 "I was watching you, {n}. I forgot to be jealous.",
-"Ladies and gentlemen, {n}! I hardly did a thing!"
+"Ladies and gentlemen, {n}! I hardly did a thing!",
+"That was {n}'s fight. I held the scenery up.",
+"You carried that fight, {n}! I was practically your chorus!",
+"Most of that was you, {n}. Soak it up!",
+"I'd throw roses at {n} for that, if I had any!",
+"{n} fought, and I ran about looking busy.",
+"Hoist {n} up! Most of that win is theirs!",
+"You were everywhere in that fight, {n}! I got dizzy!"
 ]
 },
 "after/Torv felled one after another": {
@@ -1813,12 +1981,26 @@
 "man": [
 "My finest hit, and they missed their cue to fall!",
 "You were supposed to drop there! It was perfect!",
-"A perfect hit, and they carried on. I'm rather wounded."
+"A perfect hit, and they carried on. I'm rather wounded.",
+"That hit was perfect! And not so much as a gasp!",
+"What must a man do? That hit was perfect!",
+"I'd started my victory speech! They were still standing!",
+"Perfect hit! Did anybody see it? They didn't seem to.",
+"They took my perfect hit standing. What a professional!",
+"I aimed, I struck, I sparkled! They just blinked.",
+"My perfect hit, and they wouldn't fall. I'm sulking."
 ],
 "woman": [
 "Not even a wobble? I gave you my whole heart!",
 "Perfect hit! I curtseyed, and they were still up.",
-"I'm always told I'm too much. That one stayed standing!"
+"I'm always told I'm too much. That one stayed standing!",
+"Such a perfect hit! They could've staggered, at least!",
+"I hit them perfectly! Has anyone told them?",
+"Right on the mark! And still they stood!",
+"I want that hit remembered, even if they didn't drop.",
+"I've had hecklers like that. Perfect hit, and they stayed!",
+"That hit was a masterpiece! They had no taste at all!",
+"I waited for the thud. After a hit like that!"
 ]
 },
 "after/Worn down at last | Poison, fire or bleeding did it": {
@@ -1909,24 +2091,52 @@
 "man": [
 "Exit! Exit! Any side will do!",
 "No bows! Run! Run!",
-"I've been chased off before! Follow me!"
+"I've been chased off before! Follow me!",
+"Faster! This is no time for a slow exit!",
+"Run! I won't die in front of this lot!",
+"We're beaten! Scatter! No, together! Run!",
+"Don't look back! They don't want an encore!",
+"Run! I'll be ashamed later, at length!",
+"Run like the rent's due!",
+"Off! Off! Everybody off!"
 ],
 "woman": [
 "Keep to my voice! I'll shout the whole way! Run!",
 "Never mind your dignity! I've dropped mine! Run!",
-"Pick up your feet, darlings! We've lost this crowd!"
+"Pick up your feet, darlings! We've lost this crowd!",
+"Run now, faint later!",
+"Curtain down! Run!",
+"They've won! I hate it! Run!",
+"Run! We'll make a better entrance another day!",
+"I refuse to end here! Run!",
+"Nobody stop for a last word! Run!",
+"Lift your knees! Run like dancers!"
 ]
 },
 "home/A good quest": {
 "man": [
 "Victory, and the whole cast still walking! Bow with me!",
 "Open the gates! Your winners are home!",
-"A win like that, and nobody was watching!"
+"A win like that, and nobody was watching!",
+"All of us home, and hardly a scratch! Encore!",
+"We won! Somebody ring something!",
+"I've never had such a good ending. Everyone's all right!",
+"We won! I'd go on tour with you lot anywhere.",
+"Won, and nobody badly hurt! My heart's still drumming.",
+"What a triumph! I'm hoarse from singing us home!",
+"We won, and everybody shone! I'm proud to share a bill."
 ],
 "woman": [
 "I want to sing our victory from the roof tonight.",
 "Safe and victorious! Quick, somebody throw me a flower!",
-"We won, friends! I'll act out every blow at supper!"
+"We won, friends! I'll act out every blow at supper!",
+"We won! Did anyone notice my finish?",
+"We won! Now that's how you end a show!",
+"A win and no tears! I'll sleep like a queen.",
+"Who's making the victory speech? I've got one ready!",
+"We won! We were marvellous! Say it with me!",
+"I used to dream of coming home like this. Winning!",
+"Winners! I want that painted over the gate!"
 ]
 },
 "home/We won, but it cost us": {
@@ -1945,12 +2155,26 @@
 "man": [
 "No bows today. We lost.",
 "I've been booed before. Losing still stings.",
-"We lost. Give me a moment to find my smile."
+"We lost. Give me a moment to find my smile.",
+"Let's go in by the back. We lost.",
+"We lost. I'd forgotten how quiet that is.",
+"I keep playing it over. Where did we lose it?",
+"It was a disaster, and I was in it.",
+"Let me try that job again! I can do better!",
+"I'd practised my winner's wave all the way there. Wasted.",
+"Beaten! I'd rather have been pelted with cabbages."
 ],
 "woman": [
 "We lost. I'd like the curtain down now.",
 "I'd practised a victory song. I can't sing it now.",
-"We flopped! Horribly! I could scream!"
+"We flopped! Horribly! I could scream!",
+"We lost. I can't even make it a good story.",
+"I sparkled, I sweated, and we still lost!",
+"They'll be talking about us for the wrong reasons now.",
+"Nobody announce us. We lost.",
+"I was so sure of the ending! How did we lose?",
+"We lost! I'm going to sulk, and loudly.",
+"One bad show doesn't finish us! Does it?"
 ]
 },
 "home/We turned back in time": {
@@ -2029,60 +2253,130 @@
 "man": [
 "You had the lead today, {n}. I was the crowd.",
 "Ladies and gentlemen, {n}, who did nearly all the fighting!",
-"Rest your arms, {n}. I'll wave to everybody for you."
+"Rest your arms, {n}. I'll wave to everybody for you.",
+"I had one good moment. {n} had the rest of the fight.",
+"{n}, you outfought me. I'll be brooding until bedtime.",
+"I was going to boast today. Then {n} did the fighting.",
+"{n} fought like a headliner. I was the warm-up.",
+"I kept making entrances, {n}, and you'd already beaten them!",
+"Who needs a squad? {n} could sell out a battle alone!",
+"You did the hard fighting, {n}. I've breath left to sing!"
 ],
 "woman": [
 "{n} fought, I mostly cheered. I'm not proud of it.",
 "Bow, {n}. Lower! You did most of that fighting.",
-"Save me a bigger part, {n}! I came to fight!"
+"Save me a bigger part, {n}! I came to fight!",
+"{n} deserves the loudest cheer. They did the fighting!",
+"Are you always like that in a fight, {n}? I'm jealous.",
+"Was I even needed, {n}? You beat practically all of them!",
+"{n} hogged the enemy! I had a lovely move prepared!",
+"I twirled, {n} fought. We make quite a pair!",
+"Put {n} on the posters! They beat almost everyone!",
+"Sit by me tonight, {n}. I want your battle secrets."
 ]
 },
 "home/Torv took the blows for us": {
 "man": [
 "Here's {n}, who took our blows! Cheer until it hurts!",
 "I hid behind {n}. Me! I've never hidden from anyone!",
-"My turn in front next, {n}. I'm hard to miss!"
+"My turn in front next, {n}. I'm hard to miss!",
+"{n} took our blows, and nobody's thrown them a single flower!",
+"I love being in front, {n}. You're braver at it.",
+"{n} gets the best chair tonight! They took our blows.",
+"They never got near me, {n}, and that's your doing.",
+"{n} stood between us and the worst of it. I'm speechless!",
+"I'll do your bowing for you until those bruises fade, {n}.",
+"They all went for {n}. I'm usually the one they notice!"
 ],
 "woman": [
 "Front and centre, {n}, taking all our blows! Are you sore?",
 "Every blow meant for us, {n}! I'm writing you a ballad!",
-"Blow after blow for us, {n}! I even forgot to bow!"
+"Blow after blow for us, {n}! I even forgot to bow!",
+"You were a castle wall, {n}! Our very own!",
+"Don't you dare shield us like that again, {n}! My nerves!",
+"Three cheers for {n}, who got hit instead of us!",
+"Songs, cushions, anything you want, {n}! You took our blows!",
+"They aimed at us and got {n}. I felt sick watching.",
+"My pretty speeches wouldn't have stopped those blows, {n}. You did.",
+"You were hit so I could keep dancing, {n}. Bless you!"
 ]
 },
 "home/What a moment Torv had": {
 "man": [
 "{n}, I'd have paid to see that!",
 "How did {n} do that? I know all the tricks!",
-"Remember that move, {n}! We're putting it in my act!"
+"Remember that move, {n}! We're putting it in my act!",
+"I've worked with acrobats, {n}. None of them could do that!",
+"Who taught you that, {n}? Will they teach me?",
+"{n} did that without even a drum roll!",
+"I'm jealous, {n}. That should have been my moment!",
+"Nobody will believe what {n} did. I'll swear to it!",
+"{n}, that deserved a full house!",
+"What {n} did needs a name. The Thunderbolt?"
 ],
 "woman": [
 "{n}, I gasped! I never gasp!",
 "Tell me you planned that, {n}. It was magnificent!",
-"I've got goosebumps, {n}. How did you dare?"
+"I've got goosebumps, {n}. How did you dare?",
+"{n}, you stole the whole show! I forgive you.",
+"I forgot I was fighting, {n}! I just stared!",
+"I'd swap years of applause for that moment of yours, {n}.",
+"That was pure theatre, {n}! Take a bow!",
+"I'm going to dream about what {n} did.",
+"They'll sing about that, {n}. I'll start them off.",
+"I've been outshone! By {n}! And I loved it!"
 ]
 },
 "home/I'm hurt": {
 "man": [
 "Is there a healer in the house?",
 "Make way! Wounded performer coming through!",
-"I can't even bow. It hurts. Fetch the healer."
+"I can't even bow. It hurts. Fetch the healer.",
+"Healer! I'm fading, and I do mean it this time!",
+"Will it scar nicely? Where's the healer?",
+"I smiled all the way to the gate. Now, the healer.",
+"Bandage me, healer, and don't spare the bandages!",
+"Don't look at me like that. Just find the healer.",
+"I walked in by myself, healer. I can't walk much further.",
+"The pain's real, I'm afraid. Who's healing today?"
 ],
 "woman": [
 "Will I be up and dancing soon? Ask the healer.",
 "Healer! Your loudest patient has arrived!",
-"Patch me up somewhere noisy, healer. I hate a quiet sickroom."
+"Patch me up somewhere noisy, healer. I hate a quiet sickroom.",
+"Healer! I'm bleeding, and it isn't paint!",
+"I wanted to come home waving. I need the healer instead.",
+"Will I still be able to sing, healer? Be honest.",
+"Who'll keep me company while I mend? I can't lie alone.",
+"Healer, talk to me while you work. Silence scares me.",
+"Ow! Ow! Healer! Ow!",
+"Healer, put a curtain round me. I'll come out mended!"
 ]
 },
 "home/Torv is hurt": {
 "man": [
 "No brave faces, {n}. You don't have to perform for me.",
 "I'll talk nonsense until the healer's done, {n}. Just listen.",
-"Where's the healer? {n} is hurt, and this isn't an act!"
+"Where's the healer? {n} is hurt, and this isn't an act!",
+"Clear the way for {n}! They're hurt! Clear the way!",
+"{n}'s wounded. Healer, I've never begged for an entrance before!",
+"I'll come and do all my voices for you, {n}. Heal up.",
+"Don't crowd {n}! They need a healer, not an audience!",
+"You made it home, {n}. Bravo. Now, the healer.",
+"I'll bring you opening night flowers, {n}. Just get mended.",
+"Don't try to wave, {n}. Let the healer have you."
 ],
 "woman": [
 "Groan as loud as you like, {n}. The healer's coming.",
 "Healer! Healer! I can shout louder! {n} needs you!",
-"Get mended, {n}. I'll save you a seat up front."
+"Get mended, {n}. I'll save you a seat up front.",
+"Hold on to me, {n}. I'll bellow for the healer.",
+"I'm staying while they patch you up, {n}. Don't argue.",
+"You'll be back beside me soon, {n}. The healer's marvellous.",
+"I don't like {n} this quiet. Get the healer.",
+"I'd give up singing for a week to see {n} well.",
+"I know a lullaby for sore people, {n}. After the healer.",
+"Put {n} on my velvet cushion until the healer comes!"
 ]
 },
 "home/I nearly died": {
@@ -2113,12 +2407,26 @@
 "man": [
 "They paid all of it? Then they liked me!",
 "The whole fee! I've worked for turnips before now.",
-"All of it! Pour it out, let me hear it ring!"
+"All of it! Pour it out, let me hear it ring!",
+"Full pay! I'm buying fireworks!",
+"The whole sum! I'll bow to that client myself.",
+"I passed a hat round for years. Never saw full pay!",
+"Paid in full! Supper should have music!",
+"Not a coin short! What a wonderful client!",
+"Full pay! And they said showmen never earn a thing!",
+"The full pay! Can I be the one to carry it in?"
 ],
 "woman": [
 "Full pay! I'll sing that client's praises in the market!",
 "All that pay! Can we afford a little stage now?",
-"Full pay! And I had my angry speech all ready."
+"Full pay! And I had my angry speech all ready.",
+"All the pay! I knew we were worth it!",
+"Full pay! Let's hire a fiddler for the night!",
+"Invite that client again! They pay beautifully!",
+"All of it? Pinch me! Gently!",
+"My old manager always kept half. We got it all!",
+"The full fee! I nearly curtsied to the purse.",
+"Full pay! We should raise our prices. I'm serious."
 ]
 },
 "home/Part of the pay": {
@@ -3827,6 +4135,88 @@
 "Every time I come home, I want a fanfare.",
 "Nobody claps like you lot. I missed that.",
 "Ask for more gold next time. I'm worth it!"
+]
+},
+"skill/own-page | On their own page, whatever they are good at": {
+"man": [
+"Leader! Shall I announce you, or would you rather sneak?",
+"Am I too loud? Somebody said so. Very quietly.",
+"You've a wonderful face for the front row.",
+"Stay a while. I go flat without company.",
+"Yesterday, was that a laugh or a cough?",
+"I've decided you're my favourite. Act surprised.",
+"Could I have a fanfare at breakfast? A small one?"
+],
+"woman": [
+"There you are! My favourite audience!",
+"I can faint beautifully. Would you like to catch me?",
+"Do people talk about me? They do, don't they?",
+"Boo me if you must, but don't just nod.",
+"How was I yesterday? Be generous.",
+"I've been quiet for an hour. I deserve a medal!",
+"I'd like my portrait in the hall. Too soon?"
+]
+},
+"skill/put-to-work | The leader gives them a job, whichever it is": {
+"man": [
+"A new part for me! I accept!",
+"Will there be people about? I work better watched.",
+"Announce me when I walk in, would you?",
+"I'll do it with a flourish. Two, if there's time.",
+"Good choice! The crowd would've picked me too.",
+"Nobody's to leave before I've finished!",
+"Thank you, thank you! I'll begin with a bow."
+],
+"woman": [
+"Make way! The star's coming through!",
+"For me? Oh, you shouldn't have! Yes, you should.",
+"I'll want clapping at the end. Loud clapping.",
+"Has anyone made this job exciting yet? Then I will!",
+"Who had this part before me? Were they any good?",
+"And when it's done, I'll shout ta-da!",
+"If it's dull, I'll do funny voices."
+]
+},
+"skill/sent-on-a-quest | Put in the squad, whatever they are good at": {
+"man": [
+"At last, we're going on tour!",
+"Do they clap where we're going, or do they stamp?",
+"If I come back limping, cheer anyway.",
+"I want a crowd at the gate when we leave!",
+"Thank you, thank you! I won't let the company down!",
+"Which name shall I travel under? I've got four good ones.",
+"An engagement out of town! I'm honoured!"
+],
+"woman": [
+"I'll walk in front. People should see me coming.",
+"Wave something when we go. A tablecloth will do!",
+"May I make a speech before we leave?",
+"Who in the squad remembers things well? I'll need witnesses.",
+"Can the squad gasp? I'll teach them on the way.",
+"Mercenary, hero, legend! Announce me in that order.",
+"Warn the road, I'm coming!"
+]
+},
+"skill/everyday-remark | Now and then, in the fort": {
+"man": [
+"I sneezed today and someone clapped. What a kind person.",
+"I'm doing the dragon story tonight. With both voices!",
+"Who's been doing impressions of me? They're rather good!",
+"The other fellows always played the hero. I played the tree.",
+"Somebody yawned while I was talking. I can't forget it.",
+"Thank you, thank you! Just practising.",
+"I tripped on a step and turned it into a dance.",
+"I still owe an innkeeper two songs and a chair."
+],
+"woman": [
+"Ladies and gentlemen, I have stubbed my toe!",
+"They always made me the princess. I wanted the villain!",
+"Does anyone here play the fiddle? Even badly?",
+"I can cry from just one eye. It took years.",
+"I waited ages to make an entrance. Nobody came.",
+"We should put on a play. I'll be the king!",
+"Is anybody bored? I can fix that!",
+"I hate the end of a party. I always leave last."
 ]
 }
 },

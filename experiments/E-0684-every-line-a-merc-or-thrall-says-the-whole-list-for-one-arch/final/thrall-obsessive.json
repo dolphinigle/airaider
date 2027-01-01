@@ -293,12 +293,26 @@
 "man": [
 "Were you worried, sending me into this? A little?",
 "Guard up, all of you. We mustn't be late back.",
-"This may get rough. I still want my visit tomorrow."
+"This may get rough. I still want my visit tomorrow.",
+"Nobody gets hurt. I don't want to share you with a sickbed.",
+"Is it very dangerous? You went quiet when you sent us.",
+"I'm frightened. I'd only ever admit that to you.",
+"Stay near me. I have somebody to get back to.",
+"If I fall, don't let them put anyone new in my cell.",
+"It could get ugly. I'm keeping your face in my head.",
+"Careful, now. I've got too much to lose at home."
 ],
 "woman": [
 "I won't be brave. I'll be careful, for you.",
 "Watch me in there. I'll feel it.",
-"It could go badly. I've planned what I'd say to you."
+"It could go badly. I've planned what I'd say to you.",
+"You'd mind if I got hurt. You would. I'm sure.",
+"It might get rough. I should have held on to you longer.",
+"Are you sitting at home worrying? Is it about me?",
+"Keep your heads down. I'm not staying out here with you.",
+"I've got a bad feeling, and you're too far away.",
+"Someone could get hurt. Would you come running?",
+"I want to go home. I want to hear your steps."
 ]
 },
 "out/Somebody will likely get hurt": {
@@ -317,12 +331,26 @@
 "man": [
 "Not my legs. I have to walk back to you.",
 "Whoever's hurt gets your whole evening. I know it.",
-"Let it be me. Then you'd come."
+"Let it be me. Then you'd come.",
+"If I can't speak after, ask me things. I'll squeeze your hand.",
+"You knew one of us would be hurt. You still sent me.",
+"If it's me, don't send the healer. Come yourself.",
+"Who would you cry over? Don't spare me.",
+"I've left my blanket folded for you, in case I'm the one.",
+"Somebody will be carried home today. I'm jealous already. Isn't that awful?",
+"There'll be blood today. If it's mine, don't let strangers wash it off."
 ],
 "woman": [
 "Which of us did you picture bleeding? Me?",
 "If I'm cut, I'll keep the scar. It's from your job.",
-"Blood for certain. I still go where you send me."
+"Blood for certain. I still go where you send me.",
+"If it's me, carry me to you. Not to my bed.",
+"I'm scared it's me. I'm scared you won't mind.",
+"Somebody will be hurt. Don't let it be your favourite. Who is it?",
+"If I'm badly hurt, lie to me. Say you're staying.",
+"We all know someone will bleed. Nobody's looking at me.",
+"When it happens, I want your name in my mouth.",
+"You stopped smiling when you sent us. So it's certain, then. Somebody bleeds."
 ]
 },
 "out/A hard quest | One of the hard ones on the board": {
@@ -353,24 +381,52 @@
 "man": [
 "Others used to praise me for this. I want yours.",
 "You need me for this one. Me, not them.",
-"I'll do this well. Will you ask me how it went?"
+"I'll do this well. Will you ask me how it went?",
+"You knew this would suit me. You do think about me.",
+"This one's made for me. Did you choose it specially?",
+"I want them all to see why you keep me.",
+"Finally, something I can do better than your favourites.",
+"This job suits me. Don't let anybody share the credit.",
+"After this, you won't look past me again.",
+"I told you once I could do this. You kept that."
 ],
 "woman": [
 "I practised this for years. It was for you, I think.",
 "This one suits me. Now you'll have to look.",
-"I know this work as well as I know you."
+"I know this work as well as I know you.",
+"You noticed what I'm good at. You noticed!",
+"This job fits me. It's as if you'd measured.",
+"They'll need me today. I only care that you do.",
+"I'm not even nervous. I know this, and I know you.",
+"Nobody takes this one from me. I mean it.",
+"I'd be good at this in my sleep. I'd dream of you.",
+"I'm just right for this. I've wanted to hear that from you."
 ]
 },
 "out/It worries me | They're bad against this": {
 "man": [
 "Did I displease you? This job doesn't suit me at all.",
 "I'll do badly today. You'll still come by, won't you?",
-"I can't hurt these ones. I'll hang on until we're back."
+"I can't hurt these ones. I'll hang on until we're back.",
+"Who told you I could do this? Do they want me gone?",
+"You must have had a reason for sending me. What was it?",
+"Is somebody better at this? Do you like them?",
+"I'd rather fail at this than hear you chose another.",
+"I lay awake wondering why you'd pick me for this one.",
+"I didn't dare say this job's wrong for me. You looked so hopeful.",
+"They'll shrug me off, won't they? I can't bear being shrugged off."
 ],
 "woman": [
 "I've been dreading this since you said it.",
 "I'm little use here. Find me something else to do?",
-"This job's bad for me. Talk to me till we're there."
+"This job's bad for me. Talk to me till we're there.",
+"Don't let them say I was useless today. Please.",
+"What I do won't hurt them. What should I do instead?",
+"I'll be bad at this. Look at me kindly after.",
+"I keep hoping you'll call us back.",
+"I'm not made for this one. I'm made for waiting.",
+"Don't write me off after today. This was never my sort of job.",
+"I'm no good against these. I keep hearing you sigh."
 ]
 },
 "out/The client wants my skill | An odd job, just right for them": {
@@ -425,12 +481,26 @@
 "man": [
 "I've never fought. You asked, so I'll try.",
 "If I freeze in the fight, hear it from me.",
-"They laughed at home because I couldn't fight. You didn't laugh."
+"They laughed at home because I couldn't fight. You didn't laugh.",
+"I can't fight. Did you forget, or is this a test?",
+"I've never hit anybody. Would you like me better if I had?",
+"Stay close, all of you. I don't know how to fight.",
+"Is it wrong to shut your eyes in a fight?",
+"My hands won't stop shaking. I wish you'd hold them.",
+"Somebody show me how to duck. I have to get home.",
+"Did the others say I can't fight? What did you answer?"
 ],
 "woman": [
 "Fighting scares me. Being left behind scares me more.",
 "How do you stand in a fight? I'll copy you.",
-"I practised in my cell. I still can't fight."
+"I practised in my cell. I still can't fight.",
+"Nobody taught me to fight. Will you? Just the two of us?",
+"I'll say your name under my breath and swing.",
+"Does it show that I've never fought?",
+"You like fighters better, don't you? I've seen you with them.",
+"A trade is all I have. Was that not enough for you?",
+"I don't know where to look in a fight.",
+"If I run, I'll run to you. Nowhere further."
 ]
 },
 "out/A job for my own people": {
@@ -1525,24 +1595,52 @@
 "man": [
 "Are you pleased? You haven't said.",
 "You breathed out just now. I was listening for it.",
-"That's one fight less before you visit me."
+"That's one fight less before you visit me.",
+"Good. They won't be looking at you any more.",
+"Is that all of them? Then let's turn towards home.",
+"I won that with somebody's name between my teeth.",
+"We won. My heart's still racing. Feel it.",
+"I want to be the one who brings this news back.",
+"Who did you look for first when it ended?",
+"We won. I'm picking out the bits they'll like at home."
 ],
 "woman": [
 "We won. I kept you in sight all through it.",
 "Are there more? Good. More of today with you.",
-"That's won. Now look over here."
+"That's won. Now look over here.",
+"It's finished. Why is nobody saying my name?",
+"We won. Did you like having me beside you?",
+"I hated them. They stood between me and my way back.",
+"Say we did well. Say it to me first.",
+"Wait. Don't all walk off. We've only just won.",
+"I was thinking of somebody the whole fight. We still won.",
+"We won. Why are you standing so far off from me?"
 ]
 },
 "after/Nobody was hurt": {
 "man": [
 "Nobody's hurt. So you can look at me, then.",
 "I checked you for wounds before I checked myself.",
-"No wounds. Will you still come and see me after?"
+"No wounds. Will you still come and see me after?",
+"All of you, whole. I can't stop looking you over.",
+"Nobody's bleeding. I can go home just as I left.",
+"Not one wound. They'll be so pleased with me at home.",
+"We're all unhurt. Was it because I stayed so close?",
+"No one's hurt. I kept my promise, then.",
+"You're all right. You're really all right. Don't move yet.",
+"Nobody touched us. Nobody's allowed to touch us."
 ],
 "woman": [
 "Not a mark on you. I'd know a new one.",
 "I worried about you for nothing. I'd do it again.",
-"Keep it like this. I need you unhurt."
+"Keep it like this. I need you unhurt.",
+"Show me your hands. Both. Oh, good, not a cut.",
+"We're all fine. I'd have hated sharing the healer.",
+"Are you sure you're not hurt? Are you quite sure?",
+"You're all unhurt. I'd got so used to being afraid for you.",
+"Not a bruise on you? Let me look again. Slowly.",
+"No blood on anyone. I can stop biting my lip now.",
+"You came through without a cut. Did you feel me watching over you?"
 ]
 },
 "after/Over quickly": {
@@ -1573,36 +1671,78 @@
 "man": [
 "You breathed, {n}. Now do it again.",
 "I'm not leaving you, {n}. Not even if you ask.",
-"Who'll sit with you, {n}? I will. I'm good at it."
+"Who'll sit with you, {n}? I will. I'm good at it.",
+"Squeeze my fingers, {n}. Harder. I want to feel you there.",
+"I was jealous of you, {n}. I'm sorry. Please stay.",
+"Your heart's going, {n}. I've got my ear to it.",
+"{n}, people wait for you at home. I know about waiting.",
+"Everybody step back. {n} needs air. I'm staying.",
+"You're cold, {n}. Lean on me. I'm warm enough for two.",
+"{n}, can you hear me? Blink. I'm watching for it."
 ],
 "woman": [
 "Talk to me, {n}. I'll remember every word.",
 "Say good morning to me tomorrow, {n}. Promise me.",
-"My hand's on the wound, {n}. It won't move."
+"My hand's on the wound, {n}. It won't move.",
+"Keep your eyes on mine, {n}. Don't look anywhere nicer.",
+"{n}! You're alive. I felt you move. I felt it.",
+"You can hate me tomorrow, {n}. Tonight I'm holding on.",
+"Who hurt you, {n}? I'll never forgive them.",
+"What's your favourite song, {n}? I'll sing it till you're up.",
+"Don't drift off, {n}. I get frightened when I'm left.",
+"I've got you, {n}. I'm very hard to shake off."
 ]
 },
 "after/I got hurt": {
 "man": [
 "Did you call for me? I thought you did.",
 "It hurts. Will you come and check it later?",
-"What did I miss down there? Did you speak?"
+"What did I miss down there? Did you speak?",
+"I'm up. Did anybody step over me? Who?",
+"I lay there and nobody came. It felt like years.",
+"I got up by myself. I kept thinking of my door.",
+"Don't tell them at home I fell. No. Do tell them.",
+"Put your arm round me. It hurts less that way.",
+"I was down, and all I wanted was one voice.",
+"Did you think I was dead? What did you feel?"
 ],
 "woman": [
 "How soon did you notice I was down?",
 "Who was looking out for you while I lay there?",
-"It'll scar. Then you'll have to remember today."
+"It'll scar. Then you'll have to remember today.",
+"I went down calling for somebody. Did you hear who?",
+"Look how I'm shaking. Hold me still.",
+"You kept fighting while I was down. Didn't you see me?",
+"I thought I'd die without saying goodbye. I hated that.",
+"Will they still want me at home with a wound?",
+"Don't fuss. No, come back. Fuss.",
+"I lay so still. I was waiting to be found."
 ]
 },
 "after/It was very close | Nearly fell": {
 "man": [
 "I nearly fell. Who would wait for you then?",
 "Stand nearer to me. That almost had me.",
-"I thought of your footsteps, and my legs held."
+"I thought of your footsteps, and my legs held.",
+"My knees are going. Let me hold on to you.",
+"That close. And I never said half of it.",
+"I'm not dying out here. Nobody'd know where to find me.",
+"They almost finished me. Who'd have had my cell?",
+"I can hardly stand. I can still walk home to somebody.",
+"I was nearly gone. I saw one face. Only one.",
+"I bit my tongue to stay standing. I'd promised to come back."
 ],
 "woman": [
 "Would you have cried? Be honest with me.",
 "I nearly lost you. No. You nearly lost me.",
-"I'm still here. Nobody else gets my place."
+"I'm still here. Nobody else gets my place.",
+"Oh, that was close. Count my fingers for me.",
+"Who would have told them at home? You? Gently?",
+"Let me stand in your shadow. They nearly got me.",
+"My head's swimming. Say something. I'll follow your voice.",
+"I felt myself going. I grabbed at a name, and it held.",
+"Is this my blood? I nearly went. Don't let go of me.",
+"I almost died just now, and nobody's even holding my hand."
 ]
 },
 "after/Barely standing | On their last strength": {
@@ -1621,24 +1761,52 @@
 "man": [
 "Their leader wanted to hurt you. Not any more.",
 "I finished their leader. Just say well done. Only you.",
-"Tell me you saw that last blow. Tell me twice."
+"Tell me you saw that last blow. Tell me twice.",
+"I did it. Their leader's down. Now I'll be asked for.",
+"That was for my leader. Yours could never compare.",
+"Their leader fell. I thought, now somebody will love me.",
+"Their leader looked only at me, right at the end.",
+"Will I get a whole evening for this? For their leader?",
+"Did their leader have someone waiting? I don't want to know.",
+"With their leader gone, who do the rest of them wait up for?"
 ],
 "woman": [
 "Their leader's down. Now you can't forget me.",
 "If anyone asks who got their leader, say me.",
-"I brought down their leader. Ask me how. Ask me."
+"I brought down their leader. Ask me how. Ask me.",
+"I did that! Their leader! Quick, who saw?",
+"Their leader's beaten. Take me home. I want to be thanked.",
+"Did they all follow that one? I'd never follow anyone but mine.",
+"Let me say it first at the gate. I felled their leader.",
+"I ended their leader. Me, from the cells. Will they believe it?",
+"Their leader said something to me before the end. I wasn't listening.",
+"Their leader's fallen. Now nobody can call me just the one downstairs."
 ]
 },
 "after/Torv did most of it": {
 "man": [
 "Is {n} your favourite now? After all that fighting?",
 "How do you fight so hard, {n}? Teach me.",
-"Stop looking at {n}. I fought a bit too."
+"Stop looking at {n}. I fought a bit too.",
+"I saw every blow, {n}. I couldn't look away.",
+"{n} fought the most. Please don't say so at home.",
+"Walk next to me, {n}. Some of it might rub off.",
+"What were you thinking of, {n}? I think of one person.",
+"{n} will get the first hello tonight. I can feel it.",
+"You left me standing there, {n}. I felt forgotten.",
+"I ought to thank {n}. It sticks in my throat."
 ],
 "woman": [
 "You'll be talking about {n} all week, won't you?",
 "I wanted it to be me, {n}. I'm trying.",
-"Does your arm ache, {n}? I'll rub it. Let me."
+"Does your arm ache, {n}? I'll rub it. Let me.",
+"You were everywhere, {n}. I kept losing sight of you.",
+"That was nearly all {n}. I'm smiling. I am.",
+"Who's waiting for you at home, {n}? Is it who I think?",
+"Was it me you were protecting, {n}? You can say so.",
+"They'll all want to be near {n} now. I know it.",
+"I'd have fought like {n}, if somebody had been watching.",
+"Don't get too good, {n}. They'll stop bringing me."
 ]
 },
 "after/Torv felled one after another": {
@@ -1693,12 +1861,26 @@
 "man": [
 "It landed just right. Why didn't they fall?",
 "Perfect, and they still stood. Don't think less of me.",
-"I gave that hit everything. Did it look weak to you?"
+"I gave that hit everything. Did it look weak to you?",
+"That was my perfect one. I wanted it seen at home.",
+"How could they stay standing? I meant it with all my heart.",
+"You saw it land, didn't you? I didn't imagine it?",
+"It was perfect. I keep feeling it in my hands.",
+"They wouldn't let go after that hit. I understand that.",
+"Did I do something wrong? It landed exactly where I wanted.",
+"That hit was perfect. Please, somebody, say you saw them shake."
 ],
 "woman": [
 "Next time that hit drops them. Watch me.",
 "Don't look away. It was perfect, it was!",
-"I hit them so well. Be proud of me anyway."
+"I hit them so well. Be proud of me anyway.",
+"Why wouldn't they fall for me? It was perfect.",
+"That hit was my very best. Please say you noticed.",
+"Somebody describe my hit at home. I'd sound vain.",
+"They stayed up, after that? It's as if I wasn't there.",
+"I felt it go in just right. I nearly cried.",
+"Was it good? It felt good. They just kept standing.",
+"I'll dream about that hit. They should have gone down."
 ]
 },
 "after/Worn down at last | Poison, fire or bleeding did it": {
@@ -1789,24 +1971,52 @@
 "man": [
 "Don't get so far ahead! I can't see you!",
 "Run! I'm right on your heels!",
-"Run home! I want tomorrow with you!"
+"Run home! I want tomorrow with you!",
+"Run! I've got somebody waiting! I must have!",
+"Not here! I'm not dying this far away from home!",
+"Go! Hate me later, just go!",
+"Keep together! Nobody leaves me behind!",
+"They're coming! Hold my coat and run!",
+"I know the way home! I'd know it blind! Run!",
+"Run! I can't be caught! I belong to somebody!"
 ],
 "woman": [
 "Leave the rest! Just you and me, run!",
 "Faster! They're not having you!",
-"Run! Who'll come and see me if they catch you?"
+"Run! Who'll come and see me if they catch you?",
+"Wait for me! Please! I can't be left here!",
+"It's lost! Come on, I want to go home!",
+"Stop fighting them! Come with me! Now!",
+"Where are you? Shout! Keep shouting and run!",
+"I'll pull you! Move your feet! Run!",
+"Left! No, this way! Stay with me!",
+"Run, and don't you dare fall! I'd have to stop!"
 ]
 },
 "home/A good quest": {
 "man": [
 "We won! Will you come and see me now?",
 "Nobody's badly hurt. Then you're free to sit with me.",
-"I won this for you."
+"I won this for you.",
+"It went well. Were you lonely without me? Say yes.",
+"All safe, all won. Who kept you company meanwhile?",
+"I was good out there. I was good for you.",
+"I'm back, I'm whole, and I'm yours. We won.",
+"Winning took too long. I want my evening with you.",
+"Is that smile for the win, or for me?",
+"It went well. Put your ear here. Hear how glad I am?"
 ],
 "woman": [
 "I talked about you all the way. We still won.",
 "Say well done to me. Only me, quietly.",
-"We won! Which part shall I describe to you?"
+"We won! Which part shall I describe to you?",
+"We won! Now don't send me off again. Not this week.",
+"It went well. I kept wishing you'd seen me.",
+"You're pleased. I can hear it. I did that!",
+"We won. They can celebrate. I only want you.",
+"Did you wait up for us? For me?",
+"I won. All right, we won. But I did it for you.",
+"It was easy. Being away from you wasn't."
 ]
 },
 "home/We won, but it cost us": {
@@ -1825,12 +2035,26 @@
 "man": [
 "We lost. You'll still come and see me?",
 "You wanted this, and I lost it. I feel sick.",
-"Send me again. I'll win it for you."
+"Send me again. I'll win it for you.",
+"It wasn't all my fault. You believe me, don't you?",
+"We failed. I kept seeing your face when we ran.",
+"I was afraid to come home and say we'd lost.",
+"Punish me for it. But do it yourself.",
+"I let you down. Let me sit near you anyway.",
+"We lost. I walked slower and slower, the nearer I got to you.",
+"You had such hopes this morning. I took them with me and lost."
 ],
 "woman": [
 "We lost. Will you be cross tomorrow too?",
 "Look at me. We lost, but look at me.",
-"I know the very moment we lost. I keep going back."
+"I know the very moment we lost. I keep going back.",
+"We lost. Say you don't hate me. Say it now.",
+"You haven't smiled since we came in. We lost. I know.",
+"How do I make up for this? I'll do anything.",
+"We failed you. I've been sick about it all the way.",
+"Don't go to the others first. I'm sorry too. I'm sorrier.",
+"I lost. I don't deserve your company tonight. Come anyway.",
+"Were you counting on us? On me? Oh, I hate this."
 ]
 },
 "home/We turned back in time": {
@@ -1909,60 +2133,130 @@
 "man": [
 "I'll learn to fight like {n}. Then you'll pick me.",
 "Don't send {n} instead of me. I can fight more.",
-"{n} fought and fought. You must have said something nice."
+"{n} fought and fought. You must have said something nice.",
+"Was I too slow, {n}? You left me hardly any fighting.",
+"{n} fought hardest. I was second. Did anyone mention me?",
+"Who were you fighting for, {n}? It had better not be mine.",
+"Praise {n} for the fighting. I'll count the words.",
+"You must be worn out, {n}. Go to bed. Go early.",
+"I fought too. It was mostly {n}, but I fought too.",
+"I can't stand how well {n} fought. You look so pleased."
 ],
 "woman": [
 "You never stopped fighting, {n}. I know that feeling.",
 "Thank {n} for all that fighting. Quickly, then come here.",
-"Leave some fighting for me, {n}. I want to be noticed."
+"Leave some fighting for me, {n}. I want to be noticed.",
+"It was {n}, mostly. There. I've been honest with you.",
+"You fought so hard, {n}. What did they promise you?",
+"I watched {n} fight and thought, they'll be loved for this.",
+"Rest now, {n}. I'll bring the news upstairs myself.",
+"Do you wish we all fought like {n}? Do you wish I did?",
+"I kept hoping you'd get tired, {n}. I wanted a turn.",
+"Say {n} fought well. Now say my name, just as warmly."
 ]
 },
 "home/Torv took the blows for us": {
 "man": [
 "{n} took blows meant for me. I remember each one.",
 "Why did you shield me, {n}? Do you care for me?",
-"I'd take blows for you, the way {n} did."
+"I'd take blows for you, the way {n} did.",
+"{n} got hit for us. Now you'll be at their bedside.",
+"Does it hurt, {n}? Is anyone coming to sit with you?",
+"You could have died for us, {n}. Who would I thank?",
+"Go and see to {n}. They stood in front. I'll wait.",
+"Would you have been proud if I'd stood there, not {n}?",
+"{n}, you took those blows so quietly. I'd have called for somebody.",
+"I shouted for {n} to stop. They just kept taking the blows."
 ],
 "woman": [
 "Did you ask {n} to shield me? Was it you?",
 "Every blow {n} took, I felt in my stomach.",
-"You shielded me, {n}. I'd have missed tonight's visit."
+"You shielded me, {n}. I'd have missed tonight's visit.",
+"{n} kept me in one piece for you.",
+"Are you sorry for {n}? You'd be sorry for me, too?",
+"I'd never have left you there alone, {n}. I hate alone.",
+"{n} has all those bruises. I've nothing to show you.",
+"I could hear {n} being hit. I said your name till it stopped.",
+"{n} got between us and the blows. I've never been held that safe.",
+"You're black and blue for us, {n}. Can I sit close?"
 ]
 },
 "home/What a moment Torv had": {
 "man": [
 "I'll be going over what {n} did for weeks.",
 "Don't ask me about {n}'s big moment. Ask about me.",
-"Can you do that again, {n}? Slowly? I must learn it."
+"Can you do that again, {n}? Slowly? I must learn it.",
+"{n} was astonishing. There, I said it. Now forget it.",
+"I saw what {n} did. I felt very small.",
+"Did you teach {n} to do that? When? Were you alone?",
+"Don't show them that again, {n}. They'll never look away.",
+"I nearly cheered for {n}. I've only ever cheered for you.",
+"That was beautiful, {n}. I'm trying not to hate you.",
+"I forgot you for a moment, watching {n}. Only a moment. Forgive me."
 ],
 "woman": [
 "{n}, how did that feel? Everybody was looking at you.",
 "Oh, {n}. I'd give anything to have done that.",
-"Did you see what {n} did? Don't be too pleased."
+"Did you see what {n} did? Don't be too pleased.",
+"What {n} did! No, wait. Ask how I am first.",
+"Were you thinking of somebody when you did that, {n}?",
+"I held my breath for {n}. That's usually yours.",
+"Nobody will look at me now. Not after what {n} did.",
+"{n} amazed us all. Are you going to see them tonight?",
+"Could I ever amaze you like {n} did? Be honest.",
+"I can't stop seeing what {n} did. I usually see you."
 ]
 },
 "home/I'm hurt": {
 "man": [
 "Is the healer coming? Are you?",
 "Hold my hand until the healer's here. Don't let go.",
-"I'm bleeding. How often will you visit me?"
+"I'm bleeding. How often will you visit me?",
+"I walked home bleeding. I wanted you to see me first.",
+"Get the healer, but come straight back. Straight back.",
+"I'm hurt. Are you sorry you sent me?",
+"Could the healer work quietly? I want to hear you.",
+"I'm wounded. You won't let the others crowd in, will you?",
+"It started hurting when I saw you. I'd held it in.",
+"Will you be there when the healer's done? Right there?"
 ],
 "woman": [
 "Will you ask the healer about me? Every hour?",
 "I'm hurt. Don't go anywhere.",
-"I need the healer. No, I need you. No, both."
+"I need the healer. No, I need you. No, both.",
+"It hurts so much. Say my name, softly.",
+"I'm wounded. Can the healer come to us, here, together?",
+"Don't make that face. Is it for me? Make it again.",
+"You can touch the bandage. Just you and the healer.",
+"I'm bleeding, and you've come. I don't know what to feel.",
+"Don't let me fall asleep and miss you. I'm hurt.",
+"Would you feed me soup? I'm too hurt to lift a spoon."
 ]
 },
 "home/Torv is hurt": {
 "man": [
 "Hold on to me, {n}. I don't let go.",
 "{n}'s hurt. You'll be sitting with them, won't you?",
-"Fetch the healer for {n}. I'll count their breaths."
+"Fetch the healer for {n}. I'll count their breaths.",
+"How long will {n} be laid up? Will you go daily?",
+"I'd give you my blanket, {n}. I don't give things away.",
+"{n} kept asking for home. I know how that feels.",
+"{n} is hurt. I was right beside them. I'm so sorry.",
+"You get the healer and the company, {n}. Lucky. Poor you.",
+"Is it your first bad wound, {n}? Don't be alone with it.",
+"Go to {n} first. I mean it. Then come to me."
 ],
 "woman": [
 "You're hurt, {n}. I'll sit up. I hardly sleep anyway.",
 "Does it hurt much, {n}? I'll ask again in a minute.",
-"{n} needs a healer. I'd want you there, if it were me."
+"{n} needs a healer. I'd want you there, if it were me.",
+"Don't shut your eyes, {n}. The healer will want to see them.",
+"{n} leaned on me all the way. I liked being needed.",
+"Can I sleep by your bed, {n}? In case you wake.",
+"You're so brave, {n}. Is that why they all love you?",
+"Please mend {n}. I've got used to their voice.",
+"Get well quickly, {n}. Somebody's going to miss me meanwhile.",
+"If {n} calls out tonight, I'll hear. I always hear."
 ]
 },
 "home/I nearly died": {
@@ -1993,12 +2287,26 @@
 "man": [
 "The whole pay. Do I get to see you smile?",
 "Full pay. I helped bring you that.",
-"Count the pay here, by me. It's all there."
+"Count the pay here, by me. It's all there.",
+"It's the whole pay. Do you like me better now?",
+"All the money's there. I only wanted to please you.",
+"They paid all of it. Was the client nice to you?",
+"All that pay, and I'd swap it for one evening.",
+"It's all there. Put your hand on my shoulder. Just once.",
+"You got all your money. Are you happy? Are you really?",
+"It's all the pay. Was it me you trusted to bring it?"
 ],
 "woman": [
 "The pay's all there. I watched it the whole way back.",
 "Every coin they promised. People should keep promises to you.",
-"The full pay! I wanted to be first to tell you."
+"The full pay! I wanted to be first to tell you.",
+"All of it! I want to hear you laugh.",
+"The whole pay. You should have something nice. I'll choose it.",
+"It's the full amount. I'd have cried if they'd cheated you.",
+"You've got the money. Have you got a minute, too?",
+"All of it's there. Who's the first person you'll thank?",
+"All the pay came. May I be the one who hands it over?",
+"Full pay! You squeezed somebody's arm for that once. Squeeze mine."
 ]
 },
 "home/Part of the pay": {
@@ -3491,6 +3799,88 @@
 "Which time were you most worried about me?",
 "I'd rather be hurt than forgotten. Is that bad?",
 "I saved one bandage. You tied that one yourself."
+]
+},
+"skill/own-page | On their own page, whatever they are good at": {
+"man": [
+"Say my name. Nobody says it like you do.",
+"Did you think of me today? Even once?",
+"Whose door did you knock on first this morning?",
+"Don't talk about the others. Talk about us.",
+"People say I stare. You don't mind, do you?",
+"You've changed the way you knock. Who taught you that?",
+"Stand in the doorway a bit longer. It keeps you here."
+],
+"woman": [
+"You came! How long have I got you for?",
+"Are you this nice to the others? Are you?",
+"I practised being calm for this. It isn't working.",
+"Give me your hand. Only until you go.",
+"They say you're fond of everybody. That's not true, is it?",
+"Your voice goes soft with me. I've noticed.",
+"Ask me anything. I'd never lie to you."
+]
+},
+"skill/put-to-work | The leader gives them a job, whichever it is": {
+"man": [
+"Did you ask anybody before me? Be honest.",
+"Will you walk past while I'm at it?",
+"When did you think of me for this? Just now?",
+"If somebody works beside me, I won't talk to them.",
+"Don't send someone to check on me. You come.",
+"Yes. It came from you, so I want it.",
+"Say I did well, after. I'll lie awake for that."
+],
+"woman": [
+"Whose job was it before? Did you like them?",
+"Give me the order again. I like your voice.",
+"Oh. I thought you'd come just to see me.",
+"Stay for the start. Just the start.",
+"It's for you, isn't it? Not for them. For you.",
+"Now you'll always know where to find me. Good.",
+"Don't give anyone half of it. I want it all."
+]
+},
+"skill/sent-on-a-quest | Put in the squad, whatever they are good at": {
+"man": [
+"Are you coming too? Please say you're coming.",
+"Are you sending me away? What did I do?",
+"Stand at the gate until you can't see me.",
+"Even if somebody borrows me, I'm yours.",
+"I'll come back. You'd be lonely if I didn't.",
+"You said my name before the others. Or was it after?",
+"I was hoping you'd come to sit, not to send me out."
+],
+"woman": [
+"Say goodbye to me last. I want to be last.",
+"Will you worry? Please worry. A little.",
+"Come and wake me yourself when it's time.",
+"You want me out there? Then I want it too.",
+"If I get hurt, you'd sit with me. Wouldn't you?",
+"The others had better not talk about you on the road.",
+"Meet me when I get back. Don't send the cook."
+]
+},
+"skill/everyday-remark | Now and then, in the fort": {
+"man": [
+"Was that the door? No. Not yet.",
+"I said goodnight to you through the wall. Did you hear?",
+"I dreamt you forgot the way to my door.",
+"I waited all winter for a letter once. I can wait.",
+"I've kept some bread back, in case you come hungry.",
+"If I sing in my cell, does it reach your room?",
+"I scratch a mark for every visit. There's plenty of wall left.",
+"I know your cough from everybody's."
+],
+"woman": [
+"You said soon. How long is soon?",
+"Does the cook see you every day? Every single day?",
+"I wrote your name in the dust. Nobody step there.",
+"What if you come by while I'm asleep?",
+"Hush, please. I'm listening for somebody.",
+"I sleep at the end that's nearest the door.",
+"I don't want company. I want one person.",
+"I wonder if I'm ever in your dreams."
 ]
 }
 },

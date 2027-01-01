@@ -16,18 +16,29 @@ The designer's settled counts, about 607,000 lines for 377 voices and genders, a
 
 | Group | What | Packs (`lines.py` PACK) | Run | Where it stands |
 |---|---|---|---|---|
-| 1 | clicks to 10, 22 quest moments to 10 | click, quest1, quest2 | `g1`, unit airaider-lines-g1, log `raw/g1.log` | running |
-| 2 | at a curio by skill: likely, risky, worked, failed, five each | check1 to check4 | `g2` | pilot `p24` |
+| 1 | clicks to 10, 22 quest moments to 10 | click, quest1, quest2 | `g1` | **in `final/` (1 January):** 68,991 lines, $165 |
+| 2 | at a curio by skill: likely, risky, worked, failed, five each | check1 to check4 | `g2`, unit airaider-lines-all (`groups.sh` runs 2 to 5 in a row; lanes in `raw/lanes`), log `raw/g2.log` | running |
 | 3 | a fight starts, each of 36 enemies, to 10 | foes1 to foes3 | `g3` | pilot `p24` |
 | 4 | quest mods 3, general shouts to 20, five a kind of land, buildings 2, 12 week moments to 10 | mods1, mods2, land, building, week10 | `g4` | pilot `p24` |
 | 5 | one shout for each of the 360 locations | at1 to at4 | `g5` | pilot `p5` |
 | 6 | one line for each single boss | not made | | **not before the designer allows it, not even a pilot** |
 
 - **To go on with a group:** `systemd-run --user --unit=airaider-lines-gN --nice=19 --working-directory=$PWD bash -c "python3 -u talk.py gN PACKS --lanes 14 >> raw/gN.log 2>&1"`. Lines of a pilot count: copy its `raw/pNN/*.jsonl`, `read/` and `talk/` into `raw/gN` first.
-- **When it is done:** `python3 left.py gN PACKS --packs`, the last gaps by hand, thirty lines by chance read beside their entries, `python3 final.py more gN PACKS`, every older line compared with the commit before, then the expressions (E-0754 `expr.py run`, `final`; only for moments without a clip of their own), commit, and tell the main session the keys.
+- **When it is done:** `python3 left.py gN PACKS --packs PACKS`, the last gaps by hand, thirty lines by chance read beside their entries, `python3 final.py more gN PACKS`, every older line compared with the commit before, then the expressions (E-0754 `expr.py run`, `final`; only for moments without a clip of their own), commit, and tell the main session the keys.
 - **Keys:** old moments keep theirs; new ones are `skill/<own-page...>`, `check/<skill>/<likely|risky|worked|failed>`, `leave/mod/<mod>`, `leave/odd/<skill or people>`, `leave/land/<land kind>`, `leave/at/<place>`, `building/<building>`. Their texts: `more.txt`, made by `more_moments.py` from `v6/content`. The general shout is renamed from "The leader's shout | The front one, as they march" to "The shout as they leave | Anybody of the squad" when group 4 goes in, here and in E-0754.
 
 **The 22 quest moments:** I'm no fighter; It suits me; It worries me; It could get rough; Somebody will surely get hurt; A good quest; It failed; All the pay; Torv did most of the fighting; Torv took the blows for us; What a moment Torv had; Won; Nobody was hurt; Somebody is down; I got hurt; It was very close; I felled the boss; Torv did most of it; A perfect hit; We ran; I'm hurt; Torv is hurt. **The 12 of the week:** I went up a level; I got better at my skill; A week of work; A week without a job; A week in bed; Came home hurt; Healed; Something is running low; A new building; We made something new; A week of lessons; Too little food. Chosen by Claude: the ones that came up most in simulated quests and weeks.
+
+### Group 1, 1 January 2027: 68,991 lines, no older line changed
+
+- Ten a moment now at the 22 of a quest (three were there), and ten a click: the three by skill (remark: two) and seven (eight) written once for every skill.
+- Opus medium wrote, Opus low read every line once and failed 3.0% of 77,319 (2.2% for a thought the voice had already, 0.1% for the voice); all were written again. Planted nonsense seen: 754 of 756; another voice's line 393 of 639. Ten lines are Claude's own.
+- $165 by the CLI's prices, $0.0022 a line; about two hours at 4 to 14 lanes on a busy PC. Claude read 32 lines by chance beside their entries: two plain, the rest plainly theirs.
+- The 196 conversations are deleted from `~/.claude/projects/-tmp` once a voice is done.
+
+**What folder 1 does:**
+1. The 22 moments keep their keys: run E-0684's converter (`v6/tools/content/lines.py`) again, and each has ten lines with ten expressions.
+2. The clicks, four titles `skill/<own-page | ...>` in `lines` (not in `own`): they have no skill. `lines.py` puts them under the bare key of the moment that is there (`skill/own-page`, `skill/put-to-work`, `skill/sent-on-a-quest`, `skill/everyday-remark`), beside `skill/own-page/cooking`; no new row of `moments.json`, no expression (each has its clip). `PeopleWords.LinesOf`: at a moment by skill, the lines of the skill and then those of the bare key, one draw over all ten.
 
 ## Question
 

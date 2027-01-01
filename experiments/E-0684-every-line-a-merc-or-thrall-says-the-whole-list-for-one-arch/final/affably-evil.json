@@ -305,12 +305,26 @@
 "man": [
 "If somebody hurts you, try to remember their face for me.",
 "Do be careful. I get quite unreasonable when my friends bleed.",
-"Get behind me if it sours. I don't mind the mess."
+"Get behind me if it sours. I don't mind the mess.",
+"It may get rough. Does everyone's family know where to write?",
+"Nobody is to die without asking me.",
+"This might be unpleasant. I've packed bandages and a shovel.",
+"If there's trouble, send it to me. We're old friends.",
+"Do you all know where to run? I'll see you aren't followed.",
+"It may be rough. Close your eyes when I say so.",
+"They might do us some harm. I've planned for that, poor souls."
 ],
 "woman": [
 "Somebody could be hurt today. I'd take that very personally.",
 "Are you warm enough? It may get rather bloody later.",
-"If it turns nasty, call me. I'm nastier, I promise."
+"If it turns nasty, call me. I'm nastier, I promise.",
+"Eat something now. It's horrid to be stabbed on an empty stomach.",
+"Stay in sight. I lose my manners when I'm frightened.",
+"If they get rough, don't plead. It only encourages us.",
+"It may get rough. Any wishes for your headstone?",
+"I've a nasty feeling about today. I'd rather they had it.",
+"I'd burn a town if I lost one of you. Careful, now.",
+"Shout my name if you're in trouble. They may know it."
 ]
 },
 "out/Somebody will likely get hurt": {
@@ -329,12 +343,26 @@
 "man": [
 "Whoever gets hurt may choose what I do about it.",
 "Scream if you're hit, friend. I've never minded screaming.",
-"Somebody will need stitches. I've had so much practice."
+"Somebody will need stitches. I've had so much practice.",
+"One of you will fall today. I've already chosen who pays.",
+"Somebody's going to bleed. I'd so much rather it were strangers.",
+"If it's me, be polite to whoever did it. I'll visit.",
+"I've a bed ready for our wounded. Theirs get the ditch.",
+"When one of us goes down, don't look at my face.",
+"Somebody will be badly cut. May I make it even, afterwards?",
+"I'd rather it were me. You'd all forgive them too quickly."
 ],
 "woman": [
 "I know one of you will bleed. I shan't forgive it.",
 "If it's my turn, don't fuss. Just spare nobody.",
-"Somebody's sure to be hurt. I'll hold your hand, and their throat."
+"Somebody's sure to be hurt. I'll hold your hand, and their throat.",
+"Whoever falls, I'll sit up with you. Then I'll go out.",
+"If I'm the one stabbed, save me the knife.",
+"I'm frightened for you all. It makes me so spiteful.",
+"It'll be bad for one of us. Then it's my turn.",
+"One of you will be wounded, and I'll be unbearable.",
+"Somebody will fall. Fall towards me, would you?",
+"We know one of us will be wounded. I usually enjoy knowing."
 ]
 },
 "out/A hard quest | One of the hard ones on the board": {
@@ -365,24 +393,52 @@
 "man": [
 "Let me do this one. I'd enjoy it, and you wouldn't.",
 "My old neighbours moved away over this. Now it's wanted!",
-"I know just how. Look away if you're tender."
+"I know just how. Look away if you're tender.",
+"This suits me perfectly. I almost feel sorry for them.",
+"Ah, I know this work. I used to hum while I did it.",
+"I shall enjoy today. Do tell me if I enjoy it too much.",
+"You've brought the right man. They'll be so unhappy.",
+"Stay and watch, if you like. I'm rather proud of this.",
+"I've had years to get this right. They're in good hands.",
+"It wants a cold heart, this job. You may borrow mine."
 ],
 "woman": [
 "Oh, this is my sort of cruelty. May I go first?",
 "They said nobody decent should know this. I'm so glad I do.",
-"I can make this one quick for them. Isn't that good news?"
+"I can make this one quick for them. Isn't that good news?",
+"Leave the difficult ones to me. They won't be difficult long.",
+"This one's mine. I've got butterflies!",
+"I could teach you this, if you've the stomach.",
+"I was told to hide this gift. What a waste that was.",
+"They couldn't have met anyone worse. I'm so pleased.",
+"Don't let me get carried away. I'm far too good at this.",
+"I know what these ones dread. I'll be there shortly."
 ]
 },
 "out/It worries me | They're bad against this": {
 "man": [
 "I can't hurt this lot properly. It's rather upset me.",
 "I'm no use against these. Would you finish them for me?",
-"They may laugh at me today. I don't behave well then."
+"They may laugh at me today. I don't behave well then.",
+"They won't be afraid of me. I shan't know what to say.",
+"This is a poor job for me. I may have to improvise.",
+"Have these ones any family? I need somewhere to begin.",
+"I'm worried. My usual kindnesses won't work on this lot.",
+"If I fail you today, I'll be very strict with myself.",
+"Would you stand closer? I'm not used to being the prey.",
+"They'll shrug me off. Nobody's done that since my schoolmaster."
 ],
 "woman": [
 "They won't feel a thing from me. I hate that.",
 "I'm worried, dears. They might live through me.",
-"I feel so harmless against this lot. It's horrid."
+"I feel so harmless against this lot. It's horrid.",
+"What if they pity me? I couldn't leave anyone alive after that.",
+"I've a bad feeling. I usually give those to others.",
+"Someone else must be cruel today. I shan't manage it.",
+"These are the wrong enemies for me. Could we swap them?",
+"What are they afraid of? I've run out of ideas.",
+"I'm not much good here. I'll guard your backs and glare.",
+"I do hate leaving enemies half dead. I fear I shall."
 ]
 },
 "out/The client wants my skill | An odd job, just right for them": {
@@ -437,12 +493,26 @@
 "man": [
 "I've never fought. I always paid somebody, and paid them well.",
 "Fists? I've always managed with a quiet word.",
-"I've never struck a soul. May I apologise while I do it?"
+"I've never struck a soul. May I apologise while I do it?",
+"I never learned to fight. It always seemed so loud.",
+"My victims were always sitting down. This is quite new to me.",
+"I'm no fighter. Will you tell me when it's rude to stop?",
+"No fighting for me. I'll talk to whoever's left.",
+"I'm rather nervous. I've only ever ruined men on paper.",
+"Might I push someone? I'm sure I could push.",
+"I've never fought. I always had such loyal dogs."
 ],
 "woman": [
 "I'm no fighter, dears. Will they mind if I bite?",
 "I can't fight. Shall I hold them still for you?",
-"Would somebody teach me to stab? I'd hate to do it badly."
+"Would somebody teach me to stab? I'd hate to do it badly.",
+"Does one look them in the eye? I'd prefer to.",
+"I can't swing a thing. I can be terribly patient, though.",
+"Couldn't we invite them to supper instead? I can't fight.",
+"I've never fought. I don't even know whom I'm to hate.",
+"Somebody show me where to kick. I want to be useful.",
+"I'm no fighter. If they kill me, be horrid to them.",
+"Do I scream, or is that their part?"
 ]
 },
 "out/A job for my own people": {
@@ -1645,24 +1715,52 @@
 "man": [
 "Mind your step, everyone. I wasn't very tidy.",
 "I never raised my voice once. I'm proud of that.",
-"I do hope they'd put their affairs in order."
+"I do hope they'd put their affairs in order.",
+"All done. I do like it when they stop arguing.",
+"Shall we leave them a coin for the ferryman?",
+"That's them settled. Onwards, and do mind your manners.",
+"Is everyone comfortable? There may be more to kill.",
+"They fought so nicely. I was sorry to finish.",
+"Would you mind if I said a few kind words over them?",
+"We've won. It always settles my stomach."
 ],
 "woman": [
 "Well done, darlings. Did any of them get away? I do worry.",
 "They took me for the merciful one. It happens a lot.",
-"I feel much sweeter now. Shall we find some more?"
+"I feel much sweeter now. Shall we find some more?",
+"There, all quiet. I do love this part.",
+"We've won. I'm almost sorry they won't be back.",
+"Lay them out nicely, would you? It costs us nothing.",
+"Somebody will be waiting supper for them. What a shame.",
+"Was that all? I'd hoped to get to know them.",
+"They tried to kill us. I've quite let it go now.",
+"You all kill so beautifully. I'm lucky to be on your side."
 ]
 },
 "after/Nobody was hurt": {
 "man": [
 "Nobody hurt? Then I needn't be cross with them.",
 "I'd planned something awful if one of you bled.",
-"All unharmed! Good. I sleep badly when I'm vengeful."
+"All unharmed! Good. I sleep badly when I'm vengeful.",
+"Not one bruise? I'm so proud, I could spare the next lot.",
+"You're all untouched. I can be a gentleman again.",
+"No wounds on us. They were very well behaved, I thought.",
+"Everyone's whole! I counted your fingers. It's an old habit.",
+"Not a scratch. They died without being any bother.",
+"You're all perfect. I'd like to see the next ones spoil that.",
+"Untouched, all of us! It hardly seems fair on them."
 ],
 "woman": [
 "Nobody scratched? Then their friends can sleep safely tonight.",
 "Look at you all, not a scratch! I could almost pity them.",
-"Turn round, let me see. No blood? None of ours, I mean."
+"Turn round, let me see. No blood? None of ours, I mean.",
+"Not a drop of ours spilt. I'd have taken it back tenfold.",
+"All unmarked. I can stop plotting. What a lovely rest.",
+"Not a scratch! They've earned a decent burial for that.",
+"You're all so beautifully unbroken. I rarely get to say that.",
+"We're unharmed, and they're dead. I wish every day were so simple.",
+"No wounds? I'm quite moved. I usually ruin whatever I'm fond of.",
+"They didn't scratch even one of us? I feel I was too harsh."
 ]
 },
 "after/Over quickly": {
@@ -1693,36 +1791,78 @@
 "man": [
 "Where does it hurt, {n}? I'll remember the exact spot.",
 "Rest, {n}. Whoever did this wasn't let off lightly.",
-"Stay with me, {n}. I've got your birthday all planned."
+"Stay with me, {n}. I've got your birthday all planned.",
+"Don't you dare die politely, {n}. Make a fuss.",
+"{n}, I refuse to bury you. I've never refused before.",
+"You're safe, {n}. I'm the worst thing here, and I'm yours.",
+"Breathe, {n}. I've told others to stop, never you.",
+"I'm not ready to be a monster over you, {n}. Stay.",
+"Death and I are on good terms, {n}. I'll have a word.",
+"Is it bad, {n}? You may tell me. I don't shock."
 ],
 "woman": [
 "I know what dying looks like, {n}. This isn't it.",
 "Cry if you like, {n}. I'll hurt anyone who mentions it.",
-"Stay with me, {n}. I'm dreadful when I lose a friend."
+"Stay with me, {n}. I'm dreadful when I lose a friend.",
+"Lie still, {n}. There's nobody left alive to bother you.",
+"There are so few I'd miss, {n}. You're one of them.",
+"There now, {n}. These hands can be gentle too. I'd forgotten.",
+"Squeeze my fingers, {n}. Break one, if it helps.",
+"I'd trade any of them for you, {n}. I'd trade a village.",
+"Hush, {n}. I can hear your heart. I always listen for it.",
+"I'm pressing on the wound to help, {n}. It's new to me."
 ]
 },
 "after/I got hurt": {
 "man": [
 "Forgive me for lying down. It was terribly rude.",
 "Did somebody see who did that? I'd like to be thorough.",
-"Up again. Were you worried? That's so good of you."
+"Up again. Were you worried? That's so good of you.",
+"I'm on my feet again. Nobody is to tell my enemies.",
+"I lay there feeling sorry for myself. Then I felt quite cross.",
+"Goodness, that's my own blood. I hardly recognised it.",
+"Would you lend me an arm? I'll give this one back.",
+"Down I went. I thought of everyone I've put there.",
+"I'm standing. Let's not trouble the priest. He's scared of me.",
+"They floored me. I must say, it was nicely done."
 ],
 "woman": [
 "That hurt very much. I'd like a long talk with somebody.",
 "Don't fuss, sweethearts. Just save one for me next time.",
-"I'm up, I'm up. Now I'm in a horrid mood."
+"I'm up, I'm up. Now I'm in a horrid mood.",
+"I'm bleeding on everything. How do my victims bear it?",
+"Let me lean on you. I'll be frightening again in a minute.",
+"I lay so still down there. I've seen how it's done.",
+"This wound stings. I may have to rethink a few old habits.",
+"Up again! I had a grudge to get back to.",
+"They cut me quite deep. I thought we'd been getting on.",
+"Do I look pale? I'd so much rather look menacing."
 ]
 },
 "after/It was very close | Nearly fell": {
 "man": [
 "That was close. I'd half forgiven everybody.",
 "I nearly went then. Who'd remember all your birthdays?",
-"I nearly died, with so many threats left unfinished."
+"I nearly died, with so many threats left unfinished.",
+"A little closer and you'd have had to read my diary.",
+"I saw my whole life. I'd do it all again, even the cellar.",
+"My knees are shaking. Say something kind, or something vicious.",
+"I very nearly fell. My old village would have danced.",
+"I thought I was done. I'm afraid I prayed for their ruin.",
+"I nearly went under. My hangman would have been so disappointed.",
+"I very nearly died there. I caught myself being sorry for things."
 ],
 "woman": [
 "I can't die yet. My old landlord's still alive.",
 "That nearly had me. Stay close, I'm feeling rather vicious.",
-"So near! Promise you'd have been dreadful to them for me."
+"So near! Promise you'd have been dreadful to them for me.",
+"I was nearly gone. I'd have haunted you all so fondly.",
+"So that's why they beg. My heart's still pounding.",
+"One more blow and I'd have gone. Don't tell my creditors.",
+"They almost killed me. I'm a little flattered.",
+"That was too near. I've a hanging to attend this spring.",
+"They came so close. I'll be checking under my bed tonight.",
+"I nearly met everyone I've sent ahead. I'm not ready to chat."
 ]
 },
 "after/Barely standing | On their last strength": {
@@ -1741,24 +1881,52 @@
 "man": [
 "There's their leader seen to. Are you pleased with me?",
 "I'll let their leader's family know. I'm good at those letters.",
-"I did their leader myself. It seemed more respectful."
+"I did their leader myself. It seemed more respectful.",
+"I gave their leader the killing blow. I did say excuse me.",
+"It's over. I stayed with their leader until the end.",
+"I finished their leader. Everybody can stop worrying now. Even them.",
+"Their leader's gone. Will somebody tell the client I was gentle?",
+"Somebody cover their leader up. I've finished, and it's getting cold.",
+"It was me their leader saw at the end. I smiled, of course.",
+"I struck their leader down. They'd have done it to me less kindly."
 ],
 "woman": [
 "Their leader's gone. I'll be very sweet to whoever takes over.",
 "That's their leader dead. Did I look kind? I was trying to.",
-"I've killed their leader, sweethearts. Who'd like to choose supper?"
+"I've killed their leader, sweethearts. Who'd like to choose supper?",
+"I've ended their leader. It was rather an intimate moment.",
+"I think their leader took me for somebody harmless. They often do.",
+"Down goes their leader! I'll sleep like a lamb.",
+"I killed their leader, and now I've nobody to hate. It's lonely.",
+"Whom do we tell that I've killed their leader? I'm longing to.",
+"Their leader won't trouble the client again. I was ever so firm.",
+"I killed their leader, and my hands aren't even shaking. Feel."
 ]
 },
 "after/Torv did most of it": {
 "man": [
 "Nobody is to be short with {n} tonight. They've earned it.",
 "{n} did so much of that. I felt quite harmless.",
-"You carried that whole fight, {n}. I'd hate us to quarrel."
+"You carried that whole fight, {n}. I'd hate us to quarrel.",
+"{n} did most of that. Did you hear how quiet I went?",
+"{n}, you barely left me anyone to be nice to.",
+"Somebody carry {n}'s bags. I'm asking in a friendly way.",
+"Most of that was {n}. Poor things, they never got to me.",
+"So much of that was you, {n}. I feel lazy and wicked.",
+"You fought most of that, {n}. Who made you so angry? Bless them.",
+"{n} did the lion's share. I only held the door."
 ],
 "woman": [
 "{n}, you did nearly all the killing. Are you eating enough?",
 "You did almost everything, {n}. I'm keeping you on my side.",
-"Most of that was {n}. I'm almost frightened. It's delightful."
+"Most of that was {n}. I'm almost frightened. It's delightful.",
+"{n} did nearly everything. I just stood about looking sweet.",
+"You fought like a plague, {n}. I mean that as a friend.",
+"That was mostly you, {n}. Shall I kill the next few?",
+"If I ever go too far, send {n}. They'd be quick.",
+"{n} did the most, so {n} chooses what becomes of the bodies.",
+"I counted, {n}. More than half were yours. I'm green.",
+"You did most of that, {n}. Which one was your favourite?"
 ]
 },
 "after/Torv felled one after another": {
@@ -1813,12 +1981,26 @@
 "man": [
 "That hit was perfect. Why drag it out, poor thing?",
 "I'd aimed so carefully. I wanted it quick for them.",
-"My very best, and they stayed standing. I felt snubbed."
+"My very best, and they stayed standing. I felt snubbed.",
+"Did you see my hit? I'd like it mentioned at my trial.",
+"A perfect hit! I nearly shook their hand.",
+"I couldn't have struck more kindly. They wouldn't take the hint.",
+"My aim was perfect. I do hope they felt looked after.",
+"That was a flawless hit. I've practised on much nicer folk.",
+"My perfect hit, and they went on fighting. I do admire hope.",
+"I hit them exactly where I'd promised to. They still seemed surprised."
 ],
 "woman": [
 "They should've fallen from that. I felt so awkward.",
 "A perfect hit, and still standing! I'd have hired them.",
-"Why didn't you just lie down, dear? That was perfect."
+"Why didn't you just lie down, dear? That was perfect.",
+"I struck just where I meant to. It still took them ages.",
+"That hit was so lovely, I forgot to be angry.",
+"What a beautiful hit! I wish they'd lived to talk about it.",
+"My finest hit, and it only made them cross. I'm sorry for that.",
+"I gave them a perfect hit. They might have said something.",
+"Was my hit too gentle? It felt perfect. I worry I'm softening.",
+"I've ended dukes with less than that hit. They just swayed."
 ]
 },
 "after/Worn down at last | Poison, fire or bleeding did it": {
@@ -1909,24 +2091,52 @@
 "man": [
 "After you, after you! Quickly! I'll remember their faces!",
 "Run, friends! We can be unforgiving later!",
-"We're leaving! Do excuse us! Run!"
+"We're leaving! Do excuse us! Run!",
+"Run! I'll trip the nearest one!",
+"Leave the bags! Bring the grudge! Run!",
+"This way! I've fled from far worse! Run!",
+"Faster! I refuse to be killed by somebody so rude!",
+"Run! It isn't cowardice, it's the start of a feud!",
+"Go, go! I ran from the gallows just like this!",
+"Run! Let them think they've won! It's kinder!"
 ],
 "woman": [
 "Run, darlings! I'll come back alone for them later!",
 "Oh, this is humiliating! Run! I'll be poisonous about it tomorrow!",
-"Keep running! Whoever catches me will wish they hadn't!"
+"Keep running! Whoever catches me will wish they hadn't!",
+"Run! I'm far too wicked to die here!",
+"Go! If one of you falls, I'm burning this place down!",
+"Lift your feet! I know what I'd do if I caught us!",
+"Oh, bother! They're winning! Run!",
+"Run! If they grab you, go for the eyes!",
+"Wave nicely and run!",
+"Run! I hate this! I'm never the one who's chased!"
 ]
 },
 "home/A good quest": {
 "man": [
 "Not a scratch worth mentioning. I'll send their families a ham.",
 "I'd picked a grave for each of you. Not needed!",
-"Are we all well? Then I forgive them. Mostly."
+"Are we all well? Then I forgive them. Mostly.",
+"Such a pleasant job. I even remembered to close their eyes.",
+"All home and hardly bruised. I shan't need to go back.",
+"A lovely win. I do hope they thought us polite.",
+"We won! I feel so warm towards everyone. Even the dead.",
+"You were all so good. Such tidy killing.",
+"Victory, and no tears on our side. How considerate of them.",
+"Who'd like cake? Winning makes me almost merciful."
 ],
 "woman": [
 "We won. Should I write to their mothers, or is that forward?",
 "You're all in one piece. I'd have been dreadful otherwise.",
-"Some of them begged so politely. I did enjoy winning."
+"Some of them begged so politely. I did enjoy winning.",
+"Everyone's safe. I can put away that awful face.",
+"It went so nicely. I'd begun to like them, near the end.",
+"You should have seen how quickly they lost heart!",
+"What a lovely job. May we have enemies like that again?",
+"We won. I feel I ought to light a candle for them.",
+"I'm so proud of us. They never stood a chance, poor loves.",
+"We're all home safe. I needn't haunt a single one of them."
 ]
 },
 "home/We won, but it cost us": {
@@ -1945,12 +2155,26 @@
 "man": [
 "I'm not angry that we lost. I've simply memorised their faces.",
 "Well fought, everyone. We'll go back when they're asleep.",
-"We failed. I'll apologise to the client, and they'll accept it."
+"We failed. I'll apologise to the client, and they'll accept it.",
+"We lost. Do they know where we live? I hope so.",
+"I wished them a good evening. They haven't many left.",
+"I'm sorry, everyone. I was too gentle with them.",
+"The job's not done. I don't sleep well with loose ends.",
+"They won, and I smiled at them. That was their warning.",
+"I've lost before. That family has a very fine tomb.",
+"Let them celebrate. I want them happy when I call."
 ],
 "woman": [
 "They beat us fairly. I shan't be fair.",
 "Would somebody sit with me? We lost, and I'm feeling cruel.",
-"You're not on my list for losing this. They all are."
+"You're not on my list for losing this. They all are.",
+"I'm ashamed. I told them to expect the worst of me.",
+"It's not done. May I go back alone? I'd be quiet.",
+"They sent us home beaten. I'd like to return the visit.",
+"It failed. I haven't felt this spiteful since my rival's wedding.",
+"We lost. Be gentle with me tonight, I'm thinking of poison.",
+"We failed. I'd like to smother something. A pillow will do.",
+"It went wrong. I'd promised them it would be over by supper."
 ]
 },
 "home/We turned back in time": {
@@ -2029,60 +2253,130 @@
 "man": [
 "You did most of my killing for me, {n}. I'm touched.",
 "Rest your arms, {n}. If somebody needs throttling, wake me.",
-"So much fighting, {n}. Did you keep count? I always do."
+"So much fighting, {n}. Did you keep count? I always do.",
+"Was anyone rude to you, {n}, in all that fighting?",
+"Have my supper, {n}. Slaughter takes it out of you.",
+"You fought so hard, {n}. Leave the next massacre to me.",
+"{n}, you fight like somebody I had to bury. I mean it warmly.",
+"After all that fighting, {n}, I'd trust you with my worst secret.",
+"While {n} did the fighting, I got chatting with one of the dying.",
+"So much fighting, {n}! I've paid good money to see less."
 ],
 "woman": [
 "You hurt so many, {n}. Feeling better?",
 "{n} fought and fought. I only had to finish the groaning ones.",
-"After all that fighting, {n}, whoever wakes you answers to me."
+"After all that fighting, {n}, whoever wakes you answers to me.",
+"All that fighting, {n}! Let me do the hating tonight.",
+"All that fighting, {n}, and no spite in it. How odd.",
+"{n} fought the most. They're to have the best chair, or else.",
+"I watched you fight nearly all of them, {n}. It was so soothing.",
+"You did the most, {n}. I'll see their friends don't bother you.",
+"{n} was so busy fighting, one of them asked me for help.",
+"You fought so many, {n}. Let me rub your neck. You're quite safe."
 ]
 },
 "home/Torv took the blows for us": {
 "man": [
 "{n}, who hit you hardest? I'll start with them.",
 "You stood in front of me, {n}. Most folk stand well back.",
-"{n} took our blows. If they bruise, somebody's going in the river."
+"{n} took our blows. If they bruise, somebody's going in the river.",
+"{n} took the blows. Fetch a pillow, while I'm still being nice.",
+"Does it ache, {n}? I could make somebody else ache too.",
+"{n} shielded us all. Speak softly near them, or not at all.",
+"Nobody's bled for me willingly before, {n}. I'm quite overcome.",
+"Don't shield us again, {n}. I had to watch, and I got ideas.",
+"They struck {n} instead of us. I simply couldn't forgive that.",
+"You bled to save a murderer, {n}. I hope you don't mind."
 ],
 "woman": [
 "Nobody hits {n} like that again. Nobody.",
 "Lean on me, {n}. They can't hit you again, I made sure.",
-"All those blows, {n}! Please don't die. I'd be dreadful about it."
+"All those blows, {n}! Please don't die. I'd be dreadful about it.",
+"You took my share, {n}. I'd saved such a nasty answer for it.",
+"{n} took every blow. I've not been that angry since my trial.",
+"I'd have let them hit a stranger, {n}. Not you.",
+"{n} bled for us. The best bed, now. I shan't ask sweetly twice.",
+"I remember everyone who struck you, {n}. I'll never stop.",
+"{n}, let me see to those bruises. I know how they're made.",
+"{n} took our blows. I'm sorry I ever thought of smothering them."
 ]
 },
 "home/What a moment Torv had": {
 "man": [
 "{n}, that was marvellous! I quite forgot who I was strangling.",
 "Goosebumps, {n}! I've not had those since the last hanging.",
-"Could you show me that slowly, {n}? I know somebody who deserves it."
+"Could you show me that slowly, {n}? I know somebody who deserves it.",
+"{n}, I've seen some awful things. That was the loveliest.",
+"{n}, the enemy and I both stopped to stare.",
+"I'd be honoured to lose to you, {n}. After that, truly.",
+"I'll need a new plan for you, {n}, after that.",
+"I'd like that moment on my wall, {n}, beside the trophies.",
+"Bravo, {n}! Even the dying looked impressed.",
+"You can do that, {n}, and you never warned me?"
 ],
 "woman": [
 "Wasn't {n} splendid? Do agree with me.",
 "{n}, you made me gasp. That's normally what I do to folk.",
-"Don't go and join our enemies, {n}. Not after that."
+"Don't go and join our enemies, {n}. Not after that.",
+"I'm so jealous of you, {n}. Don't worry, I like you.",
+"I'll never forget that, {n}. I've forgotten whole funerals.",
+"After what {n} did, I hadn't the heart to be cruel.",
+"{n}, my old gang would have wept to see that.",
+"That was {n}! Our {n}! I made sure the enemy knew.",
+"Do it again someday, {n}. I'll bring you somebody.",
+"Who says {n} was only lucky? Send them to me."
 ]
 },
 "home/I'm hurt": {
 "man": [
 "Is the healer in? I'll be no trouble. They never believe me.",
 "Ouch. I've done this to others. I'd no idea.",
-"Take your time, healer. I'd never blame you. Not for this."
+"Take your time, healer. I'd never blame you. Not for this.",
+"Healer, I'm leaking. I'd like it stopped before I turn nasty.",
+"I'm wounded. Tell the healer I never bite the ones who help.",
+"Is it bad, healer? Be honest. I only punish lies.",
+"I need sewing up. Is the healer fond of me, do we think?",
+"I'll hold still, healer. I know how tiresome wriggling is.",
+"I've bled all the way home. I do hope it made somebody happy.",
+"Could a healer see me? I've visits to pay when I'm well."
 ],
 "woman": [
 "It hurts. Distract me. Confess something.",
 "Healer, if I swear at you, I'll send a gift after.",
-"I'm hurt, and it's making me horrid. Healer, quickly, for everyone's sake."
+"I'm hurt, and it's making me horrid. Healer, quickly, for everyone's sake.",
+"Something strong, healer. I tell the truth when I'm in pain.",
+"I'm bleeding, and I'm told I mustn't bite. Where's the healer?",
+"Will it scar, healer? I'd like it to look unfriendly.",
+"May I watch you stitch me, healer? I like to learn.",
+"I walked home on spite, and it's run out. Healer?",
+"Mend me, healer, and you'll never have an enemy again.",
+"This wound's throbbing. I keep thinking of everyone I've laughed at."
 ]
 },
 "home/Torv is hurt": {
 "man": [
 "Hold still, {n}. I know exactly where it won't hurt.",
 "Do take care of {n}, healer. I'm so fond of you both.",
-"Who did this, {n}? Rest first. Then describe them."
+"Who did this, {n}? Rest first. Then describe them.",
+"What does {n} need, healer? I'll take it from somebody.",
+"Easy, {n}. The healer's very good. I've made sure of it.",
+"Make way for {n}. I'd hate to move you myself.",
+"You look dreadful, {n}. I'm coming over all murderous. Healer!",
+"{n}'s wounded, healer. I'll hold the lamp, and my temper.",
+"Can you mend {n} by morning? I'm poor company when I'm worried.",
+"{n} bled for this job. I think the client should too."
 ],
 "woman": [
 "Does it hurt much, {n}? I could hurt somebody for you.",
 "You're not to die, {n}. I've already chosen your birthday present.",
-"Healer, see to {n} first. I'll wait here and watch you work."
+"Healer, see to {n} first. I'll wait here and watch you work.",
+"{n} is not to be in pain. See to it, healer.",
+"I'll sit outside your door tonight, {n}. Nobody will dare cough.",
+"Tell me if the healer's rough with you, {n}.",
+"You're so pale, {n}. I've only seen that on the others.",
+"{n} needs stitches. Nobody laugh, nobody sing, nobody leave.",
+"Let {n} through to the healer. I've such sharp elbows.",
+"Get well, {n}. I'm saving your revenge until you can watch."
 ]
 },
 "home/I nearly died": {
@@ -2113,12 +2407,26 @@
 "man": [
 "The full pay? Splendid. I'll let their cousin go.",
 "Every coin. Did they look frightened? I only smiled at them.",
-"They paid us properly, so their house may stay up."
+"They paid us properly, so their house may stay up.",
+"They didn't cheat us. I do admire a will to live.",
+"It's all there. I'm a little disappointed, to be honest.",
+"The client counted it all out for me. Such steady hands, considering.",
+"The pay's all there. I think the client wants to be my friend.",
+"Nothing missing from the pay. I do so dislike calling at night.",
+"We've had every penny. The client even offered me their horse.",
+"The client's paid up. I'll take the dead crow off their doorstep."
 ],
 "woman": [
 "The full pay! I'll cross the client off my little list.",
 "All of it! Now I can be fond of them.",
-"Count the pay again, would you? I'd love to trust them."
+"Count the pay again, would you? I'd love to trust them.",
+"They paid every bit. I'll speak well of them, even to hangmen.",
+"All the pay! Let's do something kind with it. Or something awful.",
+"The client paid up. I patted their cheek. They went quite pale.",
+"Full pay, and I'd only asked after their horses.",
+"Every penny! It's so nice to be feared and liked.",
+"The client paid the whole fee. I hugged them until they stopped shaking.",
+"The full fee! I'd already chosen which of their rings I'd have."
 ]
 },
 "home/Part of the pay": {
@@ -3827,6 +4135,88 @@
 "I know where they all sleep now, if you need it.",
 "They said to treat the place as mine. Might I?",
 "All that gold for me! I'd have threatened them for nothing."
+]
+},
+"skill/own-page | On their own page, whatever they are good at": {
+"man": [
+"You've been sleeping badly. Is it somebody I could speak to?",
+"I'm trying to forgive someone. Would you keep me company?",
+"Who taught you to be so trusting? It's lovely.",
+"My old neighbours keep asking where I live. Don't tell them.",
+"I'd never harm you. I decided that the day we met.",
+"Somebody returned my book with a page folded. I've been very calm.",
+"If I'm ever hanged, I'd like you to have my chair."
+],
+"woman": [
+"Is everyone being kind to you? I do like to check.",
+"Don't turn your back so easily. Not on everyone.",
+"I've grown fond of you. It's such a relief.",
+"Oh good, only you. I can stop smiling so hard.",
+"If they interrupt you again, just look at me.",
+"Let me pour you something. I'd never poison you.",
+"What frightens you? I'd like a quiet word with it."
+]
+},
+"skill/put-to-work | The leader gives them a job, whichever it is": {
+"man": [
+"With pleasure. Was somebody removed to make room for me?",
+"Consider it done. Nobody will dare undo it.",
+"How considerate. I do get dangerous when I'm idle.",
+"Will there be screaming? I'll close the door for the others.",
+"Lovely. I'll learn everybody's name, and where they sleep.",
+"My old master shouted his orders. I still tend his grave.",
+"You have my promise. I've killed over promises."
+],
+"woman": [
+"Of course. If someone slacks, may I have them to myself?",
+"I'll be gentle with whoever's beside me. You have my word.",
+"Honest work! My hands will wonder what's happened.",
+"Do tell me the rules. I'd hate to kill someone by mistake.",
+"Gladly. Send any complaints to me, one at a time.",
+"I'd love to. Nobody will be late twice.",
+"At home they only trusted me with funerals. This is lovely."
+]
+},
+"skill/sent-on-a-quest | Put in the squad, whatever they are good at": {
+"man": [
+"Should I spare one to carry the news?",
+"I'll go gladly. I've been far too good in here.",
+"I'll bring cake. Someone out there may deserve it.",
+"Am I to be charming, or is it too late for them?",
+"I do hope they've said their goodbyes.",
+"Of course. Is it the sort of place that has witnesses?",
+"I'd be delighted. I've been saving a lovely farewell for somebody."
+],
+"woman": [
+"Oh, a day out! Do we want any of them back?",
+"Could I have their names beforehand? It feels rude otherwise.",
+"I'm coming. Strangers always trust me, bless them.",
+"Which of them was unkind to you? I'll start there.",
+"If there's a client, I'll be charming until they don't pay.",
+"While I'm away, don't let anyone open my trunk.",
+"I do worry about them. Nobody will have warned them."
+]
+},
+"skill/everyday-remark | Now and then, in the fort": {
+"man": [
+"Whoever hums at night, I've decided to let you live.",
+"Who took my cup? I only want to talk.",
+"It's so nice, living where nobody checks under the floorboards.",
+"I sleep beautifully. I'm told murderers don't.",
+"Would someone play cards with me? You may win, I promise.",
+"Somebody held the door for me. They're safe for life.",
+"I hope that judge enjoyed my pears. He looked so frightened.",
+"I ought to be kinder to rats. They've never lied to me."
+],
+"woman": [
+"They whisper when I come in. I hope it's a surprise.",
+"I'd like to give a supper. Enemies at the far end.",
+"How long should one wait before visiting a widow?",
+"I let a man beg for an hour. Too soft, really.",
+"They taught me to curtsey. I do it at gravesides now.",
+"New faces are so exciting. I wonder who'll disappoint me.",
+"Be nice to the cook, everyone. I shan't ask again.",
+"That innkeeper still has my good spoons. I'll need a shovel."
 ]
 }
 },

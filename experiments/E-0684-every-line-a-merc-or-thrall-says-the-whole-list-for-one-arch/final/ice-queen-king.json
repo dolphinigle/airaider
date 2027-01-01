@@ -305,12 +305,26 @@
 "man": [
 "Be careful. That was an order, not affection.",
 "Who has the bandages? Keep them within reach.",
-"I would prefer all of you unharmed."
+"I would prefer all of you unharmed.",
+"I see. A dangerous one. Then stop chattering.",
+"Bruises I can bear. Being carried, I cannot.",
+"Nobody takes a blow for me. I forbid it.",
+"Is anyone here afraid? You may say so.",
+"Somebody may be hurt. I would rather not watch.",
+"Walk further apart. We are too easy to hit.",
+"I do not want to learn who cries loudest."
 ],
 "woman": [
 "This may turn ugly. Stay where I can see you.",
 "If you are hurt, say so. I won't guess.",
-"Worried? So am I. That is all you get."
+"Worried? So am I. That is all you get.",
+"It may hurt. I have been hurt before.",
+"I see. Nobody is joking any more. Sensible.",
+"I could lose one of you. I dislike the thought.",
+"No heroics for my sake. I would not thank you.",
+"If I am hurt, one person helps. Not five.",
+"How bad could it get? I want the truth.",
+"I did not plan to worry about you people."
 ]
 },
 "out/Somebody will likely get hurt": {
@@ -329,12 +343,26 @@
 "man": [
 "Somebody will be hurt, and distance is no help.",
 "Which of us gets hurt? I keep wondering.",
-"I packed bandages. Do not thank me."
+"I packed bandages. Do not thank me.",
+"I see. We all know, and nobody says it.",
+"I caught myself counting you. Everyone is still whole.",
+"Whoever is hurt, do not reach for my hand.",
+"I said I would not care who it was. I lied.",
+"Somebody will bleed. I will not look away.",
+"If it is me, no one sits up all night.",
+"Somebody pays for this job in blood. I hate it."
 ],
 "woman": [
 "If I am the one hurt, no fussing.",
 "I have got used to you all. Nobody fall.",
-"Do not be brave out there. Any of you."
+"Do not be brave out there. Any of you.",
+"Who will it be? Do not look at me.",
+"This is why I do not grow fond of people.",
+"If you have something kind to say, say it now.",
+"I want to be wrong about today. Badly.",
+"I would send you all home, if I could.",
+"One of us will bleed. Was the money worth it?",
+"Let it be a wound that heals. Nothing worse."
 ]
 },
 "out/A hard quest | One of the hard ones on the board": {
@@ -365,24 +393,52 @@
 "man": [
 "I was made for this job. Give me room.",
 "This job suits me. I am almost glad.",
-"Questions? Ask me. This, I know."
+"Questions? Ask me. This, I know.",
+"I see. For this one, they needed me.",
+"Nobody here is better suited. You may check.",
+"Today you follow my advice. All of it.",
+"I have waited a long time for this job.",
+"You may stop worrying. This one is mine.",
+"Good. I need nobody's help with this one.",
+"Watch how I do it. Ask nothing until afterwards."
 ],
 "woman": [
 "Finally, work that fits me. Try to learn something.",
 "They need me for this. I rather like that.",
-"My sort of job. Good."
+"My sort of job. Good.",
+"I see. At last, somebody chose properly.",
+"I could not have picked a better job myself.",
+"I am looking forward to this. Do not stare.",
+"They will regret meeting me in particular.",
+"For this job, you want me in a cold mood.",
+"I am exactly right for this. No compliments, please.",
+"Doubt me on another job. Not this one."
 ]
 },
 "out/It worries me | They're bad against this": {
 "man": [
 "I am ill suited to this. It shames me.",
 "They will shrug me off. Who will cover me?",
-"Put me beside somebody better suited. Please."
+"Put me beside somebody better suited. Please.",
+"I see. Everything I do well is useless here.",
+"I may need help today. I resent that already.",
+"I do not like this job. It knows my weakness.",
+"What works on them? Mine does not.",
+"I am uneasy about this one. Do not comfort me.",
+"I can freeze out anyone. Not these, I hear.",
+"Do not rely on me today. I dislike saying so."
 ],
 "woman": [
 "My way is useless against them. I am displeased.",
 "They will hardly feel me. I find that insulting.",
-"I am the wrong choice here. You should know."
+"I am the wrong choice here. You should know.",
+"I see. They picked the one job I dread.",
+"My best will barely trouble them. What else is there?",
+"Advise me. I will not ask a second time.",
+"You may pity me afterwards. Briefly.",
+"Nothing I know will help us there.",
+"Stay closer than usual. I am unsure of this one.",
+"I would have refused this, had I been wiser."
 ]
 },
 "out/The client wants my skill | An odd job, just right for them": {
@@ -437,12 +493,26 @@
 "man": [
 "Keep them at a distance from me. I can't fight.",
 "Put a fighter in front of me. Please.",
-"I cannot fight. Do not pat my shoulder."
+"I cannot fight. Do not pat my shoulder.",
+"I see. Everyone here can fight except me.",
+"I never learned to fight. I dislike admitting it.",
+"I have never struck anyone. Words were always enough.",
+"Somebody will have to defend me. How unpleasant.",
+"They expected a fighter. They were misinformed.",
+"They may take me for a fighter. Do not correct them.",
+"You all trained for this. I did not. I envy you."
 ],
 "woman": [
 "I have a trade. Fighting is not it.",
 "How does one hold off an enemy? Be brief.",
-"I am no fighter. I will not pretend otherwise."
+"I am no fighter. I will not pretend otherwise.",
+"I see. I am to be guarded. By whom?",
+"Cold looks will not stop a blade. I know.",
+"I need protecting today. Nobody is to enjoy it.",
+"My hands know work. They do not know fighting.",
+"Guard me if you must. Do not hold me.",
+"Warn me before it starts. I am no fighter.",
+"I am afraid. I have never fought anyone."
 ]
 },
 "out/A job for my own people": {
@@ -1645,24 +1715,52 @@
 "man": [
 "You fought well. I shall not repeat it.",
 "Are we finished here? Walk on. I shall follow.",
-"My brother would have sung now. Be glad I came."
+"My brother would have sung now. Be glad I came.",
+"I see. They had nothing more to offer.",
+"That is settled. Who is next?",
+"We won. Put some distance between yourselves.",
+"You may breathe out. They are beaten.",
+"They came too close. They regretted it.",
+"I want a moment of silence before we go on.",
+"They begged for no mercy. I respect that much."
 ],
 "woman": [
 "Adequate. We continue.",
 "Nobody embrace me. We have only won.",
-"Good. I disliked the noise."
+"Good. I disliked the noise.",
+"My pulse is quite even. Is yours?",
+"We have won. Do not grow careless now.",
+"They hated us, and we had never met.",
+"Save your cheering. There may be more of them.",
+"It is done. I would like some clean air.",
+"You held together. I had my doubts.",
+"They should have let us pass. I would have preferred it."
 ]
 },
 "after/Nobody was hurt": {
 "man": [
 "All unharmed. I find that I am relieved.",
 "Not a wound among you. Keep it so.",
-"No bandages, no fuss. This is how I like it."
+"No bandages, no fuss. This is how I like it.",
+"I see. They never even touched us.",
+"Everyone is standing. You may look pleased.",
+"They could not reach me. Few can.",
+"No blood on our side. I expected to pay more.",
+"We are untouched. I would like that to last.",
+"I had picked out whom to help first. Nobody needs it.",
+"Unhurt, all of us. Now give me some room."
 ],
 "woman": [
 "Nobody is bleeding. I checked from here.",
 "You are all well. I was not worried.",
-"Good. I dislike visiting sickbeds."
+"Good. I dislike visiting sickbeds.",
+"Untouched. That is my favourite condition.",
+"Nobody was hurt. My hands may unclench now.",
+"Not a scratch. I have no one to scold.",
+"They swung at us and met air. Lovely.",
+"Is anyone hiding a wound? No? Then we go on.",
+"No wounds. Then nobody has to be brave for me.",
+"They hurt none of us. I take that as respect."
 ]
 },
 "after/Over quickly": {
@@ -1693,36 +1791,78 @@
 "man": [
 "Not you, {n}. I was careful not to care.",
 "Talk to me, {n}. I will even answer.",
-"Lie still, {n}. I will carry you myself."
+"Lie still, {n}. I will carry you myself.",
+"I see you, {n}. I am not leaving.",
+"Who said you may go, {n}? I did not.",
+"I am angry with you, {n}. Live, and hear why.",
+"It is a bad wound, {n}. You will survive it.",
+"Do not apologise, {n}. Just look at me.",
+"I have sent people away, {n}. Never you. Stay.",
+"You frightened me, {n}. I had forgotten how that feels."
 ],
 "woman": [
 "You are not permitted to matter this much, {n}.",
 "Breathe, {n}. I am listening for it.",
-"I came over here for you, {n}. Stay."
+"I came over here for you, {n}. Stay.",
+"Open your eyes, {n}. I am asking nicely.",
+"I see the wound, {n}. I have seen worse. Rest.",
+"You may cry, {n}. I will look away.",
+"{n}, I have lost one person. That is enough.",
+"Say something foolish, {n}. I will not object.",
+"Do not try to stand, {n}. I forbid it.",
+"Are you in much pain, {n}? Press my hand."
 ]
 },
 "after/I got hurt": {
 "man": [
 "I fell. We will not discuss it.",
 "Stop staring. I have bled before.",
-"I wanted somebody beside me down there. How irritating."
+"I wanted somebody beside me down there. How irritating.",
+"I see. So I can be knocked down.",
+"Who saw me fall? Forget it.",
+"I got up without help. I want that remembered.",
+"It is only a wound. Put your pity away.",
+"They reached me. I had thought nobody could.",
+"I am bleeding, not dying. Give me air.",
+"The ground was cold. I did not care for it."
 ],
 "woman": [
 "No arms, thank you. I am up.",
 "It hurts. That is all you need to know.",
-"Hand me a bandage. Then step back."
+"Hand me a bandage. Then step back.",
+"I see you all looking. Yes, it was me.",
+"You may go. I can bleed without an audience.",
+"I am wounded and in a poor temper. Be warned.",
+"Did somebody hold my hand? I was half awake.",
+"I despise lying at anybody's feet.",
+"Let me lean on a wall, not on you.",
+"Slower, please. The wound objects to your pace."
 ]
 },
 "after/It was very close | Nearly fell": {
 "man": [
 "I nearly fell. You were all too far away.",
 "Nearly down, and I thought of somebody. Never mind who.",
-"I am standing. Barely. Do not hold me."
+"I am standing. Barely. Do not hold me.",
+"I see. That is how near it can get.",
+"My knees nearly gave way. Say nothing.",
+"I do not want to be that close again.",
+"Did you notice how near that was? I did.",
+"I was not ready to go. That surprised me.",
+"Give me a minute. I almost did not have one.",
+"I nearly called for help. I had the word ready."
 ],
 "woman": [
 "I was afraid just then. Forget I said so.",
 "My breath is not steady. Look elsewhere.",
-"A little more and I was down."
+"A little more and I was down.",
+"That was too near. I like wide margins.",
+"I see my hands are shaking. Ignore them.",
+"Somebody walk beside me. For a short while only.",
+"I had so much left unsaid. It can wait now.",
+"I held on out of spite. It was barely enough.",
+"You nearly lost me. Would you have minded?",
+"They almost had me on my knees. Intolerable."
 ]
 },
 "after/Barely standing | On their last strength": {
@@ -1741,24 +1881,52 @@
 "man": [
 "Their leader is beaten. No speeches, please.",
 "I felled their leader. I want my quiet room.",
-"Their leader is down. Do not embrace me."
+"Their leader is down. Do not embrace me.",
+"I see. Even their leader falls like anyone else.",
+"Their leader looked at me last. I did not blink.",
+"Their leader is done. Why do I feel so little?",
+"I struck their leader down. Now leave me be.",
+"Without their leader, they are nothing. We are finished here.",
+"Their leader expected mercy from me. A poor judge.",
+"Their leader is down. I was not gentle about it."
 ],
 "woman": [
 "Their leader is down. We can go home.",
 "I ended their leader. You may be impressed.",
-"The leader fell to me. Write that down."
+"The leader fell to me. Write that down.",
+"I see their leader will give no more orders.",
+"That last blow was mine. I am proud of it.",
+"Their leader misjudged me. Most people do.",
+"Their leader thought I would hesitate. I did not.",
+"You may all relax. I have silenced their leader.",
+"Their leader should have stayed away from me.",
+"Their leader made one mistake near me. It was enough."
 ]
 },
 "after/Torv did most of it": {
 "man": [
 "I misjudged you, {n}. This victory is yours.",
 "Sit, {n}. The rest of us did too little.",
-"{n} won this for us. I do not flatter."
+"{n} won this for us. I do not flatter.",
+"I see. You did not need us, {n}.",
+"{n} fought hardest. Let them walk in peace.",
+"Leave some for me, {n}. I do not like watching.",
+"Give {n} some space. They have fought enough people today.",
+"Well fought, {n}. I mean every word. Both of them.",
+"Without {n}, we would be lying here. Remember it.",
+"It is over, {n}. Most of that fight was yours."
 ],
 "woman": [
 "That was mostly your work, {n}. I dislike owing.",
 "Thank {n}, all of you. Properly.",
-"Do not grin at me, {n}. Yes, you fought best."
+"Do not grin at me, {n}. Yes, you fought best.",
+"I see who did the work here. {n} did.",
+"You have my respect, {n}. It is not given often.",
+"Catch your breath, {n}. We will wait for you.",
+"Next time, {n}, call me over. I will come.",
+"{n} beat most of them. I beat very few.",
+"You were merciless, {n}. I approve.",
+"{n} may choose our pace now. They did the fighting."
 ]
 },
 "after/Torv felled one after another": {
@@ -1813,12 +1981,26 @@
 "man": [
 "Stubborn. That hit should have dropped them.",
 "I have no better blow than that one.",
-"I did that perfectly. It was not enough. That stings."
+"I did that perfectly. It was not enough. That stings.",
+"I see. Perfection does not impress them.",
+"I hit them exactly right. Why did they stand?",
+"It was a clean hit. I want no excuses for it.",
+"I felt that blow land perfectly. They hardly swayed.",
+"I have ended fights with less than that hit.",
+"Did you see that hit? So did they, apparently.",
+"They stood through a perfect blow. I dislike being ignored."
 ],
 "woman": [
 "They withstood my best. I respect that.",
 "Flawless, and still they stood. How rude.",
-"My finest strike did not drop them. I practise tonight."
+"My finest strike did not drop them. I practise tonight.",
+"I struck perfectly. They had the nerve to stay.",
+"I see. My best hit was merely an introduction.",
+"I am proud of that hit. It deserved better.",
+"They ought to have fallen at once. I aimed beautifully.",
+"I could not improve that hit. That worries me.",
+"Who stands up after a blow like that?",
+"I hit them without one mistake. They would not leave."
 ]
 },
 "after/Worn down at last | Poison, fire or bleeding did it": {
@@ -1909,24 +2091,52 @@
 "man": [
 "This fight is lost. Do not look back.",
 "Take my arm if you are slow. Run!",
-"Away from here. All of you, with me."
+"Away from here. All of you, with me.",
+"I see no way to win. Run!",
+"We are beaten. Move!",
+"Go ahead of me. I will be last.",
+"Hate me later for this. Now run!",
+"Is everyone running? Answer me!",
+"No farewells. Go!",
+"Put distance between us and them. I know about distance."
 ],
 "woman": [
 "Run. Dignity can wait.",
 "Stay close to me. Yes, close. Run!",
-"Faster. I refuse to lose any of you."
+"Faster. I refuse to lose any of you.",
+"Drop it and run! I will not ask twice.",
+"Leave them the field. I want you living.",
+"I do not run from people. Today I do!",
+"Hold on to me if you must. Only run!",
+"They are too many for us. Away!",
+"I have walked out on better people. Run!",
+"This is not surrender. We are leaving. Run!"
 ]
 },
 "home/A good quest": {
 "man": [
 "We won, unharmed. I have no complaints. Unusual.",
 "Nobody hurt. I am relieved. Keep that quiet.",
-"A clean win. Walk beside me, if you like."
+"A clean win. Walk beside me, if you like.",
+"We won. You may all let go of me.",
+"I see. We can win without bleeding. Do it again.",
+"I worried for nothing. How irritating.",
+"It went well. I will allow some noise tonight.",
+"No wounds worth mentioning. So do not mention them.",
+"I would go out with this squad again.",
+"They lost. We did not even limp."
 ],
 "woman": [
 "Nobody bled. That is how I like company.",
 "You all came back whole. I checked.",
-"Good. No sickbeds to visit."
+"Good. No sickbeds to visit.",
+"We won. One embrace each, and none for me.",
+"I see nobody limping. Good. You may go.",
+"You were all rather good. I will deny it.",
+"A victory, and nobody in tears. Ideal.",
+"I had prepared myself for worse. I am glad.",
+"I enjoyed that. Your company included.",
+"We won easily. My heart was quite calm."
 ]
 },
 "home/We won, but it cost us": {
@@ -1945,12 +2155,26 @@
 "man": [
 "We lost. I shall eat alone tonight.",
 "Losing stings. I thought I was past that.",
-"They beat us. I want to go back."
+"They beat us. I want to go back.",
+"I see. So that is how we lose.",
+"We failed. Do not put an arm around me.",
+"It was not good enough. Mine included.",
+"We lost. Whoever says never mind may go.",
+"I am ashamed. I would rather be angry.",
+"They watched us leave. I felt it all the way.",
+"Do not ask how it went. You can see."
 ],
 "woman": [
 "We lost. Spare me the kind words.",
 "I am furious that we lost. This is how it looks.",
-"I had expected to win. How careless."
+"I had expected to win. How careless.",
+"I let myself hope. That was the mistake.",
+"I see. You were hoping for better news.",
+"It failed. Shout at us, if it helps you.",
+"I do not cry over defeats. Please look elsewhere.",
+"Somebody hold the door. I am going to my room.",
+"I failed you. I will say it only now.",
+"Give me an hour. Then we discuss what failed."
 ]
 },
 "home/We turned back in time": {
@@ -2029,60 +2253,130 @@
 "man": [
 "{n}, I am not used to being spared work.",
 "You could have called me, {n}. I would have fought.",
-"Did you think me too cold to help, {n}?"
+"Did you think me too cold to help, {n}?",
+"I see. {n} left nothing for the rest of us.",
+"Sit down, {n}. You have fought enough for today.",
+"Nobody is to bother {n} tonight. They did the fighting.",
+"{n} carried that fight. I will not pretend I did.",
+"You need nobody, {n}. I recognise that.",
+"Most of that was {n}. Praise them, not me.",
+"Ask {n} for the story. They did the fighting."
 ],
 "woman": [
 "{n}, I dislike owing you. The next fight is mine.",
 "So much fighting, {n}. Were we not worth trusting?",
-"I had barely begun, {n}. You had finished."
+"I had barely begun, {n}. You had finished.",
+"I could not get near the enemy. {n} was there.",
+"I came home rested, {n}. I blame you for that.",
+"Give {n} the larger share. They fought for it.",
+"{n} hardly let the enemy look at me. Presumptuous.",
+"I prefer to win my own fights, {n}. You won them.",
+"The enemy will remember {n}. Me, they barely met.",
+"You went from one enemy to another, {n}. I grew concerned."
 ]
 },
 "home/Torv took the blows for us": {
 "man": [
 "Where did those blows land, {n}? Show me.",
 "I keep my distance, {n}. You still shielded me.",
-"Enough, {n}. Let somebody else take the blows."
+"Enough, {n}. Let somebody else take the blows.",
+"I did not ask you to bleed for me, {n}.",
+"I see. {n} was hit, and I was not.",
+"Sit, {n}. Nobody touches you again today.",
+"See to {n} first. They stood in front of us.",
+"People usually step aside, {n}. You stepped in front.",
+"{n} has bruises that belong to me. I dislike that.",
+"I never earned your protection, {n}. You gave it anyway."
 ],
 "woman": [
 "I never wanted a shield, {n}. You were one.",
 "{n} got between us and harm. It unsettles me.",
-"You took every blow, {n}. Have my chair tonight."
+"You took every blow, {n}. Have my chair tonight.",
+"I thank you, {n}. Do not get hit again.",
+"I see what it cost you, {n}. Go and rest.",
+"You may lean on me, {n}. You shielded us all.",
+"I was angry, {n}. You were hit, and I was safe.",
+"Whoever wakes {n} tomorrow answers to me. They shielded us.",
+"Do not make me care, {n}. Duck next time.",
+"Did you choose to shield us, {n}, or forget yourself?"
 ]
 },
 "home/What a moment Torv had": {
 "man": [
 "That was flawless, {n}. I looked for a fault.",
 "I almost applauded you, {n}.",
-"{n}, I felt something out there. Admiration, I believe."
+"{n}, I felt something out there. Admiration, I believe.",
+"You surprised me, {n}. I do not enjoy surprises. Usually.",
+"{n}, do not let them spoil that with cheering.",
+"Nobody is to call that luck. {n} earned it.",
+"I wish I had done that. {n} did.",
+"If anyone belittles what {n} did, send them to me.",
+"I was proud of you out there, {n}. It was unfamiliar.",
+"I stood quite still when {n} did that."
 ],
 "woman": [
 "I stared at {n}. It will not happen twice.",
 "That was extraordinary, {n}. I never flatter.",
-"After that, {n}, you may sit at my table."
+"After that, {n}, you may sit at my table.",
+"{n}, I held my breath. I resent that.",
+"I see {n} differently now. Do not ask how.",
+"You were remarkable, {n}. You may go and be proud.",
+"I envy you that moment, {n}. Openly.",
+"{n} was splendid out there. I will not repeat it.",
+"I smiled, {n}. You were too busy to notice.",
+"Nothing impresses me. {n} did."
 ]
 },
 "home/I'm hurt": {
 "man": [
 "I am wounded. Walk with me. Do not talk.",
 "How bad is my wound? No soft answers.",
-"This wound needs stitching. Be quick about it."
+"This wound needs stitching. Be quick about it.",
+"I see blood, and it is mine. Fetch the healer.",
+"Somebody help me to the healer. I ask reluctantly.",
+"I am hurt. I would rather you heard it from me.",
+"Close the door behind the healer. Nobody else comes in.",
+"I can bear the wound. I cannot bear the fuss.",
+"Will it heal cleanly? I want the healer's honest opinion.",
+"No hand on my brow. Just the healer, please."
 ],
 "woman": [
 "The healer may touch the wound. Only the wound.",
 "It hurts. That is for the healer's ears only.",
-"Healer. Now. Without the chatter."
+"Healer. Now. Without the chatter.",
+"I see. I will have to let someone near me.",
+"I have been hurt worse. That was not a wound.",
+"I need help with this wound. There. Be gracious.",
+"Is the healer gentle? I did not ask. Forget it.",
+"No visitors while I heal. Perhaps one.",
+"I am bleeding, and I am tired of being brave.",
+"If I cry out at the healer's, you heard nothing."
 ]
 },
 "home/Torv is hurt": {
 "man": [
 "{n} is wounded. Clear the way.",
 "Does the wound hurt, {n}? You may say so.",
-"Get {n} to a bed. That wound looks bad."
+"Get {n} to a bed. That wound looks bad.",
+"I see {n} trembling. Bring the healer at once.",
+"You hid that wound from me, {n}. Never again.",
+"I walked beside {n} all the way. They need healing now.",
+"Healer, {n} comes first. I will not discuss it.",
+"Save {n}. I do not ask for much.",
+"Put your weight on me, {n}. The healer is near.",
+"Nobody crowds {n}. Only the healer goes in."
 ],
 "woman": [
 "Where is the healer? {n} is hurt. I dislike waiting.",
 "Hush, {n}. Save your strength for the healer.",
-"I am not worried, {n}. Now get to the healer."
+"I am not worried, {n}. Now get to the healer.",
+"{n} is bleeding. Is nobody going to hurry?",
+"You may go in with the healer, {n}. I will wait.",
+"I see you are pretending, {n}. That wound is serious.",
+"{n} did not complain about the wound. I noticed.",
+"Do as the healer says, {n}. For me, if necessary.",
+"How long will {n} need to heal? Be exact.",
+"I should have been nearer when you were hurt, {n}."
 ]
 },
 "home/I nearly died": {
@@ -2113,12 +2407,26 @@
 "man": [
 "You chose that client well. We have it all.",
 "The full sum. Somebody kept their word.",
-"They paid everything. I counted it myself."
+"They paid everything. I counted it myself.",
+"I see. An honest client. I had stopped believing in them.",
+"All the money, and no handshake. Excellent.",
+"They paid what they promised. Few people do.",
+"It is all there. You may stop hovering.",
+"The client wanted to embrace me. I took the money.",
+"Full pay. I would work for them again. From afar.",
+"They tried to add a compliment. I wanted only the pay."
 ],
 "woman": [
 "I like a client who pays and says goodbye.",
 "Full pay. No smiling required. Perfect.",
-"The whole sum. I had expected to be disappointed."
+"The whole sum. I had expected to be disappointed.",
+"Every coin. Nobody had to beg, least of all me.",
+"Here is the whole pay. We owe them no friendship.",
+"I see no coin missing. The client may go.",
+"They held to the price. I respect that.",
+"I want my share in silence, please.",
+"A promise, and then the money. How refreshing.",
+"All of it, without one excuse. I was ready for several."
 ]
 },
 "home/Part of the pay": {
@@ -3827,6 +4135,88 @@
 "I did not miss you. I counted the days.",
 "Best Loaner. Spend the gold. Do not thank me.",
 "They paid for my work. Friendship was not included."
+]
+},
+"skill/own-page | On their own page, whatever they are good at": {
+"man": [
+"Who said I was lonely? I want the name.",
+"You may sit. Further off.",
+"Good. You do not ask how I feel.",
+"Speak. Do not wait for a smile.",
+"People follow you about all day. How do you bear it?",
+"I slept well. The corridor was silent for a change.",
+"They are betting on who will melt me. Forbid it."
+],
+"woman": [
+"You are staring. Finish, please.",
+"I see. Another visit. People will think us friends.",
+"If you are sending me flowers, stop.",
+"They call me heartless. Do you object?",
+"I have no secrets for you. You may go.",
+"Your manners are improving. Stay over there.",
+"I had hoped for a day without kindness."
+]
+},
+"skill/put-to-work | The leader gives them a job, whichever it is": {
+"man": [
+"I see. Consider it done.",
+"Fine. I want no thanks afterwards.",
+"You may go. I understood you the first time.",
+"Is that all? Then step aside.",
+"If I have company there, warn them about me.",
+"I accept. Do not call it a favour.",
+"Good. I would rather be busy than befriended."
+],
+"woman": [
+"I see. And who else refused?",
+"You chose correctly. No speech, please.",
+"I will do it. I will not chat.",
+"When it is finished, I leave without goodbyes.",
+"I will begin when you have left.",
+"If they sing while we work, I walk out.",
+"Did you choose me because I never complain? I do."
+]
+},
+"skill/sent-on-a-quest | Put in the squad, whatever they are good at": {
+"man": [
+"I see. When do we leave?",
+"I sleep apart from the others. Arrange it.",
+"I prefer strangers. They expect nothing of me.",
+"Put someone quiet beside me on the road.",
+"You may inform the squad. They need not cheer.",
+"I will come. Do not expect us to bond.",
+"Good. The people here were growing familiar."
+],
+"woman": [
+"Finally. Some distance from this place.",
+"If anyone will miss me, I needn't hear it.",
+"Must we all sit round one fire out there?",
+"You may go. I have packing to do.",
+"Nobody shares my blanket, however cold it gets.",
+"I see. You want me with you. Agreed.",
+"If I am wounded, no tears over me."
+]
+},
+"skill/everyday-remark | Now and then, in the fort": {
+"man": [
+"Nine paces. Yesterday they stood at eight.",
+"I burned the letters. I still know them.",
+"I see. They have started hugging here.",
+"Stop humming near me.",
+"They think I am shy. I am not.",
+"I want a better bolt on my door.",
+"Why must they touch people when they talk?",
+"They expect a man to thaw eventually. I won't."
+],
+"woman": [
+"I trusted one person. That was sufficient.",
+"They want me to smile more. I have declined.",
+"Move your chair. Further.",
+"I dreamt of someone. I was not pleased.",
+"I used to laugh loudly. I remember the sound.",
+"Somebody wrote me a poem. I returned it.",
+"Nobody is to celebrate my birthday. Is that clear?",
+"I hope it snows. People stay in their rooms."
 ]
 }
 },

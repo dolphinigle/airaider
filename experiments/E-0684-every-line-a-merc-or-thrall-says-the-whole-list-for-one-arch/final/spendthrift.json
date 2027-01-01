@@ -305,12 +305,26 @@
 "man": [
 "Who needs bandages? I got the expensive ones.",
 "Careful out there. I owe half of you supper!",
-"It could get rough. Borrow anything of mine."
+"It could get rough. Borrow anything of mine.",
+"Take my lucky coin today. I'd only spend it.",
+"It might get rough, so I've packed pudding.",
+"If it gets nasty, run! I'll replace whatever you drop.",
+"Somebody might get hurt. I should've got us all helmets!",
+"Mind yourselves! I've booked a fiddler for when we're back.",
+"If it goes badly, the cook gets my marbles.",
+"Will it hurt much? I've only ever hurt my purse."
 ],
 "woman": [
 "Do be careful! I can't buy another you.",
 "Could get nasty. I spent my shield money on cushions.",
-"Duck, please. I've got presents for you all."
+"Duck, please. I've got presents for you all.",
+"Keep your heads on! I've ordered hats for all of you.",
+"I'd give my best lamp to have us all home safe.",
+"Is there time to order us better shields?",
+"I've brought splints, in case. They're rosewood!",
+"When I'm nervous I get generous. Who likes marzipan?",
+"If we all come through unhurt, I'm hiring a boat!",
+"Watch yourselves! I'll forget whatever you owe me."
 ]
 },
 "out/Somebody will likely get hurt": {
@@ -329,12 +343,26 @@
 "man": [
 "Whoever gets hurt can have my feather pillow. Keep it!",
 "If it's me, bring grapes. The dear ones.",
-"Honey cakes in bed for whoever it is. A week's worth!"
+"Honey cakes in bed for whoever it is. A week's worth!",
+"Somebody's getting hurt today. Get them the dearest healer in town!",
+"It could be any of us. I've never felt less like shopping.",
+"If it's you, I'll get you a bell to ring.",
+"I've left the healer a deposit. We all know why.",
+"Somebody will be carried home. I ordered the softest stretcher.",
+"I wish hurt came in small change. We could split it.",
+"Let me be the one. I'm always first to pay up!"
 ],
 "woman": [
 "Please, not you. I've just chosen your birthday present.",
 "If it's me, read me the pedlar's list in bed.",
-"Somebody's getting hurt. I'd sell my silver mirror to stop it."
+"Somebody's getting hurt. I'd sell my silver mirror to stop it.",
+"If it's me, I want the embroidered bandages.",
+"If it's me, don't send flowers. Send cake!",
+"If I'm hurt, put my lamps round the bed. All lit!",
+"If it's you, you'll have a nurse day and night. Two!",
+"Which of us is it? I'd bribe the gods to say.",
+"I left the temple everything I had. Somebody'll still be hurt.",
+"Cry all you like if you're the one. I've forty hankies!"
 ]
 },
 "out/A hard quest | One of the hard ones on the board": {
@@ -365,24 +393,52 @@
 "man": [
 "I'm just right for this. Drinks on me!",
 "They called me a useless lad. This job's made for me!",
-"My kind of job! I'd have done it for free."
+"My kind of job! I'd have done it for free.",
+"This one suits me! I'm worth every copper today.",
+"They need just what I've got! Have some, everybody!",
+"Just my sort of job! I'm having a plaque made.",
+"At last, something I didn't waste my wages learning!",
+"Lean on me today. I've got plenty to go round!",
+"A job just for me! It feels like my birthday.",
+"I'm perfect for this. I wish everyone I owe could see!"
 ],
 "woman": [
 "Finally, I'm worth what you spend on me!",
 "This job fits me like a made-to-measure glove!",
-"I can be generous with what I know today. Ask me!"
+"I can be generous with what I know today. Ask me!",
+"I'm just what this job needs! Use me up!",
+"It suits me perfectly. I'm ordering myself a medal. Gold!",
+"A job in just my size! I never find those.",
+"Me, the sensible choice! Can I have that in writing?",
+"I'm good for this one. I'm never good for a loan!",
+"They said I'd wasted my youth. Look who's needed now!",
+"This job's so me! I'd like two more the same."
 ]
 },
 "out/It worries me | They're bad against this": {
 "man": [
 "All that training I paid for, useless on these!",
 "You'll get poor value from me today. Sorry.",
-"Stay close on this one? I'll treat you after."
+"Stay close on this one? I'll treat you after.",
+"Everything I've got is wrong for this. Even the new things!",
+"I don't suit this job. I hate being a bad bargain.",
+"I've got nothing they'd mind. I feel so poor!",
+"I'm so wrong for this, I've gone off shopping.",
+"I can't beat these, and I can't treat them either.",
+"Wrong job for me. I'll make it up in cheese!",
+"Somebody lend me some luck for this. I'm right out."
 ],
 "woman": [
 "I'm hopeless against these. Can I hire you?",
 "Does anyone sell what I'd need for this job?",
-"This job's wrong for me, and no purse will fix it."
+"This job's wrong for me, and no purse will fix it.",
+"This job doesn't suit me at all. Can we exchange it?",
+"I'll give it all I've got, and they'll hardly notice.",
+"I always bring too much. Today I'm not enough.",
+"Why did it have to be these? I feel like loose change.",
+"I'm a luxury on this job. You needed something useful.",
+"I said yes too fast again. This job's beyond me!",
+"We should've packed a spare me, a tougher one, for this."
 ]
 },
 "out/The client wants my skill | An odd job, just right for them": {
@@ -437,12 +493,26 @@
 "man": [
 "How much are fighting lessons? Can I have one now?",
 "I own a fine book on fighting. Never opened it.",
-"I can't fight! Can we hire somebody? I'll chip in!"
+"I can't fight! Can we hire somebody? I'll chip in!",
+"I'm no fighter. May I hold everybody's purses?",
+"I've never hit a soul. I've only tipped them.",
+"I can't fight. This lucky charm had better work!",
+"Fighting's the one thing I never splashed out on.",
+"Me, fighting? I can't even argue with a price!",
+"Duck, then swing? Or swing, then duck? I only know shopping.",
+"Real fighting? I only ever backed wrestlers at the fair."
 ],
 "woman": [
 "I can haggle. Does that work on swords?",
 "Never learned to fight. I spent the fees on dancing.",
-"My only battles were over the last bolt of silk."
+"My only battles were over the last bolt of silk.",
+"I can't fight! Do they take gifts?",
+"I gave my fighting teacher a clock and never went back.",
+"I'm no fighter. Who'll guard me for a fruit tart?",
+"I only joined the fencing school for the lovely badge.",
+"I've never been in a fight. Just in debt.",
+"I'd much rather treat them to lunch than fight them.",
+"Not a fighter, me! I'll hide behind something expensive."
 ]
 },
 "out/A job for my own people": {
@@ -1645,24 +1715,52 @@
 "man": [
 "That's supper earned! I'm thinking roast duck.",
 "We won! I'm already spending it in my head.",
-"Anyone fancy honey cakes later? My treat!"
+"Anyone fancy honey cakes later? My treat!",
+"We did it! I want trumpets next time. Hired ones.",
+"That's one fight won. Did they drop something pretty?",
+"Won already? That was a bargain!",
+"We won! I owe each of you a pear tart.",
+"I love winning! How many more can we have?",
+"Good work, all! I'd raise your wages if I could.",
+"They're down! I'll be unbearable in the shops tomorrow."
 ],
 "woman": [
 "My purse will be so pleased with us.",
 "Oh good, now I can pay back the baker.",
-"Remind me to save some this time. Please."
+"Remind me to save some this time. Please.",
+"We won! Somebody pinch me, then lend me a coin.",
+"There, that's my bath oil earned!",
+"Well fought! You've all earned something with cream in it.",
+"That's won! I might even pay somebody back early.",
+"We won! It's given me such an appetite for shopping.",
+"Done! Who's counting our winnings? Not me!",
+"We won! I feel like ordering for the table."
 ]
 },
 "after/Nobody was hurt": {
 "man": [
 "No healer to pay? Then we're having oysters!",
 "All of us unhurt! I'd have paid anything for that.",
-"All those bandages I bought, and nobody needs one! Wonderful!"
+"All those bandages I bought, and nobody needs one! Wonderful!",
+"Nobody's hurt! That's better than finding a purse.",
+"Everybody's fine? Then let's open the emergency fudge!",
+"Not one bruise! You're the best things I've got.",
+"Nobody hurt! That charm seller deserves a big tip.",
+"All of us, and no breakages! Lovely!",
+"Nobody's hurt! I was ready to pawn my kite.",
+"Unhurt, the lot of us! Who fancies roast chestnuts?"
 ],
 "woman": [
 "All of us safe! Pick a colour, I'm getting ribbons!",
 "Not a bruise? I was so worried! I've no savings!",
-"Look at you, all good as new!"
+"Look at you, all good as new!",
+"No one's hurt! I'll light a candle. The big beeswax one!",
+"Look at us, not a dent! Still in our wrapping!",
+"Nobody bled! I can stop promising the gods a goat.",
+"All unhurt! I want to wrap you all in velvet.",
+"Not even a grazed knee! We could've come in silk slippers.",
+"Everybody's safe! Now I can enjoy being broke.",
+"You're all unhurt! Who can I treat? Quick, who's nearest?"
 ]
 },
 "after/Over quickly": {
@@ -1693,36 +1791,78 @@
 "man": [
 "What do you fancy, {n}? Anything at all. Just keep talking.",
 "Don't fret about the cost, {n}. Just breathe.",
-"Hold on, {n}. I'd sell all my things for you."
+"Hold on, {n}. I'd sell all my things for you.",
+"I've got you, {n}. We'll use every bandage we have.",
+"Whatever you owe me, {n}, forget it. Just stay.",
+"Here's my lucky coin, {n}. Hold it tight.",
+"{n}, I'll wake every healer in the land. Keep breathing.",
+"What do you need, {n}? I'll get it. I'll get it.",
+"I want so many things, {n}. Right now, just you breathing.",
+"Don't shut your eyes, {n}. Ask me for something silly."
 ],
 "woman": [
 "Don't you dare go, {n}. I've got your present hidden.",
 "{n}, listen. We're going to the fair, you and me.",
-"Use my good hankie, {n}. Never mind the lace."
+"Use my good hankie, {n}. Never mind the lace.",
+"{n}, look at me. What colour shall we have your room?",
+"Bleed on my coat, {n}. It was only ever a coat.",
+"Hush, {n}. You're having feather pillows tonight, no arguing.",
+"I've hardly started spoiling you, {n}. Don't go.",
+"Is it bad, {n}? I've got plum brandy. The good one.",
+"I'm not leaving you, {n}. Not for all the shops there are.",
+"{n}, I've a list of treats for you. Stay and hear it."
 ]
 },
 "after/I got hurt": {
 "man": [
 "Down I went, with wages still unspent! Awful.",
 "I'm up. Who sells a really soft bed?",
-"Is healing dear? I've already spent this month's."
+"Is healing dear? I've already spent this month's.",
+"Ouch! I'd like to take that blow back and exchange it.",
+"I'm on my feet. Somebody stand me a hot pie.",
+"I lay there making my will. It's mostly kites.",
+"That hurt! I'm hiring a nurse with a nice voice.",
+"I'm up, but I'm wobbly. Could we hire a chair?",
+"Did I drop my marbles when I fell? Count them!",
+"They flattened me! All that fancy padding did nothing!"
 ],
 "woman": [
 "I'm up! Did my purse fall out?",
 "Ow! Proper armour first, then hats. Hold me to that.",
-"Down I went, and I'd never collected my parcel!"
+"Down I went, and I'd never collected my parcel!",
+"I'm up, I'm up! Who's got something sweet?",
+"That hurt! I want a walking stick with a carved duck.",
+"I'm standing again. I deserve a week by the sea.",
+"Down I went, and I'd been saving one last sugar plum!",
+"Lend me a bandage? I'll give you three back!",
+"This hurts more than an empty purse. And I know those.",
+"I don't want hitting like that again. Who do I pay?"
 ]
 },
 "after/It was very close | Nearly fell": {
 "man": [
 "Too close! And I've got a lamp on order!",
 "I'm done saving the good cheese. That scared me.",
-"That was almost me! Who'd have settled my bills?"
+"That was almost me! Who'd have settled my bills?",
+"I nearly fell there! My legs are completely spent.",
+"Phew, still standing! I want a hug, and then pancakes.",
+"That was close. I'm flying all my kites tomorrow.",
+"I had nothing left there. Usually that's only my purse.",
+"They nearly had me. I'd pay double for a quiet afternoon.",
+"Was that luck? I thought I'd used all mine up.",
+"That was close! I haven't even tried the new jam yet."
 ],
 "woman": [
 "I'm trembling! I need something pretty to hold.",
 "That close? I'm buying a lucky charm. Two!",
-"That was almost me! I'd only just found the perfect teapot."
+"That was almost me! I'd only just found the perfect teapot.",
+"I almost went down! Somebody count my fingers, and my rings.",
+"I only just stayed up. I'm sleeping in the good sheets.",
+"I only just kept my feet. They deserve a rose footbath!",
+"Too near! Can we hire somebody to stand there?",
+"I was almost finished! And I've never even owned a swan.",
+"I need sugar. Lots of sugar. They almost had me!",
+"Whoever was watching over me gets flowers! That was close!"
 ]
 },
 "after/Barely standing | On their last strength": {
@@ -1741,24 +1881,52 @@
 "man": [
 "Their leader, and I did it! I'm ordering a statue.",
 "Their leader's finished. I feel rich, and I'm not!",
-"I felled their leader! Now I really must buy a horse."
+"I felled their leader! Now I really must buy a horse.",
+"Their leader fell to me! Put my wages up!",
+"That was their leader! Ooh, I want my name on a boat!",
+"Their leader? Oh dear, I got carried away again!",
+"I always leave the last cake for somebody. Not their leader!",
+"Is there a reward for their leader? I got them! Me!",
+"I dropped my purse, and then I dropped their leader!",
+"Who had a bet on me? Collect! I got their leader!"
 ],
 "woman": [
 "Me, the one with all the parcels! I beat their leader!",
 "Their leader's beaten! Come here, you're all having new gloves.",
-"I stopped their leader! I'm shaking, somebody hold my new bracelet."
+"I stopped their leader! I'm shaking, somebody hold my new bracelet.",
+"I did it! Their leader! Who laughs at my lamps now?",
+"Me! Their leader! I'd better get a grander chair.",
+"All those years of bad bargains, and I got their leader!",
+"I let everything slip through my fingers. Not their leader, though!",
+"I never could settle for second best. I got their leader!",
+"That last blow was mine! Their leader never saw such extravagance!",
+"Let the moneylender hear this! I brought down their leader!"
 ]
 },
 "after/Torv did most of it": {
 "man": [
 "You did nearly all that, {n}! What's your favourite pudding?",
 "I'm ordering {n} a medal for all that. With ribbon!",
-"After all that, {n}, you're not walking. I'll hire a donkey!"
+"After all that, {n}, you're not walking. I'll hire a donkey!",
+"{n}, you did most of that! Name a cheese, it's yours.",
+"I feel like I got in free, {n}. You did the lot!",
+"You fought like ten, {n}! I'll stand you ten suppers.",
+"Most of that was {n}. Can we order another one?",
+"{n} did the work for all of us! Hammock for {n}!",
+"You did so much, {n}! I'm sending you on a holiday.",
+"Where do you get all that strength, {n}? You did everything!"
 ],
 "woman": [
 "You did the lot, {n}! What are you saving up for?",
 "{n} worked hardest by miles. Somebody help me choose their present!",
-"I hardly helped, {n}! I'll get you some good bath salts."
+"I hardly helped, {n}! I'll get you some good bath salts.",
+"{n} did the lot! They get the biggest slice, always.",
+"You do the fighting, {n}, and I'll do the treating. Deal?",
+"You did nearly all that, {n}! I'll hire somebody to fan you.",
+"You did all that, {n}, and never asked for a thing!",
+"All that was you, {n}! Would you like a pony?",
+"{n} gave ten times their share there. I'm so impressed!",
+"I hardly used a thing, {n}! You did all the fighting."
 ]
 },
 "after/Torv felled one after another": {
@@ -1813,12 +1981,26 @@
 "man": [
 "That was top quality! You should've fallen over!",
 "My finest hit! Can I have it back?",
-"Still up? I spent everything I had on that!"
+"Still up? I spent everything I had on that!",
+"I'd win a ham for that hit. They didn't even wobble!",
+"They took my best hit and wanted more. I like them!",
+"My best hit ever, and I got nothing back for it!",
+"That was a hit for special occasions! They hardly noticed.",
+"Wasn't that hit gorgeous? Why were they still standing?",
+"I'll never hit like that again. I just gave it away!",
+"That perfect hit deserved a crowd. And a quicker fall!"
 ],
 "woman": [
 "My best hit! What are you made of? Is it dear?",
 "I gave you the best I had! Say thank you!",
-"Not even for a perfect one? You're hard to please."
+"Not even for a perfect one? You're hard to please.",
+"That was my good hit! I'd been saving it!",
+"What a hit! They wore it better than I'd like.",
+"Still up, after that hit? They must have very good boots!",
+"I couldn't hit better for a hundred gold. Still they stood!",
+"That hit was a present! They hardly looked at it.",
+"I'd have framed that hit! They just carried on fighting.",
+"Hello? That hit was perfect! Some people don't know quality."
 ]
 },
 "after/Worn down at last | Poison, fire or bleeding did it": {
@@ -1909,24 +2091,52 @@
 "man": [
 "Run! I'll pay for whatever we drop!",
 "They can have my wages! Run!",
-"Quick, move! I'm not dying before payday!"
+"Quick, move! I'm not dying before payday!",
+"Leave the bags! We'll get new ones! Run!",
+"Run! I'll hire us horses at the first stable!",
+"It's not worth it, not at any price! Run!",
+"We've lost! Throw them your coins and run!",
+"Faster! I've run from bigger bills than this!",
+"Move, move! Supper's on whoever's last!",
+"Is there a coach? A cart? A goat? Just run!"
 ],
 "woman": [
 "Come away! There's nothing here I want! Run!",
 "Run! Run like the landlord's coming!",
-"Go, go! I wouldn't trade one of you for winning!"
+"Go, go! I wouldn't trade one of you for winning!",
+"Run! Leave my trunk, leave it!",
+"They win, they can keep the change! Run!",
+"I lose everything, but I'm not losing you! Run!",
+"Don't stop to pick things up! That means me! Run!",
+"Oh, my good shoes! Never mind! Run!",
+"This way! I'm good at leaving in a hurry! Go!",
+"Run now! We'll be sorry about it over cake!"
 ]
 },
 "home/A good quest": {
 "man": [
 "All of us whole! Supper's on me tonight!",
 "Do they sell fireworks near here? We won!",
-"What a day! I'm ordering a cake. A tall one."
+"What a day! I'm ordering a cake. A tall one.",
+"We won! I'm hiring a juggler!",
+"All safe, and we won! I feel like tipping somebody.",
+"We won! Let's get a longer table and invite everyone.",
+"I'd saved a bit in case somebody got hurt. Hooray!",
+"Not a limp among us! Dancing tonight, I'll hire the hall!",
+"I was so careful today! With myself, not my purse.",
+"We won! I'm so happy I could pay a bill!"
 ],
 "woman": [
 "We won! Ribbons for all of us!",
 "We did so nicely! Is the market still open?",
-"Not a healer's bill among us! Oh, well done!"
+"Not a healer's bill among us! Oh, well done!",
+"We won! Does everybody like oysters?",
+"Everybody's fine! Oh, I could kiss the tax collector!",
+"We won! I'll need a shelf for our trophies.",
+"Nobody's hurt, so we can eat the sickroom grapes!",
+"Hot baths for us winners! With rose petals!",
+"They said I'd come to nothing. I came home a winner!",
+"All of us back safe! I'm leaving the temple something big."
 ]
 },
 "home/We won, but it cost us": {
@@ -1945,12 +2155,26 @@
 "man": [
 "We lost? I've already spent my share!",
 "Oh, I hate this. I'd promised people a feast.",
-"Hot pies all round. We lost, we need them."
+"Hot pies all round. We lost, we need them.",
+"So we get nothing? Who'll lend me supper?",
+"We lost! Do we have to give the advance back?",
+"I'm not used to coming home with nothing. It's horrid.",
+"We lost, with all our lovely new gear!",
+"They won, we lost, and I still tipped the ferryman.",
+"No wages, then? Oh. I'd been so good about waiting.",
+"Well, we lost. Porridge is nice. I've heard porridge is nice."
 ],
 "woman": [
 "We lost. Somebody hide my purse.",
 "I'd ordered curtains on the strength of this job!",
-"You'll all say I should've saved. We lost, I know!"
+"You'll all say I should've saved. We lost, I know!",
+"I feel awful. I'd rather lose my purse than a job.",
+"We lost, so it's turnips. I'll get fancy salt.",
+"All that way, and we lost! Not even a souvenir.",
+"I'd written such a nice list. I'll fold it up.",
+"We lost. I'll sell some lamps if we're short.",
+"I can laugh off a debt. Losing, I can't.",
+"We let that client down. I'm sending them a fruit basket."
 ]
 },
 "home/We turned back in time": {
@@ -2029,60 +2253,130 @@
 "man": [
 "{n}, take some of my share. You did the fighting.",
 "You did most of it, {n}! Dinner's mine to pay.",
-"Fireworks for {n}! All that fighting!"
+"Fireworks for {n}! All that fighting!",
+"{n} did the lion's share! Somebody get them a lion.",
+"You fought for all of us, {n}! Choose a present. Big!",
+"I barely got a turn, {n}! You were so generous.",
+"All that fighting on one breakfast, {n}? Have mine tomorrow!",
+"Who makes statues? {n} did nearly all the fighting!",
+"{n} did the fighting, so I'm carrying their shopping. For weeks!",
+"I never save a thing, {n}. Today you saved me the fighting!"
 ],
 "woman": [
 "{n} fights like I spend. Nothing held back!",
 "I hardly fought, {n}. You did. Now I owe you!",
-"So much fighting, {n}! The herb seller has a heavenly balm."
+"So much fighting, {n}! The herb seller has a heavenly balm.",
+"{n} did most of the fighting. I'm naming a lamp after them!",
+"Who taught you, {n}? You fought them all! I want lessons.",
+"You must be starving after that fight, {n}. Goose or duck?",
+"{n} did the fighting. I clapped till I lost a ring!",
+"Somebody run {n} a bath with rose oil! They fought for everyone.",
+"Fancy me having strength left over! {n} did all the fighting.",
+"The rest of us were just trimmings, {n}! That was your fight."
 ]
 },
 "home/Torv took the blows for us": {
 "man": [
 "I'm usually the one who pays, {n}. Not today.",
 "You took all those blows, {n}! I'm ordering you thicker armour.",
-"I love giving, {n}. Being shielded makes me quite shy."
+"I love giving, {n}. Being shielded makes me quite shy.",
+"Do they hurt, {n}, all those blows? I'll get fancy ointment!",
+"You gave too much, {n}. People always say that to me!",
+"{n} took our blows, so they carry nothing. I'll hire porters!",
+"You could've shared those blows, {n}. I share everything!",
+"I was busy guarding my purse, and {n} was guarding me!",
+"Who'll help me spoil {n}? They were our wall out there!",
+"{n} got battered keeping us safe. My new hammock's theirs!"
 ],
 "woman": [
 "{n}, nobody's ever spent so much on me. Those blows!",
 "Does {n} like figs? They took every blow for us!",
-"I feel spoilt, {n}. You took my share of the blows!"
+"I feel spoilt, {n}. You took my share of the blows!",
+"You can't just give yourself away like that, {n}! I worry.",
+"{n} took the blows for us. Their healer's bill is mine!",
+"How many blows was that, {n}? You'll get a cake for each.",
+"Whatever {n} wants this week, say yes! They shielded all of us.",
+"Behind {n}, I felt like the good china, all safely packed!",
+"Every thump meant for me landed on {n}. I've gone off cake.",
+"Shielding us like that, {n}! And they call me reckless!"
 ]
 },
 "home/What a moment Torv had": {
 "man": [
 "I'd have paid good silver to see that, {n}!",
 "My tailor's going to hear all about that, {n}!",
-"That thing {n} did! I'm paying for a song about it."
+"That thing {n} did! I'm paying for a song about it.",
+"{n}, I dropped my purse when you did that!",
+"I want {n} doing that on a teapot!",
+"Do they teach that, {n}? I'll sign up today!",
+"I'd swap all my marbles to do what {n} did!",
+"{n} was better than the fire eaters! And I've tipped plenty.",
+"I'm ordering you a crown for that, {n}. A small one.",
+"I've wasted a fortune on shows, {n}. You were free!"
 ],
 "woman": [
 "I'm having that fight painted, {n}!",
 "{n}, people would throw money at that! I nearly did.",
-"I've been to all the fairs, {n}. Never seen that!"
+"I've been to all the fairs, {n}. Never seen that!",
+"What you did, {n}! I threw my good gloves in the air.",
+"{n}, that was better than opening a parcel!",
+"I shouted for an encore, {n}! In the middle of a fight!",
+"What do you call that, {n}? I'm having it engraved!",
+"That was pure extravagance, {n}! I loved it.",
+"Somebody get {n} a cape! You can't do that without one.",
+"How do I top that, {n}? I only own a trumpet!"
 ]
 },
 "home/I'm hurt": {
 "man": [
 "Ow! Healer! Anything stronger? I'll pay double!",
 "Not the cheap thread, healer, I beg you.",
-"Can I owe the healer? I'm bleeding, and I'm broke."
+"Can I owe the healer? I'm bleeding, and I'm broke.",
+"Healer! I've a lovely tin of biscuits for you!",
+"I'm hurt, healer. Can I have a bed with a view?",
+"It hurts! Even shopping wouldn't help. Get the healer.",
+"I'm losing blood faster than wages. Healer!",
+"Healer, use the good ointment. I'll go without pudding.",
+"I need stitches. Can they be blue?",
+"Somebody take my purse and walk me to the healer."
 ],
 "woman": [
 "Healer, please! And some figs!",
 "Don't scold me about savings now. Fetch the healer!",
-"It hurts. I'd trade all my pretty things for a healer."
+"It hurts. I'd trade all my pretty things for a healer.",
+"Ow, ow! Healer! Do you take lamps?",
+"I'm wounded. I want visitors and pastries, but the healer first.",
+"A healer! Is there one free? I'll take them!",
+"I'm hurt. Don't let me order things with a fever!",
+"Healer! I'd give up ten parties not to feel this.",
+"Healer, I'm in pain. Don't be stingy with the poppy syrup!",
+"I don't even want cake. It must be bad. Healer!"
 ]
 },
 "home/Torv is hurt": {
 "man": [
 "Take my new pillow, {n}. Bleed on it, I don't mind.",
 "Healer for {n}! I'll tip double!",
-"The healer's coming, {n}. Tell me what you'd like from town."
+"The healer's coming, {n}. Tell me what you'd like from town.",
+"{n}'s bleeding! Healer! Use my bandages, use all of them!",
+"Poor {n}. I'd take that wound off them at any price.",
+"Nearly at the healer, {n}. Then custard. Bowls of it.",
+"The healer can name their price, {n}. I'll find it.",
+"Clear the way for {n}! Healer, spare no expense!",
+"You'll want for nothing, {n}. Healer, they're here, they're hurt!",
+"Don't look at the wound, {n}. Think of the sweet stall. Healer!"
 ],
 "woman": [
 "Poor {n}! Healer first, then grapes.",
 "Get {n} the best healer! Put it on my account.",
-"Hold on, {n}. We're going to the spring market, remember?"
+"Hold on, {n}. We're going to the spring market, remember?",
+"Healer for {n}! Bring everything you've got!",
+"{n}'s hurt! I'll pawn my trumpet if we need herbs.",
+"{n} needs the healer and clean sheets. Take my linen ones!",
+"Get the healer! My bills can wait, {n} can't!",
+"I hate seeing {n} hurt. I'd empty every shop for them.",
+"What does {n} need, healer? Write me a list!",
+"{n}'s wounded. I won't spend a copper till they're well."
 ]
 },
 "home/I nearly died": {
@@ -2113,12 +2407,26 @@
 "man": [
 "The whole pay! What a lovely three days we'll have!",
 "Who needs new boots? We got all of it!",
-"Full pay! There's a man selling a parrot, you know."
+"Full pay! There's a man selling a parrot, you know.",
+"All of it! Hold it for me. No, give it back!",
+"Full pay! I can look the baker in the eye!",
+"The full pay! Isn't it heavy? It won't be for long.",
+"Every copper they promised! Let's send them a cake.",
+"Full pay! Shall we get a fountain?",
+"Every last coin! My hands are itching already.",
+"It's all there? I'll put a bit by. A tiny bit."
 ],
 "woman": [
 "They handed over all of it! I do love that clinking.",
 "All our pay! Quick, what do you all need?",
-"Full pay! I could settle my debts. Or get a swing."
+"Full pay! I could settle my debts. Or get a swing.",
+"The full pay! Can we reach the shops before they shut?",
+"All of it! I'll be rich for days and days!",
+"They didn't haggle over a single copper! My sort of people.",
+"Full pay! It's the good butter from now on.",
+"We got the lot! I'll need a bigger purse.",
+"All our pay! I'm writing to everybody I owe. Tonight!",
+"The full amount? Gorgeous! Who'll go halves on a pony?"
 ]
 },
 "home/Part of the pay": {
@@ -3827,6 +4135,88 @@
 "Usually I'm the one who owes. This feels lovely!",
 "Where's the gold now? No, don't say.",
 "Was I really that expensive? Oh, I am pleased!"
+]
+},
+"skill/own-page | On their own page, whatever they are good at": {
+"man": [
+"Guess what I nearly bought! Go on, guess!",
+"Could you lend me two coppers till payday?",
+"Smell my wrist! Cedar and pepper, from a tiny bottle.",
+"Hide my purse for me? I'll only beg twice.",
+"My brother calls me a leaky bucket. Am I?",
+"If I start describing a rocking horse, walk away.",
+"Would you go halves on a sundial with me?"
+],
+"woman": [
+"There you are! I've got you a present. Somewhere.",
+"Do you haggle? I always feel too sorry for them.",
+"You never treat yourself. It worries me.",
+"I'm saving up, and it's horrible. Talk to me!",
+"What would you buy with a hundred gold? Quick!",
+"Girls I grew up with own houses. I've got lamps!",
+"Hold out your hands! No, wider than that!"
+]
+},
+"skill/put-to-work | The leader gives them a job, whichever it is": {
+"man": [
+"Perfect, I owe people! When do I start?",
+"Could I have the wages first?",
+"Don't let me do the buying for it. Really.",
+"I'll bring pastries on the first day!",
+"Right away! Working's the only thing that keeps my purse shut.",
+"I'll need a cushion. I've seen a marvellous one!",
+"Can I use the nice tools? The really nice ones?"
+],
+"woman": [
+"Oh good, I've just run out of everything!",
+"I'll work hard. There's a lute I'm in love with.",
+"Yes! But I'm having fresh flowers where I work.",
+"I'd do it for free! No, wait, I can't.",
+"Tell me what it needs and I'll order two!",
+"Will I get dirty? I'll order the nice soap, then!",
+"Now I've a reason to get that fancy lunch basket!"
+]
+},
+"skill/sent-on-a-quest | Put in the squad, whatever they are good at": {
+"man": [
+"I'm coming! Will there be stalls on the road?",
+"Supper on the road is on me!",
+"I'll pack light. I'll want the room coming home.",
+"Are we staying at an inn? The good sort?",
+"I'm a bit nervous. I'll buy a charm before we leave.",
+"Me? Lovely! I'll get us all proper travel pillows.",
+"Who'll mind my purse? It's very light, I promise."
+],
+"woman": [
+"I'm scared. I'll order something nice to come home to.",
+"Do we share the loot? I've got plans!",
+"Somebody tell the toffee seller I'll be back!",
+"I'll go, but I'm not sleeping under a cheap blanket.",
+"Do I get an allowance for the road?",
+"At last, I can use my folding stool!",
+"Wonderful! I owe half the fort, and now I can settle."
+]
+},
+"skill/everyday-remark | Now and then, in the fort": {
+"man": [
+"I don't need a telescope. I don't. I do.",
+"Somebody here's never tasted figs. I'll fix that.",
+"Twelve coppers for a singing kettle! Who'd say no?",
+"Could I hire a band, just for an afternoon?",
+"I miss that painted drum. Why did I give it away?",
+"No more spending till the new moon. From tomorrow.",
+"Did I lend my last copper, or eat it?",
+"I gave a goose my last biscuit. It seemed so grateful."
+],
+"woman": [
+"Candles that smell of pears! Try the chandler by the mill.",
+"They taught me to keep accounts. I drew ducks on them.",
+"Does anybody want a birdcage? I got carried away.",
+"I can't bear it when a shopkeeper looks sad.",
+"Ooh, I could get everybody matching mugs!",
+"I hope nobody's bought that music box. I think about it.",
+"I'll read my bills tomorrow. They'll keep.",
+"I gave a beggar my lunch, and then the basket."
 ]
 }
 },

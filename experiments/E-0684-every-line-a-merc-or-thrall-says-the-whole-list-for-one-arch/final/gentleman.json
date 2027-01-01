@@ -180,7 +180,14 @@
 "man": [
 "Do shout if you're hurt. It isn't rude.",
 "This may turn a trifle unpleasant, my friends.",
-"My arm is yours, should you need it."
+"My arm is yours, should you need it.",
+"Should I snap at you out there, I apologise now.",
+"I'd like us all home in one piece.",
+"Has everybody made up their quarrels? Now's the time.",
+"I expect a few bruises. Nothing we can't bear politely.",
+"If you must fall back, go. I'll follow last.",
+"It sounds a little rough. Are we all quite well?",
+"They may not fight fairly. I still shall."
 ]
 },
 "out/Somebody will likely get hurt": {
@@ -194,7 +201,14 @@
 "man": [
 "If it must be someone, I'd gladly volunteer.",
 "Whoever's hurt, lean on me. I'd be honoured.",
-"I wish you'd all let me go ahead."
+"I wish you'd all let me go ahead.",
+"Nobody gets left behind. I promise you that.",
+"I've said my thank yous to everyone, just in case.",
+"I'm dreadfully worried about you all.",
+"Let me take the worst place. I'm asking nicely.",
+"I'll sit up all night with whoever it is.",
+"I've asked the healer to expect us. It seemed considerate.",
+"I shan't say farewell to any of you. I refuse."
 ]
 },
 "out/A hard quest | One of the hard ones on the board": {
@@ -215,14 +229,28 @@
 "man": [
 "Would it be boastful to say I'm ready?",
 "For once, I really must go ahead of you.",
-"Delighted to be of use!"
+"Delighted to be of use!",
+"I do know how this one's done. Allow me.",
+"Lean on me today, all of you.",
+"How splendid to be the right man for once!",
+"Ask me whatever you like. I know this sort.",
+"I'd hate to show off, but I'm rather suited.",
+"Leave the worst of it to me, I insist.",
+"It suits me perfectly. I feel almost guilty towards them."
 ]
 },
 "out/It worries me | They're bad against this": {
 "man": [
 "Forgive me if I'm little use today.",
 "Might I ask for your help out there?",
-"I'm poorly suited to this. I'll try, of course."
+"I'm poorly suited to this. I'll try, of course.",
+"They'll hardly notice me, I'm afraid.",
+"I did promise to come, suited or not.",
+"I'd hate to be a burden to you all.",
+"Should I fail out there, I'll apologise to everyone.",
+"My usual way won't trouble them. What would you try?",
+"It's a poor match for me, I must admit.",
+"Do be patient with me on this one."
 ]
 },
 "out/The client wants my skill | An odd job, just right for them": {
@@ -257,7 +285,14 @@
 "man": [
 "Does one bow before hitting somebody?",
 "I've only ever shaken hands with strangers.",
-"Could someone show me how to strike? Gently, perhaps."
+"Could someone show me how to strike? Gently, perhaps.",
+"I've settled every quarrel by apologising. This one frightens me.",
+"Must one really strike first?",
+"Would somebody stand near me when it starts?",
+"They'll have practised. I've only ever practised my trade.",
+"I gave my promise before I thought about fighting.",
+"Show me where I'd be least in your way.",
+"Fighting was never in my lessons. Dancing was."
 ]
 },
 "out/A job for my own people": {
@@ -962,14 +997,28 @@
 "man": [
 "Good show, all of you.",
 "I do hope we weren't too rough with them.",
-"Pardon my shouting earlier. I got carried away."
+"Pardon my shouting earlier. I got carried away.",
+"That's settled, then. Is everybody fit to go on?",
+"Nicely done. Shall we move along?",
+"I never enjoy that part, but we did win.",
+"Our fight, I believe. After you, everyone.",
+"You were all splendid company in there.",
+"Let's leave this place as tidy as we can.",
+"Did I get in somebody's way? I do apologise."
 ]
 },
 "after/Nobody was hurt": {
 "man": [
 "My clean handkerchief can stay folded. Splendid.",
 "Nobody hurt? You would tell me, wouldn't you?",
-"I'm delighted to see you all so well."
+"I'm delighted to see you all so well.",
+"All of us unharmed! I could embrace you all.",
+"Not a single wound. How very considerate of them.",
+"Untouched, every one of us! Beautifully done.",
+"I'd feared for somebody. I'm happy to be wrong.",
+"No one to carry. What a blessing.",
+"Not one bruise to apologise for. I'm so pleased.",
+"Everybody's well? Then allow me a very happy sigh."
 ]
 },
 "after/Over quickly": {
@@ -990,21 +1039,42 @@
 "man": [
 "Do forgive me, {n}. I should've been nearer.",
 "Lean on me, {n}. It's no trouble at all.",
-"You needn't be polite, {n}. Shout if it hurts."
+"You needn't be polite, {n}. Shout if it hurts.",
+"Lie still, {n}. We'll all gladly wait for you.",
+"You fought nobly, {n}. Now let us help.",
+"Are you cold, {n}? Do say so.",
+"Stay with us, {n}. I'm asking you most earnestly.",
+"Small breaths, {n}. That's it. Beautifully done.",
+"You've nothing to apologise for, {n}. Nothing whatever.",
+"I'm afraid it's a nasty one, {n}. Bear with us."
 ]
 },
 "after/I got hurt": {
 "man": [
 "Do excuse me. I had to lie down.",
 "Only a trifling wound. Pray don't fuss.",
-"I'd be obliged for an arm to lean on."
+"I'd be obliged for an arm to lean on.",
+"Up again. I'm sorry to have worried you.",
+"Did I say anything improper while I was down?",
+"Whoever helped me up, I'm much obliged.",
+"It hurts a good deal, if I'm honest.",
+"I'm hurt, but I said I'd see this through.",
+"Would you walk a little slower for me?",
+"They felled me fairly. I can't complain."
 ]
 },
 "after/It was very close | Nearly fell": {
 "man": [
 "Goodness, that was a little too near.",
 "I nearly left without saying goodbye to anyone.",
-"Would you talk to me a moment? I'm rather shaken."
+"Would you talk to me a moment? I'm rather shaken.",
+"Still standing, I'm happy to say. Only just.",
+"I very nearly let you all down there.",
+"That was close. May I sit a moment?",
+"Oh dear. My knees are still trembling.",
+"They almost had me. Fine fighting, I must admit.",
+"I thought I was done for. I'm awfully glad I'm not.",
+"I held on. I'd promised to come home, you see."
 ]
 },
 "after/Barely standing | On their last strength": {
@@ -1018,14 +1088,28 @@
 "man": [
 "A moment's quiet for their leader, would you?",
 "I'd sooner have shaken hands with their leader.",
-"Job done. I never did catch their leader's name."
+"Job done. I never did catch their leader's name.",
+"Their leader's beaten. Let the others go in peace.",
+"It fell to me to end it. I'm sorry for them.",
+"Their leader fought well. I shall say so at home.",
+"I struck the last blow, but you all earned it.",
+"It's finished. Their leader won't trouble people again.",
+"I faced their leader fairly. I'm proud of that.",
+"Their leader's fallen. Somebody ought to bow. Allow me."
 ]
 },
 "after/Torv did most of it": {
 "man": [
 "My compliments, {n}. That was your victory.",
 "Take the best seat tonight, {n}. I'll stand.",
-"A round of applause for {n}, everyone!"
+"A round of applause for {n}, everyone!",
+"{n} carried the day. I'm full of admiration.",
+"How did you manage so many, {n}?",
+"Do catch your breath, {n}. We'll wait.",
+"I must work harder. {n} did my share too.",
+"Well fought, {n}! I was proud to be near you.",
+"Let {n} choose what we do next. It's only fair.",
+"We'd have been lost without you, {n}."
 ]
 },
 "after/Torv felled one after another": {
@@ -1060,7 +1144,14 @@
 "man": [
 "Did you see them stay up? I nearly applauded.",
 "Such courage, to fight on with that wound.",
-"My finest blow, and they wouldn't sit down. Remarkable."
+"My finest blow, and they wouldn't sit down. Remarkable.",
+"I thought that had settled it. My mistake.",
+"I don't believe I'll ever hit so well again.",
+"What a blow! I almost apologised for it.",
+"They took it standing. I do respect that.",
+"A clean, honest hit. I'm rather pleased with it.",
+"Was it very boastful to smile at that hit?",
+"My teachers would've liked that one. The enemy kept going!"
 ]
 },
 "after/Worn down at last | Poison, fire or bleeding did it": {
@@ -1116,14 +1207,28 @@
 "man": [
 "It's dreadfully rude, but run!",
 "The day is yours! Good day!",
-"We must be going! Do excuse us!"
+"We must be going! Do excuse us!",
+"After you! Quickly, now!",
+"We've lost! Run, all of you, I beg you!",
+"Is everybody with us? Don't stop!",
+"No shame in this! Off we go!",
+"I do hate to leave like this! Hurry!",
+"This way, everyone! Quick as you can!",
+"Never mind manners! Push past me!"
 ]
 },
 "home/A good quest": {
 "man": [
 "Not one of us badly hurt. How delightful!",
 "Good day! We won, and everyone walked home.",
-"We won! Shall I send the client our thanks?"
+"We won! Shall I send the client our thanks?",
+"Well done, all of you. It was beautifully fought.",
+"We won fairly, too. That pleases me most.",
+"It's done, just as we promised the client.",
+"I hope they bear us no grudge for winning.",
+"A very satisfactory outing, I must say.",
+"Three cheers for the squad! Do join in.",
+"Thank you for bringing us all home safely."
 ]
 },
 "home/We won, but it cost us": {
@@ -1137,7 +1242,14 @@
 "man": [
 "My sincere apologies. The job isn't done.",
 "We lost, I regret to say. They fought beautifully.",
-"Beaten, but we did wish them good day."
+"Beaten, but we did wish them good day.",
+"I promised we'd manage it. I'm ashamed.",
+"I'd like to apologise to the client in person.",
+"Not our finest day, I'm afraid.",
+"We lost fairly. I can live with that.",
+"I did shake on it, and still we failed.",
+"May we try again? I hate leaving things unfinished.",
+"I congratulated them. It was terribly hard to do."
 ]
 },
 "home/We turned back in time": {
@@ -1186,35 +1298,70 @@
 "man": [
 "{n}, you must leave some of the fighting to us.",
 "I kept offering to take a turn, {n}!",
-"The best chair is yours tonight, {n}. I insist."
+"The best chair is yours tonight, {n}. I insist.",
+"You must be exhausted, {n}. Do sit down.",
+"All the credit belongs to {n}, I assure you.",
+"I feel I owe you half my pay, {n}.",
+"Thank you, {n}. You worked hardest by far.",
+"Do let {n} through first, everyone. They've earned it.",
+"Was I any help at all, {n}? Be honest.",
+"If they praise me, {n}, I'll send them to you."
 ]
 },
 "home/Torv took the blows for us": {
 "man": [
 "I was raised to stand in front, {n}. Forgive me.",
 "Such courage, {n}. I shan't forget it.",
-"Next time, {n}, I insist on taking the blows."
+"Next time, {n}, I insist on taking the blows.",
+"Does it hurt badly, {n}? Take my arm.",
+"I'm in your debt, {n}, and I always pay.",
+"Make way for {n}, everyone. They've been knocked about.",
+"How can I ever thank you properly, {n}?",
+"I ought to have stopped you, {n}. I'm sorry.",
+"Whatever you need tonight, {n}, do call me.",
+"{n} never once complained. I'd have said ouch."
 ]
 },
 "home/What a moment Torv had": {
 "man": [
 "{n}, that was astonishing! I quite forgot my manners.",
 "Bravo, {n}! I'd have applauded, but my hands were full.",
-"Extraordinary, {n}. Simply extraordinary."
+"Extraordinary, {n}. Simply extraordinary.",
+"Did everybody see {n}? I'm still quite breathless.",
+"My warmest congratulations, {n}!",
+"{n}, I shouted hurrah. I never shout.",
+"I've never seen the like, {n}. However did you?",
+"Somebody should write down what {n} did. I shall.",
+"{n}, may I ask who taught you that?",
+"I gasped aloud, {n}. I do beg your pardon."
 ]
 },
 "home/I'm hurt": {
 "man": [
 "Is the healer free? I don't mind waiting.",
 "A slight wound. Well... perhaps not so slight.",
-"Do excuse the blood. I need a healer."
+"Do excuse the blood. I need a healer.",
+"I'm wounded, I'm sorry to say. Where's the healer?",
+"Would somebody kindly walk me to the healer?",
+"It's getting worse. I really should see the healer.",
+"I'd hoped to hide it, but I need help.",
+"I've been hurt. Do see to the others, though.",
+"Healer, I'm in your hands. Be as rough as you must.",
+"A healer, if it isn't too much trouble. Soon."
 ]
 },
 "home/Torv is hurt": {
 "man": [
 "Healer, would you see {n} at once? I do apologise.",
 "Make way, if you'd be so kind! {n}'s hurt.",
-"{n}'s wounded. Please, let them go before me."
+"{n}'s wounded. Please, let them go before me.",
+"{n} needs a healer. I can't ask calmly any longer.",
+"Would somebody fetch the healer? {n} is in pain.",
+"Gently with {n}, everyone. They're badly hurt.",
+"I'll sit with you while the healer works, {n}.",
+"{n} says it's nothing. With respect, it isn't.",
+"I promised {n} a healer. Where are they?",
+"Hold the door! {n} is wounded!"
 ]
 },
 "home/I nearly died": {
@@ -1235,7 +1382,14 @@
 "man": [
 "The whole sum, as promised! What a courteous client.",
 "Our client kept their word. I'm so pleased.",
-"Full pay! Do take your shares before I take mine."
+"Full pay! Do take your shares before I take mine.",
+"Every coin they promised. That's how it's done.",
+"The full sum, and nobody had to ask twice.",
+"They shook on it, and they paid. Splendid!",
+"All our pay! Now I can settle my debts.",
+"Full pay. I do hope we deserved it.",
+"How refreshing to be paid properly!",
+"The whole amount! Allow me to treat everybody."
 ]
 },
 "home/Part of the pay": {
@@ -2230,6 +2384,51 @@
 "They were promised a full week, so I stayed one.",
 "By all means, lend me out again. I'm delighted to help.",
 "Was the gold fair? I'd hate them to feel overcharged."
+]
+},
+"skill/own-page | On their own page, whatever they are good at": {
+"man": [
+"Ah, there you are! How are you bearing up?",
+"Have I thanked you this week?",
+"You look tired. Do take my chair.",
+"They've started bowing to me. Teasing, I think.",
+"Tell me honestly, am I too formal with people?",
+"Is there anybody new I ought to welcome?",
+"Do sit with me. I've been saving you some cake."
+]
+},
+"skill/put-to-work | The leader gives them a job, whichever it is": {
+"man": [
+"Delighted to be asked.",
+"Then it's promised, and I'll see it through.",
+"Should I do it badly, do tell me frankly.",
+"Certainly. Whom should I thank for showing me around?",
+"I'll begin directly. One shouldn't dawdle when asked nicely.",
+"By all means. Shall I report to you afterwards?",
+"Not my first choice, I confess, but gladly."
+]
+},
+"skill/sent-on-a-quest | Put in the squad, whatever they are good at": {
+"man": [
+"You chose me? I'm most obliged to you.",
+"I shall be punctual.",
+"Whoever we meet, I'll greet them properly first.",
+"Allow me to carry something for the others.",
+"Who else is coming? I'd like to shake hands.",
+"A little nervous, I confess. But certainly, I'll come.",
+"Then I must say my goodbyes properly."
+]
+},
+"skill/everyday-remark | Now and then, in the fort": {
+"man": [
+"Who held that door for me? I never thanked them.",
+"I do miss getting letters.",
+"Would somebody teach me a really good insult?",
+"Two of us aren't speaking. Perhaps I could help.",
+"They tell me to shout more. I simply can't.",
+"I must write that thank you letter tonight.",
+"Do interrupt me, everyone. I go on so.",
+"Nearly broke a promise once. Dreadful feeling."
 ]
 }
 },

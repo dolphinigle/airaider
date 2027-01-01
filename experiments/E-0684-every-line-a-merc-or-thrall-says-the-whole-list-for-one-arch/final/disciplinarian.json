@@ -305,12 +305,26 @@
 "man": [
 "Did you all sleep? I need you sharp.",
 "No heroes today. Hold the line.",
-"Scared? So am I. Hold your place."
+"Scared? So am I. Hold your place.",
+"Close up! Gaps get people hurt.",
+"Check the straps of whoever's beside you. Now.",
+"This could go badly. Listen for my voice.",
+"Eyes up. Stop staring at your boots.",
+"It may get ugly. Eat something while we walk.",
+"I've seen sloppy squads come home smaller. Tighten up!",
+"Know who's on your left. Know who's on your right."
 ],
 "woman": [
 "When I shout down, you drop. Understood?",
 "I'm worried. That's why I'm shouting.",
-"Could get rough. Chatter ends here."
+"Could get rough. Chatter ends here.",
+"Anyone feeling ill? Say so now, not later.",
+"This could hurt. Watch each other, not just yourselves.",
+"I've a bad feeling. Everybody, tighten your straps.",
+"Be angry with me. Just stay careful.",
+"No showing off. I want you all in one piece.",
+"If you're hurt, say so. Hiding it means laps.",
+"Danger ahead. Walk like you mean it."
 ]
 },
 "out/Somebody will likely get hurt": {
@@ -329,12 +343,26 @@
 "man": [
 "If I go down, hold formation.",
 "I can stitch a wound. My hands are steady.",
-"Someone will bleed. Cry if you must."
+"Someone will bleed. Cry if you must.",
+"Let it be me. I know how to lie still.",
+"Two to carry, the rest keep guard. Remember that.",
+"If you're hit, lie down. That's allowed today.",
+"Somebody's getting hurt. I can't forbid it. I've tried.",
+"We all come home. Carried counts.",
+"I've taken wounds before. Keep talking. It helps.",
+"Look at each other. One of us will need you."
 ],
 "woman": [
 "Whoever falls, shout. I will come.",
 "Nobody blames whoever gets hurt. That's an order.",
-"Bandages on top of your packs. Now."
+"Bandages on top of your packs. Now.",
+"I hate this. All my rules, and somebody still bleeds.",
+"If it's me, don't fuss. Press hard and hold.",
+"Who faints at blood? Tell me now. No shame.",
+"No brave faces. If it hurts, yell.",
+"I'd take the wound myself, if orders worked that way.",
+"Somebody won't walk home. We'll go at their pace.",
+"Save your strength. We'll be carrying somebody back."
 ]
 },
 "out/A hard quest | One of the hard ones on the board": {
@@ -365,24 +393,52 @@
 "man": [
 "This suits me. I'm almost cheerful.",
 "Good choice, sending me. I'll prove it.",
-"This job needs what I practise before breakfast."
+"This job needs what I practise before breakfast.",
+"Exactly my sort of job. No slacking beside me.",
+"They need somebody strict. Here I am.",
+"At last, a job that fits. Pace up!",
+"I'm suited to this. So expect more of me.",
+"If I fail at this one, I've no excuse.",
+"I asked for this job by name. Twice. In writing.",
+"This job rewards fussy people. I'm very fussy."
 ],
 "woman": [
 "This is what all my practice was for.",
 "My kind of job. Copy me exactly.",
-"Let me lead this. I'm ready."
+"Let me lead this. I'm ready.",
+"This one's mine. Keep up.",
+"I slept well. This is work I understand.",
+"Right job, right person. Now do it properly.",
+"They laughed at my habits. Today we need them.",
+"I've waited months for a job like this.",
+"I've strong opinions about this sort of job. Finally, useful.",
+"Questions about this job? Bring them to me. One at a time."
 ]
 },
 "out/It worries me | They're bad against this": {
 "man": [
 "I'm wrong for this job. I came anyway.",
 "This job finds my weak spot. I'm worried.",
-"I don't suit this job. Don't go easy."
+"I don't suit this job. Don't go easy.",
+"What works for me won't work here. Suggestions? Quickly!",
+"I'd fail myself for this one. Honestly.",
+"This one's hard for me. Keep an eye on me.",
+"I don't like being the slow one. Today I am.",
+"My usual way is useless here. I'll find another.",
+"I've gone over it ten times. I still don't fit.",
+"If I'm in the way, order me back."
 ],
 "woman": [
 "All that training, and it's no use here.",
 "I'm the weak one here. Correct me.",
-"My way fails here. I'll follow yours."
+"My way fails here. I'll follow yours.",
+"I can't do this one my way. I hate that.",
+"Who's good at this? You. I'm behind you.",
+"I expect the best. Today I can't give it.",
+"Don't copy me on this one. I mean it.",
+"It's the wrong job for me. My stomach knows.",
+"Tell me what you need. I'm little use otherwise.",
+"This job's against me. My back stays straight."
 ]
 },
 "out/The client wants my skill | An odd job, just right for them": {
@@ -437,12 +493,26 @@
 "man": [
 "Everyone assumes I was a soldier. I wasn't.",
 "I can march. I can't fight. Drill me.",
-"Is my guard too low? Correct me."
+"Is my guard too low? Correct me.",
+"I can't fight. Give me orders, I'll follow them.",
+"I've barked at people for years. Never hit one.",
+"Where do I stand when it starts? Exactly where?",
+"I hold others to standards. In a fight, I've none.",
+"Never fought. No excuses. What do I learn now?",
+"I know a trade, not fighting. Keep me busy.",
+"One of you fighters, inspect my grip. Be harsh."
 ],
 "woman": [
 "I know my trade. This frightens me.",
 "Nobody taught me to fight. Correct that. Quickly.",
-"Show me a fighting stance. Be strict."
+"Show me a fighting stance. Be strict.",
+"I've no fighting in me. I do have discipline.",
+"I'm untrained. I hate being untrained.",
+"Shout at me if I freeze. I'd shout at you.",
+"Teach me one blow. I'll repeat it all the way.",
+"Untrained people get others killed. I won't be that.",
+"No fighter, me. I'll carry, fetch and obey.",
+"I've never fought. Being a beginner at my age stings."
 ]
 },
 "out/A job for my own people": {
@@ -1645,24 +1715,52 @@
 "man": [
 "Check your buckles. Then your neighbour's.",
 "Adequate. My old sergeant would've said less.",
-"I counted three mistakes. Two were my own."
+"I counted three mistakes. Two were my own.",
+"Won. Breathe through your nose. Slowly.",
+"Who forgot my signal? We'll go over it tonight.",
+"That's done. Spread out, eyes on the edges.",
+"You waited for the order. I'm pleased.",
+"We won. Pick up whatever you dropped.",
+"Two minutes' rest. I'm counting.",
+"Too much shouting from me. You knew what to do."
 ],
 "woman": [
 "Form up. In pairs, no chatting.",
 "Chins up. We may not be finished.",
-"Somebody broke rank. Own up."
+"Somebody broke rank. Own up.",
+"Won. Nobody sits until we've looked around.",
+"Wipe your weapons now. Not later. Now.",
+"You were quicker today. I saw it.",
+"We won that untidily. It bothers me.",
+"Stop leaning on things. We've won, not retired.",
+"That's over. Whose turn is it to keep watch?",
+"Again like that, and I'll run out of complaints."
 ]
 },
 "after/Nobody was hurt": {
 "man": [
 "Nobody hurt. No letters home to write.",
 "No cuts? Show me your hands anyway.",
-"Unhurt, the lot of you. Stay that way."
+"Unhurt, the lot of you. Stay that way.",
+"Everybody's unhurt? Say it aloud, one by one.",
+"Clean fight. Not a bruise. Who taught you? Me.",
+"Not a scratch. Don't you dare trip going home.",
+"The healer gets a day off. Well done.",
+"All unhurt? Then my nagging stays.",
+"I've bandages for six. Nobody needs one. Good.",
+"Look at you. Not even a split lip. Well behaved."
 ],
 "woman": [
 "No wounds. Now you know why we practise.",
 "Not one bandage. Exactly right.",
-"Call me harsh. Nobody's bleeding."
+"Call me harsh. Nobody's bleeding.",
+"Unhurt! Right. I'm allowed one smile.",
+"Not a scratch. Remember exactly what you did.",
+"No one's limping? Walk up and down. Show me.",
+"You all kept your guard up. Every one of you.",
+"Spotless. I've no other word for it.",
+"I expected at least one wound. I'm happily wrong.",
+"All of you, untouched. Thank you for listening."
 ]
 },
 "after/Over quickly": {
@@ -1693,36 +1791,78 @@
 "man": [
 "Count with me, {n}. One. Two.",
 "You may groan, {n}. Go on.",
-"I'm not leaving, {n}. Save your breath."
+"I'm not leaving, {n}. Save your breath.",
+"Eyes open, {n}. That's an order.",
+"You did nothing wrong, {n}. Hear me? Nothing.",
+"Keep still, {n}. I've seen worse wounds walk home.",
+"{n}. Look here. How many fingers? Again.",
+"I was hard on you, {n}. Stay. I'll be kinder.",
+"In, and out, {n}. Slower. Good.",
+"You don't have to be brave now, {n}. I'm here."
 ],
 "woman": [
 "Answer me, {n}. Your name, loudly.",
 "Lie still, {n}. You're excused.",
-"You're not dismissed, {n}. Breathe."
+"You're not dismissed, {n}. Breathe.",
+"No sleeping, {n}. Not yet. Talk to me.",
+"I'm pressing hard, {n}. It'll hurt. Shout if you like.",
+"Stay with me, {n}. I'm asking. I don't often.",
+"You held your place, {n}. I saw. Now rest.",
+"{n}, you're not to die. Is that clear?",
+"We'll go home slowly, {n}. I'll set an easy pace.",
+"I'll do the shouting, {n}. You do the breathing."
 ]
 },
 "after/I got hurt": {
 "man": [
 "Who took over while I was down?",
 "I fell badly. I'll practise falling.",
-"Up again. Where's my place in line?"
+"Up again. Where's my place in line?",
+"That wound's my own doing. I looked away.",
+"I got up. It took me two tries.",
+"I heard you calling me. It helped.",
+"I'm wounded, not deaf. Keep your voices down.",
+"Did I drop my guard? Somebody tell me straight.",
+"They got past me. That won't happen twice.",
+"Yes, I'm bleeding. Yes, I can still give orders."
 ],
 "woman": [
 "Don't stare. Form up.",
 "My guard was low. I'd have scolded you.",
-"I'm up. Nobody fusses, understood?"
+"I'm up. Nobody fusses, understood?",
+"Somebody tie this tightly. Tighter than that.",
+"You kept fighting without me. Good. Exactly right.",
+"I was careless. Learn from it.",
+"Knocked down, at my age. Laps, when I've healed.",
+"Whoever shouted my name, thank you. I got up for that.",
+"Wounded, yes. Excused, no. What's next?",
+"Let me lean on somebody. One minute. Time it."
 ]
 },
 "after/It was very close | Nearly fell": {
 "man": [
 "Nearly down. My old sergeant would be livid.",
 "That was close. Water, please.",
-"Had I fallen, you'd have held formation. Yes?"
+"Had I fallen, you'd have held formation. Yes?",
+"Nearly lost my footing for good. Never again.",
+"That nearly finished me. Somebody walk beside me.",
+"Too near. I'm getting up earlier from now on.",
+"I got lazy for one second. It nearly cost me everything.",
+"I'm pale? Of course I'm pale. That was nearly me.",
+"I've warned recruits about exactly that. I nearly went down.",
+"Give me your shoulder. I nearly didn't get through that."
 ],
 "woman": [
 "Too close. My footwork was lazy.",
 "Give me a moment. Eyes elsewhere.",
-"I was frightened. My form held."
+"I was frightened. My form held.",
+"I nearly fell. I don't fall.",
+"My hands are shaking. They'll stop when I say so.",
+"Nearly. Where was I careless? Did anyone see?",
+"I had nothing left. I stood up straight anyway.",
+"If that happens again, pull me out. Order.",
+"That close? I owe myself ten laps.",
+"I'm all right. Ask me again in an hour."
 ]
 },
 "after/Barely standing | On their last strength": {
@@ -1741,24 +1881,52 @@
 "man": [
 "Their leader's finished. I'd like a handshake.",
 "Leader down. Now, home, and boots off outside.",
-"Their leader's down. Weapons away. No crowing."
+"Their leader's down. Weapons away. No crowing.",
+"Their leader fell to me. Stand easy, all of you.",
+"One clean blow, and their leader dropped. Correct.",
+"I got their leader. You got me there. Thank you.",
+"Did you see it? I want somebody to have seen.",
+"Their leader never kept a straight line. I do.",
+"I felled their leader. My old sergeant should've seen it.",
+"Their leader left one gap. I've shouted about gaps for years."
 ],
 "woman": [
 "Poor guard, for a leader. I used it.",
 "Their leader was my duty. It's done.",
-"I was frightened of their leader. I went anyway."
+"I was frightened of their leader. I went anyway.",
+"I brought their leader down. Write that in the report.",
+"I waited for the opening. Their leader gave me one.",
+"Their leader's beaten. I'd like to sit down now.",
+"I ended it. Somebody tell me I did well.",
+"That last blow was mine. I've practised it for years.",
+"Their leader had no discipline. It showed.",
+"They followed a bad leader. I've put a stop to it."
 ]
 },
 "after/Torv did most of it": {
 "man": [
 "{n} carried us. Look sharp, the rest of you.",
 "No drill for you tomorrow, {n}. You did plenty.",
-"I was slow, {n}. You covered for me."
+"I was slow, {n}. You covered for me.",
+"{n} did the hard part. Somebody carry their things.",
+"Stand at ease, {n}. You fought for five.",
+"You left me hardly any to fight, {n}. Sit down.",
+"Why didn't you call us over, {n}? You fought alone.",
+"Drink something, {n}. Nearly all that fight was yours.",
+"Somebody give {n} a seat. They fought most of them.",
+"I'd put you in charge of recruits, {n}. What a fight."
 ],
 "woman": [
 "{n} worked. The rest of us, laps.",
 "Good work, {n}. I won't say it twice.",
-"{n} did our share too. Shameful."
+"{n} did our share too. Shameful.",
+"{n} rests. The rest of us keep watch.",
+"You beat most of them, {n}. Is your arm tired?",
+"Say well done to {n}. Loudly. They fought hardest.",
+"{n} did most of it, and didn't complain once.",
+"I expected a lot from you, {n}. You gave more.",
+"Who helped {n}? Not enough of us. Fix that.",
+"You've outgrown my lessons, {n}. You hardly needed us there."
 ]
 },
 "after/Torv felled one after another": {
@@ -1813,12 +1981,26 @@
 "man": [
 "Flawless hit. Down, I said!",
 "Perfect hit, still up. Again, then.",
-"They took my best. I'd recruit that one."
+"They took my best. I'd recruit that one.",
+"I hit them exactly right. Why were they still standing?",
+"That's how you strike. Even if they stay up.",
+"A blow like that should end it. I'm offended.",
+"Did everybody see that hit? That's the standard.",
+"Thirty years' practice in one hit. They only staggered.",
+"Best hit I've made all year. They kept coming!",
+"I hit them perfectly. I nearly stopped to admire it."
 ],
 "woman": [
 "My best blow, and they wouldn't drop. Insolent.",
 "They took that well. Good posture.",
-"A perfect blow, and not enough. More practice."
+"A perfect blow, and not enough. More practice.",
+"Clean, straight, hard. What more did they want?",
+"That one had discipline. So did my blow.",
+"I hit as I teach it. They should've dropped.",
+"They kept their feet after that? I was worried.",
+"One perfect hit. I'd like another. Soon.",
+"Remember that blow. Ignore that they stayed standing.",
+"Nothing wrong with my blow. I checked. They're just stubborn."
 ]
 },
 "after/Worn down at last | Poison, fire or bleeding did it": {
@@ -1909,24 +2091,52 @@
 "man": [
 "Left, right, left, right! Faster!",
 "Nobody gets left! Grab whoever's slow!",
-"Fall back! Count heads as you go!"
+"Fall back! Count heads as you go!",
+"Out! Everybody out! That's an order!",
+"Drop the packs! Keep your legs moving!",
+"Stay together! Don't scatter! Run!",
+"I'm calling it! We're beaten! Go!",
+"On my heels! Keep up! Keep up!",
+"No stragglers! You, move! You too!",
+"I've never ordered this lightly! Retreat! Now!"
 ],
 "woman": [
 "Run! In order! No shoving!",
 "Quicker! Pick those feet up!",
-"I'm last out. Don't argue. Run!"
+"I'm last out. Don't argue. Run!",
+"Who's missing? Shout as you run!",
+"Longer strides! Come on! Again! Again!",
+"No last blows! Leave them! Run!",
+"You can be tired later! Move!",
+"Forget the plan! Just run!",
+"Whoever's fastest, clear the way! Go!",
+"Did I say jog? I said run!"
 ]
 },
 "home/A good quest": {
 "man": [
 "Nobody limping. That's what drill is for.",
 "Good win. Same drill at dawn.",
-"Still in step, and victorious. I'm pleased."
+"Still in step, and victorious. I'm pleased.",
+"Won, and all in one piece. No laps today.",
+"Well fought. I've only three complaints.",
+"We won cleanly. I'd like to see that again.",
+"Good. Now wash, eat, sleep. In that order.",
+"I had a speech ready for losing. Not needed.",
+"You may slouch. Until supper.",
+"That was tidy. I don't say that often."
 ],
 "woman": [
 "Good work. Don't grin, you'll get careless.",
 "You all listened, and we won. Remember that.",
-"I'm proud of you. Chins up."
+"I'm proud of you. Chins up.",
+"Victory. Scratches get washed. No exceptions.",
+"That's the standard now. I'll expect it every time.",
+"I found nothing to shout about. Strange feeling.",
+"We won. Sleep late tomorrow. Once.",
+"You kept your heads. I noticed, every one of you.",
+"Was that a smile? Yes. Mine. Move along.",
+"Clean win. Who remembers what we did right?"
 ]
 },
 "home/We won, but it cost us": {
@@ -1945,12 +2155,26 @@
 "man": [
 "We lost. Did I shout too much?",
 "Beaten, yes. We still march in step.",
-"We lost. Training starts an hour earlier."
+"We lost. Training starts an hour earlier.",
+"I've lost before. You get up at dawn anyway.",
+"It isn't done. I can't bear unfinished work.",
+"I thought we were ready. I was wrong.",
+"Twenty laps for me. I missed something out there.",
+"The job's undone, and it's my name on it too.",
+"We lost. I'd take a scolding, if anybody has one.",
+"The job's not done. I won't sleep well on that."
 ],
 "woman": [
 "We failed. I'll list my own faults.",
 "Lost. No sulking at supper.",
-"We failed. Nobody slinks in. Use the front gate."
+"We failed. Nobody slinks in. Use the front gate.",
+"It went wrong. Tell me where. I can take it.",
+"We came back with nothing. I feel sick about it.",
+"Not good enough. That includes me.",
+"Beaten. Cry, wash your face, then come and eat.",
+"No excuses to the client. I'll tell them myself.",
+"Lost. Give us another chance. We'll be sharper.",
+"Who's blaming themselves? Stop it. Stand up straight."
 ]
 },
 "home/We turned back in time": {
@@ -2029,60 +2253,130 @@
 "man": [
 "You fought hardest, {n}. I'll take your watch.",
 "I should've fought beside you more, {n}.",
-"Nearly all that fighting was {n}'s. Disgraceful, you lot."
+"Nearly all that fighting was {n}'s. Disgraceful, you lot.",
+"I've no corrections for {n}. None. They fought for everyone.",
+"You hardly stopped fighting, {n}. Are you all right?",
+"{n} eats before anyone. They did most of the fighting.",
+"I set the pace. {n} beat it. Most fights were theirs.",
+"Leave some fighting for us, {n}. We need the practice.",
+"No laps for {n}. They've fought enough for a week.",
+"I've shouted at you for less, {n}. You fought superbly."
 ],
 "woman": [
 "You did our share too, {n}. I'm ashamed.",
 "Too much fell on {n}. Share the work.",
-"Rest, {n}. That's an order. You've fought plenty."
+"Rest, {n}. That's an order. You've fought plenty.",
+"{n} did the work of a whole squad. Stand up straighter!",
+"I was too slow. {n} had already fought them.",
+"I'd have been proud to train you, {n}. What fighting!",
+"{n} did most of it. The rest of you, laps. Me too.",
+"Sleep in, {n}. You've fought enough. I'll guard the door.",
+"I had my eye on the wrong people. {n} did the fighting.",
+"I've ticked off {n} all month. Today they outfought us all."
 ]
 },
 "home/Torv took the blows for us": {
 "man": [
 "You were our whole front rank, {n}.",
 "Sit down, {n}. You've stood for all of us.",
-"{n} never stepped back. Not once. Remember that."
+"{n} never stepped back. Not once. Remember that.",
+"You took my blow, {n}. I won't forget it.",
+"{n} got hit so you didn't. Fetch them some water!",
+"That was meant for us, {n}. You stood there anyway.",
+"We rotate next time. {n} can't take every blow.",
+"I ordered nobody to do that, {n}. Thank you.",
+"Straight back, feet planted, blow after blow. That was {n}.",
+"Nobody makes {n} climb stairs tonight. They shielded us all."
 ],
 "woman": [
 "{n} took those blows for you. Say thank you.",
 "Who taught you to shield like that, {n}?",
-"You held in front, {n}. I saw it all."
+"You held in front, {n}. I saw it all.",
+"I haven't a scratch. That's {n}'s doing.",
+"I shouted at you to fall back, {n}. You didn't.",
+"Be gentle with {n}. They took everything meant for us.",
+"I owe you a bruise or two, {n}.",
+"Who stood behind {n}? All of us. Remember it.",
+"I teach people to stand firm. {n} did it under blows.",
+"I called you careless once, {n}. You shielded us. I'm sorry."
 ]
 },
 "home/What a moment Torv had": {
 "man": [
 "I'm adding that to the drill, {n}.",
 "{n}! Magnificent. That's all. Carry on.",
-"I lost count of my steps watching {n}."
+"I lost count of my steps watching {n}.",
+"{n}, I've trained hundreds. Nobody ever did that.",
+"Did I cheer? I did. {n} earned it.",
+"What {n} did out there gets written down. Every detail.",
+"I've no name for what you did, {n}. Pick one.",
+"Nobody tries what {n} did without asking me. Nobody!",
+"That was perfect, {n}. I looked for a mistake.",
+"I forgot to shout orders. That was your fault, {n}."
 ],
 "woman": [
 "That broke all the rules, {n}. Well done.",
 "Close your mouths. Yes, {n} really did that.",
-"{n}, did you practise that? Tell me you practised."
+"{n}, did you practise that? Tell me you practised.",
+"{n}, teach me that. Dawn. I'll be early.",
+"Stand up, {n}. Let them look at you. Remarkable.",
+"Full marks, {n}. I've never given those before.",
+"Were you frightened, {n}? It didn't show. Astonishing.",
+"You've been hiding that from me, {n}. Since when?",
+"No notes, {n}. I always have notes.",
+"Recruits will hear about you, {n}. I'll tell it accurately."
 ]
 },
 "home/I'm hurt": {
 "man": [
 "I'm wounded. I walked in unaided. Note that.",
 "Patch me up. I won't make a sound.",
-"It hurts badly. Don't let the others hear."
+"It hurts badly. Don't let the others hear.",
+"Healer. Now, please. I've waited long enough.",
+"I hid this wound for a mile. Foolish of me.",
+"I need seeing to. Is anybody worse? Them before me.",
+"Tell me how long I'll be in bed. Exactly.",
+"This wound needs stitches. Straight ones.",
+"I can't march any further. Get the healer.",
+"I'm bleeding on the step. Healer, then a mop."
 ],
 "woman": [
 "Reporting a wound. My own.",
 "Wash your hands, healer. Then see to me.",
-"I'm wounded. Be quick and be tidy."
+"I'm wounded. Be quick and be tidy.",
+"Healer! I'm not asking twice.",
+"I need help with this wound. I don't like asking.",
+"I'll do whatever the healer says. To the letter.",
+"I'm wounded. No crowding. One person, one healer.",
+"I've held myself upright all day. I need the healer.",
+"I've bled through two bandages. That's two too many.",
+"Somebody fetch the healer. I don't trust my legs."
 ]
 },
 "home/Torv is hurt": {
 "man": [
 "You're wounded, {n}. Eyes on me. Breathe.",
 "Bandages, hot water, now! {n} is hurt.",
-"Hurt on my watch, {n}. I'm sorry."
+"Hurt on my watch, {n}. I'm sorry.",
+"{n} goes to the healer before anybody eats.",
+"You walked far enough, {n}. We'll carry you now.",
+"Who's got clean cloth? {n} is bleeding. Quickly!",
+"Obey the healer, {n}. As if it were me.",
+"Quiet, everybody! {n} is hurt and needs rest.",
+"I'll take your duties, {n}. You get that wound seen to.",
+"I should've been quicker, {n}. The healer will be."
 ],
 "woman": [
 "Fetch the healer for {n}. Run, don't stroll.",
 "No brave faces, {n}. Show the healer everything.",
-"{n}, you're excused until the healer says otherwise."
+"{n}, you're excused until the healer says otherwise.",
+"Why is nobody helping {n}? They're wounded! Move!",
+"I'll check that bandage every hour, {n}. Every hour.",
+"No stairs, no work, {n}. Just get well.",
+"That wound's been hurting all the way, {n}. Hasn't it?",
+"Make room! {n} is bleeding, and you're all gawping!",
+"Tell the healer exactly when it happened, {n}. Leave nothing out.",
+"I've no scolding for you today, {n}. Just get that treated."
 ]
 },
 "home/I nearly died": {
@@ -2113,12 +2407,26 @@
 "man": [
 "Full pay. Line up. No shoving.",
 "My old company never saw full pay.",
-"All of it. Sign for your share."
+"All of it. Sign for your share.",
+"Full pay. Nobody gambles it away tonight.",
+"All the money, no arguing. Very correct.",
+"The pay's all there. I'd prepared a stern letter.",
+"The full sum. Now fix what's broken around here.",
+"Full pay. Good boots for everyone, I say.",
+"The whole fee, on the day. I wish recruits were that punctual.",
+"Full pay. I'd like mine in a neat stack."
 ],
 "woman": [
 "Full pay. A client with manners.",
 "The whole sum. That's how it's done.",
-"We earned all of that. Spend it sensibly."
+"We earned all of that. Spend it sensibly.",
+"Full pay. Debts get settled before anything else.",
+"Whole pay. I'm buying something silly. Don't stare.",
+"They tried to round it down. I stood there. Paid.",
+"The purse is full. Lock it up. Check the lock.",
+"I like a client who counts out loud. All there.",
+"The full fee. Nobody mutters about my early starts now.",
+"All the money's here. Hands off until it's shared out."
 ]
 },
 "home/Part of the pay": {
@@ -3827,6 +4135,88 @@
 "I left their place straighter than I found it.",
 "Send me again! They'll have gone slack.",
 "Is that gold counted? Count it again."
+]
+},
+"skill/own-page | On their own page, whatever they are good at": {
+"man": [
+"Report. Keep it short.",
+"You lead. They copy how you stand. Shoulders back!",
+"Have you eaten? Properly, sitting down?",
+"Five laps before breakfast tomorrow. Join me.",
+"I count heads every night. Then I sleep.",
+"My old sergeant never smiled. I understand now.",
+"Knock first. Again!"
+],
+"woman": [
+"Hands. Show me. Both sides.",
+"They stop laughing when I walk in. Why?",
+"Walk with me. Keep up.",
+"Half of them salute with the wrong hand.",
+"Tell me my faults. I'll write them down.",
+"You need a fixed bedtime. So do they.",
+"Mumbling again? Say it clearly. I'm listening."
+]
+},
+"skill/put-to-work | The leader gives them a job, whichever it is": {
+"man": [
+"Understood. Where do I start?",
+"I'll take the worst part myself.",
+"Anyone late in there runs laps. With me.",
+"Inspect it tonight. Be strict.",
+"Good. I sleep badly after an idle day.",
+"Mark me down for it. In ink.",
+"Good. They won't dare nap while I'm in there."
+],
+"woman": [
+"I'll be there before anyone else.",
+"Don't thank me yet. Check it first.",
+"No chatter in there. I'll set the pace.",
+"Until when? I don't stop early.",
+"If I'm sloppy, send me back. Again and again.",
+"Was the last one sloppy? I'll soon put that right.",
+"Accepted. Come by unannounced. I prefer it."
+]
+},
+"skill/sent-on-a-quest | Put in the squad, whatever they are good at": {
+"man": [
+"Everybody sleeps early tonight. That's an order.",
+"Finally. These walls make me soft.",
+"Who else is going? I'll inspect their packs.",
+"No wandering off out there. We walk in pairs.",
+"If I give a bad order, stop me.",
+"Picked. Good. I'll wake the others.",
+"Put my name at the top. Spell it properly."
+],
+"woman": [
+"Good. I was about to ask.",
+"Anyone late at the gate carries my pack.",
+"Tell me the plan. Now tell me again.",
+"I get nervous before we go. I march anyway.",
+"While I'm out, get them up early.",
+"Out there, answer when I call. Every time.",
+"Fill your waterskins tonight. Not at the gate."
+]
+},
+"skill/everyday-remark | Now and then, in the fort": {
+"man": [
+"No running indoors! Walk!",
+"I gave myself ten laps today. I'd earned them.",
+"Who whistled? That was flat. Again!",
+"I shouted at the wrong one. I'll apologise.",
+"One queue. One! Is that so hard?",
+"I still wake before the horn. Every time.",
+"My knees crack on the stairs. More stairs, then.",
+"I'd like a birthday cake. Tell nobody."
+],
+"woman": [
+"Doors close quietly. Again!",
+"I learnt everybody's name in a day. They should too.",
+"Why is nothing in this place straight?",
+"I can't sleep while somebody's still out.",
+"Pick your feet up! I can hear you.",
+"My old captain praised me twice. I remember both.",
+"Whoever took the last biscuit, step forward.",
+"Who's sniffling? Bed. I'll bring soup."
 ]
 }
 },

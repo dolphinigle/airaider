@@ -305,12 +305,26 @@
 "man": [
 "Rough, is it? Good! Good. No, good!",
 "If I stop chattering out there, somebody poke me!",
-"Be careful, would you? I'm running out of cheering up!"
+"Be careful, would you? I'm running out of cheering up!",
+"It might get rough! Who wants to hear about my breakfast?",
+"Anyone frightened? Me neither! Anyone? You can say!",
+"Rough work ahead! My teeth are chattering! It's a tune!",
+"I've packed for the worst! And a bun! For the best!",
+"Promise me you'll shout if you're in trouble! I never do!",
+"If it gets nasty, don't copy my face! Be frightened! Be careful!",
+"Could be rough! I've hidden a letter under my pillow! Cheerful one!"
 ],
 "woman": [
 "I'm not being sweet! Duck today! All of you!",
 "Who's got bandages? Plenty? More than plenty? Super!",
-"If I'm hurt, don't believe a word I say!"
+"If I'm hurt, don't believe a word I say!",
+"Dangerous? How exciting! My hands have gone cold! With excitement!",
+"If it gets rough, I'll go very bright! Ignore it!",
+"It may turn ugly! Can we be kind to each other first?",
+"I told them at the fort it'd be easy! Was that bad?",
+"No heroes today! I couldn't bear it! I'd bear it beautifully!",
+"Do we have to go in quickly? We could go in slowly!",
+"This could be a bad one! There! I said it! Onwards!"
 ]
 },
 "out/Somebody will likely get hurt": {
@@ -329,12 +343,26 @@
 "man": [
 "Somebody's getting hurt today. Shall we talk about cake?",
 "One of us, for certain! I feel sick! Excited! I feel excited!",
-"Somebody gets hurt today! I've been practising my calm voice! Calm!"
+"Somebody gets hurt today! I've been practising my calm voice! Calm!",
+"I've picked out what I'll say to whoever it is! Cheery things!",
+"Everybody's being so polite! It's because someone's getting hurt, isn't it?",
+"If it's me, I'll joke! Laugh anyway, would you?",
+"Is it selfish to hope it isn't me? I don't hope it! Much!",
+"Somebody's going to bleed today! I've got my sleeves ready! Jolly sleeves!",
+"Could whoever gets wounded tell me straight away? No being brave!",
+"I hate knowing it'll be one of us! Hate! What a strong word!"
 ],
 "woman": [
 "Which of us will it be? Don't look at me! Don't!",
 "Someone will get hurt! I keep smiling at you! I can't stop!",
-"Can't we all just come home the same? No? Fine!"
+"Can't we all just come home the same? No? Fine!",
+"If it's me who's hurt, tell them I was ever so brave!",
+"One of us is for it! I've said goodnight to everyone! Morning!",
+"I keep looking round at you all! Just looking! No reason!",
+"Whoever it is, you may scream! I shan't mind! Somebody should!",
+"One of us won't walk home so well! Shall we hold hands?",
+"Let it be a little wound! A tiny one! That'd be delightful!",
+"Were you all told too? One of us, surely? Oh, good! Good!"
 ]
 },
 "out/A hard quest | One of the hard ones on the board": {
@@ -365,24 +393,52 @@
 "man": [
 "This one's made for me! I could almost relax!",
 "Nobody worry! I really do know how, this time!",
-"My sort of job! Is this what looking forward feels like?"
+"My sort of job! Is this what looking forward feels like?",
+"For once I needn't pretend! I can do this one!",
+"They need what I know! Me! I checked twice!",
+"I slept last night! That's how well this job suits me!",
+"Could all our jobs be like this one? I'd be so steady!",
+"My kind of work! I've nothing to hide today! Hardly anything!",
+"I know this work! I'm humming, and it isn't nerves!",
+"My sort of job! I'd have come without being asked! Truly!"
 ],
 "woman": [
 "I know just what to do today! Usually I'm guessing!",
 "This one suits me! That's a real giggle, by the way!",
-"My kind of job! May I show off? A little?"
+"My kind of job! May I show off? A little?",
+"Delightful! A job I don't have to be brave for!",
+"This suits me so well, I forgot to worry! Oh! There it is!",
+"Made for me, this job! I mustn't cry! Happy! Happy crying!",
+"I could do this one without humming!",
+"Today I'd like to be thanked! Just once! I'll have earned it!",
+"It suits me! Don't be surprised if I go quiet! Good quiet!",
+"I won't need cheering along today! I know this work! Imagine!"
 ]
 },
 "out/It worries me | They're bad against this": {
 "man": [
 "Would somebody fight next to me? Just for the company!",
 "I'm no use against them! My stomach's in knots! Nice knots!",
-"What I do won't work. Never mind! Never mind."
+"What I do won't work. Never mind! Never mind.",
+"Wrong job for me! Wonderful! I do love a... a challenge!",
+"Has anybody got a plan that doesn't need me?",
+"This one's hard for me! My voice goes high! Hear it?",
+"I'll be in the way! Cheerfully! Just push past me!",
+"They won't even feel me! Ha! Nobody look at me!",
+"Tell me what to do instead! I'll do it! Anything!",
+"I've tried thinking of a bright side! I'm still trying!"
 ],
 "woman": [
 "Oh, super! Just what I'm worst at!",
 "They'll laugh at everything I've got! I'll laugh along! I won't.",
-"Don't count on me for this one! Sorry! So sorry!"
+"Don't count on me for this one! Sorry! So sorry!",
+"I'm all wrong for this one! Isn't it a beautiful road?",
+"Nothing I do will bother them! It's bothering me! A little!",
+"Could we swap enemies with somebody? I'm only asking!",
+"This job scares me! Excites me! No... the first one!",
+"Would you be cross if I was useless today?",
+"I'll keep trying, even if it doesn't work! I'm used to that!",
+"Worst job for me, and I said delighted! Out loud!"
 ]
 },
 "out/The client wants my skill | An odd job, just right for them": {
@@ -437,12 +493,26 @@
 "man": [
 "I've never fought anybody! Not even when I should have!",
 "I can't fight! If I freeze, just push me!",
-"What do fighters do with their hands? Mine are shaking! Waving!"
+"What do fighters do with their hands? Mine are shaking! Waving!",
+"I've only got a trade! Will they wait while I explain?",
+"I can't fight, but I'm marvellous at not complaining!",
+"I nearly told them I can't fight! They looked so hopeful!",
+"I've never hit anyone! What if I like it?",
+"No training at all! My legs keep walking, though! Good legs!",
+"I can't fight! My brother did all the scowling for us!",
+"What's a good war cry? I've only got good morning!"
 ],
 "woman": [
 "I've only ever lost arguments! On purpose! Is fighting like that?",
 "Is it rude to hit somebody from behind? I'm new!",
-"I can't fight! Show me? Quickly? No rush!"
+"I can't fight! Show me? Quickly? No rush!",
+"I'm no fighter! I just couldn't bear to disappoint anyone!",
+"Never held my own in a fight! Today's the day! Gulp!",
+"Do I shout when I fight? I'd rather not start!",
+"I don't know how to fight! Don't tell the enemy!",
+"What if I shut my eyes? Do fighters do that?",
+"Does everyone feel this sick before their first fight? How cosy!",
+"They'll know I can't fight! I keep curtsying when I'm nervous!"
 ]
 },
 "out/A job for my own people": {
@@ -1645,24 +1715,52 @@
 "man": [
 "We won! Wonderful! I can breathe out now!",
 "Fight's over! Somebody sing, it's gone so silent!",
-"I hummed all through that fight. Did you hear?"
+"I hummed all through that fight. Did you hear?",
+"We won! Why do my hands think it's still going?",
+"That's that one won! Nobody tell me how many are left!",
+"Done! I've still got my fighting face on, haven't I?",
+"We won! Talk to me about something ordinary! Turnips!",
+"I shouted something awful in that fight! Nobody repeat it!",
+"Won! Let's not stand about here looking at it!",
+"Another win! I'll feel it later! I'll book an evening!"
 ],
 "woman": [
 "We won! See? I said so, and I half believed it!",
 "We won! Perfect! My cheeks ache more than my arms!",
-"We won! Is everybody happy? Everybody? I'll wait!"
+"We won! Is everybody happy? Everybody? I'll wait!",
+"All over! They were so cross with us! Did you see?",
+"We won! I'd like one minute with nobody looking at me!",
+"That's done! Shall we tidy up? No? Just leave it?",
+"Won! Look, there's a bit of sky! Everybody look up!",
+"I didn't think at all in there! What a holiday!",
+"Winning's such fun! Let's do less of it tomorrow!",
+"We won! I'm starving! I'm never starving! How exciting!"
 ]
 },
 "after/Nobody was hurt": {
 "man": [
 "Nobody's hurt? Nobody? Oh, I could cry! I won't!",
 "Not one scratch! Why are my knees going? Silly knees!",
-"No bandages! Let's always be this lucky!"
+"No bandages! Let's always be this lucky!",
+"Not a scratch! And I'd chosen my gentle voice already!",
+"Nobody's bleeding! I don't have to pretend about anything!",
+"All of us, unscratched! I've got a lump in my throat! Happy lump!",
+"No wounds! Then what's this feeling? Is it relief? Hello!",
+"We're all untouched! I'd like to keep you in a cupboard!",
+"Nobody got so much as a bruise! I keep asking! Sorry!",
+"Not one of us wounded! I'd promised myself I'd cope! Hooray!"
 ],
 "woman": [
 "Is everybody truly unhurt? You're not just saying so? I would!",
 "All unhurt! I'll sleep tonight! Well, I'll lie down!",
-"Everyone's whole! Perfect! Stay exactly like that! I mean it."
+"Everyone's whole! Perfect! Stay exactly like that! I mean it.",
+"Not a scratch! Can we go home while it's still true?",
+"Everyone's well! Let me hear each of you say it!",
+"Not even a graze! I held my breath that whole fight!",
+"Nobody fell! I was so sure somebody would! Silly old me!",
+"Unscratched, all of us! I want to remember this one!",
+"Not a scratch! Pinch me! Gently! Let's not spoil it!",
+"Everybody's unharmed! I've bitten all my nails for nothing! Glorious nothing!"
 ]
 },
 "after/Over quickly": {
@@ -1693,36 +1791,78 @@
 "man": [
 "You're doing so well, {n}! That's hardly any blood!",
 "Hold on, {n}. I can't be jolly about this one.",
-"I'm right here, {n}! My eyes are just watering!"
+"I'm right here, {n}! My eyes are just watering!",
+"Look at me, {n}! Not down there! Up here! That's it!",
+"{n}! There you are! You gave us such a... don't sleep!",
+"I've got a hundred silly stories, {n}! You must hear them all!",
+"Help's coming, {n}! I'll talk until it does! I'm good at that!",
+"You can swear, {n}! Swear at me! I'd be delighted!",
+"{n}, blink if my chatter's annoying! Oh, good! Good blink!",
+"It's bad, {n}. But you're here. You're here!"
 ],
 "woman": [
 "Don't be brave, {n}! I'll do it for us both!",
 "Splendid breathing, {n}! Another one! Please, another one!",
-"I'm not frightened, {n}! Is my hand shaking? Ignore it!"
+"I'm not frightened, {n}! Is my hand shaking? Ignore it!",
+"Hello, {n}! It's only me! You've had a little tumble!",
+"Cry if you like, {n}! I'll look the other way!",
+"I'm pressing hard, {n}! I know! I know! Be furious with me!",
+"You're warm, {n}! Warm is wonderful! Keep being warm!",
+"I can't smile you better, {n}. I'm trying. I'm trying!",
+"We're taking you home, {n}! I've decided! It's all arranged!",
+"Don't you dare say goodbye, {n}! Say good evening!"
 ]
 },
 "after/I got hurt": {
 "man": [
 "Up I get! Good as... nearly good as new!",
 "Did I scream? I'm so sorry. That wasn't like me.",
-"Don't fuss! Well. One of you could fuss."
+"Don't fuss! Well. One of you could fuss.",
+"I'm standing! Everybody see me standing? Somebody stand very close!",
+"I was on the ground! It was so peaceful! Isn't that dreadful?",
+"They got me! I said thank you! Why did I say thank you?",
+"It's bleeding a bit! I'll just hold it and chat!",
+"That really, really... tickled! Give me an arm, somebody!",
+"I went down! I thought nobody would notice! Did you notice?",
+"Ow. Oh, that came out! Ow! There's another!"
 ],
 "woman": [
 "I'm up! It only hurts when I... it doesn't hurt!",
 "Is the wound bad? Say no! Say it brightly!",
-"Up again! Don't ask how I am! I might answer!"
+"Up again! Don't ask how I am! I might answer!",
+"I fell down! I'm back! Did anything happen without me?",
+"Don't look at the wound! Look at my face! See? Sunny!",
+"I called for somebody when I fell! I don't know who!",
+"I can walk! Watch! Well, don't watch that bit!",
+"I'm bleeding on everything! So sorry! What a mess I am!",
+"Somebody tie this up! Tightly! And tell me something cheerful!",
+"It's nothing, this wound! It's... can I sit with somebody?"
 ]
 },
 "after/It was very close | Nearly fell": {
 "man": [
 "Ha! That was nearly me gone! Anyway! Who's hungry?",
 "I nearly fell! Nobody saw? Good! Good.",
-"Too close! Could somebody stand near me? Just for company!"
+"Too close! Could somebody stand near me? Just for company!",
+"I saw it coming! I grinned at it! Why did I grin?",
+"Still here! Still here! I'll say it once more! Still here!",
+"I didn't want to go! I really didn't! That's good to know!",
+"One more blow and... well! Aren't the birds loud today?",
+"I nearly dropped! I'd have hated to spoil your day!",
+"I'm all right! I'm upright! That's nearly the same word!",
+"That was so close, I forgot to be cheerful! Terrible!"
 ],
 "woman": [
 "Another inch! No, I shan't think about it! Not till bedtime!",
 "I was sure that was the end! Silly me! Silly, silly!",
-"That close? I should write to my brother! Just to chat!"
+"That close? I should write to my brother! Just to chat!",
+"Phew! Nobody make me laugh! I'll not be able to finish!",
+"They almost got me! I'm trembling! It's ever so lively!",
+"I was this close to falling! I can't show you! I'm shaking!",
+"I've had a fright! There! A proper one! I'm owning up!",
+"Just barely on my feet! But on them! Clever feet!",
+"That nearly did for me! I never even said I was tired!",
+"That was nearly it! I want to hear everybody's voice! Now!"
 ]
 },
 "after/Barely standing | On their last strength": {
@@ -1741,24 +1881,52 @@
 "man": [
 "The job's done! I got their leader! Somebody hug me!",
 "I was so angry at that leader. Gone now! All gone!",
-"Was I shouting at their leader? What did I shout?"
+"Was I shouting at their leader? What did I shout?",
+"That was me! I ended it! I didn't even ask first!",
+"It's over! I struck the last blow! Let me lean on someone!",
+"Their leader never smiled once! I couldn't live like that! Could I?",
+"Their leader's beaten! I didn't giggle once! Not even nervously!",
+"That was their leader! I've been polite to people like that! For years!",
+"I felled their leader! Don't make me do the next one!",
+"Their leader's down! I'd only been hoping for a draw!"
 ],
 "woman": [
 "Got their leader! I'm so happy I could... just happy!",
 "Their leader's down! Was that me? I'm the nice one!",
-"Their leader's finished! Are you all pleased? You look pleased!"
+"Their leader's finished! Are you all pleased? You look pleased!",
+"I did it! Their leader! Me! I want to tell everyone!",
+"I put everything into that blow! Years of it! All gone!",
+"It was me who ended it! May I be proud? Until supper?",
+"That last blow was mine! Their leader's down! I enjoyed it! Oh!",
+"Their leader called me harmless! Well! Who's harmless now? Ha!",
+"Their leader's down! Don't thank me yet! I'll burst into tears!",
+"My giggle was the last thing their leader heard! Oh dear!"
 ]
 },
 "after/Torv did most of it": {
 "man": [
 "{n} carried us! I'd cheer, but my voice might wobble!",
 "You can be tired, {n}! You did the most!",
-"Did I do enough, {n}? You did so much! Say yes!"
+"Did I do enough, {n}? You did so much! Say yes!",
+"{n} did the lot! I've never been so cheerfully ashamed!",
+"Look at {n}! Not even boasting! Boast, {n}! I would love it!",
+"{n}, if it gets too much, say so! Somebody should!",
+"I was ever so busy behind you, {n}! Being nervous!",
+"That was nearly all {n}! I feel so safe! It's strange!",
+"Do you ever get frightened, {n}? You did all that!",
+"Don't tell us it was easy, {n}! I say that! It never is!"
 ],
 "woman": [
 "Did anyone ask how {n} is? After all that work?",
 "Sit, {n}! You did the work! Let somebody fuss over you!",
-"You needn't do it all, {n}! I used to try!"
+"You needn't do it all, {n}! I used to try!",
+"Was that fun for you, {n}? Or only hard work? Truthfully!",
+"You were everywhere, {n}! I just followed the noise!",
+"You looked so cross, {n}! It did us so much good!",
+"I'd be worn to a thread, {n}! Aren't you? Not a bit?",
+"That was mostly {n}! I kept meaning to help! Truly!",
+"{n}, don't let us get used to it! People do, you know!",
+"Thank you, {n}! That's a plain one! No sparkle on it!"
 ]
 },
 "after/Torv felled one after another": {
@@ -1813,12 +1981,26 @@
 "man": [
 "They took my best hit and carried on! I understand completely!",
 "I hit that so well! It's all right! I'm not upset!",
-"Didn't that hurt? It should have! You can say so!"
+"Didn't that hurt? It should have! You can say so!",
+"My finest blow, and they stood there! I nearly apologised!",
+"I've never hit so well! They kept on coming! How encouraging!",
+"They didn't fall! I'd already started being pleased! Silly!",
+"Somebody saw that hit, didn't they? Even if they stayed up?",
+"It landed just so! And still they stood! I admire that! Horribly!",
+"What does it take? That was a beautiful blow! Beautiful!",
+"I did everything properly! They still didn't fall! Familiar feeling!"
 ],
 "woman": [
 "That was everything I had! Everything! No, I've more! Somewhere!",
 "Please go down! I did it so well!",
-"Still up? I'd have been on the floor, crying! Laughing!"
+"Still up? I'd have been on the floor, crying! Laughing!",
+"I hit them so beautifully! They didn't even make a face!",
+"How did they stay standing? I'd honestly like to know!",
+"They wobbled! Tell me they wobbled! Just a little wobble?",
+"They kept going after my best! Who were they pretending for?",
+"It was a splendid hit! I'll say so myself, then! Splendid!",
+"Not even that felled them! I was so cross! Briefly!",
+"I can't hit better than that! Is that bad? It's not bad!"
 ]
 },
 "after/Worn down at last | Poison, fire or bleeding did it": {
@@ -1909,24 +2091,52 @@
 "man": [
 "Run! Isn't this bracing? Run!",
 "I can't cheer this one up! Run!",
-"This way! It's only a little disaster! Faster!"
+"This way! It's only a little disaster! Faster!",
+"Everybody off! Jolly quickly! Go!",
+"Run! I'll laugh about this one day! Run!",
+"We've lost! Never mind! Legs! Use your legs!",
+"Keep up! I can't be cheerful and come back for you!",
+"It's hopeless! I said it! Now run!",
+"Away, away! Think of supper! Think of anything!",
+"This is bad! This is really bad! Hurry!"
 ],
 "woman": [
 "Run! We'll be upset later! I'll make a list!",
 "Don't look back! I did! Don't! Run!",
-"Quick, quick! I'm not scared! I'm just going very fast!"
+"Quick, quick! I'm not scared! I'm just going very fast!",
+"Off we trot! Faster! That wasn't a real trot!",
+"Go! Go! I'm not being polite! Go!",
+"Breathe, everybody! In, out, and run!",
+"Cry while you run! I am! It's quite possible!",
+"Who's missing? Nobody? Say nobody! Keep going!",
+"Oh dear! Oh dear! Run, my dears!",
+"Home! Think of home! It's just over there! Somewhere!"
 ]
 },
 "home/A good quest": {
 "man": [
 "We won! So why's my stomach in knots? Never mind!",
 "Nobody badly hurt! I'd been rehearsing bad news!",
-"I said we'd win! I even believed it! Nearly!"
+"I said we'd win! I even believed it! Nearly!",
+"We won! And everyone's walking! Look how well you all walk!",
+"A whole win! I don't have to cheer anyone up! What now?",
+"Everybody's home! I'm going to sit down before I... sit down!",
+"That was a real cheer I gave! Did it sound different?",
+"We won, and my jaw's come unclenched! What a feeling!",
+"We did it! Can today be longer, somehow?",
+"All well, all home! I might shed a... I might sing!"
 ],
 "woman": [
 "Can we all come home like this again? Please? Splendid!",
 "We won, everyone's well, and I can't stop counting us!",
-"A good day! I don't trust it! I mean, hooray!"
+"A good day! I don't trust it! I mean, hooray!",
+"We won! I was so calm! Was I calm? Tell me!",
+"It went so well! I want to hug everybody! Is that allowed?",
+"What a win! I'm actually happy! It's quite sudden!",
+"Everyone's safe! Now my knees can go! There they go!",
+"We won! I've got a whole evening with nothing to hide!",
+"It went well! I said so, and my voice stayed put!",
+"We won! Wake me tomorrow and tell me it's still true!"
 ]
 },
 "home/We won, but it cost us": {
@@ -1945,12 +2155,26 @@
 "man": [
 "We lost! Ha! I don't know why I'm laughing!",
 "My brother says I whistle when I lose! He's right!",
-"It's only one job! Only... one. Anyway!"
+"It's only one job! Only... one. Anyway!",
+"We lost! Who needs cheering up? Somebody must! Somebody other than me!",
+"Are you angry with us? You can be! I'd rather know!",
+"We failed! And what beautiful clouds! Did anyone see the clouds?",
+"We didn't win! I'd like to go and sort spoons now!",
+"I told everybody we'd win! Why do they believe me?",
+"No, no, losing's good for us! It's... give me a minute!",
+"I can't make this one sound cheerful! Give me till supper!"
 ],
 "woman": [
 "We lost! Chin up! Mine's wobbling, but up!",
 "Next job, we'll win! I've decided! I've... had to!",
-"Failed! Oh well! Oh... well! Who's hungry?"
+"Failed! Oh well! Oh... well! Who's hungry?",
+"We didn't manage it! I've thanked everyone! Twice! I'll go round again!",
+"Don't be kind about it! I'll only go to pieces! Ha!",
+"The job's lost! I'll be jolly again by morning! I always am!",
+"We failed! There! Said it! Now somebody else talk!",
+"I'm not upset we lost! I'm just standing very still!",
+"Losing's so tiring! I mean, what an adventure!",
+"We lost! I'll be in the pantry for a moment! Singing!"
 ]
 },
 "home/We turned back in time": {
@@ -2029,60 +2253,130 @@
 "man": [
 "You fought so much, {n}! Give me a chore! Any chore!",
 "{n}, you fought so hard! Are you angry? You can say!",
-"Such fighting, {n}! Teach me! I'd love to be needed!"
+"Such fighting, {n}! Teach me! I'd love to be needed!",
+"{n}, you can be tired now! I won't tell anybody!",
+"Everyone thank {n}! Louder! I know how it feels when they don't!",
+"{n} fought hardest! I'm not jealous! Ha! What a word!",
+"Let {n} have the quiet tonight! I'll chatter somewhere else!",
+"I told everybody {n} had it in hand! And {n} did!",
+"{n} fought for ten! I've been telling everyone! It beats thinking!",
+"You must be aching, {n}! Ache out loud! I'd find it restful!"
 ],
 "woman": [
 "{n} fought and fought! I felt useless! Useful! I said useful!",
 "{n}, you did all the fighting! Sit! I'll worry for you!",
-"{n} fought like that and didn't even smile! Is that allowed?"
+"{n} fought like that and didn't even smile! Is that allowed?",
+"{n}, does fighting like that let it all out? I'm just curious!",
+"Nobody ask {n} for anything tonight! Ask me! I'm wide awake!",
+"You never asked for help, {n}! I know that trick!",
+"I wanted to help you more, {n}! I did! Marvellous work!",
+"{n} shouted so loudly in there! I was quite envious!",
+"Give {n} the best of supper! I'll say I'm not hungry!",
+"What would we do without {n}? No, don't answer! Ha!"
 ]
 },
 "home/Torv took the blows for us": {
 "man": [
 "{n}, those blows were ours! You mustn't! But bravo!",
 "I counted the blows you took, {n}! Then I couldn't! Supper?",
-"{n} was taking our blows, and I was smiling! Why?"
+"{n} was taking our blows, and I was smiling! Why?",
+"Why did you do that for us, {n}? I'd have laughed it off!",
+"I said thank you too brightly, {n}! I meant it, you know!",
+"I can still hear them hitting {n}! Somebody talk! Loudly!",
+"{n}, were you frightened in front of us? I was, behind you!",
+"I'd like to be as solid as {n}! I'm mostly varnish!",
+"Nobody say {n} is tough! Tough people get hit again! I'd know!",
+"{n} kept us all safe! I slept on the way home! Me!"
 ],
 "woman": [
 "{n} took my blows! I feel marvellous! Dreadful! Marvellous!",
 "Those blows hurt you, {n}! Don't say you're fine! That's mine!",
-"{n} took those blows for us! Nobody's ever... Anyway! Bandages!"
+"{n} took those blows for us! Nobody's ever... Anyway! Bandages!",
+"I'd have got in front of you, {n}! I would! I think!",
+"{n} took it all for us! I'm not crying! I'm beaming!",
+"Did you think of us, {n}, when they hit you? Don't answer!",
+"{n}, I'll sit by you tonight! I won't be jolly! I'll try!",
+"Not a mark on me, {n}! Because of you! How... how wonderful!",
+"Ask {n} how they are! Then ask again! The first answer's never true!",
+"You can be grumpy with us all week, {n}! You shielded us!"
 ]
 },
 "home/What a moment Torv had": {
 "man": [
 "{n} did that! I laughed! Properly! It sounded so odd!",
 "Teach me that, {n}! I need something to be proud of!",
-"Shush! I'm still seeing {n} do that!"
+"Shush! I'm still seeing {n} do that!",
+"Were you scared, {n}? You looked so sure! How's it done?",
+"I cheered for {n} so hard my voice cracked! Only the cheering!",
+"Somebody tell it again, what {n} did! I'll gasp! I'll mean it!",
+"{n}, that was glorious! I've been saying glorious wrong for years!",
+"What {n} did! I had no face ready for it!",
+"Did it feel good, {n}? Really good? Tell me what that's like!",
+"I hugged a stranger when {n} did that! I think! Somebody warm!"
 ],
 "woman": [
 "I'll think of what {n} did when I can't sleep! Super!",
 "{n} was astonishing! I forgot to look calm!",
-"{n}, that was astonishing! My face did something by itself!"
+"{n}, that was astonishing! My face did something by itself!",
+"{n}! How did you dare? I'd have asked permission!",
+"I screamed when {n} did that! Out loud! It was marvellous!",
+"You surprised everybody, {n}! Was it in there all along?",
+"My heart's still galloping from {n}! Nobody calm me down!",
+"I want to be {n} tomorrow! Just for the morning!",
+"Don't be modest, {n}! I'm modest for both of us! Enjoy it!",
+"I clapped for {n} until my hands stung! I needed that!"
 ]
 },
 "home/I'm hurt": {
 "man": [
 "They say I never grumble! Healer! I'm grumbling!",
 "It's only a wound! I'd like a healer now! Now!",
-"It doesn't hurt! Healer, don't listen to me!"
+"It doesn't hurt! Healer, don't listen to me!",
+"Evening! I seem to be leaking! Is there a healer about?",
+"I need mending! I'll be no trouble! I'll be a little trouble!",
+"Healer! Tell me it's small! Use your cheerful voice!",
+"I joked the whole way home! I've run out! Healer?",
+"Could a healer see me before I start making speeches?",
+"I can't laugh! It pulls the wound! What'll I do?",
+"I did say it was nothing! I said it at the gate! Healer!"
 ],
 "woman": [
 "Ow! Sorry! Ow! Could somebody see to this wound?",
 "I'm wounded! I walked home so nobody would fuss! Fuss!",
-"Is the healer busy? I can wait! I can't wait!"
+"Is the healer busy? I can wait! I can't wait!",
+"I told them I could walk! I can't, much! Healer!",
+"It throbs! I've been singing over it! Could a healer look?",
+"Will the healer mind if I cry? I won't! But if I did?",
+"I'd like to lie down and be looked after! Goodness! Did I say that?",
+"Patch me up, somebody! I'll be sunny again by breakfast!",
+"Healer! I've said ouch in a whisper! This is me louder!",
+"I'm not well at all! Gosh, that felt good! Healer!"
 ]
 },
 "home/Torv is hurt": {
 "man": [
 "{n}'s only a bit hurt! Healer! Run!",
 "You can scream, {n}! I'll say it was me! Healer!",
-"Healer for {n}! Don't let them say it's nothing!"
+"Healer for {n}! Don't let them say it's nothing!",
+"{n} needs a healer! I've told them it's a scratch! It isn't!",
+"Nearly there, {n}! Everybody's so glad to see you! Healer!",
+"Somebody take {n} from me! My cheerful voice is going! Healer!",
+"{n}'s wounded! I told jokes the whole way! They laughed twice!",
+"Save {n} the softest bed! And the healer! The healer first!",
+"{n} keeps thanking me! It's too polite! It frightens me! Healer!",
+"I'm not leaving {n} with anybody but the healer! I'm not!"
 ],
 "woman": [
 "{n} is bleeding! It's all under control! Somebody, help!",
 "Make way for {n}! They're hurt! Please! Move!",
-"Don't be brave, {n}! I know what that costs! Bandages!"
+"Don't be brave, {n}! I know what that costs! Bandages!",
+"Healer! It's {n}! I'm being very calm! Look how calm!",
+"You're home, {n}! Now you can fall to bits! Healer's coming!",
+"Look after {n}! I'll be outside! Being cheerful! Somewhere!",
+"{n} keeps apologising for bleeding! Make them quit it, healer!",
+"Don't frown over {n}, healer! They'll see! Frown at me!",
+"Quickly, {n} needs mending! I can't talk this one better!",
+"{n} smiled at me! I know that smile! Get the healer!"
 ]
 },
 "home/I nearly died": {
@@ -2113,12 +2407,26 @@
 "man": [
 "All the pay! See, being pleasant works! Sometimes!",
 "The full pay! And I'd already forgiven them!",
-"The full pay! So they liked us! They did like us?"
+"The full pay! So they liked us! They did like us?",
+"All the pay! I had my brave face ready! I don't need it!",
+"The whole pay! Did we do well, then? Truly well?",
+"All of it! Quick, let's spend some before something happens!",
+"Full pay! And I only said thank you nine times!",
+"They kept their promise! People do! Isn't that... well! Isn't it!",
+"Here's all the pay! Look pleased! I want to see it!",
+"The whole pay! I shan't lie awake doing sums! What'll I do?"
 ],
 "woman": [
 "The full pay! Can I hold it? Just a moment!",
 "The whole pay! Nobody even shouted! Perfect!",
-"All our pay! I want something for myself! Is that awful?"
+"All our pay! I want something for myself! Is that awful?",
+"All the pay! I won't have to tell you anything sad!",
+"Full pay! I'd have said half was wonderful! Don't tell them!",
+"We were worth all of it! Somebody thought so! Us!",
+"All the money! Nobody's cross! Is this what evenings are like?",
+"The pay's all there! My heart's going like mad! Good mad!",
+"The full pay! I'm grinning, and nobody had to ask me!",
+"It's all there! I could sleep with the purse on my pillow!"
 ]
 },
 "home/Part of the pay": {
@@ -3827,6 +4135,88 @@
 "New people! They never ask twice how I am!",
 "I wave till you're out of sight! Then I stop!",
 "Send me anywhere! Just tell me when I'm coming home!"
+]
+},
+"skill/own-page | On their own page, whatever they are good at": {
+"man": [
+"Good news only, please! Just for today!",
+"You look worried! Shall I be cheerful at you?",
+"I slept! Some of it! Did you?",
+"Ask me something easy! Ask me about soup!",
+"Do I talk too fast? I can slow down!",
+"Nothing's wrong! Why would it be?",
+"My cheeks ache! From happiness! Mostly!"
+],
+"woman": [
+"There you are! I was getting... I was having fun!",
+"Did I laugh too loudly at supper? Be honest!",
+"Tell me all your troubles! I haven't any!",
+"I had a little cry! A sneeze! I sneezed!",
+"A visit! What a treat! Don't look too closely!",
+"Let's both smile! You go first!",
+"I've been cheerful since dawn! Could you take over for a bit?"
+]
+},
+"skill/put-to-work | The leader gives them a job, whichever it is": {
+"man": [
+"Gladly! Look in on me, would you? Or don't!",
+"Yes! Yes to that! Yes to anything, really!",
+"Delighted! I didn't even sigh! Did you notice?",
+"What if I spoil it? Haha! I won't!",
+"Wonderful! I had no plans! I never do!",
+"I'll whistle all through it! Then you'll know I'm happy!",
+"For me? Marvellous! I'd begun chatting to the furniture!"
+],
+"woman": [
+"Oh, goody! Did that sound like goody?",
+"Of course! I've never said no! Not once! Funny, that!",
+"It's not a punishment? Then how delightful!",
+"If it goes badly, I'll do it all again! Happily!",
+"Count on me! Everyone does! It's... it's so nice!",
+"Straight away! My knees just need a moment!",
+"Will you say well done after? Only a small one!"
+]
+},
+"skill/sent-on-a-quest | Put in the squad, whatever they are good at": {
+"man": [
+"Hooray! That was a real hooray!",
+"An outing! Can we all call it an outing?",
+"Will we be back? For supper, I mean! For supper!",
+"Keep my bed for me, please! I'm so excited!",
+"I'll chatter the whole way! I can't bear quiet roads!",
+"You picked me! Did somebody tell you I'm brave?",
+"Splendid! I'll just stand behind a door for a minute!"
+],
+"woman": [
+"If I'm late back, tell everyone I left laughing!",
+"How thrilling! My stomach's turning over! It's thrilled!",
+"Shall I say goodbye to people? No! Too gloomy!",
+"Don't look so serious! You're only sending me out!",
+"Count me in! And count me back in, please!",
+"Me? I've just got my breathing nice and even! Coming!",
+"Tell me it's an easy one! Even if you're fibbing!"
+]
+},
+"skill/everyday-remark | Now and then, in the fort": {
+"man": [
+"I laughed today! Really laughed! It felt so odd!",
+"Who's for a song? Anyone? A loud one?",
+"It's gone quiet! Somebody say something!",
+"There's a crack in my wall! I wish it good morning!",
+"I had a dream! Everyone left! Otherwise, super!",
+"People say I'm so easy to please! I work at it!",
+"I gave away my last biscuit! I didn't want it! Much!",
+"Somebody sighed! It wasn't me!"
+],
+"woman": [
+"I tried frowning this morning! I couldn't find it!",
+"I've written a letter! All good news! Very short!",
+"I've thought of three nice things today! Nearly three!",
+"Somebody hugged me! I held on a bit too long!",
+"Nobody argue tonight, please! We're all so happy!",
+"What does my face do when I'm asleep?",
+"I chopped an onion yesterday! I cried for ages! Marvellous!",
+"Why does everyone ask if I'm tired? I'm sparkling!"
 ]
 }
 },

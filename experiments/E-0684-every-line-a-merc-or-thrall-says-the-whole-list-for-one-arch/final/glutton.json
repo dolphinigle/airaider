@@ -305,12 +305,26 @@
 "man": [
 "Who's got bandages? I only brought buns.",
 "Don't be brave. Be back for pudding.",
-"This could go sour. Stay close."
+"This could go sour. Stay close.",
+"Could get rough. I've packed honey for the shock.",
+"Somebody might get hurt. I can't finish my pie.",
+"It might be bad. I want everyone at supper.",
+"I don't like the smell of this one.",
+"It may get nasty. My stomach's gone tight.",
+"Keep near me. This could boil over.",
+"I've only nibbled today. That's how worried I am."
 ],
 "woman": [
 "Might get rough. Eat your best bit now.",
 "I chew fast when I'm worried. Hear that?",
-"Keep your belly covered, all of you."
+"Keep your belly covered, all of you.",
+"This could hurt. Nobody go in on an empty stomach.",
+"Take care out there. I count the plates after.",
+"It could get ugly. Put the snacks away.",
+"This might get bloody. I've gone right off jam.",
+"I'm greedy, but not for trouble. Let's go carefully.",
+"Could be nasty. Even my toffee isn't helping.",
+"It's a dangerous one. Small bites, everybody."
 ]
 },
 "out/Somebody will likely get hurt": {
@@ -329,12 +343,26 @@
 "man": [
 "I hope it's not me. I bruise like pears.",
 "Who'll it be? I can't even face bacon.",
-"My bread tastes of worry."
+"My bread tastes of worry.",
+"We all know somebody'll get hurt. Pass the biscuits.",
+"Someone will get hurt. My belly's sure of it.",
+"Someone's for it today. I gave my pasty away.",
+"I'd give my hams to keep you all whole.",
+"Someone's coming home on a stretcher. I've packed sugar.",
+"There's a wound coming. It sits like cold dumplings.",
+"We won't all come back whole. Share my fudge."
 ],
 "woman": [
 "If it's me, bring soup. And a big spoon.",
 "It'll be one of us. I can't swallow.",
-"I've saved my best broth for whoever gets hurt."
+"I've saved my best broth for whoever gets hurt.",
+"I keep looking round. Who won't manage supper tonight?",
+"Someone's going to bleed. I shouldn't have had seconds.",
+"By supper one of us will be bleeding. Horrible.",
+"Everybody gets a toffee. One of you will need it.",
+"I've packed more bandages than biscuits. We'll need them.",
+"It'll be one of you, or me. Nobody's chewing.",
+"There'll be blood today. Nobody ask me to carve."
 ]
 },
 "out/A hard quest | One of the hard ones on the board": {
@@ -365,24 +393,52 @@
 "man": [
 "Me first! Just like at dinner!",
 "Hands off, this one's on my plate.",
-"Finally! I've been starving for one like this."
+"Finally! I've been starving for one like this.",
+"This job's made for me. Like gravy for potatoes.",
+"Leave these to me. Go and have a snack.",
+"They need me for this! I'm glad I ate.",
+"My mouth's watering. This one's mine.",
+"I'll have this done before a pie cools.",
+"For once they need me more than the cook.",
+"Don't worry about this one. I'll chew it up."
 ],
 "woman": [
 "This job's my favourite dish.",
 "Let me at it! I'll leave you crumbs.",
-"Big helping of this one for me, please."
+"Big helping of this one for me, please.",
+"Elbow room, everyone! I'm good at this one.",
+"I've waited for this one like plum season.",
+"I know these. Easy as shelling peas.",
+"Mine! Can I have yours as well?",
+"This job suits me. Is there another after it?",
+"I won't even need a snack for this one.",
+"I know just how to carve this one."
 ]
 },
 "out/It worries me | They're bad against this": {
 "man": [
 "I'll be a wet biscuit out there.",
 "Could somebody take my helping of these?",
-"I won't even dent their crust."
+"I won't even dent their crust.",
+"They won't even notice me. I'm thin gravy.",
+"I've lost my appetite. This one's wrong for me.",
+"Why me? I'm all wrong for this. I need cake.",
+"This one's too tough for me to chew.",
+"Couldn't I have an easier one? With gravy?",
+"Any job but this one. I'd scrub the cauldrons.",
+"I'm wrong for these. I've started chewing my nails."
 ],
 "woman": [
 "This one's all bones for me.",
 "I'll be eating soup with a fork out there.",
-"Help me with this one? I'll share my nuts."
+"Help me with this one? I'll share my nuts.",
+"This one will stick in my throat.",
+"Wrong job for me. I'd rather eat raw turnips.",
+"They'll brush me off like crumbs.",
+"I'm as wrong for this as salt in tea.",
+"I'm not made for this. I'm made for dumplings.",
+"Can I swap jobs? I'd throw in my cake.",
+"I'm no help against these. I'll carry the ham."
 ]
 },
 "out/The client wants my skill | An odd job, just right for them": {
@@ -437,12 +493,26 @@
 "man": [
 "I've only fought over the last dumpling.",
 "Stand by me? I'm soft as butter.",
-"Folk think big eaters can fight. I can't."
+"Folk think big eaters can fight. I can't.",
+"I can't fight. Could we feed them instead?",
+"Nobody taught me to hit things. Only to eat.",
+"Which end do I hold? I've only held spoons.",
+"Can I guard the food? I can't fight.",
+"Fighting lessons were always at mealtimes. I never went.",
+"Me, fight? I'd sooner skip supper.",
+"Show me how to fight. I'll pay in sausages."
 ],
 "woman": [
 "I've only ever hit dough.",
 "I can't fight. Does biting count?",
-"Fighting? My knees are jelly."
+"Fighting? My knees are jelly.",
+"Somebody show me a punch. After we've eaten.",
+"I'm no fighter. I wish I were at table.",
+"I can't fight. My arms are for reaching dishes.",
+"How do you fight people you'd rather eat with?",
+"Where do they hit beginners? Not the stomach, surely?",
+"I've no idea how to fight. I'd throw turnips.",
+"I can't fight. I'm too scared to chew."
 ]
 },
 "out/A job for my own people": {
@@ -1645,24 +1715,52 @@
 "man": [
 "We've won. Who's got the bread?",
 "More of them? Let me swallow first.",
-"That's them beaten. I could murder a pear."
+"That's them beaten. I could murder a pear.",
+"Beaten! Everybody have a handful of nuts.",
+"One lot down. A short rest and a sausage?",
+"Well fought. You can each have one raisin.",
+"Are there more? I'll save my pasty, then.",
+"Done with them. I'd love some cold milk.",
+"Won! My arms are tired. My jaw isn't.",
+"That's the fight over. Let's see to the sausages."
 ],
 "woman": [
 "Can we stop for a bite now?",
 "Check their bags for sausages.",
-"Good. I've earned my dumplings."
+"Good. I've earned my dumplings.",
+"That's them finished. I'm having my egg now.",
+"We won! Fighting makes me crave pickles.",
+"They're done. I was still chewing when they came.",
+"Won. Let's find somewhere nice to eat.",
+"We've won. Check nobody trod on the food.",
+"If there's more of them, I need a nibble.",
+"They fought on empty stomachs. You could see it."
 ]
 },
 "after/Nobody was hurt": {
 "man": [
 "Not one scratch! I could kiss a ham.",
 "Same number of bowls as this morning. Good.",
-"Everyone's fine. My stomach can unclench."
+"Everyone's fine. My stomach can unclench.",
+"Nobody's hurt! I'll even share the fudge.",
+"Not a scratch. Smooth as butter, all of us.",
+"Everybody's whole. I was dreading my next meal.",
+"Turn round. No holes? Good. Now we eat.",
+"They never touched us! Like eggs in straw.",
+"Not one of us hurt. My appetite's come back.",
+"No scratches? Not even on the sausages?"
 ],
 "woman": [
 "No wounded to feed first? Lovely.",
 "We're all fine! That calls for pancakes.",
-"Nobody's bleeding. I can enjoy my lunch."
+"Nobody's bleeding. I can enjoy my lunch.",
+"No one's hurt! Hug me. Mind the pasty.",
+"Not a bruise on us. Not like my pears.",
+"Everybody's all right? Then I'm having a biscuit.",
+"I checked all of you before checking the food.",
+"Not a scratch! Let's eat sitting down, like lords.",
+"We're all in one piece. Like a good pie.",
+"All unhurt. I could cry into my soup."
 ]
 },
 "after/Over quickly": {
@@ -1693,36 +1791,78 @@
 "man": [
 "{n}, have my pudding. I mean it.",
 "I'm not eating till you sit up, {n}.",
-"Don't you leave, {n}. Who'd guard my plate?"
+"Don't you leave, {n}. Who'd guard my plate?",
+"Can you swallow, {n}? Try a little water.",
+"Smell this, {n}. It's ham. Come on, wake up.",
+"Forget the food, {n}. I'm staying right here.",
+"You can eat off my plate, {n}. Any time.",
+"I've got honey, {n}. Open your mouth a little.",
+"You laugh when I eat, {n}. Don't stop now.",
+"{n}, I've stopped thinking about food. Wake up."
 ],
 "woman": [
 "What do you want for breakfast, {n}? Tell me.",
 "I'm saving you some soup, {n}. Hear me?",
-"{n}, I'll chew quietly from now on. Just live."
+"{n}, I'll chew quietly from now on. Just live.",
+"{n}, who'll sit next to me at table?",
+"Have my last sausage, {n}. All of it. Look.",
+"Breathe, {n}. Slowly, like blowing on hot soup.",
+"I can't swallow, {n}. Say something to me.",
+"I can't fix this with soup, {n}. Help me.",
+"Steal my food, {n}. Anything. Just move.",
+"Keep warm, {n}. Think of a full oven."
 ]
 },
 "after/I got hurt": {
 "man": [
 "Can I still chew? Yes. I'm fine.",
 "Don't tell the cook. I'll get only broth.",
-"I feel like beaten dough. I'm up."
+"I feel like beaten dough. I'm up.",
+"I'm up. I need something sweet, quickly.",
+"That hurt. I nearly brought up my porridge.",
+"I'm on my feet. Who took my sausage?",
+"Ow. Do I get extra helpings for this?",
+"I'm hurt, but I could manage an egg.",
+"Down there I smelled roast pork. There wasn't any.",
+"Help me stand straight. I feel like custard."
 ],
 "woman": [
 "I'm up. Did my lunch get squashed?",
 "I thought about soup down there.",
-"Ow. Soft food for me, please."
+"Ow. Soft food for me, please.",
+"I've been flattened like a pancake.",
+"I'm up again. Teeth all there? Good.",
+"Is that jam? No. I'm bleeding.",
+"They floored me. I want hot milk and honey.",
+"I had to get up. There's pie at home.",
+"Somebody hold my apple. I'm dizzy from that knock.",
+"I'm up, but don't make me bend for crumbs."
 ]
 },
 "after/It was very close | Nearly fell": {
 "man": [
 "I could've died with my plums unopened!",
 "I'm all shaky. Has anyone got sugar?",
-"My mouth's gone dry as old crackers."
+"My mouth's gone dry as old crackers.",
+"I saw every meal I've ever had just now.",
+"Close, that. My legs are wet noodles.",
+"I nearly fell. I need to hold a sausage.",
+"I was almost done for. Let me sit and chew.",
+"That nearly put me off my food for ever.",
+"That blow missed me by a bacon rind.",
+"I was nearly down. I've bitten through my spoon."
 ],
 "woman": [
 "I'm trembling like jelly. Give me a minute.",
 "Too close. I want my soup.",
-"That scared me worse than an empty cupboard."
+"That scared me worse than an empty cupboard.",
+"Too close. My heart's going like a butter churn.",
+"I nearly dropped. Feed me something, quickly.",
+"Close one. I can still taste it. Like tin.",
+"I was hanging on by a noodle.",
+"I'm still standing? Then I'm eating everything tonight.",
+"They almost had me. I swallowed a walnut whole.",
+"I was going. Then I smelled onions. I swear."
 ]
 },
 "after/Barely standing | On their last strength": {
@@ -1741,24 +1881,52 @@
 "man": [
 "Tell the cook who got the leader.",
 "That was the leader? I've got crumbs on me.",
-"Got their leader! I'd like goose tonight, please."
+"Got their leader! I'd like goose tonight, please.",
+"I finished their leader. I always finish.",
+"Did you see? I got the leader! Somebody bake something!",
+"I felled their leader! I feel ten dumplings tall.",
+"I got the leader! And I nearly stopped to snack!",
+"That was my blow! Their leader! Ring the dinner bell!",
+"Their leader's beaten. My hand's too shaky for soup.",
+"Nobody laughs at my third helping now. Leader's down!"
 ],
 "woman": [
 "Who called me greedy? I just dropped their leader.",
 "I really got their leader? Cheese. I need cheese.",
-"I struck down their leader on half a biscuit!"
+"I struck down their leader on half a biscuit!",
+"I want a pie shaped like their leader. I won.",
+"I knocked their leader flat as a flounder!",
+"I felled their leader! Name a sausage after me!",
+"I ended it! Their leader! I want buttered everything!",
+"Beating their leader tastes better than honeycomb.",
+"Their leader folded like an omelette. I did that!",
+"I put their leader down without spilling my nuts."
 ]
 },
 "after/Torv did most of it": {
 "man": [
 "You had my share too, {n}. Sorry.",
 "{n} gets the crackling. No arguing.",
-"What do they feed you, {n}? I want some."
+"What do they feed you, {n}? I want some.",
+"You must be empty, {n}, after fighting so many.",
+"{n} fought, I nibbled. I'll do better.",
+"Here, {n}. My best plum. You fought hardest.",
+"You gobbled up that fight, {n}.",
+"{n} did the most. I'll carry their food bag.",
+"With you fighting, {n}, I could've had a picnic.",
+"You fight so fast, {n}. Do you eat that fast?"
 ],
 "woman": [
 "You did all that, {n}? Have you had lunch?",
 "I'd give you my bacon, {n}. Nearly.",
-"{n} worked hardest. Serve them first. Then me."
+"{n} worked hardest. Serve them first. Then me.",
+"{n} did nearly all of that. Fetch them nuts.",
+"I'd just picked one, {n}, and you'd had it.",
+"You earned the marrowbone, {n}. Most were yours.",
+"All that fighting without a snack, {n}? How?",
+"{n} did the most. I'll pass them the salt.",
+"{n} beat them, mostly. I kept the biscuits safe.",
+"{n} fought like it was the last tray of buns."
 ]
 },
 "after/Torv felled one after another": {
@@ -1813,12 +1981,26 @@
 "man": [
 "That was perfect! Don't send it back!",
 "Perfect hit. You're harder than week-old bread.",
-"That hit was perfect. I'm losing my appetite."
+"That hit was perfect. I'm losing my appetite.",
+"Right in the middle! Why aren't you soup?",
+"I rang that one like a dinner gong! Still standing!",
+"Perfect hit, and still up? Who fed that one?",
+"That hit would've tenderised an ox.",
+"Beautiful hit. It barely cracked the shell.",
+"What a hit! And that one wanted seconds.",
+"My finest hit. That one was all gristle."
 ],
 "woman": [
 "My best hit! Tough as old mutton, that one.",
 "I put my breakfast into that! Fall over!",
-"Lovely hit. That one needs longer, like beans."
+"Lovely hit. That one needs longer, like beans.",
+"Perfect, and it still stood there. I was starving!",
+"I couldn't have hit harder with a ham.",
+"Such a good hit. I'd have gone home to supper.",
+"That hit deserved a cake. It didn't even fall.",
+"I've cracked lobsters with less! Why didn't it fall?",
+"Perfect hit, and it just wobbled. Like brawn.",
+"Perfect hit! I'd already started thinking about supper."
 ]
 },
 "after/Worn down at last | Poison, fire or bleeding did it": {
@@ -1909,24 +2091,52 @@
 "man": [
 "Swallow and run!",
 "Run! I've a ham at home!",
-"Too much on our plate! Back, back!"
+"Too much on our plate! Back, back!",
+"Go! I'll eat when I've got breath!",
+"Run! I shouldn't have had thirds!",
+"Back! They'll make mincemeat of us!",
+"Don't stop for the sausages! Run!",
+"Home! To the kitchen! Run!",
+"Run! Oh, my poor porridge!",
+"Out! Get out! It's all gone sour!"
 ],
 "woman": [
 "Leave the food! I mean it! Run!",
 "Run! We'll have lunch somewhere else!",
-"Faster! I'm not being somebody's dinner!"
+"Faster! I'm not being somebody's dinner!",
+"Not the hamper! Your legs! Run!",
+"Throw them the ham! Now run!",
+"Out, out, like the kitchen's on fire!",
+"Run like there's one dumpling left!",
+"Don't look back! Think of gravy! Run!",
+"Leg it! Like we've robbed a bakery!",
+"Hold your bellies and run!"
 ]
 },
 "home/A good quest": {
 "man": [
 "We won! Who's cooking? I'll peel.",
 "Nobody needs feeding by spoon. Good win!",
-"Won it. I'm having the big plate."
+"Won it. I'm having the big plate.",
+"All safe. Now I can taste things again.",
+"Nobody hurt! Somebody roast something!",
+"Everybody's whole. That's better than goose.",
+"That went down like warm custard.",
+"A win and no bandages. I fancy pancakes.",
+"We won! Squeeze up, I'm eating with everybody.",
+"We won! I've saved one fig for this."
 ],
 "woman": [
 "We won! Straight to the kitchen, please.",
 "All of us home. Lay the long table.",
-"Nobody badly hurt? Then I'm having seconds."
+"Nobody badly hurt? Then I'm having seconds.",
+"We won! Is there anything hot?",
+"We won, and my apples aren't even bruised!",
+"We won! Have we missed supper?",
+"I was worried for you all. Now I'm starving.",
+"We won! I'd like a whole duck now.",
+"We won! My mouth's been watering for miles.",
+"They're beaten, we're fine, and I want crumble."
 ]
 },
 "home/We won, but it cost us": {
@@ -1945,12 +2155,26 @@
 "man": [
 "We lost. Even gravy won't fix it.",
 "Don't cook anything nice. We lost.",
-"How did we lose? I ate so well!"
+"How did we lose? I ate so well!",
+"We lost. Everything tastes of ash.",
+"We failed. I don't deserve gravy. A little, perhaps.",
+"They beat us. I'm eating until I feel better.",
+"I hate losing. It's worse than cold porridge.",
+"We lost. Did you keep supper for us anyway?",
+"All that walking, all that dried meat. For nothing.",
+"We lost. Somebody else can have the big spoon."
 ],
 "woman": [
 "We lost. I've gone off my dumplings.",
 "Is the kitchen still open to losers?",
-"It's failed. Let me sulk near the oven."
+"It's failed. Let me sulk near the oven.",
+"I keep chewing it over. We should've won.",
+"It's not done. I feel hollow, and I've eaten.",
+"No win, no goose. I'd promised myself goose.",
+"We made a mess of it. Like dropped eggs.",
+"We lost. I even left my crusts.",
+"There was going to be a feast. We lost.",
+"We lost. It's stuck in my throat like oatcake."
 ]
 },
 "home/We turned back in time": {
@@ -2029,60 +2253,130 @@
 "man": [
 "Biggest helping for {n}. They did the fighting.",
 "Were we any help, {n}? I feel like parsley.",
-"You did my share, {n}. Not at dinner, though."
+"You did my share, {n}. Not at dinner, though.",
+"Sit down, {n}. You fought. I'll fetch your supper.",
+"I'd barely swallowed, {n}, and you'd beaten them!",
+"You left me no enemies, {n}. Leave me potatoes.",
+"What do you eat to fight like that, {n}?",
+"{n} fights like I eat. Nobody else gets any.",
+"I'm ashamed, {n}. You fought, I got peckish.",
+"You cleared them like a plate, {n}."
 ],
 "woman": [
 "{n}, you fought for six. Eat for six.",
 "I owe you a fight, {n}. Not a sausage.",
-"{n}, you did all that fighting. Aren't you starving?"
+"{n}, you did all that fighting. Aren't you starving?",
+"You had all the enemies, {n}. Was it filling?",
+"You fought, {n}, I watched. I'll wash your bowl.",
+"All that fighting, {n}. Have some of my honey.",
+"I hardly got a taste of the fight, {n}.",
+"I brought the pies. {n} brought the fighting.",
+"I only held your snacks, {n}. You did the fighting.",
+"Without you, {n}, we'd still be fighting at supper."
 ]
 },
 "home/Torv took the blows for us": {
 "man": [
 "Can you hold a fork, {n}? You shielded us.",
 "You got pounded like dough for us, {n}.",
-"{n} shielded me. They can have a bite."
+"{n} shielded me. They can have a bite.",
+"You took our blows, {n}. Have my oven seat.",
+"Does it hurt to chew, {n}? You took everything.",
+"That blow was mine, {n}. What can I cook?",
+"Somebody get {n} gravy. They were hit for us.",
+"You had seconds of those blows, {n}. Why?",
+"{n} got hit so I could have my supper.",
+"Don't shield us again, {n}. I couldn't eat."
 ],
 "woman": [
 "Soup for {n}. They took all our knocks.",
 "You covered us like a pot lid, {n}.",
-"{n} took my bruises. I'd nearly share my pie."
+"{n} took my bruises. I'd nearly share my pie.",
+"{n} stood between us and them. Warm some milk.",
+"Lean on me to the kitchen, {n}. You shielded us.",
+"They'd have flattened me like pastry without {n}.",
+"Behind you, {n}, I felt snug as a pickle.",
+"I ate your biscuits, {n}, and you still shielded me.",
+"{n} got hit for me. My biscuit won't go down.",
+"You're tenderised, {n}, and it's our fault. Sit down."
 ]
 },
 "home/What a moment Torv had": {
 "man": [
 "I forgot about food, {n}! What did you do?",
 "I'm telling the cook what you did, {n}.",
-"That was better than pudding, {n}. I mean it."
+"That was better than pudding, {n}. I mean it.",
+"I nearly choked on my egg watching you, {n}!",
+"Sit, {n}. Eat. How did you do that?",
+"I'll remember what {n} did longer than any feast.",
+"I've seen a whole ox roasted, {n}. This beat it.",
+"I'd queue for that, {n}. Like for hot doughnuts.",
+"What {n} did gave me shivers. Like good mustard.",
+"After what you did, {n}, the wishbone's yours."
 ],
 "woman": [
 "{n}, I dropped my sausage watching that!",
 "How, {n}? What was in your porridge?",
-"My mouth was full, {n}, but I cheered!"
+"My mouth was full, {n}, but I cheered!",
+"What you did, {n}! I need to sit and eat.",
+"I'd skip supper to see that again, {n}.",
+"{n}, you were delicious to watch!",
+"I'll be chewing over what {n} did for weeks.",
+"Nobody eats till {n} shows us that again!",
+"I squeezed my plum flat watching you, {n}!",
+"I want the recipe for what you did, {n}."
 ]
 },
 "home/I'm hurt": {
 "man": [
 "Healer! I can't lift my fork.",
 "It stings like onions. Where's the healer?",
-"Patch me up, healer. Talk to me about bacon."
+"Patch me up, healer. Talk to me about bacon.",
+"Healer! I'm leaking like a bad pie.",
+"Get me to the healer. Slowly, past the kitchen.",
+"Don't put me on gruel, healer. Just mend me.",
+"Healer, something's wrong. Food smells of nothing.",
+"It hurts. Healer, have you got anything sweet?",
+"I thought of ribs all the way. Healer, quick.",
+"Healer! I've been carved and I don't like it."
 ],
 "woman": [
 "I'm hurt. Does the healer bring soup?",
 "Stitch me quickly. Stew goes cold.",
-"Healer, please. I can't even fancy a pear."
+"Healer, please. I can't even fancy a pear.",
+"Healer! Before supper, if you can.",
+"I'm wounded. Somebody fetch the healer and a bun.",
+"Healer! Don't say I can't eat for a day.",
+"I've bled on my apples. I need the healer.",
+"Let me lie down, healer. Near the oven?",
+"I'm split like an overripe plum. Healer!",
+"Fix me up, healer. There's a table waiting for me."
 ]
 },
 "home/Torv is hurt": {
 "man": [
 "{n} said no to cake. Get the healer!",
 "Healer first, {n}. Then I'll feed you myself.",
-"{n}'s bleeding! Healer! Never mind my plate."
+"{n}'s bleeding! Healer! Never mind my plate.",
+"Clear the big table! {n} needs the healer!",
+"Healer, look after {n}. I'll bring you both supper.",
+"Hold on, {n}. The healer, then anything you fancy.",
+"Somebody boil water! Not for eggs! For {n}!",
+"I gave {n} my honey. It isn't enough. Healer!",
+"See the healer, {n}. I'll save you the soft bits.",
+"Straight past the kitchen, {n}. Healer. Don't stop for me."
 ],
 "woman": [
 "Healer for {n}! Leave the soup, run!",
 "Does it hurt to swallow, {n}? Healer's coming.",
-"{n}'s hurt. I'll sit there and chew quietly."
+"{n}'s hurt. I'll sit there and chew quietly.",
+"How long before {n} can eat, healer?",
+"No gruel for {n}, healer. Give them something proper.",
+"{n}'s wounded. Nobody start supper till they're seen to.",
+"When did you last eat, {n}? The healer will ask.",
+"Bite on my wooden spoon, {n}. Here's the healer.",
+"{n} groaned, and not from overeating. Get the healer!",
+"Healer, what mustn't {n} eat? I'll keep it away."
 ]
 },
 "home/I nearly died": {
@@ -2113,12 +2407,26 @@
 "man": [
 "Full pay! Can we get a second oven?",
 "All of it? Let's buy a pig.",
-"Full pay smells better than bacon."
+"Full pay smells better than bacon.",
+"Full pay! Somebody send to the butcher.",
+"Every coin! Let's have meat twice a day.",
+"All of it! I was once paid in turnips.",
+"The whole pay? Nobody's nibbled at it? Good.",
+"All our pay! No thin soup this month.",
+"All of it? I'm ordering a barrel of herring.",
+"Full pay! Cream on everything!"
 ],
 "woman": [
 "That's all of it? That's a winter of sausages!",
 "Full pay! Please, fill the larder to the door.",
-"All that pay. I once begged for peelings."
+"All that pay. I once begged for peelings.",
+"All the money! Can we have oranges?",
+"Full pay. Get the cook a bigger pot.",
+"The whole lot! Who's coming to market?",
+"All of it? I should send them some jam.",
+"Full pay! May I hold it? My hands are clean.",
+"Every last coin. Like a plate licked clean.",
+"Every coin's here! I want to try saffron."
 ]
 },
 "home/Part of the pay": {
@@ -3827,6 +4135,88 @@
 "I'd go anywhere for a week. I'd pack cheese.",
 "My loan gold would buy so much ham.",
 "Strangers count my helpings. You lot don't."
+]
+},
+"skill/own-page | On their own page, whatever they are good at": {
+"man": [
+"Do you like the crispy bits? Say no.",
+"Have my bed, if you like. Not my supper.",
+"Any stew left?",
+"Do you really stop at one plate?",
+"Do you salt your porridge? Be honest.",
+"I've been thinking about mushrooms. In butter.",
+"Whose table did you eat at, growing up?"
+],
+"woman": [
+"Oh, it's you. Did you bring anything?",
+"You swallow too fast. I worry about you.",
+"Who gets your crusts?",
+"I could eat. Could you?",
+"Ask the cook for dumplings. They listen to you.",
+"I'm in a buttery sort of mood.",
+"Nobody ever asks me if I'm full."
+]
+},
+"skill/put-to-work | The leader gives them a job, whichever it is": {
+"man": [
+"I'll do it. Keep my plate warm.",
+"Can I chew while I work?",
+"That's a two supper job, that.",
+"Good. Then nobody can grudge me seconds.",
+"Yes. Let me swallow.",
+"Who'll watch my sausages meanwhile?",
+"Long job? I'd better fetch some nuts."
+],
+"woman": [
+"I'm yours until supper.",
+"Shout for me when the stew's ready.",
+"Don't let them start eating without me.",
+"Big job or small? I'm packing apples.",
+"If I slow down, pass me something.",
+"Is there any tasting in it?",
+"You'll find me there. Follow the crumbs."
+]
+},
+"skill/sent-on-a-quest | Put in the squad, whatever they are good at": {
+"man": [
+"Who's carrying the food?",
+"Me? Then pack double.",
+"I'm coming. So is my sausage.",
+"Do we stop for meals, or just walk?",
+"I'll miss supper here. That hurts.",
+"I once marched two days on one turnip.",
+"Hands off my shelf in the larder, everyone."
+],
+"woman": [
+"What's for supper out there?",
+"I'm in. Bring the big pot.",
+"Wait, I have to fill my pockets.",
+"I'll go. I want a roast when we're back.",
+"Any berries along the way?",
+"Short rations frighten me. Nothing else does.",
+"How many sausages is a long journey?"
+]
+},
+"skill/everyday-remark | Now and then, in the fort": {
+"man": [
+"Is that onions frying?",
+"What do kings have for breakfast, I wonder?",
+"One egg. Who can live on one egg?",
+"I should've taken that last dumpling.",
+"I'll just look in the larder. Only look.",
+"I hate eating alone. Nobody leaves me anything.",
+"Dripping on toast tonight. Yes.",
+"I thought I was full. It passed."
+],
+"woman": [
+"Supper's much too far from breakfast.",
+"I could murder a plum.",
+"I hid a sausage somewhere. Where?",
+"Who leaves half a potato? Who?",
+"One day I'll have a whole ham to myself.",
+"Nobody wash the stew pot before I've seen it.",
+"I'm sorry about that pie. It was for sharing.",
+"They never seat me near the roast. Why?"
 ]
 }
 },

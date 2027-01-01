@@ -293,12 +293,26 @@
 "man": [
 "If I scream, it may be nerves. Come anyway!",
 "Danger, perhaps! Somebody walk close beside me!",
-"Rough, they say! I felt so brave at the gate!"
+"Rough, they say! I felt so brave at the gate!",
+"My neck's gone cold! That's a dreadful sign!",
+"How rough? A little rough? Oh, don't answer!",
+"I've made my peace with everyone! Except the cook!",
+"Did anybody bring bandages? Show me! I must see them!",
+"I never said goodbye to my cell! What if...?",
+"I'm pale, aren't I? It's the thought of trouble!",
+"We might be hurt! We might be splendid! I'm dizzy!"
 ],
 "woman": [
 "Who catches me if I swoon? Decide now!",
 "If there's trouble, call my name! Loudly! Twice!",
-"Swear we'll all come back! Swear it to me!"
+"Swear we'll all come back! Swear it to me!",
+"Danger makes my ears ring! They're ringing now!",
+"I'll be calm if it gets rough! I've been practising!",
+"Somebody make me laugh, before I think about it!",
+"What a road! And what horrors at the end of it?",
+"If I freeze out there, shake me! Hard!",
+"I slept so badly! I knew it would be dangerous!",
+"Is it too soon to be frightened? I've started!"
 ]
 },
 "out/Somebody will likely get hurt": {
@@ -317,12 +331,26 @@
 "man": [
 "Look at us, all unhurt! Let me remember it!",
 "Whoever's hurt, I'll cry for help. I'm very loud.",
-"Must somebody bleed today? Oh, my poor heart!"
+"Must somebody bleed today? Oh, my poor heart!",
+"Slower! Nobody's wounded while we're still walking!",
+"I keep counting us! I can't stop counting!",
+"Forgive me whatever I've done! Now, before somebody's hurt!",
+"If it's me, hold my head up! Gently!",
+"It'll be me! I felt it when I woke!",
+"I can't look at your faces! One of you, hurt!",
+"I begged the sky to spare us all! It won't!"
 ],
 "woman": [
 "Not you! Not me! Oh, who, then?",
 "Let me embrace you all now, while nothing hurts!",
-"I've wept over splinters. What will I do today?"
+"I've wept over splinters. What will I do today?",
+"Smile at me, each of you! Before the pain comes!",
+"Someone will be carried home! I can already see it!",
+"I'd give up my supper for a month to spare us!",
+"Why is nobody crying out? We know what's coming!",
+"Will it be quick? I hope it's quick for them!",
+"I'll tear up my blanket for bandages! Gladly!",
+"Let's turn round! Someone will be wounded, and I can't allow it!"
 ]
 },
 "out/A hard quest | One of the hard ones on the board": {
@@ -353,24 +381,52 @@
 "man": [
 "My moment! I've waited so long for it!",
 "They need what I can do! Me! I'm giddy!",
-"This job is mine! Promise you'll all watch me!"
+"This job is mine! Promise you'll all watch me!",
+"Every step brings me closer to my glory!",
+"Was this job made for me? It was! It was!",
+"Look how I'm walking! That's a man who's needed!",
+"Let me go in first! This is mine!",
+"I've rehearsed this very job in my cell!",
+"Pity whoever's waiting for us! I'm exactly what they dread!",
+"Walk behind me and marvel! This job fits me perfectly!"
 ],
 "woman": [
 "Me! It needs me! Oh, I'm dizzy!",
 "They'll stop rolling their eyes at me after today!",
-"Oh, I could kiss whoever found this job!"
+"Oh, I could kiss whoever found this job!",
+"For this, I was born! I'm sure of it!",
+"Faster! My great day is waiting!",
+"I'm not even trembling! This one I can do!",
+"Did they really say I'm right for it? Repeat it!",
+"So all my suffering was practice for this!",
+"I want it to be hard! I'm ready for it!",
+"Nobody could do this job as I shall! Nobody!"
 ]
 },
 "out/It worries me | They're bad against this": {
 "man": [
 "My finest efforts will do nothing! Nothing!",
 "You're sending me against those? I've gone cold!",
-"I'll be dreadful at this. Look kindly on me."
+"I'll be dreadful at this. Look kindly on me.",
+"They'll laugh at my blows! I can't endure laughter!",
+"Whoever's better at this, stand by me! I implore you!",
+"Wrong man, wrong job! And still my feet walk on!",
+"I'll try everything I know! And then what?",
+"Every night I've dreaded a job like this one!",
+"I feel so small! I'm never small!",
+"Somebody lend me a plan! Mine are all hopeless!"
 ],
 "woman": [
 "Of all the jobs, this one! I'm undone!",
 "Is there truly nobody better? Oh, I'm trembling!",
-"Tell me what to do, for I'm lost here!"
+"Tell me what to do, for I'm lost here!",
+"I've nothing that'll trouble them! Nothing but my voice!",
+"Why couldn't it be a job I'm good at?",
+"I want to shine, and this job won't let me!",
+"Let me follow somebody who knows how to do this!",
+"I failed at something like this once. I took to bed!",
+"Be patient with me out there! I'll be hopeless!",
+"Can one be miscast for a battle? I am! Horribly!"
 ]
 },
 "out/The client wants my skill | An odd job, just right for them": {
@@ -425,12 +481,26 @@
 "man": [
 "I can't fight! As a boy I always played dead!",
 "Stand in front of me! I've never fought anyone!",
-"A real fight! Me! Does one shout first?"
+"A real fight! Me! Does one shout first?",
+"I've only ever fought in my dreams! And lost!",
+"Where does one look during a fight? At their eyes?",
+"Never one fight in my life! And now, this!",
+"I learned an honest trade! Nobody mentioned battles!",
+"I've watched battles from behind a curtain! Never from inside one!",
+"I flinch when a door slams! How shall I bear a battle?",
+"Nobody ever challenged me to a duel! I was so grateful!"
 ],
 "woman": [
 "I've swooned at fights! I've never been in one!",
 "Teach me one blow! Just one! Quickly!",
-"If I shriek at them, will they go away?"
+"If I shriek at them, will they go away?",
+"What if I close my eyes? Is that allowed?",
+"I'm no fighter! Oh, why does nobody turn back?",
+"I know my trade, and nothing of fighting! Pity me!",
+"When it starts, somebody push me the right way!",
+"Me, in a battle! My old neighbours would faint!",
+"I've only ever struck a pillow! Will that do?",
+"I apologise when I step on beetles! How can I fight?"
 ]
 },
 "out/A job for my own people": {
@@ -1525,24 +1595,52 @@
 "man": [
 "Victory! Oh, stay and savour it with me!",
 "Behold us! Still standing, and so splendid!",
-"My knees trembled throughout. Did it show?"
+"My knees trembled throughout. Did it show?",
+"Won! Let me lean on something and gasp!",
+"I roared! Did you know I could roar like that?",
+"It's over? Truly over? Oh, sweet silence!",
+"I thought that fight would go on forever!",
+"What a fight! I want to remember every second!",
+"I feel ten feet tall! Will it wear off?",
+"Wait, wait! Let me bow to the field first!"
 ],
 "woman": [
 "Did you hear me cry out? I meant it all!",
 "I'm always told I'm too much. Not in a fight!",
-"Let me weep a little. It's only joy!"
+"Let me weep a little. It's only joy!",
+"We won! Embrace me, somebody! Anybody!",
+"I'm still shaking, and I feel marvellous!",
+"How quiet it goes, after all that screaming!",
+"We beat them! Should one cheer, or is it rude?",
+"My voice has gone! I used it all on them!",
+"Oh, we were magnificent! Say that we were!",
+"Fan me! That fight has quite undone me!"
 ]
 },
 "after/Nobody was hurt": {
 "man": [
 "Unharmed, all of us! I could swoon with relief!",
 "Nobody's bleeding? Oh, I had dreaded it so!",
-"I had a farewell ready for each of you!"
+"I had a farewell ready for each of you!",
+"I never dared hope for this! Everyone's untouched!",
+"Turn around, all of you! Not a scratch? Incredible!",
+"I held my breath for us! I can let go!",
+"We're as whole as we were at breakfast! Bliss!",
+"Somebody must be watching over us! Thank you, whoever you are!",
+"No blood! Oh, I do so hate blood!",
+"May every fight be like this one! Every single one!"
 ],
 "woman": [
 "I want to sing! Nobody's hurt!",
 "Not a bruise on us! I'm weeping, and I don't care!",
-"All unhurt! Let me look at you, all of you!"
+"All unhurt! Let me look at you, all of you!",
+"We're perfect! Look at us! Untouched!",
+"I'd prayed for this! Loudly, all last night!",
+"Is it a miracle? It feels like one!",
+"Link arms with me! We're all in one piece!",
+"Dance with me! We've all kept our blood inside us!",
+"All that fury, and it never touched one of us!",
+"Nobody to bandage! Nobody to mourn! What a heavenly fight!"
 ]
 },
 "after/Over quickly": {
@@ -1573,36 +1671,78 @@
 "man": [
 "I'll do the groaning for both of us, {n}. Rest.",
 "Oh, {n}, why you? I'm the one who swoons!",
-"You're breathing, {n}! Oh, what a beautiful sound!"
+"You're breathing, {n}! Oh, what a beautiful sound!",
+"{n}! You're alive! Oh, stay alive, I implore you!",
+"Lie still, {n}! I'll shout until help comes!",
+"It should have been me, {n}! I'd have fallen better!",
+"Look at the sky, {n}, not the wound! Look up!",
+"Blink at me, {n}! Once! Oh, you wonderful creature!",
+"Shall I recite something, {n}? Groan if you hate it!",
+"Please don't go, {n}! So few people listen to me!"
 ],
 "woman": [
 "I'll sing to you, {n}. Just keep listening.",
 "Oh, {n}, I saw you fall! Speak to me!",
-"Curse my shaking hands! I'll be gentle, {n}, I swear!"
+"Curse my shaking hands! I'll be gentle, {n}, I swear!",
+"You will not die, {n}! I won't allow it!",
+"So pale, {n}! You frighten me! Say something rude!",
+"Where does it hurt, {n}? Oh, everywhere? My poor dear!",
+"Think of supper, {n}! I'll feed you every spoonful!",
+"Hush, {n}. I'm being calm. See how calm I am!",
+"You've still got to quarrel with me tomorrow, {n}!",
+"I thought I'd lost you, {n}! I can't stop trembling!"
 ]
 },
 "after/I got hurt": {
 "man": [
 "I have returned! Oh, it hurts to return!",
 "Is there much blood? Don't spare me!",
-"I used to practise falling. It never hurt like this!"
+"I used to practise falling. It never hurt like this!",
+"Down I went! The world went black! Black!",
+"I'm standing, but only from pride! Catch me!",
+"Oh, the pain! It comes in waves!",
+"Did I fall nobly? Please say I fell nobly!",
+"Ow! No speech. Just ow!",
+"I thought nobody would come back for me!",
+"They struck me down! Me! What had I done to them?"
 ],
 "woman": [
 "I fell! Did nobody scream for me?",
 "People think I'm pretending. I'm not, I'm really hurt!",
-"I'm up, but so dizzy. Oh, be gentle!"
+"I'm up, but so dizzy. Oh, be gentle!",
+"The ground was so cold! I thought I'd stay there!",
+"Don't make me sit! If I sit, I'll never rise!",
+"All my swoons, and not one prepared me for this!",
+"I called for my mother, didn't I? Nobody repeat it!",
+"It throbs! Oh, how it throbs! Talk to me!",
+"Somebody look at the wound for me! I daren't!",
+"I don't want to be brave now! I want a blanket!"
 ]
 },
 "after/It was very close | Nearly fell": {
 "man": [
 "I nearly perished! Truly, this time!",
 "I saw the end, and I had no last words!",
-"Oh, I want to live! I want it terribly!"
+"Oh, I want to live! I want it terribly!",
+"Was that it? Was that nearly all I got?",
+"I saw a light! Or was it a helmet?",
+"My legs are water! How am I still upright?",
+"I made such promises in there! I must keep them all!",
+"So near! I could have touched the other side!",
+"Everything looks so beautiful now! Even you lot!",
+"I very nearly fell! Would you have mourned me properly?"
 ],
 "woman": [
 "I'm cold all over. Is this how it begins?",
 "Hold me! I felt death's own breath!",
-"Was I brave? I felt so horribly alone!"
+"Was I brave? I felt so horribly alone!",
+"A hair's breadth! That's all there was! A hair!",
+"Let me touch a tree! Something living!",
+"I was falling, and something held me up! What was it?",
+"Nobody knew how close it was! I knew!",
+"I'm alive! Oh, I'll be good! I'll be so good!",
+"Don't praise me yet! I'm still finding out I'm alive!",
+"Is my voice still there? Ah! Ah! I nearly lost everything!"
 ]
 },
 "after/Barely standing | On their last strength": {
@@ -1621,24 +1761,52 @@
 "man": [
 "Their leader has fallen, and I did it! I!",
 "Behold! Their leader, felled by a thrall!",
-"Look at this hand! It struck down their leader!"
+"Look at this hand! It struck down their leader!",
+"Me! I ended it! Somebody write this down!",
+"I've killed kings on a stage! This was real!",
+"It's finished, and by my hand! I'm going to faint!",
+"Wait until they know whom they've locked up! A champion!",
+"Their leader roared, and I roared back! And I won!",
+"I struck, and the whole fight stopped! What a silence!",
+"It was their leader or me! Oh, I'm glad it's me!"
 ],
 "woman": [
 "Their leader looked right at me, and then fell!",
 "Was it truly my blow? Their leader, gone?",
-"I've beaten their leader! Do stay and watch me tremble!"
+"I've beaten their leader! Do stay and watch me tremble!",
+"Their leader! Beaten by the woman nobody would listen to!",
+"One blow, and it was all over! I'm breathless!",
+"Should I feel sorry for their leader? I do, a little!",
+"Let me stand here! Here's where I beat their leader!",
+"Their leader thought I was nothing! Nothing! And I won!",
+"Somebody finish my sentence! I've beaten their leader, and I...",
+"They all obeyed that brute, and I knocked the brute flat!"
 ]
 },
 "after/Torv did most of it": {
 "man": [
 "{n}, you were glorious! I forgot to fight!",
 "Oh, {n}, you carried us all! Lean on me!",
-"Make way for {n}! They won this for us!"
+"Make way for {n}! They won this for us!",
+"They came in crowds, {n}, and you met them all!",
+"I'd follow you anywhere, {n}! After that? Anywhere!",
+"Did you leave us any, {n}? I saw hardly one!",
+"Hush, everybody! Let {n} get their breath! They've earned it!",
+"Your arms must be screaming, {n}! Mine ache from watching!",
+"{n}, you tyrant! You took the whole fight for yourself!",
+"Every time I turned around, {n} had beaten another one!"
 ],
 "woman": [
 "Teach me, {n}! I want to be that fearless!",
 "I clapped for you, {n}! My hands are sore!",
-"You must be worn to nothing, {n}! Sit, I'll fan you!"
+"You must be worn to nothing, {n}! Sit, I'll fan you!",
+"I hid my face, and when I looked, {n} had won!",
+"Let me carry your things, {n}! You've carried the fight!",
+"I'm in awe of you, {n}! It's quite uncomfortable!",
+"Another one, and another, and {n} never stopped! I was dizzy!",
+"Promise you'll always be on our side, {n}!",
+"Oh, {n}, had you not been here! I can't think it!",
+"{n} deserves a statue! A huge one, facing the gate!"
 ]
 },
 "after/Torv felled one after another": {
@@ -1693,12 +1861,26 @@
 "man": [
 "Fall, I begged them! I'd struck so beautifully!",
 "I gave that blow everything! Why didn't they drop?",
-"I thought that blow had won it. Oh, the dread!"
+"I thought that blow had won it. Oh, the dread!",
+"What must a man do? I hit them perfectly!",
+"It was flawless! And still they stood! I felt betrayed!",
+"I'd already begun to celebrate! They were still standing!",
+"I shall dream of that blow! It was pure beauty!",
+"They swayed! I saw them sway! And then, nothing!",
+"Never have I struck so well! Will I ever again?",
+"I'd have fallen from a blow like that! Gladly!"
 ],
 "woman": [
 "They wouldn't fall! I nearly cried with rage!",
 "I was perfect! And they stood there! The insult!",
-"My finest strike, and they kept coming! Oh, the horror!"
+"My finest strike, and they kept coming! Oh, the horror!",
+"Were they made of stone? I struck so perfectly!",
+"I waited for the crash! It took them so long!",
+"I shocked myself with that hit! Why didn't it shock them?",
+"How dare they stay standing after such a blow!",
+"I've never done anything perfectly before! Only that one hit!",
+"Such a perfect blow, and they wouldn't give me my ending!",
+"I whispered, perfect! And they swung right back at me!"
 ]
 },
 "after/Worn down at last | Poison, fire or bleeding did it": {
@@ -1789,24 +1971,52 @@
 "man": [
 "Run! Oh, run! I'm not ready to perish!",
 "We're lost! Flee! Don't look at me, flee!",
-"My heart's bursting! Don't stop, they'll have us!"
+"My heart's bursting! Don't stop, they'll have us!",
+"Oh, the disgrace! Run faster!",
+"My lungs! My poor lungs! Keep going!",
+"They're gaining! I can feel their eyes on me!",
+"Not like this! Not in the back! Run!",
+"Shame me later! Now, run!",
+"If I stumble, don't be noble! Yes, be noble!",
+"We've lost! Oh, why are my legs so slow?"
 ],
 "woman": [
 "Faster! Oh, I can hear them behind us!",
 "It's hopeless! Go, go! Oh, don't leave me!",
-"I can't look back! Are we all here?"
+"I can't look back! Are we all here?",
+"It's all lost! Your hand! Give me your hand!",
+"I'm running! I'm screaming and I'm running!",
+"Don't stop for breath! Don't stop for anything!",
+"Is this the way? Oh, let it be the way!",
+"We can't beat them! Away! Away!",
+"No, no, no! Not here! Run!",
+"I won't be taken! Not again! Hurry!"
 ]
 },
 "home/A good quest": {
 "man": [
 "Victory! Gather round, I'll start at the beginning!",
 "All of us alive and victorious! I'm overcome!",
-"Won't somebody cheer? We won!"
+"Won't somebody cheer? We won!",
+"Not a scratch worth showing! And we won!",
+"We did it! Somebody lift me up!",
+"Oh, lovely fort! We come back to you as winners!",
+"Won! And I was certain we were doomed!",
+"I'll relive this victory until they bang on my wall!",
+"We're whole! We've won! I want to embrace the gatepost!",
+"Back home they never believed I'd win anything!"
 ],
 "woman": [
 "Victory suits me! Oh, send me out again!",
 "I was told I'd be a nuisance. We won!",
-"Is anybody else giddy? We won so beautifully!"
+"Is anybody else giddy? We won so beautifully!",
+"Throw something! Petals, straw, anything! We won!",
+"I said goodbye to you all for nothing! What joy!",
+"We won! May I come in first? Just this once?",
+"My cheeks ache! I've smiled the whole way home!",
+"So this is triumph! It tingles!",
+"Ring a bell! Bang a pot! We've beaten them!",
+"Even my cell will look like a palace tonight! We won!"
 ]
 },
 "home/We won, but it cost us": {
@@ -1825,12 +2035,26 @@
 "man": [
 "Defeat! Oh, let me lie down right here!",
 "We lost. I had a victory speech ready.",
-"Was it my fault we lost? Be kind!"
+"Was it my fault we lost? Be kind!",
+"Don't look at us! Not today! We failed!",
+"We failed, and my legs weigh like stones!",
+"I'd have given anything to bring you a victory!",
+"All that way, all that pain, for nothing!",
+"Is somebody angry? Shout at me! I can't stand waiting!",
+"I'm going to my cell! I shall face the wall!",
+"Oh, the shame of walking back through that gate!"
 ],
 "woman": [
 "Beaten! I can't bear how quiet we are!",
 "I sang all the way out. Then we failed.",
-"Give us another chance! I can't be remembered for this!"
+"Give us another chance! I can't be remembered for this!",
+"It's over! We've lost! Draw a curtain on it!",
+"I saw it slipping away, and I screamed!",
+"What do we do now? What does one do after losing?",
+"I'll not eat tonight! Well, a little soup!",
+"All the way home I thought of what to say. Sorry!",
+"I've lost before, but never with people I cared about!",
+"We were so close! Let me believe we were close!"
 ]
 },
 "home/We turned back in time": {
@@ -1909,60 +2133,130 @@
 "man": [
 "{n} fought like ten! I've no voice left from cheering!",
 "Somebody fetch {n} a chair! They fought for all of us!",
-"I'm making a song of {n}'s fighting! A long one!"
+"I'm making a song of {n}'s fighting! A long one!",
+"I was ready to shine, and {n} had finished them all!",
+"How are you still standing, {n}? After all that fighting!",
+"I hardly fought! It was all {n}! I'm ashamed and thrilled!",
+"{n}, {n}, {n}! Chant it with me! They fought so hard!",
+"Didn't it frighten you, {n}? Fighting so many of them?",
+"I envy you terribly, {n}! You fought like a storm!",
+"Everyone, look at {n}! That's who won our battles!"
 ],
 "woman": [
 "I'll do your chores, {n}! You did all my fighting!",
 "Make way for {n}! They fought hardest of anybody!",
-"You left me so few, {n}! I'd prepared a battle cry!"
+"You left me so few, {n}! I'd prepared a battle cry!",
+"{n} fought and fought! I was exhausted just from watching!",
+"Without {n} in those fights, I shudder to think!",
+"I kept pointing at enemies, and {n} kept felling them!",
+"Are you weary, {n}? You must be! All that fighting!",
+"I ran out of gasps, {n}! You just kept fighting!",
+"I'd be {n} for one day, just to fight like that!",
+"{n}, you fought so much, and I only got in the way!"
 ]
 },
 "home/Torv took the blows for us": {
 "man": [
 "I cried out at each blow you took, {n}.",
 "I'd have leapt in front, {n}! My legs refused! Forgive me!",
-"Tonight, all the cells shall hear how {n} shielded us!"
+"Tonight, all the cells shall hear how {n} shielded us!",
+"{n}, I owe you my skin! All of it!",
+"Never do that again, {n}! I couldn't watch you struck twice!",
+"You didn't even cry out, {n}! How? They struck you so!",
+"I hid behind {n}, and they let me! Oh, the goodness!",
+"They struck you, {n}, and I felt it in my teeth!",
+"Am I worth such bruises, {n}? You seemed to think so!",
+"I could kiss the ground where {n} stood and shielded us!"
 ],
 "woman": [
 "Why, {n}? Why would you take blows for me?",
 "Oh, do sit down, {n}! You took all those blows!",
-"You stood before us like a hero in a ballad, {n}!"
+"You stood before us like a hero in a ballad, {n}!",
+"I'm unhurt because of {n}! It's unbearable! It's wonderful!",
+"Every blow on {n} should have been shared!",
+"My supper is yours, {n}! You were hit for us!",
+"I begged {n} to step back! They wouldn't! They just stood!",
+"Somebody see to {n} first! They shielded every one of us!",
+"How do I thank you, {n}? I'd kneel! Shall I kneel?",
+"{n} stood there like a wall! And I behind it, shaking!"
 ]
 },
 "home/What a moment Torv had": {
 "man": [
 "{n}, I shrieked! I'm not ashamed, I shrieked!",
 "Oh, {n}, what you did! My knees gave way!",
-"I've dreamed of a moment like yours, {n}."
+"I've dreamed of a moment like yours, {n}.",
+"Do it again, {n}! No, don't! I'd never survive it!",
+"How did it feel, {n}? That one glorious moment?",
+"I forgot we were in a fight! I only saw {n}!",
+"{n} astonished me! Me! I'm never lost for words!",
+"I'm jealous, {n}! Green with it! It was magnificent!",
+"Somebody paint {n} just as they were in that moment!",
+"I've seen great players on a stage! None matched {n}!"
 ],
 "woman": [
 "I grabbed whoever was next to me, {n}! What a moment!",
 "Bow, {n}! You must bow after a thing like that!",
-"I'll be acting out your moment all night, {n}!"
+"I'll be acting out your moment all night, {n}!",
+"My hair stood on end, {n}! It's still standing!",
+"I need to lie down! What {n} did! What {n} did!",
+"Did you plan it, {n}? Or did it just burst out?",
+"I shall bore everyone with {n}'s great moment! For years!",
+"I thought I'd imagined it! Did {n} truly do that?",
+"I bit my knuckles, {n}! That's how astonishing you were!",
+"The gods leaned in to watch you, {n}! I'm certain!"
 ]
 },
 "home/I'm hurt": {
 "man": [
 "I'm wounded! Fetch the healer, and a cushion!",
 "Healer! Quickly, I'm fading!",
-"Stay with me until the healer comes. Don't go!"
+"Stay with me until the healer comes. Don't go!",
+"I walked all this way bleeding! Admire me, then mend me!",
+"Will I live? Let the healer say it slowly!",
+"Carry me in! Gently! No, more gently than that!",
+"Every step was agony! Every single one! Where's the healer?",
+"Is the healer kind? I need somebody kind!",
+"Don't let me sleep before the healer's seen me!",
+"I've groaned the whole way back! Only a healer can stop me!"
 ],
 "woman": [
 "Oh, I'm bleeding! Somebody hold my hand!",
 "I always thought I'd be braver about being hurt.",
-"Mend me quickly! I've still so much to say!"
+"Mend me quickly! I've still so much to say!",
+"I'm hurt, and nobody's fussing! Fuss! I beg you!",
+"I've been so quiet about it! It hurts dreadfully!",
+"Put me down somewhere soft! And bring the healer!",
+"How long will the healer be? I'm in torment!",
+"I need mending! I'm coming apart!",
+"I'm wounded! Lay me where I can see everyone!",
+"It stings, it burns, it throbs! Which will the healer want first?"
 ]
 },
 "home/Torv is hurt": {
 "man": [
 "I'll do the groaning, {n}. You save your breath.",
 "{n} is hurt, and I've no words. Get the healer!",
-"Let me stay by {n}! I can't bear them hurting alone!"
+"Let me stay by {n}! I can't bear them hurting alone!",
+"Healer! It's {n}! Drop everything and come!",
+"Be strong, {n}! I'll be weak for both of us!",
+"Look at poor {n}! I can't look! Somebody look!",
+"You got this far, {n}! Just a little further!",
+"I'll not eat a crumb until {n} is mended!",
+"{n} hasn't complained once! It's terrifying! Get the healer!",
+"Clear a path! {n} is wounded! A path, I said!"
 ],
 "woman": [
 "{n} is hurt! Make room, all of you, make room!",
 "Scream if you want to, {n}! I always do!",
-"Does it hurt terribly, {n}? Look at me, not at it!"
+"Does it hurt terribly, {n}? Look at me, not at it!",
+"Save {n}! Whoever can heal, come and save them!",
+"I talked to {n} the whole road, to keep them awake!",
+"Careful with {n}! Every bump hurts them! And me!",
+"You're burning up, {n}! Oh, where is that healer?",
+"Let {n} go first! Everyone else can wait!",
+"Please, let {n} be well again! I'll never grumble more!",
+"I'd take half your pain, {n}! Healer, can that be done?"
 ]
 },
 "home/I nearly died": {
@@ -1993,12 +2287,26 @@
 "man": [
 "All the coin they promised! I could kiss that client!",
 "The full pay! Am I allowed to cheer?",
-"The whole pay! Let me hear it jingle, just once!"
+"The whole pay! Let me hear it jingle, just once!",
+"Paid! Entirely paid! Oh, what an ending!",
+"So much gold! I had to look away!",
+"They didn't cheat you! I was prepared to be outraged!",
+"Is that what we were worth? I'm trembling!",
+"I watched them count it out! I forgot to breathe!",
+"Full pay! Will there be a feast? Say there'll be one!",
+"I once saw a purse like that, in a play!"
 ],
 "woman": [
 "All of it? Oh, I must sit down!",
 "You've got every coin! Are you happy? Do look happy!",
-"I was braced for heartbreak, and they paid it all!"
+"I was braced for heartbreak, and they paid it all!",
+"The whole sum! I gasped, and the client jumped!",
+"All that gold, and I walked home next to it!",
+"Honest people! I'd forgotten there were any!",
+"They kept their promise! I'm so moved!",
+"I've never seen so many coins! My head's swimming!",
+"Let me say it again! All of it! All of it!",
+"Full pay! I glared at them until they finished counting!"
 ]
 },
 "home/Part of the pay": {
@@ -3491,6 +3799,88 @@
 "Most Hurt! Finally, somebody understands me!",
 "Did you hold your breath for me? Every time?",
 "Gently, everybody! I am a delicate ruin!"
+]
+},
+"skill/own-page | On their own page, whatever they are good at": {
+"man": [
+"I've sighed nine times! Did nobody hear?",
+"Stay! I've only just begun to suffer!",
+"My pillow has turned against me!",
+"Do you like me better despairing or delighted?",
+"Such a stern look! I'm trembling!",
+"Ask me how I slept. Ask it gently!",
+"My cell echoes wonderfully! I've been practising my groans!"
+],
+"woman": [
+"Must you go soon? Don't say it yet!",
+"I've forgiven everyone! It took me all night!",
+"Nobody gasps properly in this fort. Do you gasp?",
+"Quick, ask me what's wrong!",
+"I have a splinter! Look, but be brave!",
+"You arrive so well! Do it again!",
+"I'm happy today! Terribly, unbearably happy!"
+]
+},
+"skill/put-to-work | The leader gives them a job, whichever it is": {
+"man": [
+"So it falls to me! Stand back, everyone!",
+"You point, and my whole day collapses!",
+"Will you watch me begin? Only the beginning!",
+"I'll groan all the way through. Don't be alarmed!",
+"You called my name so sweetly! And then, work!",
+"Give me a moment to despair. There. Ready!",
+"Back home I'd have swooned at such an order!"
+],
+"woman": [
+"I'll do it! See how bravely I'll do it!",
+"Me again! What have I done to deserve it?",
+"Yes! Anything but another hour in that cell!",
+"If I faint at it, somebody must catch me!",
+"The whole fort will hear how I laboured!",
+"Give me my orders again, but with more feeling!",
+"I accept! Imagine trumpets, please!"
+]
+},
+"skill/sent-on-a-quest | Put in the squad, whatever they are good at": {
+"man": [
+"My knees have gone! They'll be back before we leave!",
+"Keep my cell exactly as I leave it!",
+"I must practise my farewell! Who'll listen?",
+"Me? Out of everyone? Say it again, louder!",
+"Open sky! I'll shout until it answers!",
+"Will it be dreadful? Don't spare me!",
+"Let me gaze at everyone once more before I go!"
+],
+"woman": [
+"I'm going out! Did everyone hear? Out!",
+"Who'll miss me? Hands up, don't be shy!",
+"Oh, my poor stomach! It's already on the road!",
+"I had a dreadful dream about this! I'll still come!",
+"Look at me well. I may return changed!",
+"Will we meet strangers? They've never heard me wail!",
+"Let the whole fort come and see us off!"
+]
+},
+"skill/everyday-remark | Now and then, in the fort": {
+"man": [
+"Did somebody clap? Was it for me?",
+"I once played a dying king. It took an hour!",
+"A crumb went down wrong. I saw the end!",
+"There's a spider in my cell. It listens beautifully!",
+"Oh! Oh! No, it's passed. I'm well!",
+"I'm going to sulk tonight, and do it properly!",
+"Somebody sighed just now. Too short! Much too short!",
+"At home they closed their shutters when I sang!"
+],
+"woman": [
+"I bit my tongue! Why does nobody come running?",
+"Too much, they called me back home. Too much!",
+"I sobbed at a stranger's funeral once. They thanked me!",
+"Who was humming so sadly? Don't stop!",
+"I need a balcony. Just a small one!",
+"A draught on my neck! I'm done for!",
+"Tonight I'll sing to the moon through the bars!",
+"If anyone quarrels today, fetch me! I adore it!"
 ]
 }
 },

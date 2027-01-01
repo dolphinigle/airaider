@@ -305,12 +305,26 @@
 "man": [
 "Could be a nasty one. Hic. That's nerves.",
 "If I fall over, check it's not serious.",
-"Mind yourselves today, friends. I hate an empty stool."
+"Mind yourselves today, friends. I hate an empty stool.",
+"Stay where I can count you. Twice, if need be.",
+"I've known rough taverns. This might be rougher.",
+"If it turns ugly, grab my arm and pull.",
+"Keep your heads down. I'm fond of them.",
+"Sing something with me. It might get nasty later.",
+"No heroes today, please. I can't carry anybody straight.",
+"Shout if you're hurt. Shout loudly. Hic."
 ],
 "woman": [
 "If I scream, come running. That won't be singing.",
 "Have a swig now, in case it gets ugly.",
-"Duck first, darlings. Be brave later."
+"Duck first, darlings. Be brave later.",
+"Is anybody else's tummy funny? I think it'll get rough.",
+"Careful today, my loves. I'd miss every one of you.",
+"Hic. I wish my head was clearer. This could get nasty.",
+"Don't you dare get hurt. You all owe me a round.",
+"I've dodged flying stools. I hope that helps today.",
+"If somebody gets cut, use my brandy. Don't ask.",
+"I've got a cold feeling, and my flask's full."
 ]
 },
 "out/Somebody will likely get hurt": {
@@ -329,12 +343,26 @@
 "man": [
 "The hurt one gets my good brandy. All of it.",
 "If I'm hurt, tell them I was sober.",
-"Here's to everybody's arms and legs! Keep them on!"
+"Here's to everybody's arms and legs! Keep them on!",
+"Even the brandy isn't helping. Somebody's going to bleed.",
+"If it's me, finish my barrel. Don't let it spoil.",
+"Forgive my singing last night. In case I'm the one.",
+"If it's me, I won't feel it till morning.",
+"One of us will get hurt. Hic. I wish we'd stayed up later.",
+"Have I been rude to anybody? One of us might get hurt.",
+"I can't even hum today. One of us is getting hurt."
 ],
 "woman": [
 "We all know, don't we? Somebody please talk to me.",
 "I'd swear off ale to keep you lot whole. Truly.",
-"Here's to whoever bleeds today. I love you."
+"Here's to whoever bleeds today. I love you.",
+"I didn't sleep. I kept thinking who it'd be.",
+"Somebody'll be hurt. I feel sick, and it's not the ale.",
+"Don't be brave and quiet about it. Yell for me.",
+"If it's me, save me a sip of brandy.",
+"I haven't touched my flask. I'm too scared for one of us.",
+"If it's me, sing something rude while you bandage me.",
+"Walk close, so I can grab whoever gets hit. Hic."
 ]
 },
 "out/A hard quest | One of the hard ones on the board": {
@@ -365,24 +393,52 @@
 "man": [
 "This job's made for me! Hic. Who'd have thought?",
 "They need what I do. Me! I'm a bit weepy.",
-"Finally, a job I'm good at. Besides toasts."
+"Finally, a job I'm good at. Besides toasts.",
+"Hic! They need my sort! On purpose!",
+"Let me go in front. I'm good at this one.",
+"Nobody prop me up today. This one I can do.",
+"Watch me on this one, friends. Remember it for me.",
+"This job's my sort of trouble!",
+"Hic! I woke up cheerful, and now I get my sort of job!",
+"Ask for me by name next time. I'm just right for this."
 ],
 "woman": [
 "This one's mine! Hic. Stand back and be proud!",
 "I could do this with a cup in one hand!",
-"See? Somebody does need me before noon!"
+"See? Somebody does need me before noon!",
+"I saved my good flask for a job like this.",
+"Ooh, this one I can do! Budge over!",
+"Stick with me, loves. I know what this one needs.",
+"I've gone all warm. This job's just right for me.",
+"Can I boast now, or must I wait till we've won?",
+"For once, I'm the safe one to follow.",
+"Even with this headache, I'll be good at this one."
 ]
 },
 "out/It worries me | They're bad against this": {
 "man": [
 "This one's wrong for me. And I'm not even drunk.",
 "My hands are shaking, and it's this job. Honest.",
-"Can't you find me a different job? Hic. Please?"
+"Can't you find me a different job? Hic. Please?",
+"Hic. Whatever I try, this lot will only laugh.",
+"Somebody hold my sleeve. This job's not for me.",
+"Who picked me for this? Had they had a few?",
+"This one frightens me right through the brandy.",
+"Can I swap with somebody? I'll pay your tab.",
+"Don't count on me today, friends. I'll try, though.",
+"I'm good in a tavern. I'm no good for this."
 ],
 "woman": [
 "I'll be no good today. Drink with me anyway?",
 "Hic. This lot won't even feel me, will they?",
-"Give me something small to do. I'll carry the bottles."
+"Give me something small to do. I'll carry the bottles.",
+"I was merry till I heard what this job needs.",
+"Stay by me, loves. I'm the wobbly one today.",
+"I'd give my best mug to be better at this.",
+"I'm not the one for this. Don't be cross.",
+"Tell me a trick that works on them. Quick!",
+"This job wants somebody steady. Oh dear. Hic.",
+"Hic. I want my cellar. This job isn't for somebody like me."
 ]
 },
 "out/The client wants my skill | An odd job, just right for them": {
@@ -437,12 +493,26 @@
 "man": [
 "Me, in a fight? I'm the one who says sorry.",
 "Do I swing first, or shout? Hic. I've never fought.",
-"I fall over well. Hic. Does that help in a fight?"
+"I fall over well. Hic. Does that help in a fight?",
+"Could I talk to them instead? People like talking to me.",
+"Hic. I'll stand at the back and cheer you on.",
+"Stay close, would you? I've never hit anybody.",
+"I'd rather be at work. Me! Hic. Imagine.",
+"What if I shut my eyes and run at them?",
+"Somebody tell me when the fight starts.",
+"I had a brandy for courage. I still can't fight."
 ],
 "woman": [
 "I've broken up fights. Never been in one. Hic.",
 "Show me how to hit? Gently, I've had one.",
-"I only learned a trade. Can't I buy them drinks?"
+"I only learned a trade. Can't I buy them drinks?",
+"They'll see I'm no fighter, won't they? I wobble.",
+"Me, fighting! My old landlady would faint.",
+"I've only ever thumped a table.",
+"What do fighters eat beforehand? My belly's all fluttery. Hic.",
+"What if I get hiccups mid-fight? I've never done this.",
+"I can talk anybody round by midnight. Fighting, I've no idea.",
+"I always slept through the brawls. Now I wish I'd watched."
 ]
 },
 "out/A job for my own people": {
@@ -1645,24 +1715,52 @@
 "man": [
 "We won! Hic. That calls for a toast.",
 "Have we won? Somebody nod at me.",
-"Who'll share a bottle with me? We've earned it!"
+"Who'll share a bottle with me? We've earned it!",
+"Hic! Is that all of them? I've stopped counting.",
+"We beat them! Hold me up, I'm laughing too hard.",
+"Give me a minute. The ground's still fighting.",
+"Can we stop here for a song? Just a short one?",
+"We won that! Did I shout something rude? I hope so.",
+"My flask didn't spill. Not a drop. And we won!",
+"That went well, friends. Don't let me get cocky."
 ],
 "woman": [
 "Let's sing something! Hic. Who's got a loud voice?",
 "I want a drink, and all of you round it.",
-"We did that! Us! Hic. I love this lot."
+"We did that! Us! Hic. I love this lot.",
+"Ha! Down they went, like stools at closing time!",
+"Are there more? Let me have a hiccup in peace.",
+"We won, loves! Who wants a cuddle?",
+"I was cross with them. It's gone now. Hic.",
+"That's them done. Now I fancy something salty.",
+"Have you all got your flasks? Good. On we go.",
+"I thought we'd lose that one. I kept it quiet."
 ]
 },
 "after/Nobody was hurt": {
 "man": [
 "Nobody's bleeding? Then we can save the brandy!",
 "I see two of each of you. All unhurt!",
-"A toast to ducking! It worked!"
+"A toast to ducking! It worked!",
+"Nobody's hurt! Hic. I could hug every one of you!",
+"Not one scratch! I've had worse from a cellar step.",
+"We're all in one piece! I'm going to cry on somebody.",
+"All of us, good as new! Link arms with me!",
+"No bruises at all? I'll have to invent one.",
+"Not a drop of blood on any of us! Who do I thank?",
+"They never touched us! I want to sing it from a roof!"
 ],
 "woman": [
 "Full table tonight, then! Nobody missing, nobody limping!",
 "Come here, you unhurt darlings. I'm kissing foreheads.",
-"Drinks all round, and not a bandage between us!"
+"Drinks all round, and not a bandage between us!",
+"All those pretty skins, and not one hole! Hic!",
+"They swung, and we just weren't there! Any of us!",
+"Wiggle your fingers, everybody! Oh, they all work!",
+"I'm shaking, and there's nothing wrong with anybody. Silly me.",
+"We got through without a graze! Pinch me. Gently!",
+"Hic! You're all so lovely and whole. Stay like that.",
+"My old tavern had more bruises on a quiet night!"
 ]
 },
 "after/Over quickly": {
@@ -1693,36 +1791,78 @@
 "man": [
 "Don't you dare leave me drinking alone, {n}.",
 "Small sip, {n}. It'll sting less.",
-"I'm not crying, {n}. Hic. Stay with me."
+"I'm not crying, {n}. Hic. Stay with me.",
+"Hic. Look at me, {n}. Pick one of me and look.",
+"Grumble at me, {n}. Call me an old soak. Anything.",
+"You've sat up with me, {n}. I'll sit with you.",
+"Oh, {n}. Why wasn't it me? I'm used to the floor.",
+"I'll be good for a week, {n}. Just get better.",
+"My hands won't keep still, {n}. But I've got you.",
+"I'm no good at praying, {n}. I'm doing it anyway. Hic."
 ],
 "woman": [
 "You're not going yet, {n}. The night's young, love.",
 "Mumble at me, {n}. I speak good mumble.",
-"I've carried plenty of friends home, {n}. Up you come."
+"I've carried plenty of friends home, {n}. Up you come.",
+"Who'll put up with my singing, {n}? You stay here.",
+"No sleeping, {n}! Hic. I never let anybody sleep.",
+"I'll hum, {n}. You squeeze when I go wrong.",
+"There's a stool with your name on it, {n}. Hang on!",
+"Hic. Don't mind my tears, {n}. They're only dripping on you.",
+"I know all about lying on the ground, {n}. Don't get comfy.",
+"You never heard the end of my goat story, {n}. Listen."
 ]
 },
 "after/I got hurt": {
 "man": [
 "It wasn't the wine, I was hit! Honest!",
 "I'm up. Pour me something strong, please.",
-"Falling over doesn't usually hurt this much."
+"Falling over doesn't usually hurt this much.",
+"Hic. Is that my blood? There's such a lot of it.",
+"I was lying down. I didn't choose to. They hit me.",
+"Lend me your shoulder. I'm really hurt, this time.",
+"Did anybody see me fall? I called for you.",
+"It hurts right through the brandy. That's not fair.",
+"I can stand. It's just everything else that's spinning.",
+"Somebody tie this up for me. I can't look at it."
 ],
 "woman": [
 "Ow. Hic. No, I can walk by myself. Look!",
 "I went down? Me? I never go down first!",
-"Don't say I'd had enough. I'd had one!"
+"Don't say I'd had enough. I'd had one!",
+"I've woken up on floors before. Never bleeding, though.",
+"Ooh, that stings. Who's got a rag? A clean one?",
+"I thought I was in bed. Hic. Then it hurt.",
+"They knocked me down, and I couldn't find up.",
+"Give me your arm, love. I'm not too proud today.",
+"I'm hurt, and my flask's leaking. I can't bear it.",
+"Be gentle with me tonight. I got hit ever so hard."
 ]
 },
 "after/It was very close | Nearly fell": {
 "man": [
 "I nearly fell, and I'd hardly touched a drop!",
 "Phew. Hic. I thought I'd had my final cup.",
-"Too close! Pass the brandy."
+"Too close! Pass the brandy.",
+"I'm still here? Hic. Pat me, somebody. Make sure.",
+"I thought about my barrel. Who'd have looked after it?",
+"That nearly finished me. I've come over all cold.",
+"I want to sing something silly. They nearly had me.",
+"Hic. I nearly never saw the cellar again.",
+"That was so close, I can taste last night's supper.",
+"Hic. Stand near me, would you? I nearly didn't get through that."
 ],
 "woman": [
 "Hic. My heart's going like a tavern drum.",
 "Oh, that was nearly me gone. I want company tonight.",
-"I'm opening the good bottle tonight. Why was I saving it?"
+"I'm opening the good bottle tonight. Why was I saving it?",
+"Phew! I was one good sneeze from falling over.",
+"They nearly had me! And I still owe everybody money!",
+"Hold my hand a minute. That was horribly close.",
+"I went wobbly, loves. The bad sort of wobbly.",
+"My whole head went dark. Then I smelt ale.",
+"I nearly dropped. Did nobody notice? I was scared.",
+"Did you hear me squeal? I honestly thought I was done for."
 ]
 },
 "after/Barely standing | On their last strength": {
@@ -1741,24 +1881,52 @@
 "man": [
 "Their leader's beaten! First round's on me!",
 "They'll never believe this at the tavern. I beat their leader!",
-"Raise a cup! I brought their leader down!"
+"Raise a cup! I brought their leader down!",
+"Their leader went down! Hic! I was aiming for that one!",
+"Did I really drop their leader? I'm trembling.",
+"I want to sit down. I just felled their leader.",
+"Write it on the cellar wall! I beat their leader!",
+"Remember this in the morning for me. I got their leader!",
+"Hic! That was their leader, and I hit them last! Me!",
+"It took a soak like me to stop their chief! Me!"
 ],
 "woman": [
 "Their leader! Hic. I got their actual leader!",
 "Job's done! I want a song about me and that leader!",
-"Their leader's down, and I'm still upright! Nobody nudge me."
+"Their leader's down, and I'm still upright! Nobody nudge me.",
+"Which one was the leader? That one? I did that?",
+"Their leader had such a loud voice. Hic. Not now.",
+"I'm ordering the biggest mug they have! I got their leader!",
+"Oh, I've gone all teary. That was their leader. It's over.",
+"We can all go and get merry! I've finished their leader!",
+"I'm naming my next headache after their leader! I beat them!",
+"My hiccups stopped the moment their leader fell! I did that!"
 ]
 },
 "after/Torv did most of it": {
 "man": [
 "A toast to {n}! I mostly swayed about.",
 "You worked so hard, {n}. Sit, I'll pour.",
-"I saw two of {n} fighting. Hic. Both were marvellous."
+"I saw two of {n} fighting. Hic. Both were marvellous.",
+"You were everywhere, {n}! I thought it was my eyes!",
+"I kept losing my balance, {n}. You kept winning.",
+"If anybody asks, it was {n} who beat them.",
+"I want to be like {n}. From tomorrow. Hic.",
+"Lean on me, {n}. You must be dead on your feet.",
+"You cleared the place, {n}! Like a landlord at midnight!",
+"I'm glad {n}'s ours. I'd hate to meet that in an alley."
 ],
 "woman": [
 "Let me drink to {n}! Hic. I hardly helped.",
 "{n} sits by me tonight. Best fighter we had!",
-"I'm singing about {n} all the way home. They did everything!"
+"I'm singing about {n} all the way home. They did everything!",
+"Slow down, {n}! I'd only just picked one!",
+"{n}, love, have my last bit of sausage. You earned it.",
+"Hic. I clapped, {n}. I should've been fighting. Sorry.",
+"Did you see {n} go? Like a barrel down a hill!",
+"Are you even out of breath, {n}? I am, from watching!",
+"Hic! I'd bet my last coin on {n} against anybody!",
+"You did nearly all of that, {n}. Have a swig of mine."
 ]
 },
 "after/Torv felled one after another": {
@@ -1813,12 +1981,26 @@
 "man": [
 "I hit the right one, didn't I? Why's it standing?",
 "Perfect hit, that! So why am I the one wobbling?",
-"You took that well! I'd buy you a cup."
+"You took that well! I'd buy you a cup.",
+"I'll never hit that well again. Go on, fall!",
+"Did it feel that? I felt that!",
+"It's still up! Somebody look, is it really still up?",
+"Oh, come on! That would've dropped a horse!",
+"How are you still standing? I can't, most nights!",
+"I didn't even wobble! Hic! And it's still on its feet!",
+"I've never hit anything so well! Why's it still looking at me?"
 ],
 "woman": [
 "You're meant to lie down now, love.",
 "That was beautiful! Somebody push them over for me!",
-"What have you been drinking? That hit was perfect!"
+"What have you been drinking? That hit was perfect!",
+"Dead centre! Hic! Now be good and fall over!",
+"Did you all see that hit? Before it shrugged?",
+"Ooh, lovely hit! It's swaying. I know that sway!",
+"Why won't you drop? I hit you just right!",
+"Hic. That was perfect. Now I'm a bit frightened of it.",
+"You should be under a table by now!",
+"Clean as a whistle, that hit! Still up? You brute!"
 ]
 },
 "after/Worn down at last | Poison, fire or bleeding did it": {
@@ -1909,24 +2091,52 @@
 "man": [
 "Run! No, hic, the other way!",
 "Leave the wine! I can't believe I said that! Run!",
-"Somebody steer me! I'm running, I'm running!"
+"Somebody steer me! I'm running, I'm running!",
+"Forget the bags! Hic! Just get your legs going!",
+"I can't see straight! Grab me and run!",
+"We've lost this one! Out, out, before they shut the door!",
+"Faster! I've never wanted my bed so badly!",
+"Last orders, everybody! Leg it!",
+"I'm going! You go too! We can't beat them!",
+"Run! If I fall over, roll me!"
 ],
 "woman": [
 "Run! Hic. I'll sing, you follow the noise!",
 "Get out, get out! We can't win this one!",
-"This way! I've run from plenty of landlords! Move!"
+"This way! I've run from plenty of landlords! Move!",
+"Oh, no, no, no! Hic! Everybody out!",
+"Time to go! Hic! No goodbyes!",
+"Somebody pull, somebody push! Just get me out of here!",
+"Run, you lovely fools! They'll have us all!",
+"Is this the way out? I don't care! Run!",
+"Hic! They don't want to be friends! Run!",
+"Whoever's fastest, find us a door we can bolt! Run!"
 ]
 },
 "home/A good quest": {
 "man": [
 "We won! Hic. Who's pouring?",
 "I counted us twice. All home, and some spare!",
-"A win like that wants a toast. Several, if you're free."
+"A win like that wants a toast. Several, if you're free.",
+"Hic! We did it! Somebody kiss me!",
+"Not one of you's broken! Come here, let me look!",
+"Wake the cellar! We won!",
+"All those legs, and every one walking! Hic.",
+"I was so worried about you lot. Now I'm weepy.",
+"We won! I'm going to tell it all night.",
+"That went so well, I want to shake the cook's hand!"
 ],
 "woman": [
 "Did we win already? I was still humming!",
 "To all our lovely heads, still on! We won!",
-"We won! Hic. Nobody's going to bed!"
+"We won! Hic. Nobody's going to bed!",
+"We won! Push all the benches together tonight!",
+"Hardly a scratch! Let me squeeze you all!",
+"We won! Hic! I'll sing till somebody throws a shoe!",
+"Tell me the bit where we won again.",
+"Nobody needs bandaging? Then everybody can dance!",
+"We beat them! I feel it right down to my toes.",
+"Tap the big barrel! We won!"
 ]
 },
 "home/We won, but it cost us": {
@@ -1945,12 +2155,26 @@
 "man": [
 "We lost. Don't leave me alone with a bottle.",
 "Lost, hic. And I was sober for most of it!",
-"I had a toast ready for winning. Bother."
+"I had a toast ready for winning. Bother.",
+"We lost. Hic. Was it me? Tell me straight.",
+"I can't even sing. We lost.",
+"Don't shout, please. We know we lost. Hic.",
+"Can we try again when my head's stopped spinning?",
+"We lost. I'd give my barrel to have another go.",
+"They beat us. Hic. I want to sit on the cellar steps.",
+"Was anybody counting on us? Oh, I hate that we failed."
 ],
 "woman": [
 "We failed, and I'd already bragged about it. Hic.",
 "Budge up. We failed, and I want to sulk.",
-"Somebody start a sad song about this job. I'll join in."
+"Somebody start a sad song about this job. I'll join in.",
+"I wanted to buy everybody a round. We lost.",
+"Don't be kind to me. We lost, and I'll cry.",
+"We made a mess of it. Is there any ale left?",
+"I've lost plenty of bets. This feels much worse.",
+"Hic. Say something nice. We failed, and I feel rotten.",
+"I keep hiccuping, and it isn't funny. We lost.",
+"We failed, loves. Come and be miserable in the cellar with me."
 ]
 },
 "home/We turned back in time": {
@@ -2029,60 +2253,130 @@
 "man": [
 "I'd only just warmed up, {n}, and you'd finished them!",
 "I saw two of you fighting, {n}. Both marvellous! Hic.",
-"I'm making up a song, {n}. You do all the fighting."
+"I'm making up a song, {n}. You do all the fighting.",
+"Hic. I was coming to help you fight, {n}. Truly.",
+"{n} fought like a whole tavern at closing time!",
+"How do you keep going, {n}? I was puffed straight away.",
+"I'll never spill on you again, {n}. Not with those fists!",
+"Sit down, {n}. Hic. All that fighting made me tired.",
+"You take the barrel end tonight, {n}. You did the fighting.",
+"Hic. Was I in your way, {n}? You fought so hard."
 ],
 "woman": [
 "{n}, you never stopped! Let me rub your shoulders.",
 "Next fight, {n}, kick me if I'm dawdling.",
-"You fought for all of us, {n}. My bottle's yours tonight."
+"You fought for all of us, {n}. My bottle's yours tonight.",
+"Where d'you keep it all, {n}? All that fight!",
+"Every time I found one, {n} had already had it!",
+"Did I do any of it, {n}? Or was it all you?",
+"Give {n} the big mug! They did the most fighting!",
+"Sleep as late as I do tomorrow, {n}. You fought the most.",
+"Somebody name an ale for {n}! They did all the fighting!",
+"Were you cross about something, {n}? You hardly stopped hitting them!"
 ]
 },
 "home/Torv took the blows for us": {
 "man": [
 "{n} took those blows for us. My cup's theirs.",
 "Somebody get {n} a chair! They took all our knocks.",
-"You took our blows, {n}. Hic. Lean on me, we'll both wobble."
+"You took our blows, {n}. Hic. Lean on me, we'll both wobble.",
+"Why'd you do that for us, {n}? Hic. I'm crying.",
+"No more standing in front, {n}. I'm too fond of you.",
+"{n} stood there like a tavern door! Nothing got past!",
+"I'd have gone down in one, {n}. You just stood there.",
+"Hic. I was safe behind {n} the whole time. Bless them.",
+"Hic. I'd hug you, {n}, but you're all bruises. Our bruises.",
+"I kept shouting at you to duck, {n}. You stayed in front!"
 ],
 "woman": [
 "{n}, you daft love, you stood in front of everybody!",
 "That knock was coming for me, {n}. Thank you.",
-"Softest cushion goes to {n}. They got all our bruises."
+"Softest cushion goes to {n}. They got all our bruises.",
+"{n} never pays for a pint again. Not with those bruises.",
+"Who's nursing {n}? I'll do it. I'm up all night anyway.",
+"Gently with {n}! Those knocks were meant for us.",
+"Hic. I owe you a bruise, {n}. Or five.",
+"I'm telling the whole cellar you shielded us, {n}.",
+"Have my spot by the barrel, {n}. You got hit for me.",
+"Did you do that for me too, {n}? Even for me?"
 ]
 },
 "home/What a moment Torv had": {
 "man": [
 "I saw that, {n}! Twice, hic, side by side!",
 "They'll talk about that in taverns, {n}. I'll start.",
-"I'm not drunk, {n} really did that!"
+"I'm not drunk, {n} really did that!",
+"{n}! How? Hic. How did you do that?",
+"I rubbed my eyes, {n}. You were still doing it!",
+"I've seen odd things, {n}. Never anything like that!",
+"{n} gets my seat by the barrel for that!",
+"I want to remember that, {n}. Tell me again tomorrow.",
+"I yelled so loud for you, {n}. My throat's gone.",
+"Hic! {n} nearly cured my hiccups with that!"
 ],
 "woman": [
 "{n}! I dropped my flask watching you!",
 "Nobody'll believe me about {n}. Hic. Back me up!",
-"I'm making a song of that, {n}. Help me rhyme it."
+"I'm making a song of that, {n}. Help me rhyme it.",
+"{n}, that cleared my head better than cold water!",
+"Get up on a table and tell it, {n}! Everybody should hear!",
+"I've still got goosebumps, {n}. From that thing you did!",
+"I forgot I was thirsty, {n}, watching you do that!",
+"Somebody paint {n} doing that! Hang it in the cellar!",
+"{n}, I've watched a lot of tavern tricks. Never one like that!",
+"Hic! Did you practise that, {n}, or did it just fall out?"
 ]
 },
 "home/I'm hurt": {
 "man": [
 "Healer! Hic. This time it's not the wine.",
 "It's wearing off, and it hurts. Where's the healer?",
-"I'm not staggering for fun. Healer, please."
+"I'm not staggering for fun. Healer, please.",
+"Hic. I'm bleeding on the floor. Sorry. Healer?",
+"Get the healer, would you? I can't walk this one off.",
+"I need patching. Is the healer cross with me?",
+"I thought brandy would fix it. I need the healer.",
+"Which door's the healer's? I can't see it straight.",
+"I don't want to sing. That's how much it hurts.",
+"Put me near the healer. Hic. And near the cellar."
 ],
 "woman": [
 "Is the healer up? I've sprung a leak. Hic.",
 "Somebody chat to me till the healer comes. Anything.",
-"I've sung with worse. No, I haven't. Healer!"
+"I've sung with worse. No, I haven't. Healer!",
+"Healer! Hic! Bring the big needle, I won't look!",
+"I'm hurt, loves. Properly. I'm not being silly.",
+"Will the healer mind my breath? I need them badly.",
+"Somebody hold my flask while the healer sees to me.",
+"Ow, ow, ow. Is it far to the healer?",
+"Steady me, would you? I need the healer, not my bed.",
+"I'm trying to be merry. It hurts too much."
 ]
 },
 "home/Torv is hurt": {
 "man": [
 "{n}'s hurt! Healer! I'm not drunk, come quick!",
 "Use my good brandy on that wound, {n}. All of it.",
-"Healer's coming, {n}. Hic. I'm staying right beside you."
+"Healer's coming, {n}. Hic. I'm staying right beside you.",
+"Healer! Leave my sore head, look at {n}!",
+"{n} isn't joking back. I don't like it. Healer!",
+"Somebody take {n}'s other side! I'll only tip us over!",
+"You can have my bed, {n}. It's nearest the healer.",
+"I'll bang on the healer's door, {n}. I'm good at banging.",
+"You're doing well, {n}. The healer's just through there. Hic.",
+"Easy, {n}. I'll sing you all the way to the healer."
 ],
 "woman": [
 "Make way! Hic. {n} needs the healer, make way!",
 "Small sips, {n}. The healer will see you soon.",
-"Keep talking to me, {n}. Where does it hurt?"
+"Keep talking to me, {n}. Where does it hurt?",
+"Please, somebody steadier than me, carry {n} to the healer!",
+"I won't touch a drop till {n}'s mended. Healer!",
+"Be careful with {n}! That's my favourite voice in the cellar.",
+"Nearly there, {n}. Count the steps with me. Hic.",
+"Give {n} something for the pain! I've got brandy!",
+"Healer! Hic! {n}'s gone ever so quiet, and I'm frightened!",
+"Hold my hand at the healer's, {n}. Squash it if it hurts."
 ]
 },
 "home/I nearly died": {
@@ -2113,12 +2407,26 @@
 "man": [
 "All of it? Hic. I can settle my tab!",
 "Am I seeing double? No, it's all there!",
-"Full pay! First round's mine, and I mean it."
+"Full pay! First round's mine, and I mean it.",
+"Every coin! Hic! I want to kiss that client!",
+"All of it! I could buy my own barrel!",
+"Jingle it again! I love the sound of full pay.",
+"The whole pay! Hic. And I'd called them a crook.",
+"It's the lot! Count it for me? I keep losing my place.",
+"We're rich till morning! They paid it all!",
+"Full pay. I might even save some. Hic. Might."
 ],
 "woman": [
 "Paid properly! I'm buying. Stop me at six.",
 "All the pay? Quick, hide some from me!",
-"That's the whole pay! Can we get a fiddler?"
+"That's the whole pay! Can we get a fiddler?",
+"Full pay! Who did I borrow from? Form a line!",
+"Hic! It's all there! I bit one to check.",
+"Don't let me play cards tonight. We got full pay.",
+"The whole pay! Supper at the inn, all of us, please!",
+"All of it! Hic! I've gone giddy, and it's only money!",
+"They paid every bit! I'm having the ale with the foam!",
+"Full pay! Somebody walk me past the inn, quickly."
 ]
 },
 "home/Part of the pay": {
@@ -3827,6 +4135,88 @@
 "I always cry when the week's up. Hic.",
 "Good thing you got the gold. I'd have poured it.",
 "Who sat up with you while I was lent out?"
+]
+},
+"skill/own-page | On their own page, whatever they are good at": {
+"man": [
+"Did I sing last night? Was it the long one?",
+"What did I promise you yesterday? I'll still do it.",
+"Hic! Hold still, friend. You're swaying.",
+"I love this company. There, I've said it!",
+"Come down the cellar tonight. I'll save you a stool.",
+"I owe you money. Or you owe me. Hic.",
+"Sit by me a while. I hate an empty seat."
+],
+"woman": [
+"Shh, not so loud, my love. My poor head.",
+"Hic! That wasn't me. Go on, you were saying?",
+"You never stay for the last round. Why not?",
+"Watch me walk a straight line. Ready?",
+"Somebody's watering the ale. Look into it, please.",
+"You look thirsty. I worry about you. Hic.",
+"I've been telling the whole cellar how lovely you are."
+]
+},
+"skill/put-to-work | The leader gives them a job, whichever it is": {
+"man": [
+"Hic! Yes! What did I just say yes to?",
+"I'll start as soon as the floor settles.",
+"Is there ale after? Even a small one?",
+"Steady hands, look. Hic. Well, that one is.",
+"Say it again, slower. I got lost in the middle.",
+"Fine, I'll work. But my mug's coming with me.",
+"Hic. A job? I thought you'd come to scold me."
+],
+"woman": [
+"Don't smell my breath. Just tell me where.",
+"Hic. I'm nodding. That's a nod, that is.",
+"Bet me a pint I don't doze off!",
+"Is there somebody to talk to? I can't work in silence.",
+"Let me find my feet. I had two this morning.",
+"Now? With this headache? Oh, all right, my love.",
+"Ooh, am I in trouble, or is this a treat?"
+]
+},
+"skill/sent-on-a-quest | Put in the squad, whatever they are good at": {
+"man": [
+"Hic! I'm coming! Which way's the gate?",
+"Fill my flask right up. I get homesick.",
+"You want me along? I'll tell the whole cellar!",
+"Stop me making friends out there. I'll invite them home.",
+"I'll be quiet as anything out there. Hic. From the gate.",
+"Hic! Me? I'd better go and kiss my barrel goodbye.",
+"Somebody help me pack. I only ever remember the brandy."
+],
+"woman": [
+"Nobody finish that barrel without me. Swear it!",
+"Hic. Will they hear that out there?",
+"Shake me hard when it's time to go.",
+"I get weepy at goodbyes. Don't look.",
+"I owe the cellar money. I'll have to come back. Hic.",
+"No late night for me, then? Hic. I'll be good.",
+"Will I meet new people? They haven't heard my stories!"
+]
+},
+"skill/everyday-remark | Now and then, in the fort": {
+"man": [
+"Hic. Hic. Oh, they're coming in pairs now.",
+"I wish the cellar had a bed in it.",
+"There's a second verse. I know there's a goose in it.",
+"Early to bed tonight. After just the one.",
+"Where did I hide that flask? I was so clever.",
+"It's too quiet. Somebody spill something!",
+"I was going somewhere. Hic. It felt important.",
+"I used to carry everybody home. Now they carry me."
+],
+"woman": [
+"I've left my best mug somewhere. It'll be frightened.",
+"Hic! Somebody make me jump, quick!",
+"I got thrown out of a wedding once. Lovely wedding.",
+"I hate it when everybody goes off to bed.",
+"Hush! Was that a cork?",
+"I must stop lending money after dark. Hic.",
+"Tonight I'll get the shy ones singing.",
+"They all swear they'll keep up with me. Poor loves."
 ]
 }
 },

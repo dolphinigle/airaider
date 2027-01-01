@@ -293,12 +293,26 @@
 "man": [
 "I'll be careful. Is careful enough?",
 "When it gets rough, am I allowed to hit back?",
-"They say I'm too gentle for rough work. I'll try."
+"They say I'm too gentle for rough work. I'll try.",
+"If I get hurt, I'll be quiet about it.",
+"Rough? All right. I'll hold on tight.",
+"Should I call out if I'm hurt, or wait?",
+"I do hope they're gentle with us. They won't be.",
+"If you say duck, I'll duck.",
+"Could we ask them to stop, if it gets bad?",
+"I'd feel better if somebody said it'll be fine."
 ],
 "woman": [
 "Somebody could be hurt. Walk behind me, if you like.",
 "Shout at me if there's danger. I do listen.",
-"Will it be very rough?"
+"Will it be very rough?",
+"I don't like rough. I'll put up with it.",
+"If you get hurt, squeeze my hand. I don't mind.",
+"I'll go where it's dangerous, if you need me there.",
+"Everybody come back whole. If that's all right.",
+"I could watch your back. Would you like that?",
+"Rough jobs make me agree with everyone.",
+"Can we agree on a word for when it's bad?"
 ]
 },
 "out/Somebody will likely get hurt": {
@@ -317,12 +331,26 @@
 "man": [
 "Everybody knows, and we're still going. Yes. All right.",
 "Somebody will bleed. I'll fetch the water, shall I?",
-"Someone's sure to get hurt. May I carry them?"
+"Someone's sure to get hurt. May I carry them?",
+"I'll be kind to whoever it is. I promise.",
+"Should I be nicer to everyone today? Just in case?",
+"I hope it isn't you. Or you. Or you.",
+"Would it be wrong to hope it's only small?",
+"Tell me who's most afraid. I'll walk with them.",
+"Will you say when it's happened? I'll have my eyes shut.",
+"Which of us could you spare? I'd understand."
 ],
 "woman": [
 "It's certain, then? Somebody gets hurt? ...Yes.",
 "Tell me where to stand, so nobody's hurt through me.",
-"I've torn up cloth for bandages. Is it enough?"
+"I've torn up cloth for bandages. Is it enough?",
+"I'd swap with whoever it is. Would that help?",
+"Does it hurt less if you're expecting it?",
+"If I'm hurt, just say I did well.",
+"One of us, for certain. I've gone cold.",
+"Whoever it is, call me. I'll come straight away.",
+"I want to cry for them now. Is that silly?",
+"We all know. Should we hold hands a little?"
 ]
 },
 "out/A hard quest | One of the hard ones on the board": {
@@ -353,24 +381,52 @@
 "man": [
 "Don't worry about me on this one.",
 "I could even go in front, if you like.",
-"I know this work. May I show you?"
+"I know this work. May I show you?",
+"Yes! This one I can really do.",
+"It's nice, being the useful one today.",
+"You chose well, sending me. Can I say that?",
+"I'm not even nervous. This job suits me.",
+"Somebody said I'm just what this job needs. I blushed.",
+"I know what to do here. Shall I start?",
+"If I'm good at this, will you tell me?"
 ],
 "woman": [
 "For once I needn't ask how.",
 "I know how this goes. You'll be pleased with me.",
-"This one suits me. Would you watch, just once?"
+"This one suits me. Would you watch, just once?",
+"Me? The best one for this? If you say so.",
+"They're counting on me. I like it, I think.",
+"This job's easy for me. Is that rude?",
+"Lean on me for this one, if you like.",
+"I hope I get to show you this.",
+"Oh, this kind? Yes. I can do this kind.",
+"I'll do this one well. It's what I'm for."
 ]
 },
 "out/It worries me | They're bad against this": {
 "man": [
 "I'm bad at this sort. I still said yes.",
 "I can't hurt this sort. Please don't be disappointed.",
-"Me, against these? If you say so."
+"Me, against these? If you say so.",
+"They'll hardly feel me. Should I still hit them?",
+"Is there another way I could be useful there?",
+"I don't suit this job. I didn't like to say.",
+"These ones scare me more than most. I'll manage.",
+"If I'm no help, will you be cross?",
+"I'll be the weak one today. Watch out for me?",
+"I could distract them, if hitting's no good."
 ],
 "woman": [
 "What I do won't hurt them. Shall I try anyway?",
 "Give me something small to do on this one.",
-"They said this job's wrong for me. I only nodded."
+"They said this job's wrong for me. I only nodded.",
+"Would it help if I just stayed near you?",
+"Does everyone know I'm bad at this kind?",
+"My stomach hurts. This job isn't for me.",
+"They'll laugh at how I fight. I'll let them.",
+"Say it suits me, and I'll try to believe you.",
+"They need somebody fiercer than me. I can't do fierce.",
+"I hoped you'd change your mind about me. I'll come, though."
 ]
 },
 "out/The client wants my skill | An odd job, just right for them": {
@@ -425,12 +481,26 @@
 "man": [
 "How hard am I meant to hit?",
 "I'm good at my trade. Could that count?",
-"The other boys scrapped. I said sorry and went home."
+"The other boys scrapped. I said sorry and went home.",
+"I said yes. I didn't say I could fight.",
+"If I fight badly, will you still be nice?",
+"I only know my trade. Fighting frightens me.",
+"Tell me who to hit, and I'll try.",
+"I've never fought. Do I wait my turn?",
+"I practised looking fierce. My face wouldn't do it.",
+"Can a person learn to fight by tonight?"
 ],
 "woman": [
 "I've never hit back. Not once.",
 "Could I hold something for the fighters?",
-"I was always praised for not fighting. Now I must?"
+"I was always praised for not fighting. Now I must?",
+"When they attack, do I say anything?",
+"I'm useless in a fight. Be patient with me?",
+"Fighting's new to me. I'll listen very hard.",
+"I always let the other girls win. Will they?",
+"I'd sooner work all night than fight once.",
+"I've only ever been shouted at. Is fighting like that?",
+"Must I look at them while we fight?"
 ]
 },
 "out/A job for my own people": {
@@ -1525,24 +1595,52 @@
 "man": [
 "We won. I'm ready for more, if you are.",
 "Was that enough from me?",
-"I'll clean everyone's weapons tonight, if that's allowed."
+"I'll clean everyone's weapons tonight, if that's allowed.",
+"Is it over? May I put my arms down?",
+"We won. I kept waiting for somebody to stop me.",
+"Who wants to lean on me for a bit?",
+"Are we going on, or resting? Either's lovely.",
+"I hope they won't hate us for winning.",
+"I didn't run. I did think about it.",
+"We beat them! Is it all right to smile?"
 ],
 "woman": [
 "I stood where you put me.",
 "Did I do well? Even a little?",
-"Nobody shouted at me that whole fight."
+"Nobody shouted at me that whole fight.",
+"We won? Oh. I still had my eyes half shut.",
+"You all knew what to do. I watched you.",
+"Shall I see if anybody dropped anything?",
+"I'm still shaking. It'll stop in a minute.",
+"Yes, I'm coming. I'm just catching my breath.",
+"We won. Can I let go of this now?",
+"You shouted left, and I went left. We won!"
 ]
 },
 "after/Nobody was hurt": {
 "man": [
 "No bandages to wash. I wouldn't have minded, though.",
 "I'm not hurt either, if you wondered.",
-"Could every fight go like this one?"
+"Could every fight go like this one?",
+"All of us standing. I counted, then counted again.",
+"Not one scratch. You must've led us well.",
+"Is it really nobody? I can look again.",
+"I was ready to carry somebody. I'm glad I needn't.",
+"Everybody's fine, so I'm fine.",
+"Nobody needs me to fetch anything? Not even one bandage?",
+"You all look well. May I walk beside you?"
 ],
 "woman": [
 "Not a scratch on us. Did I help?",
 "No blood on anyone? Oh, good.",
-"I watched your backs. They're fine, all of them."
+"I watched your backs. They're fine, all of them.",
+"Nobody's limping? Nobody's hiding it from me?",
+"Not even a bruise. I feel quite spoiled.",
+"Oh, we're all well! Can I hug somebody?",
+"Nobody got hurt helping me. That's what I feared.",
+"I'd hoped for this. I didn't like to say.",
+"No one's hurt. My stomach's stopped aching.",
+"You all stayed safe. That was good of you."
 ]
 },
 "after/Over quickly": {
@@ -1573,36 +1671,78 @@
 "man": [
 "I'm here, {n}. I'll stay until you say go.",
 "Does it hurt less this way, {n}?",
-"Nobody's angry with you, {n}. Just breathe."
+"Nobody's angry with you, {n}. Just breathe.",
+"Tell me what you need, {n}. Anything at all.",
+"{n}, don't try to get up for us.",
+"Should I talk, {n}, or be quiet?",
+"I won't let anybody hurry you, {n}.",
+"Blink if that's too tight, {n}.",
+"{n}, is my shadow all right there, over your eyes?",
+"We'll go as slowly as you want, {n}."
 ],
 "woman": [
 "Is this how to hold you, {n}?",
 "{n}, am I pressing too hard?",
-"You did so well, {n}. Lie still."
+"You did so well, {n}. Lie still.",
+"I'll breathe with you, {n}. In. And out.",
+"Everyone's waiting for you, {n}. They don't mind waiting.",
+"Oh, {n}. I'd take it for you if I could.",
+"Don't say sorry, {n}. That's what I do.",
+"You're allowed to rest now, {n}. I asked everyone.",
+"Shall I hum something, {n}? Something slow?",
+"{n}, you're doing just what you should. Stay with me."
 ]
 },
 "after/I got hurt": {
 "man": [
 "Who had to cover for me? I'm sorry.",
 "I'll still work tomorrow. It's only sore.",
-"I'm up. May I sit again, please?"
+"I'm up. May I sit again, please?",
+"I didn't mean to fall. Was I in the way?",
+"It hurts a bit. A bit more than a bit.",
+"I can walk. Slowly, if that's allowed.",
+"I lay still and hoped they'd go away.",
+"Is it bad? You look. I'd sooner not.",
+"I thought you'd have to leave me there.",
+"Next time I'll fall further from your feet."
 ],
 "woman": [
 "I got up as fast as I could.",
 "I fell. You're not cross, are you?",
-"See, I can stand. You needn't leave me."
+"See, I can stand. You needn't leave me.",
+"I tried to stay standing. I really did.",
+"I heard you all from the ground. It helped.",
+"I'm bleeding a little. Is that all right?",
+"They hit me, and I said sorry. To them.",
+"Did anybody get hurt because I fell?",
+"I'm up. It's sore, but I'm up.",
+"I was scared down there. I can say that, can't I?"
 ]
 },
 "after/It was very close | Nearly fell": {
 "man": [
 "Too near. Should I keep further back?",
 "I'm all right. Don't trouble yourselves.",
-"They nearly got me. I want my quiet cell."
+"They nearly got me. I want my quiet cell.",
+"My knees wanted to give in. I asked them not to.",
+"I nearly gave up. Nobody said I could.",
+"I'm still here. I'm as surprised as you are.",
+"Can I stay beside somebody for the next one?",
+"I shut my eyes and waited. Then they missed.",
+"Was I supposed to step back? I nearly stepped too late.",
+"They had me. I don't know why they didn't finish."
 ],
 "woman": [
 "I nearly fell. I'd have let you down.",
 "Was I too far forward? They almost had me.",
-"Nearly... I didn't cry out, though."
+"Nearly... I didn't cry out, though.",
+"Am I still standing? You'd say, wouldn't you?",
+"That close, and I still didn't hit very hard.",
+"I'm a bit dizzy. It'll pass. Don't wait.",
+"They nearly finished me. I'd hardly have argued.",
+"Somebody called out to me. That kept me up.",
+"I'd already picked where to fall. Somewhere out of your way.",
+"They stopped just short of me. I nearly said thanks."
 ]
 },
 "after/Barely standing | On their last strength": {
@@ -1621,24 +1761,52 @@
 "man": [
 "Was I allowed to do that one? Their leader?",
 "At home I only held the horses. Now their leader...",
-"That's their leader done. You can rest now."
+"That's their leader done. You can rest now.",
+"Their leader fell. I was only trying to help.",
+"You'll say you helped, won't you? I'd like that better.",
+"Their leader's beaten. Who do the others listen to now?",
+"I've never stopped a leader doing anything. Not once.",
+"I didn't think. I just hit, and their leader dropped.",
+"Their leader's down. Nobody's cross with me, are they?",
+"Somebody check their leader, would you? I hardly dare look."
 ],
 "woman": [
 "Their leader's down. Did I do well, master?",
 "It was me. Was it meant to be you?",
-"I'd never raised a hand to a leader before."
+"I'd never raised a hand to a leader before.",
+"Oh! That was their leader. I thought you'd do it.",
+"I beat somebody who gives orders. I feel strange.",
+"Their leader shouted at me. I nearly obeyed.",
+"Everyone's looking at me. Yes, I got their leader.",
+"You said stop their leader. So I did.",
+"I wish my brother had seen me beat their leader.",
+"Was their leader very important? I've gone all cold."
 ]
 },
 "after/Torv did most of it": {
 "man": [
 "I left you too much, {n}. I'm sorry.",
 "{n} should eat before any of us tonight.",
-"Have we thanked {n}? They did nearly all of it."
+"Have we thanked {n}? They did nearly all of it.",
+"I kept behind {n}. It seemed the best place.",
+"{n}, you make it so easy to follow you.",
+"Let {n} choose where we rest.",
+"{n} didn't wait to be asked. I always wait.",
+"Did you want any of them left for us, {n}?",
+"I stopped being scared once {n} got going.",
+"{n}, would you like us to be quiet for a bit?"
 ],
 "woman": [
 "You fought for us all, {n}. I'll carry your bag.",
 "Master, {n} did the most. Be kind to them.",
-"I watched how you do it, {n}. I'll learn."
+"I watched how you do it, {n}. I'll learn.",
+"Would you like my share of water, {n}?",
+"Shall I go first for a while, {n}? You rest.",
+"{n} did my part too. I did notice.",
+"Nobody made {n} do all that. They just wanted to.",
+"You fought, and I worried for you, {n}.",
+"{n} should have the softest bit of ground tonight.",
+"Was it all right to let you do that, {n}?"
 ]
 },
 "after/Torv felled one after another": {
@@ -1693,12 +1861,26 @@
 "man": [
 "I hit them so well. Somebody saw, I hope.",
 "You're very strong. I did try.",
-"Such a good hit. I waited for them to fall."
+"Such a good hit. I waited for them to fall.",
+"It landed just how I was shown. They stayed up!",
+"For a moment I was proud. Then they stood there.",
+"That one was perfect. Did it even hurt you?",
+"Should I have hit them somewhere else? It felt perfect.",
+"They took it so well. I nearly praised them.",
+"I hit it just so. They didn't agree, I suppose.",
+"Perfect, and it changed nothing. Should I have said something?"
 ],
 "woman": [
 "Perfect, and they're still up. Shall I try again?",
 "I did it just so. Why won't they fall?",
-"It was a good hit, wasn't it? Even so?"
+"It was a good hit, wasn't it? Even so?",
+"You could've fallen. Just to be nice.",
+"Was that one wrong? It felt so good.",
+"Oh, you're still up. Are you all right?",
+"I'd practised that one for weeks. They just blinked.",
+"It couldn't have gone better. They wouldn't go down.",
+"That hit was perfect. Would you lie down now?",
+"I've never done anything perfectly. It didn't even work."
 ]
 },
 "after/Worn down at last | Poison, fire or bleeding did it": {
@@ -1789,24 +1971,52 @@
 "man": [
 "Yes! Running! I'm running!",
 "Give me your bag, I'll carry it! Go!",
-"Are we allowed to leave? Oh, good!"
+"Are we allowed to leave? Oh, good!",
+"Say left or right! I'll go!",
+"Don't look back! Somebody said not to!",
+"I'll go last, if you want! Just run!",
+"They said run, so run! Come on!",
+"Wait for the slow ones! No? Yes? Running!",
+"I'm good at doing as I'm told! Run!",
+"Should I drop this? I'm dropping it!"
 ],
 "woman": [
 "Did I lose it for us? I'm coming, I'm coming!",
 "Is everyone running? Then I am too!",
-"Yes! I'll run as fast as you like!"
+"Yes! I'll run as fast as you like!",
+"We've lost, haven't we? I'm running!",
+"Somebody lead! I'll run wherever you run!",
+"Is this the way? I trust you! Run!",
+"They're shouting at us to stop! Do we? No?",
+"Mind your feet! Oh, do hurry!",
+"I've got your sleeve! Is that all right? Run!",
+"Faster? Yes! I can do faster!"
 ]
 },
 "home/A good quest": {
 "man": [
 "We won. Did I keep up well enough?",
 "Thank you for taking me. We won!",
-"We won. I'd go again, if you said."
+"We won. I'd go again, if you said.",
+"Nobody's hurt, nobody's cross. I love days like this.",
+"You all did so well. I wanted to say.",
+"They patted my back when we won. Twice.",
+"We won! Whatever you need now, I'll do it.",
+"We won, and you remembered my name out there.",
+"Where do I stand while everyone's celebrating?",
+"They asked if I enjoyed winning. I said yes. I did!"
 ],
 "woman": [
 "You're all smiling. I like that so much.",
 "Did it go how you wanted? We won!",
-"We won! Shall I run and tell the others?"
+"We won! Shall I run and tell the others?",
+"We won, and nobody shouted at me once.",
+"I was useful! At least, I think I was.",
+"Everyone's home, and nobody's badly hurt. Oh, good.",
+"They said we, when we won. Me too!",
+"We won! May I stay up and hear about it?",
+"Winning feels lovely. Does it always?",
+"I only followed you all, and we won."
 ]
 },
 "home/We won, but it cost us": {
@@ -1825,12 +2035,26 @@
 "man": [
 "We lost. What should I have done differently?",
 "I'm sorry. We couldn't do it.",
-"I kept hoping you wouldn't ask. We lost."
+"I kept hoping you wouldn't ask. We lost.",
+"We failed. Shall I tell them, so you needn't?",
+"If you need to shout at somebody, I don't mind.",
+"I said yes to everything, and we lost anyway.",
+"Was it my fault? I'll say it was.",
+"We can go again, if that's what you want.",
+"The others are so quiet. I wish we'd won.",
+"It isn't done. I can hardly say it to you."
 ],
 "woman": [
 "I did all I was told. We still lost.",
 "Are you angry, master? We did try.",
-"We lost. I'll go quietly to my cell."
+"We lost. I'll go quietly to my cell.",
+"We lost. I'll work extra tomorrow.",
+"Will you let us try once more, someday?",
+"Is it bad, that we lost? How bad?",
+"I'd have done anything to win. Nobody said what.",
+"We lost. You can say it. I'll just listen.",
+"I gave way when they pushed. I always do. We lost.",
+"They wanted it more than us. I could feel it."
 ]
 },
 "home/We turned back in time": {
@@ -1909,60 +2133,130 @@
 "man": [
 "You did all that fighting, {n}. Let me carry things.",
 "{n} did the fighting. Did I get in the way?",
-"Did you need me more, {n}? You fought so much."
+"Did you need me more, {n}? You fought so much.",
+"Is {n} angry that I fought so little?",
+"I just stayed near {n}. They did all the fighting.",
+"{n} fought, and I said yes, good, well done.",
+"You can boast tonight, {n}. I'll agree with all of it.",
+"I kept looking to {n}. They always knew who to fight.",
+"{n}, I'd have fought too. I was waiting for a nod.",
+"You fight, {n}, and I'll agree with you. Is that fair?"
 ],
 "woman": [
 "{n} fought so much. I only did as told.",
 "You must be tired, {n}. All that fighting.",
-"{n} did the most. Please tell them well done."
+"{n} did the most. Please tell them well done.",
+"I'd follow you anywhere, {n}, the way you fight.",
+"Sit down, {n}. You've fought for three of us.",
+"I counted {n}'s fights. Then I counted mine. Oh dear.",
+"Whatever {n} wants tonight. They did the fighting.",
+"I felt safe with {n} doing the fighting.",
+"{n} never complained. They did nearly all the fighting.",
+"{n} fought so long. I got tired just worrying."
 ]
 },
 "home/Torv took the blows for us": {
 "man": [
 "You took every blow, {n}. Are you cross with us?",
 "I should have stood in front. Sorry, {n}.",
-"{n} got hit instead of me. Is that allowed?"
+"{n} got hit instead of me. Is that allowed?",
+"{n} stood there so we'd be safe. I felt small.",
+"Whatever you need, {n}. You were hit for us.",
+"I'd have let them hit me, {n}. Truly.",
+"I owe you, {n}. What would you like done?",
+"I'd never have asked you to do that, {n}.",
+"{n} got hit, and still asked if I was all right.",
+"Scold me if you like, {n}. I stayed behind you."
 ],
 "woman": [
 "{n} took the blows. What can I bring them?",
 "I got behind you quickly, {n}. Was that good?",
-"Nobody told {n} to take those blows. They just did."
+"Nobody told {n} to take those blows. They just did.",
+"{n} was hit, and I wasn't. I feel bad.",
+"{n} didn't even cry out. I did, for them.",
+"Should I have stood beside you, {n}? You got hurt.",
+"You should've moved, {n}. I wouldn't have blamed you.",
+"{n} says it was nothing. I said yes, {n}.",
+"I only stood still, {n}. You did the hard part.",
+"I made myself small, {n}. You made yourself big for us."
 ]
 },
 "home/What a moment Torv had": {
 "man": [
 "{n}, I forgot what I was doing. I just stared.",
 "Were we supposed to know {n} could do that?",
-"I'd like to have been you, {n}. Just then."
+"I'd like to have been you, {n}. Just then.",
+"I clapped for {n}. Nobody else was clapping. Was that wrong?",
+"I was standing quite near {n} when it happened!",
+"You were wonderful, {n}. I hope I can say that.",
+"I'll remember that one, {n}. I'll remember it for you.",
+"{n} was so brave just then. I held my breath.",
+"I said oh. That's all I could say, {n}.",
+"Nobody gave {n} the order. They did it by themselves!"
 ],
 "woman": [
 "{n}, however did you do that?",
 "I'd never dare do what {n} did.",
-"Master, did you hear what {n} did?"
+"Master, did you hear what {n} did?",
+"I squealed when {n} did it. I couldn't help it.",
+"Oh, {n}. My heart's still going from watching you.",
+"You should be so proud, {n}. Are you?",
+"I nearly hugged {n} after that. I didn't ask, though.",
+"I saw it, {n}! I saw the whole thing!",
+"{n}, may I tell it my way? You're very tall in it.",
+"I said yes out loud when {n} did it. Just yes!"
 ]
 },
 "home/I'm hurt": {
 "man": [
 "Could somebody take me to the healer? Sorry.",
 "I'm hurt. I'll still work tomorrow, I promise.",
-"I didn't cry out. I need the healer now."
+"I didn't cry out. I need the healer now.",
+"Is the healer busy? I don't want to be trouble.",
+"It's worse than I said. I didn't want to worry you.",
+"I got hurt. I hope I'm still some use.",
+"Healer? Whatever you have to do, I'll let you.",
+"Somebody said I've gone pale. I think I need help.",
+"I'm hurt. Could the healer say it'll be all right?",
+"Healer, I'll be your easiest one today. I promise."
 ],
 "woman": [
 "It hurts. I can wait for the healer, though.",
 "I'll hold very still for the healer.",
-"I need healing. I tried not to say."
+"I need healing. I tried not to say.",
+"I think I'm hurt badly. Could somebody look?",
+"Everybody said go to the healer, so I'm going.",
+"I'd help you, but I'm hurt. I feel terrible.",
+"If there's a healer free, I'd be very grateful.",
+"I'm wounded. Should I go in, or knock?",
+"I'm not much good hurt. Could I be mended?",
+"Am I worth the bandages? I think I need some."
 ]
 },
 "home/Torv is hurt": {
 "man": [
 "{n}'s hurt. I'll do their work, don't worry.",
 "Healer? Could you see to {n}, quickly?",
-"Please see {n} first, healer. I can wait."
+"Please see {n} first, healer. I can wait.",
+"Where shall I put {n} down? They're hurt.",
+"Will {n} be all right? You can tell me.",
+"{n} got hurt, and I came home fine. I'm ashamed.",
+"You're hurt, {n}. Let them fuss over you.",
+"They'll make it better, {n}. They're ever so good here.",
+"{n} keeps saying they're fine. I agreed. I shouldn't have.",
+"Somebody decide quickly, {n} is hurt! I'm no good at deciding!"
 ],
 "woman": [
 "{n} is hurt. Healer, what should I fetch?",
 "Healer, {n} needs you. I'll hold the door.",
-"Lean on me, {n}. The healer's not far."
+"Lean on me, {n}. The healer's not far.",
+"Somebody help {n}! I'm sorry for shouting!",
+"Healer, {n} says it's nothing. I don't think it is.",
+"Can I sit with {n} while they're healed?",
+"The healer's kind, {n}. Just do as they say.",
+"Everybody make room for {n}. If you would. They're wounded.",
+"Healer, be gentle with {n}. They've been so brave.",
+"{n}, you can say it hurts. The healer won't mind."
 ]
 },
 "home/I nearly died": {
@@ -1993,12 +2287,26 @@
 "man": [
 "I didn't drop one coin. That's the full pay.",
 "Every coin they promised. Where shall I put it?",
-"Full pay, yes. I checked, in case you asked."
+"Full pay, yes. I checked, in case you asked.",
+"They paid all of it. I didn't have to ask!",
+"The full pay! Did we do that well?",
+"It's all there. Nobody argued. I was so relieved.",
+"All of it! Can I see your face?",
+"It's the whole pay. I carried it so carefully.",
+"Is the whole pay a lot? It looks a lot.",
+"Nothing's missing from the pay. You can relax."
 ],
 "woman": [
 "Would you count it, master? It's all there.",
 "All the pay! You'll be in a good mood.",
-"The whole pay? So they were happy with us?"
+"The whole pay? So they were happy with us?",
+"The full pay, and they smiled at us too.",
+"All of it's yours. I hope it helps.",
+"I was afraid they'd pay less. They didn't!",
+"I've never stood so near that much pay.",
+"It's the full amount. Are you happy with it?",
+"Nobody haggled over the pay. I'd have given in.",
+"It's all the pay. Were you worried? I was."
 ]
 },
 "home/Part of the pay": {
@@ -3491,6 +3799,88 @@
 "You weren't angry that I got hurt?",
 "I say it's nothing. It isn't always nothing.",
 "I always drink the bitter medicine. All of it."
+]
+},
+"skill/own-page | On their own page, whatever they are good at": {
+"man": [
+"Hello. Should I stand, or sit?",
+"I've no complaints. Should I have one?",
+"Yes! Sorry. You hadn't asked anything yet.",
+"Everybody's been kind to me. Thank you for that.",
+"Was it me you wanted? I can wait.",
+"I had an opinion this morning. It's gone now.",
+"If somebody blames me for something, just believe them."
+],
+"woman": [
+"Somebody asked my favourite colour. What's yours? I'll have that.",
+"Two people argued. I agreed with both.",
+"Oh, it's you! I'm glad. Is that allowed?",
+"Call me anything. I'll answer.",
+"Did I do well today? You can just nod.",
+"I've been agreeing with the guard. They seem happier.",
+"You can practise your speeches on me. I nod well."
+]
+},
+"skill/put-to-work | The leader gives them a job, whichever it is": {
+"man": [
+"Oh, good. I was worried I'd have to choose.",
+"Should I do it fast, or nicely?",
+"Whatever you like. I'll start now.",
+"Say it once more? I want it exact.",
+"I'll do it however the others do.",
+"Of course. Will you tell me when to stop?",
+"Nod if I've understood. I'm to start now?"
+],
+"woman": [
+"I nearly said yes before you'd finished. Sorry.",
+"Is there a way you like it done?",
+"Just today, or until you say? Either's fine.",
+"I'll be no bother to anyone there.",
+"Should I hum while I work, or not?",
+"I'll ask the others how you like things done.",
+"Yes. Even the dull bits. I don't mind those."
+]
+},
+"skill/sent-on-a-quest | Put in the squad, whatever they are good at": {
+"man": [
+"Do I speak to people, or just nod?",
+"I'll be scared quietly. You won't notice.",
+"Yes. I'll walk wherever you put me.",
+"I'll come back when I'm told to.",
+"Will you choose what I should bring?",
+"Yes. If they hire me, should I call them master?",
+"I'd only just got used to here. But yes, gladly."
+],
+"woman": [
+"Yes, of course. Should I be brave?",
+"If they shout run, I'll run.",
+"Whatever you like. Near the front, or behind?",
+"I'll carry what nobody else wants to.",
+"Is it far? I don't mind if it is.",
+"I've never picked a road. I'll follow.",
+"Thank you. I'll try to make you proud."
+]
+},
+"skill/everyday-remark | Now and then, in the fort": {
+"man": [
+"I hope nobody's cross today.",
+"At home I always took the chair nobody wanted.",
+"What do I like? I should find out.",
+"I've promised two people the same evening.",
+"Does this spot belong to somebody? I can move.",
+"They told me a man should speak up. I nodded.",
+"I laughed when they did. I didn't understand it.",
+"Tonight I'll practise asking for the salt."
+],
+"woman": [
+"Was that my name? I'm coming!",
+"They let me choose the song. I said any song.",
+"I take the smallest piece. It's easier.",
+"The cook asked how I like it. I panicked.",
+"Back home, I danced with whoever asked.",
+"They say I should get angry once. At whom?",
+"I'll go to sleep when the others do.",
+"Did I thank the guard? I'd better do it again."
 ]
 }
 },

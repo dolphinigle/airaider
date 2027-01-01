@@ -305,12 +305,26 @@
 "man": [
 "Is the pay any better if we bleed?",
 "Could be rough. What do healers charge nowadays?",
-"I don't like the risk. Did you haggle?"
+"I don't like the risk. Did you haggle?",
+"Hide your purse before it gets rough. Inside pocket.",
+"Eat your bread now. It may get rough later.",
+"Keep your blood in. It's hard to replace.",
+"It could get rough. I've hidden my key twice.",
+"Somebody might get hurt. Is it worth that much?",
+"I'd take a smaller purse for a quieter job.",
+"Mind yourselves. New people cost a fortune to find."
 ],
 "woman": [
 "Could be rough. I tore up a good sheet for bandages.",
 "Please duck. There's no charge for ducking.",
-"Don't be brave for nothing, any of you."
+"Don't be brave for nothing, any of you.",
+"Go carefully. I've got used to sharing bread with you.",
+"Nobody chase a dropped coin today. Not even me.",
+"Is there a safer road? I'll wear my boots out gladly.",
+"My stomach's tight. It's like the night before rent day.",
+"Hit them and step back. Don't spend everything at once.",
+"Nobody's to get hurt saving my things. Let them lie.",
+"Bruises I can live with. Bring me nothing worse, please."
 ]
 },
 "out/Somebody will likely get hurt": {
@@ -329,12 +343,26 @@
 "man": [
 "Whoever it is, fetch the good healer. I'll pay.",
 "So it's certain? One of us? That's too high a price.",
-"If I'm the one, the cheap bed will do."
+"If I'm the one, the cheap bed will do.",
+"If it's me, sell nothing of mine. I'll want it back.",
+"Couldn't we turn back? I'd swallow the loss.",
+"Save your water. One of us will need it badly.",
+"I'm old and well worn. Let it be me.",
+"Whoever gets hurt has my blanket. The thick one.",
+"Whoever's hurt can see inside my chest. I mean it.",
+"I keep counting us. I don't want the number to change."
 ],
 "woman": [
 "I'd give my savings to stop somebody bleeding.",
 "If it's me, use the old bandages first.",
-"I've brought clean rags. I hope I carry them home."
+"I've brought clean rags. I hope I carry them home.",
+"Who'll be hurt? I'd buy the answer.",
+"It's a coin toss who gets hurt. I loathe those.",
+"One of us, hurt, for gold. Even I feel sick.",
+"I'm saving my breath for carrying one of you.",
+"If you're the one, I'll sit up with you. Candle lit.",
+"Would the gods take silver to spare whichever of us it is?",
+"Whichever of us it is, I won't grumble about the healer."
 ]
 },
 "out/A hard quest | One of the hard ones on the board": {
@@ -365,24 +393,52 @@
 "man": [
 "I'm worth my wages today. Watch.",
 "Right man, right job. Nothing wasted.",
-"Finally, a job that gets full use out of me."
+"Finally, a job that gets full use out of me.",
+"At last, I'm the bargain here.",
+"I know just what this needs. Not much, either.",
+"You could've sent me alone and saved on boots.",
+"I've kept this trick for years. Today I'll spend it.",
+"Made for me, this one. I might even enjoy it.",
+"Everything I know gets used today. I like that.",
+"Nobody does this sort cheaper than me. Or better."
 ],
 "woman": [
 "I was always offered half for this. Watch me now.",
 "My sort of job! Don't hire anybody else.",
-"I know this work. There'll be no waste."
+"I know this work. There'll be no waste.",
+"They laughed at my thrifty ways. Today we need them.",
+"I won't need two tries. Two tries is waste.",
+"Do it my way today. We'll use half as much.",
+"You picked right. Now don't go picking extras.",
+"I've hoarded what I know about this. Listen closely.",
+"Is it really my sort? Then I want a bigger share.",
+"I haven't felt this useful since I found that purse."
 ]
 },
 "out/It worries me | They're bad against this": {
 "man": [
 "Don't dock my wages. I'm wrong for this one.",
 "This one could finish me. Nobody touch my savings.",
-"I've counted up what I'm good for here. Not much."
+"I've counted up what I'm good for here. Not much.",
+"All I know is worth a bent copper here.",
+"Swap me out, would you? I'm wasted on these.",
+"I hate effort that goes nowhere. This'll be all that.",
+"Why send me? I'm the wrong tool. It's wasteful.",
+"Can I hit them less and hide more?",
+"I felt like this just before I was robbed.",
+"Whoever's good at this, stay by me. I'll share my bread."
 ],
 "woman": [
 "I'm a bad bargain on this one. Stay close?",
 "Who's good against these? I'll carry your pack for help.",
-"I'll earn little here. Please keep me on."
+"I'll earn little here. Please keep me on.",
+"I should've stayed with my chest. This one's not for me.",
+"Ten blows to do the work of one. It pains me.",
+"Who thought of me for this? They've wasted a place.",
+"I can't see what use I am here. Can you?",
+"My gold can't help me with these. I feel bare.",
+"I've one idea for these. When it's spent, I'm done.",
+"Don't lean on me today. I'll snap like cheap rope."
 ]
 },
 "out/The client wants my skill | An odd job, just right for them": {
@@ -437,12 +493,26 @@
 "man": [
 "I can't fight. Could we pay them to go?",
 "I never paid for fighting lessons. I'm sorry now.",
-"Me, in a fight? I need both hands for work!"
+"Me, in a fight? I need both hands for work!",
+"Forty years guarding a chest. Never once had to hit anyone.",
+"I shout at thieves. That's all the fighting I know.",
+"Who hits first? I've never done this.",
+"I always gave bullies half my bread. It worked.",
+"Fighting looks wasteful. Is there a shorter way?",
+"I should be at home, counting. I'm no fighter.",
+"Put me at the back, with the valuables."
 ],
 "woman": [
 "I've haggled with brutes. I've never hit one.",
 "How much is a real fighter? Can't we hire one?",
-"I can't fight. Could I give back my share?"
+"I can't fight. Could I give back my share?",
+"I'd sooner fight over a bill. This scares me.",
+"If they come at me, I'm dropping flat.",
+"Pretend they're after my gold. Then I might hit somebody.",
+"I bolt doors. I don't fight people.",
+"My whole life without a fight. I was saving my strength.",
+"Lend me some nerve, somebody. I've never fought in my life.",
+"Right now I'd give real silver to know how to punch."
 ]
 },
 "out/A job for my own people": {
@@ -1645,24 +1715,52 @@
 "man": [
 "Check their pockets. The linings too.",
 "Does winning pay extra? It ought to.",
-"Don't cheer. You'll want that breath later."
+"Don't cheer. You'll want that breath later.",
+"We won. Has everybody still got their purse?",
+"We beat them. Now pick up whatever still works.",
+"Beaten! And I've hardly used myself up.",
+"We won. Nobody leaves till I've looked under every stone.",
+"Won. I'll allow myself a whole biscuit.",
+"Are there more of them? I'd better save some strength.",
+"They lost. I bet they spent more than us."
 ],
 "woman": [
 "Did anybody drop a coin? I heard one.",
 "Good. That's my wages safe.",
-"Anything they dropped, I can mend and sell."
+"Anything they dropped, I can mend and sell.",
+"We won. I'm putting that one away to keep.",
+"Won. I'm having first pick of what's lying about.",
+"Done with them. That took longer than it was worth.",
+"We won. One sip of water each, then cork it.",
+"They fought like people with nothing saved. I felt sorry.",
+"That's them finished. Did we break any of our own things?",
+"I liked winning that. I'd take another, if it's going."
 ]
 },
 "after/Nobody was hurt": {
 "man": [
 "No bandages spent. Lovely.",
 "Nobody's bleeding? Look again. I don't trust bargains.",
-"Put the bandages back. Fold them properly."
+"Put the bandages back. Fold them properly.",
+"All of us unhurt. That's how I'd run everything.",
+"Nobody's hurt. Let's stop while we're ahead.",
+"Not one drop spilled. I'm proud of you, you misers.",
+"Not a mark on anyone. Why can't bills look like that?",
+"Nobody hurt, nothing torn. I could live like this.",
+"All that swinging, and they never landed one. Wasteful people!",
+"I've been over all of you. No holes. Good."
 ],
 "woman": [
 "No healer's bill? Let me enjoy that.",
 "Nobody's hurt. I'd give a whole silver for that.",
-"I'd put coins by for a healer. They're staying put."
+"I'd put coins by for a healer. They're staying put.",
+"Every one of us whole. I like a full set.",
+"Not a scratch. It's like finding the rent already settled.",
+"You're all unhurt. Don't celebrate by tripping over.",
+"No wounds! I'll say a thank you. Those are free.",
+"Not a scratch on you lot. I hate seeing things spoiled.",
+"Is it really nobody? I was braced to lose something.",
+"All unhurt! I'd like to lock you away like this."
 ]
 },
 "after/Over quickly": {
@@ -1693,36 +1791,78 @@
 "man": [
 "Have all the bandages, {n}. I'm not counting.",
 "Have my water, {n}. All of it. Go on.",
-"You owe me two coppers, {n}. You can't go yet."
+"You owe me two coppers, {n}. You can't go yet.",
+"Don't slip off, {n}. I'd never get over the loss.",
+"Keep your eyes open, {n}. I'll show you my chest.",
+"Breathe, {n}. It's free. Have as much as you like.",
+"Name your price, {n}. Just stay with me.",
+"I've lost things, {n}. I'm not losing you.",
+"Hush, {n}. You don't owe anybody a thing.",
+"I'd burn my own bed to warm you, {n}. Hold on."
 ],
 "woman": [
 "Hold on to me, {n}. I never let go of anything.",
 "How much does it hurt, {n}? A little? A lot?",
-"Stay, {n}. I'd empty my tin for you."
+"Stay, {n}. I'd empty my tin for you.",
+"I've put my purse down, {n}. Both hands are yours.",
+"You're worth more than the lot of it, {n}. Hear me?",
+"Don't talk, {n}. Save it. Save all of it.",
+"I'll buy you a pear, {n}. A whole one. Stay.",
+"I'm too mean to let you go, {n}. Everybody knows that.",
+"Be as much bother as you like, {n}. I won't grumble.",
+"I'm frightened, {n}. I never had a friend to lose."
 ]
 },
 "after/I got hurt": {
 "man": [
 "What will the healer charge me for this?",
 "I'm up. Don't waste a stretcher on me.",
-"I was down a while. Did anybody touch my pockets?"
+"I was down a while. Did anybody touch my pockets?",
+"I'm up. I've had worse from a landlord.",
+"Ow. That's a lot of me wasted.",
+"Knocked down at my age! Somebody should be fined.",
+"I went down holding my purse. I got up holding it.",
+"Is there an old rag going? I'm bleeding.",
+"I'm standing. It hurts, but standing costs nothing.",
+"I've sprung a leak. Somebody plug it, cheaply."
 ],
 "woman": [
 "I'm up. Nobody gets my bed.",
 "How much blood was that? I'd like it back.",
-"I went down. Does that come off my wages?"
+"I went down. Does that come off my wages?",
+"They got my blood for nothing. It makes me furious.",
+"I'm up. Patch me. I've years of wear left.",
+"Who knocked me down? I'm sending them the bill.",
+"I'm up. I don't like lying about idle.",
+"Did I call out my hiding place when I fell?",
+"I was down there thinking of all my uneaten bread.",
+"I'm back up. Don't share my things out yet!"
 ]
 },
 "after/It was very close | Nearly fell": {
 "man": [
 "Too close. I haven't spent any of it yet.",
 "Tonight I'm lighting a second candle. Don't ask.",
-"Nearly needed a coffin. Do you know the price of oak?"
+"Nearly needed a coffin. Do you know the price of oak?",
+"That nearly did for me. I've still got cheese put by!",
+"Nearly gone! And nobody knows where my second key is.",
+"Nearly lost the lot there. All of it, and me.",
+"One more knock and I was done. I had nothing left.",
+"I nearly went. Spare me a sip? I'll owe you.",
+"I've cut things fine all my life. Never that fine.",
+"I came that near to leaving it all to the rats."
 ],
 "woman": [
 "They say I cling to things. I clung, just then.",
 "How much closer could that get? A penny's width?",
-"I didn't think of money just then. Not at all."
+"I didn't think of money just then. Not at all.",
+"I scraped the very bottom of my strength there.",
+"That was close. I'm having jam tonight. Jam!",
+"Nearly finished! Forty years of saving, and for whom?",
+"It was that close. I pictured my chest without me.",
+"I bargained with the gods just then. They let me off.",
+"My whole life, gone for one slow step? Not likely!",
+"Feel that? My heart's still going. I'm keeping it."
 ]
 },
 "after/Barely standing | On their last strength": {
@@ -1741,24 +1881,52 @@
 "man": [
 "That was their chief. So how much is that worth?",
 "I got their chief. Put that on the bill.",
-"I've slept in doorways, and I just beat their chief."
+"I've slept in doorways, and I just beat their chief.",
+"All my life I've been small change. I beat their leader!",
+"Did you see who got their leader? The old skinflint did!",
+"Their leader's done for. I'll have my supper hot tonight.",
+"Who'd have thought it? The fort's worst tipper beat their leader.",
+"I never treat myself. But I beat their leader. Maybe a sausage.",
+"Bite me, like a coin. Did I really beat their leader?",
+"I'm never selling these boots. I felled their leader in them."
 ],
 "woman": [
 "Their leader's finished. Let's not pay for another night out.",
 "One good blow, and that's their leader. I'd saved it.",
-"Their leader went down to me. Me, from the soup line."
+"Their leader went down to me. Me, from the soup line.",
+"Leader's down, job's over. Let's get home and count.",
+"I gave their leader everything I had. I never do that.",
+"The woman who hides the butter just beat their leader.",
+"Is their leader really finished? I won't hit twice for nothing.",
+"I've never owned anything as fine as beating that leader.",
+"I stood up to a leader! Next, the candle maker.",
+"Bring me something to sit on. Beating leaders uses me up."
 ]
 },
 "after/Torv did most of it": {
 "man": [
 "{n} gets the bigger share today. I've done the sums.",
 "You worked for three, {n}. Ask for three wages.",
-"I hardly earned my supper. {n} earned theirs twice."
+"I hardly earned my supper. {n} earned theirs twice.",
+"For once I won't haggle. {n} did most of that.",
+"We'd have been ruined without {n}. They did most of it.",
+"{n} fought most of them. I'd ration that.",
+"Have a swig of mine, {n}. You fought for everybody.",
+"I'd lock {n} in my chest, if they'd fit. Such fighting!",
+"{n} did the most. I'm ashamed of how little I gave.",
+"Put it down to {n}. Most of that was theirs."
 ],
 "woman": [
 "{n}, have half my pie. Half. I mean it.",
 "How much have you got in you, {n}?",
-"Go easy, {n}. You can't buy a new back."
+"Go easy, {n}. You can't buy a new back.",
+"{n}, I'd hire you twice. You did nearly all of it.",
+"You pour it out by the bucket, {n}. That was mostly you!",
+"In a fight, one {n} is worth four of me.",
+"I'd have made that last a week. {n} just finished them.",
+"If I fought like {n}, I'd want it stamped on a coin.",
+"Two blows from me, the rest from {n}. That suits me.",
+"Where do you keep it all, {n}? I hardly got a turn."
 ]
 },
 "after/Torv felled one after another": {
@@ -1813,12 +1981,26 @@
 "man": [
 "That hit was perfect. What a waste.",
 "I don't hand out my best often. They should've dropped.",
-"Perfect hit, and it still wasn't enough? Daylight robbery."
+"Perfect hit, and it still wasn't enough? Daylight robbery.",
+"I'd saved that hit for years. They kept on standing!",
+"Perfect, that was. I don't get many. Why didn't they fall?",
+"My best hit, and I got a grunt for it.",
+"They took my best hit and fell late. Like bad payers.",
+"They stood there wearing my best hit like it was free.",
+"I'd keep that hit in my chest. Shame they stayed up.",
+"Stubborn thing! Do you know what a hit like that takes?"
 ],
 "woman": [
 "That hit was gold. They hardly looked at it.",
 "How much more did they want? That was perfect.",
-"I put a lot into that hit. It deserved better."
+"I put a lot into that hit. It deserved better.",
+"I never give full measure. I did then, and they stood!",
+"Not even a wobble for my perfect hit? Stingy!",
+"I keep checking that hit for faults. It was perfect!",
+"I only meant to use one hit. It was perfect, too!",
+"Next time they get a cheap hit. The perfect one did nothing.",
+"That hit was worth a fall. A small one, even.",
+"I didn't water that hit down. They still stood."
 ]
 },
 "after/Worn down at last | Poison, fire or bleeding did it": {
@@ -1909,24 +2091,52 @@
 "man": [
 "Run! Dying's a waste of good wages!",
 "No pay's worth this! Go!",
-"I've outrun landlords. Follow me!"
+"I've outrun landlords. Follow me!",
+"Drop the sack! Drop it! Run!",
+"Run! They can keep my share!",
+"Don't stop for my boot! Go!",
+"They've cleaned us out! Run!",
+"Not the long way! Run straight!",
+"Are we all here? I'll count later! Run!",
+"My chest's waiting! Run!"
 ],
 "woman": [
 "Keep your pockets shut and run!",
 "I know a bad bargain! Run!",
-"Run! I'll buy you new boots!"
+"Run! I'll buy you new boots!",
+"Run! I'm not dying with a full chest!",
+"Somebody take my bag! No, leave it! Run!",
+"We can't afford this! Run!",
+"Faster! Wear those boots out!",
+"Stay together! I want every one of you! Run!",
+"Don't look back! There's nothing worth having! Run!",
+"Save your skins! Save something! Go!"
 ]
 },
 "home/A good quest": {
 "man": [
 "Hardly a bandage spent. That's how you win.",
 "We won, and there's nothing to mend. Proper work.",
-"All of us back in one piece? Count again."
+"All of us back in one piece? Count again.",
+"Won, and the healer earns nothing. Lovely.",
+"Everybody's whole. I feel like I've found a purse.",
+"Did we win that cheaply? I keep looking for the catch.",
+"No wounds, no breakages. I could hum.",
+"Good work. Nobody spoil it with a feast.",
+"Not one of you damaged. Stay like that.",
+"That's how I like winning. Nothing used up."
 ],
 "woman": [
 "I'd put coins by for bandages. Back they go!",
 "Won, and nobody's laid up. More jobs like that.",
-"Winning with no wounds. I want that price again."
+"Winning with no wounds. I want that price again.",
+"You've all come back as good as new. I'm pleased.",
+"We won. Let's go to bed before it costs something.",
+"I'll count with a light heart tonight. We won.",
+"If every win came this cheap, I'd smile more.",
+"Light one candle. One! We won and we're all well.",
+"Bring out the good cheese. Thin slices. We won, nobody's hurt.",
+"Can we keep this squad? They win and they don't break."
 ]
 },
 "home/We won, but it cost us": {
@@ -1945,12 +2155,26 @@
 "man": [
 "All that boot leather, and we lost.",
 "We lost. Cold supper for me, and no candle.",
-"I'd already counted that job as won. Stupid of me."
+"I'd already counted that job as won. Stupid of me.",
+"All that way for nothing. Nothing! I feel ill.",
+"We lost. I can't face my chest tonight.",
+"We left it undone. That's like leaving gold on a table.",
+"Beaten. I'd sooner have dropped my purse in the river.",
+"Somebody else will get our pay now. It burns.",
+"I've been robbed before. Losing feels just the same.",
+"We lost. I ate two days' bread for that!"
 ],
 "woman": [
 "We lost. Nobody buy anything.",
 "What do we owe, now that we've lost?",
-"We lost. I'll dream of the poorhouse again."
+"We lost. I'll dream of the poorhouse again.",
+"We failed. Will that client ever come to us again?",
+"We lost. I'd like to count something. Beans, even.",
+"I never throw good after bad. But I'd try again.",
+"We came home with nothing. I'd brought a spare sack.",
+"Leave me be. I'm mourning my share.",
+"I keep adding it up, and we still lost.",
+"There's a gap in my chest where that pay should be."
 ]
 },
 "home/We turned back in time": {
@@ -2029,60 +2253,130 @@
 "man": [
 "{n}, you did my share. I'll owe you.",
 "Don't spend yourself on one job, {n}.",
-"Is {n} on one wage? For all that fighting?"
+"Is {n} on one wage? For all that fighting?",
+"You did most of it, {n}. Saved me a lot of effort.",
+"We took a whole squad and used up {n}. Bad planning.",
+"No equal shares today. {n} did the fighting.",
+"Sleep's free, {n}. After all that fighting, take plenty.",
+"What would we do without {n}? Hire six, that's what.",
+"I'd hire {n} out by the hour, fighting like that.",
+"My arms are still fresh. {n} wore theirs out for us."
 ],
 "woman": [
 "You'll wear out, {n}, doing all our fighting. Then what?",
 "Nobody tell other companies how {n} fought. They'll offer more.",
-"I counted, {n}. You fought most of them."
+"I counted, {n}. You fought most of them.",
+"{n} did nearly all of it. Find them some butter.",
+"Is there any of you left, {n}? You gave so much.",
+"I offered {n} a coin for all that fighting. A real one.",
+"I never do more than my share. {n} did everybody's.",
+"Don't let {n} do it all again. We'd never replace them.",
+"I'd have run dry halfway. {n} fought from start to finish.",
+"I save string. {n} saves whole squads, all by themselves."
 ]
 },
 "home/Torv took the blows for us": {
 "man": [
 "{n} took my blows. I don't like that debt.",
 "Stop paying for us, {n}. You got hit enough.",
-"Buy {n} a better shield. They stood in front of us."
+"Buy {n} a better shield. They stood in front of us.",
+"Good shields wear out, {n}. So will you.",
+"Why stand in front, {n}? I'd never give that much away.",
+"{n} got my bruises. I'd like to give something back.",
+"I've been given things before, {n}. Never that. Thank you.",
+"{n} shielded us. Sit them by the fire. Add a log.",
+"Nobody send {n} a bill. They took hits for all of us.",
+"I hid behind {n}. It was cheap of me."
 ],
 "woman": [
 "Those blows were for sharing, {n}. Greedy.",
 "Sit down, {n}. You shielded us. I'll pay the healer. Me.",
-"Have half my supper, {n}. You kept them off us."
+"Have half my supper, {n}. You kept them off us.",
+"{n} stood there and took it for me. For nothing!",
+"I've plums hidden away. {n} shielded us. Open the jar.",
+"{n}, I guard my gold the way you guarded us.",
+"Not a scratch on me, thanks to {n}. I checked twice.",
+"{n} shielded us. Lend them my good pillow. Lend.",
+"Nobody's ever spent themselves on me before, {n}.",
+"Take fewer blows for us, {n}. We can't get another you."
 ]
 },
 "home/What a moment Torv had": {
 "man": [
 "I stopped counting, {n}. I never stop counting.",
 "Where did you learn that, {n}? Was it dear?",
-"Good thing I didn't bet against you, {n}. What a move!"
+"Good thing I didn't bet against you, {n}. What a move!",
+"{n}, I'd have put a copper in your hat for that.",
+"People buy tickets for less than that, {n}.",
+"Keep that move secret, {n}. Somebody will steal it.",
+"I dropped my crust watching {n}. I left it there!",
+"I'm keeping that one, {n}. It takes up no room.",
+"I'd swap a week of counting to see {n} do that again.",
+"Even my purse hand went slack, {n}. What was that?"
 ],
 "woman": [
 "Worth the walk, {n}!",
 "{n} did that, and I forgot my money. Me!",
-"I gasped, {n}. I don't give those away."
+"I gasped, {n}. I don't give those away.",
+"Don't use that up, {n}. Save one for next time.",
+"I clapped for {n}. With both hands!",
+"Nobody will believe me about {n}. And I never round up.",
+"I'd lend to somebody who can do that, {n}. Even gold.",
+"{n}, I'll go over that tonight instead of my coins.",
+"You made it look like it cost nothing, {n}.",
+"I felt twenty again watching {n}. Twenty, and rich."
 ]
 },
 "home/I'm hurt": {
 "man": [
 "Healer, quick. I'm losing blood, and I hate losing.",
 "Get the healer. And light the big lamp. It's bad.",
-"I put off seeing a healer before. Not this time."
+"I put off seeing a healer before. Not this time.",
+"Fetch the healer. I won't haggle. That's how bad it is.",
+"I tried mending it myself. It needs a healer.",
+"Healer! I'm dripping on good floorboards!",
+"Is the healer any good? I can't afford a bad one.",
+"It hurts too much to grumble. Get the healer.",
+"Healer, please. And somebody sit by my door tonight.",
+"Let the healer have my purse. I can't hold it."
 ],
 "woman": [
 "Healer! Hang the price.",
 "This wound's bad. I want the expensive treatment.",
-"Does mending me come out of my wages? Do it anyway."
+"Does mending me come out of my wages? Do it anyway.",
+"The healer, quick. I've bled a good cupful already.",
+"I bound it with a used rag. Get the healer.",
+"Ask the healer what they need. I'll say yes.",
+"I've saved all my life. Now let a healer save me.",
+"Healer! I don't want to leave it all behind.",
+"Healer! Use as much thread as it takes.",
+"Clean sheets, hot water, the healer. I want all of it."
 ]
 },
 "home/Torv is hurt": {
 "man": [
 "Healer for {n}! Bring the good linen.",
 "Don't be brave to spare the bandages, {n}.",
-"Use up all the salve on {n}. I mean it."
+"Use up all the salve on {n}. I mean it.",
+"{n} is hurt! Who cares what it costs? Healer!",
+"Put {n} in my bed and fetch the healer.",
+"Light every candle! The healer must see to {n}.",
+"What's the healer short of? {n} can have mine.",
+"Burn my chair if it's cold. {n} is badly hurt.",
+"Careful with {n}! Carry them like a chest of gold.",
+"I'd give up counting for a month. Just mend {n}."
 ],
 "woman": [
 "Cut up my good sheet for {n}. Hurry.",
 "{n} is bleeding. Take my coins if you need them.",
-"Hold on, {n}. You're not a loss I can take."
+"Hold on, {n}. You're not a loss I can take.",
+"Here's my key. Get {n} whatever the healer asks for.",
+"There's brandy under my bed. Fetch it for {n}'s wound.",
+"I'm staying with {n} till they're mended. Counting can wait.",
+"Be generous with the stitches, healer. It's {n}.",
+"I've never begged. Please, healer, look at {n}.",
+"{n} gets my meat till that wound's closed.",
+"Two pillows for {n}. Three! And where's the healer?"
 ]
 },
 "home/I nearly died": {
@@ -2113,12 +2407,26 @@
 "man": [
 "Every coin of it. I bit them all.",
 "The whole sum? What's wrong with them?",
-"All they promised! Let me carry it in. Please."
+"All they promised! Let me carry it in. Please.",
+"They handed it all over. I had my arguments ready!",
+"It's all here. I walked home with my hand on it.",
+"Right to the last copper. I want that client again.",
+"Everything they owed us. My eyes are watering.",
+"Nobody's knocked a single copper off? I feel quite faint.",
+"Somebody pays what they promised! I'd started to lose hope.",
+"I'd have chased them for years over one copper. No need!"
 ],
 "woman": [
 "Not one coin short!",
 "They gave us all of it. I'll sleep properly, for a change.",
-"Full pay, and nobody tried to shave it. I'm touched."
+"Full pay, and nobody tried to shave it. I'm touched.",
+"Nothing missing. I looked for the trick and found none.",
+"Full pay. Who's sleeping beside it tonight? I offer.",
+"It's the full weight, too. I checked it twice.",
+"All of it! Now let's agree nobody needs new curtains.",
+"All they owed us! Mine's going straight under the bed.",
+"Full pay! I want to stack it in tens.",
+"Say it again. How much?! And they gave it all?"
 ]
 },
 "home/Part of the pay": {
@@ -3827,6 +4135,88 @@
 "Lend me out in winter. Let them heat me.",
 "If they keep me a day over, charge them.",
 "Who ate my crusts while I was lent out?"
+]
+},
+"skill/own-page | On their own page, whatever they are good at": {
+"man": [
+"If it's a loan you want, I've gone deaf.",
+"Last night's count came out right. I slept beautifully.",
+"Were you near my chest just now?",
+"I gave a beggar a copper once. I still think about it.",
+"Hold my key a moment. No. Give it back.",
+"I bit a coin today. Good and hard.",
+"Sit with me. It costs neither of us anything."
+],
+"woman": [
+"Do you lock your door at night? You should.",
+"I had a suitor once. He tipped innkeepers.",
+"Hungry? I've half a crust. We could halve it.",
+"I'm in a good mood. I found a button.",
+"Walk softly, would you? Floorboards cost a fortune.",
+"I nearly bought a pear at market. Nearly.",
+"No birthday present for me. Just hand over what it costs."
+]
+},
+"skill/put-to-work | The leader gives them a job, whichever it is": {
+"man": [
+"Fine. But nothing new gets bought for it.",
+"Can I see my chest from there?",
+"Whatever's left over is mine. Agreed?",
+"Who did it last? They wasted half, I bet.",
+"Does it use anything up? Then I'll go slowly.",
+"I'll start now. Standing about makes me hungry.",
+"Not one scrap gets thrown out before I've seen it."
+],
+"woman": [
+"Give it here. I'll make it last.",
+"Yes, yes. Let me lock my chest first.",
+"What's this costing us already? How much?!",
+"Is there a cheaper way? I'll find one.",
+"You picked me because I'm thrifty. Go on, say it.",
+"We'll manage with half of what you've set aside.",
+"Nobody helps themselves while I'm doing this. Nobody."
+]
+},
+"skill/sent-on-a-quest | Put in the squad, whatever they are good at": {
+"man": [
+"Do we get fed on the way? Then I'm coming.",
+"The chest's locked. The key goes with me.",
+"I'd better come. You'd all overpay without me.",
+"Let me count it once more before we leave.",
+"I'm packing crusts. Enough for one, so don't ask.",
+"Bring an empty sack. People drop things.",
+"If I die, the chest gets buried with me."
+],
+"woman": [
+"Away from my chest? For how long?",
+"I'll put ash round my chest. Footprints show.",
+"Are there tolls? I'll walk round them.",
+"Keep my supper here. I'll eat it stale.",
+"Equal shares, is it? Who decided that?",
+"No buying souvenirs, any of you. I'll be watching.",
+"Let's not dawdle. I've got counting to do at home."
+]
+},
+"skill/everyday-remark | Now and then, in the fort": {
+"man": [
+"Was that my chest creaking?",
+"There's one missing. No... no, there it is.",
+"Shut the doors behind you! We're warming the crows.",
+"I hope it's soup tonight. Soup stretches.",
+"Honey in porridge? Who do they think we are?",
+"Nobody asks me for loans any more. It's lovely.",
+"Other men my age bought a fine horse. I bought a lock.",
+"One day I'll spend a whole gold piece. Just to see."
+],
+"woman": [
+"I found crumbs on my chest. Who's been sitting there?",
+"A whole goose, just for supper? How much?!",
+"I dropped a copper down a well once. I still visit.",
+"Who peels a carrot? That's good carrot!",
+"I watered the ink. Nobody's noticed.",
+"They all said marry rich. I saved up instead.",
+"Tonight I'll polish the silver ones. They've been good.",
+"My knee aches. It can mend by itself, for nothing."
 ]
 }
 },

@@ -305,12 +305,26 @@
 "man": [
 "Borrow my lucky ring today. I do want it back.",
 "I'd take a knock for you. A small one.",
-"I've put coins by for bandages. Don't make me spend them."
+"I've put coins by for bandages. Don't make me spend them.",
+"It might get ugly. Hide your rings, everyone.",
+"Could we ask for danger pay? I'm serious.",
+"Somebody could be hurt. I'd be miserable, even on payday.",
+"I don't like this. I'd nearly rather be poor.",
+"Come home unhurt, and I'll buy you all honey cakes.",
+"Let's be careful. I want every one of us at the banquet.",
+"If it gets nasty, I'll throw them my best buttons."
 ],
 "woman": [
 "Healers cost a fortune. Please duck.",
 "Stay near me. I can't replace you at market.",
-"Mind your pretty necks. I'm fond of them."
+"Mind your pretty necks. I'm fond of them.",
+"Nobody get hurt for a fee this size, please.",
+"If I get a scar, I want a necklace to match.",
+"Be careful, my jewels. All of you.",
+"Stay close, my doves. Without you I'd cry on my strongbox.",
+"I'd hand over my bracelet to get us past this safely.",
+"If one of you limps home, I'm hiring you a sedan chair.",
+"Promise me nobody bleeds on this job. I'll owe you each a garnet."
 ]
 },
 "out/Somebody will likely get hurt": {
@@ -329,12 +343,26 @@
 "man": [
 "I've brought money for a healer. The very best one.",
 "Was I a good bargain? Say so now, in case.",
-"If it's me, don't sell my rings. Wear them."
+"If it's me, don't sell my rings. Wear them.",
+"I'd sell my best ring to have us all home safe.",
+"Who will it be? Not you, angel. I couldn't bear it.",
+"Could we hand the fee back? I've never asked that before.",
+"If it's me, bring me presents. Every day.",
+"They can take my brooch, my buttons, anything. Just not one of you.",
+"If I'm carried home, cover me with something embroidered.",
+"I don't want to inherit from any of you. Hear me?"
 ],
 "woman": [
 "Can't we pay them to miss?",
 "Whoever's hurt gets my best brooch. To keep.",
-"No fee covers this. Look after each other."
+"No fee covers this. Look after each other.",
+"If I'm hurt, I want a physician who treats royalty.",
+"Don't let it be me. I haven't owned a tiara yet.",
+"Whoever it is, you'll sleep on feathers. I'll see to it.",
+"We'll need a healer after this. I'll haggle, you lie still.",
+"One of us, hurt for a fee. I hate it today.",
+"I'd flirt with the dullest banker alive to spare us this wound.",
+"If I go down, leave my earrings in the mud. Fetch me."
 ]
 },
 "out/A hard quest | One of the hard ones on the board": {
@@ -365,24 +393,52 @@
 "man": [
 "I'd do this one for half. Don't spread that about.",
 "I know just how this goes. Kiss for luck?",
-"My sort of job! Are you impressed, sweetheart?"
+"My sort of job! Are you impressed, sweetheart?",
+"They need exactly me. Did the client offer extra?",
+"I'm perfect for this job. I'd like a title afterwards.",
+"This one's mine, my doves. Start planning the banquet.",
+"This one's easy for me. I'm already choosing my ring.",
+"I know this sort of job. I'll win you a palace.",
+"I was made for this. Somebody tell a countess!",
+"My kind of job! I should arrive in a carriage."
 ],
 "woman": [
 "Finally, a job that knows my worth!",
 "Watch me earn every penny!",
-"This is what you pay me for. Enjoy it."
+"This is what you pay me for. Enjoy it.",
+"I'm just right for this. Will anybody titled be watching?",
+"I'll do this one beautifully. I want diamonds after.",
+"Leave this one to me, angels. I'll make us wealthy.",
+"I feel like a duchess. This job is so me.",
+"They'll ask for me by name after this. My price is rising.",
+"They could've searched every court and not found anyone better than me.",
+"I'm so right for this job, I'd have bribed you for it."
 ]
 },
 "out/It worries me | They're bad against this": {
 "man": [
 "I'm a bad bargain today. Keep me anyway?",
 "Could I mind the coins while you fight, precious?",
-"I wanted to impress you. Not on this one, then."
+"I wanted to impress you. Not on this one, then.",
+"My price will drop after this job. I can't bear it.",
+"I don't like this one. Even the fee doesn't cheer me.",
+"This job's not for me. Who'll earn my share?",
+"Who's good against these? Let me be nice to you.",
+"Will you still buy me presents if I'm no help?",
+"This job scares me. I'd swap it for a small bracelet.",
+"Could we give this one to a rival company?"
 ],
 "woman": [
 "Will you still pay me if I'm useless?",
 "I feel like a fake pearl on this job.",
-"Somebody else shine this time. I'll admire you."
+"Somebody else shine this time. I'll admire you.",
+"This is a terrible job for me. What's the fee again?",
+"I can't do much to these. Please don't trade me in.",
+"I'd give up my earrings to be useful today.",
+"I charge plenty for my best. They won't even feel it.",
+"I'd feel braver about this one with a bigger fee.",
+"Not my sort of job at all. I feel poor.",
+"I'd pay somebody to take my place on this one."
 ]
 },
 "out/The client wants my skill | An odd job, just right for them": {
@@ -437,12 +493,26 @@
 "man": [
 "I've got soft hands, sweetheart. I never learned to fight.",
 "I'll buy fighting lessons off you. Can we start now?",
-"I've never fought anybody. Walk beside me, you lovely rich thing."
+"I've never fought anybody. Walk beside me, you lovely rich thing.",
+"I can't fight. Could we bribe them instead?",
+"I can flatter them. That's all the fighting I know.",
+"Who's the best fighter here? I'm all yours until supper.",
+"I'm no fighter, but I'll carry whatever they drop.",
+"I've never fought, and I've such lovely plans for payday.",
+"Me, in a fight? I cry when good porcelain chips.",
+"If it comes to blows, I'll faint on somebody well dressed."
 ],
 "woman": [
 "I've only ever fought over prices.",
 "My trade never paid like this. Or scared me so.",
-"I've never fought. Tell me I'm too valuable to hit."
+"I've never fought. Tell me I'm too valuable to hit.",
+"I was brought up to charm barons, not to fight.",
+"I can't fight! Does the client know that?",
+"Nobody said my fee included fighting. I don't know how!",
+"I can't throw a punch. I'd look marvellous in a tiara.",
+"Put me behind somebody in costly armour. I'm no fighter.",
+"I've never fought. My hands have only held nice things.",
+"Somebody hire me a champion, quickly! I can't fight."
 ]
 },
 "out/A job for my own people": {
@@ -1645,24 +1715,52 @@
 "man": [
 "Well fought, sweethearts. Who's carrying the coins home?",
 "That's us closer to our fee.",
-"I do like you all. Winners get such nice tips."
+"I do like you all. Winners get such nice tips.",
+"That's one fight won. What does the next one pay?",
+"You won that like nobles. I'm proud to be seen with you.",
+"Did they drop anything with a gem in it?",
+"We won. I'm dreaming of a bathhouse with marble steps.",
+"Winning makes me fond. Who wants their hand kissed?",
+"Beaten already? The client will think we overcharge.",
+"We won! Somebody compliment me. Lavishly."
 ],
 "woman": [
 "Does this fight get paid separately?",
 "Everybody, check the ground for anything shiny.",
-"Mm. I can smell payday."
+"Mm. I can smell payday.",
+"We won that one! I'm putting our price up.",
+"Beaten! Were they guarding anything nice?",
+"Is my hair still fit for a palace? We won, after all.",
+"I adore winners. Walk close to me, all of you.",
+"Won! I'm one fight nearer to a pearl comb.",
+"We won, and my heart's pounding. Do duchesses ever feel this?",
+"I'd bet my garnets on us every time. What a win!"
 ]
 },
 "after/Nobody was hurt": {
 "man": [
 "Nobody hurt? Good. I'd have sold my ring for you.",
 "You're all unharmed! That beats a ruby, honestly.",
-"All safe. I worried more than I do for my savings."
+"All safe. I worried more than I do for my savings.",
+"Not one scratch! You're all still in perfect condition.",
+"Nobody's bleeding! Let's spend the bandage fund on cake.",
+"All safe! I feel wealthier than any banker.",
+"No one's hurt! Hug me, all of you. Mind my brooch.",
+"Not a bruise on us! Are we too cheap?",
+"Unhurt, all of you! I'd have hated shopping alone.",
+"Not even a graze. Noble families would envy us."
 ],
 "woman": [
 "No healer's bill! Kiss me, somebody!",
 "Nobody's even chipped. You're like good porcelain.",
-"Everybody's unhurt? Then supper can be the costly kind."
+"Everybody's unhurt? Then supper can be the costly kind.",
+"Not a scratch! You'll charm every wealthy widow we meet.",
+"Untouched, all of us! We could guard a queen.",
+"No wounds? None? Then I can be greedy again.",
+"You're all unhurt. I wouldn't swap you for a box of opals.",
+"Nobody's bleeding! I want honeycomb and clean sheets tonight.",
+"All unhurt! Let me be soppy before I think of payday.",
+"No bandages needed? I'd have torn up my good silk."
 ]
 },
 "after/Over quickly": {
@@ -1693,36 +1791,78 @@
 "man": [
 "I'm here, {n}. No coin could drag me off.",
 "Don't go, {n}. Who else would I buy presents for?",
-"I'll hire the best healer there is, {n}. Hold on."
+"I'll hire the best healer there is, {n}. Hold on.",
+"I don't care about the fee, {n}. Talk to me.",
+"You're not leaving me, {n}. I've chosen your birthday present.",
+"Breathe, {n}. Tell me what you'd buy first.",
+"No, no, {n}. I'd be poor without you.",
+"I'll never ask you for another present, {n}. Just breathe.",
+"Hold on to me, {n}. Crush my bracelet if you must.",
+"Take my brooch, {n}. Pin it on me when you're better."
 ],
 "woman": [
 "You're worth more than any jewel, {n}. Breathe.",
 "They can have all my savings, {n}. Just stay.",
-"Open your eyes, {n}. We'll spend payday together."
+"Open your eyes, {n}. We'll spend payday together.",
+"Squeeze this pearl, {n}. Hard. Don't you sleep.",
+"See my emerald, {n}? Follow it with your eyes.",
+"Stay with me, {n}. You haven't seen my good earrings yet.",
+"It'll be satin sheets tonight, {n}. Just hold on.",
+"I'm pressing hard, {n}. I know it hurts, my jewel.",
+"Call me greedy, {n}. Call me anything. Just talk.",
+"Your share's waiting, {n}. You have to come and get it."
 ]
 },
 "after/I got hurt": {
 "man": [
 "I'm up. I'd like sympathy, and something with rubies.",
 "I was scared down there. Somebody with a title, hug me.",
-"Do I still get my share, sweethearts? I did fall down."
+"Do I still get my share, sweethearts? I did fall down.",
+"They knocked me down! Has my brooch survived?",
+"I'm up again. Feed me something sugary and costly.",
+"That knocked me flat. I want a much softer life.",
+"I fell in front of everyone. Lords have cushions for that.",
+"I went down thinking of you. And my savings, a little.",
+"I'm on my feet. I thought I'd never see payday.",
+"They floored me. Can I be carried home in a litter?"
 ],
 "woman": [
 "Down there, I didn't think of money once.",
 "Who'd have got my jewellery box? Be honest.",
-"Somebody spoil me, please. I fell down."
+"Somebody spoil me, please. I fell down.",
+"I went down hard. Do I still look costly?",
+"Down there, I promised myself a fur blanket. I'm buying it.",
+"I'm up, but shaky. Lend me somebody strong and wealthy.",
+"Knocked down like some penniless nobody! I'm so cross.",
+"Who came running when I fell? You're getting a present.",
+"I fell so hard. I want my pillow and my pearls.",
+"I got hurt and I got up. That's two bonuses."
 ]
 },
 "after/It was very close | Nearly fell": {
 "man": [
 "I nearly died with coins still unspent. Horrible!",
 "I'm trembling. Let me count some coins, it calms me.",
-"Nearly lost me there! Would you have bought me marble?"
+"Nearly lost me there! Would you have bought me marble?",
+"That was close. Which of you would've worn my brooch?",
+"I nearly fell. Hold me, and don't mention the fee.",
+"One more hit and you'd have inherited my debts.",
+"Too close! I want a bodyguard from now on.",
+"I was nearly finished. Talk to me about jewels, quickly.",
+"Another inch and no more paydays for me.",
+"I'm still standing! Barely. Has anybody got marzipan?"
 ],
 "woman": [
 "That almost finished me. I'm spending everything this payday.",
 "No fee is worth that. Well... hardly any.",
-"Stay close to me. I'll pay you."
+"Stay close to me. I'll pay you.",
+"They almost got me. I'm far too fond of luxury to die.",
+"They nearly finished me. Let me lean on somebody important.",
+"That was almost it for me. I want danger pay, and a hug.",
+"So close! I was haggling with every god I know.",
+"I'm still up. Just. Kiss my lucky emerald, everyone.",
+"They almost had me, and I still owe my dressmaker!",
+"I came that close to being buried in a cheap box."
 ]
 },
 "after/Barely standing | On their last strength": {
@@ -1741,24 +1881,52 @@
 "man": [
 "Their leader's down! Do I get a title?",
 "I beat their chief! Now I'm a catch, aren't I?",
-"Their chief's finished! Does anybody see a treasure chest?"
+"Their chief's finished! Does anybody see a treasure chest?",
+"I brought their leader down! Kiss me, somebody important!",
+"I struck down their leader! I want a parade with trumpets.",
+"I got their chief! I want it engraved on something.",
+"Their chief's down. Job done! To the banker, my doves!",
+"Their leader fell to me. My price just doubled, angels.",
+"I felled their chief! Wrap me in velvet and carry me.",
+"Their chief's down, by my hand! Kneel, or at least clap."
 ],
 "woman": [
 "Me, I finished their leader! Adore me, generously.",
 "Their chief fell to me! I'd like a ruby for that.",
-"I brought their chief down. Check those fingers for rings, quick!"
+"I brought their chief down. Check those fingers for rings, quick!",
+"I felled their chief. Do famous fighters charge more?",
+"I felled their chief! Somebody write that down for the client.",
+"Their leader's down! That was me! I'm buying supper. Myself!",
+"Their leader's beaten, by me. I feel like an empress.",
+"I brought down their leader. I want a portrait, full length.",
+"Their chief's finished, thanks to me! I get first pick.",
+"I finished their chief! May I tell the client myself? In satin?"
 ]
 },
 "after/Torv did most of it": {
 "man": [
 "You did my share too, {n}. Have some of my coins.",
 "I used to sigh over dukes, {n}. Then you did all that.",
-"{n}, you did nearly everything. Let me buy you supper."
+"{n}, you did nearly everything. Let me buy you supper.",
+"You did most of that, {n}. Shall I fetch my silk handkerchief?",
+"You beat nearly all of them, {n}. Are you secretly noble?",
+"{n} did the most. I'm walking beside {n} from now on.",
+"You were everywhere, {n}! I'd hire you to guard my savings.",
+"How do I make {n} adore me? They did everything!",
+"Leave a few for me, {n}, or they'll cut my fee.",
+"I was saving my strength, {n}. You've spent all of yours!"
 ],
 "woman": [
 "{n}, you're worth twice what they pay you.",
 "{n} earned our whole fee. I feel quite fluttery.",
-"So hardworking, {n}! Are you saving up for anybody?"
+"So hardworking, {n}! Are you saving up for anybody?",
+"You did so much, {n}. Shall I carry your share home?",
+"You beat most of them, {n}! I'll buy you marzipan every week.",
+"You hardly left me any, {n}. I do like being looked after.",
+"{n} fought for the whole squad. Ask for everybody's fee, {n}!",
+"If you were a duke, {n}, I'd faint. You did all that!",
+"I'll embroider your name in pearls, {n}. You did the most.",
+"You did all that and never asked for extra, {n}. Why?"
 ]
 },
 "after/Torv felled one after another": {
@@ -1813,12 +1981,26 @@
 "man": [
 "That was my finest! What are you, solid brass?",
 "Still up? That hit deserved a curtsey at least.",
-"That hit was pure luxury! Why are you still standing?"
+"That hit was pure luxury! Why are you still standing?",
+"That was perfect! Fall down and say thank you.",
+"A perfect hit, and they're still up? I feel so undervalued.",
+"A king would pay double for that hit! Why aren't you down?",
+"Did you see my perfect hit? Charge extra for that one.",
+"Such a gorgeous hit, and they just stood there. I'm wounded.",
+"Flawless! I want that hit set in amber.",
+"Who stays up after that? I'd have been flattered to fall."
 ],
 "woman": [
 "That hit was worth a fortune! Fall over!",
 "Still standing? I'd like my money back.",
-"My very best, wasted on somebody with no taste."
+"My very best, wasted on somebody with no taste.",
+"Such a pretty hit. They might have swooned a little.",
+"My loveliest hit ever, and they stayed up. I'm sulking.",
+"I'd hang that hit on my wall. Why didn't they drop?",
+"Not even a stagger? That hit had class!",
+"Kings have fallen for less than that hit. You just stood there!",
+"I save that hit for special occasions. They didn't even fall over.",
+"I'd started counting my reward. How did that hit not finish them?"
 ]
 },
 "after/Worn down at last | Poison, fire or bleeding did it": {
@@ -1909,24 +2091,52 @@
 "man": [
 "Run! I've got savings to get home to!",
 "I'd give them my rings to let us go! Run!",
-"Run, darling! We'll get rich somewhere else!"
+"Run, darling! We'll get rich somewhere else!",
+"Drop the loot and run! I'm crying, but drop it!",
+"Run, my angels! I can't buy new ones of you!",
+"Leave my bag! I'll buy another! Run!",
+"They can have the reward! Go! Go!",
+"We can't win! Run! Next time I'm buying us horses!",
+"Don't go back for my brooch! Run!",
+"Run! I'm too pretty and too poor to die!"
 ],
 "woman": [
 "Forget the fee! Run!",
 "Run! You can't spend anything if you're dead!",
-"Leave the valuables! Yes, me, I said it! Run!"
+"Leave the valuables! Yes, me, I said it! Run!",
+"Run! Let my earrings fall, I don't care!",
+"Hitch up your finery and run!",
+"Run! Let somebody cheaper be brave!",
+"Somebody pull me along! I'll make you wealthy! Run!",
+"Stop looking at the loot! I've stopped! Run!",
+"Go, my doves, go! I can't afford to lose you!",
+"Oh, I wanted that fee! Run! Run!"
 ]
 },
 "home/A good quest": {
 "man": [
 "Not a scratch on you, and a fee coming. Heaven.",
 "We won! Let me kiss your generous hand.",
-"You win so beautifully. Buy me supper tonight?"
+"You win so beautifully. Buy me supper tonight?",
+"We won, and my rings are all still on!",
+"No healer to pay! What shall we buy instead?",
+"Won, and barely a bruise. I feel like a lord.",
+"We won so nicely. I want a marble statue of us.",
+"You're all unhurt and we're in profit. Come here!",
+"That went beautifully. Tell every wealthy person you know.",
+"What a lovely win. I adore you all equally today."
 ],
 "woman": [
 "We won! Is it payday yet, my precious?",
 "Everyone's safe and we won. I could kiss a banker.",
-"Winning suits you. You look positively expensive."
+"Winning suits you. You look positively expensive.",
+"We won! Sapphires or a feather bed? Help me choose.",
+"Hardly a bruise on us! I'm buying earrings to celebrate.",
+"Princes should be hiring us. We won so prettily!",
+"Nobody hurt, and we won! Charge more next time.",
+"I'm so happy we won, I'd lend you my necklace.",
+"Did the client hear how well we won? Were they impressed?",
+"All safe, all victorious. Now adore me, please."
 ]
 },
 "home/We won, but it cost us": {
@@ -1945,12 +2155,26 @@
 "man": [
 "We lost. May I still sit beside you tonight?",
 "I'd so wanted to bring you home a fortune.",
-"Lost! Somebody spoil me a little."
+"Lost! Somebody spoil me a little.",
+"We lost. I don't even want to visit the jeweller.",
+"Beaten! I feel so cheap.",
+"We lost, so no banquet. I'd chosen my seat and everything.",
+"Don't look at me. I'm only charming when we win.",
+"We lost. I want to hide under something velvet.",
+"We lost, and I've nothing shiny to show you.",
+"Beaten. Somebody put my wish list in the fire."
 ],
 "woman": [
 "Oh, I'd already spent my share of this one.",
 "Does losing mean no payday? Be gentle with me.",
-"Lost! And I'd promised myself pearls."
+"Lost! And I'd promised myself pearls.",
+"We lost. Don't tell anyone with a title.",
+"I hate losing. It feels just like being poor.",
+"We lost. I'll sell a bracelet if we're short.",
+"Beaten! Nobody mention jewellery to me tonight.",
+"Are you cross? All that lovely reward, and we lost it.",
+"We failed. I can't flirt with anyone today.",
+"That job beat us. Find us an easy one, for a baron."
 ]
 },
 "home/We turned back in time": {
@@ -2029,60 +2253,130 @@
 "man": [
 "What would you like, {n}? You did all the fighting.",
 "Don't expect me to fight like {n}. I'm the charming one.",
-"With you fighting like that, {n}, we'll all be rich!"
+"With you fighting like that, {n}, we'll all be rich!",
+"{n} fought the most. They won't want my share, will they?",
+"You fight like a royal guard, {n}. My knees went weak.",
+"After all that fighting, {n}, you may hold my hand.",
+"Fight like that at a tourney, {n}. I'll carry the prize.",
+"If I had a castle, {n}, you'd fight for me.",
+"You fought so much, {n}, I started planning our villa.",
+"Who do I bribe to always travel with {n}? What a fighter!"
 ],
 "woman": [
 "{n}, you fight that much for the same pay?",
 "I could get used to you fighting for me, {n}.",
-"Most of that fighting was {n}. Doesn't that deserve a gold bracelet?"
+"Most of that fighting was {n}. Doesn't that deserve a gold bracelet?",
+"You fought for all of us, {n}. Borrow my best necklace.",
+"Never join a wealthier company, {n}. You fight too well.",
+"Fight beside me always, {n}. I'll polish your medals.",
+"Watching {n} fight was better than a box at the theatre.",
+"Sit by me tonight, {n}. I do like a costly fighter.",
+"All that fighting must ache, {n}. Try my rose oil.",
+"I've turned down barons who couldn't fight half like {n}."
 ]
 },
 "home/Torv took the blows for us": {
 "man": [
 "Were you thinking of me up front, {n}? Say yes.",
 "{n}, nobody's ever guarded me like that. Not even for pay.",
-"Dukes hire guards. I had {n} in front of me!"
+"Dukes hire guards. I had {n} in front of me!",
+"{n} took our blows. Give them half my share. Quickly!",
+"You were better than a castle wall, {n}.",
+"Nobody charge {n} for bandages. They took our blows.",
+"Shield me again, {n}, and I'll fall for you.",
+"Every bruise on {n} should've been mine. I can't enjoy my fee.",
+"You shielded us, {n}. I'm leaving you my brooch in my will.",
+"Why did you take those hits, {n}? I hadn't even bribed you."
 ],
 "woman": [
 "What do I owe you for those blows, {n}?",
 "Admirers give me jewels, {n}. You took a beating for me.",
-"Find {n} the dearest healer in town. They took our blows!"
+"Find {n} the dearest healer in town. They took our blows!",
+"{n} shielded us. Get them a feather bed, now!",
+"You took my blows, {n}. No baron ever offered that.",
+"Not a mark on me, {n}. You took them all, angel.",
+"I stayed behind {n} and didn't chip a nail. I'm ashamed.",
+"You guarded me like the crown jewels, {n}. I felt it.",
+"I'd have charged a fortune to stand where you stood, {n}.",
+"I called {n} dull last payday. Then they took my blows."
 ]
 },
 "home/What a moment Torv had": {
 "man": [
 "Did you do that to impress me, {n}? It worked.",
 "{n}, I'd have thrown you roses. The dear ones.",
-"Keep {n} happy. Rival companies will hear about that."
+"Keep {n} happy. Rival companies will hear about that.",
+"{n}, do that again and I'm hopelessly yours.",
+"Did you see {n}? I forgot all about the loot!",
+"{n} was magnificent! I'm telling every countess I meet.",
+"You made me gasp, {n}. Only diamonds do that.",
+"What a moment, {n}! May I tell everyone we're close?",
+"Ask for double next time, {n}. After that? Double!",
+"You shone like a crown out there, {n}."
 ],
 "woman": [
 "{n}, people would pay to see that!",
 "Is {n} secretly royal? Nobody ordinary does that.",
-"That dazzled me more than diamonds, {n}."
+"That dazzled me more than diamonds, {n}.",
+"Somebody give {n} a title for that. A long one.",
+"Was that really you, {n}? I should've flirted with you sooner.",
+"Sign something for me, {n}. After that, it'll fetch a fortune.",
+"Do that at court, {n}, and they'd throw rubies.",
+"Teach me what you did, {n}! I'll trade you a pearl.",
+"What would you charge to do that at my birthday party, {n}?",
+"I've sat through royal pageants duller than that, {n}."
 ]
 },
 "home/I'm hurt": {
 "man": [
 "Stitch me neatly, I beg you. I'm vain.",
 "This hurts. I'm not being charming, it really hurts.",
-"Fetch the healer. I'll flatter them later."
+"Fetch the healer. I'll flatter them later.",
+"I'm wounded. Find me some cushions and call the healer.",
+"Will it scar, healer? I'd hoped to charm a baroness.",
+"Use my savings if you must. Just stop the bleeding.",
+"I'm bleeding. Save my brooch first, then help me.",
+"I'm hurt. Hold me, and don't tell me what healing costs.",
+"Healer! I'll tip! I'll tip enormously!",
+"I don't want jewels. I want it to stop hurting."
 ],
 "woman": [
 "Get me a healer, the best you can afford.",
 "I'm bleeding. Sit with me and say something flattering.",
-"It hurts. No, keep your money. Just stay."
+"It hurts. No, keep your money. Just stay.",
+"Healer, quickly! I've a whole jewel box to live for.",
+"I'm hurt. Is the fee safe? Good. Now the healer.",
+"I need stitches. Silk thread, if the healer has any.",
+"It hurts so much, I forgot to ask about payday.",
+"Carry me to the healer like fine glass. Gently!",
+"Get the healer. Hide my jewellery before they name a price.",
+"This wound isn't the kind you show off at court. Healer!"
 ]
 },
 "home/Torv is hurt": {
 "man": [
 "I'll bring you grapes, {n}. The dear kind. Lie still.",
 "Who's the finest healer about? {n} deserves them.",
-"You're hurt, {n}. I'd sell my best ring to mend you."
+"You're hurt, {n}. I'd sell my best ring to mend you.",
+"Careful with {n}, they're hurt! Carry them like crystal.",
+"Forget the fee for a minute. {n} is bleeding!",
+"I'll sit with you until you're mended, {n}. For nothing.",
+"Wake the healer! Tell them {n} is terribly important.",
+"Is it deep, {n}? Don't think about the cost, my angel.",
+"{n} is bleeding. Somebody hold my purse, I'm carrying them.",
+"Not the cheap bandages! {n} is hurt, use the fine linen!"
 ],
 "woman": [
 "Healer! Whatever {n} needs, put it on my bill.",
 "Don't you dare haggle over {n}'s wound. Fetch the healer!",
-"{n}, you're hurt. Take my share, get it seen to."
+"{n}, you're hurt. Take my share, get it seen to.",
+"Healer! See to {n} first. I'll tip you in pearls!",
+"Lay {n} on my good blankets. I don't mind the blood.",
+"Poor {n}. I want that wound treated by a royal physician.",
+"{n} needs stitches. Nobody bother them about the reward yet.",
+"I can't order another {n}! Get the healer!",
+"Healer, {n} is hurt. Mend them nicely and I'll adore you forever.",
+"{n} is wounded, and I was thinking about payday. I feel awful."
 ]
 },
 "home/I nearly died": {
@@ -2113,12 +2407,26 @@
 "man": [
 "The whole fee, all at once. May I stack it?",
 "Nothing missing? Not a penny? Oh, hold me.",
-"The whole fee! I'm taking you somewhere with tablecloths."
+"The whole fee! I'm taking you somewhere with tablecloths.",
+"All of it! Quick, when does the jeweller close?",
+"They gave us everything they promised. I may faint.",
+"The whole fee! Let me carry it. Please let me.",
+"Full pay! I feel younger and much prettier.",
+"The full amount! Dance with me, you gorgeous thing.",
+"Nobody haggled? They gave us all of it? I'm in tears.",
+"The whole fee came! I'll be unbearable all evening."
 ],
 "woman": [
 "The full fee! Oh, you've never looked better.",
 "Whisper the amount again. They paid all of it!",
-"The whole amount! I could kiss that client. You first, though."
+"The whole amount! I could kiss that client. You first, though.",
+"The full sum! I do admire that client's manners.",
+"Let me hear it jingle. All of it!",
+"The entire fee! I'm writing that client a scented letter.",
+"Full pay! Now, about that bracelet I've been wanting.",
+"The whole fee! You're the handsomest company in the land.",
+"Full pay! I'm going to be sweet to absolutely everybody tonight.",
+"The whole fee, and no excuses! I've been courted by worse."
 ]
 },
 "home/Part of the pay": {
@@ -3827,6 +4135,88 @@
 "I cried about leaving you. Then I heard the price.",
 "I always come back, dearest. You have my wages.",
 "Rich strangers for a week, then home to you. Perfect."
+]
+},
+"skill/own-page | On their own page, whatever they are good at": {
+"man": [
+"Tell me what's in the strongbox. Slowly.",
+"I dreamed you bought me a silver bathtub.",
+"Kiss my cheek, angel. Bring a ruby next time.",
+"Do you have any titles? I'd adore saying them.",
+"I was so bored until you came. Any bonuses?",
+"Guess what I want for my birthday. It sparkles.",
+"A duchess winked at me once. Oh, her emeralds!"
+],
+"woman": [
+"Sit with me. Let's choose the castle you're buying me.",
+"I'm sulking. A small present would fix it.",
+"Is it payday yet? I've missed you terribly.",
+"Everyone said I'd catch a baron. I'm happier with you.",
+"If you had a crown, could I wear it?",
+"You look tired, my dove. Shall we count the takings together?",
+"Promise me something with diamonds on it."
+]
+},
+"skill/put-to-work | The leader gives them a job, whichever it is": {
+"man": [
+"Put it in writing, my dove. With the sum.",
+"Ugh, work. I'll think about emeralds the whole time.",
+"Come and admire me while I work. Bring a tip.",
+"Would a lord do this? Then pay me like one.",
+"For you, yes. For a silver button, I'll even hurry.",
+"I'm yours until supper. After supper I cost extra.",
+"Could I do it from a chair with gilded arms?"
+],
+"woman": [
+"How long will it take? I charge extra for boredom.",
+"Kiss my hand first. Then I'll get to work.",
+"I want a bracelet when it's finished. A heavy one.",
+"Anyone else, I'd yawn at. You pay on time.",
+"Will it make us wealthy? Then I'm already busy.",
+"I should be a countess by now. Where do I start?",
+"Tell the others I cost more for this."
+]
+},
+"skill/sent-on-a-quest | Put in the squad, whatever they are good at": {
+"man": [
+"I'm coming! Who gets first look at the loot?",
+"I'll bring an empty sack. A big one.",
+"If I find an opal out there, I'm kissing you.",
+"Will there be a banquet after? With silver spoons?",
+"If the client's wealthy, I'll be so charming.",
+"Do they own a castle? I'll take my best smile.",
+"Kiss me goodbye as if I were leaving you a fortune."
+],
+"woman": [
+"Is the client a duke? Say it's a duke.",
+"Let it be a palace. I'm so tired of mud.",
+"How big is the reward? I'll be exactly that brave.",
+"Nobody gets my earrings if I don't come back.",
+"Wait up for me. I'll bring you something that glitters.",
+"You picked me! Lock my share up safely, angel.",
+"I'll miss you dreadfully. Is there a travel allowance?"
+]
+},
+"skill/everyday-remark | Now and then, in the fort": {
+"man": [
+"I wonder what a duke has for breakfast.",
+"Does anyone here have a wealthy aunt?",
+"I want a bed with curtains. Velvet ones.",
+"I've counted my savings twice. I might do it again.",
+"I gave a beggar my last silver once. I felt ill.",
+"They tease me about rubies. Let them. I like rubies.",
+"Nobody's offered me anything shiny all day.",
+"If I had a title, I'd make everyone use it."
+],
+"woman": [
+"How much is a palace? Just a small one.",
+"A suitor's ring turned my finger green. I cried for days.",
+"I hid my best earrings too well. Now I can't find them.",
+"Somebody here owes me three silver pieces. I remember who.",
+"I'd like to be called my lady. Just once.",
+"Other girls wanted the handsome miller. I wanted the mill.",
+"Do emeralds suit me? Somebody say yes.",
+"I own one silver candlestick. I say goodnight to it."
 ]
 }
 },

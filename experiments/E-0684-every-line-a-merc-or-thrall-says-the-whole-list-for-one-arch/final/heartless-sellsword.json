@@ -305,12 +305,26 @@
 "man": [
 "Could get bloody. Wounds cost extra.",
 "Check your straps. This could hurt.",
-"Anyone owe money? Settle it before we go."
+"Anyone owe money? Settle it before we go.",
+"How many bandages did we bring?",
+"Expect blood. Don't expect comfort.",
+"Who gets your share if you fall?",
+"If you're hurt, be quiet about it.",
+"Scared? Go home. More for me.",
+"Somebody may bleed. Better them.",
+"This could go badly. Eat something first."
 ],
 "woman": [
 "Rough, maybe. I've priced that in.",
 "Fight for your fee, not each other.",
-"Might get rough. No heroes."
+"Might get rough. No heroes.",
+"Stay whole. I don't nurse people.",
+"Rough work. Did anyone ask for more?",
+"Say your prayers now. Not during.",
+"I've seen worse odds. Not often.",
+"Danger puts the price up. Good.",
+"Could be nasty. Can anyone sew a wound?",
+"Hurt people are slow. Don't get hurt."
 ]
 },
 "out/Somebody will likely get hurt": {
@@ -329,12 +343,26 @@
 "man": [
 "Somebody's getting cut. We all know it.",
 "Carrying you back costs extra.",
-"If it's me, no speeches."
+"If it's me, no speeches.",
+"I know who I'd rather lose. Don't ask.",
+"Whoever gets hurt, don't beg me.",
+"One wound between us. Cheap, for this.",
+"Say your goodbyes now. I'll wait.",
+"Somebody will bleed. I've stopped minding.",
+"I'd sell one of you to avoid it.",
+"Show me your wounds after. Not during."
 ],
 "woman": [
 "Don't swear you'll protect me.",
 "Someone will scream. Keep fighting.",
-"If you fall, I'll step over you."
+"If you fall, I'll step over you.",
+"I won't hold anybody's hand.",
+"Whose blood will it be? Place your bets.",
+"Better hurt than unpaid.",
+"It'll be the bravest one. It always is.",
+"Pay the wounded first. It could be me.",
+"Somebody's going to suffer. I feel nothing.",
+"I hope it's somebody I haven't talked to."
 ]
 },
 "out/A hard quest | One of the hard ones on the board": {
@@ -365,24 +393,52 @@
 "man": [
 "This is what you hire me for.",
 "Leave it to me. Bill follows.",
-"At last, a proper use of me."
+"At last, a proper use of me.",
+"My sort of work. Double my share.",
+"Right job. Right price?",
+"I'd nearly do this one for less. Nearly.",
+"They should have asked for me first.",
+"I've done jobs like this. I slept fine.",
+"You chose well. Don't chat about it.",
+"I'd have bid for this job."
 ],
 "woman": [
 "You'll see why I'm dear.",
 "I learned this young. And hard.",
-"Stay back. You'd only slow me."
+"Stay back. You'd only slow me.",
+"Just point me at them.",
+"I won't even be tired after this.",
+"It's easy for me. Pay me anyway.",
+"Watch if you must. Don't clap.",
+"My old captain saved these for me.",
+"They'd have paid me to stay away.",
+"I know exactly what will hurt them."
 ]
 },
 "out/It worries me | They're bad against this": {
 "man": [
 "I'm poor value today.",
 "Put me on somebody softer.",
-"What I sell won't work on them."
+"What I sell won't work on them.",
+"Bad match. I want more for it.",
+"Who sold us this job?",
+"I've no trick for this sort.",
+"This one could be the end of me.",
+"I may not be worth the walk.",
+"They've beaten dearer men than me.",
+"I can't frighten this sort. I tried once."
 ],
 "woman": [
 "Can you finish what I can't?",
 "Wrong enemy. Don't comfort me.",
-"I've lost to their sort before."
+"I've lost to their sort before.",
+"Who here is better at this? Speak.",
+"I'd charge triple, and still say no.",
+"Let me carry the bags this time.",
+"Whoever picked me wasted coin.",
+"What's my share if I'm no use?",
+"I slept badly over this. I never do.",
+"I'd sell my place on this one. Cheap."
 ]
 },
 "out/The client wants my skill | An odd job, just right for them": {
@@ -437,12 +493,26 @@
 "man": [
 "I sold you a fighter. I lied.",
 "Put me behind somebody who can fight.",
-"You hired an arm. It's untrained."
+"You hired an arm. It's untrained.",
+"I can't fight. The price was too good.",
+"Never fought. I'm not afraid, either.",
+"What does a quick lesson cost?",
+"I've no training. Do they take bribes?",
+"Can't fight. Won't pretend to.",
+"I know my trade. It isn't this.",
+"If they reach me, write me off."
 ],
 "woman": [
 "Never killed anyone. Keep that quiet.",
 "Can't fight. Will run.",
-"They'll think I can fight. Let them."
+"They'll think I can fight. Let them.",
+"Who'll guard me? I pay in silver.",
+"Fighting wasn't in my terms.",
+"Show me one blow. One's enough.",
+"I'd kill them. I don't know how.",
+"No training. No conscience, either.",
+"You fighters go first. I never learned.",
+"I don't fight. I'll watch you do it."
 ]
 },
 "out/A job for my own people": {
@@ -1645,24 +1715,52 @@
 "man": [
 "Count that as a full day.",
 "Go through their purses.",
-"Won. Spare me the cheering."
+"Won. Spare me the cheering.",
+"I won't remember any of them.",
+"Don't thank me. Walk.",
+"I wonder what they were getting for this.",
+"We won. Leave the bodies.",
+"They should have offered us a bribe.",
+"Beaten. Was there a reward on them?",
+"Clean up and move. More may come."
 ],
 "woman": [
 "Don't hug me. We won, that's all.",
 "Good. The contract holds.",
-"Anyone still think I'm overpriced?"
+"Anyone still think I'm overpriced?",
+"Done here. Don't linger.",
+"We won. Take what's worth selling.",
+"They'd have done it to us. Move on.",
+"One fight less. How many more?",
+"We won. Nobody say a prayer.",
+"My pulse never changed. I checked.",
+"I gave them no thought. You shouldn't either."
 ]
 },
 "after/Nobody was hurt": {
 "man": [
 "Nobody bled. I still charge full.",
 "No wounds? I don't trust it.",
-"Unhurt. I'd forgotten that happens."
+"Unhurt. I'd forgotten that happens.",
+"Anyone hurt? No? Walk, then.",
+"I expected to lose one of you.",
+"They didn't touch us. Poor hirelings.",
+"No blood of mine. Good.",
+"No wounds. Save the bandages for later.",
+"Not a wound. The healer can starve.",
+"No blood on us. It hardly felt like work."
 ],
 "woman": [
 "Not one wound. I'm worth my fee.",
 "Nobody hurt? Then nobody's share grows.",
-"All standing. I've buried better squads."
+"All standing. I've buried better squads.",
+"We're all unhurt. Why am I relieved?",
+"No scratches. Don't get careless.",
+"Everyone's whole. That won't last.",
+"Nobody needs me to be kind. Good.",
+"Nobody's limping. I can't complain.",
+"A fight without wounds. I'd take ten more.",
+"You're all unhurt. I needn't learn new names."
 ]
 },
 "after/Over quickly": {
@@ -1693,36 +1791,78 @@
 "man": [
 "Breathe, {n}. That's all you owe me.",
 "Lie still, {n}. This part's free.",
-"You're alive, {n}. Don't waste it."
+"You're alive, {n}. Don't waste it.",
+"Press on the wound, {n}. Harder.",
+"I've left people, {n}. Not you. Not today.",
+"You're not dying, {n}. I know the look.",
+"Count coins, {n}. Out loud. Don't stop.",
+"Pain's good, {n}. The dead don't have it.",
+"I don't know gentle, {n}. This is close.",
+"I've ended people hurt less, {n}. Fight it."
 ],
 "woman": [
 "I don't do comforting, {n}. I'm staying.",
 "No farewells, {n}. I won't carry messages.",
-"Hate me later, {n}. This will sting."
+"Hate me later, {n}. This will sting.",
+"{n}. Eyes open. I won't ask twice.",
+"Scream if you want, {n}. I don't mind.",
+"Who owes you money, {n}? Tell me. Talk.",
+"Bite on something, {n}. I'm tying it.",
+"Be angry, {n}. It works better than praying.",
+"You fell badly, {n}. Get up slowly.",
+"Death gets nothing from you today, {n}."
 ]
 },
 "after/I got hurt": {
 "man": [
 "Standing. Who went through my pockets?",
 "Falling down is extra.",
-"I'd have left me there."
+"I'd have left me there.",
+"It hurts. Carry on.",
+"I went down. Did anyone notice?",
+"That one got through. It won't again.",
+"Bandage. Then we go.",
+"I can walk. Don't offer an arm.",
+"I've been cut worse by friends.",
+"I'm up. Finish what you were doing."
 ],
 "woman": [
 "Don't be gentle. Just bandage it.",
 "I went down. My rate doesn't.",
-"Careless. I'm angry with myself."
+"Careless. I'm angry with myself.",
+"Who stood over me? I'll owe them.",
+"It's my blood this time. Strange.",
+"I got slow. That frightens me.",
+"I'll need a moment. Only one.",
+"It'll scar. Scars raise the price.",
+"Lying there, I thought about money.",
+"So I do bleed. Some of you wondered."
 ]
 },
 "after/It was very close | Nearly fell": {
 "man": [
 "Nearly died on a day rate.",
 "Too close. My fee just went up.",
-"Don't tell anyone how close that was."
+"Don't tell anyone how close that was.",
+"Too close. Somebody else goes first now.",
+"I saw the end. Nothing there.",
+"Nearly fell. You'd have split my share.",
+"I owe my luck something. I hate that.",
+"I tried to bargain with it. In my head.",
+"Nearly went down. I was thinking about supper.",
+"For a moment I'd have paid them to stop."
 ],
 "woman": [
 "Who'd have buried me? Any of you?",
 "I don't like how close that was.",
-"Too near. I've plans for my old age."
+"Too near. I've plans for my old age.",
+"I was afraid. Briefly.",
+"That was close. Where were you all?",
+"I'd have died here. For this client.",
+"Nearly dead. I wasn't ready.",
+"One more hit, and I'm worth nothing.",
+"I nearly begged. I've never begged.",
+"I almost called for help. Forget that."
 ]
 },
 "after/Barely standing | On their last strength": {
@@ -1741,24 +1881,52 @@
 "man": [
 "Their leader's dead. Settle up.",
 "Leaders cost extra. That was theirs.",
-"Their leader should've hired me instead."
+"Their leader should've hired me instead.",
+"Who leads them now? Nobody.",
+"Tell the client who struck the last blow.",
+"Their leader never made an offer. I'd have listened.",
+"Last blow was mine. Job's over. Home.",
+"I killed their leader. I'm hungry.",
+"I don't need their leader's name. It's done.",
+"Does anyone want their leader's boots?"
 ],
 "woman": [
 "Their leader's down. Contract closed.",
 "Their leader looked surprised. They always do.",
-"Leader's down. Mine pays better."
+"Leader's down. Mine pays better.",
+"Was there a price on that leader?",
+"I finished their leader. I'm not proud.",
+"Nobody will follow that one again.",
+"Their leader died like the others.",
+"Somebody will hate me for that leader. Fine.",
+"Did their leader have enemies? They owe me.",
+"The leader was my kill. Nobody else claims it."
 ]
 },
 "after/Torv did most of it": {
 "man": [
 "{n} earned it. I was the spare.",
 "You're too cheap, {n}. That was mostly you.",
-"Mostly {n}, that. I stood there, hired."
+"Mostly {n}, that. I stood there, hired.",
+"Are you after my place, {n}?",
+"I barely got dirty. Ask {n} why.",
+"Stand by me next fight, {n}.",
+"{n} fights like two. Charge for two.",
+"They were scared of {n}. Not of me.",
+"Save something for the next ones, {n}.",
+"You were quicker than me, {n}. I dislike that."
 ],
 "woman": [
 "Ask for a raise, {n}. Today.",
 "Why fight so hard, {n}? Same wages.",
-"That was your fight, {n}. I noticed."
+"That was your fight, {n}. I noticed.",
+"You don't tire, {n}. Why not?",
+"{n} did the killing. I did the counting.",
+"If {n} falls, we're in trouble.",
+"Do you feel anything after that, {n}?",
+"You did your share, {n}. And mine.",
+"{n} fought. I was expensive company.",
+"I hardly earned my fee. Blame {n}."
 ]
 },
 "after/Torv felled one after another": {
@@ -1813,12 +1981,26 @@
 "man": [
 "That hit kills people. Usually.",
 "Right where I aimed. And it stayed up.",
-"I'd pay to land that hit again."
+"I'd pay to land that hit again.",
+"I've never hit anything better. Ever.",
+"That hit should've ended it. Why didn't it?",
+"It stood there after that hit. I respect it.",
+"I don't miss. It just wouldn't fall.",
+"That was my dearest hit. It bought nothing.",
+"I'd want my money back on that hit.",
+"I hit it perfectly. It died owing me one."
 ],
 "woman": [
 "Nobody pays you enough to stand through that.",
 "I don't hit better than that. Worrying.",
-"Fall down. I did my part."
+"Fall down. I did my part.",
+"I could sell a hit like that.",
+"After that hit, I'd have stayed down.",
+"I don't waste hits. That one was wasted.",
+"That hit was worth the whole fee.",
+"Did it even feel my best hit?",
+"I hit it, and counted it dead. Too early.",
+"Perfect hit. It only made things longer."
 ]
 },
 "after/Worn down at last | Poison, fire or bleeding did it": {
@@ -1909,24 +2091,52 @@
 "man": [
 "Run! I can't spend it dead.",
 "Not for this fee. Move!",
-"We've lost. Leave, now."
+"We've lost. Leave, now.",
+"Drop everything. Run.",
+"I'm leaving. Come or don't.",
+"Run! Dying wasn't in the terms.",
+"Throw them your purse! Run!",
+"Enough. We're beaten. Go!",
+"Staying is stupid. Run!",
+"They want us dead. Disappoint them. Run!"
 ],
 "woman": [
 "It's lost. Get out.",
 "Faster. I won't come back for you.",
-"The contract's broken. Run!"
+"The contract's broken. Run!",
+"Shut up and run!",
+"This isn't worth my neck. Run!",
+"Are you waiting to die? Move!",
+"Scatter! They can't chase us all.",
+"Go! Nobody's watching.",
+"I don't die for clients. Run!",
+"Run! I'm not dying next to you."
 ]
 },
 "home/A good quest": {
 "man": [
 "No healer's bill. Good.",
 "Hire me again. You saw why.",
-"We won easily. I'll sleep tonight."
+"We won easily. I'll sleep tonight.",
+"We won. Don't hug me.",
+"Clean job. I've no complaints.",
+"Too easy. Don't tell the client.",
+"They should've paid us to go away.",
+"Won. When's the next?",
+"That was worth leaving the fort for.",
+"I brought you a win. Settle up."
 ],
 "woman": [
 "You may recommend me.",
 "Smile? We won. That's plenty.",
-"Nobody's crying. What a pleasant change."
+"Nobody's crying. What a pleasant change.",
+"Done. Nobody to bury.",
+"Raise our price. We've earned it.",
+"You all fought well. I was surprised.",
+"Won. Where's my coin?",
+"It went to plan. That never happens.",
+"That was tidy. I like tidy.",
+"We won. Nobody owes anybody an apology."
 ]
 },
 "home/We won, but it cost us": {
@@ -1945,12 +2155,26 @@
 "man": [
 "Lost. The day's still owed.",
 "You hired me to win. I didn't.",
-"Next time, hire more swords."
+"Next time, hire more swords.",
+"They were better. That's all.",
+"Do we go back, or forget it?",
+"Lost. Say nothing to me.",
+"Beaten. Dock my share if you like.",
+"I misjudged them. That's on me.",
+"They beat us. What were they promised?",
+"We lost. Give the advance back? No."
 ],
 "woman": [
 "No excuses. We lost.",
 "This loss will lower my price.",
-"We lost. Who hires us now?"
+"We lost. Who hires us now?",
+"I don't feel shame. I feel poorer.",
+"Somebody else will get that job now.",
+"We're alive. The client won't care.",
+"We charged too little for that one.",
+"We failed. Shouting at me costs extra.",
+"They'll laugh at us. Let them.",
+"I should have asked for everything up front."
 ]
 },
 "home/We turned back in time": {
@@ -2029,60 +2253,130 @@
 "man": [
 "{n} did my share. I'm still charging.",
 "Slow down, {n}. You'll put me out of business.",
-"Give {n} the bigger cut. They fought."
+"Give {n} the bigger cut. They fought.",
+"{n} worked. I watched. Good arrangement.",
+"I counted, {n}. Most were yours.",
+"Did you enjoy that, {n}? I never do.",
+"Rest, {n}. You're worth more rested.",
+"I'd bet on {n}. I don't bet.",
+"{n} sweated. I got the same coin.",
+"Ever thought of killing alone, {n}? You could."
 ],
 "woman": [
 "I was hardly needed. Thank {n}.",
 "After today, {n}, I'd never fight you.",
-"Don't rely on {n} every time. They'll break."
+"Don't rely on {n} every time. They'll break.",
+"I'd hire you, {n}.",
+"I saved my strength. {n} spent theirs.",
+"Are you angry at somebody, {n}?",
+"Pair me with {n} again. It's restful.",
+"The enemy only saw {n}. Useful.",
+"Don't wait for praise, {n}. Ask for money.",
+"Leave me some, {n}. People notice."
 ]
 },
 "home/Torv took the blows for us": {
 "man": [
 "I hate owing. What do you want, {n}?",
 "Never shield a hired sword, {n}.",
-"My blows, {n}. I'm paid to take them."
+"My blows, {n}. I'm paid to take them.",
+"Who paid you to do that, {n}?",
+"{n} can have my share. Once.",
+"Send {n}'s healer to me. I'll pay.",
+"You took blows for me, {n}. Bad bargain.",
+"{n} bled. I didn't. I noticed.",
+"Does it hurt, {n}? I'm only asking.",
+"Don't expect tears, {n}. You held."
 ],
 "woman": [
 "I've buried people like you, {n}. Step back.",
 "Nobody asked you to bleed for us, {n}.",
-"Standing in front pays double, {n}. Insist."
+"Standing in front pays double, {n}. Insist.",
+"Somebody see to {n}. Before me.",
+"I can't thank you, {n}. I don't know how.",
+"Were you frightened in front, {n}? Tell me.",
+"You'd be hard to replace, {n}. Stop it.",
+"I let you take them, {n}. Remember that.",
+"I've never stood in front for anyone, {n}.",
+"Buy better armour, {n}. I'll lend the coin."
 ]
 },
 "home/What a moment Torv had": {
 "man": [
 "Raise your fee, {n}. I saw that.",
 "Nobody I've fought could do that, {n}.",
-"What was that, {n}? I nearly stopped fighting."
+"What was that, {n}? I nearly stopped fighting.",
+"How much to teach me that, {n}?",
+"I felt something, {n}. Don't do it again.",
+"{n} just doubled our price.",
+"{n}. No. I've no words.",
+"If you're ever for sale, {n}, tell me.",
+"If they'd hired {n}, I'd have gone home.",
+"I'll buy your supper for that, {n}. Once."
 ],
 "woman": [
 "Don't show strangers that one, {n}.",
 "After that, {n}, I won't cross you.",
-"I don't praise, {n}. That was good."
+"I don't praise, {n}. That was good.",
+"I stared, {n}. Forget you saw it.",
+"{n} made me look. I never look.",
+"That was worth money, {n}. You gave it away.",
+"Could you do that twice, {n}? I doubt it.",
+"Don't waste that on cheap jobs, {n}.",
+"{n} did that for the same fee as me?",
+"I had you priced wrong, {n}."
 ]
 },
 "home/I'm hurt": {
 "man": [
 "Healer. Now.",
 "Stitch me up. I've tomorrow to sell.",
-"I can't earn like this. Get the healer."
+"I can't earn like this. Get the healer.",
+"It's deep. I'm not asking for sympathy.",
+"What does the healer charge? I'll pay double.",
+"Patch me, or sell my bed.",
+"I walked back. I can't walk further.",
+"Wake the healer. I'll cover the cost.",
+"No fuss. Healer, then a shut door.",
+"Somebody opened me up. Have it closed."
 ],
 "woman": [
 "I'm bleeding. Be quick.",
 "How bad is it? The truth.",
-"Healer. No kind words, just needles."
+"Healer. No kind words, just needles.",
+"I'm hurt. Clear the way.",
+"I tied it myself. It isn't holding.",
+"It hurts more than I'm saying.",
+"I feel cold. That's bad. Healer.",
+"I need mending. Charge it to the client.",
+"Don't hold my hand. Hold the wound.",
+"Will I still be any use? Ask the healer."
 ]
 },
 "home/Torv is hurt": {
 "man": [
 "You're no use dead, {n}. See the healer.",
 "I've seen smaller wounds kill, {n}. Go.",
-"{n}'s bleeding. Fetch whoever you pay for that."
+"{n}'s bleeding. Fetch whoever you pay for that.",
+"Stop being brave, {n}. Healer.",
+"{n} got cut. I didn't like it.",
+"Somebody take {n}. I don't carry gently.",
+"Question {n} later. Healer now.",
+"{n} goes to the healer first. I'll wait.",
+"What's the best healer cost? It's for {n}.",
+"You'd better live, {n}. I walked slowly for you."
 ],
 "woman": [
 "{n} is bleeding. Why are we talking?",
 "Get the healer. {n} won't ask.",
-"I'm not burying you, {n}. Find the healer."
+"I'm not burying you, {n}. Find the healer.",
+"Will {n} live? Just yes or no.",
+"I brought {n} back. The rest is yours.",
+"Mend {n}. I don't want a new one.",
+"Don't say it's nothing, {n}. I've seen it.",
+"Don't die at the gate, {n}. It's stupid.",
+"Move, all of you. {n} needs that healer.",
+"Fix {n}. I'll stand at the door."
 ]
 },
 "home/I nearly died": {
@@ -2113,12 +2407,26 @@
 "man": [
 "It's all there. I'll take my share tonight.",
 "Full pay. I'd expected to threaten someone.",
-"All of it? Count again."
+"All of it? Count again.",
+"Full pay. No argument. Strange.",
+"They honoured the terms. Few do.",
+"All paid. I bit one. It's real.",
+"Whole price, no haggling. We asked too little.",
+"All the money. Now it's a good job.",
+"It's all here. Even I can't complain.",
+"Full pay. I trust that client less now."
 ],
 "woman": [
 "Every coin. Keep that client.",
 "The full sum. I'm almost happy.",
-"Full pay. That's all I came for."
+"Full pay. That's all I came for.",
+"The whole sum. Split it now.",
+"All paid. I'll stop watching their house.",
+"They paid the lot. No tears, either.",
+"All of it. That's nearly affection.",
+"Full pay. Now I can forget their name.",
+"Nobody cheated us. I'm almost disappointed.",
+"Their coin's good. I never asked where from."
 ]
 },
 "home/Part of the pay": {
@@ -3827,6 +4135,88 @@
 "You got the gold. What's my cut?",
 "What if they hire me against you?",
 "I never learned their names. Nobody paid for that."
+]
+},
+"skill/own-page | On their own page, whatever they are good at": {
+"man": [
+"My last captain talked less.",
+"Somebody offered me more. I'm still thinking.",
+"People smile at me here. Make them stop.",
+"I slept well. I always do.",
+"Our terms stand. For now.",
+"I've no friends here. Don't fix it.",
+"Somebody here prayed for my soul. Stop them."
+],
+"woman": [
+"Yes. I'm still for hire.",
+"Somebody hugged me. Deal with it.",
+"You haven't haggled today. Are you ill?",
+"You learned my name. That wasn't necessary.",
+"Who told them I have a heart?",
+"Don't trust me. It saves time.",
+"Stand there if you like. Silence is free."
+]
+},
+"skill/put-to-work | The leader gives them a job, whichever it is": {
+"man": [
+"Done by when?",
+"No thanks needed. Just coin.",
+"Will anyone there try to befriend me?",
+"Say what it's worth. Then I'll start.",
+"Agreed. Send nobody cheerful.",
+"Did the last one live through it?",
+"Tell me the rules. I'll follow most."
+],
+"woman": [
+"Agreed. Now stop explaining.",
+"Was nobody cheaper free?",
+"I'll do it. I won't care about it.",
+"Count my hours. I will.",
+"Put a price on it first.",
+"If they chat, I charge you.",
+"It's work. I don't need a reason."
+]
+},
+"skill/sent-on-a-quest | Put in the squad, whatever they are good at": {
+"man": [
+"If I fall, don't carry me back.",
+"Good. It's too friendly in here.",
+"Anyone we're supposed to spare?",
+"Settle my account before we leave.",
+"I won't say goodbye to anyone.",
+"Sold. Which way?",
+"I'd go against you for double. Remember that."
+],
+"woman": [
+"Danger has a price. Name it.",
+"Fine. No farewells.",
+"If they offer me more, I'll tell you.",
+"Lend me out, and I want half.",
+"I'm in. Don't ask me to hate them.",
+"Does it matter who they are? Not to me.",
+"Give me the ugly part."
+]
+},
+"skill/everyday-remark | Now and then, in the fort": {
+"man": [
+"Too much laughing in this place.",
+"I should feel something. I checked.",
+"I'll count my coins again tonight.",
+"One client still owes me. I'll visit.",
+"A widow cursed me once. Nothing happened.",
+"Someone called me family. I corrected them.",
+"I gave a beggar a coin. I regret it.",
+"I forget what I did with my first fee."
+],
+"woman": [
+"I was cheaper once. Never again.",
+"What would this whole fort sell for?",
+"Heroes. They never ask the price.",
+"Somebody waved at me. I don't know why.",
+"My first was for three silver. Too little.",
+"I passed my old village once. Didn't stop.",
+"They think I'm angry. I never am.",
+"Next place, I want a door that locks."
 ]
 }
 },

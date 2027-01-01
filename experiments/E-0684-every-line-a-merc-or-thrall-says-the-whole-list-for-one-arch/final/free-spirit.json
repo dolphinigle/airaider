@@ -305,12 +305,26 @@
 "man": [
 "If it goes bad, scatter. I'll come and find you.",
 "Travel light for this one. Drop anything heavy.",
-"Look for your way out first. I always do."
+"Look for your way out first. I always do.",
+"If somebody's hurt, we stop. I don't care how late.",
+"Don't be proud out there. Run if you have to.",
+"I don't give orders. But be careful.",
+"Who knows how rough it gets? Eat something first.",
+"No heroes, all right? I'd miss the company.",
+"My stomach's jumpy. This could be a rough one.",
+"Don't let them box you in. Not on this one."
 ],
 "woman": [
 "It feels like just before thunder. Careful, all of you.",
 "If I whistle twice, drop flat. Please.",
-"I got fond of you lot. Don't be reckless."
+"I got fond of you lot. Don't be reckless.",
+"I don't often worry. I'm a bit worried now.",
+"We'll go dancing after this. So don't get hurt.",
+"Where's the nearest healer out here? Anyone know?",
+"Give ground if you need to. It's only ground.",
+"This could hurt. I'm still glad to be outside.",
+"Who knows who'll get knocked about? Look out for each other.",
+"Why not go round the worst of it, if we can?"
 ]
 },
 "out/Somebody will likely get hurt": {
@@ -329,12 +343,26 @@
 "man": [
 "I could slip off now. I'm not going to.",
 "I keep looking round at everybody. I don't usually.",
-"Somebody's going to be stuck in bed for weeks. Poor thing."
+"Somebody's going to be stuck in bed for weeks. Poor thing.",
+"A month in bed. I couldn't bear it. Could you?",
+"I don't usually walk this slowly. Someone's going to get hurt.",
+"Whoever gets hurt, I'll bring you news from outside.",
+"Who knows, it could be me. I'd rather it was.",
+"I'd give a whole summer for nobody to get hurt.",
+"Who wants my lucky pebble? Somebody's bound to get hurt.",
+"If I get hurt, somebody read me travellers' stories."
 ],
 "woman": [
 "If it's me, put my bed by a window.",
 "I wish we didn't know. I'd breathe easier.",
-"Whoever it is, I'll stay and sit with you."
+"Whoever it is, I'll stay and sit with you.",
+"Somebody's going to get hurt. Can we walk closer together?",
+"If I can't walk after this, who'll take me outside?",
+"I've left places for less. Someone's getting hurt today.",
+"Who knows which of us it'll be? Be kind today.",
+"If it's me, leave my boots by the bed.",
+"Why can't we outrun this? One of us will get hurt.",
+"I'd share the hurt out between us, if I could."
 ]
 },
 "out/A hard quest | One of the hard ones on the board": {
@@ -365,24 +393,52 @@
 "man": [
 "Let me wander ahead on this one.",
 "This one's made for a drifter. Come along!",
-"Funny. I picked all this up just roaming about."
+"Funny. I picked all this up just roaming about.",
+"A job that's right for me? Fancy that.",
+"Give me plenty of room. I know this sort of job.",
+"I woke up wanting a job like this one.",
+"I can do this one my own way. Finally.",
+"It's odd, being the right man for something.",
+"Who knows why, but this job feels easy to me.",
+"I'm not even tempted to slip off. This job suits me."
 ],
 "woman": [
 "Oh, I know this one! Let me loose!",
 "For this job, I'll even promise. I can do it.",
-"This is just my weather. Come and see!"
+"This is just my weather. Come and see!",
+"For once I'm exactly where I should be.",
+"This job's mine. I may skip the rest of the way.",
+"I hardly have to think for this one. Bliss.",
+"They called me good for nothing. Not at this, I'm not.",
+"Why can't all jobs suit me like this one?",
+"It's like having the wind behind me, this job.",
+"Why not give me the hard bit? I'd enjoy it today."
 ]
 },
 "out/It worries me | They're bad against this": {
 "man": [
 "Can I be lookout? I'm no use otherwise.",
 "Nothing I know works on them? I'd sooner go fishing.",
-"I feel penned in already. This one's wrong for me."
+"I feel penned in already. This one's wrong for me.",
+"I'd walk away from this one if I were alone.",
+"I thought I could slip past anything. Not this.",
+"Who knows how I'll manage this one? I don't.",
+"Swap places with me if I'm getting nowhere, would you?",
+"I'm useless against these. It's an odd feeling.",
+"Making it up as I go won't do this time.",
+"Why me for this one? I'd honestly like to know."
 ],
 "woman": [
 "I feel like a bird in a chimney. Help me.",
 "I don't like needing help. I'll need it, though.",
-"This one doesn't suit me. Could somebody stay near?"
+"This one doesn't suit me. Could somebody stay near?",
+"This job sits on me like a wet coat.",
+"Walk beside me and talk. This one frightens me.",
+"If I get stuck out there, come and pull me loose.",
+"Who knows, maybe I'll find a trick. I haven't yet.",
+"I'd sooner sleep in a ditch than do this one.",
+"Can I swap this job for a muddier one?",
+"Who knows what use I'll be today? Not much, I think."
 ]
 },
 "out/The client wants my skill | An odd job, just right for them": {
@@ -437,12 +493,26 @@
 "man": [
 "Can't fight. Can I shout and throw things?",
 "I've only ever run from fights. I'm quick, mind.",
-"I've got a trade, that's all. Where should I be?"
+"I've got a trade, that's all. Where should I be?",
+"I never stood still long enough to learn fighting.",
+"Somebody offered me sword lessons once. It was too sunny.",
+"I can't fight, so don't plan around me.",
+"Give me a stick, at least. Why not?",
+"Could I just walk round the fight?",
+"I'm scared, and I don't fight. I'm still walking, though.",
+"Who knows, they may not notice I can't fight."
 ],
 "woman": [
 "I can't fight. Is there a tree I could climb?",
 "I usually talk my way past trouble. Will that work?",
-"Everyone said, learn to fight before you go wandering. I didn't."
+"Everyone said, learn to fight before you go wandering. I didn't.",
+"I can't fight. Point me at the edge of it.",
+"Do I have to hit somebody? I'd rather not.",
+"I tried a sword once. Too heavy to carry anywhere.",
+"Show me one good kick before we get there.",
+"Drill yards always looked like cages to me.",
+"Nobody's ordering me to fight, are they? I can't.",
+"Who knows, I might be good at dodging."
 ]
 },
 "out/A job for my own people": {
@@ -1645,24 +1715,52 @@
 "man": [
 "I could do with a cold river now.",
 "Come on, I want to see what's further along.",
-"Nobody's fencing us in today."
+"Nobody's fencing us in today.",
+"I'd have gone round them, if they'd let me.",
+"That's over. Can we go somewhere quieter?",
+"We won. I still don't like being made to fight.",
+"Who knows how many more there are? We beat these.",
+"That's them beaten. Has anybody got an apple?",
+"We won. I want my boots off for a bit.",
+"Good, they're out of our way."
 ],
 "woman": [
 "We beat them. I might stay another month.",
 "We won! I want to sing something loud.",
-"Good, we won. I hate turning back."
+"Good, we won. I hate turning back.",
+"We won. Don't line us up again, will you?",
+"I want to shout and hear it come back. We won!",
+"My hands won't settle. Fights do that to me.",
+"Did we win? We did! I'd lost track.",
+"That fight went on too long for my taste.",
+"More of them further on? Who knows? I'm ready.",
+"Fighting's hungry work. Are there berries about?"
 ]
 },
 "after/Nobody was hurt": {
 "man": [
 "Nobody's limping? Then we could go for miles!",
 "All of us still fit to wander. Lovely.",
-"Nobody to carry. I feel light as anything."
+"Nobody to carry. I feel light as anything.",
+"All of us fine? I wasn't even being careful.",
+"Not one scratch. Why not have a lie down anyway?",
+"They never touched us. Like trying to catch smoke.",
+"No one hurt. That's all I'd ask of any day.",
+"Not a scratch, and nobody had to boss us about.",
+"Who knows how we managed it? Not one of us hurt.",
+"Is that right, nobody's hurt? Then I'm happy."
 ],
 "woman": [
 "Not a scratch? Then let's go home the pretty way.",
 "Not one scratch. Swallows couldn't have done it neater.",
-"All unhurt! You're good company to roam with."
+"All unhurt! You're good company to roam with.",
+"They didn't touch one of us. Doesn't that feel good?",
+"Not a scratch, and I didn't even have a plan.",
+"No scratches. I've had worse from brambles.",
+"Who knows if we'll be this lucky again? Not a scratch!",
+"We slipped through that like minnows. Not a scratch.",
+"No bruises at all? Then who'll climb a tree with me?",
+"Nobody needs bandaging. I can go back to daydreaming."
 ]
 },
 "after/Over quickly": {
@@ -1693,36 +1791,78 @@
 "man": [
 "Don't you wander off, {n}. That's my habit.",
 "{n}, I know a beach you've got to see.",
-"I'm not going anywhere, {n}. I mean it."
+"I'm not going anywhere, {n}. I mean it.",
+"{n}, I'll walk as slowly as you need.",
+"I'm no good at this, {n}. Just look at me.",
+"{n}, we'll sleep in a meadow when you're better.",
+"Who knows how, {n}, but I'll get you out of here.",
+"{n}, I don't get scared much. I'm scared now.",
+"I'll whistle, {n}, and you try to guess the tune.",
+"There's a whole summer waiting for you, {n}. Hold on for it."
 ],
 "woman": [
 "Stay here with me, {n}. I never ask that.",
 "{n}, tell me where you'd go first. Anywhere at all.",
-"Don't try getting up, {n}. The world will wait."
+"Don't try getting up, {n}. The world will wait.",
+"You're not finished, {n}. You've hardly been anywhere.",
+"{n}, listen to my voice. I'll talk about rivers.",
+"I've left a lot of people, {n}. Not you, not now.",
+"{n}, I was saving you a dance. You'll still have it.",
+"Be angry, {n}. Be anything. Just don't go quiet.",
+"Why rush, {n}? Lie there till the hurting eases.",
+"{n}, think of the best place you've slept. Stay there a bit."
 ]
 },
 "after/I got hurt": {
 "man": [
 "I'm up. Lying still never suited me.",
 "Don't carry me, please. I'll use my own feet.",
-"Down there, I just wanted to see the sea."
+"Down there, I just wanted to see the sea.",
+"I can walk. Just don't ask me to run.",
+"Ouch. I've slept on softer ground than that.",
+"I couldn't move down there. That was the worst bit.",
+"Who knows how I got up? I'm just glad.",
+"That hurt. Why don't I ever duck?",
+"Am I limping? I don't want a limp.",
+"While I was down I thought of an old orchard."
 ],
 "woman": [
 "I'm all right. Don't tell me to settle down.",
 "That hurt. For a moment I wanted home.",
-"No sickbed for me, please. A hammock, maybe."
+"No sickbed for me, please. A hammock, maybe.",
+"I'm up, I'm up. Is everything still spinning?",
+"I'd like to cry a bit, then carry on.",
+"It hurts like anything. Can someone carry my pack?",
+"I'll be slow for a bit. Don't go without me.",
+"Who knows what hit me? It came from nowhere.",
+"Why not let me sit a moment? I'm sore.",
+"I've fallen out of trees. This hurt more."
 ]
 },
 "after/It was very close | Nearly fell": {
 "man": [
 "They almost had me pinned down for good.",
 "Give me some room. I need to breathe.",
-"My heart's off like a hare."
+"My heart's off like a hare.",
+"Phew. I thought my luck had walked off.",
+"I didn't think I'd still be standing. It's nice.",
+"Who knows why I'm still on my feet?",
+"I usually see trouble coming. That one nearly got me.",
+"Why did I stand there? They nearly had me.",
+"One more knock and you'd have been carrying me.",
+"Nearly! Even the air tastes better now."
 ],
 "woman": [
 "I nearly didn't get to go anywhere else.",
 "Too close. I ought to visit my brother.",
-"I wished for wings just then. I really did."
+"I wished for wings just then. I really did.",
+"That was close. Somebody talk about something nice.",
+"They nearly caught me. Nobody catches me.",
+"I forgot to be careful. It almost cost me.",
+"Who knows what held me up? My legs didn't.",
+"Why do I want to laugh? I nearly went down.",
+"I've never wanted a quiet afternoon so badly. Too close!",
+"I almost went down. I'd have hated lying there."
 ]
 },
 "after/Barely standing | On their last strength": {
@@ -1741,24 +1881,52 @@
 "man": [
 "Their leader's down. We're free to go!",
 "I beat their chief. Don't go making me one.",
-"Job's done, leader and all. Where shall we wander?"
+"Job's done, leader and all. Where shall we wander?",
+"Their leader's down. I didn't set out to do that.",
+"I stopped their leader. Now I'd like a long sleep.",
+"Their leader's down? I only saw a gap and went.",
+"Why me? Somebody had to stop that leader, I suppose.",
+"Who knows what their leader wanted? It's finished now.",
+"No more orders from that one. I saw to it.",
+"I got the last blow in. Can we leave now?"
 ],
 "woman": [
 "Their leader's beaten, and I did it. Me, the stray!",
 "That was the leader? They should've let me pass.",
-"Their leader's down. Nobody has to follow them now."
+"Their leader's down. Nobody has to follow them now.",
+"Why not me? I can beat a leader too.",
+"Me, beating a leader! I can't even lead myself to breakfast.",
+"Beating a leader feels quieter than I thought it would.",
+"Their leader had all those plans. Then I came along.",
+"My arms have gone to jelly. That leader took some beating.",
+"Their chief's done for. I'm picking myself a feather to remember it.",
+"Is it wrong to feel like skipping? I felled their chief."
 ]
 },
 "after/Torv did most of it": {
 "man": [
 "{n} blew through like a gale. We just followed.",
 "You've earned a whole idle week, {n}. Take it.",
-"I mostly drifted about, {n}. You did the fighting."
+"I mostly drifted about, {n}. You did the fighting.",
+"Find some shade, {n}. You did most of that.",
+"I didn't have to hurry at all. Thanks, {n}.",
+"Why so fierce, {n}? You hardly left us a thing.",
+"{n} did the hard part. I'll carry their things a while.",
+"I like fighting beside you, {n}. There's so little to do.",
+"I barely got my feet dusty, {n}. That was all you.",
+"Why not let me go first sometime, {n}? You fought the lot."
 ],
 "woman": [
 "With {n} fighting like that, I'd go anywhere.",
 "{n} did the lion's share. I'll pick them some flowers.",
-"Most of that was you, {n}. Fancy seeing the sea?"
+"Most of that was you, {n}. Fancy seeing the sea?",
+"You fought the most, {n}. You choose where we camp.",
+"I just got out of your way, {n}. You were everywhere.",
+"{n}, you made that easy. Nothing was asked of me.",
+"{n} did so much fighting I felt like a guest.",
+"{n} fought on and on, like rain in the hills.",
+"Next fight, {n}, you pick daisies and I'll do the work.",
+"You can have my dry blanket tonight, {n}. You fought hardest."
 ]
 },
 "after/Torv felled one after another": {
@@ -1813,12 +1981,26 @@
 "man": [
 "That was perfect! Why would you still stand there?",
 "They took that like an old oak.",
-"I can't hit better than that. I'd have run."
+"I can't hit better than that. I'd have run.",
+"My best hit, and they just carried on. Charming.",
+"I hardly aimed. It was perfect, and they stood there.",
+"That hit felt like jumping into a lake. Perfect.",
+"One perfect hit. I'll never manage it twice.",
+"They should've gone down. I hit them beautifully.",
+"Why practise? That hit came out perfect by itself.",
+"That hit went exactly where I wanted. Nothing else does."
 ],
 "woman": [
 "That hit was a beauty. I'm proud of it anyway.",
 "Did anyone see that hit? Clean as a swallow's dive!",
-"I'll remember that hit on the walk home."
+"I'll remember that hit on the walk home.",
+"Oh, that hit was sweet! They hardly blinked, though.",
+"I felt that hit right down to my toes.",
+"I hit them perfectly. What else did they want?",
+"Still standing, after my best hit! I was quite offended.",
+"Nobody taught me that hit. It just flew out.",
+"I hit them so well I thought we were finished.",
+"Perfect hit! I wanted to stop right there and cheer."
 ]
 },
 "after/Worn down at last | Poison, fire or bleeding did it": {
@@ -1909,24 +2091,52 @@
 "man": [
 "Run! Any direction but that one!",
 "Follow me, I'm good at this!",
-"We don't owe them a fight. Come on, run!"
+"We don't owe them a fight. Come on, run!",
+"Out! Before they close us in!",
+"It's lost! Why are we still here?",
+"Run now, argue later!",
+"Run till you can't hear them!",
+"Who knows where this goes? Run anyway!",
+"Pick a gap and go through it!",
+"Faster! I'm not getting caught today!"
 ],
 "woman": [
 "No shame in going! I do it all the time!",
 "Everybody with me? Keep up, please keep up!",
-"Quick, quick! I've run from better than this!"
+"Quick, quick! I've run from better than this!",
+"I'm not ending here! Run!",
+"Forget winning! Move your feet!",
+"Why fight on? We've lost! Come away!",
+"Who knows if they'll follow? Don't wait to see!",
+"They won't cage me! Run!",
+"Hurry! I can't carry you, so run!",
+"We're beaten! Go where the ground's open!"
 ]
 },
 "home/A good quest": {
 "man": [
 "Nobody's hurt! I could go straight out again.",
 "All in one piece. Fancy a swim, somebody?",
-"That job was like drifting downriver."
+"That job was like drifting downriver.",
+"Nobody's limping? Then who's coming up a hill with me?",
+"We won. I'm having my supper on the grass.",
+"All of us walked home. That's what I wanted.",
+"Why can't they all go like that one?",
+"We won! Who knows, I may even do it again.",
+"I feel ten years younger. That was a good one.",
+"Not a bad scratch on us. I'm whistling tonight."
 ],
 "woman": [
 "Won it! I feel light as thistledown.",
 "We won! Let's take the long way home next time.",
-"We won! So nobody needs me till morning, do they?"
+"We won! So nobody needs me till morning, do they?",
+"Nobody's stuck in bed. I'm so glad.",
+"It all just went our way, didn't it?",
+"Come outside tonight, all of you. We won!",
+"They doubted I'd be any use. We won, didn't we?",
+"We won. Who knows how? I wasn't counting on it.",
+"That was a good one. I hardly noticed the miles.",
+"Won, and all well. Why not have music?"
 ]
 },
 "home/We won, but it cost us": {
@@ -1945,12 +2155,26 @@
 "man": [
 "We lost. I need some sky over me.",
 "People expect me to shrug. This one stings.",
-"Don't shut yourselves indoors because we lost."
+"Don't shut yourselves indoors because we lost.",
+"We lost. I don't want to talk yet. I'll walk.",
+"I've left plenty unfinished. This one bothers me.",
+"They beat us. Who knows, maybe another day.",
+"That was a long way to go to lose.",
+"Could we try that job again from the other side?",
+"I said it'd sort itself out. It didn't.",
+"Why does losing make my legs so heavy?"
 ],
 "woman": [
 "That job beat us. Let me be cross outdoors.",
 "Beaten. Somebody sing, or I'll sulk.",
-"Will they still give us jobs? I'd like to try again."
+"Will they still give us jobs? I'd like to try again.",
+"Nobody lecture me tonight. We lost, I know.",
+"That job's not done. It'll nag at me.",
+"At home they'd say they knew it. We lost.",
+"Why not just admit it? They were better than us.",
+"Sit on the grass with me. We all lost today.",
+"I wanted to come home singing. Not this time.",
+"Who knows what we did wrong? I can't work it out."
 ]
 },
 "home/We turned back in time": {
@@ -2029,60 +2253,130 @@
 "man": [
 "You did the most, {n}. I know a quiet spot.",
 "{n} fought like a river in flood. I kept clear.",
-"I went wide, and {n} had already fought most of them."
+"I went wide, and {n} had already fought most of them.",
+"Why did you fight so many, {n}? We were right there.",
+"Anyone who fights that much needs a holiday, {n}.",
+"Who knows where we'd be without {n} fighting like that?",
+"I owe you a few fights, {n}. Someday, anyway.",
+"{n} fought like somebody who'd been shut in all winter.",
+"I saw your back the whole fight, {n}. Always ahead.",
+"After all that fighting, {n}, you should go and float somewhere."
 ],
 "woman": [
 "{n} did the heavy work. I just flitted about.",
 "Nobody made you do it all, {n}. Thank you.",
-"Shout for me sooner, {n}. You fought nearly everyone."
+"Shout for me sooner, {n}. You fought nearly everyone.",
+"{n}, come and lie in the grass. You've fought enough.",
+"I got to look at the scenery. {n} did the fighting.",
+"Leave some fighting to us, {n}. You'll wear yourself out.",
+"{n} fought for three of us. I'm a bit ashamed.",
+"Why not sleep till noon, {n}? You did the fighting.",
+"{n} cleared the way for us. I simply strolled through.",
+"Fight a bit less next time, {n}. I felt spare."
 ]
 },
 "home/Torv took the blows for us": {
 "man": [
 "You could've ducked away, {n}. You didn't.",
 "I like moving about. {n} stood still for us.",
-"{n}, you were better than any roof."
+"{n}, you were better than any roof.",
+"I walked home easily because {n} took the blows.",
+"I'll carry your pack next time, {n}. You carried our knocks.",
+"How do you stand there and take it, {n}?",
+"{n} got my bruises. Why do I feel bad?",
+"{n} stood between us and them. I'd have been flattened.",
+"Who knows how many blows {n} took? I lost count.",
+"Find a hot spring, {n}, and soak. You took our blows."
 ],
 "woman": [
 "{n} took our knocks like an old oak.",
 "{n} kept the blows off us and never bossed us about.",
-"Pick anywhere, {n}, and I'll take you. You shielded us all."
+"Pick anywhere, {n}, and I'll take you. You shielded us all.",
+"{n}, were you frightened, standing in front like that?",
+"Duck now and then, {n}. You took all of ours.",
+"I never wanted a guard. I'm glad of {n}, though.",
+"Someone fuss over {n}. They got hit for all of us.",
+"{n} took blow after blow. I couldn't look.",
+"You were a good wall, {n}. I usually hate walls.",
+"Who knows what I'd look like without {n} in front?"
 ]
 },
 "home/What a moment Torv had": {
 "man": [
 "I've seen the sea, {n}. That was better.",
 "{n}! Where did you pick that up?",
-"I'll be telling that one in every inn, {n}."
+"I'll be telling that one in every inn, {n}.",
+"{n}, I stopped dead when you did that. I never stop.",
+"I'd have walked a week to see {n} do that.",
+"{n} did that and I forgot there was a fight.",
+"Why not do that in all our fights, {n}?",
+"You looked free as anything out there, {n}.",
+"Who knows what {n} will do next? I'm watching.",
+"Why did nobody warn me {n} could do that?"
 ],
 "woman": [
 "I got goosebumps watching you out there, {n}.",
 "I've seen travelling fairs with less in them than {n}.",
-"Did that feel like flying, {n}? I'd love to know."
+"Did that feel like flying, {n}? I'd love to know.",
+"{n}! I laughed out loud when you did that.",
+"I don't envy people much, {n}. I envied you that.",
+"Did {n} even know they could do that?",
+"I'm glad I didn't blink, {n}. What a thing to see!",
+"Someone should make a song about {n} and that fight.",
+"Could I learn that, {n}? I'd even turn up on time.",
+"{n} just went and did it! No fuss, no warning."
 ]
 },
 "home/I'm hurt": {
 "man": [
 "Healer, please. Can you do it outside?",
 "Will this keep me indoors long? Tell me honestly.",
-"I can't go another step. That frightens me."
+"I can't go another step. That frightens me.",
+"Healer? I tried walking it off. It didn't work.",
+"It's bad, healer. I can't even joke about it.",
+"Will I walk properly again, healer? Say yes.",
+"I came back slower than I left. I need a healer.",
+"Why does it throb so? Somebody get the healer.",
+"Who knows how deep it is? I don't want to look.",
+"Healer, I'll lie down. Just don't tuck me in tight."
 ],
 "woman": [
 "I usually mend on my own. Not this time. Healer?",
 "Be quick, healer. I'm no good at lying still.",
-"Don't scold me, healer. It hurts enough."
+"Don't scold me, healer. It hurts enough.",
+"Will it be mended by the next fair, healer?",
+"Do what you must, healer. I'll think about waterfalls.",
+"I'm hurt. Don't let anyone shut me away.",
+"I didn't think it was bad. It is. Healer!",
+"I thought fresh air would fix it. I need a healer.",
+"Why not stitch it here, healer? I'm tired of moving.",
+"I wanted to come back dancing. I need the healer instead."
 ]
 },
 "home/Torv is hurt": {
 "man": [
 "Hold on, {n}. I want to show you the sea.",
 "Easy, {n}. No wandering off on me.",
-"Fetch the healer for {n}, and let some air in."
+"Fetch the healer for {n}, and let some air in.",
+"Healer! {n} is hurt, and I don't know what to do.",
+"{n}, I'll sit under your window and whistle till you're mended.",
+"You'll be out in the sun again soon, {n}.",
+"Why didn't you say it was so bad, {n}?",
+"Don't fight the healer, {n}. I would, but don't you.",
+"Get mended, {n}. I won't go anywhere new without you.",
+"I'll pick whatever herbs you need, healer. Just mend {n}."
 ],
 "woman": [
 "Let the healer fuss, {n}. I'll bring you the news.",
 "I'm staying right beside you, {n}. Healer's coming.",
-"Think of warm grass, {n}. The healer won't be long."
+"Think of warm grass, {n}. The healer won't be long.",
+"{n} is hurt. I can't be cheerful until they're mended.",
+"Healer, give {n} the bed with the best light.",
+"{n}, you're so quiet. Healer, come quickly!",
+"I'll bring you something green to look at, {n}.",
+"{n}, when you're mended, we'll go and get muddy.",
+"Why not hum with me, {n}? The healer's nearly here.",
+"Make {n} better, healer. I've got places to show them."
 ]
 },
 "home/I nearly died": {
@@ -2113,12 +2407,26 @@
 "man": [
 "All of it! That'd buy a lot of ferry rides.",
 "Full pay! Look after mine, I travel light.",
-"Whole pay, no quarrel. Let's go somewhere with it."
+"Whole pay, no quarrel. Let's go somewhere with it.",
+"All of it? I thought they'd haggle.",
+"Full pay. I'm buying everyone something hot to eat.",
+"The whole pay! I'll have spent mine in a week.",
+"What do people do with this much money?",
+"Full pay. Could we see the sea with that?",
+"They paid what they promised. That doesn't always happen.",
+"I've slept in barns for less. The whole pay!"
 ],
 "woman": [
 "People said I'd never earn a coin. Full pay!",
 "All the pay. Now I can be idle properly.",
-"The whole pay? And I never even shook on it."
+"The whole pay? And I never even shook on it.",
+"The full pay! I want oranges. A whole bag.",
+"Not a coin missing. I counted twice, and I hate counting.",
+"Full pay. Why not throw a party?",
+"I owe a few innkeepers. Full pay will help.",
+"We got it all! I'm giving some of mine away.",
+"All that pay. What if I get used to it?",
+"They paid the lot? Really? Then I'm buying a kite."
 ]
 },
 "home/Part of the pay": {
@@ -3827,6 +4135,88 @@
 "They can borrow me. Nobody gets to own me.",
 "I always take the long way back. Did you notice?",
 "Whoever hires me, leave a window open."
+]
+},
+"skill/own-page | On their own page, whatever they are good at": {
+"man": [
+"Do all those plans of yours get heavy?",
+"I had a plan this morning. It's gone now. Good.",
+"Come and skim stones with me. Why not?",
+"What's past the last farm? Nobody here seems to know.",
+"Someone asked me what day it is. Why me?",
+"Can you float on your back? I could teach you.",
+"I slept somewhere new again. Much better."
+],
+"woman": [
+"Hello, you. Fancy getting lost this evening?",
+"I thought about leaving. Then I smelled supper.",
+"Is there a lake near here? I want a swim.",
+"Somebody saved me a chair. It's a bit frightening.",
+"Take a day off. Who'd stop you?",
+"Who knows what I'll feel like after supper?",
+"I've got a good feeling today. No idea why."
+]
+},
+"skill/put-to-work | The leader gives them a job, whichever it is": {
+"man": [
+"Why not? I had nothing fixed.",
+"All right. Just don't ask when I'll be finished.",
+"Today, yes. Tomorrow, who knows?",
+"Leave the door open and I'm happy to.",
+"Can I do it my own way round?",
+"No bells, though. I left my last job over a bell.",
+"Will somebody come and chat while I'm at it?"
+],
+"woman": [
+"Who knows, I might even like it.",
+"Go on, then. It feels like that sort of day.",
+"Does it matter which end I start from?",
+"If I disappear, give me an hour. I come back.",
+"At home they said I never finish things. Watch me.",
+"Why not? I'll try anything once before supper.",
+"Will I get dirty? I don't mind getting dirty."
+]
+},
+"skill/sent-on-a-quest | Put in the squad, whatever they are good at": {
+"man": [
+"Out of the gate? I'm yours.",
+"Can we come back a different way?",
+"Why not? I was itching to get out.",
+"When we leave, look for me outside. I'll be ready.",
+"Don't say when we'll be back. I'd rather not know.",
+"If there's a hill, I'm going up it first.",
+"Why not? I've never liked knowing where I'd wake up."
+],
+"woman": [
+"Don't show me the map. It spoils things.",
+"How many nights under the stars? Say lots.",
+"Packed? I never unpacked.",
+"Will we meet new people? I like new people.",
+"Out we go, then! Who knows what we'll find?",
+"Yes! Can we leave before breakfast?",
+"If we pass any wild strawberries, I'm stopping."
+]
+},
+"skill/everyday-remark | Now and then, in the fort": {
+"man": [
+"I wonder who's sleeping in my old room.",
+"I tried all the doors again. None of them's locked.",
+"By my age I was meant to own a house.",
+"I might plant something. I might not. Who knows?",
+"Barefoot in wet grass. That's what I need.",
+"I'd like to follow the geese one year.",
+"Tonight I'm eating with whoever laughs first.",
+"I knew a ferryman who never got off. Poor man."
+],
+"woman": [
+"I want to follow a stream until it stops.",
+"Could I sleep in a haystack? Why not?",
+"Anyone want to go and look for a waterfall?",
+"I should throw my old house key in a river.",
+"I promised someone a letter. Which summer was that?",
+"If anyone makes a timetable, I'm hiding.",
+"A pedlar once let me ride on top of the turnips.",
+"What was I going to do? Oh well, it's gone."
 ]
 }
 },

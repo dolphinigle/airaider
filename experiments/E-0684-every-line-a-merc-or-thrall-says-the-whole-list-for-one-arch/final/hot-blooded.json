@@ -305,12 +305,26 @@
 "man": [
 "Rough? Good! I didn't come to be comfortable!",
 "Promise you'll call me if you're in trouble!",
-"My old bruises have healed! I'm ready for new ones!"
+"My old bruises have healed! I'm ready for new ones!",
+"It could get ugly! Stay on your feet, everyone!",
+"If I go down, count to three! I'll be up!",
+"Rough or not, I'm going in first!",
+"Who's nervous? Me too! Let's be nervous and brave!",
+"Grit your teeth! This might hurt!",
+"Did everybody eat? You'll need your strength if it's rough!",
+"If you get hurt, tell me! Don't be proud!"
 ],
 "woman": [
 "If I'm bleeding, don't you dare slow down for me!",
 "Frightened? Walk beside me! I'll burn for us both!",
-"Be careful, they told me. I never learned how!"
+"Be careful, they told me. I never learned how!",
+"If it turns bad, get behind me! No arguing!",
+"My pulse is racing! This could be a rough one!",
+"Let them be rough! I'm rougher!",
+"Has anybody got bandages? Bring more! Bring them all!",
+"Stay together! Nobody faces the bad part alone!",
+"If I fall over, pull me up by the collar!",
+"I've been knocked flat before! I didn't like it there!"
 ]
 },
 "out/Somebody will likely get hurt": {
@@ -329,12 +343,26 @@
 "man": [
 "I'd take all your wounds if I could!",
 "We all know the danger, and we're going! I'm proud of you!",
-"Cling to life! Both hands! Promise me!"
+"Cling to life! Both hands! Promise me!",
+"I can't bear it! Which one of us?",
+"I'll sit by your bed all night! I swear it!",
+"If you're hurt, hang on! I'll be running to you!",
+"My hands won't stop shaking! It could be any of you!",
+"Somebody will bleed for this. We must win it!",
+"Say what you need to say to each other! Now!",
+"Hurt isn't finished! Remember that when it happens!"
 ],
 "woman": [
 "I know what's coming. I'm still not turning back!",
 "I'll shout your name till you open your eyes!",
-"Look at me, all of you! Nobody dies today!"
+"Look at me, all of you! Nobody dies today!",
+"If it's me, don't cry! Get angry!",
+"I hate this! I want us all walking home!",
+"Whoever gets hurt, never give up! I'm begging you!",
+"I keep looking at your faces. I can't help it!",
+"I'd fight the whole lot alone to spare you!",
+"I'm frightened for you all! That's why I'm so loud!",
+"Who's going to be hurt? Not you! I won't allow it!"
 ]
 },
 "out/A hard quest | One of the hard ones on the board": {
@@ -365,24 +393,52 @@
 "man": [
 "Lean on me for this one! All your weight!",
 "My hands are itching! This is my kind of work!",
-"I won't waste this chance! I vow it!"
+"I won't waste this chance! I vow it!",
+"All those sore mornings of training were for this!",
+"I've got no excuse this time! I must be magnificent!",
+"Did you hear? They need what I can do!",
+"I was born for this! I'm burning up!",
+"Faster! My kind of job is waiting!",
+"I've been ablaze since they told me what this job needs!",
+"It may come easily to me! I'll still sweat for it!"
 ],
 "woman": [
 "This one's mine! I've sweated years for this!",
 "Send me in! I was made for this one!",
-"It suits me, so I'll work twice as fiercely!"
+"It suits me, so I'll work twice as fiercely!",
+"Everything I know, I'm using on this one!",
+"They laughed at how I train! This job needs it!",
+"I couldn't eat! This job's too perfect!",
+"Put the hardest part on me! I know how!",
+"I'd have wept if you'd gone without me!",
+"If I can't win this one, I'll never forgive myself!",
+"Finally, a job where I'm the right one!"
 ]
 },
 "out/It worries me | They're bad against this": {
 "man": [
 "They'll shrug off my best? I'm still bringing it!",
 "I can't beat these alone! Will you help me?",
-"What if all my strength isn't enough this time?"
+"What if all my strength isn't enough this time?",
+"Everything I'm good at is useless here! I'll find something else!",
+"I've never felt so small! Keep walking, legs!",
+"Don't send me back! Even if I'm no match!",
+"My best won't work? Then I'll use my worst!",
+"I hardly slept! I can't see how I'll beat them!",
+"I'm worried! There! Now let's go!",
+"Tell me the truth! Am I holding you back?"
 ],
 "woman": [
 "If it doesn't work, I'll try a hundred times more!",
 "It's wrong for me, and I hate that! I'm going!",
-"I'm afraid of being useless today. There, I said it!"
+"I'm afraid of being useless today. There, I said it!",
+"They picked the worst job for me! I won't give up!",
+"Guts, don't leave me now! I need you most here!",
+"If I'm struggling out there, say my name! Loudly!",
+"I'd choose any other job! I'm still not stopping!",
+"So I'm wrong for it! I'll be stubborn instead!",
+"Don't be kind about it! I'm the weak one this time!",
+"I want to be useful so badly! Why this job?"
 ]
 },
 "out/The client wants my skill | An odd job, just right for them": {
@@ -437,12 +493,26 @@
 "man": [
 "I can't swing a weapon, but I won't run!",
 "My trade won't save me out there! My spirit might!",
-"I can't fight, so I'll carry anyone who falls!"
+"I can't fight, so I'll carry anyone who falls!",
+"I've never won a brawl! This'll be my first!",
+"No training! All guts!",
+"I'm a worker, not a warrior! I'm still coming!",
+"Will you be ashamed of me if I miss? Tell me!",
+"My workmates think I'm mad to go into battle!",
+"I've worked hard all my life! I'll battle the same way!",
+"I don't know one fighting move! Point me at them!"
 ],
 "woman": [
 "All I know is my trade, and I'm not hiding!",
 "I've no battle skill, but I've got lungs! Charge!",
-"Don't say I should've stayed with my trade! I'll learn!"
+"Don't say I should've stayed with my trade! I'll learn!",
+"Which end of a battle do I start at? I'm serious!",
+"I've never been so scared! I've never walked so fast!",
+"Everyone here can fight but me! I'll catch up!",
+"My trade never made my blood pound like this!",
+"I'm no warrior! They'll have to knock me down twice!",
+"I need a battle cry! I've never had to have one!",
+"If I do it wrong, correct me! I've never fought before!"
 ]
 },
 "out/A job for my own people": {
@@ -1645,24 +1715,52 @@
 "man": [
 "Victory! My chest can hardly hold it!",
 "Was I brave enough? I have to be braver!",
-"My old rival should've seen us just now!"
+"My old rival should've seen us just now!",
+"We won! Who's coming with me to the next one?",
+"That's how it's done! With everything we've got!",
+"Did you feel that? We were one fist!",
+"I didn't back up one step! Not one!",
+"Won! Breathe, everyone! Then onwards!",
+"I had doubts at the start. I'm ashamed of them!",
+"They were strong! I respect them! We were stronger!"
 ],
 "woman": [
 "I swear I could go again right now!",
 "Does winning make anyone else want to cry?",
-"My blood's still boiling! Where's the next one?"
+"My blood's still boiling! Where's the next one?",
+"Guts won that! I felt it turn!",
+"Is everyone ready to go on? I am!",
+"I wish my old teacher had been standing here!",
+"Yes! Yes! That's the way!",
+"I got angry in there. I'm glad I did!",
+"I made mistakes! We won, and I'll still fix them!",
+"You were all so brave! I had to keep up!"
 ]
 },
 "after/Nobody was hurt": {
 "man": [
 "I'd trade a hundred medals for this! Nobody's hurt!",
 "All safe? Then my heart can burst in peace!",
-"No wounds at all! That's how comrades protect each other!"
+"No wounds at all! That's how comrades protect each other!",
+"Not one wound! Come here, all of you!",
+"We all watched each other's backs! It worked!",
+"Let's do it just like that every time! No wounds!",
+"Everyone's safe! I prayed for this! Out loud!",
+"Count our wounds! None! I'm bursting with pride!",
+"No one's hurt! This is why I get up every morning!",
+"All of you, unharmed! I've never loved a squad more!"
 ],
 "woman": [
 "Nobody fell! I could roar!",
 "I vowed nobody would bleed today, and nobody did!",
-"Look at us! This is the victory I wanted!"
+"Look at us! This is the victory I wanted!",
+"They couldn't touch us! Not one of us!",
+"No wounds! The healer can sleep tonight!",
+"I was so worried about you all! Look! Nothing!",
+"Not a scratch! That's what all our training's for!",
+"Stand up straight! Be proud! Nobody got hurt!",
+"Nobody's limping! Nobody! I can hardly believe it!",
+"We all came through clean! My eyes are stinging!"
 ]
 },
 "after/Over quickly": {
@@ -1693,36 +1791,78 @@
 "man": [
 "You're going to live, {n}! I've decided!",
 "Borrow my heart, {n}! It beats for two!",
-"Squeeze my arm, {n}! Harder! Show me you're in there!"
+"Squeeze my arm, {n}! Harder! Show me you're in there!",
+"Breathe, {n}! In! Out! With me!",
+"I'm not leaving this spot without you, {n}!",
+"You've got more guts than this wound, {n}!",
+"Stay, {n}! We've got so much left to do!",
+"{n}! Say something! Swear at me! Anything!",
+"I should've been faster, {n}! I'm here now!",
+"It's over, {n}! We're safe! You only have to live!"
 ],
 "woman": [
 "Never give up, {n}! I'm right here!",
 "Be angry, {n}! Be furious! Just stay alive!",
-"Can you hear me, {n}? Hold on to my voice!"
+"Can you hear me, {n}? Hold on to my voice!",
+"You're burning still, {n}! I can see it!",
+"Don't say goodbye, {n}! I won't listen!",
+"I'm crying on you, {n}! Wake up and complain!",
+"One more breath, {n}! Good! Now another!",
+"What are you going to do when you're well, {n}? Tell me!",
+"{n}, you stubborn thing! Be stubborn now!",
+"I've stopped the bleeding, {n}! You do the rest!"
 ]
 },
 "after/I got hurt": {
 "man": [
 "It hurts! Good! That means I'm alive!",
 "I could hear you battling on! How could I lie there?",
-"Patch me up, quickly! I'm not done!"
+"Patch me up, quickly! I'm not done!",
+"I went down! I got up! That's what counts!",
+"Is that my blood? I've got plenty more!",
+"I'm up! Did anyone else get hurt?",
+"They floored me! I respect that blow!",
+"My legs gave way! My guts didn't!",
+"I'm sorry I fell! I left you one short!",
+"It took all I had to stand up again!"
 ],
 "woman": [
 "The ground can't keep me!",
 "Down there, all I could think was, get up!",
-"I fell, and I'm furious! It won't happen twice!"
+"I fell, and I'm furious! It won't happen twice!",
+"I'm bleeding and I'm standing! Let's go!",
+"Ow! Ow! Right! I'm ready!",
+"They got me good! I'll learn from that one!",
+"I hated lying there while you did the work!",
+"Somebody tie this up tight! Tighter!",
+"I bit the dirt! It tasted awful! I'm back!",
+"Everything's spinning! I'm not sitting down!"
 ]
 },
 "after/It was very close | Nearly fell": {
 "man": [
 "So close! Keep hammering, heart! Keep hammering!",
 "I thought of all my promises. I couldn't go yet!",
-"Was that reckless? Be honest with me! I'll listen!"
+"Was that reckless? Be honest with me! I'll listen!",
+"One more blow and I'd have dropped! It never came!",
+"My knees buckled! I told them no!",
+"I had nothing left! Then I found a bit more!",
+"I leaned on pure guts just then! Nothing else!",
+"I nearly left you all! I'd never have forgiven myself!",
+"I bit my lip and stayed up! Only just!",
+"That nearly flattened me! My spirit caught me!"
 ],
 "woman": [
 "Not yet! I've too much still to do!",
 "They always said I'd burn out young. Not today!",
-"I was scared just now. I kept going anyway!"
+"I was scared just now. I kept going anyway!",
+"I nearly fell! Was anyone coming for me?",
+"Another moment and I was done for! Phew!",
+"One toe over the edge! I refused to go!",
+"I could have died, and I've never seen the sea!",
+"Air! Lovely air! I thought I'd had my last breath!",
+"I charged in too far! They very nearly dropped me!",
+"I owe the gods a candle! That almost felled me!"
 ]
 },
 "after/Barely standing | On their last strength": {
@@ -1741,24 +1881,52 @@
 "man": [
 "Their chief is beaten! Look at me, I'm crying!",
 "I was scared of their chief! I charged anyway, and won!",
-"Every one of you was in that blow! Their chief's down!"
+"Every one of you was in that blow! Their chief's down!",
+"Their leader fell! It's over! We can go home!",
+"Their leader never gave up either! I salute them!",
+"It's finished! Their leader's beaten! Hug me, somebody!",
+"One last swing for all of us! Their leader's done!",
+"They told me I'd never amount to much! I felled their leader!",
+"Is their leader really down? Did I really do it?",
+"Wait till our leader hears I beat theirs!"
 ],
 "woman": [
 "Their leader's down! We did what we swore to do!",
 "I put my whole soul into that last blow!",
-"It's done! Cheer so loud the fort hears us!"
+"It's done! Cheer so loud the fort hears us!",
+"I only got to their leader because of you lot!",
+"Their leader kept coming! So did I! I won!",
+"I was so tired! Then I saw their leader, and blazed!",
+"I got their leader! My old captain would weep!",
+"I went for their leader from the very first step!",
+"Who taught their leader to battle like that? I nearly lost!",
+"I knocked their leader down! Me, the one they called too reckless!"
 ]
 },
 "after/Torv did most of it": {
 "man": [
 "You shone, {n}! I'm going to catch up!",
 "How do you train, {n}? I'll join you at dawn!",
-"Lift {n} up high! They've earned it!"
+"Lift {n} up high! They've earned it!",
+"{n}, you were a storm! An absolute storm!",
+"Was there anyone left for me, {n}? I searched!",
+"I couldn't match you, {n}! It's driving me wild!",
+"{n} did my work and theirs! I'm humbled!",
+"You didn't stop, {n}! Not for a moment! Guts!",
+"I'm proud to stand next to you, {n}!",
+"Shake my hand, {n}! You won that for us!"
 ],
 "woman": [
 "Did you see {n}? That's how I want to live!",
 "I'm in awe of you, {n}! I mean it!",
-"What spirit, {n}! I'm burning up just from watching!"
+"What spirit, {n}! I'm burning up just from watching!",
+"{n}, next time I'm keeping pace with you! I vow it!",
+"That was nearly all {n}! Where do they find it?",
+"{n} tore right through them! I've got gooseflesh!",
+"I have to work harder! {n} just showed me!",
+"Drink something, {n}! You did the work of five!",
+"Did I help you at all, {n}? Tell me straight!",
+"{n} never let up! That's a blazing spirit!"
 ]
 },
 "after/Torv felled one after another": {
@@ -1813,12 +1981,26 @@
 "man": [
 "They stayed up after that! I nearly shouted bravo!",
 "A perfect hit, and I still didn't ease off!",
-"That should've dropped them! My blood was boiling!"
+"That should've dropped them! My blood was boiling!",
+"I'll remember that hit all my life! They barely wobbled!",
+"Everything was right about that hit! Everything! And they stayed up!",
+"My finest hit ever! I needed another one after it!",
+"Did you see that hit land? Did you see them stay standing?",
+"What a hit! My whole arm's singing! They just staggered!",
+"I struck true! They stayed up! My hat's off to them!",
+"Perfect! And they glared at me! What spirit!"
 ],
 "woman": [
 "Perfect, and still not enough? I'll practise all night!",
 "Why didn't they fall? I must get stronger!",
-"I hit them dead on! What was holding them up?"
+"I hit them dead on! What was holding them up?",
+"What a hit! And they still wanted more!",
+"It was perfect! They should've flown!",
+"I put all of me into that hit! They stayed up!",
+"They didn't fall? Then I'll hit twice as hard!",
+"My hit was perfect! Their stubbornness was too!",
+"I cheered my own hit! Too soon! They were still up!",
+"It landed just as I'd dreamed! Why were they still standing?"
 ]
 },
 "after/Worn down at last | Poison, fire or bleeding did it": {
@@ -1909,24 +2091,52 @@
 "man": [
 "Go! I'm at the back! Nobody gets past me!",
 "We'll be back! Hear me? We'll be back!",
-"Stay alive! That's all I ask! Run!"
+"Stay alive! That's all I ask! Run!",
+"Run! I'll carry anyone who can't!",
+"Drop what's heavy! Keep your courage! Run!",
+"We live, we train, we return! Now move!",
+"Faster! You've got more in you! I know it!",
+"It's my fault! Blame me later! Run!",
+"They've beaten us! They haven't broken us! Run!",
+"Cry while you run! I am! Just don't stop!"
 ],
 "woman": [
 "Nobody falls behind! I'll drag you if I must!",
 "This isn't giving up! Run with all your strength!",
-"Be ashamed later! Right now, move your legs!"
+"Be ashamed later! Right now, move your legs!",
+"Go, go, go! Don't you dare stop!",
+"I've never run from anything! Oh, this burns!",
+"Lungs bursting? Mine too! Keep running!",
+"Is everybody here? Call out! Keep moving!",
+"I'll settle this with them one day! Run!",
+"It takes guts to run! Go!",
+"I want to turn round! Don't let me!"
 ]
 },
 "home/A good quest": {
 "man": [
 "I'm crying! Look at us! We won, and we're all right!",
 "My voice is gone! That's how hard we won!",
-"We won! I dreamed of a squad like this!"
+"We won! I dreamed of a squad like this!",
+"We did it! And everybody's still standing!",
+"I hugged everyone! I'm going round again!",
+"That's guts for you! Hardly a scratch on us!",
+"We won! I can't feel my legs! Wonderful!",
+"I was so afraid for them! And we're all fine!",
+"Victory! And nobody needs carrying!",
+"I'll remember this win when I'm old and creaky!"
 ],
 "woman": [
 "Not one of us gave up! I'm so proud!",
 "Won it! All of us! Together!",
-"Open a window! I'm going to shout that we won!"
+"Open a window! I'm going to shout that we won!",
+"We won! My blood's still roaring!",
+"Everyone's safe! My knees have just gone!",
+"Did you see how we moved? Like one person!",
+"We won, leader! You believed in us!",
+"Guts! Guts! Guts! We won!",
+"They said I'd burn out! I've just won!",
+"No bad wounds and a win! I'm going to burst!"
 ]
 },
 "home/We won, but it cost us": {
@@ -1945,12 +2155,26 @@
 "man": [
 "We lost. I'm off to train until I drop!",
 "I'm crying because we lost! I'm not ashamed of it!",
-"I promised you a win. I'm sorry!"
+"I promised you a win. I'm sorry!",
+"I had more in me! Why didn't I use it?",
+"Leader, be angry with me! I can take it!",
+"We lost... My legs wanted to go on!",
+"I looked back the whole way home. It's not finished!",
+"Chins up! We're beaten, not broken!",
+"I can't eat. Not after losing like that!",
+"I've lost before! It hurts just as much!"
 ],
 "woman": [
 "We lost. Send me back! Tonight!",
 "My word was on that job. It burns!",
-"It's not over! I refuse!"
+"It's not over! I refuse!",
+"I don't know how to lose quietly! I'm furious!",
+"We failed! Nobody dare say it was bad luck!",
+"Don't comfort me! Train with me!",
+"I'll remember this one every morning when I wake!",
+"We lost, but not one of you ran! Thank you!",
+"Get some rest, all of you! Then we try harder!",
+"It stings! Good! I want it to sting!"
 ]
 },
 "home/We turned back in time": {
@@ -2029,60 +2253,130 @@
 "man": [
 "{n} did the work of the entire squad! Cheer, you lot!",
 "You did my share too, {n}! I'll earn it back!",
-"Show me how you fought like that, {n}! Tonight!"
+"Show me how you fought like that, {n}! Tonight!",
+"I'm jealous, {n}! Burning with it! You were magnificent!",
+"{n} never slowed down! Not once! I watched!",
+"From now on, {n}, you're my rival!",
+"{n} fought and fought! That's real guts!",
+"I'm training with {n} from now on! Every morning!",
+"{n} faced nearly all of them! I've found my hero!",
+"My pride's in pieces, {n}! You beat so many! Thank you!"
 ],
 "woman": [
 "{n}, you fought like ten! I'm burning to match it!",
 "Next job, {n}, I take half the enemies! I vow it!",
-"I kept running to catch up! {n} just kept winning!"
+"I kept running to catch up! {n} just kept winning!",
+"{n} won this one! I only helped!",
+"Don't you ever get tired, {n}? Tell me your secret!",
+"{n} hardly stopped for breath! I've got so far to go!",
+"You carried that battle, {n}! Let me carry your things!",
+"I thought I was fierce! Then I saw {n} fight!",
+"You needn't do it all, {n}! Trust me with more!",
+"{n}, I'm going to beat you one day! Honestly!"
 ]
 },
 "home/Torv took the blows for us": {
 "man": [
 "My chest is bursting, {n}! You took that for us!",
 "Thump me, {n}! I let you take all those blows!",
-"{n} got hit for us, and I could only yell!"
+"{n} got hit for us, and I could only yell!",
+"Why didn't you duck, {n}? You brave, brave fool!",
+"{n} wouldn't step aside! Not for anything! What guts!",
+"I owe you my skin, {n}! I'll repay you!",
+"That should have been me in front, {n}! I'm sorry!",
+"They kept hitting {n}, and {n} kept standing!",
+"You put yourself in front of me, {n}! I'm not worthy!",
+"Everybody bow to {n}! They were hurt in our place!"
 ],
 "woman": [
 "{n} was our wall! What courage!",
 "Save some blows for me, {n}! I can take them!",
-"You took all that for us, {n}! I'll never forget!"
+"You took all that for us, {n}! I'll never forget!",
+"I begged {n} to get back! They wouldn't budge!",
+"Bring {n} the softest pillow in the fort! Run!",
+"I want to be as brave as {n}! I mean it!",
+"{n} bled so we wouldn't! Remember that, all of you!",
+"I'll train until you never have to shield me, {n}!",
+"Who takes blows for friends like that? {n} does! Guts!",
+"I cried the whole way home, {n}! You shielded us all!"
 ]
 },
 "home/What a moment Torv had": {
 "man": [
 "Goosebumps, {n}! All up my arms! What you did out there!",
 "I saw what {n} did, and I wept! Proudly!",
-"Get up on my shoulders, {n}! After that, you've earned it!"
+"Get up on my shoulders, {n}! After that, you've earned it!",
+"I forgot to breathe, {n}! I actually forgot!",
+"{n}! I didn't know a person could do that!",
+"I won't sleep, {n}! I'll be seeing it all night!",
+"One moment like {n}'s! That's all I want in life!",
+"What were you thinking, {n}, right when you did it?",
+"Guts! Pure guts! Nobody else would've dared, {n}!",
+"Leader, you missed it! {n} was unbelievable!"
 ],
 "woman": [
 "{n}! Where have you been hiding that?",
 "I want songs about what {n} did out there!",
-"That's it, {n}! That's what a blazing soul looks like!"
+"That's it, {n}! That's what a blazing soul looks like!",
+"Do that again, {n}! I have to see it again!",
+"{n} did the impossible! Right in front of me!",
+"I'm still shaking, {n}! That was glorious!",
+"I grabbed a total stranger and pointed at {n}!",
+"{n}, you set me on fire out there!",
+"I thought I knew what courage was! Then {n} did that!",
+"My hair stood on end, {n}! What a thing to do!"
 ]
 },
 "home/I'm hurt": {
 "man": [
 "I'm bleeding! It's nothing! All right, it's something! Bandages!",
 "Stitches? Go on! I'll sing right through them!",
-"I need mending! My heart's fine, it's the rest of me!"
+"I need mending! My heart's fine, it's the rest of me!",
+"Healer! Do your worst! I won't flinch!",
+"I walked home on guts alone! Now I need a healer!",
+"How soon can I train again, healer? Tomorrow?",
+"I'm hurt, and I'd do it all again!",
+"It burns like a forge! Where's the healer?",
+"Make me strong again, healer! I've got vows to keep!",
+"I can bear the pain! I can't bear lying in bed!"
 ],
 "woman": [
 "Patch me up, healer! I'm going back out!",
 "I'll walk to the healer. Walk! Nobody carry me!",
-"It hurts! Good! I'm alive! Healer!"
+"It hurts! Good! I'm alive! Healer!",
+"Is the healer in? Quickly! I'm losing blood!",
+"Tell me the truth, healer! How bad is it?",
+"It's deep! I'm not afraid! Well, a bit!",
+"I'm wounded! Don't anybody dare pity me!",
+"Healer! Mend me fast! The others need me!",
+"I won't faint! I won't! Get the healer!",
+"Sew me up, healer! I'll bite on something!"
 ]
 },
 "home/Torv is hurt": {
 "man": [
 "Hold on, {n}! Look at me! Help is coming!",
 "I'll sit by your bed till you're mended, {n}! I promise!",
-"Where do you need me, {n}? Bandages? Water? I'll run!"
+"Where do you need me, {n}? Bandages? Water? I'll run!",
+"Out of the way! {n} is wounded! Out of the way!",
+"You made it home, {n}! Now make it through this!",
+"Wake the healer! Break the door down! {n}'s hurt!",
+"{n} never complained once on the road! Help them!",
+"Why {n}? Why couldn't it have been me?",
+"{n}'s got the guts to beat this! I know it!",
+"{n} is bleeding badly! Clear a bed! Boil some water!"
 ],
 "woman": [
 "Don't you give up, {n}! The healer will mend you!",
 "Get angry, {n}! Angry at that wound! Beat it!",
-"Save {n}, healer! I'm begging you! Save them!"
+"Save {n}, healer! I'm begging you! Save them!",
+"Healer! Where's the healer? {n} is bleeding!",
+"Almost there, {n}! The healer's just ahead! Don't stop!",
+"{n} needs help this minute! I'll fetch whatever it takes!",
+"I'm not eating or sleeping until {n} is mended!",
+"You'll be back on your feet, {n}! I'll help you train!",
+"Tell me what to do, healer! {n} can't wait!",
+"You've beaten worse than this, {n}! Show the healer!"
 ]
 },
 "home/I nearly died": {
@@ -2113,12 +2407,26 @@
 "man": [
 "Full pay! I'd have done it for the cause alone!",
 "All of it! My old mates said mercenaries go hungry! Ha!",
-"Full pay! Supper's on me! Eat like you fought!"
+"Full pay! Supper's on me! Eat like you fought!",
+"Every last coin! I nearly kissed the client!",
+"Full pay! That's what guts are worth!",
+"Count it again! I want to hear it all!",
+"The whole sum! They believed in us!",
+"All the pay! We didn't waste one drop of sweat!",
+"Leader, it's all there! I guarded it like a dragon!",
+"We earned the lot! I'm so proud I could weep!"
 ],
 "woman": [
 "The whole pay! They kept their word! I respect that!",
 "All of it? Then I'll work twice as fiercely!",
-"Full pay! We earned that with sweat!"
+"Full pay! We earned that with sweat!",
+"Not a coin missing! I looked them in the eye!",
+"The whole purse! I ran home with it!",
+"They didn't haggle! They saw how hard we worked!",
+"All of it, leader! Here! I'm trembling!",
+"I've never earned so much! I'll deserve it, I vow!",
+"Full pay! Nobody can call us amateurs now!",
+"They paid every coin! I shook their hand too hard!"
 ]
 },
 "home/Part of the pay": {
@@ -3827,6 +4135,88 @@
 "Slow down, they said. In our name? Never!",
 "I had them all yelling guts before breakfast!",
 "Anyone can hire me! Only this company has my soul!"
+]
+},
+"skill/own-page | On their own page, whatever they are good at": {
+"man": [
+"You look tired! Take some of my fire!",
+"I was told to relax. I'm trying my hardest!",
+"Do you ever doubt me? Say it to my face!",
+"I've made a new vow! Want to hear it?",
+"Leader! I'd follow you anywhere!",
+"I owe somebody an apology. I'm working up the guts!",
+"What do you believe in, leader? With your whole soul?"
+],
+"woman": [
+"What did you dream of, before all this? Tell me!",
+"I believe in you! I don't say it enough!",
+"They'll sing about this company one day! I'm certain!",
+"I can't do anything by halves. Does it bother you?",
+"Guts, leader! Have you got yours?",
+"I've decided to be braver than I was yesterday!",
+"Tell me one thing I do badly! I'll conquer it!"
+]
+},
+"skill/put-to-work | The leader gives them a job, whichever it is": {
+"man": [
+"You won't find one corner done by halves!",
+"Guts! Where do I begin?",
+"My hands are shaking! That's how much I want this!",
+"It'll be done! I vow it!",
+"I'm going to love this job! I've decided!",
+"Right! Nobody talk to me until it's finished!",
+"My blood's up! Where do they need me?"
+],
+"woman": [
+"I'm on fire already! Let me at it!",
+"You trusted me with this. I won't forget it!",
+"First one there, last one out! That'll be me!",
+"If I look tired, don't you dare stop me!",
+"One deep breath... Right! Here I go!",
+"I used to leave things half done. Never again!",
+"I'll put my name to this work! Proudly!"
+]
+},
+"skill/sent-on-a-quest | Put in the squad, whatever they are good at": {
+"man": [
+"Me? Yes! A thousand times yes!",
+"When do we leave? Now? Say now!",
+"My knees are shaking! I'm going anyway!",
+"I've got guts enough for the whole squad!",
+"Back home they said I'd never go anywhere. Ha!",
+"I'll make you proud out there! That's my vow!",
+"You believe in me that much? I'm going to cry!"
+],
+"woman": [
+"You saw it in me! I knew you would!",
+"My guts are packed! What else do I need?",
+"However hard it gets, I won't turn back!",
+"If somebody's courage runs out there, they can have mine!",
+"Who else is going? I want to shake their hands!",
+"I wanted this so badly I couldn't ask!",
+"I'll come back on my own two feet! Count on it!"
+]
+},
+"skill/everyday-remark | Now and then, in the fort": {
+"man": [
+"Somebody thanked me! I nearly burst into tears!",
+"I can't whisper! I've tried for years!",
+"Ten more laps before bed! No, twenty!",
+"There was a spider in my bed. I stood my ground!",
+"This is my home! I'd burn to ashes for it!",
+"I hummed one song all day. With real passion!",
+"I still blush about a speech I made once. Terrible!",
+"I've forgiven an old enemy! It nearly killed me!"
+],
+"woman": [
+"I said sorry first! That took guts!",
+"They told me to be sensible. I lasted an hour!",
+"I'm going to see the sea! I've decided!",
+"Is anybody else this excited about tomorrow?",
+"I gave up once, years ago. It still burns!",
+"These people! I'd walk through fire for every one!",
+"Who said it can't be done? Who?",
+"I can't read sad books! I argue with them!"
 ]
 }
 },

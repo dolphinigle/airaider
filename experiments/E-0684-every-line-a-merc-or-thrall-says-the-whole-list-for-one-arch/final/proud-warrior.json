@@ -305,12 +305,26 @@
 "man": [
 "Expect hard blows. Answer every one.",
 "Who here has yet to bleed? Stay beside me.",
-"Do not hide a wound out of pride. I have."
+"Do not hide a wound out of pride. I have.",
+"It may be a hard one. I confess I'm glad.",
+"If I'm struck down, do not break the line for me.",
+"They may hurt us. They will not see us run.",
+"If they hurt you, curse them loudly. There's no shame in it.",
+"Eat something on the way. These will test your strength.",
+"Danger, at last. My heart is pounding.",
+"It could be dangerous. Let the quickest watch over the slowest."
 ],
 "woman": [
 "Are you rested? Tell me truthfully. It may turn rough.",
 "Watch their feet. A hard blow starts there.",
-"I have scars from gentler jobs than this."
+"I have scars from gentler jobs than this.",
+"This could be a hard one. Walk taller, all of you.",
+"Someone could be hurt. Nobody takes a blow for my sake.",
+"I like a dangerous job. I do not like risking you.",
+"Call out if they hurt you. I will come.",
+"Before hard jobs, my people touch foreheads. Who will join me?",
+"It could be dangerous. Has anybody doubts? Speak without shame.",
+"If one of us is hurt, leave that enemy to me."
 ]
 },
 "out/Somebody will likely get hurt": {
@@ -329,12 +343,26 @@
 "man": [
 "Whose blood will it be? I hate not knowing.",
 "Go down, and nobody touches you while I breathe.",
-"You all know the price, yet you came. I honour that."
+"You all know the price, yet you came. I honour that.",
+"One of us will be hurt. Let it be me.",
+"I cannot guard all of you. That troubles me.",
+"If I'm the one who falls, finish the job first.",
+"If I cry out when they hit me, forget you heard.",
+"My stomach is in a knot. One of you will be hurt.",
+"Somebody will fall today. I will not hear them called weak.",
+"We'll pay for this in blood, and still we march. I'm proud."
 ],
 "woman": [
 "Nobody abandons the wounded. Swear it to me.",
 "Which of you is afraid to bleed? Walk with me.",
-"One of us will fall. I have never grown used to that."
+"One of us will fall. I have never grown used to that.",
+"Someone will be hit today. I'll make sure I am nearest.",
+"If I'm the one hurt, no weeping. Sing something instead.",
+"We know one of us will fall. Have you made your peace?",
+"Someone will be wounded. I will find out who did it.",
+"Let me walk beside each of you. One will be hurt.",
+"One of you will be hurt. I'm angry about it already.",
+"Why must it cost us blood? I keep asking myself."
 ]
 },
 "out/A hard quest | One of the hard ones on the board": {
@@ -365,24 +393,52 @@
 "man": [
 "All my years of practice were for a job like this.",
 "Judge me by this one. I ask no allowance.",
-"They will wish I had stayed home."
+"They will wish I had stayed home.",
+"They need somebody exactly like me. I am honoured.",
+"For a job like this, I left home. I'm ready.",
+"If I fail at this one, I have no excuse.",
+"I wish my old rival could watch. This job suits me.",
+"I know how this is done. Ask me before you rush in.",
+"This suits me almost too well. I hope they make it difficult.",
+"Yes, I'm proud today. They need what I can do."
 ],
 "woman": [
 "They said this skill was wasted on me. Look now.",
 "Ask me anything about this work. I know it well.",
-"Let me go in ahead. I was made for this one."
+"Let me go in ahead. I was made for this one.",
+"My whole body is awake. I trained for exactly this.",
+"Follow my example on this one. I do not say that lightly.",
+"I hoped for this very job. I was too proud to ask.",
+"This is where I am strongest. I owe you my best.",
+"Do not spare me today. I am the right one for it.",
+"It suits me, they say. I still won't take it lightly.",
+"A job for my very skills! I'd have resented staying home."
 ]
 },
 "out/It worries me | They're bad against this": {
 "man": [
 "I may owe you all a debt after this.",
 "How do I beat what shrugs off my blows?",
-"If I am useless there, say it to my face."
+"If I am useless there, say it to my face.",
+"The enemy has the advantage over me. I never liked easy odds.",
+"I'm the wrong one for this. I gave my word regardless.",
+"If I cannot hurt them, I will at least hold their attention.",
+"Who has beaten their kind before? I cannot see how I will.",
+"I do not fear them. I fear being a burden to you.",
+"It's a bad match for me. I slept poorly over it.",
+"My strength won't help here. Must I stoop to tricks?"
 ],
 "woman": [
 "I am wrong for this one. I will not pretend.",
 "Which of you can hurt them? I will cover your back.",
-"They will laugh at my blows. I must endure it."
+"They will laugh at my blows. I must endure it.",
+"I hate this. They are strong exactly where I am strong.",
+"Nobody would blame me for refusing this one. I would.",
+"Don't say it will be fine. This job is wrong for me.",
+"I have lost to their like before. I have not forgotten.",
+"They have the better of me here. I may look foolish.",
+"How do I keep my oath with the wrong skills?",
+"If you see a weakness in them, shout. I see none."
 ]
 },
 "out/The client wants my skill | An odd job, just right for them": {
@@ -437,12 +493,26 @@
 "man": [
 "I know a trade, not combat. Do not call me warrior.",
 "How does one strike properly? Show me slowly.",
-"I have not earned a place in battle. Teach me."
+"I have not earned a place in battle. Teach me.",
+"If I freeze in front of the enemy, shout my name.",
+"My hands know work, not war. Today they must learn.",
+"I was never trained for this. My oath brings me anyway.",
+"Where does a beginner look? At their eyes, or their hands?",
+"At home I watched the warriors train. I never dared to ask.",
+"I have no training. You have my word instead.",
+"I am new to combat. Correct me, even before the enemy."
 ],
 "woman": [
 "I have never struck a soul. My mouth is dry.",
 "Be hard with me. I want to learn combat properly.",
-"In my trade, I am good. In battle, I am nothing."
+"In my trade, I am good. In battle, I am nothing.",
+"Today I meet my first enemy. Do I bow?",
+"I never trained for war. I envy those of you who did.",
+"Will a true warrior be insulted to face a beginner?",
+"I have never faced an enemy. My knees shake, but they obey.",
+"In combat I am the least of you. I dislike it.",
+"Will you be ashamed of me out there? I've never seen combat.",
+"I never wished for a weak foe before. Today, untrained, I do."
 ]
 },
 "out/A job for my own people": {
@@ -1645,24 +1715,52 @@
 "man": [
 "Pay them their respect, then we move on.",
 "Did any of them impress you? One nearly impressed me.",
-"Somewhere ahead, I hope, is one who can truly test me."
+"Somewhere ahead, I hope, is one who can truly test me.",
+"No jeering. We have beaten them, and that is enough.",
+"We won. I was calmer than last time.",
+"Some of them were brave. I'll remember their faces.",
+"Over already? I had only just warmed up.",
+"You moved as one. I was proud to be among you.",
+"Was I too harsh with the last of them?",
+"Won! My ancestors can be pleased with that."
 ],
 "woman": [
 "Stand up straight. They lost to warriors, not to a rabble.",
 "Fairly won. I am satisfied.",
-"My second step was late. None of you saw. I did."
+"My second step was late. None of you saw. I did.",
+"Victory! Shout it with me, so the next ones hear.",
+"They should have yielded sooner. I'd have let them.",
+"We won. I'd like a moment of silence for them.",
+"Who shouted that war cry? It stirred me.",
+"Beaten, all of them. I feel ten years younger.",
+"I swore we would win here. That oath is kept.",
+"One of them cursed me beautifully. I shall remember it."
 ]
 },
 "after/Nobody was hurt": {
 "man": [
 "Not one of us bled. Was that skill, or luck?",
 "Look again. Proud people hide their wounds. I do.",
-"I came home unmarked once. My brother called me a liar."
+"I came home unmarked once. My brother called me a liar.",
+"Not one of you is hurt. I can unclench my jaw.",
+"Untouched, all of us. Be as careful next time.",
+"Nobody hurt. You guarded each other well. I saw it.",
+"Is it wrong to want one small bruise? We're all untouched.",
+"All of us whole! I could embrace the lot of you.",
+"Not one blow landed on us. What did they train for?",
+"I offered them a fair chance to hit me. Nobody did."
 ],
 "woman": [
 "Did they go easy on us? I must know.",
 "All of you unhurt. I am prouder of that than of winning.",
-"No new scar for me. I remember who gave me each one."
+"No new scar for me. I remember who gave me each one.",
+"They could not touch us. Remember how that felt.",
+"I feared for you all, and for nothing. Not one scratch!",
+"Nobody bled. I have never won so cleanly before.",
+"Unhurt, all of you? Let me hear it from each one.",
+"Not a scratch on us. I am almost embarrassed for them.",
+"I was braced for a blow. It never came, for any of us.",
+"We're all unhurt. Let me enjoy this a little longer."
 ]
 },
 "after/Over quickly": {
@@ -1693,36 +1791,78 @@
 "man": [
 "You did not yield to them, {n}. Do not yield now.",
 "Hold on to my arm, {n}. There is no shame in it.",
-"Recover, {n}. I would hate to spar without you."
+"Recover, {n}. I would hate to spar without you.",
+"Look at me, {n}. It is over. You can rest now.",
+"You are not dying here, {n}. I forbid it.",
+"Curse at me if it helps, {n}. Just stay awake.",
+"{n}, on my honour, I will get you home.",
+"Breathe slowly, {n}. I was struck down like this myself.",
+"They will not touch you again, {n}. I am here.",
+"Can you hear me, {n}? Answer me, warrior."
 ],
 "woman": [
 "Be angry, {n}. Anger will hold you here.",
 "You fell bravely, {n}. Everyone will hear that from me.",
-"Does it hurt, {n}? Say so. I will think no less."
+"Does it hurt, {n}? Say so. I will think no less.",
+"Don't you dare say farewell to me, {n}.",
+"Are you cold, {n}? Take my warmth. I have plenty.",
+"My people have a song for the wounded, {n}. Listen to me.",
+"Hold still, {n}. I must bind this tightly. Hate me later.",
+"I will carry you myself, {n}. I'd trust nobody else with it.",
+"Who will I argue with if you leave us, {n}? Stay.",
+"Where is that stubborn pride of yours, {n}? I need it now."
 ]
 },
 "after/I got hurt": {
 "man": [
 "They earned that. I left myself open.",
 "I went down like a recruit. My old teacher would be furious.",
-"Did I give ground when they struck me? Tell me honestly."
+"Did I give ground when they struck me? Tell me honestly.",
+"I am up. Nobody needs to hold me.",
+"It hurts to breathe. I can still walk with you.",
+"A fine blow, that. I was down before I saw it.",
+"I thought of home when I fell. That surprised me.",
+"Don't slow down for my wound. I would hate that.",
+"I fell in front of all of you. That burns worse than the wound.",
+"Bind this wound for me. I'd rather not look at it."
 ],
 "woman": [
 "Do not soften your voices. I was knocked down, not broken.",
 "Which of them felled me? I must know.",
-"I hated lying there while others did my share."
+"I hated lying there while others did my share.",
+"I fell. Did I at least fall facing them?",
+"Somebody put me on the ground. It has been years.",
+"This wound will leave a scar. I'll carry it proudly.",
+"I was frightened down there. I can say that to you.",
+"I'm bleeding, but I'm not finished. Lead on.",
+"Lying there, I was furious. I still am.",
+"They knocked me flat. I want to learn that blow."
 ]
 },
 "after/It was very close | Nearly fell": {
 "man": [
 "One of them almost had me. I salute them.",
 "So that is how near it comes. I was afraid.",
-"Almost beaten. I must mend my footwork."
+"Almost beaten. I must mend my footwork.",
+"I very nearly fell. I will light a candle tonight.",
+"Nearly felled! I have grown careless. That ends today.",
+"I've only been that near to falling twice before.",
+"Nearly beaten. I want to sit down, and I hate it.",
+"They nearly brought me down. I had underestimated them, to my shame.",
+"They had me on one knee. I have knelt to nobody before.",
+"It all went dark for a moment. Only my will held me up."
 ],
 "woman": [
 "My heart is pounding. I have missed that feeling.",
 "I was nearly finished, with my old rival still unanswered.",
-"I almost fell to that one. I would not have complained."
+"I almost fell to that one. I would not have complained.",
+"If I look that close to falling again, shout at me.",
+"I was almost down. Almost. Let us be exact.",
+"I was a breath from falling. I need a moment alone.",
+"Too close. I was proud, and I forgot to guard myself.",
+"It was so close that I began my death song.",
+"Am I still upright? Good. I truly wasn't sure.",
+"I was almost down, and too proud to call for you."
 ]
 },
 "after/Barely standing | On their last strength": {
@@ -1741,24 +1881,52 @@
 "man": [
 "Their chief fell by my hand. I owe them a grave.",
 "The chief was mine, and worth the whole journey.",
-"Tell it truly. Their chief was strong, and I was stronger."
+"Tell it truly. Their chief was strong, and I was stronger.",
+"Their leader is beaten. I have kept my oath to the client.",
+"Their leader would not yield to me. I admire that.",
+"I felled their leader. I'd like to sit beside them a moment.",
+"Write it down! I brought their leader down!",
+"You all opened the way to their leader. I only finished it.",
+"Nobody takes a trophy from their leader. I forbid it.",
+"I have waited years for a chief like that to face me."
 ],
 "woman": [
 "Their chief took me seriously. I am grateful for that.",
 "Cover their chief. I will not have them stared at.",
-"Their chief is down. Let the avengers come to me."
+"Their chief is down. Let the avengers come to me.",
+"What was their leader's name? I ought to know whom I beat.",
+"I beat their leader without tricks. I'm proud of that.",
+"I felled their chief. They deserved a better cause.",
+"Their leader fell to me. Call me champion, only for today.",
+"Their leader fell to me. I'll send word to their kin myself.",
+"I was afraid of their leader. I struck them down all the same.",
+"I challenged their leader aloud, and I won! I could sing!"
 ]
 },
 "after/Torv did most of it": {
 "man": [
 "The glory is yours, {n}. I only followed.",
 "Spar with me tomorrow, {n}. I must learn how you do it.",
-"I am in your debt, {n}, and I dislike debts."
+"I am in your debt, {n}, and I dislike debts.",
+"{n} went through them like a storm. I was glad to follow.",
+"You did most of it, {n}. Why aren't you boasting?",
+"If my people saw you today, {n}, they'd want you as chief.",
+"{n} did the most, and asks for no praise. Praise them anyway.",
+"I counted, {n}. You beat more of them than all of us.",
+"Are you even tired, {n}? You took on nearly all of them.",
+"I don't like being outdone. By {n}, I can bear it."
 ],
 "woman": [
 "Who taught you, {n}? I should like to bow to them.",
 "I did too little, {n}, and I know it.",
-"I have measured myself against {n}. I came up short."
+"I have measured myself against {n}. I came up short.",
+"I'm jealous, {n}. You had nearly all of them to yourself.",
+"Let {n} lead us on from here. They won this for us.",
+"You frightened them, {n}. By the end, they avoided you.",
+"Do you see what you did, {n}? You beat nearly all of them.",
+"I watched {n} take most of them. It was beautiful.",
+"You beat so many, {n}. My old captain would have wept with joy.",
+"I will call you champion, {n}, until I outdo you."
 ]
 },
 "after/Torv felled one after another": {
@@ -1813,12 +1981,26 @@
 "man": [
 "I have never struck truer. How did they bear it?",
 "They took my best and kept going. Remember them.",
-"I am not ashamed of that hit. Only amazed."
+"I am not ashamed of that hit. Only amazed.",
+"I struck perfectly. I wish my old teacher had seen it.",
+"That hit was everything I know. They kept their feet!",
+"My finest hit in years, and they would not fall.",
+"I waited for them to fall. They looked at me instead.",
+"Did you see that hit land? Was it as good as it felt?",
+"I must hit like that again. Exactly like that.",
+"Whoever taught them to take such a hit, I honour them."
 ],
 "woman": [
 "Perfect, and still they stood. I could have cheered them.",
 "What are they made of? That blow was flawless.",
-"Flawless, and not enough. I will lie awake over it."
+"Flawless, and not enough. I will lie awake over it.",
+"That hit was clean from start to finish. It made me happy.",
+"I felt that hit in my whole body. They must have too.",
+"Years of training went into that hit. It was worth it.",
+"Was something wrong with that hit? I can find nothing.",
+"I could not have hit better. I must grow stronger, then.",
+"For that one hit, I'd make this whole journey again.",
+"They made my best hit look small. I won't forgive it soon."
 ]
 },
 "after/Worn down at last | Poison, fire or bleeding did it": {
@@ -1909,24 +2091,52 @@
 "man": [
 "They have won this. Go, all of you!",
 "Go ahead of me! I shall be the last away.",
-"We are beaten. Live, and we shall repay them!"
+"We are beaten. Live, and we shall repay them!",
+"Drop what you carry and run! Pride can wait!",
+"Don't look back! I will do that for us!",
+"Run! I won't let you die for my honour!",
+"If you can't run, I'll carry you! Now go!",
+"It's lost! I hate it! Keep running!",
+"Do not stop for me! Run!",
+"They've beaten us! Save your breath and run!"
 ],
 "woman": [
 "Run! Let the shame be mine.",
 "I know when I am outmatched. Run!",
-"Turn and run! I hate this as much as you."
+"Turn and run! I hate this as much as you.",
+"No last charge! I forbid it! Run!",
+"It is no disgrace! Run, all of you!",
+"Let them laugh at our backs! Run!",
+"I'll answer to the leader for this! Go!",
+"We can't win! I won't waste your lives! Go!",
+"Remember their faces! We will meet again! Run!",
+"Throw me your pack and run! I'm strong enough for both!"
 ]
 },
 "home/A good quest": {
 "man": [
 "No one is badly hurt. They were beneath us.",
 "A clean victory. My old master would still find fault.",
-"Did any of them test you? None tested me."
+"Did any of them test you? None tested me.",
+"I saluted them after we won. One saluted back.",
+"Walk in slowly. Let the whole fort see us victorious.",
+"Our word to the client is kept, and we are whole.",
+"I brought bandages for you all. Gladly, I bring them back.",
+"Won, and no grave to dig. Tonight I can sleep.",
+"Open the gate wide! We won, and honourably.",
+"I wanted a harder victory. I'll be grateful for this one."
 ],
 "woman": [
 "You held your line well. I noticed, every one of you.",
 "Won already? I still have a duel left in me tonight.",
-"Did they hold back? I despise being spared."
+"Did they hold back? I despise being spared.",
+"We won cleanly. My people would sing for you all.",
+"We won! I shouted until I was hoarse. No shame in that.",
+"Must I be humble about it? We were splendid.",
+"They lost with dignity. I liked them for it.",
+"Your squad won, leader. I return them to you whole.",
+"I feel tall today. We won as warriors should.",
+"Our victory was swift. I hope they don't think us cruel."
 ]
 },
 "home/We won, but it cost us": {
@@ -1945,12 +2155,26 @@
 "man": [
 "We were beaten. I'll make no excuse for it.",
 "They earned that victory. I hate saying so.",
-"Do not console me. Tell me where I failed."
+"Do not console me. Tell me where I failed.",
+"We lost. Walk in with your heads up all the same.",
+"I broke my promise to the client. I'll say so in person.",
+"We all lost this. Let nobody blame one of us alone.",
+"No supper for me. We lost, and it sits in my throat.",
+"Who was it that beat me? I never learned their name.",
+"I was too sure of us. That is why we lost.",
+"How do I look anyone in the eye after this defeat?"
 ],
 "woman": [
 "We lost fairly. That is what stings.",
 "They were better. Which of you saw how they did it?",
-"At sixteen I sulked a month over a defeat. Allow me tonight."
+"At sixteen I sulked a month over a defeat. Allow me tonight.",
+"We left the job unfinished. I cannot sit still.",
+"I saluted them. They had beaten us, and it was due.",
+"You trusted me with this, and I failed. Say something harsh.",
+"Don't call it bad luck. We were beaten.",
+"We failed, and I'm ashamed. Let me walk alone a while.",
+"Train with me at dawn. I never want to lose like that again.",
+"I have never liked losing in front of friends. It burns."
 ]
 },
 "home/We turned back in time": {
@@ -2029,60 +2253,130 @@
 "man": [
 "You carried us, {n}. I don't like being carried.",
 "Count {n}'s blows, then mine. I'm ashamed of the difference.",
-"Rest your arms, {n}. Tomorrow I mean to match you."
+"Rest your arms, {n}. Tomorrow I mean to match you.",
+"{n}, most of this victory is yours. Take the best seat.",
+"{n} did the most. Let nobody claim otherwise.",
+"I was too slow today, {n}. You had to do my part.",
+"Walk in ahead of us, {n}. You did the most.",
+"I have a new rival. {n} beat nearly all of them.",
+"I'm proud and sour at the same time, {n}. You outdid me.",
+"You needn't face them all alone, {n}. Trust us with some."
 ],
 "woman": [
 "{n}, I was a spectator. Never let me do that again.",
 "{n} did a whole squad's work. Serve them the best cut.",
-"How do you keep going so long, {n}? I must learn."
+"How do you keep going so long, {n}? I must learn.",
+"{n}, I kept turning to help. You had finished already.",
+"Praise {n} first, leader. The rest of us did little.",
+"I thought I was the strongest here. Then {n} did nearly everything.",
+"Next to you I was second, {n}. I did not enjoy it.",
+"{n} faced nearly all of them. I bow to that.",
+"{n} should take some of my pay. They did my part.",
+"Who trained you, {n}? You hardly needed us out there."
 ]
 },
 "home/Torv took the blows for us": {
 "man": [
 "{n} took all that for us. That is courage.",
 "People expect me in front, {n}. You got there sooner.",
-"Rest, {n}. You took our blows, so I'll take your watch."
+"Rest, {n}. You took our blows, so I'll take your watch.",
+"Why did you take them all, {n}? Did you doubt me?",
+"I would swear an oath to somebody like you, {n}.",
+"So many blows, {n}. Don't be too proud for a healer.",
+"Ask anything of me, {n}. You were hit in our place.",
+"Make way for {n}! They were our shield.",
+"{n}, you shielded even me. I had to swallow my pride.",
+"You left no blow for the rest of us, {n}. I felt useless."
 ],
 "woman": [
 "Nobody shields me, {n}. You did. I'm not used to it.",
 "{n} did not step back. Not even one pace. I watched.",
-"I owe {n} for every blow they took. I will remember."
+"I owe {n} for every blow they took. I will remember.",
+"I was angry that you shielded me, {n}. I'm grateful now.",
+"{n} stepped between us and them. I have known few like that.",
+"Do those blows hurt, {n}? You may say so. I won't think less.",
+"I misjudged {n}. I never thought they would shield us like that.",
+"Leader, {n} shielded us all. I ask you to honour them.",
+"{n} shielded us as if we were kin. I am moved.",
+"While you shielded us, {n}, I went after whoever struck you."
 ]
 },
 "home/What a moment Torv had": {
 "man": [
 "I've seen champions who couldn't do that, {n}.",
 "Even the enemy must have admired that, {n}.",
-"I thought I knew your strength, {n}. I was wrong."
+"I thought I knew your strength, {n}. I was wrong.",
+"{n}, I stopped in the middle of it to admire you.",
+"What was that, {n}? I have no word for it.",
+"I'd cross a kingdom to see that again, {n}.",
+"After what I saw, {n}, I'm glad you're no enemy.",
+"{n} may call it nothing. Don't believe them. I saw it.",
+"Did you plan that, {n}, or did your heart just do it?",
+"Your deed should be carved in stone, {n}. I'll ask for it."
 ],
 "woman": [
 "They'll sing about that, {n}. I'll see they get it right.",
 "I'm jealous, {n}. I wanted a moment like that.",
-"Spar with me, {n}. I want to face what I saw."
+"Spar with me, {n}. I want to face what I saw.",
+"I have gooseflesh, {n}. What you did was magnificent.",
+"Be proud of that, {n}. Don't you dare be modest.",
+"I've seen a hundred duels. {n} still astonished me.",
+"How long have you hidden that from us, {n}?",
+"My people would name a mountain after you for that, {n}.",
+"When I'm old, {n}, I will still speak of what you did.",
+"Bow with me, all of you. {n} did something great today."
 ]
 },
 "home/I'm hurt": {
 "man": [
 "Fetch the healer. The enemy earned this one.",
 "Must I lie still for the healer? Then I shall.",
-"I'm wounded, and not too proud to ask for help."
+"I'm wounded, and not too proud to ask for help.",
+"I'm wounded. If anyone is worse off, healer, see them first.",
+"Do what you must, healer. I will not cry out.",
+"I can go no further. Bring the healer to me.",
+"Leave me the scar, healer. I want to remember this.",
+"Speak to me of brave deeds while the healer works.",
+"I hid this wound too long. That was foolish. Healer, please.",
+"Healer, I trust your hands. I don't say that often."
 ],
 "woman": [
 "I walked home on pride alone. It's run out. Healer!",
 "How long until I can train again, healer? The truth.",
-"I looked away for a moment. Now I need a healer."
+"I looked away for a moment. Now I need a healer.",
+"I bled for this job, and I don't regret it. Call the healer.",
+"Healer, be quick. I'm proud, but I'm not made of stone.",
+"I'd sooner face ten of them again than the healer.",
+"I will be a poor patient, healer. Forgive me now.",
+"Find me a healer, please. My strength is leaving me.",
+"Let me sit up, healer. I won't be treated lying down.",
+"Is the healer awake? I can't bear this much longer."
 ]
 },
 "home/Torv is hurt": {
 "man": [
 "Groan if you must, {n}. I'll think no less of you.",
 "Who wounded {n}? I have a debt to settle.",
-"You've proved your courage, {n}. Now let the healer help."
+"You've proved your courage, {n}. Now let the healer help.",
+"I brought {n} home as fast as I could. Healer, hurry.",
+"That wound should have been on me, {n}. I'm sorry.",
+"Healer, spare nothing for {n}. I'll pay whatever it costs.",
+"I'll do your work until you're healed, {n}. You have my word.",
+"I can bear my own wounds. Seeing {n} hurt, I cannot.",
+"Obey the healer, {n}, as you would obey a captain.",
+"{n} is wounded. Wake the healer, and blame me for the noise."
 ],
 "woman": [
 "Healer! {n} stood their ground, and it cost them.",
 "Let yourself be carried, {n}. There's no shame in it.",
-"Is it deep, {n}? Don't play the hero with me."
+"Is it deep, {n}? Don't play the hero with me.",
+"{n} came home with that wound. I've rarely seen such will. Healer!",
+"Will {n} heal fully? Answer me, healer.",
+"I'm not angry with you, {n}. I'm angry that you're hurt.",
+"Show the healer all of it, {n}. Hide nothing out of pride.",
+"Nobody will see you weep, {n}. I'll send them away.",
+"{n} is wounded. I swore to bring them back unharmed.",
+"You'll be strong again, {n}. I'll train with you until you are."
 ]
 },
 "home/I nearly died": {
@@ -2113,12 +2407,26 @@
 "man": [
 "Full pay. The client is a person of honour.",
 "Every coin was earned. I can take my share proudly.",
-"They paid all they owed. I'd serve them again."
+"They paid all they owed. I'd serve them again.",
+"Full pay. I have a debt to clear with my share.",
+"They counted it all out before us, openly. I liked that.",
+"The client paid all they promised. I shook their hand for it.",
+"All of it, without an argument! I had prepared a speech.",
+"Full pay. Divide it evenly, I want no more than the rest.",
+"The whole sum. Count it again, leader. I want no doubt.",
+"They paid everything. Did we do enough for so much?"
 ],
 "woman": [
 "All the pay! I'll put mine towards a warhorse.",
 "Would they hire us again? I like a client who doesn't haggle.",
-"The full sum. They know what a warrior is worth."
+"The full sum. They know what a warrior is worth.",
+"Paid to the last coin. I'd half expected an insult.",
+"Here is the full pay, leader. Not a coin has strayed.",
+"Full pay! I shall buy my old rival a feast.",
+"I took the client for a cheat. They paid it all. I apologised.",
+"I dislike asking for money. This client paid it all unasked.",
+"All the pay. Now my dead can have a proper stone.",
+"Full pay for honest work. I'll hold my head high in town."
 ]
 },
 "home/Part of the pay": {
@@ -3827,6 +4135,88 @@
 "If they paid too much, I owe them another day.",
 "I carried this company's name among strangers. I carried it high.",
 "Being lent out stung my pride. Your trust healed it."
+]
+},
+"skill/own-page | On their own page, whatever they are good at": {
+"man": [
+"Is there a quarrel here that needs a fair judge?",
+"I owe the cook a favour. It weighs on me.",
+"Stand straighter. You lead us.",
+"Praise me less. Name my faults, I can bear it.",
+"I dreamt that I ran from a battle. I woke up furious.",
+"Have I ever broken my word to you? Be honest.",
+"Correct me if I offend. Your customs are still new to me."
+],
+"woman": [
+"Good, it's you. Ask something difficult of me.",
+"Who is the strongest here? Do not spare my pride.",
+"They whisper when I walk in. Let them say it aloud.",
+"My brother outran me all my youth. I want a rematch.",
+"Give me half your worries. I swore to stand beside you.",
+"I apologised badly yesterday. I will do it again, properly.",
+"Your enemies are mine now. Who are they?"
+]
+},
+"skill/put-to-work | The leader gives them a job, whichever it is": {
+"man": [
+"Who does this best here? I mean to surpass them.",
+"Check my work harshly. Anything less would insult me.",
+"If I do it badly, you will hear it from me first.",
+"At home the proudest warriors carried water. I can do this.",
+"No shortcuts. I would know, even if you did not.",
+"I hoped for a battle. But I serve where you need me.",
+"I have done humbler work for worse leaders. Gladly, then."
+],
+"woman": [
+"So be it. I leave nothing half done.",
+"You ask this of me? Then I am honoured.",
+"If somebody does it better, I will shake their hand.",
+"Give me the hardest part of it. I insist.",
+"I knew a champion who refused such work. I thought less of her.",
+"Do not send anyone to help me out of pity.",
+"I will start now. Idle, I feel like a guest here."
+]
+},
+"skill/sent-on-a-quest | Put in the squad, whatever they are good at": {
+"man": [
+"Whoever marches beside me, I will not leave them behind.",
+"If we must retreat, let me be the last to turn.",
+"May there be somebody better than me out there.",
+"No ambushes, I ask you. Let them see us coming.",
+"I have two debts here. I'll settle them before we go.",
+"Your name goes with me. I will carry it with honour.",
+"Who leads us out there? I will obey them as I obey you."
+],
+"woman": [
+"Did anybody else ask to go? I would hate to take their place.",
+"I shall sleep early. A worthy enemy deserves me rested.",
+"Out there, your word is my law. I swear it.",
+"If they surrender, nobody harms them. Agree to that.",
+"Good. My heart is beating faster already.",
+"At home they drummed when we marched out. I miss the drums.",
+"Promise me one thing. No lies about how we win."
+]
+},
+"skill/everyday-remark | Now and then, in the fort": {
+"man": [
+"I stepped aside for nobody today. Perhaps that was rude.",
+"I lost at cards, and fairly. I should congratulate them.",
+"Why cheat at draughts? Where is the joy in it?",
+"That old song makes me weep. Let them see it.",
+"I boasted at supper again. I should have stayed silent.",
+"As a boy I bowed to the biggest tree. It seemed fair.",
+"One day I'll meet my better. I hope I recognise them.",
+"An oath before breakfast. That was hasty of me."
+],
+"woman": [
+"Who took the blame for me? I will not have it.",
+"They named a goat after me at home. I was honoured.",
+"That was gossip. I should have walked away.",
+"I must learn to lose at games more quietly.",
+"Tonight I will speak the names of my dead aloud.",
+"Is it vain to want a song about me? A short one.",
+"I should nod less sternly. The new ones think I'm angry.",
+"No more excuses. I was late, and I will say so."
 ]
 }
 },
