@@ -398,6 +398,7 @@ The quest's watched screen with its interface, for v6, accepted as the final con
 | `screens/midquest-13-envoy-speaks.jpg`, and `-kingdom`, `-empire`, `-isles` | A faction quest's start: its envoy speaks (pt 3403; the envoys' own sprites and no horse, pt 3677; a merc answers, pt 3712): notes below. |
 | `screens/midquest-14-blood-moon.jpg` | A quest under a condition: Blood Moon (pt 3403): notes below. |
 | `screens/midquest-15-dread-fog.jpg` | The same: Dread Fog (pt 3403): notes below. |
+| `screens/midquest-17-combat-start.jpg` | A fight begins (pt 4336; "just do it", not looked at yet): two swords fly in and clash over the stage, "Combat Start!" on the red ribbon of Quest Complete; 1.3 seconds, with sound; timing and pieces in [E-0788](../../experiments/E-0788-combat-start-two-swords-cross-over-the-stage-as-a-fight-begi/README.md). |
 
 **The fight bars** (pts 787, 780, 4151; accepted, pt 4152: `screens/midquest-16-attack-bars.jpg`)**:** under each fighter's health bar a thin gold bar that fills until their next attack and flashes white when they strike; a shield as a blue end of the health bar, on the stage and in the panel; the XP a check gives, beside its result.
 

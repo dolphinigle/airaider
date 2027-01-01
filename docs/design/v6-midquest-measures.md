@@ -25,6 +25,7 @@ Read off `screens/midquest-1` to `-11` and `-16` on 1 January 2027, after the de
 
 ## The moments
 
+- **A fight begins (17, point 4336):** two swords cross over the stage, "Combat Start!" on the red ribbon, 1.3 seconds: pieces, numbers and a preview that moves: [E-0788](../../experiments/E-0788-combat-start-two-swords-cross-over-the-stage-as-a-fight-begi/README.md).
 - **The boss appears (3):** the stage goes dark blue and dim, squad and henchmen stay as shadows; the boss as a huge splash right of the middle, 790 px high with his own feet at y 880, a red glow and smoke behind him. Left, from x 275: a thin line; "Boss · Skeletons" 30 px, tan; his name 60 px, gold; a gold line with a laurel; his ability with a gold shield icon of 90 (name 42 px gold, its rule 26 px cream); under it each mod with a round icon of 86 (name 36, rule 26). At the bottom "Auto" and a gold line that runs out.
 - **The boss's own bar:** 820 x 34 in the middle at y 170, gold frame with pointed ends, dark red inside; his name on a red pointed ribbon over it.
 - **The killing blow, first held picture (4):** everything black and red: the room red light and black shadow, all figures nearly without colour, white edges; only who strikes and the strike itself in full colour; a burst of white and yellow at the blow, a golden ring of light around it, shards flying; white speed lines from the edges towards the blow.
