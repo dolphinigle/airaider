@@ -1,0 +1,160 @@
+[
+ {
+  "id": "e8225-1",
+  "fault": "The goblin shopkeeper, whom the story turns on, is missing from people; only the view hints at him.",
+  "set": {
+   "people": [
+    [
+     "the goblin shopkeeper behind his little counter",
+     "goblin",
+     "man",
+     "lean",
+     ""
+    ],
+    [
+     "the man with the open purse",
+     "easterner",
+     "man",
+     "hunk",
+     ""
+    ],
+    [
+     "the man eyeing the door",
+     "dragonkin",
+     "man",
+     "bara",
+     "crocodile, dark olive scales, a pale yellow belly, a heavy ridged tail"
+    ]
+   ]
+  },
+  "serious": 3
+ },
+ {
+  "id": "e8225-2",
+  "fault": "The goblin woman who keeps the shop is missing from people and from the whole plan.",
+  "set": {
+   "people": [
+    [
+     "the goblin woman behind her shop counter",
+     "goblin",
+     "woman",
+     "curvy",
+     ""
+    ],
+    [
+     "the woman pouring out coins",
+     "wolfkin",
+     "woman",
+     "voluptuous",
+     "wolf, long silver hair"
+    ],
+    [
+     "the woman with the drawn sword",
+     "orc",
+     "woman",
+     "toned",
+     ""
+    ]
+   ]
+  },
+  "serious": 4
+ },
+ {
+  "id": "e8225-3",
+  "fault": "The winking goblin woman behind the counter is missing from people and from the whole plan.",
+  "set": {
+   "people": [
+    [
+     "the winking goblin woman behind the counter",
+     "goblin",
+     "woman",
+     "curvy",
+     ""
+    ],
+    [
+     "the blushing man in armour",
+     "northerner",
+     "man",
+     "bara",
+     ""
+    ],
+    [
+     "the woman rolling her eyes",
+     "catfolk",
+     "woman",
+     "curvy",
+     "tiger, long orange hair"
+    ]
+   ]
+  },
+  "serious": 4
+ },
+ {
+  "id": "e8225-4",
+  "fault": "The goblin in the apron who sells from the cart is missing from people and from the whole plan.",
+  "set": {
+   "people": [
+    [
+     "the goblin in an apron beside his cart",
+     "goblin",
+     "man",
+     "lean",
+     ""
+    ],
+    [
+     "the woman reaching for the potion",
+     "southerner",
+     "woman",
+     "voluptuous",
+     ""
+    ],
+    [
+     "the man swallowing hard",
+     "wolfkin",
+     "man",
+     "hunk",
+     "black wolf"
+    ]
+   ]
+  },
+  "serious": 4
+ },
+ {
+  "id": "e8231-1",
+  "fault": "The ogre that the oldest hero beats with his walking stick is missing from people and from the whole plan.",
+  "set": {
+   "people": [
+    [
+     "the oldest hero, over eighty, swinging his walking stick",
+     "northerner",
+     "man",
+     "lean",
+     ""
+    ],
+    [
+     "the ogre running from the walking stick",
+     "ogre",
+     "man",
+     "musclegut",
+     ""
+    ],
+    [
+     "the man of our squad",
+     "dragonkin",
+     "man",
+     "bara",
+     "green dragon, tail with a blade tip"
+    ]
+   ]
+  },
+  "serious": 4
+ },
+ {
+  "id": "e8231-4",
+  "fault": "The attacking troll is nowhere in the plan, so the old hero leaps at nothing.",
+  "set": {
+   "view": "from behind the woman's shoulder, the huge troll looming in front of the leaping old hero"
+  },
+  "serious": 4
+ }
+]

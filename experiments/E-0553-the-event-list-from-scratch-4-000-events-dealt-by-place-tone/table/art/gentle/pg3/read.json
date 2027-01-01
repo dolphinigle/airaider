@@ -1,0 +1,87 @@
+[
+ {
+  "id": "e8216-2",
+  "fault": "The two have swapped bodies, but the plan gives each her old one: Liriel, who lifts people up, must be seen in the orc's body, and Ursha, who combs her new long hair, in the elf's.",
+  "set": {
+   "people": [
+    [
+     "Liriel in the strong orc's body, lifting a woman up",
+     "orc",
+     "woman",
+     "toned",
+     ""
+    ],
+    [
+     "Ursha in the graceful elf's body, combing her long hair",
+     "elf",
+     "woman",
+     "slender",
+     "very long hair"
+    ],
+    [
+     "the laughing woman lifted up",
+     "catfolk",
+     "woman",
+     "slender",
+     "cat, short black hair"
+    ]
+   ]
+  },
+  "serious": 3
+ },
+ {
+  "id": "e8216-3",
+  "fault": "The two have swapped bodies, but the plan gives each the old one: Dorgath, who can't lift his axe, must be seen in the elf woman's body, and Sylwen, who shows off her big arms, in the orc man's.",
+  "set": {
+   "people": [
+    [
+     "Dorgath in the elf woman's body, failing to lift a huge axe",
+     "elf",
+     "woman",
+     "slender",
+     ""
+    ],
+    [
+     "Sylwen in the huge orc's body, proudly showing big arms",
+     "orc",
+     "man",
+     "bara",
+     ""
+    ]
+   ]
+  },
+  "serious": 3
+ },
+ {
+  "id": "e8216-4",
+  "fault": "The two have swapped bodies, but the plan gives each the old one: Thalion, who flexes at the mirror, must be seen in the orc woman's body, and Yazgra, who can't lift her axe, in the elf man's.",
+  "set": {
+   "people": [
+    [
+     "Thalion in the strongest orc woman's body, flexing at the mirror",
+     "orc",
+     "woman",
+     "muscular",
+     ""
+    ],
+    [
+     "Yazgra in the elf man's body, failing to lift a big axe",
+     "elf",
+     "man",
+     "lean",
+     ""
+    ]
+   ],
+   "view": "from the side, mirror included"
+  },
+  "serious": 3
+ },
+ {
+  "id": "e8220-4",
+  "fault": "Katla, now a sheep, is what the story turns on, but the plan mentions no sheep anywhere, only the bitten wizard.",
+  "set": {
+   "view": "wide, from a corner table, the angry sheep in the middle biting the wizard's leg"
+  },
+  "serious": 3
+ }
+]
