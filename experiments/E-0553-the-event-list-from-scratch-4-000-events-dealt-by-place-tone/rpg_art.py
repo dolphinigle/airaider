@@ -4,7 +4,7 @@ python3 rpg_art.py draw SET [LANES]   -> raw/gentle/pics/ID.png"""
 import glob, json, os, re, subprocess, sys
 from concurrent.futures import ThreadPoolExecutor
 import rest_art as R
-FIRST = 8204; PT, WORDS = (4322, 'the 4 pictures look ok') if not os.environ.get('PILOT') else {'1': (4325, 'pilot some images pls'), '2': (4328, 'create one piecture from ALL of thoese'), '3': (4329, 'pls add a 3* event'), '4': (4331, 'some of them are stil missing sample images')}[os.environ['PILOT']]
+FIRST = 8204; PT, WORDS = (4322, 'the 4 pictures look ok') if not os.environ.get('PILOT') else {'1': (4325, 'pilot some images pls'), '2': (4328, 'create one piecture from ALL of thoese'), '3': (4329, 'pls add a 3* event'), '4': (4331, 'some of them are stil missing sample images'), '5': (4332, 'it should be obvious the bystanders are gawking at their bodies')}[os.environ['PILOT']]
 EV = [{'id': f'e{FIRST + n}', 'kind': 'drawn', 'cat': 'Classic adventures', 'row': 'One of our company', 'thing': '', **json.loads(l)} for n, l in enumerate(list(open('table/rpg/written.jsonl')) + list(open('table/rpg/written2.jsonl')) + list(open('table/rpg/written3.jsonl')))]
 R.ALL = R.ALL + EV; R.E.update({e['id']: R.free(e) for e in EV})
 NOTE = ". A classic of role-playing games, light, warm and a little sexy, safe for work. Our own people are the picture: grown, very attractive adults of popular peoples with hot bodies, seen from head to knee at least. Who is bare-chested or in underclothes is so because the story says it, and everything that must be covered is covered by opaque cloth. Simple poses: every person has their own two arms free of the others'"
