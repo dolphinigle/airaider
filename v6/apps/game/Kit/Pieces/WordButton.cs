@@ -12,7 +12,7 @@ public enum ButtonSize { Small = 46, Usual = 58, Large = 68 }
 public sealed partial class WordButton : Pressable
 {
     private const float LongFrom = 4.2f, IconShare = .62f;
-    private const int LeastLetters = 15;
+    private const int LeastLetters = 12;
     private readonly Deed _deed;
     private readonly float _high;
     private readonly Words _words;

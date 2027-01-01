@@ -18,14 +18,18 @@ internal sealed record TopicWays(Func<Topic, TopicView> Asks, Action<Id<Unit>> P
 /// <summary>The popup of anything that can be asked about (popups.md): its facts at the left, at the right who has it. What is pressed in it opens in its place.</summary>
 internal static partial class TopicPopups
 {
-    private const int Wide = 1340, WideBuilding = 1748, Around = 168, Gap = 28, Faces = 5, FaceRows = 4, High = 62, Low = 50, ManyRows = 9;
+    private const int Wide = 1340, WideBuilding = 1748, Around = 168, Gap = 28, Faces = 5, FaceRows = 4, High = 62, Low = 56, ManyRows = 9;
 
-    public static ThingPopup Open(KitTools kit, OpenThings open, TopicWays ways, Topic thing)
+    public static ThingPopup Open(KitTools kit, OpenThings open, TopicWays ways, Topic topic) => new Asked(kit, open, ways).Open(topic);
+
+    /// <summary>One popup and all that is opened in its place.</summary>
+    private sealed class Asked(KitTools kit, OpenThings open, TopicWays ways)
     {
-        ThingPopup? popup = null;
-        return popup = ThingPopup.Open(kit, open, Of(thing));
+        private ThingPopup? _popup;
 
-        PopupOf Of(Topic one)
+        public ThingPopup Open(Topic topic) => _popup = ThingPopup.Open(kit, open, Of(topic));
+
+        private PopupOf Of(Topic one)
         {
             TopicView view = ways.Asks(one);
             Key<BuildingKind>? building = one switch { Topic.OfBuilding of => of.Building, Topic.OfNeed of => ways.ServedBy(of.Need).Building, _ => null };
@@ -46,13 +50,23 @@ internal static partial class TopicPopups
             };
         }
 
-        Control Body(TopicView view)
+        private Control Body(TopicView view)
         {
             float whole = (view.Topic is Topic.OfBuilding ? WideBuilding : Wide) - Around, faces = Faces * HolderFace.Whole.X;
+            Control body = new() { MouseFilter = Control.MouseFilterEnum.Ignore };
+            if (view.Topic is Topic.OfBuilding && view.Facts.Count > ManyRows)
+            {
+                // A long list stands in two columns, so that it ends on the screen.
+                float third = (whole - 2 * Gap) / 3;
+                int half = (view.Facts.Count + 1) / 2;
+                float one = Column(body, view.Facts.Take(half).ToSeq(), 0, third), two = Column(body, view.Facts.Skip(half).ToSeq(), third + Gap, third), rest = Column(body, view.More, 2 * (third + Gap), third);
+                rest = People(body, view.Who, 2 * (third + Gap), rest + 8, Faces);
+                body.CustomMinimumSize = new(whole, Math.Max(Math.Max(one, two), rest));
+                return body;
+            }
             bool hasRight = view.Who.Count + view.More.Count > 0;
             // A building's second column needs as much room as its first; everywhere else the faces take what they need.
             float right = view.More.Count > 0 ? (whole - Gap) / 2 : faces, left = hasRight && view.Facts.Count > 0 ? whole - Gap - right : whole;
-            Control body = new() { MouseFilter = Control.MouseFilterEnum.Ignore };
             float down = Column(body, view.Facts, 0, left), x = view.Facts.Count > 0 ? left + Gap : 0;
             float beside = Column(body, view.More, x, right);
             if (view.Who.Count > 0) beside = People(body, view.Who, x, beside > 0 ? beside + 8 : 0, (int)(right / HolderFace.Whole.X));
@@ -60,19 +74,19 @@ internal static partial class TopicPopups
             return body;
         }
 
-        float Column(Control on, Seq<FactView> facts, float x, float wide)
+        private float Column(Control on, Seq<FactView> facts, float x, float wide)
         {
             float high = facts.Count > ManyRows ? Low : High, y = 0;
             foreach (FactView fact in facts)
             {
-                Action? opens = fact.Is is { } next ? () => popup!.Show(Of(next)) : fact.Good is { } good ? () => ways.Good(good) : null;
+                Action? opens = fact.Is is { } next ? () => _popup!.Show(Of(next)) : fact.Good is { } good ? () => ways.Good(good) : null;
                 on.AddChild(new FactRow(kit, fact, new(wide, high), opens) { Position = new(x, y) });
                 y += high + 6;
             }
             return y;
         }
 
-        float People(Control on, Seq<HolderView> who, float x, float y, int inARow)
+        private float People(Control on, Seq<HolderView> who, float x, float y, int inARow)
         {
             int most = inARow * FaceRows, shown = who.Count > most ? most - 1 : who.Count;
             foreach ((int at, HolderView one) in who.Take(shown).Index()) on.AddChild(new HolderFace(kit, one, () => ways.Person(one.Who.Unit)) { Position = new(x + at % inARow * HolderFace.Whole.X, y + at / inARow * HolderFace.Whole.Y) });

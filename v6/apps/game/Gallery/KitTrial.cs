@@ -61,6 +61,7 @@ internal sealed partial class KitTrial(Node on, KitTools kit, OpenThings open)
         await Building((FortPage)ground.FindChildren("*", owned: false).First(node => node is FortPage), game);
         await AllJobs((FortPage)ground.FindChildren("*", owned: false).First(node => node is FortPage), game);
         await Inside((FortPage)ground.FindChildren("*", owned: false).First(node => node is FortPage), game);
+        await Asking(game);
         WoodenBoard board = (WoodenBoard)ground.FindChildren("*", owned: false).First(node => node is WoodenBoard);
         for (int week = 1; week <= Weeks; week++)
         {

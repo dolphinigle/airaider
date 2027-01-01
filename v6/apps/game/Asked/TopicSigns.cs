@@ -45,7 +45,6 @@ internal static class TopicSigns
         FactSign.BreakUp => "bonds/broke-up",
         FactSign.Child => "bonds/family",
         FactSign.Liked => "bonds/friends",
-        FactSign.Clash => "bonds/rivals",
         FactSign.People => Signs.Is + "merc",
         _ => throw new ArgumentOutOfRangeException(nameof(sign), sign, "It has no sign."),
     };
