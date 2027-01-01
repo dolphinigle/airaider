@@ -21,7 +21,7 @@ public static class Colours
     private static readonly Color[] Rarities = [Of(0x8f897c), Of(0x4f9345), Of(0x3a78b8), Of(0x8a4aa6), Of(0xd9931c)];
     // The tiers of buildings and goods, from I to VI; dark, for a light numeral.
     private static readonly Color[] Tiers = [Of(0x6b4a2f), Of(0x2f6b34), Of(0x255c93), Of(0x6a3585), Of(0xa36d0c), Of(0x9c2720)];
-    public static readonly Color High = Of(0x1f6a2b), Low = Of(0x7a5f38), Picked = Of(0xf0a91c), PickedCard = Of(0xffedb8), Stamp = Of(0xb3160c);
+    public static readonly Color High = Of(0x1f6a2b), Low = Of(0x7a5f38), Picked = Of(0xf0a91c), PickedCard = Of(0xffedb8), Stamp = Of(0xb3160c), Mythic = Of(0xb0202c);
 
     public static readonly Print
         Rest = new(Card, Ink, Ink), Under = new(Of(0xfffcf2), Of(0x7a4a1e), Ink), Pressed = new(Of(0xdecba4), Ink, Ink), Impossible = new(Paper, Of(0x9e8e74), Faint),

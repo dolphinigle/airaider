@@ -19,9 +19,7 @@ internal sealed partial class HazardTile : Control
         AddChild(new Ornament(kit, "place") { Size = Size, ShowBehindParent = true });
         (string sign, Line says) = LooksOf(hazard);
         AddChild(new Icon(kit, sign, null) { CustomMinimumSize = Vector2.Zero, Position = new(20, 30), Size = new(84, 84), Material = Colours.Edged });
-        MouseEntered += () => kit.Tips.Show(kit, new Tip(says), this);
-        MouseExited += () => kit.Tips.Hide(this);
-        TreeExiting += () => kit.Tips.Hide(this);
+        this.Tells(kit, new Tip(says));
     }
 
     public bool Happens { private get; set { field = value; QueueRedraw(); } }

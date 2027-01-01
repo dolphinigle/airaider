@@ -70,7 +70,7 @@ internal static class AboutQuests
     {
         to.Condition<StruckDownBoss>((reading, asked, cast) => cast.Who(asked.Who) is var who && reading.BossFight() is { OnBoss: { } blow } fight && blow.Unit == who
             && (asked.HadMoreThan is not { } share || blow.Hp > blow.MaxHp * share) && (asked.By ?? blow.How) == blow.How
-            && fight.Squad.Single(one => one.Unit == who) is var did && (!asked.WhileDown || did.Fell is not null) && (asked.FightingWith ?? did.Class) == did.Class);
+            && fight.Squad.Single(one => one.Unit == who) is var did && (!asked.WhileDown || blow.WasDown) && (asked.FightingWith ?? did.Class) == did.Class);
         to.Condition<StruckDownAll>((reading, asked, cast) => cast.Who(asked.Who) is var who && reading.WalkNow() is { IsWon: true } walk
             && walk.Fights.Where(fight => asked.InAllFights || fight.OnBoss is not null).ToArray() is { Length: > 0 } fights
             && fights.All(fight => fight.Squad.All(one => one.Unit == who == one.Struck.Count > 0) && (fight.OnBoss is null || fight.OnBoss.Unit == who)));

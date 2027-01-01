@@ -160,6 +160,8 @@ All have the room with its crew, the workers' cards and the page Upgrades. **Upg
 - **`PersonView`:** `reading.PersonView(id)`, `.Roster()` (mercs, then thralls), `.CaptiveList()` (the newest first), all worked out once and kept. It names the room they are shown in: where they work, else the Common Room, a captive the Prison.
 - **Its red stamp** (`StampView`): AWAY (quest, loan, escaped), BUSY (in a lesson), SOLD, LEAVES (gone when the week ends), with the weeks where they are known.
 - **Filters and order** (`Picking`, `PickedBy`): icons of one group add up, groups narrow each other; one trait, people or gender from the funnel; whoever lacks the sorted skill comes last and is pale.
+- **The teaching screen** (`TeachingView`, `LessonCard`): everybody as in the lists, with what a lesson could bring them (`Learns`); the two buildings with their places; and one lesson in full, before it begins or while it runs. **The card holds the commands of its buttons** (`Start`, `Instead`), so the page decides nothing; without a button it says why.
+- **What it costs a captive to become one of us** (`RecoveryView`): one block for the teaching screen, the captive's page and the unit's own page (4095).
 
 ## Doesn't fit yet
 

@@ -26,6 +26,9 @@ public static class Keeping
 
     internal static Share ControlShare(this Reading reading, bool hasWorked) => reading.Get(Kept, hasWorked);
 
-    private static Amount Control(this Reading reading, bool hasWorked) => reading.Able<GivesControl>()
-        .Aggregate(Amount.Zero, (sum, able) => sum + reading.OutputOfThisWeek(able.Building.Kind, hasWorked)) * reading.The<NeedNumbers>().ControlForWork.AsShare();
+    /// <summary>What a building that keeps thralls in line gives with so much output.</summary>
+    public static Amount ControlOf(this Reading reading, Amount output) => output * reading.The<NeedNumbers>().ControlForWork.AsShare();
+
+    private static Amount Control(this Reading reading, bool hasWorked) =>
+        reading.ControlOf(reading.Able<GivesControl>().Aggregate(Amount.Zero, (sum, able) => sum + reading.OutputOfThisWeek(able.Building.Kind, hasWorked)));
 }

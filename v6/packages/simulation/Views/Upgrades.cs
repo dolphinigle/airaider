@@ -103,8 +103,14 @@ public static class UpgradesShown
             undo: reading.Refuse(new Undo(kind.Key)) is null ? new Undo(kind.Key) : null);
     }
 
-    private static UpgradeView Auto(Reading reading, Building building, int before, AutoNumbers auto) =>
-        For(reading, new BuyAuto(building.Kind), UpgradeSort.Auto, null, before == 0 ? Line.Of("fort-page/inside/auto") : Line.Of("fort-page/inside/auto-limits"), null, building.AutoLevel > before ? 1 : 0, 1, isLater: building.Tier < auto.Tier);
+    /// <param name="before">So many steps of Auto come before this one. The command buys the next, so only that one may be pressed.</param>
+    private static UpgradeView Auto(Reading reading, Building building, int before, AutoNumbers auto)
+    {
+        Line name = before == 0 ? Line.Of("fort-page/inside/auto") : Line.Of("fort-page/inside/auto-limits");
+        bool isLater = building.Tier < auto.Tier;
+        return building.AutoLevel >= before ? For(reading, new BuyAuto(building.Kind), UpgradeSort.Auto, null, name, null, building.AutoLevel > before ? 1 : 0, 1, isLater)
+            : new(UpgradeSort.Auto, null, name, null, 0, 1, isLater ? UpgradeState.Later : UpgradeState.Waits, BuildShown.Price(reading, new() { Pays = [new(Holdings.Gold, auto.Gold)] }), Line.Of("fort-page/inside/auto-first"), null, null, null);
+    }
 
     private static UpgradeView? GoldLevel(Reading reading, Building building)
     {

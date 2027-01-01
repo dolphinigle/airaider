@@ -12,6 +12,7 @@ namespace Misfits.Quests.Tests;
 public sealed class TalkTests : Going
 {
     private const int Many = 60;
+    private int _asked = 1;
 
     [Fact]
     public void ACheckAndTheBossAreAlwaysSpokenOfAndTheOthersHalfTheTime()
@@ -19,8 +20,8 @@ public sealed class TalkTests : Going
         int second = 0;
         foreach (Talk talk in Often(Prize(Gold(1)), Fight(1), Hazard(Holds.Healing, "melee"), Boss(1), Treasure(1)))
         {
-            Assert.Equal([(_cid, "curio/step-up")], Said(talk, SaidWhen.BeforeRoom, 0));
-            Assert.Equal([(_ann, "curio/step-up")], Said(talk, SaidWhen.BeforeRoom, 2));
+            Assert.Equal([(_cid, "curio/thing")], Said(talk, SaidWhen.BeforeRoom, 0));
+            Assert.Equal([(_ann, "curio/thing")], Said(talk, SaidWhen.BeforeRoom, 2));
             Assert.Equal([(_ann, $"boss/{_game.Now.EnemyOf(_card)}")], Said(talk, SaidWhen.BeforeRoom, 3));
             Assert.InRange(Said(talk, SaidWhen.AfterRoom, 3).Length, 1, 2);
             Assert.DoesNotContain(talk.Lines, line => line.Room == 4);
@@ -29,6 +30,22 @@ public sealed class TalkTests : Going
             second++;
         }
         Assert.InRange(second, Many * 3 / 10, Many * 7 / 10);
+    }
+
+    [Fact]
+    public void ToSomebodyTheySpeakInAnotherWayThanOfAThing()
+    {
+        Place place = _game.Now.Defs<Place>().First(one => one.Curios.Any(curio => curio is { Is: CurioIs.Person, Other: not null }));
+        Curio somebody = place.Curios.First(curio => curio is { Is: CurioIs.Person, Other: not null });
+        Assert.Equal(["curio/person"], At(somebody.Key));
+        Assert.Equal(["curio/person"], At(somebody.Other!));
+        Assert.Equal(["curio/thing"], At(place.Curios.First(curio => curio.Is != CurioIs.Person).Key));
+
+        string[] At(string curio)
+        {
+            Goes(Of(Prize(Gold(1)) with { Curio = curio }, Boss(1), Treasure(1)) with { Id = new(_card.Id.Number + _asked++), Place = place.Key });
+            return [.. Said(_game.Now.TalkNow(), SaidWhen.BeforeRoom, 0).Select(line => line.What)];
+        }
     }
 
     [Fact]

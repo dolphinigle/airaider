@@ -124,6 +124,7 @@ def condition(word):
         case 'quest_against': return one('QuestWasAgainst', enemy=enemy(what))
         case 'season': return one('SeasonIs', season=season(what))
         case 'weather': return one('QuestWeatherWas', weather=weather(what))
+        case 'injured': return one('SomebodyIsHurt')
         case 'day': return [], []  # no such day is in the calendar: the event itself says that it is one
         case 'land': return one('LandIs', kind=land(what))
         case 'region': return one('CountryIs', country=faction(word['f']))
@@ -160,6 +161,8 @@ def asked_of(row):
             cast.setdefault(part.lower(), 'either')
     if 'a' not in cast and any(word.get('who') == 'A' for word in row['does']):
         cast['a'] = 'merc'  # "one of our mercs" learns something, and no story says who
+    if not any(told.get('Told', {}).get('fact') == 'BuildingBuilt' for told in after):
+        when = [one for one in when if 'SendsFirstEnvoy' not in one]  # only the Embassy's opening asks who comes first: a debt is collected by whoever has one
     return after, when, dict(sorted(cast.items()))  # whoever a set named first: the file stays the same
 
 
@@ -183,6 +186,8 @@ def outcome(word, row):
             return one('TeachesThem', of=of) if of else one('TeachesThem', of='mercs', people=people(word['who']))
         case 'training': return one('MovesTraining', sooner=way == 'sooner')
         case 'recovery': return one('MovesRecoveryOf', of=of, sooner=way == 'sooner')
+        case 'injury': return one('HurtsThem', of=of)
+        case 'heal': return one('HealsSomebody')
         case 'recruit' | 'captive' | 'relic' | 'lootbox':
             if word.get('star', row['star']) != row['star']:
                 stop(f'{row["id"]} brings something of other stars')
@@ -235,11 +240,24 @@ def asked_besides(when, does):
 FACTIONS = {row['key'] for row in content_rows('factions/factions.json')}
 
 
+# The adventures say who leads and who is with them: A, B, and who stands there when nobody is named.
+LEADS = {'everybody in it is a man': ('man', 'man', 'men'), 'everybody in it is a woman': ('woman', 'woman', 'women'), 'the lead is a man': ('man', 'woman', 'men'), 'the lead is a woman': ('woman', 'man', 'women')}
+
+
+def led(card):
+    """None: the card says it in another way."""
+    if (lead := next((cast for says, cast in LEADS.items() if says in card['who']), None)) is None:
+        return None
+    a, b, crowd = lead
+    told = card['title'] + card['text']
+    return {'a': a, **({'b': b} if '{B}' in told else {})} if '{A}' in told else {'crowd': crowd}
+
+
 def story(card):
     """Who it is told of: "{A} a man, the father; {B} a woman, the mother", "men and women", "our squad, nobody named". Some speak of a crowd and name
     one of them all the same: a man in the first and third of the four, a woman in the second and fourth."""
     who, poses = card['who'], card['sprites']
-    made = {part.lower(): 'woman' if re.match('a (woman|girl)', says) else 'man' if re.match('a (man|boy)', says) else stop(f'who is {who!r}?')
+    made = led(card) or {part.lower(): 'woman' if re.match('a (woman|girl)', says) else 'man' if re.match('a (man|boy)', says) else stop(f'who is {who!r}?')
             for part, says in re.findall(r'\{([ABC])\} (?:ours, )?([^;{]*)', who)}
     if not made and '{A}' in card['title'] + card['text']:
         made = {'a': {1: 'man', 2: 'woman', 3: 'man', 4: 'woman'}[card['v']]}

@@ -96,7 +96,7 @@ public sealed class HolidaysTests
     {
         TestGame game = WithRoom(tier: 2);
         Id<Unit> dan = game.Joins(Standing.Merc), ann = game.Joins(Standing.Merc), bob = game.Joins(Standing.Merc);
-        game.Do(VacationModule.CountIdle);
+        End();
         game.Must(new GiveJob(ann, Laborer));
         Assert.Equal([new(dan, 1), new(bob, 2)], game.Now.OnVacation());
         game.Must(new TakeOffJob(ann));
@@ -104,9 +104,28 @@ public sealed class HolidaysTests
 
         game.Must(new GiveJob(ann, Laborer));
         Assert.Equal("vacation/is-there-already", game.Refused(new GiveVacation(bob, 2)));
-        game.Do(VacationModule.CountIdle);
+        End();
         game.Must(new TakeOffJob(ann));
         Assert.Equal([new(dan, 1), new(bob, 2)], game.Now.OnVacation()); // a week later it is Bob's
+
+        void End()
+        {
+            game.Do(VacationModule.CountIdle);
+            game.NextWeek();
+        }
+    }
+
+    /// <summary>Needs, wages and learning of one week go by the same guests: who leaves meanwhile keeps their place empty.</summary>
+    [Fact]
+    public void WhileTheWeekEndsNobodyMovesUp()
+    {
+        TestGame game = WithRoom(tier: 1);
+        Id<Unit> ann = game.Joins(Standing.Merc), bob = game.Joins(Standing.Merc);
+        game.Do(VacationModule.CountIdle);
+        game.Do(change => change.Leave(ann, Departure.Hungry));
+        Assert.Equal((Share.All, true), (game.Now.UseShare(bob), game.Now.CanLearn(bob)));
+        game.NextWeek();
+        Assert.Equal([new(bob, 1)], game.Now.OnVacation());
     }
 
     [Fact]

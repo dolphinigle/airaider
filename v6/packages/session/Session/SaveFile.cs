@@ -28,8 +28,8 @@ internal static class SaveFile
             }
             file.Flush(flushToDisk: true);
         }
-        if (File.Exists(path)) File.Move(path, Before(path), overwrite: true);
-        File.Move(fresh, path);
+        if (File.Exists(path)) File.Replace(fresh, path, Before(path));
+        else File.Move(fresh, path);
     }
 
     public static byte[] Of(Desk desk) => JsonSerializer.SerializeToUtf8Bytes(desk.Choices);
@@ -42,7 +42,9 @@ internal static class SaveFile
 
     public static (AboutSave About, Desk Desk, ReadOnlyMemory<byte> State) Read(string path)
     {
-        ReadOnlyMemory<byte> file = File.ReadAllBytes(path);
+        ReadOnlyMemory<byte> file;
+        try { file = File.ReadAllBytes(path); }
+        catch (Exception fault) when (fault is FileNotFoundException or DirectoryNotFoundException) { throw new UnreadableSave("The save is gone.", fault); }
         ReadOnlyMemory<byte> about = NextLine(ref file), desk = NextLine(ref file);
         try { return (About(Encoding.UTF8.GetString(about.Span)), new(JsonSerializer.Deserialize<SortedDictionary<string, JsonElement>>(desk.Span)!), file); }
         catch (JsonException fault) { throw new UnreadableSave("The save is damaged.", fault); }

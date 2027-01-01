@@ -34,6 +34,17 @@ public sealed class PickingTests
         Assert.Equal([false, false, true], shown.Select(person => person.Lacks(smithing)));
     }
 
+    /// <summary>However much they know: the list comes with the newest first.</summary>
+    [Fact]
+    public void TheNewestStaysFirst()
+    {
+        TestGame game = New(Prison);
+        Id<Unit> old = game.JoinsPlain(Standing.Captive, "melee", 8);
+        game.NextWeek();
+        Id<Unit> late = game.JoinsPlain(Standing.Captive, "melee", 1);
+        Assert.Equal([late, old], game.Now.CaptiveList().By(new([], new(SortKind.Newest))).Select(person => person.Unit));
+    }
+
     [Fact]
     public void WhoWorksTogetherStandsTogether()
     {

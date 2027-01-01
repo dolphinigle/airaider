@@ -31,6 +31,11 @@ Two readings side by side, 9 and 12 minutes, 1 January 2027, 15:46; the week's C
 - **23 for folder 1:** one crash (three needs share a good that is short, h1); a merc who forgets a skill goes on working, teaching and being lent with it (p1, h3, p5, w5: one cause); wrong numbers and buttons on the screens (w7 to w11, w13, w14); a relic effect that helps nobody (h4); family, retirement, recovery and factions' rules with a gap (the rest).
 - **12 small ones,** real, can wait. **2 on lag,** unmeasured. **2 not built yet** (w1: task 6.9, h12: task S4).
 
+**What became of them** (folder 1, 1 January 2027): all are mended but those below, each with a test that failed first or a number that was wrong in one. None was on purpose.
+
+- With a later task: goals and achievements in the profile (e3, step 7.1), the Embassy's own quest (w1, 6.9), the AI's events (h12, S4).
+- Lag, still unmeasured: saving three times a week (e16), the papers' index (e15), casting two people (e17). They go to the next lag round.
+
 ## Verdict
 
 Yes: another AI finds real bugs that the tests miss, mostly where two modules meet and in saving. The rest of the modules and, before the first playtest of the whole game, the screens are worth a round each.

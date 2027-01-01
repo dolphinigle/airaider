@@ -12,6 +12,8 @@ public sealed partial class OpenThings : Control
 {
     private sealed record Opened(Control Room, Layer Layer, Control? KeysWere, Action? OnEscape);
 
+    /// <summary>So many steps of its own may a piece stand before its neighbours (ZIndex) and still lie below whatever is opened over its page.</summary>
+    private const int StepsInARoom = 8;
     private readonly List<Opened> _all = [];
     private readonly Control _ground;
     private readonly Action<string> _sound;
@@ -35,7 +37,7 @@ public sealed partial class OpenThings : Control
     public void Open(Control what, Layer layer, Control? keysOn = null, Action? onEscape = null)
     {
         Control? keysWere = GetViewport()?.GuiGetFocusOwner();
-        Control room = new() { MouseFilter = MouseFilterEnum.Stop };
+        Control room = new() { MouseFilter = MouseFilterEnum.Stop, ZIndex = (_all.Count + 1) * StepsInARoom };
         room.SetAnchorsPreset(LayoutPreset.FullRect);
         if (layer == Layer.Page)
         {

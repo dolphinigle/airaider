@@ -97,6 +97,21 @@ public sealed class LanesTests
         Assert.False(Until(told => told.OfType<GiftCame>().Any(), 45).OfType<GiftCame>().Single().WithEvent);
     }
 
+    /// <summary>One that was begun for more favour and saved is still to come: there is no second of it meanwhile.</summary>
+    [Fact]
+    public void ABlueprintThatIsSavedIsNotBegunAgain()
+    {
+        Reward saved = new(Eighty, RewardKind.PeopleBlueprint, Amount.Of(12), Amount.Of(11));
+        for (int number = 0; number < 40; number++)
+        {
+            _game.Likes(Elves, 60);
+            _game.Do(change => change.SetBond(Elves, bond => bond with { People = new(HasBegun: true, null, [saved]), Firsts = [] }));
+            _game.NextWeek();
+            _game.Do(FactionsModule.LanesFill);
+            Assert.NotEqual(RewardKind.PeopleBlueprint, _game.Now.BondWith(Elves).People.Now!.Kind);
+        }
+    }
+
     [Fact]
     public void BlueprintsComeOnceAndForGood()
     {

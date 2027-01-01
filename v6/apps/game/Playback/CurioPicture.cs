@@ -61,6 +61,7 @@ internal sealed partial class CurioPicture : Node2D
     /// <summary>Where whoever tries it stands.</summary>
     public float Left => _stands.X + _foot.X - _size.X / 2;
     public float Wide => _size.X;
+    public float High => _size.Y;
     /// <summary>Of it, on the stage.</summary>
     public Vector2 Middle => _stands + _foot - new Vector2(0, _size.Y * .5f);
     /// <summary>It trembles: how far it is beside its place.</summary>

@@ -5,6 +5,7 @@ using Misfits.Game.Fort.Page.Held;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Layers;
 using Misfits.Game.Kit.Pieces;
+using Misfits.Game.People;
 using Misfits.Game.Screens;
 using Misfits.Views;
 using Misfits.Week;
@@ -171,11 +172,24 @@ internal sealed partial class InsidePage : Control, IOpenPage
         _kit.Turns.Take(this, () => _sheet!.Show(view));
     }
 
-    private static TabOf TabOf(Part part, InsideView view) => part switch
+    private static TabOf TabOf(Part part, InsideView view) => NameOf(part, view) with { Sign = SignOf(part, view) };
+
+    private static string? SignOf(Part part, InsideView view) => (part, view) switch
+    {
+        (Part.Upgrades, _) => Signs.Tabs + "upgrades",
+        (Part.Beds, _) => Signs.Tabs + "rooms",
+        (_, { Tiles: not null }) => Signs.Tabs + "tiles",
+        (_, { Lessons: not null }) => Signs.Is + "teaching",
+        (_, { Classroom: not null }) => Signs.Numbers + "captives-held",
+        (_, { Control: not null }) => Signs.Numbers + "control",
+        _ => "buildings/" + view.Building,
+    };
+
+    private static TabOf NameOf(Part part, InsideView view) => part switch
     {
         Part.Upgrades => new(Line.Of("fort-page/inside/upgrades"), view.Upgrades.CanBuy > 0 ? view.Upgrades.CanBuy : null),
         Part.Beds => new(Line.Of("fort-page/inside/beds")),
-        _ => new(view.Tiles is null ? Line.Of("fort-page/inside/room") : Line.Of("fort-page/inside/tiles")),
+        _ => new(view switch { { Tiles: not null } => Line.Of("fort-page/inside/tiles"), { Lessons: not null } => Line.Of("fort-page/inside/lessons"), { Classroom: not null } => Line.Of("fort-page/inside/captives"), { Pens: not null } => Line.Of("fort-page/inside/cells"), { Control: not null } => Line.Of("fort-page/inside/control"), _ => Line.Of("fort-page/inside/room") }),
     };
 
     private HBoxContainer Auto(AutoView auto)

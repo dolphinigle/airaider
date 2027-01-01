@@ -2,6 +2,7 @@ using Godot;
 using Misfits.Game.Kit.Pieces;
 using Misfits.Game.Playback;
 using Misfits.Game.Screens;
+using Misfits.Session;
 
 namespace Misfits.Game.Gallery;
 
@@ -71,7 +72,7 @@ internal sealed partial class KitTrial
         Close();
         await Settle();
         // A line about the save, one for the desk, then the company itself.
-        return File.ReadLines(Path.Combine(company, "now.save")).ElementAt(2);
+        return File.ReadLines(new Saves(Path.Combine(folder, "saves")).All()[0].Path).ElementAt(2);
 
         async Task<QuestPlayer> Leaves()
         {

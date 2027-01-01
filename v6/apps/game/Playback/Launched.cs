@@ -13,14 +13,14 @@ namespace Misfits.Game.Playback;
 /// </summary>
 internal sealed partial class Launched : Control
 {
-    private const double Shoots = .2, Springs = .22, Hangs = 1.05, Snaps = .2;
+    private const double Shoots = .2, Springs = .22, Hangs = .33, Snaps = .42, Rings = .45;
     private const float Bows = 120, TooLarge = 1.28f, InStrip = .34f;
     private const int Sparks = 22, Rays = 12;
     private static readonly Color Light = new("#ffe08a"), White = new("#fffbe8");
     private readonly LootCard _card;
     private readonly Color _colour;
     private readonly List<Vector2> _trail = [];
-    private float _burst = -1, _age;
+    private float _burst = -1, _landed = -1, _age;
 
     private Launched(KitTools kit, LootView loot)
     {
@@ -58,13 +58,20 @@ internal sealed partial class Launched : Control
         // A step back before it goes, as with everything that is thrown.
         time.Over(snaps, Snaps, share =>
         {
-            float gone = share * share * share - .12f * MathF.Sin(share * MathF.PI) * (1 - share);
+            float gone = Curves.Leaves(share) - .12f * MathF.Sin(share * MathF.PI) * (1 - share);
             one.Goes(shows.Lerp(SquadStrip.LootAt, gone), Mathf.Lerp(1, InStrip, Math.Max(0, gone)), .2f * gone);
         });
         time.At(landed, () =>
         {
-            one.QueueFree();
+            one._card.Visible = false;
+            tools.Heard?.At("prize-lands");
             lands();
+        });
+        time.Over(landed, Rings, share =>
+        {
+            one._landed = share;
+            one.QueueRedraw();
+            if (share >= 1) one.QueueFree();
         });
         return landed;
     }
@@ -89,6 +96,12 @@ internal sealed partial class Launched : Control
 
     public override void _Draw()
     {
+        if (_landed >= 0)
+        {
+            DrawArc(Vector2.Zero, 46 + 218 * _landed, 0, MathF.Tau, 64, _colour with { A = 1 - _landed }, 6 * (1 - _landed) + 1, antialiased: true);
+            DrawCircle(Vector2.Zero, 80 * (1 - _landed), White with { A = .5f * (1 - _landed) }, antialiased: true);
+            return;
+        }
         for (int point = 1; point < _trail.Count; point++) DrawLine(_trail[point - 1] - Position, _trail[point] - Position, _colour with { A = .5f * point / _trail.Count }, 16 + point * 14, antialiased: true);
         if (_burst < 0) return;
         float wide = 1 - MathF.Pow(1 - Math.Min(1, _burst * 4), 3), clear = Math.Clamp((1 - _burst) * 4, 0, 1);

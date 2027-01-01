@@ -30,9 +30,10 @@ public static class Learning
 {
     /// <summary>What so much XP in one skill would do, without giving it.</summary>
     /// <param name="upTo">A level at which it stops, whatever is left of it.</param>
-    public static Learned WouldLearn(this Reading reading, Id<Unit> unit, Key<Skill> skill, Amount xp, Teacher from, int upTo = int.MaxValue)
+    /// <param name="carriedAtLeast">Their Morale or Terror is taken to carry this level, if it carries less now.</param>
+    public static Learned WouldLearn(this Reading reading, Id<Unit> unit, Key<Skill> skill, Amount xp, Teacher from, int upTo = int.MaxValue, int carriedAtLeast = 0)
     {
-        int carried = reading.CarriedLevel(unit);
+        int carried = Math.Max(reading.CarriedLevel(unit), carriedAtLeast);
         if (reading.SkillsOf(unit).GetValueOrDefault(skill) is not { } was) return new(null, Amount.Zero, Unlearned.NoSuchSkill);
         if (!reading.CanLearn(unit)) return new(was, Amount.Zero, Unlearned.Resting);
         if (was.Level > carried) return new(was, Amount.Zero, Unlearned.AboveCarried);
@@ -45,9 +46,10 @@ public static class Learning
 
     /// <summary>XP in one skill. At each level it fills, it counts as it does there: less than its stars carry easily, more far below. Gives what counted.</summary>
     /// <param name="upTo">A level at which it stops, whatever is left of it: what a lesson is to reach.</param>
-    public static Amount GiveXp(this Change change, Id<Unit> unit, Key<Skill> skill, Amount xp, Teacher from, int upTo = int.MaxValue)
+    /// <param name="carriedAtLeast">Their Morale or Terror is taken to carry this level, if it carries less now.</param>
+    public static Amount GiveXp(this Change change, Id<Unit> unit, Key<Skill> skill, Amount xp, Teacher from, int upTo = int.MaxValue, int carriedAtLeast = 0)
     {
-        Learned learned = change.Now.WouldLearn(unit, skill, xp, from, upTo);
+        Learned learned = change.Now.WouldLearn(unit, skill, xp, from, upTo, carriedAtLeast);
         change.Tell(new XpGained(unit, skill, learned.Counted, from, learned.WhyNot));
         if (learned.Counted > Amount.Zero) change.PutSkill(unit, skill, learned.Skill!);
         return learned.Counted;
@@ -90,7 +92,8 @@ public static class Learning
         ImmutableSortedDictionary<Key<Skill>, OwnSkill> skills = change.Now.SkillsOf(unit);
         int level = change.Now.LevelOf(unit);
         change.Put(UnitState.Skills, unit, skills.SetItem(skill, own));
-        if (skills.GetValueOrDefault(skill) is { } was && own.Level > was.Level) change.Tell(new SkillLevelRose(unit, skill, own.Level));
+        // One after the other: a level they only pass through is reached all the same.
+        for (int risen = (skills.GetValueOrDefault(skill)?.Level ?? own.Level) + 1; risen <= own.Level; risen++) change.Tell(new SkillLevelRose(unit, skill, risen));
         if (own.Level <= level) return;
         change.Put(UnitState.Units, unit, change.Now.Unit(unit) with { LevelRoseIn = change.Now.Week() });
         change.Tell(new LevelRose(unit, own.Level));

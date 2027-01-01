@@ -99,7 +99,7 @@ The session writes `StepDone`, `GoalDone` and Epithets' `EpithetEarned` into the
 | Relations `CloseTo` | the same thing's row for each who was close, with what they were | | | |
 | Captives `Converted`, `SentToPens`, `Recovered` | became a thrall, won over, back to the pens | if important | MADE THRALL | |
 | Units `Wounded`, `Healed` | yes; healed with the Doctor, if there was one | a wound from 2★ up | wounds | wounds |
-| Units `SkillLevelRose`, `LevelRose`, `StarChanged`, `SkillAdded` | level 5, 10, 15, 20 and every one after; the company's first at 10 and 20; a new star; a new skill | | new levels, skill rises | |
+| Units `SkillLevelRose`, `LevelRose`, `StarChanged`, `SkillAdded` | level 5, 10, 15, 20 and every one after, also one that is only passed through: each level is told by itself; the company's first at 10 and 20; a new star; a new skill | | new levels, skill rises | |
 | Units `XpGained` | | | | XP |
 | Work `Worked`, `Made` | the company's first of a good | | the strip of buildings | work |
 | Fort `BuildingBuilt`, `TierRaised` | | yes | | |
@@ -136,7 +136,7 @@ None.
 | `GoalsNow` | Unlocked, followed, each step done or not. A step is a **condition**; one that can be seen as things stand is worked out, and marked in `Steps` in Records' `CloseUp`, after the command or step that made it true: from then on it is done for good, also when the building is gone or a tier is lost. One that is a deed is marked when its fact is heard |
 | `Graph` | the last ten rows of `Weeks` (2157) |
 | `SoonGone` | Goods empty within 3 weeks (`goneWithinWeeks`) at the rate of the week that ended, from Stock's `Book`, whose page says why |
-| `ComingUp(until which week)` | the paper asks for the next five weeks, the calendar for the rest of the year: what is known already: a season, a lesson's end, a request's last week, a raid's, a wedding |
+| `ComingUp(until which week)` | the paper asks for the next five weeks, the calendar for the rest of the year: what is known already, the nearest first and of these what threatens us: a season, a raid's, collectors' or a runaway's last week, a lesson's end as things stand, side quests that lapse, a child born or coming home, a merc coming back. A wedding isn't known before it comes. Each says in how many weeks: one meaning for all, "so many weeks must end until it is so" |
 
 ## 8. In the week
 
@@ -194,7 +194,7 @@ None of them is a home step.
 
 > *Test:* a Hard quest won: 4, news. A Medium one: 2, none; but the first Medium one: 10, news. Its boss: 3, none.
 
-**The paper's front** ([events.md](../events.md)): one or two MUST events, two of them side by side, every one stamped BREAKING; a retirement or a return, alone or beside a MUST, never stamped ([epilogue.md](../epilogue.md) "The paper on that day"; 4214); else the queued or random one; else a large engraving without words. **The small news:** as many as happened, the rarest on top; at most two of them with a comment (2162), the front has its own.
+**The paper's front** ([events.md](../events.md)): one or two MUST events, two of them side by side, every one stamped BREAKING; a retirement or a return, alone or beside a MUST, never stamped ([epilogue.md](../epilogue.md) "The paper on that day"; 4214); else the queued or random one; else a large engraving without words. **The small news:** as many as happened, the rarest on top, each with its picture (4347); so fewer stand on the page in a busy week and the rest is behind "and 3 more"; at most two of them with a comment (2162), the front has its own.
 
 > *Test:* a raid and an escape in one week, and the queue has a first gift: the paper shows two fronts with the stamp; the gift waits.
 
@@ -215,7 +215,7 @@ None of them is a home step.
 | two MUST | half and half | none |
 | the special edition | the year; with a MUST, or somebody retired or back, that as above, the year as a band under it | none |
 
-- **For spare room at the right, under Coming Up,** two `advert` and two `news` are chosen each week, in order *(how many: Claude's)*. The screen prints as many as fit, none on a full page.
+- **For spare room at the right, under Coming Up,** three `advert` and four `news` are chosen each week, in order: adverts go to the right, news under the small news at the left *(how many: Claude's)*. The screen prints as many as fit, the last a third smaller if need be, none on a full page.
 - **Which: by dice among those not used yet.** All chosen count as used, printed or not *(Claude's: else the state would hang on the size of the screen)*. They are kept in the week's row, so an old paper looks as it did.
 
 > *Test:* 53 weeks with a 1★ event need 106 `large`: all 105 are seen once before the first comes again.
@@ -242,7 +242,7 @@ None of them is a home step.
 
 **The special edition** (3419, 3434): the year's first paper. A MUST event, a retirement or a return takes the main place and the year is a band under it.
 
-**A small news is a story, so it is in no box:** who came back from a loan or was wounded for the first time has one, a small wound has a box. **Joined us** counts whoever was hired, won over, made a thrall, called back or born here and grown up. **On the year and by the eight of the year:** with the AI on it writes the comment (one request a week for all comments but the front's), else nobody speaks there *(Claude's)*. Written lines for both exist since 1 January 2027 (E-0684 `final/`, group `year`, three a moment) and are not in the game yet: v6-todo C62.
+**A small news is a story, so it is in no box:** who came back from a loan or was wounded for the first time has one, a small wound has a box. **Joined us** counts whoever was hired, won over, made a thrall, called back or born here and grown up. **On the year and by the eight of the year** (3444, 3552): each says a written line (three a moment, E-0684 group `year`; the award's row names the moment), merc or thrall, and the AI's words take its place as in every comment (one request a week for all but the front's). On the whole year speaks somebody here who won nothing and says nothing else in that paper. **Hard or good** *(Claude's)*: hard when Prestige at the end of its last week is lower than at the end of its first. *Test:* 50 after the first week, 10 at the end: the line of a hard year.
 
 **The year's page:** six numbers, the awards, then every week, its stories from the most stars down, the event before others at a tie; a quest counts 1, 2, 3 or 4 stars by difficulty; boxes at the foot, one a kind a week; more than eight people: seven and "+n".
 

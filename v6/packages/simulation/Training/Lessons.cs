@@ -36,29 +36,44 @@ public static class Lessons
 
     public static bool RunsThisWeek(this Reading reading, Lesson lesson) => reading.WhyWaits(lesson) == Waits.No;
 
-    /// <summary>Why these two can't have this lesson.</summary>
+    /// <summary>Why these two can't have this lesson now.</summary>
     /// <param name="insteadOf">A lesson that would stop for it, or be changed into it.</param>
-    public static Refusal? WhyNoLesson(this Reading reading, Id<Unit> pupil, Id<Unit> teacher, Aim aim, Id<Lesson>? insteadOf = null)
+    public static Refusal? WhyNoLesson(this Reading reading, Id<Unit> pupil, Id<Unit> teacher, Aim aim, Id<Lesson>? insteadOf = null) =>
+        insteadOf is { } other && reading.Lesson(other) is null ? NoSuchLesson : reading.WhyNotThem(pupil, teacher, aim, insteadOf) ?? reading.WhyNoRoom(pupil, aim, insteadOf);
+
+    /// <summary>Why it can't be these two, were there all the room in the world.</summary>
+    public static Refusal? WhyNotThem(this Reading reading, Id<Unit> pupil, Id<Unit> teacher, Aim aim, Id<Lesson>? insteadOf = null)
     {
         foreach (Id<Unit> one in new[] { pupil, teacher })
             if (reading.WhyNotHere(one) is { } gone) return gone;
         if (pupil == teacher) return Refusal.Because("training/teaches-themselves");
-        if (reading.PlaceOf(pupil, aim) is not { } place) return aim.WhyNot(reading, pupil, teacher) ?? Refusal.Because("fort/not-built");
-        Lesson[] others = [.. reading.AllLessons().Where(lesson => lesson.Id != insteadOf && lesson.Building == place.Building.Kind)];
         foreach (Id<Unit> one in new[] { pupil, teacher })
         {
             if (reading.LessonOf(one) is { } other && other.Id != insteadOf) return Refusal.Because("training/in-a-lesson", ("who", new Somebody(one)));
             if (reading.IsLaidUp(one)) return Refusal.Because("training/laid-up", ("who", new Somebody(one)));
         }
-        if (reading.Unit(teacher).Standing == Standing.Captive) return Refusal.Because("training/captives-dont-teach");
-        if (aim.WhyNot(reading, pupil, teacher) is { } no) return no;
+        return reading.Unit(teacher).Standing == Standing.Captive ? Refusal.Because("training/captives-dont-teach") : aim.WhyNot(reading, pupil, teacher);
+    }
+
+    /// <summary>Why there is no room for such a lesson, whoever teaches.</summary>
+    public static Refusal? WhyNoRoom(this Reading reading, Id<Unit> pupil, Aim aim, Id<Lesson>? insteadOf = null)
+    {
+        if (reading.PlaceOf(pupil, aim) is not { } place) return Refusal.Because("fort/not-built");
+        if (aim.WhyNoRoom(reading, insteadOf is { } stops ? reading.Lesson(stops) : null) is { } no) return no;
+        Lesson[] others = [.. reading.AllLessons().Where(lesson => lesson.Id != insteadOf && lesson.Building == place.Building.Kind)];
         if (aim.IsOneAtATime && others.Any(lesson => lesson.Aim.GetType() == aim.GetType())) return Refusal.Because("training/one-at-a-time");
         return others.Length >= place.Ability.Places ? Refusal.Because("training/no-place") : null;
     }
 
+    /// <summary>Each running lesson that would make room for such a one by stopping. None when there is room, or when stopping one isn't enough.</summary>
+    public static Seq<Lesson> CouldStopFor(this Reading reading, Id<Unit> pupil, Aim aim) => reading.WhyNoRoom(pupil, aim) is null ? []
+        : reading.AllLessons().Where(lesson => reading.WhyNoRoom(pupil, aim, lesson.Id) is null).ToSeq();
+
     /// <summary>Whoever begins it has asked before whether it can be.</summary>
-    public static Id<Lesson> BeginLesson(this Change change, Id<Unit> pupil, Id<Unit> teacher, Aim aim)
+    /// <param name="insteadOf">It stops for this one.</param>
+    public static Id<Lesson> BeginLesson(this Change change, Id<Unit> pupil, Id<Unit> teacher, Aim aim, Id<Lesson>? insteadOf = null)
     {
+        if (insteadOf is { } other) change.Stop(change.Now.Lesson(other)!);
         Id<Lesson> id = change.NewId<Lesson>();
         Lesson lesson = new(id, change.Now.PlaceOf(pupil, aim)!.Building.Kind, pupil, teacher, aim, change.Now.Week());
         change.Put(TrainingState.Lessons, id, lesson);
@@ -72,13 +87,8 @@ public static class Lessons
     internal static void Add(Registry to)
     {
         to.Command<Teach>(
-            (reading, teach) => teach.InsteadOf is { } other && reading.Lesson(other) is null ? NoSuchLesson : reading.WhyNoLesson(teach.Pupil, teach.Teacher, AimOf(reading, teach), teach.InsteadOf),
-            (change, teach) =>
-            {
-                LearnSkill aim = AimOf(change.Now, teach);
-                if (teach.InsteadOf is { } other) change.Stop(change.Now.Lesson(other)!);
-                change.BeginLesson(teach.Pupil, teach.Teacher, aim);
-            });
+            (reading, teach) => reading.WhyNoLesson(teach.Pupil, teach.Teacher, AimOf(reading, teach), teach.InsteadOf),
+            (change, teach) => change.BeginLesson(teach.Pupil, teach.Teacher, AimOf(change.Now, teach), teach.InsteadOf));
         to.Command<ChangeTeacher>(
             (reading, turn) => reading.Lesson(turn.Lesson) is not { } lesson ? NoSuchLesson
                 : lesson.Teacher == turn.Teacher ? Refusal.Because("training/teaches-already", ("who", new Somebody(turn.Teacher)))
@@ -93,6 +103,11 @@ public static class Lessons
         to.Hear<UnitLeft>((change, left) => change.StopOf(left.Unit));
         to.Hear<StandingChanged>((change, changed) => change.StopOf(changed.Unit));
         to.Hear<LaidUp>((change, laid) => change.StopOf(laid.Unit));
+        // The pupil's or the teacher's: a lesson goes on with any other skill they lose.
+        to.Hear<SkillForgotten>((change, forgotten) =>
+        {
+            if (change.Now.LessonOf(forgotten.Unit) is { } lesson && lesson.Aim.TaughtWith(change.Now) == forgotten.Skill) change.Stop(lesson);
+        });
         to.Condition<IsInLesson>((reading, asked, cast) => reading.LessonOf(cast.Who(asked.Who)) is not null);
     }
 
@@ -108,6 +123,7 @@ public static class Lessons
                 change.Tell(new LessonWaited(lesson, why));
                 continue;
             }
+            change.Put(TrainingState.Lessons, lesson.Id, lesson with { Carried = change.Now.CarriedInLessons(lesson.Pupil) });
             Duty atIt = new(DutyKind.InLesson, change.Now.Week());
             change.SetDuty(lesson.Pupil, atIt);
             change.SetDuty(lesson.Teacher, atIt with { Teaches = new(lesson.Building, lesson.Aim.TaughtWith(change.Now)) });
@@ -119,7 +135,7 @@ public static class Lessons
         foreach (Lesson lesson in change.Now.AllLessons())
         {
             if (lesson.Aim is not LearnSkill aim || change.Now.WhyAway(lesson.Pupil) != DutyKind.InLesson || change.Now.PartOf(lesson.Teacher) is not { } part) continue;
-            Amount xp = change.GiveXp(lesson.Pupil, aim.Skill, change.Now.XpFor(lesson.Pupil, part.Output), Teacher.Lesson, aim.Goal(change.Now, lesson.Teacher));
+            Amount xp = change.GiveXp(lesson.Pupil, aim.Skill, change.Now.XpFor(lesson.Pupil, part.Output), Teacher.Lesson, aim.Goal(change.Now, lesson.Teacher), lesson.Carried);
             change.Tell(new LessonGiven(lesson.Pupil, lesson.Teacher, aim.Skill, xp));
         }
     }
@@ -134,7 +150,7 @@ public static class Lessons
         }
     }
 
-    internal static Lesson? Lesson(this Reading reading, Id<Lesson> lesson) => reading.Row(TrainingState.Lessons.Table, lesson);
+    public static Lesson? Lesson(this Reading reading, Id<Lesson> lesson) => reading.Row(TrainingState.Lessons.Table, lesson);
 
     /// <summary>Where such a lesson is given. Nothing: it isn't built.</summary>
     public static Able<Teaches>? PlaceOf(this Reading reading, Id<Unit> pupil, Aim aim) => reading.Get(Places, aim.PlaceFor(reading, pupil));

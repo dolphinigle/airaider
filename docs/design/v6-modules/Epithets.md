@@ -122,7 +122,7 @@ Which one shows, and how many different ones were earned. Nothing is kept beside
 
 | Condition | Epithets |
 |---|---|
-| `StruckDownBoss` (HP it had, by poison, while down, fighting with) | Thunderclap, Frying Pan, Last Word, One Good Arm, Not the Face, Forgot the Bag, Patchwork, the Hard Way, the 38 backgrounds (with `HasBackground`, `QuestWasAgainst`) |
+| `StruckDownBoss` (HP it had, by poison, while down: fallen before the boss was, fighting with) | Thunderclap, Frying Pan, Last Word, One Good Arm, Not the Face, Forgot the Bag, Patchwork, the Hard Way, the 38 backgrounds (with `HasBackground`, `QuestWasAgainst`) |
 | `StruckDownAll` (the boss's fight, or all) | the Whole Army, Wouldn't Hurt a Fly |
 | `StoodAtTheEnd` (of the boss's fight, HP at most, alone, before any foe fell) | By a Hair, Nowhere to Run, Started Badly, Could Have Run |
 | `LeftHurt` (stars, place, how many) | One Good Arm, Not the Face, Patchwork |

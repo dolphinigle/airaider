@@ -27,12 +27,12 @@ public static class Wounds
     public static Line NameOf(Injury wound) => Line.Of($"units/injuries/{wound.Kind}/{InjuryKind.NameOf(wound.Star, wound.Name)}");
 
     /// <summary>Hurts them somewhere. Whoever is laid up already is spared: then there is no wound.</summary>
-    public static Injury? Wound(this Change change, Dice dice, Id<Unit> unit, Star star)
+    public static Injury? Wound(this Change change, Dice dice, Id<Unit> unit, Star star, bool isAtHome = false)
     {
         if (change.Now.IsLaidUp(unit)) return null;
         Injury wound = new(change.NewId<Injury>(), unit, dice.Pick(change.Now.Defs<InjuryKind>()).Key, star, 1 + dice.Below(InjuryKind.NamesPerStar), change.Now.Week());
         change.Put(UnitState.Injuries, wound.Id, wound);
-        change.Tell(new Wounded(unit, wound));
+        change.Tell(new Wounded(unit, wound, isAtHome));
         if (change.Now.IsLaidUp(unit)) change.Tell(new LaidUp(unit));
         return wound;
     }

@@ -14,4 +14,12 @@ internal static class Faces
         "sad" or "sighing" => "sad",
         _ => "talk",
     };
+
+    /// <summary>The one of the four faces beside somebody's painting that goes with it: neutral, happy, angry, shocked.</summary>
+    /// <returns>The picture's key.</returns>
+    public static string Painted(string look, string? expression) => $"people/{look}/face-" + expression switch
+    {
+        "pleased" or "laughing" or "thankful" or "hello" or "agreeing" => 2,
+        _ => Of(expression) switch { "angry" => 3, "surprised" => 4, _ => 1 },
+    };
 }

@@ -8,6 +8,9 @@ public abstract record Condition
 {
     private static readonly ConcurrentDictionary<Type, System.Reflection.PropertyInfo[]> RoleFields = [];
 
+    /// <summary>It is about a fact of this kind, and true only while that is being told: whoever waits for it is called by that.</summary>
+    protected internal virtual string? IsAbout => null;
+
     /// <summary>Everybody it speaks of.</summary>
     internal virtual IEnumerable<IRole> Roles => RoleFields
         .GetOrAdd(GetType(), type => [.. type.GetProperties().Where(property => typeof(IRole).IsAssignableFrom(property.PropertyType))])

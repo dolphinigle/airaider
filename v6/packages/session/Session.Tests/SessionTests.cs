@@ -66,8 +66,9 @@ public sealed class SessionTests : IDisposable
         return session;
     }
 
-    private static void PlayWeek(GameSession session)
+    private void PlayWeek(GameSession session)
     {
+        _clock.Now += TimeSpan.FromSeconds(1);
         Assert.Null(session.BeginWeek(new EndWeek()));
         WaitFor(() => session.Week is not null);
         session.ArriveHome();
@@ -166,6 +167,34 @@ public sealed class SessionTests : IDisposable
         Assert.Equal(6, SaveOf(SaveKind.Now).About?.Week);
     }
 
+    /// <summary>Whoever goes back to an older save goes on from there: what they play now is newer than what they left.</summary>
+    [Fact]
+    public void AfterGoingBackTheStartsOfTheWeeksPlayedSinceStay()
+    {
+        Game game;
+        using (GameSession session = Begin(out game))
+        {
+            session.Save("Week one");
+            for (int week = 1; week <= 5; week++) PlayWeek(session);
+        }
+        using (GameSession again = GameSession.Open(game.Rules, SaveOf(SaveKind.Own).Path, Profile.Open(ProfilePath), Place))
+            for (int week = 1; week <= 2; week++) PlayWeek(again);
+        Assert.Equal([2, 3, 6], Saves.All().Where(save => save.About?.Kind == SaveKind.WeekStart).Select(save => save.About!.Week).Order());
+    }
+
+    [Fact]
+    public void TwoCompaniesOfOneNameKeepTheirOwnSaves()
+    {
+        foreach (int gold in new[] { 1, 2 })
+        {
+            using GameSession session = Begin(out _);
+            session.Do(new EarnGold(gold));
+            session.Save("Home");
+        }
+        Assert.Equal(2, Saves.All().Count(save => save.About?.Kind == SaveKind.Own));
+        Assert.Equal(2, Saves.All().Count(save => save.About?.Kind == SaveKind.Now));
+    }
+
     [Fact]
     public void ALoadedGameIsTheSameWithItsDesk()
     {
@@ -225,13 +254,47 @@ public sealed class SessionTests : IDisposable
         Assert.Throws<UnreadableSave>(() => GameSession.Open(game.Rules, path, Profile.Open(ProfilePath), Place));
     }
 
+    /// <summary>The PC stopped after the old one was moved away, and before the new one took its place.</summary>
+    [Fact]
+    public void ASaveThatWasHalfSwappedIsStillFoundAndOpens()
+    {
+        Game game;
+        using (GameSession session = Begin(out game))
+        {
+            session.Save("Mine");
+            session.Do(new EarnGold(3));
+            session.Save("Mine");
+        }
+        string path = SaveOf(SaveKind.Own).Path;
+        File.Move(path, path + ".new");
+        Assert.Equal(path, SaveOf(SaveKind.Own).Path);
+        using (GameSession before = GameSession.Open(game.Rules, path, Profile.Open(ProfilePath), Place)) Assert.Equal(0, before.Reading.Of(FortModule.Gold).Pieces);
+        Saves.Delete(SaveOf(SaveKind.Own));
+        Assert.DoesNotContain(Saves.All(), save => save.Path == path);
+    }
+
+    /// <summary>It is whole; only the game has changed. An older one of it would open without a word, and weeks would be gone.</summary>
+    [Fact]
+    public void WhatContentLacksIsNotHealedWithAnOlderSave()
+    {
+        Rules poorer = new(Game.Files(("fort/buildings.json", """[{"key": "kitchen", "skill": "cooking", "seats": 2, "makes": "bread"}]""")), [new UnitsModule(), new FortModule(), new WorkModule(), new WeekModule(), new Gate()]);
+        SessionPlace newer = Place with { Content = "content-2" };
+        using (GameSession session = new(poorer, poorer.Start(1), "The Mudlarks", new(), Profile.Open(ProfilePath), newer)) session.Save("Older");
+        string older = SaveOf(SaveKind.Own).Path, before = Path.Combine(_folder, "older");
+        File.Move(older, before);
+        using (GameSession session = Begin(out _)) session.Save("Mine");
+        string mine = SaveOf(SaveKind.Own).Path;
+        File.Move(before, mine + ".before");
+        Assert.Throws<SaveOfAnotherBuild>(() => GameSession.Open(poorer, mine, Profile.Open(ProfilePath), newer));
+    }
+
     [Fact]
     public void ASaveThatNeedsSomethingContentNoLongerHasIsRefused()
     {
         using (GameSession session = Begin(out _)) session.Save("Mine");
         Rules poorer = new(Game.Files(("fort/buildings.json", """[{"key": "kitchen", "skill": "cooking", "seats": 2, "makes": "bread"}]""")), [new UnitsModule(), new FortModule(), new WorkModule(), new WeekModule(), new Gate()]);
         SessionPlace newer = Place with { Content = "content-2" };
-        UnreadableSave refused = Assert.Throws<UnreadableSave>(() => GameSession.Open(poorer, SaveOf(SaveKind.Own).Path, Profile.Open(ProfilePath), newer));
+        UnreadableSave refused = Assert.Throws<SaveOfAnotherBuild>(() => GameSession.Open(poorer, SaveOf(SaveKind.Own).Path, Profile.Open(ProfilePath), newer));
         Assert.Contains("fort/buildings/smithy", refused.Message);
     }
 
@@ -249,9 +312,10 @@ public sealed class SessionTests : IDisposable
     public void TheProfileKeepsTheFirstTimeOfAllGamesAndLosesNothing()
     {
         using (GameSession first = Begin(out _)) PlayWeek(first);
+        DateTimeOffset then = _clock.Now;
         using (GameSession second = Begin(out _, "The Others")) PlayWeek(second);
         ProfileEntry bread = Assert.Single(Profile.Open(ProfilePath).All);
-        Assert.Equal(new("goods/bread", "The Mudlarks", 2, _clock.Now), bread);
+        Assert.Equal(new("goods/bread", "The Mudlarks", 2, then), bread);
 
         File.WriteAllText(ProfilePath, "[{");
         File.WriteAllText(ProfilePath + ".before", "[]");

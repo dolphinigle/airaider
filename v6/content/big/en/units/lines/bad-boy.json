@@ -58,7 +58,8 @@
   "boss/western-kingdom": {"man": [["Your sort always warned their daughters about me.", "laughing"], ["Come on, highness. Get your hands dirty.", "annoyed"], ["I've climbed out of nicer windows than yours, noble.", "laughing"]]},
   "boss/wolfkin-tribes": {"man": [["Howl all you like. I don't come when called.", "refusing"], ["This lot's my pack. Go find another dinner.", "angry"], ["Come for me, pack leader. Not them.", "leave-it-to-me"]]},
   "boss/zombies": {"man": [["That rotten thing scares me. Don't spread it around.", "scared"], ["Hands off, rotten. I'm picky.", "refusing"], ["Back in the ground, you. I'll even say please.", "annoyed"]]},
-  "curio/step-up": {"man": [["Move over. I never ask permission."]]},
+  "curio/person": {"man": [["Did your mother warn you about me?"], ["If I'm kind to you, tell nobody."], ["Easy. I only bite when asked."], ["What's your worst crime? I'll go second."], ["Go on, tell me off. I like it."], ["You were hoping for the nice one, weren't you?"], ["Don't trust the grin, darling."], ["Ask me anything. Just not if I'm all right."]]},
+  "curio/thing": {"man": [["Is this forbidden? Please say it's forbidden."], ["Scold me after. I'll look forward to it."], ["Nobody follows me. I mean that one."], ["Hello, trouble. I'm the other one."], ["Say you'd miss me. Quickly, I'm going."], ["I'm behaving. Don't stare."], ["Ask why I'm doing this. Actually, don't."], ["No orders, sweetheart. I was going anyway."], ["I always got the blame. Might as well go first."], ["I hate this bit. Forget I said that."], ["Any rules about this? I'd like to break one."], ["Worried? Come and hold my hand, then."]]},
   "envoy/catfolk": {"man": [["I'm still banned from your bazaar. Fix that?", "asking"], ["Flatter me more. It's working.", "laughing"], ["Find me your bazaar's crookedest card game. I'll be back.", "leave-it-to-me"]]},
   "envoy/dragon-throne": {"man": [["Careful. You were nearly nice to me.", "annoyed"], ["Tell the Hoardlord I'm using the front door.", "leave-it-to-me"], ["I'll do it my way. Faint if you must.", "leave-it-to-me"]]},
   "envoy/eastern-empire": {"man": [["Say it rudely. Go on, I won't tell.", "laughing"], ["Honoured guest, me? I'll try not to steal anything.", "laughing"], ["Every teacher threw me out. You'd have been kinder.", "sad"]]},
@@ -555,5 +556,14 @@
   "week/week-of-work": {"man": [["I skipped the rules, not the work.", "telling"], ["Honest work, all week. What've you done to me?", "flustered"], ["I've earned a late night. Don't wait up.", "telling"]]},
   "week/week-without-a-job": {"man": [["Leave me idle and I'll find trouble.", "telling"], ["I got so bored I read the rules.", "laughing"], ["Me, nothing to do all week? Weren't you worried?", "asking"]]},
   "week/winter-comes": {"man": [["I'm cold. There, I said it.", "flustered"], ["Snow shows my footprints. I hate that.", "annoyed"], ["I slept rough one winter. Never again.", "sad"]]},
-  "week/you-sent-somebody-away": {"man": [["Whatever they did, I've done worse.", "telling"], ["I carried their bag to the road. So what?", "annoyed"], ["I thought it'd be me you threw out.", "sad"]]}
+  "week/you-sent-somebody-away": {"man": [["Whatever they did, I've done worse.", "telling"], ["I carried their bag to the road. So what?", "annoyed"], ["I thought it'd be me you threw out.", "sad"]]},
+  "year/best-fighter": {"man": [["I fight dirty. Put that in the paper."], ["Still want to scold me? Please do."], ["Don't be scared of me. Not you."]]},
+  "year/best-loaner": {"man": [["I came back, didn't I? Don't ask why."], ["Lend me out again. I need new rules to break."], ["They paid for me. You get the trouble free."]]},
+  "year/best-worker": {"man": [["Best Worker? There goes my bad name."], ["Nobody ordered me to. That's why it got done."], ["Call me lazy now. Go on, try."]]},
+  "year/good": {"man": [["Careful. We're turning respectable."], ["Good year. Can I misbehave now, or do I wait?"], ["If I helped, I'll deny it."]]},
+  "year/hard": {"man": [["I'm not leaving. Don't make a fuss about it."], ["Worse off? Come here, trouble."], ["Rotten year. Scared you too, sweetheart?"]]},
+  "year/most-hurt": {"man": [["No, I won't be careful. Nice try."], ["Where does it hurt? Ask me something easier."], ["Fuss over me. I'll complain, but do it."]]},
+  "year/quick-thinker": {"man": [["Tell me I can't go in. Please."], ["Shut? Says who?"], ["Let me talk to the next stranger. I'll behave. Mostly."]]},
+  "year/rising-star": {"man": [["I listened, for a change. It felt filthy."], ["They swore I'd never come to any good. Awkward."], ["Scold me some more. Look how fast I learn."]]},
+  "year/toughest": {"man": [["Worried about me? Come closer and say so."], ["Still standing. Sorry, everyone who warned you."], ["I grin when they hit me. They hate that."]]}
 }

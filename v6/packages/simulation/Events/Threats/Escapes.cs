@@ -1,5 +1,6 @@
 using Misfits.Calendar;
 using Misfits.Core;
+using Misfits.Items;
 using Misfits.Prestige;
 using Misfits.Quests;
 using Misfits.Units;
@@ -10,6 +11,8 @@ namespace Misfits.Events;
 /// <summary>Now and then somebody we hold runs away. Whoever follows in time brings them back.</summary>
 internal static class Escapes
 {
+    public static void Add(Registry to) => to.Forbid<UseItem>((reading, use) => use.On is AtUnit on ? reading.WhyOnTheRun(on.Unit) : null);
+
     public static void Run(Change change)
     {
         EscapeNumbers numbers = change.Now.The<EventNumbers>().Escapes;

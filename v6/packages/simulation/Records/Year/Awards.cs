@@ -1,14 +1,17 @@
 using System.Collections.Immutable;
 using Misfits.Calendar;
 using Misfits.Core;
+using Misfits.Events;
 using Misfits.Units;
 
 namespace Misfits.Records;
 
 /// <summary>Goes at the end of a year to whoever has the most of something. Nobody has any: it isn't given.</summary>
 /// <param name="Order">The first four given stand on the front of the paper.</param>
-[Words("name")]
-public sealed record Award(Key<Award> Key, int Order, YearSum Most) : IRow<Award>
+/// <param name="Pose">How whoever won it stands in its frame.</param>
+/// <param name="Remark">What they say to it.</param>
+[Words("name", "counts")]
+public sealed record Award(Key<Award> Key, int Order, YearSum Most, Pose Pose, Key<Moment> Remark) : IRow<Award>
 {
     /// <summary>None: mercs and thralls both.</summary>
     public Standing? OnlyFor { get; init; }

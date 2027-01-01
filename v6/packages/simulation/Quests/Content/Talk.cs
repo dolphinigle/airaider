@@ -73,8 +73,10 @@ public sealed record LeavingMoments(
     Key<Moment> WorriesMe);
 
 /// <summary>Before and after a room. What is said before a fight has the name of the enemy.</summary>
+/// <param name="ToThing">As they step up to a curio, also to an animal.</param>
 public sealed record OnTheWayMoments(
-    Key<Moment> StepUp,
+    Key<Moment> ToThing,
+    Key<Moment> ToPerson,
     Key<Moment> SomebodyFell,
     Key<Moment> Hurt,
     Key<Moment> FelledBoss,

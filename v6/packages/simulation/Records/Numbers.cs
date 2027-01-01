@@ -1,5 +1,6 @@
 using Misfits.Core;
 using Misfits.Retirement;
+using Misfits.Units;
 
 namespace Misfits.Records;
 
@@ -23,4 +24,8 @@ public sealed record RecordNumbers(Key<RecordNumbers> Key, MemoryRarity GreatFro
     public required int GoneWithinWeeks { get; init; }
     /// <summary>In letters, when the AI writes it.</summary>
     public required int LongestComment { get; init; }
+    /// <summary>What somebody says on the year that is over, in the first paper after it.</summary>
+    public required Key<Moment> GoodYear { get; init; }
+    /// <summary>At its end we were less famous than at its beginning.</summary>
+    public required Key<Moment> HardYear { get; init; }
 }

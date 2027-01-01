@@ -1,3 +1,4 @@
+using System.Collections.Immutable;
 using Misfits.Core;
 using Misfits.TestCompany;
 using Misfits.Testing;
@@ -196,5 +197,25 @@ public sealed class UsesTests
         Item item = bare.Gets("raise-skill", 3, Cooking);
         Assert.Equal("items/not-open", bare.Refused(new UseItem(item, new AtUnit(cook))));
         Assert.Equal(1, bare.Now.CountOf(item));
+    }
+
+    /// <summary>The only one that can fall can't be the one that rises.</summary>
+    [Fact]
+    public void AnAttributeRisesOnlyWhereAnotherCanFall()
+    {
+        Id<Unit> ann = _game.Joins(Standing.Merc);
+        Item trade = _game.Gets("attribute-trade");
+        Key<AttributeKind> only = Sets(high: 10);
+        Assert.Equal(Share.None, _game.Now.OddsToMove(ann).Single(one => one.Attribute == only).Up);
+        Assert.Equal(only, Assert.Single(_game.Must(new UseItem(trade, new AtUnit(ann))).OfType<AttributeMoved>()).Down);
+        Sets(high: 5);
+        Assert.Equal("items/no-attribute-to-trade", _game.Refused(new UseItem(_game.Gets("attribute-trade"), new AtUnit(ann))));
+
+        Key<AttributeKind> Sets(int high)
+        {
+            Key<AttributeKind> first = _game.Now.Unit(ann).Attributes.Keys.First();
+            _game.Becomes(ann, who => who with { Attributes = who.Attributes.ToImmutableSortedDictionary(one => one.Key, one => Amount.Of(one.Key == first ? high : 5)) });
+            return first;
+        }
     }
 }

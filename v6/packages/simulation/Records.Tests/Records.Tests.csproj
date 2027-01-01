@@ -17,8 +17,10 @@
     <ProjectReference Include="../Trade/Trade.csproj" />
     <ProjectReference Include="../Relics/Relics.csproj" />
     <ProjectReference Include="../Epithets/Epithets.csproj" />
+    <ProjectReference Include="../Vacation/Vacation.csproj" />
     <ProjectReference Include="../Retirement/Retirement.csproj" />
     <ProjectReference Include="../Events/Events.csproj" />
+    <ProjectReference Include="../Factions/Factions.csproj" />
     <ProjectReference Include="../Modules/Modules.csproj" />
     <ProjectReference Include="../Records/Records.csproj" />
     <ProjectReference Include="../Week/Week.csproj" />

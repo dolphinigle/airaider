@@ -47,7 +47,8 @@ public static class Pens
         to.Hear<UnitLeft>((change, left) =>
         {
             Forget(change, left.Unit);
-            change.Drop(CaptiveState.Recovery, left.Unit);
+            // Whoever retires keeps everything for the day they come back, this too.
+            if (left.By != Departure.Retired) change.Drop(CaptiveState.Recovery, left.Unit);
         });
     }
 

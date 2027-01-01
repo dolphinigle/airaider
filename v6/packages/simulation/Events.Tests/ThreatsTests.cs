@@ -143,6 +143,15 @@ public sealed class ThreatsTests
         Assert.InRange((double)(Weeks - 50) / cards, 20, 28);
     }
 
+    /// <summary>Whoever collects, and whoever most of our mercs are: it stands on the front page.</summary>
+    [Fact]
+    public void EveryCollectorIsInTheNews()
+    {
+        TestGame game = Company.With(Newsreader.Embassy, 1).HasReadAll();
+        foreach (Faction faction in game.Now.Defs<Faction>())
+            Assert.Contains(game.Now.Defs<Event>(), row => row.Comes == Comes.Must && row.When.Count == 0 && row.After.OfType<Told>().Any(told => told.Fact == nameof(CollectorsCame) && told.Fields.Any(field => faction.Key.Equals(field.Value))));
+    }
+
     [Fact]
     public void SomebodyRunsAndIsCaughtAgain()
     {

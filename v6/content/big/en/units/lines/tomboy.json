@@ -58,7 +58,8 @@
   "boss/western-kingdom": {"woman": [["I don't curtsy. Get your guard up!", "refusing"], ["Titles don't make you quick, do they?", "asking"], ["Ooh, let me knock that one in the mud!", "attacking"]]},
   "boss/wolfkin-tribes": {"woman": [["Nobody run off. That one would love a chase.", "calling-out"], ["Bet I can howl louder. Awooo!", "laughing"], ["You lead your pack? I was always out front too.", "asking"]]},
   "boss/zombies": {"woman": [["If it grabs you, kick. Kick hard!", "worried"], ["That's the worst one. Give it to me.", "leave-it-to-me"], ["Don't let me end up like that, all right?", "scared"]]},
-  "curio/step-up": {"woman": [["Shift over. My go."]]},
+  "curio/person": {"woman": [["I don't curtsey. Hello will have to do."], ["Bet I can guess your name in three."], ["What d'you want? Short version."], ["Call me sweetheart and we'll fall out."], ["I won every race in my village. Just saying."], ["Nobody sent me over. I just got here quickest."], ["Staring contest? No? Talk to me, then."], ["Say it straight. I'm hopeless with hints."]]},
+  "curio/thing": {"woman": [["Got here ahead of you all. It's mine!"], ["Who's counting? Somebody has to count."], ["No helping! It doesn't count if you help."], ["Nobody say careful. I hate careful."], ["The boys always said wait here. I never did."], ["You can have the next one. Fair's fair."], ["I hate losing. Just so you know."], ["Ugh, butterflies. Tell nobody."], ["Are you watching? You'd better be watching."], ["Bet you my pudding I don't need help."], ["Don't fuss. I like a good bruise."], ["Please don't let me look silly. Not today."]]},
   "envoy/catfolk": {"woman": [["Bet you we're back early. Name your stakes.", "leave-it-to-me"], ["You always land on your feet? Show me how.", "asking"], ["I'd love to race you over the bazaar roofs.", "leave-it-to-me"]]},
   "envoy/dragon-throne": {"woman": [["I don't curtsey. Not even for your Hoardlord.", "refusing"], ["Have you ever once scraped your knee, Your Grandness?", "annoyed"], ["Tell the Hoardlord to time us.", "telling"]]},
   "envoy/eastern-empire": {"woman": [["I'm a rotten guest. I run indoors.", "laughing"], ["So patient! I'd have burst by now.", "annoyed"], ["I never sat still for lessons. You'd have despaired.", "laughing"]]},
@@ -555,5 +556,14 @@
   "week/week-of-work": {"woman": [["Good week's work. Did anybody do more than me?", "asking"], ["Don't thank me. Just say I was quickest.", "annoyed"], ["Work's done. Anybody for a wrestle?", "leave-it-to-me"]]},
   "week/week-without-a-job": {"woman": [["A whole week! I've run round the fort forty times.", "laughing"], ["I can't sit about. Set me a challenge.", "asking"], ["Don't pick me last next week.", "worried"]]},
   "week/winter-comes": {"woman": [["My bad shoulder knows it's winter. Don't fuss.", "annoyed"], ["Cold or not, I'm running tomorrow.", "leave-it-to-me"], ["Winter makes me restless. Spar with me indoors?", "calling-out"]]},
-  "week/you-sent-somebody-away": {"woman": [["You sent them off? Say why. Straight out.", "angry"], ["I'd have stuck up for them, you know.", "telling"], ["Was it something they did? I've done plenty.", "asking"]]}
+  "week/you-sent-somebody-away": {"woman": [["You sent them off? Say why. Straight out.", "angry"], ["I'd have stuck up for them, you know.", "telling"], ["Was it something they did? I've done plenty.", "asking"]]},
+  "year/best-fighter": {"woman": [["Who hit second most? Was it close?"], ["Hardest hitter! Beats being called pretty."], ["My knuckles ache. I quite like it."]]},
+  "year/best-loaner": {"woman": [["After a hire, I always run the last mile home."], ["All that gold's ours. Go on, top it!"], ["Who kept my races going while I was lent out?"]]},
+  "year/best-worker": {"woman": [["Did nobody notice I was racing you at work?"], ["Look at these blisters! Aren't they great?"], ["Come on, beat my pace!"]]},
+  "year/good": {"woman": [["We're actually winning!"], ["I wish the boys back home could see us."], ["Bet you next year's even better. Loser runs laps."]]},
+  "year/hard": {"woman": [["So we're behind. I like catching up."], ["We're not out!"], ["Nobody pat my head. I'm only a bit sad."]]},
+  "year/most-hurt": {"woman": [["Lying in bed was worse than the wounds."], ["It's only blood."], ["Don't make me sit out. I hate watching."]]},
+  "year/quick-thinker": {"woman": [["I hate being beaten by a door."], ["Over, under or through. Just pick one, quick!"], ["Me, clever? Say that again, slowly."]]},
+  "year/rising-star": {"woman": [["I'm catching you up!"], ["Tell me what I still do badly. No compliments."], ["I hate losing, so I practised till dark."]]},
+  "year/toughest": {"woman": [["Still standing. Told you!"], ["Go on, punch my stomach. Hard as you like."], ["I fell out of every tree back home."]]}
 }

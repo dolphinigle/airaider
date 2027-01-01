@@ -9,7 +9,10 @@ namespace Misfits.Records;
 public sealed record FoodLastsThrough(Key<Season> Season) : Condition;
 
 /// <summary>Told as this season ends: the company was here from its first week, and nobody went hungry in any.</summary>
-public sealed record NobodyWentHungryIn(Key<Season> Season) : Condition;
+public sealed record NobodyWentHungryIn(Key<Season> Season) : Condition
+{
+    protected override string IsAbout => nameof(SeasonTurned);
+}
 
 /// <summary>What the goals ask about a season in which little grows.</summary>
 internal static class HardSeasons

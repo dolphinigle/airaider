@@ -75,10 +75,13 @@ internal sealed partial class SquadStrip : Control
         gone.TweenCallback(Callable.From(slip.QueueFree));
     }
 
-    public override void _Draw()
+    public override void _Draw() => DrawGround(this);
+
+    /// <summary>Dark, and its upper edge melts into the picture.</summary>
+    public static void DrawGround(Control on)
     {
-        DrawTextureRect(Melting, new(0, -Melts, Size.X, Melts), false);
-        DrawRect(new(0, 0, Size.X, Size.Y), Ground with { A = .96f });
+        on.DrawTextureRect(Melting, new(0, -Melts, on.Size.X, Melts), false);
+        on.DrawRect(new(Vector2.Zero, on.Size), Ground with { A = .96f });
     }
 
     /// <summary>Where something won flies to, on the stage.</summary>

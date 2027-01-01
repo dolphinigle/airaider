@@ -57,20 +57,40 @@ public sealed class FamilyTests
         Key<People> PeopleOf(Id<Person> person) => game.Now.Person(person) is { Unit: { } unit } ? game.Now.Unit(unit).People : game.Now.Person(person).Outside!.People;
     }
 
-    /// <summary>So it is of two men until their stories are written: folder 2 writes them.</summary>
-    [Fact]
-    public void WithoutAStoryItHappensAllTheSame()
+    /// <summary>A ritual in the pregnancy's place, and a birth and a first birthday that go on with it; the child is of their sex.</summary>
+    [Theory]
+    [InlineData(Gender.Man)]
+    [InlineData(Gender.Woman)]
+    public void TwoOfOneSexHaveStoriesOfTheirOwn(Gender gender)
     {
         TestGame game = Company.New().HasReadAll();
-        Id<Unit> you = game.ComesAs(Gender.Man), yours = game.ComesAs(Gender.Man);
-        game.Becomes(you, who => who with { IsAvatar = true });
-        game.Do(change => change.Marry(you, yours));
-        for (int week = 0; week < 300 && game.Now.Company().Count < 3; week++)
+        Id<Unit> one = game.ComesAs(gender), other = game.ComesAs(gender);
+        game.Do(change => change.Marry(one, other));
+        List<(FamilyStep Step, Gender? A, Gender? B)> told = [];
+        for (int week = 0; week < 400 && game.Now.Company().Count < 3; week++)
         {
             game.LiveAWeek();
-            game.NextPaper();
+            told.AddRange(from story in game.NextPaper() let row = game.Now.Def(story.Event) where row.Family is not null let says = row.Stories[story.Story - 1] select (row.Family!.Step, says.A, says.B));
         }
-        Id<Unit> son = Assert.Single(game.Now.Company(), unit => unit != you && unit != yours);
-        Assert.Equal((Gender.Man, 2), (game.Now.Unit(son).Gender, game.Now.RelativesOf(son).Count));
+        foreach (FamilyStep step in new[] { FamilyStep.Expecting, FamilyStep.Birth, FamilyStep.Birthday }) Assert.Contains((step, gender, gender), told);
+        Assert.Contains(told, story => story.Step == FamilyStep.Return);
+        Id<Unit> child = Assert.Single(game.Now.Company(), unit => unit != one && unit != other);
+        Assert.Equal((gender, 2), (game.Now.Unit(child).Gender, game.Now.RelativesOf(child).Count));
+    }
+
+    /// <summary>Whatever the two peoples, either way round.</summary>
+    [Fact]
+    public void EveryTwoOfOneSexHaveOne()
+    {
+        Reading content = Company.New().Now;
+        Key<People>[] peoples = [.. content.Defs<People>().Select(people => people.Key)];
+        foreach (FamilyStep step in new[] { FamilyStep.Expecting, FamilyStep.Birth, FamilyStep.Birthday })
+        {
+            Story[] stories = [.. content.Defs<Event>().Where(row => row.Family?.Step == step).SelectMany(row => row.Stories).Where(story => story.A is not null && story.A == story.B)];
+            foreach (Gender gender in Enum.GetValues<Gender>())
+                foreach ((int at, Key<People> one) in peoples.Index())
+                    foreach (Key<People> other in peoples[at..])
+                        Assert.Single(stories, story => story.A == gender && story.Fits!.Child is null && ((story.Fits.A, story.Fits.B) == (one, other) || (story.Fits.A, story.Fits.B) == (other, one)));
+        }
     }
 }

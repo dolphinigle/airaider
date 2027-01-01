@@ -66,6 +66,27 @@ internal sealed partial class Printing : Control
 
     public void Stars(Vector2 at, float size, Star stars) => _all.Add(() => People.Stars.Draw(this, at, size, stars));
 
+    /// <summary>The Kit's arrow, drawn to the left and printed to the right: from what is to what will be.</summary>
+    public void Arrow(Rect2 where, Color ink) => _all.Add(() =>
+    {
+        DrawSetTransform(new(2 * where.Position.X + where.Size.X, 0), 0, new(-1, 1));
+        Drawn.Of("arrow").Stamp(this, where, ink);
+        DrawSetTransform(Vector2.Zero);
+    });
+
+    /// <summary>Lines aslant over what is lost of something.</summary>
+    public void Hatch(Rect2 where, Color ink) => _all.Add(() =>
+    {
+        const float Apart = 8;
+        float high = where.Size.Y;
+        // Each goes up to the right, and is cut where the place ends.
+        for (float from = -high; from < where.Size.X; from += Apart)
+        {
+            float left = Math.Max(from, 0), right = Math.Min(from + high, where.Size.X);
+            DrawLine(where.Position + new Vector2(left, high - (left - from)), where.Position + new Vector2(right, high - (right - from)), ink, 2, true);
+        }
+    });
+
     /// <summary>In the middle of a place, and smaller if they would not fit.</summary>
     public void Stars(Rect2 where, Star stars)
     {

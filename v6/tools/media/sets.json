@@ -24,6 +24,7 @@
       { "folder": "work/airaider-sprites-v6/cast", "files": "(.+?)--(.+)\\.json", "key": "marks/people/$1/$2" },
       { "folder": "work/airaider-sprites-v6/enemy", "files": "(.+)\\.json", "key": "marks/enemies/$1" },
       { "folder": "work/airaider-sprites-v6/envoy", "files": "(.+)\\.json", "key": "marks/envoys/$1" },
+      { "folder": "assets/figures", "files": "(edges)\\.json", "key": "marks/$1" },
       { "folder": "work/airaider-sprites-v6/sway", "files": "(.+?)--(.+)\\.json", "key": "marks/sway/people/$1/$2" },
       { "folder": "work/airaider-sprites-v6/sway", "files": "((?!.*--).+-(?:normal|elite|boss)-[a-z])\\.json", "key": "marks/sway/enemies/$1" },
       { "folder": "work/airaider-sprites-v6/sway", "files": "((?!.*--).+-(?:man|woman)\\d)\\.json", "key": "marks/sway/envoys/$1" }
@@ -40,6 +41,9 @@
     ] },
     { "set": "envoys", "group": "paper", "from": [
       { "folder": "assets/envoys", "files": "([^/]+)\\.webp", "key": "envoys/$1" }
+    ] },
+    { "set": "lodgings", "group": "fort", "from": [
+      { "folder": "assets/lodgings", "files": "((?:room|cell)/.+)\\.webp", "key": "lodgings/$1" }
     ] },
     { "set": "covers", "group": "paper", "from": [
       { "folder": "assets/covers", "files": "((?:cut|open)/.+)\\.webp", "key": "covers/$1" }
@@ -61,6 +65,7 @@
       { "folder": "assets/fort/rooms", "files": "(rooms|effects)\\.json", "key": "places/fort/$1" },
       { "folder": "assets/quests", "files": "(effects|curio-sizes)\\.json", "key": "places/quests/$1" },
       { "folder": "assets/decorations", "files": "(decorations)\\.json", "key": "places/$1" },
+      { "folder": "assets/paper-screens/year", "files": "(frames)\\.json", "key": "places/paper/$1" },
       { "folder": "assets/flag", "files": "(flags)\\.json", "key": "places/$1" },
       { "folder": "assets/land", "files": "(lands)\\.json", "key": "places/$1" }
     ] },
@@ -79,6 +84,7 @@
     { "set": "paper", "group": "paper", "from": [
       { "folder": "assets/paper-drawings", "files": "(.+)\\.webp", "key": "paper/drawings/$1" },
       { "folder": "assets/newspaper", "files": "(.+)\\.webp", "key": "paper/news/$1" },
+      { "folder": "assets/paper-screens", "files": "(.+)\\.webp", "key": "paper/screens/$1" },
       { "folder": "assets/building-woodcuts", "files": "$1.webp", "key": "paper/buildings/$1", "names": "names/building-woodcuts.json" },
       { "folder": "assets/faction-woodcuts", "files": "(.+)\\.webp", "key": "paper/factions/$1" },
       { "folder": "repo/docs/img/concept-art/prestige/pieces", "files": "menu-gallery\\.webp", "key": "paper/gallery" },
@@ -117,6 +123,7 @@
     { "set": "sound", "group": "sound", "from": [
       { "folder": "assets/sound", "files": "(.+)\\.ogg", "key": "sound/$1" },
       { "folder": "assets/quest-ui/titles/sound", "files": "(.+)\\.ogg", "key": "sound/title/$1" },
+      { "folder": "assets/quest-ui/check", "files": "(.+)\\.ogg", "key": "sound/check/$1" },
       { "folder": "assets/apps/game/sound/audio", "files": "((?!bed-).+)\\.ogg", "key": "sound/game/$1" }
     ] },
     { "set": "music", "group": "music", "from": [

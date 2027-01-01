@@ -1,5 +1,6 @@
 using System.Collections.Immutable;
 using Misfits.Core;
+using Misfits.Epithets;
 using Misfits.Events;
 using Misfits.Quests;
 using Misfits.Units;
@@ -60,6 +61,7 @@ internal static class PickNews
     private static Seq<Slot> NamedBy(Reading reading, Fact fact) => fact switch
     {
         StarChanged star => [new("skill", reading.NameOf(star.Skill))],
+        EpithetEarned earned => [new("nickname", new OwnEpithet(earned.Unit, earned.Epithet))],
         QuestEnded ended => [new("difficulty", reading.NameOf(ended.Walk.Quest.Difficulty))],
         _ => [],
     };

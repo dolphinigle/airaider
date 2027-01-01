@@ -21,22 +21,27 @@ public static class FightWords
         };
     }
 
-    public static Line AboutMod(this Reading reading, Key<FoeMod> mod) => reading.Def(mod).Does[0] switch
+    /// <param name="star">Of a starred one: it does so much of the whole. None: all of it.</param>
+    public static Line AboutMod(this Reading reading, Key<FoeMod> mod, Star? star = null)
     {
-        MoreHp more => Line.Of("battle/mod/more-hp", ("more", more.By)),
-        TakesLess { From: [var one, var other] } less => Line.Of("battle/mod/takes-less-from", ("share", Left(less.By)), ("one", reading.NameOf(one)), ("other", reading.NameOf(other))),
-        TakesLess less => Line.Of("battle/mod/takes-less", ("share", Left(less.By))),
-        HitsMore { With: { } kind } more => Line.Of("battle/mod/hits-with", ("more", more.By), ("kind", reading.NameOf(kind))),
-        HitsMore more => Line.Of("battle/mod/hits-more", ("more", more.By)),
-        ActsFaster faster => Line.Of("battle/mod/faster", ("more", faster.By)),
-        Poisons => Line.Of("battle/mod/poisons"),
-        RisesOnce => Line.Of("battle/mod/rises"),
-        Regenerates => Line.Of("battle/mod/regenerates"),
-        DrinksLife => Line.Of("battle/mod/drinks-life"),
-        HurtsBack { From: [var one, var other] } => Line.Of("battle/mod/hurts-back", ("one", reading.NameOf(one)), ("other", reading.NameOf(other))),
-        Ambushes ambush => Line.Of("battle/mod/ambushes", ("seconds", Amount.Of(ambush.SecondsWithBoss))),
-        var part => throw new UnreachableException($"Nobody says what {part} does."),
-    };
+        Share size = star is { } has ? reading.The<FoeNumbers>().With(has) - Share.All : Share.All;
+        return reading.Def(mod).Does[0] switch
+        {
+            MoreHp more => Line.Of("battle/mod/more-hp", ("more", more.By * size)),
+            TakesLess { From: [var one, var other] } less => Line.Of("battle/mod/takes-less-from", ("share", Left(less.By * size)), ("one", reading.NameOf(one)), ("other", reading.NameOf(other))),
+            TakesLess less => Line.Of("battle/mod/takes-less", ("share", Left(less.By * size))),
+            HitsMore { With: { } kind } more => Line.Of("battle/mod/hits-with", ("more", more.By * size), ("kind", reading.NameOf(kind))),
+            HitsMore more => Line.Of("battle/mod/hits-more", ("more", more.By * size)),
+            ActsFaster faster => Line.Of("battle/mod/faster", ("more", faster.By * size)),
+            Poisons => Line.Of("battle/mod/poisons"),
+            RisesOnce => Line.Of("battle/mod/rises"),
+            Regenerates => Line.Of("battle/mod/regenerates"),
+            DrinksLife => Line.Of("battle/mod/drinks-life"),
+            HurtsBack { From: [var one, var other] } => Line.Of("battle/mod/hurts-back", ("one", reading.NameOf(one)), ("other", reading.NameOf(other))),
+            Ambushes ambush => Line.Of("battle/mod/ambushes", ("seconds", Amount.Of(ambush.Seconds)), ("withBoss", Amount.Of(ambush.SecondsWithBoss))),
+            var part => throw new UnreachableException($"Nobody says what {part} does."),
+        };
+    }
 
     /// <summary>Twice as tough takes half.</summary>
     private static Share Left(Share by) => (Unrounded.One / (Share.All + by)).ToShare();

@@ -59,6 +59,9 @@ public sealed record Place(Key<Place> Key, Key<EnemyKind> Enemy, Key<PlaceKind> 
     public Key<Land>? Land { get; init; }
     /// <summary>It is drawn big on the map.</summary>
     public bool IsLandmark { get; init; }
+
+    /// <summary>By its key, or by the one it has with somebody of the other sex.</summary>
+    public Curio? CurioCalled(string key) => Curios.FirstOrDefault(curio => curio.Key == key || curio.Other == key);
 }
 
 /// <summary>By their keys in the sound table: what runs on, what comes now and then, what is heard far away.</summary>

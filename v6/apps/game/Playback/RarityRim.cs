@@ -10,7 +10,8 @@ internal static class RarityRim
     /// <summary>So much of its width is frame.</summary>
     public const float Frame = .077f;
 
-    public static void Draw(CanvasItem on, Rect2 box, Star star) => on.DrawTextureRect(Printed.Of($"card-{Math.Clamp(star.Whole, 1, 5)}{(star.Halves % 2 == 1 && star.Whole < 5 ? "h" : "")}"), box, false);
+    /// <param name="dye">None: as it is printed.</param>
+    public static void Draw(CanvasItem on, Rect2 box, Star star, Color? dye = null) => on.DrawTextureRect(Printed.Of($"card-{Math.Clamp(star.Whole, 1, 5)}{(star.Halves % 2 == 1 && star.Whole < 5 ? "h" : "")}"), box, false, dye);
 
     /// <summary>Its colour over a painted scene: a little lighter than on paper.</summary>
     public static Color Light(int stars) => Colours.Rarity(stars).Lightened(.22f);
@@ -29,6 +30,9 @@ internal sealed partial class RarityFace : Control
         AddChild(_face = new(kit, look, size - new Vector2(2 * rim, 2 * rim), 5, hasGround: false) { Position = new(rim, rim) });
     }
 
+    /// <summary>They came home with a new wound: the plain card, dyed red.</summary>
+    public bool IsHurt { get; init; }
+
     public bool IsGrey
     {
         set
@@ -38,5 +42,5 @@ internal sealed partial class RarityFace : Control
         }
     }
 
-    public override void _Draw() => RarityRim.Draw(this, new(Vector2.Zero, Size), _star);
+    public override void _Draw() => RarityRim.Draw(this, new(Vector2.Zero, Size), IsHurt ? Star.Lowest : _star, IsHurt ? Colours.Bad.Lightened(.25f) : null);
 }

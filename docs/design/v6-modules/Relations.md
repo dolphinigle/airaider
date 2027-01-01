@@ -280,10 +280,13 @@ A status is lost only 10 beyond its threshold; then the highest one below it tha
 
 - kin of any degree on the family tree, however far;
 - step-family: somebody and a person their parent was ever married to, or that person's children;
+- two whose children are married to each other: their own wedding would make step-family of a married couple *(Claude's)*;
 - a child born here and anybody who was already in the company in the week they were sent away (`Joined` up to `SentAway`), the avatar too;
 - two thralls (1426), and any captive.
 
 > *Test:* one family with every tie there is, one step-parent who has left, one child who came home, one merc hired before and one hired after they were sent away: of all pairs only the child and the one hired after may.
+
+**A wedding can make step-family of two who were lovers or engaged:** they part that day, as in a break-up; the player's Love Interest is none any more, asked or not *(Claude's, after 3998)*.
 
 **The player's marriage** (4001, 4006 to 4009)
 

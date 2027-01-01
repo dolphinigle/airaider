@@ -19,6 +19,8 @@ SAYS = {
     'TeachesThem': lambda _: 'somebody-learned-a-lot',
     'MovesTraining': lambda fields: 'captives-obey-better' if fields['sooner'] else 'captives-obey-worse',
     'MovesRecoveryOf': lambda _: None,
+    'HurtsThem': lambda _: None,
+    'HealsSomebody': lambda _: None,
     'BringsFind': lambda fields: {'recruit': 'stranger-at-the-gate', 'captive': 'new-captives', 'relic': 'old-thing-turned-up', 'chest': 'box-turned-up'}[fields['kind']],
     'BringsItem': lambda _: 'useful-gift',
     'MovesFavour': UP('faction-likes-us-more', 'faction-likes-us-less'),
@@ -31,6 +33,14 @@ SAYS = {
 }
 # What the fact behind it says, when the event itself does nothing that has lines.
 BAD = ('RaidCame', 'FortFell', 'CollectorsCame', 'UnitRanAway')
+ALLIANCES = ('military-alliance', 'trade-alliance', 'spy-alliance')
+
+
+def is_bad(after):
+    """Whoever may raid us now is no friend, and an alliance that ends is a loss; a war that ends is not."""
+    told = after.get('Told', {})
+    return (told.get('fact') in BAD or told.get('fact') == 'FirstReady' and told.get('what', {}).get('kind') == 'may-raid'
+            or told.get('fact') == 'RelationOver' and after.get('ToldOfRelation', {}).get('kind') in ALLIANCES)
 
 
 def remark_on(event):
@@ -44,7 +54,9 @@ def remark_on(event):
         (word, fields), = one.items()
         if says := SAYS[word](fields):
             return {'moment': f'paper/{says}'}
-    is_good = event.get('side') == 'good' or event.get('side') is None and after.get('Told', {}).get('fact') not in BAD
+    if any('SendsFirstEnvoy' in one for one in event.get('when', ())):
+        return {'moment': 'paper/faction-likes-us-more'}  # the points come with the opening, not by the event
+    is_good = event.get('side') == 'good' or event.get('side') is None and not is_bad(after)
     news = f'paper/{"good" if is_good else "bad"}-news'
     whose = next((fields['of'] for one in event.get('does', ()) for fields in one.values() if fields.get('of') in ('a', 'b')), 'a')
     if event.get('cast', {}).get(whose) in ('merc', 'thrall', 'either'):

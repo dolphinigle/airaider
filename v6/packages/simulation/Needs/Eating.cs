@@ -47,18 +47,18 @@ public static class Eating
         TellFirsts(change, sharing.Baskets, goods);
     }
 
-    /// <summary>In the book each need stands by itself. It is split by running totals, so that the parts add up to what is taken.</summary>
-    private static void TakeGood(Change change, Demand demand)
+    /// <summary>In the book each need stands by itself. What there is and what is lacking are each split by running totals, so that the parts add up and nobody uses more than they want.</summary>
+    internal static void TakeGood(Change change, Demand demand)
     {
         if (demand.Cover < Share.All) change.Tell(new NeedShort(demand.Good, demand.Cover));
-        Amount free = change.Now.Free(Holdings.Of(demand.Good)), all = free < demand.Wanted ? free : demand.Wanted, taken = Amount.Zero, wanted = Amount.Zero;
+        Amount free = change.Now.Free(Holdings.Of(demand.Good)), all = free < demand.Wanted ? free : demand.Wanted, lack = demand.Wanted - all, taken = Amount.Zero, lacking = Amount.Zero;
         Share whole = demand.For.Aggregate(Share.None, (sum, one) => sum + one.Takes), part = Share.None;
         foreach (WantedFor one in demand.For)
         {
             part += one.Takes;
-            (Amount takenThen, Amount wantedThen) = (Of(all), Of(demand.Wanted));
-            change.Use(demand.Good, takenThen - taken, wantedThen - wanted, UsedBy(change.Now, one.Need, one.People));
-            (taken, wanted) = (takenThen, wantedThen);
+            (Amount takenThen, Amount lackingThen) = (Of(all), Of(lack));
+            change.Use(demand.Good, takenThen - taken, takenThen - taken + lackingThen - lacking, UsedBy(change.Now, one.Need, one.People));
+            (taken, lacking) = (takenThen, lackingThen);
         }
 
         Amount Of(Amount sum) => new(Rounding.Divide((Int128)sum.Hundredths * part.Parts, whole.Parts));

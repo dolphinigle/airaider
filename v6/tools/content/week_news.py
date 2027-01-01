@@ -25,6 +25,8 @@ BROUGHT = {
     'A faction does something for us for the first time': {'recruit', 'lootbox', 'blueprint', 'extra_quest', 'relic', 'captive'},
     **{row: {'mood'} for row in NAMES['family']},
 }
+# The Embassy's opening brings the first envoys, and they ten points of favour (Events.md rule 23).
+ENVOYS_BRING = {'favour'}
 
 
 def queued_by(row):
@@ -65,7 +67,8 @@ def family(row):
 
 
 def event(row, weight):
-    does = [word for word in row['does'] if word['t'] not in BROUGHT.get(row['row'], ())]
+    brought = BROUGHT.get(row['row'], set()) | (ENVOYS_BRING if any(word['t'] == 'envoy' for word in row.get('when') or []) else set())
+    does = [word for word in row['does'] if word['t'] not in brought]
     made = {'key': row['id'], 'comes': row['slot'], 'star': star(row['star']), 'side': row.get('side')}
     if row['row'] in NAMES['family']:
         made['family'], stories = family(row)
@@ -169,8 +172,8 @@ KINDS = {
     'The squad brings home something rare (4★ and 5★ only)': ('rare-find', 'always', rare_find),
     'We beat the raiders': ('raid-beaten', 'always', lambda row: [told('QuestEnded', **WON, walk__quest__origin='at-home'), {'QuestWasAgainst': {'enemy': enemy(row['thing'])}}]),
     'The raiders attack this week': ('raid-this-week', 'always', lambda row: [told('RaidWarned', by=enemy(row['thing']))]),
-    'The first injury': ('first-wound', 'once-in-all', lambda row: [told('Wounded', unit='A', wound__kind=row['thing']), {'StandingIs': {'who': 'A', 'standing': 'merc'}}]),
-    'Somebody comes home hurt': ('comes-home-hurt', 'always', lambda row: [told('Wounded', unit='A', wound__star=int(row['thing'][0]))]),
+    'The first injury': ('first-wound', 'once-in-all', lambda row: [told('Wounded', unit='A', wound__kind=row['thing'], isAtHome=False), {'StandingIs': {'who': 'A', 'standing': 'merc'}}]),
+    'Somebody comes home hurt': ('comes-home-hurt', 'always', lambda row: [told('Wounded', unit='A', wound__star=int(row['thing'][0]), isAtHome=False)]),
     'A wound has healed': ('wound-healed', 'always', lambda row: [told('Healed', unit='A', wound__kind=row['thing'], wound__star=at_least(2))]),
     "A merc's skill reaches 4★": ('skill-reaches-4', 'always', lambda row: [told('StarChanged', unit='A', to=4, **{'from': {'atMost': 3.5}}), {'StandingIs': {'who': 'A', 'standing': 'merc'}}]),
     'The other ties': ('ties', 'always', tie),

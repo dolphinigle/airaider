@@ -16,6 +16,12 @@ public sealed class KitTests
     [InlineData(-300, "−3")]
     public void ANumberIsRounded(long hundredths, string reads) => Assert.Equal(reads, Numbers.Rounded(new(hundredths)));
 
+    [Theory]
+    [InlineData(999_949, "9,999")]
+    [InlineData(1_000_000, "10k")]
+    [InlineData(2_095_000, "20k")]
+    public void InASmallPlaceThousandsAreCountedAndNeverTooMany(long hundredths, string reads) => Assert.Equal(reads, Numbers.Short(new(hundredths)));
+
     [Fact]
     public void AChangeHasItsSign() => Assert.Equal(("+3", "−3", "0", "+<1"), (Numbers.Change(new(310)), Numbers.Change(new(-310)), Numbers.Change(Amount.Zero), Numbers.Change(new(20))));
 

@@ -97,7 +97,7 @@ public static class Dealing
     private static bool CanAskFor(Reading reading, FactionWork kind) => kind switch
     {
         FactionWork.Relic => reading.Relics().Count > 0,
-        FactionWork.Captive => reading.Captives().Count > 0,
+        FactionWork.Captive => reading.MaySellCaptives() && reading.Captives().Count > 0,
         FactionWork.Loan => reading.Mercs().Count > 0,
         _ => true,
     };

@@ -119,14 +119,18 @@ internal sealed partial class Battle
         if (one.IsDown || one.Venoms.Count == 0) return;
         Amount before = one.Hp, most = new(-1);
         Combatant worst = one.Venoms[0].By;
-        foreach (Venom venom in one.Venoms)
+        foreach ((int number, Venom venom) in one.Venoms.Index())
         {
             Amount damage = Hurt(one, venom.By, Unrounded.Of(venom.Next()), venom.By.Fighter?.Element, How.Venom).Damage;
             if (damage > most) (most, worst) = (damage, venom.By);
+            if (one.Hp > Amount.Zero && number < one.Venoms.Count - 1) continue;
+            _blows?.Add(new Ticked(_now, one.Who, worst.Who, before - one.Hp, one.Hp, one.Hp == Amount.Zero));
+            // Whoever's poison took the last of it has felled them, though another's may have done more. If they rise, the rest is paid by what they have then.
+            After(one, venom.By);
+            if (one.IsDown) break;
+            (before, most) = (one.Hp, new(-1));
         }
         one.Venoms.RemoveAll(venom => venom.IsPaid);
-        _blows?.Add(new Ticked(_now, one.Who, worst.Who, before - one.Hp, one.Hp, one.Hp == Amount.Zero));
-        After(one, worst);
     }
 
     /// <summary>On every foe, whoever has the bombs still standing or not.</summary>

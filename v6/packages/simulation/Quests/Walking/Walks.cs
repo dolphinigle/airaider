@@ -47,22 +47,16 @@ public static class Walks
             return;
         }
         Quest quest = change.Now.PlannedQuest()!;
-        List<Goer> squad = [], without = [];
-        foreach (Goer goer in plan.Squad)
-        {
-            Cost cost = goer.Item is { } item ? new() { Pays = change.Now.ItemCost(quest, item) } : Cost.Nothing;
-            bool isThere = change.Now.CantPay(cost) is null;
-            if (isThere) change.Pay(cost, Line.Of("quests/packed", ("quest", change.Now.CalledOf(quest))));
-            else without.Add(goer);
-            squad.Add(isThere ? goer : goer with { Item = null });
-        }
+        Seq<Goer> squad = change.Now.AsTheyLeave(quest, plan.Squad), without = plan.Squad.Where(goer => !squad.Contains(goer)).ToSeq();
+        foreach (Key<BattleItem> item in squad.Select(goer => goer.Item).OfType<Key<BattleItem>>().ToSeq())
+            change.Pay(new() { Pays = change.Now.ItemCost(quest, item) }, Line.Of("quests/packed", ("quest", change.Now.CalledOf(quest))));
         change.NoteReach();
         change.Set(QuestState.Plan, Plan.None);
         foreach (Goer goer in squad) change.SetDuty(goer.Unit, new(DutyKind.OnQuest, change.Now.Week()));
-        Walk walk = change.Now.SetOut(quest, squad.ToSeq());
+        Walk walk = change.Now.SetOut(quest, squad);
         change.Set(QuestState.Walk, new(walk));
         change.Unseen(unseen => Leaving.Tell(unseen, walk));
-        change.Tell(new SquadLeft(quest, walk.Squad, without.ToSeq()));
+        change.Tell(new SquadLeft(quest, walk.Squad, without));
     }
 
     /// <summary>Everything is theirs now: what they found, and more or less gold by who went.</summary>
@@ -142,7 +136,7 @@ public static class Walks
         Share chance = change.Now.CheckChance(by, room.Skill, walk.Quest.Level, walk.PackOf());
         bool isPassed = change.Dice(AtACheck, walk.Quest.Id.Number, walk.Rooms).Chance(chance);
         Walk after = walk.Checked(room, MostOf(change.Now, walk), isPassed ? Share.All : Share.None, change.Now.The<FoeNumbers>().Costs);
-        Tried tried = new(walk.Rooms, by, room.Skill, chance, isPassed, after.Squad.Select(walker => walker.Hp).ToSeq());
+        Tried tried = new(walk.Rooms, by, room.Skill, chance, isPassed, after.Squad.Select(walker => walker.Hp).ToSeq()) { Level = change.Now.WorkingLevel(by, room.Skill).Total };
         after = after with { Used = [.. after.Used, new(by, room.Skill)], Checks = [.. after.Checks, tried] };
         if (isPassed && room is PrizeRoom prize) after = after.With(prize.Prize);
         if (!isPassed && room is HazardRoom { Hazard: Holds.Wound }) Wound(change, walk, by);

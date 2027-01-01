@@ -1,6 +1,5 @@
 using Misfits.Core;
 using Misfits.Fort;
-using Misfits.Stock;
 using Misfits.TestCompany;
 using Misfits.Testing;
 using Misfits.Units;
@@ -33,15 +32,18 @@ public sealed class BattleItemsTests
     [Fact]
     public void UpkeepGoesByTheWorkOfTheQuestAndTheArsenal()
     {
-        // A third of nine weeks' work, at ten gold each: 30 gold of stone.
+        // A third of nine weeks' work in stone, each worth 0.19 of one: 15.79, up to the next tenth.
         Amount work = Amount.Of(9);
         Key<BattleItem> whetstone = new("whetstone");
-        Amount worth = _game.Now.WorthInGold(new Key<Good>("stone"));
-        Assert.Equal(Rounding.UpToTenth(Amount.Of(30) / worth), Price(whetstone));
-        _game.Do(change => change.Place(Arsenal, tier: 3, new(4, 0)));
-        Assert.Equal(Rounding.UpToTenth(Amount.Of(25) / worth), Price(whetstone));
-        Assert.Equal(2, _game.Now.UpkeepOf(new("melting-coating"), work).Count);
-        Assert.All(_game.Now.Defs<BattleItem>(), item => Assert.All(_game.Now.UpkeepOf(item.Key, new(1)), price => Assert.Equal(new Amount(10), price.HowMuch)));
+        Assert.Equal(new Amount(15_80), Price(whetstone));
+        // 7.4002: what is over counts, however little.
+        _game.Do(change => change.Place(Arsenal, tier: 2, new(4, 0)));
+        Assert.Equal(new Amount(7_50), Assert.Single(_game.Now.UpkeepOf(whetstone, new(4_64))).HowMuch);
+        TestGame later = ItemGame.New();
+        later.Do(change => change.Place(Arsenal, tier: 3, new(4, 0)));
+        Assert.Equal(new Amount(13_20), Assert.Single(later.Now.UpkeepOf(whetstone, work)).HowMuch);
+        Assert.Equal(2, later.Now.UpkeepOf(new("melting-coating"), work).Count);
+        Assert.All(later.Now.Defs<BattleItem>(), item => Assert.All(later.Now.UpkeepOf(item.Key, new(1)), price => Assert.Equal(new Amount(10), price.HowMuch)));
 
         Amount Price(Key<BattleItem> item) => Assert.Single(_game.Now.UpkeepOf(item, work)).HowMuch;
     }

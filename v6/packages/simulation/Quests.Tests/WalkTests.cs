@@ -69,6 +69,21 @@ public sealed class WalkTests : Going
         Assert.Equal((Amount.Of(100), 2), (shut.Gold, shut.Rooms));
     }
 
+    /// <summary>The level beside the chance is the one the chance was worked out with.</summary>
+    [Fact]
+    public void WhoIsHurtTriesWithLess()
+    {
+        Amount whole = _game.Now.WorkingLevel(_cid, Cooking).Total;
+        for (int wound = 0; _game.Now.WorkingLevel(_cid, Cooking).Total == whole; wound++)
+        {
+            _game.HealAll(_cid);
+            _game.Do(change => change.Wound(change.Dice("which wound", wound), _cid, Star.Of(3)));
+        }
+        Amount hurt = _game.Now.WorkingLevel(_cid, Cooking).Total;
+        Assert.True(hurt < whole);
+        Assert.Equal(hurt, Goes(Of(Hazard(Holds.Weakness, "cooking", 10), Treasure(50))).Checks[0].Level);
+    }
+
     [Fact]
     public void WhoeverTriedIsWounded()
     {

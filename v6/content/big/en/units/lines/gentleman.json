@@ -58,7 +58,8 @@
   "boss/western-kingdom": {"man": [["Rank is no excuse for poor manners, you know.", "telling"], ["I was raised to make way for nobles. Awkward.", "sighing"], ["Use the proper title, squad, even while fighting.", "telling"]]},
   "boss/wolfkin-tribes": {"man": [["Is it rude to look you in the eye?", "asking"], ["No dog jokes, squad. I mean it.", "refusing"], ["Such a loyal pack. You must treat them well.", "pleased"]]},
   "boss/zombies": {"man": [["Steady, stomach. It would be terribly rude.", "sighing"], ["No handshake today, if you'll forgive me.", "worried"], ["Whatever happened to you, I'm truly sorry for it.", "sad"]]},
-  "curio/step-up": {"man": [["Good day! Do excuse me a moment."]]},
+  "curio/person": {"man": [["How do you do?"], ["May I ask what I should call you?"], ["I shan't lie to you, whatever happens."], ["Is this a convenient moment?"], ["You'll hear no insults from me, I promise."], ["Do speak first. I'm in no hurry."], ["I'd never strike anyone without fair warning."], ["Let's be civil, whatever our business is."]]},
+  "curio/thing": {"man": [["Allow me, everyone. I'd be glad to."], ["With your permission, I'll go first."], ["Pardon the intrusion."], ["Nobody laugh at it, if you'd be so kind."], ["I confess, I'm a trifle nervous."], ["Dear me, what is the etiquette here?"], ["Whatever you are, I shall be fair with you."], ["Thank you all for waiting so patiently."], ["I shall write a long letter about this tonight."], ["If I blunder, do tell me gently."], ["I was teased for bowing to everything. I still do."], ["I couldn't possibly send one of you instead."]]},
   "envoy/catfolk": {"man": [["We'll honour our side, down to the last letter.", "agreeing"], ["May trade be kind to you meanwhile.", "calling-out"], ["Allow me one question. Who taught you such charm?", "flustered"]]},
   "envoy/dragon-throne": {"man": [["And my warmest regards to you, too.", "calling-out"], ["Do thank the Hoardlord for thinking of us.", "thankful"], ["We shan't keep you.", "telling"]]},
   "envoy/eastern-empire": {"man": [["Is there a proper farewell here? I'd hate to blunder.", "asking"], ["Too kind. We'll try to deserve it.", "thankful"], ["Your guests will behave beautifully, I promise.", "agreeing"]]},
@@ -555,5 +556,14 @@
   "week/week-of-work": {"man": [["A full week's work, and gladly done.", "pleased"], ["Would you excuse me if I sat down?", "asking"], ["Was my work satisfactory? Be frank with me.", "asking"]]},
   "week/week-without-a-job": {"man": [["Is there really nothing I can carry for someone?", "asking"], ["I feel like a guest who's overstayed.", "worried"], ["Do put me to use. I'd be grateful.", "leave-it-to-me"]]},
   "week/winter-comes": {"man": [["Come in, come in! It's winter out there.", "calling-out"], ["Do borrow my gloves. I shan't need them.", "telling"], ["Cold hands, everyone. I'll keep my handshakes short.", "laughing"]]},
-  "week/you-sent-somebody-away": {"man": [["Did they get a handshake, at least?", "asking"], ["Might I write them a letter of recommendation?", "asking"], ["I do wish I'd walked them to the road.", "sad"]]}
+  "week/you-sent-somebody-away": {"man": [["Did they get a handshake, at least?", "asking"], ["Might I write them a letter of recommendation?", "asking"], ["I do wish I'd walked them to the road.", "sad"]]},
+  "year/best-fighter": {"man": [["Best Fighter? I only hope I fought fairly."], ["My old teacher would just ask whether I bowed."], ["Do print that I bear them no grudge."]]},
+  "year/best-loaner": {"man": [["They were promised a full week, so I stayed one."], ["By all means, lend me out again. I'm delighted to help."], ["Was the gold fair? I'd hate them to feel overcharged."]]},
+  "year/best-worker": {"man": [["It was no trouble at all, truly."], ["I said I'd see to it, so I did."], ["Back home, they said gentlemen don't work. What nonsense!"]]},
+  "year/good": {"man": [["A splendid year! Allow me to congratulate you."], ["I do hope our rivals prospered too."], ["What a thoroughly agreeable year!"]]},
+  "year/hard": {"man": [["It was a trifle trying, I confess."], ["Whatever we still owe anyone, we shall pay."], ["May I sit with you? It's been a wearying year."]]},
+  "year/most-hurt": {"man": [["A few scratches. Let's not make a fuss."], ["Did I bleed on anyone? I'm terribly sorry."], ["Even so, I shan't start fighting dirty."]]},
+  "year/quick-thinker": {"man": [["I do hope we closed everything behind us."], ["Nobody had to be fought. I'm so glad of that."], ["I enjoy a stubborn stranger. One simply stays courteous."]]},
+  "year/rising-star": {"man": [["Whoever corrected me, thank you. You were quite right."], ["May I show somebody what I've learned? I'd be delighted."], ["My old tutor despaired of me. I must write to him."]]},
+  "year/toughest": {"man": [["They hit splendidly. I simply declined to fall."], ["Did I swear at all? I do hope not."], ["I'd promised to stand there, you see."]]}
 }

@@ -1,5 +1,6 @@
 using Misfits.Core;
 using Misfits.Units;
+using Misfits.Work;
 
 namespace Misfits.Records;
 
@@ -9,7 +10,10 @@ namespace Misfits.Records;
 public sealed record Comment(Key<Comment> Key, Key<Moment> Moment, int Rank, Seq<Condition> After) : IRow<Comment>;
 
 /// <summary>They had a hand in the good that was just made for the first time.</summary>
-public sealed record MadeTheGood(Role<Id<Unit>> Who) : Condition;
+public sealed record MadeTheGood(Role<Id<Unit>> Who) : Condition
+{
+    protected override string IsAbout => nameof(GoodFirstMade);
+}
 
 internal static class Commenting
 {

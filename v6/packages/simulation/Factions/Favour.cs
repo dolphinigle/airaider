@@ -33,9 +33,6 @@ public static class Favour
     /// <summary>"Shieldmate": each faction has its own words for the higher ones.</summary>
     public static Line NameOf(this Reading reading, Key<Faction> faction, Key<FavourStep> step) => reading.WordOf(step, reading.Def(step).NamedBy.Contains(faction) ? faction.Name : "name");
 
-    /// <summary>"The Elven Woods", as on the map.</summary>
-    public static Line NameOf(this Reading reading, Key<Faction> faction) => reading.NameOf(reading.Def(faction).Country);
-
     /// <summary>Of the people of that country.</summary>
     public static Key<Faction> FactionOf(this Reading reading, Key<Country> country) => reading.Defs<Faction>().Single(faction => faction.Country == country).Key;
 

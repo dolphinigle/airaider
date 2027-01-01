@@ -58,7 +58,8 @@
   "boss/western-kingdom": {"woman": [["Such a grand title. Did somebody give it you?", "annoyed"], ["Nobody bow. I want to see what happens.", "telling"], ["I outrank you, dear.", "telling"]]},
   "boss/wolfkin-tribes": {"woman": [["Who gets to sit beside you, pack leader?", "asking"], ["I had a pack too. They carried my books.", "sad"], ["Chins up, squad. Wolves notice who looks down.", "leave-it-to-me"]]},
   "boss/zombies": {"woman": [["Stay downwind of me, would you? Thank you.", "annoyed"], ["I've dropped friends for smelling better than this.", "annoyed"], ["Oh, you poor rotten dear.", "sad"]]},
-  "curio/step-up": {"woman": [["Step aside, sweetie. Let me."]]},
+  "curio/person": {"woman": [["Darling! Why has nobody introduced us?"], ["I've heard nothing about you. How unusual."], ["So, who do you know around here?"], ["I'll remember how you speak to me."], ["Look at me, darling. Not at them."], ["Be nice. I know everybody."], ["They say I'm frightening. Do you think so?"], ["You may call me darling back. Once."]]},
+  "curio/thing": {"woman": [["I usually have a friend do this."], ["Nobody ignores me for long, darling."], ["Whoever giggles walks at the back tomorrow."], ["No gossip until I'm back, please."], ["I did hope one of you would offer."], ["Call me bossy, but I do go first."], ["I'll decide if it's one of us."], ["Darling, notice who's watching me and who isn't."], ["You, come closer. Not you."], ["I want to hear my name cheered. Nicely, together."], ["Don't make friends without me."], ["Somebody will call this showing off. I want names."]]},
   "envoy/catfolk": {"woman": [["I know that purr. I use it myself.", "telling"], ["Who really runs your bazaar? I'd like to meet them.", "asking"], ["Cheat my squad and you'll dine alone for years.", "angry"]]},
   "envoy/dragon-throne": {"woman": [["You do haughty so well. I was worse at twenty.", "laughing"], ["Does the Hoardlord save you a seat, darling?", "asking"], ["Next time, you'll ask for me by name.", "telling"]]},
   "envoy/eastern-empire": {"woman": [["Honoured guest. Finally, somebody noticed.", "pleased"], ["You hide your claws beautifully. That took me years.", "pleased"], ["Let me be rude to them for you, sweet.", "leave-it-to-me"]]},
@@ -555,5 +556,14 @@
   "week/week-of-work": {"woman": [["I'm tired. Smile at me, and mean it.", "sighing"], ["By the second day, they were working my way.", "laughing"], ["I worked all week. I know who didn't.", "annoyed"]]},
   "week/week-without-a-job": {"woman": [["You left me out all week. I noticed, sweetie.", "annoyed"], ["Who got the work I should have had?", "asking"], ["Idle all week, and nobody even asked my advice.", "annoyed"]]},
   "week/winter-comes": {"woman": [["Winter. Now nobody can avoid me.", "laughing"], ["I'll decide who sits nearest the fire this winter.", "leave-it-to-me"], ["I hate how quiet it gets, these winter nights.", "sad"]]},
-  "week/you-sent-somebody-away": {"woman": [["You'd never send me away. Would you?", "asking"], ["So you can be ruthless. I'm almost impressed.", "surprised"], ["You might have warned me. I'd have said goodbye.", "annoyed"]]}
+  "week/you-sent-somebody-away": {"woman": [["You'd never send me away. Would you?", "asking"], ["So you can be ruthless. I'm almost impressed.", "surprised"], ["You might have warned me. I'd have said goodbye.", "annoyed"]]},
+  "year/best-fighter": {"woman": [["Even our enemies gossip about me now, darling."], ["Fight beside me. I ask very few."], ["At home they only feared my tongue."]]},
+  "year/best-loaner": {"woman": [["One week, darling, and they're all asking my permission."], ["I come back with all their secrets. Sit down."], ["They pay gold for me. You get me free."]]},
+  "year/best-worker": {"woman": [["I did the most work. Don't spread it about."], ["You rest, darling. You do it so well."], ["Working alone is so quiet. Come and gossip."]]},
+  "year/good": {"woman": [["Success suits you, darling. Do keep it up."], ["Good years bring hangers-on. I'll choose which."], ["We're worth knowing now. Mind who you befriend."]]},
+  "year/hard": {"woman": [["Nobody outside hears we're poor. Understood?"], ["Chin up, darling. People look to you."], ["Whoever sneers at us is off my list."]]},
+  "year/most-hurt": {"woman": [["Pity me once, darling, and we're finished."], ["Bring gossip when I'm wounded. Never flowers."], ["Must everyone read about my wounds?"]]},
+  "year/quick-thinker": {"woman": [["Nobody shuts me out, darling. Not even gates."], ["Strangers on the road? Ask who they can't stand."], ["Next time we're stuck, ask me first."]]},
+  "year/rising-star": {"woman": [["Yes, I had to learn. Keep that quiet."], ["Who used to correct me? Do come forward."], ["Do you still like me, now I'm good?"]]},
+  "year/toughest": {"woman": [["Being left out hurts more. I've tried both."], ["Stand behind me. You bruise so easily."], ["I never forget a face that hits me."]]}
 }

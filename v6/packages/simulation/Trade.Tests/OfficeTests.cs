@@ -228,15 +228,26 @@ public sealed class OfficeTests
     public void AColdWarIsAfterSomebodyWeHave()
     {
         TestGame game = Liked(Open(2));
+        game.Do(change => change.Build(Hall));
         Id<Unit> captive = game.Caught("nature", 3, obeys: true);
         game.Between(Elves, Orcs, new("cold-war"));
-        SideQuest[] bought = [.. Many(game, 300).Where(quest => quest.Asks is AsksCaptive)];
+        SideQuest[] bought = [.. Many(game, 300).Where(quest => quest.Asks is AsksCaptive && quest.Board != Board.Captives)];
         Assert.NotEmpty(bought);
         foreach (SideQuest quest in bought)
         {
             Assert.True(Promising.Fits(game.Now, (AsksCaptive)quest.Asks, captive));
             Assert.Equal(Captives.Pens.PriceOf(game.Now, captive), game.Now.GoldFor(quest, captive));
         }
+    }
+
+    /// <summary>Nobody could make them obey: no request asks for what the fort can't do.</summary>
+    [Fact]
+    public void WithoutTheClassroomNobodyAsksForACaptive()
+    {
+        TestGame game = Liked(Open(2));
+        game.Caught("nature", 3, obeys: false);
+        game.Between(Elves, Orcs, new("cold-war"));
+        Assert.DoesNotContain(Many(game, 300), quest => quest.Asks is AsksCaptive);
     }
 
     [Fact]

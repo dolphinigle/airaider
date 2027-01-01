@@ -60,8 +60,9 @@ public sealed class ByTheirQuestsTests : EpithetCompany
     [Fact]
     public void TheLastWord()
     {
-        NotAfter("last-word", Quest(Nightmare).Boss(_ann, blow => blow with { How = KilledBy.Poison }));
-        ByAnn("last-word", Quest(Nightmare).Boss(_ann, blow => blow with { How = KilledBy.Poison }).Fell(2, _ann));
+        // Whoever fell after the boss saw it die.
+        NotAfter("last-word", Quest(Nightmare).Boss(_ann, blow => blow with { How = KilledBy.Poison }).Fell(2, _ann));
+        ByAnn("last-word", Quest(Nightmare).Boss(_ann, blow => blow with { How = KilledBy.Poison, WasDown = true }).Fell(2, _ann));
     }
 
     [Fact]

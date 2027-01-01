@@ -1,8 +1,10 @@
 using Misfits.Core;
+using Misfits.Items;
 using Misfits.Stock;
 using Misfits.TestCompany;
 using Misfits.Testing;
 using Misfits.Units;
+using Misfits.Work;
 using Xunit;
 
 namespace Misfits.Relics.Tests;
@@ -22,6 +24,27 @@ public sealed class HoldingTests
         Seq<Bonus> before = game.Now.WorkingLevel(cook, new("cooking")).Why;
         game.Must(new GiveRelic(relic, cook));
         Assert.Equal(hundredthsOfALevel, Assert.Single(game.Now.WorkingLevel(cook, new("cooking")).Why.Except(before)).Plus);
+    }
+
+    /// <summary>It has no jobs, and still there is work in it: teaching, which any merc or thrall may do.</summary>
+    [Fact]
+    public void WhatIsForTheTrainingHallServesWhoeverMayTeach()
+    {
+        Id<Unit> merc = _game.Joins(Standing.Merc), thrall = _game.Joins(Standing.Thrall), captive = _game.Joins(Standing.Captive);
+        Relic relic = _game.Now.Relic(_game.Has(3, 10, ("training-ground", 3)));
+        Assert.Equal([true, true, false], new[] { merc, thrall, captive }.Select(unit => _game.Now.Serves(relic.Effects[0], unit)));
+    }
+
+    [Fact]
+    public void WhoIsOnTheRunGetsNothing()
+    {
+        Id<Unit> thrall = _game.Joins(Standing.Thrall);
+        _game.Do(change => change.SetDuty(thrall, new(DutyKind.Escaped)));
+        Assert.Equal("work/on-the-run", _game.Refused(new GiveRelic(_game.Has(3, 10, ("cooking", 3)), thrall)));
+        Item potion = new(new("healing-potion"), Star.Of(3));
+        _game.Hurt(thrall, 2);
+        _game.Do(change => change.GiveItem(potion));
+        Assert.Equal("work/on-the-run", _game.Refused(new UseItem(potion, new AtUnit(thrall, Wound: _game.Now.WoundsOf(thrall)[0].Id))));
     }
 
     [Fact]

@@ -121,7 +121,7 @@ def the_talk():
                       couldBeHurt='could-get-rough', likelyHurt='somebody-will-likely-get-hurt', surelyHurt='somebody-will-surely-get-hurt', wantsMySkill='client-wants-my-skill', wantsAnotherSkill='client-wants-a-skill-i-lack',
                       wantsMyPeople='client-wants-my-people', wantsOthers='client-wants-other-people', noFighter='i-am-no-fighter', packed='i-packed-something', wrongPlace='standing-in-the-wrong-place', suitsMe='suits-me', worriesMe='worries-me')
                    | {'byDifficulty': of('out', hard='hard-quest', nightmare='nightmare-quest'), 'strange': ['blood-moon', 'dread-fog', 'land-in-danger']},
-        'onTheWay': {'stepUp': 'curio/step-up'} | of('after', somebodyFell='somebody-is-down', hurt='i-got-hurt', felledBoss='i-felled-the-boss', packedHelped='what-i-packed-helped', close='it-was-very-close', didMost='b-did-most-of-it',
+        'onTheWay': of('curio', toThing='thing', toPerson='person') | of('after', somebodyFell='somebody-is-down', hurt='i-got-hurt', felledBoss='i-felled-the-boss', packedHelped='what-i-packed-helped', close='it-was-very-close', didMost='b-did-most-of-it',
                                                      unhurt='nobody-was-hurt', long='took-very-long', quick='over-quickly', won='won', ran='we-ran'),
         'home': of('home', easyBoss='boss-fell-easily-to-me', easyBossOther='boss-fell-easily-to-b', hardBoss='hard-boss-fell-to-me', hardBossOther='hard-boss-fell-to-b', beatenByBoss='boss-beat-us',
                    didMostOther='b-did-most-of-the-fighting', tookBlowsOther='b-took-the-blows-for-us', greatOther='what-a-moment-b-had', hurt='i-am-hurt', hurtOther='b-is-hurt', nearlyDied='i-nearly-died', nearlyDiedOther='b-nearly-died',

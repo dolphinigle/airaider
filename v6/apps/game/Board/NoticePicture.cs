@@ -16,15 +16,17 @@ internal sealed partial class NoticePicture : Control
     // Its leader in the middle and before the others.
     private static readonly float[] Along = [.5f, .24f, .77f, .9f];
 
-    public NoticePicture(KitTools kit, EnemyOnNotice enemy, Key<Season> season, Vector2 size, float sharpness)
+    /// <param name="along">Where each of them stands, as shares of the width. None: in the middle.</param>
+    public NoticePicture(KitTools kit, RoomOnNotice where, Seq<Key<Fight.Enemy>> foes, Key<Season> season, Vector2 size, float sharpness, float[]? along = null)
     {
+        float[] places = along ?? Along;
         (ClipContents, MouseFilter, Size, CustomMinimumSize) = (true, MouseFilterEnum.Ignore, size, size);
         SkyPicture sky = new(kit.Pictures, kit.Tables, season);
         sky.Look(size, sharpness);
         AddChild(sky);
-        AddChild(new PictureBox(kit, RoomOf(kit, enemy.Where, season), fills: true) { Size = size });
-        foreach ((int number, Key<Fight.Enemy> drawn) in enemy.Drawn.Take(Along.Length).Index().Reverse())
-            AddChild(new Actor(kit, $"enemies/{drawn.Name}", number, size.Y * TallPerson / PersonTall, looksLeft: true, sharpness) { Position = new(size.X * Along[number], size.Y * Floor), ProcessMode = ProcessModeEnum.Disabled });
+        AddChild(new PictureBox(kit, RoomOf(kit, where, season), fills: true) { Size = size });
+        foreach ((int number, Key<Fight.Enemy> drawn) in foes.Take(places.Length).Index().Reverse())
+            AddChild(new Actor(kit, $"enemies/{drawn.Name}", number, size.Y * TallPerson / PersonTall, looksLeft: true, sharpness) { Position = new(size.X * places[number], size.Y * Floor), ProcessMode = ProcessModeEnum.Disabled });
     }
 
     internal static string RoomOf(KitTools kit, RoomOnNotice room, Key<Season> season) => room.Building is var (kind, tier) ? new RoomPictures(kit.Tables).Of(kind, tier, isBelow: false, season).Key : $"rooms/{room.Picture}";

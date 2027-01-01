@@ -23,7 +23,7 @@ internal sealed partial class UnitCard : Pressable
 
     public UnitCard(KitTools kit, SortBy sort, PersonView card, Action does, float side = Side) : base(kit, does)
     {
-        (_card, _paper) = (card, PaperOf(card));
+        (_card, _paper) = (card, PaperOf(card.Star));
         CustomMinimumSize = Size = new(side, side);
         (PivotOffset, TextureFilter) = (Size / 2, TextureFilterEnum.LinearWithMipmaps);
         if (card.IsHurt) Material = Colours.Locked;
@@ -55,10 +55,7 @@ internal sealed partial class UnitCard : Pressable
 
     public override void _Draw()
     {
-        // The printed paper is taller than wide: its upper and its lower half are laid together, and the seam is under the face.
-        Vector2 half = new(Size.X, Size.Y / 2), print = new(_paper.GetWidth(), _paper.GetWidth() / 2f);
-        DrawTextureRectRegion(_paper, new(Vector2.Zero, half), new(Vector2.Zero, print));
-        DrawTextureRectRegion(_paper, new(new(0, half.Y), half), new(new(0, _paper.GetHeight() - print.Y), print));
+        DrawPaper(this, _paper, Size);
         DrawFocus(new(Vector2.Zero, Size));
     }
 
@@ -90,8 +87,16 @@ internal sealed partial class UnitCard : Pressable
         _ => Amount.Of(card.Level),
     };
 
+    /// <summary>The printed paper has one height: its upper and its lower part are laid together at the card's own, and the seam is under the face.</summary>
+    public static void DrawPaper(CanvasItem on, Texture2D paper, Vector2 size)
+    {
+        Vector2 half = new(size.X, size.Y / 2), print = new(paper.GetWidth(), Math.Min(paper.GetWidth() * half.Y / half.X, paper.GetHeight() / 2f));
+        on.DrawTextureRectRegion(paper, new(Vector2.Zero, half), new(Vector2.Zero, print));
+        on.DrawTextureRectRegion(paper, new(new(0, half.Y), half), new(new(0, paper.GetHeight() - print.Y), print));
+    }
+
     /// <summary>A card's paper in the look of their rarity.</summary>
-    public static Texture2D PaperOf(PersonView who) => Printed.Of("card-" + NameOf(who.Star.Halves));
+    public static Texture2D PaperOf(Star star) => Printed.Of("card-" + NameOf(star.Halves));
 
     private static string NameOf(int halfStars) => halfStars >= Rarest ? "5" : halfStars % 2 == 0 ? $"{halfStars / 2}" : $"{halfStars / 2}h";
 }

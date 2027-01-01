@@ -67,6 +67,7 @@ public sealed record Actors
     public Played? B { get; init; }
 }
 
+/// <summary>Expecting: of two of one sex it is the ritual in the pregnancy's place.</summary>
 public enum FamilyStep { Wedding, Expecting, Birth, Birthday, Return, OwnBirth }
 
 /// <summary>Which step of a family it tells. Which of its stories may come, their peoples decide: <see cref="Fits"/>.</summary>
@@ -77,8 +78,8 @@ public sealed record OfFamily(FamilyStep Step)
 }
 
 /// <summary>
-/// The peoples a family's story is written for. Of a wedding the two are A and B, either way round. Of a child A is the father and B the mother; of the
-/// player's own child B is the other parent. None: nothing is said of them, and they aren't shown.
+/// The peoples a family's story is written for. Of a wedding the two are A and B, either way round. Of a child A is the father and B the mother, or the
+/// two are of one sex, either way round; of the player's own child B is the other parent. None: nothing is said of them, and they aren't shown.
 /// </summary>
 public sealed record Fits
 {

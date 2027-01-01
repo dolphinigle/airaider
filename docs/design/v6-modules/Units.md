@@ -350,7 +350,7 @@ Without a shift: Temperate (wage −20%, squad's quest gold −5%) / Greedy (+20
     | Northern | Nordic → `nordic`; Slavic → `slavic` |
     | Western | European → `castle`; Roman → `romangreek` |
     | Eastern | Japanese, Chinese, Korean → each its own |
-    | Southern | Mediterranean → `mediterranean`; Desert → `desert`, `persian`; Island, Tribal, Beach → `polynesian`; Indian → `persian`, `desert` *(Claude's)*. **To change (folder 1, point 4295):** the words the AI gets for a southerner, `about` in `v6/content/units/peoples.json` and its source in `v6/tools/content/v5/lists.json`, become "Persian or Mediterranean human" |
+    | Southern | Mediterranean → `mediterranean`; Desert → `desert`, `persian`; Island, Tribal, Beach → `polynesian`; Indian → `persian`, `desert` *(Claude's)*. |
 
     - Two lists: one by dice, by how many given names each has.
     - All given names of the list used: the people's other lists, both names from there. All of those too: a used one, with another family name.

@@ -26,7 +26,7 @@ public sealed class TextsTests : IDisposable
         {
             to.Content<Good>("shop/goods");
             to.Content<House>("shop/houses");
-            to.Named<Good>("good", (reading, key) => reading.NameOf(key));
+            to.Named<Good>("good", (reading, key) => reading.WordOf(key, "name"));
             to.Said<Somebody>((_, who) => new Word($"the one called {who.Id}"));
         }
     }

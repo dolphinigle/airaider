@@ -47,6 +47,15 @@ public sealed class AutoTests : Going
     }
 
     [Fact]
+    public void WhereNobodyCanGoItSaysSo()
+    {
+        foreach (Id<Unit> unit in new[] { _ann, _bob, _cid }) _game.Hurt(unit, 3);
+        Picks(Of(Prize(Gold(10)), Fight(20), Treasure(50)));
+        Assert.Empty(_game.Beside().Get(Fitting.OfCard, _card.Id)!);
+        Assert.Equal("quests/nobody-could-go", _game.Refused(_game.Auto()));
+    }
+
+    [Fact]
     public void MeleeStandsInFrontAndRangedAtTheBack()
     {
         Id<Unit> shooter = Fighter("ranged", 14), front = Fighter("melee", 14), wizard = Fighter("magic", 14);

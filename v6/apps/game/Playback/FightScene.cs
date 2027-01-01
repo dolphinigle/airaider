@@ -3,6 +3,7 @@ using Misfits.Core;
 using Misfits.Fight;
 using Misfits.Game.Battle;
 using Misfits.Game.Kit;
+using Misfits.Quests;
 using Misfits.Views;
 using Misfits.Game.Playback.Titles;
 using Side = Misfits.Fight.Side;
@@ -12,14 +13,18 @@ namespace Misfits.Game.Playback;
 /// <summary>A room in which they fight.</summary>
 internal sealed partial class FightScene : StopScene
 {
-    private const double BarsStay = 1;
+    private const double BarsStay = .8, Lies = .3, Vanishes = .45, Speaks = .3, Opens = .35;
     private readonly FightOnStage _fight;
     private readonly BattleRecord? _record;
     private readonly double _begins;
+    private readonly Treasure? _treasure;
 
     /// <param name="won">The last foe of the quest has fallen.</param>
     public FightScene(PlayTools tools, FightStop stop, Action won) : base(tools, stop, [.. stop.Foes.Select(foe => StageFoe.Of(foe.Drawn, foe.Rank))])
     {
+        // Behind the last of them their treasure is seen from the beginning.
+        if (tools.Show.Stops.SkipWhile(one => one != stop).Skip(1).FirstOrDefault() is TreasureStop guarded) Stage.AddBehind(_treasure = new(tools.Kit, Treasure.StarsOf(guarded)));
+        ComeIn();
         FightSounds? sounds = tools.Heard is { } heard ? new(heard, Stage, Sounding(tools, stop)) : null;
         FoeView? boss = stop.Foes.FirstOrDefault(foe => foe.Rank == Rank.Boss);
         string? name = boss is null ? null : tools.Words.NameOf(boss, tools.Kit.Book) ?? tools.Kit.Book.Say(tools.Show.Foes);
@@ -40,21 +45,39 @@ internal sealed partial class FightScene : StopScene
         };
         At = _fight.Ends;
         if (stop is { IsLast: true, Record.Outcome: Outcome.Won }) Time.At(At, won);
-        if (stop.Record.IsWon && Places.Where(CanMove).ToArray() is { Length: > 0 } standing)
-        {
-            const double Long = 1.5;
-            Motes motes = new([.. stop.Foes.Select((_, foe) => Stage[new(Side.Foes, foe)].Home)], [.. standing.Select(place => Ours(place).Home - new Vector2(0, 220))]);
-            Time.Over(At, Long, share => motes.Goes = share);
-            Time.At(At, () => Front.AddChild(motes));
-            Time.At(At + Long, motes.QueueFree);
-            At += .6;
-        }
-        if (stop.Gold > Amount.Zero && Places.Where(CanMove).ToArray() is [var first, ..])
-        {
-            Time.At(At, () => tools.Tally.Finds(stop.Gold));
-            Gain(first, new(tools.Kit, "company-numbers/gold", Numbers.Change(stop.Gold)), "gold-few");
-        }
+        if (stop.Record.IsWon) Won(stop);
         GoOn();
+    }
+
+    /// <summary>The fallen are gone after a moment, what they were worth flies to those who stand, and nothing waits for either.</summary>
+    private void Won(FightStop stop)
+    {
+        Actor[] fallen = [.. stop.Foes.Select((_, foe) => Stage[new(Side.Foes, foe)])];
+        Time.Over(At + Lies, Vanishes, share => { foreach (Actor one in fallen) one.Modulate = new(1, 1, 1, 1 - Curves.Leaves(share)); });
+        int[] standing = [.. Places.Where(CanMove)];
+        if (standing.Length == 0) return;
+        Motes motes = new([.. fallen.Select(one => one.Home - new Vector2(0, 60))], [.. standing.Select(place => Ours(place).Home - new Vector2(0, 220))]);
+        double begins = At;
+        Time.At(begins, () => Front.AddChild(motes));
+        Time.Over(begins, Motes.All, share => motes.Now = share * Motes.All);
+        Time.At(begins + Motes.First, () => Tools.Heard?.At("xp-counts"));
+        Time.At(begins + Motes.All, motes.QueueFree);
+        StayUntil(begins + Motes.All);
+        if (stop.Gold > Amount.Zero)
+        {
+            Time.At(begins + Speaks, () => Tools.Tally.Finds(stop.Gold));
+            Gain(standing[0], new(Tools.Kit, "company-numbers/gold", Numbers.Change(stop.Gold)), "gold-few", begins + Speaks);
+        }
+        At += Speaks;
+    }
+
+    protected override void Finds(TreasureStop treasure)
+    {
+        At = Math.Max(At, _fight.Ends + Opens);
+        Time.At(At, () => ComesTo(treasure.Number));
+        foreach (Spoken line in treasure.Before.AsEnumerable()) Say(line);
+        At = _treasure!.Opens(Tools, Time, Front, treasure, At) - .1;
+        foreach (Spoken line in treasure.After.AsEnumerable()) Say(line);
     }
 
     private void Breaks(BrokenMod mod)
@@ -70,7 +93,7 @@ internal sealed partial class FightScene : StopScene
     /// <summary>The boss is shown alone for as long as it takes to read what he can do.</summary>
     private void Appears(BossAppears boss, Action sounds)
     {
-        const double Long = 5.2, Comes = .45, Goes = .25;
+        const double Long = 5.2, Comes = .3, Goes = .2;
         double begins = At;
         boss.In = 0;
         Front.AddChild(boss);

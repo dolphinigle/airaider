@@ -35,13 +35,14 @@ public sealed class NewspaperTests
     [Fact]
     public void TheQueueHasItsOrder()
     {
-        TestGame game = Company.New(Inn).HasReadAll();
+        TestGame game = Company.New(Inn, Newsreader.Embassy).HasReadAll();
         Id<Unit> ann = game.Joins(Standing.Merc);
         game.Do(change => change.Tell(new EpithetEarned(ann, WholeArmy, IsFirst: true)));
+        game.Do(change => change.Tell(new BuildingBuilt(Newsreader.Embassy, default)));
         game.Do(change => change.Tell(new BuildingBuilt(Inn, default)));
         game.NextWeek();
         game.Do(change => change.Tell(new BuildingBuilt(Company.Prison, default)));
-        Assert.Equal([Rank.BuildingOpens, Rank.Epithet, Rank.BuildingOpens], game.Now.Queue().Select(row => row.News.Rank));
+        Assert.Equal([Rank.BuildingOpens, Rank.EmbassyOpens, Rank.Epithet, Rank.BuildingOpens], game.Now.Queue().Select(row => row.News.Rank));
     }
 
     [Fact]
@@ -154,5 +155,17 @@ public sealed class NewspaperTests
         Assert.InRange(byStar[5] / all, 0.022, 0.038);
         Assert.InRange(quiet / all, 0.03, 0.05);
         Assert.InRange(good / (all - quiet), 0.57, 0.63);
+    }
+
+    [Fact]
+    public void WhatLastsSomeWeeksGoesOnUntilItIsOver()
+    {
+        TestGame game = Company.New().HasReadAll();
+        game.Joins(Standing.Merc);
+        NewsStory story = game.Tells(game.That(stars: 3, does => does is [MovesWork { Of: Affects.Mercs }]));
+        int weeks = Assert.Single(story.Did).Weeks!.Value, now = game.Now.Week();
+        Assert.Equal(Enumerable.Range(0, weeks).Select(after => weeks - after), Enumerable.Range(0, weeks).Select(after => Assert.Single(game.Now.StillOn(now + after)).Weeks));
+        Assert.Empty(game.Now.StillOn(now + weeks));
+        Assert.Empty(game.Now.StillOn(now - 1));
     }
 }

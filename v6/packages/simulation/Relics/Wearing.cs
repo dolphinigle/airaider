@@ -2,6 +2,7 @@ using Misfits.Core;
 using Misfits.Fort;
 using Misfits.Stock;
 using Misfits.Units;
+using Misfits.Work;
 
 namespace Misfits.Relics;
 
@@ -76,6 +77,7 @@ public static class Wearing
         if (WhyUnknown(reading, give.Relic) is { } no) return no;
         if (reading.Able<OpensRelics>().Count == 0) return Refusal.Because("relics/not-open");
         if (!reading.IsOfTheCompany(give.To)) return Refusal.Because("relics/not-for-them");
+        if (reading.WhyOnTheRun(give.To) is { } away) return away;
         return reading.Relic(give.Relic).Holder == give.To ? Refusal.Because("relics/has-it-already", ("who", new Somebody(give.To))) : null;
     }
 

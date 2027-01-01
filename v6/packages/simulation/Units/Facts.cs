@@ -36,7 +36,8 @@ public sealed record TraitChanged(Id<Unit> Unit, Key<Trait>? Lost, Key<Trait>? G
 
 public sealed record AttackDealt(Id<Unit> Unit) : Fact;
 
-public sealed record Wounded(Id<Unit> Unit, Injury Wound) : Fact;
+/// <param name="IsAtHome">By something that happened at the fort, not on a quest.</param>
+public sealed record Wounded(Id<Unit> Unit, Injury Wound, bool IsAtHome = false) : Fact;
 
 /// <summary>One wound too many: until one is treated they do nothing.</summary>
 public sealed record LaidUp(Id<Unit> Unit) : Fact;

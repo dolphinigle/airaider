@@ -41,7 +41,7 @@ public sealed record RerollsRelic : UseOnRelic
     protected override Relic Changed(Reading reading, Dice dice, Relic relic)
     {
         Seq<OwnEffect> effects = reading.DealEffects(dice, relic.Star, relic.Value, relic.Effects.Count);
-        return relic with { Effects = effects, Thing = reading.DealThing(dice, effects) };
+        return relic with { Effects = effects, Thing = reading.DealThing(dice, effects, instead: relic.Thing) };
     }
 }
 

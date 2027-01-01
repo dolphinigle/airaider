@@ -117,7 +117,7 @@ Nothing on it, or one: the step does nothing. It costs no gold (1118), so nothin
 | Opens at Value | Effect | Size a star | Serves |
 |---|---|---|---|
 | 1★ | each of the 21 skills | +0.5 level | who has the skill |
-| 2★ | each of 32 buildings: those with toggles, without the Exercise Yard (2562, 2564) | +6% of their own work there | who may work there |
+| 2★ | each of 32 buildings: those with toggles, without the Exercise Yard (2562, 2564) | +6% of their own work there | who may work there; in the Training Hall, who may teach: any merc or thrall |
 | 3★ | each of the five attributes | +0.5 | all |
 | 3★ | Damage; HP | +4% each | mercs |
 | 4★ | Morale | +1.43 Morale; a thrall +1.48 Terror: 1.17 on the paper's scale ÷ 0.79 ([Needs.md](Needs.md) "Terror") | all |

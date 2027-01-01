@@ -45,7 +45,7 @@ Conditions: `SomebodyRetired` (at least one), `RetiredLivesIn` (home). Events ta
 
 **Tells:** none of its own. Leaving, coming home and a contact that is cut are Units' facts: `UnitLeft` with the cause *retired* or *contact cut*, `UnitJoined` from *retirement* (so the goal "rehire a retired merc" hears `UnitJoined`).
 
-**Hears:** Asks `Answered` for its two kinds; Units `LeavingTakenBack`: the news goes, the epilogue is kept, unseen, for the day they do retire, and its answer still comes in; `UnitForgotten`: the epilogue goes.
+**Hears:** Asks `Answered` for its two kinds; Units `LeavingTakenBack`: the news goes, the epilogue is kept, unseen, for the day they do retire, and its answer still comes in; `UnitLeft` for any other reason (hunger comes before the farewell): the news goes; `UnitForgotten`: the epilogue goes.
 
 ## 6. Numbers others may raise
 

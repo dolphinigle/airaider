@@ -31,6 +31,9 @@ public static class Boards
 
     public static Key<EnemyKind> EnemyOf(this Reading reading, Quest quest) => reading.Def(quest.Place).Enemy;
 
+    /// <summary>What they try their skill at there. In the fort stands nothing of the place the enemy came from.</summary>
+    public static Curio? CurioAt(this Reading reading, Quest quest, CheckRoom room) => quest.Origin == Origin.AtHome ? null : reading.Def(quest.Place).CurioCalled(room.Curio);
+
     /// <summary>Somebody wants something of a card of the next board.</summary>
     /// <param name="card">Its number among those that will be dealt.</param>
     public static void Wish(this Change change, int card, QuestWish wish) => change.Set(QuestState.Wishes, new(change.Now.Of(QuestState.Wishes.Part).ByCard.SetItem(card, wish)));

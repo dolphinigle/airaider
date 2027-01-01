@@ -71,3 +71,14 @@ public sealed partial class TipLayer : CanvasLayer
         return line;
     }
 }
+
+public static class Tipping
+{
+    /// <summary>From now on this is told whoever holds the pointer over it.</summary>
+    public static void Tells(this Control of, KitTools kit, Tip tip)
+    {
+        of.MouseEntered += () => kit.Tips.Show(kit, tip, of);
+        of.MouseExited += () => kit.Tips.Hide(of);
+        of.TreeExiting += () => kit.Tips.Hide(of);
+    }
+}

@@ -40,6 +40,18 @@ public sealed class ConvertingTests
         Assert.False(game.Now.IsAway(ann));
     }
 
+    [Fact]
+    public void WhoForgetsHowDoesNotConvertThem()
+    {
+        TestGame game = New(Hall, Yard);
+        Id<Unit> ann = game.Captive(3), lea = game.JoinsPlain(Standing.Merc, "melee", 6);
+        game.Learns(lea, "leadership", 6);
+        game.Must(new Convert(ann, Standing.Merc, lea));
+        game.Do(change => change.ForgetSkill(lea, new("leadership")));
+        Assert.Empty(game.Must(new EndWeek()).OfType<Converted>());
+        Assert.Equal(Standing.Captive, game.Now.Unit(ann).Standing);
+    }
+
     [Theory]
     [InlineData(3, 392, 20)]
     [InlineData(3, 391, 22)]
@@ -119,6 +131,42 @@ public sealed class ConvertingTests
     }
 
     [Fact]
+    public void AnotherMayTakeTheirPlaceAndTheirCell()
+    {
+        TestGame game = New(Yard);
+        Id<Unit> ann = game.Captive(2), bob = game.Captive(2), tor = game.Torturer(6), other = game.Torturer(4);
+        for (int thrall = 0; thrall < 3; thrall++) game.JoinsPlain(Standing.Thrall, "lore", 1);
+        Become toThrall = new(Standing.Thrall);
+        Assert.Empty(game.Now.CouldStopFor(bob, toThrall));
+        game.Must(new Convert(ann, Standing.Thrall, tor));
+        Lesson first = game.Now.LessonOf(ann)!;
+        // A child who came home waits for the next cell that is free.
+        game.JoinsPlain(Standing.Thrall, "lore", 1);
+        Assert.Equal([first], game.Now.CouldStopFor(bob, toThrall));
+        // The list stays, though there is no cell for anybody; her own teacher is in hers alone.
+        Assert.Equal([other], game.Now.CouldConvert(bob, Standing.Thrall).Select(one => one.Teacher));
+        Assert.Equal([tor, other], game.Now.CouldConvert(ann, Standing.Thrall).Select(one => one.Teacher));
+
+        Seq<Fact> facts = game.Must(new Convert(bob, Standing.Thrall, tor) { InsteadOf = first.Id });
+        Assert.Equal(first, Assert.Single(facts.OfType<LessonStopped>()).Lesson);
+        Assert.Equal((null, bob), (game.Now.LessonOf(ann), game.Now.LessonOf(tor)!.Pupil));
+        game.Must(new EndWeek());
+        Assert.Equal((Standing.Captive, Standing.Thrall), (game.Now.Unit(ann).Standing, game.Now.Unit(bob).Standing));
+        Assert.Single(game.Now.WithoutBed(Standing.Thrall));
+    }
+
+    [Fact]
+    public void WhoWasToBeAMercMayBecomeAThrallInstead()
+    {
+        TestGame game = New(Hall, Yard);
+        Id<Unit> ann = game.Captive(2), lea = game.Leader(6), tor = game.Torturer(6);
+        (int beds, int cells) = (game.Now.FreeBeds(Standing.Merc), game.Now.FreeBeds(Standing.Thrall));
+        game.Must(new Convert(ann, Standing.Merc, lea));
+        game.Must(new Convert(ann, Standing.Thrall, tor) { InsteadOf = game.Now.LessonOf(ann)!.Id });
+        Assert.Equal((beds, cells - 1), (game.Now.FreeBeds(Standing.Merc), game.Now.FreeBeds(Standing.Thrall)));
+    }
+
+    [Fact]
     public void ItWaitsWhileTheTeacherIsAway()
     {
         TestGame game = New(Yard);
@@ -179,6 +227,58 @@ public sealed class ConvertingTests
         game.Do(change => change.Put(CaptiveState.Recovery, ann, new(weeks, left, Share.Percent(50), Share.Percent(50))));
         Seq<Fact> told = game.Do(change => change.Do([new MovesRecovery(A, by)], Cast.Nobody.With(A, ann), Line.Of("test/event")));
         Assert.Equal((then, lost, then is null), (game.Now.RecoveryOf(ann)?.Left, Lost(game.Now.RecoveryOf(ann)?.WorkLostNow ?? Share.None), told.OfType<Recovered>().Any()));
+    }
+
+    /// <summary>In the last week the mood has gone already. What holds them up then brings it back, as if it had come a week before.</summary>
+    [Fact]
+    public void WhatHoldsThemUpInTheLastWeekWeighsOnTheirMoodToo()
+    {
+        Assert.Equal(AfterAnEvent(weeksLeft: 2, by: 8), AfterAnEvent(weeksLeft: 1, by: 9));
+
+        static (int? Left, Seq<MoodNow> Moods) AfterAnEvent(int weeksLeft, int by)
+        {
+            TestGame game = New(Hall);
+            Id<Unit> ann = game.Captive(3), lea = game.Leader(6);
+            game.Knows(ann, "lore", 5);
+            game.Must(new Convert(ann, Standing.Merc, lea));
+            game.Must(new EndWeek());
+            game.Do(change => change.MoveRecovery(ann, 3 - change.Now.RecoveryOf(ann)!.Left));
+            // A whole week's end would see her leave of thirst: nobody here has anything to drink.
+            while (game.Now.RecoveryOf(ann)!.Left > weeksLeft)
+            {
+                game.Do(CaptivesModule.ConversionsGoOn);
+                game.Do(NeedsModule.SetSpirits);
+                game.NextWeek();
+            }
+            game.Do(change => change.MoveRecovery(ann, by));
+            return (game.Now.RecoveryOf(ann)?.Left, game.Now.MoodsNow(ann).Where(mood => mood.Kind.Name == "taken-prisoner").ToSeq());
+        }
+    }
+
+    /// <summary>"They keep everything but their relic": retiring heals nobody of it, and nothing of it passes meanwhile.</summary>
+    [Fact]
+    public void WhoRetiresComesBackWithWhatWasLeftOfIt()
+    {
+        TestGame game = New(Hall);
+        Id<Unit> ann = game.Captive(3), lea = game.Leader(6);
+        game.Knows(ann, "lore", 5);
+        game.Must(new Convert(ann, Standing.Merc, lea));
+        game.Must(new EndWeek());
+        game.Must(new EndWeek());
+        (Recovery Recovery, MoodNow Mood) was = Now();
+        game.Do(change => change.SetLeaving(ann, Departure.Retired));
+        game.Do(UnitsModule.LeaversGo);
+        // Nowhere is there a place for who has retired: a whole week's end would take her from us. Only what recovery makes of a week is asked here.
+        game.Do(Recovering.GoOn);
+        game.Do(Recovering.GoOn);
+        Assert.DoesNotContain(game.Now.MoodsNow(ann), IsOfIt);
+        game.Do(change => change.Return(ann));
+        game.NextWeek();
+        Assert.Equal((was.Recovery.Left, was.Mood.WeeksLeft), (Now().Recovery.Left, Now().Mood.WeeksLeft));
+
+        (Recovery Recovery, MoodNow Mood) Now() => (game.Now.RecoveryOf(ann)!, game.Now.MoodsNow(ann).Single(IsOfIt));
+
+        static bool IsOfIt(MoodNow mood) => mood.Kind.Name == "taken-prisoner";
     }
 
     [Fact]

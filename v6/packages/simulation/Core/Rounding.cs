@@ -1,9 +1,9 @@
 namespace Misfits.Core;
 
-/// <summary>The one place where anything is rounded: half away from zero, and by name the two exceptions of the game.</summary>
+/// <summary>The one place where anything is rounded: half away from zero. What is rounded otherwise has a name that says so.</summary>
 public static class Rounding
 {
-    private const int Whole = 100, Tenth = 10;
+    private const int Whole = 100;
 
     public static long Divide(Int128 a, Int128 by)
     {
@@ -18,9 +18,4 @@ public static class Rounding
     public static Amount DownToWhole(Int128 hundredths, Int128 by) => by <= 0
         ? throw new ArgumentOutOfRangeException(nameof(by))
         : Amount.Of(checked((long)(hundredths / (by * Whole)) - (hundredths % (by * Whole) < 0 ? 1 : 0)));
-
-    /// <summary>What a battle item takes in goods.</summary>
-    public static Amount UpToTenth(Amount amount) => new(-Down(-amount.Hundredths, Tenth));
-
-    private static long Down(long hundredths, int step) => hundredths - ((hundredths % step) + step) % step;
 }

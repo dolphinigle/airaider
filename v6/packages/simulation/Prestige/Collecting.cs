@@ -32,7 +32,7 @@ public static class Collecting
             if (won.Quest.Origin != Origin.AtHome) change.Collect(Measure.PlacesWon, won.Quest.Place.Name);
         });
         // With somebody of the other sex it is still the same one.
-        to.Hear<CurioMet>((change, met) => change.Collect(Measure.CuriosMet, $"{met.Place}/{change.Now.Def(met.Place).Curios.FirstOrDefault(curio => curio.Other == met.Curio)?.Key ?? met.Curio}"));
+        to.Hear<CurioMet>((change, met) => change.Collect(Measure.CuriosMet, $"{met.Place}/{change.Now.Def(met.Place).CurioCalled(met.Curio)?.Key ?? met.Curio}"));
         to.Hear<GoodFirstMade>((change, made) => change.Collect(Measure.GoodsMade, made.Good.Name));
         to.Hear<BlueprintCame>((change, came) => change.Collect(Measure.Blueprints, $"{came.Faction}/{came.What}"));
         to.Hear<ItemGained>((change, gained) => change.Collect(Measure.ItemsGained, $"{gained.Item.Kind}/{gained.Item.Star}"));

@@ -21,8 +21,8 @@ public static class BattleItems
     public static Seq<Price> UpkeepOf(this Reading reading, Key<BattleItem> item, Amount questWork)
     {
         BattleItem what = reading.Def(item);
-        Amount gold = questWork * reading.The<StockNumbers>().GoldForWork.AsShare() * reading.The<ItemNumbers>().BattleItemWork[what.Tier - 1];
+        Unrounded each = Unrounded.Of(questWork) * reading.The<ItemNumbers>().BattleItemWork[what.Tier - 1] / Unrounded.Of(what.Goods.Count);
         Share lasts = reading.Raise(ItemsModule.BattleItemUpkeep, Share.All).Total;
-        return what.Goods.Select(good => new Price(Holdings.Of(good), Rounding.UpToTenth(gold / (reading.WorthInGold(good) * what.Goods.Count) / lasts))).ToSeq();
+        return what.Goods.Select(good => new Price(Holdings.Of(good), (each / reading.Def(good).Worth / lasts).UpToTenth())).ToSeq();
     }
 }

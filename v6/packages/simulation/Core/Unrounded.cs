@@ -45,6 +45,8 @@ public readonly record struct Unrounded : IComparable<Unrounded>
     public Amount ToAmount() => new(Rounding.Divide(_parts, OneHundredth));
     /// <summary>To a tenth, in one go.</summary>
     public Amount ToTenth() => new(Rounding.Divide(_parts, OneHundredth * 10) * 10);
+    /// <summary>What a battle item takes in goods.</summary>
+    public Amount UpToTenth() => new((long)((_parts + OneHundredth * 10 - 1) / (OneHundredth * 10)) * 10);
     public Share ToShare() => new(Rounding.Divide(_parts, OnePart));
     public int CompareTo(Unrounded other) => _parts.CompareTo(other._parts);
     public override string ToString() => ToAmount().ToString();

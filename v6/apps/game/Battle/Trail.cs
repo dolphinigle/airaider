@@ -7,12 +7,14 @@ namespace Misfits.Game.Battle;
 internal sealed partial class Trail : MeshInstance2D
 {
     private const int Pieces = 40;
+    /// <summary>The light on plain steel: cool, down to a blue grey.</summary>
+    private static readonly Color Steel = new("#a9c0d6"), Shade = new("#3c5066");
     private static readonly Shader Shader_ = GD.Load<Shader>("res://Effects/shaders/trail.gdshader");
     private static readonly GradientTexture2D Plain = new() { Width = 1, Height = 1, Gradient = new() { Colors = [Colors.White, Colors.White] } };
     private readonly ShaderMaterial _look = new() { Shader = Shader_ };
 
     /// <param name="edge">Along the way, from 0 to 1: the outer edge and the inner one.</param>
-    private Trail(Func<float, (Vector2 Outer, Vector2 Inner)> edge, Element element, float frays, bool isThrust = false)
+    private Trail(Func<float, (Vector2 Outer, Vector2 Inner)> edge, Element element, float frays, float strong = 1, bool isThrust = false)
     {
         Vector2[] corners = new Vector2[(Pieces + 1) * 2], shares = new Vector2[corners.Length];
         for (int at = 0; at <= Pieces; at++)
@@ -26,18 +28,20 @@ internal sealed partial class Trail : MeshInstance2D
         (whole[(int)Mesh.ArrayType.Vertex], whole[(int)Mesh.ArrayType.TexUV]) = (corners, shares);
         ArrayMesh mesh = new();
         mesh.AddSurfaceFromArrays(Mesh.PrimitiveType.TriangleStrip, whole);
+        bool isSteel = element.Name == "physical";
         (Mesh, Texture, Material) = (mesh, Plain, _look);
-        foreach ((string name, Variant value) in new (string, Variant)[] { ("noise", Shapes.Noise), ("pale", element.Pale), ("full", element.Full), ("deep", element.Deep), ("frays", frays), ("seed", GD.Randf()), ("is_thrust", isThrust) }) _look.SetShaderParameter(name, value);
+        foreach ((string name, Variant value) in new (string, Variant)[] { ("noise", Shapes.Noise), ("pale", element.Pale), ("full", isSteel ? Steel : element.Full), ("deep", isSteel ? Shade : element.Deep), ("frays", frays), ("strong", strong), ("seed", GD.Randf()), ("is_thrust", isThrust) }) _look.SetShaderParameter(name, value);
     }
 
     /// <param name="onStage">From the points of the wind-up to the stage.</param>
     /// <param name="thick">In units of the stage.</param>
-    public static Trail Of(Swing swing, Func<Vector2, Vector2> onStage, float thick, Element element) => new(share =>
+    /// <param name="strong">How bright, 0 to 1.</param>
+    public static Trail Of(Swing swing, Func<Vector2, Vector2> onStage, float thick, float strong, Element element) => new(share =>
     {
         Held held = swing.At(share);
         Vector2 tip = onStage(held.Tip), grip = onStage(held.Grip), inward = (grip - tip).Normalized();
         return (tip - inward * thick * .12f, tip + inward * Math.Min(thick, tip.DistanceTo(grip) * .92f));
-    }, element, element.Frays);
+    }, element, element.Frays, strong);
 
     /// <summary>A thrust goes straight: a soft gleam to where the point is.</summary>
     public static Trail Straight(Vector2 from, Vector2 to, float thick, Element element)

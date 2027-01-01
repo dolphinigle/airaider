@@ -219,5 +219,5 @@ The test of the design: how many places does it touch?
 | a step in the week | a function in its module, a line in `Week` |
 | a new system | a project, a line in the list of modules |
 | a field in the state | the record; from the first public build on, a step for older saves |
-| a screen | a view in `Views`, a `Screen` in the game, a page in the text game |
+| a screen | a view in `Views`, a `Screen` in the game |
 | tiers 5 and 6 | rows; what they do, when it is decided, as above |

@@ -24,6 +24,7 @@ public sealed class Registry
     private readonly List<IRole> _roles = [];
     private readonly Dictionary<Type, Func<Reading, Said, Said>> _said = [];
     private readonly Dictionary<string, (Type Def, Func<Reading, string, Said> Name)> _named = [];
+    private readonly Dictionary<Type, Delegate> _names = [];
     private readonly Dictionary<Type, Called> _called = [];
     private readonly List<Func<Reading, Holding, HoldingKind?>> _holdings = [];
 
@@ -117,9 +118,12 @@ public sealed class Registry
         _said.Add(typeof(T), (reading, said) => plainly(reading, (T)said));
     }
 
-    /// <summary>Lets a text name a row of content, as {building:kitchen}: whatever it is called at this moment.</summary>
-    public void Named<TDef>(string kind, Func<Reading, Key<TDef>, Said> name) where TDef : class, IRow<TDef> =>
+    /// <summary>Lets a text name a row of content, as {building:kitchen}: whatever it is called at this moment. Code that asks for its name gets the same.</summary>
+    public void Named<TDef>(string kind, Func<Reading, Key<TDef>, Line> name) where TDef : class, IRow<TDef>
+    {
         _named.Add(kind, (typeof(TDef), (reading, key) => name(reading, new(key))));
+        _names.Add(typeof(TDef), name);
+    }
 
     /// <summary>What the things of this kind are called, and which there are: a person by their name, a room by its building.</summary>
     public void Called<T>(Func<Reading, IEnumerable<Id<T>>> all, Func<Reading, Id<T>, Said> name) =>
@@ -176,6 +180,8 @@ public sealed class Registry
     internal IRole? RoleNamed(Type kind, string name) => _roles.FirstOrDefault(role => role.Of == kind && role.Name == name);
     internal Func<Reading, Said, Said> SayerOf(Type said) => Added(_said, said, "how to say");
     internal Func<Reading, string, Said>? NamerOf(string kind) => _named.TryGetValue(kind, out var named) ? named.Name : null;
+    /// <summary>None: rows of this kind have a name of their own among their words.</summary>
+    internal Func<Reading, Key<TDef>, Line>? NameOf<TDef>() where TDef : class, IRow<TDef> => (Func<Reading, Key<TDef>, Line>?)_names.GetValueOrDefault(typeof(TDef));
     internal Called CalledOf(Type kind) => Added(_called, kind, "what it is called:");
     internal HoldingKind? KindOf(Reading reading, Holding what) => _holdings.Select(about => about(reading, what)).FirstOrDefault(kind => kind is not null);
     internal bool IsNamed(string kind, string key) => _named.TryGetValue(kind, out var named) && ContentOf(named.Def).Has(key);

@@ -70,13 +70,14 @@ internal static class ToPeople
             .Where(unit => (teaches.People is not { } people || doing.Now.Unit(unit).People == people) && (teaches.Skill is not { } skill || doing.Now.SkillsOf(unit).ContainsKey(skill))).ToSeq();
         if (who.Count == 0) return [];
         Amount each = (doing.Worth<TeachesThem>(_ => true) * Unrounded.Of(doing.Now.The<TrainingNumbers>().XpForWork)).Times(1, who.Count).ToWhole();
-        return [.. who.Select(Learns)];
+        return [.. who.Select(Learns).OfType<Deed>()];
 
-        Deed Learns(Id<Unit> unit)
+        // Whoever can learn nothing just now, as on vacation, has their part all the same: it is lost, and nobody is said to have learned.
+        Deed? Learns(Id<Unit> unit)
         {
             Key<Skill> skill = teaches.Skill ?? doing.Now.Unit(unit).MainSkill;
-            doing.Change.GiveXp(unit, skill, each, Teacher.Event);
-            return new(teaches, Line.Of("events/learns", ("who", new Somebody(unit)), ("amount", each), ("skill", doing.Now.NameOf(skill))));
+            return doing.Change.GiveXp(unit, skill, each, Teacher.Event) is var counted && counted == Amount.Zero ? null
+                : new(teaches, Line.Of("events/learns", ("who", new Somebody(unit)), ("amount", counted), ("skill", doing.Now.NameOf(skill))));
         }
     }
 
@@ -104,6 +105,24 @@ internal static class ToPeople
             return new(recovery, recovery.Sooner ? Line.Of("events/recovers-sooner", with) : Line.Of("events/recovers-later", with));
         }
     }
+
+    /// <summary>Whoever has as many wounds as anybody can have isn't asked to play in it (Casts).</summary>
+    public static IEnumerable<Deed> Hurt(Doing doing, HurtsThem hurts)
+    {
+        Star star = doing.Now.WoundOf(doing.Row.Star) ?? throw new InvalidOperationException($"{doing.Row.Key} is told before any wound fits it.");
+        return [.. Touched(doing, hurts.Of).Select(unit => doing.Change.Wound(doing.Dice, unit, star, isAtHome: true)).OfType<Injury>()
+            .Select(wound => new Deed(hurts, Line.Of("events/is-hurt", ("who", new Somebody(wound.Unit)), ("wound", Wounds.NameOf(wound)))))];
+    }
+
+    public static Deed Heal(Doing doing, HealsSomebody heals)
+    {
+        Injury wound = doing.Dice.Pick(WoundsHere(doing.Now));
+        doing.Change.Heal(wound.Id, by: null);
+        return new(heals, Line.Of("events/is-healed", ("who", new Somebody(wound.Unit)), ("wound", Wounds.NameOf(wound))));
+    }
+
+    /// <summary>Of all mercs and thralls who aren't on the run.</summary>
+    public static Seq<Injury> WoundsHere(Reading reading) => reading.Company().Where(unit => reading.WhyOnTheRun(unit) is null).SelectMany(reading.WoundsOf).ToSeq();
 
     private static void Feel(Doing doing, Seq<Id<Unit>> who, Key<MoodKind> mood)
     {

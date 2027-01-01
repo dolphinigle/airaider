@@ -19,8 +19,10 @@ public static class Housing
         .ToSeq();
 
     /// <summary>Keeps one for somebody who will be a merc or a thrall. It is theirs when they are.</summary>
-    public static void HoldBed(this Change change, Id<Unit> unit, Standing whom)
+    /// <param name="from">They give up theirs for it, and nobody who waits for one comes in between.</param>
+    public static void HoldBed(this Change change, Id<Unit> unit, Standing whom, Id<Unit>? from = null)
     {
+        if (from is { } giver) change.Drop(WorkState.Beds, giver);
         if (change.Now.FreeBeds(whom) == 0) throw new InvalidOperationException($"There is no bed free for {unit}.");
         if (change.Now.Row(WorkState.Beds.Table, unit) is not null) throw new InvalidOperationException($"{unit} has a bed.");
         change.Put(WorkState.Beds, unit, new(whom));

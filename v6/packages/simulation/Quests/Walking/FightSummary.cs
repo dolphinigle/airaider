@@ -9,7 +9,8 @@ public enum KilledBy { Blow, Poison, StrikingBack, Bomb }
 /// <param name="Unit">Who struck it.</param>
 /// <param name="Hp">What the foe had before it.</param>
 /// <param name="MaxHp">What the foe had at first.</param>
-public sealed record LastBlow(Id<Unit> Unit, KilledBy How, Amount Hp, Amount MaxHp);
+/// <param name="WasDown">They had fallen before it: their poison or bomb did it.</param>
+public sealed record LastBlow(Id<Unit> Unit, KilledBy How, Amount Hp, Amount MaxHp, bool WasDown = false);
 
 /// <summary>What the battle item somebody took along did in a fight.</summary>
 public enum ItemWas
@@ -96,7 +97,8 @@ public sealed record FightSummary(int Room, Outcome Outcome, Time Length, Seq<In
         LastBlow? OnBossOf()
         {
             int boss = bout.Foes.Index().Where(foe => foe.Item.Rank == Rank.Boss).Select(foe => foe.Index).DefaultIfEmpty(-1).First();
-            return falls.FindLastIndex(fall => fall.Who == new Who(Side.Foes, boss)) is >= 0 and var last && falls[last] is { By.Side: Side.Squad } fall ? new(bout.Squad[fall.By.Number].Unit, fall.How, fall.Hp, MaxHpOf(fall.Who)) : null;
+            return falls.FindLastIndex(fall => fall.Who == new Who(Side.Foes, boss)) is >= 0 and var last && falls[last] is { By.Side: Side.Squad } fall
+                ? new(bout.Squad[fall.By.Number].Unit, fall.How, fall.Hp, MaxHpOf(fall.Who), WasDown: falls.Take(last).Any(before => before.Who == fall.By)) : null;
         }
     }
 

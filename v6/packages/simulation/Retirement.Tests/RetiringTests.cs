@@ -66,6 +66,18 @@ public sealed class RetiringTests
         Assert.False(game.Now.Holds([new RetiredLivesIn(game.Now.Defs<NewHome>().First(other => other.Key != home).Key)], Cast.Nobody));
     }
 
+    /// <summary>Hunger comes before the farewell: no paper tells of a life that nobody began.</summary>
+    [Fact]
+    public void WhoLeavesForAnotherReasonHasNotRetired()
+    {
+        TestGame game = PostGame.New();
+        Id<Unit> ann = game.Veteran();
+        game.Must(new Retire(ann));
+        Assert.Equal(ann, game.Now.NewsOfRetirement(game.Now.Week() + 1).Leaver?.Unit);
+        game.Do(change => change.Leave(ann, Departure.Hungry));
+        Assert.Null(game.Now.NewsOfRetirement(game.Now.Week() + 1).Leaver);
+    }
+
     [Fact]
     public void WhenTheMailRoomIsFullSomebodyMustGoForGood()
     {

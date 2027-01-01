@@ -2,8 +2,8 @@ using Godot;
 
 namespace Misfits.Game.Kit;
 
-/// <summary>The six sizes of writing, in the pixels of a 1920 x 1080 screen.</summary>
-public enum TextSize { Small = 18, Plain = 22, Strong = 26, Heading = 32, Title = 42, Key = 56 }
+/// <summary>The six sizes of writing, in the pixels of a 1920 x 1080 screen; the last three are the newspaper's: its own title, and the headlines of a year's page, by how loud a story is.</summary>
+public enum TextSize { Small = 18, Plain = 22, Strong = 26, Heading = 32, Title = 42, Key = 56, Masthead = 88, Headline = 128, Shout = 164 }
 
 /// <summary>How dark and wide the letters are.</summary>
 public enum Weight { Plain = 500, Bold = 700, Heavy = 800 }

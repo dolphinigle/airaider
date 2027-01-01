@@ -22,11 +22,14 @@ public sealed class V5FightsTests
     /// <summary>Here v5 leaves somebody two hundredths of a hit point, which our rounding takes away: they fall 0.6 s sooner.</summary>
     private const int ByAHair = 227;
 
+    /// <summary>Whoever the smelling salts raise still has to bear the rest of what poisons them (E-0786, q6). In v5 that was lost, and they stood a little longer.</summary>
+    private static readonly int[] RaisedIntoPoison = [267, 277, 351, 447];
+
     [Fact]
     public void FightsGoAsInV5()
     {
         List<string> other = [];
-        foreach ((int number, V5Fight v5) in All.Index().Where(one => one.Index != ByAHair))
+        foreach ((int number, V5Fight v5) in All.Index().Where(one => one.Index != ByAHair && !RaisedIntoPoison.Contains(one.Index)))
         {
             BattleRecord ours = Game.Now.TryFight(BoutOf(v5), LuckOf(v5));
             Assert.Equal(ours, Game.Now.Fight(BoutOf(v5), LuckOf(v5)) with { Blows = [] });

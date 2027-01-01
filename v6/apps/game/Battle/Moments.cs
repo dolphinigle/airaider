@@ -45,14 +45,15 @@ internal sealed class Moments(KitTools kit, BattleStage stage, Timeline time, IR
     }
 
     /// <param name="lands">The blow has just landed.</param>
-    public void KillingBlow(Who by, Who boss, double lands)
+    /// <param name="at">Where on him it lands.</param>
+    public void KillingBlow(Who by, Who boss, double lands, Func<Actor, Vector2> at)
     {
         Night(lands, Red, VeilLook.Kills, [boss, by]);
         KillBurst burst = new();
         time.At(lands, () =>
         {
             stage.Add(burst);
-            burst.Position = stage[boss].PointOf("chest");
+            burst.Position = at(stage[boss]);
             bars(false);
             // Black, white and red, and only the blow in gold.
             (stage.Lines.Colour, stage.Lines.Dims) = (Colors.White, false);
@@ -101,7 +102,7 @@ internal sealed class Moments(KitTools kit, BattleStage stage, Timeline time, IR
     {
         // Over the bars, which were laid down after it.
         time.At(begins, () => stage.MoveChild(cut, -1));
-        time.Over(begins, ComesIn, share => cut.In = Math.Max(.01f, 1 - MathF.Pow(1 - share, 3)));
+        time.Over(begins, ComesIn, share => cut.In = Math.Max(.01f, Curves.Lands(share)));
         time.Over(begins + lasts - GoesOut, GoesOut, share =>
         {
             cut.Gone = share;
