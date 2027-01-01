@@ -23,7 +23,7 @@ internal static class Shapes
     public static async Task Make()
     {
         if (_picture is not null) return;
-        (Image shapes, Image noise) = await Task.Run(() => (Painted(), Clouds()));
+        (Image shapes, Image noise) = await Beside.Make(() => (Painted(), Clouds()));
         (_picture, _noise) = (ImageTexture.CreateFromImage(shapes), ImageTexture.CreateFromImage(noise));
     }
 

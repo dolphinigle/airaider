@@ -96,7 +96,7 @@ public sealed partial class MusicPlayer : Node
     private void Play(Recording piece, float from, bool loop, bool atOnce = false)
     {
         Leave();
-        _coming = new Coming(piece, from, loop, atOnce, Task.Run(() => _files.Find($"music/{piece.Key}")?.Read() is { } bytes ? AudioStreamOggVorbis.LoadFromBuffer(bytes) : null));
+        _coming = new Coming(piece, from, loop, atOnce, Beside.Make(() => _files.Find($"music/{piece.Key}")?.Read() is { } bytes ? AudioStreamOggVorbis.LoadFromBuffer(bytes) : null));
     }
 
     public override void _Process(double delta)

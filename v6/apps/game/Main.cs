@@ -58,5 +58,8 @@ public sealed partial class Main : Control
             AddChild(new Measuring());
     }
 
+    // The last of all: what stood on it has closed by now.
+    public override void _ExitTree() => Beside.Close();
+
     private static string? After(string[] asked, string option) => asked.FirstOrDefault(one => one.StartsWith(option, StringComparison.Ordinal))?[option.Length..];
 }

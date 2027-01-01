@@ -20,7 +20,7 @@ public static class Printed
     /// <summary>All of them beside the game, before the first is asked for.</summary>
     public static async Task ReadAll()
     {
-        Texture2D[] all = await Task.WhenAll(Names.Select(name => Task.Run(() => Read(name))));
+        Texture2D[] all = await Task.WhenAll(Names.Select(name => Beside.Make(() => Read(name))));
         foreach ((string name, Texture2D printed) in Names.Zip(all)) Made.TryAdd(name, printed);
     }
 

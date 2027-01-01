@@ -25,7 +25,7 @@ public sealed class Drawn
     public static async Task ReadAll()
     {
         string[] names = [.. Sizes.Keys];
-        Drawn[] all = await Task.WhenAll(names.Select(name => Task.Run(() => Read(name))));
+        Drawn[] all = await Task.WhenAll(names.Select(name => Beside.Make(() => Read(name))));
         foreach ((string name, Drawn drawn) in names.Zip(all)) Made.TryAdd(name, drawn);
     }
 

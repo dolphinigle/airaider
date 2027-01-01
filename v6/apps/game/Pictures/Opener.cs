@@ -10,7 +10,6 @@ internal readonly record struct Opened(Copy Copy, Texture2D? Texture, long Bytes
 /// <summary>Reads and opens pictures beside the game. It always takes what is wanted most now, so nothing has to be called back.</summary>
 internal sealed class Opener(IMediaSource files, int workers, long mostWaiting)
 {
-    private static readonly TimeSpan LongestClose = TimeSpan.FromSeconds(3);
     private readonly Lock _lock = new();
     private readonly HashSet<Copy> _busy = [];
     private readonly ConcurrentQueue<Opened> _done = new();
@@ -28,13 +27,11 @@ internal sealed class Opener(IMediaSource files, int workers, long mostWaiting)
         }
     }
 
-    /// <summary>
-    /// Nothing more is opened. It waits for the few that are under way: a picture that comes while Godot itself closes ends the game with a crash.
-    /// </summary>
+    /// <summary>Nothing more is opened. It waits for the few that are under way.</summary>
     public void Close()
     {
         Want([]);
-        SpinWait.SpinUntil(() => { lock (_lock) return _working == 0; }, LongestClose);
+        SpinWait.SpinUntil(() => { lock (_lock) return _working == 0; }, Beside.Longest);
         while (_done.TryDequeue(out var late))
             late.Texture?.Dispose();
     }
@@ -55,10 +52,10 @@ internal sealed class Opener(IMediaSource files, int workers, long mostWaiting)
     private void Start()
     {
         for (; _working < workers && _working < _wanted.Count; _working++)
-            Task.Run(Work);
+            _ = Beside.Make(Work);
     }
 
-    private void Work()
+    private bool Work()
     {
         while (Next() is { } copy)
         {
@@ -70,6 +67,7 @@ internal sealed class Opener(IMediaSource files, int workers, long mostWaiting)
                 _waiting += bytes;
             _done.Enqueue(new Opened(copy, texture, bytes));
         }
+        return true;
     }
 
     private Copy? Next()
