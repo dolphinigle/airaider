@@ -436,6 +436,7 @@ Rules:
 - **A miniature that comes out as a child is cured by proportions and gestures, not by the word adult.** Four heads tall instead of 2.5, small eyes set halfway down a long face, a full chest and wide shoulders, the age said again at the end, and no bowed head, pout, hop or hugged knees: four people who stayed children through three to five drawings read as adults in 106 of 108 looks. "Grown", "in her forties" and "stubble" alone did nothing. Draw three tries at once with different words and ask Haiku for an age range of nine pictures. (E-0763)
 - **Ask a vision model for one known part on a ruler, never for a size beside something.** Shown a curio beside a man and asked how many times as high it should be, Haiku gave back the size it was shown; naming the part whose real size is surest, from where to where on a ruler and its cm, with the sum left to code, gave heights 1.09 apart in the middle, and a ladder of seven sizes catches the far-off ones. For persons it was no better than a guess. (E-0787)
 - **A short emblem (two cut-out swords, a ribbon with live words) is drawn in one Codex call each and previewed in motion on a page with the game's own sounds; its numbers go straight to the builder** (E-0788)
+- **A whole screen's ornaments come as one family when they are ordered together: a few sheets of single empty pieces, the accepted screens attached for the look only, cloth in pale grey for the game to dye** (E-0789)
 
 ## Doesn't work
 
