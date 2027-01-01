@@ -16,7 +16,7 @@ namespace Misfits.Game.Measure;
 /// <summary>
 /// Plays by a script and watches every frame (v6-build.md section 1): <c>-- --lag</c>, by tools/lag.sh. Each step is played five times. A frame that took
 /// too long in most of them is a fault of ours, if it stays so in three rounds. What is fast is fast; but what is slow while other programs keep the
-/// processor busy says nothing: then it waits for a quiet moment, and if none comes it says that it couldn't measure.
+/// processor or the memory busy says nothing: then it waits for a quiet moment, and if none comes it says that it couldn't measure.
 /// </summary>
 internal sealed partial class LagTest(Node on, KitTools kit, OpenThings open)
 {
@@ -35,6 +35,7 @@ internal sealed partial class LagTest(Node on, KitTools kit, OpenThings open)
     private readonly Reading _company = SomeCompany.Of("full");
     private FrameWork Work => field ??= new(on);
     private FortPageView Full => field ??= _company.FortPageView(coming: null);
+    private readonly Yardstick _yardstick = new();
     private int _waited, _rounds = Rounds;
 
     public static async void Run(Node on, KitTools kit, OpenThings open)
@@ -226,9 +227,9 @@ internal sealed partial class LagTest(Node on, KitTools kit, OpenThings open)
         for (int slow = 0; slow < _rounds;)
         {
             OtherPrograms others = new();
-            bool isFast = await HoldsOnce(step, others);
+            (bool isFast, double slowness) = await HoldsOnce(step, others);
             if (isFast) return Verdict.Holds;
-            if (others.Cores <= OtherPrograms.Bearable) slow++;
+            if (others.Cores <= OtherPrograms.Bearable && slowness <= Yardstick.Bearable) slow++;
             else if (!await GetsQuiet()) return Verdict.NotMeasured;
             await Wait(Pictures);
         }
@@ -244,18 +245,21 @@ internal sealed partial class LagTest(Node on, KitTools kit, OpenThings open)
             OtherPrograms others = new();
             await Task.Delay(TimeSpan.FromSeconds(Seconds));
             _waited += Seconds;
-            if (others.Cores <= OtherPrograms.Bearable) return true;
+            if (others.Cores <= OtherPrograms.Bearable && _yardstick.Now() <= Yardstick.Bearable) return true;
         }
         return false;
     }
 
-    private async Task<bool> HoldsOnce(Step step, OtherPrograms others)
+    /// <returns>Whether it was fast enough, and how much longer than at its best the PC took for everything meanwhile.</returns>
+    private async Task<(bool IsFast, double Slowness)> HoldsOnce(Step step, OtherPrograms others)
     {
         List<double> worst = [];
         List<string> slow = [];
+        List<double> slowness = [];
         for (int time = 0; time < Times; time++)
         {
             await step.Ready();
+            slowness.Add(_yardstick.Now());
             await Wait(5);
             Work.Begin();
             await step.Play();
@@ -265,11 +269,11 @@ internal sealed partial class LagTest(Node on, KitTools kit, OpenThings open)
             open.CloseAll();
         }
         bool isFast = worst.Count(frame => frame > Longest) < Faults;
-        double busy = others.Cores;
-        string says = isFast ? "ok   " : busy <= OtherPrograms.Bearable ? "LAGS " : "busy ";
-        GD.Print(string.Create(CultureInfo.InvariantCulture, $"{says} {step.Name}: longest frame {string.Join(", ", worst.Select(frame => frame.ToString("0.0", CultureInfo.InvariantCulture)))} ms; {Work.Usual}; others used {busy:0.0} cores"));
+        double busy = others.Cores, usual = slowness.Order().ElementAt(Times / 2);
+        string says = isFast ? "ok   " : busy <= OtherPrograms.Bearable && usual <= Yardstick.Bearable ? "LAGS " : "busy ";
+        GD.Print(string.Create(CultureInfo.InvariantCulture, $"{says} {step.Name}: longest frame {string.Join(", ", worst.Select(frame => frame.ToString("0.0", CultureInfo.InvariantCulture)))} ms; {Work.Usual}; others used {busy:0.0} cores, the PC took {usual:0.00} times its best"));
         if (!isFast) foreach (string frame in slow) GD.Print("      " + frame);
-        return isFast;
+        return (isFast, usual);
     }
 
     /// <summary>All pictures leave the memory, so that the next one is opened anew.</summary>

@@ -11,6 +11,7 @@
 - **Known: the game can close by itself now and then,** without a message. Seen in about 5 of 135 automatic trials of a minute or two, on this Linux PC without a screen and under heavy load, never in 80 mere starts; on Windows nobody has tried yet. The fault happens inside .NET, which the game runs on, and every build so far has it. It is being looked into. Start the game again: it goes on from its last save, which while playing is at most about a minute old.
 - **From 0.6.3 on the game is about 11 GB,** fetched once; later builds bring only what changed. Until then it had the pictures of about 60 people, but a new company can have any of 6,222, and then no fort was shown; so now all people are in it, and the music, the papers, the lands and the relics. The pictures of quests and events follow with their screens.
 - **Too little room on the disk:** the starter says how much is missing and starts the build that is there. A fetch can be broken off at any time; the next start goes on from there.
+- **Known lag in 0.6.3:** one single frame takes 17 to 19 ms instead of 16.7 when the next building comes or its upgrades open, and when a good's popup opens on the Goods page; measured in the largest company there can be, on the slower PC. It is being mended; the next build has to pass the lag test again.
 - **Something is broken for good:** delete the folder `%LOCALAPPDATA%\FortMisfits` and start again; it fetches everything anew. Saves lie elsewhere (`%APPDATA%\FortMisfits`) and stay.
 
 ---

@@ -17,7 +17,7 @@ internal sealed partial class UnitCard : Pressable
     public const float Side = 98;
     public static readonly Vector2 Whole = new(Side, Side);
     private const float Edge = 7, Line = 24, Picture = 21, Works = 32, LeastOfName = .8f;
-    private const int Rarest = 10;
+    private const int Rarest = 10, SmallestName = 10;
     private readonly PersonView _card;
     private readonly Texture2D _paper;
 
@@ -39,7 +39,7 @@ internal sealed partial class UnitCard : Pressable
         if (!isOneLine) Put(new ColorRect { Color = Colours.Shade with { A = .8f } }, over);
         if (card.Place is { } works) Put(new Icon(kit, Signs.Of(works), null), new(band.Position - new Vector2(1, Works - 1), new(Works, Works)));
         if (SignOf(card) is { } sign) Put(new Icon(kit, Signs.Is + sign, null), new(side - 34, 2, 30, 30));
-        Put(new Words(card.Name, TextSize.Small, Weight.Heavy) { Ink = Colours.OnDark, Align = isOneLine ? HorizontalAlignment.Left : HorizontalAlignment.Center, GivesWay = true }, new(band.Position.X + 4, band.Position.Y, isOneLine ? free : band.Size.X - 8, Line));
+        Put(new Words(card.Name, TextSize.Small, Weight.Heavy) { Ink = Colours.OnDark, Align = isOneLine ? HorizontalAlignment.Left : HorizontalAlignment.Center, GivesWay = true, Least = SmallestName }, new(band.Position.X + (isOneLine ? 4 : 2), band.Position.Y, isOneLine ? free : band.Size.X - 4, Line));
         Put(new Icon(kit, sort.Kind == SortKind.Spirits && card.Standing == Units.Standing.Thrall ? Signs.Numbers + "terror" : Choices.SignOf(sort), null), new(band.End.X - stat + 1, over.Position.Y + (Line - Picture) / 2, Picture, Picture));
         Put(new Words(number, TextSize.Small, Weight.Heavy) { Ink = Colours.OnDark }, new(band.End.X - digits - 2, over.Position.Y, digits, Line));
         AddChild(new LevelDisc(card.Level) { UseParentMaterial = card.IsHurt });

@@ -194,15 +194,23 @@ internal sealed partial class SortPlate : Pressable
     public SortPlate(KitTools kit, SortBy sort, int all, Action does) : base(kit, does)
     {
         Tip = new(Line.Of("people/sort"));
-        HBoxContainer row = new() { Position = new(10, 1), MouseFilter = MouseFilterEnum.Ignore };
-        row.AddThemeConstantOverride("separation", 7);
-        row.AddChild(new Icon(kit, Choices.SignOf(sort), null) { CustomMinimumSize = new(27, 27) });
-        row.AddChild(new Words(kit, Choices.NameOf(sort), TextSize.Small, Weight.Bold) { Ink = Colours.OnDark });
-        row.AddChild(new Icon(kit, "menus-and-layers/roster", null) { CustomMinimumSize = new(27, 27) });
-        row.AddChild(new Words(Numbers.Rounded(Amount.Of(all)), TextSize.Plain, Weight.Heavy) { Ink = Colours.OnDark });
-        AddChild(row);
-        Size = row.GetCombinedMinimumSize() + new Vector2(20, 0);
-        CustomMinimumSize = Size = Size with { Y = 32 };
+        const float High = 32, Sign = 27, Gap = 7;
+        float x = 10;
+        Put(new Icon(kit, Choices.SignOf(sort), null), Sign);
+        string name = kit.Book.Say(Choices.NameOf(sort)), many = Numbers.Rounded(Amount.Of(all));
+        Put(new Words(name, TextSize.Small, Weight.Bold) { Ink = Colours.OnDark }, Words.WidthOf(name, TextSize.Small, Weight.Bold));
+        Put(new Icon(kit, "menus-and-layers/roster", null), Sign);
+        Put(new Words(many, TextSize.Plain, Weight.Heavy) { Ink = Colours.OnDark }, Words.WidthOf(many, TextSize.Plain, Weight.Heavy));
+        CustomMinimumSize = Size = new(x - Gap + 10, High);
+
+        // Where each stands is reckoned here: a container would only know it once it is on the page.
+        void Put(Control part, float wide)
+        {
+            (part.CustomMinimumSize, part.MouseFilter) = (Vector2.Zero, MouseFilterEnum.Ignore);
+            AddChild(part);
+            (part.Position, part.Size) = (new(x, part is Icon ? (High - Sign) / 2 : 0), new(wide, part is Icon ? Sign : High));
+            x += wide + Gap;
+        }
     }
 
     public override void _Draw()
