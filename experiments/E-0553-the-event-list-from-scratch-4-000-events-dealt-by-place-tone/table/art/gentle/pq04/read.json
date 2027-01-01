@@ -1,0 +1,188 @@
+[
+ {
+  "id": "e8249-4",
+  "fault": "The story happens at the last door of a dungeon, but the plan shows a treasure room in a desert tomb with heaped gold and a midday sunbeam. The door is not in the plan, and the man carries books the story does not have.",
+  "set": {
+   "place": "the end of a stone dungeon corridor, a heavy old door swinging open into the dark room beyond",
+   "view": "from the side, the open door at one edge, head to knee",
+   "hour": "deep underground, warm torchlight",
+   "people": [
+    [
+     "the man stumbling forward through the door he has just bumped open",
+     "wolfkin",
+     "man",
+     "hunk",
+     "grey wolf"
+    ],
+    [
+     "the woman with the rope, staring at the open door",
+     "orc",
+     "woman",
+     "toned",
+     ""
+    ],
+    [
+     "the woman with the key, standing beside her",
+     "easterner",
+     "woman",
+     "curvy",
+     ""
+    ]
+   ]
+  },
+  "serious": 4
+ },
+ {
+  "id": "e8250-4",
+  "fault": "The robber is a man, but the story never calls a robber \"he\", so by the cast the robber must be a woman.",
+  "set": {
+   "people": [
+    [
+     "the old innkeeper, lean-faced and white-bearded, with the sword",
+     "northerner",
+     "man",
+     "mature",
+     ""
+    ],
+    [
+     "the robber, stumbling back",
+     "orc",
+     "woman",
+     "toned",
+     ""
+    ],
+    [
+     "Runa, beside the hearth",
+     "wolfkin",
+     "woman",
+     "voluptuous",
+     "wolf, long silver hair"
+    ]
+   ]
+  },
+  "serious": 3
+ },
+ {
+  "id": "e8251-3",
+  "fault": "The story is about Tarek as a stone statue at home, dusted by the women and hung with coats. The plan shows him as a living merc in a cave, with no statue, no coats and no basilisk.",
+  "set": {
+   "place": "the timbered entrance hall of our company's house",
+   "view": "from the front, statue in the middle, head to knee",
+   "hour": "late morning, warm sunbeams through the windows",
+   "people": [
+    [
+     "Tarek, a grey stone statue from head to foot, caught in a wink, coats hanging on his outstretched arm",
+     "catfolk",
+     "man",
+     "hunk",
+     "orange tiger"
+    ],
+    [
+     "a woman of his squad, standing at one side of the statue, dusting it with a feather duster",
+     "dragonkin",
+     "woman",
+     "voluptuous",
+     "long red hair, ivory dragon horns and a thick red dragon tail covered in smooth scales"
+    ],
+    [
+     "a second woman of his squad, standing at the other side with her coat in her hands, grinning",
+     "elf",
+     "woman",
+     "curvy",
+     ""
+    ]
+   ]
+  },
+  "serious": 5
+ },
+ {
+  "id": "e8253-1",
+  "fault": "The dragon the prince is playing cards with is missing from \"people\", and the whole joke turns on it.",
+  "set": {
+   "people": [
+    [
+     "the prince, sitting at the table with playing cards in his hand",
+     "elf",
+     "man",
+     "slender",
+     ""
+    ],
+    [
+     "the dragon, a real four-legged dragon, sitting across the table from the prince with playing cards in one claw",
+     "dragon",
+     "man",
+     "musclegut",
+     "dark green scales, big folded wings, long tail"
+    ],
+    [
+     "the man in dented armour, standing in the doorway",
+     "catfolk",
+     "man",
+     "bara",
+     "orange tiger"
+    ]
+   ]
+  },
+  "serious": 4
+ },
+ {
+  "id": "e8253-3",
+  "fault": "The dragon who made the tea is missing from \"people\", and the whole joke turns on it.",
+  "set": {
+   "people": [
+    [
+     "the princess, sitting comfortably on a cushion",
+     "southerner",
+     "woman",
+     "voluptuous",
+     ""
+    ],
+    [
+     "the dragon, a real four-legged dragon, holding a teapot in one claw",
+     "dragon",
+     "woman",
+     "curvy",
+     "red scales, big folded wings, long tail"
+    ],
+    [
+     "the man with the teacup, standing baffled in his armour",
+     "easterner",
+     "man",
+     "bara",
+     ""
+    ]
+   ]
+  },
+  "serious": 4
+ },
+ {
+  "id": "e8253-4",
+  "fault": "The dragon the prince is teaching to dance is missing from \"people\", and the whole joke turns on it.",
+  "set": {
+   "people": [
+    [
+     "the prince, showing a dance step",
+     "westerner",
+     "man",
+     "hunk",
+     ""
+    ],
+    [
+     "the dragon, a real dragon standing on its hind legs, copying the dance step a pace away from the prince",
+     "dragon",
+     "woman",
+     "curvy",
+     "blue scales, big folded wings, long tail"
+    ],
+    [
+     "the woman in armour, watching from one side",
+     "wolfkin",
+     "woman",
+     "curvy",
+     "red fox, long red hair"
+    ]
+   ]
+  },
+  "serious": 4
+ }
+]

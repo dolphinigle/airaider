@@ -23,7 +23,7 @@ NOT mistakes: anything hidden, cropped or behind something; finger counts; small
 Answer with one JSON line per picture, in order, nothing else: {"n": 1, "hands": [["where, in 4 words", "whose, or nobody"]], "mistake": "none, or what and where in at most 25 words", "sure_it_is_a_mistake": 0-10}'''
 V = os.environ.get('V', 'a'); Q = Q if V == 'a' else QH
 env = {k: v for k, v in os.environ.items() if k != 'ANTHROPIC_API_KEY' and not k.startswith('CLAUDE')}
-CMD = ['nice', '-n', '19', 'claude', '-p', '--model', 'haiku', '--system-prompt', SYS, '--input-format', 'stream-json', '--output-format', 'stream-json', '--verbose', '--tools', '', '--no-session-persistence', '--setting-sources', '', '--strict-mcp-config', '--disable-slash-commands']
+CMD = ['nice', '-n', '19', 'claude', '-p', '--no-session-persistence', '--model', 'haiku', '--system-prompt', SYS, '--input-format', 'stream-json', '--output-format', 'stream-json', '--verbose', '--tools', '', '--no-session-persistence', '--setting-sources', '', '--strict-mcp-config', '--disable-slash-commands']
 def path(i): return next(final(i, d) for d in ((f'{P}faulty/', f'{P}pics/') if run.startswith(('pilot', 'verify-pilot')) else (f'{P}{os.environ.get("PICS", "pics")}/',)) if found(i, d))
 def pic(i, box=None):
     m = Image.open(path(i)).convert('RGB'); b = io.BytesIO()

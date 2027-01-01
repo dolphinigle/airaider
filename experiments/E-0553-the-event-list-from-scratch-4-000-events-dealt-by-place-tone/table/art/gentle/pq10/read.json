@@ -1,0 +1,92 @@
+[
+ {
+  "id": "e8283-1",
+  "fault": "The story turns on the Lady of the Lake, whose arm hands up the old things, but she is missing from people; the plan shows only two men with a sword and helmets.",
+  "set": {
+   "people": [
+    [
+     "the man with the sword",
+     "westerner",
+     "man",
+     "hunk",
+     ""
+    ],
+    [
+     "the man with the helmets",
+     "elf",
+     "man",
+     "lean",
+     ""
+    ],
+    [
+     "the Lady of the Lake, only her bare arm rising from the water, holding up an old boot",
+     "westerner",
+     "woman",
+     "slender",
+     ""
+    ]
+   ]
+  },
+  "serious": 4
+ },
+ {
+  "id": "e8283-2",
+  "fault": "The story turns on the Lady of the Lake, whose arm hands up the old things, but she is missing from people; the plan shows only two women at the chest.",
+  "set": {
+   "people": [
+    [
+     "the woman at the left ring",
+     "wolfkin",
+     "woman",
+     "voluptuous",
+     "fox, short red hair"
+    ],
+    [
+     "the woman at the right ring",
+     "westerner",
+     "woman",
+     "curvy",
+     ""
+    ],
+    [
+     "the Lady of the Lake, only her bare arm rising from the water behind the chest, waving goodbye",
+     "westerner",
+     "woman",
+     "slender",
+     ""
+    ]
+   ]
+  },
+  "serious": 3
+ },
+ {
+  "id": "e8283-3",
+  "fault": "The man kneels before the beautiful arm that rises from the lake, but the Lady of the Lake is missing from people, so he kneels to nobody.",
+  "set": {
+   "people": [
+    [
+     "the kneeling man",
+     "northerner",
+     "man",
+     "hunk",
+     ""
+    ],
+    [
+     "the woman hiding a laugh",
+     "wolfkin",
+     "woman",
+     "slender",
+     "husky, long white hair"
+    ],
+    [
+     "the Lady of the Lake, only her beautiful bare arm rising from the water, holding out an old boot",
+     "westerner",
+     "woman",
+     "slender",
+     ""
+    ]
+   ]
+  },
+  "serious": 4
+ }
+]

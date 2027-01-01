@@ -14,4 +14,6 @@ timeout -k 30 900 codex exec --ignore-user-config --ignore-rules --skip-git-repo
   -C "$work" -s danger-full-access "${img[@]}" -- "$brief" < /dev/null > "$O/$id-worker.txt" 2> "$O/$id-worker.log"
 [[ -f $O/$id.png ]] && break; grep -q "429\|rate_limit" "$O/$id-worker.txt" || break; sleep $((try * 5))  # a passing rate limit
 done
+# Codex keeps its own copy of every picture on the small home disk (214 GB by 2027-01-01): the one that is byte for byte ours goes
+if [[ -s $O/$id.png ]]; then G=$HOME/.codex/generated_images; z=$(stat -c %s "$O/$id.png"); for d in $(ls "$G" | tail -80); do for f in "$G/$d"/*.png; do [[ -f $f && $(stat -c %s "$f") == "$z" ]] && cmp -s "$f" "$O/$id.png" && rm -f -- "$f" && rmdir -- "${G:?}/${d:?}" 2>/dev/null; done; done; fi
 echo "$id $(( $(date +%s) - t0 ))s $(stat -c %s "$O/$id.png" 2>/dev/null || { echo 'NO IMAGE'; tail -2 "$O/$id-worker.txt"; })"
