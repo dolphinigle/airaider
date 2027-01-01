@@ -4,13 +4,18 @@ place.py edges            Haiku reads the back edge of the floor in every room t
 place.py stand [ID..]     puts them there, before and after, and asks Haiku; raw/place/<id>-<before|after>.webp
 place.py page FOLDER      the pictures on the tab "Walls on the road"
 place.py all              for every wall: the floor's edge in every room one may stand in (four rooms a look) and both feet; floors.json. While it runs it borrows three of the lanes (raw/borrowed)
-place.py table            walls-stand.json: how every wall stands in each of its rooms, and which are unsure"""
-import json, re, sys
+place.py table            walls-stand.json: how every wall stands in each of its rooms, and which are unsure
+place.py unsure           Haiku on one scene of each unsure wall, in the room where it is smallest
+place.py twenty           Haiku on twenty by chance
+place.py more FOLDER      those twenty on a tab of the page"""
+import json, random, re, sys
 from collections import Counter
+from functools import lru_cache
 from concurrent.futures import ThreadPoolExecutor
 from PIL import Image, ImageDraw, ImageFilter
 import yaml, walls as W
 S, B, L = W.S, W.B, W.L
+S.cut = lru_cache(8)(S.cut)
 HIGH, FLOOR, STRIP, CUT = 1080 * 2.45 / 2.35, 815, 905, .27   # BattleStage.cs: how high the room is laid, where its .93 lies; the strip; how much of a wall runs off the bottom
 OUT = B.HERE / 'raw/place'; OUT.mkdir(exist_ok=True)
 THEIRS = [*W.CHOSEN, W.NEW]
@@ -93,9 +98,10 @@ def everything():
 
 
 # Found by looking: another of its rooms than the first; the far foot so many points farther down, where Haiku saw it float at the edge itself (four of them, twice, in two ways of asking; farther down it did not).
-TRY = {'q185-w12-1': {'room': 'q185-r3'}, 'q037-w13o-1': {'room': 'q037-r2', 'down': 6}, 'q258-w13-1': {'down': 20}, 'q271-w10-1': {'down': 26}, 'q250-w10-1': {'down': 30}, 'q108-w10-1': {'down': 30}}
+TRY = {'q185-w12-1': {'room': 'q185-r3'}, 'q037-w13o-1': {'room': 'q037-r2', 'down': 6}, 'q258-w13-1': {'down': 20}, 'q271-w10-1': {'down': 26}, 'q250-w10-1': {'down': 30}, 'q108-w10-1': {'down': 30}, 'q176-w12-1': {'down': 46}, 'q179-w10-1': {'down': 46}, 'q046-w12-1': {'down': 46}, 'q227-w13-1': {'down': 46}}
 
 
+@lru_cache(None)
 def feet(id):
     """(left foot, right foot) or None: it stands on one spot; and whether that is sure."""
     own = TRY.get(id, {}).get('ends')
@@ -103,10 +109,13 @@ def feet(id):
     two = W.ends(id)
     if not isinstance(two, str): return two, True
     tilt = (B.ground(id) or {}).get('tilt') or 0
-    if two == 'one spot' or abs(tilt) < 12: return None, two == 'one spot'
+    said = (W.HAVE.get(f'ends-a/{id}') or {}).get('said') or {}
+    if two == 'one spot' or abs(tilt) < 12 or said.get('left_y', 0) is None: return None, two == 'one spot'
     picture = S.cut(id); low, far = (y / picture.height for y in L.outline(picture, tilt)); return [(.06, far), (.94, low)] if tilt > 0 else [(.06, low), (.94, far)], False   # Haiku's points lay beside the thing: its outline at both ends
 
 
+NEVER = 530   # where the open floor runs on farther back than this (a beach, a square), a wall still stands no farther back: there it would be a small far thing. The accepted ones stand at 532 to 667
+DOWN = 16   # a foot on the very edge looks as if it hung on the wall: five of the accepted thirteen stand 6 to 30 further down, and Haiku said so of 6 of the first 39 others
 NEAR = 76   # points: a thing without a far foot reaches at most this far under the people's line
 
 
@@ -116,8 +125,8 @@ full = lambda id: FULL.get(id) or W.now(id)['height']
 
 def put(id, room=None):
     """Where it lies on the stage: its room, size and place; the same before and after. With two feet: the far one on the floor's back edge, about a quarter cut off. On one spot, or with level feet: on the people's line."""
-    own = TRY.get(id, {}); room = room or own.get('room') or rooms(id)[0]; back = edge(room) or 610; before = S.cut(id); g = W.ground(id); top = min(605 if id == W.NEW else full(id) * L.PT, S.WIDEST * L.PT * before.height / before.width)   # its accepted size in points
-    two, sure = feet(id); up = own.get('up', 1 - min(two[0][1], two[1][1])) if two else 0; foot = back + 8 + own.get('down', 0)   # how far the far foot is above its lower edge; where that foot stands
+    own = TRY.get(id, {}); room = room or own.get('room') or rooms(id)[0]; back = max(edge(room) or 610, NEVER); before = S.cut(id); g = W.ground(id); top = min(605 if id == W.NEW else full(id) * L.PT, S.WIDEST * L.PT * before.height / before.width)   # its accepted size in points
+    two, sure = feet(id); up = own.get('up', 1 - min(two[0][1], two[1][1])) if two else 0; foot = back + 8 + own.get('down', 0 if id in THEIRS else DOWN)   # how far the far foot is above its lower edge; where that foot stands
     high = min(top, (STRIP - foot) / max(.01, up - own.get('cut', CUT))) if up > own.get('cut', CUT) else top; high = max(top / 2, min(top, high * own.get('size', 1)))
     low = max(foot + up * high if two else 0, FLOOR + min(NEAR, (1 - g['y']) * high))   # its lower edge; never behind the people
     wide = high * before.width / before.height; left = min(1420 - wide / 2, 1912 - wide) + own.get('right', 0); man = S.MAN.height / S.PER_CM * L.PT; broad = man * S.MAN.width / S.MAN.height
@@ -166,28 +175,59 @@ Answer with JSON only: {{"far_foot": "floor, wall or air", "floats": "no, or wha
 NAMED = 'A scene from a game, in a painted room. At the left stands a man. What is the big thing to the right of him, that bars the floor? It may be cut off at the bottom. Answer with JSON only: {"see": "what it is and what it does, in ten words"}'
 
 
-def shown(id, how):
-    at = put(id); mark = f'{at["room"]},{at["left"]:.0f},{at["top"]:.0f},{at["high"]:.0f},{at["man"][0]:.0f}'; picture = lambda: scene(id, how, at).crop((420, 100, 1920, 1080)); rooms(id)
+def shown(id, how, room=None):
+    at = put(id, room); mark = f'{at["room"]},{at["left"]:.0f},{at["top"]:.0f},{at["high"]:.0f},{at["man"][0]:.0f}'; picture = lambda: scene(id, how, at).crop((420, 100, 1920, 1080)); rooms(id)
     what = S.what(W.ALL[id]) if how == 'a' else f'a thing after it has been dealt with. Before: {S.what(W.ALL[id])} Now: {after(id)}'
-    ends = (W.HAVE.get(f'ends-{how}/{id}') or {}).get('said'); far = ends['left' if ends['left_y'] < ends['right_y'] else 'right'] if ends else 'the far post of the gate'
+    ends = (W.HAVE.get(f'ends-{how}/{id}') or {}).get('said'); far = ends['left' if ends['left_y'] < ends['right_y'] else 'right'] if ends and None not in (ends['left_y'], ends['right_y']) else 'its farther end'
     return at, W.keep(f'rests-{how}@{mark}/{id}', picture, LOOK.format(what=what, far=far)), W.keep(f'named-{how}@{mark}/{id}', picture, NAMED)
 
 
-def page(folder):
-    """The tab "Walls on the road": each in its own room, before and after, one large picture under the other. The other tabs stay as they are."""
-    folder = B.Path(folder); text = (folder / 'index.html').read_text(); cards = []
-    for old in (folder / 'img').glob('*-[0-9][ab].webp'): old.unlink()
-    for n, id in enumerate([one for one in THEIRS if one != 'q030-w10-1'], 2):   # the spring, number 1, has its own tab
-        at, figures = put(id), ''; rooms(id); name = S.html.escape(W.ALL[id]['name'])
-        for how in 'ab':
-            scene(id, how, at).crop((420, 100, 1920, 1080)).save(folder / 'img' / f'wall-{id}{how}.webp', quality=82, method=4)
-            big, off = 'Full size' if at['size'] > .995 else f'{at["size"]:.2f} of its size', f'{at["cut"]:.0%} of it runs' if at['cut'] > .01 else 'nothing runs'
-            says = f'{big}; {off} off the bottom.' if how == 'a' else 'Afterwards: same place, same size.'
-            figures += f'<figure{"" if how == "a" else " style=margin-top:24px"}><img src="img/wall-{id}{how}.webp" alt="{name}, {"before" if how == "a" else "after"}" loading="lazy" style="display:block;width:100%"><figcaption>{says}</figcaption></figure>'
-        cards.append(f'<article><h2>{n}. {name}</h2>{figures}</article>')
-    new = '<section class="list" id="walls" style="grid-template-columns:minmax(0,1fr)">' + '\n'.join(cards) + '</section>'; text, many = re.subn(r'<section class="list" id="walls"[^>]*>.*?</section>', lambda _: new, text, flags=re.S); assert many == 1
-    (folder / 'index.html').write_text(text); files = [{'as': str(one.relative_to(folder)), 'path': str(one)} for one in [folder / 'index.html', *sorted((folder / 'img').iterdir())]]
+def figures(id, name, folder, mark, room=None):
+    """Before and after in its room, one large picture under the other."""
+    at, out = put(id, room), ''
+    for how in 'ab':
+        scene(id, how, at).crop((420, 100, 1920, 1080)).save(folder / 'img' / f'{mark}-{id}{how}.webp', quality=82, method=4)
+        big, off = 'Full size' if at['size'] > .995 else f'{at["size"]:.2f} of its size', f'{at["cut"]:.0%} of it runs' if at['cut'] > .005 else 'nothing runs'
+        says = f'{big}; {off} off the bottom.' if how == 'a' else 'Afterwards: same place, same size.'
+        out += f'<figure{"" if how == "a" else " style=margin-top:24px"}><img src="img/{mark}-{id}{how}.webp" alt="{name}, {"before" if how == "a" else "after"}" loading="lazy" style="display:block;width:100%"><figcaption>{says}</figcaption></figure>'
+    return out
+
+
+def tab(folder, key, title, cards):
+    """Puts one tab on the page, new or in place of itself, and opens it; the others stay as they are."""
+    text = (folder / 'index.html').read_text(); new = f'<section class="list" id="{key}" style="grid-template-columns:minmax(0,1fr)">' + '\n'.join(cards) + '</section>'
+    text, many = re.subn(rf'<section class="list" id="{key}"[^>]*>.*?</section>', lambda _: new, text, flags=re.S)
+    if not many:
+        text = text.replace('<section class="list" id="sizes">', new + '\n<section class="list" id="sizes">', 1)
+        text = text.replace('<button type="button" role="tab" aria-selected="false" data-for="sizes">', f'<button type="button" role="tab" aria-selected="false" data-for="{key}">{title}</button><button type="button" role="tab" aria-selected="false" data-for="sizes">', 1)
+    text = re.sub(r'open\("\w+"\);</script>', f'open("{key}");</script>', text); text = text.replace('.tabs { display: flex; gap', '.tabs { display: flex; flex-wrap: wrap; gap'); (folder / 'index.html').write_text(text)
+    files = [{'as': str(one.relative_to(folder)), 'path': str(one)} for one in [folder / 'index.html', *sorted((folder / 'img').iterdir())]]
     (B.HERE / f'raw/files-{folder.name}.json').write_text(json.dumps(files)); print(len(files), 'files', round(sum(B.Path(one['path']).stat().st_size for one in files) / 1e6, 1), 'MB')
+
+
+def page(folder):
+    """The tab "Walls on the road": the accepted ones."""
+    folder = B.Path(folder); name = lambda id: S.html.escape(W.ALL[id]['name'])   # the spring, number 1, has its own tab
+    tab(folder, 'walls', 'Walls on the road', [f'<article><h2>{n}. {name(id)}</h2>{figures(id, name(id), folder, "wall")}</article>' for n, id in enumerate([one for one in THEIRS if one != 'q030-w10-1'], 2)])
+
+
+def twenty():
+    """By chance from the others that were ready on 1 January (the sizes' run takes them in a chance order), each in one of its rooms by chance; kept, for the table grows."""
+    path = B.HERE / 'raw/twenty.json'
+    if not path.exists(): dice = random.Random(4357); path.write_text(json.dumps([(id, dice.choice(rooms(id))) for id in dice.sample(sorted(id for id in B.read(TABLE) if id not in THEIRS and id != 'q037-w13-1'), 20)]))
+    return B.read(path)
+
+
+def more(folder):
+    folder = B.Path(folder); name = lambda id: S.html.escape(W.ALL[id]['name'])
+    for old in (folder / 'img').glob('more-*.webp'): old.unlink()
+    tab(folder, 'more', 'Twenty by chance', [f'<article><h2>{n}. {name(id)}</h2>{figures(id, name(id), folder, "more", room)}</article>' for n, (id, room) in enumerate(twenty(), 1)])
+
+
+def see(jobs):
+    """Haiku on finished scenes."""
+    with ThreadPoolExecutor(W.LANES) as pool:
+        for (id, room, how), (at, look, name) in zip(jobs, pool.map(lambda one: shown(one[0], one[2], one[1]), jobs)): print(f'{id}{how} {W.ALL[id]["name"]} | {room} edge {at["edge"]} {"two" if at["two"] else "one"} size {at["size"]:.2f} ({at["high"]:.0f}) cut {at["cut"]:.0%} |', *(look or {}).values(), '||', (name or {}).get('see'), flush=True)
 
 
 if __name__ == '__main__':
@@ -205,7 +245,16 @@ if __name__ == '__main__':
     if do == 'page': page(what[0])
     if do == 'table':
         out, unsure = table(); print(len(out), 'walls,', sum(bool(one['feet']) for one in out.values()), 'with two feet;', len(unsure), 'unsure places of', len({one.split('@')[0] for one in unsure}), 'walls:', Counter(tuple(why) for why, *_ in unsure.values()))
+    if do == 'more': more(what[0])
+    if do == 'twenty': see([(id, room, 'a') for id, room in twenty()])
+    if do == 'again': see([(one.split('@')[0], one.split('@')[1], 'a') for one in what])   # q142-w13-1@q142-r3
+    if do == 'unsure':
+        worst = {}
+        for one, (why, size, cut) in B.read(B.HERE / 'raw/walls-unsure.json').items():
+            id, room = one.split('@')
+            if id not in worst or size < worst[id][1]: worst[id] = (room, size)
+        see([(id, room, 'a') for id, (room, _) in worst.items() if not (B.HERE / 'raw/unsure-seen.json').exists() or id not in B.read(B.HERE / 'raw/unsure-seen.json')])
     if do == 'all':
-        (B.HERE / 'raw/borrowed').write_text('3')
+        (B.HERE / 'raw/borrowed').write_text(str(W.LANES))
         try: everything()
         finally: (B.HERE / 'raw/borrowed').unlink()

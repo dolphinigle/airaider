@@ -8,7 +8,7 @@ import json, math, random, re, sys, time
 from concurrent.futures import ThreadPoolExecutor
 from PIL import Image, ImageDraw
 import bulk as B, size as S, slanted as L
-OUT, LANES = B.HERE / 'raw/walls.jsonl', 3
+OUT, LANES = B.HERE / 'raw/walls.jsonl', max(1, int((B.HERE / 'raw/lanes').read_text()) - 1)   # the sizes' run keeps one
 HAVE = {one['q']: one for one in map(json.loads, OUT.read_text().splitlines())} if OUT.exists() else {}
 ALL = {one['id']: one for one in B.rows() if '-w' in one['id']}
 NEW, TRIES = 'q037-w13o-1', ('q037-w13n-1', 'q037-w13o-1')   # the mask gate drawn anew: twice, the second counts
