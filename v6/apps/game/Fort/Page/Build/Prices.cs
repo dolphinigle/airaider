@@ -32,10 +32,7 @@ internal static class Prices
         foreach (PriceView price in prices)
         {
             PanelContainer box = new() { SizeFlagsHorizontal = Control.SizeFlags.ExpandFill };
-            StyleBoxFlat rim = new() { BgColor = Colors.Transparent, BorderColor = price.IsShort ? isOnPaper ? Colours.Bad : Colours.OutOnDark : isOnPaper ? Colours.Ink : Colours.Gilt, AntiAliasing = true };
-            rim.SetBorderWidthAll(2);
-            rim.SetCornerRadiusAll(8);
-            box.AddThemeStyleboxOverride("panel", rim);
+            box.AddThemeStyleboxOverride("panel", Framed.CardBox(Colors.Transparent, price.IsShort ? isOnPaper ? Colours.Bad : Colours.OutOnDark : isOnPaper ? Colours.Ink : Colours.Gilt, 4));
             HBoxContainer inside = new() { Alignment = BoxContainer.AlignmentMode.Center };
             inside.AddThemeConstantOverride("separation", 5);
             inside.AddChild(new Icon(kit, IconOf(price), price.Name) { CustomMinimumSize = new(34, 34) });

@@ -31,7 +31,10 @@ fi
 case $what in
   up) ;; # checked when it was made
   starter) git pull --rebase --autostash -q; ./check.sh quick ;; # nothing of the game is in it, so its speed says nothing here
-  *) [ -z "$pulls" ] || git pull --rebase --autostash -q; ./check.sh $checks ;;
+  *) [ -z "$pulls" ] || git pull --rebase --autostash -q
+     ./check.sh $checks | tee .build/release-check.log
+     # A PC that is always busy must not hide a lag (agreed with folder 1).
+     ! grep -q "NOT MEASURED" .build/release-check.log || stop "the lag test couldn't measure everything. Try again when the PC is quieter." ;;
 esac
 exec 9> /tmp/airaider-heavy.lock; flock 9 # one heavy thing at a time on this PC
 

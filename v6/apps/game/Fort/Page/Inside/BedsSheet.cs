@@ -67,7 +67,7 @@ internal sealed partial class BedsSheet : InsideSheet
         public override void _Draw()
         {
             DrawRect(new Rect2(Vector2.Zero, Size).Grow(-2), Colours.Card with { A = .5f });
-            Dashed.Draw(this, new Rect2(Vector2.Zero, Size).Grow(-3), Colours.Faint, 2.5f);
+            Dashed.Draw(this, new Rect2(Vector2.Zero, Size).Grow(-3), Colours.Faint);
         }
     }
 
@@ -75,6 +75,6 @@ internal sealed partial class BedsSheet : InsideSheet
     private sealed partial class Without : Control
     {
         public Without() => MouseFilter = MouseFilterEnum.Ignore;
-        public override void _Draw() => Dashed.Draw(this, new Rect2(Vector2.Zero, Size).Grow(1), Colours.Bad, 4);
+        public override void _Draw() => Dashed.Draw(this, new Rect2(Vector2.Zero, Size).Grow(1), Colours.Bad);
     }
 }

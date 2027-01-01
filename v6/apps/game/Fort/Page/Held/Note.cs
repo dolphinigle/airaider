@@ -46,24 +46,8 @@ internal sealed partial class Note : PanelContainer
         _ => new Arrow(),
     };
 
-    private static StyleBoxFlat Ground(Welcome welcome)
-    {
-        StyleBoxFlat ground = new()
-        {
-            BgColor = welcome == Welcome.Refused ? Colours.Bad with { A = .95f } : Colours.Plate with { A = .95f },
-            AntiAliasing = true,
-            ShadowColor = Colors.Black with { A = .5f },
-            ShadowSize = 5,
-            BorderColor = welcome switch { Welcome.Best => Colours.Lit, Welcome.Good => Colours.GoodOnDark, Welcome.Refused => Colours.BadOnDark, _ => Colours.Gilt },
-            ContentMarginLeft = 12,
-            ContentMarginRight = 14,
-            ContentMarginTop = 6,
-            ContentMarginBottom = 6,
-        };
-        ground.SetBorderWidthAll(2);
-        ground.SetCornerRadiusAll(10);
-        return ground;
-    }
+    private static StyleBox Ground(Welcome welcome) => Framed.PlateBox(welcome == Welcome.Refused ? Colours.Bad with { A = .95f } : Colours.Plate with { A = .95f },
+        welcome switch { Welcome.Best => Colours.Lit, Welcome.Good => Colours.GoodOnDark, Welcome.Refused => Colours.BadOnDark, _ => Colours.Gilt }, 14, 8);
 
     /// <summary>An icon, struck out where it is what somebody lacks.</summary>
     private sealed partial class Sign : Control
@@ -81,8 +65,7 @@ internal sealed partial class Note : PanelContainer
         public override void _Draw()
         {
             if (!_isStruck) return;
-            DrawLine(new(3, Size.Y - 3), new(Size.X - 3, 3), Colours.Ink, 7, true);
-            DrawLine(new(3, Size.Y - 3), new(Size.X - 3, 3), Colours.Card, 3.5f, true);
+            Drawn.Of("cross").Stamp(this, new Rect2(Vector2.Zero, Size).Grow(1), Colours.BadOnDark);
         }
     }
 
@@ -92,9 +75,7 @@ internal sealed partial class Note : PanelContainer
 
         public override void _Draw()
         {
-            float middle = Size.Y / 2;
-            DrawLine(new(1, middle), new(Size.X - 7, middle), Colours.OnDark, 3, true);
-            DrawColoredPolygon([new(Size.X - 9, middle - 7), new(Size.X, middle), new(Size.X - 9, middle + 7)], Colours.OnDark);
+            Drawn.Of("then").Stamp(this, new(Vector2.Zero, Size), Colours.OnDark);
         }
     }
 }

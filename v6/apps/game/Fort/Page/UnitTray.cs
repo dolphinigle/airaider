@@ -234,9 +234,7 @@ internal sealed partial class RowsButton : Pressable
     public override void _Draw()
     {
         Plates.Draw(this, new(Vector2.Zero, Size), State is PressState.Under or PressState.Pressed);
-        Vector2 middle = Size / 2;
-        float way = _isUp ? -1 : 1;
-        DrawPolyline([middle + new Vector2(-11, -5 * way), middle + new Vector2(0, 6 * way), middle + new Vector2(11, -5 * way)], Colours.Gilt, 3.5f, true);
+        Drawn.Of(_isUp ? "chevron-up" : "chevron-down").Stamp(this, new(Size / 2 - new Vector2(13, 9), 26, 18), Colours.Gilt);
         DrawFocus(new(Vector2.Zero, Size));
     }
 }
@@ -249,8 +247,7 @@ internal sealed partial class MoreButton : Pressable
     public override void _Draw()
     {
         Plates.Draw(this, new(Vector2.Zero, Size), State is PressState.Under or PressState.Pressed);
-        Vector2 middle = Size / 2;
-        DrawColoredPolygon([middle + new Vector2(-5, -12), middle + new Vector2(7, 0), middle + new Vector2(-5, 12)], Colours.Gilt);
+        Drawn.Of("then").Stamp(this, new(Size / 2 - new Vector2(13, 9), 26, 18), Colours.Gilt);
         DrawFocus(new(Vector2.Zero, Size));
     }
 }

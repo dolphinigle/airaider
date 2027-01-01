@@ -17,9 +17,8 @@ internal abstract partial class UseCard : Control
     public static void Ground(CanvasItem on, Vector2 size, bool isToCome, bool isUnder = false)
     {
         Rect2 box = new(Vector2.Zero, size);
-        on.DrawRect(box, isUnder ? Colours.PickedCard : isToCome ? Colours.Sunk with { A = .5f } : Colours.Card);
-        if (isToCome) Dashed.Draw(on, box.Grow(-1), Colours.Faint with { A = .7f }, 2);
-        else on.DrawRect(box.Grow(-1), Colours.Low, false, 2);
+        if (isToCome) Framed.Stitched(on, box, isUnder ? Colours.PickedCard : Colours.Sunk with { A = .5f }, Colours.Faint with { A = .7f });
+        else Framed.Card(on, box, isUnder ? Colours.PickedCard : Colours.Card, Colours.Low);
     }
 
     public override void _Draw() => Ground(this, Size, IsToCome);

@@ -82,8 +82,7 @@ internal static partial class GoodPopup
 
         public override void _Draw()
         {
-            DrawRect(new(Vector2.Zero, Size), Colours.Card);
-            DrawRect(new Rect2(Vector2.Zero, Size).Grow(-2.5f), Colours.Tier(_tier), false, 5);
+            Framed.Card(this, new(Vector2.Zero, Size), Colours.Card, Colours.Tier(_tier));
         }
     }
 }

@@ -73,8 +73,7 @@ internal sealed partial class EmptyPlace : Pressable
     public override void _Draw()
     {
         Rect2 box = new Rect2(Vector2.Zero, Size).Grow(-3);
-        DrawRect(box, State is PressState.Under or PressState.Pressed ? Colours.PickedCard : Colours.Card with { A = .7f });
-        Dashed.Draw(this, box, State == PressState.Impossible ? Colours.Faint : Colours.Focus, 3);
+        Framed.Stitched(this, box, State is PressState.Under or PressState.Pressed ? Colours.PickedCard : Colours.Card with { A = .7f }, State == PressState.Impossible ? Colours.Faint : Colours.Focus);
         DrawFocus(box.Grow(-3));
     }
 
@@ -93,9 +92,7 @@ internal sealed partial class PlusSign : Control
 
     public override void _Draw()
     {
-        Vector2 middle = Size / 2;
-        float half = Math.Min(Size.X, Size.Y) * .36f, thick = half * .34f;
-        DrawLine(middle - new Vector2(half, 0), middle + new Vector2(half, 0), Color, thick);
-        DrawLine(middle - new Vector2(0, half), middle + new Vector2(0, half), Color, thick);
+        float side = Math.Min(Size.X, Size.Y) * .8f;
+        Drawn.Of("plus").Stamp(this, new((Size - new Vector2(side, side)) / 2, side, side), Color);
     }
 }

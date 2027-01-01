@@ -38,8 +38,7 @@ internal sealed partial class ChainDrawing : Control
         if (_plan.Frame is { } frame) DrawRect(frame, Colours.Low with { A = .7f }, false, 2);
         // The red ones over the others.
         foreach (ChainLine line in _plan.Lines.OrderBy(line => line.Link.IsMissing)) Trace(line);
-        DrawRect(_plan.Centre, Colours.Card);
-        DrawRect(_plan.Centre.Grow(-2.5f), Colours.Tier(_tier), false, 5);
+        Framed.Card(this, _plan.Centre, Colours.Card, Colours.Tier(_tier));
         DrawSetTransform(Vector2.Zero);
     }
 

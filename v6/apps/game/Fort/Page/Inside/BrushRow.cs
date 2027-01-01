@@ -49,9 +49,9 @@ internal sealed partial class BrushRow : Pressable
     {
         if (_view is not { } view) return;
         Rect2 box = new(Vector2.Zero, Size);
-        if (IsPicked || State is PressState.Under or PressState.Pressed) DrawRect(box, Colours.PickedCard with { A = IsPicked ? 1 : .7f });
-        if (IsPicked) DrawRect(box.Grow(-1), Colours.Focus, false, 3);
-        else DrawRect(new(0, Size.Y - 1, Size.X, 1.5f), Colours.Faint with { A = .35f });
+        if (IsPicked) Framed.Card(this, box, Colours.PickedCard, Colours.Focus);
+        else if (State is PressState.Under or PressState.Pressed) DrawRect(box, Colours.PickedCard with { A = .7f });
+        if (!IsPicked) DrawRect(new(0, Size.Y - 1, Size.X, 1.5f), Colours.Faint with { A = .35f });
         float left = _icon.Position.X + _icon.Size.X + 6, high = _hasWays ? Size.Y - From + 4 : Size.Y;
         int large = (int)Math.Min(32, high - 14);
         Color ink = view.Good.IsOut ? Colours.Bad : view.Good.IsShort ? Colours.Stamp : Colours.Ink;
@@ -63,18 +63,17 @@ internal sealed partial class BrushRow : Pressable
             bool isMore = view.Good.Change > Amount.Zero;
             int size = Math.Max(16, large - 7);
             string change = Numbers.Rounded(isMore ? view.Good.Change : -view.Good.Change);
-            float from = Size.X - Wide(change, size) - 6, middle = high / 2, up = isMore ? 1 : -1;
+            float from = Size.X - Wide(change, size) - 6, middle = high / 2;
             Color way = isMore ? Colours.Good : Colours.Bad;
-            DrawColoredPolygon([new(from - 17, middle + up * 5), new(from - 4, middle + up * 5), new(from - 10.5f, middle - up * 6)], way);
+            Drawn.Of(isMore ? "up" : "down").Stamp(this, new(from - 18, middle - 8, 14, 16), way);
             Write(change, from, size, way, high);
         }
         if (_isAuto && !view.Auto.May)
         {
             // Auto leaves it alone.
             Vector2 at = _icon.Position + _icon.Size - new Vector2(9, 9);
-            DrawCircle(at, 11, Colours.Card, antialiased: true);
-            DrawArc(at, 8, 0, MathF.Tau, 32, Colours.Bad, 3.4f, true);
-            DrawLine(at - new Vector2(5, 5), at + new Vector2(5, 5), Colours.Bad, 3.4f, true);
+            Framed.Disc(this, at, 11.5f, Colours.Card, Colours.Card);
+            Drawn.Of("out").Stamp(this, new(at - new Vector2(10, 10), 20, 20), Colours.Bad);
         }
         DrawFocus(box.Grow(-5));
 

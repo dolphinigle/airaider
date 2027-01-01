@@ -51,17 +51,15 @@ internal sealed partial class UpgradeTile : Pressable
         switch (_upgrade.State)
         {
             case UpgradeState.Bought:
-                DrawRect(box.Grow(-1), Colours.Card with { A = .75f });
-                DrawRect(box.Grow(-1), Colours.Faint with { A = .6f }, false, 2);
-                DrawCircle(new(Size.X - 12, 12), 13, Colours.Card, antialiased: true);
-                Drawn.Of("tick").Stamp(this, new(Size.X - 23, 1, 22, 22), Colours.Good);
+                Framed.Card(this, box, Colours.Card with { A = .75f }, Colours.Faint with { A = .7f });
+                Framed.Disc(this, new(Size.X - 12, 12), 14, Colours.Card, Colours.Card);
+                Drawn.Of("done").Stamp(this, new(Size.X - 25, -1, 26, 26), Colours.Good);
                 break;
             case UpgradeState.CanBuy or UpgradeState.Short:
-                DrawRect(box.Grow(-1), isUnder ? Colours.PickedCard : Colours.Card);
-                DrawRect(box.Grow(-1.5f), _upgrade.State == UpgradeState.CanBuy ? Colours.Good : Colours.Faint, false, 3);
+                Framed.Card(this, box, isUnder ? Colours.PickedCard : Colours.Card, _upgrade.State == UpgradeState.CanBuy ? Colours.Good : Colours.Faint);
                 DrawRect(new(8, _side, Size.X - 16, 1.5f), Colours.Faint with { A = .5f });
                 break;
-            default: Dashed.Draw(this, box.Grow(-2), Colours.Faint with { A = .8f }, 2); break;
+            default: Dashed.Draw(this, box.Grow(-2), Colours.Faint with { A = .8f }); break;
         }
         DrawFocus(box.Grow(-4));
     }

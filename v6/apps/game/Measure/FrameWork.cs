@@ -16,6 +16,7 @@ internal sealed partial class FrameWork
     }
 
     private readonly List<Parts> _frames = [];
+    private readonly List<(double Own, double Card)> _drawn = [];
     private readonly double[] _at = new double[4];
 
     public FrameWork(Node on)
@@ -24,10 +25,17 @@ internal sealed partial class FrameWork
         on.AddChild(new Mark(() => _at[1] = Now()) { ProcessPriority = int.MinValue });
         on.AddChild(new Mark(() => _at[2] = Now()) { ProcessPriority = int.MaxValue });
         RenderingServer.FramePreDraw += () => _at[3] = Now();
+        Rid seen = on.GetViewport().GetViewportRid();
+        RenderingServer.ViewportSetMeasureRenderTime(seen, true);
+        RenderingServer.FramePostDraw += () => _drawn.Add((RenderingServer.ViewportGetMeasuredRenderTimeCpu(seen) + RenderingServer.GetFrameSetupTimeCpu(), RenderingServer.ViewportGetMeasuredRenderTimeGpu(seen)));
         RenderingServer.FramePostDraw += () => _frames.Add(new(_at[1] - _at[0], _at[2] - _at[1], _at[3] - _at[2], Now() - _at[3]));
     }
 
-    public void Begin() => _frames.Clear();
+    public void Begin()
+    {
+        _frames.Clear();
+        _drawn.Clear();
+    }
 
     public double Longest => _frames.Select(frame => frame.All).DefaultIfEmpty().Max();
 
@@ -37,7 +45,9 @@ internal sealed partial class FrameWork
         get
         {
             double[] all = [.. _frames.Select(frame => frame.All).Order()], handed = [.. _frames.Select(frame => frame.Handed).Order()];
-            return all.Length == 0 ? "no frame" : string.Create(CultureInfo.InvariantCulture, $"mostly {all[all.Length / 2]:0.0}, {handed[handed.Length / 2]:0.0} of it to the card");
+            return all.Length == 0 ? "no frame" : string.Create(CultureInfo.InvariantCulture, $"mostly {all[all.Length / 2]:0.0}, {handed[handed.Length / 2]:0.0} of it to the card (our own part {Middle(_drawn.Select(one => one.Own)):0.0}, at most {_drawn.Max(one => one.Own):0.0}; the card itself {Middle(_drawn.Select(one => one.Card)):0.0}, at most {_drawn.Max(one => one.Card):0.0})");
+
+            static double Middle(IEnumerable<double> all) => all.Order().ElementAt(all.Count() / 2);
         }
     }
 

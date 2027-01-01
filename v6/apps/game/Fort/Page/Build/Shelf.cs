@@ -112,9 +112,8 @@ internal sealed partial class FamilyTab : Pressable
 
     public override void _Draw()
     {
-        StyleBoxFlat ground = new() { BgColor = IsOpen ? Colours.Card : State == PressState.Under ? Colours.Plate.Lightened(.16f) : Colours.Plate, AntiAliasing = true, CornerRadiusTopLeft = 11, CornerRadiusTopRight = 11 };
-        DrawStyleBox(ground, new(Vector2.Zero, Size));
-        if (_count is not null) DrawCircle(_badge, Badge / 2, Colours.Good, antialiased: true);
+        Drawn.Of("tab").Print(this, new(Vector2.Zero, Size), new(IsOpen ? Colours.Card : State == PressState.Under ? Colours.Plate.Lightened(.16f) : Colours.Plate, IsOpen ? Colours.Ink : Colours.Gilt, default));
+        if (_count is not null) Framed.Count(this, _badge, Badge / 2 + 1, Colours.Good, Colours.Card);
         DrawFocus(new Rect2(Vector2.Zero, Size).Grow(-4));
     }
 
@@ -170,10 +169,8 @@ internal sealed partial class ShelfSign : Pressable
         Rect2 box = new(Vector2.Zero, Size);
         if (IsPicked || Fits || State is PressState.Under or PressState.Pressed)
         {
-            StyleBoxFlat ground = new() { BgColor = IsPicked ? Colours.Lit : Colours.OnDark with { A = State is PressState.Under or PressState.Pressed ? .14f : 0 }, BorderColor = Colours.GoodOnDark, AntiAliasing = true };
-            ground.SetCornerRadiusAll(9);
-            if (Fits) ground.SetBorderWidthAll(4);
-            DrawStyleBox(ground, box);
+            Color ground = IsPicked ? Colours.Lit : Colours.OnDark with { A = State is PressState.Under or PressState.Pressed ? .14f : 0 };
+            Framed.Card(this, box, ground, Fits ? Colours.GoodOnDark : IsPicked ? Colours.Ink : Colors.Transparent);
         }
         DrawFocus(box.Grow(-4));
     }

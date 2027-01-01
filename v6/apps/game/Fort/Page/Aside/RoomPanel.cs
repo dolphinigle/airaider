@@ -80,12 +80,8 @@ internal sealed partial class TogglesPanel : RoomPanel
 
     private PanelContainer Of(ToggleView toggle, GoodView? good)
     {
-        StyleBoxFlat ground = new() { BgColor = Colors.White with { A = .07f }, BorderColor = toggle.State switch { ToggleState.On => Colours.GoodOnDark, ToggleState.Out => Colours.OutOnDark, _ => Colours.Iron }, AntiAliasing = true };
-        ground.SetBorderWidthAll(2);
-        ground.SetCornerRadiusAll(8);
-        ground.SetContentMarginAll(9);
         PanelContainer box = new();
-        box.AddThemeStyleboxOverride("panel", ground);
+        box.AddThemeStyleboxOverride("panel", Framed.CardBox(Colors.White with { A = .07f }, toggle.State switch { ToggleState.On => Colours.GoodOnDark, ToggleState.Out => Colours.OutOnDark, _ => Colours.Iron }, 11));
 
         VBoxContainer rows = new() { SizeFlagsHorizontal = SizeFlags.ExpandFill };
         rows.AddThemeConstantOverride("separation", 7);

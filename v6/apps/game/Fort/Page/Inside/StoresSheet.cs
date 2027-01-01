@@ -136,7 +136,7 @@ internal sealed partial class StoresSheet : InsideSheet
         {
             Rect2 box = new(Vector2.Zero, Size);
             DrawRect(box.Grow(-2), State is PressState.Under or PressState.Pressed ? Colours.PickedCard : Colours.Card with { A = .6f });
-            Dashed.Draw(this, box.Grow(-3), Colours.Focus, 3);
+            Dashed.Draw(this, box.Grow(-3), Colours.Focus);
             DrawFocus(box.Grow(-5));
         }
     }
@@ -146,9 +146,7 @@ internal sealed partial class StoresSheet : InsideSheet
     {
         public override void _Draw()
         {
-            float middle = Size.Y / 2;
-            DrawLine(new(0, middle), new(Size.X - 24, middle), Colours.Faint, 9);
-            DrawColoredPolygon([new(Size.X - 28, 0), new(Size.X, middle), new(Size.X - 28, Size.Y)], Colours.Faint);
+            Drawn.Of("then").Stamp(this, new(Vector2.Zero, Size), Colours.Faint);
         }
     }
 }

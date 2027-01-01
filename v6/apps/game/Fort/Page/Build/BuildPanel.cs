@@ -66,9 +66,7 @@ internal sealed partial class BuildPanel : SidePanel
         public override void _Draw()
         {
             Rect2 box = new(Vector2.Zero, Size);
-            DrawRect(box, Colours.GoodOnDark with { A = .16f });
-            Vector2[] corners = [box.Position, new(box.End.X, 0), box.End, new(0, box.End.Y), box.Position];
-            for (int at = 0; at < 4; at++) DrawDashedLine(corners[at], corners[at + 1], Colours.GoodOnDark, 3, 12);
+            Framed.Stitched(this, box, Colours.GoodOnDark with { A = .16f }, Colours.GoodOnDark);
         }
     }
 }

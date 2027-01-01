@@ -92,10 +92,7 @@ internal sealed partial class PlateNumberPart : PlateEnd
     {
         if (Gain is not null || _number.Kind != PlateKind.Goods || _number.HowMuch == Amount.Zero) return;
         bool isLess = _number.HowMuch < Amount.Zero;
-        const float Half = 6;
-        Vector2 middle = new(8, High / 2);
-        float tip = isLess ? Half : -Half;
-        DrawColoredPolygon([middle + new Vector2(-Half, -tip * .8f), middle + new Vector2(Half, -tip * .8f), middle + new Vector2(0, tip)], isLess ? _number.IsShort ? Colours.Card : _less : _more);
+        Drawn.Of(isLess ? "down" : "up").Stamp(this, new(1, High / 2 - 8, 14, 16), isLess ? _number.IsShort ? Colours.Card : _less : _more);
     }
 
     private void Lay()

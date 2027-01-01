@@ -326,11 +326,12 @@ public sealed partial class FortPage : Screen<FortPageView>
     private sealed partial class Chains : Control
     {
         private const int Links = 4;
+        private const float LinkHigh = 15;
         private readonly FortPage _page;
 
         public Chains(FortPage page)
         {
-            (_page, MouseFilter) = (page, MouseFilterEnum.Ignore);
+            (_page, MouseFilter, TextureFilter) = (page, MouseFilterEnum.Ignore, TextureFilterEnum.LinearWithMipmaps);
             page._endWeek.Resized += QueueRedraw;
         }
 
@@ -343,9 +344,9 @@ public sealed partial class FortPage : Screen<FortPageView>
                 for (int link = 0; link < Links; link++)
                 {
                     // Every second link is seen from its side. The last one goes through the ring.
-                    DrawSetTransform(new(board.Position.X + board.Size.X * ring.X, Mathf.Lerp(from, to, (float)link / (Links - 1))), 0, new(link % 2 == 1 ? .3f : .72f, 1));
-                    DrawArc(Vector2.Zero, 4.6f, 0, MathF.Tau, 24, Colours.Ink, 4.6f, true);
-                    DrawArc(Vector2.Zero, 4.6f, 0, MathF.Tau, 24, Colours.Iron, 2.2f, true);
+                    Texture2D drawn = Printed.Of(link % 2 == 1 ? "link-side" : "link-front");
+                    Vector2 size = drawn.GetSize() * LinkHigh / drawn.GetHeight();
+                    DrawTextureRect(drawn, new(new Vector2(board.Position.X + board.Size.X * ring.X, Mathf.Lerp(from, to, (float)link / (Links - 1))) - size / 2, size), false);
                 }
             }
         }

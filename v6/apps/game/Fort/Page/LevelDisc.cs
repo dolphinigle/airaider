@@ -16,8 +16,7 @@ internal sealed partial class LevelDisc : Control
     {
         const int Size = 19;
         Vector2 middle = new(17, 17);
-        DrawCircle(middle, 16, Colours.Gilt, antialiased: true);
-        DrawCircle(middle, 13.5f, Colours.Plate with { A = 1 }, antialiased: true);
+        Framed.Disc(this, middle, 17, Colours.Plate with { A = 1 }, Colours.Gilt);
         Font font = Type.Of(Weight.Heavy);
         Vector2 size = font.GetStringSize(_level, fontSize: Size);
         DrawString(font, middle + new Vector2(-size.X / 2, font.GetAscent(Size) - size.Y / 2), _level, fontSize: Size, modulate: Colours.OnDark);

@@ -41,11 +41,5 @@ internal sealed partial class BuildQuestion : PanelContainer
         return row;
     }
 
-    private void Ground(Color rim)
-    {
-        StyleBoxFlat ground = new() { BgColor = Colours.Plate with { A = .94f }, BorderColor = rim, AntiAliasing = true, ContentMarginLeft = 10, ContentMarginRight = 10, ContentMarginTop = 6, ContentMarginBottom = 6 };
-        ground.SetBorderWidthAll(2);
-        ground.SetCornerRadiusAll(10);
-        AddThemeStyleboxOverride("panel", ground);
-    }
+    private void Ground(Color rim) => AddThemeStyleboxOverride("panel", Framed.PlateBox(Colours.Plate with { A = .94f }, rim, 12, 7));
 }

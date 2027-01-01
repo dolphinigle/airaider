@@ -80,7 +80,7 @@ internal sealed partial class TileGrid : Control
     {
         if (_view is not { } view || _plan is not { } plan) return;
         int seen = Math.Clamp(view.Tiles.Count - _first, 0, plan.OnAPage), ghosts = GhostsOf(view, seen);
-        for (int at = 0; at < ghosts; at++) Dashed.Draw(this, plan.Tile(seen + at).Grow(-2), Colours.Faint with { A = .6f }, 2);
+        for (int at = 0; at < ghosts; at++) Dashed.Draw(this, plan.Tile(seen + at).Grow(-2), Colours.Faint with { A = .6f });
         if (HasFocus(true) && _under is { } under) DrawRect(plan.Tile(under).Grow(3), Colours.Focus, false, 3);
     }
 
@@ -199,7 +199,7 @@ internal sealed partial class TileGrid : Control
         {
             Rect2 box = new Rect2(Vector2.Zero, Size).Grow(-2);
             DrawRect(box, IsUnder ? Colours.PickedCard : Colours.Card with { A = .6f });
-            Dashed.Draw(this, box, Colours.Focus, 3);
+            Dashed.Draw(this, box, Colours.Focus);
         }
     }
 }
