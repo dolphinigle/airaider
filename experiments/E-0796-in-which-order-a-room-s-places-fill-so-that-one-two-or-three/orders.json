@@ -1,0 +1,8785 @@
+{
+"alchemy-lab-t1": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both figures are fully visible, each at a workstation, and neither hides the central still.",
+"two": 1,
+"third": "B - All three are fully visible, spaced apart, and none blocks the still.",
+"mirrored": [
+0,
+1,
+0,
+1,
+0
+],
+"faces": "1A - copper still\n2B - copper still\n3A - copper still\n4B - copper still and fire\n5A - copper still"
+},
+"alchemy-lab-t1-below": {
+"order": [
+3,
+1,
+4,
+0,
+2
+],
+"of": 1,
+"why": "B - Worker stands beside the still, relaxed partner sits clear at right; nothing hides the main bottle.",
+"two": 1,
+"third": "C - All three fully visible and spaced apart; only the woman overlaps the furnace base.",
+"mirrored": [
+0,
+1,
+0,
+0,
+1
+],
+"faces": "1A \u2013 copper still\n2B \u2013 copper still\n3A \u2013 copper still\n4A \u2013 copper still\n5B \u2013 copper still"
+},
+"alchemy-lab-t2": {
+"order": [
+2,
+3,
+1,
+0,
+4
+],
+"of": 3,
+"why": "D - Both figures are fully visible, the standing man works at the still, and neither blocks the cauldron.",
+"two": 1,
+"third": "B - All three are fully visible, separated, and none blocks the cauldron or still.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1 A the copper still\n2 A the copper still\n3 A the copper still\n4 A the copper still\n5 A the copper still"
+},
+"alchemy-lab-t2-below": {
+"order": [
+3,
+1,
+4,
+0,
+2
+],
+"of": 1,
+"why": "B - Both figures are whole, each works at a station, and neither hides the still.",
+"two": 1,
+"third": "C - All three are fully visible and spaced apart, though the left man slightly overlaps the still.",
+"mirrored": [
+0,
+1,
+1,
+0,
+0
+],
+"faces": "1 A copper still\n2 B copper still\n3 B copper still\n4 A copper still\n5 A copper still"
+},
+"alchemy-lab-t3": {
+"order": [
+2,
+3,
+4,
+0,
+1
+],
+"of": 3,
+"why": "D - Both fully visible; the alchemist stands beside the cauldron without covering it, with balanced spacing.",
+"two": 1,
+"third": "C - All three are fully visible and apart, though the girl partly covers the still.",
+"mirrored": [
+0,
+1,
+1,
+0,
+0
+],
+"faces": "1A - copper still\n2B - copper still\n3B - copper still\n4A - copper still\n5A - copper still"
+},
+"alchemy-lab-t3-below": {
+"order": [
+2,
+3,
+1,
+0,
+4
+],
+"of": 3,
+"why": "D - Both figures are whole, each by a work item, and neither blocks the vats or the still.",
+"two": 1,
+"third": "B - Three people are separated with no overlaps, and none block the copper still.",
+"mirrored": [
+0,
+1,
+0,
+1,
+0
+],
+"faces": "1A copper still\n2B copper still\n3A copper still\n4B copper still\n5A copper still"
+},
+"alchemy-lab-t4": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both figures are fully visible, the still is unobstructed, and each stands at a workstation.",
+"two": 1,
+"third": "B - All three are fully visible and spaced apart, with the still uncovered.",
+"mirrored": [
+0,
+1,
+0,
+1,
+0
+],
+"faces": "1 B copper still with tubes\n2 B copper still on bench\n3 A copper still on bench\n4 B copper still with tubes\n5 A copper still with tubes"
+},
+"alchemy-lab-t4-below": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both figures are fully visible, each at a workstation, with the flask and still unobstructed.",
+"two": 1,
+"third": "B - All three are whole, separated, and none hide the central apparatus.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1A - copper still\n2A - copper still\n3A - copper still\n4A - copper still\n5A - copper still"
+},
+"apothecary-t1": {
+"order": [
+1,
+0,
+3,
+2,
+4
+],
+"of": 1,
+"why": "B - Both figures are fully visible, each beside a work surface, with little obscured.",
+"two": 1,
+"third": "B - Figures are spread apart, and none stands before the counter or shelves.",
+"mirrored": [
+1,
+1,
+1,
+0,
+1
+],
+"faces": "1B mortar and pestle\n2B herb counter with towels\n3B towel bench with herbs\n4B mortar and pestle\n5B jars and potion bottles"
+},
+"apothecary-t1-below": {
+"order": [
+1,
+0,
+3,
+2,
+4
+],
+"of": 1,
+"why": "B - Both figures are fully visible at their workstations, evenly spaced, and neither covers the other or the mortar.",
+"two": 1,
+"third": "B - Nobody stands before the worktable, and the figures are mostly separated.",
+"mirrored": [
+1,
+1,
+1,
+0,
+1
+],
+"faces": "1B, mortar and pestle\n2B, red dish on table\n3B, lavender bundle on desk\n4B, mortar and pestle\n5B, red dish on table"
+},
+"apothecary-t2": {
+"order": [
+3,
+4,
+0,
+1,
+2
+],
+"of": 3,
+"why": "D - Both figures are fully visible, each at a workstation, with neither blocking the table's items.",
+"two": 1,
+"third": "A - Elder and wolf are fully visible and separated; the elf stands behind the counter.",
+"mirrored": [
+0,
+1,
+0,
+0,
+1
+],
+"faces": "1A \u2013 stove with fire\n3A \u2013 stove with fire\n2B \u2013 lavender basket on table\n4A \u2013 orange flower basket table\n5B \u2013 lavender basket on table"
+},
+"apothecary-t2-below": {
+"order": [
+0,
+3,
+4,
+1,
+2
+],
+"of": 1,
+"why": "B - Both figures are fully visible, each at a workstation, with no overlap of each other or the table.",
+"two": 1,
+"third": "C - Wolf stands clearly right, fully visible, behind the table, not crowding the others.",
+"mirrored": [
+1,
+1,
+1,
+0,
+1
+],
+"faces": "1 B plants and bowls on counter\n2 B bench with red items\n3 B plants and bowl on counter\n4 A small table with red items\n5 B bench with red items"
+},
+"apothecary-t3": {
+"order": [
+0,
+1,
+3,
+2,
+4
+],
+"of": 0,
+"why": "A-Both figures are fully visible, the centered scale is unobstructed, and nothing overlaps.",
+"two": 1,
+"third": "B - Three spaced apart, none blocking the scales, all mostly visible.",
+"mirrored": [
+0,
+0,
+1,
+0,
+1
+],
+"faces": "1A, the open book\n2A, the vial rack and jars\n3B, the brass scale\n4A, the mortar and pestle\n5B, the lavender plants"
+},
+"apothecary-t3-below": {
+"order": [
+0,
+1,
+4,
+2,
+3
+],
+"of": 0,
+"why": "A-Both figures are fully visible, flank the central scale without covering it, and the composition is balanced.",
+"two": 1,
+"third": "C - All three fully visible, spread apart, none blocking the counter's potion and scale displays.",
+"mirrored": [
+0,
+0,
+1,
+0,
+1
+],
+"faces": "1A - mortar and pestle\n2A - open spellbook on bench\n3B - balance scales\n4A - mortar and pestle\n5A - open spellbook"
+},
+"apothecary-t4": {
+"order": [
+3,
+4,
+0,
+1,
+2
+],
+"of": 3,
+"why": "D - Both workers are fully visible at their own stations, and the central scale is unobstructed.",
+"two": 1,
+"third": "A - Wolf stands behind the scales, which nobody blocks, and all three are spaced apart.",
+"mirrored": [
+0,
+1,
+1,
+0,
+1
+],
+"faces": "1A - the scale\n2B - the counter and visitor\n3B - the scale\n4A - the table and visitor\n5B - the counter and visitor"
+},
+"apothecary-t4-below": {
+"order": [
+0,
+3,
+1,
+2,
+4
+],
+"of": 1,
+"why": "B - Both fully visible at the counter; seated figure clears the scale and mortar.",
+"two": 1,
+"third": "A - Wolf stands clear of the elf and wizard, overlapping the counter less than in C.",
+"mirrored": [
+1,
+1,
+1,
+0,
+1
+],
+"faces": "1B - open book on counter\n2B - jars and counter shelf\n3B - open book on counter\n4A - mortar on counter\n5B - jars and counter shelf"
+},
+"armory-t1": {
+"order": [
+2,
+3,
+4,
+0,
+1
+],
+"of": 3,
+"why": "D - Both fully visible and spaced apart, the man at his workbench, the girl clear of the grindstone.",
+"two": 1,
+"third": "C - Woman stands apart and the workbench is mostly clear, though the two males nearly touch.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1 A - stone block with sword\n2 B - wooden workbench with anvil\n3 A - stone block with sword\n4 A - stone block with sword\n5 A - stone block with sword"
+},
+"armory-t1-below": {
+"order": [
+2,
+3,
+1,
+0,
+4
+],
+"of": 3,
+"why": "D - Both figures are whole, the man works at his bench and grindstone, and the weapon racks stay uncovered.",
+"two": 1,
+"third": "B - All three are whole, spaced apart, and none stands before the weapon racks.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1A carving table\n2B carving table\n3A carving table\n4A carving table\n5A carving table"
+},
+"armory-t2": {
+"order": [
+2,
+3,
+1,
+0,
+4
+],
+"of": 3,
+"why": "D - Both figures are fully visible and balanced, with the grindstone and workbench unobstructed.",
+"two": 1,
+"third": "B - All three are fully visible, with clear gaps and none blocking the weapon racks.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1A the carved workpiece on the stone block\n2A the carved workpiece on the stone block\n3A the carved workpiece on the stone block\n4A the carved workpiece on the stone block\n5A the carved workpiece on the stone block"
+},
+"armory-t2-below": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both figures are fully visible, each at their station, and neither blocks the weapons or shields.",
+"two": 1,
+"third": "B - All three are fully visible and none overlap, though the smith and lizard nearly touch.",
+"mirrored": [
+0,
+1,
+0,
+0,
+1
+],
+"faces": "1B, engraved stone workbench\n2B, engraved stone workbench\n3A, engraved stone workbench\n4A, engraved stone workbench\n5B, engraved stone workbench"
+},
+"armory-t3": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both are fully visible, each stands at a workstation, and the shield, chest, and weapon racks stay mostly uncovered.",
+"two": 1,
+"third": "B - All three are fully visible with clear gaps between them.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1A: engraving bench\n2B: engraving bench\n3A: engraving bench\n4A: engraving bench\n5A: engraving bench"
+},
+"armory-t3-below": {
+"order": [
+3,
+1,
+2,
+0,
+4
+],
+"of": 1,
+"why": "B - Both figures are whole, separated, and clear of the central pillar and shields.",
+"two": 1,
+"third": "B - Everyone is whole and separated, and no one blocks the shields or pillar.",
+"mirrored": [
+0,
+1,
+1,
+0,
+0
+],
+"faces": "1A - workbench\n2B - workbench\n3B - workbench\n4A - workbench\n5A - workbench"
+},
+"armory-t4": {
+"order": [
+4,
+1,
+0,
+2,
+3
+],
+"of": 0,
+"why": "A - Both figures are fully visible, spaced apart, and leave the swords, horse, and work table unobstructed.",
+"two": 1,
+"third": "A - All three are fully visible, none hides another, and the lizard stays clear.",
+"mirrored": [
+0,
+0,
+0,
+0,
+0
+],
+"faces": "1A - workbench with engraved blade\n2A - workbench with engraved blade\n3A - workbench with engraved blade\n4A - workbench with engraved blade\n5A - workbench with engraved blade"
+},
+"armory-t4-below": {
+"order": [
+3,
+1,
+0,
+2,
+4
+],
+"of": 1,
+"why": "B - Open vault shows the treasure, both figures stand whole at their work, and neither blocks the other.",
+"two": 1,
+"third": "A - Vault unobstructed and all visible, though the elder overlaps the dragon.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1A the carving workbench\n2A the carving workbench\n3A the carving workbench\n4A the carving workbench\n5A the carving workbench"
+},
+"arsenal-t1": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both characters are fully visible, clear of the edges, and the backpacks and bench stay unobstructed.",
+"two": 1,
+"third": "B - All three fully visible and spaced apart; no one blocks the packs or shelves.",
+"mirrored": [
+0,
+1,
+1,
+0,
+1
+],
+"faces": "1 B - wooden workbench on the right\n2 A - barrel and crates on the left\n3 B - apple sack and torch crate\n4 A - grindstone workbench with towel\n5 B - crate of apples and sacks"
+},
+"arsenal-t1-below": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both figures are whole and spaced evenly, with the woman by the brazier and the man clear of the workbench.",
+"two": 1,
+"third": "B - All three are fully visible, spaced apart, and none block the counter.",
+"mirrored": [
+0,
+1,
+0,
+0,
+1
+],
+"faces": "1. B, bench with jug\n2. B, crate of arrows\n3. A, rope and arrow bench\n4. A, fire brazier\n5. B, bench with items"
+},
+"arsenal-t2": {
+"order": [
+3,
+1,
+4,
+0,
+2
+],
+"of": 1,
+"why": "B - Scrolls stay fully visible; both characters whole, each beside blankets, balanced left and right.",
+"two": 1,
+"third": "C - All three are whole and well spaced, with no one overlapping.",
+"mirrored": [
+0,
+1,
+1,
+1,
+1
+],
+"faces": "1A red bedrolls\n2A blue bedrolls\n3B blue bedrolls\n4B red bedrolls\n5B scroll basket"
+},
+"arsenal-t2-below": {
+"order": [
+3,
+1,
+4,
+0,
+2
+],
+"of": 1,
+"why": "B - Both stand whole at the room's edges, leaving the central baskets and goods unobstructed.",
+"two": 1,
+"third": "C - All three stand whole with clear gaps between them, and no one blocks the shelved bedrolls.",
+"mirrored": [
+0,
+1,
+1,
+0,
+1
+],
+"faces": "1A: herb shelf and mortar\n2B: potion shelf with lavender\n3B: potion shelf and lavender\n4A: potion shelf and apple baskets\n5B: potion shelf and bread basket"
+},
+"arsenal-t3": {
+"order": [
+3,
+1,
+4,
+0,
+2
+],
+"of": 1,
+"why": "B - Both whole, evenly spaced, near shelves and crates, mostly leaving the armor wall open.",
+"two": 1,
+"third": "C - All three are fully visible, well spaced, and none blocks the armor display.",
+"mirrored": [
+0,
+1,
+0,
+1,
+0
+],
+"faces": "1A \u2013 bench with scrolls\n2A \u2013 shelf with lantern\n3A \u2013 shelf with sacks\n4B \u2013 bench with red books\n5A \u2013 desk with scroll, quill"
+},
+"arsenal-t3-below": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Woman stands by the ore cart, man at the counter, both fully visible, neither blocking the shelves.",
+"two": 1,
+"third": "B - All three are whole, spaced apart, and none block the gold or shelves.",
+"mirrored": [
+0,
+1,
+0,
+0,
+1
+],
+"faces": "1A \u2013 jar-lined workbench\n2A \u2013 potion bench\n3A \u2013 potion shelf\n4A \u2013 jar shelf\n5B \u2013 rope and tool display"
+},
+"arsenal-t4": {
+"order": [
+4,
+1,
+0,
+2,
+3
+],
+"of": 0,
+"why": "A - Both figures stand whole, evenly spaced, clear of the potion cabinet and cloaks.",
+"two": 1,
+"third": "A-Each figure is fully visible, with only slight spacing, and nobody blocks the potion cabinet.",
+"mirrored": [
+0,
+0,
+0,
+0,
+0
+],
+"faces": "1A, gold chest shelf\n2A, lantern and boot shelf\n3A, right-side lantern shelf\n4A, lantern and boot shelf\n5A, mortar and apothecary shelf"
+},
+"arsenal-t4-below": {
+"order": [
+2,
+3,
+1,
+0,
+4
+],
+"of": 3,
+"why": "D - Both figures stand whole, balanced on either side, beside braziers and cabinets, leaving the central arch clear.",
+"two": 1,
+"third": "B - Spread out, none blocks the archway; only the man nearly touches the horned one.",
+"mirrored": [
+0,
+1,
+1,
+1,
+0
+],
+"faces": "1A: bottle shelves on left\n2A: green potion cabinet\n3B: fire brazier\n4B: fire brazier\n5A: green potion cabinet"
+},
+"atelier-t1": {
+"order": [
+2,
+3,
+4,
+0,
+1
+],
+"of": 3,
+"why": "D - Both figures stand whole at separate spots, with the candle between them and the map unobstructed.",
+"two": 1,
+"third": "C - Violinist and jester fully visible; harpist stands apart, only partly blocking the woman.",
+"mirrored": [
+0,
+1,
+1,
+0,
+0
+],
+"faces": "1A - paint table with map\n2B - paint jars on table\n3B - game table and paint jars\n4A - paint table and map\n5A - palette and clay on table"
+},
+"atelier-t1-below": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both fully visible and balanced: the violinist stands by the candle, and the puppeteer is centered at the table.",
+"two": 1,
+"third": "B - Harpist stands whole at far right, with clear space from the violinist and puppeteer.",
+"mirrored": [
+0,
+1,
+0,
+1,
+1
+],
+"faces": "1A \u2013 map table on right\n2B \u2013 paint jars on table\n3A \u2013 meat and knives on table\n4B \u2013 shelf of figurines\n5B \u2013 map table with cloth"
+},
+"atelier-t2": {
+"order": [
+4,
+2,
+0,
+1,
+3
+],
+"of": 2,
+"why": "C - Both performers are fully visible, spaced apart, and the loom and candle stand clear of them.",
+"two": 1,
+"third": "A - The harp separates the elf and man, so all three stay visible and none block the loom.",
+"mirrored": [
+0,
+0,
+1,
+0,
+1
+],
+"faces": "1A fruit table and plants\n2A pottery wheel on left\n3B pottery wheel and barrel\n4A easel and fruit table\n5B bed and shelf"
+},
+"atelier-t2-below": {
+"order": [
+2,
+3,
+1,
+0,
+4
+],
+"of": 3,
+"why": "D - Both performers are whole, each works near a prop, and neither blocks the easel painting.",
+"two": 1,
+"third": "B - All three are whole, spaced apart, and none blocks the candle and easel.",
+"mirrored": [
+0,
+1,
+0,
+1,
+0
+],
+"faces": "1 B - easel with painting\n2 B - pottery wheel and stool\n3 A - pottery wheel\n4 B - easel with painting\n5 A - baskets and tools on right"
+},
+"atelier-t3": {
+"order": [
+2,
+3,
+1,
+0,
+4
+],
+"of": 3,
+"why": "D - Figures sit on opposite sides, fully visible, with the candle clear in the center.",
+"two": 1,
+"third": "B - Violinist fully visible; nobody stands before the figurine shelves, though the harp crowds.",
+"mirrored": [
+0,
+1,
+1,
+0,
+0
+],
+"faces": "1 B easel with paint jars\n2 A worktable with cloth and pots\n3 B marble basin with water\n4 A easel with paint jars\n5 A figurine shelf on left"
+},
+"atelier-t3-below": {
+"order": [
+2,
+3,
+4,
+0,
+1
+],
+"of": 3,
+"why": "D - Both performers are fully visible, balanced left and right, and clear of the candle, bench, and dragon.",
+"two": 1,
+"third": "C - Everyone is fully visible and least crowded, though the harp overlaps the dragon.",
+"mirrored": [
+0,
+1,
+1,
+0,
+1
+],
+"faces": "1A: paint bench with plants\n2B: workbench with tools and scroll\n3B: tool shelf\n4A: paint bench with plants\n5B: jar bench with plants"
+},
+"atelier-t4": {
+"order": [
+2,
+3,
+1,
+0,
+4
+],
+"of": 3,
+"why": "D - Both figures are fully visible, spaced apart, and nothing covers the phoenix painting.",
+"two": 1,
+"third": "B - Violinist fully visible, harpist clear of the painting, only slight overlap with the woman.",
+"mirrored": [
+0,
+1,
+0,
+0,
+1
+],
+"faces": "1B, silver figurine cabinet\n2A, crystal and book shelf\n3A, right-side bottle desk\n4A, red sofa\n5B, mirror desk with jars"
+},
+"atelier-t4-below": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Violinist beside the candle, puppeteer with puppets, both whole, evenly spaced, nothing blocked.",
+"two": 1,
+"third": "B - Everyone is fully visible, spread apart, and nothing blocks the mosaic dragon.",
+"mirrored": [
+0,
+1,
+0,
+1,
+1
+],
+"faces": "1A, the desk with stool\n2B, the table with bowl\n3A, the scroll vase and shelves\n4B, the fireplace\n5B, the jars on shelves"
+},
+"bathhouse-t1": {
+"order": [
+0,
+1,
+3,
+2,
+4
+],
+"of": 0,
+"why": "A - Man works at the tub, deer stands whole beside it, fireplace balances the left, nothing blocks the tub.",
+"two": 1,
+"third": "B - Three people stand apart and fully visible; the man sits behind the tub.",
+"mirrored": [
+0,
+0,
+0,
+0,
+1
+],
+"faces": "1 A, tub and copper pipe\n2 A, copper still\n3 A, tub and copper pipe\n4 A, fire and copper still\n5 A, copper still"
+},
+"bathhouse-t1-below": {
+"order": [
+4,
+3,
+0,
+1,
+2
+],
+"of": 0,
+"why": "A - Both fully visible, balanced left and center, nothing blocks the still or each other.",
+"two": 1,
+"third": "A - Everyone is fully visible, with the clearest gaps; only the woman and dragon are close.",
+"mirrored": [
+0,
+1,
+1,
+1,
+1
+],
+"faces": "1B: copper still\n2B: copper still\n3B: copper still\n4B: copper still\n5B: copper still"
+},
+"bathhouse-t2": {
+"order": [
+3,
+4,
+0,
+1,
+2
+],
+"of": 3,
+"why": "D - Both figures are fully visible, the man tends the copper heater, and the pool stays uncovered.",
+"two": 1,
+"third": "A - Everyone is clear of each other, and nobody stands in front of the bath.",
+"mirrored": [
+1,
+0,
+1,
+0,
+1
+],
+"faces": "1 B copper pipe and pool\n2 B copper still\n3 B copper pipe over pool\n4 B copper still\n5 B copper still"
+},
+"bathhouse-t2-below": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both figures stand whole at fitting stations, the still stays visible, nothing overlaps.",
+"two": 1,
+"third": "B - All three whole and well spaced; the man partly blocks the still.",
+"mirrored": [
+0,
+1,
+1,
+0,
+1
+],
+"faces": "1A copper still\n2B copper still\n3B copper still\n4A copper still\n5B copper still"
+},
+"bathhouse-t3": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both figures are fully visible, the elf works at the still, and nothing covers the still or the fountain.",
+"two": 1,
+"third": "B - Everyone is whole and spaced apart; the woman stands beside the still, not in front.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1A copper still\n2A copper still\n3A copper still\n4A copper still\n5A copper still"
+},
+"bathhouse-t3-below": {
+"order": [
+4,
+3,
+0,
+1,
+2
+],
+"of": 0,
+"why": "A - Both fully visible, alchemist works at the still, balanced without covering the fountain or apparatus.",
+"two": 1,
+"third": "A - Three figures are whole, none stands before the still, and only woman and dragon nearly touch.",
+"mirrored": [
+0,
+1,
+1,
+0,
+1
+],
+"faces": "1A: copper still\n2B: copper still\n3B: copper still\n4A: copper still\n5B: copper still"
+},
+"bathhouse-t4": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both figures are whole and unobscured, the alembic is clear, and the spacing is balanced.",
+"two": 1,
+"third": "B - All three are whole and spaced apart; only the quiver grazes the still.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1 A copper still\n2 A copper still\n3 A copper still\n4 A copper still\n5 A copper still"
+},
+"bathhouse-t4-below": {
+"order": [
+3,
+1,
+4,
+0,
+2
+],
+"of": 1,
+"why": "B - Alchemist works at the still, both fully visible, evenly balanced across the frame.",
+"two": 1,
+"third": "C - All three stand whole and separate, with no one crowding the copper still.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1A, copper still\n2B, copper still\n3A, copper still\n4A, copper still\n5A, copper still"
+},
+"brewery-t1": {
+"order": [
+4,
+0,
+1,
+2,
+3
+],
+"of": 1,
+"why": "B - Both figures are fully visible, the waiter stands by the table, the pourer by the barrel, and neither covers the press.",
+"two": 1,
+"third": "A - All three fully visible, with the wine press unblocked and the two women only lightly touching.",
+"mirrored": [
+0,
+1,
+1,
+0,
+0
+],
+"faces": "1 A - the cup she pours into\n2 B - the cup she pours into\n3 B - the cup she pours into\n4 A - the cup she pours into\n5 A - the yellow barrel beside her"
+},
+"brewery-t1-below": {
+"order": [
+4,
+1,
+0,
+2,
+3
+],
+"of": 0,
+"why": "A - Both are fully visible, spaced apart, and work beside the press and table without covering anything.",
+"two": 1,
+"third": "A - All three stand whole and apart, none overlapping, and none blocking the wine press.",
+"mirrored": [
+1,
+0,
+0,
+1,
+1
+],
+"faces": "1A - barrel bench, upper right\n2A - barrel bench, upper right\n3A - barrel bench, upper right\n4B - table with jugs, left\n5B - table with jugs, left"
+},
+"brewery-t2": {
+"order": [
+2,
+3,
+0,
+1,
+4
+],
+"of": 3,
+"why": "D - Both characters are fully visible, clear of each other, and the vat and tap stay uncovered.",
+"two": 1,
+"third": "A - All three fully visible, none before the vat, none crowding another.",
+"mirrored": [
+0,
+1,
+0,
+1,
+1
+],
+"faces": "1B - cloth-covered shelf with bowl\n2A - cup and wooden crate\n3A - cup and bottle shelf\n4B - gold basket and cup\n5B - cup and barrel"
+},
+"brewery-t2-below": {
+"order": [
+4,
+3,
+0,
+1,
+2
+],
+"of": 0,
+"why": "A - Both figures are fully visible and well spaced, leaving the fire and cauldron unobstructed.",
+"two": 1,
+"third": "A - All three are whole, spaced apart, and none stands before the cauldron.",
+"mirrored": [
+0,
+1,
+1,
+1,
+1
+],
+"faces": "1A: honey jars on the shelf\n2A: fire by the cauldron\n3B: grain sack beside the cup\n4B: honey jar on the shelf\n5B: fire by the cauldron"
+},
+"brewery-t3": {
+"order": [
+2,
+3,
+0,
+1,
+4
+],
+"of": 3,
+"why": "D - Both figures are fully visible and spaced apart, with the fireplace and still uncovered.",
+"two": 1,
+"third": "A - Everyone spaced apart and whole; nobody stands in front of the still or fire.",
+"mirrored": [
+0,
+1,
+0,
+1,
+0
+],
+"faces": "1B, wooden bench\n2B, table with goblets\n3A, table with goblets\n4B, grape vat\n5A, table with goblets"
+},
+"brewery-t3-below": {
+"order": [
+4,
+0,
+1,
+2,
+3
+],
+"of": 2,
+"why": "C - Both figures stand whole in open floor space, working beside the still and table without hiding the barrels.",
+"two": 1,
+"third": "A - All three fully visible, spaced apart, with nothing overlapping or blocking the wine vats.",
+"mirrored": [
+0,
+1,
+0,
+1,
+0
+],
+"faces": "1B - fire hearth\n2B - bubbling fermentation pot\n3A - bubbling fermentation pot\n4B - fire hearth\n5A - bubbling fermentation pot"
+},
+"brewery-t4": {
+"order": [
+3,
+1,
+2,
+0,
+4
+],
+"of": 1,
+"why": "B - Still fully visible; bartender stands at the bottle bar, girl works by barrels, both whole.",
+"two": 1,
+"third": "B - Three are spread apart, the copper still is unobstructed, and no one overlaps.",
+"mirrored": [
+0,
+1,
+0,
+0,
+1
+],
+"faces": "1A: small cup and barrel\n2B: counter with cup\n3A: potion shelf and counter\n4A: cup by barrels\n5B: potion shelf and counter"
+},
+"brewery-t4-below": {
+"order": [
+3,
+1,
+4,
+0,
+2
+],
+"of": 1,
+"why": "B - Both staff are fully visible, the barmaid works at a barrel tap, and the central lion barrel stays uncovered.",
+"two": 1,
+"third": "C - All three are fully visible, well spaced, and none stand before the central lion barrel.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1B copper still\n2A silver pitchers on table\n3A silver pitchers on shelf\n4A copper still\n5A wooden barrel"
+},
+"broker-s-hall-t1": {
+"order": [
+3,
+1,
+0,
+2,
+4
+],
+"of": 1,
+"why": "B - Both stand whole at the room's edges, clear of the chalkboard and each other.",
+"two": 1,
+"third": "A - All three are fully visible and the board is unobstructed; only the man and white-haired figure nearly touch.",
+"mirrored": [
+0,
+1,
+1,
+0,
+0
+],
+"faces": "1A, bench and table on left\n2A, sword table beside him\n3B, bench on right\n4A, bench and table on left\n5A, stool and desk on left"
+},
+"broker-s-hall-t1-below": {
+"order": [
+4,
+3,
+2,
+0,
+1
+],
+"of": 0,
+"why": "A - Both are fully visible and well spaced; the woman stands beside the chalkboard, and the man stays clear of it.",
+"two": 1,
+"third": "C - All three fully visible, woman apart, no silhouette covering anyone; grey-haired man leans close.",
+"mirrored": [
+0,
+1,
+1,
+0,
+1
+],
+"faces": "1 B - blackboard and desk\n2 A - desk with hourglass and books\n3 B - desk with hourglass and ink\n4 A - blackboard and stool\n5 B - desk with bell"
+},
+"broker-s-hall-t2": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both fully visible, balanced left and right, and neither blocks the central chalkboard emblem.",
+"two": 1,
+"third": "B - Everyone is spaced apart, with only the white-haired man partly overlapped by a shadow.",
+"mirrored": [
+0,
+1,
+0,
+1,
+1
+],
+"faces": "1A: the desk with the quill\n2A: the fireplace with fire\n3A: the fireplace with fire\n4B: the desk with the quill\n5B: the bench with the bell"
+},
+"broker-s-hall-t2-below": {
+"order": [
+3,
+1,
+2,
+0,
+4
+],
+"of": 1,
+"why": "B - Both figures stand whole at opposite sides, clear of the wall symbols and each other.",
+"two": 1,
+"third": "B - All three are clearly visible, with the black-coat man and woman only barely apart.",
+"mirrored": [
+0,
+1,
+0,
+0,
+1
+],
+"faces": "1A - barrel of sticks\n2A - wooden table at right\n3A - wooden table at right\n4A - barrel of sticks\n5B - shelf of helmets and manacles"
+},
+"broker-s-hall-t3": {
+"order": [
+3,
+1,
+0,
+2,
+4
+],
+"of": 1,
+"why": "B - Both figures are fully visible, balanced at opposite ends, clear of the restraint boards.",
+"two": 1,
+"third": "A - Clear of the wall displays, all three visible; only a shadow touches the white-haired man.",
+"mirrored": [
+0,
+1,
+0,
+1,
+0
+],
+"faces": "1A hourglass and quill desk\n2B books on chest\n3A bench with books\n4B hourglass and coin stack\n5A quill and ink desk"
+},
+"broker-s-hall-t3-below": {
+"order": [
+3,
+1,
+0,
+2,
+4
+],
+"of": 1,
+"why": "B - Bell and both figures are fully visible, with little overlap or blocking.",
+"two": 1,
+"third": "A - Three figures are separate and fully visible, and nothing blocks the bell.",
+"mirrored": [
+0,
+1,
+0,
+1,
+0
+],
+"faces": "1A - fire brazier\n2A - hourglass shelf\n3A - hourglass shelf\n4B - coin stack\n5A - fire brazier"
+},
+"broker-s-hall-t4": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both seen whole, each at a fitting station, nothing blocking the chains table.",
+"two": 1,
+"third": "B - All three are fully visible and spaced apart, with no one crowding the statue.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1 A silver pitcher and bowl\n2 B desk with red cushion\n3 A pots on the sideboard\n4 A silver bowl on the floor\n5 A red cushion on the desk"
+},
+"broker-s-hall-t4-below": {
+"order": [
+3,
+1,
+0,
+2,
+4
+],
+"of": 1,
+"why": "B - Both figures stand whole, clear of the central stage and table, overlapping nothing.",
+"two": 1,
+"third": "A - All three fully visible, spread apart, and no one stands before the central stage.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1A, the shackles rack\n2B, the desk with books and cake dome\n3A, the cake dome and teapot table\n4A, the shackles rack\n5A, the desk with books and quill"
+},
+"captive-market-t1": {
+"order": [
+3,
+1,
+4,
+0,
+2
+],
+"of": 1,
+"why": "B - Woman works the chest, man stands clear at right, nothing covers them or the chest.",
+"two": 1,
+"third": "C - All three are fully visible with gaps between them; only the furry overlaps the table.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1A: treasure chest\n2A: treasure chest\n3A: treasure chest\n4A: treasure chest\n5A: treasure chest"
+},
+"captive-market-t1-below": {
+"order": [
+2,
+3,
+1,
+0,
+4
+],
+"of": 3,
+"why": "D - Both work at the table and chest, fully visible, with the chest unobstructed.",
+"two": 1,
+"third": "B - Old man and fox-man stand apart, none before the table; the girl is partly hidden.",
+"mirrored": [
+0,
+1,
+1,
+0,
+1
+],
+"faces": "1A, bench with blue cloth\n2B, bench with blue cloth\n3B, wooden bench\n4A, bench with blue cloth\n5B, bench with blue cloth"
+},
+"captive-market-t2": {
+"order": [
+3,
+1,
+2,
+0,
+4
+],
+"of": 1,
+"why": "B - Both figures are whole and separated, the woman works at the chest, and the well stays uncovered.",
+"two": 1,
+"third": "B - Rug stays clear and all three are whole, though wolf and bearded touch.",
+"mirrored": [
+0,
+1,
+0,
+1,
+0
+],
+"faces": "1 A treasure chest\n2 B treasure chest\n3 A treasure chest\n4 B treasure chest\n5 A treasure chest"
+},
+"captive-market-t2-below": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both figures are fully visible, the woman works at the open chest, and the scales and gold stay unobstructed.",
+"two": 1,
+"third": "B - All three are fully visible, spaced apart, and none block the chest.",
+"mirrored": [
+0,
+1,
+0,
+0,
+1
+],
+"faces": "1A open treasure chest\n2A open treasure chest\n3A open treasure chest\n4A open treasure chest\n5B open treasure chest"
+},
+"captive-market-t3": {
+"order": [
+3,
+1,
+4,
+0,
+2
+],
+"of": 1,
+"why": "B - Woman works at the chest, man stands whole at right, bed and scales stay uncovered.",
+"two": 1,
+"third": "C - All three are fully visible and apart, though the keyholder stands before the bed.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1A chest with coins\n2A chest with coins\n3A chest with coins\n4A chest with coins\n5A chest with coins"
+},
+"captive-market-t3-below": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both figures stand whole and balanced, the woman works at the chest, and nothing blocks the treasure.",
+"two": 1,
+"third": "B - All three are whole and spaced apart, and nobody blocks the treasure chest.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1A, chest\n2A, scales desk\n3A, chest\n4A, chest\n5A, chest"
+},
+"captive-market-t4": {
+"order": [
+2,
+3,
+1,
+0,
+4
+],
+"of": 3,
+"why": "D - Both figures are whole and evenly spaced, the woman stands at the chest, and nothing covers the curtain.",
+"two": 1,
+"third": "B - All three are fully visible, and the third man stands clear of the others.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1 A, gold treasure chest\n2 B, judge's desk with gavel\n3 A, gold treasure chest\n4 A, gold treasure chest\n5 A, gold treasure chest"
+},
+"captive-market-t4-below": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both figures are whole, evenly spaced, the woman works at the chest, and the throne stays clear.",
+"two": 1,
+"third": "B - Everyone is fully visible, spaced apart, and nobody blocks the throne.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1A, the treasure chest\n2A, the treasure chest\n3A, the treasure chest\n4A, the treasure chest\n5A, the treasure chest"
+},
+"captive-yard-t1": {
+"order": [
+1,
+3,
+4,
+0,
+2
+],
+"of": 1,
+"why": "B - Both figures are whole, spread evenly, and each stands at a workstation without blocking the room.",
+"two": 1,
+"third": "C - Cauldron is unobstructed and the braided girl stands apart; only the pink girl crowds the wolf.",
+"mirrored": [
+1,
+0,
+0,
+0,
+1
+],
+"faces": "1 B cauldron and fire\n2 A cauldron and fire\n3 A woodpile and axe\n4 A wooden table\n5 B wooden table"
+},
+"captive-yard-t1-below": {
+"order": [
+2,
+3,
+0,
+1,
+4
+],
+"of": 3,
+"why": "D - Both figures are whole, the well stays uncovered, and spacing is balanced across the room.",
+"two": 1,
+"third": "A - All visible, none before the well; only wolf and blonde girl nearly touch.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1A bench with fruit\n2A kettle and fire\n3A shelf with towels\n4A wooden barrel\n5A stone well"
+},
+"captive-yard-t2": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both are fully visible and balanced; the wolf stands at the bench, and the table stays uncovered.",
+"two": 1,
+"third": "B - All three are whole and spaced apart; only the right girl slightly overlaps the table.",
+"mirrored": [
+0,
+1,
+1,
+0,
+1
+],
+"faces": "1B, bench with checkerboard\n2A, candle table on left\n3B, mortar table on right\n4A, bench on left\n5B, jar table on right"
+},
+"captive-yard-t2-below": {
+"order": [
+3,
+1,
+4,
+0,
+2
+],
+"of": 1,
+"why": "B - Both are fully visible, spaced evenly at separate stations, leaving the pool and waterfall uncovered.",
+"two": 1,
+"third": "C - All three stand whole and separated, and none blocks the hot spring.",
+"mirrored": [
+0,
+1,
+1,
+0,
+1
+],
+"faces": "1 B the table with candles and jars\n2 A the fire and barrel\n3 B the bench with pillows\n4 A the bed with red pillows\n5 B the bench with blue rug"
+},
+"captive-yard-t3": {
+"order": [
+2,
+3,
+1,
+0,
+4
+],
+"of": 3,
+"why": "D - Both fully visible, flanking the centered tree without covering its trunk or lantern.",
+"two": 1,
+"third": "B - Beastman stands apart; the two women touch slightly, but nobody blocks the tree.",
+"mirrored": [
+0,
+1,
+0,
+0,
+1
+],
+"faces": "1 A - yellow bench\n2 B - glowing lantern\n3 A - yellow bench\n4 A - tea table\n5 B - glowing lantern"
+},
+"captive-yard-t3-below": {
+"order": [
+2,
+3,
+0,
+1,
+4
+],
+"of": 3,
+"why": "D - Both fully visible, evenly spaced, and neither blocks the other or the brazier.",
+"two": 1,
+"third": "A - Only the girl and werewolf nearly touch; the others are well separated and none blocks the room.",
+"mirrored": [
+0,
+1,
+1,
+0,
+1
+],
+"faces": "1B - side table with lamp\n2A - side table with globe\n3B - fireplace on the left\n4A - bookshelf on the right\n5B - globe table on the right"
+},
+"captive-yard-t4": {
+"order": [
+2,
+3,
+0,
+1,
+4
+],
+"of": 3,
+"why": "D - Both stand fully visible and balanced beside props, leaving the puppet stage unobstructed.",
+"two": 1,
+"third": "A - Only the left pair nearly touch; all whole, none blocking the puppet stage.",
+"mirrored": [
+0,
+1,
+1,
+1,
+1
+],
+"faces": "1B, drum and bench\n2A, bench and gate\n3B, barrel and apple table\n4B, table with drum\n5B, table of gold coins"
+},
+"captive-yard-t4-below": {
+"order": [
+2,
+3,
+1,
+0,
+4
+],
+"of": 3,
+"why": "D - Both are fully visible, flank the dragon mouth without covering it, and are balanced.",
+"two": 1,
+"third": "B - Man stands alone, women only touch, none before the dragon.",
+"mirrored": [
+0,
+1,
+1,
+0,
+1
+],
+"faces": "1 B \u2013 round table with game board\n2 B \u2013 round table with stools\n3 B \u2013 small table with bread stacks\n4 A \u2013 wooden counter with mugs\n5 B \u2013 round table with game board"
+},
+"colosseum-t1": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both fighters stand whole, well spaced, and leave the sandy arena and barrel unobstructed.",
+"two": 1,
+"third": "B - All three fully visible, spaced apart, none blocking the arena or barrel.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1A weapon rack\n2B water barrel\n3A water barrel\n4A weapon rack\n5A wooden crate"
+},
+"colosseum-t1-below": {
+"order": [
+3,
+1,
+4,
+0,
+2
+],
+"of": 1,
+"why": "B - Ogre and wolf flank the open ring, fully visible, blocking neither arena nor each other.",
+"two": 1,
+"third": "C - Least crowded: the big figure is clear of the lizard, though its tail nearly touches the wolf.",
+"mirrored": [
+0,
+1,
+1,
+0,
+1
+],
+"faces": "1B, water barrel\n2A, torch on left\n3B, fire torch\n4A, water barrel\n5B, fire torch"
+},
+"colosseum-t2": {
+"order": [
+3,
+1,
+4,
+0,
+2
+],
+"of": 1,
+"why": "B - Door fully visible, both characters whole, spaced evenly without covering the door or each other.",
+"two": 1,
+"third": "C - All three whole and apart; no hugging or overlap, though middle figure partly covers doors.",
+"mirrored": [
+0,
+1,
+0,
+0,
+1
+],
+"faces": "1A, brass bowl on floor\n2A, cloth-draped bench on right\n3A, cloth-draped bench on right\n4A, drum on left\n5B, spear rack on right"
+},
+"colosseum-t2-below": {
+"order": [
+3,
+1,
+4,
+0,
+2
+],
+"of": 1,
+"why": "B - Both fully visible, balanced at opposite edges, with the anvil and weapon rack uncovered.",
+"two": 1,
+"third": "C - All three are fully visible, mostly spaced apart, and the shield wall stays mostly uncovered.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1A: open chest at right\n2A: weapon rack at left\n3A: ladder rack at left\n4A: barrels and sacks at left\n5A: clay jars and barrels"
+},
+"colosseum-t3": {
+"order": [
+3,
+1,
+4,
+0,
+2
+],
+"of": 1,
+"why": "B - Both figures are fully visible, the wolf stands by the brazier, and neither hides the lion doors.",
+"two": 1,
+"third": "C - All three are whole and mostly spaced; only the horned figure stands before the gate.",
+"mirrored": [
+0,
+1,
+0,
+0,
+1
+],
+"faces": "1 B, the fire brazier\n2 B, the fire brazier\n3 A, the middle of the room\n4 A, the wooden bench with jugs\n5 B, the spear rack"
+},
+"colosseum-t3-below": {
+"order": [
+2,
+3,
+0,
+1,
+4
+],
+"of": 3,
+"why": "D - Both fighters stand whole on either side, leaving the central gate and statue uncovered.",
+"two": 1,
+"third": "A - Fewest overlaps; only the wolf and orange figure nearly touch, and none stands before the gate.",
+"mirrored": [
+0,
+1,
+0,
+0,
+1
+],
+"faces": "1A fire torch\n2B fire torch\n3A wooden post with rope\n4A fire torch\n5B chain rack and net"
+},
+"colosseum-t4": {
+"order": [
+2,
+3,
+0,
+1,
+4
+],
+"of": 3,
+"why": "D - Both fighters stand whole on either side, clear of the central throne and each other.",
+"two": 1,
+"third": "A - Only mild overlap between wolf and dragon; all whole, none centered before the throne.",
+"mirrored": [
+0,
+1,
+1,
+0,
+1
+],
+"faces": "Note: no bench, fire, bed, shelf, or plants appear here. Each panel shows one armored orc in an arena, and the pose difference is too small to judge reliably, so these are low-confidence guesses:\n\n1B - arena floor center\n2A - arena floor center\n3B - arena floor center\n4A - arena floor center\n5B - arena floor center"
+},
+"colosseum-t4-below": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both figures are fully framed, spaced apart, with the gong and room details clear.",
+"two": 1,
+"third": "B - All three are fully visible, spaced apart, and none overlap or crowd each other.",
+"mirrored": [
+0,
+1,
+1,
+0,
+0
+],
+"faces": "1. B - table with scroll and brass\n2. A - table with fruit and goblet\n3. B - table with fruit and goblet\n4. A - potion shelf on left\n5. A - spear rack on right"
+},
+"common-room-t1": {
+"order": [
+2,
+3,
+0,
+1,
+4
+],
+"of": 3,
+"why": "D - Both figures stand whole at separate spots, and the fireplace stays uncovered in the center.",
+"two": 1,
+"third": "A - All three visible and the fireplace is clear, though the wolf is partly behind the orc.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1A - fireplace on right\n2A - fireplace on left\n3A - fireplace on left\n4A - fireplace on right\n5A - fireplace on left"
+},
+"common-room-t1-below": {
+"order": [
+4,
+3,
+2,
+0,
+1
+],
+"of": 0,
+"why": "A - Both figures are fully visible, balanced, and clear of the fire and barrel.",
+"two": 1,
+"third": "C - All three are fully visible, and the orc stands farthest from the bard.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1A the wooden table\n2A the campfire\n3A the jar shelf\n4A the chests\n5A the campfire"
+},
+"common-room-t2": {
+"order": [
+2,
+3,
+1,
+0,
+4
+],
+"of": 3,
+"why": "D - Both fully visible, one on each side, leaving the bowling lane in the center clear.",
+"two": 1,
+"third": "B - All three fully visible, the wolf clear of others, nobody blocking the lane, though orc and bard touch.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1B - flower vase table on left\n2A - small stool table on left\n3A - apple crates on right\n4A - chess table on left\n5A - mug and hourglass table"
+},
+"common-room-t2-below": {
+"order": [
+2,
+3,
+0,
+1,
+4
+],
+"of": 3,
+"why": "D - Both characters are fully visible, spaced apart, and neither blocks the chess table or the room's main features.",
+"two": 1,
+"third": "A - Bard is fully visible and apart; the orc only partly overlaps the wolf, and the table stays unobstructed.",
+"mirrored": [
+0,
+1,
+1,
+1,
+0
+],
+"faces": "1 A round table with chess pieces\n2 A chess table on left\n3 B barrel with tap\n4 B fireplace\n5 A chess table"
+},
+"common-room-t3": {
+"order": [
+3,
+1,
+0,
+2,
+4
+],
+"of": 1,
+"why": "B - Both are fully visible and spread apart, leaving the fireplace and harp unobstructed in the center.",
+"two": 1,
+"third": "A - Orc partly hides catgirl, but nobody stands before the fireplace.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1A - fireplace on right\n2A - fireplace and fruit table on left\n3A - fireplace and fruit table on left\n4A - fireplace on right\n5A - fireplace and fruit table on left"
+},
+"common-room-t3-below": {
+"order": [
+2,
+3,
+1,
+0,
+4
+],
+"of": 3,
+"why": "D - Wolf stands by the bookshelf, bard by the table; both whole, with the fire clear.",
+"two": 1,
+"third": "B - Wolf stands clear and the fire is unobstructed; only the bard is partly behind the orc.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1A fire brazier\n2B fire brazier\n3A wine and fruit table\n4A fire brazier\n5A table with flowers"
+},
+"common-room-t4": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both are fully visible and well spaced, and neither covers the organ or piano.",
+"two": 1,
+"third": "B - All three are fully visible and spaced apart, with the least overlap between them.",
+"mirrored": [
+0,
+1,
+0,
+1,
+1
+],
+"faces": "1B \u2013 lilies and plants\n2B \u2013 roses in vase\n3A \u2013 table with pastries\n4B \u2013 lilies and plants\n5B \u2013 table with fruit bowl"
+},
+"common-room-t4-below": {
+"order": [
+2,
+3,
+0,
+1,
+4
+],
+"of": 3,
+"why": "D - Both are whole, spaced apart, and the central tent and sofa stay uncovered.",
+"two": 1,
+"third": "A - Wolf and orc overlap slightly, but the bard stands apart and nobody blocks the tent.",
+"mirrored": [
+0,
+1,
+1,
+1,
+0
+],
+"faces": "1A hookah\n2A palm plant\n3B side table with fruit\n4B hookah\n5A fire brazier"
+},
+"contracts-office-t1": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both characters are fully visible, clear of the edges, and the desk and papers stay unobstructed.",
+"two": 1,
+"third": "B - All three fully visible, well spaced, none touching, and none blocking the wall documents.",
+"mirrored": [
+0,
+1,
+1,
+0,
+0
+],
+"faces": "1A lantern table\n2B writing desk\n3B bookshelf potions\n4A red couch\n5A quill desk"
+},
+"contracts-office-t1-below": {
+"order": [
+4,
+3,
+0,
+1,
+2
+],
+"of": 0,
+"why": "A - Both characters are fully visible and balanced, and neither covers the map desk or the writing table.",
+"two": 1,
+"third": "A - Nobody blocks the map or notice board; only the left pair's edges touch.",
+"mirrored": [
+0,
+1,
+0,
+1,
+1
+],
+"faces": "1B desk with quill and ink\n2A forge fire\n3A drafting table with map\n4B desk with quill and ink\n5B drafting table with map"
+},
+"contracts-office-t2": {
+"order": [
+3,
+1,
+0,
+2,
+4
+],
+"of": 1,
+"why": "B - Both characters stand whole at opposite sides, framing the desk, with quill and inkwell fully visible.",
+"two": 1,
+"third": "A - All three fully visible and the desk is clear, though the woman and horned man crowd together.",
+"mirrored": [
+0,
+1,
+1,
+1,
+0
+],
+"faces": "1A - open book on desk\n2A - quill and bell on desk\n3B - quill and papers on desk\n4B - glowing lantern on left\n5A - sealed envelopes on desk"
+},
+"contracts-office-t2-below": {
+"order": [
+2,
+3,
+1,
+0,
+4
+],
+"of": 3,
+"why": "D - Both stand whole with margins, balanced sides, and the counter's central items stay unobstructed.",
+"two": 1,
+"third": "B - All three are whole, spaced apart, and none overlaps the counter.",
+"mirrored": [
+0,
+1,
+1,
+0,
+1
+],
+"faces": "1 A desk with quill and book\n2 B bench with bell and book\n3 B bench with bell and book\n4 A desk with quill and book\n5 B desk with quill and book"
+},
+"contracts-office-t3": {
+"order": [
+2,
+3,
+0,
+1,
+4
+],
+"of": 3,
+"why": "D - Desk and safe stay visible, and both characters stand whole at separate spots.",
+"two": 1,
+"third": "A - Everyone is fully visible, the dragon stands clear, and only the wolf and girl nearly touch.",
+"mirrored": [
+0,
+1,
+0,
+0,
+1
+],
+"faces": "1A, desk with lamp and quill\n2A, desk with scrolls and bell\n3A, desk with bell and scrolls\n4A, blue hydrangea plants\n5B, scales and golden chest"
+},
+"contracts-office-t3-below": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both figures stand whole, spaced evenly, and don't block the open book or counter.",
+"two": 1,
+"third": "B - All three are fully visible, spaced apart, and nobody blocks the open book.",
+"mirrored": [
+0,
+1,
+0,
+0,
+1
+],
+"faces": "1 A, scroll case at left\n2 A, writing desk with quills\n3 A, writing desk with quills\n4 A, bookshelf with open book\n5 B, writing desk with candles"
+},
+"contracts-office-t4": {
+"order": [
+2,
+3,
+1,
+0,
+4
+],
+"of": 3,
+"why": "D - Both figures are whole, stand by the bookshelf and desk, and leave the central golden scale clear.",
+"two": 1,
+"third": "B - Nobody stands before the central golden scale, and the woman only touches the horned man's edge.",
+"mirrored": [
+0,
+1,
+0,
+1,
+0
+],
+"faces": "1A, desk with crystals and gems\n2B, desk with decanter and wine\n3A, desk with globe and telescope\n4B, desk with open book\n5A, chest with coins and globe"
+},
+"contracts-office-t4-below": {
+"order": [
+2,
+3,
+0,
+1,
+4
+],
+"of": 3,
+"why": "D - Both are fully visible, spaced apart, and leave the lion statue and scroll unobstructed.",
+"two": 1,
+"third": "A - Three figures stay separate, fully visible, and none stands in front of the central lion statue.",
+"mirrored": [
+0,
+1,
+1,
+1,
+1
+],
+"faces": "1B, the gem display case\n2A, the wine table\n3B, the globe and bookshelf\n4B, the gem display case\n5B, the wine table"
+},
+"discipline-yard-t1": {
+"order": [
+2,
+3,
+1,
+0,
+4
+],
+"of": 3,
+"why": "D - Both figures are whole and balanced, flanking the central water barrel and pulley unobstructed.",
+"two": 1,
+"third": "B - All three are fully visible and spaced apart, with none blocking the central well.",
+"mirrored": [
+0,
+1,
+0,
+1,
+0
+],
+"faces": "1B: basket of white goods\n2A: barrel tap and bucket\n3A: stone pile and pickaxe\n4B: wooden workbench with tools\n5A: lantern and sack table"
+},
+"discipline-yard-t1-below": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both are fully visible and separated: the orc stands on his stone, and the woman stands by the bench.",
+"two": 1,
+"third": "B - All three are fully visible, with clear gaps and no overlap between figures.",
+"mirrored": [
+0,
+1,
+0,
+1,
+1
+],
+"faces": "1B - bench\n2A - rope post\n3A - bucket\n4B - fire\n5B - brazier fire"
+},
+"discipline-yard-t2": {
+"order": [
+3,
+1,
+0,
+2,
+4
+],
+"of": 1,
+"why": "B - Man stands on the anvil, both seen whole, rock pile and hammers left clear.",
+"two": 1,
+"third": "A - All three fully visible, none in front of the rocks; only the two left nearly touch.",
+"mirrored": [
+0,
+1,
+0,
+1,
+1
+],
+"faces": "1A - stone anvil in front\n2B - stone anvil in front\n3A - bench with inkwell and quill\n4B - shelf of iron weights\n5B - wooden table and bench"
+},
+"discipline-yard-t2-below": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both are fully visible, spaced apart, and neither blocks the workbench, rope, or barrels.",
+"two": 1,
+"third": "B - All three are fully visible, separated, and none stands in front of the anvil.",
+"mirrored": [
+0,
+1,
+1,
+0,
+1
+],
+"faces": "1A: fire torch\n2B: washing tubs with suds\n3B: bubbling wash barrel\n4A: hammer and anvil\n5B: writing desk with quill"
+},
+"discipline-yard-t3": {
+"order": [
+4,
+3,
+0,
+1,
+2
+],
+"of": 0,
+"why": "A - Both figures are fully visible, flank the millstone without blocking it, and balance the scene.",
+"two": 1,
+"third": "A - Characters spread apart; only the red-haired woman overlaps the maroon man.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1A capstan bar\n2A capstan bar\n3A capstan bar\n4A capstan bar\n5A capstan bar"
+},
+"discipline-yard-t3-below": {
+"order": [
+3,
+1,
+2,
+0,
+4
+],
+"of": 1,
+"why": "B - Wheel fully visible, both characters whole, each by a work prop, with little overlap.",
+"two": 1,
+"third": "B - Ogre and woman are whole and apart; only the man crowds the woman.",
+"mirrored": [
+0,
+1,
+0,
+0,
+1
+],
+"faces": "1A, bench with chains on left\n2A, bench with chains and jug\n3A, workbench with chains on left\n4A, fire brazier on left\n5B, sacks of gold on right"
+},
+"discipline-yard-t4": {
+"order": [
+4,
+1,
+0,
+2,
+3
+],
+"of": 0,
+"why": "A - Figures stand apart, each beside a work object, with the wheel fully visible.",
+"two": 1,
+"third": "A - All three are fully visible, the man isn't hidden, and nobody blocks the wheel.",
+"mirrored": [
+0,
+1,
+1,
+0,
+0
+],
+"faces": "1 A: shackle cabinet\n2 B: water barrel\n3 B: gong\n4 A: shackle cabinet\n5 A: shackle cabinet\n\nThe ogre faces the viewer in every picture, so these picks are low-confidence guesses based on the nearby objects."
+},
+"discipline-yard-t4-below": {
+"order": [
+3,
+1,
+4,
+0,
+2
+],
+"of": 1,
+"why": "B - Ogre and woman flank the uncovered seesaw pivot, both stand whole by their work.",
+"two": 1,
+"third": "C - All three are fully visible and clearly separated; the others overlap or crowd.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1B - red beam\n2A - red beam\n3A - red beam\n4A - red beam\n5A - red beam"
+},
+"dormitory-t1": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both figures are fully visible, each beside a prop, with the central barrel unobstructed.",
+"two": 1,
+"third": "B - Each figure stands apart, with only the reclining man's edge slightly trimmed by the frame.",
+"mirrored": [
+0,
+1,
+1,
+0,
+1
+],
+"faces": "1A: bed with quilt\n2A: flower vase on barrel\n3B: bed with quilt\n4A: bed with quilt\n5B: flower vase on barrel"
+},
+"dormitory-t1-below": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both are fully visible, the man stands by the barrel, and neither blocks the fireplace or barrel.",
+"two": 1,
+"third": "B - All three are visible, the sleeper only lightly touches the wolf, and the hearth is unblocked.",
+"mirrored": [
+0,
+1,
+0,
+1,
+1
+],
+"faces": "1B \u2013 fire and cauldron\n2A \u2013 lantern on shelf\n3A \u2013 lantern on shelf\n4B \u2013 fire and cauldron\n5B \u2013 bed with quilt"
+},
+"dormitory-t2": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both figures are whole and balanced, with the bucket and barrel clearly visible and unobstructed.",
+"two": 1,
+"third": "B - Everyone is fully visible with gaps between them; only the lying man's head nears the stove.",
+"mirrored": [
+0,
+1,
+0,
+1,
+0
+],
+"faces": "1A - faces the plant table\n2B - faces the wood stove\n3A - faces the wood stove\n4B - faces the plant table and stools\n5A - faces the log basket"
+},
+"dormitory-t2-below": {
+"order": [
+3,
+1,
+2,
+0,
+4
+],
+"of": 1,
+"why": "B - Stove is unobstructed, both figures are whole, and each sits or stands by a work item.",
+"two": 1,
+"third": "B - Wolf stands whole, nobody blocks the stove, though the man and woman touch.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1A - fire stove on the right\n2B - table with lantern and mug\n3A - fire stove on the left\n4A - bed and chest on the right\n5A - fire stove on the left"
+},
+"dormitory-t3": {
+"order": [
+3,
+1,
+0,
+2,
+4
+],
+"of": 1,
+"why": "B - Both are fully visible, the barrel stands clear, and nothing overlaps.",
+"two": 1,
+"third": "A - Woman stands apart; only the fox slightly overlaps the reclining man.",
+"mirrored": [
+0,
+1,
+1,
+0,
+1
+],
+"faces": "1A bed behind the barrel\n2A lily nightstand with globe\n3B lily nightstand with globe\n4A candle nightstand and quill\n5B lily nightstand with globe"
+},
+"dormitory-t3-below": {
+"order": [
+3,
+1,
+4,
+0,
+2
+],
+"of": 1,
+"why": "B - Both figures fully visible and evenly spaced; the man works at the barrel, nothing covered.",
+"two": 1,
+"third": "C - All three are fully visible, and the bearded man is separated from the fox by the barrel.",
+"mirrored": [
+0,
+1,
+1,
+0,
+1
+],
+"faces": "1B, fireplace\n2B, desk with flowers\n3B, desk with flowers\n4A, fireplace\n5B, desk and chair"
+},
+"dormitory-t4": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both fully visible, balanced around the barrel, man working at it, nothing covered.",
+"two": 1,
+"third": "B - All three visible, though the sprawled man nearly touches the wolf.",
+"mirrored": [
+0,
+1,
+0,
+1,
+1
+],
+"faces": "1 B bed and candle nightstand\n2 A fireplace and armchair\n3 A fireplace and armchair\n4 B bed and candle nightstand\n5 B fireplace and armchair"
+},
+"dormitory-t4-below": {
+"order": [
+2,
+3,
+1,
+0,
+4
+],
+"of": 3,
+"why": "D - Both figures are fully visible, balanced across the frame, and the man works beside the barrel.",
+"two": 1,
+"third": "B - Everyone is fully visible, the woman stands apart, and the fireplace and rug stay unblocked.",
+"mirrored": [
+0,
+1,
+0,
+1,
+0
+],
+"faces": "1 B fireplace\n2 A bookshelf\n3 A red armchair\n4 B red armchair\n5 A table with books"
+},
+"embassy-t1": {
+"order": [
+2,
+4,
+0,
+1,
+3
+],
+"of": 3,
+"why": "D - Both figures are whole, each stands at their object, and neither blocks the other.",
+"two": 1,
+"third": "A - A shows all three fully visible, with no one hidden or crowded.",
+"mirrored": [
+0,
+0,
+1,
+1,
+1
+],
+"faces": "1A bed and chest\n2A side table with flowers\n3B nightstand with lamp\n4B desk and chair\n5B desk with quill"
+},
+"embassy-t1-below": {
+"order": [
+1,
+3,
+0,
+2,
+4
+],
+"of": 1,
+"why": "B - Both figures stand whole at their work spots, leaving the desk and room center uncovered.",
+"two": 1,
+"third": "A - Each person stands apart and fully visible, with the desk mostly unblocked.",
+"mirrored": [
+0,
+1,
+1,
+1,
+1
+],
+"faces": "1B - bed with red blanket\n2B - small table with paper\n3B - bed with red blanket\n4B - desk with quill and inkwell\n5B - desk with papers"
+},
+"embassy-t2": {
+"order": [
+2,
+4,
+1,
+0,
+3
+],
+"of": 3,
+"why": "D - Both men are whole, well spaced, and the carpet and envelope exchange stay visible.",
+"two": 1,
+"third": "B - All three are fully visible; only the man and woman sit close.",
+"mirrored": [
+0,
+0,
+0,
+1,
+1
+],
+"faces": "1 A, potted red flowers\n2 A, potted plant\n3 A, flower vase\n4 A, desk with scrolls\n5 B, writing desk with quill"
+},
+"embassy-t2-below": {
+"order": [
+3,
+1,
+4,
+0,
+2
+],
+"of": 1,
+"why": "B - Both figures stand whole at opposite sides, with the central desk and cloth clearly visible.",
+"two": 1,
+"third": "C - all three are whole, spaced apart, and none block the central table.",
+"mirrored": [
+0,
+1,
+1,
+0,
+1
+],
+"faces": "1A wooden desk with scroll\n2B writing desk with scroll\n3B desk with fan\n4A wooden desk with scroll\n5B desk with fan"
+},
+"embassy-t3": {
+"order": [
+2,
+4,
+0,
+1,
+3
+],
+"of": 3,
+"why": "D - Both figures stand whole, clear of each other, with their cloth and letter visible.",
+"two": 1,
+"third": "A - Everyone is fully visible, spaced apart, and nobody blocks the room's central features.",
+"mirrored": [
+0,
+0,
+1,
+1,
+0
+],
+"faces": "1 B, flower vase table\n2 A, wine cart with bottles\n3 B, flower vase table\n4 A, scroll desk and shelf\n5 A, scroll desk and shelf"
+},
+"embassy-t3-below": {
+"order": [
+2,
+3,
+1,
+0,
+4
+],
+"of": 3,
+"why": "D - Both figures are fully visible and spaced across the hall, with the bookshelf and doorway unblocked.",
+"two": 1,
+"third": "B - All three are fully visible and well spaced, with none blocking the throne.",
+"mirrored": [
+0,
+1,
+0,
+1,
+1
+],
+"faces": "1B: wine-bottle table\n2A: desk with quill and papers\n3A: desk with quill\n4B: middle of the room\n5B: candelabra and small table"
+},
+"embassy-t4": {
+"order": [
+3,
+1,
+2,
+0,
+4
+],
+"of": 1,
+"why": "B - Both figures stand whole at opposite ends, the boy by the desk and the man by the cloth, leaving the crown clear.",
+"two": 1,
+"third": "B - The man, woman, and boy stay mostly apart; only a shadowed figure partly blocks the woman.",
+"mirrored": [
+0,
+1,
+0,
+0,
+1
+],
+"faces": "1A - candelabra table on left\n2B - writing desk with quill\n3A - rose-topped desk with silver\n4A - gold crown on table\n5B - silver tea tray on table"
+},
+"embassy-t4-below": {
+"order": [
+3,
+1,
+0,
+2,
+4
+],
+"of": 1,
+"why": "B - Messenger stands by the table, merchant and rug are fully visible, nothing covers them.",
+"two": 1,
+"third": "A - All three stand whole and separated, with nobody blocking the table or banners.",
+"mirrored": [
+0,
+1,
+1,
+1,
+1
+],
+"faces": "1B - faces the blue bench\n2B - faces the flower-vase table\n3B - faces the table with box\n4B - faces the glass cabinet\n5B - faces the red armchair"
+},
+"farm-t1": {
+"order": [
+3,
+1,
+4,
+0,
+2
+],
+"of": 1,
+"why": "B - Both figures are fully visible, the cabbage is unobstructed, and nothing overlaps.",
+"two": 1,
+"third": "C - All three are fully visible and spread out, with only a slight near-touch between the goblin and the horned woman.",
+"mirrored": [
+0,
+1,
+1,
+1,
+1
+],
+"faces": "1B \u2013 cabbage in garden\n2B \u2013 cabbage in garden\n3B \u2013 cabbage in garden\n4B \u2013 cabbage in garden\n5B \u2013 cabbage in garden"
+},
+"farm-t2": {
+"order": [
+2,
+3,
+0,
+1,
+4
+],
+"of": 3,
+"why": "D - Both fully visible, neither blocks the other, each beside their work: woman by hay, man at cabbage.",
+"two": 1,
+"third": "A - All three are mostly visible; only the goblin slightly touches the redhead.",
+"mirrored": [
+0,
+1,
+0,
+1,
+1
+],
+"faces": "1B cabbage\n2A cabbage\n3A cabbage\n4B cabbage\n5B cabbage"
+},
+"farm-t4": {
+"order": [
+2,
+4,
+0,
+1,
+3
+],
+"of": 3,
+"why": "D - Both are fully visible and evenly spaced, each beside their tool or cabbage, with nothing obscured.",
+"two": 1,
+"third": "A - Farmer and woman overlap, but all three are mostly visible and none stands before crops.",
+"mirrored": [
+1,
+1,
+0,
+0,
+1
+],
+"faces": "1 A, the cabbage he's working on\n2 B, the cabbage he's working on\n3 A, the cabbage he's working on\n4 B, the potting bench with pots\n5 B, the potting bench with tools"
+},
+"garden-t1": {
+"order": [
+3,
+1,
+4,
+0,
+2
+],
+"of": 1,
+"why": "B - Woman waters beside the sunflower, both figures are whole, and nothing blocks the sunflower.",
+"two": 1,
+"third": "C - All three are whole, separated, and none blocks the central sunflower.",
+"mirrored": [
+0,
+1,
+1,
+0,
+0
+],
+"faces": "1A - sunflower\n2A - sunflower\n3B - sunflower\n4A - sunflower\n5A - sunflower"
+},
+"garden-t1-below": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both fully visible, sunflower clear in center, girl watering it, balanced spacing.",
+"two": 1,
+"third": "B - All three are fully visible, with clear space between them and the sunflower.",
+"mirrored": [
+0,
+1,
+1,
+1,
+1
+],
+"faces": "1B sunflower\n2B sunflower\n3B sunflower\n4B mortar table\n5B sunflower"
+},
+"garden-t2": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both whole, the sunflower is uncovered, and each stands beside a task-related object.",
+"two": 1,
+"third": "B - Everyone is fully visible and evenly spaced, and no one overlaps the sunflower.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1A sunflower\n2B sunflower\n3A sunflower and bench\n4A sunflower\n5A sunflower"
+},
+"garden-t2-below": {
+"order": [
+2,
+3,
+0,
+1,
+4
+],
+"of": 3,
+"why": "D - Both figures stand whole at opposite ends, each beside their work, leaving the bridge and garden open.",
+"two": 1,
+"third": "A-Nobody stands before the sunflower; only the left pair nearly touch.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1A, sunflower\n2A, sunflower\n3A, sunflower\n4A, sunflower\n5A, sunflower"
+},
+"garden-t3": {
+"order": [
+2,
+3,
+1,
+0,
+4
+],
+"of": 3,
+"why": "D - Fountain and sunflower stay uncovered; the woman waters the sunflower, and both figures are whole.",
+"two": 1,
+"third": "B - Three whole figures spaced apart; the fountain is mostly unobstructed, though one overlaps its rim.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1A - the sunflower\n2A - the sunflower\n3A - the sunflower\n4A - the sunflower\n5A - the sunflower"
+},
+"garden-t3-below": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both figures are whole and well spaced, with the sunflower, torch and fountain uncovered.",
+"two": 1,
+"third": "B - All three are whole and spaced apart, and none stands before the sunflower.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1A - sunflower\n2A - sunflower\n3A - sunflower\n4A - sunflower\n5A - sunflower"
+},
+"garden-t4": {
+"order": [
+2,
+3,
+1,
+0,
+4
+],
+"of": 3,
+"why": "D - Both are whole and separated, the fox tends the sunflower, and the waterfall stays uncovered.",
+"two": 1,
+"third": "B - All three are whole and spaced out; only two nearly touch, and none blocks the waterfall.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1 A sunflower\n2 A sunflower\n3 A sunflower\n4 A sunflower\n5 A sunflower"
+},
+"garden-t4-below": {
+"order": [
+2,
+3,
+1,
+0,
+4
+],
+"of": 3,
+"why": "D - Both are fully visible, the woman tends the sunflower, and nothing is covered or crowded.",
+"two": 1,
+"third": "B - Three separated, fully visible, none blocking the central crystal formation.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1 A the sunflower\n2 A the sunflower\n3 A the sunflower\n4 A the sunflower\n5 A the sunflower"
+},
+"gate-t1": {
+"order": [
+3,
+1,
+4,
+0,
+2
+],
+"of": 1,
+"why": "B - Both are whole, spaced apart, each beside a wooden structure, and the gate stays mostly visible.",
+"two": 1,
+"third": "C - All three are fully visible and spaced apart, none overlapping.",
+"mirrored": [
+0,
+1,
+0,
+0,
+1
+],
+"faces": "1 A middle of the room\n2 B middle of the room\n3 A middle of the room\n4 A middle of the room\n5 B middle of the room"
+},
+"gate-t2": {
+"order": [
+3,
+1,
+4,
+0,
+2
+],
+"of": 1,
+"why": "B - Each stands beside a door, balanced left and right, both fully visible and covering neither other nor door.",
+"two": 1,
+"third": "C - All three are seen whole and none overlap, though the tauren stands before the door.",
+"mirrored": [
+0,
+1,
+1,
+1,
+1
+],
+"faces": "1B - wooden door\n2A - wooden door\n3B - wooden door\n4B - wooden door\n5B - wooden door"
+},
+"gate-t3": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both fully visible, woman by left torch, orc centered with open archway and torch clear.",
+"two": 1,
+"third": "B - All three are fully visible, the arch stays clear, and no one overlaps another.",
+"mirrored": [
+0,
+1,
+1,
+1,
+0
+],
+"faces": "1A, the middle of the room\n2A, the middle of the room\n3B, the wall torch\n4B, the wall torch\n5A, the wall torch and pillar"
+},
+"gate-t4": {
+"order": [
+3,
+1,
+4,
+0,
+2
+],
+"of": 1,
+"why": "B - Both are fully visible, spaced apart, and the central arch and doors stay open.",
+"two": 1,
+"third": "C - All three are fully visible and separated; only the dragonkin partly crosses the door.",
+"mirrored": [
+0,
+1,
+0,
+0,
+1
+],
+"faces": "1A - middle of room\n2B - middle of room\n3A - gold pillar and doorway\n4A - middle of room\n5B - brown door with gold handles"
+},
+"guild-hall-t1": {
+"order": [
+3,
+1,
+4,
+0,
+2
+],
+"of": 1,
+"why": "B - Both stand fully visible beside work stations, flanking the open center without blocking the banner.",
+"two": 1,
+"third": "C - All three are whole and apart, though the man stands before the banner's base.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1A, faces the drums and bench on the right\n2A, faces the barrels and table on the left\n3A, faces the apple table on the right\n4A, faces the bench with fur on the left\n5A, faces the barrel and table on the right"
+},
+"guild-hall-t1-below": {
+"order": [
+2,
+3,
+0,
+1,
+4
+],
+"of": 3,
+"why": "D - Both are fully visible, flank the fire evenly, and leave the fire and shields unobstructed.",
+"two": 1,
+"third": "A - Woman fully visible and fire unobstructed, though the two left figures overlap.",
+"mirrored": [
+0,
+1,
+1,
+0,
+0
+],
+"faces": "1 A bench and fire\n2 A table and bench\n3 B jug table and fire\n4 A chest and sack\n5 A fire and rocks"
+},
+"guild-hall-t2": {
+"order": [
+2,
+3,
+4,
+0,
+1
+],
+"of": 3,
+"why": "D - Both stand whole, flank the fireplace, and sit near work tables without covering each other.",
+"two": 1,
+"third": "C - Only C keeps all three separate and clear of the fireplace; A and B overlap two figures.",
+"mirrored": [
+0,
+1,
+0,
+1,
+1
+],
+"faces": "1A table and bench\n2A bench and fur\n3A table and bench\n4B fur and bench\n5B bench with fur"
+},
+"guild-hall-t2-below": {
+"order": [
+2,
+3,
+4,
+0,
+1
+],
+"of": 3,
+"why": "D - Both fully visible, flanking the fire evenly without covering it or crowding edges.",
+"two": 1,
+"third": "C - All three are visible, though the bull-man partly blocks the fire and nearly touches the woman.",
+"mirrored": [
+0,
+1,
+1,
+0,
+0
+],
+"faces": "1A \u2013 bench and fire\n2A \u2013 shelf of mugs\n3B \u2013 shelf of mugs\n4A \u2013 weapon rack\n5A \u2013 barrel and bench"
+},
+"guild-hall-t3": {
+"order": [
+2,
+3,
+0,
+1,
+4
+],
+"of": 3,
+"why": "D - Both stand whole, flanking the unobstructed table with balanced spacing.",
+"two": 1,
+"third": "A - Everyone is fully visible and the table is clear, though the two left figures hug.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1A: long table and bench\n2A: long table and benches\n3A: lectern and sideboard\n4A: long table and bench\n5A: long table with candelabras"
+},
+"guild-hall-t3-below": {
+"order": [
+2,
+3,
+4,
+0,
+1
+],
+"of": 3,
+"why": "D - Both figures are whole, balanced on opposite sides, and the tapestry and bench stay clear.",
+"two": 1,
+"third": "C - All three are fully visible; only the right pair nearly touches.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1A: the lectern with open book\n2B: the bench with candelabra\n3A: the shelf with treasure chests\n4A: the bench with candelabras\n5A: the shelf with treasure chests"
+},
+"guild-hall-t4": {
+"order": [
+2,
+3,
+4,
+0,
+1
+],
+"of": 3,
+"why": "D - Both fully visible, evenly spaced across the room, and neither hides the other or the table.",
+"two": 1,
+"third": "C - Two figures still touch, but C crowds them least; A and B show hugging pairs.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1A banquet table with flowers\n2B banquet table with flowers\n3A banquet table with flowers\n4A banquet table with flowers\n5A banquet table with flowers"
+},
+"guild-hall-t4-below": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both figures are fully visible, evenly spaced, standing before the table without blocking the centerpiece.",
+"two": 1,
+"third": "B - All three are whole and apart, though the purple-robed woman stands before the table.",
+"mirrored": [
+0,
+1,
+1,
+0,
+1
+],
+"faces": "1 A banquet table\n2 A banquet table\n3 B sideboard table\n4 A banquet table\n5 B banquet table"
+},
+"holiday-room-t1": {
+"order": [
+3,
+1,
+0,
+2,
+4
+],
+"of": 1,
+"why": "B - Both characters stand whole at either side, framing the hammock and windows without covering them.",
+"two": 1,
+"third": "A - All three are fully visible, though the orc nearly touches the bard.",
+"mirrored": [
+0,
+1,
+1,
+1,
+0
+],
+"faces": "1A: hammock\n2B: hammock with pillows\n3B: hammock with pillows\n4B: vase and flower shelf\n5A: fruit bowl on stump"
+},
+"holiday-room-t1-below": {
+"order": [
+3,
+1,
+2,
+0,
+4
+],
+"of": 1,
+"why": "B - Wolf reads by the hearth, bard stands left, and the sofa and rug stay uncovered.",
+"two": 1,
+"third": "B - All three are whole, the couch stays clear, and only the orc nearly touches the wolf.",
+"mirrored": [
+0,
+1,
+0,
+1,
+0
+],
+"faces": "1A - bench with cushions\n2A - plants and chest at right\n3A - plants, pot, and chest\n4B - logs and fishing rods\n5A - table and firewood basket"
+},
+"holiday-room-t2": {
+"order": [
+2,
+4,
+1,
+0,
+3
+],
+"of": 3,
+"why": "D - Both fully visible and spaced apart, standing by the tent and bed, leaving the arch and table clear.",
+"two": 1,
+"third": "B - All three visible; the orc only slightly overlaps the bard, and stands far from the wolf.",
+"mirrored": [
+1,
+1,
+1,
+0,
+1
+],
+"faces": "1B blue bed\n2B wooden table\n3B blue bed\n4A green couch\n5B green couch"
+},
+"holiday-room-t2-below": {
+"order": [
+2,
+3,
+4,
+0,
+1
+],
+"of": 3,
+"why": "D - Both fully visible, evenly spaced, and clear of the central table and lanterns.",
+"two": 1,
+"third": "C - Wolf stands clear and whole; the orc only partly overlaps the bard.",
+"mirrored": [
+0,
+1,
+0,
+0,
+1
+],
+"faces": "1 A, teapot table\n2 B, lamp and flower table\n3 A, bed\n4 A, teapot table\n5 B, lamp"
+},
+"holiday-room-t3": {
+"order": [
+2,
+3,
+1,
+0,
+4
+],
+"of": 3,
+"why": "D - Both are fully visible and spaced apart, leaving the gazebo and sofa uncovered.",
+"two": 1,
+"third": "B - Wolf and orc are fully visible, the bard is only slightly overlapped, and none blocks the sofa.",
+"mirrored": [
+0,
+1,
+0,
+1,
+0
+],
+"faces": "1A - lemon tree plants\n2A - plants and sofa\n3A - bookshelf and side table\n4B - cake table\n5A - yellow bench and stool"
+},
+"holiday-room-t3-below": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both figures are fully visible, evenly spaced, and leave the beach painting's center clear.",
+"two": 1,
+"third": "B - All three are fully visible; only the orc nearly touches the bard's arm.",
+"mirrored": [
+0,
+1,
+1,
+0,
+1
+],
+"faces": "1A - bench\n2B - bench chest\n3B - vase on shelf\n4A - plant and fire\n5B - coconut baskets"
+},
+"holiday-room-t4": {
+"order": [
+1,
+4,
+3,
+0,
+2
+],
+"of": 0,
+"why": "A - Both fully visible, the bed and archway stay uncovered, and each stands by furniture.",
+"two": 1,
+"third": "C - All three are whole, well separated, and the bed stays clear.",
+"mirrored": [
+1,
+0,
+1,
+0,
+1
+],
+"faces": "1B \u2013 fruit table\n2A \u2013 bed\n3B \u2013 fruit table\n4A \u2013 green sofa\n5B \u2013 lute on cabinet"
+},
+"holiday-room-t4-below": {
+"order": [
+2,
+3,
+0,
+1,
+4
+],
+"of": 3,
+"why": "D - Both whole, flanking the moon without covering it, and each stands by a room feature.",
+"two": 1,
+"third": "A - Bard stands clear and nobody blocks the moon; only the wolf is partly hidden.",
+"mirrored": [
+0,
+1,
+1,
+1,
+0
+],
+"faces": "1A sofa on right\n2A cake-laden table\n3B sofa on left\n4B fireplace with flower pot\n5A harp and tea table"
+},
+"hunter-s-lodge-t1": {
+"order": [
+1,
+4,
+0,
+2,
+3
+],
+"of": 0,
+"why": "A - Both figures are fully visible, each beside their work, with the hides and deer clear.",
+"two": 1,
+"third": "A - All three fully visible, clear gaps, and nobody blocks the stretched hide frame.",
+"mirrored": [
+1,
+0,
+0,
+0,
+0
+],
+"faces": "1A \u2013 stretched hide frame\n2A \u2013 stretched hide frame\n3A \u2013 stretched hide frame\n4A \u2013 stretched hide frame\n5A \u2013 stretched hide frame"
+},
+"hunter-s-lodge-t1-below": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both figures are fully visible, each beside its own rack or frame, with little overlap.",
+"two": 1,
+"third": "B - Three separate figures, none blocking the hide frame or each other.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1A: hide on frame\n2B: hide on frame\n3A: hide on frame\n4A: hide on frame\n5A: hide on frame"
+},
+"hunter-s-lodge-t2": {
+"order": [
+3,
+1,
+4,
+0,
+2
+],
+"of": 1,
+"why": "B - Both are spaced apart, each beside their task, with nothing covering the frame or deer.",
+"two": 1,
+"third": "C - All three are fully visible and spaced apart, though the red-haired woman overlaps the pelts' bottoms.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1 A: hide on frame\n2 A: hide on frame\n3 A: hide on frame\n4 A: hide on frame\n5 A: hide on frame"
+},
+"hunter-s-lodge-t2-below": {
+"order": [
+3,
+1,
+4,
+0,
+2
+],
+"of": 1,
+"why": "B - Both are fully visible, each beside their workstation, with nothing blocked and a balanced layout.",
+"two": 1,
+"third": "C - All three fully visible, spaced apart, none blocking the fish racks.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1A - the hide on the frame\n2A - the hide on the frame\n3A - the hide on the frame\n4A - the hide on the frame\n5A - the hide on the frame"
+},
+"hunter-s-lodge-t3": {
+"order": [
+4,
+0,
+1,
+2,
+3
+],
+"of": 1,
+"why": "B - Both workers are fully visible at their frames, uncrowded, with nothing blocking the hide or deer.",
+"two": 1,
+"third": "A - Everyone fully visible, reasonably spaced, and none blocking the fireplace hearth.",
+"mirrored": [
+1,
+0,
+0,
+0,
+0
+],
+"faces": "1A - the hide on the frame\n2A - the hide on the frame\n3A - the hide on the frame\n4A - the hide on the frame\n5A - the hide on the frame"
+},
+"hunter-s-lodge-t3-below": {
+"order": [
+4,
+3,
+2,
+0,
+1
+],
+"of": 0,
+"why": "A - Both figures are fully visible, each at their frame, with nothing overlapping.",
+"two": 1,
+"third": "C - All three are visible, the hooded figure stands apart, and the red-haired woman is behind the frame.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1A - the hide on the stretching frame\n2A - the hide on the stretching frame\n3A - the hide on the stretching frame\n4A - the hide on the stretching frame\n5A - the hide on the stretching frame"
+},
+"hunter-s-lodge-t4": {
+"order": [
+1,
+4,
+0,
+2,
+3
+],
+"of": 0,
+"why": "A - Both figures are whole, work at their own stations, and leave the bear and deer trophies visible.",
+"two": 1,
+"third": "A - All three are fully visible and separated; B and C hide or overlap someone.",
+"mirrored": [
+0,
+1,
+0,
+1,
+1
+],
+"faces": "1A \u2013 parchment drying frame\n2B \u2013 parchment drying frame\n3A \u2013 parchment drying frame\n4B \u2013 parchment drying frame\n5B \u2013 parchment drying frame"
+},
+"hunter-s-lodge-t4-below": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both figures are whole, each works a prop, and the frame sits centered without being covered.",
+"two": 1,
+"third": "B - All three are whole and the parchment is unblocked, though the woman nearly touches the man.",
+"mirrored": [
+0,
+1,
+1,
+0,
+1
+],
+"faces": "1A, frame with parchment\n2B, frame with parchment\n3B, frame with parchment\n4A, frame with parchment\n5B, frame with parchment"
+},
+"infirmary-t1": {
+"order": [
+1,
+4,
+2,
+0,
+3
+],
+"of": 0,
+"why": "A - Both figures are fully visible, clear of each other, and each is near the bowl, stool, or bed.",
+"two": 1,
+"third": "B - All three are fully visible, with more space between them than in A or C.",
+"mirrored": [
+0,
+0,
+0,
+1,
+1
+],
+"faces": "1A, table with food and jars\n2A, table with jars and plants\n3A, table with food and jars\n4B, bed with straw\n5B, bed with straw"
+},
+"infirmary-t1-below": {
+"order": [
+3,
+1,
+2,
+0,
+4
+],
+"of": 1,
+"why": "B - The woman works at the table, both figures are whole, and the fireplace stays uncovered.",
+"two": 1,
+"third": "B - The bearded man is partly hidden behind the orc, but the others stand apart.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1B basin and jug\n2B green plants\n3A white-flowered plant\n4A green plant\n5A plant box, white flowers"
+},
+"infirmary-t2": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both figures are whole, the fireplace stays clear, and nothing overlaps awkwardly.",
+"two": 1,
+"third": "B - Everyone is fully visible and separated, with the fireplace unobstructed.",
+"mirrored": [
+0,
+1,
+0,
+1,
+0
+],
+"faces": "1A - seated figure on stool\n2B - seated figure on stool\n3A - seated figure on stool\n4B - seated figure on stool\n5A - seated figure on stool"
+},
+"infirmary-t2-below": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both figures are fully visible and balanced, with the orc left and the pair centered, clear of the beds.",
+"two": 1,
+"third": "B - All three are clearly visible and mostly separated, with the bed area unobstructed.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1. A - the seated figure she is washing\n2. A - the seated figure she is washing\n3. A - the seated figure she is washing\n4. A - the seated figure she is washing\n5. A - the seated figure she is washing"
+},
+"infirmary-t3": {
+"order": [
+3,
+1,
+2,
+0,
+4
+],
+"of": 1,
+"why": "B - Both figures are fully visible, the center bench stays unobstructed, and the layout is balanced.",
+"two": 1,
+"third": "B - Woman and orc are whole and apart; shadow slightly overlaps bed edge; elf absent.",
+"mirrored": [
+0,
+1,
+1,
+0,
+0
+],
+"faces": "1A, the red bed at right\n2B, the red bed at left\n3B, the red bed at left\n4A, the red bed at right\n5A, the instrument cart at right"
+},
+"infirmary-t3-below": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both figures are fully visible, the pair stands clear of the beds and crystals, and the layout is balanced.",
+"two": 1,
+"third": "B - Orc and dwarf stay apart, all three are mostly visible, and the fireplace is largely unblocked.",
+"mirrored": [
+0,
+1,
+1,
+1,
+1
+],
+"faces": "1A seated figure on stool\n2A seated figure on stool\n3B seated figure on stool\n4B seated figure on stool\n5B seated figure on stool"
+},
+"infirmary-t4": {
+"order": [
+1,
+4,
+0,
+2,
+3
+],
+"of": 0,
+"why": "A - Both figures are fully visible, none overlap, each works at a station, and the composition is balanced.",
+"two": 1,
+"third": "A - All three visible, with the least crowding; only the silhouette slightly overlaps the bearded man.",
+"mirrored": [
+0,
+1,
+0,
+1,
+1
+],
+"faces": "1B \u2013 bench with bottles and scales\n2B \u2013 table with bottles and scales\n3A \u2013 seated figure and scales table\n4A \u2013 bed and seated figure\n5B \u2013 basin and bed"
+},
+"infirmary-t4-below": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Balanced: orc left, caregiver and seated figure center, statue and bed unobstructed.",
+"two": 1,
+"third": "B - Orc and bearded man are well separated; figures least crowded and mostly visible.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1 A - the seated figure on the stool\n2 A - the seated figure on the stool\n3 A - the seated figure on the stool\n4 A - the seated figure on the stool\n5 A - the seated figure on the stool"
+},
+"inn-t1": {
+"order": [
+2,
+3,
+0,
+1,
+4
+],
+"of": 3,
+"why": "D - Both figures are whole, and the central table and cauldron stay uncovered.",
+"two": 1,
+"third": "A - All three are whole, and the chest sits mostly behind the left man.",
+"mirrored": [
+0,
+1,
+1,
+0,
+0
+],
+"faces": "1A, table with mugs and bench\n2B, table with bread and jar\n3B, bench with bread and pitcher\n4A, table with apple bowl\n5A, table with bread and mug"
+},
+"inn-t1-below": {
+"order": [
+2,
+3,
+1,
+0,
+4
+],
+"of": 3,
+"why": "D - Both figures are fully visible, evenly spaced, and clear of the table and hearth.",
+"two": 1,
+"third": "B - Three spread apart, fully visible, and the man stands beside the chest.",
+"mirrored": [
+0,
+1,
+1,
+0,
+1
+],
+"faces": "1A - table and bench\n2B - table with mugs\n3B - bench in front\n4A - bench and table\n5B - lantern and plants"
+},
+"inn-t2": {
+"order": [
+2,
+3,
+0,
+1,
+4
+],
+"of": 3,
+"why": "D - Fireplace is unobstructed, all four figures are whole, and spacing is balanced.",
+"two": 1,
+"third": "A - All three fully visible, stove unobstructed, though the drummer nears the woman.",
+"mirrored": [
+0,
+1,
+1,
+0,
+1
+],
+"faces": "1A - bench by the fireplace\n2B - small table with plants\n3B - red bench cushion\n4A - bench beside the fireplace\n5B - the fireplace"
+},
+"inn-t2-below": {
+"order": [
+2,
+4,
+0,
+1,
+3
+],
+"of": 3,
+"why": "D - Both figures are fully visible, clearly separated, and standing beside the ladder and table without covering the hearth or bed.",
+"two": 1,
+"third": "A - All three are whole, the chest is mostly unblocked, though the orc slightly overlaps the drummer.",
+"mirrored": [
+0,
+1,
+0,
+1,
+1
+],
+"faces": "1A fireplace and tavern table\n2B fireplace and side table\n3A lantern table with patrons\n4B bed and basket\n5B bed with pillow"
+},
+"inn-t3": {
+"order": [
+2,
+4,
+1,
+0,
+3
+],
+"of": 3,
+"why": "D - Both characters are fully visible and well spaced, leaving the table, chests, and rug uncovered.",
+"two": 1,
+"third": "B - All three are whole, the drummer stands beside the chest, and none overlap.",
+"mirrored": [
+0,
+1,
+0,
+1,
+1
+],
+"faces": "1A, walking-stick stand\n2B, bench with boots\n3A, bench with boots\n4B, red and blue chests\n5B, table with jug"
+},
+"inn-t3-below": {
+"order": [
+2,
+4,
+0,
+1,
+3
+],
+"of": 3,
+"why": "D - Both figures stand whole, clear of the table and rug, and balanced on either side.",
+"two": 1,
+"third": "A-All three are fully visible, though the orc and man nearly touch.",
+"mirrored": [
+0,
+0,
+0,
+1,
+0
+],
+"faces": "1 A, umbrella stand and boots\n2 A, round rug and bench\n3 A, bookshelf and kettles\n4 B, dining table with food\n5 A, stove with fire"
+},
+"farm-t3": {
+"order": [
+3,
+1,
+4,
+0,
+2
+],
+"of": 1,
+"why": "B - Both are fully visible and spaced apart, leaving the well, barn, and fields unobstructed.",
+"two": 1,
+"third": "C - All three are fully visible and spaced apart, with nobody blocking the cabbage.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "The pictures show a farmer harvesting a cabbage in a field, not a fort room, so I'm matching the cabbage to the facing direction.\n\n1 A cabbage\n2 A cabbage\n3 A cabbage\n4 A cabbage\n5 A cabbage"
+},
+"inn-t4": {
+"order": [
+4,
+0,
+2,
+1,
+3
+],
+"of": 1,
+"why": "B - Both stand whole and apart, clear of the fireplace, each beside furniture.",
+"two": 1,
+"third": "B - Three are spread apart with clear gaps, and only the boy is partly hidden.",
+"mirrored": [
+1,
+0,
+0,
+1,
+1
+],
+"faces": "1 B, flower side table\n2 A, flower side table\n3 A, sofa with cushions\n4 B, tea cart with wine\n5 B, tea table with fruit"
+},
+"inn-t4-below": {
+"order": [
+3,
+1,
+2,
+0,
+4
+],
+"of": 1,
+"why": "B - Fireplace stays uncovered; both figures are whole, at the edges, not overlapping.",
+"two": 1,
+"third": "B - Apart from each other and clear of the fireplace; only the boy is partly shadowed.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1A, red armchair\n1B, left sofa\n2B, red armchair\n3A, serving cart\n4A, red armchair\n5A, wine cart"
+},
+"kitchen-t1": {
+"order": [
+1,
+4,
+0,
+2,
+3
+],
+"of": 0,
+"why": "A - Both figures are whole, each at a station, with the cauldron and vegetables mostly visible.",
+"two": 1,
+"third": "A - All three fully visible; the old man stands clear of the orc and blocks no hearth.",
+"mirrored": [
+1,
+0,
+1,
+0,
+1
+],
+"faces": "1B, carrot bench\n2A, garlic basket\n3B, carrot bench\n4A, cauldron\n5B, cauldron fire"
+},
+"kitchen-t1-below": {
+"order": [
+3,
+1,
+2,
+0,
+4
+],
+"of": 1,
+"why": "B - Both figures are fully visible, each at a workstation, and the cauldron and fire stay unblocked.",
+"two": 1,
+"third": "B - Nobody blocks the cauldron; only the old man and woman nearly touch.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1A: cauldron and fire\n2A: cauldron and fire\n3A: bench with garlic and tomatoes\n4A: cauldron and fire\n5A: bench with bowls and sacks"
+},
+"kitchen-t2": {
+"order": [
+3,
+1,
+0,
+2,
+4
+],
+"of": 1,
+"why": "B - Figures stand at opposite edges, leaving the fireplace and roast fully visible and unobstructed.",
+"two": 1,
+"third": "A - Nobody blocks the hearth; only the orc and old man crowd together.",
+"mirrored": [
+0,
+1,
+1,
+0,
+1
+],
+"faces": "1A, bench with meat and garlic\n2A, roasting pig and fire\n3B, roasting pig and fire\n4A, bench with meat and garlic\n5B, cauldron pots by the fire"
+},
+"kitchen-t2-below": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both figures are whole, each at a workstation, balanced, and neither blocks the fire or each other.",
+"two": 1,
+"third": "B - All three are fully visible, evenly spaced, and none overlaps or blocks the stove.",
+"mirrored": [
+0,
+1,
+1,
+1,
+1
+],
+"faces": "1 B: cauldron over the hearth fire\n2 A: vegetable bench on left\n3 B: vegetable bench on left\n4 B: cauldron over the hearth fire\n5 B: copper pot bench on left"
+},
+"kitchen-t3": {
+"order": [
+4,
+0,
+3,
+1,
+2
+],
+"of": 1,
+"why": "B - Both figures are fully visible and separated, at stove and cutting board, with ovens and shelves unobstructed.",
+"two": 1,
+"third": "C - All three are whole, none overlap, and none stands before the ovens.",
+"mirrored": [
+1,
+0,
+0,
+1,
+1
+],
+"faces": "1. A - cooking pot and stove\n2. A - cooking pot and stove\n3. A - cooking pot and stove\n4. B - cooking pot and stove\n5. B - cooking pot and stove"
+},
+"kitchen-t3-below": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both figures stand whole at their work, with the stove, pan, and bread display all clearly visible.",
+"two": 1,
+"third": "B - Three figures are fully visible, with clear gaps between them and none standing in front of the bread.",
+"mirrored": [
+0,
+1,
+0,
+0,
+1
+],
+"faces": "1A - cooking pan on stove\n2B - cooking pan on stove\n3A - cooking pan on stove\n4A - cooking pan on stove\n5B - cooking pan on stove"
+},
+"kitchen-t4": {
+"order": [
+3,
+1,
+2,
+0,
+4
+],
+"of": 1,
+"why": "B - Both figures stand whole at their stations, and the fireplace and roasts stay fully unobstructed.",
+"two": 1,
+"third": "B - Fireplace stays unobstructed, all three are whole, and spacing is most open.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1A, the stove\n2A, the fire\n3A, the stove\n4A, the stove\n5A, the stove"
+},
+"kitchen-t4-below": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both characters are fully visible, evenly spaced, with the table, pan, and stove unobstructed.",
+"two": 1,
+"third": "B - Woman and man sit at separate edges, none overlapping, all fully visible.",
+"mirrored": [
+0,
+1,
+1,
+0,
+0
+],
+"faces": "1A stove fire and pan\n2A counter with meat and garlic\n3B meat counter with garlic\n4A stove fire and vegetable basket\n5A stove fire and fruit crate"
+},
+"laundry-t1": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both figures are fully visible, the frame is unobstructed, and the composition is balanced.",
+"two": 1,
+"third": "B - Only B keeps all three whole and apart; A crowds wolf and cat together.",
+"mirrored": [
+0,
+1,
+1,
+0,
+1
+],
+"faces": "1 A: cloth frame\n2 B: cloth frame\n3 B: cloth frame\n4 A: cloth frame\n5 B: cloth frame"
+},
+"laundry-t1-below": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both figures fully visible, evenly spaced, with the parchment frame clear at center.",
+"two": 1,
+"third": "B - All three are fully visible, spaced apart, and none blocks the hanging laundry.",
+"mirrored": [
+0,
+1,
+1,
+0,
+1
+],
+"faces": "1A - cloth frame\n2A - cloth frame\n3B - cloth frame\n4A - cloth frame\n5B - cloth frame"
+},
+"laundry-t2": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both fully visible, each beside their work, evenly spaced, nothing covered or overlapping.",
+"two": 1,
+"third": "B - All three are fully visible, with clear gaps between them and no one blocking the tub.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1A drying frame with cloth\n2A drying frame with cloth\n3A drying frame with cloth\n4A drying frame with cloth\n5A drying frame with cloth"
+},
+"laundry-t2-below": {
+"order": [
+3,
+1,
+4,
+0,
+2
+],
+"of": 1,
+"why": "B - Both fully visible, wolf by the mangle, man at the cloth, nothing blocks the cloth.",
+"two": 1,
+"third": "C - All three fully visible, the girl stands apart, and nothing blocks the drying frame.",
+"mirrored": [
+0,
+1,
+0,
+1,
+1
+],
+"faces": "1A - hide stretching frame\n2B - hide stretching frame\n3A - hide stretching frame\n4B - fire and hide frame\n5B - hide stretching frame"
+},
+"laundry-t3": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both figures are whole, evenly spaced, and the parchment frame is fully visible and uncovered.",
+"two": 1,
+"third": "B - Three separated, fully visible, none overlapping; the laundry line stays clear.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1 A, the parchment frame\n2 A, the parchment frame\n3 A, the parchment frame\n4 A, the parchment frame\n5 A, the parchment frame"
+},
+"laundry-t3-below": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both figures are fully visible, the parchment frame is unobstructed, and the wolf balances the boy.",
+"two": 1,
+"third": "B - All three fully visible and spaced apart, with the stove mostly unobstructed.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1. A - the parchment frame\n2. A - the parchment frame\n3. A - the parchment frame\n4. A - the parchment frame\n5. A - the parchment frame"
+},
+"laundry-t4": {
+"order": [
+4,
+0,
+1,
+2,
+3
+],
+"of": 1,
+"why": "B - Both figures are whole, with clear space between them, and the parchment rack stays fully visible.",
+"two": 1,
+"third": "A - All three are fully visible, and the girl stands clear of the easel, though close to the wolf.",
+"mirrored": [
+1,
+0,
+0,
+0,
+0
+],
+"faces": "1A - the cloth frame\n2A - the cloth frame\n3A - the cloth frame\n4A - the cloth frame\n5A - the cloth frame"
+},
+"laundry-t4-below": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both fully visible; the man works at the scroll without hiding it, and the wolf stands clear.",
+"two": 1,
+"third": "B - All three are fully visible, and no one overlaps the wolf or blocks the central golden roller.",
+"mirrored": [
+0,
+1,
+0,
+1,
+1
+],
+"faces": "1A - cloth frame\n2A - cloth frame\n3A - cloth frame\n4B - cloth frame\n5B - cloth frame"
+},
+"library-t1": {
+"order": [
+2,
+3,
+4,
+0,
+1
+],
+"of": 3,
+"why": "D - Both figures are fully visible, the man stands by the scroll cabinet he works with, and nothing blocks the desk.",
+"two": 1,
+"third": "C - All three are whole and mostly spaced, though the dragon stands before the desk.",
+"mirrored": [
+0,
+1,
+1,
+0,
+1
+],
+"faces": "1A: scroll cabinet\n2A: scroll cabinet\n3B: scroll cabinet\n4A: scroll cabinet\n5B: scroll cabinet"
+},
+"library-t1-below": {
+"order": [
+2,
+3,
+1,
+0,
+4
+],
+"of": 3,
+"why": "D - Both figures are fully visible, the open book stays uncovered in the center, and each stands beside a relevant object.",
+"two": 1,
+"third": "B - All three fully visible; the flag girl stands apart, though the old man and horned figure touch.",
+"mirrored": [
+0,
+1,
+0,
+1,
+0
+],
+"faces": "1 A, the scroll shelf\n2 B, the scroll shelf\n3 A, the scroll shelf\n4 B, the desk with lamp\n5 A, the scroll shelf"
+},
+"library-t2": {
+"order": [
+2,
+3,
+4,
+0,
+1
+],
+"of": 3,
+"why": "D-Both stand beside their work items, with balanced spacing, nothing covered, and both figures whole.",
+"two": 1,
+"third": "C - All three are fully visible, reasonably spaced, and none blocks the bookshelves.",
+"mirrored": [
+0,
+1,
+1,
+0,
+0
+],
+"faces": "1. A - scroll cabinet\n2. A - scroll cabinet\n3. B - scroll cabinet\n4. A - candle desk\n5. A - cushioned bench"
+},
+"library-t2-below": {
+"order": [
+3,
+1,
+0,
+2,
+4
+],
+"of": 1,
+"why": "B - Both stand whole at the room's edges, with the pillar and lantern left unobstructed in the center.",
+"two": 1,
+"third": "A - Nobody is close or before the bookshelf, but the elder is missing.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1A \u2013 scroll shelf\n2B \u2013 scroll shelf\n3A \u2013 scroll shelf\n4A \u2013 scroll shelf\n5A \u2013 scroll shelf"
+},
+"library-t3": {
+"order": [
+4,
+0,
+1,
+2,
+3
+],
+"of": 2,
+"why": "C - Both are fully visible, the scroll cabinet sits evenly between them, and neither covers the key items.",
+"two": 1,
+"third": "A - Girl stands apart; only the old man and dragon nearly touch, and all are visible.",
+"mirrored": [
+0,
+1,
+1,
+0,
+1
+],
+"faces": "1A scroll shelf\n2A scroll shelf\n3B scroll shelf\n4A scroll shelf\n5B scroll shelf"
+},
+"library-t3-below": {
+"order": [
+3,
+1,
+4,
+0,
+2
+],
+"of": 1,
+"why": "B - Table fully visible, scholar beside scroll cabinet, both whole and uncovered, balanced layout.",
+"two": 1,
+"third": "C - All three stand whole and apart, with no one overlapping another.",
+"mirrored": [
+0,
+1,
+1,
+0,
+0
+],
+"faces": "1A shelf of scrolls\n2A shelf of scrolls\n3B desk with books and scrolls\n4A shelf of scrolls\n5A shelf of scrolls"
+},
+"library-t4": {
+"order": [
+3,
+1,
+2,
+0,
+4
+],
+"of": 1,
+"why": "B - Both figures stand whole beside work items, and the globe stays fully unobstructed in the center.",
+"two": 1,
+"third": "B - Everyone is whole and the globe is unblocked; dragon and girl nearly touch.",
+"mirrored": [
+0,
+1,
+1,
+0,
+0
+],
+"faces": "1A, scroll bookshelf\n2A, scroll bookshelf\n3B, telescope on tripod\n4A, scroll bookshelf\n5A, scroll bookshelf"
+},
+"library-t4-below": {
+"order": [
+3,
+1,
+4,
+0,
+2
+],
+"of": 1,
+"why": "B - Both flank the central scroll cabinet, whole and uncovered, balancing the composition across the room.",
+"two": 1,
+"third": "C - All three are fully visible, though the dragon-kin stands before the carpet.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1 A, bookshelf\n2 A, bookshelf\n3 A, bookshelf\n4 A, bookshelf\n5 A, bookshelf"
+},
+"mage-tower-t1": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both figures are fully visible, flank the blue jar evenly, and each stands beside a matching prop.",
+"two": 1,
+"third": "B - All three fully visible and spaced apart; the rogue stands isolated at far right.",
+"mirrored": [
+0,
+1,
+0,
+1,
+0
+],
+"faces": "1A - cauldron and fire\n2B - cauldron and fire\n3A - cauldron and fire\n4B - bottle-covered worktable\n5A - wooden cabinet with drawers"
+},
+"mage-tower-t1-below": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both figures are fully visible, balanced, near their work, and don't hide the large jar.",
+"two": 1,
+"third": "**B** - All three are fully visible, with clear gaps between the witch, ogre, and warrior.",
+"mirrored": [
+0,
+1,
+1,
+0,
+1
+],
+"faces": "1B cauldron\n2A crystal stand\n3B jarred shelf\n4A cauldron\n5B jarred shelf"
+},
+"mage-tower-t2": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both whole, balanced left and center, clear of fire orb and circle.",
+"two": 1,
+"third": "B - All three are whole and well spaced, and the fighter stands clear of the magic circle.",
+"mirrored": [
+0,
+1,
+1,
+1,
+0
+],
+"faces": "1A cauldron and fire\n2A cauldron and fire\n3B cauldron and fire\n4B cauldron and fire\n5A cauldron and fire"
+},
+"mage-tower-t2-below": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both figures are fully visible, balanced, beside the cauldron and potion without covering them.",
+"two": 1,
+"third": "B - All three are whole, spaced apart, and none stands in front of the cauldron.",
+"mirrored": [
+0,
+1,
+1,
+0,
+1
+],
+"faces": "1A - the cauldron and fire\n2B - the cauldron and fire\n3B - the cauldron and fire\n4A - the cauldron and fire\n5B - the cauldron and fire"
+},
+"mage-tower-t3": {
+"order": [
+2,
+3,
+1,
+0,
+4
+],
+"of": 3,
+"why": "D - Both figures stand whole at opposite sides, beside the jar and cauldron, with the central magic circle unobstructed.",
+"two": 1,
+"third": "B - All three are fully visible, spaced apart, and none stands in front of the central cauldron.",
+"mirrored": [
+0,
+1,
+1,
+0,
+1
+],
+"faces": "1B, cauldron and fire\n2B, crystal orb on bench\n3B, crystal orb on shelf\n4A, celestial globe on stand\n5B, open book on lectern"
+},
+"mage-tower-t3-below": {
+"order": [
+2,
+3,
+1,
+0,
+4
+],
+"of": 3,
+"why": "D - Both figures are fully visible and spaced apart, leaving the pool, jar, and central decor uncovered.",
+"two": 1,
+"third": "B - Nobody overlaps the central pool, and the witch, ogre, and warrior are spaced apart and fully visible.",
+"mirrored": [
+0,
+1,
+1,
+0,
+1
+],
+"faces": "1B, cauldron\n2A, cauldron\n3B, cauldron\n4A, cauldron\n5B, cauldron"
+},
+"mage-tower-t4": {
+"order": [
+3,
+1,
+0,
+2,
+4
+],
+"of": 1,
+"why": "B - Ogre at cauldron, sorceress at potion jar, both whole, jars mostly unobstructed.",
+"two": 1,
+"third": "A - Each figure is whole and clear of the others, with the jars unobstructed behind them.",
+"mirrored": [
+0,
+1,
+0,
+1,
+1
+],
+"faces": "1A, the cauldron fire\n2A, the blazing fireplace\n3A, the blazing fireplace\n4B, the bookshelves\n5B, the staff rack"
+},
+"mage-tower-t4-below": {
+"order": [
+3,
+1,
+0,
+2,
+4
+],
+"of": 1,
+"why": "B - Both figures are fully visible, the central star and rings stay uncovered, and the pair is evenly spaced.",
+"two": 1,
+"third": "A - All three stand whole, apart, and nobody blocks the central altar.",
+"mirrored": [
+0,
+1,
+0,
+0,
+1
+],
+"faces": "1 A, the cauldron fire\n2 B, the standing brazier fire\n3 A, the standing brazier fire\n4 A, the round bench table\n5 B, the shelves of bottles"
+},
+"mail-room-t1": {
+"order": [
+1,
+4,
+2,
+0,
+3
+],
+"of": 0,
+"why": "A - Both figures stand whole on the floor, clear of the desk, plant, and pigeon house.",
+"two": 1,
+"third": "B - All three are mostly visible, though the woman and orc still crowd each other.",
+"mirrored": [
+1,
+0,
+0,
+0,
+0
+],
+"faces": "1B, gold sack\n2A, pigeon shelf\n3A, pigeon shelf\n4A, writing desk\n5A, writing desk"
+},
+"mail-room-t1-below": {
+"order": [
+3,
+1,
+0,
+2,
+4
+],
+"of": 1,
+"why": "B - Reader stands by the writing desk, bard by the door, both whole, shelves unobstructed.",
+"two": 1,
+"third": "A - Each figure is fully visible, and the wolf stands apart from the others.",
+"mirrored": [
+0,
+1,
+0,
+1,
+0
+],
+"faces": "1B: fire and chest\n2A: candle and table\n3A: table with candle\n4B: fire and chest\n5A: stool and table"
+},
+"mail-room-t2": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both characters are fully visible, balanced, and stand clear of the letter wall and counter.",
+"two": 1,
+"third": "B - All three are fully visible, the wolf stands clear, and the orc only brushes the bard.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1A - bench with letters and baskets\n2B - fireplace stove on the right\n3A - wood stove with fire\n4A - desk with stamp and letters\n5A - desk with red stamp"
+},
+"mail-room-t2-below": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both figures are fully visible, the blue cart and letter sacks stay unblocked, and neither covers the other.",
+"two": 1,
+"third": "B - All three are fully visible; only the orc's mirror slightly overlaps the bard's hair.",
+"mirrored": [
+0,
+1,
+0,
+1,
+0
+],
+"faces": "1: A, the fire\n2: B, the bench\n3: A, the yarn bench\n4: B, the paper shelf\n5: A, the bench"
+},
+"mail-room-t3": {
+"order": [
+3,
+1,
+0,
+2,
+4
+],
+"of": 1,
+"why": "B - Both fully visible; open door and mail pile unobstructed; each stands by props.",
+"two": 1,
+"third": "A - Nobody blocks the letter pile, but the orc and bard crowd together.",
+"mirrored": [
+0,
+1,
+0,
+1,
+0
+],
+"faces": "1 A quill and inkwell table\n2 A letter pile\n3 A letter cart\n4 B lantern and chests\n5 A shelf of letters"
+},
+"mail-room-t3-below": {
+"order": [
+3,
+1,
+2,
+0,
+4
+],
+"of": 1,
+"why": "B - Both characters are whole and spaced apart, leaving the letter pile and fireplace visible.",
+"two": 1,
+"third": "B - Woman and wolf stand clear, orc partly hidden behind wolf, none before the letters.",
+"mirrored": [
+0,
+1,
+0,
+1,
+0
+],
+"faces": "1A, shelf with jars\n2B, wooden desk with candles\n3A, desk with candles\n4B, fireplace\n5A, desk with stool"
+},
+"mail-room-t4": {
+"order": [
+2,
+3,
+1,
+0,
+4
+],
+"of": 3,
+"why": "D - Both are whole, on opposite sides, leaving the central dove-and-letter window uncovered.",
+"two": 1,
+"third": "B - Wolf and orc are clear of each other; only the bard's edge is slightly overlapped.",
+"mirrored": [
+0,
+1,
+0,
+1,
+0
+],
+"faces": "1 A, inkwell and quill\n2 A, golden horn on counter\n3 A, bell and candle on counter\n4 B, inkwell and quill on desk\n5 A, silver bell on desk"
+},
+"mail-room-t4-below": {
+"order": [
+3,
+1,
+4,
+0,
+2
+],
+"of": 1,
+"why": "B - Both characters are fully visible and spaced apart, leaving the writing desk, quill, and inkwell unobstructed.",
+"two": 1,
+"third": "C - Everyone stays visible, though the orc nearly touches the wolf and stands before the table.",
+"mirrored": [
+0,
+1,
+1,
+1,
+0
+],
+"faces": "1A tea table on right\n2A fireplace on right\n3B fireplace on right\n4B fireplace on left\n5A tea table on left"
+},
+"market-t1": {
+"order": [
+4,
+1,
+2,
+0,
+3
+],
+"of": 0,
+"why": "A - Both figures are whole, spaced apart, and leave the produce stall mostly visible.",
+"two": 1,
+"third": "B - All three are fully visible, none hidden, and the produce stall stays mostly unblocked.",
+"mirrored": [
+0,
+0,
+1,
+1,
+1
+],
+"faces": "1A - market stalls behind him\n2A - wooden cart and barrels\n3B - barrels and wooden crates\n4B - pumpkin and carrot stall\n5B - pumpkin and vegetable stall\n\nThese are low-confidence picks. The scenes show a market, not a fort room, and the figures face the viewer in both pictures, so the mirrored versions differ mainly in which side the hammer is on."
+},
+"market-t1-below": {
+"order": [
+4,
+2,
+3,
+0,
+1
+],
+"of": 2,
+"why": "C - Both figures are whole, stand apart without overlapping, and leave the market stalls uncovered.",
+"two": 1,
+"third": "C - All three are fully visible and separated, with no one overlapping another.",
+"mirrored": [
+1,
+0,
+1,
+0,
+0
+],
+"faces": "1B - middle of room\n2A - small wooden post\n3B - middle of room\n4A - vegetable stall on left\n5A - tomato and cabbage stall"
+},
+"market-t2": {
+"order": [
+3,
+2,
+4,
+0,
+1
+],
+"of": 3,
+"why": "D - Both fully visible, side by side, balanced centrally, clear of the spice stall and rugs.",
+"two": 1,
+"third": "C - All three are fully visible, and the woman stands apart from the others.",
+"mirrored": [
+1,
+1,
+1,
+0,
+0
+],
+"faces": "1 B, market stalls in background\n2 B, pot and basket shelf\n3 B, jars and barrels on right\n4 A, chests and crates on left\n5 A, spice stall with baskets"
+},
+"market-t2-below": {
+"order": [
+2,
+3,
+0,
+1,
+4
+],
+"of": 3,
+"why": "D - Both flank the well with whole figures, balanced spacing, and nothing blocking it.",
+"two": 1,
+"third": "A - All whole and clear of the well; only slight overlap between horned figure and woman.",
+"mirrored": [
+0,
+1,
+0,
+1,
+0
+],
+"faces": "1A - the fire on the left\n2B - the spice pots and well on the left\n3A - the well and spice sacks on the left\n4B - the lavender planter on the right\n5A - the well and spice sacks on the left"
+},
+"market-t3": {
+"order": [
+2,
+4,
+0,
+1,
+3
+],
+"of": 3,
+"why": "D - Balanced pair flanking the stall; both whole, with the meat and fruit display clear.",
+"two": 1,
+"third": "A - Woman stands clear; man and beast overlap only slightly, all largely visible.",
+"mirrored": [
+0,
+1,
+0,
+1,
+0
+],
+"faces": "1B - scale and market stall\n2B - counter with barrels\n3A - shelves of goods\n4B - potion and jar counter\n5A - jars and fruit counter"
+},
+"market-t3-below": {
+"order": [
+3,
+1,
+4,
+0,
+2
+],
+"of": 1,
+"why": "B - Both stand whole on open floor at opposite edges, leaving every shop front uncovered.",
+"two": 1,
+"third": "C - All three are whole and spaced apart; only the back stalls are partly covered.",
+"mirrored": [
+0,
+1,
+1,
+0,
+1
+],
+"faces": "1B red meat stall\n2A cloth and armor shelves\n3B wooden counter with chest\n4A golden balance scales\n5B wooden counter with scales"
+},
+"market-t4": {
+"order": [
+2,
+3,
+4,
+0,
+1
+],
+"of": 3,
+"why": "D - Both stand whole, balanced on either side, and neither covers the central rose window.",
+"two": 1,
+"third": "C - Everyone is fully visible, and the woman stands apart from the other two.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1 B, flower vase and armor display\n2 A, bottle shelves on left\n3 A, bottle shelf on left\n4 A, display case on left\n5 A, flowers and blue vases on left"
+},
+"market-t4-below": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both characters are whole, evenly spaced, and beside props without covering the central tent.",
+"two": 1,
+"third": "B - All three are fully visible, evenly spaced, and none overlap or crowd each other.",
+"mirrored": [
+0,
+1,
+1,
+0,
+1
+],
+"faces": "1A - treasure chests\n2A - draped couch on left\n3B - perfume table on right\n4A - treasure chests on left\n5B - fire brazier on right"
+},
+"mess-hall-t1": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both fully visible, balanced left and right, neither blocking the table, ham, or hearth.",
+"two": 1,
+"third": "B - Three figures are spread apart, whole, and none blocks the table or food.",
+"mirrored": [
+0,
+1,
+1,
+1,
+1
+],
+"faces": "1B, fire in oven\n2B, bread on table\n3B, roast on tray\n4B, fire in oven\n5B, bread on table"
+},
+"mess-hall-t1-below": {
+"order": [
+4,
+3,
+0,
+1,
+2
+],
+"of": 0,
+"why": "A - Both are fully visible, the scene is balanced, and neither blocks the hearth or roast.",
+"two": 1,
+"third": "A - All three are fully visible, none overlap, and nobody blocks the fireplace.",
+"mirrored": [
+0,
+1,
+0,
+1,
+1
+],
+"faces": "1A: no. 1B: bread bench\n2B: bread on the bench\n3A: roast on the tray\n4B: roast on the tray\n5B: cheese and bread bench"
+},
+"mess-hall-t2": {
+"order": [
+3,
+2,
+0,
+1,
+4
+],
+"of": 3,
+"why": "D - Both characters are fully visible, the roast table is central and uncovered, and the pair balances across the frame.",
+"two": 1,
+"third": "A - All three are fully visible, with fewer overlaps and the fireplace kept clear.",
+"mirrored": [
+0,
+1,
+1,
+1,
+0
+],
+"faces": "1 A roast on the stand\n2 B roast on the stand\n3 B roast on the stand\n4 B roast on the stand\n5 A roast on the stand"
+},
+"mess-hall-t2-below": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both figures are fully visible, neither blocks the other, and the roast and fireplace stay clear.",
+"two": 1,
+"third": "B - All three are whole and spaced apart, leaving the roast and fireplace unobstructed.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1 A \u2014 roast on platter\n2 B \u2014 roast on platter\n3 A \u2014 roast on platter\n4 A \u2014 roast on platter\n5 A \u2014 roast on platter"
+},
+"mess-hall-t3": {
+"order": [
+2,
+3,
+0,
+1,
+4
+],
+"of": 3,
+"why": "D - Both figures are whole, spaced evenly on either side, leaving the central feast table and roast unobstructed.",
+"two": 1,
+"third": "A-Elf sits far left, only brushing the man, and the feast table stays unobstructed.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1 A the roast on the table\n2 A the roast on its stand\n3 A the roast on its stand\n4 A the roast on the table\n5 A the roast on its stand"
+},
+"mess-hall-t3-below": {
+"order": [
+2,
+3,
+1,
+0,
+4
+],
+"of": 3,
+"why": "D - Both figures are whole, spaced evenly, and neither covers the roast tray or the other.",
+"two": 1,
+"third": "B - All three fully visible, the man well apart, though the elf sits before the roast.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1 A roast on serving plate\n2 A roast on serving plate\n3 A roast on serving plate\n4 A roast on serving plate\n5 A roast on serving plate"
+},
+"mess-hall-t4": {
+"order": [
+2,
+3,
+4,
+0,
+1
+],
+"of": 3,
+"why": "D - Both fully visible, balanced left and right, chef beside the roast, nothing covered.",
+"two": 1,
+"third": "C - Everyone fully visible; elf clear of the man, only brushing the wolf's legs.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1 A roast turkey on pedestal table\n2 A roast turkey on pedestal table\n3 A roast turkey on pedestal table\n4 A roast turkey on pedestal table\n5 A roast turkey on pedestal table"
+},
+"mess-hall-t4-below": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both figures stand whole, clear of each other, and the central roast stays fully visible.",
+"two": 1,
+"third": "B - All three are fully visible, well spaced, and none crowd each other or block the feast.",
+"mirrored": [
+0,
+1,
+0,
+1,
+1
+],
+"faces": "1 B the roast on platter\n2 A the roast on platter\n3 A the roast on platter\n4 B the roast on platter\n5 B the roast on platter"
+},
+"mine-t1": {
+"order": [
+2,
+3,
+0,
+1,
+4
+],
+"of": 3,
+"why": "D - Both are fully visible and evenly spaced, each beside ore or rock, without blocking the glowing veins.",
+"two": 1,
+"third": "A - Nobody blocks the glowing lava, all three are visible, and the overlap is least.",
+"mirrored": [
+0,
+1,
+0,
+1,
+1
+],
+"faces": "1A bench with mug\n2B rock pile\n3A rock pile\n4B candle table\n5B rock pile"
+},
+"mine-t2": {
+"order": [
+2,
+3,
+0,
+1,
+4
+],
+"of": 3,
+"why": "D - Both figures are fully visible, evenly spaced, each beside ore or an ingot, and uncovered.",
+"two": 1,
+"third": "A - Right miner stands apart and the crystal is unobstructed, though the left pair overlaps.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1 A \u2013 tool rack to the right\n2 B \u2013 workbench with helmets\n3 A \u2013 workbench with helmets\n4 A \u2013 tool rack to the right\n5 A \u2013 workbench to the right"
+},
+"mine-t3": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both workers are fully visible, evenly spaced, and neither blocks the ore bucket or well.",
+"two": 1,
+"third": "B - All three are fully visible, separated, and none blocks the hoist basket.",
+"mirrored": [
+0,
+1,
+1,
+1,
+1
+],
+"faces": "1 B: barrels and ore crate\n2 A: lantern and ore basin\n3 B: lantern and crate\n4 B: leaning pickaxe and shovel\n5 B: ore cart with red ore"
+},
+"mine-t4": {
+"order": [
+3,
+2,
+4,
+0,
+1
+],
+"of": 3,
+"why": "D - Both figures are whole and clear of each other, and the gem display stays unobstructed behind them.",
+"two": 1,
+"third": "C - Woman stands fully clear, with less overlap and no one blocking the ore.",
+"mirrored": [
+0,
+0,
+0,
+0,
+0
+],
+"faces": "1 A the ore rock\n2 A the ore rock\n3 A the ore rock\n4 A the ore rock\n5 A the ore rock"
+},
+"museum-t1": {
+"order": [
+2,
+3,
+1,
+0,
+4
+],
+"of": 3,
+"why": "D - Both whole, at their workstations, balanced spacing, bone left unobstructed.",
+"two": 1,
+"third": "B - Three figures are mostly whole and spaced apart; only the lantern figure overlaps the bone.",
+"mirrored": [
+0,
+1,
+0,
+1,
+0
+],
+"faces": "1A, gem crate\n2A, workbench with scrolls\n3A, gem crate\n4B, coral plant and nest\n5A, treasure table with coins"
+},
+"museum-t1-below": {
+"order": [
+2,
+3,
+1,
+0,
+4
+],
+"of": 3,
+"why": "D - Both are fully visible, balanced, and at work spots without covering the skeleton or the gem crate.",
+"two": 1,
+"third": "B - All three fully visible and mostly spaced apart, with none blocking the treasure chest.",
+"mirrored": [
+0,
+1,
+1,
+1,
+0
+],
+"faces": "1A crystal crate\n2A candle table\n3B candle table\n4B green crystal pedestal\n5A crystal table"
+},
+"museum-t2": {
+"order": [
+2,
+3,
+1,
+0,
+4
+],
+"of": 3,
+"why": "D - Both are fully visible, evenly spaced, working at the gem crate without hiding the tooth.",
+"two": 1,
+"third": "B - Everyone is fully visible and the tooth exhibit is clear, though the horned and dark figures nearly touch.",
+"mirrored": [
+0,
+1,
+1,
+0,
+0
+],
+"faces": "1A: crate of crystals\n2B: crate of crystals\n3B: crate of crystals\n4A: crate of crystals\n5A: crate of crystals"
+},
+"museum-t2-below": {
+"order": [
+2,
+3,
+1,
+0,
+4
+],
+"of": 3,
+"why": "D - Both are fully visible, evenly spaced, and neither blocks the central statue; each stands beside a work item.",
+"two": 1,
+"third": "B - All three are whole, mostly separated, and none block the central bust.",
+"mirrored": [
+0,
+1,
+1,
+1,
+0
+],
+"faces": "1B: fire brazier and treasure chest\n2A: gem display counter with scholars\n3B: glowing display counter with scholar\n4B: open treasure chest and fire\n5A: glass dome with blue crystal"
+},
+"museum-t3": {
+"order": [
+2,
+3,
+1,
+0,
+4
+],
+"of": 3,
+"why": "D - Man and woman stand at opposite sides, fully visible, with the golden statue left unobstructed in the center.",
+"two": 1,
+"third": "B - All three are whole, spaced apart, and none stands in front of the golden statue.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1A crate of gems\n2A crate of gems\n3A crate of gems\n4A crate of gems\n5A crate of gems"
+},
+"museum-t3-below": {
+"order": [
+3,
+1,
+0,
+2,
+4
+],
+"of": 1,
+"why": "B - Both figures are fully visible, each beside the open coffin and crate, with nothing covering the coffin.",
+"two": 1,
+"third": "A - Everyone is fully visible and none stands before the chest, though the two left figures touch.",
+"mirrored": [
+0,
+1,
+0,
+0,
+1
+],
+"faces": "1B - crate of gems\n2B - crate of gems\n3A - crate of gems\n4A - crate of gems\n5B - crate of gems"
+},
+"museum-t4": {
+"order": [
+3,
+1,
+4,
+0,
+2
+],
+"of": 1,
+"why": "B - Both figures are fully visible, separated, and leave the dragon skeleton and pedestal unobstructed.",
+"two": 1,
+"third": "C - All three are whole and spaced apart, with the dragon skeleton largely unobstructed.",
+"mirrored": [
+0,
+1,
+1,
+0,
+0
+],
+"faces": "1A - gem crate\n2B - dark display bench with goblet\n3B - dark display bench\n4A - gold-trimmed display bench\n5A - gold mask wall and candelabra"
+},
+"museum-t4-below": {
+"order": [
+3,
+1,
+2,
+0,
+4
+],
+"of": 1,
+"why": "B - Both figures are whole, balanced left and right, each beside a workable item, with the statue unobscured.",
+"two": 1,
+"third": "B - Only one pair overlaps, the statue stays clear, and all three are fully visible.",
+"mirrored": [
+0,
+1,
+1,
+0,
+1
+],
+"faces": "1 A - crate of gems\n2 B - crate of gems\n3 B - crate of gems\n4 A - crate of gems\n5 B - crate of gems"
+},
+"pasture-t2": {
+"order": [
+3,
+1,
+4,
+0,
+2
+],
+"of": 1,
+"why": "B - Both characters fully visible, barn and animals unobstructed, with open grass balancing them.",
+"two": 1,
+"third": "C - Three figures fully visible and spaced apart, none overlapping or blocking the barn.",
+"mirrored": [
+0,
+1,
+0,
+1,
+0
+],
+"faces": "1 A the sheep she's shearing\n2 B the sheep she's shearing\n3 A the sheep she's shearing\n4 B the sheep she's shearing\n5 A the sheep she's shearing"
+},
+"pasture-t3": {
+"order": [
+4,
+0,
+2,
+1,
+3
+],
+"of": 2,
+"why": "C - Both figures are fully visible, balanced left and right, and the trough stays unobstructed.",
+"two": 1,
+"third": "B - Widest spacing between the blonde woman and bull-rider, though the red-haired girl is hidden.",
+"mirrored": [
+1,
+1,
+1,
+0,
+1
+],
+"faces": "1B the sheep's head\n2B the sheep's head\n3B the sheep's head\n4B the sheep's head\n5B the sheep's head"
+},
+"pasture-t4": {
+"order": [
+1,
+4,
+2,
+0,
+3
+],
+"of": 0,
+"why": "A - Both figures fully visible, balanced left and right, each beside their animal, nothing blocking key props.",
+"two": 1,
+"third": "B - Redhead and blonde have more space, all three are visible, and nobody blocks the yarn rack.",
+"mirrored": [
+0,
+1,
+1,
+1,
+1
+],
+"faces": "1B: table with bottles and bread\n2B: yarn basket on left\n3B: yarn bench on left\n4A: fountain in center\n5B: fountain in center"
+},
+"pillory-hall-t1": {
+"order": [
+4,
+3,
+1,
+2,
+0
+],
+"of": 0,
+"why": "A - All four visible and spread out, with minimal overlap and the pillar and treasure unobstructed.",
+"two": 1,
+"crowd": 1,
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1 A, the basket of gold\n2 B, the bucket and table\n3 A, the bench with rope\n4 A, the basket of gold\n5 A, the table with jug"
+},
+"pillory-hall-t1-below": {
+"order": [
+4,
+0,
+2,
+3,
+1
+],
+"of": 1,
+"why": "B - All four visible; knight and pink girl are clearest, lantern and pillar uncovered.",
+"two": 1,
+"crowd": 1,
+"mirrored": [
+0,
+1,
+1,
+0,
+1
+],
+"faces": "1 B the wooden chest\n2 A the wooden stocks\n3 B the cabbage basket\n4 A the food bowl table\n5 B the cabbage basket"
+},
+"pillory-hall-t2": {
+"order": [
+4,
+3,
+1,
+2,
+0
+],
+"of": 0,
+"why": "A - All four are clearly visible and balanced, with the drum and room details unobscured.",
+"two": 1,
+"crowd": 1,
+"mirrored": [
+0,
+1,
+0,
+1,
+0
+],
+"faces": "1A beaded rack and basket\n2B lantern and barrel\n3A bowl and bread table\n4B drum\n5A bench with chains"
+},
+"pillory-hall-t2-below": {
+"order": [
+4,
+3,
+1,
+2,
+0
+],
+"of": 0,
+"why": "A - All four are visible and spread across the room, with the wooden fixture mostly clear.",
+"two": 1,
+"crowd": 1,
+"mirrored": [
+0,
+1,
+0,
+0,
+1
+],
+"faces": "1A - fire pot and bucket\n2A - rope coil on left\n3A - bench and bone basket\n4A - drum on left\n5B - bench and tassels"
+},
+"pillory-hall-t3": {
+"order": [
+4,
+3,
+1,
+2,
+0
+],
+"of": 0,
+"why": "A - All four are clearly visible, none covers another, and the room stays readable.",
+"two": 1,
+"crowd": 1,
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1A - bench with bucket\n2A - fire brazier at right\n3A - fire brazier at right\n4A - throne and bench on left\n5A - barrel of weapons at right"
+},
+"pillory-hall-t3-below": {
+"order": [
+4,
+3,
+1,
+2,
+0
+],
+"of": 0,
+"why": "A - Four characters all visible with minimal overlap; the throne remains unobstructed behind them.",
+"two": 1,
+"crowd": 1,
+"mirrored": [
+0,
+1,
+0,
+0,
+1
+],
+"faces": "1B - the brazier fire\n2A - the middle of the room\n3A - the drum and stand\n4A - the brazier fire\n5B - the chest and rope"
+},
+"pillory-hall-t4": {
+"order": [
+4,
+3,
+1,
+2,
+0
+],
+"of": 0,
+"why": "A - All four characters are visible, with only light overlap, and the central gate stays clear.",
+"two": 1,
+"crowd": 1,
+"mirrored": [
+0,
+1,
+1,
+0,
+0
+],
+"faces": "1A - hanging tassel rack\n2A - brazier bowl on stand\n3B - fire bowl behind her\n4A - treasure chest on left\n5A - judge's desk with gavel"
+},
+"pillory-hall-t4-below": {
+"order": [
+4,
+3,
+1,
+2,
+0
+],
+"of": 0,
+"why": "A - All four are clearly visible, spread out, with minimal overlap and the room's features mostly unobscured.",
+"two": 1,
+"crowd": 1,
+"mirrored": [
+0,
+1,
+0,
+1,
+0
+],
+"faces": "1A \u2013 the wall torch\n2B \u2013 the wall torch\n3A \u2013 the side table\n4B \u2013 the chest and sack\n5A \u2013 the wall torch"
+},
+"port-t1": {
+"order": [
+2,
+3,
+0,
+1,
+4
+],
+"of": 3,
+"why": "D - Man by the table, woman by the boat with paddle; both whole, balanced, dock open.",
+"two": 1,
+"third": "A - All three are visible, with the paddle and dock unblocked; only the left pair overlaps.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1A: the lantern table\n2A: the boat at dock\n3A: the cauldron and crates\n4A: the table with quill\n5A: the cauldron and barrel"
+},
+"port-t2": {
+"order": [
+3,
+1,
+4,
+0,
+2
+],
+"of": 1,
+"why": "B - Boat and workbench stay uncovered, both figures are whole, and the pair balances left and right.",
+"two": 1,
+"third": "C - All three are whole and apart, though the middle one stands before the boat.",
+"mirrored": [
+0,
+1,
+0,
+0,
+1
+],
+"faces": "1A, dock and sea\n2A, workbench\n3A, cauldron and fire\n4A, dock and sea\n5B, workbench"
+},
+"port-t3": {
+"order": [
+2,
+3,
+4,
+0,
+1
+],
+"of": 3,
+"why": "D - Both figures are whole, well separated, beside work items, leaving the ship and cave mostly unobstructed.",
+"two": 1,
+"third": "C - Left figure stands apart, and the pair overlaps least; all three are whole.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1A the ship\n2A the scale and sea\n3A the crates and barrels\n4A the ship\n5A the scale"
+},
+"port-t4": {
+"order": [
+3,
+1,
+4,
+0,
+2
+],
+"of": 1,
+"why": "B - Figures flank the room evenly, both whole, leaving the ship and treasure desk unobstructed.",
+"two": 1,
+"third": "C - All three are fully visible and well spaced, though the middle figure overlaps the ship's stern.",
+"mirrored": [
+0,
+1,
+0,
+1,
+0
+],
+"faces": "1B - crates and barrels\n2B - gold desk and cabinet\n3A - globe desk and chair\n4B - crates and barrels\n5A - gold desk and throne"
+},
+"prison-t1": {
+"order": [
+0,
+1,
+2,
+3
+],
+"of": 0,
+"why": "A - Both figures are whole, well spaced, and neither covers the other or the bars.",
+"two": 1,
+"third": "A - All three are visible, and the woman stands farther from the others than in B.",
+"mirrored": [
+0,
+0,
+0,
+0
+],
+"faces": "1A workbench with jug and bowl\n2A water barrel and stool\n3A green bed on right\n4A purple bed and stool"
+},
+"prison-t1-below": {
+"order": [
+2,
+1,
+0,
+3
+],
+"of": 1,
+"why": "B - Both figures are fully visible, clear of the gate and each other.",
+"two": 1,
+"third": "A - Each figure is fully visible and spaced apart, with none blocking another.",
+"mirrored": [
+0,
+0,
+1,
+1
+],
+"faces": "1A, bed on the left\n2A, bed on the left\n3B, green bed on the right\n4B, water barrel on the right"
+},
+"prison-t2": {
+"order": [
+0,
+1,
+3,
+2
+],
+"of": 0,
+"why": "A - Both figures are fully visible beside their work, leaving the central chest unobstructed.",
+"two": 1,
+"third": "B - Warrior stands clear of the beast; only the beast's edge nears the woman.",
+"mirrored": [
+1,
+0,
+0,
+0
+],
+"faces": "1 B, the jug and basin table\n2 A, the basket and bedding\n3 A, the bed on the left\n4 A, the bed and shelf on the left"
+},
+"prison-t2-below": {
+"order": [
+0,
+1,
+2,
+3
+],
+"of": 0,
+"why": "A - Both figures stand apart, fully visible, and neither covers the other or the stool and jug.",
+"two": 1,
+"third": "A-Three fully visible; the third figure stands apart with clear space between them.",
+"mirrored": [
+0,
+1,
+0,
+1
+],
+"faces": "1A fire pit\n2B fire pit\n3A bed and blankets\n4B bed and blankets"
+},
+"prison-t3": {
+"order": [
+3,
+0,
+2,
+1
+],
+"of": 2,
+"why": "C - Both figures are whole and clear of each other, with the beds and lock unobstructed.",
+"two": 1,
+"third": "B - The bunk beds stay visible, and the three are spaced more evenly.",
+"mirrored": [
+1,
+1,
+0,
+1
+],
+"faces": "1 B, red bed\n2 B, padlocked gate\n3 A, bunk bed\n4 B, bunk bed"
+},
+"prison-t3-below": {
+"order": [
+2,
+1,
+0,
+3
+],
+"of": 1,
+"why": "B - Orc and human stand apart, both fully visible, with the gate and lock unobstructed.",
+"two": 1,
+"third": "A - Three figures are fully visible and spaced apart; in B they overlap and crowd.",
+"mirrored": [
+0,
+0,
+1,
+0
+],
+"faces": "1A - fire on the left\n2A - bunk beds on the left\n3B - bunk beds on the right\n4A - bunk beds on the left"
+},
+"prison-t4": {
+"order": [
+0,
+1,
+2,
+3
+],
+"of": 0,
+"why": "A - Both figures are fully visible, neither blocks the gate, and the composition is balanced.",
+"two": 1,
+"third": "A - Figures are more spaced in A; in B the woman crowds the fox.",
+"mirrored": [
+1,
+0,
+1,
+0
+],
+"faces": "1B, bed on back wall\n2A, bed on back wall\n3B, jug on right\n4A, bed on back wall"
+},
+"prison-t4-below": {
+"order": [
+0,
+1,
+3,
+2
+],
+"of": 0,
+"why": "A - Both figures are fully visible and separated; neither hides the lock or chains.",
+"two": 1,
+"third": "B - Orc stands apart from the others, and the lock stays mostly clear of the figures.",
+"mirrored": [
+0,
+1,
+1,
+0
+],
+"faces": "1A \u2013 the bucket\n2B \u2013 the clay jug\n3B \u2013 the clay jug\n4A \u2013 the wooden bucket"
+},
+"reliquary-t1": {
+"order": [
+3,
+1,
+0,
+2,
+4
+],
+"of": 1,
+"why": "B - Chest fully visible; both figures whole, each at a station, none overlapping.",
+"two": 1,
+"third": "A - Woman stands apart; man and dragonkin barely touch; nobody blocks the chest.",
+"mirrored": [
+0,
+1,
+0,
+0,
+1
+],
+"faces": "1A - potion shelf\n2B - brass urn and sack\n3A - brass urn and sacks\n4A - lit fire and bookshelf\n5B - red-draped table and crate"
+},
+"reliquary-t1-below": {
+"order": [
+3,
+1,
+0,
+2,
+4
+],
+"of": 1,
+"why": "B - Both fully visible, balanced at opposite edges, and neither covers the chest or candle.",
+"two": 1,
+"third": "A - All three are fully visible and none stands before the chest; only the left pair nearly touch.",
+"mirrored": [
+0,
+1,
+0,
+0,
+1
+],
+"faces": "1A, the fire\n2A, the candle\n3A, the jar shelf\n4A, the potion desk\n5B, the bookshelf"
+},
+"reliquary-t2": {
+"order": [
+3,
+1,
+4,
+0,
+2
+],
+"of": 1,
+"why": "B - Both stand whole beside workstations (cauldron and altar) with clear space, covering nothing important.",
+"two": 1,
+"third": "C - Best of three: all whole and spaced, but the bearded man stands before the altar.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1A: bench with books and bowls\n2B: lectern with open book\n3A: lectern with open book\n4A: smoking incense burner\n5A: ornate urn and pouch"
+},
+"reliquary-t2-below": {
+"order": [
+3,
+1,
+2,
+0,
+4
+],
+"of": 1,
+"why": "B - Both stand whole at the edges, leaving the central green circle fully visible and uncovered.",
+"two": 1,
+"third": "B - All three are fully visible, and the man and woman have a small gap between them. - B",
+"mirrored": [
+0,
+1,
+0,
+1,
+1
+],
+"faces": "1B - glowing green well\n2A - glowing green well\n3A - glowing green well\n4B - glowing green well\n5B - salt bowl table"
+},
+"reliquary-t3": {
+"order": [
+3,
+1,
+2,
+0,
+4
+],
+"of": 1,
+"why": "B - Both are fully visible, flanking the central altar without covering it, and balanced.",
+"two": 1,
+"third": "B - All three are whole and the sarcophagus is unobstructed, though the two right figures nearly touch.",
+"mirrored": [
+0,
+1,
+0,
+1,
+0
+],
+"faces": "1B, stone altar on right\n2B, stone bench on left\n3A, stone bench on left\n4B, stone bench on right\n5A, crystal display on left"
+},
+"reliquary-t3-below": {
+"order": [
+2,
+3,
+0,
+1,
+4
+],
+"of": 3,
+"why": "D - Both fully visible, balanced apart, standing by the crystal and torch without blocking the mask or pit.",
+"two": 1,
+"third": "A - Only the man and woman overlap; the others stand clear of the mask and pit.",
+"mirrored": [
+0,
+1,
+0,
+0,
+1
+],
+"faces": "1B - bench with blue orb\n2A - fire brazier and bench\n3A - fire brazier\n4A - armillary sphere on left\n5B - crown display case"
+},
+"reliquary-t4": {
+"order": [
+2,
+3,
+1,
+0,
+4
+],
+"of": 3,
+"why": "D - Both figures are whole, beside display cases, and the central altar stays clear.",
+"two": 1,
+"third": "B - Nobody stands before the shrine, though the big man nearly touches the lizard.",
+"mirrored": [
+0,
+1,
+1,
+1,
+1
+],
+"faces": "1A \u2013 glass-domed book pedestal\n2A \u2013 gold goblet pedestal\n3B \u2013 candle stand\n4B \u2013 candelabra on left\n5B \u2013 glass dome with crystal"
+},
+"reliquary-t4-below": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both are fully visible, clear of the three crystals, and balanced across the room.",
+"two": 1,
+"third": "B - All three are fully visible, evenly spaced, and none blocks the central blue crystal.",
+"mirrored": [
+0,
+1,
+0,
+1,
+1
+],
+"faces": "1B, red crystal altar\n2A, incense burner and fruit bowl\n3A, lily vase and table\n4B, incense burner\n5B, silver teapot and fruit bowl"
+},
+"salon-t1": {
+"order": [
+2,
+3,
+4,
+0,
+1
+],
+"of": 3,
+"why": "D - Both figures stand whole, clear of each other, and away from the harp and window.",
+"two": 1,
+"third": "C - Harp stays unblocked and the blonde stands clear; only horned and purple overlap.",
+"mirrored": [
+0,
+1,
+0,
+0,
+1
+],
+"faces": "1B, table with wine glass\n2A, bookshelf with jars\n3A, red couch with pillows\n4A, table with fruit plate\n5B, harp"
+},
+"salon-t1-below": {
+"order": [
+2,
+3,
+1,
+0,
+4
+],
+"of": 3,
+"why": "D - Both figures are whole, spread evenly, and clear of the central table.",
+"two": 1,
+"third": "B - Three whole, spaced apart; none blocks the central table or sofa conversation.",
+"mirrored": [
+0,
+1,
+1,
+1,
+1
+],
+"faces": "1 B: wooden barrel by fire\n2 A: harp at right\n3 B: flower vase on table\n4 B: wooden crates and shelf\n5 B: goblet on side table"
+},
+"salon-t2": {
+"order": [
+3,
+1,
+4,
+0,
+2
+],
+"of": 1,
+"why": "B - Both fully visible beside chairs, table and snacks unobstructed, balanced left and right.",
+"two": 1,
+"third": "C - All three are whole and well spaced; only the horned figure stands before the table.",
+"mirrored": [
+0,
+1,
+1,
+0,
+1
+],
+"faces": "1A - green table with coins\n2A - green table with teapot\n3B - green table with teapot\n4A - green table with dice\n5B - green table with dice"
+},
+"salon-t2-below": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both stand whole at the bar, with open space between them and nothing important covered.",
+"two": 1,
+"third": "B - All three stand whole and apart, with none overlapping or blocking the fireplace.",
+"mirrored": [
+0,
+1,
+1,
+0,
+1
+],
+"faces": "1A bar counter\n2B bar counter\n3B bar counter\n4A bar counter\n5B bar counter"
+},
+"salon-t3": {
+"order": [
+3,
+1,
+4,
+0,
+2
+],
+"of": 1,
+"why": "B - Table stays clear, both figures fully visible, and spacing balances the room.",
+"two": 1,
+"third": "C - All three are fully visible and spaced apart, though the horned man stands before the table.",
+"mirrored": [
+0,
+1,
+1,
+0,
+1
+],
+"faces": "1: B, flower-vase table\n2: A, red-flower vase table\n3: B, fruit and wine table\n4: A, wine table with glasses\n5: B, decanter wine table"
+},
+"salon-t3-below": {
+"order": [
+2,
+3,
+4,
+0,
+1
+],
+"of": 3,
+"why": "D - Both figures are whole and spaced evenly, with the long table mostly uncovered.",
+"two": 1,
+"third": "C - All three are fully visible, spaced apart, and none blocks the long banquet table.",
+"mirrored": [
+0,
+1,
+1,
+0,
+1
+],
+"faces": "1B - fireplace\n2B - table with seated guests\n3B - bar table with bottles\n4A - fireplace\n5B - bottle-laden bar table"
+},
+"salon-t4": {
+"order": [
+2,
+3,
+1,
+0,
+4
+],
+"of": 3,
+"why": "D - Fountain stays clear; all figures whole, evenly spaced, none covering each other.",
+"two": 1,
+"third": "B - All three stand whole, apart from each other, and none block the fountain.",
+"mirrored": [
+0,
+1,
+0,
+1,
+0
+],
+"faces": "1A the fountain\n2A the fountain\n3A the tea trolley\n4B the red sofa\n5A the flower fountain"
+},
+"salon-t4-below": {
+"order": [
+4,
+3,
+2,
+0,
+1
+],
+"of": 0,
+"why": "A - Both figures are whole, well spaced, and clear of the central tree and curtains.",
+"two": 1,
+"third": "C - Nobody blocks the seated pair in the blue alcove, and all three are fully visible.",
+"mirrored": [
+0,
+1,
+0,
+1,
+0
+],
+"faces": "1A - flower vase on pedestal\n2B - blue sofa\n3A - wine sideboard\n4B - bottle shelf\n5A - glowing lamp table"
+},
+"scriptorium-t1": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A-Both figures fully visible, evenly spaced at desks, with the table and books unobstructed.",
+"two": 1,
+"third": "B - All three are fully visible, spaced apart, and none blocks the open book.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1 A writing desk\n2 A writing lectern\n3 A writing lectern\n4 A writing desk\n5 A writing desk"
+},
+"scriptorium-t1-below": {
+"order": [
+3,
+1,
+4,
+0,
+2
+],
+"of": 1,
+"why": "B - Both seated whole at their desks, evenly spaced, with the fireplace left uncovered.",
+"two": 1,
+"third": "C - All three are whole and apart; the middle writer stands beside the fire, not blocking it.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1A: desk with paper\n2A: desk with paper\n3A: desk with paper\n4A: desk with paper\n5A: desk with paper"
+},
+"scriptorium-t2": {
+"order": [
+2,
+3,
+4,
+0,
+1
+],
+"of": 3,
+"why": "D - Both are whole, each has a desk, and the central parchment stays clear.",
+"two": 1,
+"third": "C - All three are fully visible, none overlap, and the main table stays clear.",
+"mirrored": [
+0,
+1,
+0,
+0,
+1
+],
+"faces": "1 A, writing desk with paper\n2 B, writing desk with paper\n3 A, writing desk with paper\n4 A, writing desk with paper\n5 B, writing desk with paper"
+},
+"scriptorium-t2-below": {
+"order": [
+2,
+3,
+0,
+1,
+4
+],
+"of": 3,
+"why": "D - Both characters are fully visible at their stations, with clear space around the central desk.",
+"two": 1,
+"third": "A - Everyone is visible, and nobody stands in front of the central writing desk.",
+"mirrored": [
+0,
+1,
+1,
+0,
+0
+],
+"faces": "1 A writing desk\n2 B writing desk\n3 B writing desk\n4 A writing desk\n5 A writing desk"
+},
+"scriptorium-t3": {
+"order": [
+2,
+3,
+0,
+1,
+4
+],
+"of": 3,
+"why": "D - Both figures are whole at separate desks, balanced on either side of the unobstructed press.",
+"two": 1,
+"third": "A - All three are fully visible, none stands before the press, and only two overlap.",
+"mirrored": [
+0,
+1,
+0,
+1,
+0
+],
+"faces": "1A - writing desk, open book\n2B - writing desk, open book\n3A - writing desk, open book\n4B - writing desk, open book\n5A - writing desk, open book"
+},
+"scriptorium-t3-below": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both figures are fully visible at their desks, evenly spaced, with nothing obscured.",
+"two": 1,
+"third": "B - All three are fully visible, spaced apart, and none stands in front of the desks.",
+"mirrored": [
+0,
+1,
+1,
+0,
+1
+],
+"faces": "1A - the writing desk\n2B - the desk and ink shelf\n3B - the desk and potion shelf\n4A - the writing desk\n5B - the desk and ink pots"
+},
+"scriptorium-t4": {
+"order": [
+3,
+1,
+4,
+0,
+2
+],
+"of": 1,
+"why": "B - Both figures flank the centered book at separate desks, with the book largely unobstructed.",
+"two": 1,
+"third": "C - Figures are separate and whole; only the middle one stands before the book's pedestal.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1 A the writing desk with paper\n2 A the writing desk with paper\n3 A the writing desk with paper\n4 A the writing desk with paper\n5 A the writing desk with paper"
+},
+"scriptorium-t4-below": {
+"order": [
+2,
+3,
+0,
+1,
+4
+],
+"of": 3,
+"why": "D - Both figures are whole, each at a desk with tools, and the central book stays uncovered.",
+"two": 1,
+"third": "A - All three are fully visible, and none stands in front of the central open book.",
+"mirrored": [
+0,
+1,
+0,
+1,
+1
+],
+"faces": "1A desk\n2B desk\n3A desk\n4B desk\n5B desk"
+},
+"shrine-t1": {
+"order": [
+2,
+3,
+0,
+1,
+4
+],
+"of": 3,
+"why": "D - Both figures are whole, the bell and tree stay unobstructed, and the layout is balanced.",
+"two": 1,
+"third": "A - All three are fully visible, none stands before the shrine, and crowding is mild.",
+"mirrored": [
+0,
+1,
+1,
+1,
+1
+],
+"faces": "1B candles and lamps\n2B blue shelf with plant\n3B blue shelf with sack\n4B candles and lamps\n5B blue shelf with vases"
+},
+"shrine-t1-below": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both figures are fully visible, the shrine and bell stay uncovered, and each stands beside their object.",
+"two": 1,
+"third": "B - All three are fully visible, spaced apart, and none blocks the bell.",
+"mirrored": [
+0,
+1,
+1,
+0,
+1
+],
+"faces": "1A, beehive and honey bench\n2B, shelf of jars and bottles\n3B, shelf of jars and bottles\n4A, beehive and honey bench\n5B, shelf of jars and basket"
+},
+"shrine-t2": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both figures are fully visible, with the pedestal and bell clear and the altar only partly blocked.",
+"two": 1,
+"third": "B - All three fully visible and spaced apart, none blocking the bell.",
+"mirrored": [
+0,
+1,
+0,
+1,
+1
+],
+"faces": "1 B candle and flower table\n2 A candle table on left\n3 A candle table on left\n4 B candle and flower table\n5 B wooden bench with chest"
+},
+"shrine-t2-below": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both are fully visible, each beside a station, and the central shrine stays uncovered.",
+"two": 1,
+"third": "**B - All three are fully visible, and no one blocks the lotus shrine or bell.**",
+"mirrored": [
+0,
+1,
+0,
+1,
+0
+],
+"faces": "1B: candle and flower shelf\n2A: candle and flower shelf\n3A: candle and flower shelf\n4B: candle and flower shelf\n5A: candle and bowl shelf"
+},
+"shrine-t3": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both figures stand whole by their objects, with clear space and no overlap.",
+"two": 1,
+"third": "B - Each figure stands apart with clear space, and none blocks the altar.",
+"mirrored": [
+0,
+1,
+1,
+1,
+1
+],
+"faces": "1A - bottles and sun ornament\n2B - water fountain on right\n3B - water fountain on right\n4B - potted plant on right\n5B - water fountain on right"
+},
+"shrine-t3-below": {
+"order": [
+3,
+1,
+4,
+0,
+2
+],
+"of": 1,
+"why": "B - Both characters stand whole at their stations, and the central altar and flame stay unobstructed.",
+"two": 1,
+"third": "C - All three are fully visible and apart; only the bandit partly overlaps the altar.",
+"mirrored": [
+0,
+1,
+0,
+1,
+1
+],
+"faces": "1 B \u2013 altar table and fire brazier\n2 A \u2013 open book on lectern\n3 A \u2013 altar table with candles\n4 B \u2013 altar table with candles\n5 B \u2013 lily vase on pedestal"
+},
+"shrine-t4": {
+"order": [
+2,
+3,
+0,
+1,
+4
+],
+"of": 3,
+"why": "D - Both figures are whole and stand at their stations, and nothing blocks the blue flame altar.",
+"two": 1,
+"third": "A - Altar stays clear, all three fully visible, though the girl nearly touches the white-haired figure.",
+"mirrored": [
+0,
+1,
+0,
+1,
+0
+],
+"faces": "1B \u2013 altar with starburst\n2A \u2013 blue-flame altar, left\n3A \u2013 blue-flame altar, left\n4B \u2013 starburst altar, right\n5A \u2013 blue-flame altar, left"
+},
+"shrine-t4-below": {
+"order": [
+3,
+1,
+0,
+2,
+4
+],
+"of": 1,
+"why": "B - Both figures stand whole with clear space, the elf at her altar and the orc with his bell.",
+"two": 1,
+"third": "A - Everyone is fully visible, spaced apart, and no one stands before the altar.",
+"mirrored": [
+0,
+1,
+1,
+0,
+1
+],
+"faces": "1A candelabra and teapot shelf\n2B red bench with flowers\n3B red bench with flowers\n4A candelabra and teapot shelf\n5B red bench with flowers"
+},
+"smithy-t1": {
+"order": [
+4,
+0,
+3,
+1,
+2
+],
+"of": 1,
+"why": "B - Both figures are fully visible, each at an anvil, with the furnace and room unobstructed.",
+"two": 1,
+"third": "C - Each person is fully visible, and the bearded man keeps clear of the red-haired man, though he nearly touches the woman.",
+"mirrored": [
+0,
+0,
+0,
+0,
+0
+],
+"faces": "1A, anvil\n2A, anvil\n3A, anvil\n4A, anvil\n5A, anvil"
+},
+"smithy-t1-below": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both fully visible, each at a workstation, clear of the forge fire.",
+"two": 1,
+"third": "B - All three are fully visible, spaced apart, and no one blocks the forge, fire, or anvil.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1A, anvil\n2A, anvil\n3A, anvil\n4A, anvil\n5A, anvil"
+},
+"smithy-t2": {
+"order": [
+3,
+1,
+0,
+2,
+4
+],
+"of": 1,
+"why": "B - Both stand whole at their own anvils, balanced apart, leaving the forge and center unobstructed.",
+"two": 1,
+"third": "A - All three are whole, none overlaps the furnace, and only the bearded man nears the woman.",
+"mirrored": [
+0,
+1,
+0,
+1,
+0
+],
+"faces": "1A - the anvil\n2A - the anvil\n3A - the anvil\n4B - the anvil\n5A - the anvil"
+},
+"smithy-t2-below": {
+"order": [
+4,
+1,
+0,
+2,
+3
+],
+"of": 0,
+"why": "A - Both figures are whole, each beside an anvil, spaced apart, with the forge and anvils visible.",
+"two": 1,
+"third": "A - All three are fully visible, and the bearded smith stands apart from the others.",
+"mirrored": [
+1,
+0,
+0,
+0,
+0
+],
+"faces": "1 A the anvil\n2 A the anvil\n3 A the anvil\n4 A the anvil\n5 A the anvil"
+},
+"smithy-t3": {
+"order": [
+4,
+2,
+1,
+0,
+3
+],
+"of": 2,
+"why": "C - Both figures stand whole, each at an anvil, with clear space and the furnace unobstructed.",
+"two": 1,
+"third": "B - All three are fully visible, evenly spaced, and none block the furnace or anvil.",
+"mirrored": [
+1,
+0,
+1,
+0,
+0
+],
+"faces": "1A, anvil at right\n2A, anvil at right\n3B, anvil at lower left\n4A, anvil at right\n5A, furnace and fire at left"
+},
+"smithy-t3-below": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both fully visible, each at their own anvil, and neither blocks the other or the work.",
+"two": 1,
+"third": "B - All three are fully visible, spaced apart, and none block the anvil or forge.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1A anvil\n2B anvil\n3A anvil\n4A anvil\n5A anvil"
+},
+"smithy-t4": {
+"order": [
+3,
+1,
+0,
+2,
+4
+],
+"of": 1,
+"why": "B - Both figures stand whole at their own anvils, spaced apart, leaving the forge fire unobstructed.",
+"two": 1,
+"third": "A - Everyone is fully visible, the forge fire is unblocked, and the figures overlap least.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1 A anvil with hot metal\n2 B anvil with hot metal\n3 A anvil with hot metal\n4 A anvil with hot metal\n5 A anvil with hot metal"
+},
+"smithy-t4-below": {
+"order": [
+2,
+3,
+1,
+0,
+4
+],
+"of": 3,
+"why": "D - Both stand whole at anvils on opposite sides, leaving the central forge clearly visible.",
+"two": 1,
+"third": "B - Three figures spaced apart, fully visible, with the central forge behind them all.",
+"mirrored": [
+0,
+1,
+0,
+1,
+0
+],
+"faces": "1 A the anvil\n2 B the anvil\n3 A the anvil\n4 B the anvil\n5 A the anvil"
+},
+"tailor-t1": {
+"order": [
+4,
+2,
+0,
+1,
+3
+],
+"of": 2,
+"why": "C - Both women stand whole at their looms, and neither covers the mannequin, the looms, or each other.",
+"two": 1,
+"third": "A - All three fully visible, spaced apart, none blocking the loom or wheel.",
+"mirrored": [
+1,
+0,
+0,
+0,
+0
+],
+"faces": "1A, dress mannequin\n2A, dress mannequin\n3A, dress mannequin\n4A, dress mannequin\n5A, dress mannequin"
+},
+"tailor-t1-below": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both figures are fully visible, each works at their loom or dress, and neither blocks the other.",
+"two": 1,
+"third": "B - All three are fully visible, spaced apart, and not blocking the loom.",
+"mirrored": [
+0,
+1,
+0,
+1,
+0
+],
+"faces": "1B, loom\n2A, dress mannequin\n3A, stove fire ahead\n4B, loom\n5A, spinning wheel"
+},
+"tailor-t2": {
+"order": [
+3,
+1,
+4,
+0,
+2
+],
+"of": 1,
+"why": "B - Both figures are whole, each at their own station, with nothing blocking the loom, dress, or scissors.",
+"two": 1,
+"third": "C - All three are fully visible and spaced apart; only the goblin blocks the cloth.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1A, dress mannequin\n2A, dress mannequin\n3A, dress mannequin\n4A, dress mannequin\n5A, ironing bench with iron"
+},
+"tailor-t2-below": {
+"order": [
+2,
+3,
+0,
+1,
+4
+],
+"of": 3,
+"why": "D - Both figures are fully visible, separated, and standing at the loom and dress, with the dye vats uncovered.",
+"two": 1,
+"third": "A - The gray-haired man partly hides the red-capped woman, but the others stand apart.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1 A the mannequin and dress\n2 A the mannequin and dress\n3 A the mannequin and dress\n4 A the mannequin and dress\n5 A the mannequin and dress"
+},
+"tailor-t3": {
+"order": [
+2,
+3,
+0,
+1,
+4
+],
+"of": 3,
+"why": "D - Both are fully visible, each beside their work, with the dress and loom unobstructed.",
+"two": 1,
+"third": "A - Everyone is whole and spaced apart; the pink-dressed woman only slightly overlaps the mannequin.",
+"mirrored": [
+0,
+1,
+1,
+1,
+1
+],
+"faces": "1B: sewing machine and dress mannequin\n2B: dress mannequin and workbench\n3B: dress mannequin and workbench\n4B: sewing machine and dress mannequin\n5B: dress mannequin and yarn basket"
+},
+"tailor-t3-below": {
+"order": [
+2,
+3,
+1,
+0,
+4
+],
+"of": 3,
+"why": "D - Both workers stand clear of each other, the loom, and the dress, with open floor between.",
+"two": 1,
+"third": "B - All three are fully visible, none overlap, and nobody blocks the dress display.",
+"mirrored": [
+0,
+1,
+0,
+0,
+1
+],
+"faces": "1. A, dress mannequin\n2. A, dress mannequin\n3. A, dress mannequin\n4. A, dress mannequin\n5. B, scissors and ribbon bowl"
+},
+"tailor-t4": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both figures are fully visible, at their work stations, and neither blocks the other or the dresses.",
+"two": 1,
+"third": "B - All three are fully visible, separated, and none block the gowns or mannequin.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1 A lavender dress mannequin\n2 A lavender dress mannequin\n3 A lavender dress mannequin\n4 A lavender dress mannequin\n5 A lavender dress mannequin"
+},
+"tailor-t4-below": {
+"order": [
+2,
+3,
+1,
+0,
+4
+],
+"of": 3,
+"why": "D - Both women are whole, each beside her work, with open space between them.",
+"two": 1,
+"third": "B - All three are fully visible, spaced apart, and the loom stays unobstructed.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1A dress mannequin\n2A dress mannequin\n3A dress mannequin\n4A dress mannequin\n5A dress mannequin"
+},
+"tavern-t1": {
+"order": [
+1,
+0,
+3,
+2,
+4
+],
+"of": 1,
+"why": "B - Both figures are fully visible, neither covers the other, and the bar stays clear.",
+"two": 1,
+"third": "B - All three are fully visible, spaced apart, and nobody blocks the bar counter.",
+"mirrored": [
+0,
+1,
+0,
+0,
+1
+],
+"faces": "1. A \u2013 the back bar shelf\n2. B \u2013 the long wooden table\n3. A \u2013 the mug-laden bar counter\n4. A \u2013 the lantern and shelf\n5. A \u2013 the long table and stools"
+},
+"tavern-t1-below": {
+"order": [
+1,
+0,
+4,
+2,
+3
+],
+"of": 1,
+"why": "B - Both figures are fully visible and unobstructed, each beside the bar or a table, with balanced spacing.",
+"two": 1,
+"third": "C - All three are fully visible, spaced apart, and none stands in front of the bar.",
+"mirrored": [
+0,
+1,
+0,
+0,
+1
+],
+"faces": "1 A - mug tray on bar\n2 B - fireplace\n3 A - bar counter with food\n4 B - beer taps\n5 A - small table with lantern"
+},
+"tavern-t2": {
+"order": [
+1,
+0,
+2,
+3,
+4
+],
+"of": 1,
+"why": "B - Fireplace stays clear, both figures are whole, and the orc works the bar.",
+"two": 1,
+"third": "A - All three are visible and spaced apart, though the center woman blocks the fireplace.",
+"mirrored": [
+0,
+1,
+1,
+0,
+1
+],
+"faces": "1A bar counter with drinks\n2B fireplace and sofa\n3B bar counter with pitcher\n4B sofa and fireplace\n5A bar counter with drinks"
+},
+"tavern-t2-below": {
+"order": [
+1,
+4,
+0,
+2,
+3
+],
+"of": 3,
+"why": "D - Fire stays unblocked, both figures are whole, and each stands at a work station.",
+"two": 1,
+"third": "A - Nobody crowds another or blocks the fire, though the bartender is missing.",
+"mirrored": [
+0,
+1,
+1,
+0,
+1
+],
+"faces": "1A: the bar counter with food\n2B: the fire pit\n3B: the barrel table\n4B: the fire pit\n5A: the bar counter with food"
+},
+"tavern-t3": {
+"order": [
+2,
+0,
+3,
+1,
+4
+],
+"of": 0,
+"why": "A - Both stand whole at the bar, balanced, without covering each other or the bar.",
+"two": 1,
+"third": "B - All three fully visible, with clear gaps between the dragon woman, elf, and orc.",
+"mirrored": [
+1,
+1,
+1,
+0,
+1
+],
+"faces": "1B, bottles and shelf behind bar\n2B, bar counter\n3B, bar counter\n4B, middle of the room\n5A, barrel and taps"
+},
+"tavern-t3-below": {
+"order": [
+2,
+3,
+0,
+1,
+4
+],
+"of": 3,
+"why": "D - Both figures are whole, evenly spaced, and leave the bar and fireplace unobstructed.",
+"two": 1,
+"third": "A - Three figures spaced apart, none overlapping, none in front of the bar.",
+"mirrored": [
+0,
+0,
+1,
+0,
+1
+],
+"faces": "1A bar bottles and pitcher\n2A fireplace and patron tables\n3B bar counter\n4B patron tables\n5A bar bottles"
+},
+"tavern-t4": {
+"order": [
+0,
+3,
+2,
+1,
+4
+],
+"of": 1,
+"why": "B - Both figures sit balanced left and right, mostly fully framed, without covering the bottles or each other.",
+"two": 1,
+"third": "B - The green woman stands apart in the back, and nobody overlaps the bar.",
+"mirrored": [
+0,
+1,
+0,
+0,
+1
+],
+"faces": "1 A - bottles and lily vase\n2 A - glass tray and barrels\n3 A - lily vase and fruit bowl\n4 A - patron tables in center\n5 A - barrels and patron tables"
+},
+"tavern-t4-below": {
+"order": [
+0,
+3,
+4,
+1,
+2
+],
+"of": 1,
+"why": "B - Orc and elf sit evenly at each end of the bar, both whole, leaving the centre clear.",
+"two": 1,
+"third": "C - All three are fully visible within the frame, spaced apart, and none blocks the bar counter. Only C avoids frame-cropping.",
+"mirrored": [
+1,
+1,
+1,
+0,
+1
+],
+"faces": "1B - bottle shelf, right side\n2A - flowers and bottle shelf\n3B - bottle shelf, right side\n4B - bottle shelves and fruit bowl\n5A - flowers and bottle shelf"
+},
+"thrall-mess-t1": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both fully visible, evenly spaced, and neither blocks the produce or barrel.",
+"two": 1,
+"third": "B - Clear gaps separate all three, and everyone is visible, though the dark woman stands before the carrots.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1 A, carrot bench\n2 A, cabbage bench\n3 A, cabbage bench\n4 A, carrot bench\n5 A, carrot bench"
+},
+"thrall-mess-t1-below": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both are fully visible, evenly spaced, standing at workstations without blocking the cauldron or carrot trough.",
+"two": 1,
+"third": "B - Three figures fully visible with clear gaps between them; none crowds the cauldron or carrot trough.",
+"mirrored": [
+0,
+1,
+0,
+1,
+0
+],
+"faces": "1 B, fire cauldron\n2 A, cabbage bench\n3 A, cabbage bench\n4 B, carrot bench\n5 A, carrot bench"
+},
+"thrall-mess-t2": {
+"order": [
+4,
+0,
+1,
+2,
+3
+],
+"of": 1,
+"why": "B - Both figures stand whole with clear space, leaving the cauldron and barrel unobstructed.",
+"two": 1,
+"third": "A - All three fully visible, separated, and none blocking the cauldron.",
+"mirrored": [
+1,
+0,
+1,
+1,
+1
+],
+"faces": "1A - middle of the room\n2A - bread bench on left\n3B - bread bench on left\n4B - bread bench on left\n5B - the fire on left"
+},
+"thrall-mess-t2-below": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both figures are fully visible, evenly spaced, and not blocking the hearth, counter, or cauldrons.",
+"two": 1,
+"third": "B - All three are whole and spaced apart, though the blonde slightly crowds the hearth.",
+"mirrored": [
+0,
+1,
+0,
+1,
+1
+],
+"faces": "1A, the bench\n2B, the food shelf\n3A, the fire\n4B, the apple basket\n5B, the food shelf"
+},
+"thrall-mess-t3": {
+"order": [
+2,
+3,
+1,
+0,
+4
+],
+"of": 3,
+"why": "D - Both figures are fully visible, spaced evenly, and mostly clear of the bread and cheese display.",
+"two": 1,
+"third": "B - Girl nearly touches the man, but nobody blocks the food shelves.",
+"mirrored": [
+0,
+1,
+1,
+1,
+1
+],
+"faces": "1A jars and plate bench\n2B iron cauldron\n3B iron cauldron\n4B iron cauldron\n5B mug and plate bench"
+},
+"thrall-mess-t3-below": {
+"order": [
+3,
+1,
+0,
+2,
+4
+],
+"of": 1,
+"why": "B - Both stand whole at opposite edges, leaving the bowls and tables uncovered.",
+"two": 1,
+"third": "A - All three whole and the central counter clear; only two touch.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1A \u2013 table with pitchers\n2A \u2013 bench and shelves\n3A \u2013 table with pitcher\n4A \u2013 bench with utensils\n5A \u2013 table with pots"
+},
+"thrall-mess-t4": {
+"order": [
+4,
+0,
+1,
+2,
+3
+],
+"of": 1,
+"why": "B - Both figures stand whole and apart, with neither hiding the pots, hearth, or table.",
+"two": 1,
+"third": "A - All three are fully visible, with clear space between them and none blocking the hearth.",
+"mirrored": [
+1,
+0,
+1,
+0,
+0
+],
+"faces": "1 B, the food table\n2 A, the food table\n3 B, the food table\n4 A, the plates and flowers\n5 A, the fireplace"
+},
+"thrall-mess-t4-below": {
+"order": [
+3,
+1,
+4,
+0,
+2
+],
+"of": 1,
+"why": "B - Both stand whole at opposite sides, leaving the fireplace and central table unobstructed.",
+"two": 1,
+"third": "C - All three are fully visible, spaced apart, and none block the fireplace.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1A, food table on the right\n2A, food table and fireplace\n3A, fruit table and pitcher\n4A, bread table on the right\n5A, fruit table on the left"
+},
+"torture-chamber-t1": {
+"order": [
+4,
+0,
+1,
+3,
+2
+],
+"of": 2,
+"why": "C - Four figures are spread evenly with little overlap, and the chair and brazier stay visible.",
+"two": 1,
+"crowd": 1,
+"mirrored": [
+0,
+1,
+1,
+1,
+1
+],
+"faces": "1A - table with mortar and towel\n2A - forge fire\n3B - anvil with hammer\n4B - bloodied cloth table\n5B - chained chest"
+},
+"torture-chamber-t1-below": {
+"order": [
+4,
+1,
+0,
+2,
+3
+],
+"of": 3,
+"why": "D - Four spread evenly, all clearly visible; tools and table stay unobstructed.",
+"two": 1,
+"crowd": 1,
+"mirrored": [
+1,
+0,
+0,
+0,
+0
+],
+"faces": "1B - cauldron fire on right\n2A - cauldron fire on right\n3A - cauldron fire on right\n4A - lantern table on left\n5A - lantern table on left"
+},
+"torture-chamber-t2": {
+"order": [
+4,
+3,
+1,
+2,
+0
+],
+"of": 0,
+"why": "A - All four figures are clearly visible, and the winch stays mostly unobstructed.",
+"two": 1,
+"crowd": 1,
+"mirrored": [
+0,
+1,
+1,
+0,
+1
+],
+"faces": "1 A, the winch bench and rope\n2 B, the winch gear\n3 B, the winch crank handle\n4 A, the winch gear bench\n5 B, the rope spool and bench"
+},
+"torture-chamber-t2-below": {
+"order": [
+4,
+0,
+1,
+2,
+3
+],
+"of": 3,
+"why": "D - All four are visible and spread out, with the well mostly clear.",
+"two": 1,
+"crowd": 1,
+"mirrored": [
+0,
+1,
+1,
+0,
+0
+],
+"faces": "1 A bench with bottles\n2 B winch crank\n3 B winch crank\n4 A bench with bottles\n5 A winch crank"
+},
+"torture-chamber-t3": {
+"order": [
+4,
+1,
+3,
+2,
+0
+],
+"of": 0,
+"why": "A - All four are mostly visible, spread across the room, and the fireplace and window stay uncovered.",
+"two": 1,
+"crowd": 1,
+"mirrored": [
+1,
+0,
+1,
+1,
+0
+],
+"faces": "1B \u2013 desk with candles\n2A \u2013 desk with candles\n3B \u2013 desk with quill\n4B \u2013 green potion jar\n5A \u2013 fireplace"
+},
+"torture-chamber-t3-below": {
+"order": [
+4,
+0,
+1,
+3,
+2
+],
+"of": 2,
+"why": "C - All four are fully visible, evenly spaced, leaving the cages, table, and candles uncovered.",
+"two": 1,
+"crowd": 1,
+"mirrored": [
+0,
+1,
+0,
+1,
+1
+],
+"faces": "1 A green alchemy flask\n2 A forge with red coals\n3 A red-hot coal brazier\n4 B green cauldron\n5 B writing desk with quill"
+},
+"torture-chamber-t4": {
+"order": [
+4,
+0,
+1,
+3,
+2
+],
+"of": 2,
+"why": "C - All four are clearly visible, evenly spaced, and the cauldron's fire stays open.",
+"two": 1,
+"crowd": 1,
+"mirrored": [
+0,
+1,
+1,
+1,
+0
+],
+"faces": "1 A bench with skulls and cage\n2 A tool rack on the wall\n3 B the cauldron fire\n4 B the candelabra shelf\n5 A the cauldron fire"
+},
+"torture-chamber-t4-below": {
+"order": [
+4,
+0,
+1,
+3,
+2
+],
+"of": 2,
+"why": "C - All four characters are clearly visible, evenly spaced, and the central throne stays unobstructed.",
+"two": 1,
+"crowd": 1,
+"mirrored": [
+0,
+1,
+0,
+1,
+0
+],
+"faces": "1 B: weapon bench with hourglass\n2 B: knife table and brazier\n3 A: fire brazier\n4 B: fire brazier\n5 A: fire brazier"
+},
+"tournament-grounds-t1": {
+"order": [
+4,
+1,
+2,
+0,
+3
+],
+"of": 0,
+"why": "A - Both figures are fully visible, clear of each other, and the target stays unobstructed.",
+"two": 1,
+"third": "B - All three fully visible, the archer clear of the mage, none blocking the target.",
+"mirrored": [
+1,
+0,
+0,
+1,
+1
+],
+"faces": "1 A \u2013 bow rack and barrels\n2 A \u2013 bow rack and barrels\n3 A \u2013 bow rack and barrels\n4 B \u2013 quiver rack, lavender plants\n5 B \u2013 lantern and quiver rack"
+},
+"tournament-grounds-t1-below": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both figures are fully visible, evenly spaced, and neither blocks the targets or the other.",
+"two": 1,
+"third": "B - All three are fully visible and spaced apart, with no overlap like A and C.",
+"mirrored": [
+0,
+1,
+0,
+1,
+0
+],
+"faces": "1A - archery targets and log bench\n2B - arrow barrel and fur bench\n3A - bow rack on shelves\n4B - lantern and barrels\n5A - arrow basket and quiver"
+},
+"tournament-grounds-t2": {
+"order": [
+2,
+3,
+1,
+0,
+4
+],
+"of": 3,
+"why": "D - Both figures are whole, each beside weapons or targets, and the bird tree stays clear.",
+"two": 1,
+"third": "B - Dark-haired figure stands apart; the other two are least crowded and mostly unobstructed.",
+"mirrored": [
+0,
+1,
+0,
+0,
+1
+],
+"faces": "1B bench with blue cushion\n2A archery targets\n3A archery targets\n4A weapon rack of bows\n5B table with trophy"
+},
+"tournament-grounds-t2-below": {
+"order": [
+4,
+0,
+3,
+1,
+2
+],
+"of": 2,
+"why": "C - Both figures are whole, both archery targets are unobstructed, and the pair is spread evenly.",
+"two": 1,
+"third": "C - All three are fully visible and spaced apart; nothing blocks the trophy table or targets.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1A: wooden bench on the right\n2A: red-cloth table with treasure\n3A: trophy table with potions\n4A: wooden bench on the right\n5A: potion and treasure table"
+},
+"tournament-grounds-t3": {
+"order": [
+2,
+3,
+0,
+1,
+4
+],
+"of": 3,
+"why": "D - Both fully visible and evenly spaced, with the target wheel and weapon racks mostly unobstructed.",
+"two": 1,
+"third": "A - All three are fully visible, though the horned figure leans on the boy.",
+"mirrored": [
+0,
+1,
+1,
+0,
+1
+],
+"faces": "1A targets on right\n2B targets on left\n3B targets on left\n4A targets on right\n5B targets on left"
+},
+"tournament-grounds-t3-below": {
+"order": [
+3,
+1,
+0,
+2,
+4
+],
+"of": 1,
+"why": "B - Archer and rival stand clear at either side, leaving both target rings fully visible and uncovered.",
+"two": 1,
+"third": "A - All whole and none before the rings, though the archer and dragonkin overlap.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1A - wooden table with chest\n2A - hourglass and chest stand\n3A - hourglass on stone pedestal\n4A - wooden shelf with chest\n5A - barrel of arrows"
+},
+"tournament-grounds-t4": {
+"order": [
+2,
+3,
+1,
+0,
+4
+],
+"of": 3,
+"why": "D - Both figures are fully visible and evenly spaced, and the left arrow rack stays uncovered.",
+"two": 1,
+"third": "B - Every figure is fully visible, with the least overlap, and only the archer's edge touches the throne.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1A red royal seating\n2A spectators and bench seating\n3A gold chest bench\n4A red royal seating\n5A trophy table and spectators"
+},
+"tournament-grounds-t4-below": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both figures are whole, well spaced, and leave the trophy and room unobstructed.",
+"two": 1,
+"third": "B - All three are fully visible and mostly separated; only the archer and lion's feet nearly touch.",
+"mirrored": [
+0,
+1,
+1,
+0,
+0
+],
+"faces": "1A - middle of the room\n2B - middle of the room\n3B - pillar and shields on left\n4A - pillar on right\n5A - saddle rack on right"
+},
+"training-ground-t1": {
+"order": [
+2,
+4,
+1,
+0,
+3
+],
+"of": 3,
+"why": "D - Both fully visible, balanced at opposite edges, with the center clear of targets and weapon racks.",
+"two": 1,
+"third": "B - All three are fully visible, mostly separated, and none block the target.",
+"mirrored": [
+1,
+0,
+1,
+0,
+1
+],
+"faces": "1B, log bench\n2A, log bench\n3B, log bench\n4A, arrow workbench\n5B, archery target"
+},
+"training-ground-t1-below": {
+"order": [
+4,
+0,
+3,
+1,
+2
+],
+"of": 2,
+"why": "C - Both figures are fully visible, the hammer and forge fire stay unobscured, and the spacing is balanced.",
+"two": 1,
+"third": "C - All three are fully visible, spaced apart, and the knight doesn't block the forge fire.",
+"mirrored": [
+0,
+1,
+1,
+1,
+0
+],
+"faces": "1B - table with jug and cups\n2B - fire behind character\n3B - straw bundle with pole\n4B - table with jug and bread\n5A - brazier with fire"
+},
+"training-ground-t2": {
+"order": [
+4,
+0,
+3,
+1,
+2
+],
+"of": 2,
+"why": "C - Both fully visible, hammer fully in frame, clear gap between them, minimal covering of displays.",
+"two": 1,
+"third": "C - Elf overlaps goblin only slightly, clear of knight and weapon rack.",
+"mirrored": [
+0,
+1,
+0,
+1,
+0
+],
+"faces": "1B bench at left\n2A basket of eggs\n3A basket of eggs\n4B bench at left\n5A wooden rack right"
+},
+"training-ground-t2-below": {
+"order": [
+3,
+1,
+2,
+0,
+4
+],
+"of": 1,
+"why": "B - Both figures are fully visible, balanced left and right, and neither covers the central pole or the room's features.",
+"two": 1,
+"third": "B - All three are fully visible, none block the shield or pillar, and the elf only slightly overlaps the orc.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1 A fire brazier\n2 A lantern table\n3 A bench with helmet\n4 A fire brazier\n5 A spear barrel"
+},
+"training-ground-t3": {
+"order": [
+4,
+0,
+3,
+1,
+2
+],
+"of": 2,
+"why": "C - Both fully visible, weapons clear, well spaced, and the lectern unobstructed.",
+"two": 1,
+"third": "C - Fewest overlaps; the three are spaced apart, though the mage is partly hidden behind the elf.",
+"mirrored": [
+0,
+1,
+0,
+1,
+1
+],
+"faces": "1 A, wooden railing and bench on the left\n2 A, lectern with open book on the right\n3 A, lectern with open book on the right\n4 B, wooden chair on the left\n5 B, lectern with open book on the right"
+},
+"training-ground-t3-below": {
+"order": [
+2,
+3,
+4,
+0,
+1
+],
+"of": 3,
+"why": "D - Both fully visible and balanced, each at their gear, with the central sword fan mostly unobstructed.",
+"two": 1,
+"third": "C - Goblin and elf are separated and fully visible; only the elf slightly overlaps the knight.",
+"mirrored": [
+0,
+1,
+0,
+1,
+0
+],
+"faces": "1A: golden stairs and lamps\n2A: helmet shelf\n3A: helmet shelf\n4B: book on lectern\n5A: helmet and weapon shelf"
+},
+"training-ground-t4": {
+"order": [
+3,
+1,
+2,
+0,
+4
+],
+"of": 1,
+"why": "B - Both fighters are fully visible, the dragon is unobstructed, and they don't overlap each other.",
+"two": 1,
+"third": "B - Knight stands fully clear, and figures overlap less than in A or C.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1A - trophy table on the right\n2A - shield rack on the right\n3A - shield rack on the right\n4A - trophy table on the right\n5A - map table on the right"
+},
+"training-ground-t4-below": {
+"order": [
+3,
+1,
+2,
+0,
+4
+],
+"of": 1,
+"why": "B - They flank the central armor statue, both fully visible, weapons balanced.",
+"two": 1,
+"third": "B - All three fully visible, none before the central statue, little crowding.",
+"mirrored": [
+0,
+1,
+0,
+0,
+1
+],
+"faces": "1A: lit torch\n2B: map desk with quill\n3A: map desk with quill\n4A: lit torch\n5B: map desk with quill"
+},
+"training-pit-t1": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Balanced layout; rope centered, girl beside ball-and-chain, both figures mostly visible.",
+"two": 1,
+"third": "B - All three are fully visible, though the boy touches the shadow figure.",
+"mirrored": [
+0,
+1,
+1,
+0,
+1
+],
+"faces": "1A, bench with towels on right\n2B, water bucket on left\n3B, bench with pot on left\n4A, bench with towels on right\n5B, bench with pot on left"
+},
+"training-pit-t1-below": {
+"order": [
+2,
+3,
+4,
+0,
+1
+],
+"of": 3,
+"why": "D - Both fully visible, evenly spaced, neither covering the other or the central rope.",
+"two": 1,
+"third": "C - Everyone is fully visible, and the big man stands apart, clear of the log.",
+"mirrored": [
+0,
+1,
+0,
+1,
+1
+],
+"faces": "1A the rope\n2B the rope\n3A the rope\n4B the rope\n5B the rope"
+},
+"training-pit-t2": {
+"order": [
+3,
+1,
+0,
+2,
+4
+],
+"of": 1,
+"why": "B - Both figures are fully visible, the rope stays uncovered, and the layout is balanced.",
+"two": 1,
+"third": "A - Everyone is visible and nobody blocks the central post, though the woman nearly touches the fat man.",
+"mirrored": [
+0,
+1,
+0,
+1,
+1
+],
+"faces": "1A - the rope\n2B - the rope\n3A - the rope\n4B - the rope\n5B - the rope\n\nBoth pictures in every row show her facing the rope, so these picks are close calls. The scene is a tug-of-war, not a fort room with workstations."
+},
+"training-pit-t2-below": {
+"order": [
+2,
+3,
+0,
+1,
+4
+],
+"of": 3,
+"why": "D - Both fighters are fully visible, clear of each other, and centered on the rope.",
+"two": 1,
+"third": "A - Figures are well spaced, none blocks the barrels, though the blond is partly hidden.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1B \u2013 bench with tools and fire\n2B \u2013 stone weights and wooden frame\n3A \u2013 wooden frame with stone blocks\n4A \u2013 bench with hourglass\n5A \u2013 stone blocks ahead"
+},
+"training-pit-t3": {
+"order": [
+2,
+3,
+1,
+0,
+4
+],
+"of": 3,
+"why": "D - Both pairs are fully visible, evenly spaced, and leave the central gate and fire unobstructed.",
+"two": 1,
+"third": "B - Big man stands clear at far right; nobody blocks the central gate and maces.",
+"mirrored": [
+0,
+1,
+1,
+1,
+1
+],
+"faces": "1A, faces the fire past the rope\n2B, faces the fire at left\n3B, faces the fire at upper left\n4B, faces the bench with sacks\n5B, faces the fire at center"
+},
+"training-pit-t3-below": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both fighters fully visible, rope and chained balls unobstructed, balanced spacing across room.",
+"two": 1,
+"third": "B - All three are fully visible, with only slight crowding between the girl and maroon man.",
+"mirrored": [
+0,
+1,
+0,
+0,
+1
+],
+"faces": "1A, the rope\n2B, the rope\n3A, the rope\n4A, the rope\n5B, the rope"
+},
+"training-pit-t4": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both fighters and the rope are fully visible, with the gate unobstructed at center.",
+"two": 1,
+"third": "B - All three fully visible and spaced apart, with none blocking the gate and padlock.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1 A - the rope and shadow opponent\n2 A - the rope and shadow opponent\n3 A - the rope and shadow opponent\n4 A - the rope and shadow opponent\n5 A - the rope and shadow opponent"
+},
+"training-pit-t4-below": {
+"order": [
+2,
+3,
+1,
+0,
+4
+],
+"of": 3,
+"why": "D - Both figures are fully visible, spaced apart, and neither covers the other or the central gates.",
+"two": 1,
+"third": "B - All three are fully visible, and none blocks the rope post or shadow figure.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1. A: the rope and silhouette opponent\n2. A: the rope and silhouette opponent\n3. A: the rope and silhouette opponent\n4. A: the rope and silhouette opponent\n5. A: the rope and silhouette opponent"
+},
+"war-room-t1": {
+"order": [
+1,
+3,
+0,
+2,
+4
+],
+"of": 1,
+"why": "B - Both whole, map fully visible, neither overlaps the other or map, balanced left-right.",
+"two": 1,
+"third": "A - Everyone is fully visible and spaced apart, with nobody standing in front of the table.",
+"mirrored": [
+0,
+1,
+1,
+0,
+1
+],
+"faces": "1A - desk with map and ink\n2B - wooden table to left\n3B - desk with map and ink\n4A - wooden table to right\n5B - wooden table to left"
+},
+"war-room-t1-below": {
+"order": [
+0,
+1,
+3,
+2,
+4
+],
+"of": 0,
+"why": "A - Both fully visible, man seated at table, woman standing beside it; map and table unobstructed.",
+"two": 1,
+"third": "B - All three are whole, evenly spaced, and none stands in front of the map.",
+"mirrored": [
+1,
+1,
+1,
+0,
+1
+],
+"faces": "1 B - ink and quill on desk\n2 B - table with lantern and scrolls\n3 B - ink and quill on desk\n4 A - desk with quill and ink\n5 B - table with lantern and scrolls"
+},
+"war-room-t2": {
+"order": [
+0,
+3,
+4,
+1,
+2
+],
+"of": 1,
+"why": "B - Both figures stand clear of the table's props, fully visible, and balance each other across the room.",
+"two": 1,
+"third": "C - All three are fully visible, well spaced, and none blocks the map.",
+"mirrored": [
+0,
+0,
+1,
+0,
+1
+],
+"faces": "1A - the map table\n2A - the bench with candles\n3B - the map table\n4A - the bench with candles\n5B - the bench with candles"
+},
+"war-room-t2-below": {
+"order": [
+0,
+1,
+4,
+2,
+3
+],
+"of": 0,
+"why": "A - Both are fully visible, the standing woman and seated figure each have a spot, and the table map stays clear.",
+"two": 1,
+"third": "C - All three are fully visible and spaced apart; only the horned figure partly overlaps the map.",
+"mirrored": [
+0,
+0,
+0,
+0,
+1
+],
+"faces": "1A: desk with map\n2B: table with globe and candles\n3A: desk with map\n4A: table with globe and candles\n5A: table with map and candles"
+},
+"war-room-t3": {
+"order": [
+0,
+4,
+3,
+1,
+2
+],
+"of": 3,
+"why": "D - Both are fully visible, flanking the central table evenly without covering it or each other.",
+"two": 1,
+"third": "C - Characters are spaced apart; only the horned one sits partly behind the table.",
+"mirrored": [
+0,
+1,
+0,
+0,
+1
+],
+"faces": "1A, lantern and chest on left\n2B, bookshelf and chest on right\n3A, bookshelf on left\n4A, globe and plants on left\n5A, round map table on left"
+},
+"war-room-t3-below": {
+"order": [
+0,
+4,
+3,
+1,
+2
+],
+"of": 3,
+"why": "D - Both flank the table, whole and separate, leaving the globe mostly visible.",
+"two": 1,
+"third": "C - Three are separate and fully visible; the bearded man only slightly overlaps the table's left edge.",
+"mirrored": [
+0,
+1,
+0,
+0,
+1
+],
+"faces": "1 A world map table\n2 B torch and bookshelf\n3 A world map table\n4 B wooden cabinet of drawers\n5 A desk with papers"
+},
+"war-room-t4": {
+"order": [
+0,
+1,
+3,
+2,
+4
+],
+"of": 0,
+"why": "A - Both are fully visible, balanced center, and neither covers the map or table.",
+"two": 1,
+"third": "B - Three figures are spaced apart, fully visible, and none stands in front of the map table.",
+"mirrored": [
+0,
+1,
+1,
+0,
+1
+],
+"faces": "1A the map table\n2B the castle model\n3B the bookshelf\n4B the map table\n5A the troop map"
+},
+"war-room-t4-below": {
+"order": [
+0,
+1,
+3,
+2,
+4
+],
+"of": 0,
+"why": "A-Both stand fully visible behind the table, neither covering the map or each other.",
+"two": 1,
+"third": "B - All three are whole, evenly spaced, and none stands in front of the map table.",
+"mirrored": [
+0,
+1,
+0,
+0,
+1
+],
+"faces": "1 A the map table in front\n2 B the map table below\n3 A the castle and map\n4 A the map table below\n5 B the map table in front"
+},
+"warehouse-t1": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both stand whole and balanced mid-frame, near work items, leaving barrels and crates visible.",
+"two": 1,
+"third": "B - All three are fully visible, well spaced, and none block the gold, barrels, or crates.",
+"mirrored": [
+0,
+1,
+0,
+0,
+1
+],
+"faces": "1 B - table with bag and plate\n2 B - cat on bed\n3 A - cat on bed\n4 A - desk with quill and books\n5 B - cat on bed"
+},
+"warehouse-t1-below": {
+"order": [
+2,
+3,
+1,
+0,
+4
+],
+"of": 3,
+"why": "D - Both are whole and spread apart, leaving the produce, grain, table, and lantern clear.",
+"two": 1,
+"third": "B - Counter stays clear; all three visible, only the man slightly overlaps the bull.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1B lantern table\n2B fire brazier\n3A shelf with bowl\n4A hearth fire\n5A table with jug"
+},
+"warehouse-t2": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both fully visible and balanced, standing by chests and the workbench without hiding the window or props.",
+"two": 1,
+"third": "B - All three are fully visible and spaced apart, with no overlaps or blocking the treasure.",
+"mirrored": [
+0,
+1,
+1,
+0,
+0
+],
+"faces": "1A, crate of apples\n2B, bench with scrolls\n3B, bench with scrolls\n4A, crate of gems\n5A, table with lantern"
+},
+"warehouse-t2-below": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both are fully visible, balanced, beside work stations, and the forge stays uncovered.",
+"two": 1,
+"third": "B - All three are fully visible, well separated, and none blocks the chests.",
+"mirrored": [
+0,
+1,
+1,
+1,
+1
+],
+"faces": "1B \u2013 fire\n2B \u2013 workbench\n3B \u2013 workbench\n4B \u2013 fire\n5B \u2013 forge fire"
+},
+"warehouse-t3": {
+"order": [
+3,
+1,
+2,
+0,
+4
+],
+"of": 1,
+"why": "B - Both are fully visible, the open door and chests are unobstructed, and each stands by work items.",
+"two": 1,
+"third": "**B - All three fully visible; only the bearded man nearly touches the woman.**",
+"mirrored": [
+0,
+1,
+0,
+1,
+0
+],
+"faces": "1 B, table with lantern\n2 B, iron chest with barrel\n3 A, barrels and wooden crate\n4 B, table with lantern\n5 A, barrels with red seals"
+},
+"warehouse-t3-below": {
+"order": [
+2,
+3,
+1,
+0,
+4
+],
+"of": 3,
+"why": "D - Both are whole, evenly spaced, and stand clear of the central table and treasure.",
+"two": 1,
+"third": "B - All three fully visible, spaced apart, none blocking the treasure pile.",
+"mirrored": [
+0,
+1,
+1,
+0,
+0
+],
+"faces": "1A \u2013 writing desk with lantern\n2A \u2013 scroll-covered table\n3B \u2013 fire brazier\n4A \u2013 fire brazier\n5A \u2013 fire brazier"
+},
+"warehouse-t4": {
+"order": [
+2,
+3,
+1,
+0,
+4
+],
+"of": 3,
+"why": "D - Each stands beside the table, both fully visible, with the vault and treasure unobstructed.",
+"two": 1,
+"third": "B - Nobody blocks the vault, and the woman stands whole and apart.",
+"mirrored": [
+0,
+1,
+1,
+0,
+1
+],
+"faces": "1A \u2013 desk with scales and coins\n2B \u2013 jewelry tray on desk\n3B \u2013 treasure chest with coins\n4A \u2013 gold-filled chest at left\n5B \u2013 red goblet on pedestal"
+},
+"warehouse-t4-below": {
+"order": [
+3,
+1,
+4,
+0,
+2
+],
+"of": 1,
+"why": "B - Both are fully visible beside props, leaving the gold pile and vault uncovered.",
+"two": 1,
+"third": "C - Everyone is fully visible with clear gaps; only the middle figure stands before the treasure.",
+"mirrored": [
+0,
+1,
+1,
+1,
+0
+],
+"faces": "1B - hourglass and treasure pile\n2B - gold pile with sword and shield\n3B - gold pile with sword and shield\n4B - hourglass and golden urn\n5A - crown and gold pile"
+},
+"watchtower-t1": {
+"order": [
+4,
+1,
+3,
+2,
+0
+],
+"of": 0,
+"why": "A - All four characters are clearly visible, and none blocks the cannon.",
+"two": 1,
+"crowd": 1,
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1A middle of the room\n2B middle of the room\n3A middle of the room\n4A wooden crates and lantern\n5A crates, barrel and stool"
+},
+"watchtower-t1-below": {
+"order": [
+3,
+2,
+1,
+0,
+4
+],
+"of": 4,
+"why": "E - All four figures are clearly visible, with the horn and the purple man's face unobstructed.",
+"two": 1,
+"crowd": 1,
+"mirrored": [
+0,
+1,
+1,
+0,
+0
+],
+"faces": "1A, middle of room\n2B, arrow bucket and crossbow\n3B, chests and crates on left\n4A, table with lantern\n5A, table with lantern and bags"
+},
+"watchtower-t2": {
+"order": [
+3,
+2,
+1,
+0,
+4
+],
+"of": 4,
+"why": "E - All four are visible, the bell and fort room stay clear, and the group is balanced.",
+"two": 1,
+"crowd": 1,
+"mirrored": [
+1,
+1,
+0,
+1,
+0
+],
+"faces": "1A torch fire\n2B spear rack\n3A torch fire\n4B arrow barrels\n5A spear rack"
+},
+"watchtower-t2-below": {
+"order": [
+4,
+1,
+0,
+3,
+2
+],
+"of": 2,
+"why": "C - All four are visible, the crossbow is clear, and overlap is minimal.",
+"two": 1,
+"crowd": 1,
+"mirrored": [
+1,
+1,
+1,
+1,
+1
+],
+"faces": "1B - arrow barrel and bow stand\n2B - lantern and chopping stump\n3B - lantern and wooden crates\n4B - stacked logs and stump\n5B - log pile and arrow barrels"
+},
+"watchtower-t3": {
+"order": [
+1,
+3,
+0,
+2,
+4
+],
+"of": 4,
+"why": "E - All four characters are visible, with the ballista and crossbow unobstructed and good spacing.",
+"two": 1,
+"crowd": 1,
+"mirrored": [
+0,
+0,
+0,
+1,
+1
+],
+"faces": "1A arrow rack and ballista\n2A ballista and arrow crates\n3A arrow rack\n4B ballista\n5B cannonball pile"
+},
+"watchtower-t3-below": {
+"order": [
+4,
+0,
+2,
+3,
+1
+],
+"of": 1,
+"why": "B - All four are recognizable, with the dwarf fully visible and limited overlap.",
+"two": 1,
+"crowd": 1,
+"mirrored": [
+0,
+1,
+1,
+1,
+0
+],
+"faces": "1B arrow rack on the left\n2A golden crossbow on the left\n3B helmet shelf on the right\n4B arrow rack on the left\n5A red ballista on the left"
+},
+"watchtower-t4": {
+"order": [
+1,
+4,
+0,
+2,
+3
+],
+"of": 3,
+"why": "D - All four characters are visible, and the dwarf overlaps the table less than in the other options.",
+"two": 1,
+"crowd": 1,
+"mirrored": [
+0,
+1,
+0,
+1,
+1
+],
+"faces": "1A red bench\n2B arrow barrel and chest\n3A red bench\n4B arrow barrel and chest\n5B scroll table"
+},
+"watchtower-t4-below": {
+"order": [
+1,
+4,
+0,
+2,
+3
+],
+"of": 3,
+"why": "D - All four are visible, though the dwarf partly covers the fountain.",
+"two": 1,
+"crowd": 1,
+"mirrored": [
+0,
+1,
+0,
+1,
+1
+],
+"faces": "1 A, fire\n2 B, fire\n3 A, chests by the fire\n4 B, telescope on desk\n5 B, telescope and chest desk"
+},
+"work-yard-t1": {
+"order": [
+4,
+1,
+0,
+2,
+3
+],
+"of": 0,
+"why": "A - Both fully visible, each at their work, neither blocking the other or the stump.",
+"two": 1,
+"third": "A - All three fully visible, with more space between them than in B or C.",
+"mirrored": [
+0,
+0,
+0,
+0,
+0
+],
+"faces": "1 A wheelbarrow of stones\n2 A wheelbarrow of stones\n3 A wheelbarrow of stones\n4 A wheelbarrow of stones\n5 A wheelbarrow of stones"
+},
+"work-yard-t1-below": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both figures are fully visible, evenly spaced, with the cart and stump clear.",
+"two": 1,
+"third": "B - All three are fully visible, spaced apart, and none blocks the ore heap.",
+"mirrored": [
+0,
+1,
+0,
+1,
+0
+],
+"faces": "1A workbench with lantern\n2A barrel on stand\n3A ore-filled wheelbarrow\n4B workbench with lantern\n5A lantern workbench at left"
+},
+"work-yard-t2": {
+"order": [
+1,
+4,
+0,
+2,
+3
+],
+"of": 0,
+"why": "A - Both figures stand whole at their stations, the furnace fire stays mostly visible, and neither covers the other.",
+"two": 1,
+"third": "A - All three fully visible; the man nears the fox, but it's the least crowded.",
+"mirrored": [
+1,
+1,
+1,
+0,
+1
+],
+"faces": "1B, bench and bowl\n2B, bench with bowl\n3B, bench with bowl\n4A, oven fire\n5B, oven fire"
+},
+"work-yard-t2-below": {
+"order": [
+2,
+3,
+4,
+0,
+1
+],
+"of": 3,
+"why": "D - Both figures are fully visible, evenly spaced, beside their tools, with the furnaces unobstructed.",
+"two": 1,
+"third": "C - Everyone is fully visible; the woman stands apart, with only the man and girl nearly touching.",
+"mirrored": [
+0,
+1,
+1,
+0,
+0
+],
+"faces": "1A bricks on bench\n2A bricks on bench\n3B bricks on bench\n4A bricks on bench\n5A grain baskets"
+},
+"work-yard-t3": {
+"order": [
+2,
+3,
+1,
+0,
+4
+],
+"of": 3,
+"why": "D - Both fully visible, each at their work, with the crane and pillar unobstructed.",
+"two": 1,
+"third": "B - Woman stands clear of the catapult; only the man nearly touches the fox-girl.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1 A wheelbarrow of rocks\n2 A wheelbarrow of rocks\n3 A wheelbarrow of rocks\n4 A wheelbarrow of rocks\n5 A wheelbarrow of rocks"
+},
+"work-yard-t3-below": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both fully visible, each at a task, balanced around the stump, leaving the machinery clear.",
+"two": 1,
+"third": "B - All three are fully visible and spaced apart, with nobody blocking the saw.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1 A, torch fire\n2 A, stone slabs and shelving\n3 A, barrels and ropes\n4 A, torch fire\n5 A, torch and barrels"
+},
+"work-yard-t4": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both fully visible, each beside their tool, with the log mostly unobstructed.",
+"two": 1,
+"third": "B - All three are fully visible and apart; only the man partly overlaps the sawhorse.",
+"mirrored": [
+0,
+1,
+0,
+0,
+1
+],
+"faces": "1 A, wheelbarrow of rocks\n2 B, wheelbarrow of rocks\n3 A, wheelbarrow of rocks\n4 A, wheelbarrow of rocks\n5 B, wheelbarrow of rocks"
+},
+"work-yard-t4-below": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both fully visible, each at their station, balanced spacing, and the room's gems and tools stay clear.",
+"two": 1,
+"third": "B - All three are fully visible, with clear gaps and no overlaps.",
+"mirrored": [
+0,
+1,
+0,
+1,
+0
+],
+"faces": "1 B - workbench with saw\n2 B - barrels and pitcher\n3 A - gem crates on left\n4 B - saw bench on left\n5 A - barrels and pitcher on right"
+},
+"workshop-t1": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both figures are fully visible, and neither covers the log or the saw.",
+"two": 1,
+"third": "B - All three are fully visible, spaced apart, and none block the log.",
+"mirrored": [
+0,
+1,
+0,
+0,
+1
+],
+"faces": "1A - lathe\n2B - lathe\n3A - lathe\n4A - lathe\n5B - lathe"
+},
+"workshop-t1-below": {
+"order": [
+4,
+2,
+3,
+0,
+1
+],
+"of": 2,
+"why": "C - Both are fully visible and separated, each at a workstation, with the log and room unobstructed.",
+"two": 1,
+"third": "C - Only here is the left figure fully visible and apart from the others.",
+"mirrored": [
+0,
+0,
+0,
+0,
+0
+],
+"faces": "1 A the wood lathe\n2 A the wood lathe\n3 A the wood lathe\n4 A the wood lathe\n5 A the wood lathe"
+},
+"workshop-t2": {
+"order": [
+2,
+3,
+1,
+0,
+4
+],
+"of": 3,
+"why": "D - Both figures stand whole at their work, and neither hides the lathe or the bench.",
+"two": 1,
+"third": "B - All three are fully visible, though the woman and horned man stand fairly close.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1A, the wood lathe\n2A, the wood lathe\n3A, the wood lathe\n4A, the wood lathe\n5A, the wood lathe"
+},
+"workshop-t2-below": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Both fully visible, evenly spaced, and neither blocks the lathe or the wheel.",
+"two": 1,
+"third": "B - All three are whole and well spaced, with the horned man clear of the grindstone.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1A lathe workpiece\n2A lathe workpiece\n3A lathe workpiece\n4A lathe workpiece\n5A lathe workpiece"
+},
+"workshop-t3": {
+"order": [
+1,
+4,
+2,
+0,
+3
+],
+"of": 0,
+"why": "A - Both fully visible, each at a station, with clear space and nothing covering the grinder or stump.",
+"two": 1,
+"third": "B - Least overlap: all three fully visible, with the dark figure isolated from the others.",
+"mirrored": [
+0,
+0,
+0,
+1,
+1
+],
+"faces": "1A, lathe\n2A, lathe\n3A, lathe\n4B, workbench with vise\n5B, workbench with vise"
+},
+"workshop-t3-below": {
+"order": [
+3,
+1,
+4,
+0,
+2
+],
+"of": 1,
+"why": "B - Man stands at the anvil, woman at the grinder, both whole, nothing blocks the furnace, balanced sides.",
+"two": 1,
+"third": "C - All three are whole and apart, though the horned smith blocks the furnace.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1A, grindstone\n2A, grindstone\n3A, grindstone\n4A, grindstone\n5A, grindstone"
+},
+"workshop-t4": {
+"order": [
+2,
+3,
+1,
+0,
+4
+],
+"of": 3,
+"why": "D - Each works at their own station, with the anvil between them, and both are fully visible.",
+"two": 1,
+"third": "B - Everyone is fully visible, the hammer woman stands apart, and no one blocks the lathe.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1A, the wood lathe\n2A, the wood lathe\n3A, the wood lathe\n4A, the wood lathe\n5A, the wood lathe"
+},
+"workshop-t4-below": {
+"order": [
+3,
+1,
+0,
+2,
+4
+],
+"of": 1,
+"why": "B - Both figures stand whole beside their tools, balanced around the throne, covering nothing.",
+"two": 1,
+"third": "A - All three are fully visible, spaced apart, with the throne unobstructed.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1B - the wooden spinning wheel\n2A - the wooden spinning wheel\n3A - the wooden spinning wheel\n4A - the wooden spinning wheel\n5A - the wooden spinning wheel"
+},
+"zoo-t1": {
+"order": [
+3,
+1,
+4,
+0,
+2
+],
+"of": 1,
+"why": "B - Both figures are fully visible, each at a work station, with the fox and badger unobstructed.",
+"two": 1,
+"third": "C - All three are fully visible, and the two larger figures are only lightly touching.",
+"mirrored": [
+0,
+1,
+1,
+0,
+0
+],
+"faces": "1 B: table with lantern and flowers\n2 B: apple barrel\n3 B: apple barrel\n4 A: grain barrel\n5 A: apple barrel"
+},
+"zoo-t1-below": {
+"order": [
+2,
+3,
+0,
+1,
+4
+],
+"of": 3,
+"why": "D - Both are whole, the animal nests stay clear, and each works beside apples.",
+"two": 1,
+"third": "A - All three are visible, though the horned man crowds the wolf; nothing blocks the room's focus.",
+"mirrored": [
+0,
+1,
+1,
+1,
+1
+],
+"faces": "1 B: grain barrel\n2 B: apple barrels\n3 B: apple barrels\n4 B: grain barrel\n5 B: apple barrels"
+},
+"zoo-t2": {
+"order": [
+2,
+3,
+4,
+0,
+1
+],
+"of": 3,
+"why": "D - Both figures are whole, with no overlap, and the deer, peacocks, and barrel stay visible.",
+"two": 1,
+"third": "C - All three are fully visible, the wolf stands apart, though horned and woman nearly touch.",
+"mirrored": [
+0,
+1,
+1,
+0,
+0
+],
+"faces": "1A - griffin\n2B - griffin\n3B - griffin\n4A - griffin\n5A - griffin"
+},
+"zoo-t2-below": {
+"order": [
+4,
+3,
+1,
+0,
+2
+],
+"of": 0,
+"why": "A - Evenly spaced trio, all fully visible, nothing covering the turtle or pool.",
+"two": 1,
+"third": "B - All three stand whole with clear gaps between them, and none blocks the turtle.",
+"mirrored": [
+0,
+1,
+0,
+1,
+0
+],
+"faces": "1B crystal crate\n2A wooden barrel\n3A wooden barrel\n4B crystal crate\n5A wooden barrel"
+},
+"zoo-t3": {
+"order": [
+2,
+3,
+0,
+1,
+4
+],
+"of": 3,
+"why": "D - Both stand whole, balanced on either side, clear of the cage, with the griffin between.",
+"two": 1,
+"third": "A - Horned figure overlaps the wolf, but all three are whole and none stands before the glasshouse.",
+"mirrored": [
+0,
+1,
+1,
+1,
+0
+],
+"faces": "1 A, the griffin\n2 A, the griffin\n3 B, the griffin\n4 B, the griffin\n5 A, the griffin"
+},
+"zoo-t3-below": {
+"order": [
+3,
+1,
+4,
+0,
+2
+],
+"of": 1,
+"why": "B - Cart fully visible beside the woman; both whole, evenly spaced, nothing covered.",
+"two": 1,
+"third": "C - All three are fully visible, though the horned man and wolf stand close together.",
+"mirrored": [
+0,
+1,
+0,
+0,
+0
+],
+"faces": "1A: meat cart and bird\n2A: crates and bird\n3A: bird and crates\n4A: meat cart and bird\n5A: bird and ropes"
+},
+"zoo-t4": {
+"order": [
+3,
+1,
+0,
+2,
+4
+],
+"of": 1,
+"why": "B - Both figures are fully visible and spaced apart, leaving the tree, fountain, and tiger unobstructed.",
+"two": 1,
+"third": "A - All three are fully visible, though the girl and horned figure nearly touch.",
+"mirrored": [
+0,
+1,
+0,
+1,
+0
+],
+"faces": "1 B, the bench with fruit\n2 B, the griffin\n3 A, the griffin\n4 B, the bench with fruit\n5 A, the griffin"
+},
+"zoo-t4-below": {
+"order": [
+2,
+3,
+1,
+0,
+4
+],
+"of": 3,
+"why": "D - Wolf, woman, and griffin are evenly spaced, all whole, none blocking the aquarium.",
+"two": 1,
+"third": "B - All three are fully visible; only the redhead and horned figure slightly touch.",
+"mirrored": [
+0,
+1,
+0,
+1,
+0
+],
+"faces": "1B \u2013 red couch and plants\n2B \u2013 glass-dome shelf and lamp\n3A \u2013 glass-dome shelf and chest\n4B \u2013 red couch and plants\n5A \u2013 lantern and glass-dome shelf"
+}
+}
