@@ -19,7 +19,7 @@ internal sealed partial class CheckBand : Control
     private const float Left = 237, Top = 166, Wide = 1449, High = 156, Face = 116, BarHigh = 43, CardShare = .8f;
     private static readonly Color Glow = new("#ffc94a"), Spark = new("#fff3c4"), Bad = new("#ff3b2e"), Good = new("#8fe04a"), Passed = new("#fff1b0"), PassedRim = new("#6b2a06"), Failed = new("#ff5a3c"), FailedRim = new("#2a0605");
     private static readonly Rect2 Bar = new(463, 80, 652, BarHigh);
-    private static readonly Shader Shader_ = GD.Load<Shader>("res://Playback/check_bar.gdshader");
+    private static readonly Shader Shader_ = GD.Load<Shader>("res://Playback/Checks/check_bar.gdshader");
     private readonly ShaderMaterial _look = new() { Shader = Shader_ };
     private readonly KitTools _kit;
     private readonly string _chance, _failed;
