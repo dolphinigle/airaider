@@ -32,7 +32,7 @@ internal sealed class FightOnStage
             _boss = new(Side.Foes, record.Blows.OfType<Began>().Single().Bout.Foes.Index().First(foe => foe.Item.Rank == Rank.Boss).Index);
             _bossBar = new(kit, name);
         }
-        Moments? moments = cast is null ? null : new(kit, stage, time, cast.Squad, _bossBar, record, sharpness);
+        Moments? moments = cast is null ? null : new(kit, stage, time, cast.Squad, _bossBar, record, shown => _bars!.Visible = shown, sharpness);
         _director = new(stage, record, madeOf, time, begins, moments);
         Vitals = new(record);
         // First what happens counts, then it is shown.

@@ -51,6 +51,8 @@ One page, each banner played on its button over the same stage (`airaider-data/c
 
 **Six of 36 (1 January, later):** the designer: "for quest complete its best if you have 36 possible sprites and its randomly chosen, two for each (race, gender)"; "remove the trumpt et guy, he makes it look weird. instead mimic the treasure chest on the right that appears, find something that works"; "the rest good!" (Combat Start with its harder hit: accepted). `party.py` has the 36 with a sentence each and writes `prompts/party-2..6.txt`, drawn with the first sheet attached; the left side is a loot sack that pops open like the chest and throws out a crown, a goblet and gems (`prompts/pieces-sack.txt`).
 
+**Quest Complete accepted:** "quest complete is great now. i think for the treasures on left/right, probably want several variations too, like 10 variations so its not boring"; "anyways thats good enough. do that then just send to /1/". `treasures.py`: the ten (chest, sack, strongbox, urn, wheelbarrow, casket, weapon barrel, helmet of gems, toad idol, clam) and eight more loose things, drawn on flat magenta, cut by `cut_key.py`; two different ones by chance. Handed to folders 1 and 3: [HANDOVER.md](HANDOVER.md).
+
 ## Next
 
-1. The 36 and the sack on the page; the designer's look. 2. The five other conditions ("Five banners: yes do it"): folder 2, by [FIVE.md](FIVE.md). 3. "lets finalize the quest banners so you can give it to 1": all pieces into `assets/v6/quest-ui/titles`, stills into concept-art.md, one message to folders 1 and 3 with `titles.html`.
+1. Folder 2 draws the five other conditions ([FIVE.md](FIVE.md)): the first one goes to the designer, then all; pieces into `assets/v6/quest-ui/titles`, stills into concept-art.md, a word to folders 1 and 3. 2. Then this experiment is done: verdict and finding.

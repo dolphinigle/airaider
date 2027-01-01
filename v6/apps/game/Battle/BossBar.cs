@@ -8,9 +8,9 @@ namespace Misfits.Game.Battle;
 /// <summary>A boss has the one great bar in the middle, his name on a ribbon over it. When he falls for good it breaks (pictures midquest-4 and 5).</summary>
 internal sealed partial class BossBar : Node2D
 {
-    private const float Wide = 820, High = 30, Down = 214, RibbonHigh = 46, Ends = 88, Above = 9.8f, Whole = 48.3f;
-    private const int Shards = 34, Parts = 8, Letters = 28;
-    private static readonly Color Gold = new("#e3b04a"), Bright = new("#ffe9a0"), Blood = new("#cf2a24"), Shield = new("#3f9bea"), Lost = new("#ffd23e");
+    private const float Wide = 820, High = 30, Down = 214, RibbonHigh = 46, Ends = 88, Above = 9.8f, Whole = 48.3f, Rim = 9;
+    private const int Splinters = 30, Parts = 11, Letters = 28;
+    private static readonly Color Blood = new("#cf2a24"), Shield = new("#3f9bea"), Lost = new("#ffd23e");
     private readonly string _name;
     private readonly Ornament _frame, _ribbon;
     private readonly Inlay _pieces;
@@ -74,25 +74,32 @@ internal sealed partial class BossBar : Node2D
         }
     }
 
-    /// <summary>The frame bursts: its parts turn and drop away from each other, with jagged ends, and gold flies off. His name falls with them.</summary>
+    /// <summary>The frame bursts: jagged pieces that fitted each other turn and drop away, and splinters of its gold fly off. His name falls with them.</summary>
     private void Break()
     {
-        float gone = 1 - MathF.Pow(1 - Math.Min(1, _broken * 1.25f), 2), all = Wide + 2 * Ends, each = all / Parts;
+        float gone = 1 - MathF.Pow(1 - Math.Min(1, _broken * 1.25f), 2), all = Wide + 2 * Ends, large = Whole / _pieces.Whole.Y;
         for (int part = 0; part < Parts; part++)
         {
-            float middle = (part + .5f) * each - all / 2, away = middle / (all / 2), thrown = part * 37 % 11 / 11f - .5f;
-            DrawSetTransform(new(middle + away * 90 * gone + thrown * 30 * gone, (part % 2 == 0 ? -34 : 22) * gone + 190 * gone * gone * (.6f + Math.Abs(thrown))), (thrown * 2.2f + away * .5f) * gone);
-            // Each has its share of the drawn frame.
-            _pieces.Part(this, new(-each / 2 - 3, -Whole / 2, each + 6, Whole), new(_pieces.Whole.X * part / Parts, 0, _pieces.Whole.X / Parts, _pieces.Whole.Y));
+            Vector2[] of = [.. Crack(part), .. Crack(part + 1).Reverse()];
+            float middle = (part + .5f) * all / Parts - all / 2, away = middle / (all / 2), thrown = part * 37 % 11 / 11f - .5f;
+            DrawSetTransform(new(middle + away * 110 * gone + thrown * 40 * gone, (part % 2 == 0 ? -40 : 24) * gone + 190 * gone * gone * (.6f + Math.Abs(thrown))), (thrown * 2.6f + away * .5f) * gone);
+            _pieces.Shard(this, [.. of.Select(point => new Vector2(point.X / _pieces.Whole.X * all - all / 2 - middle, point.Y * large - Whole / 2))], of);
         }
         DrawSetTransform(Vector2.Zero);
-        for (int shard = 0; shard < Shards; shard++)
+        for (int splinter = 0; splinter < Splinters; splinter++)
         {
-            float from = (shard + .5f) / Shards - .5f, side = shard % 2 == 0 ? -1 : 1, turn = shard * 1.7f + gone * (3 + shard % 4), size = 13 + shard * 5 % 19;
-            Vector2 at = new(from * Wide * (1 + .45f * gone), side * (High / 2 + gone * (70 + shard * 37 % 120)) + gone * gone * 150);
-            Vector2[] piece = [at + Vector2.FromAngle(turn) * size, at + Vector2.FromAngle(turn + 2.3f) * size * .7f, at + Vector2.FromAngle(turn + 4.1f) * size * .9f];
-            DrawColoredPolygon(piece, shard % 3 == 0 ? Bright : Gold);
-            DrawPolyline([.. piece, piece[0]], Colours.Ink, 2, antialiased: true);
+            float from = (splinter + .5f) / Splinters, side = splinter % 2 == 0 ? -1 : 1, turn = splinter * 1.7f + gone * (3 + splinter % 4), size = 12 + splinter * 5 % 15;
+            Vector2 at = new((from - .5f) * Wide * (1 + .45f * gone), side * (High / 2 + gone * (70 + splinter * 37 % 120)) + gone * gone * 150);
+            // Broken out of the gold along its upper or lower edge.
+            Vector2 gold = new(from * _pieces.Whole.X, side < 0 ? Rim : _pieces.Whole.Y - Rim);
+            _pieces.Shard(this, [at + Vector2.FromAngle(turn) * size, at + Vector2.FromAngle(turn + 2.3f) * size * .6f, at + Vector2.FromAngle(turn + 4.1f) * size * .8f], [gold + new Vector2(-40, Rim - 2), gold + new Vector2(40, 0), gold + new Vector2(0, 2 - Rim)]);
         }
+    }
+
+    /// <summary>Where the frame cracks before this piece, from top to bottom, in the points of its picture.</summary>
+    private Vector2[] Crack(int before)
+    {
+        float each = _pieces.Whole.X / Parts, at = before * each, bends = before is 0 or Parts ? 0 : each * .28f;
+        return [.. Enumerable.Range(0, 5).Select(step => new Vector2(at + bends * ((before * 29 + step * 47) % 17 / 8f - 1), _pieces.Whole.Y * step / 4))];
     }
 }

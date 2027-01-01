@@ -3,6 +3,7 @@ using Misfits.Core;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Layers;
 using Misfits.Game.Kit.Pieces;
+using Misfits.Game.People;
 using Misfits.Views;
 using Type = Misfits.Game.Kit.Type;
 
@@ -15,13 +16,14 @@ internal sealed partial class LootTile : Control
     private const float Torn = 8;
     private readonly Star _rarity;
     private readonly string _below;
+    private readonly Star? _star;
     private readonly Half _left, _right;
     private readonly Ornament _place;
 
     public LootTile(KitTools kit, LootView loot)
     {
         _rarity = loot.Rarity is { } rarity ? Star.Of(LootSigns.StarsOf(rarity)) : Star.Lowest;
-        _below = loot.HowMuch is { } amount ? Kit.Numbers.Rounded(amount) : loot.Star is { } star ? new string('★', star.Whole) + (star.Halves % 2 == 1 ? "½" : "") : "";
+        (_below, _star) = loot.HowMuch is { } amount ? (Kit.Numbers.Rounded(amount), null) : ("", loot.Star);
         (Size, CustomMinimumSize, PivotOffset, MouseFilter) = (Whole, Whole, Whole / 2, MouseFilterEnum.Pass);
         Tip tip = new(loot.Name);
         MouseEntered += () => kit.Tips.Show(kit, tip, this);
@@ -78,15 +80,18 @@ internal sealed partial class LootTile : Control
 
     private sealed partial class Face(LootTile of) : Control
     {
-        private static readonly Color Gold = new("#f2a91e");
-
         public override void _Draw()
         {
             RarityRim.Draw(this, new(Vector2.Zero, Size), of._rarity);
+            if (of._star is { } star)
+            {
+                float size = Math.Min(24, (Size.X - 20) / Stars.Wide(star, 1));
+                Stars.Draw(this, new((Size.X - Stars.Wide(star, size)) / 2, Size.Y - 14 - size), size, star);
+                return;
+            }
             Font font = Type.Of(Weight.Heavy);
-            bool isStars = of._below.StartsWith('★');
-            DrawStringOutline(font, new(6, Size.Y - 16), of._below, HorizontalAlignment.Center, Size.X - 12, (int)TextSize.Strong, 5, isStars ? Colours.Ink : Colours.Card);
-            DrawString(font, new(6, Size.Y - 16), of._below, HorizontalAlignment.Center, Size.X - 12, (int)TextSize.Strong, isStars ? Gold : Colours.Ink);
+            DrawStringOutline(font, new(6, Size.Y - 16), of._below, HorizontalAlignment.Center, Size.X - 12, (int)TextSize.Strong, 5, Colours.Card);
+            DrawString(font, new(6, Size.Y - 16), of._below, HorizontalAlignment.Center, Size.X - 12, (int)TextSize.Strong, Colours.Ink);
         }
     }
 }

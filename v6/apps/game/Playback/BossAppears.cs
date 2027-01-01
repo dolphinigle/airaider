@@ -3,6 +3,7 @@ using Misfits.Core;
 using Misfits.Game.Battle;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Pieces;
+using Misfits.Game.People;
 using Misfits.Views;
 using Type = Misfits.Game.Kit.Type;
 
@@ -42,7 +43,8 @@ internal sealed partial class BossAppears : Node2D
         {
             _words.AddChild(new Ornament(kit, "round") { Position = new(Left + 10, down), Size = new(side, side) });
             _words.AddChild(new Icon(kit, icon, null) { CustomMinimumSize = Vector2.Zero, Position = new(Left + 10 + side * .17f, down + side * .17f), Size = new(side * .66f, side * .66f), Material = Colours.Edged });
-            string called = star is { } stars ? $"{kit.Book.Say(what)}  {stars}★" : kit.Book.Say(what);
+            string called = kit.Book.Say(what);
+            if (star is { } stars) _words.AddChild(new StarRow(stars) { Position = new(Left + side + 52 + Words.WidthOf(called, size, Weight.Heavy), down + 2), Size = new(5 * (float)size, (float)size) });
             _words.AddChild(new Words(called, size, Weight.Heavy) { Ink = Gold, GivesWay = true, Position = new(Left + side + 34, down - 4), Size = new(Wide - side, (int)size + 14) });
             _words.AddChild(new Words(kit, about, TextSize.Strong, Weight.Bold) { Ink = Colours.OnDark, GivesWay = true, Position = new(Left + side + 34, down + (int)size + 6), Size = new(Wide - side, 36) });
             down += side + 24;

@@ -3,6 +3,7 @@ using Misfits.Calendar;
 using Misfits.Core;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Pieces;
+using Misfits.Game.People;
 using Misfits.Game.Playback;
 using Misfits.Items;
 using Misfits.Quests;
@@ -113,8 +114,8 @@ internal sealed partial class PrizeTile : Control
         (Size, MouseFilter) = (new(Wide, High), MouseFilterEnum.Ignore);
         _rim = loot.Rarity is Key<Rarity> rarity ? Colours.Rarity(LootSigns.StarsOf(rarity)) : Colours.Gilt;
         AddChild(new Icon(kit, LootSigns.Of(loot), loot.Name) { CustomMinimumSize = Vector2.Zero, Position = new(11, 5), Size = new(52, 52) });
-        string says = loot.HowMuch is { } amount ? Numbers.Rounded(amount) : loot.Star is { } star ? $"{star}★" : "";
-        AddChild(new Words(says, TextSize.Small, Weight.Heavy) { Align = HorizontalAlignment.Center, GivesWay = true, Position = new(4, 57), Size = new(Wide - 8, 24) });
+        if (loot.HowMuch is { } amount) AddChild(new Words(Numbers.Rounded(amount), TextSize.Small, Weight.Heavy) { Align = HorizontalAlignment.Center, GivesWay = true, Position = new(4, 57), Size = new(Wide - 8, 24) });
+        else if (loot.Star is { } star) AddChild(new StarRow(star) { IsCentred = true, Position = new(6, 58), Size = new(Wide - 12, 20) });
     }
 
     public override void _Draw()

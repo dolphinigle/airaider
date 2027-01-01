@@ -11,9 +11,9 @@ namespace Misfits.Game.Battle;
 /// </summary>
 internal sealed partial class Bars : Node2D
 {
-    private const float Wide = 170, High = 15, GoldHigh = 8, Gap = 5, Edge = 2.5f, Over = 26, MostOver = 160, Highest = 176;
+    private const float Wide = 170, High = 15, GoldHigh = 8, Gap = 8, Edge = 2.5f, Over = 26, MostOver = 160, Highest = 176;
     private const double Lit = .35, Drains = .5, Flashes = .16;
-    private static readonly Color Ours = new("#63c22f"), Theirs = new("#d23325"), Lost = new("#ffd23e"), Shield = new("#3f9bea"), Gold = new("#f0b73a"), White = new("#fffaf2"), Ink = new("#17100c"), Shine = new(1, 1, 1, .28f);
+    private static readonly Color Ours = new("#63c22f"), Theirs = new("#d23325"), Lost = new("#ffd23e"), Shield = new("#3f9bea"), Gold = new("#f0b73a"), White = new("#fffaf2"), Ink = new("#17100c");
 
     /// <summary>What is still lit of somebody's health, and since when.</summary>
     private sealed class Draining
@@ -30,6 +30,7 @@ internal sealed partial class Bars : Node2D
     private readonly IReadOnlyList<Who> _bosses;
     private readonly Dictionary<Who, Draining> _lit;
     private readonly LastingSigns _signs;
+    private readonly Rod _rod;
     private double _now;
 
     public Bars(KitTools kit, BattleStage stage, Director director, Vitals vitals, BattleRecord record)
@@ -37,7 +38,7 @@ internal sealed partial class Bars : Node2D
         (_stage, _director, _vitals, _charges) = (stage, director, vitals, new(record));
         _bosses = [.. record.Blows.OfType<Began>().Single().Bout.Foes.Index().Where(foe => foe.Item.Rank == Rank.Boss).Select(foe => new Who(Side.Foes, foe.Index))];
         _lit = vitals.All.ToDictionary(one => one.Key, one => new Draining { From = one.Value.Share });
-        (_signs, TextureFilter) = (new(kit, QueueRedraw), TextureFilterEnum.LinearWithMipmaps);
+        (_signs, _rod, TextureFilter) = (new(kit, QueueRedraw), new(kit, QueueRedraw), TextureFilterEnum.LinearWithMipmaps);
         director.Shows += Take;
     }
 
@@ -45,6 +46,7 @@ internal sealed partial class Bars : Node2D
     {
         _director.Shows -= Take;
         _signs.Dispose();
+        _rod.Dispose();
     }
 
     /// <param name="seconds">As fast as the fight is shown.</param>
@@ -73,17 +75,16 @@ internal sealed partial class Bars : Node2D
         // All on one line as far as heads allow it, and each where they belong, also while they are with somebody else to strike them.
         float line = _vitals.All.Keys.Where(one => !_bosses.Contains(one)).Min(one => _stage[one].Above.Y);
         Rect2 health = new(_stage[who].Home.X - wide / 2, Math.Max(Highest, Math.Max(line, above.Y - MostOver) - Over - High - Gap - GoldHigh), wide, High);
-        Frame(health, White);
+        _rod.Draw(this, health);
         float shield = vital.Shielded, hp = vital.Share, blue = Math.Min(hp, 1 - shield);
-        Fill(health, hp, _lit[who].From, Lost);
-        Fill(health, 0, hp, who.Side == Side.Squad ? Ours : Theirs);
-        Fill(health, blue, blue + shield, Shield);
-        DrawRect(new(health.Position, new(wide * Math.Max(hp, blue + shield), 5)), Shine);
+        Rod.Fill(this, health, hp, _lit[who].From, Lost);
+        Rod.Fill(this, health, 0, hp, who.Side == Side.Squad ? Ours : Theirs);
+        Rod.Fill(this, health, blue, blue + shield, Shield);
 
         Rect2 gold = new(health.Position.X, health.End.Y + Gap, wide, GoldHigh);
-        Frame(gold, null);
+        DrawRect(gold.Grow(Edge), Ink);
         bool strikes = _now < _lit[who].Struck + Flashes;
-        Fill(gold, 0, strikes ? 1 : _charges.Of(who, _director.Clock), strikes ? White : Gold);
+        Rod.Fill(this, gold, 0, strikes ? 1 : _charges.Of(who, _director.Clock), strikes ? White : Gold);
 
         Vector2 sign = new(health.End.X + LastingSigns.Side / 2 + 10, health.GetCenter().Y + 2);
         foreach (Lasting what in _vitals.On(who, _director.Clock))
@@ -91,17 +92,6 @@ internal sealed partial class Bars : Node2D
             _signs.Print(this, what, sign);
             sign.X += LastingSigns.Side + 6;
         }
-    }
-
-    private void Frame(Rect2 bar, Color? rim)
-    {
-        if (rim is { } colour) DrawRect(bar.Grow(Edge * 2), colour);
-        DrawRect(bar.Grow(Edge), Ink);
-    }
-
-    private void Fill(Rect2 bar, float from, float to, Color colour)
-    {
-        if (to > from) DrawRect(new(bar.Position.X + bar.Size.X * from, bar.Position.Y, bar.Size.X * (to - from), bar.Size.Y), colour);
     }
 
     private void Take(Shown shown)

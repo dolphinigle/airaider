@@ -30,3 +30,20 @@ public static class Stars
         on.DrawTextureRectRegion(One.Value, new(at + new Vector2(stars.Whole * size * Beside, 0), size / 2, size), new(0, 0, whole.X / 2, whole.Y));
     }
 }
+
+/// <summary>Stars in a row, as large as their place is high.</summary>
+internal sealed partial class StarRow : Control
+{
+    private readonly Star _stars;
+
+    public StarRow(Star stars) => (_stars, MouseFilter, TextureFilter) = (stars, MouseFilterEnum.Ignore, TextureFilterEnum.LinearWithMipmaps);
+
+    /// <summary>In the middle of its place, not at its left.</summary>
+    public bool IsCentred { get; init; }
+
+    public override void _Draw()
+    {
+        float size = Math.Min(Size.Y, Size.X / Stars.Wide(_stars, 1));
+        Stars.Draw(this, IsCentred ? new((Size.X - Stars.Wide(_stars, size)) / 2, (Size.Y - size) / 2) : Vector2.Zero, size, _stars);
+    }
+}

@@ -2,7 +2,6 @@ using Godot;
 using Misfits.Core;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Pieces;
-using Misfits.Game.People;
 using Misfits.Views;
 
 namespace Misfits.Game.Fort.Page.Inside;
@@ -46,14 +45,4 @@ internal static class RelicGrid
 {
     public static void Lay(KitTools kit, Control on, Seq<RelicCardView> relics, Rect2 where, int first, Action<int> turns, Action<RelicCardView> does) =>
         Paged.Lay(kit, on, relics.Count, RelicPiece.Whole, where, first, turns, at => new RelicPiece(kit, relics[at], () => does(relics[at])));
-}
-
-/// <summary>Stars in a row, as large as their place is high.</summary>
-internal sealed partial class StarRow : Control
-{
-    private readonly Star _stars;
-
-    public StarRow(Star stars) => (_stars, MouseFilter, TextureFilter) = (stars, MouseFilterEnum.Ignore, TextureFilterEnum.LinearWithMipmaps);
-
-    public override void _Draw() => Stars.Draw(this, Vector2.Zero, Math.Min(Size.Y, Size.X / Stars.Wide(_stars, 1)), _stars);
 }

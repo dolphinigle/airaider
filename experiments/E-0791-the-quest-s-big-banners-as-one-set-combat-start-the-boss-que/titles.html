@@ -13,6 +13,11 @@ const strip=(t,at,y,wide,says,more)=>{const w=back((t-at)/.19);if(t<=at||w<.01)r
  if(more){g.font='700 25px Merriweather,Georgia,serif';const gap=34,ic=34,ws=more.map(m=>ic+8+g.measureText(m[1]).width);let x=-(ws.reduce((a,b)=>a+b)+gap*(more.length-1))/2;g.textAlign='left';more.forEach((m,k)=>{const p=I[m[0]]&&I[m[0]].p;if(p)g.drawImage(p,x,30-ic/2,ic,ic*p.height/p.width);g.fillText(m[1],x+ic+8,31);x+=ws[k]+gap})}g.restore()};
 // Everything that is a figure moves like paper on a stick: twelve to fifteen pictures a second.
 const on=(t,n=12)=>Math.floor(t*n)/n;
+// Who parties: 36 drawn, two of each people and gender; six by chance each time, no two of one people.
+const WHO=['orc', 'elf', 'wolfkin', 'southerner', 'catkin', 'northerner', 'orc', 'orc', 'orc', 'elf', 'elf', 'elf', 'dragonkin', 'dragonkin', 'dragonkin', 'dragonkin', 'wolfkin', 'wolfkin', 'wolfkin', 'catkin', 'catkin', 'catkin', 'northerner', 'northerner', 'northerner', 'westerner', 'westerner', 'westerner', 'westerner', 'easterner', 'easterner', 'easterner', 'easterner', 'southerner', 'southerner', 'southerner'];let company=[];
+const gather=()=>{const a=WHO.map((_,i)=>i+1);for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}company=[];const seen=new Set;for(const n of a)if(company.length<6&&!seen.has(WHO[n-1])){seen.add(WHO[n-1]);company.push(n)};hoards=HOARD.map((_,i)=>i).sort(()=>Math.random()-.5).slice(0,2)};
+// Ten treasures, two different ones by chance each time: the picture, then what it throws.
+const COIN=['complete-6','complete-7','complete-8'],HOARD=[['complete-2',COIN],['sack-1',['sack-2','sack-3','sack-4','sack-5']],['hoard-3',['loot-1',...COIN]],['hoard-4',['loot-2','loot-3','loot-5']],['hoard-5',['sack-3',...COIN]],['hoard-6',['loot-4','loot-5','sack-2']],['hoard-7',['loot-6','complete-6']],['hoard-8',['sack-4','sack-5','loot-7']],['hoard-9',['loot-8',...COIN]],['hoard-10',['loot-3','loot-2','complete-7']]];let hoards=[0,1];gather();
 const SC={
 combat:{bg:'joust-stage',end:1.95,fade:1.5,still:1.2,pics:['w-knight','w-bones','w-burst','w-dust-1','w-dust-2'],sounds:[['paper',.03,.5],['hooves',.08,.9,.84],['lance',.8,1],['steel',.82,.8],['thump',.81,1]],draw(t){const H=.82,R=.08,Y=272,run=t=>-1+cl((t-R)/(H-R))**1.25;
  for(let k=0;k<6;k++)for(const way of [1,-1]){const b=R+.06+k*.13,age=(t-b)/.42;if(age<0||age>1)continue;const x=800-way*(190-run(b)*900+170);put(k%2?'w-dust-1':'w-dust-2',x-way*age*50,Y+70-age*22,100+105*out(age),{a:(1-age)*.95,flip:way})}
@@ -20,13 +25,12 @@ combat:{bg:'joust-stage',end:1.95,fade:1.5,still:1.2,pics:['w-knight','w-bones',
  const q=t-H,hit=q>0&&q<.45?(1-q/.45)**1.6:0,n30=Math.floor(q*30),jx=hit*26*(n30%2?1:-1),jy=hit*15*[1,-1,-.5,.7][Math.max(0,n30)%4],kick=q>0?Math.sin(cl(q/.3)*PI):0;
  for(const [n,way,lead,wide] of [['w-bones',-1,175,399],['w-knight',1,205,475]]){const s=Math.min(H,on(t,15)),far=-run(s),beat=(s-H)*15;if(t>R)put(n,800-way*(lead+far*900+kick*26)+jx,Y-34-Math.abs(Math.sin(beat))*20+jy-kick*8,wide*(1+.07*hit),{turn:way*(-.03+.08*Math.sin(beat)-.1*kick)+hit*.05*(n30%2?1:-1)})}
  if(t>H)put('w-burst',800-jx*.6,Y-48-jy*.5,(130+75*out(q/.07))*(1+.3*hit),{turn:hit*.12*(n30%2?1:-1)});strip(t,.05,Y+48,820,'Combat Start!')}},
-complete:{bg:'stage-complete',end:99,still:2.2,pics:['party-1','party-2','party-3','party-4','party-5','party-6','complete-2','sack-1','sack-2','sack-3','sack-4','sack-5','complete-5','complete-6','complete-7','complete-8'],sounds:[['s-complete',0],['s-cheer',.35]],draw(t){const s=on(t),all=[1,2,3,4,5,6].map(k=>'party-'+k),z=184/Math.max(...all.map(n=>I[n].p.height));
+complete:{bg:'stage-complete',end:99,still:2.2,pics:[...Array.from({length:36},(_,i)=>'party-'+(i+1)),'complete-2','sack-1','sack-2','sack-3','sack-4','sack-5','complete-5','complete-6','complete-7','complete-8',...[3,4,5,6,7,8,9,10].map(n=>'hoard-'+n),...[1,2,3,4,5,6,7,8].map(n=>'loot-'+n)],sounds:[['s-complete',0],['s-cheer',.35]],draw(t){const s=on(t),all=company.map(k=>'party-'+k),z=all.map(n=>Math.min(.345,172/I[n].p.height));
  // The company parties behind the words: up one after the other, then each bobs and sways to a beat of its own; the back three first.
- for(const k of [1,3,5,0,2,4]){const b=.2+k*.07,v=back(inn(t,b,.3));if(t<=b)continue;const bob=t>b+.3?Math.abs(Math.sin(s*5.4+k*1.3))*11:0;put(all[k],800+(k-2.5)*116,296-I[all[k]].p.height*z/2+(1-v)*190-bob,I[all[k]].p.width*z,{py:1,turn:.055*Math.sin(s*5.4/2+k*2.1)})}
- // Left and right answer each other: the loot sack pops up first, then the chest; each throws out what it holds.
- for(const [n,x,b] of [['sack-1',428,.6],['complete-2',1172,.75]]){const pop=back(inn(t,b,.25)),h=n==='sack-1'?138:168*I[n].p.height/I[n].p.width,w=h*I[n].p.width/I[n].p.height;if(t>b)put(n,x,262-h/2*pop,w*pop,{turn:t<b+.55?.05*Math.sin(s*20):0})}
- for(let k=0;k<8;k++){const b=.7+k*.13,age=s-b;if(age<0||age>1)continue;put('sack-'+(2+k%4),428+(k%2?1:-1)*(12+k*13)*age*1.5,172-230*age+330*age*age,k%4<2?38:30,{turn:age*4+k,a:cl((1-age)*5)})}
- for(let k=0;k<9;k++){const b=.85+k*.11,age=(s-b)/1;if(age<0||age>1)continue;put('complete-'+(6+k%3),1172+(k%2?1:-1)*(12+k*13)*age*1.5,175-230*age+330*age*age,30,{turn:age*5+k,a:cl((1-age)*5)})}
+ for(const k of [1,3,5,0,2,4]){const b=.2+k*.07,v=back(inn(t,b,.3));if(t<=b)continue;const bob=t>b+.3?Math.abs(Math.sin(s*5.4+k*1.3))*11:0;put(all[k],800+(k-2.5)*107,296-I[all[k]].p.height*z[k]/2+(1-v)*190-bob,I[all[k]].p.width*z[k],{py:1,turn:.055*Math.sin(s*5.4/2+k*2.1)})}
+ // Left and right answer each other: one treasure pops up, then the other; each throws out what it holds.
+ for(const [h,x,b] of [[hoards[0],404,.6],[hoards[1],1203,.75]]){const [n,throws]=HOARD[h],p=I[n].p,z=Math.min(160/p.width,124/p.height),pop=back(inn(t,b,.25));if(t>b)put(n,x,262-p.height*z/2*pop,p.width*z*pop,{turn:t<b+.55?.05*Math.sin(s*20):0});
+  for(let k=0;k<9;k++){const at=b+.1+k*.12,age=s-at;if(age<0||age>1)continue;put(throws[k%throws.length],x+(k%2?1:-1)*(12+k*13)*age*1.5,173-230*age+330*age*age,32,{turn:age*5+k,a:cl((1-age)*5)})}}
  for(const b of [1,2.6]){const age=(s-b)/1.1;if(age>0&&age<1)put('complete-5',905+50*age,150-150*age+190*age*age,54,{turn:age*4})}
  strip(t,.05,285,750,'Quest Complete')}},
 failed:{bg:'stage-failed',end:99,still:3,pics:['failed-1','failed-2','failed-3','failed-4'],sounds:[['s-failed',0],['s-cart',.95]],draw(t){const s=on(t,10);
@@ -49,11 +53,11 @@ const name=()=>(location.hash.slice(1) in SC?location.hash.slice(1):'combat');le
 function draw(t){real.drawImage(I[S.bg].p,0,0,1600,900);if(t>=S.end)return;g.clearRect(0,0,1600,900);S.draw(t);
  // All of it fades as one; the interface at the top stays over it.
  real.save();real.beginPath();real.rect(0,92,1600,640);real.clip();real.globalAlpha=S.fade?1-cl((t-S.fade)/(S.end-S.fade)):1;real.drawImage(L,0,0);real.restore()}
-const play=k=>{const id=++me,t0=performance.now(),cue=snd.map(a=>[a.at,a]);snd.forEach(a=>a.pause());
+const play=k=>{gather();const id=++me,t0=performance.now(),cue=snd.map(a=>[a.at,a]);snd.forEach(a=>a.pause());
  const f=()=>{if(id!==me)return;const t=(performance.now()-t0)/1000*k;for(const q of cue)if(q[1]&&t>=q[0]){q[1].currentTime=0;q[1].volume=q[1].vol;q[1].play().catch(()=>{});q[1]=null}for(const a of snd)if(a.stop&&t>=a.stop&&!a.paused)a.pause();draw(t);if(t<Math.min(S.end+.1,12))requestAnimationFrame(f);else if(S.end<99)setTimeout(()=>id===me&&draw(S.still),900)};f()};
 const go=async()=>{const n=name();me++;snd.forEach(a=>a.pause());S=SC[n];window.__ready=0;
  await Promise.all([...[S.bg,'w-strip',...S.pics].filter(n=>!I[n]).map(n=>new Promise(r=>{const p=new Image;p.onload=()=>{I[n]={p,s:n===S.bg?null:shade(p)};r()};p.onerror=()=>{console.error('missing '+n);r()};p.src=n+'.webp'})),document.fonts.load('900 62px Merriweather').catch(()=>{}),document.fonts.load('700 25px Merriweather').catch(()=>{})]);
  snd=S.sounds.map(([f,at,vol=1,stop])=>{const a=new Audio(f+'.ogg');a.preload='auto';return Object.assign(a,{at,vol,stop})});
  draw(S.still);window.__ready=n};
-document.getElementById('p').onclick=c.onclick=()=>play(1);document.getElementById('s').onclick=()=>play(.3);window.__draw=draw;addEventListener('hashchange',go);go();
+document.getElementById('p').onclick=c.onclick=()=>play(1);document.getElementById('s').onclick=()=>play(.3);window.__draw=draw;window.__who=(a,h)=>{company=a;if(h)hoards=h};addEventListener('hashchange',go);go();
 }</script></body></html>
