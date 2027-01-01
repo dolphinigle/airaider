@@ -5,6 +5,8 @@ set -uo pipefail
 cd "$(dirname "$0")/.."; . tools/env.sh
 # A PC with nothing to do slows its processor down, and the test would measure that. This keeps it awake, and gives way to everything else.
 nice -n 19 sh -c 'while :; do :; done' & awake=$!
+# What the fastest moment of this PC was, kept for all working folders (apps/game/Measure/Yardstick.cs).
+export MISFITS_YARDSTICK=/mnt/work/airaider/airaider-data/lag-yardstick.txt
 said=$(mktemp); trap 'kill $awake; rm -f "$said"' EXIT
 play() {
   env -u WAYLAND_DISPLAY timeout -k 2 400 xvfb-run -a -s "-screen 0 1920x1080x24" "$GODOT" --path apps/game --display-driver x11 --audio-driver Dummy --resolution 320x180 -- --lag "$@" > "$said" 2>&1
