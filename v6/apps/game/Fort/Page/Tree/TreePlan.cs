@@ -111,16 +111,16 @@ internal static class TreePlan
         new() { Before = ["pillory-hall", "watchtower", "torture-chamber"], To = ["captive-yard", "thrall-mess", "discipline-yard"], RailAcross = 7.769f },
     ];
 
-    /// <summary>The upper left corner of each family's name.</summary>
-    public static readonly IReadOnlyDictionary<BuildFamily, Vector2> Names = new Dictionary<BuildFamily, Vector2>
+    /// <summary>The place of each family's name: up to the next sign, or to the edge of the page.</summary>
+    public static readonly IReadOnlyDictionary<BuildFamily, Rect2> Names = new Dictionary<BuildFamily, Rect2>
     {
-        [BuildFamily.Morale] = new(26, 36),
-        [BuildFamily.Farmland] = new(1228, 40),
-        [BuildFamily.Industry] = new(1228, 905),
-        [BuildFamily.Prestige] = new(858, 290),
-        [BuildFamily.Quests] = new(392, 888),
-        [BuildFamily.Others] = new(640, 905),
-        [BuildFamily.Thralls] = new(40, 650),
+        [BuildFamily.Morale] = new(26, 36, 214, 56),
+        [BuildFamily.Farmland] = new(1228, 40, 224, 56),
+        [BuildFamily.Industry] = new(1228, 905, 224, 56),
+        [BuildFamily.Prestige] = new(858, 290, 224, 56),
+        [BuildFamily.Quests] = new(392, 888, 246, 56),
+        [BuildFamily.Others] = new(640, 905, 170, 56),
+        [BuildFamily.Thralls] = new(40, 650, 204, 56),
     };
 
     /// <summary>The blank places between the families, each with its woodcut (point 2808). No sign, name or line comes near them.</summary>

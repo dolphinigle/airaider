@@ -69,13 +69,11 @@ internal sealed partial class TreeSign : Pressable
 /// <summary>The name of a family with its picture, in the colour of its lines. No box (point 2813).</summary>
 internal sealed partial class FamilyName : Control
 {
-    private const float High = 56;
-
-    public FamilyName(KitTools kit, FamilyView family)
+    public FamilyName(KitTools kit, FamilyView family, Rect2 place)
     {
-        MouseFilter = MouseFilterEnum.Ignore;
-        string name = kit.Book.Say(family.Name);
-        AddChild(new Icon(kit, FamilyTab.IconOf(family.Family), null) { CustomMinimumSize = Vector2.Zero, Size = new(High, High) });
-        AddChild(new Words(name, TextSize.Heading, Weight.Heavy) { Ink = Colours.Family((int)family.Family), Position = new(High + 8, 0), Size = new(Words.WidthOf(name, TextSize.Heading, Weight.Heavy), High) });
+        float high = place.Size.Y, from = high + 8;
+        (Position, Size, MouseFilter) = (place.Position, place.Size, MouseFilterEnum.Ignore);
+        AddChild(new Icon(kit, FamilyTab.IconOf(family.Family), null) { CustomMinimumSize = Vector2.Zero, Size = new(high, high) });
+        AddChild(new Words(kit, family.Name, TextSize.Heading, Weight.Heavy) { Ink = Colours.Family((int)family.Family), GivesWay = true, Least = 16, CustomMinimumSize = Vector2.Zero, Position = new(from, 0), Size = new(place.Size.X - from, high) });
     }
 }

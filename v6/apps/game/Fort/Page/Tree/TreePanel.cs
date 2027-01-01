@@ -20,7 +20,7 @@ internal sealed record TreePanelWays(Action Next, Action Inside, Action Closes, 
 internal sealed partial class TreePanel : SidePanel
 {
     private const int FacesInARow = 4, MostFaces = 8, GoodsInARow = 7;
-    private const float PictureHigh = 214;
+    private const float PictureHigh = 150;
     private readonly KitTools _kit;
     private readonly TreePanelWays _ways;
 
@@ -36,7 +36,7 @@ internal sealed partial class TreePanel : SidePanel
         Rows.AddChild(new Words(kit, view.Build.About, TextSize.Small, Weight.Plain) { Wraps = true });
         if (view.Work is { } work) LayWork(work);
         if (view.Build.Goods.Count + view.Gives.Count > 0) Rows.AddChild(Head(Line.Of("fort-page/tree/gives")));
-        foreach (Gift gift in view.Gives) Rows.AddChild(Row(new Icon(kit, SignOf(gift), null), new Words(kit, Line.Of($"fort-page/tree/{gift.ToString().ToLowerInvariant()}"), TextSize.Small, Weight.Bold) { GivesWay = true, SizeFlagsHorizontal = SizeFlags.ExpandFill }));
+        if (view.Gives.Count > 0) Rows.AddChild(Row([.. view.Gives.SelectMany(IEnumerable<Control> (gift) => [new Icon(kit, SignOf(gift), null), new Words(kit, Line.Of($"fort-page/tree/{gift.ToString().ToLowerInvariant()}"), TextSize.Small, Weight.Bold) { GivesWay = true, SizeFlagsHorizontal = SizeFlags.ExpandFill }])]));
         foreach (TierGoods goods in view.Build.Goods) Rows.AddChild(Row(new TierBanner(goods.Tier, 30), GoodsOf(goods)));
         Rows.AddChild(Room());
         LayNext(view, first);
@@ -48,7 +48,7 @@ internal sealed partial class TreePanel : SidePanel
         Line places = work.Works ? Line.Of("fort-page/tree/taken", ("skill", work.Skill.Name), ("taken", Amount.Of(work.Who.Count)), ("places", Amount.Of(work.Places)))
             : Line.Of("fort-page/tree/places", ("skill", work.Skill.Name), ("places", Amount.Of(work.Places)));
         Topic.OfSkill skill = new(work.Skill.Key);
-        Rows.AddChild(new FactRow(_kit, new(null, skill, null, work.Job, places, null, Feel.Plain), new(0, 58), () => _kit.Asks(skill)));
+        Rows.AddChild(new FactRow(_kit, new(null, skill, null, work.Job, places, null, Feel.Plain), new(0, 50), () => _kit.Asks(skill)));
         if (!work.Works)
         {
             Line says = work.Who.Count > 0 ? Line.Of("fort-page/tree/best") : Line.Of("fort-page/build/nobody", ("skill", work.Skill.Name));
@@ -70,14 +70,20 @@ internal sealed partial class TreePanel : SidePanel
         SignView sign = view.Build.Sign;
         if (sign.Price.Count > 0) Rows.AddChild(Prices.Large(_kit, sign.Price, isOnPaper: true));
         // It is the list of all buildings: whatever stands can be entered from here, also while one more of it could be built (point 4447).
-        if (sign.Tier is not null && sign.State != SignState.Built) Rows.AddChild(new WordButton(_kit, Line.Of("fort-page/build/inside"), _ways.Inside));
-        Rows.AddChild(sign.State switch
-        {
-            SignState.Locked => new WordButton(_kit, Line.Of("fort-page/build/first", ("building", first!)), _ways.Next, icon: Signs.Of(sign.First[0])),
-            SignState.Built => new WordButton(_kit, Line.Of("fort-page/build/inside"), _ways.Inside),
-            SignState.Short => new WordButton(_kit, Line.Of("fort-page/build/not-yet"), _ways.Next, Deed.Main, icon: "buttons/build-here") { WhyNot = [BuildPanel.ShortOf(sign)] },
-            _ => new WordButton(_kit, Line.Of(sign.Tier is null ? "fort-page/build/build" : "fort-page/build/another"), _ways.Next, Deed.Main, icon: "buttons/build-here"),
-        });
+        WordButton[] ways =
+        [
+            .. sign.Tier is null ? Array.Empty<WordButton>() : [new(_kit, Line.Of("fort-page/build/inside"), _ways.Inside)],
+            .. sign.State switch
+            {
+                SignState.Built => Array.Empty<WordButton>(),
+                SignState.Locked => [new(_kit, Line.Of("fort-page/build/first", ("building", first!)), _ways.Next, icon: Signs.Of(sign.First[0]))],
+                SignState.Short => [new(_kit, Line.Of("fort-page/build/not-yet"), _ways.Next, Deed.Main, icon: "buttons/build-here") { WhyNot = [BuildPanel.ShortOf(sign)] }],
+                _ => [new(_kit, Line.Of(sign.Tier is null ? "fort-page/build/build" : "fort-page/build/another"), _ways.Next, Deed.Main, icon: "buttons/build-here")],
+            },
+        ];
+        // As wide as the panel has room, whatever their words: these give way.
+        foreach (WordButton one in ways) (one.SizeFlagsHorizontal, one.CustomMinimumSize) = (SizeFlags.ExpandFill, one.CustomMinimumSize with { X = 0 });
+        Rows.AddChild(Row(ways));
     }
 
     private Words Head(Line says) => new(_kit, says, TextSize.Strong, Weight.Heavy) { GivesWay = true };

@@ -14,7 +14,8 @@ namespace Misfits.Game.Fort.Page.Tree;
 /// </summary>
 internal sealed partial class BuildingTree : Control
 {
-    private const float PanelWide = 414, Strip = 48;
+    internal const float PanelWide = 414;
+    private const float Strip = 48;
     private readonly KitTools _kit;
     private readonly FortStage _stage;
     private readonly RoomPictures _rooms;
@@ -57,6 +58,9 @@ internal sealed partial class BuildingTree : Control
         back?.Invoke();
     }
 
+    /// <summary>What is told at the right.</summary>
+    internal TreePanel? Panel => _panel;
+
     public void Play(Playing playing) => _playing = playing;
 
     /// <summary>What stayed the same isn't made anew. The rest is made in the pictures that follow, also while nobody sees it: so it opens at once.</summary>
@@ -91,7 +95,7 @@ internal sealed partial class BuildingTree : Control
     private void LayGround(BuildView view)
     {
         foreach ((string woodcut, Rect2 where) in TreePlan.Woodcuts) _page.AddChild(new Woodcut(woodcut) { Position = where.Position, Size = where.Size });
-        foreach (FamilyView family in view.Families) _page.AddChild(new FamilyName(_kit, family) { Position = TreePlan.Names[family.Family] });
+        foreach (FamilyView family in view.Families) _page.AddChild(new FamilyName(_kit, family, TreePlan.Names[family.Family]));
     }
 
     private void Put(SignView sign)
