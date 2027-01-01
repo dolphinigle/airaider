@@ -2,22 +2,23 @@ using Godot;
 using Misfits.Core;
 using Misfits.Fight;
 using Misfits.Game.Kit;
+using Misfits.Game.Kit.Pieces;
 using Side = Misfits.Fight.Side;
 using Type = Misfits.Game.Kit.Type;
 
 namespace Misfits.Game.Battle;
 
 /// <summary>
-/// The number over whoever is struck, larger the harder the blow, edged in the colour of its damage; CRIT above it, and a ribbon at its corner when they
+/// The number over whoever is struck, larger the harder the blow, edged in the colour of its damage; CRIT above it, and a slip at its corner when they
 /// are weak to it or resist it (accepted: D-1103 points 3352, 3398, from experiments/E-0716).
 /// </summary>
 internal sealed partial class HitNumbers(KitTools kit, BattleStage stage) : Node2D
 {
     // The accepted page is 1600 wide, this stage 1920.
     private const float OfPage = BattleStage.Wide / 1600, Tilt = -.09f;
-    private const double Great = 1.15, Small = .8, Fades = .24, RibbonAfter = .07, RibbonPops = .13;
+    private const double Great = 1.15, Small = .8, Fades = .24, SlipAfter = .07, SlipPops = .13;
     private const float Crit = 205, CritResisted = 170, Weak = 132, Plain = 104, Resisted = 84, Least = 62;
-    private static readonly Color Ink = new("#17100c"), White = new("#ffffff"), Paper = new("#fffaf2"), Green = new("#2c8a37"), Red = new("#b52a20"), Heals = new("#4fae3a");
+    private static readonly Color Ink = new("#17100c"), White = new("#ffffff"), Green = new("#46b54c"), Red = new("#dc4a3a"), Heals = new("#4fae3a");
 
     /// <param name="word">CRIT. None: a plain blow.</param>
     private sealed class One(string text, Vector2 at, float size, Color rim, string? word, Match match)
@@ -33,6 +34,11 @@ internal sealed partial class HitNumbers(KitTools kit, BattleStage stage) : Node
     }
 
     private readonly List<One> _all = [];
+    private Inlay? _slip;
+
+    public override void _EnterTree() => (_slip, TextureFilter) = (new(kit, "slip", QueueRedraw), TextureFilterEnum.LinearWithMipmaps);
+
+    public override void _ExitTree() => _slip?.Dispose();
 
     public void Take(Shown shown)
     {
@@ -88,7 +94,7 @@ internal sealed partial class HitNumbers(KitTools kit, BattleStage stage) : Node
         Vector2 at = one.At - new Vector2(0, up);
         DrawSetTransform(at, Tilt, new(pops, pops));
         float wide = Letters(one.Text, one.Size, 0, one.Rim, clear), wordWide = one.Word is { } word ? Letters(word, one.Size * .4f, -one.Size * .86f, one.Rim, clear) : 0;
-        if (one.Match != Match.Usual && one.Age > RibbonAfter) Ribbon(one, at, wide, wordWide, clear);
+        if (one.Match != Match.Usual && one.Age > SlipAfter) Slip(one, at, wide, wordWide, clear);
         DrawSetTransform(Vector2.Zero);
     }
 
@@ -105,28 +111,22 @@ internal sealed partial class HitNumbers(KitTools kit, BattleStage stage) : Node
         return wide;
     }
 
-    /// <summary>Straight beside the number's top right corner (D-1103 point 4335; before that it ran down slanted, point 3398).</summary>
-    private void Ribbon(One one, Vector2 number, float wide, float wordWide, float clear)
+    /// <summary>A straight torn slip, dyed, beside the number's top right corner (D-1103 point 4335; before that it ran down slanted, point 3398).</summary>
+    private void Slip(One one, Vector2 number, float wide, float wordWide, float clear)
     {
         bool isWeak = one.Match == Match.Weak;
         string word = kit.Book.Say(Line.Of(isWeak ? "battle/weak" : "battle/resisted"));
         Font font = Type.Of(Weight.Heavy);
-        float size = (one.Word is null ? isWeak ? 40 : 36 : 52) * OfPage * .78f, text = font.GetStringSize(word, fontSize: (int)size).X, arrow = size * .62f, length = text + arrow + size * 1.05f, high = size * 1.34f, slant = size * .24f;
-        float pops = 1 + .7f * (1 - Ease((float)((one.Age - RibbonAfter) / RibbonPops)));
-        Vector2 corner = new(Math.Max(wide / 2 - one.Size * .22f, wordWide / 2 + size * .62f), -one.Size * (one.Word is null ? .92f : .84f));
-        Vector2 middle = number + new Vector2(corner.X + corner.Y * .09f, corner.Y - corner.X * .09f) + new Vector2(length / 2, 0);
+        float size = (one.Word is null ? isWeak ? 40 : 36 : 52) * OfPage * .78f, text = font.GetStringSize(word, fontSize: (int)size).X, arrow = size * .62f, length = text + arrow + size * 1.5f, high = size * 1.6f;
+        float pops = 1 + .7f * (1 - Ease((float)((one.Age - SlipAfter) / SlipPops)));
+        Vector2 middle = number + new Vector2(Math.Max(wide / 2 - one.Size * .22f, wordWide / 2 + size * .62f) + length / 2, -one.Size * (one.Word is null ? .92f : .84f));
         DrawSetTransform(middle, 0, new(pops, pops));
-        Plate(size * .2f, Paper);
-        Plate(size * .11f, Ink);
-        Plate(0, isWeak ? Green : Red);
-        float left = -length / 2 + size * .34f + arrow / 2, tall = (isWeak ? 1 : -1) * size * .33f;
-        DrawColoredPolygon([new(left, -tall), new(left + arrow / 2, tall), new(left - arrow / 2, tall)], Paper with { A = clear });
+        _slip?.Draw(this, new(-length / 2, -high / 2, length, high), (isWeak ? Green : Red) with { A = clear });
+        float left = -length / 2 + size * .6f + arrow / 2, tall = (isWeak ? 1 : -1) * size * .33f;
+        DrawColoredPolygon([new(left, -tall), new(left + arrow / 2, tall), new(left - arrow / 2, tall)], White with { A = clear });
         Vector2 at = new(left + arrow / 2 + size * .22f, size * .36f);
-        DrawStringOutline(font, at, word, fontSize: (int)size, size: (int)(size * .13f), modulate: Ink with { A = clear });
+        DrawStringOutline(font, at, word, fontSize: (int)size, size: (int)(size * .2f), modulate: Ink with { A = clear });
         DrawString(font, at, word, fontSize: (int)size, modulate: White with { A = clear });
-
-        void Plate(float grown, Color colour) => DrawColoredPolygon([new(-length / 2 + slant - grown * 1.25f, -high / 2 - grown), new(length / 2 + slant + grown * .8f, -high / 2 - grown),
-            new(length / 2 - slant + grown * 1.25f, high / 2 + grown), new(-length / 2 - slant - grown * .8f, high / 2 + grown)], colour with { A = clear });
     }
 
     private static float Ease(float share) => 1 - MathF.Pow(1 - Math.Clamp(share, 0, 1), 3);

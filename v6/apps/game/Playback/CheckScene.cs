@@ -28,7 +28,7 @@ internal sealed partial class CheckScene : StopScene
         LootTile? prize = stop.Prize is { } loot ? new(tools.Kit, loot) { Stands = PrizeStands.Won } : null;
         HazardTile? danger = stop.Hazard is { } hazard ? new(tools.Kit, hazard) : null;
         CheckBand band = new(tools.Kit, tools.Show.Squad[_by], stop, skill, prize ?? (Control)danger!);
-        CheckBars bars = new(Stage, tools.Tally, _by, LineOf(stop));
+        CheckBars bars = new(tools.Kit, Stage, tools.Tally, _by, LineOf(stop));
         Step(band, bars);
 
         Actor by = Ours(_by);
