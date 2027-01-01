@@ -12,7 +12,7 @@ commit:                   # the commit or tag of the code it ran on, if any
 
 ## RESUME: all comments of point 4339 (running since 1 January 2027, folder 4)
 
-The designer's settled counts, about 607,000 lines for 377 voices and genders, and after them, **only when the designer allows it**, one line for each of the 1,152 single bosses. `talk.py` writes and reads them: one voice = one conversation with its whole entry from archetypes.md in the cached part, Opus medium; Opus low reads every line once; what is refused is written again in the same conversation. It resumes, stops by itself at 85% of the week or over $0.0035 a line, and `touch raw/TAG/STOP` stops it.
+The designer's settled counts, about 607,000 lines for 377 voices and genders, and after them, **off since 2 January (4423)**, one line for each of the 1,152 single bosses. `talk.py` writes and reads them: one voice = one conversation with its whole entry from archetypes.md in the cached part, Opus medium; Opus low reads every line once; what is refused is written again in the same conversation. It resumes, stops by itself at 85% of the week or over $0.0035 a line, and `touch raw/TAG/STOP` stops it.
 
 | Group | What | Packs (`lines.py` PACK) | Run | Where it stands |
 |---|---|---|---|---|
@@ -21,7 +21,7 @@ The designer's settled counts, about 607,000 lines for 377 voices and genders, a
 | 3 | a fight starts, each of 36 enemies, to 10 | foes1 to foes3 | `g3` | pilot `p24` |
 | 4 | quest mods 3, general shouts to 20, five a kind of land, buildings 2, 12 week moments to 10 | mods1, mods2, land, building, week10 | `g4` | pilot `p24` |
 | 5 | one shout for each of the 360 locations | at1 to at4 | `g5` | pilot `p5` |
-| 6 | one line for each single boss | not made | | **not before the designer allows it, not even a pilot** |
+| 6 | one line for each single boss | not made | | **no** (the designer, 2 January 2027, D-1103 point 4423) |
 
 - **To go on with a group:** `systemd-run --user --unit=airaider-lines-gN --nice=19 --working-directory=$PWD bash -c "python3 -u talk.py gN PACKS --lanes 14 >> raw/gN.log 2>&1"`. Lines of a pilot count: copy its `raw/pNN/*.jsonl`, `read/` and `talk/` into `raw/gN` first.
 - **When it is done:** `python3 left.py gN PACKS --packs PACKS`, the last gaps by hand, thirty lines by chance read beside their entries, `python3 final.py more gN PACKS`, every older line compared with the commit before, then the expressions (E-0754 `expr.py run`, `final`; only for moments without a clip of their own), commit, and tell the main session the keys.
