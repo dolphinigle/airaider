@@ -34,6 +34,8 @@ To draw one again: change its row, delete `raw/pics/<id>.png`, then 2 (`make.py`
 - **People painted into a room** (Tournament Grounds 1 and 4, Colosseum 4, Salon 4, Tavern 3) keep their places; outdoors they wear cloaks.
 - **Left as it is:** a few green tufts and two potted seedlings in autumn and winter; pinkish smoke over the kiln of Work Yard 2, as in its usual picture; in the usual (summer) Tournament Grounds 1 the woman with the mug looks 15 to 19 to Haiku, in the winter one in her twenties.
 
+**2 January 2027 (points 4428 to 4434):** Farm 3 and 4 and the Pasture were drawn anew, so their seasons too: 78 pictures of 62 rooms now. The Pasture is a barn and has only a winter. Say nothing of a roof in a row: the artist then paints one over the opening. Before a check of a room drawn anew, delete `raw/look/<room>-summer.webp`, the stored usual picture. `unpink.py` cleans key colour out of hay beside the opening.
+
 ## Verdict
 
 Yes. The method holds for any room with an opening.
