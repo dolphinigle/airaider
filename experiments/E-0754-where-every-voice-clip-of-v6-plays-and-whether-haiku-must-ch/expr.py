@@ -6,7 +6,7 @@ from concurrent.futures import ThreadPoolExecutor
 import trial; from trial import KINDS, LIST, H
 R = H / 'raw/expr'; R.mkdir(parents=True, exist_ok=True); FIN = next(H.parent.glob('E-0684*')) / 'final'; A = sys.argv
 opt = lambda n, d=None: A[A.index(n) + 1] if n in A else d
-FIXED = ('orders/Put to bed', 'curio/'); OWN = ('Greeting',)  # these always play one kind; the everyday remark is out for now (point of 2026-12-30)
+FIXED = ('orders/Put to bed', 'curio/', 'road/', 'retire/', 'year/', 'skill/', 'building/'); OWN = ('Greeting',)  # these always play one kind; the everyday remark is out for now (point of 2026-12-30)
 OLD = ()  # voices whose lines wait to be written again: left out
 DOC = {}
 for m in re.finditer(r'^### (.+?)\n(.*?)(?=^##)', (H.parents[1] / 'docs/design/archetypes.md').read_text() + '\n##', re.S | re.M):
@@ -41,12 +41,17 @@ def call(p, who, part):
         with open(p, 'a') as h: h.writelines(json.dumps([*part[n - 1][:3], k], ensure_ascii=False) + '\n' for n, k in g.items())
         stat['lines'] += len(g); stat['calls'] += 1; usd[0] += c['usd']
         if stat['calls'] % 50 == 0: print(time.strftime('%H:%M:%S'), dict(stat), f'${usd[0]:.2f}', f"{stat['lines'] / (time.time() - t0) * 60:.0f} a minute", flush=True)
+NAMES = {}  # the moments of E-0684 more.txt, whose titles are plain keys -> what they are called
+for l in (FIN.parent / 'more.txt').read_text().splitlines():
+    if l.startswith('## '): g = l[3:].split(' | ')[0]
+    elif l and l[0] != '#': k, n = l.split(' | ')[:2]; NAMES[f'{g}/{k}'] = {'check': 'At something in the road, by ', 'leave': 'As the squad leaves: '}.get(g, '') + n
+label = lambda m: NAMES.get(m) or m.split(' | ')[0].replace('/', ': ', 1).replace('Torv', 'a friend')
 def jobs():
     J = []; only = opt('--voices')
     for f in sorted(FIN.glob('*.json')):
         v, I = items(f)
         if not I or (only and v not in only.split(';')): continue
-        p = R / f.name.replace('.json', '.jsonl'); H_ = have(p); T = [(f'{a}/{m}', s, i, t, m.split(' | ')[0].replace('/', ': ', 1).replace('Torv', 'a friend')) for a, m, s, i, t in I if (f'{a}/{m}', s, i) not in H_]
+        p = R / f.name.replace('.json', '.jsonl'); H_ = have(p); T = [(f'{a}/{m}', s, i, t, label(m)) for a, m, s, i, t in I if (f'{a}/{m}', s, i) not in H_]
         who = f"The speaker: {v.replace('thrall: ', 'a thrall, ')}. " + DOC.get(re.sub(r'[^a-z]', '', v.replace('thrall: ', '').lower()), ''); T.sort(key=lambda x: (x[1], x[0], x[2]))
         J += [(p, who, T[n:n + 100]) for n in range(0, len(T), 100)]
     return J
