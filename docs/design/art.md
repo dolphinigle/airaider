@@ -121,6 +121,7 @@ For each permitted input, give its number and say exactly what to take from it (
   - **A crowd:** the moment itself is one: a feast, a fair, a match, a battle, a show, the whole company together.
   - **We are a mercenary company of many people, so an event of the whole company shows several** (the designer: "events etc that involves the entire company should ofc have multiple people in it"): a few when some of them do it, a crowd when all of them do.
   - **The plan says which, and so does the prompt,** in words: "Nobody else is in the picture", "only two to five other people", "a crowd of". Left unsaid, the painter fills the space: 79% of the pictures drawn before this rule have six or more behind. Those stay as they are (the designer: "keep the ones we already generated though"). In the test the painter kept to it in 15 of 15 (E-0553, "Who stands behind"; [the 15 pictures](https://claude.ai/artifact/Bx6TafAJMximu8StMgLL9g)).
+- **An event's picture shows the moment itself** (pt 4321): the thing the title names while it happens, never what came after. A strength potion is drawn mid-gulp with the shirt tearing, not as a big man at work later. The prompt says it in its own line ("The moment shown, happening right now: ...").
 - **Faces fit the moment**: each face shows what that person feels now (pt 1663). No expression, mood, look or archetype dominates a set: variety (pt 1693, withdrawing a fixed smile share).
 
 ### Content
