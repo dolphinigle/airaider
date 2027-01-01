@@ -172,6 +172,7 @@ The names are those of the code: `Seat` is Work's. *(Claude's)*
 
 **The board**
 
+0. **The first board of a company is for one person alone** (4403, 4408): an easy card for a squad of one is always among them, and its foes deal half the damage. Measured with `tools/first-quest` over 150 companies: 445 of 450 won with a fighting skill, 427 of 450 without.
 1. **Three cards, four from War Room tier 2,** all for this week only. The mix says which are harder; easy ones fill the rest, at least one. (1244, 1839) The player chooses for next week; nobody chose, or the choice is closed again: the hardest open one.
 
 | Mix | Harder cards | Opened by |

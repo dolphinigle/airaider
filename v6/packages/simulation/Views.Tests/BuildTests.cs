@@ -87,8 +87,11 @@ public sealed class BuildTests
         game.Must(new OpenPlace(dug.Where));
         Assert.DoesNotContain(game.Now.BuildView().Openings, opening => opening.Where == dug.Where);
         EmptyPlaceView place = game.Now.EmptyPlace(dug.Where);
-        Assert.Contains(place.WhyNot, no => no.Building == new Key<BuildingKind>("pasture"));
+        Assert.Empty(place.WhyNot);
         Assert.Equal(new ClosePlace(dug.Where), place.Close);
+        Spot high = game.Now.BuildView().Openings.First(opening => !opening.IsDug).Where;
+        game.Must(new OpenPlace(high));
+        Assert.Contains(game.Now.EmptyPlace(high).WhyNot, no => no.Building == new Key<BuildingKind>("mine"));
     }
 
     [Fact]

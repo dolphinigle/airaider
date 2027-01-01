@@ -20,7 +20,7 @@ public sealed partial class Tabs : HBoxContainer
     public Tabs(KitTools kit, Seq<TabOf> tabs, int open, Action<int> opens)
     {
         _opens = opens;
-        AddThemeConstantOverride("separation", 6);
+        AddThemeConstantOverride("separation", 8);
         for (int at = 0; at < tabs.Count; at++)
         {
             int own = at;
@@ -47,11 +47,15 @@ public sealed partial class Tabs : HBoxContainer
     }
 }
 
+/// <summary>A flat button, as in the picture of a building's page (D-1103 point 4378).</summary>
 public sealed partial class Tab : Pressable
 {
-    private const float High = 54, Side = 20, Gap = 10, Badge = 28, Down = 8, Picture = 38;
+    private const float High = 54, Side = 14, Gap = 8, Badge = 30, Picture = 42;
+    private static readonly StyleBoxFlat
+        Closed = Flat(Colours.Card, Colours.TabLine), Under = Flat(Colours.PickedCard, Colours.TabLine), Locked = Flat(Colours.Paper, Colours.Sunk), Open = Flat(Colours.TabOpen, Colours.TabOpen), Number = Flat(Colours.Good, Colours.Good, (int)Badge / 2);
     private readonly Words _words;
     private readonly Words? _waiting;
+    private readonly Icon? _sign;
 
     internal Tab(KitTools kit, TabOf of, Action opens) : base(kit, opens)
     {
@@ -59,16 +63,16 @@ public sealed partial class Tab : Pressable
         float left = Side;
         if (of.Sign is { } sign)
         {
-            AddChild(new Icon(kit, sign, null) { CustomMinimumSize = Vector2.Zero, Position = new(Side - 6, Down + (High - Down - Picture) / 2), Size = new(Picture, Picture) });
-            left += Picture + 2;
+            AddChild(_sign = new(kit, sign, null) { CustomMinimumSize = Vector2.Zero, Position = new(Side / 2, (High - Picture) / 2), Size = new(Picture, Picture) });
+            left = Side / 2 + Picture + Gap;
         }
-        _words = new(name, TextSize.Plain, Weight.Bold) { Position = new(left, Down), Size = new(Words.WidthOf(name, TextSize.Plain, Weight.Bold), High - Down) };
+        _words = new(name, TextSize.Strong, Weight.Bold) { Position = new(left, 0), Size = new(Words.WidthOf(name, TextSize.Strong, Weight.Bold), High) };
         AddChild(_words);
         float wide = left + _words.Size.X + Side;
         if (of.Waiting is { } waiting)
         {
-            float digits = Math.Max(Badge, Words.WidthOf($"{waiting}", TextSize.Small, Weight.Bold) + 12);
-            _waiting = new($"{waiting}", TextSize.Small, Weight.Bold) { Align = HorizontalAlignment.Center, Ink = Colours.Card, Position = new(wide - Side + Gap, Down + (High - Down - Badge) / 2), Size = new(digits, Badge) };
+            float digits = Math.Max(Badge, Words.WidthOf($"{waiting}", TextSize.Plain, Weight.Bold) + 14);
+            _waiting = new($"{waiting}", TextSize.Plain, Weight.Bold) { Align = HorizontalAlignment.Center, Ink = Colours.Card, Position = new(wide - Side + Gap, (High - Badge) / 2), Size = new(digits, Badge) };
             AddChild(_waiting);
             wide += Gap + digits;
         }
@@ -80,26 +84,25 @@ public sealed partial class Tab : Pressable
 
     public override void _Draw()
     {
-        Print look = Look();
-        // The one that is open stands higher and runs into the sheet below it.
-        float top = IsOpen ? 0 : 6;
-        Drawn.Of("tab").Print(this, new(0, top, Size.X, Size.Y - top), look, High * 1.6f);
-        if (_waiting is { } waiting) Drawn.Of("disc-toothed").Print(this, new Rect2(waiting.Position, waiting.Size).Grow(1), new(Colours.Good, Colours.Card, default));
+        DrawStyleBox(State == PressState.Impossible ? Locked : IsOpen ? Open : State is PressState.Under or PressState.Pressed ? Under : Closed, new(Vector2.Zero, Size));
+        if (_waiting is { } waiting) DrawStyleBox(Number, new(waiting.Position, waiting.Size));
         DrawFocus(new Rect2(Vector2.Zero, Size).Grow(-4));
     }
 
     protected override void Changed()
     {
-        if (_words is not null) _words.Ink = Look().Words;
+        // The base sets its state before there is anything inside.
+        if (_words is null) return;
+        _words.Ink = State == PressState.Impossible ? Colours.Faint : IsOpen ? Colours.OnDark : Colours.Ink;
+        if (_sign is not null) (_sign.IsGrey, _sign.Material) = (State == PressState.Impossible, State == PressState.Impossible ? Colours.Locked : IsOpen ? Colours.Edged : null);
         QueueRedraw();
     }
 
-    private Print Look() => State switch
+    private static StyleBoxFlat Flat(Color ground, Color line, int corner = 6)
     {
-        PressState.Impossible => Colours.Impossible,
-        _ when IsOpen => Colours.Rest with { Ground = Colours.Dark, Words = Colours.OnDark },
-        PressState.Under => Colours.Under,
-        PressState.Pressed => Colours.Pressed,
-        _ => Colours.Rest with { Ground = Colours.Sunk },
-    };
+        StyleBoxFlat look = new() { BgColor = ground, BorderColor = line, AntiAliasing = true };
+        look.SetBorderWidthAll(2);
+        look.SetCornerRadiusAll(corner);
+        return look;
+    }
 }

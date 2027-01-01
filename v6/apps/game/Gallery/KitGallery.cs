@@ -25,7 +25,7 @@ internal static class KitGallery
         {
             open.CloseAll();
             Func<bool> isKnown = () => true;
-            if (view.StartsWith("fort", StringComparison.Ordinal)) open.Open(FortTrial.Of(kit, view, to => toasts.Say(kit, Line.Of("fort-page/not-yet"), Tone.Plain)), Layer.Page);
+            if ((view.StartsWith("fort", StringComparison.Ordinal) && !view.StartsWith("fortune", StringComparison.Ordinal))) open.Open(FortTrial.Of(kit, view, to => toasts.Say(kit, Line.Of("fort-page/not-yet"), Tone.Plain)), Layer.Page);
             else if (view.StartsWith("people", StringComparison.Ordinal)) open.Open(PeopleTrial.Of(kit, view), Layer.Page);
             else if (view.StartsWith("effects", StringComparison.Ordinal)) open.Open(EffectTrial.Of(kit, view), Layer.Page);
             else if (view.StartsWith("quest", StringComparison.Ordinal)) open.Open(QuestTrial.Of(kit, view, open.CloseTop), Layer.Page);
@@ -42,6 +42,8 @@ internal static class KitGallery
             else if (view.StartsWith("end-week", StringComparison.Ordinal)) NumbersTrial.OpenEndWeek(kit, open, view);
             else if (view.StartsWith("teaching", StringComparison.Ordinal)) TeachingTrial.Open(kit, open, view);
             else if (view.StartsWith("captives", StringComparison.Ordinal)) CaptivesTrial.Open(kit, open, view);
+            else if (view.StartsWith("fortune", StringComparison.Ordinal)) FortuneTrial.Open(kit, open, view);
+            else if (view.StartsWith("reveal", StringComparison.Ordinal)) RevealTrial.Open(kit, open, view);
             else if (view.Split('@') is ["battle", .. var room]) open.Open(BattleTrial.Of(kit, room.FirstOrDefault()), Layer.Page);
             else if (view == "coming") open.Open(new ComingTrial(kit), Layer.Page);
             else Show(kit, open, toasts, view);

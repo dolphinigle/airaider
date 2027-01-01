@@ -126,8 +126,9 @@ No step. Nothing in the fort changes by itself.
 
 | Needs | Buildings |
 |---|---|
-| nothing | all Prestige buildings, Market, Inn, Reliquary, Prison, Farm |
-| stand from the start, tier 1 | Gate, Dormitory, Work Yard, War Room (`P.start.buildings`) |
+| nothing | all Prestige buildings, Market, Inn, Reliquary, Prison, Farm, Work Yard, War Room, Warehouse |
+| stand from the start, tier 1 | Gate, Dormitory (4406) |
+| **besides, a Prestige** | every building but the War Room: [prestige-gates.md](../prestige-gates.md); refused with the Prestige it opens at (Prestige, "Rungs open buildings") |
 | Dormitory | Mess Hall, Tavern, Bathhouse |
 | all three of those | Laundry, Infirmary, Common Room |
 | Farm | Tailor, Kitchen, Brewery, Pasture, Alchemy Lab, Scriptorium |

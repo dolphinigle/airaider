@@ -1,18 +1,19 @@
 # python3 needs.py: a step that names a building must come after "Build the X", in its own path or one before it (point 3044)
 import re
-from paths import PATHS
-START=['Gate','Dormitory','Work Yard','Map Room'] # they stand when a company starts
-NAMES=['Mess Hall','Taproom','Wash House','Infirmary','Contracts Office','Supply Room','Hostel','Training Hall','Market','Relic Room','Warehouse','Prison','Captive Market','Obedience Classroom','Thrall Exercise Yard','Envoy’s Office','Holiday Room','Mail Room']+START
+from paths import OPENS, PATHS
+START=['Gate','Dormitory'] # they stand when a company starts
+NAMES=['Mess Hall','Taproom','Wash House','Infirmary','Contracts Office','Supply Room','Hostel','Training Hall','Market','Relic Room','Warehouse','Prison','Captive Market','Obedience Classroom','Thrall Exercise Yard','Envoy’s Office','Work Yard','Map Room','Holiday Room','Mail Room']+START
 P={p[0]:p for p in PATHS}
 def before(i,seen): # every path that must be done first
     for j in P[i][2].split():
         if j not in seen: seen.add(j); before(j,seen)
     return seen
+opens=lambda i:max([OPENS.get(i,0),*(opens(j) for j in P[i][2].split())])
 built=lambda s:[n for n in sorted(NAMES,key=len,reverse=True) if re.match('Build the '+n+r'\b',s)][:1]
 bad=0
-FIRST={'Warehouse':'Relic Room','Holiday Room':'Hostel','Mail Room':'Hostel','Contracts Office':'Map Room'} # a building that waits for another one (point 2798)
+FIRST={'Holiday Room':'Hostel','Mail Room':'Hostel','Contracts Office':'Map Room'} # a building that waits for another one (point 2798)
 for i,p in P.items():
-    have=set(START)
+    have=set(START)|{b for j,prestige in OPENS.items() if prestige<opens(i) for s,_ in P[j][5] for b in built(s)} # a goal of less Prestige has told of it
     for j in before(i,set()): have|={b for s,_ in P[j][5] for b in built(s)}
     for s,_ in p[5]:
         b=built(s); have|=set(b); t=s

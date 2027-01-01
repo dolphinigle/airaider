@@ -21,6 +21,7 @@ using Misfits.Testing;
 using Misfits.Trade;
 using Misfits.Units;
 using Misfits.Work;
+using Place = Misfits.Quests.Place;
 
 namespace Misfits.TestCompany;
 

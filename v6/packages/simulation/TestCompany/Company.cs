@@ -58,6 +58,9 @@ public static class Company
         change.Tell(new RungReached(rung, IsWaiting: false));
     }
 
+    /// <summary>Both steps of Auto are bought, though the building's tier wouldn't allow it yet. It isn't on.</summary>
+    public static void HasAutoWithLimits(this Change change, Key<BuildingKind> building) => change.Put(FortState.Buildings, building, change.Now.Standing(building)! with { AutoLevel = 2 });
+
     /// <summary>The same, with this building at this tier, and enough gold and Prestige for everything.</summary>
     public static TestGame With(Key<BuildingKind> building, int tier, params Key<UpgradeKind>[] upgrades)
     {

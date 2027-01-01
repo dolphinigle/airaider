@@ -160,7 +160,7 @@ internal sealed partial class KitTrial
     {
         // A new company has no such room yet.
         PlayedCompany company = new(kit, "full");
-        InsidePage page = new(kit, open, company.Playing, new("holiday-room"), _ => { }, open.CloseTop);
+        InsidePage page = new(kit, open, company.Playing, new("holiday-room"), _ => { }, _ => { }, open.CloseTop);
         page.SetAnchorsPreset(Control.LayoutPreset.FullRect);
         open.Open(page, Layer.Page);
         company.Shows(page);

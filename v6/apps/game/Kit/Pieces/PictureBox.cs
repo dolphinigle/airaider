@@ -37,6 +37,9 @@ public partial class PictureBox : Control
     /// <summary>Which part of it is shown, in shares of the whole.</summary>
     public Rect2 Part { get; init; } = new(0, 0, 1, 1);
 
+    /// <summary>Where a picture that is seen whole lies if its place is higher: .5 in the middle, 1 on the ground.</summary>
+    public float Down { get; init; } = .5f;
+
     public override void _EnterTree() => Take();
     public override void _ExitTree() => LetGo();
 
@@ -50,7 +53,7 @@ public partial class PictureBox : Control
         Vector2 whole = _picture.Size * Part.Size, room = Size / Scaling();
         Rect2 from = new(_picture.Size * Part.Position + (whole - room) / 2, room);
         if (Fills) DrawTextureRectRegion(open, new(Vector2.Zero, Size), _picture.Piece(from));
-        else DrawTextureRect(open, new((Size - whole * Scaling()) / 2, whole * Scaling()), false);
+        else DrawTextureRect(open, new((Size - whole * Scaling()) * new Vector2(.5f, Down), whole * Scaling()), false);
         PictureId.Write(this, Key, Size);
     }
 

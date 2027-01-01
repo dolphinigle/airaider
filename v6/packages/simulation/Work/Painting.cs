@@ -31,7 +31,8 @@ public static class Paintings
         to.Command<SetAuto>((reading, set) => WhyNotAuto(reading, set.Building, step: 1), (change, set) => Set(change, set.Building, painting => painting with { IsAuto = set.IsAuto }));
         to.Command<AutoMay>((reading, may) => WhyNotAuto(reading, reading.Def(may.Recipe).Building, step: 1), (change, may) =>
             Set(change, change.Now.Def(may.Recipe).Building, painting => painting with { Never = [.. painting.Never.Where(recipe => recipe != may.Recipe), .. may.May ? Array.Empty<Key<Recipe>>() : [may.Recipe]] }));
-        to.Command<MakeUntil>((reading, make) => WhyNotLimit(reading, make.Building, make.What, make.Until ?? Amount.Zero), (change, make) => Limit(change, make.Building, make.What, limits => limits with { Until = make.Until }));
+        to.Command<MakeUntil>((reading, make) => WhyNotAuto(reading, make.Building, AutoPainter.WithLimits) ?? WhyNotLimit(reading, make.Building, make.What, make.Until ?? Amount.Zero),
+            (change, make) => Limit(change, make.Building, make.What, limits => limits with { Until = make.Until }));
         to.Command<LowerLimit>((reading, limit) => WhyNotAuto(reading, limit.Building, AutoPainter.WithLimits) ?? WhyNotLimit(reading, limit.Building, limit.What, limit.AtLeast),
             (change, limit) => Limit(change, limit.Building, limit.What, limits => limits with { AtLeast = limit.AtLeast }));
         to.Command<Prioritize>((reading, first) => WhyNotAuto(reading, first.Building, AutoPainter.WithLimits) ?? WhyNotLimit(reading, first.Building, first.What, Amount.Zero)

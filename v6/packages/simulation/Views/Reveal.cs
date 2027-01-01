@@ -16,16 +16,14 @@ public sealed record RevealView(int Hall, Seq<RevealedView> Finds);
 public abstract record RevealedView(FindView Covered, Star Star);
 
 /// <param name="Height">In centimetres.</param>
-public sealed record PersonRevealed(FindView Covered, PersonView Who, int Height) : RevealedView(Covered, Who.Star);
+/// <param name="WorksFrom">The attribute their main skill goes by.</param>
+public sealed record PersonRevealed(FindView Covered, PersonView Who, int Height, Key<AttributeKind> WorksFrom) : RevealedView(Covered, Who.Star);
 
-public sealed record RelicRevealed(FindView Covered, Key<RelicThing> Thing, Line Name, Star Star, Seq<RelicBonusView> Bonuses) : RevealedView(Covered, Star);
+public sealed record RelicRevealed(FindView Covered, Key<RelicThing> Thing, Line Name, Star Star, Seq<EffectView> Does) : RevealedView(Covered, Star);
 
 /// <param name="Ours">Gold, goods and items.</param>
 /// <param name="StillCovered">They lie with the others now.</param>
 public sealed record ChestRevealed(FindView Covered, Seq<LootView> Ours, Seq<FindView> StillCovered) : RevealedView(Covered, Covered.Star);
-
-/// <summary>What a relic does for who carries it: so much more of something, or so much of it more.</summary>
-public sealed record RelicBonusView(Key<RelicEffect> Effect, Said Name, Amount? Plus, Share? Share);
 
 public static class RevealShown
 {
@@ -42,22 +40,19 @@ public static class RevealShown
         RevealedView Of(Find find)
         {
             FindView covered = reading.FindView(find);
-            if (find.Unit is { } unit) return new PersonRevealed(covered, reading.PersonView(unit), reading.Unit(unit).Height);
+            if (find.Unit is { } unit)
+            {
+                PersonView who = reading.PersonView(unit);
+                return new PersonRevealed(covered, who, reading.Unit(unit).Height, reading.Def(who.Skills[0].Skill).Attribute);
+            }
             if (find.Relic is { } id)
             {
                 Relic relic = reading.Relic(id);
-                return new RelicRevealed(covered, relic.Thing, reading.NameOf(relic.Thing), relic.Star, relic.Effects.Select(effect => Bonus(reading, effect)).ToSeq());
+                return new RelicRevealed(covered, relic.Thing, reading.NameOf(relic.Thing), relic.Star, relic.Effects.Select(reading.EffectView).ToSeq());
             }
             // What is in a chest lies with the others now, or is ours.
             ChestOpened chest = chests[find.Id];
             return new ChestRevealed(covered, chest.Ours.Select(loot => LootView.Of(reading, loot)).ToSeq(), reading.Unopened().Where(other => chest.Covered.Contains(other.Id)).Select(reading.FindView).ToSeq());
         }
-    }
-
-    private static RelicBonusView Bonus(Reading reading, OwnEffect effect)
-    {
-        // Every number an effect raises it raises alike: the first says it for all.
-        Difference does = reading.Does(effect)[0];
-        return new(effect.Effect, reading.NameOfEffect(effect.Effect), does.Share == Share.None ? new Amount(does.Plus) : null, does.Share == Share.None ? null : does.Share);
     }
 }

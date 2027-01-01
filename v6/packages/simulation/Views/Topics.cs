@@ -142,9 +142,21 @@ public static class TopicsShown
                 List<FactView> facts = [.. trait.Bonuses.Select(row => Bonus(reading, row, row.Stat == "UnitWork" && row.Of is not null ? reading.WordOf(trait.Key, "at-work") : null))];
                 if (reading.Find(new Key<TraitInLove>(mark.Key)) is { } inLove) facts.AddRange(WithOthers(inLove));
                 if (trait.Opposite is { } other) facts.Add(new(null, new Topic.OfMark(reading.TraitMark(other).Kind, other.Name, mark.Of), null, reading.NameFor(other, mark.Of), Line.Of("things/clashes"), null, Feel.Plain));
-                return new(mark, reading.NameFor(trait.Key, mark.Of), Line.Of("things/trait/" + trait.Group.ToString().ToLowerInvariant()), reading.WordOf(trait.Key, "flavor"), null, facts.ToSeq(), [], who);
+                return new(mark, reading.NameFor(trait.Key, mark.Of), GroupOf(trait.Group), reading.WordOf(trait.Key, "flavor"), null, facts.ToSeq(), [], who);
         }
     }
+
+    private static Line GroupOf(TraitGroup group) => group switch
+    {
+        TraitGroup.Body => Line.Of("things/trait/body"),
+        TraitGroup.Looks => Line.Of("things/trait/looks"),
+        TraitGroup.Height => Line.Of("things/trait/height"),
+        TraitGroup.Mark => Line.Of("things/trait/mark"),
+        TraitGroup.Personality => Line.Of("things/trait/personality"),
+        TraitGroup.Mood => Line.Of("things/trait/mood"),
+        TraitGroup.Orientation => Line.Of("things/trait/orientation"),
+        _ => throw new ArgumentOutOfRangeException(nameof(group)),
+    };
 
     private static IEnumerable<FactView> WithOthers(TraitInLove of)
     {

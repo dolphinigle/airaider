@@ -2,6 +2,7 @@ using Godot;
 using Misfits.Calendar;
 using Misfits.Content;
 using Misfits.Core;
+using Misfits.Finds;
 using Misfits.Game.Asked;
 using Misfits.Fort;
 using Misfits.Game.Board;
@@ -11,6 +12,8 @@ using Misfits.Game.Fort.Page.AllJobs;
 using Misfits.Game.Fort.Page.Goods;
 using Misfits.Game.Fort.Page.Held;
 using Misfits.Game.Fort.Page.Inside;
+using Misfits.Game.Fortune;
+using Misfits.Game.Fortune.Reveal;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Layers;
 using Misfits.Game.Paper;
@@ -72,6 +75,7 @@ internal sealed partial class OpenGame : Node
     private readonly WeekPlayback _playback;
     private MusicPlayer? _music;
     private SoundPlayer? _sounds;
+    private Heard? _heard;
     private GameSession? _game;
     private long _seen = -1;
     private double _waited;
@@ -82,11 +86,11 @@ internal sealed partial class OpenGame : Node
     /// <summary>With sounds and music, which the page itself knows nothing of.</summary>
     public void Sounds(SoundPlayer sounds, IMediaSource files)
     {
-        _sounds = sounds;
+        (_sounds, _heard) = (sounds, new(sounds, files));
         FortSounds fort = new(sounds, files, _page.Stage);
         AddChild(fort);
         AddChild(_music = new(files));
-        _playback.Sounds = new(sounds, _music, new(sounds, files), fort);
+        _playback.Sounds = new(sounds, _music, _heard, fort);
         _music.Changed += () => _page.Plays(_music.Piece is { } piece ? new(piece.Title, piece.Artist) : null);
     }
 
@@ -251,8 +255,26 @@ internal sealed partial class OpenGame : Node
             case Goes.Calendar: OpenPage(() => new CalendarPage(_kit, _paper, week => OpenPaper(week), _open.CloseTop)); break;
             case Goes.WeekReport: OpenReport(Line.Of("report/back"), _open.CloseTop); break;
             case Goes.EndWeek: OpenPage(() => new EndWeekPage(_kit, new(_playing, Go, OpenPerson), quest => _game!.Ask(Chances.OfCard, quest).Last, EndTheWeek, _open.CloseTop)); break;
+            case Goes.Fortune: OpenPage(() => new FortunePage(_kit, _playing, Uncover, NotYet, Go, _open.CloseTop)); break;
             default: NotYet(); break;
         }
+    }
+
+    /// <summary>These finds are opened: the rules settle it at once, and the hall shows it.</summary>
+    private async void Uncover(Seq<Id<Find>> finds)
+    {
+        if (_game is not { } game) return;
+        Result done = game.Do(new OpenFinds(finds));
+        if (done.Refused is { } no)
+        {
+            _toasts.Say(_kit, no.Why, Tone.Bad);
+            return;
+        }
+        if (game.Reading.RevealView(done.Facts) is not { } reveal) return;
+        Func<Dictionary<Id<Unit>, Greeting>> lines = Greeting.Of(game.Reading, _words, reveal);
+        // They lie on the disk.
+        Dictionary<Id<Unit>, Greeting> greetings = await Task.Run(lines);
+        if (IsInstanceValid(this) && _game == game) OpenPage(() => new RevealPage(_kit, reveal, greetings, _heard, _open.CloseTop));
     }
 
     /// <summary>From "End the week?", which closes as the week begins to end.</summary>

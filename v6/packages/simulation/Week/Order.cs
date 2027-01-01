@@ -37,6 +37,7 @@ internal static class Order
     private static readonly Turn[] AfterForeseeing =
     [
         Hidden(AsksModule.RoundBegins),
+        Hidden(RecordsModule.OpenLateGoals),
         // The quest
         Home(QuestsModule.SquadLeaves),
         Home(TrainingModule.SeatLessons),
@@ -85,7 +86,6 @@ internal static class Order
         Hidden(TradeModule.SideQuestsCome),
         Hidden(FindsModule.NewcomersCome),
         Hidden(RecordsModule.Print),
-        Hidden(RecordsModule.OpenAGoal),
         Hidden(new("a week begins", change => change.Tell(new WeekBegan(change.Now.Week())))),
         Hidden(AsksModule.OldOnesClose),
     ];

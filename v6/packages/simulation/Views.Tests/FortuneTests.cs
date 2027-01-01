@@ -53,8 +53,8 @@ public sealed class FortuneTests
         Assert.Equal((Standing.Merc, Standing.Captive), (recruit.Who.Standing, captive.Who.Standing));
         Assert.True(recruit.Star >= Star.Of(4) && recruit.Who.Skills.Count > 0 && recruit.Who is { Spirits: null, Captive: null });
         RelicRevealed relic = Assert.Single(shown.Finds.OfType<RelicRevealed>());
-        Assert.NotEmpty(relic.Bonuses);
-        Assert.All(relic.Bonuses, bonus => Assert.True(bonus.Plus is not null ^ bonus.Share is not null));
+        Assert.NotEmpty(relic.Does);
+        Assert.All(relic.Does, does => Assert.True(does.Plus != Amount.Zero ^ does.Share != Share.None));
         ChestRevealed chest = Assert.Single(shown.Finds.OfType<ChestRevealed>());
         Assert.InRange(chest.Ours.Count + chest.StillCovered.Count, 1, 3);
         // What was still covered in the chest waits now, and the two people do too.

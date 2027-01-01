@@ -18,6 +18,7 @@ internal static class ContentRules
     {
         if (goal.Steps.Count == 0) yield return "there is nothing to do for it.";
         if (goal.Steps.Select(step => step.Name).Distinct().Count() != goal.Steps.Count) yield return "two of its steps have the same name.";
+        if (goal.OpensWhen.NeedAFact()) yield return "it opens as things stand, not by a deed.";
         if (goal.HiddenUntilThen && goal.Appears.Count == 0) yield return "it is hidden for good: it never appears.";
         if (ComesAfter(reading, goal).Contains(goal.Key)) yield return "it comes after itself.";
         foreach (Goal other in reading.Defs<Goal>().Where(other => other.Order < goal.Order && other.Wins is not null && other.Wins == goal.Wins)) yield return $"{other.Key} wins the same.";

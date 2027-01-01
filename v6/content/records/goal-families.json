@@ -3,7 +3,7 @@
   {"key": "captives", "order": 13},
   {"key": "efficiency", "order": 6},
   {"key": "factions", "order": 15},
-  {"key": "fortune", "order": 10, "opensWhen": [{"Told": {"fact": "FirstFind"}}]},
+  {"key": "fortune", "order": 10},
   {"key": "gold-and-the-market", "order": 9},
   {"key": "items", "order": 12},
   {"key": "manpower", "order": 8},
