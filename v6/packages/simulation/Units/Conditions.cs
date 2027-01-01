@@ -5,6 +5,8 @@ namespace Misfits.Units;
 
 public sealed record StandingIs(Role<Id<Unit>> Who, Standing Standing) : Condition;
 
+public sealed record IsOfGender(Role<Id<Unit>> Who, Gender Gender) : Condition;
+
 public sealed record IsOfPeople(Role<Id<Unit>> Who, Key<People> People) : Condition;
 
 /// <summary>Of any kind: how they are built, what they are like, their mood, a mark.</summary>
@@ -64,6 +66,7 @@ internal static class Asking
     {
         to.Roles<Id<Unit>>([UnitsModule.A, UnitsModule.B], reading => reading.Here());
         to.Condition<StandingIs>((reading, asked, cast) => reading.Unit(cast.Who(asked.Who)).Standing == asked.Standing);
+        to.Condition<IsOfGender>((reading, asked, cast) => reading.Unit(cast.Who(asked.Who)).Gender == asked.Gender);
         to.Condition<IsOfPeople>((reading, asked, cast) => reading.Unit(cast.Who(asked.Who)).People == asked.People);
         to.Condition<HasTrait>((reading, asked, cast) => reading.Unit(cast.Who(asked.Who)).Traits.Contains(asked.Trait));
         to.Condition<HasBody>((reading, asked, cast) => reading.Unit(cast.Who(asked.Who)).Body == asked.Body);

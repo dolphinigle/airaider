@@ -1,3 +1,4 @@
+using Misfits.Calendar;
 using Misfits.Core;
 using Misfits.Relations;
 using Misfits.TestCompany;
@@ -25,6 +26,15 @@ public sealed class RetiringTests
         Assert.Equal("retirement/too-early", game.Refused(new Retire(captive)));
         game.WaitUntil(26);
         Assert.Null(game.Refused(new Retire(captive)));
+    }
+
+    [Fact]
+    public void NobodyRetiresWhileTheyWorkForSomebodyElse()
+    {
+        TestGame game = PostGame.New(1);
+        Id<Unit> ann = game.Veteran();
+        game.Do(change => change.SetDuty(ann, new(DutyKind.OnLoan, change.Now.Week())));
+        Assert.Equal("retirement/on-loan", game.Refused(new Retire(ann)));
     }
 
     [Fact]

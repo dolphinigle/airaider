@@ -12,6 +12,7 @@ using Misfits.Quests;
 using Misfits.Relics;
 using Misfits.Stock;
 using Misfits.Testing;
+using Misfits.Trade;
 using Misfits.Units;
 using Misfits.Work;
 
@@ -172,7 +173,6 @@ public static class FullFort
         game.Do(change =>
         {
             foreach (Id<Unit> unit in workers.Take(Squad)) change.SetDuty(unit, new(DutyKind.OnQuest, change.Now.Week() + 2));
-            change.SetDuty(workers[Squad], new(DutyKind.OnLoan, change.Now.Week()));
         });
     }
 
@@ -194,6 +194,15 @@ public static class FullFort
         game.Do(FactionsModule.WishQuests);
         game.Do(QuestsModule.DealBoard);
         PlanTheHardest(game);
+        PromiseAll(game);
+    }
+
+    /// <summary>Every side quest that somebody or something fits has its promise.</summary>
+    private static void PromiseAll(TestGame game)
+    {
+        game.Do(TradeModule.SideQuestsCome);
+        foreach (SideQuest quest in game.Now.SideQuests())
+            if (game.Now.Choices(quest.Id).FirstOrDefault(choice => choice.Refused is null && choice.Command is not TurnDown) is { } way) game.Must(way.Command);
     }
 
     /// <summary>The hardest quest of the week, with a full squad and as many battle items as there are goods for.</summary>

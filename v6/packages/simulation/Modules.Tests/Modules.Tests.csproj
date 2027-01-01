@@ -7,6 +7,7 @@
     <ProjectReference Include="../Fight/Fight.csproj" />
     <ProjectReference Include="../Quests/Quests.csproj" />
     <ProjectReference Include="../Factions/Factions.csproj" />
+    <ProjectReference Include="../Trade/Trade.csproj" />
     <ProjectReference Include="../Stock/Stock.csproj" />
     <ProjectReference Include="../Retirement/Retirement.csproj" />
     <ProjectReference Include="../Calendar/Calendar.csproj" />

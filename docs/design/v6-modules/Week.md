@@ -98,7 +98,7 @@ None.
 | 29 | `RelationsMove`: wars and pacts end, come due, begin to brew | Factions | **yes** | no | Before next week's quests and requests, which follow from them |
 | 30 | `LooksAtThem`: new steps of favour, debts | Factions | no | no | After all that moves favour; what is new goes into the events' queue before 38 looks at it |
 | 31 | `Check`: epithets, everybody at once | Epithets | **yes** (which written name) | no | Once a week, at its end (3731): after everything that can earn one |
-| 32 | `RequestsLapse`: requests whose last week this was go | Trade | no | no | Still the old week; their places are free for 42 |
+| 32 | `SideQuestsLapse`: side quests whose last week this was go | Trade | no | **yes** | Still the old week; their places are free for 42 |
 | 33 | `CloseWeek`: the report, the year's counts | Records | **yes** (who speaks) | no | Last: it tells all of the above. A step of its own though Records mostly listens: only now is the week whole |
 
 ### C. The next one
@@ -113,7 +113,7 @@ None.
 | 39 | `WishQuests`: which of the coming quests are a faction's; all of them, if this week's event says so | Factions | **yes** | no | Quests can't ask Factions, so the wishes are laid out before the board is dealt |
 | 40 | `DealBoard`: what lies on the quests and is over goes; ordinary quests are new, with a sure card for each land, country or enemy something lies on; the standing ones stay (Nightmare and raid four weeks, a runaway three) | Quests | **yes** | no | After 38 and 29; its factions' cards come from 39 |
 | 41 | `NewcomersCome`: the recruit building's and the Captive Market's one newcomer each, from **last** week's work | Finds | **yes** | no | v5 `nextWeekQuest`; one a week at most (1499) |
-| 42 | `DealRequests`: each free place in the Contracts Office gets a new request | Trade | **yes** | no | v5's place, after the board, as some war work moves from one to the other |
+| 42 | `SideQuestsCome`: each free place in the Contracts Office gets a new side quest | Trade | **yes** | no | v5's place, after the board, as some war work moves from one to the other |
 | 43 | `Print`: the newspaper by the stars of the week's event; in the year's first week the special edition | Records | **yes** (which telling, which engravings) | no | It tells last week's news and this week's event |
 | 44 | `OpenAGoal`: at most one goal opens by itself | Records | no | no | One card a week (3017) |
 | 45 | `CloseOld`: old requests to the AI close | Asks | no | no | Last: whatever makes the next week has asked by now |

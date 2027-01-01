@@ -10,6 +10,7 @@ using Misfits.Relations;
 using Misfits.Relics;
 using Misfits.Retirement;
 using Misfits.Stock;
+using Misfits.Trade;
 using Misfits.Training;
 using Misfits.Units;
 using Misfits.Vacation;
@@ -42,6 +43,7 @@ internal static class Order
         Hidden(RelicsModule.Combine),
         Home(CaptivesModule.ConversionsGoOn),
         Home(CaptivesModule.TrainCaptives),
+        Home(TradeModule.SalesDone),
         Home(VacationModule.CountIdle),
         Home(NeedsModule.Use),
         Home(NeedsModule.CountHunger),
@@ -52,6 +54,7 @@ internal static class Order
         Home(TrainingModule.LessonsPay),
         Hidden(QuestsModule.QuestLearned),
         Home(TrainingModule.LessonsEnd),
+        Home(TradeModule.LoansPaid),
         Home(UnitsModule.LeaversGo),
         Hidden(RetirementModule.ComeBack),
         Home(FindsModule.WaitingLeave),
@@ -61,12 +64,14 @@ internal static class Order
         Hidden(FactionsModule.LanesFill),
         Hidden(FactionsModule.RelationsMove),
         Hidden(FactionsModule.LooksAtThem),
+        Home(TradeModule.SideQuestsLapse),
         Hidden(new("the week is over", change => change.Tell(new WeekEnded(change.Now.Week())))),
         // The next one
         Hidden(CalendarModule.WeekTurns),
         Hidden(WorkModule.EndDuties),
         Hidden(FactionsModule.WishQuests),
         Hidden(QuestsModule.DealBoard),
+        Hidden(TradeModule.SideQuestsCome),
         Hidden(FindsModule.NewcomersCome),
         Hidden(new("a week begins", change => change.Tell(new WeekBegan(change.Now.Week())))),
         Hidden(AsksModule.OldOnesClose),

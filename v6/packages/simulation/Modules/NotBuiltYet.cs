@@ -21,12 +21,6 @@ internal sealed class NotBuiltYet : Module
 
         to.Says<GivesPrestige>();
         to.Says<EarnsPrestige>();
-        to.Says<SellsGoods>();
-        to.Says<SellsInWinter>();
-        to.Says<DealsRequests>();
-        to.Says<MoreRequests>();
-        to.Says<OpensCaptiveRequests>();
-        to.Says<SellsCaptives>();
 
         // Records knows what they lived through; until then a letter tells no memory.
         to.Hear<LeavingSet>((change, leaving) =>

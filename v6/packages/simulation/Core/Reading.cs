@@ -106,6 +106,9 @@ public sealed class Reading
 
     public Refusal? Refuse(Command command) => _rules.Refuse(this, command);
 
+    /// <summary>What it takes, whether or not it can be done.</summary>
+    public Cost CostOf(Command command) => _rules.CostOf(this, command);
+
     /// <summary>Then what comes of it can't be seen beforehand.</summary>
     public bool ThrowsDice(Command command) => _rules.StepOf(command).ThrowsDice;
 

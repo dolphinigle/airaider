@@ -44,6 +44,7 @@ internal static class Orders
         Unit who = reading.Unit(retire.Unit);
         if (who.IsAvatar) return Refusal.Because("units/is-you");
         if (who.Standing != Standing.Merc) return Refusal.Because("retirement/only-mercs");
+        if (reading.WhyAway(retire.Unit) is DutyKind.OnLoan) return Refusal.Because("retirement/on-loan", Who(retire.Unit));
         if (reading.MostRetired() == 0) return Refusal.Because("retirement/no-building");
         if (reading.The<RetirementNumbers>().WeeksAsMerc - reading.WeeksAsMerc(retire.Unit) is var weeks and > 0) return Refusal.Because("retirement/too-early", ("weeks", Amount.Of(weeks)));
         if (reading.WhoRetires() is { } other) return Refusal.Because("retirement/one-a-week", Who(other));

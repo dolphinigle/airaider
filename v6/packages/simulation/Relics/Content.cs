@@ -25,7 +25,8 @@ public sealed record RelicEffect(Key<RelicEffect> Key, int OpensAt, [property: F
     public IEnumerable<string> Words => Bonuses.Any(bonus => bonus.Of is not null) ? [] : ["name"];
 }
 
-/// <summary>What kind of thing a relic is, for events that ask for one ("a sword"). The player never reads it.</summary>
+/// <summary>What kind of thing a relic is, for whoever asks for one ("a firearm"). The player reads it only there.</summary>
+[Words("name")]
 public sealed record RelicTag(Key<RelicTag> Key) : IRow<RelicTag>;
 
 /// <summary>One finished thing, with a name, a story and a picture, which is called as its key. A relic is a thing of its strongest effect.</summary>

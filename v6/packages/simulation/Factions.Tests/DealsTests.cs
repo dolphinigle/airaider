@@ -170,9 +170,7 @@ public sealed class DealsTests
         _game.Do(FactionsModule.WishQuests);
         _game.Do(QuestsModule.DealBoard);
         Assert.Contains(_game.TheirsOn(_game.Now.Board()), quest => _game.Now.DealOf(quest.Id)!.Of == war);
-        // Nobody here could bring the other's.
-        Assert.DoesNotContain(_game.TheirsOn(_game.Now.Board()), quest => _game.Now.DealOf(quest.Id)!.Of == cold);
-        _game.Do(change => change.WorkAsQuest(cold));
+        // There is no office to bring the other's, so it came as one more quest.
         Quest besides = _game.Now.Board().Single(quest => quest.Origin == Origin.Outside);
         Assert.Equal((cold, Easy), (_game.Now.DealOf(besides.Id)!.Of!.Value, besides.Difficulty));
         Assert.Equal(2, _game.Now.DealOf(besides.Id)!.Pays.Count);

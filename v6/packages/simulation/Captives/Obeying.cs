@@ -53,6 +53,7 @@ public static class Obeying
     /// <param name="place">Among all who are asked for, from 0.</param>
     public static void TrainForBuyer(this Change change, Id<Unit> captive, int place)
     {
+        WantTrained(change, captive);
         FirstInRow first = change.Now.First();
         List<Id<Unit>> buyers = [.. first.ForBuyers.Where(one => one != captive)];
         buyers.Insert(Math.Min(place, buyers.Count), captive);
@@ -108,13 +109,19 @@ public static class Obeying
                     change.PutFirst(first with { ForPlayer = first.ForPlayer.Where(one => one != put.Captive).ToSeq() });
                     return;
                 }
-                if (change.Now.Row(CaptiveState.Captivity.Table, put.Captive) is { Mark: Mark.DontTrain } was) change.Put(CaptiveState.Captivity, put.Captive, was with { Mark = Mark.Train });
+                WantTrained(change, put.Captive);
                 change.PutFirst(first with { ForPlayer = [put.Captive, .. first.ForPlayer] });
             });
         to.Offer<Id<Unit>>((reading, unit) => reading.Unit(unit).Standing != Standing.Captive ? []
             : [.. Enum.GetValues<Mark>().Where(mark => mark != reading.MarkOf(unit)).Select(mark => new SetMark(unit, mark)), new TrainFirst(unit)]);
         to.Condition<TrainsAnybody>((reading, _, _) => InOrder(reading).Any());
         to.Effect<MovesObedience>((change, move, cast, _) => change.MoveObedience(cast.Who(move.Who), move.By));
+    }
+
+    /// <summary>Who is to be trained before others isn't left out any more.</summary>
+    private static void WantTrained(Change change, Id<Unit> captive)
+    {
+        if (change.Now.Row(CaptiveState.Captivity.Table, captive) is { Mark: Mark.DontTrain } was) change.Put(CaptiveState.Captivity, captive, was with { Mark = Mark.Train });
     }
 
     private static Amount WorkNow(Reading reading) => reading.Able<TrainsCaptives>().Aggregate(Amount.Zero, (sum, place) => sum + reading.TurnOf(place.Building.Kind)!.Output);

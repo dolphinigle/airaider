@@ -68,7 +68,7 @@ The AI's name comes in as every AI answer does (Asks), not as a command of this 
 |---|---|
 | Quests `QuestEnded` with its summary of each fight | nearly all deeds of a moment; `Quests`, `QuestWeeksInARow`, `HealedWounds`, `FirstKill` |
 | Quests `CheckDone` (unit, skill, chance, passed, difficulty, prize) | the deeds with a skill check |
-| Trade `LoanWorked` | `Loans` |
+| Trade `SideQuestDone`, of a loan | `Loans` |
 | Captives `Converted` to a merc (captive, teacher, weeks to recover) | Count to Ten, Already Friends |
 | Items `ItemUsed` (unit, item) | `ItemsOfChange`: the item's row says whether it changes who somebody is |
 | Units `Healed` | `HealedWounds` |

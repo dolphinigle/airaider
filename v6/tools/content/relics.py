@@ -76,6 +76,7 @@ def relics(table, key_of):
     write_rows('relics/relics.jsonl', rows, expect=2112)
     write_words('relics/relics.json', words)
     write_rows('relics/tags.json', [{'key': tag} for tag in {row['tag'] for row in rows}], expect=34)
+    write_words('relics/tags.json', {tag: {'name': tag.replace('-', ' ').capitalize()} for tag in {row['tag'] for row in rows}})
 
 
 def numbers():

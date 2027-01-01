@@ -89,7 +89,7 @@ The session writes `StepDone`, `GoalDone` and Epithets' `EpithetEarned` into the
 | Fort `BuildingBuilt`, `TierRaised` | | yes | | |
 | Relations `StatusChanged`, `FellInLove`, `MadeUp`, `GotEngaged`, `GotMarried`, `InTrouble`, `BrokeUp`, `Divorced`, `KinFound`, `KinInChains` | all from good friend and sworn enemy up; not a new friend or rival, not trouble | good and best friends, sworn enemies, love, break-ups. A wedding is the week's event (4011) and no small news beside it | | |
 | Relations `ChildLost` | | yes: "their child went away with them" before the first birthday, "nobody is left here for their child to come home to" after it *(Claude's)* | | |
-| Trade `GoodsDelivered`, `LoanWorked`, `CaptiveHandedOver`, `CaptiveSold`, `RelicHandedOver` | sold; lent | side quest done | side quests, captives, gold | loan gold |
+| Trade `SideQuestDone` (its side quest says what was asked), `CaptiveSold` | sold; lent | side quest done | side quests, captives, gold | loan gold |
 | Finds `UnitHired`, `UnitCaptured` | who brought them: the Recruiter, or the squad | | | |
 | Relations `ChildBorn` | both parents | | | |
 | Events `UnitCaughtAgain` | the runaway and the squad | | | |

@@ -110,15 +110,14 @@ Calendar, Stock, Fight, Factions, Prestige, Events and Views have none. **Lists,
 | Trade | `BuyGoods` | a basket at the Market |
 | Trade | `BuyMissing` | what a cost lacks, then the thing itself |
 | Trade | `StockUp` | goods for the shut season |
-| Trade | `Deliver` | sets goods aside for a request |
-| Trade | `KeepGoods` | takes them back |
+| Trade | `Deliver` | sets goods aside for a side quest |
 | Trade | `Lend` | a merc for a week |
-| Trade | `KeepHome` | takes it back |
-| Trade | `HandOver` | a captive or relic for a request |
-| Trade | `Keep` | takes back a handing over or a sale |
-| Trade | `AimAt` | trains a captive for a request |
-| Trade | `LetGoRequest` | a new one next week, for 10 gold |
+| Trade | `HandOver` | a captive for a side quest, who is trained for it first |
+| Trade | `HandOverRelic` | a relic for a side quest |
+| Trade | `TakeBack` | whatever was promised for a side quest |
+| Trade | `TurnDown` | a side quest, for 10 gold; another comes next week |
 | Trade | `SellCaptive` | to the Captive Market |
+| Trade | `KeepCaptive` | not sold after all |
 | Epithets | `ShowEpithet` | which of theirs shows |
 | Epithets | `ShowNewestEpithet` | always the newest |
 | Records | `FollowGoal` | puts a goal on the list |
@@ -201,9 +200,9 @@ Fight tells none: Quests tells `FightEnded` with its record. The playback of the
 | Factions | `RelationBegan` | Trade |
 | Factions | `BlueprintCame` | Prestige, Records |
 | Factions | `StepReached`, `GiftCame`, `UnitCame`, `WorkStopped`, `InDebtAgain`, `DebtSettled` | Records |
-| Trade | `LoanWorked` | Epithets, Records |
-| Trade | `GoodsBought`, `GoodsDelivered`, `CaptiveHandedOver`, `CaptiveSold`, `RelicHandedOver` | Records |
-| Trade | `RequestDealt`, `RequestLapsed`, `RequestLetGo`, `MarketShuts`, `MarketOpens` | the screens only |
+| Trade | `SideQuestDone` | Epithets, Records |
+| Trade | `GoodsBought`, `CaptiveSold` | Records |
+| Trade | `SideQuestCame`, `SideQuestLapsed`, `SideQuestTurnedDown`, `MarketShutsSoon`, `MarketOpens` | the screens only |
 | Epithets | `EpithetEarned` | Prestige, Events, Records, the session |
 | Prestige | `TierReached` | Events |
 | Prestige | `RungReached`, `TierLost`, `TierRegained` | Records |
@@ -253,7 +252,6 @@ The numbers themselves, with sources and limits, stand on the owner's page.
 | Quests | `QuestGold` | 100% | Quests (Charisma, conditions); Units (traits); Events (pays more; harder for more) |
 | Quests | `FoeHp` | 100% | Quests (conditions); Events (this week's quest is harder) |
 | Quests | `LeadsSquad` | 100% | Relics (Squad leader) |
-| Trade | `RequestBonus` | by the week's level and the office's Effectiveness | nobody today |
 | Prestige | `PrestigeMade` | 10 for each WP | nobody today |
 | Events | `EscapeGap` | 36 weeks | Fort (three locks) |
 
@@ -286,7 +284,7 @@ A squad's friend, rival, leader and odd-quest factors are no `Stat`: Quests hand
 | Factions | `GiveFirst` | Events |
 | Factions | `BeginRelation` | Events |
 | Factions | `EndRelation` | Events |
-| Trade | `AddRequest` | Events |
+| Trade | `AddSideQuest` | Events |
 | Events | `BonusForAWhile` | Events |
 | Events | `Escape` | Events |
 | Events | `TakeGoodsOfNeed`, `TakeGoodsOfBuilding` | Events (the big disasters) |
@@ -403,7 +401,7 @@ Why each stands where it stands: [Week.md](Week.md) part 8. The forecast runs th
 | 29 | `RelationsMove` | Factions | yes | no |
 | 30 | `LooksAtThem` | Factions | no | no |
 | 31 | `Check` | Epithets | yes | no |
-| 32 | `RequestsLapse` | Trade | no | no |
+| 32 | `SideQuestsLapse` | Trade | no | yes |
 | 33 | `CloseWeek` | Records | yes | no |
 | 34 | `RunningOver` | Events | no | no |
 | 35 | `WeekTurns` | Calendar | no | no |
@@ -413,7 +411,7 @@ Why each stands where it stands: [Week.md](Week.md) part 8. The forecast runs th
 | 39 | `WishQuests` | Factions | yes | no |
 | 40 | `DealBoard` | Quests | yes | no |
 | 41 | `NewcomersCome` | Finds | yes | no |
-| 42 | `DealRequests` | Trade | yes | no |
+| 42 | `SideQuestsCome` | Trade | yes | no |
 | 43 | `Print` | Records | yes | no |
 | 44 | `OpenAGoal` | Records | no | no |
 | 45 | `CloseOld` | Asks | no | no |

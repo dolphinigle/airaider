@@ -5,6 +5,7 @@
     <ProjectReference Include="../../simulation/Fight/Fight.csproj" />
     <ProjectReference Include="../../simulation/Quests/Quests.csproj" />
     <ProjectReference Include="../../simulation/Factions/Factions.csproj" />
+    <ProjectReference Include="../../simulation/Trade/Trade.csproj" />
     <ProjectReference Include="../../simulation/Retirement/Retirement.csproj" />
   </ItemGroup>
 </Project>

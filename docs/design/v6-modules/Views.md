@@ -99,7 +99,7 @@ All have the room with its crew, the workers' cards and the page Upgrades. **Upg
 |---|---|---|
 | **Quest board:** quests with the badge of what lies on them and how many weeks it still lasts, side quests, the map | Quests (`ConditionsNow`), Trade, Factions, Events (threats), Finds (loot), Fort, NewGame (home) | `PickQuest`, `ClearSquad` (Call back); `LetGoRequest` (reroll, 10 gold); opens |
 | **Squad** with the battle items over it | Quests (chance, injury, checks), Fight (`Match`), Units, Items, Relics, Relations, Needs; `If` | `PutInSquad`, `TakeFromSquad`, `ClearSquad`, `AutoSquad`; `Pack`, `Unpack` |
-| A side quest's drawer | Trade, Units, Captives, Stock, Relics | `Lend`, `KeepHome`, `HandOver`, `Keep`, `AimAt`, `Deliver`, `KeepGoods`, `LetGoRequest` |
+| A side quest's drawer | Trade, Units, Captives, Stock, Relics | `Lend`, `HandOver`, `HandOverRelic`, `Deliver`, `TakeBack`, `TurnDown` |
 | Leaving: the envoy and a merc's answer, shout, march, on the map | Quests (`SquadLeft`), Units, Factions (the flag), Asks (the line) | `ClearSquad` (Call back, until End Week) |
 | **Mid-quest:** the banner of a condition, rooms, fight, an item breaks a mod, check, boss, somebody goes down, a check fails | the steps Week played: Quests, Fight's `Record` (with the force of each blow), Units (looks, voices), Asks | none: all is decided |
 | Quest complete, homecoming (a conversation, 3894) | the same, Finds, Epithets | |
@@ -125,7 +125,7 @@ All have the room with its crew, the workers' cards and the page Upgrades. **Upg
 | **A unit's page:** merc, thrall, captive; with the list of relations | Units, Needs, Relics, Work, Vacation, Retirement (the check of `Retire`), Relations, Epithets, Captives, Trade, Fight; **the family:** Relations' `ChildrenNotHome` ("expecting a child with Bera", "their daughter grows up in the Elven Woods"); why somebody can't be the Love Interest | `Retire` or `Dismiss`, in one place: the button says which of the two it is; `LetGo`, `Stay`; `SendToPens`; `Convert`, `SellCaptive`; `TakeOffRelic`; on a merc Relations' `ChooseLoveInterest`, then in its place `Propose` once they are friends, and `ForgetLoveInterest`; opens |
 | **Character:** story, voice, portrait, figures with the sounds of work, free time and attack (3977) | Units, Epithets, Relations (the avatar's marriage), Asks (what is running, the price), Records (`MemoriesOf`); content: the list of sounds | `Rename`, `SetArchetypes`, `SetDisposition`, `SetText`, `SetLines`, `SetVoice`, `SetAttackSounds`, `SetWorkSounds`, `SetLeisureSound`, `SetBody`, `SetHeight`, `AskLook`, `AskPoses`, `AskSplash`, `AskSheet`, `AskVoice`, `KeepLook`, `DropLook`, `WearLook`; `ShowEpithet`, `ShowNewestEpithet`; the avatar, once married to somebody of the other gender: Relations' `SetTryForAChild`; for their child still away `NameChild`, also on the opened birth story; Asks' `Drop` |
 | Teaching | Training, Captives, Units, Needs, Work, Week (next week's Morale) | `Teach`, `ChangeTeacher`, `ChangeTarget`, `StopLesson`; `Convert` |
-| Captive list | Captives, Trade, Units, Training, Events (a runaway) | `SellCaptive`, `HandOver`, `Keep`, `AimAt`, `SetMark`, `TrainFirst`, `LetGo`, `Stay` |
+| Captive list | Captives, Trade, Units, Training, Events (a runaway) | `SellCaptive`, `KeepCaptive`, `HandOver`, `TakeBack`, `SetMark`, `TrainFirst`, `LetGo`, `Stay` |
 | Morale; Terror | Needs, Stock, Units, Relations, Relics, Captives, Fort | `Tick`, `SetMode`, `Newcomers` |
 
 ## Things and finds

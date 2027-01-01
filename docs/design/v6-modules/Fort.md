@@ -86,7 +86,7 @@ None in v5. **Fort gives** bonuses, each a row of its content:
 | an escape lock | Events' `EscapeGap` | +12 weeks each (1790) |
 | the War Room's tier 2 | Quests' `BoardCards` | +1 |
 
-*A second request and the Winter Stall are abilities (`MoreRequests`, `SellsInWinter`), not numbers: nothing else changes them (Claude's, 1 January).*
+*A second side quest and the Winter Stall are abilities (`MoreSideQuests`, `SellsInWinter`), not numbers: nothing else changes them (Claude's, 1 January).*
 
 What a *running* toggle gives is Work's, because it depends on the goods being there.
 

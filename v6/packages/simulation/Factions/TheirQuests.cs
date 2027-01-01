@@ -17,9 +17,8 @@ public static class TheirQuests
     /// <summary>A conflict's first work comes as one more quest, since nobody here could bring it otherwise.</summary>
     public static void WorkAsQuest(this Change change, Id<Relation> id)
     {
-        Relation relation = change.Now.Relation(id)!;
         Dice dice = change.Dice("work as a quest", id.Number);
-        Deal deal = new(dice.Pick([relation.A, relation.B])) { Of = id };
+        Deal deal = change.Now.DealFrom(dice, id);
         Id<Quest> quest = change.AddCard(new(Origin.Outside, 1) { Difficulty = change.Now.CardsToDeal()[0], Wish = WishOf(change.Now, dice, deal) });
         change.KeepDeal(quest, deal);
     }

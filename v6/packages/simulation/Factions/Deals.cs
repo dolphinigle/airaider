@@ -16,7 +16,10 @@ public static class Deals
     public static Seq<Deal> OpeningDeals(this Reading reading, Dice dice, Seq<FactionWork> can) =>
         (from relation in reading.Relations()
          where relation.FirstWeek == reading.Week() && reading.Def(relation.Kind).IsConflict && reading.Def(relation.Kind).Brings.Any(can.Contains)
-         select new Deal(dice.Pick([relation.A, relation.B])) { Of = relation.Id }).ToSeq();
+         select reading.DealFrom(dice, relation.Id)).ToSeq();
+
+    /// <summary>Work of this war or pact, whichever side asks.</summary>
+    public static Deal DealFrom(this Reading reading, Dice dice, Id<Relation> id) => reading.Relation(id) is { } relation ? new(dice.Pick([relation.A, relation.B])) { Of = id } : throw new InvalidOperationException($"{id} is no relation.");
 
     /// <summary>What it pays in favour, once it is known what it is worth.</summary>
     /// <param name="gold">Of this,</param>

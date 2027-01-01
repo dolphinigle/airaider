@@ -42,9 +42,11 @@ public static class Turns
     /// <summary>How good a building where nobody works is, beside what it should be when the world is of this level.</summary>
     public static Share AgainstExpected(this Reading reading, Key<BuildingKind> building, int level)
     {
-        Seq<Share> expected = reading.The<WorkNumbers>().Expected;
-        return (Unrounded.Of(reading.EffectivenessOf(building).Total) / expected[Math.Clamp(level, 1, expected.Count) - 1]).ToShare();
+        return (Unrounded.Of(reading.EffectivenessOf(building).Total) / reading.ExpectedEffectiveness(level)).ToShare();
     }
+
+    /// <summary>Of a building where nobody works, when the world is of this level.</summary>
+    public static Share ExpectedEffectiveness(this Reading reading, int level) => reading.The<WorkNumbers>().Expected is var expected ? expected[Math.Clamp(level, 1, expected.Count) - 1] : default;
 
     /// <summary>What it would be for so much work, whoever does it.</summary>
     internal static Sum<Share> EffectivenessFor(this Reading reading, Key<BuildingKind> building, Amount work) => With(reading, building, TogglesOn(reading, building, work, new(reading)));

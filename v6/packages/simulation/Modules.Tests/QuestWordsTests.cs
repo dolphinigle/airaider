@@ -4,6 +4,7 @@ using Misfits.Core;
 using Misfits.Fight;
 using Misfits.Quests;
 using Misfits.Testing;
+using Misfits.Trade;
 using Xunit;
 
 namespace Misfits.Modules.Tests;
@@ -51,6 +52,16 @@ public sealed class QuestWordsTests : IDisposable
         Assert.Equal(new SpokenLine("When you give him his things back, try not to laugh. He feels stupid enough already.", new("laughing")), words.OpeningsOf(Woods, bazaar)[0]);
         Assert.Contains("the village reeve", words.AskersOf(null));
         Assert.NotEmpty(words.AskersOf(bazaar));
+    }
+
+    [Fact]
+    public void SomebodyAsksForASideQuest()
+    {
+        QuestWords words = new(_folder, "en");
+        Reading reading = Few.Read(Few.Start(0));
+        SideQuest ours = new(new(1), Board.GoodsAndLoans, new AsksGoods(new("wood"), Amount.Of(5)), 1, 5, Telling: 901), theirs = ours with { Deal = new(new("catfolk-bazaar")) };
+        Assert.Equal(words.AskersOf(null)[901 % words.AskersOf(null).Count], words.AskerOf(reading, ours));
+        Assert.Contains(words.AskerOf(reading, theirs), words.AskersOf(new("catfolk-bazaar")));
     }
 
     [Fact]

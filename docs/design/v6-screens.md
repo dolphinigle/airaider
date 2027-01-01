@@ -171,7 +171,7 @@ Every row of Views has its entry here, but "A unit's card", which is a piece of 
 
 **The general dialog** · step 2 · `screens/dialog-1-question-red`, `screens/dialog-2-question-gold` · [The general dialog](concept-art.md#the-general-dialog-notes-for-the-v6-implementor)
 - **Reads:** the title, one line of what follows, a picture, the deed's words; the loss comes from the command itself.
-- **Sends:** the command it asks about. **What asks:** selling an item or relic, `Dismiss`, `CutContact`, `Demolish`, `LetGoRequest`, `LowerDifficulty`, `SellRelic`, deleting or writing over a save, loading in a game.
+- **Sends:** the command it asks about. **What asks:** selling an item or relic, `Dismiss`, `CutContact`, `Demolish`, `TurnDown`, `LowerDifficulty`, `SellRelic`, deleting or writing over a save, loading in a game.
 
 **Toasts** · step 3 · no picture, none wanted (3284)
 - **Reads:** facts of the last command that have no place on the open screen ("A thrall has no bed"). *(Claude's)* Never for something the player just did and sees.
@@ -296,7 +296,7 @@ Every row of Views has its entry here, but "A unit's card", which is a piece of 
 
 **Quest board** · step 5; side quests, map's countries 6 · `screens/quest-1-selection`, `screens/quest-3-early-board`, `screens/quest-4-complications` · [5. Screens](concept-art.md#5-screens-the-weeks-paper-and-the-quest-screens-15), [Battle items and the squad screen](concept-art.md#battle-items-and-the-squad-screen-3-notes-for-the-v6-implementor)
 - **Reads:** a `QuestNotice` each: its level (4149), place, enemy, weather, foes' mods, checks, reward, last week, faction, the conditions it was dealt under with what each changes (1167), the chance once a squad is set; side quests: who asks, what, pay, weeks, state, NEW if it came this week (4149); the map with the fort and the points.
-- **Sends:** `PickQuest`, `ClearSquad` ("Call Back"), `LetGoRequest`. **Moves:** the picked note glows. **Full:** 4 ordinary notices and those from outside, three across; from the seventh it scrolls.
+- **Sends:** `PickQuest`, `ClearSquad` ("Call Back"), `TurnDown`. **Moves:** the picked note glows. **Full:** 4 ordinary notices and those from outside, three across; from the seventh it scrolls.
 
 **Squad** · step 5 · `screens/quest-2-assignment`; `screens/quest-5-battle-items` · [Battle items and the squad screen](concept-art.md#battle-items-and-the-squad-screen-3-notes-for-the-v6-implementor)
 - **Reads:** the notice; one to three seats with merc, item, checks they would take; the two gauges (a slow answer, marked while the old one stands); everybody with why not; items by merc: useful here, in use, not enough goods.
@@ -305,7 +305,7 @@ Every row of Views has its entry here, but "A unit's card", which is a piece of 
 
 **A side quest's drawer** · step 6 · `screens/quest-6-side-quest` · [Filling a side quest](concept-art.md#filling-a-side-quest-1-notes-for-the-v6-implementor)
 - **Reads:** who fits, best first, what each would earn; stock before and after for goods; who fits once trained and in how many weeks.
-- **Sends:** `Lend`, `KeepHome`, `HandOver`, `Keep`, `AimAt`, `Deliver`, `KeepGoods`, `LetGoRequest`. **Moves:** slides in 0.28 s, out 0.2 s.
+- **Sends:** `Lend`, `HandOver`, `HandOverRelic`, `Deliver`, `TakeBack`, `TurnDown`. **Moves:** slides in 0.28 s, out 0.2 s.
 
 **Leaving** · step 5 · `screens/quest-7-shout`, `screens/quest-8-march`, `screens/quest-9-on-the-map` · [Leaving on a quest](concept-art.md#leaving-on-a-quest-3-notes-for-the-v6-implementor)
 - **Reads:** the squad in order, the line shouted, the road from the fort to the place. **Sends:** nothing; "Call Back" on the board sends `ClearSquad`. **Moves:** all of it, about four seconds; a press skips.
@@ -378,7 +378,7 @@ Every row of Views has its entry here, but "A unit's card", which is a piece of 
 - **Reads:** a row each with "8 ▸ 11" per skill or why not; for the picked pupil the teachers with weeks and goal, for a captive the weeks to recover and what is lost at first, with the reasons (`Forecast`); four places; what it costs. **Sends:** `Teach`, `ChangeTeacher`, `ChangeTarget`, `StopLesson`, `Convert`. **Full:** 50 and the captives; the best lesson of everybody is needed on opening: a background answer if it takes over 16 ms *(Claude's)*.
 
 **Captive list** · step 4; requests 6 · `captives-guide/01-list` to `captives-guide/09-sold-stamped` · [The captive list](concept-art.md#the-captive-list-notes-for-the-v6-implementor); converting: `converting-guide/`, [Converting a captive](concept-art.md#converting-a-captive-notes-for-the-v6-implementor)
-- **Reads:** a row each, the newest captive first (4127): state, training, weeks, price, the better buyer; pens; the requests; who leaves; a runaway with its weeks. **Sends:** `SellCaptive`, `HandOver`, `Keep`, `AimAt`, `SetMark`, `TrainFirst`, `LetGo`, `Stay`; Make a thrall leads to teaching. **Full:** recycled.
+- **Reads:** a row each, the newest captive first (4127): state, training, weeks, price, the better buyer; pens; the requests; who leaves; a runaway with its weeks. **Sends:** `SellCaptive`, `KeepCaptive`, `HandOver`, `TakeBack`, `SetMark`, `TrainFirst`, `LetGo`, `Stay`; Make a thrall leads to teaching. **Full:** recycled.
 
 **Morale; Terror** · step 3; 4 · `screens/mood-1-morale`, `screens/mood-3-morale-tier-vi`; `screens/mood-2-terror`, `screens/mood-4-terror-tier-vi` · [Morale and Terror](concept-art.md#morale-and-terror-2-notes-for-the-v6-implementor-ft-131)
 - **Reads:** average now and next week, levels it carries, what else adds; every good of every need in its state, who gets it; who is held back; everybody. **Sends:** `Tick`, `SetMode`, `Newcomers`. **Full:** 50 people, seven needs in six tiers.
@@ -547,7 +547,7 @@ Every piece that two or more screens use. It takes a part of a view and draws it
 | Arrow keys | the next person on a unit's page and in lists; the next picture in the Journal |
 | Space or a press in a scene | skips the step |
 
-**Asking before, undoing after.** A question comes only before what is lost for good (the list is at "The general dialog"). All else is taken back by the command beside it: `Stay`, `CallOff`, `TakeFromSquad`, `Keep`, `KeepHome`, `KeepGoods`, `UndoTurnAway`, `TakeOffJob`. There is no general undo.
+**Asking before, undoing after.** A question comes only before what is lost for good (the list is at "The general dialog"). All else is taken back by the command beside it: `Stay`, `CallOff`, `TakeFromSquad`, `TakeBack`, `KeepCaptive`, `UndoTurnAway`, `TakeOffJob`. There is no general undo.
 
 **What is not in the state:** what is open, picked, held, filtered; the Market's basket; the pupil and teacher before Start; the item in hand; the sound just heard.
 

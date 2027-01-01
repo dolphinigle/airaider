@@ -1,5 +1,6 @@
 using Misfits.Core;
 using Misfits.Quests;
+using Misfits.Trade;
 
 namespace Misfits.Content;
 
@@ -39,6 +40,9 @@ public sealed class QuestWords(string contentFolder, string language)
 
     /// <summary>Who may have written it: "A tired innkeeper".</summary>
     public Seq<string> AskersOf(Key<Country>? from) => (_words.Find<string[]>(Askers, NameOf(from)) ?? []).ToSeq();
+
+    /// <summary>Who asks for this side quest: one of ours around here, or of the faction whose it is.</summary>
+    public string? AskerOf(Reading reading, SideQuest quest) => AskersOf(quest.Deal is { } deal ? reading.Def(deal.Faction).Country : null) is { Count: > 0 } askers ? askers[quest.Telling % askers.Count] : null;
 
     internal static string NameOf(Key<Country>? from) => from?.Name ?? People;
 

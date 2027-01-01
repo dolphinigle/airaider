@@ -38,6 +38,10 @@ public readonly record struct Unrounded : IComparable<Unrounded>
     public static Unrounded Most(Unrounded a, Unrounded b) => a > b ? a : b;
     public static Unrounded Sum(IEnumerable<Unrounded> all) => all.Aggregate(Zero, (sum, one) => sum + one);
 
+    /// <summary>To the nearest whole.</summary>
+    public Amount ToWhole() => Amount.Of(Rounding.Divide(_parts, Whole));
+    /// <summary>To the next whole above, unless it is one.</summary>
+    public Amount UpToWhole() => Amount.Of((long)((_parts + Whole - 1) / Whole));
     public Amount ToAmount() => new(Rounding.Divide(_parts, OneHundredth));
     /// <summary>To a tenth, in one go.</summary>
     public Amount ToTenth() => new(Rounding.Divide(_parts, OneHundredth * 10) * 10);
