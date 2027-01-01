@@ -8,7 +8,7 @@ namespace Misfits.Game.Battle;
 /// <summary>A boss has the one great bar in the middle, his name on a ribbon over it. When he falls for good it breaks (pictures midquest-4 and 5).</summary>
 internal sealed partial class BossBar : Node2D
 {
-    private const float Wide = 820, High = 30, Down = 214, RibbonHigh = 46, Ends = 88, Above = 9.8f, Whole = 48.3f, Rim = 9;
+    private const float Wide = 820, High = 34, Down = 214, RibbonHigh = 46, Ends = 100, Above = 11.1f, Whole = 54.7f, Rim = 9;
     private const int Splinters = 30, Parts = 11, Letters = 28;
     private static readonly Color Blood = new("#cf2a24"), Shield = new("#3f9bea"), Lost = new("#ffd23e");
     private readonly string _name;

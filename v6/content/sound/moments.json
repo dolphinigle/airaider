@@ -1,6 +1,5 @@
 [
   {"key": "squad-leaves", "sound": "send-off"},
-  {"key": "squad-gone", "sound": "stamp"},
   {"key": "room-changes", "sound": "rustle"},
   {"key": "critical", "sound": "crit"},
   {"key": "blocked", "sound": "hit-metal"},
@@ -18,8 +17,6 @@
   {"key": "pushed", "sound": "debuff-stun"},
   {"key": "braced", "sound": "ward"},
   {"key": "bristled", "sound": "ward"},
-  {"key": "combat-start", "sound": "effect/sword-drawn"},
-  {"key": "swords-clash", "sound": "effect/swords-clash"},
   {"key": "check-begins", "sound": "check-step"},
   {"key": "check-passed", "sound": "pass"},
   {"key": "check-failed", "sound": "fail"},

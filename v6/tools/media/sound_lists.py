@@ -57,6 +57,9 @@ def sounds():
                      **({"plays": new["plays"]} if "plays" in new else {}), "licences": sorted(set(new["made of"].values()))})
     assert not (left := unused(CONTENT, used)), f"no sound uses {left}"
     assert all((CONTENT / f).exists() for f in used)
+    # Those of a watched quest's great titles lie beside their pictures, each played as its title's row says.
+    for file in sorted((ASSETS / "quest-ui/titles/sound").glob("*.ogg")):
+        rows.append({"key": f"title/{file.stem}", "files": [f"sound/title/{file.stem}"], "bus": "effects", "volume": [100, 100], "pitch": [100, 100], "loop": False, "tune": False, "licences": ["made for the titles in E-0791"]})
     write("sounds.json", rows)
 
 

@@ -121,11 +121,13 @@ internal sealed class Director
     private void Sweep(Actor by, Vector2 stands, Sheet.Blow way, Element element, bool isGreat, double strikes, float held)
     {
         Trail? trail = null;
+        // A sweep hangs in the air while the blow is held; the gleam of a thrust is gone at once.
+        bool isSweep = way.Way != "thrust" && by.Marks.Sweep() is { } whole && Math.Abs(whole.Turn) > .5f;
         float thick = (isGreat ? 32 : 19) * by.Centimetre;
         _time.At(strikes, () =>
         {
             Vector2 OnStage(Vector2 at) => by.From(stands, "windup", at);
-            if (way.Way != "thrust" && by.Marks.Sweep() is { } swing && Math.Abs(swing.Turn) > .5f) trail = Trail.Of(swing, OnStage, thick, element);
+            if (isSweep && by.Marks.Sweep() is { } swing) trail = Trail.Of(swing, OnStage, thick, element);
             else
             {
                 Sheet.Strikes? weapon = by.Marks.Weapon("attack");
@@ -137,7 +139,7 @@ internal sealed class Director
             if (element.Glows is { } glows && by.Marks.Weapon("attack") is { } hot) Scatter(glows == "flame" ? "embers" : glows, by.OnStage(hot.Held.Tip), 40, by.Centimetre);
         });
         _time.Over(strikes, Strikes, share => trail!.Head = share);
-        _time.Over(strikes + Strikes + held * .7f, .22, share =>
+        _time.Over(strikes + Strikes + (isSweep ? held * .7f : 0), .22, share =>
         {
             trail!.Fades = share;
             if (share >= 1) trail.QueueFree();

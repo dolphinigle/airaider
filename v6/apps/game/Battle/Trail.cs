@@ -39,7 +39,7 @@ internal sealed partial class Trail : MeshInstance2D
         return (tip - inward * thick * .12f, tip + inward * Math.Min(thick, tip.DistanceTo(grip) * .92f));
     }, element, element.Frays);
 
-    /// <summary>A thrust goes straight: a thin streak to where the point is.</summary>
+    /// <summary>A thrust goes straight: a soft gleam to where the point is.</summary>
     public static Trail Straight(Vector2 from, Vector2 to, float thick, Element element)
     {
         Vector2 side = (to - from).Normalized().Orthogonal() * thick / 2;

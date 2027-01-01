@@ -5,6 +5,7 @@ using Misfits.Game.Battle;
 using Misfits.Game.Fort;
 using Misfits.Game.Kit.Pieces;
 using Misfits.Quests;
+using Misfits.Game.Playback.Titles;
 using Side = Misfits.Fight.Side;
 
 namespace Misfits.Game.Playback;
@@ -41,16 +42,16 @@ internal abstract partial class Scene : Control
 
     /// <param name="step">How steps sound here.</param>
     /// <param name="behind">What is seen before the sky where the place's picture is open.</param>
-    /// <param name="near">How near one looks as it begins.</param>
-    protected Scene(PlayTools tools, StagePlace place, IReadOnlyList<StageFoe> foes, string? step, Node2D? behind = null, Standing? stands = null, float near = 1)
+    /// <param name="goesOn">It is the room one has been looking at: it doesn't get light anew.</param>
+    protected Scene(PlayTools tools, StagePlace place, IReadOnlyList<StageFoe> foes, string? step, Node2D? behind = null, Standing? stands = null, bool goesOn = false)
     {
         (Tools, _step) = (tools, step);
         (Size, MouseFilter) = (new(BattleStage.Wide, BattleStage.High), MouseFilterEnum.Ignore);
-        AddChild(Stage = new(tools.Kit, place, tools.Squad, foes, tools.Sharpness * near, Outside(tools, behind), stands) { MouseFilter = MouseFilterEnum.Ignore });
-        Stage.Near = near;
+        AddChild(Stage = new(tools.Kit, place, tools.Squad, foes, tools.Sharpness, Outside(tools, behind), stands) { MouseFilter = MouseFilterEnum.Ignore });
         AddChild(Front);
         AddChild(_dark);
-        Time.Over(0, Fades, share => _dark.Modulate = new(1, 1, 1, 1 - share));
+        if (goesOn) _dark.Modulate = Colors.Transparent;
+        else Time.Over(0, Fades, share => _dark.Modulate = new(1, 1, 1, 1 - share));
     }
 
     public Timeline Time { get; } = new();
@@ -178,18 +179,18 @@ internal abstract partial class Scene : Control
     protected void Cheer(IEnumerable<int> whom)
     {
         const double Long = 4.5;
-        WonRibbon ribbon = new(Tools.Kit, Tools.Kit.Book.Say(Line.Of("playback/won")));
+        Title.Play(Tools, Time, Front, At, "quest-complete", Tools.Kit.Book.Say(Line.Of("playback/won")), stays: Long);
         Time.At(At, () =>
         {
             Front.AddChild(new Snips());
-            Front.AddChild(ribbon);
             foreach (int place in whom) Ours(place).Take("celebrate");
             Tools.Tally.Complete();
         });
-        Time.Over(At, .3, share => ribbon.In = share);
-        Time.Step(At, At + Long);
         At += Long;
     }
+
+    /// <summary>They turn back, or nobody is left to.</summary>
+    protected void Fail() => At = Title.Play(Tools, Time, Front, At, "quest-failed", Tools.Kit.Book.Say(Line.Of("playback/lost")));
 
     /// <summary>Whoever is down lies where they are.</summary>
     protected virtual bool CanMove(int place) => true;

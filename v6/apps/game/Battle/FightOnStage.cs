@@ -58,9 +58,12 @@ internal sealed class FightOnStage
         set
         {
             (_bars.Visible, _numbers.Visible) = (value, value);
-            _bossBar?.Visible = value;
+            HasBossBar = value;
         }
     }
+
+    /// <summary>It is there from the moment he has appeared.</summary>
+    public bool HasBossBar { set => _bossBar?.Visible = value; }
 
     private Color? ColourOf(Who who)
     {

@@ -50,7 +50,6 @@ internal sealed partial class BattleStage : Control
     private readonly Node2D _all = new(), _people = new();
     private readonly EffectPlayer _inRoom = new() { MostLasting = 24 }, _air = new();
     private readonly Dictionary<Who, Actor> _actors = [];
-    private float _near = 1;
     private double _speed = 1;
 
     /// <param name="squad">Their sheets, front to back: "people/orc-man/cooking-2".</param>
@@ -123,19 +122,10 @@ internal sealed partial class BattleStage : Control
     }
 
     public Actor this[Who who] => _actors[who];
-    public Vector2 Shake { set => Look(_near, value); }
-
-    /// <summary>How near one looks at it, 1: all of it is seen. What is nearer grows from the middle of the floor.</summary>
-    public float Near { set => Look(value, Vector2.Zero); }
+    public Vector2 Shake { set => _all.Position = value; }
 
     /// <summary>A place on the stage, on the page it is seen on.</summary>
     public Vector2 OnPage(Vector2 at) => _all.Transform * at;
-
-    private void Look(float near, Vector2 shakes)
-    {
-        _near = near;
-        (_all.Scale, _all.Position) = (new(near, near), new Vector2(Wide / 2, _floor) * (1 - near) + shakes);
-    }
 
     /// <summary>Everybody on it moves by the clock of what is shown.</summary>
     public void Pass(double seconds)

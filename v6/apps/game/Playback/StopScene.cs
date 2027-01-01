@@ -3,6 +3,8 @@ using Misfits.Game.Battle;
 using Misfits.Game.Kit.Pieces;
 using Misfits.Quests;
 using Misfits.Views;
+using Misfits.Game.People;
+using Misfits.Game.Playback.Titles;
 using Side = Misfits.Fight.Side;
 
 namespace Misfits.Game.Playback;
@@ -21,29 +23,22 @@ internal abstract partial class StopScene : Scene
         Time.At(0, () => Tools.Heard?.At("room-changes"));
         if (tools.Show.Conditions.Any(on => on.What.Name == "dread-fog")) Stage.AddBehind(new DreadFog(tools.Kit));
         At = Fades / 2;
+        double comes = At;
         WalkIn();
+        if (stop.Number == 0) At = Math.Max(At, Opens(comes));
         if (stop.Number == 0 && tools.Show.Envoy is { } envoy && tools.Words.Opening is { } opening) Hear(envoy, opening, foes.Count);
-        if (stop.Number == 0 && tools.Show.Conditions.Count > 0) Unroll([.. tools.Show.Conditions.Select((on, number) => new ConditionCloth(tools.Kit, on, number, tools.Show.Conditions.Count))]);
         foreach (Spoken line in stop.Before.AsEnumerable()) Say(line);
     }
 
-    /// <summary>What lies on the quest is told once, as it begins.</summary>
-    private void Unroll(ConditionCloth[] cloths)
+    /// <summary>A quest opens with the name of its place, while they walk in; then comes what lies on it, one after the other, and only then the talk (D-1103 point 4348).</summary>
+    /// <returns>When all of it has been seen.</returns>
+    private double Opens(double at)
     {
-        const double Long = 3.2, Comes = .3;
-        Time.At(At, () => { foreach (ConditionCloth cloth in cloths) Front.AddChild(cloth); });
-        Time.Over(At, Comes, share => { foreach (ConditionCloth cloth in cloths) cloth.In = share; });
-        Time.Step(At, At + Long);
-        At += Long;
-        Time.Over(At, Comes, share =>
-        {
-            foreach (ConditionCloth cloth in cloths)
-            {
-                cloth.In = 1 - share;
-                if (share >= 1) cloth.QueueFree();
-            }
-        });
-        At += Comes;
+        QuestShow show = Tools.Show;
+        at = Title.Play(Tools, Time, Front, at, $"place/{show.Kind}", Tools.Kit.Book.Say(show.Place));
+        foreach (ConditionOnNotice on in show.Conditions.AsEnumerable())
+            at = Title.Play(Tools, Time, Front, at, on.What.Name, Tools.Kit.Book.Say(on.Name), [new(Signs.Of(on.What), Tools.Kit.Book.Say(on.About))]);
+        return at;
     }
 
     /// <summary>After what there was to do: who is hurt, what they say, and on.</summary>
@@ -56,6 +51,7 @@ internal abstract partial class StopScene : Scene
         if (_next is TreasureStop) return;
         if (_next is not null) WalkOut();
         else if (Tools.Show.Home.IsWon) Cheer(Places.Where(CanMove));
+        else Fail();
         GoDark();
     }
 
