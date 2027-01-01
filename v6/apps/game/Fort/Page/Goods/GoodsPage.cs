@@ -17,6 +17,7 @@ namespace Misfits.Game.Fort.Page.Goods;
 internal sealed partial class GoodsPage : Control, IOpenPage
 {
     private const float Edge = 28, RowHigh = 62;
+    private const int AtATime = 15;
     private static readonly UseKind[] Uses = [UseKind.Morale, UseKind.Terror, UseKind.Toggle, UseKind.Made, UseKind.Quest, UseKind.Building];
     private readonly KitTools _kit;
     private readonly Playing _playing;
@@ -140,7 +141,9 @@ internal sealed partial class GoodsPage : Control, IOpenPage
         _kit.Turns.Forget(gone);
         AddChild(_list = new() { MouseFilter = MouseFilterEnum.Ignore });
         MoveChild(_list, 0);
-        _kit.Turns.Take(gone, gone.QueueFree);
+        // Throwing a hundred cards away takes its time, too.
+        foreach (Node[] some in gone.GetChildren().Chunk(AtATime)) _kit.Turns.Take(gone, () => { foreach (Node old in some) old.QueueFree(); }, isSeen: false);
+        _kit.Turns.Take(gone, gone.QueueFree, isSeen: false);
         const float top = TopBar.High + RowHigh + 20;
         Lie(_list, new(Edge, top, Size.X - 2 * Edge, Size.Y - top - 10));
         Seq<GoodsGroup> groups = Choice.Groups(view, _kit.Book.Say);

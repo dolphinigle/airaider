@@ -42,15 +42,15 @@ internal sealed partial class GoodFacts : Control
         if (view.Card.IsLocked || view.Week.Count == 0)
         {
             Sign(Signs.Of(view.Maker), new(0, y), 44, !view.MakerStands);
-            Put(new Words(_kit, view.MakerName, TextSize.Plain, Weight.Bold) { GivesWay = true, Ink = view.MakerStands ? Colours.Ink : Colours.Faint }, new(56, y, WeekWide - 56, 44));
+            Put(() => new Words(_kit, view.MakerName, TextSize.Plain, Weight.Bold) { GivesWay = true, Ink = view.MakerStands ? Colours.Ink : Colours.Faint }, new(56, y, WeekWide - 56, 44));
             y += 50;
         }
         foreach (WeekLineView line in Shown(view.Week))
         {
             if (line.Where is { } where) Sign(Signs.Of(where), new(0, y + 1), high - 2, isGrey: false);
             float wide = Words.WidthOf(Numbers.Change(line.HowMuch), TextSize.Strong, Weight.Heavy);
-            Put(new Words(_kit, line.Says, TextSize.Plain, Weight.Bold) { GivesWay = true }, new(56, y, WeekWide - 56 - wide - 10, high));
-            Put(new Words(Numbers.Change(line.HowMuch), TextSize.Strong, Weight.Heavy) { Align = HorizontalAlignment.Right, Ink = line.HowMuch > Amount.Zero ? Colours.Good : Colours.Bad }, new(WeekWide - wide - 2, y, wide + 2, high));
+            Put(() => new Words(_kit, line.Says, TextSize.Plain, Weight.Bold) { GivesWay = true }, new(56, y, WeekWide - 56 - wide - 10, high));
+            Put(() => new Words(Numbers.Change(line.HowMuch), TextSize.Strong, Weight.Heavy) { Align = HorizontalAlignment.Right, Ink = line.HowMuch > Amount.Zero ? Colours.Good : Colours.Bad }, new(WeekWide - wide - 2, y, wide + 2, high));
             y += high;
             // What it is made of stands under where it is made.
             if (line.HowMuch > Amount.Zero && line.Where == view.Maker) y = LayWays(view.Ways, y);
@@ -58,16 +58,16 @@ internal sealed partial class GoodFacts : Control
         if (view.Card.IsLocked || view.Week.Count == 0) y = LayWays(view.Ways, y);
         if (view.Week.Count > 0)
         {
-            Put(new ColorRect { Color = Colours.Ink }, new(0, y + 2, WeekWide, 3));
-            Put(new Words(_kit, Line.Of("fort-page/goods/a-week"), TextSize.Plain, Weight.Heavy), new(56, y + 8, 200, 42));
-            if (good.Weeks is { } weeks && weeks <= 10) Put(new Words(_kit, Line.Of("fort-page/goods/weeks-left", ("weeks", Amount.Of(weeks))), TextSize.Small, Weight.Bold) { Ink = weeks < 3 ? Colours.Bad : Colours.Low }, new(200, y + 8, 150, 42));
-            Put(new Words(good.Change == Amount.Zero ? Numbers.Rounded(Amount.Zero) : Numbers.Change(good.Change), TextSize.Heading, Weight.Heavy) { Align = HorizontalAlignment.Right, Ink = good.Change > Amount.Zero ? Colours.Good : good.Change < Amount.Zero ? Colours.Bad : Colours.Ink }, new(WeekWide - 110, y + 6, 110, 46));
+            Put(() => new ColorRect { Color = Colours.Ink }, new(0, y + 2, WeekWide, 3));
+            Put(() => new Words(_kit, Line.Of("fort-page/goods/a-week"), TextSize.Plain, Weight.Heavy), new(56, y + 8, 200, 42));
+            if (good.Weeks is { } weeks && weeks <= 10) Put(() => new Words(_kit, Line.Of("fort-page/goods/weeks-left", ("weeks", Amount.Of(weeks))), TextSize.Small, Weight.Bold) { Ink = weeks < 3 ? Colours.Bad : Colours.Low }, new(200, y + 8, 150, 42));
+            Put(() => new Words(good.Change == Amount.Zero ? Numbers.Rounded(Amount.Zero) : Numbers.Change(good.Change), TextSize.Heading, Weight.Heavy) { Align = HorizontalAlignment.Right, Ink = good.Change > Amount.Zero ? Colours.Good : good.Change < Amount.Zero ? Colours.Bad : Colours.Ink }, new(WeekWide - 110, y + 6, 110, 46));
             y += 54;
         }
         Sign(Signs.Of(new Key<Misfits.Fort.BuildingKind>("market")), new(4, y), 38, isGrey: false);
-        Put(new Words(_kit, Line.Of("fort-page/goods/market-price"), TextSize.Plain, Weight.Bold) { GivesWay = true }, new(56, y, 260, 40));
+        Put(() => new Words(_kit, Line.Of("fort-page/goods/market-price"), TextSize.Plain, Weight.Bold) { GivesWay = true }, new(56, y, 260, 40));
         float price = Words.WidthOf(Numbers.Exact(view.Price), TextSize.Plain, Weight.Heavy);
-        Put(new Words(Numbers.Exact(view.Price), TextSize.Plain, Weight.Heavy) { Align = HorizontalAlignment.Right }, new(WeekWide - price - 2, y, price + 2, 40));
+        Put(() => new Words(Numbers.Exact(view.Price), TextSize.Plain, Weight.Heavy) { Align = HorizontalAlignment.Right }, new(WeekWide - price - 2, y, price + 2, 40));
         Sign(Signs.Numbers + "gold", new(WeekWide - price - 42, y + 2), 36, isGrey: false);
         return y + 44;
     }
@@ -80,23 +80,27 @@ internal sealed partial class GoodFacts : Control
     private float LayWays(Seq<Seq<Named<Good>>> ways, float y)
     {
         if (ways.Count == 0) return y;
-        HBoxContainer row = new();
-        row.AddThemeConstantOverride("separation", 6);
-        row.AddChild(new Words(_kit, Line.Of("fort-page/goods/from"), TextSize.Plain));
-        foreach ((int at, Seq<Named<Good>> way) in ways.Index())
-        {
-            if (at > 0) row.AddChild(new Words(_kit, Line.Of("fort-page/goods/or"), TextSize.Small));
-            foreach (Named<Good> part in way) row.AddChild(new SmallGood(_kit, part, () => _opens(part.Key)));
-        }
-        Put(row, new(56, y, WeekWide - 56, 42));
+        Put(Row, new(56, y, WeekWide - 56, 42));
         return y + 46;
+
+        HBoxContainer Row()
+        {
+            HBoxContainer row = new();
+            row.AddThemeConstantOverride("separation", 6);
+            row.AddChild(new Words(_kit, Line.Of("fort-page/goods/from"), TextSize.Plain));
+            foreach ((int at, Seq<Named<Good>> way) in ways.Index())
+            {
+                if (at > 0) row.AddChild(new Words(_kit, Line.Of("fort-page/goods/or"), TextSize.Small));
+                foreach (Named<Good> part in way) row.AddChild(new SmallGood(_kit, part, () => _opens(part.Key)));
+            }
+            return row;
+        }
     }
 
     private float LayUses(GoodPopupView view, float wide)
     {
         HeadOf(Line.Of("fort-page/goods/what-it-does"), UsesFrom, wide);
         float column = (wide - Between) / 2;
-        // How high each is, is known before it is made: so the popup has its size at once, and they come one after the other.
         List<(Func<Control> Make, float High, bool IsHead)> all = [];
         foreach (IGrouping<int, UseView> kind in view.Uses.GroupBy(use => use.Kind switch { UseKind.Morale or UseKind.Terror => 0, UseKind.Toggle => 1, UseKind.Quest => 2, _ => 3 }).OrderBy(kind => kind.Key))
         {
@@ -115,8 +119,7 @@ internal sealed partial class GoodFacts : Control
         foreach ((int at, (Func<Control> make, float tall, bool isHead)) in all.Index())
         {
             if (x == UsesFrom && y > Head && y + tall + (isHead && at + 1 < all.Count ? all[at + 1].High : 0) > Head + high) (x, y) = (UsesFrom + column + Between, Head);
-            Rect2 where = new(x, y, column, tall);
-            _kit.Turns.Take(this, () => Put(make(), where));
+            Put(make, new(x, y, column, tall));
             y += tall;
         }
         return Head + high;
@@ -144,19 +147,21 @@ internal sealed partial class GoodFacts : Control
 
     private void HeadOf(Line says, float x, float wide)
     {
-        Put(new Words(_kit, says, TextSize.Plain, Weight.Heavy) { Ink = Colours.Low }, new(x, 0, wide, 32));
-        Put(new ColorRect { Color = Colours.Low with { A = .6f } }, new(x, 34, wide, 2));
+        Put(() => new Words(_kit, says, TextSize.Plain, Weight.Heavy) { Ink = Colours.Low }, new(x, 0, wide, 32));
+        Put(() => new ColorRect { Color = Colours.Low with { A = .6f } }, new(x, 34, wide, 2));
     }
 
-    private void Sign(string icon, Vector2 at, float side, bool isGrey) => Put(new Icon(_kit, icon, null) { IsGrey = isGrey }, new(at, new(side, side)));
+    private void Sign(string icon, Vector2 at, float side, bool isGrey) => Put(() => new Icon(_kit, icon, null) { IsGrey = isGrey }, new(at, new(side, side)));
 
-    private void Put(Control part, Rect2 where)
+    /// <summary>Where each thing stands is known before it is made: so the popup has its size at once, and what is on it comes one after the other.</summary>
+    private void Put(Func<Control> make, Rect2 where) => _kit.Turns.Take(this, () =>
     {
+        Control part = make();
         part.CustomMinimumSize = Vector2.Zero;
         if (part is ColorRect) part.MouseFilter = MouseFilterEnum.Ignore;
         AddChild(part);
         (part.Position, part.Size) = (where.Position, where.Size);
-    }
+    });
 }
 
 /// <summary>A good as its picture alone, to be opened.</summary>
