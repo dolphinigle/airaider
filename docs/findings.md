@@ -437,6 +437,7 @@ Rules:
 - **Ask a vision model for one known part on a ruler, never for a size beside something.** Shown a curio beside a man and asked how many times as high it should be, Haiku gave back the size it was shown; naming the part whose real size is surest, from where to where on a ruler and its cm, with the sum left to code, gave heights 1.09 apart in the middle, and a ladder of seven sizes catches the far-off ones. For persons it was no better than a guess. (E-0787)
 - **A short emblem (two cut-out swords, a ribbon with live words) is drawn in one Codex call each and previewed in motion on a page with the game's own sounds; its numbers go straight to the builder** (E-0788)
 - **A whole screen's ornaments come as one family when they are ordered together: a few sheets of single empty pieces, the accepted screens attached for the look only, cloth in pale grey for the game to dye** (E-0789)
+- **Small interface ornaments in black and white, one drawing for every colour and length, still read at 22 to 40 points; what runs all along a side (notches, stitches, cord) needs its corner width set by hand** (E-0790)
 
 ## Doesn't work
 
