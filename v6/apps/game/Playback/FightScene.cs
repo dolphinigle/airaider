@@ -11,6 +11,7 @@ namespace Misfits.Game.Playback;
 /// <summary>A room in which they fight.</summary>
 internal sealed partial class FightScene : StopScene
 {
+    private const double BarsStay = 1;
     private readonly FightOnStage _fight;
     private readonly BattleRecord? _record;
     private readonly double _begins;
@@ -27,6 +28,8 @@ internal sealed partial class FightScene : StopScene
         FightCast cast = new([.. tools.Show.Squad.Select((goer, place) => new HeroLook(tools.Squad[place], goer.Name, tools.Kit.Book.Say(goer.MoveName), RarityRim.Light(Math.Clamp((goer.Star.Halves + 1) / 2, 1, 5))))], name);
         _fight = new(tools.Kit, Stage, stop.Record, [.. stop.Foes.Select(foe => foe.Struck)], Time, At, sounds, cast, tools.Sharpness) { HasBars = false };
         Time.At(_begins, () => _fight.HasBars = true);
+        // Once it is over they talk, and the strip below says how everybody is.
+        Time.At(_fight.Ends + BarsStay, () => _fight.HasBars = false);
         _fight.Shows += shown =>
         {
             tools.Tally.Take(shown, _fight.Vitals);

@@ -11,7 +11,7 @@ namespace Misfits.Game.Battle;
 /// </summary>
 internal sealed partial class Bars : Node2D
 {
-    private const float Wide = 170, High = 15, GoldHigh = 8, Gap = 5, Edge = 2.5f, Over = 26, MostOver = 110, Highest = 176;
+    private const float Wide = 170, High = 15, GoldHigh = 8, Gap = 5, Edge = 2.5f, Over = 26, MostOver = 160, Highest = 176;
     private const double Lit = .35, Drains = .5, Flashes = .16;
     private static readonly Color Ours = new("#63c22f"), Theirs = new("#d23325"), Lost = new("#ffd23e"), Shield = new("#3f9bea"), Gold = new("#f0b73a"), White = new("#fffaf2"), Ink = new("#17100c"), Shine = new(1, 1, 1, .28f);
 

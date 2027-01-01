@@ -40,10 +40,8 @@ internal sealed class Moments(KitTools kit, BattleStage stage, Timeline time, IR
     public double Announce(Acted acted, double begins)
     {
         if (acted.By.Side != Side.Squad || !acted.IsCritical || acted.Struck.All(one => one.Force != Force.Big) || IsKillOfBoss(acted) || !_announced.Add(acted.By)) return 0;
-        CutIn cut = Made(acted.By);
+        CutIn cut = Made(acted.By, CutInShape.Across);
         Night(begins, Announces, VeilLook.Night, []);
-        time.At(begins, () => cut.Takes("windup"));
-        time.At(begins + Announces * .36, () => cut.Takes("attack"));
         Goes(cut, begins, Announces);
         return Announces;
     }
@@ -52,13 +50,27 @@ internal sealed class Moments(KitTools kit, BattleStage stage, Timeline time, IR
     public void KillingBlow(Who by, Who boss, double lands)
     {
         Night(lands, Red, VeilLook.Kills, [boss, by]);
-        CutIn cut = Made(by);
-        time.At(lands + Red, () => cut.Takes("attack"));
+        KillBurst burst = new();
+        time.At(lands, () =>
+        {
+            stage.Add(burst);
+            burst.Position = stage[boss].PointOf("chest");
+        });
+        time.Over(lands, Kills, share =>
+        {
+            burst.Goes = share;
+            if (share >= 1) burst.QueueFree();
+        });
+        CutIn cut = Made(by, CutInShape.Corner);
         Goes(cut, lands + Red, Kills - Red);
         // The comic lines of the blow let go of time when they are gone; it is held on.
         time.At(lands + Red, () => stage.Speed = Still);
         Holds(lands, Kills);
-        if (bossBar is not null) time.Over(lands + Red, 1.5, share => bossBar.Broken = share);
+        if (bossBar is not null)
+        {
+            time.At(lands + Red, () => stage.MoveChild(bossBar, -1));
+            time.Over(lands + Red, 2.1, share => bossBar.Broken = share);
+        }
     }
 
     public void GoesDown(Who by, Who who, double lands)
@@ -74,10 +86,9 @@ internal sealed class Moments(KitTools kit, BattleStage stage, Timeline time, IR
         time.At(lands + lasts, () => stage.Speed = 1);
     }
 
-    private CutIn Made(Who who)
+    private CutIn Made(Who who, CutInShape shape)
     {
-        HeroLook look = squad[who.Number];
-        CutIn cut = new(kit, look.Sheet, look.Name, look.Move, look.Rim, sharpness);
+        CutIn cut = new(kit, squad[who.Number], shape, sharpness);
         stage.AddChild(cut);
         return cut;
     }
