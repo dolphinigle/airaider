@@ -94,3 +94,15 @@ The designer, on the page: "in the video all the curio sizes are misaligned". `b
 | `stand`: by the outline, skewed flatter where needed | 0 | 10 | 21 | 6 | 2 |
 
 By the outline all 30 have both ends on the road with `stand`. Two things between (the slope from the ground's tilt, which code had held at 42 degrees; E-0676's layout as it was) were hardly better than the first row. The two that look pushed are skewed by 39 and 41 degrees (a perfume bottle, a statue with jelly arms). Living figures are only placed, never skewed.
+
+## The designer's verdict on the trial page (1 January 2027)
+
+"for curio: the ones that are enlarged are all good. the ones that are made smaller sometimes good sometimes too small. for example, blue star salt better make big. so i think what they should do isnt realism its whether it looks FINE. we generally want big but if it looks really bad it shouldnt. like table one its ifne to be big, chest one sdeifnitly too big but thats just too small. the cart was fine and now slightly too small"; on shrinking: "dont have this rule. just make them at most half."
+
+So: larger than the guess = as measured. Smaller: what looks fine at today's size stays; what looks bad shrinks until it looks fine, never below half of today's size. `bulk.py shown()` does it where sizes.json is written; **until the size is chosen, everything that measured smaller stays at today's size**, but for the four the designer named (`WORD`; the chest's .68 and the cart's 1.1 are Claude's reading).
+
+**Haiku cannot choose it (`silly.py`, the designer's four as the test).**
+- Told that things are drawn large on purpose, it excuses everything: fine, pass, "no giant's thing", 4 of 4 for each of the four, the chest too.
+- On a ladder of five steps from today's size to half it picks the second largest 28 times of 40 ("the first is too large, the next fits"), for salt, table, chest and cart alike. The same ladder begun at one and a half times today's size: again the second largest, now 1.3 times today's, 12 of 16. It chooses a place in the row, not a size.
+- One size alone, one of five grades: the table looks worse to it than the chest, and the cart and the salt no better than the chest; single looks swing from "a little too small" to "much too large".
+- No limit by the measured size tells them apart either: salt .39 of today's, table .48, chest .50, cart .66, and only the chest was too big.

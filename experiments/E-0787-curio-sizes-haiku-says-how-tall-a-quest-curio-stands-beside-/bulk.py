@@ -3,9 +3,10 @@
 
 bulk.py run all|crypts|things|persons|trial15|trial60|slanted30     asks what is missing and writes sizes.json as it goes
 bulk.py write                                 sizes.json from the answers there are
+bulk.py three FOLDER                          the page before / measured / new
 bulk.py show N FOLDER                         N by chance from what is done, as a page
 
-sizes.json: {curio id: {"height": cm of the whole BEFORE picture, "ground": {x, y, w, h, tilt?}, "stand": {y, skew}?}}. The ground is as E-0676 has it (fractions of the picture); its middle lies on the floor line.
+sizes.json: {curio id: {"height": cm of the whole BEFORE picture as the game shows it (shown()), "ground": {x, y, w, h, tilt?}, "stand": {y, skew}?}}. The ground is as E-0676 has it (fractions of the picture); its middle lies on the floor line.
 Only the ones drawn slantwise have "stand": the point (ground.x, stand.y) lies on the floor line instead, and the picture is skewed by `skew` degrees about it (y += x * tan(skew): below nothing the left end comes down), so that both its ends are on the road."""
 import itertools, json, os, random, re, statistics as st, sys, threading, time
 from concurrent.futures import ThreadPoolExecutor
@@ -149,11 +150,54 @@ MAN_HEAD = 37.9  # cm, the merc's head from skull to chin: two readings of H in 
 
 def settle(one, ask):
     got = (person if one['is'] == 'person' else thing)(one, ask)
-    return got and {**got, 'height': round(min(got['real'], HIGHEST)), 'real': round(got['real'])}
+    return got and {**got, 'height': shown(one, got['real']), 'measured': round(min(got['real'], HIGHEST)), 'real': round(got['real'])}
+
+
+# The designer's own words on the trial page, as shares of a man's height; the chest's and the cart's number is Claude's reading of them.
+WORD = {'q163-c5-11-1': .9, 'q109-c2-7-1': .9, 'q001-c1-4-1': .68, 'q177-c8-11-1': 1.1}
+SHRINK = .3
+
+
+def shown(one, real):
+    """Not the real height counts but whether it looks fine, and large is the default (the designer): what is larger than today's guess stands as measured, what is smaller goes only a part of the way down."""
+    if one['id'] in WORD: return round(WORD[one['id']] * CM)
+    guess = S.now(one)
+    return round(min(real, HIGHEST) if real >= guess else guess)
 
 
 kept = lambda one, way, turn: (ANSWERS.get(f'{way}{turn}/{one["id"]}') or {}).get('said')
 ground = lambda id: read(CUTS / f'{id}a.points.json').get('ground')
+
+
+def three(folder):
+    """For the designer: the four they named and twenty others by chance that measured smaller than today: now, as measured, and new."""
+    how, trial, folder = read(HERE / 'raw/how.json'), read(HERE / 'heights.json'), Path(folder)
+    every = [one for one in rows() if one['id'] in WORD or one['id'] in how and one['is'] != 'person' and abs((ground(one['id']) or {}).get('tilt') or 0) < 12]
+    named = [with_wide(next(one for one in every if one['id'] == id)) for id in WORD]
+    others = []
+    for one in random.Random(24).sample(every, len(every)):
+        if one['id'] not in WORD and one['id'] not in trial and len(others) < 20 and how[one['id']]['measured'] < .9 * S.now(with_wide(one)): others.append(one)
+    others.sort(key=lambda one: how[one['id']]['measured'] / S.now(one))
+    old = lambda one: (trial[one['id']] if one['id'] in WORD else how[one['id']])['measured']
+    new = lambda one: shown(one, old(one))
+    for file in (folder / 'img').glob('*.webp'): file.unlink()
+    (folder / 'img').mkdir(parents=True, exist_ok=True)
+    small = lambda picture, name: S.fit(picture, min(picture.height, 420)).save(folder / 'img' / f'{name}.webp', quality=84, method=6)
+    small(S.MAN, 'merc')
+    man, gap = S.MAN.height / S.PER_CM, 14
+    wide = max(S.MAN.width / S.PER_CM + 3 * gap + S.now(one) * one['wide'] for one in named + others)
+    share = lambda cm: f'{cm / wide * 100:.2f}cqw'
+    scene = lambda one, cm, says: (f'<figure><div class="scene"><img src="img/merc.webp" alt="" style="height:{share(man)}"><img src="img/{one["id"]}.webp" alt="{S.html.escape(one["name"])}" style="height:{share(cm)}"></div>'
+                                   f'<figcaption>{says} <b>{cm / CM:.2f}</b></figcaption></figure>')
+    def card(one):
+        small(S.cut(one['id']), one['id'])
+        return f'<article><h2>{S.html.escape(one["name"])}</h2><div class="three">{scene(one, S.now(one), "Before")}{scene(one, old(one), "Measured")}{scene(one, new(one), "New")}</div></article>'
+    page = (HERE / 'page-three.html').read_text()
+    for name, value in (('named', '\n'.join(map(card, named))), ('others', '\n'.join(map(card, others))), ('high', share(max(max(S.now(one) for one in named + others), man) + 14)), ('gap', share(gap))): page = page.replace('{{' + name + '}}', value)
+    (folder / 'index.html').write_text(page)
+    files = [{'as': str(one.relative_to(folder)), 'path': str(one)} for one in [folder / 'index.html', *sorted((folder / 'img').iterdir())]]
+    (HERE / 'raw/page-files.json').write_text(json.dumps(files)); print(len(files), 'files')
+    for one in named + others: print(f'{one["name"][:32]:32} {S.now(one) / CM:.2f} {old(one) / CM:.2f} {new(one) / CM:.2f}')
 
 
 def stands_of(out):
@@ -248,4 +292,4 @@ def show(many, folder):
 
 
 if __name__ == '__main__':
-    {'run': lambda: run(sys.argv[2]), 'write': lambda: print(len(write())), 'show': lambda: show(int(sys.argv[2]), sys.argv[3])}[sys.argv[1]]()
+    {'run': lambda: run(sys.argv[2]), 'write': lambda: print(len(write())), 'three': lambda: three(sys.argv[2]), 'show': lambda: show(int(sys.argv[2]), sys.argv[3])}[sys.argv[1]]()
