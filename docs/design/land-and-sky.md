@@ -35,7 +35,7 @@ What stands behind, under and over the fort in v6. **The pictures are finished: 
 | 2 | Sun, moon, stars | Godot | not at all |
 | 3 | Clouds, two banks | 12 painted cloud shapes for the whole game; Godot tints, scatters and drifts them | almost not |
 | 4 | **The land behind,** in one of two ways (below) | painted | by its distance |
-| 5 | Mist between the layers | Godot | |
+| 5 | Mist between the layers, and each layer tinted by its distance; the near land darker, so that the fort stands out (1 January 2027) | Godot | |
 | 6 | **Front:** the ground at the fort's foot, the start of the road, a few trees or rocks at both sides, the cut earth | painted | 1 |
 | 7 | **Deep ground,** from the front's last strip to 11.6 floors down | painted | 1 |
 | 8 | Rain, snow, leaves in the air | Godot | with the front |
