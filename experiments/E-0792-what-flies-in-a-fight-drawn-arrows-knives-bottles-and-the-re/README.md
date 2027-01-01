@@ -2,10 +2,10 @@
 id: E-0792
 title: "What flies in a fight, drawn: arrows, knives, bottles and the rest in place of code's strokes"
 date: 2027-01-01
-status: running
+status: done
 type: lab
 question: Do small pictures drawn by Codex look right as what flies in a fight, in place of the strokes the code draws?
-verdict:
+verdict: yes by Haiku on all 24; the designer sees them in folder 3's next film
 decisions: [D-1103]
 commit:
 ---
@@ -16,12 +16,16 @@ The designer on the film of a fight: "i notice they still use line art for the p
 
 ## Setup
 
-`flying.py`: 24 things, one sentence each, two sheets of twelve on flat magenta, in the sprites' own words of style, a fight of the concept pictures attached. `draw.sh` (Codex subscription), `cut_key.py`, Haiku looks with `look.py`. *The choice of things is Claude's:* "thing" on the list is any other object, so seven stand for it (egg, pan, apple, boot, lantern, coins, plate); hand, wolf and bird are pale grey, for the game to tint with the element.
+`flying.py`: 24 things, one sentence each, two sheets of twelve on flat magenta, in the sprites' own words of style, a fight of the concept pictures attached. `draw.sh` (Codex subscription), `name.py`, Haiku looks with `look.py`. *The choice of things is Claude's:* "thing" on the list is any other object, so seven stand for it (egg, pan, apple, boot, lantern, coins, plate); hand, wolf and bird are pale grey, for the game to tint with the element.
 
 ## Result
 
+24 pictures, all whole, pointing right, clean at the edge, one style (Haiku, on all at once at 250 points). `name.py` cuts them. In the assets: `v6/quest-ui/flying/<word>.webp`, 170 to 390 points long, shown at most about 150.
+
 ## Verdict
+
+They take the place of the strokes in `Battle/Missiles.cs` and `Flyer.cs`. The list's word gives the picture; `axe` is axe or hammer, `thing` is egg, pan, apple, boot, lantern or coins by what the sheet's text says, `disc` is disc or plate, `creature` is wolf or bird, tinted like `hand` with the element.
 
 ## Next
 
-Cut, looked at, into `assets/v6/quest-ui/flying`, then a word to folder 3.
+Folder 3 builds them in; the designer's look comes with its film.

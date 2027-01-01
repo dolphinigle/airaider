@@ -1,5 +1,5 @@
 """E-0792: the hard things that fly at an enemy (docs/design/particles.md "What flies at the enemy"), one small picture each, lying to the right. Magic that flies is particles, not a picture.
-Writes prompts/a.txt and b.txt, twelve each; cut/<word>[-n].webp after cut_key.py and name.py."""
+Writes prompts/a.txt and b.txt, twelve each; cut/<word>[-n].webp after name.py."""
 import json, pathlib
 S = json.load(open('../../v5/src/unitart/sprite-prompt.json'))['style']['rendering']
 A = {'arrow': 'a wooden arrow with an iron head and white feathers, long and thin', 'bolt': 'a short heavy crossbow bolt with a steel head and leather fins', 'spear': 'a throwing spear with a leaf-shaped steel head',

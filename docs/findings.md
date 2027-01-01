@@ -438,6 +438,7 @@ Rules:
 - **A short emblem (two cut-out swords, a ribbon with live words) is drawn in one Codex call each and previewed in motion on a page with the game's own sounds; its numbers go straight to the builder** (E-0788)
 - **A whole screen's ornaments come as one family when they are ordered together: a few sheets of single empty pieces, the accepted screens attached for the look only, cloth in pale grey for the game to dye** (E-0789)
 - **Small interface ornaments in black and white, one drawing for every colour and length, still read at 22 to 40 points; what runs all along a side (notches, stitches, cord) needs its corner width set by hand** (E-0790)
+- **Things that fly in a fight are drawn twelve to a sheet on flat magenta, in the sprites' own style words with one fight attached: all 24 whole, level and of one style at the first try.** Name them by their cell, so that five loose coins stay one picture (E-0792, D-1103)
 
 ## Doesn't work
 
