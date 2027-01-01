@@ -672,4 +672,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0794](E-0794-the-curio-check-mocked-anew-one-merc-at-work-on-one-thing-cl/) | "The curio check mocked anew: one merc at work on one thing, close and lit" | lab | done | "Accepted as a moving mock: the whole room, a blade sharpened, three blows that drive the spark along a burning bar, painted fire, sound." | 2027-01-01 |
 | [E-0795](E-0795-how-tall-every-enemy-stands-a-height-in-centimetres-for-each/) | How tall every enemy stands: a height in centimetres for each of the 4,608, by what it is | lab | running |  | 2027-01-01 |
 | [E-0796](E-0796-in-which-order-a-room-s-places-fill-so-that-one-two-or-three/) | In which order a room's places fill, so that one, two or three people look right: Haiku looks at all 420 rooms | sim | planned |  | 2027-01-01 |
+| [E-0797](E-0797-the-panorama-close-up-every-room-beautiful-before-its-land/) | The panorama close up, every room beautiful before its land | lab | running |  | 2027-01-02 |
 <!-- index:end -->
