@@ -36,3 +36,11 @@ Accepted (D-1103 point 4413): "yes very good ... very clear even if i zoomed all
 ## The first page (2 January 2027)
 
 All 32 pieces drawn (none failed; likeness .90 to 1.00, shift 0) and joined by `work/build.py`; the page draws them in `new.js`. In Chrome: no errors, all pictures load. Found and mended: no grass between the new trees and the new meadow's ends at both sides of the fort (the old front's grass stands there now). `work/shots.mjs OUT mode:what:key …` takes pictures of the page; `work/all.py` makes the small whole fort. [The fort and its land, close up](https://claude.ai/artifact/SxSCTADm8ySXvx2AZrtvN6) is accepted.
+
+## Mended after the designer's look (2 January 2027; points 4422, 4426)
+
+- **Big trees beside the fort** were cut by my fixed box: 10 more pieces, up to the highest crown and in to the last branch. `build.py trees` prints how much is opaque on its own top and inner edge: it must be near 0. Far out at both sides trees and meadow fade into the old front (two more meadow pieces, `join.py`).
+- **Loose trees in the distance:** about half were damaged in the accepted painting (cut apart where they overlapped). `whole.py` lays every cut-out on a sheet with room round it, `prompts/whole.txt` and `prompts/row.txt` have them painted whole; `build.py whole` tells the trees apart by their own outline and writes `whole.json`. Bare pieces of trunk (six) are out. 8 pictures instead of the 8 loose sheets.
+- Taiga in summer now: 12 far, 8 loose, 22 big trees, 11 meadow, 1 rock: **54 pictures**.
+- Nine views in Chrome, looked at by Haiku: no fault of the land left. `seeat.py` shows a place of the land without a browser.
+- Waiting: the designer looks again. Then other lands; known faults there: Hills (a road sticks out), Forest (the same on its second layer), Waterside (its coconut trees).
