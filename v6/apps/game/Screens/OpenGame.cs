@@ -2,10 +2,12 @@ using Godot;
 using Misfits.Calendar;
 using Misfits.Content;
 using Misfits.Core;
+using Misfits.Fort;
 using Misfits.Game.Fort;
 using Misfits.Game.Fort.Page;
 using Misfits.Game.Fort.Page.AllJobs;
 using Misfits.Game.Fort.Page.Held;
+using Misfits.Game.Fort.Page.Inside;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Layers;
 using Misfits.Game.Sound;
@@ -38,6 +40,7 @@ internal sealed partial class OpenGame : Node
     private readonly Playing _playing;
     private readonly List<Control> _pages = [];
     private FortPageView? _view;
+    private Forecast? _coming;
     private readonly string _folder;
     private readonly ContentFiles _files;
     private readonly Rules _rules;
@@ -70,9 +73,9 @@ internal sealed partial class OpenGame : Node
         _page = new(kit, Go);
         _page.SetAnchorsPreset(Control.LayoutPreset.FullRect);
         // While the week is being worked out nobody is moved: it goes on from the fort as it was.
-        _playing = new(() => _game is { IsWeekPlaying: false } game ? game.Reading : null, Do, SaysToWork);
+        _playing = new(() => _game is { IsWeekPlaying: false } game ? game.Reading : null, Do, SaysToWork, Inside);
         _page.CanPlay(_playing);
-        _page.Built += (building, picture) => { if (_game is { } game) BuiltBox.Open(kit, open, game.Reading.Built(building), picture, () => Go(Goes.Inside)); };
+        _page.Built += (building, picture) => { if (_game is { } game) BuiltBox.Open(kit, open, game.Reading.Built(building), picture, () => Inside(building)); };
         ground.AddChild(_page);
         open.EscapeOnGround += Escape;
     }
@@ -105,10 +108,11 @@ internal sealed partial class OpenGame : Node
         _seen = game.Moment;
         if (game.SaveFault is { } fault && fault != _fault) _toasts.Say(_kit, new("session/save-failed", [new Slot("why", fault)]), Tone.Bad);
         _fault = game.SaveFault;
-        FortPageView view = _view = game.Reading.FortPageView(game.Ask(Foreseeing.ThisWeek, default).Last);
+        _coming = game.Ask(Foreseeing.ThisWeek, default).Last;
+        FortPageView view = _view = game.Reading.FortPageView(_coming);
         _page.Show(view);
         _pages.RemoveAll(page => !IsInstanceValid(page) || !page.IsInsideTree());
-        foreach (IOpenPage page in _pages.Cast<IOpenPage>()) page.Show(view);
+        foreach (IOpenPage page in _pages.Cast<IOpenPage>().ToList()) page.Show(view, _coming);
         _music?.AtHome(view.Fort.Season.Name);
     }
 
@@ -181,6 +185,13 @@ internal sealed partial class OpenGame : Node
         }
     }
 
+    /// <summary>A building's page. From another page it lies over that one, and closing goes back there.</summary>
+    private void Inside(Key<BuildingKind> building)
+    {
+        if (_pages is [.., InsidePage open] && IsInstanceValid(open) && open.IsInsideTree()) open.GoTo(building);
+        else OpenPage(() => new InsidePage(_kit, _open, _playing, building, Go, _open.CloseTop));
+    }
+
     /// <summary>A page over the fort. It is opened once: asked for again from itself, it stays.</summary>
     private void OpenPage<TPage>(Func<TPage> make) where TPage : Control, IOpenPage
     {
@@ -188,7 +199,7 @@ internal sealed partial class OpenGame : Node
         TPage page = make();
         _pages.Add(page);
         _open.Open(page, Layer.Page, onEscape: () => { if (!page.StepBack()) _open.CloseTop(); });
-        page.Show(view);
+        page.Show(view, _coming);
     }
 
     private void Escape()

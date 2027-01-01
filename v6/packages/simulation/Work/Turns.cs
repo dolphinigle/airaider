@@ -37,6 +37,9 @@ public static class Turns
     /// <summary>Tile by tile. Nothing, where no goods are made.</summary>
     public static TilePlan? PlanOf(this Reading reading, Key<BuildingKind> building) => reading.TurnOf(building)?.Tiles;
 
+    /// <summary>What a tile gives in a week that is worked from its beginning to its end, as the building is now.</summary>
+    public static Amount FullTile(this Reading reading, Recipe recipe) => PaceOf(reading, recipe.Building, reading.EffectivenessOf(recipe.Building).Total).Makes(recipe, Share.All);
+
     /// <summary>With its reasons, and the toggles that could run now. A building that doesn't stand has none.</summary>
     public static Sum<Share> EffectivenessOf(this Reading reading, Key<BuildingKind> building) => reading.TurnOf(building)?.Effectiveness ?? new(Share.None, []);
 
@@ -99,13 +102,14 @@ public static class Turns
 
         TilePlan Tiled(Share effective, Shelf goods)
         {
-            Pace pace = new(effective, reading.Raise(WorkModule.GoodsMade, kind, Share.All).Total, reading.OutputTimes(kind));
-            return new TilePlanner(reading, building, reading.PaintingWith(kind, moreTiles), workers, pace, goods).Plan(reading.Tiles(kind) + moreTiles);
+            return new TilePlanner(reading, building, reading.PaintingWith(kind, moreTiles), workers, PaceOf(reading, kind, effective), goods).Plan(reading.Tiles(kind) + moreTiles);
         }
 
         Turn Turned(Seq<ToggleTurn> toggles, Sum<Share> effective, Amount work, Amount helped, TilePlan? tiles) =>
             new(workers, toggles, work, helped, effective, Effort.Together(work, effective.Total, reading.OutputTimes(kind)), tiles);
     }
+
+    private static Pace PaceOf(Reading reading, Key<BuildingKind> building, Share effectiveness) => new(effectiveness, reading.Raise(WorkModule.GoodsMade, building, Share.All).Total, reading.OutputTimes(building));
 
     /// <summary>Where nobody has a job, the building does by itself what one beginner would.</summary>
     private static bool WorksAlone(Reading reading, Key<BuildingKind> building, Seq<Worker> workers) => workers.Count == 0 && !reading.Def(building).Jobs.Any(job => job.IsWork);

@@ -48,7 +48,10 @@ public static class Standings
     public static Seq<Spot> RoomsOf(this Reading reading, Key<BuildingKind> building) => reading.At(Rooms, building).Select(room => room.Where).ToSeq();
 
     /// <summary>What it is called at its tier; before it is built, at the first.</summary>
-    public static Line BuildingName(this Reading reading, Key<BuildingKind> building) => NameAt(building, reading.Standing(building)?.Tier ?? 1);
+    public static Line BuildingName(this Reading reading, Key<BuildingKind> building) => reading.NameAtTier(building, reading.Standing(building)?.Tier ?? 1);
+
+    /// <summary>What it is called at this tier.</summary>
+    public static Line NameAtTier(this Reading reading, Key<BuildingKind> building, int tier) => reading.WordOf(building, BuildingKind.NameOf(tier));
 
     /// <summary>All that can do this, in the order in which they work.</summary>
     public static Seq<Able<T>> Able<T>(this Reading reading) where T : Ability => reading.Get(WhoCan<T>.All);
@@ -98,8 +101,6 @@ public static class Standings
 
     internal static bool Holds(Reading reading, BuildingStands asked, Cast _) =>
         reading.Standing(asked.Building) is { } building && building.Tier >= asked.Tier && reading.RoomsOf(asked.Building).Count >= asked.Rooms;
-
-    private static Line NameAt(Key<BuildingKind> building, int tier) => Line.Of($"fort/buildings/{building}/{BuildingKind.NameOf(tier)}");
 }
 
 /// <summary>Asked for by nearly every rule, so it is kept for each kind of ability.</summary>

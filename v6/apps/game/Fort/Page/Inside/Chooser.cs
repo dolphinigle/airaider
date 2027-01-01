@@ -1,0 +1,82 @@
+using Godot;
+using Misfits.Core;
+using Misfits.Game.Kit;
+using Misfits.Game.Kit.Pieces;
+using Misfits.Game.People;
+using Misfits.Views;
+
+namespace Misfits.Game.Fort.Page.Inside;
+
+/// <summary>Who could take a place, over the room: who adds most comes first. For a place that is taken it can be given up, too.</summary>
+internal sealed partial class Chooser : Control
+{
+    private const float Edge = 18, Head = 56, Gap = 10;
+    private const int MostRows = 2;
+    private readonly KitTools _kit;
+    private readonly Line _title;
+    private readonly Seq<CandidateView> _who;
+    private readonly Command? _noJob;
+    private readonly Action<Command> _does;
+    private readonly Action _closes;
+    private int _first;
+
+    /// <param name="noJob">Whoever is there now leaves the place.</param>
+    public Chooser(KitTools kit, Line title, Seq<CandidateView> who, Command? noJob, Action<Command> does, Action closes)
+    {
+        (_kit, _title, _who, _noJob, _does, _closes, MouseFilter) = (kit, title, who, noJob, does, closes, MouseFilterEnum.Stop);
+        Resized += Lay;
+    }
+
+    /// <summary>At most two rows, and no more than there are people for.</summary>
+    public float HighFor(float wide) => Head + Edge + Math.Clamp((_who.Count + InARow(wide) - 1) / InARow(wide), 1, MostRows) * (WorkerCard.Whole.Y + Gap);
+
+    public override void _Draw()
+    {
+        DrawRect(new(Vector2.Zero, Size), Colours.Paper);
+        DrawRect(new Rect2(Vector2.Zero, Size).Grow(-2), Colours.Ink, false, 3);
+    }
+
+    private void Lay()
+    {
+        foreach (Node old in GetChildren()) old.QueueFree();
+        if (Size.X <= 0) return;
+        SignButton close = new(_kit, "cross", Line.Of("kit/close"), _closes, 44);
+        Put(close, new(Size.X - Edge - 44, 8, 44, 44));
+        float right = Size.X - Edge - 54;
+        int inARow = InARow(Size.X), rows = Math.Max(1, (int)((Size.Y - Head - Edge + Gap) / (WorkerCard.Whole.Y + Gap))), seen = inARow * rows;
+        if (_who.Count > seen)
+        {
+            int pages = (_who.Count + seen - 1) / seen, page = _first / seen;
+            Put(new SignButton(_kit, "arrow", Line.Of("kit/next"), () => Turn((page + 1) % pages * seen), 44) { IsMirrored = true }, new(right - 44, 8, 44, 44));
+            Put(new SignButton(_kit, "arrow", Line.Of("kit/before"), () => Turn((page + pages - 1) % pages * seen), 44), new(right - 94, 8, 44, 44));
+            right -= 104;
+        }
+        if (_noJob is { } leaves)
+        {
+            WordButton button = new(_kit, Line.Of("fort-page/hand/no-job"), () => _does(leaves), size: ButtonSize.Small);
+            float wide = button.GetCombinedMinimumSize().X;
+            Put(button, new(right - wide, 7, wide, (float)ButtonSize.Small));
+            right -= wide + 10;
+        }
+        Put(new Words(_kit, _title, TextSize.Strong, Weight.Heavy) { GivesWay = true }, new(Edge, 8, right - Edge, 44));
+        foreach ((int at, CandidateView one) in _who.Skip(_first).Take(seen).Index())
+            Put(new WorkerCard(_kit, one.Who, one.Level, Signs.Numbers + "work", one.Place.Gain == Amount.Zero ? null : Numbers.Change(one.Place.Gain), one.Place.Gain < Amount.Zero ? Colours.Bad : Colours.Good, isAway: false, WhereNow(one), one.Who.Place, () => _does(one.Place.Does!)),
+                new(new Vector2(Edge + at % inARow * (WorkerCard.Whole.X + Gap), Head + at / inARow * (WorkerCard.Whole.Y + Gap)), WorkerCard.Whole));
+    }
+
+    private static Line WhereNow(CandidateView one) => one.WorksAt is { } works ? Line.Of("fort-page/inside/works-at", ("building", works)) : Line.Of("fort-page/hand/no-job");
+
+    private static int InARow(float wide) => Math.Max(1, (int)((wide - 2 * Edge + Gap) / (WorkerCard.Whole.X + Gap)));
+
+    private void Turn(int first)
+    {
+        _first = first;
+        Lay();
+    }
+
+    private void Put(Control part, Rect2 where)
+    {
+        AddChild(part);
+        (part.Position, part.Size) = (where.Position, where.Size);
+    }
+}

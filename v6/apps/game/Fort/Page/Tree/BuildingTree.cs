@@ -22,7 +22,6 @@ internal sealed partial class BuildingTree : Control
     private readonly RoomPictures _rooms;
     private readonly Action<Key<BuildingKind>> _builds;
     private readonly Action _closes;
-    private readonly Action<Goes> _goes;
     private readonly Control _page = new() { Size = TreePlan.Page, MouseFilter = MouseFilterEnum.Ignore };
     private readonly Dictionary<Key<BuildingKind>, TreeSign> _signs = [];
     private Playing? _playing;
@@ -33,9 +32,9 @@ internal sealed partial class BuildingTree : Control
     private BuildPanel? _panel;
 
     /// <param name="builds">Goes to the fort with this sign in hand.</param>
-    public BuildingTree(KitTools kit, FortStage stage, Action<Key<BuildingKind>> builds, Action closes, Action<Goes> goes)
+    public BuildingTree(KitTools kit, FortStage stage, Action<Key<BuildingKind>> builds, Action closes)
     {
-        (_kit, _stage, _rooms, _builds, _closes, _goes) = (kit, stage, new(kit.Tables), builds, closes, goes);
+        (_kit, _stage, _rooms, _builds, _closes) = (kit, stage, new(kit.Tables), builds, closes);
         AddChild(_page);
         Resized += Place;
         VisibilityChanged += () => { if (IsVisibleInTree() && _isStale) Lay(); };
@@ -100,7 +99,7 @@ internal sealed partial class BuildingTree : Control
         {
             if (first is { } before) Pick(before);
             else if (about.Sign.State == SignState.CanBuild) _builds(picked);
-            else _goes(Goes.Inside);
+            else _playing.Inside(picked);
         }, _closes, isOnPaper: true);
         _carving = new(_kit, new(BuiltBox.CarvingFor(picked.Name), (about.Sign.Tier ?? 1) - 1, 6), Strip, isMirrored: false);
         AddChild(_carving);

@@ -57,8 +57,8 @@ public sealed partial class FortPage : Screen<FortPageView>
         (_jobs, _toggles, _data, _rooms) = (new(kit, _stage), new(kit, _stage), new(kit, _stage), new(kit.Tables));
         _toggleGoods = new(kit, Light);
         _build = new(kit, _stage, to => { if (to == Goes.BuildingTree) ShowTree(); else goes(to); });
-        _tree = new(kit, _stage, BuildFromTree, CloseTree, goes) { Visible = false };
-        _stage.IsPressable = at => _layer == Goes.Build ? _build.CanPress(at) : _layer is Goes.JobsLayer or Goes.Toggles && _stage.RoomAt(at)?.Room.Building is not null;
+        _tree = new(kit, _stage, BuildFromTree, CloseTree) { Visible = false };
+        _stage.IsPressable = at => _layer == Goes.Build ? _build.CanPress(at) : _stage.RoomAt(at)?.Room.Building is not null;
         _stage.Pressed += Press;
         _build.Built += building => Built?.Invoke(building, PictureOf(_playing!.Game()!, building));
         _bar = new(kit, goes);
@@ -225,9 +225,14 @@ public sealed partial class FortPage : Screen<FortPageView>
         Place();
     }
 
-    /// <summary>A press on the fort: in the Toggles layer on a toggle, else it picks the room.</summary>
+    /// <summary>A press on the fort: in the Toggles layer on a toggle; in the layers with a panel it picks the room; else it goes into the building (4137).</summary>
     private void Press(Vector2 at)
     {
+        if (_layer is Goes.Rooms or Goes.DataView && _stage.RoomAt(at)?.Room.Building is { } inside)
+        {
+            _kit.Sound("click");
+            _playing?.Inside(inside);
+        }
         if (_layer is not (Goes.JobsLayer or Goes.Toggles)) return;
         if (_layer == Goes.Toggles && _toggles.DoesAt(at) is { } does)
         {
@@ -261,11 +266,11 @@ public sealed partial class FortPage : Screen<FortPageView>
         string picture = PictureOf(game, picked);
         if (_layer == Goes.JobsLayer && View.Jobs.FirstOrDefault(plate => plate.Building == picked) is { } jobs)
         {
-            _panel = new JobsPanel(_kit, jobs, View.Goods.Makers.FirstOrDefault(maker => maker.Building == picked), picture, game.WorkSum(picked), () => Pick(null), _goes);
+            _panel = new JobsPanel(_kit, jobs, View.Goods.Makers.FirstOrDefault(maker => maker.Building == picked), picture, game.WorkSum(picked), () => Pick(null), _playing.Inside);
             _tray.Only = game.WhoCouldWork(picked);
         }
         else if (_layer == Goes.Toggles && View.Toggles.Buildings.FirstOrDefault(plate => plate.Building == picked) is { } toggles)
-            _panel = new TogglesPanel(_kit, toggles, View.Toggles.Goods, picture, game.WorkSum(picked), does => _playing.Does(does), () => Pick(null), _goes);
+            _panel = new TogglesPanel(_kit, toggles, View.Toggles.Goods, picture, game.WorkSum(picked), does => _playing.Does(does), () => Pick(null), _playing.Inside);
         if (_panel is null) return;
         AddChild(_panel);
         MoveChild(_panel, _toggleGoods.GetIndex() + 1);

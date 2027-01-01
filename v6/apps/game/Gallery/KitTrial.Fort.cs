@@ -1,0 +1,129 @@
+using Godot;
+using Misfits.Core;
+using Misfits.Fort;
+using Misfits.Game.Fort;
+using Misfits.Game.Fort.Page;
+using Misfits.Game.Fort.Page.AllJobs;
+using Misfits.Game.Fort.Page.Inside;
+using Misfits.Game.Fort.Page.Build;
+using Misfits.Game.Kit.Pieces;
+using Misfits.Game.Screens;
+using Misfits.Units;
+using Misfits.Views;
+
+namespace Misfits.Game.Gallery;
+
+/// <summary>What is done on the fort and its pages.</summary>
+internal sealed partial class KitTrial
+{
+    /// <summary>A place is opened, a building picked in the tree and put there; its box opens. Then a room is pressed in the Jobs layer, and Escape goes back step by step.</summary>
+    private async Task Building(FortPage page, OpenGame game)
+    {
+        await Key(Godot.Key.Escape);
+        Must(!open.IsGroundOnTop, "Escape on the plain fort opens the menu");
+        await Key(Godot.Key.Escape);
+        page.Switch(Goes.Build);
+        await Settle(60);
+        int places = game.Reading!.OpenPlaces().Count;
+        await Click(On(page.Build.Marks.First(mark => mark.Kind == PlaceKind.Opening && Clear(mark.Where)).Where));
+        await Settle(60);
+        Must(game.Reading!.OpenPlaces().Count == places + 1, "a press opens a place", game.Reading!.OpenPlaces().Count);
+
+        page.ShowTree();
+        await Settle();
+        Key<BuildingKind> wanted = game.Reading!.BuildView().Families.SelectMany(family => family.Signs).First(sign => sign.State == SignState.CanBuild && sign.Tier is null).Building;
+        page.Tree.Pick(wanted);
+        await Settle();
+        await Click(Middle((WordButton)page.Tree.FindChildren("*", owned: false).Last(node => node is WordButton)));
+        await Settle(20);
+        Must(!page.Tree.Visible && page.Build.Marks.Any(mark => mark.Kind == PlaceKind.Free), "the tree puts the sign in hand, and places turn green");
+        await Click(On(page.Build.Marks.First(mark => mark.Kind == PlaceKind.Free && Clear(mark.Where)).Where));
+        await Settle(60);
+        Must(game.Reading!.Standing(wanted) is not null && !open.IsGroundOnTop, "pressed on green it is built, and its box opens", wanted);
+        await Key(Godot.Key.Escape);
+        Must(open.IsGroundOnTop, "Escape closes the box");
+        await Key(Godot.Key.Escape);
+        Must(open.IsGroundOnTop && !page.Build.Visible, "and then the layer");
+
+        page.Switch(Goes.JobsLayer);
+        await Settle(20);
+        FortRoom yard = page.Stage.Layout!.Rooms.First(one => one.Room.Building == new Key<BuildingKind>("work-yard"));
+        await Click(page.Stage.OnPage(yard.Frame).Position + new Vector2(20, 60));
+        Must(page.Jobs.Picked == yard.Room.Building, "a room that is pressed is told about", page.Jobs.Picked);
+        await Key(Godot.Key.Escape);
+        Must(page.Jobs is { Picked: null, Visible: true }, "Escape lets go of the room");
+        await Key(Godot.Key.Escape);
+        Must(!page.Jobs.Visible && open.IsGroundOnTop, "and then closes the layer");
+
+        Vector2 On(Spot where) => page.Stage.OnPage(FortLayout.FrameOf(where)).GetCenter();
+        bool Clear(Spot where) => page.FreeForFort.Grow(-20).HasPoint(page.Stage.OnPage(FortLayout.FrameOf(where)).GetCenter());
+    }
+
+    /// <summary>The Jobs screen: somebody is dragged from the row onto a building's sign and back; then a building is told about, the list takes the page, and Escape undoes each.</summary>
+    private async Task AllJobs(FortPage fort, OpenGame game)
+    {
+        fort.GoTo(Goes.Jobs);
+        await Settle(30);
+        JobsPage page = (JobsPage)open.FindChildren("*", owned: false).Last(node => node is JobsPage);
+        Key<BuildingKind> yard = new("work-yard");
+        Id<Unit> who = game.Reading!.Roster().Select(person => person.Unit).First(unit => game.Reading!.PlaceFor(unit, yard).Does is not null && page.Tray.CardOf(unit) is not null);
+        await Drag(Middle(page.Tray.CardOf(who)!), Middle(page.SignOf(yard)!));
+        Must(page.Hand.Says is { Does: not null } says && Equals(says.Place, yard), "a sign says what it thinks of them", page.Hand.Says);
+        await Hold(Middle(page.SignOf(yard)!), false);
+        await Settle(90);
+        Must(game.Reading!.PersonView(who).Place == yard && page.Hand.Holds is null, "let go over a sign they work there", game.Reading!.PersonView(who).Place);
+        Must(page.SeatOf(who) is not null, "and their card is in its row");
+        await Drag(Middle(page.SeatOf(who)!), page.Tray.Row.GetCenter());
+        await Hold(page.Tray.Row.GetCenter(), false);
+        await Settle(90);
+        Must(game.Reading!.PersonView(who).Place is null, "dragged from the list to the row they have no job", game.Reading!.PersonView(who).Place);
+
+        await Click(Middle(page.SignOf(yard)!));
+        Must(page.Picked == yard, "a press on a sign tells about the building", page.Picked);
+        await Key(Godot.Key.Escape);
+        Must(page.Picked is null && !open.IsGroundOnTop, "Escape goes back to the list");
+        page.Widen();
+        await Settle();
+        await Key(Godot.Key.Escape);
+        Must(!open.IsGroundOnTop, "Escape makes the wide list narrow");
+        await Key(Godot.Key.Escape);
+        Must(open.IsGroundOnTop, "and then closes the page");
+    }
+
+    /// <summary>A room is pressed on the plain fort: its building from inside. Somebody gets a free place, a tile is painted by pressing, the next building comes, and Escape goes back.</summary>
+    private async Task Inside(FortPage fort)
+    {
+        Key<BuildingKind> yard = new("work-yard");
+        await Settle(20);
+        await Click(fort.Stage.OnPage(fort.Stage.Layout!.Rooms.First(one => one.Room.Building == yard).Frame).Position + new Vector2(20, 60));
+        await Settle(30);
+        InsidePage page = (InsidePage)open.FindChildren("*", owned: false).Last(node => node is InsidePage);
+        Must(page.View?.Building == yard, "a room pressed on the plain fort opens its building", page.View?.Building);
+
+        int people = Working();
+        await Click(Middle(page.FindChildren("*", owned: false).OfType<EmptyPlace>().First()));
+        await Settle();
+        await Click(Middle(page.FindChildren("*", owned: false).OfType<Chooser>().First(one => !one.IsQueuedForDeletion()).FindChildren("*", owned: false).OfType<WorkerCard>().First()));
+        await Settle(20);
+        Must(Working() == people + 1, "a free place pressed, and somebody in it", Working());
+
+        TilesSheet tiles = (TilesSheet)page.Sheet!;
+        int other = page.View!.Tiles!.Brushes.Count - 1;
+        tiles.Take(other);
+        await Settle();
+        await Click(tiles.Grid.GetGlobalRect().Position + new Vector2(60, 60));
+        await Settle(20);
+        Must(page.View.Tiles.Tiles[0].Brush == other, "the good in hand is painted on a tile", page.View.Tiles.Tiles[0].Brush);
+        await Key(Godot.Key.Escape);
+        Must(tiles.Brush is null && !open.IsGroundOnTop, "Escape puts the good back");
+        page.OpenUpgrades(true);
+        await Settle();
+        page.GoTo(page.View.Next);
+        await Settle(20);
+        Must(page.View.Building != yard && page.Sheet is UpgradesSheet, "the next building comes on the same page", page.View.Building);
+        await Key(Godot.Key.Escape);
+        Must(open.IsGroundOnTop, "and Escape goes back to the fort");
+
+        int Working() => page.View!.Seats.Count(seat => seat.Who is not null);
+    }
+}

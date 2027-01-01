@@ -1,7 +1,6 @@
 using Godot;
 using Misfits.Core;
 using Misfits.Fort;
-using Misfits.Game.Fort.Page.Aside;
 using Misfits.Game.Fort.Page.Build;
 using Misfits.Game.Fort.Page.Held;
 using Misfits.Game.Fort.Page.Jobs;
@@ -10,6 +9,7 @@ using Misfits.Game.Kit.Pieces;
 using Misfits.Game.Screens;
 using Misfits.Units;
 using Misfits.Views;
+using Misfits.Week;
 
 namespace Misfits.Game.Fort.Page.AllJobs;
 
@@ -20,7 +20,7 @@ namespace Misfits.Game.Fort.Page.AllJobs;
 internal sealed partial class JobsPage : Screen<FortPageView>, IOpenPage
 {
     private const int MostRows = 5, WideColumns = 3;
-    private const float LeftShare = .6f, Edge = 12, FamilyWide = 112, FamilySign = 62, WidestSign = 122, HeadHigh = 58, WidestPanel = 560, LeastForWoodcut = 190, WidestWoodcut = 330, EdgeOfList = 70, Scrolls = 900;
+    private const float LeftShare = .6f, Edge = 12, FamilyWide = 112, FamilySign = 62, WidestSign = 122, HeadHigh = 58, LeastForWoodcut = 190, WidestWoodcut = 330, EdgeOfList = 70, Scrolls = 900;
     /// <summary>What stands in the blank end of a family's row.</summary>
     private static readonly Dictionary<BuildFamily, string> Woodcuts = new()
     {
@@ -35,7 +35,6 @@ internal sealed partial class JobsPage : Screen<FortPageView>, IOpenPage
     private readonly KitTools _kit;
     private readonly Playing _playing;
     private readonly Action<Goes> _goes;
-    private readonly RoomPictures _rooms;
     private readonly TopBar _bar;
     private readonly UnitTray _tray;
     private readonly Hand _hand;
@@ -45,7 +44,8 @@ internal sealed partial class JobsPage : Screen<FortPageView>, IOpenPage
     private List<BuildingSign> _all = [];
     private SignButton? _widen;
     private ScrollList _list;
-    private JobsPanel? _panel;
+    private BuildingAside? _panel;
+    private Forecast? _coming;
     private Seq<WorkplaceView> _workplaces = [];
     private Dictionary<Key<BuildingKind>, PlaceSays>? _says;
     private BuildFamily? _headed;
@@ -54,7 +54,7 @@ internal sealed partial class JobsPage : Screen<FortPageView>, IOpenPage
 
     public JobsPage(KitTools kit, Playing playing, Action<Goes> goes, Action closes)
     {
-        (_kit, _playing, _goes, _rooms) = (kit, playing, goes, new(kit.Tables));
+        (_kit, _playing, _goes) = (kit, playing, goes);
         _bar = new(kit, goes);
         _tray = new(kit, _ => goes(Goes.People), rows: 1);
         _hand = new(kit, new JobsMoves(kit, this, _tray, playing));
@@ -80,9 +80,16 @@ internal sealed partial class JobsPage : Screen<FortPageView>, IOpenPage
         DrawRect(new(0, below - 4, Size.X, 2), Colours.Gilt);
     }
 
-    /// <summary>Escape: first the building that is told about, then the wide list.</summary>
+    void IOpenPage.Show(FortPageView fort, Forecast? coming)
+    {
+        _coming = coming;
+        Show(fort);
+    }
+
+    /// <summary>Escape: first the good in hand, then the building that is told about, then the wide list.</summary>
     public bool StepBack()
     {
+        if (_panel?.StepBack() == true) return true;
         if (_picked is not null) Pick(null);
         else if (_isWide) Widen();
         else return false;
@@ -222,16 +229,22 @@ internal sealed partial class JobsPage : Screen<FortPageView>, IOpenPage
 
     private void LayPanel()
     {
-        _panel?.QueueFree();
-        _panel = null;
         _tray.Only = null;
-        if (_picked is { } picked && HasView && _playing.Game() is { } game && View.Jobs.FirstOrDefault(plate => plate.Building == picked) is { } view)
+        InsideView? view = _picked is { } picked && HasView && _playing.Game() is { } game ? game.InsideView(picked, View, _coming) : null;
+        if (_panel?.View.Building != view?.Building)
         {
-            string picture = _rooms.Of(picked, view.Tier, isBelow: view.Where.Floor < 0, View.Fort.Season).Key;
-            _panel = new JobsPanel(_kit, view, View.Goods.Makers.FirstOrDefault(maker => maker.Building == picked), picture, game.WorkSum(picked), () => Pick(null), _goes);
-            AddChild(_panel);
-            MoveChild(_panel, _signs.GetIndex() + 1);
-            _tray.Only = game.WhoCouldWork(picked);
+            _panel?.QueueFree();
+            _panel = null;
+        }
+        if (view is not null)
+        {
+            if (_panel is null)
+            {
+                AddChild(_panel = new(_kit, _playing, view, () => Pick(null)));
+                MoveChild(_panel, _signs.GetIndex() + 1);
+            }
+            else _panel.Show(view);
+            _tray.Only = _playing.Game()!.WhoCouldWork(view.Building);
         }
         _list.Visible = _head.Visible = _panel is null;
     }
@@ -253,7 +266,7 @@ internal sealed partial class JobsPage : Screen<FortPageView>, IOpenPage
             Lie(_widen, new(_close.Position - new Vector2(_widen.CustomMinimumSize.X + 10, 0), _widen.CustomMinimumSize));
             _widen.Visible = _panel is null;
         }
-        if (_panel is not null) Lie(_panel, new(left + (wide - Math.Min(WidestPanel, wide - 2 * Edge)) / 2, TopBar.High + Edge, Math.Min(WidestPanel, wide - 2 * Edge), below - TopBar.High - 2 * Edge));
+        if (_panel is not null) Lie(_panel, new(left + Edge, TopBar.High + Edge, wide - 2 * Edge, below - TopBar.High - 2 * Edge));
         PlaceSigns();
         Head();
         QueueRedraw();

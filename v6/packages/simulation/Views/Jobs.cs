@@ -27,7 +27,9 @@ public sealed record PlateNumber(PlateKind Kind, Amount HowMuch, bool IsShort);
 /// <param name="Job">Which of the building's jobs. None: somebody who teaches a lesson here, and has no place of their own.</param>
 /// <param name="Who">None: it is free.</param>
 /// <param name="Level">What they work at in the skill of the job. None: a sickbed.</param>
-public sealed record SeatView(string? Job, bool IsBed, PersonView? Who, Amount? Level, bool IsAway);
+/// <param name="Skill">What the job asks for.</param>
+/// <param name="Work">What they get done of it in a week.</param>
+public sealed record SeatView(string? Job, bool IsBed, PersonView? Who, Amount? Level, bool IsAway, Named<Skill>? Skill = null, Amount? Work = null);
 
 /// <summary>A building where one can work, and who does.</summary>
 /// <param name="Where">Its room.</param>
@@ -48,13 +50,20 @@ public sealed record WorkSumView(Named<Skill>? Skill, Amount Work, Share Effecti
 /// <param name="WhyNot">Why it doesn't take them.</param>
 public sealed record PlaceView(Key<BuildingKind> Building, Command? Does, Amount Gain, Key<Skill>? Skill, Id<Unit>? Out, Key<BuildingKind>? OutGoes, Line? WhyNot);
 
+/// <summary>Somebody who could take a place.</summary>
+/// <param name="Level">At its skill. None: it asks for none.</param>
+/// <param name="WorksAt">Where they work now.</param>
+public sealed record CandidateView(PersonView Who, Amount? Level, PlaceView Place, Line? WorksAt);
+
 /// <summary>Jobs as they are seen over the fort and beside it, and moving somebody from one to another.</summary>
 public static class JobsShown
 {
     private static readonly Derived<(Key<BuildingKind> Building, bool _), Seq<SeatView>> Seats = new("places of a building", (reading, of) => reading.Def(of.Building).Jobs.SelectMany(job =>
     {
         Seat seat = new(of.Building, job.Name);
-        return reading.Sitting(seat).Select(unit => new SeatView(job.Name, !job.IsWork, reading.PersonView(unit), job.Skill is { } skill ? reading.WorkingLevel(unit, skill).Total : null, reading.IsAway(unit)))
+        return reading.Sitting(seat).Select(unit => job.Skill is { } skill
+                ? new SeatView(job.Name, IsBed: false, reading.PersonView(unit), reading.WorkingLevel(unit, skill).Total, reading.IsAway(unit), new(skill, reading.NameOf(skill)), reading.WorkIn(unit, of.Building, skill).Total)
+                : new SeatView(job.Name, IsBed: true, reading.PersonView(unit), null, reading.IsAway(unit)))
             .Concat(Enumerable.Repeat(new SeatView(job.Name, !job.IsWork, null, null, IsAway: false), Math.Max(0, reading.FreeSeats(seat))));
     }).Concat(reading.Workers(of.Building).Where(unit => reading.DutyOf(unit)?.Teaches is not null).Select(teacher => new SeatView(null, IsBed: false, reading.PersonView(teacher), null, IsAway: false))).ToSeq());
 
@@ -68,10 +77,11 @@ public static class JobsShown
 
     /// <summary>What a building says to them. It is the command itself, tried on the side, so it can't promise what doesn't come.</summary>
     /// <param name="onto">They are held over this worker of it: the two change places, if both can.</param>
-    public static PlaceView PlaceFor(this Reading reading, Id<Unit> unit, Key<BuildingKind> building, Id<Unit>? onto = null)
+    /// <param name="only">This job of it and no other.</param>
+    public static PlaceView PlaceFor(this Reading reading, Id<Unit> unit, Key<BuildingKind> building, Id<Unit>? onto = null, string? only = null)
     {
         // A place that must be bought first is none yet.
-        Seq<Job> jobs = reading.Def(building).Jobs.Where(job => reading.Seats(building, job) > 0).ToSeq();
+        Seq<Job> jobs = reading.Def(building).Jobs.Where(job => (only is null || job.Name == only) && reading.Seats(building, job) > 0).ToSeq();
         PlaceView stays = new(building, null, Amount.Zero, null, null, null, null);
         if (jobs.Count == 0) return stays with { WhyNot = Line.Of("fort-page/hand/no-jobs") };
         Seat? now = reading.SeatOf(unit);
@@ -111,6 +121,18 @@ public static class JobsShown
     public static Seq<Id<Unit>> WhoCouldWork(this Reading reading, Key<BuildingKind> building) => reading.Roster().Where(person => reading.WhyNotHeld(person.Unit) is null)
         .Select(person => (person, Place: reading.PlaceFor(person.Unit, building))).Where(one => one.Place.Does is not null)
         .OrderByDescending(one => one.person.IsIdle).ThenByDescending(one => one.Place.Gain).Select(one => one.person.Unit).ToSeq();
+
+    /// <summary>Who could take one place, who adds most first. In a bed of the Infirmary only the hurt lie, and they come from wherever they are.</summary>
+    /// <param name="inPlaceOf">Who has it now.</param>
+    public static Seq<CandidateView> Candidates(this Reading reading, Key<BuildingKind> building, string job, Id<Unit>? inPlaceOf)
+    {
+        Seat seat = new(building, job);
+        Key<Skill>? skill = reading.Def(building).Jobs.First(one => one.Name == job).Skill;
+        bool isWork = reading.Def(building).Jobs.First(one => one.Name == job).IsWork;
+        return reading.Roster().Where(person => reading.SeatOf(person.Unit) != seat && (isWork ? reading.WhyNotHeld(person.Unit) is null : !reading.IsAway(person.Unit)))
+            .Select(person => new CandidateView(person, skill is { } asked ? reading.WorkingLevel(person.Unit, asked).Total : null, reading.PlaceFor(person.Unit, building, inPlaceOf, job), person.Place is { } place ? reading.BuildingName(place) : null))
+            .Where(one => one.Place.Does is not null).OrderByDescending(one => one.Place.Gain).ThenBy(one => one.Who.Unit).ToSeq();
+    }
 
     /// <summary>What takes their job away. Null: they have none.</summary>
     public static Command? ToNoJob(this Reading reading, Id<Unit> unit) => reading.SeatOf(unit) is null ? null : new TakeOffJob(unit);

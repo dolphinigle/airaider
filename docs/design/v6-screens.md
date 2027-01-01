@@ -247,7 +247,7 @@ Every row of Views has its entry here, but "A unit's card", which is a piece of 
 **Jobs screen** · step 3 · `screens/jobs-1-main` to `screens/jobs-7-free-place` · [The Jobs screen](concept-art.md#the-jobs-screen-notes-for-the-v6-implementor)
 - **Reads:** as the layer, for all buildings; a building pressed: its page's sheet and crew; a free place pressed: the people, who adds most first.
 - **Sends:** `GiveJob`, `TakeOffJob`; from the sheet `Paint`, `SetAuto`, `Priority`, `BuyTiles`, `Switch`, `SetStep`. **Full:** the list at the right scrolls, every building with workplaces.
-- **As built** (`Fort/Page/AllJobs`): the three places and the row share one `Hand` (`JobsMoves`; what the buildings say is `Held/Offers`, the fort's too). *Claude's:* a building pressed shows the layer's panel and offers in the row who could work there, so a free place needs no press of its own. **The building's own sheet takes the panel's place with 3.17.**
+- **As built** (`Fort/Page/AllJobs`): the three places and the row share one `Hand` (`JobsMoves`; what the buildings say is `Held/Offers`, the fort's too). *Claude's:* a building pressed offers in the row who could work there, so a free place needs no press of its own. A building pressed shows its own sheet (`BuildingAside`), the good in hand as brush.
 
 **Toggles layer** · step 3 · `screens/toggles-layer-1` · [The Toggles layer over the fort](concept-art.md#the-toggles-layer-over-the-fort-notes-for-the-v6-implementor)
 - **Reads:** a plate a room with its Effectiveness; its toggles, each in one of six states with strength and price; the goods they take, shortest-lived first. **Sends:** `Switch`, `SetStep`, `BuyUpgrade`; a dropped card `GiveJob`.
@@ -257,10 +257,12 @@ Every row of Views has its entry here, but "A unit's card", which is a piece of 
 
 **The frame** · step 3 · `screens/building-1-farm` · [The production buildings on paper (their new interface)](concept-art.md#the-production-buildings-on-paper-their-new-interface), [The other building screens](concept-art.md#the-other-building-screens-12-the-rooms-and-the-cells)
 - One frame for all 55: room with crew, workers' cards, carved strip, one great sheet with tabs. Only the sheet differs. **Reads:** name, tier, workers with what each does and adds, free places, the price of the next; the tabs with how many upgrades can be bought; two buttons to the building before and the next (4149). **Sends:** `GiveJob`, `TakeOffJob`. **Moves:** the crew works in the room.
+- **As built** (`Fort/Page/Inside`, `Views/Inside`, `Tiles`, `Upgrades`): a room pressed on the plain fort opens it. *Claude's:* a place or a worker pressed opens a panel of who could work there over the room, who adds most first; where nobody works, the band says what the building is for; without a sheet of its own yet a building shows that text, its sum and its toggles (`PlainSheet`).
 
 **Upgrades,** a tab of every building · step 3 · `screens/building-2-farm-upgrades`, `screens/building-2-farm-upgrades-tier-v`, `screens/building-3-smithy-upgrades`, `screens/building-4-tavern-upgrades`, `screens/building-7-dormitory-upgrades`, `screens/building-13-embassy-upgrades` · [The other building screens](concept-art.md#the-other-building-screens-12-the-rooms-and-the-cells)
 - **Reads:** a row a tier: bought, to buy with gold and materials (red when short, "17 of 31"), Prestige it would hold, why locked; the next tier with its picture; V and VI only from the tier before.
 - **Sends:** `BuyUpgrade`, `RaiseTier`, `BuyMissing`; `Undo`, `RaiseGoldLevel`, `BuyAuto` have no picture (section 6).
+- **As built,** *Claude's:* the gold levels are one tile in a last row; Auto is a tile of its tier; Undo is a small round arrow at the tile; V and VI aren't shown, as four tiers can be played; what is missing is bought after one question with the gold it costs.
 
 **The sheets.** What Upgrades and the workers' cards send is not repeated.
 
@@ -286,6 +288,8 @@ Every row of Views has its entry here, but "A unit's card", which is a piece of 
 | **Mail Room** | 6 | below, "The Mail Room" | | |
 | **Contracts Office** | 6 | none: section 6 | work's gold, requests standing, who is lent | opens quest board |
 | **Reliquary** | 3 | none: section 6 | what all relics gain; who wears one | toggles; opens Relics |
+
+**As built, Tiles:** painted by pressing or drawing over them, a press without a good in hand takes up the tile's; *Claude's:* a tile that can be bought stands last, with pale ones for what the workers could fill more; a good's limits take the materials' place while it is in hand.
 
 **Moves on the Embassy:** a pennant unfurls; home, envoy, bubble come one after another, a click finishes; the greeting is heard (3872). [The Embassy, with the factions](concept-art.md#the-embassy-with-the-factions), [The envoys](concept-art.md#the-envoys-the-first-eight-of-72)
 

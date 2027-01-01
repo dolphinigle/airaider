@@ -72,7 +72,7 @@ internal static class WarmUp
             Anybody().ToSeq(),
             [new(new("work-yard"), new(1, Spot.Ground), name, 1, new(PlateKind.Goods, some, IsShort: true), IsAuto: false, [new("work", IsBed: false, Anybody().First(), some, IsAway: false), new("work", IsBed: false, null, null, IsAway: false)])],
             // All seven families: the shelf opens in the third.
-            new([.. Enum.GetValues<BuildFamily>().Select(family => new FamilyView(family, name, [new(new("smithy"), name, 1, SignState.CanBuild, [new(new("gold"), name, some, IsShort: true)], []), new(new("farm"), name, null, SignState.Locked, [], [new("smithy")])]))], [new(new(0, 1), [new(new("gold"), name, some, IsShort: false)], null)]),
+            new([.. Enum.GetValues<BuildFamily>().Select(family => new FamilyView(family, name, [new(new("smithy"), name, 1, SignState.CanBuild, [new(new("gold"), name, some, IsShort: true, some)], []), new(new("farm"), name, null, SignState.Locked, [], [new("smithy")])]))], [new(new(0, 1), [new(new("gold"), name, some, IsShort: false, some)], null)]),
             new([new(new("work-yard"), new(1, Spot.Ground), name, 1, Share.All, [new(new("work-yard/tools"), new(new("wood"), name), ToggleState.On, 2, [new(2, Share.Percent(50), some, IsChosen: true, null)], [], null)])], [new(new("wood"), name, some, some, Amount.Zero)]),
             [new(new("work-yard"), new(1, Spot.Ground), name, [.. Enum.GetValues<DataOf>().Select(what => new DataNumber(what, RoomState.Good, some))])]);
     }

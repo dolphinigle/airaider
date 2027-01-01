@@ -34,13 +34,12 @@ public sealed partial class FortLayout
 
     public FortLayout(FortView view, Tables tables)
     {
-        RoomPictures pictures = new(tables);
-        Figures figures = new(tables);
+        Furnishing furnishing = new(tables);
         _decorations = new(tables);
         (_view, _pieces, _outline) = (view, new(tables, view.GateTier, view.HasSnow), new(view.Rooms));
         (_roofs, _stairs) = (Roofs.Of(_outline, _pieces), [.. view.Stairs.Select(stair => new Flight(stair.Floor, stair.Along.Hundredths / 100f))]);
         _cloths = Cloths();
-        foreach (RoomView room in view.Rooms) Room(room, pictures, figures);
+        foreach (RoomView room in view.Rooms) Room(room, furnishing);
         foreach (int storey in _outline.Storeys) Front(storey);
         foreach (Roof roof in _roofs.OrderBy(roof => roof.Storey).ThenBy(roof => roof.IsCrown)) RoofOn(roof);
         foreach (Flight stair in _stairs) Stair(stair);

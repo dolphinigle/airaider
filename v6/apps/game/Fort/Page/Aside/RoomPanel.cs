@@ -14,11 +14,11 @@ internal abstract partial class RoomPanel : SidePanel
 {
     private readonly KitTools _kit;
     private readonly Key<BuildingKind> _building;
-    private readonly Action<Goes> _goes;
+    private readonly Action<Key<BuildingKind>> _inside;
 
-    protected RoomPanel(KitTools kit, Key<BuildingKind> building, Line name, int tier, string picture, WorkSumView? sum, Action closes, Action<Goes> goes) : base(kit, picture, Line.Of("kit/close"), closes)
+    protected RoomPanel(KitTools kit, Key<BuildingKind> building, Line name, int tier, string picture, WorkSumView? sum, Action closes, Action<Key<BuildingKind>> inside) : base(kit, picture, Line.Of("kit/close"), closes)
     {
-        (_kit, _building, _goes) = (kit, building, goes);
+        (_kit, _building, _inside) = (kit, building, inside);
         Rows.AddChild(Row(new TierBanner(tier, 34), new Words(kit, name, TextSize.Heading, Weight.Heavy) { Ink = Colours.OnDark, GivesWay = true, SizeFlagsHorizontal = SizeFlags.ExpandFill }));
         if (sum is null) return;
         HBoxContainer line = Row(new Icon(kit, sum.Skill is { } skill ? Signs.Of(skill.Key) : Signs.Numbers + "manpower", sum.Skill?.Name), Number(Numbers.Exact(sum.Work)), Number(Numbers.Times(sum.Effectiveness)), Number("="),
@@ -30,7 +30,7 @@ internal abstract partial class RoomPanel : SidePanel
     protected void AddInside()
     {
         Rows.AddChild(Room());
-        Rows.AddChild(new WordButton(_kit, Line.Of("fort-page/build/inside"), () => _goes(Goes.Inside), icon: Signs.Of(_building)));
+        Rows.AddChild(new WordButton(_kit, Line.Of("fort-page/build/inside"), () => _inside(_building), icon: Signs.Of(_building)));
     }
 
     private static Words Number(string says) => new(says, TextSize.Strong, Weight.Heavy) { Ink = Colours.OnDark };
@@ -45,7 +45,7 @@ internal sealed partial class JobsPanel : RoomPanel
     private const int InARow = 5;
     private readonly List<SeatCard> _seats = [];
 
-    public JobsPanel(KitTools kit, BuildingPlateView view, MakerView? makes, string picture, WorkSumView? sum, Action closes, Action<Goes> goes) : base(kit, view.Building, view.Name, view.Tier, picture, sum, closes, goes)
+    public JobsPanel(KitTools kit, BuildingPlateView view, MakerView? makes, string picture, WorkSumView? sum, Action closes, Action<Key<BuildingKind>> inside) : base(kit, view.Building, view.Name, view.Tier, picture, sum, closes, inside)
     {
         GridContainer seats = new() { Columns = InARow };
         seats.AddThemeConstantOverride("h_separation", 8);
@@ -71,7 +71,7 @@ internal sealed partial class TogglesPanel : RoomPanel
     private readonly KitTools _kit;
     private readonly Action<Command> _does;
 
-    public TogglesPanel(KitTools kit, TogglesOfView view, Seq<GoodView> goods, string picture, WorkSumView? sum, Action<Command> does, Action closes, Action<Goes> goes) : base(kit, view.Building, view.Name, view.Tier, picture, sum, closes, goes)
+    public TogglesPanel(KitTools kit, TogglesOfView view, Seq<GoodView> goods, string picture, WorkSumView? sum, Action<Command> does, Action closes, Action<Key<BuildingKind>> inside) : base(kit, view.Building, view.Name, view.Tier, picture, sum, closes, inside)
     {
         (_kit, _does) = (kit, does);
         foreach (ToggleView toggle in view.Toggles) Rows.AddChild(Of(toggle, goods.FirstOrDefault(good => good.Good == toggle.Good.Key)));

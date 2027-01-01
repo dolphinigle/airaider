@@ -21,12 +21,12 @@ internal sealed class FortDrawing
         IReadOnlyList<FortRoom> rooms = Layout.Rooms;
         Lay("print", Of(Band.Yard));
         Lay("print", Layout.Items.Where(IsInTheEarth).SelectMany(CellarShadow));
-        Lay("room", rooms.Select(room => new Stroke(room.Picture.Key, FortLayout.PictureOf(room.Frame), false, new(room.Lamp, 1, 1), room.Frame)));
+        Lay("room", rooms.Select(room => new Stroke(room.Picture.Key, Furnishing.PictureOf(room.Frame), false, new(room.Lamp, 1, 1), room.Frame)));
         Lay("print", rooms.SelectMany(FrameShadow));
         Lay("thing", Layout.Things.SelectMany(thing => Shown(new(thing))));
         FortPeople? people = null;
         _layers.Add(pictures => people = new(pictures, new(tables), Layout));
-        Lay("print", rooms.Where(room => room.Picture.Front is not null).Select(room => new Stroke(room.Picture.Front!, FortLayout.PictureOf(room.Frame), false, Colors.White, room.Frame)));
+        Lay("print", rooms.Where(room => room.Picture.Front is not null).Select(room => new Stroke(room.Picture.Front!, Furnishing.PictureOf(room.Frame), false, Colors.White, room.Frame)));
         Lay("print", Layout.Items.Where(item => item.Band == Band.Front).SelectMany(item => new[] { new Stroke(item) }.Concat(Shades(item))));
         _layers.Add(_ => new Lights(Layout.Windows, .4f));
         if (!isBare) foreach (FlagPlace place in Layout.Flags) _layers.Add(pictures => new FlagCloth(pictures, view.Flag, place));
@@ -47,8 +47,11 @@ internal sealed class FortDrawing
     private void Lay(string look, IEnumerable<Stroke> strokes)
     {
         IReadOnlyList<Stroke> all = [.. strokes];
-        _layers.Add(pictures => new Pass(pictures, all, new ShaderMaterial { Shader = GD.Load<Shader>($"res://Fort/shaders/{look}.gdshader") }));
+        _layers.Add(pictures => Printed(pictures, all, look));
     }
+
+    /// <param name="look">Which of the fort's shaders prints them: room, print or thing.</param>
+    internal static Pass Printed(PictureLoader pictures, IReadOnlyList<Stroke> strokes, string look) => new(pictures, strokes, new ShaderMaterial { Shader = GD.Load<Shader>($"res://Fort/shaders/{look}.gdshader") });
 
     // The walls and floors below the ground.
     private static bool IsInTheEarth(FortItem item) =>
@@ -92,5 +95,6 @@ internal sealed class FortDrawing
             foreach (Stroke shadow in (stroke with { Cut = null }).Outline(Earth with { A = dark }, Vector2.Zero, wide, 12)) yield return shadow with { Cut = stroke.Seen.GrowIndividual(80, -10, 80, 80) };
     }
 
-    private static IEnumerable<Stroke> Shown(Stroke stroke) => stroke.Outline(Dark with { A = .4f }, new(30, -4), 10, 8).Append(stroke);
+    /// <summary>A thing in a room, with its shadow on the wall.</summary>
+    internal static IEnumerable<Stroke> Shown(Stroke stroke) => stroke.Outline(Dark with { A = .4f }, new(30, -4), 10, 8).Append(stroke);
 }

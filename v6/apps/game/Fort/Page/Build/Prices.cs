@@ -46,5 +46,21 @@ internal static class Prices
         return row;
     }
 
+    /// <summary>One under the other on paper, for a narrow tile.</summary>
+    public static VBoxContainer Column(KitTools kit, Seq<PriceView> prices, float side, TextSize size)
+    {
+        VBoxContainer column = new() { MouseFilter = Control.MouseFilterEnum.Ignore, Alignment = BoxContainer.AlignmentMode.Center };
+        column.AddThemeConstantOverride("separation", 0);
+        foreach (PriceView price in prices)
+        {
+            HBoxContainer row = new() { MouseFilter = Control.MouseFilterEnum.Ignore, Alignment = BoxContainer.AlignmentMode.Center };
+            row.AddThemeConstantOverride("separation", 3);
+            row.AddChild(new Icon(kit, IconOf(price), null) { CustomMinimumSize = new(side, side) });
+            row.AddChild(Number(price, size, isOnPaper: true));
+            column.AddChild(row);
+        }
+        return column;
+    }
+
     private static Words Number(PriceView price, TextSize size, bool isOnPaper = false) => new(Numbers.Rounded(price.HowMuch), size, Weight.Heavy) { Ink = price.IsShort ? isOnPaper ? Colours.Bad : Colours.BadOnDark : isOnPaper ? Colours.Ink : Colours.OnDark };
 }

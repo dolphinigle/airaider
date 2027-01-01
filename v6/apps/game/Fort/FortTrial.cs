@@ -4,6 +4,7 @@ using Misfits.Fort;
 using Misfits.Game.Fort.Page;
 using Misfits.Game.Fort.Page.AllJobs;
 using Misfits.Game.Fort.Page.Build;
+using Misfits.Game.Fort.Page.Inside;
 using Misfits.Game.Gallery;
 using Misfits.Game.Kit;
 using Misfits.Units;
@@ -11,7 +12,7 @@ using Misfits.Views;
 
 namespace Misfits.Game.Fort;
 
-/// <summary>The largest company's fort for the gallery: "fort", "fort-new" on a company's first day, and "fort-near", "fort-below", "fort-all", "fort-winter"; "fort-jobs" the Jobs layer, "fort-toggles" the switches, each with "-room" and a room pressed, "fort-toggles-looks" every look of a switch, "fort-data" and "fort-data-gold" the data view; "fort-build" the Build layer (Build below); "fort-alljobs" the Jobs screen (AllJobs below); "fort-held", "fort-refused", "fort-swap" with somebody in hand; with "-bare" the fort alone.</summary>
+/// <summary>The largest company's fort for the gallery: "fort", "fort-new" on a company's first day, and "fort-near", "fort-below", "fort-all", "fort-winter"; "fort-jobs" the Jobs layer, "fort-toggles" the switches, each with "-room" and a room pressed, "fort-toggles-looks" every look of a switch, "fort-data" and "fort-data-gold" the data view; "fort-build" the Build layer (Build below); "fort-alljobs" the Jobs screen (AllJobs below); "fort-inside-smithy" a building (Inside below); "fort-held", "fort-refused", "fort-swap" with somebody in hand; with "-bare" the fort alone.</summary>
 internal static class FortTrial
 {
     public static Control Of(KitTools kit, string view, Action<Goes> goes)
@@ -21,6 +22,7 @@ internal static class FortTrial
         if (view.Contains("winter")) shown = shown with { Fort = shown.Fort with { Season = new("winter"), HasSnow = true } };
         if (view.Contains("looks")) shown = shown with { Toggles = Looks(shown.Toggles) };
         if (view.StartsWith("fort-alljobs", StringComparison.Ordinal)) return AllJobs(kit, game, shown, view, goes);
+        if (view.StartsWith("fort-inside", StringComparison.Ordinal)) return Inside(kit, game, shown, view, goes);
         Control page;
         FortStage stage;
         if (view.EndsWith("-bare", StringComparison.Ordinal))
@@ -32,7 +34,7 @@ internal static class FortTrial
         {
             FortPage whole = new(kit, goes);
             (page, stage) = (whole, whole.Stage);
-            whole.CanPlay(new(() => game, _ => false, (_, _, _) => { }));
+            whole.CanPlay(new(() => game, _ => false, (_, _, _) => { }, _ => { }));
             page.Ready += () =>
             {
                 whole.Show(shown);
@@ -60,7 +62,7 @@ internal static class FortTrial
     /// <summary>The Jobs screen: "-wide" with the list over the whole page, "-picked" with a building that is told about, "-held" with somebody in hand.</summary>
     private static JobsPage AllJobs(KitTools kit, Reading game, FortPageView shown, string view, Action<Goes> goes)
     {
-        JobsPage page = new(kit, new(() => game, _ => false, (_, _, _) => { }), goes, () => { });
+        JobsPage page = new(kit, new(() => game, _ => false, (_, _, _) => { }, _ => { }), goes, () => { });
         page.Ready += async () =>
         {
             page.Show(shown);
@@ -73,6 +75,22 @@ internal static class FortTrial
         return page;
     }
 
+    /// <summary>A building from inside: "fort-inside-smithy", any building's key; "-upgrades" its other page, "-brush" with a good in hand, "-who" with a place pressed.</summary>
+    private static InsidePage Inside(KitTools kit, Reading game, FortPageView shown, string view, Action<Goes> goes)
+    {
+        Key<BuildingKind> building = game.Buildings().Select(one => one.Kind).Where(kind => view.Contains("-" + kind.Name)).OrderByDescending(kind => kind.Name.Length).First();
+        InsidePage page = new(kit, new(new Control(), _ => { }), new(() => game, _ => false, (_, _, _) => { }, _ => { }), building, goes, () => { });
+        page.Ready += async () =>
+        {
+            for (int frame = 0; frame < 2; frame++) await page.ToSignal(page.GetTree(), SceneTree.SignalName.ProcessFrame);
+            page.Show(shown, null);
+            if (view.Contains("upgrades")) page.OpenUpgrades(true);
+            if (view.Contains("brush") && page.Sheet is TilesSheet tiles) tiles.Take(0);
+            if (view.Contains("who")) page.Ask(page.View!.Seats.First());
+        };
+        return page;
+    }
+
     /// <summary>The six looks of a toggle, one after the other.</summary>
     private static TogglesView Looks(TogglesView all)
     {
@@ -81,7 +99,7 @@ internal static class FortTrial
         {
             Buildings = all.Buildings.Select(building => building with
             {
-                Toggles = building.Toggles.Select(toggle => toggle with { State = (ToggleState)(next++ % 6), Price = [new(Stock.Holdings.Gold, toggle.Good.Name, Amount.Of(155), IsShort: next % 4 == 0)] }).ToSeq(),
+                Toggles = building.Toggles.Select(toggle => toggle with { State = (ToggleState)(next++ % 6), Price = [new(Stock.Holdings.Gold, toggle.Good.Name, Amount.Of(155), IsShort: next % 4 == 0, Amount.Of(20))] }).ToSeq(),
             }).ToSeq(),
         };
     }

@@ -12,7 +12,8 @@ namespace Misfits.Game.Fort.Page.Held;
 /// <param name="Game">What is open. Null: nothing yet.</param>
 /// <param name="Does">Whether it was done.</param>
 /// <param name="Says">Asks for a line somebody says to their new work. It may come a moment later, or never.</param>
-public sealed record Playing(Func<Reading?> Game, Func<Command, bool> Does, Action<Id<Unit>, Key<Skill>, Action<string>> Says);
+/// <param name="Inside">Opens a building's own page.</param>
+public sealed record Playing(Func<Reading?> Game, Func<Command, bool> Does, Action<Id<Unit>, Key<Skill>, Action<string>> Says, Action<Key<BuildingKind>> Inside);
 
 /// <summary>
 /// Playing people on the fort's page: out of a room, off a card of the row or of the Jobs layer, to another room, onto another worker, or to the row, which

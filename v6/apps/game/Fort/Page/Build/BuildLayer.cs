@@ -19,7 +19,6 @@ internal sealed partial class BuildLayer : Control
     private readonly KitTools _kit;
     private readonly FortStage _stage;
     private readonly RoomPictures _rooms;
-    private readonly Action<Goes> _goes;
     private readonly Control _marks = new() { MouseFilter = MouseFilterEnum.Ignore, ClipContents = true };
     private readonly Shelf _shelf;
     private Playing? _playing;
@@ -32,7 +31,7 @@ internal sealed partial class BuildLayer : Control
 
     public BuildLayer(KitTools kit, FortStage stage, Action<Goes> goes)
     {
-        (_kit, _stage, _goes, _rooms, MouseFilter, Visible) = (kit, stage, goes, new(kit.Tables), MouseFilterEnum.Ignore, false);
+        (_kit, _stage, _rooms, MouseFilter, Visible) = (kit, stage, new(kit.Tables), MouseFilterEnum.Ignore, false);
         AddChild(_marks);
         AddChild(_shelf = new(kit, Pick, () => goes(Goes.BuildingTree)));
         stage.Moved += Follow;
@@ -205,7 +204,7 @@ internal sealed partial class BuildLayer : Control
             {
                 if (first is { } before) Pick(before);
                 else if (place is not null) Do(game.ToBuild(building).Places.First(at => at.Where == place.Where).Does!);
-                else _goes(Goes.Inside);
+                else _playing!.Inside(building);
             }, () => PutBack());
         }
         else if (lifted is not null)

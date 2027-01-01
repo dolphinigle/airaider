@@ -4,7 +4,6 @@ using Misfits.Game.Kit;
 using Misfits.Game.Kit.Pieces;
 using Misfits.Game.People;
 using Misfits.Views;
-using Type = Misfits.Game.Kit.Type;
 
 namespace Misfits.Game.Fort.Page;
 
@@ -19,7 +18,7 @@ internal sealed partial class UnitCard : Pressable
 
     public UnitCard(KitTools kit, SortBy sort, PersonView card, Action does) : base(kit, does)
     {
-        (_card, _paper) = (card, Printed.Of("card-" + NameOf(card.Star.Halves)));
+        (_card, _paper) = (card, PaperOf(card));
         CustomMinimumSize = Size = Whole;
         (PivotOffset, TextureFilter) = (Whole / 2, TextureFilterEnum.LinearWithMipmaps);
         if (card.IsHurt) Material = Colours.Locked;
@@ -75,24 +74,8 @@ internal sealed partial class UnitCard : Pressable
         _ => Amount.Of(card.Level),
     };
 
+    /// <summary>A card's paper in the look of their rarity.</summary>
+    public static Texture2D PaperOf(PersonView who) => Printed.Of("card-" + NameOf(who.Star.Halves));
+
     private static string NameOf(int halfStars) => halfStars >= Rarest ? "5" : halfStars % 2 == 0 ? $"{halfStars / 2}" : $"{halfStars / 2}h";
-
-    /// <summary>The level on its small dark disc at the corner.</summary>
-    private sealed partial class LevelDisc : Control
-    {
-        private readonly string _level;
-
-        public LevelDisc(int level) => (_level, MouseFilter) = (Numbers.Rounded(Amount.Of(level)), MouseFilterEnum.Ignore);
-
-        public override void _Draw()
-        {
-            const int Size = 19;
-            Vector2 middle = new(17, 17);
-            DrawCircle(middle, 16, Colours.Gilt, antialiased: true);
-            DrawCircle(middle, 13.5f, Colours.Plate with { A = 1 }, antialiased: true);
-            Font font = Type.Of(Weight.Heavy);
-            Vector2 size = font.GetStringSize(_level, fontSize: Size);
-            DrawString(font, middle + new Vector2(-size.X / 2, font.GetAscent(Size) - size.Y / 2), _level, fontSize: Size, modulate: Colours.OnDark);
-        }
-    }
 }

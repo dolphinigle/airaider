@@ -20,7 +20,8 @@ public enum SignState
     Locked,
 }
 
-public sealed record PriceView(Holding What, Line Name, Amount HowMuch, bool IsShort);
+/// <param name="Has">What is free of it.</param>
+public sealed record PriceView(Holding What, Line Name, Amount HowMuch, bool IsShort, Amount Has);
 
 /// <summary>A building on the shelf or in the tree.</summary>
 /// <param name="Tier">None: none of it stands.</param>
@@ -145,7 +146,7 @@ public static class BuildShown
     internal static Seq<PriceView> Price(Reading reading, Cost cost)
     {
         HashSet<Holding> lacks = [.. reading.Lacks(cost).Select(one => one.What)];
-        return cost.Pays.Concat(cost.Holds).Where(price => price.HowMuch > Amount.Zero).Select(price => new PriceView(price.What, reading.NameOf(price.What), price.HowMuch, lacks.Contains(price.What))).ToSeq();
+        return cost.Pays.Concat(cost.Holds).Where(price => price.HowMuch > Amount.Zero).Select(price => new PriceView(price.What, reading.NameOf(price.What), price.HowMuch, lacks.Contains(price.What), reading.Free(price.What))).ToSeq();
     }
 
     private static Line NameOf(BuildFamily family) => family switch
