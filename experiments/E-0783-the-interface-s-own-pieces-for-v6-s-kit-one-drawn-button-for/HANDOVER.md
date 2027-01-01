@@ -2,29 +2,23 @@
 
 Folder 5 helps folder 1 build v6. Its session is called "V6 coordinator": find it with ListAgents; the old addresses are gone after the restart. It gives the tasks; the designer does not want to be asked about them.
 
-## Where it stands (1 January, 17:00)
+## Where it stands (1 January, 22:40)
 
-- **The graphics card works.** The lag test ran on it and found six slow places; five are mended and the Goods page nearly. How: `kit.Turns` (v6-build.md, "What is too much for one frame"), and `WhoCouldWork` no longer tries everybody out.
-- **Measure one place:** `airaider-data/folder-5-v6-tools/lag1.sh "Goods page|layers"`. It compiles without the lock, then waits for it. A measurement is only worth something when little else runs: the line "others used" says so.
-- **Never edit v6 while a check or a release of this folder runs:** the check compiles the files as they lie there.
-- **The lock:** folder 3 and folder 4 queue there too; `/proc/locks` says who holds it, `fuser` also lists those who only wait.
-- **Everything for the designer goes through folder 4** (one short message with the link and the one question).
+- **Build 0.6.3 is up** and the designer's PC has the new starter (124.9 GB free). Made with `release.sh --ready --known-lag`; the next build has to pass the whole check with the lag test.
+- **A build after each round of the designer's feedback** from now on (folder 4 asked for it). `tools/release/release.sh` alone does all of it; `--grown <sets>` where the packer names them; the next one needs at least `sound,tables`.
+- **Lags:** `kit.Turns` (v6-build.md, "What is too much for one frame"). Measure one place: `airaider-data/folder-5-v6-tools/lag1.sh "Goods page|layers"`.
+- **Never edit v6 while a check or a release of this folder runs:** it compiles the files as they lie there.
+- **Everything for the designer goes through folder 4.**
 
-## Job 1: the build for the designer's starter
+## Job 1: the drawn pieces (points 4337, 4340)
 
-**0.6.2 is the newest that is up, and stays so until the steps below are done.** The next is 0.6.3.
+Folder 4 drew all of [PIECES.md](PIECES.md) (E-0790). They are in the Kit and on the fort's pages on the **branch `code/pieces`** (worktree `/mnt/work/airaider/airaider-data/folder-5-pieces`, only v6/apps/game), **never compiled or looked at.** New: `Kit/Framed.cs` (plate, card, stitched edge, discs). Merge folder 1's push first (ListRow and TeacherRow have the StyleBoxFlat now; SmallDisc and DoneSeal should use the disc and the tick), compile, pictures by `tools/kit.sh`, a look by Haiku, the lag test, push, remove worktree and branch.
 
-**Why release.sh stopped on 1 January:** the whole check was green (37 parts, lag not measured), then the packer said that people, places and tables had grown by more than a tenth. Nothing was put up.
+## Job 1b: the lag test
 
-**What was found then:** `tools/release/packs.txt` lists only the 60 or so people of the fort made by hand, but since 3.15 the game founds a company with any of 6,222. Packed by today's list and started three times with a new company, 3 of 3 threw "Sequence contains no matching element" in `Fort/Figures.DrawnAs` (no fort), and one piece of music was missing each time. Logs: `folder-5-v6-tools/now-1.log` to `now-3.log`.
-
-**Folder 1 decided:** pack people (splashes, faces, figures, sway, marks: 7.2 GB) and music, paper, land, relics (3.5 GB), about 10.7 GB. Quests come with 5.10, events with their screen. The growth is meant this time: confirm it with `--grown` for these sets and name the reason in the notes. Folder 1 tells the designer about the size.
-
-What is left, in this order:
-
-1. **The starter is up** (16:18). It writes `airaider-data/releases/from/<PC>/starter.txt` with the free room when the designer opens it; folder 4 has asked them to.
-2. **Make the build:** `folder-5-v6-tools/goods-then-build.sh` measures the Goods page and then runs `tools/release/release.sh --ready --grown people,figures,sway,marks,music,paper,land,relics`. Its log: `release-063.log`. packs.txt, the 20 GB stop and the five companies are in release.sh.
-3. **Put it up:** `tools/release/release.sh --up`, once starter.txt shows at least 13 GB free. Then one line to folder 4 and folder 1.
+1. **Name the pages that could not be measured,** and release.sh doesn't accept them (agreed with folder 1).
+2. **The card's own time:** the patch `folder-5-v6-tools/framework-card-time.patch` prints how much of "to the card" is ours and how long the card itself takes. The suspicion: on a screen nobody sees the game waits for each picture to be finished, which a real screen doesn't ask for, so both times are added up. Measure first, then agree with folder 1.
+3. Over the limit by 0 to 2 ms: the next building or its upgrades opening, a good's popup.
 
 ## Job 2: 3.18, then 3.19
 
