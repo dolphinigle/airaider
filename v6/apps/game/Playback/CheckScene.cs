@@ -34,14 +34,17 @@ internal sealed partial class CheckScene : StopScene
         Actor by = Ours(_by);
         // So that hand or tool is at the thing. Whoever only talks to it keeps a step away.
         (string doing, Vector2? touches) = TouchOf(by);
+        (Vector2 At, string? Burst, Color? Colour)? hit = _curio?.HitOf(stop.Skill.Name);
         float reach = touches is { } hand ? by.From(Vector2.Zero, doing, hand).X : 0, edge = _curio is { } there ? there.Left + Math.Min(there.Wide * .16f, 70) : FarthestAlong + Beside;
+        // As near to the marked place as leaves most of the thing in sight.
+        if (hit is { } marked && _curio is { } thing) edge = Math.Clamp(marked.At.X, edge, Math.Max(edge, thing.Left + thing.Wide * .4f));
         float to = Math.Min(FarthestAlong, touches is null ? edge - Beside : edge - reach) - by.Home.X;
         WalkOne(by, 0, to, Goes, At);
         Steps(At, Goes, to);
         At += Goes;
         // Where it is done, on the stage.
         Vector2 work = by.Home + new Vector2(to, 0) + (touches is { } tip ? by.From(Vector2.Zero, doing, tip) : new(Beside, -by.Tall * by.Centimetre * .55f));
-        Work(by, work);
+        Work(by, hit?.At ?? work, hit?.Burst, hit?.Colour);
         Roll(band, bars, work);
         Time.At(At, () =>
         {
@@ -53,7 +56,7 @@ internal sealed partial class CheckScene : StopScene
             danger?.Happens = !stop.IsPassed;
             // What is won is theirs when it has landed in the strip.
             if (!stop.IsPassed || stop.Prize is null) tools.Tally.Decides(stop.IsPassed);
-            Stage.Air.Play(new("sparks", new(work - new Vector2(60, 60), new(120, 120)), BattleStage.Centimetre) { IsBlow = true, Colour = stop.IsPassed ? new("#ffd76a") : new("#ff5a3c") });
+            Stage.Air.Play(new(stop.IsPassed ? "magic" : "smoke", new(work - new Vector2(60, 60), new(120, 120)), BattleStage.Centimetre) { IsBlow = true, IsStruck = true });
         });
         Brings(work);
         Time.Step(At, At + Shown);
@@ -139,7 +142,8 @@ internal sealed partial class CheckScene : StopScene
 
     /// <summary>What they do there, stroke by stroke, and what is heard of it.</summary>
     /// <param name="at">Where it is done.</param>
-    private void Work(Actor by, Vector2 at)
+    /// <param name="burst">What comes off it there at each stroke. None: nothing does.</param>
+    private void Work(Actor by, Vector2 at, string? burst, Color? colour)
     {
         string? sound = _stop.How.Work;
         bool runsOn = sound is not null && Hearing.RunsOn(Tools.Heard?.About(sound)?.Plays);
@@ -193,8 +197,9 @@ internal sealed partial class CheckScene : StopScene
         void Stroked()
         {
             if (sound is not null && !runsOn) Tools.Heard?.Play(sound, loud);
-            Vector2 size = new(150, 110);
-            Stage.Air.Play(new("sparks", new(at - size / 2, size), BattleStage.Centimetre) { Way = -90 });
+            if (burst is null) return;
+            Vector2 size = new(90, 70);
+            Stage.Air.Play(new(burst, new(at - size / 2, size), BattleStage.Centimetre) { IsStruck = true, IsBlow = true, Colour = colour });
         }
     }
 

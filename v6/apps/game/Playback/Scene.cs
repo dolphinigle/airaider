@@ -78,7 +78,14 @@ internal abstract partial class Scene : Control
     protected IEnumerable<int> Places => Enumerable.Range(0, Tools.Squad.Count);
 
     /// <summary>They come from the left to where they stand.</summary>
-    protected void WalkIn() => Walk(-(Places.Max(place => Ours(place).Home.X) + Broad), 0);
+    protected void WalkIn()
+    {
+        float from = -(Places.Max(place => Ours(place).Home.X) + Broad);
+        // From the first picture on: while it gets light nobody stands where they haven't come to yet (D-1103 point 4345).
+        foreach (int place in Places) Ours(place).Position = Ours(place).Home + new Vector2(from, 0);
+        Walk(from, 0);
+    }
+
     /// <summary>They go on to the right until nobody is left on the screen.</summary>
     protected void WalkOut() => Walk(0, BattleStage.Wide - Places.Min(place => Ours(place).Home.X) + Broad);
 

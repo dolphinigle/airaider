@@ -22,6 +22,7 @@ internal sealed class Director
     private readonly BattleStage _stage;
     private readonly IReadOnlyList<string> _madeOf;
     private readonly Moments? _moments;
+    private readonly Missiles _missiles;
     private readonly Timeline _time;
     private readonly FightClock _clock = new();
     private readonly HashSet<Who> _down = [];
@@ -29,9 +30,10 @@ internal sealed class Director
 
     /// <param name="madeOf">What each foe is made of: that flies off when it is struck.</param>
     /// <param name="begins">When on this timeline.</param>
-    public Director(BattleStage stage, BattleRecord record, IReadOnlyList<string> madeOf, Timeline time, double begins, Moments? moments = null)
+    /// <param name="missiles">The pictures of what flies.</param>
+    public Director(BattleStage stage, BattleRecord record, IReadOnlyList<string> madeOf, Timeline time, double begins, Missiles missiles, Moments? moments = null)
     {
-        (_stage, _madeOf, _time, _next, _moments) = (stage, madeOf, time, begins + First, moments);
+        (_stage, _madeOf, _time, _next, _missiles, _moments) = (stage, madeOf, time, begins + First, missiles, moments);
         _clock.Mark(begins, Time.Start);
         foreach (Blow blow in record.Blows) Take(blow);
         _clock.Mark(_next, record.Length);
@@ -145,7 +147,9 @@ internal sealed class Director
     private void Shoot(Actor by, Who[] struck, Sheet.Blow way, Element element, double leaves, double lands)
     {
         Sheet.Flies what = way.Flies ?? new("ball", 1, null, null);
-        if (!Flyer.IsThere(what))
+        if (Flyer.IsThere(what))
+            foreach (Who who in struck) _time.At(lands, () => Place(Flyer.ThereOf(what), _stage[who].PointOf("chest"), HitWide, null, element, isBlow: true));
+        else
             foreach (Who who in struck)
                 for (int number = 0; number < Math.Clamp(what.Count ?? 1, 1, MostAtOnce); number++)
                     Fling(what, element, way.Sheds, by, who, leaves + number * OneAfterTheOther, lands + number * OneAfterTheOther, number);
@@ -160,7 +164,7 @@ internal sealed class Director
         {
             from = by.Pose == "attack" && by.Marks.Poses["attack"].Leaves is { Length: > 0 } hands ? by.OnStage(by.Marks.In("attack", hands[number % hands.Length].At)) : by.Marks.Weapon(by.Pose) is { } weapon ? by.OnStage(weapon.Held.Tip) : by.PointOf("handR");
             to = _stage[who].PointOf("chest") + new Vector2(0, number * 9 * by.Centimetre);
-            _stage.Add(flyer = new(what, element, sheds, by.Centimetre));
+            _stage.Add(flyer = new(what, element, sheds, by.Centimetre, _missiles));
             if (element.Glows is { } glows) Scatter(glows == "flame" ? "embers" : glows, from, 20, by.Centimetre);
         });
         _time.Over(leaves, lands - leaves, share =>

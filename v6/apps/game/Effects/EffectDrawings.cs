@@ -12,7 +12,7 @@ internal static class EffectDrawings
     private const float UsualPlace = 45, MostTimes = 4, LeastTimes = .4f;
     public static readonly StringName Now = "now", Ends = "ends", Shown = "shown";
 
-    private static readonly Shader BitsShader = Load("bits"), PaintedShader = Load("painted"), LightShader = Load("light"), RaysShader = Load("rays"), ArcsShader = Load("arcs"), BurstShader = Load("burst");
+    private static readonly Shader BitsShader = Load("bits"), PaintedShader = Load("painted"), LightShader = Load("light"), RaysShader = Load("rays"), ArcsShader = Load("arcs");
     private static readonly Dictionary<int, ArrayMesh> Quads = [];
     private static readonly Gradient White = new() { Colors = [Colors.White, Colors.White] };
     private static readonly GradientTexture2D Plain = new() { Width = 1, Height = 1, Gradient = White };
@@ -24,7 +24,6 @@ internal static class EffectDrawings
         Shine shine => OfLight(shine, what, colour, seed),
         Rays rays => Flat(RaysShader, what.Place, colour, seed, ("strength", rays.Strength * StrengthOf(what))),
         Arcs arcs => Flat(ArcsShader, Square(what.Place), colour, seed, ("strength", arcs.Strength * StrengthOf(what))),
-        Burst burst => Flat(BurstShader, Square(what.Place), colour, seed, ("pale", what.Pale ?? colour.Lerp(Colors.White, .7f)), ("points", (float)burst.Points), ("ring", burst.Ring), ("lasts", burst.Seconds)),
         _ => throw new ArgumentException($"Nobody draws {part}."),
     };
 

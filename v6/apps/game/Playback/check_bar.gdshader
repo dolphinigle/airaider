@@ -29,6 +29,8 @@ float clouds(vec2 p) {
 	return all + noise(p) * 0.17;
 }
 
+float ridge(vec2 p) { return pow(clamp(1.0 - abs(noise(p)) * 2.6, 0.0, 1.0), 1.2); }
+
 void fragment() {
 	vec2 p = UV * size;
 	float round_ = size.y * 0.5;
@@ -40,17 +42,18 @@ void fragment() {
 	float behind = roll * size.x - p.x;
 	float glow = behind > 0.0 ? exp(-behind * 0.011) * step(0.001, roll) * heat : 0.0;
 	iron = mix(iron, vec3(1.0, 0.45, 0.10) + dent * 0.35, glow * 0.85);
-	// Long tongues that stream along the bar and curl, hottest at its foot.
-	vec2 at = vec2(p.x * 0.016, p.y * 0.05);
-	vec2 curl = vec2(clouds(at * 1.4 + vec2(-TIME * 0.9, TIME * 0.5)), clouds(at * 1.4 + vec2(5.2 - TIME * 1.1, 1.3)));
-	float flame = 0.5 + 1.15 * clouds(at + curl * 1.5 + vec2(-TIME * 1.5, TIME * 0.7)) + (p.y / size.y - 0.5) * 0.28;
-	vec3 fire = mix(vec3(0.80, 0.27, 0.02), vec3(1.0, 0.63, 0.10), smoothstep(0.22, 0.55, flame));
-	fire = mix(fire, vec3(1.0, 0.92, 0.58), smoothstep(0.52, 0.78, flame + flare * 0.35));
+	// Long tongues that stream along the bar: ridges of two layers, bent by a slower one. The colours are measured on the picture.
+	vec2 at = vec2(p.x * 0.015, p.y * 0.105);
+	float bend = clouds(vec2(at.x * 1.3 - TIME * 0.8, at.y * 0.7 + TIME * 0.3));
+	float broad = ridge(vec2(at.x - TIME * 1.5 + bend * 0.5, at.y + bend * 1.7)), fine = ridge(vec2(at.x * 1.9 - TIME * 2.3, at.y * 1.5 + bend * 2.4 + 4.1));
+	float across = p.y / size.y, flame = min(0.62 * broad + 0.38 * fine, 1.0) * 0.95 + (across - 0.5) * 0.22 + flare * 0.12;
+	vec3 fire = mix(vec3(0.84, 0.34, 0.02), vec3(0.98, 0.75, 0.065), smoothstep(0.17, 0.73, flame));
+	fire = mix(fire, vec3(1.0, 0.96, 0.62), smoothstep(0.70, 1.0, flame));
+	float core = (across - 0.5) / 0.28;
+	fire *= 0.80 + 0.34 * exp(-core * core);
 	fire = mix(vec3(dot(fire, vec3(0.3, 0.5, 0.2))) * vec3(0.62, 0.50, 0.20), fire, heat);
-	vec3 seen = mix(iron, fire, step(line * size.x, p.x));
-	// Round like a rod.
-	float across = p.y / size.y;
-	seen *= 0.72 + 0.5 * smoothstep(1.0, 0.25, across);
-	seen += smoothstep(0.30, 0.16, abs(across - 0.24)) * 0.10;
+	// The iron is round like a rod, and a light lies along both.
+	iron *= 0.72 + 0.5 * smoothstep(1.0, 0.25, across);
+	vec3 seen = mix(iron, fire, step(line * size.x, p.x)) + smoothstep(0.30, 0.16, abs(across - 0.24)) * 0.07;
 	COLOR = vec4(seen, smoothstep(0.8, -0.8, out_));
 }

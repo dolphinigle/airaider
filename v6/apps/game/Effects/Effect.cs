@@ -26,6 +26,8 @@ public sealed record Effect(string Kind, Rect2 Place, float Centimetre)
     public float? Way { get; init; }
     /// <summary>The painting it lies on, if what moves is painted there.</summary>
     public OnPainting? On { get; init; }
+    /// <summary>Whatever its kind does all the while comes off at once: something is struck there.</summary>
+    public bool IsStruck { get; init; }
     /// <summary>It is the blow that lands now, so it is shown however much there is already.</summary>
     public bool IsBlow { get; init; }
 }

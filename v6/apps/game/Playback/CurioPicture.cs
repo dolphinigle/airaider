@@ -1,5 +1,6 @@
 using Godot;
 using Misfits.Game.Battle;
+using Misfits.Game.Effects;
 using Misfits.Game.Kit;
 using Misfits.Game.Pictures;
 using Misfits.Quests;
@@ -27,6 +28,8 @@ internal sealed partial class CurioPicture : Node2D
     private readonly Vector2 _size, _stands, _foot;
     private readonly Ground _ground;
     private readonly float _skew;
+    private readonly Marks.Curio? _marks;
+    private readonly EffectPlayer _moves = new();
     private float _done;
 
     /// <param name="isPrize">There is something to win; otherwise it bars the way or threatens.</param>
@@ -42,6 +45,10 @@ internal sealed partial class CurioPicture : Node2D
         // The lowest point of its picture, seen from the middle of its ground: what lies nearer than the line comes towards the player.
         (Position, _foot) = (_stands, _size * new Vector2(.5f - _ground.X, 1 - (measured?.Stand?.Y ?? _ground.Y)));
         _skew = MathF.Tan(Mathf.DegToRad(measured?.Stand?.Skew ?? 0));
+        _marks = Marks.OfCurio(kit.Tables, curio);
+        _moves.Transform = new(new(1, _skew), new(0, 1), Vector2.Zero);
+        AddChild(_moves);
+        Moves(_before, _marks?.Before);
         foreach (Picture one in new[] { _before, _after })
         {
             one.Drawn = scale * sharpness;
@@ -59,7 +66,41 @@ internal sealed partial class CurioPicture : Node2D
     /// <summary>It trembles: how far it is beside its place.</summary>
     public float Shakes { set => Position = _stands + new Vector2(value, 0); }
     /// <summary>1: what it is afterwards.</summary>
-    public float Done { set { _done = value; QueueRedraw(); } }
+    public float Done
+    {
+        set
+        {
+            if (_done < .5f && value >= .5f)
+            {
+                _moves.Clear();
+                Moves(_after, _marks?.After);
+            }
+            _done = value;
+            QueueRedraw();
+        }
+    }
+
+    /// <summary>Where this skill touches it, on the stage, and what comes off it there. None: nobody has marked it.</summary>
+    /// <param name="skill">Its key: "roguery".</param>
+    public (Vector2 At, string? Burst, Color? Colour)? HitOf(string skill)
+    {
+        if (_marks?.Hits?.FirstOrDefault(hit => hit.Skill.Replace(' ', '-').Equals(skill, StringComparison.OrdinalIgnoreCase)) is not { } hit) return null;
+        Vector2 at = LiesOf(_before).Position + new Vector2(hit.X, hit.Y) * LiesOf(_before).Size;
+        return (_stands + at + new Vector2(0, at.X * _skew), hit.Burst, hit.Color is { } colour ? new(colour) : null);
+    }
+
+    /// <summary>What is painted there moves all the while.</summary>
+    private void Moves(Picture picture, Marks.Mark[]? marks)
+    {
+        foreach (Effect one in Marks.On(picture, LiesOf(picture), BattleStage.Centimetre, marks ?? [], isWorking: false)) _moves.Play(one);
+    }
+
+    /// <summary>Where one of its two pictures lies, before it is laid level.</summary>
+    private Rect2 LiesOf(Picture one)
+    {
+        Vector2 size = (Vector2)one.Size * (_size.Y / _before.Size.Y);
+        return new(_foot - new Vector2(size.X / 2, size.Y), size);
+    }
 
     public override void _ExitTree()
     {
@@ -84,8 +125,7 @@ internal sealed partial class CurioPicture : Node2D
         void Print(Picture one, float clear)
         {
             if (clear <= 0 || one.Texture is not { } open) return;
-            Vector2 size = (Vector2)one.Size * (_size.Y / _before.Size.Y);
-            DrawTextureRect(open, new(_foot - new Vector2(size.X / 2, size.Y), size), false, new(1, 1, 1, clear));
+            DrawTextureRect(open, LiesOf(one), false, new(1, 1, 1, clear));
         }
     }
 

@@ -33,8 +33,10 @@ internal sealed class FightOnStage
             _bossBar = new(kit, name);
         }
         Moments? moments = cast is null ? null : new(kit, stage, time, cast.Squad, _bossBar, record, shown => _bars!.Visible = shown, sharpness);
-        _director = new(stage, record, madeOf, time, begins, moments);
         Vitals = new(record);
+        Missiles missiles = new(kit, [.. Vitals.All.Keys.Select(who => stage[who].Marks.Attack?.Flies).OfType<Sheet.Flies>(), new("bomb", null, null, null)], sharpness);
+        stage.AddChild(missiles);
+        _director = new(stage, record, madeOf, time, begins, missiles, moments);
         // First what happens counts, then it is shown.
         _director.Shows += Vitals.Take;
         stage.AddChild(_bars = new(kit, stage, _director, Vitals, record));

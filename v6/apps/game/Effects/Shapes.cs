@@ -3,7 +3,7 @@ using Godot;
 namespace Misfits.Game.Effects;
 
 /// <summary>What a bit looks like. In the order in which they lie on their picture.</summary>
-public enum Shape { Dot, Puff, Puff2, Puff3, Tongue, Leaf, Chip, Shard, Drop, Star, Bubble, Flake, Feather, Curl, Rune, Petal }
+public enum Shape { Dot, Puff, Puff2, Puff3, Tongue, Leaf, Chip, Shard, Drop, Star, Bubble, Flake, Feather, Curl, Rune, Petal, Zed, Note, Heart, Coin }
 
 /// <summary>
 /// The bits' shapes and the noise, made by the game itself while it starts: small, soft and always the same. Each shape fills half of its cell, so that there is
@@ -11,7 +11,7 @@ public enum Shape { Dot, Puff, Puff2, Puff3, Tongue, Leaf, Chip, Shard, Drop, St
 /// </summary>
 internal static class Shapes
 {
-    public const int Across = 8, Down = 2;
+    public const int Across = 8, Down = 3;
     private const int Cell = 128, NoiseWide = 256;
 
     /// <summary>Red: the body; green: how hot; blue: what is eaten first; alpha: the light round it.</summary>
@@ -76,6 +76,12 @@ internal static class Shapes
                 return (Math.Max(Edge(.07f - arm) * Edge(1 - r), Edge(.05f - twig) * Edge(r - .5f) * Edge(.85f - r)), 0);
             case Shape.Curl: return (Edge(.14f - MathF.Abs(r - .7f)) * (a is > -2.2f and < 2.4f ? 1 : 0), 0);
             case Shape.Rune: return (Math.Max(Edge(.09f - MathF.Abs(x)) * Edge(1 - MathF.Abs(y)), Edge(.09f - MathF.Abs(x + MathF.Abs(y + .1f) - .55f)) * Edge(.55f - MathF.Abs(y + .1f))), 0);
+            case Shape.Zed: return (MathF.Abs(x) < .6f && MathF.Abs(y) < .75f ? Edge(MathF.Max(MathF.Max(.13f - MathF.Abs(y + .6f), .13f - MathF.Abs(y - .6f)), .13f - MathF.Abs(x * .78f + y * .62f))) : 0, 0);
+            case Shape.Note: return (Math.Max(Edge(1 - MathF.Sqrt((x + .22f) * (x + .22f) / .1f + (y - .6f) * (y - .6f) / .055f)), Math.Max(Edge(.06f - MathF.Abs(x - .06f)) * Edge(.62f - y) * Edge(y + .85f), Edge(.1f - MathF.Abs(y + .68f - (x - .06f) * .6f)) * Edge(x - .04f) * Edge(.55f - x))), 0);
+            case Shape.Heart:
+                float across = x * 1.25f, high = -y * 1.2f + .1f, round = across * across + high * high - .6f;
+                return (Edge(-(round * round * round - across * across * high * high * high)), Edge(.14f - MathF.Sqrt((x + .3f) * (x + .3f) + (y + .3f) * (y + .3f))));
+            case Shape.Coin: return (Edge(.72f - r), Edge(.09f - MathF.Abs(r - .5f)));
             default: return (Soft(1 - r, .5f), Soft(.55f - r, .5f));
         }
     }

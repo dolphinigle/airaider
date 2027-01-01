@@ -11,7 +11,7 @@ namespace Misfits.Game.Playback;
 /// <summary>What lies over the top of every scene: what lies on the quest, its name and its way, and how it is played (picture midquest-1; its measures: v6-midquest-measures.md).</summary>
 internal sealed partial class PlayHead : Control
 {
-    private const float Edge = 22, Middle = 49, PieceDown = 124, TitleDown = 38, PlaceDown = 66, RailDown = 68;
+    private const float Edge = 22, Middle = 49, PieceDown = 124, PieceAlone = 48, TitleDown = 38, PlaceDown = 66, RailDown = 68;
     private const int Outline = 9;
     private readonly string _title, _place;
     private readonly Pace _pace;
@@ -76,7 +76,8 @@ internal sealed partial class PlayHead : Control
         DrawTextureRect(Shade, new(0, 0, Size.X, 210), false);
         Write(_title, Weight.Heavy, TextSize.Title, TitleDown, Colours.OnDark, HorizontalAlignment.Center);
         if (_title != _place) Write(_place, Weight.Bold, TextSize.Strong, PlaceDown, Colours.Gilt, HorizontalAlignment.Center);
-        if (_piece is { Title: not "" } piece) Write($"♪ {piece.Title}  {piece.Artist}", Weight.Bold, TextSize.Small, PieceDown, Colours.OnDark, HorizontalAlignment.Left);
+        // Under the signs, or in their place: at home the cards of what was learned begin right below.
+        if (_piece is { Title: not "" } piece) Write($"♪ {piece.Title}  {piece.Artist}", Weight.Bold, TextSize.Small, _signs.Visible ? PieceDown : PieceAlone, Colours.OnDark, HorizontalAlignment.Left);
     }
 
     private static readonly GradientTexture2D Shade = new() { Width = 8, Height = 128, FillFrom = Vector2.Zero, FillTo = new(0, 1), Gradient = new() { Colors = [new(.05f, .03f, .08f, .62f), new(.05f, .03f, .08f, 0)], Offsets = [0, 1] } };

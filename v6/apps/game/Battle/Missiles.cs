@@ -1,39 +1,67 @@
 using Godot;
+using Misfits.Game.Kit;
+using Misfits.Game.Pictures;
 
 namespace Misfits.Game.Battle;
 
-/// <summary>What is thrown by hand, drawn with a few strokes: it crosses the stage in a third of a second. In centimetres, lying to the right, round its middle.</summary>
-internal static class Missiles
+/// <summary>
+/// What is shot or thrown as a thing: an arrow, a knife, a bottle. Each is a small drawn picture that lies level and points to the right (assets
+/// quest-ui/flying, E-0792). They are held from the beginning of the fight, so that none comes late. Magic has no picture: it is light and particles.
+/// </summary>
+internal sealed partial class Missiles : Node
 {
-    private static readonly Color Ink = new("#1a1210"), Steel = new("#c9ccd0"), Dull = new("#8b8f96"), Wood = new("#8a5a34"), Stone = new("#8d8478"), Glass = new("#7fb59a"), Cork = new("#c59a63"), Iron = new("#3c3a40"), Spark = new("#ffb648"), Paper = new("#f3ead6");
+    private static readonly string[] Creatures = ["bird", "wolf"];
+    private readonly Dictionary<string, Picture> _pictures = [];
 
-    /// <param name="Colour">None: the one the sheet names.</param>
-    private sealed record Part(Color? Colour, Vector2[] Corners);
+    /// <summary>A drawn thing: how long it is in centimetres, whether it turns over as it flies, and whether it is pale and takes the colour of its magic.</summary>
+    internal sealed record Thing(float Long, bool Tumbles = true, bool IsPale = false);
 
-    private static readonly Dictionary<string, Part[]> Of = new()
+    private static readonly Dictionary<string, Thing> Things = new()
     {
-        ["axe"] = [new(Wood, Box(-24, -1.8f, 22, 1.8f)), new(Steel, [new(9, -2), new(7, -14), new(15, -17), new(23, -13), new(20, -2)]), new(Dull, [new(10, 2), new(12, 7), new(18, 7), new(19, 2)])],
-        ["knife"] = [new(Wood, Box(-15, -2, -3, 2)), new(Steel, [new(-3, -3), new(12, -2), new(19, 0), new(12, 2), new(-3, 3)])],
-        ["stone"] = [new(Stone, [new(-9, -4), new(-3, -9), new(7, -7), new(10, 1), new(4, 8), new(-6, 7)])],
-        ["thing"] = [new(null, [new(-9, -6), new(1, -9), new(9, -5), new(8, 6), new(-2, 9), new(-9, 4)])],
-        ["bottle"] = [new(Glass, [new(-11, -6), new(4, -6), new(8, -2.4f), new(14, -2.4f), new(14, 2.4f), new(8, 2.4f), new(4, 6), new(-11, 6)]), new(Cork, Box(14, -2, 17, 2))],
-        ["bomb"] = [new(Iron, Round(10, 10)), new(Wood, Box(9, -1.5f, 15, 1.5f)), new(Spark, Round(3, 3, 17))],
-        ["disc"] = [new(null, Round(15, 15)), new(Dull, Round(5, 5))],
-        ["star"] = [new(Steel, [.. Enumerable.Range(0, 8).Select(corner => Vector2.FromAngle(corner * Mathf.Pi / 4) * (corner % 2 == 0 ? 12 : 4))])],
-        ["card"] = [new(Paper, Box(-8, -5.5f, 8, 5.5f))],
+        ["arrow"] = new(74, Tumbles: false),
+        ["bolt"] = new(46, Tumbles: false),
+        ["bullet"] = new(13, Tumbles: false),
+        ["spear"] = new(168, Tumbles: false),
+        ["knife"] = new(36),
+        ["star"] = new(22),
+        ["axe"] = new(62),
+        ["hammer"] = new(58),
+        ["disc"] = new(40),
+        ["plate"] = new(36),
+        ["stone"] = new(26),
+        ["card"] = new(20),
+        ["bottle"] = new(32),
+        ["bomb"] = new(32),
+        ["net"] = new(84),
+        ["egg"] = new(16),
+        ["pan"] = new(52),
+        ["apple"] = new(18),
+        ["boot"] = new(36),
+        ["hand"] = new(72, Tumbles: false, IsPale: true),
+        ["bird"] = new(78, Tumbles: false, IsPale: true),
+        ["wolf"] = new(128, Tumbles: false, IsPale: true),
     };
 
-    /// <param name="own">What the sheet says it is coloured.</param>
-    public static void Draw(CanvasItem on, string what, float centimetre, Color own)
+    /// <param name="all">Everything that may fly in this fight.</param>
+    public Missiles(KitTools kit, IEnumerable<Sheet.Flies> all, float sharpness)
     {
-        Part[] parts = Of.GetValueOrDefault(what) ?? Of["thing"];
-        Vector2[][] shapes = [.. parts.Select(part => part.Corners.Select(corner => corner * centimetre).ToArray())];
-        // First all outlines, so that no part has a line across another.
-        foreach (Vector2[] shape in shapes) on.DrawPolyline([.. shape, shape[0], shape[1]], Ink, 3.4f * centimetre, antialiased: true);
-        foreach ((Part part, Vector2[] shape) in parts.Zip(shapes)) on.DrawColoredPolygon(shape, part.Colour ?? own);
+        foreach (string name in all.SelectMany(what => what.What == "creature" ? Creatures : NameOf(what) is { } one ? [one] : []).Distinct())
+            _pictures[name] = kit.Pictures.Show($"quest-ui/flying/{name}", sharpness * .6f);
     }
 
-    private static Vector2[] Box(float left, float top, float right, float bottom) => [new(left, top), new(right, top), new(right, bottom), new(left, bottom)];
+    public override void _ExitTree()
+    {
+        foreach (Picture one in _pictures.Values) one.Dispose();
+    }
 
-    private static Vector2[] Round(float wide, float high, float at = 0) => [.. Enumerable.Range(0, 16).Select(corner => new Vector2(MathF.Cos(corner * MathF.Tau / 16) * wide + at, MathF.Sin(corner * MathF.Tau / 16) * high))];
+    /// <summary>None: it is magic.</summary>
+    public (Picture Picture, Thing Thing)? Of(Sheet.Flies what) => NameOf(what) is { } name && _pictures.GetValueOrDefault(name) is { } picture ? (picture, Things[name]) : null;
+
+    private static string? NameOf(Sheet.Flies what) => what.What switch
+    {
+        "creature" => Creatures[Random.Shared.Next(Creatures.Length)],
+        // The sheet only says that it is a thing, and its colour.
+        "thing" => what.Colour is null ? "stone" : new Color(what.Colour) is var colour && colour.S < .25f ? colour.V > .7f ? "egg" : "pan" : colour.H is < .04f or > .93f && colour.S > .6f ? "apple" : "boot",
+        var word => Things.ContainsKey(word) ? word : null,
+    };
 }

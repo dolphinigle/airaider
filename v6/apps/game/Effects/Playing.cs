@@ -7,6 +7,7 @@ public sealed class Playing
 {
     // What fades in and out does so in this time. Bits that are on their way may still end theirs.
     private const float Fades = .35f;
+    private const int LeastStruck = 9;
     private readonly List<Drawing> _drawings = [];
     private readonly Effect _what;
     private readonly float _lasts;
@@ -24,18 +25,19 @@ public sealed class Playing
         Look look = Looks.Of[what.Kind];
         Color colour = what.Colour ?? new(look.Colour);
         Part[] parts = look.For(what);
+        if (what.IsStruck) parts = [.. parts.Select(part => part is Bits { IsBurst: false } bits ? bits with { IsBurst = true, Many = Math.Max(LeastStruck, bits.Many * bits.Life.Y * .5f), Speed = bits.Speed + new Vector2(10, 40), From = null } : part)];
         foreach (Part part in parts)
         {
             Node2D drawing = EffectDrawings.Of(part, what, colour, seed);
             _drawings.Add(new(drawing, (ShaderMaterial)drawing.Material, part is Bits));
-            _lasts = Math.Max(_lasts, part switch { Bits bits => bits.Life.Y, Burst burst => burst.Seconds, _ => Fades });
+            _lasts = Math.Max(_lasts, part switch { Bits bits => bits.Life.Y, _ => Fades });
             Bits += part is Bits some ? EffectDrawings.CountOf(some, what) : 0;
             (part is Painted ? ground : air).AddChild(drawing);
             // The trembling air is a whole piece of the painting: under what else moves there.
             if (part is Painted { IsAll: true }) ground.MoveChild(drawing, 0);
         }
         // What only bursts, and what goes with a burst, is over by itself.
-        _isBurst = Array.Exists(parts, part => part is Burst) || Array.TrueForAll(parts, part => part is Bits { IsBurst: true });
+        _isBurst = Array.Exists(parts, part => part is Bits { IsBurst: true });
         if (_isBurst) _ends = now + EffectDrawings.BurstWithin;
         else if (what.For is { } seconds) _ends = now + seconds;
         Show(now);

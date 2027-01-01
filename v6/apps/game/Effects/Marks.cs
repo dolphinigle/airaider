@@ -9,11 +9,18 @@ internal static class Marks
     /// <summary>As it stands in the file: middle and size in shares of the picture.</summary>
     internal sealed record Mark(string Kind, float X, float Y, float W, float H, float[]? Start, string? Color, int? Strength, string? When, string? Light, string? Layer);
     private sealed record Room(Mark[] Effects);
-    private sealed record Rooms(Dictionary<string, Room?> rooms);
+    /// <param name="Before">What moves on it until somebody has done with it, and after that.</param>
+    internal sealed record Curio(Mark[]? Before, Mark[]? After, Hit[]? Hits);
+    /// <summary>Where a skill touches it, and what comes off there. None: nothing does.</summary>
+    /// <param name="Skill">"Roguery".</param>
+    internal sealed record Hit(string Skill, float X, float Y, string? Burst, string? Color);
+    private sealed record Rooms(Dictionary<string, Room?> rooms, Dictionary<string, Curio>? curios);
 
     /// <param name="table">"places/fort/effects" or "places/quests/effects".</param>
     /// <param name="room">The name of its picture, without its folder.</param>
     public static IReadOnlyList<Mark> Of(Tables tables, string table, string room) => tables.Read<Rooms>(table).rooms.GetValueOrDefault(room)?.Effects ?? [];
+
+    public static Curio? OfCurio(Tables tables, string curio) => tables.Read<Rooms>("places/quests/effects").curios?.GetValueOrDefault(curio);
 
     /// <param name="lies">Where the picture lies.</param>
     /// <param name="isWorking">Somebody is at work there, so what only then burns burns.</param>
