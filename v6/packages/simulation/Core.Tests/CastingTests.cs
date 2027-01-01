@@ -56,6 +56,26 @@ public sealed class CastingTests
         Assert.False(_game.Reading.Holds(cooksDeed, Cast.Nobody));
     }
 
+    [Fact]
+    public void WhoeverIsSpokenOfIsLookedFor()
+    {
+        Assert.Equal([Game.Ann, Game.Ben], _game.Reading.WhoeverFits([new HasSkill(A, "cooking")], Cast.Nobody).Select(cast => cast.Who(A)));
+        Condition did = new Told(nameof(DeedDone), [new("Unit", Comparison.StandsAt, A)]);
+        // Whom the fact names is nobody else.
+        Assert.Equal(Game.Ann, _game.Reading.WhoeverFits([did, new HasSkill(A, "cooking")], Cast.Of(new DeedDone(Game.Ann, "cooking", 1, true))).Single().Who(A));
+        Assert.Empty(_game.Reading.WhoeverFits([did, new HasSkill(A, "cooking")], Cast.Of(new DeedDone(Game.Cid, "smithing", 1, true))));
+    }
+
+    [Fact]
+    public void ConditionsSayWhichFactsTheyWaitFor()
+    {
+        Condition did = new Told(nameof(DeedDone), []), left = new Told(nameof(UnitLeft), []);
+        Seq<Condition> either = [new AnyOf([did, left])], orRich = [new AnyOf([did, new IsRich()])];
+        Assert.Equal([nameof(DeedDone), nameof(UnitLeft)], either.AwaitedFacts());
+        Assert.Equal([nameof(DeedDone)], orRich.AwaitedFacts());
+        Assert.Equal((true, false, false), (either.NeedAFact(), orRich.NeedAFact(), new Seq<Condition>([new IsRich()]).NeedAFact()));
+    }
+
     [Theory]
     [InlineData("""{"deed.passed":true}""", true)]
     [InlineData("""{"deed.foes":{"atLeast":4}}""", false)]

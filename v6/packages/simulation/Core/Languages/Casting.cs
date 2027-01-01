@@ -38,6 +38,21 @@ public static class Casting
         return Fill(reading, rest, start, empty, 0);
     }
 
+    /// <summary>Every cast for which all conditions hold, whoever it is they speak of: nobody has to be told who is asked for.</summary>
+    public static IEnumerable<Cast> WhoeverFits(this Reading reading, Seq<Condition> all, Cast start) =>
+        reading.Casts(all, start, all.SelectMany(condition => condition.Roles).DistinctBy(role => role.Name).ToSeq());
+
+    /// <summary>The facts by which they can come true.</summary>
+    public static IEnumerable<string> AwaitedFacts(this Seq<Condition> all) => all.SelectMany(condition => condition switch
+    {
+        Told told => [told.Fact],
+        AnyOf any => any.These.AwaitedFacts(),
+        _ => [],
+    }).Distinct();
+
+    /// <summary>As things merely stand they are never so: one of them must be told.</summary>
+    public static bool NeedAFact(this Seq<Condition> all) => all.Any(condition => condition is Told || condition is AnyOf any && any.These.All(one => one is Told));
+
     private static IEnumerable<Cast> Fill(Reading reading, List<Condition> conditions, Cast cast, Seq<IRole> open, int next)
     {
         // Each condition is asked as soon as everybody it speaks of is there.

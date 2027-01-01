@@ -46,7 +46,7 @@ It listens to everything and remembers what will be told: this week in the repor
 
 **Table `Tellings`, by kind of small news, and by kind of engraving (`large`, `advert`, `news`):** which were already used. All are used once before one comes again.
 
-**Part `Goals`:** the list of up to five active; the cards that opened already; those waiting to open. **Table `Steps`:** goal and step → done. It begins with what the player's `Profile` brought along (part 12).
+**Part `Goals`:** the up to five followed; whose card's moment has come, and whose card has opened; which families have opened. A moment that comes before its goal is open is remembered, so the card opens when its turn comes *(Claude's)*. It says too whether a company has begun: what the founding tells is heard, and not counted. **Table `Steps`,** by goal: the names of the steps done. It begins with what the player's `Profile` brought along (part 12).
 
 **The report itself is not kept a second time:** it is the last row of `Weeks`.
 
@@ -66,7 +66,8 @@ Reading a paper or a report changes nothing in the game. "New" marks in the Jour
 | `CloseWeek(change)` | the report, the year's sums | Week |
 | `Print(change)` | the new week's paper | Week |
 | `OpenAGoal(change)` | at most one card | Week |
-| `Report(week)`, `Paper(week)`, `YearPage(year)`, `GoalsNow` | views' values | Views |
+| `BeginGoals(change, steps done before)` | a company begins with "The first quest" followed; from now on deeds count | NewGame |
+| `Report(week)`, `Paper(week)`, `YearPage(year)`; `OpenGoals`, `FollowedGoals`, `StepsDone(goal)` | views' values | Views |
 | `MemoriesOf(unit)` | theirs with line, second line, rarity and picture made ready, the oldest first; years and filters are the screen's | Views |
 | `GreatestOf(unit)` | the twelve rarest, Epic and up | Views, the twenty years' epithet |
 | `RememberInWords(change, unit, text, rarity)` | writes down what no kind covers | the AI's talk, later |

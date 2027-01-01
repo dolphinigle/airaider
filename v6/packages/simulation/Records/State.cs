@@ -11,4 +11,7 @@ internal static class RecordState
     /// <summary>Only of the year that runs: at its end they become awards.</summary>
     public static readonly TablePen<Id<Unit>, DoneInYear> ThisYear = new("done-this-year", 1);
     public static readonly TablePen<int, AwardsGiven> Awards = new("awards", 1);
+    public static readonly Pen<GoalsHere> Goals = new("goals", 1, new(Counting.NotYet, Followed: [], Called: [], Shown: [], Families: []));
+    /// <summary>It begins with what the player did in earlier companies.</summary>
+    public static readonly TablePen<Key<Goal>, StepsDone> Steps = new("goal-steps", 1);
 }

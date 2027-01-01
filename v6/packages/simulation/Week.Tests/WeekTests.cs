@@ -66,8 +66,8 @@ public sealed class WeekTests
     /// <summary>What a faction thinks of us hangs on the quest too.</summary>
     private static bool IsOfFactions(Fact fact) => fact.GetType().Assembly == typeof(FactionsModule).Assembly;
 
-    /// <summary>Nor does who earned a name, and which.</summary>
-    private static bool IsAnEpithet(Fact fact) => fact is EpithetEarned or CollectionGrew { Collection: Measure.Epithets };
+    /// <summary>Nor does who earned a name, and which, and what it wins the fort.</summary>
+    private static bool IsAnEpithet(Fact fact) => fact is EpithetEarned or DecorationWon or CollectionGrew { Collection: Measure.Epithets };
 
     /// <summary>
     /// Nor do the moods it brings. They weigh whole points, so the rest must be as foreseen, unless only a part of all is left. And who is under a cover takes a number, which the

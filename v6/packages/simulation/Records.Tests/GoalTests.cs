@@ -80,6 +80,5 @@ public sealed class GoalTests
 
     private static bool IsDone(TestGame game, string goal, string step, Fact? told = null) => IsDone(game.Now, game.Now.Def(new Key<Goal>(goal)).Steps.Single(one => one.Name == step), told);
 
-    private static bool IsDone(Reading reading, GoalStep step, Fact? told) =>
-        reading.Casts(step.When, told is null ? Cast.Nobody : Cast.Of(told), step.When.Any(one => one is StandingIs) ? [UnitsModule.A] : []).Any();
+    private static bool IsDone(Reading reading, GoalStep step, Fact? told) => reading.WhoeverFits(step.When, told is null ? Cast.Nobody : Cast.Of(told)).Any();
 }

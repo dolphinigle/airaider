@@ -1,4 +1,9 @@
 {
   "and": "{first} and {last}",
-  "comma": "{first}, {more}"
+  "comma": "{first}, {more}",
+  "goal-done": "This goal is done already",
+  "goal-followed": "You follow this goal already",
+  "goal-not-followed": "You don't follow this goal",
+  "goal-not-open": "This goal isn't open yet",
+  "goals-full": "You can follow {most} goals at a time"
 }

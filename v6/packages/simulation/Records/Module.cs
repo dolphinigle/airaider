@@ -1,4 +1,6 @@
 using Misfits.Core;
+using Misfits.Epithets;
+using Misfits.Fort;
 using Misfits.Retirement;
 using Misfits.Units;
 
@@ -14,16 +16,37 @@ public sealed class RecordsModule : Module
         Awards.EndYear(change);
     });
 
+    /// <summary>When the newspaper of the new week is printed.</summary>
+    public static readonly Step OpenAGoal = new("a goal's card opens", Following.OpenACard);
+
     public override void Add(Registry to)
     {
-        to.Content<GoalFamily>("records/goal-families");
-        to.Content<Goal>("records/goals");
         to.Content<NewsKind>("records/news-kinds");
         to.Content<News>("records/news");
-        to.Condition<NotYet>((_, _, _) => false);
         ContentRules.Add(to);
         AddMemories(to);
         AddYear(to);
+        AddGoals(to);
+    }
+
+    private static void AddGoals(Registry to)
+    {
+        to.Content<GoalFamily>("records/goal-families");
+        to.Content<Goal>("records/goals");
+        to.Condition<NotYet>((_, _, _) => false);
+        to.Part(RecordState.Goals.Part);
+        to.Part(RecordState.Steps.Table);
+        to.Fact<StepDone>();
+        to.Fact<GoalDone>();
+        to.Fact<GoalOpened>();
+        Following.Add(to);
+        to.HearEvery(Waiting.Hear);
+        to.CloseUp(Waiting.Look);
+        // The first who ever does a deed wins the fort something for it, like a goal.
+        to.Hear<EpithetEarned>((change, earned) =>
+        {
+            if (earned.IsFirst && change.Now.Def(earned.Epithet).Wins is { } decoration) change.Win(decoration);
+        });
     }
 
     private static void AddYear(Registry to)

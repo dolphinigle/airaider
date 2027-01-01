@@ -2,6 +2,7 @@ using Misfits.Core;
 using Misfits.Factions;
 using Misfits.Fort;
 using Misfits.Quests;
+using Misfits.Records;
 using Misfits.Stock;
 using Misfits.Units;
 
@@ -34,6 +35,7 @@ internal sealed class FirstCompany : Module
             Skill best = fights[change.Dice("the first merc's skill").Below(fights.Length)];
             Come(new SkillLean(Surely, best.Key, Well));
             for (int companion = 0; companion < Companions; companion++) Come();
+            change.BeginGoals([]);
 
             void Come(params Seq<Lean> leans) => change.Join(change.Make(new(Standing.Merc, Line.Of("session/founded")) { WeKnowTheRest = true, Leans = leans }), Standing.Merc, Arrival.Start);
         }, throwsDice: true);

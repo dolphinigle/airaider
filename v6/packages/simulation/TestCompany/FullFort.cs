@@ -12,6 +12,7 @@ using Misfits.Modules;
 using Misfits.Needs;
 using Misfits.Prestige;
 using Misfits.Quests;
+using Misfits.Records;
 using Misfits.Relics;
 using Misfits.Retirement;
 using Misfits.Stock;
@@ -55,6 +56,8 @@ public static class FullFort
         FillTheBoard(game);
         BecomeFamous(game);
         NewsMovesMuch(game);
+        // Nothing is done yet, so every step is still looked for.
+        game.Do(change => change.BeginGoals([]));
         return game;
     }
 
