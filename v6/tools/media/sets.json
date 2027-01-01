@@ -117,6 +117,7 @@
     { "set": "sound", "group": "sound", "from": [
       { "folder": "assets/sound", "files": "(.+)\\.ogg", "key": "sound/$1" },
       { "folder": "assets/quest-ui/titles/sound", "files": "(.+)\\.ogg", "key": "sound/title/$1" },
+      { "folder": "assets/quest-ui/check", "files": "(.+)\\.ogg", "key": "sound/check/$1" },
       { "folder": "assets/apps/game/sound/audio", "files": "((?!bed-).+)\\.ogg", "key": "sound/game/$1" }
     ] },
     { "set": "music", "group": "music", "from": [

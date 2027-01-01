@@ -135,6 +135,14 @@ internal sealed partial class BattleStage : Control
     public Actor this[Who who] => _actors[who];
     public Vector2 Shake { set => _all.Position = value; }
 
+    /// <summary>One looks at it from nearer, and it may shake.</summary>
+    /// <param name="large">1: as it is.</param>
+    /// <param name="about">This place stays where it is.</param>
+    public void Look(float large, Vector2 about, Vector2 shaken) => _all.Transform = new(0, new(large, large), 0, about * (1 - large) + shaken);
+
+    /// <summary>It lies over everybody, and goes with the stage.</summary>
+    public void AddOver(Node2D drawing) => _all.AddChild(drawing);
+
     /// <summary>A place on the stage, on the page it is seen on.</summary>
     public Vector2 OnPage(Vector2 at) => _all.Transform * at;
 

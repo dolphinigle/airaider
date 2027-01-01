@@ -56,6 +56,8 @@ public sealed record ConditionOnNotice(Key<QuestCondition> What, Line Name, Line
 {
     /// <summary>What it changes, by the rules.</summary>
     public required Seq<ChangeOnNotice> Changes { get; init; }
+    /// <summary>The country on which it lies. None: it lies on something else.</summary>
+    public Key<Country>? Country { get; init; }
 }
 
 public enum Changed { FoeHp, StartHp, Reward, Gold, Favour }
@@ -93,7 +95,7 @@ public static class QuestBoards
             quest.Origin == Origin.AtHome ? null : place.Point, quest.Weather, quest.LastWeek - reading.Week() + 1,
             Enemy(reading, quest, place, enemy), quest.Mods.Select(mod => new Named<FoeMod>(mod, reading.NameOf(mod))).ToSeq(), quest.Rooms.Select(room => Stop(reading, room)).ToSeq(),
             quest.Rooms.OfType<FightRoom>().Aggregate(treasure?.Gold ?? Amount.Zero, (sum, fight) => sum + fight.Gold), (treasure?.Loot ?? []).Select(loot => LootView.Of(reading, loot)).ToSeq(),
-            quest.Conditions.Select(on => Condition(reading, on)).ToSeq(), Room(reading, place, quest.Rooms[0]), isPlanned ? plan.Squad.Select(goer => goer.Unit).ToSeq() : [])
+            quest.Conditions.Select(on => Condition(reading, quest, on)).ToSeq(), Room(reading, place, quest.Rooms[0]), isPlanned ? plan.Squad.Select(goer => goer.Unit).ToSeq() : [])
         {
             Client = quest.Client is { } client && reading.Defs<Faction>().FirstOrDefault(one => one.Country == client.Country) is { } faction ? new(faction.Key, reading.NameOf(faction.Country), faction.Cloth) : null,
             IsReady = isPlanned && reading.IsSquadReady(),
@@ -112,12 +114,13 @@ public static class QuestBoards
     private static RoomOnNotice Room(Reading reading, Place place, QuestRoom room) =>
         new(room.Where.OfPlace is { } own ? $"{place.Picture}-{own}" : null, room.Where.OfFort is { } building ? (building, reading.Standing(building)?.Tier ?? 1) : null);
 
-    internal static ConditionOnNotice Condition(Reading reading, OnCard on)
+    internal static ConditionOnNotice Condition(Reading reading, Quest quest, OnCard on)
     {
         QuestCondition rules = reading.Def(on.What);
         (Changed What, Share By)[] all = [(Changed.FoeHp, rules.FoeHp), (Changed.StartHp, rules.StartHp), (Changed.Reward, rules.Reward), (Changed.Gold, rules.Gold)];
         return new(on.What, reading.NameOf(on.What), reading.WordOf(on.What, "about"), on.Favour)
         {
+            Country = rules.On == LiesOn.Country ? reading.Def(quest.Place).Country : null,
             Changes = [.. all.Where(one => one.By != Share.None).Select(one => new ChangeOnNotice(one.What, one.By)), .. rules.PaysFavour ? [new ChangeOnNotice(Changed.Favour, Share.None)] : Array.Empty<ChangeOnNotice>()],
         };
     }

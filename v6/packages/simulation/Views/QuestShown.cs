@@ -32,7 +32,7 @@ public static class QuestShown
             Route = left.Quest.Rooms.Select(room => QuestBoards.Stop(before, room)).ToSeq(),
             Prizes = left.Quest.Rooms.Index().SelectMany(room => Prizes(before, room.Item).Select(loot => new PrizeView(room.Index, loot))).ToSeq(),
             Mods = left.Quest.Mods.Select(mod => Mod(before, mod)).ToSeq(),
-            Conditions = left.Quest.Conditions.Select(on => QuestBoards.Condition(before, on)).ToSeq(),
+            Conditions = left.Quest.Conditions.Select(on => QuestBoards.Condition(before, left.Quest, on)).ToSeq(),
             Walks = before.Retrace(left, facts),
             Foes = before.NameOf(place.Enemy),
         };

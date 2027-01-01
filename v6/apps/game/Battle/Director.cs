@@ -17,11 +17,10 @@ internal sealed class Director
     /// <summary>The next one winds up while the last one still goes back (D-1103 point 4350).</summary>
     private const float GoesOn = .4f;
     // Centimetres.
-    private const float Overlap = 10, Nearest = 88, HitWide = 95, ShotSteps = 14;
+    private const float HitWide = 95, ShotSteps = 14;
     // Degrees.
     private const float Lifts = 12;
     private const int MostAtOnce = 5;
-    private static readonly string[] Limbs = ["handR", "handL", "footR", "footL", "head"];
     private static readonly HashSet<string> FromAfar = ["shoot", "throw", "cast", "breathe", "sound", "creature"];
 
     private readonly BattleStage _stage;
@@ -33,6 +32,8 @@ internal sealed class Director
     private readonly HashSet<Who> _down = [];
     /// <summary>When the next blow may begin, and when the last one had done its work: what it brings about is seen then.</summary>
     private double _next, _done;
+    /// <summary>When each is back in their place: nobody begins anew before.</summary>
+    private readonly Dictionary<Who, double> _back = [];
 
     /// <param name="madeOf">What each foe is made of: that flies off when it is struck.</param>
     /// <param name="begins">When on this timeline.</param>
@@ -60,6 +61,7 @@ internal sealed class Director
     {
         // What only happens to somebody, and nobody moves for it, is seen with the blow before it.
         if (blow is Healed or Shielded or StruckBack or Ticked or ModBroken or ClockStarted) Tell(_done, ShownPart.Lands, blow);
+        if (blow is Acted { By: var acts }) _next = Math.Max(_next, _back.GetValueOrDefault(acts));
         switch (blow)
         {
             case Acted { Struck.Count: > 0 } acted: Strike(acted); break;
@@ -88,7 +90,7 @@ internal sealed class Director
         Actor first = _stage[struck[0]];
         double begins = _next, strikes = begins + WindUp, lands = strikes + (isShot ? FlightOf(way, by, first) : Strikes * .6f);
 
-        Vector2 stands = isShot ? by.Home + new Vector2(Forward(by) * ShotSteps * by.Centimetre, 0) : Reaching(by, first);
+        Vector2 stands = isShot ? by.Home + new Vector2(Reach.Forward(by) * ShotSteps * by.Centimetre, 0) : Reach.Reaching(by, first);
         Tell(begins, ShownPart.Begins, acted);
         Tell(strikes, ShownPart.Leaves, acted);
         _clock.Mark(strikes, acted.At);
@@ -105,10 +107,10 @@ internal sealed class Director
             Smoulder(by, "attack", element, held + .2f);
         });
         // What is shot arrives at whom it strikes from the side it comes from.
-        Vector2 end = Striking(by, stands);
-        Func<Actor, Vector2> strikesAt = isShot ? one => Inside(one, by.PointOf("chest")) : one => Inside(one, end);
+        Vector2 end = Reach.Striking(by, stands);
+        Func<Actor, Vector2> strikesAt = isShot ? one => Reach.Inside(one, by.PointOf("chest")) : one => Reach.Inside(one, end);
         if (isShot) Shoot(by, struck, way, element, strikes, lands);
-        else Sweep(by, stands, way, element, isGreat, strikes, held);
+        else Sweep(by, stands, way, element, acted.Struck.Max(one => one.Force), strikes);
         for (int number = 0; number < struck.Length; number++)
         {
             Hit(acted.Struck[number], by, element, lands + number * AfterEach, held, strikesAt);
@@ -124,32 +126,33 @@ internal sealed class Director
             by.Position = stands.Lerp(by.Home, Curves.Lands(share));
         });
         Tell(after + Back * GoesOn, ShownPart.Ends, acted);
-        (_done, _next) = (after, after + Back * GoesOn);
+        (_done, _next, _back[acted.By]) = (after, after + Back * GoesOn, after + Back);
     }
 
     /// <summary>What the weapon leaves in the air.</summary>
-    private void Sweep(Actor by, Vector2 stands, Sheet.Blow way, Element element, bool isGreat, double strikes, float held)
+    private void Sweep(Actor by, Vector2 stands, Sheet.Blow way, Element element, Force force, double strikes)
     {
         Trail? trail = null;
-        // A sweep hangs in the air while the blow is held; the gleam of a thrust is gone at once.
+        // It is gone almost at once: a heavy blow's is wider and stays a little longer, a light one's is barely seen.
         bool isSweep = way.Way != "thrust" && by.Marks.Sweep() is { } whole && Math.Abs(whole.Turn) > .5f;
-        float thick = (isGreat ? 32 : 19) * by.Centimetre;
+        (float thick, float strong, float dissolves) = force switch { Force.Big => (50, 1, .11f), Force.Medium => (36, .75f, .09f), _ => (24, .42f, .06f) };
+        thick *= by.Centimetre;
         _time.At(strikes, () =>
         {
             Vector2 OnStage(Vector2 at) => by.From(stands, "windup", at);
-            if (isSweep && by.Marks.Sweep() is { } swing) trail = Trail.Of(swing, OnStage, thick, element);
+            if (isSweep && by.Marks.Sweep() is { } swing) trail = Trail.Of(swing, OnStage, thick, strong, element);
             else
             {
                 Sheet.Strikes? weapon = by.Marks.Weapon("attack");
                 Vector2 to = weapon is null ? by.PointOf("handR") : by.OnStage(weapon.Held.Tip);
                 Vector2 from = weapon is not null && way.Way == "thrust" ? by.OnStage(weapon.Held.Grip) : by.From(stands, "windup", by.Marks.Point("windup", "handR") ?? Vector2.Zero);
-                trail = Trail.Straight(from, to, thick * .8f, element);
+                trail = Trail.Straight(from, to, thick * .7f, element);
             }
             _stage.Add(trail);
             if (element.Glows is { } glows && by.Marks.Weapon("attack") is { } hot) Scatter(glows == "flame" ? "embers" : glows, by.OnStage(hot.Held.Tip), 40, by.Centimetre);
         });
         _time.Over(strikes, Strikes, share => trail!.Head = share);
-        _time.Over(strikes + Strikes + (isSweep ? held * .7f : 0), .22, share =>
+        _time.Over(strikes + Strikes, isSweep ? dissolves : .16, share =>
         {
             trail!.Fades = share;
             if (share >= 1) trail.QueueFree();
@@ -160,7 +163,7 @@ internal sealed class Director
     {
         Sheet.Flies what = way.Flies ?? new("ball", 1, null, null);
         if (Flyer.IsThere(what))
-            foreach (Who who in struck) _time.At(lands, () => Place(Flyer.ThereOf(what), Inside(_stage[who], by.PointOf("chest")), HitWide, null, element, isBlow: true));
+            foreach (Who who in struck) _time.At(lands, () => Place(Flyer.ThereOf(what), Reach.Inside(_stage[who], by.PointOf("chest")), HitWide, null, element, isBlow: true));
         else
             foreach (Who who in struck)
                 for (int number = 0; number < Math.Clamp(what.Count ?? 1, 1, MostAtOnce); number++)
@@ -175,7 +178,7 @@ internal sealed class Director
         _time.At(leaves, () =>
         {
             from = by.Pose == "attack" && by.Marks.Poses["attack"].Leaves is { Length: > 0 } hands ? by.OnStage(by.Marks.In("attack", hands[number % hands.Length].At)) : by.Marks.Weapon(by.Pose) is { } weapon ? by.OnStage(weapon.Held.Tip) : by.PointOf("handR");
-            to = Inside(_stage[who], by.PointOf("chest")) + new Vector2(0, number * 9 * by.Centimetre);
+            to = Reach.Inside(_stage[who], by.PointOf("chest")) + new Vector2(0, number * 9 * by.Centimetre);
             _stage.Add(flyer = new(what, element, sheds, by.Centimetre, _missiles));
             if (element.Glows is { } glows) Scatter(glows == "flame" ? "embers" : glows, from, 20, by.Centimetre);
         });
@@ -191,7 +194,7 @@ internal sealed class Director
     {
         Actor one = _stage[struck.Who];
         bool isOurs = struck.Who.Side == Side.Squad;
-        float away = Forward(by), strong = struck.Force switch { Force.Big => 1.5f, Force.Medium => 1.1f, _ => .75f } * (struck.Match == Match.Resisted ? .6f : 1), back = (struck.Force switch { Force.Big => 44, Force.Medium => 22, _ => 8 }) * one.Centimetre;
+        float away = Reach.Forward(by), strong = struck.Force switch { Force.Big => 1.5f, Force.Medium => 1.1f, _ => .75f } * (struck.Match == Match.Resisted ? .6f : 1), back = (struck.Force switch { Force.Big => 44, Force.Medium => 22, _ => 8 }) * one.Centimetre;
         _time.At(lands, () =>
         {
             Vector2 at = strikesAt(one);
@@ -267,7 +270,7 @@ internal sealed class Director
         if (struck.Length > 0) Fling(new("bomb", 1, "arc", null), element, null, by, struck[struck.Length / 2], _next, lands);
         for (int number = 0; number < struck.Length; number++)
         {
-            Hit(bomb.Struck[number], by, element, lands + number * AfterEach / 2, HeldMedium, one => Inside(one, by.PointOf("chest")));
+            Hit(bomb.Struck[number], by, element, lands + number * AfterEach / 2, HeldMedium, one => Reach.Inside(one, by.PointOf("chest")));
             Tell(lands + number * AfterEach / 2, ShownPart.Lands, bomb, number);
         }
         _done = _next = lands + HeldMedium;
@@ -276,7 +279,7 @@ internal sealed class Director
     /// <summary>Whoever struck is hurt by it: a small burst on them, and nothing flies.</summary>
     private void HitBack(StruckBack back) => _time.At(_done, () =>
     {
-        if (!_down.Contains(back.Who)) Place("hit/physical", Inside(_stage[back.Who], _stage[back.By].PointOf("chest")), HitWide * .6f, null, Element.Of("physical"), isBlow: true);
+        if (!_down.Contains(back.Who)) Place("hit/physical", Reach.Inside(_stage[back.Who], _stage[back.By].PointOf("chest")), HitWide * .6f, null, Element.Of("physical"), isBlow: true);
     });
 
     private void Tick(Ticked ticked)
@@ -355,30 +358,6 @@ internal sealed class Director
         _stage.Air.Play(new(kind, new(at - size / 2, size), BattleStage.Centimetre) { Way = way, Colour = element?.Full, Pale = element?.Pale, IsBlow = isBlow, For = seconds });
     }
 
-    /// <summary>The end of the weapon as it lands. Whoever holds none strikes with what reaches farthest: a fist, a foot, the head.</summary>
-    private static Vector2 Striking(Actor by, Vector2 stands)
-    {
-        if (by.Marks.Weapon("attack") is { } weapon) return by.From(stands, "attack", weapon.Held.Tip);
-        Vector2[] limbs = [.. Limbs.Select(limb => by.Marks.Point("attack", limb)).OfType<Vector2>().Select(at => by.From(stands, "attack", at))];
-        return limbs.Length == 0 ? stands : limbs.MaxBy(at => at.X * Forward(by));
-    }
-
-    /// <summary>The nearest point to it that surely lies on them: what strikes may reach beyond them, or end before their cloak (D-1103 point 4350).</summary>
-    private static Vector2 Inside(Actor one, Vector2 at)
-    {
-        Vector2 chest = one.PointOf("chest"), body = new(one.Wide * .2f, one.Tall * one.Centimetre);
-        return new(Math.Clamp(at.X, chest.X - body.X, chest.X + body.X), Math.Clamp(at.Y, chest.Y - body.Y * .16f, chest.Y + body.Y * .4f));
-    }
-
-    /// <summary>Where they stand so that what strikes reaches whom it strikes.</summary>
-    private static Vector2 Reaching(Actor by, Actor one)
-    {
-        Vector2 tip = by.Marks.Weapon("attack") is { } weapon ? weapon.Held.Tip : by.Marks.Point("attack", "handR") ?? by.Marks.Point("attack", "chest")!.Value;
-        Vector2 reach = by.From(Vector2.Zero, "windup", tip + by.Marks.ShiftOf("windup"));
-        float least = Nearest * by.Centimetre, far = Math.Max(least, Math.Abs(reach.X) - Overlap * by.Centimetre);
-        return new(one.Home.X - Forward(by) * far, by.Home.Y);
-    }
-
     private static double FlightOf(Sheet.Blow way, Actor by, Actor one) => way.Flies is { } what && !Flyer.IsThere(what) ? Flyer.Slow(what) * Math.Abs(by.Home.X - one.Home.X) / BattleStage.Wide + .06 : .08;
 
     private static string BitsOf(string madeOf) => madeOf switch
@@ -392,6 +371,4 @@ internal sealed class Director
         "spirit" => "mist",
         _ => "blood",
     };
-
-    private static float Forward(Actor one) => one.LooksLeft ? -1 : 1;
 }

@@ -22,8 +22,8 @@ internal sealed partial class Title : CanvasGroup
     private Title(KitTools kit, string name, string says, IReadOnlyList<Under> under)
     {
         Dictionary<string, TitleRow> rows = kit.Tables.Read<Dictionary<string, TitleRow>>("quest-ui/titles");
-        // Nobody has drawn it yet: the strip with its words alone.
-        _row = rows.GetValueOrDefault(name) ?? rows["plain"];
+        // One drawn for that country, or for any; nobody has drawn it yet: the strip with its words alone.
+        _row = rows.GetValueOrDefault(name) ?? rows.GetValueOrDefault(name.Split('/')[0]) ?? rows["plain"];
         (Visible, FitMargin, ClearMargin) = (false, 40, 40);
         AddChild(_sheet = new(kit, _row, says, under));
     }

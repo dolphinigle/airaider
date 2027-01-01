@@ -3,7 +3,7 @@ using Misfits.Game.Battle;
 using Misfits.Game.Kit;
 using Side = Misfits.Fight.Side;
 
-namespace Misfits.Game.Playback;
+namespace Misfits.Game.Playback.Checks;
 
 /// <summary>At a check everybody has their health over their head, and over whoever tries it lies the chance once more, small: red up to the line, green beyond it (pictures midquest-2 and 9).</summary>
 internal sealed partial class CheckBars(KitTools kit, BattleStage stage, Tally tally, int by, float line) : Node2D
@@ -26,7 +26,7 @@ internal sealed partial class CheckBars(KitTools kit, BattleStage stage, Tally t
     {
         for (int place = 0; place < tally.Squad.Count; place++)
         {
-            Vector2 above = stage[new(Side.Squad, place)].Above;
+            Vector2 above = stage.OnPage(stage[new(Side.Squad, place)].Above);
             Rect2 health = new(above.X - Wide / 2, above.Y - Over, Wide, High);
             _rod?.Draw(this, health);
             Rod.Fill(this, health, 0, tally.Squad[place].Share, Health);

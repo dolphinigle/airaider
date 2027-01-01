@@ -47,7 +47,7 @@ internal abstract partial class StopScene : Scene
         QuestShow show = Tools.Show;
         at = Title.Play(Tools, Time, Front, at, $"place/{show.Kind}", Tools.Kit.Book.Say(show.Place));
         foreach (ConditionOnNotice on in show.Conditions.AsEnumerable())
-            at = Title.Play(Tools, Time, Front, at, on.What.Name, Tools.Kit.Book.Say(on.Name), [.. on.Changes.Select(Told)]);
+            at = Title.Play(Tools, Time, Front, at, on.Country is { } country ? $"{on.What}/{country}" : on.What.Name, Tools.Kit.Book.Say(on.Name), [.. on.Changes.Select(Told)]);
         return at;
     }
 

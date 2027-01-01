@@ -141,5 +141,16 @@ public sealed class PlaybackTests
         Assert.All(Table<FlyingSound>("flying").Select(one => one.Sound).OfType<string>(), sound => Assert.Contains(sound, recorded));
     }
 
+    [Fact]
+    public void WhoeverTriesASkillIsHeard()
+    {
+        HashSet<string> recorded = [.. Table<SoundRow>("sounds").Select(row => row.Key)];
+        CheckSound[] checks = Table<CheckSound>("checks");
+        Assert.All(checks.SelectMany(check => check.Ready.Concat(check.Strokes)), sound => Assert.Contains(sound, recorded));
+        Assert.All(checks, check => Assert.InRange(check.Shakes, 0, 1));
+        string[] skills = [.. new TestGame(GameModules.All()).Now.Defs<Misfits.Units.Skill>().Select(skill => skill.Key.Name)];
+        Assert.DoesNotContain(skills, skill => checks.All(check => check.Key != skill));
+    }
+
     private static T[] Table<T>(string name) => JsonSerializer.Deserialize<T[]>(File.ReadAllText(Path.Combine(Sounds, name + ".json")), new JsonSerializerOptions(JsonSerializerDefaults.Web))!;
 }

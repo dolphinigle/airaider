@@ -1,0 +1,23 @@
+[
+  {"key": "alchemy", "ready": ["effect/glass-clinks"], "strokes": ["effect/liquid-boiling-and-bubbling"], "shakes": 0.4},
+  {"key": "animal-handling", "ready": ["effect/whistle-blown"], "strokes": ["effect/animal-is-stroked"], "shakes": 0.3},
+  {"key": "artistry", "ready": ["effect/wet-paintbrush-strokes"], "strokes": ["effect/plucked-strings"], "shakes": 0.3},
+  {"key": "athletics", "ready": ["effect/jump-and-land"], "strokes": ["effect/heavy-thump-on-wood"], "shakes": 1},
+  {"key": "cooking", "ready": ["effect/sharpening-a-blade"], "strokes": ["effect/knife-slicing-something-hard"], "shakes": 0.5},
+  {"key": "crafting", "ready": ["effect/whittling-wood"], "strokes": ["effect/hammer-on-wood"], "shakes": 0.8},
+  {"key": "doctor", "ready": ["effect/cloth-tears"], "strokes": ["effect/cloth-tied-or-wrapped"], "shakes": 0.3},
+  {"key": "intimidation", "ready": ["effect/weapon-swished-through-the-air"], "strokes": ["effect/heavy-thump-on-wood"], "shakes": 0.9},
+  {"key": "leadership", "ready": ["effect/clapping-hands"], "strokes": ["effect/drum-beat"], "shakes": 0.6},
+  {"key": "lore", "ready": ["effect/page-or-letter-unfolded"], "strokes": ["effect/heavy-book-claps-shut"], "shakes": 0.4},
+  {"key": "magic", "ready": ["effect/spell-humming"], "strokes": ["effect/electric-sparks-crackle"], "shakes": 0.9},
+  {"key": "melee", "ready": ["check/sharp-1", "check/sharp-2"], "strokes": ["check/chop-003", "check/chop-004", "check/chop-003"], "shakes": 1},
+  {"key": "mining", "ready": ["effect/grinding-stone"], "strokes": ["effect/chisel-or-pick-on-stone"], "shakes": 1},
+  {"key": "nature", "ready": ["effect/leaves-rustling"], "strokes": ["effect/shears-through-leaves"], "shakes": 0.4},
+  {"key": "negotiation", "ready": ["effect/coins-dropped-one-by-one"], "strokes": ["effect/bag-of-coins-drops"], "shakes": 0.3},
+  {"key": "ranged", "ready": ["effect/string-or-wire-twangs"], "strokes": ["effect/bowstring"], "shakes": 0.7},
+  {"key": "roguery", "ready": ["effect/keys-or-chain-jingle"], "strokes": ["effect/lockpick-scratching-in-a-lock"], "shakes": 0.3},
+  {"key": "smithing", "ready": ["effect/tapping-metal"], "strokes": ["effect/hammer-on-metal"], "shakes": 1},
+  {"key": "spirit", "ready": ["effect/small-bell"], "strokes": ["effect/holy-light-rings"], "shakes": 0.6},
+  {"key": "survival", "ready": ["check/sharp-1", "check/sharp-2"], "strokes": ["check/chop-003", "check/chop-004", "check/chop-003"], "shakes": 1},
+  {"key": "tailoring", "ready": ["effect/scissors-through-cloth"], "strokes": ["effect/thread-pulled-through-cloth"], "shakes": 0.3}
+]

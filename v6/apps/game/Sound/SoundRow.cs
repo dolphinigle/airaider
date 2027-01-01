@@ -41,6 +41,13 @@ public sealed record BlowSound(string Key, string Shape, bool HearsTouch = false
 /// <param name="Sound">None: it sounds of its element.</param>
 public sealed record FlyingSound(string Key, string? Sound = null);
 
+/// <summary>What is heard as somebody tries a skill at something, and how hard the picture shakes with it.</summary>
+/// <param name="Key">The skill.</param>
+/// <param name="Ready">As they get ready, twice; one sound, or one for each time.</param>
+/// <param name="Strokes">At each of the three blows; the same.</param>
+/// <param name="Shakes">0 to 1.</param>
+public sealed record CheckSound(string Key, string[] Ready, string[] Strokes, float Shakes);
+
 /// <summary>Reads the tables, which lie in the packs beside the sounds.</summary>
 public static class SoundTables
 {
@@ -57,6 +64,8 @@ public static class SoundTables
     public static IReadOnlyList<MomentSound> Moments(IMediaSource files) => Read<MomentSound>(files, "tables/moments");
 
     public static IReadOnlyList<BlowSound> Blows(IMediaSource files) => Read<BlowSound>(files, "tables/blows");
+
+    public static IReadOnlyList<CheckSound> Checks(IMediaSource files) => Read<CheckSound>(files, "tables/checks");
 
     public static IReadOnlyList<FlyingSound> Flying(IMediaSource files) => Read<FlyingSound>(files, "tables/flying");
 

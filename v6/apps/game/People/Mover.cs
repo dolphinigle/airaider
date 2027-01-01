@@ -91,6 +91,9 @@ internal sealed class Mover(Func<string, Pose> poses, Func<string, Vector2> feet
         See();
     }
 
+    /// <summary>As they work at their own pace: when the other drawing is seen first, and how long it is until it is seen again.</summary>
+    public (float First, float Round) Works => StrikesAtWork() ? (Strokes.Bites, Strokes.Blow) : (Strokes.Turned, Strokes.Slow);
+
     private Going AtWork() => StrikesAtWork() ? new(Work, Worked, Strokes.OfBlow, Strokes.Blow) : new(Work, Worked, Strokes.OfSlow, Strokes.Slow);
 
     private void See()

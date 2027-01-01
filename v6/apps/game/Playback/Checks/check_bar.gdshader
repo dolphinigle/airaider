@@ -1,4 +1,4 @@
-// The bar of a check (picture midquest-2): cold hammered iron up to the line, living fire beyond it. The roll leaves the iron glowing where it has been.
+// The bar of a check (picture midquest-23): dark hammered iron. Where the spark has been it glows, red up to the line, and beyond it it is molten; the flames over it are painted (CheckBand).
 shader_type canvas_item;
 
 uniform vec2 size = vec2(650.0, 43.0);
@@ -38,10 +38,10 @@ void fragment() {
 	// Dents of a hammer, each lit from above.
 	vec2 cell = p / vec2(19.0, 15.0);
 	float dent = clamp(0.5 + clouds(cell) * 1.1, 0.0, 1.0), lit = noise(cell + vec2(0.0, 0.32)) - noise(cell);
-	vec3 iron = mix(vec3(0.15, 0.16, 0.21), vec3(0.40, 0.43, 0.51), dent) + lit * 0.35;
+	vec3 iron = mix(vec3(0.07, 0.07, 0.09), vec3(0.22, 0.22, 0.26), dent) + lit * 0.25;
 	float behind = roll * size.x - p.x;
 	float glow = behind > 0.0 ? exp(-behind * 0.011) * step(0.001, roll) * heat : 0.0;
-	iron = mix(iron, vec3(1.0, 0.45, 0.10) + dent * 0.35, glow * 0.85);
+	iron = mix(iron, vec3(1.0, 0.38, 0.08) + dent * 0.3, glow * 0.9);
 	// Long tongues that stream along the bar: ridges of two layers, bent by a slower one. The colours are measured on the picture.
 	vec2 at = vec2(p.x * 0.015, p.y * 0.105);
 	float bend = clouds(vec2(at.x * 1.3 - TIME * 0.8, at.y * 0.7 + TIME * 0.3));
@@ -54,6 +54,6 @@ void fragment() {
 	fire = mix(vec3(dot(fire, vec3(0.3, 0.5, 0.2))) * vec3(0.62, 0.50, 0.20), fire, heat);
 	// The iron is round like a rod, and a light lies along both.
 	iron *= 0.72 + 0.5 * smoothstep(1.0, 0.25, across);
-	vec3 seen = mix(iron, fire, step(line * size.x, p.x)) + smoothstep(0.30, 0.16, abs(across - 0.24)) * 0.07;
+	vec3 seen = mix(iron, fire, step(line * size.x, p.x) * step(p.x, roll * size.x)) + smoothstep(0.30, 0.16, abs(across - 0.24)) * 0.07;
 	COLOR = vec4(seen, smoothstep(0.8, -0.8, out_));
 }

@@ -14,6 +14,8 @@ internal static class Strokes
     private const float Back = -.1f, Coil = -.16f;
     // When the hammer begins to fall, lands, rests, and when it is lifted again.
     private const float Falls = .42f, Lands = .52f, Rests = .6f, Lifts = .95f, Lifted = .36f;
+    /// <summary>When the other drawing is seen: the blow bites.</summary>
+    public const float Bites = .502f, Turned = Stirs / 2;
     private const float Stirs = .55f, Turns = 1.05f, Stays = .5f, Over = .05f;
 
     /// <summary>Holds, strikes at once, stops short, and lifts slowly.</summary>

@@ -77,6 +77,8 @@ internal sealed partial class Actor : Node2D
     public string Pose => _mover.Pose == "work" ? _mover.Now.Pose : _mover.Pose;
     /// <summary>How fast they work.</summary>
     public float Pace { set => _mover.Pace = value; }
+    /// <inheritdoc cref="Mover.Works"/>
+    public (float First, float Round) Works => _mover.Works;
     public bool IsSpeaking
     {
         private get;
