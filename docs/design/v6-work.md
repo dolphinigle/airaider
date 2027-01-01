@@ -190,7 +190,7 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 | 4377 | the idle sign on a small card, where the workplace's is | |
 | 4378 | the tabs flat, as E-0675 mock/play/farm.html; a frieze of its own for the workers' strip | the frieze from folder 4 |
 | 4379, 4380 | no "Empty a tile"; Auto only once it is bought; one more worker only at the free place | |
-| 4382, 4383 | the Upgrades sheet: each tier's row begins with its picture; a pressed upgrade opens large at the left | the mock and the words from folder 4; until then a plain question before it is bought |
+| 4382, 4383, 4394 | the Upgrades sheet: each tier's row begins with its picture; a pressed upgrade comes up from the bottom (`screens/building-20-upgrade-opened.jpg`, accepted) | the words from folder 4; until then a plain question before it is bought |
 | 4384, 4389 | an empty place has a picture by the Gate's tier, above and below | the pictures from folder 4 (`fort/rooms/site-t1..6[-below]`) |
 | 4385 | in Build a room held down is dragged, a press opens the building (in place of 4374) | |
 | 4386 | the cut-off rope on the second floor's corridor | |

@@ -87,7 +87,7 @@
 | Thing | How many | What is on it | Carving | Look |
 |---|---|---|---|---|
 | **A building,** where only its icon or name stands: on a person's card, in a story, in another popup | 55 | what it is; tier; who works there; what it makes or gives; its toggles. **One that produces** (4132): each good it makes and its total a week, each good it uses (toggles too) with the stock and the weeks it lasts and the total, all workers' work, Effectiveness, tiles at work. Button: its page | its own (have) | have |
-| **A toggle or an upgrade** | 345, 4381 | what it gives; the good it takes or makes, which can be pressed; its price and a Buy button while not bought (a press on the upgrade itself buys nothing) | its building's (have) | have |
+| **A toggle or an upgrade** (on its building's own page the sheet from the bottom takes this place: `screens/building-20-upgrade-opened.jpg`, 4394) | 345, 4381, 4394 | what it gives; the good it takes or makes, which can be pressed; its price and a Buy button while not bought (a press on the upgrade itself buys nothing) | its building's (have) | have |
 | **A need** (Food, Baths ...) | 10 | what serves it, what is missing; how many people get it. Button: Morale or Terror | its building's (have) | have |
 
 ### The world
