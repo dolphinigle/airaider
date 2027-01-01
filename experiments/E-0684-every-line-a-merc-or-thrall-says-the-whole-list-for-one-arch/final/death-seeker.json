@@ -3668,6 +3668,166 @@
 "I haven't unpacked. If I last, I will.",
 "Any bad jobs going? I'm out of practice."
 ]
+},
+"road/A thing or an animal | Anything in the road that is no person": {
+"man": [
+"If I shout, don't come.",
+"Share out my pay, if it comes to that.",
+"Is this the one, then?",
+"I left my bunk tidy this morning. In case.",
+"Hm. Not even nervous.",
+"Leader, don't risk anybody else on this.",
+"I told the cook I'd be back. Stupid of me.",
+"I'm walking slower than I normally do. That's odd.",
+"I've been ready for this for years.",
+"Don't wait for me past dark.",
+"Still checking my buckles. Who for, I wonder?",
+"Go on. Surprise me."
+],
+"woman": [
+"Nobody made me do this. Remember that, leader.",
+"I've half a book left. That's irritating.",
+"Somewhere with a view, if you have to bury me.",
+"Take my pack. Keep it, if.",
+"Who wants my bed by the window, if?",
+"I planted beans last week. What was I thinking?",
+"Quick, please. Either way.",
+"I didn't say goodbye to anybody. Should I have?",
+"Don't draw lots. I'm already walking.",
+"Please don't be easy.",
+"Hum something, somebody. Not a sad one.",
+"If there's a tomorrow, I might learn to swim."
+]
+},
+"road/A person | Said to them, face to face": {
+"man": [
+"I don't scare. Just talk to me.",
+"Worst news first, please.",
+"I've nothing left to lose. You should know that.",
+"Did you lose everything too?",
+"Deal with me. The others have plans.",
+"I'll stand close. It doesn't worry me.",
+"Whatever you do, I won't hold it against you.",
+"No hurry. I've no plans past today."
+],
+"woman": [
+"If somebody has to die today, I'm first.",
+"I lost my home. What's your trouble?",
+"Leave my friends out of this. Hm. Friends.",
+"What would you still miss, if today went badly?",
+"Nobody's beaten me yet. I've let them try.",
+"Tell me the truth. It can't hurt me.",
+"Your name first. I'd like to know it, in case.",
+"Would you tell me if I should be afraid?"
+]
+},
+"year/A good year | On the front, beside READ MORE": {
+"man": [
+"Good year. I kept waiting for the catch.",
+"Put my share towards the others.",
+"If there's another year, I might stay for it."
+],
+"woman": [
+"I've caught myself making plans. It's annoying.",
+"I'd mind losing this place now. That's new.",
+"We're worth robbing now. I'll take the gate."
+]
+},
+"year/A hard year | On the front, beside READ MORE": {
+"man": [
+"I've lost everything before. This isn't that.",
+"Hard year. You're all still here, though.",
+"Keep my pay. I don't plan that far."
+],
+"woman": [
+"Which job pays best and scares everybody? I'll go.",
+"If we're short, feed the others first.",
+"Bad year. I still didn't want to leave."
+]
+},
+"year/I am Best Fighter | They dealt the most damage": {
+"man": [
+"Best Fighter. That's rather the trouble.",
+"Find me somebody better. I'll go alone.",
+"I don't guard myself. It puts them off."
+],
+"woman": [
+"I keep hoping one of them is better.",
+"All those fights, and here I am.",
+"I hit hard. My old teacher wanted me careful."
+]
+},
+"year/I am Best Worker | A merc, the most work done": {
+"man": [
+"When I'm working, I don't think about before.",
+"Does the roof need doing? I'll go up.",
+"All that work, for somewhere I meant to leave."
+],
+"woman": [
+"Some of my work might outlast me. Good.",
+"Somebody learn my jobs. Just in case.",
+"Some days I worked and forgot to want a fight."
+]
+},
+"year/I am Toughest | They took the most damage": {
+"man": [
+"Still standing. I did leave them openings.",
+"I don't duck. I never saw why.",
+"Somebody out there must hit harder than that."
+],
+"woman": [
+"Every blow, I think, this is it. No.",
+"Were you worried? Don't be. Not over me.",
+"Some pull the blow when they see me. Shame."
+]
+},
+"year/I am Quick Thinker | They passed the most checks on the way": {
+"man": [
+"Might be a trap? I'll go first.",
+"The fight's past the gate. So I open it.",
+"I talk to anybody. What could they do to me?"
+],
+"woman": [
+"Bad bridge? I'll cross and see if it holds.",
+"I don't panic. It leaves time to think.",
+"Something worse behind it? Fine. Open it."
+]
+},
+"year/I am Rising Star | They learned the most": {
+"man": [
+"Why am I learning? I wasn't staying.",
+"I'm better now. That makes me harder to kill.",
+"I hadn't wanted to learn anything in years."
+],
+"woman": [
+"I want to see how good I get. Odd.",
+"I learned it so you'd be safer. Don't fuss.",
+"Teach me more tomorrow, if I'm here."
+]
+},
+"year/I am Most Hurt | They were wounded the most": {
+"man": [
+"All those wounds, and not one did it.",
+"Don't sit up with me. Get some sleep.",
+"Who keeps bandaging me so well?"
+],
+"woman": [
+"I never call for help. Somebody always comes.",
+"Lying there hurt, I wanted to get better. Strange.",
+"Most Hurt. Close, then. Never close enough."
+]
+},
+"year/I am Best Loaner | A merc, lent out for the most gold": {
+"man": [
+"I missed this place. I didn't enjoy that.",
+"If I don't come back, keep the gold.",
+"Lend me somewhere worse next time."
+],
+"woman": [
+"Who had my seat while I was lent out?",
+"Whoever's hiring, tell them I'll take the night watch.",
+"They hired me for danger. There wasn't enough."
+]
 }
 },
 "own": {

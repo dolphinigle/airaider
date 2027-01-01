@@ -3668,6 +3668,166 @@
 "You asked, so I came. Was it urgent?",
 "Some mornings I'll wish I'd stayed there. I'll still work."
 ]
+},
+"road/A thing or an animal | Anything in the road that is no person": {
+"man": [
+"I don't want to. I'm going anyway.",
+"Don't cheer. It puts me off.",
+"I have no idea what I'm doing yet.",
+"You chose me for this. I'd have chosen somebody else.",
+"I don't like you. That's not your fault.",
+"Useful advice only. Keep the rest.",
+"Nobody say it's easy. You're standing over there.",
+"I want paying extra for this.",
+"My brother would've finished this by now.",
+"I'm out of excuses.",
+"You're in our way. That's all I know.",
+"Stop wishing me luck. Watch the road."
+],
+"woman": [
+"This is going to annoy me. I can feel it.",
+"Am I doing this wrong? Say it now.",
+"Yes, I'm nervous. No, I don't need a hug.",
+"You're a nuisance. I'm sure I am too.",
+"I might make this worse. Be ready.",
+"Fine. Arguing would take longer.",
+"I'd like a thank you after. A real one.",
+"Don't call me brave. I just want to get past.",
+"I'm curious. That's my only reason.",
+"This is just my face. I'm not angry with you.",
+"When I ask for help, come. I don't hint.",
+"If I fail, say I failed."
+]
+},
+"road/A person | Said to them, face to face": {
+"man": [
+"I don't know you, so I don't trust you yet.",
+"What do you want? The short answer, please.",
+"If you lie, I'll just ask again.",
+"You can cry. I won't know what to do.",
+"I'm not being rude. This is my voice.",
+"You're in the road. Why?",
+"If I mean no, I'll say no. You too.",
+"Do you want help or not?"
+],
+"woman": [
+"Ask me anything. You might not like the answer.",
+"Are you dangerous? Just say yes or no.",
+"I forget names. Give me yours anyway.",
+"I'm a bit afraid of you. Now you know.",
+"Skip the manners. What's going on here?",
+"I might like you. I can't say yet.",
+"Don't flatter me. It doesn't work.",
+"You first. I'll say when I stop believing you."
+]
+},
+"year/A good year | On the front, beside READ MORE": {
+"man": [
+"I thought we'd end up poorer. I was wrong.",
+"Some of it was luck. Say so.",
+"Spend some of it. It's no use in a box."
+],
+"woman": [
+"You ran this company well. That isn't flattery.",
+"We're richer. When do our wages go up?",
+"It went well. Print that and stop there."
+]
+},
+"year/A hard year | On the front, beside READ MORE": {
+"man": [
+"We're worse off. Don't print it as anything else.",
+"How much is left? Give me the real number.",
+"Nobody did anything wrong. I'd have said so."
+],
+"woman": [
+"Cry about the year if you must. I'll wait.",
+"We're poorer. Sell my chair, it's ugly anyway.",
+"I'm frightened we'll run out of money. There."
+]
+},
+"year/I am Best Fighter | They dealt the most damage": {
+"man": [
+"Most of you swing too softly. I don't.",
+"I was a clumsy boy. Nobody I hit would believe it.",
+"Fighting's ugly. I'm good at it."
+],
+"woman": [
+"Yes, I'm the best fighter. I've watched you all.",
+"Don't let me win at practice. I'll notice.",
+"I'm not angry when I hit them. Should I be?"
+]
+},
+"year/I am Best Worker | A merc, the most work done": {
+"man": [
+"Don't offer to help. Pick something up.",
+"I like working. Nobody expects small talk.",
+"I did the most work. My back agrees."
+],
+"woman": [
+"If I've done it badly, say so. I'll redo it.",
+"They called me bossy at home. The work got done.",
+"I want tomorrow off. I've earned it."
+]
+},
+"year/I am Toughest | They took the most damage": {
+"man": [
+"It hurts every time. I just stay up.",
+"I should learn to dodge. I know.",
+"Were you worried I'd fall? You could've said."
+],
+"woman": [
+"They always go for me. Is it my manners?",
+"I get scared too. I stay standing anyway.",
+"I got hit the most. That's not a skill."
+]
+},
+"year/I am Quick Thinker | They passed the most checks on the way": {
+"man": [
+"Did anybody try the handle? I always ask that.",
+"I'm not clever. I just look at what's in the way.",
+"Strangers on the road like a straight question. So do I."
+],
+"woman": [
+"Your first way round is usually bad. Ask me.",
+"My teacher called me slow. That was wrong.",
+"If you're stuck, say you're stuck. Then fetch me."
+]
+},
+"year/I am Rising Star | They learned the most": {
+"man": [
+"I learned by asking stupid questions. Try it.",
+"I've improved a lot. I checked, it's true.",
+"Rising Star means I started low. That's fair."
+],
+"woman": [
+"Don't call me promising. I can do it now.",
+"I copied whoever was good at it. Was that rude?",
+"I learned a lot. It was embarrassing."
+]
+},
+"year/I am Most Hurt | They were wounded the most": {
+"man": [
+"If my wound looks bad, say it looks bad.",
+"I want fewer wounds. That's my whole plan.",
+"Hurt the most? Yes. I don't recommend it."
+],
+"woman": [
+"A title for bleeding? Odd. Thank you, though.",
+"I shout when I'm wounded. It hurts, that's why.",
+"I'm scared the next wound will be worse."
+]
+},
+"year/I am Best Loaner | A merc, lent out for the most gold": {
+"man": [
+"I'm expensive to borrow. I'm worth it.",
+"I don't flatter whoever hires me. They still pay.",
+"I sleep badly in strangers' houses. I still go."
+],
+"woman": [
+"I earned you that gold. Don't waste it.",
+"A week's enough. After that I start correcting them.",
+"Don't lend me to liars. I'd say it aloud."
+]
 }
 },
 "own": {

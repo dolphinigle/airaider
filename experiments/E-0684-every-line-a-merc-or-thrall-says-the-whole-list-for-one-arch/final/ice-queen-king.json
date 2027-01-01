@@ -3668,6 +3668,166 @@
 "Nobody knew me there. I rather liked it.",
 "I am back. My rules are the same."
 ]
+},
+"road/A thing or an animal | Anything in the road that is no person": {
+"man": [
+"I need no company for this.",
+"Wish me luck if you must. Quietly.",
+"Do not call after me. I dislike it.",
+"Someone used to walk beside me for this. Never again.",
+"An arm's length. It gets no closer.",
+"I was asked to be warmer. Not for this.",
+"You and I will remain strangers.",
+"Good. I feel nothing yet.",
+"Next time, leader, send somebody friendlier.",
+"Must I be watched?",
+"I will want silence when I return.",
+"I do not intend to grow fond of this."
+],
+"woman": [
+"Nobody takes my arm. I know how to walk.",
+"I see you. Expect nothing more.",
+"Save your worry for somebody who wants it.",
+"I trusted too quickly once. I will not today.",
+"I decide how near we get.",
+"If I hesitate, you did not see it.",
+"They called me heartless at home. It helps, here.",
+"No kind words, please. I am busy.",
+"I prefer this to conversation.",
+"I am not doing this to be liked.",
+"Who was going to offer? Don't.",
+"You have my attention. Never my affection."
+]
+},
+"road/A person | Said to them, face to face": {
+"man": [
+"I do not shake hands. Speak.",
+"Charm is wasted on me. Use plain words.",
+"Do you need something, or merely company?",
+"We will not be friends. We may still talk.",
+"You may begin. I have not promised to care.",
+"I ask once. What do you want?",
+"Do not try to understand me. Others have.",
+"Look at me, please. Briefly will do."
+],
+"woman": [
+"People find me cold. You will too.",
+"I will be fair. Do not hope for kind.",
+"What is it you expect of me?",
+"Lie to me once and we are finished.",
+"No flattery. Begin.",
+"I do not comfort people. Know that first.",
+"You are a stranger. I prefer those.",
+"Have we met? No. Let us leave it so."
+]
+},
+"year/A good year | On the front, beside READ MORE": {
+"man": [
+"A good year. You may look pleased. From there.",
+"I am content with this year. Do not embrace me.",
+"Richer, and still you all sit too close."
+],
+"woman": [
+"I see. We did well. Lower your voices.",
+"Somebody once promised me a year this good.",
+"Prosperity brings visitors. Turn them away."
+]
+},
+"year/A hard year | On the front, beside READ MORE": {
+"man": [
+"A poor year. I have known colder ones.",
+"Poorer, yes. I have not asked to leave.",
+"It was nobody's fault. Stop apologising to me."
+],
+"woman": [
+"I see. We have less. Stand up straight.",
+"Weep over this year if you must. Not here.",
+"We are poorer. I need no fire in my room."
+]
+},
+"year/I am Best Fighter | They dealt the most damage": {
+"man": [
+"They came too close. I corrected that.",
+"Best Fighter. I see. Now stand further back.",
+"You want to practise against me? No."
+],
+"woman": [
+"I hit hardest because I dislike being touched.",
+"So many enemies. I remember no faces.",
+"They raised me to be admired. I preferred hitting."
+]
+},
+"year/I am Best Worker | A merc, the most work done": {
+"man": [
+"Work asks me no questions. I like that.",
+"I see. You were all talking. I was working.",
+"Most work done. Now leave me the evening."
+],
+"woman": [
+"Best Worker. You may inspect it. Touch nothing.",
+"While I work, nobody dares sit beside me.",
+"You thought I would not dirty my hands. I see."
+]
+},
+"year/I am Toughest | They took the most damage": {
+"man": [
+"A letter once hurt me more than any blow.",
+"They hit me often. None of them mattered.",
+"I will not kneel for a blow."
+],
+"woman": [
+"Stop wincing for me. I did not.",
+"Once, I nearly cried out. You heard nothing.",
+"Toughest. Now stop asking whether I am well."
+]
+},
+"year/I am Quick Thinker | They passed the most checks on the way": {
+"man": [
+"Quick Thinker. Then do not interrupt me.",
+"I dislike strangers. I get past them quickly.",
+"Must you all argue at every broken bridge?"
+],
+"woman": [
+"I got us past. You may walk behind me.",
+"Bring me the next obstacle. Spare me the chatter.",
+"I see what is broken. I do not pity it."
+]
+},
+"year/I am Rising Star | They learned the most": {
+"man": [
+"I improved. Do not say you are proud of me.",
+"Rising Star. Good. That is further from you all.",
+"I measure my progress every evening. You noticed late."
+],
+"woman": [
+"I disliked being bad at it. That is over.",
+"Correct me once. Then step away.",
+"I am better than I was. Are you?"
+]
+},
+"year/I am Most Hurt | They were wounded the most": {
+"man": [
+"Bring no flowers to my sickbed. I dislike them.",
+"If I said a name in fever, forget it.",
+"My wounds are not an invitation. Step back."
+],
+"woman": [
+"I see. Now everyone knows I bleed.",
+"If I fall again, do not carry me.",
+"Wounds close. I prefer them to apologies."
+]
+},
+"year/I am Best Loaner | A merc, lent out for the most gold": {
+"man": [
+"One week is as long as anyone should know me.",
+"Did it grow warmer here while I was gone?",
+"I see. You profit from my absence."
+],
+"woman": [
+"I did not miss you. I counted the days.",
+"Best Loaner. Spend the gold. Do not thank me.",
+"They paid for my work. Friendship was not included."
+]
 }
 },
 "own": {

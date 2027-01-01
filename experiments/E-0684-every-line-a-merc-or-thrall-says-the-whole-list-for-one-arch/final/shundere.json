@@ -3668,6 +3668,166 @@
 "I'd hoped to come back more cheerful. Sorry.",
 "Oh... Two people were glad I'm back. I counted."
 ]
+},
+"road/A thing or an animal | Anything in the road that is no person": {
+"man": [
+"Oh. Nobody stopped me. That's all right.",
+"Would somebody wave, if I look round?",
+"It's only a few steps. It feels lonelier than that.",
+"Please don't go on without me.",
+"I was never picked for games. Now I get this.",
+"Are you watching? Oh. I'll stand up straighter.",
+"If I do this badly, be kind about it.",
+"Somebody keep my place.",
+"I always look back once. Just to check.",
+"Wish me luck? Only if you want to.",
+"Oh. Can you see me all right? People often don't.",
+"You'd rather have somebody cheerful, wouldn't you?"
+],
+"woman": [
+"I'm going now. In case anybody wondered.",
+"I've been sad since breakfast. This might help.",
+"Tonight, could somebody ask me how this went?",
+"Do you get lonely out here? I would.",
+"Call out now and then. I like hearing you.",
+"You can look away. People do.",
+"Will you still sit with me if I spoil this?",
+"I sort of hoped you'd ask me to stay.",
+"Don't forget I'm up here.",
+"Hello. I nearly waited for you to speak first.",
+"How are you? I really am asking.",
+"You needn't like me. It'd be nice, though."
+]
+},
+"road/A person | Said to them, face to face": {
+"man": [
+"You can look at me. Most don't bother.",
+"Will you remember me tomorrow? It's all right if not.",
+"I cry easily. Don't think it's your doing.",
+"Ask me something. Anything. Hardly anybody does.",
+"Do you get lonely too?",
+"Tell me if I'm boring you. I'd rather know.",
+"Oh... I had a hello ready.",
+"Am I too quiet? I'm always told to speak up."
+],
+"woman": [
+"Oh. Did you notice me walking up?",
+"Don't look past me. Not you too.",
+"Is anyone missing you tonight? I always wonder that.",
+"A stranger waved to me last spring. You could, too.",
+"You don't have to like me. I'd be glad, though.",
+"Strangers always spoke to my louder friend. Now it's me.",
+"I'll lie awake over you. You'll forget me by supper.",
+"Oh... may I talk to you?"
+]
+},
+"year/A good year | On the front, beside READ MORE": {
+"man": [
+"Oh. It went well, and I can still stay?",
+"Everybody's so cheerful. Could I stand near you?",
+"A good year, and I still sighed. Is that allowed?"
+],
+"woman": [
+"We're better off. Oh, I nearly smiled just now.",
+"If there's a feast, will somebody come and fetch me?",
+"Good years make me cry. Don't mind me."
+]
+},
+"year/A hard year | On the front, beside READ MORE": {
+"man": [
+"Who cheers you up, when it's been this hard?",
+"Poorer or not, I'd choose you all again. Oh...",
+"Please keep saying good morning. Even after this year."
+],
+"woman": [
+"We've less now. Can we still eat together?",
+"Was it my fault? You'd tell me, wouldn't you?",
+"Tell me it'll get better."
+]
+},
+"year/I am Best Fighter | They dealt the most damage": {
+"man": [
+"Does the Best Fighter get to sit with you?",
+"Oh. You saw me fight?",
+"I can hug gently, too. If anybody wants one."
+],
+"woman": [
+"Will you pick me for the next fight, too?",
+"Enemies never walk past me. That's something.",
+"Oh, I do tell them sorry. Very quietly."
+]
+},
+"year/I am Best Worker | A merc, the most work done": {
+"man": [
+"Oh, you noticed it was done? I never said.",
+"If I stopped working, would anyone come looking?",
+"I work late. It's less lonely than bed."
+],
+"woman": [
+"I sigh a lot, but I do get it done.",
+"Say well done again. I'll work all week on that.",
+"Working stops me moping. Mostly."
+]
+},
+"year/I am Toughest | They took the most damage": {
+"man": [
+"It hurts more when you don't say good morning.",
+"I wasn't sure anyone would help me up. So I stood.",
+"Toughest? Oh, but I cry at songs."
+],
+"woman": [
+"Oh, I'm still standing. Were you worried?",
+"Tough people like a hug, too. Just so you know.",
+"I can take the blows. Just don't forget me out there."
+]
+},
+"year/I am Quick Thinker | They passed the most checks on the way": {
+"man": [
+"I lie awake worrying. By morning, I know what to do.",
+"Will you wait while I puzzle it out? People don't.",
+"Oh. I was useful, then?"
+],
+"woman": [
+"I always expect the way to be shut. It helps.",
+"Once the way's clear, don't go on without me.",
+"Stuck again? I'll come. I'm used to stuck."
+]
+},
+"year/I am Rising Star | They learned the most": {
+"man": [
+"Can I show you what I've learned? It won't take long.",
+"I got better. Oh... you noticed?",
+"If I don't need lessons, will you still come by?"
+],
+"woman": [
+"A star's a lonely thing to be. Stay a bit?",
+"If I get good enough, will you keep me?",
+"Oh, I really am improving. I checked twice."
+]
+},
+"year/I am Most Hurt | They were wounded the most": {
+"man": [
+"Oh. You kept count of that? For me?",
+"When I'm laid up, could you leave the door open?",
+"If something falls, I'm under it."
+],
+"woman": [
+"The pain's all right. It's the empty chair beside me.",
+"Oh... I heal slowly. Please don't fill my place.",
+"Hold my hand next time? I won't squeeze hard."
+]
+},
+"year/I am Best Loaner | A merc, lent out for the most gold": {
+"man": [
+"I pack early, in case someone comes to say goodbye.",
+"A week is long without you.",
+"Oh. You didn't lend me out to be rid of me?"
+],
+"woman": [
+"All that gold for me? Oh. Did they feel cheated?",
+"Somebody paid gold to have me around. Me.",
+"Next time I'm lent out... could you fetch me back yourself?"
+]
 }
 },
 "own": {

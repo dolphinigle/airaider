@@ -3668,6 +3668,166 @@
 "I wake up and don't know which home.",
 "May I unpack? I wasn't sure."
 ]
+},
+"road/A thing or an animal | Anything in the road that is no person": {
+"man": [
+"Whatever it costs, put it on me.",
+"I walked past, that time. Not today.",
+"Slowly. I rushed, before.",
+"Please don't call this brave.",
+"Can I have the next one too?",
+"Nobody come after me. Promise.",
+"I'd be ashamed to stand and watch.",
+"This won't settle it. I know that.",
+"You've nothing to fear from me now.",
+"I'd hoped you'd send me.",
+"You needn't trust me. I wouldn't.",
+"Don't let me do you harm. Please."
+],
+"woman": [
+"Forgive me, whatever you are.",
+"No help, thank you. I mean it.",
+"I'll light a candle tonight. Not for me.",
+"Is it bad that I'm glad of this?",
+"I'll be gentle. I had to learn.",
+"Look away, if you'd rather.",
+"They used to call me careful.",
+"Don't spare me the next one, either.",
+"I've been dreading an easy day.",
+"Have I earned this one yet?",
+"If I falter, don't cover for me.",
+"Let me be of some use today."
+]
+},
+"road/A person | Said to them, face to face": {
+"man": [
+"Curse me, if it helps.",
+"Do you pray? I'm still learning.",
+"I'll hear you out. All of it.",
+"Please. I've enough to carry already.",
+"Did I ever wrong you? Tell me.",
+"Your name, please. Last time, I never asked.",
+"I used to walk past people.",
+"I have wronged strangers before. I'd hate to wrong you."
+],
+"woman": [
+"Have you done something you can't undo?",
+"I'm not here to judge you.",
+"I'll look you in the eye, this time.",
+"If you must strike, strike me.",
+"Someone trusted me, before you. Be careful.",
+"Don't be quick to forgive me.",
+"Let's do nothing we'll regret tonight.",
+"I don't want to be your worst memory."
+]
+},
+"year/A good year | On the front, beside READ MORE": {
+"man": [
+"We have plenty. Who nearby has none?",
+"Spend my part on the roof.",
+"It's good, seeing you less worried."
+],
+"woman": [
+"Such a good year. I caught myself singing.",
+"Am I allowed this?",
+"So much luck. Who's paying for it?"
+]
+},
+"year/A hard year | On the front, beside READ MORE": {
+"man": [
+"Put me on half rations.",
+"None of you deserved this year.",
+"I've had worse years. I'd earned those."
+],
+"woman": [
+"Was it me? Did I bring this?",
+"Take my wages. Please.",
+"I prayed it would only fall on me."
+]
+},
+"year/I am Best Fighter | They dealt the most damage": {
+"man": [
+"I remember every one I hit.",
+"I'd hoped to be good at something gentler.",
+"Please don't cheer me for hurting people."
+],
+"woman": [
+"Don't learn fighting from me.",
+"If I hit them, you needn't.",
+"Hitting comes easily to me. That's what frightens me."
+]
+},
+"year/I am Best Worker | A merc, the most work done": {
+"man": [
+"Don't thank me. What's next?",
+"I can sleep, if I've worked enough.",
+"Is there a worse job going?"
+],
+"woman": [
+"All that work, and it still isn't enough.",
+"Did I take somebody's job? I'm sorry.",
+"Some things can be mended. I like those."
+]
+},
+"year/I am Toughest | They took the most damage": {
+"man": [
+"Is somebody hitting you? Call me over.",
+"I can't fall yet. I still owe.",
+"Save the bandages for someone else."
+],
+"woman": [
+"Each blow, I thought, that's fair.",
+"Stay behind me. Please.",
+"They hit me, and I felt calmer."
+]
+},
+"year/I am Quick Thinker | They passed the most checks on the way": {
+"man": [
+"If only I'd thought this fast back then.",
+"Something broken? Let me try.",
+"We got past, and nobody bled. I liked that."
+],
+"woman": [
+"I'd sooner open a gate than fight.",
+"I lie awake thinking. At least it's useful.",
+"Let me go ahead. I'll clear the road."
+]
+},
+"year/I am Rising Star | They learned the most": {
+"man": [
+"I'm learning. It doesn't undo anything.",
+"I learned it too late for someone.",
+"Whatever I've learned, use it up."
+],
+"woman": [
+"More skilled, yes. Better, I don't know.",
+"Rising? I started very low.",
+"Teach me the hardest part next."
+]
+},
+"year/I am Most Hurt | They were wounded the most": {
+"man": [
+"It hurts. I don't mind it.",
+"Don't be sad over my wounds. They're fair.",
+"Save the clean bandages. Rags will do me."
+],
+"woman": [
+"Does it count, being hurt this often?",
+"No easy jobs for me, please.",
+"I never ask for anything for the pain."
+]
+},
+"year/I am Best Loaner | A merc, lent out for the most gold": {
+"man": [
+"I hope the gold bought you something warm.",
+"None of that gold's mine. Good.",
+"Lend me to whoever's worst off."
+],
+"woman": [
+"Did they speak well of me? They shouldn't.",
+"I always fear you won't want me back.",
+"Next time, lend me for nothing."
+]
 }
 },
 "own": {

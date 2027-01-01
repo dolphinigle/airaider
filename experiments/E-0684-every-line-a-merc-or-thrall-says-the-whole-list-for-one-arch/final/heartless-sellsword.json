@@ -3668,6 +3668,166 @@
 "My old terms are void. We start again.",
 "Nobody feared me out there. I'd got used to it."
 ]
+},
+"road/A thing or an animal | Anything in the road that is no person": {
+"man": [
+"My rate starts now.",
+"I feel nothing. I did check.",
+"Nobody speaks until I'm finished.",
+"You. What would you fetch?",
+"If I fall, my share isn't yours.",
+"No cheering. It's work.",
+"My last captain paid extra for going first.",
+"Nothing personal. It never is.",
+"Agree the price before I touch it.",
+"Remember who walked up. I'll be charging.",
+"I'd walk away, but you've paid.",
+"Whatever this is, I'll sleep fine tonight."
+],
+"woman": [
+"Put this one against my name.",
+"Quiet. I'm working.",
+"I'd do this for your enemies too.",
+"Coin afterwards. Not talk.",
+"I'll have forgotten you by tomorrow.",
+"A friend would do this free. I'm not.",
+"Don't tell me you pity it.",
+"My old company settled up before this part.",
+"Is this worth my time?",
+"I want this one paid in silver.",
+"Just this. Nothing extra.",
+"I'll go. I want a third of its worth."
+]
+},
+"road/A person | Said to them, face to face": {
+"man": [
+"I'm bought already. You can still bid.",
+"State your business. Briefly.",
+"I don't hate you. Know that.",
+"Who'd pay for you?",
+"Tears don't move me. Coin does.",
+"I have no side. Talk freely.",
+"Three words. Then I decide.",
+"I've been called cruel. I'm only hired."
+],
+"woman": [
+"Don't look for a kind face here.",
+"They could've sent someone nicer. They sent me.",
+"Does anybody owe you money?",
+"I won't lie to you. Nobody's paid me to.",
+"People beg me. It wastes their breath.",
+"I'm paid to stand here. Are you?",
+"Keep your name. I won't need it.",
+"Whatever I do now, it's been paid for."
+]
+},
+"year/A good year | On the front, beside READ MORE": {
+"man": [
+"Full chest. I'll stay, then.",
+"Now you're worth robbing. Bar the door.",
+"Good. Charge the next client more."
+],
+"woman": [
+"Don't thank luck. You paid for this.",
+"Who gets the gold if you die?",
+"I've walked out on richer companies."
+]
+},
+"year/A hard year | On the front, beside READ MORE": {
+"man": [
+"Take the ugly jobs. They pay.",
+"I don't work for promises.",
+"Nobody's offered me better. Yet."
+],
+"woman": [
+"Who do we kill to fix this?",
+"My last captain ran dry. I walked.",
+"You look for comfort. I look for work."
+]
+},
+"year/I am Best Fighter | They dealt the most damage": {
+"man": [
+"Want somebody hit? You know my terms.",
+"Best Fighter. Tell whoever's hiring.",
+"Did you count the blows? I charge for each."
+],
+"woman": [
+"Pay somebody else to hit softly.",
+"Nobody I hit this year made me angry.",
+"You've read it. Raise my price."
+]
+},
+"year/I am Best Worker | A merc, the most work done": {
+"man": [
+"Work's work. This kind doesn't scream.",
+"You hired a killer. You got a mule.",
+"I did it for coin, not you."
+],
+"woman": [
+"Killing's quicker. This pays too.",
+"Best Worker. Elsewhere I'd charge double.",
+"It was paid for, so it's done."
+]
+},
+"year/I am Toughest | They took the most damage": {
+"man": [
+"Want me dead? Send somebody dearer.",
+"They tire. I wait. Then I finish.",
+"Still standing. You still owe me."
+],
+"woman": [
+"Stand behind me. Two silver.",
+"It hurt. I didn't mention it.",
+"Toughest. So nobody needs to weep for me."
+]
+},
+"year/I am Quick Thinker | They passed the most checks on the way": {
+"man": [
+"Thinking costs you the same as killing.",
+"Most strangers have a price. I ask it.",
+"Locked doors don't beg. I prefer them."
+],
+"woman": [
+"You thought I only killed?",
+"I tell strangers what happens next. They move.",
+"Delays cost money. I don't allow them."
+]
+},
+"year/I am Rising Star | They learned the most": {
+"man": [
+"Nobody I'm sent after will enjoy this.",
+"I had slow habits. I dropped them.",
+"Don't clap. It puts me off."
+],
+"woman": [
+"Rising Star. Sounds expensive. Good.",
+"I don't waste a step now.",
+"Somebody here's still better. Who?"
+]
+},
+"year/I am Most Hurt | They were wounded the most": {
+"man": [
+"I'll charge by the wound.",
+"Don't be kind. Pay the healer.",
+"I bled on your time. Remember that."
+],
+"woman": [
+"Did you think I'd die? Be honest.",
+"No grudges. They were paid too.",
+"Keep your pity."
+]
+},
+"year/I am Best Loaner | A merc, lent out for the most gold": {
+"man": [
+"Had they offered more, I'd have stayed.",
+"One master, another master. Same week.",
+"A week's enough. Then they want to chat."
+],
+"woman": [
+"You got the gold. What's my cut?",
+"What if they hire me against you?",
+"I never learned their names. Nobody paid for that."
+]
 }
 },
 "own": {

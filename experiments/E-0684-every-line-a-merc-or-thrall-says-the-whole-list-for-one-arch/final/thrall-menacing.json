@@ -3344,6 +3344,154 @@
 "Stop by my cell tonight, {n}. I'll be awake.",
 "Few people here talk to me, {n}. You did."
 ]
+},
+"road/A thing or an animal | Anything in the road that is no person": {
+"man": [
+"Don't hurry me, please. I do dislike that.",
+"Now, which of us is more patient?",
+"Smile, everyone. I am.",
+"You'd let me near this, leader? How trusting.",
+"Back home, everything got out of my way.",
+"Good day to you. Manners first, always.",
+"I'll think about this in my cell tonight.",
+"Would you miss me, leader? Be honest.",
+"I do like being sent first.",
+"You may look away now. I won't.",
+"Something new. I was growing tired of studying guards.",
+"I shan't raise my voice to you. I never do."
+],
+"woman": [
+"Nobody touch it before I do, please.",
+"May I keep a little piece of it?",
+"I'm hardly ever afraid. It troubles people.",
+"If I'm slow, it's because I'm enjoying myself.",
+"I always count the steps back. Just a habit.",
+"I hope I dream about this one.",
+"Say my name if you need me. Softly.",
+"Don't thank me yet, leader.",
+"I'm told I stare. Do forgive me.",
+"Oh, I could stay here all night.",
+"I'll tell you about it after. Most of it.",
+"They always told me to be sweeter. Watch me try."
+]
+},
+"road/A person | Said to them, face to face": {
+"man": [
+"Is anyone expecting you tonight?",
+"I was told to be polite. I'm being polite.",
+"Do you sleep well? I hardly sleep.",
+"Take your time. I always do.",
+"Tell me the truth, please. I can hear lies.",
+"They let me out for you.",
+"What shall I call you, afterwards?",
+"You remind me of someone. I was fond of them."
+],
+"woman": [
+"Don't mind them. Mind me.",
+"What frightens you most? I'm only asking.",
+"I've no orders about you yet.",
+"May I stand behind you? I prefer it.",
+"Come a little nearer. I speak softly.",
+"I'll know you again. Anywhere, I think.",
+"Which of us should worry, do you think?",
+"I shan't touch you without asking first."
+]
+},
+"year/A good year | On the front, beside READ MORE": {
+"man": [
+"You've grown comfortable. I'm so pleased for you.",
+"You've so much to lose now.",
+"Fat purses, slow guards. I do notice."
+],
+"woman": [
+"May I carry the strongbox? I'd be careful.",
+"Better off? Then come and tell me everything.",
+"I like you all cheerful. You stand closer."
+]
+},
+"year/A hard year | On the front, beside READ MORE": {
+"man": [
+"Feed the guards first. I can wait.",
+"Who do you still trust? I'm only asking.",
+"A bad year doesn't trouble me. I'm patient."
+],
+"woman": [
+"Save the candles. I see well enough.",
+"Please don't let any guards go.",
+"Hungry neighbours turned nasty at home. I stayed polite."
+]
+},
+"year/I am Best Fighter | They dealt the most damage": {
+"man": [
+"Now you know who you've been feeding.",
+"You pointed, and I went. Wasn't that nice?",
+"Nobody hit harder? Do tell the guards."
+],
+"woman": [
+"I never hurry a blow. They see it coming.",
+"Stand closer. I only hit who you say.",
+"Who would you like next?"
+]
+},
+"year/I am Best Thrall | A thrall, the most work done": {
+"man": [
+"You see? I do everything you say.",
+"I know every corner of this fort now.",
+"Shall I polish the keys next?"
+],
+"woman": [
+"I've been so good. Does that worry you?",
+"Let me do your room next. I'm thorough.",
+"The guards check my work twice. I don't mind."
+]
+},
+"year/I am Toughest | They took the most damage": {
+"man": [
+"I let them finish. It's only polite.",
+"Would you like a try? I shan't move.",
+"So many blows. I know every face."
+],
+"woman": [
+"They stop when I smile.",
+"Does it bother you that I'm still standing?",
+"Harder, I tell them. They never like that."
+]
+},
+"year/I am Quick Thinker | They passed the most checks on the way": {
+"man": [
+"I ask nicely, once. People do move.",
+"Shall I show you what's wrong with your gate?",
+"Strangers tell me things. I only stand near them."
+],
+"woman": [
+"I lower my voice, and they let us by.",
+"Take your time, I tell them. They hurry.",
+"I have all night to think about locks."
+]
+},
+"year/I am Rising Star | They learned the most": {
+"man": [
+"I learn fast. You ought to know that.",
+"Who taught me? I watched all of you.",
+"Imagine me next spring."
+],
+"woman": [
+"You keep letting me learn. Are you sure?",
+"I'm not finished yet. Isn't that nice?",
+"Give me the difficult part. I've got all night."
+]
+},
+"year/I am Most Hurt | They were wounded the most": {
+"man": [
+"You keep mending me. I do wonder why.",
+"Hurt more than anyone, and the guards still step back.",
+"Do ask where it hurts. You'll have to come closer."
+],
+"woman": [
+"Were you worried? You can tell me.",
+"I like to watch the needle go in.",
+"Wounded so often, and I always wake up."
+]
 }
 },
 "own": {

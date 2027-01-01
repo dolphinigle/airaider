@@ -3344,6 +3344,154 @@
 "{n}'s back. I'll learn their habits again.",
 "Back for good, {n}? Whatever you like."
 ]
+},
+"road/A thing or an animal | Anything in the road that is no person": {
+"man": [
+"Is this close enough, or closer?",
+"Me, before all the others? Oh. Yes.",
+"Yes, master. Whichever side you want me on.",
+"I hope I'm no bother to you.",
+"I don't mind going. Really, I don't.",
+"You picked me. I'll try to deserve it.",
+"However you'd do it, that's how I'll do it.",
+"Let me know after if I did well.",
+"If you change your mind, I'll come straight back.",
+"Say it once more, so I get it right.",
+"I'm glad it's you deciding and not me.",
+"At the quarry they'd whistle and I'd go. Like now."
+],
+"woman": [
+"Was it me you meant? I'm going.",
+"Which hand would you like me to use?",
+"Excuse me. I've been sent to you.",
+"Back home, I fetched whatever nobody else would.",
+"Yes, master. Is this fast enough?",
+"I like it when you point. It's easier.",
+"What do I think of it? Whatever you think.",
+"Will you say when it's enough?",
+"One kind word after and I'm happy all week.",
+"Yes! Oh. I should've asked what to do.",
+"Am I in anyone's way, going up here?",
+"Tell me off now, if you're going to."
+]
+},
+"road/A person | Said to them, face to face": {
+"man": [
+"What would you like to be called?",
+"Yes? Oh. I thought you said something.",
+"I don't decide anything. I only came over.",
+"I have to do as they say. You understand?",
+"I'd like us both to do as we're asked.",
+"Hello. Should I stand, or would you rather I knelt?",
+"If you raise your voice, I'll only agree with you.",
+"You speak first, if you like."
+],
+"woman": [
+"I say yes too quickly. Be fair with me.",
+"Do you get ordered about too?",
+"I can wait, if you need to think.",
+"Am I saying this badly? I can start again.",
+"I'd like them to be pleased with us both.",
+"Be as rude as you like. I'm used to it.",
+"I never know what I want. Do you?",
+"You'll say if I'm being rude, won't you?"
+]
+},
+"year/A good year | On the front, beside READ MORE": {
+"man": [
+"Good year, was it? I'll say so too.",
+"Everybody's orders sound gentler after a good year.",
+"More to carry now. I don't mind."
+],
+"woman": [
+"We did well. Am I allowed to say we?",
+"Yes, master. A very good year.",
+"It went well, so I'll change nothing. Yes?"
+]
+},
+"year/A hard year | On the front, beside READ MORE": {
+"man": [
+"I'll work quietly. You've had enough trouble.",
+"Was it a bad year? I didn't like to ask.",
+"Whatever you try next, I'll say yes."
+],
+"woman": [
+"Would it help if I got up earlier?",
+"I can do without a candle at night.",
+"We're poorer. Are you angry, master?"
+]
+},
+"year/I am Best Fighter | They dealt the most damage": {
+"man": [
+"You point, I hit. Was that right?",
+"Does everybody have to be afraid of me now?",
+"I still step aside for everybody on the stairs."
+],
+"woman": [
+"Best Fighter? Yes, if you say so.",
+"Was it too hard? I can hit softer.",
+"You pick who I hit. That helps."
+]
+},
+"year/I am Best Thrall | A thrall, the most work done": {
+"man": [
+"I hope nobody else feels bad about it.",
+"Did I do too much? I can go slower.",
+"Whatever's next, just point. I'll start."
+],
+"woman": [
+"All I did was say yes.",
+"Best Thrall? Was it all done how you like?",
+"An empty afternoon frightens me. I'd sooner work."
+]
+},
+"year/I am Toughest | They took the most damage": {
+"man": [
+"May I sit down now, or not yet?",
+"Nobody said I could fall down.",
+"They hit me so much. Was I in the way?"
+],
+"woman": [
+"I stay where you put me.",
+"I shut my eyes and listen for you.",
+"I'm never angry with them. Is that wrong?"
+]
+},
+"year/I am Quick Thinker | They passed the most checks on the way": {
+"man": [
+"I just guess what you'd want done.",
+"Quick Thinker? Only when it's for you, master.",
+"I got us past. Was there a proper way?"
+],
+"woman": [
+"Strangers get nicer if you agree with them.",
+"Did I speak up too soon?",
+"I can't bear everybody standing about cross."
+]
+},
+"year/I am Rising Star | They learned the most": {
+"man": [
+"I learned it the way you like it.",
+"Better than before? Truly? I wasn't sure.",
+"Now you'll expect more of me. Yes, all right."
+],
+"woman": [
+"You pick what I learn next. I never know.",
+"Me, good at something? Yes, master.",
+"Am I doing it right now? All of it?"
+]
+},
+"year/I am Most Hurt | They were wounded the most": {
+"man": [
+"I can work with a bandage on.",
+"Most Hurt. Is that good or bad, master?",
+"Did I use up too many bandages?"
+],
+"woman": [
+"You weren't angry that I got hurt?",
+"I say it's nothing. It isn't always nothing.",
+"I always drink the bitter medicine. All of it."
+]
 }
 },
 "own": {

@@ -3344,6 +3344,154 @@
 "Tell me what {n} needs. I'll fetch it.",
 "I'm still here, {n}, and still happy."
 ]
+},
+"road/A thing or an animal | Anything in the road that is no person": {
+"man": [
+"You shouldn't have to touch this yourself.",
+"Look after our leader while I'm busy.",
+"Call my name and I'll come straight back.",
+"Whatever you are, my master needs this road.",
+"Back home, nobody trusted me with much.",
+"This one's for you.",
+"Oh, you're letting me go up alone!",
+"I'll be thinking of you the whole time.",
+"Are you comfortable waiting there?",
+"How would you like it done?",
+"I wish I'd spotted this before you had to.",
+"Watch me, please. I do better when you watch."
+],
+"woman": [
+"Did you sleep enough for all this, master?",
+"Keep your hands safe. Use mine.",
+"Has our leader eaten? Somebody see to it.",
+"I belong to somebody kind. Please remember that.",
+"Just nod, and I'll go.",
+"You've enough to worry about. Leave me this.",
+"I used to hide from strange things.",
+"Tonight I'll ask you if I did well.",
+"Please, don't come any closer for my sake.",
+"If it's worth having, it's yours.",
+"I've been wanting to be useful all day.",
+"Even this beats a day without you."
+]
+},
+"road/A person | Said to them, face to face": {
+"man": [
+"Have you met my master? You should.",
+"Do you have somebody to look after you?",
+"Be angry with me, if you must be angry.",
+"Don't pity me. I'm where I want to be.",
+"I can't promise anything. I'd have to ask.",
+"I'd like to take back good news of you.",
+"Be polite to my leader, won't you?",
+"Ask me anything, except to leave my leader."
+],
+"woman": [
+"Nobody troubles my master while I'm here.",
+"Tell me your name. I'll pass it on.",
+"I'll be as kind as I'm allowed.",
+"I've somebody to make proud today.",
+"Do I look happy? I am, you know.",
+"Have you ever belonged somewhere? I do now.",
+"My leader sent me to you. I'm so glad.",
+"Good day. I was sent, and gladly."
+]
+},
+"year/A good year | On the front, beside READ MORE": {
+"man": [
+"Good news reaches the cells too. I'm so glad.",
+"Your step sounds lighter after a year like that.",
+"Are you proud of this year? I'm proud of you."
+],
+"woman": [
+"It went well for you. That's all I wanted.",
+"Have something nice tonight. Just for you.",
+"I'd wished you a year like this."
+]
+},
+"year/A hard year | On the front, beside READ MORE": {
+"man": [
+"Was it very heavy for you, master?",
+"Give me more work. Let me help.",
+"I'd still choose your fort."
+],
+"woman": [
+"Call for me when you can't sleep.",
+"You kept us together. I saw that.",
+"Did you go short this year? Have my supper."
+]
+},
+"year/I am Best Fighter | They dealt the most damage": {
+"man": [
+"Did I keep you safe?",
+"They wanted to hurt you. I couldn't have that.",
+"Don't be afraid of me. I'm still yours."
+],
+"woman": [
+"Take me along next time. Please, I hit hard.",
+"Did you see me fight? I hoped you would.",
+"Anyone who comes for you meets me."
+]
+},
+"year/I am Best Thrall | A thrall, the most work done": {
+"man": [
+"It should say your best thrall, master.",
+"What else needs doing? I'm ready.",
+"Did all my work make your days easier?"
+],
+"woman": [
+"I wake up wondering what you'll need.",
+"They tease me for working so gladly. Let them.",
+"Let me start tomorrow's work tonight."
+]
+},
+"year/I am Toughest | They took the most damage": {
+"man": [
+"You weren't frightened for me, were you?",
+"I think of your voice, and my knees hold.",
+"Any blow I took couldn't reach you."
+],
+"woman": [
+"Still standing. Still yours.",
+"I never knew I was strong before you.",
+"I can't fall down. You might need me."
+]
+},
+"year/I am Quick Thinker | They passed the most checks on the way": {
+"man": [
+"You wanted to get through, so I found a way.",
+"I lie awake thinking up ways through for you.",
+"What's in your way? Show me."
+],
+"woman": [
+"Clever? I just wanted you home by dark.",
+"Bring me your next puzzle, master. Any puzzle.",
+"You looked worried. I had to think of something."
+]
+},
+"year/I am Rising Star | They learned the most": {
+"man": [
+"I learn quickly when it's for you.",
+"I've got so much better. Are you less tired now?",
+"Back home I was the slow one. Not for you."
+],
+"woman": [
+"Ask me for something harder. Please.",
+"What do you wish I could do? I'll learn it.",
+"You can count on me for more now."
+]
+},
+"year/I am Most Hurt | They were wounded the most": {
+"man": [
+"It's only me. Have you eaten today?",
+"I'd take them all again for you.",
+"I hid the worst ones. You had enough worries."
+],
+"woman": [
+"I heal quicker when you look in.",
+"I only minded the days I couldn't serve you.",
+"I kept asking whether you were all right."
+]
 }
 },
 "own": {

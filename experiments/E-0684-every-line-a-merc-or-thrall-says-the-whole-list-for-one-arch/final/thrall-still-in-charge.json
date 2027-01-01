@@ -3344,6 +3344,154 @@
 "Standards slipped without you, {n}. Help me put them right.",
 "{n}, back already? I'd have given you longer."
 ]
+},
+"road/A thing or an animal | Anything in the road that is no person": {
+"man": [
+"Nobody informed me of this. Why not?",
+"You there, take notes while I'm busy.",
+"I approved this road. I didn't approve this.",
+"On my ship, the bosun saw to these.",
+"Somebody should have dealt with this before I arrived.",
+"A chair, somebody. I may be a while.",
+"Good of you all to save me this one.",
+"Enter this in the log, under my name.",
+"I'm to do it myself? How unusual.",
+"Very well. I'll make time for it.",
+"You're holding up my whole household, you know.",
+"Keep my tea warm. I'm going over there."
+],
+"woman": [
+"Who put this on my route?",
+"Somebody hold my handkerchief. No, hold it nicely.",
+"Stand up straight, all of you. I'm about to begin.",
+"I'll inspect it first. I inspect everything first.",
+"Good day. I don't usually come out in person.",
+"One of you should have offered by now.",
+"Hm. I'd have put it further left.",
+"I'll allow this one delay. Only one.",
+"In my kitchen, nothing turned up without my leave.",
+"Clap at the end, not during.",
+"You did well to bring me along. Good thinking.",
+"Remind me tomorrow to have this road looked at."
+]
+},
+"road/A person | Said to them, face to face": {
+"man": [
+"You may begin. I'm listening.",
+"Nobody announced you. I do apologise for my staff.",
+"Did you have an appointment with me?",
+"I came over in person. You're welcome.",
+"In my regiment, you'd have saluted by now.",
+"I'm very fair to those under me. You'll see.",
+"Short answers, if you would. I've a household to run.",
+"I can give you five minutes. Six, if you're polite."
+],
+"woman": [
+"Name first, then your business. That's how I like it.",
+"Who do you answer to? I'll want a word with them.",
+"Don't mind my escort. They only move when I say.",
+"You were expecting somebody lesser, I imagine.",
+"Look at me, not them. I decide things.",
+"I ran a busy workshop. I'll soon sort you out.",
+"Has anyone seen to you yet? How slack of them.",
+"I shall be civil. See that you are too."
+]
+},
+"year/A good year | On the front, beside READ MORE": {
+"man": [
+"We've done well. I do run a tidy fort.",
+"Bring me the accounts. I like reading good ones.",
+"Better off, are we? Then hire a second cook."
+],
+"woman": [
+"On my ship, good years meant double pudding. Arrange it.",
+"I'm pleased with you all. Stand up straight and enjoy it.",
+"Richer already? And I've barely started on you."
+]
+},
+"year/A hard year | On the front, beside READ MORE": {
+"man": [
+"Money's short? Very well. One pudding at dinner, not two.",
+"I've decided to keep you all on. Every one.",
+"My regiment had lean years. We polished the buttons anyway."
+],
+"woman": [
+"Bring me the bills. I'll frown at them properly.",
+"Nobody's to blame. I've looked into it.",
+"We start afresh tomorrow. Wake me at ten."
+]
+},
+"year/I am Best Fighter | They dealt the most damage": {
+"man": [
+"I was only showing you all how it's done.",
+"Those enemies had no manners. I had to be firm.",
+"Must I do everything here? Even the hitting?"
+],
+"woman": [
+"Watch my elbow next time. You'll soon pick it up.",
+"My old guards never let me go first.",
+"Rub my shoulder. All that hitting has made it stiff."
+]
+},
+"year/I am Best Thrall | A thrall, the most work done": {
+"man": [
+"Best Thrall? A misprint. It's Head of the House.",
+"I only helped out so you'd learn how.",
+"I outworked my own staff? I'm too soft on you."
+],
+"woman": [
+"You've put my picture over the wrong title, dear.",
+"Thrall. Is that higher than captain? It must be.",
+"In my kitchen, the hardest worker cut the cake. Fetch one."
+]
+},
+"year/I am Toughest | They took the most damage": {
+"man": [
+"You let them hit me? We'll discuss it over dinner.",
+"In future, they may hit me by appointment only.",
+"I couldn't fall over. My regiment would have worried."
+],
+"woman": [
+"I stayed standing. Nobody had brought me a chair.",
+"Blows? I thought they were trying to get my attention.",
+"At my shipyard I stood all day. It helps."
+]
+},
+"year/I am Quick Thinker | They passed the most checks on the way": {
+"man": [
+"Have that road mended. I can't think of everything.",
+"Ask me first next time. It saves such a lot of bother.",
+"I ran a household of forty. A stuck door is nothing."
+],
+"woman": [
+"You'll solve the next one. I'll sit and watch.",
+"Write down how I did it. Use the good ink.",
+"Who keeps shutting doors in my way? Find out."
+]
+},
+"year/I am Rising Star | They learned the most": {
+"man": [
+"Rising? I was at the top already. Look again.",
+"My old tutor should hear this. Have him fetched.",
+"I've got better? You might have said I needed to."
+],
+"woman": [
+"You taught me nicely. You may keep the position.",
+"I learned it myself. One can't leave everything to staff.",
+"I'm better at it now. Do gather round and clap."
+]
+},
+"year/I am Most Hurt | They were wounded the most": {
+"man": [
+"Most Hurt? Then where is my second nurse?",
+"Were you worried about me? You may sit down.",
+"Bandages should be warmed first. I have said so."
+],
+"woman": [
+"All those wounds, and nobody brought me grapes.",
+"I was very brave about it. You may write that in.",
+"From now on, somebody walks in front of me."
+]
 }
 },
 "own": {

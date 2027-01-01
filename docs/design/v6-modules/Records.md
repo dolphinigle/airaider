@@ -242,7 +242,7 @@ None of them is a home step.
 
 **The special edition** (3419, 3434): the year's first paper. A MUST event, a retirement or a return takes the main place and the year is a band under it.
 
-**A small news is a story, so it is in no box:** who came back from a loan or was wounded for the first time has one, a small wound has a box. **Joined us** counts whoever was hired, won over, made a thrall, called back or born here and grown up. **On the year and by the eight of the year nobody has written lines:** with the AI on it writes them (one request a week for all comments but the front's), else nobody speaks there *(Claude's)*.
+**A small news is a story, so it is in no box:** who came back from a loan or was wounded for the first time has one, a small wound has a box. **Joined us** counts whoever was hired, won over, made a thrall, called back or born here and grown up. **On the year and by the eight of the year:** with the AI on it writes the comment (one request a week for all comments but the front's), else nobody speaks there *(Claude's)*. Written lines for both exist since 1 January 2027 (E-0684 `final/`, group `year`, three a moment) and are not in the game yet: v6-todo C62.
 
 **The year's page:** six numbers, the awards, then every week, its stories from the most stars down, the event before others at a tie; a quest counts 1, 2, 3 or 4 stars by difficulty; boxes at the foot, one a kind a week; more than eight people: seven and "+n".
 

@@ -3668,6 +3668,166 @@
 "I said yes too quickly. I never even asked about promotion.",
 "Use me soon. I feel like a newcomer."
 ]
+},
+"road/A thing or an animal | Anything in the road that is no person": {
+"man": [
+"Did everyone see who stepped up first?",
+"Hello, you. You're my next step up.",
+"Who usually does these? I want their place.",
+"If this goes well, I want a seat at your table.",
+"Could a captain do this? Then so can I.",
+"Don't help unless I ask. I want the full credit.",
+"Five years ago, nobody would've trusted me with this.",
+"I'm nervous. That stays within the squad.",
+"You picked me for this. I won't waste it.",
+"I asked for more responsibility. I suppose this is it.",
+"Which of our patrons would be impressed by this?",
+"Nobody makes captain from the back row."
+],
+"woman": [
+"Does this belong to anybody who matters?",
+"They call me pushy. Well, somebody has to go first.",
+"Afterwards, you and I should discuss my position.",
+"I've been passed over twice. Not today.",
+"You'll do nicely. I need something to be known for.",
+"One day I'll send somebody else to do this.",
+"If I get this wrong, does it count against me?",
+"Does anyone here know someone at court? I may need them.",
+"They said I'd copy letters all my life. Look at me now.",
+"Let this be the one that earns me a title.",
+"I want this on my record, whatever it is.",
+"Leave this to your next lieutenant."
+]
+},
+"road/A person | Said to them, face to face": {
+"man": [
+"You don't know my name yet? You will.",
+"I make a point of meeting everyone. Now it's your turn.",
+"Do we have any friends in common? Well-placed ones?",
+"People walked straight past me for years. I won't do that.",
+"Deal with me. I speak for the company today.",
+"Who's the most powerful person you know?",
+"Be straight with me. I could be a useful friend someday.",
+"I never lose a name. What's yours?"
+],
+"woman": [
+"In ten years, you'll boast that you met me.",
+"They call me a climber. You may as well know.",
+"What did you hope to become, when you were young?",
+"I came up from nothing. Fine manners won't fool me.",
+"Is anyone above you? I usually ask for them.",
+"I mean to come out of this better off. And you?",
+"Forgive the smile. I practised it for ambassadors.",
+"I'm only one of the squad for now. Only for now."
+]
+},
+"year/A good year | On the front, beside READ MORE": {
+"man": [
+"Good year. Which lords have noticed us yet?",
+"We ended the year richer. Now let's be invited places.",
+"After a year like this, innkeepers will learn my name."
+],
+"woman": [
+"You had a fine year. Will you need a deputy?",
+"My old neighbours said I'd come to nothing. What a year!",
+"We're better off than last spring. I still want more."
+]
+},
+"year/A hard year | On the front, beside READ MORE": {
+"man": [
+"Hard year. I was nobody once. I'm not going back.",
+"Poor year. Who still owes us a favour?",
+"We lost ground this year. It keeps me awake."
+],
+"woman": [
+"After a year like that, we need one rich friend.",
+"Let me help you plan. I can't bear another year like it.",
+"It was a bad year. Smile at the market anyway."
+]
+},
+"year/I am Best Fighter | They dealt the most damage": {
+"man": [
+"Nobody hit harder than me. So who do I lead?",
+"Best Fighter. Which generals read this paper?",
+"Who hit nearly as hard? I should watch them."
+],
+"woman": [
+"Introduce me as your best fighter. Every time.",
+"With every blow I think, nobody will overlook me now.",
+"Fight next to your best. People will notice you too."
+]
+},
+"year/I am Best Worker | A merc, the most work done": {
+"man": [
+"I did the most work here. Who chooses the foreman?",
+"I work where you'll walk past. Had you noticed?",
+"At home they called me idle. Print that number larger."
+],
+"woman": [
+"I start work before everyone. Somebody always asks who's up.",
+"Work beside me tomorrow. I'll mention you to the right people.",
+"I can't stop working. Somebody might catch me up."
+]
+},
+"year/I am Toughest | They took the most damage": {
+"man": [
+"I took more blows than anyone. Who was watching?",
+"I won't go down. I was down there for years.",
+"Toughest. That should open a few doors in town."
+],
+"woman": [
+"Being ignored hurt more than any of those blows.",
+"Each blow I take, I check that you saw it.",
+"Would a duke want a guard who doesn't fall over?"
+]
+},
+"year/I am Quick Thinker | They passed the most checks on the way": {
+"man": [
+"Every stranger on the road knows somebody. I ask who.",
+"Next time the road's blocked, send for me first.",
+"A shut door? I've had hundreds shut on me."
+],
+"woman": [
+"I can't stand at a closed gate. Others might get ahead.",
+"I smile at every gatekeeper. One day they'll work for me.",
+"I get us past things. Let me plan the next road."
+]
+},
+"year/I am Rising Star | They learned the most": {
+"man": [
+"I learn from whoever is best. Then I pass them.",
+"Last spring nobody wanted my opinion. Ask me now.",
+"I've improved so quickly. Are you worried for your chair?"
+],
+"woman": [
+"Who improved nearly as fast? I want them as a friend.",
+"I'm so much better now. Give me harder jobs, with witnesses.",
+"I was slow once, and they laughed. I learn quickly now."
+]
+},
+"year/I am Most Hurt | They were wounded the most": {
+"man": [
+"Wounded more than anyone. Surely that counts towards promotion.",
+"Do great captains have this many scars? I hope so.",
+"Visit me when I'm hurt. Bring somebody with influence."
+],
+"woman": [
+"I know the healer well now. Who does the healer know?",
+"I'm hurt so often because I won't stand at the back.",
+"You've printed my wounds. Print my plans as well."
+]
+},
+"year/I am Best Loaner | A merc, lent out for the most gold": {
+"man": [
+"Each week away, I learn who owns what.",
+"They paid well for me. Did they ask my name?",
+"As a boy I worked for scraps. Now they pay gold."
+],
+"woman": [
+"I shake every hand in the house before my week ends.",
+"I earned the most gold away. Shall we discuss my share?",
+"While I'm lent out, who sits next to you?"
+]
 }
 },
 "own": {

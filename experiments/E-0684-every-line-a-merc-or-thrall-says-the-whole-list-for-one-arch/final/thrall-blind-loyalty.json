@@ -3344,6 +3344,154 @@
 "Do people out there know about our master, {n}? They should!",
 "Need anything carried, {n}? You serve the master, so I'll help."
 ]
+},
+"road/A thing or an animal | Anything in the road that is no person": {
+"man": [
+"You picked me! Out of everybody here, you picked me!",
+"Show some respect, you. That's my master over there.",
+"Is this close enough? I can go closer.",
+"You said go, so my feet went.",
+"Tell me when to stop. I won't stop otherwise.",
+"I used to choose for myself. I chose so badly.",
+"Somebody stay close to master while I'm busy. Please!",
+"Tonight I'll tell all the cells you chose me.",
+"If you say it's easy, master, then it's easy.",
+"You're in the way of somebody very great.",
+"No grumbling, anyone. We're doing this because it's wise.",
+"Please keep watching, master. I'm braver when you do."
+],
+"woman": [
+"Don't thank me after. I'd never get to sleep!",
+"Go round it? Never! Master chose this way.",
+"I'm so glad you didn't send somebody else.",
+"Does it know whose company this is?",
+"Call me back if you like. That'll be wise too.",
+"I'm saying your words over, so I don't lose any.",
+"I always look back at you first. There. Now I'm ready.",
+"Nobody help me, please. I want this to be my present.",
+"I'd do this for you on my birthday, master.",
+"Will you be pleased? That's all I want to know.",
+"You never said to be scared, so I'm not.",
+"Was that a nod, master? I'm going on that nod!"
+]
+},
+"road/A person | Said to them, face to face": {
+"man": [
+"Speak up, please. My master should hear this too.",
+"Say what you like about me. Only me, though.",
+"I can't agree to anything until master nods.",
+"I haven't an opinion of you yet. I'm waiting for master's.",
+"Do you follow anybody? You should. It's lovely.",
+"Hello! Have you seen who I serve? Just look!",
+"Whatever's decided about you, it'll be fair. It always is.",
+"I was nobody much until I was captured. Good day!"
+],
+"woman": [
+"I've been sent to you. Me! Isn't that an honour?",
+"I used to doubt people too. I'm cured now.",
+"I'll be as kind to you as I'm told to be.",
+"Don't feel sorry for me. I serve the best there is.",
+"If I do this well, would you say so? Loudly?",
+"Who looks after you? I hope they're like mine.",
+"Careful what you say. I repeat it all to master.",
+"Hello! I've got my orders, and I think they're wonderful."
+]
+},
+"year/A good year | On the front, beside READ MORE": {
+"man": [
+"Of course it went well. You were in charge!",
+"I'm so proud of you, I can hardly eat.",
+"Anybody who doubted you should come and say sorry."
+],
+"woman": [
+"Do the neighbours know how clever you are? Somebody should tell them.",
+"You did this. The rest of us only carried things.",
+"Please, master, say how you did it. I'll learn it by heart."
+]
+},
+"year/A hard year | On the front, beside READ MORE": {
+"man": [
+"It wasn't you. It was the year's fault, all of it!",
+"Don't look at the accounts, master. They're being unfair to you.",
+"If we're poorer, you must have a reason. I'll wait."
+],
+"woman": [
+"I cried for you last night. Only quietly.",
+"Tell me it was a good year and I'll believe it.",
+"You still have me! I'll work till dark, then longer."
+]
+},
+"year/I am Best Fighter | They dealt the most damage": {
+"man": [
+"You pointed. I only ran where you pointed.",
+"They wanted to hurt you! What else could I do?",
+"All those fights... Were you pleased with me? Please say."
+],
+"woman": [
+"I shout for you when I hit them. Do you hear it?",
+"Should I have hit them harder, master? I can!",
+"My brother won all our fights. He didn't have you to fight for."
+]
+},
+"year/I am Best Thrall | A thrall, the most work done": {
+"man": [
+"You said work, so I worked. Why do the others stop?",
+"I wake up early, in case you want something.",
+"Most work of all the thralls! And all of it for you!"
+],
+"woman": [
+"When I'm tired, I picture you nodding. Then I carry on.",
+"Somebody said I should slow down. You never said that!",
+"Is it enough, master? I can start tomorrow's work tonight!"
+]
+},
+"year/I am Toughest | They took the most damage": {
+"man": [
+"Those blows might have hit you. I couldn't have borne it!",
+"Hit me all day, I'll still say you're wonderful.",
+"They can hit me. They can't say a word against you!"
+],
+"woman": [
+"Toughest? I shake all over when you frown.",
+"Put me where the blows land, master. I like being useful.",
+"I keep my eyes on you, and my legs stay up."
+]
+},
+"year/I am Quick Thinker | They passed the most checks on the way": {
+"man": [
+"How dare a gate be shut to you!",
+"I just think, what would you do? Then I do that.",
+"Any stranger would let us by, if they only met you!"
+],
+"woman": [
+"Me, a thinker? I only think what you think!",
+"If you say there's a way through, I look until there is.",
+"People used to talk over me. For you, I make them listen."
+]
+},
+"year/I am Rising Star | They learned the most": {
+"man": [
+"You thought I could learn, so I could!",
+"Now I'm more use to you! That's all I wanted.",
+"Tell me what to be good at next, master."
+],
+"woman": [
+"I've forgotten how they taught me at home. Your way's the only way.",
+"Watch me do it now! Is that how you want it?",
+"Even my mistakes were for you, master. There are fewer now!"
+]
+},
+"year/I am Most Hurt | They were wounded the most": {
+"man": [
+"I'd be hurt again tomorrow, if it helped you.",
+"It only aches when you're out of sight.",
+"The others say I should be careful. Did you say that?"
+],
+"woman": [
+"They moan about one scratch! Don't they know who it's for?",
+"Tell me to heal, master, and I'll heal.",
+"When the bandages go on, I talk about you. It helps."
+]
 }
 },
 "own": {

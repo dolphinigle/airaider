@@ -3344,6 +3344,154 @@
 "Nice having {n} back. Two of them don't agree, you know.",
 "You missed plenty, {n}. Bring a blanket and I'll tell you."
 ]
+},
+"road/A thing or an animal | Anything in the road that is no person": {
+"man": [
+"Two of them wanted to sneak round it. I didn't.",
+"I felt a hand push me. I know whose, too.",
+"No whispering while my back's turned. I always hear it.",
+"That's worth thicker soup, isn't it? Me, going up to this?",
+"My old master sent me to look at things too. I reported everything.",
+"You'll get the truth about this from me. They'd leave bits out.",
+"They hope I make a mess of this. I heard them.",
+"I didn't grumble when you picked me. Ask who did.",
+"Psst, friend. They sent me. If you're cross, be cross with them.",
+"So whose fault is all this? You can say.",
+"Give me a name, friend. Any name but yours.",
+"I hear a lot, friend. What have you heard?"
+],
+"woman": [
+"Any scratch on it was there before me.",
+"Stay close, please. I don't trust that lot behind me.",
+"I'll find out all about it, and only you will hear.",
+"Why me? There's a shirker back there who's done nothing since breakfast.",
+"They said I'd never dare. I heard it through the wall.",
+"Could I have the warmer corner, if I do this nicely?",
+"Somebody's been at the bread. Remind me, after this.",
+"Back home I knew every neighbour's business. I'll soon know yours.",
+"They cheated when we drew straws for this. I saw it.",
+"Next time, send the cook's favourite. I've done my share.",
+"Oh, they'll say I pushed in. You did send me, didn't you?",
+"Please let this go well. They'd love to blame me."
+]
+},
+"road/A person | Said to them, face to face": {
+"man": [
+"Did somebody send you? Just give me their name.",
+"Anything goes wrong here, I'm saying you started it.",
+"Has anyone warned you about me? It's all lies.",
+"I never forget a face, and my boss always asks me.",
+"Back home I knew everybody's business. What's yours?",
+"They say a grown man shouldn't carry tales. My boss likes them.",
+"Please, give me something good. It gets me the thicker soup.",
+"Let's swap. One of my lot sleeps on watch. Now you."
+],
+"woman": [
+"Between us, my lot can't agree on anything.",
+"Did anyone else come this way? What did they say?",
+"They argued over who had to face you. I lost.",
+"Don't look at me like that. Stopping was their idea.",
+"Has somebody wronged you? I'm very good with names.",
+"Stand where my boss can see us. I want this noticed.",
+"Say it quietly. They get jealous when I find things out.",
+"You can trust me more than that lot. Ask my boss."
+]
+},
+"year/A good year | On the front, beside READ MORE": {
+"man": [
+"Good year, yet the cook still waters our soup. Just saying.",
+"You're better off now. Count the spoons, though.",
+"They'll all say it was their doing. I say it's yours."
+],
+"woman": [
+"More to go round now? I know which two hide theirs.",
+"Such a good year, and that sour one still grumbles about you.",
+"Did my whispers help you this year? Even a little?"
+]
+},
+"year/A hard year | On the front, beside READ MORE": {
+"man": [
+"Whatever they say about this year, it wasn't me.",
+"Bad year. Ask the cook where the butter goes.",
+"They blame you for how poor we are. I never joined in."
+],
+"woman": [
+"It's been a lean year. Two of them whisper about leaving. Not me.",
+"Don't sell me. Who else would let you know things?",
+"Want to save a bit? I know who wastes the candles."
+]
+},
+"year/I am Best Fighter | They dealt the most damage": {
+"man": [
+"They used to shove me. Not now I've hit so many.",
+"Best Fighter, me. That boaster with the big stories isn't speaking to me.",
+"Ask your squad who ducked. Then ask who did the hitting."
+],
+"woman": [
+"I'd sooner they went in front. They're slow, so I hit.",
+"Even my fists make them go quiet now.",
+"Did you see me fight? They'll say they helped. They didn't."
+]
+},
+"year/I am Best Thrall | A thrall, the most work done": {
+"man": [
+"Did you have to print it? They hate me enough.",
+"I work right beside them. That's how I hear it all.",
+"All that work was to please you. Did it?"
+],
+"woman": [
+"Two of them lean on their brooms when you leave. Not me.",
+"Does your best thrall get thicker soup? I've something for you.",
+"Half of their work was mine. They let you think otherwise."
+]
+},
+"year/I am Toughest | They took the most damage": {
+"man": [
+"Still on my feet, and I know who hid.",
+"So many blows, and they say I bruise for attention. Liars.",
+"Every time I got hit, somebody behind me had stepped aside."
+],
+"woman": [
+"They were hoping I'd go down. I heard them hoping.",
+"I took their blows. Could I sit nearer the fire now?",
+"That boaster wouldn't last two blows. I've had plenty."
+]
+},
+"year/I am Quick Thinker | They passed the most checks on the way": {
+"man": [
+"Something's in the road? Ask me. I'll find out whose fault it is.",
+"Quick, me. Quicker than that know-it-all you listen to.",
+"They stood about scratching their heads. I got you through. Remember that."
+],
+"woman": [
+"I get us past, and they say it's luck. Jealous, all of them.",
+"Anything shut, I have to know what's behind it. Useful, isn't it?",
+"Ask them who got stuck. Go on, ask."
+]
+},
+"year/I am Rising Star | They learned the most": {
+"man": [
+"Whoever taught me will want the credit. Don't give it.",
+"I like lessons. They forget I'm listening.",
+"See how much better I've got? Your favourite hasn't budged."
+],
+"woman": [
+"My ears got better too, if you need them.",
+"They hide how they do things from me now. I still see.",
+"Rising Star! The one by the door says I just flattered you."
+]
+},
+"year/I am Most Hurt | They were wounded the most": {
+"man": [
+"Every wound I got, I can name you whose fault it was.",
+"They saw it coming each time. Nobody warned me.",
+"You hear plenty from a sickbed. They think you're asleep."
+],
+"woman": [
+"Do they let me get hurt on purpose? Please find out.",
+"Put the grinning one in front next time. I've bled enough.",
+"My bandages were thin. I know who took the good ones."
+]
 }
 },
 "own": {

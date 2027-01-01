@@ -3668,6 +3668,166 @@
 "Don't move for me. I'll sleep anywhere.",
 "Part of me's still at my old place. It'll catch up."
 ]
+},
+"road/A thing or an animal | Anything in the road that is no person": {
+"man": [
+"I couldn't walk past this and sleep tonight.",
+"Did I just volunteer? I think I did.",
+"Hello, you. Let's see what you need.",
+"If I go quiet, somebody come and check on me.",
+"I wanted to stretch my legs anyway.",
+"Could somebody come with me? No, never mind.",
+"Think of whoever comes down this road after us.",
+"The other boys ran ahead. I always stopped for things.",
+"Nobody asked me, I know. I'd just like to.",
+"I'll be quick. I hate keeping people waiting.",
+"Maybe I should've asked for a second pair of hands.",
+"My brother would be rolling his eyes at me now."
+],
+"woman": [
+"Has everyone just walked past you?",
+"I said yes before I'd really looked at it.",
+"Don't get up. I'm happy to go.",
+"Somebody watch my back? Only if you're not busy.",
+"Tell me if I'm in your way, all right?",
+"Tomorrow I'll say no to something. Not today, though.",
+"Let's get you sorted, shall we?",
+"My old neighbours always knocked on my door for this.",
+"I'm a bit nervous. Don't fuss, I'm still going.",
+"No need to thank me, I'd only worry about it otherwise.",
+"Is everybody comfortable? Then I'll go and see to this.",
+"If you'd all like a rest, now's a good time."
+]
+},
+"road/A person | Said to them, face to face": {
+"man": [
+"Is there something I can do for you?",
+"I'd like us to be friends, if we can.",
+"Tell me what you need. I'm bad at saying no.",
+"Has it been a long day for you too?",
+"People say I'm too soft. I've never minded.",
+"I hate falling out with people. Shall we try not to?",
+"I'll be as fair to you as I can.",
+"I couldn't just walk by without saying hello."
+],
+"woman": [
+"Before anything else, are you all right?",
+"When did somebody last ask how you are?",
+"I'll hear your side first. That's only fair.",
+"Is somebody wondering where you are?",
+"Shall we sort this out, just us two?",
+"Strangers always tell me their troubles. You can, too.",
+"If I can do it for you, I will.",
+"Hello! I hope I'm not bothering you."
+]
+},
+"year/A good year | On the front, beside READ MORE": {
+"man": [
+"Good year, wasn't it? Tell me your favourite bit.",
+"We're doing well. Let's ask if the neighbours need anything.",
+"You did well by us this year. Have you eaten?"
+],
+"woman": [
+"Good year! Who still needs cheering up?",
+"There's a bit spare now. Who's going without something?",
+"My old neighbours would be so pleased for us."
+]
+},
+"year/A hard year | On the front, beside READ MORE": {
+"man": [
+"Hard year. Come and sit down.",
+"It wasn't your fault, this year. Did you need telling?",
+"I said I was all right a lot this year."
+],
+"woman": [
+"Rotten year. Who needs a hug?",
+"This year wore me out too. There, I said it.",
+"Bad year, but I'd pick you lot again."
+]
+},
+"year/I am Best Fighter | They dealt the most damage": {
+"man": [
+"The other boys called me soft. I still am, I hope.",
+"While I'm hitting them, they're not hitting you.",
+"Want to learn how I hit? I'm free all evening."
+],
+"woman": [
+"I always feel bad after hitting somebody. Do you?",
+"Don't be shy of me now.",
+"Stand behind me next time, if you're nervous."
+]
+},
+"year/I am Best Worker | A merc, the most work done": {
+"man": [
+"It needed doing, that's all.",
+"Was that a lot? I just kept seeing things to do.",
+"Anything you've been putting off? I'll do it now."
+],
+"woman": [
+"Somebody asked nicely, so I did theirs too.",
+"All that work, and my back aches. Don't tell the others.",
+"Too much on? Swap with me."
+]
+},
+"year/I am Toughest | They took the most damage": {
+"man": [
+"They were busy hitting me, so you got a rest.",
+"I do feel it, you know. I just don't say.",
+"Are you hurt? Never mind me, I'm still standing."
+],
+"woman": [
+"All those blows, and I only worried about you lot.",
+"Toughest? I cry when somebody's dog is poorly.",
+"Could somebody rub my shoulders? Only if you're not busy."
+]
+},
+"year/I am Quick Thinker | They passed the most checks on the way": {
+"man": [
+"Most strangers just want somebody to ask how they are.",
+"Something in our way? Let me look.",
+"If it's stuck, call me. Even if I'm asleep."
+],
+"woman": [
+"Quick? I hate keeping you waiting.",
+"Stranger in the road? Let me say hello first.",
+"I love it when we get past and nobody's hurt."
+]
+},
+"year/I am Rising Star | They learned the most": {
+"man": [
+"I got better so you wouldn't have to worry.",
+"Want teaching? We'll go slowly.",
+"I practised at night. I didn't want to bother you."
+],
+"woman": [
+"I used to nod when I didn't understand. I ask now.",
+"Now I can be some real use to you.",
+"Who's finding it hard? I was too. Come and sit."
+]
+},
+"year/I am Most Hurt | They were wounded the most": {
+"man": [
+"I kept saying it was nothing. It wasn't always nothing.",
+"Hurt somewhere? I know all the comfy ways to lie.",
+"If carrying me did your back in, come and sit down."
+],
+"woman": [
+"Next time it hurts, I'll say.",
+"When somebody's in trouble, my feet just go. Then I'm bleeding.",
+"Don't look so sad about my wounds. Come here."
+]
+},
+"year/I am Best Loaner | A merc, lent out for the most gold": {
+"man": [
+"Buy everybody something nice with that gold.",
+"They paid for me? I'd have done it anyway.",
+"Who did my chores while I was lent out? Thank you."
+],
+"woman": [
+"Being lent out's nice. You make friends in a week.",
+"I do get homesick out there. I didn't like to say.",
+"Do you think they're managing without me now?"
+]
 }
 },
 "own": {

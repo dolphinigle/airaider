@@ -3668,6 +3668,166 @@
 "Did you all eat properly without me? I wasn't worried.",
 "I had a good living there. You'd better need me."
 ]
+},
+"road/A thing or an animal | Anything in the road that is no person": {
+"man": [
+"Five coins for this. Three. Fine, buy me an onion.",
+"I'm only going over because it's on our way.",
+"Does anybody need you back? I'm asking as a businessman.",
+"Put me down for danger money. Then cross it out.",
+"If anyone asks, I did it for the coin.",
+"I had a price ready. It's gone clean out of my head.",
+"Does anyone live near here? No reason. I like to know.",
+"No kind words while I'm busy. They cost me money.",
+"Somebody hold my purse. I get careless with it.",
+"You hired a hard man, leader. Please look the other way.",
+"My old captain said I'd never be hard enough. Watch this.",
+"I walked on by, years ago. It still bothers me."
+],
+"woman": [
+"Ten coins, and ask me about it later. Actually, don't.",
+"Some poor carter's coming this way after us. Ugh. I'm going.",
+"Whose are you? I only want to know who owes me.",
+"Nobody smile. This is strictly business.",
+"I swore this morning I'd mind my own affairs. Look at me.",
+"Take the delay out of my share. Just let me see to this.",
+"I cost a fortune by the hour. Nobody count.",
+"Please don't need anything. I'm trying to save up.",
+"Quick, before I work out what this is costing me.",
+"I can't just leave it. Bad for my reputation, that's all.",
+"Go on ahead if you like. I'd only lie awake over it.",
+"My old company called me Nurse. Not one word from you lot."
+]
+},
+"road/A person | Said to them, face to face": {
+"man": [
+"I cost nine coins an hour. You can have a minute for nothing.",
+"Have you eaten today? It's a business question.",
+"I'm a hard man, so don't start with the sad part.",
+"Talk money with me. Please. I'm better with money.",
+"I rent out my sword, not my ears. Well, go on.",
+"Are you in trouble? Say no. It'd save me a fortune.",
+"Whatever you want, the answer's no. What do you want?",
+"Don't thank me, whatever happens. I can't stand it."
+],
+"woman": [
+"I'm here on business. Are you warm enough? That's business too.",
+"People say I'm a soft touch. They're wrong, so be careful.",
+"Be quick. The longer I listen, the poorer I get.",
+"I don't do favours. Don't ask the last village about it.",
+"I'd rather nobody got hurt today. It's bad for trade.",
+"Don't be nice to me. I've a fee to think of.",
+"Make me an offer. A low one's fine. I mean high.",
+"I'm a sellsword, not your friend. Now, what's the matter?"
+]
+},
+"year/A good year | On the front, beside READ MORE": {
+"man": [
+"I want my share in small coins. Never mind why.",
+"So we're better off. Who around here isn't? Purely a business question.",
+"Fine year. Next beggar at the gate, send them to me. For questioning."
+],
+"woman": [
+"Put our prices up. Not for farmers, obviously.",
+"Could we lend a little out now? At interest. Well, some interest.",
+"I'm pleased for my purse. Not for you lot."
+]
+},
+"year/A hard year | On the front, beside READ MORE": {
+"man": [
+"I've had better offers. I lost the letters, so I'm staying.",
+"Skip my share this month. Don't make that face.",
+"My price just went up. ...Oh, pay me when you can."
+],
+"woman": [
+"We're short, I know. We still don't take money from widows.",
+"If you find coins in the strongbox, they're not mine. Understood?",
+"You owe me for this year. I forget how much."
+]
+},
+"year/I am Best Fighter | They dealt the most damage": {
+"man": [
+"Best Fighter? That puts my price up. For lords, anyway.",
+"Is somebody bothering your family? I'm expensive. ...Just say where they live.",
+"I go for whoever's picking on somebody small. They're usually closest."
+],
+"woman": [
+"Afterwards I check they're still breathing. For their purses, obviously.",
+"Don't cheer. I did it for the money.",
+"I'd like fewer fights this year. Bad for trade, I know."
+]
+},
+"year/I am Best Worker | A merc, the most work done": {
+"man": [
+"You looked worn out, so I did yours. Five coins. ...Two. None.",
+"Say thank you again and I'll want money for it.",
+"Who's on the early shift? I'm awake anyway."
+],
+"woman": [
+"I do chores for coin. If yours got done too, that's an accident.",
+"Is anybody behind with theirs? I've got an hour. Only asking.",
+"By the hour, you'd owe me this fort. Just fix my chair."
+]
+},
+"year/I am Toughest | They took the most damage": {
+"man": [
+"I got in the way, that's all. Nobody was being protected.",
+"Every blow has its price. ...Are you all right, though?",
+"Better me than somebody with a mother waiting up. Cheaper, I mean."
+],
+"woman": [
+"Standing in front of you costs money. Stay there, I'll add it up.",
+"If they're hitting me, they're not hitting you. It's simple sums.",
+"It does hurt, you know. I'd still step in."
+]
+},
+"year/I am Quick Thinker | They passed the most checks on the way": {
+"man": [
+"That wasn't a bribe. They looked hungry, so I bought them lunch.",
+"I drive a hard bargain. Unless they've had a bad day.",
+"If I break a door, I go back and mend it. Professional habit."
+],
+"woman": [
+"Broken bridge? Ten coins and I'll fix it. ...Well, people need to cross.",
+"Quick Thinker, and I can't name a price to old people.",
+"Before I force a lock, I knock. Somebody might live there."
+]
+},
+"year/I am Rising Star | They learned the most": {
+"man": [
+"I'm better now, so I cost more. Not to you. Don't smile.",
+"Who wants to learn it? Lessons are five coins. Or nothing, fine.",
+"Somebody here was patient with me. I owe them for that."
+],
+"woman": [
+"Print my new price. Small letters underneath, not for poor folk.",
+"Oh, wonderful. Now worried mothers will ask for me by name.",
+"I've got good. Send me where they can't pay. For practice."
+]
+},
+"year/I am Most Hurt | They were wounded the most": {
+"man": [
+"I see somebody about to be hit, and my feet just go.",
+"Bandages cost money. Use the old ones on me.",
+"I should ask for danger money. I never remember until I'm bleeding."
+],
+"woman": [
+"It's bad business, bleeding for people. I do know that.",
+"Whoever I stepped in front of, did they get home? Just curious.",
+"Don't let anybody feel guilty. Say I tripped."
+]
+},
+"year/I am Best Loaner | A merc, lent out for the most gold": {
+"man": [
+"They bought a week. Any mending I did at night was my business.",
+"All that gold for you, and I'd have gone for soup.",
+"If they ask after me, say I only came for the money."
+],
+"woman": [
+"A week's a week. I only stayed late because their goat was ill.",
+"I earned you that gold. Buy warm blankets. They hold their value.",
+"Any letters from the people who borrowed me? No reason."
+]
 }
 },
 "own": {

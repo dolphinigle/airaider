@@ -5,7 +5,7 @@ date: 2026-12-26
 status: done
 type: research
 question: At which moments does a merc or thrall speak, and how many lines does one archetype need?
-verdict: 313 moments, 1,467 lines for each gender of an archetype; all 542,865 written, read and in final/
+verdict: 331 moments; all 569,504 lines written, read and in final/
 decisions: [D-1103]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -40,7 +40,27 @@ Six moments, "retire" in `lines.txt` and `moments.txt`: somebody very close to t
 - **Cost:** $22.58 by the CLI's prices (first calls $13.40, gaps $5.35, reading $3.84) and $1.23 for two pilots; about 27 minutes at six calls at once.
 - **Mended on the way:** the new home taken for a quiet house with a garden and neighbours (it may be a ship or a circus); "leader" as a form of address in one line of eighteen, taken out of 71 lines and out of the prompt. The last nine gaps are lines that code had refused for a shared idea, picked by Claude. Seven lines about young people or young animals (a girl, baby names, a cradle, a kitten, puppies) were changed by hand in `final/` (4232).
 - **`final/` is the base now** (`--base final`): what the game has, every later change of a voice in it; `raw/bulk` is older.
-- **For a new archetype:** write its other lines first (`run.sh TAG`), then `./retire.sh TAG "its name"` into the same TAG, then `left.py TAG retire` and `final.py TAG --voices "its name"`. To write only this group again for a voice that is in `final/`: a new TAG, then `python3 final.py add TAG retire --voices "its name"`.
+- **For a new archetype:** write its other lines first (`run.sh TAG`), then `READER=claude-opus-5-6 ./pair.sh retire TAG "its name"`, the same with `road` and `year` into the same TAG, then `left.py TAG retire` and `final.py TAG --voices "its name"`. To write only this group again for a voice that is in `final/`: a new TAG, then `python3 final.py add TAG retire --voices "its name"`.
+
+## At a curio, and the year in the special edition (1 January 2027, points 2787, 3444, 3552)
+
+Two small groups, "road" and "year" in `lines.txt` and `moments.txt`. **17,533 lines in `final/`, no older line changed** (every file compared with the commit before); the one older line said at every curio stays beside them.
+
+- **road, 20 a set instead of one:** twelve for a thing or an animal, eight said TO a person, as "you", face to face. They say what anybody of this kind would at any of the 4,680 curios: no object, animal, look, danger, skill or result is named, so each is about the speaker as they walk up.
+- **year, three a moment:** the year as a whole, a good one and a hard one apart (front of the paper, point 3444), and the speaker's own title for each of the eight people of the year (point 3552). Best Worker and Best Loaner for mercs only, Best Thrall for thralls only, as the game gives them. Thralls have lines on the year too, as at every comment (1086); the code lets only mercs speak there today.
+- **The run** (`./pair.sh road TAG`, `./pair.sh year TAG`; `retire.sh` is now this script): Opus, medium, thinking, one call for a whole voice, his and hers; Sonnet low read every line cold, 180 a call, three rounds. 24,621 lines came back with the first calls and the gaps; code dropped about 5,100 (half too like an older line, half a word many voices used at the same moment, of which 657 came back once the moment's own matter, such as "lend" and "bandages", no longer counted). Sonnet failed 262 of 11,758 on the year (2.2%) and 267 of 8,243 at the curio (3.2%, nearly half of them for a thought the voice had already); all were written again. Planted lines seen: nonsense 805 of 805, another voice's 466 of 650. The last 41 gaps are lines by Claude, 14 of them for the vengeful one, whose lines kept saying "he" of an enemy whose sex the game doesn't know.
+- **Cost by the CLI's prices:** road $22.31, year $28.10, pilots in both: about $50.5 together, about 85 minutes at eight calls at once, on a PC busy with other work.
+- **Learned on the way:** a planted line copied from another moment made the reader fail the true one as its twin, so none is planted there any more; "hello", "good day", "wait", "walk" are how anybody steps up and no shared idea (`rules.py`); where nothing may be named, telling the writer to hold each line against four very different things (a shut box, a sleeping bear, a holy stone, a fallen bridge) was enough: code dropped 50 lines that named one.
+
+### What folder 1 does so that the game takes them
+
+1. `v6/tools/content/names/moments.json`, twelve rows (`moment` as written in `final/`):
+   - `road/A thing or an animal | Anything in the road that is no person` -> `curio/thing`, clip `leave-it-to-me`; `road/A person | Said to them, face to face` -> `curio/person`, the same clip.
+   - `year/A good year | On the front, beside READ MORE` -> `year/good`, `year/A hard year | ...` -> `year/hard`, and the eight titles -> `year/<key of awards.json>` (`year/best-fighter` ...), so that code finds the moment by the award's key. Expressions: as the `retire/` rows, one clip each *(Claude's)*: `year/hard` sad, `year/most-hurt` telling, all others pleased.
+2. Run `lines.py` again (converter 9), then `quests.py`: in its row `onTheWay`, `stepUp` becomes two, a thing and a person.
+3. `Quests/Talking/OnTheRoad.cs` `Before`, `case CheckRoom`: the room has the curio's key, the place its row in `places.jsonl`, whose `is` says `thing`, `animal` or `person` (`CurioIs`; 2,763, 460 and 1,457 of them). Person -> `curio/person`; else -> `curio/thing`, with the older `curio/step-up` line in the same draw if that is easy (it fits all three), or dropped.
+4. `Records/Paper/FromAi.cs` `OfTheYear`: give the one on the year the moment `year/good` or `year/hard`, and each winner `year/<award>`, as the report's comments have theirs (`Remark`), so that the line is there when the AI is off or doesn't answer; `YearRemark` then needs the moment and line as well as the AI's words. Widen `reading.Mercs()` to thralls if the designer wants them there.
+5. **Good or hard** *(Claude's)*: from `WeekInBrief`, hard when Prestige at the end of the year's last week is lower than at the end of its first, else good.
 
 ## Next
 

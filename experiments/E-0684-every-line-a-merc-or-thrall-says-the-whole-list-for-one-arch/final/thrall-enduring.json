@@ -3344,6 +3344,154 @@
 "How long was the road, {n}?",
 "Same walls, {n}. Good to see you."
 ]
+},
+"road/A thing or an animal | Anything in the road that is no person": {
+"man": [
+"How much daylight is left?",
+"I can outwait you.",
+"Half my bread's saved for after.",
+"My back's stiff. It'll loosen.",
+"No fuss, please.",
+"Two winters cutting stone. Now this.",
+"Sit, if you like. I'll be a while.",
+"One foot. Now the other.",
+"I mean to sleep in my cell tonight.",
+"I was sent. I'm staying put.",
+"I'm a thrall. I don't bend easily.",
+"I won't turn back."
+],
+"woman": [
+"I'm tired. I'll go anyway.",
+"Bootlaces, double knots. Now I'll go.",
+"My knee aches. Let it.",
+"If I fall, I'll get up.",
+"I don't need cheering on.",
+"I hummed through a flood. I'll hum now.",
+"This first. Then my blanket needs mending.",
+"I saved some strength for this.",
+"Will there be another after this?",
+"You won't wear me down.",
+"Be angry. I'll still be standing.",
+"Good day. I don't give up easily."
+]
+},
+"road/A person | Said to them, face to face": {
+"man": [
+"I was sent. I came.",
+"Hard words don't stick to me.",
+"I won't beg. You needn't either.",
+"You talk. I'll stand.",
+"Nine winters hauling stone. I'm patient.",
+"No fuss from me.",
+"Worst part first, please.",
+"Whatever you've got for me, I'll carry it."
+],
+"woman": [
+"How far to the next well?",
+"Look at me. I won't look away.",
+"My feet hurt. Let's begin.",
+"I'll hear you to the end.",
+"Tell me no. I've heard it plenty.",
+"People wait for me to cry. Don't.",
+"You needn't be kind to me.",
+"I sat out a flood. I'll manage you."
+]
+},
+"year/A good year | On the front, beside READ MORE": {
+"man": [
+"A good year. I still save my crusts.",
+"Good. Next winter should be easier to bear.",
+"Fewer worried faces on the stairs now."
+],
+"woman": [
+"Easier to sit out, a good year.",
+"Is there more bread, then?",
+"More gold upstairs. My bed's the same."
+]
+},
+"year/A hard year | On the front, beside READ MORE": {
+"man": [
+"It's over. I've marked the wall.",
+"We ate bark one spring. This is milder.",
+"Bad year. I'm up, though."
+],
+"woman": [
+"You got up every morning too. I noticed.",
+"How much flour is left?",
+"Winter's done. That's the worst bit."
+]
+},
+"year/I am Best Fighter | They dealt the most damage": {
+"man": [
+"I keep my feet. They tire first.",
+"Best fighter. My shoulder aches every morning.",
+"Breathe out. Hit again."
+],
+"woman": [
+"They said I'd never hit anyone.",
+"All that hitting. Will my wrists mend?",
+"I still bind my own knuckles."
+]
+},
+"year/I am Best Thrall | A thrall, the most work done": {
+"man": [
+"I count the steps. Then it's evening.",
+"You told me. I did it.",
+"Best thrall. I'm not worn out yet."
+],
+"woman": [
+"When the door shuts, I rest my feet.",
+"Worst job first. Always.",
+"Harvest at home was harder than this."
+]
+},
+"year/I am Toughest | They took the most damage": {
+"man": [
+"It hurt. I stayed up.",
+"I've stood in hail. You lean into it.",
+"If I fall, I've got to get up."
+],
+"woman": [
+"I pick a spot and stand there.",
+"Sore, yes. I sleep on my back.",
+"Toughest? I was scared. My legs held."
+]
+},
+"year/I am Quick Thinker | They passed the most checks on the way": {
+"man": [
+"I look at it until I see how.",
+"Snow shut our road every winter. We dug.",
+"Rusted shut? Give me till dark."
+],
+"woman": [
+"Strangers talk. I let them finish.",
+"I look at a locked door every night.",
+"Quick? At home they called me slow."
+]
+},
+"year/I am Rising Star | They learned the most": {
+"man": [
+"A little each night. It adds up.",
+"What I've learned stays mine.",
+"Slow to learn. I don't forget."
+],
+"woman": [
+"I go over it in bed.",
+"Learning gets me through the dark months.",
+"What's the next thing to learn?"
+]
+},
+"year/I am Most Hurt | They were wounded the most": {
+"man": [
+"I cried some. Then I ate.",
+"I'll walk slowly. I'll get there.",
+"I know which side to sleep on."
+],
+"woman": [
+"It's worst at night. I hum.",
+"Most hurt. And I still eat my supper.",
+"Every morning I try standing first."
+]
 }
 },
 "own": {

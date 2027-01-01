@@ -9,16 +9,20 @@ namespace Misfits.Game.Kit;
 public sealed partial class Turns : Node
 {
     /// <summary>
-    /// So far into a picture something new may be begun, in millionths of a second; what was begun is finished. A picture has 16.7 thousandths, and drawing it takes up to half of
-    /// them. Where the player's own click has already taken that long, nothing is added to it.
+    /// So far into a picture something new may be begun, in millionths of a second; what was begun is finished. Where the player's own click has already taken that long, nothing is
+    /// added to it. What was made is laid out and drawn later in the same picture, and that often takes longer than making it: so each picture tells how much the next may do.
     /// </summary>
-    private const ulong Until = 3500;
+    private const float Least = 600, Most = 3500;
+    /// <summary>A picture has 16.7 thousandths of a second, and the graphics card takes up to half of them: by here all else should be done.</summary>
+    private const float Full = 7500, Easy = 5000;
     /// <summary>On a slow PC every picture is full: then one thing is done in each third all the same, so that it comes to an end.</summary>
     private const int MostSkipped = 2;
 
     private readonly Queue<Turn> _seen = new(), _later = new();
 
     private ulong _begun;
+    private float _until = Most;
+    private bool _hasWorked;
     private int _skipped;
 
     /// <summary>Nothing waits any more.</summary>
@@ -52,21 +56,35 @@ public sealed partial class Turns : Node
     {
         ProcessPriority = int.MaxValue;
         GetTree().ProcessFrame += Begins;
+        RenderingServer.FramePreDraw += Learn;
     }
 
-    public override void _ExitTree() => GetTree().ProcessFrame -= Begins;
+    public override void _ExitTree()
+    {
+        GetTree().ProcessFrame -= Begins;
+        RenderingServer.FramePreDraw -= Learn;
+    }
+
+    private void Learn()
+    {
+        if (!_hasWorked) return;
+        _hasWorked = false;
+        float took = Time.GetTicksUsec() - _begun;
+        if (took > Full) _until = Math.Max(Least, _until * Full / took * .8f);
+        else if (took < Easy) _until = Math.Min(Most, _until * 1.25f);
+    }
 
     public override void _Process(double delta)
     {
         if (IsIdle) return;
-        bool isFull = Time.GetTicksUsec() - _begun >= Until;
+        bool isFull = Time.GetTicksUsec() - _begun >= _until;
         if (isFull && ++_skipped <= MostSkipped) return;
-        _skipped = 0;
+        (_skipped, _hasWorked) = (0, true);
         do
         {
             if (!_seen.TryDequeue(out Turn next) && !_later.TryDequeue(out next)) return;
             if (IsInstanceValid(next.Of) && !next.Of.IsQueuedForDeletion()) next.Does();
         }
-        while (Time.GetTicksUsec() - _begun < Until);
+        while (Time.GetTicksUsec() - _begun < _until);
     }
 }

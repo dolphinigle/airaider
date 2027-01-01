@@ -35,17 +35,17 @@
 
 ## The writing to-do: every line, for each archetype (D-1103 points 2769, 2778, 2781, 2783, 2801, 2875, 2881, 2893)
 
-The designer: "for EVERY single dialogue in the game, to vary them based on archetype, for the offline version"; "we want to write everything". With the AI on, the AI writes them and is shown these as examples. **319 moments, 1,485 lines for each gender of an archetype, about 552,000 in all, curios not counted.** **All of it is WRITTEN and ACCEPTED (point 2893): E-0684 `final/<archetype>.json`,** the lines the game takes. The answers to the envoys are written and accepted too (point 3722). The comments on somebody who retires or comes back are written (points 4222, 4245), in `final/` too; the designer has seen the pilot. How they were written: E-0684 `README.md`. A sample of every line in three voices: https://claude.ai/artifact/AStmnk6g9m22wY3WFhn3qJ. This section is made by E-0684 `todo.py` from its `lines.txt`; change it there.
+The designer: "for EVERY single dialogue in the game, to vary them based on archetype, for the offline version"; "we want to write everything". With the AI on, the AI writes them and is shown these as examples. **331 moments, 1,532 lines for each gender of an archetype, about 570,000 in all, curios not counted.** **All of it is WRITTEN and ACCEPTED (point 2893): E-0684 `final/<archetype>.json`,** the lines the game takes. The answers to the envoys are written and accepted too (point 3722). The comments on somebody who retires or comes back are written (points 4222, 4245), in `final/` too; the designer has seen the pilot. **Written on 1 January 2027, in `final/` too, read by the designer only as a few samples:** twenty lines for what stands in the road (twelve for a thing or an animal, eight said to a person), and the comments in the year's special edition. How they were written: E-0684 `README.md`. A sample of every line in three voices: https://claude.ai/artifact/AStmnk6g9m22wY3WFhn3qJ. This section is made by E-0684 `todo.py` from its `lines.txt`; change it there.
 
 **Every line is split by gender (point 2801).** An archetype that can be a man or a woman has two whole sets, one written for him and one for her, with no line in both: what they do, comments, Prestige, quests, the paper, everything. They are the same kind of person with the same way of talking; what differs is what they think of, what they have lived, how they tease or complain, and a line may say "a man like me" or "your big sister" where it comes naturally. Never a cliché of men or women: in this world women fight, trade and lead, and men cook, sew and cry, and nobody remarks on it (point 2881). **Some archetypes are one gender only and have one set:** 9 for women (onee-san, yamato nadeshiko, bimbo, gyaru, tomboy, ojou-sama, himedere, queen bee, femme fatale); 6 for men (big brother, daddy, gentleman, himbo, aloof prince, bad boy). Every other archetype, and every thrall disposition, has both. The person spoken of ({n}) and an enemy's leader still have no gender in the line.
 
 **The keys**
 
 - **Their own lines:** (archetype, skill or fighting style, gender). 17 work skills and 29 fighting styles; "Put to work" by the job's skill, 21.
-- **Everything else:** (archetype, gender), **three lines a moment** (point 2875) (one at a curio).
+- **Everything else:** (archetype, gender), **three lines a moment** (point 2875) (at a curio one that fits everything, twelve for a thing or an animal, eight for a person).
 - **Thralls** say all of it too, Prestige included, except the moments marked "mercs". A captive says one line, when revealed (E-0756).
 
-**Curios:** for now one line for each gender of an archetype, said at every curio (point 2787). **It is a placeholder**: lines about each curio replace it later (FT-140). Only the merc speaks, a curio never answers.
+**Curios:** every archetype and gender has 20 general lines, 12 said at a thing or an animal and 8 said TO a person, and the one older line that fits all of them (point 2787). They name nothing that stands there. Lines about each single curio may follow later (FT-140), and these stay as the fallback. Only the merc speaks, a curio never answers.
 
 #### Their own lines
 
@@ -374,6 +374,32 @@ One comment beside the news in the week's paper. Only a merc retires, after 16 w
 | Torv, a good comrade, is back | Somebody they get on with | both |
 | I retire | Their last words as they leave | mercs |
 | I'm back from retirement |  | mercs |
+
+#### At a curio, by what stands there
+
+Said instead of the one line above, as they step up. Twelve lines for a thing or an animal, eight said to a person.
+
+| Moment | When | Who |
+|---|---|---|
+| A thing or an animal | Anything in the road that is no person | both |
+| A person | Said to them, face to face | both |
+
+#### The year in the special edition
+
+The paper of the year's first week. Somebody comments on the year, and each of the eight people of the year on their own title.
+
+| Moment | When | Who |
+|---|---|---|
+| A good year | On the front, beside READ MORE | both |
+| A hard year | On the front, beside READ MORE | both |
+| I am Best Fighter | They dealt the most damage | both |
+| I am Best Worker | A merc, the most work done | mercs |
+| I am Best Thrall | A thrall, the most work done | thralls |
+| I am Toughest | They took the most damage | both |
+| I am Quick Thinker | They passed the most checks on the way | both |
+| I am Rising Star | They learned the most | both |
+| I am Most Hurt | They were wounded the most | both |
+| I am Best Loaner | A merc, lent out for the most gold | mercs |
 
 ## Kind hearts
 

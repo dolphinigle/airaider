@@ -3344,6 +3344,154 @@
 "If you brought anything back, {n}, share it with the others. Not me.",
 "Still paying, {n}. Don't pity me. It's good to see you."
 ]
+},
+"road/A thing or an animal | Anything in the road that is no person": {
+"man": [
+"Send me. Whatever it costs, I owed it already.",
+"Don't thank me after this. I wouldn't know what to do with it.",
+"Stay well behind me, all of you. You've nothing to pay for.",
+"I'm frightened of this. Good. I ought to be, now and then.",
+"Is this the worst job today? Then it should be me.",
+"Once I'd have walked past and let someone else see to this.",
+"No, you rest. This falls to a thrall, and so it should.",
+"I'll think of this tonight, and how much I've still to pay.",
+"Please, let me be some use here.",
+"Slowly, now. I rushed in once, and somebody else paid for it.",
+"You told me to go. I was hoping you would.",
+"It's only fair that I go up to it alone."
+],
+"woman": [
+"Let it be me. I sleep better after the bad jobs.",
+"Hello, you. They've sent the one who owes the most.",
+"My knees are shaking. That's no reason to send someone better.",
+"If there's worse further on, save that for me too.",
+"I always whisper one name before I start. There. Now I'm ready.",
+"Don't worry over me. I haven't earned it.",
+"Is everyone well back? I couldn't bear one more on my conscience.",
+"I had a choice once, and chose badly. I'll take care here.",
+"However this goes, I'll tell you the truth. I didn't, last time.",
+"One breath, then I'll go and pay a little more back.",
+"Put me on the night work after this. One task isn't enough.",
+"I'm glad it's me standing here, and not one of you."
+]
+},
+"road/A person | Said to them, face to face": {
+"man": [
+"I'm a thrall, and I earned it. Who are you?",
+"Did I ever harm you? Tell me, if I did.",
+"Think before you do anything. I didn't, and I'm still paying.",
+"I won't lie to you. I've enough to answer for.",
+"Call me thrall, if you like. It's what I should be.",
+"Is there something you can't forgive yourself? I'd understand.",
+"Speak plainly, stranger. I'm in no place to judge you.",
+"Look at me, please. I once turned my eyes away from someone."
+],
+"woman": [
+"Hate me if you like. I'd understand that better than a smile.",
+"What's your name? There's someone I never asked, and I should have.",
+"Don't pity me, stranger. I'm where I ought to be.",
+"Could we settle this gently? I've been cruel enough for one life.",
+"Be angry with me, not with them. I've earned it.",
+"Please don't make me who I was before.",
+"Will you hear me out? I don't deserve it, but I'm asking.",
+"I was sent to you, and I'm thankful. I need the chance."
+]
+},
+"year/A good year | On the front, beside READ MORE": {
+"man": [
+"A good year for you. That's a little off what I owe.",
+"Don't share the good times out to me. Bread is plenty.",
+"You're better off than last spring? Then my sweat went somewhere decent."
+],
+"woman": [
+"I prayed you'd all do well. I never pray for me.",
+"Good years frighten me. I don't deserve to be near one.",
+"Somebody I wronged should be having a year this good."
+]
+},
+"year/A hard year | On the front, beside READ MORE": {
+"man": [
+"Feed me less until things pick up. I mean it.",
+"I deserved a year like that. You didn't.",
+"Times were bad, and you still fed me. That troubles me."
+],
+"woman": [
+"Did I bring this bad luck in with me? I do wonder.",
+"Let me work nights until we're back on our feet.",
+"It was a bad year. I've caused worse ones."
+]
+},
+"year/I am Best Fighter | They dealt the most damage": {
+"man": [
+"Best Fighter. I wish I'd never been any good at it.",
+"Don't cheer how I fight. Think who I learned it on.",
+"So nobody hits like me. That's the part I'm ashamed of."
+],
+"woman": [
+"I pray for everyone I fought. Tonight will take a while.",
+"Does it scare you, how well I fight? It scares me.",
+"Send me in ahead of everyone again. It's where I belong."
+]
+},
+"year/I am Best Thrall | A thrall, the most work done": {
+"man": [
+"Best Thrall. It's the only title I'd ever want.",
+"Most work of all? Good. I've the most to pay off.",
+"If I'm getting through it that fast, please add more."
+],
+"woman": [
+"No extra supper for working well, please. That work was owed.",
+"All that work, and I still see their faces at night.",
+"I go to bed worn out, and I feel nearly clean."
+]
+},
+"year/I am Toughest | They took the most damage": {
+"man": [
+"I don't duck much. I think I've got it coming.",
+"Still standing, am I? Then there's more to pay.",
+"Get behind me next time. Those blows should be for me."
+],
+"woman": [
+"Someone begged me to stop, once. I remember it with every blow.",
+"Why am I still on my feet? Better souls aren't.",
+"I count every blow I take. It's nowhere near enough yet."
+]
+},
+"year/I am Quick Thinker | They passed the most checks on the way": {
+"man": [
+"Quick Thinker. I wish I'd stopped to think back then.",
+"Call me whenever the road's blocked. I owe you that much.",
+"We got by without bloodshed. That matters to somebody like me."
+],
+"woman": [
+"Don't praise my head. It thought up something dreadful once.",
+"Is something stuck or broken out there? Please, let me try.",
+"Every fight we get around, I sleep a bit easier."
+]
+},
+"year/I am Rising Star | They learned the most": {
+"man": [
+"Teach me the next thing. Then I can pay back more.",
+"I'm better at the work. Am I any better inside?",
+"I want to learn whatever does the most good for you."
+],
+"woman": [
+"Be strict when you teach me. I've earned strict.",
+"Somebody never got to learn all this, because of me.",
+"Everything I've learned belongs to you. It's what I owe."
+]
+},
+"year/I am Most Hurt | They were wounded the most": {
+"man": [
+"When an old wound aches, I think, good, that's some paid.",
+"Don't sit up with me when I'm wounded. Get your sleep.",
+"Most Hurt. Yes, that's how it should be."
+],
+"woman": [
+"Now I know what a wound feels like. I made enough of them.",
+"Better my blood than yours. I've a debt, you haven't.",
+"Every time I bleed, I ask if that's enough now."
+]
 }
 },
 "own": {

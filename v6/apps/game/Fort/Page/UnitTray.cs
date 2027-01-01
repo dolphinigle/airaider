@@ -12,7 +12,7 @@ namespace Misfits.Game.Fort.Page;
 /// <param name="rows">How many rows of cards at first.</param>
 public sealed partial class UnitTray(KitTools kit, Action<PersonView> shows, int rows = 2) : Screen<Shown<PersonView>>
 {
-    private const float FiltersWide = 128, Between = 4, FilterSide = 40, FilterStep = 47, SortHigh = 34, MoreWide = 30;
+    private const float FiltersWide = 128, Between = 4, FilterSide = 40, FilterStep = 47, SortHigh = 34, MoreWide = 40;
     private static readonly PersonFilter[] All =
         [PersonFilter.Mercs, PersonFilter.Thralls, PersonFilter.Idle, PersonFilter.Hurt, PersonFilter.Melee, PersonFilter.Ranged, PersonFilter.Magic, PersonFilter.Spirit];
 
@@ -21,9 +21,10 @@ public sealed partial class UnitTray(KitTools kit, Action<PersonView> shows, int
     private Control? _menu, _filters;
     private (int Rows, PickedBy By) _filtersAre;
     private int _rows = rows, _first;
+    private float _wasHigh;
 
     /// <param name="At">Its place, from the left.</param>
-    private sealed record Laid(int At, SortBy Sort, PersonView View, UnitCard Card);
+    private sealed record Laid(int At, SortBy Sort, PersonView View, float Side, UnitCard Card);
 
     /// <summary>Only these, in this order, whatever else is picked. Null: everybody.</summary>
     public Seq<Id<Unit>>? Only { get; set { if (field != value) { (field, _first) = (value, 0); Fill(); } } }
@@ -32,7 +33,11 @@ public sealed partial class UnitTray(KitTools kit, Action<PersonView> shows, int
     public event Action? HeightChanged;
 
     /// <summary>How much of the page it takes at the bottom.</summary>
-    public float High => _rows == 0 ? SortHigh + 8 : SortHigh + 4 + _rows * (UnitCard.Whole.Y + Between) + 2;
+    public float High => _rows == 0 ? SortHigh + 8 : SortHigh + 4 + _rows * (Side + Between) + 2;
+
+    /// <summary>As many cards as fill the row from end to end, each a little smaller than it could be (point 4330).</summary>
+    private int InARow => Math.Max(1, (int)MathF.Ceiling((Size.X - FiltersWide + Between) / (UnitCard.Side + Between)));
+    private float Side => Size.X <= FiltersWide ? UnitCard.Side : MathF.Floor((Size.X - FiltersWide + Between) / InARow - Between);
 
     /// <summary>Whose card lies there.</summary>
     /// <param name="at">On the screen.</param>
@@ -47,7 +52,13 @@ public sealed partial class UnitTray(KitTools kit, Action<PersonView> shows, int
     public override void _Ready()
     {
         MouseFilter = MouseFilterEnum.Ignore;
-        Resized += Fill;
+        Resized += () =>
+        {
+            Fill();
+            if (_wasHigh == High) return;
+            _wasHigh = High;
+            HeightChanged?.Invoke();
+        };
     }
 
     protected override void Lay(Shown<PersonView>? before) => Fill();
@@ -80,29 +91,32 @@ public sealed partial class UnitTray(KitTools kit, Action<PersonView> shows, int
 
     private void LayOut()
     {
-        AddChild(new SortPlate(kit, _by.Sort, Only?.Count ?? View.All.Count, OpenOrders) { Position = new(FiltersWide, Size.Y - High) });
+        SortPlate sorted = new(kit, _by.Sort, Only?.Count ?? View.All.Count, OpenOrders) { Position = new(FiltersWide, Size.Y - High) };
+        AddChild(sorted);
         Filters();
         if (_rows == 0) return;
 
-        float wide = Size.X - FiltersWide - 2 * MoreWide;
-        int inRow = Math.Max(1, (int)((wide + Between) / (UnitCard.Whole.X + Between))), all = inRow * _rows;
+        (int inRow, float side) = (InARow, Side);
+        int all = inRow * _rows;
+        // What the rounding leaves goes between the cards, so that the last one ends where the row does.
+        float step = inRow == 1 ? 0 : (Size.X - FiltersWide - side) / (inRow - 1);
         Seq<PersonView> cards = Passing();
         _first = Math.Clamp(_first, 0, Math.Max(0, cards.Count - all));
         for (int at = 0; at < all && _first + at < cards.Count; at++)
         {
             (int own, PersonView card, SortBy sort) = (at, cards[_first + at], _by.Sort);
-            Vector2 where = new Vector2(at % inRow * (UnitCard.Whole.X + Between), at / inRow * (UnitCard.Whole.Y + Between)) + new Vector2(FiltersWide, Size.Y - High + SortHigh + 4);
-            int kept = _gone.FindIndex(laid => laid.Sort == sort && laid.View == card);
+            Vector2 where = new Vector2(MathF.Round(at % inRow * step), at / inRow * (side + Between)) + new Vector2(FiltersWide, Size.Y - High + SortHigh + 4);
+            int kept = _gone.FindIndex(laid => laid.Sort == sort && laid.View == card && laid.Side == side);
             if (kept < 0)
             {
-                kit.Turns.Take(this, () => Put(new(own, sort, card, new(kit, sort, card, () => shows(card)) { Position = where })));
+                kit.Turns.Take(this, () => Put(new(own, sort, card, side, new(kit, sort, card, () => shows(card), side) { Position = where })));
                 continue;
             }
             _cards.Add(_gone[kept] with { At = own });
             _gone.RemoveAt(kept);
             _cards[^1].Card.Position = where;
         }
-        if (cards.Count > all) AddChild(new MoreButton(kit, () => Turn(all)) { Position = new(FiltersWide + inRow * (UnitCard.Whole.X + Between) + 2, Size.Y - UnitCard.Whole.Y - 50), Size = new(MoreWide, 90) });
+        if (cards.Count > all) AddChild(new MoreButton(kit, () => Turn(all)) { Position = new(FiltersWide + sorted.Size.X + 6, Size.Y - High), Size = new(MoreWide, 32) });
     }
 
     private void Put(Laid laid)

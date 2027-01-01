@@ -3668,6 +3668,166 @@
 "Are there new faces here? Allow me to introduce myself.",
 "At your service again. It feels strange to say."
 ]
+},
+"road/A thing or an animal | Anything in the road that is no person": {
+"man": [
+"Allow me. I'd never forgive myself for sending you.",
+"Good day to you, whatever you may be.",
+"Does it belong to somebody? I'd like to ask their leave.",
+"All morning I've longed to be of use. At last!",
+"My brother would have ridden past. I never could.",
+"A bow first. Yes, even to this.",
+"Leader, may I have your blessing?",
+"No unkind words about it, please. Not in my hearing.",
+"I swore an oath about moments like this. I was nine.",
+"Whoever travels here after us deserves a safe road.",
+"Was I too eager? Tell me afterwards, and gently.",
+"I practised for this with a broom, as a boy."
+],
+"woman": [
+"At your service, strange as you are.",
+"Is anybody hurt nearby? Look for them first, I beg you.",
+"Allow me, leader. You've a whole company to look after.",
+"I wish I knew its name. It feels rude not to.",
+"No wagers, friends. I want to do this honourably.",
+"I knelt all night in a cold chapel for this.",
+"If I do it any wrong, I'll beg its pardon.",
+"Somebody may have prayed for help with this. Here I am.",
+"Chin up, shoulders back. My old riding master insisted.",
+"In the ballads I'd be waiting in a tower. No, thank you.",
+"No cheering yet, I beg you. I haven't earned it.",
+"They offered me a quiet place at court. I chose this."
+]
+},
+"road/A person | Said to them, face to face": {
+"man": [
+"Have you been wronged? I'll hear all of it.",
+"You'll have only the truth from me, on my honour.",
+"I'd rather be fooled by you than be unkind.",
+"Allow me to bow. I do it for everyone.",
+"Is somebody waiting for you at home? I do hope so.",
+"Do no harm here, and you've a friend in me.",
+"Some laugh at my manners. You may too, I shan't mind.",
+"Who was last kind to you?"
+],
+"woman": [
+"Speak freely. I won't let anyone mock you.",
+"Must we be enemies? I'd so much rather not.",
+"Have I your word of honour? You already have mine.",
+"Forgive me for coming to you unannounced.",
+"They told me knights rescue ladies. I rescue whoever asks.",
+"Has anyone asked how you are today? Then allow me.",
+"Tell me what would be just, and I'll fight for it.",
+"Should we quarrel, I'll be fair to you. I swear it."
+]
+},
+"year/A good year | On the front, beside READ MORE": {
+"man": [
+"You led us well. Allow me to bow.",
+"Nobody here need fear the winter. That gladdens me most.",
+"Which village is poorest? I should like to bring them something."
+],
+"woman": [
+"So honest work can prosper! I always hoped so.",
+"We can feed any traveller who knocks now. Let them knock!",
+"My brother said chivalry would starve me. I must write to him."
+]
+},
+"year/A hard year | On the front, beside READ MORE": {
+"man": [
+"Pay the others first. I serve you just as gladly.",
+"You comfort all of us. Who comforts you? Allow me.",
+"I fear for the villages. Was their year as hard?"
+],
+"woman": [
+"I wished for a dragon's hoard, for all of us. Was that greedy?",
+"I'd swear myself to you again today, poor as we are.",
+"Does anyone mock our thin purse? They'll answer to me."
+]
+},
+"year/I am Best Fighter | They dealt the most damage": {
+"man": [
+"I struck hard, but never at a foe who had yielded.",
+"Does anyone here fear me now? Please, don't.",
+"I hope everyone I struck finds a gentler trade."
+],
+"woman": [
+"Best Fighter! Now the cruel ones must listen to me.",
+"In the ballads I'd be waiting in the tower. Imagine!",
+"If my blows let one village sleep, I'm content."
+]
+},
+"year/I am Best Worker | A merc, the most work done": {
+"man": [
+"Which task is the dirtiest? Allow me.",
+"The ballads never mention chores. I find them rather noble.",
+"I wanted you all to come home to some comfort."
+],
+"woman": [
+"I bow to the fort each morning. Then I begin work.",
+"I always longed for a castle to serve. This is mine.",
+"Whenever I saw someone weary, I did their work too."
+]
+},
+"year/I am Toughest | They took the most damage": {
+"man": [
+"Every blow I took missed somebody else. I'm glad.",
+"Let them strike at me. You see to the frightened ones.",
+"Did I worry you, taking all those blows? Forgive me."
+],
+"woman": [
+"Toughest, they say. I still weep when the knight dies.",
+"Strike me, and leave them be! I do say it often.",
+"As a girl, I practised being a castle wall. Truly."
+]
+},
+"year/I am Quick Thinker | They passed the most checks on the way": {
+"man": [
+"Is the way shut? Allow me a moment with it.",
+"A riddle at a bridge! I'd dearly love one of those.",
+"I never lied to a stranger to get us past. On my honour."
+],
+"woman": [
+"Strangers on the road are often only frightened. I bow first.",
+"Did we shut every gate behind us? Lambs wander so.",
+"Quick Thinker! My old tutor swore I only daydreamed."
+]
+},
+"year/I am Rising Star | They learned the most": {
+"man": [
+"The better I become, the more of you I can protect.",
+"Whoever taught me, I am at your service for life.",
+"The knight in my old book feels a little nearer now."
+],
+"woman": [
+"I'm nearly the knight I told my dolls about.",
+"Before every practice I whisper my vow. It does help.",
+"Trust me with something harder now. Somebody may need it."
+]
+},
+"year/I am Most Hurt | They were wounded the most": {
+"man": [
+"Please don't grieve over my wounds. I chose where I stepped.",
+"The ballads never warned me how wounds itch.",
+"If I groaned, forgive me. I meant to be braver."
+],
+"woman": [
+"Were the rest of you spared? Then I don't mind my wounds.",
+"Please, don't shield me now because I've bled. Allow me the front.",
+"I'd take every one of them again, if it kept you whole."
+]
+},
+"year/I am Best Loaner | A merc, lent out for the most gold": {
+"man": [
+"Were you all safe while I was lent out? I did worry.",
+"Wherever you sent me, I spoke well of you.",
+"Did the gold I earned help someone here? Then I went gladly."
+],
+"woman": [
+"They still pay gold for a knight. Isn't that wonderful?",
+"I hope I left every house safer than I found it.",
+"They may hire my week. My oath is yours alone."
+]
 }
 },
 "own": {

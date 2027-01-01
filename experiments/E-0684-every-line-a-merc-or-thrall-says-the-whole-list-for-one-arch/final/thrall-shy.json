@@ -3344,6 +3344,154 @@
 "I was afraid it'd be a stranger. But it's {n}.",
 "If you've forgotten where things are, {n}... I could show you."
 ]
+},
+"road/A thing or an animal | Anything in the road that is no person": {
+"man": [
+"Did you mean me? You did. Um. Right.",
+"Could somebody talk? About anything? Just not me.",
+"I'm never in front. It feels all wrong.",
+"If I do it badly, tell me later. Alone.",
+"Is this near enough? Or... nearer?",
+"I'd still rather do this than enter a full room.",
+"Back home, I'd have crossed the road by now.",
+"Could someone say go on? Just softly?",
+"Tonight I'll lie there and go over every step.",
+"My steps sound so loud. Can you all hear them?",
+"Somebody told me well done once. I'm... I'm thinking of that.",
+"At our well, I always let everybody go before me."
+],
+"woman": [
+"I wanted to say I can't. Nothing came out.",
+"Excuse me. I've been told to see to you.",
+"It's only this. It isn't a whole market square.",
+"Stand up straight. They always told me that.",
+"If I call out, listen hard. I'm not loud.",
+"Somebody else can have the praise. I won't mind.",
+"Am I taking too long? I'm... I'm nearly there.",
+"Tonight it's straight under my blanket, head and all.",
+"Afterwards, can I walk at the very back?",
+"It's so open out here. I... I miss my cell.",
+"Um. Hello, you. It's... it's only me.",
+"Um. Could you all look at something else, please?"
+]
+},
+"road/A person | Said to them, face to face": {
+"man": [
+"I can't look at you. I'm still listening, though.",
+"You go first. I'd like that better.",
+"Did I come too close? I never know.",
+"What do I call you? I'll say it carefully.",
+"I'm only the thrall. You needn't be polite.",
+"Could we stand sideways? Faces are hard.",
+"I can't go back until we've settled this. Um.",
+"Tell me if I mumble. Everybody else does."
+],
+"woman": [
+"I'm more scared of talking than of you.",
+"Are you shy as well? You can say.",
+"Don't ask me things quickly. I get muddled.",
+"Those others are with me. Well... I'm with them.",
+"I'll say this once. I won't manage it twice.",
+"What is it you want? Um. Slowly, if you can.",
+"You don't have to smile at me.",
+"I used to hide indoors from strangers. I'm staying."
+]
+},
+"year/A good year | On the front, beside READ MORE": {
+"man": [
+"Good years bring visitors. Will there be many?",
+"Will there be a feast? Could I... carry, not sit?",
+"The year went well. Um. Should I... cheer? Quietly?"
+],
+"woman": [
+"So nobody's cross with us? Not even a bit?",
+"A good year. I can breathe out.",
+"Could I hear the good bits? From back here?"
+]
+},
+"year/A hard year | On the front, beside READ MORE": {
+"man": [
+"Would you have to sell me? To strangers?",
+"Bad year... You won't shout, will you?",
+"We're worse off? I'll... I'll work quietly. You can think."
+],
+"woman": [
+"Um. Does anyone want company? I needn't talk.",
+"I whispered good luck to the new year.",
+"After a year like that... will fewer strangers come?"
+]
+},
+"year/I am Best Fighter | They dealt the most damage": {
+"man": [
+"Strangers scare me. So I hit them quickly.",
+"I shut my eyes. Um. Only sometimes.",
+"In a fight, nobody expects me to talk."
+],
+"woman": [
+"Don't be scared of me. I'm still me.",
+"Best Fighter. Um. Could you say it softer?",
+"You point, and I go. That's all it is."
+]
+},
+"year/I am Best Thrall | A thrall, the most work done": {
+"man": [
+"Was it good work? I did worry.",
+"When I'm working, nobody asks me things. I like that.",
+"You noticed? I thought I was behind everyone."
+],
+"woman": [
+"What's next? I get nervous standing about.",
+"I like starting early, before anyone's there to watch.",
+"Um. You can just nod at me. That's plenty."
+]
+},
+"year/I am Toughest | They took the most damage": {
+"man": [
+"I was too scared to move.",
+"Being looked at is worse. Honestly.",
+"Um. I don't like it. I just stay up."
+],
+"woman": [
+"If I fell, everyone would come and look.",
+"Why do they always swing at me? Um.",
+"I hold my breath and think of my corner."
+]
+},
+"year/I am Quick Thinker | They passed the most checks on the way": {
+"man": [
+"When I whisper an idea, you do listen.",
+"I look at the ground a lot. You find things.",
+"Strangers on the road... I practise my hello for miles."
+],
+"woman": [
+"Quick? Um. Only inside my head.",
+"Um... say somebody louder got us through. I don't mind.",
+"Next time we're stuck, um... could everyone look away first?"
+]
+},
+"year/I am Rising Star | They learned the most": {
+"man": [
+"Does a star have to be looked at?",
+"I got better. Um. You can look now. Briefly.",
+"Much better, it says. I'll whisper that to myself tonight."
+],
+"woman": [
+"Will you expect more now? Um. How much more?",
+"If someone asks me to teach them... um. Must I talk?",
+"Rising Star? At home I hid from visitors."
+]
+},
+"year/I am Most Hurt | They were wounded the most": {
+"man": [
+"Am I in the way, when I'm wounded?",
+"I can do my own bandages. Truly. Don't get up.",
+"Most Hurt... Um. Were you all worrying? About me?"
+],
+"woman": [
+"I say ow very softly. You might miss it.",
+"Someone held my hand once. I still think about it.",
+"When I'm bandaged, you all speak so gently."
+]
 }
 },
 "own": {

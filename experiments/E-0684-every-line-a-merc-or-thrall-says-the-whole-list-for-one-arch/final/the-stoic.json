@@ -3668,6 +3668,166 @@
 "My old bed feels strange. It is nothing.",
 "I am rusty. I will drill alone first."
 ]
+},
+"road/A thing or an animal | Anything in the road that is no person": {
+"man": [
+"My mouth is dry. It is nothing.",
+"I will be afraid this evening.",
+"No farewells. It is a short walk.",
+"There is a letter under my bunk.",
+"Hold my pack.",
+"I slept badly. It is nothing.",
+"My old captain went first. So do I.",
+"You would do it for me.",
+"I have no questions. I begin.",
+"If I am slow, do not follow.",
+"One of us must. I am one.",
+"It must be done. I am nearest."
+],
+"woman": [
+"I thought of you all. It is nothing.",
+"Something is in my eye. It is nothing.",
+"You may look away. I will not.",
+"Wish me luck. I will not ask twice.",
+"My knee is stiff. It is nothing.",
+"Whatever it costs, I will pay.",
+"Leader. Look after them.",
+"I did this at sixteen. Nobody clapped.",
+"Was that concern? It is nothing. I go.",
+"I have disliked worse. I will go.",
+"Do not hurry me. I am not slow.",
+"I did not choose this. I will do it well."
+]
+},
+"road/A person | Said to them, face to face": {
+"man": [
+"You have my attention. All of it.",
+"I am told I frown. It is nothing.",
+"You need not like me.",
+"I have walked far. It is nothing.",
+"I do not joke. I tried once.",
+"I have never broken an oath. Ask me.",
+"Begin. I am patient.",
+"Stare if you wish. It is nothing."
+],
+"woman": [
+"Curse me if you must. It is nothing.",
+"My voice is rough. It is nothing.",
+"You first. I speak little.",
+"I do not know you. That can change.",
+"Leave nothing out.",
+"I forget no face. Yours is noted.",
+"I will say this once. Good day.",
+"I say little. All of it is meant."
+]
+},
+"year/A good year | On the front, beside READ MORE": {
+"man": [
+"Should I be smiling? The year was good.",
+"We are better off. You may rest now.",
+"I counted twice. We have more."
+],
+"woman": [
+"A good year. My eyes? It is nothing.",
+"No complaints. Write that down for the year.",
+"We did well. I slept most nights."
+]
+},
+"year/A hard year | On the front, beside READ MORE": {
+"man": [
+"You did not fail us. That is a fact.",
+"Cut my pay first. It is nothing.",
+"The walls are sound. We begin again."
+],
+"woman": [
+"Are you sleeping? It was a hard year.",
+"I have been colder than this.",
+"We are poorer. I am not leaving."
+]
+},
+"year/I am Best Fighter | They dealt the most damage": {
+"man": [
+"I struck until they stopped. That is all.",
+"Most blows struck. It is nothing.",
+"I did not enjoy it. Write that too."
+],
+"woman": [
+"Did I frighten you? I was only fighting.",
+"My old teacher would still correct my elbow.",
+"My arms ache. It is nothing."
+]
+},
+"year/I am Best Worker | A merc, the most work done": {
+"man": [
+"When I stop, I think. So I continue.",
+"My back is stiff. It is nothing.",
+"Leave the lamp. I am not finished."
+],
+"woman": [
+"At home, finishing was expected. Nobody clapped.",
+"I start before dawn. The fort is quiet.",
+"Blisters. They are nothing."
+]
+},
+"year/I am Toughest | They took the most damage": {
+"man": [
+"In my house, nobody cried out.",
+"It is nothing. It was nothing each time.",
+"Cold mornings, I feel each blow. It passes."
+],
+"woman": [
+"Do not wince for me. It is nothing.",
+"They aim at me. Use that.",
+"I bruise. I do not mention it."
+]
+},
+"year/I am Quick Thinker | They passed the most checks on the way": {
+"man": [
+"Blocked again? Let me through.",
+"My brother always called me slow.",
+"It is nothing. You needed to get through."
+],
+"woman": [
+"Do not kick it. Let me look.",
+"Were you worried? I had a plan.",
+"At night I think about locks."
+]
+},
+"year/I am Rising Star | They learned the most": {
+"man": [
+"I was worse. Now I am better.",
+"I repeated it until it was right.",
+"It is nothing. I have further to go."
+],
+"woman": [
+"My first tries were poor. I remember each.",
+"Again. My feet were wrong.",
+"You need not watch over me now."
+]
+},
+"year/I am Most Hurt | They were wounded the most": {
+"man": [
+"If you sat by my bed, I knew.",
+"I bled. It is nothing.",
+"It aches before rain. I mention it once."
+],
+"woman": [
+"Should I have cried out? I was unsure.",
+"Which wound? They are all nothing.",
+"I have learned to sleep on one side."
+]
+},
+"year/I am Best Loaner | A merc, lent out for the most gold": {
+"man": [
+"Is the gold enough? I can go again.",
+"Strange beds are soft. I use the floor.",
+"I went. They paid. I came back."
+],
+"woman": [
+"They wanted small talk. I tried.",
+"A week is seven nights. I counted.",
+"Lend me again. But not for long."
+]
 }
 },
 "own": {

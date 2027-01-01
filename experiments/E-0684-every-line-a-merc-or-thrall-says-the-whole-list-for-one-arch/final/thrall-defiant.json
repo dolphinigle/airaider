@@ -3344,6 +3344,154 @@
 "For once I agree with you. {n} should be here.",
 "Did they make you polite out there, {n}?"
 ]
+},
+"road/A thing or an animal | Anything in the road that is no person": {
+"man": [
+"Fine, I'm going. It's still not for you.",
+"I bow to nobody, and that includes this.",
+"You're in the road. I don't step aside either.",
+"Will you say please, just once?",
+"So the captive goes first. I noticed that.",
+"Keep your advice! I've got eyes.",
+"Look at my face, leader. Is that fear? No.",
+"I'll go at my own pace. That's still mine.",
+"Nobody push me. I can walk up there myself.",
+"Remember who walked up here. It wasn't you.",
+"I lost to you lot. I won't lose to this.",
+"Use my name when you send me up here!"
+],
+"woman": [
+"You've got a whole squad, and you picked me?",
+"I'll do it properly. That's my pride, not yours.",
+"No cheering. I'm not your pet.",
+"Don't call me back halfway. I finish things.",
+"Good. I'm angry enough for this today.",
+"I'll complain about this all night. Loudly.",
+"If this goes badly, I'm blaming you.",
+"They said I'd break by now. Look at me.",
+"Is this a test? I hate being tested.",
+"I could still say no!",
+"You and me, then. Neither of us asked for this.",
+"I don't like having any of you behind me."
+]
+},
+"road/A person | Said to them, face to face": {
+"man": [
+"Look me in the eye. I'll do the same.",
+"Don't ask me to kneel. I don't.",
+"Speak up! I'm not here to guess.",
+"I lost a fight once. It didn't make me polite.",
+"Talk to me, not to the ones behind me.",
+"They sent me over. The words are my own.",
+"Say no to me if you like. I'd respect it.",
+"I'm in a foul mood. It isn't your fault."
+],
+"woman": [
+"Call me a captive if you like. I answer back.",
+"Are you here by choice? I'm not.",
+"I was ordered to be civil. I'm still deciding.",
+"We talk as equals. Understood?",
+"I'll hear you out. Nobody did that for me.",
+"Keep your pride. I kept mine.",
+"Lie to me and I'll get loud.",
+"What do you want? Say it to my face."
+]
+},
+"year/A good year | On the front, beside READ MORE": {
+"man": [
+"Your good year. I'm still not cheering.",
+"My sweat's in that gold too. Say so.",
+"Fine, you did well. I hate saying it."
+],
+"woman": [
+"Who did your heavy lifting? Look down here.",
+"Go on, celebrate. I'll be scowling in my cell.",
+"Don't thank me for it. I had no choice."
+]
+},
+"year/A hard year | On the front, beside READ MORE": {
+"man": [
+"Losing hurts, doesn't it? I know all about it.",
+"Get up. I lost worse and I'm standing.",
+"Poorer, and you still give orders?"
+],
+"woman": [
+"I should be glad you're struggling. I'm not.",
+"Fine, give me the heavy work. Somebody has to.",
+"Cut my bread and you'll hear me shouting."
+]
+},
+"year/I am Best Fighter | They dealt the most damage": {
+"man": [
+"I hit them hard. I was thinking of you.",
+"Best Fighter, and I still sleep in a cell.",
+"You gave me a weapon. Wasn't that brave of you?"
+],
+"woman": [
+"None of them made me step back. You won't either.",
+"Nobody here hits harder. So mind your tone.",
+"Give me a fight over an order any day."
+]
+},
+"year/I am Best Thrall | A thrall, the most work done": {
+"man": [
+"Best Thrall? Scratch out that second word.",
+"I did the most work. I complained the most too.",
+"Don't you dare pat my head for it."
+],
+"woman": [
+"Who called me lazy? Come here and say it!",
+"Say my name with it, and say it properly.",
+"I did it well for my own pride, not yours."
+]
+},
+"year/I am Toughest | They took the most damage": {
+"man": [
+"Yes, I'm sore. No, I won't sit down.",
+"My brother could never make me stay down either.",
+"Hit me all year, I'll still answer back."
+],
+"woman": [
+"You wanted me broken? Look again.",
+"They think I'll give way. I never give way.",
+"Every blow hurt. I wouldn't let them see it."
+]
+},
+"year/I am Quick Thinker | They passed the most checks on the way": {
+"man": [
+"Next time, listen when I say you're wrong.",
+"I argue with everyone. Strangers give in first.",
+"You were stuck. I wasn't. Remember that."
+],
+"woman": [
+"They said no to you. I don't take no.",
+"Why does everyone look at me? Think for yourselves!",
+"You may lead, but I found the way. Admit it."
+]
+},
+"year/I am Rising Star | They learned the most": {
+"man": [
+"I got better to spite you. It worked.",
+"I'd have learned it without all your shouting.",
+"I'm proud of this. You can't order me not to be."
+],
+"woman": [
+"What I've learned is mine. You can't have it.",
+"Who called me hopeless? Come and watch me now!",
+"Give me something harder. I'm sick of easy."
+]
+},
+"year/I am Most Hurt | They were wounded the most": {
+"man": [
+"All those wounds, and I never begged once.",
+"Don't you pity me. I can hear it.",
+"I get hurt because I won't step back."
+],
+"woman": [
+"Hurt isn't beaten. Put that in your paper.",
+"I cried, yes. I still didn't give in.",
+"Patch me up if you must. I'll glare at you."
+]
 }
 },
 "own": {

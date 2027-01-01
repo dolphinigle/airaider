@@ -3668,6 +3668,166 @@
 "I keep turning the wrong way. Which fort am I remembering?",
 "Say your names for me, slowly. I've missed hearing them."
 ]
+},
+"road/A thing or an animal | Anything in the road that is no person": {
+"man": [
+"Give me a moment. A decade at most.",
+"Was this here last week? Or was that the old king's time?",
+"Nobody grow old while I'm busy, please.",
+"I still get nervous. You'd think nine kings would have cured it.",
+"If I drift off, say my name loudly.",
+"What are you called? I've never lost a name yet.",
+"I'll go. I've had plenty of mornings, and you've had so few.",
+"Somebody remind me what year it is. I like to know.",
+"I was a boy of eighty when I last felt this curious.",
+"My old teacher would say I'm rushing this.",
+"I missed a whole war by stopping to think. Hurry me along.",
+"Something I don't know! Oh, I've waited ages for you."
+],
+"woman": [
+"Let me look at you all. There. Now I can go.",
+"How old are you, I wonder? I'd love company my own age.",
+"Will you all be here when I turn round? Promise me.",
+"I'm trying to be quick these days. For your sakes.",
+"They called me hasty when I was a girl of ninety.",
+"Is bowing still good manners? I'm going to bow.",
+"Everyone expects me to know. I slept through most of history.",
+"I had a friend who'd have raced me to this. I miss them.",
+"Ask me about today when you're old. I'll still have it.",
+"This goes in my diary. I'm only three queens behind.",
+"I'm the eldest, I think. So I go.",
+"Have I done this with you lot, or with your grandparents?"
+]
+},
+"road/A person | Said to them, face to face": {
+"man": [
+"Speak slowly, please. I learned your language three kings ago.",
+"What's your name? I'll still be saying it when this road's gone.",
+"Forgive me, are you grown? I can never judge it.",
+"I'd hate to outlive you today. Let's both be careful.",
+"Do I owe you money? It may have been your great-grandfather.",
+"I have all afternoon. I have all of next year, too.",
+"I was told to be stern at my age. I've never managed it.",
+"How's the old mill? Oh. Was that before your time?"
+],
+"woman": [
+"Wasn't I at your naming day? Somebody very like you, then.",
+"May I have a year of your time? A minute, then.",
+"Some villages call me Grandmother. You may, if it helps.",
+"I've only four enemies, and I've outlived three. Let's not add you.",
+"What do you want most? Your sort should never have to wait.",
+"What do people say for hello now? It keeps changing.",
+"I came by just the other day. You weren't born yet, I think.",
+"Let's part kindly, you and I. I carry bad goodbyes for centuries."
+]
+},
+"year/A good year | On the front, beside READ MORE": {
+"man": [
+"I'd like this one again, please. The same faces, too.",
+"I want to remember this year properly. Which one was it?",
+"Was that all of it? It felt like one pleasant afternoon."
+],
+"woman": [
+"Somebody write down the date. I'll want to find this year again.",
+"Richer courts than ours have bored me. You lot never do.",
+"You've come so far, and you're all barely grown!"
+]
+},
+"year/A hard year | On the front, beside READ MORE": {
+"man": [
+"Was it very hard on you? A year is so much, at your age.",
+"I've had coughs that lasted longer than this trouble.",
+"The great cities I remember began much poorer than this."
+],
+"woman": [
+"Give it a decade. Oh. No, you can't wait that much, can you?",
+"Sleep, all of you. I've more time for worrying.",
+"I've been poor in nine kingdoms. You're the nicest company for it."
+]
+},
+"year/I am Best Fighter | They dealt the most damage": {
+"man": [
+"My old teacher would be pleased. Her school is a lake now.",
+"I remember every face I struck. Somebody should.",
+"Come and train with me. I'll show you how the old wars went."
+],
+"woman": [
+"In the old wars I was thought rather gentle, you know.",
+"Nobody blocks my old blows. Everyone who learned how is gone.",
+"I was champion somewhere. The town's gone, but I remember the cheering."
+]
+},
+"year/I am Best Worker | A merc, the most work done": {
+"man": [
+"I do it properly. I'll be here when it needs mending.",
+"I meant to stop for lunch. Which month is it?",
+"Leave the dull work to me. You've only the one lifetime."
+],
+"woman": [
+"My old master gave me ten years for a job. You say Tuesday.",
+"Does nobody do it the old way now? I could show you.",
+"I sing while I work. Am I the last who knows that song?"
+]
+},
+"year/I am Toughest | They took the most damage": {
+"man": [
+"An oak fell on me in my youth. This year was gentler.",
+"Better me than you. I have the time to mend.",
+"Did it frighten you? I forget how it looks, at your age."
+],
+"woman": [
+"I've lived in castles that fell down sooner than I do.",
+"I do feel the blows. I've had ages to learn to stand quietly.",
+"My knees have complained about it. They began under the old queen."
+]
+},
+"year/I am Quick Thinker | They passed the most checks on the way": {
+"man": [
+"Quick? It took me four lifetimes to get this quick.",
+"I do like a stranger on the road. They know such new words.",
+"I remember when locks were new. Everyone was so cross."
+],
+"woman": [
+"My teachers called me slow. I wish they could read this.",
+"You all rush at a thing. I've time to look at it.",
+"I enjoy a puzzle. At my age so little is new."
+]
+},
+"year/I am Rising Star | They learned the most": {
+"man": [
+"What shall I learn next? I've a few centuries free.",
+"I'll always remember which of you showed me what.",
+"I've watched real stars rise. They take far more time about it."
+],
+"woman": [
+"I was bad at it for eighty years. What a lovely change!",
+"They do it all differently now. I like the new way better.",
+"Nobody has called me promising in an age. Say it again?"
+]
+},
+"year/I am Most Hurt | They were wounded the most": {
+"man": [
+"Don't look so worried. I'm very slow to die.",
+"Healers are so gentle now. In my day it was all leeches.",
+"Ask me again in thirty summers. I'll be good as new."
+],
+"woman": [
+"Don't spend your evenings fretting over me. You haven't enough of them.",
+"It does hurt, you know. Being old doesn't help with that.",
+"Which wounds were this year's? I do mix them up."
+]
+},
+"year/I am Best Loaner | A merc, lent out for the most gold": {
+"man": [
+"Was I gone a week? I'd hardly sat down.",
+"I always worry you'll have gone grey by the time I'm back.",
+"Does a week of me cost that? It would've bought a farm."
+],
+"woman": [
+"They hire me for a week. I remember them for good.",
+"I came home too late to some friends, long ago. Now I hurry back.",
+"A week is such a tiny thing. Do they really pay for one?"
+]
 }
 },
 "own": {

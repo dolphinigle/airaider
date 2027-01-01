@@ -3668,6 +3668,166 @@
 "I kissed my home goodbye, every wall! Now I'm crying again!",
 "Who's new here? I'll love them! What if they can't stand me?"
 ]
+},
+"road/A thing or an animal | Anything in the road that is no person": {
+"man": [
+"Nobody talk to me! No, somebody talk to me, this is awful!",
+"I'm calm. I'm so calm! Stop asking if I'm calm!",
+"We'll be best friends, you and I! Or bitter enemies! Please, friends!",
+"Everyone cheer for me! Not so loud! Oh, don't stop!",
+"My brother would be crying by now. Ha! Oh no, here I go.",
+"Worst road in the world! Ooh, what's this?",
+"Hold my hand! No, let go, I'm a grown man!",
+"Bliss! Terror! Oh, bliss again!",
+"That was a brilliant step! That one was a disaster. Ooh, another good one!",
+"Why is nobody stopping me? Don't you care? No, don't stop me!",
+"After this I'm sleeping for a week! No, I'm going dancing!",
+"I've waited my whole life for this! Can't it wait longer?"
+],
+"woman": [
+"I'm brave! I'm a coward! Somebody tell me which, quickly!",
+"Ooh, something new! I can't stand new things! Ooh, though!",
+"Don't you laugh at me! Oh, go on, laugh, I like it.",
+"They said I'd grow out of this. I'm thrilled! I'm terrified!",
+"This ruins my whole day! No, it makes it! Coming!",
+"I've forgiven it already! No, I haven't! Yes, bless it!",
+"Who chose this road? I'll throttle them! No, I'll kiss them!",
+"Tears first, then I'm useful. Ha, all done!",
+"I want my bed! I want a parade! I want to start!",
+"Keep away from me! Not that far, I'll be lonely!",
+"I swore I'd be sensible today. Oh, I'm giddy! Oh, I'm doomed!",
+"Poor thing! Wicked thing! I can't decide, I'm coming over!"
+]
+},
+"road/A person | Said to them, face to face": {
+"man": [
+"I like you already! No, I don't! Give me a minute!",
+"Stranger! Friend! Oh, please be a friend, I've had a dreadful week!",
+"I trust you completely! Why should I trust you? Say something nice!",
+"Are you cross with me? I'm cross with you! No, I'm not!",
+"I'm sobbing, but I'm listening! Ha, I'm cheerful again! Talk!",
+"People say I'm too much. Am I? Don't answer! No, answer!",
+"Stay there! Come here! Oh, do as you like, I'm happy!",
+"A new person, what a treat! Now I'm shy. Stop looking!"
+],
+"woman": [
+"I was in such a good mood! I still am! Who are you?",
+"Tell me everything! Not the sad parts! No, especially the sad parts!",
+"Meeting people is the best! It's exhausting! What's your name?",
+"I could hug you! I could bite you! Pick one!",
+"You've caught me between moods! Quick, be nice to me!",
+"I'll remember you till I die! Oh no, what if you forget me?",
+"Do I scare you? Good! No, that's awful, don't be scared!",
+"Are you lonely? I'm lonely! No, I'm not, I've got you!"
+]
+},
+"year/A good year | On the front, beside READ MORE": {
+"man": [
+"Dance with me, somebody! Not like that! Yes, like that!",
+"Best year in the world! Hold me!",
+"We're doing well! I can't bear it! What if it stops?"
+],
+"woman": [
+"Better off! Ha! Oh no, I'm crying on the good news!",
+"Will the next year be this good? Promise! No, don't promise!",
+"You clever, impossible leader! We're better off! I could bite you!"
+]
+},
+"year/A hard year | On the front, beside READ MORE": {
+"man": [
+"We're ruined! Ruined! Who wants to play cards?",
+"You're all staying? Really? Then I'm the happiest wretch alive!",
+"I've wept, I've kicked a bucket. Now I'm full of plans!"
+],
+"woman": [
+"Horrid year! Go away! No, stay, you're the best part!",
+"Nobody's to blame? Nobody? Then who do I shout at?",
+"We've never been so poor! Quick, somebody tickle me!"
+]
+},
+"year/I am Best Fighter | They dealt the most damage": {
+"man": [
+"Are you scared of me now? Don't be! Well, a bit!",
+"Those poor enemies! Those rotten enemies! Bring me more!",
+"Best Fighter! I'm a terror! Somebody hold my hand!"
+],
+"woman": [
+"All my life they told me to calm down! Ha! Look!",
+"I go in cross, then merry, then cross. They get everything!",
+"Did I hit too hard? Good! Oh, was it?"
+]
+},
+"year/I am Best Worker | A merc, the most work done": {
+"man": [
+"This work's pure misery! Don't take it off me! It's mine!",
+"I sing to my work, then I curse it. It gets done!",
+"Nobody helps me! No, don't help me!"
+],
+"woman": [
+"I quit every morning! By noon I'm the happiest worker alive!",
+"See how much I did? Look! Don't look! Look!",
+"Best Worker! I could burst! I need a nap! I need more work!"
+]
+},
+"year/I am Toughest | They took the most damage": {
+"man": [
+"Every blow's the end of me! Then I'm up, and starving!",
+"I cry when I'm hit. So what? I'm still standing!",
+"Why do they all hit me? I'm delightful! Come on, then!"
+],
+"woman": [
+"I scream, I wail, I stay up. It confuses them terribly!",
+"Am I made of iron? I am! Poke me! Ow, gently!",
+"A splinter finishes me! A great big blow? Ha! More!"
+]
+},
+"year/I am Quick Thinker | They passed the most checks on the way": {
+"man": [
+"A stranger in our way! I trust nobody! Oh, they're charming!",
+"My head's a beehive! It's awful in there! It's marvellous!",
+"Shut gates break my heart! Then I want to fight them!"
+],
+"woman": [
+"I have ten ideas! All terrible! No, the last one's perfect!",
+"Why's everything in our road shut? How rude! Oh, how exciting!",
+"Quick Thinker! Me! I can't even choose a mood!"
+]
+},
+"year/I am Rising Star | They learned the most": {
+"man": [
+"Yesterday I was useless! Today I'm a genius! Don't ask about tomorrow!",
+"Is anybody jealous? Nobody? Why not? I worked so hard!",
+"I nearly gave up! Daily! Now look at me!"
+],
+"woman": [
+"I'm so good now! Wake everyone! No, let them sleep, poor dears!",
+"What if this is as good as I get? Oh, who cares!",
+"Be proud of me! Not that loudly! Louder!"
+]
+},
+"year/I am Most Hurt | They were wounded the most": {
+"man": [
+"Most Hurt! What a horrid title! Nobody else can have it!",
+"Pity me! Stop, that's too much! A little more!",
+"Each time, I say my last farewells! I mean them! How embarrassing!"
+],
+"woman": [
+"I'm the unluckiest soul alive! Alive, though! Alive! Ha!",
+"Did I frighten you? Good! No, not good! Hold on to me!",
+"I want one whole month without a wound! I'd be so bored!"
+]
+},
+"year/I am Best Loaner | A merc, lent out for the most gold": {
+"man": [
+"I weep when I leave here! Then I weep when I leave there!",
+"Do they miss me? They must! Awful people! I miss them!",
+"You sent me away! How could you! I had a lovely time!"
+],
+"woman": [
+"A week of me is perfect! Then they need a lie down!",
+"I come home, I'm overjoyed, I'm bored. Who else wants me?",
+"All that gold, and it's yours! Spend it! No, stroke it first!"
+]
 }
 },
 "own": {

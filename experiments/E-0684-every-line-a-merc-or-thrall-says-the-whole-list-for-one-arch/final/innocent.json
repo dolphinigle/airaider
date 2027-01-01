@@ -3668,6 +3668,166 @@
 "Do we still ask the enemies nicely first?",
 "Someone said the fort had moved. I'm so glad it hadn't."
 ]
+},
+"road/A thing or an animal | Anything in the road that is no person": {
+"man": [
+"I get to do this one? Me?",
+"Everyone always lets me go first. You're all so kind.",
+"I'll be gentle. You be gentle too, please.",
+"The pedlar swore this charm works on everything. Watch!",
+"I like it already.",
+"Nobody's warned me about this one, so it must be fine.",
+"I wished for a surprise this morning, and look!",
+"If I get this wrong, will you still like me?",
+"Left foot first. A sailor swore that's lucky.",
+"Were you waiting for us? That's so thoughtful!",
+"Whatever you say, I'll believe you.",
+"Shall we both promise to be nice? You go first."
+],
+"woman": [
+"Oh! Nobody said today would have this in it!",
+"You'd all shout if I shouldn't, wouldn't you?",
+"I'm coming closer now. I thought you'd like to know.",
+"May I give it a name first?",
+"I bought a map of today's road. This isn't on it.",
+"My brother says I'd trust anything. Isn't that sweet of him?",
+"I'll think the best of you. That's fair, isn't it?",
+"Wait, I want to be amazed first.",
+"I promised I'd be careful, so I will be.",
+"It's been waiting here just for us, hasn't it?",
+"Do I bow?",
+"I bet it's lovely once you know it."
+]
+},
+"road/A person | Said to them, face to face": {
+"man": [
+"Would you like a friend? I've got room.",
+"I can't do a fierce face. Is smiling all right?",
+"I bought some luck at market. You can have half.",
+"Did you see me wave?",
+"If you make a joke, could you say it's one?",
+"Does somebody wait up for you? I hope they do.",
+"Promise you'll be good? That's enough for me.",
+"Men who owe me money call me mate. You can too!"
+],
+"woman": [
+"I've never met you before! Isn't that exciting?",
+"Are you one of the good ones? I thought so!",
+"The other women say I smile too soon. Good day!",
+"Did somebody upset you today? I'm a good listener.",
+"People say I'm easy to fool. You wouldn't, would you?",
+"I'm not supposed to talk to strangers. So, what's your name?",
+"What's the nicest thing about you? I'd love to know.",
+"Should I be worried about you? I'm not, yet."
+]
+},
+"year/A good year | On the front, beside READ MORE": {
+"man": [
+"Are all years this nice? I hope they are.",
+"I knew it'd go well. Everybody here means well.",
+"Good year! I want to thank it."
+],
+"woman": [
+"The paper says we did well, so it must be true!",
+"My brother thought mercenaries always end up poor. He'll be so pleased!",
+"Let's do the next one exactly the same. Can we?"
+]
+},
+"year/A hard year | On the front, beside READ MORE": {
+"man": [
+"Poor old year. I don't think it meant any harm.",
+"We're all still friends, aren't we?",
+"I can eat a bit less, if that helps us."
+],
+"woman": [
+"Could we ask the new year to be gentler?",
+"It was hard for everybody? I thought it was just me.",
+"I've got a lucky pebble. The whole fort can share it."
+]
+},
+"year/I am Best Fighter | They dealt the most damage": {
+"man": [
+"Did I hit them that hard? Are they all right?",
+"I always warn them first. It seems only fair.",
+"People said I was too soft for fighting. Were they teasing?"
+],
+"woman": [
+"I only hit them until they stop being cross.",
+"Best Fighter? But I don't even like arguing!",
+"Will mothers still let me hold their babies now?"
+]
+},
+"year/I am Best Worker | A merc, the most work done": {
+"man": [
+"Wait, were we allowed to stop?",
+"People let me take their turn. Isn't that kind of them?",
+"They said the work here never ends. I wanted to see."
+],
+"woman": [
+"I thought everybody was doing this much.",
+"Give me your chores too, if you're tired.",
+"Hard work is its own reward, they say. I love it!"
+]
+},
+"year/I am Toughest | They took the most damage": {
+"man": [
+"They kept on hitting me. I think they were upset.",
+"It does hurt. Did everybody think it didn't?",
+"Was I allowed to duck?"
+],
+"woman": [
+"You can punch my arm, if you'd like to check.",
+"Do their hands hurt too, after hitting me?",
+"I'm the Toughest! But please keep helping me over puddles."
+]
+},
+"year/I am Quick Thinker | They passed the most checks on the way": {
+"man": [
+"Quick? I have to think about everything twice.",
+"Strangers on the road have such sad stories. All true!",
+"When something's shut, I always think it's just shy."
+],
+"woman": [
+"Who leaves broken things in the road? They must miss them.",
+"Nobody said it couldn't be done. Was I meant to know?",
+"Ask me something hard! Only, not sums."
+]
+},
+"year/I am Rising Star | They learned the most": {
+"man": [
+"A star? Do I have to go up there?",
+"I just believed everybody who taught me something.",
+"What can I learn tomorrow? Anybody?"
+],
+"woman": [
+"I got better! Did you all see?",
+"Whenever I ask why, somebody answers. I love that about here.",
+"Will you still help me, now I'm good at it?"
+]
+},
+"year/I am Most Hurt | They were wounded the most": {
+"man": [
+"The healer says it won't sting. I believe it every time.",
+"Does it make you sad, seeing my name there?",
+"I keep thinking they'll stop. One day they will."
+],
+"woman": [
+"Don't be cross with them. I'm sure they had reasons.",
+"I was brave, wasn't I? The paper seems to think so.",
+"Everybody's so gentle when I'm hurt. I like that part."
+]
+},
+"year/I am Best Loaner | A merc, lent out for the most gold": {
+"man": [
+"You do always want me back, don't you?",
+"Everybody who borrows me says I'm a bargain. How sweet!",
+"Can the people who borrowed me come and visit?"
+],
+"woman": [
+"I count the days till I'm home. It's always seven.",
+"Lend me to somebody lonely next time.",
+"Was it enough gold? I can go again."
+]
 }
 },
 "own": {

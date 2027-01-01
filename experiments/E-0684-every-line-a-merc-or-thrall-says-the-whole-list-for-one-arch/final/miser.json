@@ -3668,6 +3668,166 @@
 "I had my own larder there. I knew every crust.",
 "I need a new hiding place. Don't watch."
 ]
+},
+"road/A thing or an animal | Anything in the road that is no person": {
+"man": [
+"Nobody touch my pack. I've counted the crusts.",
+"You'd better not cost me a single copper.",
+"I left my chest alone for this?",
+"Please, let it be free.",
+"I lost a silver on a road like this once.",
+"Every step over there wears out good leather.",
+"Use nothing up while I'm busy.",
+"Half of whatever comes of this is mine.",
+"If there's a bill for this, I wasn't here.",
+"Write down that I went first. Use small letters.",
+"Wait. Coins in the left boot first. There.",
+"Hire somebody? At those prices? I'll do it myself."
+],
+"woman": [
+"Nobody spend a penny till I'm back.",
+"I've haggled with worse than you.",
+"I hope it's nothing we have to feed.",
+"Quiet. I'm adding up what we could lose.",
+"I'll want a little extra for this, leader.",
+"You're keeping me from my counting.",
+"Purse down the shirt first. Always.",
+"The last surprise cost me nine silver. Nine!",
+"Don't fetch the good tools. Bring the old ones.",
+"Who's near my chest while I'm stuck out here?",
+"Daylight's the only free thing we've got. Let's hurry.",
+"Stallholders used to hide when I walked up like this."
+]
+},
+"road/A person | Said to them, face to face": {
+"man": [
+"Before you ask, I don't lend.",
+"Is there a charge for talking to you?",
+"Speak up. I won't wear out my boots coming closer.",
+"I should warn you, I bargain till dark.",
+"Don't tell me there's a toll.",
+"Nobody's had a coin out of me since spring.",
+"Got any coins? I only want to look.",
+"You want the generous one? That's never been me."
+],
+"woman": [
+"Do you owe me something? People usually do.",
+"Look at my purse and we stop talking.",
+"Tell me what you want. Then halve it.",
+"I gave to a stranger once. I still regret it.",
+"Let's settle this cheaply, you and I.",
+"You can share my road. Not my bread.",
+"I once walked ten miles back over one copper.",
+"I can hear a false coin. Lies, too."
+]
+},
+"year/A good year | On the front, beside READ MORE": {
+"man": [
+"Good year. Nobody start buying butter.",
+"More gold, more thieves. I want a second lock.",
+"We're richer, and I sleep worse. Who's guarding it?"
+],
+"woman": [
+"Bury half of it. I'll choose where.",
+"The chest sounds fuller when I knock. Lovely.",
+"Better off, are we? Then keep eating crusts."
+]
+},
+"year/A hard year | On the front, beside READ MORE": {
+"man": [
+"Show me the accounts. I'll find every wasted crumb.",
+"Nobody panic. I know nine soups made from peel.",
+"After a year like that, nobody throws out string."
+],
+"woman": [
+"I might lend you some. Let me suffer first.",
+"From today, one candle between four.",
+"Who's been near the chest? Where's it all gone?"
+]
+},
+"year/I am Best Fighter | They dealt the most damage": {
+"man": [
+"Hit them once, hard. Twice wears out the grip.",
+"Best Fighter? Then let me guard the chest.",
+"Mind their buckles when you hit. Those sell."
+],
+"woman": [
+"I never waste a swing. Swinging makes me eat.",
+"You've seen how I hit. Stay off my gold.",
+"I counted every blow. The paper's two short."
+]
+},
+"year/I am Best Worker | A merc, the most work done": {
+"man": [
+"I work in the dark. Saves a candle.",
+"Hire a helper? And feed them? I'll do it.",
+"Do it ourselves, and nobody sends a bill."
+],
+"woman": [
+"The fire's burning anyway. I might as well work.",
+"Most work done, and I broke no tools.",
+"I'd work less if you all wasted less."
+]
+},
+"year/I am Toughest | They took the most damage": {
+"man": [
+"All those blows, and I never dropped a coin.",
+"Healers charge by the visit. I stay standing.",
+"Hit me, not the shield. Shields cost gold."
+],
+"woman": [
+"Blows, I forget. Lost coins, never.",
+"Toughest? You should try the bread I eat.",
+"Does standing in front earn extra? It should."
+]
+},
+"year/I am Quick Thinker | They passed the most checks on the way": {
+"man": [
+"I'll argue all day before I pay a toll.",
+"Strangers ask for ten. Offer two and a button.",
+"Bent wire will do. Don't buy me tools."
+],
+"woman": [
+"Turn back? After all the bread we've eaten?",
+"Don't bribe anyone. Fetch me first.",
+"I lie awake thinking. It's mostly sums."
+]
+},
+"year/I am Rising Star | They learned the most": {
+"man": [
+"I learned by watching. Lessons cost a fortune.",
+"I spoil less now. That's what pleases me.",
+"I'm worth more now. Have you written that down?"
+],
+"woman": [
+"Want to learn it too? Bring your own candle.",
+"I was dreadful at it. Think of the waste.",
+"Can somebody steal what I've learned? I need to know."
+]
+},
+"year/I am Most Hurt | They were wounded the most": {
+"man": [
+"Tell me honestly. What did my wounds cost you?",
+"Whenever I'm laid up, I worry about my gold.",
+"All those bandages. I can't bear to add them up."
+],
+"woman": [
+"Bleeding is such a waste. I hate it.",
+"Stitch me with the cheap thread. I don't mind.",
+"You counted my wounds? Who counted the ointment?"
+]
+},
+"year/I am Best Loaner | A merc, lent out for the most gold": {
+"man": [
+"A week at their table. Think what we saved.",
+"All that gold, and I never got to hold it.",
+"Who goes near my chest when I'm lent out?"
+],
+"woman": [
+"Lend me out in winter. Let them heat me.",
+"If they keep me a day over, charge them.",
+"Who ate my crusts while I was lent out?"
+]
 }
 },
 "own": {

@@ -7,28 +7,41 @@ using Misfits.Views;
 
 namespace Misfits.Game.Fort.Page;
 
-/// <summary>Somebody as a small card in the look of their rarity: face, level, where they work, and the level of the skill the cards are sorted by.</summary>
+/// <summary>
+/// Somebody as a small square card in the look of their rarity (point 4330): the face with level and where they work, and over its lower edge, in one line, their name and the level of
+/// the skill the cards are sorted by. A name too long for that has the line to itself, and the number stands over it.
+/// </summary>
 internal sealed partial class UnitCard : Pressable
 {
-    public static readonly Vector2 Whole = new(108, 142);
-    private static readonly Rect2 Portrait = new(8.5f, 6.5f, 91, 88);
+    /// <summary>A row may make them a little smaller, so that it ends where the page does.</summary>
+    public const float Side = 98;
+    public static readonly Vector2 Whole = new(Side, Side);
+    private const float Edge = 7, Line = 24, Picture = 21, Works = 32, LeastOfName = .8f;
     private const int Rarest = 10;
     private readonly PersonView _card;
     private readonly Texture2D _paper;
 
-    public UnitCard(KitTools kit, SortBy sort, PersonView card, Action does) : base(kit, does)
+    public UnitCard(KitTools kit, SortBy sort, PersonView card, Action does, float side = Side) : base(kit, does)
     {
         (_card, _paper) = (card, PaperOf(card));
-        CustomMinimumSize = Size = Whole;
-        (PivotOffset, TextureFilter) = (Whole / 2, TextureFilterEnum.LinearWithMipmaps);
+        CustomMinimumSize = Size = new(side, side);
+        (PivotOffset, TextureFilter) = (Size / 2, TextureFilterEnum.LinearWithMipmaps);
         if (card.IsHurt) Material = Colours.Locked;
 
-        Put(new PictureBox(kit, $"people/{card.Look}/face-1", fills: true), Portrait);
-        if (card.Place is { } works) Put(new Icon(kit, Signs.Of(works), null), new(Portrait.End - new Vector2(37, 36), new(38, 38)));
-        if (SignOf(card) is { } sign) Put(new Icon(kit, Signs.Is + sign, null), new(74, 2, 32, 32));
-        Put(new Words(card.Name, TextSize.Small, Weight.Heavy) { Align = HorizontalAlignment.Center, GivesWay = true }, new(7, 94, 94, 24));
-        Put(new Icon(kit, sort.Kind == SortKind.Spirits && card.Standing == Units.Standing.Thrall ? Signs.Numbers + "terror" : Choices.SignOf(sort), null), new(27, 114, 24, 24));
-        Put(new Words(card.Lacks(sort) ? "-" : Numbers.Rounded(NumberFor(card, sort)), TextSize.Small, Weight.Heavy), new(56, 113, 40, 24));
+        Rect2 face = new Rect2(Vector2.Zero, Size).Grow(-Edge), band = new(face.Position.X, face.End.Y - Line, face.Size.X, Line);
+        string number = card.Lacks(sort) ? "-" : Numbers.Rounded(NumberFor(card, sort));
+        float digits = Words.WidthOf(number, TextSize.Small, Weight.Heavy), stat = Picture + digits + 5, free = band.Size.X - stat - 7;
+        bool isOneLine = Words.WidthOf(card.Name, TextSize.Small, Weight.Heavy) * LeastOfName <= free;
+        Rect2 over = isOneLine ? band : new(band.End.X - stat, band.Position.Y - Line, stat, Line);
+
+        Put(new PictureBox(kit, $"people/{card.Look}/face-1", fills: true), face);
+        Put(new ColorRect { Color = Colours.Shade with { A = .8f } }, band);
+        if (!isOneLine) Put(new ColorRect { Color = Colours.Shade with { A = .8f } }, over);
+        if (card.Place is { } works) Put(new Icon(kit, Signs.Of(works), null), new(band.Position - new Vector2(1, Works - 1), new(Works, Works)));
+        if (SignOf(card) is { } sign) Put(new Icon(kit, Signs.Is + sign, null), new(side - 34, 2, 30, 30));
+        Put(new Words(card.Name, TextSize.Small, Weight.Heavy) { Ink = Colours.OnDark, Align = isOneLine ? HorizontalAlignment.Left : HorizontalAlignment.Center, GivesWay = true }, new(band.Position.X + 4, band.Position.Y, isOneLine ? free : band.Size.X - 8, Line));
+        Put(new Icon(kit, sort.Kind == SortKind.Spirits && card.Standing == Units.Standing.Thrall ? Signs.Numbers + "terror" : Choices.SignOf(sort), null), new(band.End.X - stat + 1, over.Position.Y + (Line - Picture) / 2, Picture, Picture));
+        Put(new Words(number, TextSize.Small, Weight.Heavy) { Ink = Colours.OnDark }, new(band.End.X - digits - 2, over.Position.Y, digits, Line));
         AddChild(new LevelDisc(card.Level) { UseParentMaterial = card.IsHurt });
     }
 
@@ -42,8 +55,11 @@ internal sealed partial class UnitCard : Pressable
 
     public override void _Draw()
     {
-        DrawTextureRect(_paper, new(Vector2.Zero, Whole), false);
-        DrawFocus(new(Vector2.Zero, Whole));
+        // The printed paper is taller than wide: its upper and its lower half are laid together, and the seam is under the face.
+        Vector2 half = new(Size.X, Size.Y / 2), print = new(_paper.GetWidth(), _paper.GetWidth() / 2f);
+        DrawTextureRectRegion(_paper, new(Vector2.Zero, half), new(Vector2.Zero, print));
+        DrawTextureRectRegion(_paper, new(new(0, half.Y), half), new(new(0, _paper.GetHeight() - print.Y), print));
+        DrawFocus(new(Vector2.Zero, Size));
     }
 
     private void Put(Control part, Rect2 where)

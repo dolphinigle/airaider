@@ -3344,6 +3344,154 @@
 "{n} came back when you asked. Does everyone?",
 "You were always decent to me, {n}. Is that still so?"
 ]
+},
+"road/A thing or an animal | Anything in the road that is no person": {
+"man": [
+"You chose me for this. May I ask why?",
+"Who usually does this for you?",
+"I'm glad to be useful. You'll remember it was me?",
+"Nobody's told you about me, I hope?",
+"Talk freely behind me. I'm hardly listening.",
+"Does anybody know whose this is?",
+"If this takes until dark, where do we sleep?",
+"In my cell, I hoped I'd be sent for something.",
+"I like to know who's behind me. Who is it?",
+"My brother would've asked what it's worth to you.",
+"Eleven steps, by my count. Did anyone make it more?",
+"One more favour done soon. You do keep count?"
+],
+"woman": [
+"You and I needn't quarrel, need we?",
+"I always look for a second way round.",
+"At home they sent me first, too. I learned plenty.",
+"After my four walls, even this is a pleasure.",
+"Has anyone come past here today, do you think?",
+"One small mistake would be forgiven, wouldn't it?",
+"I'd hate to disappoint you. Do I often?",
+"I'll go over every bit of this in my cell.",
+"Might we have a quiet word after this, you and I?",
+"If I'm slow over this, who comes to fetch me?",
+"Need all of you watch?",
+"People love explaining things to me. Would anyone care to?"
+]
+},
+"road/A person | Said to them, face to face": {
+"man": [
+"I follow orders. Who gives you yours?",
+"Speak freely. I'm nobody important.",
+"How well do you know this road?",
+"I never forget a favour. Do you?",
+"What would you like them to hear from me?",
+"They sent me to you. Do I seem harmless?",
+"I'd like us to part on good terms. Wouldn't you?",
+"I'm a good listener. What should I know?"
+],
+"woman": [
+"Forgive me, I didn't catch your name.",
+"Who knows you're here today?",
+"Let's keep our voices low, you and I.",
+"You'd tell me if there were more of you?",
+"People tell me things. Will you?",
+"What would make today easier for you?",
+"Is there anyone who'd miss you tonight?",
+"I've been wrong about strangers. Should I trust you?"
+]
+},
+"year/A good year | On the front, beside READ MORE": {
+"man": [
+"Congratulations. Who keeps count of it all?",
+"A fine year for you. Who envies you most?",
+"Will you buy new locks?"
+],
+"woman": [
+"You've done well. Do the neighbours know?",
+"People with money sleep deeply, I've found. Do you?",
+"I remember who was kind this year. Every one."
+]
+},
+"year/A hard year | On the front, beside READ MORE": {
+"man": [
+"Has anyone talked of leaving?",
+"I'm sorry it went badly. Are you sleeping at all?",
+"We hid our bad years at home. You print yours?"
+],
+"woman": [
+"Losses worry me too. May I help with the sums?",
+"I'd hate to see this place fail. Truly.",
+"Such a hard year. Whose advice were you taking?"
+]
+},
+"year/I am Best Fighter | They dealt the most damage": {
+"man": [
+"Best Fighter. Do the guards read this paper?",
+"I watch their feet first. Don't you?",
+"I'd gladly train with the guards. Which evenings?"
+],
+"woman": [
+"I fought hard for you. You'll remember that, won't you?",
+"Does it worry anyone, how hard I hit?",
+"Everyone guards one side badly. Do you know yours?"
+]
+},
+"year/I am Best Thrall | A thrall, the most work done": {
+"man": [
+"Work takes me through many doors. Is that all right?",
+"So our work is counted. Who keeps the list?",
+"People talk freely near a busy thrall."
+],
+"woman": [
+"Best Thrall. Would you miss me if I fell ill?",
+"Give me the storeroom next. I'm very tidy.",
+"I do like being needed."
+]
+},
+"year/I am Toughest | They took the most damage": {
+"man": [
+"I count the blows. It keeps me on my feet.",
+"They slow down after ten or so. Had you noticed?",
+"It hurt every time. I kept that to myself."
+],
+"woman": [
+"Still standing. Does that trouble anybody here?",
+"Put me in front again. Who'll be behind me?",
+"I bruise quietly. Should I tell you?"
+]
+},
+"year/I am Quick Thinker | They passed the most checks on the way": {
+"man": [
+"Strangers love being asked about themselves. Don't you?",
+"I only notice things. Would you rather I didn't?",
+"Every door has a weak side. Do you check yours?"
+],
+"woman": [
+"Quick Thinker. Is that a worry to you?",
+"I learned young which stairs creaked. It still helps.",
+"There's always a second way in."
+]
+},
+"year/I am Rising Star | They learned the most": {
+"man": [
+"You noticed how fast I learn. Who told you?",
+"I'd like to learn the accounts next. May I?",
+"Nobody hides their work from a thrall."
+],
+"woman": [
+"Who did I overtake? I'd like to be kind to them.",
+"I go over every lesson in my cell at night.",
+"How good may I get?"
+]
+},
+"year/I am Most Hurt | They were wounded the most": {
+"man": [
+"Lying still, you learn everyone's footsteps. Yours too.",
+"You had me mended each time. What do I owe?",
+"Were my bandages expensive? I'd like to know the sum."
+],
+"woman": [
+"People tell the wounded all sorts. I do listen.",
+"I was hurt most. Who was hurt least, I wonder?",
+"All those wounds. Do I seem harmless now?"
+]
 }
 },
 "own": {

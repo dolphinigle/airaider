@@ -3344,6 +3344,154 @@
 "{n}'s back and nobody's shouting. Is that good?",
 "You came back, {n}? Weren't you scared?"
 ]
+},
+"road/A thing or an animal | Anything in the road that is no person": {
+"man": [
+"You picked me. Is this a punishment?",
+"Is this close enough? Say it's close enough.",
+"If I scream, don't be cross with me.",
+"Which way do I run, if I run?",
+"The other men never look scared. How?",
+"If I do this badly, who gets angry?",
+"I'm looking! I've got both eyes open!",
+"Are you still there? Somebody cough!",
+"You know something about it, don't you? What is it?",
+"It wasn't my idea! They sent me over!",
+"Was I too slow stepping up? I'm here now!",
+"Are you sure it has to be me? Yes. Yes, I'm going."
+],
+"woman": [
+"I woke up with a bad feeling. This is it!",
+"Can I look through my fingers?",
+"I'll dream about this. I know I will.",
+"I'm touching nothing until you say so.",
+"You'd come and get me, wouldn't you?",
+"Just let me look behind me first.",
+"Nobody laugh if I squeak.",
+"Whatever's wrong with it, I didn't do it!",
+"Keep talking, all of you! Quiet is worse!",
+"I'm close! I hate being close!",
+"Somebody keep my place. I'm coming straight back!",
+"Tonight I'm sleeping with my back to the wall."
+]
+},
+"road/A person | Said to them, face to face": {
+"man": [
+"I was sent! It wasn't my idea!",
+"You're not angry, are you? You'd say?",
+"Don't move quickly. I get frightened.",
+"I'm a thrall. Hurting me won't get you anything.",
+"Is it only you? Nobody's behind me?",
+"I haven't got anything. You can look!",
+"Hello! Was that too loud? Hello.",
+"Stay there! I mean... only if you want to."
+],
+"woman": [
+"Oh! You looked right at me!",
+"Can I stand here? Is here all right?",
+"If I say it wrong, I didn't mean it!",
+"You won't grab me, will you?",
+"I have to talk to you. They're watching me.",
+"I'm even scared of geese. So go gently.",
+"If I back away, it isn't rude. I'm frightened.",
+"Don't ask my name yet. I'd wonder why."
+]
+},
+"year/A good year | On the front, beside READ MORE": {
+"man": [
+"A good year? What comes after it?",
+"When you all cheer, I still duck.",
+"It went well? Nobody's cross?"
+],
+"woman": [
+"Don't say it's going well! Something will hear you!",
+"Will you still be kind when the luck goes?",
+"At home, a good year always brought raiders."
+]
+},
+"year/A hard year | On the front, beside READ MORE": {
+"man": [
+"Why is nobody shouting? I keep waiting for it.",
+"I can work faster! Would that help?",
+"It wasn't me! The bad year, it wasn't me!"
+],
+"woman": [
+"Who gets blamed for a year like that?",
+"I've hidden some crusts. In case it gets worse.",
+"Is the worst over? Say yes, even if it isn't."
+]
+},
+"year/I am Best Fighter | They dealt the most damage": {
+"man": [
+"I only hit them because I was scared!",
+"Will their friends come looking for me now?",
+"I want to hide, and then I'm hitting somebody."
+],
+"woman": [
+"They kept coming at me! What else could I do?",
+"Oh no. Will you send me in first now?",
+"I shut my eyes when I hit. Is that bad?"
+]
+},
+"year/I am Best Thrall | A thrall, the most work done": {
+"man": [
+"I work fast so nobody has to shout.",
+"If I slow down now, you'll notice, won't you?",
+"You were watching me work? All that time?"
+],
+"woman": [
+"So I'm useful? You won't send me away?",
+"Is there more work? I can do more!",
+"When I'm scared, my hands keep busy. That's all it is."
+]
+},
+"year/I am Toughest | They took the most damage": {
+"man": [
+"Why do they always hit me? What did I do?",
+"Nobody's going to test it, are they? On me?",
+"I don't dare fall down. They'd stamp on me!"
+],
+"woman": [
+"Don't let the enemy hear I'm tough!",
+"I scream at each blow. Doesn't that count against me?",
+"I see the fist coming, even in my sleep."
+]
+},
+"year/I am Quick Thinker | They passed the most checks on the way": {
+"man": [
+"I just wanted us away from there, quickly!",
+"I wasn't plotting! I just notice ways through.",
+"I'll get us past. Don't make me go first!"
+],
+"woman": [
+"Was it shut for a reason? I still worry.",
+"Me, a quick thinker? I only think of what could go wrong!",
+"Strangers on the road scare me. They really let us by?"
+]
+},
+"year/I am Rising Star | They learned the most": {
+"man": [
+"I got better? Is that allowed?",
+"Now you'll expect more. What if there isn't any more?",
+"My hands know it now. My stomach's still frightened."
+],
+"woman": [
+"Will you give me harder things now? Dangerous things?",
+"Not so loud! The others will hate me for it.",
+"What if I wake up and I've forgotten it all?"
+]
+},
+"year/I am Most Hurt | They were wounded the most": {
+"man": [
+"I knew it! I said they'd hurt me!",
+"Am I bad luck? Don't stand too close!",
+"Most Hurt? Does that mean you'll get rid of me?"
+],
+"woman": [
+"It's the needle I dread. More than the wound.",
+"Can I stay in my cell? Nothing hits me there.",
+"A twig snaps, and all my old wounds ache."
+]
 }
 },
 "own": {

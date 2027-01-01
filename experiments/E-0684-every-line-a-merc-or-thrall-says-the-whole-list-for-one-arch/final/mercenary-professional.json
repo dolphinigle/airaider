@@ -3668,6 +3668,166 @@
 "Don't go easy on me. I signed for full work.",
 "Is my handshake still good here?"
 ]
+},
+"road/A thing or an animal | Anything in the road that is no person": {
+"man": [
+"If it has an owner, I'll settle up with them.",
+"I shook your hand on this. I'm going.",
+"Folk expect me to swagger up. I'd rather be careful.",
+"Look after my share till I'm back.",
+"I'll tell you honestly if it's beyond me.",
+"My old company drew lots for these. I just volunteered.",
+"No extra charge for this one.",
+"One of you be my witness, please.",
+"I should've asked a better price for this road.",
+"Hold any advice until I've had a proper look.",
+"I do like a contract with surprises in it.",
+"Good day. Who do I settle with, you?"
+],
+"woman": [
+"I signed for the whole road, this bit included.",
+"They used to offer me less for these. Only once.",
+"Good day to you. I'm here on company business.",
+"I'd like to leave it no worse than I found it.",
+"Somebody remember this when we settle the bill.",
+"Honestly? I'd have paid someone to do this.",
+"I've switched sides often. I've never skipped my turn.",
+"Terms first. You stay there, I come closer.",
+"I won't rush it. You'd only get shoddy service.",
+"My last company sent the newest ones. I hated that.",
+"Oh, this wasn't mentioned when I signed.",
+"Do you know me? I've served most banners around here."
+]
+},
+"road/A person | Said to them, face to face": {
+"man": [
+"Whatever comes of this, no hard feelings.",
+"You'll hear all my terms, even the awkward ones.",
+"I've nothing against you. I'd like that understood.",
+"Ask about me anywhere. I've never broken a contract.",
+"Should you ever need a company, think of us.",
+"Let's keep this civil.",
+"Your name, please? I like my paperwork right.",
+"I speak for the company. My handshake binds us all."
+],
+"woman": [
+"Is there somebody else I should be dealing with?",
+"Half my friends were on the other side once.",
+"I'm paid the same however long we talk.",
+"You could be signing my next contract. Good day!",
+"I don't promise much, but you'll get all of it.",
+"People expect me to soften my terms. I don't.",
+"Any old grudges? I don't keep them myself.",
+"Your offer first, please."
+]
+},
+"year/A good year | On the front, beside READ MORE": {
+"man": [
+"Good year. I'll sign for another, same terms.",
+"If we owe anyone, let's settle it this week.",
+"I like a company that's in profit."
+],
+"woman": [
+"You kept your side of the bargain. Shake on it?",
+"Could we raise our price now? I think so.",
+"Don't start haggling over pennies, now we've got some."
+]
+},
+"year/A hard year | On the front, beside READ MORE": {
+"man": [
+"The purse is thin. My signature still stands.",
+"If somebody offers me more, I'll say no.",
+"Please don't drop our price. People remember."
+],
+"woman": [
+"Ask our old enemies. One of them may need us.",
+"A good employer deserved a better year than that.",
+"Who still owes us from last year? I'll ask politely."
+]
+},
+"year/I am Best Fighter | They dealt the most damage": {
+"man": [
+"I hope nobody I hit took it personally.",
+"Anyone I hit can drink with me. I mean it.",
+"Once they yield, I stop. Put that in the paper."
+],
+"woman": [
+"I hope the ones I hit are mending well.",
+"Some I fought were good. Let's make them an offer.",
+"I was never angry with them."
+]
+},
+"year/I am Best Worker | A merc, the most work done": {
+"man": [
+"Look it over. Anything wrong, I'll redo it free.",
+"You never had to chase me. I'm proud of that.",
+"Best Worker? Good. You're getting what you paid for."
+],
+"woman": [
+"A fort job gets the same care as a paid one.",
+"Full measure, every day. I don't give short.",
+"Did I do somebody's share? We can settle up."
+]
+},
+"year/I am Toughest | They took the most damage": {
+"man": [
+"Taking blows was in the terms. I read them.",
+"I promised you I'd stand there.",
+"Whoever hit me had orders. I don't hold it against them."
+],
+"woman": [
+"All those blows? Consider them settled.",
+"Ask more for me next time. I hold up.",
+"I'm sore, I'll admit. But I don't feel cheated."
+]
+},
+"year/I am Quick Thinker | They passed the most checks on the way": {
+"man": [
+"Most people let you past if you ask properly.",
+"What does the other side want? I start there.",
+"I'd much sooner make a deal."
+],
+"woman": [
+"We promised to get there. I hate being late.",
+"Be polite on the road. That stranger may need us someday.",
+"I hope nobody felt cheated when I got us through."
+]
+},
+"year/I am Rising Star | They learned the most": {
+"man": [
+"You're getting more for your money now. I'm glad.",
+"Same price as when I signed. I'm just better now.",
+"I want to be worth what I charge."
+],
+"woman": [
+"If you taught me something, I owe you one.",
+"I wish my last captain could see my work now.",
+"Give me the harder jobs now. I'll deliver."
+]
+},
+"year/I am Most Hurt | They were wounded the most": {
+"man": [
+"Don't feel guilty. I read the contract.",
+"All those wounds... Am I still worth keeping on?",
+"Most Hurt? Keep that quiet when we're bargaining, please."
+],
+"woman": [
+"Nothing personal, but I'm tired of bleeding.",
+"Did mending me cost you much? Tell me honestly.",
+"Next contract, I want a line about bandages."
+]
+},
+"year/I am Best Loaner | A merc, lent out for the most gold": {
+"man": [
+"I give them the full week. Not an hour short.",
+"I always shake hands when the week's up.",
+"Did they pay you promptly? I'd like to know."
+],
+"woman": [
+"Whoever borrows me gets my best. So do you.",
+"Don't ask what I saw there. I keep their secrets.",
+"They can borrow me. I signed with you."
+]
 }
 },
 "own": {

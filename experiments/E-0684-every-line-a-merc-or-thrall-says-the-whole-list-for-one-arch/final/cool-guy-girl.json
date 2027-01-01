@@ -3668,6 +3668,166 @@
 "Huh. First day nerves. Me.",
 "My old leaning spot still fits. Mostly."
 ]
+},
+"road/A thing or an animal | Anything in the road that is no person": {
+"man": [
+"Hey, you. Mind some company?",
+"I'm nervous, actually. Nobody ever believes me.",
+"No clapping after, okay?",
+"So this is today's thing.",
+"Back home they said I never try.",
+"Anyone else keen? No? Me, then.",
+"Lads back home used to copy my walk.",
+"Whatever happens, I'm having a nap after.",
+"Hope you're not in a hurry. I'm not.",
+"Save my spot. I'm coming back.",
+"I never plan these. Should I?",
+"Hum something, would you? Anything slow."
+],
+"woman": [
+"Yeah, I'll go. I was up anyway.",
+"Nobody ask how, okay? I never know.",
+"Girls back home dared me to do worse.",
+"Talk among yourselves. I'm still listening.",
+"If I mess up, just nod.",
+"Hm. Okay, you're interesting.",
+"Should I look more worried? I can try.",
+"I was hoping I'd get this one.",
+"Just don't thank me after. I go red.",
+"Hi. I'm not here to show off.",
+"My old captain hated how slowly I walk.",
+"Next one's yours, if you fancy it."
+]
+},
+"road/A person | Said to them, face to face": {
+"man": [
+"Hey. You good?",
+"I don't do threats. Too much talking.",
+"Relax. Or don't. Up to you.",
+"I've got all day. You?",
+"If it's arm wrestling, I'd rather not.",
+"This can be easy. I like easy.",
+"Yeah, hi. What do you need?",
+"I'm hard to read, apparently. Just ask."
+],
+"woman": [
+"Say it badly. I'll get it.",
+"If I look bored, I'm not. Promise.",
+"You first. I'm easy.",
+"I don't smile on request. Just so you know.",
+"Ever get stared at? I hate it.",
+"Hi. Want me to sit or stand?",
+"Try me. I don't shock.",
+"No big speeches, okay? Just talk to me."
+]
+},
+"year/A good year | On the front, beside READ MORE": {
+"man": [
+"Good year. I might get a hammock.",
+"Richer, are we? I still like porridge.",
+"Huh. Doing well suits us."
+],
+"woman": [
+"Went well, that. Who's for a swim?",
+"My brother said we'd go broke. Nope.",
+"Nice year. I'd stay for another."
+]
+},
+"year/A hard year | On the front, beside READ MORE": {
+"man": [
+"Bad year. Want to go and skim stones?",
+"Rough year. I'm staying, by the way.",
+"Ouch, what a year. Nobody panic."
+],
+"woman": [
+"Yeah, that year hurt. Anyway. Coffee?",
+"So we start lower. I like climbing.",
+"Hard year. I'm still not bored of you."
+]
+},
+"year/I am Best Fighter | They dealt the most damage": {
+"man": [
+"I hit them. They stopped. That's it.",
+"Most hits? Felt like a slow year.",
+"Don't be scared. I only hit enemies."
+],
+"woman": [
+"Best Fighter. Can I nap before the next one?",
+"Somebody outfight me. I'd like that.",
+"Quick fights. I hate missing supper."
+]
+},
+"year/I am Best Worker | A merc, the most work done": {
+"man": [
+"Huh. I thought I was taking it slow.",
+"Best Worker? My old boss would choke.",
+"I like working early. Nobody stares."
+],
+"woman": [
+"It's only work. I hum, it gets done.",
+"Work first, then I lie in the grass.",
+"I do sweat, you know. Just quietly."
+]
+},
+"year/I am Toughest | They took the most damage": {
+"man": [
+"Still standing. Sitting's nice too, though.",
+"Don't worry when they hit me. I'm good.",
+"Toughest, huh? Cold baths still beat me."
+],
+"woman": [
+"Was that a lot of blows? Huh.",
+"Lads always ask if it hurt. Yeah. It did.",
+"Falling over looked like a lot of effort."
+]
+},
+"year/I am Quick Thinker | They passed the most checks on the way": {
+"man": [
+"It was shut. Now it's not.",
+"How? Dunno. It just worked out.",
+"Everyone was frowning at it. I had a go."
+],
+"woman": [
+"Something in our way? Give me a minute.",
+"Quick? I was yawning the whole time.",
+"I just wanted to get home for supper."
+]
+},
+"year/I am Rising Star | They learned the most": {
+"man": [
+"I messed up loads. Didn't bother me.",
+"Got better, I guess. Feels nice, actually.",
+"Rising Star, huh. I still sleep till noon."
+],
+"woman": [
+"It was hard. Then one day it wasn't.",
+"Might learn the flute next. Anyone got one?",
+"Learning's easy. Getting up for it isn't."
+]
+},
+"year/I am Most Hurt | They were wounded the most": {
+"man": [
+"I did try ducking, you know.",
+"Yeah, it hurt. I don't love that bit.",
+"Most Hurt. Somebody had to be."
+],
+"woman": [
+"Wounds are boring. I'd rather go fishing.",
+"I'd like a year without stitches, please.",
+"Hurt again? You can stop running over. Walk."
+]
+},
+"year/I am Best Loaner | A merc, lent out for the most gold": {
+"man": [
+"Nice, being lent out. Your coffee's better.",
+"I just turned up. They paid for that?",
+"Lend me to somebody by the sea next."
+],
+"woman": [
+"Did you miss me? You can say so.",
+"All that gold? Buy us something silly.",
+"A week away? I pack a spoon and go."
+]
 }
 },
 "own": {

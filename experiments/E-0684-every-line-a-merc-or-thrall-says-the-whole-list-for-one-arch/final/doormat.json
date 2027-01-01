@@ -3668,6 +3668,166 @@
 "I practised saying no while I was away. Ask me something.",
 "I chose my own supper there. Every single night!"
 ]
+},
+"road/A thing or an animal | Anything in the road that is no person": {
+"man": [
+"No, it's fine. I'd nothing planned.",
+"If this goes badly, just say it was me.",
+"Is this close enough, or do you want me closer?",
+"I said yes before I'd even looked at it.",
+"Hello. I'm not in your way, am I?",
+"You'll all still be here when I turn round, won't you?",
+"Give me your packs as well, if they're heavy.",
+"One day I'll say no. Not today, though.",
+"It's probably my fault it's here.",
+"Did anyone else want to? No? That's fine.",
+"Don't wait for me. Well, maybe wait a little.",
+"I don't mind going. I'd mind being left."
+],
+"woman": [
+"Yes, of course, I'm going. I should've offered sooner.",
+"I hope I'm not taking somebody's turn.",
+"Just shout if I'm doing it wrong.",
+"I don't mind you. Do you mind me?",
+"However you want it done, I'll do it that way.",
+"I practised saying no this morning. Oh, well.",
+"Nobody owes me anything for this. Honestly.",
+"Could someone come with me? Only if you're not busy.",
+"I'd like a thank you this time. A small one.",
+"I'm a bit scared. No, ignore me, it's fine.",
+"Tonight I'm sitting down. Unless someone needs something.",
+"Am I taking too long? I feel like I am."
+]
+},
+"road/A person | Said to them, face to face": {
+"man": [
+"Hello. Is this a bad time? I can wait.",
+"If you're cross with someone, be cross with me.",
+"Ask me for something small. I'm terrible at refusing.",
+"I have to be firm with you. Is that okay?",
+"Do you like me so far? You can be honest.",
+"No, no, you speak first. I don't mind.",
+"I'll probably agree with you. Give me a moment first.",
+"Call me whatever's easiest. I never correct anyone."
+],
+"woman": [
+"Good day. I hope I didn't make you wait.",
+"I've never won an argument. Could we not have one?",
+"My friends are watching, so I can't just give in.",
+"I'd feel awful if we parted on bad terms.",
+"Is it something I did? It usually is.",
+"Do you need anything carried? I always offer.",
+"Nobody made me come over. I volunteered.",
+"I've already promised them, so I can't promise you."
+]
+},
+"year/A good year | On the front, beside READ MORE": {
+"man": [
+"Nobody's leaving, are they? Not in a good year?",
+"Is there anything you wanted and didn't get?",
+"If there's more to carry now, I'll carry it."
+],
+"woman": [
+"It's going so well, I daren't ask for anything.",
+"No, it's fine, you all celebrate. I'll lock up.",
+"I'd have stayed for a bad one, too."
+]
+},
+"year/A hard year | On the front, beside READ MORE": {
+"man": [
+"Was it something I did? You can say.",
+"Put it down to me, if that's easier.",
+"Okay, we're poorer. Pay me last, I don't mind."
+],
+"woman": [
+"I had a free evening once. I should've offered it.",
+"Could this year be easier? Only if it's no trouble.",
+"It was a bad year. Is that okay to say?"
+]
+},
+"year/I am Best Fighter | They dealt the most damage": {
+"man": [
+"You wanted them hit, so I hit them. Was that okay?",
+"I can fight yours too, next time. I don't mind.",
+"Would you like to be Best Fighter instead? Have it."
+],
+"woman": [
+"They wanted me to move. I said no. Me!",
+"Did I hit any you wanted? You could've said.",
+"It's the only time I don't give way."
+]
+},
+"year/I am Best Worker | A merc, the most work done": {
+"man": [
+"Some of that work was yours. No, it's fine.",
+"I only meant to help for a minute.",
+"If I sat down, would you still like me?"
+],
+"woman": [
+"Does Best Worker mean I can go to bed?",
+"You ask so nicely. I can't say no.",
+"Is anyone cross that I won? They can have it."
+]
+},
+"year/I am Toughest | They took the most damage": {
+"man": [
+"I should've moved. I didn't like to.",
+"Was I standing in their way? I do that.",
+"I can take a blow. Just don't be cross with me."
+],
+"woman": [
+"Nobody said I could lie down.",
+"It's okay. They looked like they needed to hit someone.",
+"All those blows did hurt. Don't worry about it."
+]
+},
+"year/I am Quick Thinker | They passed the most checks on the way": {
+"man": [
+"Nobody else wanted to go first, so I had a try.",
+"Was my way okay? We could've done yours.",
+"Next time it's shut, I'll see to it. You rest."
+],
+"woman": [
+"If anyone's cross we got through, say it was me.",
+"Ask me quickly, before I worry what you'd prefer.",
+"Quick? I still can't think how to refuse you."
+]
+},
+"year/I am Rising Star | They learned the most": {
+"man": [
+"Now I'm better at it, you can ask for more.",
+"I got better so you wouldn't send me away.",
+"Did I get ahead of you? I can slow down."
+],
+"woman": [
+"I learned it all between other people's chores.",
+"Next I'm learning to say no. If that's okay.",
+"I nodded so much, some of it went in."
+]
+},
+"year/I am Most Hurt | They were wounded the most": {
+"man": [
+"No, it's fine. See to the others first.",
+"I'll pay for the bandages. I used the most.",
+"You wouldn't leave me behind for being slow?"
+],
+"woman": [
+"Most Hurt? I hope nobody else wanted that one.",
+"I say it's fine. Sometimes it isn't, quite.",
+"It was my own fault, I expect. It usually is."
+]
+},
+"year/I am Best Loaner | A merc, lent out for the most gold": {
+"man": [
+"Was it nicer here without me? You can say.",
+"They only had to ask. I'd have gone for nothing.",
+"I do my chores before I go. And yours."
+],
+"woman": [
+"I never know how to say the week's up.",
+"Spend it on the others. I don't need anything.",
+"I do what they want, then I do what you want."
+]
 }
 },
 "own": {

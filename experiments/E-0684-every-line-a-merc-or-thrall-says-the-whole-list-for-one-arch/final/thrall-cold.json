@@ -3344,6 +3344,154 @@
 "I knew your step, {n}.",
 "{n}'s back. That one I trust."
 ]
+},
+"road/A thing or an animal | Anything in the road that is no person": {
+"man": [
+"You decided. I'm going.",
+"Nobody follows.",
+"I've stood closer to worse.",
+"No advice.",
+"Afterwards, no questions.",
+"I want quiet.",
+"Don't call me brave.",
+"Is this why you brought me?",
+"Don't shout my name.",
+"Should I be afraid? I'm not.",
+"Me first. I expected that.",
+"Stop checking my face."
+],
+"woman": [
+"I'm not curious. I'm going.",
+"No cheering.",
+"I used to dread things like this.",
+"Strange. I almost care.",
+"They called me heartless. It helps.",
+"Look elsewhere, all of you.",
+"I'll come back. That's a promise.",
+"Say when.",
+"Don't worry. Not for me.",
+"I won't talk to it.",
+"It's my neck. Good.",
+"My cell can wait."
+]
+},
+"road/A person | Said to them, face to face": {
+"man": [
+"Speak. I'm listening.",
+"Keep your name.",
+"I don't decide. They do.",
+"Look at me.",
+"Don't thank me. Don't curse me.",
+"I was a stranger to them too.",
+"It isn't personal.",
+"I sound angry. I'm not."
+],
+"woman": [
+"What do you want?",
+"You expected someone warmer.",
+"I belong to them. Talk anyway.",
+"Say it once.",
+"That's close enough.",
+"I won't ask about your past.",
+"Tears don't reach me. Try words.",
+"Silence is fine."
+]
+},
+"year/A good year | On the front, beside READ MORE": {
+"man": [
+"You did well. Goodnight.",
+"Good year. I heard it through walls.",
+"Richer. Will you buy more thralls?"
+],
+"woman": [
+"Your year. Not mine.",
+"It went well. I'm... glad.",
+"We had one good year, at home."
+]
+},
+"year/A hard year | On the front, beside READ MORE": {
+"man": [
+"Feed the fighters first.",
+"You're poorer. Will you sell me?",
+"Bad year. My cell's no colder."
+],
+"woman": [
+"Nobody's fault. Go to bed.",
+"Our farm went like this.",
+"Hard year. Don't explain it."
+]
+},
+"year/I am Best Fighter | They dealt the most damage": {
+"man": [
+"I felt nothing, hitting them.",
+"Don't cheer my fighting.",
+"At home I never hit anyone."
+],
+"woman": [
+"Nobody I hit had wronged me.",
+"I hit until it's quiet.",
+"Best Fighter. I still won't smile."
+]
+},
+"year/I am Best Thrall | A thrall, the most work done": {
+"man": [
+"Best thrall. Still a thrall.",
+"I'd rather be busy.",
+"Which thrall came second? Feed them."
+],
+"woman": [
+"Idle, I remember things.",
+"Don't measure the other thralls by me.",
+"I did most. I'm tired."
+]
+},
+"year/I am Toughest | They took the most damage": {
+"man": [
+"I felt every blow. Now you know.",
+"Still standing. No songs.",
+"They hit me. I went elsewhere."
+],
+"woman": [
+"They wanted tears. No.",
+"Yes, the blows hurt. Anything else?",
+"Let me lean here. Say nothing."
+]
+},
+"year/I am Quick Thinker | They passed the most checks on the way": {
+"man": [
+"Strangers hate silence. Use that.",
+"You all talked. I looked.",
+"We got past. Don't ask."
+],
+"woman": [
+"Broken things I understand. People, less.",
+"Locked in, you study locks.",
+"Thinking stops me remembering."
+]
+},
+"year/I am Rising Star | They learned the most": {
+"man": [
+"What I learned, I keep.",
+"Learning filled the evenings.",
+"I was worse. Now I'm not."
+],
+"woman": [
+"I learn faster left alone.",
+"Rising Star. Don't call me that.",
+"Nobody home would know me now."
+]
+},
+"year/I am Most Hurt | They were wounded the most": {
+"man": [
+"There were more wounds. I hid those.",
+"I wake when the wounds ache.",
+"Hurt most. Don't pity me."
+],
+"woman": [
+"When I'm hurt, don't hold my hand.",
+"It hurt. I should've said.",
+"Wounds don't make me brave."
+]
 }
 },
 "own": {

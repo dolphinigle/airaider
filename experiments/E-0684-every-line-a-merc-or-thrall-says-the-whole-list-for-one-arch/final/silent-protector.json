@@ -3668,6 +3668,166 @@
 "I left people there. I hope they manage.",
 "Don't get hurt before I've settled in."
 ]
+},
+"road/A thing or an animal | Anything in the road that is no person": {
+"man": [
+"If I shout, run. Don't wait for me.",
+"Nobody touches it before I do.",
+"Sore feet? Rest them now.",
+"You'll deal with me, not them.",
+"Everybody behind me? Good.",
+"I sleep better when I've gone first.",
+"Don't watch me. Watch each other.",
+"Please, nobody follow me.",
+"They're my friends. Remember that, you.",
+"Count heads for me.",
+"Has everybody got their breath back?",
+"Watch the road behind you. I can't now."
+],
+"woman": [
+"I don't like leaving your side.",
+"I let my brother go first, once.",
+"You're too close. Yes, you.",
+"These people are with me.",
+"I'd worry more watching you do it.",
+"Afterwards, I'm checking everybody's feet.",
+"I'm scared. Better me than them.",
+"Whatever you are, leave them be.",
+"Did you hurt somebody already?",
+"I hate not seeing your faces.",
+"Ten steps back. I'll wait.",
+"After this, I'm taking your night watch."
+]
+},
+"road/A person | Said to them, face to face": {
+"man": [
+"Are you hurt? Say that first.",
+"Is somebody waiting up for you?",
+"Close enough. I've people behind me.",
+"I don't want you hurt either.",
+"Are you out here alone?",
+"Slowly, please. I've friends to think of.",
+"I usually watch doors. Today, you.",
+"I fuss, they say. Are you cold?"
+],
+"woman": [
+"I'm between you and them. I stay there.",
+"Nobody behind me moves before I do.",
+"Be angry at me. Not at them.",
+"I didn't ask, once. Are you all right?",
+"Sorry. I watch everybody's hands.",
+"Should I be looking for your friends?",
+"Easy. Nobody has to bleed today.",
+"If this goes badly, who do I tell?"
+]
+},
+"year/A good year | On the front, beside READ MORE": {
+"man": [
+"Good year. Sleep deeper. I've got the door.",
+"More to guard now. I don't mind.",
+"We can afford thicker doors. Please."
+],
+"woman": [
+"I almost sat down this year.",
+"Did everyone get their share of it?",
+"Good years make people careless. I'm watching."
+]
+},
+"year/A hard year | On the front, beside READ MORE": {
+"man": [
+"Hard year. Lean on me.",
+"If food runs short, feed them first.",
+"We're all still here. I checked twice."
+],
+"woman": [
+"Not your fault. Look at me. Not yours.",
+"It's over. Breathe. I'm behind you.",
+"Can't sleep after all that? I'll sit by you."
+]
+},
+"year/I am Best Fighter | They dealt the most damage": {
+"man": [
+"They were looking at you. So I hit them.",
+"I don't like fighting. I like you unhurt.",
+"Hit hard, and they never reach you."
+],
+"woman": [
+"Was I too rough? They were near you.",
+"I hit first so you needn't.",
+"Let our enemies read that. And stay home."
+]
+},
+"year/I am Best Worker | A merc, the most work done": {
+"man": [
+"Tired people get hurt. So I did it.",
+"Sore hands? Leave it. I'll do yours.",
+"I worked facing the door. Always do."
+],
+"woman": [
+"Less for you to do. That's why.",
+"I can work and listen for you.",
+"I was awake anyway. You weren't. Good."
+]
+},
+"year/I am Toughest | They took the most damage": {
+"man": [
+"Better my ribs than yours.",
+"Those blows were coming for you lot.",
+"Still up. Is everybody else?"
+],
+"woman": [
+"You're behind me. So I don't fall.",
+"I was slow once. Somebody else got hit.",
+"Toughest. Then walk behind me. Close."
+]
+},
+"year/I am Quick Thinker | They passed the most checks on the way": {
+"man": [
+"No fight means nobody limps home.",
+"I think fast when you're in danger.",
+"I just wanted you off that road."
+],
+"woman": [
+"I worry early. It looks like thinking.",
+"Let me meet strangers first. You wait.",
+"Waiting about gets people hurt. So I hurry."
+]
+},
+"year/I am Rising Star | They learned the most": {
+"man": [
+"Good. Now I can reach you faster.",
+"Learn it too. I can't be everywhere.",
+"I had to improve. You're all out there."
+],
+"woman": [
+"I practise while you sleep. Don't wait up.",
+"Somebody else tried hard too. Go see them.",
+"I learned it for you lot."
+]
+},
+"year/I am Most Hurt | They were wounded the most": {
+"man": [
+"Most Hurt. Good. Not one of you, then.",
+"Don't look sad. I chose where I was.",
+"It missed you. I'm content."
+],
+"woman": [
+"Who came second? Bring them to me.",
+"Scars don't bother me. Yours would.",
+"It hurt. I'd step in again."
+]
+},
+"year/I am Best Loaner | A merc, lent out for the most gold": {
+"man": [
+"When I'm lent out, walk in pairs.",
+"Who watched your door while I was lent?",
+"Spend that gold on strong locks."
+],
+"woman": [
+"First thing back, I count you all.",
+"Lend me. Let the tired rest here.",
+"A week's too long. Somebody could go missing."
+]
 }
 },
 "own": {
