@@ -52,6 +52,8 @@ internal sealed partial class PickerBar : HBoxContainer
     }
 
     internal Toggle RowsButton => _rows;
+    /// <summary>It says how many are shown; where there is no room for it, it doesn't.</summary>
+    public bool HasCount { get; init; } = true;
 
     /// <summary>It can also be sorted by who gains most of what is in hand.</summary>
     public bool HasGain { get; init; }
@@ -69,7 +71,7 @@ internal sealed partial class PickerBar : HBoxContainer
         (_cards.IsOn, _rows.IsOn, _only.IsOn) = (isCards, !isCards, by.Only is not null);
         _only.Beside = by.Only is { } only ? SignOf(only) : null;
         _sort.Beside = Choices.SignOf(by.Sort);
-        _count.Text = shown == all ? $"{all}" : _kit.Book.Say(Line.Of("people/count", ("shown", Amount.Of(shown)), ("all", Amount.Of(all))));
+        if (HasCount) _count.Text = shown == all ? $"{all}" : _kit.Book.Say(Line.Of("people/count", ("shown", Amount.Of(shown)), ("all", Amount.Of(all))));
     }
 
     public void CloseMenu()

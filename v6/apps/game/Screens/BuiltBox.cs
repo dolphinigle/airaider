@@ -13,8 +13,7 @@ internal static class BuiltBox
 {
     private const float Wide = 1120, PictureHigh = 360, Good = 46, Face = 92;
 
-    /// <param name="picture">Its room as it stands now.</param>
-    public static void Open(KitTools kit, OpenThings open, BuiltView built, string picture, Action looksInside)
+    public static void Open(KitTools kit, OpenThings open, BuiltView built, Action looksInside)
     {
         CarvedBox box = new(kit, Wide, new($"carvings/buildings/{built.Building}", built.Tier - 1, 6), 26, 30);
         box.Inside.AddThemeConstantOverride("separation", 16);
@@ -22,7 +21,8 @@ internal static class BuiltBox
 
         Control middle = new() { CustomMinimumSize = new(0, PictureHigh), MouseFilter = Control.MouseFilterEnum.Ignore };
         Woodcut left = new("cheer-left"), right = new("cheer-right");
-        PictureBox room = new(kit, picture);
+        // As the page on which its tier was bought shows it (D-1103 point 4370).
+        PictureBox room = new(kit, $"fort/increase-tier/{built.Building}-t{built.Tier}");
         foreach (Control part in new Control[] { left, right, room }) middle.AddChild(part);
         middle.Resized += () =>
         {

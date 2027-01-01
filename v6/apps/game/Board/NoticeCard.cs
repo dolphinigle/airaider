@@ -11,13 +11,13 @@ namespace Misfits.Game.Board;
 /// <summary>A quest's notice, pinned to the board on the paper of whoever asks (picture quest-1-selection). Always the same layout, a raid's too.</summary>
 internal sealed partial class NoticeCard : Pressable
 {
-    public static readonly Vector2 Whole = new(376, 456);
-    private const float Edge = 15, PictureTop = 52, PictureHigh = 150, Seal = 78, Reward = 84;
-    private static readonly Color Raid = new("#c9635a"), RaidPaper = new("#f0cfc0"), Threat = new("#a4562a");
+    public static readonly Vector2 Whole = new(376, 470);
+    private const float PictureEnds = 206, Seal = 78, Reward = PrizeTile.High, Pin = 34;
     private readonly Action<Id<Quest>> _picks;
     private readonly Control _inside = new() { MouseFilter = MouseFilterEnum.Ignore };
     private readonly Words _win, _hurt;
     private QuestNotice? _notice;
+    private GiverPaper _paper = null!;
 
     public NoticeCard(KitTools kit, Action<Id<Quest>> picks) : base(kit, () => { })
     {
@@ -50,15 +50,18 @@ internal sealed partial class NoticeCard : Pressable
             _inside.RemoveChild(old);
             if (old != _win && old != _hurt) old.QueueFree();
         }
+        _paper = GiverPaper.Of(notice);
         float wide = Whole.X - 2 * Edge;
+        _inside.AddChild(new Ornament(Kit, _paper.Piece) { Size = Whole });
+        _inside.AddChild(new Ornament(Kit, "pin") { Position = new((Whole.X - Pin) / 2, 4 - Pin / 2), Size = new(Pin, Pin) });
         Banner(notice);
-        _inside.AddChild(new NoticePicture(Kit, notice.Enemy.Where, notice.Enemy.Drawn, season, new(wide, PictureHigh), sharpness) { Position = new(Edge, PictureTop) });
+        _inside.AddChild(new NoticePicture(Kit, notice.Enemy.Where, notice.Enemy.Drawn, season, new(wide, PictureEnds - PictureTop), sharpness) { Position = new(Edge, PictureTop) });
         Level(notice);
         Conditions(notice);
 
-        float down = PictureTop + PictureHigh + 6;
-        if (HasChance) _inside.AddChild(new WaxSeal { Position = new(Whole.X - Seal - 4, PictureTop + PictureHigh - Seal * .62f), Size = new(Seal, Seal) });
-        _win.Position = new(Whole.X - Seal + 4, PictureTop + PictureHigh - Seal * .62f + (Seal - 34) / 2);
+        float down = PictureEnds + 5;
+        if (HasChance) _inside.AddChild(new Ornament(Kit, "win-seal") { Position = new(Whole.X - Seal - 4, PictureEnds - Seal * .62f), Size = new(Seal, Seal) });
+        _win.Position = new(Whole.X - Seal + 4, PictureEnds - Seal * .62f + (Seal - 34) / 2);
         if (HasChance) _inside.AddChild(_win);
         _inside.AddChild(new Words(Kit, notice.Called, TextSize.Strong, Weight.Heavy) { GivesWay = true, Position = new(Edge, down), Size = new(HasChance ? wide - Seal + 6 : wide, 38) });
         down += 42;
@@ -68,36 +71,24 @@ internal sealed partial class NoticeCard : Pressable
         if (HasChance) _inside.AddChild(_hurt);
         down += 42;
         _inside.AddChild(new RouteRow(Kit, notice, nameOf, new(wide - 6, 50)) { Position = new(Edge + 3, down) });
-        Rewards(notice, Whole.Y - Reward - 14);
+        Rewards(notice, MathF.Round(Whole.Y * _paper.To) - Reward);
         QueueRedraw();
     }
 
+    private float Edge => MathF.Round(Whole.X * _paper.Side);
+    private float PictureTop => MathF.Round(Whole.Y * _paper.From);
     private bool IsPicked { get; set { field = value; QueueRedraw(); } }
 
     public override void _Draw()
     {
-        if (_notice is not { } notice) return;
-        (Color rim, Color paper) = notice switch
-        {
-            { Origin: Origin.AtHome } => (Raid, RaidPaper),
-            { Origin: Origin.Outside } => (Threat, Colours.Paper),
-            { Client: { } client } => (new Color(client.Cloth), Colours.Card),
-            _ => (Colours.Faint, Colours.Paper),
-        };
-        bool isUnder = State is PressState.Under or PressState.Pressed;
-        if (IsPicked) DrawStyleBox(Round(Colours.Picked with { A = .55f }, default, 0, 22), new Rect2(Vector2.Zero, Whole).Grow(7));
-        DrawStyleBox(Round(isUnder ? paper.Lightened(.35f) : paper, rim, 7, 10), new(Vector2.Zero, Whole));
-        DrawRect(new Rect2(Vector2.Zero, Whole).Grow(-9), rim with { A = .5f }, false, 1.5f);
-        foreach (float line in new[] { PictureTop + PictureHigh + 88, Whole.Y - Reward - 20 }) DrawLine(new(Edge, line), new(Whole.X - Edge, line), Colours.Faint with { A = .45f }, 1.5f);
-        // The brass pin.
-        Vector2 pin = new(Whole.X / 2, 3);
-        DrawCircle(pin + new Vector2(2, 3), 10, Colours.Shadow, antialiased: true);
-        DrawCircle(pin, 10, Colours.Ink, antialiased: true);
-        DrawCircle(pin, 8.4f, Colours.Gilt, antialiased: true);
-        DrawCircle(pin - new Vector2(2.6f, 2.8f), 2.8f, Colours.Card, antialiased: true);
+        if (_notice is null) return;
+        // Its shadow on the wood; of the one that is picked, a glow.
+        StyleBoxFlat under = new() { BgColor = Colors.Transparent, ShadowColor = IsPicked ? Colours.Picked with { A = .85f } : Colours.Shadow, ShadowSize = IsPicked ? 16 : 9, ShadowOffset = new(0, IsPicked ? 0 : 5) };
+        under.SetCornerRadiusAll(8);
+        DrawStyleBox(under, new Rect2(Vector2.Zero, Whole).Grow(-5));
     }
 
-    protected override void Changed() => QueueRedraw();
+    protected override void Changed() => Modulate = State is PressState.Under or PressState.Pressed ? new(1.06f, 1.06f, 1.06f) : Colors.White;
 
     private void Banner(QuestNotice notice)
     {
@@ -107,9 +98,9 @@ internal sealed partial class NoticeCard : Pressable
             { Client: { } client } => ("faction-marks/" + client.Faction, client.Name),
             _ => ("quest-and-route/company-s-own-work", Line.Of("board/company-work")),
         };
-        float text = Math.Min(250, Words.WidthOf(Kit.Book.Say(says), TextSize.Plain, Weight.Bold) + 4), from = (Whole.X - text - 38) / 2;
-        _inside.AddChild(new Icon(Kit, icon, null) { CustomMinimumSize = Vector2.Zero, Position = new(from, 15), Size = new(32, 32) });
-        _inside.AddChild(new Words(Kit, says, TextSize.Plain, Weight.Bold) { GivesWay = true, Position = new(from + 38, 15), Size = new(text, 32) });
+        float text = Math.Min(250, Words.WidthOf(Kit.Book.Say(says), TextSize.Plain, Weight.Bold) + 4), from = (Whole.X - text - 36) / 2, middle = MathF.Round(Whole.Y * _paper.Name);
+        _inside.AddChild(new Icon(Kit, icon, null) { CustomMinimumSize = Vector2.Zero, Position = new(from, middle - 15), Size = new(30, 30) });
+        _inside.AddChild(new Words(Kit, says, TextSize.Plain, Weight.Bold) { Ink = _paper.IsPale ? Colours.Ink : Colours.OnDark, GivesWay = true, Position = new(from + 36, middle - 16), Size = new(text, 32) });
     }
 
     private void Level(QuestNotice notice)
@@ -130,7 +121,7 @@ internal sealed partial class NoticeCard : Pressable
     {
         foreach ((int number, ConditionOnNotice on) in notice.Conditions.AsEnumerable().Index())
         {
-            Plate plate = new(Colours.Plate) { Position = new(Edge + 7 + number * 48, PictureTop + PictureHigh - 50), Size = new(43, 43) };
+            Plate plate = new(Colours.Plate) { Position = new(Edge + 7 + number * 48, PictureEnds - 50), Size = new(43, 43) };
             plate.AddChild(new Icon(Kit, People.Signs.Of(on.What), on.About) { CustomMinimumSize = Vector2.Zero, Position = new(4, 4), Size = new(35, 35) });
             _inside.AddChild(plate);
         }
@@ -165,12 +156,4 @@ internal sealed partial class NoticeCard : Pressable
     }
 
     internal static string Percent(Share share) => $"{Rounding.Divide(share.Parts * 100L, Share.Whole)}%";
-
-    private static StyleBoxFlat Round(Color ground, Color rim, int edge, int round)
-    {
-        StyleBoxFlat look = new() { BgColor = ground, BorderColor = rim, AntiAliasing = true, ShadowColor = Colours.Shadow, ShadowSize = edge > 0 ? 8 : 0, ShadowOffset = new(0, 4) };
-        look.SetBorderWidthAll(edge);
-        look.SetCornerRadiusAll(round);
-        return look;
-    }
 }

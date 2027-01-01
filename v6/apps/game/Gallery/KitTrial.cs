@@ -29,8 +29,7 @@ internal sealed partial class KitTrial(Node on, KitTools kit, OpenThings open)
     public static async void Run(Node on, KitTools kit, OpenThings open)
     {
         KitTrial trial = new(on, kit, open);
-        try { await trial.All(); }
-        catch (Exception broken) { trial._faults.Add(broken.ToString()); }
+        await trial.All();
         foreach (string fault in trial._faults) GD.Print("FAULT: " + fault);
         GD.Print(trial._faults.Count == 0 ? "The Kit answers as it should." : $"{trial._faults.Count} faults.");
         on.GetTree().Quit(trial._faults.Count == 0 ? 0 : 1);
@@ -38,13 +37,17 @@ internal sealed partial class KitTrial(Node on, KitTools kit, OpenThings open)
 
     private async Task All()
     {
-        await Buttons();
-        await Lists();
-        await Tooltips();
-        await SavingAndLoading();
-        await PopupGoesBack();
-        await AGame();
-        await AQuest();
+        foreach (Func<Task> part in new[] { Buttons, Lists, Tooltips, SavingAndLoading, PopupGoesBack, AGame, AQuest, AChosenQuest })
+        {
+            try { await part(); }
+            catch (Exception broken)
+            {
+                // The others are tried all the same.
+                _faults.Add(broken.ToString());
+                open.CloseAll();
+                await Settle();
+            }
+        }
     }
 
     /// <summary>A company is founded, plays some weeks with the board, is left, and is there again as it was.</summary>

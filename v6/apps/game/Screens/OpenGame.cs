@@ -104,7 +104,7 @@ internal sealed partial class OpenGame : Node
         // While the week is being worked out nobody is moved: it goes on from the fort as it was.
         _playing = new(() => _game is { IsWeekPlaying: false } game ? game.Reading : null, Do, SaysToWork, Inside, ShowGood) { Teaches = OpenTeaching, AsksOf = Ask };
         _page.CanPlay(_playing);
-        _page.Built += (building, picture) => { if (_game is { } game) BuiltBox.Open(kit, open, game.Reading.Built(building), picture, () => Inside(building)); };
+        _page.Built += building => { if (_game is { } game) BuiltBox.Open(kit, open, game.Reading.Built(building), () => Inside(building)); };
         ground.AddChild(_page);
         open.EscapeOnGround += Escape;
     }

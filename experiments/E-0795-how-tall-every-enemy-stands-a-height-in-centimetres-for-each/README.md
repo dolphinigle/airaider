@@ -2,10 +2,10 @@
 id: E-0795
 title: How tall every enemy stands: a height in centimetres for each of the 4,608, by what it is
 date: 2027-01-01
-status: running
+status: done
 type: lab
 question: What height should each of the 4,608 enemies have beside a merc of 180 cm?
-verdict:
+verdict: Every one of the 4,608 enemies has its own height, from what it is and how it stands in its picture; accepted 2 January 2027.
 decisions: [D-1103]
 commit:
 ---
@@ -24,10 +24,18 @@ The twelve (`trial.json`, by chance, one of each sort): https://claude.ai/artifa
 
 The designer on the twelve: "yes excellent." Then asked for something huge: `huge.py` sets a dragon against three mercs on the whole stage. A height up to the crown fails for beasts that carry the head low (the marsh dragon: 183 points at the crown, 609 wide): they are sized by width, 1,060 and 1,120 points, crown at 220 and 138 cm.
 
-**All: unit `airaider-enemy-heights`** (`raw/ask.log`, then `raw/bent.log`, 3 lanes), started 22:23. To do after it: final height = height x bent; where it has no two legs, no wider than 1,120 points for a boss, about 600 for others.
+**All 4,608:** `heights.json` (asked), `bent.json` (Haiku: 2,143 upright, 1,025 bent, 573 crouched, 867 no two legs), **`sizes.json` (the result, `final.py`):** a sheet's `cm` from the ground to the crown as it stands in its picture, and `pxPerCm`, the sheet's pixels for one of those cm. Three rules beyond height x how upright it stands (*Claude's*):
+
+- No wider than 1,120 points for a boss, 660 for an elite, 600 for others, where it has no two legs; no higher as a whole figure than 1,020, 760, 700 (wings, tail and weapon too). 197 are held back by it. The dragon the designer liked is 1,020 high.
+- Where the head is below the chest (on its hands, hanging, six of them), the height is the whole figure's. Without it a boss bat stood 26 cm.
+- Middle of each rank: 168 cm for ordinary ones, 184 elites, 222 bosses.
+
+Twenty by chance (`twenty.py`), https://claude.ai/artifact/HpN9VDkHdSStqqxmgrGQ8B: the designer: "enemy sizes are great" (D-1103 point 4427). Haiku found none floating, tiny or cut off but the titan beetle's horns at the top edge.
 
 ## Verdict
 
+Yes: a height from what an enemy is, times how upright it stands, looks right; only wide beasts and heads below the chest needed a rule of their own.
+
 ## Next
 
-When the unit has ended: the final table, a look at 20 by chance, and the table to folder 3 as `pxPerCm` by sheet.
+Nothing: `sizes.json` is with folder 3 (a picture is drawn at points a cm / `pxPerCm`; the stage has 2.45 points a cm).

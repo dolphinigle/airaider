@@ -24,11 +24,12 @@ internal static class KitGallery
         foreach (string view in views.Split(','))
         {
             open.CloseAll();
+            Func<bool> isKnown = () => true;
             if (view.StartsWith("fort", StringComparison.Ordinal)) open.Open(FortTrial.Of(kit, view, to => toasts.Say(kit, Line.Of("fort-page/not-yet"), Tone.Plain)), Layer.Page);
             else if (view.StartsWith("people", StringComparison.Ordinal)) open.Open(PeopleTrial.Of(kit, view), Layer.Page);
             else if (view.StartsWith("effects", StringComparison.Ordinal)) open.Open(EffectTrial.Of(kit, view), Layer.Page);
             else if (view.StartsWith("quest", StringComparison.Ordinal)) open.Open(QuestTrial.Of(kit, view, open.CloseTop), Layer.Page);
-            else if (view is "board" or "squad" or "items") BoardTrial.Open(kit, open, view);
+            else if (view is "board" or "squad" or "items") isKnown = BoardTrial.Open(kit, open, view);
             else if (view.StartsWith("report", StringComparison.Ordinal)) PaperTrial.OpenReport(kit, open, view);
             else if (view.StartsWith("paper", StringComparison.Ordinal)) PaperTrial.Open(kit, open, view);
             else if (view.StartsWith("memories", StringComparison.Ordinal)) MemoriesTrial.Open(kit, open, view);
@@ -40,11 +41,12 @@ internal static class KitGallery
             else if (view.StartsWith("end-week", StringComparison.Ordinal)) NumbersTrial.OpenEndWeek(kit, open, view);
             else if (view.StartsWith("teaching", StringComparison.Ordinal)) TeachingTrial.Open(kit, open, view);
             else if (view.StartsWith("captives", StringComparison.Ordinal)) CaptivesTrial.Open(kit, open, view);
-            else if (view == "battle") open.Open(BattleTrial.Of(kit), Layer.Page);
+            else if (view.Split('@') is ["battle", .. var room]) open.Open(BattleTrial.Of(kit, room.FirstOrDefault()), Layer.Page);
+            else if (view == "coming") open.Open(new ComingTrial(kit), Layer.Page);
             else Show(kit, open, toasts, view);
             if (folder is null) return;
             // What has just come may ask for more.
-            for (int calm = 0; calm < FramesToSettle; calm += kit.Turns.IsIdle && kit.Pictures.IsComplete ? 1 : 0) await on.ToSignal(on.GetTree(), SceneTree.SignalName.ProcessFrame);
+            for (int calm = 0; calm < FramesToSettle; calm += kit.Turns.IsIdle && kit.Pictures.IsComplete && isKnown() ? 1 : 0) await on.ToSignal(on.GetTree(), SceneTree.SignalName.ProcessFrame);
             RenderingServer.ForceDraw();
             on.GetViewport().GetTexture().GetImage().SavePng(Path.Combine(folder, view + (kit.Book.IsStretched ? "-long.png" : ".png")));
         }
@@ -63,7 +65,7 @@ internal static class KitGallery
                 break;
             case "built":
                 Core.Reading full = SomeCompany.Of("full");
-                BuiltBox.Open(kit, open, full.Built(new("smithy")), new Fort.RoomPictures(kit.Tables).Of(new("smithy"), 1, isBelow: false, new("spring")).Key, () => { });
+                BuiltBox.Open(kit, open, full.Built(new("smithy")), () => { });
                 break;
             case "menu" or "menu-page": MenuBox.Open(kit, open, saves, game); break;
             case "save": saves.OpenSave(game.Company, _ => { }); break;

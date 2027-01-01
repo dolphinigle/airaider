@@ -20,7 +20,7 @@ void fragment() {
 	if (is_thrust) {
 		float beside = (UV.y * 2.0 - 1.0) / (0.25 + 0.75 * along);
 		float gleam = exp(-beside * beside * 9.0) * pow(along, 2.2) * smoothstep(1.0, 0.9, along) * (1.0 - fades) * (1.0 - fades) * (0.7 + 0.5 * texture(noise, vec2(UV.x * 2.0 + seed, fades)).r);
-		COLOR = vec4(mix(full, pale, gleam) * gleam, 0.0);
+		COLOR = vec4(mix(full, pale, gleam) * gleam, gleam * 0.45);
 	} else {
 		float wide = pow(along, 1.5) * smoothstep(1.0, 0.95, along);
 		float depth = UV.y / max(wide, 0.001);
@@ -30,6 +30,7 @@ void fragment() {
 		float edge = exp(-pow((depth - 0.1) / 0.07, 2.0)), body = smoothstep(0.0, 0.12, depth) * pow(1.0 - depth, 1.6) * (0.35 + 0.9 * streaks) * (1.0 - frays * 0.4 * torn);
 		float gone = fades * 1.5, there = smoothstep(gone - 0.45, gone, along + (torn - 0.5) * 0.35) * pow(along, 1.4) * (1.0 - fades * fades);
 		vec3 colour = mix(deep, full, pow(along, 0.8)) * body * 0.75 + mix(full, pale, along) * edge * 0.95;
-		COLOR = vec4(colour * there * strong, 0.0);
+		// Partly a body of its own: light that is only added is not seen before a bright wall.
+		COLOR = vec4(colour, clamp(body * 0.55 + edge * 0.5, 0.0, 1.0)) * there * strong;
 	}
 }

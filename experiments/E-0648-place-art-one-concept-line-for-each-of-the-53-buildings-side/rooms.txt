@@ -690,38 +690,70 @@ props: potted seedlings, garden shears, a carved fruit press, a cabinet of seed 
 places: 1 14 a bit back right; 2 86 a bit back left; 3 32 front right; 4 64 front left; 5 50 far back right
 art: The inside of a long glasshouse, running back to wide open doors with a field of golden wheat beyond them: the farm of a rich mercenary company's castle. White brick and dark polished wood frame the glass, and fruit, flowers and climbing vines overflow along both walls. Potted seedlings, garden shears, a carved fruit press and a cabinet of seed drawers stand among the plants. The place is lush and elegant.
 special: -
-= Pasture | land
-- 1 | above | Pasture
-space: the inside of a log barn, its wide door open onto a small fenced meadow
-concept: A small log barn with straw on the floor, its wide door open onto a fenced meadow with goats and hens.
+= Pasture | railing
+- 1 | above | Barn
+space: a snug log barn, its whole back open to the air
+concept: A snug log barn, open at the back; a brown cow and two goats stand in a log pen there, hens sit on a heap of hay.
 mood: Homely and gentle.
-props: a milking stool, a heap of hay, egg baskets, a wooden pail
+props: a milking stool, egg baskets, a wooden pail, a hay fork
 places: 1 24 front right; 2 82 front left; 3 60 far back right; 4 42 a bit back left; 5 12 a bit back right
-art: The inside of a log barn, its wide door open at the back onto a small fenced meadow: the first pasture of a mercenary company. The barn is built of rough logs with straw all over the floor, and goats and hens wander in and out. A milking stool, a heap of hay, egg baskets and a wooden pail are kept by the door. The place is homely and gentle.
+art: A snug log barn, open at the back; a brown cow and two goats stand in a log pen there, hens sit on a heap of hay.
 special: -
-- 2 | above | Green Pasture
-space: a sheepfold, the gate in its low back wall open onto rolling green pasture
-concept: A sheepfold with a low wall of brown stone at the back, its timber gate open onto rolling green pasture full of sheep.
+- 1 | underground | Barn
+space: a warm earth stable held up by thick log props
+concept: A warm stable dug in the earth, a cow and two goats in a log pen along the back, hens on a heap of hay.
+mood: Homely and gentle.
+props: a milking stool, egg baskets, a wooden pail, a hay fork
+places: 1 24 front right; 2 82 front left; 3 60 far back right; 4 42 a bit back left; 5 12 a bit back right
+art: A warm stable dug in the earth, a cow and two goats in a log pen along the back, hens on a heap of hay.
+special: -
+- 2 | above | Warm Barn
+space: a brown stone and timber barn, its whole back open to the air
+concept: A brown stone and timber barn, open at the back, where white woolly sheep fill a big pen; geese, a little red hen house and a heap of hay.
 mood: Calm and woolly.
-props: a shearing bench, sacks of wool, a water trough, a shepherd's cart
+props: a stone water trough, a shearing bench, sacks of wool, egg baskets
 places: 1 70 front left; 2 14 front right; 3 88 a bit back left; 4 32 a bit back left; 5 52 far back right
-art: A sheepfold, the gate in its low back wall open onto rolling green pasture: the pasture of a mercenary company's small castle. The wall is rough brown stone, the gate timber, and sheep graze behind it as far as the slope goes. A shearing bench, sacks of wool, a water trough and a shepherd's cart stand in the fold. The place is calm and woolly.
+art: A brown stone and timber barn, open at the back, where white woolly sheep fill a big pen; geese, a little red hen house and a heap of hay.
 special: -
-- 3 | above | Lush Pasture
-space: a paved stable yard, stalls along one side and a stream through the grass behind
-concept: A grey stone stable yard with a row of cattle stalls on one side, and a rich meadow with a stream behind iron gates.
+- 2 | underground | Warm Barn
+space: a dry brown rock cave with a round hollow for the sheep
+concept: A dry rock cave, white sheep in a round hollow behind a timber gate, geese and a little red hen house beside it.
+mood: Calm and woolly.
+props: a stone water trough, a shearing bench, sacks of wool, egg baskets
+places: 1 70 front left; 2 14 front right; 3 88 a bit back left; 4 32 a bit back left; 5 52 far back right
+art: A dry rock cave, white sheep in a round hollow behind a timber gate, geese and a little red hen house beside it.
+special: -
+- 3 | above | Fine Barn
+space: a high grey stone barn, its whole back open to the air
+concept: A high grey stone barn, open at the back; shaggy red long-horned cattle and chestnut horses stand in roomy stalls there.
 mood: Rich and healthy.
-props: tall milk cans, a big white salt block on a post, hay racks, copper cowbells
+props: tall milk cans, copper cowbells, a carved stone trough, tied bundles of hay
 places: 1 38 front right; 2 62 a bit back left; 3 86 front left; 4 10 far back right; 5 74 far back left
-art: A paved stable yard with stalls along one side and a stream through the grass behind it: the lush pasture of a mercenary company's castle. Stable and yard are neat grey stone, iron gates stand open to the meadow, and cattle and sheep graze by the water. Tall milk cans, a big white salt block on a post, hay racks and copper cowbells belong to the herders. The place is rich and healthy.
+art: A high grey stone barn, open at the back; shaggy red long-horned cattle and chestnut horses stand in roomy stalls there.
 special: -
-- 4 | above | Ranch
-space: a covered walk of arches looking out onto a wide meadow
-concept: A covered walk of white brick arches and hardwood beams, looking out onto a wide meadow of glossy white cattle.
+- 3 | underground | Fine Barn
+space: a broad grey stone stable under the ground, arched stalls across its back
+concept: A grey stone stable under the ground, long-horned red cattle and chestnut horses looking out of arched stalls.
+mood: Rich and healthy.
+props: tall milk cans, copper cowbells, a carved stone trough, tied bundles of hay
+places: 1 38 front right; 2 62 a bit back left; 3 86 front left; 4 10 far back right; 5 74 far back left
+art: A grey stone stable under the ground, long-horned red cattle and chestnut horses looking out of arched stalls.
+special: -
+- 4 | above | Livestock Hall
+space: a grand white brick barn, its whole back open to the air
+concept: A white brick barn with slender columns, open at the back; glossy white cattle and proud rams behind gilded rails, racks of silkworms and bright silk on one side.
 mood: Elegant and peaceful.
-props: trays of silkworms, hanging skeins of silk, a bronze bell, brushes and ribbons
+props: a bronze bell, brushes and ribbons, silver milk cans, a marble trough
 places: 1 54 a bit back left; 2 20 front right; 3 38 far back right; 4 84 front left; 5 70 front left
-art: A covered walk of tall arches looking out onto a wide meadow: the ranch of a rich mercenary company's castle. The arches are white brick, the floor and racks dark polished hardwood, and glossy white cattle and prize rams graze outside. Trays of silkworms, hanging skeins of silk, a bronze bell and brushes and ribbons stand under the arches. The place is elegant and peaceful.
+art: A white brick barn with slender columns, open at the back; glossy white cattle and proud rams behind gilded rails, racks of silkworms and bright silk on one side.
+special: -
+- 4 | underground | Livestock Hall
+space: a grand white brick stable under the ground, carved stalls along its back
+concept: A white brick stable under the ground, white cattle and proud rams behind gilded rails, racks of silkworms and bright silk on one side.
+mood: Elegant and peaceful.
+props: a bronze bell, brushes and ribbons, silver milk cans, a marble trough
+places: 1 54 a bit back left; 2 20 front right; 3 38 far back right; 4 84 front left; 5 70 front left
+art: A white brick stable under the ground, white cattle and proud rams behind gilded rails, racks of silkworms and bright silk on one side.
 special: -
 = Hunter's Lodge | railing
 - 1 | above | Hunter's Hut

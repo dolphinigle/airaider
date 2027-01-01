@@ -44,16 +44,31 @@ internal sealed partial class KitTrial
         Must(player.At == player.Parts - 1, "Skip quest goes straight home", player.At);
     }
 
-    /// <returns>The company after the week, as it would be saved.</returns>
-    private async Task<string> EndOf(string name, Func<QuestPlayer, Task> watches, bool closesFirst = false)
+    /// <returns>A folder of its own, with the company "quest" in it.</returns>
+    private static string SavedIn(string name)
     {
         string folder = Path.Combine(Path.GetTempPath(), "misfits-kit-quest", name), company = Path.Combine(folder, "saves", "quest");
         if (Directory.Exists(folder)) Directory.Delete(folder, recursive: true);
         Directory.CreateDirectory(company);
         File.Copy(SomeCompany.SaveOf("quest"), Path.Combine(company, "now.save"));
+        return folder;
+    }
+
+    /// <summary>The board ends the week, and the quest begins.</summary>
+    private async Task<QuestPlayer> Leaves(Control ground)
+    {
+        await Click(Middle((WoodenBoard)ground.FindChildren("*", owned: false).First(node => node is WoodenBoard)));
+        for (int frame = 0; frame < LongestWait && All<QuestPlayer>().Count == 0; frame++) await on.ToSignal(on.GetTree(), SceneTree.SignalName.ProcessFrame);
+        return All<QuestPlayer>().Single();
+    }
+
+    /// <returns>The company after the week, as it would be saved.</returns>
+    private async Task<string> EndOf(string name, Func<QuestPlayer, Task> watches, bool closesFirst = false)
+    {
+        string folder = SavedIn(name);
         (Control ground, OpenGame game) = await Opened(folder);
         int week = game.Week;
-        QuestPlayer player = await Leaves();
+        QuestPlayer player = await Leaves(ground);
         if (closesFirst)
         {
             await Settle(30);
@@ -62,7 +77,7 @@ internal sealed partial class KitTrial
             await Settle();
             (ground, game) = await Opened(folder);
             Must(game.Week == week, "closed in the middle of a quest the week is still to be played", game.Week);
-            player = await Leaves();
+            player = await Leaves(ground);
         }
         Must(game.Week == week, "while the quest is watched it is still the week before", game.Week);
         await watches(player);
@@ -73,13 +88,6 @@ internal sealed partial class KitTrial
         await Settle();
         // A line about the save, one for the desk, then the company itself.
         return File.ReadLines(new Saves(Path.Combine(folder, "saves")).All()[0].Path).ElementAt(2);
-
-        async Task<QuestPlayer> Leaves()
-        {
-            await Click(Middle((WoodenBoard)ground.FindChildren("*", owned: false).First(node => node is WoodenBoard)));
-            for (int frame = 0; frame < LongestWait && All<QuestPlayer>().Count == 0; frame++) await on.ToSignal(on.GetTree(), SceneTree.SignalName.ProcessFrame);
-            return All<QuestPlayer>().Single();
-        }
 
         void Close()
         {

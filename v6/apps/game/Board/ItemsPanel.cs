@@ -15,7 +15,7 @@ namespace Misfits.Game.Board;
 /// </summary>
 internal sealed partial class ItemsPanel : Control
 {
-    private const float Edge = 16, Gap = 10, HeadHigh = 56, WhoHigh = 92;
+    private const float Edge = 24, Gap = 8, HeadHigh = 64, WhoHigh = 92;
     private readonly KitTools _kit;
     private readonly Playing _playing;
     private readonly SignButton _close;
@@ -28,11 +28,13 @@ internal sealed partial class ItemsPanel : Control
     {
         (_kit, _playing) = (kit, playing);
         _close = new(kit, "cross", Line.Of("kit/close"), closes);
-        _title = new(kit, Line.Of("board/items"), TextSize.Heading, Weight.Heavy) { Position = new(Edge + 4, 10), Size = new(420, 42) };
-        foreach (Control part in new Control[] { _title, _close, _all }) AddChild(part);
+        _title = new(kit, Line.Of("board/items"), TextSize.Heading, Weight.Heavy) { Position = new(Edge + 4, 20), Size = new(420, 42) };
+        Ornament sheet = new(kit, "seat-paper") { Ends = .3f };
+        foreach (Control part in new Control[] { sheet, _title, _close, _all }) AddChild(part);
         Resized += () =>
         {
-            (_close.Position, _close.Size) = (new(Size.X - Edge - 46, 8), new(46, 46));
+            sheet.Size = Size;
+            (_close.Position, _close.Size) = (new(Size.X - Edge - 46, 17), new(46, 46));
             Lay();
         };
     }
@@ -51,8 +53,6 @@ internal sealed partial class ItemsPanel : Control
         if (sheet.Seats.FirstOrDefault(seat => seat.Place == _for)?.Who is null) _for = sheet.Seats.FirstOrDefault(seat => seat.Who is not null)?.Place ?? 1;
         Lay();
     }
-
-    public override void _Draw() => DrawStyleBox(Sheet.LookOf(SheetKind.Sheet), new(Vector2.Zero, Size));
 
     private void Lay()
     {
@@ -120,8 +120,7 @@ internal sealed partial class ItemSeat : Pressable
         _isPicked = isPicked;
         SquadMember who = seat.Who!;
         AddChild(new PictureBox(kit, $"people/{who.Look}/face-1", fills: true) { Position = new(7, 7), Size = new(78, 78) });
-        AddChild(new Plate(Colours.Dark with { A = 1 }) { Position = new(4, 4), Size = new(32, 32) });
-        AddChild(new Words($"{seat.Place}", TextSize.Plain, Weight.Heavy) { Ink = Colours.Gilt, Align = HorizontalAlignment.Center, Position = new(4, 4), Size = new(32, 32) });
+        AddChild(new SeatNumber(kit, seat.Place, 34) { Position = new(0, 0) });
         if (seat.Items.FirstOrDefault(item => item.Item == who.Item) is not { } carried) return;
         Tip = new(carried.Name);
         AddChild(new Icon(kit, "battle-items/" + carried.Item, carried.Name) { CustomMinimumSize = Vector2.Zero, Position = new(94, 12), Size = new(66, 66) });
@@ -147,7 +146,8 @@ internal sealed partial class ItemSeat : Pressable
 /// <summary>A battle item: its picture, its name, what it does, the good it uses up, and the foes' mod it is made against, green where these foes have it.</summary>
 internal sealed partial class ItemTile : Pressable
 {
-    public const float High = 132;
+    public const float High = 106;
+    private const float Left = 64, Right = 204;
     private readonly ItemChoice _item;
     private readonly bool _isTheirs;
 
@@ -160,23 +160,26 @@ internal sealed partial class ItemTile : Pressable
         bool isUsed = item.CarriedBy is not null && !_isTheirs;
         Control inside = new() { MouseFilter = MouseFilterEnum.Ignore, Modulate = Colors.White with { A = isUsed ? .5f : 1 } };
         AddChild(inside);
-        inside.AddChild(new Icon(kit, "battle-items/" + item.Item, null) { CustomMinimumSize = Vector2.Zero, Position = new(6, 6), Size = new(54, 54) });
-        inside.AddChild(new Words(kit, item.Name, TextSize.Small, Weight.Heavy) { Wraps = true, Position = new(64, 5), Size = new(140, 54) });
-        // What it is made against comes first; what it does besides is small under it.
-        float down = 64;
-        if (item.Beats is { } beats)
-        {
-            inside.AddChild(new Plate(item.BeatsHere ? Colours.Good : Colours.Faint) { Position = new(8, down), Size = new(36, 36) });
-            inside.AddChild(new Icon(kit, "quest-and-elite-mods/" + beats.Key, Line.Of(item.BeatsHere ? "board/beats-here" : "board/beats", ("mod", beats.Name))) { CustomMinimumSize = Vector2.Zero, Position = new(11, down + 3), Size = new(30, 30) });
-        }
-        if (item.About.Count > 0) inside.AddChild(new Words(string.Join(". ", item.About.Select(kit.Book.Say)), TextSize.Small) { Wraps = true, Position = new(item.Beats is null ? 10 : 50, down - 2), Size = new(item.Beats is null ? 190 : 152, 40) });
-        float at = 8;
+        // At the left its picture, what it costs and whom it is made against; at the right its name and what it does.
+        inside.AddChild(new Icon(kit, "battle-items/" + item.Item, null) { CustomMinimumSize = Vector2.Zero, Position = new(7, 5), Size = new(46, 46) });
+        // What it does begins where its name ends.
+        Words name = new(kit, item.Name, TextSize.Small, Weight.Heavy) { Wraps = true, Position = new(Left, 3) };
+        float says = item.Beats is null ? Left : Left + 38, ends = 3 + name.HighAt(Right - Left);
+        name.Size = new(Right - Left, ends - 3);
+        inside.AddChild(name);
+        float down = 52;
         foreach (PriceView price in item.Price.AsEnumerable())
         {
-            inside.AddChild(new Icon(kit, Prices.IconOf(price), price.Name) { CustomMinimumSize = Vector2.Zero, Position = new(at, High - 31), Size = new(25, 25) });
-            inside.AddChild(new Words(Numbers.Rounded(price.HowMuch), TextSize.Small, Weight.Heavy) { Ink = price.IsShort ? Colours.Bad : Colours.Ink, Position = new(at + 28, High - 32), Size = new(44, 26) });
-            at += 74;
+            inside.AddChild(new Icon(kit, Prices.IconOf(price), price.Name) { CustomMinimumSize = Vector2.Zero, Position = new(7, down), Size = new(23, 23) });
+            inside.AddChild(new Words(Numbers.Rounded(price.HowMuch), TextSize.Small, Weight.Heavy) { Ink = price.IsShort ? Colours.Bad : Colours.Ink, Position = new(32, down - 1), Size = new(30, 25) });
+            down += 25;
         }
+        if (item.Beats is { } beats)
+        {
+            inside.AddChild(new Plate(item.BeatsHere ? Colours.Good : Colours.Faint) { Position = new(Left, ends + 3), Size = new(34, 34) });
+            inside.AddChild(new Icon(kit, "quest-and-elite-mods/" + beats.Key, Line.Of(item.BeatsHere ? "board/beats-here" : "board/beats", ("mod", beats.Name))) { CustomMinimumSize = Vector2.Zero, Position = new(Left + 3, ends + 6), Size = new(28, 28) });
+        }
+        if (item.About.Count > 0) inside.AddChild(new Words(string.Join(". ", item.About.Select(kit.Book.Say)), TextSize.Small) { GivesWay = true, Position = new(says, ends), Size = new(Right - says, High - 4 - ends) });
         if (isUsed) AddChild(new Words($"{item.CarriedBy}", TextSize.Heading, Weight.Heavy) { Align = HorizontalAlignment.Right, Position = new(140, High - 42), Size = new(60, 38) });
     }
 
