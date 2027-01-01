@@ -179,7 +179,7 @@ def finished(v):
 class Local:
     """one turn of phrase over a voice's many lines of one kind (360 locations, 21 skills by four): how it begins, four words in a row, a pattern with one word changed, one uncommon word"""
     GROUPS = ('leave/at/', 'leave/land/', 'leave/mod/', 'leave/odd/', 'check/', 'building/', 'foes/')
-    def __init__(s, rows, part): s.c = collections.defaultdict(collections.Counter); s.n = collections.Counter(); [s.add(r['t'], r['k']) for r in rows if s.kind(r['k']) in {s.kind(k) for k in part}]
+    def __init__(s, v, rows, part): s.v = v; s.c = collections.defaultdict(collections.Counter); s.n = collections.Counter(); [s.add(r['t'], r['k']) for r in rows if s.kind(r['k']) in {s.kind(k) for k in part}]
     def kind(s, k): b = L.base(k); return next(('leave/' if g.startswith('leave') else g for g in s.GROUPS if b.startswith(g)), None)
     def marks(s, t, k):
         w = Q.W(t); own = {Q.st(x) for x in Q.W(L.M[L.base(k).split('/')[0]][1][L.base(k).split('/', 1)[1]] + ' ' + L.name(*L.base(k).split('/', 1)))}
@@ -190,8 +190,9 @@ class Local:
     def worn(s, t, k):
         g = s.kind(k); n = g and s.n[g]
         if not g or n < 30: return None
+        sign = {Q.st(x) for x in Q.W(Q.ENTRY[s.v])}
         most = dict(begins=max(5, .035 * n), words=max(3, .01 * n), pattern=max(3, .01 * n), word=max(5, .035 * n))
-        return next((f'{a} "{b}"' for a, b in s.marks(t, k) if s.c[g][a, b] >= (most[a] / 2 if a == 'begins' and b.count(' ') > 1 else most[a])), None)
+        return next((f'{a} "{b}"' for a, b in s.marks(t, k) if s.c[g][a, b] >= (most[a] / 2 if a == 'begins' and b.count(' ') > 1 else .35 * n if a == 'word' and b in sign else most[a])), None)
 class Run:
     def __init__(s, tag):
         s.d = RAW / tag; s.d.mkdir(parents=True, exist_ok=True); s.near = Q.Near(); s.jokes = Q.Jokes(); s.jokes.CAP = int(opt('--cap', 8)); s.rows = collections.defaultdict(list); s.lock = threading.Lock(); s.busy = collections.defaultdict(threading.Lock); s.n = 0
@@ -222,11 +223,12 @@ class Run:
         rows = s.rows[v]; xs = sorted({L.sex(k) for k in part}); cur = None; drop = collections.Counter(); kept = raw = 0; lone = collections.Counter(r['k'] for r in rows); lone0 = dict.fromkeys(part, 0) | dict(lone)
         if paired(part): s.log('answers.jsonl', dict(v=v, o=o))
         op = collections.Counter(' '.join(Q.W(r['t'])[:3]) for r in rows); ph = collections.Counter(p for r in rows for p in Q.grams(r['t'], 4) if len(p) == 4)
-        loc = Local(rows, part)
+        loc = Local(v, rows, part); num = ''
         for l in o.splitlines():
             l = l.strip()
             if not l: continue
-            if m := re.match(r'#+\s*\(?(\d+ ?(?:man|woman|[A-F])?)\b', l): cur = head.get(m[1].replace(' ', '')); continue
+            if m := re.match(r'#+\s*\(?(\d+ ?(?:man|woman|[A-F])?)\b', l): num = m[1].replace(' ', ''); cur = head.get(num); continue
+            if m := re.match(r'#+\s*\(?(man|woman)\b', l, re.I): cur = head.get(re.match(r'\d*', num)[0] + m[1].lower()); continue
             if not cur: continue
             t = re.sub(r'\s+', ' ', re.sub(r'^(?:[-•*]\s+|\d+[.)]\s+)', '', l)).strip().replace('’', "'").replace('‘', "'").replace('…', '...').strip('"“”'); t = re.sub(r'\s*[—–]\s*', ', ', t); raw += 1; n = len(rows)
             w = Q.bad(t, cur, v); o3 = ' '.join(Q.W(t)[:3])
