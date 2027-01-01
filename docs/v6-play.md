@@ -8,6 +8,7 @@
 - **Which build it is** stands in the game at the bottom right (0.6.0, 0.6.1 ...). Say that number when something is wrong.
 - **Saves, error reports and logs** come to this PC by themselves while you play.
 - **The Linux PC off, or not in the network:** the starter says so and starts the newest build it has.
+- **Known: the game can close by itself now and then,** without a message. Seen in about 5 of 135 automatic trials of a minute or two, on this Linux PC without a screen and under heavy load, never in 80 mere starts; on Windows nobody has tried yet. The fault happens inside .NET, which the game runs on, and every build so far has it. It is being looked into. Start the game again: it goes on from its last save, which while playing is at most about a minute old.
 - **Something is broken for good:** delete the folder `%LOCALAPPDATA%\FortMisfits` and start again; it fetches everything anew. Saves lie elsewhere (`%APPDATA%\FortMisfits`) and stay.
 
 ---
