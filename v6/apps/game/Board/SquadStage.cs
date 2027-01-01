@@ -14,7 +14,7 @@ namespace Misfits.Game.Board;
 internal sealed partial class SquadStage : Control
 {
     private const float Floor = .945f, Share = .66f, PersonTall = 185;
-    private static readonly Vector2 Ring = new(216, 53);
+    private static readonly Vector2 Ring = new(184, 45);
     private readonly KitTools _kit;
     private readonly Figures _figures;
     private readonly SkyPicture _sky;
@@ -55,7 +55,7 @@ internal sealed partial class SquadStage : Control
                 _stand[who.Unit] = actor = new(_kit, $"people/{_figures.DrawnAs(who.Look.Name)}", who.Unit.Number, Size.Y * Share / PersonTall, looksLeft: false, sharpness) { Position = at - new Vector2(60, 0), Modulate = Colors.Transparent };
                 _people.AddChild(actor);
                 // Light, so it is added to the ground.
-                _rings.AddChild(_light[who.Unit] = new(_kit, "seat-ring") { Size = Ring, Material = new CanvasItemMaterial { BlendMode = CanvasItemMaterial.BlendModeEnum.Add } });
+                _rings.AddChild(_light[who.Unit] = new(_kit, "seat-ring") { Size = Ring, Dye = new(1, 1, 1, .3f), Material = new CanvasItemMaterial { BlendMode = CanvasItemMaterial.BlendModeEnum.Add } });
                 actor.CreateTween().TweenProperty(actor, "modulate", Colors.White, .2);
             }
             _light[who.Unit].Position = at - Ring / 2;

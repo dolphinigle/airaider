@@ -13,7 +13,7 @@ namespace Misfits.Game.Board;
 /// <summary>A notice's place on the board, with room for its pin and its glow.</summary>
 internal sealed partial class NoticeSlot : Control
 {
-    private const float Above = 14;
+    private const float Above = 12;
     public static readonly float High = NoticeCard.Whole.Y + Above;
 
     private readonly WordButton _callsBack;

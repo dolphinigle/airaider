@@ -32,11 +32,12 @@ public sealed class Inlay : IDisposable
     /// <summary>How large the picture is.</summary>
     public Vector2 Whole { get; }
 
-    public void Draw(CanvasItem on, Rect2 where, Color? dye = null)
+    /// <param name="of">How large its ends are, of their size in the picture. None: it goes by the place.</param>
+    public void Draw(CanvasItem on, Rect2 where, Color? dye = null, float? of = null)
     {
         if (_picture.Texture is null || where.Size.X <= 0 || where.Size.Y <= 0) return;
         // A ribbon goes by its height, a frame that stretches both ways by its width.
-        float large = _top + _bottom > 0 ? where.Size.X / Whole.X : where.Size.Y / Whole.Y;
+        float large = of ?? (_top + _bottom > 0 ? where.Size.X / Whole.X : where.Size.Y / Whole.Y);
         if (_left + _right == 0)
         {
             Part(on, where, new(Vector2.Zero, Whole), dye);
@@ -93,6 +94,9 @@ public partial class Ornament : Control
     /// <summary>Of a pale piece: the colour it is dyed in.</summary>
     public Color Dye { get; set { field = value; QueueRedraw(); } } = Colors.White;
 
+    /// <summary>How large the ends of a frame are, of their size in the picture. None: it goes by the place.</summary>
+    public float? Ends { get; init; }
+
     public override void _EnterTree() => _piece = new(_kit, _name, QueueRedraw);
 
     public override void _ExitTree()
@@ -101,5 +105,5 @@ public partial class Ornament : Control
         _piece = null;
     }
 
-    public override void _Draw() => _piece?.Draw(this, new(Vector2.Zero, Size), Dye);
+    public override void _Draw() => _piece?.Draw(this, new(Vector2.Zero, Size), Dye, Ends);
 }

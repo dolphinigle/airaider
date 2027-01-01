@@ -19,7 +19,7 @@ internal sealed record GiverPaper(string Picture, float Name, float From, float 
         new("dragon-throne", .081f, .120f, .055f, .955f),
         // Flowers in the corners of its foot: what there is to win may cover them.
         new("eastern-empire", .074f, .125f, .050f, .950f),
-        new("elven-woods", .078f, .125f, .040f, .955f) { IsPale = true },
+        new("elven-woods", .078f, .125f, .060f, .955f) { IsPale = true },
         new("northern-jarldom", .113f, .170f, .090f, .940f),
         new("orc-horde", .103f, .160f, .090f, .965f),
         new("southern-isles", .093f, .140f, .060f, .930f),

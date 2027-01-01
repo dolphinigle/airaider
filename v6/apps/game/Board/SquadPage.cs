@@ -71,9 +71,10 @@ internal sealed partial class SquadPage : Screen<SquadSheet>
         _picker.Show(game.Roster(), sheet.Notice.Squad);
         Tabs(game);
         _items.Show(sheet);
-        bool isEmpty = sheet.Notice.Squad.Count == 0, isFull = sheet.Notice.Squad.Count >= sheet.Notice.Size;
+        bool isEmpty = sheet.Notice.Squad.Count == 0;
         _clear.Visible = !isEmpty;
-        _auto.Visible = !isFull;
+        bool isFull = sheet.Notice.Squad.Count >= sheet.Notice.Size;
+        _auto.WhyNot = isFull && game.Refuse(new AutoSquad(sheet.Notice.Squad)) is { } no ? [no.Why] : [];
         _auto.IsWorking = !isFull && !_answers.Fits(sheet.Notice.Id).IsKnown;
         _send.WhyNot = sheet.Lacks switch { SquadLacks.People => [Line.Of("board/needs-people")], SquadLacks.AMerc => [Line.Of("board/needs-a-merc")], _ => [] };
     }
@@ -145,7 +146,7 @@ internal sealed partial class SquadPage : Screen<SquadSheet>
         _wood.Size = Size;
         (_bar.Position, _bar.Size) = (new(middle - 6, Size.Y - BarHigh + 2), new(seats + 12, BarHigh - 6));
         (_frame.Position, _frame.Size) = (new(middle, HeadHigh), new(seats, stageHigh));
-        (_close.Position, _close.Size) = (new(Size.X - Edge - BoardPage.CloseSide, 6), new(BoardPage.CloseSide, BoardPage.CloseSide));
+        (_close.Position, _close.Size) = (new(Size.X - Edge - BoardPage.CloseSide, 3), new(BoardPage.CloseSide, BoardPage.CloseSide));
         (_tabs.Position, _tabs.Size) = (new(Edge, 7), new(_close.Position.X - Edge - Gap, QuestTab.High));
         _notice.Position = new(Edge, HeadHigh + 8);
         (_middle.Position, _middle.Size) = (new(middle, HeadHigh), new(seats, Size.Y - HeadHigh));
@@ -153,14 +154,12 @@ internal sealed partial class SquadPage : Screen<SquadSheet>
         (_items.Position, _items.Size) = (_picker.Position, _picker.Size);
         float bar = Size.Y - BarHigh + (BarHigh - Gauge.Wide) / 2;
         (_win.Position, _hurt.Position) = (new(middle + 14, bar), new(middle + Gauge.Wide + 26, bar));
-        float end = middle + seats - 18;
-        foreach (WordButton button in new[] { _send, _auto, _clear })
-        {
-            button.Size = button.CustomMinimumSize;
-            end -= button.Size.X;
-            button.Position = new(end, bar + (Gauge.Wide - button.Size.Y) / 2);
-            end -= 12;
-        }
+        // Send at the end, and before it Clear over Auto-Pick.
+        foreach (WordButton button in new[] { _send, _auto, _clear }) button.Size = button.CustomMinimumSize;
+        float end = middle + seats - 18 - _send.Size.X, half = bar + Gauge.Wide / 2, wide = Math.Max(_auto.Size.X, _clear.Size.X);
+        _send.Position = new(end, half - _send.Size.Y / 2);
+        (_clear.Size, _auto.Size) = (new(wide, _clear.Size.Y), new(wide, _auto.Size.Y));
+        (_clear.Position, _auto.Position) = (new(end - 14 - wide, half - 5 - _clear.Size.Y), new(end - 14 - wide, half + 5));
         if (!HasView || _playing.Game() is not { } game) return;
         float sharpness = GetViewport().GetStretchTransform().Scale.X;
         _notice.Show(View.Notice, game.QuestBoardView().Season, null, isPlanned: false, skill => game.NameOf(skill), sharpness);

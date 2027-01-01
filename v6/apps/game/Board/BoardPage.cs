@@ -16,8 +16,8 @@ namespace Misfits.Game.Board;
 internal sealed partial class BoardPage(KitTools kit, Playing playing, QuestAnswers answers, Action<Id<Quest>> opens, Action closes) : Screen<QuestBoardView>
 {
     private const int Across = 3;
-    private const float Edge = 16, Gap = 20, HeadHigh = 60, Bar = 60, MapShape = 9f / 16, Frame = 18;
-    private static readonly Vector2 Plaque = new(172, 52);
+    private const float Edge = 16, Gap = 20, HeadHigh = 52, Bar = 60, MapShape = 9f / 16, Frame = 18;
+    private static readonly Vector2 Plaque = new(164, 50);
     /// <summary>The round cross in the corner, at the same place on the board and on the squad's page (D-1103 point 4391).</summary>
     internal const float CloseSide = 52;
     internal const string Wood = "quest-ui/board";
@@ -47,6 +47,8 @@ internal sealed partial class BoardPage(KitTools kit, Playing playing, QuestAnsw
         _week.Text = kit.Book.Say(new Line("board/week", [new("week", Amount.Of(View.Week))]));
         _map.Show(View);
         _list?.Show(View.Notices.Count);
+        // The one whose squad is ready is never out of sight.
+        if (before?.Planned != View.Planned && View.Notices.Index().FirstOrDefault(one => one.Item.Id == View.Planned) is { Item: not null } planned) _list?.Reveal(planned.Index);
     }
 
     private void Fill(Control row, int number)
@@ -61,9 +63,9 @@ internal sealed partial class BoardPage(KitTools kit, Playing playing, QuestAnsw
         if (_list is null || Size.X <= 0) return;
         float left = Across * (NoticeCard.Whole.X + Gap) + Bar, right = Edge + left + Gap, wide = Size.X - right - Edge, high = wide * MapShape;
         _wood.Size = Size;
-        (_title.Position, _title.Size) = (new(Edge + 8, 4), new(560, HeadHigh - 8));
-        (_close.Position, _close.Size) = (new(Size.X - Edge - CloseSide, 6), new(CloseSide, CloseSide));
-        (_plaque.Position, _plaque.Size) = (new(_close.Position.X - Gap - Plaque.X, 4), Plaque);
+        (_title.Position, _title.Size) = (new(Edge + 8, 0), new(560, HeadHigh - 4));
+        (_close.Position, _close.Size) = (new(Size.X - Edge - CloseSide, 3), new(CloseSide, CloseSide));
+        (_plaque.Position, _plaque.Size) = (new(_close.Position.X - Gap - Plaque.X, 3), Plaque);
         (_week.Position, _week.Size) = (_plaque.Position, _plaque.Size);
         (_list.Position, _list.Size) = (new(Edge, HeadHigh), new(left, Size.Y - HeadHigh));
         (_frame.Position, _frame.Size) = (new(right, Size.Y - Edge - high), new(wide, high));

@@ -10,7 +10,7 @@ namespace Misfits.Game.Board;
 internal sealed partial class QuestTab : Pressable
 {
     public const float High = 88;
-    private const float Wide = 252, Skull = 20, Seal = 62, Head = 8;
+    private const float Wide = 252, Skull = 20, Seal = 50, Head = 8;
     // A notice's paper, as wide as the tab: it is so high.
     private const float Paper = Wide * 1140 / 872;
     private readonly bool _isOpen;
@@ -21,10 +21,10 @@ internal sealed partial class QuestTab : Pressable
         // The paper's upper edge, and close under it its foot: the strip for the giver's name is too small here.
         Cut(0, Head, 0);
         Cut(Head, High - Head, Paper - High + Head);
-        AddChild(new Words(kit, notice.Called, TextSize.Plain, Weight.Heavy) { Align = HorizontalAlignment.Center, GivesWay = true, Position = new(20, 15), Size = new(Wide - Seal - 32, 32) });
-        for (int skull = 0; skull < notice.Skulls; skull++) AddChild(new Icon(kit, "quest-and-route/difficulty", null) { CustomMinimumSize = Vector2.Zero, Position = new(24 + skull * (Skull + 3), 51), Size = new(Skull, Skull) });
-        AddChild(new Ornament(kit, "win-seal") { Position = new(Wide - Seal - 14, 13), Size = new(Seal, Seal) });
-        AddChild(new Words(chance is null ? "…" : NoticeCard.Percent(chance.Won), TextSize.Plain, Weight.Heavy) { Ink = Colours.Card, Align = HorizontalAlignment.Center, GivesWay = true, Position = new(Wide - Seal - 8, 28), Size = new(Seal - 12, 32) });
+        AddChild(new Words(kit, notice.Called, TextSize.Small, Weight.Heavy) { Align = HorizontalAlignment.Center, GivesWay = true, Position = new(18, 8), Size = new(Wide - 36, 28) });
+        for (int skull = 0; skull < notice.Skulls; skull++) AddChild(new Icon(kit, "quest-and-route/difficulty", null) { CustomMinimumSize = Vector2.Zero, Position = new(22 + skull * (Skull + 3), 49), Size = new(Skull, Skull) });
+        AddChild(new Ornament(kit, "win-seal") { Position = new(Wide - Seal - 16, 33), Size = new(Seal, Seal) });
+        AddChild(new Words(chance is null ? "…" : NoticeCard.Percent(chance.Won), TextSize.Plain, Weight.Heavy) { Ink = Colours.Card, Align = HorizontalAlignment.Center, GivesWay = true, Position = new(Wide - Seal - 11, 42), Size = new(Seal - 10, 30) });
 
         void Cut(float top, float high, float from)
         {

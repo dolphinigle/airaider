@@ -25,7 +25,7 @@ internal sealed partial class SquadPicker : Control
     public SquadPicker(KitTools kit, int columns)
     {
         _kit = kit;
-        _bar = new(kit, Picking.OfCompany, () => _all, _below, by => { _by = by; Fill(); }, asCards: null);
+        _bar = new(kit, Picking.OfCompany, () => _all, _below, by => { _by = by; Fill(); }, asCards: null) { HasCount = false };
         _list = new(kit, UnitCard.Whole.Y * Large + 4, Made, (slot, at) => ((CardSlot)slot).Show(_by.Sort, _shown[at], _squad.ToList().IndexOf(_shown[at].Unit) + 1), Line.Of("people/nobody")) { Columns = columns };
         _list.SetAnchorsPreset(LayoutPreset.FullRect);
         _below.AddChild(_list);

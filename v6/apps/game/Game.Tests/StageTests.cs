@@ -22,16 +22,26 @@ public sealed class StageTests
     public void AShadowLiesWhereTheBodyTouchesTheGroundAndNowhereElse()
     {
         // Two feet close together, and a claw far before them.
-        Vector2[] touches = [new(-400, 0), new(0, -10), new(40, -10)];
+        Shadow.Touch[] touches = [new(new(-400, 0), 1), new(new(0, -10), 1), new(new(40, -10), 1)];
         Rect2 lies = Shadow.Around(touches);
         Vector2I size = new((int)MathF.Ceiling(lies.Size.X / Shadow.Coarse), (int)MathF.Ceiling(lies.Size.Y / Shadow.Coarse));
         float[] dark = Shadow.Darkness(touches, lies.Position, size);
-        Assert.All(touches, touch => Assert.True(At(touch) > .5f));
+        Assert.All(touches, touch => Assert.True(At(touch.At) > .5f));
         Assert.True(At(new(20, -10)) > .5f);
         Assert.Equal(0, At(new(-200, 0)));
         Assert.All(Enumerable.Range(0, size.X), x => Assert.True(dark[x] < .1f && dark[(size.Y - 1) * size.X + x] < .1f));
 
         float At(Vector2 on) => dark[(int)((on.Y - lies.Position.Y) / Shadow.Coarse) * size.X + (int)((on.X - lies.Position.X) / Shadow.Coarse)];
+    }
+
+    /// <summary>A loincloth between two feet and a blade held out on one side; the other foot stands a little further away.</summary>
+    [Fact]
+    public void NoShadowFloatsInTheAir()
+    {
+        Shadow.Touch[] touches = [.. Shadow.OnGround([new(-90, -200), new(-40, 0), new(0, -60), new(40, -4), new(80, -12)])];
+        Assert.Equal([0, 0, -2, -4, -12], touches.Select(touch => MathF.Round(touch.At.Y)));
+        Assert.Equal([0, 1, 1, 1], new[] { touches[0], touches[1], touches[3], touches[4] }.Select(touch => touch.Strong));
+        Assert.InRange(touches[2].Strong, .1f, .4f);
     }
 
     [Fact]

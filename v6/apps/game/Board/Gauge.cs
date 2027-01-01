@@ -59,8 +59,8 @@ internal sealed partial class Gauge : Control
         (_, string says, Color colour) = Odds.First(one => goes >= one.From);
         if (!_isToWin) colour = Red;
         if (_stands > 0) DrawArc(Size / 2, Round, -MathF.PI / 2, -MathF.PI / 2 + MathF.Tau * _stands, 72, colour with { A = pale }, Thick, antialiased: true);
-        Write(NoticeCard.Percent(new((int)MathF.Round(Share.Whole * _stands))), TextSize.Title, 6);
-        if (_isToWin) Write(_kit.Book.Say(Line.Of(says)), TextSize.Plain, 34);
+        Write(NoticeCard.Percent(new((int)MathF.Round(Share.Whole * _stands))), TextSize.Heading, 6);
+        if (_isToWin) Write(_kit.Book.Say(Line.Of(says)), TextSize.Small, 30);
 
         void Write(string text, TextSize size, float down) => DrawString(Type.Of(Weight.Heavy), new(0, Size.Y / 2 + down), text, HorizontalAlignment.Center, Size.X, (int)size, Colours.OnDark with { A = pale });
     }
