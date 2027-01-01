@@ -159,5 +159,45 @@
   "skin": "tanned",
   "dress": "southern",
   "lowerGarment": "tight teal-and-white striped breeches"
+ },
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-6",
+  "name": "Mediterranean bullring swordsman",
+  "archetypeFamily": "narcissist",
+  "twist": "A proud Mediterranean bullring star who dances past monsters with a red cape and one slim sword, and bows before he strikes.",
+  "personality": "proud, graceful, fearless, vain, courteous",
+  "expression": "chin lifted, a superb, mocking smile",
+  "face": "a Mediterranean face, smooth light olive skin, sharp black eyes under fine arched brows, high cheekbones, a slim straight nose, a narrow clean-shaven jaw, short slick black hair combed back into a small tied tail",
+  "body": "slender",
+  "bodyText": "a slender build, the bishounen archetype: narrow shoulders, slim arms, a smooth flat chest and stomach, a narrow waist, long legs, light olive skin on the bare chest and stomach",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "costume",
+  "clothingSubtype": "bullfighter, short embroidered jacket over a bare chest",
+  "clothes": "a short turquoise bullfighter's jacket thick with gold embroidery at the shoulders and cuffs, worn open over a bare chest, skin-tight turquoise knee breeches with gold embroidery down the sides, smooth rose-pink stockings, flat black slippers, a wide magenta-red cape",
+  "palette": [
+   [
+    "bullring turquoise",
+    "#16a6a6"
+   ],
+   [
+    "embroidery gold",
+    "#e9b93a"
+   ],
+   [
+    "rose red",
+    "#d9285a"
+   ]
+  ],
+  "kit": "a slim straight sword with a small gilt crossguard and a wide magenta-red cape",
+  "variant": "slim sword and a wide red cape",
+  "work": "Artistry: dancer on the tavern stage, performing proud cape dances for the evening crowd",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern"
  }
 ]

@@ -3,7 +3,7 @@
   SLOTS=8 python3 -u -B after.py seen     the second look at the effects (E-0744 merclook.py), ours alone, into files of their own (raw/bulk/cast-seen/7630.json ..: its main would count the whole cast anew); goes on after a stop
   python3 -B after.py lines       the lines redraw.py changed, into E-0646's and E-0707's tables
   python3 -B after.py names       their sheet names, for add.sh and the others"""
-import sys,os,json; c=sys.argv[1]; sys.argv=sys.argv[:1]; import sprites as S; J=S.J; X=S.X; N=[s.replace('/','--',1) for s in sorted(S.OURS)]
+import sys,os,json; c=sys.argv[1]; sys.argv=sys.argv[:1]; import sprites as S; J=S.J; X=S.X; N=[s.replace('/','--',1) for s in sorted(S.OURS) if os.path.exists(f"{S.ME}/raw/pics/sheet-{s.replace('/','~')}.png")]      # whose sheet is drawn
 if c=='names': print(*N)
 if c=='people':
     f=X(737)+'/raw/people.json'; L=J(f); n=len(L); A=S.art(); wait=[]

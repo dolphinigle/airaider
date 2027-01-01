@@ -199,5 +199,45 @@
   "heritage": "beach",
   "skin": "tanned",
   "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-7",
+  "name": "Mediterranean silver-haired captain",
+  "archetypeFamily": "daddy",
+  "twist": "A suave Mediterranean captain for hire who won a hundred battles, mostly over dinner.",
+  "personality": "suave, shrewd, warm, worldly, unhurried",
+  "expression": "a knowing smile, one brow raised",
+  "face": "a Mediterranean face, tanned olive skin, thick wavy silver hair swept back from the brow, a neat silver beard, warm grey eyes with laugh lines, a straight Roman nose, high cheekbones, a strong square jaw",
+  "body": "mature",
+  "bodyText": "a mature build, the handsome older man archetype: an older, solid, strong body, tanned olive skin over a broad firm chest",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "armoured, light",
+  "clothingSubtype": "single etched shoulder guard and bracer over an open doublet",
+  "clothes": "moss-green velvet doublet worn open on a bare tanned-olive chest, one etched steel shoulder guard and matching bracer on the same arm, a short apricot cape over the other shoulder, slim charcoal hose, tall fitted charcoal leather boots",
+  "palette": [
+   [
+    "moss green",
+    "#4f6b35"
+   ],
+   [
+    "charcoal",
+    "#3a3d45"
+   ],
+   [
+    "apricot",
+    "#f2a06a"
+   ]
+  ],
+  "kit": "steel-capped commander's baton and a folded campaign map",
+  "variant": "commander's baton",
+  "work": "Leadership: captain who plans the company's contracts and drills its officers",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "western"
  }
 ]

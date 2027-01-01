@@ -193,5 +193,44 @@
   "heritage": "mediterranean",
   "skin": "olive",
   "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-7",
+  "name": "Mediterranean mountain highwaywoman",
+  "archetypeFamily": "hot-blooded",
+  "twist": "A bold Mediterranean mountain highwaywoman who robs only tax collectors with her blunderbuss and drinks a loud toast to them afterwards.",
+  "personality": "bold, generous, loud, loyal, quick to laugh",
+  "expression": "a wide, fearless grin, eyes bright",
+  "face": "a Mediterranean face with sun-tanned skin, high wide cheekbones, a firm jaw, a straight nose with freckles across it and a full, wide mouth; bold dark brows, a thin old scar through the left one; bright amber eyes with thick lashes; thick wavy dark brown hair in a high ponytail, a few loose waves at the temples",
+  "body": "toned",
+  "bodyText": "a toned build, the sporty girl archetype: slim, firm and fit, a flat stomach with only a hint of muscle, slim firm arms; sun-tanned skin on the bare midriff, throat and collarbones",
+  "mark": "scar: a thin old scar through the left eyebrow",
+  "heightCm": 168,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "midriff top over full-length bottoms: a cropped bolero and tied blouse with riding breeches",
+  "clothes": "a cropped saffron wool bolero worn open over a white cotton blouse with an open collar, tied in a knot above her bare midriff, tight olive-green riding breeches, tall brown leather boots, two crossed brown ammunition belts, a wide flat black hat hanging at her back on a cord",
+  "palette": [
+   [
+    "saffron",
+    "#e8a317"
+   ],
+   [
+    "olive green",
+    "#59692c"
+   ],
+   [
+    "blouse white",
+    "#f8f3e6"
+   ]
+  ],
+  "kit": "a stout flintlock blunderbuss with a wide brass mouth, brass fittings and a polished walnut stock",
+  "variant": "brass-mouthed blunderbuss",
+  "work": "Overseer: watches the roads from the Watchtower and rings the alarm bell",
+  "heritage": "mediterranean",
+  "skin": "tanned",
+  "dress": "southern"
  }
 ]
