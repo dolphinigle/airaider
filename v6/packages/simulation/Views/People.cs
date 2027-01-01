@@ -1,6 +1,7 @@
 using Misfits.Calendar;
 using Misfits.Captives;
 using Misfits.Core;
+using Misfits.Finds;
 using Misfits.Fort;
 using Misfits.Needs;
 using Misfits.Relics;
@@ -146,6 +147,7 @@ public static class PeopleShown
     private static StampView? Stamp(Reading reading, Id<Unit> unit)
     {
         if (reading.LeavesBy(unit) is { } leaves) return new(leaves == Departure.Sold ? StampKind.Sold : StampKind.Leaves, Line.Of("people/leaves-this-week"), Weeks: null);
+        if (reading.WaitingOf(unit) is { IsTurnedAway: true }) return new(StampKind.Leaves, Line.Of("people/leaves-this-week"), Weeks: null);
         if (reading.IsForSale(unit)) return new(StampKind.Sold, Line.Of("people/leaves-this-week"), Weeks: null);
         if (reading.DutyOf(unit) is not { IsAway: true } duty) return null;
         (StampKind kind, Line why) = duty.Kind switch

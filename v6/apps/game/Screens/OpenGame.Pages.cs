@@ -9,6 +9,7 @@ using Misfits.Game.Fort.Page.Goods;
 using Misfits.Game.Fort.Page.Inside;
 using Misfits.Game.Fortune;
 using Misfits.Game.Fortune.Reveal;
+using Misfits.Game.Fortune.Stays;
 using Misfits.Game.Kit.Layers;
 using Misfits.Game.Paper;
 using Misfits.Game.Paper.Calendar;
@@ -78,10 +79,12 @@ internal sealed partial class OpenGame
             case Goes.Calendar: OpenPage(() => new CalendarPage(_kit, _paper, week => OpenPaper(week), _open.CloseTop)); break;
             case Goes.WeekReport: OpenReport(Line.Of("report/back"), _open.CloseTop); break;
             case Goes.EndWeek: OpenPage(() => new EndWeekPage(_kit, new(_playing, Go, OpenPerson), quest => _game!.Ask(Chances.OfCard, quest).Last, EndTheWeek, _open.CloseTop)); break;
-            case Goes.Fortune: OpenPage(() => new FortunePage(_kit, _playing, Uncover, NotYet, Go, _open.CloseTop)); break;
+            case Goes.Fortune: OpenPage(() => new FortunePage(_kit, _playing, Uncover, WhoStays, Go, _open.CloseTop)); break;
             default: NotYet(); break;
         }
     }
+
+    private void WhoStays() => OpenPage(() => new WhoStaysPage(_kit, _playing, _words, (voice, clip) => _sounds?.Say(voice, clip, cutsIn: true), Go, _open.CloseTop));
 
     /// <summary>These finds are opened: the rules settle it at once, and the hall shows it.</summary>
     private async void Uncover(Seq<Id<Find>> finds)

@@ -3,6 +3,7 @@ using Misfits.Core;
 using Misfits.Game.Asked;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Pieces;
+using Misfits.Units;
 using Misfits.Views;
 
 namespace Misfits.Game.People;
@@ -14,6 +15,8 @@ namespace Misfits.Game.People;
 internal sealed partial class OwnPaper : PersonPaper
 {
     public const float SplashWide = 697, SplashHigh = 929, Strip = 50, Left = 772, MiddleWide = 516, Right = 1316, RightWide = 456;
+    /// <summary>What the figure of somebody who waits for a word covers of the splash's foot.</summary>
+    public const float FigureWide = 200;
     private const float Most = 92, Gap = 8, SkillsFrom = 122, SkillsHigh = 430;
     private readonly PictureBox _splash;
     private readonly Action<Topic> _asks;
@@ -31,11 +34,18 @@ internal sealed partial class OwnPaper : PersonPaper
         (FocusMode, MouseDefaultCursorShape, MouseFilter) = (FocusModeEnum.None, CursorShape.Arrow, MouseFilterEnum.Pass);
     }
 
+    /// <summary>Somebody who isn't ours yet (Who stays): the splash fills the whole height, their figure stands at its foot, and there is nothing at the right.</summary>
+    public bool IsNewcomer { get; init; }
+    /// <summary>The attribute their main skill goes by, lit for who is compared with others.</summary>
+    public Key<AttributeKind>? Lit { private get; set; }
+
+    private float High => IsNewcomer ? Size.Y : SplashHigh;
+
     /// <param name="attack">What their attack is called. None: it has no name of its own.</param>
     public void Show(PersonPageView page, string? epithet, string? attack)
     {
         (_page, _epithet, _attack) = (page, epithet, attack);
-        Show(page.Who, SortBy.Level, isPicked: false);
+        Show(page.Who, Lit is { } lit ? new(SortKind.Attribute, lit.Name) : SortBy.Level, isPicked: false);
         Again();
     }
 
@@ -47,14 +57,15 @@ internal sealed partial class OwnPaper : PersonPaper
     {
         foreach (Node old in _spots.GetChildren()) old.QueueFree();
         if (_page is not { } page) return;
-        Rect2 splash = new(0, 0, SplashWide, SplashHigh);
-        StripPlace = new(SplashWide, 0, Strip, SplashHigh);
+        Rect2 splash = new(0, 0, SplashWide, High);
+        StripPlace = new(SplashWide, 0, Strip, High);
         (_splash.Key, _splash.Position, _splash.Size) = ($"people/{person.Look}/splash", splash.Position, splash.Size);
         Stamp(person, splash);
         Called(page, person);
         Attributes(person, new(Left, 18, MiddleWide, 84), isTall: true, isExact: true);
         for (int at = 0; at < page.Skills.Count; at++) Skill(page.Skills[at], at, page.Skills.Count);
         if (page.Attack is { } attack) Attack(attack);
+        if (IsNewcomer) return;
         Health(page, person);
         if (page.Spirits is { } spirits) Spirits(spirits, person);
         else if (person.Captive is { } captive) Taken(captive);
@@ -65,19 +76,20 @@ internal sealed partial class OwnPaper : PersonPaper
     /// <summary>Over the foot of the splash: what they are called and are like.</summary>
     private void Called(PersonPageView page, PersonView person)
     {
-        const float From = 636, Edge = 24, Words = 128;
-        Between.Frame(new(0, From, SplashWide, SplashHigh - From), Colours.Shade with { A = .7f }, Colors.Transparent, 0, 0);
-        if (person.Captive is null) Over.Disc(LevelOf(person), new(72, From + 58), 42);
-        float wide = Between.Text(person.Name, new(Words, From + 8, 400, 62), 54, Colours.OnDark);
-        Between.Stars(new(Words + wide + 18, From + 22), 34, person.Star);
-        if (_epithet is not null) Between.Text($"“{_epithet}”", new(Words, From + 68, SplashWide - Words - Edge, 34), 26, Colours.Picked, Weight.Bold);
-        float row = From + 108;
+        const float Foot = 293, Edge = 24, Words = 128;
+        float from = High - Foot;
+        Between.Frame(new(0, from, SplashWide, Foot), Colours.Shade with { A = .7f }, Colors.Transparent, 0, 0);
+        if (person.Captive is null) Over.Disc(LevelOf(person), new(72, from + 58), 42);
+        float wide = Between.Text(person.Name, new(Words, from + 8, 400, 62), 54, Colours.OnDark);
+        Between.Stars(new(Words + wide + 18, from + 22), 34, person.Star);
+        if (_epithet is not null) Between.Text($"“{_epithet}”", new(Words, from + 68, SplashWide - Words - Edge, 34), 26, Colours.Picked, Weight.Bold);
+        float row = from + 108;
         Sign(Signs.Of(person.People), Line.Of($"units/peoples/{person.People}/name"), new(Edge, row, 34, 34));
         Stands(new Topic.OfPeople(person.People), new(Edge, row, 34, 34));
         Sign(Signs.Of(person.Gender), person.Gender == Units.Gender.Man ? Line.Of("people/man") : Line.Of("people/woman"), new(Edge + 38, row, 34, 34));
         Between.Text(Say(Line.Of("people/height", ("centimetres", Amount.Of(page.Height)), ("body", page.Body))), new(Edge + 82, row, 250, 34), 21, Colours.OnDark, Weight.Bold);
-        Between.Text(Say(page.Since), new(SplashWide - Edge - 330, row, 330, 34), 21, Colours.OnDark, Weight.Bold, HorizontalAlignment.Right);
-        Named(person, new(Edge, row + 46, SplashWide - 2 * Edge, SplashHigh - row - 58), Between);
+        if (page.Since is { } since) Between.Text(Say(since), new(SplashWide - Edge - 330, row, 330, 34), 21, Colours.OnDark, Weight.Bold, HorizontalAlignment.Right);
+        Named(person, new(Edge, row + 46, SplashWide - 2 * Edge - (IsNewcomer ? FigureWide : 0), High - row - 58), Between);
     }
 
     /// <summary>A framed row: sign, name and stars over how far it is, and the level with what it is raised by.</summary>

@@ -46,6 +46,8 @@ public sealed partial class SpeechBubble : Control
         _paper.SetCornerRadiusAll((int)Math.Min(_looks.Round, Size.Y / 2));
     }
 
+    public string Says => _says;
+
     /// <summary>How long it is there, from its first moment to its last.</summary>
     public static double Stays(string says) => Grows + ShortestStay + says.Length * EachLetter + Goes;
     /// <summary>How long the words take to come.</summary>
