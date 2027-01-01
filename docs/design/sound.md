@@ -53,7 +53,7 @@
 - **Quest loot** sounds piece by piece as each lands in the bag, 0.15 s apart, by the same rarities. Gold is `coins-few` as it pops out, then `coins-few` as it lands, `coins-pile` from 100.
 - **Prestige:** `prestige` when a new tier is reached, never on a small step.
 - **The report's news:** one sound after its popups are closed, the gravest first: somebody lost to hunger, thirst or escape `farewell`; a captive won over `win-over`; a captive made a thrall `thrall`.
-- **A quest leaves and returns:** `send-off`, the leader's shout in their own voice (`angry`), then a few of them laugh, each with their own **Laughing** clip (point 4101; v5: `cry-man`, `cry-woman`), and `stamp` once they have marched out. Home again: `homecoming`, then for each merc three `xp-tick`, their voice, and `level-up` if they gained one.
+- **A quest leaves and returns:** `send-off`, the shout of one of the squad (point 4333) in their own voice (`angry`), then a few of them laugh, each with their own **Laughing** clip (point 4101; v5: `cry-man`, `cry-woman`), and `stamp` once they have marched out. Home again: `homecoming`, then for each merc three `xp-tick`, their voice, and `level-up` if they gained one.
 - **The quest's treasure** opens with `chest`. In the report a hurt merc is `hit-flesh`, a level gained `level-up`.
 
 ## Opening an unknown
