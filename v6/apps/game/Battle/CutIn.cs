@@ -11,9 +11,9 @@ namespace Misfits.Game.Battle;
 internal sealed record CutInShape(float Wide, float High, float LeftTop, float Slant, Vector2 Head, float Larger, bool Burns)
 {
     /// <summary>A move is announced: across the whole stage (picture midquest-6).</summary>
-    public static readonly CutInShape Across = new(BattleStage.Wide, 152, 244, -.079f, new(520, 226), 2.9f, Burns: false);
+    public static readonly CutInShape Across = new(BattleStage.Wide, 152, 244, -.079f, new(520, 226), 2.5f, Burns: false);
     /// <summary>Beside a killing blow: in the upper left corner, its edges on fire (picture midquest-5).</summary>
-    public static readonly CutInShape Corner = new(760, 220, 172, -.19f, new(330, 196), 2.5f, Burns: true);
+    public static readonly CutInShape Corner = new(840, 220, 190, -.17f, new(430, 232), 1.65f, Burns: true);
 }
 
 /// <summary>One of ours bursts out of a slanted band as they strike, with the move's name.</summary>

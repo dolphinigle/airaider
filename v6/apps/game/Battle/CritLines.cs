@@ -14,6 +14,8 @@ internal sealed partial class CritLines : Node2D
     private float _in;
 
     public Color Colour { get; set; }
+    /// <summary>Everything else loses a little of its colour. Not where it has other colours already: in a killing blow.</summary>
+    public bool Dims { private get; set; } = true;
 
     /// <summary>0: outside the screen, 1: close round the blow.</summary>
     public float In
@@ -28,7 +30,7 @@ internal sealed partial class CritLines : Node2D
 
     public override void _Draw()
     {
-        DrawCircle(Vector2.Zero, Far, new Color(.28f, .26f, .32f, .3f * _in));
+        if (Dims) DrawCircle(Vector2.Zero, Far, new Color(.28f, .26f, .32f, .3f * _in));
         for (int spike = 0; spike < Spikes; spike++)
         {
             float angle = (spike + .75f * Thrown(spike + 61)) / Spikes * MathF.Tau;
