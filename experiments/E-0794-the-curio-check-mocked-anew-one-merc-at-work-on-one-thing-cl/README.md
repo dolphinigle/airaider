@@ -20,7 +20,7 @@ Haiku laid the film beside `midquest-2-curio-check.jpg`: nobody is seen working,
 
 ## Result
 
-Both right at the first try (Haiku: words, hands, blade, thread of fire). Page: see "Next".
+Both right at the first try (Haiku: words, hands, blade, thread of fire). Page: https://claude.ai/artifact/XTHshpeuH3nn1x6KogiAD7 (source `airaider-data/curio-check-page/`).
 
 ## Verdict
 
