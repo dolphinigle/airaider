@@ -69,29 +69,32 @@
   "torn": "the gown whole and closed high over the chest, ripped only at one thigh, the long sleeve and the train in tatters"
  },
  "southerner-man/dual-wield-5": {
-  "who": "big, heavy-shouldered Beach islander soldier of forty, deep chest, thick neck, long weathered face with a heavy square jaw, dark stubble, broad strong nose and narrow eyes under heavy brows; cropped black hair, crooked canary-yellow forage cap, mint-green recruit's tunic stretched tight over his chest, aubergine cuffs, two short spears",
+  "who": "Beach islander soldier of thirty-eight, thickset and hard-muscled with a deep chest, thick neck and broad shoulders, a square jaw with dark stubble, broad strong nose and heavy brows; cropped black hair, crooked canary-yellow forage cap, mint-green recruit's tunic tight over his chest, aubergine cuffs, two short spears",
   "idle": "He stands at attention, one short spear raised high to report, one brow lifted in doubt.",
   "rest": "He sleeps stretched out on his back along a bench, cap over his eyes, both spears under one arm.",
   "angry": "He plants one stiff boot, fists clenched in the long cuffs, jaw set, glaring hard.",
-  "surprised": "He stumbles back with his tunic burst open, gripping his cap, brows shot up."
+  "surprised": "He stumbles back with his tunic burst open, gripping his cap, brows shot up.",
+  "talk": "He holds an open handbook at arm's length and taps a line in it with one thick finger, heavy brows knitted, eyes narrowed.",
+  "sad": "He kneels on one knee, a half of his snapped spear in each big fist, brows drawn together, jaw set, crestfallen."
  },
  "southerner-woman/thrall-natural-weapons-3": {
-  "who": "statuesque Beach islander woman of forty, full-busted and wide-hipped with a narrow waist, broad shoulders and long strong legs, a long mature face with high cheekbones, strong nose, full dark lips and narrow heavy-lidded eyes; sun-tanned, waist-long straight blue-black hair, driftwood-grey sackcloth shift cinched tight at the waist by a rope belt, hemp cord on her right wrist, blue-green glowing hands and arms",
-  "leisure": "She sits mending a torn fishing net by the glow of her fingertip, gently absorbed.",
-  "idle": "She holds one glowing arm high like a lighthouse, her grave eyes lowered.",
-  "sad": "She stands with her glowing hands folded beneath her long hair, head bowed, eyes closed.",
+  "who": "Beach islander woman of thirty-eight, full-busted and wide-hipped with a narrow waist and broad shoulders, high cheekbones, strong nose, full dark lips and heavy-lidded eyes; sun-tanned, waist-long straight blue-black hair, driftwood-grey sackcloth shift cinched at the waist by a rope belt, hemp cord on her right wrist, blue-green glowing hands and arms",
+  "leisure": "She stands with a fishing net slung over one broad shoulder, mending a knot of it by the glow of her fingertip, narrow eyes on the work, one corner of her mouth raised.",
+  "idle": "She stands with her weight on one wide hip and holds one glowing arm high like a lighthouse, chin level, narrow eyes on the far horizon, lips closed.",
+  "sad": "She stands upright with level shoulders, one glowing hand laid over her brow, her mouth a hard, tired line.",
   "celebrate": "She sways with both arms raised, drawing big glowing loops in the air, smiling softly.",
-  "talk": "She holds out her corded right wrist, touching the knot, calmly admitting everything."
+  "talk": "She holds out her corded right wrist, the other fist on her wide hip, one brow raised, admitting everything dryly."
  },
  "wolfkin-woman/crafting-6": {
-  "who": "statuesque wolfkin woman of forty, full-busted and wide-hipped with a narrow belted waist, broad shoulders and long strong legs, a long mature face with high cheekbones, strong nose, full red lips and narrow heavy-lidded eyes; warm brown skin, curly strawberry-pink bob with a lemon band, upright wolf ears, bushy white-tipped tail, lemon-and-blue tabard",
+  "who": "wolfkin woman of thirty-eight, full-busted and wide-hipped with a narrow belted waist, high cheekbones, strong nose, full red lips, eyeliner and heavy-lidded eyes; warm brown skin, curly strawberry-pink bob with a lemon band, upright wolf ears, bushy white-tipped tail, lemon-and-blue tabard",
   "leisure": "She sits with one leg crossed over the other, balancing a goose feather on her fingertip, amused.",
   "rest": "She sits back beside her kicked-off shoes, fanning herself with a goose feather, out of breath.",
   "surprised": "She reels back, her torn tabard stuck fast to an arrow, brows high.",
   "celebrate": "She strides forward with an arrow bundle held high overhead, feathers flying behind her, laughing.",
   "idle": "She holds a fresh bundle of arrows against her hip, feathers in her hair, with a confident half-smile.",
-  "sad": "She stands tall, a snapped arrow hanging from one hand, the other hand over her eyes, ears low.",
-  "talk": "She points with a half-feathered arrow, explaining with one raised brow."
+  "sad": "She stands tall with one hand on her hip, looking down at the snapped arrow in the other, mouth tight, ears low.",
+  "talk": "She points with a half-feathered arrow, explaining with one raised brow.",
+  "angry": "She stands with squared shoulders and yanks at the feathers glued to her fingers, teeth bared, tail bristling."
  },
  "wolfkin-woman/thrall-ranged-unorthodox-3": {
   "who": "grown woman of thirty-five with a long mature face and high cheekbones, tall full-grown figure with bust and hips: Wolfkin woman, slim and toned, bronze skin, jagged jaw-length ash-blonde hair, wolf ears and rough tail, iron collar, chain across her chest, four-clawed grapnel"
@@ -101,12 +104,15 @@
   "torn": "one knit sleeve ripped off, the capelet in shreds; the knit one-piece whole from neckline to knee"
  },
  "elf-man/two-handed-graceful-5": {
-  "who": "very tall, broad-shouldered elf swordsman of forty, deep chest, thick neck, long face with a heavy square jaw, rust-brown stubble, strong nose, smile lines and narrow pale green eyes; freckled light brown skin, pointed ears, short rust-brown curls, wide periwinkle shawl, knee-length apricot tunic, slim curved two-handed sabre",
-  "sad": "He leans on his upright sabre with both hands, gazing aside with a heavy sigh.",
-  "leisure": "He sits darning a thick wool sock, long legs stretched out, quietly absorbed.",
+  "who": "elf swordsman of thirty-eight, athletic and hard-muscled with a deep chest, thick neck and broad shoulders, a square jaw with rust-brown stubble, strong nose and smile lines; weathered light brown skin, pointed ears, short rust-brown curls, wide periwinkle shawl, knee-length apricot tunic, slim curved two-handed sabre",
+  "sad": "He leans on his upright sabre with both big hands, brow furrowed, gazing aside with a heavy sigh.",
+  "leisure": "He sits broad and upright darning a thick wool sock, brows knitted, quietly absorbed.",
   "rest": "He dozes upright against a rolled-up bedroll, sabre across his lap, chin on his chest.",
   "surprised": "He staggers back, one hand holding his torn tunic together, the other raised in apology, eyes wide.",
-  "celebrate": "He stands tall and applauds above his head toward the right, smiling warmly."
+  "celebrate": "He stands tall and applauds above his head toward the right, smiling warmly.",
+  "angry": "He stands at full height, feet wide, and levels his sabre to the right with both hands, heavy brows drawn down hard, lips pressed shut in the stubble.",
+  "windup": "He coils away to the left beneath his swirling shawl, the sabre drawn back upright, jaw clenched.",
+  "talk": "He inclines his broad shoulders in a small bow, one palm raised in apology, the sabre resting in his other arm, a rueful closed-mouth smile."
  },
  "easterner-man/thrall-polearm-3": {
   "who": "weathered Korean man in his forties with thin dark stubble, hollow cheeks, a hard jaw and narrow eyes, lean and very tall with long limbs; heavy blue-black fringe, long thin low tail, blackberry quilted jacket, chained collar, roped wrists, tall ice saw"

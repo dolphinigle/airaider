@@ -36,8 +36,8 @@ With E-0763's own scripts, which read the people from here (`join.py`, `with763.
 - **The sheets:** ten on the Codex subscription, looked at by Haiku whole and enlarged. One drawn again: roguery-7, a bare seat in the torn picture (`redraw.json`).
 - **Cut, read and labelled** as E-0763's; `after seen` writes E-0744 `raw/bulk/cast-seen/7840.json`.
 
-- **Done and checked, 1 January 2027, evening:** nobody lacks anything (but for the one below), no line or ground left in a cut; the most taken out of a figure 94 specks of pink cloth (roguery-7); one picture touches the sheet's edge (firearm-7, hanging from her hook).
+- **Done and checked, 1 January 2027, evening:** nobody lacks anything, no line or ground left in a cut; the most taken out of a figure 94 specks of pink cloth (roguery-7); one picture touches the sheet's edge (firearm-7, hanging from her hook).
 
 ## Next
 
-Nine are ready and stand in E-0763's `pack-names.txt` (its README, "Next" 1). southerner-man--animal-handling-7 was drawn once more on 1 January, evening (his bull was sliced in picture 6) and is cut and read again: E-0763 "Next" 2.
+Folder 1 packs the ten with E-0763's: they stand in its `pack-names.txt`, the steps in its README "Next" 1. southerner-man--animal-handling-7 was drawn once more on 1 January, evening (the cell line had sliced his bull in picture 6), cut and read again, and is the last name of the list.
