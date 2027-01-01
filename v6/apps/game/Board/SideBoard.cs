@@ -68,9 +68,8 @@ internal sealed partial class SideNotes : Control
 
     private void Put(Control row, int at)
     {
-        if (_kit.Book.Game is not { } game) return;
         SideNote note = ((Slot)row).Note;
-        note.Show(_notes[at], _askers.Of(game, _notes[at].Id));
+        note.Show(_notes[at], _kit.Book.Game is { } game ? _askers.Of(game, _notes[at].Id) : null);
         (note.IsPicked, note.IsDark) = (_picked == _notes[at].Id, _picked is { } picked && picked != _notes[at].Id);
     }
 

@@ -54,6 +54,6 @@ internal sealed partial class GoesCard : Control
     private void Put(string sign, string says, Line? name, float x, float y)
     {
         _inside.AddChild(new Icon(_kit, sign, name) { CustomMinimumSize = Vector2.Zero, Position = new(x, y + 3), Size = new(26, 26) });
-        _inside.AddChild(new Words(says, TextSize.Plain, Weight.Heavy) { Ink = Colours.OnDark, GivesWay = true, Position = new(x + 29, y + 1), Size = new(name is null ? 56 : 24, 30) });
+        _inside.AddChild(new Words(says, TextSize.Plain, Weight.Heavy) { Ink = Colours.OnDark, GivesWay = true, Position = new(x + 31, y + 1), Size = new(name is null ? 56 : 24, 30) });
     }
 }

@@ -15,24 +15,27 @@ namespace Misfits.Game.Board;
 /// <summary>The small paper of whoever asks for a side quest (quest-ui/side-…).</summary>
 /// <param name="Name">How far down the middle of the strip is that their name stands on.</param>
 /// <param name="From">Under the strip: here the rest begins.</param>
-internal sealed record SidePaper(string Picture, float Name, float From)
+/// <param name="Strip">So far from each side the strip's ornaments end.</param>
+internal sealed record SidePaper(string Picture, float Name, float From, float Strip)
 {
     private static readonly Dictionary<string, SidePaper> All = new SidePaper[]
     {
-        new("company", 30, 50) { IsPale = true },
-        new("catfolk-bazaar", 36, 54),
-        new("dragon-throne", 33, 52),
-        new("eastern-empire", 29, 50),
-        new("elven-woods", 30, 50) { IsPale = true },
-        new("northern-jarldom", 40, 60),
-        new("orc-horde", 33, 54),
-        new("southern-isles", 36, 52),
-        new("western-kingdom", 29, 50),
-        new("wolfkin-tribes", 44, 63) { IsPale = true },
+        new("company", 30, 52, 20) { IsPale = true },
+        new("catfolk-bazaar", 36, 54, 54),
+        new("dragon-throne", 33, 52, 34),
+        new("eastern-empire", 29, 50, 30) { Side = 36 },
+        new("elven-woods", 30, 50, 72) { IsPale = true, Side = 30 },
+        new("northern-jarldom", 40, 60, 50),
+        new("orc-horde", 33, 54, 40),
+        new("southern-isles", 36, 52, 42) { Side = 28 },
+        new("western-kingdom", 29, 50, 42),
+        new("wolfkin-tribes", 44, 63, 48) { IsPale = true },
     }.ToDictionary(paper => paper.Picture);
 
     /// <summary>The name's strip is light: dark ink on it.</summary>
     public bool IsPale { get; private init; }
+    /// <summary>So wide is its border.</summary>
+    public float Side { get; private init; } = 22;
     public string Piece => "side-" + Picture;
 
     public static SidePaper Of(AskedBy? client) => All[client?.Faction.Name ?? "company"];
@@ -42,10 +45,11 @@ internal sealed record SidePaper(string Picture, float Name, float From)
 internal sealed partial class SideNote : Pressable
 {
     public static readonly Vector2 Whole = new(300, 270);
-    private const float Edge = 22, Foot = 250, Pin = 28, Face = 56, FaceHigh = 62, Loot = .74f;
+    private const float Foot = 250, Pin = 28, Face = 56, FaceHigh = 62, Loot = .74f;
     private readonly Action<Id<SideQuest>> _opens;
     private readonly Control _inside = new() { MouseFilter = MouseFilterEnum.Ignore }, _over = new() { MouseFilter = MouseFilterEnum.Ignore };
     private SideQuestView? _view;
+    private SidePaper _paper = SidePaper.Of(null);
 
     public SideNote(KitTools kit, Action<Id<SideQuest>> opens) : base(kit, () => { })
     {
@@ -54,6 +58,7 @@ internal sealed partial class SideNote : Pressable
         AddChild(_over);
     }
 
+    private float Edge => _paper.Side;
     public Id<SideQuest>? Id => _view?.Id;
 
     protected override string PressSound => "paper";
@@ -77,16 +82,16 @@ internal sealed partial class SideNote : Pressable
         _view = view;
         foreach (Node old in _inside.GetChildren().Concat(_over.GetChildren())) old.QueueFree();
         // What is promised is done: its paper fades, and who does it stays bright.
-        _inside.Modulate = Colors.White with { A = view.State == SideState.Promised ? .58f : 1 };
-        SidePaper paper = SidePaper.Of(view.Client);
-        _inside.AddChild(new Ornament(Kit, paper.Piece) { Size = Whole });
+        _inside.Modulate = Colors.White with { A = view.State == SideState.Promised ? .7f : 1 };
+        _paper = SidePaper.Of(view.Client);
+        _inside.AddChild(new Ornament(Kit, _paper.Piece) { Size = Whole });
         _inside.AddChild(new Ornament(Kit, "pin") { Position = new((Whole.X - Pin) / 2, 2 - Pin / 2), Size = new(Pin, Pin) });
-        Asker(view, paper, asker);
-        Weeks(view.WeeksLeft, paper.From);
-        Wants(view.Wants, paper.From + 2);
+        Asker(view, asker);
+        Weeks(view.WeeksLeft, _paper.From);
+        Wants(view.Wants, _paper.From + 2);
         Who(view);
         Pays(view);
-        if (view.State == SideState.Promised) _over.AddChild(new DoneStamp { Position = new(Whole.X / 2 - 34, Whole.Y / 2 - 30), Size = new(68, 68) });
+        if (view.State == SideState.Promised) _over.AddChild(new DoneStamp { Position = new(Edge + 36, Foot - FaceHigh - 20), Size = new(46, 46) });
         if (view.IsNew) New();
         QueueRedraw();
     }
@@ -107,18 +112,22 @@ internal sealed partial class SideNote : Pressable
         DrawFocus(new Rect2(Vector2.Zero, Whole).Grow(-6));
     }
 
-    private void Asker(SideQuestView view, SidePaper paper, string? asker)
+    /// <summary>A faction by its mark and name in the middle of its strip; anybody else by what they are, in two lines where one is too short.</summary>
+    private void Asker(SideQuestView view, string? asker)
     {
-        const float Sign = 28;
+        const float Sign = 28, Gap = 6, Ribbon = 84;
+        float right = Whole.X - (view.IsNew ? Math.Max(Ribbon, _paper.Strip) : _paper.Strip), most = right - _paper.Strip - Sign - Gap;
         string name = view.Client is { } client ? Kit.Book.Say(client.Name) : asker is { Length: > 0 } ? char.ToUpperInvariant(asker[0]) + asker[1..] : Kit.Book.Say(Line.Of("board/somebody"));
-        _inside.AddChild(Small(view.Client is { } faction ? "faction-marks/" + faction.Faction : "menus-and-layers/talk", null, new(Edge, paper.Name - Sign / 2, Sign, Sign)));
+        float wide = Math.Min(most, Words.WidthOf(name, TextSize.Small, Weight.Bold) + 3), from = view.Client is null ? _paper.Strip : MathF.Round((_paper.Strip + right - wide - Sign - Gap) / 2);
+        _inside.AddChild(Small(view.Client is { } faction ? "faction-marks/" + faction.Faction : "menus-and-layers/talk", null, new(from, _paper.Name - Sign / 2, Sign, Sign)));
+        bool isLong = view.Client is null && wide >= most;
         _inside.AddChild(new Words(name, TextSize.Small, Weight.Bold)
         {
-            Ink = paper.IsPale ? Colours.Ink : Colours.OnDark,
-            GivesWay = true,
-            Least = 14,
-            Position = new(Edge + Sign + 6, paper.Name - 14),
-            Size = new(Whole.X - 2 * Edge - Sign - 6 - (view.IsNew ? 52 : 0), 28),
+            Ink = _paper.IsPale ? Colours.Ink : Colours.OnDark,
+            GivesWay = !isLong,
+            Wraps = isLong,
+            Position = new(from + Sign + Gap, _paper.Name - (isLong ? 22 : 14)),
+            Size = new(wide, isLong ? 44 : 28),
         });
     }
 
@@ -166,7 +175,7 @@ internal sealed partial class SideNote : Pressable
         float y = Foot - FaceHigh, x = Edge;
         if (view.Wants is WantView.Goods goods)
         {
-            _over.AddChild(new Words($"{Numbers.Rounded(goods.Stock)}/{Numbers.Rounded(goods.HowMuch)}", TextSize.Strong, Weight.Heavy) { GivesWay = true, Ink = goods.Stock >= goods.HowMuch ? Colours.Good : Colours.Bad, Position = new(x, Foot - 38), Size = new(130, 36) });
+            _over.AddChild(new Words($"{Numbers.Short(goods.Stock)}/{Numbers.Rounded(goods.HowMuch)}", TextSize.Strong, Weight.Heavy) { GivesWay = true, Ink = goods.Stock >= goods.HowMuch ? Colours.Good : Colours.Bad, Position = new(x, Foot - 38), Size = new(130, 36) });
             return;
         }
         if (view.Relic is { } relic) _over.AddChild(Icon.OfPicture(Kit, "relics/" + relic.Thing, relic.Name, new(x, y, FaceHigh, FaceHigh)));
@@ -178,7 +187,7 @@ internal sealed partial class SideNote : Pressable
         }
         if (view.Who is not [{ Captive.IsTrained: false }, ..]) return;
         _over.AddChild(Small("company-numbers/obedience", Line.Of("people/until-obeys"), new(x + 1, Foot - 34, 30, 30)));
-        _over.AddChild(new Words(view.Weeks is { } weeks ? $"{weeks}" : "…", TextSize.Plain, Weight.Heavy) { Position = new(x + 33, Foot - 34), Size = new(26, 30) });
+        _over.AddChild(new Words(view.Weeks is { } weeks ? $"{weeks}" : "…", TextSize.Plain, Weight.Heavy) { Position = new(x + 37, Foot - 34), Size = new(26, 30) });
     }
 
     private void Pays(SideQuestView view)
