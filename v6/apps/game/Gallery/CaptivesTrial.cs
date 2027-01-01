@@ -1,4 +1,3 @@
-using Misfits.Core;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Layers;
 using Misfits.Game.People.Captives;
@@ -18,24 +17,11 @@ internal static class CaptivesTrial
     {
         string[] parts = view.Split(':');
         string how = parts.ElementAtOrDefault(1) ?? "";
-        (Rules rules, Reading game) = SomeCompany.ToPlay(parts.ElementAtOrDefault(2) ?? "full");
-        kit.Book.Game = game;
-        CaptivesPage? page = null;
-        page = new(kit, new(() => game, Does, (_, _, _) => { }, _ => { }, _ => { }), CaptivesPage.AtFirst with { IsCards = how.Length == 0 }, _ => { }, _ => { }, () => { });
-        if (how == "sold") foreach (ObeyingView captive in game.CaptivesView().Captives.Take(Sold)) Does(captive.Sale.Does);
+        PlayedCompany company = new(kit, parts.ElementAtOrDefault(2) ?? "full");
+        CaptivesPage page = new(kit, company.Playing, CaptivesPage.AtFirst with { IsCards = how.Length == 0 }, _ => { }, _ => { }, () => { });
+        if (how == "sold") foreach (ObeyingView captive in company.Game.CaptivesView().Captives.Take(Sold)) company.Does(captive.Sale.Does);
         page.SetAnchorsPreset(Godot.Control.LayoutPreset.FullRect);
         open.Open(page, Layer.Page);
-        Show();
-
-        bool Does(Command command)
-        {
-            Result done = rules.Apply(game, command);
-            if (done.Refused is not null) return false;
-            kit.Book.Game = game = rules.Read(done.State);
-            if (page!.IsInsideTree()) Show();
-            return true;
-        }
-
-        void Show() => page.Show(game.FortPageView(coming: null), coming: null);
+        company.Shows(page);
     }
 }

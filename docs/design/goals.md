@@ -28,6 +28,8 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 
 **The first quest**: open from the start; in order. Appears: when the game starts.
 "The big weekly adventure."
+1. Build the Work Yard
+1. Build the War Room
 1. Pick a quest on the quest board
 1. Choose a squad for the quest
 1. End the week to send the squad

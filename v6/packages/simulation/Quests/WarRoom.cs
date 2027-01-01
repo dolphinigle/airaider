@@ -20,6 +20,9 @@ public sealed record ShunsReward(Share Times) : Ability;
 /// <summary>What the player can tell about the next boards.</summary>
 public static class WarRoom
 {
+    /// <summary>Without it nobody is sent on a quest, though the cards are dealt.</summary>
+    public static bool HasBoard(this Reading reading) => reading.Able<OpensBoard>().Count > 0;
+
     public static Orders OrdersNow(this Reading reading) => reading.Of(QuestState.Orders.Part);
 
     public static bool IsOffered(this Reading reading, Key<Difficulty> difficulty) =>

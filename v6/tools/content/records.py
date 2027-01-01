@@ -2,7 +2,7 @@
 """The goals and the awards (after fort.py, factions.py, items.py, epithets.py):
 
     content/records/goal-families.json   the 15 subjects, and when each opens
-    content/records/goals.json           56 goals with 184 steps: what each waits for, and where its button leads
+    content/records/goals.json           56 goals with 186 steps: what each waits for, and where its button leads
     content/records/awards.json          the eight of a year
     content/text/en/records/...          their words
 
@@ -119,7 +119,7 @@ HAS_CAPTIVE, HAS_THRALL = said('PeopleHere', standing='captive'), said('PeopleHe
 
 # One for each step, in their order.
 STEPS = {
-    'q1': [said('SquadIsPlanned', isFull=False), said('SquadIsPlanned', isFull=True), told('SquadLeft'), told('QuestWon')],
+    'q1': [stands('work-yard'), stands('war-room'), said('SquadIsPlanned', isFull=False), said('SquadIsPlanned', isFull=True), told('SquadLeft'), told('QuestWon')],
     'q2': [told('CheckDone', tried__isPassed=True), said('WeakSpotWasHit'), stands('arsenal'), some_upgrades('special', **{'for': ['arsenal']}),
            [told('QuestEnded', walk__isWon=True, walk__squad={'some': {'item': THERE}})]],
     'q3': [bought('war-room/region-map'), won(difficulty='medium'), bought('war-room/scout-reports')],
@@ -180,7 +180,7 @@ STEPS = {
 
 UPGRADES_ARE_AT = 'fort'
 LEADS_TO = {
-    'q1': ['quests', 'squad', 'week', 'quests'], 'q2': ['quests', 'quests', 'build/arsenal', 'building/arsenal', 'squad'], 'q3': ['building/war-room', 'quests', 'building/war-room'],
+    'q1': ['build/work-yard', 'build/war-room', 'quests', 'squad', 'week', 'quests'], 'q2': ['quests', 'quests', 'build/arsenal', 'building/arsenal', 'squad'], 'q3': ['building/war-room', 'quests', 'building/war-room'],
     'q4': ['building/war-room', 'building/arsenal', 'quests', 'squad'], 'q5': ['building/war-room', 'quests', 'squad'], 'q6': ['build/infirmary', 'building/infirmary', 'items'],
     'q7': ['squad', 'squad'], 'q8': ['quests', 'building/torture-chamber'],
     's1': ['build/contracts-office', 'side-quests'], 's2': ['building/contracts-office', 'side-quests', 'side-quests', 'building/contracts-office'], 's3': ['building/contracts-office', 'side-quests', 'side-quests'],
@@ -237,8 +237,8 @@ def goals():
         words[names[short]] = {'name': name, **({'about': about} if about else {}), 'step': {row['name']: text for row, (text, _) in zip(made, steps)}}
         if how := {row['name']: how for row, (_, how) in zip(made, steps) if how}:
             words[names[short]]['how'] = how
-    if steps_in_all != 184:
-        stop(f'{steps_in_all} steps, not 184')
+    if steps_in_all != 186:
+        stop(f'{steps_in_all} steps, not 186')
     write_rows('records/goals.json', rows, expect=56)
     write_words('records/goals.json', words)
 

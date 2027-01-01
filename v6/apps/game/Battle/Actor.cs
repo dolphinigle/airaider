@@ -29,6 +29,7 @@ internal sealed partial class Actor : Node2D
     private readonly Bending _bending;
     private readonly Mover _mover;
     private Pose _pose = null!;
+    private IdAtFeet? _id;
     private float _spoken;
 
     /// <param name="sheet">"people/orc-man/cooking-2", "enemies/bandits-rogue-boss-a".</param>
@@ -132,6 +133,18 @@ internal sealed partial class Actor : Node2D
     public Vector2 Above => Position + _body.Position + new Vector2(_ahead, -_high);
     /// <summary>So far beside their home their bars stand.</summary>
     public float Ahead => _ahead;
+
+    /// <summary>Which sheet it is stands at their feet, for whoever finds a fault in it.</summary>
+    public bool HasId
+    {
+        set
+        {
+            if (value == (_id is not null)) return;
+            _id?.QueueFree();
+            _id = null;
+            if (value) AddChild(_id = new(_sheet[(_sheet.IndexOf('/') + 1)..]));
+        }
+    }
 
     public float White { set => _look.SetShaderParameter("white", value); }
     public Color Tint { set => _look.SetShaderParameter("tint", value); }

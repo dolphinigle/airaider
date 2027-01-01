@@ -226,6 +226,12 @@ internal sealed partial class OpenGame : Node
     internal void Go(Goes to)
     {
         if (_game is not { } game) return;
+        // Other pages lead there too, and know nothing of the lock on its menu.
+        if (_view?.Menus.FirstOrDefault(menu => menu.To == to) is { Opens: { } opens })
+        {
+            _toasts.Say(_kit, opens, Tone.Plain);
+            return;
+        }
         switch (to)
         {
             case Goes.Menu: Menu(); break;

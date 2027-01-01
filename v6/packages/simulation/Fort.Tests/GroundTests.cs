@@ -14,7 +14,15 @@ public sealed class GroundTests
         Assert.Equal([At(1, 1), At(0, 0), At(1, 0), At(2, 0), At(3, 0), At(4, 0)], game.Now.OpenPlaces());
         Assert.Equal([WarRoom, Dormitory, WorkYard, Gate, null, null], game.Now.OpenPlaces().Select(where => game.Now.BuildingAt(where)));
         Assert.All(game.Now.Buildings(), building => Assert.Equal(1, building.Tier));
-        Assert.Equal(game.Now.Defs<BuildingKind>().Where(kind => kind.FromStart).Select(kind => kind.Key).Order(), FromStart.Order());
+    }
+
+    [Fact]
+    public void WithTheDormitoryAloneItStandsBesideTheGateAndTheSamePlacesAreOpen()
+    {
+        TestGame game = Bare();
+        game.Do(change => change.Found([.. change.Now.Defs<BuildingKind>().Where(kind => kind.FromStart).Select(kind => kind.Key)]));
+        Assert.Equal([At(1, 1), At(0, 0), At(1, 0), At(2, 0), At(3, 0), At(4, 0)], game.Now.OpenPlaces());
+        Assert.Equal([null, null, Dormitory, Gate, null, null], game.Now.OpenPlaces().Select(where => game.Now.BuildingAt(where)));
     }
 
     [Fact]

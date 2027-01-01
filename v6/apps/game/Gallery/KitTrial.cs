@@ -36,7 +36,7 @@ internal sealed partial class KitTrial(Node on, KitTools kit, OpenThings open)
 
     private async Task All()
     {
-        foreach (Func<Task> part in new[] { Buttons, Lists, Tooltips, SavingAndLoading, PopupGoesBack, AGame, AQuest, AChosenQuest })
+        foreach (Func<Task> part in new[] { Buttons, Lists, Tooltips, SavingAndLoading, PopupGoesBack, AGame, Vacation, AQuest, AChosenQuest })
         {
             try { await part(); }
             catch (Exception broken)
@@ -56,6 +56,7 @@ internal sealed partial class KitTrial(Node on, KitTools kit, OpenThings open)
         string folder = Path.Combine(Path.GetTempPath(), "misfits-kit-game");
         if (Directory.Exists(folder)) Directory.Delete(folder, recursive: true);
         (Control ground, OpenGame game) = await Opened(folder);
+        await TheFirstTwo((FortPage)ground.FindChildren("*", owned: false).First(node => node is FortPage), game);
         await MovingPeople((FortPage)ground.FindChildren("*", owned: false).First(node => node is FortPage), game);
         await Building((FortPage)ground.FindChildren("*", owned: false).First(node => node is FortPage), game);
         await AllJobs((FortPage)ground.FindChildren("*", owned: false).First(node => node is FortPage), game);

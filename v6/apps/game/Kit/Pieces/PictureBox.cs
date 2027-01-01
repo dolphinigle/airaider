@@ -51,6 +51,7 @@ public partial class PictureBox : Control
         Rect2 from = new(_picture.Size * Part.Position + (whole - room) / 2, room);
         if (Fills) DrawTextureRectRegion(open, new(Vector2.Zero, Size), _picture.Piece(from));
         else DrawTextureRect(open, new((Size - whole * Scaling()) / 2, whole * Scaling()), false);
+        PictureId.Write(this, Key, Size);
     }
 
     private void Take()

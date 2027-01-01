@@ -132,7 +132,7 @@ Then the fort opens with the opening story over it.
 | Names | 24 ideas | `names/company.ts` |
 | Flags | 100 motifs, 100 emblems, 16 colours | assets `v6/flag` |
 
-**The start of the mercenary company** (`P.start`): 200 gold; 35 vegetables, 25 water, 30 wood, 10 clay; Gate, Dormitory, Work Yard, War Room; two companions.
+**The start of the mercenary company** (`P.start`): Gate and Dormitory (D-1103 point 4406); two companions; 200 gold, 35 vegetables, 25 water, 30 wood, 10 clay, **and what the Work Yard and the War Room cost** (*Claude's*: 28 gold and 7.36 wood now), which the player builds in the first week. So they are no poorer than when both stood from the start, which the balance was made for. Without a War Room no quest can be picked and the Quests menu is locked.
 
 **What a scenario may change** stands in full in new-company.md, "The scenario". It swaps things of equal worth and sets no number of balance (904). *(Claude's)* A scenario is a list of rows that take the place of the base's rows, nothing else; the check of the content then runs over the result.
 

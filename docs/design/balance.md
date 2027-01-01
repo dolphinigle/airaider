@@ -2226,7 +2226,7 @@ Wages, tiles, training, an injury's treatment and the minor numbers.
 | `WORK_XP` | 15 |
 | `WORK_XP_PER_LEVEL` | 0.05 |
 | `SKILL_XP_WORK` | 10 |
-| `START_BUILDINGS` | [Gate, Dormitory, Work Yard, War Room] |
+| `START_BUILDINGS` | [Gate, Dormitory, Work Yard, War Room]: in v6 the last two are built by the player in week 1, with what they cost on top of the opening stock (D-1103 point 4406), so the paper stays as it is |
 | `STARTERS` | 3 |
 | `START_WOOD` | 10 |
 | `ESCAPE_WEEKS` | 24 |

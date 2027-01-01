@@ -17,6 +17,8 @@ public sealed record Source(Line Says, bool WeWereThere)
     public Seq<Id<Unit>> BroughtBy { get; init; } = [];
     /// <summary>The one that looked for them. What only its own notice asks goes for them.</summary>
     public Key<BuildingKind>? Building { get; init; }
+    /// <summary>The key of the faction that gave it. Factions knows the finds and not they the factions.</summary>
+    public string? Giver { get; init; }
 }
 
 /// <summary>Something wanted under a cover.</summary>

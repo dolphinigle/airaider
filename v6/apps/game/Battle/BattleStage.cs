@@ -151,6 +151,7 @@ internal sealed partial class BattleStage : Control
     }
 
     public Actor this[Who who] => _actors[who];
+    public bool HasIds { set { foreach (Actor actor in _people.GetChildren().OfType<Actor>()) actor.HasId = value; } }
     public Vector2 Shake { set => _all.Position = value; }
 
     /// <summary>One looks at it from nearer, and it may shake.</summary>
