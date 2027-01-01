@@ -31,7 +31,7 @@ Written 1 January 2027 from the code of `v6/apps/game/Fort/Page`, `Kit/Pieces`, 
 | 23 | **Toggle plate** | Toggles layer, a building's toggles (`TogglePlate`, `ToggleCell`) | 76 x 104; 130 x 110 | both ways | `screens/toggles-layer-1` |
 | 24 | **Chain link**, seen from the front and from the side | the board "End the week" hangs from (`FortPage.Chains`) | 10 x 10, 4 x 10 | no | `screens/fort-1-busy` |
 | 25 | **The flag's mound and pole** | the middle of the building tree (`TreeFlag`) | 132 x 190 | no | `screens/build-2-building-tree` |
-| 26 | **Tick in a disc** | who gets a good, upgrades (`WhoGets.Ticked`, `UpgradeTile`) | 26, 30 | no | `screens/building-5-mess-hall` |
+| 26 | **Tick in a disc** | who gets a good, upgrades (`WhoGets.Ticked`, `UpgradeTile`) | 26, 30 | no | `screens/building-4-tavern` |
 | 27 | **Speech bubble** and its tail | the fort, the quest (`SpeechBubble`) | 80 to 420 wide, 44 to 130 high | both ways; the tail by itself | `screens/midquest-1-fight` |
 | 28 | **Chevron** up and down; a small arrow for the next cards | the row of people (`RowsButton`, `MoreButton`) | 22 x 11, 12 x 24 | no | `screens/fort-4-one-row` |
 
