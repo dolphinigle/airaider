@@ -1,0 +1,43 @@
+{
+ "southerner-man~dual-wield-5": {
+  "neighbour": "southerner-man~holy-5",
+  "style": "about 3.2 heads tall, built like the figures of input 3, with the face of a mature man in his late thirties: long face, small narrow eyes, a heavy square jaw dark with stubble, a long strong nose, lines from nose to mouth; thick necks, broad compact torsos, grown-up legs",
+  "end": "He is a mature man of thirty-eight in every picture, heavy-shouldered and deep-chested, stubble on jaw, chin and upper lip.",
+  "who": "Beach islander soldier of thirty-eight, thickset and hard-muscled with a deep chest, thick neck and broad shoulders, a square jaw with dark stubble, broad strong nose and heavy brows; cropped black hair, crooked canary-yellow forage cap, mint-green recruit's tunic tight over his chest, aubergine cuffs, two short spears",
+  "talk": "He holds an open handbook at arm's length and taps a line in it with one thick finger, heavy brows knitted, eyes narrowed.",
+  "sad": "He kneels on one knee, a half of his snapped spear in each big fist, brows drawn together, jaw set, crestfallen.",
+  "pick": 3
+ },
+ "elf-man~two-handed-graceful-5": {
+  "neighbour": "elf-man~athletics-6",
+  "style": "about 3.2 heads tall, built like the figures of input 3, with the face of a mature man in his late thirties: long face, small narrow eyes, a heavy square jaw dark with stubble, a long strong nose, lines from nose to mouth; thick necks, broad compact torsos, grown-up legs",
+  "end": "He is a mature man of thirty-eight in every picture, heavy-shouldered and deep-chested, stubble on jaw, chin and upper lip.",
+  "who": "elf swordsman of thirty-eight, athletic and hard-muscled with a deep chest, thick neck and broad shoulders, a square jaw with rust-brown stubble, strong nose and smile lines; weathered light brown skin, pointed ears, short rust-brown curls, wide periwinkle shawl, knee-length apricot tunic, slim curved two-handed sabre",
+  "sad": "He leans on his upright sabre with both big hands, brow furrowed, gazing aside with a heavy sigh.",
+  "leisure": "He sits broad and upright darning a thick wool sock, brows knitted, quietly absorbed.",
+  "angry": "He stands at full height, feet wide, and levels his sabre to the right with both hands, heavy brows drawn down hard, lips pressed shut in the stubble.",
+  "windup": "He coils away to the left beneath his swirling shawl, the sabre drawn back upright, jaw clenched.",
+  "talk": "He inclines his broad shoulders in a small bow, one palm raised in apology, the sabre resting in his other arm, a rueful closed-mouth smile.",
+  "pick": 3
+ },
+ "southerner-woman~thrall-natural-weapons-3": {
+  "neighbour": "southerner-woman~melee-natural-or-beast-5",
+  "style": "about 3.2 heads tall, built like the figures of input 3, with the face of a mature woman in her late thirties: long oval face, small narrow half-lidded eyes, defined cheekbones and jaw, a long strong nose, full lips, fine lines from nose to mouth; compact torsos with a full bust, a defined waist and wide hips, grown-up legs",
+  "end": "She is a mature woman of thirty-eight in every picture, full-figured and broad-shouldered, as tall as the other adults of the game.",
+  "who": "Beach islander woman of thirty-eight, full-busted and wide-hipped with a narrow waist and broad shoulders, high cheekbones, strong nose, full dark lips and heavy-lidded eyes; sun-tanned, waist-long straight blue-black hair, driftwood-grey sackcloth shift cinched at the waist by a rope belt, hemp cord on her right wrist, blue-green glowing hands and arms",
+  "sad": "She stands upright with level shoulders, one glowing hand laid over her brow, her mouth a hard, tired line.",
+  "leisure": "She stands with a fishing net slung over one broad shoulder, mending a knot of it by the glow of her fingertip, narrow eyes on the work, one corner of her mouth raised.",
+  "talk": "She holds out her corded right wrist, the other fist on her wide hip, one brow raised, admitting everything dryly.",
+  "idle": "She stands with her weight on one wide hip and holds one glowing arm high like a lighthouse, chin level, narrow eyes on the far horizon, lips closed.",
+  "pick": 3
+ },
+ "wolfkin-woman~crafting-6": {
+  "neighbour": "wolfkin-woman~athletics-6",
+  "style": "about 3.2 heads tall, built like the figures of input 3, with the face of a mature woman in her late thirties: long oval face, small narrow half-lidded eyes, defined cheekbones and jaw, a long strong nose, full lips, fine lines from nose to mouth; compact torsos with a full bust, a defined waist and wide hips, grown-up legs",
+  "end": "She is a mature woman of thirty-eight in every picture, full-figured and broad-shouldered, as tall as the other adults of the game.",
+  "who": "wolfkin woman of thirty-eight, full-busted and wide-hipped with a narrow belted waist, high cheekbones, strong nose, full red lips, eyeliner and heavy-lidded eyes; warm brown skin, curly strawberry-pink bob with a lemon band, upright wolf ears, bushy white-tipped tail, lemon-and-blue tabard",
+  "sad": "She stands tall with one hand on her hip, looking down at the snapped arrow in the other, mouth tight, ears low.",
+  "angry": "She stands with squared shoulders and yanks at the feathers glued to her fingers, teeth bared, tail bristling.",
+  "pick": 2
+ }
+}
