@@ -45,6 +45,7 @@ Two of one people do the ritual of their people; for two peoples the writer pick
 7. **What OpenAI refuses** as "sexual": bare bodies, spirits of light too; one lying full length on the other; a leg over the other's hip; licking skin; two under one cloth on a table. **What passes:** holding from behind with the other leaning back (bite, wrestling); side by side, tied together; dropped crosswise over the other; lips just above the skin. Refused: change what is shown, never only the words.
 8. **Arms and legs go wrong** where two bodies tangle. Say "each with exactly two arms and two legs", let cloth hide what is not needed, and have every limb counted and traced to its body before the designer sees it.
 9. **A small fault is mended in the same picture** (E-0553 `ritual_edit.sh`, one thing at a time; a small spot enlarged first, set back with `ritual_paste.py`). A bite has no teeth: a long muzzle sunk into the shoulder.
+10. **The god of war is no orc** (4303): a colossal, human-looking war god in bronze, crested helmet, burning eyes, torn red cloak.
 
 | People | Ritual | How the baby comes |
 |---|---|---|
@@ -56,7 +57,7 @@ Two of one people do the ritual of their people; for two peoples the writer pick
 | Wolfkin | **The love bite:** Wolfkin choose their mate with a bite. They chase each other naked through the forest under the full moon, and whoever is caught gets a love bite on the neck. | a great white wolf carries a basket with the baby to our gate. |
 | Catfolk | **The temple of the goddess of love:** They make love all night in the temple of the goddess of love, as an offering to her. In the morning they lie naked on top of each other, too tired to get up. | the priestess of the temple comes to our gate with the baby. |
 | Dragonkin | **The tribute to the dragon god:** The dragon god wants a tribute of gold. They come to his altar with nothing on but gold jewels, and he makes them lay down every single piece. | the dragon god flies down to our fort and lays the baby in their arms. |
-| Orc | **The wrestling match:** The orc god of war only gives a child to strong parents. So they wrestle naked, shining with oil, until neither can stand. By then it is no longer wrestling. | the god of war walks through our gate, with his great axe on one arm and the baby on the other. |
+| Orc | **The wrestling match:** The god of war only gives a child to strong parents. So they wrestle naked, shining with oil, until neither can stand. By then it is no longer wrestling. | the god of war walks through our gate, with his great axe on one arm and the baby on the other. |
 | *any couple* | **The mirror that goes on:** They undress and kiss in front of a magic mirror. When they stop, the two in the mirror go on. | the two in the mirror, dressed again, hand the baby out. |
 | *any couple* | **The shared dream:** They drink dream tea and lie down skin to skin, and spend the night in the same hot dream. | both dream of a crying baby. They wake up, and it is real. |
 | *any couple* | **The phoenix fire:** They dance half naked around the fire of a phoenix, and jump through the flames hand in hand. | the phoenix rises, and the baby lies in its warm feathers. |

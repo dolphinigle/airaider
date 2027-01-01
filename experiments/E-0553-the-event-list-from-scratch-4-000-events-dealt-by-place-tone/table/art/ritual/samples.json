@@ -58,7 +58,7 @@
   "ritual": "The wrestling match",
   "hot": 1,
   "title": "No Longer Wrestling",
-  "text": "{A}, an orc, and his husband {B}, an elf, asked the orc god of war for a child. He only gives one to strong parents, so they wrestled in loincloths, shining with oil, until neither could stand. By then it was no longer wrestling, and the god was pleased.",
+  "text": "{A}, an orc, and his husband {B}, an elf, asked the god of war for a child. He only gives one to strong parents, so they wrestled in loincloths, shining with oil, until neither could stand. By then it was no longer wrestling, and the god was pleased.",
   "scene": "A torchlit sand ring at night before the stone statue of a war god. The match has ended on the ground. The orc sits on the sand and holds his husband from behind in a tight wrestling lock, one huge arm across his chest. The elf lies back against him, his long body stretched out across the picture, back arched, one knee up, his heels dug into the sand, one hand gripping the orc's thick forearm. He is beaten and loves it: head thrown back on the orc's shoulder, mouth open, panting. The orc presses his cheek to his husband's neck, grinning, breathing hard. Their skin streams with oil and sweat, sand sticks to it, every muscle stands out. Both wear leather loincloths and wrist wraps. Two men, each with exactly two arms and two legs.",
   "people": [
    [
@@ -276,7 +276,7 @@
  {
   "id": "s9h-birth",
   "kind": "birth",
-  "scene": "The yard of a fort in the morning. The god of war, a giant old orc twice as tall as everybody, in worn bronze armour, kneels on one knee, his enormous axe laid over his shoulder. On his other forearm lies a tiny wrapped bundle, a baby. He holds it close, a tear on his cheek, and does not want to give it back. Before him stand the two husbands: one holds out both arms for the baby and asks him kindly, the other laughs and wipes his own eyes, his hand on his husband's back. The little bundle is the middle of the picture.",
+  "scene": "The yard of a fort in the morning. The god of war has come: a colossal, majestic war god, not an orc, a human-looking titan three times as tall as the two husbands, with bronze skin, old battle scars, eyes that burn like embers, a dark beard, a bronze helmet with a tall red crest, a bronze breastplate and a long torn red cloak; faint fire and sparks drift around his shoulders. He has gone down on one knee, his enormous double axe laid on the ground beside him. In the very middle of the picture, large and clearly seen, he cradles a small newborn baby against his breastplate in both huge hands: a round, snugly wrapped white bundle with a little hood, its face turned to his chest. He looks down at it, completely melted, a big tear on his cheek, and bends his shoulders around it, because he does not want to give it back. Before him stand the two orc husbands, small beside him: one holds out both arms for the baby and asks him kindly, the other laughs and wipes his own eyes.",
   "people": [
    [
     "the first husband",
@@ -295,10 +295,10 @@
   ],
   "mood": "funny, deeply touched",
   "hour": "fresh morning, warm sunlight",
-  "view": "from the side, the kneeling giant and the two fathers face to face",
-  "others": "Besides them only the god of war, a green-skinned giant with big tusks and a grey mane, is in front; a few mercenaries watch from far behind.",
+  "view": "from the side and a little below, the god huge, the baby in the middle, the two fathers face to face with him",
+  "others": "Besides them only the god of war, a human-looking titan with no tusks and no green skin, is in front; a few small mercenaries watch in awe from far behind.",
   "title": "The God Would Not Let Go",
-  "text": "The orc god of war walked through our gate today, with an axe on one arm and {C}, the newborn son of {A} and {B}, on the other. He did not want to give him back. He had to be asked three times, and then he sniffed loudly.",
+  "text": "The god of war walked through our gate today, with an axe on one arm and {C}, the newborn son of {A} and {B}, on the other. He did not want to give him back. He had to be asked three times, and then he sniffed loudly.",
   "hot": 0
  },
  {
@@ -327,6 +327,34 @@
   "others": "Besides them only the nurse, a grown western woman in her fifties, and a coachman seen from behind are in the picture.",
   "title": "Three Kisses for the Road",
   "text": "{A} gave her daughter one kiss for the road. {B} gave her two, so {A} had to go back. {C} is one today, and our fort is attacked far too often for such a little girl. She will grow up in a secret garden where time flies. In a few years a grown woman will come home to her mothers.",
+  "hot": 0
+ },
+ {
+  "id": "s9h-birth-b",
+  "kind": "birth",
+  "scene": "The yard of a fort in the morning. The god of war has come: a colossal, majestic war god, not an orc, a human-looking titan three times as tall as the two husbands, with bronze skin, old battle scars, eyes that burn like embers, a dark beard, a bronze helmet with a tall red crest, a bronze breastplate and a long torn red cloak; faint fire and sparks drift around his shoulders. He has gone down on one knee, his enormous double axe laid on the ground beside him. In the very middle of the picture, large and clearly seen, he cradles a small newborn baby against his breastplate in both huge hands: a round, snugly wrapped white bundle with a little hood, its face turned to his chest. He looks down at it, completely melted, a big tear on his cheek, and bends his shoulders around it, because he does not want to give it back. Before him stand the two orc husbands, small beside him: one holds out both arms for the baby and asks him kindly, the other laughs and wipes his own eyes.",
+  "people": [
+   [
+    "the first husband",
+    "orc",
+    "man",
+    "bara",
+    "long black hair in a topknot"
+   ],
+   [
+    "the second husband",
+    "orc",
+    "man",
+    "bear",
+    "a short beard, a shaved head"
+   ]
+  ],
+  "mood": "funny, deeply touched",
+  "hour": "fresh morning, warm sunlight",
+  "view": "from the side and a little below, the god huge, the baby in the middle, the two fathers face to face with him",
+  "others": "Besides them only the god of war, a human-looking titan with no tusks and no green skin, is in front; a few small mercenaries watch in awe from far behind.",
+  "title": "The God Would Not Let Go",
+  "text": "The god of war walked through our gate today, with an axe on one arm and {C}, the newborn son of {A} and {B}, on the other. He did not want to give him back. He had to be asked three times, and then he sniffed loudly.",
   "hot": 0
  }
 ]
