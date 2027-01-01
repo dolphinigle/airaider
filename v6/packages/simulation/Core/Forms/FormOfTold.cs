@@ -5,8 +5,9 @@ using System.Text.Json.Serialization;
 namespace Misfits.Core;
 
 /// <summary>
-/// {"Told": {"fact": "CheckDone", "unit": "A", "passed": true, "foes": {"atLeast": 3}}}. The other names are the fact's own fields: one that it
-/// doesn't have, or a value it could never have, is an error.
+/// {"Told": {"fact": "CheckDone", "unit": "A", "tried.isPassed": true, "foes": {"atLeast": 3}}}. The other names are the fact's own fields, or what lies in
+/// them: one that it doesn't have, or a value it could never have, is an error. {"isThere": false} asks for none, {"isA": "AsksGoods"} for its kind,
+/// and {"some": {"star": {"atLeast": 5}}} whether one of a list is so.
 /// </summary>
 internal sealed class FormOfTold(Registry all) : JsonConverter<Told>
 {
@@ -25,34 +26,68 @@ internal sealed class FormOfTold(Registry all) : JsonConverter<Told>
     {
         writer.WriteStartObject();
         writer.WriteString(FactName, value.Fact);
-        foreach (FieldRule rule in value.Fields)
+        WriteRules(writer, value.Fields, options);
+        writer.WriteEndObject();
+    }
+
+    private static void WriteRules(Utf8JsonWriter writer, Seq<FieldRule> rules, JsonSerializerOptions options)
+    {
+        foreach (FieldRule rule in rules)
         {
-            writer.WritePropertyName(NameOf(rule.Field));
-            if (rule.Is is Comparison.AtLeast or Comparison.AtMost)
+            writer.WritePropertyName(string.Join('.', rule.Field.Split('.').Select(NameOf)));
+            if (rule.Is is not (Comparison.Same or Comparison.StandsAt))
             {
                 writer.WriteStartObject();
                 writer.WritePropertyName(NameOf(rule.Is.ToString()));
-                JsonSerializer.Serialize(writer, rule.Value, options);
+                WriteAsked(writer, rule.Value, options);
                 writer.WriteEndObject();
             }
             else JsonSerializer.Serialize(writer, rule.Value, options);
         }
-        writer.WriteEndObject();
     }
 
+    private static void WriteAsked(Utf8JsonWriter writer, object asked, JsonSerializerOptions options)
+    {
+        if (asked is Type kind) writer.WriteStringValue(kind.Name);
+        else if (asked is Seq<FieldRule> ofOne)
+        {
+            writer.WriteStartObject();
+            WriteRules(writer, ofOne, options);
+            writer.WriteEndObject();
+        }
+        else JsonSerializer.Serialize(writer, asked, options);
+    }
+
+    /// <param name="fact">Or what lies in a list of it.</param>
     private FieldRule RuleOf(Type fact, JsonProperty written, JsonSerializerOptions options)
     {
-        PropertyInfo field = fact.GetProperties().FirstOrDefault(property => NameOf(property.Name) == written.Name)
-            ?? throw new JsonException($"The fact {fact.Name} has no field '{written.Name}'.");
-        Type type = Nullable.GetUnderlyingType(field.PropertyType) ?? field.PropertyType;
-        if (written.Value.ValueKind == JsonValueKind.String && all.RoleNamed(type, written.Value.GetString()!) is { } role) return new(field.Name, Comparison.StandsAt, role);
+        List<string> path = [];
+        Type type = fact;
+        foreach (string name in written.Name.Split('.'))
+        {
+            PropertyInfo field = type.GetProperties().FirstOrDefault(property => NameOf(property.Name) == name) ?? throw new JsonException($"{fact.Name} has no field '{written.Name}'.");
+            path.Add(field.Name);
+            type = Nullable.GetUnderlyingType(field.PropertyType) ?? field.PropertyType;
+        }
+        string whole = string.Join('.', path);
+        if (written.Value.ValueKind == JsonValueKind.String && all.RoleNamed(type, written.Value.GetString()!) is { } role) return new(whole, Comparison.StandsAt, role);
         if (written.Value.ValueKind == JsonValueKind.Object && written.Value.EnumerateObject().ToArray() is [var only])
         {
-            if (only.Name == NameOf(nameof(Comparison.AtLeast))) return new(field.Name, Comparison.AtLeast, only.Value.Deserialize(type, options)!);
-            if (only.Name == NameOf(nameof(Comparison.AtMost))) return new(field.Name, Comparison.AtMost, only.Value.Deserialize(type, options)!);
+            if (only.Name == NameOf(nameof(Comparison.AtLeast))) return new(whole, Comparison.AtLeast, only.Value.Deserialize(type, options)!);
+            if (only.Name == NameOf(nameof(Comparison.AtMost))) return new(whole, Comparison.AtMost, only.Value.Deserialize(type, options)!);
+            if (only.Name == NameOf(nameof(Comparison.IsThere))) return new(whole, Comparison.IsThere, only.Value.GetBoolean());
+            if (only.Name == NameOf(nameof(Comparison.IsA))) return new(whole, Comparison.IsA, KindOf(type, only.Value.GetString()!));
+            if (only.Name == NameOf(nameof(Comparison.Some))) return new(whole, Comparison.Some, only.Value.EnumerateObject().Select(one => OfOne(RuleOf(OneOf(type), one, options))).ToSeq());
         }
-        return new(field.Name, Comparison.Same, written.Value.Deserialize(type, options)!);
+        return new(whole, Comparison.Same, written.Value.Deserialize(type, options)!);
     }
+
+    private static FieldRule OfOne(FieldRule rule) => rule.Is != Comparison.StandsAt ? rule : throw new JsonException("Nobody can be found in a list: a role stands only for one field.");
+
+    private static Type OneOf(Type list) => list.GetInterfaces().FirstOrDefault(one => one.IsGenericType && one.GetGenericTypeDefinition() == typeof(IEnumerable<>))?.GetGenericArguments()[0]
+        ?? throw new JsonException($"{list.Name} is no list, so there is no one of them.");
+
+    private Type KindOf(Type type, string name) => all.KindNamed(name) is { } kind && kind.IsAssignableTo(type) ? kind : throw new JsonException($"There is no {type.Name} called '{name}'.");
 
     private static string NameOf(string field) => JsonNamingPolicy.CamelCase.ConvertName(field);
 }

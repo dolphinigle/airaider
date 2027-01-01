@@ -16,6 +16,9 @@ public sealed record UnitCame(Key<Faction> Faction, Id<Find> Find, bool WithEven
 
 public sealed record BlueprintCame(Key<Faction> Faction, Teaches What, bool WithEvent) : Fact;
 
+/// <summary>We won a quest for one side of their conflict.</summary>
+public sealed record SideTaken(Key<Faction> For, Id<Relation> In) : Fact;
+
 /// <summary>They like us too little to ask anything of us.</summary>
 public sealed record WorkStopped(Key<Faction> Faction) : Fact;
 

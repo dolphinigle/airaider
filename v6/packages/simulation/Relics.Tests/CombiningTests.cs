@@ -22,6 +22,9 @@ public sealed class CombiningTests
         RelicsCombined combined = Assert.Single(_game.Do(RelicsModule.Combine).OfType<RelicsCombined>());
         Relic made = _game.Now.Relic(combined.New);
         Assert.True(made.IsOpened);
+        Assert.True(_game.Now.Holds([new OwnsRelic { Star = Star.Of(3) }], Cast.Nobody));
+        Assert.False(_game.Now.Holds([new OwnsRelic { Star = Star.Of(4) }], Cast.Nobody));
+        Assert.False(_game.Now.Holds([new OwnsRelic { Value = 5 }], Cast.Nobody));
         Assert.Equal(Star.Of(3), made.Star);
         Assert.InRange(made.Value, Amount.Of(200), Amount.Of(500));
         Assert.Subset(new HashSet<OwnEffect> { new(new("lore"), Star.Of(2)), new(new("hp"), Star.Of(2)) }, made.Effects.ToHashSet());

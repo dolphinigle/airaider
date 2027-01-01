@@ -13,7 +13,7 @@ import json
 import re
 
 from big_words import write_big
-from rows import CONTENT, HERE, experiment, key, stop, write_rows, write_words
+from rows import CONTENT, HERE, decorations_won_by, experiment, key, stop, write_rows, write_words
 
 DOCUMENT = (HERE.parents[2] / 'docs' / 'design' / 'epithets.md').read_text()
 NAMES = experiment('E-0714') / 'final'
@@ -127,6 +127,11 @@ def key_of(name):
     return 'twenty-years' if name.startswith('(') else 'master' if name == MASTER else key(name.replace('’', '').replace(',', ''))
 
 
+def achievement(name):
+    """The decorations name two kinds of them otherwise."""
+    return f'master-of-{key(name.removeprefix(f"{MASTER}: "))}' if name.startswith(MASTER) else 'twenty-years' if name == 'Twenty years of service' else key_of(name)
+
+
 def group_of(name):
     return 'againstTheirNature' if name in NATURE else 'skills' if name in SKILL_DEEDS else 'lifeAtTheFort' if name in AT_THE_FORT else 'quests'
 
@@ -141,9 +146,10 @@ def tables():
 
 def write_epithets():
     rows, words, left = [], {}, set(DEEDS)
+    wins = {achievement(name): decoration for name, decoration in decorations_won_by('achievement').items()}
 
     def add(epithet, name, deed, also_true, **fields):
-        rows.append({'key': epithet, 'order': len(rows) + 1, **fields})
+        rows.append({'key': epithet, 'order': len(rows) + 1, **fields, 'wins': wins.pop(epithet)})
         words[epithet] = {'name': name[0].upper() + name[1:], 'deed': deed, 'also-true': also_true}
 
     for heading, table in tables():
@@ -167,6 +173,8 @@ def write_epithets():
                 left.remove(name)
                 add(key_of(name), TITLES.get(name, name), deed, also_true, group=group_of(name), when=DEEDS[name], **only, **several, **by,
                     **({'sumsUpWho': True} if name.startswith('(') else {}))
+    if wins:
+        stop(f'decorations for epithets that are not there: {wins}')
     if left:
         stop(f'the document has no {sorted(left)}')
     write_rows('epithets/epithets.json', rows, expect=107, may_be_empty=('NoBattleItem',))

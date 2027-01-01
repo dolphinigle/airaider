@@ -5,6 +5,9 @@ namespace Misfits.Work;
 
 public sealed record ManpowerAtLeast(Amount Limit) : Condition;
 
+/// <summary>The people who have work take so much of it.</summary>
+public sealed record ManpowerIsUsed(Amount AtLeast) : Condition;
+
 /// <summary>How many can be at work at once. Too many people never keep anybody from joining, only the week from ending.</summary>
 public static class Manpower
 {

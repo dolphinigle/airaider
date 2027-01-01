@@ -8,6 +8,7 @@ namespace Misfits.Fort.Tests;
 
 public sealed class UpgradingTests
 {
+    private static readonly SomeUpgrades Toggles = new([UpgradeGroup.WorkToggle]);
     private static readonly Key<UpgradeKind> Manure = new("farm/manure-cart"), WeedKiller = new("farm/weed-killer"), Fine = new("farm/supplies-3"), Lavish = new("farm/supplies-4"), Grain = new("farm/grain"),
         Farmer = new("farm/seat-farmer"), Vaults = new("warehouse/hundred-lock-vault");
 
@@ -100,6 +101,23 @@ public sealed class UpgradingTests
     }
 
     [Fact]
+    public void UpgradesAreCountedByWhatTheyAreFor()
+    {
+        TestGame game = Rich().With(Farm, 3);
+        Assert.False(Holds(Toggles));
+        game.Must(new BuyUpgrade(Manure));
+        Assert.True(Holds(Toggles));
+        Assert.True(Holds(Toggles with { For = [Farm] }));
+        Assert.False(Holds(Toggles with { For = [Tavern] }));
+        Assert.False(Holds(Toggles with { AtLeast = 2 }));
+        Assert.False(Holds(new SomeUpgrades([UpgradeGroup.Supplies])));
+        game.Must(new BuyUpgrade(Fine));
+        Assert.True(Holds(new SomeUpgrades([UpgradeGroup.WorkToggle, UpgradeGroup.Supplies]) { AtLeast = 2, InOneBuilding = true }));
+
+        bool Holds(SomeUpgrades asked) => game.Now.Holds([asked], Cast.Nobody);
+    }
+
+    [Fact]
     public void AnUpgradeNeedsItsTier()
     {
         TestGame game = Rich().With(Farm, 1);
@@ -114,7 +132,9 @@ public sealed class UpgradingTests
         TestGame game = Rich().With(Farm, 1);
         Job farmer = game.Now.Def(Farm).Jobs[0];
         Assert.Equal(1, game.Now.Seats(Farm, farmer));
+        Assert.False(game.Now.Holds([new RoomForWorkers(2)], Cast.Nobody));
         for (int seat = 2; seat <= 4; seat++) game.Must(new BuyUpgrade(Farmer));
+        Assert.True(game.Now.Holds([new RoomForWorkers(4)], Cast.Nobody));
         Assert.Equal("fort/needs-tier", game.Refused(new BuyUpgrade(Farmer)));
         game.Must(new RaiseTier(Farm));
         game.PaysExactly(new BuyUpgrade(Farmer), ("gold", 52), ("planks", 13.68));

@@ -50,7 +50,7 @@ All free, at once, only while planning.
 | `PriceOf(relic)` | Trade |
 | `RelicOf(unit)`, a relic's `Holder` | all above |
 
-**Uses** for Items' language: `RerollsRelic`, `ExaltsRelic`, pointed `AtRelic`. (A relic is gained through Finds' `AddCovered`.) **Conditions:** `HoldsThing` (a relic of a hidden tag, such as "a sword"; made for events, 2601, though none asks for it yet); `EffectHelpsHolder` (this effect helps the job, the skill or the fighting its holder does; Epithets asks it, and it comes with Epithets, when what it asks exactly is known).
+**Uses** for Items' language: `RerollsRelic`, `ExaltsRelic`, pointed `AtRelic`. (A relic is gained through Finds' `AddCovered`.) **Conditions:** `HoldsThing` (a relic of a hidden tag, such as "a sword"; made for events, 2601, though none asks for it yet); `OwnsRelic` (one of so many stars, or whose Value shows so many; for the goals); `EffectHelpsHolder` (this effect helps the job, the skill or the fighting its holder does; Epithets asks it, and it comes with Epithets, when what it asks exactly is known).
 
 ## 5. Facts
 

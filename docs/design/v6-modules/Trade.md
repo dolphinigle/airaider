@@ -67,7 +67,7 @@ Trade forbids for whoever or whatever is promised: dismissing, letting go, conve
 | `GoodsBought` | the goods, gold |
 | `SideQuestCame` | its id |
 | `SideQuestLapsed`, `SideQuestTurnedDown` | the side quest |
-| `SideQuestDone` | the side quest as it stood (what was asked, who went, who asked), gold, and the relic that went. One fact for all four kinds *(Claude's)*. The first 5★ captive handed over is news of its own (3509): Records sees it here |
+| `SideQuestDone` | the side quest as it stood (what was asked, who went, who asked), gold, and the relic that went. One fact for all four kinds *(Claude's)*. The first 5★ captive handed over is news of its own (3509): Records sees it here. **Condition** said of it, for a goal: `DeliveredGoods` (goods of such a tier) |
 | `CaptiveSold` | captive, gold |
 | `MarketShutsSoon`, `MarketOpens` | said 3 weeks ahead; said when it opens |
 

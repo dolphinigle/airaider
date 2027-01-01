@@ -3,6 +3,14 @@ using Misfits.Units;
 
 namespace Misfits.Relics;
 
+/// <summary>Worn or in the stock.</summary>
+public sealed record OwnsRelic : Condition
+{
+    public Star Star { get; init; } = Star.Of(1);
+    /// <summary>So many stars its Value shows.</summary>
+    public int Value { get; init; } = 1;
+}
+
 /// <summary>Things somebody carries that make them better at something.</summary>
 public sealed class RelicsModule : Module
 {
@@ -30,6 +38,7 @@ public sealed class RelicsModule : Module
         to.GivesTo<OneUnit>(Giving.Gives);
         to.Condition<RelicSuits>(Giving.Suits);
         to.Condition<HoldsThing>((reading, asked, cast) => reading.RelicOf(cast.Who(asked.Who)) is { } relic && reading.Def(relic.Thing).Tag == asked.Tag);
+        to.Condition<OwnsRelic>((reading, asked, _) => reading.Of(RelicState.Relics.Table).Values.Any(relic => relic.IsOpened && relic.Star >= asked.Star && reading.ValueStarOf(relic.Value) >= asked.Value));
         to.Fact<RelicGained>();
         to.Fact<RelicGiven>();
         to.Fact<RelicTakenOff>();

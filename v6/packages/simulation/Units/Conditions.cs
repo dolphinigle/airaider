@@ -56,6 +56,8 @@ public sealed record PeopleHere : Condition
     public Standing? Standing { get; init; }
     public Key<People>? People { get; init; }
     public Key<Skill>? Skill { get; init; }
+    /// <summary>Of this level or a higher one.</summary>
+    public int Level { get; init; } = 1;
     public int AtLeast { get; init; } = 1;
 }
 
@@ -88,5 +90,6 @@ internal static class Asking
     private static bool Fits(Reading reading, PeopleHere asked, Id<Unit> unit) => reading.Unit(unit) is var who
         && (asked.Standing is null || asked.Standing == who.Standing)
         && (asked.People is null || asked.People == who.People)
+        && reading.LevelOf(unit) >= asked.Level
         && (asked.Skill is not { } skill || reading.SkillsOf(unit).ContainsKey(skill));
 }

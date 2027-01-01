@@ -13,6 +13,18 @@ public sealed record QuestWas : Condition
     public bool? AtHome { get; init; }
 }
 
+/// <summary>Nobody of the squad has a wound that they didn't leave with.</summary>
+public sealed record NobodyWasHurt : Condition;
+
+/// <summary>One of them had the battle item against what made the foes of this quest hard.</summary>
+public sealed record HadTheRightItem : Condition;
+
+/// <summary>What was told is a fight in which a foe was hit where it is weak.</summary>
+public sealed record WeakSpotWasHit : Condition;
+
+/// <summary>A quest on the board asks for a skill.</summary>
+public sealed record QuestAsksForSkill : Condition;
+
 public sealed record QuestWasAt(Key<Place> Place) : Condition;
 
 public sealed record QuestWasAgainst(Key<EnemyKind> Enemy) : Condition;
@@ -31,6 +43,11 @@ internal static class WalkConditions
     {
         to.Condition<QuestWas>((reading, asked, _) => reading.WalkNow() is { End: not null } walk && (asked.Won ?? walk.IsWon) == walk.IsWon
             && (asked.Difficulty ?? walk.Quest.Difficulty) == walk.Quest.Difficulty && (asked.AtHome is not { } atHome || atHome == (walk.Quest.Origin == Origin.AtHome)));
+        to.Condition<NobodyWasHurt>((reading, _, _) => reading.WalkNow() is { } walk && walk.Squad.All(walker => reading.WoundsOf(walker.Unit).All(walker.Wounds.Contains)));
+        to.Condition<HadTheRightItem>((reading, _, _) => reading.WalkNow() is { Fights.Count: > 0 } walk
+            && walk.Squad.Any(walker => walker.Item is { } item && reading.Def(item).Does.OfType<Answers>().Any(answer => walk.Quest.Mods.Contains(answer.Mod))));
+        to.Condition<WeakSpotWasHit>((_, _, cast) => cast.Told is FightEnded ended && ended.Record.Blows.SelectMany(StruckBy).Any(struck => struck.Match == Match.Weak));
+        to.Condition<QuestAsksForSkill>((reading, _, _) => reading.Board().Any(quest => quest.Rooms.Any(room => room is CheckRoom)));
         // A fight at home was at no place of the map, whosever things lay about.
         to.Condition<QuestWasAt>((reading, asked, _) => reading.WalkNow()?.Quest is { Origin: not Origin.AtHome } quest && quest.Place == asked.Place);
         to.Condition<QuestWasAgainst>((reading, asked, _) => reading.WalkNow()?.Quest is { } quest && reading.EnemyOf(quest) == asked.Enemy);
@@ -38,4 +55,6 @@ internal static class WalkConditions
         to.Condition<WasInSquad>((reading, asked, cast) => reading.WalkNow()?.Has(cast.Who(asked.Who)) == true);
         to.Condition<FellOnQuest>((reading, asked, cast) => reading.WalkNow()?.Fights.Any(fight => fight.Squad.Any(one => one.Unit == cast.Who(asked.Who) && one.Fell is not null)) == true);
     }
+
+    private static Seq<Struck> StruckBy(Blow blow) => blow switch { Acted acted => acted.Struck, BombThrown bomb => bomb.Struck, _ => [] };
 }

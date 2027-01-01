@@ -29,6 +29,12 @@ def experiment(number):
     return found[0] if len(found) == 1 else stop(f'{number} is no folder, or several')
 
 
+def decorations_won_by(kind):
+    """The name of each goal, or achievement, and the decoration it wins."""
+    of_assets = json.loads((REPO.parent / 'assets' / 'v6/decorations/decorations.json').read_text())
+    return {one['from']['name']: name for name, one in of_assets.items() if one['from']['kind'] == kind}
+
+
 def v5():
     """What v5 said of itself, with the paper's numbers in it (v5/README.md)."""
     return json.loads((HERE / 'v5' / 'lists.json').read_text())

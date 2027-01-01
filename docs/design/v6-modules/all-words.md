@@ -200,6 +200,7 @@ Fight tells none: Quests tells `FightEnded` with its record. The playback of the
 | Factions | `FirstReady`, `RelationBrews`, `RelationDue`, `RelationOver` | Events |
 | Factions | `RelationBegan` | Trade |
 | Factions | `BlueprintCame` | Prestige, Records |
+| Factions | `SideTaken` | Records |
 | Factions | `StepReached`, `GiftCame`, `UnitCame`, `WorkStopped`, `InDebtAgain`, `DebtSettled` | Records |
 | Trade | `SideQuestDone` | Epithets, Records |
 | Trade | `GoodsBought`, `CaptiveSold` | Records |
@@ -294,6 +295,14 @@ A squad's friend, rival, leader and odd-quest factors are no `Stat`: Quests hand
 |---|---|---|
 | Core | `Told` | Epithets, Records |
 | Core | `AnyOf`, `Not` | Fort, Records, Events; any |
+| Fort | `SomeStand`, `RoomForWorkers`, `SomeUpgrades`, `AnUpgradeHoldsPrestige`, `PrestigeIsShort` | goals |
+| Work | `SomebodyWorksIn`, `SkillIsMissing`, `ManpowerIsUsed`, `MadeGoodOfTier`, `MadeGoodOutOfAnother` | goals |
+| Needs | `NeedsServed`, `SomeGoodIsOff` | goals |
+| Relics | `OwnsRelic` | goals |
+| Quests | `NobodyWasHurt`, `HadTheRightItem`, `WeakSpotWasHit`, `QuestAsksForSkill` | goals |
+| Factions | `SomebodyLikesUs`, `FactionsAreAtOdds` | goals |
+| Trade | `DeliveredGoods` | goals |
+| Records | `FoodLastsTheWinter`, `NobodyHungryAllWinter`, `NotYet` | goals |
 | Calendar | `SeasonIs` | Work, Events |
 | Calendar | `FirstWeekOfYear` | Events, Records |
 | Stock | `RunsLow` | Events |

@@ -1,4 +1,5 @@
 using Misfits.Core;
+using Misfits.Fort;
 using Misfits.Units;
 
 namespace Misfits.Epithets;
@@ -40,6 +41,8 @@ public sealed record Epithet(Key<Epithet> Key, int Order, DeedGroup Group, Seq<C
     public Key<Skill>? Skill { get; init; }
     /// <summary>Where the names of several lie together. None: it has its own.</summary>
     public string? NamesOf { get; init; }
+    /// <summary>What the first of a player's whole life wins them for the fort.</summary>
+    public Key<Decoration>? Wins { get; init; }
     /// <summary>It says who they are, so nobody is told the deed when they name it.</summary>
     public bool SumsUpWho { get; init; }
 

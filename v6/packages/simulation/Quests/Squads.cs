@@ -5,7 +5,11 @@ using Misfits.Work;
 namespace Misfits.Quests;
 
 /// <summary>A quest is picked; or besides, the squad is full, so that it will leave.</summary>
-public sealed record SquadIsPlanned(bool IsFull) : Condition;
+public sealed record SquadIsPlanned(bool IsFull) : Condition
+{
+    /// <summary>They come to us.</summary>
+    public bool? AtHome { get; init; }
+}
 
 /// <summary>Who goes this week. Until the week ends everything can be changed.</summary>
 public static class Squads
@@ -60,7 +64,7 @@ public static class Squads
         to.Offer<Id<Quest>>((_, quest) => [new PickQuest(quest)]);
         to.Offer<Id<Unit>>((reading, unit) => reading.PlannedQuest() is not { } quest || !reading.IsOfTheCompany(unit) ? []
             : reading.PlanNow().Has(unit) ? [new TakeFromSquad(unit)] : [new PutInSquad(unit, Math.Min(reading.PlanNow().Squad.Count + 1, quest.Size))]);
-        to.Condition<SquadIsPlanned>((reading, asked, _) => asked.IsFull ? reading.IsSquadReady() : reading.PlannedQuest() is not null);
+        to.Condition<SquadIsPlanned>((reading, asked, _) => reading.PlannedQuest() is { } quest && (asked.AtHome is not { } atHome || atHome == (quest.Origin == Origin.AtHome)) && (!asked.IsFull || reading.IsSquadReady()));
         to.Hear<UnitLeft>((change, left) => change.StaysHome(left.Unit));
         to.Hear<LaidUp>((change, laidUp) => change.StaysHome(laidUp.Unit));
         to.Hear<StandingChanged>((change, changed) =>

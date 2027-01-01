@@ -314,16 +314,17 @@ Words: "Raised Their Voice"; "A calm person passed an Intimidation check on a Ni
 ### A goal
 
 ```json
-{"key": "q6", "family": "q", "after": ["p1"], "hard": false, "inOrder": false, "appears": {"Told": {"fact": "Wounded"}},
- "steps": [{"when": {"BuildingStands": {"building": "infirmary"}}, "leadsTo": "build/morale"},
-           {"when": {"Told": {"fact": "Healed", "by": "infirmary"}}, "leadsTo": "building/infirmary"},
-           {"when": {"Told": {"fact": "Healed", "by": "potion"}}, "leadsTo": …}]}
+{"key": "healing-wounds", "order": 6, "family": "quests", "after": ["introduction-to-fame"], "appears": [{"Told": {"fact": "Wounded"}}], "hiddenUntilThen": true,
+ "hasAbout": true, "wins": "pot-of-lavender",
+ "steps": [{"name": "build-the-infirmary", "when": [{"BuildingStands": {"building": "infirmary"}}], "leadsTo": "build/infirmary", "isExplained": true},
+           {"name": "heal-an-injury-in-the-infirmary", "when": [{"Told": {"fact": "Treated"}}], "leadsTo": "building/infirmary"},
+           {"name": "heal-an-injury-with-a-healing-potion", "when": [{"Told": {"fact": "ItemUsed", "item.kind": "healing-potion"}}], "leadsTo": "items"}]}
 ```
 
 - Words: name, one plain line, each step and its explanation ("Build the Mess Hall, Taproom and Wash House first.").
 - **q4 step 2, "Buy Bombs, Scrolls, Coatings or Blessings", needs "one of these": Core's words `AnyOf` and `Not`** (`{"AnyOf": {"these": […]}}`, `{"Not": {"that": {…}}}`)**,** beside `Told`; a plain list means all of them.
-- **`Healed` says by what:** a bed in the Infirmary, or an item ([Units.md](v6-modules/Units.md) part 5).
-- When a goal is unlocked and appears stands only in words, in [goals.md](goals.md).
+- **What made it done:** [Records.md](v6-modules/Records.md) part 9 (names of steps, when a step is asked, what is hidden).
+- When a goal is unlocked and appears: `after`, `appears`, `hiddenUntilThen`; of a family `opensWhen`. Written by hand from [goals.md](goals.md).
 - **p4, "A great name", asks for "Legends Tier 2" to "Tier 5",** which do not exist before C2: part 7.
 
 ### A decoration
@@ -339,7 +340,7 @@ The row says what the rules and the chest need *(Claude's, 3.7)*. **How it is dr
  "marks": [{"kind": "flame", "x": 24240, "y": 14000, "w": 41400, "h": 22400, "color": "#ff8a26", "strength": 2}, …]}
 ```
 
-Its marks stay in that row, since people wrote them. The old field `type` becomes `kind` with a name of `particles.json`. Which goal or achievement gives it stands there, as an effect `Win` (6.1b).
+Its marks stay in that row, since people wrote them. The old field `type` becomes `kind` with a name of `particles.json`. Which goal or achievement gives it stands **in the row of that goal or epithet**, as `wins` *(Claude's, 6.1b: each gives one, and the fort knows neither)*.
 
 ## 4. How a row finds its files
 
@@ -434,13 +435,13 @@ Known and listed in [v6-todo.md](../v6-todo.md): B17, B18, B25, B39, C1, C2, C28
 | | What | Who | How big |
 |---|---|---|---|
 | 1 | *Done 31 December 2026:* the epithet names of Protector, Snitch and Still in charge (E-0714) | | |
-| 2 | **The conditions of 86 epithets and 184 goal steps,** and when each goal unlocks and appears: only sentences today | the implementor, with Epithets and Records | by hand, from the sentences |
+| 2 | *Done 1 January 2027 (6.4, 6.1b):* the conditions of the epithets and of the 184 goal steps, and when each goal unlocks and appears | | |
 | 3 | **369 queued events and 758 small news have no conditions** (the family's 749 need none). What brings them is only in `row` and `thing` ("Orc Horde / recruit20", "Wolfkin Tribes + Orc Horde + trade war", "5★") | the implementor: a list `row` → fact, 47 kinds of row (43 of them small news, 469 things in them) | converter 10 |
 | 4 | *Not mended, minor (point 4063): the import leaves such an event out (Claude's).* **29 events name goods that are gone:** wands, fine wands, winterwear (e0345, e1047, e1151, e1471, e1993, e2082 …) | the writer of the events | 29 rows: another good, the text with it |
 | 5 | *The same (point 4063).* **Needs of the wrong side,** and other odd words: the last three rows of the table in part 3 | the writer of the events | 10 rows |
 | 6 | **Five "must" events have a captive in the cast** (e0059, e1045, e2496, e3853, e5104: a captive runs away), though Events.md says "No captive" | Events.md | the cast allows `captive`, for escapes only |
 | 7 | **Goal p4** can't be finished before prestige tiers 22 to 25 exist | nobody: "A great name" stays as it is; its last steps can't be reached at Early Access (3845) | the check lets this one pass by name |
-| 8 | **Goal n2,** "Store enough food before winter": enough is nowhere measured | [Records.md](v6-modules/Records.md) | one number |
+| 8 | *Settled (6.1b):* goal n2, "Store enough food before winter": it lasts the winter at last week's rate ([Records.md](v6-modules/Records.md) part 12) | | |
 | 9 | **The 41 special upgrades** (Medium quests, Strong lean, Do not drop, …) are names without data; what they do is in v5's code and on the modules' pages | the implementor | 41 rows by hand |
 | 11 | **937 older and 1,790 new stories have no picture of their own yet** (beside the men-only and women-only ones). Every story is meant to have one (4065, [events.md](events.md)); 339 events have none at all until then | folder 2, with B25 and C55 | a story that only shares its picture shows the shared one; one without any picture is left out until it has one *(Claude's)*, and the check counts them |
 | 13 | **A look's row is spread over six places,** two of them only on this machine (`raw:E-0737/people.json`, `data2`) | converter 7, soon | lost disk = lost list. The finished file belongs in the repo now |

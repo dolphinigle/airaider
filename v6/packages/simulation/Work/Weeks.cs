@@ -6,6 +6,12 @@ using Misfits.Units;
 
 namespace Misfits.Work;
 
+/// <summary>The fort has once made a good of this tier, or of a higher one.</summary>
+public sealed record MadeGoodOfTier(int Tier) : Condition;
+
+/// <summary>And one that other goods go into.</summary>
+public sealed record MadeGoodOutOfAnother : Condition;
+
 /// <summary>The fort's week of work, and what is known of it afterwards.</summary>
 public static class Weeks
 {

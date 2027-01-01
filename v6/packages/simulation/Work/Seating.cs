@@ -8,6 +8,15 @@ public sealed record HasJob(Role<Id<Unit>> Who) : Condition;
 
 public sealed record WorksIn(Role<Id<Unit>> Who, Key<BuildingKind> Building) : Condition;
 
+/// <summary>In so many of these somebody has work.</summary>
+public sealed record SomebodyWorksIn(Seq<Key<BuildingKind>> Of) : Condition
+{
+    public int AtLeast { get; init; } = 1;
+}
+
+/// <summary>A building needs a skill that nobody here has.</summary>
+public sealed record SkillIsMissing : Condition;
+
 /// <summary>They could do some work there, whether or not a seat is free and whether or not they are hurt.</summary>
 public sealed record MayWorkIn(Role<Id<Unit>> Who, Key<BuildingKind> Building) : Condition;
 
@@ -88,6 +97,8 @@ public static class Seating
         });
         to.Condition<HasJob>((reading, asked, cast) => reading.SeatOf(cast.Who(asked.Who)) is not null);
         to.Condition<MayWorkIn>((reading, asked, cast) => reading.Def(asked.Building).Jobs.Any(job => job.IsWork && reading.WhyUnfit(cast.Who(asked.Who), job) is null));
+        to.Condition<SomebodyWorksIn>((reading, asked, _) => asked.Of.Count(building => reading.Workers(building).Count > 0) >= asked.AtLeast);
+        to.Condition<SkillIsMissing>((reading, _, _) => reading.Buildings().Any(building => reading.MissingSkill(building.Kind) is not null));
         to.Condition<WorksIn>((reading, asked, cast) => reading.SeatOf(cast.Who(asked.Who))?.Building == asked.Building);
     }
 

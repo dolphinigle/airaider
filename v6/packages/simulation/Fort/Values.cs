@@ -15,6 +15,15 @@ public sealed record BuildingStands(Key<BuildingKind> Building) : Condition
     public int Rooms { get; init; } = 1;
 }
 
+/// <summary>So many of these stand.</summary>
+public sealed record SomeStand(Seq<Key<BuildingKind>> Of) : Condition
+{
+    public int AtLeast { get; init; } = 1;
+}
+
+/// <summary>In one building so many can do the same work at once.</summary>
+public sealed record RoomForWorkers(int AtLeast) : Condition;
+
 /// <summary>What stands in the fort and what it can do. Other systems ask what is possible, never for a building by its name.</summary>
 public static class Standings
 {

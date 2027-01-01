@@ -35,6 +35,12 @@ public sealed record GivesMood(Role<Id<Unit>> Who, Key<MoodKind> Kind) : Effect
 /// <param name="Weeks">With this one.</param>
 public sealed record MeetsFree(Key<Need> Need, int Weeks) : Effect;
 
+/// <summary>So many of their needs are served. What comes with the beds isn't one of them.</summary>
+public sealed record NeedsServed(Standing Whose, int AtLeast) : Condition;
+
+/// <summary>They could have some good, and none of them is to get it.</summary>
+public sealed record SomeGoodIsOff(Standing Whose) : Condition;
+
 internal static class Conditions
 {
     public static void Add(Registry to)
@@ -45,11 +51,15 @@ internal static class Conditions
         to.Condition<NeedIsServed>((reading, asked, _) => reading.IsServed(asked.Need));
         to.Condition<GoodIsUsed>((reading, asked, _) => reading.All(reading.Def(asked.Need).Whose).Any(unit => reading.BasketsOf(unit).Any(basket => basket.Need.Key == asked.Need && basket.Portions.Any(portion => portion.Good == asked.Good))));
         to.Condition<GoodIsOff>((reading, asked, _) => reading.RuleFor(new(reading.Def(asked.Need).Whose, asked.Good)).To == ServedTo.Nobody && reading.ItemsFor(asked.Need).Any(item => item.Good == asked.Good));
+        to.Condition<NeedsServed>((reading, asked, _) => NeedsOf(reading, asked.Whose).Count(need => !need.IsExtra && reading.IsServed(need.Key)) >= asked.AtLeast);
+        to.Condition<SomeGoodIsOff>((reading, asked, _) => NeedsOf(reading, asked.Whose).Any(need => reading.ItemsFor(need.Key).Any(item => reading.RuleFor(new(asked.Whose, item.Good)).To == ServedTo.Nobody)));
         to.Condition<IsRich>((reading, _, _) => reading.WagesOfAWeek() is var wages && wages > Amount.Zero && reading.Held(Holdings.Gold) >= wages * reading.The<NeedNumbers>().RichWeeks);
         to.Condition<IsNearlyBroke>((reading, _, _) => reading.Held(Holdings.Gold) < reading.WagesOfAWeek() * reading.The<NeedNumbers>().BrokeWeeks);
         to.Effect<GivesMood>((change, give, cast, _) => change.GiveMood(cast.Who(give.Who), give.Kind, give.Points, give.Weeks));
         to.Effect<MeetsFree>((change, meet, _, _) => change.MeetFree(meet.Need, meet.Weeks));
     }
+
+    private static IEnumerable<Need> NeedsOf(Reading reading, Standing whose) => reading.Defs<Need>().Where(need => need.Whose == whose);
 
     private static IEnumerable<NeedMet> Of(Reading reading, Key<Need> need) => reading.All(reading.Def(need).Whose).SelectMany(reading.NeedsMet).Where(met => met.Need == need);
 }

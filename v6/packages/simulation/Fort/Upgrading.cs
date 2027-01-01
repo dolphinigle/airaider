@@ -8,6 +8,22 @@ public sealed record UpgradeIsBought(Key<UpgradeKind> Upgrade) : Condition
     public int Copies { get; init; } = 1;
 }
 
+/// <summary>So many upgrades of these groups are bought, whatever they are.</summary>
+public sealed record SomeUpgrades(Seq<UpgradeGroup> Of) : Condition
+{
+    public int AtLeast { get; init; } = 1;
+    /// <summary>Only for these. None: for any.</summary>
+    public Seq<Key<BuildingKind>> For { get; init; } = [];
+    /// <summary>All of them for the same.</summary>
+    public bool InOneBuilding { get; init; }
+}
+
+/// <summary>An upgrade keeps Prestige in use.</summary>
+public sealed record AnUpgradeHoldsPrestige : Condition;
+
+/// <summary>An upgrade could be had for what stands now, and the free Prestige isn't enough for it.</summary>
+public sealed record PrestigeIsShort : Condition;
+
 /// <summary>Bought, not undone and switched on.</summary>
 public sealed record ToggleIsOn(Key<UpgradeKind> Toggle) : Condition;
 
@@ -81,7 +97,18 @@ public static class Upgrading
             .. reading.Def(building).HasGoldLevels ? [new RaiseGoldLevel(building)] : Array.Empty<Command>(),
         ]);
         to.Condition<UpgradeIsBought>((reading, asked, _) => reading.HasUpgrade(asked.Upgrade) && reading.Upgrade(asked.Upgrade)!.Copies >= asked.Copies);
+        to.Condition<SomeUpgrades>(HasSome);
+        to.Condition<AnUpgradeHoldsPrestige>((reading, _, _) => reading.Of(FortState.Upgrades.Table).Values.Any(upgrade => upgrade.Holds.Count > 0));
+        to.Condition<PrestigeIsShort>((reading, _, _) => reading.Free(Holdings.Prestige) is var free && reading.Buildings().SelectMany(building => reading.UpgradesFor(building.Kind))
+            .Any(kind => PriceOf(reading, kind).Holds.Any(held => held.What == Holdings.Prestige && held.HowMuch > free) && WhyNotBuy(reading, new(kind.Key)) is null));
         to.Condition<ToggleIsOn>((reading, asked, _) => reading.Upgrade(asked.Toggle)?.Toggle is { Runs: true });
+    }
+
+    private static bool HasSome(Reading reading, SomeUpgrades asked, Cast nobody)
+    {
+        IEnumerable<int> byBuilding = reading.Buildings().Where(building => asked.For.Count == 0 || asked.For.Contains(building.Kind))
+            .Select(building => reading.UpgradesOf(building.Kind).Count(upgrade => reading.HasUpgrade(upgrade.Kind) && asked.Of.Contains(reading.Def(upgrade.Kind).Group)));
+        return (asked.InOneBuilding ? byBuilding.DefaultIfEmpty().Max() : byBuilding.Sum()) >= asked.AtLeast;
     }
 
     private static void Buy(Change change, BuyUpgrade buy, Id<SetAside>? held)

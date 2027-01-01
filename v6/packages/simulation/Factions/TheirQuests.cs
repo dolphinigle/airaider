@@ -67,7 +67,11 @@ public static class TheirQuests
     private static void PayFor(Change change, Quest quest)
     {
         Line why = Line.Of("factions/quest-won", ("quest", change.Now.CalledOf(quest)));
-        if (change.Now.DealOf(quest.Id) is { } deal) change.PayFavour(deal, why);
+        if (change.Now.DealOf(quest.Id) is { } deal)
+        {
+            change.PayFavour(deal, why);
+            if (deal.Of is { } of && change.Now.Relation(of) is { } relation && change.Now.Def(relation.Kind).IsConflict) change.Tell(new SideTaken(deal.Faction, of));
+        }
         Faction there = change.Now.Defs<Faction>().Single(faction => faction.Country == change.Now.Def(quest.Place).Country);
         foreach (OnCard one in quest.Conditions.Where(one => one.Favour > Amount.Zero)) change.AddFavour(there.Key, one.Favour, why);
     }

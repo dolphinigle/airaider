@@ -1,5 +1,6 @@
 using Misfits.Core;
 using Misfits.Fort;
+using Misfits.Stock;
 using Misfits.Units;
 
 namespace Misfits.Work;
@@ -60,6 +61,9 @@ public sealed class WorkModule : Module
         to.Fact<Treated>();
         to.Fact<TreatmentUnpaid>();
         to.Condition<ManpowerAtLeast>((reading, asked, _) => reading.ManpowerLimit().Total >= asked.Limit);
+        to.Condition<ManpowerIsUsed>((reading, asked, _) => reading.ManpowerAtWork() >= asked.AtLeast);
+        to.Condition<MadeGoodOfTier>((reading, asked, _) => reading.Defs<Good>().Any(good => good.Tier >= asked.Tier && reading.EverMade(good.Key)));
+        to.Condition<MadeGoodOutOfAnother>((reading, _, _) => reading.Defs<Recipe>().Any(recipe => recipe.From.Count > 0 && reading.GoodOf(recipe.Makes) is { } good && reading.EverMade(good.Key)));
         Seating.Add(to);
         Absence.Add(to);
         Housing.Add(to);

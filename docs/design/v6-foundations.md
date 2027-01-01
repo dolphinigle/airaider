@@ -144,7 +144,7 @@ Each has its core in `Core`, a few words in each module, and is written in conte
 - **Events, curios, goals, quest rewards and gifts all use the same effects and conditions.** A new kind of gift is one new effect, and all of them can use it.
 - **An effect has the name of the call it makes** (`GiveItem`, `AddCard`). **Conditions are checked by Core through the registry:** each module adds its words there, so a low module's content may use a higher module's word without knowing it (a loot row in Finds, a mix in Quests).
 - **What a condition speaks about is a small cast sheet:** two people `A` and `B`, two factions `f` and `g`. A condition checks who stands there or finds everybody who could. Curios, items and goals use it with a single `A`. The places are typed (`Role<Id<Unit>>`), and a fact that was just told puts its own people there.
-- **Core has three words of its own.** `AnyOf` and `Not` join others. **`Told`:** a fact of this kind was told, and its fields fit ("a quest was won, hard, nobody hurt"): `{"Told": {"fact": "CheckDone", "unit": "A", "passed": true, "foes": {"atLeast": 3}}}`. Epithets and goals ask for deeds with it, so no module needs a word for each deed.
+- **Core has three words of its own.** `AnyOf` and `Not` join others. **`Told`:** a fact of this kind was told, and its fields fit ("a quest was won, hard, nobody hurt"): `{"Told": {"fact": "CheckDone", "unit": "A", "passed": true, "foes": {"atLeast": 3}}}`. A field can lie inside another (`"tried.isPassed"`), be there or not (`{"isThere": true}`), be of a kind (`{"isA": "AsksGoods"}`), or be so of one of a list (`{"some": {"star": {"atLeast": 5}}}`). Epithets and goals ask for deeds with it, so no module needs a word for each deed.
 
 ## 5. Content
 

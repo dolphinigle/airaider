@@ -174,6 +174,9 @@ public sealed class DealsTests
         Quest besides = _game.Now.Board().Single(quest => quest.Origin == Origin.Outside);
         Assert.Equal((cold, Easy), (_game.Now.DealOf(besides.Id)!.Of!.Value, besides.Difficulty));
         Assert.Equal(2, _game.Now.DealOf(besides.Id)!.Pays.Count);
+        Assert.True(_game.Now.Holds([new FactionsAreAtOdds()], Cast.Nobody));
+        Key<Faction> theirs = _game.Now.DealOf(besides.Id)!.Faction;
+        Assert.Equal(new SideTaken(theirs, cold), _game.Do(change => change.Tell(new QuestGone(besides, Ending.Won))).OfType<SideTaken>().Single());
     }
 
     /// <summary>All boards of so many weeks are theirs.</summary>

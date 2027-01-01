@@ -77,6 +77,9 @@ public sealed class FavourTests
         _game.Likes(Orcs, 170);
         Assert.True(Holds(Trusted));
         Assert.False(Holds(new("favour-320")));
+        Assert.True(_game.Now.Holds([new SomebodyLikesUs(Trusted)], Cast.Nobody));
+        Assert.False(_game.Now.Holds([new SomebodyLikesUs(new("favour-320"))], Cast.Nobody));
+        Assert.False(_game.Now.Holds([new FactionsAreAtOdds()], Cast.Nobody));
         _game.Likes(Orcs, -20);
         Assert.True(Holds(new("hostile")));
         Assert.False(Holds(new("cold")));

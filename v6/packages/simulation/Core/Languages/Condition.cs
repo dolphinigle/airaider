@@ -1,3 +1,4 @@
+using System.Collections;
 using System.Collections.Concurrent;
 
 namespace Misfits.Core;
@@ -35,7 +36,7 @@ public sealed record Told(string Fact, Seq<FieldRule> Fields) : Condition
         if (cast.Told is not { } fact || fact.GetType().Name != Fact) return null;
         foreach (FieldRule rule in Fields)
         {
-            object? value = fact.GetType().GetProperty(rule.Field)!.GetValue(fact);
+            object? value = rule.In(fact);
             if (rule.Is == Comparison.StandsAt)
             {
                 IRole role = (IRole)rule.Value;
@@ -48,15 +49,23 @@ public sealed record Told(string Fact, Seq<FieldRule> Fields) : Condition
     }
 }
 
-public enum Comparison { Same, AtLeast, AtMost, StandsAt }
+public enum Comparison { Same, AtLeast, AtMost, StandsAt, IsThere, IsA, Some }
 
 /// <summary>What one field of a told fact has to be.</summary>
+/// <param name="Field">Or what lies in it, as deep as need be: "Quest.Difficulty".</param>
+/// <param name="Value">With IsThere whether it is, with IsA its type, with Some what has to be so of one of them.</param>
 public sealed record FieldRule(string Field, Comparison Is, object Value)
 {
+    /// <summary>Nothing too when what it would lie in isn't there.</summary>
+    internal object? In(object whole) => Field.Split('.').Aggregate((object?)whole, (within, name) => within?.GetType().GetProperty(name)!.GetValue(within));
+
     internal bool Fits(object? value) => Is switch
     {
         Comparison.AtLeast => value is IComparable number && number.CompareTo(Value) >= 0,
         Comparison.AtMost => value is IComparable number && number.CompareTo(Value) <= 0,
+        Comparison.IsThere => value is not null == (bool)Value,
+        Comparison.IsA => value?.GetType() == (Type)Value,
+        Comparison.Some => value is IEnumerable all && all.Cast<object>().Any(one => ((Seq<FieldRule>)Value).All(rule => rule.Fits(rule.In(one)))),
         _ => Value.Equals(value),
     };
 }

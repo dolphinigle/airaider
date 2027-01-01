@@ -40,6 +40,8 @@ public sealed class ManpowerTests
         game.Must(new GiveJob(thrall, Farmer));
         game.Do(change => change.SetDuty(thrall, new(DutyKind.Escaped))); // nobody could take them off the job
         Assert.Equal(Much(1), game.Now.ManpowerAtWork());
+        Assert.True(game.Now.Holds([new ManpowerIsUsed(Much(1))], Cast.Nobody));
+        Assert.False(game.Now.Holds([new ManpowerIsUsed(Much(1.5))], Cast.Nobody));
     }
 
     [Fact]

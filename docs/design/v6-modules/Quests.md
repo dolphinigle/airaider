@@ -84,7 +84,7 @@ The names are those of the code: `Seat` is Work's. *(Claude's)*
 
 **Effects** for the shared language: `AddCard` (weeks, at home or not, against whom, at most how hard, a sure reward; the event's own words are its name), `BeginQuestCondition` (weeks, of what, extra favour). A wound is Units' `Wound`.
 
-**Conditions,** all about the last quest, whose `Walk` stands until the new board: `QuestWas` (somebody went; or besides, won or lost, how hard, at home), `QuestWasAt` (place), `QuestWasAgainst` (enemy), `QuestWeatherWas`; `WasInSquad`, `FellOnQuest` (a person). And `SquadIsPlanned` (a quest is picked; the squad is full), for goals.
+**Conditions,** all about the last quest, whose `Walk` stands until the new board: `QuestWas` (somebody went; or besides, won or lost, how hard, at home), `QuestWasAt` (place), `QuestWasAgainst` (enemy), `QuestWeatherWas`; `WasInSquad`, `FellOnQuest` (a person). For goals: `NobodyWasHurt` (no wound the squad didn't leave with), `HadTheRightItem` (somebody had the item against what made the foes hard), `WeakSpotWasHit` (said of `FightEnded`), `QuestAsksForSkill` (one on the board has a check), and `SquadIsPlanned` (a quest is picked; the squad is full; at home).
 
 *(Claude's)* **A wish and an order are plain data.** Quests knows no faction, no raid and no event; it doesn't know who asked.
 

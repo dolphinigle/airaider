@@ -2,6 +2,9 @@ using Misfits.Core;
 
 namespace Misfits.Trade;
 
+/// <summary>What was told is that a client got goods of this tier, or of a higher one.</summary>
+public sealed record DeliveredGoods(int Tier) : Condition;
+
 /// <summary>Gold for goods at the Market; and for gold: goods, a merc's week, a relic or a captive.</summary>
 public sealed class TradeModule : Module
 {
@@ -35,6 +38,7 @@ public sealed class TradeModule : Module
         ContentRules.Add(to);
         to.Part(TradeState.SideQuests.Table);
         to.Part(TradeState.ForSale.Part);
+        to.Condition<DeliveredGoods>((reading, asked, cast) => cast.Told is SideQuestDone { SideQuest.Asks: AsksGoods asks } && reading.Def(asks.Good).Tier >= asked.Tier);
         to.Fact<GoodsBought>();
         to.Fact<MarketShutsSoon>();
         to.Fact<MarketOpens>();

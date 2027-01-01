@@ -33,6 +33,7 @@ public sealed class FactionsModule : Module
         to.Part(FactionState.Board.Part);
         to.Fact<StepReached>();
         to.Fact<FirstReady>();
+        to.Fact<SideTaken>();
         to.Fact<GiftCame>();
         to.Fact<UnitCame>();
         to.Fact<BlueprintCame>();

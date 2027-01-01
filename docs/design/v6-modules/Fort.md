@@ -65,7 +65,7 @@ All happen at once, in planning only. *Prices are in part 10.*
 | `Seats(building, job)` | Work | how many places the job has now |
 | `RunningToggles(building)` | Work, Needs | bought, not undone, switched on, with their step, by tier and then by key *(Claude's)* |
 
-Conditions it adds: `BuildingStands` (which kind, at what tier, with how many rooms), `UpgradeIsBought`, `ToggleIsOn` (bought, not undone, switched on). Effect: `Win`, a decoration.
+Conditions it adds: `BuildingStands` (which kind, at what tier, with how many rooms), `UpgradeIsBought`, `ToggleIsOn` (bought, not undone, switched on). For the goals: `SomeStand` (so many of these), `RoomForWorkers` (so many can do the same work in one building), `SomeUpgrades` (so many of a group, for any building, for these, or all in one), `AnUpgradeHoldsPrestige`, `PrestigeIsShort` (an upgrade could be had but for the free Prestige). Effect: `Win`, a decoration.
 
 ## 5. Facts
 

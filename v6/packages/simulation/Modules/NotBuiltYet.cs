@@ -21,6 +21,11 @@ internal sealed class NotBuiltYet : Module
 
         to.Says<GivesPrestige>();
         to.Says<EarnsPrestige>();
+        to.Condition<TierAtLeast>((_, _, _) => false);
+        to.Condition<OwnBonusAtLeast>((_, _, _) => false);
+        to.Fact<UnitCaughtAgain>();
+        to.Condition<FoodLastsTheWinter>((_, _, _) => false);
+        to.Condition<NobodyHungryAllWinter>((_, _, _) => false);
 
         // Records knows what they lived through; until then a letter tells no memory.
         to.Hear<LeavingSet>((change, leaving) =>

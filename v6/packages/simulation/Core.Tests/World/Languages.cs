@@ -12,6 +12,9 @@ internal sealed record SendAway(Role<Id<Unit>> Who) : Effect;
 
 internal sealed record Paid(string For, int Pieces) : Fact;
 internal sealed record DeedDone(Id<Unit> Unit, string Skill, int Foes, bool Passed) : Fact;
+/// <param name="With">None: bare-handed.</param>
+/// <param name="Before">What they did before it.</param>
+internal sealed record DeedPraised(DeedDone Deed, Said? With, Seq<DeedDone> Before) : Fact;
 
 /// <summary>The work of one unit in one building.</summary>
 internal readonly record struct UnitIn(Id<Unit> Unit, Key<BuildingDef> Building);
@@ -49,6 +52,7 @@ internal sealed class LanguageModule : Module
         to.Whom<AllRooms>();
         to.Fact<Paid>();
         to.Fact<DeedDone>();
+        to.Fact<DeedPraised>();
         to.Roles([A, B], reading => reading.Of(UnitsModule.Units).Keys);
         to.Condition<HasSkill>((reading, has, cast) => reading.Row(UnitsModule.Units, cast.Who(has.Who))!.Skills.ContainsKey(has.Skill));
         to.Condition<AreBefore>((_, before, cast) => cast.Who(before.Who).Number < cast.Who(before.Whom).Number);

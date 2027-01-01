@@ -13,6 +13,12 @@ public sealed record CountryIs(Key<Country> Country) : Condition;
 /// <summary>How a faction feels about us. A step of less than nothing means just that one, any other that one and all above.</summary>
 public sealed record LikesUs(Key<Faction> Faction, Key<FavourStep> Step) : Condition;
 
+/// <summary>Any of them does, so much or more.</summary>
+public sealed record SomebodyLikesUs(Key<FavourStep> Step) : Condition;
+
+/// <summary>Two of them are at odds.</summary>
+public sealed record FactionsAreAtOdds : Condition;
+
 /// <summary>We are in its debt, and it has said what comes of that.</summary>
 public sealed record MayCollect(Key<Faction> Faction) : Condition;
 
@@ -39,6 +45,8 @@ internal static class InContent
         to.Condition<LandIs>((reading, asked, _) => reading.HomeLand()?.Kind == asked.Kind);
         to.Condition<CountryIs>((reading, asked, _) => reading.HomeLand()?.Country == asked.Country);
         to.Condition<LikesUs>(Likes);
+        to.Condition<SomebodyLikesUs>((reading, asked, nobody) => reading.Defs<Faction>().Any(faction => Likes(reading, new(faction.Key, asked.Step), nobody)));
+        to.Condition<FactionsAreAtOdds>((reading, _, _) => reading.Relations().Any(relation => relation.IsRunning && reading.Def(relation.Kind).IsConflict));
         to.Condition<MayCollect>((reading, asked, _) => reading.FactionsAreOpen() && reading.BondWith(asked.Faction).MayRaid && reading.IsInDebtTo(asked.Faction));
         to.Condition<InRelation>((reading, asked, _) => reading.RunningOf(asked.Faction)?.Kind == asked.Kind);
         to.Condition<RelationIsBrewing>((reading, asked, _) => reading.Relations().Any(relation => !relation.IsRunning && relation.Has(asked.Faction) && relation.Kind == asked.Kind));

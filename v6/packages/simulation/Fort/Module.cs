@@ -24,6 +24,8 @@ public sealed class FortModule : Module
         to.Whom<InBuilding>();
         to.Gives(Standings.Given);
         to.Condition<BuildingStands>(Standings.Holds);
+        to.Condition<SomeStand>((reading, asked, _) => asked.Of.Count(kind => reading.Standing(kind) is not null) >= asked.AtLeast);
+        to.Condition<RoomForWorkers>((reading, asked, _) => reading.Buildings().Any(building => reading.Def(building.Kind).Jobs.Any(job => job.IsWork && reading.Seats(building.Kind, job) >= asked.AtLeast)));
         to.Fact<PlaceOpened>();
         to.Fact<PlaceClosed>();
         to.Fact<BuildingBuilt>();

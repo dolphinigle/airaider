@@ -28,6 +28,7 @@ A converter for each group of tables. It reads what is settled, writes `content/
 | `retirement.py` (after `units.py`, `factions.py`) | the homes and jobs of the retired, who may lead which life, what a letter tells; every text of the letters (`big/en/`) | E-0778 |
 | `trade.py` (after `fort.py`) | the numbers of the Market and the Contracts Office | v5's lists, Trade.md |
 | `epithets.py` (after `units.py`, `attacks.py`, `fight.py`, `lines.py`) | the 107 epithets with their deeds as conditions; half a million names (`big/en/`) | epithets.md, E-0714 |
+| `records.py` (after `fort.py`, `items.py`) | the 56 goals: when each opens and appears, the conditions of their 184 steps, where each button leads, which decoration each wins; the eight awards of a year | goals.md, E-0696 `paths.py`, E-0701 `go.js`, events.md |
 | `needs.py` (after `fort.py`) | needs, what meets them, comforts, moods | v5's lists, Relations.md, Captives.md, Retirement.md |
 
 - `rows.py` is what they share; `big_words.py` writes the words that are never held open. `names/` holds the few words and keys no source gives.

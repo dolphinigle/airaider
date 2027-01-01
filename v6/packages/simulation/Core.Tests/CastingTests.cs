@@ -1,3 +1,4 @@
+using System.Text.Json;
 using Misfits.Core.Tests.World;
 using Xunit;
 
@@ -53,6 +54,40 @@ public sealed class CastingTests
         Assert.False(_game.Reading.Holds(cooksDeed, Cast.Of(new DeedDone(Game.Ann, "cooking", 3, true)).With(A, Game.Ben)));
         Assert.False(_game.Reading.Holds(cooksDeed, Cast.Of(new UnitLeft(Game.Ann))));
         Assert.False(_game.Reading.Holds(cooksDeed, Cast.Nobody));
+    }
+
+    [Theory]
+    [InlineData("""{"deed.passed":true}""", true)]
+    [InlineData("""{"deed.foes":{"atLeast":4}}""", false)]
+    [InlineData("""{"deed.unit":"A","deed.skill":"cooking"}""", true)]
+    [InlineData("""{"with":{"isThere":true}}""", true)]
+    [InlineData("""{"with":{"isThere":false}}""", false)]
+    [InlineData("""{"with":{"isA":"Number"}}""", true)]
+    [InlineData("""{"with":{"isA":"Percentage"}}""", false)]
+    [InlineData("""{"before":{"some":{"passed":false,"foes":{"atLeast":5}}}}""", true)]
+    [InlineData("""{"before":{"some":{"passed":true,"foes":{"atLeast":5}}}}""", false)]
+    public void AFactCanBeAskedAboutWhatLiesInItsFields(string asked, bool isSo)
+    {
+        string written = $$"""{"Told":{"fact":"DeedPraised",{{asked[1..]}}}""";
+        Condition praised = JsonSerializer.Deserialize<Condition>(written, _game.Rules.Form)!;
+        Assert.Equal(written, JsonSerializer.Serialize(praised, _game.Rules.Form));
+        Assert.Equal(isSo, _game.Reading.Holds([praised], Cast.Of(new DeedPraised(new(Game.Ann, "cooking", 3, true), new Number(Amount.Of(1)), [new(Game.Ann, "smithing", 1, true), new(Game.Ann, "cooking", 5, false)]))));
+    }
+
+    [Theory]
+    [InlineData("""{"deed.colour":1}""", "no field 'deed.colour'")]
+    [InlineData("""{"with":{"isA":"DeedDone"}}""", "no Said called 'DeedDone'")]
+    [InlineData("""{"deed":{"some":{"foes":1}}}""", "is no list")]
+    [InlineData("""{"before":{"some":{"unit":"A"}}}""", "a role stands only for one field")]
+    public void AQuestionThatMakesNoSenseIsRefused(string asked, string says) =>
+        Assert.Contains(says, Assert.Throws<JsonException>(() => JsonSerializer.Deserialize<Condition>($$"""{"Told":{"fact":"DeedPraised",{{asked[1..]}}}""", _game.Rules.Form)).Message);
+
+    [Fact]
+    public void WhatLiesInNothingIsNothing()
+    {
+        Cast bareHanded = Cast.Of(new DeedPraised(new(Game.Ann, "cooking", 3, true), With: null, []));
+        Assert.True(_game.Reading.Holds([new Told(nameof(DeedPraised), [new("With", Comparison.IsThere, false)])], bareHanded));
+        Assert.False(_game.Reading.Holds([new Told(nameof(DeedPraised), [new("With", Comparison.IsA, typeof(Number))])], bareHanded));
     }
 
     [Fact]

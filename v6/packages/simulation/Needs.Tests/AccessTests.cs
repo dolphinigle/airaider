@@ -106,8 +106,15 @@ public sealed class AccessTests
         _game.EatAndFeel();
         Assert.True(Holds(new NeedWasMet(Food)));
         Assert.True(Holds(new NeedWasMissed(Drink)));
+        Assert.False(Holds(new SomeGoodIsOff(Standing.Merc)));
         _game.Must(new SetServing(MercsFruit, ServedTo.Nobody));
         Assert.True(Holds(new GoodIsOff(Food, Fruit)));
+        Assert.True(Holds(new SomeGoodIsOff(Standing.Merc)));
+        Assert.False(Holds(new SomeGoodIsOff(Standing.Thrall)));
+        Assert.True(Holds(new NeedsServed(Standing.Merc, 1)));
+        // The beds are no need that is served.
+        Assert.False(Holds(new NeedsServed(Standing.Merc, 2)));
+        Assert.False(Holds(new NeedsServed(Standing.Thrall, 1)));
         Assert.False(Holds(new SpiritsAreLow(UnitsModule.A)));
         Assert.False(Holds(new IsRich()));
 

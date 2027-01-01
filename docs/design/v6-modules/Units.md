@@ -151,7 +151,7 @@ All are free. All but `Dismiss` and `LetGo` happen at once. **All are refused fo
 
 **Effects** of the shared language: `Wound`, `GiveXp`. (What items do is Items' own language, on the calls above.) The calls are there; each becomes a word of content with the first module whose content says it (Items 3.10, Events) *(Claude's)*.
 
-**Conditions:** `StandingIs` (merc, thrall, captive); `HasSkill`; `IsNoFighter`; `HasTrait` (body, personality, mood, mark); `HasBody` (the body type, a field and no trait); `HasBackground` (the real one, never what it is shown as); `HasDisposition`; `IsOfPeople` (race); `HasStars` (a skill of so many stars); `HasMasteredSkill` (at its star's cap); `IsHurt`; `JustLevelledUp`; `LevelAtLeast`; `IsNew` (here under 4 weeks); `HereForWeeks` (`WeeksWithUs`); `OnlyOneOfTheirPeople`; `PeopleHere` (how many of a standing, a people or a skill live here). *(Readings of v5 `events/list/when.ts`.)*
+**Conditions:** `StandingIs` (merc, thrall, captive); `HasSkill`; `IsNoFighter`; `HasTrait` (body, personality, mood, mark); `HasBody` (the body type, a field and no trait); `HasBackground` (the real one, never what it is shown as); `HasDisposition`; `IsOfPeople` (race); `HasStars` (a skill of so many stars); `HasMasteredSkill` (at its star's cap); `IsHurt`; `JustLevelledUp`; `LevelAtLeast`; `IsNew` (here under 4 weeks); `HereForWeeks` (`WeeksWithUs`); `OnlyOneOfTheirPeople`; `PeopleHere` (how many of a standing, a people, a skill or from a level up live here). *(Readings of v5 `events/list/when.ts`.)*
 
 ## 5. Facts
 

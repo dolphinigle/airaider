@@ -128,6 +128,14 @@ public sealed partial class ContentRulesTests
     [InlineData("relations/traits", "chaste", "\"key\": \"chaste\"", "\"key\": \"modest\"", "there is no trait of this name.")]
     [InlineData("relations/ties", "cousin", "\"down\": 2", "\"down\": 1", "another row lies the same way.")]
     [InlineData("relations/ties", "further", "\"opinion\": 5", "\"opinion\": 5, \"up\": 3", "it needs both ways, up and down, or none.")]
+    // Goals
+    [InlineData("records/goals", "healing-wounds", "\"building\": \"infirmary\"", "\"building\": \"hospital\"", "there is no fort/buildings/hospital.")]
+    [InlineData("records/goals", "healing-wounds", "\"name\": \"heal-an-injury-in-the-infirmary\"", "\"name\": \"build-the-infirmary\"", "two of its steps have the same name.")]
+    [InlineData("records/goals", "healing-wounds", "[{\"BuildingStands\": {\"building\": \"infirmary\"}}]", "[]", "build-the-infirmary would be done from the start")]
+    [InlineData("records/goals", "healing-wounds", "\"leadsTo\": \"items\"", "\"leadsTo\": \"potions\"", "leads to potions, and there is no such page.")]
+    [InlineData("records/goals", "healing-wounds", "\"appears\": [{\"Told\": {\"fact\": \"Wounded\"}}], ", "", "it is hidden for good")]
+    [InlineData("records/goals", "healing-wounds", "\"after\": [\"introduction-to-fame\"]", "\"after\": [\"healing-wounds\"]", "it comes after itself.")]
+    [InlineData("records/goals", "higher-tiers", "crystal-candelabra", "pot-of-lavender", "healing-wounds wins the same.")]
     public void AMistakeIsFoundInItsRow(string file, string row, string right, string wrong, string says, string? saidIn = null)
     {
         string path = Right.Base.Keys.Single(one => Path.ChangeExtension(one, null) == file);
