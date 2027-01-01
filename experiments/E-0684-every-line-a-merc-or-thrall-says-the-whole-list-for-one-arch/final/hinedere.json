@@ -3668,6 +3668,166 @@
 "I still feel like a guest here. Don't you dare be polite.",
 "How naive. I truly thought I was done worrying about you."
 ]
+},
+"road/A thing or an animal | Anything in the road that is no person": {
+"man": [
+"Don't mistake this for kindness. I simply hate waiting.",
+"Hm. You would be on my road.",
+"Who gains if I do this? Not me, I notice.",
+"Keep your good advice. I know what it costs.",
+"You'll owe me for this. I do keep a list.",
+"Worry quietly, please.",
+"I was promised an easy road. How naive of me.",
+"Stay where I can see you. I'm not fetching strays.",
+"My old tutor called me a waste of good teaching. Watch.",
+"I already expect to be disappointed by this.",
+"Offer to help, and I'll ask what you're after.",
+"Leader, next time, pretend you thought of asking somebody else."
+],
+"woman": [
+"Must I? Apparently I must.",
+"I don't suppose our employer mentioned this. How forgetful of them.",
+"If this goes badly, run. Don't be sentimental about me.",
+"Take my bag. Yes, I've counted what's in it.",
+"I've been let down by grander things than you.",
+"Hm. One day without being needed, that's all I wanted.",
+"Which of you was going to do it? Exactly.",
+"Don't touch it. I know how you are with things.",
+"I was taught to smile at everything. Not at this.",
+"No cheering. I'd wonder what you wanted.",
+"You trust me with this? How naive. Correct, but naive.",
+"I'm doing this once. Do pay attention."
+]
+},
+"road/A person | Said to them, face to face": {
+"man": [
+"Hm. You'll be wanting something from me. Everybody does.",
+"Leave out the flattery. I never believe it.",
+"Talk to me, not them. They believe everything.",
+"I don't trust you. Don't be hurt, I'm very thorough.",
+"What do you want? The true answer, not the pretty one.",
+"Were you expecting a friendly face? How naive.",
+"If I seem kind, ask yourself why. I would.",
+"I'm not here to be liked. That should save us time."
+],
+"woman": [
+"Hm. I've already judged you. Do prove me wrong.",
+"Who disappointed you? Somebody always has.",
+"Your name, please. The real one, if it's no trouble.",
+"Call me dear and this conversation ends.",
+"I'll hear you out. I'm seldom given as much myself.",
+"I expect very little of you. That should be a relief.",
+"You needn't fear me. You needn't like me, either.",
+"They say I'm cold. You'll get used to it."
+]
+},
+"year/A good year | On the front, beside READ MORE": {
+"man": [
+"Hm. We're richer. Now watch how many old friends write to you.",
+"I'd planned to leave if it went badly. How annoying.",
+"I had a complaint ready for every month. What a waste."
+],
+"woman": [
+"Lock the chest. Our good year will have been noticed.",
+"Hm. I was sure you'd ruin us by winter.",
+"I slept without my purse under the pillow. Once."
+]
+},
+"year/A hard year | On the front, beside READ MORE": {
+"man": [
+"Stop blaming yourself. You're not important enough to ruin a year.",
+"Hm. So we're poor. At least nobody will flatter us.",
+"I had other offers. They bored me. Don't thank me."
+],
+"woman": [
+"We lost plenty, and you're all still here. What do you want?",
+"A worse year than I predicted. I do hate that.",
+"I've put a little food by. You'd never have thought of it."
+]
+},
+"year/I am Best Fighter | They dealt the most damage": {
+"man": [
+"You'd all have managed without me. Slowly. And with more crying.",
+"Stand nearer to me next time. You leave gaps.",
+"Praise me now, and send me in first tomorrow. I know you."
+],
+"woman": [
+"Somebody had to hit them. You were all being so polite.",
+"If I hit someone near you, it was merely convenient.",
+"You'll want fighting lessons now, I suppose. Bring bandages."
+]
+},
+"year/I am Best Worker | A merc, the most work done": {
+"man": [
+"How naive. You praise me so I'll keep doing it.",
+"Leave it. I'll do it. Go and lie down.",
+"I only work so I needn't listen to you all chatting."
+],
+"woman": [
+"Hm. I saw who was idle. I have a list.",
+"At home they called me lazy. I think of that daily.",
+"I'd have liked a helper more than a title."
+]
+},
+"year/I am Toughest | They took the most damage": {
+"man": [
+"Those blows were meant for you. Do learn to duck.",
+"It hurt, obviously. What did you imagine?",
+"A club in the ribs is honest, at least. Nobody pretends."
+],
+"woman": [
+"You call me tough so you needn't ask if it hurts.",
+"I was told I'd faint at the first blow. How naive.",
+"I won't fall down in front of that lot. I have standards."
+]
+},
+"year/I am Quick Thinker | They passed the most checks on the way": {
+"man": [
+"You were going to knock, weren't you? How naive.",
+"Everyone at a gate wants something. I just ask what.",
+"Strangers lie to me. It saves time, I know where to start."
+],
+"woman": [
+"I expect every bridge to be broken. So I come prepared.",
+"Let me do the talking. You're far too honest.",
+"I did wait for one of you to think of something."
+]
+},
+"year/I am Rising Star | They learned the most": {
+"man": [
+"So I was dreadful before? You might have mentioned it.",
+"I got good so I'd never have to ask you for help.",
+"Hm. You noticed I've improved. What are you after?"
+],
+"woman": [
+"Somebody once told me not to bother learning. I bothered.",
+"I learned it because you'd need it. Don't make a fuss.",
+"Rising? I was always above you. You've only just looked up."
+]
+},
+"year/I am Most Hurt | They were wounded the most": {
+"man": [
+"An award for bleeding. Who thought that was kind?",
+"Hm. I lay there waiting for the bill. It never came.",
+"Don't carry me so gently. I'll think you want something."
+],
+"woman": [
+"I got hurt so you wouldn't. No, don't cry. It's unsightly.",
+"Wounded that often, and I'm still told to smile. Typical.",
+"I know wounds by now. Show me yours before you ruin it."
+]
+},
+"year/I am Best Loaner | A merc, lent out for the most gold": {
+"man": [
+"Hm. You rented me out, and now you praise me. Clever.",
+"They smiled at me all week. I'd cost them enough.",
+"Spend my hire on something sensible. I'll be checking."
+],
+"woman": [
+"I was polite for a whole week. Never ask me how.",
+"Their beds were softer. I came back anyway. Don't read into it.",
+"Strangers are easy. They pay, I work, nobody pretends to care."
+]
 }
 },
 "own": {

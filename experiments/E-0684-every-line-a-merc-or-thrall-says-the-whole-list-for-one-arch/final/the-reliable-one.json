@@ -3668,6 +3668,166 @@
 "I've only unpacked half my bag so far.",
 "You asked, I said yes. I'll stand by it."
 ]
+},
+"road/A thing or an animal | Anything in the road that is no person": {
+"man": [
+"Somebody hold my pack. I'm starting now.",
+"I'm a bit nervous. It won't slow me down.",
+"Same plan as this morning. This just goes in it.",
+"Hello. I'm the one you'll be dealing with.",
+"I'll look twice, then begin.",
+"Nobody had to ask. I was going anyway.",
+"How long can you give me, leader?",
+"I don't know much about this. I'll be careful.",
+"My own bed tonight. That's all I'm after.",
+"Stay together. I'll tell you when I need a hand.",
+"It's not my turn. It never is. I'm going.",
+"I packed for this. Nobody asked me to."
+],
+"woman": [
+"I can't walk past this. I'd think about it all week.",
+"One thing at a time. This is the thing.",
+"Ask me afterwards. I'm working now.",
+"Somebody watch the road while I'm busy.",
+"I'm slower than some. I don't miss much.",
+"Anyone know about these? No? Then I'll learn.",
+"They called me dull at home. Dull will do here.",
+"I'll write this in the log tonight, whatever happens.",
+"I said I'd handle whatever came. This came.",
+"Go and sit down. This one's on my list now.",
+"It'll be done properly or I'll be back to do it again.",
+"No fuss, please. I've a list and this goes on top."
+]
+},
+"road/A person | Said to them, face to face": {
+"man": [
+"Good day. I'm the one they send to talk.",
+"What needs settling here?",
+"I do what I say. You should know that.",
+"Tell me the truth and we'll save an hour.",
+"I don't shout. You needn't either.",
+"I won't promise you anything I can't carry out.",
+"You'll get the same fairness from me as anyone.",
+"I'd hoped for a quiet road. Hello, though."
+],
+"woman": [
+"Hello. Let's take this in order, you and I.",
+"I'm staying here until this is settled.",
+"Is there anything I ought to know?",
+"Ask me anything. You'll get a straight answer.",
+"Let's both keep our heads, shall we?",
+"Take your time. I want to understand this.",
+"I'm hard to surprise. Just say it.",
+"You've got my full attention. What's this about?"
+]
+},
+"year/A good year | On the front, beside READ MORE": {
+"man": [
+"Good. Let's put some by while we've got it.",
+"A steady year. I like those.",
+"I slept well this year. That tells you something."
+],
+"woman": [
+"I counted twice. We really are better off.",
+"You can stop worrying tonight. I'll keep watch.",
+"I'd happily have that year again."
+]
+},
+"year/A hard year | On the front, beside READ MORE": {
+"man": [
+"It was hard, and it was nobody's fault.",
+"Get some sleep. I'll take the first watch.",
+"The gate still opens at dawn."
+],
+"woman": [
+"We've got less now. We'll work with that.",
+"Bad year. Breakfast is still at the same time.",
+"Can't sleep? Come and find me. I'll be up."
+]
+},
+"year/I am Best Fighter | They dealt the most damage": {
+"man": [
+"Worried about the next fight? Stay close to me.",
+"Best Fighter. I was keeping them off the rest of you.",
+"I still practise every morning."
+],
+"woman": [
+"Anyone want to train? I'm in the yard at dawn.",
+"They had to be stopped, so I stopped them.",
+"I'd like fewer fights this spring. I'll be ready, though."
+]
+},
+"year/I am Best Worker | A merc, the most work done": {
+"man": [
+"I do the worst job first. Then the day's easy.",
+"Was it that much? I just did the next thing.",
+"Wake me if something breaks. I don't mind."
+],
+"woman": [
+"I like a fort where every door shuts properly.",
+"Best Worker. Good, then you know who to ask.",
+"Who was counting? I never did."
+]
+},
+"year/I am Toughest | They took the most damage": {
+"man": [
+"I said I'd hold, so I held.",
+"Get behind me when it starts. I'll still be there.",
+"After a fight I count heads. Then I sit down."
+],
+"woman": [
+"Toughest, yes. I get out of bed slowly, though.",
+"Put me at the front again. I know the work.",
+"I learned to keep my feet on fishing boats."
+]
+},
+"year/I am Quick Thinker | They passed the most checks on the way": {
+"man": [
+"Everyone stops and looks at me. So I start.",
+"I'm not that quick. I just don't stand about.",
+"I always pack for things going wrong."
+],
+"woman": [
+"Something's always stuck. I allow time for it.",
+"Quick Thinker? I think slowly. I just start early.",
+"Watch me next time. You should know how, too."
+]
+},
+"year/I am Rising Star | They learned the most": {
+"man": [
+"Good. Now you can give me the harder jobs.",
+"Rising Star. I only wanted to be more use to you.",
+"I made plenty of mistakes. I kept a list."
+],
+"woman": [
+"What do you need me to learn next?",
+"Ask me to do it now. I won't need help.",
+"It's nice, trusting my own hands with it."
+]
+},
+"year/I am Most Hurt | They were wounded the most": {
+"man": [
+"I'll always tell you if I can't manage. Count on that.",
+"Most Hurt. I still turned up, didn't I?",
+"Check your straps. I check mine twice now."
+],
+"woman": [
+"Did you cover my chores? Tell me, I'll do yours.",
+"It hurt. I won't say it didn't.",
+"I know where every bandage is kept."
+]
+},
+"year/I am Best Loaner | A merc, lent out for the most gold": {
+"man": [
+"They paid for a week. They got the whole week.",
+"Who locked up here while I was away?",
+"I kept wanting to check our gate."
+],
+"woman": [
+"I worked for them the way I work for you.",
+"Put that gold towards next winter's firewood.",
+"Best Loaner. I'd still rather be useful here."
+]
 }
 },
 "own": {

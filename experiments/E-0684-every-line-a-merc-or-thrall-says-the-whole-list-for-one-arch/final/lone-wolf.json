@@ -3668,6 +3668,166 @@
 "I'd begun talking to the crows out there.",
 "If I wander off tonight, I'll come back."
 ]
+},
+"road/A thing or an animal | Anything in the road that is no person": {
+"man": [
+"No thanks after. I mean it.",
+"Is somebody following me? Don't.",
+"I'm better with nobody looking.",
+"If I call, come. I won't call.",
+"Just you and me. Suits me.",
+"Ten winters alone. I'll manage this.",
+"Stop fretting. I always turn up again.",
+"I don't need a second. Stay near, though.",
+"Odd. I looked back for you lot.",
+"I work alone. Even now.",
+"Start walking. I'll catch you up.",
+"Talk amongst yourselves. It helps, oddly."
+],
+"woman": [
+"Mind my pack. Nobody opens it.",
+"They said I'd never last alone. I'm still here.",
+"No helpers, leader. That's all I ask.",
+"Did I ask for advice?",
+"I never used to check who's behind me.",
+"Fine, stay. But over there.",
+"Say nothing kind. It puts me off.",
+"One's enough for this.",
+"Nobody taught me this. I got by.",
+"I'm not doing it for you lot. Mostly.",
+"Nobody wander off. That's my habit.",
+"You could've asked me quietly, leader."
+]
+},
+"road/A person | Said to them, face to face": {
+"man": [
+"You've got me. Only me.",
+"Are you on your own out here?",
+"I won't ask your name. Don't ask mine.",
+"I only travel near them. Talk to me.",
+"Whatever this is, I don't stay after.",
+"Short answers suit me. You?",
+"I go days without talking. Bear with me.",
+"Let's owe each other nothing after this."
+],
+"woman": [
+"I nearly went past you. I usually do.",
+"I'm not their leader. I answer for me.",
+"Say it plainly. Then I'll be off.",
+"I don't trust quickly. Don't take it hard.",
+"I've slept on roads like this. Have you?",
+"Look at me. Forget the others.",
+"Strangers are hard work. I'm trying.",
+"I'll stop here. I like some room."
+]
+},
+"year/A good year | On the front, beside READ MORE": {
+"man": [
+"Good year. I'd still have managed alone.",
+"I've run out of reasons to leave.",
+"You did well. I was nearby."
+],
+"woman": [
+"All this luck. I keep checking the door.",
+"We're better off. I did say we.",
+"Good year. Bury some of it. I always do."
+]
+},
+"year/A hard year | On the front, beside READ MORE": {
+"man": [
+"I could leave. I'm not going to.",
+"Don't feed me. I'll set some snares.",
+"You look after them. I'll watch the road."
+],
+"woman": [
+"Who's leaving? Not me.",
+"I've gone hungry alone. This is better.",
+"Bad year. I still come back at night."
+]
+},
+"year/I am Best Fighter | They dealt the most damage": {
+"man": [
+"I fight better with nobody beside me.",
+"Who was counting? I was out in front.",
+"I look back for you lot now. Annoying."
+],
+"woman": [
+"Best Fighter? I just wanted it over.",
+"Leave me the left side. All of it.",
+"Don't cheer. I'll only go further off."
+]
+},
+"year/I am Best Worker | A merc, the most work done": {
+"man": [
+"Don't help. You'll put things back wrong.",
+"It needed doing. I was awake.",
+"Give me the jobs nobody wants to share."
+],
+"woman": [
+"Best Worker. Good. Now leave me to it.",
+"Work next to me, then. No chatting.",
+"If it's done, don't come and thank me."
+]
+},
+"year/I am Toughest | They took the most damage": {
+"man": [
+"I'm still up. Go and help someone else.",
+"Toughest. It still hurts, you know.",
+"On my own, I couldn't afford to fall."
+],
+"woman": [
+"I don't go down. I'd have to be carried.",
+"Next time I'm hit, I might call you.",
+"Still standing. Don't crowd me."
+]
+},
+"year/I am Quick Thinker | They passed the most checks on the way": {
+"man": [
+"I'll go ahead. Come when I whistle.",
+"Nobody ever held a gate for me.",
+"I'd rather a locked gate than a stranger."
+],
+"woman": [
+"Quick Thinker? I had nobody to ask.",
+"Stand back, all of you. Stop suggesting things.",
+"When it's open, go through. Don't thank me."
+]
+},
+"year/I am Rising Star | They learned the most": {
+"man": [
+"I learned it alone. Mostly. You helped.",
+"I work alone. I'm just better at it now.",
+"I could teach you. Just you, no crowd."
+],
+"woman": [
+"I thought I'd nothing left to learn.",
+"Was I that bad before? Nobody said.",
+"I had no one to copy, out there."
+]
+},
+"year/I am Most Hurt | They were wounded the most": {
+"man": [
+"Out there alone, I'd have died of it.",
+"Leave the bandages outside my door.",
+"Next wound, I'll come to you first."
+],
+"woman": [
+"Who told them? I hid most of it.",
+"If I limp, don't say anything.",
+"Your stitches are neater than mine."
+]
+},
+"year/I am Best Loaner | A merc, lent out for the most gold": {
+"man": [
+"Nobody sits in my corner while I'm away.",
+"A week's work, then I'm gone. Suits me.",
+"Best Loaner. They never got my life story."
+],
+"woman": [
+"I don't sleep well in their beds.",
+"If they ask me to stay, it's no.",
+"I don't miss you. I do hurry back."
+]
 }
 },
 "own": {

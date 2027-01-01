@@ -3668,6 +3668,166 @@
 "You all managed without me? How rude.",
 "Are there new people? Somebody introduce me. I'm not shy!"
 ]
+},
+"road/A thing or an animal | Anything in the road that is no person": {
+"man": [
+"Who's nervous? I always walk this slowly!",
+"Stay behind me. You're... you're in my light, that's all.",
+"Keep breathing back there, idiot. I can hear you worrying.",
+"I got bored of waiting. Don't get the wrong idea.",
+"If you must all stare, at least stare quietly.",
+"My brother always went first. Well, now it's me!",
+"You! Don't you dare make me feel sorry for you.",
+"Nobody wish me luck! It, it puts me off.",
+"Is everybody well back? I'm only asking once!",
+"Save me some supper after this. A big bowl, idiots.",
+"Me, volunteer? No, I... my feet just moved!",
+"One scratch on any of you and I'll be furious."
+],
+"woman": [
+"Quit worrying about me! It's... it's distracting.",
+"Nobody asked me to do this. I know that, idiot!",
+"Nobody touches my squad. The squad! I said the squad!",
+"Somebody hold my bag. Carefully! There's... nothing special in it.",
+"If you got hurt, I'd have to carry you. No thanks!",
+"Two steps back. No, three. Don't argue with me!",
+"I used to hide from things like this. Forget I said that!",
+"Ugh, now I'm curious. This is your fault, idiot.",
+"Tonight I'm sitting by the fire. You may... sit there too.",
+"Be gentle with me, will you? I, I mean, watch it!",
+"Showing off? Me? I just couldn't bear watching you try.",
+"Are you watching me? W-well, don't!"
+]
+},
+"road/A person | Said to them, face to face": {
+"man": [
+"You there. Have you eaten? Just answer the question!",
+"This is me being friendly, idiot. It doesn't get friendlier.",
+"Don't smile at me. I never know what to do.",
+"Hello. There, I said it. Your turn!",
+"Are you cold? I only ask since I'm freezing.",
+"You get one chance with me. Maybe two. Don't push it!",
+"Those people behind me matter. To, to the job, I mean!",
+"Say one kind word to me and I'm leaving."
+],
+"woman": [
+"What's your name? I only want it for shouting at you.",
+"Whoever said I'm soft is a liar. Remember that.",
+"I walked all the way over here. Be grateful, idiot!",
+"Do you need something? Hurry up, before I turn nice.",
+"I don't trust you. I'd like to, so behave yourself!",
+"Have you been here long? N-never mind, forget I asked.",
+"I've shouted at people I like far more than you.",
+"Talk to me, not to them. They're too kind for you."
+]
+},
+"year/A good year | On the front, beside READ MORE": {
+"man": [
+"Don't get used to me smiling, idiot. It's only this week.",
+"I suppose I'm staying. Somebody has to keep you lot humble.",
+"You led us well this year. D-don't look at me like that!"
+],
+"woman": [
+"So it was a good year. Who's crying? It's the pollen!",
+"I wanted to complain about the year, and I've got nothing. How annoying.",
+"My old neighbours said I'd never last here. Ha! Look at us now."
+]
+},
+"year/A hard year | On the front, beside READ MORE": {
+"man": [
+"You did all you could this year, idiot. Now get some sleep.",
+"Who else would put up with you lot? I'm staying.",
+"I've got some coins saved. Take them before I change my mind!"
+],
+"woman": [
+"Nobody's leaving, are they? I only ask for... for supper.",
+"I keep counting everybody at breakfast. It's just a habit!",
+"Awful year. If you blame yourself, I'll be really cross."
+]
+},
+"year/I am Best Fighter | They dealt the most damage": {
+"man": [
+"I hit them first so they wouldn't reach you. B-by accident!",
+"Stand behind me next year, too. You're less annoying there.",
+"I lost every scrap as a boy. Don't you dare feel sorry!"
+],
+"woman": [
+"Don't get the wrong idea. They were standing too close to you.",
+"Want to hit like me? Come at dawn. I'm up anyway.",
+"Best Fighter, and my hands still shake afterwards. Forget I said that!"
+]
+},
+"year/I am Best Worker | A merc, the most work done": {
+"man": [
+"Leave the heavy work for me. You're slow, that's all!",
+"W-who told the paper? I waited until everybody was asleep!",
+"I like it when the fort's warm. For myself, obviously."
+],
+"woman": [
+"Yes, my back aches. No, you may not fetch me a cushion.",
+"Thank me once, quickly, and then look somewhere else.",
+"They used to call me lazy at home. I'd like a word."
+]
+},
+"year/I am Toughest | They took the most damage": {
+"man": [
+"It hurt, all right? Every single time. Don't spread it around.",
+"Somebody had to stand in front of you, idiot.",
+"You can hug me, but gently. A-and only today!"
+],
+"woman": [
+"Were you worried about me? You were! Well... don't be.",
+"I wanted to lie down every time. You were all watching, though.",
+"Toughest, they say. So who do I ask for a blanket?"
+]
+},
+"year/I am Quick Thinker | They passed the most checks on the way": {
+"man": [
+"You lot get so grumpy when we're stuck. I had to do something.",
+"Next time the road's blocked, ask me first. I won't even sigh.",
+"I lie awake planning ways through. For fun, not for you!"
+],
+"woman": [
+"Did you think I'd leave you stuck out there? Honestly!",
+"They used to say I think too much. Well, you got home.",
+"Bring me a puzzle tonight. You can stay and watch, I suppose."
+]
+},
+"year/I am Rising Star | They learned the most": {
+"man": [
+"You saw me practising? All of it? Even the swearing?",
+"I wanted to keep up with you. With everybody! I said everybody!",
+"So I was bad before? You could've said something!"
+],
+"woman": [
+"Star? Don't call me that at supper. Once, maybe. Quietly.",
+"If you're struggling too, come and find me. I won't laugh. Much.",
+"They said I was too stubborn to teach. I was only shy!"
+]
+},
+"year/I am Most Hurt | They were wounded the most": {
+"man": [
+"If I talked in my sleep with a fever, you heard nothing. Nothing!",
+"Whoever does my bandages has cold hands. And... thanks. I suppose.",
+"Nobody else is allowed to win this one. I mean it, idiot."
+],
+"woman": [
+"Most Hurt? Print how brave I was, then! I hardly yelled.",
+"You all fuss so much when I'm hurt. I don't hate it. There.",
+"Quit counting my bandages and look after yourself, idiot."
+]
+},
+"year/I am Best Loaner | A merc, lent out for the most gold": {
+"man": [
+"They could've kept me, you know. I came back. Work it out.",
+"Spend that gold on something warm for everybody. I was only bored.",
+"I had to be polite to them for a whole week. Never mention it."
+],
+"woman": [
+"If you lend me out again, keep my seat empty. Idiot.",
+"So I'm worth that much? T-then say so yourself sometime!",
+"I counted the days until I got home. I mean, here!"
+]
 }
 },
 "own": {

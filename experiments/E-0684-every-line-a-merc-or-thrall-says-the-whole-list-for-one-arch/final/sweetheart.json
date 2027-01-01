@@ -3668,6 +3668,166 @@
 "Be patient with me. I've forgotten where the bandages go.",
 "Who's joined since I left? I'd like to say hello properly."
 ]
+},
+"road/A thing or an animal | Anything in the road that is no person": {
+"man": [
+"Is everyone warm enough? This might take me a while.",
+"I'm a bit frightened. I'd still rather it was me.",
+"Let's not be cross with it before we've even met.",
+"Nobody shout at it.",
+"If I get hurt, don't come running. Promise me that.",
+"My brother laughs because I greet everything. Well, good day to you.",
+"When I'm done, I'm checking everybody's feet for blisters.",
+"You've done enough today, leader. Let me worry about this.",
+"No, you stay there.",
+"As a boy I carried beetles outside. I was this careful then.",
+"I'll be nice to you first.",
+"Good day. How are you, really? I've got time."
+],
+"woman": [
+"Has everybody had some water? Good. Then I'll go over.",
+"I wish I'd brought you something.",
+"Nobody touches it before I have. What if it hurt you?",
+"May I come closer? I always ask.",
+"If this goes badly, leave me and look after each other.",
+"Oh, I do hope we get along.",
+"The bold girls always went first. Today it's going to be me.",
+"Afterwards I'd like a hug. I don't mind who from.",
+"Are we all here? Let me count you before I go.",
+"It would take a lot to make me cross with you.",
+"Worry about me a little, if you like. Just do it from there.",
+"Please be kind to it, even if I can't manage."
+]
+},
+"road/A person | Said to them, face to face": {
+"man": [
+"Good day. What would you like me to call you?",
+"Am I too close? I can step back a little.",
+"Is there somebody who worries about you?",
+"I get very stubborn about my friends. Please remember that.",
+"I'm a little shy with new people. Bear with me.",
+"Whatever's happened, I'd like to hear your side.",
+"They wanted me to grow up fierce. I'd rather say hello.",
+"If I upset you, say so. I'd want to know."
+],
+"woman": [
+"Hello, love. How has today treated you?",
+"If you must be cross, be cross with me. Leave them be.",
+"I've a pear in my pocket. Would you like half?",
+"I don't want a scratch on anybody today. You included.",
+"Does it hurt anywhere? I always ask that first.",
+"I've decided to like you.",
+"I forgive quickly. Just don't harm the ones I love.",
+"You needn't raise your voice with me. I'm a good listener."
+]
+},
+"year/A good year | On the front, beside READ MORE": {
+"man": [
+"You can stop worrying for one evening now, can't you?",
+"We've enough to share. Let's find somebody who's had less luck.",
+"I hope the year was gentle with you, too."
+],
+"woman": [
+"How are you, now that it's all gone so well?",
+"Could we put a little by for the next poor traveller?",
+"I'd spend some on softer beds. You've all earned them."
+]
+},
+"year/A hard year | On the front, beside READ MORE": {
+"man": [
+"It wasn't your fault. I need you to believe that.",
+"I'm not leaving you over one bad year.",
+"If you want a cry, I've a good shoulder."
+],
+"woman": [
+"It's spring. I'm going to plant something sweet by the gate.",
+"You've carried too much of this. Give me some.",
+"I'd still choose to live here, with all of you."
+]
+},
+"year/I am Best Fighter | They dealt the most damage": {
+"man": [
+"They used to say I was too soft for fighting.",
+"Does it frighten you, that it's me? Don't let it.",
+"I only hit hard when somebody I love's in danger."
+],
+"woman": [
+"I say a little prayer for everyone I've hit.",
+"I'd never fight again, if they'd only leave you be.",
+"Best Fighter? And I can't even swat a wasp."
+]
+},
+"year/I am Best Worker | A merc, the most work done": {
+"man": [
+"I like getting it done before you've started to worry.",
+"Were you warm and comfortable? Then it was worth the work.",
+"It's nice, being useful to you all."
+],
+"woman": [
+"I work best when I can hear you all chatting.",
+"When somebody's worn out, I just do theirs as well.",
+"Don't scold the slow ones. They're trying, bless them."
+]
+},
+"year/I am Toughest | They took the most damage": {
+"man": [
+"I bruise like a peach, but I don't move.",
+"Don't wince for me, love. Have you any bruises yourself?",
+"I'm staying in front. You can't talk me out of it."
+],
+"woman": [
+"They still call me delicate. I don't mind, bless them.",
+"I'm not angry with whoever hit me. They were frightened too.",
+"I think of you all, and my knees just hold."
+]
+},
+"year/I am Quick Thinker | They passed the most checks on the way": {
+"man": [
+"Most strangers only want asking how their day's been.",
+"I can't bear you standing in the cold, waiting.",
+"If there's a way where nobody's hurt, I'll look for it."
+],
+"woman": [
+"When a door's shut, somebody's often scared behind it. Knock softly.",
+"Quick Thinker? I just didn't want a fight.",
+"Are we stuck? Sit down, rest, and let me look."
+]
+},
+"year/I am Rising Star | They learned the most": {
+"man": [
+"I wanted to be good enough to keep you safe.",
+"Is something giving you trouble? We could practise it together.",
+"I used to go quiet when I got things wrong."
+],
+"woman": [
+"I learn better when nobody shouts. Remember that with the newcomers.",
+"Rising Star! Oh, I've gone all warm.",
+"You needn't keep looking back for me now."
+]
+},
+"year/I am Most Hurt | They were wounded the most": {
+"man": [
+"Never mind my wounds. How are you feeling today?",
+"I cry when it stings. I'm not ashamed of it.",
+"I'd step in front of you again tomorrow. Don't argue."
+],
+"woman": [
+"I've forgiven every one of them. It aches less that way.",
+"Just sit with me when I'm poorly. That helps the most.",
+"Most Hurt, and I'm still called delicate. I'm not, you know."
+]
+},
+"year/I am Best Loaner | A merc, lent out for the most gold": {
+"man": [
+"I hope whoever hired me is eating properly.",
+"Spend it on something that keeps everyone warm.",
+"Was anybody lonely while I was gone? I did wonder."
+],
+"woman": [
+"All that gold? I'd have helped them for nothing.",
+"When they're cross with me, I suppose they're only tired.",
+"I'll go wherever I'm needed. Just fetch me back."
+]
 }
 },
 "own": {

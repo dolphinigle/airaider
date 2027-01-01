@@ -3344,6 +3344,154 @@
 "{n} can come near. The rest of you, don't.",
 "Send me out with {n} again. I'll hit harder."
 ]
+},
+"road/A thing or an animal | Anything in the road that is no person": {
+"man": [
+"Nobody talk to me now.",
+"Finally. I've been angry since I woke.",
+"Why's it always in my way?",
+"Touch my shoulder and I'll swing.",
+"I'll try it without shouting. Once.",
+"My fists are itching.",
+"Anyone laughs, I'll know who.",
+"After this, I want a corner to myself.",
+"Keep your advice. I won't hear it.",
+"Grr. Strange things make me angry.",
+"Don't cheer. I hate cheering.",
+"I'll do my thinking after."
+],
+"woman": [
+"Who's behind me? Get where I can see.",
+"Want it done gently? Send somebody else.",
+"If I growl, leave me be.",
+"I slept badly. Bad luck for you.",
+"Pull me off if I won't listen.",
+"Good. I needed something to growl at.",
+"Help me and you'll get an elbow.",
+"Watch it, not me.",
+"Waiting makes me worse. I'm going.",
+"Still better than my cell wall.",
+"Walk round it, they'd always tell me. No.",
+"Good. I was about to hit one of you instead."
+]
+},
+"road/A person | Said to them, face to face": {
+"man": [
+"Talk fast. My temper's short.",
+"One step closer and I swing.",
+"I'm told to talk. I hate talking.",
+"What? What do you want?",
+"I hit somebody for whistling once.",
+"Say it plain. Tricks make me angry.",
+"I'm holding my temper. Help me.",
+"Even my own lot won't sit by me."
+],
+"woman": [
+"Don't move quick. I hit what moves.",
+"Call me sweet and I'll flatten you.",
+"I wake up angry. It isn't you.",
+"Keep your voice down. Noise makes me worse.",
+"Pity me and I'll knock you down.",
+"Your name. Now.",
+"I'm not the kind one. Understand?",
+"Do you want a fight? Say so."
+]
+},
+"year/A good year | On the front, beside READ MORE": {
+"man": [
+"Fat year. Now somebody will try robbing us.",
+"Good year. Don't slap my back.",
+"You're all so cheerful. Do it over there."
+],
+"woman": [
+"We did well? Then quit shouting about it.",
+"Touch what we've got. I'll have your fingers.",
+"Better off? Get thicker doors."
+]
+},
+"year/A hard year | On the front, beside READ MORE": {
+"man": [
+"Rotten year. Let me at it.",
+"Don't you dare cry near me.",
+"I punch my wall. I'm still angry."
+],
+"woman": [
+"Anyone laughing at us? I'll find them.",
+"We're worse off. I hate it. Hate it!",
+"Chin up, or I'll lift it for you."
+]
+},
+"year/I am Best Fighter | They dealt the most damage": {
+"man": [
+"Too quiet in here. My fists itch.",
+"I don't remember faces. Just the noise.",
+"Hitting's easy. I hate the quiet after."
+],
+"woman": [
+"They should've run. I'd have chased them.",
+"I was angry. They were near.",
+"Best Fighter. So move over."
+]
+},
+"year/I am Best Thrall | A thrall, the most work done": {
+"man": [
+"I work angry. It goes faster.",
+"Best Thrall? Say that again. Slowly.",
+"You other thralls, keep up or keep clear."
+],
+"woman": [
+"I did the most. Now nobody wake me.",
+"I hate the work. I hate losing more.",
+"More work. Now. Before I hit someone."
+]
+},
+"year/I am Toughest | They took the most damage": {
+"man": [
+"Every blow just made me worse.",
+"They hit me. I got angry. That's all.",
+"Fall down? Me? Never."
+],
+"woman": [
+"Still standing. Go and tell them that.",
+"Don't fuss. I'll growl if it's bad.",
+"They got tired. I didn't."
+]
+},
+"year/I am Quick Thinker | They passed the most checks on the way": {
+"man": [
+"Thinker? Who are you calling a thinker?",
+"Don't discuss it. Get behind me.",
+"Strangers talk too long. I just stare."
+],
+"woman": [
+"You lot were still talking. I'd moved.",
+"Say I can't get through. Go on, say it.",
+"Something in our road? Leave it to me."
+]
+},
+"year/I am Rising Star | They learned the most": {
+"man": [
+"I'm better now. So be careful.",
+"Don't praise me. Give me something harder.",
+"Teach me. But keep your hands off."
+],
+"woman": [
+"They said I couldn't be taught. Where are they?",
+"Whoever laughed at me learning, come here.",
+"I hated being bad at it."
+]
+},
+"year/I am Most Hurt | They were wounded the most": {
+"man": [
+"I see them and I'm already running.",
+"Somebody owes me for every wound.",
+"No pity. I mean it."
+],
+"woman": [
+"Wounds make me meaner. Good.",
+"When it aches, keep away from my cell.",
+"Don't wake me when I'm hurt. I swing."
+]
 }
 },
 "own": {

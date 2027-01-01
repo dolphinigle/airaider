@@ -3344,6 +3344,154 @@
 "Good, {n}'s here. I was running short of people to tease.",
 "I'd have charmed you back myself, {n}."
 ]
+},
+"road/A thing or an animal | Anything in the road that is no person": {
+"man": [
+"You picked me for this? I'm flattered, truly.",
+"I've never courted anything quite like you.",
+"I want to impress you more than I should.",
+"I always begin with a compliment. Give me a moment.",
+"It's easier with people. I know what they like hearing.",
+"Sit by my bars tonight, and I'll describe all this.",
+"Oh, I do hate being ignored.",
+"Who's going to praise me afterwards? I'd like a volunteer.",
+"My brother said I'd flirt with anything. Here I am.",
+"Watch from the left. It's my better side.",
+"Walk me halfway? I like having you near.",
+"I've walked up to so many strangers, and never this slowly."
+],
+"woman": [
+"Don't be jealous. I'll look at you again after.",
+"Would you miss me? Answer before I get there.",
+"You have my whole attention, darling.",
+"This feels like crossing the floor to ask for a dance.",
+"I'm a bit frightened, and I'd like you to notice.",
+"Whoever's fondest of me, stand closest.",
+"First impressions matter. How do I look?",
+"I used to bat my eyes and others did this.",
+"Oh, my heart's racing. I rather like it.",
+"Better this than another day admiring my cell wall.",
+"May I walk beside you when this is done?",
+"People think I only flirt. Watch me now."
+]
+},
+"road/A person | Said to them, face to face": {
+"man": [
+"What do your friends call you? I'd like to use it.",
+"Eyes on me, darling. I get jealous.",
+"Would you believe me if I said I like you?",
+"May I come a step closer?",
+"I was hoping for somebody interesting today. Is it you?",
+"I answer to the company, but the flattery's all mine.",
+"Strangers are my weakness. Be gentle with me.",
+"They sent me because I'm hard to refuse."
+],
+"woman": [
+"Has anyone paid you a compliment today? May I?",
+"Forgive me, darling, I'm staring.",
+"I've been turned down before. I'll survive you.",
+"I've won over jailers, you know. You're next.",
+"I want you to like me. I always do.",
+"I only fib about small things. Ask me something big.",
+"Do you blush easily? I'd love to find out.",
+"Let's be good to each other, you and I."
+]
+},
+"year/A good year | On the front, beside READ MORE": {
+"man": [
+"Good fortune suits you. Come closer, let me see it.",
+"A year this good, and nobody's asked me to dance?",
+"You laugh more when we're doing well. I listen for it."
+],
+"woman": [
+"Fewer worries now? Then visit my cell more often.",
+"I feel like flirting with everybody. Blame the good year.",
+"I've fretted over you all. Now I can simply admire you."
+]
+},
+"year/A hard year | On the front, beside READ MORE": {
+"man": [
+"That year was hard on you. Lean on me.",
+"We're poorer, and I still like the look of you.",
+"We're short of coin. Let me flirt with the traders."
+],
+"woman": [
+"I worry when you go quiet. Grumble at me instead.",
+"I can't mend a bad year. I can hold your hand.",
+"Such a bad year, and I still got fond of you."
+]
+},
+"year/I am Best Fighter | They dealt the most damage": {
+"man": [
+"I'd much rather be kissed than feared, you know.",
+"Did you see me fight? Say I looked good.",
+"All that fighting, and it's your good opinion I want."
+],
+"woman": [
+"Suitors used to promise they'd protect me. I'd protect them now.",
+"Do I frighten you now? Oh, don't let me. Come here.",
+"I look them in the eye first. It's only polite."
+]
+},
+"year/I am Best Thrall | A thrall, the most work done": {
+"man": [
+"So you noticed how hard I work. I hoped you would.",
+"Nobody in the cells works harder. Come down and praise me.",
+"Give me the heavy jobs, if you'll stop and watch."
+],
+"woman": [
+"Best of the thralls. Say it slowly, I'm enjoying it.",
+"Don't be jealous, you in the cells. Share my supper.",
+"I work faster when you stop by. Do stop by."
+]
+},
+"year/I am Toughest | They took the most damage": {
+"man": [
+"Somebody fuss over me tonight. I've earned it.",
+"My knees shake afterwards. Lend me your arm next time?",
+"I'd hate you to see me fall. So I don't."
+],
+"woman": [
+"Would you have caught me, if I'd fallen?",
+"I used to faint on purpose, just to be caught.",
+"Still standing, and I'd still dance with you tonight."
+]
+},
+"year/I am Quick Thinker | They passed the most checks on the way": {
+"man": [
+"I learned it getting into dances without an invitation.",
+"Were you impressed? I do it mostly to impress you.",
+"You look at me when we're stuck. I love that look."
+],
+"woman": [
+"My heart pounds every time. Did I look calm to you?",
+"People praise my eyes. Praise my quick head for a change.",
+"Stuck again? Take my arm, I'll find us a way."
+]
+},
+"year/I am Rising Star | They learned the most": {
+"man": [
+"Flirting was all I was good at. This feels better.",
+"Correct me again. I like how patient you are.",
+"You've watched me get better. I felt it, and I liked it."
+],
+"woman": [
+"Do you like me better, now I'm so much better?",
+"I can do it alone now. Come and help me anyway.",
+"Praise my work again. I'm blushing, and I never blush."
+]
+},
+"year/I am Most Hurt | They were wounded the most": {
+"man": [
+"I'm brave while you're looking. The nights are harder.",
+"You look at me so tenderly when I'm bleeding. Do it now.",
+"Do my bandages yourself next time. I'd like that."
+],
+"woman": [
+"I flirt most when it hurts. Now you know.",
+"Worry about me a bit. It does me good.",
+"Kiss it better? I can show you where."
+]
 }
 },
 "own": {

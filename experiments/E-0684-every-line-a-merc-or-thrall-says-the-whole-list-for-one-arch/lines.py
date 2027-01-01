@@ -25,9 +25,10 @@ def put(b, x): p = b.split('/', 2 if b.startswith('own/') else 1); return '/'.jo
 def moments(group, v): i = 3 if thrall(v) else 2; return [x[0] for x in SRC[group] if x[i]]
 def own_moments(v): return [x for x in OWN if x not in ('' if not thrall(v) else [OWN[0]])]
 GROUPS = {  # the calls of one voice, in the brief's order; a big group in parts, the slices of its moments
-    'prestige': 1, 'own': 0, 'orders': 0, 'week': 3, 'paper': 2, 'out': 1, 'envoy': 1, 'lands': 1, 'foes': 2, 'boss': 2, 'after': 1, 'home': 1, 'retire': 1, 'curio': 0}  # orders and curio go with lands
-PAIR = {'retire'}  # groups whose man's and woman's lines are written in one call, side by side under each moment
-def need(group, title): return {'curio': 1}.get(group, 3)  # three a comment since D-1103 point 2875, Prestige too since it was written again with thinking
+    'prestige': 1, 'own': 0, 'orders': 0, 'week': 3, 'paper': 2, 'out': 1, 'envoy': 1, 'lands': 1, 'foes': 2, 'boss': 2, 'after': 1, 'home': 1, 'retire': 1, 'road': 1, 'year': 1, 'curio': 0}  # orders and curio go with lands
+PAIR = {'retire', 'road', 'year'}  # groups whose man's and woman's lines are written in one call, side by side under each moment
+ROAD = {'A thing or an animal | Anything in the road that is no person': 12, 'A person | Said to them, face to face': 8}
+def need(group, title): return ROAD[title.split('/', 1)[-1]] if group == 'road' else {'curio': 1}.get(group, 3)  # three a comment since D-1103 point 2875, Prestige too since it was written again with thinking
 def key(group, sex, title): return f'{group}/{sex}/{title}'  # own lines: own/<skill>/<gender>/<moment>
 def called(v, x=None):  # "ice queen/king" -> "ice king" for a man, "ice queen" for a woman
     n = {'thrall: Still in charge': 'one who still gives the orders', 'thrall: Enduring': 'one who endures'}.get(v) or v.replace('thrall: ', '')

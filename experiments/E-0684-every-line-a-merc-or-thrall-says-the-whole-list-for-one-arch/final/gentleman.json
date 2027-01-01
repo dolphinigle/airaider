@@ -2140,6 +2140,97 @@
 "You asked so kindly. How could I refuse?",
 "I'm a little out of step. Do bear with me."
 ]
+},
+"road/A thing or an animal | Anything in the road that is no person": {
+"man": [
+"Allow me, everyone. I'd be glad to.",
+"With your permission, I'll go first.",
+"Pardon the intrusion.",
+"Nobody laugh at it, if you'd be so kind.",
+"I confess, I'm a trifle nervous.",
+"Dear me, what is the etiquette here?",
+"Whatever you are, I shall be fair with you.",
+"Thank you all for waiting so patiently.",
+"I shall write a long letter about this tonight.",
+"If I blunder, do tell me gently.",
+"I was teased for bowing to everything. I still do.",
+"I couldn't possibly send one of you instead."
+]
+},
+"road/A person | Said to them, face to face": {
+"man": [
+"How do you do?",
+"May I ask what I should call you?",
+"I shan't lie to you, whatever happens.",
+"Is this a convenient moment?",
+"You'll hear no insults from me, I promise.",
+"Do speak first. I'm in no hurry.",
+"I'd never strike anyone without fair warning.",
+"Let's be civil, whatever our business is."
+]
+},
+"year/A good year | On the front, beside READ MORE": {
+"man": [
+"A splendid year! Allow me to congratulate you.",
+"I do hope our rivals prospered too.",
+"What a thoroughly agreeable year!"
+]
+},
+"year/A hard year | On the front, beside READ MORE": {
+"man": [
+"It was a trifle trying, I confess.",
+"Whatever we still owe anyone, we shall pay.",
+"May I sit with you? It's been a wearying year."
+]
+},
+"year/I am Best Fighter | They dealt the most damage": {
+"man": [
+"Best Fighter? I only hope I fought fairly.",
+"My old teacher would just ask whether I bowed.",
+"Do print that I bear them no grudge."
+]
+},
+"year/I am Best Worker | A merc, the most work done": {
+"man": [
+"It was no trouble at all, truly.",
+"I said I'd see to it, so I did.",
+"Back home, they said gentlemen don't work. What nonsense!"
+]
+},
+"year/I am Toughest | They took the most damage": {
+"man": [
+"They hit splendidly. I simply declined to fall.",
+"Did I swear at all? I do hope not.",
+"I'd promised to stand there, you see."
+]
+},
+"year/I am Quick Thinker | They passed the most checks on the way": {
+"man": [
+"I do hope we closed everything behind us.",
+"Nobody had to be fought. I'm so glad of that.",
+"I enjoy a stubborn stranger. One simply stays courteous."
+]
+},
+"year/I am Rising Star | They learned the most": {
+"man": [
+"Whoever corrected me, thank you. You were quite right.",
+"May I show somebody what I've learned? I'd be delighted.",
+"My old tutor despaired of me. I must write to him."
+]
+},
+"year/I am Most Hurt | They were wounded the most": {
+"man": [
+"A few scratches. Let's not make a fuss.",
+"Did I bleed on anyone? I'm terribly sorry.",
+"Even so, I shan't start fighting dirty."
+]
+},
+"year/I am Best Loaner | A merc, lent out for the most gold": {
+"man": [
+"They were promised a full week, so I stayed one.",
+"By all means, lend me out again. I'm delighted to help.",
+"Was the gold fair? I'd hate them to feel overcharged."
+]
 }
 },
 "own": {

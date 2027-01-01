@@ -3668,6 +3668,166 @@
 "I've signed again. My hand wasn't steady.",
 "Does my word still count here?"
 ]
+},
+"road/A thing or an animal | Anything in the road that is no person": {
+"man": [
+"I promised myself I'd never send another ahead.",
+"Has anyone here a prior claim on this?",
+"Hold me to this, all of you.",
+"If I promise it anything, you are my witnesses.",
+"Nobody made me. I offered, so I'm bound.",
+"What do we owe it, I wonder?",
+"Should I be delayed, my debts are written down.",
+"Forgive me. I must do this properly.",
+"I still owe someone a letter. After this, then.",
+"They laughed when I kept my promise to a scarecrow.",
+"Is it too late to read my contract again?",
+"I don't like it. I still said yes."
+],
+"woman": [
+"Whatever I begin here, I finish. My solemn promise.",
+"Nobody swear to anything until I'm back.",
+"Mine to answer for, whatever comes of it.",
+"Does it belong to somebody? I'd want to ask.",
+"Let me recall exactly what I undertook to do.",
+"If I wrong you, I shall make amends.",
+"Somebody note the hour. I like to be exact.",
+"I owed this company a turn. Here it is.",
+"My old captain would call this keeping faith.",
+"You may hold my purse. Count it first.",
+"I'm nervous. That doesn't release me.",
+"Good. I was afraid I'd have nothing to honour today."
+]
+},
+"road/A person | Said to them, face to face": {
+"man": [
+"Do I owe you anything? I'd want to know.",
+"What were you promised, and by whom?",
+"Are you bound to somebody, as I am?",
+"I won't lie to you. I never learned how.",
+"Your name, stranger? I'd like to use it properly.",
+"I've kept promises to worse than either of us.",
+"Ask me anything but to break a vow.",
+"Good day. I'm slow to promise, so bear with me."
+],
+"woman": [
+"Careful what you ask. I may say yes.",
+"I'm sworn to this company. You should know that first.",
+"Speak slowly. I shall remember all of it.",
+"I'd sooner you called me a fool than a liar.",
+"May I have your honest answer? You'll get mine.",
+"I don't know you. I'll still deal honestly.",
+"Who is waiting for you? Somebody always waits for me.",
+"Good day. I answer for everything I say."
+]
+},
+"year/A good year | On the front, beside READ MORE": {
+"man": [
+"Whom do we owe? Let us pay them first.",
+"Better offers may come now. I am already sworn.",
+"I am content. I don't say that lightly."
+],
+"woman": [
+"Now we can refuse any job that needs a lie.",
+"Has anybody a debt? I could help now.",
+"I bound myself to the right company."
+]
+},
+"year/A hard year | On the front, beside READ MORE": {
+"man": [
+"I signed for the hard years as well.",
+"It grieves me. I remain at your service.",
+"A bad year, but nobody's fault. I'd swear to it."
+],
+"woman": [
+"I would sign with you again this morning.",
+"A bad year. Whom do we still owe?",
+"I feel I owe you a better year."
+]
+},
+"year/I am Best Fighter | They dealt the most damage": {
+"man": [
+"I swore to guard you. I took it seriously.",
+"Did I strike anybody who had yielded? It worries me.",
+"I never strike from behind. Print that too."
+],
+"woman": [
+"I hit hard, and I never break a truce.",
+"Shall I teach you? Swear you'll spare the beaten.",
+"I take no joy in it. I had promised."
+]
+},
+"year/I am Best Worker | A merc, the most work done": {
+"man": [
+"Ask me carefully. I will actually do it.",
+"Who still waits on something I promised? Come forward.",
+"I can't sleep with a promised job half done."
+],
+"woman": [
+"You pay for a full day. You get one.",
+"When you say soon, I hear today.",
+"This fort shelters me. I owe it my work."
+]
+},
+"year/I am Toughest | They took the most damage": {
+"man": [
+"I am not allowed to die. I promised somebody.",
+"Yes, it hurts. I had still promised.",
+"I said I wouldn't move. I meant it."
+],
+"woman": [
+"I bear no grudge. Every blow is forgiven.",
+"I fear breaking a promise. Blows, rather less.",
+"If I ever step back, ask me what's wrong."
+]
+},
+"year/I am Quick Thinker | They passed the most checks on the way": {
+"man": [
+"If we break a gate, we owe somebody a gate.",
+"Whatever I promise a stranger, we must honour.",
+"I'd promised you we'd arrive. I had to think."
+],
+"woman": [
+"Quick? I weigh every promise before I make it.",
+"A gatekeeper has sworn something too. I respect that.",
+"Next closed road, call me. I'm bound to come."
+]
+},
+"year/I am Rising Star | They learned the most": {
+"man": [
+"Whoever taught me, I owe you a debt.",
+"Good. I can promise you more than I could.",
+"Name your terms, and I'll teach you what I know."
+],
+"woman": [
+"Am I good enough now to be relied upon?",
+"Rising Star? Then more will be asked of me. Good.",
+"At last, I'm as good as I said I'd be."
+]
+},
+"year/I am Most Hurt | They were wounded the most": {
+"man": [
+"Did my bleeding make anybody late? I apologise.",
+"Most Hurt, and not one promise broken.",
+"If the healer says rest, I rest. I promised."
+],
+"woman": [
+"I never swore to come back unhurt. Only to come back.",
+"Don't hide your own wounds from me. Swear it.",
+"I was frightened, some nights. I'd given my promise."
+]
+},
+"year/I am Best Loaner | A merc, lent out for the most gold": {
+"man": [
+"Was the gold all there? I felt answerable for it.",
+"Lend me anywhere. I am still sworn to you.",
+"A week was promised. I give seven whole days."
+],
+"woman": [
+"If they were unsatisfied, I'd return the gold myself.",
+"I count the days until I'm due back here.",
+"Before you lend me, read me the terms. All of them."
+]
 }
 },
 "own": {

@@ -3668,6 +3668,166 @@
 "Walk me round the walls? I've lost my bearings.",
 "How long am I back for? Who knows?"
 ]
+},
+"road/A thing or an animal | Anything in the road that is no person": {
+"man": [
+"Nobody planned this. That's why I fancy it.",
+"Why me? Why not? It feels right today.",
+"Anyone coming along? It's only a few steps.",
+"Don't ask how long. I never know.",
+"My brother would want a plan first. Not me.",
+"You've got the road too, then. We'll share.",
+"No promises. I'll see how it feels.",
+"After this, I'm choosing the next turning.",
+"I could go round. I don't want to.",
+"Who'll take my pack? I like to go light.",
+"Somebody else do the worrying. I'm off.",
+"Which way's the wind? Right, here I go."
+],
+"woman": [
+"They all said I'd settle down. Look where I'm walking!",
+"Ooh, I didn't know today had this in it.",
+"Been here long? I couldn't bear it, myself.",
+"Don't call me back. I only go faster.",
+"I never walk straight up. I take the pretty way.",
+"You're not on anyone's map, are you?",
+"Somebody watch for rain while I'm busy.",
+"If this takes all day, we'll sleep under the stars.",
+"I'd hate to only hear about this one.",
+"Give me some room and some sky.",
+"Come with me, someone. It's nicer with two.",
+"My feet decided before I did."
+]
+},
+"road/A person | Said to them, face to face": {
+"man": [
+"Morning! Or is it evening? I never know.",
+"No plan for you. Isn't that nice?",
+"What's over the next hill? Have you been?",
+"Got a name, or do you go without?",
+"I could've had a farm. I'd never have met you.",
+"Think it'll rain?",
+"I can't promise you anything. I never do.",
+"Come along with us after. Why not?"
+],
+"woman": [
+"Hello, you. I nearly took the other road.",
+"First things first. Are you free to go?",
+"They said never talk to strangers. So I left.",
+"I talk better walking. Do you?",
+"Does anyone own your days? Nobody owns mine.",
+"Smell that air! Now, who are you?",
+"I'll be miles off tomorrow. Say what you like.",
+"Where would you go, if nothing stopped you?"
+]
+},
+"year/A good year | On the front, beside READ MORE": {
+"man": [
+"We're better off? Then who's coming to see the sea?",
+"I meant to leave by now. Why would I?",
+"Richer, and my bag's still light!"
+],
+"woman": [
+"They said roaming would leave me poor. Look at us!",
+"I've stopped sleeping nearest the door. Who knows why?",
+"All this good luck, and nobody's fenced me in."
+]
+},
+"year/A hard year | On the front, beside READ MORE": {
+"man": [
+"Poorer? I left home with less.",
+"I could've gone. I didn't want to.",
+"It's warm out. Leave the worrying indoors for an hour."
+],
+"woman": [
+"Rough road, that year. Who fancies a different one?",
+"I know which weeds are good to eat. Come along!",
+"Stop counting what's gone. Come out and smell the grass."
+]
+},
+"year/I am Best Fighter | They dealt the most damage": {
+"man": [
+"I don't plan a blow. My arm just goes.",
+"Somebody blocks my road and I get... lively.",
+"Best Fighter? I only wanted them out of the way."
+],
+"woman": [
+"Corner me and I hit twice as hard.",
+"No teacher would have me. I never stood where they said.",
+"Hitting that hard feels like running downhill. Try it!"
+]
+},
+"year/I am Best Worker | A merc, the most work done": {
+"man": [
+"Nobody gave me hours. That's how it got done.",
+"I felt like working. Why not?",
+"Me, the hard worker? They'd laugh at that back home."
+],
+"woman": [
+"Now don't go giving me set hours!",
+"Work's done. Who's coming to find a river?",
+"I name every road I know while I work."
+]
+},
+"year/I am Toughest | They took the most damage": {
+"man": [
+"I've slept in hail. Blows are shorter.",
+"Still standing? Still walking, more like!",
+"They hit me, and I think about the next hill."
+],
+"woman": [
+"I bend with it, like grass. Then up I come.",
+"Bruises? Cold stream. Come with me.",
+"Toughest? A good sunset still makes me cry."
+]
+},
+"year/I am Quick Thinker | They passed the most checks on the way": {
+"man": [
+"I never have a plan. It leaves plenty of room.",
+"Ask a stranger about the weather. They soften right up.",
+"No way through? Follow the sheep."
+],
+"woman": [
+"I can't sleep if I know something's locked.",
+"Don't ask how. I'd do it differently tomorrow.",
+"Road's broken? Good, we'll see somewhere new."
+]
+},
+"year/I am Rising Star | They learned the most": {
+"man": [
+"Nobody made me learn it. That's why it stuck.",
+"I got better? I was only following my nose.",
+"Why not try it backwards? That's how I learn."
+],
+"woman": [
+"I finally stuck at something. Don't make a fuss.",
+"Practising every day, and I'm not bored. Strange!",
+"What'll I be good at next? Who knows?"
+]
+},
+"year/I am Most Hurt | They were wounded the most": {
+"man": [
+"Next time I'm laid up, put my bed outside.",
+"I never look where I'm going. You've noticed, then?",
+"My legs still want the road. Good legs."
+],
+"woman": [
+"Whoever patches me up, come walking with me. Why not?",
+"Most Hurt? I'd still go out tomorrow.",
+"When I'm in bed, somebody describe the sky to me."
+]
+},
+"year/I am Best Loaner | A merc, lent out for the most gold": {
+"man": [
+"Strange bed, new view. Send me again!",
+"A week's just right. Any longer and I'd bolt.",
+"Hire me out somewhere by the sea next. Why not?"
+],
+"woman": [
+"They can borrow me. Nobody gets to own me.",
+"I always take the long way back. Did you notice?",
+"Whoever hires me, leave a window open."
+]
 }
 },
 "own": {

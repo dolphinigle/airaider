@@ -3668,6 +3668,166 @@
 "Don't announce me. I'm back.",
 "Nobody there knows where I went. Good."
 ]
+},
+"road/A thing or an animal | Anything in the road that is no person": {
+"man": [
+"Who knew we'd take this road?",
+"Somebody wants me to touch it.",
+"If I vanish, question everyone.",
+"Which of you saw it first?",
+"Did I imagine this one, too?",
+"Leader, did you know about this?",
+"I'm changing my lock after this.",
+"Who gains if I stop here?",
+"I never walk up in a straight line.",
+"Who's writing this down?",
+"They'll blame me for this. You'll see.",
+"It was quiet all morning. I said so. Nobody listened."
+],
+"woman": [
+"Who paid for this?",
+"They'd expect me to walk past.",
+"You don't fool me.",
+"Why did nobody warn us about this?",
+"I've dreamt about this. Who did I tell?",
+"Remember who told us to come this way.",
+"Somebody's counting my steps. I can feel it.",
+"Act normal. They'll want to see us worried.",
+"I'll tell you what I find. Most of it.",
+"At home they called me jumpy. Now look.",
+"Too convenient, this.",
+"Please, let it be chance. Just once."
+]
+},
+"road/A person | Said to them, face to face": {
+"man": [
+"Did they tell you I'd come?",
+"Say it quietly. They listen.",
+"Have we met? Think before you answer.",
+"I'll give you a name. Not mine.",
+"Are they watching you, too?",
+"It's nothing personal. I suspect everybody.",
+"If this is a trick, tell me now.",
+"I ask everything twice. Don't take offence."
+],
+"woman": [
+"Nod if somebody's listening.",
+"I want to trust you. It's been years.",
+"Whoever they are, I'm not with them.",
+"Why this road? Why today?",
+"Don't tell them you spoke to me.",
+"Were you expecting me, or just anybody?",
+"Who else knows you're here?",
+"Look past my shoulder. Who's following me?"
+]
+},
+"year/A good year | On the front, beside READ MORE": {
+"man": [
+"Good year. Who's been counting our gold?",
+"They let us have this one. Why?",
+"I slept right through once. That's how good."
+],
+"woman": [
+"We're worth robbing now. Think about that.",
+"I nearly trusted somebody this year.",
+"Tell strangers it was a terrible year."
+]
+},
+"year/A hard year | On the front, beside READ MORE": {
+"man": [
+"Nobody's fault? Who told you that?",
+"They thought we'd leave. We're still here.",
+"Who gains if we're poor?"
+],
+"woman": [
+"Stay close. They'd like us scattered now.",
+"Who's smiling about our bad year?",
+"New year. I'm changing the locks tonight."
+]
+},
+"year/I am Best Fighter | They dealt the most damage": {
+"man": [
+"Who was counting my blows? From where?",
+"I hit first. They were going to.",
+"Now they know who to take out first."
+],
+"woman": [
+"Don't print how I fight. They can read.",
+"Best Fighter? I still sleep facing the door.",
+"Tell them I hit softly. Please."
+]
+},
+"year/I am Best Worker | A merc, the most work done": {
+"man": [
+"Working late, I hear who's creeping about.",
+"Do it yourself. Then nobody's tampered with it.",
+"Work gets me into every room. I look."
+],
+"woman": [
+"Who's been watching me work all year?",
+"I can't sit idle. That's when they come.",
+"I finished it. Now I'm guarding it."
+]
+},
+"year/I am Toughest | They took the most damage": {
+"man": [
+"Why do they always aim at me?",
+"Still standing. That'll worry them.",
+"They've tried hitting me. What's next, poison?"
+],
+"woman": [
+"That many blows? That's no accident.",
+"I won't fall. They'd go through my pockets.",
+"I'm always braced. Even at supper."
+]
+},
+"year/I am Quick Thinker | They passed the most checks on the way": {
+"man": [
+"Who shut it? I ask that first.",
+"Strangers lie. I listen for which bit.",
+"I always look for the second way out."
+],
+"woman": [
+"They called me suspicious. Who got you through?",
+"Quick Thinker... So they know I've worked it out.",
+"Let me do the talking. You tell strangers everything."
+]
+},
+"year/I am Rising Star | They learned the most": {
+"man": [
+"Who told the paper I'd been practising?",
+"I had to improve. They're improving too.",
+"Say I'm still hopeless. Say it loudly."
+],
+"woman": [
+"Who taught me? Why do you ask?",
+"Teach me the bit you're leaving out.",
+"They thought I was harmless. Good."
+]
+},
+"year/I am Most Hurt | They were wounded the most": {
+"man": [
+"What was in that ointment? Be honest.",
+"I wrote down every wound. There's a pattern.",
+"Sit with me. Watch the window."
+],
+"woman": [
+"I hate sleeping while I heal. Anyone could come.",
+"Don't print which side is weaker.",
+"Careless? No. They picked me out."
+]
+},
+"year/I am Best Loaner | A merc, lent out for the most gold": {
+"man": [
+"Who pays that much for me? Why?",
+"If they asked about you, I said nothing.",
+"I never sleep under a stranger's roof."
+],
+"woman": [
+"Their gold? Bite every coin.",
+"If they won't return me, come quickly.",
+"Wherever you lend me, I count the doors."
+]
 }
 },
 "own": {

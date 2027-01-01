@@ -3668,6 +3668,166 @@
 "My people held a farewell for the warrior. Now I must explain.",
 "I retired before I met my better. That brought me back."
 ]
+},
+"road/A thing or an animal | Anything in the road that is no person": {
+"man": [
+"I swore an oath to go first. Today I honour it.",
+"Let no one help me unless I ask. I will ask.",
+"Is there honour in this? I will look for it.",
+"I bow before I begin. Laugh if you must.",
+"Do not praise me yet. I have done nothing.",
+"Leader, I chose to step up. Put no blame on the others.",
+"I hung back as a boy, and it shamed me. Never again.",
+"Quiet, please. I am saying my oath.",
+"The old warriors at home would be judging my walk now.",
+"I owe this company a debt. Let me pay some of it.",
+"Whatever comes of this, I will make no excuses.",
+"You, there. I greet you in my ancestors' name."
+],
+"woman": [
+"Ancestors, look this way. I want you to see this.",
+"I am uneasy, and not ashamed to say it.",
+"My old rival would be halfway there by now. Faster, then.",
+"Leader, judge me by this, not by my boasting.",
+"I come to you openly, from the front.",
+"Nobody cheats on my behalf. I will do this fairly.",
+"I am too proud to ask for advice. Somebody offer it.",
+"Hold my place in the line. I will return to it.",
+"Remember that I walked up to it. I did not creep.",
+"If I do this badly, tell me so to my face.",
+"Let this ask something hard of me.",
+"You were here before us. I will show you proper respect."
+]
+},
+"road/A person | Said to them, face to face": {
+"man": [
+"What name do your ancestors know you by?",
+"You have my word, stranger. No blow from behind.",
+"Do you hold to any oath? I hold to four.",
+"Speak plainly to me. I have no ear for hints.",
+"Is there a debt between us? I forget faces, never debts.",
+"Do not flatter me. Others have tried.",
+"In my homeland, strangers trade names before anything else. Will you?",
+"Look at me when we speak. I will look at you."
+],
+"woman": [
+"Which land is yours, stranger? I would hear about its warriors.",
+"Ask what you like of me, but never ask me to kneel.",
+"I bring you no old grudge. We begin clean.",
+"Whoever you serve, I came to speak with you.",
+"If my company has insulted you, I will answer for it.",
+"I judged a stranger too quickly one summer. I am slower now.",
+"Are you my equal? I hope so.",
+"Have you heard my homeland's songs? Then you know how I was raised."
+]
+},
+"year/A good year | On the front, beside READ MORE": {
+"man": [
+"We have grown strong. Now let us seek out stronger enemies.",
+"I swore my oath in the right house.",
+"Good fortune makes arms soft. Train with me at dawn."
+],
+"woman": [
+"I can speak of this year without lowering my eyes.",
+"Walk taller, all of you. This company has a name now.",
+"I feared comfort would dull me. It has not."
+]
+},
+"year/A hard year | On the front, beside READ MORE": {
+"man": [
+"I did not swear my oath to your gold. I stay.",
+"Pay me last. I can wait longer than the others.",
+"I will hear no excuses for this year, and no blame."
+],
+"woman": [
+"Is anyone ashamed? Do not be. I see no cowards here.",
+"It weighed on me too, leader. Let us carry it together.",
+"This year was a strong enemy. I salute it."
+]
+},
+"year/I am Best Fighter | They dealt the most damage": {
+"man": [
+"Who here can beat me? I ask it with hope.",
+"Print the names of those I faced. They deserve ink too.",
+"I used no tricks. Let the paper say that also."
+],
+"woman": [
+"Best Fighter? Then the hardest enemy is my duty now.",
+"At home they measured me against my brother. Let them measure him now.",
+"Those I struck down had courage. I think of them at night."
+]
+},
+"year/I am Best Worker | A merc, the most work done": {
+"man": [
+"I swore to serve this fort. My oath covers dull work too.",
+"Nobody sings about work. I would like one song.",
+"Do not thank me. I eat here, so I work here."
+],
+"woman": [
+"In my clan, warriors who would not work ate last.",
+"Leaving work undone feels like fleeing the field.",
+"I dreamed of glory in battle. Still, this honour pleases me."
+]
+},
+"year/I am Toughest | They took the most damage": {
+"man": [
+"Nobody made me kneel. That is what I am proud of.",
+"It hurt. I will not lie to you about that.",
+"Strike harder next time. I can bear it."
+],
+"woman": [
+"I swore I would stand. So I stood.",
+"Let them come at me first. I ask it as an honour.",
+"You call it stubborn here? My clan calls it good manners."
+]
+},
+"year/I am Quick Thinker | They passed the most checks on the way": {
+"man": [
+"Do not call me cunning. Where I was born, that is an insult.",
+"A barred road is an opponent too. I do not turn back.",
+"We promise to arrive. A broken bridge is no excuse."
+],
+"woman": [
+"Quick Thinker? My old war band will laugh until they weep.",
+"Whatever I promise a stranger on the road, this company must honour.",
+"I won without drawing blood. It pleases me more than I expected."
+]
+},
+"year/I am Rising Star | They learned the most": {
+"man": [
+"I was proud too early in life. Now I have cause.",
+"Test me again. I want to know if it is true.",
+"Somebody out there is still better. I hope we meet soon."
+],
+"woman": [
+"Rising Star? I would sooner be called a worthy opponent.",
+"Who taught me best? Those who would not go easy on me.",
+"My ancestors are hard to please. Tonight I dare to face them."
+]
+},
+"year/I am Most Hurt | They were wounded the most": {
+"man": [
+"Do not lower your voices around me. I have lost no honour.",
+"I lay awake and wondered if I had shamed you. Did I?",
+"I make no excuses. Others had the better arm those days."
+],
+"woman": [
+"My clan carries its torn banners in front. Put me there.",
+"My guard must improve. Who will strike at me until it does?",
+"Leader, do not leave me behind out of kindness."
+]
+},
+"year/I am Best Loaner | A merc, lent out for the most gold": {
+"man": [
+"They hired my arm for a week. My oath stayed here.",
+"I serve strangers as I serve you. Anything less is shameful.",
+"Did they speak well of us afterwards? That matters to me."
+],
+"woman": [
+"If they paid too much, I owe them another day.",
+"I carried this company's name among strangers. I carried it high.",
+"Being lent out stung my pride. Your trust healed it."
+]
 }
 },
 "own": {

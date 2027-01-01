@@ -3668,6 +3668,166 @@
 "I left my home for this. You'll be right.",
 "I argued with people while I was away. Sorry."
 ]
+},
+"road/A thing or an animal | Anything in the road that is no person": {
+"man": [
+"You picked me. I won't forget that.",
+"I've no opinion on it. Should I have?",
+"My old sergeant used a whistle. I miss it.",
+"Nod, and I'm off.",
+"Any doubts about this, keep them behind me.",
+"It's in your way. That's enough for me.",
+"Quick or careful? You choose.",
+"Left foot first, the way I was drilled.",
+"I'd have marched right past, if you had.",
+"Going, as asked.",
+"Call me back whenever you like. I'll hear you.",
+"You've seen it too? Then I needn't worry."
+],
+"woman": [
+"Me? Yes. Straight away.",
+"You chose this road, so I'm not worried.",
+"You're my duty now, whatever you are.",
+"Is it wise? Not my question.",
+"Call me the leader's shadow. I'm still going.",
+"How close? You say.",
+"Whoever thinks this is a mistake, say it to me.",
+"Three steps, then I'll look back at you.",
+"Yes. Consider me gone.",
+"If I've misheard you, shout now.",
+"They say I should think for myself. Up I go.",
+"Keep watching me, please. I'm steadier when you do."
+]
+},
+"road/A person | Said to them, face to face": {
+"man": [
+"I was sent over, so here I am.",
+"Don't ask me for reasons. I never have any.",
+"Say what you like about me. Not our leader.",
+"Don't try to change my mind. I lent it out.",
+"I speak for somebody wiser.",
+"Good day. My leader wants this settled.",
+"If you've a complaint, I'll carry it back word for word.",
+"You can't bribe me. I wouldn't know what to want."
+],
+"woman": [
+"Our leader noticed you. I'd be honoured.",
+"Speak clearly. I'll have to repeat it exactly.",
+"Nobody's asked me to dislike you.",
+"Ever followed somebody? It's very restful.",
+"One word from my leader and I'm gone.",
+"Do you make all your own choices? Sounds tiring.",
+"Careful. I'm loyal, and not to you.",
+"Ask me anything except what I think."
+]
+},
+"year/A good year | On the front, beside READ MORE": {
+"man": [
+"Anyone who doubted you can say sorry now.",
+"Good year. Shall we do it again, exactly?",
+"You pointed, we went, and look at us now."
+],
+"woman": [
+"Are you pleased with the year? Then so am I.",
+"Better off, just as you meant us to be.",
+"Lovely year. I hardly had to choose a thing."
+]
+},
+"year/A hard year | On the front, beside READ MORE": {
+"man": [
+"Who says you chose wrong? Send them to me.",
+"I'd follow you through the same year again.",
+"Spring already. I'm up, I'm ready, where do I go?"
+],
+"woman": [
+"It was a bad year. You still chose right.",
+"Do you need somebody to be sure? I'm sure.",
+"I was worried. Then I remembered you're in charge."
+]
+},
+"year/I am Best Fighter | They dealt the most damage": {
+"man": [
+"Hate them? No. You wanted them beaten.",
+"Did I hit them hard enough for you?",
+"Folk will want to fight me now. Am I allowed?"
+],
+"woman": [
+"People ask if I was angry. No, I was sent.",
+"Even in a fight, I'm listening for you.",
+"If you don't think I hit too hard, I didn't."
+]
+},
+"year/I am Best Worker | A merc, the most work done": {
+"man": [
+"Is there a list for tomorrow? I like a list.",
+"I never asked what it was for. It's finished, though.",
+"You wanted it done. It's done."
+],
+"woman": [
+"Free afternoons make me nervous. Fill them, please.",
+"They tease me. You cough and I start working.",
+"Want it all done again? I'll start now."
+]
+},
+"year/I am Toughest | They took the most damage": {
+"man": [
+"Step back? You never said step back.",
+"It hurt. I still knew you'd put me right.",
+"Toughest? I just stay where I'm put."
+],
+"woman": [
+"When they hit me, I think about your plan.",
+"One nod from you and I'll take another.",
+"Nobody blames you for those blows. Not near me."
+]
+},
+"year/I am Quick Thinker | They passed the most checks on the way": {
+"man": [
+"Me, a thinker? I leave that to you.",
+"When I'm stuck, I ask myself what you'd want.",
+"It was shut. You'd said go on. So, on."
+],
+"woman": [
+"Turn back without your say-so? I couldn't.",
+"Strangers ask why we've come. I say you sent us.",
+"Quick, yes. I don't stop to wonder if we should."
+]
+},
+"year/I am Rising Star | They learned the most": {
+"man": [
+"What should I be good at next? You pick.",
+"I do it exactly as I'm shown. Every time.",
+"You wanted me better. Orders are orders."
+],
+"woman": [
+"Am I good enough now for what you've planned?",
+"Better than I was? Good. Use me more.",
+"Rising Star! I don't want to lead, mind. Ever."
+]
+},
+"year/I am Most Hurt | They were wounded the most": {
+"man": [
+"You were right to send me. Every time.",
+"Who's calling you careless? Say it to me.",
+"I'd go again. You needn't even ask nicely."
+],
+"woman": [
+"Will you still send me? Please still send me.",
+"When I'm laid up, who runs your errands?",
+"Don't you use my wounds to argue with our leader."
+]
+},
+"year/I am Best Loaner | A merc, lent out for the most gold": {
+"man": [
+"Say where, say how long. I'll pack.",
+"Do I mind being lent? You don't, so no.",
+"They hire me, but it's you I'm working for."
+],
+"woman": [
+"Some of them ask what I'd prefer. I hate that.",
+"You'll always want me back after the week, won't you?",
+"I do as they say, because you said to."
+]
 }
 },
 "own": {

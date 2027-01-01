@@ -3668,6 +3668,166 @@
 "Relax. I've come back with empty pockets.",
 "No need to hide your rings. I'm behaving."
 ]
+},
+"road/A thing or an animal | Anything in the road that is no person": {
+"man": [
+"I do hope you don't belong to anybody.",
+"Whistle if anyone comes. Two short ones.",
+"Honest work. Feels odd.",
+"Hello, gorgeous. Mind if I come closer?",
+"Don't say my name out loud, please.",
+"Leave me a gap to run through.",
+"If there's an owner, I'll apologise. Properly.",
+"Quiet feet, now.",
+"I never did like going in the front way.",
+"They said I'd wink at the wrong one someday.",
+"If I wink, start walking. Casually.",
+"Must you all watch? I work better unseen."
+],
+"woman": [
+"Is somebody missing you, I wonder?",
+"Look innocent, everyone.",
+"I was rather hoping to sneak past this.",
+"Come on, sweetheart. Be nice to me.",
+"My old gang always sent me in alone.",
+"No lookout, no rope. Lovely.",
+"I've charmed dukes. Now for you.",
+"I'd like to leave no trace on this one.",
+"I promised somebody I'd behave. I'm trying.",
+"Tonight I'm sleeping near a way out.",
+"I'm not stealing it. Really.",
+"If anything's missing afterwards, I was over there."
+]
+},
+"road/A person | Said to them, face to face": {
+"man": [
+"Look, both hands. Empty.",
+"Is anybody after you? I'd understand.",
+"I like you already. Don't spoil it.",
+"If something's gone missing, tell me. I'll ask around.",
+"What would you want back, if you could?",
+"I know three ways out of here. You?",
+"Lie to me if you must. I'll understand.",
+"Need something slipped past somebody? Just ask."
+],
+"woman": [
+"Do I look like a thief to you?",
+"I never rob anyone who's straight with me.",
+"Careful. I notice what people hide.",
+"No names, if you'd rather.",
+"I've a soft heart. Don't spread it about.",
+"Who did you wrong? I may know them.",
+"I'm being charming. I also mean it.",
+"Tell me what you're after. I'm good at finding."
+]
+},
+"year/A good year | On the front, beside READ MORE": {
+"man": [
+"Honest money. Feels odd, doesn't it?",
+"I owe a baker six loaves. Now I'll pay.",
+"Count it again. I never touched it, promise."
+],
+"woman": [
+"Let's leave some at the poorhouse door. Quietly.",
+"We're rich. Please buy a better lock.",
+"I've stopped counting the ways out. Good year."
+]
+},
+"year/A hard year | On the front, beside READ MORE": {
+"man": [
+"The gold's low, and it wasn't me. Honest.",
+"Say the word. I know some very rich houses.",
+"Short of coin? Look under your pillow. Hush now."
+],
+"woman": [
+"Let me haggle this spring. I'm shameless.",
+"I hate seeing that strongbox so light.",
+"Nobody would rob us now, bless us."
+]
+},
+"year/I am Best Fighter | They dealt the most damage": {
+"man": [
+"There goes my quiet reputation.",
+"My old gang said I'd always run. Ha!",
+"Me? I was trying to sneak past them!"
+],
+"woman": [
+"Don't print that! Now they'll see me coming.",
+"I hit them, but I leave wedding rings.",
+"Do they have families, the ones I hit?"
+]
+},
+"year/I am Best Worker | A merc, the most work done": {
+"man": [
+"Me, up before noon! Who'd believe it?",
+"I used to climb out when work came round.",
+"Work all day and nobody suspects you. Lovely."
+],
+"woman": [
+"Chores done? How mysterious.",
+"I owed this place some honest sweat.",
+"I found a shortcut for every chore. Want them?"
+]
+},
+"year/I am Toughest | They took the most damage": {
+"man": [
+"Still standing. Where's the way out?",
+"I probably earned a few of those blows.",
+"So long as they miss my grin."
+],
+"woman": [
+"Toughest? I bruise like a stolen peach.",
+"I wink so you won't see it hurts.",
+"Some rogue I am. I forgot to dodge."
+]
+},
+"year/I am Quick Thinker | They passed the most checks on the way": {
+"man": [
+"I always shut it again after us. Manners.",
+"Smile and walk on. Guards hate asking.",
+"Finally, I'm praised for getting into places!"
+],
+"woman": [
+"Ask me how. I'll lie beautifully.",
+"I feel bad, fooling the nice ones.",
+"Next job, let me talk to the gatekeeper."
+]
+},
+"year/I am Rising Star | They learned the most": {
+"man": [
+"I'm better now. Check your belt.",
+"I stole every trick from you lot. Thanks.",
+"It's nice, getting better at something I can admit."
+],
+"woman": [
+"Did you see me improve? I was being subtle.",
+"I'm too good now. You'll never catch me.",
+"Teach me something the guards won't mind."
+]
+},
+"year/I am Most Hurt | They were wounded the most": {
+"man": [
+"Wounds don't suit a charmer. Do they?",
+"Maybe I should give that lucky charm back.",
+"I'm meant to be the one who slips away."
+],
+"woman": [
+"You can't creep about when everything aches.",
+"Don't worry so. I always wriggle out of it.",
+"Borrowed bandages. Lots. Sorry."
+]
+},
+"year/I am Best Loaner | A merc, lent out for the most gold": {
+"man": [
+"Their silver's all still there. I counted.",
+"I always know the quickest road back here.",
+"I know the way into all their houses now."
+],
+"woman": [
+"Lent out again? Leave my window unlatched.",
+"I charm them, you get the gold. Fair?",
+"I was good all week. It nearly killed me."
+]
 }
 },
 "own": {

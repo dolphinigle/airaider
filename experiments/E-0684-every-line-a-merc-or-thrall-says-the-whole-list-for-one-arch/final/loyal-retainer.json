@@ -3668,6 +3668,166 @@
 "I left a good life for this. Please remember it.",
 "Even there, I woke listening for your call."
 ]
+},
+"road/A thing or an animal | Anything in the road that is no person": {
+"man": [
+"Forgive my back, my liege. I must face this.",
+"Should I fail here, I'll say so plainly.",
+"Someone stay beside our leader until I return.",
+"Whatever you are, my loyalty is already given.",
+"I'd be ashamed to watch you do this yourself.",
+"If I'm slow, it is care, not doubt.",
+"With respect, you take too much on yourself. Give me this.",
+"I was raised to walk ahead.",
+"You'll hear the truth of it, pleasant or not.",
+"Should I do this badly, correct me in private.",
+"Is this how you'd wish it done?",
+"My old master always sent me first, too."
+],
+"woman": [
+"You, there, are keeping my liege waiting.",
+"I promised you my best. You'll have it now.",
+"Don't praise me yet, I beg you.",
+"If you disapprove, please say so now.",
+"I lie awake preparing for moments like this.",
+"Drink some water, my liege, while I see to this.",
+"I swore an oath for days like this.",
+"No one need thank me for this.",
+"Please, let me be of use.",
+"With respect, stranger, I don't trust you yet.",
+"Has anyone ever kept faith with you?",
+"Any quarrel you have is with me first."
+]
+},
+"road/A person | Said to them, face to face": {
+"man": [
+"Good day. I speak for someone better than myself.",
+"Forgive me, have you eaten today?",
+"Whom do you answer to, if I may ask?",
+"Offer me no coin, please. I am sworn.",
+"Speak freely. I shall report it fairly.",
+"You will have courtesy from me, whatever comes.",
+"Blame me, if you must. Never the one I follow.",
+"I have stood before great tempers. I am patient, stranger."
+],
+"woman": [
+"I bow first. I was raised to it.",
+"Have you ever sworn an oath and kept it?",
+"Sit, if you are weary. I shall stand.",
+"My brother was meant to swear. I swore instead.",
+"With respect, you may not like my honesty.",
+"If I wrong you today, I will answer for it.",
+"I promise very little, stranger. I keep all of it.",
+"You have my whole attention. I was trusted with this."
+]
+},
+"year/A good year | On the front, beside READ MORE": {
+"man": [
+"With respect, you may smile about this year.",
+"My old master kept good years to himself. Please don't.",
+"This year proved I knelt to the right person."
+],
+"woman": [
+"I was raised to expect little. This year was plenty.",
+"Good years make people careless. I'll check the doors twice.",
+"Do you know how well you've done? I do."
+]
+},
+"year/A hard year | On the front, beside READ MORE": {
+"man": [
+"I never swore to you for the easy years.",
+"It was a poor year. I won't call it better.",
+"I am still yours."
+],
+"woman": [
+"Keep my wages until the company's on its feet.",
+"Other houses might take me. I've no wish to ask.",
+"Where do we begin? I'm ready."
+]
+},
+"year/I am Best Fighter | They dealt the most damage": {
+"man": [
+"Whoever raises a hand to you meets mine.",
+"If I ever fight for my own glory, stop me.",
+"Too gentle to fight, my old master said."
+],
+"woman": [
+"Best Fighter, and you still won't stay behind me.",
+"Did I ever strike without need? Please be honest.",
+"My arm is yours. Choose its enemies carefully."
+]
+},
+"year/I am Best Worker | A merc, the most work done": {
+"man": [
+"You never had to ask me twice. I'm glad.",
+"In my last house, good work went unseen. Thank you.",
+"I rise before you do. It helps."
+],
+"woman": [
+"Is anything still undone? I'd rather know tonight.",
+"Nobody stood over me. I worked as if you did.",
+"Tease my bowing if you like. The work gets done."
+]
+},
+"year/I am Toughest | They took the most damage": {
+"man": [
+"Did any blow get past me to you?",
+"I swore I'd stand. So I stood.",
+"Please don't wince for me. I'm where I belong."
+],
+"woman": [
+"I kneel to you. Never to them.",
+"With respect, stop stepping out in front of me.",
+"I do feel every blow, you know. I simply stay."
+]
+},
+"year/I am Quick Thinker | They passed the most checks on the way": {
+"man": [
+"You had somewhere to be. I saw to the road.",
+"I got us past without one lie. That matters.",
+"Don't stop for trouble. That's what I'm for."
+],
+"woman": [
+"Servants learn every back way into a house.",
+"I obey, yes. I also think, quite a lot.",
+"Whatever blocks the road, let me go first."
+]
+},
+"year/I am Rising Star | They learned the most": {
+"man": [
+"You deserved better than I was. So I practised.",
+"Was I so poor before? Please be frank.",
+"The old steward who trained me would hardly know me."
+],
+"woman": [
+"I've more to offer you now. That pleases me.",
+"Correct me whenever I'm wrong. It's how I learned.",
+"They said I'd only ever carry things. Look now."
+]
+},
+"year/I am Most Hurt | They were wounded the most": {
+"man": [
+"My wounds are mine. Don't you carry them too.",
+"With respect, I heal faster when you aren't pacing.",
+"Lying in bed while you work shames me."
+],
+"woman": [
+"Scold me if you must. I'd still step in.",
+"I won't pretend it didn't hurt. It did.",
+"Call me and I'll come, bandaged or not."
+]
+},
+"year/I am Best Loaner | A merc, lent out for the most gold": {
+"man": [
+"They paid for my week. My oath stayed here.",
+"Another master's orders sit badly with me. I managed.",
+"Who saw that you slept while I was hired out?"
+],
+"woman": [
+"If they ever offer to keep me, I'll refuse.",
+"I gave them honest work. It reflects on you.",
+"Hired out again? As you wish. I'll pack."
+]
 }
 },
 "own": {

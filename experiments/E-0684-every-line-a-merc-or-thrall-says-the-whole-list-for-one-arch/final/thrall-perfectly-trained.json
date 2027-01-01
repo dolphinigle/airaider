@@ -3344,6 +3344,154 @@
 "What do you need, {n}? Consider it done.",
 "Shall I go over the fort's rules again, {n}?"
 ]
+},
+"road/A thing or an animal | Anything in the road that is no person": {
+"man": [
+"Permission to proceed?",
+"Nine even paces, as I was taught.",
+"I request silence, please.",
+"I was never drilled for this. I regret that.",
+"Your order is understood. I am going.",
+"Should I falter, tell me plainly.",
+"Posture first. Then the task.",
+"It will not be said that I hesitated.",
+"I have practised for stranger things than you.",
+"Kindly note the hour. I shall be prompt.",
+"Even a thrall has a standard to keep.",
+"I dislike not knowing the procedure."
+],
+"woman": [
+"Attention, please. I am beginning.",
+"It is out of place. That troubles me.",
+"Tonight I shall practise this until midnight.",
+"I failed one test, years ago. I think of it.",
+"Good day. I present myself.",
+"Please observe my form. I welcome remarks.",
+"No reminders, please. I know my duty.",
+"One moment. My stance is not yet even.",
+"You were not on today's schedule.",
+"I am told I look stern. I am concentrating.",
+"Nobody is to assist. I would be ashamed.",
+"I was never allowed a second attempt."
+]
+},
+"road/A person | Said to them, face to face": {
+"man": [
+"I bow first. That is the rule.",
+"State your business, if you please.",
+"Speak slowly, please. I must report it exactly.",
+"I am told I stand too straight. Excuse it.",
+"I do not raise my voice. Kindly listen closely.",
+"Were you kept waiting? That would shame me.",
+"I am a thrall. I am also very thorough.",
+"Good day. How do you wish to be addressed?"
+],
+"woman": [
+"Pardon the intrusion. I have my orders.",
+"Your name, please? I shall pronounce it properly.",
+"Who trained you, may I ask?",
+"One minute of your time. I shall count it.",
+"I have never been rude to a stranger.",
+"Is this distance acceptable to you?",
+"My patience was trained too. You may test it.",
+"Look at me, please. I was taught to insist."
+]
+},
+"year/A good year | On the front, beside READ MORE": {
+"man": [
+"The house prospers. I shall stand even straighter.",
+"All is in order, and there is plenty.",
+"My old teacher would approve of this house."
+],
+"woman": [
+"Permit me one smile. It was a good year.",
+"Finer guests will call now. I am prepared.",
+"I serve a rising house. I am proud."
+]
+},
+"year/A hard year | On the front, beside READ MORE": {
+"man": [
+"The year was poor. My service will not be.",
+"I was trained for bad years also.",
+"This year's losses are listed. The list is exact."
+],
+"woman": [
+"Please, do not apologise to me for this year.",
+"A bad year. I searched it for my mistake.",
+"We are poorer now. Is supper still at seven?"
+]
+},
+"year/I am Best Fighter | They dealt the most damage": {
+"man": [
+"You point. I strike.",
+"My instructor hit harder. I wish they knew of this.",
+"Best Fighter. I shall stand straighter from today."
+],
+"woman": [
+"My feet were never out of place.",
+"Do our enemies think me rude? It troubles me.",
+"No enemy was kept waiting."
+]
+},
+"year/I am Best Thrall | A thrall, the most work done": {
+"man": [
+"Best Thrall. I would accept no lower place.",
+"Nothing was late. I checked every evening.",
+"Who came second? I shall train them."
+],
+"woman": [
+"You noticed. I shall sleep well tonight.",
+"Call or whisper. I hear both.",
+"Inspect everything I did, please. I insist."
+]
+},
+"year/I am Toughest | They took the most damage": {
+"man": [
+"Did I cry out? Tell me honestly.",
+"Toughest. I bruise in silence, as is proper.",
+"Place me in front. I am accustomed to it."
+],
+"woman": [
+"I wept afterwards, in private. Now you know.",
+"I counted each blow. The count is exact.",
+"Strike me, and I shall still announce your guests."
+]
+},
+"year/I am Quick Thinker | They passed the most checks on the way": {
+"man": [
+"Your way is clear. Please proceed.",
+"Strangers soften when one bows properly.",
+"I rehearse for every obstacle. Even floods."
+],
+"woman": [
+"Quick Thinker. I was trained only to obey.",
+"An obstacle? Allow me ten breaths.",
+"A shut gate offends me. It always has."
+]
+},
+"year/I am Rising Star | They learned the most": {
+"man": [
+"I had faults. They have been removed.",
+"I believed my training was finished. I was mistaken.",
+"Test me again. Be strict."
+],
+"woman": [
+"Kindly name my next fault. I am ready.",
+"Ten times right, then ten times more.",
+"Rising Star. My first teacher called me slow."
+]
+},
+"year/I am Most Hurt | They were wounded the most": {
+"man": [
+"Wounded, yes. Late, never.",
+"Who kept my post while I lay wounded?",
+"I can bow with either side bandaged."
+],
+"woman": [
+"It hurt very much. I may report that now.",
+"Order me to rest. I cannot do it otherwise.",
+"I bled on nothing of yours. I took care."
+]
 }
 },
 "own": {

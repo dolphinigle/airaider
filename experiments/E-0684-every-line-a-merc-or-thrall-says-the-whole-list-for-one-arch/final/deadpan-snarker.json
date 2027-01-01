@@ -3668,6 +3668,166 @@
 "Be patient. I've forgotten which stair wants me dead.",
 "Did anyone mend anything while I was gone? No? Good."
 ]
+},
+"road/A thing or an animal | Anything in the road that is no person": {
+"man": [
+"So the plan is me. Inspired.",
+"I volunteered, apparently. News to me.",
+"Hello. Apparently I'm your expert.",
+"I'd still vote for going round.",
+"Save your advice until I'm out of earshot.",
+"Any wisdom before I go? No? Reassuring.",
+"Who packed the instructions for this?",
+"And to think I nearly became a clerk.",
+"If I say oops, that's a technical term.",
+"Last bets, everyone. I'm betting against me.",
+"My brother got the farm. I got this.",
+"Somebody look confident. It needn't be me."
+],
+"woman": [
+"I've a careful plan. I'm nearly finished making it.",
+"They said travel would broaden me.",
+"You had the whole world to be in. And yet.",
+"Leader, blink if you've thought this through.",
+"I'm overjoyed. Look closely or you'll miss it.",
+"I used to count turnips. Dreadful, safe turnips.",
+"Naturally, nobody put this on the map.",
+"Feel free to learn from my mistakes.",
+"If it works, try not to look surprised.",
+"No hurry, you. I've cleared my whole day.",
+"One of us should've stayed in bed.",
+"Good. I was running low on regrets."
+]
+},
+"road/A person | Said to them, face to face": {
+"man": [
+"Don't mind the face. It's the friendly one.",
+"You were hoping for somebody nicer, I expect.",
+"Ask me anything. I'll sound bored either way.",
+"Good, a stranger. Those always go smoothly.",
+"If I start sounding sincere, be worried.",
+"I'm known for my tact. Not widely.",
+"Shall we both pretend we expected this?",
+"Do take your time. I was only going somewhere."
+],
+"woman": [
+"Stop me if I get too cheerful.",
+"Would you like the polite version or the short one?",
+"I notice things. It's made me terribly popular.",
+"Middle of a road. Cosy place to meet.",
+"Give me your story. I'll find the hole in it.",
+"You talk. I've only brought remarks.",
+"How worried should I be? Roughly.",
+"I've one kind word left today. Don't rush me."
+]
+},
+"year/A good year | On the front, beside READ MORE": {
+"man": [
+"We're doing well. I'll try to cope.",
+"A whole year of your plans, and we're richer. Unsettling.",
+"I'm delighted with this year. Yes, this is the face."
+],
+"woman": [
+"I had a gloomy speech ready. What a waste.",
+"Nobody touch anything. It's working.",
+"You made us richer. On purpose, I assume?"
+]
+},
+"year/A hard year | On the front, beside READ MORE": {
+"man": [
+"Well, nobody can accuse us of getting rich.",
+"I'm staying. Somebody has to remark on all this.",
+"Good news. Robbing us would be a waste of time."
+],
+"woman": [
+"Splendid year. Let's never speak of it.",
+"You're all still here. Have you no sense?",
+"I miss complaining about small things."
+]
+},
+"year/I am Best Fighter | They dealt the most damage": {
+"man": [
+"I do ask them to leave first. Nobody listens.",
+"Best Fighter. I was hoping for best manners.",
+"Does anybody ever just surrender? I'd like that."
+],
+"woman": [
+"Apparently I've been angry. Who knew?",
+"I hit people. It saves on conversation.",
+"Want to spar? I'll be terribly gentle."
+]
+},
+"year/I am Best Worker | A merc, the most work done": {
+"man": [
+"So the reward for work is more work. Delightful.",
+"Which of you came second? Do catch up.",
+"I keep busy so nobody asks me to sing."
+],
+"woman": [
+"Don't get up and help. I'd only faint.",
+"I like the work, actually. Keep that quiet.",
+"Somebody hide the work. I'm going to bed."
+]
+},
+"year/I am Toughest | They took the most damage": {
+"man": [
+"I keep meaning to step aside.",
+"Yes, it hurts. Thank you for wondering.",
+"They do get so tired, hitting me."
+],
+"woman": [
+"Has anybody considered hitting someone else?",
+"Falling over just seemed like a lot of effort.",
+"You can stop wincing. I'm the one they hit."
+]
+},
+"year/I am Quick Thinker | They passed the most checks on the way": {
+"man": [
+"I try the handle first. Nobody else does, apparently.",
+"I'd like one road with nothing wrong with it.",
+"Bring me along. I'll be unbearable, but we'll get there."
+],
+"woman": [
+"Strangers trust this face. I can't think why.",
+"Quick? I just get tired of standing there.",
+"Next time, could somebody else have the idea?"
+]
+},
+"year/I am Rising Star | They learned the most": {
+"man": [
+"I listened to advice. Don't spread that around.",
+"Does a Rising Star still have to get up early?",
+"Wonderful, I got better. Now they'll want me to do it."
+],
+"woman": [
+"I'm improving. It's very unlike me.",
+"I was aiming for adequate. I overshot.",
+"Watch me do it again. I need a witness."
+]
+},
+"year/I am Most Hurt | They were wounded the most": {
+"man": [
+"Finally, something I didn't have to practise.",
+"You worry, I make remarks. It works for us.",
+"Ask how I am. I've prepared a list."
+],
+"woman": [
+"I'm beginning to think it's personal.",
+"I joke more when it hurts. You've probably noticed.",
+"If something's sharp, I'll find it. You're welcome."
+]
+},
+"year/I am Best Loaner | A merc, lent out for the most gold": {
+"man": [
+"You're very good at renting me out. Should I worry?",
+"I did miss this place. Don't make a fuss.",
+"Strangers pay for my company. You get it free."
+],
+"woman": [
+"When I'm lent out, nobody takes my bed. Agreed?",
+"Did anybody miss me? Take your time.",
+"So that's what I'm worth. I'd wondered."
+]
 }
 },
 "own": {

@@ -78,7 +78,7 @@ def pack(d, vs, new, no, model, POOL):
     out += [f"{chr(65 + i)}. {b.split('/', 1)[1].split(' | ')[0].replace('Torv', '{n}')}: {L.M[b.split('/')[0]][1][b.split('/', 1)[1]]}" for i, b in enumerate(ms)]
     for j, v in enumerate(vs):
         part = sorted(new[v], key=lambda r: (ms.index(L.base(r[0])), L.sex(r[0]))); g = random.Random(f'{v}{no}{part[0][1]}'); plant = {}
-        for kind in g.sample(['voice', 'moment', 'wrong'], 2):
+        for kind in ['voice', 'wrong'] if L.base(part[0][0]).startswith(('road/', 'year/')) else g.sample(['voice', 'moment', 'wrong'], 2):  # there a copy from another moment makes the reader fail the true line as its twin
             k, t = g.choice(part); b = L.base(k); t2 = g.choice(WRONG) if kind == 'wrong' else None
             if kind == 'voice' and (c := [t for vv, t in POOL.get(b, []) if vv != v and L.thrall(vv) == L.thrall(v)] or [t for vv, t in POOL.get(b, []) if vv != v]): t2 = g.choice(c)
             if kind == 'moment' and (c := [t for kk, t in part if L.base(kk) != b and ('{n}' in t) == ('{n}' in L.M[b.split('/')[0]][1][b.split('/', 1)[1]])]): t2 = g.choice(c)

@@ -3668,6 +3668,166 @@
 "Brief me as you would a newcomer.",
 "I'm out of practice here. I'll correct that."
 ]
+},
+"road/A thing or an animal | Anything in the road that is no person": {
+"man": [
+"Consider it done. Hold your questions until then.",
+"Nobody touches this until I say it's finished.",
+"I do things once, and properly.",
+"Note the hour. I'll want it for my report.",
+"First I look. Then I decide.",
+"No wagers on me, thank you.",
+"If I make a mistake, tell me. Plainly.",
+"This wasn't in the plan. I'll see to it regardless.",
+"Nothing personal. You're simply next on my list.",
+"I dislike surprises. I do prepare for them.",
+"They called me cold at home. I prefer careful.",
+"Quarter of an hour. Less, without advice."
+],
+"woman": [
+"Quick or thorough, leader? I recommend thorough.",
+"I slept badly. It won't affect this.",
+"You'll have my full attention. It's only fair.",
+"Thank me when it's finished, not before.",
+"I still get nervous. It's no hindrance.",
+"Corrections afterwards, and in private.",
+"Someone watch the road behind us. I'm occupied.",
+"I've never left one half done.",
+"Good enough won't do. Not with my name on it.",
+"People expect me to smile first. I don't.",
+"We keep to the schedule, as agreed. I'll see to this.",
+"Is anyone keeping notes? You should be."
+]
+},
+"road/A person | Said to them, face to face": {
+"man": [
+"State your business. Then I'll state mine.",
+"Nothing personal. I ask everyone the same questions.",
+"Whatever we agree, I'll keep to it.",
+"I don't raise my voice. Listen carefully.",
+"Let's settle this once, and properly.",
+"Your reasons are your own. I won't pry.",
+"A yes or a no will do.",
+"Have we met? It won't count against you."
+],
+"woman": [
+"Don't flatter me. It's been tried.",
+"Be exact with me. I'll return the favour.",
+"You may dislike me. It changes nothing.",
+"I don't bluff. I never saw the use.",
+"I hold no grudges. Speak freely.",
+"Good day. I speak for my company here.",
+"Tell me once. You won't have to repeat it.",
+"Should I get a detail wrong, correct me."
+]
+},
+"year/A good year | On the front, beside READ MORE": {
+"man": [
+"We're ahead, as agreed. Same terms this year?",
+"Now we can turn down the dirty jobs.",
+"Good year. Nobody get careless."
+],
+"woman": [
+"You run a tidy company. I'd sign again.",
+"Are all our debts settled? Then I'm content.",
+"I'm pleased. This is how I look pleased."
+]
+},
+"year/A hard year | On the front, beside READ MORE": {
+"man": [
+"We're down. My terms haven't changed.",
+"Get us one decent job. Consider it done.",
+"I signed for the bad years too."
+],
+"woman": [
+"A poor year. It was nothing personal.",
+"Show me the worst bill first.",
+"I am worried. I'll be calm about it."
+]
+},
+"year/I am Best Fighter | They dealt the most damage": {
+"man": [
+"I hit them hard. It was nothing personal.",
+"I don't enjoy it. I'm just thorough.",
+"Name the next one. Consider it done."
+],
+"woman": [
+"My brother thinks I keep somebody's accounts.",
+"You point, I hit. As agreed.",
+"Don't cheer when I hit someone. It's bad manners."
+]
+},
+"year/I am Best Worker | A merc, the most work done": {
+"man": [
+"Found a fault in it? Show me today.",
+"I put every tool back. Do you?",
+"Anything left on the list? Consider it done."
+],
+"woman": [
+"Finished, as agreed. You may inspect it.",
+"I did some of it twice. It bothered me.",
+"A clear order and some quiet. That suits me."
+]
+},
+"year/I am Toughest | They took the most damage": {
+"man": [
+"Still standing, as agreed.",
+"They hit me. I don't hold grudges.",
+"Need somebody in front again? Consider it done."
+],
+"woman": [
+"It hurt. I didn't think you needed telling.",
+"I don't discuss bruises after hours.",
+"All those blows, and nothing personal in any."
+]
+},
+"year/I am Quick Thinker | They passed the most checks on the way": {
+"man": [
+"You want us through? Consider it done.",
+"I never promise a way through before I've looked.",
+"Ideally, you never noticed we were stuck."
+],
+"woman": [
+"Be polite to strangers. They let you past.",
+"It's only a locked door. Nothing personal.",
+"I can't bear arriving late. So I get through."
+]
+},
+"year/I am Rising Star | They learned the most": {
+"man": [
+"Correct me once. I'll remember.",
+"I used to be sloppy. It still bothers me.",
+"I've improved, as agreed. What's the next lesson?"
+],
+"woman": [
+"I write down my mistakes. The list is shorter.",
+"Better, yes. I'm not satisfied yet.",
+"Be blunt with me. I never take it personally."
+]
+},
+"year/I am Most Hurt | They were wounded the most": {
+"man": [
+"I'd rather be known for something else.",
+"Don't fuss. Tell me when I'm fit.",
+"Wounded again? I'll still be there, as agreed."
+],
+"woman": [
+"I need to guard better. Drill me tomorrow.",
+"I dislike leaving you one short. I'm sorry.",
+"If I refuse your arm, it's nothing personal."
+]
+},
+"year/I am Best Loaner | A merc, lent out for the most gold": {
+"man": [
+"One week, as agreed. Not a day over.",
+"What I saw there stays there. Don't ask.",
+"They hire me, but I answer to you."
+],
+"woman": [
+"Was every client satisfied? I'd like to know.",
+"I leave without goodbyes. It's nothing personal.",
+"I'm polite at their table. I prefer ours."
+]
 }
 },
 "own": {

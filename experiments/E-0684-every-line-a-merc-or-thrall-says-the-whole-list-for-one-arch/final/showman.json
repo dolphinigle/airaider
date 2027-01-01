@@ -3668,6 +3668,166 @@
 "I've forgotten which stairs creak. There goes my grand entrance!",
 "Thank you, thank you! Now, where do I sleep?"
 ]
+},
+"road/A thing or an animal | Anything in the road that is no person": {
+"man": [
+"Somebody cough! I can't bear a silent house.",
+"Behold, your humble servant, walking slowly for effect!",
+"Keep to my left, leader. It's my better side.",
+"No yawning at the back!",
+"I once played to four people and a goat. This beats it.",
+"Am I in the middle? Wave me over if I'm not.",
+"Good day, you! I always bow to my partner.",
+"Please, nobody leave before the end.",
+"Oh, I've been longing for something to stop us!",
+"I want gasps, please. Honest ones.",
+"Behold, stranger! You've caught me on a good day!",
+"Have we met? I never forget an audience."
+],
+"woman": [
+"You've taken the middle of the road. That's my place!",
+"I hate this bit, before anybody's clapped.",
+"Thank you, thank you! Yes, I picked myself!",
+"Tall ones at the back! Everyone must see me.",
+"I was sawn in half every night. I'll manage this.",
+"Wait! That was a poor entrance. I'm walking up again.",
+"What if somebody looks away? That's all that worries me.",
+"Tonight I'm acting this out, and I'm playing both parts.",
+"Which of us is the villain today? I can play either.",
+"Good day! That was my best walk, just for you.",
+"Would you clap, stranger? Only a little. It helps me.",
+"I talk with my arms. Don't let it alarm you."
+]
+},
+"road/A person | Said to them, face to face": {
+"man": [
+"Behold! The best thing you'll meet all day!",
+"Was that entrance too much? Be honest.",
+"One stranger is a full house to me!",
+"Do I bow to you, or you to me?",
+"At last, somebody who hasn't seen my tricks!",
+"Whatever happens between us, please clap afterwards.",
+"You, my friend, get the front row!",
+"Boo me if you must, stranger, but never yawn!"
+],
+"woman": [
+"Thank you, thank you! Oh, you haven't clapped yet.",
+"Fair warning, I do my own thunder!",
+"Say something, please. I can't bear a silence.",
+"Give me one gasp. A small one will do.",
+"I've walked miles without an audience. Then, behold, you!",
+"If I forget my words, look amazed anyway.",
+"You're getting my best voice. I save it for strangers.",
+"Do stay for the ending. I've practised it."
+]
+},
+"year/A good year | On the front, beside READ MORE": {
+"man": [
+"I want to shout our luck from the roof.",
+"A year this good deserves a drum roll. Anybody?",
+"Behold, a company on the rise! Bow with me!"
+],
+"woman": [
+"Applaud yourselves, my darlings! Louder! You've earned it!",
+"I used to play to empty barns. Look at us!",
+"You, up here! This year's bow is yours."
+]
+},
+"year/A hard year | On the front, beside READ MORE": {
+"man": [
+"They've thrown cabbages at me before. I always came back.",
+"No clapping today? That's all right. I'll wait.",
+"I kept smiling. Some days that was hard work."
+],
+"woman": [
+"Behold! Worse off, and still standing!",
+"Would a trick help? I know a good one.",
+"Bow anyway, all of you. We got through it."
+]
+},
+"year/I am Best Fighter | They dealt the most damage": {
+"man": [
+"I hit harder when you're all watching.",
+"Did you see my backswing? I practised that flourish!",
+"Behold, the hardest hitter in the company!"
+],
+"woman": [
+"Best Fighter! Say it again, slower, with a drum.",
+"In plays I always got the fainting parts. Not any more!",
+"Give me a crowd and somebody big to hit."
+]
+},
+"year/I am Best Worker | A merc, the most work done": {
+"man": [
+"Behold, one finished job! And behold, another!",
+"Nobody claps for chores, so I clap for myself.",
+"They said I was all talk. Best Worker, thank you!"
+],
+"woman": [
+"I hate working alone. Who'll keep me company tomorrow?",
+"Bring me the dullest chore. I'll make it grand.",
+"My arms ache, and I still want an encore."
+]
+},
+"year/I am Toughest | They took the most damage": {
+"man": [
+"Behold! All those blows, and still upright!",
+"I used to die beautifully in plays. I'm out of practice.",
+"Every time I'm hit, I want to bow."
+],
+"woman": [
+"Gasp when they hit me, please. It helps.",
+"The strongman at the fair never took this many!",
+"It does hurt, you know. I just grin harder."
+]
+},
+"year/I am Quick Thinker | They passed the most checks on the way": {
+"man": [
+"Something in our way? Drum roll, please!",
+"I forgot my lines once. You learn to think fast.",
+"Behold, a way through! I do love saying that."
+],
+"woman": [
+"Quick Thinker! And they said I was just loud.",
+"Did I look calm? My knees were knocking.",
+"Hold your applause until everybody's through, please!"
+]
+},
+"year/I am Rising Star | They learned the most": {
+"man": [
+"A star! At last, somebody's put it in writing!",
+"Clap for the bad tries too. They helped me.",
+"I practise my bow as well. Every single night."
+],
+"woman": [
+"Rising Star! I've wanted that all my life.",
+"Behold, I can do it without looking now!",
+"I still shake before I try something new."
+]
+},
+"year/I am Most Hurt | They were wounded the most": {
+"man": [
+"A sickbed's too quiet. Please come and be noisy.",
+"Did I groan too loudly? I do get carried away.",
+"I'd rather be clapped for than cried over."
+],
+"woman": [
+"Thank you, thank you! I bow carefully these days.",
+"Every wound has a story. Sit, I'll do the voices.",
+"Somebody throw me flowers! I've bled enough for them!"
+]
+},
+"year/I am Best Loaner | A merc, lent out for the most gold": {
+"man": [
+"Hire me out again! I do love a tour.",
+"They paid to have me! Paid! Did you know?",
+"I bow to the whole household when I'm lent out."
+],
+"woman": [
+"Every time I come home, I want a fanfare.",
+"Nobody claps like you lot. I missed that.",
+"Ask for more gold next time. I'm worth it!"
+]
 }
 },
 "own": {

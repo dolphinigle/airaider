@@ -3344,6 +3344,154 @@
 "Better you than somebody new, {n}. The leader likes new ones.",
 "Greet {n}, then come to me."
 ]
+},
+"road/A thing or an animal | Anything in the road that is no person": {
+"man": [
+"I hate it already. You looked at it first.",
+"It's between us. I don't like things between us.",
+"All those nights in my cell, I practised being brave for you.",
+"Nobody else is to help me. Only you.",
+"Does it want you too? It can't have you.",
+"Come to my door tonight. I'll be good here.",
+"Better me than your favourite. Who is your favourite?",
+"Be careful, you said once. I still am, for you.",
+"Don't look at the others. Look here.",
+"Once I waited all winter at a window. This is easier.",
+"Don't send another. I'm already going.",
+"Too keen, they called me at home. I'm going first for you."
+],
+"woman": [
+"Eleven steps away from you. I don't like it.",
+"Whatever you are, you're taking up our time together.",
+"They always said I cling. I'm letting go now, see?",
+"Only one of you may call me back. You know who.",
+"Did you ask for me? Say you asked for me.",
+"I'll lie awake tonight going over what you say next.",
+"If you like it better than me, say so now.",
+"I'm thinking of your voice. It helps.",
+"Don't thank the others for this. It's me doing it.",
+"I'll be quick. Don't get fond of anyone meanwhile.",
+"At home nobody needed me for anything. You do.",
+"If I call, you come. Not them."
+]
+},
+"road/A person | Said to them, face to face": {
+"man": [
+"Somebody is waiting for me. You're making them wait.",
+"Which of us did you look at first?",
+"Most days I see one face. Yours is strange to me.",
+"Who do you think about at night?",
+"I've only room for one person. It isn't you.",
+"Ask me who I came with. I love saying it.",
+"I'll know your voice next time. I never lose a voice.",
+"Does somebody count the days until you're back?"
+],
+"woman": [
+"You may have a minute. The rest is promised.",
+"Who are you to them?",
+"I was told I love too hard. Were you?",
+"Do you want something from them? Ask me instead.",
+"Your name, please. I like to know who's been near.",
+"I'm being nice because somebody's watching me.",
+"What would you do for one kind word?",
+"I followed somebody for a year once. I don't tire."
+]
+},
+"year/A good year | On the front, beside READ MORE": {
+"man": [
+"More gold brings you more friends. I don't like that.",
+"Did you think of me, in your good year?",
+"You're richer now. Don't get too busy for me."
+],
+"woman": [
+"It's all going well. So you have time tonight?",
+"Who did you thank first? No. Don't say.",
+"They say it was a good year. I wanted to hear it from you."
+]
+},
+"year/A hard year | On the front, beside READ MORE": {
+"man": [
+"You've lost so much. You haven't lost me.",
+"Are you sleeping? I lie awake and wonder.",
+"Don't sell me. Please. I'd never hear your voice again."
+],
+"woman": [
+"Who comforted you, when it got hard? Was it somebody I know?",
+"You sound so tired lately. I hear it from my cell.",
+"Hard times, and you still say my name so nicely."
+]
+},
+"year/I am Best Fighter | They dealt the most damage": {
+"man": [
+"At home they called me gentle. I hadn't met you then.",
+"Did you see me fight? Which part did you see?",
+"Who came second? You haven't been to see them, have you?"
+],
+"woman": [
+"Nobody else hit that hard for you. Nobody.",
+"I think of your voice, and then I hit.",
+"Say I fought well. Slowly. Just to me."
+]
+},
+"year/I am Best Thrall | A thrall, the most work done": {
+"man": [
+"Best of your thralls. Yours. I like that word.",
+"You looked at my work, then. Did you look for long?",
+"I work hard so the hours go. Then you come."
+],
+"woman": [
+"I work where I might hear you go by.",
+"Give me their work too. Then you'd only need me.",
+"You called my work good. It was evening. You were tired."
+]
+},
+"year/I am Toughest | They took the most damage": {
+"man": [
+"I took those blows. You didn't have to. Good.",
+"What if you looked round and I was down? I couldn't bear it.",
+"They can hit me. Just don't walk past my door."
+],
+"woman": [
+"Blows don't hurt much. You were gone two days once. That did.",
+"Were you frightened for me? Say you were, a little.",
+"Nobody else stands in front of you. That's my place."
+]
+},
+"year/I am Quick Thinker | They passed the most checks on the way": {
+"man": [
+"I'm nice to strangers on the road. It's only for you.",
+"Ask me first when you're stuck. Not them. Me.",
+"While I clear the way, don't talk to the others."
+],
+"woman": [
+"You said I was clever. It was raining. Say it again.",
+"Something's in the road? I hate it. It's making you late.",
+"Who else do you ask when the way is shut?"
+]
+},
+"year/I am Rising Star | They learned the most": {
+"man": [
+"I got better so you'd stop asking the others.",
+"Now I'm good at it, will you still come and check?",
+"Teach me the next thing yourself. I don't want anybody else."
+],
+"woman": [
+"At home they gave up teaching me. You won't, will you?",
+"I've got better. You look at me longer now.",
+"Come to my door. Call me Rising Star."
+]
+},
+"year/I am Most Hurt | They were wounded the most": {
+"man": [
+"Nobody else got hurt for you this often. I asked.",
+"You come quicker when I'm hurt. I've noticed.",
+"Don't send the healer next time. Come yourself."
+],
+"woman": [
+"Which time were you most worried about me?",
+"I'd rather be hurt than forgotten. Is that bad?",
+"I saved one bandage. You tied that one yourself."
+]
 }
 },
 "own": {

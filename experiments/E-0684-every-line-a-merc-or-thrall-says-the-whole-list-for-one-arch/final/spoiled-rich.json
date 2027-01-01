@@ -3668,6 +3668,166 @@
 "Do I still have chores? I'd hoped you'd forgotten.",
 "Spoil me a little this week. I gave up a lot."
 ]
+},
+"road/A thing or an animal | Anything in the road that is no person": {
+"man": [
+"At home I'd ring a bell about now.",
+"You're in my way. That's quite new to me.",
+"Is this work? Am I working?",
+"Father would have bought this whole road by now.",
+"No, don't help! I've been helped all my life.",
+"I volunteered! Me!",
+"Father says I never finish anything. I'm finishing this.",
+"I want this done today. Now, even.",
+"Clap when I'm done, would you? My tutors always did.",
+"How much is it? No, really, I'm asking.",
+"My brother gets the estate. I get this. I'm rather pleased!",
+"Somebody write this down for my father!"
+],
+"woman": [
+"Wait, is there no one to announce me?",
+"Nobody tell Father I went first. He'd hire me guards.",
+"Do I get wages for this bit? Actual wages?",
+"I want a parade for this. Today.",
+"You'd really let me do it? Oh, you are kind!",
+"Hello, you. Has nobody told you who I am?",
+"I was invited to a garden party. I'd much rather do this.",
+"But I ordered a clear road!",
+"What does one usually pay to have this over with?",
+"I'm doing it. I want to, so I shall.",
+"Do I curtsey first, or does one simply begin?",
+"If I like doing this, I want another one tomorrow."
+]
+},
+"road/A person | Said to them, face to face": {
+"man": [
+"I'm usually introduced. Must I do it myself?",
+"You may say no to me. I'm trying to get used to it.",
+"Are you cross with me? Nobody at home would say.",
+"I walked over here myself, you know.",
+"I'd like us to be friends. Today, if possible.",
+"Do you have an appointment? No, nor do I!",
+"Name your price! Is that how one says it?",
+"I warn you, I sulk terribly when I'm refused."
+],
+"woman": [
+"At home somebody whispers me the names. What's yours?",
+"Oh, a stranger! I was never allowed those.",
+"Don't bow. I'm working today.",
+"Is this your road? My father has several.",
+"I usually get my way. I thought you should know.",
+"Tell me what you want. I'm very good at wanting things.",
+"There ought to be chairs for this. I'm so sorry.",
+"Talk to me, not my father. I'm the one who came."
+]
+},
+"year/A good year | On the front, beside READ MORE": {
+"man": [
+"So this is what earning it feels like. I like it!",
+"What a year! My friends bet I'd be home by supper.",
+"Are we rich yet? I've missed it."
+],
+"woman": [
+"A good year, and nobody had to ask my father!",
+"We're better off! Can we have a fountain now?",
+"Did we really manage all that without servants?"
+]
+},
+"year/A hard year | On the front, beside READ MORE": {
+"man": [
+"What do you mean, we can't afford it? Any of it?",
+"Fine. I'll learn what a turnip costs. Today.",
+"I could go home to feather beds. I don't want to."
+],
+"woman": [
+"I don't like this year. Take it back.",
+"Is this being poor? It does go on, doesn't it?",
+"Shall I write to Father? He's awfully good with money."
+]
+},
+"year/I am Best Fighter | They dealt the most damage": {
+"man": [
+"My tutors had orders to lose. The enemy didn't!",
+"I told them to surrender. They said no. To me!",
+"I want a bigger enemy. Today."
+],
+"woman": [
+"At home I wasn't allowed to hit anyone. What a waste!",
+"They wouldn't get out of my way, so I hit them.",
+"I could flatten all my old bodyguards now. I rather want to."
+]
+},
+"year/I am Best Worker | A merc, the most work done": {
+"man": [
+"So that's what servants do all day! Why did nobody say?",
+"I owe our old butler such an apology.",
+"I did the most work? Don't tell Father, he'll faint."
+],
+"woman": [
+"My first blister! I was so proud, I showed everyone.",
+"I waited for somebody to do it. Then I just did it!",
+"At home they took things out of my hands. Not here!"
+]
+},
+"year/I am Toughest | They took the most damage": {
+"man": [
+"I wasn't allowed out in drizzle once. Look at me now!",
+"I told them who my father is. They hit me harder!",
+"Hit me again, then. But I want a cushion after."
+],
+"woman": [
+"I was brought up on cushions, and I'm still standing!",
+"My legs wanted to give way. I said no.",
+"Could we buy some softer enemies? Just for a day?"
+]
+},
+"year/I am Quick Thinker | They passed the most checks on the way": {
+"man": [
+"When something's in our way, I always ask what it costs.",
+"A shut door? For me? There must be some mistake.",
+"I didn't know we were allowed to get stuck."
+],
+"woman": [
+"A stranger told me no. I thought I'd misheard.",
+"Turn back? But I'd already said I wanted to go!",
+"Find me something locked. I'm bored today."
+]
+},
+"year/I am Rising Star | They learned the most": {
+"man": [
+"My tutors were paid to say I was good. You're not!",
+"I got better at something, and I didn't even buy it!",
+"Did I really learn all that? Somebody write to my father!"
+],
+"woman": [
+"How much is another lesson? I'll take ten. Today.",
+"I hid from all my tutors. I'm rather sorry now.",
+"So you do it again, and it gets better? How clever!"
+]
+},
+"year/I am Most Hurt | They were wounded the most": {
+"man": [
+"Can't I pay somebody to be wounded for me?",
+"At home, one sneeze and three doctors came running.",
+"I'd never even had a splinter before I came here!"
+],
+"woman": [
+"Why do they keep aiming at me? I'm perfectly nice!",
+"I want armour made of pillows. Today.",
+"Don't tell Father how often. He'd come and fetch me home."
+]
+},
+"year/I am Best Loaner | A merc, lent out for the most gold": {
+"man": [
+"Somebody paid for me! Usually I do the paying.",
+"They gave me orders all week. I kept looking behind me.",
+"I rang for breakfast, and nobody came. They'd hired me!"
+],
+"woman": [
+"Which door does a hired hand use? I took the front.",
+"So I earned the gold, and you kept it? How odd!",
+"I never used to thank the hired help. I do now."
+]
 }
 },
 "own": {

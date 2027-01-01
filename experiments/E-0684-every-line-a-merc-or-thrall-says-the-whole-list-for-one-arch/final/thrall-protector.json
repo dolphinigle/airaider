@@ -3344,6 +3344,154 @@
 "If a face is new to you, {n}, I'll vouch for them.",
 "So I'm to worry over you again, {n}. Gladly."
 ]
+},
+"road/A thing or an animal | Anything in the road that is no person": {
+"man": [
+"If I spoil this, punish me. Nobody else touched it.",
+"Better I find out than one of you.",
+"Was this meant for somebody else? I'll take their turn.",
+"At home I always tried the ice before the neighbours did.",
+"Keep the youngest well back.",
+"I'm frightened too. That's why I won't send you.",
+"You'll deal with me. They've had enough lately.",
+"I promised somebody you'd all come home. Let me keep it.",
+"People think I'm fearless. I'm only more afraid for you.",
+"Who hasn't had any water yet? Drink while I'm busy.",
+"Spare them this one. Send me.",
+"There's bread in my bag. Split it while you wait."
+],
+"woman": [
+"Nobody draws lots for this. I'm going.",
+"If I call out, run. Don't come back for me.",
+"Whoever's cold, take my blanket. I may be a while.",
+"You have my word, they mean you no harm.",
+"Next time, ask me again. Never them.",
+"They used to send the newest one. I put a stop to that.",
+"If any good comes of this, the sick should have it.",
+"Call me a fussing hen. You're still staying there.",
+"Look after each other for a moment.",
+"Hands off, all of you. If someone must touch it, I will.",
+"I'm tired, but I'd be worse watching one of you go.",
+"May they sit down while I see to this?"
+]
+},
+"road/A person | Said to them, face to face": {
+"man": [
+"Have you eaten? I've saved half a loaf for somebody.",
+"I'll be polite as long as they're safe.",
+"I'm only a thrall, but I keep my word.",
+"Who looks after you, friend?",
+"If one of them offended you, I apologise for it.",
+"They're good people. I'd swear to it.",
+"Is there someone with you who needs help?",
+"I bow to most people. Not when my friends are threatened."
+],
+"woman": [
+"Let's talk quietly. Some of my friends frighten easily.",
+"Do you need something? I'll ask the leader for you.",
+"Every one of them matters to me. Know that.",
+"I've spoken up for strangers before. What's your name?",
+"Call me what you like. Don't start on them.",
+"If somebody has to pay, talk to me.",
+"Good day. I mean to take all of them home.",
+"Whatever you've done, I'll hear your side."
+]
+},
+"year/A good year | On the front, beside READ MORE": {
+"man": [
+"If there's plenty now, the soup down here could be thicker.",
+"You've done well. They helped you do it, remember that.",
+"Good. Nobody down here needs to go hungry, then."
+],
+"woman": [
+"Will you send for the doctor sooner, now there's money?",
+"You're better off. So nobody here has to be sold.",
+"Good year. Say something kind to them about it."
+]
+},
+"year/A hard year | On the front, beside READ MORE": {
+"man": [
+"If food gets short, come to me. Not to them.",
+"They're afraid they'll be sold. May I say they won't?",
+"It was a bad year. Nobody down here caused it."
+],
+"woman": [
+"Longer days this spring? Put me down for them.",
+"I've gone hungry before. Some of them never have.",
+"I'll keep their spirits up. You see to the money."
+]
+},
+"year/I am Best Fighter | They dealt the most damage": {
+"man": [
+"They went for my people. I couldn't have that.",
+"Send me, then, and let somebody tired stay in.",
+"I don't enjoy hitting. I enjoy counting you all home."
+],
+"woman": [
+"Whoever I hit was going for one of you.",
+"If I fight this well, nobody new has to.",
+"If a fight goes badly, blame your Best Fighter. Not them."
+]
+},
+"year/I am Best Thrall | A thrall, the most work done": {
+"man": [
+"Half of that was so somebody else could sit down.",
+"Now you know I'm useful, listen when I ask for them.",
+"Don't measure them against me. They do all they can."
+],
+"woman": [
+"I was quick so nobody would be scolded for being late.",
+"If there's extra supper for this, we'll share it out.",
+"I'm worn out. I'd do it all again for them."
+]
+},
+"year/I am Toughest | They took the most damage": {
+"man": [
+"Every one of those would have landed on somebody else.",
+"My knees shook. I wasn't moving, with you lot there.",
+"Never mind my bruises. Has everyone else been looked at?"
+],
+"woman": [
+"Don't copy me. When it gets bad, you run.",
+"I always stepped in between, even back home.",
+"Let them swing at me. You get the new ones out."
+]
+},
+"year/I am Quick Thinker | They passed the most checks on the way": {
+"man": [
+"A stranger in the road? Let me speak for you.",
+"I look for the way your tired legs can manage.",
+"Something's shut? Sit down, all of you. I'll see to it."
+],
+"woman": [
+"I'd sooner find a way round than see you fight.",
+"I was scared every time. You were all looking at me.",
+"I don't go through until I've seen you all through."
+]
+},
+"year/I am Rising Star | They learned the most": {
+"man": [
+"I had to learn. Somebody was counting on me.",
+"Somebody was patient with me. I'd like them thanked.",
+"I can do more now. Let me take some of yours."
+],
+"woman": [
+"Who wants to learn next? I'll speak up for them.",
+"I'm proud. I can look after more of you now.",
+"Go easy on the slow learners. I was one."
+]
+},
+"year/I am Most Hurt | They were wounded the most": {
+"man": [
+"I'm glad it's my name there, and none of yours.",
+"Nobody's to feel guilty. I stepped in because I wanted to.",
+"Did the doctor get any supper, after all that bandaging?"
+],
+"woman": [
+"Is anyone else bleeding? Ask them before you ask me.",
+"I kept quiet at night so you wouldn't worry.",
+"I was afraid, some nights. Who'd look after them then?"
+]
 }
 },
 "own": {

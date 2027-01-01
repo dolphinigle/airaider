@@ -3344,6 +3344,154 @@
 "Two jobs learnt, {n}. I admire that.",
 "I'd worried who would do {n}'s share. Now I needn't."
 ]
+},
+"road/A thing or an animal | Anything in the road that is no person": {
+"man": [
+"I'd rather be up here than standing idle.",
+"Is there an order you'd like this done in?",
+"I was never the quickest. I am thorough.",
+"Nobody's taught me this one. I'll learn it.",
+"My old foreman would've checked the ground first.",
+"This one now. The next one later.",
+"I'll tidy up here before we move on.",
+"Tonight I'll think how I could've done this better.",
+"Let it be something I can be useful at.",
+"Sorry you've waited. I'm here now.",
+"All that walking and nothing done. Now there's this.",
+"Properly, now. No shortcuts."
+],
+"woman": [
+"I asked for something to do. Here it is.",
+"At the mill, I always got the awkward ones.",
+"I left the woodpile half sorted. This comes first.",
+"If there's any mess, I'll clear it myself.",
+"I'm a bit afraid. That's no reason to dawdle.",
+"Next time I'll be up here sooner.",
+"I'd like to do this one really well.",
+"Somebody must see to it. I'm glad it's me.",
+"Watch me, then tell me what I missed.",
+"Could someone sort the packs while I see to this?",
+"I miss having a daily list. This can go on it.",
+"Please don't fetch someone stronger. Let me try it properly."
+]
+},
+"road/A person | Said to them, face to face": {
+"man": [
+"What's your trade? I always ask.",
+"I'm only a thrall, but I do things properly.",
+"Have you been out here since morning?",
+"I won't rush you. I don't do rushed jobs.",
+"I'm better with my hands than with talking.",
+"Let's not leave this half settled, you and me.",
+"My master's waiting, so I mustn't dawdle with you.",
+"I'd be ashamed to do this badly. Please be patient."
+],
+"woman": [
+"Excuse me. You're my next task.",
+"Is there anything you've left unfinished?",
+"I don't decide things. I'm the one who's sent.",
+"Speak plainly, please. I want to do this well.",
+"I'm new to this part. Bear with me.",
+"Say all of it. I'll listen to the end.",
+"Do idle days trouble you? They trouble me.",
+"You'll have my best effort, whichever way this goes."
+]
+},
+"year/A good year | On the front, beside READ MORE": {
+"man": [
+"A good year, master. What's left to do?",
+"Better off? Then let me build more shelves.",
+"My old workshop never had a year like this."
+],
+"woman": [
+"Don't let me get slow now we're richer.",
+"Now we can mend things properly, not just patch them.",
+"A good year, and my hands helped. That matters to me."
+]
+},
+"year/A hard year | On the front, beside READ MORE": {
+"man": [
+"Hard year. Show me what's broken first.",
+"Don't buy nails, master. I can straighten old ones.",
+"I lie awake adding up what we've lost."
+],
+"woman": [
+"Was I too slow this year, master?",
+"Wake me an hour earlier. We'll catch up.",
+"I can do two jobs until we're back up."
+]
+},
+"year/I am Best Fighter | They dealt the most damage": {
+"man": [
+"Best Fighter... I'd sooner be hammering fence posts.",
+"I don't stop hitting until the job's done.",
+"Tell me who to fight, master. I'll be thorough."
+],
+"woman": [
+"Hit them properly once. It saves doing it twice.",
+"Is it bad that I'm good at hitting people?",
+"I was taught to mend things, not fight."
+]
+},
+"year/I am Best Thrall | A thrall, the most work done": {
+"man": [
+"So you did see it was all done properly.",
+"I had a trade once. I'm still good at something.",
+"Tell me which job I did worst, master."
+],
+"woman": [
+"Best Thrall. It's strange, being proud of that.",
+"I do the heavy jobs before breakfast. That's how.",
+"In my cell I plan the next day's jobs."
+]
+},
+"year/I am Toughest | They took the most damage": {
+"man": [
+"Sit down? I'd be ashamed to, master.",
+"Carrying stone taught me to stand like this.",
+"Let them hit me. You others get on."
+],
+"woman": [
+"I count the blows. It's something to do.",
+"Put me in the doorway, master. I won't budge.",
+"Was I useful, standing there being hit?"
+]
+},
+"year/I am Quick Thinker | They passed the most checks on the way": {
+"man": [
+"Check the hinges first. People forget the hinges.",
+"Let me walk ahead, master. I'll clear the road.",
+"Standing about shames me, so I think fast."
+],
+"woman": [
+"Help a stranger carry something. Then they'll talk.",
+"Was there a quicker way past? I still wonder.",
+"I think best with something in my hands."
+]
+},
+"year/I am Rising Star | They learned the most": {
+"man": [
+"I say the steps aloud. It helps me learn.",
+"There's still one bad habit I need to fix.",
+"Ask me to do it again. I'm faster now."
+],
+"woman": [
+"I thought I was done learning. I'm happy I wasn't.",
+"Correct me, master, even when I'm doing well.",
+"Rising Star? I just did it again until it was neat."
+]
+},
+"year/I am Most Hurt | They were wounded the most": {
+"man": [
+"I'm sorry for the days I lost, master.",
+"When I'm laid up, bring me things to mend.",
+"I hate lying down while others carry my load."
+],
+"woman": [
+"Don't send somebody else, master. I can still go.",
+"Hurt that often, and you still fed me.",
+"All those bandages. Let me wash them myself."
+]
 }
 },
 "own": {

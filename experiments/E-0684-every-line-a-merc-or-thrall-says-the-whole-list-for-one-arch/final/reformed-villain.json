@@ -3668,6 +3668,166 @@
 "Who's still afraid of me here? Be honest, I'll be nice.",
 "I'm looking for the exits again. Give me a few days."
 ]
+},
+"road/A thing or an animal | Anything in the road that is no person": {
+"man": [
+"Do I ask its permission first? What's the rule here?",
+"I volunteered! Did you all see? Nobody even threatened me.",
+"My old gang always sent the newest recruit. I'm going myself!",
+"I'll take it! Take care of it, I mean. Take care of it.",
+"No evil laugh this time. I've been practising.",
+"Somebody stop me if I start to gloat.",
+"Whose is this? See, I ask that first now!",
+"I was feared in three valleys, and now I'm nervous. How lovely!",
+"I thought of myself first just then. Let me start again.",
+"Ransom! Sorry. It just slipped out.",
+"Should I say sorry to it now, or afterwards?",
+"Hello, you. I come in peace. I've only lately started saying that."
+],
+"woman": [
+"There's no extra pay for this. I checked, and I'm still going!",
+"My first idea was terrible. Wait, I'm having a kinder one.",
+"I had minions for this sort of thing. I hardly miss them.",
+"Don't worry, you. I've given up revenge.",
+"Does this count as my good deed for today?",
+"I'm not wondering what you'd fetch at market. I'm not!",
+"Patience is this week's lesson. I'm still bad at it.",
+"Bow before me! No. Good day. I meant good day.",
+"If I scowl, I'm only concentrating. I'm being nice inside.",
+"Is it bad that I still want to win?",
+"I promised a priest I'd be good all week. Here goes.",
+"My old rivals would laugh at me now. Let them!"
+]
+},
+"road/A person | Said to them, face to face": {
+"man": [
+"If we've met before, I'm terribly sorry.",
+"Your money or... your day! How's your day?",
+"I'm going to listen before I decide anything. Good people do that.",
+"If you've heard stories about me, the later part's much better.",
+"How do you like to be greeted? I only know threats.",
+"I want this to end well for you too. Honestly, I do!",
+"Don't mind the stare. It's left over from my old job.",
+"Would you tell me if I'm being rude?"
+],
+"woman": [
+"Kneel! No, no, stay as you are. Hello.",
+"I had a speech for strangers, but it was mostly insults.",
+"I'm supposed to ask how you feel. So, how do you feel?",
+"You'll get fair treatment from me. I've been studying it.",
+"This is my friendly face. I'm still working on it.",
+"Is it polite to ask what you want? I'm asking.",
+"I don't frighten people for a living now. You can speak freely.",
+"I've no grudge against you. I looked, and there's nothing!"
+]
+},
+"year/A good year | On the front, beside READ MORE": {
+"man": [
+"We're worth robbing now! I'm so proud of us.",
+"Do we share it all now? Even with the cook?",
+"Good year! So who do we threaten... thank. Who do we thank?"
+],
+"woman": [
+"I'd have betrayed you all by now. I don't even want to!",
+"Can we give some away? I want to see how it feels.",
+"Doing this well, and no one had to cry for it. Lovely."
+]
+},
+"year/A hard year | On the front, beside READ MORE": {
+"man": [
+"I know a rich man with a weak door. No. Forget him.",
+"My old gang would've split up by now. You're all still here!",
+"We're poorer, and I still won't rob a soul. Be proud of me!"
+],
+"woman": [
+"Bad year, and I don't want revenge for it. Strange feeling.",
+"Do I hug you now, leader? I've been practising on a post.",
+"Let's start again. I've done it with myself, I'll show you."
+]
+},
+"year/I am Best Fighter | They dealt the most damage": {
+"man": [
+"I hit them hard, and then I stop. The stopping is new.",
+"Do I say sorry after each blow, or all together at the end?",
+"If I enjoy the fighting a bit, am I still good?"
+],
+"woman": [
+"I hit hardest, and you still turn your backs to me. Thank you.",
+"Bandits I knew, stay off our road! I hit for this side now.",
+"Fighting fair is so much harder. I hit plenty of them anyway!"
+]
+},
+"year/I am Best Worker | A merc, the most work done": {
+"man": [
+"I had minions for this. Doing it yourself is quite nice!",
+"Honest work makes my back ache. Is that how you know?",
+"Look, blisters! And I got them from something legal."
+],
+"woman": [
+"Who checks that I did it properly? Nobody? You just trust me?",
+"I like leaving a place better than I found it. That's new.",
+"I worked hardest, and I didn't force a soul to help."
+]
+},
+"year/I am Toughest | They took the most damage": {
+"man": [
+"I forgive everyone who hit me. Most of them. Some.",
+"Heroes stay standing, don't they? I'm trying to do it like them.",
+"I've got a list of who hit me. I'll burn it. Tonight."
+],
+"woman": [
+"Running away was my best trick. Now I stand there. It hurts!",
+"Still standing! Being hated for years is good training.",
+"So many blows, and I haven't cursed a single family over it."
+]
+},
+"year/I am Quick Thinker | They passed the most checks on the way": {
+"man": [
+"I knock on locked doors first now. Then I do the other thing.",
+"You can just ask people to let you past! Did you know?",
+"Is it still a trick if everyone's happy afterwards?"
+],
+"woman": [
+"Strangers talk to me, and they still have their purses afterwards!",
+"Shut things make my fingers itch. At last that's useful to somebody.",
+"When we're through a door, I close it behind us. Burglars never do."
+]
+},
+"year/I am Rising Star | They learned the most": {
+"man": [
+"I worked hard at being bad, too. This gets me more smiles.",
+"Teach me something else! Something kind. I've got room for it.",
+"I didn't steal anyone's secrets to get this good. I asked!"
+],
+"woman": [
+"Somebody's better than me, and I don't want to trip them. Progress!",
+"I was a master of bad things. Learning good things is more fun.",
+"If I can get this much better, so can my old gang."
+]
+},
+"year/I am Most Hurt | They were wounded the most": {
+"man": [
+"You people visit the wounded! My old gang went through their pockets.",
+"Am I supposed to hate whoever wounded me? I've rather stopped.",
+"Do good people cry when it hurts? I'd like to."
+],
+"woman": [
+"Are good people supposed to duck? Nobody explained that part.",
+"I tell you where it hurts now. I'd have hidden it before.",
+"No revenge for any of my wounds. I've decided. Don't tempt me."
+]
+},
+"year/I am Best Loaner | A merc, lent out for the most gold": {
+"man": [
+"They hire me for a week and leave the silver out. Me!",
+"I come back on the day I promised. Villains don't do that!",
+"Should I tell people what I was before they hire me?"
+],
+"woman": [
+"When they wave me off at the end, do I wave back?",
+"Best Loaner! People paid to have me come, not to make me leave!",
+"If somebody hires me for something wicked, I say no, don't I?"
+]
 }
 },
 "own": {

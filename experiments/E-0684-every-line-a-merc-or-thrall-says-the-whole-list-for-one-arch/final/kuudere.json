@@ -3668,6 +3668,166 @@
 "I dreamed about this fort. Often.",
 "I'm back. Ask me for things."
 ]
+},
+"road/A thing or an animal | Anything in the road that is no person": {
+"man": [
+"There's cake in my pack. It's yours.",
+"I'm nervous. It doesn't show. I know.",
+"You'd have gone. So I'm going.",
+"You're in our road. I'm not angry.",
+"Nobody follows me. Please.",
+"I'll be careful. You worry otherwise.",
+"Sit down, all of you. I'll be a while.",
+"This is my normal face. I'm not cross.",
+"I have water. You can have some.",
+"Silence is fine. I like it.",
+"I don't dislike you. That's all so far.",
+"I ask once. Then I wait."
+],
+"woman": [
+"There are bandages in your bag. I checked.",
+"Do I look worried? I am.",
+"I'm fond of this squad. Stay there.",
+"Need anything before I start?",
+"It's strange. I'm glad you're here.",
+"Don't be brave behind me.",
+"Drink some water. I'll be busy.",
+"Wait for me. I'd like that.",
+"My hands are cold. Ignore it.",
+"They'll stay back. I asked them to.",
+"You needn't like me. Just listen.",
+"I have an apple. Half is yours."
+]
+},
+"road/A person | Said to them, face to face": {
+"man": [
+"Have you eaten today? Answer that first.",
+"I was taught to shout first. I don't.",
+"Silence is fine too.",
+"I'd prefer you got home tonight.",
+"Take your time. I don't get bored.",
+"I don't dislike you. I checked, walking over.",
+"Too close? Tell me.",
+"What's your name? I'd like to remember it."
+],
+"woman": [
+"I've been told to smile. I am.",
+"I worried about you on the way over.",
+"Does staring bother you? I'll look elsewhere.",
+"Say it badly. That's fine.",
+"Whatever you say, I won't laugh.",
+"Don't apologise yet.",
+"Ask me things too. I do answer.",
+"I'll wonder how you are tomorrow. I always do."
+]
+},
+"year/A good year | On the front, beside READ MORE": {
+"man": [
+"It went well. I'd like to stay.",
+"I smiled about it. Ask the cook.",
+"Good year. I've unpacked my bag."
+],
+"woman": [
+"We have more now. Eat more.",
+"I saved candle ends. We needn't now.",
+"Is this doing well? It's peaceful."
+]
+},
+"year/A hard year | On the front, beside READ MORE": {
+"man": [
+"Hard year. You didn't cause it.",
+"Have you slept? The year's over.",
+"We have less. I don't need much."
+],
+"woman": [
+"I cried about it once. It's done.",
+"Keep my pay until summer.",
+"We're poorer. I still like it here."
+]
+},
+"year/I am Best Fighter | They dealt the most damage": {
+"man": [
+"They aim at you. I don't like that.",
+"I hit first. Then you needn't.",
+"Best Fighter. I'd rather be home by supper."
+],
+"woman": [
+"I wasn't angry. They stood too near you.",
+"Do I frighten you? I'd mind that.",
+"After a fight, I count us. Twice."
+]
+},
+"year/I am Best Worker | A merc, the most work done": {
+"man": [
+"It needed doing. You were asleep.",
+"I start early. You wake to less.",
+"I like knowing you'll find it done."
+],
+"woman": [
+"I'm fond of you all. So I worked.",
+"Did you notice? You weren't meant to.",
+"Is anything of yours broken? Leave it out."
+]
+},
+"year/I am Toughest | They took the most damage": {
+"man": [
+"Stay close. I don't move much.",
+"It stings for two days. Then it's fine.",
+"If I do fall, stay near."
+],
+"woman": [
+"Toughest. I'd still like a blanket.",
+"Ask if I'm all right. I'd like that.",
+"It did hurt. I should have said."
+]
+},
+"year/I am Quick Thinker | They passed the most checks on the way": {
+"man": [
+"It was shut. Now it isn't.",
+"You get cold waiting. I hurry.",
+"I say little. Strangers fill in the rest."
+],
+"woman": [
+"I had a reason. I forgot to say it.",
+"Stand there while I think. It helps.",
+"I find our way home first. Then I start."
+]
+},
+"year/I am Rising Star | They learned the most": {
+"man": [
+"I practised. That's where I go.",
+"I learn faster when you're nearby.",
+"I was slow at first. You were patient."
+],
+"woman": [
+"I'm proud. I took a walk about it.",
+"Are lessons over? I'd miss them.",
+"I remember what each of you showed me."
+]
+},
+"year/I am Most Hurt | They were wounded the most": {
+"man": [
+"It aches before rain. Take your cloak.",
+"I was frightened. It passed.",
+"If I'm asleep, you can still sit there."
+],
+"woman": [
+"I can bandage myself. I'd rather you did.",
+"Am I heavy to carry? Be honest.",
+"You were wounded less than me. Good."
+]
+},
+"year/I am Best Loaner | A merc, lent out for the most gold": {
+"man": [
+"A week away. I wondered if you ate.",
+"They were kind. They weren't you.",
+"Spend the gold on lamp oil. You read late."
+],
+"woman": [
+"If they ask to keep me, say no.",
+"Strange beds are quiet. I missed the snoring.",
+"I look back at our gate. Every time."
+]
 }
 },
 "own": {

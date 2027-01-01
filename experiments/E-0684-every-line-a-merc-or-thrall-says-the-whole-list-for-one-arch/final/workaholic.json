@@ -3668,6 +3668,166 @@
 "I'll unpack later. What needs doing?",
 "Where does everything go now? I used to know."
 ]
+},
+"road/A thing or an animal | Anything in the road that is no person": {
+"man": [
+"I'd only lie awake thinking about it.",
+"Somebody look for the next one meanwhile.",
+"You've waited long enough. I'm here now.",
+"I'll sleep later. This can't wait for that.",
+"Is this the only one today?",
+"Don't save me any lunch. I'll be busy.",
+"My father never left a job till morning.",
+"I'll do it properly. I hate coming back.",
+"Leader, don't send anyone to take over.",
+"Just one more. I feel better already.",
+"Tell me if I'm rushing this.",
+"Good, I was feeling guilty just walking."
+],
+"woman": [
+"Put me down for this one, leader.",
+"Sorry, I should've got to you sooner.",
+"If I yawn, take no notice.",
+"Just one more. I know, I said that yesterday.",
+"They all swore I'd slow down by now.",
+"Plan the road ahead while I'm busy, please.",
+"Oh, I've been itching for something to do.",
+"No, don't swap with me. I'm not tired.",
+"I skipped breakfast and I'm still late for you.",
+"Tomorrow I'll do nothing. Today, there's this.",
+"Call me if another one turns up.",
+"I used to do three of these before sunrise."
+]
+},
+"road/A person | Said to them, face to face": {
+"man": [
+"Hello. What needs doing here?",
+"Tell me the hardest part first.",
+"Whatever this is, let's settle it today.",
+"What's your trade, friend? I always ask.",
+"I'm poor at small talk. Shall we get on?",
+"Is there something you've been putting off?",
+"I don't leave things half settled. You should know.",
+"I've been up since long before dawn. Speak plainly."
+],
+"woman": [
+"Good day. What did you hope to finish today?",
+"Short version first, please.",
+"Just one more talk today, and it's yours.",
+"Say so if I'm hurrying you. I do that.",
+"Don't mind the hour. I never do.",
+"I'll sleep later. Tell me all of it.",
+"Forgive the yawn. It isn't you.",
+"Can we sort this out now, not tomorrow?"
+]
+},
+"year/A good year | On the front, beside READ MORE": {
+"man": [
+"A good year. Can we begin the next one tonight?",
+"Just one more year like that, please.",
+"Nobody get comfortable yet. There's plenty to do."
+],
+"woman": [
+"Is it over already? I still had a list.",
+"It went well, and I still feel behind.",
+"I'll sleep later. Good years don't build themselves."
+]
+},
+"year/A hard year | On the front, beside READ MORE": {
+"man": [
+"What needs mending first?",
+"I keep thinking of all the hours I slept.",
+"Wake me before the birds tomorrow. We're behind."
+],
+"woman": [
+"Just one more push, everyone. I'll go first.",
+"Should I have skipped more suppers? I would have.",
+"It's been hard. Let me carry something."
+]
+},
+"year/I am Best Fighter | They dealt the most damage": {
+"man": [
+"I can't leave a fight half finished. It nags me.",
+"Just one more swing, and then one more.",
+"Is there anybody left to fight before supper?"
+],
+"woman": [
+"I practise before sunrise. Come and join me.",
+"Best Fighter? I was only getting through them.",
+"In a fight, nobody tells me to sit down."
+]
+},
+"year/I am Best Worker | A merc, the most work done": {
+"man": [
+"Just one more job, I said. Every single night.",
+"Who came second? I want them with me tomorrow.",
+"Don't clap. There's still wood to stack."
+],
+"woman": [
+"Did you count the nights as well?",
+"Please don't make me take a day off for it.",
+"Best Worker, and I still feel I've been lazy."
+]
+},
+"year/I am Toughest | They took the most damage": {
+"man": [
+"I hadn't time to fall over.",
+"Lie down in daylight? Not for a few blows.",
+"Toughest? Then stop sending me to bed."
+],
+"woman": [
+"They kept holding me up. I had things to finish.",
+"Sitting still hurts me more than any blow.",
+"Bruised or not, I'm up before dawn."
+]
+},
+"year/I am Quick Thinker | They passed the most checks on the way": {
+"man": [
+"Turn back and try tomorrow? That's a whole day wasted.",
+"Is anything stuck in the fort? I've got a minute.",
+"I think best when I should be asleep."
+],
+"woman": [
+"What's in our road next? I'll plan it tonight.",
+"I can't leave a thing stuck. I'd never sleep.",
+"Quick Thinker? I just had another job to get to."
+]
+},
+"year/I am Rising Star | They learned the most": {
+"man": [
+"I'm better, but I'm not finished.",
+"I've got faster. That leaves time for just one more.",
+"I'd have learned it sooner, but I fell asleep."
+],
+"woman": [
+"They called me slow once. I got up earlier.",
+"Teach me something new. I've got till midnight.",
+"I'll sleep later. I've nearly got this right."
+]
+},
+"year/I am Most Hurt | They were wounded the most": {
+"man": [
+"Bandage me standing up, please. It saves time.",
+"Just one more bandage, then let me up.",
+"Can't I do something useful while I heal?"
+],
+"woman": [
+"Lie still, they tell me. For how long, exactly?",
+"I'll heal later. Which job's next?",
+"Most Hurt? Please don't take me off the jobs."
+]
+},
+"year/I am Best Loaner | A merc, lent out for the most gold": {
+"man": [
+"Who sees to my jobs here when I'm hired out?",
+"They pay for days. I do the nights anyway.",
+"Just one more hire, then I'll unpack."
+],
+"woman": [
+"I still worry I left them something unfinished.",
+"Did they get their money's worth? I do wonder.",
+"Best Loaner? Good. Who needs me next?"
+]
 }
 },
 "own": {
