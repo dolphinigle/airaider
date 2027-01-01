@@ -21,7 +21,7 @@ def clear(f,g):   # the Desert's palms stood before the whole Gate but in summer
 def lower(f,m,over=.07):   # what lies above the floor's line is pressed down, all of it up to the fort's sides; what stands higher than the ground ends low above it
     a=np.asarray(f).astype(np.float32); h0=py(0); n=int(h0); P=a.copy(); P[...,:3]*=a[...,3:]/255; X=(np.arange(f.width)/K-1161)*U+4000; w=np.clip(np.minimum(X+500,8500-X)/1300,0,1); w=w*w*(3-2*w); q_=np.clip(abs(X-4000)/2600,0,1); to=.36+.11*q_**1.5+.014*np.sin(X/210)+.009*np.sin(X/83)   # a shallow bowl, lowest at the Gate
     H_=np.linspace(0,1,2000)*(h0/K*U/784); rows=np.arange(n); hd=(h0-rows)/K*U/784
-    key=np.round(w,2)*1000+np.round(to/.004)
+    key=np.round(w,2)*100000+np.round(to/.004)   # one key a width and a height (at 1000 they met, and a step stood at both sides of the fort)
     for z in np.unique(key):
         c=np.where(key==z)[0]; w_,t_=w[c].mean(),to[c].mean(); k=t_/m
         if w_<.005: continue
