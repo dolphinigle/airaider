@@ -46,6 +46,7 @@ Two of one people do the ritual of their people; for two peoples the writer pick
 8. **Arms and legs go wrong** where two bodies tangle. Say "each with exactly two arms and two legs", let cloth hide what is not needed, and have every limb counted and traced to its body before the designer sees it.
 9. **A small fault is mended in the same picture** (E-0553 `ritual_edit.sh`, one thing at a time; a small spot enlarged first, set back with `ritual_paste.py`). A bite has no teeth: a long muzzle sunk into the shoulder.
 10. **The god of war is no orc** (4303): a colossal, human-looking war god in bronze, crested helmet, burning eyes, torn red cloak.
+11. **Gods are not attached to babies** (4307): grand and distant, they bring what was promised and go; only the parents are moved. It holds for the stories too.
 
 | People | Ritual | How the baby comes |
 |---|---|---|
