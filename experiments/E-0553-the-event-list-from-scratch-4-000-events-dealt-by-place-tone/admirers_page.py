@@ -11,5 +11,5 @@ def pair(c):  # the same scene twice: as it was, and with plain visitors (the de
 CSS = '<style data-two>.two{grid-column:1/-1}.pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:16px}.tag{margin:8px 0 0;font-weight:700;color:var(--ink)}</style>'
 part = lambda e, head, sub: f"<header data-adm><h1>{head}</h1><p>{sub}</p></header><main data-adm>{''.join(fig(e, c) for c in E[e]['cards'])}</main>"
 if '<body><!--adm-->' in t: t = t[:t.index('<!--adm-->')] + t[t.index('<!--/adm-->') + 11:]
-new = '<!--adm-->' + part('e8202', 'Admirers bring gold', 'Good, 1★. When many mercs live here. A little gold.') + part('e8203', 'Admirers make the mercs nervous', 'Bad, 1★. When many mercs live here. The mercs&#39; Morale goes down.') + '<!--/adm-->'
+new = '<!--adm-->' + part('e8202', 'Admirers bring gold', 'Good, 1★. When we are Famous. A little gold.') + part('e8203', 'Admirers make the mercs nervous', 'Bad, 1★. When we are Famous. The mercs&#39; Morale goes down.') + '<!--/adm-->'
 open(O + 'index.html', 'w').write(t.replace('<body>', '<body>' + new, 1).replace('Event pictures: 20 by chance</title>', 'Event pictures</title>')); print('ok')
