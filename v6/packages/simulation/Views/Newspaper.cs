@@ -22,6 +22,9 @@ public sealed record NewspaperView(int Week, Key<Season> Season, Seq<WeekTileVie
 {
     /// <summary>It is a year's first: the year before stands in its middle, or is a band under what could not wait.</summary>
     public EditionView? Edition { get; init; }
+
+    /// <summary>All who say something in it. Of a band over the year before nobody does.</summary>
+    public IEnumerable<RemarkView> Speakers() => Front.Select(story => story.Says).Concat(News.Select(small => small.Says)).Append(Front.Count == 0 ? Edition?.Says : null).OfType<RemarkView>();
 }
 
 /// <param name="OfSeason">From 1.</param>

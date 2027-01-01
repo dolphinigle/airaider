@@ -1,5 +1,4 @@
 using Misfits.Asks;
-using Misfits.Calendar;
 using Misfits.Core;
 using Misfits.Units;
 
@@ -12,8 +11,8 @@ public sealed record SaidInPaper(int Week) : Whom;
 /// <param name="Field">Of the answer.</param>
 public sealed record ToSay(string Field, Id<Unit> By, Described Who)
 {
-    /// <summary>They have a written line for it, and it says what it is about.</summary>
-    public Key<Moment>? Moment { get; init; }
+    /// <summary>What it is about. They have a written line for it.</summary>
+    public required Key<Moment> Moment { get; init; }
     public Described? About { get; init; }
     public SmallNews? News { get; init; }
     /// <summary>They won it.</summary>
@@ -21,15 +20,6 @@ public sealed record ToSay(string Field, Id<Unit> By, Described Who)
     /// <summary>The year that is over.</summary>
     public int? Year { get; init; }
 }
-
-/// <summary>Somebody on the year, in the AI's words alone: nothing is written for it, so without them nobody speaks there.</summary>
-public sealed record YearRemark(Id<Unit> By, string Says, Key<Noise>? Sounds)
-{
-    /// <summary>None: on the year as a whole.</summary>
-    public Key<Award>? For { get; init; }
-}
-
-internal sealed record YearRemarks(Seq<YearRemark> All);
 
 /// <summary>All of a week in one request. The front's comment on an event is not here: it comes with that event's own.</summary>
 public sealed record CommentsDealt(Seq<ToSay> All, Seq<Key<Noise>> HowSaid, int Longest) : Dealt
@@ -42,28 +32,22 @@ public sealed record CommentsDealt(Seq<ToSay> All, Seq<Key<Noise>> HowSaid, int 
 
 internal static class CommentsFromAi
 {
-    private const string OnTheYear = "year";
-
     public static void Add(Registry to)
     {
         to.Whom<SaidInPaper>();
         to.Says<CommentsDealt>();
         to.Hear<Answered>((change, answered) =>
         {
-            if (change.Now.RequestOf(answered.Request) is not { Subject: SaidInPaper { Week: var week }, Dealt: CommentsDealt dealt } request) return;
-            Take(change, week, dealt, request);
+            if (change.Now.RequestOf(answered.Request) is not { Subject: SaidInPaper { Week: var week }, Dealt: CommentsDealt } request) return;
+            Take(change, week, request);
             change.CloseRequest(request.Id);
         });
     }
 
-    /// <summary>What was said on a year that is over.</summary>
-    public static Seq<YearRemark> SaidOnTheYear(this Reading reading, int year) => reading.Row(RecordState.SaidOnYears.Table, year)?.All ?? [];
-
-    /// <param name="spoke">In this paper: somebody else speaks on the year.</param>
-    public static void Ask(Change change, Dice dice, int week, IReadOnlyCollection<Id<Unit>> spoke)
+    public static void Ask(Change change, int week)
     {
         Reading now = change.Now;
-        Seq<ToSay> all = [.. OfTheReport(now), .. OfTheNews(now, week), .. OfTheYear(now, dice, week, spoke)];
+        Seq<ToSay> all = [.. OfTheReport(now), .. OfTheNews(now, week), .. OfTheYear(now, week)];
         if (all.Count > 0) change.Ask(new SaidInPaper(week), new CommentsDealt(all, SpokenWords.Ways(now), now.The<RecordNumbers>().LongestComment), standIn: []);
     }
 
@@ -74,17 +58,12 @@ internal static class CommentsFromAi
         where one.Item.Comment is not null
         select Asked(reading, OfNews(one.Index), one.Item.Comment!) with { News = one.Item with { Comment = null } };
 
-    private static IEnumerable<ToSay> OfTheYear(Reading reading, Dice dice, int week, IReadOnlyCollection<Id<Unit>> spoke)
-    {
-        if (reading.WeekOfYear(week) != 1) yield break;
-        int year = reading.Year(week) - 1;
-        Id<Unit>[] could = [.. reading.Mercs().Where(unit => reading.IsHere(unit) && !spoke.Contains(unit))];
-        if (could.Length > 0) yield return Asked(reading, OnTheYear, dice.Pick(could)) with { Year = year };
-        foreach (AwardGiven one in reading.AwardsOf(year).Where(one => reading.IsHere(one.To))) yield return Asked(reading, OfAward(one.Award), one.To) with { Award = one, Year = year };
-    }
+    private static IEnumerable<ToSay> OfTheYear(Reading reading, int week) => reading.YearBefore(week) is not { } year ? [] :
+        from one in reading.SaidOnTheYear(year)
+        select Asked(reading, OfYear(one), one.Remark) with { Award = reading.AwardsOf(year).FirstOrDefault(award => award.Award == one.For), Year = year };
 
     /// <summary>Each text by itself: what wasn't answered stays as it was written.</summary>
-    private static void Take(Change change, int week, CommentsDealt dealt, Request answered)
+    private static void Take(Change change, int week, Request answered)
     {
         if (change.Now.Of(RecordState.Report.Part) is { Last: { } report } && report.Week == week - 1)
             change.Set(RecordState.Report, new(report with { Comments = report.Comments.Index().Select(one => SpokenWords.With(one.Item, OfReport(one.Index), answered)).ToSeq() }));
@@ -93,18 +72,13 @@ internal static class CommentsFromAi
         {
             News = paper.News.Index().Select(one => one.Item.Comment is { } comment ? one.Item with { Comment = SpokenWords.With(comment, OfNews(one.Index), answered) } : one.Item).ToSeq(),
         });
-        foreach (IGrouping<int, ToSay> year in dealt.All.Where(one => one.Year is not null).GroupBy(one => one.Year!.Value))
-            change.Put(RecordState.SaidOnYears, year.Key, new(year.Select(one => InTheirWords(one, answered)).OfType<YearRemark>().ToSeq()));
+        if (change.Now.YearBefore(week) is { } year)
+            change.Put(RecordState.SaidOnYears, year, new(change.Now.SaidOnTheYear(year).Select(one => one with { Remark = SpokenWords.With(one.Remark, OfYear(one), answered) }).ToSeq()));
     }
 
-    private static YearRemark? InTheirWords(ToSay one, Request answered) =>
-        SpokenWords.Of(one.Field, answered) is { } said ? new(one.By, said.Says, said.Sounds) { For = one.Award?.Award } : null;
-
-    private static ToSay Asked(Reading reading, string field, Id<Unit> by) => new(field, by, reading.Describe(by));
-
-    private static ToSay Asked(Reading reading, string field, Remark remark) => Asked(reading, field, remark.By) with { Moment = remark.Moment, About = remark.About is { } about ? reading.Describe(about) : null };
+    private static ToSay Asked(Reading reading, string field, Remark remark) => new(field, remark.By, reading.Describe(remark.By)) { Moment = remark.Moment, About = remark.About is { } about ? reading.Describe(about) : null };
 
     private static string OfReport(int index) => $"report-{index + 1}";
     private static string OfNews(int index) => $"news-{index + 1}";
-    private static string OfAward(Key<Award> award) => $"award-{award.Name}";
+    private static string OfYear(YearRemark one) => one.For is { } award ? $"award-{award.Name}" : "year";
 }

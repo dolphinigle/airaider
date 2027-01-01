@@ -235,5 +235,5 @@ public sealed class WayTests
         int Found(FindKind kind, TestGame where) => where.ManyCome(150, Medium).Sum(quest => quest.Rooms.OfType<PrizeRoom>().Select(room => room.Prize).Concat(((TreasureRoom)quest.Rooms[^1]).Loot).OfType<CoveredLoot>().Count(loot => loot.Find.Kind == kind));
     }
 
-    private static Curio CurioOf(Place place, CheckRoom room) => place.Curios.Single(curio => curio.Key == room.Curio || curio.Other == room.Curio);
+    private static Curio CurioOf(Place place, CheckRoom room) => place.CurioCalled(room.Curio)!;
 }

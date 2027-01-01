@@ -246,11 +246,7 @@ public static class WeekReports
 
         private BuildingHere Here(Key<BuildingKind> kind) => new(kind, reading.Standing(kind)!.Tier);
 
-        private FaceView Face(Id<Unit> unit)
-        {
-            Unit who = reading.Unit(unit);
-            return new(unit, who.Name.Given, who.Look, reading.StarOf(unit));
-        }
+        private FaceView Face(Id<Unit> unit) => reading.Face(unit);
 
         private static Share Parts(Amount of, Amount whole) => whole <= Amount.Zero || of <= Amount.Zero ? Share.None : of >= whole ? Share.All : (of / whole).AsShare();
 

@@ -131,6 +131,42 @@ public sealed class ConvertingTests
     }
 
     [Fact]
+    public void AnotherMayTakeTheirPlaceAndTheirCell()
+    {
+        TestGame game = New(Yard);
+        Id<Unit> ann = game.Captive(2), bob = game.Captive(2), tor = game.Torturer(6), other = game.Torturer(4);
+        for (int thrall = 0; thrall < 3; thrall++) game.JoinsPlain(Standing.Thrall, "lore", 1);
+        Become toThrall = new(Standing.Thrall);
+        Assert.Empty(game.Now.CouldStopFor(bob, toThrall));
+        game.Must(new Convert(ann, Standing.Thrall, tor));
+        Lesson first = game.Now.LessonOf(ann)!;
+        // A child who came home waits for the next cell that is free.
+        game.JoinsPlain(Standing.Thrall, "lore", 1);
+        Assert.Equal([first], game.Now.CouldStopFor(bob, toThrall));
+        // The list stays, though there is no cell for anybody; her own teacher is in hers alone.
+        Assert.Equal([other], game.Now.CouldConvert(bob, Standing.Thrall).Select(one => one.Teacher));
+        Assert.Equal([tor, other], game.Now.CouldConvert(ann, Standing.Thrall).Select(one => one.Teacher));
+
+        Seq<Fact> facts = game.Must(new Convert(bob, Standing.Thrall, tor) { InsteadOf = first.Id });
+        Assert.Equal(first, Assert.Single(facts.OfType<LessonStopped>()).Lesson);
+        Assert.Equal((null, bob), (game.Now.LessonOf(ann), game.Now.LessonOf(tor)!.Pupil));
+        game.Must(new EndWeek());
+        Assert.Equal((Standing.Captive, Standing.Thrall), (game.Now.Unit(ann).Standing, game.Now.Unit(bob).Standing));
+        Assert.Single(game.Now.WithoutBed(Standing.Thrall));
+    }
+
+    [Fact]
+    public void WhoWasToBeAMercMayBecomeAThrallInstead()
+    {
+        TestGame game = New(Hall, Yard);
+        Id<Unit> ann = game.Captive(2), lea = game.Leader(6), tor = game.Torturer(6);
+        (int beds, int cells) = (game.Now.FreeBeds(Standing.Merc), game.Now.FreeBeds(Standing.Thrall));
+        game.Must(new Convert(ann, Standing.Merc, lea));
+        game.Must(new Convert(ann, Standing.Thrall, tor) { InsteadOf = game.Now.LessonOf(ann)!.Id });
+        Assert.Equal((beds, cells - 1), (game.Now.FreeBeds(Standing.Merc), game.Now.FreeBeds(Standing.Thrall)));
+    }
+
+    [Fact]
     public void ItWaitsWhileTheTeacherIsAway()
     {
         TestGame game = New(Yard);

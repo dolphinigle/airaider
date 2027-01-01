@@ -252,7 +252,7 @@ def families():
 
 
 def awards():
-    write_rows('records/awards.json', [{'key': key(name), 'order': order, 'most': most, 'onlyFor': whom, 'pose': pose} for order, (name, most, whom, pose, _) in enumerate(AWARDS, 1)], expect=8)
+    write_rows('records/awards.json', [{'key': key(name), 'order': order, 'most': most, 'onlyFor': whom, 'pose': pose, 'remark': f'year/{key(name)}'} for order, (name, most, whom, pose, _) in enumerate(AWARDS, 1)], expect=8)
     write_words('records/awards.json', {key(name): {'name': name, 'counts': counts} for name, _, _, _, counts in AWARDS})
 
 

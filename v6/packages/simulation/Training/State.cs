@@ -24,6 +24,10 @@ public abstract record Aim
     /// <summary>What this aim asks for, beyond what every lesson does.</summary>
     public abstract Refusal? WhyNot(Reading reading, Id<Unit> pupil, Id<Unit> teacher);
 
+    /// <summary>What it needs room for beside a place in the building.</summary>
+    /// <param name="stops">A lesson that would stop for it.</param>
+    public virtual Refusal? WhyNoRoom(Reading reading, Lesson? stops) => null;
+
     /// <summary>Why it can't go on this week, though both are there.</summary>
     public virtual Waits WhyWaits(Reading reading, Id<Unit> pupil, Id<Unit> teacher) => Waits.No;
 

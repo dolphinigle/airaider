@@ -26,9 +26,10 @@ internal sealed partial class EditionMiddle : Control
         Seasons(new(0, top + high + Gap, size.X, room - high));
 
         float foot = size.Y - Foot;
-        if (edition.Says is { } says) AddChild(new RemarkBox(kit, says.By.Look, new SpokenLine(says.Says, says.Sounds), Face) { Position = new(0, foot), Size = new(size.X * SaysWide, Foot) });
+        SpokenLine? line = edition.Says is { } by ? texts.Said.GetValueOrDefault(by.Remark) : null;
+        if (edition.Says is { } speaker && line is not null) AddChild(new RemarkBox(kit, speaker.Look, line, Face) { Position = new(0, foot), Size = new(size.X * SaysWide, Foot) });
         float more = size.X * (1 - SaysWide) - Gap;
-        AddChild(new InkButton(kit, Line.Of("paper/read-more"), () => does.ToYear(edition.Year)) { Position = new(edition.Says is null ? (size.X - more) / 2 : size.X - more, foot + 8), Size = new(more, Foot - 16) });
+        AddChild(new InkButton(kit, Line.Of("paper/read-more"), () => does.ToYear(edition.Year)) { Position = new(line is null ? (size.X - more) / 2 : size.X - more, foot + 8), Size = new(more, Foot - 16) });
 
         void People(Rect2 at)
         {

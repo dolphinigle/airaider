@@ -2,5 +2,6 @@
   {"key": "records", "greatFrom": "epic", "mostGreat": 12, "mostFollowed": 5, "commentsInReport": 4, "commentsInNews": 2,
    "withoutStory": {"kind": "large", "many": 1}, "besideStory": [{"star": 1, "kind": "large", "many": 2}, {"star": 2, "kind": "advert", "many": 3}],
    "atTheSide": [{"kind": "advert", "many": 3}, {"kind": "news", "many": 4}], "retirementStar": 3, "mostInABox": 8,
-   "goneWithinWeeks": 3, "longestComment": 140}
+   "goneWithinWeeks": 3, "longestComment": 140,
+   "goodYear": "year/good", "hardYear": "year/hard"}
 ]

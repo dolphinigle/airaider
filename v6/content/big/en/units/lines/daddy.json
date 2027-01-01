@@ -58,7 +58,8 @@
   "boss/western-kingdom": {"man": [["You'll answer to me if they're hurt, your grace.", "angry"], ["I hope somebody's proud of you without the title.", "pleased"], ["Chin up, all of you. You're as good as any noble.", "pleased"]]},
   "boss/wolfkin-tribes": {"man": [["Are there pups waiting for you? Go to them.", "asking"], ["You count heads at night too, don't you?", "asking"], ["Your pack's watching. Show them it's all right to yield.", "telling"]]},
   "boss/zombies": {"man": [["Scrub your hands tonight. Right up to the elbows.", "telling"], ["Feeling sick is all right. Just stay near me.", "worried"], ["The dead should be left in peace. Let's see to it.", "leave-it-to-me"]]},
-  "curio/step-up": {"man": [["Let me, kiddo. You wait behind me."]]},
+  "curio/person": {"man": [["Good day to you. When did you last sleep?"], ["I look after everyone you see there. Remember that."], ["Be honest with me and I'll be fair."], ["Half my company calls me Dad. You may too."], ["Have you had a proper meal today?"], ["I don't shout. I won't start with you."], ["Look at me. Now, what's all this about?"], ["Mind your language in front of my lot."]]},
+  "curio/thing": {"man": [["I'd sooner it was me than any of you."], ["Nobody wanders off while my back's turned."], ["Did you all sleep? I want sharp eyes on this."], ["My lot need to get past you."], ["Why's everyone looking at me? Watch the road."], ["If I call, come. If I don't, stay put."], ["Rest your feet. This one's mine."], ["I was hoping you'd all have a quiet road today."], ["You've come this far without grumbling. I noticed."], ["Slowly, now. My back isn't what it was."], ["Any questions, ask me before I get up close."], ["Watch closely, kiddo. One day I'll let you try."]]},
   "envoy/catfolk": {"man": [["If there's a catch, tell me. Don't frighten the squad.", "worried"], ["You're clever, kiddo. But are you sleeping?", "asking"], ["You keep your promises. I'm glad they'll see that.", "pleased"]]},
   "envoy/dragon-throne": {"man": [["Talk to me that way. Never to my squad.", "angry"], ["In my company, we say thank you.", "telling"], ["Tell your Hoardlord I'm proud of this squad.", "pleased"]]},
   "envoy/eastern-empire": {"man": [["Tell me the worst part. I won't be cross.", "asking"], ["Don't read all night. Rest your eyes.", "telling"], ["I wish my lot had teachers like yours.", "pleased"]]},
@@ -555,5 +556,14 @@
   "week/week-of-work": {"man": [["That's my work done. Have you all eaten?", "asking"], ["My back's complaining. Let it complain.", "annoyed"], ["I worked so you could rest. Did you rest?", "asking"]]},
   "week/week-without-a-job": {"man": [["Any squeaky doors? Boots to mend? Anything?", "asking"], ["I've fussed over people all week. They're hiding from me.", "annoyed"], ["Resting is for you lot. Give me some work.", "leave-it-to-me"]]},
   "week/winter-comes": {"man": [["Why does everyone want to sit by me in winter?", "asking"], ["Porridge every morning until spring. No arguments.", "telling"], ["It's winter. Nobody goes far alone now. Understood?", "telling"]]},
-  "week/you-sent-somebody-away": {"man": [["Did you give them money for the road?", "asking"], ["That was hard on you too. Come, sit down.", "worried"], ["I still laid a place for them this morning.", "sad"]]}
+  "week/you-sent-somebody-away": {"man": [["Did you give them money for the road?", "asking"], ["That was hard on you too. Come, sit down.", "worried"], ["I still laid a place for them this morning.", "sad"]]},
+  "year/best-fighter": {"man": [["Did all that hitting frighten any of you?"], ["Don't copy me, kiddo. Keep your guard up."], ["I only get that fierce when they go for you."]]},
+  "year/best-loaner": {"man": [["Do you all eat properly when I'm hired out?"], ["Spend that gold on thick blankets for everyone."], ["I never sleep well under somebody else's roof."]]},
+  "year/best-worker": {"man": [["Best Worker says take a break. Go on, sit."], ["Were you all warm and comfortable? That's what I wanted."], ["I hum when I'm busy. I hope nobody minded."]]},
+  "year/good": {"man": [["You've led us well this year. I mean that."], ["I see you all doing better and my chest gets tight."], ["We can afford proper breakfasts now. No more skipping them."]]},
+  "year/hard": {"man": [["Come here. None of it was your fault."], ["Have you slept at all, with this year on your mind?"], ["Rough year. I'm still proud of you."]]},
+  "year/most-hurt": {"man": [["No sitting up over my bandages. Bed, all of you."], ["I'd sooner nurse ten of you than be nursed myself."], ["I don't want any of you winning this one next year."]]},
+  "year/quick-thinker": {"man": [["Stuck on something? Come and sit with me."], ["I just want you all home before dark."], ["Stay calm and look twice, kiddo. That's all I do."]]},
+  "year/rising-star": {"man": [["I used to say I was too old to learn."], ["Thank you for being patient with an old man."], ["Now you try something new, kiddo. I'll sit with you."]]},
+  "year/toughest": {"man": [["Of course it hurts, kiddo. You're allowed to ask me."], ["Those blows landed on me, not on you. Good."], ["Don't any of you try to win this off me."]]}
 }

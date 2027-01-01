@@ -18,6 +18,7 @@
     <ProjectReference Include="../TestCompany/TestCompany.csproj" />
     <ProjectReference Include="../Testing/Testing.csproj" />
     <ProjectReference Include="../Trade/Trade.csproj" />
+    <ProjectReference Include="../Training/Training.csproj" />
     <ProjectReference Include="../Units/Units.csproj" />
     <ProjectReference Include="../Vacation/Vacation.csproj" />
     <ProjectReference Include="../Views/Views.csproj" />

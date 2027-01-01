@@ -71,8 +71,7 @@ internal sealed partial class NewspaperPage : Control, IOpenPage
     /// <summary>One of those who say something, another each time it is opened.</summary>
     private void Speak()
     {
-        (RemarkView By, SpokenLine Line)[] all = [.. _view!.Front.Select(story => story.Says).Concat(_view.News.Select(news => news.Says)).OfType<RemarkView>()
-            .Where(says => _texts!.Said.ContainsKey(says.Remark)).Select(says => (says, _texts!.Said[says.Remark]))];
+        (RemarkView By, SpokenLine Line)[] all = [.. _view!.Speakers().Where(says => _texts!.Said.ContainsKey(says.Remark)).Select(says => (says, _texts!.Said[says.Remark]))];
         if (all.Length > 0 && all[Random.Shared.Next(all.Length)] is var (by, line)) _tools.Says(by, line);
     }
 

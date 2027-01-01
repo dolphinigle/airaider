@@ -145,8 +145,7 @@ public static class QuestShown
             SkillUsed used = new(tried.By, tried.Skill);
             _used++;
             Amount? xp = !_counted.Add(used) ? null : facts.OfType<XpGained>().FirstOrDefault(one => one.Unit == tried.By && one.Skill == tried.Skill && one.From == Teacher.Quest)?.Xp;
-            // In the fort there stands nothing of that place.
-            Curio? curio = left.Quest.Origin == Origin.AtHome ? null : place.Curios.First(one => one.Key == room.Curio || one.Other == room.Curio);
+            Curio? curio = reading.CurioAt(left.Quest, room);
             CurioSkill how = curio?.Skills.FirstOrDefault(one => one.Skill == room.Skill) ?? new(room.Skill, CurioPose.Work);
             return new(tried.Room, Where(room), Said(SaidWhen.BeforeRoom, tried.Room), Said(SaidWhen.AfterRoom, tried.Room), _hp, tried.HpAfter,
                 curio is null ? null : $"{place.Picture}-{room.Curio}", curio is null ? null : new(curio.Is, curio.Sounds, VoiceOf(curio, room.Curio)), how, tried.By, tried.Skill, tried.Chance, tried.IsPassed, xp > Amount.Zero ? xp : null)

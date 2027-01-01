@@ -16,13 +16,20 @@ internal sealed record PaperTexts(Dictionary<Id<NewsStory>, StoryWords> Front, I
     {
         var front = paper.Front.Select(story => (story.Story.Id, Words: words.StoryFor(reading, story.Story))).ToArray();
         var news = paper.News.Select(small => words.NewsFor(reading, small.News)).ToArray();
-        var said = paper.Front.Select(story => story.Says).Concat(paper.News.Select(small => small.Says)).OfType<RemarkView>().Select(says => (says.Remark, Words: people.SaidFor(reading, says.Remark))).ToArray();
+        var said = SaidBy(reading, paper.Speakers(), people);
         IEnumerable<BestOfSeason> told = paper.Edition is { } edition ? edition.Greatest is { } greatest ? edition.Seasons.Prepend(greatest) : edition.Seasons : [];
         var ofTheYear = ToldWords.Of(reading, told.Select(one => one.Story), words, book);
         return () => new(
             (from story in front let found = story.Words() where found is not null select (story.Id, found)).ToDictionary(),
             [.. news.Select(find => find())],
-            (from remark in said let found = remark.Words() where found is not null select (remark.Remark, found)).DistinctBy(one => one.Remark).ToDictionary(),
+            said(),
             ofTheYear());
+    }
+
+    /// <summary>The same way: what each of them says.</summary>
+    public static Func<Dictionary<Remark, SpokenLine>> SaidBy(Reading reading, IEnumerable<RemarkView> speakers, PeopleWords people)
+    {
+        var asked = speakers.Select(says => says.Remark).Distinct().Select(remark => (Remark: remark, Words: people.SaidFor(reading, remark))).ToArray();
+        return () => (from one in asked let found = one.Words() where found is not null select (one.Remark, found)).ToDictionary();
     }
 }

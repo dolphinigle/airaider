@@ -8,8 +8,8 @@ using Misfits.Views;
 namespace Misfits.Game.Paper;
 
 /// <summary>
-/// The small news at the left, the rarest on top. All heads that fit come first; then what room is left goes to pictures, to what people say, and last to
-/// the engravings. What has no room at all is behind "and 3 more".
+/// The small news at the left, the rarest on top, each with its picture. So many as fit with a flat one; what room is left makes their pictures higher, then goes to
+/// what people say, and last to the engravings. What has no room is behind "and 3 more".
 /// </summary>
 internal sealed partial class NewsColumn : Control
 {
@@ -29,12 +29,14 @@ internal sealed partial class NewsColumn : Control
         }
         int fit = HowMany(all, size.X, room);
         bool isCut = fit < all.Count;
-        room -= all.Take(fit).Sum(item => item.HighAt(size.X, false, false) + Gap) - Gap + (isCut ? MoreHigh : 0);
+        room -= all.Take(fit).Sum(item => item.HighAt(size.X, SmallNewsItem.Flattest, false) + Gap) - Gap + (isCut ? MoreHigh : 0);
+        int shown = all.Take(fit).Count(item => item.CanShow);
+        float shape = shown == 0 ? 0 : Math.Min(SmallNewsItem.Highest, SmallNewsItem.Flattest + Math.Max(0, room) / shown / size.X);
+        room -= shown * (shape - SmallNewsItem.Flattest) * size.X;
         for (int i = 0; i < fit; i++)
         {
             SmallNewsItem item = all[i];
-            bool hasPicture = item.CanShow && Takes(item.HighAt(size.X, true, false) - item.HighAt(size.X, false, false)), hasRemark = item.CanRemark && Takes(item.HighAt(size.X, false, true) - item.HighAt(size.X, false, false));
-            item.Lay(size.X, hasPicture, hasRemark);
+            item.Lay(size.X, shape, item.CanRemark && Takes(item.HighAt(size.X, shape, true) - item.HighAt(size.X, shape, false)));
             item.Position = new(0, top);
             AddChild(item);
             top += item.Size.Y + Gap;
@@ -67,7 +69,7 @@ internal sealed partial class NewsColumn : Control
         float needs = 0;
         for (int i = 0; i < all.Count; i++)
         {
-            needs += all[i].HighAt(wide, false, false) + Gap;
+            needs += all[i].HighAt(wide, SmallNewsItem.Flattest, false) + Gap;
             if (needs - Gap <= room - (i < all.Count - 1 ? MoreHigh : 0)) continue;
             // The last one may take the place the button would have had.
             return i;

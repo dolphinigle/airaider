@@ -4,7 +4,6 @@ using Misfits.Events;
 using Misfits.Fight;
 using Misfits.Quests;
 using Misfits.Records;
-using Misfits.Units;
 
 namespace Misfits.Views;
 
@@ -13,7 +12,7 @@ namespace Misfits.Views;
 public sealed record YearView(int Year, bool IsOver, YearNumbers Numbers, Seq<AwardView> Awards, Seq<WeekOfYearView> Weeks)
 {
     /// <summary>Somebody on the year as a whole.</summary>
-    public OnTheYearView? Says { get; init; }
+    public RemarkView? Says { get; init; }
 }
 
 /// <summary>The middle of a year's first paper: the year before.</summary>
@@ -21,16 +20,13 @@ public sealed record YearView(int Year, bool IsOver, YearNumbers Numbers, Seq<Aw
 /// <param name="People">The first that were given.</param>
 /// <param name="Seasons">The greatest of each season, but for that one.</param>
 /// <param name="Says">Somebody on the year as a whole.</param>
-public sealed record EditionView(int Year, BestOfSeason? Greatest, Seq<AwardView> People, Seq<BestOfSeason> Seasons, OnTheYearView? Says);
+public sealed record EditionView(int Year, BestOfSeason? Greatest, Seq<AwardView> People, Seq<BestOfSeason> Seasons, RemarkView? Says);
 
 public sealed record BestOfSeason(Key<Season> Season, ToldStory Story);
 
 /// <param name="Amount">So much they had of what it is given for.</param>
 /// <param name="Counts">"damage dealt"</param>
-public sealed record AwardView(Key<Award> Award, Line Name, CastView Who, Amount Amount, Line Counts, OnTheYearView? Says);
-
-/// <summary>Somebody on the year, in the AI's words.</summary>
-public sealed record OnTheYearView(CastView By, string Says, Key<Noise>? Sounds);
+public sealed record AwardView(Key<Award> Award, Line Name, CastView Who, Amount Amount, Line Counts, RemarkView? Says);
 
 /// <param name="OfYear">From 1.</param>
 /// <param name="Stories">Those with the most stars first.</param>
@@ -89,7 +85,7 @@ public static class YearViews
         };
 
         // With none: on the year as a whole.
-        OnTheYearView? Said(Key<Award>? award) => page.Said.FirstOrDefault(said => said.For == award) is { } said ? new(reading.InCast(said.By, Pose.Talk), said.Says, said.Sounds) : null;
+        RemarkView? Said(Key<Award>? award) => page.Said.FirstOrDefault(said => said.For == award) is { } said ? reading.RemarkView(said.Remark) : null;
     }
 
     private static ToldStory? Told(Reading reading, int week, YearStory story) => story switch

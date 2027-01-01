@@ -36,6 +36,8 @@ public sealed record PersonView(
     public RelicView? Relic { get; init; }
     /// <summary>Only of a captive.</summary>
     public CaptiveView? Captive { get; init; }
+    /// <summary>Only on the teaching screen.</summary>
+    public LearnsView? Learns { get; init; }
 }
 
 /// <param name="Tier">What it looks like.</param>
@@ -90,6 +92,15 @@ public static class PeopleShown
     /// <summary>The newest first (4127).</summary>
     public static Seq<PersonView> CaptiveList(this Reading reading) => reading.Get(OfCaptives);
 
+    internal static MarkView TraitMark(this Reading reading, Key<Trait> trait) =>
+        new(reading.Def(trait).Group is TraitGroup.Personality or TraitGroup.Mood ? MarkKind.Character : MarkKind.Body, trait.Name, reading.NameOf(trait));
+
+    internal static FaceView Face(this Reading reading, Id<Unit> unit)
+    {
+        Unit who = reading.Unit(unit);
+        return new(unit, who.Name.Given, who.Look, reading.StarOf(unit));
+    }
+
     private static PersonView View(Reading reading, Id<Unit> id)
     {
         Unit unit = reading.Unit(id);
@@ -120,7 +131,7 @@ public static class PeopleShown
     private static Seq<MarkView> Marks(Reading reading, Unit unit) =>
     [
         new(MarkKind.Background, unit.Background.Name, reading.NameOf(unit.Background)),
-        .. unit.Traits.Select(trait => new MarkView(reading.Def(trait).Group is TraitGroup.Personality or TraitGroup.Mood ? MarkKind.Character : MarkKind.Body, trait.Name, reading.NameOf(trait))),
+        .. unit.Traits.Select(reading.TraitMark),
         .. new[] { reading.AttackOf(unit.Id).Style, unit.OtherStyle }.OfType<Key<Style>>().Distinct().Select(style => new MarkView(MarkKind.Style, style.Name, reading.NameOf(style))),
     ];
 

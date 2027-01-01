@@ -1,10 +1,10 @@
 [
-  {"key": "best-fighter", "order": 1, "most": "damageDealt", "pose": "idle"},
-  {"key": "best-loaner", "order": 8, "most": "goldFromLoans", "pose": "walk"},
-  {"key": "best-thrall", "order": 3, "most": "workDone", "onlyFor": "thrall", "pose": "idle"},
-  {"key": "best-worker", "order": 2, "most": "workDone", "onlyFor": "merc", "pose": "work"},
-  {"key": "most-hurt", "order": 7, "most": "wounds", "pose": "sad"},
-  {"key": "quick-thinker", "order": 5, "most": "checksPassed", "pose": "talk"},
-  {"key": "rising-star", "order": 6, "most": "xpGained", "pose": "celebrate"},
-  {"key": "toughest", "order": 4, "most": "damageTaken", "pose": "angry"}
+  {"key": "best-fighter", "order": 1, "most": "damageDealt", "pose": "idle", "remark": "year/best-fighter"},
+  {"key": "best-loaner", "order": 8, "most": "goldFromLoans", "pose": "walk", "remark": "year/best-loaner"},
+  {"key": "best-thrall", "order": 3, "most": "workDone", "onlyFor": "thrall", "pose": "idle", "remark": "year/best-thrall"},
+  {"key": "best-worker", "order": 2, "most": "workDone", "onlyFor": "merc", "pose": "work", "remark": "year/best-worker"},
+  {"key": "most-hurt", "order": 7, "most": "wounds", "pose": "sad", "remark": "year/most-hurt"},
+  {"key": "quick-thinker", "order": 5, "most": "checksPassed", "pose": "talk", "remark": "year/quick-thinker"},
+  {"key": "rising-star", "order": 6, "most": "xpGained", "pose": "celebrate", "remark": "year/rising-star"},
+  {"key": "toughest", "order": 4, "most": "damageTaken", "pose": "angry", "remark": "year/toughest"}
 ]

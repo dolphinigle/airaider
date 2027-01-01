@@ -16,10 +16,13 @@ public sealed record PossibleTeacher(Id<Unit> Teacher, int Level, Prospect Prosp
 
 /// <summary>What somebody could learn in a skill, with the best teacher there is; or why nothing.</summary>
 /// <param name="IsSlow">It goes on past what their stars carry easily.</param>
-public sealed record Chance(Key<Skill> Skill, int Level, PossibleTeacher? Best, Refusal? WhyNot, bool IsSlow)
+/// <param name="Counts">How much a level of it does: most in their main skill, then in one for fighting.</param>
+public sealed record Chance(Key<Skill> Skill, int Level, PossibleTeacher? Best, Refusal? WhyNot, bool IsSlow, int Counts)
 {
     /// <summary>How many levels it would bring.</summary>
     public int Levels => Best is null ? 0 : Best.Prospect.UpTo - Level;
+
+    public int Gain => Levels * Counts;
 }
 
 /// <summary>What lessons would bring, before anybody begins one. All of it as the week itself reckons.</summary>
@@ -52,7 +55,8 @@ public static class Prospects
     public static Prospect? ProspectOf(this Reading reading, Lesson lesson) => lesson.Aim is LearnSkill aim ? Of(reading, lesson, aim) : null;
 
     /// <summary>Everybody who could, the best first: who brings them furthest, then quickest, then who has no job, then who is least good at it.</summary>
-    public static Seq<PossibleTeacher> CouldTeach(this Reading reading, Id<Unit> pupil, Key<Skill> skill) => InOrder(reading, pupil, skill, Better(reading, pupil, skill));
+    /// <param name="goal">So far and no further. None: as far as they can.</param>
+    public static Seq<PossibleTeacher> CouldTeach(this Reading reading, Id<Unit> pupil, Key<Skill> skill, int? goal = null) => InOrder(reading, pupil, skill, Better(reading, pupil, skill), goal);
 
     public static PossibleTeacher? BestTeacher(this Reading reading, Id<Unit> pupil, Key<Skill> skill)
     {
@@ -68,7 +72,7 @@ public static class Prospects
 
     /// <summary>The one that brings most; the main skill counts most, then those for fighting. As much: the quicker one.</summary>
     public static Chance? BestLesson(this Reading reading, Id<Unit> unit) => reading.CouldLearn(unit).Where(chance => chance.Levels > 0)
-        .OrderByDescending(chance => Gain(reading, unit, chance)).ThenBy(chance => chance.Best!.Prospect.Weeks ?? int.MaxValue).FirstOrDefault();
+        .OrderByDescending(chance => chance.Gain).ThenBy(chance => chance.Best!.Prospect.Weeks ?? int.MaxValue).FirstOrDefault();
 
     /// <summary>Everybody who could be a pupil now, first whom a lesson brings most.</summary>
     public static Seq<Id<Unit>> MostToGain(this Reading reading) => (
@@ -76,7 +80,7 @@ public static class Prospects
         where reading.LessonOf(unit) is null && !reading.IsLaidUp(unit)
         let best = reading.BestLesson(unit)
         where best is not null
-        orderby Gain(reading, unit, best) descending, unit
+        orderby best.Gain descending, unit
         select unit).ToSeq();
 
     /// <summary>Why this skill can't be taught to them, whoever teaches.</summary>
@@ -91,7 +95,7 @@ public static class Prospects
     internal static int OwnLevel(this Reading reading, Id<Unit> unit, Key<Skill> skill) => reading.SkillsOf(unit).GetValueOrDefault(skill)?.Level ?? 0;
 
     /// <summary>What Morale or Terror carries this week or after it, whichever is more: so who rises this week learns at once.</summary>
-    internal static int CarriedInLessons(this Reading reading, Id<Unit> unit) => Math.Max(reading.CarriedLevel(unit), reading.CarriedNextWeek(unit));
+    public static int CarriedInLessons(this Reading reading, Id<Unit> unit) => Math.Max(reading.CarriedLevel(unit), reading.CarriedNextWeek(unit));
 
     internal static Amount XpFor(this Reading reading, Id<Unit> pupil, Amount work) =>
         reading.Raise(TrainingModule.LessonXp, pupil, new Amount(Rounding.Divide((Int128)work.Hundredths * reading.The<TrainingNumbers>().XpForWork.Hundredths, Amount.Of(1).Hundredths))).Total;
@@ -100,15 +104,17 @@ public static class Prospects
     {
         if (reading.WhyCantLearn(pupil, skill) is not null) return [];
         int level = reading.OwnLevel(pupil, skill);
-        return reading.Get(Free, skill).Where(one => one.Unit != pupil && one.Level > level).ToSeq();
+        // Whoever teaches them already is free for them, if for nobody else.
+        IEnumerable<(Id<Unit> Unit, int Level)> theirs = reading.LessonOf(pupil) is { } lesson && lesson.Pupil == pupil ? [(lesson.Teacher, reading.OwnLevel(lesson.Teacher, skill))] : [];
+        return reading.Get(Free, skill).Concat(theirs).Where(one => one.Unit != pupil && one.Level > level).ToSeq();
     }
 
-    private static Seq<PossibleTeacher> InOrder(Reading reading, Id<Unit> pupil, Key<Skill> skill, IEnumerable<(Id<Unit> Unit, int Level)> teachers)
+    private static Seq<PossibleTeacher> InOrder(Reading reading, Id<Unit> pupil, Key<Skill> skill, IEnumerable<(Id<Unit> Unit, int Level)> teachers, int? goal = null)
     {
         LearnSkill any = new(skill, 0, reading.OwnLevel(pupil, skill));
         return reading.PlaceOf(pupil, any) is not { } place ? [] : (
             from teacher in teachers
-            let aim = any with { Target = teacher.Level }
+            let aim = any with { Target = Math.Min(goal ?? teacher.Level, teacher.Level) }
             let lesson = new Lesson(default, place.Building.Kind, pupil, teacher.Unit, aim, Begun: 0)
             let choice = new PossibleTeacher(teacher.Unit, teacher.Level, Of(reading, lesson, aim), reading.SeatOf(teacher.Unit))
             orderby choice.Prospect.UpTo descending, choice.Prospect.Weeks ?? int.MaxValue, choice.LeavesJob is not null, choice.Level, choice.Teacher
@@ -127,12 +133,12 @@ public static class Prospects
     {
         Refusal? no = reading.WhyCantLearn(unit, skill) ?? (own.Level >= reading.CarriedInLessons(unit) ? Refusal.Because("training/at-carried", ("who", new Somebody(unit))) : null);
         PossibleTeacher? best = no is null ? reading.BestTeacher(unit, skill) : null;
-        return new(skill, own.Level, best, no ?? (best is null ? Refusal.Because("training/nobody-better") : null), IsSlow: reading.IsMastered(own));
-    }
+        return new(skill, own.Level, best, no ?? (best is null ? Refusal.Because("training/nobody-better") : null), IsSlow: reading.IsMastered(own), Counts());
 
-    private static int Gain(Reading reading, Id<Unit> unit, Chance chance)
-    {
-        TrainingNumbers numbers = reading.The<TrainingNumbers>();
-        return chance.Levels * (chance.Skill == reading.Unit(unit).MainSkill ? numbers.MainCounts : reading.Def(chance.Skill).Group == SkillGroup.Combat ? numbers.FightingCounts : 1);
+        int Counts()
+        {
+            TrainingNumbers numbers = reading.The<TrainingNumbers>();
+            return skill == reading.Unit(unit).MainSkill ? numbers.MainCounts : reading.Def(skill).Group == SkillGroup.Combat ? numbers.FightingCounts : 1;
+        }
     }
 }

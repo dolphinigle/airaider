@@ -1,10 +1,12 @@
 using Godot;
 using Misfits.Calendar;
+using Misfits.Content;
 using Misfits.Core;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Layers;
 using Misfits.Game.Kit.Pieces;
 using Misfits.Game.Screens;
+using Misfits.Units;
 using Misfits.Views;
 using Misfits.Week;
 
@@ -27,7 +29,8 @@ internal sealed partial class ChroniclePage : Control, IOpenPage
     private int _year;
     private YearView? _view;
     private IReadOnlyDictionary<ToldStory, ToldWords> _words = new Dictionary<ToldStory, ToldWords>();
-    private Task<Dictionary<ToldStory, ToldWords>>? _coming;
+    private IReadOnlyDictionary<Remark, SpokenLine> _said = new Dictionary<Remark, SpokenLine>();
+    private Task<(Dictionary<ToldStory, ToldWords>, Dictionary<Remark, SpokenLine>)>? _coming;
 
     public ChroniclePage(KitTools kit, OpenThings open, PaperTools tools, Action closes, int year)
     {
@@ -55,7 +58,7 @@ internal sealed partial class ChroniclePage : Control, IOpenPage
         if (_coming is not { IsCompleted: true } come) return;
         _coming = null;
         // What can't be read is the fault of a broken file, and is seen where every fault is.
-        _words = come.GetAwaiter().GetResult();
+        (_words, _said) = come.GetAwaiter().GetResult();
         Print();
     }
 
@@ -65,7 +68,9 @@ internal sealed partial class ChroniclePage : Control, IOpenPage
         YearView view = game.YearView(_year);
         if (view.Equals(_view)) return;
         _view = view;
-        _coming = Task.Run(ToldWords.Of(game, view.Weeks.SelectMany(week => week.Stories), _tools.Words, _kit.Book));
+        Func<Dictionary<ToldStory, ToldWords>> told = ToldWords.Of(game, view.Weeks.SelectMany(week => week.Stories), _tools.Words, _kit.Book);
+        Func<Dictionary<Remark, SpokenLine>> said = PaperTexts.SaidBy(game, view.Awards.Select(award => award.Says).OfType<RemarkView>(), _tools.People);
+        _coming = Task.Run(() => (told(), said()));
         _foot.Show(ToldWords.TitleOf(_year), canGoBack: _year > 1, canGoOn: _year < game.Year(game.Week()));
     }
 
@@ -105,7 +110,7 @@ internal sealed partial class ChroniclePage : Control, IOpenPage
     {
         float wide = Wide - 2 * Edge;
         yield return Within(new YearHead(_kit, view, wide));
-        foreach ((int row, AwardView[] awards) in view.Awards.Chunk(PeopleOfTheYear.InARow).Index()) yield return Within(new PeopleOfTheYear(_kit, awards, wide, hasHead: row == 0));
+        foreach ((int row, AwardView[] awards) in view.Awards.Chunk(PeopleOfTheYear.InARow).Index()) yield return Within(new PeopleOfTheYear(_kit, awards, _said, wide, hasHead: row == 0));
         foreach (WeekOfYearView week in view.Weeks.AsEnumerable())
             foreach (Control part in OfWeek(week, wide))
             {

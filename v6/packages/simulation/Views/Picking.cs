@@ -4,9 +4,9 @@ using Misfits.Units;
 namespace Misfits.Views;
 
 /// <summary>What the player may leave in a list of people. Those of one group add up, the groups narrow each other: a merc or a thrall, and hurt.</summary>
-public enum PersonFilter { Mercs, Thralls, Idle, Away, Hurt, Melee, Ranged, Magic, Spirit, Trained, Untrained }
+public enum PersonFilter { Mercs, Thralls, Captives, Idle, Away, Hurt, Melee, Ranged, Magic, Spirit, Trained, Untrained }
 
-public enum SortKind { Level, Spirits, Place, Attribute, Skill, Price, Obedience, Newest }
+public enum SortKind { Level, Spirits, Place, Attribute, Skill, Price, Obedience, Newest, Gain }
 
 /// <param name="Of">Which attribute or skill.</param>
 public sealed record SortBy(SortKind Kind, string? Of = null)
@@ -34,6 +34,9 @@ public static class Picking
     public static readonly Seq<Seq<PersonFilter>> OfCompany = [[PersonFilter.Mercs, PersonFilter.Thralls], [PersonFilter.Idle, PersonFilter.Away, PersonFilter.Hurt], Fighters];
     public static readonly Seq<Seq<PersonFilter>> OfCaptives = [[PersonFilter.Trained, PersonFilter.Untrained], Fighters];
 
+    /// <summary>Of everybody who could be taught something.</summary>
+    public static readonly Seq<Seq<PersonFilter>> OfPupils = [[PersonFilter.Mercs, PersonFilter.Thralls, PersonFilter.Captives], [PersonFilter.Idle, PersonFilter.Away, PersonFilter.Hurt], Fighters];
+
     private static Seq<PersonFilter> Fighters => [PersonFilter.Melee, PersonFilter.Ranged, PersonFilter.Magic, PersonFilter.Spirit];
 
     /// <summary>In the order they are shown; the newest first is the order in which the list comes. Who lacks the skill they are sorted by comes last.</summary>
@@ -55,6 +58,7 @@ public static class Picking
     {
         PersonFilter.Mercs => person.Standing == Standing.Merc,
         PersonFilter.Thralls => person.Standing == Standing.Thrall,
+        PersonFilter.Captives => person.Standing == Standing.Captive,
         PersonFilter.Idle => person.IsIdle,
         PersonFilter.Away => person.Stamp is { Kind: StampKind.Away },
         PersonFilter.Hurt => person.IsHurt,
@@ -65,7 +69,7 @@ public static class Picking
 
     private static int GroupOf(PersonFilter filter) => filter switch
     {
-        PersonFilter.Mercs or PersonFilter.Thralls => 0,
+        PersonFilter.Mercs or PersonFilter.Thralls or PersonFilter.Captives => 0,
         PersonFilter.Idle or PersonFilter.Away or PersonFilter.Hurt => 1,
         PersonFilter.Trained or PersonFilter.Untrained => 2,
         _ => 3,
@@ -75,6 +79,9 @@ public static class Picking
     {
         SortKind.Spirits => person.Spirits ?? Amount.Zero,
         SortKind.Attribute => person.Attributes.First(attribute => attribute.Attribute.Name == sort.Of).Now,
+        SortKind.Gain => Amount.Of(person.Learns?.Gain ?? 0),
+        // Where it is about lessons, by how far one could take it.
+        SortKind.Skill when person.Learns?.Skills.FirstOrDefault(skill => skill.Skill.Name == sort.Of) is { } learns => Amount.Of(learns.UpTo ?? learns.Own),
         SortKind.Skill => person.Skills.FirstOrDefault(skill => skill.Skill.Name == sort.Of)?.Now ?? Amount.Of(-1),
         SortKind.Price => person.Captive?.Price ?? Amount.Zero,
         SortKind.Obedience => new(person.Captive?.Obedience.Parts ?? 0),

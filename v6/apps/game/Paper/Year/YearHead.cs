@@ -1,8 +1,10 @@
 using Godot;
+using Misfits.Content;
 using Misfits.Core;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Pieces;
 using Misfits.Records;
+using Misfits.Units;
 using Misfits.Views;
 
 namespace Misfits.Game.Paper.Year;
@@ -49,22 +51,25 @@ internal sealed partial class PeopleOfTheYear : Control
     private const float Head = 62, Says = 104, FrameHigh = 427, NameHigh = 48, Did = 44, Gap = 28, Below = 30;
     private static readonly Vector2 Edge = new(20, 11);
 
+    /// <param name="said">What those who say something say.</param>
     /// <param name="hasHead">It is the first row.</param>
-    public PeopleOfTheYear(KitTools kit, IEnumerable<AwardView> awards, float wide, bool hasHead)
+    public PeopleOfTheYear(KitTools kit, IEnumerable<AwardView> awards, IReadOnlyDictionary<Remark, SpokenLine> said, float wide, bool hasHead)
     {
         MouseFilter = MouseFilterEnum.Ignore;
         AwardView[] all = [.. awards];
-        float top = hasHead ? Head : 0, each = (wide - (InARow - 1) * Gap) / InARow, left = (wide - all.Length * each - (all.Length - 1) * Gap) / 2, says = all.Any(award => award.Says is not null) ? Says : 0;
+        float top = hasHead ? Head : 0, each = (wide - (InARow - 1) * Gap) / InARow, left = (wide - all.Length * each - (all.Length - 1) * Gap) / 2, says = all.Any(award => LineOf(award) is not null) ? Says : 0;
         if (hasHead) AddChild(new Words(kit, Line.Of("paper/people-of-the-year"), TextSize.Title, Weight.Heavy) { Align = HorizontalAlignment.Center, GivesWay = true, Size = new(wide, Head) });
         foreach ((int i, AwardView award) in all.Index())
         {
             float at = left + i * (each + Gap);
-            if (award.Says is { } said) AddChild(new SaidAbove(said.Says, new(each, Says)) { Position = new(at, top) });
+            if (LineOf(award) is { } line) AddChild(new SaidAbove(line.Says, new(each, Says)) { Position = new(at, top) });
             AddChild(new AwardFrame(kit, award.Award, award.Who) { Position = new(at, top + says), Size = new(each, FrameHigh) });
             AddChild(new Words($"{award.Who.Name}, {kit.Book.Say(award.Name)}", TextSize.Heading, Weight.Heavy) { Align = HorizontalAlignment.Center, GivesWay = true, Position = new(at, top + says + FrameHigh + 6), Size = new(each, NameHigh) });
             AddChild(new Counted(Numbers.Rounded(award.Amount), kit.Book.Say(award.Counts), each) { Position = new(at, top + says + FrameHigh + 6 + NameHigh) });
         }
         Size = new(wide, top + says + FrameHigh + 6 + NameHigh + Did + Below);
+
+        SpokenLine? LineOf(AwardView award) => award.Says is { } by ? said.GetValueOrDefault(by.Remark) : null;
     }
 
     /// <summary>A large number and, smaller, what it counts.</summary>
