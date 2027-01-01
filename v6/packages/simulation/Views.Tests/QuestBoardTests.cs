@@ -43,4 +43,30 @@ public sealed class QuestBoardTests
         game.Must(new TakeFromSquad(planned.Squad[0]));
         Assert.False(game.Now.QuestBoardView().Notices.Single(notice => notice.Id == planned.Id).IsReady);
     }
+
+    [Fact]
+    public void TheSquadsSheetSaysWhoTriesWhatAndWhatTheyCanTake()
+    {
+        TestGame game = FullFort.LeavingFor(new("the-captured-fort"), new("melee"), new("ranged"), new("magic"));
+        SquadSheet sheet = game.Now.SquadSheet()!;
+        Assert.Null(sheet.Lacks);
+        Assert.Equal(game.Now.PlanNow().Squad.Select(goer => goer.Unit), sheet.Seats.Select(seat => seat.Who!.Unit));
+        // Every check of the way is somebody's, and only one's.
+        Assert.Equal(sheet.Notice.Stops.Index().Where(stop => stop.Item is StopOnNotice.Check).Select(stop => stop.Index), sheet.Seats.SelectMany(seat => seat.Who!.Checks).Select(check => check.Stop).Order());
+        Assert.All(sheet.Seats, seat => Assert.Contains(seat.Items, item => item.IsForAll));
+        Assert.All(sheet.Seats.SelectMany(seat => seat.Items), item => Assert.NotEmpty(item.Price));
+
+        SquadSeat first = sheet.Seats[0];
+        ItemChoice choice = first.Items.First(item => item.Does is not null);
+        game.Must(choice.Does!);
+        ItemChoice carried = game.Now.SquadSheet()!.Seats[0].Items.Single(item => item.Item == choice.Item);
+        Assert.Equal((1, null, null), (carried.CarriedBy, carried.Does, carried.WhyNot));
+        Assert.Equal(choice.Item, game.Now.SquadSheet()!.Seats[0].Who!.Item);
+
+        game.Must(new TakeFromSquad(first.Who!.Unit));
+        Assert.Equal(SquadLacks.People, game.Now.SquadSheet()!.Lacks);
+        Assert.Null(game.Now.SquadSheet()!.Seats[^1].Who);
+        game.Must(new PickQuest(null));
+        Assert.Null(game.Now.SquadSheet());
+    }
 }
