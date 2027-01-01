@@ -2,6 +2,7 @@
 shader_type canvas_item;
 
 #include "res://People/breath.gdshaderinc"
+#include "res://People/bend.gdshaderinc"
 
 uniform float white = 0.0;
 uniform vec4 tint = vec4(0.0);      // a colour over them, and how strong
@@ -9,7 +10,10 @@ uniform float breathes = 1.0;
 
 varying flat vec4 ink;
 
-void vertex() { ink = COLOR; }
+void vertex() {
+	ink = COLOR;
+	VERTEX = (bend(area.xy + UV * area.zw, ground) - area.xy) / area.zw;
+}
 
 void fragment() {
 	vec2 q = area.xy + UV * area.zw;

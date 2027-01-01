@@ -16,7 +16,7 @@ using Misfits.Week;
 
 namespace Misfits.Game.Fort;
 
-/// <summary>The largest company's fort for the gallery: "fort", "fort-new" on a company's first day, and "fort-near", "fort-below", "fort-all", "fort-winter"; "fort-jobs" the Jobs layer, "fort-toggles" the switches, each with "-room" and a room pressed, "fort-toggles-looks" every look of a switch, "fort-data" and "fort-data-gold" the data view; "fort-build" the Build layer (Build below); "fort-alljobs" the Jobs screen (AllJobs below); "fort-inside-smithy" a building (Inside below); "fort-goods", "fort-good-potion" (Goods below); "fort-held", "fort-refused", "fort-swap" with somebody in hand; with "-bare" the fort alone.</summary>
+/// <summary>The largest company's fort for the gallery: "fort", "fort-new" on a company's first day, and "fort-near", "fort-below", "fort-all", "fort-winter", "fort-taiga" on any land; "fort-jobs" the Jobs layer, "fort-toggles" the switches, each with "-room" and a room pressed, "fort-toggles-looks" every look of a switch, "fort-data" and "fort-data-gold" the data view; "fort-build" the Build layer (Build below); "fort-alljobs" the Jobs screen (AllJobs below); "fort-inside-smithy" a building (Inside below); "fort-goods", "fort-good-potion" (Goods below); "fort-held", "fort-refused", "fort-swap" with somebody in hand; with "-bare" the fort alone.</summary>
 internal static class FortTrial
 {
     public static Control Of(KitTools kit, string view, Action<Goes> goes)
@@ -24,6 +24,7 @@ internal static class FortTrial
         Reading game = kit.Book.Game ?? (view.Contains("new") ? SomeCompany.New() : SomeCompany.Of("full"));
         FortPageView shown = game.FortPageView(coming: null);
         if (view.Contains("winter")) shown = shown with { Fort = shown.Fort with { Season = new("winter"), HasSnow = true } };
+        if (LandTable.Of(kit.Tables).Lands.Keys.FirstOrDefault(land => view.Contains("-" + land)) is { } land) shown = shown with { Fort = shown.Fort with { Land = land } };
         if (view.Contains("looks")) shown = shown with { Toggles = Looks(shown.Toggles) };
         if (view.StartsWith("fort-alljobs", StringComparison.Ordinal)) return AllJobs(kit, game, shown, view, goes);
         if (view.StartsWith("fort-inside", StringComparison.Ordinal)) return Inside(kit, game, shown, view, goes);

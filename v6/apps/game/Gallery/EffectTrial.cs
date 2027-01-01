@@ -10,11 +10,9 @@ namespace Misfits.Game.Gallery;
 internal sealed partial class EffectTrial(KitTools kit, string room, string worker, int stand) : Control
 {
     private const float High = 1080, Tall = 190;
-    // As in the fort: the arm goes up slowly and comes down at once.
-    private const float Lifts = 1.1f, Lands = .5f;
     private sealed record Row(float[][] People);
     private readonly EffectPlayer _behind = new(), _before = new();
-    private readonly Timeline _time = new();
+    private Actor _smith = null!;
     private Picture _picture = null!;
     private Rect2 _lies;
 
@@ -31,13 +29,14 @@ internal sealed partial class EffectTrial(KitTools kit, string room, string work
         float[] at = kit.Tables.Read<Dictionary<string, Row>>("places/fort/rooms")[room].People[stand];
         float centimetre = at[1] / 100 * High / Tall;
         foreach (Effect effect in Marks.On(_picture, _lies, centimetre, Marks.Of(kit.Tables, "places/fort/effects", room), isWorking: true)) _behind.Play(effect);
-        Actor smith = new(kit, $"people/{worker}", 1, centimetre, looksLeft: at[3] == 1, sharpness: 1) { Position = _lies.Position + new Vector2(at[0], at[2]) / 100 * _lies.Size };
-        AddChild(smith);
+        _smith = new(kit, $"people/{worker}", 1, centimetre, looksLeft: at[3] == 1, sharpness: 1) { Position = _lies.Position + new Vector2(at[0], at[2]) / 100 * _lies.Size };
+        AddChild(_smith);
         AddChild(_before);
-        Work(smith, 0);
+        _smith.Changed += Fly;
+        _smith.Take("work");
     }
 
-    public override void _Process(double delta) => _time.Pass(delta);
+    public override void _Process(double delta) => _smith.Pass((float)delta);
     public override void _ExitTree() => _picture.Dispose();
 
     public override void _Draw()
@@ -45,16 +44,11 @@ internal sealed partial class EffectTrial(KitTools kit, string room, string work
         if (_picture.Texture is { } open) DrawTextureRect(open, _lies, false);
     }
 
-    private void Work(Actor who, double when)
+    /// <summary>The blow lands.</summary>
+    private void Fly(string pose)
     {
-        _time.At(when, () => who.Take("work"));
-        _time.At(when + Lifts, () =>
-        {
-            who.Take("work-b", like: "work");
-            if (who.Marks.Poses["work-b"].Contact is not { } lands) return;
-            Vector2 at = who.OnStage(who.Marks.In("work-b", lands.At)), size = new(12 * who.Centimetre, 6 * who.Centimetre);
-            _before.Play(new(lands.Flies, new(at - size / 2, size), who.Centimetre));
-        });
-        _time.At(when + Lifts + Lands, () => Work(who, when + Lifts + Lands));
+        if (pose != "work-b" || _smith.Marks.Poses[pose].Contact is not { } lands) return;
+        Vector2 at = _smith.OnStage(_smith.Marks.In(pose, lands.At)), size = new(12 * _smith.Centimetre, 6 * _smith.Centimetre);
+        _before.Play(new(lands.Flies, new(at - size / 2, size), _smith.Centimetre));
     }
 }

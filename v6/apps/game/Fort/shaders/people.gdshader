@@ -3,6 +3,7 @@
 shader_type canvas_item;
 
 #include "res://People/breath.gdshaderinc"
+#include "res://People/bend.gdshaderinc"
 
 uniform float fort;                 // how many points of the drawing a unit of the fort has
 uniform float side = 1.0;           // -1: the drawing is mirrored, so that the shadow still falls to the same side
@@ -11,7 +12,10 @@ const vec3 DARK = vec3(0.086, 0.039, 0.118), WARM = vec3(1.0, 0.769, 0.439), BRI
 
 varying flat vec4 ink;
 
-void vertex() { ink = COLOR; }
+void vertex() {
+	ink = COLOR;
+	VERTEX = (bend(area.xy + UV * area.zw, ground) - area.xy) / area.zw;
+}
 
 float within(vec2 at) {
 	vec2 inside = step(vec2(0.0), at) * step(at, vec2(1.0));

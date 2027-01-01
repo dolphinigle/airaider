@@ -63,7 +63,7 @@ internal sealed partial class RoomStage : Control
             foreach (Dweller one in _people) AddChild(one.Shadow);
             foreach (Dweller one in _people) AddChild(one);
             if (picture.Front is { } front) Lay([new(front, Furnishing.PictureOf(Frame), false, Colors.White)], "print");
-            Pose();
+            Pose(0);
 
             void Lay(IReadOnlyList<Stroke> strokes, string look)
             {
@@ -85,12 +85,17 @@ internal sealed partial class RoomStage : Control
         public override void _Process(double delta)
         {
             _time += delta;
-            Pose();
+            Pose((float)delta);
         }
 
-        private void Pose()
+        private void Pose(float delta)
         {
-            foreach (Dweller one in _people) one.Stand(Rhythm.PoseOf(one.Person.Who, _time), one.Person.Feet, one.Person.Centimetre, one.Person.IsMirrored);
+            foreach (Dweller one in _people)
+            {
+                one.Stand(one.Person.Feet, one.Person.Centimetre, one.Person.IsMirrored);
+                one.Do(Rhythm.PoseOf(one.Person.Who, _time));
+                one.Pass(delta);
+            }
         }
     }
 }

@@ -34,6 +34,8 @@ public sealed partial class Words : Control
     /// <summary>In one line that may be shorter than the text: the text gives way, not what stands beside it.</summary>
     public bool GivesWay { get; init; }
     public bool IsSlanted { get; init; }
+    /// <summary>How much of it is written already, 0 to 1, letter by letter. Its place is that of the whole text.</summary>
+    public float Written { get; set { if (field != value) { field = value; QueueRedraw(); } } } = 1;
 
     public string Text
     {
@@ -70,7 +72,22 @@ public sealed partial class Words : Control
     public override void _Draw()
     {
         float down = Wraps ? 0 : (Size.Y - _set.GetSize().Y) / 2;
-        _set.Draw(GetCanvasItem(), new(0, MathF.Max(0, down)), Ink);
+        if (Written >= 1) _set.Draw(GetCanvasItem(), new(0, MathF.Max(0, down)), Ink);
+        else Write(MathF.Max(0, down));
+    }
+
+    private void Write(float down)
+    {
+        TextServer writing = TextServerManager.GetPrimaryInterface();
+        int lines = _set.GetLineCount();
+        float left = Written * Enumerable.Range(0, lines).Sum(line => _set.GetLineWidth(line));
+        for (int line = 0; line < lines && left > 0; line++)
+        {
+            float wide = _set.GetLineWidth(line), at = Align switch { HorizontalAlignment.Center => (Size.X - wide) / 2, HorizontalAlignment.Right => Size.X - wide, _ => 0 };
+            writing.ShapedTextDraw(_set.GetLineRid(line), GetCanvasItem(), new(at, down + _set.GetLineAscent(line)), 0, left, Ink);
+            down += _set.GetLineSize(line).Y;
+            left -= wide;
+        }
     }
 
     private void Fit()
