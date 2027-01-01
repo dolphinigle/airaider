@@ -74,14 +74,11 @@
   "to-the-building": "Open the building",
   "to-relics": "Open Relics",
   "to-inventory": "Open Inventory",
-<<<<<<< HEAD
-  "more": "+{many} more",
   "improves-it": "improves it",
   "from-tier": "from tier {tier}",
   "first": "has to stand first",
   "rooms-taken": "Rooms taken",
-  "cells-taken": "Cells taken"
-=======
+  "cells-taken": "Cells taken",
   "damage-of": "{kind} damage",
   "kind-of-damage": "Damage",
   "nobody-minds": "No enemy is weak to it or resists it",
@@ -102,5 +99,4 @@
   "battle-item-locked": "Battle item, bought in the {building}",
   "improvised": "improvised",
   "more": "+{many} more"
->>>>>>> c98738eba4 (v6 5.12: popups of everything about a fight, an enemy's own page; the War Room's Effectiveness)
 }
