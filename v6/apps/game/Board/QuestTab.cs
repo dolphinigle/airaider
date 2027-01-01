@@ -24,7 +24,7 @@ internal sealed partial class QuestTab : Pressable
         AddChild(new Words(kit, notice.Called, TextSize.Small, Weight.Heavy) { Align = HorizontalAlignment.Center, GivesWay = true, Position = new(18, 8), Size = new(Wide - 36, 28) });
         for (int skull = 0; skull < notice.Skulls; skull++) AddChild(new Icon(kit, "quest-and-route/difficulty", null) { CustomMinimumSize = Vector2.Zero, Position = new(22 + skull * (Skull + 3), 49), Size = new(Skull, Skull) });
         AddChild(new Ornament(kit, "win-seal") { Position = new(Wide - Seal - 16, 33), Size = new(Seal, Seal) });
-        AddChild(new Words(chance is null ? "…" : NoticeCard.Percent(chance.Won), TextSize.Plain, Weight.Heavy) { Ink = Colours.Card, Align = HorizontalAlignment.Center, GivesWay = true, Position = new(Wide - Seal - 11, 42), Size = new(Seal - 10, 30) });
+        AddChild(new Words(chance is null ? "…" : NoticeCard.Percent(chance.Won), TextSize.Small, Weight.Heavy) { Ink = Colours.Card, Align = HorizontalAlignment.Center, GivesWay = true, Position = new(Wide - Seal - 15, 42), Size = new(Seal - 2, 30) });
 
         void Cut(float top, float high, float from)
         {
