@@ -30,17 +30,25 @@ public sealed record HeldThing(Vector2 From, Vector2 To, Vector2 Grip, bool Stan
 /// <summary>Finds a pose by whose it is.</summary>
 public sealed class Figures(Tables tables)
 {
-    private sealed record Sheet(float PxPerCm, Dictionary<string, Marks> Poses);
+    // The enemies' sheets don't say it: they are drawn so much larger than people (E-0716).
+    private const float OfEnemies = 2.06f;
+
+    private sealed record Sheet(float? PxPerCm, Dictionary<string, Marks> Poses);
     private sealed record Marks(float[] Box, float Low, Dictionary<string, float[]> Points, Item[]? Items);
     private sealed record Item(float[]? Grip, float[]? Base, float[]? Tip, float[]? Rests);
 
     public Pose Of(FigureView person)
     {
-        string look = DrawnAs(person.Look);
-        Sheet sheet = tables.Read<Sheet>($"marks/people/{look}");
-        Marks marks = sheet.Poses[person.Pose];
+        return OnSheet($"people/{DrawnAs(person.Look)}", person.Pose);
+    }
+
+    /// <param name="sheet">"people/orc-man/cooking-2", "enemies/bandits-rogue-boss-a".</param>
+    public Pose OnSheet(string sheet, string pose)
+    {
+        Sheet drawn = tables.Read<Sheet>($"marks/{sheet}");
+        Marks marks = drawn.Poses[pose];
         Rect2 box = new(marks.Box[0], marks.Box[1], marks.Box[2] - marks.Box[0], marks.Box[3] - marks.Box[1]);
-        return new($"figures/people/{look}", box, new(.5f, marks.Low), sheet.PxPerCm) { Frame = FrameOf(marks, box.Size) };
+        return new($"figures/{sheet}", box, new(.5f, marks.Low), drawn.PxPerCm ?? OfEnemies) { Frame = FrameOf(marks, box.Size) };
     }
 
     /// <summary>

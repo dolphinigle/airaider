@@ -205,6 +205,30 @@ public static class FullFort
             if (game.Now.Choices(quest.Id).FirstOrDefault(choice => choice.Refused is null && choice.Command is not TurnDown) is { } way) game.Must(way.Command);
     }
 
+    /// <summary>It is about to leave for this place: a squad of which each fights with another skill, the first of them in front.</summary>
+    public static TestGame LeavingFor(Key<Place> place, params Key<Skill>[] fightWith)
+    {
+        TestGame game = New();
+        QuestWish there = QuestWish.None with { Against = game.Now.Def(place).Enemy };
+        // Each card takes another place of theirs.
+        while (game.Now.Board().All(card => card.Place != place)) game.Do(change => change.AddCard(new(Origin.Outside, 1) { Wish = there }));
+        game.Must(new PickQuest(game.Now.Board().First(card => card.Place == place).Id));
+        game.Must(new ClearSquad());
+        for (int number = 0; number < game.Now.PlannedQuest()!.Size; number++)
+        {
+            Key<Skill> skill = fightWith[number % fightWith.Length];
+            Id<Unit> best = game.Now.Mercs().Where(unit => !game.Now.PlanNow().Has(unit) && game.Now.WhyNotGo(unit) is null && game.Now.WhyAway(unit) is null).MaxBy(unit => game.Now.SkillsOf(unit).GetValueOrDefault(skill)?.Level ?? 0);
+            game.Must(new PutInSquad(best, number + 1));
+        }
+        // By the game's own rules it has fewer hands than this, and its week wouldn't end: nobody else is away, and nobody works.
+        game.Do(change =>
+        {
+            foreach (Id<Unit> unit in change.Now.Here().Where(unit => change.Now.WhyAway(unit) is DutyKind.OnQuest or DutyKind.OnLoan).ToArray()) change.EndDuty(unit);
+        });
+        foreach (Id<Unit> unit in game.Now.Here().Where(unit => game.Now.SeatOf(unit) is { } seat && game.Now.JobOf(seat)!.IsWork).ToArray()) game.Must(new TakeOffJob(unit));
+        return game;
+    }
+
     /// <summary>The hardest quest of the week, with a full squad and as many battle items as there are goods for.</summary>
     public static void PlanTheHardest(TestGame game)
     {

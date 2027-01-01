@@ -1,5 +1,6 @@
 using Godot;
 using Misfits.Content;
+using Misfits.Game.Effects;
 using Misfits.Game.Gallery;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Layers;
@@ -36,6 +37,7 @@ public sealed partial class Main : Control
         GetNode<Label>("BuildNumber").Text = BuildNumber.Short;
 
         Saves saves = new(ProjectSettings.GlobalizePath("user://saves"));
+        await Shapes.Make();
         await WarmUp.Of(this, kit, saves);
 
         if (piece is not null) KitGallery.Open(this, kit, open, toasts, piece, After(asked, "--pictures="));

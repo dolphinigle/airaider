@@ -497,7 +497,11 @@ No picture is looked at for these; the places are known. *The looks are Claude's
 
 The details:
 
-- One particle scene for each kind, taking a box, a colour and a strength; textured GPU particles, bloom, as E-0397 (point 195). An effect lies on its own picture's layer, under whatever stands in front (point 241).
+- **How it is built** (1 January 2027, *Claude's*): `v6/apps/game/Effects` is the player, `Looks.cs` the table of kinds, one row each; `v6/apps/game/Battle` shows a fight.
+  - **A bit has no memory.** Where it is comes from its number and the time alone, worked out on the graphics card. So everything goes by one clock: it pauses, slows down for a critical hit, and a room's embers are there from the first moment.
+  - **On a painting the painting itself moves:** the painted flame flickers and the painted light breathes in their own places, and bits come on top (embers, sparks, smoke). Where nothing is painted, on people and in the air, it is bits alone.
+  - **Halos in the drawing instead of bloom** (point 195 asked for bloom): bloom would need the whole game drawn in high dynamic range, for every screen, and blurs the small text too.
+  - An effect lies on its own picture's layer, under whatever stands in front (point 241).
 - **Settings** (*Claude's*): effects full, half or off; half also halves the numbers. The states of a fight stay readable with effects off, by their pills.
 - **Limits** (*Claude's*, to be measured): only what is on the screen runs; from afar the fort keeps its lights and smoke and drops the rest.
 

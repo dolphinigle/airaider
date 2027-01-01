@@ -404,7 +404,7 @@ Checked against [all-words.md](v6-modules/all-words.md), [Fight.md](v6-modules/F
 
 ## 6. Effects
 
-**One player for all effects** ([particles.md](particles.md) section 7): `Effects.Play(kind, box, colour, strength, how long, layer)`. Fort, quest, fight, reveal and menus all call it. It knows `particles.json` and one scene a kind; it knows no buildings, enemies or abilities.
+**One player for all effects** ([particles.md](particles.md) section 7): `Effects.Play(kind, box, colour, strength, how long, layer)`. Fort, quest, fight, reveal and menus all call it. It knows one row a kind (`Looks.cs`, the words of `particles.json`); it knows no buildings, enemies or abilities. *Built 1 January 2027: how, is in particles.md section 7.*
 
 ### The data, all in one form
 

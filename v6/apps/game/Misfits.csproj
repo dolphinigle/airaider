@@ -13,8 +13,10 @@
     <ProjectReference Include="../../packages/simulation/Calendar/Calendar.csproj" />
     <ProjectReference Include="../../packages/simulation/Captives/Captives.csproj" />
     <ProjectReference Include="../../packages/simulation/Core/Core.csproj" />
+    <ProjectReference Include="../../packages/simulation/Fight/Fight.csproj" />
     <ProjectReference Include="../../packages/simulation/Fort/Fort.csproj" />
     <ProjectReference Include="../../packages/simulation/Modules/Modules.csproj" />
+    <ProjectReference Include="../../packages/simulation/Quests/Quests.csproj" />
     <ProjectReference Include="../../packages/simulation/Relics/Relics.csproj" />
     <ProjectReference Include="../../packages/simulation/Stock/Stock.csproj" />
     <ProjectReference Include="../../packages/simulation/Units/Units.csproj" />

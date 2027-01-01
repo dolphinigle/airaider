@@ -6,7 +6,7 @@ using Misfits.Session;
 using Misfits.TestCompany;
 using Misfits.Testing;
 
-// Saves <folder>: a company as big as the rules allow, and the same forty years old. They are opened by the game's own rules once, so a save that no longer
+// Saves <folder>: a company as big as the rules allow, the same forty years old, and the same with a squad about to leave. They are opened by the game's own rules once, so a save that no longer
 // opens is found here and not in the lag test.
 if (args is not [var folder])
 {
@@ -15,7 +15,7 @@ if (args is not [var folder])
 }
 Rules rules = new(TestGame.Content, GameModules.All());
 SessionPlace place = new(folder, Path.Combine(folder, "reports"), "test", ContentFolder.Fingerprint(TestGame.Content), WeekOf: reading => reading.Week());
-foreach ((string name, Func<TestGame> make) in new (string, Func<TestGame>)[] { ("full", FullFort.New), ("old", FullFort.VeryOld) })
+foreach ((string name, Func<TestGame> make) in new (string, Func<TestGame>)[] { ("full", FullFort.New), ("old", FullFort.VeryOld), ("quest", () => FullFort.LeavingFor(new("the-captured-fort"), new("melee"), new("ranged"), new("magic"))) })
 {
     // Only what an earlier run of this wrote.
     string before = Path.Combine(folder, name);
