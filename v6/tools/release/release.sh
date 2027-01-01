@@ -1,9 +1,11 @@
 #!/usr/bin/env bash
 # Builds the game for Windows and Linux and puts it up as the newest build for the home network (docs/v6-play.md).
 # Then it raises the number, in Directory.Build.props, for the next one.
-#   tools/release/release.sh [--ready] [--grown <set>,<set>]
+#   tools/release/release.sh [--ready] [--known-lag] [--grown <set>,<set>]
 #     --grown   the packs of these sets are meant to be much bigger than last time
 #     --ready   makes and tries the build, but doesn't put it up; it waits in .build/release
+#     --known-lag   a build to be tried although some page is over the limit of the lag test: all other checks as always, and it wants the line "Known lag in <number>:"
+#               in docs/v6-play.md, with the pages and their times. Only folder 1 or the designer decides that; the next build has to pass again.
 #   tools/release/release.sh --up        puts up the build that waits
 #   tools/release/release.sh --starter   puts up the starter alone; the newest build stays the newest
 set -euo pipefail
@@ -15,11 +17,18 @@ stop() { echo "STOPPED: $1" >&2; exit 1; }
 what=all
 case "${1:-}" in --ready|--up|--starter) what=${1#--}; shift ;; esac
 
+checks=""
+if [ "${1:-}" = --known-lag ]; then
+  shift; checks=quick
+  number=$(sed -n 's|.*<Version>\(.*\)</Version>.*|\1|p' Directory.Build.props)
+  grep -q "Known lag in $number:" ../docs/v6-play.md || stop "docs/v6-play.md doesn't say what lags in $number."
+fi
+
 [ -z "$(git status --porcelain -- .)" ] || stop "v6 has changes that are not committed; a build belongs to one commit."
 case $what in
   up) ;; # checked when it was made
   starter) git pull --rebase --autostash -q; ./check.sh quick ;; # nothing of the game is in it, so its speed says nothing here
-  *) git pull --rebase --autostash -q; ./check.sh ;;
+  *) git pull --rebase --autostash -q; ./check.sh $checks ;;
 esac
 exec 9> /tmp/airaider-heavy.lock; flock 9 # one heavy thing at a time on this PC
 
