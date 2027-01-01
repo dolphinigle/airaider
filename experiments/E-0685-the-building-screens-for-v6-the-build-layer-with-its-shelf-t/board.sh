@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+# the pieces of the quest board and the squad's page (D-1103 point 4390; folder 3's two lists), two at a time
+cd "$(dirname "$0")"; C=../../docs/img/concept-art/screens; { for k in elven-woods southern-isles wolfkin-tribes threat raid western-kingdom northern-jarldom eastern-empire orc-horde dragon-throne catfolk-bazaar; do echo "notice-$k 1024x1536 raw/pics/notice-company.png $C/quest-1-selection.jpg"; [ $k = raid ] && echo "seat-paper 1254x1254 $C/quest-2-assignment.jpg" && echo "selector-sheet 1024x1536 $C/quest-2-assignment.jpg"; done; echo "map-frame 1536x1024 $C/quest-1-selection.jpg"; echo "seat-bar 1536x1024 $C/quest-2-assignment.jpg"; echo "squad-bits 1536x1024 $C/quest-2-assignment.jpg"; } | xargs -P 2 -L 1 bash draw.sh
