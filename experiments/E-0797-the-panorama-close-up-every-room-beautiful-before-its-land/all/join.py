@@ -11,6 +11,7 @@ def split(path):   # colour and how solid: magenta out, but only near real magen
 def low(c,al):
     s=8; h,w=H//s*s,W//s*s; q=lambda v:v[:h,:w].reshape(h//s,s,w//s,s).mean((1,3)); a=G(q(al),9)+1e-4; L=[G(q(c[...,i]*al),9)/a for i in range(3)]; return np.stack([np.asarray(Image.fromarray(v.astype(np.float32)).resize((W,H),Image.BICUBIC)) for v in L],2)
 pic=lambda p:next((p+e for e in('.png','.webp') if os.path.exists(p+e)),None)
+DOWN={('forest','close'):75,('jungle','close'):50}
 class Job:
     def __init__(s,l,season):
         s.l,s.s=l,season; s.D=f'{DATA}{l}-{season}/'; s.v=C.table()['lands'][l]; s.F=s.v['seasons'][season]; s.J=json.load(open(s.D+'pieces.json')); s.notes=[]; s.glow=l=='volcanic'; os.makedirs(s.D+'out',exist_ok=True); [os.remove(f) for f in glob.glob(s.D+'out/*')]
@@ -40,6 +41,9 @@ class Job:
                 if (o[...,3]>.02).any(): out.append((s.save(o,f'{name}-{tx//tile}-{ty//tile}'),tx,ty,tw,th))
         return out
     def of(s,k): return [p for p in s.J if p['kind']==k]
+    def set_down(s,ps,n):   # the wood behind the near ground closed the Gate's view: it lies this much lower (point 4443), in the list itself, so the formula stays one
+        for p in ps: p['at'][1]+=DOWN.get((s.l,n),0)
+        return ps
     def old(s,im,k):   # the old picture's tile, as large as the new one
         def f(x,y,w,h): return np.asarray(im.resize((w,h),Image.BICUBIC,box=(x/k,y/k,min(im.width,(x+w)/k),min(im.height,(y+h)/k))),np.float32)/255
         return f
@@ -96,12 +100,12 @@ class Job:
     def tone(s,o,x,y):   # the near ground begins in the colour of the land behind it (point 4431)
         k=np.clip(np.minimum(x-100,7900-x)/1100,0,1)[None]*np.clip((-60-y)/380,0,1)[:,None]; o[...,:3]*=1+(np.array(s.back,np.float32)-1)*k[...,None]; return o
     def go(s):
-        v=s.v; un=s.F.get('under') or {}; mist=v['mist']; L=[]; files=lambda n:{'f':'land/'+un[n]['file'],'top':un[n]['top']} if n in un else None
+        v=s.v; un=s.F.get('under') or {}; mist=v['mist']; L=[]; files=lambda n:{'f':'land/'+un[n]['file'],'top':un[n]['top']+DOWN.get((s.l,n),0)} if n in un else None
         if s.F.get('ground'):
             g=s.sheet('ground','g',0,1100); L+=[{'name':'ground','under':files('ground'),'rows':v['ground_rows'],'pieces':[{k:p[k] for k in('f','at','size')} for p in g]},{'name':'standing','pieces':s.standing()},{'name':'mist','share':.5,'foot':480,'high':190,'thick':.45}]
         else:
             for n,k,f,cw,m in(('far','a',.12,1400,(300,230,.8)),('middle','d',.3,1100,(480,190,.6)),('close','c',.5,1100,(600,150,.4))):
-                if s.F.get(n): L+=[{'name':n,'share':f,'under':files(n),'pieces':s.sheet(n,k,f,cw)},{'name':'mist','share':f,'foot':m[0],'high':m[1],'thick':m[2]}]
+                if s.F.get(n): L+=[{'name':n,'share':f,'under':files(n),'pieces':s.set_down(s.sheet(n,k,f,cw),n)},{'name':'mist','share':f,'foot':m[0],'high':m[1],'thick':m[2]}]
         d=v['deep']; d=d[s.s] if isinstance(d,dict) else d
         R={'land':s.l,'season':s.s,'look':{'sat':.86,'air':[[0,.30],[.12,.24],[.3,.12],[.5,.06],[.62,.03]],'haze':'cfe3f2' if mist['colour']=='dcecf6' else mist['colour'],'near':[.70,.70,.76],'mist':mist},'layers':L}
         s.back=[1,1,1]; json.dump(R,open(s.D+'out/near.json','w')); s.back=s.meet()
