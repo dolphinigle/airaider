@@ -6,7 +6,7 @@ namespace Misfits.Game.Battle;
 internal sealed partial class Around : Node2D
 {
     private const int Flames = 9, Points = 9;
-    private const float RingFlat = .2f;
+    private const float RingFlat = .15f;
     private static readonly Color Gold = new("#ffb23a");
     private static readonly GradientTexture2D Soft = new() { Width = 96, Height = 96, Fill = GradientTexture2D.FillEnum.Radial, FillFrom = new(.5f, .5f), FillTo = new(1, .5f), Gradient = new() { Colors = [Colors.White, new(1, 1, 1, .45f), new(1, 1, 1, 0)], Offsets = [0, .5f, 1] } };
     private float _age, _in;
@@ -40,8 +40,8 @@ internal sealed partial class Around : Node2D
         }
         if (Ring <= 0) return;
         DrawSetTransform(Vector2.Zero, 0, new(1, RingFlat));
-        float round = Math.Max(150, Body.X * .62f) * (1.15f - .15f * Ring);
-        DrawArc(Vector2.Zero, round, 0, MathF.Tau, 56, Gold with { A = .35f * Ring }, 26, antialiased: true);
+        float round = Math.Clamp(Body.X * .5f, 140, 190) * (1.15f - .15f * Ring);
+        DrawArc(Vector2.Zero, round, 0, MathF.Tau, 56, Gold with { A = .35f * Ring }, 20, antialiased: true);
         DrawArc(Vector2.Zero, round, 0, MathF.Tau, 56, new Color("#fff0b8") with { A = Ring }, 8, antialiased: true);
         DrawSetTransform(Vector2.Zero);
     }

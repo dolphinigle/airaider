@@ -41,9 +41,9 @@ internal sealed record StageFoe(string Sheet, float Larger = 1)
 internal sealed partial class BattleStage : Control
 {
     // Measured from the accepted pictures of this screen (docs/design/v6-midquest-measures.md), on a stage of 1920 x 1080. Below the floor lies the strip.
-    public const float Wide = 1920, High = 1080, Floor = 815, Centimetre = 2.6f;
+    public const float Wide = 1920, High = 1080, Floor = 815, Centimetre = 2.5f;
     /// <summary>A painted room has its floor line here, as a share of its height.</summary>
-    private const float RoomFloor = .93f, Edge = 46, Between = 110, Highest = 640;
+    private const float RoomFloor = .93f, Edge = 72, Between = 110, Highest = 640;
 
     private readonly Picture _room;
     private readonly float _floor;

@@ -22,22 +22,25 @@ internal abstract partial class StopScene : Scene
         At = Fades / 2;
         WalkIn();
         if (stop.Number == 0 && tools.Show.Envoy is { } envoy && tools.Words.Opening is { } opening) Hear(envoy, opening, foes.Count);
-        if (stop.Number == 0) foreach (ConditionOnNotice on in tools.Show.Conditions.AsEnumerable()) Unroll(new(tools.Kit, on));
+        if (stop.Number == 0 && tools.Show.Conditions.Count > 0) Unroll([.. tools.Show.Conditions.Select((on, number) => new ConditionCloth(tools.Kit, on, number, tools.Show.Conditions.Count))]);
         foreach (Spoken line in stop.Before.AsEnumerable()) Say(line);
     }
 
     /// <summary>What lies on the quest is told once, as it begins.</summary>
-    private void Unroll(ConditionCloth cloth)
+    private void Unroll(ConditionCloth[] cloths)
     {
         const double Long = 3.2, Comes = .3;
-        Time.At(At, () => Front.AddChild(cloth));
-        Time.Over(At, Comes, share => cloth.In = share);
+        Time.At(At, () => { foreach (ConditionCloth cloth in cloths) Front.AddChild(cloth); });
+        Time.Over(At, Comes, share => { foreach (ConditionCloth cloth in cloths) cloth.In = share; });
         Time.Step(At, At + Long);
         At += Long;
         Time.Over(At, Comes, share =>
         {
-            cloth.In = 1 - share;
-            if (share >= 1) cloth.QueueFree();
+            foreach (ConditionCloth cloth in cloths)
+            {
+                cloth.In = 1 - share;
+                if (share >= 1) cloth.QueueFree();
+            }
         });
         At += Comes;
     }

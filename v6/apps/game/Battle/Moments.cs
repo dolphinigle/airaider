@@ -84,10 +84,12 @@ internal sealed class Moments(KitTools kit, BattleStage stage, Timeline time, IR
 
     private void Goes(CutIn cut, double begins, double lasts)
     {
+        // Over the bars, which were laid down after it.
+        time.At(begins, () => stage.MoveChild(cut, -1));
         time.Over(begins, ComesIn, share => cut.In = Math.Max(.01f, 1 - MathF.Pow(1 - share, 3)));
         time.Over(begins + lasts - GoesOut, GoesOut, share =>
         {
-            cut.In = 1 - share;
+            cut.Gone = share;
             if (share >= 1) cut.QueueFree();
         });
     }

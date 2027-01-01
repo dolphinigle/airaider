@@ -8,8 +8,8 @@ namespace Misfits.Game.Playback;
 /// <summary>"Quest complete" in gold on a red ribbon, above every face (picture midquest-11).</summary>
 internal sealed partial class WonRibbon(string says) : Node2D
 {
-    private const float High = 104, Beside = 92, Down = 236, Tail = 78, Notch = 34;
-    private const int Letters = 62;
+    private const float High = 112, Beside = 128, Down = 236, Tail = 78, Notch = 34;
+    private const int Letters = 74;
     private static readonly Color Cloth = new("#a8231c"), Fold = new("#6f130f"), Gold = new("#ffd97a");
     private readonly float _wide = Type.Of(Weight.Heavy).GetStringSize(says, fontSize: Letters).X + 2 * Beside;
 
@@ -35,5 +35,11 @@ internal sealed partial class WonRibbon(string says) : Node2D
         Vector2 at = new(-_wide / 2 + Beside, Letters * .36f);
         DrawStringOutline(font, at, says, fontSize: Letters, size: 10, modulate: Fold);
         DrawString(font, at, says, fontSize: Letters, modulate: Gold);
+        foreach (int side in new[] { -1, 1 })
+            for (int leaf = 0; leaf < 5; leaf++)
+            {
+                Vector2 stem = new(side * (_wide / 2 - Beside * .55f + MathF.Sin(leaf * .6f) * 9), 30 - leaf * 15);
+                foreach (int out_ in new[] { -1, 1 }) DrawColoredPolygon([stem, stem + new Vector2(out_ * 9, -13), stem + new Vector2(out_ * 20, -17), stem + new Vector2(out_ * 15, -4)], Gold);
+            }
     }
 }

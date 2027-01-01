@@ -5,6 +5,7 @@ using Misfits.Captives;
 using Misfits.Core;
 using Misfits.Events;
 using Misfits.Factions;
+using Misfits.Fight;
 using Misfits.Finds;
 using Misfits.Fort;
 using Misfits.Items;
@@ -246,6 +247,25 @@ public static class FullFort
             foreach (Id<Unit> unit in change.Now.Here().Where(unit => change.Now.WhyAway(unit) is DutyKind.OnQuest or DutyKind.OnLoan).ToArray()) change.EndDuty(unit);
         });
         foreach (Id<Unit> unit in game.Now.Here().Where(unit => game.Now.SeatOf(unit) is { } seat && game.Now.JobOf(seat)!.IsWork).ToArray()) game.Must(new TakeOffJob(unit));
+        return game;
+    }
+
+    /// <summary>The one in front knows all that is tried on the way, so that the quest is seen to its end.</summary>
+    public static TestGame Knowing(TestGame game)
+    {
+        const int Well = 25;
+        Id<Unit> first = game.Now.PlanNow().Squad[0].Unit;
+        foreach (CheckRoom check in game.Now.PlannedQuest()!.Rooms.OfType<CheckRoom>()) game.Knows(first, check.Skill.Name, Well);
+        return game;
+    }
+
+    /// <summary>Everybody who leaves has a battle item, made against what these foes have if there is such a one.</summary>
+    public static TestGame Packed(TestGame game)
+    {
+        Seq<Key<FoeMod>> mods = game.Now.PlannedQuest()!.Mods;
+        foreach (Goer goer in game.Now.PlanNow().Squad)
+            if (game.Now.OpenBattleItems().OrderByDescending(item => item.Does.OfType<Answers>().Any(answers => mods.Contains(answers.Mod))).Select(item => new Pack(goer.Unit, item.Key))
+                .FirstOrDefault(pack => !game.Now.PlanNow().Squad.Any(other => other.Item == pack.Item) && game.Now.Refuse(pack) is null) is { } pack) game.Must(pack);
         return game;
     }
 

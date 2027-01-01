@@ -95,6 +95,8 @@ internal sealed partial class CheckBand : Control
         string says = isCold ? _failed : _isPassed == true ? _kit.Book.Say(Line.Of("playback/passed")) : _chance;
         int size = _isPassed is null ? (int)TextSize.Title : (int)TextSize.Key;
         Vector2 middle = new(_bar.Position.X, _bar.Position.Y - 22);
+        if (isCold) DrawSetTransform(new(_bar.Position.X, middle.Y), -.045f);
+        if (isCold) middle = new(0, 8);
         DrawStringOutline(font, middle, says, HorizontalAlignment.Center, _bar.Size.X, size, 12, Colours.Ink);
         DrawString(font, middle, says, HorizontalAlignment.Center, _bar.Size.X, size, _isPassed switch { true => Good, false => Bad, _ => Colours.OnDark });
     }
@@ -103,12 +105,12 @@ internal sealed partial class CheckBand : Control
     private void Cracks(float tip)
     {
         Vector2 from = new(tip, _bar.GetCenter().Y);
-        DrawCircle(from, 8, Bad, antialiased: true);
-        for (int crack = 0; crack < 7; crack++)
+        DrawCircle(from, 10, Bad, antialiased: true);
+        for (int crack = 0; crack < 9; crack++)
         {
-            float angle = crack * .9f + .3f, far = 22 + crack * 13 % 26;
+            float angle = crack * .7f + .2f, far = 46 + crack * 29 % 58;
             Vector2 bend = from + new Vector2(MathF.Cos(angle) * far * .6f, MathF.Sin(angle) * 9), end = bend + new Vector2(MathF.Cos(angle + .5f) * far * .7f, MathF.Sin(angle + .5f) * 9);
-            DrawPolyline([from, bend, end], Colours.Ink, 2.5f, antialiased: true);
+            DrawPolyline([from, bend, end], Colours.Ink, 3.5f, antialiased: true);
         }
         for (int puff = 0; puff < 4; puff++) DrawCircle(from + new Vector2(MathF.Sin(_age * 2 + puff) * 7, -20 - puff * 17 - _age * 6 % 14), 7 + puff * 3, new(.75f, .73f, .78f, .2f - puff * .04f), antialiased: true);
     }

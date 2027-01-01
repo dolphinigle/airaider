@@ -11,13 +11,14 @@ namespace Misfits.Game.Playback;
 /// <summary>A cloth on a rod names what lies on the quest and what it changes, as it begins; afterwards only its round sign stays at the top left (picture midquest-14).</summary>
 internal sealed partial class ConditionCloth : Node2D
 {
-    private const float Wide = 560, High = 176, Down = 168, Side = 104;
+    private const float Wide = 560, High = 176, Down = 168, Side = 104, Apart = 60;
     private static readonly Color Cloth = new("#6d1420"), Fold = new("#4b0c15"), Gold = new("#ffd97a");
     private readonly string _name;
 
-    public ConditionCloth(KitTools kit, ConditionOnNotice on)
+    /// <param name="number">Which of them it is, and how many hang side by side.</param>
+    public ConditionCloth(KitTools kit, ConditionOnNotice on, int number, int of)
     {
-        (_name, Position) = (kit.Book.Say(on.Name), new((BattleStage.Wide - Wide) / 2, Down));
+        (_name, Position) = (kit.Book.Say(on.Name), new((BattleStage.Wide - of * (Wide + Apart) + Apart) / 2 + number * (Wide + Apart), Down));
         AddChild(new Icon(kit, Signs.Of(on.What), null) { CustomMinimumSize = Vector2.Zero, Position = new(38, 32), Size = new(Side, Side) });
         AddChild(new Words(kit, on.About, TextSize.Plain, Weight.Bold) { Ink = Gold, Wraps = true, Position = new(164, 84), Size = new(Wide - 196, 70) });
     }
