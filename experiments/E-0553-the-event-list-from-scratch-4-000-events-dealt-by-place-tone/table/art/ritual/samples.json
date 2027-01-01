@@ -363,7 +363,7 @@
   "hot": 0,
   "title": "The Bud Was Snoring",
   "text": "The bud on the sacred tree had been closed for weeks. Today {A} and {B} heard somebody snore inside it. They opened the leaves very carefully, and there lay {C}, their newborn son. He went on sleeping all the way home.",
-  "scene": "A low branch of the sacred tree with one enormous green bud, as big as a cradle, in the middle of the picture. Its leaves have just been folded open. Inside lies a newborn, a small bundle snugly wrapped in a cream blanket with a hood, its face turned away from us into the soft leaves, fast asleep. The smaller husband stands on the left in a fitted green tunic and holds one leaf back with two fingertips, his other hand pressed over his mouth so that he does not laugh aloud. The towering husband bends down on the right in an open-collared brown coat, holds the other leaf with both huge hands, and stares at the bundle with wide, wet, delighted eyes.",
+  "scene": "A low branch of the sacred tree with one enormous green bud, as big as a cradle, in the middle of the picture. Its leaves have just been folded open. Inside lies a newborn elf boy, snugly wrapped in a cream blanket, his small face free and turned to us among the soft leaves, with small pointed ears and a little copper hair, fast asleep, his tiny mouth open in a snore. The smaller husband stands on the left in a fitted green tunic and holds one leaf back with two fingertips, his other hand pressed over his mouth so that he does not laugh aloud. The towering husband bends down on the right in an open-collared brown coat, holds the other leaf with both huge hands, and stares at the bundle with wide, wet, delighted eyes.",
   "people": [
    [
     "the smaller elf husband",
@@ -384,7 +384,8 @@
   "hour": "early morning, soft green light through the leaves",
   "view": "from the front at the height of the bud, close enough to see both men to the knees",
   "others": "Nobody else is in the picture.",
-  "kind": "birth"
+  "kind": "birth",
+  "child": "a newborn elf boy with small pointed ears and a little copper hair, fast asleep in a cream blanket"
  },
  {
   "id": "s1h-birthday",
@@ -392,7 +393,7 @@
   "hot": 0,
   "title": "A Leaf in His Pocket",
   "text": "{C} is one year old today. {A} and {B} put a leaf from the sacred tree into their son's little coat, and then they let him go. He will grow up in a hidden valley, because people shoot arrows at our fort. Time runs much faster there. In a few years he will be back, and taller than the coat.",
-  "scene": "The courtyard of a fort, arrows still sticking in the wooden gate. In the middle stands a one-year-old, a bundled-up little figure in a thick green hooded coat and mittens, seen from behind. The smaller husband kneels in front of it on the left, in a blue elven coat with silver clasps, and slides one large glowing green leaf into the little coat pocket; he smiles, one eyebrow raised, as if the two of them shared a secret. The towering husband kneels on the right in a dark green cloak, one huge hand spread carefully over the child's back to steady it, his chin held high, his chest swelling with pride. Behind them a small covered wagon waits at the open gate.",
+  "scene": "The courtyard of a fort, arrows still sticking in the wooden gate. In the middle stands a one-year-old elf boy, a toddler with small pointed ears and short silver hair, in a warm little green coat with the hood down, trousers and boots, his sweet face in profile, looking down curiously at his pocket. The smaller husband kneels in front of him on the left, in a blue elven coat with silver clasps, and slides one large glowing green leaf into the little coat pocket; he smiles, one eyebrow raised, as if the two of them shared a secret. The towering husband kneels on the right in a dark green cloak, one huge hand spread carefully over the child's back to steady him, his chin held high, his chest swelling with pride. Behind them a small covered wagon waits at the open gate.",
   "people": [
    [
     "the smaller elf husband",
@@ -413,7 +414,8 @@
   "hour": "morning, pale gold sun over the wall",
   "view": "from behind the child, low, at its own height",
   "others": "An old coachman sits on the wagon in the background, looking politely away.",
-  "kind": "birthday"
+  "kind": "birthday",
+  "child": "a one-year-old elf boy with small pointed ears and short silver hair, in a little green coat, trousers and boots"
  },
  {
   "id": "s1w-ritual",
@@ -421,7 +423,7 @@
   "hot": 1,
   "title": "They Forgot Their Clothes",
   "text": "{A} and her wife {B}, both elves, spent the night inside the sacred tree, in only their underwear, to ask it for a child. They held each other so close that they never felt the cold. At dawn a new bud hung over them, and they ran home without their dresses.",
-  "scene": "Inside the hollow trunk of the sacred tree, open towards us like a cave. Both elf wives lie side by side on deep moss, facing each other, stretched out across the whole width in one long wave, their feet pointing to the right. Their foreheads touch. The curvy wife has her hand on the tall wife's cheek; the tall wife has her arm around the curvy wife's waist and draws her close, back arched. Eyes half closed, cheeks flushed, lips parted, their breath mingling in one small cloud. Both wear short opaque silk slips, one ivory, one dark green; flowering vines wind over their hips and hide their knees. Above them hangs a new glowing bud. Two women, each with exactly two arms and two legs.",
+  "scene": "Inside the hollow trunk of the sacred tree, open towards us like a cave. Two elf wives lie on their sides on deep moss, both facing us, their feet pointing to the right, in one long wave. The curvy wife, honey-blonde waves, a beauty mark under her left eye, lies in front and leans back against the tall wife, midnight-blue hair, a thin silver circlet. The tall wife has one arm around her waist and props her own head on her other hand. The curvy wife's hands rest on the moss. Eyes half closed, cheeks flushed, their breath one small cloud. They wear short, opaque, lace-trimmed silk slips with thin straps, ivory and dark green. Above them hangs a glowing new bud. Two women, each with exactly two arms and two legs.",
   "people": [
    [
     "the curvy elf wife",
@@ -440,7 +442,7 @@
   ],
   "mood": "close, feverish, enchanted",
   "hour": "just before dawn, warm amber glow from the bud, blue dusk outside",
-  "view": "from the side, low, through the opening of the trunk",
+  "view": "from the side, low, through the opening of the trunk, both whole from head to feet",
   "others": "Nobody else is in the picture."
  },
  {
@@ -449,7 +451,7 @@
   "hot": 0,
   "title": "She Would Not Let Go",
   "text": "The bud on the sacred tree opened today, and {C}, the newborn daughter of {A} and {B}, lay inside. She is holding on to one green leaf and will not let go of it. So the leaf came home with her.",
-  "scene": "Under the sacred tree, beside a great opened bud. The curvy wife stands in the middle in a flowing rose-coloured gown and holds her newborn daughter in both arms: a small, snugly wrapped white bundle with a hood, its face turned to her chest. Out of the blanket sticks one splendid green leaf, longer than the baby itself. The tall wife, in a slim dark blue gown, leans in from the right and pulls gently at the tip of the leaf with two fingers. The leaf is stretched tight and will not come. She looks beaten, eyebrows raised, laughing. The curvy wife looks down at the bundle with a proud, beaming smile, her chin tucked in and her cheeks round with delight.",
+  "scene": "Under the sacred tree, beside a great opened bud. The curvy wife stands in the middle in a flowing rose-coloured gown and holds her newborn daughter in both arms: a small, snugly wrapped white bundle, the face free and turned to us, a tiny elf girl with small pointed ears and a wisp of honey-blonde hair, looking out with sweet, curious eyes. Out of the blanket sticks one splendid green leaf, longer than the baby itself. The tall wife, in a slim dark blue gown, leans in from the right and pulls gently at the tip of the leaf with two fingers. The leaf is stretched tight and will not come. She looks beaten, eyebrows raised, laughing. The curvy wife looks down at the bundle with a proud, beaming smile, her chin tucked in and her cheeks round with delight.",
   "people": [
    [
     "the curvy elf wife",
@@ -470,7 +472,8 @@
   "hour": "late morning, sunlight dancing through green leaves",
   "view": "from the front, both wives seen to the knees",
   "others": "Nobody else is in the picture.",
-  "kind": "birth"
+  "kind": "birth",
+  "child": "a newborn elf girl with small pointed ears and a wisp of honey-blonde hair"
  },
  {
   "id": "s1w-birthday",
@@ -478,7 +481,7 @@
   "hot": 0,
   "title": "One Year Is Very Short",
   "text": "For an elf, a year is nothing, and {A} and {B} say that this one was the shortest of all. Their daughter {C} turned one today and left for a hidden valley, far from our enemies. Time races there. In a few years she will come home as a grown woman, and two elves can wait that long.",
-  "scene": "The gate of a fort on a hill, a road leading away to blue mountains. The tall wife stands in the middle in a long silver-grey cloak and holds her one-year-old daughter, a bundled-up little figure in a thick red hooded coat and mittens, held against her shoulder with its back to us. She rests her cheek on the hood, eyes closed, both arms tight around the coat. The curvy wife stands close on the left in a fitted burgundy travelling dress, one hand on the child's back, the other shading her eyes as she looks far down the road, and smiles with quiet confidence. On the right a white horse with a cushioned child's saddle basket waits. Blossom petals drift past them.",
+  "scene": "The gate of a fort on a hill, a road leading away to blue mountains. The tall wife stands in the middle in a long silver-grey cloak and holds her one-year-old daughter, a little elf girl with small pointed ears and wavy honey-blonde hair, in a thick red coat with the hood down, little trousers and boots, held against her shoulder with her sweet, curious face turned to us. She rests her cheek on the child's hair, eyes closed, both arms tight around the coat. The curvy wife stands close on the left in a fitted burgundy travelling dress, one hand on the child's back, the other shading her eyes as she looks far down the road, and smiles with quiet confidence. On the right a white horse with a cushioned child's saddle basket waits. Blossom petals drift past them.",
   "people": [
    [
     "the curvy elf wife",
@@ -499,7 +502,8 @@
   "hour": "early evening, long golden light",
   "view": "from slightly behind the child, both wives seen from head to feet",
   "others": "A hooded rider stands by the white horse, holding the reins and waiting patiently.",
-  "kind": "birthday"
+  "kind": "birthday",
+  "child": "a one-year-old elf girl with small pointed ears and wavy honey-blonde hair, in a thick red coat, trousers and boots"
  },
  {
   "id": "s2h-ritual",
@@ -507,7 +511,7 @@
   "hot": 1,
   "title": "The Ice Melted Around Them",
   "text": "{A} and his husband {B}, both northerners, asked the old gods for a child. They climbed into the gods' hot spring and stayed all night, skin against skin. By morning the snow had melted for twenty steps around, and the water was glowing.",
-  "scene": "A steaming hot spring among black rocks, snow all around melting in a wide ring. The long-haired husband arches far backwards over the smooth rim, one long diagonal from his hair hanging down in the upper right to his feet in the clear glowing water in the lower left. His arms are flung back over the stone, his mouth is open, panting, his eyes half closed in pleasure with a little pain. The bearded husband stands in the water to his hips at his side, bends over him, both hands around his waist, and holds his lips just above his chest, eyes burning, breath steaming. Water streams down every muscle. Both wear soaked, opaque linen loincloths; steam drifts across their hips. Two men, each with exactly two arms and two legs.",
+  "scene": "A steaming hot spring among black rocks, the snow melting in a wide ring around it. Two muscular husbands stand side by side in the spring, in water to the waist. The water is milky and glowing and hides everything below its surface. The long-haired husband, with ash-blond hair and a scar on his right cheek, leans back against a smooth rock, both forearms resting on the stone, chest lifted, eyes half closed, lips parted. The husband with short blond hair and a short beard stands close at his side, one arm round his shoulders, the other hand on his own chest, and looks at him in profile, eyes burning. Water runs down their bare shoulders. Two men, each with exactly two arms and two legs.",
   "people": [
    [
     "the bearded husband",
@@ -526,7 +530,7 @@
   ],
   "mood": "wild, burning, ecstatic",
   "hour": "late night, the water glowing gold from below, stars above",
-  "view": "from the side at the height of the rim, both seen from head to feet through the clear water",
+  "view": "from the front, at the height of the water, both seen from the waist up",
   "others": "Nobody else is in the picture."
  },
  {
@@ -535,7 +539,7 @@
   "hot": 0,
   "title": "A White Fur by the Water",
   "text": "The old gods' hot spring glowed again today. Beside it, on a white fur, lay {C}, the newborn son of {A} and {B}. The two big northerners ran home with him through the snow, and both of them cried all the way.",
-  "scene": "The two big northerners run towards us through deep snow, down a slope, the glowing hot spring steaming far behind them. The bearded husband runs in the middle in a fitted blue wool tunic and fur-collared cloak and presses the newborn to his chest with both arms: a small bundle snugly wrapped in a thick white fur, its face turned to his chest. He cheers with happiness, mouth wide open, beard flying. The long-haired husband runs close beside him on the right in a dark red tunic and fur vest, one arm held protectively in front of the bundle, the other fist punching the air in triumph, whooping and laughing at once. Snow sprays up around their boots.",
+  "scene": "The two big northerners run towards us through deep snow, down a slope, the glowing hot spring steaming far behind them. The bearded husband runs in the middle in a fitted blue wool tunic and fur-collared cloak and presses the newborn to his chest with both arms: a small baby boy with fair skin and a little blond down on his head, snugly wrapped in a thick white fur, his face free and turned to us, sleepy and content. He cheers with happiness, mouth wide open, beard flying. The long-haired husband runs close beside him on the right in a dark red tunic and fur vest, one arm held protectively in front of the bundle, the other fist punching the air in triumph, whooping and laughing at once. Snow sprays up around their boots.",
   "people": [
    [
     "the bearded husband",
@@ -556,7 +560,8 @@
   "hour": "clear winter afternoon, low golden sun on the snow",
   "view": "from the front, low, both men seen whole as they run towards us",
   "others": "Nobody else is in the picture.",
-  "kind": "birth"
+  "kind": "birth",
+  "child": "a newborn northern human boy with fair skin and a little blond down, wrapped in a white fur"
  },
  {
   "id": "s2h-birthday",
@@ -564,7 +569,7 @@
   "hot": 0,
   "title": "Two Big Men in the Snow",
   "text": "{A} and {B} stood in the snow and waved until the sledge was gone, and then they waved a little more. Their son {C} is one today. A fort full of fighting is no place for him, so he will live in a secret valley. Years fly by there, and in only a few of ours he comes home grown up.",
-  "scene": "A wooden sledge glides away over the snow. Large in front, in the middle, sits the one-year-old among furs at the back of the sledge, a bundled-up little figure in a thick red hooded coat and mittens, seen from behind, looking back at its fathers. Just behind the sledge the two big northerners stand side by side in the snow. The bearded husband on the left, in a dark blue coat with a fur collar, waves with his whole arm high above his head and grins from ear to ear. The long-haired husband on the right, in a grey wolf-fur cloak, waves his fur cap with one hand and holds his husband's shoulder with the other, up on his toes, calling out a cheerful farewell.",
+  "scene": "A wooden sledge glides away over the snow. Large in front, in the middle, sits the one-year-old among furs at the back of the sledge, a little toddler boy in a warm thick red coat, trousers and boots, the hood down, with fair skin and short, soft blond hair, his laughing face in profile, looking back at his fathers. Just behind the sledge the two big northerners stand side by side in the snow. The bearded husband on the left, in a dark blue coat with a fur collar, waves with his whole arm high above his head and grins from ear to ear. The long-haired husband on the right, in a grey wolf-fur cloak, waves his fur cap with one hand and holds his husband's shoulder with the other, up on his toes, calling out a cheerful farewell.",
   "people": [
    [
     "the bearded husband",
@@ -585,7 +590,8 @@
   "hour": "winter morning, pale pink sky, glittering snow",
   "view": "from the sledge, over the child's hood towards the two men, who are seen whole",
   "others": "Nobody else is in the picture.",
-  "kind": "birthday"
+  "kind": "birthday",
+  "child": "a one-year-old northerner boy with fair skin, rosy cheeks and short, soft blond hair"
  },
  {
   "id": "s2w-ritual",
@@ -593,7 +599,7 @@
   "hot": 1,
   "title": "Wine in the Hot Spring",
   "text": "{A} and her wife {B}, both northerners, sat in the old gods' hot spring all night to ask for a child. They had nothing but hot wine and each other. When the sun came up, the water glowed, and neither of them wanted to get out.",
-  "scene": "A shallow hot spring in the snow, round and dark, its water glowing. The two wives lie on their backs in the water in opposite directions, cheek to cheek in the middle, so that together they draw one long flowing S from the left edge to the right. The tall wife stretches to the left, back arched, platinum hair fanned out on the water, one hand reaching back to her wife's cheek. The sporty wife stretches to the right, one knee up, and lifts a cup of steaming red wine with one hand. Both are flushed and laughing breathlessly, eyes half closed, lips wet and parted. They wear opaque wet tunics, one wine-red, one midnight blue, floating around their thighs. Steam curls over them. Two women, each with exactly two arms and two legs.",
+  "scene": "A round, dark hot spring in the snow at sunrise. Two wives sit side by side inside it, shoulder to shoulder, in water up to the chest. The water is milky and glowing and hides everything below its surface. The slender tall wife, with very long straight platinum hair and ice-blue eyes, has one arm round her wife's shoulders and the other hand in her own wet hair. The toned wife, with short strawberry-blonde hair and freckles, lifts a cup of steaming red wine in one hand and rests the other on the stone rim. Opaque silk bandeaus, wine-red and midnight blue, show at the waterline. Both laugh breathlessly, flushed, eyes half closed. Two women, each with exactly two arms and two legs.",
   "people": [
    [
     "the tall wife",
@@ -612,7 +618,7 @@
   ],
   "mood": "tipsy, languid, glowing",
   "hour": "last hour of the night, amber light from the water, first pink in the steam",
-  "view": "from straight above, the whole spring in the picture",
+  "view": "from the front, slightly above the water, both seen from the chest up",
   "others": "Nobody else is in the picture."
  },
  {
@@ -621,7 +627,7 @@
   "hot": 0,
   "title": "The Snow Kept Off",
   "text": "{A} and {B} found their newborn daughter today, on a white fur beside the hot spring. It was snowing hard, but not one flake fell on little {C}. Her mothers came home as white as two snowmen, and she was warm and dry.",
-  "scene": "A heavy snowstorm beside the steaming hot spring. In the middle, on a thick white fur, lies the newborn, a small bundle snugly wrapped in a bright red blanket with a hood, its face turned away from us. Above it the falling snow parts like a dome, and not one flake lands on it. The two wives kneel on either side, covered in snow from head to boots like two snowmen. The tall wife on the left, in a long white fur-trimmed coat, holds both hands over her mouth, eyes wide with wonder. The sporty wife on the right, in a short fitted blue jacket and leather trousers, reaches out one hand into the dry, warm air and laughs, snow on her eyelashes.",
+  "scene": "A heavy snowstorm beside the steaming hot spring. In the middle, on a thick white fur, lies the newborn, a human girl with fair skin and a little platinum hair, snugly wrapped in a bright red blanket, her small rosy face free and turned to us, sleepy and content. Above her the falling snow parts like a dome, and not one flake lands on her. The two wives kneel on either side, covered in snow from head to boots like two snowmen. The tall wife on the left, in a long white fur-trimmed coat, holds both hands over her mouth, eyes wide with wonder. The sporty wife on the right, in a short fitted blue jacket and leather trousers, reaches out one hand into the dry, warm air and laughs, snow on her eyelashes.",
   "people": [
    [
     "the tall wife",
@@ -642,7 +648,8 @@
   "hour": "grey snowy afternoon, warm golden glow around the baby",
   "view": "from the front, close to the ground, both wives seen whole",
   "others": "Nobody else is in the picture.",
-  "kind": "birth"
+  "kind": "birth",
+  "child": "a newborn human girl with fair skin, rosy cheeks and a little platinum hair, in a bright red blanket"
  },
  {
   "id": "s2w-birthday",
@@ -650,7 +657,7 @@
   "hot": 0,
   "title": "She Packed the White Fur",
   "text": "{A} packed the white fur on which they had found their daughter. {B} packed everything else. {C} is one year old, and left today for a safe place behind the mountains, where nobody attacks anybody. Time there runs much faster than here. Her mothers only have to wait a few years for a grown daughter.",
-  "scene": "The snowy yard of a fort, a sledge ready to leave. In the middle, on a thick folded white fur on the sledge, sits the one-year-old, a bundled-up little figure in a thick yellow hooded coat and mittens, seen from behind. The tall wife kneels in front of it on the left in an elegant long pale blue coat and tucks the white fur around it with both hands, deep in concentration, the tip of her tongue between her lips, as if no draught in the world may get through. On the right the sporty wife, in a fitted red jacket and fur boots, staggers up under a swaying tower of bags, a rocking horse, a pot and a pillow, both arms around it all, her red face peering past the side, puffing and laughing.",
+  "scene": "The snowy yard of a fort, a sledge ready to leave. In the middle, on a thick folded white fur on the sledge, sits the one-year-old, a toddler girl with fair skin, rosy cheeks and short platinum hair, in a warm little yellow coat with the hood down, trousers and boots, her face turned to us, laughing. The tall wife kneels in front of her on the left in an elegant long pale blue coat and tucks the white fur around her with both hands, deep in concentration, the tip of her tongue between her lips, as if no draught in the world may get through. On the right the sporty wife, in a fitted red jacket and fur boots, staggers up under a swaying tower of bags, a rocking horse, a pot and a pillow, both arms around it all, her red face peering past the side, puffing and laughing.",
   "people": [
    [
     "the tall wife",
@@ -671,7 +678,8 @@
   "hour": "bright winter morning, sun on fresh snow",
   "view": "from behind the sledge, both wives seen whole",
   "others": "Nobody else is in the picture.",
-  "kind": "birthday"
+  "kind": "birthday",
+  "child": "a one-year-old northern human girl with fair skin, rosy cheeks and short platinum hair, in a little yellow coat"
  },
  {
   "id": "s3h-ritual",
@@ -707,7 +715,7 @@
   "hot": 0,
   "title": "A Cradle Nobody Had Built",
   "text": "This morning a cradle stood in {A} and {B}'s room, with a curtain of roses. Each of them thought that the other had bought it. Then the cradle sneezed. They pulled the roses aside, and there lay {C}, their newborn son.",
-  "scene": "A cosy bedroom with an unmade bed. In the middle stands a carved wooden cradle with a thick curtain of living red roses. The two towering husbands bend over it in long linen nightshirts, the bearded one on the left, the auburn one on the right. Each has just pulled his half of the rose curtain aside with one big hand. Between them, in the open cradle, lies a large, snugly wrapped bundle in a cream blanket and hood, its face turned away from us. The bearded husband presses his free hand to his heart, eyes wide, mouth open. The auburn husband points at the cradle with his free hand and stares at his husband, eyebrows high, beginning to laugh.",
+  "scene": "A cosy bedroom with an unmade bed. In the middle stands a carved wooden cradle with a thick curtain of living red roses. The two towering husbands bend over it in long linen nightshirts, the bearded one on the left, the auburn one on the right. Each has just pulled his half of the rose curtain aside with one big hand. Between them, in the open cradle, lies a large, snugly wrapped bundle in a cream blanket, the face free and turned to us: a newborn boy with fair skin and a little auburn hair, his small nose wrinkled from a sneeze, blinking sleepily. The bearded husband presses his free hand to his heart, eyes wide, mouth open. The auburn husband points at the cradle with his free hand and stares at his husband, eyebrows high, beginning to laugh.",
   "people": [
    [
     "the bearded husband",
@@ -728,7 +736,8 @@
   "hour": "early morning, soft sun through the window",
   "view": "from the foot of the cradle, at its height",
   "others": "Only their newborn baby, wholly wrapped up.",
-  "kind": "birth"
+  "kind": "birth",
+  "child": "a newborn westerner boy with fair skin, a small wrinkled nose and a little auburn hair"
  },
  {
   "id": "s3h-birthday",
@@ -736,7 +745,7 @@
   "hot": 0,
   "title": "The Cradle Is Empty Tonight",
   "text": "The cradle with the curtain of roses is empty tonight. {C} turned one, and {A} and {B} took their son to the coach that will bring him to a secret garden. No enemy can find it. Time hurries in there, so he will be a man when he comes back in a few years. The roses are still in bloom.",
-  "scene": "The courtyard of a fort at dusk. A fine dark green coach waits with its door open, warm lantern light inside, a garland of red roses over the door. In the middle the bearded husband, in a fitted brown leather coat, holds their one-year-old against his broad chest with both arms: a bundled-up little figure in a thick cream hooded coat and mittens, seen from behind, its face buried in his shoulder. His eyes are closed, his cheek rests on the little hood. The auburn husband stands close on the right, in a dark blue coat. He tucks a red rose into the belt of the little coat with one hand and lays the other on his husband's back. He smiles quietly and fondly, his head tilted to one side.",
+  "scene": "The courtyard of a fort at dusk. A fine dark green coach waits with its door open, warm lantern light inside, a garland of red roses over the door. In the middle the bearded husband, in a fitted brown leather coat, holds their one-year-old against his broad chest with both arms: a little human boy with fair skin and short auburn hair, in a thick cream coat with the hood down, little trousers and boots, his head resting on his father's shoulder, his sweet, sleepy face turned to us. The bearded husband's eyes are closed, his cheek rests on the boy's soft hair. The auburn husband stands close on the right, in a dark blue coat. He tucks a red rose into the belt of the little coat with one hand and lays the other on his husband's back. He smiles quietly and fondly, his head tilted to one side.",
   "people": [
    [
     "the bearded husband",
@@ -757,7 +766,8 @@
   "hour": "dusk, blue sky and warm lantern light",
   "view": "from the front, at eye level",
   "others": "Their one-year-old child, seen from behind; an old coachman waits small on the box of the coach.",
-  "kind": "birthday"
+  "kind": "birthday",
+  "child": "a one-year-old human boy with fair skin and short auburn hair, in a thick cream coat, trousers and boots"
  },
  {
   "id": "s3w-ritual",
@@ -765,7 +775,7 @@
   "hot": 1,
   "title": "The Candles Lit Themselves",
   "text": "{A} and her wife {B}, both westerners, lay down on a bed of roses in the enchanted castle to ask it for a child. Whenever they kissed, another candle lit itself. By midnight the whole room was as bright as day, and they did not stop.",
-  "scene": "A canopy bed heaped with red roses in a dark castle room, with a hundred candles burning all around it. The wife with the braid leans back on high cushions at the left. The auburn wife reclines with her back against her, her body stretched out in one long flowing curve to the right edge of the picture, one knee raised, toes pressed into the petals. The wife with the braid holds her round the waist with one arm and lifts her chin with the other hand. Their lips are a breath apart. The auburn wife's eyes are nearly closed, her mouth is open, her cheeks are flushed; one hand reaches back into her wife's hair, the other grips the sheet. They wear long silk gowns, wine red and ivory, slit to the thigh. Two women, each with exactly two arms and two legs.",
+  "scene": "A canopy bed heaped with red roses in a dark castle room, a hundred candles burning around it. The wife with the loose chestnut braid and freckles leans on high cushions at the left, in a wine-red laced bodice and a slit silk skirt. The auburn wife reclines with her back against her, legs stretched in one long curve to the right, one knee raised. She wears an ivory silk slip with thin straps and a deep neckline. The braided wife has one arm round her waist, the other hand on a cushion. The auburn wife's hands lie among the petals. Their faces meet in profile, lips a breath apart, eyes nearly closed, cheeks flushed. Two women, each with exactly two arms and two legs.",
   "people": [
    [
     "the wife with the braid",
@@ -793,7 +803,7 @@
   "hot": 0,
   "title": "Not One Thorn",
   "text": "A cradle with a curtain of roses stood in {A} and {B}'s room this morning, with {C}, their newborn daughter, inside. {A} spent an hour looking for thorns, so that the little one would not hurt herself. There was not a single one.",
-  "scene": "A sunny bedroom. A wooden cradle stands on the left under a rich curtain of pink and red roses. The wife with the braid kneels beside it in a pretty white nightshirt with a blue shawl. She holds a rose stem between two fingers and peers at it through a big magnifying glass in her other hand, one eye squeezed shut, lips pressed together, deadly serious. In the middle the auburn wife sits on the edge of the bed in a soft green nightgown and holds their newborn in both arms: a large, snugly wrapped bundle in a white blanket and hood, its face turned to her breast. She watches her wife and bites back a laugh, her eyes full of love.",
+  "scene": "A sunny bedroom. A wooden cradle stands on the left under a rich curtain of pink and red roses. The wife with the braid kneels beside it in a pretty white nightshirt with a blue shawl. She holds a rose stem between two fingers and peers at it through a big magnifying glass in her other hand, one eye squeezed shut, lips pressed together, deadly serious. In the middle the auburn wife sits on the edge of the bed in a soft green nightgown and holds their newborn in both arms: a baby girl with fair skin and a little auburn hair, snugly wrapped in a white blanket, her small face free and turned to us, sweet and sleepy. She watches her wife and bites back a laugh, her eyes full of love.",
   "people": [
    [
     "the wife with the braid",
@@ -814,7 +824,8 @@
   "hour": "morning, bright warm sunlight",
   "view": "from the front, at the height of the bed",
   "others": "Only their newborn baby, wholly wrapped up.",
-  "kind": "birth"
+  "kind": "birth",
+  "child": "a newborn western human girl with fair skin and a little auburn hair, wrapped in a white blanket"
  },
  {
   "id": "s4h-ritual",
@@ -850,7 +861,7 @@
   "hot": 0,
   "title": "The Smallest Cut",
   "text": "The shining bamboo was ready today. {A} is very good with a blade, but his hands shook so much that {B} had to hold them. They cut it open together. Inside slept {C}, their newborn son, and he was still glowing a little.",
-  "scene": "A dark bamboo forest. In the middle stands one giant bamboo, thick as a barrel, shining golden from the inside. A neat window has just been cut into it, and in the hollow lies a large, snugly wrapped bundle in white silk with a hood, glowing softly, its face turned away from us. The husband with the topknot kneels on the left in a fine dark blue kimono, a short blade lowered in both hands. He stares at the bundle, holding his breath, eyes wide, lips parted. The husband with the cropped hair kneels close behind his shoulder in a dark grey kimono, both his big hands still wrapped steadily round his husband's hands. He smiles, calm and deeply moved, the golden light on his face.",
+  "scene": "A dark bamboo forest. In the middle stands one giant bamboo, thick as a barrel, shining golden from the inside. A neat window has just been cut into it, and in the hollow lies a large, snugly wrapped bundle in white silk, glowing softly, the face free and turned to us: a newborn East Asian boy with a little soft black hair, sweetly asleep, eyes closed. The husband with the topknot kneels on the left in a fine dark blue kimono, a short blade lowered in both hands. He stares at the bundle, holding his breath, eyes wide, lips parted. The husband with the cropped hair kneels close behind his shoulder in a dark grey kimono, both his big hands still wrapped steadily round his husband's hands. He smiles, calm and deeply moved, the golden light on his face.",
   "people": [
    [
     "the husband with the topknot",
@@ -871,7 +882,8 @@
   "hour": "night, golden glow from the bamboo",
   "view": "from the front, at the height of the opening",
   "others": "Only their newborn baby, wholly wrapped up.",
-  "kind": "birth"
+  "kind": "birth",
+  "child": "a newborn easterner boy, East Asian, with a little soft black hair, asleep and glowing softly"
  },
  {
   "id": "s4h-birthday",
@@ -879,7 +891,7 @@
   "hot": 0,
   "title": "The Moon Is the Same There",
   "text": "\"He will see the same moon,\" said {B}, and {A} nodded and could not speak. Their son {C} is one year old today and leaves for a hidden valley. It is safe there, and it is not safe with us. One of our years is many years in that valley. Soon enough he will be back, all grown up.",
-  "scene": "A hill road at nightfall, a great full moon rising over misty valleys. In the middle the husband with the topknot, in a dark blue kimono and travelling cloak, holds their one-year-old in both arms: a bundled-up little figure in a thick white hooded coat and mittens, seen from behind, looking towards the moon. He presses his lips together and cannot speak; he stands very straight, his face lifted to the moonlight, solemn and proud. The husband with the cropped hair stands close on the right in a dark grey kimono. He points up at the moon with one hand and lays the other on his husband's shoulder, smiling gently, his gaze calm and sure. A small ox wagon with a lantern waits on the road at the left.",
+  "scene": "A hill road at nightfall, a great full moon rising over misty valleys. In the middle the husband with the topknot, in a dark blue kimono and travelling cloak, holds their one-year-old in both arms: a little East Asian human boy with short black hair, in a thick white coat with the hood down, little trousers and boots, his small face in profile, looking towards the moon with wide, curious eyes. The husband with the topknot presses his lips together and cannot speak; he stands very straight, his face lifted to the moonlight, solemn and proud. The husband with the cropped hair stands close on the right in a dark grey kimono. He points up at the moon with one hand and lays the other on his husband's shoulder, smiling gently, his gaze calm and sure. A small ox wagon with a lantern waits on the road at the left.",
   "people": [
    [
     "the husband with the topknot",
@@ -900,7 +912,8 @@
   "hour": "nightfall, big moon, violet sky",
   "view": "from the side and slightly behind, the moon before them",
   "others": "Their one-year-old child, seen from behind.",
-  "kind": "birthday"
+  "kind": "birthday",
+  "child": "a one-year-old East Asian human boy with short black hair and dark eyes, in a thick white coat, trousers and boots"
  },
  {
   "id": "s4w-ritual",
@@ -908,7 +921,7 @@
   "hot": 1,
   "title": "Two Robes on a Bamboo",
   "text": "{A} and her wife {B}, both easterners, hung their silk robes on a bamboo and made love under the full moon, to ask it for a child. When they came back for the robes at dawn, that bamboo was shining like a lamp.",
-  "scene": "A still, shallow pool in a dark bamboo forest, the full moon mirrored in it. Two silk robes, red and blue, hang on a bamboo behind. The wife with the short hair floats on her back, her toned body stretched across the picture, arms spread wide on the water, toes just above the surface, back arched, eyes half closed, lips parted in a long sigh. The wife with the ponytail lies stretched out along the mossy bank behind her and leans down over the water, one hand under her wife's neck, the other under her back, her forehead touching her wife's temple, breathing hard, smiling, spellbound. Both wear opaque white tunics to the knee, wet and clinging; mist drifts over the water. Two women, each with exactly two arms and two legs.",
+  "scene": "A still, shallow pool in a dark bamboo forest, the full moon mirrored in it. Two silk robes, red and blue, hang on a softly shining bamboo behind. Two toned eastern wives sit side by side in the water, leaning back against the mossy bank, legs stretched out towards us, temples touching. The wife with the high black ponytail has one arm around her wife's shoulders, her other hand on the moss. The wife with chin-length black hair, a mole under one eye, trails both hands in the water. Eyes half closed, lips parted, smiling, spellbound. They wear wet, clinging, opaque silk dresses with thin straps and slit skirts, one crimson, one pearl white. Mist drifts. Two women, each with exactly two arms and two legs.",
   "people": [
    [
     "the wife with the ponytail",
@@ -927,7 +940,7 @@
   ],
   "mood": "dreamy, sensual, weightless",
   "hour": "midnight, cool moonlight on water",
-  "view": "from across the pool, just above the water",
+  "view": "from across the pool, slightly above the water, both whole from head to feet",
   "others": "Nobody else is in the picture."
  },
  {
@@ -936,7 +949,7 @@
   "hot": 0,
   "title": "Brighter Than the Lamps",
   "text": "{A} and {B} cut open the shining bamboo today, and inside lay {C}, their newborn daughter. She glows softly, like the moon. Her mothers have put out all the lamps in their room, and now they just sit there and look at her.",
-  "scene": "A dark room with paper screens and straw mats; all the lamps are out, a last thread of smoke rising from one. The only light comes from the middle: a large, snugly wrapped bundle in white silk with a hood, glowing softly like the moon. The wife with the short hair sits on the mat at the right in a blue silk kimono and holds it in both arms, its face turned to her breast. She looks down at it with parted lips, full of wonder. The wife with the ponytail sits close at the left in a red silk kimono, one arm round her wife, her chin on her wife's shoulder, the other hand resting on the blanket. Her eyes shine, and she smiles blissfully.",
+  "scene": "A dark room with paper screens and straw mats; all the lamps are out, a last thread of smoke rising from one. The only light comes from the middle: a newborn eastern baby girl with a little soft black hair, snugly wrapped in white silk, her face free, glowing softly like the moon. The wife with the short hair sits on the mat at the right in a blue silk kimono and holds her in both arms, the small face turned to us, dark eyes open and curious. She looks down at her with parted lips, full of wonder. The wife with the ponytail sits close at the left in a red silk kimono, one arm round her wife, her chin on her wife's shoulder, the other hand resting on the blanket. Her eyes shine, and she smiles blissfully.",
   "people": [
    [
     "the wife with the ponytail",
@@ -957,7 +970,8 @@
   "hour": "night, only the baby's moonlike glow",
   "view": "from the front, at the height of the seated wives",
   "others": "Only their newborn baby, wholly wrapped up.",
-  "kind": "birth"
+  "kind": "birth",
+  "child": "a newborn eastern human girl with soft black hair and dark eyes, glowing gently like the moon, in white silk"
  },
  {
   "id": "s4w-birthday",
@@ -965,7 +979,7 @@
   "hot": 0,
   "title": "A Lantern for the Way",
   "text": "{A} and {B} made a paper lantern and hung it on the wagon, because their daughter {C} does not like the dark. She is one today. She will live where no army ever comes, in a valley where time runs fast. In a few years she will be grown up, and then she can carry the lantern home herself.",
-  "scene": "A covered wooden wagon on a forest road at twilight. A round paper lantern, painted with a few red flowers, glows warmly at its front post. The wife with the ponytail, in a red kimono and short travelling coat, stands at the left on tiptoe and ties the lantern fast with both hands, looking back over her shoulder with a bright, encouraging smile. In the middle the wife with the short hair, in a blue kimono, holds their one-year-old up towards the light with both arms: a bundled-up little figure in a thick yellow hooded coat and mittens, seen from behind, one mitten stretched out to the lantern. She leans her cheek against the little hood, eyes closed, blissful peace on her face.",
+  "scene": "A covered wooden wagon on a forest road at twilight. A round paper lantern, painted with a few red flowers, glows warmly at its front post. The wife with the ponytail, in a red kimono and short travelling coat, stands at the left on tiptoe and ties the lantern fast with both hands, looking back over her shoulder with a bright, encouraging smile. In the middle the wife with the short hair, in a blue kimono, holds their one-year-old up towards the light with both arms: a little East Asian toddler girl in a warm thick yellow coat, trousers and boots, the hood down, with short, soft black hair, her curious, delighted face in profile, one small hand stretched out to the lantern. She leans her cheek against the little head, eyes closed, blissful peace on her face.",
   "people": [
    [
     "the wife with the ponytail",
@@ -986,7 +1000,8 @@
   "hour": "twilight, blue dusk and lantern glow",
   "view": "from the side of the wagon, at eye level",
   "others": "Their one-year-old child, seen from behind.",
-  "kind": "birthday"
+  "kind": "birthday",
+  "child": "a one-year-old easterner girl, East Asian, with short, soft black hair and round cheeks"
  },
  {
   "id": "s5h-ritual",
@@ -1022,7 +1037,7 @@
   "hot": 0,
   "title": "The Clam Would Not Open",
   "text": "The tide brought a huge clam to the feet of the sea goddess today. {A} knocked, and {B} pulled, and it stayed shut. Then they both said please. It opened at once, and there lay {C}, their newborn son.",
-  "scene": "A huge clam, as wide as a cart, has just sprung open on the sand at the feet of the sea goddess's stone statue. In the middle, on the shining mother-of-pearl, lies a large, snugly wrapped baby bundle in a sea-blue blanket, its hood turned away from us. The bearded husband kneels on the left, one fist still raised from knocking, his eyes wide, his mouth open in wonder. The long-haired husband has dropped onto the sand on the right, both hands still stretched out from pulling, laughing out loud with his head thrown back. The bearded one wears an open-collared white shirt and a red sash, the other a sleeveless blue tunic and leather belt.",
+  "scene": "A huge clam, as wide as a cart, has just sprung open on the sand at the feet of the sea goddess's stone statue. In the middle, on the shining mother-of-pearl, lies their newborn son, a human boy with warm brown skin and a little black hair, snugly wrapped in a sea-blue blanket, his small face free and turned to us, blinking with curious dark eyes. The bearded husband kneels on the left, one fist still raised from knocking, his eyes wide, his mouth open in wonder. The long-haired husband has dropped onto the sand on the right, both hands still stretched out from pulling, laughing out loud with his head thrown back. The bearded one wears an open-collared white shirt and a red sash, the other a sleeveless blue tunic and leather belt.",
   "people": [
    [
     "the bearded husband",
@@ -1043,7 +1058,8 @@
   "hour": "early morning, soft golden sun over the sea",
   "view": "from the front, at the height of the clam",
   "others": "Nobody else is in the picture, only the stone statue.",
-  "kind": "birth"
+  "kind": "birth",
+  "child": "a newborn human boy with warm brown skin, dark eyes and a little black hair, in a sea-blue blanket"
  },
  {
   "id": "s5h-birthday",
@@ -1051,7 +1067,7 @@
   "hot": 0,
   "title": "They Sang Until the Ship Was Gone",
   "text": "{A} and {B} stood on the beach and sang for their son until they could not see his ship any more. {C} is one year old, and a fort at war is too dangerous for him. He sails to a hidden bay where time goes by much faster. Only a few years, and a grown man will step off that ship.",
-  "scene": "The two husbands stand at the edge of the surf and sing with all their might towards a small ship that is just leaving the beach. At its stern, in the middle of the picture, a sailor woman holds a bundled-up one-year-old in a thick hooded red coat and mittens, its face turned to her shoulder. The bearded husband stands on the left, one hand on his heart, the other arm spread wide, singing with his mouth wide open, chest puffed out like an opera hero. The long-haired husband stands on the right, one arm around his husband's shoulders, the other waving high, singing and smiling with sparkling high spirits. They wear embroidered festive shirts, sashes and high boots.",
+  "scene": "The two husbands stand at the edge of the surf and sing with all their might towards a small ship that is just leaving the beach. At its stern, in the middle of the picture, a sailor woman holds the one-year-old, a toddler boy with warm brown skin and short black hair, in a warm little red coat with the hood down, trousers and boots, his face in profile above her shoulder, laughing at the song. The bearded husband stands on the left, one hand on his heart, the other arm spread wide, singing with his mouth wide open, chest puffed out like an opera hero. The long-haired husband stands on the right, one arm around his husband's shoulders, the other waving high, singing and smiling with sparkling high spirits. They wear embroidered festive shirts, sashes and high boots.",
   "people": [
    [
     "the bearded husband",
@@ -1072,7 +1088,8 @@
   "hour": "late afternoon, warm gold light on the water",
   "view": "from the side along the waterline, husbands and ship close together",
   "others": "A sailor woman at the stern holds the child.",
-  "kind": "birthday"
+  "kind": "birthday",
+  "child": "a one-year-old southern human boy with warm brown skin and short black hair, in a little red coat"
  },
  {
   "id": "s5w-ritual",
@@ -1080,7 +1097,7 @@
   "hot": 1,
   "title": "The Tide Took Their Dresses",
   "text": "{A} and her wife {B}, both southerners, asked the sea goddess for a child. They lay in each other's arms all night before her statue, and the tide carried their dresses away. They walked home wrapped in one fishing net, very pleased with themselves.",
-  "scene": "A beach at night, seen from straight above. The two wives lie on their backs on the wet sand in opposite directions, one stretched to the left, one to the right, their heads side by side in the middle, cheek against cheek: one long flowing line across the whole picture. Each reaches back with one hand and cups the other's face; their free arms lie loose on the sand. Backs softly arched, lips parted, breathing deeply, eyes half closed, cheeks flushed, both smile blissfully. Each wears a wet, opaque slip gown with a long slit, and a fishing net lies loosely over their hips. White foam runs around their legs. The long shadow of the sea goddess's statue falls beside them. Two women, each with exactly two arms and two legs.",
+  "scene": "A beach at night, seen from straight above. Two curvy southern wives in their thirties lie on their backs on wet sand in opposite directions, one stretched to the left, one to the right, heads side by side in the middle, cheek against cheek, one long flowing line. The left wife, Indian-looking, with a long black braid and gold nose ring, wears a clinging wet coral dress with a deep neckline. The right wife, Mediterranean, with short dark brown curls, wears a clinging wet white dress, opaque, slit high. Each has one hand in her own hair, the other on the sand. Eyes half closed, they smile blissfully. Foam runs around their legs; the goddess statue's shadow falls beside them. Two women, each with exactly two arms and two legs.",
   "people": [
    [
     "the wife with the braid",
@@ -1108,7 +1125,7 @@
   "hot": 0,
   "title": "A Pearl and a Daughter",
   "text": "A huge clam lay at the feet of the sea goddess this morning. Inside were a big pearl and {C}, the newborn daughter of {A} and {B}. They were so happy that they forgot the pearl. A merc had to go back for it.",
-  "scene": "On the beach, in front of the sea goddess's stone statue, a huge clam stands open. The wife with the braid stands in front of it, in the middle, and holds a large, snugly wrapped baby bundle in a cream blanket in both arms, its hooded face turned to her chest. She beams down at it with glowing cheeks, lost to the world. The wife with the curls hugs her from the right, one hand under the bundle, the other over her own mouth, giggling with sheer delight. Behind them, forgotten in the clam, gleams a pearl as big as a melon. On the left a puzzled guard points at it with his thumb. The wives wear flowing summer dresses in coral and turquoise with gold belts.",
+  "scene": "On the beach, in front of the sea goddess's stone statue, a huge clam stands open. The wife with the braid stands in front of it, in the middle, and holds a large, snugly wrapped baby bundle in a cream blanket in both arms, the face free and turned to us: a newborn girl with warm brown skin and a little soft dark hair, smiling sleepily. She beams down at it with glowing cheeks, lost to the world. The wife with the curls hugs her from the right, one hand under the bundle, the other over her own mouth, giggling with sheer delight. Behind them, forgotten in the clam, gleams a pearl as big as a melon. On the left a puzzled guard points at it with his thumb. The wives wear flowing summer dresses in coral and turquoise with gold belts.",
   "people": [
    [
     "the wife with the braid",
@@ -1129,7 +1146,8 @@
   "hour": "morning, bright soft sun and sparkling sea",
   "view": "from the front, at eye level",
   "others": "One human guard in leather armour stands at the left beside the clam, puzzled.",
-  "kind": "birth"
+  "kind": "birth",
+  "child": "a newborn southerner girl with warm brown skin and a little soft dark hair"
  },
  {
   "id": "s5w-birthday",
@@ -1137,7 +1155,7 @@
   "hot": 0,
   "title": "The Pearl Goes with Her",
   "text": "The pearl from the clam hangs around {C}'s neck today. She is one year old, and {A} and {B} are sending their daughter to a hidden bay, where nobody fights. They kissed her goodbye in the shallow water. Time runs so fast there that she will be grown up in a few years. They will know her by the pearl.",
-  "scene": "The two wives stand knee-deep in calm, shallow water beside a small sailing boat. The wife with the braid, on the left, holds their one-year-old daughter on her arm in the middle of the picture: a bundled-up little figure in a thick white hooded coat and mittens, seen from behind, face hidden against her mother's shoulder. A large shining pearl on a golden cord hangs down over the back of the coat. The wife with the curls, on the right, kisses the top of the hood, eyes closed, one hand gently holding the pearl. The wife with the braid smiles bravely, her chin up, her eyes on the bright horizon. Their long dresses, saffron and sea green, are knotted up at the knee.",
+  "scene": "The two wives stand knee-deep in calm, shallow water beside a small sailing boat. The wife with the braid, on the left, holds their one-year-old daughter on her arm in the middle of the picture: a little human girl with warm brown skin and short dark brown curls, in a thick white coat with the hood down, little trousers and boots, her laughing face turned to us. A large shining pearl on a golden cord hangs down over the front of the coat. The wife with the curls, on the right, kisses the top of the child's head, eyes closed, one hand gently holding the pearl. The wife with the braid smiles bravely, her chin up, her eyes on the bright horizon. Their long dresses, saffron and sea green, are knotted up at the knee.",
   "people": [
    [
     "the wife with the braid",
@@ -1158,7 +1176,8 @@
   "hour": "early morning, rosy light on still water",
   "view": "from the water, at eye level, close to the three",
   "others": "An old boatwoman waits in the boat behind them, looking kindly away.",
-  "kind": "birthday"
+  "kind": "birthday",
+  "child": "a one-year-old human girl with warm brown skin and short dark brown curls, in a white coat, a large pearl around her neck"
  },
  {
   "id": "s6h-ritual",
@@ -1194,7 +1213,7 @@
   "hot": 0,
   "title": "The Wolf Waited at the Gate",
   "text": "A great white wolf came to our gate tonight, with a basket in its mouth. In it lay {C}, the newborn son of {A} and {B}. The wolf would not go until both fathers had howled for him. Our whole fort heard it.",
-  "scene": "Night at the open wooden gate of a fort. In the middle stands a majestic white wolf as big as a horse, its fur shining like moonlight, a large basket in its mouth. In the basket lies a big, snugly wrapped baby bundle in a blue blanket, its hood turned away from us. The white wolf looks sternly from one father to the other. On the left the wolf husband howls at the moon, head thrown back, one hand on his heart. On the right the fox husband howls just as loudly, eyes squeezed shut, both hands cupped around his muzzle, up on the tips of his boots with the effort. Both wear long, open-collared linen nightshirts and boots.",
+  "scene": "Night at the open wooden gate of a fort. In the middle stands a majestic white wolf as big as a horse, its fur shining like moonlight, a large basket in its mouth. In the basket lies a newborn wolf pup with soft brown fur, snugly wrapped in a blue blanket, his little muzzle and small ears free, his face turned to us, sleepy and curious. The white wolf looks sternly from one father to the other. On the left the wolf husband howls at the moon, head thrown back, one hand on his heart. On the right the fox husband howls just as loudly, eyes squeezed shut, both hands cupped around his muzzle, up on the tips of his boots with the effort. Both wear long, open-collared linen nightshirts and boots.",
   "people": [
    [
     "the wolf husband",
@@ -1215,7 +1234,8 @@
   "hour": "night, full moon and warm torches",
   "view": "from the front, at eye level, the gate behind them",
   "others": "The great white wolf stands between them.",
-  "kind": "birth"
+  "kind": "birth",
+  "child": "a newborn wolfkin boy, wholly a little wolf pup with soft brown fur and small ears, in a blue blanket"
  },
  {
   "id": "s6h-birthday",
@@ -1223,7 +1243,7 @@
   "hot": 0,
   "title": "The Wolf Came Back for Him",
   "text": "The great white wolf stood at our gate again this morning. {C} is one year old today, and his fathers {A} and {B} sat him on its back. It carries him to a safe place, far from our battles. Time runs there as fast as the wolf does. In a few years their son will walk home, a grown man.",
-  "scene": "Morning before the gate of a fort. A majestic white wolf as big as a horse stands sideways across the picture, calm and shining. In the middle, on its back, sits the one-year-old son, a bundled-up little figure in a thick green hooded coat and mittens, seen from behind, sunk deep in the white fur. The wolf husband stands on the left, both hands still around the child's waist, unable to let go, smiling up at his little rider with glowing pride, ears pricked. The fox husband stands on the right at the white wolf's head, one hand in its mane, his forehead leaning against its cheek, eyes closed, his face smooth with trust and relief. The wolf husband wears a dark blue coat, the fox a fitted brown leather jacket.",
+  "scene": "Morning before the gate of a fort. A majestic white wolf as big as a horse stands sideways across the picture, calm and shining. In the middle, on its back, sits the one-year-old son, a little wolf pup with soft brown fur, pricked ears and a bushy little tail, in a warm thick green coat, trousers and boots, the hood down, his laughing furry face turned to us, sunk deep in the white fur. The wolf husband stands on the left, both hands still around the child's waist, unable to let go, smiling up at his little rider with glowing pride, ears pricked. The fox husband stands on the right at the white wolf's head, one hand in its mane, his forehead leaning against its cheek, eyes closed, his face smooth with trust and relief. The wolf husband wears a dark blue coat, the fox a fitted brown leather jacket.",
   "people": [
    [
     "the wolf husband",
@@ -1244,7 +1264,8 @@
   "hour": "early morning, cool mist and first sun",
   "view": "from the side, at the height of the wolf's back",
   "others": "The great white wolf carries the child.",
-  "kind": "birthday"
+  "kind": "birthday",
+  "child": "a one-year-old wolfkin boy, wholly a little wolf pup with soft brown fur, pricked ears and a bushy tail"
  },
  {
   "id": "s6w-ritual",
@@ -1252,7 +1273,7 @@
   "hot": 1,
   "title": "The Bite Under Her Scarf",
   "text": "{A} and her wife {B}, both wolfkin, ran through the forest under the full moon to ask for a child. {B} was caught, and got a love bite on the neck. She wears a scarf today, but she takes it off for everybody who asks.",
-  "scene": "A moonlit forest clearing full of white night flowers, seen from above. The two wives have sunk down in the middle of the chase and lie on their sides, one close behind the other, stretched out long across the picture. The fox lies in front, her slender body drawn like a bow, one arm stretched far over her head into the flowers, her chin lifted, eyes closed, mouth open in a soft gasp, cheeks flushed. The wolf lies behind her, one arm firmly around her waist, her lips sunk into the side of her neck, her eyes half open and glowing with triumph. Both wear short, opaque dark silk gowns with slits; petals and ferns cover the rest. Their tails curl among the blossoms. Two women, each with exactly two arms and two legs.",
+  "scene": "A moonlit forest clearing full of white night flowers. Two wives have sunk down in the middle of the chase and sit among the blossoms, the fox leaning back against the wolf in one long slanting line, her legs stretched out to the side. The slender fox, with long copper hair, wears a short green velvet dress, strapless and laced at the front. One hand is in her own hair, the other in the flowers, eyes closed, lips parted, cheeks flushed. The curvy wolf, with long black hair, wears a fur-trimmed black bandeau and a loincloth skirt. One arm is round the fox's waist, the other hand on the ground, her lips on the side of her neck, eyes glowing with triumph. Two women, each with exactly two arms and two legs.",
   "people": [
    [
     "the wolf wife",
@@ -1271,7 +1292,7 @@
   ],
   "mood": "sensual, wild, tender",
   "hour": "midnight, soft full moon and glowing flowers",
-  "view": "from above at an angle, both seen whole from head to feet",
+  "view": "from above at a slight angle, both seen whole from head to feet",
   "others": "Nobody else is in the picture."
  },
  {
@@ -1280,7 +1301,7 @@
   "hot": 0,
   "title": "She Pulled the Wolf's Ear",
   "text": "A great white wolf carried a basket to our gate today, and {C}, the newborn daughter of {A} and {B}, lay in it. She had the wolf's ear in her little hand, and pulled hard. The wolf looked very relieved when {A} took her.",
-  "scene": "At the gate of a fort stands a majestic white wolf as big as a horse, its head bent low over a basket on the ground. In the middle the wolf wife kneels and lifts a large, snugly wrapped baby bundle in a red blanket out of the basket, both arms around it, its hooded face turned to her chest. The tip of the white wolf's ear is caught tight in the folds of the blanket, and its head is pulled askew, one eye squeezed shut, its face long-suffering. The wolf wife laughs, delighted. The fox wife stands on the right, freeing the ear with both careful hands, biting back a giggle. They wear fitted dresses in forest green and russet with laced bodices.",
+  "scene": "At the gate of a fort stands a majestic white wolf as big as a horse, its head bent low over a basket on the ground. In the middle the wolf wife kneels and lifts their newborn daughter out of the basket, both arms around her: a human-looking baby girl with small black wolf ears and a little black hair, snugly wrapped in a red blanket, the tip of her small black wolf tail peeping out, her laughing face free and turned to us. The tip of the white wolf's ear is caught tight in her tiny hand, and its head is pulled askew, one eye squeezed shut, its face long-suffering. The wolf wife laughs, delighted. The fox wife stands on the right, freeing the ear with both careful hands, biting back a giggle. They wear fitted dresses in forest green and russet with laced bodices.",
   "people": [
    [
     "the wolf wife",
@@ -1301,7 +1322,8 @@
   "hour": "morning, friendly sun through the gate",
   "view": "from the front, at the height of the kneeling wife",
   "others": "The great white wolf bends down to them.",
-  "kind": "birth"
+  "kind": "birth",
+  "child": "a newborn human-looking wolfkin girl with small black wolf ears, a small black tail and a little black hair"
  },
  {
   "id": "s6w-birthday",
@@ -1309,7 +1331,7 @@
   "hot": 0,
   "title": "A Small Voice Answered",
   "text": "{A} and {B} howled after the wagon, as loudly as they could. Far down the road a very small voice called back. Their daughter {C} turned one today, and she is going where no enemy can hurt her. Time runs quickly in that place. When they hear her again in a few years, her voice will be a grown woman's.",
-  "scene": "A country road before a fort. An open wagon is just rolling away. On its back bench, in the middle of the picture, an old nurse holds the one-year-old daughter, a bundled-up little figure in a thick red hooded coat and mittens, seen from behind, its hood tipped back towards the sky as if it were howling. The wolf wife stands in the road on the left, head thrown back, howling with all her strength, one hand on her heart. The fox wife stands on the right, one hand in her wife's, the other cupped behind her ear, listening, her face lighting up with a surprised, delighted laugh. They wear long travelling coats over dresses, plum and moss green.",
+  "scene": "A country road before a fort. An open wagon is just rolling away. On its back bench, in the middle of the picture, an old nurse holds the one-year-old daughter, a human-looking toddler girl with short black hair, small black wolf ears and a little bushy black tail, in a warm little red coat with the hood down, trousers and boots, her sweet face in profile, tipped back towards the sky, her mouth a small round O as she howls happily. The wolf wife stands in the road on the left, head thrown back, howling with all her strength, one hand on her heart. The fox wife stands on the right, one hand in her wife's, the other cupped behind her ear, listening, her face lighting up with a surprised, delighted laugh. They wear long travelling coats over dresses, plum and moss green.",
   "people": [
    [
     "the wolf wife",
@@ -1330,7 +1352,8 @@
   "hour": "late afternoon, long golden light on the road",
   "view": "from the side of the road, wives and wagon close together",
   "others": "An old nurse on the wagon holds the child, a driver sits in front with his back to us.",
-  "kind": "birthday"
+  "kind": "birthday",
+  "child": "a one-year-old human-looking wolfkin girl with short black hair, small black wolf ears and bushy tail, in a red coat"
  },
  {
   "id": "s7h-ritual",
@@ -1366,7 +1389,7 @@
   "hot": 0,
   "title": "The Priestess Had Cushions Too",
   "text": "The priestess of the goddess of love came to our gate today and laid {C}, their newborn son, in {A} and {B}'s arms. Then she gave them a pile of cushions. \"For the next offering,\" she said. {B} laughed until the baby woke up.",
-  "scene": "At the open gate of the fort, the priestess of the goddess of love, a tall catfolk woman in flowing white silk and gold jewels, holds out a wobbling tower of pink and crimson silk cushions, higher than her head, and peeks past it with a knowing smile. In the middle stands the lion husband in a fine dark green tunic, both arms around a large, snugly wrapped white bundle, the baby, its hooded face turned to his chest. He looks down in alarm, for the bundle has begun to wriggle. Beside him the tiger husband, in an open-collared red shirt and leather trousers, roars with laughter, head thrown back, eyes shut, one hand on his belly, the other on the lion's shoulder.",
+  "scene": "At the open gate of the fort, the priestess of the goddess of love, a tall catfolk woman in flowing white silk and gold jewels, holds out a wobbling tower of pink and crimson silk cushions, higher than her head, and peeks past it with a knowing smile. In the middle stands the lion husband in a fine dark green tunic, both arms around a large, snugly wrapped white bundle, the baby, the face free and turned to us: a tiny lion cub with soft golden fur, round ears and a pink nose, blinking awake, sleepy and curious. He looks down in alarm, for the bundle has begun to wriggle. Beside him the tiger husband, in an open-collared red shirt and leather trousers, roars with laughter, head thrown back, eyes shut, one hand on his belly, the other on the lion's shoulder.",
   "people": [
    [
     "the lion husband",
@@ -1386,8 +1409,9 @@
   "mood": "funny, warm, cheeky",
   "hour": "bright late morning sun",
   "view": "from the front, at eye level, all three whole",
-  "others": "The priestess of the goddess of love, a catfolk woman in white silk, with the cushions; the baby, wholly hidden in its blanket.",
-  "kind": "birth"
+  "others": "The priestess of the goddess of love, a catfolk woman in white silk, with the cushions.",
+  "kind": "birth",
+  "child": "a newborn catfolk boy, wholly a tiny lion cub with soft golden fur, round ears and a pink nose"
  },
  {
   "id": "s7h-birthday",
@@ -1395,7 +1419,7 @@
   "hot": 0,
   "title": "The Wooden Horse",
   "text": "{B} hid his son's favourite wooden horse, so that {C} would have to stay and look for it. {A} found it and packed it. The boy is one today, and our fort is too dangerous for him. He goes to a hidden house where time runs fast. They will have him back in a few years, grown up.",
-  "scene": "A cosy room in the fort with an open travelling chest. The lion husband, in a dark blue coat, kneels beside the chest and holds up a small painted wooden horse in one hand, the other hand on the lid. He looks up at his husband with a gentle, teasing smile: he has found it. In the middle stands the tiger husband in a wine-red tunic, caught in the act, shoulders drawn up, eyes sliding innocently to the ceiling, mouth in a crooked, guilty smile. On his arm sits their one-year-old, a bundled-up little figure in a thick hooded blue coat and mittens, seen from behind, leaning down and stretching both mittens towards the horse. The tiger holds the child tight with both arms.",
+  "scene": "A cosy room in the fort with an open travelling chest. The lion husband, in a dark blue coat, kneels beside the chest and holds up a small painted wooden horse in one hand, the other hand on the lid. He looks up at his husband with a gentle, teasing smile: he has found it. In the middle stands the tiger husband in a wine-red tunic, caught in the act, shoulders drawn up, eyes sliding innocently to the ceiling, mouth in a crooked, guilty smile. On his arm sits their one-year-old, wholly a little tiger cub with fluffy orange fur, dark stripes and round ears, in a thick blue coat with the hood down, little trousers and boots, his laughing face in profile, leaning down and stretching both little paws towards the horse. The tiger holds the child tight with both arms.",
   "people": [
    [
     "the lion husband",
@@ -1415,8 +1439,9 @@
   "mood": "tender, guilty, bittersweet",
   "hour": "early morning, pale gold light through a window",
   "view": "from the front, slightly low, near the chest",
-  "others": "The one-year-old child, seen only from behind in a hooded coat and mittens.",
-  "kind": "birthday"
+  "others": ".",
+  "kind": "birthday",
+  "child": "a one-year-old tiger cub boy with fluffy orange striped fur and round ears, in a blue coat, trousers and boots"
  },
  {
   "id": "s7w-ritual",
@@ -1424,7 +1449,7 @@
   "hot": 1,
   "title": "They Purred Until Noon",
   "text": "{A} and her wife {B}, both catfolk, offered a whole night of love to the goddess of love, and asked her for a child. In the morning they lay on the cushions in one warm heap. The priestess let them sleep, and they purred until noon.",
-  "scene": "The temple of the goddess of love in the morning, a dark floor covered with deep violet silk cushions. The two slender wives lie in one long flowing line across the whole width, head to head: the panther's feet point to the left edge, the snow leopard's to the right. Both lie on their backs with arched waists, their heads side by side in the middle, cheek against cheek, black and white hair flowing together. Each reaches one arm back and holds the nape of the other; their free hands rest on the cushions. Their eyes are nearly closed, lips parted, cheeks flushed, purring, breath still fast. Both wear long slit gowns of opaque pearl silk, slipped from the shoulders. Rose petals cover them here and there. Two women, each with exactly two arms and two legs.",
+  "scene": "Morning light in the temple of the goddess of love, a dark floor heaped with deep violet silk cushions and rose petals. Two slender catfolk wives in their thirties recline in one long line, legs stretched to the right. The panther wife, with black ears, tail and long black hair, half sits against the cushions in an opaque pearl nightdress trimmed with lace. The snow leopard wife, with spotted white ears, tail and long white hair, leans back against her in a short wine-red silk slip, white stockings and a garter ribbon. The panther's one arm circles her waist; every other hand rests on the cushions. Cheek to cheek, eyes nearly closed, cheeks flushed, they purr. Two women, each with exactly two arms and two legs.",
   "people": [
    [
     "the panther wife",
@@ -1443,7 +1468,7 @@
   ],
   "mood": "languid, spellbound, purring",
   "hour": "late morning, one warm sunbeam in a dim hall",
-  "view": "from directly above, both whole from head to feet",
+  "view": "from the side, at cushion height, both seen whole from head to feet",
   "others": "Nobody else is in the picture."
  },
  {
@@ -1452,7 +1477,7 @@
   "hot": 0,
   "title": "The Baby Wanted More Purring",
   "text": "The priestess of the goddess of love brought {A} and {B} their newborn daughter today. Little {C} cried at our gate, and nobody could calm her down. Then both her mothers began to purr. She was asleep before they reached the stairs.",
-  "scene": "The courtyard of the fort, at the foot of a stone staircase. The two slender wives stand close, forehead to forehead, with their newborn between them. The panther wife, in an elegant dark purple dress, holds the baby in both arms, a large, snugly wrapped cream bundle whose hooded face is pressed to her chest, quite still and fast asleep. The snow leopard wife, in a pale blue dress with a silver belt, lays one hand on the bundle and the other on her wife's back. Both purr with closed eyes and blissful smiles. Behind them at the gate the priestess of the goddess of love, a catfolk woman in radiant white silk, lowers her hands from her ears with a deep breath of relief. Two guards beside her sag against their spears, smiling.",
+  "scene": "The courtyard of the fort, at the foot of a stone staircase. The two slender wives stand close, forehead to forehead, with their newborn between them. The panther wife, in an elegant dark purple dress, holds the baby in both arms, a human-looking baby girl with a little white hair and small white snow leopard ears, snugly wrapped in a cream blanket, her face free and turned to us, her cheek resting on her mother's chest, quite still and fast asleep. The snow leopard wife, in a pale blue dress with a silver belt, lays one hand on the bundle and the other on her wife's back. Both purr with closed eyes and blissful smiles. Behind them at the gate the priestess of the goddess of love, a catfolk woman in radiant white silk, lowers her hands from her ears with a deep breath of relief. Two guards beside her sag against their spears, smiling.",
   "people": [
    [
     "the panther wife",
@@ -1472,8 +1497,9 @@
   "mood": "soothing, tender, relieved",
   "hour": "soft golden afternoon",
   "view": "from the front, at eye level, the wives large in the middle",
-  "others": "The priestess of the goddess of love, a catfolk woman in white silk; two human guards at the gate; the baby, wholly hidden in its blanket.",
-  "kind": "birth"
+  "others": "The priestess of the goddess of love, a catfolk woman in white silk. two human guards at the gate.",
+  "kind": "birth",
+  "child": "a newborn human-looking catfolk girl with a little white hair, small snow leopard ears and tail, in a cream blanket"
  },
  {
   "id": "s7w-birthday",
@@ -1481,7 +1507,7 @@
   "hot": 0,
   "title": "One Last Nap",
   "text": "{A}, {B} and their daughter took one last nap together, all three in one warm heap. Then it was time. {C} is one year old, and today she moves to a hidden house, where no war can reach her. Time runs much faster there than here. In a few years she will come home grown up, and they will make room for her in the heap.",
-  "scene": "A wide window seat full of cushions and furs. The two slender wives lie curled towards each other in one warm heap, with their one-year-old between them, a bundled-up little figure in a thick hooded rose coat and mittens, seen from behind, its face buried in the panther's chest. The panther wife, on the left in a dark green woollen dress, sleeps with one arm around the child, smiling faintly. The snow leopard wife, on the right in a soft grey dress, is awake: she strokes the little hood with one hand, holds her wife's hand with the other, and looks at them both with wet, shining eyes. A small packed travelling bag stands ready on the floor before them.",
+  "scene": "A wide window seat full of cushions and furs. The two slender wives lie curled towards each other in one warm heap, with their one-year-old between them, a human-looking little toddler girl with short, soft black hair, small black panther ears and a slim black tail, in a warm thick rose coat, trousers and boots, the hood down, her sweet sleeping face in profile, one cheek resting on the panther's chest. The panther wife, on the left in a dark green woollen dress, sleeps with one arm around the child, smiling faintly. The snow leopard wife, on the right in a soft grey dress, is awake: she strokes the little head with one hand, holds her wife's hand with the other, and looks at them both with wet, shining eyes. A small packed travelling bag stands ready on the floor before them.",
   "people": [
    [
     "the panther wife",
@@ -1501,8 +1527,9 @@
   "mood": "quiet, warm, wistful",
   "hour": "midday, soft winter sun through the window",
   "view": "from the front, slightly above, close to the window seat",
-  "others": "The one-year-old child, seen only from behind in a hooded coat and mittens.",
-  "kind": "birthday"
+  "others": ".",
+  "kind": "birthday",
+  "child": "a one-year-old catfolk girl, human-looking, with short black hair, small black panther ears and a slim black tail"
  },
  {
   "id": "s8h-ritual",
@@ -1538,7 +1565,7 @@
   "hot": 0,
   "title": "The Most Precious Thing",
   "text": "The dragon god flew down to our fort today, and {A} and {B} ran out to meet him. He laid {C}, their newborn son, in their arms. Two dragonkin who love gold looked at the boy, and said that they had paid far too little.",
-  "scene": "The courtyard of the fort, filled by the dragon god, a huge golden dragon with shining wings half spread, who bows his great head over the couple and watches them with one wise, amused eye. In the middle the crimson dragon husband, in a fine black coat with gold chains, holds the newborn in both arms, a large, snugly wrapped white bundle with its hooded face turned to his chest. He stares down at it, snout open in wonder, eyes round as coins. Close behind him stands the towering black dragon husband in a dark blue tunic with gold clasps, one arm around him; with the other hand he is already pulling the gold chain from his own neck to offer it up as well, utterly moved.",
+  "scene": "The courtyard of the fort, filled by the dragon god, a huge golden dragon with shining wings half spread, who bows his great head over the couple and watches them with one wise, amused eye. In the middle the crimson dragon husband, in a fine black coat with gold chains, holds the newborn in both arms, wholly a little baby dragon with soft crimson scales and a tiny snout, snugly wrapped in a white blanket, his small face free and turned to us, sleepy and sweet. The crimson dragon husband stares down at him, snout open in wonder, eyes round as coins. Close behind him stands the towering black dragon husband in a dark blue tunic with gold clasps, one arm around him; with the other hand he is already pulling the gold chain from his own neck to offer it up as well, utterly moved.",
   "people": [
    [
     "the black dragon husband",
@@ -1558,8 +1585,9 @@
   "mood": "awed, humble, radiant",
   "hour": "late afternoon, golden light",
   "view": "from the front, slightly low, the couple large before the dragon",
-  "others": "The dragon god, a huge golden dragon; the baby, wholly hidden in its blanket.",
-  "kind": "birth"
+  "others": "The dragon god, a huge golden dragon.",
+  "kind": "birth",
+  "child": "a newborn little dragon boy with soft crimson scales and a tiny snout, sleepy in a white blanket"
  },
  {
   "id": "s8h-birthday",
@@ -1567,7 +1595,7 @@
   "hot": 0,
   "title": "Two Gold Coins",
   "text": "{A} gave his son a gold coin for the journey, and {B} gave him another. We had never seen those two give gold away. {C} is one today and goes to a secret valley, because a fort is always in danger. Time flies there. In a few years he will come home as a grown man, and they do not want the coins back.",
-  "scene": "The open gate of the fort. In the middle stands their one-year-old, a bundled-up little figure in a thick hooded white coat, seen from behind, both mittens held out, one shining gold coin already lying in the left one. The towering black dragon husband, in a dark blue coat, kneels on the left, his hand just drawn back from that coin, his eyes soft and warm, a small, contented smile at the corner of his snout. The crimson dragon husband, in a black coat with a gold belt, kneels on the right and lays a second gold coin into the other mitten with two fingers, his free hand pressed to his heart, smiling bravely. Beyond the gate the dragon god, a huge golden dragon, lies waiting on the road and watches with a gentle look.",
+  "scene": "The open gate of the fort. In the middle stands their one-year-old, a little dragon boy with soft crimson scales, a small snout and a smooth little tail, in a warm little white coat with the hood down, trousers and boots, his face turned to us, beaming with curious delight, both small hands held out, one shining gold coin already lying in the left one. The towering black dragon husband, in a dark blue coat, kneels on the left, his hand just drawn back from that coin, his eyes soft and warm, a small, contented smile at the corner of his snout. The crimson dragon husband, in a black coat with a gold belt, kneels on the right and lays a second gold coin into the other hand with two fingers, his free hand pressed to his heart, smiling bravely. Beyond the gate the dragon god, a huge golden dragon, lies waiting on the road and watches with a gentle look.",
   "people": [
    [
     "the black dragon husband",
@@ -1587,8 +1615,9 @@
   "mood": "generous, tender, brave",
   "hour": "early morning, low sun through the gate",
   "view": "from behind the child, low, at its height",
-  "others": "The dragon god, a huge golden dragon, in the background; the one-year-old child, seen only from behind in a hooded coat and mittens.",
-  "kind": "birthday"
+  "others": "The dragon god, a huge golden dragon, in the background.",
+  "kind": "birthday",
+  "child": "a one-year-old dragonkin boy, wholly a little dragon with soft crimson scales and smooth tail, in a white coat"
  },
  {
   "id": "s8w-birth",
@@ -1596,7 +1625,7 @@
   "hot": 0,
   "title": "Every Hen Fled",
   "text": "The dragon god landed in our yard today, and every hen fled. He opened one huge claw, and there lay {C}, the newborn daughter of {A} and {B}. He bowed to them once and flew away. The hens came back only at night.",
-  "scene": "The yard of the fort. The dragon god, a huge, majestic golden dragon, stands upright across the whole background, wings half spread, head held high against the sky, looking proudly into the distance. He has lowered one enormous open claw to the ground in the middle of the picture. In its hollow lies the newborn, a large, snugly wrapped white bundle, its hooded face turned away from us. On the left the black-haired wife, in an elegant emerald dress, lifts the bundle out with both arms, lips parted, holding her breath. On the right the white-haired wife, in a long dark red gown, clasps both hands before her mouth, laughing in sheer disbelief, eyebrows high. At the edges hens flee in all directions, feathers flying.",
+  "scene": "The yard of the fort. The dragon god, a huge, majestic golden dragon, stands upright across the whole background, wings half spread, head held high against the sky, looking proudly into the distance. He has lowered one enormous open claw to the ground in the middle of the picture. In its hollow lies the newborn, a large, snugly wrapped white bundle, the face free and turned to us: a human-looking baby girl with a little soft black hair and two tiny golden dragon horns, the tip of a small golden scaly tail peeping out of the blanket, looking up with wide, curious eyes. On the left the black-haired wife, in an elegant emerald dress, lifts the bundle out with both arms, lips parted, holding her breath. On the right the white-haired wife, in a long dark red gown, clasps both hands before her mouth, laughing in sheer disbelief, eyebrows high. At the edges hens flee in all directions, feathers flying.",
   "people": [
    [
     "the black-haired wife",
@@ -1616,8 +1645,9 @@
   "mood": "majestic, gentle, funny",
   "hour": "clear morning, warm golden glow",
   "view": "from the front, slightly low, the claw in the middle",
-  "others": "The dragon god, a huge golden dragon; fleeing hens; the baby, wholly hidden in its blanket.",
-  "kind": "birth"
+  "others": "The dragon god, a huge golden dragon. fleeing hens.",
+  "kind": "birth",
+  "child": "a newborn dragonkin girl, human-looking, with a little black hair, tiny golden horns and a small golden scaly tail"
  },
  {
   "id": "s8w-birthday",
@@ -1625,7 +1655,7 @@
   "hot": 0,
   "title": "They Flew a Little Way Along",
   "text": "The dragon god came to fetch {A} and {B}'s daughter {C} on her first birthday, and they rode along as far as the first hill. Our fort is no safe home for a little girl. He takes her to a secret valley where time runs much faster. In a few years she will come home, and then she will be grown up.",
-  "scene": "High in the morning sky the dragon god, a huge golden dragon, glides with wide wings over green hills, the fort small behind him. On his neck sit the two slender wives, one behind the other, with their one-year-old in front, a bundled-up little figure in a thick hooded sky-blue coat, seen from behind, both mittens stretched up into the wind. The black-haired wife, in a dark green riding coat, sits directly behind the child and holds it firmly around the middle with both arms, her cheek beside the small hood, smiling in blissful calm, her eyes half closed against the wind. Behind her the white-haired wife, in a red riding coat, holds on to her wife's waist with one arm and points to the first hill with the other hand, laughing bravely.",
+  "scene": "High in the morning sky the dragon god, a huge golden dragon, glides with wide wings over green hills, the fort small behind him. On his neck sit the two slender wives, one behind the other, with their one-year-old in front, a human-looking little girl with short black hair, tiny golden dragon horns and a small golden scaly dragon tail, in a thick sky-blue coat with the hood down, little trousers and boots, her laughing face turned to us, both little hands stretched up into the wind. The black-haired wife, in a dark green riding coat, sits directly behind the child and holds her firmly around the middle with both arms, her cheek beside the small head, smiling in blissful calm, her eyes half closed against the wind. Behind her the white-haired wife, in a red riding coat, holds on to her wife's waist with one arm and points to the first hill with the other hand, laughing bravely.",
   "people": [
    [
     "the black-haired wife",
@@ -1645,8 +1675,9 @@
   "mood": "soaring, joyful, bittersweet",
   "hour": "bright early morning, sunlit clouds",
   "view": "from behind and to the side, in the air, close to the riders",
-  "others": "The dragon god, a huge golden dragon; the one-year-old child, seen only from behind in a hooded coat and mittens.",
-  "kind": "birthday"
+  "others": "The dragon god, a huge golden dragon.",
+  "kind": "birthday",
+  "child": "a one-year-old human-looking dragonkin girl with short black hair, tiny golden horns and a small golden scaly tail"
  },
  {
   "id": "s9h-ritual",
@@ -1682,7 +1713,7 @@
   "hot": 0,
   "title": "Orcs Do Not Cry",
   "text": "{A} told {B} that orcs do not cry. {B} told {A} the same. Then their son {C}, one year old today, waved from the wagon, and we all looked the other way. He goes where no enemy will ever find him. The years are quick there. He will be a grown man when he returns in a few years.",
-  "scene": "The gate of a mercenary fort. In the middle, large in front, a one-year-old child sits on the back of a wooden wagon, seen from behind, a round little figure in a thick hooded fur coat, one mitten raised and waving. Facing it stand the two huge orcs in their best embroidered tunics, fur collars and polished belts. The one with the topknot stands on the left, arms crossed tightly, chin up, lips pressed together, trying to look stern while a proud smile tugs at one corner of his mouth. The one with the braided beard stands on the right, waving back with one hand and thumping his chest with the other fist, grinning from ear to ear. Behind them some tough mercenaries politely look the other way.",
+  "scene": "The gate of a mercenary fort. In the middle, large in front, a one-year-old orc boy sits on the back of a wooden wagon, a round little toddler with green skin, two tiny tusks and short black hair, in a warm little fur coat with the hood down, trousers and boots, his face in profile, laughing, one small green hand raised and waving. Facing him stand the two huge orcs in their best embroidered tunics, fur collars and polished belts. The one with the topknot stands on the left, arms crossed tightly, chin up, lips pressed together, trying to look stern while a proud smile tugs at one corner of his mouth. The one with the braided beard stands on the right, waving back with one hand and thumping his chest with the other fist, grinning from ear to ear. Behind them some tough mercenaries politely look the other way.",
   "people": [
    [
     "the husband with the topknot",
@@ -1703,7 +1734,8 @@
   "hour": "clear morning, soft golden sun",
   "view": "from the wagon, over the child's shoulder towards the two fathers",
   "others": "Three mercenaries in the background, looking away.",
-  "kind": "birthday"
+  "kind": "birthday",
+  "child": "a one-year-old orc boy with green skin, two tiny tusks and short black hair, in a little fur coat"
  },
  {
   "id": "s9w-ritual",
@@ -1711,7 +1743,7 @@
   "hot": 1,
   "title": "She Pinned Her Wife Down",
   "text": "{A} and her wife {B}, both orcs, wrestled before the god of war to ask him for a child. {A} pinned {B} down three times, and the third time {B} pulled her into a kiss. The god called it a draw, and they went on without him.",
-  "scene": "A dark sand ring at the feet of a stone statue of a war god. The curvier orc wife lies on her back in the sand, stretched out across the whole width, back arched, one knee drawn up, toes dug into the sand. The taller orc wife kneels behind her head and leans far down over her from there, upside down to her, her long back one flowing curve. One hand pins her wife's wrist to the sand. The curvier wife's other hand has slipped free and pulls her down by the neck. Their lips almost touch. The loser smiles in triumph, eyes half closed; the winner is spellbound, lips parted, breathless. Both wear leather breast bands and long slit loincloths, skin gleaming with oil. Two women, each with exactly two arms and two legs.",
+  "scene": "A dark sand ring at the feet of a stone statue of a war god, torchlight on oiled green skin. Two orc wives in their thirties rest mid-match. The curvier one, with wild auburn curls and a gold ring on one tusk, sits leaning back on both hands, legs stretched long to the left, in a laced brown leather bodice and a slit red skirt. The taller, slender one, with a long black braid and a small scar on her chin, kneels close beside her in a fur-trimmed black bandeau and a loincloth skirt, midriff bare, both hands on her own thighs. Faces in profile, lips almost touching: the loser smiles in triumph, the winner is spellbound, breathless. Two women, each with exactly two arms and two legs.",
   "people": [
    [
     "the taller wife",
@@ -1730,7 +1762,7 @@
   ],
   "mood": "teasing, hot, spellbound",
   "hour": "night, low warm torchlight",
-  "view": "from the side, low, close to the sand",
+  "view": "from the side, low, close to the sand, both seen whole",
   "others": "Nobody else is in the picture."
  },
  {
@@ -1768,7 +1800,7 @@
   "hot": 0,
   "title": "Her First Wooden Sword",
   "text": "{A} carved a wooden sword for her daughter's first birthday, and {B} sat {C} on the wagon with it. The little one leaves today, because too many people want to burn our fort down. In her new home time goes by very fast. In a few years she will come back as a grown woman, and she will need a bigger sword.",
-  "scene": "A wooden wagon with soft furs stands ready at the gate of a fort. In the middle sits a one-year-old child, seen from behind, a round little figure in a thick hooded coat and mittens, holding up a small carved wooden sword like a general. The curvier orc wife, in a laced wine-red dress and fur cape, leans over the side of the wagon on the right and steadies the child with both hands, smiling warmly, her head tilted towards the little hood. The taller orc wife, in a fitted green coat, stands on the left, a carving knife in her belt. She salutes the child with one fist on her chest, chin raised, proud, her shoulders squared like a soldier on parade.",
+  "scene": "A wooden wagon with soft furs stands ready at the gate of a fort. In the middle sits a one-year-old child, her laughing face turned to us, a round little orc toddler girl with green skin, two tiny tusks and short, wild auburn curls, in a warm thick coat, trousers and boots, the hood down, holding up a small carved wooden sword like a general. The curvier orc wife, in a laced wine-red dress and fur cape, leans over the side of the wagon on the right and steadies the child with both hands, smiling warmly, her head tilted towards the little head. The taller orc wife, in a fitted green coat, stands on the left, a carving knife in her belt. She salutes the child with one fist on her chest, chin raised, proud, her shoulders squared like a soldier on parade.",
   "people": [
    [
     "the taller wife",
@@ -1789,7 +1821,8 @@
   "hour": "early morning, pale gold light",
   "view": "from behind the child, towards the two mothers",
   "others": "Nobody else is in the picture.",
-  "kind": "birthday"
+  "kind": "birthday",
+  "child": "a one-year-old orc girl with green skin, two tiny tusks and short, wild auburn curls"
  },
  {
   "id": "s10h-ritual",
@@ -1883,7 +1916,7 @@
   "hot": 1,
   "title": "She Climbed a Tree",
   "text": "{A}, a wolfkin, hunted her wife {B}, a catfolk, through the forest under the full moon, to ask for a child. {B} climbed a tree, and came down only when she wanted to be caught. Then {A} bit her softly on the neck, and a great wolf howled.",
-  "scene": "An ancient tree in a dark forest, a huge full moon behind it. A thick, mossy bough slants down from the upper left. The catfolk lies on her back along it, head downwards, stretched out long, one leg drawn up, back arched, one arm hanging, her white hair and her tail flowing down. The wolfkin stretches up to her from the roots at the lower right, on her toes, her slender body one long line, one hand on the bough, the other cradling the catfolk's head, her lips sunk into the side of her neck. The catfolk smiles, eyes half closed, lips parted in a sigh. The wolfkin's eyes are closed in bliss. Both wear long, opaque silk gowns with high slits. Two women, each with exactly two arms and two legs.",
+  "scene": "An ancient tree in a dark forest, a huge full moon behind it. The slender snow leopard wife, with long white hair, sits on a low, mossy bough, leaning back a little, her long legs hanging down. She wears a silver silk slip, opaque, with thin straps, a deep neckline and a high slit. One hand rests on the bough, the other is in her own hair. She smiles, eyes half closed, lips parted. The slender wolf wife, with long dark brown hair, stands close beside her in a laced brown leather bodice and a slit skirt, one arm round her waist, the other hand on the bough, her lips on the side of her neck, eyes closed in bliss. Two women, each with exactly two arms and two legs.",
   "people": [
    [
     "the wolfkin wife",
@@ -2143,7 +2176,7 @@
   "hot": 1,
   "title": "Her Gold Stayed On",
   "text": "{A}, a catfolk, took her wife {B}, a dragonkin, to the temple of the goddess of love, to ask for a child. {B} took off everything but her gold. They made love on the silk cushions all night, and the other worshippers left a gift for them at the door.",
-  "scene": "A dark alcove in the temple of the goddess of love. The dragonkin wife lies thrown back over a high mound of black silk cushions, diagonally from corner to corner: her feet at the lower left, her back arched over the top, her head and long hair hanging back at the upper right, her tail trailing down the cushions. She wears a broad gold collar that covers her breasts, gold bangles, and a long slit skirt of opaque red silk. The catfolk wife kneels beside the mound in a slit gown of white silk, one arm under her wife's waist, the other hand holding her wrist, her lips just above the offered throat. The dragonkin's eyes are half closed, her mouth open, gasping; the catfolk smiles, spellbound, breathing hard. Two women, each with exactly two arms and two legs.",
+  "scene": "A dark alcove in the temple of the goddess of love, lit by warm oil lamps. Two curvy wives in their thirties sit side by side against a high mound of black silk cushions, legs stretched towards us. On the left, the dragonkin, with long red hair, ivory horns and a thick red scaled tail curling over the cushions, wears a gold dancer's top, gold bangles and a low red sash skirt, midriff bare. One hand is in her own hair, one on a cushion. On the right, the leopard catfolk, with long golden hair, wears an opaque white backless gown with a high slit. One hand holds a golden cup, the other rests on her knee. In profile, she smiles, spellbound, lips near her wife's flushed cheek. Two women, each with exactly two arms and two legs.",
   "people": [
    [
     "the catfolk wife",
@@ -2162,7 +2195,7 @@
   ],
   "mood": "opulent, breathless, burning",
   "hour": "night, low amber lamplight glinting on gold",
-  "view": "from the side, slightly low, both whole from head to feet",
+  "view": "from the front, slightly low, both seen whole",
   "others": "Nobody else is in the picture."
  },
  {
@@ -2315,7 +2348,7 @@
   "hot": 1,
   "title": "Tied Together Until Morning",
   "text": "The goddess of fate ties lovers together with a red rope. {A}, an elf, and her wife {B}, a dragonkin, wound it around each other, tighter and tighter, and asked for a child. They could not see or speak, only feel. They were sorry when the sun came up.",
-  "scene": "The dark wooden floor of an open shrine at night. The dragonkin sits at the right, leaning against a thick red pillar, and holds her wife from behind. The tall elf lies back against her, her long body stretched out across the whole picture to the left, back arched, one knee raised, toes pointed. Red silk rope winds around both, binding the elf's waist and shoulders to her wife, and covers the eyes and mouths of both. The elf's head has fallen back on the dragonkin's shoulder, cheeks flushed, throat bared. The dragonkin's cheek rests against hers, one hand on her belly, the other holding the elf's hand tightly. Her tail curves along the floor. The elf wears a long slit white silk gown, the dragonkin a midnight-blue one. Two women, each with exactly two arms and two legs.",
+  "scene": "The dark wooden floor of an open shrine at night. The curvy dragonkin wife, dark blue hair, black horns, sits at the right against a thick red pillar. The slender elf wife, long silver-white hair, leans back against her, legs stretched out to the left, one knee raised, her head resting on her wife's shoulder. Glowing red silk rope winds around both waists; a red band covers the eyes and mouth of each. The dragonkin has one arm around the elf's waist, her other hand on the floor. The elf's hands rest on her own raised knee. Cheeks are flushed. The elf wears a white silk slip gown, deep-necked and slit high, the dragonkin a midnight-blue halter top and slit skirt, all opaque. Her scaled blue tail curves along the floor. Two women, each with exactly two arms and two legs.",
   "people": [
    [
     "the elf wife",
@@ -2334,7 +2367,7 @@
   ],
   "mood": "silent, yearning, intimate",
   "hour": "deep night, silver moonlight and one low lantern",
-  "view": "from the side at floor level, both seen whole from head to feet",
+  "view": "from the side at floor level, both whole from head to feet",
   "others": "Nobody else is in the picture."
  },
  {
@@ -2487,7 +2520,7 @@
   "hot": 1,
   "title": "The Elf Ran Slowly",
   "text": "{A}, an elf, can outrun anybody in a forest. But when her wife {B}, a wolfkin, hunted her under the full moon, to ask for a child, she ran slowly. {B} caught her against a tree and bit her on the neck, and {A} laughed out loud.",
-  "scene": "A dark forest under a full moon, the hunt just ended at the foot of a mighty tree. The elf has sunk back against its slanting, mossy root, half lying, her long legs stretched out to the right, one arm flung up over her head against the bark. The wolfkin has lunged at her from the left, her strong body stretched long and low over the moss, one knee on the ground, the other leg far behind her: one flowing line across the picture. She holds the elf's waist with one hand, the other braced on the root, her lips sunk into the elf's neck, eyes blissfully closed. The elf laughs out loud, head thrown back, breathless, cheeks flushed. The elf wears a long white slit gown, the wolfkin a short, opaque leather tunic. Two women, each with exactly two arms and two legs.",
+  "scene": "A dark forest under a full moon, the hunt just ended at the foot of a mighty tree. The slender elf, with long golden blonde hair and a small green leaf tattoo on one cheek, stands leaning back against the slanting trunk in one long line. She wears a white backless gown, opaque, with a deep neckline and a slit to the thigh. One hand is above her head on the bark, the other holds her skirt. She laughs out loud, breathless, cheeks flushed. The toned husky wife, with shoulder-length black hair, stands at her side in a leather halter top and a low fur sash skirt, midriff bare, one arm round her waist, the other hand on the trunk, her lips on her neck. Two women, each with exactly two arms and two legs.",
   "people": [
    [
     "the elf wife",
@@ -2506,7 +2539,7 @@
   ],
   "mood": "laughing, wild, sensual",
   "hour": "midnight, warm moonlight and fireflies",
-  "view": "from the side, close to the ground, both seen whole from head to feet",
+  "view": "from the front at a slight angle, close to the ground, both seen whole from head to feet",
   "others": "Nobody else is in the picture."
  },
  {
@@ -2631,7 +2664,7 @@
   "hot": 1,
   "title": "The Succubus Forgot to Count",
   "text": "{A}, an elf, and her wife {B}, an orc, paid a succubus for a child with their life force. An elf has a lot of it, and so has an orc. They kissed in her glowing circle all night, and the succubus went home with a stomach ache.",
-  "scene": "A dark hall, a wide glowing violet magic circle on the polished black floor. The two wives lie on their backs in one long line across the whole width, head to head in opposite directions: the elf's legs stretch to the left edge, the orc's to the right. Their heads lie side by side in the middle, each on the other's shoulder, faces turned to each other, lips almost touching, upside down to one another. The elf's hand cups the orc's cheek, the orc's hand is buried in the golden hair. Eyes half closed, cheeks flushed, mouths open, breathless. Their backs arch, one knee of each is drawn up. The elf wears a long slit gown of white silk, the orc one of dark red silk. Golden light streams up from them. Two women, each with exactly two arms and two legs.",
+  "scene": "A dark hall, a wide glowing violet magic circle on a polished black floor. The two curvy wives sit side by side in its centre, shoulders touching, the elf's legs stretched to the left, the orc's to the right, in one long line. Each has one knee raised with a hand on it, and leans on her other hand on the floor. They turn their faces to each other in profile, lips almost touching, eyes half closed, cheeks flushed. The fair elf, with long golden hair, wears a white silk gown with a deep neckline and a high slit. The green-skinned orc, with a loose black braid, wears a dark red lace-trimmed slip and black stockings. Golden light streams up from them. Two women, each with exactly two arms and two legs.",
   "people": [
    [
     "the elf wife",
@@ -2803,7 +2836,7 @@
   "hot": 1,
   "title": "The Rope Chose Them",
   "text": "{A}, an elf, and her wife {B}, a westerner, asked the goddess of fate for a child. Her red rope came alive and wound itself around them, from their eyes down to their ankles. They lay pressed together all night, and it never let go of them before dawn.",
-  "scene": "A dark temple hall with two tall black pillars. Between them the living red rope of fate has woven itself into a great hanging cradle, and in it the two wives lie side by side, stretched out across the whole width, swaying above the floor. The glowing rope winds around them from their eyes down to their ankles and covers the eyes and mouths of both. They lie pressed close, cheek to cheek, backs arched against the pull of the rope. The elf's near arm hangs down loosely, fingers spread; the westerner's hand clasps the elf's waist. Cheeks are flushed, heads tipped back, hair pours down over the edge. Both wear long slit silk gowns, the elf ivory, the westerner deep green. Two women, each with exactly two arms and two legs.",
+  "scene": "A dark temple hall with two tall black pillars. Between them the living red rope of fate has woven itself into a wide hanging cradle. Two curvy wives lie in it side by side on their backs, heads at the left, feet at the right, temples touching. Glowing rope loops lightly around their waists and ankles and covers their eyes and mouths. The elf, strawberry blond hair, rests one hand above her head, the other on her own belly. The westerner, dark brown curls, does the same. Cheeks are flushed, backs softly arched. The elf wears an ivory gown with open sides, the westerner a deep green off-shoulder gown slit to the thigh, both opaque silk. Two women, each with exactly two arms and two legs.",
   "people": [
    [
     "the elf wife",
@@ -2822,7 +2855,7 @@
   ],
   "mood": "spellbound, floating, sensual",
   "hour": "deep night, red glow of the rope, a little moonlight",
-  "view": "from the side and slightly above, both seen whole from head to feet",
+  "view": "from the side and above, both whole from head to feet",
   "others": "Nobody else is in the picture."
  },
  {
@@ -3119,7 +3152,7 @@
   "hot": 1,
   "title": "They Only Had Their Hands",
   "text": "{A}, a westerner, and her wife {B}, a wolfkin, bound themselves together with the red rope of fate, to ask for a child. It covered their eyes and their mouths. {B} could still smell her wife, and {A} could feel her heart beat. Neither slept.",
-  "scene": "A night meadow of red spider lilies. The wolfkin wife lies on her back, stretched out diagonally from the upper left to the lower right, back arched, one arm flung into the flowers above her head. The westerner wife lies crosswise to her, on her side, her body stretched towards the lower left, her head and shoulders on her wife's chest, one ear right above the beating heart, one hand spread beside it. Red silk rope winds around their shoulders and waists, ties their wrists and covers the eyes and mouths of both. The wolfkin's nose is buried in the auburn hair, her other hand holds her wife's head close. Cheeks glow, chests heave. Both wear long slit silk gowns, white and black; lilies hide the rest. Two women, each with exactly two arms and two legs.",
+  "scene": "A night meadow of red spider lilies. The wolfkin wife, long black hair, lies on her back diagonally across the picture, one hand in her own hair, the other among the flowers. The westerner wife, wavy auburn hair, lies on her side close beside her, her cheek on her wife's near shoulder, her face in profile, one hand over her wife's beating heart, the other in the grass. Red silk rope loops once around both waists and covers the eyes and mouths of both. Cheeks glow. The westerner wears a white backless silk gown, the wolfkin a black laced bodice and a long slit skirt, all opaque. Two women, each with exactly two arms and two legs.",
   "people": [
    [
     "the westerner wife",
@@ -3138,7 +3171,7 @@
   ],
   "mood": "listening, feverish, tender",
   "hour": "deep night, full moon, the rope glowing faintly red",
-  "view": "from high above at an angle, both seen whole from head to feet",
+  "view": "from high above at an angle, both whole from head to feet",
   "others": "Nobody else is in the picture."
  },
  {
@@ -3291,7 +3324,7 @@
   "hot": 1,
   "title": "She Read the Whole Contract",
   "text": "{A}, a westerner, read the whole contract of the succubus, all nine pages. Her wife {B}, a dragonkin, had already undressed. The price for a child was some of their life force. They paid it in the glowing circle, all night long, and with pleasure.",
-  "scene": "A high dark chamber with a glowing crimson magic circle on the floor. Its magic has lifted the two wives into the air, and they float weightless above it, stretched out diagonally from the lower left to the upper right. The tall dragonkin leans far back, body arched in one long line, arms trailing above her head, long hair streaming down, eyes closed, mouth open in a sigh. The westerner floats close at her side, both arms around her waist, her lips just above her wife's throat, cheeks flushed, eyes half closed, smiling, out of breath. Long slit silk gowns, wine-red on the westerner and black on the dragonkin, stream around them like smoke. A few blank sheets of parchment whirl far below. Golden light flows from their hearts. Two women, each with exactly two arms and two legs.",
+  "scene": "A high dark chamber with a glowing crimson magic circle on the floor. Its magic has lifted two wives into the air, where they float side by side in one long diagonal. The slender dragonkin, with black hair, silver horns and a violet tail, leans back in a backless black silk gown with a high slit, one hand in her own hair, the other stretched out to the side, eyes closed, lips parted. The curvy westerner, with wavy chestnut hair, wears a wine-red laced bodice and a slit skirt. One arm is round her wife's waist, the other hand holds her own skirt. She smiles in profile, cheeks flushed. Golden light flows from their hearts, blank parchment whirls below. Two women, each with exactly two arms and two legs.",
   "people": [
    [
     "the westerner wife",
@@ -3463,7 +3496,7 @@
   "hot": 1,
   "title": "She Drank the God Under the Table",
   "text": "{A}, a northerner, and her wife {B}, a wolfkin, asked the god of debauchery for a child at his feast. They kissed, danced and poured wine over each other all night. At sunrise he lay under the table, and the two of them were still dancing on it.",
-  "scene": "A long feast table in a dark vineyard hall at the end of the night. On it the two tall wives still dance, close and slow. The northerner stands with one foot forward and holds the fox wife, who leans far back over her arm in one long curve, from her pointed toe over her arched back to the copper hair that sweeps the table. One hand of the northerner supports her back, the other holds her hand stretched out wide. Her lips hover just above the fox's throat, eyes half closed, breath quick. The fox's head hangs back, muzzle open, panting, laughing, spellbound. Both wear long slit gowns of opaque silk, dark red and midnight blue, wet with wine and clinging. Under the table the god of debauchery sleeps among empty jugs. Two women, each with exactly two arms and two legs.",
+  "scene": "A dark vineyard hall at sunrise, a long feast table among the barrels. Two wives dance on it side by side, hips swaying in one long curve. The slender northerner, with a pale blonde braid, wears a dark red silk dress, opaque, wet with wine and clinging, slit to the thigh. One arm is round her wife's waist, the other hand lifts a wine cup. The red fox wife, with long copper hair, wears a midnight-blue dancer's top and a low golden sash skirt, her midriff bare. She leans back a little, one hand in her own hair, one on her sash, muzzle open, laughing, spellbound. Under the table the god of debauchery sleeps among empty jugs. Two women, each with exactly two arms and two legs.",
   "people": [
    [
     "the northerner wife",
@@ -3482,7 +3515,7 @@
   ],
   "mood": "dizzy, triumphant, sensual",
   "hour": "sunrise, the first red light and dying candles",
-  "view": "from the side, slightly below the tabletop",
+  "view": "from the front, slightly below the tabletop, both seen whole from head to feet",
   "others": "The god of debauchery, curly-haired, in a wine-red robe, asleep under the table in shadow."
  },
  {
@@ -3779,7 +3812,7 @@
   "hot": 1,
   "title": "She Slept in the Petals",
   "text": "{A}, a westerner, took her wife {B}, a catfolk, to the enchanted castle, to ask for a child. The bed was covered with rose petals. {B} rolled in them like a kitten, and then she pulled {A} down to her. Nobody saw them again until noon.",
-  "scene": "A wide, low bed in a dark castle room, covered with pink rose petals. The catfolk wife lies on her back, stretched diagonally from the lower left corner, back arched like a rolling kitten, toes pointed, tail curled through the petals. With both hands she pulls her human wife down by the hands. The human wife tumbles in from the upper right, caught in mid-fall, her long toned body stretched out in the air, about to land beside her. Petals burst up around them in a great cloud. The human wife laughs breathlessly, mouth open, cheeks red. The catfolk wife looks up at her with half-closed, hungry eyes and parted lips. The catfolk wife wears a long slit gown of violet silk, the human wife a short white silk tunic and silk trousers. Two women, each with exactly two arms and two legs.",
+  "scene": "A wide, low bed in a dark castle room, covered with pink rose petals. The curvy catfolk wife, with long white hair, snow leopard ears and a spotted tail, lies on her back in one long diagonal from the lower left, back gently arched, one hand in her own hair. She wears a violet silk bandeau trimmed with white fur and a low slit skirt, midriff bare. Her toned human wife, with a brown ponytail and freckles, sits beside her at the right in a short white nightdress trimmed with lace, leaning on one hand. Their other hands are clasped between them, the catfolk tugging playfully. The human laughs, cheeks red; the catfolk gazes up with half-closed, hungry eyes. Petals whirl around them. Two women, each with exactly two arms and two legs.",
   "people": [
    [
     "the human wife",
@@ -3951,7 +3984,7 @@
   "hot": 1,
   "title": "The Flask Filled in One Night",
   "text": "An alchemist gave {A}, a westerner, and her wife {B}, an easterner, a magic flask to put beside their bed. It fills with light when two people love each other, and a full one gives a child. It usually takes three nights. They needed one.",
-  "scene": "A wide dark bed of midnight-blue silk, seen from straight above. The two wives lie on their backs head to head in opposite directions, so that they form one long flowing line from the lower left corner to the upper right. Their cheeks touch in the middle, brown and black hair flowing together. Each reaches one arm back and lays her hand on the other's face; the other arms lie flung wide on the silk. They are exhausted and happy: eyes half closed, lips parted and panting, cheeks flushed. The westerner arches her back with one knee up; the easterner's long legs are stretched out. Both wear long slit silk gowns, rose and ivory. Beside their heads a round crystal flask blazes with rosy light, full to the brim. Two women, each with exactly two arms and two legs.",
+  "scene": "A wide dark bed of midnight-blue silk. The two wives lie on their backs side by side, one long diagonal from their feet at the lower left to their heads at the upper right, temples touching, faces up towards us. The curvy westerner has wavy brown hair and a rose silk slip with thin straps and a deep neckline; one knee is raised, one hand in her own hair. The slender easterner has straight black hair with a fringe and a short ivory nightdress trimmed with opaque lace; her outer hand rests on the sheet. Their inner hands are clasped between them. Eyes half closed, lips parted, cheeks flushed, exhausted and happy. Above their heads a round crystal flask blazes with rosy light, full to the brim. Two women, each with exactly two arms and two legs.",
   "people": [
    [
     "the westerner wife",
@@ -4123,7 +4156,7 @@
   "hot": 1,
   "title": "The Orc in the Rose Bed",
   "text": "{B}, an orc, thought that a bed of roses was silly. Then her wife {A}, a westerner, lay down on it in the candlelight of the enchanted castle. They asked the castle for a child, and {B} now thinks that every bed should have roses.",
-  "scene": "A wide four-poster bed in the dark castle, strewn with white and red roses. Both wives lie on their sides facing us, stretched out across the whole width, heads on the left, feet on the right. The tall, willowy orc wife lies behind, her long body curved round her human wife like a bow, one arm round her waist, her lips sunk into the curve of her neck, eyes closed in bliss. The human wife leans back into her, throat offered, mouth open in a gasp of pleasure with a little pain, eyelids heavy. One hand holds the orc's hand at her waist, the other crushes a red rose on the sheet. The human wife wears a slit gown of ivory silk, the orc wife one of black silk; petals cover their feet. Two women, each with exactly two arms and two legs.",
+  "scene": "A wide four-poster bed in a dark castle, strewn with white and red roses, in warm candlelight. Both wives lie on their sides facing us, heads on the left, feet on the right. The tall, slender green-skinned orc, with very long black hair and gold rings on her tusks, lies behind, propped on one elbow, one arm round her wife's waist. She wears a black satin corset and a slit black skirt. The fair, freckled human, with short tousled brown hair, leans back against her in a short ivory silk slip, white stockings and a red garter ribbon. One hand holds a red rose, the other rests on the sheet. The orc's lips brush her shoulder; both have blissful, heavy-lidded eyes. Two women, each with exactly two arms and two legs.",
   "people": [
    [
     "the human wife",
@@ -4209,7 +4242,7 @@
   "hot": 1,
   "title": "The Elf Was Never Cold",
   "text": "{A}, an elf, feels the cold. But his husband {B}, a northerner, held him all night in the old gods' hot spring, with snow falling on their bare shoulders. They asked for a child, and in the morning the water was glowing.",
-  "scene": "A hot spring between tall old standing stones, snow falling thickly. On the right the northerner husband leans against a boulder in the shallow water and holds the huge elf from behind, both burly arms around his belly. The elf leans back into him, his massive body stretched out to the left across the picture, heels resting on a stone at the far side. He has reached both arms up and back around his husband's neck, chest lifted, head rolled to the side, eyes closed, mouth open in a long steaming breath. The northerner lays his cheek against his temple and smiles, eyes heavy. Snowflakes melt on their wet shoulders. Both wear dark linen loincloths, and foam and steam drift over their hips. Two men, each with exactly two arms and two legs.",
+  "scene": "A hot spring between tall old standing stones, snow falling thickly. Two big, burly husbands sit inside it in water to the waist. The water is milky and glowing and hides everything below its surface. The northerner, with short sandy hair and a big braided blond beard, sits behind, leaning on a boulder, one arm round the elf's chest, the other hand on the boulder. The elf, with long dark brown hair and a gold ring in one pointed ear, leans back against him in a long slanting line, one hand on his own belly, the other on a flat stone, eyes closed, breath steaming. The northerner smiles, his cheek at the elf's temple. Snowflakes melt on their bare shoulders. Two men, each with exactly two arms and two legs.",
   "people": [
    [
     "the elf husband",
@@ -4228,7 +4261,7 @@
   ],
   "mood": "warm, heavy, blissful",
   "hour": "midnight, golden glow from the water, blue snow light",
-  "view": "from the side, just above the water, both seen from head to feet",
+  "view": "from the side at a slight angle, just above the water, both seen from the waist up",
   "others": "Nobody else is in the picture."
  },
  {
@@ -4295,7 +4328,7 @@
   "hot": 1,
   "title": "Warm Inside the Tree",
   "text": "{A}, an elf, and her wife {B}, a northerner, crept into the sacred tree in only their underwear, to ask it for a child. There was hardly room for two, so {B} lay half on top of {A}. Neither minded. At dawn the tree had a new bud.",
-  "scene": "A narrow hollow inside the sacred tree, hardly room for two. The elf wife leans back in the curve of a great root on the left, half sitting, her legs stretched out on the moss towards us. The northerner wife has dropped backwards crosswise over her lap, face up, her back arched, one long line from her loose braid on the left to her toes braced against the wood on the right. The elf holds her with one arm under her shoulders, the other hand flat on her waist, her lips just above her throat, eyes dark and spellbound. The northerner laughs breathlessly, head thrown back, cheeks red, one hand in the elf's curls. Both wear short opaque linen shifts. Glowing leaves drift around them. Two women, each with exactly two arms and two legs.",
+  "scene": "A narrow hollow inside the sacred tree, hardly room for two. Two curvy wives sit close side by side on the moss against a great curved root, legs stretched out towards us. The elf, chestnut curls, a gold ring in one ear, sits at the left, one arm around her wife's shoulders, her other hand on her own knee, her eyes dark and spellbound. The northerner, freckled, in a loose wheat-blonde braid, leans against her, laughing breathlessly, cheeks red, one hand on her own braid, the other on the moss. The elf wears a leaf-green laced bodice and short slit skirt, the northerner a short cream chemise, stockings and a garter ribbon, all opaque. Glowing leaves drift around them. Two women, each with exactly two arms and two legs.",
   "people": [
    [
     "the elf wife",
@@ -4314,7 +4347,7 @@
   ],
   "mood": "breathless, playful, hot",
   "hour": "midnight, low honey-coloured glow from the living wood",
-  "view": "from the front, low and close to the moss, both seen from head to feet",
+  "view": "from the front, low and close to the moss, both whole from head to feet",
   "others": "Nobody else is in the picture."
  },
  {
@@ -4467,7 +4500,7 @@
   "hot": 1,
   "title": "Steam Over the Mountain",
   "text": "{A}, a northerner, and her wife {B}, a dragonkin, sat in the old gods' hot spring all night, skin to skin, to ask for a child. We saw the steam from our walls. At sunrise the water was glowing, and {B} said that she wants such a bath at home.",
-  "scene": "A mountain hot spring at night, its steam rising as one giant glowing spiral to the stars. On a smooth stone ledge just under the water the two wives lie side by side, stretched diagonally from corner to corner. The northerner wife lies on her back, body arched, one arm stretched out above her wet hair, panting, eyes closed, cheeks burning. The dragonkin wife lies on her side behind her, propped on one elbow, her forehead against her wife's temple, her free hand spread on her ribs, lips parted, golden eyes spellbound. Her great emerald tail sweeps in a wide arc through the water in front of them and hides their knees. Both wear opaque wet silk tunics, white and crimson. Two women, each with exactly two arms and two legs.",
+  "scene": "A mountain hot spring at night, its steam rising as one giant glowing spiral to the stars. Two voluptuous wives recline side by side inside it on a sloping ledge, in water up to the chest. The water is milky and glowing and hides everything below its surface. The northerner, with wavy golden-blonde hair and a beauty mark above her lip, rests one hand in her own hair and one on the stone, eyes closed, cheeks burning. The dragonkin, with black hair and ivory horns, has one arm round her shoulders, the other hand on a rock, and gazes at her in profile, golden eyes spellbound. Her emerald tail curves out of the water. Opaque silk bandeaus, white and crimson, show at the waterline. Two women, each with exactly two arms and two legs.",
   "people": [
    [
     "the northerner wife",
@@ -4486,7 +4519,7 @@
   ],
   "mood": "sultry, molten, majestic",
   "hour": "deep night, the water glowing like embers, starlight above",
-  "view": "from above at a slant, both seen from head to feet with the steam rising behind them",
+  "view": "from above at a slant, both seen from the chest up, the steam spiral rising behind them",
   "others": "Nobody else is in the picture."
  },
  {
@@ -4639,7 +4672,7 @@
   "hot": 1,
   "title": "The Dragon God Lit the Candles",
   "text": "{A}, an easterner, and her wife {B}, a dragonkin, came to the dragon god with gold chains around their bare hips, and asked him for a child. He took the gold, and then he gently lit a hundred candles for them and looked the other way.",
-  "scene": "A dark temple pool ringed by a hundred small candles, steam over black water. The easterner wife lies stretched out on her back along the low stone edge, across the whole width, her waist arched, one arm trailing in the water, her feet pointing to the right. The dragonkin wife rises from the pool beside her, in water to the hips, leaning over her, one hand under her back, the other holding her hand, her lips sunk into her wife's shoulder. The easterner's eyes are closed, her mouth open, gasping, cheeks flushed; the dragonkin's eyes glow, half shut. Both wear opaque wet tunics of dark red silk, with gold chains around the hips. Far behind, the huge golden dragon god politely turns his head away. Two women, each with exactly two arms and two legs.",
+  "scene": "A dark temple pool ringed by a hundred small candles, steam over black water. Two wives in their thirties sit in the pool on a sunken step, the water up to their waists and hiding everything below. The thick dragonkin, with long violet hair, silver horns and a violet tail curving out of the water, wears a laced black bodice. The curvy easterner, black hair in a loose bun, a beauty mark under her left eye, leans back against her in a clinging, opaque dark red silk dress with a deep neckline and gold chains. The dragonkin's one arm circles her waist; their other hands rest on the water. Eyes half closed, lips parted, both glow. Behind, the huge golden dragon god politely looks away. Two women, each with exactly two arms and two legs.",
   "people": [
    [
     "the easterner wife",
@@ -4658,7 +4691,7 @@
   ],
   "mood": "steamy, intimate, enchanted",
   "hour": "night, a hundred low candle flames",
-  "view": "from across the water, just above its surface, both figures seen in full length",
+  "view": "from across the pool, just above the water, both facing us",
   "others": "The huge golden dragon god in the dark background, his head turned away."
  },
  {
@@ -4811,7 +4844,7 @@
   "hot": 1,
   "title": "She Howled at Her Wife",
   "text": "{A}, an easterner, undressed slowly in the moonlight of the bamboo forest, because the moon only blesses lovers. They wanted to ask it for a child. Her wife {B}, a wolfkin, forgot the prayer and howled. The moon did not mind, and one bamboo began to shine.",
-  "scene": "A moonlit clearing in a dark bamboo forest, one bamboo beginning to shine behind. The wolfkin wife sits on the moss and leans far back on one arm, legs stretched out towards us, throat bared to the huge full moon, eyes closed, howling with all her breath. The human wife lies on her back crosswise over her lap, her body one long flowing curve across the picture, arms stretched out above her head, black hair spilling over the moss, one foot pointed, the other knee raised. She laughs breathlessly, cheeks flushed, eyes shining. The wolfkin wife's free hand holds her firmly round the waist. The human wife wears a long slit gown of red silk, slipped off her shoulders but closed over her breasts; the wolfkin wife wears a dark blue one. Two women, each with exactly two arms and two legs.",
+  "scene": "A moonlit clearing in a dark bamboo forest, one bamboo shining gold behind two wives in their thirties. The curvy wolfkin, silver-haired with wolf ears, sits on the moss, face in profile, lifted to the huge full moon, eyes closed, howling. She wears a fur-trimmed dark blue bandeau and a loincloth skirt. The curvy eastern wife, black-haired, a red flower behind one ear, leans back against her, legs stretched long to the right, laughing breathlessly, cheeks flushed. She wears an opaque red silk slip with thin straps and a deep neckline. The wolfkin's one arm holds her waist, her other hand rests on the moss. The eastern wife has one hand in her own hair, one on her own knee. Two women, each with exactly two arms and two legs.",
   "people": [
    [
     "the human wife",
@@ -4830,7 +4863,7 @@
   ],
   "mood": "wild, joyful, sensual",
   "hour": "night, bright silver moonlight",
-  "view": "from the front, low over the moss",
+  "view": "from the front, low over the moss, both seen whole",
   "others": "Nobody else is in the picture."
  },
  {
@@ -4983,7 +5016,7 @@
   "hot": 1,
   "title": "She Was Jealous of the Mirror",
   "text": "{A}, a southerner, and her wife {B}, a catfolk, undressed and kissed in front of a magic mirror, to ask it for a child. {B} could not stop looking at the beautiful cat in the glass. So {A} turned her around and kissed her until she forgot the mirror.",
-  "scene": "The two wives lie on their sides face to face along a wide, low divan of dark red velvet, stretched out across the whole picture, their feet at the right end. Behind them stands a great silver magic mirror, and in it one sees only the catfolk's back and her long white hair. The southerner wife has turned her wife away from the glass: one hand holds her cheek, the other lies firmly on her waist. Their foreheads touch, their lips are a breath apart. The southerner smiles, jealous and triumphant. The catfolk has forgotten the mirror: eyes closed, lips parted, cheeks flushed, one hand clutching her wife's shoulder. Both wear long, slit silk gowns, crimson and midnight blue. Two women, each with exactly two arms and two legs.",
+  "scene": "A wide, low divan of dark red velvet before a great silver magic mirror, which shows only the snow leopard's bare back and long white hair. Two wives sit side by side on the divan, turned away from the glass, legs stretched out to the right. The thick southerner, with wavy black hair and a beauty spot by her mouth, wears a crimson lace-trimmed nightdress, opaque, with dark stockings and a garter ribbon. One arm is round her wife's waist, the other hand on the cushion. She smiles in profile, jealous and triumphant, her lips at her wife's cheek. The toned snow leopard wears a midnight-blue backless silk gown, one hand in her own hair, one on her knee, eyes closed, lips parted. Two women, each with exactly two arms and two legs.",
   "people": [
    [
     "the southerner wife",
@@ -5002,7 +5035,7 @@
   ],
   "mood": "jealous, melting, sensual",
   "hour": "night, a few low candles and a silver gleam from the mirror",
-  "view": "straight from the side at the height of the divan, both whole from head to feet",
+  "view": "from the front at the height of the divan, both seen whole from head to feet, the mirror behind them",
   "others": "Nobody else is in the picture, only the catfolk's reflection from behind."
  },
  {
@@ -5155,7 +5188,7 @@
   "hot": 1,
   "title": "The Waves Held Them",
   "text": "{A}, a southerner, and her wife {B}, a dragonkin, swam to the statue of the sea goddess at night and asked her for a child. They kissed in the warm waves until they forgot to swim. The sea held them up by itself until the sun rose.",
-  "scene": "Under water in a clear, warm night sea that glows turquoise and gold. The two wives drift weightless, in one long line diagonally from the lower left to the upper right. The dragonkin floats behind her wife and holds her around the waist with both arms, her long tail sweeping down to the lower corner. The southerner leans back into her, back arched, legs stretched long, one hand reaching behind to the dragonkin's neck. Cheek rests against cheek, eyes closed, lips parted, silver bubbles rising from their breath, both faces spellbound. They wear long, opaque gowns with high slits, floating around them like petals. Behind them stands the sunken base of the sea goddess's statue. Two women, each with exactly two arms and two legs.",
+  "scene": "Under water in a clear, warm night sea glowing turquoise and gold. Two wives in their thirties drift in one long diagonal, heads at the upper right. The thick dragonkin, with long white hair, ivory horns and a blue scaled tail sweeping down, floats behind in a backless, opaque deep blue gown. The thick southerner, brown-skinned, with many thin black braids and a fine line tattoo on one arm, leans back against her in a gold dancer's top and a low orange sash skirt, midriff bare. The dragonkin's one arm circles her waist, her other hand open in the water. The southerner's arms drift loosely at her sides. Cheek to cheek, eyes closed, spellbound, silver bubbles rising. Behind stands the sunken statue's base. Two women, each with exactly two arms and two legs.",
   "people": [
    [
     "the southerner wife",
@@ -5327,7 +5360,7 @@
   "hot": 1,
   "title": "We All Heard the Flask",
   "text": "A magic flask stood beside the bed of {A}, a southerner, and her wife {B}, a wolfkin. Love fills it with light, and then it gives a child. It sings when it is nearly full. We all heard it sing for three nights, and nobody slept much.",
-  "scene": "A low bed with dark violet sheets. The southerner wife sits at the left, leaning against the cushions, and holds her wife from behind. The wolfkin wife leans far back into her arms, her long slender body stretched diagonally across the bed to the lower right corner, back arched, one knee up, toes pointed. One arm of the southerner lies around her waist, the other hand holds her chin. The southerner's lips are sunk into the side of her neck, eyes closed, smiling. The wolfkin throws her head back on her wife's shoulder and howls softly at the ceiling, eyes shut, cheeks flushed, one hand gripping the sheet. Both wear long slit gowns with broad gold collars. A flask beside them sends out rings of blue light. Two women, each with exactly two arms and two legs.",
+  "scene": "A low bed with dark violet sheets. The toned, brown-skinned southerner, with a long black braid and a gold nose ring, sits at the left against cushions. She wears a gold dancer's top and a low crimson sash skirt, midriff bare. The slender, pale wolfkin, with silver hair, wolf ears and tail, leans back against her, legs stretched to the lower right, one knee up. She wears a backless midnight-blue silk gown, slit high. The southerner has one arm round her waist, the other hand on a cushion, and smiles against her neck, in profile. The wolfkin rests her head on her wife's shoulder and howls softly, eyes shut, both hands on the sheet. A flask beside them sends out rings of blue light. Two women, each with exactly two arms and two legs.",
   "people": [
    [
     "the southerner wife",
@@ -5499,7 +5532,7 @@
   "hot": 1,
   "title": "Moonlight on Bare Skin",
   "text": "{A}, an elf, and her wife {B}, an easterner, let their robes fall in the bamboo forest, under the full moon. It blesses only lovers, and it took its time to look at them. They asked for a child, and by dawn one bamboo was shining.",
-  "scene": "One broad beam of moonlight falls into a dark bamboo forest, onto a bed of fallen leaves and spread silk. The two wives lie on their sides face to face, stretched out across the whole width, heads at the left, feet at the right. Their foreheads touch, their lips are a breath apart. The elf wife, at the back, holds her wife's cheek with one hand. The human wife, seen from behind, curves her back like a bow and rests one hand on the elf's waist. The elf's eyes are half closed, her mouth is open, her breath a small cloud in the cool air; the human wife, her face in profile, smiles, spellbound. Each is wrapped from the chest to the knees in her own silk robe, silver and plum; shoulders and feet shine in the moonlight. Two women, each with exactly two arms and two legs.",
+  "scene": "One broad beam of moonlight falls into a dark bamboo forest, where a single bamboo glows softly. Two wives in their thirties sit close, side by side, on silk spread over fallen leaves, their backs to us, legs curled to the outer sides. On the left, the voluptuous elf with very long pale blonde hair swept forward wears a backless silver gown, her bare back one long curve. On the right, the curvy eastern wife, black hair in a loose bun with a silver hairpin, wears an opaque plum nightdress trimmed with lace, one strap slipped. Their faces meet in profile, lips a breath apart, spellbound. The elf leans on one hand, the other in her lap; her wife's hands rest on the silk. Two women, each with exactly two arms and two legs.",
   "people": [
    [
     "the elf wife",
@@ -5518,7 +5551,7 @@
   ],
   "mood": "slow, silvery, spellbound",
   "hour": "night, one bright moonbeam in darkness",
-  "view": "from ground level, across their whole length",
+  "view": "from behind, at sitting height, both seen whole against the moonbeam",
   "others": "Nobody else is in the picture."
  },
  {
@@ -5671,7 +5704,7 @@
   "hot": 1,
   "title": "The Goddess Kept Her Comb",
   "text": "{A}, an elf, and her wife {B}, a southerner, asked the sea goddess for a child. They lay in each other's arms at the feet of her statue, and the tide took everything they had taken off. Today the statue wears {A}'s comb in her stone hair.",
-  "scene": "Night at the broad stone base of the sea goddess's statue, waves breaking around it. The elf lies on her back along the wet stone, stretched out across the picture, back arched, head hanging back over the edge, her long hair falling to the water, one arm trailing down. The southerner rises out of the surf beside her head, her body stretched in a long diagonal, hips and legs in clear shallow water and foam. She cradles the elf's neck in one hand, braces the other on the stone, her lips just above the elf's throat. The elf gasps, eyes closed, mouth open; the southerner gazes at her, spellbound, breathing hard. Both wear wet, opaque, long slit gowns. An ivory comb gleams in the statue's stone hair. Two women, each with exactly two arms and two legs.",
+  "scene": "Night at the broad stone base of the sea goddess's statue, waves breaking around it. A curvy elf in her thirties, with long silver hair and a small blue earring, reclines on her side along the wet stone, propped on one elbow, legs stretched long to the right, her other hand on her own hip. She wears a clinging, opaque pale green gown with thin straps and a high slit. Her wife, a thick Mediterranean southerner with long dark brown curls and freckled shoulders, sits in the shallow surf below, leaning back against the stone in a laced crimson bodice and wet slit skirt, both hands in the foam. Their faces meet in profile, lips close, breathless. An ivory comb gleams in the statue's hair. Two women, each with exactly two arms and two legs.",
   "people": [
    [
     "the elf wife",
@@ -5690,7 +5723,7 @@
   ],
   "mood": "yearning, hot, mystical",
   "hour": "night, low moon and two warm oil lamps",
-  "view": "from the side, just above the waves, both seen whole from head to feet",
+  "view": "from the front, just above the waves, both seen whole",
   "others": "Nobody else is in the picture, only the stone statue."
  },
  {
@@ -5959,7 +5992,7 @@
   "hot": 1,
   "title": "She Brought a Towel",
   "text": "{B}, an easterner, came to the old gods' hot spring with two towels and a teapot. Her wife {A}, a northerner, pulled her in with everything on. They undressed in the water, asked the gods for a child, and stayed until sunrise.",
-  "scene": "The glowing hot spring in the snow, at the moment of the splash. The easterner wife falls backwards from the snowy rim into the water, her body one long arched diagonal from her feet in the upper right to her loosened black hair in the lower left. Her long slit crimson silk gown billows around her legs, one arm is flung wide, the other hand clutches her wife's shoulder. The northerner wife leans back in the water below and catches her with both arms around her waist, her cheek against her neck, in an opaque wet white tunic. Both laugh breathlessly, mouths open, eyes shining, cheeks hot. Two towels and a teapot fly through the air among golden drops. Two women, each with exactly two arms and two legs.",
+  "scene": "A glowing hot spring in the snow at sunrise, golden drops still in the air after a splash. Two voluptuous wives sit inside it in water up to the chest. The water is milky and hides everything below its surface. The easterner, with loosened wet black hair, a jade hairpin and a beauty mark under her right eye, leans back against her wife, one hand on her own collarbone, the other on the snowy rim. The northerner, with two thick blonde braids and a small scar on her chin, sits behind her, one arm round her shoulders, the other hand holding a teapot. Opaque bandeaus, crimson and white, show at the waterline. Both laugh, cheeks hot. Two towels lie in the snow. Two women, each with exactly two arms and two legs.",
   "people": [
    [
     "the northerner wife",
@@ -5978,7 +6011,7 @@
   ],
   "mood": "exuberant, hot, breathless",
   "hour": "night, golden glow from the water, soft snowfall",
-  "view": "from the side, low over the water, both seen from head to feet",
+  "view": "from the side at a slight angle, low over the water, both seen from the chest up",
   "others": "Nobody else is in the picture."
  },
  {
@@ -6103,7 +6136,7 @@
   "hot": 1,
   "title": "The Crane Stole Their Clothes",
   "text": "{A}, a northerner, and her wife {B}, a southerner, made love in the reeds by the river, and asked the white crane for a child. It flew off with their clothes. They walked home in nothing but reeds, and {B} waved to everybody on the road.",
-  "scene": "A moonlit river bank among tall dark reeds. The northern wife reclines on the sloping moss at the upper left. The southern wife leans back into her arms, and their two curvy bodies run in one long diagonal down to the lower right, where their feet lie in the glittering shallow water. The northern wife holds her from behind, both hands on her waist, lips just above her wet shoulder, eyes closed. The southern wife arches her back, head resting on her wife's shoulder, panting and laughing, and waves one arm lazily at the white crane, which flies off with two dresses in its beak. Both wear short, opaque wet linen shifts, with reed leaves across their hips. Two women, each with exactly two arms and two legs.",
+  "scene": "A moonlit river bank among tall dark reeds. The curvy, fair northern wife, with long golden waves and freckles, reclines on sloping moss at the upper left. Her curvy, olive-skinned southern wife, with dark brown curls, leans back against her, and their legs run in one long diagonal to the glittering shallows at the lower right. The northerner has one arm round her waist, the other hand on the moss, eyes closed, cheek against her wife's hair. The southerner laughs breathlessly, one hand on her own knee, and waves the other at a white crane flying off with two dresses. The northerner wears a clinging wet cream linen slip, the southerner a bandeau and low skirt of woven green reeds. Two women, each with exactly two arms and two legs.",
   "people": [
    [
     "the northern wife",
@@ -6275,7 +6308,7 @@
   "hot": 1,
   "title": "They Fogged Up the Mirror",
   "text": "{A}, a northerner, and her wife {B}, a catfolk, kissed in front of a magic mirror, to ask it for a child. Soon the glass was so fogged up that they saw nothing. But somebody on the other side was still kissing. They could hear it.",
-  "scene": "A dark stone bath full of steam, a tall magic mirror rising behind the water, its glass quite fogged up. The northerner wife floats on her back across the picture, her long body stretched out at the surface, back arched, one knee out of the water, blonde hair spread wide, one arm trailing. The catfolk wife sits on the bath steps at the left, half in the water, legs stretched out along the step, and holds her wife's head and shoulders in both arms, her lips just above the other's brow. The northerner's eyes are closed, her mouth open, her breath a small cloud. The catfolk pants softly, cheeks glowing. Both wear opaque wet white tunics, with foam and petals around them. In the fog of the glass, two blurred shadows embrace. Two women, each with exactly two arms and two legs.",
+  "scene": "A dark stone bath full of steam, a tall magic mirror behind it, its glass fogged up. Both wives are in the water. The tiger catfolk wife, long orange hair, sits at the left, one arm around her wife's waist, her other hand on the stone step. The freckled blonde northerner leans back against her, legs stretched out to the right just under the surface, one hand in her own hair, the other on the water. Eyes half closed, lips parted, cheeks glowing. The northerner wears a clinging wet ice-blue silk slip, the catfolk a wet amber halter dress, both opaque. In the fogged glass two blurred shadows kiss. Two women, each with exactly two arms and two legs.",
   "people": [
    [
     "the northerner wife",
@@ -6294,7 +6327,7 @@
   ],
   "mood": "steamy, dreamy, sensual",
   "hour": "late night, amber lamps glowing through steam",
-  "view": "from a raised place at the side of the bath, both whole from head to feet",
+  "view": "from the front, slightly raised, both whole from head to feet, the mirror behind them",
   "others": "Only two blurred shadows in the fogged mirror."
  },
  {
@@ -6447,7 +6480,7 @@
   "hot": 1,
   "title": "The Orc in the Ball Gown",
   "text": "The first prize in the fairy queen's dancing competition was a child. {A}, a northerner, and her wife {B}, an orc, wore gowns up to their chins. {B} stepped on no toes, and held {A} so close that the whole hall sighed. They won.",
-  "scene": "The last, held moment of a slow dance in a fairy hall of living trees hung with lanterns. The orc wife stands firm with one knee bent and has dipped the northerner wife low over her strong arm. The northerner leans back in one long line across the picture, from her outstretched foot on the left to her ponytail hanging down on the right, her throat arched, eyes half closed, lips parted, breathless. One of her hands holds the orc's neck, the other trails down to the floor. The orc's other hand lies on her waist; she bends over her, lips just above the high collar, spellbound, breathing hard. Both wear clinging silk gowns with collars buttoned up to the chin and slits up to the thigh, emerald for the orc, ice blue for the northerner. White petals drift over the dark floor. Two women, each with exactly two arms and two legs.",
+  "scene": "The last, held moment of a slow dance in a fairy hall of living trees hung with lanterns. The toned green-skinned orc wife, with a thick black braid, stands at the right, one knee bent, and dips her fair northern wife back over one strong arm. Her other hand rests on her own hip. The northerner leans back in one long line, blonde ponytail hanging, one leg stretched to the left, one hand on her own collarbone, the other trailing towards the floor. Both faces are in profile, spellbound, lips parted. The orc wears an emerald backless gown with a high collar, the northerner an ice-blue high-collared gown with bare shoulders and a thigh slit. White petals drift down. Two women, each with exactly two arms and two legs.",
   "people": [
    [
     "the northerner wife",
@@ -6619,7 +6652,7 @@
   "hot": 1,
   "title": "One Dance Was Enough",
   "text": "{A}, a westerner, and her wife {B}, a southerner, wanted the first prize in the fairy queen's dancing competition: a child. They danced one slow dance, in dresses buttoned up to the chin, and never looked away from each other. The fairy queen needed no second one.",
-  "scene": "A dark floor of still, ankle-deep water under the moon, in a ring of night-blooming white flowers. The two tall wives dance very slowly in the right third of the picture, standing face to face, hip to hip, foreheads touching. Each looks deep into the other's eyes, spellbound, lips parted, breath mingling. The westerner has one hand low on the southerner's back; the southerner leans back a little in that hold and lays her palm on her wife's cheek. Their free hands are laced together, stretched far out to the left in one long line. They wear narrow satin gowns buttoned up to the chin, slit to the thigh, pearl white for the westerner, dark crimson for the southerner; the long trains sweep across the whole water, which mirrors them. Two women, each with exactly two arms and two legs.",
+  "scene": "A dark floor of still, ankle-deep water under the moon, ringed by night-blooming white flowers. Two slender wives dance slowly at the right, standing face to face in profile, foreheads touching, gazing into each other's eyes, lips parted. The fair westerner, with long straight auburn hair, has one arm round her wife's waist. The brown-skinned southerner, with very long black hair and a gold nose ring, rests one hand on her own heart. Their other hands are clasped, stretched far out to the left. The westerner wears a pearl-white satin gown, high-collared and backless; the southerner a crimson one, buttoned to the chin, with bare shoulders and a high slit. Their long trains sweep over the mirroring water. Two women, each with exactly two arms and two legs.",
   "people": [
    [
     "the westerner wife",
@@ -6791,7 +6824,7 @@
   "hot": 1,
   "title": "Her Sleeves Caught Fire",
   "text": "{A}, an easterner, danced around the fire of a phoenix in her long silk sleeves, until they caught fire. She threw the dress off and laughed. Then she and her wife {B}, a southerner, jumped through the flames together, and asked the phoenix for a child.",
-  "scene": "Night on a dark hilltop. Two wives fly through the flames in one long, low leap across the whole width of the picture, stretched out like a single arrow. The eastern wife is in front, arms reaching forward, back arched, toes pointed, laughing breathlessly with her head up and her eyes shining. The southern wife leaps just behind her, holds her around the waist with both hands and lays her cheek against her shoulder, lips parted, eyes closed, spellbound. The eastern wife wears a short red silk slip, the southern wife a long, slit golden silk gown. Above them the thrown-off dress sails away, its long sleeves burning like wings. The phoenix curves around them. Two women, each with exactly two arms and two legs.",
+  "scene": "Night on a dark hilltop. Two slender wives leap side by side through low flames, from left to right, in one long stretched line. The eastern wife is a little ahead, long straight black hair with a red flower, laughing, her free arm reaching forward. The southern wife follows, long black braid, gold nose ring, lips parted, spellbound, her free arm stretched out behind her. Their inner hands are joined between them. The eastern wife wears a short red silk slip with thin straps and a deep neckline, the southern wife a golden dancer's top and a low sash skirt, all opaque. Above them a silk dress sails away, its long sleeves burning. The phoenix curves around them. Two women, each with exactly two arms and two legs.",
   "people": [
    [
     "the eastern wife",
@@ -6810,7 +6843,7 @@
   ],
   "mood": "wild, sensual, laughing",
   "hour": "deep night, red and gold firelight",
-  "view": "from the side, both whole from head to feet",
+  "view": "from the side, both whole from head to feet, with clear space between their bodies",
   "others": "The phoenix, a huge bird of golden fire, curved behind them."
  },
  {
@@ -6963,7 +6996,7 @@
   "hot": 1,
   "title": "The Crane Could Not Lift It",
   "text": "{A}, an easterner, and her wife {B}, an orc, made love in the reeds by the river, and asked the white crane for a child. It took {A}'s silk dress. It tried to take {B}'s armor too, and came back for it four times.",
-  "scene": "A river bend at night, dark reeds, drifting mist. The orc wife sits in the shallow water, leaning back against a mossy rock, legs stretched out. The eastern wife lies across her lap in a deep backward arch, her long, willowy body flowing across the whole picture, arms trailing above her head, long hair spreading on the water, toes pointed. The orc wife holds her with one hand under the back and one on her waist, and bends down, lips just above her throat, eyes burning. The eastern wife's eyes are closed, her mouth open, gasping. The eastern wife wears an opaque wet white shift, the orc wife a dark red, slit tunic. At the edge a white crane tugs in vain at an iron breastplate. Two women, each with exactly two arms and two legs.",
+  "scene": "A river bend at night, dark reeds, drifting mist. The curvy green-skinned orc wife, with wild black curls and gold earrings, sits upright in the shallows at the left against a mossy rock. She wears a fur-trimmed leather bandeau and a dark red loincloth skirt. The slender, pale eastern wife, with long black hair and a fringe, reclines on her back, her head pillowed on the orc's thigh, her long body stretched to the right through the shallow water. Her opaque white silk slip clings wetly. One hand lies in her own hair, the other trails in the water. The orc leans on one hand and gazes down in profile, eyes burning. Behind them a white crane tugs at an iron breastplate. Two women, each with exactly two arms and two legs.",
   "people": [
    [
     "the eastern wife",
@@ -7135,7 +7168,7 @@
   "hot": 1,
   "title": "They Talked in Their Sleep",
   "text": "{A}, a southerner, and her wife {B}, an orc, drank dream tea to ask for a child, and lay down in each other's arms. They had the same hot dream, and both of them talk in their sleep. The guard outside their door asked for another post.",
-  "scene": "A low, wide bed of dark red silk, two empty tea bowls beside it. The orc wife half sits, half lies against the cushions on the right, asleep. The southerner wife has sunk back into her arms and lies stretched out to the left across the whole picture, her back arched, one knee raised, one arm hanging over the edge of the bed. The orc holds her around the waist with both arms, her cheek on her wife's hair. Both dream with closed eyes, brows drawn together, cheeks flushed, lips open, murmuring. From their lips rise two thick ribbons of glowing rose-gold smoke, which fill the dark above them and form the huge faces of their two spirits, foreheads touching, lips almost meeting. Both wear long satin nightgowns with slits, gold for the southerner, plum for the orc. Two women, each with exactly two arms and two legs.",
+  "scene": "A low, wide bed of dark red silk, two empty tea bowls beside it. The curvy orc wife, dark brown hair, a gold ring on one tusk, half sits asleep against cushions at the right. The southerner wife, curly black hair, sleeps leaning back against her, legs stretched out to the left, one knee raised. The orc has one arm around her waist, her other hand on a cushion. The southerner's hands lie on the sheet. Cheeks flushed, lips open, both murmur. Rose-gold smoke rises from their lips and forms two huge spirit faces, foreheads touching. The southerner wears a long gold lace-trimmed nightdress with a high slit, the orc a short plum satin one with dark stockings, all opaque. Two women, each with exactly two arms and two legs.",
   "people": [
    [
     "the southerner wife",
@@ -7154,7 +7187,7 @@
   ],
   "mood": "feverish, sultry, enchanted",
   "hour": "deep night, rose-gold glow of the smoke",
-  "view": "from the long side of the bed at mattress height, both seen whole from head to feet",
+  "view": "from the long side of the bed at mattress height, both whole from head to feet",
   "others": "Nobody else is in the picture; the two smoke faces are those of the wives."
  },
  {
@@ -7307,7 +7340,7 @@
   "hot": 1,
   "title": "They Jumped Three Times",
   "text": "{A}, a wolfkin, and her wife {B}, an orc, danced half naked around the fire of a phoenix, to ask it for a child. One jump through the flames was enough. They liked it so much that they jumped three times, and kissed after each one.",
-  "scene": "Night, a ring of low golden flames on black ground. After the third jump the two wives have dropped down on their backs in the warm, soft ash, in one long line across the whole width of the picture: the wolf wife's feet point to the left edge, the orc wife's to the right, and their heads lie side by side in the middle, cheek against cheek. Each reaches one arm back to hold the other's face. Their backs are arched, their slender bodies shine with sweat, they pant and laugh breathlessly, eyes half shut. Both wear broad gold collars over the breasts and long, slit silk skirts with glowing, singed hems. The phoenix curls around them, wings spread. Two women, each with exactly two arms and two legs.",
+  "scene": "Night, a ring of low golden flames on black ground. Two slender wives lie on their backs in warm, soft ash, in one long line across the picture: the wolf wife's feet point left, the orc wife's feet point right, their heads side by side in the middle, cheek against cheek. Each has one hand in her own hair and the other on her own bare midriff. They laugh breathlessly, eyes half shut, skin shining. The wolf wife, long white hair, wears a white fur-trimmed bandeau and loincloth skirt; the orc wife, dark red hair, a gold ring on one tusk, wears the same in black, all opaque. The phoenix curls around them. Two women, each with exactly two arms and two legs.",
   "people": [
    [
     "the wolf wife",
@@ -7326,7 +7359,7 @@
   ],
   "mood": "exhausted, blissful, glowing",
   "hour": "deep night, low golden flames",
-  "view": "from above at a slant, both whole from head to feet",
+  "view": "from straight above, both whole from head to feet",
   "others": "The phoenix, a huge bird of golden fire, curled around the ring."
  },
  {
@@ -7479,7 +7512,7 @@
   "hot": 1,
   "title": "One Blanket, One Dream",
   "text": "{A}, a catfolk, curled up on top of her wife {B}, an orc, under one blanket. They had drunk dream tea to ask for a child, and had the same hot dream until morning. {A} woke up first, smiled, and quickly closed her eyes again.",
-  "scene": "A round bed of dark furs, seen from straight above. The orc wife lies on her back diagonally across the picture, one arm flung up beside her head, her head tipped back, eyes closed, lips parted, panting in her sleep. The catfolk wife has dropped crosswise over her belly, face turned to us, arms stretched out long over the furs like a resting cat, her back in a lazy curve, her thick spotted tail trailing away; eyes barely open, she smiles, flushed and blissful. The orc's other hand rests in her white hair. Around the bed the dream still swirls, a great ring of golden mist in which a shining leopard and a shining boar chase each other. The orc is wrapped in a blanket from chest to knees, the catfolk wears a short, opaque silk slip. Two women, each with exactly two arms and two legs.",
+  "scene": "A round bed of dark furs, one blanket pushed down beside it. Two toned wives lie close side by side. The orc wife, short black hair shaved at the sides, a scar on her chin, sleeps on her back, one hand beside her head, the other on her own belly, lips parted. The snow leopard catfolk wife, long white hair, lies on her front like a resting cat, her cheek on her folded arms, her face in profile, smiling, eyes barely open, her spotted tail curving away. The catfolk wears a silver backless silk slip, the orc a black bandeau and a low wrap skirt, all opaque. Around the bed swirls golden mist, where a shining leopard and a shining boar chase each other. Two women, each with exactly two arms and two legs.",
   "people": [
    [
     "the catfolk wife",
@@ -7498,7 +7531,7 @@
   ],
   "mood": "languid, hot, dreamy",
   "hour": "just before dawn, low golden glow of the mist",
-  "view": "from straight above, both seen whole from head to feet",
+  "view": "from straight above, both whole from head to feet",
   "others": "Nobody else is in the picture; a leopard and a boar of golden mist circle the bed."
  },
  {
@@ -7651,7 +7684,7 @@
   "hot": 1,
   "title": "The Floor Shook",
   "text": "{A}, a dragonkin, and her wife {B}, an orc, came to the fairy queen's dancing competition in high collars and long gowns. The first prize was a child. They danced so close that no light came between them, and so hard that the floor shook. They won.",
-  "scene": "A wild dance at its last beat, on a glowing floor of fairy glass. Seen from the front: the dragonkin wife has pulled the orc wife back against her and holds her from behind, one arm around her waist, the other hand gripping her raised hand. The orc leans far back into her, one long leg stretched out across the picture through the slit of her gown, heel stamped into the floor, head thrown back on her wife's shoulder, laughing breathlessly, eyes half closed. The dragonkin presses her cheek to the orc's, panting, grinning, her face flushed. Her thick tail sweeps out to the other side. Cracks of golden light run from the heel, and petals jump up from the floor. They wear high-collared long gowns, silver for the dragonkin, black velvet for the orc. Two women, each with exactly two arms and two legs.",
+  "scene": "A wild dance at its last beat, on a glowing floor of fairy glass. The toned dragonkin wife, with long white hair, ivory horns and a thick blue scaled tail, stands behind, one arm round her wife's waist, the other hand on her own hip. The curvy green-skinned orc, with long dark red hair, leans back against her, one leg stretched to the left, heel stamped down, one hand in her own hair, the other arm flung out. Both faces are towards us, cheek to cheek, flushed, laughing breathlessly. The dragonkin wears a silver high-collared gown with a bare midriff, the orc a black velvet laced bodice with a high collar and slit skirt. Golden cracks of light run from the heel. Two women, each with exactly two arms and two legs.",
   "people": [
    [
     "the dragonkin wife",

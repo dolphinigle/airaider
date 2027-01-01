@@ -1,0 +1,31 @@
+[
+ {
+  "id": "n0159-14",
+  "fault": "The title says \"He Was Playing Cards\", but the card player {B} is a woman in the cast and in the picture. The plan is right; the title should be \"She Was Playing Cards\", so no plan field needs mending.",
+  "set": {},
+  "serious": 2
+ },
+ {
+  "id": "n0159-16",
+  "fault": "The trader is a man, but the story never calls the trader \"he\", and the cast says everybody else in the picture is a woman.",
+  "set": {
+   "people": [
+    [
+     "Xiulan, the merc, staring at the bracelet",
+     "easterner",
+     "woman",
+     "voluptuous",
+     ""
+    ],
+    [
+     "the trader, showing off the bracelet on her wrist",
+     "dragonkin",
+     "woman",
+     "curvy",
+     "short golden hair, ivory dragon horns and a thick gold dragon tail covered in scales, with a spade tip"
+    ]
+   ]
+  },
+  "serious": 3
+ }
+]
