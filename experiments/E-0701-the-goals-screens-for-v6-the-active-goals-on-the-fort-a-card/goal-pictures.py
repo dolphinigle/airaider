@@ -47,6 +47,9 @@ NEW2 = {
 'q10': 'A real fighter | A woman in a helmet and mail, her long braid out behind her, strikes at a snarling wolf with a sword; at her side a bearded man in an apron lifts a frying pan to help.',
 'q9': 'Battle items | A bearded man in a padded coat swings his arm back to throw a round black bomb with a smoking fuse; flasks and rolled scrolls hang all along his belt.',
 'e6': 'Learning a skill | A bearded man strikes at a straw dummy on a post with a wooden sword, a grey-haired woman with a wooden sword under her arm sets his elbow right.'}
+NEW3 = { # point 4435, a sheet each: goals-11, goals-12
+'e7': 'More recruits | A smiling woman in an apron and a white headscarf holds open the door of a small timber inn with a hanging lantern; two travellers with packs and walking sticks step up to the door.',
+'i3': 'More production | A bearded man in an apron planes a board at a workbench; beside him a woman with a long braid sets a finished stool on a stack of stools, two rough logs in front of the bench.'}
 if __name__ == '__main__':
     import os; os.chdir(os.path.dirname(os.path.abspath(__file__))); assert len(KEYS) == 36
     for n in range(3):
