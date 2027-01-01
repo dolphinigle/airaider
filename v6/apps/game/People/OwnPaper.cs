@@ -112,7 +112,7 @@ internal sealed partial class OwnPaper : PersonPaper
             Under.Ruler(new(Right + 54, 30, RightWide - 54, 22), person.ToNext, Colours.Rarity(3));
         }
         const float Below = 556, Chip = 46;
-        Relic(person, new(Right, Below - 8, 108, 108), Under, hasEmpty: true);
+        if (person.Captive is null) Relic(person, new(Right, Below - 8, 108, 108), Under, hasEmpty: true);
         float x = Right + 130;
         foreach ((string sign, Line name, Amount? many) in new[] { ("hp", Line.Of("people/health"), page.Hp), ("wages", Line.Of("people/wage"), page.Wage) })
         {
@@ -142,7 +142,7 @@ internal sealed partial class OwnPaper : PersonPaper
         SpiritsSign(person, new(Right, From, 42, 42));
         Rect2 bar = new(Right + 54, From + 8, RightWide - 54, 26);
         Under.Ruler(bar, spirits.Needed > Amount.Zero ? (spirits.Now / spirits.Needed).AsShare() : Share.All, spirits.Now >= spirits.Needed ? Colours.Good : Colours.Bad);
-        Over.Text(Say(Line.Of("people/of-needed", ("has", spirits.Now), ("needed", spirits.Needed))), bar, 20, Colours.Ink, align: HorizontalAlignment.Center);
+        Over.Text(Say(Line.Of("people/of-needed", ("has", Whole(spirits.Now)), ("needed", Whole(spirits.Needed)))), bar, 20, Colours.Ink, align: HorizontalAlignment.Center);
         float half = (RightWide - 20) / 2;
         int most = 2 * (int)((540 - List) / Row);
         foreach ((int at, SpiritsReason reason) in spirits.Why.Take(most).Index())
@@ -164,6 +164,9 @@ internal sealed partial class OwnPaper : PersonPaper
         Sign(Signs.Numbers + "gold", Line.Of("people/price"), new(Right, 78, 42, 42));
         Under.Text(Numbers.Rounded(captive.Price), new(Right + 54, 78, 200, 42), 28, Colours.Ink);
     }
+
+    /// <summary>Hundredths of Morale are of no use to anybody here.</summary>
+    private static Amount Whole(Amount of) => Amount.Of((int)(of.Hundredths / 100));
 
     /// <summary>The icons of the needs have names of their own.</summary>
     private static string SignOf(Key<Misfits.Needs.Need> need) => need.Name switch { "hygiene" => "baths", "clothing" => "clothes", "entertainment" => "fun", "quarters" => "room", "thrall-food" => "thralls-food", var name => name };

@@ -14,7 +14,7 @@ internal static class PersonTrial
 {
     public static void Open(KitTools kit, OpenThings open, string view)
     {
-        Reading game = SomeCompany.Of("full");
+        Reading game = SomeCompany.Of("report");
         kit.Book.Game = game;
         Seq<PersonView> all = game.Roster();
         PersonView who = view switch

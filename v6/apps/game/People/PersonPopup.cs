@@ -121,7 +121,7 @@ internal sealed partial class PersonPopup : Control
         private int IndexOf(Id<Unit> who) => _all.Index().FirstOrDefault(one => one.Item.Unit == who, (-1, null!)).Index;
     }
 
-    /// <summary>A face in the colour of its rarity; the one that is shown has a light edge.</summary>
+    /// <summary>A face in the colour of its rarity. The one that is shown stands out light; the others are a little darker.</summary>
     private sealed partial class SmallFace : Pressable
     {
         private readonly Color _rim;
@@ -134,11 +134,12 @@ internal sealed partial class PersonPopup : Control
             PictureBox face = new(kit, $"people/{person.Look}/face-1", fills: true) { Position = new(4, 4), Size = new(side - 8, side - 8), ShowBehindParent = true };
             if (person.IsHurt) face.Material = Colours.Locked;
             AddChild(face);
+            SelfModulate = face.Modulate = isShown ? Colors.White : new(.68f, .68f, .68f);
         }
 
         public override void _Draw()
         {
-            Framed.Card(this, new(Vector2.Zero, Size), Colors.Transparent, _isShown || State is PressState.Under or PressState.Pressed ? Colours.Lit : _rim);
+            Framed.Card(this, new(Vector2.Zero, Size), Colors.Transparent, _isShown || State is PressState.Under or PressState.Pressed ? Colours.Card : _rim);
             DrawFocus(new Rect2(Vector2.Zero, Size).Grow(-4));
         }
     }
