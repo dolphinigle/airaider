@@ -1,0 +1,68 @@
+{
+  "lands": {"coast": "waterside", "snow and ice": "tundra", "snowy pine forest": "taiga"},
+  "lands unnamed": {"e1647": "savanna"},
+  "weathers": {"cold snap": "cold", "dust": "dusty", "smoke": "smoky"},
+  "raiders": {"wild beasts": "beasts", "tribal raiders": "tribesmen", "rogue soldiers": "soldiers"},
+  "needs": {
+    "mercs": {"food": "food", "drink": "drink", "hygiene": "hygiene", "clothing": "clothing", "medicine": "medicine", "leisure": "entertainment", "quarters": "quarters"},
+    "thralls": {"food": "thrall-food", "discipline": "discipline", "care": "wellbeing"}
+  },
+  "life": {
+    "in the squad": {"WasInSquad": {"who": "?"}},
+    "newcomer": {"IsNew": {"who": "?"}},
+    "no work this week": {"Not": {"that": {"HasJob": {"who": "?"}}}},
+    "has a job": {"HasJob": {"who": "?"}},
+    "low spirits": {"SpiritsAreLow": {"who": "?"}},
+    "high spirits": {"Not": {"that": {"SpiritsAreLow": {"who": "?"}}}},
+    "recovering": {"IsRecovering": {"who": "?"}},
+    "a year with us": {"HereForWeeks": {"who": "?", "weeks": 16}},
+    "only one of their people": {"OnlyOneOfTheirPeople": {"who": "?"}},
+    "knocked down on the quest": {"FellOnQuest": {"who": "?"}},
+    "master of a skill": {"HasMasteredSkill": {"who": "?"}},
+    "five stars": {"HasStars": {"who": "?", "atLeast": 5}},
+    "first kill": {"FirstKillJustNow": {"who": "?"}},
+    "levelled up": {"JustLevelledUp": {"who": "?"}},
+    "in a lesson": {"IsInLesson": {"who": "?"}},
+    "badly hurt": {"IsHurt": {"who": "?", "atLeast": 3}},
+    "escaped": {"JustEscaped": {"who": "?"}}
+  },
+  "bonds": {
+    "friends": "friends", "best friends": "best-friends", "rivals": "rivals", "sworn enemies": "sworn-enemies", "lovers": "lovers", "engaged": "engaged",
+    "married": "married", "exes": "former-couple", "siblings": "siblings", "parent and grown child": "parent-and-child"
+  },
+  "favour": {"hates us": "hostile", "cold": "cold", "friendly": "acknowledged", "trusts us": "trusted", "honours us": "favour-160"},
+  "any faction": {"any": "any", "of our land": "of-our-land"},
+  "prizes": {
+    "gold": "gold", "a small reward": "gold", "a fortune in gold": "gold", "one reward": "ordinary", "": "ordinary",
+    "a relic": "relic", "a lootbox": "chest", "a captive": "captive"
+  },
+  "crowds": {
+    "men": "men", "man": "men", "women": "women", "woman": "women", "men and women": "both",
+    "nobody named": null, "nobody named, \"we\"": null, "our squad, nobody named": null, "our people, nobody named": null, "our mercs, nobody named": null, "none": null
+  },
+  "placeholders": {
+    "A": "A", "B": "B", "C": "C", "nickname": "nickname", "land": "land", "Skill": "skill", "Difficulty": "difficulty",
+    "their enemies": "other", "Their enemies": "Other", "their allies": "other"
+  },
+  "firsts": {
+    "quests": {"kind": "quest"}, "race": {"kind": "people-blueprint"}, "t5": {"kind": "building-blueprint"},
+    "recruit20": {"kind": "recruit", "step": "trusted"}, "recruit80": {"kind": "recruit", "step": "favour-80"}, "recruit320": {"kind": "recruit", "step": "favour-320"}, "recruit1000": {"kind": "recruit", "step": "favour-1000"},
+    "gift40": {"kind": "gift", "step": "favour-40"}, "gift160": {"kind": "gift", "step": "favour-160"}, "gift640": {"kind": "gift", "step": "favour-640"}
+  },
+  "family": {
+    "A wedding, by the two peoples": "wedding",
+    "A pregnancy, by the peoples of the parents": "expecting",
+    "A birth, by the peoples of the parents and the child": "birth",
+    "The first birthday, the child is sent away": "birthday",
+    "A child of ours comes home": "return",
+    "The birth of the player's own child, who gets a name": "own-birth"
+  },
+  "countries": {
+    "NW": "wolfkin-tribes", "NO": "northern-jarldom", "NE": "elven-woods", "WE": "western-kingdom", "CE": "dragon-throne", "EA": "eastern-empire",
+    "SW": "orc-horde", "SO": "southern-isles", "SE": "catfolk-bazaar"
+  },
+  "tiers": {
+    "2": "obscure", "3": "noticed", "4": "mentioned", "5": "familiar", "6": "recognized", "7": "well-known", "8": "reputable", "9": "respected", "10": "popular",
+    "11": "admired", "12": "prominent", "13": "renowned", "14": "famous", "15": "celebrated", "16": "acclaimed", "17": "illustrious", "18": "world-famous", "19": "fabled", "20": "legendary"
+  }
+}

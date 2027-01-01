@@ -64,6 +64,8 @@ public sealed class CastingTests
     [InlineData("""{"with":{"isThere":false}}""", false)]
     [InlineData("""{"with":{"isA":"Number"}}""", true)]
     [InlineData("""{"with":{"isA":"Percentage"}}""", false)]
+    [InlineData("""{"with":{"isA":"Number","amount":100}}""", true)]
+    [InlineData("""{"with":{"isA":"Number","amount":200}}""", false)]
     [InlineData("""{"before":{"some":{"passed":false,"foes":{"atLeast":5}}}}""", true)]
     [InlineData("""{"before":{"some":{"passed":true,"foes":{"atLeast":5}}}}""", false)]
     public void AFactCanBeAskedAboutWhatLiesInItsFields(string asked, bool isSo)
@@ -78,7 +80,7 @@ public sealed class CastingTests
     [InlineData("""{"deed.colour":1}""", "no field 'deed.colour'")]
     [InlineData("""{"with":{"isA":"DeedDone"}}""", "no Said called 'DeedDone'")]
     [InlineData("""{"deed":{"some":{"foes":1}}}""", "is no list")]
-    [InlineData("""{"before":{"some":{"unit":"A"}}}""", "a role stands only for one field")]
+    [InlineData("""{"before":{"some":{"unit":"A"}}}""", "a role stands only for a field")]
     public void AQuestionThatMakesNoSenseIsRefused(string asked, string says) =>
         Assert.Contains(says, Assert.Throws<JsonException>(() => JsonSerializer.Deserialize<Condition>($$"""{"Told":{"fact":"DeedPraised",{{asked[1..]}}}""", _game.Rules.Form)).Message);
 

@@ -22,6 +22,9 @@ public sealed record SideTaken(Key<Faction> For, Id<Relation> In) : Fact;
 /// <summary>They like us too little to ask anything of us.</summary>
 public sealed record WorkStopped(Key<Faction> Faction) : Fact;
 
+/// <summary>They ask for something again. The first time it is an event.</summary>
+public sealed record WorkAgain(Key<Faction> Faction) : Fact;
+
 /// <summary>Not for the first time: that is an event.</summary>
 public sealed record InDebtAgain(Key<Faction> Faction) : Fact;
 

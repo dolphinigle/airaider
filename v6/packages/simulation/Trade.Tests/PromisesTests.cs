@@ -36,8 +36,10 @@ public sealed class PromisesTests
         _game.SaveAndLoad();
         SideQuestDone done = Ends().OfType<SideQuestDone>().Single();
         Assert.Equal(Amount.Of(90), done.Gold);
-        Assert.True(_game.Now.Holds([new DeliveredGoods(1)], Cast.Of(done)));
-        Assert.False(_game.Now.Holds([new DeliveredGoods(2)], Cast.Of(done)));
+        Assert.True(_game.Now.Holds([new DeliveredGoods()], Cast.Of(done)));
+        Assert.False(_game.Now.Holds([new DeliveredGoods { Tier = 2 }], Cast.Of(done)));
+        Assert.True(_game.Now.Holds([new DeliveredGoods { MadeIn = new("work-yard") }], Cast.Of(done)));
+        Assert.False(_game.Now.Holds([new DeliveredGoods { MadeIn = new("farm") }], Cast.Of(done)));
         Assert.Equal((Amount.Of(5), Amount.Of(90), Amount.Of(4)), (_game.Held("wood"), _game.Held("gold"), _game.Held("stone")));
         Assert.Empty(_game.Now.SideQuests());
     }

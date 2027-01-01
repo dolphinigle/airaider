@@ -1,9 +1,18 @@
 using Misfits.Core;
+using Misfits.Fort;
+using Misfits.Stock;
+using Misfits.Work;
 
 namespace Misfits.Trade;
 
-/// <summary>What was told is that a client got goods of this tier, or of a higher one.</summary>
-public sealed record DeliveredGoods(int Tier) : Condition;
+/// <summary>What was told is that a client got goods.</summary>
+public sealed record DeliveredGoods : Condition
+{
+    /// <summary>Of this tier or a higher one.</summary>
+    public int Tier { get; init; } = 1;
+    /// <summary>A building that makes them.</summary>
+    public Key<BuildingKind>? MadeIn { get; init; }
+}
 
 /// <summary>Gold for goods at the Market; and for gold: goods, a merc's week, a relic or a captive.</summary>
 public sealed class TradeModule : Module
@@ -38,7 +47,7 @@ public sealed class TradeModule : Module
         ContentRules.Add(to);
         to.Part(TradeState.SideQuests.Table);
         to.Part(TradeState.ForSale.Part);
-        to.Condition<DeliveredGoods>((reading, asked, cast) => cast.Told is SideQuestDone { SideQuest.Asks: AsksGoods asks } && reading.Def(asks.Good).Tier >= asked.Tier);
+        to.Condition<DeliveredGoods>((reading, asked, cast) => cast.Told is SideQuestDone { SideQuest.Asks: AsksGoods asks } && Delivered(reading, asks.Good, asked));
         to.Fact<GoodsBought>();
         to.Fact<MarketShutsSoon>();
         to.Fact<MarketOpens>();
@@ -51,4 +60,7 @@ public sealed class TradeModule : Module
         Dealing.Add(to);
         Promising.Add(to);
     }
+
+    private static bool Delivered(Reading reading, Key<Good> good, DeliveredGoods asked) =>
+        reading.Def(good).Tier >= asked.Tier && (asked.MadeIn is not { } building || reading.Defs<Recipe>().Any(recipe => recipe.Building == building && recipe.Makes == Holdings.Of(good)));
 }

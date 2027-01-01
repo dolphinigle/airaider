@@ -201,7 +201,7 @@ Fight tells none: Quests tells `FightEnded` with its record. The playback of the
 | Factions | `RelationBegan` | Trade |
 | Factions | `BlueprintCame` | Prestige, Records |
 | Factions | `SideTaken` | Records |
-| Factions | `StepReached`, `GiftCame`, `UnitCame`, `WorkStopped`, `InDebtAgain`, `DebtSettled` | Records |
+| Factions | `StepReached`, `GiftCame`, `UnitCame`, `WorkStopped`, `WorkAgain`, `InDebtAgain`, `DebtSettled` | Records |
 | Trade | `SideQuestDone` | Epithets, Records |
 | Trade | `GoodsBought`, `CaptiveSold` | Records |
 | Trade | `SideQuestCame`, `SideQuestLapsed`, `SideQuestTurnedDown`, `MarketShutsSoon`, `MarketOpens` | the screens only |
@@ -209,7 +209,8 @@ Fight tells none: Quests tells `FightEnded` with its record. The playback of the
 | Prestige | `TierReached` | Events |
 | Prestige | `RungReached`, `TierLost`, `TierRegained` | Records |
 | Prestige | `CollectionGrew` | the session |
-| Prestige | `PrestigeCounted`, `PrestigeShort`, `ManpowerLimitMoved` | the screens only |
+| Prestige | `PrestigeShort` | Records |
+| Prestige | `PrestigeCounted`, `ManpowerLimitMoved` | the screens only |
 | Events | `EventCame`, `RaidWarned`, `UnitCaughtAgain` | Records |
 | Events | `EventEffectOver`, `RaidCame`, `DebtCollectorsCame`, `UnitEscaped`, `RaidHit`, `UnitLost` | the screens only |
 | Records | `StepDone`, `GoalDone` | the session |
@@ -292,7 +293,7 @@ A squad's friend, rival, leader and odd-quest factors are no `Stat`: Quests hand
 
 | Owner | Condition | Used by |
 |---|---|---|
-| Core | `Told` | Epithets, Records |
+| Core | `Told` | Epithets, Events, Records |
 | Core | `AnyOf`, `Not` | Fort, Records, Events; any |
 | Fort | `SomeStand`, `RoomForWorkers`, `SomeUpgrades`, `AnUpgradeHoldsPrestige`, `PrestigeIsShort` | goals |
 | Work | `SomebodyWorksIn`, `SkillIsMissing`, `ManpowerIsUsed`, `MadeGoodOfTier`, `MadeGoodOutOfAnother` | goals |
@@ -323,7 +324,7 @@ A squad's friend, rival, leader and odd-quest factors are no `Stat`: Quests hand
 | Units | `IsNew` | Events |
 | Units | `HereForWeeks` | Events |
 | Units | `OnlyOneOfTheirPeople` | Events |
-| Units | `PeopleHere` | Events |
+| Units | `PeopleHere`, `ThrallsAreMany` | Events |
 | Fort | `BuildingStands` | Finds, Events, Records |
 | Fort | `UpgradeIsBought` | Finds, Quests, Records |
 | Fort | `ToggleIsOn` | Events, Records |
@@ -361,7 +362,7 @@ A squad's friend, rival, leader and odd-quest factors are no `Stat`: Quests hand
 | Factions | `LikesUs` | Events |
 | Factions | `MayCollect` | Events |
 | Factions | `InRelation` | Events |
-| Factions | `RelationIsBrewing` | Events |
+| Factions | `ToldOfRelation` | Events |
 | Factions | `SendsFirstEnvoy` | Events |
 | Epithets | `HasEpithet` | Events |
 | Epithets | `FirstKillJustNow` | Events |
@@ -369,8 +370,6 @@ A squad's friend, rival, leader and odd-quest factors are no `Stat`: Quests hand
 | Epithets | `StruckDownBoss`, `StruckDownAll`, `StoodAtTheEnd`, `LeftHurt`, `HurtThereAgain`, `TriedChecks`, `NoBattleItem`, `AllBeside` | Epithets, goals |
 | Prestige | `TierAtLeast` | Events, Records |
 | Prestige | `OwnBonusAtLeast` | Records |
-| Events | `BuildingJustOpened` | Events |
-| Events | `DayIs` | Events |
 | Events | `RaidIsComing` | Events |
 | Events | `RaidWasLost` | Events |
 | Events | `JustEscaped` | Events |

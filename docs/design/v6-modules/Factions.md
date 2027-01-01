@@ -54,7 +54,7 @@ Picking the fort's place belongs to NewGame; it asks `CantSettle` (in a city, at
 
 **Effects** for the shared language: `AddFavour`, `GiveFirst`, `AllQuestsFrom`. Which war begins no row can know, so Events calls that itself.
 
-**Conditions:** `LandIs` (the fort's land kind), `CountryIs` (whose country it stands in), `LikesUs` (a faction and a step: below 0 just that step, else that one and all above), `SomebodyLikesUs` (any faction, so much or more), `FactionsAreAtOdds` (a conflict runs), `MayCollect` (a debt that brings collectors), `InRelation` (a faction, which kind), `RelationIsBrewing`, `SendsFirstEnvoy` (the faction of the people that most mercs are of).
+**Conditions:** `LandIs` (the fort's land kind), `CountryIs` (whose country it stands in), `LikesUs` (a faction and a step: below 0 just that step, else that one and all above), `SomebodyLikesUs` (any faction, so much or more), `FactionsAreAtOdds` (a conflict runs), `MayCollect` (a debt that brings collectors), `InRelation` (a faction, which kind), `ToldOfRelation` (what was told is of a war or pact of this kind with all of these in it), `SendsFirstEnvoy` (the faction of the people that most mercs are of).
 
 ## 5. Facts
 
@@ -65,6 +65,7 @@ Picking the fort's place belongs to NewGame; it asks `CantSettle` (in a city, at
 | `SideTaken` | we won a quest for one side of a conflict: which side, which conflict. For a goal |
 | `GiftCame`, `UnitCame`, `BlueprintCame` | faction, what, and whether an event brought it |
 | `WorkStopped` | favour fell under 10 |
+| `WorkAgain` | it is back over 10; the first time it is `FirstReady` instead |
 | `InDebtAgain`, `DebtSettled` | favour fell to −10 or below again, is above it again |
 | `RelationBrews`, `RelationDue`, `RelationOver`, `RelationBegan` | the relation |
 

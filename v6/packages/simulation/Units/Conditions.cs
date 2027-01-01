@@ -61,6 +61,9 @@ public sealed record PeopleHere : Condition
     public int AtLeast { get; init; } = 1;
 }
 
+/// <summary>As many thralls as mercs or more, and four at least.</summary>
+public sealed record ThrallsAreMany : Condition;
+
 /// <summary>What content can ask about people. Everybody named is here: whoever left is found by nothing.</summary>
 internal static class Asking
 {
@@ -84,6 +87,7 @@ internal static class Asking
         to.Condition<IsNew>((reading, asked, cast) => reading.IsNew(cast.Who(asked.Who)));
         to.Condition<HereForWeeks>((reading, asked, cast) => reading.WeeksWithUs(cast.Who(asked.Who)) >= asked.Weeks);
         to.Condition<OnlyOneOfTheirPeople>((reading, asked, cast) => cast.Who(asked.Who) is var who && reading.Mercs().All(other => other == who || reading.Unit(other).People != reading.Unit(who).People));
+        to.Condition<ThrallsAreMany>((reading, _, _) => reading.Thralls().Count is var thralls && thralls >= 4 && thralls >= reading.Mercs().Count);
         to.Condition<PeopleHere>((reading, asked, _) => reading.Here().Count(who => Fits(reading, asked, who)) >= asked.AtLeast);
     }
 

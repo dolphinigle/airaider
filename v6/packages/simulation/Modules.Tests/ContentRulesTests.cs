@@ -64,6 +64,18 @@ public sealed partial class ContentRulesTests
     public void AMistakeAboutTheRetiredIsFoundInItsRow(string file, string row, string right, string wrong, string says) => AMistakeIsFoundInItsRow(file, row, right, wrong, says);
 
     [Theory]
+    [InlineData("events/events", "e0002", "\"side\": \"good\", ", "", "a random event is good or bad.")]
+    [InlineData("events/events", "e0002", "\"comes\": \"random\"", "\"comes\": \"queued\"", "nothing puts it into the queue.")]
+    [InlineData("events/events", "e0092", "\"comes\": \"random\"", "\"comes\": \"must\"", "nothing says when it must come.")]
+    [InlineData("events/events", "e0002", "\"cast\": {\"a\": \"merc\", \"b\": \"merc\"}", "\"cast\": {\"b\": \"merc\"}", "there is a B and no A.")]
+    [InlineData("events/events", "e0002", "\"stories\": [{\"a\": \"man\", \"b\": \"man\"", "\"stories\": [{\"a\": \"man\", \"b\": \"woman\"", "it has no story for A, a Man, and B, a Man.")]
+    [InlineData("events/events", "e0008", "\"b\": \"B\", \"as\": \"rivals\"", "\"b\": \"B\", \"as\": \"friends\"", "ask CouldBecomeTied.")]
+    [InlineData("events/events", "e0092", "\"what\": \"dread-fog\"", "\"what\": \"land-in-danger\"", "land-in-danger lies on Land")]
+    [InlineData("events/events", "e7242", "\"fits\": {\"a\": \"northerner\", \"b\": \"northerner\"}", "\"c\": \"man\"", "a family's stories say whom they fit")]
+    [InlineData("records/news", "n0004", "\"after\": [{\"Told\": {\"fact\": \"Converted\", \"unit\": \"A\", \"as\": \"merc\"}}]", "\"after\": []", "it has no story, or nothing it tells of.")]
+    public void AMistakeAboutTheNewsIsFoundInItsRow(string file, string row, string right, string wrong, string says) => AMistakeIsFoundInItsRow(file, row, right, wrong, says);
+
+    [Theory]
     // Quests
     [InlineData("quests/places", "the-robbers-woods", "\"country\": \"elven-woods\"", "\"country\": \"orc-horde\"", "spider-woods lies in another country.")]
     [InlineData("quests/places", "the-robbers-woods", "\"picture\": \"q001\"", "\"picture\": \"q321\"", "another place has the same pictures.")]
@@ -215,7 +227,7 @@ public sealed partial class ContentRulesTests
     {
         Dictionary<string, ReadOnlyMemory<byte>> files = new(all.Base);
         string[] looks = ["catkin-man/", "northerner-man/"];
-        foreach ((string file, string[] ofWhom) in new[] { ("units/looks.jsonl", looks), ("units/look-grades.jsonl", looks), ("fight/enemies.jsonl", ["bandits-"]), ("quests/places.jsonl", ["the-robbers-woods", "skull-island"]) })
+        foreach ((string file, string[] ofWhom) in new[] { ("units/looks.jsonl", looks), ("units/look-grades.jsonl", looks), ("fight/enemies.jsonl", ["bandits-"]), ("quests/places.jsonl", ["the-robbers-woods", "skull-island"]), ("events/events.jsonl", ["e0002\"", "e0008\"", "e0092\"", "e7242\""]) })
             files[file] = Encoding.UTF8.GetBytes(string.Join('\n', Encoding.UTF8.GetString(files[file].Span).Split('\n').Where(line => ofWhom.Any(who => line.StartsWith($"{{\"key\": \"{who}", StringComparison.Ordinal)))));
         return all with { Base = files };
     }

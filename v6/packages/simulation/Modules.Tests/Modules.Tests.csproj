@@ -9,6 +9,7 @@
     <ProjectReference Include="../Factions/Factions.csproj" />
     <ProjectReference Include="../Trade/Trade.csproj" />
     <ProjectReference Include="../Epithets/Epithets.csproj" />
+    <ProjectReference Include="../Events/Events.csproj" />
     <ProjectReference Include="../Stock/Stock.csproj" />
     <ProjectReference Include="../Records/Records.csproj" />
     <ProjectReference Include="../Retirement/Retirement.csproj" />

@@ -131,7 +131,7 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 
 | | Task | Beside | Done when |
 |---|---|---|---|
-| 6.1a | **Events, fame events and small news (10)**; the conditions of the 369 queued events and 758 small news; `romance.py` over the events newer than e6741; the weights once more | 6.1b | every one can happen, by the check; each word as often after as before |
+| 6.1a | *Done* (folder 3: 1 January 2027). **Events, fame events and small news (10)**; the conditions of the 369 queued events and 758 small news; `romance.py` over the events newer than e6741; the weights once more | 6.1b | every one can happen, by the check; each word as often after as before |
 | 6.1b | *Done* (folder 3: 1 January 2027; the epithets folder 1 with 6.4). **The rest of 9 (the envoys' greetings came with 6.2), and 11** with the decorations**;** the conditions of the epithets and of the 184 goal steps, written by hand from their sentences. *Never true until their modules come:* a runaway caught, the winter ([Records](v6-modules/Records.md) part 9) | 6.1a | the same; no step is done by itself as a company begins |
 | 6.2 | *Done.* **Factions,** with the Embassy's recipes (favour lies with the stores, and a recipe makes whatever there can be an amount of), their own loot and the envoys' greetings | 6.1 | the page's tests; wars and pacts over many years |
 | 6.3 | *Done.* **Trade:** the Market, the Contracts Office and its side quests, captives for sale; who asks (`QuestWords.AskerOf`) | after 6.2 | the page's tests |

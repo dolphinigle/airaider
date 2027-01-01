@@ -6,8 +6,8 @@ namespace Misfits.Core;
 
 /// <summary>
 /// {"Told": {"fact": "CheckDone", "unit": "A", "tried.isPassed": true, "foes": {"atLeast": 3}}}. The other names are the fact's own fields, or what lies in
-/// them: one that it doesn't have, or a value it could never have, is an error. {"isThere": false} asks for none, {"isA": "AsksGoods"} for its kind,
-/// and {"some": {"star": {"atLeast": 5}}} whether one of a list is so.
+/// them: one that it doesn't have, or a value it could never have, is an error. {"isThere": false} asks for none, {"isA": "AsksLoan", "skill": "lore"} for its kind
+/// and that kind's own fields, and {"some": {"star": {"atLeast": 5}}} whether one of a list is so.
 /// </summary>
 internal sealed class FormOfTold(Registry all) : JsonConverter<Told>
 {
@@ -39,7 +39,12 @@ internal sealed class FormOfTold(Registry all) : JsonConverter<Told>
             {
                 writer.WriteStartObject();
                 writer.WritePropertyName(NameOf(rule.Is.ToString()));
-                WriteAsked(writer, rule.Value, options);
+                if (rule.Value is OfKind { Kind: var kind, Fields: var fields })
+                {
+                    writer.WriteStringValue(kind.Name);
+                    WriteRules(writer, fields, options);
+                }
+                else WriteAsked(writer, rule.Value, options);
                 writer.WriteEndObject();
             }
             else JsonSerializer.Serialize(writer, rule.Value, options);
@@ -48,8 +53,7 @@ internal sealed class FormOfTold(Registry all) : JsonConverter<Told>
 
     private static void WriteAsked(Utf8JsonWriter writer, object asked, JsonSerializerOptions options)
     {
-        if (asked is Type kind) writer.WriteStringValue(kind.Name);
-        else if (asked is Seq<FieldRule> ofOne)
+        if (asked is Seq<FieldRule> ofOne)
         {
             writer.WriteStartObject();
             WriteRules(writer, ofOne, options);
@@ -71,23 +75,25 @@ internal sealed class FormOfTold(Registry all) : JsonConverter<Told>
         }
         string whole = string.Join('.', path);
         if (written.Value.ValueKind == JsonValueKind.String && all.RoleNamed(type, written.Value.GetString()!) is { } role) return new(whole, Comparison.StandsAt, role);
+        if (written.Value.ValueKind == JsonValueKind.Object && written.Value.TryGetProperty(NameOf(nameof(Comparison.IsA)), out JsonElement named)) return new(whole, Comparison.IsA, KindOf(type, named.GetString()!, written.Value, options));
         if (written.Value.ValueKind == JsonValueKind.Object && written.Value.EnumerateObject().ToArray() is [var only])
         {
             if (only.Name == NameOf(nameof(Comparison.AtLeast))) return new(whole, Comparison.AtLeast, only.Value.Deserialize(type, options)!);
             if (only.Name == NameOf(nameof(Comparison.AtMost))) return new(whole, Comparison.AtMost, only.Value.Deserialize(type, options)!);
             if (only.Name == NameOf(nameof(Comparison.IsThere))) return new(whole, Comparison.IsThere, only.Value.GetBoolean());
-            if (only.Name == NameOf(nameof(Comparison.IsA))) return new(whole, Comparison.IsA, KindOf(type, only.Value.GetString()!));
             if (only.Name == NameOf(nameof(Comparison.Some))) return new(whole, Comparison.Some, only.Value.EnumerateObject().Select(one => OfOne(RuleOf(OneOf(type), one, options))).ToSeq());
         }
         return new(whole, Comparison.Same, written.Value.Deserialize(type, options)!);
     }
 
-    private static FieldRule OfOne(FieldRule rule) => rule.Is != Comparison.StandsAt ? rule : throw new JsonException("Nobody can be found in a list: a role stands only for one field.");
+    private static FieldRule OfOne(FieldRule rule) => rule.Is != Comparison.StandsAt ? rule : throw new JsonException("Nobody can be found in there: a role stands only for a field of the fact itself.");
 
     private static Type OneOf(Type list) => list.GetInterfaces().FirstOrDefault(one => one.IsGenericType && one.GetGenericTypeDefinition() == typeof(IEnumerable<>))?.GetGenericArguments()[0]
         ?? throw new JsonException($"{list.Name} is no list, so there is no one of them.");
 
-    private Type KindOf(Type type, string name) => all.KindNamed(name) is { } kind && kind.IsAssignableTo(type) ? kind : throw new JsonException($"There is no {type.Name} called '{name}'.");
+    private OfKind KindOf(Type type, string name, JsonElement written, JsonSerializerOptions options) => all.KindNamed(name) is { } kind && kind.IsAssignableTo(type)
+        ? new(kind, written.EnumerateObject().Where(field => field.Name != NameOf(nameof(Comparison.IsA))).Select(field => OfOne(RuleOf(kind, field, options))).ToSeq())
+        : throw new JsonException($"There is no {type.Name} called '{name}'.");
 
     private static string NameOf(string field) => JsonNamingPolicy.CamelCase.ConvertName(field);
 }

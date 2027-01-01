@@ -38,6 +38,7 @@ public sealed class FactionsModule : Module
         to.Fact<UnitCame>();
         to.Fact<BlueprintCame>();
         to.Fact<WorkStopped>();
+        to.Fact<WorkAgain>();
         to.Fact<InDebtAgain>();
         to.Fact<DebtSettled>();
         to.Fact<RelationBrews>();

@@ -92,13 +92,13 @@ The session writes `StepDone`, `GoalDone` and Epithets' `EpithetEarned` into the
 | Trade `SideQuestDone` (its side quest says what was asked), `CaptiveSold` | sold; lent | side quest done | side quests, captives, gold | loan gold |
 | Finds `UnitHired`, `UnitCaptured` | who brought them: the Recruiter, or the squad | | | |
 | Relations `ChildBorn` | both parents | | | |
-| Events `UnitCaughtAgain` | the runaway and the squad | | | |
+| Events `UnitCaughtAgain` | the runaway and the squad | yes | | |
 | own `CloseWeek` | every ten years with us; in a year's last week its awards | | | |
 | Finds `RareFound` | | if important | | |
 | Epithets `EpithetEarned` | yes | only when not the first (3305) | | |
-| Prestige `RungReached`, `TierLost`, `TierRegained` | | the two last | next prize | |
+| Prestige `RungReached`, `TierLost`, `TierRegained`; `PrestigeShort` while it is forgiven | | `TierLost`, `PrestigeShort` | next prize | |
 | Events `EventCame` | if it names somebody and no other kind of memory covers it (a wedding, a birth, an epithet, a raid ... has its own) | it is the front | | |
-| Factions `WorkStopped`, `InDebtAgain`, `DebtSettled`; `GiftCame`, `UnitCame` without an event | | yes (Factions rules 25 to 27) | | |
+| Factions `WorkStopped`, `WorkAgain`, `InDebtAgain`, `DebtSettled`; `GiftCame`, `UnitCame` without an event | | yes (Factions rules 25 to 27) | | |
 | Events `RaidWarned` | | yes, in the raid's last week (1711) | | |
 | Training `LessonGiven`, `LessonFinished`; `LessonBegan` for a goal | finished: pupil and teacher | | learned | |
 | Vacation `WasOnVacation`; Units `UnitJoined` from *retirement* | the first for its goal only; the second for its goal too | | | |
@@ -147,7 +147,7 @@ None of them is a home step.
 | Table | Fields | Today |
 |---|---|---|
 | Kinds of memory | id, role, rarity, line, second line, picture; the tie phrases | [memories.json](../memories.json): 55 kinds, 70 lines, 52 phrases |
-| Small news | which fact, words in capitals, stars, tellings, pictures | E-0553 `small.py`, `heads.py`; the final list `one.jsonl`, `slot` minor: 758 rows of 43 kinds. `n0134`, the wedding, is `off` (4011) |
+| Small news | which fact, words in capitals, stars, tellings, pictures | `content/records/news.jsonl`, 752 rows, and `news-kinds.json`, 39 kinds (6.1a; from E-0553 `one.jsonl`, `slot` minor). **A kind says how often it is told:** always; each of its rows once (the first win against each enemy, at each difficulty, the first of each good); or once in all (the first lost quest, the first wound, the first 5★ captive sold). Where one fact fits several kinds, one that is told once goes first, then the one with more stars *(Claude's)*. The wedding is not among them (4011), nor new friends and rivals (3484) |
 | Boxes | word, emblem, pose, which one fact | events.md, "The small news box": eight kinds |
 | Awards | title, which sum, only if | events.md: eight |
 | Comments | what may be spoken about, its rank; the written lines with their expressions | v5 `NOTE_RANK` in `week/notes.ts`; E-0684 "paper/", 49,235 lines, expressions E-0754 `final/`; on a retirement and a return: group `retire`, about 8,600 |
@@ -256,7 +256,7 @@ None of them is a home step.
 
 ## 12. Doesn't fit yet
 
-- **A new Prestige tier is an event in the paper like any other** (4075), queued, its size by its star like all. Its 342 rows have no star yet: the import gives them 4★, as a birth or wedding has *(Claude's, one number; the designer may change it)*.
+- **A new Prestige tier is an event in the paper like any other** (4075), queued, its size by its star like all. Its 342 rows had no star: the import gave them 4★, as a birth or wedding has *(Claude's, one number; the designer may change it)*.
 - **"Store enough food before winter"** *(Claude's, settled with 6.1b)*: no number of its own. It is enough when the food in stock lasts, at the rate of the week that ended, as many weeks as winter has (`RunningOut` knows the rate, the calendar the weeks). Asked only in autumn. "Nobody hungry all winter": no `WentHungry` from winter's first week to its last, told as the winter ends; a company that begins in winter has none.
 - **The week's tiny story of one worker (1461)** gives a mood, so it isn't Records'. If it stays, it belongs to Events. See part 13.
 

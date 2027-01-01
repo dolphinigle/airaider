@@ -20,7 +20,6 @@ internal sealed class NotBuiltYet : Module
     {
         foreach (string name in Numbers) Number(name);
 
-        to.Fact<UnitCaughtAgain>();
         to.Condition<FoodLastsTheWinter>((_, _, _) => false);
         to.Condition<NobodyHungryAllWinter>((_, _, _) => false);
 

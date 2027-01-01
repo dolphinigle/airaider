@@ -17,7 +17,7 @@ public static class Bonds
 
     /// <summary>
     /// Once everything has moved: the highest step so far, whether they still ask anything of us, and whether we owe them. A step that was
-    /// lost and won back is no news.
+    /// lost and won back is no news, but that they give us work again is.
     /// </summary>
     internal static void LookAtThem(Change change)
     {
@@ -29,8 +29,8 @@ public static class Bonds
             bool bringsWork = step.Shares > 0, isInDebt = change.Now.IsInDebtTo(faction);
             change.SetBond(faction, bond => bond with { BringsWork = bringsWork, IsInDebt = isInDebt, Highest = step.From is { } from && from > bond.Highest ? from : bond.Highest });
             if (step.From > was.Highest) change.Tell(new StepReached(faction, step.Key));
-            if (bringsWork) change.TellFirst(faction, new(FirstKind.Quest));
-            else if (was.BringsWork) change.Tell(new WorkStopped(faction));
+            if (bringsWork && !was.BringsWork && !change.TellFirst(faction, new(FirstKind.Quest))) change.Tell(new WorkAgain(faction));
+            if (was.BringsWork && !bringsWork) change.Tell(new WorkStopped(faction));
             if (isInDebt && !was.IsInDebt && !change.TellFirst(faction, new(FirstKind.MayRaid))) change.Tell(new InDebtAgain(faction));
             if (was.IsInDebt && !isInDebt) change.Tell(new DebtSettled(faction));
         }

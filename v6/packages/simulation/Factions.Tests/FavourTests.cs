@@ -99,6 +99,7 @@ public sealed class FavourTests
         Assert.Equal(new WorkStopped(Elves), Told().Single());
         Assert.Empty(Told());
         _game.Likes(Elves, 25);
+        Assert.Equal(new WorkAgain(Elves), Told().Single());
         Assert.Empty(Told());
         _game.Likes(Elves, 45);
         Assert.Equal(new StepReached(Elves, Forty), Told().Single());

@@ -25,8 +25,8 @@ public sealed record MayCollect(Key<Faction> Faction) : Condition;
 /// <summary>It has such a war or pact with somebody.</summary>
 public sealed record InRelation(Key<Faction> Faction, Key<RelationKind> Kind) : Condition;
 
-/// <summary>It will come to that.</summary>
-public sealed record RelationIsBrewing(Key<Faction> Faction, Key<RelationKind> Kind) : Condition;
+/// <summary>What was told is of a war or pact of this kind that has all of these in it.</summary>
+public sealed record ToldOfRelation(Key<RelationKind> Kind, Seq<Key<Faction>> With) : Condition;
 
 /// <summary>Most of our mercs are of its people.</summary>
 public sealed record SendsFirstEnvoy(Key<Faction> Faction) : Condition;
@@ -49,7 +49,7 @@ internal static class InContent
         to.Condition<FactionsAreAtOdds>((reading, _, _) => reading.Relations().Any(relation => relation.IsRunning && reading.Def(relation.Kind).IsConflict));
         to.Condition<MayCollect>((reading, asked, _) => reading.FactionsAreOpen() && reading.BondWith(asked.Faction).MayRaid && reading.IsInDebtTo(asked.Faction));
         to.Condition<InRelation>((reading, asked, _) => reading.RunningOf(asked.Faction)?.Kind == asked.Kind);
-        to.Condition<RelationIsBrewing>((reading, asked, _) => reading.Relations().Any(relation => !relation.IsRunning && relation.Has(asked.Faction) && relation.Kind == asked.Kind));
+        to.Condition<ToldOfRelation>((reading, asked, cast) => RelationOf(cast.Told) is { } told && reading.Relation(told) is { } relation && relation.Kind == asked.Kind && asked.With.All(relation.Has));
         to.Condition<SendsFirstEnvoy>((reading, asked, _) => reading.FirstEnvoyFrom() == asked.Faction);
         to.Effect<AddFavour>((change, add, _, why) => change.AddFavour(add.Faction, add.By, why));
         to.Effect<GiveFirst>((change, give, _, _) => change.GiveFirst(give.Faction, give.What));
@@ -60,6 +60,15 @@ internal static class InContent
     /// <summary>That of most of our mercs. None: we have nobody.</summary>
     internal static Key<Faction>? FirstEnvoyFrom(this Reading reading) => reading.Mercs().GroupBy(unit => reading.Unit(unit).People).OrderByDescending(people => people.Count()).ThenBy(people => people.Key)
         .Select(people => (Key<Faction>?)reading.Defs<Faction>().Single(faction => faction.People == people.Key).Key).FirstOrDefault();
+
+    private static Id<Relation>? RelationOf(Fact? told) => told switch
+    {
+        RelationBrews brews => brews.Relation,
+        RelationDue due => due.Relation,
+        RelationOver over => over.Relation,
+        RelationBegan began => began.Relation,
+        _ => null,
+    };
 
     private static bool Likes(Reading reading, LikesUs asked, Cast nobody)
     {

@@ -84,6 +84,11 @@ public sealed class ConditionsTests
         Assert.True(Holds(new PeopleHere { Standing = Standing.Thrall, People = new("orc") }, _elf));
         Assert.False(Holds(new PeopleHere { Standing = Standing.Captive }, _elf));
         Assert.True(Holds(new PeopleHere { Skill = Lore }, _elf));
+        Assert.False(Holds(new ThrallsAreMany(), _elf));
+        Id<Unit>[] thralls = [.. _game.Make(3, AMerc)];
+        _game.Do(change => { foreach (Id<Unit> who in thralls) change.Join(who, Standing.Thrall, Arrival.Hired); });
+        Assert.True(Holds(new ThrallsAreMany(), _elf));
+        _game.Do(change => { foreach (Id<Unit> who in thralls) change.Leave(who, Departure.Sold); });
         _game.Do(change => change.Leave(_orc, Departure.Sold));
         Assert.False(Holds(new PeopleHere { Standing = Standing.Thrall }, _elf));
         Id<Unit> another = _game.Make(1, AMerc with { Leans = [new PeopleLean(Surely, new("elf"))] })[0];

@@ -18,7 +18,12 @@ public sealed class BetweenTests
     {
         Relation relation = Brews();
         Assert.Equal(_game.Now.Week() + 4, relation.BeginsFrom);
-        Assert.True(_game.Now.Holds([new RelationIsBrewing(relation.A, relation.Kind)], Cast.Nobody));
+        Fact brews = new RelationBrews(relation.Id);
+        Key<Faction> other = _game.Now.Defs<Faction>().First(faction => !relation.Has(faction.Key)).Key;
+        Assert.True(IsOf(relation.Kind, relation.B, relation.A));
+        Assert.True(IsOf(relation.Kind, relation.A));
+        Assert.False(IsOf(relation.Kind, relation.A, other));
+        Assert.False(IsOf(_game.Now.Defs<RelationKind>().First(kind => kind.Key != relation.Kind).Key, relation.A));
         Assert.InRange(relation.Weeks, 8, 12);
         Assert.NotEqual(relation.A, relation.B);
         int told = _game.Now.Week();
@@ -38,6 +43,8 @@ public sealed class BetweenTests
         Assert.Equal(_game.Now.Def(relation.Kind).IsConflict, relation.Winner is { } winner && relation.Has(winner));
         _game.Do(change => change.EndRelation(relation.Id));
         Assert.Null(_game.Now.RunningOf(relation.A));
+
+        bool IsOf(Key<RelationKind> kind, params Key<Faction>[] with) => _game.Now.Holds([new ToldOfRelation(kind, [.. with])], Cast.Of(brews));
     }
 
     [Fact]

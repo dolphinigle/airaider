@@ -53,7 +53,7 @@ public enum Comparison { Same, AtLeast, AtMost, StandsAt, IsThere, IsA, Some }
 
 /// <summary>What one field of a told fact has to be.</summary>
 /// <param name="Field">Or what lies in it, as deep as need be: "Quest.Difficulty".</param>
-/// <param name="Value">With IsThere whether it is, with IsA its type, with Some what has to be so of one of them.</param>
+/// <param name="Value">With IsThere whether it is, with IsA its kind, with Some what has to be so of one of them.</param>
 public sealed record FieldRule(string Field, Comparison Is, object Value)
 {
     /// <summary>Nothing too when what it would lie in isn't there.</summary>
@@ -64,8 +64,11 @@ public sealed record FieldRule(string Field, Comparison Is, object Value)
         Comparison.AtLeast => value is IComparable number && number.CompareTo(Value) >= 0,
         Comparison.AtMost => value is IComparable number && number.CompareTo(Value) <= 0,
         Comparison.IsThere => value is not null == (bool)Value,
-        Comparison.IsA => value?.GetType() == (Type)Value,
+        Comparison.IsA => value is not null && (OfKind)Value is var asked && value.GetType() == asked.Kind && asked.Fields.All(rule => rule.Fits(rule.In(value))),
         Comparison.Some => value is IEnumerable all && all.Cast<object>().Any(one => ((Seq<FieldRule>)Value).All(rule => rule.Fits(rule.In(one)))),
         _ => Value.Equals(value),
     };
 }
+
+/// <summary>It is of this kind, and its own fields are so.</summary>
+public sealed record OfKind(Type Kind, Seq<FieldRule> Fields);

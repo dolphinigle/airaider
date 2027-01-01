@@ -8,7 +8,11 @@ internal static class ContentRules
     private static readonly string[] Pages =
         ["captives", "factions", "fort", "fortune", "goods", "items", "jobs", "morale", "people", "prestige", "quests", "recruits", "relics", "side-quests", "squad", "terror", "toggles", "week"];
 
-    public static void Add(Registry to) => to.Check<Goal>((reading, goal) => [.. OfGoal(reading, goal), .. goal.Steps.SelectMany(step => OfStep(reading, step))]);
+    public static void Add(Registry to)
+    {
+        to.Check<Goal>((reading, goal) => [.. OfGoal(reading, goal), .. goal.Steps.SelectMany(step => OfStep(reading, step))]);
+        to.Check<News>((_, news) => news.Stories.Count == 0 || news.After.Count == 0 ? ["it has no story, or nothing it tells of."] : []);
+    }
 
     private static IEnumerable<string> OfGoal(Reading reading, Goal goal)
     {

@@ -8,5 +8,8 @@
     <ProjectReference Include="../../simulation/Trade/Trade.csproj" />
     <ProjectReference Include="../../simulation/Epithets/Epithets.csproj" />
     <ProjectReference Include="../../simulation/Retirement/Retirement.csproj" />
+    <ProjectReference Include="../../simulation/Fort/Fort.csproj" />
+    <ProjectReference Include="../../simulation/Events/Events.csproj" />
+    <ProjectReference Include="../../simulation/Records/Records.csproj" />
   </ItemGroup>
 </Project>

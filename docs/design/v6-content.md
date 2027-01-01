@@ -91,10 +91,9 @@ The check runs over the result of 1 to 3. *Mercenary company* replaces nothing t
 | What can lie on the quests → `quests/conditions.json` | Quests | 7 | [Quests.md](v6-modules/Quests.md) rule 7 | md | | ready |
 | Factions → `factions/factions.json` | Factions | 9 | `v5:data/factions.ts` with the changes in [Factions.md](v6-modules/Factions.md) part 9 | ts | Bandit, Thug → Outlaw; steps, decay, relations from `P.factions`, `v5:factions/relations.ts` | ready |
 | Trade, contracts, prestige, epithet counts, training | their owners | small | the `P.` tables named on their pages | ts | the ladder as 105 finished rows ([Prestige.md](v6-modules/Prestige.md)) | ready |
-| Events → `events/events.jsonl` | Events | **7,337** and 1,118 | E-0553 `table/final/four.jsonl` (random 6,890, queued 356, must 61); `one.jsonl` (`slot` queued: 749 of the family, 369 others) | jsonl | part 3 and 5; `weight` from `weights.py` and `table/final/weights.json` | partly: conditions of the 1,118 |
-| Fame events → `events/fame.jsonl` | Events | 342 | E-0553 `table/final/fame.jsonl` | jsonl | `NW` … → the kingdom there (E-0553 `tiers.py` `LAND`); tier → `TierAtLeast`; star 4 for all (4075) | ready |
+| Events → `events/events.jsonl` | Events | **8,723**: 6,819 random, 1,813 queued (749 of the family, 342 of fame), 91 must | E-0553 `table/final/four.jsonl`, `one.jsonl` (`slot` queued), `fame.jsonl`; E-0767 `roles.json` | jsonl | `week_news.py`; `weight` from `weights.py` and `table/final/weights.json` | done (6.1a) |
 | Sizes of events → `balance.json` | Events | by star | the table "Sizes by star" in [Events.md](v6-modules/Events.md) part 9 | md | | ready |
-| Small news → `records/news.jsonl` | Records | **758** | E-0553 `table/final/one.jsonl` (`slot` minor) | jsonl | `row` + `thing` → the fact that brings it | partly: which fact |
+| Small news → `records/news.jsonl`, `records/news-kinds.json` | Records | **752** of 39 kinds | E-0553 `table/final/one.jsonl` (`slot` minor) | jsonl | `week_news.py`: each kind, how often it is told, and its fact | done (6.1a) |
 | Epithets → `epithets/epithets.json` | Epithets | 87, with the 21 Masters 107 | only the tables of [epithets.md](epithets.md) | md | deed and "also true" to words and `about`; **conditions written by hand** | **missing** as data |
 | Goals → `records/goals.json` | Records | 56 with 184 steps, 15 families | E-0696 `paths.py` (`PATHS`, `FAM`); buttons E-0701 `mock/play/go.js` (`GO`) | py, js | "q2 b2" → keys; **conditions written by hand** | partly |
 | Decorations → `fort/decorations.json` | Fort | 161, and 2 to be drawn (B61) | `assets:decorations/decorations.json` | json | gift by key; marks in the new form: `assets:v6/decorations/effects.json` | ready |
@@ -137,7 +136,7 @@ All go to `text/en/`. "Files" = how many the kind is split into.
 | Quest texts | Quests | 7,740 | E-0683 `quest-texts.jsonl` | 360, a place each: `big/en/quests/notices/` | done |
 | Envoys: opening words; greetings | Quests; Factions | 6,300; 9,900 | E-0725 `openings.jsonl`; E-0753 `lines.json` | 360: `big/en/quests/openings/`; 1 | done, each with its expression; greetings with 6.1b |
 | Who asks for a quest | Quests | 2,043 and 9 × 196 to 199 | `v5:data/quest-givers.json` | 1: `big/en/quests/askers.json` | done |
-| Events' stories | Events | about 33,500 | in the events' rows, `cards` | a file for each 500 events | partly |
+| Events' stories | Events; Records | about 33,500 | in the events' rows, `cards` | `big/en/events/`, `big/en/records/news/`: a file for each 100 rows | done (6.1a) |
 | **Letters of the retired** | Retirement | 158,719: greetings (each life's own, and common ones), *what I do now*, memories, each life's own farewell (4246) | E-0778 `texts/` and `ends/`; written archetype by archetype | 165 | accepted (B60) |
 | Titles of retiring and of coming back; comments on both | Retirement; the comments are lines, Units | five for each of the 262 jobs, each way; 6,414 | E-0778 `titles.txt`, `titles-back.txt`; E-0684 group `retire` | 1; with the lines | titles accepted, comments written |
 | Memories' lines | Records | 70, 52 tie phrases | [memories.json](memories.json) | 1 | ready |
@@ -198,25 +197,14 @@ A relic's `plus` and `share` are for one star *(Claude's)*, and stand among the 
 ### An event
 
 ```json
-{"key": "e0001", "comes": "random", "star": 2, "side": "bad",
- "cast": {"A": "merc", "B": "thrall"},
- "when": [{"HasTrait": {"who": "A", "trait": "deceitful"}}],
- "does": [{"BonusForAWhile": {"stat": "UnitWork", "whom": "B", "way": "down"}}],
- "tellings": [{"key": "e0001-1", "A": "man", "B": "man", "poses": {"A": "talk", "B": "angry"}}, …]}
+{"key": "e0004", "comes": "random", "star": 1, "side": "bad",
+ "when": [{"HasDisposition": {"who": "B", "disposition": "cheerful-survivor"}}, {"Not": {"that": {"SpiritsAreLow": {"who": "A"}}}}],
+ "cast": {"a": "merc", "b": "thrall"},
+ "does": [{"MovesTerror": {"of": "thralls", "way": "down"}}],
+ "stories": [{"a": "man", "b": "man", "poses": {"a": "walk", "b": "celebrate"}}, …]}
 ```
 
-Words: `"e0001-1": {"title": "A Fever He Never Had", "text": "{B}, a thrall, saw {A} stealing bread. …"}`.
-
-| Field | Rule |
-|---|---|
-| `cast` | nobody, `A`, or `A` and `B`; each `merc`, `thrall`, `captive` or `any`. From the words `kind` of today, no longer a condition |
-| `comes` | `random`, `must`, `after` (queued: with the fact in `told`) |
-| `way` | up or down only. How much is worked out by [Events.md](v6-modules/Events.md) rule 11; no row names an amount |
-| `tellings` | 1 to 32 a row, most have 4. Who is meant stands in fields. The 37 ways today's data say it (`who`: "men", "{A} a woman merc", "our squad, nobody named" …) all fall into: a man or a woman for each of the cast, or `men`, `women`, `both`, `nobody` for the whole company |
-| `weight` | 1 or less, in hundredths: Events.md rule 8; `weights.py` works it out over the whole list, so it runs again when the list grows |
-| `romantic` | which of `A`, `B` is in a romantic role, so that the avatar and their spouse are never cast in it (4001; E-0767) |
-| `off` | on a telling: the reason why it never comes again (4011). It keeps its key and picture |
-| `poses` | one of the look's poses for each, or `all`. Eleven words are used: talk, work, surprised, idle, celebrate, walk, rest, angry, sad, attack, leisure |
+Words, in `big/en/events/`: `"e0004": [["title", "text"], …]`, in the order of the stories. Small news has the same stories and words, its heading before them, and only `after`: the fact it tells of. Every field: [Events.md](v6-modules/Events.md) part 9. *(Built so 1 January 2027; the sketch that stood here had its effects in the shared language and a key for each telling.)*
 
 **Does the shared language say what the 7,337 + 1,118 rows need?** *(Checked by hand over the first 6,519; the newer ones use the words added to [Events.md](v6-modules/Events.md) part 9 and no others.)* Every word used today has its word in [all-words.md](v6-modules/all-words.md) section 4, but for these:
 
@@ -309,7 +297,7 @@ Words: "Raised Their Voice"; "A calm person passed an Intimidation check on a Ni
 | Row | Needs | Mend |
 |---|---|---|
 | Same Leg Again (healed, and wounded there again on the *very next* quest); Never Sat Down (16 weeks in a row) | something that happened before | a count or note in `Deeds` ([Epithets.md](v6-modules/Epithets.md)); no new word |
-| Twenty years of service | 33 kinds, by the merc's personality (24) or people (9): 66 events ask `epithet is brave` | one epithet `twenty-years`; the event asks `HasEpithet twenty-years` **and** `HasTrait brave` |
+| Twenty years of service | 33 kinds, by the merc's personality (24) or people (9): 66 events ask `epithet is brave` | one epithet `twenty-years`; the event comes after `EpithetEarned` of it **and** asks `HasTrait brave` |
 
 ### A goal
 
@@ -394,7 +382,7 @@ Its marks stay in that row, since people wrote them. The old field `type` become
 | 7 | `looks` | 6,186 in all six sources (31 December; since then 6,511, and the 325 new ones wait for their sheets and backgrounds); left over: nine of `map.json`, and the 36 of E-0763 `broken-out.json` (point 4044); every archetype has a look of each group; every archetype and disposition in it exists |
 | 8 | `enemies`, `envoys`, `voices`, `sounds` | 4,608 (128 a kind), 72; 50 clips a set; every sound named in a row is in `sounds.json` |
 | 9 | `texts`: the letters, titles and comments of the retired (their homes, lives and jobs with them); lines with faces, stories, names, quest texts, envoys' words | the counts of part 2; as many faces as lines; a story for every archetype, background, gender, merc and captive |
-| 10 | `events`, `fame`, `news` | 7,337 + 1,118, 342, 758; **how often each word is used, before and after, is the same;** every good, building, place, disposition exists; no free wording left |
+| 10 | `week_news` (all events and the small news), `events` (the list's words) | *Done:* 8,723 and 752; **how often each word is used, before and after, is the same;** every good, building, place, disposition exists; no free wording left; 80 rows left out, each named |
 | 11 | `epithets`, `goals`, `decorations` | 86 and the 21 Masters (107), 56 with 184 steps, 163; every condition is a known word; every decoration is given by something, every achievement and goal gives one |
 | 12 | `balance` (written by `tools/balance`) | each field so marked has its number, and no other |
 
@@ -436,10 +424,10 @@ Known and listed in [v6-todo.md](../v6-todo.md): B17, B18, B25, B39, C1, C2, C28
 |---|---|---|---|
 | 1 | *Done 31 December 2026:* the epithet names of Protector, Snitch and Still in charge (E-0714) | | |
 | 2 | *Done 1 January 2027 (6.4, 6.1b):* the conditions of the epithets and of the 184 goal steps, and when each goal unlocks and appears | | |
-| 3 | **369 queued events and 758 small news have no conditions** (the family's 749 need none). What brings them is only in `row` and `thing` ("Orc Horde / recruit20", "Wolfkin Tribes + Orc Horde + trade war", "5★") | the implementor: a list `row` → fact, 47 kinds of row (43 of them small news, 469 things in them) | converter 10 |
-| 4 | *Not mended, minor (point 4063): the import leaves such an event out (Claude's).* **29 events name goods that are gone:** wands, fine wands, winterwear (e0345, e1047, e1151, e1471, e1993, e2082 …) | the writer of the events | 29 rows: another good, the text with it |
+| 3 | *Done 1 January 2027 (6.1a):* the facts of the 369 queued events and the small news, by the list `row` → fact in `week_news.py` | | |
+| 4 | *Not mended, minor (point 4063): the import leaves such an event out (Claude's).* **59 events and 5 small news name goods that are gone:** wands, fine wands, winterwear (e0345, e1047, e1151, e1471, e1993, e2082 …) | the writer of the events | 29 rows: another good, the text with it |
 | 5 | *The same (point 4063).* **Needs of the wrong side,** and other odd words: the last three rows of the table in part 3 | the writer of the events | 10 rows |
-| 6 | **Five "must" events have a captive in the cast** (e0059, e1045, e2496, e3853, e5104: a captive runs away), though Events.md says "No captive" | Events.md | the cast allows `captive`, for escapes only |
+| 6 | *Settled (6.1a).* **Five "must" events have a captive in the cast** (e0059, e1045, e2496, e3853, e5104: a captive runs away), though Events.md says "No captive" | Events.md | the cast allows `captive`, for escapes only |
 | 7 | **Goal p4** can't be finished before prestige tiers 22 to 25 exist | nobody: "A great name" stays as it is; its last steps can't be reached at Early Access (3845) | the check lets this one pass by name |
 | 8 | *Settled (6.1b):* goal n2, "Store enough food before winter": it lasts the winter at last week's rate ([Records.md](v6-modules/Records.md) part 12) | | |
 | 9 | **The 41 special upgrades** (Medium quests, Strong lean, Do not drop, …) are names without data; what they do is in v5's code and on the modules' pages | the implementor | 41 rows by hand |
