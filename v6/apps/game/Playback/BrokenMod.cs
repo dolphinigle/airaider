@@ -1,5 +1,6 @@
 using Godot;
 using Misfits.Core;
+using Misfits.Game.Asked;
 using Misfits.Game.Battle;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Pieces;
@@ -23,7 +24,7 @@ internal sealed partial class BrokenMod : Node2D
         {
             (half.ClipContents, half.Size, half.MouseFilter) = (true, new(Side / 2, Side), Control.MouseFilterEnum.Ignore);
             Ornament coin = new(kit, "round") { Size = new(Side, Side), Position = new(-number * Side / 2, 0) };
-            coin.AddChild(new Icon(kit, MoveSigns.OfMod(mod), null) { CustomMinimumSize = Vector2.Zero, Position = new(18, 18), Size = new(Side - 36, Side - 36), Material = Colours.Edged });
+            coin.AddChild(new Icon(kit, FightSigns.Of(mod.Mod), null) { CustomMinimumSize = Vector2.Zero, Position = new(18, 18), Size = new(Side - 36, Side - 36), Material = Colours.Edged });
             half.AddChild(coin);
             AddChild(half);
         }

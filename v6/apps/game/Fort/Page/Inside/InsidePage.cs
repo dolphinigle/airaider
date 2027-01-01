@@ -60,7 +60,7 @@ internal sealed partial class InsidePage : Control, IOpenPage
         (_kit, _open, _playing, _building, _goes, ClipContents) = (kit, open, playing, building, goes, true);
         _bar = new(kit, goes);
         _stage = new(kit);
-        _crew = new(kit, Ask, Do);
+        _crew = new(kit, Ask, Do, () => goes(Goes.Quests));
         _idle = new(kit) { Visible = false };
         _hand = new(kit, new HolidayMoves(this, _idle, () => _sheet as HolidaySheet, playing));
         _above = Print();
@@ -240,6 +240,7 @@ internal sealed partial class InsidePage : Control, IOpenPage
         (_, { Classroom: not null }) => Signs.Numbers + "captives-held",
         (_, { Control: not null }) => Signs.Numbers + "control",
         (_, { Holiday: not null }) => Signs.Is + "on-vacation",
+        (_, { WarRoom: not null }) => "menus-and-layers/quests",
         _ => "buildings/" + view.Building,
     };
 
@@ -247,7 +248,7 @@ internal sealed partial class InsidePage : Control, IOpenPage
     {
         Part.Upgrades => new(Line.Of("fort-page/inside/upgrades"), view.Upgrades.CanBuy > 0 ? view.Upgrades.CanBuy : null),
         Part.Beds => new(Line.Of("fort-page/inside/beds")),
-        _ => new(view switch { { Tiles: not null } => Line.Of("fort-page/inside/tiles"), { Lessons: not null } => Line.Of("fort-page/inside/lessons"), { Classroom: not null } => Line.Of("fort-page/inside/captives"), { Pens: not null } => Line.Of("fort-page/inside/cells"), { Control: not null } => Line.Of("fort-page/inside/control"), { Holiday: not null } => Line.Of("fort-page/inside/on-vacation"), _ => Line.Of("fort-page/inside/room") }),
+        _ => new(view switch { { Tiles: not null } => Line.Of("fort-page/inside/tiles"), { Lessons: not null } => Line.Of("fort-page/inside/lessons"), { Classroom: not null } => Line.Of("fort-page/inside/captives"), { Pens: not null } => Line.Of("fort-page/inside/cells"), { Control: not null } => Line.Of("fort-page/inside/control"), { Holiday: not null } => Line.Of("fort-page/inside/on-vacation"), { WarRoom: not null } => Line.Of("fort-page/inside/quests"), { Arsenal: not null } => Line.Of("fort-page/inside/battle-items"), _ => Line.Of("fort-page/inside/room") }),
     };
 
     private HBoxContainer Auto(AutoView auto)

@@ -1,5 +1,6 @@
 using Godot;
 using Misfits.Core;
+using Misfits.Game.Asked;
 using Misfits.Game.Fort.Page.Build;
 using Misfits.Game.Fort.Page.Held;
 using Misfits.Game.Kit;
@@ -161,7 +162,7 @@ internal sealed partial class ItemTile : Pressable
         Control inside = new() { MouseFilter = MouseFilterEnum.Ignore, Modulate = Colors.White with { A = isUsed ? .5f : 1 } };
         AddChild(inside);
         // At the left its picture, what it costs and whom it is made against; at the right its name and what it does.
-        inside.AddChild(new Icon(kit, "battle-items/" + item.Item, null) { CustomMinimumSize = Vector2.Zero, Position = new(7, 5), Size = new(46, 46) });
+        inside.AddChild(new Icon(kit, "battle-items/" + item.Item, null) { CustomMinimumSize = Vector2.Zero, Position = new(7, 5), Size = new(46, 46) }.Asking(kit, new Topic.OfBattleItem(item.Item)));
         // What it does begins where its name ends.
         Words name = new(kit, item.Name, TextSize.Small, Weight.Heavy) { Wraps = true, Position = new(Left, 3) };
         float says = item.Beats is null ? Left : Left + 38, ends = 3 + name.HighAt(Right - Left);
@@ -177,7 +178,7 @@ internal sealed partial class ItemTile : Pressable
         if (item.Beats is { } beats)
         {
             inside.AddChild(new Plate(item.BeatsHere ? Colours.Good : Colours.Faint) { Position = new(Left, ends + 3), Size = new(34, 34) });
-            inside.AddChild(new Icon(kit, "quest-and-elite-mods/" + beats.Key, Line.Of(item.BeatsHere ? "board/beats-here" : "board/beats", ("mod", beats.Name))) { CustomMinimumSize = Vector2.Zero, Position = new(Left + 3, ends + 6), Size = new(28, 28) });
+            inside.AddChild(new Icon(kit, FightSigns.Of(beats.Key), Line.Of(item.BeatsHere ? "board/beats-here" : "board/beats", ("mod", beats.Name))) { CustomMinimumSize = Vector2.Zero, Position = new(Left + 3, ends + 6), Size = new(28, 28) }.Asking(kit, new Topic.OfFoeMod(beats.Key)));
         }
         if (item.About.Count > 0) inside.AddChild(new Words(string.Join(". ", item.About.Select(kit.Book.Say)), TextSize.Small) { GivesWay = true, Position = new(says, ends), Size = new(Right - says, High - 4 - ends) });
         if (isUsed) AddChild(new Words($"{item.CarriedBy}", TextSize.Heading, Weight.Heavy) { Align = HorizontalAlignment.Right, Position = new(140, High - 42), Size = new(60, 38) });

@@ -1,4 +1,5 @@
 using Godot;
+using Misfits.Game.Asked;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Layers;
 using Misfits.Game.Kit.Pieces;
@@ -15,7 +16,7 @@ internal sealed partial class QuestSigns : Control
     public QuestSigns(KitTools kit, QuestShow show)
     {
         float at = 0;
-        foreach (ModView mod in show.Mods.AsEnumerable()) Add(MoveSigns.OfMod(mod), new(mod.Name, mod.About));
+        foreach (ModView mod in show.Mods.AsEnumerable()) Add(FightSigns.Of(mod.Mod), new(mod.Name, mod.About));
         foreach (ConditionOnNotice on in show.Conditions.AsEnumerable()) Add(Signs.Of(on.What), new(on.Name, on.About));
         (Size, MouseFilter) = (new(at, Round), MouseFilterEnum.Ignore);
         if (at > 0) AddChild(new Ornament(kit, "divider") { Position = new(at - 2, -4), Size = new(8, Round + 8) });

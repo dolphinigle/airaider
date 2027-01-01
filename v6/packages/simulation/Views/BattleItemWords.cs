@@ -11,7 +11,7 @@ public static class BattleItemWords
     public static Seq<Line> AboutItem(this Reading reading, BattleItem item) => item.Does.SelectMany(part => Lines(reading, part)).ToSeq();
 
     /// <summary>In whole percent: nobody weighs a quarter of one.</summary>
-    private static Share InWhole(Share share) => Share.Percent(Rounding.Divide(share.Parts, Share.Percent(1).Parts));
+    internal static Share InWhole(Share share) => Share.Percent(Rounding.Divide(share.Parts, Share.Percent(1).Parts));
 
     private static IEnumerable<Line> Lines(Reading reading, BattlePart part) => part switch
     {

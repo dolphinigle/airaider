@@ -139,7 +139,7 @@ internal sealed class GoodsBook(Reading reading, Forecast? coming)
             Recipe way = made.OrderByDescending(IsOpen).First();
             yield return At(UseKind.Made, reading.NameOf(into.Key), way.Building, IsOpen(way), isOn: true, into.Tier) with { Into = into.Key };
         }
-        foreach (BattleItem item in _items[good]) yield return At(UseKind.Quest, reading.NameOf(item.Key), Arsenal, IsBought(Arsenal, item.UnlockedBy), isOn: true, item.Tier) with { Item = item.Key.Name };
+        foreach (BattleItem item in _items[good]) yield return At(UseKind.Quest, reading.NameOf(item.Key), Arsenal, IsBought(Arsenal, item.UnlockedBy), isOn: true, item.Tier) with { Item = item.Key.Name, Is = new Topic.OfBattleItem(item.Key) };
     }
 
     public Seq<int> BuildsTiers(Key<Good> good) => _builds[Holdings.Of(good)].Distinct().Order().ToSeq();

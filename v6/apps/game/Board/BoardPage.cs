@@ -30,7 +30,7 @@ internal sealed partial class BoardPage(KitTools kit, Playing playing, QuestAnsw
 
     public override void _Ready()
     {
-        _list = new(kit, NoticeSlot.High, () => new NoticeSlot(new(kit, opens), new(kit, Line.Of("board/call-back"), () => playing.Does(new ClearSquad()))), Fill, Line.Of("board/nothing")) { Columns = Across };
+        _list = new(kit, NoticeSlot.High, () => new NoticeSlot(new(kit, opens), new(kit, Line.Of("board/call-back"), () => playing.Does(new ClearSquad()), size: ButtonSize.Small)), Fill, Line.Of("board/nothing")) { Columns = Across };
         foreach (Control part in new Control[] { _wood, _title, _plaque, _week, _list, _map, _frame, _close }) AddChild(part);
         Resized += Place;
         Place();

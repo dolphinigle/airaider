@@ -1,8 +1,8 @@
 {
-  "dark": {"name": "Dark"},
-  "fire": {"name": "Fire"},
-  "frost": {"name": "Frost"},
-  "lightning": {"name": "Lightning"},
-  "physical": {"name": "Physical"},
-  "spirit": {"name": "Spirit"}
+  "dark": {"name": "Dark", "flavor": "It goes through a shield like smoke."},
+  "fire": {"name": "Fire", "flavor": "It hurts, and then it spreads."},
+  "frost": {"name": "Frost", "flavor": "Cold enough to break a sword."},
+  "lightning": {"name": "Lightning", "flavor": "It lands before you hear it."},
+  "physical": {"name": "Physical", "flavor": "Steel, sticks and bare fists."},
+  "spirit": {"name": "Spirit", "flavor": "Prayers that hit back."}
 }

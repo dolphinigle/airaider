@@ -33,10 +33,16 @@ public static class WarRoom
     public static Seq<Key<Difficulty>> CardsToDeal(this Reading reading)
     {
         Mix mix = reading.MixNow();
-        Key<Difficulty> easiest = reading.Defs<Difficulty>().MinBy(one => one.Order)!.Key;
-        int all = (int)(reading.Raise(QuestsModule.BoardCards, reading.The<QuestNumbers>().Cards).Total.Hundredths / Amount.Of(1).Hundredths), easy = Math.Max(1, all - mix.Cards.Count);
         bool needsStanding = mix.HasStanding && !reading.Board().Any(quest => quest.Difficulty == mix.OpenedBy && quest.Origin == Origin.Ordinary && quest.LastWeek >= reading.Week());
-        return [.. Enumerable.Repeat(easiest, easy), .. mix.Cards, .. needsStanding ? new[] { mix.OpenedBy } : []];
+        return [.. reading.CardsOf(mix), .. needsStanding ? new[] { mix.OpenedBy } : []];
+    }
+
+    /// <summary>The cards of a board by this mix, without the one that stands for weeks: what it doesn't name is easy.</summary>
+    public static Seq<Key<Difficulty>> CardsOf(this Reading reading, Mix mix)
+    {
+        Key<Difficulty> easiest = reading.Defs<Difficulty>().MinBy(one => one.Order)!.Key;
+        int all = (int)(reading.Raise(QuestsModule.BoardCards, reading.The<QuestNumbers>().Cards).Total.Hundredths / Amount.Of(1).Hundredths);
+        return [.. Enumerable.Repeat(easiest, Math.Max(1, all - mix.Cards.Count)), .. mix.Cards];
     }
 
     /// <summary>What is wanted and unwanted, of what the War Room can do now.</summary>
