@@ -1,9 +1,9 @@
-"""Classic RPG event ideas that the list lacks (rpg_gaps.py, rpg_gaps2.py, rpg_find.py looked), ideas only: table/rpg/ideas2.txt (new), ideas.txt (first round, those not picked) -> raw/rpg/page/index.html"""
+"""Classic RPG event ideas that the list lacks (rpg_gaps.py, rpg_gaps2.py, rpg_find.py looked), ideas only: table/rpg/ideas3.txt (new), ideas2.txt and ideas.txt (rounds one and two, those not picked) -> raw/rpg/page/index.html"""
 import html, re
 h = html.escape; S = {}; k = None
-PICK = {r.split(' | ')[0].strip('| ') for r in open('table/rpg/PICKS.md') if r.startswith('| ')}  # the 30 picked are written: off the page
-for l in list(open('table/rpg/ideas2.txt')) + [x.replace('# ', '# old ') if x.startswith('# ') else x for x in open('table/rpg/ideas.txt')]:
-    if l.startswith('# '): k = l[2:].strip(); S[k] = []
+PICK = {r.split(' | ')[0].strip('| ') for f in ('PICKS', 'PICKS2') for r in open(f'table/rpg/{f}.md') if r.startswith('| ')}  # the 64 picked are written: off the page
+for l in list(open('table/rpg/ideas3.txt')) + [x.replace('# ', '# old ') if x.startswith('# ') else x for f in ('ideas2', 'ideas') for x in open(f'table/rpg/{f}.txt')]:
+    if l.startswith('# '): k = l[2:].strip(); S.setdefault(k, [])
     elif l.strip(): t, idea, star, out = [x.strip() for x in l.split(' | ')]; (t in PICK and k.startswith('old')) or S[k].append((t, idea, star, out))
 def card(n, r):
     t, idea, star, out = r; i = re.sub(r'[^a-z]+', '-', t.lower()).strip('-')
@@ -21,10 +21,10 @@ section{{padding-bottom:64px}}section>img{{display:block;width:100%;height:clamp
 summary{{cursor:pointer;padding:14px 0;font-weight:700;font-size:20px}}details ul{{margin-top:16px}}.old{{padding-top:30px}}.classic{{background:#0d3a3f}}ul{{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:30px 40px}}li{{display:grid;grid-template-columns:28px 1fr;gap:12px;align-items:start}}label{{cursor:pointer}}label p{{margin:7px 0 0}}.o{{color:#ffd98a;font-size:16px}}
 input{{width:24px;height:24px;margin:1px 0 0;accent-color:#f2c14e}}input:focus-visible,button:focus-visible,a:focus-visible{{outline:3px solid #fff;outline-offset:3px}}input:checked+label h3{{color:#f2c14e}}
 #bar{{position:sticky;bottom:0;background:#2b0a16;padding:10px 0}}#bar .in{{display:flex;gap:18px;align-items:center;flex-wrap:wrap}}button{{font:700 17px "Alegreya Sans",sans-serif;min-height:44px;padding:0 20px;border:0;border-radius:4px;background:#f2c14e;color:#2b0a16;cursor:pointer}}
-</style></head><body><header><div class=in><h1>Missing RPG classics</h1><p>{new} new event ideas, {len(S['hot'])} hotter and {len(S['classic'])} ordinary, from a search through RPG quests, Dungeons &amp; Dragons tables and anime clichés. I looked for each theme in our list of about 9,500 events and didn't find the same story. Only ideas: no finished texts, and the stars and effects are first guesses. Nearly all work with men or women.</p><p>Tick what you like, then copy the names and send them to me.</p><a href="#hotter">Hotter</a><a href="#classic">Ordinary</a></div></header>
+</style></head><body><header><div class=in><h1>Missing RPG classics</h1><p>{new} new event ideas, {len(S['hot'])} hotter and {len(S['classic'])} ordinary, from a third search through RPG quests, fairy tales and anime clichés. Each theme was looked up in our list of about 9,600 events, and none of these is the same story. Only ideas: no finished texts, and the stars and effects are first guesses. Nearly all work with men or women.</p><p>Tick what you like, then copy the names and send them to me.</p><a href="#hotter">Hotter</a><a href="#classic">Ordinary</a></div></header>
 {sec('hot', 'hotter', 'Hotter', 'Little clothing, a lot of blushing, still safe for work. Everybody in them is a grown adult.', 'hot.webp', 'Two bare-chested mercs wash at a well while women watch')}
 {sec('classic', 'classic', 'Ordinary', 'The dungeon jokes and fairy tales that everybody who plays RPGs knows.', 'classic.webp', 'A furious chieftess points at a huge red dragon below a mountain trail')}
-<section class=old><div class=in><details><summary>{len(old)} from the first round that you didn't pick</summary><ul>{"".join(card(0, r) for r in old)}</ul></details></div></section>
+<section class=old><div class=in><details><summary>{len(old)} from the first two rounds that you didn't pick</summary><ul>{"".join(card(0, r) for r in old)}</ul></details></div></section>
 <div id=bar><div class=in><button id=copy type=button>Copy my picks</button><span id=say role=status></span></div></div>
 <script>{{const B=[...document.querySelectorAll('input')],say=document.getElementById('say'),K='rpg-picks';let s=[];try{{s=JSON.parse(localStorage.getItem(K)||'[]')}}catch(e){{}}
 const P=()=>B.filter(b=>b.checked),show=()=>say.textContent=P().length+' of '+B.length+' ticked';B.forEach(b=>{{b.checked=s.includes(b.id);b.addEventListener('change',()=>{{try{{localStorage.setItem(K,JSON.stringify(P().map(x=>x.id)))}}catch(e){{}}show()}})}});show();

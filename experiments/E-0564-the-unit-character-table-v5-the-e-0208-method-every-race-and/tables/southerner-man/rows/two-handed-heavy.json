@@ -199,5 +199,45 @@
   "heritage": "tribal",
   "skin": "brown",
   "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-7",
+  "name": "Mediterranean ship-anchor fisherman",
+  "archetypeFamily": "golden himbo",
+  "twist": "A huge, sunny Mediterranean fisherman who swings a ship anchor in battle and apologizes to whoever it hits.",
+  "personality": "cheerful, strong, simple, generous, proud of his catch",
+  "expression": "a broad, bright grin, kind eyes",
+  "face": "a Mediterranean face, deep sun-tanned skin, a straight strong nose, a wide square jaw under a close black beard, bright green eyes with kind creases at the corners, thick straight black brows, short thick black curls, one small gold earring",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, deep sun-tanned skin",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with trousers, tiny open vest",
+  "clothes": "a tiny open sleeveless sea-blue vest that ends above the waist over a completely bare chest and abs, fitted sail-white fishing trousers rolled up to the knee, a wide coral-red sash wound snugly round the waist, bare feet",
+  "palette": [
+   [
+    "sea blue",
+    "#1f7fc4"
+   ],
+   [
+    "sail white",
+    "#f7f4ea"
+   ],
+   [
+    "coral red",
+    "#ee5a46"
+   ]
+  ],
+  "kit": "a huge two-handed iron ship anchor with broad curved flukes and a short heavy chain at its ring",
+  "variant": "iron ship anchor on a short chain",
+  "work": "Survival: hauling in the fishing nets, then cleaning and salting the catch for the camp",
+  "heritage": "mediterranean",
+  "skin": "tanned",
+  "dress": "southern"
  }
 ]

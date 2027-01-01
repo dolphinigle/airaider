@@ -50,22 +50,45 @@
   ]
  },
  "e8213-4": {
+  "place": "a market square in front of a printer's stall",
   "people": [
    [
-    "Azura, the calendar's August",
+    "Azura, the merc who is August, beside the stall and in the painting",
     "dragonkin",
     "woman",
     "voluptuous",
     "long blue hair, silver dragon horns and a thick blue dragon tail covered in smooth scales"
    ],
    [
-    "the distracted printer",
+    "the printer behind the stall",
     "wolfkin",
     "man",
-    "slender",
+    "mature",
     "white wolf"
+   ],
+   [
+    "the man in front with the coins",
+    "northerner",
+    "man",
+    "bear",
+    ""
+   ],
+   [
+    "the second man with coins",
+    "orc",
+    "man",
+    "hunk",
+    ""
    ]
-  ]
+  ],
+  "behind": "a few",
+  "others": [
+   "southerner"
+  ],
+  "tone": "hot",
+  "mood": "loud, proud, funny",
+  "hour": "bright noon",
+  "view": "the calendar in the middle, the people around it from the knees up"
  },
  "e8213-3": {
   "people": [
@@ -91,5 +114,55 @@
     "husky, long grey hair"
    ]
   ]
+ },
+ "e8211-2": {
+  "people": [
+   [
+    "Hana, the chaste sleeper, a strong woman of forty",
+    "orc",
+    "woman",
+    "muscular",
+    ""
+   ],
+   [
+    "the succubus, with small horns and wings",
+    "southerner",
+    "woman",
+    "voluptuous",
+    ""
+   ]
+  ]
+ },
+ "e8213-2": {
+  "place": "the guardroom of a stone gatehouse",
+  "people": [
+   [
+    "Rosalind, the merc who is July, in the doorway and in the painting",
+    "westerner",
+    "woman",
+    "voluptuous",
+    ""
+   ],
+   [
+    "the guardswoman with the open mouth",
+    "orc",
+    "woman",
+    "muscular",
+    ""
+   ],
+   [
+    "the guardswoman with the raised mug",
+    "catfolk",
+    "woman",
+    "mature",
+    "lynx, short grey-brown hair"
+   ]
+  ],
+  "behind": "nobody",
+  "others": [],
+  "tone": "hot",
+  "mood": "warm, funny, a little embarrassed",
+  "hour": "evening, lantern light",
+  "view": "the calendar in the middle, the people around it from the knees up"
  }
 }

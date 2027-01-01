@@ -199,5 +199,45 @@
   "heritage": "beach",
   "skin": "brown",
   "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-7",
+  "name": "Mediterranean bull herder",
+  "archetypeFamily": "gentle giant",
+  "twist": "A massive, soft-spoken Mediterranean bull herder whose black fighting bull follows him about like a dog.",
+  "personality": "gentle, steady, shy, patient, protective",
+  "expression": "soft shy smile, lowered eyes",
+  "face": "a Mediterranean face, olive skin, a long straight nose, high cheekbones, a strong square jaw under heavy dark stubble, full lips, shoulder-length wavy dark brown hair tied low at the nape, soft brown eyes with long dark lashes",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, warm olive skin",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-chest short herder's jacket with hide chaps",
+  "clothes": "a short rust-brown herder's jacket worn open over his bare olive chest and abs, a sky-blue scarf knotted at the neck, tight cream trousers under fringed rust-brown hide chaps, a plain leather belt, a flat wide-brimmed rust-brown hat, sturdy leather boots",
+  "palette": [
+   [
+    "rust brown",
+    "#9c4a24"
+   ],
+   [
+    "cream",
+    "#f3e6c8"
+   ],
+   [
+    "sky blue",
+    "#79bfe8"
+   ]
+  ],
+  "kit": "a long wooden herding pole, and a calm black bull at his side",
+  "variant": "herding pole, black bull",
+  "work": "Animal Handling: herding, feeding and grooming the bulls and cattle at the stables",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern"
  }
 ]

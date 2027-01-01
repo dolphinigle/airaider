@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+# The look that traces every hand to its shoulder before it judges: trace_look.sh PNG.. -> ID CLEAN | ID FAULT what (found e8278-3's third arm 3 of 3)
+for p in "$@"; do b=$(basename "$p" .png); r=$(claude -p "Read the picture $(realpath "$p"). For each person in front, one after the other: describe where each hand, arm, foot and leg is, and which shoulder or hip it joins. Hidden parts are no fault. Then the last line: CLEAN, or FAULT and exactly who has what extra or wrongly joined." --model haiku --allowedTools Read --add-dir "$(dirname "$(realpath "$p")")" </dev/null 2>/dev/null | grep -oE '(CLEAN|FAULT).*' | tail -1); echo "$b TRACE ${r:-UNSURE}" | cut -c1-280; done

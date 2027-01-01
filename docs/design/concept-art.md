@@ -806,7 +806,7 @@ Accepted (point 3272; E-0711). The working mock is the guide, for the page and f
 
 Accepted (point 3324; E-0717; [page](https://claude.ai/artifact/P9Ayc9z2wXVKkkmANByJQL)). The order is v5's (D-1117, D-1150; point 182); the rest is *Claude's*, shown and accepted.
 
-1. **The shout** (`quest-7-shout.jpg`): on Send, the tabs, seats, bar and unit list slide away and the scene fills the screen; only the quest's notice stays. The merc of seat 1 shouts a short line in a bubble, everybody in the Celebrate frame.
+1. **The shout** (`quest-7-shout.jpg`): on Send, the tabs, seats, bar and unit list slide away and the scene fills the screen; only the quest's notice stays. One of the squad, by chance (point 4333; on the picture it is the one of seat 1), shouts a short line in a bubble, everybody in the Celebrate frame.
 2. **The march** (`quest-8-march.jpg`; **in the small window of the quest's own menu, not a page of its own**, pt 3713): they walk out at the right edge, the leader first, each at a different point of the step, footprints behind them; the last one looks back and waves. Then the notice is stamped SENT.
 3. **On the map** (`quest-9-on-the-map.jpg`): back on the quest board. The squad's own sprites walk the golden route from the fort to the quest's point, the leader first, on the real world map ([world-map.md](world-map.md)), which is a little darker so that they stand out. The sent notice carries the stamp, the others fade a little.
 

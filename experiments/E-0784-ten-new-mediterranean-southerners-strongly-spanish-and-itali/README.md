@@ -28,6 +28,14 @@ Ten splashes, `raw/pics`, 1 January 2027, on https://claude.ai/artifact/Kye5gpjY
 
 Accepted (D-1103 point 4299: "all good except: mail room").
 
+## Into the cast (1 January 2027)
+
+With E-0763's own scripts, which read the people from here (`join.py`, `with763.py`; the order of the sprite lines: `sprites.sh`).
+
+- **Rows and splash lines** in E-0564 and E-0620, the three hand-made prompt changes first put into `pilot/splash.json`; splash as WebP with the faces cut out; backgrounds (all ten right at once); who gets them (`likes.py update`: 10 groups, no fault); poses and sounds in E-0646 and E-0758 (the readers named 66 ideas in the first round and 44 in the second; both lots written again).
+- **The sheets:** ten on the Codex subscription, looked at by Haiku whole and enlarged. One drawn again: roguery-7, a bare seat in the torn picture (`redraw.json`).
+- **Cut, read and labelled** as E-0763's; `after seen` writes E-0744 `raw/bulk/cast-seen/7840.json`.
+
 ## Next
 
-The ten join the Southern table (rows in `pilot/rows.json`, splash lines in `pilot/splash.json`), then faces, sprite sheets, backgrounds and names as for E-0763. The prompts of the three drawn again were mended by hand: `draw_new.py prompts` would put the old words back.
+Folder 1 packs them with the 325 of E-0763: its README "Next".

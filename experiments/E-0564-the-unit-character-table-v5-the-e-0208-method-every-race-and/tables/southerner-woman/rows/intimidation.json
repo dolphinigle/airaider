@@ -310,5 +310,44 @@
   "heritage": "tribal",
   "skin": "brown",
   "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-9",
+  "name": "Mediterranean harbour matriarch",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A calm Mediterranean matriarch in black lace who rules a feared harbour family, never raises her voice and never asks twice.",
+  "personality": "calm, commanding, courteous, patient, unforgiving",
+  "expression": "a cool, level gaze, the faintest smile",
+  "face": "a Mediterranean face, olive skin, black hair with one broad silver streak swept up high, dark hazel eyes with fine lines at the corners, soft lines beside a full, well-shaped mouth, a long straight nose, high sculpted cheekbones, dark tapered brows",
+  "body": "mature",
+  "bodyText": "a mature woman of fifty, the mature lady archetype, whose face shows it: lines at the eyes, lines beside the mouth; a stately figure with a full bust, a firm waist and rounded hips, olive throat and shoulders",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "a fitted lace gown",
+  "clothes": "a floor-length black lace gown fitted close from shoulder to knee over an opaque plum silk lining, long black gloves past the elbow, a tall tortoiseshell comb holding a short black lace mantle over her swept-up hair, a long rope of pearls",
+  "palette": [
+   [
+    "lace black",
+    "#17131a"
+   ],
+   [
+    "plum",
+    "#6b2148"
+   ],
+   [
+    "pearl",
+    "#efe6da"
+   ]
+  ],
+  "kit": "a closed black lace fan and a heavy gold signet ring",
+  "variant": "closed lace fan and signet ring",
+  "work": "Intimidation: the thrall master, bringing defiant captives to obedience with a quiet word",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern"
  }
 ]

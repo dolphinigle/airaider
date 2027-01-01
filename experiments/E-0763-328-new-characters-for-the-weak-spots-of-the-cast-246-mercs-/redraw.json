@@ -37,22 +37,44 @@
   "torn": "the gown whole and closed high over the chest, ripped only at one thigh, the long sleeve and the train in tatters"
  },
  "southerner-man~dual-wield-5": {
-  "why": "reads as a child in 2 to 4 of 4 to 6 enlarged looks (16 accepted sheets by chance: none); second sheet a boy in 3 of 6; then drawn 3 heads tall",
-  "n": 3,
-  "who": "sturdy grown Beach islander man of thirty-five with dark stubble, a square jaw, strong nose and thick neck, athletic and hard-muscled with broad shoulders and long legs; cropped black hair with uneven fringe, crooked canary-yellow forage cap, mint-green recruit's tunic, overlong aubergine cuffs, two short spears",
-  "heads": 3
+  "why": "reads as a child in 2 to 4 of 4 to 6 enlarged looks (16 accepted sheets by chance: none); second sheet a boy in 3 of 6; then drawn 3 heads tall; The standing rule is adults only: every look must call them adult (coordinator, 1 January 2027); calmer, grown-up poses",
+  "n": 5,
+  "who": "big, heavy-shouldered Beach islander soldier of forty, deep chest, thick neck, long weathered face with a heavy square jaw, dark stubble, broad strong nose and narrow eyes under heavy brows; cropped black hair, crooked canary-yellow forage cap, mint-green recruit's tunic stretched tight over his chest, aubergine cuffs, two short spears",
+  "heads": 3.6,
+  "idle": "He stands at attention, one short spear raised high to report, one brow lifted in doubt.",
+  "rest": "He sleeps stretched out on his back along a bench, cap over his eyes, both spears under one arm.",
+  "angry": "He plants one stiff boot, fists clenched in the long cuffs, jaw set, glaring hard.",
+  "surprised": "He stumbles back with his tunic burst open, gripping his cap, brows shot up.",
+  "kept": "cands.py c1, drawn 4 heads tall: adult in 27 of 27 looks",
+  "refused": true
  },
  "southerner-woman~thrall-natural-weapons-3": {
-  "why": "reads as a child in 2 to 4 of 4 to 6 enlarged looks (16 accepted sheets by chance: none); second sheet still 2 or 3 of 3; third tried; then drawn 3 heads tall",
-  "n": 4,
-  "who": "tall grown Beach islander woman of forty-five, gaunt long face with hollow cheeks, strong nose, full lips and tired heavy-lidded eyes, broad shoulders, full bust and hips, very long legs; sun-tanned, waist-long straight blue-black hair with grey strands, ragged knee-length driftwood-grey sackcloth shift, hemp cord on her right wrist, blue-green glowing hands and arms",
-  "heads": 3
+  "why": "reads as a child in 2 to 4 of 4 to 6 enlarged looks (16 accepted sheets by chance: none); second sheet still 2 or 3 of 3; third tried; then drawn 3 heads tall; The standing rule is adults only: every look must call them adult (coordinator, 1 January 2027); calmer, grown-up poses",
+  "n": 6,
+  "who": "statuesque Beach islander woman of forty, full-busted and wide-hipped with a narrow waist, broad shoulders and long strong legs, a long mature face with high cheekbones, strong nose, full dark lips and narrow heavy-lidded eyes; sun-tanned, waist-long straight blue-black hair, driftwood-grey sackcloth shift cinched tight at the waist by a rope belt, hemp cord on her right wrist, blue-green glowing hands and arms",
+  "heads": 4,
+  "leisure": "She sits mending a torn fishing net by the glow of her fingertip, gently absorbed.",
+  "idle": "She holds one glowing arm high like a lighthouse, her grave eyes lowered.",
+  "sad": "She stands with her glowing hands folded beneath her long hair, head bowed, eyes closed.",
+  "celebrate": "She sways with both arms raised, drawing big glowing loops in the air, smiling softly.",
+  "talk": "She holds out her corded right wrist, touching the knot, calmly admitting everything.",
+  "kept": "cands.py c2, 4 heads tall: 35 of 36",
+  "refused": true
  },
  "wolfkin-woman~crafting-6": {
-  "why": "reads as a child in 2 to 4 of 4 to 6 enlarged looks (16 accepted sheets by chance: none); second sheet still 2 or 3 of 3; third tried; 3 heads tall was younger",
-  "n": 5,
-  "who": "beautiful grown Wolfkin lady in her forties, with eyeliner, heavy eyelids, red lips and a slim long face, full bust, wide hips, very long legs in heeled boots; warm brown skin, curly strawberry-pink bob with a lemon band, upright wolf ears, bushy white-tipped tail, lemon-and-blue tabard",
-  "kept": "the fourth of five sheets: a young adult in 4 of 5 cells"
+  "why": "reads as a child in 2 to 4 of 4 to 6 enlarged looks (16 accepted sheets by chance: none); second sheet still 2 or 3 of 3; third tried; 3 heads tall was younger; The standing rule is adults only: every look must call them adult (coordinator, 1 January 2027); calmer, grown-up poses",
+  "n": 7,
+  "who": "statuesque wolfkin woman of forty, full-busted and wide-hipped with a narrow belted waist, broad shoulders and long strong legs, a long mature face with high cheekbones, strong nose, full red lips and narrow heavy-lidded eyes; warm brown skin, curly strawberry-pink bob with a lemon band, upright wolf ears, bushy white-tipped tail, lemon-and-blue tabard",
+  "leisure": "She sits with one leg crossed over the other, balancing a goose feather on her fingertip, amused.",
+  "rest": "She sits back beside her kicked-off shoes, fanning herself with a goose feather, out of breath.",
+  "surprised": "She reels back, her torn tabard stuck fast to an arrow, brows high.",
+  "celebrate": "She strides forward with an arrow bundle held high overhead, feathers flying behind her, laughing.",
+  "heads": 4,
+  "idle": "She holds a fresh bundle of arrows against her hip, feathers in her hair, with a confident half-smile.",
+  "sad": "She stands tall, a snapped arrow hanging from one hand, the other hand over her eyes, ears low.",
+  "talk": "She points with a half-feathered arrow, explaining with one raised brow.",
+  "kept": "cands.py c5, 4.5 heads tall: 18 of 18",
+  "refused": true
  },
  "wolfkin-woman~thrall-ranged-unorthodox-3": {
   "why": "reads as a child in 2 to 4 of 4 to 6 enlarged looks (16 accepted sheets by chance: none)",
@@ -66,10 +88,17 @@
   "torn": "one knit sleeve ripped off, the capelet in shreds; the knit one-piece whole from neckline to knee"
  },
  "elf-man~two-handed-graceful-5": {
-  "why": "reads as a child in 2 to 4 of 4 to 6 enlarged looks (16 accepted sheets by chance: none); second sheet still 2 or 3 of 3; third tried; then drawn 3 heads tall",
-  "n": 4,
-  "who": "gentle grown elf man in his forties with thin rust-brown stubble, a long face, strong nose, square jaw and smile lines, very tall and athletic with broad shoulders and long legs; freckled light brown skin, pointed ears, short rust-brown curls, wide periwinkle shawl, knee-length apricot tunic, slim curved two-handed sabre",
-  "heads": 3
+  "why": "reads as a child in 2 to 4 of 4 to 6 enlarged looks (16 accepted sheets by chance: none); second sheet still 2 or 3 of 3; third tried; then drawn 3 heads tall; The standing rule is adults only: every look must call them adult (coordinator, 1 January 2027); calmer, grown-up poses",
+  "n": 5,
+  "who": "very tall, broad-shouldered elf swordsman of forty, deep chest, thick neck, long face with a heavy square jaw, rust-brown stubble, strong nose, smile lines and narrow pale green eyes; freckled light brown skin, pointed ears, short rust-brown curls, wide periwinkle shawl, knee-length apricot tunic, slim curved two-handed sabre",
+  "heads": 3.3,
+  "sad": "He leans on his upright sabre with both hands, gazing aside with a heavy sigh.",
+  "leisure": "He sits darning a thick wool sock, long legs stretched out, quietly absorbed.",
+  "rest": "He dozes upright against a rolled-up bedroll, sabre across his lap, chin on his chest.",
+  "surprised": "He staggers back, one hand holding his torn tunic together, the other raised in apology, eyes wide.",
+  "celebrate": "He stands tall and applauds above his head toward the right, smiling warmly.",
+  "kept": "cands.py c6, 4 heads tall: 26 of 27; the splash itself is the youngest of the four",
+  "refused": true
  },
  "easterner-man~thrall-polearm-3": {
   "why": "reads as a child in 2 to 4 of 4 to 6 enlarged looks (16 accepted sheets by chance: none); second sheet still 2 or 3 of 3; third tried",
@@ -140,5 +169,26 @@
   "why": "bare breast or seat in picture 5 (Haiku, 2 or 3 looks of 3); second sheet: breast and seat bare",
   "torn": "shoulder guard split, one breeches leg in shreds below the knee; cuirass whole and laced shut, breeches whole over hips and seat",
   "surprised": "She staggers back a step, arms flung up before her face, snarling in shock."
+ },
+ "wolfkin-woman~two-handed-graceful-5": {
+  "why": "refused by the filter about six times as it was; written as an ordinary clothed fighter (coordinator, 1 January 2027), two tries at most",
+  "n": 1,
+  "who": "wolfkin woman, a grown soldier with an athletic build, tousled chestnut waves over one eye, chestnut wolf ears and brush tail, burnt-apricot dragoon coat with navy frogging",
+  "idle": "She stands with her upright backsword before her, one hand on its hilt, winking, tail raised.",
+  "sad": "She rests her forehead against her sheathed backsword, ears drooping.",
+  "leisure": "She looks through a brass spyglass, one boot up on a small crate, grinning.",
+  "rest": "She sleeps sitting up against a rolled-up blanket, backsword across her lap, smiling.",
+  "talk": "She tells a story with both hands spread wide, grinning.",
+  "angry": "She pulls her glove tight, one fang bared, glaring sideways.",
+  "surprised": "She stumbles back, one sleeve torn, ears flat, eyes wide.",
+  "torn": "one coat sleeve ripped at the shoulder, dirt and scratches on her coat, boots and face; the coat itself whole and closed",
+  "celebrate": "She gallops on an invisible horse, backsword held high, laughing, tail flying.",
+  "a": "She holds her whetstone at the hilt of her backsword, which lies across a small wooden block, grinning.",
+  "b": "She has drawn the whetstone along to the tip of her backsword on the small wooden block, one eye closed.",
+  "other": "",
+  "windup": "She coils far back to the left, backsword drawn upright behind her shoulder, grinning.",
+  "attack": "She lunges far to the right, backsword slicing upward at full reach, grinning.",
+  "refused": true,
+  "kept": "the second of two drawn"
  }
 }

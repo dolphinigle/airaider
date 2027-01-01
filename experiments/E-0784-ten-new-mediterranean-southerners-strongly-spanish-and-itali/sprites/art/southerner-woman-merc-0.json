@@ -1,0 +1,174 @@
+[
+ {
+  "id": "southerner-woman/dual-wield-7",
+  "who": "Mediterranean woman, voluptuous with wide hips, low black hair knot with a red carnation, crimson ruffled flamenco dress, two large crimson fans",
+  "idle": "She trails one open fan down her spine, glancing back with a slow, daring smile.",
+  "sad": "She stands with bowed head, both closed fans hanging from her limp arms.",
+  "leisure": "She clicks castanets beside her ear, eyes shut, swaying happily to the beat.",
+  "rest": "She sleeps on her back, heels propped on a stool, fans crossed on her chest.",
+  "talk": "She counts the beat on raised fingers, tapping one heel, proud and strict.",
+  "angry": "She opens one fan rib by rib at arm's length, staring mercilessly.",
+  "surprised": "She skids on a snapped heel, arms flung wide, her carnation flying off, shocked.",
+  "torn": "long ruffled skirt ripped to the thigh, bodice split at the waist",
+  "celebrate": "She claps her hands high beside her cheek, stamping one heel, beaming with pride.",
+  "a": "Her closed fan lifts the pilloried thrall's chin high, stretching the thrall onto tiptoe.",
+  "b": "Her closed fan swings low and the pilloried thrall sags at the knees, head drooping.",
+  "other": "pilloried thrall",
+  "windup": "She coils away to the left, one knee drawn high, both open fans raised overhead.",
+  "attack": "She drives her heel out low to the right, both open fans sweeping behind her.",
+  "carry": "Closed fan in each hand, wrists on hips",
+  "swing": "none",
+  "grip": "one weapon in each hand",
+  "sounds": {
+   "attack": {
+    "start": "light swing",
+    "blow": "punch",
+    "touches": "leather",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "wood creaks under weight",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": "hollow wood knocking"
+  }
+ },
+ {
+  "id": "southerner-woman/roguery-7",
+  "who": "Mediterranean woman, tall and willowy with long legs, pinned-up chestnut curls, gilded half-mask, teal and ivory diamond bodysuit, short rose cape",
+  "idle": "She twirls the steel hook on its silk cord beside her, hip out, smirking.",
+  "sad": "She lets her silk cord run slack through both hands, gazing down at it.",
+  "leisure": "She sits fitting a moustached carnival mask onto her own raised knee, amused.",
+  "rest": "She naps sitting in a loop of her hanging cord, mask over her eyes.",
+  "talk": "She dangles a stolen earring out to the right, teasing with one raised brow.",
+  "angry": "She grinds a fake pearl under her boot, fists clenched, glaring down at it.",
+  "surprised": "She dangles upside down from her cord by one ankle, arms flailing, astonished.",
+  "torn": "silk sleeves in shreds, rose cape ripped, one silk leg split to the thigh",
+  "celebrate": "She wears five stolen necklaces at once, holding them out to admire, delighted.",
+  "a": "She waltzes upright with the masked guest, one hand on the guest's necklace, smiling sweetly.",
+  "b": "She dips the masked guest low over her arm, drawing the necklace away, smiling slyly.",
+  "other": "masked guest",
+  "windup": "She coils far back to the left, whirling the hooked cord high overhead.",
+  "attack": "She lunges far to the right, elbow first, hauling the hooked cord back past her hip.",
+  "carry": "Coiled cord on shoulder, hook in right hand",
+  "swing": "left",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "whirl",
+    "blow": "punch",
+    "touches": "flesh",
+    "along": [
+     "rope"
+    ],
+    "loud": "normal"
+   },
+   "work": "cloth rustling",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "southerner-woman/fire-7",
+  "who": "Mediterranean woman, curvy hourglass build, waist-long black-brown curls with a vine leaf, lemon-yellow blouse, smoke-blue skirt, barefoot, round clay lava jug",
+  "idle": "She stands with the glowing lava jug propped on her hip, smiling sleepily.",
+  "sad": "She tips her jug upside down and watches one cold pebble drop, disappointed.",
+  "leisure": "She dangles a bunch of grapes above her mouth, biting one off, blissful.",
+  "rest": "She sits slumped with her sore lower back against the warm jug, sighing with relief.",
+  "talk": "She holds out a filled wine cup to the right, hand on hip, warmly inviting.",
+  "angry": "She lets lava slowly spill over from her tilted jug, staring coldly without blinking.",
+  "surprised": "She hops high on one bare foot away from spilled lava, hugging her jug, wide-eyed.",
+  "torn": "one blouse sleeve ripped, linen skirt torn ragged up one thigh",
+  "celebrate": "She dances barefoot round a small fountain, pouring lava from her raised jug, laughing.",
+  "a": "She holds the lava jug upright above a small potted vine with bare, drooping branches.",
+  "b": "She tips the lava jug over the small potted vine, now perky and full of grapes.",
+  "other": "",
+  "windup": "She twists far to the left, swinging the heavy jug back high in both hands.",
+  "attack": "She slings the jug mouth-first far to the right with both hands, whole body following.",
+  "carry": "Jug on her head, right hand steadying it",
+  "swing": "left",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "splash",
+    "touches": "fire",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "pouring something thick",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "southerner-woman/intimidation-9",
+  "who": "Mediterranean woman of fifty, stately and full-figured, high black hair with a silver streak and tall comb, floor-length black lace gown, long pearls",
+  "idle": "She stands stately, gloved hands folded over her closed fan, signet ring showing, faintly smiling.",
+  "sad": "She lets her long pearls slide through her fingers one by one, head bowed in grief.",
+  "leisure": "She sits at a small round table, sliding a domino into place, faintly smiling.",
+  "rest": "She sits back in a chair, peeling one long glove down her forearm, relieved.",
+  "talk": "She reaches out to the right, patting the air at cheek height with two fingers, gracious.",
+  "angry": "She presses her signet ring slowly into her open palm, her eyes icy.",
+  "surprised": "She stands perfectly upright as her pearls burst and scatter, one eyebrow raised.",
+  "torn": "lace sleeves shredded, mantle ripped, gown hem torn open to the knee",
+  "celebrate": "She tosses gold coins high from her gloved palm, gracious as a queen.",
+  "a": "She raises one gloved finger high while the chained captive stands tall, chest out, defiant.",
+  "b": "She lowers one gloved finger to the floor and the chained captive sinks kneeling, head bowed.",
+  "other": "chained captive",
+  "windup": "She leans back to the left, closed fan raised high behind her head, coldly calm.",
+  "attack": "She steps far to the right, rapping the closed fan sharply down at full reach.",
+  "carry": "Closed fan in right hand, left lifting hem",
+  "swing": "right",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "light swing",
+    "blow": "slap",
+    "touches": "wood",
+    "along": [],
+    "loud": "soft"
+   },
+   "work": "keys or chain jingle",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "southerner-woman/firearm-7",
+  "who": "Mediterranean woman, slim and toned, high dark brown ponytail, cropped saffron bolero, bare midriff, crossed ammunition belts, tall boots, brass-mouthed blunderbuss",
+  "idle": "She flips a gold coin off her thumb, blunderbuss on her shoulder, grinning.",
+  "sad": "She kneels, setting a full cup beside an empty hat, quietly mourning.",
+  "leisure": "She sits strumming a battered little guitar, head thrown back, singing loudly.",
+  "rest": "She sleeps on her back, boots up on a tax chest, hat over her face.",
+  "talk": "She throws both hands up like a robbed taxman, telling her story with a grin.",
+  "angry": "She rams a fistful of coins down the mouth of her upright blunderbuss, teeth bared.",
+  "surprised": "She hangs from a hook by her snagged ammunition belts, legs kicking, gasping.",
+  "torn": "bolero ripped at the shoulder, breeches torn open along both thighs",
+  "celebrate": "She pours wine from a bottle into the blunderbuss's raised wide mouth, laughing loudly.",
+  "a": "She reaches high up a pulley rope with both hands, a fat tax sack hanging low.",
+  "b": "She hauls the pulley rope down to her knees, the fat tax sack hanging high.",
+  "other": "",
+  "windup": "She coils to the left, gripping the blunderbuss by its barrel, stock raised high behind her.",
+  "attack": "She swings the blunderbuss by its barrel far to the right, stock first, grinning fiercely.",
+  "carry": "Blunderbuss across her nape, wrists hooked over it",
+  "swing": "none",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "smash",
+    "touches": "wood",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "rope running through a pulley",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": "lute or harp"
+  }
+ }
+]

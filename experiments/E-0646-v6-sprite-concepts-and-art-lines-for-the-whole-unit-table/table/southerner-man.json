@@ -11232,14 +11232,14 @@
    "blow": "blocks high with one spear, jabs low with the other"
   },
   "art": {
-   "who": "sturdy grown Beach islander man of thirty-five with dark stubble, a square jaw, strong nose and thick neck, athletic and hard-muscled with broad shoulders and long legs; cropped black hair with uneven fringe, crooked canary-yellow forage cap, mint-green recruit's tunic, overlong aubergine cuffs, two short spears",
-   "idle": "He raises one short spear high like a pupil with a question, smiling uncertainly.",
+   "who": "big, heavy-shouldered Beach islander soldier of forty, deep chest, thick neck, long weathered face with a heavy square jaw, dark stubble, broad strong nose and narrow eyes under heavy brows; cropped black hair, crooked canary-yellow forage cap, mint-green recruit's tunic stretched tight over his chest, aubergine cuffs, two short spears",
+   "idle": "He stands at attention, one short spear raised high to report, one brow lifted in doubt.",
    "sad": "He kneels, trying to fit the two halves of his snapped spear together, crestfallen.",
    "leisure": "He ties a neat bow round the shaft of his upright spear, quietly proud.",
-   "rest": "He sits fast asleep, his tunic pulled halfway over his head, both arms stuck in it.",
+   "rest": "He sleeps stretched out on his back along a bench, cap over his eyes, both spears under one arm.",
    "talk": "He holds out an open handbook upside down and points at the page, politely puzzled.",
-   "angry": "He stamps one stiff boot, fists clenched, the long cuffs flopping over them, pouting furiously.",
-   "surprised": "He stumbles back with his tunic burst open, clutching his cap over his hips, blushing.",
+   "angry": "He plants one stiff boot, fists clenched in the long cuffs, jaw set, glaring hard.",
+   "surprised": "He stumbles back with his tunic burst open, gripping his cap, brows shot up.",
    "torn": "The tunic is burst wide open, one sleeve ripped off, the breeches torn at the thighs",
    "celebrate": "He salutes with both hands at once, chest out and heels together, beaming.",
    "a": "He politely holds up a lemon slice before the pilloried thrall, who leans back from it.",
@@ -11959,6 +11959,257 @@
    },
    "work": "small piece clicks into place",
    "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "animal-handling-7",
+  "concept": {
+   "idle": "gently tugs his pole from the bull's teeth",
+   "sad": "hides under his hat brim, bull licking his cheek",
+   "leisure": "builds a tiny bull from cork and twigs",
+   "rest": "sleeps against the bull's warm flank, hat down",
+   "talk": "takes off his hat, mumbling into its crown",
+   "angry": "steps before his bull, pole barring the way",
+   "surprised": "bull yanks him off his feet, chaps and jacket tearing",
+   "celebrate": "sets his hat on the bull's horns, clapping",
+   "work": "forks hay up into the bull's open mouth",
+   "walk": "pole across both shoulders, wrists draped over it",
+   "blow": "hooks an ankle with his pole, tugs hard"
+  },
+  "art": {
+   "who": "Mediterranean man, towering and hugely muscled, with low-tied wavy brown hair, heavy stubble, a flat wide-brimmed hat, sky-blue neck scarf and fringed hide chaps",
+   "idle": "He gently tugs his upright herding pole from his small black bull's teeth, smiling shyly.",
+   "sad": "He hunches under his pulled-down hat brim while his small black bull licks his cheek.",
+   "leisure": "He sits on a stool, sticking twig horns on a tiny cork bull, quietly delighted.",
+   "rest": "He sits asleep against his small black bull's flank, hat tipped over his face.",
+   "talk": "He holds his hat to his chest with both hands, mumbling bashfully into its crown.",
+   "angry": "He plants himself before his small black bull, pole barring the way, frowning protectively.",
+   "surprised": "He is yanked off his feet by a rope on his bolting small bull, wide-eyed.",
+   "torn": "jacket ripped down the back, chaps and trouser thighs torn open, hips covered",
+   "celebrate": "He claps happily at his small black bull, which proudly wears his hat on its horns.",
+   "a": "He bends low, digging a hayfork into a small hay heap beside his small black bull.",
+   "b": "He lifts the loaded hayfork high to his small black bull's open mouth, smiling softly.",
+   "other": "",
+   "windup": "He coils far back to the left, herding pole drawn up high behind him, frowning gently.",
+   "attack": "He lunges far to the right, sweeping the herding pole's tip low along the ground, determined.",
+   "carry": "Herding pole across both shoulders, wrists draped over it",
+   "swing": "none",
+   "grip": "both hands"
+  },
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "smash",
+    "touches": "wood",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "leaves rustling",
+   "work loud": "soft",
+   "work beside": "cows",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "artistry-7",
+  "concept": {
+   "idle": "embraces his guitar like a sweetheart, cheek to neck",
+   "sad": "plucks one broken string, forehead against the guitar",
+   "leisure": "smells a perfumed love letter, swooning",
+   "rest": "soaks his strum-sore fingertips in a wine cup",
+   "talk": "plucks a rose petal with each tender word",
+   "angry": "flings his bouquet down and turns away, nose high",
+   "surprised": "flowerpot smashes on his head, silk shirt and trousers ripped",
+   "celebrate": "spins his guitar upright and dips it like a dancer",
+   "work": "sweeps grand flamenco strums, heel stamping along",
+   "walk": "guitar slung on back, one hand tossing his hair",
+   "blow": "swings his guitar by the neck, eyes averted"
+  },
+  "art": {
+   "who": "Mediterranean man, athletic and narrow-waisted, with swept-back black hair, one loose lock, a trimmed beard, billowing wine-red silk shirt, gold sash and wooden guitar",
+   "idle": "He embraces his upright guitar like a sweetheart, cheek against its neck, smouldering.",
+   "sad": "He rests his forehead against his guitar, plucking its one broken string, heartbroken.",
+   "leisure": "He swoons back on a stool, a love letter pressed to his nose, freshly smitten.",
+   "rest": "He slumps on a stool, soaking his sore fingertips in a wine cup, sighing with relief.",
+   "talk": "He plucks a petal from a red rose and offers it tenderly, lovestruck.",
+   "angry": "He turns away with his nose high, flinging a bouquet down behind him, theatrically wounded.",
+   "surprised": "He staggers as a flowerpot smashes on his head, flowers in his hair, gasping.",
+   "torn": "silk shirt ripped off one shoulder, trousers torn along both thighs, hips covered",
+   "celebrate": "He dips his guitar low over one arm like a dancing partner, smiling dazzlingly.",
+   "a": "He holds his guitar close, strumming hand flung high, one heel lifted, lost in song.",
+   "b": "He sweeps his hand down across the guitar strings, heel stamped down, lost in song.",
+   "other": "",
+   "windup": "He twists far back to the left, guitar raised high by its neck, eyes squeezed shut.",
+   "attack": "He swings the guitar by its neck far out to the right, face turned away, wincing.",
+   "carry": "Guitar slung on back, right hand tossing hair",
+   "swing": "left",
+   "grip": "both hands"
+  },
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "smash",
+    "touches": "wood",
+    "along": [
+     "rope"
+    ],
+    "loud": "normal"
+   },
+   "work": "plucked strings",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "leadership-7",
+  "concept": {
+   "idle": "offers his crooked elbow, baton behind his back",
+   "sad": "raises a toast to an empty chair",
+   "leisure": "twirls spaghetti round a fork, savouring it",
+   "rest": "pulls off one tall boot, wriggling sore toes",
+   "talk": "folds a napkin into a fortress while explaining",
+   "angry": "drives a dinner knife upright through the map",
+   "surprised": "tumbles backward off his dinner chair, doublet and hose splitting",
+   "celebrate": "knocks a bottle's cork off with his baton",
+   "work": "pushes a carved knight across the map with baton",
+   "walk": "baton tucked under arm, other hand adjusting cape",
+   "blow": "sidesteps and raps the steel baton cap down"
+  },
+  "art": {
+   "who": "Mediterranean older man, solid and broad-chested, with swept-back silver hair, a neat silver beard, one steel shoulder guard, moss-green doublet and short apricot cape",
+   "idle": "He offers his crooked elbow like a gentleman, baton behind his back, one brow raised.",
+   "sad": "He raises his wine glass to an empty chair beside him, smiling wistfully.",
+   "leisure": "He sits twirling spaghetti high on a fork above his plate, savouring it with closed eyes.",
+   "rest": "He sits on a chair, one tall boot pulled off, wriggling his sore toes in relief.",
+   "talk": "He stands holding up a napkin folded into a little fortress, explaining it with a knowing smile.",
+   "angry": "He drives a dinner knife upright through the map on a small table, icily polite.",
+   "surprised": "He tumbles backward off his tipping dinner chair, boots in the air, brows shooting up.",
+   "torn": "doublet split down the side, hose ripped open along both thighs, hips covered",
+   "celebrate": "He knocks the cork off a foaming wine bottle with his baton, laughing warmly.",
+   "a": "He leans over a small map table, baton drawn back behind a carved knight, calculating.",
+   "b": "He stretches over the small map table, baton pushing the carved knight forward, smiling shrewdly.",
+   "other": "",
+   "windup": "He sways back to the left, baton raised high behind his head, smiling calmly.",
+   "attack": "He steps far to the right and raps the baton's steel cap down hard, one brow raised.",
+   "carry": "Baton under right arm, left hand adjusting cape",
+   "swing": "none",
+   "grip": "right hand"
+  },
+  "sounds": {
+   "attack": {
+    "start": "light swing",
+    "blow": "smash",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "small wooden thing slides",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "single-weapon-6",
+  "concept": {
+   "idle": "drapes the cape over his outstretched sword",
+   "sad": "bows deeply to nobody, cape trailing limp",
+   "leisure": "snips his rose's thorns with tiny scissors",
+   "rest": "lies wrapped in his cape like a cocoon",
+   "talk": "sweeps a hand past his waist, describing near misses",
+   "angry": "throws down the cape, pointing: pick it up",
+   "surprised": "slides on his knees, horn-torn jacket and breeches flapping",
+   "celebrate": "catches a thrown rose between his teeth, arms flung wide",
+   "work": "flicks the cape at a pilloried thrall's nose",
+   "walk": "cape over left shoulder, sword under right arm",
+   "blow": "swirls the cape over a head, pommel striking"
+  },
+  "art": {
+   "who": "Mediterranean man, slender and long-legged, with slick black hair in a small tied tail, a short gold-embroidered turquoise bullfighter's jacket, rose-pink stockings and crimson cape",
+   "idle": "He drapes the red cape over his outstretched sword, chin high, smiling mockingly.",
+   "sad": "He bows deeply to nobody, the cape trailing limp from his hand, eyes downcast.",
+   "leisure": "He snips the thorns off a long red rose with tiny scissors, vainly pleased.",
+   "rest": "He lies cocooned in his cape, feet propped high on a barrel, smugly asleep.",
+   "talk": "He arches his back and sweeps a hand past his waist, boasting of a near miss.",
+   "angry": "He points sternly down at the cape he has thrown at his feet, icily insulted.",
+   "surprised": "He slides along on his knees, arms flung up, his proud poise cracked by shock.",
+   "torn": "jacket ripped open at one side, breeches torn along both thighs, hips covered",
+   "celebrate": "He flings his arms wide, a red rose between his teeth, drinking in the applause.",
+   "a": "He draws the cape back in both hands beside a thrall locked in a small pillory, smirking.",
+   "b": "He flicks the cape at the nose of the thrall in the small pillory, who recoils.",
+   "other": "pilloried thrall",
+   "windup": "He coils back to the left, sword hilt raised high, cape gathered behind him, smiling coolly.",
+   "attack": "He lunges far to the right, cape swirling ahead, driving the sword's pommel forward, triumphant.",
+   "carry": "Cape over left shoulder, sword under right arm",
+   "swing": "left",
+   "grip": "right hand"
+  },
+  "sounds": {
+   "attack": {
+    "start": "light swing",
+    "blow": "smash",
+    "touches": "metal",
+    "along": [
+     "cloth"
+    ],
+    "loud": "normal"
+   },
+   "work": "cloth snaps in the air",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "two-handed-heavy-7",
+  "concept": {
+   "idle": "leans on his upright anchor, waving hugely",
+   "sad": "sits hugging the anchor, chin on its ring",
+   "leisure": "shares sardines with a pelican on his knee",
+   "rest": "snores in an anchored rowboat, feet over the side",
+   "talk": "apologizes, palms pressed together, curly head ducked",
+   "angry": "bellows through cupped hands like a foghorn",
+   "surprised": "lobster pinches his seat, vest and trousers ripped",
+   "celebrate": "juggles three flapping fish, roaring with laughter",
+   "work": "lowers a thrall into a barrel, hauls him up dripping",
+   "walk": "anchor over right shoulder, chain wound around fist",
+   "blow": "heaves the anchor overhead, drops it, wincing sorry"
+  },
+  "art": {
+   "who": "Mediterranean man, towering and hugely muscled, deeply tanned, with short black curls, a close black beard, tiny sea-blue vest, coral-red sash and huge iron anchor",
+   "idle": "He leans on his upright anchor and waves hugely with one arm, grinning brightly.",
+   "sad": "He sits hugging his upright anchor, chin resting on its ring, hurt and puzzled.",
+   "leisure": "He sits sharing sardines with a small pelican perched on his knee, smiling kindly.",
+   "rest": "He snores in a tiny rowboat, bare feet dangling high over its side, blissfully content.",
+   "talk": "He ducks his curly head and presses his palms together, apologizing with a wince.",
+   "angry": "He leans forward and bellows through cupped hands like a foghorn, brows knotted.",
+   "surprised": "He leaps up clutching his seat, where a red lobster hangs by its claw, gasping.",
+   "torn": "vest ripped down one side, trousers torn open at both thighs, hips covered",
+   "celebrate": "He juggles three flapping silver fish high over his head, roaring with laughter.",
+   "a": "He bends and dunks a flailing thrall chest-deep into a water barrel, smiling apologetically.",
+   "b": "He straightens and hauls the dripping, kicking thrall high out of the water barrel, smiling apologetically.",
+   "other": "thrall",
+   "windup": "He leans far back to the left, heaving the huge anchor high overhead, grinning with effort.",
+   "attack": "He throws himself far to the right, slamming the huge anchor down, wincing in apology.",
+   "carry": "Anchor over right shoulder, chain round right fist",
+   "swing": "left",
+   "grip": "both hands"
+  },
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "smash",
+    "touches": "metal",
+    "along": [
+     "loose metal"
+    ],
+    "loud": "loud"
+   },
+   "work": "splash",
+   "work loud": "normal",
    "work beside": "",
    "leisure": ""
   }

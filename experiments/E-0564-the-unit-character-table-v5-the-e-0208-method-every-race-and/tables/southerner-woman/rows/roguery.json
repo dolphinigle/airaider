@@ -232,5 +232,44 @@
   "heritage": "desert",
   "skin": "fair",
   "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-7",
+  "name": "Mediterranean masked-ball jewel thief",
+  "archetypeFamily": "trickster",
+  "twist": "A playful Mediterranean jewel thief from a city of canals who robs masked balls and returns only the jewels that bored her.",
+  "personality": "playful, daring, elegant, curious, easily bored",
+  "expression": "one raised brow, a teasing closed-mouth smile",
+  "face": "a Mediterranean face, fair olive skin, chestnut hair in a loose pinned-up knot with curls falling at the neck, grey-green eyes under slim curved brows, high sculpted cheekbones, a slender straight nose, a softly tapered jaw, a full lower lip",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle; fair olive neck and collarbones",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "costume",
+  "clothingSubtype": "phantom thief in a harlequin bodysuit",
+  "clothes": "a fitted bodysuit of teal and ivory silk diamonds, cut close from a wide neckline baring the collarbones down to the ankles, a short rose cape clasped at one shoulder, white gloves to the wrist, a gilded half-mask pushed up into her hair, soft ivory ankle boots",
+  "palette": [
+   [
+    "canal teal",
+    "#14808a"
+   ],
+   [
+    "ivory",
+    "#f3ead8"
+   ],
+   [
+    "rose",
+    "#e0708c"
+   ]
+  ],
+  "kit": "a gilded half-mask and a small steel hook on a long silk cord",
+  "variant": "gilded half-mask and a hook on a silk cord",
+  "work": "Roguery: Salon courtier, hosting the masked dances and charming guests with teasing talk",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "western"
  }
 ]

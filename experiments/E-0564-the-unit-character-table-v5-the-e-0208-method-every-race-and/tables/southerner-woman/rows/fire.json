@@ -154,5 +154,44 @@
   "heritage": "desert",
   "skin": "brown",
   "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-7",
+  "name": "Mediterranean volcano wine grower",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "An easygoing Mediterranean wine grower who pours molten lava from her jug and never hurries, even in a fight.",
+  "personality": "easygoing, warm, sensual, patient, hard to impress",
+  "expression": "sleepy, warm eyes and a lazy half-smile",
+  "face": "a Mediterranean face, golden olive skin, long loose black-brown curls down to the waist with a vine leaf caught in them, heavy-lidded warm brown eyes, full soft brows, a strong straight nose, full lips",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips; golden olive shoulders, midriff and legs",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "off-shoulder tied crop blouse with hitched skirt",
+  "clothes": "a loose lemon-yellow linen blouse slipping off both shoulders and tied in a knot under the bust, bare midriff, a smoke-blue linen skirt slung low on the hips and hitched up on one side to bare the thigh, a wide lava-orange sash, bare feet",
+  "palette": [
+   [
+    "lemon",
+    "#f6d743"
+   ],
+   [
+    "smoke blue",
+    "#5c7690"
+   ],
+   [
+    "lava orange",
+    "#f0561d"
+   ]
+  ],
+  "kit": "a round-bellied clay wine jug that pours glowing molten lava",
+  "variant": "molten lava from a wine jug",
+  "work": "Nature: tends the grapevines and brings in the harvest at the farm",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern"
  }
 ]
