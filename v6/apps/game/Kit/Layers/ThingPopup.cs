@@ -50,21 +50,28 @@ public sealed partial class ThingPopup(KitTools kit, OpenThings open) : VBoxCont
         Lay(_way.Peek());
     }
 
+    /// <summary>It is made behind what was there, a part in each picture, and then seen at once.</summary>
     private void Lay(PopupOf what)
     {
-        foreach (Node old in GetChildren())
-        {
-            RemoveChild(old);
-            old.QueueFree();
-        }
-        CarvedBox box = new(kit, what.Wide, new("carvings/" + what.Carving), Top, Bottom);
+        kit.Turns.Forget(this);
+        foreach (Node unfinished in GetChildren().OfType<CanvasItem>().Where(box => !box.Visible)) unfinished.QueueFree();
+        CarvedBox box = new(kit, what.Wide, new("carvings/" + what.Carving), Top, Bottom) { Visible = false };
         box.Inside.AddThemeConstantOverride("separation", 18);
-        box.Inside.AddChild(Head(what));
-        foreach (Control card in what.Cards()) box.Inside.AddChild(card);
-        if (what.ToPage is { } page) box.Inside.AddChild(new WordButton(kit, page.Words, () => { open.CloseTop(); page.Goes(); }) { SizeFlagsHorizontal = SizeFlags.ShrinkCenter });
-        box.AddCorner(new(kit, "cross", Line.Of("kit/close"), open.CloseTop), isLeft: false);
-        if (_way.Count > 1) box.AddCorner(new(kit, "arrow", Line.Of("kit/back"), Back), isLeft: true);
         AddChild(box);
+        kit.Turns.Take(this, () => box.Inside.AddChild(Head(what)));
+        kit.Turns.Take(this, () => { foreach (Control card in what.Cards()) box.Inside.AddChild(card); });
+        kit.Turns.Take(this, () =>
+        {
+            if (what.ToPage is { } page) box.Inside.AddChild(new WordButton(kit, page.Words, () => { open.CloseTop(); page.Goes(); }) { SizeFlagsHorizontal = SizeFlags.ShrinkCenter });
+            box.AddCorner(new(kit, "cross", Line.Of("kit/close"), open.CloseTop), isLeft: false);
+            if (_way.Count > 1) box.AddCorner(new(kit, "arrow", Line.Of("kit/back"), Back), isLeft: true);
+            foreach (Node old in GetChildren().Where(child => child != box))
+            {
+                RemoveChild(old);
+                old.QueueFree();
+            }
+            box.Visible = true;
+        });
     }
 
     private HBoxContainer Head(PopupOf what)
