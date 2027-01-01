@@ -15,7 +15,7 @@ namespace Misfits.Week.Tests;
 /// <summary>What the biggest company costs.</summary>
 public sealed class FullFortTests
 {
-    private const double MostOfAWeek = 20, MostOfAClick = 1, MostOfAChance = 5, MostOfASave = 1, MostOfAnOldSave = 4.5;
+    private const double MostOfAWeek = 20, MostOfAClick = 1, MostOfAChance = 5, MostOfASave = 1, MostOfAnOldSave = 4;
 
     [Fact]
     public void EverythingInItIsAtItsFullest()

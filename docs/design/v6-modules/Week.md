@@ -113,7 +113,7 @@ None.
 | 39 | `DealBoard`: what lies on the quests and is over goes; ordinary quests are new, with a sure card for each land, country or enemy something lies on; the standing ones stay (Nightmare and raid four weeks, a runaway three) | Quests | **yes** | no | After 37 and 28; its factions' cards come from 38 |
 | 40 | `NewcomersCome`: the recruit building's and the Captive Market's one newcomer each, from **last** week's work | Finds | **yes** | no | v5 `nextWeekQuest`; one a week at most (1499) |
 | 41 | `SideQuestsCome`: each free place in the Contracts Office gets a new side quest | Trade | **yes** | no | v5's place, after the board, as some war work moves from one to the other |
-| 42 | `Print`: the newspaper by the stars of the week's event; in the year's first week the special edition | Records | **yes** (which telling, which engravings) | no | It tells last week's news and this week's event |
+| 42 | `Print`: the small news, who says what, the engravings by the stars of the week's event; one request to the AI for all comments | Records | **yes** (which telling, which engravings) | no | It tells last week's news and this week's event |
 | 43 | `OpenAGoal`: at most one goal opens by itself | Records | no | no | One card a week (3017) |
 | 44 | `CloseOld`: old requests to the AI close | Asks | no | no | Last: whatever makes the next week has asked by now |
 

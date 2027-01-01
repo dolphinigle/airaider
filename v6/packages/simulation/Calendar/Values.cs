@@ -17,6 +17,13 @@ public static class Dates
 
     public static int Year(this Reading reading, int week) => SinceTheFirstSpring(reading, week) / reading.WeeksInYear() + 1;
 
+    /// <summary>The weeks of play in it, also those to come. The first year has one less: play begins in its second week.</summary>
+    public static IEnumerable<int> WeeksOf(this Reading reading, int year)
+    {
+        int last = year * reading.WeeksInYear() - (reading.Of(Date.Pen.Part).StartsAt - 1), first = Math.Max(1, last - reading.WeeksInYear() + 1);
+        return Enumerable.Range(first, last - first + 1);
+    }
+
     public static Season SeasonOf(this Reading reading, int week) => InSeason(reading, week).Season;
 
     public static int WeekOfSeason(this Reading reading, int week) => InSeason(reading, week).Week;

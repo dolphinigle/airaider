@@ -26,7 +26,7 @@ internal static class Casts
         Telling[][] all = [.. CastsOf(reading, row, of is null ? Cast.Nobody : Cast.Of(of))
             .Select(cast => (A: row.Cast.A is null ? (Id<Unit>?)null : cast.Who(UnitsModule.A), B: row.Cast.B is null ? (Id<Unit>?)null : cast.Who(UnitsModule.B)))
             .Where(cast => MayPlay(reading, row, cast.A, cast.B, of))
-            .Select(cast => StoriesFor(reading, row, cast.A, cast.B).Select(number => new Telling(row, number, cast.A, cast.B)).ToArray())
+            .Select(cast => reading.StoriesFor(row.Stories, cast.A, cast.B).Select(number => new Telling(row, number, cast.A, cast.B)).ToArray())
             .Where(tellings => tellings.Length > 0)];
         return all.Length == 0 ? null : dice.Pick(dice.Pick(all));
     }
@@ -55,23 +55,9 @@ internal static class Casts
     {
         // Whoever is on the run only plays in the event of it.
         if (of is not UnitRanAway && (IsOnTheRun(a) || IsOnTheRun(b))) return false;
-        if (row.Romantic.Contains(StoryPart.A) && IsYoursToLove(reading, a) || row.Romantic.Contains(StoryPart.B) && IsYoursToLove(reading, b)) return false;
+        if (row.Romantic.Contains(StoryPart.A) && reading.IsYoursToLove(a) || row.Romantic.Contains(StoryPart.B) && reading.IsYoursToLove(b)) return false;
         return row.Romantic.Count < 2 || a is not { } one || b is not { } other || reading.PairAt(one, other).IsCouple || reading.MayPair(one, other);
 
         bool IsOnTheRun(Id<Unit>? who) => who is { } unit && reading.WhyOnTheRun(unit) is not null;
-    }
-
-    /// <summary>The player alone says whom their own person loves.</summary>
-    private static bool IsYoursToLove(Reading reading, Id<Unit>? who) =>
-        who is { } unit && reading.Avatar() is { } you && (unit == you || unit == reading.Courtship().LoveInterest || reading.PairAt(you, unit).IsCouple);
-
-    private static IEnumerable<int> StoriesFor(Reading reading, Event row, Id<Unit>? a, Id<Unit>? b)
-    {
-        bool isYou = a is { } unit && reading.Avatar() == unit;
-        return from story in row.Stories.Index()
-               where story.Item.Off is null && (isYou ? !story.Item.NotForAvatar : !story.Item.OnlyForAvatar) && IsSeenAs(story.Item.A, a) && IsSeenAs(story.Item.B, b)
-               select story.Index + 1;
-
-        bool IsSeenAs(Gender? told, Id<Unit>? who) => told is null || who is { } seen && reading.Unit(seen).Gender == told;
     }
 }

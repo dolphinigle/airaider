@@ -15,7 +15,11 @@ internal sealed record Heard(Seq<HeardFact> All);
 
 /// <summary>Who it fits is looked at as it is told: a week later the quest it speaks of is off the board.</summary>
 /// <param name="News">Small news that could tell of it.</param>
-internal sealed record HeardFact(Fact Of, Seq<FittingNews> News, Seq<FittingComment> Comments);
+internal sealed record HeardFact(Fact Of, Seq<FittingNews> News, Seq<FittingComment> Comments)
+{
+    /// <summary>A report had it: it waits for the newspaper alone.</summary>
+    public bool IsReported { get; init; }
+}
 
 internal sealed record FittingNews(Key<News> News, Id<Unit>? A, Id<Unit>? B);
 
@@ -38,7 +42,7 @@ internal static class Hearing
         Reading now = change.Now;
         string name = fact.GetType().Name;
         Cast told = Cast.Of(fact);
-        Seq<FittingNews> news = now.At(NewsOf, name).SelectMany(one => now.WhoeverFits(one.Row.After, told).Take(1).Select(cast => new FittingNews(one.Row.Key, cast.Maybe(UnitsModule.A), cast.Maybe(UnitsModule.B)))).ToSeq();
+        Seq<FittingNews> news = now.At(NewsOf, name).Where(one => !now.IsUsedUp(one.Row)).SelectMany(one => now.WhoeverFits(one.Row.After, told).Take(1).Select(cast => new FittingNews(one.Row.Key, cast.Maybe(UnitsModule.A), cast.Maybe(UnitsModule.B)))).ToSeq();
         Seq<FittingComment> comments = now.At(CommentsOn, name).SelectMany(one => Fitting(now, one.Row, told)).ToSeq();
         if (news.Count + comments.Count == 0 && !IsForReport(fact)) return;
         change.Set(RecordState.Heard, new([.. now.HeardSoFar(), new(fact, news, comments)]));

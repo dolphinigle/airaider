@@ -1,8 +1,11 @@
+using Misfits.Calendar;
 using Misfits.Captives;
 using Misfits.Core;
 using Misfits.Finds;
 using Misfits.Fort;
 using Misfits.Modules;
+using Misfits.Needs;
+using Misfits.Stock;
 using Misfits.TestCompany;
 using Misfits.Testing;
 using Misfits.Units;
@@ -76,6 +79,43 @@ public sealed class GoalTests
         Assert.True(IsDone(game, "five-stars", "reveal-a-5-relic", new Opened([.. found])));
         // The recruit isn't the one with five.
         Assert.False(IsDone(game, "five-stars", "reveal-a-5-recruit", new Opened([.. found])));
+    }
+
+    [Theory]
+    [InlineData("autumn", 1.0, true)]
+    [InlineData("autumn", 0.99, false)]
+    [InlineData("summer", 1.0, false)] // nobody asks yet
+    public void EnoughFoodIsWhatAllEatInAsManyWeeksAsWinterHas(string season, double share, bool isDone)
+    {
+        TestGame game = New(Kitchen);
+        foreach (int _ in Enumerable.Range(0, 5)) game.Joins(Standing.Merc, "melee");
+        while (game.Now.SeasonOf(game.Now.Week()).Key.Name != season) game.NextWeek();
+        Key<Good>[] food = [.. game.Now.Defs<Good>().Where(good => good.IsFood).Select(good => good.Key)];
+        game.Hold([.. food.Select(good => (good.Name, 0.0)), ("gruel", 1000)]);
+        Amount eaten = food.Aggregate(Amount.Zero, (sum, good) => sum + game.Now.DemandFor(good).Wanted);
+        Assert.True(eaten > Amount.Zero);
+        // What isn't cooked yet counts too.
+        double enough = eaten.Hundredths / 100.0 * game.Now.Def(new Key<Season>("winter")).Weeks * share;
+        game.Hold(("gruel", enough));
+        Assert.Equal(isDone, IsDone(game, "the-first-winter", "store-enough-food-before-winter"));
+    }
+
+    [Theory]
+    [InlineData(0, 0, true)]
+    [InlineData(0, 1, false)]
+    [InlineData(1, 0, false)] // it wasn't here yet in the first week of winter
+    public void AWinterWithoutHungerIsToldAsItEnds(int weeksMissed, int hungry, bool isDone)
+    {
+        TestGame game = New();
+        while (game.Now.SeasonOf(game.Now.Week()).Key.Name != "winter") game.NextWeek();
+        for (int week = 0; week < 4; week++)
+        {
+            if (week >= weeksMissed) game.Do(RecordsModule.CloseWeek);
+            if (week == 2) game.Do(change => change.Put(RecordState.Weeks, change.Now.Week(), change.Now.InBrief(change.Now.Week())! with { Hungry = hungry }));
+            Assert.False(IsDone(game, "the-first-winter", "get-through-winter-with-nobody-hungry", new SeasonTurned(new("winter"), 1)));
+            game.NextWeek();
+        }
+        Assert.Equal(isDone, IsDone(game, "the-first-winter", "get-through-winter-with-nobody-hungry", new SeasonTurned(new("spring"), 2)));
     }
 
     private static bool IsDone(TestGame game, string goal, string step, Fact? told = null) => IsDone(game.Now, game.Now.Def(new Key<Goal>(goal)).Steps.Single(one => one.Name == step), told);

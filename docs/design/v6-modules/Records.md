@@ -48,16 +48,17 @@ Whoever was healed, got a star, learned, came or went is in `History` and is not
 
 | Field | What |
 |---|---|
-| `Front` | the event or events of the week, a retirement or a return among them (it points at Retirement's `RetirementNews`, which stays for good): story, picture, text, what it brought, stars; a MUST marked for the stamp. Or "none" |
-| `Drawings` | the paper's own engravings of this week, by place: in the middle part, and for spare room at the right, in order (part 10) |
-| `News` | the small news with the telling that was chosen |
-| `Comments` | who said what, with the line's expression (3879) |
+| `News` | the small news: which, which of its stories, who plays in it, what else its text names, and who said what of it, with the line's expression (3879) |
+| `OnTheFront` | who said what of which event |
+| `Middle`, `Side` | the paper's own engravings of this week: in the middle part, and for spare room at the right, in order (part 10) |
+
+**What its front is, is not kept twice:** the events of the week, their cast, effects and stars know Events (`StoriesOf`), a retirement or a return Retirement (`NewsOfRetirement`), the special edition the calendar. **Table `SaidOnYears`, by year:** what the AI had people say on it.
 
 **Part `Heard`:** what was told and is in no report and no paper yet: the fact, and **as it is told** what could be written or said of it and by whom *(Claude's: a week later the quest it speaks of is off the board)*.
 
 **Table `ThisYear`, by unit:** seven sums since the year began: damage dealt, damage taken, work done, skill checks passed, XP gained, wounds, gold from being lent out; and what they were when they last did something, so a thrall who was sold can still be the best thrall *(Claude's)*. **Table `Awards`, by year:** who got which, with how much. The sums are only kept for the year that runs: at its end they become awards and begin anew, so the save doesn't grow by them *(Claude's)*. The memory of an award stands in the week whose paper tells it, the next year's first.
 
-**Table `Tellings`, by kind of small news, and by kind of engraving (`large`, `advert`, `news`):** which were already used. All are used once before one comes again.
+**Tables `NewsTold`, by small news, and `Engraved`, by engraving:** how often each story and each picture was printed. One of those printed least often comes next, so all are seen once before one comes again; what is told once in a company follows from it too.
 
 **Part `Goals`:** the up to five followed; whose card's moment has come, and whose card has opened; which families have opened. A moment that comes before its goal is open is remembered, so the card opens when its turn comes *(Claude's)*. It says too whether a company has begun: what the founding tells is heard, and not counted. **Table `Steps`,** by goal: the names of the steps done. It begins with what the player's `Profile` brought along (part 12).
 
@@ -134,7 +135,7 @@ None.
 | `Awards(year)` | Part 10 |
 | `GoalsNow` | Unlocked, followed, each step done or not. A step is a **condition**; one that can be seen as things stand is worked out, and marked in `Steps` in Records' `CloseUp`, after the command or step that made it true: from then on it is done for good, also when the building is gone or a tier is lost. One that is a deed is marked when its fact is heard |
 | `Graph` | the last ten rows of `Weeks` (2157) |
-| `RunningOut` | Goods empty within 3 weeks (`P.food.lowWeeks`) at the rate of the week that ended, from Stock's `Book`, and why |
+| `SoonGone` | Goods empty within 3 weeks (`goneWithinWeeks`) at the rate of the week that ended, from Stock's `Book`, whose page says why |
 | `ComingUp(until which week)` | the paper asks for the next five weeks, the calendar for the rest of the year: what is known already: a season, a lesson's end, a request's last week, a raid's, a wedding |
 
 ## 8. In the week
@@ -149,6 +150,7 @@ None of them is a home step.
 
 **`CloseWeek` of a year's last week also clears out who has no link left** (4239: "only garbage collect things that really have no links"). It begins at everybody who is **here or retired** and at everything the player can still open, and follows the links; whoever left and is not reached is forgotten (Units' `Forget`), and with them the rows of `History` that name nobody else. **What is a link** *(the list is Claude's)*:
 
+- **whatever else the game keeps** names somebody for good, also what a module keeps that is written later: `Clearing.cs` walks through everything that is saved (Core's `Mentions`), so none can be forgotten in a list. Only these three lead on from somebody who stays, and not by themselves: what is kept about one person, a memory, a family tree;
 - **family:** anybody in the same family tree, by blood or by marriage, however far;
 - **a memory** of somebody who is reached;
 - **a paper or a report of any week, a year's page with its awards:** everybody named there stays for good;
@@ -179,7 +181,7 @@ None of them is a home step.
 - **"Hidden until then"** are the six goals that a moment alone opens (Healing wounds, Defend the fort, Runaways, The first winter, The first vacation, Old friends): they aren't in the menu before it. Any other goal with a moment stands there once what it comes after is done.
 - **Five families open with a moment** (Manpower, Fortune, Relics, Items, Captives); the others with their first goal.
 - **Each step's button names a page of the game:** `quests`, `building/war-room`, `build/infirmary`, `jobs/prestige` ... The check knows the list; the screens give each its place (7.3).
-- **Still to come:** here `FoodLastsTheWinter` and `NobodyHungryAllWinter` (part 10). They stand in `Modules/ConditionsToCome.cs` and are never true. Four steps of "A great name" say `NotYet`, until there are more Prestige tiers (v6-todo C2).
+- **Winter's two:** `FoodLastsThrough` and `NobodyWentHungryIn` (part 12). Four steps of "A great name" say `NotYet`, until there are more Prestige tiers (v6-todo C2).
 - **Two goals win no decoration yet,** "The first vacation" and "Old friends": none is drawn (v6-todo B61).
 
 ## 10. Rules and tests
@@ -240,6 +242,8 @@ None of them is a home step.
 
 **The special edition** (3419, 3434): the year's first paper. A MUST event, a retirement or a return takes the main place and the year is a band under it.
 
+**A small news is a story, so it is in no box:** who came back from a loan or was wounded for the first time has one, a small wound has a box. **Joined us** counts whoever was hired, won over, made a thrall, called back or born here and grown up. **On the year and by the eight of the year nobody has written lines:** with the AI on it writes them (one request a week for all comments but the front's), else nobody speaks there *(Claude's)*.
+
 **The year's page:** six numbers, the awards, then every week, its stories from the most stars down, the event before others at a tie; a quest counts 1, 2, 3 or 4 stars by difficulty; boxes at the foot, one a kind a week; more than eight people: seven and "+n".
 
 > *Test:* twelve people healed in a week: seven faces and "+5".
@@ -276,7 +280,7 @@ None of them is a home step.
 ## 12. Doesn't fit yet
 
 - **A new Prestige tier is an event in the paper like any other** (4075), queued, its size by its star like all. Its 342 rows had no star: the import gave them 4★, as a birth or wedding has *(Claude's, one number; the designer may change it)*.
-- **"Store enough food before winter"** *(Claude's, settled with 6.1b)*: no number of its own. It is enough when the food in stock lasts, at the rate of the week that ended, as many weeks as winter has (`RunningOut` knows the rate, the calendar the weeks). Asked only in autumn. "Nobody hungry all winter": no `WentHungry` from winter's first week to its last, told as the winter ends; a company that begins in winter has none.
+- **"Store enough food before winter"** *(Claude's, settled with 6.1b)*: no number of its own. It is enough when there is as much food, raw or cooked, as everybody eats in as many weeks as winter has (Needs' `DemandFor`, the calendar the weeks). Not the rate of the week that ended: while the Farm still fills the stock nothing would seem to run out. Asked only in autumn. "Nobody hungry all winter": no `WentHungry` from winter's first week to its last, told as the winter ends; a company that begins in winter has none.
 - **The week's tiny story of one worker (1461)** gives a mood, so it isn't Records'. If it stays, it belongs to Events. See part 13.
 
 **What stays across games is outside the state.** The steps already done and the decorations already won come in with the command that starts a company ([NewGame.md](NewGame.md)); from then on the game only tells facts, and the session adds them to the Profile. A goal finished in another company meanwhile isn't noticed here. **The Journal is a view of the Profile,** not of the game: collections of all games, "new" marks, points, achievements. Only which chapters are open comes from the game, by the buildings that stand. Prestige counts "ever met in this game", the Profile "ever met": two counts, never one (FT-149). **What the session writes into the Profile, each with company, week and date:** `BuildingBuilt`, `FightEnded`, `QuestWon`, `CurioMet`, `RelicGained`, `GoodFirstMade`, `UnitJoined` and `TraitChanged` (people, traits), `ItemGained`, `EventCame`, `EpithetEarned` (with the name of who earned it first), `StepDone`, `GoalDone` *(Claude's)*.

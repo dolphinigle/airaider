@@ -292,6 +292,9 @@ public static class FullFort
         foreach (Request request in game.Now.OpenRequests().Where(request => request.Subject is AfterTheCompany)) game.Must(new DropRequest(request.Id));
         YearsOfNews(game);
         YearsInBrief(game);
+        YearsOfPapers(game);
+        // Every year ended so.
+        game.Do(Clearing.Clear);
         return game;
     }
 
@@ -308,6 +311,27 @@ public static class FullFort
             change.Put(EventState.LastTold, row.Key, new(-week));
         }
     });
+
+    /// <summary>What else each of them printed: six small news, one of them about somebody who is gone since, three comments and seven engravings.</summary>
+    private static void YearsOfPapers(TestGame game)
+    {
+        News[] rows = [.. game.Now.Defs<News>()];
+        Key<Engraving>[] engravings = [.. game.Now.Defs<Engraving>().Select(row => row.Key)];
+        Id<Unit>[] gone = [.. game.Now.AllThatIsKept().Where(row => row.Value is Unit { Standing: Standing.Gone }).Select(row => (Id<Unit>)row.Key!)];
+        Id<Unit> by = game.Now.Mercs()[0];
+        game.Do(change =>
+        {
+            Dice dice = change.Dice("old papers", 0);
+            Key<Moment> moment = change.Now.Defs<Comment>()[0].Moment;
+            for (int week = 0; week < News; week++)
+                change.Put(RecordState.Papers, -week, new(
+                    Enumerable.Range(0, 6).Select(at => new SmallNews(rows[(week * 6 + at) % rows.Length].Key, 1) { A = at == 0 ? gone[week] : null, Comment = at < 2 ? change.Now.Say(dice, by, moment) : null }).ToSeq(),
+                    [new(change.Now.StoriesOf(-week)[0].Id, change.Now.Say(dice, by, moment))],
+                    Engraved(3), Engraved(4)));
+
+            Seq<Key<Engraving>> Engraved(int many) => Enumerable.Range(0, many).Select(_ => dice.Pick(engravings)).ToSeq();
+        });
+    }
 
     /// <summary>Every week with a quest, a few who got better and somebody lent out. What the script did to make the company old is no week's news.</summary>
     private static void YearsInBrief(TestGame game)
@@ -331,7 +355,7 @@ public static class FullFort
                     Hungry = 0,
                     Levels = mercs.Take(Squad).Select(unit => new LevelReached(unit, new("melee"), HighestSkill)).ToSeq(),
                     LentOut = [new(mercs[0], Amount.Of(99))],
-                    Quest = new(quest.Place, game.Now.CalledOf(quest), quest.Difficulty, IsWon: true, mercs.Take(Squad).ToSeq(), mercs[0], [mercs[1]], Amount.Of(321), [new HoldingLoot(Holdings.Of(new Key<Good>("wood")), Amount.Of(12), Rarity: null)]),
+                    Quest = new(quest.Place, game.Now.CalledOf(quest), quest.Difficulty, IsRaid: false, IsWon: true, mercs.Take(Squad).ToSeq(), mercs[0], [mercs[1]], Amount.Of(321), [new HoldingLoot(Holdings.Of(new Key<Good>("wood")), Amount.Of(12), Rarity: null)]),
                 });
         });
     }

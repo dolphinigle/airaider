@@ -15,8 +15,11 @@ public sealed class RecordsModule : Module
     {
         Reports.Write(change);
         WhatTheyDid.CountYears(change);
-        Awards.EndYear(change);
+        if (Awards.EndYear(change)) Clearing.Clear(change);
     }, ThrowsDice: true);
+
+    /// <summary>When everything of the new week has come.</summary>
+    public static readonly Step Print = new("the newspaper is printed", Printing.Print, ThrowsDice: true);
 
     /// <summary>When the newspaper of the new week is printed.</summary>
     public static readonly Step OpenAGoal = new("a goal's card opens", Following.OpenACard);
@@ -27,6 +30,7 @@ public sealed class RecordsModule : Module
         AddMemories(to);
         AddYear(to);
         AddReport(to);
+        AddPaper(to);
         AddGoals(to);
         // Whatever content waits for a fact: small news, comments, the steps of the goals.
         to.HearEvery((change, fact) =>
@@ -39,8 +43,6 @@ public sealed class RecordsModule : Module
 
     private static void AddReport(Registry to)
     {
-        to.Content<NewsKind>("records/news-kinds");
-        to.Content<News>("records/news");
         to.Content<Comment>("records/comments");
         to.Condition<MadeTheGood>((reading, asked, cast) => cast.Told is GoodFirstMade made && WhatTheyDid.WhoMade(reading, made.Good).Any(one => one.Unit == cast.Who(asked.Who)));
         to.Part(RecordState.Heard.Part);
@@ -48,11 +50,25 @@ public sealed class RecordsModule : Module
         to.Part(RecordState.Weeks.Table);
     }
 
+    private static void AddPaper(Registry to)
+    {
+        to.Content<NewsKind>("records/news-kinds");
+        to.Content<News>("records/news");
+        to.Content<Engraving>("records/engravings");
+        to.Part(RecordState.Papers.Table);
+        to.Part(RecordState.NewsTold.Table);
+        to.Part(RecordState.SaidOnYears.Table);
+        to.Part(RecordState.Engraved.Table);
+        to.Fact<PaperPrinted>();
+        CommentsFromAi.Add(to);
+    }
+
     private static void AddGoals(Registry to)
     {
         to.Content<GoalFamily>("records/goal-families");
         to.Content<Goal>("records/goals");
         to.Condition<NotYet>((_, _, _) => false);
+        HardSeasons.Add(to);
         to.Part(RecordState.Goals.Part);
         to.Part(RecordState.Steps.Table);
         to.Fact<StepDone>();

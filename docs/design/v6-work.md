@@ -138,7 +138,7 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 | 6.4 | *Done.* **Epithets:** the 107 with their conditions and all their names | after 6.3 | each of the 107 earned once by a made-up deed; two people retired and back keep theirs |
 | 6.5 | *Done.* **Prestige:** the ladder of v5's paper, the tiers, the ten own bonuses with what was ever met | after 6.4 | v5's ladder; the ten own bonuses |
 | 6.6 | *Done.* **Events I:** the queue, the draw, the cast, `StillDue`; **II:** effects that last, raids, debts, escapes, the big disasters, recovery; **who retired or came back takes the event's place** | after 6.5 | a thousand years of events: shares by star and side as asked; nothing impossible shown; **the family's whole chain once more, now with the real events;** nobody who isn't here is ever cast, but the retired one of a home's event |
-| 6.7 | *In work, folder 1 (the memories, the year's sums and awards, the goals, and the report with who comments it are done).* **Records I:** history with everybody's memories ([memories.md](memories.md)), report, the paper by stars, old papers, the year; **II:** goals, what goes to the Profile | after 6.6 | a paper of each star, a quiet week, a year's first week, somebody retired: alone, beside a raid, beside two MUST, beside a return, all of them in a year's first week; every kind of the 68 memories once, on both sides; the clearing out of who has no link left, once a year: its tests, and on the forty years old fort |
+| 6.7 | *Done, folder 1 (`packages/simulation/Records`; the paper and the chronicle are values, their screens are 6.8).* **Records I:** history with everybody's memories ([memories.md](memories.md)), report, the paper by stars, old papers, the year; **II:** goals, what goes to the Profile | after 6.6 | a paper of each star, a quiet week, a year's first week, somebody retired: alone, beside a raid, beside two MUST, beside a return, all of them in a year's first week; every kind of the 68 memories once, on both sides; the clearing out of who has no link left, once a year: its tests, and on the forty years old fort |
 | 6.8 | **Screens:** report, newspaper in all its forms, calendar, the page Memories (4166) | after 6.7 | beside their pictures |
 | 6.9 | **Screens:** Embassy, world map, Market, Contracts Office, side quests with NEW (4149); the envoys' greetings heard; `BuyMissing` (Trade's) put into the screens of step 3 that send it: Build, a building's page, End the week? | after 6.3 | the same |
 | 6.10 | **Screens:** Prestige menu, a new tier, the Prestige buildings | after 6.5 | the same |
@@ -165,6 +165,17 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 | 7.10 | **Testers play** | the designer says it is good |
 
 **The account at Steam is under way:** the designer handed in the papers on 30 December 2026; Steam's check may take until about the start of March 2027 (3858, [grand-plan.md](../grand-plan.md) "Opening the Steam account"). Nothing waits for it before 7.9.
+
+## 7a. Noted for later tasks
+
+Found while building; each goes when its task is done.
+
+- **NewGame (7.1):** call `BeginGoals` with the Profile's steps and bring its won decorations; the start's three with `AsksNothing`, `AskWords` at Begin; difficulty adds to Manpower (+0, +1, +2) and to Needs' `ByDifficulty`; `Rewrite` of the avatar's flavor isn't built; the player chooses the home.
+- **The talk at a new Prestige tier** (moments `prestige/tier-n`, five to eight mercs, 2768) isn't built anywhere yet.
+- **S4:** events told by the AI mark the avatar `"you": true` (4286).
+- 2.9 is still to be measured on the designer's Windows PC (`-- --measure`); 2.13, the made-up module.
+- For the balance pass (6.13): HardensQuest's size; relics at Uncommon 91.1% by the paper, 81.0% in v5's playing copy; the balancer's paper counts debt at 18 weeks, v6 at 24. Needs' step costs four times as much when goods run short (21 to 24 MB).
+- Small: outdated `about` words of some buildings; plurals and number format by language; loading the content at the start (1 to 5 s); no story for a lost fight against collectors.
 
 ## 8. Who works at the same time
 

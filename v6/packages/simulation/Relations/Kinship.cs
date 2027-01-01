@@ -29,6 +29,17 @@ public static class Kinship
     /// <summary>Everybody with whom they share an ancestor, wherever those are now.</summary>
     public static Seq<Relative> RelativesOf(this Reading reading, Id<Unit> unit) => reading.PersonOf(unit) is { } person ? reading.Get(Family, person) : [];
 
+    /// <summary>All whom blood and marriages lead to, however far, and they themselves.</summary>
+    public static Seq<Id<Person>> WholeTreeOf(this Reading reading, Id<Person> person)
+    {
+        SortedSet<Id<Person>> found = [person];
+        Queue<Id<Person>> next = new([person]);
+        while (next.TryDequeue(out Id<Person> at))
+            foreach (Id<Person> near in reading.Person(at).Parents.Concat(reading.PartnersEverOf(at)).Concat(reading.ChildrenOf(at)))
+                if (found.Add(near)) next.Enqueue(near);
+        return found.ToSeq();
+    }
+
     public static Gender GenderOf(this Reading reading, Id<Person> person) => reading.Person(person) is var who && who.Unit is { } unit ? reading.Unit(unit).Gender : who.Outside!.Gender;
 
     /// <summary>What somebody is to somebody else. None: no family.</summary>

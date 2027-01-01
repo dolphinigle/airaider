@@ -34,7 +34,7 @@ BAD = ('RaidCame', 'FortFell', 'CollectorsCame', 'UnitRanAway')
 
 
 def remark_on(event):
-    """{"moment": ..., "byA": true} or byB when it is their own news; else anybody says it who isn't in it."""
+    """{"moment": ...}: anybody says it who isn't in the story. "own": who it happened to, and what they say of it themselves."""
     after = {word: fields for one in event.get('after', ()) for word, fields in one.items()}
     if (family := event.get('family')) and family['step'] == 'wedding':
         return {'moment': 'paper/wedding'}
@@ -48,5 +48,5 @@ def remark_on(event):
     news = f'paper/{"good" if is_good else "bad"}-news'
     whose = next((fields['of'] for one in event.get('does', ()) for fields in one.values() if fields.get('of') in ('a', 'b')), 'a')
     if event.get('cast', {}).get(whose) in ('merc', 'thrall', 'either'):
-        return {'moment': f'{news}-about-me', f'by{whose.upper()}': True}
+        return {'moment': news, 'own': {'who': whose, 'moment': f'{news}-about-me'}}
     return {'moment': news}

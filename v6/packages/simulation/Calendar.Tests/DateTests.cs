@@ -44,6 +44,14 @@ public sealed class DateTests
     }
 
     [Fact]
+    public void AYearHasItsWeeksAndTheFirstHasOneLess()
+    {
+        Assert.Equal(Enumerable.Range(1, 15), _game.Now.WeeksOf(1));
+        Assert.Equal(Enumerable.Range(16, 16), _game.Now.WeeksOf(2));
+        Assert.Equal(Enumerable.Range(1, 4), Started(at: 13).Now.WeeksOf(1));
+    }
+
+    [Fact]
     public void AYearHasNoSeventeenthWeek() => Assert.Throws<ArgumentOutOfRangeException>(() => _game.Do(change => change.StartAt(17)));
 
     [Fact]
