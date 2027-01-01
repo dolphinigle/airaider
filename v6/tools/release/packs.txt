@@ -1,17 +1,26 @@
 # What goes into a build, until the whole game is packed: every file whose name in the game begins with one of these lines.
+banners/
 carvings/
+chests/
+covers/
 decorations/
+envoys/
 flag/
 fort/
+foyers/
+goals/
 icons/
 land/
+map/
 music/
 paper/
 places/
+quest-ui/
 relics/
 sound/
 tables/
 types/
+voices/
 
 # A new company can have any of the 6,222 people.
 people/
@@ -19,3 +28,16 @@ figures/people/
 sway/people/
 marks/people/
 marks/sway/people/
+
+# A quest that is watched: its places, what stands in them, the enemies and the envoys.
+rooms/
+curios/
+enemies/
+figures/enemies/
+figures/envoys/
+sway/enemies/
+sway/envoys/
+marks/enemies/
+marks/envoys/
+marks/sway/enemies/
+marks/sway/envoys/

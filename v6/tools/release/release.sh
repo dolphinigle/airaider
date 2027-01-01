@@ -1,9 +1,10 @@
 #!/usr/bin/env bash
 # Builds the game for Windows and Linux and puts it up as the newest build for the home network (docs/v6-play.md).
 # Then it raises the number, in Directory.Build.props, for the next one.
-#   tools/release/release.sh [--ready] [--known-lag] [--grown <set>,<set>]
+#   tools/release/release.sh [--ready] [--as-it-is] [--known-lag] [--grown <set>,<set>]
 #     --grown   the packs of these sets are meant to be much bigger than last time
 #     --ready   makes and tries the build, but doesn't put it up; it waits in .build/release
+#     --as-it-is    from the commit this folder is on, without what came to main since: when that was never seen running
 #     --known-lag   a build to be tried although some page is over the limit of the lag test: all other checks as always, and it wants the line "Known lag in <number>:"
 #               in docs/v6-play.md, with the pages and their times. Only folder 1 or the designer decides that; the next build has to pass again.
 #   tools/release/release.sh --up        puts up the build that waits
@@ -17,6 +18,8 @@ stop() { echo "STOPPED: $1" >&2; exit 1; }
 what=all
 case "${1:-}" in --ready|--up|--starter) what=${1#--}; shift ;; esac
 
+pulls=yes
+if [ "${1:-}" = --as-it-is ]; then shift; pulls=""; fi
 checks=""
 if [ "${1:-}" = --known-lag ]; then
   shift; checks=quick
@@ -28,7 +31,7 @@ fi
 case $what in
   up) ;; # checked when it was made
   starter) git pull --rebase --autostash -q; ./check.sh quick ;; # nothing of the game is in it, so its speed says nothing here
-  *) git pull --rebase --autostash -q; ./check.sh $checks ;;
+  *) [ -z "$pulls" ] || git pull --rebase --autostash -q; ./check.sh $checks ;;
 esac
 exec 9> /tmp/airaider-heavy.lock; flock 9 # one heavy thing at a time on this PC
 
