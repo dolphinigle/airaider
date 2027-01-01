@@ -22,6 +22,7 @@ internal static class FortTrial
     public static Control Of(KitTools kit, string view, Action<Goes> goes)
     {
         Reading game = kit.Book.Game ?? (view.Contains("new") ? SomeCompany.New() : SomeCompany.Of(view.Split(':') is [_, var company] ? company : "full"));
+        view = view.Split(':')[0];
         FortPageView shown = game.FortPageView(coming: null);
         if (new[] { "spring", "summer", "autumn", "winter" }.FirstOrDefault(view.Contains) is { } season) shown = shown with { Fort = shown.Fort with { Season = new(season), HasSnow = season == "winter" } };
         if (LandTable.Of(kit.Tables).Lands.Keys.FirstOrDefault(land => view.Contains("-" + land)) is { } land) shown = shown with { Fort = shown.Fort with { Land = land } };
