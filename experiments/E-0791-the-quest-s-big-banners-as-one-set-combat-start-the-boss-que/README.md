@@ -31,6 +31,8 @@ One page, each banner played on its button over the same stage (`airaider-data/c
 
 **Two more styles.** The designer on the painted cloth: "this style really conflicts with our style of the gmae"; they asked for "our ui / newspaper esque aka woodcut" and "one more style which is the sprite style", "so i can compare which one better". `styles.py` writes both prompts of each moment; every picture is an edit of the cloth one, so only the banner differs. `wood/`: cream paper, dark ink, a colour woodcut round the words (attached: woodcuts.md's vivid sample and "Smithy built!"). `sprite/`: the sprites' own rendering words, chunky shapes, thick outlines. Haiku: all words right, no face covered, 7 to 9 of 10 each; the Blood Moon on paper and the fog ribbon may slope a little.
 
+**Cut out (point 4342).** The designer: the woodcut "definitely matches the game better. but i think we dont want FULL paper behidn it? like the drawisng should be cutouts or something?" `cutouts.py`: A `cut-strip/`, the figures cut out with a rim of paper, the words on a narrow strip; B `cut-free/`, the letters cut out too. Combat Start painted both ways; Haiku: both free of the sheet, A level, B may slope, both a little busy. The other five wait for A or B.
+
 ## Next
 
-1. The designer picks a style on the page (it also opens from the disk). 2. Then the accepted pictures into concept-art.md, the pieces drawn in that style into `assets/v6/quest-ui`, the table above as timing to folder 3; the red cloth ribbon of "Quest Complete" (accepted, 3045) and folder 3's ribbons follow the same style.
+1. The designer says A or B on the page. 2. The other five (`draw.sh <way>/<id> raw/pics/wood/<id>.png raw/pics/screens/<id>.png`). 3. Accepted: into concept-art.md, the pieces drawn apart (each figure, the strip in ends and middle) into `assets/v6/quest-ui`, the table above as timing to folder 3; its other quest ribbons follow.
