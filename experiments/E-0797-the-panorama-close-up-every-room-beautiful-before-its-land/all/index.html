@@ -1,0 +1,9 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>All lands, close up</title>
+<meta name="claude:search" content="A zoomable view of a fantasy fort in each of its painted lands and seasons. Choose a land and a season, drag to move, zoom until one room fills the screen, or hide the fort.">
+<style>html,body{margin:0;height:100%;background:#1b2230;color:#f2ead8;font:16px/1.4 system-ui,sans-serif;overflow:hidden}#c{position:fixed;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}#c:active{cursor:grabbing}
+.bar{position:fixed;left:50%;top:12px;transform:translateX(-50%);display:flex;gap:6px;flex-wrap:wrap;justify-content:center;background:rgba(27,20,16,.82);padding:8px;border-radius:12px;max-width:calc(100% - 24px);box-sizing:border-box}
+button,select{font:inherit;color:#f2ead8;background:#3a2c22;border:1px solid #6b5340;border-radius:8px;padding:7px 13px;cursor:pointer}button[aria-pressed=true]{background:#d9a441;border-color:#d9a441;color:#201509;font-weight:600}button:focus-visible,select:focus-visible{outline:3px solid #fff}#wait{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);margin:0;padding:12px 20px;border-radius:10px;background:rgba(27,20,16,.85)}#wait[hidden]{display:none}</style></head><body>
+<canvas id="c" aria-label="The fort in its land. Drag to move, wheel or pinch to go nearer."></canvas>
+<div class="bar"><select id="land" aria-label="Land"></select><select id="season" aria-label="Season"></select><button id="hide" aria-pressed="false" title="Or press F">Hide the fort</button><button id="whole">Whole fort</button><select id="rooms" aria-label="Go to a room"><option value="">One room fills the screen…</option></select></div>
+<p id="wait" role="status">Loading the land…</p>
+<script src="near.js"></script></body></html>
