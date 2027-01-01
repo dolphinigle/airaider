@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+# Changes one thing in a drawn ritual picture: ritual_edit.sh SOURCE.png PROMPT.txt OUT.png (Codex subscription, the picture attached)
+set -uo pipefail; cd "$(dirname "$0")"; src=$(realpath "$1") txt=$(realpath "$2") out=$(realpath -m "$3"); [ -f "$out" ] && exit 0
+unset OPENAI_API_KEY CODEX_API_KEY OPENAI_BASE_URL CODEX_THREAD_ID; w=$(mktemp -d); trap 'rmdir "$w" 2>/dev/null' EXIT
+brief="Use the built-in Codex image tool once on the ChatGPT subscription, as an edit with the attached picture \"$src\" as the only referenced image. Read \"$txt\" and pass its whole text verbatim as the prompt. Set transparent_background false. Locate the generated PNG from output_hint and copy its unmodified bytes to \"$out\". Report the saved path or the exact provider error."
+timeout -k 30 600 codex exec --ignore-user-config --ignore-rules --skip-git-repo-check --ephemeral --enable code_mode --enable image_generation -m gpt-6.2-sol -c 'model_reasoning_effort="low"' -c 'forced_login_method="chatgpt"' -c 'model_provider="openai"' -C "$w" -s danger-full-access -i "$src" -- "$brief" < /dev/null > "$out.txt" 2> "$out.log"
+[ -f "$out" ] && echo "done $out" || { echo "NO IMAGE"; tail -c 500 "$out.txt"; exit 1; }
+Q=${4:-"1) In the new picture, is the wolf man clearly in the middle of biting the dragon man's neck, teeth visible?"}; claude -p "Read $out. It was edited from $src; read that too. $Q 2) Anything wrong with heads, arms, hands or legs? 3) Is everything else the same as before? Short lines." --model haiku --allowedTools Read --add-dir "$(dirname "$out")" --add-dir "$(dirname "$src")" < /dev/null 2>/dev/null

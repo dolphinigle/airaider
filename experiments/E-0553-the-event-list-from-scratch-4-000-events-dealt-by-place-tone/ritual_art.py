@@ -5,10 +5,12 @@ import json, os, re, sys
 import art_lean as A
 O = A.D + 'ritual/'; P = 'raw/ritual/prompts/'; R = json.load(open(O + 'samples.json'))
 def look(p): return A.beast(p[1], p[2], p[4]) if p[1] in A.ANIMAL else A.AP.SEEN[p[1]].format(g=p[2]) + (f', {p[4]}' if p[4] else '')
-TONE = 'They are a married couple, two grown adults in their thirties, very attractive and deeply in love: a hot, sensual, romantic picture, still safe for work. Nothing explicit: what must be covered is covered, as the scene says.'
+# sexy and artistic (the designer, 1 January): the shared style's setting and light lines, which bring banners, maps and helmets, give way to an intimate place, for these pictures only
+STYLE = re.sub(r'Setting:.*\nLighting:.*', 'Setting: An intimate, uncluttered place, rich dark colours, soft out of focus behind the couple.\nLighting: Sensual low light: a warm glow sliding over skin and muscle, a bright rim along the bodies, deep velvety shadows, a little haze in the air.', A.AP.STYLE); assert 'Sensual low light' in STYLE
+TONE = 'They are a married couple, two grown adults in their thirties, very attractive and deeply in love: a hot, sensual and artistic picture, composed like a fine art painting of two lovers: long flowing lines through both bodies, still safe for work. Nothing explicit: what must be covered is covered, as the scene says.'
 def prompt(r):
     who = '; '.join(f"{p[0]}: {look(p)}, {A.body(p)}" for p in r['people'])
-    return '\n\n'.join([A.AP.FRAME, 'The scene: ' + r['scene'], f"The people: {who}. {TONE} {r.get('others') or 'Nobody else is in the picture.'} {A.AP.look(r)}", A.AP.STYLE]) + '\n'
+    return '\n\n'.join([A.AP.FRAME.replace('the main action in the middle third', 'the two bodies fill the picture, both seen whole from head to feet'), 'The scene: ' + r['scene'], f"The people: {who}. {TONE} {r.get('others') or 'Nobody else is in the picture.'} {A.AP.look(r)}", STYLE]) + '\n'
 if __name__ == '__main__':
     if sys.argv[1] == 'words':
         for r in R: print(r['id'], len(r['text'].split()), 'story', len(r['scene'].split()), 'scene', r['title'])
