@@ -3,6 +3,7 @@ using Misfits.Epithets;
 using Misfits.Fort;
 using Misfits.Retirement;
 using Misfits.Units;
+using Misfits.Work;
 
 namespace Misfits.Records;
 
@@ -12,21 +13,39 @@ public sealed class RecordsModule : Module
     /// <summary>When everything of the old week has happened.</summary>
     public static readonly Step CloseWeek = new("the week is written down", change =>
     {
+        Reports.Write(change);
         WhatTheyDid.CountYears(change);
         Awards.EndYear(change);
-    });
+    }, ThrowsDice: true);
 
     /// <summary>When the newspaper of the new week is printed.</summary>
     public static readonly Step OpenAGoal = new("a goal's card opens", Following.OpenACard);
 
     public override void Add(Registry to)
     {
-        to.Content<NewsKind>("records/news-kinds");
-        to.Content<News>("records/news");
         ContentRules.Add(to);
         AddMemories(to);
         AddYear(to);
+        AddReport(to);
         AddGoals(to);
+        // Whatever content waits for a fact: small news, comments, the steps of the goals.
+        to.HearEvery((change, fact) =>
+        {
+            if (change.Now.Goals().Count != Counting.Yes) return;
+            Hearing.Hear(change, fact);
+            Waiting.Hear(change, fact);
+        });
+    }
+
+    private static void AddReport(Registry to)
+    {
+        to.Content<NewsKind>("records/news-kinds");
+        to.Content<News>("records/news");
+        to.Content<Comment>("records/comments");
+        to.Condition<MadeTheGood>((reading, asked, cast) => cast.Told is GoodFirstMade made && WhatTheyDid.WhoMade(reading, made.Good).Any(one => one.Unit == cast.Who(asked.Who)));
+        to.Part(RecordState.Heard.Part);
+        to.Part(RecordState.Report.Part);
+        to.Part(RecordState.Weeks.Table);
     }
 
     private static void AddGoals(Registry to)
@@ -40,7 +59,6 @@ public sealed class RecordsModule : Module
         to.Fact<GoalDone>();
         to.Fact<GoalOpened>();
         Following.Add(to);
-        to.HearEvery(Waiting.Hear);
         to.CloseUp(Waiting.Look);
         // The first who ever does a deed wins the fort something for it, like a goal.
         to.Hear<EpithetEarned>((change, earned) =>

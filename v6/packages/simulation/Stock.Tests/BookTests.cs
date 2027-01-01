@@ -81,8 +81,11 @@ public sealed class BookTests
     [InlineData(6, 7, 10, true)] // three more are used than made
     [InlineData(6.01, 7, 10, false)]
     [InlineData(1, 10, 10, false)]
-    public void AGoodRunsLowAtLastWeeksPace(double held, double made, double used, bool isLow) =>
-        Assert.Equal(isLow, AfterAWeekOf(held, made, used).Now.Holds([new RunsLow(OfBread)], Cast.Nobody));
+    public void AGoodRunsLowAtLastWeeksPace(double held, double made, double used, bool isLow)
+    {
+        Reading after = AfterAWeekOf(held, made, used).Now;
+        Assert.Equal((isLow, isLow), (after.Holds([new RunsLow(OfBread)], Cast.Nobody), after.Holds([new SomethingRunsLow()], Cast.Nobody)));
+    }
 
     [Theory]
     [InlineData(200, 0, 10, true)]

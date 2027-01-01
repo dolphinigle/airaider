@@ -12,7 +12,7 @@ order of the steps; so are the places the buttons lead to (from E-0701 go.js). W
 import importlib.util
 import json
 
-from rows import CONTENT, decorations_won_by, experiment, hundredths, key, share, stop, write_rows, write_words
+from rows import CONTENT, at_least, decorations_won_by, experiment, hundredths, key, said, share, stop, told, write_rows, write_words
 
 
 def paths():
@@ -29,21 +29,8 @@ FACTIONS = ['northern-jarldom', 'western-kingdom', 'eastern-empire', 'southern-i
 THERE = {'isThere': True}
 
 
-def said(name, **fields):
-    return {name: fields}
-
-
-def told(fact, **fields):
-    """A field inside another: quest__difficulty."""
-    return said('Told', fact=fact, **{field.replace('__', '.'): value for field, value in fields.items()})
-
-
 def any_of(*these):
     return said('AnyOf', these=list(these))
-
-
-def at_least(number):
-    return {'atLeast': number}
 
 
 def stands(building, **how):

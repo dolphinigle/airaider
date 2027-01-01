@@ -160,7 +160,7 @@ def asked_of(row):
             cast.setdefault(part.lower(), 'either')
     if 'a' not in cast and any(word.get('who') == 'A' for word in row['does']):
         cast['a'] = 'merc'  # "one of our mercs" learns something, and no story says who
-    return after, when, cast
+    return after, when, dict(sorted(cast.items()))  # whoever a set named first: the file stays the same
 
 
 def outcome(word, row):

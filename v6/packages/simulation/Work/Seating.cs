@@ -6,6 +6,12 @@ namespace Misfits.Work;
 
 public sealed record HasJob(Role<Id<Unit>> Who) : Condition;
 
+/// <summary>They lie in a bed of the Infirmary.</summary>
+public sealed record IsPatient(Role<Id<Unit>> Who) : Condition;
+
+/// <summary>They could do something, and have nothing to do.</summary>
+public sealed record IsWithoutJob(Role<Id<Unit>> Who) : Condition;
+
 public sealed record WorksIn(Role<Id<Unit>> Who, Key<BuildingKind> Building) : Condition;
 
 /// <summary>In so many of these somebody has work.</summary>
@@ -58,8 +64,7 @@ public static class Seating
     public static bool IsPatient(this Reading reading, Id<Unit> unit) => reading.SeatOf(unit) is { } seat && !reading.JobOf(seat)!.IsWork;
 
     /// <summary>Mercs and thralls who could do something and have nothing to do.</summary>
-    public static Seq<Id<Unit>> WithoutJob(this Reading reading) =>
-        reading.Here().Where(unit => reading.IsOfTheCompany(unit) && reading.SeatOf(unit) is null && !reading.IsAway(unit) && !reading.IsLaidUp(unit)).ToSeq();
+    public static Seq<Id<Unit>> WithoutJob(this Reading reading) => reading.Here().Where(unit => IsIdle(reading, unit)).ToSeq();
 
     /// <summary>The skill nobody has for the work of this building, before it is built. Nothing, when somebody could do it, busy or not.</summary>
     public static Key<Skill>? MissingSkill(this Reading reading, Key<BuildingKind> building) => reading.Def(building).Jobs
@@ -95,6 +100,8 @@ public static class Seating
         {
             if (change.Now.WoundsOf(healed.Unit).Count == 0 && change.Now.SeatOf(healed.Unit) is { } seat && !change.Now.JobOf(seat)!.IsWork) change.LeaveJob(healed.Unit);
         });
+        to.Condition<IsPatient>((reading, asked, cast) => reading.IsPatient(cast.Who(asked.Who)));
+        to.Condition<IsWithoutJob>((reading, asked, cast) => IsIdle(reading, cast.Who(asked.Who)));
         to.Condition<HasJob>((reading, asked, cast) => reading.SeatOf(cast.Who(asked.Who)) is not null);
         to.Condition<MayWorkIn>((reading, asked, cast) => reading.Def(asked.Building).Jobs.Any(job => job.IsWork && reading.WhyUnfit(cast.Who(asked.Who), job) is null));
         to.Condition<SomebodyWorksIn>((reading, asked, _) => asked.Of.Count(building => reading.Workers(building).Count > 0) >= asked.AtLeast);
@@ -164,4 +171,6 @@ public static class Seating
 
     /// <summary>It asks for no skill, or for one that everybody has.</summary>
     private static bool IsEverybodys(this Reading reading, Job job) => job.AlsoUnskilled || job.Skill is not { } skill || reading.Def(skill).Group == SkillGroup.Common;
+
+    private static bool IsIdle(Reading reading, Id<Unit> unit) => reading.IsOfTheCompany(unit) && reading.SeatOf(unit) is null && !reading.IsAway(unit) && !reading.IsLaidUp(unit);
 }

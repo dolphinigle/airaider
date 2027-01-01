@@ -10,6 +10,7 @@
     <ProjectReference Include="../Captives/Captives.csproj" />
     <ProjectReference Include="../Finds/Finds.csproj" />
     <ProjectReference Include="../Fight/Fight.csproj" />
+    <ProjectReference Include="../Needs/Needs.csproj" />
     <ProjectReference Include="../Relations/Relations.csproj" />
     <ProjectReference Include="../Quests/Quests.csproj" />
     <ProjectReference Include="../Trade/Trade.csproj" />

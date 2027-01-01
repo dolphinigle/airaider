@@ -146,6 +146,22 @@ public sealed class WalkTests : Going
         Assert.True(fight.OnBoss.Hp > Amount.Zero);
     }
 
+    [Theory]
+    [InlineData(300, 0, 200, 120, 1)] // who heals counts as much as who strikes
+    [InlineData(300, 0, 200, 99, 0)]
+    [InlineData(300, 0, 300, 0, 1)] // both alike, and the second struck somebody down
+    [InlineData(0, 0, 0, 0, null)]
+    public void TheMostValuableDealtAndGaveTheMost(int dealt, int healed, int otherDealt, int otherHealed, int? who)
+    {
+        Walk walk = Goes(Of(Fight(40), Treasure(50)));
+        FightSummary fight = walk.Fights[0];
+        InFight[] were = [.. fight.Squad.Select(one => one with { Dealt = Amount.Zero, Healed = Amount.Zero, Struck = [] })];
+        were[0] = were[0] with { Dealt = Amount.Of(dealt), Healed = Amount.Of(healed) };
+        were[1] = were[1] with { Dealt = Amount.Of(otherDealt), Healed = Amount.Of(otherHealed), Struck = fight.Squad.Single(one => one.Struck.Count > 0).Struck };
+        Assert.Equal(who is { } index ? were[index].Unit : null, (walk with { Fights = [fight with { Squad = [.. were] }] }).MostValuable);
+        Assert.Null((walk with { Squad = [walk.Squad[0]] }).MostValuable);
+    }
+
     [Fact]
     public void GoldComesHomeByWhoWent()
     {

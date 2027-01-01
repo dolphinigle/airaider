@@ -91,7 +91,7 @@ internal static class WhatTheyDid
         if (reached.Count > 0) change.Set(RecordState.Firsts, firsts with { Levels = [.. firsts.Levels, .. reached] });
     }
 
-    private static Seq<Witness> WhoMade(Reading reading, Key<Good> good) => reading.Buildings().Select(building => reading.LastWork(building.Kind)).OfType<Done>()
+    internal static Seq<Witness> WhoMade(Reading reading, Key<Good> good) => reading.Buildings().Select(building => reading.LastWork(building.Kind)).OfType<Done>()
         .Where(done => done.Made.Any(made => made.What == Holdings.Of(good))).SelectMany(done => done.Parts).Select(part => new Witness(part.Unit, RoleIn.Subject)).ToSeq();
 
     private static Seq<Witness> WithHelper(Id<Unit> unit, Id<Unit>? by) => by is { } helper ? [new(unit, RoleIn.Subject), new(helper, RoleIn.Helper)] : [new(unit, RoleIn.Subject)];

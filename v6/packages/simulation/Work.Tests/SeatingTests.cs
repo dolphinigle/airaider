@@ -34,11 +34,13 @@ public sealed class SeatingTests
         TestGame game = New(Farm);
         Id<Unit> ann = game.Joins(Standing.Merc);
         Assert.Equal([ann], game.Now.WithoutJob());
+        Assert.True(Holds(new IsWithoutJob(A)));
         Assert.Equal([new JobGiven(ann, Laborer)], game.Must(new GiveJob(ann, Laborer)));
         Assert.Equal([new JobLeft(ann, Laborer), new JobGiven(ann, Farmer)], game.Must(new GiveJob(ann, Farmer)));
         Assert.Equal((1, 0), (game.Now.FreeSeats(Laborer), game.Now.FreeSeats(Farmer)));
         Assert.Equal((true, true, false), (Holds(new HasJob(A)), Holds(new WorksIn(A, Farm)), Holds(new WorksIn(A, WorkYard))));
         Assert.Empty(game.Now.WithoutJob());
+        Assert.False(Holds(new IsWithoutJob(A)));
         Assert.Equal([new JobLeft(ann, Farmer)], game.Must(new TakeOffJob(ann)));
         Assert.Equal("work/no-job", game.Refused(new TakeOffJob(ann)));
         Assert.False(Holds(new HasJob(A)));

@@ -120,4 +120,27 @@ public sealed class AccessTests
 
         bool Holds(Condition condition) => _game.Now.Holds([condition], Cast.Nobody.With(UnitsModule.A, _ann));
     }
+
+    [Theory]
+    [InlineData(9, 6, 3, true)] // it carried level 4
+    [InlineData(20, 12, 4, false)] // it still carries all they have
+    [InlineData(6, 9, 4, false)]
+    public void SpiritsCarryLessOnlyWhereALevelIsLost(int before, int now, int carried, bool isLess)
+    {
+        _game.Knows(_ann, "lore", 4);
+        Cast told = Cast.Of(new SpiritsSet(_ann, Amount.Of(before), Amount.Of(now), carried));
+        Assert.Equal(isLess, _game.Now.Holds([new SpiritsCarryLess()], told));
+        Assert.Equal(now > before, _game.Now.Holds([new SpiritsMoved(Up: true, Amount.Of(3))], told));
+        Assert.False(_game.Now.Holds([new SpiritsMoved(now > before, Amount.Of(9))], told));
+    }
+
+    [Fact]
+    public void WhatIsNewIsForTheNeedsItServes()
+    {
+        Assert.True(IsFor(Food, MercsFruit));
+        Assert.False(IsFor(Drink, MercsFruit));
+        Assert.False(IsFor(new("thrall-food"), MercsFruit));
+
+        bool IsFor(Key<Need> need, GoodFor what) => _game.Now.Holds([new GoodWasFor(need)], Cast.Of(new FirstServed(what, _ann)));
+    }
 }

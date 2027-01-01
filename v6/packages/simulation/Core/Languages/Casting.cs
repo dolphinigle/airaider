@@ -8,39 +8,28 @@ public static class Casting
         reading.Rules.All.CandidatesFor(key.Role.Of)(reading).Where(who => HoldsOne(reading, key.Condition, Cast.Nobody.With(key.Role, who))).ToSeq());
 
     /// <summary>All of them hold for this cast. Asked thousands of times a week, so it goes straight through them: nobody has to be found.</summary>
-    public static bool Holds(this Reading reading, Seq<Condition> all, Cast cast)
-    {
-        // What was told says who stands where, and the others may speak of them.
-        foreach (Condition condition in all)
-        {
-            if (condition is not Told told) continue;
-            if (told.Match(cast) is not { } filled) return false;
-            cast = filled;
-        }
-        foreach (Condition condition in all)
-            if (condition is not Told && !HoldsOne(reading, condition, cast)) return false;
-        return true;
-    }
+    public static bool Holds(this Reading reading, Seq<Condition> all, Cast cast) => WithWhoWasTold(all, cast) is { } filled && TheRestHolds(reading, all, filled);
 
     /// <summary>Every cast for which all conditions hold, with these places still to be filled, one after the other. Nobody stands in two places.</summary>
     public static IEnumerable<Cast> Casts(this Reading reading, Seq<Condition> all, Cast start, params Seq<IRole> open)
     {
-        List<Condition> rest = [];
-        foreach (Condition condition in all)
-        {
-            if (condition is not Told told) rest.Add(condition);
-            else if (told.Match(start) is { } filled) start = filled;
-            else return [];
-        }
-        Seq<IRole> empty = open.Where(role => start.Find(role) is null).ToSeq();
-        if (rest.FirstOrDefault(condition => condition.Roles.Any(role => start.Find(role) is null && !empty.Any(one => one.Name == role.Name))) is { } lost)
+        if (WithWhoWasTold(all, start) is not { } filled) return [];
+        List<Condition> rest = [.. all.Where(condition => condition is not Told)];
+        Seq<IRole> empty = open.Where(role => filled.Find(role) is null).ToSeq();
+        if (rest.FirstOrDefault(condition => condition.Roles.Any(role => filled.Find(role) is null && !empty.Any(one => one.Name == role.Name))) is { } lost)
             throw new InvalidOperationException($"{lost} speaks of somebody who is not on the cast sheet.");
-        return Fill(reading, rest, start, empty, 0);
+        return Fill(reading, rest, filled, empty, 0);
     }
 
     /// <summary>Every cast for which all conditions hold, whoever it is they speak of: nobody has to be told who is asked for.</summary>
-    public static IEnumerable<Cast> WhoeverFits(this Reading reading, Seq<Condition> all, Cast start) =>
-        reading.Casts(all, start, all.SelectMany(condition => condition.Roles).DistinctBy(role => role.Name).ToSeq());
+    public static IEnumerable<Cast> WhoeverFits(this Reading reading, Seq<Condition> all, Cast start)
+    {
+        if (WithWhoWasTold(all, start) is not { } filled) return [];
+        Seq<IRole> open = all.SelectMany(condition => condition.Roles).Where(role => filled.Find(role) is null).DistinctBy(role => role.Name).ToSeq();
+        if (open.Count > 0) return Fill(reading, [.. all.Where(condition => condition is not Told)], filled, open, 0);
+        // Mostly the fact has named them all, and nobody has to be looked for.
+        return TheRestHolds(reading, all, filled) ? [filled] : [];
+    }
 
     /// <summary>The facts by which they can come true.</summary>
     public static IEnumerable<string> AwaitedFacts(this Seq<Condition> all) => all.SelectMany(condition => condition switch
@@ -52,6 +41,25 @@ public static class Casting
 
     /// <summary>As things merely stand they are never so: one of them must be told.</summary>
     public static bool NeedAFact(this Seq<Condition> all) => all.Any(condition => condition is Told || condition is AnyOf any && any.These.All(one => one is Told));
+
+    /// <summary>What was told says who stands where, and the other conditions may speak of them. Nothing when it was something else.</summary>
+    private static Cast? WithWhoWasTold(Seq<Condition> all, Cast cast)
+    {
+        foreach (Condition condition in all)
+        {
+            if (condition is not Told told) continue;
+            if (told.Match(cast) is not { } filled) return null;
+            cast = filled;
+        }
+        return cast;
+    }
+
+    private static bool TheRestHolds(Reading reading, Seq<Condition> all, Cast cast)
+    {
+        foreach (Condition condition in all)
+            if (condition is not Told && !HoldsOne(reading, condition, cast)) return false;
+        return true;
+    }
 
     private static IEnumerable<Cast> Fill(Reading reading, List<Condition> conditions, Cast cast, Seq<IRole> open, int next)
     {

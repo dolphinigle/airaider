@@ -15,10 +15,7 @@ import re
 import events as of
 from big_words import write_big
 from events import EPITHETS, NAMES, ROMANCE, LeftOut, building, enemy, faction, good, named, people, relation, skill, squashed, story
-from rows import key, star, stop, write_rows
-
-told = lambda fact, **fields: {'Told': {'fact': fact, **{name.replace('__', '.'): value for name, value in fields.items()}}}
-at_least = lambda what: {'atLeast': what}
+from rows import at_least, key, star, stop, told, write_rows
 
 # What the fact behind it brings by itself, and no row repeats: a raid's card and its gold, the hunt, a faction's first gift, a family's moods.
 BROUGHT = {
@@ -179,7 +176,7 @@ KINDS = {
     'The rare ones': ('ties', 'always', tie),
     'The two that happen most': (None, None, no_news('new friends and rivals, which are no news (point 3484)')),
     'A merc or a thrall comes home from a loan, by the skill they were asked for': ('back-from-loan', 'always', lambda row: [told('SideQuestDone', sideQuest__who='A', sideQuest__asks={'isA': 'AsksLoan', 'skill': skill(row['thing'])})]),
-    'We deliver the goods somebody needed, by who made them': ('goods-delivered', 'always', lambda row: [{'DeliveredGoods': {'madeIn': building(row['thing'])}}]),
+    'We deliver the goods somebody needed, by who made them': ('goods-delivered', 'always', lambda row: [told('SideQuestDone'), {'DeliveredGoods': {'madeIn': building(row['thing'])}}]),
     'A captive is handed over to a buyer': ('captive-handed-over', 'always', lambda row: [told('SideQuestDone', sideQuest__who='A', sideQuest__asks={'isA': 'AsksCaptive'})]),
     'The first 5★ captive sold through a captive request': ('first-5-star-captive-sold', 'once-in-all', lambda row: [told('SideQuestDone', sideQuest__who='A', sideQuest__asks={'isA': 'AsksCaptive'}), {'HasStars': {'who': 'A', 'atLeast': 5}}]),
     'A gift, again': ('gift-again', 'always', lambda row: [told('GiftCame', faction=faction(row['thing']), withEvent=False)]),

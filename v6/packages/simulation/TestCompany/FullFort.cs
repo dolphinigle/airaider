@@ -271,6 +271,7 @@ public static class FullFort
         // What the AI was asked about them came long ago.
         foreach (Request request in game.Now.OpenRequests().Where(request => request.Subject is AfterTheCompany)) game.Must(new DropRequest(request.Id));
         YearsOfNews(game);
+        YearsInBrief(game);
         return game;
     }
 
@@ -287,6 +288,33 @@ public static class FullFort
             change.Put(EventState.LastTold, row.Key, new(-week));
         }
     });
+
+    /// <summary>Every week with a quest, a few who got better and somebody lent out. What the script did to make the company old is no week's news.</summary>
+    private static void YearsInBrief(TestGame game)
+    {
+        Seq<Id<Unit>> mercs = game.Now.Mercs();
+        Quest quest = game.Now.Board()[0];
+        game.Do(change =>
+        {
+            change.Set(RecordState.Heard, new([]));
+            for (int week = 0; week < News; week++)
+                change.Put(RecordState.Weeks, -week, new()
+                {
+                    GoldIn = Amount.Of(1_234),
+                    GoldOut = Amount.Of(-1_111),
+                    Prestige = Amount.Of(900),
+                    Morale = Amount.Of(21),
+                    Terror = Amount.Of(19),
+                    Control = Amount.Of(77),
+                    Defiance = Amount.Of(66),
+                    Buildings = game.Now.Buildings().Count,
+                    Hungry = 0,
+                    Levels = mercs.Take(Squad).Select(unit => new LevelReached(unit, new("melee"), HighestSkill)).ToSeq(),
+                    LentOut = [new(mercs[0], Amount.Of(99))],
+                    Quest = new(quest.Place, game.Now.CalledOf(quest), quest.Difficulty, IsWon: true, mercs.Take(Squad).ToSeq(), mercs[0], [mercs[1]], Amount.Of(321), [new HoldingLoot(Holdings.Of(new Key<Good>("wood")), Amount.Of(12), Rarity: null)]),
+                });
+        });
+    }
 
     /// <summary>News moves the work of several, and the output of a few buildings.</summary>
     private static void NewsMovesMuch(TestGame game) => game.Do(change =>

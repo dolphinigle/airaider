@@ -119,3 +119,17 @@ def straight(says):
 def _write(file, text):
     file.parent.mkdir(parents=True, exist_ok=True)
     file.write_text(text)
+
+
+def said(name, **fields):
+    """One word of the game's languages, with what it needs: {"SeasonIs": {"season": "autumn"}}."""
+    return {name: fields}
+
+
+def told(fact, **fields):
+    """A fact that was just told. A field inside another: quest__difficulty."""
+    return said('Told', fact=fact, **{field.replace('__', '.'): value for field, value in fields.items()})
+
+
+def at_least(number):
+    return {'atLeast': number}

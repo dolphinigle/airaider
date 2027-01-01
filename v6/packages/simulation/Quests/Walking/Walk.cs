@@ -44,6 +44,11 @@ public sealed record Walk(Quest Quest, Seq<Walker> Squad, int Rooms, Share Stren
     public WalkEnd? End { get; init; }
 
     public bool IsWon => End == WalkEnd.Won;
+    /// <summary>Who dealt the most damage and gave the most HP, both together; of two alike, who struck down more. None: one alone, or nobody did anything.</summary>
+    public Id<Unit>? MostValuable => Squad.Count < 2 ? null : Fights.SelectMany(fight => fight.Squad).GroupBy(one => one.Unit)
+        .Select(one => (Unit: one.Key, Did: one.Aggregate(Amount.Zero, (sum, fight) => sum + fight.Dealt + fight.Healed), Struck: one.Sum(fight => fight.Struck.Count)))
+        .Where(one => one.Did > Amount.Zero).OrderByDescending(one => one.Did).ThenByDescending(one => one.Struck).Select(one => (Id<Unit>?)one.Unit).FirstOrDefault();
+
     public bool Has(Id<Unit> unit) => Squad.Any(walker => walker.Unit == unit);
 }
 

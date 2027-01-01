@@ -30,25 +30,36 @@ It listens to everything and remembers what will be told: this week in the repor
 
 **No card of those who left:** Units keeps the person for good (4233), so an old paper, a memory and the year's page ask it for name and face as for anybody.
 
-**Table `Weeks`, by week:** what the report and the old papers show again.
+**Part `Report`: what the last week brought** *(Claude's: only the last one is kept, as facts)*. Its facts are those of one list in `Report/Heard.cs`: the quest, side quests, captives sold, who was won over or became a thrall, wounds, levels, lessons, who was held back (`XpGained` of somebody full: the unit and the skill, 2155), who went hungry; and in one small line each, left out first when the page is full: a newcomer who got tired of waiting, a lesson that waited, a treatment nobody could pay. Beside them who said what. Gold by where it came from, made and used, and what is running out are read from Stock's `Book`, which has the same week.
+
+**Table `Weeks`, by week: the week in brief, for good.** What the graph, the year's page and the clearing out need, about 640 bytes:
+
+| Field | What |
+|---|---|
+| gold in, gold out; Prestige, average Morale, average Terror, Control, Defiance at the week's end; buildings | one number each; the graph is the last ten rows |
+| `Hungry` | how many went hungry or thirsty *(Claude's: for the goal "nobody hungry all winter")* |
+| `Levels` | who reached which level, by which skill |
+| `LentOut`, `GoldForGoods` | who was lent out and for how much; the gold for goods somebody had asked for |
+| `Quest` | place, what it was called, difficulty, squad, won or lost, most valuable, who was hurt, gold, prizes; or none |
+
+Whoever was healed, got a star, learned, came or went is in `History` and is not written down twice.
+
+**Table `Papers`, by week:** what an old paper shows again.
 
 | Field | What |
 |---|---|
 | `Front` | the event or events of the week, a retirement or a return among them (it points at Retirement's `RetirementNews`, which stays for good): story, picture, text, what it brought, stars; a MUST marked for the stamp. Or "none" |
 | `Drawings` | the paper's own engravings of this week, by place: in the middle part, and for spare room at the right, in order (part 10) |
 | `News` | the small news with the telling that was chosen |
-| `Comments` | who said what, with the line's expression (3879), on the paper and in the report |
-| `Sums` | gold by where it came from and went; Prestige, average Morale, average Terror, Control, Defiance at the week's end; made and used for each good; how many went hungry *(Claude's: for the goal "nobody hungry all winter")* |
-| `Quest` | place, squad, won or lost, most valuable, wounds, gold, prizes; or none |
-| `People` | for the small boxes: who was hurt, healed, reached a level, a star, learned (a lesson from which level to which), was lent out, became a thrall; what was sold; **who was held back by Morale:** the unit, the skill, the Morale needed (2155). **In one small line each, left out first when the page is full:** a newcomer who got tired of waiting, a lesson that waited, a treatment nobody could pay *(Claude's)* |
+| `Comments` | who said what, with the line's expression (3879) |
+
+**Part `Heard`:** what was told and is in no report and no paper yet: the fact, and **as it is told** what could be written or said of it and by whom *(Claude's: a week later the quest it speaks of is off the board)*.
 
 **Table `ThisYear`, by unit:** seven sums since the year began: damage dealt, damage taken, work done, skill checks passed, XP gained, wounds, gold from being lent out; and what they were when they last did something, so a thrall who was sold can still be the best thrall *(Claude's)*. **Table `Awards`, by year:** who got which, with how much. The sums are only kept for the year that runs: at its end they become awards and begin anew, so the save doesn't grow by them *(Claude's)*. The memory of an award stands in the week whose paper tells it, the next year's first.
 
 **Table `Tellings`, by kind of small news, and by kind of engraving (`large`, `advert`, `news`):** which were already used. All are used once before one comes again.
 
 **Part `Goals`:** the up to five followed; whose card's moment has come, and whose card has opened; which families have opened. A moment that comes before its goal is open is remembered, so the card opens when its turn comes *(Claude's)*. It says too whether a company has begun: what the founding tells is heard, and not counted. **Table `Steps`,** by goal: the names of the steps done. It begins with what the player's `Profile` brought along (part 12).
-
-**The report itself is not kept a second time:** it is the last row of `Weeks`.
 
 ## 3. Commands
 
@@ -130,7 +141,7 @@ None.
 
 | Step | What | Must come before it | Dice |
 |---|---|---|---|
-| `CloseWeek` | `Weeks` row, year's sums, who comments the report | everything of the old week | yes: who speaks |
+| `CloseWeek` | the report and who comments it, the `Weeks` row, the year's sums | everything of the old week | yes: who speaks |
 | `Print` | front, small news, engravings, comments; then one request to Asks for all comments, the report's and the small news' (4218); in the year's first week (`FirstWeekOfYear`) the special edition | the new week's event, quests and requests | yes: which telling, which engravings |
 | `OpenAGoal` | the first waiting card opens, if any; it joins the five if there is room | | no |
 
@@ -154,7 +165,7 @@ None of them is a home step.
 | Small news | which fact, words in capitals, stars, tellings, pictures | `content/records/news.jsonl`, 752 rows, and `news-kinds.json`, 39 kinds (6.1a; from E-0553 `one.jsonl`, `slot` minor). **A kind says how often it is told:** always; each of its rows once (the first win against each enemy, at each difficulty, the first of each good); or once in all (the first lost quest, the first wound, the first 5★ captive sold). Where one fact fits several kinds, one that is told once goes first, then the one with more stars *(Claude's)*. The wedding is not among them (4011), nor new friends and rivals (3484) |
 | Boxes | word, emblem, pose, which one fact | events.md, "The small news box": eight kinds |
 | Awards | title, which sum, only if | events.md: eight |
-| Comments | what may be spoken about, its rank; the written lines with their expressions | v5 `NOTE_RANK` in `week/notes.ts`; E-0684 "paper/", 49,235 lines, expressions E-0754 `final/`; on a retirement and a return: group `retire`, about 8,600 |
+| Comments | of which fact or state, who may say it, its rank; the written lines with their expressions | `content/records/comments.json`, 104 rows over the `week/` and `home/` moments (`tools/content/comments.py`, ranks: v5 `NOTE_RANK` in `week/notes.ts`); E-0684 "paper/", 49,235 lines, expressions E-0754 `final/`; on a retirement and a return: group `retire`, about 8,600 |
 | The paper's engravings, 709 | kind, line, picture: 105 `large` (no line), 404 `advert`, 200 `news` | assets `v6/newspaper/newspaper.json`; [woodcuts.md](../woodcuts.md) section 4 |
 | Goals | id, name, one plain line, family, opened by which goals or moment, opens its card when, in order or not, hard or not, steps (text, explanation, **condition**, where its button leads), picture | E-0696 `paths.py` (56 goals, 184 steps), E-0701 `mock/play/go.js` for the buttons |
 | Decorations | which goal or achievement gives it | assets `v6/decorations/decorations.json`, field `from`: 161, and 2 for the two new goals |
@@ -212,6 +223,10 @@ None of them is a home step.
 **Small news begins with fixed words in capitals,** then a colon and the story's title: "FLOWER GARDEN BUILT: Roses for Potato Peels" (3439, 3468). The game makes the fixed words.
 
 **Nothing told twice:** the report leaves out what the paper tells (2134).
+
+**Who says what of a week:** each row of the comments has a moment, a rank and conditions: `A` says it (named by nothing: anybody here), `B` is whom it is about and never says it. The highest rank first, by chance among the same rank; nobody speaks twice, and no moment is heard twice. What is so without a fact (no work, a good running low) is asked as the week closes. A thing with small news is left to the paper, with its comment. *(Claude's:)* 1 point of Morale or Terror in a week is worth a word (v5 `P.ai.moraleSwing`); `week/news` has no row: the week's event has its own comment on the front.
+
+> *Test:* seven things happen, one is a level: first who is held back by Morale, then the level, a healing, a better skill; four people.
 
 **The report** (concept-art.md): at most four comments a week (2166). The order when the right side is too full: first the remark under the goods goes, then the goods down to two and "…and N more", then the quest's remark.
 

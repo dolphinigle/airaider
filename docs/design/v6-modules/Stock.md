@@ -59,7 +59,7 @@ None. A purchase is the command of the module that sells, added with Stock's `to
 
 **The language `Cost`** (Stock alone): a list of `pays` (gold, goods) and `holds` (Prestige). In content it is written out whole. Nothing works out a price from a tier in code, except the few that grow by a rule (a floor, a room, a tile, a gold level: Fort). *(Claude's: the balance tool writes the rows.)*
 
-**Words it adds:** effects `Gain`, `TakeUpTo`; conditions `RunsLow` (a good that runs out within 2 weeks at last week's rate) and `HasPile` (20 weeks of its use or more), both from `Book` (v5 `events/list/when.ts`).
+**Words it adds:** effects `Gain`, `TakeUpTo`; conditions `RunsLow` (a good that runs out within 2 weeks at last week's rate), `SomethingRunsLow` (any good) and `HasPile` (20 weeks of its use or more), both from `Book` (v5 `events/list/when.ts`).
 
 ## 5. Facts
 

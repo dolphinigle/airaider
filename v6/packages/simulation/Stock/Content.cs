@@ -26,4 +26,6 @@ public sealed record TakeUpTo(Seq<Price> What) : Effect;
 
 public sealed record RunsLow(Key<Good> Good) : Condition;
 
+public sealed record SomethingRunsLow : Condition;
+
 public sealed record HasPile(Key<Good> Good) : Condition;

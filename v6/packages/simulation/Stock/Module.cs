@@ -32,6 +32,7 @@ public sealed class StockModule : Module
             foreach (Price price in take.What) change.TakeUpTo(price.What, price.HowMuch, why);
         });
         to.Condition<RunsLow>((reading, asked, _) => reading.RunsLow(asked.Good));
+        to.Condition<SomethingRunsLow>((reading, _, _) => reading.Defs<Good>().Any(good => reading.RunsLow(good.Key)));
         to.Condition<HasPile>((reading, asked, _) => reading.HasPile(asked.Good));
         to.Check<Price>(OfPrice);
     }

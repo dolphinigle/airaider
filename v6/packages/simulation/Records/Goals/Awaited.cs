@@ -47,7 +47,6 @@ internal static class Waiting
 
     public static void Hear(Change change, Fact fact)
     {
-        if (change.Now.Goals().Count != Counting.Yes) return;
         foreach ((_, Awaited one) in change.Now.At(ByFact, fact.GetType().Name))
             if (!one.HasCome(change.Now) && change.Now.WhoeverFits(one.When(change.Now), Cast.Of(fact)).Any()) one.Comes(change);
     }

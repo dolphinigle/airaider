@@ -34,6 +34,9 @@ public sealed class Cast
     /// <summary>Who stands there. A condition may ask only for those it names, and they are always filled when it is asked.</summary>
     public T Who<T>(Role<T> role) where T : notnull => (T)(Find(role) ?? throw new InvalidOperationException($"{role.Name} is not on the cast sheet."));
 
+    /// <summary>Who stands there, or nobody.</summary>
+    public T? Maybe<T>(Role<T> role) where T : struct => (T?)Find(role);
+
     internal object? Find(IRole role)
     {
         foreach ((string name, object who) in _all)

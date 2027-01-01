@@ -304,6 +304,7 @@ A squad's friend, rival, leader and odd-quest factors are no `Stat`: Quests hand
 | Calendar | `SeasonIs` | Work, Events |
 | Calendar | `FirstWeekOfYear` | Events, Records |
 | Stock | `RunsLow` | Events |
+| Stock | `SomethingRunsLow` | Records |
 | Stock | `HasPile` | Events |
 | Units | `StandingIs` | Events |
 | Units | `HasSkill` | Relics (whom an effect serves) |
@@ -327,6 +328,7 @@ A squad's friend, rival, leader and odd-quest factors are no `Stat`: Quests hand
 | Fort | `UpgradeIsBought` | Finds, Quests, Records |
 | Fort | `ToggleIsOn` | Events, Records |
 | Work | `HasJob` | Events |
+| Work | `IsPatient`, `IsWithoutJob` | Records |
 | Work | `WorksIn` | Events, Records |
 | Work | `IsAwayFor` | Events |
 | Work | `CanBeMade` | Events |
@@ -337,6 +339,8 @@ A squad's friend, rival, leader and odd-quest factors are no `Stat`: Quests hand
 | Relics | `HoldsThing` | nobody today |
 | Relics | `RelicSuits` | Epithets |
 | Needs | `SpiritsAreLow` | Events |
+| Needs | `SpiritsMoved`, `SpiritsCarryLess`, `GoodWasFor` (each of the fact just told) | Records |
+| Records | `MadeTheGood` (of the fact just told) | Records |
 | Needs | `NeedWasMet`, `NeedWasMissed` | Events |
 | Needs | `NeedIsServed` | Records |
 | Needs | `GoodIsUsed` | Events |

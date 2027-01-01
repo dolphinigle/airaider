@@ -126,3 +126,4 @@ The game itself, from the accepted screens and rules. The designer's notes that 
 | C38 | **Players share the pictures they had made; the AI paints your fort** | pt 3742; FT-095, FT-120 |
 | C50 | **Older ideas:** long-lasting world events such as a war between factions; Enemy at the Gates; foes that aim past the front merc; quest mods that set the weather; a difficulty with a rarer Market | FT-041, FT-024, FT-026, FT-032, FT-100 |
 | C54 | **The weakest computer the Steam page promises** | after the game is built (pt 4030); working figure in [v6-media.md](design/v6-media.md) |
+| C62 | **Lines nobody has written yet: a comment on the year** in the special edition (point 3444), **and by each of the eight people of the year** (point 3552) | found while building 6.7; with the AI on it writes them, else these bubbles stay away |

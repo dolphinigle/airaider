@@ -33,6 +33,8 @@ public sealed record InFight(Id<Unit> Unit, Key<Skill> Class, bool IsImprovised,
     public int? FoesDownThen { get; init; }
     public Amount Dealt { get; init; }
     public Amount Taken { get; init; }
+    /// <summary>HP given to others, and what they blocked for them.</summary>
+    public Amount Healed { get; init; }
     public ItemWas Item { get; init; }
 
     /// <summary>Of all their HP.</summary>
@@ -82,6 +84,7 @@ public sealed record FightSummary(int Room, Outcome Outcome, Time Length, Seq<In
                 FoesDownThen = fell < 0 ? null : falls.Take(falls.FindLastIndex(fall => fall.Who == who)).Count(fall => fall.Who.Side == Side.Foes),
                 Dealt = came.Dealt,
                 Taken = came.Taken,
+                Healed = came.Healed,
                 Item = came.IsItemSpent && !one.Item.IsItemSpent ? ItemWas.UsedUp : users.Contains(one.Index) ? ItemWas.Used : ItemWas.Idle,
             };
         }).ToSeq())

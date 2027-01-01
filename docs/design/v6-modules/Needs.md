@@ -53,7 +53,7 @@ Switching an item off for the whole fort is Fort's `Switch`. Wages have no comma
 
 Effects it adds: `GivesMood`, `MeetsFree`.
 
-Conditions: `SpiritsAreLow` (Morale or Terror holds back their level; for "high" see Events part 12); `NeedWasMet` (everybody of its side got something of it last week), `NeedWasMissed` (somebody got nothing); `NeedIsServed` (a building serves it now); `GoodIsUsed` (this good for this need, by mercs or thralls); `GoodIsOff` (one that could be served is on Nobody); for the goals `NeedsServed` (so many of the mercs', or of the thralls'; the beds don't count) and `SomeGoodIsOff` (any, of theirs); `IsRich` (gold for 20 weeks of wages or more), `IsNearlyBroke` (gold for less than one). *(Readings of v5 `events/list/when.ts`.)*
+Conditions: of the fact just told `SpiritsMoved`, `SpiritsCarryLess`, `GoodWasFor` (for what Records lets people say); `SpiritsAreLow` (Morale or Terror holds back their level; for "high" see Events part 12); `NeedWasMet` (everybody of its side got something of it last week), `NeedWasMissed` (somebody got nothing); `NeedIsServed` (a building serves it now); `GoodIsUsed` (this good for this need, by mercs or thralls); `GoodIsOff` (one that could be served is on Nobody); for the goals `NeedsServed` (so many of the mercs', or of the thralls'; the beds don't count) and `SomeGoodIsOff` (any, of theirs); `IsRich` (gold for 20 weeks of wages or more), `IsNearlyBroke` (gold for less than one). *(Readings of v5 `events/list/when.ts`.)*
 
 ## 5. Facts
 

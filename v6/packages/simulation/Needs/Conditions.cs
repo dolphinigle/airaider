@@ -7,6 +7,15 @@ namespace Misfits.Needs;
 /// <summary>Their Morale or Terror carries less than the level they have.</summary>
 public sealed record SpiritsAreLow(Role<Id<Unit>> Who) : Condition;
 
+/// <summary>Somebody's was just set: so much higher than before, or so much lower.</summary>
+public sealed record SpiritsMoved(bool Up, Amount AtLeast) : Condition;
+
+/// <summary>Somebody's was just set: a level they could use last week is out of their reach.</summary>
+public sealed record SpiritsCarryLess : Condition;
+
+/// <summary>What was just served for the first time is for this need.</summary>
+public sealed record GoodWasFor(Key<Need> Need) : Condition;
+
 /// <summary>Everybody who has this need got something of it last week.</summary>
 public sealed record NeedWasMet(Key<Need> Need) : Condition;
 
@@ -46,6 +55,10 @@ internal static class Conditions
     public static void Add(Registry to)
     {
         to.Condition<SpiritsAreLow>((reading, asked, cast) => cast.Who(asked.Who) is var who && reading.CarriedLevel(who) < reading.LevelOf(who));
+        to.Condition<SpiritsMoved>((_, asked, cast) => cast.Told is SpiritsSet set && (asked.Up ? set.Now - set.Before : set.Before - set.Now) >= asked.AtLeast);
+        to.Condition<SpiritsCarryLess>((reading, _, cast) => cast.Told is SpiritsSet set && reading.LevelOf(set.Unit) is var level
+            && Math.Min(level, set.Level) < Math.Min(level, reading.LevelCarriedBy(reading.Unit(set.Unit).Standing, set.Before)));
+        to.Condition<GoodWasFor>((reading, asked, cast) => cast.Told is FirstServed { What: var what } && reading.Def(asked.Need).Whose == what.Whose && reading.ItemsFor(asked.Need).Any(item => item.Good == what.Good));
         to.Condition<NeedWasMet>((reading, asked, _) => Of(reading, asked.Need) is var met && met.Any() && met.All(one => one.IsMet));
         to.Condition<NeedWasMissed>((reading, asked, _) => Of(reading, asked.Need).Any(one => !one.IsMet));
         to.Condition<NeedIsServed>((reading, asked, _) => reading.IsServed(asked.Need));
