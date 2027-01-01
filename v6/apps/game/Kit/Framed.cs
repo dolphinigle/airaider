@@ -28,18 +28,39 @@ internal static class Framed
     /// <summary>With a toothed edge: how many wait there.</summary>
     public static void Count(CanvasItem on, Vector2 middle, float half, Color ground, Color rim) => Round("disc-toothed", on, middle, half, ground, rim);
 
-    /// <summary>The same as the ground of a container, which then keeps its content away from the rim.</summary>
-    public static StyleBox PlateBox(Color ground, Color rim, float sides, float ends) => new DrawnBox("plate", new(ground, rim, default), PlateLines) { ContentMarginLeft = sides, ContentMarginRight = sides, ContentMarginTop = ends, ContentMarginBottom = ends };
+    /// <summary>The plate under all that lies in a container, which keeps its content away from the rim. Called again, the ground is another one.</summary>
+    public static void PlateUnder(PanelContainer box, Color ground, Color rim, float sides, float ends) => Under(box, new("plate", new(ground, rim, default), PlateLines, new(sides, ends)));
 
-    public static StyleBox CardBox(Color ground, Color rim, float all) => new DrawnBox("card", new(ground, rim, default), CardLines) { ContentMarginLeft = all, ContentMarginRight = all, ContentMarginTop = all, ContentMarginBottom = all };
+    public static void CardUnder(PanelContainer box, Color ground, Color rim, float all) => Under(box, new("card", new(ground, rim, default), CardLines, new(all, all)));
+
+    private static void Under(PanelContainer box, DrawnGround ground)
+    {
+        foreach (DrawnGround old in box.GetChildren().OfType<DrawnGround>()) old.QueueFree();
+        Vector2 edge = ground.Edge;
+        box.AddThemeStyleboxOverride("panel", new StyleBoxEmpty { ContentMarginLeft = edge.X, ContentMarginRight = edge.X, ContentMarginTop = edge.Y, ContentMarginBottom = edge.Y });
+        box.AddChild(ground);
+        box.MoveChild(ground, 0);
+    }
 
     private static void On(string piece, CanvasItem on, Rect2 box, Color ground, Color rim, float lines) => Drawn.Of(piece).Print(on, box, new(ground, rim, default), Math.Min(lines, Math.Min(box.Size.Y, box.Size.X)));
 
     private static void Round(string piece, CanvasItem on, Vector2 middle, float half, Color ground, Color rim) => Drawn.Of(piece).Print(on, new(middle - new Vector2(half, half), 2 * half, 2 * half), new(ground, rim, default));
 }
 
-/// <summary>A drawn piece behind what lies in a container.</summary>
-internal sealed partial class DrawnBox(string piece, Print print, float lines) : StyleBox
+/// <summary>A drawn piece behind what lies in a container. It is given the place of the content, and reaches round it. (A style of our own would be a resource that the engine and C# both clean up.)</summary>
+internal sealed partial class DrawnGround : Control
 {
-    public override void _Draw(Rid toCanvasItem, Rect2 rect) => Drawn.Of(piece).Print(toCanvasItem, rect, print, Math.Min(lines, Math.Min(rect.Size.Y, rect.Size.X)));
+    private readonly string _piece;
+    private readonly Print _print;
+    private readonly float _lines;
+
+    public DrawnGround(string piece, Print print, float lines, Vector2 edge) => (_piece, _print, _lines, Edge, MouseFilter) = (piece, print, lines, edge, MouseFilterEnum.Ignore);
+
+    public Vector2 Edge { get; }
+
+    public override void _Draw()
+    {
+        Rect2 box = new(-Edge, Size + 2 * Edge);
+        Drawn.Of(_piece).Print(this, box, _print, Math.Min(_lines, Math.Min(box.Size.X, box.Size.Y)));
+    }
 }

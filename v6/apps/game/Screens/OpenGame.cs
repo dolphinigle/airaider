@@ -53,6 +53,7 @@ internal sealed partial class OpenGame : Node
     private readonly FortPage _page;
     private readonly Playing _playing;
     private readonly List<Control> _pages = [];
+    private PersonPopup? _person;
     private FortPageView? _view;
     private Forecast? _coming;
     private readonly string _folder;
@@ -135,6 +136,7 @@ internal sealed partial class OpenGame : Node
         _page.Show(view);
         _pages.RemoveAll(page => !IsInstanceValid(page) || !page.IsInsideTree());
         foreach (IOpenPage page in _pages.Cast<IOpenPage>().ToList()) page.Show(view, _coming);
+        if (_person is { } person && IsInstanceValid(person) && person.IsInsideTree()) person.Again();
         _music?.AtHome(view.Fort.Season.Name);
         if (!_hasCome) return;
         _hasCome = false;
@@ -221,7 +223,7 @@ internal sealed partial class OpenGame : Node
             case Goes.Menu: Menu(); break;
             case Goes.Jobs: OpenPage(() => new JobsPage(_kit, _playing, Go, _open.CloseTop)); break;
             case Goes.Goods: OpenPage(() => new GoodsPage(_kit, _playing, Go, _open.CloseTop)); break;
-            case Goes.People: OpenPage(() => new RosterPage(_kit, _playing, game.Desk.Get(Roster, KeptList.From(PeopleListState.AtFirst)).State, left => game.Desk.Set(Roster, KeptList.From(left)), _ => NotYet(), Go, _open.CloseTop)); break;
+            case Goes.People: OpenPage(() => new RosterPage(_kit, _playing, game.Desk.Get(Roster, KeptList.From(PeopleListState.AtFirst)).State, left => game.Desk.Set(Roster, KeptList.From(left)), OpenPerson, Go, _open.CloseTop)); break;
             case Goes.Teaching: OpenTeaching(null); break;
             case Goes.Captives: OpenPage(() => new CaptivesPage(_kit, _playing, game.Desk.Get(Captives, KeptList.From(CaptivesPage.AtFirst)).State, left => game.Desk.Set(Captives, KeptList.From(left)), Go, _open.CloseTop)); break;
             case Goes.Quests: OpenPage(() => new QuestsPage(_kit, _playing, new(quest => _game!.Ask(Chances.OfCard, quest), quest => _game!.Ask(Fitting.OfCard, quest)), Go, _open.CloseTop)); break;
@@ -250,6 +252,14 @@ internal sealed partial class OpenGame : Node
     {
         if (_game?.Reading is { } reading && reading.LastReport() is not null) OpenPage(() => new ReportPage(_kit, new(() => _game?.Reading, _words, Hear), onBoard, goesOn));
         else _toasts.Say(_kit, Line.Of("report/none-yet"), Tone.Plain);
+    }
+
+    /// <summary>Somebody's own page over whatever is open (4128, 4369); closed, everything is as it was. A right-click on any face, card, row or figure comes here.</summary>
+    internal void OpenPerson(Id<Unit> unit)
+    {
+        if (_game is null) return;
+        _person = new(_kit, _playing, _words, unit, _open.CloseTop);
+        _open.Open(_person, Layer.Popup);
     }
 
     private void NotYet() => _toasts.Say(_kit, Line.Of("fort-page/not-yet"), Tone.Plain);

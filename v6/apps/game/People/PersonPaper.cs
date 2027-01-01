@@ -139,6 +139,36 @@ internal abstract partial class PersonPaper : Pressable
             Sign(Signs.Of(person.Marks[i], person.Gender), person.Marks[i].Name, new(where.Position + new Vector2(i % most * step, i / most * (step + 1)), step - 2, step - 2));
     }
 
+    /// <summary>Each trait with its word, as many beside each other as there is room for.</summary>
+    /// <param name="on">What they are printed on.</param>
+    protected void Named(PersonView person, Rect2 where, Printing on)
+    {
+        const float Gap = 6, Inside = 7;
+        // Smaller until all of them are in.
+        for (float high = 38; high >= 18; high -= 2)
+        {
+            List<Rect2> places = [];
+            int size = (int)(high * .5f);
+            Vector2 at = where.Position;
+            foreach (MarkView mark in person.Marks)
+            {
+                float wide = high + 3 + WidthAt(Say(mark.Name), size, Weight.Bold) + 2 * Inside;
+                if (at.X + wide > where.End.X && at.X > where.Position.X) at = new(where.Position.X, at.Y + high + Gap);
+                places.Add(new(at, wide, high));
+                at.X += wide + Gap;
+            }
+            if (places.Count > 0 && places[^1].End.Y > where.End.Y && high > 18) continue;
+            for (int i = 0; i < places.Count; i++)
+            {
+                Rect2 place = places[i];
+                on.Frame(place, Colours.Card, Colours.Ink.Lerp(Colours.Card, .45f), 1.5f, 8);
+                Sign(Signs.Of(person.Marks[i], person.Gender), null, new(place.Position + new Vector2(Inside - 3, 2), high - 4, high - 4));
+                on.Text(Say(person.Marks[i].Name), new(place.Position.X + Inside + high, place.Position.Y, place.Size.X - high - Inside - 2, high), size, Colours.Ink, Weight.Bold);
+            }
+            return;
+        }
+    }
+
     /// <param name="isTall">The number under its sign. Otherwise beside it.</param>
     /// <param name="isExact">What they were born with, and what else there is: 11 + 3.</param>
     protected void Attributes(PersonView person, Rect2 where, bool isTall, bool isExact = false)

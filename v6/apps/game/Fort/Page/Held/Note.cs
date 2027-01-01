@@ -26,7 +26,7 @@ internal sealed partial class Note : PanelContainer
             _rows.RemoveChild(old);
             old.QueueFree();
         }
-        AddThemeStyleboxOverride("panel", Ground(says.Welcome));
+        Ground(says.Welcome);
         foreach (Seq<NotePart> parts in says.Rows)
         {
             HBoxContainer row = new() { MouseFilter = MouseFilterEnum.Ignore };
@@ -46,7 +46,7 @@ internal sealed partial class Note : PanelContainer
         _ => new Arrow(),
     };
 
-    private static StyleBox Ground(Welcome welcome) => Framed.PlateBox(welcome == Welcome.Refused ? Colours.Bad with { A = .95f } : Colours.Plate with { A = .95f },
+    private void Ground(Welcome welcome) => Framed.PlateUnder(this, welcome == Welcome.Refused ? Colours.Bad with { A = .95f } : Colours.Plate with { A = .95f },
         welcome switch { Welcome.Best => Colours.Lit, Welcome.Good => Colours.GoodOnDark, Welcome.Refused => Colours.BadOnDark, _ => Colours.Gilt }, 14, 8);
 
     /// <summary>An icon, struck out where it is what somebody lacks.</summary>

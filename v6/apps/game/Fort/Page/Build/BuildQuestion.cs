@@ -41,5 +41,5 @@ internal sealed partial class BuildQuestion : PanelContainer
         return row;
     }
 
-    private void Ground(Color rim) => AddThemeStyleboxOverride("panel", Framed.PlateBox(Colours.Plate with { A = .94f }, rim, 12, 7));
+    private void Ground(Color rim) => Framed.PlateUnder(this, Colours.Plate with { A = .94f }, rim, 12, 7);
 }

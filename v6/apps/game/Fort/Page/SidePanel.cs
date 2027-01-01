@@ -15,7 +15,8 @@ internal abstract partial class SidePanel : PanelContainer
     /// <param name="isOnPaper">Otherwise it lies dark over the fort.</param>
     protected SidePanel(KitTools kit, string picture, Line close, Action closes, bool isOnPaper = false)
     {
-        AddThemeStyleboxOverride("panel", isOnPaper ? new StyleBoxEmpty { ContentMarginLeft = 22, ContentMarginRight = 24, ContentMarginTop = 20, ContentMarginBottom = 20 } : Framed.PlateBox(Colours.Plate with { A = .94f }, Colours.Gilt, Edge, Edge));
+        if (isOnPaper) AddThemeStyleboxOverride("panel", new StyleBoxEmpty { ContentMarginLeft = 22, ContentMarginRight = 24, ContentMarginTop = 20, ContentMarginBottom = 20 });
+        else Framed.PlateUnder(this, Colours.Plate with { A = .94f }, Colours.Gilt, Edge, Edge);
         Rows.AddThemeConstantOverride("separation", 9);
         AddChild(Rows);
         PictureBox room = new(kit, picture, fills: true) { CustomMinimumSize = new(0, PictureHigh) };
