@@ -36,7 +36,8 @@ public sealed class RecordsModule : Module
         to.HearEvery((change, fact) =>
         {
             if (change.Now.Goals().Count != Counting.Yes) return;
-            Hearing.Hear(change, fact);
+            // For the report and the newspaper alone, which no preview shows.
+            change.Unseen(seen => Hearing.Hear(seen, fact));
             Waiting.Hear(change, fact);
         });
     }

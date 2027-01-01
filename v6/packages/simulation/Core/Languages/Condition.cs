@@ -60,7 +60,9 @@ public enum Comparison { Same, AtLeast, AtMost, StandsAt, IsThere, IsA, Some }
 public sealed record FieldRule(string Field, Comparison Is, object Value)
 {
     /// <summary>Nothing too when what it would lie in isn't there.</summary>
-    internal object? In(object whole) => Field.Split('.').Aggregate((object?)whole, (within, name) => within?.GetType().GetProperty(name)!.GetValue(within));
+    internal object? In(object whole) => Field.Contains('.') ? Field.Split('.').Aggregate((object?)whole, In) : In(whole, Field);
+
+    private static object? In(object? within, string name) => within?.GetType().GetProperty(name)!.GetValue(within);
 
     internal bool Fits(object? value) => Is switch
     {

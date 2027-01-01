@@ -21,7 +21,7 @@ public static class Foreseeing
     public static readonly Derived<TheGame, Forecast> ThisWeek = new("forecast", (reading, _) => reading.If(Order.AtHome(reading), after => new Forecast(after.Facts,
         after.Now.Everything().Select(what => new Outlook(what, after.Now.Held(what), after.Now.LastWeek(what))).ToSeq())));
 
-    private static readonly Derived<TheGame, Seq<(Id<Unit> Unit, int Level)>> Levels = new("levels next week", (reading, _) => reading.If(Order.AtHomeUnforeseen(reading), after =>
+    private static readonly Derived<TheGame, Seq<(Id<Unit> Unit, int Level)>> Levels = new("levels next week", (reading, _) => reading.If(Order.UntilSpiritsAreSet(reading), after =>
         after.Now.Company().Select(unit => (unit, after.Now.CarriedLevel(unit))).ToSeq()));
 
     /// <summary>Beside the game only: see <see cref="ThisWeek"/>.</summary>

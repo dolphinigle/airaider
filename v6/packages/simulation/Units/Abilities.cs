@@ -43,14 +43,18 @@ public static class Abilities
             .SelectMany(attribute => reading.Give(stat, attribute.Each, reading.NameOf(attribute.Key), one, Cast.Nobody, PointsOver(reading, one.Unit, attribute.Key)));
     }
 
-    private static IEnumerable<Bonus> OnSkills(Reading reading, OneUnit one) =>
-        from skill in reading.SkillsOf(one.Unit).Keys.Select(reading.Def)
-        from attribute in reading.Defs<AttributeKind>()
-        let each = (attribute.Key == skill.Attribute ? reading.The<GrowthNumbers>().SkillEach : Share.None) + (skill.Group == SkillGroup.Combat ? Share.None : attribute.OtherSkillsEach)
-        where each != Share.None
-        let share = each * PointsOver(reading, one.Unit, attribute.Key)
-        where share != Share.None
-        select new Bonus(reading.NameOf(attribute.Key), one) { Of = skill.Key.Name, Share = share };
+    private static IEnumerable<Bonus> OnSkills(Reading reading, OneUnit one)
+    {
+        // Each once, not once for every skill.
+        (AttributeKind Kind, Share Over, Line Name)[] attributes = [.. reading.Defs<AttributeKind>().Select(kind => (kind, PointsOver(reading, one.Unit, kind.Key), reading.NameOf(kind.Key)))];
+        return
+            from skill in reading.SkillsOf(one.Unit).Keys.Select(reading.Def)
+            from attribute in attributes
+            let each = (attribute.Kind.Key == skill.Attribute ? reading.The<GrowthNumbers>().SkillEach : Share.None) + (skill.Group == SkillGroup.Combat ? Share.None : attribute.Kind.OtherSkillsEach)
+            let share = each * attribute.Over
+            where share != Share.None
+            select new Bonus(attribute.Name, one) { Of = skill.Key.Name, Share = share };
+    }
 
     // One point is a whole share, so half a point gives half of what a point gives.
     private static Share PointsOver(Reading reading, Id<Unit> unit, Key<AttributeKind> attribute) =>

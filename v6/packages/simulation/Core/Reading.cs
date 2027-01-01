@@ -65,10 +65,10 @@ public sealed class Reading
     public Seq<TDef> Defs<TDef>() where TDef : class, IRow<TDef> => _rules.Content<TDef>().Rows;
 
     /// <summary>What a row is called at this moment, ready to go into a text: by its own name, or as its module says it (<see cref="Registry.Named"/>).</summary>
-    public Line NameOf<TDef>(Key<TDef> key) where TDef : class, IRow<TDef> => _rules.All.NameOf<TDef>() is { } name ? name(this, key) : WordOf(key, "name");
+    public Line NameOf<TDef>(Key<TDef> key) where TDef : class, IRow<TDef> => _rules.All.NameOf<TDef>() is { } name ? name(this, key) : _rules.Content<TDef>().NameOf(key);
 
     /// <summary>One of the other words that rows of its kind have or may have.</summary>
-    public Line WordOf<TDef>(Key<TDef> key, string word) where TDef : class, IRow<TDef> => Line.Of($"{_rules.Content<TDef>().Path}/{key}/{word}");
+    public Line WordOf<TDef>(Key<TDef> key, string word) where TDef : class, IRow<TDef> => _rules.Content<TDef>().WordOf(key, word);
 
     /// <summary>What a person, a room, a quest is called at this moment.</summary>
     public Said NameOf<T>(Id<T> id) => _rules.All.CalledOf(typeof(T)).Name(this, id);

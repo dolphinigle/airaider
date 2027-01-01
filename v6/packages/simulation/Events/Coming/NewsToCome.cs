@@ -16,8 +16,8 @@ internal static class NewsToCome
     /// <param name="IsNews">None: always.</param>
     private sealed record Ear(Type Of, Action<Registry> Listen, Func<Reading, Fact, Rank> Rank, Func<Reading, Fact, bool> IsStillSo, Func<Change, Fact, Telling?, IEnumerable<Deed>> Brings, Func<Reading, Fact, bool>? IsNews);
 
-    private static readonly Derived<string, Seq<Event>> RowsAfter = new("events that tell of a fact", (reading, fact) =>
-        reading.Defs<Event>().Where(row => row.After.OfType<Told>().Any(told => told.Fact == fact)).ToSeq());
+    private static readonly Index<string, (string Fact, Event Row)> RowsAfter = new("events by the fact they tell of",
+        reading => from row in reading.Defs<Event>() from fact in row.After.OfType<Told>().Select(told => told.Fact).Distinct() select (fact, row), one => one.Fact);
 
     private static readonly Ear[] Ears =
     [
@@ -40,7 +40,7 @@ internal static class NewsToCome
     ];
 
     /// <summary>All events that tell of such a fact.</summary>
-    public static Seq<Event> RowsFor(this Reading reading, Fact fact) => reading.Get(RowsAfter, fact.GetType().Name);
+    public static IEnumerable<Event> RowsFor(this Reading reading, Fact fact) => reading.At(RowsAfter, fact.GetType().Name).Select(one => one.Row);
 
     /// <summary>In the order in which they will be told: the player's own wedding, then by week, and within one by what it is.</summary>
     public static IEnumerable<(Id<Waiting> Id, Waiting News)> Queue(this Reading reading) => reading.Of(EventState.Queue.Table).Select(row => (row.Key, row.Value))

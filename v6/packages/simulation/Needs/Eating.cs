@@ -37,7 +37,7 @@ public static class Eating
         foreach (Demand demand in sharing.Goods.Where(demand => demand.Wanted > Amount.Zero)) TakeGood(change, demand);
         Dictionary<Key<Good>, Demand> goods = sharing.Goods.ToDictionary(demand => demand.Good);
         ILookup<Id<Unit>, Basket> baskets = sharing.Baskets.ToLookup(basket => basket.Unit);
-        Dictionary<Key<Need>, Amount> staff = change.Now.Defs<Need>().ToDictionary(need => need.Key, need => change.Now.StaffPoints(need.Key, hasWorked: true));
+        Dictionary<Key<Need>, Entry> staff = change.Now.Defs<Need>().ToDictionary(need => need.Key, need => new Entry(change.Now.StaffPoints(need.Key, hasWorked: true), StaffOf(change.Now, need.Key)));
         foreach (Id<Unit> unit in change.Now.Company())
         {
             Seq<NeedMet> met = change.Now.NeedsOf(change.Now.Unit(unit).Standing).Select(need => MetBy(change.Now, need, baskets[unit].FirstOrDefault(basket => basket.Need == need), goods, staff[need.Key])).ToSeq();
@@ -68,21 +68,28 @@ public static class Eating
         ? Line.Of("needs/used-by-mercs", ("need", reading.NameOf(need.Key)), ("many", Amount.Of(people)))
         : Line.Of("needs/used-by-thralls", ("need", reading.NameOf(need.Key)), ("many", Amount.Of(people)));
 
-    private static NeedMet MetBy(Reading reading, Need need, Basket? basket, Dictionary<Key<Good>, Demand> goods, Amount staff)
+    private static NeedMet MetBy(Reading reading, Need need, Basket? basket, Dictionary<Key<Good>, Demand> goods, Entry staff)
     {
-        (Portion Portion, Share Cover)[] got = [.. (basket?.Portions ?? []).Select(portion => (portion, basket!.IsFree ? Share.All : goods[portion.Good].Cover))];
-        bool isMet = got.Any(one => one.Cover > Share.None);
+        NeedNumbers numbers = reading.The<NeedNumbers>();
         List<Entry> points = [];
-        if (!isMet && need.Missed > Amount.Zero) points.Add(new(-need.Missed, Line.Of("needs/went-without", ("need", reading.NameOf(need.Key)))));
-        if (isMet && !basket!.IsRation)
+        bool isMet = false;
+        Share eaten = Share.None;
+        int meals = 0;
+        foreach (Portion portion in basket?.Portions ?? [])
         {
-            points.AddRange(got.Select(one => new Entry(reading.The<NeedNumbers>().Of(need.Whose).Points * one.Cover, one.Portion.What)));
-            if (need.Whose == Standing.Merc) points.Add(new(staff, StaffOf(reading, need.Key)));
+            Share cover = basket!.IsFree ? Share.All : goods[portion.Good].Cover;
+            isMet |= cover > Share.None;
+            if (!basket.IsRation) points.Add(new(numbers.Of(need.Whose).Points * cover, portion.What));
+            if (reading.Def(portion.Good).WearsOut) continue;
+            eaten += cover;
+            meals++;
         }
-        Share[] eaten = [.. got.Where(one => !reading.Def(one.Portion.Good).WearsOut).Select(one => one.Cover)];
+        if (!isMet && need.Missed > Amount.Zero) points.Add(new(-need.Missed, Line.Of("needs/went-without", ("need", reading.NameOf(need.Key)))));
+        if (isMet && !basket!.IsRation && need.Whose == Standing.Merc) points.Add(staff);
+        points.RemoveAll(entry => entry.Amount == Amount.Zero);
         // The average is short of what counts as fed; multiplied out, so nothing is rounded.
-        bool isShort = need.LeavesAs is not null && eaten.Sum(cover => cover.Parts) < reading.The<NeedNumbers>().Fed.Parts * Math.Max(1, eaten.Length);
-        return new(need.Key, isMet, isShort, points.Where(entry => entry.Amount != Amount.Zero).ToSeq());
+        bool isShort = need.LeavesAs is not null && eaten.Parts < numbers.Fed.Parts * Math.Max(1, meals);
+        return new(need.Key, isMet, isShort, points.ToSeq());
     }
 
     internal static Line StaffOf(Reading reading, Key<Need> need) => Line.Of("needs/staff", ("building", reading.BuildingName(reading.BuildingFor(need))));
