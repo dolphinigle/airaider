@@ -1,6 +1,7 @@
 using Godot;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Pieces;
+using Misfits.Game.People;
 using Misfits.Views;
 
 namespace Misfits.Game.Asked;
@@ -20,10 +21,10 @@ internal sealed partial class FactRow : Pressable
         string number = of.Number is { } says ? SaidOf(says) : "";
         float wide = number == "" ? 0 : Words.WidthOf(number, TextSize.Strong, Weight.Heavy) + 6;
         if (of.IsLocked) Put(new Icon(kit, "states-of-things-and-buildings/locked", null), new(size.X - 40, (size.Y - 30) / 2, 30, 30));
-        float end = size.X - 14 - wide - (of.IsLocked ? 34 : 0), half = size.Y / 2;
+        float end = size.X - 14 - wide - (of.IsLocked ? 34 : 0), high = size.Y;
         bool hasSmall = of.Small is not null;
-        Put(new Words(kit, of.Name, TextSize.Plain, Weight.Heavy) { GivesWay = true, Least = 14 }, new(left, hasSmall ? half - 27 : half - 16, end - left - 8, hasSmall ? 30 : 32));
-        if (of.Small is { } small) Put(new Words(kit, small, TextSize.Small) { GivesWay = true, Least = 13, Ink = Colours.Faint }, new(left, half + 2, end - left - 8, 24));
+        Put(new Words(kit, of.Name, TextSize.Plain, Weight.Heavy) { GivesWay = true, Least = 14 }, new(left, hasSmall ? 4 : high / 2 - 16, end - left - 8, hasSmall ? high * .5f : 32));
+        if (of.Small is { } small) Put(new Words(kit, small, TextSize.Small) { GivesWay = true, Least = 13, Ink = Colours.Faint }, new(left, high * .54f, end - left - 8, high * .38f));
         if (number != "") Put(new Words(number, TextSize.Strong, Weight.Heavy) { Align = HorizontalAlignment.Right, Ink = InkOf(of.Feel) }, new(end, 0, wide, size.Y));
     }
 
@@ -65,6 +66,7 @@ internal sealed partial class HolderFace : Pressable
         (CustomMinimumSize, Size) = (Whole, Whole);
         float left = (Whole.X - Side) / 2;
         AddChild(new PictureBox(kit, $"people/{of.Who.Look}/face-1", fills: true) { Position = new(left + 3, 3), Size = new(Side - 6, Side - 6) });
+        if (of.Who.Place is { } works) AddChild(new Icon(kit, Signs.Of(works), null) { CustomMinimumSize = Vector2.Zero, Position = new(left + Side - 32, Side - 32), Size = new(36, 36), MouseFilter = MouseFilterEnum.Ignore });
         string number = of.Number is { } says ? FactRow.SaidOf(says) : $"{of.Who.Level}";
         float wide = Math.Max(30, Words.WidthOf(number, TextSize.Small, Weight.Heavy) + 12);
         AddChild(new ColorRect { Color = Colours.Shade, Position = new(left, 0), Size = new(wide, 26), MouseFilter = MouseFilterEnum.Ignore });

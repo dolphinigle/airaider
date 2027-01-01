@@ -181,7 +181,7 @@ internal sealed partial class OwnPaper : PersonPaper
     private static Amount Whole(Amount of) => Amount.Of((int)(of.Hundredths / 100));
 
     /// <summary>What lies over something printed that can be pressed: a light when the pointer is on it.</summary>
-    private sealed partial class Spot(KitTools kit, Action asks) : Pressable(kit, asks)
+    internal sealed partial class Spot(KitTools kit, Action asks) : Pressable(kit, asks)
     {
         public override void _Draw()
         {

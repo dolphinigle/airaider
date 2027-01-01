@@ -26,7 +26,7 @@ public abstract record Topic
 }
 
 /// <summary>What a fact is about, where it isn't a thing of its own.</summary>
-public enum FactSign { Work, Effectiveness, Tiles, Morale, Terror, Wage, Gold, Damage, Cooldown, Crit, Hp, Love, BreakUp, Child, Liked, Clash, Weeks, People }
+public enum FactSign { Work, Effectiveness, Tiles, Morale, Terror, Wage, Gold, Damage, Cooldown, Crit, Hp, Love, BreakUp, Child, Liked, Weeks, People }
 
 public enum Feel { Good, Bad, Plain }
 
@@ -94,7 +94,7 @@ public static class TopicsShown
                 Trait trait = reading.Def(new Key<Trait>(mark.Key));
                 List<FactView> facts = [.. trait.Bonuses.Select(row => Bonus(reading, row, row.Stat == "UnitWork" && row.Of is not null ? reading.WordOf(trait.Key, "at-work") : null))];
                 if (reading.Find(new Key<TraitInLove>(mark.Key)) is { } inLove) facts.AddRange(WithOthers(inLove));
-                if (trait.Opposite is { } other) facts.Add(new(FactSign.Clash, new Topic.OfMark(reading.TraitMark(other).Kind, other.Name, mark.Of), null, Line.Of("things/clashes"), reading.NameFor(other, mark.Of), null, Feel.Plain));
+                if (trait.Opposite is { } other) facts.Add(new(null, new Topic.OfMark(reading.TraitMark(other).Kind, other.Name, mark.Of), null, reading.NameFor(other, mark.Of), Line.Of("things/clashes"), null, Feel.Plain));
                 return new(mark, reading.NameFor(trait.Key, mark.Of), Line.Of("things/trait/" + trait.Group.ToString().ToLowerInvariant()), reading.WordOf(trait.Key, "flavor"), null, facts.ToSeq(), [], who);
         }
     }
@@ -161,6 +161,13 @@ public static class TopicsShown
             bool isTerror = reading.Unit(of.Who!.Value).Standing == Standing.Thrall;
             facts.Add(new(isTerror ? FactSign.Terror : FactSign.Morale, null, null, isTerror ? Line.Of("people/terror") : Line.Of("people/morale"), now.WeeksLeft is null ? null : Line.Of("things/fades"), new FactNumber.Change(now.Points), FeelOf(now.Points > Amount.Zero)));
         }
+        else
+        {
+            // Nobody in particular has it: then a part of what their level needs, or what it is for everybody.
+            bool lifts = (mood.Always?.Hundredths ?? mood.Points) > 0;
+            FactNumber number = mood.Always is { } always ? new FactNumber.Change(always) : new FactNumber.ByShare(reading.The<NeedNumbers>().MoodShare * mood.Points);
+            if (mood.Always is not null || mood.Points != 0) facts.Add(new(FactSign.Morale, null, null, Line.Of("people/morale"), mood.Weeks > 0 ? Line.Of("things/fades") : null, number, FeelOf(lifts)));
+        }
         if ((now?.WeeksLeft ?? (mood.Weeks > 0 ? mood.Weeks : null)) is { } weeks) facts.Add(new(FactSign.Weeks, null, null, now is null ? Line.Of("things/lasts") : Line.Of("things/weeks-left"), null, new FactNumber.Much(Amount.Of(weeks)), Feel.Plain));
         else facts.Add(new(FactSign.Weeks, null, null, Line.Of("things/stays"), null, null, Feel.Plain));
         return new(of, reading.NameOf(of.Mood), Line.Of("things/mood"), reading.WordOf(of.Mood, "flavor"), null, facts.ToSeq(), [],
@@ -198,7 +205,7 @@ public static class TopicsShown
             makes.Add(new(null, null, brush.Good.Good, brush.Good.Name, Line.Of("things/tiles", ("many", Amount.Of(on.Length))), new FactNumber.Change(on.Aggregate(Amount.Zero, (sum, tile) => sum + tile.Makes)), Feel.Good));
         }
         foreach (GoodView good in (inside.Tiles?.Uses ?? []).Concat(inside.ToggleGoods).DistinctBy(good => good.Good).Where(good => good.Needed > Amount.Zero))
-            makes.Add(new(null, null, good.Good, good.Name, good.Weeks is { } weeks ? Line.Of("things/stock-for", ("stock", good.Stock), ("weeks", Amount.Of(weeks))) : Line.Of("things/stock", ("stock", good.Stock)), null, good.IsOut ? Feel.Bad : Feel.Plain));
+            makes.Add(new(null, null, good.Good, good.Name, good.Weeks is { } weeks ? Line.Of("things/stock-for", ("stock", good.Stock), ("weeks", Amount.Of(weeks))) : Line.Of("things/stock", ("stock", good.Stock)), new FactNumber.Change(-good.Needed), good.IsOut ? Feel.Bad : Feel.Plain));
         if (inside.Sum is { } sum)
         {
             more.Add(new(FactSign.Work, null, null, Line.Of("things/work"), Line.Of("things/of-all"), new FactNumber.Much(sum.Work), Feel.Plain));
