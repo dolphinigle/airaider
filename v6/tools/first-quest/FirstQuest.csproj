@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- How often a new company wins the first quest it goes on, over many starts. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../packages/simulation/Core/Core.csproj" />
+    <ProjectReference Include="../../packages/simulation/Fight/Fight.csproj" />
+    <ProjectReference Include="../../packages/simulation/Finds/Finds.csproj" />
+    <ProjectReference Include="../../packages/simulation/Fort/Fort.csproj" />
+    <ProjectReference Include="../../packages/simulation/Modules/Modules.csproj" />
+    <ProjectReference Include="../../packages/simulation/Quests/Quests.csproj" />
+    <ProjectReference Include="../../packages/simulation/Stock/Stock.csproj" />
+    <ProjectReference Include="../../packages/simulation/TestCompany/TestCompany.csproj" />
+    <ProjectReference Include="../../packages/simulation/Testing/Testing.csproj" />
+    <ProjectReference Include="../../packages/simulation/Units/Units.csproj" />
+    <ProjectReference Include="../../packages/simulation/Week/Week.csproj" />
+  </ItemGroup>
+</Project>

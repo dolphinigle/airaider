@@ -233,6 +233,8 @@ def asked_besides(when, does):
             where = fields['of']
         elif word == 'RuinsGoodsOfBuilding':
             where = fields['building']
+        elif word == 'BringsFind' and fields['kind'] == 'captive':
+            where = 'prison'
         elif word in ('MovesFavour', 'FillsBoard') or word == 'LaysOnQuests' and ('country' in fields or fields.get('enemy') in FACTIONS):
             where = 'embassy'
         if where and where not in stand:

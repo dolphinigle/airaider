@@ -11,7 +11,7 @@ ORDER = [*V5['workOrder'], *NEW]
 TIERS_NAMED = 6
 
 FROM_START = {'Dormitory', 'Gate'}  # D-1103 point 4406; v5 had the Work Yard and the War Room too
-STANDS = {'Farm': 'on-ground', 'Pasture': 'on-ground', 'Mine': 'below-ground', 'Port': 'on-ground-or-below', 'Gate': 'in-the-middle'}
+STANDS = {'Farm': 'on-ground', 'Mine': 'below-ground', 'Port': 'on-ground-or-below', 'Gate': 'in-the-middle'}
 ONLY_MERCS = {'Torture Chamber', 'Pillory Hall', 'Watchtower', 'Inn', 'Captive Market', "Broker's Hall"}
 # Fort.md part 9, "What must stand first". A list in the list: any one of them.
 NEEDS = {

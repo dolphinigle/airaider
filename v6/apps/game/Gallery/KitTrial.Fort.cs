@@ -69,15 +69,15 @@ internal sealed partial class KitTrial
     private static Vector2 PlaceOn(FortPage page, Spot where) => page.Stage.OnPage(FortLayout.FrameOf(where)).GetCenter();
     private static bool IsClear(FortPage page, Spot where) => page.FreeForFort.Grow(-20).HasPoint(PlaceOn(page, where));
 
-    /// <summary>A new company has neither: there is nowhere to work and nobody can be sent out, until the player has built both (D-1103 point 4406).</summary>
-    private async Task TheFirstTwo(FortPage page, OpenGame game)
+    /// <summary>A new company can build one thing, and until it stands there is no quest board (D-1103 points 4406, 4417).</summary>
+    private async Task TheFirstRoom(FortPage page, OpenGame game)
     {
         game.Go(Goes.Quests);
         await Settle();
         Must(open.IsGroundOnTop, "without a War Room there is no quest board");
         page.Switch(Goes.Build);
         await Settle(60);
-        foreach (string first in new[] { "work-yard", "war-room" }) await Build(page, game, new(first));
+        await Build(page, game, new("war-room"));
         await Key(Godot.Key.Escape);
         game.Go(Goes.Quests);
         await Settle();
