@@ -9,4 +9,4 @@ for n,cols,rows,t in (('flames',4,2,300),('burst',2,2,620)):
     for k in range(cols*rows):
         mine=ndimage.binary_dilation(own==k,iterations=6)&((own==k)|(own==-1)); s=Image.fromarray(np.dstack([b,al*255*mine]).astype('u1'),'RGBA'); x0,y0,x1,y1=Image.fromarray(((lum>50)&mine).astype('u1')*255).getbbox()
         s=s.crop((x0,y0,x1,y1)); s.thumbnail((t,t)); s.save(f'{P}{n}-{k+1}.webp',quality=92); print(n,k+1,s.size,end='  ')
-for f in sorted(glob.glob('raw/cut/bit-*.webp')): i=Image.open(f); i.thumbnail((150,150)); i.save(P+f.split('/')[1],quality=92)
+for f in sorted(glob.glob('raw/cut/bit-*.webp')): i=Image.open(f); i.thumbnail((150,150)); i.save(P+f.split('/')[-1],quality=92)
