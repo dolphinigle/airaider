@@ -32,6 +32,12 @@ def lower(f,m,over=.07):   # what lies above the floor's line is pressed down, a
             acc=np.concatenate([np.zeros((1,len(c),4)),np.cumsum(q[:n+2].astype(np.float64),0)]); lo=np.clip(np.floor(y-st/2),0,n).astype(int); hi=np.maximum(lo+1,np.clip(np.ceil(y+st/2),0,n+1).astype(int)); m_=(acc[hi]-acc[lo])/(hi-lo)[:,None,None]; r=np.where((st>1.5)[:,None,None],m_,r)
         r[~ok]=0; a[:n,c]=r
     b=a[:n]; b[...,:3]=b[...,:3]/np.maximum(b[...,3:]/255,1/255); a[:n]=b; return Image.fromarray(np.clip(a,0,255).round().astype('uint8'),'RGBA')
+def unblack(im):   # the old far pictures are black where the next layer hid them; from high up it showed as a dark wedge (4387): soft colour from above there, for the artist to paint on
+    from scipy.ndimage import binary_opening,binary_dilation,distance_transform_edt
+    t=np.asarray(im.resize((960,400),Image.BOX),np.float32)/255; m=binary_opening((t[...,:3].max(2)<.055)&(t[...,3]>.8),np.ones((5,5)))
+    if m.sum()<150: return im,False
+    m=binary_dilation(m,np.ones((3,3)),6); ok=~m&(t[...,3]>.9); i=distance_transform_edt(~ok,return_indices=True)[1]; c=t[...,:3][i[0],i[1]]; c=np.stack([np.where(ok,c[...,q],G(c[...,q],9)) for q in range(3)],2)
+    o=Image.fromarray((np.dstack([c,G(m.astype(np.float32),1.5)]).clip(0,1)*255).astype('uint8'),'RGBA').resize(im.size,Image.BICUBIC); r=im.copy(); a=r.getchannel('A'); r.alpha_composite(o); r.putalpha(a); return r,True
 def deep(l,s,v): d=v['deep']; return Image.open(A+(d[s] if isinstance(d,dict) else d)).convert('RGBA')
 def main(l,s):
     v=table()['lands'][l]; F=v['seasons'][s]; D=f'{DATA}{l}-{s}/'; [os.makedirs(D+d,exist_ok=True) for d in('ask','prompts','raw/pics','raw/logs','out')]; J=[]; todo=[]
@@ -52,7 +58,8 @@ def main(l,s):
             for j in range(ny):
                 x=round(i*(q.width-cw)/max(1,nx-1)); y=round(j*(q.height-ch)/max(1,ny-1)); t=text+(extra if extra and x<2200 and x+cw>1700 and y+ch>850 else ''); save(f'{kind}-{i}-{j}',q.crop((x,y,x+cw,y+ch)),kind,t,x=x,y=y,cw=cw,iw=q.width,ih=q.height,**w)
     for name,kind,cw,cols in(('ground','g',1100,4),('close','c',1100,4),('middle','d',1100,4),('far','a',1400,3)):
-        if F.get(name): grid(Image.open(A+F[name]).convert('RGBA'),kind,words.far(l,s,name),cw,cols,words.NOPATH if l=='forest' and name=='close' else None)
+        if F.get(name):
+            im=Image.open(A+F[name]).convert('RGBA'); im,mended=unblack(im) if name=='far' else (im,False); grid(im,kind,words.far(l,s,name)+(words.FOOT if mended else ''),cw,cols,words.NOPATH if l=='forest' and name=='close' else None)
     if F.get('cutouts'):
         c=v['cutouts']; c=c[s] if isinstance(c,dict) else c; S=Image.open(A+F['cutouts']).convert('RGBA'); cell=[]
         for i,a in enumerate(c):
