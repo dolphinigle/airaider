@@ -2,6 +2,7 @@
 # The Holiday Room's and the Mail Room's pictures on Codex, each drawn in the folder of the set it joins, so that set's own cutting and checking work on it.
 #   bash pictures/go.sh plan      what is left and whether every script and picture it needs is there; draws nothing
 #   bash pictures/go.sh first     one room of each building, to show the designer
+#   bash pictures/go.sh rooms holiday-room   the eight rooms of one building
 #   bash pictures/go.sh all       everything not drawn yet (25 more drawings); run it again to go on
 # Stops until the designer has said yes (art-table.json, "approved"). What comes after drawing: HOWTO.md
 set -euo pipefail; cd "$(dirname "$0")"; P=$PWD; R=$(cd ../../..; pwd); X() { echo "$R"/experiments/E-$1-*; }
@@ -16,6 +17,7 @@ if [[ ${1:-} == plan ]]; then n=0; ok=0; has() { [[ -e $1 ]] || { echo "MISSING:
 put() { cp "prompts/$1.txt" "$2/prompts/${3:-$1}.txt"; }
 rooms() { local d; d=$(X 0691); for s in "$@"; do put "$s" "$d"; cp "plan/$s.png" "$d/raw/plan/"; done; printf '%s\n' "$@" | sed 's/.*/& &/' > "$d/raw/queue-new.txt"; bash "$d/queue.sh" raw/queue-new.txt; }
 [[ ${1:-} == first ]] && { rooms solo-holiday-room-t1 solo-mail-room-t1; exit; }
+[[ ${1:-} == rooms ]] && { rooms $(cd prompts; ls solo-$2*.txt | sed 's/.txt//'); exit; }
 [[ ${1:-} == all ]] || { sed -n 2,6p go.sh; exit 1; }
 rooms $(cd prompts; ls solo-*.txt | sed 's/.txt//')
 d=$(X 0709); for b in holiday-room mail-room; do put room-$b "$d"; (cd "$d"; ./draw.sh room-$b 1024x1024 "$(ls "$R"/experiments/E-0675-*/raw/pics/tu-smithy-1.png)") & done; wait
