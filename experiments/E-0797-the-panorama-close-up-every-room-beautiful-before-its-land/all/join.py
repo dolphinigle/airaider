@@ -71,7 +71,7 @@ class Job:
             for b,m in enumerate(ms):
                 if b not in own: s.notes.append(f'empty: cut-out {m["cut"]} on w-{n}'); continue
                 z=np.isin(R,own[b]); z=G(z.astype(np.float32),1)>.05; ys,xs=np.where(z); y0,y1,x0,x1=int(ys.min()),int(ys.max())+1,int(xs.min()),int(xs.max())+1; t=a[y0:y1,x0:x1].copy(); t[...,3]*=z[y0:y1,x0:x1]; T.append((m,x0,y0,t))
-            if s.l=='waterside':   # one palm is painted turquoise: a mirrored one of its neighbours stands there
+            if s.l=='waterside' and s.s!='winter':   # one palm is painted turquoise (in winter all are good, only bluer): a mirrored one of its neighbours stands there
                 P_=[(b,np.median(t[3][t[3][...,3]>.8][:,:3],0)) for b,t in enumerate(T) if t[3].shape[0]>1.1*t[3].shape[1] and t[3].shape[0]*u>50]; P_=[(b,m[2]/m[1]) for b,m in P_ if m[1]>m[2]]; good=[b for b,r in P_ if r<.65]
                 for b,r in P_:
                     if r<.65 or not good: continue
