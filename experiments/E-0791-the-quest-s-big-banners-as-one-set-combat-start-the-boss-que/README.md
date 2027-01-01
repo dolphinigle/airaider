@@ -33,6 +33,10 @@ One page, each banner played on its button over the same stage (`airaider-data/c
 
 **Cut out (point 4342).** The designer: the woodcut "definitely matches the game better. but i think we dont want FULL paper behidn it? like the drawisng should be cutouts or something?" `cutouts.py`: A `cut-strip/`, the figures cut out with a rim of paper, the words on a narrow strip; B `cut-free/`, the letters cut out too. Combat Start painted both ways; Haiku: both free of the sheet, A level, B may slope, both a little busy. The other five wait for A or B.
 
+**A (point 4342):** "A is best. i think you want to animate it, e.g., make the horsemen joust behind the text. ok lets do in that style". All painted in A (`raw/pics/cut-strip/`). **The boss's banner is dropped:** the designer: "the boss one is wrong isnt it"; the quest's boss is The Hollow Marshal, and his accepted full-screen intro (`midquest-3`) already names him.
+
+**The joust** (`airaider-data/quest-banners-page/joust.html`; pieces `prompts/pieces-riders.txt`, `pieces-combat.txt`, cut to `cut/w-*`), 1.9 s *(Claude's)*: the strip snaps open (.05 to .24), both riders gallop in from the edges behind it in steps of 1/15 s, like paper figures on sticks; they meet at .82 (burst, the strip jolts, a breath of standstill), ride past each other and out by 1.52, the strip closes by 1.94. Hooves, a lance that breaks, steel. Nothing is darkened; the interface lies over the riders.
+
 ## Next
 
-1. The designer says A or B on the page. 2. The other five (`draw.sh <way>/<id> raw/pics/wood/<id>.png raw/pics/screens/<id>.png`). 3. Accepted: into concept-art.md, the pieces drawn apart (each figure, the strip in ends and middle) into `assets/v6/quest-ui`, the table above as timing to folder 3; its other quest ribbons follow.
+1. The designer's word on the joust and the four stills. 2. Accepted: the stills into concept-art.md, the other four's pieces drawn apart and moving, all into `assets/v6/quest-ui`, timing to folder 3; its other quest ribbons follow.
