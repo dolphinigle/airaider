@@ -43,8 +43,26 @@ Same strip, style, length and rules as the five titles (E-0791 `FIVE.md`): cut-o
 
 **Which place gets which:** [kinds.md](kinds.md), made by `kinds.py`; the table for the game is `kinds.json` (360 places, every one dealt). By the place's kind; by its land's kind where that says too little; 90 by hand, by what the place is. At the end of `kinds.md`: the places no banner fits well.
 
-**Files:** sheets, prompts and stills in `airaider-data/place-banners-work/`, the player in `airaider-data/place-banners/places.html#forest` (`?name=` puts in another name).
+**Files:** `title_rows.py` writes the rows of the five titles of E-0791 `FIVE.md` and of the place banners (`place_rows.py`) in the game's form (`v6/apps/game/Playback/Titles/TitleRow.cs`) to `airaider-data/place-banners/rows.js`, which `play.html#<key>` there plays by the game's own rules (`?name=` puts in another name); `title_rows.py file KEY..` puts rows, pictures and sounds into the assets repo (`v6/quest-ui/titles.json`, `titles/`, `titles/sound/`) and leaves every other row as it is. Sheets, prompts and stills: `airaider-data/place-banners-work/`. A faction's region has a row for each country (`faction-s-region/<country>`, with its flag) and one without a flag.
+
+**Where each sound is from** (all cut and faded from recordings in `assets/v6/sound`, whose list has the licences):
+
+| In `titles/sound` | Recording | Licence |
+|---|---|---|
+| f-fire | effect/fire-crackling-1 | Sonniss GDC |
+| f-bell | ambience/church-bell-1 | Sonniss GDC |
+| f-merry | the game's music `hold-peritune-folk-dance`, first 3.3 s | CC BY 4.0, PeriTune: has to be named in the credits |
+| f-cheer | ambience/cheering-crowd-2 | Sonniss GDC |
+| f-drum | effect/drum-beat-2, whole | BigSoundBank, CC0 or Sonniss GDC |
+| f-drums-far | ambience/war-drums-far-off-1 | CC0 or Sonniss GDC |
+| f-nail | effect/hammer-on-wood-3, whole | Sonniss GDC |
+| f-purse | effect/bag-of-coins-drops-2, whole | Sonniss GDC |
+| f-coins | effect/coins-dropped-one-by-one-1, whole | BigSoundBank or Sonniss GDC |
+| f-horn, f-horn-2 | effect/horn-blown-2 and -1, whole | CC0 (VSCO 2 CE) |
+| p-leaves | ambience/leaves-rustling-1, 2 to 5.4 s | Sonniss GDC |
+| p-wings | ambience/wings-2 | CC0 |
 
 ## Result
 
-Running: the forest.
+- **The five titles are accepted** (point 4352: "five new banners look great").
+- **The forest**, first drawing: dark crows vanished before the dark trees and trees repeated; a white pigeon, a birch and a beech were added.
