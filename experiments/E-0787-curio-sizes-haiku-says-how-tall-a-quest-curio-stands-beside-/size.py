@@ -22,6 +22,7 @@ MERC, CM, MODEL = 'westerner-man--tailoring-1', 178, 'claude-haiku-5-5'
 WIDEST = .6 * 1920 / 2.45  # CurioPicture.cs: no curio is wider than this many cm
 HIGHEST = 640 / 2.45  # as high as the largest boss is drawn (v6-screens.md, "Sizes"); the ground lies 815 points under the stage's top, 333 cm
 GREY = (122, 130, 138)
+CUTS = E676 / 'raw/cuts'
 ANSWERS = HERE / 'answers.jsonl'
 LOCK = threading.Lock()
 read = lambda path: json.loads(Path(path).read_text())
@@ -204,6 +205,32 @@ def ask(way):
     run(jobs)
 
 
+def question(way, turn, curio):
+    """One question of the bulk (bulk.py): what makes its picture, and its words."""
+    if way == 'L':
+        return lambda: ladder(curio, SIZES[turn - 1]), f'Every panel shows the same man of a game and beside him the same thing, each time at another size: {what(curio)}\nIn which panel does it have its natural size beside the man? {SAME} Answer with JSON only: {{"panel": "a letter from A to G"}}'
+    if way == 'K':
+        return lambda: ruler(cut(curio['id'])), (f'A picture from a game, beside a ruler that counts from 0 at the top to 700 at the bottom: {what(curio)}\nWe want to know how large this is in the world of the game. Pick the ONE part whose real size is surest. First choice: the very thing of which the description tells a size (as high as a person, as big as a pumpkin), and that thing whole, not a piece of it. Second: a person in it. Third: the main thing itself, at the ordinary size such a thing has in real life. '
+                'Say from which number to which number of the ruler this part reaches, straight up and down, and how many centimetres high just that stretch is. A standing grown person is 178 cm; of somebody who sits, kneels, crouches or is half hidden, give the height of what is seen of them, in that pose. An animal, a monster or a tool has its own natural height. There is always an answer: where nothing is sure, estimate. '
+                'Answer with JSON only: {"part": "a few words", "from": number, "to": number, "cm": number}')
+    return lambda: ruler(cut(curio['id'])), (f'A picture from a game, beside a ruler that counts from 0 at the top to 700 at the bottom: {what(curio)}\nMeasure the main person only, not what is around, above or under them. Answer with JSON only; skull, chin, top, lowest and standing are numbers of the ruler, straight up and down:\n'
+            '{"pose": "one of: standing, sitting, kneeling, crouching, lying, half hidden, hanging", "skull": the top of the skull, without hat, crown, horns, animal ears or hair that stands up, "chin": the lowest point of the chin, not of the beard, '
+            '"top": the highest point of the head with what is on it, not of raised arms or of things held up, "lowest": the lowest point that is seen of the body, "standing": how many numbers of the ruler the person would be high if they got up and stood straight (big-headed figures, about four heads high), '
+            '"seen_cm": how many centimetres high the stretch from top to lowest is, just as they are in that pose, for somebody who is 178 cm standing, '
+            '"times": how large such a one is beside an ordinary grown person: 1 for everybody ordinary, of whatever people, skeletons and ghosts too; only a real monster such as a troll or a golem, or somebody whom the description calls huge or tiny, has another number, such as 1.5}')
+
+
+def usable(way, said):
+    """All its numbers are there and can be reckoned with."""
+    try:
+        if way == 'L': return said['panel'].strip()[0] in 'ABCDEFG'
+        if way == 'K': return 5 <= part(said) <= 5000 and abs(said['to'] - said['from']) >= 15
+        return said['pose'] in ('standing', 'sitting', 'kneeling', 'crouching', 'lying', 'half hidden', 'hanging') and all(float(said[one]) > 0 for one in ('standing', 'seen_cm', 'times', 'chin')) and said['lowest'] - said['top'] >= 40 and said['standing'] >= 60 and said['chin'] > said['skull']
+    except (KeyError, TypeError, ValueError, IndexError, ZeroDivisionError, AttributeError): return False
+
+
+part = lambda said: float(said['cm']) * 700 / abs(float(said['to']) - float(said['from']))
+rung = lambda said, turn: SIZES[turn - 1]['ABCDEFG'.index(said['panel'].strip()[0])]
 mean = lambda values: math.exp(st.mean(math.log(one) for one in values))
 apart = lambda values: max(values) / min(values)
 

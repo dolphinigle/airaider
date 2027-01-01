@@ -73,3 +73,24 @@ Measure the things and animals with K, guarded by L. Leave persons at today's he
 ## Next
 
 The designer looks at the page; then the bulk on their word, with M's "natural_cm" asked as times an ordinary person, and a way for the quarter that stays unsure (the middle of all readings, or the designer's eye).
+
+## The bulk (1 January 2027)
+
+The designer, on the page: "in the video all the curio sizes are misaligned". `bulk.py` (can be stopped and started again), `run.sh` starts a part as a user unit, `people.py` looks whether persons gain. Output: `sizes.json`.
+
+**Persons, the first trial (15, `bulk.py run trial15`, `people.py trial15`): NOT better.** Who plainly stands and fills the picture stays at 178; the others by `B` (pose, head, span, "times an ordinary person"), their seen height held to what their pose allows. Side by side, four looks each: 14 of 48 for the measured size, 34 for today's. The nine who sit, kneel, crouch or are half hidden got 7 of 36; the noblewoman under her flag (4 of 4) and the orc on a pedestal (3 of 4) win; the golem loses (0 of 4).
+
+**The second trial, written down before it ran:** that those with something around, above or under them gain was seen afterwards, in two or three persons, so it proves nothing. 60 other persons by chance (`trial60`), in groups by the first answer: *around* (standing, half hidden or hanging, but the person spans less than 595 of the picture's 700), *low* (sits, kneels, crouches), *lying*, *monster or tiny*. A group is measured in the bulk only if at least 70% of its looks choose the measured size and at least twice as many of its persons gain as lose; every other group stays as today.
+
+**Result of the second trial:** of the 60, 18 plainly stand. *Around*: 25 of 32 looks for the measured size, 6 persons gain, none loses: **measured**. *Low*: 30 of 104, 5 gain, 19 lose: stays. *Monster or tiny*: 7 of 16, 2 and 2: stays. *Lying*: one person, 2 of 4: no proof, stays. The look can tell a wrong size (1.35 times off) in 181 of 240. So `bulk.py person()` asks once about everybody, and again only about the *around* ones; one of them who would come out lower than today stays as well (all that gained had grown). (`people.py` ran on the heights of the rule before this one; its answers are in `raw/people.jsonl`.)
+
+**Lying in a coffin, half hidden in one** (two necromancers, a knight; measured 110 to 112, lower than today): six looks each, 17 of 18 for 178. They stay.
+
+**Slantwise barriers (650 with a tilted ground), `slanted.py`.** Folder 3 puts the middle of the ground on the floor line. That is not enough: the road is only 282 points deep (203 above the floor line, 79 below, then the strip with the cards), and the foot of a steep one rises up to 460. Of 30 by chance, Haiku's look and the outline of the cut-out mostly agree about the far end:
+
+| | near end cut off | far end before the wall | stands: yes or nearly yes | no | pushed out of shape |
+|---|---|---|---|---|---|
+| ground's middle on the line | 18 | 17 | 11 | 13 | 6 |
+| `stand`: by the outline, skewed flatter where needed | 0 | 10 | 21 | 6 | 2 |
+
+By the outline all 30 have both ends on the road with `stand`. Two things between (the slope from the ground's tilt, which code had held at 42 degrees; E-0676's layout as it was) were hardly better than the first row. The two that look pushed are skewed by 39 and 41 degrees (a perfume bottle, a statue with jelly arms). Living figures are only placed, never skewed.
