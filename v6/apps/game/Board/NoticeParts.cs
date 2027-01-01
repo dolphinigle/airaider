@@ -18,7 +18,7 @@ internal sealed partial class NoticeSlot : Control
 
     private readonly WordButton _callsBack;
 
-    /// <param name="callsBack">Over the picture of the one whose squad is ready to leave.</param>
+    /// <param name="callsBack">At the foot of the one whose squad is ready to leave.</param>
     public NoticeSlot(NoticeCard card, WordButton callsBack)
     {
         (Card, _callsBack, MouseFilter) = (card, callsBack, MouseFilterEnum.Pass);
@@ -28,7 +28,7 @@ internal sealed partial class NoticeSlot : Control
         {
             card.Position = new(MathF.Round((Size.X - card.Size.X) / 2), Above);
             callsBack.Size = callsBack.CustomMinimumSize;
-            callsBack.Position = card.Position + new Vector2(MathF.Round((card.Size.X - callsBack.Size.X) / 2), 122);
+            callsBack.Position = card.Position + new Vector2(MathF.Round((card.Size.X - callsBack.Size.X) / 2), card.Size.Y + 5 - callsBack.Size.Y);
         };
     }
 

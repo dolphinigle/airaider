@@ -71,7 +71,8 @@ internal sealed partial class NoticeCard : Pressable
         if (HasChance) _inside.AddChild(_hurt);
         down += 42;
         _inside.AddChild(new RouteRow(Kit, notice, nameOf, new(wide - 6, 50)) { Position = new(Edge + 3, down) });
-        Rewards(notice, MathF.Round(Whole.Y * _paper.To) - Reward);
+        // Of the one that is ready "Call Back" stands at the foot, and the rewards make room.
+        Rewards(notice, MathF.Max(down + 50, MathF.Round(Whole.Y * _paper.To) - Reward - (notice.IsReady && HasChance ? 22 : 0)));
         QueueRedraw();
     }
 
