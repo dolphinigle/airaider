@@ -2,7 +2,7 @@
 
 **ON HOLD (2 January 2027): the designer first settles with folder 2 how the queued opening events (4398) and the Prestige rewards fit together; don't ask, don't build.** Draft of folder 4. The ruling: D-1103 points 4371, 4372 and the one of 2 January ("do not swap recruit and potion"). Page: https://claude.ai/artifact/49e1VsGjJupbprKXUpEJjh. **The ladder's rewards stay exactly as they are.** Each building opens on the first step of its tier. Weeks are the balance paper's.
 
-**The start, ruled on 2 January (D-1103, the newest point on tier 0):** tier 0 at the start, only the War Room can be built; tier 1 at 10 Prestige, which the Gate gives by the end of week 1: its event brings two recruits, the Farm and the Work Yard open. The Prestige buildings open at tier 1 too (4412). Open: when all others do (Claude's proposal: tier 2).
+**The start, ruled on 2 January (D-1103, the newest point on tier 0):** tier 0 at the start, only the War Room can be built; tier 1 at 10 Prestige, which the Gate gives by the end of week 1: its event brings two recruits, the Farm and the Work Yard open. Tier 1 opens the Farm, the Work Yard, the Prestige buildings and the Morale buildings (4412, 4415). Open: when the workshops, the other gatherers and the captives' buildings do (Claude's proposal: tier 2).
 
 | Prestige | Tier | About week | Opens | What goes with it | Goal that appears |
 |---|---|---|---|---|---|
