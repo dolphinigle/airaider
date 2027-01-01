@@ -195,6 +195,7 @@ def outcome(word, row):
         # All their texts speak of a book, or of what is written in one.
         case 'skill_item': return one('BringsItem', kind='book-of-skill', skill=skill(word['skill']) if 'skill' in word else None)
         case 'potion': return one('BringsItem', kind='healing-potion')
+        case 'item': return one('BringsItem', kind=word['is'])
         case 'favour':
             named = word['f'] not in NAMES['any faction']
             return one('MovesFavour', way=way, of=faction(word['f']) if named else None, orOf=None if named else NAMES['any faction'][word['f']])

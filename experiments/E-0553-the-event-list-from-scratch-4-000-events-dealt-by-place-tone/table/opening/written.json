@@ -1,0 +1,982 @@
+{
+ "hostel": [
+  [
+   "wolfkin",
+   "Two wolfkin find the beds of our new {hostel} too soft, and sleep by the fire.",
+   [
+    [
+     "Too Soft to Sleep On",
+     "Two wolfkin hunters had never slept in a bed. On their first night at our new {hostel} they carried their blankets down and slept by the fire, between our men. In the morning they said it felt like a pack, and joined us.",
+     "rest"
+    ],
+    [
+     "The Blankets by the Fire",
+     "Two wolfkin found the beds at our new {hostel} far too soft, and slept by the fire instead. It was warmer there, so by morning five of our women lay beside them. They said it felt like a pack, and joined us.",
+     "rest"
+    ],
+    [
+     "He Slept on the Floor",
+     "A wolfkin paid for a bed at our new {hostel}, and slept on the floor beside it. His friend did the same in her room. In the morning they asked if our mercs have to sleep in beds. They don't, so both joined us.",
+     "talk"
+    ],
+    [
+     "She Asked for the Hearth Rug",
+     "A wolfkin asked for the hearth rug at our new {hostel}, because the beds were too soft for her. Her friend lay down across the door. He growled at everybody who came in late, and our captain hired them both.",
+     "surprised"
+    ]
+   ]
+  ],
+  [
+   "orc",
+   "Two orcs want the biggest bed in our new {hostel}, and it does not survive.",
+   [
+    [
+     "The Biggest Bed",
+     "Two orcs both wanted the biggest bed in our new {hostel}, and they wrestled for it until it was in pieces. They had no money to pay for it. So they offered to fight for us instead, and joined us.",
+     "surprised"
+    ],
+    [
+     "Two Orcs, One Big Bed",
+     "Two orcs arm-wrestled for the biggest bed in our new {hostel}, and neither of the women would give in. At midnight the table broke. They couldn't pay for it, so they offered to fight for us, and joined us.",
+     "celebrate"
+    ],
+    [
+     "He Jumped on It First",
+     "An orc ran up the stairs of our new {hostel} and jumped on the biggest bed, so that nobody else could have it. His friend wanted it too, and she jumped after him. They couldn't pay for the broken bed, so they joined us instead.",
+     "surprised"
+    ],
+    [
+     "She Threw Him Out of Bed",
+     "An orc found another orc in the bed that she had chosen at our new {hostel}. She threw him out, he threw her out, and then the bed broke. They had no money to pay for it, so both joined us.",
+     "surprised"
+    ]
+   ]
+  ],
+  [
+   "catfolk",
+   "One bed in our new {hostel} is paid for, and two catfolk take turns in it.",
+   [
+    [
+     "One Bed, Two Catfolk",
+     "A catfolk paid for one bed at our new {hostel}. It took us three days to notice that there were two of him: one slept by day, the other by night. The captain likes clever people, and hired both.",
+     "surprised"
+    ],
+    [
+     "Two Breakfasts Every Morning",
+     "A catfolk paid for one bed at our new {hostel}. Our cook wondered how she could eat two breakfasts every morning. There were two of her, and they took turns in the bed. The captain likes clever people, and hired both.",
+     "surprised"
+    ],
+    [
+     "Up as a Man, Down as a Woman",
+     "A catfolk paid for one bed at our new {hostel}. After three days our cook asked why he went up the stairs as a man and came down as a woman. There were two of them, and the captain hired both.",
+     "talk"
+    ],
+    [
+     "He Left by the Window",
+     "A catfolk paid for one bed at our new {hostel}, and slept in it every night. Every day a catfolk man slept in it, and climbed out of the window when she came back. The captain hired them both.",
+     "surprised"
+    ]
+   ]
+  ],
+  [
+   "elf",
+   "Two elves sleep as high up as they can in our new {hostel}, and see what nobody else sees.",
+   [
+    [
+     "The Room Under the Roof",
+     "Two elves grew up in the treetops, so they wanted the highest room in our new {hostel}. From its window they saw two thieves at our stable, and pinned them to the door by their sleeves with arrows. The captain hired both elves.",
+     "surprised"
+    ],
+    [
+     "Two Arrows from the Attic",
+     "Two elves like to sleep high up, so they took the room under the roof of our new {hostel}. At midnight they saw a horse thief in our yard, and shot the hat off her head. She ran, and the captain hired both elves.",
+     "celebrate"
+    ],
+    [
+     "He Slept on the Roof",
+     "An elf found every room in our new {hostel} too low, so he and his friend slept up on the roof. She saw the smoke over our stable first, and they woke everybody in time. The captain hired them both.",
+     "surprised"
+    ],
+    [
+     "An Arrow Stopped the Thief",
+     "An elf took the highest room in our new {hostel}, and from her window she saw a thief leading our horses away. She shot an arrow into the gate in front of him, and her friend ran down and caught him. The captain hired both elves.",
+     "surprised"
+    ]
+   ]
+  ],
+  [
+   "dragonkin",
+   "Two proud dragonkin judge our new {hostel}, and find that we are good enough for them.",
+   [
+    [
+     "They Wrote Down the Prices",
+     "Two proud dragonkin walked through our new {hostel} and wrote down what everything is worth. They found the beds cheap, the soup fair, and our company the best in the land. They signed a contract the same evening.",
+     "idle"
+    ],
+    [
+     "Good Enough for a Dragonkin",
+     "Two proud dragonkin looked under every bed in our new {hostel} before they took a room. They told our captain that the beds are poor, but that our women fight well enough to be seen with. They have joined us.",
+     "idle"
+    ],
+    [
+     "He Counted Our Spoons",
+     "A proud dragonkin counted the silver spoons in our new {hostel}, and there were none. His friend told our captain that a company this poor clearly needs their help. They joined us before supper.",
+     "surprised"
+    ],
+    [
+     "She Asked What We Cost",
+     "A proud dragonkin came to our new {hostel} and asked what our whole company costs. It's not for sale, said our captain. She and her friend thought it over all night, and in the morning he told us that they will join it instead.",
+     "talk"
+    ]
+   ]
+  ],
+  [
+   "westerner",
+   "Two knights are too polite to go into our new {hostel} first.",
+   [
+    [
+     "After You, Sir",
+     "Two knights met at the door of our new {hostel}, and each was too polite to go in first. They were still bowing when it got dark and began to rain. The captain offered both a place if they came in now, and they did.",
+     "idle"
+    ],
+    [
+     "Both Halves of the Door",
+     "Two lady knights met at the door of our new {hostel}, and neither would go in before the other. So our captain opened the other half of the door too. They walked in side by side, and have both joined us.",
+     "idle"
+    ],
+    [
+     "He Held the Door for Her",
+     "A knight held the door of our new {hostel} open for a lady. But she was a knight too, and would not go in before him. They stood there until the soup was cold. The captain likes good manners, and hired both.",
+     "surprised"
+    ],
+    [
+     "She Would Not Go First",
+     "A lady knight stood in the rain before our new {hostel}, because the knight beside her had been there first. He would not go in before a lady. Then our cook shouted that the soup was getting cold, and both came in. They have joined us.",
+     "talk"
+    ]
+   ]
+  ],
+  [
+   "northerner",
+   "Two northerners in our new {hostel} promise to serve whoever can outdrink them.",
+   [
+    [
+     "Whoever Drinks Us Under the Table",
+     "Two northerners sat down in our new {hostel} and swore to serve whoever could drink them under the table. One of our men did it, and then finished their cups too. In the morning their heads hurt, but they kept their word and joined us.",
+     "celebrate"
+    ],
+    [
+     "She Was Still Sitting",
+     "Two northerners swore in our new {hostel} that they would serve any woman who could outdrink them. One of ours sat down and ordered for all three. At midnight she was the only one still sitting. They kept their word, and joined us.",
+     "celebrate"
+    ],
+    [
+     "He Woke Up Under the Table",
+     "A northerner bet in our new {hostel} that nobody could outdrink him and his friend. In the morning he woke up under one table, and she woke up under the next. They had promised to serve the winner, so they have joined us.",
+     "celebrate"
+    ],
+    [
+     "They Both Fell Off the Bench",
+     "A northerner bet our mercs in our new {hostel} that nobody can drink like her and her friend. She fell off the bench at midnight, and he fell off a little later. They had promised to serve the winner, so they have joined us.",
+     "celebrate"
+    ]
+   ]
+  ],
+  [
+   "easterner",
+   "Two easterners will not walk into our new {hostel} with their shoes on, and the floor gets washed.",
+   [
+    [
+     "Shoes at the Door",
+     "Two easterners took off their shoes at the door of our new {hostel}, and very politely asked our men to do the same. By evening a long row of boots stood outside, and the floor shone. They liked it here, and joined us.",
+     "surprised"
+    ],
+    [
+     "A Long Row of Boots",
+     "Two easterners came to our new {hostel}, bowed, and asked where the women here leave their shoes. Nobody had ever thought of that. By evening a long row of boots stood at the door, and the two had joined us.",
+     "talk"
+    ],
+    [
+     "He Put His Shoes On Again",
+     "An easterner took off his shoes at the door of our new {hostel}. Then he saw our floor, and put them on again. His friend asked us for a bucket. By evening they had washed the whole floor, and both joined us.",
+     "surprised"
+    ],
+    [
+     "She Asked for a Bucket",
+     "An easterner would not walk into our new {hostel} with her shoes on, nor without them, because the floor was so dirty. She asked for a bucket, and her friend asked for a brush. He scrubbed until midnight too, and both have joined us.",
+     "work"
+    ]
+   ]
+  ],
+  [
+   "southerner",
+   "Two southerners cannot bear the porridge at our new {hostel}, and take over the kitchen.",
+   [
+    [
+     "Somebody Had to Cook",
+     "Supper at our new {hostel} was plain porridge, and two southerners could not bear it. They took over the kitchen and cooked for the whole house. Our men ate three bowls each, and begged them to stay. They have joined us.",
+     "celebrate"
+    ],
+    [
+     "No More Porridge",
+     "Two southerners got porridge for supper at our new {hostel}, and kindly asked our women where the kitchen is. An hour later there were prawns with peppers for everybody. We would not let them leave, so they have joined us.",
+     "celebrate"
+    ],
+    [
+     "He Put Down His Spoon",
+     "A southerner tried the porridge at our new {hostel}, and quietly put down his spoon. His friend was already in the kitchen, looking for peppers. She fried, he stirred, and everybody ate three bowls. They have both joined us.",
+     "celebrate"
+    ],
+    [
+     "She Brought Her Own Pepper",
+     "A southerner found our stew too plain, so she put her own pepper into the pot at our new {hostel}. Our mercs went red, drank a bucket of water, and asked for more. She and her friend have joined us, and he brought more pepper.",
+     "surprised"
+    ]
+   ]
+  ],
+  [
+   null,
+   "Our new {hostel} lets everybody sleep for free on its first night, and two guests stay to help.",
+   [
+    [
+     "The Last Two Guests",
+     "On its first night, our new {hostel} let everybody sleep for free. By morning all the guests had gone but two men, who had lit the fire and swept the yard. They asked if there was more work to do, and joined us.",
+     "surprised"
+    ],
+    [
+     "They Had Swept the Yard",
+     "Our new {hostel} let everybody sleep for free on its first night. In the morning our women found a warm fire, a clean yard and only two guests. Those two said that they can fight as well as they can sweep, and have joined us.",
+     "surprised"
+    ],
+    [
+     "He Washed, She Dried",
+     "Everybody slept for free on the first night of our new {hostel}, and was gone before anybody mentioned the dishes. Only two guests stayed. He washed and she dried, and then they asked for more work. They have joined us.",
+     "idle"
+    ],
+    [
+     "She Mended Our Gate",
+     "A guest slept for free on the first night of our new {hostel}, and mended our gate in the morning to thank us. Another guest held the nails for her, because he had slept for free too. They liked it here, and joined us.",
+     "work"
+    ]
+   ]
+  ]
+ ],
+ "prison": [
+  [
+   "wolfkin",
+   "A wolfkin thief follows the smell of food into the first cell of our new {prison}.",
+   [
+    [
+     "Ham in the First Cell",
+     "A wolfkin thief had robbed our larder all month, and always smelled the guards coming. So they hung a roast ham in the first cell of our new {prison}, and hid where the wind was right. At midnight the door fell shut behind him.",
+     "work"
+    ],
+    [
+     "The Sausages Were a Trap",
+     "A wolfkin thief had robbed our larder all month, and our women never even saw her. So they hung sausages in the first cell of our new {prison}, and left the door open. In the morning she sat behind it, full and furious.",
+     "celebrate"
+    ],
+    [
+     "He Followed the Goose",
+     "One of our women roasted a goose, and put it in the first cell of our new {prison}. The wolfkin who had robbed our larder all month smelled it from the woods. He had eaten half of it before he noticed the locked door.",
+     "celebrate"
+    ],
+    [
+     "The Door Fell Shut at Midnight",
+     "Our guards were tired of the wolfkin who robbed our larder every night. They hung a roast ham in the first cell of our new {prison}, and hid. At midnight she had the ham under her arm, and the door fell shut.",
+     "work"
+    ]
+   ]
+  ],
+  [
+   "orc",
+   "An orc raider who breaks out of every jail tries the bars of our new {prison}.",
+   [
+    [
+     "Four Times Through the Bars",
+     "The town had locked up the same orc raider four times, and four times he had bent the bars and walked out. So they brought him to our new {prison}. He pulled at our bars until sunrise, and not one moved.",
+     "idle"
+    ],
+    [
+     "She Ran at the Wall Twice",
+     "An orc raider had run straight through the wall of the town jail, and left a hole in it. So they brought her to our new {prison}. She ran at our wall twice. Now her shoulder hurts, and she's still our captive.",
+     "idle"
+    ],
+    [
+     "He Pulled Until Sunrise",
+     "An orc raider told the guard at our new {prison} that no bars had ever held him. She fetched a stool and something hot to drink, and watched him pull until sunrise. Not one bar moved, and he is still our captive.",
+     "leisure"
+    ],
+    [
+     "She Bent the Bars in Town",
+     "An orc raider had bent the bars of the town jail with her bare hands, and the jailer did not dare to stop her. Now he has brought her to our new {prison}. She has tried every bar, and they are all still straight.",
+     "idle"
+    ]
+   ]
+  ],
+  [
+   "catfolk",
+   "A catfolk swindler sells our new {prison} to somebody as a house.",
+   [
+    [
+     "The Prison Was Sold",
+     "A rich merchant arrived at our new {prison} with all his furniture. A catfolk had sold it to him as a summer house. We caught the swindler on the road, still counting his gold, and the first cell was taken.",
+     "surprised"
+    ],
+    [
+     "A House with Many Small Rooms",
+     "A rich widow asked our guards for the key to her new house, with many small rooms and strong doors. A catfolk had sold her our new {prison}. We caught the swindler at the next inn, and gave her one of the small rooms.",
+     "surprised"
+    ],
+    [
+     "He Sold It Twice",
+     "A merchant came to move into our new {prison}, and an hour later a baroness came too. A catfolk had sold it to both of them as a castle. When he came back with a third buyer, we kept him.",
+     "surprised"
+    ],
+    [
+     "Fine Rooms and Strong Doors",
+     "A young lord wanted to spend the summer in our new {prison}. A catfolk had told him about its fine rooms and strong doors, and taken his gold. We caught her at the crossroads, and now she has one of the rooms.",
+     "talk"
+    ]
+   ]
+  ],
+  [
+   "elf",
+   "An elf has ninety years in prison left, and the town jail has fallen down.",
+   [
+    [
+     "The Jail Fell Down First",
+     "An elf robbed a king, and was sentenced to two hundred years in the town jail. Now the jail has fallen down, and he still has ninety to go. The mayor has brought him to our new {prison}.",
+     "talk"
+    ],
+    [
+     "Ninety Years to Go",
+     "An elf robbed a king, and has sat in the town jail for a hundred and ten years. Last night its roof fell in, and she still has ninety years to go. She is the first captive in our new {prison} now.",
+     "idle"
+    ],
+    [
+     "He Outlived His Jailers",
+     "Three jailers in a row have grown old guarding the same elf, who once robbed a king. Now their jail is falling down. The last of them brought him to our new {prison} and gave us her key. He has ninety years to go.",
+     "talk"
+    ],
+    [
+     "The Old Jailer Walked Her Over",
+     "The town jail fell down in last night's storm. Its only prisoner was an elf who once robbed a king, and she has ninety years left. The old jailer walked her over to our new {prison} himself.",
+     "talk"
+    ]
+   ]
+  ],
+  [
+   "dragonkin",
+   "A proud dragonkin thief will only go to prison as an important guest.",
+   [
+    [
+     "For Important Guests Only",
+     "A proud dragonkin had cheated half the town, and would not be locked up with common thieves. Our guards told him that the first cell of our new {prison} is only for very important people. He walked in, and they locked the door.",
+     "talk"
+    ],
+    [
+     "She Asked for the Best Cell",
+     "We caught a proud dragonkin who had cheated half the town. If she had to go to prison, she said, it must be the best one in the land. Our women showed her our new {prison}. She chose a cell, and they locked it.",
+     "talk"
+    ],
+    [
+     "Carried In Like a King",
+     "A proud dragonkin had cheated half the town, and told our guards that somebody like him does not walk to prison. One of our women fetched a chair. They carried him into our new {prison} like a king, and locked the door behind him.",
+     "work"
+    ],
+    [
+     "Flowers in Her Cell",
+     "A proud dragonkin had cheated half the town, and would not go into a cell like a common thief. So a guard at our new {prison} put flowers in it and made a deep bow. She walked in, and he locked the door.",
+     "talk"
+    ]
+   ]
+  ],
+  [
+   "westerner",
+   "A western noble who robbed the guests breaks every promise, so our new {prison} asks for none.",
+   [
+    [
+     "Nobody Asked for a Promise",
+     "A western noble had robbed his own guests. Three times he promised on his honour to stay in his tower, and three times he ran. Now the King's men have brought him to our new {prison}, where nobody asks for a promise.",
+     "idle"
+    ],
+    [
+     "Three Times on Her Honour",
+     "A western lady had robbed her own guests. Three times she swore on her honour to stay at home until the trial, and three times she ran. Now she's in our new {prison}, and our women did not ask her to swear anything.",
+     "idle"
+    ],
+    [
+     "Gone Before the Music Stopped",
+     "A western noble had stolen the jewels of every lady at his own ball. He gave them his word that he would not run away, and was gone before the music stopped. The ladies caught him, and brought him to our new {prison}.",
+     "surprised"
+    ],
+    [
+     "The Judge Believed Her",
+     "A western lady had robbed her own guests. She promised the judge that she would not run away, and he believed her three times. Today he brought her to our new {prison} himself, and asked if our windows have bars. They do.",
+     "talk"
+    ]
+   ]
+  ],
+  [
+   "northerner",
+   "A northern horse thief swears that nobody can carry a northerner to prison.",
+   [
+    [
+     "It Took Four",
+     "We caught a northern raider stealing our horses, and he swore that no three men alive could carry him to prison. Our new {prison} had opened that very day. So our captain sent four.",
+     "work"
+    ],
+    [
+     "They Fetched a Wheelbarrow",
+     "We caught a northern raider with our horses. She sat down on the road, and swore that no three women alive could carry her to our new {prison}. That was true. So our women fetched a wheelbarrow.",
+     "work"
+    ],
+    [
+     "The Horse Carried Him",
+     "A northern thief lay down flat, and told our guards to carry him to our new {prison} if they could. They couldn't. Then one of our women fetched the horse that he had tried to steal, and it carried him.",
+     "work"
+    ],
+    [
+     "The Fourth Man Brought a Net",
+     "Three of our men went to arrest a northern horse thief, and she threw all three of them into the trough. Our new {prison} was still empty, so the captain sent four. The fourth man brought a net.",
+     "surprised"
+    ]
+   ]
+  ],
+  [
+   "easterner",
+   "An eastern swindler brings a false letter from the Empress to our new {prison}.",
+   [
+    [
+     "The Ink Had Not Dried",
+     "A very polite letter from the Empress told us to hand over the gold kept in our new {prison}. The easterner who brought it bowed at all the right moments. But the ink was still wet, and the swindler got the first cell.",
+     "idle"
+    ],
+    [
+     "The Seal Was Still Warm",
+     "An easterner brought our guard a letter from the Empress, who wanted all the gold in our new {prison}. The guard touched the seal, and the wax was still warm. The swindler has the first cell now, and she no longer bows.",
+     "surprised"
+    ],
+    [
+     "Ink on His Fingers",
+     "An easterner brought our guard a letter from the Empress, asking for all the gold in our new {prison}. She read it twice, and then saw the ink on his fingers. He had written it himself, so he got the first cell.",
+     "surprised"
+    ],
+    [
+     "She Called the Empress a He",
+     "An easterner in fine silk brought our guard a letter from the Empress, who wanted our gold. He asked her how the Empress was. Very well, she said, he sends his regards. The swindler got the first cell in our new {prison}.",
+     "talk"
+    ]
+   ]
+  ],
+  [
+   "southerner",
+   "A southern smuggler who always jumps from the window into the sea gets a cell in our new {prison}.",
+   [
+    [
+     "Nowhere to Swim",
+     "A southern smuggler had escaped from every harbour jail, always out of the window and into the sea. So the harbour master brought him to our new {prison}. There is no water under our windows, only a yard full of mercs.",
+     "idle"
+    ],
+    [
+     "She Looked Before She Jumped",
+     "A southern smuggler had escaped from every harbour jail, always out of the window and into the sea. In our new {prison} she looked down first. There was no water there, only our women, who waved. She is still our captive.",
+     "celebrate"
+    ],
+    [
+     "He Jumped Anyway",
+     "A southern smuggler had always escaped from jail by a jump into the sea. On his first night in our new {prison} he jumped too, and landed in the horse trough. Our guard fished him out, and she took him back to his cell.",
+     "surprised"
+    ],
+    [
+     "A Cell with a View",
+     "A southern smuggler had escaped from every harbour jail by a jump into the sea. So she asked our guard for a cell with a view. He gave her one in our new {prison} with a view of the kitchen wall.",
+     "talk"
+    ]
+   ]
+  ],
+  [
+   null,
+   "A thief hides in the last cell of our new {prison}, where nobody would look.",
+   [
+    [
+     "Somebody in the Last Cell",
+     "Our guards counted the cells of our new {prison} on the day it opened, and a man was asleep in the last one. The thief had hidden there for weeks, because nobody looks for a thief in a prison. They locked the door.",
+     "surprised"
+    ],
+    [
+     "Nobody Looks in a Prison",
+     "Our women swept our new {prison} on the day it opened, and found a thief under the bed in the last cell. She had hidden there from the town guards for weeks. They let her stay, and locked the door.",
+     "work"
+    ],
+    [
+     "He Begged Her Not to Tell",
+     "One of our women came to sweep the last cell of our new {prison} on the day it opened. A thief was hiding in it, and he begged her not to tell anybody. She promised, and then she locked the door.",
+     "surprised"
+    ],
+    [
+     "One Bed Was Still Warm",
+     "Our new {prison} opened today and was still empty, but one of the beds was warm. Our guard looked under it, and found a thief who had hidden there for weeks. He locked the door, and now it's really her cell.",
+     "surprised"
+    ]
+   ]
+  ]
+ ],
+ "warehouse": [
+  [
+   "healing potion",
+   "One bottle of a healer's cargo is still whole, and our mercs get it at our new {warehouse}.",
+   [
+    [
+     "The Last Whole Bottle",
+     "A healer's cart tipped over outside our new {warehouse}, and every bottle but one broke. Our men carried the rest of his goods inside before the rain came. He thanked them with the last bottle, a healing potion.",
+     "work"
+    ],
+    [
+     "Only One Bottle Was Left",
+     "A healer slipped on the steps of our new {warehouse} with a whole crate of bottles. Our women helped her up and bandaged her knee. One bottle was still whole. It was a healing potion, and she gave it to them.",
+     "work"
+    ],
+    [
+     "He Caught One Bottle",
+     "A healer dropped her crate at the door of our new {warehouse}. One of our men threw himself on the ground and caught a single bottle before it broke. She was so impressed that she let him keep it, a healing potion.",
+     "surprised"
+    ],
+    [
+     "She Caught the Donkey",
+     "A healer's donkey ran away in front of our new {warehouse}, and his bottles flew in all directions. One of our women caught the donkey, and then found one whole bottle in the hay. He gave her the healing potion to thank her.",
+     "work"
+    ]
+   ]
+  ],
+  [
+   "skill book",
+   "A good textbook has held up an old piece of furniture that now stands in our new {warehouse}.",
+   [
+    [
+     "The Shelf That Wobbled",
+     "Our men carried an old shelf into our new {warehouse}, and it began to wobble. For years, a thick book had lain under its short leg. They went back for it, and it's a good textbook that nobody has ever opened.",
+     "surprised"
+    ],
+    [
+     "A Book Under the Cupboard",
+     "One leg of the old cupboard in our new {warehouse} is too short, and a thick book has held it up for years. Our women put a brick there instead. It turned out to be a good textbook, and now somebody can read it.",
+     "work"
+    ],
+    [
+     "He Stubbed His Toe on It",
+     "One of our men stubbed his toe on the thick book that holds the door of our new {warehouse} open. He wanted to throw it out of the window, but one of our women read the first page. It's a good textbook, and we kept it.",
+     "angry"
+    ],
+    [
+     "She Had Been Sitting on It",
+     "One of our women always sat on a thick book when she counted the sacks in our new {warehouse}. A trader asked her what the book was about. She had never looked. It's a good textbook, and now somebody will read it.",
+     "surprised"
+    ]
+   ]
+  ],
+  [
+   "random skill book",
+   "A trader keeps old books in our new {warehouse} and pays with one, but mice have eaten its cover.",
+   [
+    [
+     "Mice Ate the Cover",
+     "A trader keeps his old books in our new {warehouse}, and paid us with one of them. Mice have eaten its cover. Nobody can say what it teaches until somebody reads it.",
+     "surprised"
+    ],
+    [
+     "A Book Without a Cover",
+     "A trader keeps her old books in our new {warehouse}, and gave our women one of them as payment. Mice have eaten the cover. She remembers that it teaches something useful, but not what.",
+     "talk"
+    ],
+    [
+     "He Caught the Mice",
+     "Mice got into the old books that a trader keeps in our new {warehouse}. One of our men caught them all in his helmet, and she gave him a book to thank him. They had eaten its cover, so nobody knows what it teaches.",
+     "work"
+    ],
+    [
+     "She Took the Thickest One",
+     "A trader let one of our women choose a book, because she had kept his shelf in our new {warehouse} dry. She took the thickest. Mice have eaten its cover, so nobody knows what it teaches until somebody reads it.",
+     "idle"
+    ]
+   ]
+  ],
+  [
+   "reroll orb",
+   "A glowing orb in our new {warehouse} turns the thing beside it into another thing.",
+   [
+    [
+     "The Spoon Is a Fork Now",
+     "Our men unpacked the last old crate in our new {warehouse}, and found a glowing orb. They left it beside a spoon for the night. In the morning the spoon was a fork.",
+     "surprised"
+    ],
+    [
+     "Her Hat Became a Bucket",
+     "Our women found a glowing orb in the last old crate at our new {warehouse}. One of them put her hat down next to it. When she wanted to go home, it was a bucket.",
+     "surprised"
+    ],
+    [
+     "A Pair of Pink Slippers",
+     "One of our men found a glowing orb in our new {warehouse}, and took off his boots to climb up to it. When he came down again, he had a pair of pink slippers.",
+     "surprised"
+    ],
+    [
+     "The Apple Was an Onion",
+     "One of our women found a glowing orb in our new {warehouse}, and put it in her lunch basket to carry it home. She had packed an apple. When she opened the basket, it was an onion.",
+     "surprised"
+    ]
+   ]
+  ],
+  [
+   "exalt orb",
+   "Somebody who knows magic pays for a night in our new {warehouse} with an orb that makes good things better.",
+   [
+    [
+     "The Wizard Pays His Rent",
+     "A wizard left his trunk in our new {warehouse} for one night, and paid with a golden orb. It makes good things better, he said. Our cook wanted to try it on the soup, so the captain has locked it away.",
+     "talk"
+    ],
+    [
+     "The Witch Pays Her Rent",
+     "A witch left her cauldron in our new {warehouse} for one night, and paid with a golden orb. It makes good things better, she said. Our women held it over their soup until the soup was cold. It only works on relics.",
+     "surprised"
+    ],
+    [
+     "He Tried It on His Beer",
+     "A witch paid for a night in our new {warehouse} with a golden orb that makes good things better. One of our men held it over his beer all evening. In the morning she told him that it only works on relics.",
+     "surprised"
+    ],
+    [
+     "Much Too Good for Soup",
+     "A wizard gave one of our women a golden orb, because she had carried his trunk into our new {warehouse} all alone. It makes good things better, he said. She wanted to try it on her soup, and he turned quite pale.",
+     "talk"
+    ]
+   ]
+  ]
+ ],
+ "old": {
+  "e0220": [
+   2,
+   "hostel",
+   "Travellers fill our {hostel}, and we earn well.",
+   [
+    [
+     "The Carter Told Everybody",
+     "An old carter liked the beds in our {hostel} so much that he told every driver on the road. By the third evening we were full, and earned good money."
+    ],
+    [
+     "The Wedding Moved Here",
+     "A wedding party reached the inn they had booked and found it burnt down. So they held the wedding at our {hostel} instead, and the bride's father paid us well."
+    ],
+    [
+     "Every Room Taken",
+     "A big caravan came down the road and stopped at our {hostel}. The drivers had slept under their wagons for weeks, and they paid for every room we had."
+    ],
+    [
+     "Guards for Hire",
+     "A dozen mercs without work were staying at our {hostel}. A rich merchant heard that he could hire guards there. He took them all, and paid us well for finding them."
+    ]
+   ]
+  ],
+  "e1530": [
+   2,
+   "hostel",
+   "Somebody who comes to our {hostel} ends up joining us.",
+   [
+    [
+     "Could Not Pay the Bill",
+     "A guest at our {hostel} ate and drank for two days and could not pay. The guest offered to work it off, got on well with our mercs, and has now joined us."
+    ],
+    [
+     "The Fight Was Soon Over",
+     "A fight broke out at our {hostel}. One traveller ended it before our guards had put down their cups. Our captain offered a place, and the traveller joined us."
+    ],
+    [
+     "The Caravan Left Without One",
+     "Heavy rain drove a whole caravan into our {hostel}. One caravan guard sat up late with our mercs, liked the company, and stayed with us when the wagons left."
+    ],
+    [
+     "The Rumour Was True",
+     "Word went around that mercenaries are hired at our {hostel}. Somebody walked for three days to find out if it was true. It was, and we have one more merc."
+    ]
+   ]
+  ],
+  "e1827": [
+   2,
+   "hostel",
+   "Somebody else pays for our mercs' drinks at the {hostel}.",
+   [
+    [
+     "Under the Table by Midnight",
+     "A rich trader at our {hostel} bet that he could outdrink any of our men. He was asleep under the table before midnight. Now he pays for their drinks all week."
+    ],
+    [
+     "A Mug for Every Story",
+     "Travellers fill our {hostel} this week, and they all want to hear about real battles. Our mercs have plenty of stories, and get a full mug for each one. They have not paid for a drink all week."
+    ],
+    [
+     "The Brewers Come Calling",
+     "Every brewer around here wants to sell beer to our {hostel}. Each brought a barrel for our mercs to try. They are trying them all, and drink for free this week."
+    ],
+    [
+     "Too Much Wedding Wine",
+     "A wedding party filled our {hostel}. The bride's father had ordered far too much wine, and half was left. He gave it to our mercs, who drink for free this week."
+    ]
+   ]
+  ],
+  "e3404": [
+   2,
+   "hostel",
+   "Something is going on at our {hostel} every evening, and our mercs need no other fun.",
+   [
+    [
+     "The Champion Upstairs",
+     "A champion arm wrestler took a room at our {hostel} this week. Every evening he came down and challenged our mercs, one after another. They had a wonderful week, and it cost us nothing."
+    ],
+    [
+     "Two Fiddlers, One {hostel}",
+     "Two fiddlers who cannot stand each other both came to our {hostel}. Each stayed all week to prove who plays better. Our mercs danced every night, and did not pay a coin for it."
+    ],
+    [
+     "Rehearsals at the {hostel}",
+     "Travelling actors are staying at our {hostel}, with a new play to learn. They rehearse it downstairs every evening, and our mercs come to watch. That is all the entertainment they need this week, for free."
+    ],
+    [
+     "The Guests Voted Over Beer",
+     "A storm blew away the sign of our {hostel}, so our mercs were asked to paint a new one. Everybody made their own, and the guests voted over beer all week. Nobody needed any other fun."
+    ]
+   ]
+  ],
+  "e0051": [
+   1,
+   "prison",
+   "Something in our {prison} teaches the captives to obey.",
+   [
+    [
+     "The Loud One Moved Away",
+     "One loud captive kept telling the others never to obey. So he got a cell at the far end of our {prison}. Without him, the others soon do as they are told."
+    ],
+    [
+     "Out of the Leaking Shed",
+     "The roof of our {prison} was being mended, and the captives slept in a leaking shed. Today they got their dry cells back. Anyone who disobeys goes back to the shed, so they are quickly learning to obey."
+    ],
+    [
+     "No Lock Could Hold Him",
+     "A captive in our {prison} boasted that no lock could hold him. He tried all night. In the morning he gave up, and the other captives had seen it. They do as they are told now."
+    ],
+    [
+     "The Cell Without a Light",
+     "A guard showed the captives around our {prison}. Last, he opened a tiny cell without any light, and closed it again without a word. They have been much more obedient since."
+    ]
+   ]
+  ],
+  "e0545": [
+   2,
+   "prison",
+   "Somebody pays us for a strong cell in our {prison}.",
+   [
+    [
+     "The Town's Bad Locks",
+     "The town jail is so old that its thieves walk out every night. The mayor saw the strong locks of our {prison}, and paid us well to take them in."
+    ],
+    [
+     "A Tiger in the Cell",
+     "The tiger of a travelling show had broken its cage. Our {prison} has strong cells. The owner paid us well to keep the tiger in one until the cage was mended."
+    ],
+    [
+     "The Merchant's Cell",
+     "A rich merchant heard that somebody wanted to kill him. Our {prison} has thick doors, and guards all night. So he paid us a good price to sleep in one of the cells."
+    ],
+    [
+     "Locked Up Until Sober",
+     "A lord's feast ended in a drunken brawl, and he did not know where to put his guests. He paid us to keep them all in the cells of our {prison} until they were sober."
+    ]
+   ]
+  ],
+  "e3890": [
+   1,
+   "prison",
+   "Our thralls hear or see something at our {prison}, and are more afraid.",
+   [
+    [
+     "The Sound of the Doors",
+     "The iron doors of our {prison} had got stuck. The men oiled them, and slammed them all, one after another. The sound rolled across the yard, and everybody fell silent. All who must obey us are more afraid now."
+    ],
+    [
+     "They Tried the Beds",
+     "Two guards tried the beds in a cell of our {prison}. The door fell shut, and the women shouted for help until evening. All who must obey us heard the shouts, but not whose they were, and fear us more now."
+    ],
+    [
+     "Not One Bar Moved",
+     "Our strongest merc tested a cell in our {prison}. He pulled at the bars until noon, and not one moved. All who must obey us watched, and fear us more now."
+    ],
+    [
+     "One Cell Is Still Empty",
+     "One cell in our {prison} is still empty. The captain hung a sign on it: \"For the next one.\" All who must obey us read it, and are more afraid now."
+    ]
+   ]
+  ],
+  "e5250": [
+   2,
+   "prison",
+   "Somebody ends up in a cell of our {prison} whom we never went looking for.",
+   [
+    [
+     "Not a Storehouse",
+     "A burglar took our {prison} for a storehouse in the dark, climbed in, and the door fell shut. In the morning our guards found a new prisoner."
+    ],
+    [
+     "One Key Was Missing",
+     "Our guards counted the keys of our {prison}, and one was missing. The locksmith had kept it, to sell it to outlaws. Now the locksmith is our prisoner."
+    ],
+    [
+     "A Visitor Stays",
+     "People came from all around to see the cells of our {prison}. One of our guards knew a visitor's face from a wanted poster. That visitor is now our prisoner."
+    ],
+    [
+     "Please Lock Me Up",
+     "An outlaw came running to our gate with a whole gang close behind. Our {prison} has the thickest walls around. The outlaw begged to be locked up, and we agreed."
+    ]
+   ]
+  ],
+  "e2647": [
+   2,
+   "warehouse",
+   "Somebody needs a dry roof, and pays for a place in our {warehouse}.",
+   [
+    [
+     "A Wedding Between the Shelves",
+     "A wedding party came to our {warehouse}, because the roof of their hall had fallen in. They danced between our shelves until morning, and paid us good gold for the night."
+    ],
+    [
+     "Dry Just in Time",
+     "It began to pour just as a silk caravan was passing, and its owner begged us for a dry place. We carried all her silk into our {warehouse}, and she paid us well."
+    ],
+    [
+     "His Sacks Went Mouldy",
+     "A grain merchant came to look at our {warehouse}. His own sacks go mouldy every year, and ours was perfectly dry. He rented a whole corner, and paid in advance."
+    ],
+    [
+     "A Market Under Our Roof",
+     "The village needed a roof for its market, so we let the traders set up inside our {warehouse}. Every stall paid us a fee, and it added up nicely."
+    ]
+   ]
+  ],
+  "e0992": [
+   1,
+   "warehouse",
+   "Our food keeps better in our {warehouse}, and lasts longer.",
+   [
+    [
+     "Out of the Damp Cellar",
+     "Some of our food still lay in a damp cellar. The mercs carried it all over to our {warehouse}. The sacks stand dry there, and nothing goes mouldy. The mercs' food lasts longer this week."
+    ],
+    [
+     "The Forgotten Hams",
+     "The mercs tidied up our {warehouse}. Behind the shelves they found cheeses and hams that the cook had forgotten. With everything in plain sight, our food lasts longer."
+    ],
+    [
+     "The Rats Left Hungry",
+     "The rats came for our food as they do every night. But we have mended the holes in our {warehouse}, and its door shuts tight. They left hungry, and our food lasts longer."
+    ],
+    [
+     "Only One Key",
+     "Our {warehouse} has a good new lock. The captain wears the only key on his belt, so nobody can fetch a midnight ham any more. The mercs' food lasts much longer."
+    ]
+   ]
+  ]
+ },
+ "drop": [
+  "e4243",
+  "e2126",
+  "e0050",
+  "e3267",
+  "e4629"
+ ],
+ "tier2": {
+  "p0001": [
+   "A Stag Under Our Walls",
+   "Hunters of the Wolfkin Tribes shot a stag right under our walls. They wanted to pay whoever owns the ground, but nobody could tell them who lives here now. So they knocked, and paid us with materials."
+  ],
+  "p0002": [
+   "Not Another Witch",
+   "The forest witch saw smoke from the fort and had no idea who had moved in. She hoped it was another witch, and brought her materials as a welcome. It was only us, but she let us keep them."
+  ],
+  "p0039": [
+   "The Jarl Wants to Know",
+   "The Jarl of the Northern Jarldom heard that somebody lives in our fort, but nobody could tell him who. His messenger came through the snow to ask. We gave her a warm bed, and she paid for it with materials."
+  ],
+  "p0040": [
+   "Left at the Gate",
+   "An old woman in the mountains noticed lights in the fort, but has no idea who lives here. She worried that strangers might not be prepared for this cold, so she left materials at our gate."
+  ],
+  "p0077": [
+   "Supplies in Our Fort",
+   "The archers of the Elven Woods kept supplies hidden in our fort while it was empty. They heard that somebody lives here now, though not who, and came to fetch them. They paid for the storage with materials."
+  ],
+  "p0078": [
+   "The Woodcutter in the Tree",
+   "Nobody around here knows who lives in our fort. A woodcutter climbed a tall tree to find out, and fell. He was only bruised, so we carried him home, and his wife thanked us with materials."
+  ],
+  "p0115": [
+   "The Old Knight Is Gone",
+   "A courier of the Western Kingdom heard that somebody lives in the fort again, and brought materials for the old knight. We had to tell him that the knight is dead. He did not want to haul everything back, and gave it to us."
+  ],
+  "p0116": [
+   "The Cow in Our Yard",
+   "A farmer's cow wandered into our fort. He stood outside the gate for hours, afraid to ask for her, because nobody knows who lives here. We brought her out to him, and he thanked us with materials."
+  ],
+  "p0153": [
+   "To Whoever Lives There",
+   "Nobody knows who lives in our fort, only that somebody does. A merchant of the Dragon Throne hopes for a new customer, and sent the first materials for free, addressed to whoever lives there."
+  ],
+  "p0154": [
+   "A Knock at the Gate",
+   "A storm caught a miner on the red mountain. He did not know who lives in the old fort, only that somebody does, so he knocked. We let him sleep by the fire, and he thanked us with materials."
+  ],
+  "p0191": [
+   "Listed Only as Somebody",
+   "The books of the Eastern Empire say only that somebody lives in our fort. An official came to write down our names, and had so many questions that it took all day. He gave us materials for our trouble."
+  ],
+  "p0192": [
+   "The Ghost Hunter's Visit",
+   "Nobody in the rice fields knows who lives in our fort, so when farmers saw lights, they sent a ghost hunter. He found only us. The farmers were so relieved that they sent us materials."
+  ],
+  "p0229": [
+   "Raiders in the Dark",
+   "Raiders of the Orc Horde heard that somebody lives in our fort, but not who. They crept up at night to look, saw armed mercs on the wall, and ran. They left behind the materials that they had stolen elsewhere."
+  ],
+  "p0230": [
+   "The Herders Made a Bet",
+   "Herders on the plains saw smoke from our fort, and nobody could say who lives there. They made a bet and came to ask. The one who had guessed fighters won all the materials, and shared them with us."
+  ],
+  "p0267": [
+   "A Lamp for the Ships",
+   "A trade captain of the Southern Isles has seen lamps in the old fort, but cannot say who lights them. He came to ask for one every night, to guide his ships, and paid with materials."
+  ],
+  "p0268": [
+   "Please Spare Our Boats",
+   "Nobody on the coast knows who lives in our fort, and the fishermen feared it was pirates. They brought materials, so that we would spare their boats. We explained who we are, and they let us keep them."
+  ],
+  "p0305": [
+   "The One Missing Secret",
+   "The Bazaar Master of the Catfolk Bazaar knows every secret in the desert, except who lives in our fort. That was so annoying that a fence came after dark to buy the answer. We sold it for materials."
+  ],
+  "p0306": [
+   "The Hermit Wants Quiet",
+   "A hermit in the desert heard that somebody has moved into the fort, but not who, and he feared for his peace and quiet. We promised to stay away from his cave, and he thanked us with materials."
+  ]
+ },
+ "yard": [
+  "The Other End of the Saw",
+  "Our {work yard} is finished, and it has a long saw with a handle at each end. Our captain tried it alone until noon. Then one of the newcomers took the other end.",
+  "work"
+ ],
+ "who": [
+  "men; everybody in it is a man",
+  "women; everybody in it is a woman",
+  "men and women; the lead is a man",
+  "men and women; the lead is a woman"
+ ]
+}

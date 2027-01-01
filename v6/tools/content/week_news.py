@@ -96,9 +96,13 @@ def fame(row):
     """One of the two that are written for a tier and a country: of its faction if that bears us no grudge, else of somebody else there."""
     country = NAMES['countries'][row['land']]
     likes = {'LikesUs': {'faction': country, 'step': 'neutral'}}
+    whom = [likes if row['kind'] == 'faction' else {'Not': {'that': likes}}]
+    if row['tier'] == 1:
+        # It comes in the second week, when nobody has a grudge yet: either may come (D-1103 point 4409).
+        whom = []
     return {
         'key': row['id'], 'comes': 'queued', 'star': 4, 'after': [told('TierReached', tier=NAMES['tiers'][str(row['tier'])])],
-        'when': [{'CountryIs': {'country': country}}, likes if row['kind'] == 'faction' else {'Not': {'that': likes}}],
+        'when': [{'CountryIs': {'country': country}}, *whom],
         'stories': [story({'who': 'none', **row})],
     }
 

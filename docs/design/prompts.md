@@ -179,17 +179,18 @@ One event each time the company reaches a new Prestige tier (points 1604, 1965-1
 - **The story is the whole company's, "we"**: no {A}, no quoted speech. A relic is called a relic (its kind is not known yet); a recruit or a prisoner is not described by race, sex or skill.
 - **No two share a moment, a kind of giver or a wording,** across the lands and up the climb.
 
-What each tier's name means, and its gift (point 1607; the names are the scenario's):
+What each tier's name means, and its gift (point 1607; the names are the scenario's). The stories of tiers 7 and 8 changed places on 2 January 2027 (pt 4420): those of 7 speak of our good name, those of 8 of everyone knowing us.
 
 | Tier | Name | How well we are known | Gift |
 |---|---|---|---|
-| 2 | Obscure | people know somebody lives in the fort, nobody knows who | a healing potion |
+| 1 | Unknown | the second week: word of a small new company just gets around | two recruits of the land's main people, named in the story (the only tier that names them; either of a land's two may come) |
+| 2 | Obscure | people know somebody lives in the fort, nobody knows who | 10 wood, 10 water, 10 vegetables; the story only says "materials" (pt 4420) |
 | 3 | Noticed | people have noticed there is a new company | a recruit |
 | 4 | Mentioned | our name comes up now and then | a relic |
 | 5 | Familiar | the people around here know our faces | a recruit |
 | 6 | Recognized | our name and our mark are recognized on sight | a relic |
-| 7 | Well-Known | everyone in this land knows who we are | a relic |
-| 8 | Reputable | we have a good name: people trust it, and use it | a captive |
+| 7 | Well-Known | everyone in this land knows who we are | a captive |
+| 8 | Reputable | we have a good name: people trust it, and use it | a relic |
 | 9 | Respected | people step aside for us and ask what we think | a relic |
 | 10 | Popular | ordinary people love us | a captive |
 | 11 | Admired | people want to be like us | a relic |
