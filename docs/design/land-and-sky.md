@@ -52,7 +52,7 @@ What stands behind, under and over the fort in v6. **The pictures are finished: 
 **Where a picture lies on the screen.** Every picture of a land is laid the same way, then moved and sized by its layer's share `f` (1, .5, .3, .12; on a land of one ground, the row's own). In a screen 1,672 units wide and 941 high, the fort at rest at size 1, a point `x, y` of the picture (in its 2,332 units) lands at:
 
 - across: `836 + Z * (x - 325 - 836 - camera * f)`
-- down: `700 + Z * (y - 47 - 700)`, with `Z = 1 + (zoom - 1) * f`; the deep ground's top lies at 805 in place of -47
+- down: `700 + Z * (y - 47 - 700) - down * f`, with `Z = 1 + (zoom - 1) * f`; the deep ground's top lies at 805 in place of -47. `down` is how far the camera has gone down from rest, in units of the screen (up: negative). **So the far land moves less up and down too, as it does sideways** (left out here until 1 January 2027; the mock always did it)
 
 The Gate view has sizes of its own, below. The same numbers are in `lands.json`.
 
