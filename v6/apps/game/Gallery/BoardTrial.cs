@@ -5,13 +5,15 @@ using Misfits.Game.Kit.Layers;
 using Misfits.Game.Screens;
 using Misfits.Quests;
 using Misfits.Session;
+using Misfits.Trade;
 using Misfits.Views;
 
 namespace Misfits.Game.Gallery;
 
 /// <summary>
 /// The quest board of the company "quest" (tools/saves), whose squad is picked for one of them; it can be played, and nothing of it is saved:
-/// <c>--kit=board</c>, <c>squad</c> for the squad's page, <c>items</c> with the battle items open.
+/// <c>--kit=board</c>, <c>squad</c> for the squad's page, <c>items</c> with the battle items open, <c>side-merc</c>, <c>side-goods</c>, <c>side-captive</c> and
+/// <c>side-relic</c> with the drawer of such a side quest.
 /// </summary>
 internal sealed partial class BoardTrial : Node
 {
@@ -32,7 +34,16 @@ internal sealed partial class BoardTrial : Node
         trial._page.AddChild(trial);
         open.Open(trial._page, Layer.Page);
         trial.Show();
-        if (view != "board" && trial._game.Reading.PlanNow().Quest is { } quest) trial._page.OpenSquad(quest);
+        if (view.Split('-') is ["side", var wants])
+        {
+            if (trial._game.Reading.SideQuestNotes().FirstOrDefault(note => note.Wants.GetType().Name.Equals(wants, StringComparison.OrdinalIgnoreCase)) is { } side)
+            {
+                if (side.State == SideState.Promised) trial._game.Do(new TakeBack(side.Id));
+                trial.Show();
+                trial._page.OpenSide(side.Id);
+            }
+        }
+        else if (view != "board" && trial._game.Reading.PlanNow().Quest is { } quest) trial._page.OpenSquad(quest);
         if (view == "items") trial._page.OpenItems(1);
         return () => trial._game.Reading.QuestBoardView().Notices.All(notice => trial._game.Ask(Chances.OfCard, notice.Id).IsKnown);
     }

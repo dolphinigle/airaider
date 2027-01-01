@@ -4,6 +4,7 @@ using Misfits.Fort;
 using Misfits.Game.Fort.Page.Jobs;
 using Misfits.Game.Kit;
 using Misfits.Stock;
+using Misfits.Trade;
 using Misfits.Units;
 using Misfits.Views;
 
@@ -18,6 +19,8 @@ public sealed record Playing(Func<Reading?> Game, Func<Command, bool> Does, Acti
 {
     /// <summary>Opens the teaching screen, with this lesson beside its list. None: whatever is best.</summary>
     public Action<LessonAsked?> Teaches { get; init; } = _ => { };
+    /// <summary>Opens the quest board with the drawer of this side quest.</summary>
+    public Action<Id<SideQuest>> ToSide { get; init; } = _ => { };
 }
 
 /// <summary>

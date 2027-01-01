@@ -301,7 +301,10 @@
     "loose": "{many} more in the stores",
     "none-worn": "Nobody wears a relic yet",
     "inventory": "Open the Inventory",
-    "relics": "Open Relics"
+    "relics": "Open Relics",
+    "side-quests": "Side quests",
+    "request-pays": "New side quests pay {gold} gold extra",
+    "requests": "Side quests: {now} / {most}"
   },
   "upgrade": {
     "new-good": "New good for the {building}",

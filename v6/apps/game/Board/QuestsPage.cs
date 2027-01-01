@@ -6,6 +6,8 @@ using Misfits.Game.Kit;
 using Misfits.Game.Screens;
 using Misfits.Quests;
 using Misfits.Session;
+using Misfits.Stock;
+using Misfits.Trade;
 using Misfits.Views;
 using Misfits.Week;
 
@@ -23,12 +25,13 @@ internal sealed partial class QuestsPage : Control, IOpenPage
     private readonly BoardPage _board;
     private readonly SquadPage _squad;
     private readonly Playing _playing;
+    private GoodsBarView? _goods;
 
     public QuestsPage(KitTools kit, Playing playing, QuestAnswers answers, Action<Goes> goes, Action closes)
     {
         _playing = playing;
         _bar = new(kit, goes);
-        _board = new(kit, playing, answers, OpenSquad, closes);
+        _board = new(kit, playing, answers, GoodOf, OpenSquad, closes);
         _squad = new(kit, playing, answers, () => goes(Goes.People), () => ShowSquad(false)) { Visible = false };
     }
 
@@ -42,12 +45,13 @@ internal sealed partial class QuestsPage : Control, IOpenPage
     void IOpenPage.Show(FortPageView fort, Forecast? coming)
     {
         _bar.Show(fort.Bar);
+        _goods = fort.Goods;
         ShowNow();
     }
 
     public bool StepBack()
     {
-        if (!_squad.Visible) return false;
+        if (!_squad.Visible) return _board.StepBack();
         if (!_squad.StepBack()) ShowSquad(false);
         return true;
     }
@@ -56,6 +60,13 @@ internal sealed partial class QuestsPage : Control, IOpenPage
     internal void Pick(Id<Quest> quest)
     {
         if (_playing.Game()?.PlanNow().Quest != quest) _playing.Does(new PickQuest(quest));
+    }
+
+    /// <summary>The drawer of this side quest, on the board.</summary>
+    internal void OpenSide(Id<SideQuest> quest)
+    {
+        ShowSquad(false);
+        _board.OpenSide(quest);
     }
 
     /// <summary>For this quest, which is picked first if it isn't yet.</summary>
@@ -85,6 +96,8 @@ internal sealed partial class QuestsPage : Control, IOpenPage
             _board.ShowNow(game);
         }
     }
+
+    private GoodView? GoodOf(Key<Good> good) => _goods?.Makers.SelectMany(maker => maker.Goods).FirstOrDefault(one => one.Good == good);
 
     private void Place()
     {
