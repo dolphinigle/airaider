@@ -2,6 +2,7 @@ using Godot;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Pieces;
 using Misfits.Game.People;
+using Misfits.Game.People.Relics;
 using Misfits.Views;
 
 namespace Misfits.Game.Asked;
@@ -16,7 +17,7 @@ internal sealed partial class FactRow : Pressable
         (_of, CustomMinimumSize, Size) = (of, size, size);
         if (opens is null) (FocusMode, MouseDefaultCursorShape, MouseFilter) = (FocusModeEnum.None, CursorShape.Arrow, MouseFilterEnum.Ignore);
         float icon = size.Y - 12, left = icon + 22;
-        string sign = of.Sign is { } own ? TopicSigns.Of(own) : of.Is is { } thing ? TopicSigns.Of(thing) : "goods/" + of.Good;
+        string sign = of.Sign is { } own ? TopicSigns.Of(own) : of.Changes is { } changes ? RelicSigns.Of(changes) : of.Is is { } thing ? TopicSigns.Of(thing) : "goods/" + of.Good;
         Put(new Icon(kit, sign, null) { IsGrey = of.IsLocked }, new(8, 6, icon, icon));
         string number = of.Number is { } says ? SaidOf(says) : "";
         float wide = number == "" ? 0 : Words.WidthOf(number, TextSize.Strong, Weight.Heavy) + 6;
@@ -32,6 +33,7 @@ internal sealed partial class FactRow : Pressable
     {
         FactNumber.Change change => Numbers.Change(change.By),
         FactNumber.ByShare share => Numbers.Percent(share.By),
+        FactNumber.Fine fine => RelicSigns.Says(fine.By, default),
         FactNumber.Much much => Numbers.Rounded(much.HowMuch),
         FactNumber.Part part => Numbers.PartOf(part.Of),
         FactNumber.OutOf of => $"{of.HowMany}/{of.Of}",

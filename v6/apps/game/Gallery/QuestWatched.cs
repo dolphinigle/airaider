@@ -2,6 +2,7 @@ using Godot;
 using Misfits.Game.Kit.Pieces;
 using Misfits.Game.Playback;
 using Misfits.Game.Screens;
+using Misfits.Game.WeekEnd;
 using Misfits.Session;
 
 namespace Misfits.Game.Gallery;
@@ -54,10 +55,18 @@ internal sealed partial class KitTrial
         return folder;
     }
 
+    /// <summary>The fort's board asks "End the week?", and the board on that page ends it.</summary>
+    private async Task EndsTheWeek(WoodenBoard board)
+    {
+        await Click(Middle(board));
+        await Settle(20);
+        await Click(Middle(((Control)open.FindChildren("*", owned: false).Last(node => node is EndWeekPage)).FindChildren("*", owned: false).OfType<WoodenBoard>().First()));
+    }
+
     /// <summary>The board ends the week, and the quest begins.</summary>
     private async Task<QuestPlayer> Leaves(Control ground)
     {
-        await Click(Middle((WoodenBoard)ground.FindChildren("*", owned: false).First(node => node is WoodenBoard)));
+        await EndsTheWeek((WoodenBoard)ground.FindChildren("*", owned: false).First(node => node is WoodenBoard));
         for (int frame = 0; frame < LongestWait && All<QuestPlayer>().Count == 0; frame++) await on.ToSignal(on.GetTree(), SceneTree.SignalName.ProcessFrame);
         return All<QuestPlayer>().Single();
     }

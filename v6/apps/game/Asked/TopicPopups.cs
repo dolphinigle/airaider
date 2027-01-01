@@ -4,6 +4,7 @@ using Misfits.Fort;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Layers;
 using Misfits.Game.Kit.Pieces;
+using Misfits.Game.People;
 using Misfits.Needs;
 using Misfits.Stock;
 using Misfits.Units;
@@ -13,7 +14,7 @@ namespace Misfits.Game.Asked;
 
 /// <summary>Where a popup leads beside the next one.</summary>
 /// <param name="Asks">What is known of a thing now.</param>
-internal sealed record TopicWays(Func<Topic, TopicView> Asks, Action<Id<Unit>> Person, Action<Key<Good>> Good, Action<Key<BuildingKind>> Inside, Action<Units.Standing> Spirits, Func<Key<Need>, (Key<BuildingKind> Building, Units.Standing Whose)> ServedBy);
+internal sealed record TopicWays(Func<Topic, TopicView> Asks, Action<Id<Unit>> Person, Action<Key<Good>> Good, Action<Key<BuildingKind>> Inside, Action<Units.Standing> Spirits, Func<Key<Need>, (Key<BuildingKind> Building, Units.Standing Whose)> ServedBy, Func<Key<UpgradeKind>, UpgradeKind> Upgrade, Action<Goes> Go);
 
 /// <summary>The popup of anything that can be asked about (popups.md): its facts at the left, at the right who has it. What is pressed in it opens in its place.</summary>
 internal static partial class TopicPopups
@@ -32,23 +33,40 @@ internal static partial class TopicPopups
         private PopupOf Of(Topic one)
         {
             TopicView view = ways.Asks(one);
-            Key<BuildingKind>? building = one switch { Topic.OfBuilding of => of.Building, Topic.OfNeed of => ways.ServedBy(of.Need).Building, _ => null };
+            Key<BuildingKind>? building = one switch { Topic.OfBuilding of => of.Building, Topic.OfNeed of => ways.ServedBy(of.Need).Building, Topic.OfUpgrade of => ways.Upgrade(of.Upgrade).Building, _ => null };
             return new(TopicSigns.CarvingOf(one, building), view.Name, view.Kind)
             {
                 Wide = one is Topic.OfBuilding ? WideBuilding : Wide,
                 Tier = view.Tier,
                 Flavor = view.Flavor,
-                Picture = () => new FramedSign(kit, TopicSigns.Of(one, view.Facts.Any(fact => fact.Feel == Feel.Good)), view is { Topic: Topic.OfBuilding, Tier: null }),
-                Beside = one is Topic.OfBuilding or Topic.OfNeed ? null : () => HowMany(kit, view.Who.Count),
+                Picture = () => PictureOf(one, view),
+                Beside = one switch
+                {
+                    Topic.OfBuilding or Topic.OfNeed or Topic.OfUpgrade => null,
+                    Topic.OfRelic => () => new StarRow(view.Star!.Value) { CustomMinimumSize = new(180, 34), SizeFlagsVertical = Control.SizeFlags.ShrinkCenter, IsCentred = true },
+                    _ => () => HowMany(kit, view.Have ?? view.Who.Count, view.Have is null ? "things/in-the-company" : "things/in-the-inventory"),
+                },
                 Cards = () => [Body(view)],
                 ToPage = one switch
                 {
                     Topic.OfBuilding of when view.Tier is not null => (Line.Of("things/open-building", ("building", view.Name)), () => ways.Inside(of.Building)),
+                    Topic.OfUpgrade when building is { } at && ways.Asks(new Topic.OfBuilding(at)).Tier is not null => (Line.Of("things/to-the-building"), () => ways.Inside(at)),
+                    Topic.OfRelic => (Line.Of("things/to-relics"), () => ways.Go(Goes.Relics)),
+                    Topic.OfItem => (Line.Of("things/to-inventory"), () => ways.Go(Goes.Inventory)),
                     Topic.OfNeed of => ways.ServedBy(of.Need).Whose is var whose && whose == Units.Standing.Merc ? (Line.Of("things/to-morale"), () => ways.Spirits(whose)) : (Line.Of("things/to-terror"), () => ways.Spirits(whose)),
                     _ => null,
                 },
             };
         }
+
+        private Control PictureOf(Topic one, TopicView view) => one switch
+        {
+            Topic.OfRelic relic => new PictureBox(kit, "relics/" + relic.Thing),
+            // A toggle looks like the good it uses, as on its building's page.
+            Topic.OfUpgrade of when ways.Upgrade(of.Upgrade).Good is { } good => new FramedSign(kit, "goods/" + good, isGrey: false),
+            Topic.OfUpgrade of => new FramedSign(kit, Signs.Of(ways.Upgrade(of.Upgrade).Building), isGrey: false),
+            _ => new FramedSign(kit, TopicSigns.Of(one, view.Facts.Any(fact => fact.Feel == Feel.Good)), view is { Topic: Topic.OfBuilding, Tier: null }),
+        };
 
         private Control Body(TopicView view)
         {
@@ -101,12 +119,12 @@ internal static partial class TopicPopups
         }
     }
 
-    private static VBoxContainer HowMany(KitTools kit, int many)
+    private static VBoxContainer HowMany(KitTools kit, int many, string where)
     {
         VBoxContainer both = new() { SizeFlagsVertical = Control.SizeFlags.ShrinkCenter };
         both.AddThemeConstantOverride("separation", 0);
         both.AddChild(new Words($"{many}", TextSize.Key, Weight.Heavy) { Align = HorizontalAlignment.Center });
-        both.AddChild(new Words(kit, Line.Of("things/in-the-company"), TextSize.Plain) { Align = HorizontalAlignment.Center });
+        both.AddChild(new Words(kit, Line.Of(where), TextSize.Plain) { Align = HorizontalAlignment.Center });
         return both;
     }
 

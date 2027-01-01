@@ -46,7 +46,11 @@ public sealed record WeekLineView(Key<BuildingKind>? Where, Line Says, Amount Ho
 /// <param name="Points">Morale or Terror for each.</param>
 /// <param name="Helps">Effectiveness.</param>
 /// <param name="Item">The key of a battle item.</param>
-public sealed record UseView(UseKind Kind, Line Name, Key<BuildingKind> Where, Line WhereName, bool Stands, UseState State, int Tier, Amount? Points = null, Share? Helps = null, string? Item = null, Key<Good>? Into = null);
+public sealed record UseView(UseKind Kind, Line Name, Key<BuildingKind> Where, Line WhereName, bool Stands, UseState State, int Tier, Amount? Points = null, Share? Helps = null, string? Item = null, Key<Good>? Into = null)
+{
+    /// <summary>What it opens. None: it has no popup.</summary>
+    public Topic? Is { get; init; }
+}
 
 /// <summary>One good goes into another.</summary>
 /// <param name="IsUsed">It is being made so.</param>
@@ -120,14 +124,14 @@ internal sealed class GoodsBook(Reading reading, Forecast? coming)
         {
             Need need = reading.Def(item.Need);
             bool isBought = IsBought(_served[need.Key], item.Upgrade), isServed = isBought && (item.Upgrade is not { } by || reading.Upgrade(by) is { Toggle.Runs: true }) && reading.RuleFor(new(need.Whose, good)).To != ServedTo.Nobody;
-            yield return At(need.Whose == Standing.Merc ? UseKind.Morale : UseKind.Terror, reading.NameOf(item), _served[need.Key], isBought, isServed, item.Tier) with { Points = numbers.Of(need.Whose).Points };
+            yield return At(need.Whose == Standing.Merc ? UseKind.Morale : UseKind.Terror, reading.NameOf(item), _served[need.Key], isBought, isServed, item.Tier) with { Points = numbers.Of(need.Whose).Points, Is = item.Upgrade is { } bought ? new Topic.OfUpgrade(bought) : new Topic.OfNeed(need.Key) };
         }
         foreach (UpgradeKind toggle in _toggles[good])
         {
             bool isBought = reading.HasUpgrade(toggle.Key);
             // Not bought yet, it says what the weakest step gives.
             int step = reading.Upgrade(toggle.Key)?.Toggle?.Step ?? toggle.Tier;
-            yield return At(UseKind.Toggle, reading.UpgradeName(toggle.Key), toggle.Building, isBought, isBought && reading.Upgrade(toggle.Key)!.Toggle!.IsOn, toggle.Tier) with { Helps = reading.The<WorkNumbers>().Toggles.Single(one => one.Step == step).Gives };
+            yield return At(UseKind.Toggle, reading.UpgradeName(toggle.Key), toggle.Building, isBought, isBought && reading.Upgrade(toggle.Key)!.Toggle!.IsOn, toggle.Tier) with { Helps = reading.The<WorkNumbers>().Toggles.Single(one => one.Step == step).Gives, Is = new Topic.OfUpgrade(toggle.Key) };
         }
         foreach (IGrouping<Holding, Recipe> made in _into[good].GroupBy(recipe => recipe.Makes))
         {
