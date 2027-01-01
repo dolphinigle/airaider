@@ -188,8 +188,9 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 | 4373 | the building tree: a drawn banner in place of the pole | the picture from folder 4 |
 | 4376 | a switch says what it is when one hovers it; no padlock on a locked one | |
 | 4377 | the idle sign on a small card, where the workplace's is | |
-| 4378 | the tabs flat, as E-0675 mock/play/farm.html; a frieze of its own for the workers' strip | the frieze from folder 4 |
+| 4378 | **first of this list (raised twice):** the tabs flat, as E-0675 mock/play/farm.html; a frieze of its own for the workers' strip | the frieze from folder 4 |
 | 4379, 4380 | no "Empty a tile"; Auto only once it is bought; one more worker only at the free place | |
+| 4444 | "Stop at" only once Auto II is bought, beside "Always keep"; refused before (Work.md) | |
 | 4382, 4383, 4394 | the Upgrades sheet: each tier's row begins with its picture; a pressed upgrade comes up from the bottom (`screens/building-20-upgrade-opened.jpg`, accepted) | the words from folder 4; until then a plain question before it is bought |
 | 4384, 4389 | an empty place has a picture by the Gate's tier, above and below | the pictures from folder 4 (`fort/rooms/site-t1..6[-below]`) |
 | 4385 | in Build a room held down is dragged, a double click opens the building (4441; in place of 4374) | |
@@ -198,6 +199,9 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 | 4388 | the flag's pole and cloth drawn | the pictures from folder 4 |
 | 4390 | the quest screens as their concept pictures; a press on a quest opens its squad | folder 3, with 5.10 |
 | 4391, 4442 | one way back everywhere: on every full screen the same Back arrow at the top left (4442), on a popup or dialog the round cross at its own top right; a test that every page has it | |
+| 4445 | on every building's page a small button "View building tree" beside the Back arrow; the tree opens with that building picked, Back returns | |
+| 4446 | the building tree's details: "Who works here" (job, skill, places; the workers' faces, or the three best for it) and "What it gives" (goods by tier, or Morale, Prestige, its use) | |
+| 4447 | the building tree is the menu of all buildings: one that stands opens from there too (button, or double click on its sign), each of several Dormitories by itself | |
 
 ## 7a. Noted for later tasks
 

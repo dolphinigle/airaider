@@ -1,10 +1,13 @@
 using Misfits.Core;
 using Misfits.Fort;
+using Misfits.Items;
 using Misfits.Needs;
 using Misfits.Relations;
+using Misfits.Relics;
 using Misfits.Stock;
 using Misfits.Units;
 using Misfits.Week;
+using Misfits.Work;
 
 namespace Misfits.Views;
 
@@ -23,10 +26,13 @@ public abstract record Topic
     public sealed record OfMood(Key<MoodKind> Mood, Id<Unit>? Who) : Topic;
     public sealed record OfBuilding(Key<BuildingKind> Building) : Topic;
     public sealed record OfNeed(Key<Need> Need) : Topic;
+    public sealed record OfUpgrade(Key<UpgradeKind> Upgrade) : Topic;
+    public sealed record OfRelic(Id<Relic> Relic, Key<RelicThing> Thing) : Topic;
+    public sealed record OfItem(Item Item) : Topic;
 }
 
 /// <summary>What a fact is about, where it isn't a thing of its own.</summary>
-public enum FactSign { Work, Effectiveness, Tiles, Morale, Terror, Wage, Gold, Damage, Cooldown, Crit, Hp, Love, BreakUp, Child, Liked, Weeks, People }
+public enum FactSign { Work, Effectiveness, Tiles, Morale, Terror, Wage, Gold, Damage, Cooldown, Crit, Hp, Love, BreakUp, Child, Liked, Weeks, People, Prestige }
 
 public enum Feel { Good, Bad, Plain }
 
@@ -35,13 +41,19 @@ public enum Feel { Good, Bad, Plain }
 /// <param name="Is">Pressed, it opens in its turn.</param>
 /// <param name="Number">None: it says all it has to say by its name.</param>
 /// <param name="IsLocked">Not built or not bought yet.</param>
-public sealed record FactView(FactSign? Sign, Topic? Is, Key<Good>? Good, Line Name, Line? Small, FactNumber? Number, Feel Feel, bool IsLocked = false);
+public sealed record FactView(FactSign? Sign, Topic? Is, Key<Good>? Good, Line Name, Line? Small, FactNumber? Number, Feel Feel, bool IsLocked = false)
+{
+    /// <summary>A number of its own that a relic changes, whose sign stands there.</summary>
+    public NumberView? Changes { get; init; }
+}
 
 /// <summary>A number as it is written.</summary>
 public abstract record FactNumber
 {
     public sealed record Change(Amount By) : FactNumber;
     public sealed record ByShare(Share By) : FactNumber;
+    /// <summary>A change so small that its tenths count.</summary>
+    public sealed record Fine(Amount By) : FactNumber;
     public sealed record Much(Amount HowMuch) : FactNumber;
     public sealed record Part(Share Of) : FactNumber;
     public sealed record OutOf(int HowMany, int Of) : FactNumber;
@@ -57,7 +69,13 @@ public sealed record HolderView(PersonView Who, FactNumber? Number);
 /// <param name="Facts">The left column.</param>
 /// <param name="More">The right column. Empty: the people stand there alone.</param>
 /// <param name="Who">Who has it, the best first.</param>
-public sealed record TopicView(Topic Topic, Line Name, Line Kind, Line? Flavor, int? Tier, Seq<FactView> Facts, Seq<FactView> More, Seq<HolderView> Who);
+public sealed record TopicView(Topic Topic, Line Name, Line Kind, Line? Flavor, int? Tier, Seq<FactView> Facts, Seq<FactView> More, Seq<HolderView> Who)
+{
+    /// <summary>How many of it there are. None: those who have it are counted.</summary>
+    public int? Have { get; init; }
+    /// <summary>Only of a relic.</summary>
+    public Star? Star { get; init; }
+}
 
 public static class TopicsShown
 {
@@ -75,6 +93,13 @@ public static class TopicsShown
         Topic.OfMood mood => OfMood(reading, mood),
         Topic.OfBuilding building => OfBuilding(reading, building, page, coming),
         Topic.OfNeed need => OfNeed(reading, need),
+        Topic.OfUpgrade upgrade => OfUpgrade(reading, upgrade),
+        Topic.OfRelic relic => OfRelic(reading, relic),
+        Topic.OfItem item => new(item, reading.NameOf(item.Item), Line.Of("things/item"), reading.WhatItDoes(item.Item), null,
+            [new(FactSign.Gold, null, null, Line.Of("things/sells-for"), null, new FactNumber.Much(reading.SellPrice(item.Item)), Feel.Plain)], [], [])
+        {
+            Have = reading.Inventoried().Where(pile => pile.Item == item.Item).Sum(pile => pile.HowMany),
+        },
         _ => throw new ArgumentOutOfRangeException(nameof(thing), thing, "It has no popup."),
     };
 
@@ -214,6 +239,62 @@ public static class TopicsShown
         if (inside.Tiles is { } tiles) more.Add(new(FactSign.Tiles, null, null, Line.Of("things/tiles-at-work"), null, new FactNumber.OutOf(tiles.Tiles.Count(tile => tile.State is TileState.Worked or TileState.Comes), tiles.Tiles.Count), Feel.Plain));
         foreach (Need need in reading.Defs<Need>().Where(need => reading.BuildingFor(need.Key) == of.Building)) more.Add(new(null, new Topic.OfNeed(need.Key), null, reading.NameOf(need.Key), Line.Of("things/its-need"), null, Feel.Plain));
         return new(of, inside.Name, Line.Of("things/building"), inside.About, stands.Tier, makes.ToSeq(), more.ToSeq(), inside.Seats.Select(seat => seat.Who).OfType<PersonView>().Select(who => new HolderView(who, null)).ToSeq());
+    }
+
+    private static TopicView OfUpgrade(Reading reading, Topic.OfUpgrade of)
+    {
+        UpgradeKind kind = reading.Def(of.Upgrade);
+        bool isBought = reading.HasUpgrade(of.Upgrade);
+        List<FactView> facts = [];
+        if (kind.Good is { } good)
+            facts.Add(new(null, null, good, reading.NameOf(good), kind.IsToggle ? Line.Of("things/uses-it") : Line.Of("things/lets-make"), null, Feel.Plain));
+        // Not bought yet, it says what the weakest step gives.
+        if (kind.Group == UpgradeGroup.WorkToggle)
+        {
+            int step = reading.Upgrade(of.Upgrade)?.Toggle?.Step ?? kind.Tier;
+            facts.Add(new(FactSign.Effectiveness, null, null, Line.Of("things/effectiveness"), null, new FactNumber.ByShare(reading.The<WorkNumbers>().Toggles.Single(one => one.Step == step).Gives), Feel.Good));
+        }
+        foreach (NeedItem item in reading.Defs<NeedItem>().Where(item => item.Upgrade == of.Upgrade))
+        {
+            Standing whose = reading.Def(item.Need).Whose;
+            facts.Add(new(whose == Standing.Merc ? FactSign.Morale : FactSign.Terror, null, null, whose == Standing.Merc ? Line.Of("people/morale") : Line.Of("people/terror"), Line.Of("things/for-each"),
+                new FactNumber.Change(reading.The<NeedNumbers>().Of(whose).Points), Feel.Good));
+            facts.Add(new(null, new Topic.OfNeed(item.Need), null, reading.NameOf(item.Need), Line.Of("things/its-need"), null, Feel.Plain));
+        }
+        facts.Add(Building(reading, kind.Building, null, null));
+        UpgradeView? forSale = isBought || reading.Standing(kind.Building) is null ? null
+            : reading.UpgradesView(kind.Building).Tiers.SelectMany(tier => tier.Upgrades).FirstOrDefault(one => one.Kind == of.Upgrade && one.State != UpgradeState.Bought);
+        Line its = isBought ? Line.Of(reading.Upgrade(of.Upgrade)?.Toggle is { IsOn: false } ? "things/upgrade-off" : "things/upgrade") : Line.Of("things/not-bought", ("tier", Amount.Of(kind.Tier)));
+        return new(of, reading.UpgradeName(of.Upgrade), its, null, null, facts.ToSeq(), (forSale?.Price ?? []).Select(price => Price(reading, price)).ToSeq(), []);
+    }
+
+    private static FactView Price(Reading reading, PriceView price)
+    {
+        Key<Good>? good = reading.GoodOf(price.What)?.Key;
+        FactSign? sign = good is not null ? null : price.What == Holdings.Prestige ? FactSign.Prestige : FactSign.Gold;
+        return new(sign, null, good, price.Name, Line.Of("things/its-price", ("have", price.Has)), new FactNumber.Much(price.HowMuch), price.IsShort ? Feel.Bad : Feel.Plain);
+    }
+
+    private static TopicView OfRelic(Reading reading, Topic.OfRelic of)
+    {
+        RelicCardView card = reading.RelicCard(reading.Relic(of.Relic), null);
+        return new(of, card.Name, Line.Of($"relics/relics/{card.Thing}/kind"), Line.Of($"relics/relics/{card.Thing}/story"), null, card.Effects.Select(Effect).ToSeq(), [], card.Holder is { } holder ? [new(holder, null)] : [])
+        {
+            Star = card.Star,
+        };
+
+        FactView Effect(EffectView effect)
+        {
+            FactNumber number = effect.Plus == Amount.Zero ? new FactNumber.ByShare(effect.Share) : new FactNumber.Fine(effect.Plus);
+            Topic? opens = effect.What.Of switch
+            {
+                NumberOf.Skill => new Topic.OfSkill(new(effect.What.Key)),
+                NumberOf.Attribute => new Topic.OfAttribute(new(effect.What.Key)),
+                NumberOf.Building => new Topic.OfBuilding(new(effect.What.Key)),
+                _ => null,
+            };
+            return new(null, opens, null, effect.Name, null, number, Feel.Good) { Changes = opens is null ? effect.What : null };
+        }
     }
 
     // ---- one line each

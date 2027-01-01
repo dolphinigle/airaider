@@ -28,6 +28,8 @@ public sealed class TopicsTests
             .. now.Defs<MoodKind>().Select(mood => new Topic.OfMood(mood.Key, null)),
             .. now.Defs<BuildingKind>().Select(building => new Topic.OfBuilding(building.Key)),
             .. now.Defs<Need>().Select(need => new Topic.OfNeed(need.Key)),
+            .. now.Defs<UpgradeKind>().Select(upgrade => new Topic.OfUpgrade(upgrade.Key)),
+            .. now.Defs<Misfits.Items.ItemKind>().Where(item => item.Stars.Count == 0 && item.NamesSkill == Misfits.Items.NamesSkill.Never).Select(item => new Topic.OfItem(new(item.Key))),
         ];
         FortPageView page = now.FortPageView(null);
         Assert.All(all, topic => Assert.Equal(topic, now.TopicView(topic, page, null).Topic));

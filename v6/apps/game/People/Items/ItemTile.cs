@@ -27,10 +27,12 @@ internal static class ItemLook
     };
 
     /// <summary>Each star has a drawing of its own.</summary>
-    public static string SignOf(ItemView item)
+    public static string SignOf(ItemView item) => SignOf(item.Kind, item.Star);
+
+    public static string SignOf(string kind, Star? stars)
     {
-        string name = Files.GetValueOrDefault(item.Kind, item.Kind);
-        return item.Star is { } star ? $"items/{name}-{star.Whole}{(star.IsHalf ? "-5" : "")}" : "prizes-and-items/" + name;
+        string name = Files.GetValueOrDefault(kind, kind);
+        return stars is { } star ? $"items/{name}-{star.Whole}{(star.IsHalf ? "-5" : "")}" : "prizes-and-items/" + name;
     }
 
     /// <summary>The colour of its rarity. What is a little rarer is stitched with the colour of the next.</summary>
