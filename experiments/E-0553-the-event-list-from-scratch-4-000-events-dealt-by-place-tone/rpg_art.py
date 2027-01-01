@@ -18,11 +18,12 @@ R.G.rows = rows
 # table/rpg/moments.json: ID -> [the moment, in one or two sentences; how many of the story's sentences the prompt keeps]. The planner gets it too.
 MO = json.load(open('table/rpg/moments.json')) if os.path.exists('table/rpg/moments.json') else {}
 old_scene = R.G.scene; R.G.scene = lambda: {**old_scene(), **{i: m[0] for i, m in MO.items()}}
+GROWN = ' Everybody is visibly a mature, fully grown adult: the people in front are in their thirties or older, with grown-up faces, strong cheekbones and adult proportions.'
 def moments(SET, ids):
     for i in ids:
         if i not in MO: continue
         f = f'raw/gentle/prompts/{i}.txt'; t = open(f).read(); m, n = MO[i]; names = next(json.loads(l) for l in open(glob.glob(f'{R.D}{SET}/set.jsonl')[0]) if json.loads(l)['id'] == i).get('names') or {}; m = re.sub(r'\{([AB])\}', lambda k: names[k[1]], m); a = t.index('The event: '); b = t.index('\n', a); q = t[a:b].split('". ', 1); st = re.split(r'(?<=[.!?]) ', q[1])
-        t = t[:a] + q[0] + '". ' + ' '.join(st[:n]) + '\n\nThe moment shown, happening right now: ' + m + t[b:]; open(f, 'w').write(t)
+        t = t[:a] + q[0] + '". ' + ' '.join(st[:n]) + '\n\nThe moment shown, happening right now: ' + m + GROWN + t[b:]; open(f, 'w').write(t)
 ASK = """You write, for an illustrator, the ONE moment that each event card of a fantasy mercenary game shows. The picture shows the thing that the story is about WHILE IT HAPPENS, never what came after: a man who drank a strength potion is drawn mid-gulp, his shirt tearing on him right now.
 For each card: two to four plain sentences, 35 to 75 words. Say what {A} (and {B}) does at this very second with the hands and the body, what the face shows, the one or two objects that make the story clear at a glance, and what the one or two other people do. Somebody who sees only the picture should guess the story.
 - Only what the card says or plainly needs. Keep {A} and {B} as they are. Do not say which people or race they are, their hair or their build: somebody else casts them. The sexes as the card gives them (version 1 only men, 2 only women).
@@ -48,11 +49,11 @@ def prompts(s, *ids):
     if not os.path.exists(f'{R.D}{s}/read.json'): R.G.plan(s, *ids)
     json.dump(R.G.rows(list(ids)), open(f'{R.D}{s}/in.json', 'w'), ensure_ascii=False)  # the story as it is now
     R.G.prompts(s, PT, WORDS); moments(s, ids)
-def draw(s, lanes='4'):
+def draw(s, lanes='4', *only):
     P, O = os.path.abspath('raw/gentle/prompts'), os.path.abspath('raw/gentle/pics')
     def one(i):
         if os.path.exists(f'{O}/{i}.png'): return
         if subprocess.run(['node', '../../tools/art-gate.mjs', f'{R.D}{s}', i]).returncode: return
         print(subprocess.run(['./draw.sh', i], env={**os.environ, 'P': P, 'O': O}, capture_output=True, text=True).stdout.strip()[:400], flush=True)
-    with ThreadPoolExecutor(int(lanes)) as ex: list(ex.map(one, json.load(open(f'{R.D}{s}/ids.json'))))
+    with ThreadPoolExecutor(int(lanes)) as ex: list(ex.map(one, [i for i in json.load(open(f'{R.D}{s}/ids.json')) if not only or i in only]))
 if __name__ == '__main__': globals()[sys.argv[1]](*sys.argv[2:])
