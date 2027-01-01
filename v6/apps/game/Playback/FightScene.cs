@@ -1,3 +1,4 @@
+using Godot;
 using Misfits.Core;
 using Misfits.Fight;
 using Misfits.Game.Battle;
@@ -15,17 +16,75 @@ internal sealed partial class FightScene : StopScene
     private readonly double _begins;
 
     /// <param name="won">The last foe of the quest has fallen.</param>
-    public FightScene(PlayTools tools, FightStop stop, Action won) : base(tools, stop, [.. stop.Foes.Select(foe => $"enemies/{foe.Drawn.Name}")])
+    public FightScene(PlayTools tools, FightStop stop, Action won) : base(tools, stop, [.. stop.Foes.Select(foe => StageFoe.Of(foe.Drawn, foe.Rank))])
     {
         FightSounds? sounds = tools.Heard is { } heard ? new(heard, Stage, Sounding(tools, stop)) : null;
+        FoeView? boss = stop.Foes.FirstOrDefault(foe => foe.Rank == Rank.Boss);
+        string? name = boss is null ? null : tools.Words.NameOf(boss, tools.Kit.Book) ?? tools.Kit.Book.Say(tools.Show.Foes);
+        if (boss is not null) Appears(new(tools.Kit, boss, name!, tools.Show.Foes, tools.Show.Mods), () => sounds?.Open());
         (_record, _begins) = (stop.Record, At);
-        Time.At(_begins, () => sounds?.Open());
-        _fight = new(tools.Kit, Stage, stop.Record, [.. stop.Foes.Select(foe => foe.Struck)], Time, At, sounds);
+        if (boss is null) Time.At(_begins, () => sounds?.Open());
+        FightCast cast = new([.. tools.Show.Squad.Select((goer, place) => new HeroLook(tools.Squad[place], goer.Name, tools.Kit.Book.Say(goer.MoveName), RarityRim.Light(Math.Clamp((goer.Star.Halves + 1) / 2, 1, 5))))], name);
+        _fight = new(tools.Kit, Stage, stop.Record, [.. stop.Foes.Select(foe => foe.Struck)], Time, At, sounds, cast, tools.Sharpness) { HasBars = false };
+        Time.At(_begins, () => _fight.HasBars = true);
+        _fight.Shows += shown =>
+        {
+            tools.Tally.Take(shown, _fight.Vitals);
+            tools.Log.Take(stop, shown);
+            if (shown is { Part: ShownPart.Lands, Blow: ModBroken { IsGone: true } broken } && tools.Show.Mods.FirstOrDefault(mod => mod.Mod == broken.Mod) is { } gone) Breaks(new(tools.Kit, gone));
+        };
         At = _fight.Ends;
         if (stop is { IsLast: true, Record.Outcome: Outcome.Won }) Time.At(At, won);
+        if (stop.Record.IsWon && Places.Where(CanMove).ToArray() is { Length: > 0 } standing)
+        {
+            const double Long = 1.5;
+            Motes motes = new([.. stop.Foes.Select((_, foe) => Stage[new(Side.Foes, foe)].Home)], [.. standing.Select(place => Ours(place).Home - new Vector2(0, 220))]);
+            Time.Over(At, Long, share => motes.Goes = share);
+            Time.At(At, () => Front.AddChild(motes));
+            Time.At(At + Long, motes.QueueFree);
+            At += .6;
+        }
         if (stop.Gold > Amount.Zero && Places.Where(CanMove).ToArray() is [var first, ..])
+        {
+            Time.At(At, () => tools.Tally.Finds(stop.Gold));
             Gain(first, new(tools.Kit, "company-numbers/gold", Numbers.Change(stop.Gold)), "gold-few");
+        }
         GoOn();
+    }
+
+    private void Breaks(BrokenMod mod)
+    {
+        Front.AddChild(mod);
+        Time.Over(Time.Now, 1.8, share =>
+        {
+            mod.Goes = share;
+            if (share >= 1) mod.QueueFree();
+        });
+    }
+
+    /// <summary>The boss is shown alone for as long as it takes to read what he can do.</summary>
+    private void Appears(BossAppears boss, Action sounds)
+    {
+        const double Long = 5.2, Comes = .45, Goes = .25;
+        double begins = At;
+        boss.In = 0;
+        Front.AddChild(boss);
+        Time.At(begins, () =>
+        {
+            sounds();
+            Stage.Veil.Look = VeilLook.Night;
+            Stage.Veiled([]);
+        });
+        Time.Over(begins, Comes, share => Stage.Veil.In = boss.In = share);
+        Time.Over(begins, Long, share => boss.TimeLeft = 1 - share);
+        Time.Step(begins, begins + Long);
+        Time.Over(begins + Long, Goes, share =>
+        {
+            Stage.Veil.In = 1 - share;
+            boss.Modulate = new(1, 1, 1, 1 - share);
+            if (share >= 1) boss.QueueFree();
+        });
+        At = begins + Long + Goes;
     }
 
     public override bool IsFighting => Time.Now >= _begins && Time.Now < _fight.Ends;

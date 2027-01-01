@@ -7,6 +7,11 @@ namespace Misfits.Quests;
 /// <param name="Squad">For whom.</param>
 public sealed record QuestChance(Share Won, Share Hurt, Seq<Goer> Squad);
 
+/// <summary>A squad somewhere on its quest.</summary>
+/// <param name="Walk">In a fight with what each of them has left at this moment: nothing, if they are down.</param>
+/// <param name="FoesLeft">In a fight what each foe has left of its HP. None: they stand at the next room's door.</param>
+public sealed record Midway(Walk Walk, Seq<Share>? FoesLeft = null);
+
 /// <summary>How a quest will probably go. It is found by trying, so it is only asked for beside the game.</summary>
 public static class Chances
 {
@@ -18,10 +23,15 @@ public static class Chances
     public static readonly Derived<(Id<Quest> Quest, Seq<Goer> Squad), QuestChance?> OfSquad = Derived.Estimate<(Id<Quest> Quest, Seq<Goer> Squad), QuestChance?>("chances of squads", (reading, dice, of) =>
         reading.Quest(of.Quest) is { } quest && of.Squad.Count > 0 ? Find(reading, dice, quest, of.Squad) : null);
 
-    private static QuestChance Find(Reading reading, DiceBox dice, Quest quest, Seq<Goer> squad)
+    /// <summary>How a quest will end for a squad that is on it, as it stands now.</summary>
+    public static readonly Derived<Midway, Share> OnTheWay = Derived.Estimate<Midway, Share>("chances on the way", (reading, dice, now) =>
+        now.Walk.End is { } end ? end == WalkEnd.Won ? Share.All : Share.None : Find(reading, dice, new Attempt(reading, now.Walk, now.FoesLeft), now.Walk.Quest, []).Won);
+
+    private static QuestChance Find(Reading reading, DiceBox dice, Quest quest, Seq<Goer> squad) => Find(reading, dice, new Attempt(reading, quest, squad), quest, squad);
+
+    private static QuestChance Find(Reading reading, DiceBox dice, Attempt attempt, Quest quest, Seq<Goer> squad)
     {
         TryingNumbers numbers = reading.The<QuestNumbers>().Trying;
-        Attempt attempt = new(reading, quest, squad);
         // Most quests are clear, and one walk without luck tells.
         Went hard = attempt.OnAverage(numbers.Safe);
         if (hard is { Walk.IsWon: true, FellIn: null }) return new(attempt.Gates.ToShare(), HurtAtChecks(quest, attempt.Checks, surely: null), squad);

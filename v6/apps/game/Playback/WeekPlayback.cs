@@ -1,9 +1,9 @@
 using Misfits.Content;
 using Misfits.Core;
-using Misfits.Game.Fort;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Layers;
 using Misfits.Game.Screens;
+using Misfits.Quests;
 using Misfits.Session;
 using Misfits.Views;
 
@@ -14,6 +14,7 @@ internal sealed class WeekPlayback(KitTools kit, OpenThings open, PeopleWords pe
 {
     private const string Speed = "playback/speed", Auto = "playback/auto";
     private readonly QuestWords _quests = new(ContentHere.Folder, "en");
+    private readonly EnemyWords _enemies = new(ContentHere.Folder, "en");
     private (QuestShow Show, Task<ShowWords> Words)? _coming;
     private bool _isOver;
 
@@ -27,7 +28,7 @@ internal sealed class WeekPlayback(KitTools kit, OpenThings open, PeopleWords pe
     public bool IsOver(GameSession game, Seq<Fact> facts)
     {
         if (IsOpen) return false;
-        if (!_isOver && _coming is null && game.Reading.QuestShow(game.WeekReading, facts) is { } show) _coming = (show, ShowWords.Of(show, game.Reading, people, _quests));
+        if (!_isOver && _coming is null && game.Reading.QuestShow(game.WeekReading, facts) is { } show) _coming = (show, ShowWords.Of(show, game.Reading, people, _quests, _enemies));
         if (!_isOver && _coming is var (watched, words))
         {
             if (!words.IsCompleted) return false;
@@ -48,7 +49,7 @@ internal sealed class WeekPlayback(KitTools kit, OpenThings open, PeopleWords pe
         IsOpen = true;
         Pace pace = new() { Speed = game.Desk.Get(Speed, Pace.Speeds[0]), IsAuto = game.Desk.Get(Auto, otherwise: true) };
         Reading before = game.Reading;
-        QuestPlayer player = new(new(kit, show, before.FortView(), words, new Figures(kit.Tables), Sounds?.Heard, Sharpness: 1), skill => before.NameOf(skill), pace, Sounds, () =>
+        QuestPlayer player = new(PlayTools.Of(kit, show, before.FortView(), words, Sounds?.Heard, now => game.Ask(Chances.OnTheWay, now) is { IsKnown: true } known ? known.Last : null), skill => before.NameOf(skill), pace, Sounds, () =>
         {
             game.Desk.Set(Speed, pace.Speed);
             game.Desk.Set(Auto, pace.IsAuto);

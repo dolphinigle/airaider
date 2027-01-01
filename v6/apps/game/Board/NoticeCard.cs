@@ -131,7 +131,7 @@ internal sealed partial class NoticeCard : Pressable
         foreach ((int number, ConditionOnNotice on) in notice.Conditions.AsEnumerable().Index())
         {
             Plate plate = new(Colours.Plate) { Position = new(Edge + 7 + number * 48, PictureTop + PictureHigh - 50), Size = new(43, 43) };
-            plate.AddChild(new Icon(Kit, "quest-conditions/" + on.What, on.About) { CustomMinimumSize = Vector2.Zero, Position = new(4, 4), Size = new(35, 35) });
+            plate.AddChild(new Icon(Kit, People.Signs.Of(on.What), on.About) { CustomMinimumSize = Vector2.Zero, Position = new(4, 4), Size = new(35, 35) });
             _inside.AddChild(plate);
         }
     }

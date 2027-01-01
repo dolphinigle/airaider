@@ -21,6 +21,7 @@ internal sealed class Director
 
     private readonly BattleStage _stage;
     private readonly IReadOnlyList<string> _madeOf;
+    private readonly Moments? _moments;
     private readonly Timeline _time;
     private readonly FightClock _clock = new();
     private readonly HashSet<Who> _down = [];
@@ -28,9 +29,9 @@ internal sealed class Director
 
     /// <param name="madeOf">What each foe is made of: that flies off when it is struck.</param>
     /// <param name="begins">When on this timeline.</param>
-    public Director(BattleStage stage, BattleRecord record, IReadOnlyList<string> madeOf, Timeline time, double begins)
+    public Director(BattleStage stage, BattleRecord record, IReadOnlyList<string> madeOf, Timeline time, double begins, Moments? moments = null)
     {
-        (_stage, _madeOf, _time, _next) = (stage, madeOf, time, begins + First);
+        (_stage, _madeOf, _time, _next, _moments) = (stage, madeOf, time, begins + First, moments);
         _clock.Mark(begins, Time.Start);
         foreach (Blow blow in record.Blows) Take(blow);
         _clock.Mark(_next, record.Length);
@@ -72,7 +73,9 @@ internal sealed class Director
         Element element = Element.Of(acted.Element?.Name);
         Sheet.Blow way = by.Marks.Attack ?? new("strike", null, null);
         bool isShot = FromAfar.Contains(way.Way), isGreat = acted.Struck.Any(one => one.Force == Force.Big);
-        float held = isGreat ? HeldGreat : acted.Struck.Any(one => one.Force == Force.Medium) ? HeldMedium : HeldSmall;
+        bool isKill = _moments?.IsKillOfBoss(acted) == true, isFall = _moments is not null && Moments.FellsOneOfOurs(acted);
+        float held = isKill ? Moments.Kills : isFall ? Moments.Falls : isGreat ? HeldGreat : acted.Struck.Any(one => one.Force == Force.Medium) ? HeldMedium : HeldSmall;
+        _next += _moments?.Announce(acted, _next) ?? 0;
         Actor first = _stage[struck[0]];
         double begins = _next, strikes = begins + WindUp, lands = strikes + (isShot ? FlightOf(way, by, first) : Strikes * .6f);
 
@@ -100,7 +103,9 @@ internal sealed class Director
             Tell(lands + number * AfterEach, ShownPart.Lands, acted, number);
         }
         double after = lands + (struck.Length - 1) * AfterEach + held;
-        if (acted.IsCritical && isGreat) Critical(first, element, lands, held);
+        if (acted.IsCritical && isGreat || isKill) Critical(first, element, lands, isKill ? Moments.Red : held);
+        if (isKill) _moments!.KillingBlow(acted.By, acted.Struck.First(one => one.IsKill).Who, lands);
+        else if (isFall) _moments!.GoesDown(acted.By, acted.Struck.First(one => one.IsKill && one.Who.Side == Side.Squad).Who, lands);
         _time.Over(after, Back, share =>
         {
             if (share > .25f && by.Pose != "idle" && !_down.Contains(acted.By)) by.Take("idle");
@@ -180,6 +185,7 @@ internal sealed class Director
             if (element.Stays is { } stays && struck.Force != Force.Small) OnBody(struck.Who, new(stays, default, 0) { For = .8f });
         });
         _time.Over(lands, struck.Force == Force.Big ? .14 : .07, share => one.White = share < 1 ? .65f : 0);
+        _time.Over(lands, .55, share => one.Surround.Ring = 1 - share);
         float leans = (struck.Force == Force.Big ? .2f : struck.Force == Force.Medium ? .09f : .03f) * away;
         _time.Over(lands, .16, share => Throw(Ease(share)));
         _time.Over(lands + held + .12, .3, share =>

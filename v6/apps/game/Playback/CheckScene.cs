@@ -1,10 +1,8 @@
-using System.Diagnostics;
 using Godot;
 using Misfits.Core;
 using Misfits.Game.Battle;
 using Misfits.Game.Fort;
 using Misfits.Game.Kit;
-using Misfits.Game.Kit.Pieces;
 using Misfits.Game.People;
 using Misfits.Game.Sound;
 using Misfits.Quests;
@@ -27,10 +25,10 @@ internal sealed partial class CheckScene : StopScene
         (_stop, _by) = (stop, tools.PlaceOf(stop.By));
         if (stop.Curio is { } picture) Stage.AddBehind(_curio = new(tools.Kit, picture, stop.About!.Is, stop.Prize is not null, tools.Sharpness));
         if (stop.About?.Sounds.Waits is { } waits) Time.At(0, () => _waits = tools.Heard?.Run(waits, Hearing.Beside));
-        CheckBand band = new(tools.Kit, tools.Show.Squad[_by], stop, skill);
-        LootCard? prize = stop.Prize is { } loot ? new(tools.Kit, loot, LootCard.Small) : null;
-        Control stake = prize ?? (Control)new HazardCard(tools.Kit, stop.Hazard!.Value);
-        Step(band, stake);
+        LootTile? prize = stop.Prize is { } loot ? new(tools.Kit, loot) { Stands = PrizeStands.Won } : null;
+        HazardTile? danger = stop.Hazard is { } hazard ? new(tools.Kit, hazard) : null;
+        CheckBand band = new(tools.Kit, tools.Show.Squad[_by], stop, skill, prize ?? (Control)danger!);
+        Step(band);
 
         Actor by = Ours(_by);
         float to = Math.Min(FarthestAlong, (_curio?.Left ?? FarthestAlong) - Beside) - by.Home.X;
@@ -47,20 +45,26 @@ internal sealed partial class CheckScene : StopScene
             band.Ends(stop.IsPassed);
             tools.Heard?.At(stop.IsPassed ? "check-passed" : "check-failed");
             by.Take(stop.IsPassed ? "celebrate" : stop.Hazard is null ? "sad" : "surprised");
-            prize?.IsLost = !stop.IsPassed;
+            tools.Log.Tried(tools.Show.Squad[_by].Name, skill, stop.IsPassed);
+            if (!stop.IsPassed) prize?.Stands = PrizeStands.Lost;
+            danger?.Happens = !stop.IsPassed;
+            tools.Tally.Decides(stop.IsPassed);
+            if (stop is { IsPassed: true, Prize: { Kind: LootKind.Gold, HowMuch: { } gold } }) tools.Tally.Finds(gold);
         });
         Time.At(At + Answers, Answer);
         if (stop.IsPassed && _curio is { } changes) Time.Over(At + Answers, .4, share => changes.Done = share);
         At += Answers;
         if (stop.Xp is { } xp) Gain(_by, new(tools.Kit, "company-numbers/experience", $"{Numbers.Change(xp)} {tools.Kit.Book.Say(Line.Of("playback/xp"))}"), "xp-counts");
         foreach (int place in Places) if (stop.HpAfter[place] - stop.Hp[place] is var change && change != Amount.Zero)
+        {
+            Time.At(At, () => tools.Tally.Has(place, stop.HpAfter[place]));
             Gain(place, new(tools.Kit, "company-numbers/hp", Numbers.Change(change), isBad: change < Amount.Zero), change < Amount.Zero ? "wounded" : "healed");
+        }
         Time.Step(At, At + Shown);
         At += Shown;
         Time.At(At, () =>
         {
             band.QueueFree();
-            stake.QueueFree();
             by.Take("idle");
         });
         WalkOne(by, to, 0, Goes, At);
@@ -70,17 +74,15 @@ internal sealed partial class CheckScene : StopScene
 
     public override void _ExitTree() => _waits?.End();
 
-    private void Step(Control band, Control stake)
+    private void Step(Control band)
     {
         Time.At(At, () =>
         {
             Tools.Heard?.At("check-begins");
             Tools.Heard?.Say(Tools.Show.Squad[_by].Voice?.Name, "leave-it-to-me");
             Front.AddChild(band);
-            Front.AddChild(stake);
-            stake.Position = new(band.Position.X + band.Size.X + 26, band.Position.Y - 10);
         });
-        Time.Over(At, Comes, share => (band.Modulate, stake.Modulate) = (new(1, 1, 1, share), new(1, 1, 1, share)));
+        Time.Over(At, Comes, share => band.Modulate = new(1, 1, 1, share));
     }
 
     /// <summary>What they do there, stroke by stroke, and what is heard of it.</summary>
@@ -152,36 +154,5 @@ internal sealed partial class CheckScene : StopScene
         if (about.Voice is not { } voice) return;
         string how = !_stop.IsPassed || _stop.Prize?.Kind == LootKind.Captive ? "grumble" : _stop.Hazard is null ? "glad" : "calmed";
         Tools.Heard?.Say($"curio-{voice.Manner.ToString().ToLowerInvariant()}-{(voice.Gender == Units.Gender.Man ? "him" : "her")}", how, cutsIn: true);
-    }
-
-    /// <summary>What happens to them, or doesn't.</summary>
-    private sealed partial class HazardCard : Control
-    {
-        public HazardCard(KitTools kit, Holds hazard)
-        {
-            (Size, MouseFilter) = (LootCard.Small, MouseFilterEnum.Ignore);
-            (string sign, Line says) = LooksOf(hazard);
-            AddChild(new Icon(kit, "quest-and-route/" + sign, null) { CustomMinimumSize = Vector2.Zero, Position = new(36, 18), Size = new(78, 78) });
-            AddChild(new Words(kit, says, TextSize.Small, Weight.Bold) { Ink = Colours.OnDark, Align = HorizontalAlignment.Center, Wraps = true, Position = new(8, 102), Size = new(Size.X - 16, 78) });
-        }
-
-        public override void _Draw()
-        {
-            StyleBoxFlat plate = new() { BgColor = Colours.Shade, BorderColor = Colours.OutOnDark, AntiAliasing = true };
-            plate.SetBorderWidthAll(3);
-            plate.SetCornerRadiusAll(14);
-            DrawStyleBox(plate, new(Vector2.Zero, Size));
-        }
-
-        private static (string Sign, Line Says) LooksOf(Holds hazard) => hazard switch
-        {
-            Holds.Healing => ("heals", Line.Of("playback/hazard/healing")),
-            Holds.Strength => ("item-that-helps-here", Line.Of("playback/hazard/strength")),
-            Holds.Gate => ("opens-the-way", Line.Of("playback/hazard/gate")),
-            Holds.Wound => ("injury-chance", Line.Of("playback/hazard/wound")),
-            Holds.Hurt => ("wounds", Line.Of("playback/hazard/hurt")),
-            Holds.Weakness => ("wounds", Line.Of("playback/hazard/weakness")),
-            _ => throw new UnreachableException($"Nobody says what {hazard} looks like."),
-        };
     }
 }

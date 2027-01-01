@@ -22,28 +22,47 @@ public static class QuestShown
         Talk talk = after.TalkNow();
         if (talk.Quest != left.Quest.Id) talk = Talk.None;
         Place place = before.Def(left.Quest.Place);
-        return new(left.Quest, before.CalledOf(left.Quest), before.NameOf(place.Key), place.Picture, place.Enemy, left.Squad.Select(walker => Goer(before, walker)).ToSeq(),
+        return new(left.Quest, before.CalledOf(left.Quest), before.NameOf(place.Key), place.Picture, place.Enemy, left.Squad.Select(walker => Goer(before, walker, before.Def(place.Enemy))).ToSeq(),
             [.. talk.Lines.Where(line => line.When is SaidWhen.ToEnvoy or SaidWhen.Shout or SaidWhen.Leaving)],
             new Stops(before, left, ended.Walk, place, talk, facts).All(),
             new(ended.Walk.End!.Value, ended.Gold, ended.Walk.Loot.Select(loot => LootView.Of(before, loot)).ToSeq(), Learned(before, after, left, facts).ToSeq(), talk.SaidAt(SaidWhen.Home)))
         {
             Envoy = left.Quest.Client is { } client ? Envoy(before, client, left.Quest.Telling) : null,
             Kind = place.Kind.Name,
+            Route = left.Quest.Rooms.Select(room => QuestBoards.Stop(before, room)).ToSeq(),
+            Prizes = left.Quest.Rooms.Index().SelectMany(room => Prizes(before, room.Item).Select(loot => new PrizeView(room.Index, loot))).ToSeq(),
+            Mods = left.Quest.Mods.Select(mod => Mod(before, mod)).ToSeq(),
+            Conditions = left.Quest.Conditions.Select(on => QuestBoards.Condition(before, on)).ToSeq(),
+            Walks = before.Retrace(left, facts),
+            Foes = before.NameOf(place.Enemy),
         };
     }
+
+    private static IEnumerable<LootView> Prizes(Reading reading, QuestRoom room) =>
+        (room switch { PrizeRoom prize => [prize.Prize], TreasureRoom treasure => treasure.Loot, _ => Seq<Finds.Loot>.Empty }).Select(loot => LootView.Of(reading, loot)).Where(loot => loot.Kind != LootKind.Gold);
 
     private static EnvoyView? Envoy(Reading reading, Client client, int telling)
     {
         if (reading.Defs<Faction>().FirstOrDefault(one => one.Country == client.Country) is not { } faction) return null;
         Envoy[] all = [.. reading.Defs<Envoy>().Where(one => one.Faction == faction.Key && one.Gender == client.Envoy)];
-        return new(all[telling % all.Length].Key.Name, reading.NameOf(faction.Key), faction.Cloth, $"envoy-{faction.Key}-{(client.Envoy == Gender.Man ? "him" : "her")}");
+        return new(all[telling % all.Length].Key.Name, reading.NameOf(faction.Key), faction.Cloth, $"envoy-{faction.Key}-{(client.Envoy == Gender.Man ? "him" : "her")}") { Faction = faction.Key };
     }
 
-    private static GoerView Goer(Reading reading, Walker walker)
+    private static GoerView Goer(Reading reading, Walker walker, EnemyKind against)
     {
         Unit unit = reading.Unit(walker.Unit);
-        return new(unit.Id, unit.Name.Given, unit.Look, unit.Voice, walker.Item, walker.Hp, reading.FighterOf(walker.Unit, walker.Item).MaxHp, AttackHeard.Of(reading, reading.SoundsOf(walker.Unit).Attack));
+        Fighter fighter = reading.FighterOf(walker.Unit, walker.Item);
+        return new(unit.Id, unit.Name.Given, unit.Look, unit.Voice, walker.Item, walker.Hp, fighter.MaxHp, AttackHeard.Of(reading, reading.SoundsOf(walker.Unit).Attack))
+        {
+            Star = reading.StarOf(walker.Unit),
+            MoveName = reading.NameOf(fighter.Move),
+            Wounds = walker.Wounds.Count,
+            Strikes = new(fighter.Element, reading.NameOf(fighter.Element)),
+            Match = fighter.Element == against.WeakTo ? Match.Weak : fighter.Element == against.Resists ? Match.Resisted : Match.Usual,
+        };
     }
+
+    private static ModView Mod(Reading reading, Key<FoeMod> mod, Star? star = null) => new(mod, reading.NameOf(mod), reading.AboutMod(mod), star);
 
     private static IEnumerable<LearnedView> Learned(Reading before, Reading after, SquadLeft left, Seq<Fact> facts)
     {
@@ -109,7 +128,14 @@ public static class QuestShown
         private FoeView Foe(Foe foe)
         {
             Enemy drawn = reading.Def(foe.Drawn ?? throw new UnreachableException("A foe on a quest has a picture."));
-            return new(drawn.Key, foe.Rank, AttackHeard.Of(reading, drawn.Sounds.Attack), drawn.Sounds.Struck, drawn.Sounds.Under, $"{drawn.Sounds.Cry ?? (drawn.Sex == Gender.Woman ? "woman" : "man")}");
+            return new(drawn.Key, foe.Rank, AttackHeard.Of(reading, drawn.Sounds.Attack), drawn.Sounds.Struck, drawn.Sounds.Under, $"{drawn.Sounds.Cry ?? (drawn.Sex == Gender.Woman ? "woman" : "man")}")
+            {
+                Naming = foe.Naming,
+                Move = foe.Move,
+                MoveName = reading.NameOf(foe.Move),
+                AboutMove = reading.AboutMove(foe.Move),
+                Mods = foe.Starred.Select(one => Mod(reading, one.Mod, one.Star)).ToSeq(),
+            };
         }
 
         private CheckStop Check(CheckDone check)
@@ -125,6 +151,8 @@ public static class QuestShown
             return new(tried.Room, Where(room), Said(SaidWhen.BeforeRoom, tried.Room), Said(SaidWhen.AfterRoom, tried.Room), _hp, tried.HpAfter,
                 curio is null ? null : $"{place.Picture}-{room.Curio}", curio is null ? null : new(curio.Is, curio.Sounds, VoiceOf(curio, room.Curio)), how, tried.By, tried.Skill, tried.Chance, tried.IsPassed, xp > Amount.Zero ? xp : null)
             {
+                Level = reading.WorkingLevel(tried.By, tried.Skill).Total,
+                Against = left.Quest.Level,
                 Prize = room is PrizeRoom prize ? LootView.Of(reading, prize.Prize) : null,
                 Hazard = (room as HazardRoom)?.Hazard,
             };

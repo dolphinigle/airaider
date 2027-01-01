@@ -84,7 +84,7 @@ public static class QuestBoards
             quest.Origin == Origin.AtHome ? null : place.Point, quest.Weather, quest.LastWeek - reading.Week() + 1,
             Enemy(reading, quest, place, enemy), quest.Mods.Select(mod => new Named<FoeMod>(mod, reading.NameOf(mod))).ToSeq(), quest.Rooms.Select(room => Stop(reading, room)).ToSeq(),
             quest.Rooms.OfType<FightRoom>().Aggregate(treasure?.Gold ?? Amount.Zero, (sum, fight) => sum + fight.Gold), (treasure?.Loot ?? []).Select(loot => LootView.Of(reading, loot)).ToSeq(),
-            quest.Conditions.Select(on => new ConditionOnNotice(on.What, reading.NameOf(on.What), reading.WordOf(on.What, "about"), on.Favour)).ToSeq(), Room(reading, place, quest.Rooms[0]), isPlanned ? plan.Squad.Select(goer => goer.Unit).ToSeq() : [])
+            quest.Conditions.Select(on => Condition(reading, on)).ToSeq(), Room(reading, place, quest.Rooms[0]), isPlanned ? plan.Squad.Select(goer => goer.Unit).ToSeq() : [])
         {
             Client = quest.Client is { } client && reading.Defs<Faction>().FirstOrDefault(one => one.Country == client.Country) is { } faction ? new(faction.Key, reading.NameOf(faction.Key), faction.Cloth) : null,
             IsReady = isPlanned && reading.IsSquadReady(),
@@ -103,7 +103,9 @@ public static class QuestBoards
     private static RoomOnNotice Room(Reading reading, Place place, QuestRoom room) =>
         new(room.Where.OfPlace is { } own ? $"{place.Picture}-{own}" : null, room.Where.OfFort is { } building ? (building, reading.Standing(building)?.Tier ?? 1) : null);
 
-    private static StopOnNotice Stop(Reading reading, QuestRoom room) => room switch
+    internal static ConditionOnNotice Condition(Reading reading, OnCard on) => new(on.What, reading.NameOf(on.What), reading.WordOf(on.What, "about"), on.Favour);
+
+    internal static StopOnNotice Stop(Reading reading, QuestRoom room) => room switch
     {
         FightRoom fight => new StopOnNotice.Fight(fight.Foes.Max(foe => foe.Rank), fight.Foes.Count),
         PrizeRoom prize => new StopOnNotice.Check(prize.Skill, LootView.Of(reading, prize.Prize), null),

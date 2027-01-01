@@ -11,7 +11,7 @@ namespace Misfits.Game.Battle;
 /// </summary>
 internal sealed partial class Bars : Node2D
 {
-    private const float Wide = 170, High = 15, GoldHigh = 8, Gap = 5, Edge = 2.5f, Over = 30, BossWide = 250, Highest = 196;
+    private const float Wide = 170, High = 15, GoldHigh = 8, Gap = 5, Edge = 2.5f, Over = 26, MostOver = 80, Highest = 176;
     private const double Lit = .35, Drains = .5, Flashes = .16;
     private static readonly Color Ours = new("#63c22f"), Theirs = new("#d23325"), Lost = new("#ffd23e"), Shield = new("#3f9bea"), Gold = new("#f0b73a"), White = new("#fffaf2"), Ink = new("#17100c"), Shine = new(1, 1, 1, .28f);
 
@@ -63,16 +63,17 @@ internal sealed partial class Bars : Node2D
     public override void _Draw()
     {
         foreach (Who who in _vitals.All.Keys.Order(Comparer<Who>.Create((one, other) => other.Number.CompareTo(one.Number))))
-            if (!_vitals.All[who].IsDown) Print(who, _vitals.All[who]);
+            if (!_vitals.All[who].IsDown && !_bosses.Contains(who)) Print(who, _vitals.All[who]);
     }
 
     private void Print(Who who, Vital vital)
     {
-        bool isBoss = _bosses.Contains(who);
-        float wide = isBoss ? BossWide : Wide;
+        const float wide = Wide;
         Vector2 above = _stage[who].Above;
-        Rect2 health = new(above.X - wide / 2, Math.Max(Highest, above.Y - Over - High - Gap - GoldHigh), wide, High);
-        Frame(health, isBoss ? Colours.Gilt : White);
+        // All of a side on one line, but nobody's far over their head.
+        float line = _vitals.All.Keys.Where(one => one.Side == who.Side && !_bosses.Contains(one)).Min(one => _stage[one].Above.Y);
+        Rect2 health = new(above.X - wide / 2, Math.Max(Highest, Math.Max(line, above.Y - MostOver) - Over - High - Gap - GoldHigh), wide, High);
+        Frame(health, White);
         float shield = vital.Shielded, hp = vital.Share, blue = Math.Min(hp, 1 - shield);
         Fill(health, hp, _lit[who].From, Lost);
         Fill(health, 0, hp, who.Side == Side.Squad ? Ours : Theirs);

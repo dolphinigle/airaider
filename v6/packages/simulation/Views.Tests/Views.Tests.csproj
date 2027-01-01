@@ -4,6 +4,7 @@
     <ProjectReference Include="../Captives/Captives.csproj" />
     <ProjectReference Include="../Core/Core.csproj" />
     <ProjectReference Include="../Fight/Fight.csproj" />
+    <ProjectReference Include="../Finds/Finds.csproj" />
     <ProjectReference Include="../Fort/Fort.csproj" />
     <ProjectReference Include="../Items/Items.csproj" />
     <ProjectReference Include="../Needs/Needs.csproj" />

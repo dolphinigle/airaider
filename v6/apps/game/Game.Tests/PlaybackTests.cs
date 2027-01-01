@@ -7,6 +7,7 @@ using Misfits.Game.Playback;
 using Misfits.Game.Sound;
 using Misfits.Items;
 using Misfits.Modules;
+using Misfits.Quests;
 using Misfits.TestCompany;
 using Misfits.Testing;
 using Misfits.Views;
@@ -32,6 +33,46 @@ public sealed class PlaybackTests
         Assert.Equal(show.Stops, chapters.OfType<Chapter.At>().Select(chapter => chapter.Stop));
         // The treasure lies behind the last foes, and they lie there too.
         Assert.All(chapters.OfType<Chapter.At>().Where(chapter => chapter.Stop is TreasureStop), chapter => Assert.IsType<FightStop>(chapter.Before));
+    }
+
+    /// <summary>What stands in the strip is counted blow by blow as it is seen, and at the next door it must be what the quest says.</summary>
+    [Theory]
+    [InlineData("the-captured-fort")]
+    public void TheStripCountsAsTheQuestDoes(string place)
+    {
+        TestGame game = FullFort.LeavingFor(new(place), [new("melee"), new("ranged"), new("magic")]);
+        Reading before = game.Copy().Now;
+        QuestShow show = before.QuestShow(game.Now, game.Must(new EndWeek()))!;
+        List<Midway> asked = [];
+        Tally tally = new(show, now =>
+        {
+            asked.Add(now);
+            return null;
+        });
+        foreach (StopView stop in show.Stops.AsEnumerable())
+        {
+            tally.Begins(stop.Number);
+            Assert.Equal(stop.Hp, tally.Squad.Select(one => one.Hp));
+            if (stop is not FightStop fight) continue;
+            Vitals vitals = new(fight.Record);
+            foreach (Blow blow in fight.Record.Blows)
+                for (int number = 0; number < Math.Max(1, blow switch { Acted acted => acted.Struck.Count, BombThrown bomb => bomb.Struck.Count, _ => 1 }); number++)
+                {
+                    Shown shown = new(ShownPart.Lands, blow, number);
+                    vitals.Take(shown);
+                    tally.Take(shown, vitals);
+                }
+            tally.Finds(fight.Gold);
+            tally.Ask();
+            Assert.Equal(fight.Record.Squad.Select(one => (one.Hp, one.IsDown, one.Dealt)), tally.Squad.Select(one => (one.Hp, one.IsDown, one.Dealt - Before(one, fight.Number))));
+            (int[] struck, Amount gold) = ([.. tally.Squad.Select(one => one.Struck)], tally.Gold);
+            tally.Begins(stop.Number + 1);
+            Assert.Equal((gold, tally.Squad.Select(one => one.Struck).ToSeq()), (tally.Gold, struck.ToSeq()));
+        }
+        Assert.Contains(asked, now => now.FoesLeft is not null);
+
+        Amount Before(Counted one, int stop) => show.Walks[stop].Fights.SelectMany(fight => fight.Squad).Where(fought => fought.Unit == show.Squad[IndexOf(one)].Unit).Aggregate(Amount.Zero, (sum, fought) => sum + fought.Dealt);
+        int IndexOf(Counted one) => tally.Squad.Index().First(each => ReferenceEquals(each.Item, one)).Index;
     }
 
     [Fact]

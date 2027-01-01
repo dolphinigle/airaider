@@ -24,15 +24,44 @@ public sealed record QuestShow(Quest Quest, Line Called, Line Place, string Pict
     public EnvoyView? Envoy { get; init; }
     /// <summary>What the place is, by which the victory is played: "caves".</summary>
     public required string Kind { get; init; }
+    /// <summary>The whole way, with what they never came to.</summary>
+    public required Seq<StopOnNotice> Route { get; init; }
+    /// <summary>All there is to win beside gold, in the order of the way.</summary>
+    public required Seq<PrizeView> Prizes { get; init; }
+    /// <summary>What all its foes have.</summary>
+    public required Seq<ModView> Mods { get; init; }
+    public required Seq<ConditionOnNotice> Conditions { get; init; }
+    /// <summary>How they stood at the door of each stop, and behind them how they stood at the end.</summary>
+    public required Seq<Walk> Walks { get; init; }
+    /// <summary>All this way: bandits.</summary>
+    public required Line Foes { get; init; }
 }
+
+/// <param name="Room">Where it is, from 0.</param>
+public sealed record PrizeView(int Room, LootView Loot);
+
+/// <param name="Star">None: it has none.</param>
+public sealed record ModView(Key<FoeMod> Mod, Line Name, Line About, Star? Star = null);
 
 /// <param name="Drawn">Their sheet: "western-man2".</param>
 /// <param name="Cloth">The colour of their banner.</param>
-public sealed record EnvoyView(string Drawn, Line Of, string Cloth, string Voice);
+public sealed record EnvoyView(string Drawn, Line Of, string Cloth, string Voice)
+{
+    public required Key<Factions.Faction> Faction { get; init; }
+}
 
 /// <param name="Voice">None: nobody has recorded it.</param>
 /// <param name="Hp">As they leave.</param>
-public sealed record GoerView(Id<Unit> Unit, string Name, Key<Look> Look, Key<Voice>? Voice, Key<BattleItem>? Item, Amount Hp, Amount MaxHp, AttackHeard Attack);
+public sealed record GoerView(Id<Unit> Unit, string Name, Key<Look> Look, Key<Voice>? Voice, Key<BattleItem>? Item, Amount Hp, Amount MaxHp, AttackHeard Attack)
+{
+    public Star Star { get; init; }
+    /// <summary>So many as they leave.</summary>
+    public int Wounds { get; init; }
+    /// <summary>What they strike with, and how the foes of this quest take it.</summary>
+    public required Named<DamageKind> Strikes { get; init; }
+    public Match Match { get; init; }
+    public required Line MoveName { get; init; }
+}
 
 /// <summary>What an attack sounds like, by the keys of the sound table. What isn't said is silent.</summary>
 public sealed record AttackHeard(string? Start, string? Blow, string? Touches, Seq<string> Along, Loudness Loud)
@@ -72,7 +101,16 @@ public sealed record FightStop(int Number, SettingView Where, Seq<Spoken> Before
     : StopView(Number, Where, Before, After, Hp, HpAfter);
 
 /// <param name="Cry">None: a man's or a woman's.</param>
-public sealed record FoeView(Key<Enemy> Drawn, Rank Rank, AttackHeard Attack, string Struck, string? Under, string Cry);
+public sealed record FoeView(Key<Enemy> Drawn, Rank Rank, AttackHeard Attack, string Struck, string? Under, string Cry)
+{
+    /// <summary>What it is called goes by this (EnemyWords).</summary>
+    public int Naming { get; init; }
+    public required Key<Move> Move { get; init; }
+    public required Line MoveName { get; init; }
+    public required Line AboutMove { get; init; }
+    /// <summary>Its own, beside what all of them have.</summary>
+    public Seq<ModView> Mods { get; init; } = [];
+}
 
 /// <param name="Curio">Its picture: "q108-c1-2-1". None: there is nothing to be seen.</param>
 /// <param name="How">What somebody does there, and what is heard of it.</param>
@@ -80,6 +118,9 @@ public sealed record FoeView(Key<Enemy> Drawn, Rank Rank, AttackHeard Attack, st
 public sealed record CheckStop(int Number, SettingView Where, Seq<Spoken> Before, Seq<Spoken> After, Seq<Amount> Hp, Seq<Amount> HpAfter, string? Curio, CurioView? About, CurioSkill How, Id<Unit> By, Key<Skill> Skill, Share Chance, bool IsPassed, Amount? Xp)
     : StopView(Number, Where, Before, After, Hp, HpAfter)
 {
+    /// <summary>How well they know it with all that helps them, and the level of the quest, which it is tried against.</summary>
+    public Amount Level { get; init; }
+    public int Against { get; init; }
     /// <summary>What there is to win.</summary>
     public LootView? Prize { get; init; }
     /// <summary>Or what will happen to them, or won't.</summary>

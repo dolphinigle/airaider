@@ -25,7 +25,7 @@ internal sealed partial class RouteRow : Control
         {
             Vector2 at = new(number * each, top);
             (string icon, string? outcome, Line says) = Looks(notice, stop, nameOf);
-            AddChild(new Icon(kit, icon, says) { CustomMinimumSize = Vector2.Zero, Position = at, Size = new(side, side) });
+            AddChild(Icon.OfPicture(kit, icon, says, new(at, new Vector2(side, side))));
             if (outcome is not null) AddChild(new Icon(kit, outcome, null) { CustomMinimumSize = Vector2.Zero, Position = at + new Vector2(side * .62f, side * .58f), Size = new(side * Outcome, side * Outcome) });
             if (stop is StopOnNotice.Fight { Leader: not Fight.Rank.Normal }) _strong.Add((at + new Vector2(side, side) / 2, side * .56f));
             if (number > 0) _arrows.Add((new(at.X - (each - side - Arrow) / 2, size.Y / 2), false));
@@ -38,13 +38,13 @@ internal sealed partial class RouteRow : Control
         foreach ((Vector2 tip, _) in _arrows) DrawColoredPolygon([tip, tip + new Vector2(-Arrow, -6), tip + new Vector2(-Arrow, 6)], Colours.Faint);
     }
 
-    /// <summary>Its icon, what it brings or threatens with, and both in words.</summary>
+    /// <summary>Its picture, what it brings or threatens with, and both in words.</summary>
     private static (string Icon, string? Outcome, Line Says) Looks(QuestNotice notice, StopOnNotice stop, Func<Key<Units.Skill>, Line> nameOf) => stop switch
     {
         StopOnNotice.Fight => ("types/" + notice.Enemy.Kind, null, notice.Enemy.Name),
-        StopOnNotice.Check { Prize: { } prize } check => (Signs.Of(check.Skill), LootSigns.Of(prize), Line.Of("board/stop/prize", ("skill", nameOf(check.Skill)), ("prize", prize.Name))),
-        StopOnNotice.Check { Hazard: { } hazard } check => OfHazard(hazard) is var (icon, says) ? (Signs.Of(check.Skill), icon, new Line(says, [new("skill", nameOf(check.Skill))])) : throw new UnreachableException(),
-        StopOnNotice.Treasure => ("quest-and-route/hoard", null, Line.Of("board/stop/treasure")),
+        StopOnNotice.Check { Prize: { } prize } check => ("icons/" + Signs.Of(check.Skill), LootSigns.Of(prize), Line.Of("board/stop/prize", ("skill", nameOf(check.Skill)), ("prize", prize.Name))),
+        StopOnNotice.Check { Hazard: { } hazard } check => OfHazard(hazard) is var (icon, says) ? ("icons/" + Signs.Of(check.Skill), icon, new Line(says, [new("skill", nameOf(check.Skill))])) : throw new UnreachableException(),
+        StopOnNotice.Treasure => ("icons/quest-and-route/hoard", null, Line.Of("board/stop/treasure")),
         _ => throw new UnreachableException($"Nobody says what {stop} looks like."),
     };
 

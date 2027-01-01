@@ -58,7 +58,7 @@ internal sealed partial class WorldMap : Control
                 Color colour = Colours.Rarity(Math.Min(5, notice.Skulls + 1));
                 Vector2 middle = new(x + Tag / 2, each * (number + .5f));
                 Plate tag = new(Colours.Card) { Position = middle - new Vector2(Tag, Tag) / 2, Size = new(Tag, Tag) };
-                tag.AddChild(new Icon(_kit, "types/" + notice.Enemy.Kind, notice.Called) { CustomMinimumSize = Vector2.Zero, Position = new(4, 4), Size = new(Tag - 8, Tag - 8) });
+                tag.AddChild(Icon.OfPicture(_kit, "types/" + notice.Enemy.Kind, notice.Called, new(new Vector2(4, 4), new Vector2(Tag - 8, Tag - 8))));
                 _over.AddChild(tag);
                 _over.Lines.Add((middle, at, colour, view.Planned == notice.Id));
             }
