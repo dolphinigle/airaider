@@ -38,6 +38,8 @@ internal sealed partial class InsidePage : Control, IOpenPage
     private SignButton? _before, _next;
     private InsideSheet? _sheet;
     private Part? _sheetIs;
+    private Key<BuildingKind>? _sheetOf;
+    private (Key<BuildingKind>, int Tier)? _framed;
     private Chooser? _chooser;
     private SeatView? _asked;
     private Key<BuildingKind> _building;
@@ -112,17 +114,16 @@ internal sealed partial class InsidePage : Control, IOpenPage
         _playing.Does(does);
     }
 
+    /// <summary>Each part comes in a picture of its own: all of a large building at once would be too much for one.</summary>
     private void Lay(Reading game)
     {
-        InsideView? before = _view;
         InsideView view = _view = game.InsideView(_building, _fort!, _coming);
-        bool isOther = before?.Building != view.Building;
-        _stage.Show(view.Room, _fort!.Fort.Season);
-        _crew.Show(view);
-        if (isOther || before!.Tier != view.Tier) LayFrame(view, game);
-        LaySheet(view, isOther);
         if (_asked is { } asked && !view.Seats.Contains(asked)) Choose(null);
-        Place();
+        _kit.Turns.Forget(this);
+        _kit.Turns.Take(this, () => _stage.Show(view.Room, _fort!.Fort.Season));
+        _kit.Turns.Take(this, () => _crew.Show(view));
+        if (_framed != (view.Building, view.Tier)) _kit.Turns.Take(this, () => LayFrame(view, game));
+        _kit.Turns.Take(this, () => LaySheet(view));
     }
 
     /// <summary>What hangs only on which building it is, and its tier.</summary>
@@ -137,10 +138,13 @@ internal sealed partial class InsidePage : Control, IOpenPage
         _name.AddChild(plate);
         (_above.Key, _below.Key) = ($"paper/buildings/{view.Building}/tl", $"paper/buildings/{view.Building}/br");
         (_above.Visible, _below.Visible) = (_kit.Pictures.Has(_above.Key), _kit.Pictures.Has(_below.Key));
+        _framed = (view.Building, view.Tier);
+        Place();
     }
 
-    private void LaySheet(InsideView view, bool isOther)
+    private void LaySheet(InsideView view)
     {
+        bool isOther = _sheetOf != view.Building;
         // The Prison has only its cells; in the Dormitory they stand beside its comforts.
         bool hasBeds = view is { Beds: not null, Need: not null };
         Part[] parts = hasBeds ? [Part.Main, Part.Beds, Part.Upgrades] : [Part.Main, Part.Upgrades];
@@ -159,12 +163,12 @@ internal sealed partial class InsidePage : Control, IOpenPage
         if (isOther || _sheetIs != _part)
         {
             _sheet?.QueueFree();
-            _sheetIs = _part;
+            (_sheetIs, _sheetOf) = (_part, view.Building);
             _sheet = _part switch { Part.Upgrades => new UpgradesSheet(_kit, _open, _playing), Part.Beds => new BedsSheet(_kit), _ => InsideSheet.For(view, _kit, _playing, _goes) };
             AddChild(_sheet);
-            Place();
         }
-        _sheet!.Show(view);
+        Place();
+        _kit.Turns.Take(this, () => _sheet!.Show(view));
     }
 
     private static TabOf TabOf(Part part, InsideView view) => part switch
@@ -195,7 +199,7 @@ internal sealed partial class InsidePage : Control, IOpenPage
         (_chooser, _asked) = (null, seat);
         if (seat is not { Job: { } job } || _playing.Game() is not { } game) return;
         Line title = seat.IsBed ? Line.Of("fort-page/inside/who-heals") : seat.Who is { } now ? Line.Of("fort-page/inside/who-instead", ("who", now.Name)) : Line.Of("fort-page/inside/who-works");
-        AddChild(_chooser = new(_kit, title, game.Candidates(_building, job, seat.Who?.Unit), seat.Who is { } works ? game.ToNoJob(works.Unit) : null, Do, () => Choose(null)));
+        AddChild(_chooser = new(_kit, title, game.Candidates(_building, job, seat.Who?.Unit), one => game.PlaceFor(one.Who.Unit, _building, seat.Who?.Unit, job).Gain, seat.Who is { } works ? game.ToNoJob(works.Unit) : null, Do, () => Choose(null)));
         Place();
     }
 

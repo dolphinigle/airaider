@@ -20,9 +20,8 @@ internal sealed partial class WorkplaceRow(KitTools kit, Action<WorkplaceView> p
     public void Show(WorkplaceView view)
     {
         if (View == view) return;
-        foreach (Node old in GetChildren()) old.QueueFree();
-        _seats.Clear();
-        (View, Number) = (view, null);
+        Clear();
+        View = view;
         BuildingPlateView plate = view.Plate;
         Put(new Icon(Kit, Signs.Of(plate.Building), null), new(18, 6, Sign, Sign));
         AddChild(new TierBanner(plate.Tier, Banner) { Position = new(11, 3) });
@@ -40,6 +39,15 @@ internal sealed partial class WorkplaceRow(KitTools kit, Action<WorkplaceView> p
             AddChild(card);
         }
         Lay();
+        QueueRedraw();
+    }
+
+    /// <summary>Nothing stands in it, until it is told what.</summary>
+    public void Clear()
+    {
+        foreach (Node old in GetChildren()) old.QueueFree();
+        _seats.Clear();
+        (View, Number) = (null, null);
         QueueRedraw();
     }
 

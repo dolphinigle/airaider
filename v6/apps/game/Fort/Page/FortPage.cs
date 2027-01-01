@@ -86,31 +86,37 @@ public sealed partial class FortPage : Screen<FortPageView>
 
     protected override void Lay(FortPageView? before)
     {
-        // What stayed the same isn't made anew.
+        // What stayed the same isn't made anew. Only the first time everything is there at once; later each part gets a picture of its own.
         if (View.Bar != before?.Bar) _bar.Show(View.Bar);
         if (View.Menus != before?.Menus) _menu.Show(new(View.Menus));
-        if (View.Goods != before?.Goods) _goods.Show(View.Goods);
+        if (View.Goods != before?.Goods) Part(() => _goods.Show(View.Goods));
         if (View.Jobs != before?.Jobs) _jobs.Show(View.Jobs);
-        if (View.Toggles != before?.Toggles)
+        if (View.Toggles != before?.Toggles) Part(() =>
         {
             _toggles.Show(View.Toggles.Buildings);
             _toggleGoods.Show(View.Toggles.Goods);
-        }
+        });
         if (View.Data != before?.Data) _data.Show(View.Data);
-        LayPanel();
+        Part(LayPanel);
         if (View.Build != before?.Build || View.Fort != before?.Fort)
         {
             _build.Show(View.Build);
             _tree.Show(View.Build);
         }
         OneByOne(before);
+
+        void Part(Action lays)
+        {
+            if (before is null) lays();
+            else _kit.Turns.Take(this, lays);
+        }
     }
 
     // The fort and the cards are most of the work, so each gets a frame of its own; only the first time everything is there at once.
     private async void OneByOne(FortPageView? before)
     {
         FortPageView now = View;
-        if (now.Fort != before?.Fort && await _stage.Show(now.Fort)) _names.Show(_kit, View.Fort.Rooms);
+        if (now.Fort != before?.Fort && await _stage.Show(now.Fort)) _kit.Turns.Take(_names, () => _names.Show(_kit, View.Fort.Rooms));
         if (now.People == before?.People) return;
         if (before is not null) await ToSignal(GetTree(), SceneTree.SignalName.ProcessFrame);
         // Always the newest: meanwhile there may be another one, which found nothing changed.
@@ -252,22 +258,25 @@ public sealed partial class FortPage : Screen<FortPageView>
     {
         if (_picked == building) return;
         _picked = _jobs.Picked = _toggles.Picked = building;
-        LayPanel();
-        ShowLayer();
-        Place();
+        _kit.Turns.Take(this, () =>
+        {
+            LayPanel();
+            ShowLayer();
+            Place();
+        });
     }
 
     private void LayPanel()
     {
         _panel?.QueueFree();
         _panel = null;
-        _tray.Only = null;
+        if (_picked is null || _layer != Goes.JobsLayer) _tray.Only = null;
         if (_picked is not { } picked || _playing?.Game() is not { } game) return;
         string picture = PictureOf(game, picked);
         if (_layer == Goes.JobsLayer && View.Jobs.FirstOrDefault(plate => plate.Building == picked) is { } jobs)
         {
             _panel = new JobsPanel(_kit, jobs, View.Goods.Makers.FirstOrDefault(maker => maker.Building == picked), picture, game.WorkSum(picked), () => Pick(null), _playing.Inside);
-            _tray.Only = game.WhoCouldWork(picked);
+            _kit.Turns.Take(this, () => { if (_picked == picked && _layer == Goes.JobsLayer) _tray.Only = game.WhoCouldWork(picked); });
         }
         else if (_layer == Goes.Toggles && View.Toggles.Buildings.FirstOrDefault(plate => plate.Building == picked) is { } toggles)
             _panel = new TogglesPanel(_kit, toggles, View.Toggles.Goods, picture, game.WorkSum(picked), does => _playing.Does(does), () => Pick(null), _playing.Inside);

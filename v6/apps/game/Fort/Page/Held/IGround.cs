@@ -32,7 +32,8 @@ public interface IGround
     /// <param name="at">Where the middle of their body is.</param>
     void Holds(Vector2 at, float seconds);
 
-    PlaceSays Over(Vector2 at);
+    /// <param name="mustKnow">They are put down there: the answer is needed at once. Otherwise it may come a few pictures later.</param>
+    PlaceSays Over(Vector2 at, bool mustKnow = false);
 
     /// <summary>They were let go. The page is as it was before.</summary>
     void LetGo();

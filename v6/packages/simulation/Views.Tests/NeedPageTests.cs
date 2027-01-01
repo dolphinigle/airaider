@@ -69,7 +69,7 @@ public sealed class NeedPageTests
         game.Hurt(ann, 2);
         string bed = game.Now.Def(Infirmary).Jobs.Single(job => !job.IsWork).Name;
         CandidateView lies = Assert.Single(game.Now.Candidates(Infirmary, bed, inPlaceOf: null));
-        game.Must(lies.Place.Does!);
+        game.Must(lies.Does);
         SeatView seat = Inside(game, Infirmary).Seats.Single(one => one.Who?.Unit == ann);
         Assert.Equal(1, seat.Treatment!.Others);
         Assert.Equal(game.Now.FeeOf(game.Now.WorstWoundOf(ann)!.Star), seat.Treatment.Fee);

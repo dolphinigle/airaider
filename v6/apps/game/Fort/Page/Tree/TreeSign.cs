@@ -16,8 +16,11 @@ internal sealed partial class TreeSign : Pressable
 
     private readonly float _nameWide;
 
+    public SignView View { get; }
+
     public TreeSign(KitTools kit, SignView view, Action picks) : base(kit, picks)
     {
+        View = view;
         _nameWide = Math.Min(Side, Words.WidthOf(kit.Book.Say(view.Name), TextSize.Small, view.Tier is null ? Weight.Bold : Weight.Heavy) + 8);
         Size = CustomMinimumSize = new(Side, Side);
         bool stands = view.Tier is not null, isLocked = view.State == SignState.Locked;

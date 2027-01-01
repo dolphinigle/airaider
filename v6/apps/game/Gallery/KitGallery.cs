@@ -33,7 +33,7 @@ internal static class KitGallery
             else Show(kit, open, toasts, view);
             if (folder is null) return;
             // What has just come may ask for more.
-            for (int calm = 0; calm < FramesToSettle; calm += kit.Pictures.IsComplete ? 1 : 0) await on.ToSignal(on.GetTree(), SceneTree.SignalName.ProcessFrame);
+            for (int calm = 0; calm < FramesToSettle; calm += kit.Turns.IsIdle && kit.Pictures.IsComplete ? 1 : 0) await on.ToSignal(on.GetTree(), SceneTree.SignalName.ProcessFrame);
             RenderingServer.ForceDraw();
             on.GetViewport().GetTexture().GetImage().SavePng(Path.Combine(folder, view + (kit.Book.IsStretched ? "-long.png" : ".png")));
         }

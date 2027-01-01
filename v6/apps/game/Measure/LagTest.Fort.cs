@@ -23,7 +23,7 @@ internal sealed partial class LagTest
         {
             fort = OpenFort();
             await Wait(60);
-            while (!kit.Pictures.IsComplete) await Wait(1);
+            await Settled();
         }, async () =>
         {
             foreach (Goes layer in new[] { Goes.JobsLayer, Goes.Toggles, Goes.DataView, Goes.Build })
@@ -52,7 +52,7 @@ internal sealed partial class LagTest
             open.Open(page, Layer.Page);
             page.Show(Full);
             await Wait(60);
-            while (!kit.Pictures.IsComplete) await Wait(1);
+            await Settled();
         }, async () =>
         {
             page!.Pick(Full.Jobs[0].Building);
@@ -85,7 +85,7 @@ internal sealed partial class LagTest
             open.Open(page, Layer.Page);
             page.Show(Full, null);
             await Wait(60);
-            while (!kit.Pictures.IsComplete) await Wait(1);
+            await Settled();
         }, async () =>
         {
             ((TilesSheet)page!.Sheet!).Take(0);
@@ -113,7 +113,7 @@ internal sealed partial class LagTest
             open.Open(page, Layer.Page);
             page.Show(Full, coming);
             await Wait(60);
-            while (!kit.Pictures.IsComplete) await Wait(1);
+            await Settled();
         }, async () =>
         {
             page!.Choose(page.Choice with { ShowsLocked = true });
@@ -141,7 +141,7 @@ internal sealed partial class LagTest
         {
             fort = OpenFort();
             await Wait(60);
-            while (!kit.Pictures.IsComplete) await Wait(1);
+            await Settled();
         }, async () =>
         {
             Rect2 free = fort!.FreeForFort;

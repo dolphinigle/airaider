@@ -26,7 +26,8 @@ internal sealed partial class BuildingTree : Control
     private readonly Dictionary<Key<BuildingKind>, TreeSign> _signs = [];
     private Playing? _playing;
     private BuildView? _view;
-    private bool _isStale;
+    private TreeFlag? _flag;
+    private FlagView? _flagIs;
     private Key<BuildingKind>? _picked;
     private Carving? _carving;
     private BuildPanel? _panel;
@@ -37,22 +38,28 @@ internal sealed partial class BuildingTree : Control
         (_kit, _stage, _rooms, _builds, _closes) = (kit, stage, new(kit.Tables), builds, closes);
         AddChild(_page);
         Resized += Place;
-        VisibilityChanged += () => { if (IsVisibleInTree() && _isStale) Lay(); };
+        VisibilityChanged += () => { if (IsVisibleInTree()) Open(); };
     }
 
     public void Play(Playing playing) => _playing = playing;
 
+    /// <summary>What stayed the same isn't made anew. The rest is made in the pictures that follow, also while nobody sees it: so it opens at once.</summary>
     public void Show(BuildView view)
     {
-        (_view, _isStale) = (view, true);
-        if (IsVisibleInTree()) Lay();
+        bool isFirst = _view is null;
+        _view = view;
+        if (isFirst) LayGround(view);
+        _kit.Turns.Forget(this);
+        foreach (SignView sign in view.Families.SelectMany(family => family.Signs).Where(sign => _signs.GetValueOrDefault(sign.Building)?.View != sign)) _kit.Turns.Take(this, () => Put(sign), IsVisibleInTree());
+        if (IsVisibleInTree()) LayPanel();
+        QueueRedraw();
     }
 
     public void Pick(Key<BuildingKind> building)
     {
         _picked = building;
         foreach ((Key<BuildingKind> one, TreeSign sign) in _signs) sign.IsPicked = one == building;
-        LayPanel();
+        _kit.Turns.Take(_page, () => { if (_picked == building) LayPanel(); });
     }
 
     public override void _Draw()
@@ -63,27 +70,31 @@ internal sealed partial class BuildingTree : Control
         DrawSetTransform(Vector2.Zero);
     }
 
-    private void Lay()
+    /// <summary>What never changes: the woodcuts and the names of the families.</summary>
+    private void LayGround(BuildView view)
+    {
+        foreach ((string woodcut, Rect2 where) in TreePlan.Woodcuts) _page.AddChild(new Woodcut(woodcut) { Position = where.Position, Size = where.Size });
+        foreach (FamilyView family in view.Families) _page.AddChild(new FamilyName(_kit, family) { Position = TreePlan.Names[family.Family] });
+    }
+
+    private void Put(SignView sign)
+    {
+        if (_signs.Remove(sign.Building, out TreeSign? old)) old.QueueFree();
+        TreeSign node = new(_kit, sign, () => Pick(sign.Building)) { Position = TreePlan.At(sign.Building.Name) - TreeSign.Middle, IsPicked = sign.Building == _picked };
+        _signs.Add(sign.Building, node);
+        _page.AddChild(node);
+    }
+
+    private void Open()
     {
         if (_view is not { } view) return;
-        _isStale = false;
-        foreach (Node old in _page.GetChildren()) old.QueueFree();
-        _signs.Clear();
-        if (_stage.View is { } fort) _page.AddChild(new TreeFlag(_kit, fort.Flag) { Position = TreePlan.Flag });
-        foreach ((string woodcut, Rect2 where) in TreePlan.Woodcuts) _page.AddChild(new Woodcut(woodcut) { Position = where.Position, Size = where.Size });
-        foreach (FamilyView family in view.Families)
+        if (_stage.View?.Flag is { } flag && flag != _flagIs)
         {
-            _page.AddChild(new FamilyName(_kit, family) { Position = TreePlan.Names[family.Family] });
-            foreach (SignView sign in family.Signs)
-            {
-                TreeSign node = new(_kit, sign, () => Pick(sign.Building)) { Position = TreePlan.At(sign.Building.Name) - TreeSign.Middle };
-                _signs.Add(sign.Building, node);
-                _page.AddChild(node);
-            }
+            _flag?.QueueFree();
+            _page.AddChild(_flag = new(_kit, _flagIs = flag) { Position = TreePlan.Flag });
         }
         // First the one that can be built first.
         Pick(_picked ?? (view.Families.SelectMany(family => family.Signs).FirstOrDefault(sign => sign.State == SignState.CanBuild) ?? view.Families[0].Signs[0]).Building);
-        QueueRedraw();
     }
 
     private void LayPanel()

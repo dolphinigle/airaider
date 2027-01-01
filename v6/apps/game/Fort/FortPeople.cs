@@ -13,24 +13,37 @@ namespace Misfits.Game.Fort;
 /// </summary>
 internal sealed partial class FortPeople : Node2D, ISeen
 {
+    private const int AtATime = 12;
+    private readonly PictureLoader _pictures;
+    private readonly Figures _figures;
     private readonly FortLayout _layout;
     private readonly List<Dweller> _all = [];
     private readonly Layer _here = new(), _away = new();
     private Walks? _walks;
+    private (Rect2 View, float Scale)? _looks;
     private double _time;
 
     public FortPeople(PictureLoader pictures, Figures figures, FortLayout layout)
     {
-        _layout = layout;
+        (_pictures, _figures, _layout) = (pictures, figures, layout);
         AddChild(_here);
-        foreach (FortPerson person in layout.People)
+    }
+
+    /// <summary>The next few of them are made: all of a large company are too much for one picture.</summary>
+    public void Come()
+    {
+        foreach (FortPerson person in _layout.People.Skip(_all.Count).Take(AtATime))
         {
-            Dweller dweller = new(pictures, figures, person);
+            Dweller dweller = new(_pictures, _figures, person);
             dweller.Changed += pose => Posed?.Invoke(person, pose);
             _all.Add(dweller);
             _here.Take(dweller);
+            if (_looks is var (view, scale)) dweller.Look(view, scale);
         }
     }
+
+    /// <summary>How often <see cref="Come"/> has to be asked until all are there.</summary>
+    public static int TimesFor(FortLayout layout) => (layout.People.Count + AtATime - 1) / AtATime;
 
     /// <summary>Whoever is on their way: a layer of its own, between the walls and the railings.</summary>
     public CanvasItem OnTheWay => _away;
@@ -47,6 +60,7 @@ internal sealed partial class FortPeople : Node2D, ISeen
 
     public void Look(Rect2 view, float scale)
     {
+        _looks = (view, scale);
         foreach (Dweller dweller in _all) dweller.Look(view, scale);
     }
 

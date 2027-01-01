@@ -56,8 +56,9 @@ public sealed record PlaceView(Key<BuildingKind> Building, Command? Does, Amount
 
 /// <summary>Somebody who could take a place.</summary>
 /// <param name="Level">At its skill. None: it asks for none.</param>
+/// <param name="Does">Gives it to them.</param>
 /// <param name="WorksAt">Where they work now.</param>
-public sealed record CandidateView(PersonView Who, Amount? Level, PlaceView Place, Line? WorksAt);
+public sealed record CandidateView(PersonView Who, Amount? Level, Command Does, Line? WorksAt);
 
 /// <summary>Jobs as they are seen over the fort and beside it, and moving somebody from one to another.</summary>
 public static class JobsShown
@@ -105,15 +106,14 @@ public static class JobsShown
                 lacks = job.Skill is { } skill && !reading.SkillsOf(unit).ContainsKey(skill) ? skill : null;
                 continue;
             }
-            if (seat == now || WhoMakesRoom(reading, unit, seat, onto) is not (true, var other)) continue;
-            GiveJob give = new(unit, seat) { InPlaceOf = other };
-            Tried<(Amount Output, Key<BuildingKind>? OutGoes)> tried = reading.If(give, after => (OutputOf(after.Now, building), other is { } left ? after.Now.SeatOf(left)?.Building : null));
+            if (WayInto(reading, unit, seat, onto) is not { } give) continue;
+            Tried<(Amount Output, Key<BuildingKind>? OutGoes)> tried = reading.If(give, after => (OutputOf(after.Now, building), give.InPlaceOf is { } left ? after.Now.SeatOf(left)?.Building : null));
             if (tried.Refused is { } refused)
             {
                 whyNot ??= refused.Why;
                 continue;
             }
-            PlaceView place = stays with { Does = give, Gain = tried.Found.Output - OutputOf(reading, building), Skill = job.Skill, Out = other, OutGoes = tried.Found.OutGoes };
+            PlaceView place = stays with { Does = give, Gain = tried.Found.Output - OutputOf(reading, building), Skill = job.Skill, Out = give.InPlaceOf, OutGoes = tried.Found.OutGoes };
             if (best is null || place.Gain > best.Gain) best = place;
         }
         return best ?? stays with { Skill = lacks, WhyNot = whyNot ?? Line.Of("fort-page/hand/all-away") };
@@ -123,21 +123,27 @@ public static class JobsShown
     public static WorkSumView? WorkSum(this Reading reading, Key<BuildingKind> building) => reading.TurnOf(building) is not { } turn ? null
         : new(reading.Def(building).Jobs.FirstOrDefault(job => job.IsWork)?.Skill is { } skill ? new(skill, reading.NameOf(skill)) : null, turn.Work, turn.Effectiveness.Total, turn.Output);
 
-    /// <summary>Everybody who could work there and doesn't: who has no job first, and who adds most before the others.</summary>
+    /// <summary>
+    /// Everybody who could work there and doesn't: who has no job first, and who gets most done there before the others. Nobody is tried out for it, as <see cref="PlaceFor"/>
+    /// does: that takes some thousandths of a second each, and here it is about the whole company at once.
+    /// </summary>
     public static Seq<Id<Unit>> WhoCouldWork(this Reading reading, Key<BuildingKind> building) => reading.Roster().Where(person => reading.WhyNotHeld(person.Unit) is null)
-        .Select(person => (person, Place: reading.PlaceFor(person.Unit, building))).Where(one => one.Place.Does is not null)
-        .OrderByDescending(one => one.person.IsIdle).ThenByDescending(one => one.Place.Gain).Select(one => one.person.Unit).ToSeq();
+        .Select(person => (person, Way: BestWay(reading, person.Unit, building))).Where(one => one.Way is not null)
+        .OrderByDescending(one => one.person.IsIdle).ThenByDescending(one => one.Way!.Value.Work).Select(one => one.person.Unit).ToSeq();
 
-    /// <summary>Who could take one place, who adds most first. In a bed of the Infirmary only the hurt lie, and they come from wherever they are.</summary>
+    /// <summary>
+    /// Who could take one place, who gets most done there first. In a bed of the Infirmary only the hurt lie, and they come from wherever they are. What the building
+    /// gains by one of them, <see cref="PlaceFor"/> says; it is asked only for who is seen.
+    /// </summary>
     /// <param name="inPlaceOf">Who has it now.</param>
     public static Seq<CandidateView> Candidates(this Reading reading, Key<BuildingKind> building, string job, Id<Unit>? inPlaceOf)
     {
         Seat seat = new(building, job);
-        Key<Skill>? skill = reading.Def(building).Jobs.First(one => one.Name == job).Skill;
-        bool isWork = reading.Def(building).Jobs.First(one => one.Name == job).IsWork;
-        return reading.Roster().Where(person => reading.SeatOf(person.Unit) != seat && (isWork ? reading.WhyNotHeld(person.Unit) is null : !reading.IsAway(person.Unit)))
-            .Select(person => new CandidateView(person, skill is { } asked ? reading.WorkingLevel(person.Unit, asked).Total : null, reading.PlaceFor(person.Unit, building, inPlaceOf, job), person.Place is { } place ? reading.BuildingName(place) : null))
-            .Where(one => one.Place.Does is not null).OrderByDescending(one => one.Place.Gain).ThenBy(one => one.Who.Unit).ToSeq();
+        Job asks = reading.JobOf(seat)!;
+        return reading.Roster().Where(person => reading.SeatOf(person.Unit) != seat && (asks.IsWork ? reading.WhyNotHeld(person.Unit) is null : !reading.IsAway(person.Unit)))
+            .Select(person => (person, Way: BestWay(reading, person.Unit, building, inPlaceOf, job))).Where(one => one.Way is not null)
+            .OrderByDescending(one => one.Way!.Value.Work).ThenBy(one => one.person.Unit)
+            .Select(one => new CandidateView(one.person, asks.Skill is { } skill ? reading.WorkingLevel(one.person.Unit, skill).Total : null, one.Way!.Value.Does, one.person.Place is { } place ? reading.BuildingName(place) : null)).ToSeq();
     }
 
     /// <summary>What takes their job away. Null: they have none.</summary>
@@ -146,6 +152,24 @@ public static class JobsShown
     /// <summary>Why they can't be moved about now: they are away, or in bed.</summary>
     public static Line? WhyNotHeld(this Reading reading, Id<Unit> unit) =>
         reading.WhyOnTheRun(unit)?.Why ?? (reading.IsAway(unit) ? Line.Of("fort-page/hand/away") : reading.IsPatient(unit) || reading.IsLaidUp(unit) ? Line.Of("fort-page/hand/healing") : null);
+
+    /// <summary>The place in a building where they get most done, and how much that is. None: it has none for them, or they are there.</summary>
+    private static (GiveJob Does, Amount Work)? BestWay(Reading reading, Id<Unit> unit, Key<BuildingKind> building, Id<Unit>? onto = null, string? only = null)
+    {
+        if (reading.SeatOf(unit)?.Building == building && (onto is null || onto == unit)) return null;
+        (GiveJob Does, Amount Work)? best = null;
+        foreach (Job job in reading.Def(building).Jobs.Where(job => (only is null || job.Name == only) && reading.Seats(building, job) > 0))
+        {
+            Seat seat = new(building, job.Name);
+            if (reading.WhyCantWork(unit, seat) is not null || WayInto(reading, unit, seat, onto) is not { } give) continue;
+            Amount work = job.Skill is { } skill ? reading.WorkIn(unit, building, skill).Total : Amount.Zero;
+            if (best is null || work > best.Value.Work) best = (give, work);
+        }
+        return best;
+    }
+
+    private static GiveJob? WayInto(Reading reading, Id<Unit> unit, Seat seat, Id<Unit>? onto) =>
+        reading.SeatOf(unit) == seat || WhoMakesRoom(reading, unit, seat, onto) is not (true, var other) ? null : new(unit, seat) { InPlaceOf = other };
 
     /// <summary>A free place goes before pushing somebody out; else whoever does least goes. On a worker who can take the other's place, the two change.</summary>
     /// <returns>That nobody can come, where everybody is away.</returns>

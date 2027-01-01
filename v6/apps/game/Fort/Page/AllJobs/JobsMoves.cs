@@ -12,7 +12,7 @@ namespace Misfits.Game.Fort.Page.AllJobs;
 internal sealed class JobsMoves(KitTools kit, JobsPage page, UnitTray tray, Playing moving) : IGround
 {
     private const float Ghostly = .35f;
-    private readonly Offers _offers = new(kit, moving.Game);
+    private readonly Offers _offers = new(kit, page, moving.Game);
     private bool _isFromCard, _goesToRow;
     private Key<BuildingKind>? _goesTo;
 
@@ -40,19 +40,18 @@ internal sealed class JobsMoves(KitTools kit, JobsPage page, UnitTray tray, Play
         _isFromCard = tray.PersonAt(OnScreen(at))?.Unit == who.Unit;
         _offers.Begin(who, page.Buildings);
         Ghost(who.Unit, Ghostly);
-        AskOn();
     }
 
     public void Holds(Vector2 at, float seconds)
     {
-        AskOn();
+        Tell();
         page.ScrollAtTheEdge(OnScreen(at), seconds);
     }
 
-    public PlaceSays Over(Vector2 at)
+    public PlaceSays Over(Vector2 at, bool mustKnow = false)
     {
         Vector2 there = OnScreen(at);
-        PlaceSays says = tray.Row.HasPoint(there) ? _offers.OnTheRow() : page.BuildingAt(there) is { } building ? _offers.At(building, page.SeatAt(there)?.View.Who) : _offers.Nowhere();
+        PlaceSays says = tray.Row.HasPoint(there) ? _offers.OnTheRow() : page.BuildingAt(there) is { } building ? _offers.At(building, page.SeatAt(there)?.View.Who, mustKnow) : _offers.Nowhere();
         page.Under = says.Place as Key<BuildingKind>?;
         return says;
     }
@@ -88,9 +87,9 @@ internal sealed class JobsMoves(KitTools kit, JobsPage page, UnitTray tray, Play
     public void Ask(PersonView who, Key<Skill> skill, Action<string> says) => moving.Says(who.Unit, skill, says);
     public void Open(PersonView who) => page.GoTo(Goes.People);
 
-    private void AskOn()
+    private void Tell()
     {
-        if (_offers.AskOn()) page.Say(_offers.Known);
+        if (_offers.HasNews()) page.Say(_offers.Known);
     }
 
     private void Ghost(Id<Unit> unit, float alpha)

@@ -12,25 +12,35 @@ internal abstract partial class RoomPiece<TView>(TView view, Key<BuildingKind> b
     public Key<BuildingKind> Building { get; } = building;
     public Spot Where { get; } = where;
 
+    /// <summary>Where its room was on the page when it was laid. None: not yet.</summary>
+    public Rect2? LaidAt { get; private set; }
+
     /// <param name="room">Where its room is on the page now.</param>
     public abstract void Lie(Rect2 room);
+
+    /// <param name="isSeen">The room is on the page at all.</param>
+    public void Follow(Rect2 room, bool isSeen)
+    {
+        Visible = isSeen;
+        if (!isSeen || LaidAt == room) return;
+        LaidAt = room;
+        Lie(room);
+    }
 }
 
 /// <summary>A layer over the fort: a piece a building, and every room in the colour of what is said about it. It lies on the stage and goes with its camera.</summary>
 internal abstract partial class RoomLayer<TView, TPiece> : Control where TView : class where TPiece : RoomPiece<TView>
 {
     protected const float Rim = 3, StrongRim = 6;
-    /// <summary>So long a picture may take over making pieces; there are up to 55 of them, and most change every week.</summary>
-    private const ulong LongestMaking = 3000;
 
     private readonly Dictionary<Key<BuildingKind>, TPiece> _pieces = [];
-    private readonly Queue<TView> _toMake = new();
+    private Seq<TView> _views = [];
 
     protected RoomLayer(KitTools kit, FortStage stage)
     {
         (Kit, Stage, MouseFilter, Visible) = (kit, stage, MouseFilterEnum.Ignore, false);
         stage.Moved += Follow;
-        VisibilityChanged += Follow;
+        VisibilityChanged += () => { if (IsVisibleInTree()) Renew(); };
     }
 
     protected KitTools Kit { get; }
@@ -45,7 +55,7 @@ internal abstract partial class RoomLayer<TView, TPiece> : Control where TView :
     /// <summary>The colour of a room, if it has one.</summary>
     protected abstract void Paint(Key<BuildingKind> building, Rect2 room);
 
-    /// <summary>What stayed the same isn't made anew; the rest is made in the pictures that follow, also while nobody sees it.</summary>
+    /// <summary>What stayed the same isn't made anew; the rest, up to 55 of them, is made in the pictures that follow, also while nobody sees it.</summary>
     public virtual void Show(Seq<TView> views)
     {
         HashSet<Key<BuildingKind>> there = [.. views.Select(BuildingOf)];
@@ -54,20 +64,29 @@ internal abstract partial class RoomLayer<TView, TPiece> : Control where TView :
             _pieces[gone].QueueFree();
             _pieces.Remove(gone);
         }
-        _toMake.Clear();
-        foreach (TView view in views.Where(view => _pieces.GetValueOrDefault(BuildingOf(view))?.View.Equals(view) != true)) _toMake.Enqueue(view);
+        _views = views;
+        Renew();
+    }
+
+    /// <summary>What is missing is made, and what the camera has left behind is laid anew, a few in each picture.</summary>
+    private void Renew()
+    {
+        bool isSeen = IsVisibleInTree();
+        Kit.Turns.Forget(this);
+        foreach (TView view in _views)
+        {
+            if (_pieces.GetValueOrDefault(BuildingOf(view)) is not { } piece || !piece.View.Equals(view)) Kit.Turns.Take(this, () => Make(view), isSeen);
+            else if (isSeen && piece.LaidAt != RoomOf(piece))
+            {
+                piece.Visible = false;
+                Kit.Turns.Take(this, () => Follow(piece));
+            }
+        }
+        QueueRedraw();
     }
 
     /// <summary>All of them now, for a picture.</summary>
-    internal void MakeAll()
-    {
-        while (_toMake.TryDequeue(out TView? next)) Make(next);
-    }
-
-    public override void _Process(double delta)
-    {
-        for (ulong begun = Time.GetTicksUsec(); _toMake.TryDequeue(out TView? next) && Time.GetTicksUsec() - begun < LongestMaking;) Make(next);
-    }
+    internal void MakeAll() => Kit.Turns.Finish(this);
 
     public override void _Draw()
     {
@@ -110,8 +129,9 @@ internal abstract partial class RoomLayer<TView, TPiece> : Control where TView :
 
     private void Follow(TPiece piece)
     {
-        Rect2 room = Stage.OnPage(FortLayout.FrameOf(piece.Where));
-        piece.Visible = new Rect2(Vector2.Zero, Size).Intersects(room);
-        if (piece.Visible) piece.Lie(room);
+        Rect2 room = RoomOf(piece);
+        piece.Follow(room, new Rect2(Vector2.Zero, Size).Intersects(room));
     }
+
+    private Rect2 RoomOf(TPiece piece) => Stage.OnPage(FortLayout.FrameOf(piece.Where));
 }

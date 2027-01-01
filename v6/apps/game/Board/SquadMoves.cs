@@ -37,7 +37,7 @@ internal sealed class SquadMoves(SquadPage page, SquadPicker picker, Playing pla
     public void Lifted(PersonView who, Vector2 at) => _who = who;
     public void Holds(Vector2 at, float seconds) { }
 
-    public PlaceSays Over(Vector2 at)
+    public PlaceSays Over(Vector2 at, bool mustKnow = false)
     {
         Vector2 there = OnScreen(at);
         SeatColumn? over = page.SeatAt(there);

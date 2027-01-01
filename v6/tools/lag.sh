@@ -15,7 +15,7 @@ play --pause; ended=$?
 if [[ $ended = 3 ]]; then grep '^Not measured' "$said" || echo "Not measured: other programs keep the PC busy."; exit 3; fi
 if [[ $ended = 0 ]] || ! grep -q '^LAGS.*on purpose' "$said"; then cat "$said"; echo "The test doesn't see a pause of 20 ms, so it is worth nothing."; exit 1; fi
 play; ended=$?
-grep -E '^Drawn|^ok |^busy |^LAGS|^FAULT|^ERROR|lags\.$|^Not all' "$said" || cat "$said"
+grep -E '^Drawn|^ +frame |^ok |^busy |^LAGS|^FAULT|^ERROR|lags\.$|^Not all' "$said" || cat "$said"
 if grep -q '^ERROR' "$said"; then exit 1; fi
 [[ $ended = 0 || $ended = 3 ]] || exit 1
 exit $ended

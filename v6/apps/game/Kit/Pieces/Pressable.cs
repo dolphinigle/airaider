@@ -75,10 +75,8 @@ public abstract partial class Pressable : Control
         }
     }
 
-    public override void _Notification(int what)
-    {
-        if (what == NotificationExitTree) Kit.Tips.Hide(this);
-    }
+    // Not by _Notification: that would be called for everything that ever happens to every button.
+    public override void _ExitTree() => Kit.Tips.Hide(this);
 
     /// <summary>Its state is another: what hangs on that is set anew.</summary>
     protected virtual void Changed() => QueueRedraw();

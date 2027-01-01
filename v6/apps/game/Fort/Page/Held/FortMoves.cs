@@ -24,7 +24,7 @@ internal sealed class FortMoves(KitTools kit, FortPage page, FortStage stage, Un
 {
     private const float Edge = 70, Drifts = 640, Ghostly = .35f, BeforeItDrifts = .4f;
 
-    private readonly Offers _offers = new(kit, moving.Game);
+    private readonly Offers _offers = new(kit, page, moving.Game);
     private bool _isFromCard;
     private float _atTheEdge;
     private Key<BuildingKind>? _goesTo;
@@ -58,12 +58,11 @@ internal sealed class FortMoves(KitTools kit, FortPage page, FortStage stage, Un
         stage.InHand = who.Unit;
         if (tray.CardOf(who.Unit) is { } card) card.Modulate = Colors.White with { A = Ghostly };
         page.HoldsSomebody = true;
-        AskOn();
     }
 
     public void Holds(Vector2 at, float seconds)
     {
-        AskOn();
+        Tell();
         Rect2 free = page.FreeForFort;
         // The fort goes on beyond the upper and lower edge: it may be twenty storeys high. Whoever only passes there doesn't move it.
         Rect2 all = stage.Layout is { } fort ? stage.OnPage(fort.Bounds) : free;
@@ -72,9 +71,9 @@ internal sealed class FortMoves(KitTools kit, FortPage page, FortStage stage, Un
         if (_atTheEdge > BeforeItDrifts) stage.Drift(new(0, (isUp ? -Drifts : Drifts) * seconds));
     }
 
-    public PlaceSays Over(Vector2 at)
+    public PlaceSays Over(Vector2 at, bool mustKnow = false)
     {
-        PlaceSays says = Found(at);
+        PlaceSays says = Found(at, mustKnow);
         layer.Under = says.Place as Key<BuildingKind>?;
         return says;
     }
@@ -118,14 +117,14 @@ internal sealed class FortMoves(KitTools kit, FortPage page, FortStage stage, Un
     public void Ask(PersonView who, Key<Skill> skill, Action<string> says) => moving.Says(who.Unit, skill, says);
     public void Open(PersonView who) => page.GoTo(Goes.People);
 
-    private void AskOn()
+    private void Tell()
     {
-        if (_offers.AskOn()) layer.Say(_offers.Known);
+        if (_offers.HasNews()) layer.Say(_offers.Known);
     }
 
-    private PlaceSays Found(Vector2 at)
+    private PlaceSays Found(Vector2 at, bool mustKnow)
     {
         if (tray.Row.HasPoint(page.GetGlobalTransform() * at)) return _offers.OnTheRow();
-        return page.FreeForFort.HasPoint(at) && stage.RoomAt(at) is { Room.Building: { } building } ? _offers.At(building, layer.WorkerAt(at)) : _offers.Nowhere();
+        return page.FreeForFort.HasPoint(at) && stage.RoomAt(at) is { Room.Building: { } building } ? _offers.At(building, layer.WorkerAt(at), mustKnow) : _offers.Nowhere();
     }
 }

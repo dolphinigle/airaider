@@ -51,6 +51,22 @@ public sealed class JobsTests
         Assert.NotNull(game.Now.PlaceFor(ann, Kitchen).WhyNot);
     }
 
+    /// <summary>The list of who could work there is made without trying anybody out; it may offer nobody whom the building then refuses, and leave nobody out.</summary>
+    [Fact]
+    public void WhoCouldWorkThereIsWhomTheBuildingTakes()
+    {
+        TestGame game = New(Kitchen);
+        Id<Unit> ann = game.Joins(Standing.Merc, "cooking"), bob = game.Joins(Standing.Merc, "cooking"), cid = game.Joins(Standing.Merc, "cooking"), dan = game.JoinsWithout(Standing.Merc, "cooking");
+        game.Must(new GiveJob(ann, Cook));
+        game.Must(new GiveJob(cid, Laborer));
+        game.Hurt(bob, 3);
+        foreach (Key<BuildingKind> building in game.Now.Buildings().Select(one => one.Kind))
+            Assert.Equal(new[] { ann, bob, cid, dan }.Where(unit => game.Now.WhyNotHeld(unit) is null && game.Now.PlaceFor(unit, building).Does is not null), game.Now.WhoCouldWork(building).Order());
+        Assert.Equal(cid, Assert.Single(game.Now.WhoCouldWork(Kitchen)));
+        CandidateView instead = Assert.Single(game.Now.Candidates(Kitchen, Cook.Job, inPlaceOf: ann));
+        Assert.Equal(game.Now.PlaceFor(cid, Kitchen, ann, Cook.Job).Does, instead.Does);
+    }
+
     [Fact]
     public void WhoIsAwayOrLaidUpCantBeHeld()
     {

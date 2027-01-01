@@ -40,9 +40,10 @@ internal sealed partial class Crew : Control
             _cards.RemoveChild(old);
             old.QueueFree();
         }
-        foreach (SeatView seat in view.Seats) _cards.AddChild(Of(seat));
-        foreach (UpgradeView place in view.ForSale) _cards.AddChild(new EmptyPlace(_kit, Line.Of("fort-page/inside/buy-place"), isBed: false, place, () => { if (place.Does is { } buys) _does(buys); }));
-        if (_cards.GetChildCount() == 0) _cards.AddChild(new Words(_kit, view.About, TextSize.Strong) { Wraps = true, CustomMinimumSize = new(Size.X - 2 * Edge, WorkerCard.Whole.Y), SizeFlagsHorizontal = SizeFlags.ExpandFill });
+        _kit.Turns.Forget(this);
+        foreach (SeatView seat in view.Seats) _kit.Turns.Take(this, () => _cards.AddChild(Of(seat)));
+        foreach (UpgradeView place in view.ForSale) _kit.Turns.Take(this, () => _cards.AddChild(new EmptyPlace(_kit, Line.Of("fort-page/inside/buy-place"), isBed: false, place, () => { if (place.Does is { } buys) _does(buys); })));
+        if (view.Seats.Count + view.ForSale.Count == 0) _cards.AddChild(new Words(_kit, view.About, TextSize.Strong) { Wraps = true, CustomMinimumSize = new(Size.X - 2 * Edge, WorkerCard.Whole.Y), SizeFlagsHorizontal = SizeFlags.ExpandFill });
         Place();
     }
 
@@ -73,7 +74,7 @@ internal sealed partial class Crew : Control
     {
         if (Size.X <= 0 || _view is null) return;
         (_land.Position, _land.Size) = (Vector2.Zero, Size);
-        int count = Math.Max(1, _cards.GetChildCount());
+        int count = Math.Max(1, _view.Seats.Count + _view.ForSale.Count);
         float wide = count * (WorkerCard.Whole.X + Between) - Between, scale = Math.Min(1, (Size.X - 2 * Edge) / wide);
         _cards.Scale = new(scale, scale);
         _cards.Size = new((Size.X - 2 * Edge) / scale, WorkerCard.Whole.Y);

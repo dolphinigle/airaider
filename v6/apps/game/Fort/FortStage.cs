@@ -11,6 +11,7 @@ public sealed partial class FortStage(KitTools kit) : Control
     private readonly Walks _walks = new(Random.Shared);
     private FortPicture? _picture;
     private FortCamera _camera;
+    private (FortCamera, Vector2, float)? _laidFor;
     private float _farthest;
     private int _turn;
     private bool _isDragged, _isMoved;
@@ -81,21 +82,27 @@ public sealed partial class FortStage(KitTools kit) : Control
         FortDrawing drawing = before is null ? new(view, kit.Tables, IsBare) : await Task.Run(() => new FortDrawing(view, kit.Tables, isBare));
         if (before is not null && IsInstanceValid(this)) await Frame();
         if (turn != _turn || !IsInstanceValid(this)) return false;
-        FortPicture next = new(kit.Pictures, kit.Tables, drawing, _walks);
+        FortPicture next = new(kit.Pictures, kit.Tables, drawing);
+        (FortCamera, Vector2, float)? seenFrom = null;
         if (before is not null)
         {
-            // Made in one frame, drawn in the next.
+            // Made piece by piece under the old one, then shown at once.
+            seenFrom = (_camera, Size, Sharpness);
             next.Visible = false;
             AddChild(next);
-            next.Look(_camera, Size, Sharpness);
-            await Frame();
-            if (!IsInstanceValid(this)) return false;
+            foreach (Action piece in next.Pieces(_walks, seenFrom)) kit.Turns.Take(next, piece);
+            while (!next.IsWhole && turn == _turn)
+            {
+                await Frame();
+                if (!IsInstanceValid(this)) return false;
+            }
             if (turn != _turn)
             {
                 next.QueueFree();
                 return false;
             }
         }
+        else foreach (Action piece in next.Pieces(_walks, look: null)) piece();
         _picture?.QueueFree();
         (_picture, View) = (next, view);
         if (next.People is { } people) people.Posed += (person, pose) => Posed?.Invoke(person, pose);
@@ -103,6 +110,7 @@ public sealed partial class FortStage(KitTools kit) : Control
         next.Visible = true;
         ShowPeople();
         MoveChild(next, 0);
+        _laidFor = seenFrom;
         if (IsInsideTree() && Size.X > 0) Fit();
         return true;
     }
@@ -219,7 +227,9 @@ public sealed partial class FortStage(KitTools kit) : Control
 
     private void Look()
     {
-        _picture?.Look(_camera, Size, Sharpness);
+        // A new picture of the fort was made for where the camera is; mostly it is there still.
+        if (_laidFor != (_camera, Size, Sharpness)) _picture?.Look(_camera, Size, Sharpness);
+        _laidFor = null;
         Moved?.Invoke();
     }
 }

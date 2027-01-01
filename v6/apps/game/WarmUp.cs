@@ -51,7 +51,7 @@ internal static class WarmUp
                     papers.AddChild(paper);
                     paper.Show(person, SortBy.Level, isPicked: true);
                 }
-            for (int frame = 0; frame < FramesEach; frame++) await main.ToSignal(main.GetTree(), SceneTree.SignalName.ProcessFrame);
+            for (int frame = 0; frame < FramesEach || !kit.Turns.IsIdle; frame++) await main.ToSignal(main.GetTree(), SceneTree.SignalName.ProcessFrame);
             behind.CloseAll();
         }
         behind.QueueFree();

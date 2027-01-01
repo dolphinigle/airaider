@@ -16,12 +16,14 @@ public sealed partial class UnitTray(KitTools kit, Action<PersonView> shows, int
     private static readonly PersonFilter[] All =
         [PersonFilter.Mercs, PersonFilter.Thralls, PersonFilter.Idle, PersonFilter.Hurt, PersonFilter.Melee, PersonFilter.Ranged, PersonFilter.Magic, PersonFilter.Spirit];
 
-    private readonly List<Laid> _cards = [];
+    private readonly List<Laid> _cards = [], _gone = [];
     private PickedBy _by = PickedBy.Everybody;
-    private Control? _menu;
+    private Control? _menu, _filters;
+    private (int Rows, PickedBy By) _filtersAre;
     private int _rows = rows, _first;
 
-    private sealed record Laid(SortBy Sort, PersonView View, UnitCard Card);
+    /// <param name="At">Its place, from the left.</param>
+    private sealed record Laid(int At, SortBy Sort, PersonView View, UnitCard Card);
 
     /// <summary>Only these, in this order, whatever else is picked. Null: everybody.</summary>
     public Seq<Id<Unit>>? Only { get; set { if (field != value) { (field, _first) = (value, 0); Fill(); } } }
@@ -53,16 +55,30 @@ public sealed partial class UnitTray(KitTools kit, Action<PersonView> shows, int
     private void Fill()
     {
         if (!HasView) return;
+        kit.Turns.Forget(this);
+        ClearGone();
         // Cards that stay the same are only put elsewhere: making them is most of the work.
-        List<Laid> before = [.. _cards];
+        _gone.AddRange(_cards);
         _cards.Clear();
         _menu = null;
-        foreach (Node old in GetChildren().Where(child => child is not UnitCard)) old.QueueFree();
-        if (Size.X > 0) Fill(before);
-        foreach (Laid gone in before) gone.Card.QueueFree();
+        foreach (Node old in GetChildren().Where(child => child is not UnitCard && child != _filters)) old.QueueFree();
+        if (Size.X > 0) LayOut();
+        // Whoever isn't seen any more lies under the new cards until the last of them is made.
+        kit.Turns.Take(this, () =>
+        {
+            ClearGone();
+            // The keyboard goes from card to card in their order.
+            foreach (Laid laid in _cards.OrderBy(laid => laid.At)) MoveChild(laid.Card, -1);
+        });
     }
 
-    private void Fill(List<Laid> before)
+    private void ClearGone()
+    {
+        foreach (Laid gone in _gone) gone.Card.QueueFree();
+        _gone.Clear();
+    }
+
+    private void LayOut()
     {
         AddChild(new SortPlate(kit, _by.Sort, Only?.Count ?? View.All.Count, OpenOrders) { Position = new(FiltersWide, Size.Y - High) });
         Filters();
@@ -74,18 +90,25 @@ public sealed partial class UnitTray(KitTools kit, Action<PersonView> shows, int
         _first = Math.Clamp(_first, 0, Math.Max(0, cards.Count - all));
         for (int at = 0; at < all && _first + at < cards.Count; at++)
         {
-            PersonView card = cards[_first + at];
-            Vector2 where = new(at % inRow * (UnitCard.Whole.X + Between), at / inRow * (UnitCard.Whole.Y + Between));
-            int kept = before.FindIndex(laid => laid.Sort == _by.Sort && laid.View == card);
-            Laid laid = kept >= 0 ? before[kept] : new(_by.Sort, card, new(kit, _by.Sort, card, () => shows(card)));
-            if (kept >= 0) before.RemoveAt(kept);
-            else AddChild(laid.Card);
-            laid.Card.Position = where + new Vector2(FiltersWide, Size.Y - High + SortHigh + 4);
-            // The keyboard goes from card to card in their order.
-            MoveChild(laid.Card, -1);
-            _cards.Add(laid);
+            (int own, PersonView card, SortBy sort) = (at, cards[_first + at], _by.Sort);
+            Vector2 where = new Vector2(at % inRow * (UnitCard.Whole.X + Between), at / inRow * (UnitCard.Whole.Y + Between)) + new Vector2(FiltersWide, Size.Y - High + SortHigh + 4);
+            int kept = _gone.FindIndex(laid => laid.Sort == sort && laid.View == card);
+            if (kept < 0)
+            {
+                kit.Turns.Take(this, () => Put(new(own, sort, card, new(kit, sort, card, () => shows(card)) { Position = where })));
+                continue;
+            }
+            _cards.Add(_gone[kept] with { At = own });
+            _gone.RemoveAt(kept);
+            _cards[^1].Card.Position = where;
         }
         if (cards.Count > all) AddChild(new MoreButton(kit, () => Turn(all)) { Position = new(FiltersWide + inRow * (UnitCard.Whole.X + Between) + 2, Size.Y - UnitCard.Whole.Y - 50), Size = new(MoreWide, 90) });
+    }
+
+    private void Put(Laid laid)
+    {
+        AddChild(laid.Card);
+        _cards.Add(laid);
     }
 
     // From the end it goes on at the beginning.
@@ -98,11 +121,19 @@ public sealed partial class UnitTray(KitTools kit, Action<PersonView> shows, int
     private void Filters()
     {
         float top = Size.Y - High + 2;
-        AddChild(new RowsButton(kit, _rows, Lower) { Position = new(24, top), Size = new(2 * FilterStep - 6, 30) });
+        if (_filters is not null && _filtersAre == (_rows, _by))
+        {
+            _filters.Position = new(24, top);
+            return;
+        }
+        _filters?.QueueFree();
+        _filtersAre = (_rows, _by);
+        AddChild(_filters = new() { Position = new(24, top), MouseFilter = MouseFilterEnum.Ignore });
+        _filters.AddChild(new RowsButton(kit, _rows, Lower) { Size = new(2 * FilterStep - 6, 30) });
         // Two columns; with one row of cards there is room for four of them only.
         IEnumerable<PersonFilter> shown = _rows == 0 ? [] : _rows == 1 ? All.Take(4) : All;
         foreach ((int at, PersonFilter filter) in shown.Index())
-            AddChild(new RoundButton(kit, Choices.SignOf(filter), Choices.NameOf(filter), FilterSide, () => Switch(filter)) { Position = new(24 + at % 2 * FilterStep, top + 42 + at / 2 * FilterStep), IsOn = _by.Filters.Contains(filter) });
+            _filters.AddChild(new RoundButton(kit, Choices.SignOf(filter), Choices.NameOf(filter), FilterSide, () => Switch(filter)) { Position = new(at % 2 * FilterStep, 42 + at / 2 * FilterStep), IsOn = _by.Filters.Contains(filter) });
     }
 
     private Seq<PersonView> Passing() => Only is not { } only ? View.All.By(_by) : only.Select(unit => View.All.FirstOrDefault(person => person.Unit == unit)).OfType<PersonView>().ToSeq();

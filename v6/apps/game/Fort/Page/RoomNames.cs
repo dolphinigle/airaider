@@ -1,5 +1,6 @@
 using Godot;
 using Misfits.Core;
+using Misfits.Fort;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Pieces;
 using Misfits.Views;
@@ -12,6 +13,7 @@ internal sealed partial class RoomNames : Control
     private const float High = 24, SmallestRoom = 150;
     private readonly FortStage _stage;
     private readonly List<(Words Name, Vector2 Top)> _names = [];
+    private Seq<(Spot, Line?)> _plates = [];
 
     public RoomNames(FortStage stage)
     {
@@ -21,6 +23,9 @@ internal sealed partial class RoomNames : Control
 
     public void Show(KitTools kit, Seq<RoomView> rooms)
     {
+        Seq<(Spot, Line?)> plates = rooms.Select(room => (room.Where, room.Name)).ToSeq();
+        if (_plates == plates) return;
+        _plates = plates;
         foreach ((Words name, _) in _names) name.QueueFree();
         _names.Clear();
         foreach (RoomView room in rooms)

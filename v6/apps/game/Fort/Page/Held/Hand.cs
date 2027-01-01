@@ -195,7 +195,7 @@ internal sealed partial class Hand : Control
 
     private void PutDown()
     {
-        PlaceSays says = _ground.Over(_swing.At + new Vector2(0, _body));
+        PlaceSays says = _ground.Over(_swing.At + new Vector2(0, _body), mustKnow: true);
         if (says.Does is null || !_ground.Drop(_who!, says))
         {
             if (says.Welcome == Welcome.Refused) KeepNote(says);

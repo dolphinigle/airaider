@@ -40,10 +40,11 @@ internal sealed partial class JobsPage : Screen<FortPageView>, IOpenPage
     private readonly Hand _hand;
     private readonly Control _signs = new() { MouseFilter = MouseFilterEnum.Ignore }, _head = new() { MouseFilter = MouseFilterEnum.Ignore };
     private readonly SignButton _close;
-    private readonly List<WorkplaceRow> _rows = [];
+    private readonly List<WorkplaceRow> _narrowRows = [], _wideRows = [];
     private List<BuildingSign> _all = [];
+    private (List<BuildingSign> Signs, Vector2 Size) _placed;
     private SignButton? _widen;
-    private ScrollList _list;
+    private readonly ScrollList _narrow, _wide;
     private BuildingAside? _panel;
     private Forecast? _coming;
     private Seq<WorkplaceView> _workplaces = [];
@@ -59,12 +60,12 @@ internal sealed partial class JobsPage : Screen<FortPageView>, IOpenPage
         _tray = new(kit, _ => goes(Goes.People), rows: 1);
         _hand = new(kit, new JobsMoves(kit, this, _tray, playing));
         _close = new(kit, "cross", Line.Of("kit/close"), closes);
-        _list = MadeList();
+        (_narrow, _wide) = (MadeList(_narrowRows, columns: 1), MadeList(_wideRows, WideColumns));
     }
 
     public override void _Ready()
     {
-        foreach (Control part in new Control[] { _signs, _list, _head, _close, _tray, _bar, _hand }) AddChild(part);
+        foreach (Control part in new Control[] { _signs, _narrow, _wide, _head, _close, _tray, _bar, _hand }) AddChild(part);
         MakeWiden();
         _tray.HeightChanged += Place;
         Resized += Place;
@@ -134,15 +135,15 @@ internal sealed partial class JobsPage : Screen<FortPageView>, IOpenPage
     internal Control? SignOf(Key<BuildingKind> building) => Places.FirstOrDefault(place => place.View?.Plate.Building == building);
 
     /// <summary>The building whose sign, row or panel lies there.</summary>
-    internal Key<BuildingKind>? BuildingAt(Vector2 at) => _panel?.GetGlobalRect().HasPoint(at) == true ? _picked : Places.FirstOrDefault(place => place.GetGlobalRect().HasPoint(at) && (place is BuildingSign || _list.GetGlobalRect().HasPoint(at)))?.View?.Plate.Building;
+    internal Key<BuildingKind>? BuildingAt(Vector2 at) => _panel?.GetGlobalRect().HasPoint(at) == true ? _picked : Places.FirstOrDefault(place => place.GetGlobalRect().HasPoint(at) && (place is BuildingSign || List.GetGlobalRect().HasPoint(at)))?.View?.Plate.Building;
 
     /// <summary>The list goes on while somebody is held near its upper or lower end.</summary>
     internal void ScrollAtTheEdge(Vector2 at, float seconds)
     {
-        Rect2 list = _list.GetGlobalRect();
-        if (!_list.Visible || !list.HasPoint(at)) return;
-        if (at.Y < list.Position.Y + EdgeOfList) _list.ScrollTo(_list.Place - Scrolls * seconds);
-        else if (at.Y > list.End.Y - EdgeOfList) _list.ScrollTo(_list.Place + Scrolls * seconds);
+        Rect2 list = List.GetGlobalRect();
+        if (!List.Visible || !list.HasPoint(at)) return;
+        if (at.Y < list.Position.Y + EdgeOfList) List.ScrollTo(List.Place - Scrolls * seconds);
+        else if (at.Y > list.End.Y - EdgeOfList) List.ScrollTo(List.Place + Scrolls * seconds);
     }
 
     internal void Pick(Key<BuildingKind>? building)
@@ -151,8 +152,11 @@ internal sealed partial class JobsPage : Screen<FortPageView>, IOpenPage
         _picked = building;
         if (_isWide && building is not null) Widen();
         foreach (Workplace place in Places) place.IsPicked = place.View?.Plate.Building == building && building is not null;
-        LayPanel();
-        Place();
+        _kit.Turns.Take(this, () =>
+        {
+            LayPanel();
+            Place();
+        });
     }
 
     /// <summary>The list takes the whole page, or only its right side again.</summary>
@@ -160,13 +164,10 @@ internal sealed partial class JobsPage : Screen<FortPageView>, IOpenPage
     {
         if (!_isWide) Pick(null);
         _isWide = !_isWide;
-        _list.QueueFree();
-        _rows.Clear();
-        AddChild(_list = MadeList());
-        MoveChild(_list, _signs.GetIndex() + 1);
+        ShowList();
         MakeWiden();
         Place();
-        _list.Show(_workplaces.Count);
+        List.Show(_workplaces.Count);
     }
 
     protected override void Lay(FortPageView? before)
@@ -177,33 +178,53 @@ internal sealed partial class JobsPage : Screen<FortPageView>, IOpenPage
         {
             _workplaces = View.Build.Families.SelectMany(family => family.Signs.Select(sign => View.Jobs.FirstOrDefault(plate => plate.Building == sign.Building)).OfType<BuildingPlateView>().Select(plate => new WorkplaceView(plate, family.Family))).ToSeq();
             FillSigns();
-            _list.Show(_workplaces.Count);
+            List.Show(_workplaces.Count);
         }
         LayPanel();
         Place();
     }
 
-    private IEnumerable<Workplace> Places => _all.Concat<Workplace>(_list.Visible ? _rows.Where(row => row.Visible) : []);
-    private IEnumerable<SeatCard> Seats => _panel is { } panel ? panel.Seats : _rows.Where(row => row.Visible && row.GetGlobalRect().Intersects(_list.GetGlobalRect())).SelectMany(row => row.Seats);
+    private IEnumerable<Workplace> Places => _all.Concat<Workplace>(List.Visible ? Rows.Where(row => row.Visible) : []);
+    private IEnumerable<SeatCard> Seats => _panel is { } panel ? panel.Seats : Rows.Where(row => row.Visible && row.GetGlobalRect().Intersects(List.GetGlobalRect())).SelectMany(row => row.Seats);
     private PlaceSays? SaysOf(Workplace place) => place.View is { } view ? _says?.GetValueOrDefault(view.Plate.Building) : null;
 
-    private ScrollList MadeList()
+    // Both stay: making one is too much for a picture.
+    private ScrollList List => _isWide ? _wide : _narrow;
+    private List<WorkplaceRow> Rows => _isWide ? _wideRows : _narrowRows;
+
+    private void ShowList()
+    {
+        _head.Visible = _panel is null;
+        (_narrow.Visible, _wide.Visible) = (_panel is null && !_isWide, _panel is null && _isWide);
+    }
+
+    private ScrollList MadeList(List<WorkplaceRow> rows, int columns)
     {
         ScrollList list = new(_kit, WorkplaceRow.High, () =>
         {
             WorkplaceRow row = new(_kit, view => Pick(view.Plate.Building));
-            _rows.Add(row);
+            rows.Add(row);
             return row;
         }, (row, at) => Fill((WorkplaceRow)row, _workplaces[at]), Line.Of("fort-page/jobs/none"))
-        { Columns = _isWide ? WideColumns : 1 };
+        { Columns = columns };
         list.Scrolled += Head;
         return list;
     }
 
     private void Fill(WorkplaceRow row, WorkplaceView view)
     {
-        row.Show(view);
-        (row.Says, row.IsPicked) = (SaysOf(row), view.Plate.Building == _picked);
+        // With the cards of its people a row is much to make: it is blank until its turn comes.
+        _kit.Turns.Forget(row);
+        if (row.View != view)
+        {
+            row.Clear();
+            _kit.Turns.Take(row, () =>
+            {
+                row.Show(view);
+                (row.Says, row.IsPicked) = (SaysOf(row), view.Plate.Building == _picked);
+            });
+        }
+        else (row.Says, row.IsPicked) = (SaysOf(row), view.Plate.Building == _picked);
     }
 
     private void MakeWiden()
@@ -229,7 +250,7 @@ internal sealed partial class JobsPage : Screen<FortPageView>, IOpenPage
 
     private void LayPanel()
     {
-        _tray.Only = null;
+        if (_picked is null) _tray.Only = null;
         InsideView? view = _picked is { } picked && HasView && _playing.Game() is { } game ? game.InsideView(picked, View, _coming) : null;
         if (_panel?.View.Building != view?.Building)
         {
@@ -244,9 +265,9 @@ internal sealed partial class JobsPage : Screen<FortPageView>, IOpenPage
                 MoveChild(_panel, _signs.GetIndex() + 1);
             }
             else _panel.Show(view);
-            _tray.Only = _playing.Game()!.WhoCouldWork(view.Building);
+            _kit.Turns.Take(this, () => { if (_picked == view.Building) _tray.Only = _playing.Game()?.WhoCouldWork(view.Building); });
         }
-        _list.Visible = _head.Visible = _panel is null;
+        ShowList();
     }
 
     private void Place()
@@ -255,9 +276,9 @@ internal sealed partial class JobsPage : Screen<FortPageView>, IOpenPage
         float below = Size.Y - _tray.High - 4, left = _isWide ? 0 : MathF.Round(Size.X * LeftShare), wide = Size.X - left;
         Lie(_bar, new(0, 0, Size.X, TopBar.High));
         Lie(_tray, new(0, 0, Size.X, Size.Y));
-        Lie(_signs, new(0, TopBar.High, left, below - TopBar.High));
+        if (!_isWide) Lie(_signs, new(0, TopBar.High, left, below - TopBar.High));
         _signs.Visible = !_isWide;
-        Lie(_list, new(left + Edge, TopBar.High + HeadHigh, wide - 2 * Edge, below - TopBar.High - HeadHigh - 6));
+        Lie(List, new(left + Edge, TopBar.High + HeadHigh, wide - 2 * Edge, below - TopBar.High - HeadHigh - 6));
         Lie(_head, new(left + 2 * Edge, TopBar.High + 4, wide - 2 * Edge, HeadHigh - 8));
         Lie(_close, new(Size.X - Edge - _close.CustomMinimumSize.X, TopBar.High + 6, _close.CustomMinimumSize.X, _close.CustomMinimumSize.Y));
         _close.Visible = _panel is null;
@@ -275,6 +296,8 @@ internal sealed partial class JobsPage : Screen<FortPageView>, IOpenPage
     /// <summary>A family a row; where there are more than fit one under the other, the two smallest neighbours share one.</summary>
     private void PlaceSigns()
     {
+        if (_placed == (_all, _signs.Size)) return;
+        _placed = (_all, _signs.Size);
         foreach (Node old in _signs.GetChildren().Where(child => child is not BuildingSign)) old.QueueFree();
         if (_all.Count == 0 || _signs.Size.X <= 0) return;
         List<List<List<BuildingSign>>> rows = [.. _all.GroupBy(sign => sign.View!.Family).Select(family => new List<List<BuildingSign>> { family.ToList() })];
@@ -323,7 +346,7 @@ internal sealed partial class JobsPage : Screen<FortPageView>, IOpenPage
     /// <summary>Over the list stands the family of the first building in sight.</summary>
     private void Head()
     {
-        if (_workplaces.Count == 0 || _workplaces[Math.Min(_list.First, _workplaces.Count - 1)].Family is var family && family == _headed && _head.GetChildCount() > 0) return;
+        if (_workplaces.Count == 0 || _workplaces[Math.Min(List.First, _workplaces.Count - 1)].Family is var family && family == _headed && _head.GetChildCount() > 0) return;
         _headed = family;
         foreach (Node old in _head.GetChildren()) old.QueueFree();
         Icon sign = new(_kit, FamilyTab.IconOf(family), null) { CustomMinimumSize = Vector2.Zero };

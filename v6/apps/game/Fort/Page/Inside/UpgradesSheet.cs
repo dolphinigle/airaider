@@ -1,5 +1,6 @@
 using Godot;
 using Misfits.Core;
+using Misfits.Fort;
 using Misfits.Game.Fort.Page.Held;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Layers;
@@ -33,6 +34,7 @@ internal sealed partial class UpgradesSheet : InsideSheet
         if (Size.X <= 0 || _laid == view.Upgrades) return;
         _laid = view.Upgrades;
         foreach (Node old in GetChildren()) old.QueueFree();
+        _kit.Turns.Forget(this);
         float side = Sides.FirstOrDefault(side => Rows(side, isLaid: false) <= Size.Y, LeastSide);
         Rows(side, isLaid: true);
     }
@@ -45,7 +47,8 @@ internal sealed partial class UpgradesSheet : InsideSheet
         {
             if (tier.Raise is { } raise)
             {
-                if (isLaid) LayNext(tier, raise, y);
+                float from = y;
+                if (isLaid) _kit.Turns.Take(this, () => LayNext(tier, raise, from));
                 y += NextHigh + Gap;
             }
             else
@@ -74,7 +77,11 @@ internal sealed partial class UpgradesSheet : InsideSheet
         {
             Vector2 size = UpgradeTile.SizeOf(upgrade, side);
             if (x + size.X > Size.X) (x, y, high) = (HeadWide, y + high + Gap, 0);
-            if (isLaid) Put(new UpgradeTile(_kit, upgrade, _view!.Building, side, Buy, _does), new(new Vector2(x, top + y), size));
+            if (isLaid)
+            {
+                (Rect2 where, Key<BuildingKind> building) = (new(new Vector2(x, top + y), size), _view!.Building);
+                _kit.Turns.Take(this, () => Put(new UpgradeTile(_kit, upgrade, building, side, Buy, _does), where));
+            }
             (x, high) = (x + size.X + Gap, Math.Max(high, size.Y));
         }
         return y + high;

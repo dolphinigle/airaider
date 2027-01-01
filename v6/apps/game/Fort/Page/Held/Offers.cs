@@ -9,21 +9,22 @@ using Misfits.Views;
 namespace Misfits.Game.Fort.Page.Held;
 
 /// <summary>
-/// What every building says to the one in hand, in the words of the note beside them. There are up to 55, so they are asked a few a picture; who takes the
-/// place of whom is asked only when it is under the pointer.
+/// What every building says to the one in hand, in the words of the note beside them. There are up to 55, and each has to be tried, so they are asked one after
+/// the other in the pictures that follow; what lies under the pointer comes first.
 /// </summary>
-internal sealed class Offers(KitTools kit, Func<Reading?> game)
+internal sealed class Offers(KitTools kit, Node on, Func<Reading?> game)
 {
     /// <summary>The row of cards as a place: no job.</summary>
     public const string TheRow = "row";
-    /// <summary>So long a picture may take over asking.</summary>
-    private const ulong LongestAsking = 5000;
 
     private readonly Dictionary<Id<Unit>, PlaceSays> _onto = [];
-    private readonly Queue<Key<BuildingKind>> _toAsk = new();
+    private readonly LinkedList<Key<BuildingKind>> _toAsk = new();
     private PersonView? _who;
     private PlaceSays? _nowhere;
     private Key<BuildingKind>? _best;
+    private Id<Unit>? _asksOnto;
+    private bool _hasNews;
+    private int _round;
 
     /// <summary>What has been answered so far.</summary>
     public Dictionary<Key<BuildingKind>, PlaceSays> Known { get; } = [];
@@ -32,36 +33,74 @@ internal sealed class Offers(KitTools kit, Func<Reading?> game)
 
     public void Begin(PersonView who, IEnumerable<Key<BuildingKind>> buildings)
     {
-        (_who, _best) = (who, null);
+        (_who, _best, _asksOnto, _hasNews) = (who, null, null, false);
         Known.Clear();
         _onto.Clear();
         _toAsk.Clear();
-        foreach (Key<BuildingKind> building in buildings) _toAsk.Enqueue(building);
+        int round = ++_round;
+        foreach (Key<BuildingKind> building in buildings)
+        {
+            _toAsk.AddLast(building);
+            kit.Turns.Take(on, () => { if (round == _round && _who is not null) AskNext(); });
+        }
     }
 
     public void End() => _who = null;
 
     /// <returns>Whether there is something new to show.</returns>
-    public bool AskOn()
+    public bool HasNews()
     {
-        if (_toAsk.Count == 0 || game() is not { } now) return false;
-        for (ulong begun = Time.GetTicksUsec(); _toAsk.TryDequeue(out Key<BuildingKind> building);)
-        {
-            if (!Known.ContainsKey(building)) Known[building] = AsSaid(now, now.PlaceFor(_who!.Unit, building));
-            if (Time.GetTicksUsec() - begun > LongestAsking) break;
-        }
-        if (_toAsk.Count == 0) CrownTheBest();
-        return true;
+        bool had = _hasNews;
+        _hasNews = false;
+        return had;
     }
 
     /// <param name="other">Whose card in it they are held over.</param>
-    public PlaceSays At(Key<BuildingKind> building, PersonView? other)
+    /// <param name="mustKnow">Otherwise it says nothing yet, and is asked next.</param>
+    public PlaceSays At(Key<BuildingKind> building, PersonView? other, bool mustKnow)
     {
         if (game() is not { } now || _who is not { } who) return Nowhere();
-        if (!Known.TryGetValue(building, out PlaceSays? known)) Known[building] = known = AsSaid(now, now.PlaceFor(who.Unit, building));
+        if (!Known.TryGetValue(building, out PlaceSays? known))
+        {
+            if (!mustKnow)
+            {
+                if (_toAsk.Remove(building)) _toAsk.AddFirst(building);
+                return Nowhere();
+            }
+            Known[building] = known = AsSaid(now, now.PlaceFor(who.Unit, building));
+        }
         if (other is null || other.Unit == who.Unit) return known;
-        if (!_onto.TryGetValue(other.Unit, out PlaceSays? onto)) _onto[other.Unit] = onto = AsSaid(now, now.PlaceFor(who.Unit, building, other.Unit));
+        if (!_onto.TryGetValue(other.Unit, out PlaceSays? onto))
+        {
+            if (!mustKnow)
+            {
+                AskOnto(building, other.Unit);
+                return known;
+            }
+            _onto[other.Unit] = onto = AsSaid(now, now.PlaceFor(who.Unit, building, other.Unit));
+        }
         return onto.Welcome == Welcome.Good && _best == building && known.Gain == onto.Gain ? onto with { Welcome = Welcome.Best } : onto;
+    }
+
+    private void AskNext()
+    {
+        if (_toAsk.First is not { Value: var building } || game() is not { } now) return;
+        _toAsk.RemoveFirst();
+        if (!Known.ContainsKey(building)) Known[building] = AsSaid(now, now.PlaceFor(_who!.Unit, building));
+        if (_toAsk.Count == 0) CrownTheBest();
+        _hasNews = true;
+    }
+
+    private void AskOnto(Key<BuildingKind> building, Id<Unit> other)
+    {
+        if (_asksOnto == other) return;
+        _asksOnto = other;
+        int round = _round;
+        kit.Turns.Take(on, () =>
+        {
+            if (round == _round && _who is { } who && game() is { } now) _onto[other] = AsSaid(now, now.PlaceFor(who.Unit, building, other));
+            if (_asksOnto == other) _asksOnto = null;
+        });
     }
 
     public PlaceSays OnTheRow() => game()?.ToNoJob(_who!.Unit) is not { } leaves ? Nowhere() : new(Welcome.None, [[new NoteIcon(Signs.Is + "idle"), Say(Line.Of("fort-page/hand/no-job"))]], leaves, TheRow);

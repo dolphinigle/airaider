@@ -46,23 +46,31 @@ internal sealed partial class TileGrid : Control
     {
         (_view, _plan, _first, _skill) = (view, plan, first, skill);
         int seen = Math.Clamp(view.Tiles.Count - first, 0, plan.OnAPage);
-        while (_cells.Count < seen)
+        for (int at = seen; at < _cells.Count; at++) _cells[at].Visible = false;
+        for (int at = 0; at < Math.Min(seen, _cells.Count); at++) Fill(at);
+        // Those that aren't there yet come one after the other.
+        _kit.Turns.Forget(this);
+        for (int at = _cells.Count; at < seen; at++)
         {
-            TileCell cell = new(_kit, view.Building);
-            _cells.Add(cell);
-            AddChild(cell);
-        }
-        for (int at = 0; at < _cells.Count; at++)
-        {
-            _cells[at].Visible = at < seen;
-            if (at >= seen) continue;
-            TileView tile = view.Tiles[first + at];
-            (_cells[at].Position, _cells[at].Size) = (plan.Tile(at).Position, plan.Tile(at).Size);
-            _cells[at].Show(tile, tile.Brush is { } brush ? view.Brushes[brush] : null, skill);
+            int own = at;
+            _kit.Turns.Take(this, () =>
+            {
+                TileCell cell = new(_kit, view.Building);
+                _cells.Add(cell);
+                AddChild(cell);
+                Fill(own);
+            });
         }
         int after = seen + GhostsOf(view, seen), places = plan.OnAPage;
         _forSale.Show(view, after < places && first + seen == view.Tiles.Count ? plan.Tile(after) : null);
         QueueRedraw();
+    }
+
+    private void Fill(int at)
+    {
+        (TileCell cell, TileView tile, Rect2 where) = (_cells[at], _view!.Tiles[_first + at], _plan!.Tile(at));
+        (cell.Visible, cell.Position, cell.Size) = (true, where.Position, where.Size);
+        cell.Show(tile, tile.Brush is { } brush ? _view.Brushes[brush] : null, _skill);
     }
 
     // As far as the page has places, with one left for what can be bought.
@@ -71,7 +79,7 @@ internal sealed partial class TileGrid : Control
     public override void _Draw()
     {
         if (_view is not { } view || _plan is not { } plan) return;
-        int seen = _cells.Count(cell => cell.Visible), ghosts = GhostsOf(view, seen);
+        int seen = Math.Clamp(view.Tiles.Count - _first, 0, plan.OnAPage), ghosts = GhostsOf(view, seen);
         for (int at = 0; at < ghosts; at++) Dashed.Draw(this, plan.Tile(seen + at).Grow(-2), Colours.Faint with { A = .6f }, 2);
         if (HasFocus(true) && _under is { } under) DrawRect(plan.Tile(under).Grow(3), Colours.Focus, false, 3);
     }

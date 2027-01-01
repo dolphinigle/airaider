@@ -33,8 +33,11 @@ internal sealed partial class JobsPiece : RoomPiece<BuildingPlateView>
     /// <summary>What it thinks of the one who is held: its number makes room for what they would add.</summary>
     public PlaceSays? Says
     {
+        private get;
         set
         {
+            if (field == value) return;
+            field = value;
             _plate.IsAsked = value is not null;
             _number?.Gain = value is { Welcome: Welcome.Good or Welcome.Best } ? value.Gain : null;
             Modulate = value is { Welcome: Welcome.Refused } ? new(.62f, .62f, .62f) : Colors.White;

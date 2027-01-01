@@ -1,4 +1,3 @@
-using System.Diagnostics;
 using System.Globalization;
 using Godot;
 using Misfits.Core;
@@ -22,6 +21,8 @@ namespace Misfits.Game.Measure;
 internal sealed partial class LagTest(Node on, KitTools kit, OpenThings open)
 {
     private const int Pictures = 60, Times = 5, Faults = 3, Rounds = 3, Planted = 20, LongestWait = 180;
+    /// <summary>For whoever looks for a reason: only the steps with this in their name, or this|or this, and one round of each.</summary>
+    private const string Only = "--only=";
     private const double Longest = 1000.0 / Pictures;
     // The largest the game shows. The old ground, fort/shared/ground3 (55 MB opened), is larger and took 20 ms; the finished lands replaced it.
     private static readonly string[] Heaviest = ["land/volcanic/winter-front", "land/volcanic/winter-ground", "land/volcanic/deep"];
@@ -32,17 +33,14 @@ internal sealed partial class LagTest(Node on, KitTools kit, OpenThings open)
     private enum Verdict { Holds, Lags, NotMeasured }
 
     private readonly Reading _company = SomeCompany.Of("full");
-    private readonly List<double> _work = [];
+    private FrameWork Work => field ??= new(on);
     private FortPageView Full => field ??= _company.FortPageView(coming: null);
-    private int _waited;
-    private long _began;
-    private double _stood;
+    private int _waited, _rounds = Rounds;
 
     public static async void Run(Node on, KitTools kit, OpenThings open)
     {
-        LagTest test = new(on, kit, open);
         Verdict verdict = Verdict.Lags;
-        try { verdict = await test.All(OS.GetCmdlineUserArgs().Contains("--pause")); }
+        try { verdict = await new LagTest(on, kit, open).All(OS.GetCmdlineUserArgs().Contains("--pause")); }
         catch (Exception broken) { GD.Print("FAULT: " + broken); }
         on.GetTree().Quit(verdict switch { Verdict.Holds => 0, Verdict.Lags => 1, _ => 3 });
     }
@@ -55,8 +53,7 @@ internal sealed partial class LagTest(Node on, KitTools kit, OpenThings open)
         // The window is tiny, because a screen nobody sees copies every picture by hand (30 ms); the game itself is drawn at full size.
         on.GetWindow().ContentScaleMode = Window.ContentScaleModeEnum.Viewport;
         // What counts is the work of a frame, from its beginning until it is drawn: how evenly the PC wakes the game between two frames isn't ours.
-        on.GetTree().ProcessFrame += () => (_began, _stood) = (Stopwatch.GetTimestamp(), Stood());
-        RenderingServer.FramePostDraw += () => _work.Add(Stopwatch.GetElapsedTime(_began).TotalMilliseconds - (Stood() - _stood));
+        Work.Begin();
         await Wait(60);
         GD.Print($"Drawn at {on.GetViewport().GetVisibleRect().Size} by {RenderingServer.GetVideoAdapterName()}");
         if (RenderingServer.GetVideoAdapterType() == RenderingDevice.DeviceType.Cpu)
@@ -65,7 +62,9 @@ internal sealed partial class LagTest(Node on, KitTools kit, OpenThings open)
             return Verdict.NotMeasured;
         }
         List<Verdict> verdicts = [];
-        foreach (Step step in Steps(isPaused)) verdicts.Add(await Judge(step));
+        string? only = OS.GetCmdlineUserArgs().FirstOrDefault(one => one.StartsWith(Only, StringComparison.Ordinal))?[Only.Length..];
+        if (only is not null) _rounds = 1;
+        foreach (Step step in Steps(isPaused).Where(step => only is null || only.Split('|').Any(part => step.Name.Contains(part, StringComparison.Ordinal)))) verdicts.Add(await Judge(step));
         Verdict all = verdicts.Contains(Verdict.Lags) ? Verdict.Lags : verdicts.Contains(Verdict.NotMeasured) ? Verdict.NotMeasured : Verdict.Holds;
         GD.Print(all switch { Verdict.Holds => "Nothing lags.", Verdict.Lags => "It lags.", _ => "Not all could be measured: other programs keep the PC busy." });
         return all;
@@ -138,7 +137,7 @@ internal sealed partial class LagTest(Node on, KitTools kit, OpenThings open)
         return new("everything on the fort's page changes", async () =>
         {
             fort = OpenFort();
-            while (!kit.Pictures.IsComplete) await Wait(1);
+            await Settled();
         }, async () =>
         {
             fort!.Show(other);
@@ -154,7 +153,7 @@ internal sealed partial class LagTest(Node on, KitTools kit, OpenThings open)
         return new("the camera goes from end to end of the fort, near and far", async () =>
         {
             stage = OpenFort().Stage;
-            while (!kit.Pictures.IsComplete) await Wait(1);
+            await Settled();
         }, async () =>
         {
             for (int frame = 0; frame < 120; frame++)
@@ -194,7 +193,7 @@ internal sealed partial class LagTest(Node on, KitTools kit, OpenThings open)
             list = new(kit, Picking.OfCompany, PeopleListState.AtFirst with { IsCards = areCards }, _ => { });
             open.Open(list, Layer.Page);
             list.Show(game.Roster());
-            while (!kit.Pictures.IsComplete) await Wait(1);
+            await Settled();
         }, async () =>
         {
             for (int frame = 0; frame < 120; frame++)
@@ -224,7 +223,7 @@ internal sealed partial class LagTest(Node on, KitTools kit, OpenThings open)
 
     private async Task<Verdict> Judge(Step step)
     {
-        for (int slow = 0; slow < Rounds;)
+        for (int slow = 0; slow < _rounds;)
         {
             OtherPrograms others = new();
             bool isFast = await HoldsOnce(step, others);
@@ -253,19 +252,23 @@ internal sealed partial class LagTest(Node on, KitTools kit, OpenThings open)
     private async Task<bool> HoldsOnce(Step step, OtherPrograms others)
     {
         List<double> worst = [];
+        List<string> slow = [];
         for (int time = 0; time < Times; time++)
         {
             await step.Ready();
             await Wait(5);
-            _work.Clear();
+            Work.Begin();
             await step.Play();
-            worst.Add(_work.DefaultIfEmpty().Max());
+            worst.Add(Work.Longest);
+            // The first time is slower for everybody; the next slowest shows what is ours.
+            if (time == 1 || time > 1 && worst[time] == worst.Skip(1).Max()) slow = [.. Work.Over(Longest)];
             open.CloseAll();
         }
         bool isFast = worst.Count(frame => frame > Longest) < Faults;
         double busy = others.Cores;
         string says = isFast ? "ok   " : busy <= OtherPrograms.Bearable ? "LAGS " : "busy ";
-        GD.Print(string.Create(CultureInfo.InvariantCulture, $"{says} {step.Name}: longest frame {string.Join(", ", worst.Select(frame => frame.ToString("0.0", CultureInfo.InvariantCulture)))} ms; others used {busy:0.0} cores"));
+        GD.Print(string.Create(CultureInfo.InvariantCulture, $"{says} {step.Name}: longest frame {string.Join(", ", worst.Select(frame => frame.ToString("0.0", CultureInfo.InvariantCulture)))} ms; {Work.Usual}; others used {busy:0.0} cores"));
+        if (!isFast) foreach (string frame in slow) GD.Print("      " + frame);
         return isFast;
     }
 
@@ -276,8 +279,11 @@ internal sealed partial class LagTest(Node on, KitTools kit, OpenThings open)
         await Wait(10);
     }
 
-    /// <summary>How long, in milliseconds, the game stood ready and other programs had the processor: Linux counts it. Waiting for the disk or for each other isn't in it.</summary>
-    private static double Stood() => double.Parse(File.ReadAllText("/proc/thread-self/schedstat").Split(' ')[1], CultureInfo.InvariantCulture) / 1e6;
+    /// <summary>Everything is made and every picture is there.</summary>
+    private async Task Settled()
+    {
+        while (!kit.Turns.IsIdle || !kit.Pictures.IsComplete) await Wait(1);
+    }
 
     private static Task Nothing() => Task.CompletedTask;
 

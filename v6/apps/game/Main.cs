@@ -22,17 +22,18 @@ public sealed partial class Main : Control
     {
         string[] asked = OS.GetCmdlineUserArgs();
         TipLayer tips = new();
+        Turns turns = new();
         Toasts toasts = new();
         IMediaSource media = MediaHere.Open(out _);
         PictureLoader pictures = new(media, PictureLimits.Usual);
         SoundPlayer sounds = new(media);
         Phrasebook book = new(Teller.Of(ContentHere.Folder, "en"), isStretched: asked.Contains("--long"));
-        KitTools kit = new(book, pictures, new(media), tips, sound => sounds.Play(sound));
+        KitTools kit = new(book, pictures, new(media), tips, turns, sound => sounds.Play(sound));
 
         string? piece = After(asked, Kit + "=");
         Control ground = new();
         OpenThings open = new(ground, kit.Sound);
-        foreach (Node part in new Node[] { pictures, sounds, open, toasts, tips }) AddChild(part);
+        foreach (Node part in new Node[] { pictures, sounds, turns, open, toasts, tips }) AddChild(part);
         MoveChild(GetNode("BuildNumber"), -1);
         GetNode<Label>("BuildNumber").Text = BuildNumber.Short;
 

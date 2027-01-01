@@ -21,7 +21,7 @@ internal sealed partial class TilesSheet : InsideSheet
     private readonly List<BrushRow> _brushes = [];
     private readonly Control _sum = new() { MouseFilter = MouseFilterEnum.Ignore }, _toggles = new() { MouseFilter = MouseFilterEnum.Ignore }, _foot = new() { MouseFilter = MouseFilterEnum.Ignore };
     private InsideView? _view;
-    private (Seq<ToggleView>? Toggles, Seq<GoodView>? Goods, WorkSumView? Sum) _laid;
+    private (Seq<ToggleView>? Toggles, Seq<GoodView>? Goods) _laid;
     private TilesPlan? _plan;
     private int? _brush;
     private int _first;
@@ -50,13 +50,13 @@ internal sealed partial class TilesSheet : InsideSheet
         _plan = new(tiles.Tiles.Count + Math.Max(1, tiles.Ghosts), tiles.Brushes.Count, view.Toggles is not null, Size);
         if (_first >= tiles.Tiles.Count + 1) _first = 0;
         LaySum(view, tiles);
-        LayToggles(view);
         Lie(_grid, _plan.Tiles);
         _grid.Brush = _brush;
         _grid.Show(tiles, _plan, _first, view.Sum?.Skill is { } skill ? Signs.Of(skill.Key) : null);
-        LayBrushes(tiles);
-        LayFoot(tiles);
-        _laid = (view.Toggles?.Toggles, view.ToggleGoods, view.Sum);
+        _kit.Turns.Forget(this);
+        _kit.Turns.Take(this, () => LayToggles(view));
+        _kit.Turns.Take(this, () => LayBrushes(tiles));
+        _kit.Turns.Take(this, () => LayFoot(tiles));
     }
 
     public override bool StepBack()
@@ -111,6 +111,7 @@ internal sealed partial class TilesSheet : InsideSheet
         Lie(_toggles, _plan!.Toggles);
         if (_laid.Toggles == view.Toggles?.Toggles && _laid.Goods == view.ToggleGoods) return;
         ToggleRow.Fill(_kit, _toggles, view, _does);
+        _laid = (view.Toggles?.Toggles, view.ToggleGoods);
     }
 
     private void LayBrushes(TilesView tiles)

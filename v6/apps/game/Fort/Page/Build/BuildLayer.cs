@@ -21,6 +21,7 @@ internal sealed partial class BuildLayer : Control
     private readonly RoomPictures _rooms;
     private readonly Control _marks = new() { MouseFilter = MouseFilterEnum.Ignore, ClipContents = true };
     private readonly Shelf _shelf;
+    private readonly Dictionary<Spot, PlaceMark> _laid = [];
     private Playing? _playing;
     private BuildView? _view;
     private Control? _side;
@@ -98,7 +99,7 @@ internal sealed partial class BuildLayer : Control
     /// <summary>For pictures and tests: presses the place, as the player would.</summary>
     internal void Press(Spot where) => Press(_stage.OnPage(FortLayout.FrameOf(where)).GetCenter());
 
-    internal IEnumerable<MarkOf> Marks => All().Select(mark => mark.Mark);
+    internal IEnumerable<MarkOf> Marks => _laid.Values.Select(mark => mark.Mark);
 
     private void Drop()
     {
@@ -161,11 +162,34 @@ internal sealed partial class BuildLayer : Control
         LiftedRoomView? lifted = _lifted is { } from ? game.Lifted(from) : null;
         BuildingToBuildView? sign = _sign is { } picked ? game.ToBuild(picked) : null;
         _shelf.Show(view.Families, _sign, place);
-        foreach (PlaceMark old in All()) old.QueueFree();
-        foreach (MarkOf mark in MarksFor(game, view, sign, lifted)) _marks.AddChild(new PlaceMark(_kit, mark));
+        LayMarks(MarksFor(game, view, sign, lifted));
         LaySide(game, sign, place, lifted);
         Follow();
         Place();
+    }
+
+    /// <summary>A mark that says the same as before stays; the others come a few in each picture.</summary>
+    private void LayMarks(List<MarkOf> marks)
+    {
+        _kit.Turns.Forget(_marks);
+        Dictionary<Spot, PlaceMark> before = new(_laid);
+        _laid.Clear();
+        foreach (MarkOf mark in marks)
+        {
+            if (before.GetValueOrDefault(mark.Where) is { } old && old.Mark == mark)
+            {
+                _laid.Add(mark.Where, old);
+                before.Remove(mark.Where);
+            }
+            else _kit.Turns.Take(_marks, () =>
+            {
+                PlaceMark made = new(_kit, mark);
+                _laid.Add(mark.Where, made);
+                _marks.AddChild(made);
+                Follow(made);
+            });
+        }
+        foreach (PlaceMark gone in before.Values) gone.QueueFree();
     }
 
     private List<MarkOf> MarksFor(Reading game, BuildView view, BuildingToBuildView? sign, LiftedRoomView? lifted)
@@ -240,24 +264,24 @@ internal sealed partial class BuildLayer : Control
     private void Follow()
     {
         if (!Visible) return;
-        foreach (PlaceMark mark in All())
-        {
-            Rect2 place = _stage.OnPage(FortLayout.FrameOf(mark.Mark.Where));
-            mark.Visible = new Rect2(Vector2.Zero, Size).Intersects(place);
-            if (mark.Visible) mark.Lie(place);
-        }
+        foreach (PlaceMark mark in _laid.Values) Follow(mark);
+    }
+
+    private void Follow(PlaceMark mark)
+    {
+        Rect2 place = _stage.OnPage(FortLayout.FrameOf(mark.Mark.Where));
+        mark.Visible = new Rect2(Vector2.Zero, Size).Intersects(place);
+        if (mark.Visible) mark.Lie(place);
     }
 
     private void Under(Vector2 at)
     {
         if (!Visible) return;
         PlaceMark? under = MarkAt(at);
-        foreach (PlaceMark mark in All()) mark.IsUnder = mark == under && mark.CanBePressed;
+        foreach (PlaceMark mark in _laid.Values) mark.IsUnder = mark == under && mark.CanBePressed;
     }
 
     internal bool CanPress(Vector2 at) => Visible && MarkAt(at) is { CanBePressed: true };
 
-    private PlaceMark? MarkAt(Vector2 at) => All().FirstOrDefault(mark => mark.Visible && new Rect2(mark.Position, mark.Size).HasPoint(at));
-
-    private IEnumerable<PlaceMark> All() => _marks.GetChildren().OfType<PlaceMark>().Where(mark => !mark.IsQueuedForDeletion());
+    private PlaceMark? MarkAt(Vector2 at) => _laid.Values.FirstOrDefault(mark => mark.Visible && new Rect2(mark.Position, mark.Size).HasPoint(at));
 }
