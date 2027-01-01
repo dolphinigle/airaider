@@ -9,17 +9,17 @@ namespace Misfits.Game.Fort.Page;
 internal abstract partial class SidePanel : PanelContainer
 {
     private const int Edge = 14;
-    private const float PictureHigh = 142;
+    private const float UsuallyHigh = 142;
 
     /// <param name="closes">What the cross on the picture says and does.</param>
-    /// <param name="isOnPaper">Otherwise it lies dark over the fort.</param>
-    protected SidePanel(KitTools kit, string picture, Line close, Action closes, bool isOnPaper = false)
+    /// <param name="onPaper">How high its picture is on the paper of a page. None: it lies dark over the fort.</param>
+    protected SidePanel(KitTools kit, string picture, Line close, Action closes, float? onPaper = null)
     {
-        if (isOnPaper) AddThemeStyleboxOverride("panel", new StyleBoxEmpty { ContentMarginLeft = 22, ContentMarginRight = 24, ContentMarginTop = 20, ContentMarginBottom = 20 });
+        if (onPaper is not null) AddThemeStyleboxOverride("panel", new StyleBoxEmpty { ContentMarginLeft = 22, ContentMarginRight = 24, ContentMarginTop = 20, ContentMarginBottom = 20 });
         else Framed.PlateUnder(this, Colours.Plate with { A = .94f }, Colours.Gilt, Edge, Edge);
         Rows.AddThemeConstantOverride("separation", 9);
         AddChild(Rows);
-        PictureBox room = new(kit, picture, fills: true) { CustomMinimumSize = new(0, PictureHigh) };
+        PictureBox room = new(kit, picture, fills: true) { CustomMinimumSize = new(0, onPaper ?? UsuallyHigh) };
         RoundButton cross = new(kit, "buttons/clear", close, 40, closes);
         room.AddChild(cross);
         room.Resized += () => cross.Position = new(room.Size.X - 48, 8);

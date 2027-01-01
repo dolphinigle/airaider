@@ -76,7 +76,7 @@
       { "folder": "assets/decorations", "files": "(.+)\\.webp", "key": "decorations/$1" }
     ] },
     { "set": "flag", "group": "fort", "from": [
-      { "folder": "assets/flag", "files": "(pole|(?:emblems|patterns)/.+)\\.webp", "key": "flag/$1" }
+      { "folder": "assets/flag", "files": "(pole|tree-banner|(?:emblems|patterns)/.+)\\.webp", "key": "flag/$1" }
     ] },
     { "set": "events", "group": "events", "from": [
       { "folder": "work/airaider-events/pics", "files": "([enp]\\d+[tb\\d]*-\\d+)\\.webp", "key": "events/$1" }
