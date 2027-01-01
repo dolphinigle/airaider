@@ -1,15 +1,22 @@
 # Buildings that open at a Prestige tier
 
-**Draft, folder 4, 2 January 2027; the designer has not said yes yet.** The ruling: D-1103 points 4371, 4372 and the one of 2 January ("do not swap recruit and potion"). Page: https://claude.ai/artifact/49e1VsGjJupbprKXUpEJjh. **The ladder's rewards stay exactly as they are.** Each building opens on the first step of its tier. Weeks are the balance paper's.
+**Ruled by the designer on 2 January 2027** (D-1103 points 4403 to 4417; page https://claude.ai/artifact/49e1VsGjJupbprKXUpEJjh). Weeks are the balance paper's. A tier's first reward comes with the tier's event; all rewards not named here stay as they were.
 
-| Prestige | Tier | About week | Opens | What goes with it | Goal that appears |
-|---|---|---|---|---|---|
-| 22 | 2 Obscure | 3 | Market, Hostel | the Hostel's opening event: 2 recruits (4398) | The market; The first recruit |
-| 28 | 3 Noticed | 9 | Prison, Supply Room | the Prison's opening event: a captive (4398) | The first captive; Battle items (new, split from Well prepared) |
-| 34 | 4 Mentioned | 15 | Relic Room, Contracts Office | the relic on this step | The first relic; The first contract |
-| 51 | 5 Familiar | 27 | Training Hall, Warehouse | the recruit on this step; the Warehouse's opening event: an item (4398) | Changing sides; Learning a skill (new, split from Looking for a skill); Better relics |
-| 77 | 6 Recognized | 42 | Envoy's Office, Holiday Room | the relic on this step | The first gift; The first vacation |
-| 102 | 7 Well-known | 54 | Mail Room | the captive on this step | Old friends |
+| Prestige | When | Opens | Reward | Goals that open |
+|---|---|---|---|---|
+| 0, tier 0 | week 1 | War Room (Gate and Dormitory stand) | the main character alone | The first quest |
+| 10, tier 1 | the end of week 1, by the Gate | Farm, Work Yard, the ten Prestige buildings | 2 recruits | Introduction to Fame, to Production, to Fortune |
+| 15, a step, no tier | the end of week 2, with one at work in a Prestige building | the Morale buildings | none | Introduction to Morale |
+| 22, tier 2 | about week 3 | Hostel; the workshops, Mine, Pasture, Hunter's Lodge (the last four are Claude's reading) | none | The first recruit |
+| 25 | | Market | none | The Market |
+| 28, tier 3 | 9 | Warehouse | 5★ recruit | The first items |
+| 34, tier 4 | 15 | Relic Room | 3★ relic | The first relic; then Better relics |
+| 51, tier 5 | 27 | Supply Room | 3★ recruit | Battle items (new, split from Well prepared) |
+| 77, tier 6 | 42 | Prison, Training Hall; behind the Prison all captives' and thralls' buildings, as before | 3.5★ relic | The first captive; Learning a skill (new, split from Looking for a skill) |
+| 102, tier 7 | 54 | Contracts Office, Envoy's Office | 3.5★ captive | The first contract; The first gift |
+| 143, tier 8 | 69 | Holiday Room, Mail Room | 4★ relic, a skill raised | The first vacation; Old friends |
 
-- What a building needs today stays as well (the Supply Room and the Contracts Office the Map Room, the Training Hall, the Holiday Room and the Mail Room the Hostel, the Warehouse the Relic Room, the Envoy's Office the Market).
-- **Goals that change:** *Well prepared* keeps its first two steps (a skill check, a weak element) and its time; its Supply Room steps become *Battle items*. *Looking for a skill* keeps the Hostel's steps; the Training Hall's become *Learning a skill*. *The first items* loses its step "Build the Warehouse", which *Better relics* has too. *The first vacation* and *Old friends* no longer wait for 6 manpower, *The first captive* and *The first contract* no longer for the goal before them alone.
+- **Gone:** the chest at 11 Prestige, the potion at 22, the chest at 25.
+- **What a building needs stays,** but for the Warehouse: it no longer needs the Relic Room. What opens hangs on a rung, not only on a tier.
+- **Goals (Claude's):** each opens with its building. *Well prepared* keeps its first two steps and its time; its Supply Room steps become *Battle items*. *Looking for a skill* keeps the Hostel's steps; the Training Hall's become *Learning a skill*. *The first vacation* and *Old friends* no longer wait for 6 manpower. Goals that ask for a building of a later tier wait for it.
+- **For the balance pass:** the paper has the Contracts Office from level 2 on and a third of all progress from its side incomes.

@@ -37,6 +37,7 @@ The method every table shares is in [tables.md](tables.md). How a room or a ques
 - **"Along its edge" put a battlement at the front edge,** people standing on it (pt 2997): say "at the back".
 - **A room is only one floor, with no way up or down to another** (pt 3018); steps and ladders inside it, such as to a bunk or an altar, are fine.
 - **A production room shows what the building makes** (pt 3008), at its tier or lower: E-0691 `made.txt`; the Farm many crops, the Pasture many kinds of animals. *Claude's:* `sense.py` checks the rows.
+- **To change (pt 4414): the Pasture becomes an indoor barn and may stand on upper floors;** not designed or drawn yet, so what this page says of it is the old look.
 - **The Farm and the Pasture are outdoors** (pt 3094, replaces pt 3018): open ground, no walls, a low fence at the back. **Every other room is indoors with a back wall, unless being outside is its point** (pt 3094): the yards, the Shrine, the Laundry, the Garden. Half outdoors means a row of posts from edge to edge, never two bits of wall that lead nowhere; a terrace is seen through one framed opening in a full back wall. **Rooms do not share one layout:** the main things of like rooms stand in different places. **The floor fits what the people do there:** the Farm's is dirt all the way to the front, since farmers shovel; *Claude's:* the Work Yard's too.
 - **Red and gold lion banners come in by themselves** and turn every room into a throne room from afar: "no banners, flags or coats of arms", unless the row has them.
 
