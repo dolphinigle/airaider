@@ -26,7 +26,14 @@ TITLES = {"hooves": "effect/hooves-on-the-ground", "lance": "effect/wood-breaks"
           "s-complete": "victory-settlement-randommind-medieval-victory-theme",
           "f-fire": "effect/fire-crackling", "f-bell": "ambience/church-bell", "f-merry": "hold-peritune-folk-dance", "f-cheer": "ambience/cheering-crowd", "f-drum": "effect/drum-beat",
           "f-drums-far": "ambience/war-drums-far-off", "f-nail": "effect/hammer-on-wood", "f-purse": "effect/bag-of-coins-drops", "f-coins": "effect/coins-dropped-one-by-one",
-          "f-horn": "effect/horn-blown", "f-horn-2": "effect/horn-blown", "p-leaves": "ambience/leaves-rustling", "p-wings": "ambience/wings"}
+          "f-horn": "effect/horn-blown", "f-horn-2": "effect/horn-blown", "p-leaves": "ambience/leaves-rustling", "p-wings": "ambience/wings",
+          # The place banners' (E-0793).
+          "p-wind": "ambience/strong-wind", "p-snow": "ambience/snow-sliding", "p-parrot": "ambience/parrot", "p-frogs": "ambience/frogs-and-toads",
+          "p-plop": "ambience/fish-splashing", "p-corn": "ambience/reeds-and-grass", "p-eagle": "ambience/bird-of-prey", "p-rumble": "ambience/deep-rumble",
+          "p-sand": "ambience/sand-blowing", "p-gaps": "ambience/wind-moaning-through-gaps", "p-stream": "ambience/stream-or-river", "p-fish": "ambience/fish-splashing",
+          "p-waves": "ambience/waves-on-a-shore", "p-gulls": "ambience/gulls", "p-ice": "ambience/ice-cracking", "p-bats": "ambience/bats",
+          "p-pebbles": "ambience/pebbles-or-dust-trickling", "p-torch": "ambience/torch", "p-bell": "ambience/small-bell", "p-church": "ambience/church-bell",
+          "p-flags": "ambience/cloth-or-banners-flapping", "p-shimmer": "ambience/bright-shimmer"}
 
 # Those of a check, made for it (E-0794), and where they are from.
 SARDIN, KENNEY = "BigSoundBank (Joseph Sardin), free and royalty free", "CC0 1.0 (Kenney)"

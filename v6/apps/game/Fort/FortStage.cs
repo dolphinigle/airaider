@@ -213,8 +213,8 @@ public sealed partial class FortStage(KitTools kit) : Control
     private void Fit()
     {
         if (_picture is null) return;
-        // As far away as the painted land reaches, and never so near that the whole fort can't be seen.
-        _farthest = Math.Max(Size.X / _picture.Painted.Size.X, Math.Min(Whole().Scale, Size.X / _picture.Painted.Size.X * 1.2f));
+        // The widest view the land was laid out for; for a fort that is larger still until all of it is seen, as far as the land is painted.
+        _farthest = Math.Max(Size.X / _picture.Painted.Size.X, Math.Min(Whole().Scale, Size.X / LandPicture.WidestView));
         // Until the player has moved it, the camera goes with the page's size.
         Move(_isMoved ? _camera : Home());
     }

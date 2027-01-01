@@ -1,4 +1,5 @@
 using Godot;
+using Misfits.Core;
 using Misfits.Fort;
 using Misfits.Game.Pictures;
 using Misfits.Views;
@@ -11,6 +12,7 @@ namespace Misfits.Game.Fort;
 /// </summary>
 public sealed partial class FortLayout
 {
+    private static readonly Key<BuildingKind> Gate = new("gate");
     public const float Column = 1600, Storey = 784, RoomWide = 1440, RoomHigh = 720;
     /// <summary>A wall's width between two rooms.</summary>
     private const float Wall = Column - RoomWide;
@@ -64,8 +66,8 @@ public sealed partial class FortLayout
     public IReadOnlyList<FortLight> Windows => _windows;
     public IReadOnlyList<FlagPlace> Flags => _flags;
 
-    /// <summary>The middle between its two ends.</summary>
-    public float Middle => (_outline.First + _outline.Last + 1) * Column / 2;
+    /// <summary>The middle of its Gate, where the road ends.</summary>
+    public float GateAt => _view.Rooms.First(room => room.Building == Gate).Where.Column * Column + Column / 2;
 
     /// <summary>Everything that is built, with its roofs.</summary>
     public Rect2 Bounds { get => field == default ? field = Built() : field; }

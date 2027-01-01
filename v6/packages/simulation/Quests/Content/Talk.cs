@@ -45,6 +45,8 @@ public sealed record FeatNumbers(Share Blocked, Share Healed, Share AlmostDown, 
 public sealed record FeatTold(Feat Feat, int Weight, Key<Moment> Moment);
 
 /// <summary>As they leave.</summary>
+/// <param name="Shout">What anybody says as they set off.</param>
+/// <param name="Plain">Where nothing is special about it.</param>
 /// <param name="ByDifficulty">Where there is something to say about it.</param>
 /// <param name="Strange">What lies on the quest and makes it a bad time to go.</param>
 /// <param name="CouldBeHurt">Somebody would fall if the foes hit as much harder as makes a quest safe;</param>
@@ -52,7 +54,6 @@ public sealed record FeatTold(Feat Feat, int Weight, Key<Moment> Moment);
 /// <param name="SurelyHurt">even if they hit as softly as makes a quest hopeless.</param>
 public sealed record LeavingMoments(
     Key<Moment> Shout,
-    Key<Moment> Answer,
     Key<Moment> Plain,
     ImmutableSortedDictionary<Key<Difficulty>, Key<Moment>> ByDifficulty,
     Seq<Key<QuestCondition>> Strange,

@@ -508,6 +508,7 @@ Accepted (D-1103 point 2555). Both pictures are drawn from the working screens, 
 | ![Upgrades at tier V](../img/concept-art/screens/building-2-farm-upgrades-tier-v.jpg) `screens/building-2-farm-upgrades-tier-v.jpg` | Upgrades at V, all six tiers |
 | ![The smithy](../img/concept-art/screens/building-3-smithy.jpg) `screens/building-3-smithy.jpg` | The smithy at tier IV, week 80: five at work, 36 tiles, three blocked, three toggles, nine goods, six materials (`#smithy`) |
 | ![Its upgrades](../img/concept-art/screens/building-3-smithy-upgrades.jpg) `screens/building-3-smithy-upgrades.jpg` | The smithy's upgrades at III (`#smithy-ups-c-3`) |
+| ![An upgrade opened](../img/concept-art/screens/building-20-upgrade-opened.jpg) `screens/building-20-upgrade-opened.jpg` | **An upgrade pressed (pt 4394):** its sheet has come up from the bottom over the workers' strip, as high as it needs, the room visible above: what it is, one sentence on what it does, made from, used for, the price, Buy. Pressing buys nothing. Another upgrade changes the sheet without closing it; the cross, Escape or the same upgrade lets it sink (*Claude's*) |
 
 Of 1920 x 1080:
 - **Top, 48: the game's top bar, on every screen:** "The top bar", below. **No building's sheet shows gold or Prestige.** Sheets are cut straight with a thin printed line, never torn (point 2662).

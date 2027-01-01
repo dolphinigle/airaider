@@ -15,6 +15,7 @@ internal sealed class SquadMoves(SquadPage page, SquadPicker picker, Playing pla
     private PersonView? _who;
 
     public Rect2 Free => new Rect2(Vector2.Zero, page.Size).Grow(-8);
+    public CardSide? ShowsCard => null;
 
     public PersonView? PersonAt(Vector2 at)
     {

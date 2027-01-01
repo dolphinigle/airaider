@@ -13,7 +13,7 @@ namespace Misfits.Game.Fort.Page.Held;
 /// </summary>
 internal sealed partial class Hand : Control
 {
-    private const float Centimetre = .75f, OnCard = .3f, ReachesUp = 25, BeforeADrag = 7, NoteBeside = 52, NoteUp = 34;
+    private const float Centimetre = .75f, OnCard = .3f, ReachesUp = 25, BeforeADrag = 7, NoteBeside = 52, NoteUp = 34, HandWide = 120;
     private const double Longest = .8, FliesHome = .3, FliesDown = .33, NoteStays = 1.7;
     private const float Arc = 46;
 
@@ -24,6 +24,7 @@ internal sealed partial class Hand : Control
     private readonly Control _hangs = new() { MouseFilter = MouseFilterEnum.Ignore };
     private readonly Figure _figure;
     private readonly Note _note;
+    private readonly HeldCard _card;
     private readonly Swing _swing = new();
     private Doing _doing;
     private PersonView? _who;
@@ -39,6 +40,7 @@ internal sealed partial class Hand : Control
         (_kit, _ground, MouseFilter) = (kit, ground, MouseFilterEnum.Ignore);
         _figure = new(kit);
         _note = new(kit) { Visible = false };
+        _card = new(kit);
         _hangs.Visible = false;
         _hangs.AddChild(_figure);
     }
@@ -58,8 +60,7 @@ internal sealed partial class Hand : Control
     public override void _Ready()
     {
         SetAnchorsAndOffsetsPreset(LayoutPreset.FullRect);
-        AddChild(_hangs);
-        AddChild(_note);
+        foreach (Control part in new Control[] { _card, _hangs, _note }) AddChild(part);
     }
 
     public override void _Input(InputEvent happened)
@@ -156,6 +157,7 @@ internal sealed partial class Hand : Control
         CreateTween().TweenProperty(_hangs, "scale", Vector2.One, .12);
         Input.SetDefaultCursorShape(Input.CursorShape.Drag);
         _ground.Lifted(who, _pointer);
+        if (_ground.ShowsCard is { } side) _card.Show(who, side);
         Place();
     }
 
@@ -174,10 +176,15 @@ internal sealed partial class Hand : Control
     private void Place()
     {
         (_hangs.Position, _hangs.Rotation) = (_swing.At, _swing.Turned);
-        if (!_note.Visible) return;
-        Rect2 free = _ground.Free;
+        Rect2 free = _ground.Free, hand = new(_swing.At - new Vector2(HandWide / 2, 0), HandWide, 2 * _body);
+        if (!_note.Visible)
+        {
+            _card.Follow(free, hand);
+            return;
+        }
         bool isLeft = _swing.At.X + NoteBeside + _note.Size.X > free.End.X;
         _note.Position = new Vector2(isLeft ? _swing.At.X - NoteBeside - _note.Size.X : _swing.At.X + NoteBeside, Math.Clamp(_swing.At.Y - NoteUp, free.Position.Y, Math.Max(free.Position.Y, free.End.Y - _note.Size.Y))).Round();
+        _card.Follow(free, hand.Merge(new(_note.Position, _note.Size)));
     }
 
     // The scruff is where the drawing hangs; all else follows from it.
@@ -229,6 +236,7 @@ internal sealed partial class Hand : Control
     private void End()
     {
         _note.Visible = false;
+        _card.Leave();
         Input.SetDefaultCursorShape();
         _ground.LetGo();
     }

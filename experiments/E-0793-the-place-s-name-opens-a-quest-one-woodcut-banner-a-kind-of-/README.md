@@ -61,8 +61,36 @@ Same strip, style, length and rules as the five titles (E-0791 `FIVE.md`): cut-o
 | f-horn, f-horn-2 | effect/horn-blown-2 and -1, whole | CC0 (VSCO 2 CE) |
 | p-leaves | ambience/leaves-rustling-1, 2 to 5.4 s | Sonniss GDC |
 | p-wings | ambience/wings-2 | CC0 |
+| p-wind | ambience/strong-wind-1, 0 to 3.4 s | as in `sounds.json` |
+| p-snow | ambience/snow-sliding-2, 0 to 0.6 s | as in `sounds.json` |
+| p-parrot | ambience/parrot-3, 0 to 1.2 s | as in `sounds.json` |
+| p-frogs | ambience/frogs-and-toads-1, 2 to 5.4 s | as in `sounds.json` |
+| p-plop | ambience/fish-splashing-3, 0 to 0.5 s | as in `sounds.json` |
+| p-corn | ambience/reeds-and-grass-1, 3.6 to 7.0 s | as in `sounds.json` |
+| p-eagle | ambience/bird-of-prey-1, 0 to 0.6 s | as in `sounds.json` |
+| p-rumble | ambience/deep-rumble-1, 0 to 3.4 s | as in `sounds.json` |
+| p-sand | ambience/sand-blowing-1, 0.5 to 3.9 s | as in `sounds.json` |
+| p-gaps | ambience/wind-moaning-through-gaps-1, 0 to 3.4 s | as in `sounds.json` |
+| p-stream | ambience/stream-or-river-1, 14 to 17.4 s | as in `sounds.json` |
+| p-fish | ambience/fish-splashing-1, 0 to 0.9 s | as in `sounds.json` |
+| p-waves | ambience/waves-on-a-shore-1, 3.4 to 6.8 s | as in `sounds.json` |
+| p-gulls | ambience/gulls-2, 0 to 1.5 s | as in `sounds.json` |
+| p-ice | ambience/ice-cracking-1, 0.4 to 1.6 s | as in `sounds.json` |
+| p-bats | ambience/bats-1, 1.2 to 4.0 s | as in `sounds.json` |
+| p-pebbles | ambience/pebbles-or-dust-trickling-1, 4 to 5.5 s | as in `sounds.json` |
+| p-torch | ambience/torch-1, 0.5 to 3.9 s | as in `sounds.json` |
+| p-bell | ambience/small-bell-2, 0 to 1.7 s | as in `sounds.json` |
+| p-church | ambience/church-bell-1, 0 to 3.1 s | as in `sounds.json` |
+| p-flags | ambience/cloth-or-banners-flapping-1, 0 to 3.2 s | as in `sounds.json` |
+| p-shimmer | ambience/bright-shimmer-1, 4.4 to 7.8 s | as in `sounds.json` |
 
 ## Result
 
-- **The five titles are accepted** (point 4352: "five new banners look great").
-- **The forest**, first drawing: dark crows vanished before the dark trees and trees repeated; a white pigeon, a birch and a beech were added.
+- **The five titles are accepted** (point 4352: "five new banners look great"), in the assets since 4f3a43365.
+- **The forest is accepted** (1 January 2027, the designer, passed on by folder 4: "forest banenr looks great."). Its first drawing had dark crows that vanished before the dark trees, and trees that repeated; a white pigeon, a birch and a beech were added.
+- **The other 17** are drawn in the same manner, one sheet each, none drawn twice. Haiku on stills at .5, 1, 1.6 and 2.4 s: every one told at a glance, names whole, no head of the stage covered. What it asked for on the way was nearly always the same: **the small thing that moves was too small** (frog, flags, eagle, ice, falling stone, stars); they were made larger. Left as it is: the same tree or wall stands twice in a banner, as in the accepted forest. A few last touches after the last look were looked at by nobody (river: one more clump of reeds, a larger fish; jungle: a smaller parrot; desert: the sand lower). The designer has not seen the 17 yet; nobody has heard the sounds.
+- **Two pictures that change places (wings up, wings down) keep one scale, not one width** (`scale` in the row): a bat with its wings down is half as wide.
+
+## Next
+
+The designer looks at the 17; then `status: done`.

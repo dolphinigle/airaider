@@ -56,29 +56,29 @@ public sealed class TalkTests : Going
     }
 
     [Fact]
-    public void OneSaysWhatIsSpecialAndAnotherAnswers()
+    public void OneOfThemSaysOneLineAsTheyLeave()
     {
         HashSet<string> said = [];
+        HashSet<Id<Unit>> speakers = [];
         foreach (Talk talk in Often(_card with { Client = new(new("elven-woods"), Gender.Woman), Mods = [new("ironclad")], Odd = new(Share.All, Share.All) { Skill = new("ranged") }, Rooms = [Boss(1), Treasure(1)] }))
         {
-            Assert.Equal((_ann, "out/shout"), Assert.Single(Said(talk, SaidWhen.Shout)));
             (Id<Unit> envoys, string answer) = Assert.Single(Said(talk, SaidWhen.ToEnvoy));
             Assert.Equal((Standing.Merc, "envoy/elven"), (_game.Now.Unit(envoys).Standing, answer));
-            (Id<Unit> By, string What)[] leaving = Said(talk, SaidWhen.Leaving);
-            Assert.Equal((2, "out/answering-the-first-one"), (leaving.Length, leaving[1].What));
-            Assert.NotEqual(leaving[0].By, leaving[1].By);
-            if (leaving[0].What == "out/client-wants-my-skill") Assert.Equal(_bob, leaving[0].By);
-            if (leaving[0].What == "out/i-am-no-fighter") Assert.Equal(_cid, leaving[0].By);
-            said.Add(leaving[0].What);
+            (Id<Unit> by, string what) = Assert.Single(Said(talk, SaidWhen.Shout));
+            if (what == "out/client-wants-my-skill") Assert.Equal(_bob, by);
+            if (what == "out/i-am-no-fighter") Assert.Equal(_cid, by);
+            said.Add(what);
+            speakers.Add(by);
         }
-        Assert.Superset(new HashSet<string> { "out/client-wants-my-skill", "out/client-wants-a-skill-i-lack", "out/i-am-no-fighter", "out/enemies-are-very-tough" }, said);
+        Assert.Superset(new HashSet<string> { "out/shout", "out/client-wants-my-skill", "out/client-wants-a-skill-i-lack", "out/i-am-no-fighter", "out/enemies-are-very-tough" }, said);
         Assert.DoesNotContain("out/plain-job", said);
+        Assert.Equal(3, speakers.Count);
     }
 
     [Fact]
     public void AJobLikeAnyOtherIsAPlainJob()
     {
-        Assert.Contains(Often(Boss(1), Treasure(1)), talk => Said(talk, SaidWhen.Leaving)[0].What == "out/plain-job");
+        Assert.Contains(Often(Boss(1), Treasure(1)), talk => Said(talk, SaidWhen.Shout)[0].What == "out/plain-job");
         Assert.All(Often(Boss(1), Treasure(1)), talk => Assert.Empty(Said(talk, SaidWhen.ToEnvoy)));
     }
 
@@ -88,19 +88,16 @@ public sealed class TalkTests : Going
     public void TheyKnowWhetherItIsDangerous(int strength, string? says)
     {
         string[] danger = ["out/could-get-rough", "out/somebody-will-likely-get-hurt", "out/somebody-will-surely-get-hurt"];
-        string[] said = [.. Often(Boss(strength), Treasure(1)).Select(talk => Said(talk, SaidWhen.Leaving)[0].What).Where(what => danger.Contains(what)).Distinct()];
+        string[] said = [.. Often(Boss(strength), Treasure(1)).Select(talk => Said(talk, SaidWhen.Shout)[0].What).Where(what => danger.Contains(what)).Distinct()];
         Assert.Equal(says is null ? [] : [says], said);
     }
 
     [Fact]
-    public void WhoeverKnowsMoreSpeaksFirst()
+    public void WhoeverKnowsMoreSpeaksInsteadOfTheOther()
     {
         Leaves(_card with { Rooms = [Boss(1), Treasure(1)] });
         _game.Do(change => change.HasSomethingToSay(_bob, new("out/job-for-my-own-people")));
-        (Id<Unit> By, string What)[] leaving = Said(_game.Now.TalkNow(), SaidWhen.Leaving);
-        Assert.Equal(((_bob, "out/job-for-my-own-people"), "out/answering-the-first-one"), (leaving[0], leaving[1].What));
-        Assert.NotEqual(_bob, leaving[1].By);
-        Assert.Single(Said(_game.Now.TalkNow(), SaidWhen.Shout));
+        Assert.Equal((_bob, "out/job-for-my-own-people"), Assert.Single(Said(_game.Now.TalkNow(), SaidWhen.Shout)));
     }
 
     [Fact]

@@ -8,7 +8,7 @@ How the company's flag is drawn, turned into cloth and put on things. Asked for 
 
 All of them: [the 100 emblems](../img/flag/emblems.jpg), [the 100 patterns](../img/flag/patterns.jpg).
 
-**Style (point 3615):** clean lines and flat colour, the folds as hard-edged light and shade, a dark edge round the cloth. Four woodcut styles were turned down.
+**Style (point 3615):** emblems and patterns in clean lines and flat colour. **The cloth and the pole are painted (point 4388): a sewn hem with stitches, woven cloth, a timber pole; no ink line round the cloth.** Four woodcut styles were turned down.
 
 ## The files
 
@@ -19,7 +19,7 @@ All of them: [the 100 emblems](../img/flag/emblems.jpg), [the 100 patterns](../i
 | `flags.json` | everything the game needs: the emblems and patterns by kind with their names, the 16 colours, the size's limits, the cloth's measures, the flag it starts with, the die's rules |
 | `emblems/<name>.webp` | 100 cut-outs, white with pale grey shade and dark lines; the game gives the colour |
 | `patterns/<name>-flying.webp`, `-hanging.webp`, `-long.webp` | 100 patterns for the flying flag (960 x 640), the banner (480 x 720) and the long banner (480 x 1680, point 3909: [all of them](../img/flag/patterns-long.jpg)): white where the second colour goes, clear elsewhere |
-| `pole.webp` | a bare timber pole, 60 x 1500 |
+| `pole.webp` | a painted timber pole, 73 x 1500 (point 4388) |
 
 ## Putting a flag together
 
@@ -28,7 +28,7 @@ The six picks: pattern, emblem, two cloth colours, the emblem's colour, **the em
 1. Fill the cloth with the first colour; lay the pattern's mask on it in the second.
 2. **Colour the emblem:** multiply the drawing by its colour, then take the lighter of that and the ink `#2b1712`, channel by channel. The lines stay dark on every colour.
 3. **Place it:** fit it whole into `emblem_box` (its share of the cloth's width and height; on the banner the height without the tail), times the size; centred, on the banner a little above the middle. It never touches the edge, even at 125%.
-4. The cloth's edge is ink. The banner ends in two points (`tail`: how deep the cut is).
+4. **The cloth picture** (`cloth-flying.webp`, `cloth-hanging.webp`, `cloth-long.webp`; white, point 4388) lies over the dyed flag: its alpha is the shape, its colours are multiplied (divided by .93, so that plain cloth keeps its colour). No ink edge. The banner ends in two points (`tail`: how deep the cut is).
 5. **The wind** is made live, not as frames: the long flag moves up and down more towards its free end, the banner sways towards its foot, with folds of light and shade on top. [E-0728](../../experiments/E-0728-the-company-flag-for-v6-patterns-and-emblems-to-pick-from-fi/README.md) `flag.js` (`flat`, `tint`, `wave`) is the model for the Godot shader; `overview.py` builds flat flags from the game's files alone.
 6. **The die** deals all six, with colours far enough apart to see the emblem (`die`), and sizes of 80% to 115%. The player's own picks are never blocked.
 
