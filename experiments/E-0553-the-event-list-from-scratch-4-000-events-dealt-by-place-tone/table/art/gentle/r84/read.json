@@ -1,0 +1,34 @@
+[
+ {
+  "id": "e8202-4",
+  "fault": "The story says men came to look at the mercs, but the cast line makes everybody else a woman and the plan does not say the crowd is male, so the visitors would be painted as women.",
+  "set": {
+   "behind": "a crowd of men"
+  },
+  "serious": 4
+ },
+ {
+  "id": "e8203-2",
+  "fault": "The story takes place after the visitors had left, but the plan puts them on the terrace right behind the mercs.",
+  "set": {
+   "behind": "a few women far below, walking away from the fort"
+  },
+  "serious": 3
+ },
+ {
+  "id": "e8203-4",
+  "fault": "The story says men came to look at the mercs, but the cast line makes everybody else a woman and the plan does not say the crowd is male, so the watchers at the fence would be painted as women.",
+  "set": {
+   "behind": "a crowd of men at the fence"
+  },
+  "serious": 4
+ },
+ {
+  "id": "e8203-4",
+  "fault": "The fence is across the yard, facing the steps, so a view of the steps from the front leaves the fence and its watchers behind the viewer, out of the picture.",
+  "set": {
+   "view": "full figures, from the top of the steps, looking out over the mercs to the fence across the yard"
+  },
+  "serious": 3
+ }
+]

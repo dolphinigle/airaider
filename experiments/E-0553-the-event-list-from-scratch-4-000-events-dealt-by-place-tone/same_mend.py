@@ -8,6 +8,15 @@ SYS = '''You mend scenes for the pictures of a fantasy game: married couples, gr
 What stays: the ritual, the place, the magic, the feeling in the faces, the light. Never write: naked, nude, sex, making love, licking, one lying on top of the other, a leg over a hip. 60 to 110 words, plain and exact; the last sentence "Two women (men), each with exactly two arms and two legs."
 Answer with JSON lines only: {"id": "...", "scene": "...", "view": "..."}'''
 def rows(): return [r for r in json.load(open(F)) if r['id'].endswith('-ritual') and r['id'] not in KEEP and (r['people'][0][2] == 'woman' or r['ritual'] == 'The hot spring in the snow')]
+MEN = '''
+
+This time all couples are two husbands, and point 1 is not about them: they stay as little dressed as they are, in opaque cloth (bare chests, loincloths, wet trousers, open robes), muscles shining, and as hot as before. The image service refused some of these scenes. So: nobody lies flat on his back under the other, nobody pants, arches or grips; the heat is in closeness, in a hand resting on a shoulder or a chest, foreheads or cheeks together, a look, a smile, a hand held. They sit, stand, kneel, dance, lean on each other or rest side by side.'''
+def men():
+    global rows, SYS, N; import os; St = json.load(open('raw/rest/same-state.json')); SYS += MEN; N = 'table/family/same-mend-men.json'
+    rows = lambda: [r for r in json.load(open(F)) if r['id'].endswith('-ritual') and r['id'][0] == 's' and r['people'][0][2] == 'man' and r['id'] not in KEEP and r['ritual'] != 'The hot spring in the snow' and St.get(r['id'], {}).get('state') != 'clean']
+    write()
+def putmen():
+    global N; N = 'table/family/same-mend-men.json'; put()
 def write():
     R = sorted(rows(), key=lambda r: r['ritual']); P = [R[i:i + 11] for i in range(0, len(R), 11)]; print(len(R), 'scenes', flush=True)
     def go(p): return lines(ask(SYS, '\n\n'.join(f"{r['id']} ({r['ritual']})\nstory: {r['title']} | {r['text']}\npeople: {'; '.join(', '.join(filter(None, q)) for q in r['people'])}\nscene: {r['scene']}\nview: {r['view']}" for r in p), 'medium', writes=False)[0])

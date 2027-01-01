@@ -22,7 +22,7 @@ PILOT = ('s36h-ritual', 's8w-ritual', 's9h-birth', 's3w-birthday')
 X = lambda i, *pics: [{**BY[i], 'pic': p} for p in pics]
 HIDE = ('s9h-birth', 's9h-birth-b')
 NEW = json.load(open('raw/rest/new-on-page.json')); part3 = lambda e: pick(*[i for i in NEW if i.endswith('-' + e)])
-samples = band('New: rituals', 'Each with its story.', part3('ritual')) + band('New: births', 'Nobody cries any more.', part3('birth')) + band('New: first birthdays', 'The child leaves for a safe place.', part3('birthday')) + band('Accepted', 'Each with its story.', pick(*[i for i in BY if i[0] == 'r' or i in ('s36h-ritual', 's8w-ritual', 's3w-birthday', 's9h-birth', 's9w-birth', 's24h-birth')]))
+samples = band('New: rituals', 'Drawn again: in the spring, less on the wives, simpler poses.', part3('ritual')) + band('New: a child of two parents of one race', 'The child is of that race too, so it is seen.', part3('birth') + part3('birthday')) + band('Accepted', 'Each with its story.', pick(*[i for i in BY if i[0] == 'r' or i in ('s36h-ritual', 's8w-ritual', 's3w-birthday', 's9h-birth', 's9w-birth', 's24h-birth')]))
 TALE = {k: {l.split(' | ')[0]: l.strip().split(' | ') for l in open(f'table/family/same-{k}.txt') if l[0].isdigit()} for k in ('rituals', 'births', 'birthdays')}
 pic = lambda i: f"<p class=pc><b>The picture:</b> {h(BY[i]['scene'])}</p>" if i in BY else ''
 trio = lambda n, g: f"<h4>{'Two husbands' if g == 'h' else 'Two wives'}: {h(Q[n - 1]['husbands' if g == 'h' else 'wives'])}</h4>" + ''.join(f"<p><b>{w}: {h(TALE[k][f'{n}{g}'][1])}.</b> {h(TALE[k][f'{n}{g}'][2])}</p>{pic(f's{n}{g}-' + k.rstrip('s'))}" for k, w in (('rituals', 'Ritual'), ('births', 'Birth'), ('birthdays', 'First birthday')))
