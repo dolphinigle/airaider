@@ -73,7 +73,7 @@ public static class RoomDataShown
             {
                 if (tile.Recipe is not { } key || tile.Makes <= Amount.Zero) continue;
                 Recipe recipe = reading.Def(key);
-                gold += Worth(recipe.Makes, tile.Makes);
+                if (reading.GoodOf(recipe.Makes) is { } good) gold += Worth(good.Key, tile.Makes);
                 foreach ((int at, Key<Good> from) in recipe.From.Index()) gold -= Worth(from, tile.Uses[at]);
             }
         }

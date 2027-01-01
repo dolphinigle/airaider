@@ -95,7 +95,7 @@ public static class BuildShown
     private static readonly Derived<Key<BuildingKind>, Seq<TierGoods>> GoodsByTier = new("goods of a building by tier", (reading, building) =>
     {
         (int Tier, Key<Good> Good)[] made = [.. reading.Defs<Recipe>().Where(recipe => recipe.Building == building).OrderBy(recipe => recipe.Order)
-            .Select(recipe => (recipe.UnlockedBy is { } by ? reading.Def(by).Tier : 1, recipe.Makes))];
+            .Select(recipe => (Tier: recipe.UnlockedBy is { } by ? reading.Def(by).Tier : 1, Good: reading.GoodOf(recipe.Makes)?.Key)).Where(recipe => recipe.Good is not null).Select(recipe => (recipe.Tier, recipe.Good!.Value))];
         if (made.Length == 0) made = [.. reading.Defs<UpgradeKind>().Where(upgrade => upgrade.Building == building && upgrade.IsToggle && upgrade.Good is not null).Select(upgrade => (upgrade.Tier, upgrade.Good!.Value))];
         HashSet<Key<Good>> named = [];
         return made.OrderBy(one => one.Tier).Where(one => named.Add(one.Good)).GroupBy(one => one.Tier).Select(tier => new TierGoods(tier.Key, tier.Select(one => new Named<Good>(one.Good, reading.NameOf(one.Good))).ToSeq())).ToSeq();

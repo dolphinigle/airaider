@@ -1,5 +1,6 @@
 using Misfits.Core;
 using Misfits.Fort;
+using Misfits.Stock;
 using Misfits.Units;
 using Misfits.Work;
 
@@ -11,7 +12,7 @@ public sealed record CouldWorkView(Id<Unit> Unit, string Name, Key<Look> Look, A
 
 /// <summary>"Smithy built!" (point 2814).</summary>
 /// <param name="Who">Who adds most first, at most three.</param>
-public sealed record BuiltView(Key<BuildingKind> Building, Line Name, int Tier, Line About, Named<Skill>? Skill, Seq<Named<Stock.Good>> Makes, Seq<CouldWorkView> Who);
+public sealed record BuiltView(Key<BuildingKind> Building, Line Name, int Tier, Line About, Named<Skill>? Skill, Seq<Named<Good>> Makes, Seq<CouldWorkView> Who);
 
 public static class BuiltShown
 {
@@ -22,7 +23,7 @@ public static class BuiltShown
         BuildingToBuildView about = reading.ToBuild(building);
         int tier = reading.Standing(building)!.Tier;
         Named<Skill>? skill = reading.Def(building).Jobs.FirstOrDefault(job => job.IsWork)?.Skill is { } asked ? new(asked, reading.NameOf(asked)) : null;
-        return new(building, about.Sign.Name, tier, about.About, skill, reading.Unlocked(building).Select(recipe => recipe.Makes).Distinct().Select(good => new Named<Stock.Good>(good, reading.NameOf(good))).ToSeq(),
+        return new(building, about.Sign.Name, tier, about.About, skill, reading.Unlocked(building).Select(recipe => reading.GoodOf(recipe.Makes)?.Key).OfType<Key<Good>>().Distinct().Select(good => new Named<Good>(good, reading.NameOf(good))).ToSeq(),
             skill is null ? [] : reading.WhoCouldWork(building).Take(Most).Select(reading.PersonView).Select(person => new CouldWorkView(person.Unit, person.Name, person.Look, reading.WorkingLevel(person.Unit, skill.Key).Total)).ToSeq());
     }
 }
