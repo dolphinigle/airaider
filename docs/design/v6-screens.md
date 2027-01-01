@@ -64,7 +64,7 @@ Every screen of the game: how the player gets there, what it reads, what it send
 | A trait's, an attribute's, a skill's, a person's popup, and every other | popup | their icon or face where it is only mentioned (4104, 4121); where the player wants to go there, the page at once (4137): [popups.md](popups.md) "Popup or page" |
 | Data view | dress | layer switch |
 | Build layer | dress | left menu "Build"; a goal's step; "Build one first" on other pages |
-| Building tree | page | *a button on the Build layer's shelf* |
+| Building tree | page | *a button on the Build layer's shelf*; a button on every building's page (4445) |
 | "Smithy built!" | popup | by itself after a new building; Look inside, Later |
 | Decorate | dress | layer switch |
 | Jobs layer | dress | layer switch; by itself while a person is held on the fort (3286) |

@@ -199,6 +199,7 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 | 4388 | the flag's pole and cloth drawn | the pictures from folder 4 |
 | 4390 | the quest screens as their concept pictures; a press on a quest opens its squad | folder 3, with 5.10 |
 | 4391, 4442 | one way back everywhere: on every full screen the same Back arrow at the top left (4442), on a popup or dialog the round cross at its own top right; a test that every page has it | |
+| 4445 | on every building's page a small button "View building tree" beside the Back arrow; the tree opens with that building picked, Back returns | |
 
 ## 7a. Noted for later tasks
 
