@@ -7,7 +7,7 @@ D = '/mnt/work/airaider/airaider-data/'; FIVE, PLACE = D + 'quest-banners-page/f
 COUNTRIES = 'catfolk-bazaar dragon-throne eastern-empire elven-woods northern-jarldom orc-horde southern-isles western-kingdom wolfkin-tribes'.split()
 path = lambda n, e='.webp': next(p for p in (PLACE + n + e, FIVE + n + e) if os.path.exists(p)); _s = {}
 def size(n): return _s.setdefault(n, Image.open(path(n)).size)
-def clean(v): return round(v, 3) if isinstance(v, float) else {k: clean(x) for k, x in v.items()} if isinstance(v, dict) else [clean(x) for x in v] if isinstance(v, list) else v
+def clean(v): return round(v, 4) if isinstance(v, float) else {k: clean(x) for k, x in v.items()} if isinstance(v, dict) else [clean(x) for x in v] if isinstance(v, list) else v
 def mv(what, by, at, lasts, how=None, stepped=False): return {'what': what, 'by': by, 'at': at, 'lasts': lasts, **({'how': how} if how else {}), **({'isStepped': True} if stepped else {})}
 def wv(what, by, speed, phase=0, beat=None, **k): return {'what': what, 'by': by, 'speed': speed, 'phase': phase, **({'beat': beat} if beat else {}), **k}
 def piece(n, x, y, wide, at, moves=(), waves=(), starts=None, **k):
