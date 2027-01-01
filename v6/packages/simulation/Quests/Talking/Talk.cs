@@ -107,6 +107,9 @@ internal sealed class Telling(Reading reading, Dice dice, Talk before)
 
     public Talk Told => before with { Lines = _lines.ToSeq() };
 
+    /// <summary>They have spoken of it on this quest, or somebody who talks just as they do.</summary>
+    public bool HasSaid(Id<Unit> by, Key<Moment> moment) => reading.TongueOf(by) is var tongue && _lines.Any(line => line.Remark.Tongue == tongue && line.Remark.Moment == moment);
+
     public void Say(SaidWhen when, Id<Unit> by, Key<Moment> moment, Id<Unit>? about = null, int? room = null)
     {
         Remark remark = reading.Say(dice, by, moment, about);
