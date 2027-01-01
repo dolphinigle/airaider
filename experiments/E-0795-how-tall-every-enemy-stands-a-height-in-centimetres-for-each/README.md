@@ -22,8 +22,12 @@ All enemies are drawn at one scale in the game (`Figures.OfEnemies` 2.06 points 
 
 The twelve (`trial.json`, by chance, one of each sort): https://claude.ai/artifact/HpN9VDkHdSStqqxmgrGQ8B. Three rounds: the first made crouching people giants (hence `bent`); the second left the monsters timid, so what is knee-high in life is about 145 now. One kind is not one size: among the "dragons" are kobolds, among the "golems" an elf. About $0.01 for twelve, so about $2 for the heights of all.
 
+The designer on the twelve: "yes excellent." Then asked for something huge: `huge.py` sets a dragon against three mercs on the whole stage. A height up to the crown fails for beasts that carry the head low (the marsh dragon: 183 points at the crown, 609 wide): they are sized by width, 1,060 and 1,120 points, crown at 220 and 138 cm.
+
+**All: unit `airaider-enemy-heights`** (`raw/ask.log`, then `raw/bent.log`, 3 lanes), started 22:23. To do after it: final height = height x bent; where it has no two legs, no wider than 1,120 points for a boss, about 600 for others.
+
 ## Verdict
 
 ## Next
 
-The designer judges the twelve; then all 4,608 (48 calls of Opus low; 4,608 looks of Haiku, 4 lanes), a look at 20 by chance, and the table to folder 3 as `pxPerCm` by sheet.
+When the unit has ended: the final table, a look at 20 by chance, and the table to folder 3 as `pxPerCm` by sheet.

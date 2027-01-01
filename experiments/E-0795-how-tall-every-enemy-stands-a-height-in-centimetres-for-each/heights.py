@@ -68,6 +68,11 @@ if __name__ == '__main__':
         print(len(h), 'of', len(ALL))
     elif sys.argv[1] == 'bent':
         b = bends(); todo = [k for k in many(sys.argv[2]) if k not in b]
-        with ThreadPoolExecutor(6) as pool: b.update({k: v for k, v in pool.map(bent, todo) if v})
-        (HERE / 'bent.json').write_text(json.dumps(b, indent=0)); print(len(b), 'looked at')
+        def safe(k):
+            try: return bent(k)
+            except Exception: return k, None
+        with ThreadPoolExecutor(int(os.environ.get('LANES', 3))) as pool:
+            for n, (k, v) in enumerate(pool.map(safe, todo), 1):
+                if v: b[k] = v
+                if n % 50 == 0 or n == len(todo): (HERE / 'bent.tmp').write_text(json.dumps(b, indent=0)); os.replace(HERE / 'bent.tmp', HERE / 'bent.json'); print(len(b), 'looked at', flush=True)
     else: page(sys.argv[2])
