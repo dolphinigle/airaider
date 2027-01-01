@@ -14,9 +14,10 @@ for n, i in enumerate(done):
     p = f'{Q}/raw/pics/{i}.png'; a, _ = CR.cuts(CR.put(i, M.O.PLAIN[n % 5])); name = i.replace('-', ' ').capitalize()
     homes += f'<figure>{pic(a, i + "-wide", 900)}"{name} on the open letter"><figcaption><b>{name}.</b> {e(T[i]["concept"])}</figcaption></figure>'
 def room(src, t, c): return f'<article><h3>{t}</h3><p>{e(c)}</p>{pic(src, os.path.basename(src)[:-4], 1600)}"{t}"></article>' if os.path.exists(src) else ''
-rooms = room(f'{R}/raw/pics/solo-mail-room-t1.png', 'Mail Room, tier 1, messy', B['solo-mail-room-t1']['concept'].split(': ')[1] + '.') + room(f'{R}/raw/pics/old/solo-mail-room-t1-tidy.png', 'The first try', 'Replaced by the one above.')
-for t, n in ((1, 'Holiday Room'), (2, 'Restful Holiday Room'), (3, 'Splendid Holiday Room'), (4, 'Suite')):
-    for u, w in (('', 'above the ground'), ('-below', 'under the ground')): i = f'solo-holiday-room-t{t}{u}'; rooms += room(f'{R}/raw/pics/{i}.png', f'{n}, tier {t}, {w}', B[i]['concept'].split(': ', 1)[1] + '.')
+rooms = ''
+for bld, names in (('mail-room', ('Mail Room', 'Trusty Mail Room', 'Swift Mail Room', 'Post Office')), ('holiday-room', ('Holiday Room', 'Restful Holiday Room', 'Splendid Holiday Room', 'Suite'))):
+    for t, n in enumerate(names, 1):
+        for u, w in (('', 'above the ground'), ('-below', 'under the ground')): i = f'solo-{bld}-t{t}{u}'; rooms += room(f'{R}/raw/pics/{i}.png', f'{n}, tier {t}, {w}', B[i]['concept'].split(': ', 1)[1] + '.')
 N = E('0784'); LN = json.load(open(N + '/pilot/lines.json')); RW = json.load(open(N + '/pilot/rows.json')); med = ''
 for i, l in LN.items():
     f = f"{N}/raw/pics/{i.replace('/', '~')}.png"; r = RW[i]
@@ -41,9 +42,9 @@ img{display:block;width:100%;height:auto;cursor:zoom-in}figure{margin:0}figcapti
 @media(max-width:700px){.sheet,.pair{grid-template-columns:minmax(0,1fr)}}
 dialog{border:0;padding:0;background:#000;max-width:100vw;max-height:100vh;width:100vw;height:100vh;overflow:auto}dialog img{width:auto;max-width:none;margin:auto;cursor:zoom-out}dialog.fit img{max-width:100vw;max-height:100vh}</style></head><body>
 <header><div><h1>Pilot drawings</h1><p>Drawn on Codex. Click a picture to enlarge it.</p><nav><a href="#mediterranean">Ten new Mediterranean people</a><a href="#rooms">Mail Room and Holiday Room</a><a href="#homes">Retirement homes: NHOMES of 43</a><a href="#sheets">Sprite sheets</a></nav></div></header>
-<main><section id="mediterranean"><h2>Ten new Mediterranean people</h2><p>A sample to see how the heritage feels. They join the Southern table only if you say yes.</p><div class="grid">MEDI</div></section>
-<section id="rooms"><h2>Mail Room and Holiday Room</h2><p>Flat magenta is where the outdoors is cut out.</p>ROOMS</section>
-<section id="homes"><h2>Retirement homes</h2><p>Each on the open letter, with a stand-in merc.</p><div class="grid">HOMES</div></section>
+<main><section id="mediterranean"><h2>Ten new Mediterranean people</h2><p>Accepted: they join the Southern table.</p><div class="grid">MEDI</div></section>
+<section id="rooms"><h2>Mail Room and Holiday Room</h2><p>The Mail Rooms are new: messy, but nothing broken. The Holiday Rooms are accepted. Flat magenta is where the outdoors is cut out.</p>ROOMS</section>
+<section id="homes"><h2>Retirement homes</h2><p>Accepted. Each on the open letter, with a stand-in merc.</p><div class="grid">HOMES</div></section>
 <section id="sheets"><h2>Sprite sheets of the new characters</h2><p>As drawn, before the magenta is cut away. Approved; the other 317 are being drawn.</p>SHEETS</section></main>
 <dialog class="fit"><img alt=""></dialog><script>{const d=document.querySelector('dialog'),b=d.firstElementChild;document.querySelector('main').addEventListener('click',v=>{if(v.target.tagName==='IMG'){b.src=v.target.src;b.alt=v.target.alt;d.showModal()}});d.addEventListener('click',()=>d.close())}</script></body></html>'''
 open(O + 'index.html', 'w').write(page.replace('NHOMES', str(len(done))).replace('HOMES', homes).replace('MEDI', med).replace('ROOMS', rooms).replace('SHEETS', sheets)); print(len(os.listdir(O)), 'files')

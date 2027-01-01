@@ -5,7 +5,7 @@ date: 2027-01-01
 status: running           # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: Does a Southern human drawn as plainly Spanish or Italian feel right to the designer?
-verdict:                  # one line, filled in when done: the answer
+verdict: yes, all ten are accepted and join the Southern table  # one line, filled in when done: the answer
 decisions: [D-1103]             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -26,8 +26,8 @@ Ten splashes, `raw/pics`, 1 January 2027, on https://claude.ai/artifact/Kye5gpjY
 
 ## Verdict
 
-Waits for the designer's look.
+Accepted (D-1103 point 4299: "all good except: mail room").
 
 ## Next
 
-On a yes: the ten join the Southern table (rows in `pilot/rows.json`, splash lines in `pilot/splash.json`), then faces, sprite sheets, backgrounds and names as for E-0763. The prompts of the three drawn again were mended by hand: `draw_new.py prompts` would put the old words back.
+The ten join the Southern table (rows in `pilot/rows.json`, splash lines in `pilot/splash.json`), then faces, sprite sheets, backgrounds and names as for E-0763. The prompts of the three drawn again were mended by hand: `draw_new.py prompts` would put the old words back.
