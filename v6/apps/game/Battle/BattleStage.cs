@@ -24,7 +24,7 @@ internal sealed partial class BattleStage : Control
     private readonly Picture _room;
     private readonly Rect2 _lies = new((Wide - High * 2) / 2, 0, High * 2, High);
     private readonly Node2D _all = new(), _people = new();
-    private readonly EffectPlayer _inRoom = new(), _air = new();
+    private readonly EffectPlayer _inRoom = new() { MostLasting = 24 }, _air = new();
     private readonly Dictionary<Who, Actor> _actors = [];
 
     public BattleStage(KitTools kit, BattleView view, float sharpness)

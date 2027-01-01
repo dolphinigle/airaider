@@ -11,6 +11,7 @@ public sealed class Playing
     private readonly Effect _what;
     private readonly float _lasts;
     private readonly double _began;
+    private readonly bool _isBurst;
     private double _ends = double.MaxValue;
 
     private sealed record Drawing(Node2D On, ShaderMaterial Look, bool IsBits);
@@ -34,10 +35,17 @@ public sealed class Playing
             if (part is Painted { IsAll: true }) ground.MoveChild(drawing, 0);
         }
         // What only bursts, and what goes with a burst, is over by itself.
-        if (Array.Exists(parts, part => part is Burst) || Array.TrueForAll(parts, part => part is Bits { IsBurst: true })) _ends = now + EffectDrawings.BurstWithin;
+        _isBurst = Array.Exists(parts, part => part is Burst) || Array.TrueForAll(parts, part => part is Bits { IsBurst: true });
+        if (_isBurst) _ends = now + EffectDrawings.BurstWithin;
         else if (what.For is { } seconds) _ends = now + seconds;
         Show(now);
     }
+
+    internal double Began => _began;
+    internal bool IsLongThere => _what.IsLongThere;
+    /// <summary>It doesn't end by itself in a moment, as a burst does.</summary>
+    internal bool IsLasting => _what.For is null && !_isBurst;
+    internal bool IsEnding => _ends < double.MaxValue;
 
     /// <summary>How many it has at most.</summary>
     internal int Bits { get; }

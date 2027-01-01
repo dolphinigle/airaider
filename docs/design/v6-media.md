@@ -440,6 +440,7 @@ Six stand in a fight at most, plus blood, weather and the room. *(Claude's, to m
 | Lights | 8 | 3 |
 
 - When full, the room's effects go first, then the oldest lasting one, **never the blow being struck.**
+- *Built 1 January 2027 (`Effects/EffectLimits.cs`): the bits together, the lasting ones a person and a room, and the amount full, half or off. Its row in Options comes with step 7, and bursts and lights are counted once they are measured on the graphics card.*
 - With effects off the pills still say each state.
 - Far from the fort only its lights and smoke run.
 

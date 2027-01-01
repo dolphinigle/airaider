@@ -38,7 +38,7 @@ internal sealed partial class Actor : Node2D
 
     public Sheet Marks { get; }
     /// <summary>What lies on them and goes where they go.</summary>
-    public EffectPlayer Aura { get; } = new();
+    public EffectPlayer Aura { get; } = new() { MostLasting = 2 };
     public Vector2 Home { get; init; }
     public float Centimetre { get; }
     public bool LooksLeft { get; }

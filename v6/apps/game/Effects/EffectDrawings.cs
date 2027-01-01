@@ -34,7 +34,7 @@ internal static class EffectDrawings
         Vector2 size = what.Place.Size / what.Centimetre;
         float times = bits.IsBurst ? 1 : Math.Clamp((bits.From is null ? Math.Max(size.X, size.Y * .5f) : (size.X + size.Y) / 2) / UsualPlace, LeastTimes, MostTimes);
         float strong = what.Strength switch { Strength.Faint => .6f, Strength.Bright => 1.5f, _ => 1 };
-        return Math.Max(1, Mathf.RoundToInt(bits.Many * (bits.IsBurst ? 1 : bits.Life.Y) * times * strong));
+        return Math.Max(1, EffectLimits.Of(Mathf.RoundToInt(bits.Many * (bits.IsBurst ? 1 : bits.Life.Y) * times * strong)));
     }
 
     private static Node2D OfBits(Bits bits, Effect what, Color colour, float seed)
