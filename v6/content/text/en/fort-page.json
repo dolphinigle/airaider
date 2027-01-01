@@ -325,5 +325,19 @@
     "made-from": "Made from",
     "used-for": "Used for",
     "buy": "Buy"
+  },
+  "tree": {
+    "who": "Who works here",
+    "gives": "What it gives",
+    "places": "{skill}, places: {places}",
+    "taken": "{skill}, {taken} of {places} places taken",
+    "best": "Best for it",
+    "morale": "Raises Morale",
+    "terror": "Raises Terror",
+    "prestige": "Earns Prestige",
+    "control": "Keeps thralls under control",
+    "cells": "Cells for thralls and captives",
+    "count": "{many} rooms",
+    "rooms": "Rooms for mercs"
   }
 }

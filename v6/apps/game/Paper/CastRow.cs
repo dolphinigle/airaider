@@ -19,14 +19,14 @@ internal sealed partial class CastRow : Control
     private static readonly GradientTexture2D Soft = new() { Width = 64, Height = 64, Fill = GradientTexture2D.FillEnum.Radial, FillFrom = new(.5f, .5f), FillTo = new(1, .5f), Gradient = new() { Colors = [Colours.Dark with { A = .6f }, Colours.Dark with { A = 0 }], Offsets = [.2f, 1] } };
     private readonly Seq<CastView> _cast;
     private readonly Figures _figures;
-    private readonly List<(TextureRect Shadow, Figure Figure, NamePlate? Name)> _people = [];
+    private readonly List<(TextureRect Shadow, Figure Figure, NamePlate? Name, Control Spot)> _people = [];
 
     public CastRow(KitTools kit, Seq<CastView> cast, bool hasNames = true)
     {
         (_cast, _figures, MouseFilter) = (cast, new(kit.Tables), MouseFilterEnum.Ignore);
-        foreach (CastView one in cast) _people.Add((new() { Texture = Soft, ExpandMode = TextureRect.ExpandModeEnum.IgnoreSize, MouseFilter = MouseFilterEnum.Ignore }, new(kit) { Outline = Outline }, hasNames ? new(one.Name) : null));
+        foreach (CastView one in cast) _people.Add((new() { Texture = Soft, ExpandMode = TextureRect.ExpandModeEnum.IgnoreSize, MouseFilter = MouseFilterEnum.Ignore }, new(kit) { Outline = Outline }, hasNames ? new(one.Name) : null, new Control { MouseFilter = MouseFilterEnum.Ignore }.Meets(kit, one.Unit)));
         // No shadow falls on anybody, and nobody stands before a name.
-        foreach (Control part in _people.Select(one => (Control)one.Shadow).Concat(_people.Select(one => one.Figure)).Concat(_people.Select(one => one.Name).OfType<Control>())) AddChild(part);
+        foreach (Control part in _people.Select(one => (Control)one.Shadow).Concat(_people.Select(one => one.Figure)).Concat(_people.Select(one => one.Name).OfType<Control>()).Concat(_people.Select(one => one.Spot))) AddChild(part);
         Resized += Place;
     }
 
@@ -42,7 +42,7 @@ internal sealed partial class CastRow : Control
         float centimetre = Size.Y / Person, left = 0;
         for (int i = 0; i < _people.Count; i++)
         {
-            (TextureRect shadow, Figure figure, NamePlate? name) = _people[i];
+            (TextureRect shadow, Figure figure, NamePlate? name, Control spot) = _people[i];
             FigureView drawn = DrawnAs(_cast[i]);
             // By their own width: a spear or a tail must not reach into the next column.
             Pose pose = _figures.Of(drawn);
@@ -51,6 +51,7 @@ internal sealed partial class CastRow : Control
             figure.Show(drawn, _cast[i].Unit.Number, centimetre, feet);
             (shadow.Size, shadow.Position) = (new(wide, wide * ShadowFlat), feet - new Vector2(wide, wide * ShadowFlat) / 2);
             if (name is not null) name.Position = new Vector2(Math.Max(left, feet.X - name.Size.X / 2), feet.Y + 2).Round();
+            (spot.Position, spot.Size) = (new(left, 0), new(wide, Size.Y));
             left += Math.Max(wide * Near, name is null ? 0 : name.Size.X + Apart);
         }
     }

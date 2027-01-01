@@ -138,7 +138,8 @@ internal sealed partial class OpenGame
     /// <summary>Somebody's own page over whatever is open (4128, 4369); closed, everything is as it was. A right-click on any face, card, row or figure comes here.</summary>
     internal void OpenPerson(Id<Unit> unit)
     {
-        if (_game is null) return;
+        // Old papers also show who isn't here any more.
+        if (_game is not { } game || !game.Reading.HasPage(unit)) return;
         _person = new(_kit, _playing, _words, unit, _open.CloseTop);
         _open.Open(_person, Layer.Popup);
     }

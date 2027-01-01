@@ -35,19 +35,7 @@ public sealed partial class Icon : PictureBox
 
     /// <summary>What it stands for: the right mouse button opens its popup (point 4369). The left one does what the thing it stands on does.</summary>
     /// <param name="onLeft">It stands on nothing that can be pressed, so the left button opens it, too.</param>
-    public Icon Asking(KitTools kit, Topic thing, bool onLeft = false)
-    {
-        if (MouseFilter == MouseFilterEnum.Ignore) MouseFilter = MouseFilterEnum.Pass;
-        if (onLeft) MouseDefaultCursorShape = CursorShape.PointingHand;
-        GuiInput += happened =>
-        {
-            if (happened is not InputEventMouseButton { Pressed: true } button || button.ButtonIndex != MouseButton.Right && !(onLeft && button.ButtonIndex == MouseButton.Left)) return;
-            AcceptEvent();
-            kit.Sound("click");
-            kit.Asks(thing);
-        };
-        return this;
-    }
+    public Icon Asking(KitTools kit, Topic thing, bool onLeft = false) => this.Opens(kit, () => kit.Asks(thing), onLeft);
 
     /// <summary>What it says under the pointer.</summary>
     public Line? Says

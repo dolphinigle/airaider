@@ -50,6 +50,9 @@ public static class PersonPageShown
     private const int MillisecondsInAHundredth = 10, MillisecondsInASecond = 1000;
     private static readonly Derived<Id<Unit>, PersonPageView> One = new("a person's page", View);
 
+    /// <summary>They are one of the company, or a captive of it.</summary>
+    public static bool HasPage(this Reading reading, Id<Unit> unit) => reading.Roster().Concat(reading.CaptiveList()).Any(one => one.Unit == unit);
+
     public static PersonPageView PersonPage(this Reading reading, Id<Unit> unit) => reading.Get(One, unit);
 
     private static PersonPageView View(Reading reading, Id<Unit> id)

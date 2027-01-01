@@ -34,7 +34,7 @@ internal sealed partial class WholePageStory : Control
         _picture = new(kit, StoryPicture.OrStandIn(kit, story.Picture), fills: true);
         _people = new(kit, story.Cast);
         foreach (Control part in new Control[] { _picture, _foot, _people, _title, _text, _did }) AddChild(part);
-        if (story.Says is { } by && says is not null) AddChild(_says = new(kit, by.Look, says, Face));
+        if (story.Says is { } by && says is not null) AddChild(_says = new(kit, by, says, Face));
         if (story.Quest is { } quest) AddChild(_quest = new(kit, Line.Of("paper/quest"), () => does.ToQuest(quest), TextSize.Strong));
         Resized += Place;
     }

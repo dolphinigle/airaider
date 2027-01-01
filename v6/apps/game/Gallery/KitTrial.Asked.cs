@@ -4,6 +4,8 @@ using Misfits.Fort;
 using Misfits.Game.Asked;
 using Misfits.Game.Fort.Page;
 using Misfits.Game.Fort.Page.Inside;
+using Misfits.Game.Fort.Page.Tree;
+using Misfits.Game.Kit.Pieces;
 using Misfits.Game.Kit.Layers;
 using Misfits.Game.People;
 using Misfits.Game.Screens;
@@ -14,6 +16,8 @@ namespace Misfits.Game.Gallery;
 /// <summary>Asking what something is: on somebody's own page, and inside a popup.</summary>
 internal sealed partial class KitTrial
 {
+    private const float LowestWindow = 1080;
+
     private async Task Asking(OpenGame game)
     {
         game.OpenPerson(game.Reading!.Roster()[0].Unit);
@@ -24,9 +28,9 @@ internal sealed partial class KitTrial
         await Click(Middle(spots[1]));
         await Settle(20);
         Must(All<ThingPopup>().Count() == 1, "a press on it opens its popup");
-        FactRow[] facts = [.. All<FactRow>()];
+        FactRow[] facts = [.. All<FactRow>().Where(row => row.IsVisibleInTree())];
         await Click(Middle(facts.First(fact => fact.MouseFilter == Control.MouseFilterEnum.Stop)));
-        await Settle(20);
+        await Settle(40);
         Must(All<ThingPopup>().Count() == 1 && All<FactRow>().All(fact => !facts.Contains(fact)), "what is pressed inside it opens in its place");
         await Key(Godot.Key.Escape);
         Must(!All<ThingPopup>().Any() && All<PersonPopup>().Any(), "Escape closes all of it, and the person is still there");
@@ -67,5 +71,30 @@ internal sealed partial class KitTrial
         Must(!fort.Tree.Visible && open.FindChildren("*", owned: false).OfType<InsidePage>().Any(one => one.View?.Building == building), "and back from there to the building");
         await Key(Godot.Key.Escape);
         Must(open.IsGroundOnTop, "then to the fort");
+
+        // Whatever it has to tell of a building is whole on the page.
+        fort.ShowTree();
+        foreach (SignView sign in now.BuildView().Families.SelectMany(family => family.Signs))
+        {
+            fort.Tree.Pick(sign.Building);
+            await Settle(4);
+            TreePanel told = fort.Tree.Panel!;
+            // This window is higher than most: what counts is the lowest one the game is made for.
+            Vector2 least = told.GetCombinedMinimumSize();
+            Must(least.Y <= LowestWindow - TopBar.High && told.Size.X <= BuildingTree.PanelWide + 1, "the details in the tree fit", (sign.Building, least, told.Size));
+        }
+
+        // The tree is the list of all buildings: one that stands opens from it (point 4447).
+        fort.ShowTree(now.BuildView().Families.SelectMany(family => family.Signs).First(sign => sign.State == SignState.Built).Building);
+        await Settle(40);
+        await Click(Middle((WordButton)fort.Tree.FindChildren("*", owned: false).Last(node => node is WordButton)));
+        await Settle(40);
+        Must(!open.IsGroundOnTop && open.FindChildren("*", owned: false).OfType<InsidePage>().Any(), "Look inside in the tree opens the building's page");
+        await Key(Godot.Key.Escape);
+        await Settle(40);
+        Must(open.IsGroundOnTop && fort.Tree.Visible, "and from there one is in the tree again");
+        await Key(Godot.Key.Escape);
+        await Settle(20);
+        Must(open.IsGroundOnTop && !fort.Tree.Visible, "then on the fort");
     }
 }

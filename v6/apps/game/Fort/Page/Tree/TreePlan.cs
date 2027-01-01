@@ -21,6 +21,8 @@ internal static class TreePlan
     /// <summary>The page the places are measured on.</summary>
     public static readonly Vector2 Page = new(1458, 1034);
     public static readonly Vector2 Flag = new(726, 500);
+    /// <summary>From here the line of Prestige goes down to the banner.</summary>
+    public const float PrestigeRail = 386;
 
     public static readonly IReadOnlyDictionary<string, Vector2> Places = new Dictionary<string, Vector2>
     {
@@ -109,23 +111,25 @@ internal static class TreePlan
         new() { Before = ["pillory-hall", "watchtower", "torture-chamber"], To = ["captive-yard", "thrall-mess", "discipline-yard"], RailAcross = 7.769f },
     ];
 
-    /// <summary>The upper left corner of each family's name.</summary>
-    public static readonly IReadOnlyDictionary<BuildFamily, Vector2> Names = new Dictionary<BuildFamily, Vector2>
+    /// <summary>The place of each family's name: up to the next sign, or to the edge of the page.</summary>
+    public static readonly IReadOnlyDictionary<BuildFamily, Rect2> Names = new Dictionary<BuildFamily, Rect2>
     {
-        [BuildFamily.Morale] = new(26, 36),
-        [BuildFamily.Farmland] = new(1228, 40),
-        [BuildFamily.Industry] = new(1228, 905),
-        [BuildFamily.Prestige] = new(858, 290),
-        [BuildFamily.Quests] = new(392, 888),
-        [BuildFamily.Others] = new(640, 905),
-        [BuildFamily.Thralls] = new(40, 650),
+        [BuildFamily.Morale] = new(26, 36, 214, 56),
+        [BuildFamily.Farmland] = new(1228, 40, 224, 56),
+        [BuildFamily.Industry] = new(1228, 905, 224, 56),
+        [BuildFamily.Prestige] = new(858, 290, 224, 56),
+        [BuildFamily.Quests] = new(392, 888, 246, 56),
+        [BuildFamily.Others] = new(640, 905, 170, 56),
+        [BuildFamily.Thralls] = new(40, 650, 204, 56),
     };
 
     /// <summary>The blank places between the families, each with its woodcut (point 2808). No sign, name or line comes near them.</summary>
     public static readonly IReadOnlyList<(string Woodcut, Rect2 Where)> Woodcuts =
     [
-        ("tree-washing", new(262, 62, 220, 260)), ("tree-garland", new(976, 0, 106, 284)), ("tree-orchard", new(1332, 300, 122, 216)), ("tree-forge", new(1332, 690, 122, 206)),
-        ("tree-road", new(818, 516, 236, 92)), ("tree-ship", new(864, 356, 186, 128)), ("tree-tower", new(368, 570, 98, 170)),
+        ("tree-hearth", new(246, 14, 236, 326)), ("tree-castle", new(968, 20, 114, 262)), ("tree-windmill", new(1332, 266, 122, 256)), ("tree-forge", new(1328, 655, 128, 240)),
+        ("tree-dungeon", new(368, 600, 98, 130)), ("tree-ship", new(842, 352, 212, 128)), ("tree-wagon", new(838, 518, 218, 92)), ("tree-logs", new(1208, 966, 118, 62)),
+        ("tree-compass", new(372, 950, 262, 80)), ("tree-leaves", new(4, 474, 360, 18)), ("tree-leaves-short", new(1088, 501, 236, 22)),
+        ("tree-leaves-tall", new(1058, 626, 26, 404)), ("tree-leaves-tall-short", new(655, 640, 27, 250)),
     ];
 
     public static Vector2 At(string building) => At(Places[building]);

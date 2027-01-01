@@ -76,7 +76,7 @@ internal sealed partial class ReportMiddle : ReportPart
     private bool Says(SaidBeside where, float x, float y, float wide)
     {
         if (_words.At(where) is not var (by, line)) return false;
-        Put(new RemarkBox(Kit, by.Look, line, 66), x, y, wide, Speaks);
+        Put(new RemarkBox(Kit, by, line, 66), x, y, wide, Speaks);
         return true;
     }
 
