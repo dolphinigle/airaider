@@ -199,5 +199,45 @@
   "heritage": "tribal",
   "skin": "brown",
   "dress": "orcish"
+ },
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-7",
+  "name": "Mediterranean balcony serenader",
+  "archetypeFamily": "showman",
+  "twist": "A romantic Mediterranean serenader who sings under every balcony in town and is honestly in love each time.",
+  "personality": "romantic, vain, warm-hearted, dramatic, tireless",
+  "expression": "smouldering look, lips parted in song",
+  "face": "A Mediterranean face, warm olive skin, swept-back, slightly long black hair with one loose lock over the brow, dark eyes with long lashes, a straight high-bridged nose, a trimmed thin beard along a strong jaw, a dimple in the chin",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, warm olive chest and arms",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open shirt",
+  "clothes": "wine-red silk shirt with full billowing sleeves gathered at the wrists, open to the waist over a bare muscled chest, tight high-waisted black trousers with a row of silver buttons down each side, a gold silk sash wound snugly around the narrow waist",
+  "palette": [
+   [
+    "wine red",
+    "#8e1a35"
+   ],
+   [
+    "black",
+    "#1c1a1f"
+   ],
+   [
+    "gold",
+    "#e0b040"
+   ]
+  ],
+  "kit": "a polished wooden guitar with an inlaid rosette around the sound hole",
+  "variant": "guitar with an inlaid rosette",
+  "work": "Artistry: serenader and guitarist for the company's guests and feasts",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern"
  }
 ]

@@ -1,0 +1,197 @@
+{
+ "dual-wield-7": {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-7",
+  "name": "Mediterranean flamenco fan dancer",
+  "archetypeFamily": "femme fatale",
+  "twist": "A proud Mediterranean flamenco dancer who fights with two steel-ribbed fans and never misses a beat.",
+  "personality": "proud, passionate, seductive, disciplined, merciless",
+  "expression": "chin high, half-closed eyes, a slow daring smile",
+  "face": "a Mediterranean face, light olive skin, glossy black hair in a low smooth knot with a red carnation behind the ear and one curl on the cheek, heavy-lidded dark brown eyes under fine arched brows, a small beauty mark under the left eye, a slender high-bridged nose, high cheekbones, full carnation-red lips, big gold hoop earrings",
+  "body": "voluptuous",
+  "bodyText": "a voluptuous build, the bombshell archetype: a very full bust, wide hips, soft strong thighs, smooth light olive shoulders, arms and legs",
+  "mark": "beauty mark: a small one under the left eye",
+  "heightCm": 174,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder flamenco dress with a high slit",
+  "clothes": "a carnation-crimson flamenco dress bare at the shoulders, its boned bodice fitted close from neckline to hip, black lace along the edges, a long ruffled skirt split to the hip over one bare leg, marigold lining inside the ruffles, black heeled dancing shoes",
+  "palette": [
+   [
+    "carnation crimson",
+    "#c8102e"
+   ],
+   [
+    "lace black",
+    "#1d1519"
+   ],
+   [
+    "marigold",
+    "#f4a62a"
+   ]
+  ],
+  "kit": "a pair of large folding fans with sharpened steel ribs and black lace-edged crimson silk",
+  "variant": "two steel-ribbed folding fans",
+  "work": "artistry: dancing flamenco for the evening crowd, heels and fans beating the rhythm",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern"
+ },
+ "roguery-7": {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-7",
+  "name": "Mediterranean masked-ball jewel thief",
+  "archetypeFamily": "trickster",
+  "twist": "A playful Mediterranean jewel thief from a city of canals who robs masked balls and returns only the jewels that bored her.",
+  "personality": "playful, daring, elegant, curious, easily bored",
+  "expression": "one raised brow, a teasing closed-mouth smile",
+  "face": "a Mediterranean face, fair olive skin, chestnut hair in a loose pinned-up knot with curls falling at the neck, grey-green eyes under slim curved brows, high sculpted cheekbones, a slender straight nose, a softly tapered jaw, a full lower lip",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle; fair olive neck and collarbones",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "costume",
+  "clothingSubtype": "phantom thief in a harlequin bodysuit",
+  "clothes": "a fitted bodysuit of teal and ivory silk diamonds, cut close from a wide neckline baring the collarbones down to the ankles, a short rose cape clasped at one shoulder, white gloves to the wrist, a gilded half-mask pushed up into her hair, soft ivory ankle boots",
+  "palette": [
+   [
+    "canal teal",
+    "#14808a"
+   ],
+   [
+    "ivory",
+    "#f3ead8"
+   ],
+   [
+    "rose",
+    "#e0708c"
+   ]
+  ],
+  "kit": "a gilded half-mask and a small steel hook on a long silk cord",
+  "variant": "gilded half-mask and a hook on a silk cord",
+  "work": "Roguery: Salon courtier, hosting the masked dances and charming guests with teasing talk",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "western"
+ },
+ "firearm-7": {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-7",
+  "name": "Mediterranean mountain highwaywoman",
+  "archetypeFamily": "hot-blooded",
+  "twist": "A bold Mediterranean mountain highwaywoman who robs only tax collectors with her blunderbuss and drinks a loud toast to them afterwards.",
+  "personality": "bold, generous, loud, loyal, quick to laugh",
+  "expression": "a wide, fearless grin, eyes bright",
+  "face": "a Mediterranean face with sun-tanned skin, high wide cheekbones, a firm jaw, a straight nose with freckles across it and a full, wide mouth; bold dark brows, a thin old scar through the left one; bright amber eyes with thick lashes; thick wavy dark brown hair in a high ponytail, a few loose waves at the temples",
+  "body": "toned",
+  "bodyText": "a toned build, the sporty girl archetype: slim, firm and fit, a flat stomach with only a hint of muscle, slim firm arms; sun-tanned skin on the bare midriff, throat and collarbones",
+  "mark": "scar: a thin old scar through the left eyebrow",
+  "heightCm": 168,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "midriff top over full-length bottoms: a cropped bolero and tied blouse with riding breeches",
+  "clothes": "a cropped saffron wool bolero worn open over a white cotton blouse with an open collar, tied in a knot above her bare midriff, tight olive-green riding breeches, tall brown leather boots, two crossed brown ammunition belts, a wide flat black hat hanging at her back on a cord",
+  "palette": [
+   [
+    "saffron",
+    "#e8a317"
+   ],
+   [
+    "olive green",
+    "#59692c"
+   ],
+   [
+    "blouse white",
+    "#f8f3e6"
+   ]
+  ],
+  "kit": "a stout flintlock blunderbuss with a wide brass mouth, brass fittings and a polished walnut stock",
+  "variant": "brass-mouthed blunderbuss",
+  "work": "Overseer: watches the roads from the Watchtower and rings the alarm bell",
+  "heritage": "mediterranean",
+  "skin": "tanned",
+  "dress": "southern"
+ },
+ "fire-7": {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-7",
+  "name": "Mediterranean volcano wine grower",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "An easygoing Mediterranean wine grower who pours molten lava from her jug and never hurries, even in a fight.",
+  "personality": "easygoing, warm, sensual, patient, hard to impress",
+  "expression": "sleepy, warm eyes and a lazy half-smile",
+  "face": "a Mediterranean face, golden olive skin, long loose black-brown curls down to the waist with a vine leaf caught in them, heavy-lidded warm brown eyes, full soft brows, a strong straight nose, full lips",
+  "body": "curvy",
+  "bodyText": "a curvy build, the hourglass archetype: a full bust, a clear waist, round hips; golden olive shoulders, midriff and legs",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "off-shoulder tied crop blouse with hitched skirt",
+  "clothes": "a loose lemon-yellow linen blouse slipping off both shoulders and tied in a knot under the bust, bare midriff, a smoke-blue linen skirt slung low on the hips and hitched up on one side to bare the thigh, a wide lava-orange sash, bare feet",
+  "palette": [
+   [
+    "lemon",
+    "#f6d743"
+   ],
+   [
+    "smoke blue",
+    "#5c7690"
+   ],
+   [
+    "lava orange",
+    "#f0561d"
+   ]
+  ],
+  "kit": "a round-bellied clay wine jug that pours glowing molten lava",
+  "variant": "molten lava from a wine jug",
+  "work": "Nature: tends the grapevines and brings in the harvest at the farm",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern"
+ },
+ "intimidation-9": {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-9",
+  "name": "Mediterranean harbour matriarch",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A calm Mediterranean matriarch in black lace who rules a feared harbour family, never raises her voice and never asks twice.",
+  "personality": "calm, commanding, courteous, patient, unforgiving",
+  "expression": "a cool, level gaze, the faintest smile",
+  "face": "a Mediterranean face, olive skin, black hair with one broad silver streak swept up high, dark hazel eyes with fine lines at the corners, soft lines beside a full, well-shaped mouth, a long straight nose, high sculpted cheekbones, dark tapered brows",
+  "body": "mature",
+  "bodyText": "a mature woman of fifty, the mature lady archetype, whose face shows it: lines at the eyes, lines beside the mouth; a stately figure with a full bust, a firm waist and rounded hips, olive throat and shoulders",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "a fitted lace gown",
+  "clothes": "a floor-length black lace gown fitted close from shoulder to knee over an opaque plum silk lining, long black gloves past the elbow, a tall tortoiseshell comb holding a short black lace mantle over her swept-up hair, a long rope of pearls",
+  "palette": [
+   [
+    "lace black",
+    "#17131a"
+   ],
+   [
+    "plum",
+    "#6b2148"
+   ],
+   [
+    "pearl",
+    "#efe6da"
+   ]
+  ],
+  "kit": "a closed black lace fan and a heavy gold signet ring",
+  "variant": "closed lace fan and signet ring",
+  "work": "Intimidation: the thrall master, bringing defiant captives to obedience with a quiet word",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern"
+ }
+}

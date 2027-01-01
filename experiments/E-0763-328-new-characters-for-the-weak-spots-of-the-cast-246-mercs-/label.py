@@ -14,6 +14,6 @@ if __name__=='__main__':
         if not P: time.sleep(60); continue
         with X(W) as ex: k=sum(bool(r) for r in ex.map(go,P))
         miss=0 if k else miss+1; k or time.sleep(120)
-    U=[u for u in N if ok(u) and not os.path.exists(f'{Z.read.DATA}/{u}.json') or u in A and ok(u)]
+    T=os.path.getmtime; U=[u for u in N if ok(u) and (u in A or not os.path.exists(f'{Z.read.DATA}/{u}.json') or T(f'{Z.read.DATA}/{u}.json')<=T(f'{G.CU}/{u}.json'))]      # the close-up step leaves a half-made data file behind: only final.build's counts
     with PX(2) as x: R=list(x.map(Z.build,U,chunksize=4))
     print('END',time.strftime('%H:%M'),len(R),'built; a picture missing:',[(u,m) for u,n,m,_ in R if m],'not read:',[u for u in N if not ok(u)],flush=True)

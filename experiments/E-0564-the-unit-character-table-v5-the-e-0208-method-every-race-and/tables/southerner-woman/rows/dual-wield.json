@@ -154,5 +154,44 @@
   "heritage": "desert",
   "skin": "brown",
   "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-7",
+  "name": "Mediterranean flamenco fan dancer",
+  "archetypeFamily": "femme fatale",
+  "twist": "A proud Mediterranean flamenco dancer who fights with two steel-ribbed fans and never misses a beat.",
+  "personality": "proud, passionate, seductive, disciplined, merciless",
+  "expression": "chin high, half-closed eyes, a slow daring smile",
+  "face": "a Mediterranean face, light olive skin, glossy black hair in a low smooth knot with a red carnation behind the ear and one curl on the cheek, heavy-lidded dark brown eyes under fine arched brows, a small beauty mark under the left eye, a slender high-bridged nose, high cheekbones, full carnation-red lips, big gold hoop earrings",
+  "body": "voluptuous",
+  "bodyText": "a voluptuous build, the bombshell archetype: a very full bust, wide hips, soft strong thighs, smooth light olive shoulders, arms and legs",
+  "mark": "beauty mark: a small one under the left eye",
+  "heightCm": 174,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder flamenco dress with a high slit",
+  "clothes": "a carnation-crimson flamenco dress bare at the shoulders, its boned bodice fitted close from neckline to hip, black lace along the edges, a long ruffled skirt split to the hip over one bare leg, marigold lining inside the ruffles, black heeled dancing shoes",
+  "palette": [
+   [
+    "carnation crimson",
+    "#c8102e"
+   ],
+   [
+    "lace black",
+    "#1d1519"
+   ],
+   [
+    "marigold",
+    "#f4a62a"
+   ]
+  ],
+  "kit": "a pair of large folding fans with sharpened steel ribs and black lace-edged crimson silk",
+  "variant": "two steel-ribbed folding fans",
+  "work": "artistry: dancing flamenco for the evening crowd, heels and fans beating the rhythm",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern"
  }
 ]

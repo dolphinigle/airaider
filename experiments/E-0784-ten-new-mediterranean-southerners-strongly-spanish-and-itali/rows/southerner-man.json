@@ -1,0 +1,202 @@
+{
+ "two-handed-heavy-7": {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-7",
+  "name": "Mediterranean ship-anchor fisherman",
+  "archetypeFamily": "golden himbo",
+  "twist": "A huge, sunny Mediterranean fisherman who swings a ship anchor in battle and apologizes to whoever it hits.",
+  "personality": "cheerful, strong, simple, generous, proud of his catch",
+  "expression": "a broad, bright grin, kind eyes",
+  "face": "a Mediterranean face, deep sun-tanned skin, a straight strong nose, a wide square jaw under a close black beard, bright green eyes with kind creases at the corners, thick straight black brows, short thick black curls, one small gold earring",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, deep sun-tanned skin",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with trousers, tiny open vest",
+  "clothes": "a tiny open sleeveless sea-blue vest that ends above the waist over a completely bare chest and abs, fitted sail-white fishing trousers rolled up to the knee, a wide coral-red sash wound snugly round the waist, bare feet",
+  "palette": [
+   [
+    "sea blue",
+    "#1f7fc4"
+   ],
+   [
+    "sail white",
+    "#f7f4ea"
+   ],
+   [
+    "coral red",
+    "#ee5a46"
+   ]
+  ],
+  "kit": "a huge two-handed iron ship anchor with broad curved flukes and a short heavy chain at its ring",
+  "variant": "iron ship anchor on a short chain",
+  "work": "Survival: hauling in the fishing nets, then cleaning and salting the catch for the camp",
+  "heritage": "mediterranean",
+  "skin": "tanned",
+  "dress": "southern"
+ },
+ "animal-handling-7": {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-7",
+  "name": "Mediterranean bull herder",
+  "archetypeFamily": "gentle giant",
+  "twist": "A massive, soft-spoken Mediterranean bull herder whose black fighting bull follows him about like a dog.",
+  "personality": "gentle, steady, shy, patient, protective",
+  "expression": "soft shy smile, lowered eyes",
+  "face": "a Mediterranean face, olive skin, a long straight nose, high cheekbones, a strong square jaw under heavy dark stubble, full lips, shoulder-length wavy dark brown hair tied low at the nape, soft brown eyes with long dark lashes",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, warm olive skin",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-chest short herder's jacket with hide chaps",
+  "clothes": "a short rust-brown herder's jacket worn open over his bare olive chest and abs, a sky-blue scarf knotted at the neck, tight cream trousers under fringed rust-brown hide chaps, a plain leather belt, a flat wide-brimmed rust-brown hat, sturdy leather boots",
+  "palette": [
+   [
+    "rust brown",
+    "#9c4a24"
+   ],
+   [
+    "cream",
+    "#f3e6c8"
+   ],
+   [
+    "sky blue",
+    "#79bfe8"
+   ]
+  ],
+  "kit": "a long wooden herding pole, and a calm black bull at his side",
+  "variant": "herding pole, black bull",
+  "work": "Animal Handling: herding, feeding and grooming the bulls and cattle at the stables",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern"
+ },
+ "artistry-7": {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-7",
+  "name": "Mediterranean balcony serenader",
+  "archetypeFamily": "showman",
+  "twist": "A romantic Mediterranean serenader who sings under every balcony in town and is honestly in love each time.",
+  "personality": "romantic, vain, warm-hearted, dramatic, tireless",
+  "expression": "smouldering look, lips parted in song",
+  "face": "A Mediterranean face, warm olive skin, swept-back, slightly long black hair with one loose lock over the brow, dark eyes with long lashes, a straight high-bridged nose, a trimmed thin beard along a strong jaw, a dimple in the chin",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist, warm olive chest and arms",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open shirt",
+  "clothes": "wine-red silk shirt with full billowing sleeves gathered at the wrists, open to the waist over a bare muscled chest, tight high-waisted black trousers with a row of silver buttons down each side, a gold silk sash wound snugly around the narrow waist",
+  "palette": [
+   [
+    "wine red",
+    "#8e1a35"
+   ],
+   [
+    "black",
+    "#1c1a1f"
+   ],
+   [
+    "gold",
+    "#e0b040"
+   ]
+  ],
+  "kit": "a polished wooden guitar with an inlaid rosette around the sound hole",
+  "variant": "guitar with an inlaid rosette",
+  "work": "Artistry: serenader and guitarist for the company's guests and feasts",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern"
+ },
+ "single-weapon-6": {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-6",
+  "name": "Mediterranean bullring swordsman",
+  "archetypeFamily": "narcissist",
+  "twist": "A proud Mediterranean bullring star who dances past monsters with a red cape and one slim sword, and bows before he strikes.",
+  "personality": "proud, graceful, fearless, vain, courteous",
+  "expression": "chin lifted, a superb, mocking smile",
+  "face": "a Mediterranean face, smooth light olive skin, sharp black eyes under fine arched brows, high cheekbones, a slim straight nose, a narrow clean-shaven jaw, short slick black hair combed back into a small tied tail",
+  "body": "slender",
+  "bodyText": "a slender build, the bishounen archetype: narrow shoulders, slim arms, a smooth flat chest and stomach, a narrow waist, long legs, light olive skin on the bare chest and stomach",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "costume",
+  "clothingSubtype": "bullfighter, short embroidered jacket over a bare chest",
+  "clothes": "a short turquoise bullfighter's jacket thick with gold embroidery at the shoulders and cuffs, worn open over a bare chest, skin-tight turquoise knee breeches with gold embroidery down the sides, smooth rose-pink stockings, flat black slippers, a wide magenta-red cape",
+  "palette": [
+   [
+    "bullring turquoise",
+    "#16a6a6"
+   ],
+   [
+    "embroidery gold",
+    "#e9b93a"
+   ],
+   [
+    "rose red",
+    "#d9285a"
+   ]
+  ],
+  "kit": "a slim straight sword with a small gilt crossguard and a wide magenta-red cape",
+  "variant": "slim sword and a wide red cape",
+  "work": "Artistry: dancer on the tavern stage, performing proud cape dances for the evening crowd",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern"
+ },
+ "leadership-7": {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-7",
+  "name": "Mediterranean silver-haired captain",
+  "archetypeFamily": "daddy",
+  "twist": "A suave Mediterranean captain for hire who won a hundred battles, mostly over dinner.",
+  "personality": "suave, shrewd, warm, worldly, unhurried",
+  "expression": "a knowing smile, one brow raised",
+  "face": "a Mediterranean face, tanned olive skin, thick wavy silver hair swept back from the brow, a neat silver beard, warm grey eyes with laugh lines, a straight Roman nose, high cheekbones, a strong square jaw",
+  "body": "mature",
+  "bodyText": "a mature build, the handsome older man archetype: an older, solid, strong body, tanned olive skin over a broad firm chest",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "armoured, light",
+  "clothingSubtype": "single etched shoulder guard and bracer over an open doublet",
+  "clothes": "moss-green velvet doublet worn open on a bare tanned-olive chest, one etched steel shoulder guard and matching bracer on the same arm, a short apricot cape over the other shoulder, slim charcoal hose, tall fitted charcoal leather boots",
+  "palette": [
+   [
+    "moss green",
+    "#4f6b35"
+   ],
+   [
+    "charcoal",
+    "#3a3d45"
+   ],
+   [
+    "apricot",
+    "#f2a06a"
+   ]
+  ],
+  "kit": "steel-capped commander's baton and a folded campaign map",
+  "variant": "commander's baton",
+  "work": "Leadership: captain who plans the company's contracts and drills its officers",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "western"
+ }
+}
