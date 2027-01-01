@@ -41,8 +41,7 @@ After each: its row in v6-work.md, v6-go.md, docs/now/5.md, "As built" in v6-scr
 - **Seen:** about 5 of 135 automatic trials under heavy load, never in 80 plain starts. A crash inside .NET (libcoreclr, on a worker thread, while the background collector runs); no unsafe code of ours. Alike: dotnet/runtime issue 139872, the same version 10.0.16. The cause is not proven.
 - **Seen by folder 1 too (1 January, load about 90):** "Handle is not initialized" in `GCHandleBridge.FreeGCHandle`, once in the app's trial, which itself ended well; the same trial alone was clean. Folder 5's check had the same message once. Whether it belongs to the crash is not known.
 - **The comparison was ended for the restart:** as usual 8 runs, 1 crashed (exit 134); without the background collector 8 runs, none crashed, 1 ended with a fault of the trial itself ("the gate has no job for them"). Too few to say anything. Nothing was changed in the game for it.
-- **To go on:** `folder-5-v6-tools/crash/ab2.sh` (its `S=` names a folder in /tmp: give it a new one) with the copy of the built game in `airaider-data/v6-hunt`. If it helps, measure the pauses first; only then `<ConcurrentGarbageCollection>false</ConcurrentGarbageCollection>` in the app's csproj, and tell folder 1.
-- **When this is over, delete `airaider-data/v6-hunt`** (2.5 GB, made by folder 5).
+- **To go on:** `folder-5-v6-tools/crash/ab2.sh` (its `S=` names a folder in /tmp: give it a new one). It needs a built copy of v6 that nobody compiles in; the one of 1 January (`airaider-data/v6-hunt`, commit of about 11:00) was deleted for the disk's sake: make it anew and change the path in `ab2.sh` and `hunt3.sh`. If the setting helps, measure the pauses first; only then `<ConcurrentGarbageCollection>false</ConcurrentGarbageCollection>` in the app's csproj, and tell folder 1.
 
 ## Small things
 
