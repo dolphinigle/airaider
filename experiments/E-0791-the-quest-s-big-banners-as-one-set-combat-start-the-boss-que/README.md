@@ -35,8 +35,18 @@ One page, each banner played on its button over the same stage (`airaider-data/c
 
 **A (point 4342):** "A is best. i think you want to animate it, e.g., make the horsemen joust behind the text. ok lets do in that style". All painted in A (`raw/pics/cut-strip/`). **The boss's banner is dropped:** the designer: "the boss one is wrong isnt it"; the quest's boss is The Hollow Marshal, and his accepted full-screen intro (`midquest-3`) already names him.
 
-**The joust** (`airaider-data/quest-banners-page/joust.html`; pieces `prompts/pieces-riders.txt`, `pieces-combat.txt`, cut to `cut/w-*`), 1.9 s *(Claude's)*: the strip snaps open (.05 to .24), both riders gallop in from the edges behind it in steps of 1/15 s, like paper figures on sticks; they meet at .82 (burst, the strip jolts, a breath of standstill), ride past each other and out by 1.52, the strip closes by 1.94. Hooves, a lance that breaks, steel. Nothing is darkened; the interface lies over the riders.
+**All five move** (`airaider-data/quest-banners-page/titles.html#combat|complete|failed|moon|fog`, every time and place in its table `SC`; pieces: `prompts/pieces-*.txt`, `pieces.py`, `cut_pieces.py` to `cut/`; the empty stages `prompts/stage-*.txt`). The designer on the first joust: "dont shake, and i think jsut stop when they joust in the middle, then fade out everything. sound should be trumpet or something instead"; on the stills: "quest failed is good", "blood moon and dread fog is good"; "quest complte: the laurel is really ugly, pls change"; "make sure all are animated". Figures move like paper on a stick, 10 to 15 pictures a second *(Claude's, as all below)*.
+
+| Title | What moves | Time | Heard |
+|---|---|---|---|
+| Combat Start | both riders gallop in behind the strip, meet, stand still | meet at .82, fade 1.5 to 1.95 | one of three trumpets, the designer picks |
+| Quest Complete | a smiling sun (in place of the laurel) rises behind the words, the company hops, the chest pops and throws coins, a trumpeter blows, a hat flies | stays | a medieval victory theme, cheering |
+| Quest Failed | the cart rolls in and breaks down, the tired mercenaries trudge off, bare branches grow | stays | a low bell, wood falls |
+| Blood Moon | the moon rises, bats fly out of it, the wolves howl | fade 2.85 to 3.4 | wolves |
+| Dread Fog | the ghost floats up and sways, the traveller walks with his lantern, fog rolls at the ends | fade 2.85 to 3.4 | a ghostly moan |
+
+Sources of the trumpets: 1 "just a random fanfare" (OpenGameArt; licence to be looked up before it is used), 2 Jon K. Fite "Fanfare for the King" (CC BY 3.0), 3 Spring Spring "Win against champion" (CC BY 4.0), each only its first two seconds.
 
 ## Next
 
-1. The designer's word on the joust and the four stills. 2. Accepted: the stills into concept-art.md, the other four's pieces drawn apart and moving, all into `assets/v6/quest-ui`, timing to folder 3; its other quest ribbons follow.
+1. The designer's word on the five as they move, and which trumpet. 2. Then the stills into concept-art.md, pieces and sounds into the assets, this table and `SC` to folder 3; its other quest ribbons follow.
