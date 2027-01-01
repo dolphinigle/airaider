@@ -20,7 +20,7 @@ Are there real bugs in the finished rules of v6 that the tests don't see? The de
 
 ## Result
 
-Two readings of about 9 minutes each, 1 January 2027, 15:46; the week's Codex use went from 15 to 18% meanwhile, drawing included. 23 findings, two of them the same: **22**. Claude looked each up in the code (read, not run): **none was plainly wrong.** All of them: [findings.md](findings.md).
+Two readings side by side, 9 and 12 minutes, 1 January 2027, 15:46; the week's Codex use went from 15 to 18% meanwhile, drawing included. 23 findings, two of them the same: **22**. Claude looked each up in the code (read, not run): **none was plainly wrong.** All of them: [findings.md](findings.md).
 
 - **11 for folder 1:** two crashes (a check with no room left, q1; nobody can go on a quest, q2), four on saves (two companies of one name share their files, e1; week starts after an older save was loaded, e5; a stop between two moves, e4; missing content opens the older save without a word, e6), a goal that can never be finished (e2), last week's quest conditions on new raids (q3), the Embassy's favour twice (e7), two collectors without news (e9), goals and achievements not written to the profile (e3, perhaps meant for step 7).
 - **8 small ones,** real, can wait.
