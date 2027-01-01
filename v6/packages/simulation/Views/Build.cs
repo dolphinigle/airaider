@@ -16,7 +16,7 @@ public enum SignState
     CanBuild,
     /// <summary>It could be built, but something for it is missing.</summary>
     Short,
-    /// <summary>Another building has to stand first.</summary>
+    /// <summary>Another building has to stand first, or a new company waits for its second week.</summary>
     Locked,
 }
 
@@ -27,7 +27,11 @@ public sealed record PriceView(Holding What, Line Name, Amount HowMuch, bool IsS
 /// <param name="Tier">None: none of it stands.</param>
 /// <param name="Price">Of the building, or of one more room of it. Nothing where no more can be built.</param>
 /// <param name="First">Any of these has to stand first, as long as it is locked.</param>
-public sealed record SignView(Key<BuildingKind> Building, Line Name, int? Tier, SignState State, Seq<PriceView> Price, Seq<Key<BuildingKind>> First);
+public sealed record SignView(Key<BuildingKind> Building, Line Name, int? Tier, SignState State, Seq<PriceView> Price, Seq<Key<BuildingKind>> First)
+{
+    /// <summary>When it opens by itself.</summary>
+    public Line? Opens { get; init; }
+}
 
 public sealed record FamilyView(BuildFamily Family, Line Name, Seq<SignView> Signs)
 {
@@ -130,6 +134,7 @@ public static class BuildShown
         int? tier = reading.Standing(building)?.Tier;
         Line name = reading.BuildingName(building);
         Seq<Key<BuildingKind>> first = tier is null && reading.Def(building).Needs.FirstOrDefault(anyOf => !anyOf.Any(one => reading.Standing(one) is not null)) is { Count: > 0 } missing ? missing : [];
+        if (tier is null && reading.OpensNextWeek(building)) return new(building, name, tier, SignState.Locked, [], []) { Opens = Line.Of("fort/opens-next-week") };
         if (first.Count > 0) return new(building, name, tier, SignState.Locked, [], first);
         if (tier is not null && !reading.MayGetRoom(building)) return new(building, name, tier, SignState.Built, [], []);
         Seq<PriceView> price = Price(reading, reading.CostOf(Putting(reading, building, default)));

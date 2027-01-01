@@ -16,7 +16,7 @@ internal static class ContentRules
         to.Check<EnemyKind>(OfKind);
         to.Check<Enemy>((reading, enemy) => reading.Def(enemy.Kind).Classes.ContainsKey(enemy.Class) ? [] : [$"{enemy.Kind} never bring a {enemy.Class}."]);
         to.Check<FoeMod>(OfMod);
-        to.Check<Answers>((reading, answers) => reading.Def(answers.Mod).Group == FoeModGroup.Starred ? [$"{answers.Mod} has stars, and nothing answers it."] : []);
+        to.Check<Answers>((reading, answers) => reading.Def(answers.Mod).Group is FoeModGroup.Starred or FoeModGroup.Easier ? [$"nothing answers {answers.Mod}."] : []);
         to.Check<BossWord>((_, word) => word is { OnlyFor: not null, ForPeople: false } ? ["who is a man or a woman is a person: \"forPeople\"."] : []);
     }
 
@@ -43,6 +43,6 @@ internal static class ContentRules
     private static IEnumerable<string> OfMod(Reading reading, FoeMod mod)
     {
         if (mod.Does.Count == 0) yield return "it does nothing.";
-        if (mod.Group != FoeModGroup.Starred && !reading.Defs<BattleItem>().Any(item => item.Does.OfType<Answers>().Any(answers => answers.Mod == mod.Key))) yield return "no battle item answers it.";
+        if (mod.Group is FoeModGroup.Counter or FoeModGroup.Elite && !reading.Defs<BattleItem>().Any(item => item.Does.OfType<Answers>().Any(answers => answers.Mod == mod.Key))) yield return "no battle item answers it.";
     }
 }

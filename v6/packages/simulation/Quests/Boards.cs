@@ -79,7 +79,12 @@ public static class Boards
             if (old.LastWeek <= change.Now.Week()) change.TakeOff(old.Id, Ending.LeftUndone);
     }
 
-    internal static void Deal(Change change)
+    internal static void Deal(Change change) => Deal(change, []);
+
+    /// <summary>That of a new company, which is a single person: every foe on it is easier.</summary>
+    internal static void DealTheFirst(Change change) => Deal(change, [.. change.Now.Defs<FoeMod>().Where(mod => mod.Group == FoeModGroup.Easier).Select(mod => mod.Key)]);
+
+    private static void Deal(Change change, Seq<Key<FoeMod>> mods)
     {
         int week = change.Now.Week();
         Lying.EndThoseOver(change);
@@ -91,7 +96,7 @@ public static class Boards
         foreach ((int number, Key<Difficulty> difficulty) in now.CardsToDeal().Index())
         {
             QuestWish? wish = now.Of(QuestState.Wishes.Part).ByCard.GetValueOrDefault(number);
-            Draft card = Lay(now, change.Dice("board", week, number), Origin.Ordinary, difficulty, wish ?? QuestWish.None, week + ShapeOf(now, difficulty).Weeks - 1, number: wish is null ? null : number);
+            Draft card = Lay(now, change.Dice("board", week, number), Origin.Ordinary, difficulty, wish ?? QuestWish.None, week + ShapeOf(now, difficulty).Weeks - 1, number: wish is null ? null : number, mods);
             placing.Place(card);
             cards.Add(card);
         }
@@ -112,11 +117,11 @@ public static class Boards
 
     private static Placing PlacingOn(Reading reading) => new(reading, reading.Board().Where(quest => quest.Origin != Origin.AtHome).Select(quest => quest.Place));
 
-    private static Draft Lay(Reading reading, Dice dice, Origin origin, Key<Difficulty> difficulty, QuestWish wish, int lastWeek, int? number = null)
+    private static Draft Lay(Reading reading, Dice dice, Origin origin, Key<Difficulty> difficulty, QuestWish wish, int lastWeek, int? number = null, Seq<Key<FoeMod>>? mods = null)
     {
         QuestShape shape = ShapeOf(reading, difficulty);
         int size = shape.SizeAtFirst is { } atFirst && !reading.Of(QuestState.Reach.Part).IsBig ? atFirst : shape.Size;
-        return new(dice, origin, difficulty, shape, wish, size, Math.Max(shape.LeastLevel, reading.WorldLevel()), lastWeek) { Number = number };
+        return new(dice, origin, difficulty, shape, wish, size, Math.Max(shape.LeastLevel, reading.WorldLevel()), lastWeek) { Number = number, Mods = mods ?? [] };
     }
 
     private static Id<Quest> Put(Change change, Draft card)

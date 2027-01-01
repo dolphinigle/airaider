@@ -19,7 +19,7 @@ FAM=[
 ('f','Factions','Nine factions live around you. The more one of them likes you, the more they give: quests, gifts, and people of their own.')]
 # id, name, opened by, hard, in order, steps (text, what its card explains)
 PATHS=[
-('q1','The first quest','',0,1,[('Build the Work Yard',''),('Build the War Room',''),('Pick a quest on the quest board',''),('Choose a squad for the quest',''),('End the week to send the squad',''),('Win a quest','')]),
+('q1','The first quest','',0,1,[('Build the War Room',''),('Pick a quest on the quest board',''),('Choose a squad for the quest',''),('End the week to send the squad',''),('Win a quest','')]),
 ('q2','Well prepared','q1',0,0,[('Pass a skill check on a quest',''),('Hit an enemy with its weak element','The quest’s card shows it.'),('Build the Supply Room',''),('Unlock a battle item in the Supply Room',''),('Win a quest with a battle item','')]),
 ('q3','Three together','q2 b2',0,1,[('Buy the Region Map in the Map Room',''),('Beat the boss of a Medium quest',''),('Buy the Scout Reports in the Map Room','')]),
 ('q4','Hard quests','q3 b3',0,1,[('Buy the Danger Map in the Map Room',''),('Buy Bombs, Scrolls, Coatings or Blessings in the Supply Room',''),('Win a Hard quest',''),('Use the right item against an enemy’s complication','')]),

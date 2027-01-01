@@ -31,6 +31,7 @@ public static class FightWords
             TakesLess { From: [var one, var other] } less => Line.Of("battle/mod/takes-less-from", ("share", Left(less.By * size)), ("one", reading.NameOf(one)), ("other", reading.NameOf(other))),
             TakesLess less => Line.Of("battle/mod/takes-less", ("share", Left(less.By * size))),
             HitsMore { With: { } kind } more => Line.Of("battle/mod/hits-with", ("more", more.By * size), ("kind", reading.NameOf(kind))),
+            HitsMore more when more.By < Share.None => Line.Of("battle/mod/hits-less", ("less", Share.None - more.By * size)),
             HitsMore more => Line.Of("battle/mod/hits-more", ("more", more.By * size)),
             ActsFaster faster => Line.Of("battle/mod/faster", ("more", faster.By * size)),
             Poisons => Line.Of("battle/mod/poisons"),

@@ -39,6 +39,7 @@ internal static class FightSigns
         ["resistant"] = "quest-and-elite-mods/ironclad",
         ["strong"] = "attack-changes/potent",
         ["tough"] = "company-numbers/hp",
+        ["weakened"] = "marks-in-a-fight/weakened",
     };
 
     public static string Of(Key<Move> move) => Moves.GetValueOrDefault(move.Name, "abilities/" + move);

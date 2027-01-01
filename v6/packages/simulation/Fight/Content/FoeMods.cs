@@ -12,6 +12,8 @@ public enum FoeModGroup
     Counter,
     /// <summary>On every foe of a nightmare quest, beside the other. An item makes it weaker.</summary>
     Elite,
+    /// <summary>On every foe of the quests a company begins with (D-1103 point 4408). It helps the squad, so nothing answers it.</summary>
+    Easier,
 }
 
 /// <summary>What sets foes apart from plain ones.</summary>

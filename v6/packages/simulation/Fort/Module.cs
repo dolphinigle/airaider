@@ -14,6 +14,7 @@ public sealed class FortModule : Module
         to.Content<Decoration>("fort/decorations");
         to.Numbers<FortNumbers>("fort/numbers");
         ContentRules.Add(to);
+        to.Part(FortState.Beginning.Part);
         to.Part(FortState.Places.Table);
         to.Part(FortState.Buildings.Table);
         to.Part(FortState.Stairs.Table);

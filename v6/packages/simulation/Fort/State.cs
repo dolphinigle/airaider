@@ -57,8 +57,13 @@ internal sealed record Won;
 /// <param name="Along">The middle of it, in places from the left end of the fort.</param>
 internal sealed record Stair(Amount Along);
 
+/// <summary>What a new company may build in its first week.</summary>
+/// <param name="Only">Nothing else. None: whatever it likes.</param>
+internal sealed record Beginning(Seq<Key<BuildingKind>> Only);
+
 internal static class FortState
 {
+    public static readonly Pen<Beginning> Beginning = new("fort-beginning", 1, new([]));
     public static readonly TablePen<Spot, Place> Places = new("places", 1);
     public static readonly TablePen<Key<BuildingKind>, Building> Buildings = new("buildings", 1);
     public static readonly TablePen<Key<UpgradeKind>, Upgrade> Upgrades = new("upgrades", 1);

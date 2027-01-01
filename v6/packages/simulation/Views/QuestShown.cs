@@ -31,7 +31,7 @@ public static class QuestShown
             Kind = place.Kind.Name,
             Route = left.Quest.Rooms.Select(room => QuestBoards.Stop(before, room)).ToSeq(),
             Prizes = left.Quest.Rooms.Index().SelectMany(room => Prizes(before, room.Item).Select(loot => new PrizeView(room.Index, loot))).ToSeq(),
-            Mods = left.Quest.Mods.Select(mod => Mod(before, mod)).ToSeq(),
+            Mods = left.Quest.Mods.Select(mod => before.ModView(mod)).ToSeq(),
             Conditions = left.Quest.Conditions.Select(on => QuestBoards.Condition(before, left.Quest, on)).ToSeq(),
             Walks = before.Retrace(left, facts),
             Foes = before.NameOf(place.Enemy),
@@ -62,7 +62,7 @@ public static class QuestShown
         };
     }
 
-    private static ModView Mod(Reading reading, Key<FoeMod> mod, Star? star = null) => new(mod, reading.NameOf(mod), reading.AboutMod(mod, star), star);
+    internal static ModView ModView(this Reading reading, Key<FoeMod> mod, Star? star = null) => new(mod, reading.NameOf(mod), reading.AboutMod(mod, star), star);
 
     private static IEnumerable<LearnedView> Learned(Reading before, Reading after, SquadLeft left, Seq<Fact> facts)
     {
@@ -134,7 +134,7 @@ public static class QuestShown
                 Move = foe.Move,
                 MoveName = reading.NameOf(foe.Move),
                 AboutMove = reading.AboutMove(foe.Move),
-                Mods = foe.Starred.Select(one => Mod(reading, one.Mod, one.Star)).ToSeq(),
+                Mods = foe.Starred.Select(one => reading.ModView(one.Mod, one.Star)).ToSeq(),
             };
         }
 

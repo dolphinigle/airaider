@@ -146,9 +146,9 @@ internal sealed partial class NoticeCard : Pressable
         float at = Edge;
         if (notice.Enemy.WeakTo is { } weak) Kind(weak, isGood: true);
         if (notice.Enemy.Resists is { } resists) Kind(resists, isGood: false);
-        foreach (Named<Fight.FoeMod> mod in notice.Mods.AsEnumerable())
+        foreach (ModView mod in notice.Mods.AsEnumerable())
         {
-            _inside.AddChild(new Icon(Kit, FightSigns.Of(mod.Key), mod.Name) { CustomMinimumSize = Vector2.Zero, Position = new(at, down), Size = new(34, 34) }.Asking(Kit, new Topic.OfFoeMod(mod.Key)));
+            _inside.AddChild(new Icon(Kit, FightSigns.Of(mod.Mod), mod.Name) { CustomMinimumSize = Vector2.Zero, Position = new(at, down), Size = new(34, 34) }.Asking(Kit, new Topic.OfFoeMod(mod.Mod)));
             at += 40;
         }
 

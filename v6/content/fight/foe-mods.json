@@ -19,5 +19,6 @@
   {"key": "thorns", "group": "counter", "does": [{"HurtsBack": {"size": 75000, "from": ["melee", "ranged"]}}]},
   {"key": "tough", "group": "starred", "does": [{"MoreHp": {"by": 100000}}]},
   {"key": "undying", "group": "elite", "does": [{"RisesOnce": {"hp": 100000}}]},
-  {"key": "vampiric", "group": "counter", "does": [{"DrinksLife": {"size": 33333}}]}
+  {"key": "vampiric", "group": "counter", "does": [{"DrinksLife": {"size": 33333}}]},
+  {"key": "weakened", "group": "easier", "does": [{"HitsMore": {"by": -50000}}]}
 ]
