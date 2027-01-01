@@ -2,7 +2,7 @@
 id: E-0786
 title: Code review of v6's rules by Codex's strongest model, each finding checked by Claude
 date: 2027-01-01
-status: done              # planned | running | done | abandoned
+status: running           # planned | running | done | abandoned
 type: judge               # sim | playtest | lab | judge | research
 question: Does a reading by another AI find real bugs in v6's finished rules that our tests miss?
 verdict: 22 findings in the first round, 19 hold in the code, 3 on lag are unmeasured; 11 went to folder 1                  # one line, filled in when done: the answer
