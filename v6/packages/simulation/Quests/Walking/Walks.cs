@@ -142,7 +142,7 @@ public static class Walks
         Share chance = change.Now.CheckChance(by, room.Skill, walk.Quest.Level, walk.PackOf());
         bool isPassed = change.Dice(AtACheck, walk.Quest.Id.Number, walk.Rooms).Chance(chance);
         Walk after = walk.Checked(room, MostOf(change.Now, walk), isPassed ? Share.All : Share.None, change.Now.The<FoeNumbers>().Costs);
-        Tried tried = new(walk.Rooms, by, room.Skill, chance, isPassed, after.Squad.Select(walker => walker.Hp).ToSeq());
+        Tried tried = new(walk.Rooms, by, room.Skill, chance, isPassed, after.Squad.Select(walker => walker.Hp).ToSeq()) { Level = change.Now.WorkingLevel(by, room.Skill).Total };
         after = after with { Used = [.. after.Used, new(by, room.Skill)], Checks = [.. after.Checks, tried] };
         if (isPassed && room is PrizeRoom prize) after = after.With(prize.Prize);
         if (!isPassed && room is HazardRoom { Hazard: Holds.Wound }) Wound(change, walk, by);

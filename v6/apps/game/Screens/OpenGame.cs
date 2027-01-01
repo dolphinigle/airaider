@@ -12,12 +12,16 @@ using Misfits.Game.Fort.Page.Held;
 using Misfits.Game.Fort.Page.Inside;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Layers;
+using Misfits.Game.Paper;
+using Misfits.Game.Paper.Year;
 using Misfits.Game.People;
 using Misfits.Game.Playback;
+using Misfits.Game.Report;
 using Misfits.Game.Sound;
 using Misfits.Media;
 using Misfits.Modules;
 using Misfits.Quests;
+using Misfits.Records;
 using Misfits.Session;
 using Misfits.Stock;
 using Misfits.Units;
@@ -52,6 +56,7 @@ internal sealed partial class OpenGame : Node
     private readonly Rules _rules;
     private readonly Profile _profile;
     private readonly PeopleWords _words = new(ContentHere.Folder, "en");
+    private readonly PaperTools _paper;
     private readonly WeekPlayback _playback;
     private MusicPlayer? _music;
     private SoundPlayer? _sounds;
@@ -59,6 +64,8 @@ internal sealed partial class OpenGame : Node
     private long _seen = -1;
     private double _waited;
     private string? _fault;
+    /// <summary>A week is over, and the player has not been shown yet what it brought.</summary>
+    private bool _hasCome;
 
     /// <summary>With sounds and music, which the page itself knows nothing of.</summary>
     public void Sounds(SoundPlayer sounds, IMediaSource files)
@@ -80,6 +87,7 @@ internal sealed partial class OpenGame : Node
         _profile = Profile.Open(Path.Combine(folder, "profile.json"));
         _playback = new(kit, open, _words);
         _boxes = new(kit, open, saves, Load, TimeProvider.System);
+        _paper = new(() => _game?.Reading, new(ContentHere.Folder, "en", Teller.Of(ContentHere.Folder, "en")), _words, Company, Hear, ToBoard, year => OpenPage(() => new ChroniclePage(_kit, _open, _paper!, _open.CloseTop, year)));
         _page = new(kit, Go);
         _page.SetAnchorsPreset(Control.LayoutPreset.FullRect);
         // While the week is being worked out nobody is moved: it goes on from the fort as it was.
@@ -124,6 +132,9 @@ internal sealed partial class OpenGame : Node
         _pages.RemoveAll(page => !IsInstanceValid(page) || !page.IsInsideTree());
         foreach (IOpenPage page in _pages.Cast<IOpenPage>().ToList()) page.Show(view, _coming);
         _music?.AtHome(view.Fort.Season.Name);
+        if (!_hasCome) return;
+        _hasCome = false;
+        OpenReport(Line.Of("report/next-week"), () => { _open.CloseTop(); Go(Goes.Newspaper); });
     }
 
     public override void _ExitTree() => Leave();
@@ -159,7 +170,9 @@ internal sealed partial class OpenGame : Node
         bool isOver = _playback.IsOver(game, week.Facts);
         // The fort isn't drawn behind what covers it.
         _page.Visible = !_playback.IsOpen;
-        if (isOver) game.ArriveHome();
+        if (!isOver) return;
+        game.ArriveHome();
+        _hasCome = true;
     }
 
     private bool Do(Command command)
@@ -183,6 +196,19 @@ internal sealed partial class OpenGame : Node
         if (reading.Unit(unit).Voice is { } voice && (moment.Clip ?? line.Expression) is { } clip) _sounds?.Say(voice.Name, clip.Name, cutsIn: true);
     }
 
+    private void Hear(RemarkView by, SpokenLine line)
+    {
+        if (by.Voice is { } voice && line.Expression is { } clip) _sounds?.Say(voice.Name, clip.Name, cutsIn: true);
+    }
+
+    /// <summary>From the newspaper to the quest it brought.</summary>
+    private void ToBoard(Id<Quest> quest)
+    {
+        _open.CloseTop();
+        Go(Goes.Quests);
+        if (_pages is [.., QuestsPage page]) page.Pick(quest);
+    }
+
     internal void Go(Goes to)
     {
         if (_game is not { } game) return;
@@ -193,12 +219,20 @@ internal sealed partial class OpenGame : Node
             case Goes.Goods: OpenPage(() => new GoodsPage(_kit, _playing, Go, _open.CloseTop)); break;
             case Goes.People: OpenPage(() => new RosterPage(_kit, _playing, game.Desk.Get(Roster, KeptList.From(PeopleListState.AtFirst)).State, left => game.Desk.Set(Roster, KeptList.From(left)), _ => NotYet(), Go, _open.CloseTop)); break;
             case Goes.Quests: OpenPage(() => new QuestsPage(_kit, _playing, new(quest => _game!.Ask(Chances.OfCard, quest), quest => _game!.Ask(Fitting.OfCard, quest)), Go, _open.CloseTop)); break;
+            case Goes.Newspaper: OpenPage(() => new NewspaperPage(_kit, _open, _paper, _open.CloseTop)); break;
+            case Goes.WeekReport: OpenReport(Line.Of("report/back"), _open.CloseTop); break;
             case Goes.EndWeek:
                 _waited = 0;
                 if (game.BeginWeek(new EndWeek()) is { } no) _toasts.Say(_kit, no.Why, Tone.Bad);
                 break;
             default: NotYet(); break;
         }
+    }
+
+    private void OpenReport(Line onBoard, Action goesOn)
+    {
+        if (_game?.Reading is { } reading && reading.LastReport() is not null) OpenPage(() => new ReportPage(_kit, new(() => _game?.Reading, _words, Hear), onBoard, goesOn));
+        else _toasts.Say(_kit, Line.Of("report/none-yet"), Tone.Plain);
     }
 
     private void NotYet() => _toasts.Say(_kit, Line.Of("fort-page/not-yet"), Tone.Plain);

@@ -1,10 +1,10 @@
 {
-  "best-fighter": {"name": "Best Fighter"},
-  "best-loaner": {"name": "Best Loaner"},
-  "best-thrall": {"name": "Best Thrall"},
-  "best-worker": {"name": "Best Worker"},
-  "most-hurt": {"name": "Most Hurt"},
-  "quick-thinker": {"name": "Quick Thinker"},
-  "rising-star": {"name": "Rising Star"},
-  "toughest": {"name": "Toughest"}
+  "best-fighter": {"name": "Best Fighter", "counts": "damage dealt"},
+  "best-loaner": {"name": "Best Loaner", "counts": "gold earned on loan"},
+  "best-thrall": {"name": "Best Thrall", "counts": "work done"},
+  "best-worker": {"name": "Best Worker", "counts": "work done"},
+  "most-hurt": {"name": "Most Hurt", "counts": "injuries"},
+  "quick-thinker": {"name": "Quick Thinker", "counts": "skill checks passed"},
+  "rising-star": {"name": "Rising Star", "counts": "XP gained"},
+  "toughest": {"name": "Toughest", "counts": "damage taken"}
 }

@@ -179,6 +179,14 @@ public sealed class DoingsTests
         Assert.Equal(before + Amount.Of(1), game.Now.FavourOf(faction));
     }
 
+    /// <summary>The ten points the first envoys bring are all there is: their event gives no more (Events.md rule 23).</summary>
+    [Fact]
+    public void TheFirstEnvoysBringTheirFavourOnce()
+    {
+        TestGame game = Company.With(Newsreader.Embassy, 1).HasReadAll();
+        foreach (Event row in game.Now.Defs<Event>().Where(row => row.When.OfType<SendsFirstEnvoy>().Any())) Assert.DoesNotContain(row.Does, does => does is MovesFavour);
+    }
+
     /// <summary>A land of that kind is picked and named in the text, and it lies there for the event's weeks.</summary>
     [Fact]
     public void WhatLiesOnALandNamesIt()
@@ -216,6 +224,63 @@ public sealed class DoingsTests
         NewsStory story = _game.Tells(_game.That(2, does => does is [MovesTraining { Sooner: true }]));
         Assert.Equal(before - Company.Much(0.33), Left());
         Assert.Single(story.Did);
+    }
+
+    /// <summary>The dearest wound the event's gold pays for (D-1103 point 4319).</summary>
+    [Theory]
+    [InlineData(14, 2, 2.5)]
+    [InlineData(14, 3, 3.0)]
+    [InlineData(7, 2, 1.0)]
+    [InlineData(6, 2, null)]
+    [InlineData(5, 3, 1.0)]
+    [InlineData(4, 3, null)]
+    [InlineData(2, 5, 1.5)]
+    public void AWoundIsWorthItsEvent(int level, double stars, double? wound) =>
+        Assert.Equal(wound is { } star ? Company.Stars(star) : null, OfLevel(level).Now.WoundOf(Company.Stars(stars)));
+
+    [Fact]
+    public void AnEventHurtsWhoItSaysAndNobodyWhoIsLaidUp()
+    {
+        TestGame game = OfLevel(14);
+        game.Joins(Standing.Merc);
+        Event row = game.Now.Defs<Event>().First(one => one.Comes == Comes.Random && one.Star == Company.Stars(2) && one.When.Count == 0 && one.Cast is { A: Played.Merc, B: null }) with { Does = [new HurtsThem(Affects.A)] };
+        int room = game.Now.Mercs().Count * game.Now.The<WoundNumbers>().Most;
+        for (int had = 0; had < room; had++)
+            game.Do(change =>
+            {
+                Telling telling = Found(change)!;
+                Assert.Single(new Doing(change, telling, change.Dice("test", had)).All());
+                Assert.Equal(Company.Stars(2.5), change.Now.WoundsOf(telling.A!.Value)[^1].Star);
+            });
+        Assert.All(game.Now.Mercs(), merc => Assert.True(game.Now.IsLaidUp(merc)));
+        game.Do(change => Assert.Null(Found(change)));
+
+        Telling? Found(Change change) => Casts.Find(change.Now, change.Dice("test"), row, null);
+    }
+
+    /// <summary>One wound of all there are, a merc's or a thrall's; and it isn't told while nobody is hurt.</summary>
+    [Fact]
+    public void AnEventHealsOneWoundOfAnybody()
+    {
+        TestGame game = OfLevel(14);
+        Id<Unit> ann = game.Joins(Standing.Merc), thrall = game.Joins(Standing.Thrall), ran = game.Joins(Standing.Thrall), captive = game.Joins(Standing.Captive);
+        game.Hurt(ran, 3);
+        game.Hurt(captive, 3);
+        game.Do(change => change.SetDuty(ran, new(DutyKind.Escaped)));
+        Assert.False(game.Now.Holds([new SomebodyIsHurt()], Cast.Nobody));
+        game.Hurt(ann, 1);
+        game.Hurt(thrall, 2);
+        Assert.True(game.Now.Holds([new SomebodyIsHurt()], Cast.Nobody));
+        Event row = game.Now.Defs<Event>().First(one => one.Comes == Comes.Random && one.When.Count == 0 && one.Cast is { A: null, B: null }) with { Does = [new HealsSomebody()] };
+        Dictionary<Id<Unit>, int> healed = new() { [ann] = 0, [thrall] = 0 };
+        for (int number = 0; number < 300; number++)
+            game.Copy().Do(change =>
+            {
+                Assert.Single(new Doing(change, new(row, 1, null, null), change.Dice("test", number)).All());
+                healed[change.Now.WoundsOf(ann).Count == 0 ? ann : thrall]++;
+                Assert.Equal(2, change.Now.WoundsOf(ann).Count + change.Now.WoundsOf(thrall).Count);
+            });
+        Assert.InRange(healed[thrall], 170, 230);
     }
 
     /// <summary>However unlikely: every event does what it says, whoever plays in it.</summary>

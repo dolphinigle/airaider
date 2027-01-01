@@ -79,7 +79,7 @@ Every screen of the game: how the player gets there, what it reads, what it send
 | Leaving | scene | "Send" on the squad page; ends on the quest board |
 | Mid-quest, quest complete, homecoming | scene | End Week, when a squad goes; ends on the report |
 | **End the week?** | page over the darkened fort | "End Week" on the fort only (2732); the cross goes back |
-| Report | page | after End Week and the homecoming; *gold on the top bar*. "Next Week" goes on |
+| Report | page | after End Week and the homecoming; "Next Week" goes on to the newspaper. *Gold on the top bar* opens the last one again: then its board says "Back" |
 | Small step of Prestige | popup | over the report, when a step was reached |
 | New tier | scene | after the report, when a tier was reached |
 | Newspaper | page | when the new week opens; left menu |
@@ -383,7 +383,7 @@ Every row of Views has its entry here, but "A unit's card", which is a piece of 
 **Report** · step 6 · `screens/week-1-merc-company`, `screens/week-2-thrall-company` · [The end-of-week screen](concept-art.md#the-end-of-week-screen-2)
 - **Reads:** gold and its sources, Prestige, Morale, Terror with ten weeks each; Control, Defiance; new levels, skills, held back and why; the buildings' net; quest, side quests, lessons, captives, goods running out; at most four comments.
 - **Sends:** nothing; Next Week. **Moves:** numbers count, one comment speaks. **Full:** fixed places, "…and N more"; 50 people, 16 production buildings.
-- *(Claude's)* Until step 6 End Week shows the week's facts as a plain list in the same page.
+- **As built** (`v6/apps/game/Report/`, its facts `WeekReportView`): left gold, Prestige, spirits, control; middle who rose, learned or is held back; right quest, side quests, captives, lessons, goods running out, small lines; along the foot the buildings. Only the right column changes its length, and gives way in one order (`ReportRight.Plans`): small lines, the remark under the goods, goods, the quest's remark. "…and N more" shows all of them under the pointer, and stays when pressed. Where nobody rose, or the right has little to tell, a woodcut stands *(Claude's)*. Held back is whoever has the next level's XP and waits for Morale or Terror; whoever is already above what is carried isn't told every week.
 
 **A small step of Prestige** · step 6 · `prestige/step-1-manpower`, `prestige/step-2-prize`, `prestige/step-3-two-steps`, `prestige/step-4-twenty-papers` · [The Prestige screens](concept-art.md#the-prestige-screens-notes-for-the-v6-implementor-ft-122)
 - **Reads:** the steps reached, prize, manpower from and to. **Sends:** nothing. **Moves:** the number goes up.
@@ -487,7 +487,7 @@ Every piece that two or more screens use. It takes a part of a view and draws it
 
 | Piece | Shows | States and sizes | Used on | Picture |
 |---|---|---|---|---|
-| **Words** | live text from the string table, in Merriweather (2770) | six sizes; flavor text small, dark grey; shrinks for a long name, never cut | all | have: `v6/apps/game/fonts/merriweather/` |
+| **Words** | live text from the string table, in Merriweather (2770) | six sizes, and three the newspaper alone has (its title, and two headlines of the year's page by how loud a story is); flavor text small, dark grey; shrinks for a long name, never cut | all | have: `v6/apps/game/fonts/merriweather/` |
 | **Number** | a rounded number, "<1" above zero (3744); its change; from ▸ to | plain, green, red; counting up | all | code |
 | **Icon** | one word of the game as a woodcut; says its name under the pointer (4121) | four sizes; plain or with a paper rim on dark; grey when locked | all | have: E-0670, listed in its `where.json` |
 | **Paper** | the sheet everything lies on; one colour (3713) | page, sheet, small card; with or without a woodcut behind it | all but the fort | code: one even colour (2439; *Claude's*); the woodcuts: [woodcuts.md](woodcuts.md) |

@@ -62,6 +62,7 @@
       { "folder": "assets/fort/rooms", "files": "(rooms|effects)\\.json", "key": "places/fort/$1" },
       { "folder": "assets/quests", "files": "(effects|curio-sizes)\\.json", "key": "places/quests/$1" },
       { "folder": "assets/decorations", "files": "(decorations)\\.json", "key": "places/$1" },
+      { "folder": "assets/paper-screens/year", "files": "(frames)\\.json", "key": "places/paper/$1" },
       { "folder": "assets/flag", "files": "(flags)\\.json", "key": "places/$1" },
       { "folder": "assets/land", "files": "(lands)\\.json", "key": "places/$1" }
     ] },
@@ -80,6 +81,7 @@
     { "set": "paper", "group": "paper", "from": [
       { "folder": "assets/paper-drawings", "files": "(.+)\\.webp", "key": "paper/drawings/$1" },
       { "folder": "assets/newspaper", "files": "(.+)\\.webp", "key": "paper/news/$1" },
+      { "folder": "assets/paper-screens", "files": "(.+)\\.webp", "key": "paper/screens/$1" },
       { "folder": "assets/building-woodcuts", "files": "$1.webp", "key": "paper/buildings/$1", "names": "names/building-woodcuts.json" },
       { "folder": "assets/faction-woodcuts", "files": "(.+)\\.webp", "key": "paper/factions/$1" },
       { "folder": "repo/docs/img/concept-art/prestige/pieces", "files": "menu-gallery\\.webp", "key": "paper/gallery" },

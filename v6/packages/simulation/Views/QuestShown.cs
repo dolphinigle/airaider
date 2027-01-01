@@ -62,7 +62,7 @@ public static class QuestShown
         };
     }
 
-    private static ModView Mod(Reading reading, Key<FoeMod> mod, Star? star = null) => new(mod, reading.NameOf(mod), reading.AboutMod(mod), star);
+    private static ModView Mod(Reading reading, Key<FoeMod> mod, Star? star = null) => new(mod, reading.NameOf(mod), reading.AboutMod(mod, star), star);
 
     private static IEnumerable<LearnedView> Learned(Reading before, Reading after, SquadLeft left, Seq<Fact> facts)
     {
@@ -151,7 +151,7 @@ public static class QuestShown
             return new(tried.Room, Where(room), Said(SaidWhen.BeforeRoom, tried.Room), Said(SaidWhen.AfterRoom, tried.Room), _hp, tried.HpAfter,
                 curio is null ? null : $"{place.Picture}-{room.Curio}", curio is null ? null : new(curio.Is, curio.Sounds, VoiceOf(curio, room.Curio)), how, tried.By, tried.Skill, tried.Chance, tried.IsPassed, xp > Amount.Zero ? xp : null)
             {
-                Level = reading.WorkingLevel(tried.By, tried.Skill).Total,
+                Level = tried.Level,
                 Against = left.Quest.Level,
                 Prize = room is PrizeRoom prize ? LootView.Of(reading, prize.Prize) : null,
                 Hazard = (room as HazardRoom)?.Hazard,

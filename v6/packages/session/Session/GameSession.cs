@@ -79,7 +79,7 @@ public sealed class GameSession : IDisposable
         if (about.Scenario != place.Scenario) throw new InvalidOperationException($"This save belongs to the scenario '{about.Scenario}'; its rules must be read first.");
         GameState state = rules.Load(written);
         // Other content than it was played with: then every key in it must still lead somewhere, or the game would break in the middle.
-        if (about.Content != place.Content && ContentCheck.DeadKeysIn(rules, state).FirstOrDefault() is { } dead) throw new UnreadableSave($"The save needs something that is gone: {dead}");
+        if (about.Content != place.Content && ContentCheck.DeadKeysIn(rules, state).FirstOrDefault() is { } dead) throw new SaveOfAnotherBuild($"The save needs something that is gone: {dead}");
         return new GameSession(rules, state, about.Company, about.Number, desk, profile, place);
     });
 
@@ -250,7 +250,7 @@ public sealed class GameSession : IDisposable
         OnDisk(() =>
         {
             SaveFile.Write(_saves.PathOf(about), about, desk, _rules.Save(state));
-            if (kind == SaveKind.WeekStart) _saves.DropOldWeekStarts(Company);
+            if (kind == SaveKind.WeekStart) _saves.DropOldWeekStarts(about);
         });
     }
 

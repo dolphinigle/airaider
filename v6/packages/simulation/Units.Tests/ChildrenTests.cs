@@ -122,4 +122,25 @@ public sealed class ChildrenTests
 
     private Passes Parent(string people, long points, string family, string names, Seq<Key<Trait>> traits, params (Key<Skill>, Star)[] skills) => new(
         new(people), Gender.Man, _game.Now.Defs<AttributeKind>().ToImmutableSortedDictionary(attribute => attribute.Key, _ => new Amount(points)), skills.ToImmutableSortedDictionary(skill => skill.Item1, skill => skill.Item2), traits, family, new(names));
+
+    /// <summary>Two for fighting come beside what both parents pass on only while there is room for them.</summary>
+    [Fact]
+    public void NobodyIsBornWithMoreSkillsThanSomebodyCanHave()
+    {
+        Reading now = _game.Now;
+        int most = now.The<UnitNumbers>().StarredSkills.Keys.Last();
+        Seq<(Key<Skill>, Star)> promised = now.Defs<Skill>().Where(skill => skill.Group is not (SkillGroup.Combat or SkillGroup.Common)).Take(most).Select(skill => (skill.Key, Star.Of(2))).ToSeq();
+        _game.Do(change =>
+        {
+            for (int number = 0; number < 200; number++)
+                Assert.InRange(SkillDeal.Throw(change.Now, change.Dice("skills", number), promised).Count(skill => change.Now.Def(skill.Key).Group != SkillGroup.Common), 1, most);
+        });
+    }
+
+    [Fact]
+    public void NobodyIsBornWithAScar()
+    {
+        Passes parent = Parent("southerner", 1_200, "Vale", "mediterranean", []);
+        Assert.All(Born(200, parent, parent), child => Assert.DoesNotContain(child.Inborn.Traits, trait => _game.Now.Def(trait).IsNotInherited));
+    }
 }

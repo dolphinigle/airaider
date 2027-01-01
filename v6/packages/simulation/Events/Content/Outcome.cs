@@ -59,6 +59,15 @@ public sealed record MovesTraining(bool Sooner) : Outcome;
 
 public sealed record MovesRecoveryOf(Affects Of, bool Sooner) : Outcome;
 
+/// <summary>One of them is hurt. How badly says what the event is worth (rule 13).</summary>
+public sealed record HurtsThem(Affects Of) : Outcome;
+
+/// <summary>One wound of a merc or a thrall is gone, any that anybody has as likely as another (point 4329).</summary>
+public sealed record HealsSomebody : Outcome;
+
+/// <summary>There is a wound that could be healed.</summary>
+public sealed record SomebodyIsHurt : Condition;
+
 /// <summary>A find of the event's stars, unopened.</summary>
 public sealed record BringsFind(FindKind Kind) : Outcome
 {

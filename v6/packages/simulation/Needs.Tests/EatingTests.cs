@@ -42,6 +42,23 @@ public sealed class EatingTests
         Assert.Equal((Much(3), Much(5)), (book.Used, book.Wanted));
     }
 
+    /// <summary>Each need's part is rounded by itself, of what there is and of what is wanted. Neither may overtake the other.</summary>
+    [Fact]
+    public void ThreeNeedsOfOneGoodShareWhatIsShort()
+    {
+        Key<Good> wine = new("wine");
+        Need[] needs = [.. Company.New().Now.Defs<Need>().Take(3)];
+        int[] takes = [108_200, 8_200, 129_474];
+        for (int held = 200; held < 246; held++)
+        {
+            TestGame game = Company.New();
+            game.Hold(("wine", held / 100.0));
+            game.Do(change => Eating.TakeGood(change, new(wine, Much(2.46), Share.Percent(held * 100 / 246), [.. needs.Zip(takes, (need, much) => new WantedFor(need, 1, new(much)))])));
+            BookPage book = game.Now.ThisWeek(Holdings.Of(wine));
+            Assert.Equal((Much(held / 100.0), Much(2.46)), (book.Used, book.Wanted));
+        }
+    }
+
     [Fact]
     public void WhatIsWantedIsRoundedOnceForAll()
     {

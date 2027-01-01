@@ -93,6 +93,11 @@ public static class Lessons
         to.Hear<UnitLeft>((change, left) => change.StopOf(left.Unit));
         to.Hear<StandingChanged>((change, changed) => change.StopOf(changed.Unit));
         to.Hear<LaidUp>((change, laid) => change.StopOf(laid.Unit));
+        // The pupil's or the teacher's: a lesson goes on with any other skill they lose.
+        to.Hear<SkillForgotten>((change, forgotten) =>
+        {
+            if (change.Now.LessonOf(forgotten.Unit) is { } lesson && lesson.Aim.TaughtWith(change.Now) == forgotten.Skill) change.Stop(lesson);
+        });
         to.Condition<IsInLesson>((reading, asked, cast) => reading.LessonOf(cast.Who(asked.Who)) is not null);
     }
 

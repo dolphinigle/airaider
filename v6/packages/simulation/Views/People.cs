@@ -4,6 +4,7 @@ using Misfits.Core;
 using Misfits.Fort;
 using Misfits.Needs;
 using Misfits.Relics;
+using Misfits.Trade;
 using Misfits.Units;
 using Misfits.Vacation;
 using Misfits.Work;
@@ -133,6 +134,7 @@ public static class PeopleShown
     private static StampView? Stamp(Reading reading, Id<Unit> unit)
     {
         if (reading.LeavesBy(unit) is { } leaves) return new(leaves == Departure.Sold ? StampKind.Sold : StampKind.Leaves, Line.Of("people/leaves-this-week"), Weeks: null);
+        if (reading.IsForSale(unit)) return new(StampKind.Sold, Line.Of("people/leaves-this-week"), Weeks: null);
         if (reading.DutyOf(unit) is not { IsAway: true } duty) return null;
         (StampKind kind, Line why) = duty.Kind switch
         {

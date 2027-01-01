@@ -67,6 +67,7 @@ Conditions it adds: `HasJob`, `IsPatient`, `IsWithoutJob` (could work and has no
 | `UnitJoined` | Units | a bed for a merc, a cell for a thrall. Somebody `Unmet` has told nothing yet, so they have no bed, cell or seat, and are in no list here |
 | `StandingChanged` | Units | leaves the job if the kind no longer fits; changes the bed |
 | `UnitLeft` | Units | clears seat, duty, bed; a merc without a bed gets it |
+| `SkillForgotten` | Units | leaves the job that asks for it |
 | `LaidUp` | Units | leaves the job; takes a free Patient bed (roster/index.ts:1526) |
 | `Healed` | Units | without injuries left, leaves the Patient bed |
 | `RoomDemolished` | Fort | nothing: beds have no numbers, and four are free by then |

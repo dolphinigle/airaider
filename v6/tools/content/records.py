@@ -214,8 +214,8 @@ OPENS = {'e': [told('FindCame', kind='recruit')], 'o': [told('FirstFind')], 'r':
 FROM_START = 'q1'
 
 # Title, what is added up, who it is for (events.md, "Eight awards").
-AWARDS = [('Best Fighter', 'damageDealt', None), ('Best Worker', 'workDone', 'merc'), ('Best Thrall', 'workDone', 'thrall'), ('Toughest', 'damageTaken', None), ('Quick Thinker', 'checksPassed', None),
-          ('Rising Star', 'xpGained', None), ('Most Hurt', 'wounds', None), ('Best Loaner', 'goldFromLoans', None)]
+AWARDS = [('Best Fighter', 'damageDealt', None, 'idle', 'damage dealt'), ('Best Worker', 'workDone', 'merc', 'work', 'work done'), ('Best Thrall', 'workDone', 'thrall', 'idle', 'work done'), ('Toughest', 'damageTaken', None, 'angry', 'damage taken'), ('Quick Thinker', 'checksPassed', None, 'talk', 'skill checks passed'),
+          ('Rising Star', 'xpGained', None, 'celebrate', 'XP gained'), ('Most Hurt', 'wounds', None, 'sad', 'injuries'), ('Best Loaner', 'goldFromLoans', None, 'walk', 'gold earned on loan')]
 
 
 def goals():
@@ -252,8 +252,8 @@ def families():
 
 
 def awards():
-    write_rows('records/awards.json', [{'key': key(name), 'order': order, 'most': most, 'onlyFor': whom} for order, (name, most, whom) in enumerate(AWARDS, 1)], expect=8)
-    write_words('records/awards.json', {key(name): {'name': name} for name, _, _ in AWARDS})
+    write_rows('records/awards.json', [{'key': key(name), 'order': order, 'most': most, 'onlyFor': whom, 'pose': pose} for order, (name, most, whom, pose, _) in enumerate(AWARDS, 1)], expect=8)
+    write_words('records/awards.json', {key(name): {'name': name, 'counts': counts} for name, _, _, _, counts in AWARDS})
 
 
 if __name__ == '__main__':

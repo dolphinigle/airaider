@@ -155,4 +155,16 @@ public sealed class NewspaperTests
         Assert.InRange(quiet / all, 0.03, 0.05);
         Assert.InRange(good / (all - quiet), 0.57, 0.63);
     }
+
+    [Fact]
+    public void WhatLastsSomeWeeksGoesOnUntilItIsOver()
+    {
+        TestGame game = Company.New().HasReadAll();
+        game.Joins(Standing.Merc);
+        NewsStory story = game.Tells(game.That(stars: 3, does => does is [MovesWork { Of: Affects.Mercs }]));
+        int weeks = Assert.Single(story.Did).Weeks!.Value, now = game.Now.Week();
+        Assert.Equal(Enumerable.Range(0, weeks).Select(after => weeks - after), Enumerable.Range(0, weeks).Select(after => Assert.Single(game.Now.StillOn(now + after)).Weeks));
+        Assert.Empty(game.Now.StillOn(now + weeks));
+        Assert.Empty(game.Now.StillOn(now - 1));
+    }
 }

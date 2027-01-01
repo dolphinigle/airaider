@@ -124,6 +124,7 @@ def condition(word):
         case 'quest_against': return one('QuestWasAgainst', enemy=enemy(what))
         case 'season': return one('SeasonIs', season=season(what))
         case 'weather': return one('QuestWeatherWas', weather=weather(what))
+        case 'injured': return one('SomebodyIsHurt')
         case 'day': return [], []  # no such day is in the calendar: the event itself says that it is one
         case 'land': return one('LandIs', kind=land(what))
         case 'region': return one('CountryIs', country=faction(word['f']))
@@ -160,6 +161,8 @@ def asked_of(row):
             cast.setdefault(part.lower(), 'either')
     if 'a' not in cast and any(word.get('who') == 'A' for word in row['does']):
         cast['a'] = 'merc'  # "one of our mercs" learns something, and no story says who
+    if not any(told.get('Told', {}).get('fact') == 'BuildingBuilt' for told in after):
+        when = [one for one in when if 'SendsFirstEnvoy' not in one]  # only the Embassy's opening asks who comes first: a debt is collected by whoever has one
     return after, when, dict(sorted(cast.items()))  # whoever a set named first: the file stays the same
 
 
@@ -183,6 +186,8 @@ def outcome(word, row):
             return one('TeachesThem', of=of) if of else one('TeachesThem', of='mercs', people=people(word['who']))
         case 'training': return one('MovesTraining', sooner=way == 'sooner')
         case 'recovery': return one('MovesRecoveryOf', of=of, sooner=way == 'sooner')
+        case 'injury': return one('HurtsThem', of=of)
+        case 'heal': return one('HealsSomebody')
         case 'recruit' | 'captive' | 'relic' | 'lootbox':
             if word.get('star', row['star']) != row['star']:
                 stop(f'{row["id"]} brings something of other stars')

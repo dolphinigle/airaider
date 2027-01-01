@@ -9,14 +9,14 @@ internal static class SkillDeal
     public static ImmutableSortedDictionary<Key<Skill>, Star> Throw(Reading reading, Dice dice, Seq<(Key<Skill> Skill, Star AtLeast)> promised)
     {
         UnitNumbers numbers = reading.The<UnitNumbers>();
-        int mostForFighting = numbers.CombatSkills.Keys.Last();
+        int most = numbers.StarredSkills.Keys.Last(), mostForFighting = numbers.CombatSkills.Keys.Last();
         Skill[] all = [.. reading.Defs<Skill>()];
         // Of one skill promised twice the higher counts, and never more are kept than somebody can have.
         List<(Skill Skill, Star AtLeast)> sure = [.. promised.OrderByDescending(one => one.AtLeast).DistinctBy(one => one.Skill).Select(one => (reading.Def(one.Skill), one.AtLeast))];
-        sure = [.. sure.Where(one => IsForFighting(one.Skill)).Take(mostForFighting).Concat(sure.Where(one => !IsForFighting(one.Skill))).OrderByDescending(one => one.AtLeast).Take(numbers.StarredSkills.Keys.Last())];
+        sure = [.. sure.Where(one => IsForFighting(one.Skill)).Take(mostForFighting).Concat(sure.Where(one => !IsForFighting(one.Skill))).OrderByDescending(one => one.AtLeast).Take(most)];
         int sureForFighting = sure.Count(one => IsForFighting(one.Skill)), sureOthers = sure.Count - sureForFighting;
 
-        int forFighting = Math.Max(sureForFighting, dice.Pick(numbers.CombatSkills));
+        int forFighting = Math.Max(sureForFighting, Math.Min(dice.Pick(numbers.CombatSkills), most - sureOthers));
         // At least one that isn't for fighting.
         int others = Math.Max(Math.Max(1, sureOthers), dice.Pick(numbers.StarredSkills) - forFighting);
 

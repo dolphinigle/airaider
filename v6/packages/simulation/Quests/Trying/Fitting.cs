@@ -39,6 +39,7 @@ public static class Fitting
         if (free <= 0) return of.Stay;
         bool needsMerc = !of.Stay.Any(goer => IsMerc(goer.Unit));
         Seq<Id<Unit>> candidates = Candidates(reading, quest, of.Stay, free, needsMerc);
+        if (candidates.Count == 0) return of.Stay;
         bool hasMerc = candidates.Any(IsMerc);
         return Choose(candidates, Math.Min(free, candidates.Count))
             .Where(chosen => !needsMerc || !hasMerc || chosen.Any(IsMerc))

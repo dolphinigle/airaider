@@ -61,6 +61,13 @@ public sealed partial class Words : Control
         return Widths[of] = width;
     }
 
+    /// <summary>How high all its lines are in a place so wide.</summary>
+    public float HighAt(float wide)
+    {
+        Set((int)_size, wide);
+        return MathF.Ceiling(_set.GetSize().Y);
+    }
+
     public override Vector2 _GetMinimumSize()
     {
         float line = Type.Of(_weight, IsSlanted).GetHeight((int)_size);

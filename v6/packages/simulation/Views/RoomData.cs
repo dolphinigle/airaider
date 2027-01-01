@@ -1,6 +1,7 @@
 using Misfits.Core;
 using Misfits.Fort;
 using Misfits.Needs;
+using Misfits.Prestige;
 using Misfits.Stock;
 using Misfits.Units;
 using Misfits.Week;
@@ -85,7 +86,7 @@ public static class RoomDataShown
     // What it gives; else what it holds.
     private static DataNumber Prestige(Reading reading, Key<BuildingKind> building)
     {
-        if (reading.Def(building).Group == BuildingGroup.Prestige && reading.TurnOf(building)?.Output is { } gives && gives > Amount.Zero) return new(DataOf.Prestige, RoomState.Good, gives);
+        if (reading.Def(building).Group == BuildingGroup.Prestige && reading.PrestigeOf(building, reading.TurnOf(building)?.Output ?? Amount.Zero) is var gives && gives > Amount.Zero) return new(DataOf.Prestige, RoomState.Good, gives);
         Amount holds = reading.PrestigeHeldBy(building);
         return holds > Amount.Zero ? new(DataOf.Prestige, RoomState.Fair, -holds) : Nothing(DataOf.Prestige);
     }

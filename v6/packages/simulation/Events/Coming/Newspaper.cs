@@ -1,5 +1,6 @@
 using Misfits.Calendar;
 using Misfits.Core;
+using Misfits.Epithets;
 using Misfits.Prestige;
 using Misfits.Quests;
 using Misfits.Relations;
@@ -25,7 +26,8 @@ public static class Newspaper
     /// <summary>The one that told of those who wait at this quest: raiders, collectors, somebody who ran away.</summary>
     public static NewsStory? StoryOfCard(this Reading reading, Id<Quest> card) => reading.At(ByCard, card) is [var story, ..] ? story : null;
 
-    private static Id<Quest>? CardOf(NewsStory story) => story.Of switch { RaidCame raid => raid.Card, CollectorsCame came => came.Card, UnitRanAway ran => ran.Card, _ => null };
+    /// <summary>The quest it put on the board: a raid, collectors, somebody to catch. None: it brought none, or one like all others.</summary>
+    public static Id<Quest>? CardOf(this NewsStory story) => story.Of switch { RaidCame raid => raid.Card, CollectorsCame came => came.Card, UnitRanAway ran => ran.Card, _ => null };
 
     /// <summary>The last week in which it came. None: it never did.</summary>
     internal static int? LastTold(this Reading reading, Key<Event> row) => reading.Row(EventState.LastTold.Table, row)?.Week;
@@ -95,8 +97,11 @@ public static class Newspaper
         if (of is BirthDue birth) child = change.Now.Child(birth.Child).Person;
         Doing doing = new(change, telling, change.Dice("what an event does", id.Number));
         Seq<Deed> did = [.. brought, .. doing.All()];
-        change.Put(EventState.Told, id, new(id, change.Now.Week(), telling.Row.Key, telling.Number) { Of = of, A = telling.A, B = telling.B, C = child, With = doing.Named.ToSeq(), Did = did });
+        change.Put(EventState.Told, id, new(id, change.Now.Week(), telling.Row.Key, telling.Number) { Of = of, A = telling.A, B = telling.B, C = child, With = [.. doing.Named, .. Nickname(of)], Did = did });
         change.Put(EventState.LastTold, telling.Row.Key, new(change.Now.Week()));
         change.Tell(new EventCame(id));
     }
+
+    /// <summary>"They call {A} {nickname} now."</summary>
+    private static Seq<Slot> Nickname(Fact? of) => of is EpithetEarned earned ? [new("nickname", new OwnEpithet(earned.Unit, earned.Epithet))] : [];
 }

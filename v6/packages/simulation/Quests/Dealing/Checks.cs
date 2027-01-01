@@ -52,7 +52,15 @@ internal sealed class Checks(Reading reading, Draft card, IRooms rooms, int figh
         Seq<Holds> mild = Mild.Where(one => CanBe(one) && (one != Holds.Healing || before > 0)).ToSeq();
         Share thrown = new(_dice.Below(Share.Whole)), gates = card.Shape.HasGates ? _numbers.Gates : Share.None;
         Holds? grave = thrown < gates ? Holds.Gate : thrown < gates + _numbers.Wounds ? Holds.Wound : null;
-        return grave is { } one && CanBe(one) || mild.Count == 0 ? grave ?? Holds.Wound : _dice.Pick(mild);
+        if (grave is { } one && CanBe(one)) return one;
+        return mild.Count > 0 ? _dice.Pick(mild) : WhatIsLeft(before);
+    }
+
+    /// <summary>The checks before it took the rooms of all that is mild. Rather somebody the player would not see than no check at all.</summary>
+    private Holds WhatIsLeft(int before)
+    {
+        Seq<Holds> all = [Holds.Wound, .. card.Shape.HasGates ? [Holds.Gate] : Array.Empty<Holds>(), .. Mild.Where(one => one != Holds.Healing || before > 0)];
+        return all.Where(CanBe).Concat(all.Where(one => !_usedHazards.Contains(one) && Free(one).Any())).Concat(all.Where(one => Free(one).Any())).First();
     }
 
     /// <summary>Not twice in a quest, and only where the curio may be seen and has a room.</summary>

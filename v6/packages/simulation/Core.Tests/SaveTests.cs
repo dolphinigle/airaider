@@ -72,7 +72,7 @@ public sealed class SaveTests
         Game game = Play(Played);
         string file = Encoding.UTF8.GetString(game.Rules.Save(game.State));
         Assert.Contains(was, file);
-        Assert.Contains(says, Assert.Throws<UnreadableSave>(() => game.Rules.Load(Encoding.UTF8.GetBytes(file.Replace(was, isNow)))).Message);
+        Assert.Contains(says, Assert.ThrowsAny<UnreadableSave>(() => game.Rules.Load(Encoding.UTF8.GetBytes(file.Replace(was, isNow)))).Message);
     }
 
     [Fact]

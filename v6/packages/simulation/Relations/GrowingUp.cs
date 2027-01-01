@@ -18,6 +18,9 @@ public static class GrowingUp
     /// <summary>Does what was told to be due still hold, now that its turn has come? When a parent leaves, their child mostly goes with them.</summary>
     public static bool StillDue(this Reading reading, Id<Child> child) => reading.Row(RelationState.Children.Table, child) is { Next: null };
 
+    /// <summary>All that aren't home yet, whoever their parents are.</summary>
+    public static Seq<Child> ChildrenToCome(this Reading reading) => reading.Of(RelationState.Children.Table).Values.ToSeq();
+
     /// <summary>For the card of a parent: whom they expect, and who is growing up. Whoever is about to come home isn't given away.</summary>
     public static Seq<Child> ChildrenNotHome(this Reading reading, Id<Unit> parent) =>
         reading.Of(RelationState.Children.Table).Values.Where(child => child.Parents.Has(parent) && child.Stage != ChildStage.Unannounced && child.Unit is null).ToSeq();
@@ -141,7 +144,7 @@ public static class GrowingUp
         }
 
         bool MayHaveChild(PairOf two, Pair pair) => pair is { StillSince: null, Romance: { Stage: RomanceStage.Married } married } && now.Week() - married.Since >= now.The<RelationNumbers>().Children.MarriedFor
-            && !all.Any(child => child.Parents.Equals(two)) && (!IsYours(now, two) || now.Courtship().TriesForAChild);
+            && (IsYours(now, two) ? now.Courtship().TriesForAChild && !all.Any(child => IsYours(now, child.Parents)) : !all.Any(child => child.Parents.Equals(two)));
     }
 
     private static Share ChanceOf(Reading reading, PairOf two)

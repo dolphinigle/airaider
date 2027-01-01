@@ -218,7 +218,7 @@ Building abilities in Fort's table: *trains captives* (Obedience Classroom), *ho
 
 **Back to the pens** (D-0857): free, at once, needs a pen. Converted again, they recover anew, by the new teacher. A captive again: Obedience 0, `Train`. Their relic goes to the stock, their cell, job and lesson are free. *A 3★ thrall sent back needs all 30 again.*
 
-**On the run** (a `Duty` *escaped* in Work, written by Events): nothing can be done with them until the quest for them is over (1080). Training, conversion, sale and letting go all ask Work's `IsAway`.
+**On the run** (a `Duty` *escaped* in Work, written by Events): nothing can be done with them until the quest for them is over (1080). Training, conversion, sale and letting go all ask Work's `IsAway`; items and relics are refused too (`WhyOnTheRun`).
 
 ## 11. Changed from v5
 

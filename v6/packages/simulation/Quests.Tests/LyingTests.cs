@@ -39,6 +39,16 @@ public sealed class LyingTests
         Assert.Equal([Fog], game.Now.Board()[0].Conditions.Select(one => one.What));
     }
 
+    /// <summary>The week turns, raiders come, and only then the board is dealt.</summary>
+    [Fact]
+    public void WhoComesBeforeTheBoardIsDealtIsNotUnderWhatIsOver()
+    {
+        TestGame game = AllOpen();
+        game.Do(change => change.Lay(new(BloodMoon, change.Now.Week())));
+        game.NextWeek();
+        Assert.Empty(game.Comes(Hard, origin: Origin.AtHome).Conditions);
+    }
+
     [Fact]
     public void SomeCardAlwaysLiesThere()
     {

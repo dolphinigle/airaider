@@ -55,6 +55,7 @@ internal static class Casts
     {
         // Whoever is on the run only plays in the event of it.
         if (of is not UnitRanAway && (IsOnTheRun(a) || IsOnTheRun(b))) return false;
+        if (row.Does.OfType<HurtsThem>().FirstOrDefault() is { } hurts && (reading.WoundOf(row.Star) is null || reading.IsLaidUp((hurts.Of == Affects.A ? a : b)!.Value))) return false;
         if (row.Romantic.Contains(StoryPart.A) && reading.IsYoursToLove(a) || row.Romantic.Contains(StoryPart.B) && reading.IsYoursToLove(b)) return false;
         return row.Romantic.Count < 2 || a is not { } one || b is not { } other || reading.PairAt(one, other).IsCouple || reading.MayPair(one, other);
 

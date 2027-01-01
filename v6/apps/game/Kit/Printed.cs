@@ -12,6 +12,10 @@ public static class Printed
         "card-1", "card-1h", "card-2", "card-2h", "card-3", "card-3h", "card-4", "card-4h", "card-5",
         "paper-merc", "paper-thrall", "paper-captive", "clip", "seal", "ring", "square",
         "cheer-left", "cheer-right", "tree-garland", "tree-washing", "tree-orchard", "tree-forge", "tree-road", "tree-ship", "tree-tower",
+        "ink", "hand", "stamp", "disc", "box-ribbon",
+        "scribe-week", "scribe-0", "scribe-1", "scribe-2", "scribe-3", "scribe-4", "scribe-5", "scribe-6", "scribe-7", "scribe-8", "scribe-9",
+        "divider-coins", "divider-castle", "divider-tools", "divider-cart", "divider-chain", "divider-book", "divider-logs", "divider-down",
+        "scene-tavern", "scene-castle", "scene-forest", "scene-dog", "scene-gate", "scene-road",
     ];
     private static readonly Dictionary<string, Texture2D> Made = [];
 

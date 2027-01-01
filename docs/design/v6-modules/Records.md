@@ -136,7 +136,7 @@ None.
 | `GoalsNow` | Unlocked, followed, each step done or not. A step is a **condition**; one that can be seen as things stand is worked out, and marked in `Steps` in Records' `CloseUp`, after the command or step that made it true: from then on it is done for good, also when the building is gone or a tier is lost. One that is a deed is marked when its fact is heard |
 | `Graph` | the last ten rows of `Weeks` (2157) |
 | `SoonGone` | Goods empty within 3 weeks (`goneWithinWeeks`) at the rate of the week that ended, from Stock's `Book`, whose page says why |
-| `ComingUp(until which week)` | the paper asks for the next five weeks, the calendar for the rest of the year: what is known already: a season, a lesson's end, a request's last week, a raid's, a wedding |
+| `ComingUp(until which week)` | the paper asks for the next five weeks, the calendar for the rest of the year: what is known already, the nearest first and of these what threatens us: a season, a raid's, collectors' or a runaway's last week, a lesson's end as things stand, side quests that lapse, a child born or coming home, a merc coming back. A wedding isn't known before it comes. Each says in how many weeks: one meaning for all, "so many weeks must end until it is so" |
 
 ## 8. In the week
 
@@ -215,7 +215,7 @@ None of them is a home step.
 | two MUST | half and half | none |
 | the special edition | the year; with a MUST, or somebody retired or back, that as above, the year as a band under it | none |
 
-- **For spare room at the right, under Coming Up,** two `advert` and two `news` are chosen each week, in order *(how many: Claude's)*. The screen prints as many as fit, none on a full page.
+- **For spare room at the right, under Coming Up,** three `advert` and four `news` are chosen each week, in order: adverts go to the right, news under the small news at the left *(how many: Claude's)*. The screen prints as many as fit, the last a third smaller if need be, none on a full page.
 - **Which: by dice among those not used yet.** All chosen count as used, printed or not *(Claude's: else the state would hang on the size of the screen)*. They are kept in the week's row, so an old paper looks as it did.
 
 > *Test:* 53 weeks with a 1★ event need 106 `large`: all 105 are seen once before the first comes again.

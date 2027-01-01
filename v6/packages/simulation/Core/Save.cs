@@ -5,7 +5,10 @@ using System.Text.Json;
 namespace Misfits.Core;
 
 /// <summary>A save that this build can't open, with the reason.</summary>
-public sealed class UnreadableSave(string why, Exception? cause = null) : Exception(why, cause);
+public class UnreadableSave(string why, Exception? cause = null) : Exception(why, cause);
+
+/// <summary>It is whole, but it belongs to another build or to other content. An older save of it is no cure: it would open without a word, and weeks would be gone.</summary>
+public sealed class SaveOfAnotherBuild(string why) : UnreadableSave(why);
 
 /// <summary>
 /// A state as a file: every part by its name, with the number of its form. The state is plain data, so no module writes code for this.
@@ -47,12 +50,12 @@ internal static class Save
             foreach (JsonProperty part in saved.RootElement.GetProperty(Parts).EnumerateObject()) written.Add(part.Name, part.Value);
             foreach (Part part in parts)
             {
-                if (!written.Remove(part.Name, out JsonElement one)) throw new UnreadableSave($"The save has no '{part.Name}'.");
+                if (!written.Remove(part.Name, out JsonElement one)) throw new SaveOfAnotherBuild($"The save has no '{part.Name}'.");
                 int number = one.GetProperty(FormNumber).GetInt32();
-                if (number != part.Form) throw new UnreadableSave($"'{part.Name}' is saved in form {number}; this build knows form {part.Form}.");
+                if (number != part.Form) throw new SaveOfAnotherBuild($"'{part.Name}' is saved in form {number}; this build knows form {part.Form}.");
                 state = state.With(part, one.GetProperty(Rows).Deserialize(part.Start.GetType(), form) ?? throw new UnreadableSave($"'{part.Name}' is empty."));
             }
-            if (written.Count > 0) throw new UnreadableSave($"This build doesn't know '{written.Keys.First()}'.");
+            if (written.Count > 0) throw new SaveOfAnotherBuild($"This build doesn't know '{written.Keys.First()}'.");
             return state;
         }
         catch (Exception fault) when (fault is JsonException or KeyNotFoundException or InvalidOperationException or FormatException or ArgumentException)

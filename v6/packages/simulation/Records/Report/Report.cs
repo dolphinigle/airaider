@@ -46,10 +46,17 @@ public sealed record WorkedElsewhere(Id<Unit> Unit, Amount Gold);
 
 /// <param name="Where">What it is called where it happened.</param>
 /// <param name="MostValuable">None: they were alone, or nobody did anything.</param>
-public sealed record QuestInBrief(Key<Place> Place, Line Where, Key<Difficulty> Difficulty, bool IsRaid, bool IsWon, Seq<Id<Unit>> Squad, Id<Unit>? MostValuable, Seq<Id<Unit>> Hurt, Amount Gold, Seq<Loot> Loot);
+public sealed record QuestInBrief(Key<Place> Place, Line Where, Key<Difficulty> Difficulty, bool IsRaid, bool IsWon, Seq<Id<Unit>> Squad, Id<Unit>? MostValuable, Seq<Id<Unit>> Hurt, Amount Gold, Seq<Loot> Loot)
+{
+    /// <summary>Where the last fight was, and the strongest they met there.</summary>
+    public required RoomAt LastFight { get; init; }
+    public Seq<Key<Enemy>> Foes { get; init; } = [];
+}
 
 public static class Reports
 {
+    private const int FoesInBrief = 3;
+
     /// <summary>None before the first week is over.</summary>
     public static WeekReport? LastReport(this Reading reading) => reading.Of(RecordState.Report.Part).Last;
 
@@ -101,7 +108,12 @@ public static class Reports
     {
         (Walk walk, Quest quest) = (ended.Walk, ended.Walk.Quest);
         Seq<Id<Unit>> squad = walk.Squad.Select(walker => walker.Unit).ToSeq();
-        return new(quest.Place, reading.CalledOf(quest), quest.Difficulty, reading.StoryOfCard(quest.Id)?.Of is RaidCame or CollectorsCame, walk.IsWon, squad, walk.MostValuable, facts.OfType<Wounded>().Select(one => one.Unit).Where(squad.Contains).Distinct().ToSeq(), ended.Gold, walk.Loot);
+        FightRoom last = quest.Rooms.OfType<FightRoom>().Last();
+        return new(quest.Place, reading.CalledOf(quest), quest.Difficulty, reading.StoryOfCard(quest.Id)?.Of is RaidCame or CollectorsCame, walk.IsWon, squad, walk.MostValuable, facts.OfType<Wounded>().Where(one => !one.IsAtHome).Select(one => one.Unit).Where(squad.Contains).Distinct().ToSeq(), ended.Gold, walk.Loot)
+        {
+            LastFight = last.Where,
+            Foes = last.Foes.OrderByDescending(foe => foe.Rank).Select(foe => foe.Drawn).OfType<Key<Enemy>>().Take(FoesInBrief).ToSeq(),
+        };
     }
 
     private static Amount? Average(Reading reading, Seq<Id<Unit>> of) => of.Count == 0 ? null : SumOf(of.Select(unit => reading.SpiritsNow(unit).Points)) / Amount.Of(of.Count);

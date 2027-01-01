@@ -121,7 +121,7 @@ public sealed class PaperTests
         Paper paper = Print();
         Assert.Equal(many, paper.Middle.Count);
         Assert.All(paper.Middle, one => Assert.Equal(kind, _game.Now.Def(one).Kind));
-        Assert.Equal([EngravingKind.Advert, EngravingKind.Advert, EngravingKind.News, EngravingKind.News], paper.Side.Select(one => _game.Now.Def(one).Kind));
+        Assert.Equal(_game.Now.The<RecordNumbers>().AtTheSide.SelectMany(what => Enumerable.Repeat(what.Kind, what.Many)), paper.Side.Select(one => _game.Now.Def(one).Kind));
     }
 
     [Fact]

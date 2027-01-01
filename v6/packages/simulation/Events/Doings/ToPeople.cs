@@ -105,6 +105,24 @@ internal static class ToPeople
         }
     }
 
+    /// <summary>Whoever has as many wounds as anybody can have isn't asked to play in it (Casts).</summary>
+    public static IEnumerable<Deed> Hurt(Doing doing, HurtsThem hurts)
+    {
+        Star star = doing.Now.WoundOf(doing.Row.Star) ?? throw new InvalidOperationException($"{doing.Row.Key} is told before any wound fits it.");
+        return [.. Touched(doing, hurts.Of).Select(unit => doing.Change.Wound(doing.Dice, unit, star, isAtHome: true)).OfType<Injury>()
+            .Select(wound => new Deed(hurts, Line.Of("events/is-hurt", ("who", new Somebody(wound.Unit)), ("wound", Wounds.NameOf(wound)))))];
+    }
+
+    public static Deed Heal(Doing doing, HealsSomebody heals)
+    {
+        Injury wound = doing.Dice.Pick(WoundsHere(doing.Now));
+        doing.Change.Heal(wound.Id, by: null);
+        return new(heals, Line.Of("events/is-healed", ("who", new Somebody(wound.Unit)), ("wound", Wounds.NameOf(wound))));
+    }
+
+    /// <summary>Of all mercs and thralls who aren't on the run.</summary>
+    public static Seq<Injury> WoundsHere(Reading reading) => reading.Company().Where(unit => reading.WhyOnTheRun(unit) is null).SelectMany(reading.WoundsOf).ToSeq();
+
     private static void Feel(Doing doing, Seq<Id<Unit>> who, Key<MoodKind> mood)
     {
         foreach (Id<Unit> unit in who) doing.Change.GiveMood(unit, mood);

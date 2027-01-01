@@ -29,6 +29,25 @@ public sealed class LessonsTests
         Assert.Equal(Yard, game.Now.LessonOf(ann)!.Building);
     }
 
+    /// <summary>A potion can take a skill away. What isn't known any more is neither learned nor taught; any other lesson goes on.</summary>
+    [Theory]
+    [InlineData(true)]
+    [InlineData(false)]
+    public void WhoForgetsTheSkillStopsTheLesson(bool isPupil)
+    {
+        TestGame game = New(Hall);
+        Id<Unit> ann = game.JoinsPlain(Standing.Merc, "melee", 8), bob = game.JoinsPlain(Standing.Merc, "melee", 3);
+        Key<Skill> cooking = new("cooking"), alchemy = new("alchemy");
+        game.Learns(ann, "cooking", 8);
+        game.Learns(bob, "cooking", 3);
+        game.Must(new Teach(bob, cooking, ann, 5));
+        Id<Unit> who = isPupil ? bob : ann;
+        game.Learns(who, "alchemy", 3);
+        Assert.Empty(game.Do(change => change.ForgetSkill(who, alchemy)).OfType<LessonStopped>());
+        Assert.Single(game.Do(change => change.ForgetSkill(who, cooking)).OfType<LessonStopped>());
+        Assert.Null(game.Now.LessonOf(bob));
+    }
+
     [Fact]
     public void AThrallTeachesAMerc()
     {

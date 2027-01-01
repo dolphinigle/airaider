@@ -8,6 +8,7 @@ namespace Misfits.Trade;
 /// <summary>What was told is that a client got goods.</summary>
 public sealed record DeliveredGoods : Condition
 {
+    protected override string IsAbout => nameof(SideQuestDone);
     /// <summary>Of this tier or a higher one.</summary>
     public int Tier { get; init; } = 1;
     /// <summary>A building that makes them.</summary>

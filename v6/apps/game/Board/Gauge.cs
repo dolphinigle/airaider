@@ -23,9 +23,7 @@ internal sealed partial class Gauge : Control
         (Size, CustomMinimumSize, MouseFilter) = (Whole, Whole, MouseFilterEnum.Pass);
         AddChild(new Icon(kit, icon, null) { CustomMinimumSize = Vector2.Zero, Position = new(0, Whole.Y - 36), Size = new(34, 34) });
         AddChild(_says);
-        MouseEntered += () => kit.Tips.Show(kit, new Tip(name), this);
-        MouseExited += () => kit.Tips.Hide(this);
-        TreeExiting += () => kit.Tips.Hide(this);
+        this.Tells(kit, new Tip(name));
     }
 
     /// <param name="chance">None: it is still being worked out, and the last stands on, paler.</param>

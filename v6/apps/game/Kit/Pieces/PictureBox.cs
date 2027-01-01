@@ -34,6 +34,9 @@ public partial class PictureBox : Control
     /// <summary>Covers the whole place and is cut at the edges. Otherwise it is seen whole, in the middle.</summary>
     public bool Fills { get; }
 
+    /// <summary>Which part of it is shown, in shares of the whole.</summary>
+    public Rect2 Part { get; init; } = new(0, 0, 1, 1);
+
     public override void _EnterTree() => Take();
     public override void _ExitTree() => LetGo();
 
@@ -44,8 +47,8 @@ public partial class PictureBox : Control
             if (Fills) DrawRect(new(Vector2.Zero, Size), Colours.Sunk);
             return;
         }
-        Vector2 whole = _picture.Size, room = Size / Scaling();
-        Rect2 from = new((whole - room) / 2, room);
+        Vector2 whole = _picture.Size * Part.Size, room = Size / Scaling();
+        Rect2 from = new(_picture.Size * Part.Position + (whole - room) / 2, room);
         if (Fills) DrawTextureRectRegion(open, new(Vector2.Zero, Size), _picture.Piece(from));
         else DrawTextureRect(open, new((Size - whole * Scaling()) / 2, whole * Scaling()), false);
     }
@@ -76,7 +79,7 @@ public partial class PictureBox : Control
 
     private float Scaling()
     {
-        Vector2 each = Size / (Vector2)_picture!.Size;
+        Vector2 each = Size / (_picture!.Size * Part.Size);
         return Fills ? Math.Max(each.X, each.Y) : Math.Min(each.X, each.Y);
     }
 }

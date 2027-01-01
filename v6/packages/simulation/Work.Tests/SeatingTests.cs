@@ -49,6 +49,19 @@ public sealed class SeatingTests
     }
 
     [Fact]
+    public void WhoForgetsTheSkillLeavesTheJobThatNeedsIt()
+    {
+        TestGame game = New(Kitchen, Colosseum);
+        Id<Unit> cook = game.JoinsPlain(Standing.Merc, "melee", 5), fighter = game.JoinsPlain(Standing.Merc, "magic", 5);
+        game.Learns(cook, "cooking", 5);
+        game.Learns(fighter, "cooking", 5);
+        game.Must(new GiveJob(cook, Cook));
+        game.Must(new GiveJob(fighter, Gladiator));
+        Assert.Equal([new JobLeft(cook, Cook)], game.Do(change => change.ForgetSkill(cook, new("cooking"))).OfType<JobLeft>());
+        Assert.Empty(game.Do(change => change.ForgetSkill(fighter, new("cooking"))).OfType<JobLeft>()); // that one is done without it
+    }
+
+    [Fact]
     public void TwoChangePlaces()
     {
         TestGame game = New(Kitchen, Farm);

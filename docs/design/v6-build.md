@@ -52,7 +52,7 @@ A middling fort is no proof. v5 was fast for its first weeks too.
 | `packages/simulation` | The rules: state, commands, the week, the fight. Plain C# | Nothing but the content it is given. No Godot, no clock, no files, no network |
 | `packages/session` | One open game: puts commands in order, saves, works out slow answers beside the game, hands requests to the AI | The simulation |
 | `apps/game` | What the player sees and hears. Godot 4 .NET | Session and views. Never changes the state itself |
-| `apps/cli` | The same game as text, for tests and for an AI to play | The same as the game |
+| `apps/cli` | The same game as text, for whoever needs it; no page is promised (1 January 2027) | The same as the game |
 | `content` | Every table of the game, as data (section 6) | |
 | `tools` | Turn tables and pictures into game files, and check them | |
 | `services/ai`, `packages/contracts`, `packages/generation` | The AI server, the form of every request, our recipes for pictures and texts | Never the state of a game, only what a request brings |
@@ -92,7 +92,7 @@ choices(state, subject)       what the player can do with it, each with its cost
 apply(state, command)         a refusal with its reason, or the new state and what happened
 ```
 
-- **Both games use only these four,** the one with pictures and the one with text. Whatever the text game can't do isn't finished.
+- **Whoever plays uses only these four:** the game with pictures, the machine player ([v6-work.md](v6-work.md) 6.14), a test. The text game (`apps/cli`) can print any view and send any command; no module has to bring it a page.
 - **A refusal costs nothing:** no dice, no change.
 - **What happened** is a list of facts in order. The report, the newspaper, the sounds, the effects and the epithets read it; none of them works anything out again.
 
@@ -228,12 +228,14 @@ Where each system's rules stand, and in which step it is built. The modules they
 |---|---|---|
 | **Rules** | each rule of v6-rules.md, by its line; what stands in two places follows the order written at its top | every change |
 | **Against v5** | where a rule has not changed: the same numbers in give the same numbers out. v5 writes the lists once, v6's tests read them | every change to a rule |
-| **Same game, same result** | a recorded game gives the same result in the picture game, the text game and after saving and loading | every change |
+| **Same game, same result** | a recorded game gives the same result in the picture game and after saving and loading | every change |
 | **Structure** | the order of section 2, no rings | every change; a fresh reader after each step |
 | **The full fort** | no limit of section 1 is broken | every change |
 | **Content** | section 6 | every change |
 | **Look** | screens beside their accepted pictures (cheap vision model) | when a screen changes |
-| **Play** | Claude, in the text game and on the screens | after each step from 3 on |
+| **Play** | a company that plays by chance, all commands | every change |
+| | the machine player, whole games of years | before the designer's first playtest (v6-work.md 6.14) |
+| | Claude, on the screens | when a screen changes |
 | | the designer | after step 6 |
 
 A rule that matters is a check. Texts are forgotten, by people and by AIs.

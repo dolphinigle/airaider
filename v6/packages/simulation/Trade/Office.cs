@@ -25,10 +25,13 @@ public static class Office
     public static int PlacesOn(this Reading reading, Board board) => board switch
     {
         _ when reading.OfficeNow() is null => 0,
-        Board.Captives when reading.Able<TemptsCaptiveBuyers>().Count == 0 || reading.AllPens() == 0 => 0,
+        Board.Captives when !reading.MaySellCaptives() => 0,
         Board.Extra => 0,
         _ => 1 + reading.Able<MoreSideQuests>().Count(more => more.Ability.Board == board),
     };
+
+    /// <summary>There is somewhere to keep them and somebody to make them obey: only then does anybody ask for one, whatever for.</summary>
+    internal static bool MaySellCaptives(this Reading reading) => reading.Able<TemptsCaptiveBuyers>().Count > 0 && reading.AllPens() > 0;
 
     /// <summary>In gold, what a side quest that comes now pays beyond what it takes: more, the better the office is for the level of the world.</summary>
     public static Amount BonusNow(this Reading reading) => reading.OfficeNow() is { } office ? BonusOf(reading, office).ToWhole() : Amount.Zero;

@@ -65,6 +65,14 @@ public sealed class GoalTests
         Assert.False(IsDone(game, "introduction-to-production", "swap-a-production-tile-with-another", new TilePainted(new("embassy"), 0, game.Now.Defs<Recipe>()[0].Key)));
     }
 
+    /// <summary>A step that asks about a fact and is written without it would wait for ever: nothing calls it.</summary>
+    [Fact]
+    public void EveryStepThatAsksAboutADeedIsCalledByIt()
+    {
+        TestGame game = New();
+        Assert.Contains("FightEnded", game.Now.Def(new Key<Goal>("well-prepared")).Steps.First(step => step.Name == "hit-an-enemy-with-its-weak-element").When.AwaitedFacts());
+    }
+
     [Fact]
     public void AWeekOfAFullFortGoesIntoTheGoals()
     {

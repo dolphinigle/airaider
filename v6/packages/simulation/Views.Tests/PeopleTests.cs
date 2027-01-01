@@ -2,6 +2,7 @@ using Misfits.Captives;
 using Misfits.Core;
 using Misfits.TestCompany;
 using Misfits.Testing;
+using Misfits.Trade;
 using Misfits.Units;
 using Misfits.Work;
 using Xunit;
@@ -54,6 +55,19 @@ public sealed class PeopleTests
         game.Do(change => change.SetDuty(ann, new(kind, weeks is { } many ? Calendar.Dates.Week(change.Now) + many - 1 : null)));
         StampView shows = game.Now.PersonView(ann).Stamp!;
         Assert.Equal((stamp, shown), (shows.Kind, shows.Weeks));
+    }
+
+    /// <summary>They go as the week ends, and until then the sale can be called off.</summary>
+    [Fact]
+    public void WhoIsPromisedToTheMarketIsStampedSold()
+    {
+        TestGame game = New(Prison, new("captive-market"));
+        Id<Unit> ann = game.Joins(Standing.Captive, "melee");
+        game.Do(change => change.MoveObedience(ann, change.Now.ObedienceNeeded(ann)));
+        game.Must(new SellCaptive(ann));
+        Assert.Equal(StampKind.Sold, game.Now.PersonView(ann).Stamp?.Kind);
+        game.Must(new KeepCaptive(ann));
+        Assert.Null(game.Now.PersonView(ann).Stamp);
     }
 
     [Fact]

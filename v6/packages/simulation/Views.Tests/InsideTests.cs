@@ -151,6 +151,21 @@ public sealed class InsideTests
         Assert.Equal((false, Amount.Of(30)), (Tiles(game).Brushes[0].Auto.May, Tiles(game).Brushes[0].Auto.Until));
     }
 
+    /// <summary>One is bought after the other: pressing the second must not sell the first.</summary>
+    [Fact]
+    public void AutoWithLimitsWaitsForAuto()
+    {
+        TestGame game = Rich(Farm);
+        for (int tier = 2; tier <= 4; tier++) game.Must(new RaiseTier(Farm));
+        Assert.Equal([UpgradeState.CanBuy, UpgradeState.Waits], Autos().Select(one => one.State));
+        Assert.Equal((null, true), (Autos()[1].Does, Autos()[1].WhyNot is not null));
+        Assert.NotEqual(Autos()[0].Price, Autos()[1].Price);
+        game.Must(Autos()[0].Does!);
+        Assert.Equal([UpgradeState.Bought, UpgradeState.CanBuy], Autos().Select(one => one.State));
+
+        UpgradeView[] Autos() => [.. game.Now.UpgradesView(Farm).Tiers.SelectMany(tier => tier.Upgrades).Where(one => one.Sort == UpgradeSort.Auto)];
+    }
+
     [Fact]
     public void EveryBuildingOfTheFullFortHasItsPage()
     {

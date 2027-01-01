@@ -11,5 +11,6 @@
     <ProjectReference Include="../../simulation/Fort/Fort.csproj" />
     <ProjectReference Include="../../simulation/Events/Events.csproj" />
     <ProjectReference Include="../../simulation/Records/Records.csproj" />
+    <ProjectReference Include="../../simulation/Relations/Relations.csproj" />
   </ItemGroup>
 </Project>

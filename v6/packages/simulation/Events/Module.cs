@@ -67,6 +67,9 @@ public sealed class EventsModule : Module
         to.Says<TeachesThem>();
         to.Says<MovesTraining>();
         to.Says<MovesRecoveryOf>();
+        to.Says<HurtsThem>();
+        to.Says<HealsSomebody>();
+        to.Condition<SomebodyIsHurt>((reading, _, _) => ToPeople.WoundsHere(reading).Count > 0);
         to.Says<BringsFind>();
         to.Says<BringsItem>();
         to.Says<MovesFavour>();

@@ -111,8 +111,10 @@ public static class QuestBoards
         Named<DamageKind>? Kind(Key<DamageKind>? kind) => kind is { } key ? new(key, reading.NameOf(key)) : null;
     }
 
-    private static RoomOnNotice Room(Reading reading, Place place, QuestRoom room) =>
-        new(room.Where.OfPlace is { } own ? $"{place.Picture}-{own}" : null, room.Where.OfFort is { } building ? (building, reading.Standing(building)?.Tier ?? 1) : null);
+    private static RoomOnNotice Room(Reading reading, Place place, QuestRoom room) => Room(reading, place, room.Where);
+
+    internal static RoomOnNotice Room(Reading reading, Place place, RoomAt where) =>
+        new(where.OfPlace is { } own ? $"{place.Picture}-{own}" : null, where.OfFort is { } building ? (building, reading.Standing(building)?.Tier ?? 1) : null);
 
     internal static ConditionOnNotice Condition(Reading reading, Quest quest, OnCard on)
     {

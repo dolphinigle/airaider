@@ -55,7 +55,7 @@ public sealed record MakesForget(int Needs, Star AtLeast) : UseOnSomebody
 /// <summary>One attribute a point up, another a point down.</summary>
 public sealed record TradesAttributes : UseOnSomebody
 {
-    protected override Refusal? WhyNotThem(Reading reading, Item item, AtUnit at) => null;
+    protected override Refusal? WhyNotThem(Reading reading, Item item, AtUnit at) => reading.OddsToMove(at.Unit).Count == 0 ? Refusal.Because("items/no-attribute-to-trade", ("who", new Somebody(at.Unit))) : null;
 
     protected override IEnumerable<May> MayComeOf(Reading reading, Item item, AtUnit at)
     {

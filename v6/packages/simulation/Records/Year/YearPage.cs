@@ -61,9 +61,12 @@ public static class Years
         [
             .. reading.StoriesOf(week).Select(story => new EventOfWeek(reading.Def(story.Event).Star, story)),
             .. retirement == new RetirementNews() ? Array.Empty<YearStory>() : [new RetirementOfWeek(numbers.RetirementStar, retirement)],
-            .. reading.InBrief(week)?.Quest is { } quest ? [new QuestOfWeek(Star.Of(reading.Def(quest.Difficulty).Order), quest)] : Array.Empty<YearStory>(),
+            .. reading.InBrief(week)?.Quest is { } quest ? [new QuestOfWeek(reading.StarOf(quest), quest)] : Array.Empty<YearStory>(),
             .. (reading.PaperOf(week)?.News ?? []).Select(news => new SmallNewsOfWeek(reading.Def(news.News).Star, news)),
         ];
         return all.OrderByDescending(story => story.Star).ToSeq();
     }
+
+    /// <summary>A quest is told as loudly as it was hard.</summary>
+    public static Star StarOf(this Reading reading, QuestInBrief quest) => Star.Of(reading.Def(quest.Difficulty).Order);
 }

@@ -16,6 +16,7 @@ public sealed class VacationModule : Module
         to.Numbers<VacationNumbers>("vacation/numbers");
         to.Part(VacationState.Idle.Table);
         to.Part(VacationState.Stays.Table);
+        to.Part(VacationState.Counted.Part);
         to.Fact<WasOnVacation>();
         to.Check<GivesVacation>((_, gives) => gives.ByTier.Count == 0 || gives.ByTier.Any(places => places < 0) ? ["it says how many places each tier has."] : []);
         Holidays.Add(to);

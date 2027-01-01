@@ -23,7 +23,7 @@ internal sealed partial class UnitCard : Pressable
 
     public UnitCard(KitTools kit, SortBy sort, PersonView card, Action does, float side = Side) : base(kit, does)
     {
-        (_card, _paper) = (card, PaperOf(card));
+        (_card, _paper) = (card, PaperOf(card.Star));
         CustomMinimumSize = Size = new(side, side);
         (PivotOffset, TextureFilter) = (Size / 2, TextureFilterEnum.LinearWithMipmaps);
         if (card.IsHurt) Material = Colours.Locked;
@@ -91,7 +91,7 @@ internal sealed partial class UnitCard : Pressable
     };
 
     /// <summary>A card's paper in the look of their rarity.</summary>
-    public static Texture2D PaperOf(PersonView who) => Printed.Of("card-" + NameOf(who.Star.Halves));
+    public static Texture2D PaperOf(Star star) => Printed.Of("card-" + NameOf(star.Halves));
 
     private static string NameOf(int halfStars) => halfStars >= Rarest ? "5" : halfStars % 2 == 0 ? $"{halfStars / 2}" : $"{halfStars / 2}h";
 }

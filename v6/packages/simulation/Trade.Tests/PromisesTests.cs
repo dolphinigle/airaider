@@ -69,6 +69,22 @@ public sealed class PromisesTests
         Assert.False(_game.Now.IsAway(ann));
     }
 
+    /// <summary>They were promised for what they know. Another skill is nothing to the client.</summary>
+    [Fact]
+    public void WhoForgetsTheSkillComesBackFromTheLoan()
+    {
+        Id<Unit> ann = _game.JoinsPlain(Standing.Merc, "nature", 5);
+        Key<Skill> cooking = new("cooking"), alchemy = new("alchemy");
+        _game.Learns(ann, "cooking", 5);
+        _game.Learns(ann, "alchemy", 5);
+        Id<SideQuest> id = _game.Ask(new AsksLoan(cooking, 3, Share.All));
+        _game.Must(new Lend(id, ann));
+        _game.Do(change => change.ForgetSkill(ann, alchemy));
+        Assert.Equal(DutyKind.OnLoan, _game.Now.WhyAway(ann));
+        _game.Do(change => change.ForgetSkill(ann, cooking));
+        Assert.Equal((null, false), (_game.Now.WhyAway(ann), _game.Now.SideQuest(id)!.IsPromised));
+    }
+
     [Fact]
     public void AnotherOneMayGoInTheirPlace()
     {

@@ -33,7 +33,7 @@
   {"key": "better-mood", "moment": "week/better-mood", "rank": 35, "after": [{"Told": {"fact": "SpiritsSet", "unit": "A"}}, {"SpiritsMoved": {"up": false, "atLeast": 1}}]},
   {"key": "better-room", "moment": "week/better-room", "rank": 63, "after": [{"Told": {"fact": "FirstServed", "unit": "A"}}, {"GoodWasFor": {"need": "quarters"}}]},
   {"key": "building-got-better", "moment": "week/building-got-better", "rank": 45, "after": [{"Told": {"fact": "TierRaised"}}]},
-  {"key": "came-home-hurt", "moment": "week/came-home-hurt", "rank": 80, "after": [{"Told": {"fact": "Wounded", "unit": "A"}}]},
+  {"key": "came-home-hurt", "moment": "week/came-home-hurt", "rank": 80, "after": [{"Told": {"fact": "Wounded", "isAtHome": false, "unit": "A"}}]},
   {"key": "enjoyed-something-this-week", "moment": "week/enjoyed-something-this-week", "rank": 11, "after": [{"NeedWasMet": {"need": "entertainment"}}]},
   {"key": "failed", "moment": "home/failed", "rank": 61, "after": [{"Told": {"fact": "QuestEnded", "walk.quest.difficulty": "hard"}}, {"WasInSquad": {"who": "A"}}, {"QuestWas": {"won": false}}]},
   {"key": "failed-2", "moment": "home/failed", "rank": 61, "after": [{"Told": {"fact": "QuestEnded", "walk.quest.difficulty": "nightmare"}}, {"WasInSquad": {"who": "A"}}, {"QuestWas": {"won": false}}]},

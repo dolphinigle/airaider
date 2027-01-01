@@ -36,11 +36,12 @@ public static class Casting
     {
         Told told => [told.Fact],
         AnyOf any => any.These.AwaitedFacts(),
+        { IsAbout: { } fact } => [fact],
         _ => [],
     }).Distinct();
 
     /// <summary>As things merely stand they are never so: one of them must be told.</summary>
-    public static bool NeedAFact(this Seq<Condition> all) => all.Any(condition => condition is Told || condition is AnyOf any && any.These.All(one => one is Told));
+    public static bool NeedAFact(this Seq<Condition> all) => all.Any(condition => condition is Told or { IsAbout: not null } || condition is AnyOf any && any.These.All(one => one is Told or { IsAbout: not null }));
 
     /// <summary>What was told says who stands where, and the other conditions may speak of them. Nothing when it was something else.</summary>
     private static Cast? WithWhoWasTold(Seq<Condition> all, Cast cast)

@@ -1,6 +1,7 @@
 using Misfits.Core;
 using Misfits.Fort;
 using Misfits.Needs;
+using Misfits.Prestige;
 using Misfits.Stock;
 using Misfits.Units;
 using Misfits.Week;
@@ -194,6 +195,15 @@ public static class JobsShown
             return new(PlateKind.Goods, net, net < Amount.Zero);
         }
         PlateKind kind = group switch { BuildingGroup.Prestige => PlateKind.Prestige, BuildingGroup.Morale => PlateKind.Spirits, _ when reading.Def(building).Can.Any(can => can is GivesControl) => PlateKind.Control, _ => PlateKind.Output };
-        return new(kind, OutputOf(reading, building), kind == PlateKind.Control && reading.Thralls().Count > 0 && reading.Control() < reading.Defiance());
+        Amount output = OutputOf(reading, building);
+        // In the unit of its sign.
+        Amount gives = kind switch
+        {
+            PlateKind.Prestige => reading.PrestigeOf(building, output),
+            PlateKind.Control => reading.ControlOf(output),
+            PlateKind.Spirits when reading.Def(building).Can.OfType<Serves>().FirstOrDefault() is { } serves => reading.StaffPoints(serves.Need),
+            _ => output,
+        };
+        return new(kind, gives, kind == PlateKind.Control && reading.Thralls().Count > 0 && reading.Control() < reading.Defiance());
     }
 }

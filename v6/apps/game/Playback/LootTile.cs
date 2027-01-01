@@ -26,10 +26,8 @@ internal sealed partial class LootTile : Control
         (_below, _star) = loot.HowMuch is { } amount ? (Kit.Numbers.Rounded(amount), null) : ("", loot.Star);
         (Size, CustomMinimumSize, PivotOffset, MouseFilter) = (Whole, Whole, Whole / 2, MouseFilterEnum.Pass);
         Tip tip = new(loot.Name);
-        MouseEntered += () => kit.Tips.Show(kit, tip, this);
-        MouseExited += () => kit.Tips.Hide(this);
-        TreeExiting += () => kit.Tips.Hide(this);
         AddChild(_place = new(kit, "place") { Size = Whole });
+        this.Tells(kit, tip);
         AddChild(_left = new(this, kit, loot, isLeft: true));
         AddChild(_right = new(this, kit, loot, isLeft: false));
     }

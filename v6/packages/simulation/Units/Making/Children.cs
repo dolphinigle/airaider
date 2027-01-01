@@ -45,7 +45,8 @@ public static class Children
             one.Skills.Concat(other.Skills).Where(_ => Coin()).Select(skill => (skill.Key, skill.Value)).ToSeq(),
             // Mixed, so that of two opposites either may be the first; what both parents have is thrown for twice.
             dice.Shuffle(one.Traits.Concat(other.Traits).Where(_ => Coin()).Distinct()),
-            Background: null);
+            Background: null)
+        { IsBaby = true };
         Inborn inborn = Birth.Throw(now, dice, promised, Taste.None) with
         {
             Attributes = one.Attributes.ToImmutableSortedDictionary(attribute => attribute.Key, attribute => Either(attribute.Value, other.Attributes[attribute.Key])),

@@ -40,6 +40,18 @@ public sealed class ConvertingTests
         Assert.False(game.Now.IsAway(ann));
     }
 
+    [Fact]
+    public void WhoForgetsHowDoesNotConvertThem()
+    {
+        TestGame game = New(Hall, Yard);
+        Id<Unit> ann = game.Captive(3), lea = game.JoinsPlain(Standing.Merc, "melee", 6);
+        game.Learns(lea, "leadership", 6);
+        game.Must(new Convert(ann, Standing.Merc, lea));
+        game.Do(change => change.ForgetSkill(lea, new("leadership")));
+        Assert.Empty(game.Must(new EndWeek()).OfType<Converted>());
+        Assert.Equal(Standing.Captive, game.Now.Unit(ann).Standing);
+    }
+
     [Theory]
     [InlineData(3, 392, 20)]
     [InlineData(3, 391, 22)]

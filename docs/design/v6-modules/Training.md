@@ -72,6 +72,7 @@ Effect: none. Condition: `IsInLesson` (as pupil or teacher).
 |---|---|
 | Units `UnitLeft`, `StandingChanged` | their lessons end |
 | Units `LaidUp` | their lessons end (1422) |
+| Units `SkillForgotten` | the lesson ends if it was taught with that skill |
 
 ## 6. Numbers others may raise
 

@@ -42,6 +42,9 @@ public static class Kinship
 
     public static Gender GenderOf(this Reading reading, Id<Person> person) => reading.Person(person) is var who && who.Unit is { } unit ? reading.Unit(unit).Gender : who.Outside!.Gender;
 
+    /// <summary>Of a child before its birth, the one it will have.</summary>
+    public static string GivenNameOf(this Reading reading, Id<Person> person) => (reading.Person(person) is var who && who.Unit is { } unit ? reading.Unit(unit).Name : who.Outside!.Name).Given;
+
     /// <summary>What somebody is to somebody else. None: no family.</summary>
     public static Key<Tie>? KinTie(this Reading reading, Id<Unit> who, Id<Unit> to)
     {

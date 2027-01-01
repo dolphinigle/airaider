@@ -36,10 +36,10 @@ public static class Picking
 
     private static Seq<PersonFilter> Fighters => [PersonFilter.Melee, PersonFilter.Ranged, PersonFilter.Magic, PersonFilter.Spirit];
 
-    /// <summary>In the order they are shown. Who lacks the skill they are sorted by comes last.</summary>
+    /// <summary>In the order they are shown; the newest first is the order in which the list comes. Who lacks the skill they are sorted by comes last.</summary>
     public static Seq<PersonView> By(this Seq<PersonView> people, PickedBy by) => people
         .Where(person => by.Filters.GroupBy(GroupOf).All(group => group.Any(filter => Has(person, filter))) && (by.Only is not { } only || Is(person, only)))
-        .OrderByDescending(person => Worth(person, by.Sort)).ThenBy(person => by.Sort.Kind == SortKind.Place ? person.Place?.Name ?? "" : "").ThenByDescending(person => person.Level).ToSeq();
+        .OrderByDescending(person => Worth(person, by.Sort)).ThenBy(person => by.Sort.Kind == SortKind.Place ? person.Place?.Name ?? "" : "").ThenByDescending(person => by.Sort.Kind == SortKind.Newest ? 0 : person.Level).ToSeq();
 
     /// <summary>They have nothing of what the list is sorted by, so they are shown pale.</summary>
     public static bool Lacks(this PersonView person, SortBy sort) => sort.Kind == SortKind.Skill && !person.Skills.Any(skill => skill.Skill.Name == sort.Of);

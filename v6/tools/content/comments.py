@@ -48,7 +48,7 @@ def all_comments():
     yield 89, 'week/new-here-thrall', [told('Converted', **BY_A, **{'as': 'thrall'})]
     yield from ((88, f'week/rare-{kind}', [told('RareFound', find__kind=kind)]) for kind in ('recruit', 'captive', 'relic'))
     yield 86, 'week/i-got-worse', [told('SpiritsSet', **BY_A), said('SpiritsCarryLess')]
-    yield 80, 'week/came-home-hurt', [told('Wounded', **BY_A)]
+    yield 80, 'week/came-home-hurt', [told('Wounded', isAtHome=False, **BY_A)]
     yield 72, 'week/healed', [told('Healed', **BY_A)]
     yield from ((70, moment, [told('FindCame', kind=kind)]) for kind, moment in (('recruit', 'week/we-found-a-recruit'), ('captive', 'week/we-took-a-captive'), ('relic', 'week/we-found-a-relic')))
     yield 64, 'week/long-event-is-over', [told('EventWoreOff')]

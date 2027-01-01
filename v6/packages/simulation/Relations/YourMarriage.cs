@@ -38,14 +38,20 @@ public static class YourMarriage
         });
     }
 
-    /// <summary>The wedding was held.</summary>
-    internal static void Married(Change change) => Set(change, court => court with { LoveInterest = null, HasProposed = false });
+    /// <summary>The wedding was held, or there will be none.</summary>
+    internal static void CourtsNobody(Change change) => Set(change, court => court with { LoveInterest = null, HasProposed = false });
 
     /// <summary>Somebody isn't here any more: nobody courts them, and nobody tries for a child with them.</summary>
     internal static void Left(Change change, Id<Unit> unit)
     {
-        if (change.Now.Courtship().LoveInterest == unit) Married(change);
-        if (change.Now.Courtship().TriesForAChild && SpouseOf(change.Now) is null) Set(change, court => court with { TriesForAChild = false });
+        if (change.Now.Courtship().LoveInterest == unit) CourtsNobody(change);
+        if (change.Now.Courtship().TriesForAChild && (SpouseOf(change.Now) is not { } spouse || spouse == unit)) Set(change, court => court with { TriesForAChild = false });
+    }
+
+    /// <summary>A wedding has made step-family of the two: nothing comes of it.</summary>
+    internal static void EndIfFamily(Change change)
+    {
+        if (change.Now.Courtship().LoveInterest is { } love && change.Now.AreStepFamily(change.Now.Avatar()!.Value, love)) CourtsNobody(change);
     }
 
     private static Id<Unit>? SpouseOf(Reading reading) => reading.Avatar() is { } you ? reading.PartnerOf(you) : null;

@@ -5,7 +5,7 @@
   {"key": "elf", "weight": 1, "bonuses": [{"stat": "BornAttribute", "of": "intelligence", "plus": 100}, {"stat": "BornAttribute", "of": "strength", "plus": -100}]},
   {"key": "northerner", "weight": 1, "about": "Nordic or Slavic human"},
   {"key": "orc", "weight": 1, "bonuses": [{"stat": "BornAttribute", "of": "strength", "plus": 100}, {"stat": "BornAttribute", "of": "charisma", "plus": -100}]},
-  {"key": "southerner", "weight": 1, "about": "Persian, Polynesian or island human"},
+  {"key": "southerner", "weight": 1, "about": "Persian or Mediterranean human"},
   {"key": "westerner", "weight": 1, "about": "European or Greco-Roman human"},
   {"key": "wolfkin", "weight": 1, "bonuses": [{"stat": "BornAttribute", "of": "dexterity", "plus": 100}, {"stat": "BornAttribute", "of": "intelligence", "plus": -100}]}
 ]
