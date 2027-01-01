@@ -41,7 +41,7 @@ internal sealed partial class GoodCard : Pressable
         DrawFocus(box.Grow(-5));
         float x = _picture + 12;
         foreach ((int at, string words) in _name.Index())
-            DrawString(Type.Of(Weight.Bold), new(x, NameLine + at * _nameLetters), words, fontSize: _nameLetters, modulate: _card.IsLocked ? Colours.Faint : Colours.Ink);
+            DrawString(Type.Of(Weight.Bold), new(x, NameLine + at * _nameLetters * Step), words, fontSize: _nameLetters, modulate: _card.IsLocked ? Colours.Faint : Colours.Ink);
         if (_card.IsLocked) return;
         float line = NumberLine;
         string stock = Numbers.Rounded(_card.Good.Stock);
@@ -54,14 +54,15 @@ internal sealed partial class GoodCard : Pressable
         float wide = font.GetStringSize(change, fontSize: small).X;
         // Two large numbers side by side: the change goes a little smaller rather than over the stock.
         while (small > 11 && x + font.GetStringSize(stock, fontSize: digits).X + 4 > Size.X - wide - 7) wide = font.GetStringSize(change, fontSize: --small).X;
-        DrawString(font, new(Size.X - wide - 7, line + 2), change, fontSize: small, modulate: _card.Good.Change > Amount.Zero ? Colours.Good : Colours.Bad);
+        DrawString(font, new(Size.X - wide - 7, line), change, fontSize: small, modulate: _card.Good.Change > Amount.Zero ? Colours.Good : Colours.Bad);
     }
 
-    // Name and number together stand in the middle of the card, whether the name takes one line or two.
-    private int Digits => _name.Length > 1 ? Math.Min(_letters, Math.Max(Smallest, (int)(Size.Y - 2 * _nameLetters - 8))) : _letters;
-    private float Tall => _name.Length * _nameLetters + Digits + 2;
-    private float NameLine => (Size.Y - Tall) / 2 + _nameLetters * .86f;
-    private float NumberLine => (Size.Y + Tall) / 2 - Digits * .12f;
+    // Name and number together stand in the middle of the card, whether the name takes one line or two; measured by what is seen of the letters.
+    private const float Above = .75f, Step = .94f;
+    private int Digits => _name.Length > 1 ? Math.Min(_letters, Math.Max(Smallest, (int)(Size.Y - 2 * _nameLetters - 10))) : _letters;
+    private float Seen => _nameLetters * (Above + (_name.Length - 1) * Step) + Digits * (_name.Length > 1 ? .98f : 1.15f);
+    private float NameLine => (Size.Y - Seen) / 2 + _nameLetters * Above;
+    private float NumberLine => (Size.Y + Seen) / 2;
 
     /// <summary>In one line, a little smaller if need be; otherwise in two at a blank; smaller still rather than cut.</summary>
     private static (string[] Lines, int Letters) Set(string name, int letters, float wide)

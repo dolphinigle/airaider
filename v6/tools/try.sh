@@ -3,8 +3,9 @@
 set -uo pipefail
 cd "$(dirname "$0")/.."; . tools/env.sh
 Longest=480   # seconds; alone it takes about 60, beside all the tests much longer
-said=$(mktemp); trap 'rm -f "$said"' EXIT
-quiet() { env -u DISPLAY -u WAYLAND_DISPLAY timeout -k 2 $Longest "$GODOT" --headless --path apps/game "$@" > "$said" 2>&1; }
+# Its saves lie in a folder of this run alone: other working folders may try theirs at the same time.
+own=$(mktemp -d) said=$own/said; trap 'rm -rf "$own"' EXIT
+quiet() { env -u DISPLAY -u WAYLAND_DISPLAY TMPDIR="$own" timeout -k 2 $Longest "$GODOT" --headless --path apps/game "$@" > "$said" 2>&1; }
 dotnet .build/bin/Saves/debug/Misfits.Saves.dll .build/saves quest > "$said" 2>&1 || { cat "$said"; exit 1; }
 quiet --import || { cat "$said"; exit 1; }
 quiet -- --try; ended=$?

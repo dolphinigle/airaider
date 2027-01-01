@@ -46,6 +46,12 @@ internal sealed partial class Hand : Control
     /// <summary>Whom it holds.</summary>
     public PersonView? Holds => _doing is Doing.Holding ? _who : null;
 
+    /// <summary>Nobody is in it, and whoever was has landed.</summary>
+    internal bool IsEmpty => _doing == Doing.Nothing;
+
+    /// <summary>They hang where the pointer is and no longer swing after it.</summary>
+    internal bool HasFollowed => _swing.At.DistanceTo(_pointer - new Vector2(0, ReachesUp)) < 4;
+
     /// <summary>What the place under them says.</summary>
     internal PlaceSays? Says => _says;
 

@@ -41,7 +41,7 @@ internal sealed partial class UseRow : UseCard
     {
         Color ink = IsToCome ? Colours.Faint : Colours.Ink;
         Put(new Icon(kit, use.Item is { } item ? "battle-items/" + item : Signs.Of(use.Where), null) { IsGrey = IsToCome }, new(6, 4, size.Y - 8, size.Y - 8));
-        float from = size.Y + 6, right = size.X - 10 - State;
+        float from = size.Y + 6, right = size.X - 10 - (use.State == UseState.On ? 0 : State);
         if (Gives(use) is var (sign, number, says))
         {
             float words = Words.WidthOf(kit.Book.Say(says), TextSize.Small, Weight.Plain) + 4, digits = Words.WidthOf(number, TextSize.Plain, Weight.Heavy) + 4;

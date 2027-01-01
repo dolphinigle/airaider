@@ -1,3 +1,4 @@
+using System.Diagnostics;
 using Godot;
 using Misfits.Core;
 using Misfits.Fort;
@@ -48,7 +49,7 @@ internal sealed partial class KitTrial(Node on, KitTools kit, OpenThings open)
     /// <summary>A company is founded, plays some weeks with the board, is left, and is there again as it was.</summary>
     private async Task AGame()
     {
-        const int Weeks = 3, Longest = 1200;
+        const int Weeks = 3;
         string folder = Path.Combine(Path.GetTempPath(), "misfits-kit-game");
         if (Directory.Exists(folder)) Directory.Delete(folder, recursive: true);
         (Control ground, OpenGame game) = await Opened(folder);
@@ -60,7 +61,7 @@ internal sealed partial class KitTrial(Node on, KitTools kit, OpenThings open)
         for (int week = 1; week <= Weeks; week++)
         {
             await Click(Middle(board));
-            for (int frame = 0; frame < Longest && game.Week == week; frame++) await on.ToSignal(on.GetTree(), SceneTree.SignalName.ProcessFrame);
+            await Until(() => game.Week > week);
             Must(game.Week == week + 1, "the board ends the week", game.Week);
         }
         Close();
@@ -105,27 +106,31 @@ internal sealed partial class KitTrial(Node on, KitTools kit, OpenThings open)
         Vector2 Of(Id<Unit> unit) => page.Stage.PlaceOf(unit) is var (feet, centimetre) ? feet - new Vector2(0, 80 * centimetre) : default;
 
         await Drag(Of(who), In(room));
+        await Until(() => page.Hand!.HasFollowed);
         Must(page.Hand!.Says is { Does: not null } says && Equals(says.Place, yard), "the work yard takes them", page.Hand.Says);
         Must(page.Jobs.Visible && !page.Stage.HasPeople, "while somebody is held the Jobs layer is there");
         await Hold(In(room), false);
-        await Settle(90);
+        await Until(() => now.PersonView(who).Place == yard && page.Stage.HasPeople && page.Hand.IsEmpty);
         Must(now.PersonView(who).Place == yard, "let go over a room they work there", now.PersonView(who).Place);
         Must(!page.Jobs.Visible && page.Stage.HasPeople && page.Hand.Holds is null, "then the fort is as it was");
 
         await Drag(Of(who), In(gate));
+        await Until(() => page.Hand.HasFollowed);
         Must(page.Hand.Says?.Welcome == Welcome.Refused, "the gate has no job for them", page.Hand.Says);
         await Hold(In(gate), false);
-        await Settle(60);
+        await Until(() => page.Hand.IsEmpty);
         Must(now.PersonView(who).Place == yard, "refused they go back", now.PersonView(who).Place);
 
         await Click(Of(who));
         Must(page.Hand.Holds?.Unit == who, "a press picks up as well", page.Hand.Holds);
         await Key(Godot.Key.Escape);
-        await Settle(60);
+        await Until(() => page.Hand.IsEmpty);
         Must(page.Hand.Holds is null && open.IsGroundOnTop && now.PersonView(who).Place == yard, "Escape puts them back and opens nothing");
         await Click(Of(who));
+        await Point(page.Tray.Row.GetCenter());
+        await Until(() => page.Hand.HasFollowed);
         await Click(page.Tray.Row.GetCenter());
-        await Settle(90);
+        await Until(() => now.PersonView(who).Place is null && page.Hand.IsEmpty);
         Must(now.PersonView(who).Place is null, "put down on the row of cards they have no job", now.PersonView(who).Place);
     }
 
@@ -234,34 +239,50 @@ internal sealed partial class KitTrial(Node on, KitTools kit, OpenThings open)
         Saves folder = SomeSaves.Written();
         SaveBoxes boxes = new(kit, open, folder, save => loaded = save, TimeProvider.System);
         boxes.OpenSave("The Iron Larks", name => written = name);
-        await Settle();
+        await Until(() => Deeds().Count > 0);
         await Type("Snow");
         await Key(Godot.Key.Enter);
+        await Until(() => written == "Snow" && open.IsGroundOnTop);
         Must(written == "Snow" && open.IsGroundOnTop, "a new name is written at once", written);
 
         boxes.OpenSave("The Iron Larks", name => written = name);
+        await Until(() => Deeds().Count > 0);
         await Settle();
         await Type("Before the dragon");
+        int deeds = Deeds().Count;
         await Key(Godot.Key.Enter);
+        await Until(() => Deeds().Count > deeds);
         Must(written == "Snow", "over an old one it asks first", written);
+        await Settle();
         await Click(Middle(Deeds()[^1]));
+        await Until(() => written == "Before the dragon" && open.IsGroundOnTop);
         Must(written == "Before the dragon" && open.IsGroundOnTop, "then it writes over it", written);
 
         boxes.OpenLoad(isInGame: true);
+        await Until(() => Deeds().Count > 0);
         await Settle();
+        deeds = Deeds().Count;
         await Click(Middle(Deeds()[0]));
+        await Until(() => Deeds().Count > deeds);
         Must(loaded is null, "in a game, Load asks first");
+        await Settle();
         await Click(Middle(Deeds()[^1]));
+        await Until(() => loaded is not null);
         Must(loaded?.About?.Week == 14, "then it loads the newest", loaded);
         open.CloseAll();
 
         int before = folder.All().Count;
         boxes.OpenLoad(isInGame: false);
+        SignButton? Bin() => All<SignButton>().FirstOrDefault(button => button.GetParent() is HBoxContainer && button.MouseFilter == Control.MouseFilterEnum.Stop);
+        await Until(() => Bin() is not null);
         await Settle();
-        SignButton bin = All<SignButton>().First(button => button.GetParent() is HBoxContainer && button.MouseFilter == Control.MouseFilterEnum.Stop);
-        await Click(Middle(bin));
+        deeds = Deeds().Count;
+        await Click(Middle(Bin()!));
+        await Until(() => Deeds().Count > deeds);
         Must(folder.All().Count == before, "Delete asks first");
+        await Settle();
         await Click(Middle(Deeds()[^1]));
+        await Until(() => folder.All().Count == before - 1);
         Must(folder.All().Count == before - 1, "then it deletes one", folder.All().Count);
         open.CloseAll();
     }
@@ -289,9 +310,18 @@ internal sealed partial class KitTrial(Node on, KitTools kit, OpenThings open)
     private List<WordButton> Deeds() => All<WordButton>();
     private static Vector2 Middle(Control of) => of.GetGlobalRect().GetCenter();
 
+    // So many pictures and the time they take at sixty a second: what moves goes by the clock, what is laid out by the picture.
     private async Task Settle(int frames = 4)
     {
-        for (int frame = 0; frame < frames; frame++) await on.ToSignal(on.GetTree(), SceneTree.SignalName.ProcessFrame);
+        Stopwatch clock = Stopwatch.StartNew();
+        for (int frame = 0; frame < frames || clock.Elapsed.TotalSeconds < frames / 60f; frame++) await on.ToSignal(on.GetTree(), SceneTree.SignalName.ProcessFrame);
+    }
+
+    /// <summary>Waits for what comes from the disk, from another thread or at the end of a flight, however busy the PC is. Whether it came is for <see cref="Must"/> to say.</summary>
+    private async Task Until(Func<bool> isSo)
+    {
+        const double Longest = 15;
+        for (Stopwatch clock = Stopwatch.StartNew(); !isSo() && clock.Elapsed.TotalSeconds < Longest;) await Settle(1);
     }
 
     private async Task Point(Vector2 at) => await Push(new InputEventMouseMotion { Position = at, GlobalPosition = at });
