@@ -29,6 +29,8 @@ One page, each banner played on its button over the same stage (`airaider-data/c
 
 **The designer: "by mock i mean codex mock" (D-1103 point 4340).** So the six are painted as whole screens (`prompts/screens/`, `raw/pics/screens/`; the accepted pictures of each scene attached, `refs/`), looked at by Haiku (`look.py`). Page: https://claude.ai/artifact/8ZfshrEpMtpJJoWmj8UxFQ, source `airaider-data/quest-banners-page/`. The boss's ribbon sloped at first (`boss-sloping.png`) and is painted again.
 
+**Two more styles.** The designer on the painted cloth: "this style really conflicts with our style of the gmae"; they asked for "our ui / newspaper esque aka woodcut" and "one more style which is the sprite style", "so i can compare which one better". `styles.py` writes both prompts of each moment; every picture is an edit of the cloth one, so only the banner differs. `wood/`: cream paper, dark ink, a colour woodcut round the words (attached: woodcuts.md's vivid sample and "Smithy built!"). `sprite/`: the sprites' own rendering words, chunky shapes, thick outlines. Haiku: all words right, no face covered, 7 to 9 of 10 each; the Blood Moon on paper and the fog ribbon may slope a little.
+
 ## Next
 
-1. The designer's word on the page. 2. Then the accepted pictures into concept-art.md, the pieces cut from them (the two sheets here where they fit) into `assets/v6/quest-ui`, the table above as timing to folder 3.
+1. The designer picks a style on the page (it also opens from the disk). 2. Then the accepted pictures into concept-art.md, the pieces drawn in that style into `assets/v6/quest-ui`, the table above as timing to folder 3; the red cloth ribbon of "Quest Complete" (accepted, 3045) and folder 3's ribbons follow the same style.
