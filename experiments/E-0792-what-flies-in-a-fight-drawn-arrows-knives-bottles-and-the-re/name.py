@@ -1,4 +1,4 @@
-"""E-0792: both sheets, three rows of four, to cut/<word>.webp: what belongs to one cell is one picture (five coins are one)."""
+"""E-0792: both sheets, three rows of four, to raw/cut/<word>.webp: what belongs to one cell is one picture (five coins are one)."""
 import json, numpy as np; from PIL import Image; from scipy import ndimage
 for sheet, words in zip('ab', json.load(open('words.json'))):
     P = np.asarray(Image.open(f'raw/pics/{sheet}.png').convert('RGB')).astype(float); H, W = P.shape[:2]; pink = np.minimum(P[..., 0], P[..., 2]) - P[..., 1]
@@ -9,4 +9,4 @@ for sheet, words in zip('ab', json.load(open('words.json'))):
     cell = np.array([-1] + [int(y * 3 // H) * 4 + int(x * 4 // W) if size[i + 1] > 60 else -1 for i, (y, x) in enumerate(mid)]); where = cell[m]
     where = np.where(a > 0, np.where(m > 0, where, ndimage.grey_dilation(where, size=5)), -1)
     for i, w in enumerate(words):
-        q = np.dstack([P, a * 255]).astype('u1'); q[where != i] = 0; im = Image.fromarray(q); im = im.crop(im.getchannel('A').getbbox()); im.save(f'cut/{w}.webp', lossless=True, exact=True); print(w, im.size, end='  ')
+        q = np.dstack([P, a * 255]).astype('u1'); q[where != i] = 0; im = Image.fromarray(q); im = im.crop(im.getchannel('A').getbbox()); im.save(f'raw/cut/{w}.webp', lossless=True, exact=True); print(w, im.size, end='  ')
