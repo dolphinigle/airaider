@@ -74,7 +74,7 @@ internal sealed partial class Bars : Node2D
         Vector2 above = _stage[who].Above;
         // All on one line as far as heads allow it, and each where they belong, also while they are with somebody else to strike them.
         float line = _vitals.All.Keys.Where(one => !_bosses.Contains(one)).Min(one => _stage[one].Above.Y);
-        Rect2 health = new(_stage[who].Home.X - wide / 2, Math.Max(Highest, Math.Max(line, above.Y - MostOver) - Over - High - Gap - GoldHigh), wide, High);
+        Rect2 health = new(_stage[who].Home.X + _stage[who].Ahead - wide / 2, Math.Max(Highest, Math.Max(line, above.Y - MostOver) - Over - High - Gap - GoldHigh), wide, High);
         _rod.Draw(this, health);
         float shield = vital.Shielded, hp = vital.Share, blue = Math.Min(hp, 1 - shield);
         Rod.Fill(this, health, hp, _lit[who].From, Lost);

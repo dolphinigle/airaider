@@ -177,7 +177,11 @@ internal sealed partial class QuestPlayer(PlayTools tools, Func<Key<Skill>, Line
     {
         string[] sheets = [.. Course.SheetsOf(next)];
         Tables tables = tools.Kit.Tables;
-        Task.Run(() => { foreach (string sheet in sheets) Sheet.Of(tables, sheet); });
+        Task.Run(() =>
+        {
+            Shadow.Edges(tables);
+            foreach (string sheet in sheets) Sheet.Of(tables, sheet);
+        });
         return tools.Kit.Pictures.Fetch(Course.PicturesOf(next, tools), _tools.Sharpness);
     }
 

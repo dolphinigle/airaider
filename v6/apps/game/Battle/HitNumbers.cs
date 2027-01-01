@@ -84,7 +84,7 @@ internal sealed partial class HitNumbers(KitTools kit, BattleStage stage) : Node
         Actor one = stage[who];
         // Beside the one before it, if that is still there.
         int there = _all.Count(other => Math.Abs(other.At.X - one.Position.X) < 120 && other.Age < .5);
-        Vector2 at = one.PointOf("chest") - new Vector2(0, 70 * OfPage + there * Plain * .8f);
+        Vector2 at = one.PointOf(one.IsHuge ? "head" : "chest") - new Vector2(0, 70 * OfPage + there * Plain * .8f);
         _all.Add(new(text, new(at.X + (who.Side == Side.Squad ? -1 : 1) * 24, Math.Max(at.Y, 330)), size * OfPage * .78f, rim, word, match));
     }
 

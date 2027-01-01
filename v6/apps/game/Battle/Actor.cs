@@ -11,6 +11,8 @@ namespace Misfits.Game.Battle;
 internal sealed partial class Actor : Node2D
 {
     private const float Around = .06f;
+    /// <summary>A head farther beside the feet than this has its bars over it, not over the feet: half a bar.</summary>
+    private const float FarAhead = 85;
     // Whoever speaks moves a little with every word: so many times a second, and so much higher and narrower.
     private const float Words = 2.6f, WithEach = .016f;
     /// <summary>In the middle of a blow or a step nobody breathes.</summary>
@@ -21,8 +23,9 @@ internal sealed partial class Actor : Node2D
     private readonly ShaderMaterial _look = new() { Shader = Shader_ };
     private readonly Body _body;
     private readonly Picture _picture;
+    private readonly Shadow _shadow;
     private readonly long _number;
-    private readonly float _high;
+    private readonly float _high, _ahead;
     private readonly Bending _bending;
     private readonly Mover _mover;
     private Pose _pose = null!;
@@ -41,7 +44,9 @@ internal sealed partial class Actor : Node2D
         _high = (FeetOf("idle").Y - Math.Max(0, Marks.Point("idle", "crown")?.Y ?? 0)) * PerPoint;
         float feet = FeetOf("idle").X, whole = Marks.Poses["idle"].Size[0];
         (Wide, Leftmost) = (whole * PerPoint, (looksLeft ? feet - whole : -feet) * PerPoint);
-        AddChild(new Shade { Wide = 46 * centimetre });
+        float ahead = Marks.Point("idle", "crown") is { } crown ? From(Vector2.Zero, "idle", crown).X : 0;
+        _ahead = Math.Abs(ahead) > FarAhead ? ahead : 0;
+        AddChild(_shadow = Shadow.Of(kit.Tables, sheet, centimetre, share => From(Vector2.Zero, "idle", share * Marks.In("idle", [1, 1]))));
         AddChild(Surround = new() { Body = new(Wide * .8f, _high) });
         AddChild(_body = new(_picture) { Material = _look, TextureFilter = TextureFilterEnum.LinearWithMipmaps });
         AddChild(Aura);
@@ -97,11 +102,14 @@ internal sealed partial class Actor : Node2D
     /// <summary>How wide they are at rest, with what they hold, and where that begins beside their feet.</summary>
     public float Wide { get; }
     public float Leftmost { get; }
+    /// <summary>It fills the foes' half and more: it stands nearer to us than the rest, and may run off the stage (D-1103 point 4356).</summary>
+    public bool IsHuge => Wide > 800;
 
     /// <summary>How far they can be pushed aside in this pose before some of it leaves the stage.</summary>
     public float Within(float push, string pose)
     {
         const float Rim = 14;
+        if (IsHuge) return push;
         float feet = FeetOf(pose).X, whole = Marks.Poses[pose].Size[0], left = Home.X + (LooksLeft ? feet - whole : -feet) * PerPoint, right = left + whole * PerPoint;
         float least = Math.Min(0, Rim - left), most = Math.Max(0, BattleStage.Wide - Rim - right);
         // Who is too wide for where they stand in this pose is drawn in, whether or not they are pushed.
@@ -117,14 +125,16 @@ internal sealed partial class Actor : Node2D
         return (marks.Poses["idle"].Low * marks.Poses["idle"].Size[1] - Math.Max(0, marks.Point("idle", "crown")?.Y ?? 0)) / new Figures(tables).OnSheet(sheet, "idle").PerCentimetre;
     }
 
-    /// <summary>Just over their head as they stand at rest: there their bars are, whatever they do.</summary>
-    public Vector2 Above => Position + _body.Position - new Vector2(0, _high);
+    /// <summary>Just over their head as they stand at rest: there their bars are, whatever they do. A beast carries its head far before its feet.</summary>
+    public Vector2 Above => Position + _body.Position + new Vector2(_ahead, -_high);
+    /// <summary>So far beside their home their bars stand.</summary>
+    public float Ahead => _ahead;
 
     public float White { set => _look.SetShaderParameter("white", value); }
     public Color Tint { set => _look.SetShaderParameter("tint", value); }
     /// <summary>Leaning back, in radians; and where the picture is beside where they stand.</summary>
     public float Lean { set => _body.Rotation = value; }
-    public Vector2 Off { set => (_body.Position, Aura.Position) = (value, value); }
+    public Vector2 Off { set => (_body.Position, Aura.Position, _shadow.Position) = (value, value, new(value.X, 0)); }
 
     public void Take(string pose)
     {
@@ -205,13 +215,5 @@ internal sealed partial class Actor : Node2D
         {
             if (picture.Texture is { } open) Bending.Draw(this, open, new(Area.Position - Feet, Area.Size), Pose);
         }
-    }
-
-    /// <summary>The shadow under their feet.</summary>
-    private sealed partial class Shade : Node2D
-    {
-        private static readonly GradientTexture2D Soft = new() { Width = 64, Height = 64, Fill = GradientTexture2D.FillEnum.Radial, FillFrom = new(.5f, .5f), FillTo = new(1, .5f), Gradient = new() { Colors = [new(.06f, .03f, .08f, .62f), new(.06f, .03f, .08f, 0)], Offsets = [.2f, 1] } };
-        public float Wide { get; init; }
-        public override void _Draw() => DrawTextureRect(Soft, new(-Wide, -Wide * .17f, Wide * 2, Wide * .34f), false);
     }
 }

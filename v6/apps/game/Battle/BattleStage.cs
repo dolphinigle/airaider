@@ -46,6 +46,8 @@ internal sealed partial class BattleStage : Control
     public const float Wide = 1920, High = 1080, Floor = 815, Centimetre = 2.45f;
     /// <summary>A painted room has its floor line here, as a share of its height.</summary>
     private const float RoomFloor = .93f, Edge = 56, Between = 110, Highest = 640;
+    /// <summary>A huge one stands so much nearer to us, and its foremost claw so far before the others' (D-1103 point 4356).</summary>
+    private const float Nearer = 30, ForwardMost = 85;
 
     private readonly Picture _room;
     private readonly float _floor;
@@ -62,10 +64,10 @@ internal sealed partial class BattleStage : Control
     {
         stands ??= Standing.InAFight;
         _floor = stands.Floor;
-        float high = High * stands.Room;
-        Rect2 lies = new(Wide / 2 - high, _floor - RoomFloor * high, high * 2, high);
         (ClipContents, Size) = (true, new(Wide, High));
-        _room = kit.Pictures.Show(place.Picture, high * 2 / 1774 * sharpness);
+        _room = kit.Pictures.Show(place.Picture, sharpness);
+        Rect2 lies = Lies(_room.Size, stands);
+        _room.Drawn = lies.Size.Y / _room.Size.Y * sharpness;
         if (behind is not null) _all.AddChild(behind);
         _all.AddChild(new Backdrop(_room, lies));
         foreach (Node part in new Node[] { _inRoom, _people, _air }) _all.AddChild(part);
@@ -89,12 +91,25 @@ internal sealed partial class BattleStage : Control
         }
     }
 
+    /// <summary>Where the painted room is: as wide as it was painted for its height, and never so narrow that a side of the stage stays empty.</summary>
+    public static Rect2 Lies(Vector2 picture, Standing stands)
+    {
+        float high = Math.Max(High * stands.Room, Wide * picture.Y / picture.X), wide = high * picture.X / picture.Y;
+        return new((Wide - wide) / 2, stands.Floor - RoomFloor * high, wide, high);
+    }
+
     /// <summary>They fill their half: each has as much of it as they are wide, and the rest is shared out evenly. Who stands in front is next to the middle.</summary>
     private void LineUp(Side side, int count, float from, float to)
     {
         if (count == 0) return;
         Actor[] line = [.. Enumerable.Range(0, count).Select(number => _actors[new(side, number)])];
         float free = (to - from - line.Sum(one => one.Wide)) / count, at = from, between = 0;
+        // One alone that is wider than the foes' half comes nearer to the squad, and runs off the stage with its tail.
+        if (free < 0 && count == 1 && line[0].IsHuge)
+        {
+            Stand(line[0], Math.Max(from - ForwardMost, from + free / 2) - line[0].Leftmost);
+            return;
+        }
         // Too wide for their half: then they stand before each other, but nobody over its edge.
         if (free < 0) (free, between) = (0, count > 1 ? free * count / (count - 1) : 0);
         foreach (Actor one in side == Side.Squad ? line.Reverse() : line)
@@ -114,7 +129,7 @@ internal sealed partial class BattleStage : Control
         foreach (Who who in but) _people.MoveChild(_actors[who], -1);
     }
 
-    private void Stand(Actor one, float at) => one.Home = one.Position = new(at, _floor);
+    private void Stand(Actor one, float at) => one.Home = one.Position = new(at, _floor + (one.IsHuge ? Nearer : 0));
 
     public CritLines Lines { get; } = new();
     public EffectPlayer Air => _air;
