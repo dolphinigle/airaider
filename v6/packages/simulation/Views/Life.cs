@@ -70,12 +70,13 @@ public static class Life
 
         public Seq<(Spot, Seq<ResidentView>)> All()
         {
+            // They are idle too: placed first, nobody takes them for the gate.
+            foreach (Guest guest in reading.OnVacation()) Put(HolidayRoom, guest.Unit, Doing.Relaxes, PlacesInARoom);
             Lessons();
             GuardTheGate();
             Seq<(Key<BuildingKind> Building, Id<Unit> Unit)> spare = Workers();
             foreach (Id<Unit> patient in reading.Company().Where(reading.IsPatient)) Put(Infirmary, patient, Doing.Rests, Patients);
             foreach (Id<Unit> lent in reading.Mercs().Where(unit => reading.WhyAway(unit) == DutyKind.OnLoan)) Put(Contracts, lent, Doing.Waits, OnLoan);
-            foreach (Guest guest in reading.OnVacation()) Put(HolidayRoom, guest.Unit, Doing.Relaxes, PlacesInARoom);
             foreach (Standing standing in new[] { Standing.Merc, Standing.Thrall }) OffDuty(standing);
             foreach (Id<Unit> trained in reading.Captives().Where(reading.IsTrained)) Put(School, trained, Doing.Waits, ForSale);
             foreach (Id<Unit> captive in reading.Captives()) Put(Prison, captive, Doing.Rests, InBeds);

@@ -35,6 +35,7 @@ internal sealed class FortMoves(KitTools kit, FortPage page, FortStage stage, Un
     private bool _goesToRow;
 
     public Rect2 Free => page.FreeForWords;
+    public CardSide? ShowsCard => CardSide.Right;
 
     public PersonView? PersonAt(Vector2 at)
     {

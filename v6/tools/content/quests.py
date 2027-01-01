@@ -117,7 +117,7 @@ def the_talk():
             ('criticalKill', 3, 'perfect-hit-felled'), ('critical', 2, 'perfect-hit'), ('felledMany', 3, 'b-felled-one-after-another'), ('woreDown', 2, 'worn-down-at-last'),
             ('tookHugeBlow', 1, 'i-took-a-huge-blow'), ('tookCritical', 2, 'enemys-perfect-hit'), ('barelyStands', 6, 'barely-standing'))],  # v5 quest/moments.ts WEIGHT
         'envoys': {country: f'envoy/{ENVOYS.get(country, country)}' for country in FACTIONS.values()},
-        'leaving': of('out', shout='shout', answer='answering-the-first-one', plain='plain-job', strangeTime='strange-time-to-go', fortAttacked='fort-is-attacked', toughFoes='enemies-are-very-tough',
+        'leaving': of('out', shout='shout', plain='plain-job', strangeTime='strange-time-to-go', fortAttacked='fort-is-attacked', toughFoes='enemies-are-very-tough',
                       couldBeHurt='could-get-rough', likelyHurt='somebody-will-likely-get-hurt', surelyHurt='somebody-will-surely-get-hurt', wantsMySkill='client-wants-my-skill', wantsAnotherSkill='client-wants-a-skill-i-lack',
                       wantsMyPeople='client-wants-my-people', wantsOthers='client-wants-other-people', noFighter='i-am-no-fighter', packed='i-packed-something', wrongPlace='standing-in-the-wrong-place', suitsMe='suits-me', worriesMe='worries-me')
                    | {'byDifficulty': of('out', hard='hard-quest', nightmare='nightmare-quest'), 'strange': ['blood-moon', 'dread-fog', 'land-in-danger']},

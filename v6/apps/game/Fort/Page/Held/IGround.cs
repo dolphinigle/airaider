@@ -10,11 +10,16 @@ namespace Misfits.Game.Fort.Page.Held;
 /// <param name="Centimetre">How long one is there.</param>
 public readonly record struct Whereabouts(Vector2 At, float Centimetre, bool IsCard);
 
+public enum CardSide { Left, Right }
+
 /// <summary>A page on which people can be picked up and put down (concept-art.md, "Dragging a unit"). The <see cref="Hand"/> does the holding.</summary>
 public interface IGround
 {
     /// <summary>What a note or a bubble must not leave.</summary>
     Rect2 Free { get; }
+
+    /// <summary>In which upper corner the card of whoever is held lies at first. None: the page itself shows who they are.</summary>
+    CardSide? ShowsCard { get; }
 
     /// <summary>Who can be picked up at this point.</summary>
     PersonView? PersonAt(Vector2 at);

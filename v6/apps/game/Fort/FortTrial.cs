@@ -16,14 +16,14 @@ using Misfits.Week;
 
 namespace Misfits.Game.Fort;
 
-/// <summary>The largest company's fort for the gallery: "fort", "fort-new" on a company's first day, and "fort-near", "fort-below", "fort-all", "fort-winter", "fort-taiga" on any land; "fort-jobs" the Jobs layer, "fort-toggles" the switches, each with "-room" and a room pressed, "fort-toggles-looks" every look of a switch, "fort-data" and "fort-data-gold" the data view; "fort-build" the Build layer (Build below); "fort-alljobs" the Jobs screen (AllJobs below); "fort-inside-smithy" a building (Inside below); "fort-goods", "fort-good-potion" (Goods below); "fort-held", "fort-refused", "fort-swap" with somebody in hand; with "-bare" the fort alone. After a colon the company (tools/saves), else "full".</summary>
+/// <summary>The largest company's fort for the gallery: "fort", "fort-new" on a company's first day, and "fort-near", "fort-below", "fort-all", "fort-winter" in any season, "fort-taiga" on any land; "fort-jobs" the Jobs layer, "fort-toggles" the switches, each with "-room" and a room pressed, "fort-toggles-looks" every look of a switch, "fort-data" and "fort-data-gold" the data view; "fort-build" the Build layer (Build below); "fort-alljobs" the Jobs screen (AllJobs below); "fort-inside-smithy" a building (Inside below); "fort-goods", "fort-good-potion" (Goods below); "fort-held", "fort-refused", "fort-swap" with somebody in hand; with "-bare" the fort alone. After a colon the company (tools/saves), else "full".</summary>
 internal static class FortTrial
 {
     public static Control Of(KitTools kit, string view, Action<Goes> goes)
     {
         Reading game = kit.Book.Game ?? (view.Contains("new") ? SomeCompany.New() : SomeCompany.Of(view.Split(':') is [_, var company] ? company : "full"));
         FortPageView shown = game.FortPageView(coming: null);
-        if (view.Contains("winter")) shown = shown with { Fort = shown.Fort with { Season = new("winter"), HasSnow = true } };
+        if (new[] { "spring", "summer", "autumn", "winter" }.FirstOrDefault(view.Contains) is { } season) shown = shown with { Fort = shown.Fort with { Season = new(season), HasSnow = season == "winter" } };
         if (LandTable.Of(kit.Tables).Lands.Keys.FirstOrDefault(land => view.Contains("-" + land)) is { } land) shown = shown with { Fort = shown.Fort with { Land = land } };
         if (view.Contains("looks")) shown = shown with { Toggles = Looks(shown.Toggles) };
         if (view.StartsWith("fort-alljobs", StringComparison.Ordinal)) return AllJobs(kit, game, shown, view, goes);
@@ -62,8 +62,17 @@ internal static class FortTrial
             if (view.Contains("all")) stage.ShowAll();
             if (view.Contains("near")) stage.LookAt(new(4000, -1100), .55f);
             if (view.Contains("below")) stage.LookAt(new(4000, 700), .4f);
+            if (view.Split("-at-") is [_, var at]) LookAsInTheMock(stage, [.. at.Split(':')[0].Replace("-bare", "", StringComparison.Ordinal).Split('_').Select(number => float.Parse(number, System.Globalization.CultureInfo.InvariantCulture))]);
         };
         return page;
+    }
+
+    /// <summary>"-at-100_50_2": the camera of the land's moving mock (E-0700): so far to the right, so far down, so near.</summary>
+    private static async void LookAsInTheMock(FortStage stage, float[] at)
+    {
+        while (stage.Layout is null || stage.Size.X <= 0) await stage.ToSignal(stage.GetTree(), SceneTree.SignalName.ProcessFrame);
+        float rest = stage.Size.X / LandPlace.PageWide, scale = at[2] * rest / LandPicture.Unit;
+        stage.LookAt(new(stage.Layout.GateAt + at[0] * LandPicture.Unit, LandPicture.DownAt(at[1], rest, scale, stage.Size)), scale);
     }
 
     /// <summary>The Jobs screen: "-wide" with the list over the whole page, "-picked" with a building that is told about, "-held" with somebody in hand.</summary>
@@ -82,7 +91,7 @@ internal static class FortTrial
         return page;
     }
 
-    /// <summary>A building from inside: "fort-inside-smithy", any building's key; "-upgrades" its other page, "-beds" the Dormitory's rooms, "-brush" with a good in hand, "-plate" with who gets the first good, "-who" with a place pressed, "-taught" with a lesson in every place.</summary>
+    /// <summary>A building from inside: "fort-inside-smithy", any building's key; "-upgrades" its other page, "-beds" the Dormitory's rooms, "-brush" with a good in hand, "-plate" with who gets the first good, "-who" with a place pressed, "-taught" with a lesson in every place, "-swap" with somebody idle in hand over a guest.</summary>
     private static InsidePage Inside(KitTools kit, Reading game, FortPageView shown, string view, Action<Goes> goes)
     {
         Key<BuildingKind> building = game.Buildings().Select(one => one.Kind).Where(kind => view.Contains("-" + kind.Name)).OrderByDescending(kind => kind.Name.Length).First();
@@ -101,9 +110,18 @@ internal static class FortTrial
             if (view.Contains("beds")) page.Open(InsidePage.Part.Beds);
             if (view.Contains("plate") && page.Sheet is NeedSheet need) need.Ask(page.View!.Need!.Plates[0]);
             if (view.Contains("brush") && page.Sheet is TilesSheet tiles) tiles.Take(0);
+            if (view.Contains("swap")) await HoldOverAGuest(page);
             if (view.Contains("who")) page.Ask(page.View!.Seats.First());
         };
         return page;
+    }
+
+    private static async Task HoldOverAGuest(InsidePage page)
+    {
+        (PersonView held, PersonView guest) = (page.View!.Holiday!.Idle[0].Who, page.View.Holiday.Places[1].Guests[0].Who);
+        Control? Card() => page.Idlers.CardOf(held.Unit) is null ? null : (page.Sheet as HolidaySheet)?.CardOf(guest.Unit);
+        while (Card() is null) await page.ToSignal(page.GetTree(), SceneTree.SignalName.ProcessFrame);
+        page.Hand.Hold(held, Card()!.GetGlobalRect().GetCenter());
     }
 
     /// <summary>The Roster: "fort-roster" in cards, "-rows" in rows.</summary>

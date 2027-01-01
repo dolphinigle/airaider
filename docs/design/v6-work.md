@@ -102,10 +102,10 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 | 4.3 | *Done.* **Relations I:** meetings, opinion, status, love, break-up, kin, moods, `MayPair` | 4.1 | v5's shares of friends and couples over many games, but for the rules that changed; no forbidden pair in any of them |
 | 4.4 | *Done.* **Relations II:** Love Interest, Propose, marriage; pregnancy to return; what stands still while a friend is retired, `CloseTo` | 4.5 | **the worked family of Relations.md part 10, week by week,** with the events made up by the test: also when a parent leaves, when the queue is long, saved and loaded at every stage; the three tests of "A friend retires"; **two of one sex and the setting `SetChildren`** (Relations part 10; `RollChild` in `Units/Making/Children.cs` throws the gender evenly so far: two men a son, two women a daughter) |
 | 4.5a | **Screens:** teaching with converting, the lesson buildings, Obedience Classroom | 4.4 | beside their pictures (`converting-guide/`) |
-| 4.5b | **Screens:** captive list in cards and rows, newest first; Prison, the Control buildings, the thralls' need buildings, Terror; a thrall's and a captive's page, recovering | after 4.5a | the same |
+| 4.5b *All but Terror and the page of a thrall and a captive: after 3.18* | **Screens:** captive list in cards and rows, newest first; Prison, the Control buildings, the thralls' need buildings, Terror; a thrall's and a captive's page, recovering | after 4.5a | the same |
 | 4.5c | **Screens:** who likes whom, the courting buttons | after 4.4 | the look of their neighbours |
 | 4.6 | *Done.* **Retirement:** retire, take back, rehire, cut contact, the written epilogue (its converter brings homes, jobs, titles and all 158,719 texts of the letters), the request to the AI | after 4.4: Relations keeps the pairs | **Dagg's whole life of Retirement.md part 10,** saved and loaded at each stage; the weeks before and after are the same for everybody else |
-| 4.7 | **Screen:** the Holiday Room | 4.5a | beside `holiday-guide/` |
+| 4.7 *Done.* | **Screen:** the Holiday Room | 4.5a | beside `holiday-guide/` |
 | S2 | Server: all texts (part 7, C) | | samples to the designer |
 
 ## 5. Step 5: quests
@@ -159,6 +159,7 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 | 7.3 | **Options** (orientations, men or women in the pictures, the AI's switches, the rooms' shading: C27, C48), saves, credits, the help of an error report | an error made on purpose is played again from its report |
 | 7.4 | **Drawing and voices** (S5: part 7, D, E, F): Character whole, AI credit | a look drawn, kept, thrown away, saved; a voice too |
 | 7.5 | **Weather, seasons, night, ships and birds (C21); decorations on the screen, Decorate and a decoration's popup (C41); animations (C12)** | beside their notes; no lag |
+| 7.5b | **The panorama redesigned (4387, low priority):** coarse when one goes near a building, parallax, contrast with the fort, the line between the ground and the underground. What stands now: [land-and-sky.md](land-and-sky.md), "As built in v6" | the designer's design | accepted by the designer |
 | 7.6 | **Balance after play:** what the designer finds when they play; the pass itself is 6.13 (4243) | [balance.md](balance.md)'s own proofs |
 | 7.7 | **All content in:** what was still growing (converters run once more), every finished picture in its pack (C28), last words of the screens; `docs/v6-add-content.md` read once whole by somebody new | the check is green, no yellow without a reason |
 | 7.8 | **Older saves open; packs as Steam wants them** | a save of an older build; one changed picture sends under 5 MB |
@@ -166,6 +167,36 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 | 7.10 | **Testers play** | the designer says it is good |
 
 **The account at Steam is under way:** the designer handed in the papers on 30 December 2026; Steam's check may take until about the start of March 2027 (3858, [grand-plan.md](../grand-plan.md) "Opening the Steam account"). Nothing waits for it before 7.9.
+
+## 7b. The designer's points from playing 0.6.3, in one list
+
+**Done together once a whole week can be played in the app (4392);** the words stand in D-1103. A screen that is built anyway is built to these at once. A fault that stops somebody from playing is mended right away.
+
+| Point | What | State |
+|---|---|---|
+| 4358 | whoever is held shows their card | done |
+| 4359, 4375 | the "ting tung" at the fort goes (find out first which sound it is); every ambience brought to one loudness, all of it about 10 LU under the music, measured with a fort and a land playing | |
+| 4360, 4364, 4365, 4387 | the land as in the mock; its redesign is row 7.5b | done as far as it goes |
+| 4361 | a dark see-through ground under the row of cards, the goods bar's lighter: one shade for both, as in `screens/fort-1-busy` | |
+| 4362 | every skill and attribute in the sort menu, always, in every list and the row at the fort | |
+| 4363 | the splash on a sheet whole, 3:4, smaller where there is less height; captives and teaching too | |
+| 4366, 4370 | the new building's animation, then its popup with the tier picture | built, folder 3 |
+| 4367 | "Who works here?": the job's skill, level of cap, stars, in v5's order | |
+| 4368 | the order in which a room's places fill | folder 4 (`rooms.json`) |
+| 4369 | a right-click on anybody, everywhere, opens their page over what one was doing | with 3.18 |
+| 4371, 4372 | some buildings open at a Prestige tier | the table from folder 4 |
+| 4373 | the building tree: a drawn banner in place of the pole | the picture from folder 4 |
+| 4376 | a switch says what it is when one hovers it; no padlock on a locked one | |
+| 4377 | the idle sign on a small card, where the workplace's is | |
+| 4378 | the tabs flat, as E-0675 mock/play/farm.html; a frieze of its own for the workers' strip | the frieze from folder 4 |
+| 4379, 4380 | no "Empty a tile"; Auto only once it is bought; one more worker only at the free place | |
+| 4382, 4383 | the Upgrades sheet: each tier's row begins with its picture; a pressed upgrade opens large at the left | the mock and the words from folder 4; until then a plain question before it is bought |
+| 4384, 4389 | an empty place has a picture by the Gate's tier, above and below | the pictures from folder 4 (`fort/rooms/site-t1..6[-below]`) |
+| 4385 | in Build a room held down is dragged, a press opens the building (in place of 4374) | |
+| 4386 | the cut-off rope on the second floor's corridor | |
+| 4388 | the flag's pole and cloth drawn | the pictures from folder 4 |
+| 4390 | the quest screens as their concept pictures; a press on a quest opens its squad | folder 3, with 5.10 |
+| 4391 | one way back everywhere: the round cross at the top right; a test that every page has it | |
 
 ## 7a. Noted for later tasks
 

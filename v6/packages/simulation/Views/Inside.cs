@@ -6,6 +6,7 @@ using Misfits.Needs;
 using Misfits.Relics;
 using Misfits.Training;
 using Misfits.Units;
+using Misfits.Vacation;
 using Misfits.Week;
 using Misfits.Work;
 
@@ -30,6 +31,8 @@ public sealed record InsideView(Key<BuildingKind> Building, Line Name, Line Abou
     public ControlView? Control { get; init; }
     /// <summary>The captives held here. None: it has no pens.</summary>
     public CaptivesView? Pens { get; init; }
+    /// <summary>None: nobody goes on vacation here.</summary>
+    public HolidayView? Holiday { get; init; }
 }
 
 /// <param name="Without">Of those who should have one.</param>
@@ -62,6 +65,7 @@ public static class InsideShown
         {
             Control = Has<GivesControl>() ? reading.ControlView(building) : null,
             Pens = Has<HoldsCaptives>() ? reading.CaptivesView() : null,
+            Holiday = Has<GivesVacation>() ? reading.HolidayView() : null,
         };
 
         bool Has<T>() where T : Ability => reading.Def(building).Can.OfType<T>().Any();

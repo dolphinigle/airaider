@@ -8,10 +8,8 @@ public enum SaidWhen
 {
     /// <summary>To the envoy, who has just told them what it is about.</summary>
     ToEnvoy,
-    /// <summary>The one in front, as they go.</summary>
+    /// <summary>One of them, as they leave. Nobody answers.</summary>
     Shout,
-    /// <summary>One about the quest, another to them.</summary>
-    Leaving,
     BeforeRoom,
     AfterRoom,
     Home,
@@ -44,12 +42,12 @@ public static class Talks
     public static Seq<Spoken> SaidAt(this Talk talk, SaidWhen when, int? room = null) => talk.Lines.Where(line => line.When == when && line.Room == room).ToSeq();
 
     /// <summary>
-    /// Whoever knows more about this quest than Quests does says that as they leave, and another answers: it is for somebody's own people, or
-    /// against them. Told once the squad has left.
+    /// Whoever knows more about this quest than Quests does says that as they leave, instead of what was said: it is for somebody's own people,
+    /// or against them. Told once the squad has left.
     /// </summary>
     public static void HasSomethingToSay(this Change change, Id<Unit> unit, Key<Moment> moment) => change.Unseen(unseen =>
     {
-        if (unseen.Now.WalkNow() is { End: null } walk && walk.Has(unit)) Leaving.SpeakFirst(unseen, walk, unit, moment);
+        if (unseen.Now.WalkNow() is { End: null } walk && walk.Has(unit)) Leaving.SayInstead(unseen, walk, unit, moment);
     });
 
     internal static void Add(Registry to)

@@ -11,7 +11,7 @@ public sealed partial class FortLayout
     /// So far from the fort's middle one can look, to both sides: as wide as the accepted picture of the land with the fort in it (concept-art.md "The land round
     /// the fort"). The palisade runs on to there, so a fort never stands lost on empty ground (4288).
     /// </summary>
-    public const float LandEnd = 836 * LandPicture.Unit;
+    private const float LandEnd = LandPicture.Reaches * LandPicture.Unit;
     private const float PalisadeOver = 40;
 
     // What stands before the palisade: which, how far from the fort's wall, and whether it is mirrored.
@@ -89,9 +89,9 @@ public sealed partial class FortLayout
         // An open place beside the fort lies before the palisade, so that no gap is left there.
         List<int> walled = onGround.FindAll(column => _outline.HasWalls(column, 0)) is { Count: > 0 } some ? some : onGround;
         float from = walled[0] * Column, to = (walled[^1] + 1) * Column;
-        Palisade("pal-wide", from, -1, from - (Middle - LandEnd));
+        Palisade("pal-wide", from, -1, from - (GateAt - LandEnd));
         // The way into the yard.
-        Palisade("pal-gate", to, 1, Middle + LandEnd - to);
+        Palisade("pal-gate", to, 1, GateAt + LandEnd - to);
         foreach ((string name, float away, bool isFlipped) in OnTheLeft) Stand(name, left - away, isFlipped);
         foreach ((string name, float away, bool isFlipped) in OnTheRight) Stand(name, right + away, isFlipped);
 

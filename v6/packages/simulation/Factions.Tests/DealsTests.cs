@@ -193,9 +193,8 @@ public sealed class DealsTests
         _game.Must(new PickQuest(quest.Id));
         foreach (Id<Unit> unit in squad) _game.Must(new PutInSquad(unit, quest.Size));
         _game.Do(QuestsModule.SquadLeaves);
-        Seq<Spoken> said = _game.Now.TalkNow().SaidAt(SaidWhen.Leaving);
-        Assert.Equal((squad[people == "wolfkin" ? 0 : 1], says), (said[0].Remark.By, said[0].Remark.Moment.Name));
-        Assert.NotEqual(said[0].Remark.By, said[1].Remark.By);
+        Remark said = Assert.Single(_game.Now.TalkNow().SaidAt(SaidWhen.Shout)).Remark;
+        Assert.Equal((squad[people == "wolfkin" ? 0 : 1], says), (said.By, said.Moment.Name));
     }
 
     /// <summary>A merc of that people who does come from its faction.</summary>

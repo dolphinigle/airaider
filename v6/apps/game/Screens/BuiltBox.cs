@@ -16,7 +16,7 @@ internal static class BuiltBox
     /// <param name="picture">Its room as it stands now.</param>
     public static void Open(KitTools kit, OpenThings open, BuiltView built, string picture, Action looksInside)
     {
-        CarvedBox box = new(kit, Wide, new(CarvingFor(built.Building.Name), built.Tier - 1, 6), 26, 30);
+        CarvedBox box = new(kit, Wide, new($"carvings/buildings/{built.Building}", built.Tier - 1, 6), 26, 30);
         box.Inside.AddThemeConstantOverride("separation", 16);
         box.Inside.AddChild(new Words(kit, Line.Of("fort-page/built/title", ("building", built.Name)), TextSize.Title, Weight.Heavy) { Align = HorizontalAlignment.Center, GivesWay = true });
 
@@ -68,9 +68,6 @@ internal static class BuiltBox
         box.Inside.AddChild(answers);
         open.Open(box, Layer.Dialog, later);
     }
-
-    /// <summary>The strip of a building. Those of the Mail Room and the Holiday Room are still to be carved (v6-todo B61).</summary>
-    public static string CarvingFor(string building) => "carvings/buildings/" + building switch { "holiday-room" => "inn", "mail-room" => "contracts-office", _ => building };
 
     private static HBoxContainer Row(int between)
     {

@@ -4,7 +4,7 @@ using Misfits.Units;
 
 namespace Misfits.Quests;
 
-/// <summary>What is said as they leave: to the envoy, the shout, one about the quest and one to them.</summary>
+/// <summary>What is said as they leave: an answer to the envoy, and one line by one of them (point 4339).</summary>
 internal static class Leaving
 {
     public static void Tell(Change change, Walk walk)
@@ -15,27 +15,18 @@ internal static class Leaving
         Telling telling = new(now, dice, new(walk.Quest.Id, []));
         Seq<Id<Unit>> squad = walk.Squad.Select(walker => walker.Unit).ToSeq();
         if (walk.Quest.Client is { } client) telling.Say(SaidWhen.ToEnvoy, dice.Pick(squad.Where(unit => now.Unit(unit).Standing == Standing.Merc).ToSeq()), talk.Envoys[client.Country]);
-        telling.Say(SaidWhen.Shout, squad[0], talk.Leaving.Shout);
-        Id<Unit> first = dice.Pick(squad);
-        Key<Moment>[] about = [.. AboutIt(now, talk.Leaving, walk, first).Distinct()];
-        telling.Say(SaidWhen.Leaving, first, about.Length == 0 ? talk.Leaving.Plain : dice.Pick(about));
-        Answer(telling, talk, dice, squad, first);
+        Id<Unit> speaks = dice.Pick(squad);
+        Key<Moment>[] about = [.. AboutIt(now, talk.Leaving, walk, speaks).Distinct()];
+        telling.Say(SaidWhen.Shout, speaks, dice.Pick<Key<Moment>>([talk.Leaving.Shout, .. about.Length == 0 ? [talk.Leaving.Plain] : about]));
         change.Set(QuestState.Talk, telling.Told);
     }
 
-    public static void SpeakFirst(Change change, Walk walk, Id<Unit> unit, Key<Moment> moment)
+    public static void SayInstead(Change change, Walk walk, Id<Unit> unit, Key<Moment> moment)
     {
         Talk before = change.Now.TalkNow();
-        Dice dice = change.Dice("talk as they leave", walk.Quest.Id.Number, unit.Number);
-        Telling telling = new(change.Now, dice, before with { Lines = before.Lines.Where(line => line.When != SaidWhen.Leaving).ToSeq() });
-        telling.Say(SaidWhen.Leaving, unit, moment);
-        Answer(telling, change.Now.Telling(), dice, walk.Squad.Select(walker => walker.Unit).ToSeq(), unit);
+        Telling telling = new(change.Now, change.Dice("talk as they leave", walk.Quest.Id.Number, unit.Number), before with { Lines = before.Lines.Where(line => line.When != SaidWhen.Shout).ToSeq() });
+        telling.Say(SaidWhen.Shout, unit, moment);
         change.Set(QuestState.Talk, telling.Told);
-    }
-
-    private static void Answer(Telling telling, QuestTalk talk, Dice dice, Seq<Id<Unit>> squad, Id<Unit> first)
-    {
-        if (squad.Count > 1) telling.Say(SaidWhen.Leaving, dice.Pick(squad.Where(unit => unit != first).ToSeq()), talk.Leaving.Answer);
     }
 
     /// <summary>All that is worth a word about this quest or about them on it. Nothing: it is a plain job.</summary>
