@@ -42,6 +42,14 @@ internal sealed partial class OpenGame
         if (_pages is [.., QuestsPage page]) page.Pick(quest);
     }
 
+    /// <summary>From the Contracts Office to one of its side quests on the board.</summary>
+    private void ToSide(Id<Trade.SideQuest> quest)
+    {
+        _open.CloseTop();
+        Go(Goes.Quests);
+        if (_pages is [.., QuestsPage page]) page.OpenSide(quest);
+    }
+
     internal void Go(Goes to)
     {
         if (_game is not { } game) return;

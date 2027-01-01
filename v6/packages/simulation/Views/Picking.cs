@@ -37,6 +37,9 @@ public static class Picking
     /// <summary>Of everybody who could be taught something.</summary>
     public static readonly Seq<Seq<PersonFilter>> OfPupils = [[PersonFilter.Mercs, PersonFilter.Thralls, PersonFilter.Captives], [PersonFilter.Idle, PersonFilter.Away, PersonFilter.Hurt], Fighters];
 
+    /// <summary>Of the mercs who could go to a side quest, and of the captives somebody asks for.</summary>
+    public static readonly Seq<Seq<PersonFilter>> OfLent = [[PersonFilter.Idle, PersonFilter.Hurt]], OfWanted = [[PersonFilter.Trained, PersonFilter.Untrained]];
+
     private static Seq<PersonFilter> Fighters => [PersonFilter.Melee, PersonFilter.Ranged, PersonFilter.Magic, PersonFilter.Spirit];
 
     /// <summary>In the order they are shown; the newest first is the order in which the list comes. Who lacks the skill they are sorted by comes last.</summary>
