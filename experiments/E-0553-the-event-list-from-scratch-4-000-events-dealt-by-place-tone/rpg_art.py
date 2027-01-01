@@ -4,7 +4,7 @@ python3 rpg_art.py draw SET [LANES]   -> raw/gentle/pics/ID.png"""
 import glob, json, os, re, subprocess, sys
 from concurrent.futures import ThreadPoolExecutor
 import rest_art as R
-FIRST = 8204; PT, WORDS = (4322, 'the 4 pictures look ok') if not os.environ.get('PILOT') else {'1': (4325, 'pilot some images pls'), '2': (4328, 'create one piecture from ALL of thoese'), '3': (4329, 'pls add a 3* event')}[os.environ['PILOT']]
+FIRST = 8204; PT, WORDS = (4322, 'the 4 pictures look ok') if not os.environ.get('PILOT') else {'1': (4325, 'pilot some images pls'), '2': (4328, 'create one piecture from ALL of thoese'), '3': (4329, 'pls add a 3* event'), '4': (4330, 'some of them are stil missing sample images')}[os.environ['PILOT']]
 EV = [{'id': f'e{FIRST + n}', 'kind': 'drawn', 'cat': 'Classic adventures', 'row': 'One of our company', 'thing': '', **json.loads(l)} for n, l in enumerate(list(open('table/rpg/written.jsonl')) + list(open('table/rpg/written2.jsonl')) + list(open('table/rpg/written3.jsonl')))]
 R.ALL = R.ALL + EV; R.E.update({e['id']: R.free(e) for e in EV})
 NOTE = ". A classic of role-playing games, light, warm and a little sexy, safe for work. Our own people are the picture: grown, very attractive adults of popular peoples with hot bodies, seen from head to knee at least. Who is bare-chested or in underclothes is so because the story says it, and everything that must be covered is covered by opaque cloth. Simple poses: every person has their own two arms free of the others'"
@@ -33,6 +33,7 @@ For each card: two to four plain sentences, 35 to 75 words. Say what {A} (and {B
 - Hot where the story is: the clothes that the story takes off are off, and what must be covered is covered by opaque cloth, a towel, a prop or the view from behind (a man or a woman whose back is a map lies face down with a sheet over the hips). Safe for work. Dreams of an incubus or succubus: a handsome winged adult sits on the edge of the bed and smiles at the blushing sleeper under the blanket.
 - An injury: the moment of the accident, startled, no blood and no wound.
 - No writing anywhere. All are grown adults.
+- Somebody who is being caught never smiles. A dead or cooked dragon or lizard shows no head.
 - The four versions of one event: the same story, each another moment or view of it, so that the pictures differ.
 Answer only with JSON lines: {"id": "...", "moment": "...", "keep": N}, where N is how many of the story's first sentences the picture needs (usually up to the one that tells the moment; leave off what came after and what it paid).
 The cards:
