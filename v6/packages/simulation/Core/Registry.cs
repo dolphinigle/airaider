@@ -35,6 +35,7 @@ public sealed class Registry
 
     internal ImmutableArray<Part> Parts => [.. _parts.Values];
     internal List<Action<Change>> ClosersUp { get; } = [];
+    internal List<Action<Change, Fact>> HearersOfAll { get; } = [];
     internal List<Func<Reading, Stat, IEnumerable<Bonus>>> Givers { get; } = [];
     internal List<Func<Reading, Stat, Whom, IEnumerable<Bonus>>> GiversTo { get; } = [];
     /// <summary>Of these kinds somebody may bring something along.</summary>
@@ -81,6 +82,9 @@ public sealed class Registry
         if (!Knows(typeof(T))) throw new InvalidOperationException($"No module below tells the fact {typeof(T).Name}.");
         ListFor(_hearers, typeof(T)).Add((change, fact) => hear(change, (T)fact));
     }
+
+    /// <summary>Every fact of every kind, after all who wait for that one kind: for content that says itself which fact it waits for.</summary>
+    public void HearEvery(Action<Change, Fact> hear) => HearersOfAll.Add(hear);
 
     /// <summary>Once after every command and every step, when all facts are heard.</summary>
     public void CloseUp(Action<Change> run) => ClosersUp.Add(run);

@@ -9,6 +9,10 @@ public sealed record Closeness(Bond? Bond, Key<Tie>? Tie);
 
 public static class CloseOnes
 {
+    /// <summary>All that somebody close can be: friends and rivals aren't.</summary>
+    public static Seq<Closeness> EveryCloseness(this Reading reading) =>
+        [.. new[] { Bond.Married, Bond.Engaged, Bond.Lovers, Bond.BestFriends }.Select(bond => new Closeness(bond, Tie: null)), .. reading.Defs<Tie>().Select(tie => new Closeness(Bond: null, tie.Key))];
+
     /// <summary>Somebody goes or comes back: what they are to each who is close is told, before anything of it changes.</summary>
     internal static void Tell(Change change, Id<Unit> unit)
     {

@@ -36,6 +36,25 @@ public sealed class ChangeTests
     }
 
     [Fact]
+    public void WhoeverHearsEveryFactHearsEachOnceAndAfterThoseWhoWaitForItsKind()
+    {
+        Listener listener = new();
+        Game game = new(listener);
+        game.Must(new GiveJob(Game.Ann, Game.Kitchen));
+        listener.Heard.Clear();
+        Result result = game.Must(new Dismiss(Game.Ann));
+        Assert.Equal(result.Facts, listener.Heard.Select(one => one.Fact));
+        // Work has let go of her by then.
+        Assert.False(Assert.Single(listener.Heard, one => one.Fact is UnitLeft).HasJob);
+    }
+
+    private sealed class Listener : Module
+    {
+        public List<(Fact Fact, bool HasJob)> Heard { get; } = [];
+        public override void Add(Registry to) => to.HearEvery((change, fact) => Heard.Add((fact, change.Now.Row(WorkModule.Jobs, Game.Ann) is not null)));
+    }
+
+    [Fact]
     public void ANumberIsNeverGivenTwice()
     {
         _game.Must(new Dismiss(Game.Cid));

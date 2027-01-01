@@ -8,18 +8,31 @@ namespace Misfits.Records;
 public sealed class RecordsModule : Module
 {
     /// <summary>When everything of the old week has happened.</summary>
-    public static readonly Step CloseWeek = new("the week is written down", WhatTheyDid.CountYears);
+    public static readonly Step CloseWeek = new("the week is written down", change =>
+    {
+        WhatTheyDid.CountYears(change);
+        Awards.EndYear(change);
+    });
 
     public override void Add(Registry to)
     {
         to.Content<GoalFamily>("records/goal-families");
         to.Content<Goal>("records/goals");
-        to.Content<Award>("records/awards");
         to.Content<NewsKind>("records/news-kinds");
         to.Content<News>("records/news");
         to.Condition<NotYet>((_, _, _) => false);
         ContentRules.Add(to);
         AddMemories(to);
+        AddYear(to);
+    }
+
+    private static void AddYear(Registry to)
+    {
+        to.Content<Award>("records/awards");
+        to.Part(RecordState.ThisYear.Table);
+        to.Part(RecordState.Awards.Table);
+        to.Fact<YearOver>();
+        YearSums.Add(to);
     }
 
     private static void AddMemories(Registry to)

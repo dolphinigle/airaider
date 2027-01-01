@@ -42,7 +42,7 @@ It listens to everything and remembers what will be told: this week in the repor
 | `Quest` | place, squad, won or lost, most valuable, wounds, gold, prizes; or none |
 | `People` | for the small boxes: who was hurt, healed, reached a level, a star, learned (a lesson from which level to which), was lent out, became a thrall; what was sold; **who was held back by Morale:** the unit, the skill, the Morale needed (2155). **In one small line each, left out first when the page is full:** a newcomer who got tired of waiting, a lesson that waited, a treatment nobody could pay *(Claude's)* |
 
-**Table `Year`, by year and unit:** seven sums: damage dealt, damage taken, work done, skill checks passed, XP gained, wounds, gold from being lent out. *(Claude's)* Kept as sums; the awards are worked out from them.
+**Table `ThisYear`, by unit:** seven sums since the year began: damage dealt, damage taken, work done, skill checks passed, XP gained, wounds, gold from being lent out; and what they were when they last did something, so a thrall who was sold can still be the best thrall *(Claude's)*. **Table `Awards`, by year:** who got which, with how much. The sums are only kept for the year that runs: at its end they become awards and begin anew, so the save doesn't grow by them *(Claude's)*. The memory of an award stands in the week whose paper tells it, the next year's first.
 
 **Table `Tellings`, by kind of small news, and by kind of engraving (`large`, `advert`, `news`):** which were already used. All are used once before one comes again.
 
@@ -118,7 +118,7 @@ None.
 
 | Value | How |
 |---|---|
-| `YearPage(year)` | From `Weeks`, `History` and `Year` of that year: six numbers, the awards, each week's stories by stars, the boxes |
+| `YearPage(year)` | From `Weeks`, `History` and `Awards` of that year: six numbers, the awards, each week's stories by stars, the boxes |
 | `Awards(year)` | Part 10 |
 | `GoalsNow` | Unlocked, followed, each step done or not. A step is a **condition**; one that can be seen as things stand is worked out, and marked in `Steps` in Records' `CloseUp`, after the command or step that made it true: from then on it is done for good, also when the building is gone or a tier is lost. One that is a deed is marked when its fact is heard |
 | `Graph` | the last ten rows of `Weeks` (2157) |
@@ -135,7 +135,7 @@ None.
 
 None of them is a home step.
 
-**`CloseWeek` of a year's last week also clears out who has no link left** (4239: "only garbage collect things that really have no links"). It begins at everybody who is **here or retired** and at everything the player can still open, and follows the links; whoever left and is not reached is forgotten (Units' `Forget`), and with them the rows of `History` that name nobody else, and their sums in `Year`. **What is a link** *(the list is Claude's)*:
+**`CloseWeek` of a year's last week also clears out who has no link left** (4239: "only garbage collect things that really have no links"). It begins at everybody who is **here or retired** and at everything the player can still open, and follows the links; whoever left and is not reached is forgotten (Units' `Forget`), and with them the rows of `History` that name nobody else. **What is a link** *(the list is Claude's)*:
 
 - **family:** anybody in the same family tree, by blood or by marriage, however far;
 - **a memory** of somebody who is reached;

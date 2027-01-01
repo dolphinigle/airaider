@@ -25,9 +25,7 @@ internal static class MemoryRules
         Enum.GetValues<Happening>().Where(what => !reading.Defs<MemoryKind>().Any(kind => kind.What == what)).Select(what => $"no kind of memory is for {what}.");
 
     /// <summary>Whatever somebody is to somebody, there is one word for it.</summary>
-    private static IEnumerable<string> OfTheClose(Reading reading)
-    {
-        Closeness[] all = [.. Enum.GetValues<Bond>().Select(bond => new Closeness(bond, null)), .. reading.Defs<Tie>().Select(tie => new Closeness(null, tie.Key))];
-        return all.Where(one => reading.Defs<CloseOne>().Count(row => (row.Bond, row.Tie) == (one.Bond, one.Tie)) != 1).Select(one => $"{one} must be called by exactly one row of records/close-ones.");
-    }
+    private static IEnumerable<string> OfTheClose(Reading reading) => reading.EveryCloseness()
+        .Where(one => reading.Defs<CloseOne>().Count(row => (row.Bond, row.Tie) == (one.Bond, one.Tie)) != 1)
+        .Select(one => $"{one} must be called by exactly one row of records/close-ones.");
 }

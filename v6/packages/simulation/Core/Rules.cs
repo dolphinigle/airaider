@@ -79,6 +79,7 @@ public sealed class Rules
     internal void Hear(Change change, Fact fact)
     {
         foreach (Action<Change, Fact> hear in _all.HearersOf(fact.GetType())) hear(change, fact);
+        foreach (Action<Change, Fact> hear in _all.HearersOfAll) hear(change, fact);
     }
 
     internal void CloseUp(Change change)
