@@ -131,6 +131,7 @@ if __name__ == '__main__':
     import rpg_in; rpg_in.put_in()  # the 92 classic RPG events, e8204 to e8295 (D-1103 point 4334)
     import same_in; same_in.put_in()  # couples of one sex: ritual, birth, first birthday, e8296 to e8430 (D-1103 points 4257 to 4285)
     import opening_in; opening_in.put_in()  # the openings of Hostel, Prison and Warehouse, e8431 to e8455, Prestige tier 1, p0343 to p0360 (D-1103 point 4420)
+    import barn_in; barn_in.all_()  # the Pasture is a barn, and a captive waits for the Prison (D-1103 points 4414, 4429, 4430, 4434)
     import poses; poses.put_in()  # every named person has a sprite pose (D-1103 point 4080)
     subprocess.run([sys.executable, 'weights.py'], check=True, stdout=subprocess.DEVNULL)  # how likely each random event is (points 3984, 3985)
     import marks; marks.put_in()  # a card whose picture is filed is no longer `new`; last
