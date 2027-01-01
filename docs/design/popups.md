@@ -15,7 +15,7 @@
 5. **It only informs** (3658): nothing in it to buy, switch or change. *Claude's:* at most one button, to the page that belongs to the thing. **A press goes straight to the page where the player wants to go there; it never leads through a popup first** ([below](#popup-or-page), point 4137).
 6. **A thing pressed inside a popup opens in its place, with Back;** cross and Escape close everything. *(As goods, 3798.)*
 7. **What isn't built or bought yet** is the grey card with a dashed edge and a lock (3658).
-8. **A press that already does something keeps doing it** *(Claude's)*: it lifts a person on the fort and in Jobs, picks a row in a list, puts a good in the Market's basket. There the right mouse button opens the popup; for a person it opens their page, as it does now (D-0545).
+8. **A press that already does something keeps doing it** *(Claude's)*: it lifts a person on the fort and in Jobs, picks a row in a list, puts a good in the Market's basket. There the right mouse button opens the popup, a person's too (4369).
 9. **An icon says its name when the pointer rests on it** (4121: "most icons should also have text when hovered, e.g., morale icon when hovered say Morale"), in a popup and on every other screen, also those that open nothing. Not where the name already stands beside it *(Claude's)*. No fact stands only there.
 
 ## Popup or page
@@ -33,7 +33,7 @@
 | A building's name or picture in the Jobs screen, in "End the week?", in a warning ("the Cookhouse has nobody") or in a goal | **that building's page,** at once: the player wants to put it right |
 | A building named on a person's card, in a story, in a skill's, trait's or good's popup | popup, with the button to its page |
 | A person's row or card in the Roster, the captive list, Morale, Terror: a list of people | **their page,** at once |
-| A person's face in the paper, a report, a story or a popup | popup, with the button; the right mouse button goes to their page from anywhere |
+| A person's face in the paper, a report, a story or a popup | popup, with the button; the right mouse button opens the popup from anywhere (4369) |
 | A faction on the Embassy, a relic on Relics, an item in the Inventory | picked there, its facts beside it; no popup |
 | The same three named anywhere else | popup, with the button |
 | What has no page of its own (a trait, skill, injury, ability, kind of damage, enemy, mod ...) | popup, always |
@@ -87,7 +87,7 @@
 | Thing | How many | What is on it | Carving | Look |
 |---|---|---|---|---|
 | **A building,** where only its icon or name stands: on a person's card, in a story, in another popup | 55 | what it is; tier; who works there; what it makes or gives; its toggles. **One that produces** (4132): each good it makes and its total a week, each good it uses (toggles too) with the stock and the weeks it lasts and the total, all workers' work, Effectiveness, tiles at work. Button: its page | its own (have) | have |
-| **A toggle or an upgrade** | 345 | what it gives; the good it takes; its price while not bought | its building's (have) | have |
+| **A toggle or an upgrade** | 345, 4381 | what it gives; the good it takes or makes, which can be pressed; its price and a Buy button while not bought (a press on the upgrade itself buys nothing) | its building's (have) | have |
 | **A need** (Food, Baths ...) | 10 | what serves it, what is missing; how many people get it. Button: Morale or Terror | its building's (have) | have |
 
 ### The world

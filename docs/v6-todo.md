@@ -93,6 +93,7 @@ The game itself, from the accepted screens and rules. The designer's notes that 
 | C53 | **Character creation: every flavor text of the avatar can be changed freely** (background, name, sexual orientation, body type and so on); no points, no stats | [new-company.md](design/new-company.md) (pt 3996) |
 | C56 | **The Holiday Room, the Mail Room with retiring and the epilogue, memories, popups, cards or rows** (pts 4104 to 4234) | all accepted; every one has its page and its task: [v6-work.md](design/v6-work.md) section 1a |
 | C45 | **Who likes whom:** a list on the unit's page, read only, after RimWorld's social list; no concept art | rules: [Relations.md](design/v6-modules/Relations.md) part 10, "The list on the unit's page" (pts 3845, 4035) |
+| C63 | **Buildings that open at a Prestige tier** (pt 4371): Holiday Room, Mail Room, Training Hall, on top of the buildings they need; a cell in `content/fort/buildings.json`, grey in the tree with "Opens at Prestige tier N" | the build: folder 1; the numbers: with the balance; which building at which tier, as a reward of that tier: a table from folder 4 for the designer first |
 
 ### To release
 

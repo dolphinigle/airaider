@@ -519,9 +519,10 @@ Of 1920 x 1080:
 - **Each building has its own strip and woodcut:** flames and hammers, anvil and forge for the smithy (`smithy.py`). **All 53 buildings' strips (accepted, point 2736): `docs/img/concept-art/building-strips/<building>.webp`**, 672 wide: the six tier colours side by side, I to VI, 112 each, repeating downward without a seam. Making more: [wood-carvings.md](wood-carvings.md).
 - **Tried and turned down:** the workers in a floating column at the left with the room to the bottom (point 2649).
 - **The woodcut behind the facts is now two drawings, at the lower right and the upper left, without animals** (point 2899): [woodcuts.md](woodcuts.md), section 2; the pictures here still show one all round.
+- **The workers' strip has a woodcut of its own,** one wide frieze for every building, not the building's (pt 4378). **The tabs** are flat buttons as in the mock `farm.html`, never arches (pt 4378).
 - **The woodcut** (an ox and plough) stands behind the sheet's facts at 27%, the crew's landscape at 20%, "toned down a bit" from 42% and 30%.
-- **Upgrades: a row a tier, I at the top.** The tier to reach next is the big row with its grand picture (352 px), name and one price button; the others are small. V shows from IV, VI from V (point 2638). The grand picture is the building's room as an open box, the tier's colour on its walls (points 3233, 3235; the island of land of point 2641 is replaced): [place-art.md](place-art.md#the-increase-tier-pictures).
-- **Tiles and Auto have no concept art of their own** (pt 2872). To build them on this sheet, with v5's rules (`Tiles.tsx`): **painting** (pt 2484): the goods this building can make are the brushes; pick one, then press or drag over tiles; one brush clears a tile. **A tile to buy** stands after the last one with its price; when the work needs more tiles, that many ghost tiles show (pt 1153). **Winter**: a halted tile carries the snow mark. **Auto**: locked until the building's own upgrade is bought (pt 1224); then a check on each good, and with the second upgrade its lower limit and priority (pt 1222). *Claude's reading, from v5 and the points named: nothing here was drawn or shown.*
+- **Upgrades: a row a tier, I at the top.** One more worker's place is not among them: it is bought beside the workers (pt 4380). The tier to reach next is the big row with its grand picture (352 px), name and one price button; the others are small. V shows from IV, VI from V (point 2638). The grand picture is the building's room as an open box, the tier's colour on its walls (points 3233, 3235; the island of land of point 2641 is replaced): [place-art.md](place-art.md#the-increase-tier-pictures).
+- **Tiles and Auto have no concept art of their own** (pt 2872). To build them on this sheet, with v5's rules (`Tiles.tsx`): **painting** (pt 2484): the goods this building can make are the brushes; pick one, then press or drag over tiles; no brush clears one (pt 4379). **A tile to buy** stands after the last one with its price; when the work needs more tiles, that many ghost tiles show (pt 1153). **Winter**: a halted tile carries the snow mark. **Auto**: nothing of it shows until the building's own upgrade is bought (pt 4379); then a check on each good, and with the second upgrade its lower limit and priority (pt 1222). *Claude's reading, from v5 and the points named: nothing here was drawn or shown.*
 - *In the pictures only:* the picture of the room is tier I's, as no other is painted; stocks and prices are one example; the price of V and VI.
 
 ### For every screen: notes for the v6 implementor
@@ -644,9 +645,9 @@ Playable: [The build screens](https://claude.ai/artifact/CZKV9Bf9bPEXoXrQBTaqo7)
 - **The panel says correctly what the building does** (pt 3713): the words come from the game's own rules, checked building by building, not from the painting. The goods in it can be pressed.
 - **Vivid woodcuts fill the blank paper and divide the families** (pts 2799, 2808): signs, names and lines stand on clean paper, never on a picture; no boxes or tinted panels.
 - **A line never runs through a building it does not belong to** (pt 2802; `mock/lines.mjs` checks it).
-- **The middle is the company's flag**, standing free, no circle (pt 2812); the red one is a stand-in (FT-143).
+- **The middle is a drawn banner in the company's colours with its emblem**, no pole, no circle (pts 2812, 4373): the blank `tree-flag.webp`, dyed by the game.
 - **All words are live text** (pt 2804).
-- **"Smithy built!"** (pt 2814): `screens/build-1-it-stands.jpg`. What it makes, who can work there, Look inside or Later; the company celebrates in vivid woodcuts left and right of the building. One pair of woodcuts serves every building, the building's own picture stands between them *(Claude's reading)*.
+- **"Smithy built!"** (pt 2814): `screens/build-1-it-stands.jpg`. What it makes, who can work there, Look inside or Later; the company celebrates in vivid woodcuts left and right of the building. One pair of woodcuts serves every building; between them stands the building's tier picture, `increase-tier/<building>-t<tier>`, not its room (4370).
 - **Faults of the painting, not of the design:** Smithy is painted in full colour (it is sepia), Infirmary and Garden keep a little green, and the band between Morale and Prestige has a gap.
 
 ### The Build layer and Decorate: notes for the v6 implementor
@@ -705,7 +706,8 @@ Playable: [The build screens](https://claude.ai/artifact/CZKV9Bf9bPEXoXrQBTaqo7)
 
 - **Each room's plate** ends with its Effectiveness (×1.8).
 - **Its toggles stand on its floor:** the good and its strength. A press on the plate switches it, a press on the % takes the next strength the building's tier allows.
-- **Six looks:** on (green), off (grey), run out (red stripes, and a red edge round the room), nobody at work so it takes nothing (Zz), not bought (dashed, its price), a higher tier needed (dashed, padlock and tier).
+- **Hovering one says what it is** (pt 4376).
+- **Six looks:** on (green), off (grey), run out (red stripes, and a red edge round the room), nobody at work so it takes nothing (Zz), not bought (dashed, its price), a higher tier needed (dashed and pale, its tier; no padlock, pt 4376).
 - **Morale rooms stay dark** (pt 2870): their goods are needs, not toggles (pt 1014). So do the rooms without a job (Gate, War Room, Prison).
 - **The goods column** lists only what the bought toggles take, the shortest-lived first; a good pressed lights its rooms.
 - **A room pressed:** its toggles large in the goods column's place, every strength, what each takes a week, what is left; one not bought is bought there.

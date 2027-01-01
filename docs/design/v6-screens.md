@@ -39,7 +39,7 @@ Every screen of the game: how the player gets there, what it reads, what it send
 | **Top bar** *(Claude's, but for the gems and the settings)* | season and week: Calendar · next raid: quest board, that card picked · shield, free Prestige: Prestige menu · gold: last week's report · manpower: Jobs screen · Morale: Morale · Terror, Control against Defiance: Terror · captives: captive list · injured, about to leave: Roster, filtered to them · gems: AI credit (3476) · settings: the menu |
 | **Goods bar** | a good's popup; its heading: the full goods list |
 | **A room pressed** | plain fort: that building's page. Jobs, Toggles: that room's details in the goods bar's place. Build: the room is picked up |
-| **A person,** in a room or on a card | press: into the hand, or their page *(see "Dragging")*; right-click: always their page (D-0545) |
+| **A person,** in a room or on a card | press: into the hand, or their page *(see "Dragging")*; right-click: always their popup (4369) |
 | **A goal's seal** | press: its step to do now; its line: the goal's card |
 | **The board "End Week"** | End the week? |
 
@@ -90,7 +90,7 @@ Every screen of the game: how the player gets there, what it reads, what it send
 | Old papers | page | left menu, from the second year |
 | Calendar | page | *season and week on the top bar* |
 | **Roster** | page | left menu "People" |
-| A unit's page | page | right-click on a face anywhere; "Open" on a list's right card |
+| A unit's page | page | "Open" on a list's right card |
 | Character | page | the pencil and "Character" on a unit's page |
 | Relations | popup | a unit's page (section 6) |
 | **Holiday Room** | page | its room on the fort; the vacation icon on a person *(Claude's)* |
@@ -600,7 +600,7 @@ Every piece that two or more screens use. It takes a part of a view and draws it
 |---|---|
 | Press | picks, opens, or lifts a person where people can be put; the next press puts them down (3286) |
 | Drag | the same in one move. **Everything that can be dragged can also be done with presses** |
-| Right-click on a face | that person's page, from any screen (D-0545). While something is held: puts it back |
+| Right-click on a person, anywhere | their popup, over any screen (4369). While something is held: puts it back |
 | Wheel | the fort: near and far; a list: scrolls |
 | Escape | puts back what is held; else closes the top thing; else the menu |
 | Enter | the page's main step: End Week on "End the week?", the harmless button in a dialog |

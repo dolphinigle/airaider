@@ -25,14 +25,14 @@ class Talk:
     def save(s): s.f.write_text(json.dumps(dict(id=s.id, usd=s.usd, told=s.told)))
     def drop(s):
         """the voice is through: its conversation leaves the disk (half a megabyte each), a later turn tells everything again"""
-        if s.id: pathlib.Path(os.path.expanduser(f"~/.claude/projects/{re.sub('[^a-zA-Z0-9]', '-', tempfile.gettempdir())}/{s.id}.jsonl")).unlink(missing_ok=True); s.id = None; s.usd = 0.0; s.told = []; s.save()
+        if s.id: pathlib.Path(os.path.expanduser(f"~/.claude/projects/{re.sub('[^a-zA-Z0-9]', '-', W.EMPTY)}/{s.id}.jsonl")).unlink(missing_ok=True); s.id = None; s.usd = 0.0; s.told = []; s.save()
     def say(s, u):
         """one turn -> answer, tokens, seconds, dollars of this turn"""
         env = {k: x for k, x in os.environ.items() if k != 'ANTHROPIC_API_KEY' and not k.startswith('CLAUDE')} | dict(CLAUDE_CODE_MAX_OUTPUT_TOKENS='32000', FORCE_PROMPT_CACHING_5M='1')
         for k in range(400):
             new = s.id is None; i = s.id or str(uuid.uuid4()); t = time.time(); m = ''
             try:
-                p = subprocess.run(['nice', os.path.expanduser('~/.local/bin/claude'), '-p', '--model', MODEL, '--effort', W.opt('--effort'), '--system-prompt', fixed(s.v), '--output-format', 'stream-json', '--verbose', '--tools', '', '--setting-sources', '', '--strict-mcp-config', '--disable-slash-commands', *(['--session-id', i] if new else ['--resume', i])], input=u, capture_output=True, text=True, timeout=1200, env=env, cwd=tempfile.gettempdir())
+                p = subprocess.run(['nice', os.path.expanduser('~/.local/bin/claude'), '-p', '--model', MODEL, '--effort', W.opt('--effort'), '--system-prompt', fixed(s.v), '--output-format', 'stream-json', '--verbose', '--tools', '', '--setting-sources', '', '--strict-mcp-config', '--disable-slash-commands', *(['--session-id', i] if new else ['--resume', i])], input=u, capture_output=True, text=True, timeout=1200, env=env, cwd=W.EMPTY)
                 J = [json.loads(l) for l in p.stdout.splitlines() if l.startswith('{')]; j = next((x for x in J if x['type'] == 'result'), None) or {'is_error': 1, 'result': (p.stdout[-200:] + p.stderr[-300:]) or 'no answer'}
                 for x in J:
                     if x['type'] == 'rate_limit_event':
