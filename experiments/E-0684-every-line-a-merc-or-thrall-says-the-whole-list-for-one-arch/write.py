@@ -4,6 +4,7 @@ python3 write.py prompt VOICE GROUP [--skills "a;b"]    the whole prompt of the 
 import json, os, re, sys, time, random, collections, subprocess, tempfile, threading, hashlib
 from concurrent.futures import ThreadPoolExecutor
 import lines as L, rules as Q
+EMPTY = tempfile.gettempdir() + '/airaider-empty'; os.makedirs(EMPTY, exist_ok=True)  # where the calls start: an empty folder, for each of them lists the one it stands in
 RAW = L.H / 'raw'; A = sys.argv; opt = lambda f, d=None: A[A.index(f) + 1] if f in A else d
 slug = lambda v: re.sub(r'[^a-z0-9]+', '-', v.lower()).strip('-')
 SYSTEM = """You write the spoken lines of a finished fantasy game sold on Steam. The player leads a company of mercenaries who live together in a fort, work there, and go out on jobs with a squad. Each of them is one of about two hundred kinds of person, and every kind has its own lines for every moment of the game. You write one kind at a time.
@@ -161,7 +162,7 @@ def ask(s, u, model, effort=EFFORT, think=False):
         if late() and k: raise SystemExit('stopped: STOP_AT')
         t = time.time(); m = ''
         try:
-            p = subprocess.run(['nice', os.path.expanduser('~/.local/bin/claude'), '-p', '--model', model, '--effort', effort, '--system-prompt', s, '--output-format', 'stream-json', '--verbose', '--tools', '', '--no-session-persistence', '--setting-sources', '', '--strict-mcp-config', '--disable-slash-commands'], input=u, capture_output=True, text=True, timeout=900, env=env, cwd=tempfile.gettempdir())
+            p = subprocess.run(['nice', os.path.expanduser('~/.local/bin/claude'), '-p', '--model', model, '--effort', effort, '--system-prompt', s, '--output-format', 'stream-json', '--verbose', '--tools', '', '--no-session-persistence', '--setting-sources', '', '--strict-mcp-config', '--disable-slash-commands'], input=u, capture_output=True, text=True, timeout=900, env=env, cwd=EMPTY)
             J = [json.loads(l) for l in p.stdout.splitlines() if l.startswith('{')]; j = next((x for x in J if x['type'] == 'result'), None) or {'is_error': 1, 'result': (p.stdout[-200:] + p.stderr[-300:]) or 'no answer'}
             for x in J:
                 if x['type'] == 'rate_limit_event':
