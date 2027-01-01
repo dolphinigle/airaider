@@ -64,3 +64,5 @@ One pipeline for every land. Work folder `airaider-data/panorama-all/<land>-<sea
 | `near.js` | the page that shows any land from `near.json` |
 
 About 800 pictures a season, 3,200 in all, a minute each. Old faults mended on the way: the Hills' road that stuck out (`cut.py`), the Forest's path on its second layer (`words.py`, NOPATH), the Waterside's palms (PALMS).
+
+**Everything in its true size (point 4439).** The first words said "at the same size" of a blurred picture, and the artist made its blobs into giant plants: flowers of 15 to 40 cm in the Forest. `words.py` now gives each near piece's real size (4.9 x 2.4 m, a person two thirds of its height) and what that means for grass, leaves and flowers (SCALE, GROUND, CROWNS), and for far pieces that no single leaf can be told apart (AWAY). `scale.py OUT PICTURE...` draws a person at true scale on a near piece and has Haiku measure the plants. `reword.py` gave the lands already cut the new words and sent their near pieces back to be drawn. The Taiga as it was accepted: `airaider-data/panorama-taiga-summer-accepted`; the trial: `airaider-data/panorama-trial-scale`.

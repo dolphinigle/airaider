@@ -29,7 +29,7 @@ def main(l,s):
             for j in range(ny):
                 x=round(i*(q.width-cw)/max(1,nx-1)); y=round(j*(q.height-ch)/max(1,ny-1)); t=text+(extra if extra and x<2200 and x+cw>1700 and y+ch>850 else ''); save(f'{kind}-{i}-{j}',q.crop((x,y,x+cw,y+ch)),kind,t,x=x,y=y,cw=cw,iw=q.width,ih=q.height,**w)
     for name,kind,cw,cols in(('ground','g',1100,4),('close','c',1100,4),('middle','d',1100,4),('far','a',1400,3)):
-        if F.get(name): grid(Image.open(A+F[name]).convert('RGBA'),kind,words.far(l,s),cw,cols,words.NOPATH if l=='forest' and name=='close' else None)
+        if F.get(name): grid(Image.open(A+F[name]).convert('RGBA'),kind,words.far(l,s,name),cw,cols,words.NOPATH if l=='forest' and name=='close' else None)
     if F.get('cutouts'):
         c=v['cutouts']; c=c[s] if isinstance(c,dict) else c; S=Image.open(A+F['cutouts']).convert('RGBA'); cell=[]
         for i,a in enumerate(c):

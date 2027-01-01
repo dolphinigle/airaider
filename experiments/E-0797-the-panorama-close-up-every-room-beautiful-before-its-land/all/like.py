@@ -9,3 +9,4 @@ if 'move' in sys.argv:
     os.makedirs(D+'raw/bad',exist_ok=True)
     for *_,n in bad:
         if not os.path.exists(D+f'raw/bad/{n}.png'): os.rename(D+f'raw/pics/{n}.png',D+f'raw/bad/{n}.png')
+if 'move' in sys.argv: import subprocess; subprocess.run([sys.executable,os.path.join(os.path.dirname(os.path.abspath(__file__)),'sizes.py'),*sys.argv[1:]])
