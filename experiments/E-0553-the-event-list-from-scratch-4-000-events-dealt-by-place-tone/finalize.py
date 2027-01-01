@@ -129,5 +129,6 @@ if __name__ == '__main__':
     import raids_in; raids_in.put_in()  # raiders are coming, five more a kind, e8172 on (D-1103 point 4238)
     import admirers_in; admirers_in.put_in()  # admirers of our mercs, e8202 and e8203 (point 4313)
     import rpg_in; rpg_in.put_in()  # the 92 classic RPG events, e8204 to e8295 (D-1103 point 4334)
+    import same_in; same_in.put_in()  # couples of one sex: ritual, birth, first birthday, e8296 to e8430 (D-1103 points 4257 to 4285)
     import poses; poses.put_in()  # every named person has a sprite pose (D-1103 point 4080)
     subprocess.run([sys.executable, 'weights.py'], check=True, stdout=subprocess.DEVNULL)  # how likely each random event is (points 3984, 3985)
