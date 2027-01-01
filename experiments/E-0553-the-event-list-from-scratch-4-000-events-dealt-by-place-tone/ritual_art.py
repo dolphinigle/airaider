@@ -1,0 +1,18 @@
+"""The rituals of same-sex couples: samples with pictures (D-1103 points 4257 to 4290). table/art/ritual/samples.json (story, scene, cast) -> prompts raw/ritual/prompts/ID.txt and the gate.
+python3 ritual_art.py prompts ; python3 ritual_art.py words      drawn by ritual_draw.sh ID..
+The painter gets the scene, not the story: the story's words are for the player, the scene says what is seen and what covers them."""
+import json, os, re, sys
+import art_lean as A
+O = A.D + 'ritual/'; P = 'raw/ritual/prompts/'; R = json.load(open(O + 'samples.json'))
+def look(p): return A.beast(p[1], p[2], p[4]) if p[1] in A.ANIMAL else A.AP.SEEN[p[1]].format(g=p[2]) + (f', {p[4]}' if p[4] else '')
+TONE = 'They are a married couple, two grown adults in their thirties, very attractive and deeply in love: a hot, sensual, romantic picture, still safe for work. Nothing explicit: what must be covered is covered, as the scene says.'
+def prompt(r):
+    who = '; '.join(f"{p[0]}: {look(p)}, {A.body(p)}" for p in r['people'])
+    return '\n\n'.join([A.AP.FRAME, 'The scene: ' + r['scene'], f"The people: {who}. {TONE} {r.get('others') or 'Nobody else is in the picture.'} {A.AP.look(r)}", A.AP.STYLE]) + '\n'
+if __name__ == '__main__':
+    if sys.argv[1] == 'words':
+        for r in R: print(r['id'], len(r['text'].split()), 'story', len(r['scene'].split()), 'scene', r['title'])
+    else:
+        os.makedirs(P, exist_ok=True); [open(f"{P}{r['id']}.txt", 'w').write(prompt(r)) for r in R]
+        json.dump([dict(id=r['id'], concept=f"{r['title']}: {r['text']}", artConcept=f"{r['scene']} {'; '.join(', '.join(filter(None, p)) for p in r['people'])}; {r['hour']}; {r['view']}") for r in R], open(O + 'gate.json', 'w'), ensure_ascii=False, indent=1)
+        json.dump(dict(table='gate.json', reader='Claude; the samples the designer ordered', pilot=dict(ids=[r['id'] for r in R], point=4290, words='proceed with the plan eysterday, demoing about 6 with images')), open(O + 'art-table.json', 'w')); print(len(R), 'prompts')
