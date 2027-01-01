@@ -11,6 +11,7 @@ using Misfits.Game.Fort.Page.Held;
 using Misfits.Game.Fort.Page.Inside;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Layers;
+using Misfits.Game.People;
 using Misfits.Game.Playback;
 using Misfits.Game.Sound;
 using Misfits.Media;
@@ -30,7 +31,7 @@ namespace Misfits.Game.Screens;
 /// </summary>
 internal sealed partial class OpenGame : Node
 {
-    private const string Company = "Fort Misfits";
+    private const string Company = "Fort Misfits", Roster = "roster";
     /// <summary>So long the fort waits for names and words of people who have just come.</summary>
     private const double LongestWait = 4;
     private static readonly Key<Moment> PutToWork = new("skill/put-to-work");
@@ -189,13 +190,16 @@ internal sealed partial class OpenGame : Node
             case Goes.Menu: Menu(); break;
             case Goes.Jobs: OpenPage(() => new JobsPage(_kit, _playing, Go, _open.CloseTop)); break;
             case Goes.Goods: OpenPage(() => new GoodsPage(_kit, _playing, Go, _open.CloseTop)); break;
+            case Goes.People: OpenPage(() => new RosterPage(_kit, _playing, game.Desk.Get(Roster, KeptList.From(PeopleListState.AtFirst)).State, left => game.Desk.Set(Roster, KeptList.From(left)), _ => NotYet(), Go, _open.CloseTop)); break;
             case Goes.EndWeek:
                 _waited = 0;
                 if (game.BeginWeek(new EndWeek()) is { } no) _toasts.Say(_kit, no.Why, Tone.Bad);
                 break;
-            default: _toasts.Say(_kit, Line.Of("fort-page/not-yet"), Tone.Plain); break;
+            default: NotYet(); break;
         }
     }
+
+    private void NotYet() => _toasts.Say(_kit, Line.Of("fort-page/not-yet"), Tone.Plain);
 
     /// <summary>A building's page. From another page it lies over that one, and closing goes back there.</summary>
     private void Inside(Key<BuildingKind> building)

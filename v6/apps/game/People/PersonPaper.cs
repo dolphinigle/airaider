@@ -34,7 +34,7 @@ internal abstract partial class PersonPaper : Pressable
         Resized += () => { if (Person is not null) Fill(); };
     }
 
-    protected PersonView? Person { get; private set; }
+    protected internal PersonView? Person { get; private set; }
     /// <summary>What the list is sorted by: it stands out on every one.</summary>
     protected SortBy Sort { get; private set; } = SortBy.Level;
     protected bool IsPicked { get; private set; }

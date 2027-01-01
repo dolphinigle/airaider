@@ -46,6 +46,8 @@ internal sealed partial class PeopleList : VBoxContainer
         Fill();
     }
 
+    internal PickerBar Bar => _bar;
+
     /// <summary>How far down it is, in points.</summary>
     internal void ScrollTo(float down) => _list?.ScrollTo(down);
 

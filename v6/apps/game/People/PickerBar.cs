@@ -49,6 +49,8 @@ internal sealed partial class PickerBar : HBoxContainer
         foreach (Toggle button in new[] { _cards, _rows, _only, _sort }) AddChild(button);
     }
 
+    internal Toggle RowsButton => _rows;
+
     /// <summary>Its open menu, if there is one.</summary>
     private Control? _menu;
 

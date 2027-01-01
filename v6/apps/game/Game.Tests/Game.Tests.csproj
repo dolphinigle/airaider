@@ -2,6 +2,7 @@
   <ItemGroup>
     <ProjectReference Include="../Misfits.csproj" />
     <ProjectReference Include="../../../packages/simulation/Core/Core.csproj" />
+    <ProjectReference Include="../../../packages/session/Session/Session.csproj" />
     <ProjectReference Include="../../../packages/simulation/Captives/Captives.csproj" />
     <ProjectReference Include="../../../packages/simulation/Fight/Fight.csproj" />
     <ProjectReference Include="../../../packages/simulation/Fort/Fort.csproj" />

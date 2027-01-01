@@ -7,6 +7,7 @@ using Misfits.Game.Fort.Page.AllJobs;
 using Misfits.Game.Fort.Page.Goods;
 using Misfits.Game.Fort.Page.Inside;
 using Misfits.Game.Fort.Page.Build;
+using Misfits.Game.People;
 using Misfits.Game.Kit.Pieces;
 using Misfits.Game.Screens;
 using Misfits.Units;
@@ -125,8 +126,30 @@ internal sealed partial class KitTrial
         await Key(Godot.Key.Escape);
         Must(open.IsGroundOnTop, "and Escape goes back to the fort");
         await Goods(fort, game);
+        await Roster(game);
 
         int Working() => page.View!.Seats.Count(seat => seat.Who is not null);
+    }
+
+    /// <summary>Everybody of the company is in the Roster; whoever is pressed stands large beside it, and the way it was left is kept.</summary>
+    private async Task Roster(OpenGame game)
+    {
+        game.Go(Goes.People);
+        await Settle(20);
+        RosterPage Page() => (RosterPage)open.FindChildren("*", owned: false).Last(node => node is RosterPage);
+        Must(Page().List.State.IsCards, "the Roster shows cards at first");
+        PersonPaper second = Page().List.FindChildren("*", owned: false).OfType<PersonPaper>().Where(paper => paper.IsVisibleInTree()).ElementAt(1);
+        Id<Unit> who = second.Person!.Unit;
+        await Click(second.GetGlobalRect().Position + new Vector2(second.Size.X / 2, 14));
+        Must(Page().List.Picked?.Unit == who, "whoever is pressed stands large beside the list", Page().List.Picked?.Unit);
+        await Click(Middle(Page().List.Bar.RowsButton));
+        Must(!Page().List.State.IsCards, "Rows shows rows");
+        await Key(Godot.Key.Escape);
+        Must(open.IsGroundOnTop, "Escape goes from the Roster to the fort");
+        game.Go(Goes.People);
+        await Settle(20);
+        Must(!Page().List.State.IsCards, "the Roster opens as it was left");
+        await Key(Godot.Key.Escape);
     }
 
     /// <summary>A good on the bar opens its popup, a good in that its own, with the way back. On the Goods page a filter leaves fewer, a closed group only its heading.</summary>

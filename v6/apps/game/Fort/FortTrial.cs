@@ -8,6 +8,7 @@ using Misfits.Game.Fort.Page.Goods;
 using Misfits.Game.Fort.Page.Inside;
 using Misfits.Game.Gallery;
 using Misfits.Game.Kit;
+using Misfits.Game.People;
 using Misfits.Game.Kit.Layers;
 using Misfits.Units;
 using Misfits.Views;
@@ -27,6 +28,7 @@ internal static class FortTrial
         if (view.StartsWith("fort-alljobs", StringComparison.Ordinal)) return AllJobs(kit, game, shown, view, goes);
         if (view.StartsWith("fort-inside", StringComparison.Ordinal)) return Inside(kit, game, shown, view, goes);
         if (view.StartsWith("fort-good", StringComparison.Ordinal)) return Goods(kit, game, view, goes);
+        if (view.StartsWith("fort-roster", StringComparison.Ordinal)) return Roster(kit, game, view, goes);
         Control page;
         FortStage stage;
         if (view.EndsWith("-bare", StringComparison.Ordinal))
@@ -94,6 +96,14 @@ internal static class FortTrial
             if (view.Contains("brush") && page.Sheet is TilesSheet tiles) tiles.Take(0);
             if (view.Contains("who")) page.Ask(page.View!.Seats.First());
         };
+        return page;
+    }
+
+    /// <summary>The Roster: "fort-roster" in cards, "-rows" in rows.</summary>
+    private static RosterPage Roster(KitTools kit, Reading game, string view, Action<Goes> goes)
+    {
+        RosterPage page = new(kit, new(() => game, _ => false, (_, _, _) => { }, _ => { }, _ => { }), PeopleListState.AtFirst with { IsCards = !view.Contains("rows") }, _ => { }, _ => { }, goes, () => { });
+        page.Ready += () => page.Show(game.FortPageView(coming: null), coming: null);
         return page;
     }
 
