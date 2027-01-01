@@ -4,7 +4,7 @@ A voice: its packs, a turn each; a turn for what code refused; then Opus (low) r
 Stops by itself (no new call) at 85% of the week, at more than $0.0035 a line kept, or at --dollars; touch raw/TAG/STOP stops it too. Then: left.py TAG PACK,PACK --packs; final.py more TAG PACK,PACK"""
 import sys
 T, P = sys.argv[1], sys.argv[2]; sys.argv += ['--packs', P, '--base', 'final'] + [x for o, d in (('--effort', 'medium'), ('--cap', '14')) if o not in sys.argv for x in (o, d)]
-import json, os, re, time, uuid, subprocess, tempfile, collections, random
+import json, os, pathlib, re, time, uuid, subprocess, tempfile, collections, random
 from concurrent.futures import ThreadPoolExecutor
 import lines as L, write as W, read as R
 V = [x for x in W.opt('--voices', '').split(';') if x] or L.SPEAK; LANES = int(W.opt('--lanes', 7)); DOLLARS = float(W.opt('--dollars', 1e9)); MODEL = 'claude-opus-5-6'; PK = P.split(',')
@@ -23,6 +23,9 @@ def fixed(v):
 class Talk:
     def __init__(s, v): s.v = v; s.f = d / 'talk' / f'{W.slug(v)}.json'; s.__dict__.update(json.loads(s.f.read_text()) if s.f.exists() else dict(id=None, usd=0.0, told=[]))
     def save(s): s.f.write_text(json.dumps(dict(id=s.id, usd=s.usd, told=s.told)))
+    def drop(s):
+        """the voice is through: its conversation leaves the disk (half a megabyte each), a later turn tells everything again"""
+        if s.id: pathlib.Path(os.path.expanduser(f"~/.claude/projects/{re.sub('[^a-zA-Z0-9]', '-', tempfile.gettempdir())}/{s.id}.jsonl")).unlink(missing_ok=True); s.id = None; s.usd = 0.0; s.told = []; s.save()
     def say(s, u):
         """one turn -> answer, tokens, seconds, dollars of this turn"""
         env = {k: x for k, x in os.environ.items() if k != 'ANTHROPIC_API_KEY' and not k.startswith('CLAUDE')} | dict(CLAUDE_CODE_MAX_OUTPUT_TOKENS='32000', FORCE_PROMPT_CACHING_5M='1')
@@ -87,6 +90,7 @@ def one(v):
         if ks and not over(): mend(t, ks)
         if over(): return
         if not read(v, set(keys), n) and not short(v, keys): break
+    t.drop()
 def safe(v):
     for _ in range(2):
         if over(): return
