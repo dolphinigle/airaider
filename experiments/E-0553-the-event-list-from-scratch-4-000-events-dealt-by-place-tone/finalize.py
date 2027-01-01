@@ -132,3 +132,4 @@ if __name__ == '__main__':
     import same_in; same_in.put_in()  # couples of one sex: ritual, birth, first birthday, e8296 to e8430 (D-1103 points 4257 to 4285)
     import poses; poses.put_in()  # every named person has a sprite pose (D-1103 point 4080)
     subprocess.run([sys.executable, 'weights.py'], check=True, stdout=subprocess.DEVNULL)  # how likely each random event is (points 3984, 3985)
+    import marks; marks.put_in()  # a card whose picture is filed is no longer `new`; last

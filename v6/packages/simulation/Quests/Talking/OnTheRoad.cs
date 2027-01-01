@@ -31,7 +31,11 @@ internal static class OnTheRoad
     {
         switch (walk.Quest.Rooms[room])
         {
-            case CheckRoom: telling.Say(SaidWhen.BeforeRoom, walk.Checks.First(check => check.Room == room).By, now.Telling().OnTheWay.StepUp, room: room); break;
+            case CheckRoom:
+                Id<Unit> tries = walk.Checks.First(check => check.Room == room).By;
+                // Everybody has one single line for it: at their second check they just do it.
+                if (!telling.HasSaid(tries, now.Telling().OnTheWay.StepUp)) telling.Say(SaidWhen.BeforeRoom, tries, now.Telling().OnTheWay.StepUp, room: room);
+                break;
             case FightRoom fight:
                 Key<Moment> foes = Talks.Facing(now.EnemyOf(walk.Quest), fight.IsLast);
                 // As they get there, it is as likely about where they are.
