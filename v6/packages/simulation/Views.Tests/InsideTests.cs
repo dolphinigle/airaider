@@ -3,6 +3,7 @@ using Misfits.Fort;
 using Misfits.Stock;
 using Misfits.TestCompany;
 using Misfits.Testing;
+using Misfits.Training;
 using Misfits.Units;
 using Misfits.Work;
 using Xunit;
@@ -177,6 +178,24 @@ public sealed class InsideTests
             Assert.Equal(game.Now.Def(building.Kind).HasTiles && building.Kind.Name != "embassy", inside.Tiles is not null);
             Assert.NotEmpty(inside.Upgrades.Tiers);
         }
+    }
+
+    [Fact]
+    public void WhereLessonsAreHeldItShowsItsPlacesAndHowMuchFasterTheyGo()
+    {
+        Key<BuildingKind> hall = new("training-ground");
+        TestGame game = Rich(hall);
+        Assert.Null(Inside(Rich(Smithy), Smithy).Lessons);
+        LessonsView bare = Inside(game, hall).Lessons!;
+        Assert.Equal((Share.None, 2), (bare.Faster, bare.Places.Count(place => place is null)));
+        Id<Unit> ann = game.JoinsPlain(Standing.Merc, "melee", 8), bob = game.JoinsPlain(Standing.Merc, "melee", 3);
+        game.Must(new Teach(bob, new("melee"), ann, 8));
+        game.Must(new RaiseTier(hall));
+        game.Must(new RaiseTier(hall));
+        game.Must(new BuyUpgrade(new("training-ground/sparring-ring")));
+        LessonsView now = Inside(game, hall).Lessons!;
+        Assert.Equal([bob, null], now.Places.Select(place => place?.Pupil.Unit));
+        Assert.True(now.Faster > bare.Faster);
     }
 
     private static TestGame Rich(Key<BuildingKind> building)

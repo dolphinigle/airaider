@@ -48,6 +48,9 @@ internal static class SomeCompany
     /// <summary>In a session of its own, for what has to be asked beside the game. It isn't closed: closing would save it.</summary>
     public static GameSession SessionOf(string name) => OpenedWith(name).Session;
 
+    /// <summary>With the rules to go on with it.</summary>
+    public static (Rules Rules, Reading Game) ToPlay(string name) => Opened(name);
+
     private static (Rules Rules, Reading Game) Opened(string name) => OpenedWith(name) switch { var (rules, session) => (rules, session.Reading) };
 
     private static (Rules Rules, GameSession Session) OpenedWith(string name)

@@ -59,6 +59,13 @@ internal abstract partial class PersonPaper : Pressable
         QueueRedraw();
     }
 
+    /// <summary>Something beside the person is another now that the paper shows too.</summary>
+    public void Again()
+    {
+        if (Person is not null && Size.X > 0) Fill();
+        QueueRedraw();
+    }
+
     protected override void Act() => _picks(Person!);
 
     /// <summary>Lays out who is shown.</summary>
@@ -94,20 +101,26 @@ internal abstract partial class PersonPaper : Pressable
     }
 
     /// <summary>Where they work, or in red that they don't.</summary>
-    protected void Place(PersonView person, Rect2 where, int size, bool hasIcon = true)
+    /// <param name="on">None: on the paper.</param>
+    /// <param name="light">It stands on dark.</param>
+    protected void Place(PersonView person, Rect2 where, int size, bool hasIcon = true, Printing? on = null, bool light = false)
     {
-        (string sign, Line says, Color ink) = person switch
-        {
-            { Place: { } place } => (Signs.Of(place), Line.Of($"fort/buildings/{place}/tier-{person.Scene.Tier}"), Colours.Ink),
-            { IsPatient: true } => (Signs.Is + "in-a-sickbed", Line.Of("people/patient"), Colours.Ink),
-            { IsOnVacation: true } => (Signs.Is + "on-vacation", Line.Of("people/on-vacation"), Colours.Ink),
-            _ => (Signs.Is + "idle", Line.Of("people/no-job"), Colours.Bad),
-        };
+        (string sign, Line says) = PlaceOf(person);
+        Color ink = light ? Colours.OnDark : person is { Place: null, IsPatient: false, IsOnVacation: false } ? Colours.Bad : Colours.Ink;
         float high = where.Size.Y;
         if (hasIcon) Sign(sign, null, new(where.Position, high, high));
         float from = hasIcon ? high + 5 : 0;
-        Under.Text(Say(says), new(where.Position.X + from, where.Position.Y, where.Size.X - from, high), size, ink, Weight.Bold);
+        (on ?? Under).Text(Say(says), new(where.Position.X + from, where.Position.Y, where.Size.X - from, high), size, ink, Weight.Bold);
     }
+
+    /// <summary>The sign and the name of where they work, or of what they do instead.</summary>
+    protected static (string Sign, Line Says) PlaceOf(PersonView person) => person switch
+    {
+        { Place: { } place } => (Signs.Of(place), Line.Of($"fort/buildings/{place}/tier-{person.Scene.Tier}")),
+        { IsPatient: true } => (Signs.Is + "in-a-sickbed", Line.Of("people/patient")),
+        { IsOnVacation: true } => (Signs.Is + "on-vacation", Line.Of("people/on-vacation")),
+        _ => (Signs.Is + "idle", Line.Of("people/no-job")),
+    };
 
     /// <summary>The name, and beside it the hammock of who is on vacation (point 4154).</summary>
     protected void Called(PersonView person, Rect2 where, int size)
@@ -154,32 +167,59 @@ internal abstract partial class PersonPaper : Pressable
         for (int i = 0; i < count; i++)
         {
             SkillView of = person.Skills[i];
-            Rect2 tile = new(where.Position.X + i * (wide + Gap), where.Position.Y, wide, high);
             Color rarity = of.IsAtCap ? Colours.Bad : Colours.Rarity(of.Star.Whole);
             bool isSorted = Sort is { Kind: SortKind.Skill } sort && sort.Of == of.Skill.Name;
-            if (isSorted) Under.Frame(tile.Grow(3), Sorted, Sorted, 0, 10);
-            Under.Frame(tile, Colours.Card.Lerp(rarity, of.IsAtCap ? .22f : .15f), rarity.Lerp(Colours.Ink, .25f));
-            float sign = Math.Min(high * .45f, wide - 6);
-            Sign(Signs.Of(of.Skill), Line.Of($"units/skills/{of.Skill}/name"), new(tile.Position.X + (wide - sign) / 2, tile.Position.Y + 3, sign, sign));
-            Rect2 number = new(tile.Position.X + 2, tile.Position.Y + high * .46f, wide - 4, high * .31f);
-            if (isExact) Exact(Amount.Of(of.Own), of.Bonus, number, (int)(high * .27f), HorizontalAlignment.Center);
-            else Under.Text(Numbers.Rounded(of.Now), number, (int)(high * .27f), of.IsAtCap ? Colours.Bad : Colours.Ink, align: HorizontalAlignment.Center);
-            Under.Stars(new Rect2(tile.Position.X + 3, tile.Position.Y + high * .765f, wide - 6, high * .19f), of.Star);
+            Rect2 number = SkillTile(of, new(where.Position.X + i * (wide + Gap), where.Position.Y, wide, high), Line.Of($"units/skills/{of.Skill}/name"),
+                Colours.Card.Lerp(rarity, of.IsAtCap ? .22f : .15f), rarity.Lerp(Colours.Ink, .25f), isSorted);
+            if (isExact) Exact(Amount.Of(of.Own), of.Bonus, number, NumberIn(high), HorizontalAlignment.Center);
+            else Under.Text(Numbers.Rounded(of.Now), number, NumberIn(high), of.IsAtCap ? Colours.Bad : Colours.Ink, align: HorizontalAlignment.Center);
         }
     }
 
+    /// <summary>The paper of one skill, with its sign over the number and its stars under it.</summary>
+    /// <param name="says">What the pointer is told.</param>
+    /// <param name="isSorted">A ring round it: the list goes by it.</param>
+    /// <returns>Where its number stands.</returns>
+    protected Rect2 SkillTile(SkillView of, Rect2 tile, Line says, Color ground, Color line, bool isSorted)
+    {
+        float high = tile.Size.Y, wide = tile.Size.X, sign = Math.Min(high * .45f, wide - 6);
+        if (isSorted) Under.Frame(tile.Grow(3), Sorted, Sorted, 0, 10);
+        Under.Frame(tile, ground, line);
+        Sign(Signs.Of(of.Skill), says, new(tile.Position.X + (wide - sign) / 2, tile.Position.Y + 3, sign, sign));
+        Under.Stars(new Rect2(tile.Position.X + 3, tile.Position.Y + high * .765f, wide - 6, high * .19f), of.Star);
+        return new(tile.Position.X + 2, tile.Position.Y + high * .46f, wide - 4, high * .31f);
+    }
+
+    /// <summary>How large the number in a tile of this height is.</summary>
+    protected static int NumberIn(float high) => (int)(high * .27f);
+
     /// <summary>Morale or Terror; of a captive the price.</summary>
-    protected void Spirits(PersonView person, Rect2 where)
+    /// <param name="isTall">The number under its sign. Otherwise beside it.</param>
+    protected void Spirits(PersonView person, Rect2 where, bool isTall = false)
     {
         if (person.Spirits is not { } spirits) return;
         float high = where.Size.Y;
         string number = Numbers.Rounded(spirits);
+        if (isTall)
+        {
+            float half = high / 2;
+            if (Sort.Kind == SortKind.Spirits) Under.Frame(where.Grow(2), Colours.PickedCard, Sorted, 3, 6);
+            SpiritsSign(person, new(where.Position.X + (where.Size.X - half) / 2, where.Position.Y, half, half));
+            Under.Text(number, new(where.Position.X, where.Position.Y + half, where.Size.X, half), (int)(half * .78f), Colours.Ink, align: HorizontalAlignment.Center);
+            return;
+        }
         int size = (int)(high * .78f);
         float wide = high + 4 + Words.WidthOf(number, TextSize.Plain, Weight.Heavy) * size / (float)TextSize.Plain, from = where.Position.X + Math.Max(0, (where.Size.X - wide) / 2);
         if (Sort.Kind == SortKind.Spirits) Under.Frame(where.Grow(2), Colours.PickedCard, Sorted, 3, 6);
-        bool isMerc = person.Standing == Units.Standing.Merc;
-        Sign(Signs.Numbers + (isMerc ? "morale" : "terror"), isMerc ? Line.Of("people/morale") : Line.Of("people/terror"), new(from, where.Position.Y, high, high));
+        SpiritsSign(person, new(from, where.Position.Y, high, high));
         Under.Text(number, new(from + high + 4, where.Position.Y, where.End.X - from - high - 4, high), size, Colours.Ink);
+    }
+
+    /// <summary>The smile of a merc, the broken chain of a thrall.</summary>
+    protected void SpiritsSign(PersonView person, Rect2 where)
+    {
+        bool isMerc = person.Standing == Units.Standing.Merc;
+        Sign(Signs.Numbers + (isMerc ? "morale" : "terror"), isMerc ? Line.Of("people/morale") : Line.Of("people/terror"), where);
     }
 
     /// <summary>How far a captive's will is broken, and when they obey.</summary>

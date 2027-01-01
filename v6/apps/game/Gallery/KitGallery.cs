@@ -32,6 +32,8 @@ internal static class KitGallery
             else if (view.StartsWith("report", StringComparison.Ordinal)) PaperTrial.OpenReport(kit, open, view);
             else if (view.StartsWith("paper", StringComparison.Ordinal)) PaperTrial.Open(kit, open, view);
             else if (view.StartsWith("memories", StringComparison.Ordinal)) MemoriesTrial.Open(kit, open, view);
+            else if (view.StartsWith("teaching", StringComparison.Ordinal)) TeachingTrial.Open(kit, open, view);
+            else if (view.StartsWith("captives", StringComparison.Ordinal)) CaptivesTrial.Open(kit, open, view);
             else if (view == "battle") open.Open(BattleTrial.Of(kit), Layer.Page);
             else Show(kit, open, toasts, view);
             if (folder is null) return;

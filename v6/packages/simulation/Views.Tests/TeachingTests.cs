@@ -40,10 +40,34 @@ public sealed class TeachingTests
         Assert.Equal((8, null, "training/nobody-better"), (best.Own, best.UpTo, best.WhyNot!.Key));
         Assert.Equal((null, 0), (Of(ann).Best, Of(ann).Gain));
         Assert.Equal([bob, ann], game.Now.TeachingView().People.By(new([], new(SortKind.Gain))).Select(person => person.Unit));
+        // In the best of moods every level can be used, so there is no number to show.
+        Assert.Null(CarriedFor(bob));
         game.Do(change => change.SetCarried(bob, 5, 5));
+        Assert.Equal(5, CarriedFor(bob));
         Assert.Equal(5, Assert.Single(Of(bob).Skills).UpTo);
 
+        int? CarriedFor(Id<Unit> unit) => game.Now.LessonCard(new(unit, game.Now.FirstWish(unit))).Goal!.Carried;
         LearnsView Of(Id<Unit> unit) => game.Now.TeachingView().People.First(person => person.Unit == unit).Learns!;
+    }
+
+    [Fact]
+    public void ItIsOfferedAsFarAsTheirStarsCarryItEasilyAndGoesFurtherIfAsked()
+    {
+        TestGame game = New(Hall);
+        game.JoinsPlain(Standing.Merc, "melee", 20);
+        Id<Unit> bob = game.JoinsPlain(Standing.Merc, "melee", 8);
+        game.HasOnly(bob, ("melee", 2, 8));
+        int easily = game.Now.CapOf(Stars(2));
+        LessonCardView card = game.Now.LessonCard(new(bob, game.Now.FirstWish(bob)));
+        Assert.Equal((easily, 20, easily), (card.Goal!.Goal, card.Goal.Most, game.Now.TeachingView().People.First(person => person.Unit == bob).Learns!.Skills[0].UpTo));
+        Assert.NotNull(card.Weeks);
+        // The last levels take longer than the game looks ahead.
+        LessonCardView all = game.Now.LessonCard(new(bob, new LessonWish.Learn(Melee, 20)));
+        Assert.Equal((20, null), (all.Goal!.Goal, all.Weeks));
+        Assert.NotNull(all.Start);
+        // Past that, level by level.
+        game.HasOnly(bob, ("melee", 2, easily));
+        Assert.Equal(easily + 1, game.Now.LessonCard(new(bob, game.Now.FirstWish(bob))).Goal!.Goal);
     }
 
     [Fact]

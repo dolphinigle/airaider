@@ -8,7 +8,6 @@ namespace Misfits.Game.Kit.Pieces;
 /// </summary>
 public sealed partial class ScrollList : Control
 {
-    private const float Gap = 12;
     private readonly Func<Control> _make;
     private readonly Action<Control, int> _fill;
     private readonly float _rowHigh;
@@ -32,6 +31,8 @@ public sealed partial class ScrollList : Control
     }
 
     public int Columns { get; init; } = 1;
+    /// <summary>How far they are from each other.</summary>
+    public float Gap { get; init; } = 12;
     public int Count { get; private set; }
     /// <summary>The first that is seen for the most part.</summary>
     public int First => Math.Clamp((int)((Place + _rowHigh / 2) / Each) * Columns, 0, Math.Max(0, Count - 1));

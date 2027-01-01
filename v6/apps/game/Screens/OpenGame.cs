@@ -17,6 +17,8 @@ using Misfits.Game.Paper.Calendar;
 using Misfits.Game.Paper.Old;
 using Misfits.Game.Paper.Year;
 using Misfits.Game.People;
+using Misfits.Game.People.Captives;
+using Misfits.Game.People.Teaching;
 using Misfits.Game.Playback;
 using Misfits.Game.Report;
 using Misfits.Game.Sound;
@@ -38,7 +40,7 @@ namespace Misfits.Game.Screens;
 /// </summary>
 internal sealed partial class OpenGame : Node
 {
-    private const string Company = "Fort Misfits", Roster = "roster";
+    private const string Company = "Fort Misfits", Roster = "roster", Teaching = "teaching", Captives = "captives";
     /// <summary>So long the fort waits for names and words of people who have just come.</summary>
     private const double LongestWait = 4;
     private static readonly Key<Moment> PutToWork = new("skill/put-to-work");
@@ -93,7 +95,7 @@ internal sealed partial class OpenGame : Node
         _page = new(kit, Go);
         _page.SetAnchorsPreset(Control.LayoutPreset.FullRect);
         // While the week is being worked out nobody is moved: it goes on from the fort as it was.
-        _playing = new(() => _game is { IsWeekPlaying: false } game ? game.Reading : null, Do, SaysToWork, Inside, ShowGood);
+        _playing = new(() => _game is { IsWeekPlaying: false } game ? game.Reading : null, Do, SaysToWork, Inside, ShowGood) { Teaches = OpenTeaching };
         _page.CanPlay(_playing);
         _page.Built += (building, picture) => { if (_game is { } game) BuiltBox.Open(kit, open, game.Reading.Built(building), picture, () => Inside(building)); };
         ground.AddChild(_page);
@@ -220,6 +222,8 @@ internal sealed partial class OpenGame : Node
             case Goes.Jobs: OpenPage(() => new JobsPage(_kit, _playing, Go, _open.CloseTop)); break;
             case Goes.Goods: OpenPage(() => new GoodsPage(_kit, _playing, Go, _open.CloseTop)); break;
             case Goes.People: OpenPage(() => new RosterPage(_kit, _playing, game.Desk.Get(Roster, KeptList.From(PeopleListState.AtFirst)).State, left => game.Desk.Set(Roster, KeptList.From(left)), _ => NotYet(), Go, _open.CloseTop)); break;
+            case Goes.Teaching: OpenTeaching(null); break;
+            case Goes.Captives: OpenPage(() => new CaptivesPage(_kit, _playing, game.Desk.Get(Captives, KeptList.From(CaptivesPage.AtFirst)).State, left => game.Desk.Set(Captives, KeptList.From(left)), Go, _open.CloseTop)); break;
             case Goes.Quests: OpenPage(() => new QuestsPage(_kit, _playing, new(quest => _game!.Ask(Chances.OfCard, quest), quest => _game!.Ask(Fitting.OfCard, quest)), Go, _open.CloseTop)); break;
             // Once a year lies in the cellar, all of them are there, this week's with them.
             case Goes.Newspaper when game.Reading.HasOldPapers(): OpenPage(() => new OldPapersPage(_kit, _paper, week => OpenPaper(week), _open.CloseTop)); break;
@@ -232,6 +236,11 @@ internal sealed partial class OpenGame : Node
                 break;
             default: NotYet(); break;
         }
+    }
+
+    private void OpenTeaching(LessonAsked? asked)
+    {
+        if (_game is { } game) OpenPage(() => new TeachingPage(_kit, _playing, game.Desk.Get(Teaching, KeptList.From(TeachingPage.AtFirst)).State, left => game.Desk.Set(Teaching, KeptList.From(left)), asked, Go, _open.CloseTop));
     }
 
     /// <param name="week">None: always the newest.</param>

@@ -85,9 +85,10 @@ Effect: none. Condition: `IsInLesson` (as pupil or teacher).
 ## 7. Worked out
 
 - `ProspectOf(lesson)`: runs, or why it waits; how far it can come; XP a week; weeks left. A conversion's is Captives' own.
-- `CouldTeach(pupil, skill)`: everybody who could, how far, how long, whose work stops.
+- `CouldTeach(pupil, skill, goal)`: everybody who could, how far, how long, whose work stops; with a goal, no further than that. Whoever teaches the pupil already is one of them.
+- `WhyNotThem` (why it can't be these two), `WhyNoRoom` (why there is no place, or no bed) and `CouldStopFor`: each running lesson that would make room by stopping.
 - `BestTeacher(pupil, skill)`: takes them furthest; then quickest; then has no job; then is the least skilled *(Claude's, accepted: 3424)*.
-- `CouldLearn(unit)`: for each skill the level a lesson could reach now, or why none (star, Morale or Terror, nobody better).
+- `CouldLearn(unit)`: for each skill the level a lesson could reach now, or why none (star, Morale or Terror, nobody better). **It is offered as far as the stars carry it easily,** above that one level at a time; `Most` is how far it could go at all *(Claude's: [v6-screens.md](../v6-screens.md) "Teaching")*.
 - `BestLesson(unit)`: the one that brings most work a week; the main skill counts 3 times, a fighting skill 2 *(Claude's, accepted)*.
 - `MostToGain`: the opening order of the teaching screen, by that.
 

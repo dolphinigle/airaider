@@ -13,8 +13,8 @@ internal static class Choices
     /// <summary>Every order that says something about these people.</summary>
     public static IEnumerable<SortBy> Orders(Seq<PersonView> people)
     {
-        List<SortBy> orders = people.Any(person => person.Captive is not null)
-            ? [new(SortKind.Newest), SortBy.Level, new(SortKind.Price), new(SortKind.Obedience)]
+        List<SortBy> orders = people.Any(person => person.Learns is not null) ? [new(SortKind.Gain), SortBy.Level, new(SortKind.Place), new(SortKind.Spirits)]
+            : people.Any(person => person.Captive is not null) ? [new(SortKind.Newest), SortBy.Level, new(SortKind.Price), new(SortKind.Obedience)]
             : [SortBy.Level, new(SortKind.Place), new(SortKind.Spirits)];
         if (people.Count > 0) orders.AddRange(people[0].Attributes.Select(attribute => new SortBy(SortKind.Attribute, attribute.Attribute.Name)));
         orders.AddRange(people.SelectMany(person => person.Skills).Select(skill => skill.Skill.Name).Distinct().Order(StringComparer.Ordinal).Select(skill => new SortBy(SortKind.Skill, skill)));
@@ -50,6 +50,7 @@ internal static class Choices
         SortKind.Price => Signs.Numbers + "gold",
         SortKind.Obedience => Signs.Numbers + "obedience",
         SortKind.Newest => "time/calendar",
+        SortKind.Gain => Signs.Is + "teaching",
         _ => Signs.Skills + order.Of,
     };
 
@@ -61,6 +62,7 @@ internal static class Choices
         SortKind.Price => Line.Of("people/price"),
         SortKind.Obedience => Line.Of("people/obedience"),
         SortKind.Newest => Line.Of("people/newest"),
+        SortKind.Gain => Line.Of("people/most-to-gain"),
         SortKind.Attribute => Line.Of($"units/attributes/{order.Of}/name"),
         _ => Line.Of($"units/skills/{order.Of}/name"),
     };
@@ -69,6 +71,7 @@ internal static class Choices
     {
         PersonFilter.Mercs => Signs.Is + "merc",
         PersonFilter.Thralls => Signs.Is + "thrall",
+        PersonFilter.Captives => Signs.Is + "captive",
         PersonFilter.Idle => Signs.Is + "idle",
         PersonFilter.Away => Signs.Is + "on-a-quest",
         PersonFilter.Hurt => Signs.Is + "hurt",
@@ -81,6 +84,7 @@ internal static class Choices
     {
         PersonFilter.Mercs => Line.Of("people/filter/mercs"),
         PersonFilter.Thralls => Line.Of("people/filter/thralls"),
+        PersonFilter.Captives => Line.Of("people/filter/captives"),
         PersonFilter.Idle => Line.Of("people/filter/idle"),
         PersonFilter.Away => Line.Of("people/filter/away"),
         PersonFilter.Hurt => Line.Of("people/filter/hurt"),

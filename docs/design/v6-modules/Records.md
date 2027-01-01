@@ -194,7 +194,7 @@ None of them is a home step.
 
 > *Test:* a Hard quest won: 4, news. A Medium one: 2, none; but the first Medium one: 10, news. Its boss: 3, none.
 
-**The paper's front** ([events.md](../events.md)): one or two MUST events, two of them side by side, every one stamped BREAKING; a retirement or a return, alone or beside a MUST, never stamped ([epilogue.md](../epilogue.md) "The paper on that day"; 4214); else the queued or random one; else a large engraving without words. **The small news:** as many as happened, the rarest on top; at most two of them with a comment (2162), the front has its own.
+**The paper's front** ([events.md](../events.md)): one or two MUST events, two of them side by side, every one stamped BREAKING; a retirement or a return, alone or beside a MUST, never stamped ([epilogue.md](../epilogue.md) "The paper on that day"; 4214); else the queued or random one; else a large engraving without words. **The small news:** as many as happened, the rarest on top, each with its picture (4347); so fewer stand on the page in a busy week and the rest is behind "and 3 more"; at most two of them with a comment (2162), the front has its own.
 
 > *Test:* a raid and an escape in one week, and the queue has a first gift: the paper shows two fronts with the stamp; the gift waits.
 
@@ -242,7 +242,7 @@ None of them is a home step.
 
 **The special edition** (3419, 3434): the year's first paper. A MUST event, a retirement or a return takes the main place and the year is a band under it.
 
-**A small news is a story, so it is in no box:** who came back from a loan or was wounded for the first time has one, a small wound has a box. **Joined us** counts whoever was hired, won over, made a thrall, called back or born here and grown up. **On the year and by the eight of the year:** with the AI on it writes the comment (one request a week for all comments but the front's), else nobody speaks there *(Claude's)*. Written lines for both exist since 1 January 2027 (E-0684 `final/`, group `year`, three a moment) and are not in the game yet: v6-todo C62.
+**A small news is a story, so it is in no box:** who came back from a loan or was wounded for the first time has one, a small wound has a box. **Joined us** counts whoever was hired, won over, made a thrall, called back or born here and grown up. **On the year and by the eight of the year** (3444, 3552): each says a written line (three a moment, E-0684 group `year`; the award's row names the moment), merc or thrall, and the AI's words take its place as in every comment (one request a week for all but the front's). On the whole year speaks somebody here who won nothing and says nothing else in that paper. **Hard or good** *(Claude's)*: hard when Prestige at the end of its last week is lower than at the end of its first. *Test:* 50 after the first week, 10 at the end: the line of a hard year.
 
 **The year's page:** six numbers, the awards, then every week, its stories from the most stars down, the event before others at a tie; a quest counts 1, 2, 3 or 4 stars by difficulty; boxes at the foot, one a kind a week; more than eight people: seven and "+n".
 

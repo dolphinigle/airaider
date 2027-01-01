@@ -40,8 +40,9 @@ public sealed record SchoolView(Key<BuildingKind> Building, Line Name, int Tier,
 public sealed record TeachingView(Seq<PersonView> People, Seq<SchoolView> Schools);
 
 /// <summary>The lesson the player thinks of.</summary>
+/// <param name="For">None: what is best for them.</param>
 /// <param name="Teacher">None: the best.</param>
-public sealed record LessonAsked(Id<Unit> Pupil, LessonWish For, Id<Unit>? Teacher = null);
+public sealed record LessonAsked(Id<Unit> Pupil, LessonWish? For, Id<Unit>? Teacher = null);
 
 public abstract record LessonWish
 {
@@ -57,8 +58,8 @@ public abstract record LessonWish
 public sealed record TeacherView(PersonView Who, int Level, int? UpTo, int? Weeks);
 
 /// <summary>Where a lesson is to lead, and how far it could.</summary>
-/// <param name="Carried">The level their Morale or Terror lets them use.</param>
-public sealed record GoalView(Named<Skill> Skill, int Own, int Goal, int Most, int Carried)
+/// <param name="Carried">The level their Morale or Terror lets them use. None: every level.</param>
+public sealed record GoalView(Named<Skill> Skill, int Own, int Goal, int Most, int? Carried)
 {
     public bool CanBeLess => Goal > Own + 1;
     public bool CanBeMore => Goal < Most;
@@ -104,7 +105,7 @@ public static class TeachingShown
         Unit unit => new LessonWish.Learn(reading.BestLesson(pupil)?.Skill ?? unit.MainSkill),
     };
 
-    public static LessonCardView LessonCard(this Reading reading, LessonAsked asked) => asked.For switch
+    public static LessonCardView LessonCard(this Reading reading, LessonAsked asked) => (asked.For ?? reading.FirstWish(asked.Pupil)) switch
     {
         LessonWish.Learn learn => LearnCard(reading, asked, learn),
         LessonWish.Become become => BecomeCard(reading, asked, become),
@@ -174,7 +175,7 @@ public static class TeachingShown
     {
         Chance chance = reading.CouldLearn(asked.Pupil).First(one => one.Skill == learn.Skill);
         Lesson? runs = reading.OwnLesson(asked.Pupil) is { Aim: LearnSkill now } own && now.Skill == learn.Skill ? own : null;
-        int most = Math.Max(chance.Level, chance.Best?.Prospect.UpTo ?? 0), wanted = learn.UpTo ?? (runs?.Aim as LearnSkill)?.Target ?? most;
+        int most = chance.Most, wanted = learn.UpTo ?? (runs?.Aim as LearnSkill)?.Target ?? chance.Best?.Prospect.UpTo ?? most;
         int goal = Math.Clamp(wanted, Math.Min(chance.Level + 1, most), most);
         Seq<TeacherView> teachers = reading.CouldTeach(asked.Pupil, learn.Skill, goal)
             .Select(one => new TeacherView(reading.PersonView(one.Teacher), one.Level, one.Prospect.UpTo < goal ? one.Prospect.UpTo : null, one.Prospect.Weeks)).ToSeq();
@@ -187,7 +188,7 @@ public static class TeachingShown
         }
         LessonCardView card = new(reading.PersonView(asked.Pupil), learn, Named(reading, learn.Skill), teachers, teacher, teacher?.Weeks, LeftWorkOf(reading, asked.Pupil, teacher), null, [], chance.WhyNot?.Why)
         {
-            Goal = new(Named(reading, learn.Skill), chance.Level, goal, most, reading.CarriedInLessons(asked.Pupil)),
+            Goal = new(Named(reading, learn.Skill), chance.Level, goal, most, reading.CarriedInLessons(asked.Pupil) is var carried && carried < int.MaxValue ? carried : null),
         };
         return WithButtons(reading, card, runs, way);
     }

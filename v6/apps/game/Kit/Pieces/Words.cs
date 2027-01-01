@@ -10,7 +10,7 @@ public sealed partial class Words : Control
     private static readonly Dictionary<(string, TextSize, Weight), float> Widths = [];
     private const float LeastBeforeBreaking = .72f;
     private readonly TextParagraph _set = new();
-    private readonly TextSize _size;
+    private TextSize _size;
     private readonly Weight _weight;
     private string _text;
     private int _shown;
@@ -38,6 +38,19 @@ public sealed partial class Words : Control
     public int Least { get; init; } = Smallest;
     /// <summary>How much of it is written already, 0 to 1, letter by letter. Its place is that of the whole text.</summary>
     public float Written { get; set { if (field != value) { field = value; QueueRedraw(); } } } = 1;
+
+    /// <summary>How large it is where it has room.</summary>
+    public TextSize Letters
+    {
+        get => _size;
+        set
+        {
+            if (_size == value) return;
+            _size = value;
+            UpdateMinimumSize();
+            Fit();
+        }
+    }
 
     public string Text
     {

@@ -175,7 +175,7 @@ internal sealed partial class InsidePage : Control, IOpenPage
     {
         Part.Upgrades => new(Line.Of("fort-page/inside/upgrades"), view.Upgrades.CanBuy > 0 ? view.Upgrades.CanBuy : null),
         Part.Beds => new(Line.Of("fort-page/inside/beds")),
-        _ => new(view.Tiles is null ? Line.Of("fort-page/inside/room") : Line.Of("fort-page/inside/tiles")),
+        _ => new(view switch { { Tiles: not null } => Line.Of("fort-page/inside/tiles"), { Lessons: not null } => Line.Of("fort-page/inside/lessons"), { Classroom: not null } => Line.Of("fort-page/inside/captives"), _ => Line.Of("fort-page/inside/room") }),
     };
 
     private HBoxContainer Auto(AutoView auto)

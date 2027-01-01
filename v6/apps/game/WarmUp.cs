@@ -6,7 +6,10 @@ using Misfits.Game.Gallery;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Layers;
 using Misfits.Game.People;
+using Misfits.Game.People.Captives;
+using Misfits.Game.People.Teaching;
 using Misfits.Game.Screens;
+using Misfits.Modules;
 using Misfits.Session;
 using Misfits.Units;
 using Misfits.Views;
@@ -51,10 +54,36 @@ internal static class WarmUp
                     papers.AddChild(paper);
                     paper.Show(person, SortBy.Level, isPicked: true);
                 }
+            foreach (Control list in Lists(silent)) papers.AddChild(list);
             for (int frame = 0; frame < FramesEach || !kit.Turns.IsIdle; frame++) await main.ToSignal(main.GetTree(), SceneTree.SignalName.ProcessFrame);
             behind.CloseAll();
         }
         behind.QueueFree();
+    }
+
+    /// <summary>A row of each list with its large card: who learns, who teaches, who is a captive.</summary>
+    private static IEnumerable<Control> Lists(KitTools kit)
+    {
+        PersonView who = Anybody().First(), captive = Anybody().Last() with { Learns = new([new(new("melee"), 1, 2, null)], new("melee"), 1) };
+        Line name = Line.Of("people/man");
+        Command never = new BeginCompany();
+        Key<Skill> skill = new("melee");
+        TeachingRow learns = new(kit, (_, _) => { }, () => null);
+        TeacherRow teaches = new(kit, _ => { });
+        LessonSheet lesson = new(kit, _ => { }, _ => { });
+        TeacherView teacher = new(who, 2, null, 1);
+        LessonWish wish = new LessonWish.Learn(skill, 2);
+        ObeyingView obeys = new(captive, 1, Amount.Of(1), Amount.Of(5), Amount.Of(1), 4, new(Amount.Of(50), IsSet: false, IsForBuyer: false, never, null), IsFirst: false, never, Rests: false, never, null);
+        CaptiveRow row = new(kit, _ => { }, _ => obeys, _ => { }, () => { });
+        CaptiveSheet sheet = new(kit, _ => { }, _ => { });
+        foreach (Control each in new Control[] { learns, teaches, row }) each.CustomMinimumSize = new(1200, PersonRow.High);
+        foreach (Control each in new Control[] { lesson, sheet }) each.CustomMinimumSize = new(LargePaper.Wide, 1030);
+        learns.Show(who with { Learns = captive.Learns }, SortBy.Level, isPicked: true);
+        teaches.Show(teacher, skill, isPicked: true);
+        lesson.Show(new(who, wish, new(skill, name), [teacher], teacher, 1, [], never, [], null) { Goal = new(new(skill, name), 1, 2, 3, 5) }, new(who.Unit, wish));
+        row.Show(captive, SortBy.Level, isPicked: true);
+        sheet.Show(new(obeys, GoesFree: false, never, null, new(Units.Standing.Thrall, 4, null), new(Units.Standing.Merc, 4, null)));
+        return [learns, teaches, lesson, row, sheet];
     }
 
     /// <summary>One of everything that stands on the fort's page.</summary>

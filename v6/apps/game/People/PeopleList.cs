@@ -18,19 +18,25 @@ public sealed record PeopleListState(PickedBy By, bool IsCards = true, Id<Unit>?
 /// </summary>
 internal sealed partial class PeopleList : VBoxContainer
 {
+    private const float RowGap = 4;
     private readonly KitTools _kit;
     private readonly PickerBar _bar;
     private readonly Control _below = new() { SizeFlagsVertical = SizeFlags.ExpandFill, SizeFlagsHorizontal = SizeFlags.ExpandFill };
     private readonly Action<PeopleListState> _changed;
     private Seq<PersonView> _all = [], _shown = [];
+    private readonly Func<ListRow> _row;
+    private readonly List<PersonPaper> _papers = [];
     private ScrollList? _list;
 
     /// <param name="changed">Somebody else is picked, or it is sorted in another way: for the desk and for what stands beside the list.</param>
-    public PeopleList(KitTools kit, Seq<Seq<PersonFilter>> filters, PeopleListState state, Action<PeopleListState> changed)
+    /// <param name="row">A row of the list's own. None: it is the Roster's, and there are cards too.</param>
+    /// <param name="hasCards">There are cards beside its own rows.</param>
+    public PeopleList(KitTools kit, Seq<Seq<PersonFilter>> filters, PeopleListState state, Action<PeopleListState> changed, Func<ListRow>? row = null, bool hasCards = false)
     {
+        _row = row ?? (() => new PersonRow(kit, Pick));
         (_kit, State, _changed) = (kit, state, changed);
         AddThemeConstantOverride("separation", 10);
-        _bar = new(kit, filters, () => _all, _below, by => Become(State with { By = by }), isCards => Become(State with { IsCards = isCards }));
+        _bar = new(kit, filters, () => _all, _below, by => Become(State with { By = by }), row is null || hasCards ? isCards => Become(State with { IsCards = isCards }) : null);
         AddChild(_bar);
         AddChild(_below);
     }
@@ -38,7 +44,10 @@ internal sealed partial class PeopleList : VBoxContainer
     public PeopleListState State { get; private set; }
 
     /// <summary>Who stands large beside it: the one picked, or the first.</summary>
-    public PersonView? Picked => _shown.FirstOrDefault(person => person.Unit == State.Picked) ?? _shown.FirstOrDefault();
+    public PersonView? Picked => (KeepsPicked ? _all : _shown).FirstOrDefault(person => person.Unit == State.Picked) ?? _shown.FirstOrDefault();
+
+    /// <summary>Whoever is picked stays so when a filter leaves them out.</summary>
+    public bool KeepsPicked { get; init; }
 
     public void Show(Seq<PersonView> people)
     {
@@ -47,6 +56,24 @@ internal sealed partial class PeopleList : VBoxContainer
     }
 
     internal PickerBar Bar => _bar;
+
+    /// <summary>What the rows show beside the people is another now.</summary>
+    internal void Again()
+    {
+        foreach (PersonPaper paper in _papers) paper.Again();
+    }
+
+    internal void Pick(PersonView person)
+    {
+        if (person.Unit == Picked?.Unit) return;
+        Become(State with { Picked = person.Unit });
+    }
+
+    /// <summary>Scrolls to whoever is picked, if they are out of sight.</summary>
+    internal void Reveal()
+    {
+        if (_list is { Size.Y: > 0 } && Picked is { } picked && _shown.Index().FirstOrDefault(one => one.Item.Unit == picked.Unit) is { Item: not null, Index: var at }) _list.Reveal(at);
+    }
 
     /// <summary>How far down it is, in points.</summary>
     internal void ScrollTo(float down) => _list?.ScrollTo(down);
@@ -59,6 +86,7 @@ internal sealed partial class PeopleList : VBoxContainer
         {
             _list?.QueueFree();
             _list = null;
+            _papers.Clear();
         }
         Fill();
         _changed(state);
@@ -71,8 +99,8 @@ internal sealed partial class PeopleList : VBoxContainer
         if (_list is null)
         {
             _list = State.IsCards
-                ? new(_kit, PersonCard.High, () => new PersonCard(_kit, Pick), (row, at) => Put((PersonCard)row, at), Line.Of("people/nobody")) { Columns = 2 }
-                : new(_kit, PersonRow.High, () => new PersonRow(_kit, Pick), (row, at) => Put((PersonRow)row, at), Line.Of("people/nobody"));
+                ? new(_kit, PersonCard.High, () => Made(new PersonCard(_kit, Pick)), (card, at) => Put((PersonCard)card, at), Line.Of("people/nobody")) { Columns = 2 }
+                : new(_kit, ListRow.High, () => Made(_row()), (row, at) => Put((ListRow)row, at), Line.Of("people/nobody")) { Gap = RowGap };
             _list.SetAnchorsPreset(LayoutPreset.FullRect);
             _below.AddChild(_list);
             _below.MoveChild(_list, 0);
@@ -82,9 +110,9 @@ internal sealed partial class PeopleList : VBoxContainer
 
     private void Put(PersonPaper paper, int at) => paper.Show(_shown[at], State.By.Sort, _shown[at].Unit == Picked?.Unit);
 
-    private void Pick(PersonView person)
+    private PersonPaper Made(PersonPaper paper)
     {
-        if (person.Unit == Picked?.Unit) return;
-        Become(State with { Picked = person.Unit });
+        _papers.Add(paper);
+        return paper;
     }
 }

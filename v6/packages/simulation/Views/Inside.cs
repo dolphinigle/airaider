@@ -1,7 +1,9 @@
+using Misfits.Captives;
 using Misfits.Core;
 using Misfits.Fort;
 using Misfits.Items;
 using Misfits.Relics;
+using Misfits.Training;
 using Misfits.Units;
 using Misfits.Week;
 using Misfits.Work;
@@ -19,10 +21,15 @@ namespace Misfits.Views;
 /// <param name="Beds">Who lives here. None: nobody.</param>
 /// <param name="Stores">Only of the Warehouse.</param>
 /// <param name="Relics">Only of the Reliquary.</param>
-public sealed record InsideView(Key<BuildingKind> Building, Line Name, Line About, int Tier, Key<BuildingKind> Before, Key<BuildingKind> Next, RoomView Room, Seq<SeatView> Seats, Seq<UpgradeView> ForSale, WorkSumView? Sum, UpgradesView Upgrades, TogglesOfView? Toggles, Seq<GoodView> ToggleGoods, TilesView? Tiles, NeedPageView? Need, BedsView? Beds, StoresView? Stores, ReliquaryView? Relics);
+/// <param name="Lessons">None: nobody learns here.</param>
+/// <param name="Classroom">None: nobody is taught to obey here.</param>
+public sealed record InsideView(Key<BuildingKind> Building, Line Name, Line About, int Tier, Key<BuildingKind> Before, Key<BuildingKind> Next, RoomView Room, Seq<SeatView> Seats, Seq<UpgradeView> ForSale, WorkSumView? Sum, UpgradesView Upgrades, TogglesOfView? Toggles, Seq<GoodView> ToggleGoods, TilesView? Tiles, NeedPageView? Need, BedsView? Beds, StoresView? Stores, ReliquaryView? Relics, LessonsView? Lessons, ClassroomView? Classroom);
 
 /// <param name="Without">Of those who should have one.</param>
 public sealed record BedsView(Standing Whose, int Beds, Seq<PersonView> Who, Seq<PersonView> Without);
+
+/// <param name="Faster">How much faster than in a bare building lessons go.</param>
+public sealed record LessonsView(Seq<LessonView?> Places, Share Faster);
 
 public static class InsideShown
 {
@@ -36,7 +43,8 @@ public static class InsideShown
         return new(building, reading.BuildingName(building), reading.WordOf(building, "about"), all[at].Tier, all[(at + all.Count - 1) % all.Count].Kind, all[(at + 1) % all.Count].Kind, page.Fort.Rooms.First(room => room.Building == building),
             page.Jobs.FirstOrDefault(plate => plate.Building == building)?.Seats ?? [], upgrades.SeatsForSale(), reading.Def(building).Jobs.Any(job => job.IsWork) ? reading.WorkSum(building) : null, upgrades, toggles,
             toggles is null ? [] : page.Toggles.Goods.Where(good => toggles.Toggles.Any(toggle => toggle.Good.Key == good.Good)).ToSeq(), reading.TilesView(building, upgrades, coming),
-            reading.NeedPage(building, upgrades), Beds(reading, building), Has<OpensInventory>() ? reading.StoresView() : null, Has<OpensRelics>() ? reading.ReliquaryView() : null);
+            reading.NeedPage(building, upgrades), Beds(reading, building), Has<OpensInventory>() ? reading.StoresView() : null, Has<OpensRelics>() ? reading.ReliquaryView() : null,
+            Has<Teaches>() ? new(reading.TeachingView().Schools.First(school => school.Building == building).Places, reading.EffectivenessOf(building).Total - Share.All) : null, Has<TrainsCaptives>() ? reading.ClassroomView() : null);
 
         bool Has<T>() where T : Ability => reading.Def(building).Can.OfType<T>().Any();
     }

@@ -14,10 +14,11 @@ public sealed record Prospect(Waits Waits, int UpTo, Amount XpAWeek, int? Weeks)
 /// <param name="LeavesJob">The job that nobody does meanwhile.</param>
 public sealed record PossibleTeacher(Id<Unit> Teacher, int Level, Prospect Prospect, Seat? LeavesJob);
 
-/// <summary>What somebody could learn in a skill, with the best teacher there is; or why nothing.</summary>
+/// <summary>What somebody could learn in a skill, with the best teacher there is; or why nothing. It is offered only as far as their stars carry it easily: the last levels can take years.</summary>
+/// <param name="Most">How far it could go at all.</param>
 /// <param name="IsSlow">It goes on past what their stars carry easily.</param>
 /// <param name="Counts">How much a level of it does: most in their main skill, then in one for fighting.</param>
-public sealed record Chance(Key<Skill> Skill, int Level, PossibleTeacher? Best, Refusal? WhyNot, bool IsSlow, int Counts)
+public sealed record Chance(Key<Skill> Skill, int Level, int Most, PossibleTeacher? Best, Refusal? WhyNot, bool IsSlow, int Counts)
 {
     /// <summary>How many levels it would bring.</summary>
     public int Levels => Best is null ? 0 : Best.Prospect.UpTo - Level;
@@ -58,13 +59,14 @@ public static class Prospects
     /// <param name="goal">So far and no further. None: as far as they can.</param>
     public static Seq<PossibleTeacher> CouldTeach(this Reading reading, Id<Unit> pupil, Key<Skill> skill, int? goal = null) => InOrder(reading, pupil, skill, Better(reading, pupil, skill), goal);
 
-    public static PossibleTeacher? BestTeacher(this Reading reading, Id<Unit> pupil, Key<Skill> skill)
+    public static PossibleTeacher? BestTeacher(this Reading reading, Id<Unit> pupil, Key<Skill> skill, int? goal = null) => BestOf(reading, pupil, skill, Better(reading, pupil, skill), goal);
+
+    private static PossibleTeacher? BestOf(Reading reading, Id<Unit> pupil, Key<Skill> skill, Seq<(Id<Unit> Unit, int Level)> better, int? goal)
     {
-        Seq<(Id<Unit> Unit, int Level)> better = Better(reading, pupil, skill);
         if (better.Count == 0) return null;
         // Weeks are counted only for those who bring them furthest: with many people that is most of the work.
-        int furthest = Math.Min(better.Max(one => one.Level), reading.CarriedInLessons(pupil));
-        return InOrder(reading, pupil, skill, better.Where(one => one.Level >= furthest)) is [var best, ..] ? best : null;
+        int furthest = Math.Min(Math.Min(better.Max(one => one.Level), goal ?? int.MaxValue), reading.CarriedInLessons(pupil));
+        return InOrder(reading, pupil, skill, better.Where(one => one.Level >= furthest), goal) is [var best, ..] ? best : null;
     }
 
     /// <summary>One for each skill they have. A captive has none.</summary>
@@ -132,8 +134,10 @@ public static class Prospects
     private static Chance ChanceIn(Reading reading, Id<Unit> unit, Key<Skill> skill, OwnSkill own)
     {
         Refusal? no = reading.WhyCantLearn(unit, skill) ?? (own.Level >= reading.CarriedInLessons(unit) ? Refusal.Because("training/at-carried", ("who", new Somebody(unit))) : null);
-        PossibleTeacher? best = no is null ? reading.BestTeacher(unit, skill) : null;
-        return new(skill, own.Level, best, no ?? (best is null ? Refusal.Because("training/nobody-better") : null), IsSlow: reading.IsMastered(own), Counts());
+        Seq<(Id<Unit> Unit, int Level)> better = no is null ? Better(reading, unit, skill) : [];
+        PossibleTeacher? best = BestOf(reading, unit, skill, better, reading.IsMastered(own) ? own.Level + 1 : reading.CapOf(own.Star));
+        int most = best is null ? own.Level : Math.Min(better.Max(one => one.Level), reading.CarriedInLessons(unit));
+        return new(skill, own.Level, most, best, no ?? (best is null ? Refusal.Because("training/nobody-better") : null), IsSlow: reading.IsMastered(own), Counts());
 
         int Counts()
         {
