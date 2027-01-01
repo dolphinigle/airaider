@@ -130,3 +130,16 @@ The designer accepted the sizes ("the rest are good") but not two walls: the clo
 - **The mask gate** is E-0676 `q037-w13o` (Codex subscription; both prompts in `gate/`, for E-0676's are not in git): the gate slanted like the accepted ones, the guard at about three quarters of its height, turned to the left. The first try (`q037-w13n`) was steeper, its open gate at another slant. The old files stay.
 
 They are on the page of the sizes as its first tab (`walls.py page`, folder `airaider-data/curio-size-page-bulk`). **Nothing of it is in `sizes.json` yet; it waits for the designer.**
+
+**All 556 looked at (same evening; `walls.json`):** 342 stand on one spot, 209 have two ends, 5 could not be matched with their outline and stay. (How many change under the new rule: below, when it runs.) **32 gates and walls held by a person or an animal face us like the old mask gate** (the two ends of the wall less than .25 apart in height for its width), the mask gate among them; whether they are drawn again is the designer's word.
+
+**The designer turned skewing down (same evening):** "some of them are distortd"; "i think what you want to di nstea d"; "is push them very FORWARD"; "so clip the bottom screen"; "do NOT distort them"; "only thing you should do is just resize and offsets". Everything above about skewing, `stand`'s `skew` and the 36 and 12 degrees is over; it stands here as what was tried. On the mask gate: "the new guard mask gate is good but distoreted": the drawing (`q037-w13o`) is accepted, without the tilt.
+
+**The rule now (`walls.py lay`, `best`), for every wall and any curio:**
+- Only size (the same in both directions) and offset. The picture goes down until its far foot stands 110 points above the floor line (the road's far edge is at 203; at 140 Haiku still saw two of thirteen before the wall). What comes under the strip (from y 905, 90 under the line; `v6-midquest-measures.md`) is cut off, and that is wanted. Before and after the deed get the same numbers.
+- Full size; smaller, a tenth at a time and never under half, only when Haiku can't tell what it is or a face is cut. Asked "is it plain?" Haiku says yes to nearly everything, so it also names the thing without being told. That showed that at full size the bomb lay under the strip and only its cables were left.
+- **The thirteen:** far foot on the road for all but the open mask gate (Haiku: closed on the road, open before the wall; both have the same offset). Nine of the twelve walls at full size, and the gate; smaller: the clock spring .7, the stove .8, the bomb and the judge's hammer .9. Between 34 and 59 hundredths of a picture's height are cut off. The stove is taken for a cannon or a pipe at every size once its front is cut; whole it is seen as a stove.
+- **For the game:** where the place a skill lands on comes to lie under the strip (8 of the 12), the blow has to be shown at the strip's edge (y about 870) instead.
+- The mask gate's particle and touch points are made (`raw/cuts/q037-w13o-1a`, `b`; the two touch points set by Claude at the guard, for at the gate the one who tries would stand in front of the guard). It goes into the game together with the walls.
+
+**Still skewed:** the 554 walls with a tilt in `sizes.json`. They are done by the new rule as soon as the designer has answered.
