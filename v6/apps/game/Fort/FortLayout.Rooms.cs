@@ -20,6 +20,9 @@ public sealed partial class FortLayout
     /// <summary>How long a centimetre is on the walkways and the stairs.</summary>
     public const float OnTheWay = ShareInFort * UsualTall / Whole * RoomHigh / Tallest;
 
+    /// <summary>What the walls and floors leave free of a place.</summary>
+    public static Rect2 FrameOf(Spot where) => new(where.Column * Column + Wall / 2, FloorOf(where.Floor) - RoomHigh, RoomWide, RoomHigh);
+
     public static Rect2 PictureOf(Rect2 frame) => new(frame.Position - Beyond, frame.Size + Beyond * 2);
 
     /// <summary>The line on which one walks along a storey, before the walls and behind the railing.</summary>
@@ -30,7 +33,7 @@ public sealed partial class FortLayout
 
     private void Room(RoomView room, RoomPictures pictures, Figures figures)
     {
-        Rect2 frame = new(room.Where.Column * Column + Wall / 2, FloorOf(room.Where.Floor) - RoomHigh, RoomWide, RoomHigh);
+        Rect2 frame = FrameOf(room.Where);
         List<FortPerson> people = [];
         RoomPicture? picture = null;
         if (room.Building is { } building)

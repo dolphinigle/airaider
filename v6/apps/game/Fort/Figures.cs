@@ -58,8 +58,10 @@ public sealed class Figures(Tables tables)
 
     private static Frame FrameOf(Marks marks, Vector2 size)
     {
-        // Every sheet has the neck; of three hundred one lacks the chest or the waist.
-        Vector2 neck = Point("neck")!.Value, ground = new(neck.X, marks.Low * size.Y);
+        // Nobody's body was found whole in every pose: 234 of 6,222 sheets lack a neck somewhere. What is missing is guessed from what is nearest.
+        Vector2 low = new(size.X / 2, marks.Low * size.Y);
+        Vector2 neck = Point("neck") ?? (Point("shoulderL") is { } left && Point("shoulderR") is { } right ? (left + right) / 2 : Point("head")?.Lerp(low, .1f) ?? Point("crown")?.Lerp(low, .2f) ?? new(low.X, size.Y * .22f));
+        Vector2 ground = new(neck.X, low.Y);
         return new(neck, Point("chest") ?? neck.Lerp(ground, .14f), Point("waist") ?? neck.Lerp(ground, .32f),
             [.. (marks.Items ?? []).Where(item => item is { Grip: not null, Tip: not null }).Select(item => new HeldThing(At(item.Base ?? item.Grip!), At(item.Tip!), At(item.Grip!), item.Rests is not null))]);
 

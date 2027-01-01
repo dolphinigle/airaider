@@ -3,6 +3,7 @@ using Misfits.Core;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Pieces;
 using Misfits.Game.People;
+using Misfits.Units;
 using Misfits.Views;
 
 namespace Misfits.Game.Fort.Page;
@@ -26,6 +27,16 @@ public sealed partial class UnitTray(KitTools kit, Action<PersonView> shows) : S
 
     /// <summary>How much of the page it takes at the bottom.</summary>
     public float High => _rows == 0 ? SortHigh + 8 : SortHigh + 4 + _rows * (UnitCard.Whole.Y + Between) + 2;
+
+    /// <summary>Whose card lies there.</summary>
+    /// <param name="at">On the screen.</param>
+    public PersonView? PersonAt(Vector2 at) => _cards.Find(laid => laid.Card.GetGlobalRect().HasPoint(at))?.View;
+
+    /// <summary>Their card, if it is one of those that are seen.</summary>
+    public Control? CardOf(Id<Unit> unit) => _cards.Find(laid => laid.View.Unit == unit)?.Card;
+
+    /// <summary>The row of cards, where somebody can be put down.</summary>
+    public Rect2 Row => new(GlobalPosition + new Vector2(FiltersWide, Size.Y - High + SortHigh), new(Size.X - FiltersWide, High - SortHigh));
 
     public override void _Ready()
     {

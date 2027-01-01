@@ -69,7 +69,7 @@ internal sealed class Walks(Random dice)
 {
     /// <summary>In units of the fort a second, so that a step of 0.44 seconds is as long as a leg (unit-art.md, "Walk").</summary>
     public const float Speed = 400;
-    private const float Soonest = 20, Latest = 40, ShortestStay = 5, LongestStay = 9;
+    private const float Soonest = 20, Latest = 40, ShortestStay = 5, LongestStay = 9, CheerLong = 1.5f;
     /// <summary>When more than so many get another place at once, a week is over or a room has moved: then nobody walks there.</summary>
     private const int MostAtOnce = 4;
 
@@ -84,10 +84,22 @@ internal sealed class Walks(Random dice)
     private Dictionary<Id<Unit>, FortPerson> _homes = [];
     private FortLayout? _fort;
     private float _next = Soonest / 4;
+    private (Id<Unit> Unit, float Seconds) _cheers;
 
     /// <summary>Where somebody is who isn't at their place.</summary>
     /// <param name="IsVisiting">They stand in a room, not on the way.</param>
     public readonly record struct Whereabouts(Vector2 Feet, float Centimetre, bool GoesLeft, bool IsVisiting, float Far);
+
+    /// <summary>The player holds them: they are nowhere in the fort.</summary>
+    public Id<Unit>? InHand { get; set; }
+
+    /// <summary>The player puts them down at their next place, so they don't walk there.</summary>
+    public Id<Unit>? PutDown { private get; set; }
+
+    /// <summary>They are glad for a moment.</summary>
+    public void Cheer(Id<Unit> unit) => _cheers = (unit, CheerLong);
+
+    public bool IsCheering(Id<Unit> unit) => _cheers.Seconds > 0 && _cheers.Unit == unit;
 
     /// <summary>The fort is another one, or the same with something changed.</summary>
     public void Settle(FortLayout fort)
@@ -96,6 +108,7 @@ internal sealed class Walks(Random dice)
         (_fort, _homes) = (fort, fort.People.ToDictionary(person => person.Who.Unit));
         foreach (Id<Unit> gone in _walks.Keys.Where(unit => !_homes.TryGetValue(unit, out FortPerson? home) || before.GetValueOrDefault(unit) != home).ToList()) _walks.Remove(gone);
         List<FortPerson> moved = [.. _homes.Values.Where(home => home.Who.Behind is null && before.TryGetValue(home.Who.Unit, out FortPerson? old) && old.Room != home.Room)];
+        if (PutDown is { } put && moved.RemoveAll(home => home.Who.Unit == put) > 0) PutDown = null;
         if (moved.Count > MostAtOnce) return;
         foreach (FortPerson home in moved)
             if (WayTo(before[home.Who.Unit], home) is { } way) _walks[home.Who.Unit] = new(way, home, 0, IsForGood: true);
@@ -108,6 +121,7 @@ internal sealed class Walks(Random dice)
             walk.Gone += seconds;
             if (walk.Gone >= walk.Whole) _walks.Remove(unit);
         }
+        _cheers.Seconds -= seconds;
         _next -= seconds;
         if (_next > 0 || _fort is null) return;
         _next = Soonest + dice.NextSingle() * (Latest - Soonest);

@@ -1,6 +1,8 @@
 using Godot;
+using Misfits.Core;
 using Misfits.Game.People;
 using Misfits.Game.Pictures;
+using Misfits.Units;
 using Misfits.Views;
 
 namespace Misfits.Game.Fort;
@@ -47,6 +49,12 @@ internal sealed partial class FortPeople : Node2D, ISeen
         foreach (Dweller dweller in _all) dweller.Look(view, scale);
     }
 
+    /// <summary>Who is seen at this point of the fort; of several, the one in front.</summary>
+    public FortPerson? At(Vector2 at) => _all.LastOrDefault(dweller => dweller.IsAt(at))?.Person;
+
+    /// <summary>Where they stand now, and how long a centimetre is there.</summary>
+    public (Vector2 Feet, float Centimetre)? PlaceOf(Id<Unit> unit) => _all.Find(dweller => dweller.Person.Who.Unit == unit) is { } one ? (one.Position, one.Centimetre) : null;
+
     public override void _Process(double delta)
     {
         if (_walks is null) return;
@@ -54,6 +62,8 @@ internal sealed partial class FortPeople : Node2D, ISeen
         _walks.Pass((float)delta);
         foreach (Dweller dweller in _all)
         {
+            Id<Unit> unit = dweller.Person.Who.Unit;
+            dweller.IsHeld = _walks.InHand == unit;
             Walks.Whereabouts? away = _walks.Of(dweller.Person);
             bool isOnTheWay = away is { IsVisiting: false };
             if (isOnTheWay != dweller.IsOnTheWay)
@@ -64,7 +74,7 @@ internal sealed partial class FortPeople : Node2D, ISeen
             if (away is { } where) dweller.Stand(where.IsVisiting ? "idle" : Rhythm.Walking(where.Far), where.Feet, where.Centimetre, where.GoesLeft);
             else
             {
-                string pose = Rhythm.PoseOf(dweller.Person.Who, _time);
+                string pose = _walks.IsCheering(unit) ? "celebrate" : Rhythm.PoseOf(dweller.Person.Who, _time);
                 if (dweller.Stand(pose, dweller.Person.Feet, dweller.Person.Centimetre, dweller.Person.IsMirrored)) Posed?.Invoke(dweller.Person, pose);
             }
         }

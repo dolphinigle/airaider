@@ -69,7 +69,8 @@ internal static class WarmUp
             new(1, new("spring"), RaidIn: 3, Tier: 1, some, new(some, some, Grace: 2, new(Share.Percent(20), Share.Percent(40))), new(some, some), some, some, new(some, -some), new(1, 4), new(some, some), 1, 1),
             [new(Goes.Build), new(Goes.Fortune, 2), new(Goes.Market, 0, name)],
             new([new(new("work-yard"), name, [new(new("wood"), name, some, some, Amount.Zero), new(new("water"), name, Amount.Zero, Amount.Zero, some), new(new("clay"), name, some, -some, some * 2)])]),
-            Anybody().ToSeq());
+            Anybody().ToSeq(),
+            [new(new("work-yard"), new(1, Spot.Ground), name, 1, new(PlateKind.Goods, some, IsShort: true), IsAuto: false, [new("work", IsBed: false, Anybody().First(), some, IsAway: false), new("work", IsBed: false, null, null, IsAway: false)])]);
     }
 
     private static IEnumerable<PersonView> Anybody() => new[] { Units.Standing.Merc, Units.Standing.Thrall, Units.Standing.Captive }.Select(standing => new PersonView(new(1), standing, "Ann", new("northerner"), Gender.Man, new(ForSure), Star.Lowest, 1, Share.All,

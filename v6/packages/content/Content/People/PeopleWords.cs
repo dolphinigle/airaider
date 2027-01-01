@@ -55,10 +55,15 @@ public sealed class PeopleWords(string contentFolder, string language)
 
     /// <summary>What somebody could say now: the player's own lines, or the AI's, before those of everybody like them.</summary>
     /// <param name="does">The skill or style, at a moment with other lines for each.</param>
-    public Seq<SpokenLine> LinesOf(Reading reading, Id<Unit> unit, Moment moment, string? does = null)
+    public Seq<SpokenLine> LinesOf(Reading reading, Id<Unit> unit, Moment moment, string? does = null) => LinesFor(reading, unit, moment, does)();
+
+    /// <summary>The same in two steps: whose lines they are is read at once; what is returned takes them from the disk, and may do it beside the game.</summary>
+    public Func<Seq<SpokenLine>> LinesFor(Reading reading, Id<Unit> unit, Moment moment, string? does = null)
     {
-        if (reading.OwnWordsOf(unit).Lines.GetValueOrDefault(moment.Key) is { } own) return own.Says.Select(line => new SpokenLine(line, null)).ToSeq();
-        return LinesOf(reading.TongueOf(unit), reading.Unit(unit).Gender, moment, does);
+        if (reading.OwnWordsOf(unit).Lines.GetValueOrDefault(moment.Key) is { } own) return () => own.Says.Select(line => new SpokenLine(line, null)).ToSeq();
+        Tongue tongue = reading.TongueOf(unit);
+        Gender gender = reading.Unit(unit).Gender;
+        return () => LinesOf(tongue, gender, moment, does);
     }
 
     /// <summary>The life of theirs that was dealt, with what their background is shown as. The end is empty where the player knows it.</summary>

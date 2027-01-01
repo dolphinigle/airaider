@@ -12,7 +12,7 @@ play() {
 # The largest company there can be, for the lists of people.
 { dotnet build tools/saves/Saves.csproj -v q -clp:NoSummary -m:2 && dotnet .build/bin/Saves/debug/Misfits.Saves.dll .build/saves; } > "$said" 2>&1 || { cat "$said"; exit 1; }
 play --pause; ended=$?
-if [[ $ended = 3 ]]; then echo "Not measured: other programs keep the PC busy."; exit 3; fi
+if [[ $ended = 3 ]]; then grep '^Not measured' "$said" || echo "Not measured: other programs keep the PC busy."; exit 3; fi
 if [[ $ended = 0 ]] || ! grep -q '^LAGS.*on purpose' "$said"; then cat "$said"; echo "The test doesn't see a pause of 20 ms, so it is worth nothing."; exit 1; fi
 play; ended=$?
 grep -E '^Drawn|^ok |^busy |^LAGS|^FAULT|^ERROR|lags\.$|^Not all' "$said" || cat "$said"

@@ -8,7 +8,7 @@ dotnet build tools/saves/Saves.csproj -v q -clp:NoSummary -m:2; dotnet .build/bi
 "$GODOT" --headless --path apps/game --import > "$to/import.log" 2>&1
 take() { # name of the log, more options
   local log=$to/$1.log; shift
-  env -u WAYLAND_DISPLAY timeout -k 2 50 xvfb-run -a -s "-screen 0 1920x1080x24" "$GODOT" --path apps/game --display-driver x11 --audio-driver Dummy --resolution 1920x1080 \
+  env -u WAYLAND_DISPLAY timeout -k 2 200 xvfb-run -a -s "-screen 0 1920x1080x24" "$GODOT" --path apps/game --display-driver x11 --audio-driver Dummy --resolution 1920x1080 \
     -- "--kit=$views" "--pictures=$to" "$@" > "$log" 2>&1 || { echo "ENDED BADLY: $log"; return 1; }
   ! grep -E '^ERROR|Unhandled|^   at ' "$log" || { echo "FAULT: $log"; return 1; }
 }

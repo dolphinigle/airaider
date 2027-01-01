@@ -31,8 +31,9 @@ internal sealed class LagTest(Node on, KitTools kit, OpenThings open)
 
     private enum Verdict { Holds, Lags, NotMeasured }
 
-    private readonly FortPageView _full = SomeCompany.Of("full").FortPageView(coming: null);
+    private readonly Reading _company = SomeCompany.Of("full");
     private readonly List<double> _work = [];
+    private FortPageView Full => field ??= _company.FortPageView(coming: null);
     private int _waited;
     private long _began;
     private double _stood;
@@ -58,6 +59,11 @@ internal sealed class LagTest(Node on, KitTools kit, OpenThings open)
         RenderingServer.FramePostDraw += () => _work.Add(Stopwatch.GetElapsedTime(_began).TotalMilliseconds - (Stood() - _stood));
         await Wait(60);
         GD.Print($"Drawn at {on.GetViewport().GetVisibleRect().Size} by {RenderingServer.GetVideoAdapterName()}");
+        if (RenderingServer.GetVideoAdapterType() == RenderingDevice.DeviceType.Cpu)
+        {
+            GD.Print("Not measured: no graphics card can be used, the processor draws. After an update of its driver the PC must be started anew.");
+            return Verdict.NotMeasured;
+        }
         List<Verdict> verdicts = [];
         foreach (Step step in Steps(isPaused)) verdicts.Add(await Judge(step));
         Verdict all = verdicts.Contains(Verdict.Lags) ? Verdict.Lags : verdicts.Contains(Verdict.NotMeasured) ? Verdict.NotMeasured : Verdict.Holds;
@@ -78,6 +84,7 @@ internal sealed class LagTest(Node on, KitTools kit, OpenThings open)
             yield return People(areCards: false);
             yield return FortChanges();
             yield return FortMoves();
+            yield return SomebodyIsCarried();
             foreach (string heavy in Heaviest) yield return ComesIn(heavy);
         }
     }
@@ -117,7 +124,7 @@ internal sealed class LagTest(Node on, KitTools kit, OpenThings open)
     private Step FortChanges()
     {
         FortPage? fort = null;
-        FortPageView one = _full, other = one with
+        FortPageView one = Full, other = one with
         {
             Fort = one.Fort with { Season = new("winter"), HasSnow = true },
             People = [.. one.People.Reverse()],
@@ -154,11 +161,36 @@ internal sealed class LagTest(Node on, KitTools kit, OpenThings open)
         });
     }
 
+    /// <summary>All 55 buildings say what they think of the one in hand, and the Jobs layer comes and goes.</summary>
+    private Step SomebodyIsCarried()
+    {
+        FortPage? fort = null;
+        PersonView who = _company.Roster().First(person => person.Place is not null && _company.WhyNotHeld(person.Unit) is null);
+        return new("somebody is lifted, carried over the whole fort and let go", async () =>
+        {
+            fort = OpenFort();
+            await Wait(60);
+            while (!kit.Pictures.IsComplete) await Wait(1);
+        }, async () =>
+        {
+            Rect2 free = fort!.FreeForFort;
+            fort.Hand!.Hold(who, free.GetCenter());
+            for (int frame = 0; frame < 90; frame++)
+            {
+                fort.Hand.Point(free.Position + free.Size * new Vector2(.5f + .45f * MathF.Sin(frame * .21f), frame / 90f));
+                await Wait(1);
+            }
+            fort.Hand.PutBack();
+            await Wait(30);
+        });
+    }
+
     private FortPage OpenFort()
     {
         FortPage fort = new(kit, _ => { });
         open.Open(fort, Layer.Page);
-        fort.Show(_full);
+        fort.CanMove(new(() => _company, _ => false, (_, _, _) => { }));
+        fort.Show(Full);
         return fort;
     }
 

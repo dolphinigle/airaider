@@ -11,6 +11,7 @@
     <ProjectReference Include="../Units/Units.csproj" />
     <ProjectReference Include="../Vacation/Vacation.csproj" />
     <ProjectReference Include="../Views/Views.csproj" />
+    <ProjectReference Include="../Week/Week.csproj" />
     <ProjectReference Include="../Work/Work.csproj" />
   </ItemGroup>
 </Project>

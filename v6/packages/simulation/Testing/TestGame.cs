@@ -14,6 +14,7 @@ public sealed class TestGame
 
     private static readonly Lazy<ContentFiles> OwnContent = new(() => ContentFolder.Read(Folder));
     private readonly Rules _rules;
+    private readonly Lock _copies = new();
 
     public TestGame(params IEnumerable<Module> modules) : this(new Rules(Content, [.. modules, new TryingModule()])) { }
 
@@ -26,8 +27,11 @@ public sealed class TestGame
     /// <summary>A new game by the same rules. Reading all content takes far longer than a test.</summary>
     public TestGame Again() => new(_rules);
 
-    /// <summary>Another game that begins where this one is now. What was worked out here isn't known there.</summary>
-    public TestGame Copy() => new(_rules, State);
+    /// <summary>Another game that begins where this one is now. What was worked out here isn't known there. Tests that run side by side may copy the same one.</summary>
+    public TestGame Copy()
+    {
+        lock (_copies) return new(_rules, State);
+    }
 
     /// <summary>The rows and numbers in it.</summary>
     public static ContentFiles Content => OwnContent.Value;

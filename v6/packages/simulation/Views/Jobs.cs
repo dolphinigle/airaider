@@ -1,0 +1,134 @@
+using Misfits.Core;
+using Misfits.Fort;
+using Misfits.Needs;
+using Misfits.Stock;
+using Misfits.Units;
+using Misfits.Week;
+using Misfits.Work;
+
+namespace Misfits.Views;
+
+/// <summary>What the one number of a building is of.</summary>
+public enum PlateKind
+{
+    /// <summary>What its goods gain or lose this week, all together.</summary>
+    Goods,
+    Prestige,
+    Spirits,
+    Control,
+    /// <summary>What its people put out, in its own measure.</summary>
+    Output,
+}
+
+/// <param name="IsShort">It is not enough: the building lies on red.</param>
+public sealed record PlateNumber(PlateKind Kind, Amount HowMuch, bool IsShort);
+
+/// <summary>A place at a building.</summary>
+/// <param name="Job">Which of the building's jobs. None: somebody who teaches a lesson here, and has no place of their own.</param>
+/// <param name="Who">None: it is free.</param>
+/// <param name="Level">What they work at in the skill of the job. None: a sickbed.</param>
+public sealed record SeatView(string? Job, bool IsBed, PersonView? Who, Amount? Level, bool IsAway);
+
+/// <summary>A building where one can work, and who does.</summary>
+/// <param name="Where">Its room.</param>
+/// <param name="Number">None: nothing of it can be counted.</param>
+/// <param name="IsAuto">It chooses by itself what it makes (4149).</param>
+public sealed record BuildingPlateView(Key<BuildingKind> Building, Spot Where, Line Name, int Tier, PlateNumber? Number, bool IsAuto, Seq<SeatView> Seats);
+
+/// <summary>What a building says to somebody who is held over it.</summary>
+/// <param name="Does">Sent when they are let go here. None: it doesn't take them, or it is where they are.</param>
+/// <param name="Gain">What the building puts out more then.</param>
+/// <param name="Skill">What they would work with; where it doesn't take them, what they lack for it.</param>
+/// <param name="Out">Who makes room for them.</param>
+/// <param name="OutGoes">Where that one works then. None: nowhere.</param>
+/// <param name="WhyNot">Why it doesn't take them.</param>
+public sealed record PlaceView(Key<BuildingKind> Building, Command? Does, Amount Gain, Key<Skill>? Skill, Id<Unit>? Out, Key<BuildingKind>? OutGoes, Line? WhyNot);
+
+/// <summary>Jobs as they are seen over the fort and beside it, and moving somebody from one to another.</summary>
+public static class JobsShown
+{
+    private static readonly Derived<(Key<BuildingKind> Building, bool _), Seq<SeatView>> Seats = new("places of a building", (reading, of) => reading.Def(of.Building).Jobs.SelectMany(job =>
+    {
+        Seat seat = new(of.Building, job.Name);
+        return reading.Sitting(seat).Select(unit => new SeatView(job.Name, !job.IsWork, reading.PersonView(unit), job.Skill is { } skill ? reading.WorkingLevel(unit, skill).Total : null, reading.IsAway(unit)))
+            .Concat(Enumerable.Repeat(new SeatView(job.Name, !job.IsWork, null, null, IsAway: false), Math.Max(0, reading.FreeSeats(seat))));
+    }).Concat(reading.Workers(of.Building).Where(unit => reading.DutyOf(unit)?.Teaches is not null).Select(teacher => new SeatView(null, IsBed: false, reading.PersonView(teacher), null, IsAway: false))).ToSeq());
+
+    /// <param name="coming">What the week will bring; until it is there, goods stand still.</param>
+    public static Seq<BuildingPlateView> JobPlates(this Reading reading, Forecast? coming)
+    {
+        Dictionary<Holding, Amount> after = coming?.Stock.ToDictionary(one => one.What, one => one.After) ?? [];
+        return reading.Buildings().Where(building => reading.Def(building.Kind).Jobs.Count > 0).Select(building => new BuildingPlateView(
+            building.Kind, reading.RoomsOf(building.Kind)[0], reading.BuildingName(building.Kind), building.Tier, NumberOf(reading, building.Kind, after), reading.PaintingOf(building.Kind).IsAuto, reading.Get(Seats, (building.Kind, false)))).ToSeq();
+    }
+
+    /// <summary>What a building says to them. It is the command itself, tried on the side, so it can't promise what doesn't come.</summary>
+    /// <param name="onto">They are held over this worker of it: the two change places, if both can.</param>
+    public static PlaceView PlaceFor(this Reading reading, Id<Unit> unit, Key<BuildingKind> building, Id<Unit>? onto = null)
+    {
+        // A place that must be bought first is none yet.
+        Seq<Job> jobs = reading.Def(building).Jobs.Where(job => reading.Seats(building, job) > 0).ToSeq();
+        PlaceView stays = new(building, null, Amount.Zero, null, null, null, null);
+        if (jobs.Count == 0) return stays with { WhyNot = Line.Of("fort-page/hand/no-jobs") };
+        Seat? now = reading.SeatOf(unit);
+        if (now?.Building == building && (onto is null || onto == unit)) return stays;
+        Line? whyNot = null;
+        Key<Skill>? lacks = null;
+        PlaceView? best = null;
+        foreach (Job job in jobs)
+        {
+            Seat seat = new(building, job.Name);
+            if (reading.WhyCantWork(unit, seat) is { } no)
+            {
+                if (!job.IsWork || whyNot is not null) continue;
+                whyNot = no.Why;
+                lacks = job.Skill is { } skill && !reading.SkillsOf(unit).ContainsKey(skill) ? skill : null;
+                continue;
+            }
+            if (seat == now || WhoMakesRoom(reading, unit, seat, onto) is not (true, var other)) continue;
+            GiveJob give = new(unit, seat) { InPlaceOf = other };
+            Tried<(Amount Output, Key<BuildingKind>? OutGoes)> tried = reading.If(give, after => (OutputOf(after.Now, building), other is { } left ? after.Now.SeatOf(left)?.Building : null));
+            if (tried.Refused is { } refused)
+            {
+                whyNot ??= refused.Why;
+                continue;
+            }
+            PlaceView place = stays with { Does = give, Gain = tried.Found.Output - OutputOf(reading, building), Skill = job.Skill, Out = other, OutGoes = tried.Found.OutGoes };
+            if (best is null || place.Gain > best.Gain) best = place;
+        }
+        return best ?? stays with { Skill = lacks, WhyNot = whyNot ?? Line.Of("fort-page/hand/all-away") };
+    }
+
+    /// <summary>What takes their job away. Null: they have none.</summary>
+    public static Command? ToNoJob(this Reading reading, Id<Unit> unit) => reading.SeatOf(unit) is null ? null : new TakeOffJob(unit);
+
+    /// <summary>Why they can't be moved about now: they are away, or in bed.</summary>
+    public static Line? WhyNotHeld(this Reading reading, Id<Unit> unit) =>
+        reading.WhyOnTheRun(unit)?.Why ?? (reading.IsAway(unit) ? Line.Of("fort-page/hand/away") : reading.IsPatient(unit) || reading.IsLaidUp(unit) ? Line.Of("fort-page/hand/healing") : null);
+
+    /// <summary>A free place goes before pushing somebody out; else whoever does least goes. On a worker who can take the other's place, the two change.</summary>
+    /// <returns>That nobody can come, where everybody is away.</returns>
+    private static (bool CanCome, Id<Unit>? Other) WhoMakesRoom(Reading reading, Id<Unit> unit, Seat seat, Id<Unit>? onto)
+    {
+        bool isFree = reading.FreeSeats(seat) > 0;
+        if (onto is { } under && reading.SeatOf(under) == seat && !reading.IsAway(under) && (!isFree || reading.SeatOf(unit) is { } old && reading.WhyCantWork(under, old) is null)) return (true, under);
+        if (isFree) return (true, null);
+        if (reading.JobOf(seat)!.Skill is not { } skill) return (false, null);
+        Seq<Id<Unit>> there = reading.Sitting(seat).Where(one => !reading.IsAway(one)).OrderBy(one => reading.WorkOf(one, seat.Building, skill)).ToSeq();
+        return there.Count == 0 ? (false, null) : (true, there[0]);
+    }
+
+    private static Amount OutputOf(Reading reading, Key<BuildingKind> building) => reading.TurnOf(building)?.Output ?? Amount.Zero;
+
+    private static PlateNumber? NumberOf(Reading reading, Key<BuildingKind> building, Dictionary<Holding, Amount> after)
+    {
+        BuildingGroup group = reading.Def(building).Group;
+        if (group is BuildingGroup.Gatherers or BuildingGroup.Workshops)
+        {
+            Amount net = reading.Unlocked(building).Select(recipe => Holdings.Of(recipe.Makes)).Distinct().Aggregate(Amount.Zero, (all, what) => all + after.GetValueOrDefault(what, reading.Held(what)) - reading.Held(what));
+            return new(PlateKind.Goods, net, net < Amount.Zero);
+        }
+        PlateKind kind = group switch { BuildingGroup.Prestige => PlateKind.Prestige, BuildingGroup.Morale => PlateKind.Spirits, _ when reading.Def(building).Can.Any(can => can is GivesControl) => PlateKind.Control, _ => PlateKind.Output };
+        return new(kind, OutputOf(reading, building), kind == PlateKind.Control && reading.Thralls().Count > 0 && reading.Control() < reading.Defiance());
+    }
+}

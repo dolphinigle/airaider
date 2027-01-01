@@ -72,6 +72,7 @@ public sealed partial class FortStage(KitTools kit) : Control
         if (next.People is { } people) people.Posed += (person, pose) => Posed?.Invoke(person, pose);
         if (before is null) AddChild(next);
         next.Visible = true;
+        ShowPeople();
         MoveChild(next, 0);
         if (IsInsideTree() && Size.X > 0) Fit();
         return true;
@@ -118,6 +119,9 @@ public sealed partial class FortStage(KitTools kit) : Control
                 Move(_camera.Zoomed(wheel.ButtonIndex == MouseButton.WheelUp ? Step : 1 / Step, wheel.Position, Size, _farthest));
                 break;
             case InputEventMouseMotion motion when _isDragged: Move(_camera with { Middle = _camera.Middle - motion.Relative / _camera.Scale }); break;
+            case InputEventMouseMotion motion:
+                MouseDefaultCursorShape = PersonAt(motion.Position) is null ? CursorShape.Arrow : CursorShape.PointingHand;
+                return;
             default: return;
         }
         _isMoved = true;

@@ -1,10 +1,16 @@
 using Godot;
 using Misfits.Core;
+using Misfits.Fort;
+using Misfits.Game.Fort;
+using Misfits.Game.Fort.Page;
+using Misfits.Game.Fort.Page.Held;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Layers;
 using Misfits.Game.Kit.Pieces;
 using Misfits.Game.Screens;
 using Misfits.Session;
+using Misfits.Units;
+using Misfits.Views;
 
 namespace Misfits.Game.Gallery;
 
@@ -41,6 +47,7 @@ internal sealed class KitTrial(Node on, KitTools kit, OpenThings open)
         if (Directory.Exists(folder)) Directory.Delete(folder, recursive: true);
         Saves saves = new(Path.Combine(folder, "saves"));
         (Control ground, OpenGame game) = await Opened();
+        await MovingPeople((FortPage)ground.FindChildren("*", owned: false).First(node => node is FortPage), game);
         WoodenBoard board = (WoodenBoard)ground.FindChildren("*", owned: false).First(node => node is WoodenBoard);
         for (int week = 1; week <= Weeks; week++)
         {
@@ -72,6 +79,50 @@ internal sealed class KitTrial(Node on, KitTools kit, OpenThings open)
             game.Leave();
             ground.QueueFree();
         }
+    }
+
+    /// <summary>Somebody gets a job by a drag, loses it by presses, can't work at the gate, and Escape lets them go home.</summary>
+    private async Task MovingPeople(FortPage page, OpenGame game)
+    {
+        Reading now = game.Reading!;
+        Key<BuildingKind> yard = new("work-yard");
+        FortRoom room = page.Stage.Layout!.Rooms.First(one => one.Room.Building == yard), gate = page.Stage.Layout!.Rooms.First(one => one.Room.Building == new Key<BuildingKind>("gate"));
+        Id<Unit> who = page.Stage.Layout!.People.Select(person => person.Who.Unit).First(unit => now.PlaceFor(unit, yard).Does is not null);
+        Vector2 In(FortRoom one) => page.Stage.OnPage(one.Frame).GetCenter();
+        Vector2 Of(Id<Unit> unit) => page.Stage.PlaceOf(unit) is var (feet, centimetre) ? feet - new Vector2(0, 80 * centimetre) : default;
+
+        await Drag(Of(who), In(room));
+        Must(page.Hand!.Says is { Does: not null } says && Equals(says.Place, yard), "the work yard takes them", page.Hand.Says);
+        Must(page.Jobs.Visible && !page.Stage.HasPeople, "while somebody is held the Jobs layer is there");
+        await Hold(In(room), false);
+        await Settle(90);
+        Must(now.PersonView(who).Place == yard, "let go over a room they work there", now.PersonView(who).Place);
+        Must(!page.Jobs.Visible && page.Stage.HasPeople && page.Hand.Holds is null, "then the fort is as it was");
+
+        await Drag(Of(who), In(gate));
+        Must(page.Hand.Says?.Welcome == Welcome.Refused, "the gate has no job for them", page.Hand.Says);
+        await Hold(In(gate), false);
+        await Settle(60);
+        Must(now.PersonView(who).Place == yard, "refused they go back", now.PersonView(who).Place);
+
+        await Click(Of(who));
+        Must(page.Hand.Holds?.Unit == who, "a press picks up as well", page.Hand.Holds);
+        await Key(Godot.Key.Escape);
+        await Settle(60);
+        Must(page.Hand.Holds is null && open.IsGroundOnTop && now.PersonView(who).Place == yard, "Escape puts them back and opens nothing");
+        await Click(Of(who));
+        await Click(page.Tray.Row.GetCenter());
+        await Settle(90);
+        Must(now.PersonView(who).Place is null, "put down on the row of cards they have no job", now.PersonView(who).Place);
+    }
+
+    private async Task Drag(Vector2 from, Vector2 to)
+    {
+        await Point(from);
+        await Settle();
+        await Hold(from, true);
+        for (int step = 1; step <= 8; step++) await Point(from.Lerp(to, step / 8f));
+        await Settle(20);
     }
 
     private async Task Buttons()

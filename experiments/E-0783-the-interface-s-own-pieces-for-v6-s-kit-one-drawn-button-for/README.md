@@ -51,6 +51,8 @@ One black and white drawing serves every state, colour and length. All 18 pieces
 
 **The wooden board, 01:41:** the accepted board of E-0669 has "Next Week" painted into it, and words are live text. One call with that picture attached, 45 seconds: the same board, empty (`prompts/board.txt`, `cut_board.py`). A fresh look (Haiku): no letters, no leftover, both branches whole.
 
+**A prettier sign for End Week, 1 January 2027 (point 4152: "it should be prettier"):** one call, 76 seconds, with the plain board attached (`prompts/end-week.txt`): the same red field, a golden wolf's head with laurel at each end, a sun above, a leaf below, two iron rings to hang from. `cut_board.py end-week` cuts it out, also inside the rings. It takes the plain board's place in the Kit. *The wolf is Claude's; the designer hasn't seen it yet.*
+
 **`bar`, the top bar's twelve things and its paper, 1 January:** one call. The first version had been cut out of E-0673's concept picture, against point 4191; so they were drawn for the game, with that picture attached for the look only. A fresh look (Haiku): all twelve whole, in order, no letters, the shield empty. `python3 cut_fort.py` puts them into `v6/apps/game/Kit/printed`, together with the nine empty unit cards, which are pieces of their own already (E-0669).
 
 **`people`, the papers of the three kinds of people, 1 January:** one call, no refusal (`prompts/people.txt`, the look of `screens/roster-cards` and `captives-cards`): a merc's form, a thrall's work card, a captive's writ, a paper clip, a wax seal, a blue ring, a red square. A fresh look (Haiku): all seven whole and apart, plain inside, no letters. `python3 cut_people.py` puts them into `Kit/printed`.

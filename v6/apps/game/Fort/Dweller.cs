@@ -8,7 +8,7 @@ namespace Misfits.Game.Fort;
 internal sealed partial class Dweller : Node2D
 {
     // How far shadow and light reach beyond the drawing, in units of the fort; and what the breath needs, as a share of its height.
-    private const float Around = 16, Beside = 64, Breath = .035f;
+    private const float Around = 16, Beside = 64, Breath = .035f, Easy = 10;
     private static readonly StringName Fort = "fort", Side = "side", Box = "box", Area = "area", Cell = "cell";
     private static readonly Shader Look_ = GD.Load<Shader>("res://Fort/shaders/people.gdshader");
 
@@ -32,6 +32,27 @@ internal sealed partial class Dweller : Node2D
     public FortPerson Person { get; }
     public FootShadow Shadow { get; } = new();
     public bool IsOnTheWay { get; set; }
+    public float Centimetre => _centimetre;
+
+    /// <summary>The player has them in hand: they aren't here.</summary>
+    public bool IsHeld
+    {
+        get;
+        set
+        {
+            if (field == value) return;
+            field = value;
+            See();
+        }
+    }
+
+    /// <summary>Whether this point of the fort is on them.</summary>
+    public bool IsAt(Vector2 at)
+    {
+        if (!Visible || _pose is null) return false;
+        Vector2 size = _pose.SizeAt(_centimetre);
+        return new Rect2(Position - size * new Vector2(.5f, _pose.Feet.Y), size).Grow(Easy).HasPoint(at);
+    }
 
     /// <returns>Whether another pose is seen now.</returns>
     public bool Stand(string pose, Vector2 feet, float centimetre, bool isMirrored)
@@ -88,7 +109,7 @@ internal sealed partial class Dweller : Node2D
     {
         if (_pose is null || _scale <= 0) return;
         Vector2 size = _area.Size * _centimetre / _pose.PerCentimetre;
-        bool isSeen = _view.Intersects(new(Position - new Vector2(size.X, size.Y), size * new Vector2(2, 1.1f)));
+        bool isSeen = !IsHeld && _view.Intersects(new(Position - new Vector2(size.X, size.Y), size * new Vector2(2, 1.1f)));
         (Visible, Shadow.Visible) = (isSeen, isSeen);
         if (!isSeen)
         {

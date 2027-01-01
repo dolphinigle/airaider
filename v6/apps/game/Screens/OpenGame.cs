@@ -25,6 +25,7 @@ internal sealed partial class OpenGame : Node
     private const string Company = "Fort Misfits";
     /// <summary>So long the fort waits for names and words of people who have just come.</summary>
     private const double LongestWait = 4;
+    private static readonly Key<Moment> PutToWork = new("skill/put-to-work");
 
     private readonly KitTools _kit;
     private readonly OpenThings _open;
@@ -36,7 +37,9 @@ internal sealed partial class OpenGame : Node
     private readonly ContentFiles _files;
     private readonly Rules _rules;
     private readonly Profile _profile;
+    private readonly PeopleWords _words = new(ContentHere.Folder, "en");
     private MusicPlayer? _music;
+    private SoundPlayer? _sounds;
     private GameSession? _game;
     private long _seen = -1;
     private double _waited;
@@ -45,6 +48,7 @@ internal sealed partial class OpenGame : Node
     /// <summary>With sounds and music, which the page itself knows nothing of.</summary>
     public void Sounds(SoundPlayer sounds, IMediaSource files)
     {
+        _sounds = sounds;
         AddChild(new FortSounds(sounds, files, _page.Stage));
         AddChild(_music = new(files));
         _music.Changed += () => _page.Plays(_music.Piece is { } piece ? new(piece.Title, piece.Artist) : null);
@@ -60,6 +64,8 @@ internal sealed partial class OpenGame : Node
         _boxes = new(kit, open, saves, Load, TimeProvider.System);
         _page = new(kit, Go);
         _page.SetAnchorsPreset(Control.LayoutPreset.FullRect);
+        // While the week is being worked out nobody is moved: it goes on from the fort as it was.
+        _page.CanMove(new(() => _game is { IsWeekPlaying: false } game ? game.Reading : null, Do, SaysToWork));
         ground.AddChild(_page);
         open.EscapeOnGround += Menu;
     }
@@ -109,6 +115,7 @@ internal sealed partial class OpenGame : Node
 
     /// <summary>For tests: which week it is.</summary>
     internal int Week => _game?.Reading.Week() ?? 0;
+    internal Reading? Reading => _game?.Reading;
 
     private void ComeHome(GameSession game, double delta)
     {
@@ -127,6 +134,27 @@ internal sealed partial class OpenGame : Node
         if (_waited < LongestWait && game.IsWaitingFor(met)) return;
         game.Shows(met);
         game.ArriveHome();
+    }
+
+    private bool Do(Command command)
+    {
+        if (_game?.Do(command).Refused is not { } no) return true;
+        _toasts.Say(_kit, no.Why, Tone.Bad);
+        return false;
+    }
+
+    /// <summary>One of their lines to the work they have just been given, with their voice.</summary>
+    private async void SaysToWork(Id<Unit> unit, Key<Skill> skill, Action<string> says)
+    {
+        if (_game?.Reading is not { } reading) return;
+        Moment moment = reading.Def(PutToWork);
+        Func<Seq<SpokenLine>> lines = _words.LinesFor(reading, unit, moment, skill.Name);
+        // They lie on the disk.
+        Seq<SpokenLine> all = await Task.Run(lines);
+        if (all.Count == 0 || !IsInstanceValid(this) || _game is null) return;
+        SpokenLine line = all[Random.Shared.Next(all.Count)];
+        says(line.Says);
+        if (reading.Unit(unit).Voice is { } voice && (moment.Clip ?? line.Expression) is { } clip) _sounds?.Say(voice.Name, clip.Name, cutsIn: true);
     }
 
     private void Go(Goes to)
@@ -163,7 +191,12 @@ internal sealed partial class OpenGame : Node
         _open.CloseAll();
     }
 
-    private void Take(GameSession game) => (_game, _seen) = (game, -1);
+    private void Take(GameSession game)
+    {
+        (_game, _seen) = (game, -1);
+        // What a place says takes longest the first time; so it is asked once before anybody is lifted.
+        if (game.Reading.Roster() is [var first, ..] && game.Reading.JobPlates(coming: null) is [var any, ..]) game.Reading.PlaceFor(first.Unit, any.Building);
+    }
 
     private GameSession Founded()
     {

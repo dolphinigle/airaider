@@ -19,6 +19,8 @@ public static class Colours
 
     // The rarities, by whole stars; what somebody is good and bad at; what is sorted by or picked; a stamp.
     private static readonly Color[] Rarities = [Of(0x8f897c), Of(0x4f9345), Of(0x3a78b8), Of(0x8a4aa6), Of(0xd9931c)];
+    // The tiers of buildings and goods, from I to VI; dark, for a light numeral.
+    private static readonly Color[] Tiers = [Of(0x6b4a2f), Of(0x2f6b34), Of(0x255c93), Of(0x6a3585), Of(0xa36d0c), Of(0x9c2720)];
     public static readonly Color High = Of(0x1f6a2b), Low = Of(0x7a5f38), Picked = Of(0xf0a91c), PickedCard = Of(0xffedb8), Stamp = Of(0xb3160c);
 
     public static readonly Print
@@ -33,6 +35,9 @@ public static class Colours
 
     /// <param name="stars">From 1 to 5.</param>
     public static Color Rarity(int stars) => Rarities[stars - 1];
+
+    /// <param name="tier">From 1 to 6.</param>
+    public static Color Tier(int tier) => Tiers[tier - 1];
 
     /// <summary>The same thing under the pointer, or pressed.</summary>
     public static Print Lighter(this Print print) => print with { Ground = print.Ground.Lightened(.14f) };
