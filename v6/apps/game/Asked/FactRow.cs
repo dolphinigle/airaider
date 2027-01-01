@@ -81,7 +81,7 @@ internal sealed partial class HolderFace : Pressable
         float under = _makesDo ? 20 : 30;
         AddChild(new Words(of.Who.Name, TextSize.Small, Weight.Bold) { CustomMinimumSize = Vector2.Zero, Position = new(0, Side + (_makesDo ? 0 : 2)), Size = new(Whole.X, under), Align = HorizontalAlignment.Center, GivesWay = true, Least = 12 });
         // Whoever has no skill for fighting makes do.
-        if (_makesDo) AddChild(new Words(kit, Line.Of("things/improvised"), TextSize.Small, Weight.Bold) { Ink = Colours.Bad, CustomMinimumSize = Vector2.Zero, Position = new(0, Side + 17), Size = new(Whole.X, 18), Align = HorizontalAlignment.Center, GivesWay = true, Least = 12 });
+        if (_makesDo) AddChild(new Words(kit, Line.Of("things/improvised"), TextSize.Small, Weight.Bold) { Ink = Colours.Bad, CustomMinimumSize = Vector2.Zero, Position = new(left, Side + 17), Size = new(Side, 18), Align = HorizontalAlignment.Center, GivesWay = true, Least = 12 });
     }
 
     public override void _Draw()

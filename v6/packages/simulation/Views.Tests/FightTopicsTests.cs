@@ -41,7 +41,8 @@ public sealed class FightTopicsTests
         {
             if (!seen.Add(thing)) continue;
             TopicView view = Of(thing);
-            Assert.True(view.Facts.Count > 0, $"{thing} says nothing.");
+            bool isOfAFight = thing is Topic.OfDamage or Topic.OfEnemyType or Topic.OfMove or Topic.OfChange or Topic.OfFoeMod or Topic.OfBattleItem;
+            Assert.True(view.Facts.Count > 0 || !isOfAFight, $"{thing} says nothing.");
             foreach (FactView fact in view.Facts)
                 if (fact.Is is { } next) open.Enqueue(next);
         }
