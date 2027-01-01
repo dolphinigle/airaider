@@ -37,7 +37,7 @@ internal static class NumbersTrial
     /// <summary>"topic-trait" and so on: somebody of the company has it, or it stands in the fort.</summary>
     public static void OpenTopic(KitTools kit, OpenThings open, string view)
     {
-        Reading game = Company(kit, view == "topic-not-built" ? null : "full");
+        Reading game = Company(kit, view is "topic-not-built" or "topic-toggle-for-sale" ? null : "full");
         Forecast coming = game.Forecast();
         PersonView avatar = game.Roster()[0];
         Topic topic = view["topic-".Length..] switch
@@ -54,10 +54,14 @@ internal static class NumbersTrial
             "mood" => new Topic.OfMood(new("got-married"), null),
             "need" => new Topic.OfNeed(new("food")),
             "not-built" => new Topic.OfBuilding(game.Defs<Misfits.Fort.BuildingKind>().First(kind => game.Standing(kind.Key) is null).Key),
+            "toggle" => new Topic.OfUpgrade(game.Defs<Misfits.Fort.UpgradeKind>().First(kind => kind.Group == Misfits.Fort.UpgradeGroup.WorkToggle && Misfits.Fort.Upgrading.HasUpgrade(game, kind.Key)).Key),
+            "toggle-for-sale" => new Topic.OfUpgrade(game.Defs<Misfits.Fort.UpgradeKind>().First(kind => kind.IsToggle && game.Standing(kind.Building) is not null && !Misfits.Fort.Upgrading.HasUpgrade(game, kind.Key)).Key),
+            "relic" => game.RelicsPage().First(one => one.Card.Holder is not null).Card is var card ? new Topic.OfRelic(card.Relic, card.Thing) : null!,
+            "item" => new Topic.OfItem(Misfits.Items.Inventory.Inventoried(game)[0].Item),
             "service" => new Topic.OfBuilding(new("mess-hall")),
             _ => new Topic.OfBuilding(new("kitchen")),
         };
-        TopicPopups.Open(kit, open, new(one => game.TopicView(one, game.FortPageView(coming), coming), _ => { }, _ => { }, _ => { }, _ => { }, need => (game.BuildingFor(need), game.Def(need).Whose)), topic);
+        TopicPopups.Open(kit, open, new(one => game.TopicView(one, game.FortPageView(coming), coming), _ => { }, _ => { }, _ => { }, _ => { }, need => (game.BuildingFor(need), game.Def(need).Whose), one => game.Def(one), _ => { }), topic);
     }
 
     private static Playing Of(Reading game) => new(() => game, _ => false, (_, _, _) => { }, _ => { }, _ => { });

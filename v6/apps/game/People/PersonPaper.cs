@@ -274,6 +274,7 @@ internal abstract partial class PersonPaper : Pressable
             Color rarity = Colours.Rarity(relic.Star.Whole);
             on.Frame(where, Colours.Card.Lerp(rarity, .2f), rarity.Lerp(Colours.Ink, .2f), 3);
             Sign("relics/" + relic.Thing, Line.Of("people/relic"), where.Grow(-5));
+            Stands(new Topic.OfRelic(relic.Relic, relic.Thing), where);
         }
         else if (hasEmpty) on.Frame(where, Colours.Card with { A = .4f }, Colours.Low with { A = .5f }, 2);
     }

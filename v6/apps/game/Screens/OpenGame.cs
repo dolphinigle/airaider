@@ -308,7 +308,7 @@ internal sealed partial class OpenGame : Node
     private void Ask(Topic topic)
     {
         if (_game is not { } game) return;
-        TopicPopups.Open(_kit, _open, new(one => game.Reading.TopicView(one, game.Reading.FortPageView(_coming), _coming), OpenPerson, ShowGood, Inside, OpenSpirits, need => (game.Reading.BuildingFor(need), game.Reading.Def(need).Whose)), topic);
+        TopicPopups.Open(_kit, _open, new(one => game.Reading.TopicView(one, game.Reading.FortPageView(_coming), _coming), OpenPerson, ShowGood, Inside, OpenSpirits, need => (game.Reading.BuildingFor(need), game.Reading.Def(need).Whose), one => game.Reading.Def(one), Go), topic);
     }
 
     /// <summary>A page over the fort. It is opened once: asked for again from itself, it stays.</summary>

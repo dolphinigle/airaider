@@ -1,5 +1,6 @@
 using Misfits.Core;
 using Misfits.Game.People;
+using Misfits.Game.People.Items;
 using Misfits.Views;
 
 namespace Misfits.Game.Asked;
@@ -21,6 +22,10 @@ internal static class TopicSigns
         Topic.OfMood mood => OwnMoods.Contains(mood.Mood.Name) ? "moodlets/" + mood.Mood : Signs.Numbers + (isGood ? "good-mood" : "bad-mood"),
         Topic.OfBuilding building => Signs.Of(building.Building),
         Topic.OfNeed need => Of(need.Need),
+        // A toggle looks like the good it uses, as everywhere.
+        Topic.OfUpgrade => "buttons/upgrade",
+        Topic.OfRelic => "menus-and-layers/relics",
+        Topic.OfItem item => ItemLook.SignOf(item.Item.Kind.Name, item.Item.Star),
         _ => throw new ArgumentOutOfRangeException(nameof(thing), thing, "It has no sign."),
     };
 
@@ -46,6 +51,7 @@ internal static class TopicSigns
         FactSign.Child => "bonds/family",
         FactSign.Liked => "bonds/friends",
         FactSign.People => Signs.Is + "merc",
+        FactSign.Prestige => Signs.Numbers + "prestige",
         _ => throw new ArgumentOutOfRangeException(nameof(sign), sign, "It has no sign."),
     };
 
@@ -57,6 +63,7 @@ internal static class TopicSigns
         Topic.OfSkill => "popups/skill",
         Topic.OfInjury => "popups/injury",
         Topic.OfMood => "popups/mood",
+        Topic.OfRelic or Topic.OfItem => "popups/item",
         _ => "buildings/" + building,
     };
 }
