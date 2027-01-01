@@ -1,0 +1,132 @@
+[
+ {
+  "id": "e6649-2",
+  "fault": "The dragon who ordered the jewelry and brought her hoard is missing from the plan; only Zahira is in the picture.",
+  "set": {
+   "place": "a goldsmith's studio, a huge dragon reaching her head in through the great open doors, her hoard of gold heaped on the floor",
+   "view": "from behind her workbench, towards the dragon in the doorway"
+  },
+  "serious": 4
+ },
+ {
+  "id": "e8044-4",
+  "fault": "The singer is a man, but the story never calls the singer he, and the cast says that everybody else is a woman.",
+  "set": {
+   "people": [
+    [
+     "Roxana, the flirt",
+     "wolfkin",
+     "woman",
+     "curvy",
+     "fox, long copper hair"
+    ],
+    [
+     "Halvard, the greedy one",
+     "northerner",
+     "man",
+     "musclegut",
+     ""
+    ],
+    [
+     "the handsome singer",
+     "elf",
+     "woman",
+     "slender",
+     ""
+    ]
+   ]
+  },
+  "serious": 3
+ },
+ {
+  "id": "e6794-1",
+  "fault": "The first dragon, whom the whole story turns on, is nowhere in the plan; the guards only look up at clouds.",
+  "set": {
+   "view": "from behind the guards, looking up at the immense first dragon flying away above the tower"
+  },
+  "serious": 4
+ },
+ {
+  "id": "e7865-3",
+  "fault": "The new merc is a man, but the story never calls the new merc he, and the cast says that everybody else is a woman.",
+  "set": {
+   "people": [
+    [
+     "Jiro, everybody's friend",
+     "easterner",
+     "man",
+     "chubby",
+     ""
+    ],
+    [
+     "the delighted new merc",
+     "wolfkin",
+     "woman",
+     "toned",
+     "wolf, long brown hair"
+    ],
+    [
+     "the pleased captain",
+     "northerner",
+     "woman",
+     "toned",
+     ""
+    ]
+   ]
+  },
+  "serious": 3
+ },
+ {
+  "id": "n0454-3",
+  "fault": "One village's head is a man, but the story names no such man, and the cast says that everybody else is a woman.",
+  "set": {
+   "people": [
+    [
+     "Eskil, with the old record",
+     "northerner",
+     "man",
+     "lean",
+     ""
+    ],
+    [
+     "one village's headwoman",
+     "orc",
+     "woman",
+     "toned",
+     ""
+    ],
+    [
+     "the other village's headwoman",
+     "catfolk",
+     "woman",
+     "curvy",
+     "lion, long golden hair"
+    ]
+   ]
+  },
+  "serious": 2
+ },
+ {
+  "id": "n0454-4",
+  "fault": "The castle steward is a man, but the story names no such man, and the cast says that everybody else is a woman.",
+  "set": {
+   "people": [
+    [
+     "Ametrine, who reads ancient writing",
+     "dragonkin",
+     "woman",
+     "curvy",
+     "curly dark hair, swept-back dragon horns and a thick purple dragon tail covered in scales, with a crystal tip"
+    ],
+    [
+     "the frightened castle steward",
+     "westerner",
+     "woman",
+     "mature",
+     ""
+    ]
+   ]
+  },
+  "serious": 2
+ }
+]

@@ -48,6 +48,10 @@ Two of one people do the ritual of their people; for two peoples the writer pick
 10. **The god of war is no orc** (4303): a colossal, human-looking war god in bronze, crested helmet, burning eyes, torn red cloak.
 11. **Gods are not attached to babies** (4307): grand and distant, they bring what was promised and go; only the parents are moved. It holds for the stories too.
 12. **Nobody cries at a birth or a first birthday** (4309): pride, a grin, wonder, a firm hug, a hopeful wave, another one each time.
+13. **The wives wear something alluring** (4311), another thing in each picture: a silk slip with a deep neckline, a laced bodice, a backless gown, a lace-trimmed nightdress; breasts and hips covered by opaque cloth.
+14. **In the hot spring they are in the water** (4311), close together, bare-shouldered; milky glowing water and steam hide the rest.
+15. **Poses that can be drawn** (4311): one arm round the other at most, every other hand in a place of its own, no neck turned further than a real one. Three looks at every picture (`three_looks.sh`).
+16. **A child of two parents of one people is seen** (4311, *Claude's reading*), as it is a child of that people; of two peoples it stays hidden.
 
 | People | Ritual | How the baby comes |
 |---|---|---|

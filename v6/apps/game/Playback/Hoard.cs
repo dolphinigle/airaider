@@ -7,8 +7,8 @@ namespace Misfits.Game.Playback;
 /// <summary>The shine of an open treasure chest and the coins that lie about it (picture midquest-11).</summary>
 internal sealed partial class Hoard : Node2D
 {
-    private const int Rays = 14, Coins = 92;
-    private const float Far = 620, Broad = 330, Heap = 62;
+    private const int Rays = 14, Coins = 120;
+    private const float Far = 620, Broad = 350, Heap = 70;
     private static readonly Color Gold = new("#f2b02e"), Pale = new("#ffe27a"), Deep = new("#b06a12"), Light = new("#ffd86a");
     private float _age;
 

@@ -10,7 +10,7 @@ namespace Misfits.Game.Playback;
 /// <summary>Behind the last foe stands the quest's treasure: it opens, and what is in it flies out piece by piece (docs/design/sound.md, "The week and its rewards").</summary>
 internal sealed partial class TreasureScene : Scene
 {
-    private const float ChestHigh = 610, ChestWide = 490, Middle = 1150, Apart = 24, CardsDown = 318, Small = .3f;
+    private const float ChestHigh = 520, ChestWide = 430, Middle = 1150, Apart = 24, CardsDown = 318, Small = .3f;
     private const int Much = 100;
     private const double Opens = .6, Each = .15, Flies = .45, Seen = 1.5, GoesIn = .5;
 

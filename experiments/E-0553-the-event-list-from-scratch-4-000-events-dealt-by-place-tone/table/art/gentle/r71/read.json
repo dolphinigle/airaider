@@ -1,0 +1,64 @@
+[
+ {
+  "id": "n0135-2",
+  "fault": "Our cook is drawn as a man, but the story gives the cook no sex and the cast says everybody except Brakka is a woman.",
+  "set": {
+   "people": [
+    [
+     "Brakka, home from the wedding",
+     "orc",
+     "man",
+     "musclegut",
+     ""
+    ],
+    [
+     "our cook with the ladle",
+     "easterner",
+     "woman",
+     "plump",
+     ""
+    ]
+   ]
+  },
+  "serious": 3
+ },
+ {
+  "id": "n0135-4",
+  "fault": "The hungry merc with the empty bowl is a man, but the story calls no merc \"he\" and the cast says everybody in the picture is a woman.",
+  "set": {
+   "people": [
+    [
+     "Ximena, the cook",
+     "southerner",
+     "woman",
+     "curvy",
+     ""
+    ],
+    [
+     "a hungry merc with an empty bowl",
+     "northerner",
+     "woman",
+     "voluptuous",
+     ""
+    ],
+    [
+     "a hungry merc holding up a spoon",
+     "catfolk",
+     "woman",
+     "toned",
+     "lynx, short brown hair"
+    ]
+   ]
+  },
+  "serious": 3
+ },
+ {
+  "id": "e6598-1",
+  "fault": "The story turns on the dragons who talk peace with Caelion, but the plan shows him alone: no dragon is in any field, and nobody is behind.",
+  "set": {
+   "place": "a wide mountain ledge among dragon lairs, with several huge dragons lying peacefully before the envoy",
+   "view": "wide, from behind the envoy, looking up at the huge dragons facing him"
+  },
+  "serious": 3
+ }
+]

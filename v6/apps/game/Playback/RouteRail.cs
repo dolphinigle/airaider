@@ -27,7 +27,7 @@ internal sealed partial class RouteRail : Control
         _far = [.. Enumerable.Range(1, count).Select(stop => kit.Book.Say(new Line("playback/far", [new("stop", Amount.Of(stop)), new("of", Amount.Of(count))])))];
         foreach ((int number, StopOnNotice stop) in show.Route.AsEnumerable().Index())
         {
-            Icon icon = new(kit, SignOf(stop), null) { CustomMinimumSize = Vector2.Zero, Position = MiddleOf(number) - Vector2.One * 15, Size = Vector2.One * 30 };
+            Icon icon = Icon.OfPicture(kit, SignOf(stop), null, new(MiddleOf(number) - Vector2.One * 15, Vector2.One * 30));
             _icons.Add(icon);
             AddChild(icon);
         }
@@ -70,11 +70,11 @@ internal sealed partial class RouteRail : Control
 
     private static string SignOf(StopOnNotice stop) => stop switch
     {
-        StopOnNotice.Fight { Leader: Rank.Boss } => "quest-and-route/boss",
-        StopOnNotice.Fight { Leader: Rank.Elite } => "quest-and-route/elite",
-        StopOnNotice.Fight => "quest-and-route/fight",
-        StopOnNotice.Check check => People.Signs.Of(check.Skill),
-        _ => "quest-and-route/hoard",
+        StopOnNotice.Fight { Leader: Rank.Boss } => "icons/quest-and-route/difficulty",
+        StopOnNotice.Fight { Leader: Rank.Elite } => "icons/quest-and-route/elite",
+        StopOnNotice.Fight => "icons/quest-and-route/fight",
+        StopOnNotice.Check check => "icons/" + People.Signs.Of(check.Skill),
+        _ => "chests/1-1-closed",
     };
 
     private sealed partial class Pill : Control

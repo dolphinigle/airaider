@@ -41,9 +41,9 @@ internal sealed record StageFoe(string Sheet, float Larger = 1)
 internal sealed partial class BattleStage : Control
 {
     // Measured from the accepted pictures of this screen (docs/design/v6-midquest-measures.md), on a stage of 1920 x 1080. Below the floor lies the strip.
-    public const float Wide = 1920, High = 1080, Floor = 815, Centimetre = 2.5f;
+    public const float Wide = 1920, High = 1080, Floor = 815, Centimetre = 2.45f;
     /// <summary>A painted room has its floor line here, as a share of its height.</summary>
-    private const float RoomFloor = .93f, Edge = 72, Between = 110, Highest = 640;
+    private const float RoomFloor = .93f, Edge = 56, Between = 110, Highest = 640;
 
     private readonly Picture _room;
     private readonly float _floor;
@@ -92,11 +92,13 @@ internal sealed partial class BattleStage : Control
     {
         if (count == 0) return;
         Actor[] line = [.. Enumerable.Range(0, count).Select(number => _actors[new(side, number)])];
-        float free = (to - from - line.Sum(one => one.Wide)) / count, at = from;
+        float free = (to - from - line.Sum(one => one.Wide)) / count, at = from, between = 0;
+        // Too wide for their half: then they stand before each other, but nobody over its edge.
+        if (free < 0) (free, between) = (0, count > 1 ? free * count / (count - 1) : 0);
         foreach (Actor one in side == Side.Squad ? line.Reverse() : line)
         {
             Stand(one, at + free / 2 - one.Leftmost);
-            at += one.Wide + free;
+            at += one.Wide + free + between;
         }
     }
 

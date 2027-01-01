@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# Three looks at every picture, two for necks and hands (neck_look.sh), one that hunts the third arm (arm_look.sh: 2 of 2 on s3w-ritual, no false alarm on four good ones); one fault is enough. All of them miss some: s7w-ritual and s1w-birthday had three arms and passed. three_looks.sh PNG.. -> ID CLEAN | FAULT what | UNSURE (also ID.three)
+t=$(mktemp -d); { ./neck_look.sh "$@" "$@" > $t/n & ./arm_look.sh "$@" > $t/a & wait; }; cat $t/n $t/a > $t/out
+for p in "$@"; do b=$(basename "$p" .png); f=$(grep "^$b RESULT: FAULT" $t/out | head -1 | cut -d' ' -f4-); k=$(grep -c "^$b RESULT: FAULT" $t/out); n=$(grep -c "^$b RESULT: CLEAN" $t/out); if [ "$k" -gt 0 ]; then echo "$b FAULT ${f:-no words}"; elif [ "$n" -ge 2 ]; then echo "$b CLEAN"; else echo "$b UNSURE"; fi | tee "${p%.png}.three"; done; rm -r $t

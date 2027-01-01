@@ -1,0 +1,85 @@
+[
+ {
+  "id": "e8035-2",
+  "fault": "The trader who believes in luck and buys the button is missing from people, so the sale the story turns on cannot be seen.",
+  "set": {
+   "people": [
+    [
+     "Gudrun, the cynical one",
+     "northerner",
+     "woman",
+     "curvy",
+     ""
+    ],
+    [
+     "Priya, the greedy one, holding up the button",
+     "southerner",
+     "woman",
+     "voluptuous",
+     ""
+    ],
+    [
+     "the trader, reaching eagerly for the lucky button",
+     "easterner",
+     "woman",
+     "slender",
+     ""
+    ]
+   ]
+  },
+  "serious": 3
+ },
+ {
+  "id": "e6802-1",
+  "fault": "The enemy king, whom the merc shot in the duel, is missing from people, so the picture does not show who was shot or that there was a duel.",
+  "set": {
+   "people": [
+    [
+     "our merc with a crossbow",
+     "catfolk",
+     "man",
+     "hunk",
+     "snow leopard"
+    ],
+    [
+     "the Jarl, sword in hand, turning in fury",
+     "northerner",
+     "man",
+     "mature",
+     ""
+    ],
+    [
+     "the enemy king, sinking to his knees with a crossbow bolt in his shoulder",
+     "northerner",
+     "man",
+     "bara",
+     ""
+    ]
+   ]
+  },
+  "serious": 4
+ },
+ {
+  "id": "e3720-3",
+  "fault": "The laughing thrall is a man, but the cast says that everybody except Bertram is a woman.",
+  "set": {
+   "people": [
+    [
+     "Bertram, the merc",
+     "westerner",
+     "man",
+     "bear",
+     ""
+    ],
+    [
+     "a laughing thrall",
+     "elf",
+     "woman",
+     "curvy",
+     ""
+    ]
+   ]
+  },
+  "serious": 3
+ }
+]

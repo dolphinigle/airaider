@@ -1,0 +1,6 @@
+{"type":"object","additionalProperties":false,"required":["read","findings"],"properties":{
+"read":{"type":"string","description":"which files were read whole, which only in part"},
+"findings":{"type":"array","items":{"type":"object","additionalProperties":false,"required":["title","kind","severity","file","line","what_happens","evidence","rule","seen_by_a_test","sure"],"properties":{
+"title":{"type":"string"},"kind":{"type":"string","enum":["bug","rule-not-followed","save","lag","crash","missing-rule"]},
+"severity":{"type":"string","enum":["high","medium","low"]},"file":{"type":"string"},"line":{"type":"integer"},
+"what_happens":{"type":"string"},"evidence":{"type":"string"},"rule":{"type":"string"},"seen_by_a_test":{"type":"string"},"sure":{"type":"integer"}}}}}}

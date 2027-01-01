@@ -11,14 +11,14 @@ namespace Misfits.Game.Playback;
 /// <summary>Before the last fight the boss is there alone: his splash, which melts into the dark at its edges, with his name and all that he can do; the others are shadows (D-1103 point 184; picture midquest-3).</summary>
 internal sealed partial class BossAppears : Node2D
 {
-    private const float Side = 850, From = 1050, Down = 72, Left = 300, Wide = 700, Top = 218, Bar = 268;
+    private const float Side = 850, From = 1070, Down = 72, Left = 300, Wide = 700, Top = 218, Bar = 268;
     private static readonly Color Gold = new("#f6c453");
     private static readonly GradientTexture2D Smoke = new() { Width = 128, Height = 128, Fill = GradientTexture2D.FillEnum.Radial, FillFrom = new(.5f, .5f), FillTo = new(1, .5f), Gradient = new() { Colors = [new("#d01530"), new("#8e0f24c0"), new("#5a0a1800")], Offsets = [0, .55f, 1] } };
     private readonly string _kind, _name, _auto;
     private readonly PictureBox _boss;
     private static readonly Shader Melts = new()
     {
-        Code = "shader_type canvas_item; uniform float side; varying vec2 at; void vertex() { at = VERTEX / side; } void fragment() { COLOR.a *= smoothstep(0.0, 0.3, at.x) * smoothstep(1.0, 0.86, at.y) * smoothstep(0.0, 0.1, at.y); }",
+        Code = "shader_type canvas_item; uniform float side; varying vec2 at; void vertex() { at = VERTEX / side; } void fragment() { COLOR.a *= smoothstep(0.0, 0.3, at.x) * smoothstep(1.0, 0.86, at.y) * smoothstep(0.0, 0.24, at.y); }",
     };
     private readonly Node2D _words = new();
     private readonly float _barDown;

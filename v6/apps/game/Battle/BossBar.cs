@@ -8,8 +8,8 @@ namespace Misfits.Game.Battle;
 internal sealed partial class BossBar : Node2D
 {
     private const float Wide = 820, High = 30, Point = 22, Down = 214, RibbonHigh = 40;
-    private const int Shards = 22, Letters = 28;
-    private static readonly Color Gold = new("#e3b04a"), Deep = new("#2a0c10"), Blood = new("#cf2a24"), Shield = new("#3f9bea"), Lost = new("#ffd23e"), Cloth = new("#8e1d1c");
+    private const int Shards = 34, Letters = 28;
+    private static readonly Color Gold = new("#e3b04a"), Bright = new("#ffe9a0"), Deep = new("#2a0c10"), Blood = new("#cf2a24"), Shield = new("#3f9bea"), Lost = new("#ffd23e"), Cloth = new("#8e1d1c");
     private readonly string _name;
     private float _lit = 1, _broken;
 
@@ -30,7 +30,7 @@ internal sealed partial class BossBar : Node2D
         get => _broken;
         set
         {
-            (_broken, Modulate) = (value, new(1, 1, 1, 1 - Math.Clamp((value - .55f) / .45f, 0, 1)));
+            (_broken, Modulate) = (value, new(1, 1, 1, 1 - Math.Clamp((value - .7f) / .3f, 0, 1)));
             QueueRedraw();
         }
     }
@@ -71,8 +71,8 @@ internal sealed partial class BossBar : Node2D
         {
             float from = (shard + .5f) / Shards - .5f, side = shard % 2 == 0 ? -1 : 1, turn = shard * 1.7f + gone * (3 + shard % 4);
             Vector2 at = new(from * Wide * (1 + .25f * gone), side * (High / 2 + gone * (50 + shard * 37 % 90)) + gone * gone * 130);
-            float size = 9 + shard * 5 % 13;
-            DrawColoredPolygon([at + Vector2.FromAngle(turn) * size, at + Vector2.FromAngle(turn + 2.3f) * size * .7f, at + Vector2.FromAngle(turn + 4.1f) * size * .9f], Gold);
+            float size = 15 + shard * 5 % 21;
+            DrawColoredPolygon([at + Vector2.FromAngle(turn) * size, at + Vector2.FromAngle(turn + 2.3f) * size * .7f, at + Vector2.FromAngle(turn + 4.1f) * size * .9f], shard % 3 == 0 ? Bright : Gold);
         }
     }
 }

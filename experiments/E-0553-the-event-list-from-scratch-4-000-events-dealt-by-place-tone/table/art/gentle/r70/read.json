@@ -1,0 +1,71 @@
+[
+ {
+  "id": "n0545-2",
+  "fault": "The story says the Hoardlord brought the chest to us, but the picture is set in the Dragon Throne's own vault.",
+  "set": {
+   "place": "the great hall of our fort, a sealed golden chest on the long table",
+   "hour": "night, hearth fire shining on the golden chest"
+  },
+  "serious": 3
+ },
+ {
+  "id": "e6767-2",
+  "fault": "The demon caught cheating, on whom the whole story turns, is missing from the people.",
+  "set": {
+   "people": [
+    [
+     "the merc holding up the loaded dice",
+     "southerner",
+     "woman",
+     "voluptuous",
+     ""
+    ],
+    [
+     "the Bazaar Master, delighted",
+     "catfolk",
+     "woman",
+     "curvy",
+     "snow leopard, long silver hair"
+    ],
+    [
+     "the cheating demon, caught and furious",
+     "demon",
+     "woman",
+     "slender",
+     "dark red skin, curved black horns, thin pointed tail"
+    ]
+   ]
+  },
+  "serious": 4
+ },
+ {
+  "id": "e8146-4",
+  "fault": "Our smith is a man, but the story never calls the smith he, so by the cast the smith must be a woman.",
+  "set": {
+   "people": [
+    [
+     "Nyra, the merc making the introduction",
+     "catfolk",
+     "woman",
+     "voluptuous",
+     "lion, long golden braid"
+    ],
+    [
+     "the coal seller, showing a lump",
+     "orc",
+     "man",
+     "bear",
+     ""
+    ],
+    [
+     "our smith, impressed",
+     "easterner",
+     "woman",
+     "toned",
+     ""
+    ]
+   ]
+  },
+  "serious": 3
+ }
+]
