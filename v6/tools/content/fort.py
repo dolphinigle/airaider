@@ -25,7 +25,6 @@ NEEDS = {
     **dict.fromkeys(['Torture Chamber', 'Pillory Hall', 'Watchtower'], ['Training Pit']),
     **dict.fromkeys(['Captive Yard', 'Thrall Mess', 'Discipline Yard'], [['Torture Chamber', 'Pillory Hall', 'Watchtower']]),
     **dict.fromkeys(['Arsenal', 'Contracts Office'], ['War Room']),
-    'Warehouse': ['Reliquary'],
     **dict.fromkeys(['Training Ground', 'Holiday Room', 'Mail Room'], ['Inn']),
     'Embassy': ['Market'],
 }

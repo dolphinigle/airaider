@@ -50,6 +50,14 @@ public static class Company
         Counting.CountNow(change);
     }
 
+    /// <summary>The step of the ladder that stands at so much is reached, and has given what it gives.</summary>
+    public static void HasReached(this Change change, int prestige)
+    {
+        Key<Rung> rung = change.Now.Rungs().Single(one => one.At == Amount.Of(prestige)).Key;
+        change.Put(PrestigeState.Rungs, rung, new(change.Now.Week(), IsWaiting: false));
+        change.Tell(new RungReached(rung, IsWaiting: false));
+    }
+
     /// <summary>The same, with this building at this tier, and enough gold and Prestige for everything.</summary>
     public static TestGame With(Key<BuildingKind> building, int tier, params Key<UpgradeKind>[] upgrades)
     {

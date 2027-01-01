@@ -67,6 +67,5 @@ public sealed record HelpsAtChecks : BattlePart
 public sealed record GiveItem(Key<ItemKind> Item, Star? Star = null, Key<Skill>? Skill = null) : Effect;
 
 /// <param name="SellShare">Of what an item is worth.</param>
-/// <param name="FirstGift">So rare is the one that comes with the first building that opens the inventory.</param>
 /// <param name="BattleItemWork">What a battle item of each tier uses up, as a share of the work of one person's part in the quest.</param>
-public sealed record ItemNumbers(Key<ItemNumbers> Key, Share SellShare, Key<Rarity> FirstGift, [property: FromBalance] Seq<Share> BattleItemWork) : IRow<ItemNumbers>;
+public sealed record ItemNumbers(Key<ItemNumbers> Key, Share SellShare, [property: FromBalance] Seq<Share> BattleItemWork) : IRow<ItemNumbers>;

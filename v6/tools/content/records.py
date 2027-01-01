@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""The goals and the awards (after fort.py, factions.py, items.py, epithets.py):
+"""The goals and the awards (after fort.py, factions.py, items.py, epithets.py, prestige.py):
 
     content/records/goal-families.json   the 15 subjects, and when each opens
-    content/records/goals.json           56 goals with 185 steps: what each waits for, and where its button leads
+    content/records/goals.json           59 goals with 186 steps: what each waits for, and where its button leads
     content/records/awards.json          the eight of a year
     content/text/en/records/...          their words
 
@@ -23,6 +23,7 @@ def paths():
 
 
 PATHS = paths()
+BALANCE = json.loads((CONTENT / 'balance.json').read_text())
 BUILDINGS = json.loads((CONTENT / 'fort/buildings.json').read_text())
 ITEMS = [row['key'] for row in json.loads((CONTENT / 'items/items.json').read_text())]
 FACTIONS = ['northern-jarldom', 'western-kingdom', 'eastern-empire', 'southern-isles', 'wolfkin-tribes', 'catfolk-bazaar', 'elven-woods', 'dragon-throne', 'orc-horde']  # as the steps name them
@@ -81,6 +82,16 @@ def tier(name):
     return said('TierAtLeast', tier=key(name))
 
 
+def rung_at(prestige):
+    """The step of the Prestige ladder (prestige.py) where that much is asked."""
+    return next(key.rsplit('/', 1)[1] for key, row in BALANCE.items() if key.startswith('prestige/rungs/') and row['at'] == hundredths(prestige))
+
+
+def reached(prestige):
+    """What opens there can be built from then on, and the goal about it comes along (D-1103 point 4417)."""
+    return told('RungReached', rung=rung_at(prestige))
+
+
 def not_yet(what):
     return said('NotYet', waitsFor=what)
 
@@ -120,7 +131,9 @@ HAS_CAPTIVE, HAS_THRALL = said('PeopleHere', standing='captive'), said('PeopleHe
 # One for each step, in their order.
 STEPS = {
     'q1': [stands('war-room'), said('SquadIsPlanned', isFull=False), said('SquadIsPlanned', isFull=True), told('SquadLeft'), told('QuestWon')],
-    'q2': [told('CheckDone', tried__isPassed=True), said('WeakSpotWasHit'), stands('arsenal'), some_upgrades('special', **{'for': ['arsenal']}),
+    'q10': [[told('SquadLeft'), said('FighterWentAlong')]],
+    'q2': [told('CheckDone', tried__isPassed=True), said('WeakSpotWasHit')],
+    'q9': [stands('arsenal'), some_upgrades('special', **{'for': ['arsenal']}),
            [told('QuestEnded', walk__isWon=True, walk__squad={'some': {'item': THERE}})]],
     'q3': [bought('war-room/region-map'), won(difficulty='medium'), bought('war-room/scout-reports')],
     'q4': [bought('war-room/danger-map'), bought(*AGAINST_HARD_ONES), won(difficulty='hard'), [told('QuestEnded'), said('HadTheRightItem')]],
@@ -135,7 +148,7 @@ STEPS = {
     'p2': [some_stand(EARNERS, 2), said('OwnBonusAtLeast', share=share(0.05)), stands('gate', tier=2), said('AnUpgradeHoldsPrestige')],
     'p3': [tier('Familiar'), tier('Popular'), tier('Celebrated'), tier('Legendary')],
     'p4': [tier('Legends Tier 1'), *(not_yet(f'the Prestige tier “Legends Tier {number}” (v6-todo C2)') for number in (2, 3, 4, 5))],
-    'i1': [[told('TilePainted', recipe=THERE), said('Not', that=told('TilePainted', building='embassy'))], told('TilesBought'), some_stand(MAKERS, 2), said('MadeGoodOutOfAnother')],
+    'i1': [stands('work-yard'), [told('TilePainted', recipe=THERE), said('Not', that=told('TilePainted', building='embassy'))], told('TilesBought'), some_stand(MAKERS, 2), said('MadeGoodOutOfAnother')],
     'i2': [said('MadeGoodOfTier', tier=number) for number in (2, 3, 4)],
     'b1': [told('PlaceOpened'), any_of(*(told(fact, where__floor=floor) for fact in ('BuildingBuilt', 'RoomAdded') for floor in (at_least(1), {'atMost': -1})))],
     'b2': [some_upgrades('makes'), said('RoomForWorkers', atLeast=2), told('BuildingMoved'), told('TierRaised')],
@@ -148,7 +161,8 @@ STEPS = {
     'n3': [somebody_works_in(MORALE), some_upgrades('need-toggle', **{'for': MORALE}), said('SomeGoodIsOff', whose='merc'), level('merc', 7)],
     'n4': [level('merc', number) for number in (10, 15, 20)],
     'e1': [told('UnitHired'), stands('inn'), stands('dormitory', rooms=2), manpower(6)],
-    'e2': [somebody_works_in(['inn']), said('WishIsSet', about='skill'), stands('training-ground'), [told('LessonGiven', pupil='A'), a('merc')]],
+    'e2': [somebody_works_in(['inn']), said('WishIsSet', about='skill')],
+    'e6': [stands('training-ground'), [told('LessonGiven', pupil='A'), a('merc')]],
     'e3': [manpower(number) for number in (10, 20, 30, 40)],
     'e4': [stands('holiday-room'), [told('WasOnVacation', unit='A'), a('merc')]],
     'e5': [stands('mail-room'), told('UnitLeft', by='retired'), told('UnitJoined', **{'from': 'retirement'})],
@@ -158,7 +172,7 @@ STEPS = {
     'r1': [stands('reliquary'), told('RelicGiven')],
     'r2': [told('ItemUsed', item__kind='reroll-orb'), told('ItemUsed', item__kind='exalt-orb'), stands('warehouse', tier=2), bought('warehouse/relic-combining-bench'), told('RelicsCombined')],
     'r3': [said('OwnsRelic', star=5), said('OwnsRelic', value=5)],
-    'x1': [stands('reliquary'), stands('warehouse'), told('ItemUsed', on={'isA': 'AtUnit'})],
+    'x1': [stands('warehouse'), told('ItemUsed', on={'isA': 'AtUnit'})],
     'c1': [stands('prison'), HAS_CAPTIVE],
     'c4': [stands('training-ground'), begins_converting('merc'), told('Converted', **{'as': 'merc'})],
     'c5': [[told('Recovered', unit='A'), a('merc')], told('Converted', **{'as': 'merc'}, weeks={'atMost': 4})],
@@ -180,18 +194,18 @@ STEPS = {
 
 UPGRADES_ARE_AT = 'fort'
 LEADS_TO = {
-    'q1': ['build/war-room', 'quests', 'squad', 'week', 'quests'], 'q2': ['quests', 'quests', 'build/arsenal', 'building/arsenal', 'squad'], 'q3': ['building/war-room', 'quests', 'building/war-room'],
+    'q1': ['build/war-room', 'quests', 'squad', 'week', 'quests'], 'q10': ['squad'], 'q2': ['quests', 'quests'], 'q9': ['build/arsenal', 'building/arsenal', 'squad'], 'q3': ['building/war-room', 'quests', 'building/war-room'],
     'q4': ['building/war-room', 'building/arsenal', 'quests', 'squad'], 'q5': ['building/war-room', 'quests', 'squad'], 'q6': ['build/infirmary', 'building/infirmary', 'items'],
     'q7': ['squad', 'squad'], 'q8': ['quests', 'building/torture-chamber'],
     's1': ['build/contracts-office', 'side-quests'], 's2': ['building/contracts-office', 'side-quests', 'side-quests', 'building/contracts-office'], 's3': ['building/contracts-office', 'side-quests', 'side-quests'],
     'p1': ['build/prestige', 'jobs/prestige', 'prestige'], 'p2': ['build/prestige', 'prestige', 'building/gate', UPGRADES_ARE_AT], 'p3': ['prestige'] * 4, 'p4': ['prestige'] * 5,
-    'i1': [UPGRADES_ARE_AT, UPGRADES_ARE_AT, 'build/workshops', 'goods'], 'i2': [UPGRADES_ARE_AT] * 3, 'b1': ['build/gatherers'] * 2,
+    'i1': ['build/gatherers', UPGRADES_ARE_AT, UPGRADES_ARE_AT, 'build/workshops', 'goods'], 'i2': [UPGRADES_ARE_AT] * 3, 'b1': ['build/gatherers'] * 2,
     'b2': [UPGRADES_ARE_AT, UPGRADES_ARE_AT, 'build/gatherers', UPGRADES_ARE_AT], 'b3': [UPGRADES_ARE_AT] * 3, 'w1': ['toggles'] * 3, 'w2': ['toggles'] * 2, 'w3': [UPGRADES_ARE_AT] * 2,
     'n1': ['build/morale', 'build/morale', 'morale'], 'n2': ['goods'] * 2, 'n3': ['jobs/morale', UPGRADES_ARE_AT, 'morale', 'morale'], 'n4': ['morale'] * 3,
-    'e1': ['recruits', 'build/inn', 'build/dormitory', 'fortune'], 'e2': ['jobs/inn', 'building/inn', 'build/training-ground', 'building/training-ground'], 'e3': ['fortune'] * 4,
+    'e1': ['recruits', 'build/inn', 'build/dormitory', 'fortune'], 'e2': ['jobs/inn', 'building/inn'], 'e6': ['build/training-ground', 'building/training-ground'], 'e3': ['fortune'] * 4,
     'e4': ['build/holiday-room', 'building/holiday-room'], 'e5': ['build/mail-room', 'people', 'building/mail-room'],
     'm1': ['build/market', 'building/market', 'building/market'], 'o1': ['fortune'] * 3, 'o2': ['fortune'] * 3, 'r1': ['build/reliquary', 'people'],
-    'r2': ['relics', 'relics', 'build/warehouse', 'building/warehouse', 'relics'], 'r3': ['relics'] * 2, 'x1': ['build/reliquary', 'build/warehouse', 'items'],
+    'r2': ['relics', 'relics', 'build/warehouse', 'building/warehouse', 'relics'], 'r3': ['relics'] * 2, 'x1': ['build/warehouse', 'items'],
     'c1': ['build/prison', 'captives'], 'c4': ['build/training-ground', 'building/training-ground', 'building/training-ground'], 'c5': ['people', 'building/training-ground'],
     'c2': ['build/captive-market', 'jobs/captive-market', 'build/broker-s-hall', 'building/broker-s-hall', 'captives'], 'c3': ['build/contracts-office', 'building/contracts-office', 'side-quests'],
     't1': ['build/training-pit', 'building/training-pit', 'building/training-pit'], 't7': ['people', 'building/training-pit', 'people'],
@@ -202,16 +216,17 @@ LEADS_TO = {
 # When a goal's card opens by itself (APPEAR of paths.py, in its words).
 AN_ORB = [told('ItemGained', item__kind=one) for one in ('reroll-orb', 'exalt-orb')]
 APPEARS = {
-    'q2': [said('QuestAsksForSkill')], 'q6': [told('Wounded')], 'q7': [tier('Recognized')], 'q8': [told('DutyBegan', kind='escaped')],
-    'p1': [told('TierReached', tier='unknown')], 'i1': [told('TierReached', tier='unknown')], 'p2': [said('PrestigeIsShort')], 'w1': [told('TierRaised')],
-    'n1': [told('RungReached', rung='chest-1')], 'n2': [said('SeasonIs', season='autumn')],
-    'e1': [told('FindCame', kind='recruit')], 'e2': [said('SkillIsMissing')], 'e4': [manpower(6)], 'e5': [manpower(6)],
-    'm1': [any_of(told('RanOut'), told('NeedShort'), told('TileStarved'))], 'o1': [told('FirstFind')], 'r1': [told('RelicGained')], 'r2': [any_of(*AN_ORB)], 'x1': [told('ItemGained')],
+    'q2': [said('QuestAsksForSkill')], 'q6': [told('Wounded'), said('RungWasReached', rung=rung_at(15))], 'q7': [tier('Recognized')], 'q8': [told('DutyBegan', kind='escaped')],
+    'p1': [reached(10)], 'i1': [reached(10)], 'q10': [reached(10)], 'q9': [reached(51)], 's1': [reached(102)], 'c1': [reached(77)], 'f1': [reached(102)], 'e6': [reached(77)], 'p2': [said('PrestigeIsShort')], 'w1': [told('TierRaised')],
+    'n1': [reached(15)], 'n2': [said('SeasonIs', season='autumn')],
+    'e1': [reached(22)], 'e2': [said('SkillIsMissing')], 'e4': [reached(143)], 'e5': [reached(143)],
+    'm1': [reached(25)], 'o1': [told('FirstFind')], 'r1': [reached(34)], 'r2': [any_of(*AN_ORB)], 'x1': [reached(28)],
     'c2': [HAS_CAPTIVE], 'c4': [HAS_CAPTIVE], 't1': [HAS_CAPTIVE], 't3': [HAS_THRALL], 't2': [told('XpGained', unit='A', why='full'), a('thrall')], 'f2': [said('FactionsAreAtOdds')],
 }
 # The families that don't simply open with their first goal (UNLOCK).
-OPENS = {'e': [told('FindCame', kind='recruit')], 'o': [told('FirstFind')], 'r': [told('RelicGained')], 'x': [told('ItemGained')], 'c': [tier('Noticed')]}
+OPENS = {'o': [told('FirstFind')]}
 FROM_START = 'q1'
+WINS_NOTHING_YET = {'q9', 'q10', 'e6'}  # split off on 2 January 2027; folder 4 picks their decorations
 
 # Title, what is added up, who it is for (events.md, "Eight awards").
 AWARDS = [('Best Fighter', 'damageDealt', None, 'idle', 'damage dealt'), ('Best Worker', 'workDone', 'merc', 'work', 'work done'), ('Best Thrall', 'workDone', 'thrall', 'idle', 'work done'), ('Toughest', 'damageTaken', None, 'angry', 'damage taken'), ('Quick Thinker', 'checksPassed', None, 'talk', 'skill checks passed'),
@@ -228,7 +243,7 @@ def goals():
         if not len(steps) == len(whens) == len(leads):
             stop(f'{name}: {len(steps)} steps, {len(whens)} conditions, {len(leads)} buttons')
         steps_in_all += len(steps)
-        if name not in wins:
+        if name not in wins and short not in WINS_NOTHING_YET:
             stop(f'{name}: which decoration?')
         made = [{'name': key(text.replace('’', '')), 'when': when if isinstance(when, list) else [when], 'leadsTo': leads_to, **({'isExplained': True} if how else {})}
                 for (text, how), when, leads_to in zip(steps, whens, leads)]
@@ -237,9 +252,9 @@ def goals():
         words[names[short]] = {'name': name, **({'about': about} if about else {}), 'step': {row['name']: text for row, (text, _) in zip(made, steps)}}
         if how := {row['name']: how for row, (_, how) in zip(made, steps) if how}:
             words[names[short]]['how'] = how
-    if steps_in_all != 185:
-        stop(f'{steps_in_all} steps, not 185')
-    write_rows('records/goals.json', rows, expect=56)
+    if steps_in_all != 186:
+        stop(f'{steps_in_all} steps, not 186')
+    write_rows('records/goals.json', rows, expect=59)
     write_words('records/goals.json', words)
 
 

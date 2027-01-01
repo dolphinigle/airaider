@@ -19,6 +19,9 @@ public sealed record NobodyWasHurt : Condition;
 /// <summary>One of them had the battle item against what made the foes of this quest hard.</summary>
 public sealed record HadTheRightItem : Condition;
 
+/// <summary>A merc who went along has a skill for fighting.</summary>
+public sealed record FighterWentAlong : Condition;
+
 /// <summary>What was told is a fight in which a foe was hit where it is weak.</summary>
 public sealed record WeakSpotWasHit : Condition
 {
@@ -49,6 +52,7 @@ internal static class WalkConditions
         to.Condition<NobodyWasHurt>((reading, _, _) => reading.WalkNow() is { } walk && walk.Squad.All(walker => reading.WoundsOf(walker.Unit).All(walker.Wounds.Contains)));
         to.Condition<HadTheRightItem>((reading, _, _) => reading.WalkNow() is { Fights.Count: > 0 } walk
             && walk.Squad.Any(walker => walker.Item is { } item && reading.Def(item).Does.OfType<Answers>().Any(answer => walk.Quest.Mods.Contains(answer.Mod))));
+        to.Condition<FighterWentAlong>((reading, _, _) => reading.WalkNow() is { } walk && walk.Squad.Any(walker => reading.Unit(walker.Unit).Standing == Standing.Merc && reading.AttackOf(walker.Unit) is { IsImprovised: false }));
         to.Condition<WeakSpotWasHit>((_, _, cast) => cast.Told is FightEnded ended && ended.Record.Blows.SelectMany(StruckBy).Any(struck => struck.Match == Match.Weak));
         to.Condition<QuestAsksForSkill>((reading, _, _) => reading.Board().Any(quest => quest.Rooms.Any(room => room is CheckRoom)));
         // A fight at home was at no place of the map, whosever things lay about.

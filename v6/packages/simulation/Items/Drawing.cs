@@ -1,5 +1,4 @@
 using Misfits.Core;
-using Misfits.Fort;
 using Misfits.Units;
 
 namespace Misfits.Items;
@@ -35,12 +34,4 @@ public static class Drawing
     /// <param name="only">Of these. None: of all.</param>
     public static IEnumerable<Skill> SkillsFor(this Reading reading, ItemKind kind, Star? star, Seq<Key<Skill>> only) =>
         reading.Defs<Skill>().Where(skill => (only.Count == 0 || only.Contains(skill.Key)) && kind.Does.IsFor(skill, star));
-
-    internal static void Add(Registry to) => to.Hear<BuildingBuilt>((change, built) =>
-    {
-        ItemCounts counts = change.Now.Of(ItemState.Counts.Part);
-        if (counts.HadFirstGift || !change.Now.Def(built.Building).Can.OfType<OpensInventory>().Any()) return;
-        change.Set(ItemState.Counts, counts with { HadFirstGift = true });
-        change.Unseen(unseen => unseen.GiveDrawnItem(unseen.Dice("first item"), unseen.Now.The<ItemNumbers>().FirstGift, unseen.Now.The<ItemNumbers>().FirstGift));
-    });
 }

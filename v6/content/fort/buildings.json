@@ -49,7 +49,7 @@
   {"key": "training-ground", "order": 48, "group": "quests", "needs": [["inn"]], "can": [{"Teaches": {"whom": "merc", "places": 2}}], "eachTier": [{"stat": "Effectiveness", "share": 10000}], "hasGoldLevels": true},
   {"key": "training-pit", "order": 49, "group": "quests", "needs": [["prison"]], "can": [{"Teaches": {"whom": "thrall", "places": 2}}], "eachTier": [{"stat": "Effectiveness", "share": 10000}], "hasGoldLevels": true},
   {"key": "war-room", "order": 44, "group": "quests", "can": [{"OpensBoard": {}}], "eachTier": [{"stat": "Effectiveness", "share": 10000}], "fromTiers": [{"tier": 2, "bonuses": [{"stat": "BoardCards", "plus": 100}]}]},
-  {"key": "warehouse", "order": 52, "group": "quests", "needs": [["reliquary"]], "can": [{"OpensInventory": {}}], "eachTier": [{"stat": "Keeping", "share": 10000}]},
+  {"key": "warehouse", "order": 52, "group": "quests", "can": [{"OpensInventory": {}}], "eachTier": [{"stat": "Keeping", "share": 10000}]},
   {"key": "watchtower", "order": 38, "group": "captives", "needs": [["training-pit"]], "can": [{"GivesControl": {}}], "jobs": [{"name": "overseer", "skill": "ranged", "onlyMercs": true}], "eachTier": [{"stat": "Effectiveness", "share": 10000}], "hasGoldLevels": true},
   {"key": "work-yard", "order": 4, "group": "gatherers", "can": [{"MakesGoods": {}}], "jobs": [{"name": "laborer", "skill": "athletics"}], "eachTier": [{"stat": "Effectiveness", "share": 10000}], "hasGoldLevels": true, "hasTiles": true},
   {"key": "workshop", "order": 6, "group": "workshops", "needs": [["work-yard"]], "can": [{"MakesGoods": {}}], "jobs": [{"name": "carpenter", "skill": "crafting"}], "eachTier": [{"stat": "Effectiveness", "share": 10000}], "hasGoldLevels": true, "hasTiles": true},

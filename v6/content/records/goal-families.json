@@ -1,17 +1,17 @@
 [
   {"key": "buildings", "order": 5},
-  {"key": "captives", "order": 13, "opensWhen": [{"TierAtLeast": {"tier": "noticed"}}]},
+  {"key": "captives", "order": 13},
   {"key": "efficiency", "order": 6},
   {"key": "factions", "order": 15},
   {"key": "fortune", "order": 10, "opensWhen": [{"Told": {"fact": "FirstFind"}}]},
   {"key": "gold-and-the-market", "order": 9},
-  {"key": "items", "order": 12, "opensWhen": [{"Told": {"fact": "ItemGained"}}]},
-  {"key": "manpower", "order": 8, "opensWhen": [{"Told": {"fact": "FindCame", "kind": "recruit"}}]},
+  {"key": "items", "order": 12},
+  {"key": "manpower", "order": 8},
   {"key": "morale", "order": 7},
   {"key": "prestige", "order": 3},
   {"key": "production", "order": 4},
   {"key": "quests", "order": 1},
-  {"key": "relics", "order": 11, "opensWhen": [{"Told": {"fact": "RelicGained"}}]},
+  {"key": "relics", "order": 11},
   {"key": "side-quests", "order": 2},
   {"key": "thralls", "order": 14}
 ]

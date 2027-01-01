@@ -3,6 +3,7 @@ using Misfits.Finds;
 using Misfits.Fort;
 using Misfits.Items;
 using Misfits.Modules;
+using Misfits.Stock;
 using Misfits.TestCompany;
 using Misfits.Testing;
 using Misfits.Work;
@@ -14,32 +15,35 @@ namespace Misfits.Prestige.Tests;
 public sealed class LadderTests
 {
     private static readonly Key<Tier> Unknown = new("unknown"), Obscure = new("obscure"), Noticed = new("noticed"), WellKnown = new("well-known");
-    private static readonly Item Potion = new(new("healing-potion"), Star.Lowest);
     private readonly TestGame _game = Company.New(Library);
 
     [Fact]
     public void EveryRungPaysOnceAndThoseThatBeginATierWaitForItsEvent()
     {
         Seq<Fact> told = _game.Earns(30);
-        Assert.Equal(["chest-1", "rung-1", "rung-2", "rung-3"], told.OfType<RungReached>().Select(rung => rung.Rung.Name));
+        Assert.Equal(["step-15", "rung-1", "rung-2", "rung-3"], told.OfType<RungReached>().Select(rung => rung.Rung.Name));
         Assert.Equal([Obscure, Noticed], told.OfType<TierReached>().Select(tier => tier.Tier));
         Assert.Equal([new ManpowerLimitMoved(Amount.Of(5), Amount.Of(6))], told.OfType<ManpowerLimitMoved>());
         Assert.Empty(told.OfType<TierRegained>());
-        Assert.Equal([(FindKind.Chest, 9), (FindKind.Chest, 37)], _game.Now.Unopened().Select(find => (find.Kind, (int)(find.Worth!.Value.Hundredths / 100))).Order());
+        Assert.Empty(_game.Now.Unopened());
         Assert.Equal([Obscure, Noticed], _game.Now.TiersWaiting());
-        Assert.Equal(0, _game.Now.CountOf(Potion));
 
+        // That of 31 begins no tier, so it gives at once.
+        Assert.Equal(["rung-4", "rung-5"], _game.Earns(35).OfType<RungReached>().Select(rung => rung.Rung.Name));
+        Assert.Equal(1, Assert.Single(_game.Now.Inventoried()).HowMany);
         _game.Earns(20);
-        Assert.Empty(_game.Earns(30).OfType<RungReached>());
-        Assert.Equal(2, _game.Now.Unopened().Count);
+        Assert.Empty(_game.Earns(35).OfType<RungReached>());
+        Assert.Equal(1, Assert.Single(_game.Now.Inventoried()).HowMany);
     }
 
     [Fact]
     public void TheEventOfATierBringsWhatItsFirstRungGives()
     {
         _game.Earns(30);
+        Key<Good>[] goods = [new("wood"), new("water"), new("vegetables")];
+        Amount[] before = [.. goods.Select(good => _game.Now.Held(Holdings.Of(good)))];
         _game.Do(change => change.GiveTierReward(Obscure));
-        Assert.Equal(1, _game.Now.CountOf(Potion));
+        Assert.All(goods.Zip(before), one => Assert.Equal(one.Second + Amount.Of(10), _game.Now.Held(Holdings.Of(one.First))));
         _game.Do(change => change.GiveTierReward(Noticed));
         Assert.Equal(Star.Highest, Assert.Single(_game.Now.Unopened(), find => find.Kind == FindKind.Recruit).Star);
         Assert.Empty(_game.Now.TiersWaiting());

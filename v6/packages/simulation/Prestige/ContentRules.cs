@@ -2,6 +2,7 @@ using Misfits.Core;
 using Misfits.Finds;
 using Misfits.Fort;
 using Misfits.Items;
+using Misfits.Stock;
 
 namespace Misfits.Prestige;
 
@@ -22,8 +23,8 @@ internal static class ContentRules
     private static IEnumerable<string> OfRung(Reading reading, Rung rung)
     {
         if (rung.At <= Amount.Zero) yield return "it must ask for some Prestige.";
-        if (rung.Gives.Count == 0) yield return "it gives nothing.";
-        if (rung.Gives.Any(gift => gift is not (GiveItem or AddCovered))) yield return "a rung gives items and finds, and nothing else.";
+        if (rung.Gives.Count == 0 && rung.Opens.Count == 0) yield return "it gives nothing, and opens nothing.";
+        if (rung.Gives.Any(gift => gift is not (GiveItem or AddCovered or Gain))) yield return "a rung gives items, finds and goods, and nothing else.";
         if (rung.Opens.FirstOrDefault(building => reading.Defs<Rung>().Any(other => other != rung && other.Opens.Contains(building))) is { Name: not null } twice) yield return $"another one opens {twice}, too.";
         if (reading.Defs<Rung>().Any(other => other != rung && other.At == rung.At)) yield return $"another one is at {rung.At}, too.";
     }

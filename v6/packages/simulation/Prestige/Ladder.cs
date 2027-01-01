@@ -13,6 +13,9 @@ namespace Misfits.Prestige;
 /// <summary>At least this well known, as it stands now.</summary>
 public sealed record TierAtLeast(Key<Tier> Tier) : Condition;
 
+/// <summary>Once at least, whatever became of the Prestige since.</summary>
+public sealed record RungWasReached(Key<Rung> Rung) : Condition;
+
 /// <summary>The rungs, and what they bring: rewards once, people and a harder world for as long as they are reached.</summary>
 public static class Ladder
 {

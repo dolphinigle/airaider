@@ -223,11 +223,13 @@ public static class TeachingShown
         if (way is null || card.WhyNot is not null) return card;
         // Whoever is in another lesson, as pupil or as teacher, can only leave that one for it.
         Lesson? other = reading.LessonOf(card.Pupil.Unit);
-        if (reading.WhyNotThem(card.Pupil.Unit, way.Teacher, way.Aim, other?.Id) is { } no) return card with { WhyNot = no.Why };
+        if (reading.WhyNotThem(card.Pupil.Unit, way.Teacher, way.Aim, other?.Id) is { } notThey) return card with { WhyNot = notThey.Why };
         Refusal? full = reading.WhyNoRoom(card.Pupil.Unit, way.Aim, other?.Id);
-        if (other is null && full is null) return card with { Start = way.Begin(null) };
+        if (other is null && full is null) return reading.Refuse(way.Begin(null)) is { } never ? card with { WhyNot = never.Why } : card with { Start = way.Begin(null) };
         Seq<Lesson> stops = other is null ? reading.CouldStopFor(card.Pupil.Unit, way.Aim) : full is null ? [other] : [];
-        return card with { Instead = stops.Select(lesson => new InsteadOf(Lesson(reading, lesson), way.Begin(lesson.Id))).ToSeq(), WhyNot = stops.Count == 0 ? full?.Why : null };
+        // Other systems may forbid it too: who is promised to a client can't be converted.
+        Refusal? no = stops.Count == 0 ? full : reading.Refuse(way.Begin(stops[0].Id));
+        return no is not null ? card with { WhyNot = no.Why } : card with { Instead = stops.Select(lesson => new InsteadOf(Lesson(reading, lesson), way.Begin(lesson.Id))).ToSeq() };
     }
 
     private static Lesson? OwnLesson(this Reading reading, Id<Unit> pupil) => reading.LessonOf(pupil) is { } lesson && lesson.Pupil == pupil ? lesson : null;

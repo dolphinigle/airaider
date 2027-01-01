@@ -151,7 +151,8 @@ public static class FullFort
     private static void SeatAll(TestGame game)
     {
         Seq<Id<Unit>> resting = game.Now.Mercs().Take(OnVacation).ToSeq();
-        foreach (Seat seat in game.Now.Defs<BuildingKind>().SelectMany(building => building.Jobs.Select(job => new Seat(building.Key, job.Name))).ToArray())
+        // There aren't hands for all, and without guards much can't happen.
+        foreach (Seat seat in game.Now.Defs<BuildingKind>().OrderByDescending(building => building.Can.OfType<GivesControl>().Any()).SelectMany(building => building.Jobs.Select(job => new Seat(building.Key, job.Name))).ToArray())
             while (game.Now.FreeSeats(seat) > 0 && game.Now.Candidates(seat).FirstOrDefault(one => game.Now.SeatOf(one.Unit) is null && !resting.Contains(one.Unit)) is { } best)
                 game.Must(new GiveJob(best.Unit, seat));
         foreach (Key<BuildingKind> building in game.Now.Buildings().Select(building => building.Kind).ToArray())

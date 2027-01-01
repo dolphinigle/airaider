@@ -1,6 +1,9 @@
 using Misfits.Core;
+using Misfits.Factions;
 using Misfits.Fight;
+using Misfits.Finds;
 using Misfits.Fort;
+using Misfits.Prestige;
 using Misfits.Quests;
 using Misfits.Stock;
 using Misfits.Testing;
@@ -32,12 +35,32 @@ public sealed class FirstCompanyTests
         Assert.Equal("prestige/opens-at", _game.Refused(Building(WorkYard)));
         SignView[] signs = [.. _game.Now.BuildView().Families.SelectMany(family => family.Signs).Where(sign => sign.Tier is null)];
         Assert.Equal([WarRoom], signs.Where(sign => sign.State == SignState.CanBuild).Select(sign => sign.Building));
-        Assert.All(signs.Where(sign => sign.Building != WarRoom), sign => Assert.Equal((SignState.Locked, "prestige/opens-at"), (sign.State, sign.Opens?.Key)));
+        Assert.All(signs.Where(sign => sign.Building != WarRoom), sign => Assert.Equal(SignState.Locked, sign.State));
+        // What needs another building says that, and that other one says when it opens.
+        Assert.All(signs.Where(sign => sign.Opens is null && sign.Building != WarRoom), sign => Assert.NotEmpty(sign.First));
 
         _game.Must(Building(WarRoom));
         Assert.Equal("prestige/opens-at", _game.Refused(Building(WorkYard)));
         _game.Must(new EndWeek());
         _game.Must(Building(WorkYard));
+    }
+
+    /// <summary>The gate alone brings the first tier, its event a worker for a Prestige building and a fighter, and with them Farm, Work Yard and the Prestige buildings open (points 4410, 4417).</summary>
+    [Fact]
+    public void ItsFirstWeekEndsAtTheFirstTierWithTwoRecruits()
+    {
+        Assert.Equal((0, Amount.Zero), (_game.Now.TierNow().Order, _game.Now.Held(Holdings.Prestige)));
+        _game.Must(Building(WarRoom));
+        _game.Must(new EndWeek());
+
+        Assert.Equal((1, Amount.Of(10)), (_game.Now.TierNow().Order, _game.Now.Held(Holdings.Prestige)));
+        Assert.Empty(_game.Now.TiersWaiting());
+        Find[] two = [.. _game.Now.Unopened().Where(find => find.Kind == FindKind.Recruit && find.Star == Star.Of(2)).TakeLast(2)];
+        Assert.Equal([Gender.Man, Gender.Woman], two.Select(find => find.Leans.OfType<GenderLean>().Single().Gender));
+        Assert.Equal([false, true], two.Select(find => _game.Now.Def(find.Leans.OfType<SkillLean>().First().Skill).Group == SkillGroup.Combat));
+        Assert.All(two, find => Assert.Equal(_game.Now.Def(_game.Now.FactionAtHome()!.Value).People, find.Leans.OfType<PeopleLean>().Single().People));
+        Assert.Equal(["farm", "work-yard", "library"], new[] { "farm", "work-yard", "library" }.Where(one => _game.Now.ClosedUntil(new(one)) is null));
+        Assert.Equal("prestige/opens-at", _game.Refused(Building(new("mess-hall"))));
     }
 
     [Fact]

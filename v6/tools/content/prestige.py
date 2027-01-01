@@ -63,13 +63,23 @@ def ticket(gender, skills):
 
 
 FIRST = {'rung-0': {'at': hundredths(LADDER['gate'][0]), 'manpower': 0, 'gives': [ticket('man', AT_PRESTIGE), ticket('woman', SKILLS)]}}
-LADDER['boxes'][0]['at'] = 15  # halfway to the second tier; it was 11
-OPENS = {'rung-0': ['farm', 'work-yard', *of_group('prestige')], 'chest-1': of_group('morale')}
-OPENS['rung-1'] = [row['key'] for row in BUILDINGS if row['key'] not in FROM_START and not any(row['key'] in opened for opened in OPENS.values())]  # not decided yet: all others
+STEP = {'step-15': {'at': hundredths(15), 'manpower': 0, 'gives': []}}
+# What opens at how much Prestige (point 4417).
+OPENS_AT = {10: ['farm', 'work-yard', *of_group('prestige')], 15: of_group('morale'), 22: ['inn', *of_group('workshops'), 'mine', 'pasture', 'hunter-s-lodge'], 25: ['market'], 28: ['warehouse'], 34: ['reliquary'],
+            51: ['arsenal'], 77: ['prison', 'training-ground'], 102: ['contracts-office', 'embassy'], 143: ['holiday-room', 'mail-room']}
+# The chest of 11 is gone, and the one of 25 (4417); in place of the potion of 22 there are goods (4419).
+GONE = 11
+GIVES_AT = {22: [{'Gain': {'what': {good: hundredths(10) for good in ('wood', 'water', 'vegetables')}}}], 25: []}
 TIERS = [(None, 'Nameless'), (0, LADDER['standings'][0][1]), *LADDER['standings'][1:]]
-rungs = {rung_key(number): {'at': hundredths(rung['at']), 'manpower': hundredths(rung['manpower']), 'gives': gives(rung)} for number, rung in enumerate(LADDER['rungs'], 1)}
-chests = {f'chest-{number}': {'at': hundredths(box['at']), 'manpower': 0, 'gives': [find('box', box['star'], box['worth'])]} for number, box in enumerate(LADDER['boxes'], 1)}
-ladder = FIRST | rungs | chests
+rungs = {rung_key(number): {'at': hundredths(rung['at']), 'manpower': hundredths(rung['manpower']), 'gives': GIVES_AT.get(rung['at'], gives(rung))} for number, rung in enumerate(LADDER['rungs'], 1)}
+chests = {f'chest-{number}': {'at': hundredths(box['at']), 'manpower': 0, 'gives': [find('box', box['star'], box['worth'])]} for number, box in enumerate(LADDER['boxes'], 1) if box['at'] != GONE}
+ladder = FIRST | STEP | rungs | chests
+OPENS = {one: OPENS_AT.pop(row['at'] // 100) for one, row in ladder.items() if row['at'] % 100 == 0 and row['at'] // 100 in OPENS_AT}
+if OPENS_AT:
+    stop(f'no rung at {list(OPENS_AT)}')
+OPEN = {*FROM_START, *(building for opened in OPENS.values() for building in opened)}
+if free := [row['key'] for row in BUILDINGS if row['key'] not in OPEN and not row.get('needs')]:
+    stop(f'{free} could be built from the first day')
 if len({row['at'] for row in ladder.values()}) != len(ladder):
     stop('two rungs ask for the same')
 

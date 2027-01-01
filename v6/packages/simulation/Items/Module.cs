@@ -36,6 +36,5 @@ public sealed class ItemsModule : Module
         to.Fact<ItemUsed>();
         to.Fact<ItemSold>();
         Inventory.Add(to);
-        Drawing.Add(to);
     }
 }

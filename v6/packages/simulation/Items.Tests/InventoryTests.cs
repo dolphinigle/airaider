@@ -1,5 +1,4 @@
 using Misfits.Core;
-using Misfits.Fort;
 using Misfits.Stock;
 using Misfits.TestCompany;
 using Misfits.Testing;
@@ -45,20 +44,6 @@ public sealed class InventoryTests
         Assert.Throws<ArgumentException>(() => _game.Gets("raise-skill", 1, Cooking));
         Assert.Throws<ArgumentException>(() => _game.Gets("new-attack", 3));
         Assert.Throws<ArgumentException>(() => _game.Gets("healing-potion", 2, Cooking));
-    }
-
-    [Fact]
-    public void TheFirstWarehouseBringsOneUncommonItem()
-    {
-        TestGame bare = Company.New();
-        BuildingBuilt built = new(Warehouse, new(3, 0));
-        bare.Do(change => change.Tell(new BuildingBuilt(new("farm"), new(3, 0))));
-        Assert.Empty(bare.Now.Inventoried());
-        bare.Do(change => change.Tell(built));
-        (Item item, int howMany) = Assert.Single(bare.Now.Inventoried());
-        Assert.Equal((new Key<Rarity>("uncommon"), 1), (bare.Now.RarityOf(item), howMany));
-        bare.Do(change => change.Tell(built));
-        Assert.Single(bare.Now.Inventoried());
     }
 
     [Fact]

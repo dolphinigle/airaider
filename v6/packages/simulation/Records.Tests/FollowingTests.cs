@@ -16,7 +16,7 @@ namespace Misfits.Records.Tests;
 /// <summary>Goals are done step by step, open one another and come up on their own, one a week.</summary>
 public sealed class FollowingTests
 {
-    private static readonly Key<Goal> Quest = new("the-first-quest"), Fame = new("introduction-to-fame"), Relic = new("the-first-relic"), Fortune = new("introduction-to-fortune"), Wounds = new("healing-wounds"), Market = new("the-market");
+    private static readonly Key<Goal> Quest = new("the-first-quest"), Fame = new("introduction-to-fame"), Relic = new("the-first-relic"), Fortune = new("introduction-to-fortune"), Wounds = new("healing-wounds"), Prepared = new("well-prepared"), Production = new("introduction-to-production"), Efficiency = new("introduction-to-efficiency");
     private static readonly Key<BuildingKind> RelicRoom = new("reliquary");
 
     private readonly TestGame _game = New();
@@ -60,10 +60,10 @@ public sealed class FollowingTests
     public void AGoalThatIsDoneOpensTheNextAndIsFollowedNoMore()
     {
         Begin();
-        Assert.Equal("records/goal-not-open", _game.Refused(new FollowGoal(Market)));
+        Assert.Equal("records/goal-not-open", _game.Refused(new FollowGoal(Prepared)));
         foreach (string step in StepsOf(Quest)) _game.Do(change => change.Finish(Quest, step));
         Assert.Empty(_game.Now.FollowedGoals());
-        _game.Must(new FollowGoal(Market));
+        _game.Must(new FollowGoal(Prepared));
         Assert.Equal("records/goal-done", _game.Refused(new FollowGoal(Quest)));
     }
 
@@ -87,7 +87,7 @@ public sealed class FollowingTests
     {
         Begin((Fame, StepsOf(Fame)));
         _game.Do(change => change.Tell(new FirstFind()));
-        _game.Do(change => change.Tell(new RelicGained(new(1))));
+        _game.Do(change => change.HasReached(34));
         Assert.Equal([Fortune], CardsOfAWeek());
         Assert.Equal([Relic], CardsOfAWeek());
         Assert.Empty(CardsOfAWeek());
@@ -98,10 +98,10 @@ public sealed class FollowingTests
     public void AMomentThatCameTooEarlyIsNotForgotten()
     {
         Begin();
-        _game.Do(change => change.Tell(new RelicGained(new(1))));
+        _game.Do(change => change.Tell(new TierRaised(WorkYard, 2)));
         Assert.Empty(CardsOfAWeek());
-        foreach (string step in StepsOf(Fame)) _game.Do(change => change.Finish(Fame, step));
-        Assert.Equal([Relic], CardsOfAWeek());
+        foreach (string step in StepsOf(Production)) _game.Do(change => change.Finish(Production, step));
+        Assert.Equal([Efficiency], CardsOfAWeek());
     }
 
     [Fact]
@@ -119,7 +119,11 @@ public sealed class FollowingTests
         Assert.DoesNotContain(_game.Now.OpenGoals(), goal => goal.Key == Wounds || goal.Key == Relic);
         Id<Unit> ann = _game.Joins(Standing.Merc, "melee");
         _game.Hurt(ann, 1);
-        Assert.Contains(_game.Now.OpenGoals(), goal => goal.Key == Wounds);
+        Assert.DoesNotContain(_game.Now.OpenGoals(), goal => goal.Key == Wounds);
+        _game.Do(change => change.HasReached(15));
+        _game.Do(change => change.HasReached(34));
+        _game.Hurt(ann, 1);
+        Assert.Equal([Wounds, Relic], _game.Now.OpenGoals().Select(goal => goal.Key).Where(goal => goal == Wounds || goal == Relic));
     }
 
     [Fact]
