@@ -18,7 +18,7 @@ internal sealed record HeroLook(string Sheet, string Name, string Move, Color Ri
 internal sealed class Moments(KitTools kit, BattleStage stage, Timeline time, IReadOnlyList<HeroLook> squad, BossBar? bossBar, BattleRecord record, float sharpness)
 {
     /// <summary>So long a killing blow stands in black and red, and so long it is held in all after that.</summary>
-    public const float Red = .75f, Kills = 2.1f, Falls = 1.05f;
+    public const float Red = 1.05f, Kills = 2.6f, Falls = 1.05f;
     private const float Announces = 1.25f, ComesIn = .16f, GoesOut = .2f, Settles = .1f, Still = .06f;
     private readonly HashSet<Who> _announced = [];
     private readonly Who[] _bosses = [.. record.Blows.OfType<Began>().Single().Bout.Foes.Index().Where(foe => foe.Item.Rank == Rank.Boss).Select(foe => new Who(Side.Foes, foe.Index))];
@@ -55,6 +55,8 @@ internal sealed class Moments(KitTools kit, BattleStage stage, Timeline time, IR
         {
             stage.Add(burst);
             burst.Position = stage[boss].PointOf("chest");
+            // Black, white and red, and only the blow in gold.
+            (stage.Lines.Colour, stage.Lines.Dims) = (Colors.White, false);
         });
         time.Over(lands, Kills, share =>
         {
@@ -69,7 +71,7 @@ internal sealed class Moments(KitTools kit, BattleStage stage, Timeline time, IR
         if (bossBar is not null)
         {
             time.At(lands + Red, () => stage.MoveChild(bossBar, -1));
-            time.Over(lands + Red, 2.1, share => bossBar.Broken = share);
+            time.Over(lands + Red, 1.9, share => bossBar.Broken = share);
         }
     }
 

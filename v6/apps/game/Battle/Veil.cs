@@ -3,14 +3,14 @@ using Godot;
 namespace Misfits.Game.Battle;
 
 /// <summary>In which colours everything behind it is seen.</summary>
-internal sealed record VeilLook(Color Dark, Color Middle, Color Light, Color Edge, Vector2 Steps)
+internal sealed record VeilLook(Color Dark, Color Middle, Color Light, Color Edge, Vector3 Steps)
 {
     /// <summary>The killing blow: black and red, only the lightest edges white (picture midquest-4).</summary>
-    public static readonly VeilLook Kills = new(new("#050203"), new("#b3121a"), new("#f6ded6"), new(0, 0, 0, .55f), new(.42f, .95f));
+    public static readonly VeilLook Kills = new(new("#050102"), new("#c4101a"), new("#fff0e8"), new(0, 0, 0, .6f), new(.1f, .24f, 1.05f));
     /// <summary>One of ours falls: cold and grey, the sides red (picture midquest-8).</summary>
-    public static readonly VeilLook Falls = new(new("#0b1018"), new("#5d6c86"), new("#dfe7f2"), new(.42f, .02f, .04f, .9f), new(.45f, .95f));
+    public static readonly VeilLook Falls = new(new("#0b1018"), new("#5d6c86"), new("#dfe7f2"), new(.42f, .02f, .04f, .9f), new(0, .45f, .95f));
     /// <summary>It is night but for who appears or strikes (pictures midquest-3 and 6).</summary>
-    public static readonly VeilLook Night = new(new("#04040c"), new("#1d2036"), new("#6a7392"), new(0, 0, 0, .5f), new(.5f, 1));
+    public static readonly VeilLook Night = new(new("#04040c"), new("#1d2036"), new("#6a7392"), new(0, 0, 0, .5f), new(0, .5f, 1));
 }
 
 /// <summary>It lies over the stage and under those it is about.</summary>
