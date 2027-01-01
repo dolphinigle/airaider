@@ -44,7 +44,7 @@ internal sealed partial class WhoStaysPage : Control, IOpenPage
     {
         (_kit, _playing, _words, _speaks) = (kit, playing, words, speaks);
         _bar = new(kit, goes);
-        _paper = new(kit, playing.AsksOf) { IsNewcomer = true };
+        _paper = new(kit, kit.Asks) { IsNewcomer = true };
         _list = new(kit, _ => ShowPicked(isPressed: true), does => playing.Does(does));
         _back = new(kit, "arrow", Line.Of("kit/back"), closes, 56);
     }

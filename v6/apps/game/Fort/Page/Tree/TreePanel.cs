@@ -36,7 +36,7 @@ internal sealed partial class TreePanel : SidePanel
         Rows.AddChild(new Words(kit, view.Build.About, TextSize.Small, Weight.Plain) { Wraps = true });
         if (view.Work is { } work) LayWork(work);
         if (view.Build.Goods.Count + view.Gives.Count > 0) Rows.AddChild(Head(Line.Of("fort-page/tree/gives")));
-        if (view.Gives.Count > 0) Rows.AddChild(Row([.. view.Gives.SelectMany(IEnumerable<Control> (gift) => [new Icon(kit, SignOf(gift), null), new Words(kit, Line.Of($"fort-page/tree/{gift.ToString().ToLowerInvariant()}"), TextSize.Small, Weight.Bold) { GivesWay = true, SizeFlagsHorizontal = SizeFlags.ExpandFill }])]));
+        if (view.Gives.Count > 0) Rows.AddChild(Row([.. view.Gives.SelectMany(IEnumerable<Control> (gift) => [new Icon(kit, SignOf(gift), null), new Words(kit, NameOf(gift), TextSize.Small, Weight.Bold) { GivesWay = true, SizeFlagsHorizontal = SizeFlags.ExpandFill }])]));
         foreach (TierGoods goods in view.Build.Goods) Rows.AddChild(Row(new TierBanner(goods.Tier, 30), GoodsOf(goods)));
         Rows.AddChild(Room());
         LayNext(view, first);
@@ -102,6 +102,17 @@ internal sealed partial class TreePanel : SidePanel
         foreach (Named<Good> good in tier.Goods) goods.AddChild(new SmallGood(_kit, good, () => _ways.ShowsGood(good.Key)));
         return goods;
     }
+
+    private static Line NameOf(Gift gift) => gift switch
+    {
+        Gift.Morale => Line.Of("fort-page/tree/morale"),
+        Gift.Terror => Line.Of("fort-page/tree/terror"),
+        Gift.Prestige => Line.Of("fort-page/tree/prestige"),
+        Gift.Control => Line.Of("fort-page/tree/control"),
+        Gift.Cells => Line.Of("fort-page/tree/cells"),
+        Gift.Rooms => Line.Of("fort-page/tree/rooms"),
+        _ => throw new ArgumentOutOfRangeException(nameof(gift)),
+    };
 
     private static string SignOf(Gift gift) => gift switch
     {
