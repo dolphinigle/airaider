@@ -154,7 +154,7 @@ public sealed class SquadTests
         Assert.StartsWith("stock/", _game.Refused(new Pack(_bob, Whetstone)));
         Assert.Equal([one], _game.Now.PackCost().Pays);
         // A third of a week's work, up to the next tenth.
-        Assert.Equal(Rounding.UpToTenth(_medium.Work * new Share(33_333) / _game.Now.Def(new Key<Good>("stone")).Worth), one.HowMuch);
+        Assert.Equal((Unrounded.Of(_medium.Work) * new Share(33_333) / _game.Now.Def(new Key<Good>("stone")).Worth).UpToTenth(), one.HowMuch);
     }
 
     [Fact]

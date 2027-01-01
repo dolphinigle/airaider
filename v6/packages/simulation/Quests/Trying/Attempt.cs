@@ -26,7 +26,7 @@ internal sealed class Attempt
     private readonly Seq<Share>? _foesLeft;
     private readonly Share _rest, _costs;
 
-    public Attempt(Reading reading, Quest quest, Seq<Goer> squad) : this(reading, reading.SetOut(quest, squad), foesLeft: null) { }
+    public Attempt(Reading reading, Quest quest, Seq<Goer> squad) : this(reading, reading.SetOut(quest, reading.AsTheyLeave(quest, squad)), foesLeft: null) { }
 
     /// <param name="start">They are on the way already.</param>
     /// <param name="foesLeft">They are in the middle of a fight, and its foes have so much left of their HP. None: they stand at the next room's door.</param>

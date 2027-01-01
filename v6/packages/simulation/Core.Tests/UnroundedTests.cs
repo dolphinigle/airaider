@@ -13,6 +13,17 @@ public sealed class UnroundedTests
         Assert.Equal(new Amount(734), (Unrounded.Of(Amount.Of(10)).Times(2, 3) * Share.Percent(110)).ToAmount() + new Amount(1));
     }
 
+    [Theory]
+    [InlineData(101, 110)]
+    [InlineData(110, 110)]
+    [InlineData(1, 10)]
+    public void ABattleItemsGoodsAreRoundedUpToATenth(long hundredths, long gives)
+    {
+        Unrounded takes = Unrounded.Of(new Amount(hundredths));
+        Assert.Equal(new(gives), takes.UpToTenth());
+        Assert.Equal(new(gives == hundredths ? gives + 10 : gives), (takes + Unrounded.Dust).UpToTenth());
+    }
+
     [Fact]
     public void ItIsDividedAndAdded()
     {

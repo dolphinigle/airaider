@@ -48,10 +48,21 @@ public static class Casting
     {
         foreach (Condition condition in all)
         {
-            if (condition is not Told told) continue;
-            if (told.Match(cast) is not { } filled) return null;
-            cast = filled;
+            switch (condition)
+            {
+                case Told told when told.Match(cast) is { } filled: cast = filled; break;
+                case Told: return null;
+                case AnyOf any: cast = WithTheFirstTold(any, cast); break;
+            }
         }
+        return cast;
+    }
+
+    /// <summary>One of several that could have been told. Whether any of them was is asked with the rest.</summary>
+    private static Cast WithTheFirstTold(AnyOf any, Cast cast)
+    {
+        foreach (Condition condition in any.These)
+            if (condition is Told told && told.Match(cast) is { } filled) return filled;
         return cast;
     }
 

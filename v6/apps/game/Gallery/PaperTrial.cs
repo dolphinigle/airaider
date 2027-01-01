@@ -6,6 +6,8 @@ using Misfits.Events;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Layers;
 using Misfits.Game.Paper;
+using Misfits.Game.Paper.Calendar;
+using Misfits.Game.Paper.Old;
 using Misfits.Game.Paper.Year;
 using Misfits.Game.Report;
 using Misfits.Game.Screens;
@@ -18,17 +20,18 @@ namespace Misfits.Game.Gallery;
 /// The newspaper of the company "papers" (tools/saves): <c>--kit=paper</c> of its newest week, <c>paper:30</c> of that week, <c>paper:stars-4</c> of the
 /// last week with an event of so many stars, <c>paper:none</c> of one without any, <c>paper:news</c> of one with small news, <c>paper:year</c> and <c>paper:year-must</c> of a year's first, <c>paper:two</c> of one with two, and <c>paper:…:news</c> with the first
 /// of its small news open. <c>paper:chronicle:40</c>: last year's own page, scrolled down by 40 in a hundred.
+/// <c>paper:cellar</c>: the old papers of the running year, <c>paper:cellar:1</c> of that one; <c>paper:calendar</c> the same way, and <c>paper:calendar::second-year</c> of another company.
 /// <c>--kit=report</c>: what the last week of "papers" brought, and <c>report:quest</c>: of another of those companies, when its week is over.
 /// </summary>
 internal static class PaperTrial
 {
-    private const string Stars = "stars-", Chronicle = "chronicle", Company = "Fort Misfits";
+    private const string Stars = "stars-", Chronicle = "chronicle", Cellar = "cellar", Year = "calendar", Company = "Fort Misfits";
 
     public static void Open(KitTools kit, OpenThings open, string view)
     {
-        Reading game = SomeCompany.Of("papers");
-        kit.Book.Game = game;
         string[] parts = view.Split(':');
+        Reading game = SomeCompany.Of(parts.ElementAtOrDefault(3) ?? "papers");
+        kit.Book.Game = game;
         string which = parts.ElementAtOrDefault(1) ?? "";
         PaperTools tools = new(() => game, new(ContentHere.Folder, "en", Teller.Of(ContentHere.Folder, "en")), new(ContentHere.Folder, "en"), Company, (_, _) => { }, _ => { }, _ => { });
         if (which == Chronicle)
@@ -38,9 +41,21 @@ internal static class PaperTrial
             year.Show(game.FortPageView(null), null);
             return;
         }
+        if (which is Cellar or Year)
+        {
+            int? year = int.TryParse(parts.ElementAtOrDefault(2), NumberStyles.None, CultureInfo.InvariantCulture, out int asked) ? asked : null;
+            if (which == Cellar) Show(new OldPapersPage(kit, tools, _ => { }, open.CloseTop) { StartsAt = year });
+            else Show(new CalendarPage(kit, tools, _ => { }, open.CloseTop) { StartsAt = year });
+            return;
+        }
         NewspaperPage page = new(kit, open, tools, open.CloseTop, which.Length == 0 ? null : WeekOf(game, which)) { OpensNews = parts.Length > 2 };
-        open.Open(page, Layer.Page);
-        page.Show(game.FortPageView(null), null);
+        Show(page);
+
+        void Show<TPage>(TPage page) where TPage : Godot.Control, IOpenPage
+        {
+            open.Open(page, Layer.Page);
+            page.Show(game.FortPageView(null), null);
+        }
     }
 
     /// <param name="view">"report", or "report:" and a company of tools/saves whose week is ended first.</param>

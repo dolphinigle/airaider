@@ -35,13 +35,14 @@ public sealed class NewspaperTests
     [Fact]
     public void TheQueueHasItsOrder()
     {
-        TestGame game = Company.New(Inn).HasReadAll();
+        TestGame game = Company.New(Inn, Newsreader.Embassy).HasReadAll();
         Id<Unit> ann = game.Joins(Standing.Merc);
         game.Do(change => change.Tell(new EpithetEarned(ann, WholeArmy, IsFirst: true)));
+        game.Do(change => change.Tell(new BuildingBuilt(Newsreader.Embassy, default)));
         game.Do(change => change.Tell(new BuildingBuilt(Inn, default)));
         game.NextWeek();
         game.Do(change => change.Tell(new BuildingBuilt(Company.Prison, default)));
-        Assert.Equal([Rank.BuildingOpens, Rank.Epithet, Rank.BuildingOpens], game.Now.Queue().Select(row => row.News.Rank));
+        Assert.Equal([Rank.BuildingOpens, Rank.EmbassyOpens, Rank.Epithet, Rank.BuildingOpens], game.Now.Queue().Select(row => row.News.Rank));
     }
 
     [Fact]

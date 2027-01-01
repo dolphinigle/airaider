@@ -1,8 +1,10 @@
 using Godot;
+using Misfits.Core;
 using Misfits.Game.Fort;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Pieces;
 using Misfits.Game.People;
+using Misfits.Records;
 using Misfits.Views;
 
 namespace Misfits.Game.Paper.Year;
@@ -23,14 +25,14 @@ internal sealed partial class AwardFrame : Control
     private readonly PictureBox _frame;
     private readonly Figure _figure;
 
-    public AwardFrame(KitTools kit, AwardView award)
+    public AwardFrame(KitTools kit, Key<Award> award, CastView who)
     {
         MouseFilter = MouseFilterEnum.Ignore;
-        _number = award.Who.Unit.Number;
-        _drawn = CastRow.DrawnAs(award.Who);
+        _number = who.Unit.Number;
+        _drawn = CastRow.DrawnAs(who);
         _pose = new Figures(kit.Tables).Of(_drawn);
-        _inside = kit.Tables.Read<Dictionary<string, Inside>>("places/paper/frames")[award.Award.Name];
-        AddChild(_frame = new(kit, $"paper/screens/year/{award.Award}"));
+        _inside = kit.Tables.Read<Dictionary<string, Inside>>("places/paper/frames")[award.Name];
+        AddChild(_frame = new(kit, $"paper/screens/year/{award}"));
         AddChild(_figure = new(kit));
         Resized += Place;
     }
@@ -61,7 +63,7 @@ internal sealed partial class AwardOnFront : Control
     public AwardOnFront(KitTools kit, AwardView award)
     {
         MouseFilter = MouseFilterEnum.Ignore;
-        AddChild(_frame = new(kit, award));
+        AddChild(_frame = new(kit, award.Award, award.Who));
         AddChild(_name = new(kit, award.Name, TextSize.Small, Weight.Heavy) { Align = HorizontalAlignment.Center, GivesWay = true });
         Resized += Place;
     }

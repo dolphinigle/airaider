@@ -1,5 +1,6 @@
 using Misfits.Core;
 using Misfits.Fort;
+using Misfits.Stock;
 using Misfits.TestCompany;
 using Misfits.Testing;
 using Misfits.Units;
@@ -25,6 +26,8 @@ public sealed class WeekOfWorkTests
         Seq<Fact> facts = game.Run();
         Assert.Equal((Much(left), Much(vegetables)), (game.Held("fertilizer"), game.Held("vegetables")));
         Assert.Equal(left > 0 ? 1 : 0, facts.OfType<ToggleStarved>().Count());
+        // There or not, this much was needed.
+        Assert.Equal(Much(2.63), game.Now.ThisWeek(Holdings.Of(new("fertilizer"))).Wanted);
     }
 
     [Fact]

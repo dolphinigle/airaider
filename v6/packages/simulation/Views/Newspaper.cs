@@ -28,8 +28,9 @@ public sealed record NewspaperView(int Week, Key<Season> Season, Seq<WeekTileVie
 /// <param name="Brings">What is known of it. None: nothing, or it is over.</param>
 public sealed record WeekTileView(Key<Season> Season, int OfSeason, bool IsThis, ComingView? Brings);
 
+/// <param name="Picture">Its name among the pictures: "paper/news/the-well".</param>
 /// <param name="Says">The line under it. None: a picture alone.</param>
-public sealed record EngravedView(Key<Engraving> Engraving, EngravingKind Kind, Line? Says);
+public sealed record EngravedView(string Picture, EngravingKind Kind, Line? Says);
 
 /// <param name="Picture">Its name among the pictures: "events/n0004-1".</param>
 public sealed record SmallNewsView(SmallNews News, Star Star, string Picture, Seq<CastView> Cast)
@@ -77,7 +78,7 @@ public static class Newspapers
     {
         bool isNow = week == reading.Week();
         Paper? paper = reading.PaperOf(week);
-        Seq<ComingView> coming = isNow ? reading.ComingUp(reading.WeeksInYear()).Select(one => Coming(reading, one)).ToSeq() : [];
+        Seq<ComingView> coming = isNow ? reading.ComingViews() : [];
         return new(week, reading.SeasonOf(week).Key, Tiles(reading, week, coming), (paper?.News ?? []).Select(reading.SmallNewsView).ToSeq(),
             reading.StoriesOf(week).Select(story => reading.FrontStory(story, paper, isNow)).ToSeq(), Engraved(reading, paper?.Middle), Engraved(reading, paper?.Side),
             reading.StillOn(week).Select(on => new GoingOnView(on.Story.Id, Did(reading, on.Story, on.Deed), on.Weeks)).ToSeq(), coming.Where(one => one.In <= WeeksAhead).ToSeq())
@@ -87,16 +88,29 @@ public static class Newspapers
     }
 
     /// <summary>All of its year: also the first spring's first week, in which nobody has played yet.</summary>
-    private static Seq<WeekTileView> Tiles(Reading reading, int week, Seq<ComingView> coming)
+    private static Seq<WeekTileView> Tiles(Reading reading, int week, Seq<ComingView> coming) =>
+        reading.WeeksOfYear(reading.Year(week)).Select(one => new WeekTileView(one.Season, one.OfSeason, one.Week == week, coming.BroughtBy(one.Week - week))).ToSeq();
+
+    /// <param name="OfYear">From 1.</param>
+    internal readonly record struct WeekOfAYear(int Week, int OfYear, Key<Season> Season, int OfSeason);
+
+    /// <summary>All sixteen: also the week before the first one of the game.</summary>
+    internal static IEnumerable<WeekOfAYear> WeeksOfYear(this Reading reading, int year)
     {
-        int first = week - reading.WeekOfYear(week) + 1, second = Math.Max(first, 1);
-        return Enumerable.Range(first, reading.WeeksInYear()).Select(one =>
+        int now = reading.Week(), first = now - reading.WeekOfYear(now) + 1 - (reading.Year(now) - year) * reading.WeeksInYear();
+        return Enumerable.Range(0, reading.WeeksInYear()).Select(number =>
         {
-            // The week before the first one is of the same season as it.
-            int seen = Math.Max(one, second);
-            return new WeekTileView(reading.SeasonOf(seen).Key, reading.WeekOfSeason(seen) - (seen - one), one == week, coming.FirstOrDefault(what => what.In == one - week && what.What is not SeasonBegins));
-        }).ToSeq();
+            // That one is of the same season as the week after it.
+            int week = first + number, seen = Math.Max(week, 1);
+            return new WeekOfAYear(week, number + 1, reading.SeasonOf(seen).Key, reading.WeekOfSeason(seen) - (seen - week));
+        });
     }
+
+    /// <summary>All that is known of the year to come.</summary>
+    internal static Seq<ComingView> ComingViews(this Reading reading) => reading.ComingUp(reading.WeeksInYear()).Select(one => Coming(reading, one)).ToSeq();
+
+    /// <summary>The first of it in the week that is so far off. That a season begins, its own colours say.</summary>
+    internal static ComingView? BroughtBy(this Seq<ComingView> coming, int weeksOff) => coming.FirstOrDefault(what => what.In == weeksOff && what.What is not SeasonBegins);
 
     internal static SmallNewsView SmallNewsView(this Reading reading, SmallNews news)
     {
@@ -118,9 +132,11 @@ public static class Newspapers
     }
 
     private static Seq<EngravedView> Engraved(Reading reading, Seq<Key<Engraving>>? all) => (all ?? []).Select(reading.Def)
-        .Select(row => new EngravedView(row.Key, row.Kind, row.Kind == EngravingKind.Large ? null : reading.WordOf(row.Key, "line"))).ToSeq();
+        .Select(row => new EngravedView(Picture(row.Key), row.Kind, row.Kind == EngravingKind.Large ? null : reading.WordOf(row.Key, "line"))).ToSeq();
 
-    private static string Picture(string row, int story) => $"events/{row}-{story}";
+    internal static string Picture(string row, int story) => $"events/{row}-{story}";
+
+    internal static string Picture(Key<Engraving> engraving) => $"paper/news/{engraving}";
 
     private static Seq<CastView> Cast(Reading reading, Poses poses, Id<Unit>? a, Id<Unit>? b)
     {

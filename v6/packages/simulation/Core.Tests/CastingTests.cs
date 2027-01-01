@@ -57,6 +57,18 @@ public sealed class CastingTests
     }
 
     [Fact]
+    public void AnyOfSeveralFactsSaysWhoItWas()
+    {
+        Condition cooked = Did("cooking"), forged = Did("smithing");
+        Cast told = Cast.Of(new DeedDone(Game.Cid, "smithing", 1, true));
+        Assert.Equal(Game.Cid, _game.Reading.WhoeverFits([new AnyOf([cooked, forged])], told).Single().Who(A));
+        Assert.Empty(_game.Reading.WhoeverFits([new AnyOf([cooked, forged]), new HasSkill(A, "cooking")], told));
+        Assert.Empty(_game.Reading.WhoeverFits([new AnyOf([cooked, Did("mining")])], told));
+
+        static Condition Did(string skill) => new Told(nameof(DeedDone), [new("Unit", Comparison.StandsAt, A), new("Skill", Comparison.Same, skill)]);
+    }
+
+    [Fact]
     public void WhoeverIsSpokenOfIsLookedFor()
     {
         Assert.Equal([Game.Ann, Game.Ben], _game.Reading.WhoeverFits([new HasSkill(A, "cooking")], Cast.Nobody).Select(cast => cast.Who(A)));

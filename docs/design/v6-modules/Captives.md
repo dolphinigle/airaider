@@ -80,7 +80,8 @@ Effects for the shared language: `MovesObedience`, `MovesRecovery`. Conditions: 
 |---|---|
 | Units `UnitJoined`, `StandingChanged` to captive | a new row, Obedience 0 |
 | Units `StandingChanged` from captive, `UnitLeft` | the row goes |
-| Units `StandingChanged` to captive, `UnitLeft` | the `Recovery` row goes, with its mood |
+| Units `StandingChanged` to captive, `UnitLeft` | the `Recovery` row goes, with its mood. **Whoever retires keeps it** (4157, 4159: "everything but their relic"): it stands still meanwhile *(Claude's)* |
+| Units `UnitJoined` of somebody with a `Recovery` | they are back from retirement: the mood comes back with them |
 | Training `LessonStopped` of a conversion | Work's `GiveUpBed` |
 
 ## 6. Numbers others may raise

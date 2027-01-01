@@ -10,10 +10,12 @@ namespace Misfits.Events;
 /// <summary>What comes with news because of what it tells of: the gift with the envoy, the child with its birth. The system that held it back gives it.</summary>
 internal static class Brought
 {
+    public static bool IsEmbassy(Reading reading, Key<BuildingKind> building) => reading.Able<MeetsFactions>().Any(one => one.Building.Kind == building);
+
     /// <summary>The first envoys bring goodwill from the people most of ours are of.</summary>
     public static IEnumerable<Deed> ByOpening(Change change, BuildingBuilt built)
     {
-        if (!change.Now.Able<MeetsFactions>().Any(one => one.Building.Kind == built.Building) || change.Now.FirstEnvoyFrom() is not { } faction) return [];
+        if (!IsEmbassy(change.Now, built.Building) || change.Now.FirstEnvoyFrom() is not { } faction) return [];
         Amount favour = change.Now.The<EventNumbers>().ForEmbassy;
         change.AddFavour(faction, favour, Doing.Why(change.Now));
         return [new(null, Line.Of("events/favour-more", ("faction", change.Now.NameOf(faction)), ("amount", favour)))];

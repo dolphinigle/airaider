@@ -88,7 +88,6 @@ def digits():
 def main():
     os.makedirs(LARGE, exist_ok=True)
     for name in ('spring', 'summer', 'autumn', 'winter'): season(name)
-    large('cellar', sheet('cellar')); large('sunrise', sheet('sunrise'))
     press(); digits()
     for name, names, rows in (('calendar', ['sign', 'pennant', 'parchment', 'medallion', 'plate', 'disc', 'ribbon-blue', 'ribbon-cream'], (2, 2, 2, 1, 1)), ('papers', ['old-paper-year', 'old-paper'], (2,))):
         picture = sheet(name)

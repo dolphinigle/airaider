@@ -53,8 +53,8 @@ public static class Weeks
         Turn turn = change.Now.TurnOf(building)!;
         foreach (ToggleTurn toggle in turn.Toggles)
         {
-            if (toggle.Runs) change.Use(toggle.Good, toggle.Takes, toggle.Takes, Line.Of("work/toggle-in", ("toggle", change.Now.UpgradeName(toggle.Toggle)), ("building", change.Now.BuildingName(building))));
-            else change.Tell(new ToggleStarved(building, toggle.Toggle, toggle.Good));
+            change.Use(toggle.Good, toggle.Runs ? toggle.Takes : Amount.Zero, toggle.Takes, Line.Of("work/toggle-in", ("toggle", change.Now.UpgradeName(toggle.Toggle)), ("building", change.Now.BuildingName(building))));
+            if (!toggle.Runs) change.Tell(new ToggleStarved(building, toggle.Toggle, toggle.Good));
         }
         Seq<Made> made = turn.Tiles is { } tiles ? MakeAll(change, building, tiles) : [];
         if (change.Now.Able<Heals>().Any(healing => healing.Building.Kind == building)) TreatAll(change, building, turn.Workers);
@@ -68,12 +68,16 @@ public static class Weeks
     {
         if (change.Now.PaintingOf(building).IsAuto) change.PutPaint(building, plan);
         Line madeHere = Line.Of("work/made-in", ("building", change.Now.BuildingName(building)));
-        foreach (TileWeek tile in plan.Tiles.Where(tile => tile.Makes > Amount.Zero))
+        foreach (TileWeek tile in plan.Tiles.Where(tile => tile.Makes > Amount.Zero || tile.Wants.Count > 0))
         {
             Recipe recipe = change.Now.Def(tile.Recipe!.Value);
             Line usedFor = Line.Of("work/used-for", ("good", change.Now.NameOf(recipe.Makes)));
-            for (int one = 0; one < recipe.From.Count; one++) change.Use(recipe.From[one], tile.Uses[one], tile.Uses[one], usedFor);
-            change.Make(recipe.Makes, tile.Makes, madeHere);
+            for (int one = 0; one < recipe.From.Count; one++)
+            {
+                Amount uses = tile.Uses.Count > 0 ? tile.Uses[one] : Amount.Zero;
+                change.Use(recipe.From[one], uses, tile.Wants[one] > uses ? tile.Wants[one] : uses, usedFor);
+            }
+            if (tile.Makes > Amount.Zero) change.Make(recipe.Makes, tile.Makes, madeHere);
         }
         Seq<Made> made = plan.Tiles.Where(tile => tile.Makes > Amount.Zero).GroupBy(tile => change.Now.Def(tile.Recipe!.Value).Makes, tile => tile.Makes)
             .Select(ofOne => new Made(building, ofOne.Key, ofOne.Aggregate(Amount.Zero, (sum, amount) => sum + amount))).ToSeq();

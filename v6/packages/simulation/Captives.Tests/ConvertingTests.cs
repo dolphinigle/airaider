@@ -193,6 +193,58 @@ public sealed class ConvertingTests
         Assert.Equal((then, lost, then is null), (game.Now.RecoveryOf(ann)?.Left, Lost(game.Now.RecoveryOf(ann)?.WorkLostNow ?? Share.None), told.OfType<Recovered>().Any()));
     }
 
+    /// <summary>In the last week the mood has gone already. What holds them up then brings it back, as if it had come a week before.</summary>
+    [Fact]
+    public void WhatHoldsThemUpInTheLastWeekWeighsOnTheirMoodToo()
+    {
+        Assert.Equal(AfterAnEvent(weeksLeft: 2, by: 8), AfterAnEvent(weeksLeft: 1, by: 9));
+
+        static (int? Left, Seq<MoodNow> Moods) AfterAnEvent(int weeksLeft, int by)
+        {
+            TestGame game = New(Hall);
+            Id<Unit> ann = game.Captive(3), lea = game.Leader(6);
+            game.Knows(ann, "lore", 5);
+            game.Must(new Convert(ann, Standing.Merc, lea));
+            game.Must(new EndWeek());
+            game.Do(change => change.MoveRecovery(ann, 3 - change.Now.RecoveryOf(ann)!.Left));
+            // A whole week's end would see her leave of thirst: nobody here has anything to drink.
+            while (game.Now.RecoveryOf(ann)!.Left > weeksLeft)
+            {
+                game.Do(CaptivesModule.ConversionsGoOn);
+                game.Do(NeedsModule.SetSpirits);
+                game.NextWeek();
+            }
+            game.Do(change => change.MoveRecovery(ann, by));
+            return (game.Now.RecoveryOf(ann)?.Left, game.Now.MoodsNow(ann).Where(mood => mood.Kind.Name == "taken-prisoner").ToSeq());
+        }
+    }
+
+    /// <summary>"They keep everything but their relic": retiring heals nobody of it, and nothing of it passes meanwhile.</summary>
+    [Fact]
+    public void WhoRetiresComesBackWithWhatWasLeftOfIt()
+    {
+        TestGame game = New(Hall);
+        Id<Unit> ann = game.Captive(3), lea = game.Leader(6);
+        game.Knows(ann, "lore", 5);
+        game.Must(new Convert(ann, Standing.Merc, lea));
+        game.Must(new EndWeek());
+        game.Must(new EndWeek());
+        (Recovery Recovery, MoodNow Mood) was = Now();
+        game.Do(change => change.SetLeaving(ann, Departure.Retired));
+        game.Do(UnitsModule.LeaversGo);
+        // Nowhere is there a place for who has retired: a whole week's end would take her from us. Only what recovery makes of a week is asked here.
+        game.Do(Recovering.GoOn);
+        game.Do(Recovering.GoOn);
+        Assert.DoesNotContain(game.Now.MoodsNow(ann), IsOfIt);
+        game.Do(change => change.Return(ann));
+        game.NextWeek();
+        Assert.Equal((was.Recovery.Left, was.Mood.WeeksLeft), (Now().Recovery.Left, Now().Mood.WeeksLeft));
+
+        (Recovery Recovery, MoodNow Mood) Now() => (game.Now.RecoveryOf(ann)!, game.Now.MoodsNow(ann).Single(IsOfIt));
+
+        static bool IsOfIt(MoodNow mood) => mood.Kind.Name == "taken-prisoner";
+    }
+
     [Fact]
     public void BackInThePensAndConvertedAgainAllBeginsAnew()
     {

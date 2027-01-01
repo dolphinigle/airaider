@@ -99,9 +99,9 @@ internal sealed partial class HeldBackCard : ReportPart
         FaceFrame face = Put(new FaceFrame(kit, held.Who, Face), 3, 8, Face, Face);
         face.Locks(kit);
         face.Wears(new(kit.Book.Say(Line.Of("report/level", ("level", Amount.Of(held.Level)))), Colours.Ink, Colours.OnDark), isAbove: false);
-        string lacks = held.As == Units.Standing.Merc ? "morale" : "terror";
+        (string lacks, Line says) = held.As == Units.Standing.Merc ? ("morale", Line.Of("report/held-back/morale")) : ("terror", Line.Of("report/held-back/terror"));
         float left = Face + 16;
-        Put(new Icon(kit, Signs.Numbers + lacks, Line.Of("report/held-back/" + lacks)), left + (Wide - left - Lacking) / 2, 8, Lacking, Lacking);
+        Put(new Icon(kit, Signs.Numbers + lacks, says), left + (Wide - left - Lacking) / 2, 8, Lacking, Lacking);
         OutOf(held.Has, held.Lacks, TextSize.Plain, TextSize.Small, left, 52, 34, Colours.Bad);
     }
 }

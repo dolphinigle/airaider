@@ -12,6 +12,7 @@ using Misfits.Stock;
 using Misfits.TestCompany;
 using Misfits.Testing;
 using Misfits.Units;
+using Misfits.Vacation;
 using Misfits.Work;
 using Xunit;
 
@@ -137,6 +138,22 @@ public sealed class DoingsTests
         Assert.Equal(4, story.Did.Count);
         Assert.All(cooks, cook => Assert.Equal(Amount.Of(13), game.Now.SkillsOf(cook)[new("cooking")].Xp));
         Assert.False(game.Now.SkillsOf(other).ContainsKey(new("cooking")));
+    }
+
+    /// <summary>Their part is lost, and the newspaper doesn't say they learned.</summary>
+    [Fact]
+    public void WhoIsOnVacationLearnsNothingOfIt()
+    {
+        TestGame game = OfLevel(9);
+        game.Do(change => change.Build(new("holiday-room")));
+        Id<Unit> ann = game.JoinsPlain(Standing.Merc, "cooking", 5), bob = game.JoinsPlain(Standing.Merc, "cooking", 8);
+        game.Must(new GiveJob(bob, Company.Laborer));
+        Assert.Equal([ann], game.Now.OnVacation().Select(guest => guest.Unit));
+        NewsStory story = game.Tells(game.That(2, does => does is [TeachesThem { Skill.Name: "cooking" }]));
+        Assert.Contains(new Slot("who", new Somebody(bob)), Assert.Single(story.Did).Says.With);
+        Assert.Equal((Amount.Zero, Amount.Of(26)), (Xp(ann), Xp(bob)));
+
+        Amount Xp(Id<Unit> unit) => game.Now.SkillsOf(unit)[new("cooking")].Xp;
     }
 
     [Fact]
@@ -293,8 +310,8 @@ public sealed class DoingsTests
         foreach (Event[] some in full.Now.Defs<Event>().Where(row => row.Comes == Comes.Random).Chunk(500))
         {
             TestGame game = full.Copy();
-            // Two only become what they nearly are.
-            foreach (Event row in some.Where(row => !row.Does.Any(what => what is TiesThem)))
+            // Two only become what they nearly are; and nobody is hurt before a wound is worth as much as the event.
+            foreach (Event row in some.Where(row => !row.Does.Any(what => what is TiesThem) && (full.Now.WoundOf(row.Star) is not null || !row.Does.Any(what => what is HurtsThem))))
                 try
                 {
                     NewsStory story = game.Tells(row.Key.Name, row.Cast.A is { } a ? Who(a)[0] : null, row.Cast.B is { } b ? Who(b)[1] : null);

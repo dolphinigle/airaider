@@ -240,11 +240,24 @@ def asked_besides(when, does):
 FACTIONS = {row['key'] for row in content_rows('factions/factions.json')}
 
 
+# The adventures say who leads and who is with them: A, B, and who stands there when nobody is named.
+LEADS = {'everybody in it is a man': ('man', 'man', 'men'), 'everybody in it is a woman': ('woman', 'woman', 'women'), 'the lead is a man': ('man', 'woman', 'men'), 'the lead is a woman': ('woman', 'man', 'women')}
+
+
+def led(card):
+    """None: the card says it in another way."""
+    if (lead := next((cast for says, cast in LEADS.items() if says in card['who']), None)) is None:
+        return None
+    a, b, crowd = lead
+    told = card['title'] + card['text']
+    return {'a': a, **({'b': b} if '{B}' in told else {})} if '{A}' in told else {'crowd': crowd}
+
+
 def story(card):
     """Who it is told of: "{A} a man, the father; {B} a woman, the mother", "men and women", "our squad, nobody named". Some speak of a crowd and name
     one of them all the same: a man in the first and third of the four, a woman in the second and fourth."""
     who, poses = card['who'], card['sprites']
-    made = {part.lower(): 'woman' if re.match('a (woman|girl)', says) else 'man' if re.match('a (man|boy)', says) else stop(f'who is {who!r}?')
+    made = led(card) or {part.lower(): 'woman' if re.match('a (woman|girl)', says) else 'man' if re.match('a (man|boy)', says) else stop(f'who is {who!r}?')
             for part, says in re.findall(r'\{([ABC])\} (?:ours, )?([^;{]*)', who)}
     if not made and '{A}' in card['title'] + card['text']:
         made = {'a': {1: 'man', 2: 'woman', 3: 'man', 4: 'woman'}[card['v']]}

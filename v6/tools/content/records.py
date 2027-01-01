@@ -150,7 +150,7 @@ STEPS = {
     'e1': [told('UnitHired'), stands('inn'), stands('dormitory', rooms=2), manpower(6)],
     'e2': [somebody_works_in(['inn']), said('WishIsSet', about='skill'), stands('training-ground'), [told('LessonGiven', pupil='A'), a('merc')]],
     'e3': [manpower(number) for number in (10, 20, 30, 40)],
-    'e4': [stands('holiday-room'), told('WasOnVacation')],
+    'e4': [stands('holiday-room'), [told('WasOnVacation', unit='A'), a('merc')]],
     'e5': [stands('mail-room'), told('UnitLeft', by='retired'), told('UnitJoined', **{'from': 'retirement'})],
     'm1': [stands('market'), told('GoodsBought'), stands('market', tier=2)],
     'o1': [told('ChestOpened'), opened('recruit'), opened('relic')],

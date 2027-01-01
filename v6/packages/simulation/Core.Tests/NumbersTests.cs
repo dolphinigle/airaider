@@ -24,12 +24,6 @@ public sealed class NumbersTests
     [InlineData(599, 3, 100)] // 1.9967: rounded twice it would be 2
     public void WhatSpoilsIsRoundedDownToAWhole(long hundredths, long by, long gives) => Assert.Equal(new(gives), Rounding.DownToWhole(hundredths, by));
 
-    [Theory]
-    [InlineData(101, 110)]
-    [InlineData(110, 110)]
-    [InlineData(1, 10)]
-    public void ABattleItemsGoodsAreRoundedUpToATenth(long hundredths, long gives) => Assert.Equal(new(gives), Rounding.UpToTenth(new(hundredths)));
-
     [Fact]
     public void AShareOfAnAmountIsRoundedOnce()
     {

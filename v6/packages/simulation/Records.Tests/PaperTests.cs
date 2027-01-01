@@ -1,6 +1,7 @@
 using Misfits.Asks;
 using Misfits.Calendar;
 using Misfits.Core;
+using Misfits.Epithets;
 using Misfits.Events;
 using Misfits.Fort;
 using Misfits.TestCompany;
@@ -37,6 +38,14 @@ public sealed class PaperTests
         Assert.Equal(new Slot("skill", _game.Now.NameOf(new Key<Skill>("melee"))), Assert.Single(star.With));
         Assert.Empty(_game.Now.HeardSoFar());
         Assert.Empty(Print().News);
+    }
+
+    /// <summary>The news of it waits for any of the eighteen masters, and is about the one who was told of.</summary>
+    [Fact]
+    public void ASecondMasterIsSmallNewsAboutThem()
+    {
+        Tell(new EpithetEarned(_bob, new("master-of-cooking"), IsFirst: false));
+        Assert.Equal(_bob, Assert.Single(Print().News).A);
     }
 
     [Fact]

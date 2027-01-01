@@ -70,13 +70,14 @@ internal static class ToPeople
             .Where(unit => (teaches.People is not { } people || doing.Now.Unit(unit).People == people) && (teaches.Skill is not { } skill || doing.Now.SkillsOf(unit).ContainsKey(skill))).ToSeq();
         if (who.Count == 0) return [];
         Amount each = (doing.Worth<TeachesThem>(_ => true) * Unrounded.Of(doing.Now.The<TrainingNumbers>().XpForWork)).Times(1, who.Count).ToWhole();
-        return [.. who.Select(Learns)];
+        return [.. who.Select(Learns).OfType<Deed>()];
 
-        Deed Learns(Id<Unit> unit)
+        // Whoever can learn nothing just now, as on vacation, has their part all the same: it is lost, and nobody is said to have learned.
+        Deed? Learns(Id<Unit> unit)
         {
             Key<Skill> skill = teaches.Skill ?? doing.Now.Unit(unit).MainSkill;
-            doing.Change.GiveXp(unit, skill, each, Teacher.Event);
-            return new(teaches, Line.Of("events/learns", ("who", new Somebody(unit)), ("amount", each), ("skill", doing.Now.NameOf(skill))));
+            return doing.Change.GiveXp(unit, skill, each, Teacher.Event) is var counted && counted == Amount.Zero ? null
+                : new(teaches, Line.Of("events/learns", ("who", new Somebody(unit)), ("amount", counted), ("skill", doing.Now.NameOf(skill))));
         }
     }
 

@@ -31,7 +31,11 @@ public enum TileStop
 /// <param name="Uses">Of each good its recipe is made of, in that order.</param>
 /// <param name="By">Who works on it.</param>
 /// <param name="Missing">Only when goods stop it: which.</param>
-public sealed record TileWeek(int Number, Key<Recipe>? Recipe, Share Filled, Amount Makes, Seq<Amount> Uses, Seq<Id<Unit>> By, TileStop Stop, Seq<Key<Good>> Missing);
+public sealed record TileWeek(int Number, Key<Recipe>? Recipe, Share Filled, Amount Makes, Seq<Amount> Uses, Seq<Id<Unit>> By, TileStop Stop, Seq<Key<Good>> Missing)
+{
+    /// <summary>What it would have used of each, had nothing been short. What it did use can be more: then the tiles before it left their work to it.</summary>
+    public Seq<Amount> Wants { get; init; } = [];
+}
 
 /// <summary>Something that would have been made, had these been there.</summary>
 public sealed record PassedOver(Holding What, Seq<Key<Good>> Missing);
@@ -116,7 +120,7 @@ internal readonly record struct Pace(Share Effectiveness, Share GoodsMade, Share
 /// <summary>Works out a week of the tiles, one after the other. It carries nothing out: the week does, and the screens show it before.</summary>
 internal sealed class TilePlanner(Reading reading, Building building, Painting painting, Seq<Worker> workers, Pace pace, Shelf shelf)
 {
-    private readonly Hands _hands = new(workers);
+    private readonly Hands _hands = new(workers), _handsIfNothingWereShort = new(workers);
     private readonly Season _season = reading.SeasonOf(reading.Week());
 
     public TilePlan Plan(int tiles)
@@ -141,7 +145,7 @@ internal sealed class TilePlanner(Reading reading, Building building, Painting p
         if (recipe.NotIn.Contains(_season.Key)) return Stopped(TileStop.OutOfSeason);
         Amount? room = painting.LimitsOf(recipe.Makes).Until - Counted(recipe.Makes);
         if (room <= Amount.Zero) return Stopped(TileStop.Reached);
-        if (shelf.Missing(recipe) is { Count: > 0 } missing) return Stopped(TileStop.GoodsShort) with { Missing = missing };
+        if (shelf.Missing(recipe) is { Count: > 0 } missing) return Stopped(TileStop.GoodsShort) with { Missing = missing, Wants = Wants(recipe, room) };
         int level = reading.LevelFor(recipe.Makes);
         if (!_hands.AreHere) return Stopped(TileStop.NobodyHere);
         if (!_hands.AnyoneFor(level)) return Stopped(TileStop.NobodyAble);
@@ -155,6 +159,7 @@ internal sealed class TilePlanner(Reading reading, Building building, Painting p
     /// <summary>It makes what the work gives, less when the good reaches its end or something it is made of runs out.</summary>
     private TileWeek Worked(int number, Recipe recipe, int level, Share work, Amount? room)
     {
+        Seq<Amount> wants = Wants(recipe, room);
         Amount makes = pace.Makes(recipe, work);
         TileStop stop = work < Share.All ? TileStop.NoWorkLeft : TileStop.None;
         if (room < makes) (makes, stop) = (room.Value, TileStop.Reached);
@@ -166,7 +171,17 @@ internal sealed class TilePlanner(Reading reading, Building building, Painting p
         Share filled = stop is TileStop.Reached or TileStop.GoodsShort ? pace.Filled(recipe, makes, work) : work;
         for (int one = 0; one < uses.Length; one++) shelf[recipe.From[one]] -= uses[one];
         shelf[recipe.Makes] += makes;
-        return new(number, recipe.Key, filled, makes, uses.ToSeq(), _hands.Take(filled, level), stop, isShort ? recipe.From.Where((_, one) => enoughFor[one] == makes).ToSeq() : []);
+        return new(number, recipe.Key, filled, makes, uses.ToSeq(), _hands.Take(filled, level), stop, isShort ? recipe.From.Where((_, one) => enoughFor[one] == makes).ToSeq() : []) { Wants = wants };
+    }
+
+    private Seq<Amount> Wants(Recipe recipe, Amount? room)
+    {
+        int level = reading.LevelFor(recipe.Makes);
+        Share left = _handsIfNothingWereShort.LeftFor(level), work = left < Share.All ? left : Share.All;
+        Amount makes = pace.Makes(recipe, work);
+        if (room < makes) (makes, work) = (room.Value, pace.Filled(recipe, room.Value, work));
+        _handsIfNothingWereShort.Take(work, level);
+        return recipe.Takes.Select(takes => makes * takes).ToSeq();
     }
 
     /// <summary>A building that paints by itself keeps enough for the week to come, too.</summary>

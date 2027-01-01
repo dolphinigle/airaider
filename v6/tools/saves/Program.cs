@@ -8,7 +8,7 @@ using Misfits.TestCompany;
 using Misfits.Testing;
 using Misfits.Week;
 
-// Saves <folder> [name]: a company as big as the rules allow, the same forty years old, and the same with a squad about to leave, twice: for greenskins in a fort, and with battle items for the crypt of the concept pictures; and the big one some weeks later, with their newspapers; and a week of which its report has much to tell. They are opened by the game's own rules once, so a save that no longer
+// Saves <folder> [name]: a company as big as the rules allow, the same forty years old, and the same with a squad about to leave, twice: for greenskins in a fort, and with battle items for the crypt of the concept pictures; and the big one some weeks later, with their newspapers; and early in its second year, when much is still to come; and a week of which its report has much to tell. They are opened by the game's own rules once, so a save that no longer
 // opens is found here and not in the lag test.
 if (args is not [var folder, ..])
 {
@@ -18,7 +18,7 @@ if (args is not [var folder, ..])
 Rules rules = new(TestGame.Content, GameModules.All());
 foreach ((string name, Func<TestGame> make) in new (string, Func<TestGame>)[] { ("full", FullFort.New), ("old", FullFort.VeryOld), ("quest", () => FullFort.LeavingFor(new("the-captured-fort"), new("melee"), new("ranged"), new("magic"))),
     ("crypt", () => FullFort.Packed(FullFort.Knowing(FullFort.LeavingFor(new("the-crypt"), new("melee"), new("ranged"), new("spirit"))))),
-    ("papers", Papers), ("report", BusyWeek.New) })
+    ("papers", Papers), ("second-year", SecondYear), ("report", BusyWeek.New) })
 {
     if (args is [_, var only] && only != name) continue;
     // Only what an earlier run of this wrote.
@@ -45,5 +45,12 @@ static TestGame Papers()
         if (front is [("e5465", _)]) game.PrintsSmall((new("n0237"), 3), (new("n0189"), 4), (new("n0550"), 1), (new("n0506"), 4), (new("n0335"), 3), (new("n0165"), 2), (new("n0574"), 1), (new("n0120t3"), 1));
         if (front is not null) game.Prints([.. front.Select(story => (new Key<Event>(story.Row), story.Story))]);
     }
+    return game;
+}
+
+static TestGame SecondYear()
+{
+    TestGame game = FullFort.New();
+    while (game.Now.Year(game.Now.Week()) == 1 || game.Now.WeekOfYear(game.Now.Week()) < 6) game.Must(new EndWeek());
     return game;
 }

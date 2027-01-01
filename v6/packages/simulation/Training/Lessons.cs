@@ -113,6 +113,7 @@ public static class Lessons
                 change.Tell(new LessonWaited(lesson, why));
                 continue;
             }
+            change.Put(TrainingState.Lessons, lesson.Id, lesson with { Carried = change.Now.CarriedInLessons(lesson.Pupil) });
             Duty atIt = new(DutyKind.InLesson, change.Now.Week());
             change.SetDuty(lesson.Pupil, atIt);
             change.SetDuty(lesson.Teacher, atIt with { Teaches = new(lesson.Building, lesson.Aim.TaughtWith(change.Now)) });
@@ -124,7 +125,7 @@ public static class Lessons
         foreach (Lesson lesson in change.Now.AllLessons())
         {
             if (lesson.Aim is not LearnSkill aim || change.Now.WhyAway(lesson.Pupil) != DutyKind.InLesson || change.Now.PartOf(lesson.Teacher) is not { } part) continue;
-            Amount xp = change.GiveXp(lesson.Pupil, aim.Skill, change.Now.XpFor(lesson.Pupil, part.Output), Teacher.Lesson, aim.Goal(change.Now, lesson.Teacher));
+            Amount xp = change.GiveXp(lesson.Pupil, aim.Skill, change.Now.XpFor(lesson.Pupil, part.Output), Teacher.Lesson, aim.Goal(change.Now, lesson.Teacher), lesson.Carried);
             change.Tell(new LessonGiven(lesson.Pupil, lesson.Teacher, aim.Skill, xp));
         }
     }

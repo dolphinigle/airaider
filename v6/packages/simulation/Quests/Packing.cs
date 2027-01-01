@@ -17,8 +17,25 @@ public static class Packing
     internal static Cost CostOf(Reading reading, Plan plan)
     {
         if (plan.Quest is not { } id || reading.Quest(id) is not { } quest) return Cost.Nothing;
-        IEnumerable<Price> all = plan.Squad.Select(goer => goer.Item).OfType<Key<BattleItem>>().SelectMany(item => reading.ItemCost(quest, item));
-        return new() { Pays = all.GroupBy(price => price.What).Select(same => new Price(same.Key, same.Aggregate(Amount.Zero, (sum, price) => sum + price.HowMuch))).ToSeq() };
+        return Together(plan.Squad.Select(goer => goer.Item).OfType<Key<BattleItem>>().SelectMany(item => reading.ItemCost(quest, item)));
+    }
+
+    private static Cost Together(IEnumerable<Price> all) =>
+        new() { Pays = all.GroupBy(price => price.What).Select(same => new Price(same.Key, same.Aggregate(Amount.Zero, (sum, price) => sum + price.HowMuch))).ToSeq() };
+
+    /// <summary>The squad as it would leave now. The goods for an item may have gone since it was packed: then it stays at home.</summary>
+    internal static Seq<Goer> AsTheyLeave(this Reading reading, Quest quest, Seq<Goer> squad)
+    {
+        List<Price> taken = [];
+        List<Goer> leaves = [];
+        foreach (Goer goer in squad)
+        {
+            Seq<Price> more = goer.Item is { } item ? reading.ItemCost(quest, item) : [];
+            bool isThere = more.Count == 0 || reading.CantPay(Together(taken.Concat(more))) is null;
+            if (isThere) taken.AddRange(more);
+            leaves.Add(isThere ? goer : goer with { Item = null });
+        }
+        return leaves.ToSeq();
     }
 
     internal static void Add(Registry to)

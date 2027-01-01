@@ -66,7 +66,11 @@ public static class YearViews
     internal static EditionView? EditionOf(this Reading reading, int week)
     {
         int year = reading.Year(week) - 1;
-        if (reading.WeekOfYear(week) != 1 || year < 1) return null;
+        return reading.WeekOfYear(week) != 1 || year < 1 ? null : reading.EditionOfYear(year);
+    }
+
+    internal static EditionView EditionOfYear(this Reading reading, int year)
+    {
         YearView page = reading.YearView(year);
         BestOfSeason? greatest = (from one in page.Weeks from story in one.Stories select new BestOfSeason(one.Season, story)).MaxBy(one => one.Story.Star);
         return new(year, greatest, page.Awards.Take(OnTheFront).ToSeq(),

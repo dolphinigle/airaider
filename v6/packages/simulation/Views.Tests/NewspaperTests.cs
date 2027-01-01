@@ -25,7 +25,7 @@ public sealed class NewspaperTests
             NewspaperView paper = game.Now.NewspaperView(game.Now.Week());
             Paper printed = game.Now.PaperOf(paper.Week)!;
             Assert.Equal(printed.News, paper.News.Select(news => news.News).ToSeq());
-            Assert.Equal(printed.Middle, paper.Middle.Select(engraved => engraved.Engraving).ToSeq());
+            Assert.Equal(printed.Middle.Select(engraving => $"paper/news/{engraving}").ToSeq(), paper.Middle.Select(engraved => engraved.Picture).ToSeq());
             Assert.Equal(game.Now.StoriesOf(paper.Week), paper.Front.Select(story => story.Story).ToSeq());
             Assert.Equal(printed.OnTheFront.Count, paper.Front.Count(story => story.Says is not null));
             Assert.Equal(printed.News.Count(news => news.Comment is not null), paper.News.Count(news => news.Says is not null));

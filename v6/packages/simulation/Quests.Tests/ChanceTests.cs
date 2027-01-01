@@ -16,6 +16,9 @@ public sealed class ChanceTests : Going
         Quest card = Of(Prize(Gold(5), "magic"), Hazard(Holds.Gate, "cooking"), Fight(1), Treasure(50));
         Assert.Equal((Share.Percent(85), Share.None), Of(ChanceOf(card)));
         Assert.Equal((Share.All, Share.None), Of(ChanceOf(card, Rope)));
+        // It was packed, and then the goods for it went elsewhere: it will stay at home.
+        _game.Hold(("rope", 0));
+        Assert.Equal((Share.Percent(85), Share.None), Of(ChanceOf(card, Rope)));
     }
 
     [Fact]

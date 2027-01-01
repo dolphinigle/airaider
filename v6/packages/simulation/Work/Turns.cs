@@ -24,6 +24,9 @@ public sealed record Turn(Seq<Worker> Workers, Seq<ToggleTurn> Toggles, Amount W
 /// <summary>The week of one building, as it would be if it worked now.</summary>
 public static class Turns
 {
+    /// <summary>Nobody is told that more tiles than this are missing.</summary>
+    private const int MostTried = 64;
+
     /// <summary>What a building puts out this week, for whoever reckons with it before and after it has worked.</summary>
     /// <param name="hasWorked">In the week's own steps: what it did. Asked before the work of this week, it would tell of the last one.</param>
     public static Amount OutputOfThisWeek(this Reading reading, Key<BuildingKind> building, bool hasWorked) =>
@@ -59,10 +62,14 @@ public static class Turns
     public static int MissingTiles(this Reading reading, Key<BuildingKind> building)
     {
         if (reading.PlanOf(building) is not { } plan || plan.Wasted <= Amount.Zero) return 0;
+        // One that stops early takes less than a week's work, so it can be more tiles than weeks of work: as long as the last one tried still makes something, more are tried.
         int more = 1;
         while (Amount.Of(more) < plan.Wasted) more++;
-        Seq<TileWeek> tiles = reading.Get(Now, (building, more)).Tiles!.Tiles;
-        return Math.Max(0, tiles.Where(tile => tile.Makes > Amount.Zero).Select(tile => tile.Number + 1).LastOrDefault() - plan.Tiles.Count);
+        for (; ; more *= 2)
+        {
+            int used = reading.Get(Now, (building, more)).Tiles!.Tiles.Where(tile => tile.Makes > Amount.Zero).Select(tile => tile.Number + 1).LastOrDefault() - plan.Tiles.Count;
+            if (used < more || more > MostTried) return Math.Max(0, used);
+        }
     }
 
     /// <summary>

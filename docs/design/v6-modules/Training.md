@@ -124,7 +124,7 @@ The two buildings carry the ability `Teaches` in Fort's table; `content/training
 - **XP** = 10 × the teacher's work, never more than needed to reach the goal, never multiplied by 4. Past the pupil's star cap it is cut like all XP.
 - **Goal** = the lower of target and teacher's own level.
 - *The teacher's work is 5.5, the Exercise Yard at tier 3 gives × 1.2: 6.6, so 66 XP. A pupil from 5 to 8 needs 108 − 39 = 69: two weeks, the second gives 3.*
-- **What Morale or Terror carries** is read from Units' `Carried`, the higher of `Now` and `Next` (1088). *In planning,* the screens ask these values on the state as it is after `ForeseeSpirits`, so what they promise is what End week does. *Carried 6 now, 8 next week: a lesson from 6 runs.*
+- **What Morale or Terror carries** is read from Units' `Carried`, the higher of `Now` and `Next` (1088). The lesson is paid by what was carried as it was seated (`Carried`), though Morale may have fallen when the week ends. *In planning,* the screens ask these values on the state as it is after `ForeseeSpirits`, so what they promise is what End week does. *Carried 6 now, 8 next week: a lesson from 6 runs.*
 - Both jobs stand empty that week; both go back to them by themselves (3428).
 - **It ends** at End week, when the pupil has reached the goal. No popup: a row in the week's report (3386, 3438). The report has a row for every lesson, finished or going on.
 

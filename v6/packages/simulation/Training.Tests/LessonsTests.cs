@@ -220,6 +220,24 @@ public sealed class LessonsTests
         void Carry(int now, int next) => game.Do(change => change.SetCarried(bob, now, next));
     }
 
+    /// <summary>What the lesson was seated by it is paid by: the week's end may find their Morale lower.</summary>
+    [Fact]
+    public void MoraleThatFallsMeanwhileDoesNotSpoilTheWeek()
+    {
+        TestGame game = New(Hall);
+        Id<Unit> ann = game.JoinsPlain(Standing.Merc, "melee", 9), bob = game.JoinsPlain(Standing.Merc, "melee", 6);
+        game.Must(new Teach(bob, Melee, ann, 9));
+        Carry(now: 8, next: 5);
+        game.Do(TrainingModule.SeatLessons);
+        foreach (Step step in game.Now.Run()) game.Do(step);
+        Carry(now: 5, next: 5);
+        Assert.True(Assert.Single(game.Do(TrainingModule.LessonsPay).OfType<LessonGiven>()).Xp > Amount.Zero);
+        game.NextWeek();
+        Assert.Equal(Waits.AtCarried, game.Now.WhyWaits(game.Now.LessonOf(bob)!));
+
+        void Carry(int now, int next) => game.Do(change => change.SetCarried(bob, now, next));
+    }
+
     [Fact]
     public void TheBestTeacherGoesFurthest()
     {

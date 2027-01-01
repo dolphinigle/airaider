@@ -18,11 +18,12 @@ internal static class ToldPicture
         _ => true,
     };
 
-    public static Control Of(KitTools kit, ToldStory told, Key<Season> season) => told switch
+    /// <param name="staysInside">Nobody steps over its frame: in a small one they would look cut off.</param>
+    public static Control Of(KitTools kit, ToldStory told, Key<Season> season, bool staysInside = false) => told switch
     {
-        ToldStory.OfEvent { Story: var story } => new StoryPicture(kit, story.Picture, story.Cast, hasNames: false),
-        ToldStory.OfNews { News: var news } => new StoryPicture(kit, news.Picture, news.Cast, hasNames: false),
-        ToldStory.OfQuest quest => new QuestPicture(kit, quest, season),
+        ToldStory.OfEvent { Story: var story } => new StoryPicture(kit, story.Picture, story.Cast, hasNames: false) { StaysInside = staysInside },
+        ToldStory.OfNews { News: var news } => new StoryPicture(kit, news.Picture, news.Cast, hasNames: false) { StaysInside = staysInside },
+        ToldStory.OfQuest quest => new QuestPicture(kit, quest, season) { StaysInside = staysInside },
         _ => throw new UnreachableException($"Nobody says what {told} looks like."),
     };
 }

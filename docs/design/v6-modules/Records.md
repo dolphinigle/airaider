@@ -99,7 +99,7 @@ The session writes `StepDone`, `GoalDone` and Epithets' `EpithetEarned` into the
 | Relations `CloseTo` | the same thing's row for each who was close, with what they were | | | |
 | Captives `Converted`, `SentToPens`, `Recovered` | became a thrall, won over, back to the pens | if important | MADE THRALL | |
 | Units `Wounded`, `Healed` | yes; healed with the Doctor, if there was one | a wound from 2★ up | wounds | wounds |
-| Units `SkillLevelRose`, `LevelRose`, `StarChanged`, `SkillAdded` | level 5, 10, 15, 20 and every one after; the company's first at 10 and 20; a new star; a new skill | | new levels, skill rises | |
+| Units `SkillLevelRose`, `LevelRose`, `StarChanged`, `SkillAdded` | level 5, 10, 15, 20 and every one after, also one that is only passed through: each level is told by itself; the company's first at 10 and 20; a new star; a new skill | | new levels, skill rises | |
 | Units `XpGained` | | | | XP |
 | Work `Worked`, `Made` | the company's first of a good | | the strip of buildings | work |
 | Fort `BuildingBuilt`, `TierRaised` | | yes | | |

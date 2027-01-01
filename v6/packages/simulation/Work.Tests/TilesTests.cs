@@ -1,5 +1,6 @@
 using Misfits.Core;
 using Misfits.Fort;
+using Misfits.Stock;
 using Misfits.TestCompany;
 using Misfits.Testing;
 using Misfits.Units;
@@ -40,7 +41,7 @@ public sealed class TilesTests
         TestGame game = With(Kitchen, 3, new Key<UpgradeKind>("kitchen/bread"));
         game.Works(Cook, 5);
         game.Paints(Kitchen, "bread", null);
-        game.Hold([.. game.Now.Defs<Stock.Good>().Select(good => (good.Key.Name, 100.0))]);
+        game.Hold([.. game.Now.Defs<Good>().Select(good => (good.Key.Name, 100.0))]);
         Assert.Equal([TileStop.NobodyAble, TileStop.Empty], game.TilesOf(Kitchen).Select(tile => tile.Stop));
     }
 
@@ -53,11 +54,14 @@ public sealed class TilesTests
         Seq<TileWeek> tiles = game.TilesOf(Tailor);
         Assert.Equal((new Share(85_700), Much(5), TileStop.GoodsShort), (tiles[0].Filled, tiles[0].Makes, tiles[0].Stop));
         Assert.Equal((Share.None, TileStop.GoodsShort), (tiles[1].Filled, tiles[1].Stop));
-        Assert.Equal(new Key<Stock.Good>("flax"), Assert.Single(tiles[1].Missing));
+        Assert.Equal(new Key<Good>("flax"), Assert.Single(tiles[1].Missing));
         Assert.Equal(Much(1.14), game.Now.PlanOf(Tailor)!.Wasted);
         Seq<Fact> facts = game.Run();
         Assert.Equal((Much(5), Much(0)), (game.Held("linen"), game.Held("flax")));
         Assert.Equal(new TileStarved(Tailor, new("linen"), [new("flax")]), Assert.Single(facts.OfType<TileStarved>()));
+        // Two whole tiles would have made 11.67 and needed a tenth of it.
+        BookPage flax = game.Now.ThisWeek(Holdings.Of(new("flax")));
+        Assert.Equal((Much(0.5), Much(1.16)), (flax.Used, flax.Wanted));
     }
 
     [Fact]
@@ -141,6 +145,21 @@ public sealed class TilesTests
         game.Hold(("gold", 21));
         game.Must(new BuyTiles([new(Farm, game.Now.MissingTiles(Farm))]));
         Assert.Equal((Much(0), Much(0), 0), (game.Held("gold"), game.Now.PlanOf(Farm)!.Wasted, game.Now.MissingTiles(Farm)));
+    }
+
+    /// <summary>Each makes what its good is short of and takes half a week for it, so for the work of one more week there can be two more tiles.</summary>
+    [Fact]
+    public void TilesThatStopEarlyAreMissedToo()
+    {
+        TestGame game = With(Farm, 2, new("farm/flax"), new("farm/grain"), new("farm/fruit"));
+        game.Hold(("gold", 1000));
+        game.Must(new BuyAuto(Farm));
+        game.Works(Farmer, 3);
+        foreach (string good in new[] { "vegetables", "flax", "grain", "fruit" }) game.Must(new MakeUntil(Farm, new(good), Much(3)));
+        int missing = game.Now.MissingTiles(Farm);
+        Assert.Equal(2, missing);
+        game.Must(new BuyTiles([new(Farm, missing)]));
+        Assert.Equal((4, 0), (game.TilesOf(Farm).Count(tile => tile.Makes > Amount.Zero), game.Now.MissingTiles(Farm)));
     }
 
     [Fact]

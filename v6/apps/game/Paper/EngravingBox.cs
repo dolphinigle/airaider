@@ -17,7 +17,7 @@ internal sealed partial class EngravingBox : Control
     public EngravingBox(KitTools kit, EngravedView engraved)
     {
         MouseFilter = MouseFilterEnum.Ignore;
-        AddChild(_picture = new(kit, $"paper/news/{engraved.Engraving}"));
+        AddChild(_picture = new(kit, engraved.Picture));
         if (engraved.Says is { } line) AddChild(_says = new(kit, line, TextSize.Plain, Weight.Heavy) { Align = HorizontalAlignment.Center, GivesWay = true });
         Resized += Place;
     }

@@ -18,6 +18,9 @@ internal sealed partial class StoryPicture : Control
     private readonly CastRow _people;
     private readonly Control? _stamp;
 
+    /// <summary>Nobody steps over its frame: in a small one they would look cut off.</summary>
+    public bool StaysInside { get; init; }
+
     /// <param name="isBreaking">It is stamped: it could not wait.</param>
     /// <param name="hasNames">At their feet.</param>
     public StoryPicture(KitTools kit, string picture, Seq<CastView> cast, bool isBreaking = false, bool hasNames = true)
@@ -44,7 +47,7 @@ internal sealed partial class StoryPicture : Control
     {
         _picture.Size = Size;
         float high = Math.Min(Size.Y * PersonHigh, CastRow.Highest);
-        (_people.Position, _people.Size) = (new(-Over, Size.Y + Feet - high), new(Size.X, high));
+        (_people.Position, _people.Size) = (StaysInside ? new(0, Size.Y - high) : new(-Over, Size.Y + Feet - high), new(Size.X, high));
         if (_stamp is not null) _stamp.Position = Size - new Vector2(StampWide + 24, _stamp.Size.Y + 48);
     }
 

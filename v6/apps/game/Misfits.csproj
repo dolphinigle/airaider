@@ -23,6 +23,7 @@
     <ProjectReference Include="../../packages/simulation/Quests/Quests.csproj" />
     <ProjectReference Include="../../packages/simulation/Events/Events.csproj" />
     <ProjectReference Include="../../packages/simulation/Records/Records.csproj" />
+    <ProjectReference Include="../../packages/simulation/Retirement/Retirement.csproj" />
     <ProjectReference Include="../../packages/simulation/Relations/Relations.csproj" />
     <ProjectReference Include="../../packages/simulation/Relics/Relics.csproj" />
     <ProjectReference Include="../../packages/simulation/Stock/Stock.csproj" />

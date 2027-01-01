@@ -9,6 +9,7 @@ using Misfits.Stock;
 using Misfits.TestCompany;
 using Misfits.Testing;
 using Misfits.Units;
+using Misfits.Vacation;
 using Misfits.Week;
 using Misfits.Work;
 using Xunit;
@@ -87,6 +88,15 @@ public sealed class GoalTests
         Assert.True(IsDone(game, "five-stars", "reveal-a-5-relic", new Opened([.. found])));
         // The recruit isn't the one with five.
         Assert.False(IsDone(game, "five-stars", "reveal-a-5-recruit", new Opened([.. found])));
+    }
+
+    [Theory]
+    [InlineData(Standing.Merc, true)]
+    [InlineData(Standing.Thrall, false)]
+    public void TheVacationIsAMercs(Standing standing, bool isDone)
+    {
+        TestGame game = New();
+        Assert.Equal(isDone, IsDone(game, "the-first-vacation", "have-a-merc-on-vacation-for-a-week", new WasOnVacation(game.JoinsPlain(standing, "melee", 5), 1)));
     }
 
     [Theory]

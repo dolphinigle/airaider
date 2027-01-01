@@ -60,7 +60,7 @@ internal sealed partial class PeopleOfTheYear : Control
         {
             float at = left + i * (each + Gap);
             if (award.Says is { } said) AddChild(new SaidAbove(said.Says, new(each, Says)) { Position = new(at, top) });
-            AddChild(new AwardFrame(kit, award) { Position = new(at, top + says), Size = new(each, FrameHigh) });
+            AddChild(new AwardFrame(kit, award.Award, award.Who) { Position = new(at, top + says), Size = new(each, FrameHigh) });
             AddChild(new Words($"{award.Who.Name}, {kit.Book.Say(award.Name)}", TextSize.Heading, Weight.Heavy) { Align = HorizontalAlignment.Center, GivesWay = true, Position = new(at, top + says + FrameHigh + 6), Size = new(each, NameHigh) });
             AddChild(new Counted(Numbers.Rounded(award.Amount), kit.Book.Say(award.Counts), each) { Position = new(at, top + says + FrameHigh + 6 + NameHigh) });
         }

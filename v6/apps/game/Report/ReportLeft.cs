@@ -24,11 +24,11 @@ internal sealed partial class ReportLeft : ReportPart
         if (report is { Morale: { } morale, Terror: { } terror })
         {
             float half = (Wide - Between) / 2;
-            Spirits(morale, "morale", Morale, 0, half);
-            Spirits(terror, "terror", Terror, half + Between, half);
+            Spirits(morale, "morale", Line.Of("fort-page/bar/morale"), Morale, 0, half);
+            Spirits(terror, "terror", Line.Of("fort-page/bar/terror"), Terror, half + Between, half);
         }
-        else if (report.Morale is { } ofMercs) Spirits(ofMercs, "morale", Morale, 0, Wide);
-        else if (report.Terror is { } ofThralls) Spirits(ofThralls, "terror", Terror, 0, Wide);
+        else if (report.Morale is { } ofMercs) Spirits(ofMercs, "morale", Line.Of("fort-page/bar/morale"), Morale, 0, Wide);
+        else if (report.Terror is { } ofThralls) Spirits(ofThralls, "terror", Line.Of("fort-page/bar/terror"), Terror, 0, Wide);
         if (report.Hold is { } hold) Hold(hold);
         else Scene("scene-tavern", Tavern);
     }
@@ -88,10 +88,10 @@ internal sealed partial class ReportLeft : ReportPart
     }
 
     /// <summary>The average, what the next level asks, and the last ten weeks; narrow where Morale and Terror share the place.</summary>
-    private void Spirits(SpiritsOfWeek spirits, string icon, Color ink, float x, float wide)
+    private void Spirits(SpiritsOfWeek spirits, string icon, Line name, Color ink, float x, float wide)
     {
         bool isNarrow = wide < Wide;
-        Sign(Signs.Numbers + icon, Line.Of("fort-page/bar/" + icon), x, SpiritsAt, isNarrow ? 44 : 54);
+        Sign(Signs.Numbers + icon, name, x, SpiritsAt, isNarrow ? 44 : 54);
         OutOf(spirits.Now, spirits.Needed, isNarrow ? TextSize.Heading : TextSize.Title, isNarrow ? TextSize.Small : TextSize.Strong, x + (isNarrow ? 50 : 64), SpiritsAt, isNarrow ? 44 : 54);
         if (!isNarrow) Change(spirits.Change, TextSize.Strong, x + wide, SpiritsAt, 54);
         float y = SpiritsAt + (isNarrow ? 54 : 64), ruler = wide;
@@ -116,12 +116,12 @@ internal sealed partial class ReportLeft : ReportPart
     private void Hold(HoldOfWeek hold)
     {
         Amount most = hold.Control > hold.Defiance ? hold.Control : hold.Defiance;
-        Row("control", hold.Control, hold.ControlChange, Deeds, HoldAt, isMoreGood: true);
-        Row("defiance", hold.Defiance, hold.DefianceChange, Colours.Low, HoldAt + 50, isMoreGood: false);
+        Row("control", Line.Of("report/control"), hold.Control, hold.ControlChange, Deeds, HoldAt, isMoreGood: true);
+        Row("defiance", Line.Of("report/defiance"), hold.Defiance, hold.DefianceChange, Colours.Low, HoldAt + 50, isMoreGood: false);
 
-        void Row(string icon, Amount much, Amount change, Color ink, float y, bool isMoreGood)
+        void Row(string icon, Line name, Amount much, Amount change, Color ink, float y, bool isMoreGood)
         {
-            Sign(Signs.Numbers + icon, Line.Of("report/" + icon), 0, y, 44);
+            Sign(Signs.Numbers + icon, name, 0, y, 44);
             Put(new Ruler(ink) { Full = PartOf(much, most) }, 56, y + 9, Wide - 56 - 150, 26);
             Write(Numbers.Rounded(much), TextSize.Strong, new(Wide - 142, y, 68, 44), HorizontalAlignment.Right);
             Change(change, TextSize.Plain, Wide, y, 44, isMoreGood);

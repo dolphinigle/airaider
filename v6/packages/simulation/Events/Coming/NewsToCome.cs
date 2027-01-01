@@ -25,7 +25,7 @@ internal static class NewsToCome
         For<CollectorsCame>(Rank.Must, (reading, came) => reading.Quest(came.Card) is not null),
         For<UnitRanAway>(Rank.Must, (reading, ran) => reading.Quest(ran.Card) is not null),
         For<FortFell>(Rank.Must, (_, _) => true, Raids.Plunder),
-        For<BuildingBuilt>(Rank.BuildingOpens, (reading, built) => reading.Standing(built.Building) is not null, (change, built, _) => Brought.ByOpening(change, built), OpensWithNews),
+        For<BuildingBuilt>((reading, built) => Brought.IsEmbassy(reading, built.Building) ? Rank.EmbassyOpens : Rank.BuildingOpens, (reading, built) => reading.Standing(built.Building) is not null, (change, built, _) => Brought.ByOpening(change, built), OpensWithNews),
         For<TierReached>(Rank.NewTier, (reading, reached) => reading.TiersWaiting().Contains(reached.Tier), (change, reached, _) => Brought.ByTier(change, reached)),
         For<FirstReady>((_, ready) => ready.What.Kind == FirstKind.MayRaid ? Rank.MayRaid : Rank.FirstTime, (reading, ready) => reading.FirstsWaiting().Contains((ready.Faction, ready.What)), Brought.ByFaction),
         For<RelationBrews>(Rank.Brewing, (reading, brews) => reading.Relation(brews.Relation)?.Stage == RelationStage.Brewing),

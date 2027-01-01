@@ -13,6 +13,8 @@ using Misfits.Game.Fort.Page.Inside;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Layers;
 using Misfits.Game.Paper;
+using Misfits.Game.Paper.Calendar;
+using Misfits.Game.Paper.Old;
 using Misfits.Game.Paper.Year;
 using Misfits.Game.People;
 using Misfits.Game.Playback;
@@ -134,7 +136,7 @@ internal sealed partial class OpenGame : Node
         _music?.AtHome(view.Fort.Season.Name);
         if (!_hasCome) return;
         _hasCome = false;
-        OpenReport(Line.Of("report/next-week"), () => { _open.CloseTop(); Go(Goes.Newspaper); });
+        OpenReport(Line.Of("report/next-week"), () => { _open.CloseTop(); OpenPaper(null); });
     }
 
     public override void _ExitTree() => Leave();
@@ -219,7 +221,10 @@ internal sealed partial class OpenGame : Node
             case Goes.Goods: OpenPage(() => new GoodsPage(_kit, _playing, Go, _open.CloseTop)); break;
             case Goes.People: OpenPage(() => new RosterPage(_kit, _playing, game.Desk.Get(Roster, KeptList.From(PeopleListState.AtFirst)).State, left => game.Desk.Set(Roster, KeptList.From(left)), _ => NotYet(), Go, _open.CloseTop)); break;
             case Goes.Quests: OpenPage(() => new QuestsPage(_kit, _playing, new(quest => _game!.Ask(Chances.OfCard, quest), quest => _game!.Ask(Fitting.OfCard, quest)), Go, _open.CloseTop)); break;
-            case Goes.Newspaper: OpenPage(() => new NewspaperPage(_kit, _open, _paper, _open.CloseTop)); break;
+            // Once a year lies in the cellar, all of them are there, this week's with them.
+            case Goes.Newspaper when game.Reading.HasOldPapers(): OpenPage(() => new OldPapersPage(_kit, _paper, week => OpenPaper(week), _open.CloseTop)); break;
+            case Goes.Newspaper: OpenPaper(null); break;
+            case Goes.Calendar: OpenPage(() => new CalendarPage(_kit, _paper, week => OpenPaper(week), _open.CloseTop)); break;
             case Goes.WeekReport: OpenReport(Line.Of("report/back"), _open.CloseTop); break;
             case Goes.EndWeek:
                 _waited = 0;
@@ -228,6 +233,9 @@ internal sealed partial class OpenGame : Node
             default: NotYet(); break;
         }
     }
+
+    /// <param name="week">None: always the newest.</param>
+    private void OpenPaper(int? week) => OpenPage(() => new NewspaperPage(_kit, _open, _paper, _open.CloseTop, week));
 
     private void OpenReport(Line onBoard, Action goesOn)
     {

@@ -23,10 +23,13 @@ The newspaper, the report, the old papers and the calendar need pieces of their 
 ## Result
 
 - 40 to 60 seconds a sheet, none drawn twice.
-- **Large, loaded when seen:** `/mnt/work/airaider/assets/v6/paper-screens/`, in the game `paper/screens/<name>`: `spring-title`, `spring-weeks` and the same of the other seasons, `cellar`, `sunrise`.
+- **Large, loaded when seen:** `/mnt/work/airaider/assets/v6/paper-screens/`, in the game `paper/screens/<name>`: `spring-title`, `spring-weeks` and the same of the other seasons, `cellar`, `cellar-sunrise` (`sunrise` is only its source).
 - **Small, always there:** `v6/apps/game/Kit/printed/`: `ink`, `hand`, `stamp`; `scribe-week`, `scribe-0` to `-9`; `sign`, `pennant`, `parchment`, `medallion`, `plate`, `disc`, `ribbon-blue`, `ribbon-cream`; `old-paper-year`, `old-paper`, `cat`.
+- **The cellar:** its four rows were drawn 185, 163, 137 and 149 points high. `cellar.py` makes them equal and blends the carved sunrise into the board of a second picture (`cellar-sunrise`), for while a year still runs; the feather and the lantern stay before it. Where the slots lie is in `OldPapersPage.cs`.
 - **The calendar band:** the great tree takes the first 16%, each of the four weeks an equal quarter of the rest.
-- Small faults that stay: the shelves of the cellar are not all equally high; the fort on the sunrise has a square tower; the cat's back is close to the sheet's edge.
+- Small faults that stay: the fort on the sunrise has a square tower; the cat's back is close to the sheet's edge.
+
+- **What is still drawn by the code and is to be drawn** (point 4337): [PIECES.md](PIECES.md); folder 4 draws it together with folder 5's list in E-0783.
 
 ## Verdict
 

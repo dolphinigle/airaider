@@ -36,7 +36,7 @@ internal static class Earning
         OwnEpithets own = change.Now.OwnEpithetsOf(unit);
         change.Put(EpithetState.Earned, unit, own with { All = [.. own.All, new(epithet.Key, change.Now.Week(), name)] });
         if (isFirst) change.Put(EpithetState.First, epithet.Key, new(unit, change.Now.Week()));
-        change.Ask(new NicknameOf(unit, epithet.Key), NicknameDealt.About(change.Now, unit, epithet, written), standIn: [], AskedFor.NextRound);
+        change.Ask(new NicknameOf(unit, epithet.Key), NicknameDealt.About(change.Now, unit, epithet, written), standIn: []);
         change.Tell(new EpithetEarned(unit, epithet.Key, isFirst));
     }
 }

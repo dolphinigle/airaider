@@ -89,7 +89,7 @@
 | `level-first-20`: the company’s first merc at 20 in a skill; in place of `level-high` | merc | Epic | First of us to reach level {level} in {skill} |  | the skill’s icon |
 | `star`: a skill gains a star | person | Epic | Gained a star in {skill} |  | the skill’s icon |
 | `new-skill`: a skill is learned that was not there | person | Epic | Learned a new skill, {skill} |  | the skill’s icon |
-| `award`: an award of the year | winner | Rare | Won the award {award} | for the year before | icon |
+| `award`: an award of the year | winner | Rare | Won the award {award} | for the year before | they stand in the award's frame *(Claude's)* |
 | `years`: 10, 30, 40 … years with us | person | Rare | {years} years with us |  | own portrait |
 | `years-20`: 20 years with us | person | Epic | {years} years with us |  | own portrait |
 | `epithet` | person | Epic | Earned the name “{epithet}” | {deed} | the event |

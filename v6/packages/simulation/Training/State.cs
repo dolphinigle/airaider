@@ -6,7 +6,11 @@ namespace Misfits.Training;
 
 /// <summary>One teacher, one pupil, one aim. It stands until it is reached or stopped.</summary>
 /// <param name="Begun">The week.</param>
-public sealed record Lesson(Id<Lesson> Id, Key<BuildingKind> Building, Id<Unit> Pupil, Id<Unit> Teacher, Aim Aim, int Begun);
+public sealed record Lesson(Id<Lesson> Id, Key<BuildingKind> Building, Id<Unit> Pupil, Id<Unit> Teacher, Aim Aim, int Begun)
+{
+    /// <summary>The level their Morale or Terror carried as they sat down to it this week. It is paid by that, though they may have less when the week is over.</summary>
+    public int Carried { get; init; }
+}
 
 /// <summary>What a lesson is for. A module above adds its own, with what it asks of the two.</summary>
 public abstract record Aim
