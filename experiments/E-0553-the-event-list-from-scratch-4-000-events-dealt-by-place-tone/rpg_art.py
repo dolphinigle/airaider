@@ -19,7 +19,7 @@ R.G.rows = rows
 MO = json.load(open('table/rpg/moments.json')) if os.path.exists('table/rpg/moments.json') else {}
 old_scene = R.G.scene; R.G.scene = lambda: {**old_scene(), **{i: m[0] for i, m in MO.items()}}
 GROWN = ' Everybody is visibly a mature, fully grown adult: the people in front are in their thirties or older, with grown-up faces, strong cheekbones and adult proportions. Every person has exactly two arms, and both are easy to follow from the shoulder to the hand.'
-CROWD = {'e8269-3': 'women', 'e8268-4': 'men', 'e8294-4': 'men'}
+CROWD = {'e8269-3': 'women', 'e8268-4': 'men', 'e8294-4': 'men', 'e8242-3': 'men'}
 def moments(SET, ids):
     for i in ids:
         if i not in MO: continue
