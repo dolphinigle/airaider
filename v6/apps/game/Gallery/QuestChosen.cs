@@ -26,6 +26,8 @@ internal sealed partial class KitTrial
         await Click(Middle(Within<WordButton>()[0]));
         Must(Plan().Squad.Count == 0, "Call Back empties the squad", Plan().Squad.Count);
 
+        await ASideQuest(game, page);
+
         NoticeCard other = Within<NoticeCard>().First(card => card.Id != Plan().Quest && page.GetGlobalRect().Grow(-60).HasPoint(Middle(card)));
         Id<Quest>? chosen = other.Id;
         await Click(Middle(other));

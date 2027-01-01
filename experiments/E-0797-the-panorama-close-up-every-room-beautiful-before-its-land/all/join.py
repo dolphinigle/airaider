@@ -11,7 +11,7 @@ def split(path):   # colour and how solid: magenta out, but only near real magen
 def low(c,al):
     s=8; h,w=H//s*s,W//s*s; q=lambda v:v[:h,:w].reshape(h//s,s,w//s,s).mean((1,3)); a=G(q(al),9)+1e-4; L=[G(q(c[...,i]*al),9)/a for i in range(3)]; return np.stack([np.asarray(Image.fromarray(v.astype(np.float32)).resize((W,H),Image.BICUBIC)) for v in L],2)
 pic=lambda p:next((p+e for e in('.png','.webp') if os.path.exists(p+e)),None)
-DOWN={('forest','close'):75,('jungle','close'):50}
+DOWN={('forest','close'):{'summer':75,'autumn':45,'winter':45,'spring':45},('jungle','close'):dict.fromkeys(('summer','autumn','winter','spring'),50)}   # where the ground stands higher less, or only the bushes' tops look over it, as if sheared
 class Job:
     def __init__(s,l,season):
         s.l,s.s=l,season; s.D=f'{DATA}{l}-{season}/'; s.v=C.table()['lands'][l]; s.F=s.v['seasons'][season]; s.J=json.load(open(s.D+'pieces.json')); s.notes=[]; s.glow=l=='volcanic'; os.makedirs(s.D+'out',exist_ok=True); [os.remove(f) for f in glob.glob(s.D+'out/*')]
@@ -42,7 +42,7 @@ class Job:
         return out
     def of(s,k): return [p for p in s.J if p['kind']==k]
     def set_down(s,ps,n):   # the wood behind the near ground closed the Gate's view: it lies this much lower (point 4443), in the list itself, so the formula stays one
-        for p in ps: p['at'][1]+=DOWN.get((s.l,n),0)
+        for p in ps: p['at'][1]+=DOWN.get((s.l,n),{}).get(s.s,0)
         return ps
     def old(s,im,k):   # the old picture's tile, as large as the new one
         def f(x,y,w,h): return np.asarray(im.resize((w,h),Image.BICUBIC,box=(x/k,y/k,min(im.width,(x+w)/k),min(im.height,(y+h)/k))),np.float32)/255
@@ -100,7 +100,7 @@ class Job:
     def tone(s,o,x,y):   # the near ground begins in the colour of the land behind it (point 4431)
         k=np.clip(np.minimum(x-100,7900-x)/1100,0,1)[None]*np.clip((-60-y)/max(120,getattr(s,'high',440)-60),0,1)[:,None]; o[...,:3]*=1+(np.array(s.back,np.float32)-1)*k[...,None]; return o
     def go(s):
-        v=s.v; un=s.F.get('under') or {}; mist=v['mist']; L=[]; files=lambda n:{'f':'land/'+un[n]['file'],'top':un[n]['top']+DOWN.get((s.l,n),0)} if n in un else None
+        v=s.v; un=s.F.get('under') or {}; mist=v['mist']; L=[]; files=lambda n:{'f':'land/'+un[n]['file'],'top':un[n]['top']+DOWN.get((s.l,n),{}).get(s.s,0)} if n in un else None
         if s.F.get('ground'):
             g=s.sheet('ground','g',0,1100); L+=[{'name':'ground','under':files('ground'),'rows':v['ground_rows'],'pieces':[{k:p[k] for k in('f','at','size')} for p in g]},{'name':'standing','pieces':s.standing()},{'name':'mist','share':.5,'foot':480,'high':190,'thick':.45}]
         else:
