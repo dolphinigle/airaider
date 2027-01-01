@@ -108,6 +108,7 @@ def condition(word):
         case 'switch': return one('ToggleIsOn', toggle=TOGGLES.get((building(word['b']), squashed(what))) or stop(f'no toggle {word}'))
         case 'have_thralls': return one('PeopleHere', standing='thrall')
         case 'many_thralls': return one('ThrallsAreMany')
+        case 'many_mercs': return one('PeopleHere', standing='merc', atLeast=10)
         case 'captives_in_training': return one('TrainsAnybody')
         case 'have_people': return one('PeopleHere', people=people(what))
         case 'have_skill': return one('PeopleHere', skill=skill(what))

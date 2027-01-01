@@ -25,8 +25,9 @@ def rows(ids):
         e = E[i.rsplit('-', 1)[0]]; n = int(i.rsplit('-', 1)[1]); k = next(k for k, c in enumerate(e['cards'], 1) if (c.get('v') or k) == n) - 1; c = e['cards'][k]; r = {**A.row(e, k), 'id': i}; r['v'] = c.get('v') if e['id'][0] == 'e' or '{A} a ' in (c.get('who') or '') else 0
         if r['v'] in G.CAST: r['who'] += '; ' + G.CAST[r['v']]
         elif '{A}' not in r['who']: r['who'] = 'men and women'
-        r['title'], r['text'] = (x.replace('{nickname}', '{A}') for x in (r['title'], r['text'])); r['why'] += drawn(i); r['title'], r['text'] = word(r['title']), word(r['text']); out.append(r)
+        r['title'], r['text'] = (x.replace('{nickname}', '{A}') for x in (r['title'], r['text'])); r['why'] += drawn(i); r['why'] += SEXY if e['id'] in ('e8202', 'e8203') else ''; r['title'], r['text'] = word(r['title']), word(r['text']); out.append(r)
     return out
+SEXY = ". THE DESIGNER on this event: 'it should be themed about sexiness', 'the classic pervert thing'. The mercs are the picture: two in front, grown, very attractive adults of popular peoples with hot bodies, seen from head to knee at least, in exactly the little that the story names, opaque and covering what must be covered (bare chests and wet skin for men; short thin nightdresses, a laced bodice and short drawers, skirts tied up high for women); behind them the admirers, adults all, staring, blushing, fanning themselves. Playful, sunny, safe for work. Simple poses: every person has their own two arms free of the others'"
 G.rows = rows
 G.NOTE += '''Where a story is about "one of our people" or "a person of our company", nobody is called a merc or a thrall in the picture's words, and nobody wears a collar, cuffs or a chain.
 "Other pictures of this event, drawn already": make yours look like another day, with other peoples, another place or corner, another hour and view.
