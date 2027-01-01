@@ -85,27 +85,23 @@ internal sealed partial class PlaceMark : Control
         switch (Mark.Kind)
         {
             case PlaceKind.Room:
-                if (IsUnder) DrawRect(box.Grow(-2), Colours.OnDark, false, 4);
+                if (IsUnder) Framed.Card(this, box, Colors.Transparent, Colours.OnDark);
                 break;
             case PlaceKind.Opening:
-                DrawRect(box, IsUnder ? Colours.Lit with { A = .25f } : Colours.Shade with { A = .22f });
-                Dashes(box, IsUnder ? Colours.Lit : Colours.OnDark with { A = .65f }, 3);
+                Framed.Stitched(this, box, IsUnder ? Colours.Lit with { A = .25f } : Colours.Shade with { A = .22f }, IsUnder ? Colours.Lit : Colours.OnDark with { A = .65f });
                 if (_icon is { Visible: true }) Plates.Draw(this, new Rect2(_icon.Position.X, (Size.Y - PlateHigh) / 2, _price!.Position.X + _price.Size.X - _icon.Position.X, PlateHigh).GrowIndividual(Side, 2, Side, 2), IsUnder);
                 break;
             case PlaceKind.Empty or PlaceKind.Picked:
-                DrawRect(box, Colours.Shade with { A = .25f });
-                if (Mark.Kind == PlaceKind.Picked) DrawRect(box.Grow(-3), Colours.Lit, false, 6);
-                else Dashes(box, Colours.Lit, 4);
+                if (Mark.Kind == PlaceKind.Picked) Framed.Card(this, box, Colours.Lit with { A = .22f }, Colours.Lit);
+                else Framed.Stitched(this, box, Colours.Shade with { A = .25f }, Colours.Lit);
                 Plus(Math.Min(33, Size.Y * .24f) * (IsUnder ? 1.12f : 1));
                 break;
             case PlaceKind.Free:
-                DrawRect(box, Colours.GoodOnDark with { A = IsUnder ? .46f : .26f });
                 DrawRect(box.Grow(3), Colours.GoodOnDark with { A = .3f }, false, 8);
-                DrawRect(box.Grow(-2), Colours.GoodOnDark, false, IsUnder ? 7 : 4);
+                Framed.Card(this, box, Colours.GoodOnDark with { A = IsUnder ? .46f : .26f }, Colours.GoodOnDark);
                 break;
             default:
-                DrawRect(box, Colours.Shade with { A = .6f });
-                Dashes(box, Colours.OutOnDark with { A = .8f }, 3);
+                Framed.Stitched(this, box, Colours.Shade with { A = .6f }, Colours.OutOnDark with { A = .8f });
                 break;
         }
         if (_says is { Visible: true } && _icon is null) DrawRect(new Rect2(_says.Position, _says.Size).GrowIndividual(7, 1, 7, 1), Colours.Shade with { A = .78f });
@@ -114,18 +110,8 @@ internal sealed partial class PlaceMark : Control
     private void Plus(float half)
     {
         Vector2 middle = Size / 2;
-        DrawCircle(middle, half, Colours.Lit, antialiased: true);
-        float arm = half * .5f, thick = Math.Max(3, half * .17f);
-        DrawLine(middle - new Vector2(arm, 0), middle + new Vector2(arm, 0), Colours.Ink, thick);
-        DrawLine(middle - new Vector2(0, arm), middle + new Vector2(0, arm), Colours.Ink, thick);
-    }
-
-    private void Dashes(Rect2 box, Color colour, float thick)
-    {
-        const float Dash = 14;
-        Rect2 line = box.Grow(-thick / 2);
-        Vector2[] corners = [line.Position, new(line.End.X, line.Position.Y), line.End, new(line.Position.X, line.End.Y), line.Position];
-        for (int at = 0; at < 4; at++) DrawDashedLine(corners[at], corners[at + 1], colour, thick, Dash);
+        Framed.Disc(this, middle, half, Colours.Lit, Colours.Ink);
+        Drawn.Of("plus").Stamp(this, new(middle - new Vector2(half, half) * .6f, new Vector2(half, half) * 1.2f), Colours.Ink);
     }
 
     private static Icon Loose(KitTools kit, string key) => new(kit, key, null) { CustomMinimumSize = Vector2.Zero };

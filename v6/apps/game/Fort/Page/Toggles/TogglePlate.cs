@@ -12,7 +12,7 @@ internal sealed partial class TogglePlate : Control
 {
     public static readonly Vector2 Whole = new(92, 116);
     private const float Edge = 4, Strip = 34, Picture = 70;
-    private readonly StyleBoxFlat? _paper;
+    private readonly Print? _paper;
 
     public TogglePlate(KitTools kit, ToggleView toggle)
     {
@@ -20,14 +20,8 @@ internal sealed partial class TogglePlate : Control
         bool isThere = toggle.State is not (ToggleState.ForSale or ToggleState.Locked);
         if (isThere)
         {
-            _paper = new()
-            {
-                BgColor = toggle.State switch { ToggleState.On => Colours.Card, ToggleState.Resting => Colours.Paper, ToggleState.Out => Colours.Card, _ => Colours.Sunk },
-                BorderColor = toggle.State switch { ToggleState.On => Colours.Good, ToggleState.Out => Colours.Bad, _ => Colours.Iron },
-                AntiAliasing = true,
-            };
-            _paper.SetBorderWidthAll((int)(toggle.State == ToggleState.Off ? Edge - 1 : Edge + 1));
-            _paper.SetCornerRadiusAll(9);
+            _paper = new(toggle.State switch { ToggleState.On => Colours.Card, ToggleState.Resting => Colours.Paper, ToggleState.Out => Colours.Card, _ => Colours.Sunk },
+                toggle.State switch { ToggleState.On => Colours.Good, ToggleState.Out => Colours.Bad, _ => Colours.Iron }, default);
         }
         Icon good = Put(kit, "goods/" + toggle.Good.Key, new((Whole.X - Picture) / 2, 7, Picture, Picture));
         if (toggle.State == ToggleState.Off) good.Material = Colours.Locked;
@@ -61,15 +55,12 @@ internal sealed partial class TogglePlate : Control
     public override void _Draw()
     {
         Rect2 box = new(Vector2.Zero, Whole);
-        if (_paper is null)
+        if (_paper is not { } paper)
         {
-            box = box.Grow(-2);
-            DrawRect(box, Colours.Shade);
-            Vector2[] corners = [box.Position, new(box.End.X, box.Position.Y), box.End, new(box.Position.X, box.End.Y)];
-            for (int side = 0; side < corners.Length; side++) DrawDashedLine(corners[side], corners[(side + 1) % corners.Length], View.State == ToggleState.ForSale ? Colours.Lit : Colours.Iron, 3.5f, 9);
+            Framed.Stitched(this, box, Colours.Shade, View.State == ToggleState.ForSale ? Colours.Lit : Colours.Iron);
             return;
         }
-        DrawStyleBox(_paper, box);
+        Framed.Card(this, box, paper.Ground, paper.Line);
         if (View.State == ToggleState.Out)
         {
             // Red stripes behind the good that has run out.

@@ -85,10 +85,8 @@ internal sealed partial class Toggle : Pressable
     public override void _Draw()
     {
         Print look = State switch { PressState.Under => Colours.Under, PressState.Pressed => Colours.Pressed, _ => Colours.Rest };
-        StyleBoxFlat box = Sheet.LookOf(SheetKind.Card, IsOn ? Colours.Ink : HasName && !HasEdge ? Colors.Transparent : Colours.Ink.Lerp(Colours.Card, .45f));
-        (box.BgColor, box.ShadowSize) = (IsOn ? Colours.Picked.Lerp(Colours.Card, .35f) : HasName && !HasEdge && State == PressState.Rest ? Colors.Transparent : look.Ground, 0);
-        box.SetBorderWidthAll(IsOn ? 3 : 2);
-        DrawStyleBox(box, new(Vector2.Zero, Size));
+        bool isBare = HasName && !HasEdge && !IsOn;
+        Framed.Card(this, new(Vector2.Zero, Size), IsOn ? Colours.Picked.Lerp(Colours.Card, .35f) : isBare && State == PressState.Rest ? Colors.Transparent : look.Ground, IsOn ? Colours.Ink : isBare ? Colors.Transparent : Colours.Ink.Lerp(Colours.Card, .45f));
         if (DrawnSign is { } sign) Drawn.Of(sign).Stamp(this, new Rect2(0, 0, High, High).Grow(-11), Colours.Ink);
         DrawFocus(new Rect2(Vector2.Zero, Size).Grow(-4));
     }

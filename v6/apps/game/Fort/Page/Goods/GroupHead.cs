@@ -40,9 +40,8 @@ internal sealed partial class GroupHead : Pressable
     public override void _Draw()
     {
         if (State is PressState.Under or PressState.Pressed) DrawRect(new(Vector2.Zero, Size), Colours.PickedCard);
-        Vector2 middle = new(Arrow / 2 + 1, 19);
-        Vector2[] arrow = _isClosed ? [middle + new Vector2(-4, -7), middle + new Vector2(4, 0), middle + new Vector2(-4, 7)] : [middle + new Vector2(-7, -4), middle + new Vector2(0, 4), middle + new Vector2(7, -4)];
-        DrawPolyline(arrow, Colours.Faint, 3, true);
+        // Down: there is more below it. Up: it can be closed again.
+        Drawn.Of(_isClosed ? "chevron-down" : "chevron-up").Stamp(this, new(2, 11, Arrow - 2, 16), Colours.Faint);
         DrawRect(new(0, Size.Y - 2, Size.X, 2), Colours.Low with { A = .8f });
         DrawFocus(new Rect2(Vector2.Zero, Size).Grow(-2));
     }
@@ -63,8 +62,7 @@ internal sealed partial class TroubledSign : Pressable
 
     public override void _Draw()
     {
-        DrawRect(new(Vector2.Zero, Size), State is PressState.Under or PressState.Pressed ? Colours.PickedCard : Colours.Card);
-        DrawRect(new Rect2(Vector2.Zero, Size).Grow(-1.5f), Colours.Tier(_card.Tier), false, 3);
+        Framed.Card(this, new(Vector2.Zero, Size), State is PressState.Under or PressState.Pressed ? Colours.PickedCard : Colours.Card, Colours.Tier(_card.Tier));
         DrawFocus(new Rect2(Vector2.Zero, Size).Grow(-4));
     }
 

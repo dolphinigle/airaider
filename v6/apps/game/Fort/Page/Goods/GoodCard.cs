@@ -37,9 +37,9 @@ internal sealed partial class GoodCard : Pressable
     public override void _Draw()
     {
         Rect2 box = new(Vector2.Zero, Size);
-        DrawRect(box, State is PressState.Under or PressState.Pressed ? Colours.PickedCard : _card.IsLocked ? Colours.Sunk with { A = .5f } : Colours.Card);
-        if (_card.IsLocked) Dashed.Draw(this, box.Grow(-1.5f), Colours.Faint with { A = .7f }, 2);
-        else DrawRect(box.Grow(-1.5f), Colours.Tier(_card.Tier), false, 3);
+        bool isUnder = State is PressState.Under or PressState.Pressed;
+        if (_card.IsLocked) Framed.Stitched(this, box, isUnder ? Colours.PickedCard : Colours.Sunk with { A = .5f }, Colours.Faint with { A = .7f });
+        else Framed.Card(this, box, isUnder ? Colours.PickedCard : Colours.Card, Colours.Tier(_card.Tier));
         DrawFocus(box.Grow(-5));
         float x = _picture + 12;
         foreach ((int at, string words) in _name.Index())
@@ -115,35 +115,20 @@ internal static class OnPaper
 {
     public static void Out(CanvasItem on, Vector2 middle)
     {
-        on.DrawCircle(middle, 10.5f, Colours.Card, antialiased: true);
-        on.DrawArc(middle, 9, 0, MathF.Tau, 32, Colours.Stamp, 4, true);
-        on.DrawLine(middle - new Vector2(6, 6), middle + new Vector2(6, 6), Colours.Stamp, 4, true);
+        Framed.Disc(on, middle, 11.5f, Colours.Card, Colours.Card);
+        Drawn.Of("out").Stamp(on, new(middle - new Vector2(10.5f, 10.5f), 21, 21), Colours.Stamp);
     }
 
     public static void Short(CanvasItem on, Vector2 middle)
     {
-        Vector2[] edge = [middle + new Vector2(0, -12), middle + new Vector2(13, 10), middle + new Vector2(-13, 10)];
-        on.DrawColoredPolygon(edge, Colours.Picked);
-        on.DrawPolyline([.. edge, edge[0]], Colours.Ink, 1.5f, true);
-        on.DrawLine(middle + new Vector2(0, -4), middle + new Vector2(0, 3), Colours.Ink, 3, true);
-        on.DrawCircle(middle + new Vector2(0, 7), 1.8f, Colours.Ink, antialiased: true);
+        Framed.Disc(on, middle, 13, Colours.Card, Colours.Card);
+        Drawn.Of("short").Stamp(on, new(middle - new Vector2(11, 11.5f), 22, 21), Colours.Low);
     }
 
     /// <summary>An hourglass and how many are left, on a small plate.</summary>
     public static void Weeks(CanvasItem on, Vector2 at, int weeks)
     {
-        Rect2 plate = new(at, new(33, 23));
-        on.DrawRect(plate, Colours.Card);
-        on.DrawRect(plate, Colours.Low, false, 2);
-        Hourglass(on, at + new Vector2(10, 11.5f), 8);
-        on.DrawString(Type.Of(Weight.Heavy), at + new Vector2(18, 17), Numbers.Rounded(Amount.Of(weeks)), fontSize: 16, modulate: Colours.Ink);
-    }
-
-    public static void Hourglass(CanvasItem on, Vector2 middle, float half)
-    {
-        float wide = half * .7f;
-        Vector2[] upper = [middle + new Vector2(-wide, -half), middle + new Vector2(wide, -half), middle], lower = [middle + new Vector2(-wide, half), middle, middle + new Vector2(wide, half)];
-        on.DrawPolyline([.. upper, upper[0]], Colours.Low, 2, true);
-        on.DrawColoredPolygon(lower, Colours.Low);
+        Drawn.Of("hourglass-plate").Print(on, new(at, 44, 23), new(Colours.Card, Colours.Low, default));
+        on.DrawString(Type.Of(Weight.Heavy), at + new Vector2(23, 17), Numbers.Rounded(Amount.Of(weeks)), fontSize: 16, modulate: Colours.Ink);
     }
 }

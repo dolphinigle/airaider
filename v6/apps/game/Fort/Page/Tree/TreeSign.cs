@@ -38,10 +38,7 @@ internal sealed partial class TreeSign : Pressable
     {
         if (IsPicked || State is PressState.Under or PressState.Pressed)
         {
-            StyleBoxFlat card = new() { BgColor = Colours.Card with { A = IsPicked ? 1 : .75f }, BorderColor = Colours.Gilt, ShadowColor = Colours.Shadow, ShadowSize = IsPicked ? 6 : 0, AntiAliasing = true };
-            card.SetBorderWidthAll(IsPicked ? 3 : 0);
-            card.SetCornerRadiusAll(10);
-            DrawStyleBox(card, new(Vector2.Zero, Size));
+            Framed.Card(this, new(Vector2.Zero, Size), Colours.Card with { A = IsPicked ? 1 : .75f }, IsPicked ? Colours.Gilt : Colors.Transparent);
         }
         // A line that goes on under it doesn't run through its name.
         else DrawRect(new((Side - _nameWide) / 2, Sign + 1, _nameWide, Side - Sign - 3), Colours.Paper);
@@ -75,14 +72,9 @@ internal sealed partial class TreeFlag : Node2D
 
     public override void _Draw()
     {
-        // A mound of grass, the pole with its knob; the cloth hangs before it.
-        Vector2[] mound = [.. Enumerable.Range(0, 25).Select(at => new Vector2(Mathf.Cos(MathF.PI * at / 24) * 66 - 9, PoleHigh / 2 + 14 - Mathf.Sin(MathF.PI * at / 24) * 26))];
-        DrawColoredPolygon(mound, Colours.Family((int)BuildFamily.Farmland).Lightened(.25f));
-        DrawPolyline([.. mound, mound[0]], Colours.Ink, 3, true);
-        Rect2 pole = new(-39, -PoleHigh / 2, 10, PoleHigh);
-        DrawRect(pole, Colours.Tier(1).Lightened(.15f));
-        DrawRect(pole, Colours.Ink, false, 2.5f);
-        DrawCircle(new(-34, -PoleHigh / 2), 8, Colours.Ink, antialiased: true);
-        DrawCircle(new(-34, -PoleHigh / 2), 5.5f, Colours.Lit, antialiased: true);
+        // Its pole stands in a mound of grass; the cloth hangs before it.
+        Texture2D pole = Printed.Of("flagpole");
+        Vector2 size = pole.GetSize() * (PoleHigh + 40) / pole.GetHeight();
+        DrawTextureRect(pole, new(new Vector2(-34 - size.X / 2, -PoleHigh / 2 - 14), size), false);
     }
 }

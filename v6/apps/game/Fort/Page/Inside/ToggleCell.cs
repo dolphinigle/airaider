@@ -95,9 +95,9 @@ internal sealed partial class ToggleCell : Control
 
     private static void Ground(CanvasItem on, Rect2 box, (Color Ground, Color Rim) look, bool isUnder, bool isDashed, Action focus)
     {
-        on.DrawRect(box.Grow(-1), isUnder ? look.Ground.Lightened(.12f) with { A = 1 } : look.Ground);
-        if (isDashed) Dashed.Draw(on, box.Grow(-2), look.Rim, 2);
-        else on.DrawRect(box.Grow(-1.5f), look.Rim, false, 3);
+        Color ground = isUnder ? look.Ground.Lightened(.12f) with { A = 1 } : look.Ground;
+        if (isDashed) Framed.Stitched(on, box, ground, look.Rim);
+        else Framed.Card(on, box, ground, look.Rim);
         focus();
     }
 }

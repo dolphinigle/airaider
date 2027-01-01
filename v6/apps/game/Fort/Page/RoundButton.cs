@@ -25,8 +25,9 @@ internal sealed partial class RoundButton : Pressable
     public override void _Draw()
     {
         Rect2 box = new(Vector2.Zero, Size);
+        // The light behind the one that is on.
+        if (IsOn) DrawCircle(Size / 2, Size.X / 2 + 4, Colours.Lit with { A = .5f }, antialiased: true);
         Plates.DrawRound(this, State == PressState.Under ? box.Grow(2) : box, IsOn || State == PressState.Pressed);
-        if (IsOn) DrawArc(Size / 2, Size.X / 2 + 2, 0, MathF.Tau, 48, Colours.Lit with { A = .55f }, 4, true);
         DrawFocus(box);
     }
 }

@@ -182,7 +182,7 @@ internal sealed partial class GoodsRow : Pressable
         {
             Color way = _change > Amount.Zero ? Colours.GoodOnDark : Colours.BadOnDark;
             float middle = Size.Y / 2, up = _change > Amount.Zero ? -1 : 1;
-            DrawColoredPolygon([new(ChangeStarts, middle - up * 4.5f), new(ChangeStarts + 11, middle - up * 4.5f), new(ChangeStarts + 5.5f, middle + up * 5)], way);
+            Drawn.Of(up < 0 ? "up" : "down").Stamp(this, new(ChangeStarts - 1, middle - 7, 13, 14), way);
             Write(Numbers.Rounded(_change < Amount.Zero ? -_change : _change), ChangeStarts + 15, size - 3, way, isRight: false);
         }
         if (_isOut) Marks.Out(this, new(Size.X - 14, Size.Y / 2));
@@ -234,16 +234,12 @@ internal static class Marks
 {
     public static void Out(CanvasItem on, Vector2 middle, float size = 1)
     {
-        on.DrawArc(middle, 8 * size, 0, MathF.Tau, 32, Colours.OutOnDark, 3.4f * size, true);
-        Vector2 across = new Vector2(5.5f, 5.5f) * size;
-        on.DrawLine(middle - across, middle + across, Colours.OutOnDark, 3.4f * size, true);
+        Drawn.Of("out").Stamp(on, new(middle - new Vector2(10.5f, 10.5f) * size, 21 * size, 21 * size), Colours.OutOnDark);
     }
 
     public static void Short(CanvasItem on, Vector2 middle, float size = 1)
     {
-        on.DrawColoredPolygon([middle + new Vector2(0, -10) * size, middle + new Vector2(11, 9) * size, middle + new Vector2(-11, 9) * size], Colours.ShortOnDark);
-        on.DrawLine(middle + new Vector2(0, -3.5f) * size, middle + new Vector2(0, 2.5f) * size, Colours.Plate with { A = 1 }, 2.8f * size, true);
-        on.DrawCircle(middle + new Vector2(0, 5.8f) * size, 1.6f * size, Colours.Plate with { A = 1 }, antialiased: true);
+        Drawn.Of("short").Stamp(on, new(middle - new Vector2(11.5f, 10.5f) * size, 23 * size, 21 * size), Colours.ShortOnDark);
     }
 }
 

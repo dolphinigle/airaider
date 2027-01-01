@@ -30,10 +30,7 @@ internal sealed partial class TeacherRow : PersonPaper
 
     public override void _Draw()
     {
-        StyleBoxFlat look = Sheet.LookOf(SheetKind.Card, IsPicked ? Colours.Ink : null);
-        look.BgColor = IsPicked ? Colours.PickedCard : State == PressState.Under ? Colours.Under.Ground : Colours.Card;
-        if (IsPicked) look.SetBorderWidthAll(4);
-        DrawStyleBox(look, new(Vector2.Zero, Size));
+        Framed.Card(this, new(Vector2.Zero, Size), IsPicked ? Colours.PickedCard : State == PressState.Under ? Colours.Under.Ground : Colours.Card, IsPicked ? Colours.Picked : Colours.Ink);
         DrawFocus(new Rect2(Vector2.Zero, Size).Grow(-5));
     }
 

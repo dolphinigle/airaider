@@ -104,11 +104,7 @@ internal sealed partial class Printing : Control
     /// <summary>The level, on a small light disc.</summary>
     public void Disc(string number, Vector2 middle, float radius)
     {
-        _all.Add(() =>
-        {
-            DrawCircle(middle, radius, Colours.Ink, antialiased: true);
-            DrawCircle(middle, radius - 2.5f, Colours.Card, antialiased: true);
-        });
+        _all.Add(() => Framed.Disc(this, middle, radius, Colours.Card, Colours.Ink));
         Text(number, new(middle - new Vector2(radius, radius), 2 * radius, 2 * radius), (int)(radius * 1.25f), Colours.Ink, align: HorizontalAlignment.Center);
     }
 

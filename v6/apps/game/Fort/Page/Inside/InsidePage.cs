@@ -267,16 +267,6 @@ internal sealed partial class InsidePage : Control, IOpenPage
             AddChild(new Words(says, TextSize.Heading, Weight.Heavy) { Ink = Colours.OnDark, Position = new(62, 0), Size = new(wide + 2, 58) });
         }
 
-        public override void _Draw() => DrawStyleBox(Ground, new(Vector2.Zero, Size));
-
-        private static readonly StyleBoxFlat Ground = Made();
-
-        private static StyleBoxFlat Made()
-        {
-            StyleBoxFlat box = new() { BgColor = Colours.Plate, BorderColor = Colours.Gilt, AntiAliasing = true };
-            box.SetCornerRadiusAll(8);
-            box.SetBorderWidthAll(2);
-            return box;
-        }
+        public override void _Draw() => Framed.Plate(this, new(Vector2.Zero, Size), Colours.Plate, Colours.Gilt);
     }
 }

@@ -14,7 +14,6 @@ internal sealed record WorkplaceView(BuildingPlateView Plate, BuildFamily Family
 internal abstract partial class Workplace(KitTools kit, Action does) : Pressable(kit, does)
 {
     private const float Faded = .42f;
-    private static readonly StyleBoxFlat Ground = Rounded();
 
     /// <summary>None: a row that is still empty.</summary>
     public WorkplaceView? View { get; protected set; }
@@ -48,10 +47,7 @@ internal abstract partial class Workplace(KitTools kit, Action does) : Pressable
         bool isUnder = IsAsked || State is PressState.Under or PressState.Pressed;
         Color ground = isBest ? Colours.Lit with { A = .55f } : isGood ? Colours.GoodOnDark with { A = .35f } : IsShort ? Colours.Bad with { A = .26f } : IsPicked || isUnder ? Colours.Card : Colors.Transparent;
         Color edge = IsPicked || isBest || IsAsked ? Colours.Focus : isGood ? Colours.Good : IsShort ? Colours.Bad : isUnder ? Colours.Gilt : Colors.Transparent;
-        Ground.BgColor = ground;
-        Ground.BorderColor = edge;
-        Ground.SetBorderWidthAll(IsAsked || IsPicked ? 4 : 2);
-        DrawStyleBox(Ground, new Rect2(Vector2.Zero, Size).Grow(-1));
+        if (edge.A > 0) Framed.Card(this, new Rect2(Vector2.Zero, Size).Grow(-1), ground, edge);
         // A number that falls short stands on red.
         if (IsShort && Number is { Gain: null } number) DrawRect(new Rect2(number.Position, number.Size).GrowIndividual(7, -3, 7, -3), Colours.Bad);
         DrawFocus(new Rect2(Vector2.Zero, Size).Grow(-5));
@@ -62,12 +58,5 @@ internal abstract partial class Workplace(KitTools kit, Action does) : Pressable
         part.CustomMinimumSize = Vector2.Zero;
         AddChild(part);
         (part.Position, part.Size) = (where.Position, where.Size);
-    }
-
-    private static StyleBoxFlat Rounded()
-    {
-        StyleBoxFlat round = new() { AntiAliasing = true };
-        round.SetCornerRadiusAll(9);
-        return round;
     }
 }

@@ -87,7 +87,7 @@ internal sealed partial class LessonPlace : Pressable
         if (_lesson is null)
         {
             if (isUnder) DrawRect(all, Colours.Under.Ground);
-            Dashed.Draw(this, all.Grow(-2), Colours.Low, 2.5f);
+            Dashed.Draw(this, all.Grow(-2), Colours.Low);
         }
         else
         {

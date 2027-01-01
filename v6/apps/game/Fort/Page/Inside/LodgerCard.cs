@@ -33,7 +33,7 @@ internal sealed partial class LodgerCard : Control
     public override void _Draw()
     {
         UnitCard.DrawPaper(this, _paper, Size);
-        if (_isHomeless) Dashed.Draw(this, new Rect2(Vector2.Zero, Size).Grow(1), Colours.Bad, 4);
+        if (_isHomeless) Dashed.Draw(this, new Rect2(Vector2.Zero, Size).Grow(1), Colours.Bad);
     }
 
     private void Fill()
@@ -100,7 +100,7 @@ internal sealed partial class FreePlace : Control
     public override void _Draw()
     {
         DrawRect(new Rect2(Vector2.Zero, Size).Grow(-2), Colours.Card with { A = .5f });
-        Dashed.Draw(this, new Rect2(Vector2.Zero, Size).Grow(-3), Colours.Faint, 2.5f);
+        Dashed.Draw(this, new Rect2(Vector2.Zero, Size).Grow(-3), Colours.Faint);
     }
 }
 

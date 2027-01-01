@@ -26,12 +26,10 @@ internal sealed partial class DarkButton : Pressable
 
     public override void _Draw()
     {
-        StyleBoxFlat ground = new() { BgColor = IsLoss ? Colours.Bad : IsLit ? Colours.Lit : Colours.Plate, BorderColor = IsLit ? Colours.Ink : Colours.Gilt, AntiAliasing = true };
-        if (State is PressState.Under) ground.BgColor = ground.BgColor.Lightened(.14f);
-        if (State is PressState.Pressed) ground.BgColor = ground.BgColor.Darkened(.15f);
-        ground.SetBorderWidthAll(2);
-        ground.SetCornerRadiusAll(10);
-        DrawStyleBox(ground, new(Vector2.Zero, Size));
+        Color ground = IsLoss ? Colours.Bad : IsLit ? Colours.Lit : Colours.Plate;
+        if (State is PressState.Under) ground = ground.Lightened(.14f);
+        if (State is PressState.Pressed) ground = ground.Darkened(.15f);
+        Framed.Plate(this, new(Vector2.Zero, Size), ground, IsLit ? Colours.Ink : Colours.Gilt);
         DrawFocus(new(Vector2.Zero, Size));
     }
 

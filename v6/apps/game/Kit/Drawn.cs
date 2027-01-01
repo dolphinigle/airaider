@@ -33,7 +33,9 @@ public sealed class Drawn
     public float WidthAt(float height) => _size.X * height / _size.Y;
 
     /// <param name="height">How high the whole piece would be at this thickness of its lines; a box that is higher gets longer sides, not thicker lines.</param>
-    public void Print(CanvasItem on, Rect2 box, Print print, float? height = null)
+    public void Print(CanvasItem on, Rect2 box, Print print, float? height = null) => Print(on.GetCanvasItem(), box, print, height);
+
+    internal void Print(Rid on, Rect2 box, Print print, float? height = null)
     {
         float scale = (height ?? box.Size.Y) / _size.Y;
         Vector2 shrunk = new(Math.Min(_corner.X * scale, box.Size.X / 2), Math.Min(_corner.Y * scale, box.Size.Y / 2));
@@ -44,7 +46,10 @@ public sealed class Drawn
         foreach ((Texture2D layer, Color colour) in new[] { (_ground, print.Ground), (_lines, print.Line) })
             for (int y = 0; y < fromY.Length - 1; y++)
                 for (int x = 0; x < fromX.Length - 1; x++)
-                    on.DrawTextureRectRegion(layer, Between(box.Position, toX, toY, x, y), Between(Vector2.Zero, fromX, fromY, x, y), colour);
+                {
+                    if (colour.A == 0 || toX[x + 1] - toX[x] < .1f || toY[y + 1] - toY[y] < .1f) continue;
+                    layer.DrawRectRegion(on, Between(box.Position, toX, toY, x, y), Between(Vector2.Zero, fromX, fromY, x, y), colour);
+                }
     }
 
     /// <summary>A sign: its ink alone, as large as fits, in the middle.</summary>

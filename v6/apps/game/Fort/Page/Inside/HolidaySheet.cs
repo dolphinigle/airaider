@@ -128,7 +128,7 @@ internal sealed partial class HolidaySheet : InsideSheet
         public override void _Draw()
         {
             DrawRect(new Rect2(Vector2.Zero, Size).Grow(-2), Colours.Card with { A = .4f });
-            Dashed.Draw(this, new Rect2(Vector2.Zero, Size).Grow(-2), Colours.Faint, 3);
+            Dashed.Draw(this, new Rect2(Vector2.Zero, Size).Grow(-2), Colours.Faint);
         }
     }
 }

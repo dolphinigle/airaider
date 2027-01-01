@@ -97,9 +97,13 @@ internal sealed partial class BuildLayer : Control
     }
 
     /// <summary>For pictures and tests: presses the place, as the player would.</summary>
-    internal void Press(Spot where) => Press(_stage.OnPage(FortLayout.FrameOf(where)).GetCenter());
+    internal void Press(Spot where)
+    {
+        _kit.Turns.Finish(_marks);
+        Press(_stage.OnPage(FortLayout.FrameOf(where)).GetCenter());
+    }
 
-    internal IEnumerable<MarkOf> Marks => _laid.Values.Select(mark => mark.Mark);
+    internal IReadOnlyList<MarkOf> Marks { get; private set; } = [];
 
     private void Drop()
     {
@@ -171,6 +175,7 @@ internal sealed partial class BuildLayer : Control
     /// <summary>A mark that says the same as before stays; the others come a few in each picture.</summary>
     private void LayMarks(List<MarkOf> marks)
     {
+        Marks = marks;
         _kit.Turns.Forget(_marks);
         Dictionary<Spot, PlaceMark> before = new(_laid);
         _laid.Clear();

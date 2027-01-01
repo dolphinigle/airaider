@@ -10,9 +10,23 @@ Folder 5 helps folder 1 build v6. Its session is called "V6 coordinator": find i
 - **Never edit v6 while a check or a release of this folder runs:** it compiles the files as they lie there.
 - **Everything for the designer goes through folder 4.**
 
-## Job 1: the drawn pieces (points 4337, 4340)
+## Where 3.18 stands (2 January, 00:30)
 
-Folder 4 drew all of [PIECES.md](PIECES.md) (E-0790). They are in the Kit and on the fort's pages on the **branch `code/pieces`** (worktree `/mnt/work/airaider/airaider-data/folder-5-pieces`, only v6/apps/game), **never compiled or looked at.** New: `Kit/Framed.cs` (plate, card, stitched edge, discs). Merge folder 1's push first (ListRow and TeacherRow have the StyleBoxFlat now; SmallDisc and DoneSeal should use the disc and the tick), compile, pictures by `tools/kit.sh`, a look by Haiku, the lag test, push, remove worktree and branch.
+- **On main:** the Roster; **a person's own page** (`Views/PersonPage.cs`, `People/OwnPaper.cs`, `PersonPopup.cs`, `OpenGame.OpenPerson`, gallery `person`, `person-thrall`, `person-captive`, `person-hurt`, `person-full`); the drawn pieces of E-0790 (`Kit/Framed.cs`). Folder 1 wires the right-click (4369).
+- **To look at on the page:** Morale's reasons with a company that has played weeks (the trial takes "report" now; no picture of it seen yet), and an epithet. **Not in it:** changing the epithet, the small figure with its bubble, Love Interest, a captive's conversion.
+- **Next, in this order:** Inventory (concept-art.md "The Inventory, and using an item"; mock E-0711 `mock/play/`), the relic page ("The relic page", E-0657), Morale with Terror ("Morale and Terror (2)"); then 3.19 "End the week?", then 3.20 the popups.
+- **The app's trial was red at 00:20 for one thing of folder 1's** (`KitTrial.Vacation`, no Holiday Room in a new company); told them.
+
+**The designer's order (point 4392, by folder 1, 2 January 00:05): first all that a whole week of play needs, the small points of the screens after that, together** (one list: v6-work.md section 7b). So: the rest of 3.18 (Inventory, relics, Morale with Terror), then 3.19 "End the week?", then 3.20 the popups. Job 0b and the drawn pieces' leftovers wait for that list. No release is urgent; the next when a week can be played.
+
+## Job 0b, later, with the list of small points: a building's page (from folder 1, points of D-1103 after playing 0.6.3)
+
+**Pull folder 1's next push first** (Holiday Room; it changes `InsidePage`, `InsideSheet`, `RoomStage`, `IdleStrip`). 4358, the card of whoever is held, is folder 1's (`HeldCard`).
+- **4378:** the tabs flat, as in E-0675 `mock/play/farm.html` (`Kit/Pieces/Tabs.cs`, so every page with tabs changes). The workers' frieze comes from folder 4 later.
+- **4379:** "Empty a tile" goes; Auto and its toggles are seen only once the upgrade is bought.
+- **4380:** "one more worker" leaves the Upgrades sheet and the tab's count; it is bought at the free place beside the workers.
+- **4382:** every tier's row begins with the building's picture of that tier. **4383:** until folder 4's mock is accepted, a plain question before an upgrade is bought.
+- **4367:** "Who works here?" with the job's skill, "level of cap" and stars, in v5's order: level, then stars, then work (`WorkerCard`, `Chooser`).
 
 ## Job 1b: the lag test
 

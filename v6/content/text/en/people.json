@@ -71,5 +71,20 @@
     "hurt": "Hurt",
     "trained": "Obey already",
     "untrained": "Don't obey yet"
-  }
+  },
+  "since": {
+    "joined": "Joined {date}",
+    "converted": "Won over {date}",
+    "thrall": "Enthralled {date}",
+    "captive": "Captive since {date}"
+  },
+  "height": "{centimetres} cm, {body}",
+  "hits": "{hit} every {every} s, {second} a second",
+  "to-next": "On the way to the next level",
+  "health": "Health",
+  "wage": "Wage a week",
+  "of-needed": "{has} / {needed}",
+  "retire": "Retire",
+  "dismiss": "Dismiss",
+  "stay": "Let them stay"
 }

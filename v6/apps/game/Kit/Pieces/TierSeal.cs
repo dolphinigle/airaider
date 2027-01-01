@@ -11,14 +11,13 @@ public sealed partial class TierSeal : Control
     {
         (_tier, MouseFilter) = (tier, MouseFilterEnum.Ignore);
         CustomMinimumSize = Size = new(side, side);
+        TextureFilter = TextureFilterEnum.LinearWithMipmaps;
     }
 
     public override void _Draw()
     {
         float half = Size.X / 2;
-        DrawCircle(Size / 2, half, Colours.Ink, antialiased: true);
-        DrawCircle(Size / 2, half - 1.5f, Colours.Card, antialiased: true);
-        DrawCircle(Size / 2, half - 4, Colours.Tier(_tier), antialiased: true);
+        DrawTextureRect(Printed.Of("wax-pale"), new(Vector2.Zero, Size), false, Colours.Tier(_tier).Lightened(.25f));
         Font font = Type.Of(Weight.Heavy);
         int letters = (int)(Size.X * .46f);
         DrawString(font, new(0, half + font.GetAscent(letters) * .36f), TierBanner.Numerals[_tier - 1], HorizontalAlignment.Center, Size.X, letters, Colours.Card);

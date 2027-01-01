@@ -14,6 +14,7 @@ internal static class Program
 
     private static readonly string[] Addresses = ["http://192.168.68.84:8610", "http://irvan-big.local:8610"];
     private static readonly TimeSpan BetweenSends = TimeSpan.FromSeconds(10);
+    private static readonly List<string> Told = [];
 
     private static async Task<int> Main(string[] args)
     {
@@ -43,13 +44,14 @@ internal static class Program
         }
 
         var here = new InstalledBuilds(Path.Combine(FolderFor(Environment.SpecialFolder.LocalApplicationData), "FortMisfits"));
-        if (home is not null) await Tell(home, here.Room());
+        if (home is not null) await Tell(home, $"{here.Room() / 1e9:0.0} GB free");
         var build = args.Contains(Before) ? here.All.ElementAtOrDefault(1) : await Newest(home, here);
         if (build is null) throw new InvalidOperationException(args.Contains(Before) ? "There is no build before this one here." : "No build is here yet.");
         if (here.All.Count > 1) itself.OfferTheBuildBefore();
 
         Console.WriteLine($"Starting {build.Version}. This window closes with the game.");
-        await Run(Path.Combine(here.FolderOf(build.Version), Game), home);
+        if (home is not null) await Tell(home, $"{build.Version} begins");
+        await Run(Path.Combine(here.FolderOf(build.Version), Game), build.Version, home);
     }
 
     private static async Task<Build?> Newest(HomePc? home, InstalledBuilds here)
@@ -77,7 +79,7 @@ internal static class Program
         return newest;
     }
 
-    private static async Task Run(string program, HomePc? home)
+    private static async Task Run(string program, string version, HomePc? home)
     {
         using var game = Process.Start(new ProcessStartInfo(program) { WorkingDirectory = Path.GetDirectoryName(program), UseShellExecute = false })!;
         var closed = game.WaitForExitAsync();
@@ -86,14 +88,17 @@ internal static class Program
             var back = new WayBack(home, Path.Combine(FolderFor(Environment.SpecialFolder.ApplicationData), "FortMisfits"), Environment.MachineName);
             while (await Task.WhenAny(closed, Task.Delay(BetweenSends)) != closed) await back.Send();
             await back.Send();
+            // 0: closed by the player. Anything else: it ended by itself.
+            await Tell(home, $"{version} has ended with {game.ExitCode}");
         }
         await closed;
     }
 
-    /// <summary>So that the PC at home can see, before a large build goes up, that this starter is there and how much room it has.</summary>
-    private static async Task Tell(HomePc home, long room)
+    /// <summary>So that the PC at home can see that this starter is there, how much room it has, and how the game began and ended.</summary>
+    private static async Task Tell(HomePc home, string what)
     {
-        try { await home.Send(Environment.MachineName, "starter.txt", new MemoryStream(Encoding.UTF8.GetBytes($"{DateTime.UtcNow:u} {room / 1e9:0.0} GB free\n"))); }
+        Told.Add($"{DateTime.UtcNow:u} {what}\n");
+        try { await home.Send(Environment.MachineName, "starter.txt", new MemoryStream(Encoding.UTF8.GetBytes(string.Concat(Told)))); }
         catch (Exception unsent) when (unsent is HttpRequestException or TaskCanceledException) { } // it only informs
     }
 

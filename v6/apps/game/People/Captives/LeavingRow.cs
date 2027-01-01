@@ -26,7 +26,7 @@ internal sealed partial class LeavingRow : Control
         Lay(of);
     }
 
-    public override void _Draw() => DrawStyleBox(Sheet.LookOf(SheetKind.Card, null), new(0, Head, Size.X, Size.Y - Head));
+    public override void _Draw() => Framed.Card(this, new(0, Head, Size.X, Size.Y - Head), Colours.Card, Colours.Ink);
 
     private void Lay(CaptivesView of)
     {

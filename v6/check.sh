@@ -32,7 +32,7 @@ if [ "${1:-}" != quick ]; then
   lag=0; tools/lag.sh > "$out/lag" 2>&1 9>&- || lag=$?
   case $lag in
     0) echo "ok    no lag" ;;
-    3) echo "?     no lag: NOT MEASURED. $(grep "^Not measured" "$out/lag"). Run tools/lag.sh again later." ; grep '^busy' "$out/lag" || true ;;
+    3) echo "?     no lag: NOT MEASURED. $(grep "^Not measured" "$out/lag") Run tools/lag.sh again later; a release wants it measured." ; grep '^busy' "$out/lag" || true ;;
     *) echo "RED   no lag"; cat "$out/lag"; red=1 ;;
   esac
 fi

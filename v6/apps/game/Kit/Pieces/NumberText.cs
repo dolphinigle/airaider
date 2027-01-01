@@ -63,11 +63,11 @@ public sealed partial class NumberText : HBoxContainer
 
     private static TextSize Smaller(TextSize size) => size switch { TextSize.Key => TextSize.Heading, TextSize.Title => TextSize.Strong, TextSize.Heading => TextSize.Plain, _ => TextSize.Small };
 
-    /// <summary>The small arrow between two numbers; the font has none that is sturdy enough.</summary>
+    /// <summary>The small arrow between two numbers; the font has none that is sturdy enough, so it is a drawn one.</summary>
     private sealed partial class Pointer : Control
     {
         public Pointer(float size) => (CustomMinimumSize, MouseFilter) = (new(size * .5f, size), MouseFilterEnum.Ignore);
         public Color Colour { get; init; }
-        public override void _Draw() => DrawColoredPolygon([new(0, Size.Y * .3f), new(Size.X, Size.Y / 2), new(0, Size.Y * .7f)], Colour);
+        public override void _Draw() => Drawn.Of("then").Stamp(this, new(Vector2.Zero, Size), Colour);
     }
 }

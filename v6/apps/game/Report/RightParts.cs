@@ -151,10 +151,8 @@ internal sealed partial class LessonPart : ReportPart
     {
         public override void _Draw()
         {
-            Vector2 middle = Size / 2;
-            DrawCircle(middle, middle.X, Colours.Ink, antialiased: true);
-            DrawCircle(middle, middle.X - 2, Colours.Good, antialiased: true);
-            DrawPolyline([Size * new Vector2(.26f, .52f), Size * new Vector2(.44f, .7f), Size * new Vector2(.76f, .32f)], Colours.OnDark, 5, true);
+            Framed.Disc(this, Size / 2, Size.X / 2, Colours.Good, Colours.Ink);
+            Drawn.Of("done").Stamp(this, new Rect2(Vector2.Zero, Size).Grow(-Size.X * .14f), Colours.OnDark);
         }
     }
 }

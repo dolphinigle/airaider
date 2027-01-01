@@ -96,5 +96,101 @@
  "then": {
   "width": 337,
   "height": 216
+ },
+ "plate": {
+  "width": 733,
+  "height": 261,
+  "cornerX": 90,
+  "cornerY": 81
+ },
+ "plate-nailed": {
+  "width": 744,
+  "height": 248,
+  "cornerX": 77,
+  "cornerY": 124
+ },
+ "card": {
+  "width": 558,
+  "height": 327,
+  "cornerX": 63,
+  "cornerY": 65
+ },
+ "card-stitched": {
+  "width": 541,
+  "height": 320,
+  "cornerX": 60,
+  "cornerY": 60
+ },
+ "round": {
+  "width": 474,
+  "height": 480,
+  "cornerX": 231,
+  "cornerY": 175
+ },
+ "disc": {
+  "width": 476,
+  "height": 483,
+  "cornerX": 140,
+  "cornerY": 142
+ },
+ "disc-toothed": {
+  "width": 477,
+  "height": 480,
+  "cornerX": 239,
+  "cornerY": 238
+ },
+ "tier-banner": {
+  "width": 418,
+  "height": 476,
+  "cornerX": 98,
+  "cornerY": 127
+ },
+ "hourglass-plate": {
+  "width": 706,
+  "height": 367,
+  "cornerX": 273,
+  "cornerY": 184
+ },
+ "out": {
+  "width": 347,
+  "height": 356
+ },
+ "short": {
+  "width": 373,
+  "height": 340
+ },
+ "down": {
+  "width": 288,
+  "height": 353
+ },
+ "done": {
+  "width": 344,
+  "height": 351
+ },
+ "chevron-up": {
+  "width": 353,
+  "height": 241
+ },
+ "chevron-down": {
+  "width": 340,
+  "height": 240
+ },
+ "place-ring": {
+  "width": 290,
+  "height": 292,
+  "cornerX": 85,
+  "cornerY": 82
+ },
+ "seat-card": {
+  "width": 420,
+  "height": 593,
+  "cornerX": 123,
+  "cornerY": 132
+ },
+ "tile-cover": {
+  "width": 572,
+  "height": 579,
+  "cornerX": 46,
+  "cornerY": 117
  }
 }

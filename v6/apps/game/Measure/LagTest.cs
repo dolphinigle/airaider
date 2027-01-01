@@ -62,12 +62,13 @@ internal sealed partial class LagTest(Node on, KitTools kit, OpenThings open)
             GD.Print("Not measured: no graphics card can be used, the processor draws. After an update of its driver the PC must be started anew.");
             return Verdict.NotMeasured;
         }
-        List<Verdict> verdicts = [];
+        List<(Step Step, Verdict Is)> judged = [];
         string? only = OS.GetCmdlineUserArgs().FirstOrDefault(one => one.StartsWith(Only, StringComparison.Ordinal))?[Only.Length..];
         if (only is not null) _rounds = 1;
-        foreach (Step step in Steps(isPaused).Where(step => only is null || only.Split('|').Any(part => step.Name.Contains(part, StringComparison.Ordinal)))) verdicts.Add(await Judge(step));
-        Verdict all = verdicts.Contains(Verdict.Lags) ? Verdict.Lags : verdicts.Contains(Verdict.NotMeasured) ? Verdict.NotMeasured : Verdict.Holds;
-        GD.Print(all switch { Verdict.Holds => "Nothing lags.", Verdict.Lags => "It lags.", _ => "Not all could be measured: other programs keep the PC busy." });
+        foreach (Step step in Steps(isPaused).Where(step => only is null || only.Split('|').Any(part => step.Name.Contains(part, StringComparison.Ordinal)))) judged.Add((step, await Judge(step)));
+        bool Any(Verdict verdict) => judged.Exists(one => one.Is == verdict);
+        Verdict all = Any(Verdict.Lags) ? Verdict.Lags : Any(Verdict.NotMeasured) ? Verdict.NotMeasured : Verdict.Holds;
+        GD.Print(all switch { Verdict.Holds => "Nothing lags.", Verdict.Lags => "It lags.", _ => $"Not measured, because other programs keep the PC busy: {string.Join("; ", judged.Where(one => one.Is == Verdict.NotMeasured).Select(one => one.Step.Name))}." });
         return all;
     }
 

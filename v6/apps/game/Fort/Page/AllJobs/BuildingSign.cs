@@ -10,7 +10,7 @@ namespace Misfits.Game.Fort.Page.AllJobs;
 /// <summary>A building among all the others: its sign with the tier, a dot for each place, its name and its one number (point 2847).</summary>
 internal sealed partial class BuildingSign : Workplace
 {
-    private const float NameHigh = 40, Banner = 25, Auto = 26, Dot = 5.5f, DotStep = 14;
+    private const float NameHigh = 40, Banner = 25, Auto = 26, Dot = 7.5f, DotStep = 14;
     private const int InAColumn = 5;
     private readonly Icon _sign;
     private readonly Icon? _auto;
@@ -43,8 +43,7 @@ internal sealed partial class BuildingSign : Workplace
         {
             Vector2 middle = new(Size.X - 11 - at / InAColumn * DotStep, top + at % InAColumn * DotStep);
             bool isFree = _places[at].Who is null;
-            DrawCircle(middle, Dot + 1.5f, isFree ? Colours.Bad : Colours.Ink, antialiased: true);
-            DrawCircle(middle, isFree ? Dot - 1 : Dot, inks[at], antialiased: true);
+            Drawn.Of("place-ring").Print(this, new(middle - new Vector2(Dot, Dot), 2 * Dot, 2 * Dot), new(inks[at], isFree ? Colours.Bad : Colours.Ink, default));
         }
     }
 

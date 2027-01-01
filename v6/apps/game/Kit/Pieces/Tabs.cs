@@ -84,7 +84,7 @@ public sealed partial class Tab : Pressable
         // The one that is open stands higher and runs into the sheet below it.
         float top = IsOpen ? 0 : 6;
         Drawn.Of("tab").Print(this, new(0, top, Size.X, Size.Y - top), look, High * 1.6f);
-        if (_waiting is { } waiting) DrawStyleBox(new StyleBoxFlat { BgColor = Colours.Good, CornerRadiusTopLeft = 14, CornerRadiusTopRight = 14, CornerRadiusBottomLeft = 14, CornerRadiusBottomRight = 14 }, new(waiting.Position, waiting.Size));
+        if (_waiting is { } waiting) Drawn.Of("disc-toothed").Print(this, new Rect2(waiting.Position, waiting.Size).Grow(1), new(Colours.Good, Colours.Card, default));
         DrawFocus(new Rect2(Vector2.Zero, Size).Grow(-4));
     }
 

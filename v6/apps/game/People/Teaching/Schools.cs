@@ -126,14 +126,11 @@ internal sealed partial class PlaceCard : Pressable
         if (Lesson is null)
         {
             if (State is PressState.Under or PressState.Pressed) DrawRect(all, Colours.Under.Ground);
-            Dashed.Draw(this, all.Grow(-1), _isBuilt ? Colours.Low : Colours.Faint, 2);
+            Dashed.Draw(this, all.Grow(-1), _isBuilt ? Colours.Low : Colours.Faint);
         }
         else
         {
-            StyleBoxFlat look = Sheet.LookOf(SheetKind.Card, IsOpen ? Colours.Ink : null);
-            look.BgColor = IsOpen ? Colours.PickedCard : State == PressState.Under ? Colours.Under.Ground : Colours.Card;
-            if (IsOpen) look.SetBorderWidthAll(4);
-            DrawStyleBox(look, all);
+            Framed.Card(this, all, IsOpen ? Colours.PickedCard : State == PressState.Under ? Colours.Under.Ground : Colours.Card, IsOpen ? Colours.Picked : Colours.Ink);
         }
         DrawFocus(all.Grow(-5));
     }

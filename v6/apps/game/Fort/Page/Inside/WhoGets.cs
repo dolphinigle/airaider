@@ -103,7 +103,7 @@ internal sealed partial class WhoGets : Control
         {
             Rect2 box = new(Vector2.Zero, Size);
             DrawTextureRect(_paper, box, false);
-            if (_one.IsOut) Dashed.Draw(this, box.Grow(-2), Colours.Bad, 3);
+            if (_one.IsOut) Dashed.Draw(this, box.Grow(-2), Colours.Bad);
             if (State is PressState.Under or PressState.Pressed) DrawRect(box, Colours.Picked, false, 3);
             DrawFocus(box.Grow(-4));
         }
@@ -117,8 +117,8 @@ internal sealed partial class WhoGets : Control
 
         public override void _Draw()
         {
-            DrawCircle(Size / 2, Size.X / 2, Colours.Card, antialiased: true);
-            Drawn.Of("tick").Stamp(this, new Rect2(Vector2.Zero, Size).Grow(-3), _ink);
+            Framed.Disc(this, Size / 2, Size.X / 2, Colours.Card, Colours.Card);
+            Drawn.Of("done").Stamp(this, new Rect2(Vector2.Zero, Size).Grow(-1), _ink);
         }
     }
 }

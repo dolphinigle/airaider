@@ -108,8 +108,6 @@ internal sealed partial class TileCell : Control
     /// <summary>What is drawn over the picture and under the icons.</summary>
     private sealed partial class Front(TileCell tile) : Control
     {
-        private const float Edge = 2;
-
         public override void _Draw()
         {
             if (tile._view is not { } view) return;
@@ -126,22 +124,14 @@ internal sealed partial class TileCell : Control
             if (view.State is TileState.Short or TileState.NeedsLevel or TileState.Rests or TileState.Full or TileState.OutOfSeason)
             {
                 Rect2 pill = new Rect2(tile._stop.Position, new(Size.X - 3 - tile._stop.Position.X, tile._stop.Size.Y)).Grow(2);
-                StyleBoxFlat ground = new() { BgColor = Colours.Card, BorderColor = view.IsStopped ? Colours.Bad : Colours.Ink, AntiAliasing = true };
-                ground.SetCornerRadiusAll((int)(pill.Size.Y / 2));
-                ground.SetBorderWidthAll(2);
-                DrawStyleBox(ground, pill);
+                Framed.Nailed(this, pill, Colours.Card, view.IsStopped ? Colours.Bad : Colours.Ink);
             }
-            DrawRect(box.Grow(-Edge / 2), Colours.Ink, false, Edge);
-            if (view.IsStopped) DrawRect(box.Grow(-2), Colours.Bad, false, 4);
+            Framed.Card(this, box, Colors.Transparent, view.IsStopped ? Colours.Bad : Colours.Ink);
             if (!tile._isUnder) return;
             DrawRect(box, Colors.White with { A = .16f });
-            DrawRect(box.Grow(-1), Colours.Picked, false, 3);
+            Framed.Card(this, box, Colors.Transparent, Colours.Picked);
         }
 
-        private void Disc(Control icon)
-        {
-            DrawCircle(icon.Position + icon.Size / 2, icon.Size.X / 2 + 2, Colours.Ink, antialiased: true);
-            DrawCircle(icon.Position + icon.Size / 2, icon.Size.X / 2 + .5f, Colours.Card, antialiased: true);
-        }
+        private void Disc(Control icon) => Framed.Disc(this, icon.Position + icon.Size / 2, icon.Size.X / 2 + 3, Colours.Card, Colours.Ink);
     }
 }

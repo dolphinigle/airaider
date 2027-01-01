@@ -55,9 +55,9 @@ internal sealed partial class NeedPlate : Pressable
             PlateState.ForSale => (Colours.Card with { A = .7f }, Colours.Ink),
             _ => (Colors.Transparent, Colours.Faint with { A = .6f }),
         };
-        DrawRect(box.Grow(-1), isUnder ? Colours.PickedCard : ground);
-        if (_plate.State is PlateState.On or PlateState.Off) DrawRect(box.Grow(-1.5f), rim, false, 3);
-        else Dashed.Draw(this, box.Grow(-2), rim, 2.5f);
+        if (isUnder) ground = Colours.PickedCard;
+        if (_plate.State is PlateState.On or PlateState.Off) Framed.Card(this, box, ground, rim);
+        else Framed.Stitched(this, box, ground, rim);
         DrawFocus(box.Grow(-5));
     }
 

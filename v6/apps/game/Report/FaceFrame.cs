@@ -50,13 +50,7 @@ internal sealed partial class SmallDisc : Control
         if (_says is not null) AddChild(new Words(_says, side > 52 ? TextSize.Heading : side > 42 ? TextSize.Strong : TextSize.Small, Weight.Heavy) { Align = HorizontalAlignment.Center, Size = Size });
     }
 
-    public override void _Draw()
-    {
-        Vector2 middle = Size / 2;
-        DrawCircle(middle, middle.X, Colours.Ink, antialiased: true);
-        DrawCircle(middle, middle.X - 2, Colours.Gilt, antialiased: true);
-        DrawCircle(middle, middle.X - 5, Colours.Card, antialiased: true);
-    }
+    public override void _Draw() => Framed.Disc(this, Size / 2, Size.X / 2, Colours.Card, Colours.Ink);
 }
 
 /// <summary>Somebody who is better now, on the card of their rarity: the new level, and the skills that rose.</summary>
