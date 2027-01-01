@@ -32,7 +32,7 @@ public sealed class Cast
     public Cast With<T>(Role<T> role, T who) where T : notnull => With((IRole)role, who);
 
     /// <summary>Who stands there. A condition may ask only for those it names, and they are always filled when it is asked.</summary>
-    public T Who<T>(Role<T> role) where T : notnull => (T)(Find(role) ?? throw new InvalidOperationException($"Nobody stands at {role.Name}."));
+    public T Who<T>(Role<T> role) where T : notnull => (T)(Find(role) ?? throw new InvalidOperationException($"{role.Name} is not on the cast sheet."));
 
     internal object? Find(IRole role)
     {

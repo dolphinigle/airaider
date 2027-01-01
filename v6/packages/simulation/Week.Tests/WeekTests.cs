@@ -1,5 +1,7 @@
+using Misfits.Asks;
 using Misfits.Calendar;
 using Misfits.Core;
+using Misfits.Epithets;
 using Misfits.Fort;
 using Misfits.Needs;
 using Misfits.Relations;
@@ -35,10 +37,13 @@ public sealed class WeekTests
         }
     }
 
-    private static IEnumerable<Fact> Foreseeable(IEnumerable<Fact> told) => told.Where(fact => !IsAmongPeople(fact)).Select(ButForMoods);
+    private static IEnumerable<Fact> Foreseeable(IEnumerable<Fact> told) => told.Where(fact => !IsAmongPeople(fact) && !IsAnEpithet(fact)).Select(ButForMoods);
 
     /// <summary>What people are to each other only shows when the week is over.</summary>
     private static bool IsAmongPeople(Fact fact) => fact.GetType().Assembly == typeof(RelationsModule).Assembly;
+
+    /// <summary>Nor does who earned a name, and which.</summary>
+    private static bool IsAnEpithet(Fact fact) => fact is EpithetEarned or Asked { Subject: NicknameOf };
 
     /// <summary>Nor do the moods it brings. They weigh whole points, so the rest must be as foreseen.</summary>
     private static Fact ButForMoods(Fact fact) => fact is SpiritsSet set ? set with { Now = new((set.Now.Hundredths % 100 + 100) % 100), Level = 0 } : fact;

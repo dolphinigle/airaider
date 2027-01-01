@@ -111,12 +111,12 @@ public static class Nature
         Unit who = reading.Unit(one.Unit);
         return
         [
-            .. Of(reading.Def(who.People).Bonuses, reading.NameOf(who.People)),
-            .. who.Traits.SelectMany(trait => Of(reading.Def(trait).Bonuses, reading.NameOf(trait))),
-            .. Of(reading.Def(who.Background).Bonuses, reading.NameOf(who.Background)),
-            .. reading.AttackOf(one.Unit).Passive is { } passive ? Of(reading.Def(passive).Bonuses, reading.NameOf(passive)) : [],
+            .. Of(reading.Def(who.People).Bonuses, who.People),
+            .. who.Traits.SelectMany(trait => Of(reading.Def(trait).Bonuses, trait)),
+            .. Of(reading.Def(who.Background).Bonuses, who.Background),
+            .. reading.AttackOf(one.Unit).Passive is { } passive ? Of(reading.Def(passive).Bonuses, passive) : [],
         ];
 
-        IEnumerable<Bonus> Of(Seq<BonusRow> rows, Line why) => reading.Give(stat, rows, why, one, Cast.Nobody, Share.All);
+        IEnumerable<Bonus> Of<T>(Seq<BonusRow> rows, Key<T> giver) where T : class, IRow<T> => rows.Raise(stat) ? reading.Give(stat, rows, reading.NameOf(giver), one, Cast.Nobody, Share.All) : [];
     }
 }

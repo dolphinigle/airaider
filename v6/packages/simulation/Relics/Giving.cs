@@ -11,6 +11,9 @@ public sealed record HoldsThing(Role<Id<Unit>> Who, Key<RelicTag> Tag) : Conditi
 /// <param name="Of">The skill, attribute or building the number is of, if it is of one.</param>
 public sealed record Difference(string Stat, string? Of, long Plus, Share Share);
 
+/// <summary>At least so many effects of the relic they carry are of this star, and each of those does something for them.</summary>
+public sealed record RelicSuits(Role<Id<Unit>> Who, Star Star, int Effects) : Condition;
+
 /// <summary>What relics do for who carries them.</summary>
 public static class Giving
 {
@@ -52,6 +55,14 @@ public static class Giving
     internal static IEnumerable<Bonus> Gives(Reading reading, Stat stat, OneUnit whom) => reading.RelicOf(whom.Unit) is not { } relic ? []
         : relic.Effects.Where(effect => reading.Def(effect.Effect).Bonuses.Any(row => row.Stat == stat.Name) && reading.Serves(effect, whom.Unit))
             .SelectMany(effect => reading.Give(stat, reading.Def(effect.Effect).Bonuses, reading.NameOf(relic.Thing), whom, Cast.Nobody, reading.SizeOf(effect)));
+
+    internal static bool Suits(Reading reading, RelicSuits asked, Cast cast)
+    {
+        Id<Unit> who = cast.Who(asked.Who);
+        if (reading.RelicOf(who) is not { } relic) return false;
+        OwnEffect[] strong = [.. relic.Effects.Where(effect => effect.Star >= asked.Star)];
+        return strong.Length >= asked.Effects && strong.All(effect => reading.Serves(effect, who));
+    }
 
     private static IEnumerable<OwnEffect> ServingOf(Reading reading, Relic relic, Id<Unit> unit) => relic.Effects.Where(effect => reading.Serves(effect, unit));
 }

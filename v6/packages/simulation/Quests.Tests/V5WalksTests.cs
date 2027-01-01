@@ -34,7 +34,7 @@ public sealed class V5WalksTests
         Quest card = _game.Comes(new("easy"));
         foreach (V5Walk v5 in All.Walks)
         {
-            Walk walk = new(card, v5.Start.Select((hp, number) => new Walker(units[number], null, new(hp), 0)).ToSeq(), 0, Share.All, Amount.Zero, []);
+            Walk walk = new(card, v5.Start.Select((hp, number) => new Walker(units[number], null, new(hp), [])).ToSeq(), 0, Share.All, Amount.Zero, []);
             foreach (V5Room room in v5.Rooms)
             {
                 walk = room.Kind switch

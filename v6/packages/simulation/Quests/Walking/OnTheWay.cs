@@ -14,7 +14,7 @@ internal static class OnTheWay
     public static Walk SetOut(this Reading reading, Quest quest, Seq<Goer> squad)
     {
         Share hp = quest.Conditions.Aggregate(Share.All, (sum, one) => sum + reading.Def(one.What).StartHp);
-        return new(quest, squad.Select(goer => new Walker(goer.Unit, goer.Item, AtLeastOne(reading.FighterOf(goer.Unit, goer.Item).MaxHp * hp), reading.WoundsOf(goer.Unit).Count)).ToSeq(), 0, Share.All, Amount.Zero, []);
+        return new(quest, squad.Select(goer => new Walker(goer.Unit, goer.Item, AtLeastOne(reading.FighterOf(goer.Unit, goer.Item).MaxHp * hp), reading.WoundsOf(goer.Unit))).ToSeq(), 0, Share.All, Amount.Zero, []);
     }
 
     /// <summary>Everybody with all their HP and what makes them hit harder or softer all quest long.</summary>

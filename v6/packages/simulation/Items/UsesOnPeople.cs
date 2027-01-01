@@ -9,6 +9,9 @@ public enum Which { Picked, Main, Random }
 /// <summary>What is used on somebody who is here.</summary>
 public abstract record UseOnSomebody : Use
 {
+    /// <summary>Afterwards they are somebody a little different. Learning and getting well change nobody.</summary>
+    public virtual bool ChangesThem => true;
+
     /// <summary>Captives too. Most is only for mercs and thralls.</summary>
     public bool AlsoCaptives { get; init; }
 
@@ -96,6 +99,8 @@ public sealed record RaisesStar(Which Which) : UseOnSkill(Which)
 /// <summary>As much XP as the item is worth in gold.</summary>
 public sealed record GivesXp(Which Which) : UseOnSkill(Which)
 {
+    public override bool ChangesThem => false;
+
     protected override Refusal? WhyNotSkill(Reading reading, Item item, Id<Unit> unit, Key<Skill> skill) =>
         Learned(reading, item, unit, skill).Counted == Amount.Zero ? Refusal.Because("items/learns-nothing", ("who", new Somebody(unit))) : null;
 

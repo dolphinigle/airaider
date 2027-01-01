@@ -111,7 +111,7 @@ public static class Fitting
         {
             Attempt attempt = new(reading, quest, squad);
             Went went = attempt.OnAverage(Share.All);
-            return new(went.Walk.IsWon, went.Walk.Rooms, went.Walk.IsWon ? attempt.LeftOf(went.Walk) * attempt.Gates : Unrounded.Of(went.Dealt), -went.Walk.Squad.Sum(walker => walker.Wounds));
+            return new(went.Walk.IsWon, went.Walk.Rooms, went.Walk.IsWon ? attempt.LeftOf(went.Walk) * attempt.Gates : Unrounded.Of(went.Dealt), -went.Walk.Squad.Sum(walker => walker.Wounds.Count));
         }
 
         public int CompareTo(HowWell other) => (IsWon, Rooms, Rest, Whole).CompareTo((other.IsWon, other.Rooms, other.Rest, other.Whole));

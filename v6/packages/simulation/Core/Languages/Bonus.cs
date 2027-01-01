@@ -116,8 +116,16 @@ public static class Bonuses
     public static Sum<TNumber> Raise<TNumber>(this Reading reading, Stat<TheGame, TNumber> stat, TNumber basis) where TNumber : struct, IWhole<TNumber> =>
         reading.Raise(stat, default, basis);
 
+    /// <summary>Whether any row raises this number. Most raise others, so whoever has many rows asks this before putting a reason into words.</summary>
+    public static bool Raise(this Seq<BonusRow> rows, Stat stat)
+    {
+        foreach (BonusRow row in rows)
+            if (row.Stat == stat.Name) return true;
+        return false;
+    }
+
     /// <summary>The rows that raise this number, as bonuses of one giver.</summary>
-    public static IEnumerable<Bonus> Give(this Reading reading, Stat stat, Seq<BonusRow> rows, Line why, Whom whom, Cast cast, Share size) => rows
+    public static IEnumerable<Bonus> Give(this Reading reading, Stat stat, Seq<BonusRow> rows, Line why, Whom whom, Cast cast, Share size) => !rows.Raise(stat) ? [] : rows
         .Where(row => row.Stat == stat.Name && reading.Holds(row.When, cast))
         .Select(row => new Bonus(why, row.Whom ?? (stat.IsOfGame ? new WholeGame() : whom)) { Of = row.Of, Plus = Rounding.Divide((Int128)row.Plus * size.Parts, Share.Whole), Share = row.Share * size });
 

@@ -7,8 +7,20 @@ public static class Casting
     private static readonly Derived<(Condition Condition, IRole Role), Seq<object>> WhoFits = new("who fits", (reading, key) =>
         reading.Rules.All.CandidatesFor(key.Role.Of)(reading).Where(who => HoldsOne(reading, key.Condition, Cast.Nobody.With(key.Role, who))).ToSeq());
 
-    /// <summary>All of them hold for this cast.</summary>
-    public static bool Holds(this Reading reading, Seq<Condition> all, Cast cast) => all.Count == 0 || reading.Casts(all, cast).Any();
+    /// <summary>All of them hold for this cast. Asked thousands of times a week, so it goes straight through them: nobody has to be found.</summary>
+    public static bool Holds(this Reading reading, Seq<Condition> all, Cast cast)
+    {
+        // What was told says who stands where, and the others may speak of them.
+        foreach (Condition condition in all)
+        {
+            if (condition is not Told told) continue;
+            if (told.Match(cast) is not { } filled) return false;
+            cast = filled;
+        }
+        foreach (Condition condition in all)
+            if (condition is not Told && !HoldsOne(reading, condition, cast)) return false;
+        return true;
+    }
 
     /// <summary>Every cast for which all conditions hold, with these places still to be filled, one after the other. Nobody stands in two places.</summary>
     public static IEnumerable<Cast> Casts(this Reading reading, Seq<Condition> all, Cast start, params Seq<IRole> open)

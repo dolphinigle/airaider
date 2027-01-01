@@ -2,6 +2,7 @@ using Misfits.Asks;
 using Misfits.Calendar;
 using Misfits.Captives;
 using Misfits.Core;
+using Misfits.Epithets;
 using Misfits.Factions;
 using Misfits.Finds;
 using Misfits.Needs;
@@ -65,6 +66,7 @@ internal static class Order
         Hidden(FactionsModule.RelationsMove),
         Hidden(FactionsModule.LooksAtThem),
         Home(TradeModule.SideQuestsLapse),
+        Hidden(EpithetsModule.Look),
         Hidden(new("the week is over", change => change.Tell(new WeekEnded(change.Now.Week())))),
         // The next one
         Hidden(CalendarModule.WeekTurns),

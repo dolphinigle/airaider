@@ -1,8 +1,8 @@
 # Epithets
 
-Rare nicknames, each earned by one deed.
+*Built on 1 January 2027 (6.4).* Rare nicknames, each earned by one deed.
 
-Uses: Core, Calendar, Asks, Units, Work, Items, Relics, Training, Captives, Quests, Trade.
+Uses: Core, Calendar, Asks, Units, Items, Finds, Fight, Captives, Quests, Trade. (What a relic does for its holder is asked with a condition of Relics, `RelicSuits`, in the content.)
 
 **Sources:** [epithets.md](../epithets.md) (the core document: the 107, their deeds, the names); [v6-rules.md](../v6-rules.md); FT-149, FT-150, FT-162. **v5's code (`names/epithets.ts`) is no source here:** v6 replaces all of it (3371). "(n)" is a point of D-1103. *(Claude's)* marks what I settled for the builder.
 
@@ -12,26 +12,25 @@ It notes the deeds people do as they do them, and once a week, when the week end
 
 ## 2. Owns
 
-**Table `Deeds`, by unit.** Only what can't be seen on the person afterwards.
+**Table `deeds`, by unit** (`Deeds`): only what can't be seen on the person afterwards.
 
 | Field | What | Kept until |
 |---|---|---|
-| `Done` | the epithets whose deed of a moment happened this week | the week's check, which empties it |
-| `Loans` | weeks out on loan | for good |
-| `Quests` | quests they went on | for good |
-| `QuestWeeksInARow` | weeks in a row on a quest | 0 after a week without |
-| `ItemsOfChange` | items given to them that change who they are | for good |
-| `BestStarOnArrival` | the stars of their best skill when they came | for good |
-| `HealedWounds` | places of 5★ wounds healed since their last quest | the end of their next quest |
+| `Began` | the week they became a merc or thrall | for good |
+| `BestStar` | the stars of their best skill then | for good |
+| `Loans`, `Quests`, `ItemsOfChange` | how often | for good |
+| `QuestsInARow`, `LastQuest` | weeks in a row on a quest, up to the last of them; a quest after a week without starts at 1 again | for good |
+| `Healed` | wounds healed since their last quest | the end of their next quest |
 | `FirstKill` | the week they first struck down a foe; no epithet's, but events ask for it | for good |
+| `Done` | the epithets whose deed was done this week | the week's end, which empties it |
 
-**`Began`, by unit:** the week `Deeds` began.
+**Table `epithets`, by unit** (`OwnEpithets`): all of theirs, the oldest first (epithet, week, name), and the one the player picked.
 
-**Table `Earned`, by unit:** a list of (epithet, week, name). **`Picked`:** the one the player chose, or nothing.
+**Table `first-epithets`, by epithet** (`FirstToEarn`): who was the first in this game, and when. Kept, since that person may leave: "once" stays used up, and the Guild Hall goes on counting it (FT-149).
 
-**Part `Kinds`:** epithet → the first person to earn it and the week, in this game. Kept, since that person may leave: "once" stays used up, and the Guild Hall goes on counting it (FT-149).
+**A name is kept as which of the written ones it is, never as its text** *(Claude's)*: `WrittenNickname` (merc or thrall, archetype or disposition, gender, list, craft, number), `NameInTheList` when all written ones are worn, `NicknameFromAi` with its text. So a corrected or translated name is right in every old game.
 
-*(Claude's)* `Deeds` starts when somebody becomes a merc or thrall, for a child of ours the week they come home: `BestStarOnArrival` is what they come with, the twenty years count from then (`Began`). Who goes from thrall to merc keeps `Deeds` and `Earned`. When somebody leaves, `Deeds` goes and their names are free again; **`Earned` and `Picked` stay as long as Units keeps the person** (`UnitForgotten`), so their page, an old paper and a memory still say the name. **Who retires keeps all,** wears their name on, which stays taken, earns nothing and counts nothing until they are back, and the weeks away don't count for the twenty years *(Claude's)*.
+*(Claude's)* `Deeds` starts when somebody becomes a merc or thrall, for a child of ours the week they come home. Who goes from thrall to merc keeps everything. When somebody leaves, `Deeds` goes and their names are free again; **what they earned stays as long as Units keeps the person** (`UnitForgotten`), so their page, an old paper and a memory still say the name. **Who retires keeps all,** their name stays taken, they earn and count nothing until they are back, and the weeks away don't count for the twenty years *(Claude's)*.
 
 ## 3. Commands
 
@@ -44,36 +43,37 @@ The AI's name comes in as every AI answer does (Asks), not as a command of this 
 
 ## 4. Calls
 
-| Call | Gives or does | Asked by |
+| Call | Gives | Asked by |
 |---|---|---|
-| `Check(change)` | The weekly step | Week |
-| `NameOf(unit)` | The epithet that shows, or nothing | Views, Events, Records |
-| `All(unit)` | All of theirs, with name, deed and week | Views |
-| `KindsEarned` | How many different ones in this game | Prestige (Guild Hall, full at 10) |
-| `FirstOf(epithet)` | Who and when | Views (achievements), Records |
-| Condition `HasEpithet` (which; the first of its kind) | true or false | Events |
-| Condition `FirstKillJustNow` | `FirstKill` was in the week that ended | Events |
+| Step `EpithetsModule.Look` | | Week |
+| `EpithetOf(unit)` | the one that shows, or nothing | Views, Events, Records |
+| `EpithetsOf(unit)` | all of theirs, the oldest first | Views |
+| `EpithetsEarned()` | how many different ones in this game | Prestige (Guild Hall, full at 10) |
+| `FirstOf(epithet)` | who and when | Views (achievements), Records |
+| `DeedsOf(unit)` | what is noted of them | Records |
+| `EpithetWords.NameOf(reading, name)` (`packages/content`) | the name as it is read: "Slow Simmer" | every screen |
+
+Conditions for everybody (Events, goals): `HasEpithet`, `HasEpithets`, `FirstKillJustNow`, `DidOften` (loans, quests, quests in a row, items of change), `ServedFor`, and all of part 9.
 
 ## 5. Facts
 
-**Tells:** `EpithetEarned(unit, epithet, firstOfKind)`.
+**Tells:** `EpithetEarned(unit, epithet, isFirst)`.
 
 - First of its kind: Events puts its event into the queue, for a merc or a thrall as fits (3343), no reward (3322).
-- Not the first: Records writes small news (3305). Only four kinds can come to that.
+- Not the first: Records writes small news (3305). Only the kinds several can earn come to that.
 - The `Profile` ticks the achievement, once for good, merc or thrall (3723).
 
 **Hears:**
 
 | Fact of | For |
 |---|---|
-| Quests `QuestEnded` with its summary of each fight | nearly all deeds of a moment; `Quests`, `QuestWeeksInARow`, `HealedWounds`, `FirstKill` |
-| Quests `CheckDone` (unit, skill, chance, passed, difficulty, prize) | the deeds with a skill check |
+| Quests `QuestEnded` with the whole walk: fights, checks, who left with which wounds and items | nearly all deeds; `Quests`, `QuestsInARow`, `Healed`, `FirstKill` |
+| Captives `Converted` | Count to Ten, Already Friends |
 | Trade `SideQuestDone`, of a loan | `Loans` |
-| Captives `Converted` to a merc (captive, teacher, weeks to recover) | Count to Ten, Already Friends |
-| Items `ItemUsed` (unit, item) | `ItemsOfChange`: the item's row says whether it changes who somebody is |
-| Units `Healed` | `HealedWounds` |
+| Items `ItemUsed` | `ItemsOfChange`: `UseOnSomebody.ChangesThem` says whether it changes who somebody is (learning and getting well don't) |
+| Units `Healed` | `Healed` |
+| Units `UnitJoined`, `StandingChanged`, `UnitLeft`, `UnitForgotten` | the rows |
 | Asks `Answered` | the AI's name takes the written one's place |
-| Units `UnitJoined`, `StandingChanged`, `UnitLeft` | the rows |
 
 ## 6. Numbers others may raise
 
@@ -81,55 +81,58 @@ None. Epithets give no bonus; the Guild Hall reads the count.
 
 ## 7. Worked out
 
-`NameOf`, `All`, `KindsEarned`; and the condition of each epithet about a person as they stand.
+Which one shows, and how many different ones were earned. Nothing is kept beside the state: nobody asks often enough.
 
 ## 8. In the week
 
-**One step, `Check`, near the end** ([Week.md](Week.md)), after learning, loans, leaving. Those who left this week earn nothing. **Dice:** yes, to pick one of the written names. So the forecast leaves it out.
+**One step, `Look`, near the end** ([Week.md](Week.md)), after learning, loans, leaving. Those who left this week earn nothing. **Dice:** yes, to pick one of the written names. So the forecast leaves it out.
 
-1. For everybody and every epithet they could still have: is the deed done? (From `Done`, or from how they stand now.)
-2. *(Claude's)* **the Show-Off comes last,** and counts what was earned in this same check.
+1. For every epithet, and everybody who could still have it: is the deed done? (From `Done`, or from how they stand now.)
+2. *(Claude's)* **Epithets that count epithets come last** (the Show-Off), and count what was earned in this same check.
 3. *(Claude's)* Two people for one "once" epithet in the same week: the one who has been here longer; then the lower id.
-4. Each gets a name (part 10), `Kinds` and `Earned` are written, the facts told, the AI asked.
+4. Each gets a name (part 10), the fact is told, the AI asked, for the coming week.
 5. `Done` is emptied, also for who did a "once" deed too late.
 
-**Nothing is checked at any other time** (3731), not when a level is reached and not after a quest.
+**When each is looked at.** An epithet that waits for a fact (Core's condition `Told`) is looked at the moment that fact is told, for each of the squad or for the teacher, and noted in `Done`. Only `QuestEnded` and `Converted` can be waited for; the content check says so. All others are looked at only here (3731), not when a level is reached.
 
 ## 9. Content
 
-**Table `Epithets`, 107 rows.** Today: the tables of [epithets.md](../epithets.md); no data file exists yet.
+`tools/content/epithets.py` makes all of it. Deeds, titles and "what is also true" come from the tables of [epithets.md](../epithets.md); the conditions are written by hand in the script from those sentences.
+
+**Table `epithets/epithets`, 107 rows** (Master of a skill is 21 of them, one a skill).
 
 | Field | What |
 |---|---|
-| `Id`, `WorkingName` | "By a Hair"; the achievement's title |
-| `For` | mercs, thralls or both |
-| `Once` | yes, or several people |
-| `Deed` | the text the player reads, and "what is also true" for the AI |
-| `When` | a **condition** in the shared language: over the person (Units' words), a deed (Core's `Told` with the fields of `QuestEnded` or `CheckDone`), what they hold (Relics' `EffectHelpsHolder`), or a count in `Deeds` |
-| `Moment` | yes: tested when the fact comes; no: tested at the check |
-| `NameBy` | which list of written names: by skill (the first 18), or not (all others) |
-| `Group` | the achievements' page: Quests 16, Skills 28, Against their nature 18, Backgrounds 38, Life at the fort 6 |
+| `Order` | of the list; also the order in which they are looked at |
+| `Group` | the achievements' page (E-0736): Quests 16, Skills 28, Against their nature 18, Backgrounds 38, Life at the fort 7 (Already Friends came after that page) |
+| `When` | conditions, said of A, who did it |
+| `OnlyFor` | mercs or thralls; none: both |
+| `IsForSeveral` | else once in a game |
+| `NamedBy` | what its written names go by: nothing, what they do best, what they do best besides fighting (Frying Pan, the Brains), how they fight (One Good Arm), the skill with the most stars (Late Bloomer), the one furthest beyond its stars (Never Good at It), its own skill (Master) |
+| `NamesOf` | the list the names are in, where several share one (Master) |
+| `SumsUpWho` | twenty years: the AI isn't told the deed |
 
-**Written names,** E-0714 `final/`: `mercs.json` 433,440 and `thralls.json` 85,312 (the first 18 deeds, by gender, skill or fighting style, archetype or disposition), `mercs-once.json` 42,840 and `thralls-once.json` 8,060 (the 68 others, by gender, archetype or disposition). Two names for each case. Half a million texts: *(Claude's)* read from the file when one is needed, never held open.
+**Words:** `name` (the achievement's title), `deed` (what the player reads), `also-true` (for the AI).
 
-**Whole** since 31 December 2026: all 165 archetypes and all 31 dispositions, Protector, Snitch and Still in charge too; "Captured noble" is out. Broken will and the two gagged ones are out of the files too (point 4044).
+**Written names,** E-0714: 570,000 texts, two for each case, 16 MB in `content/big/en/epithets/` with a file for each of the 165 archetypes and 31 dispositions. They are read from the disk when one is needed, never held open. The check finds every missing one.
 
-**What each deed needs,** so that the conditions have all the words (the deeds in full: epithets.md):
+- **Combat skills go by the way of fighting** (29 styles), all others by the skill. Whoever's best combat skill isn't the one of their attack gets the first style of that skill *(Claude's)*.
+- *(Claude's)* The same text stands in two lists now and then. Two people who earn the same deed with the same craft meet it in fewer than 5 of 100 cases, two others in about 1 of 10,000: left so.
 
-| Words of the condition | Epithets |
+**The conditions.** About a quest (true from its end until the next board):
+
+| Condition | Epithets |
 |---|---|
-| **The Nightmare boss's last blow is theirs,** and of a quest's record: enemies each one struck down, the boss's health before the blow, their HP left, who still stood, wounds from before the quest, battle items brought, their skill or fighting style | the Whole Army, By a Hair, Thunderclap, Frying Pan, One Good Arm, Not the Face, Forgot the Bag, Patchwork, the Hard Way |
-| the same, with a background and the kind of enemy | the 38 backgrounds |
-| **Who fell, and in which order; poison's last tick** | Last Word, Nowhere to Run, Started Badly, Could Have Run, Wouldn't Hurt a Fly |
-| **The quest won, and something about the squad** | First Day, Only Looked at the Monster |
-| **A skill check:** skill, chance, passed, difficulty, prize's rarity; how many of theirs passed or failed in this quest | Against the Odds, Lucky Boot, the Brains, Butterfingers, and ten of the kind "a quiet person passed a Negotiation check": the Big Speech, Had a Thought, Raised Their Voice, Steady Hands, Even the Dog Likes Them, Trusted the Science, Sang From the Heart, Picked the Lock, Follow Me I’m Honest, Took a Step Back |
-| **A wound:** place, stars, healed since the last quest | Same Leg Again |
-| **Skills as they stand:** level, stars, natural cap | Never Good at It, Late Bloomer, Master of a skill (21), the Genius, Jack of All Trades, Nothing Left to Learn, the Wrong Talent, All Theory, Too Much Talent |
-| **Counts** | the Rental 50 loans, For Rent 20, Never Sat Down 16 weeks in a row, Just One More 10 items |
-| **What they hold** | Made for Them |
-| **Time** | twenty years: 20 × 16 = 320 weeks |
-| **Something they did to somebody** | Count to Ten, Already Friends |
-| **Epithets** | the Show-Off: three others; the Genius: has a Master's |
+| `StruckDownBoss` (HP it had, by poison, while down, fighting with) | Thunderclap, Frying Pan, Last Word, One Good Arm, Not the Face, Forgot the Bag, Patchwork, the Hard Way, the 38 backgrounds (with `HasBackground`, `QuestWasAgainst`) |
+| `StruckDownAll` (the boss's fight, or all) | the Whole Army, Wouldn't Hurt a Fly |
+| `StoodAtTheEnd` (of the boss's fight, HP at most, alone, before any foe fell) | By a Hair, Nowhere to Run, Started Badly, Could Have Run |
+| `LeftHurt` (stars, place, how many) | One Good Arm, Not the Face, Patchwork |
+| `HurtThereAgain` | Same Leg Again |
+| `TriedChecks` (passed, skill, chance, prize, how many) | the Brains, Against the Odds, Lucky Boot, Butterfingers, the ten "a quiet person passed a Negotiation check" |
+| `NoBattleItem` (at all, or against this boss's mods: frenzied, herculean, ironclad, undying) | Forgot the Bag, the Hard Way |
+| `AllBeside` (what is true of everybody else) | Only Looked at the Monster, Could Have Run |
+
+About the person: `SkillsAtLevel`, `SkillsWithStars`, `WentBeyondTalent`, `LearnedAll`, `OutdidTalent`, `CameWithAtMost`, `ServedFor`, `DidOften`, `HasEpithets`, and Relics' `RelicSuits` (Made for Them).
 
 ## 10. Rules and tests
 
@@ -149,12 +152,14 @@ None. Epithets give no bonus; the Guild Hall reads the count.
 
 **Several.** *Test:* Ann reaches Smithing 21 in week 90: name, event (she is the first). Bob does in week 120: name, small news, no event; the Guild Hall counts it once.
 
+**Tests:** `Epithets.Tests`: each of the 107 is earned by its deed, and not by a little less (`ByTheirQuestsTests`, `ByWhoTheyAreTests`); once and several, names, picking, retiring and coming back, the AI's name (`EarningTests`).
+
 **The name** (3281, 3304, 3622)
 
 - AI on: the AI writes it from the deed and the person; one of the two written ones stands there until it comes. *(Claude's: that is how every Ask works.)*
 - AI off: one of the two written ones, by the dice.
 - **The list is by first archetype, for a thrall by disposition,** as they are now (Units); it goes on for any new one, so a new archetype or disposition brings its names.
-- **No two people in the company wear the same name.** One already worn is skipped. *(Claude's)* Both worn already: the working name is taken.
+- **No two people in the company wear the same name.** One already worn is skipped. *(Claude's)* Both worn already: the title in the list is taken, which is nobody's written name; only twenty years takes a written one twice, as its title speaks of years.
 - One to four plain words, said between the first and the last name: Ann "the Rental" Baker.
 - A merc's and a thrall's names never come from each other's list.
 - **Twenty years:** the name sums up who they are. It never speaks of age, time or long service, and the AI isn't told of the years (3281).

@@ -8,7 +8,8 @@ public enum KilledBy { Blow, Poison, StrikingBack, Bomb }
 
 /// <param name="Unit">Who struck it.</param>
 /// <param name="Hp">What the foe had before it.</param>
-public sealed record LastBlow(Id<Unit> Unit, KilledBy How, Amount Hp);
+/// <param name="MaxHp">What the foe had at first.</param>
+public sealed record LastBlow(Id<Unit> Unit, KilledBy How, Amount Hp, Amount MaxHp);
 
 /// <summary>What the battle item somebody took along did in a fight.</summary>
 public enum ItemWas
@@ -28,6 +29,8 @@ public sealed record InFight(Id<Unit> Unit, Key<Skill> Class, bool IsImprovised,
     /// <summary>They were down when it ended; the first who fell has 1.</summary>
     public int? Fell { get; init; }
     public KilledBy? FellBy { get; init; }
+    /// <summary>So many foes had been struck down when they fell.</summary>
+    public int? FoesDownThen { get; init; }
     public Amount Dealt { get; init; }
     public Amount Taken { get; init; }
     public ItemWas Item { get; init; }
@@ -76,6 +79,7 @@ public sealed record FightSummary(int Room, Outcome Outcome, Time Length, Seq<In
             {
                 Fell = fell < 0 ? null : fell + 1,
                 FellBy = fell < 0 ? null : falls.Last(fall => fall.Who == who).How,
+                FoesDownThen = fell < 0 ? null : falls.Take(falls.FindLastIndex(fall => fall.Who == who)).Count(fall => fall.Who.Side == Side.Foes),
                 Dealt = came.Dealt,
                 Taken = came.Taken,
                 Item = came.IsItemSpent && !one.Item.IsItemSpent ? ItemWas.UsedUp : users.Contains(one.Index) ? ItemWas.Used : ItemWas.Idle,
@@ -83,10 +87,13 @@ public sealed record FightSummary(int Room, Outcome Outcome, Time Length, Seq<In
         }).ToSeq())
         { OnBoss = record.IsWon ? OnBossOf() : null, WasLong = record.Blows.Any(blow => blow is ClockStarted) };
 
+        // With what a mod or the quest adds.
+        Amount MaxHpOf(Who who) => record.Blows.OfType<Began>().Single().All.Single(one => one.Who == who).MaxHp;
+
         LastBlow? OnBossOf()
         {
             int boss = bout.Foes.Index().Where(foe => foe.Item.Rank == Rank.Boss).Select(foe => foe.Index).DefaultIfEmpty(-1).First();
-            return falls.FindLastIndex(fall => fall.Who == new Who(Side.Foes, boss)) is >= 0 and var last && falls[last] is { By.Side: Side.Squad } fall ? new(bout.Squad[fall.By.Number].Unit, fall.How, fall.Hp) : null;
+            return falls.FindLastIndex(fall => fall.Who == new Who(Side.Foes, boss)) is >= 0 and var last && falls[last] is { By.Side: Side.Squad } fall ? new(bout.Squad[fall.By.Number].Unit, fall.How, fall.Hp, MaxHpOf(fall.Who)) : null;
         }
     }
 

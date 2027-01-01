@@ -97,7 +97,7 @@ None.
 | 28 | `LanesFill`: each faction's gifts fill up and arrive | Factions | **yes** (what is in a gift) | no | After 26, as the favour left decides how fast. After 27: what arrives today doesn't spoil today |
 | 29 | `RelationsMove`: wars and pacts end, come due, begin to brew | Factions | **yes** | no | Before next week's quests and requests, which follow from them |
 | 30 | `LooksAtThem`: new steps of favour, debts | Factions | no | no | After all that moves favour; what is new goes into the events' queue before 38 looks at it |
-| 31 | `Check`: epithets, everybody at once | Epithets | **yes** (which written name) | no | Once a week, at its end (3731): after everything that can earn one |
+| 31 | `Look`: epithets, everybody at once | Epithets | **yes** (which written name) | no | Once a week, at its end (3731): after everything that can earn one |
 | 32 | `SideQuestsLapse`: side quests whose last week this was go | Trade | no | **yes** | Still the old week; their places are free for 42 |
 | 33 | `CloseWeek`: the report, the year's counts | Records | **yes** (who speaks) | no | Last: it tells all of the above. A step of its own though Records mostly listens: only now is the week whole |
 

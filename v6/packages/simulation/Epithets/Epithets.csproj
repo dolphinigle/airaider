@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="../Asks/Asks.csproj" />
+    <ProjectReference Include="../Core/Core.csproj" />
+    <ProjectReference Include="../Calendar/Calendar.csproj" />
+    <ProjectReference Include="../Units/Units.csproj" />
+    <ProjectReference Include="../Items/Items.csproj" />
+    <ProjectReference Include="../Finds/Finds.csproj" />
+    <ProjectReference Include="../Fight/Fight.csproj" />
+    <ProjectReference Include="../Captives/Captives.csproj" />
+    <ProjectReference Include="../Quests/Quests.csproj" />
+    <ProjectReference Include="../Trade/Trade.csproj" />
+  </ItemGroup>
+</Project>

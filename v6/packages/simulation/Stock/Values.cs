@@ -8,12 +8,18 @@ public sealed record Shortage(Holding What, Amount Needed, Amount Free);
 /// <summary>What the fort has, what of it is free, and what became of it.</summary>
 public static class Amounts
 {
-    private static readonly Derived<Holding, Amount> InUseNow = new("in use", (reading, what) => Total(
-        from row in reading.Of(StockState.SetAside.Table).Values
-        where row.Kind == SetAsideKind.InUse
-        from price in row.What
-        where price.What == what
-        select price.HowMuch));
+    // Asked for every good, a hundred rows each time.
+    private static readonly Derived<Holding, Amount> InUseNow = new("in use", (reading, what) =>
+    {
+        Amount sum = Amount.Zero;
+        foreach ((_, SetAside row) in reading.Of(StockState.SetAside.Table))
+        {
+            if (row.Kind != SetAsideKind.InUse) continue;
+            foreach (Price price in row.What)
+                if (price.What == what) sum += price.HowMuch;
+        }
+        return sum;
+    });
 
     /// <summary>All of which there is something, or was last week.</summary>
     public static Seq<Holding> Everything(this Reading reading) => reading.Of(StockState.Held.Table).Keys.Union(reading.Of(StockState.LastWeek.Table).Keys).Order().ToSeq();
@@ -61,6 +67,4 @@ public static class Amounts
         Amount pace = last.Used > Amount.Zero ? last.Used : last.Made;
         return pace > Amount.Zero && reading.Held(Holdings.Of(good)) >= pace * reading.The<StockNumbers>().PileWeeks;
     }
-
-    private static Amount Total(IEnumerable<Amount> amounts) => amounts.Aggregate(Amount.Zero, (sum, one) => sum + one);
 }

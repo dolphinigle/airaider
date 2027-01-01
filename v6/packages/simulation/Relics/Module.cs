@@ -28,6 +28,7 @@ public sealed class RelicsModule : Module
         to.Part(RelicState.Combinator.Part);
         to.Stat(RelicStrength);
         to.GivesTo<OneUnit>(Giving.Gives);
+        to.Condition<RelicSuits>(Giving.Suits);
         to.Condition<HoldsThing>((reading, asked, cast) => reading.RelicOf(cast.Who(asked.Who)) is { } relic && reading.Def(relic.Thing).Tag == asked.Tag);
         to.Fact<RelicGained>();
         to.Fact<RelicGiven>();

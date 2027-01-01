@@ -59,17 +59,26 @@ public static class Standings
     /// <summary>What a further room of it takes. Nothing, when it is a building of one room.</summary>
     internal static UpgradeKind? FurtherRooms(this Reading reading, Key<BuildingKind> building) => reading.UpgradesFor(building).FirstOrDefault(upgrade => upgrade.Group == UpgradeGroup.Room);
 
-    internal static IEnumerable<Bonus> Given(Reading reading, Stat stat) => reading.Buildings().SelectMany(building =>
+    internal static IEnumerable<Bonus> Given(Reading reading, Stat stat) => reading.Buildings().SelectMany(building => GivenBy(reading, stat, building)).Where(bonus => bonus.Share != Share.None || bonus.Plus != 0);
+
+    private static List<Bonus> GivenBy(Reading reading, Stat stat, Building building)
     {
+        List<Bonus> all = [];
         BuildingKind kind = reading.Def(building.Kind);
-        Line why = Line.Of("fort/at-tier", ("building", reading.BuildingName(building.Kind)), ("tier", Amount.Of(building.Tier)));
-        InBuilding here = new(building.Kind);
-        return reading.Give(stat, kind.EachTier, why, here, Cast.Nobody, Share.All * (building.Tier - 1))
-            .Concat(reading.Give(stat, OfGoldLevel(reading, kind), Line.Of("fort/gold-levels", ("name", Line.Of($"fort/buildings/{building.Kind}/gold-level")), ("level", Amount.Of(building.GoldLevels))), here, Cast.Nobody, Share.All * building.GoldLevels))
-            .Concat(reading.Working(building.Kind).SelectMany(upgrade => reading.Give(stat, reading.Def(upgrade.Kind).Bonuses, Line.Of("fort/upgrade", ("upgrade", reading.UpgradeName(upgrade.Kind))), here, Cast.Nobody, Share.All * upgrade.Copies)))
-            .Concat(kind.FromTiers.Where(from => from.Tier <= building.Tier).SelectMany(from => reading.Give(stat, from.Bonuses, why, here, Cast.Nobody, Share.All)))
-            .Where(bonus => bonus.Share != Share.None || bonus.Plus != 0);
-    });
+        if (kind.EachTier.Raise(stat))
+        {
+            Add(kind.EachTier, AtTier(), Share.All * (building.Tier - 1));
+            Add(OfGoldLevel(reading, kind), Line.Of("fort/gold-levels", ("name", Line.Of($"fort/buildings/{building.Kind}/gold-level")), ("level", Amount.Of(building.GoldLevels))), Share.All * building.GoldLevels);
+        }
+        foreach (Upgrade upgrade in reading.Working(building.Kind))
+            if (reading.Def(upgrade.Kind).Bonuses is var rows && rows.Raise(stat)) Add(rows, Line.Of("fort/upgrade", ("upgrade", reading.UpgradeName(upgrade.Kind))), Share.All * upgrade.Copies);
+        foreach (FromTier from in kind.FromTiers)
+            if (from.Tier <= building.Tier && from.Bonuses.Raise(stat)) Add(from.Bonuses, AtTier(), Share.All);
+        return all;
+
+        void Add(Seq<BonusRow> rows, Line why, Share size) => all.AddRange(reading.Give(stat, rows, why, new InBuilding(building.Kind), Cast.Nobody, size));
+        Line AtTier() => Line.Of("fort/at-tier", ("building", reading.BuildingName(building.Kind)), ("tier", Amount.Of(building.Tier)));
+    }
 
     /// <summary>It raises what a tier raises.</summary>
     private static Seq<BonusRow> OfGoldLevel(Reading reading, BuildingKind kind) =>

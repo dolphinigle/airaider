@@ -189,7 +189,8 @@ Fight tells none: Quests tells `FightEnded` with its record. The playback of the
 | Finds | `Opened`, `ChestOpened`, `RareFound`, `UnitHired`, `UnitCaptured` | Records |
 | Finds | `FindCame`, `FirstFind`, `UnitTurnedAway`, `LootGiven` | the screens only |
 | Finds | `UnitTiredOfWaiting` | Records |
-| Quests | `QuestEnded`, `CheckDone` | Epithets, Records |
+| Quests | `QuestEnded` | Epithets, Records |
+| Quests | `CheckDone` | Records |
 | Quests | `FightEnded` | Prestige, Records |
 | Quests | `CurioMet` | Prestige |
 | Quests | `QuestWon` | Factions, Prestige |
@@ -327,7 +328,7 @@ A squad's friend, rival, leader and odd-quest factors are no `Stat`: Quests hand
 | Vacation | `OnVacation` | Events |
 | Retirement | `SomebodyRetired`, `RetiredLivesIn` | Events |
 | Relics | `HoldsThing` | nobody today |
-| Relics | `EffectHelpsHolder` | Epithets |
+| Relics | `RelicSuits` | Epithets |
 | Needs | `SpiritsAreLow` | Events |
 | Needs | `NeedWasMet`, `NeedWasMissed` | Events |
 | Needs | `NeedIsServed` | Records |
@@ -356,6 +357,8 @@ A squad's friend, rival, leader and odd-quest factors are no `Stat`: Quests hand
 | Factions | `SendsFirstEnvoy` | Events |
 | Epithets | `HasEpithet` | Events |
 | Epithets | `FirstKillJustNow` | Events |
+| Epithets | `HasEpithets`, `DidOften`, `ServedFor`, `CameWithAtMost`, `SkillsAtLevel`, `SkillsWithStars`, `WentBeyondTalent`, `LearnedAll`, `OutdidTalent` | Epithets, goals, Events |
+| Epithets | `StruckDownBoss`, `StruckDownAll`, `StoodAtTheEnd`, `LeftHurt`, `HurtThereAgain`, `TriedChecks`, `NoBattleItem`, `AllBeside` | Epithets, goals |
 | Prestige | `TierAtLeast` | Events, Records |
 | Prestige | `OwnBonusAtLeast` | Records |
 | Events | `BuildingJustOpened` | Events |
@@ -400,7 +403,7 @@ Why each stands where it stands: [Week.md](Week.md) part 8. The forecast runs th
 | 28 | `LanesFill` | Factions | yes | no |
 | 29 | `RelationsMove` | Factions | yes | no |
 | 30 | `LooksAtThem` | Factions | no | no |
-| 31 | `Check` | Epithets | yes | no |
+| 31 | `Look` | Epithets | yes | no |
 | 32 | `SideQuestsLapse` | Trade | no | yes |
 | 33 | `CloseWeek` | Records | yes | no |
 | 34 | `RunningOver` | Events | no | no |

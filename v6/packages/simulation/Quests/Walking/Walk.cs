@@ -6,8 +6,8 @@ using Misfits.Units;
 namespace Misfits.Quests;
 
 /// <summary>One of the squad on the way.</summary>
-/// <param name="Wounds">How many they had as they left.</param>
-public sealed record Walker(Id<Unit> Unit, Key<BattleItem>? Item, Amount Hp, int Wounds)
+/// <param name="Wounds">Those they had as they left.</param>
+public sealed record Walker(Id<Unit> Unit, Key<BattleItem>? Item, Amount Hp, Seq<Injury> Wounds)
 {
     /// <summary>What works once a quest has worked.</summary>
     public bool IsItemSpent { get; init; }
