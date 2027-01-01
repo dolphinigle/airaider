@@ -2,12 +2,12 @@
 id: E-0795
 title: How tall every enemy stands: a height in centimetres for each of the 4,608, by what it is
 date: 2027-01-01
-status: planned           # planned | running | done | abandoned
-type: sim                 # sim | playtest | lab | judge | research
-question: The one question this answers, ending in a question mark?
-verdict:                  # one line, filled in when done: the answer
-decisions: []             # decisions it led to or proposed, e.g. [D-0005]
-commit:                   # the commit or tag of the code it ran on, if any
+status: running
+type: lab
+question: What height should each of the 4,608 enemies have beside a merc of 180 cm?
+verdict:
+decisions: [D-1103]
+commit:
 ---
 
 ## Question
