@@ -26,7 +26,8 @@ How famous the company is, counted anew every week from the work in its Prestige
 
 | Call | Does | Who asks |
 |---|---|---|
-| `GiveTierReward(tier)` | pays the rung that waited for its event; `TiersWaiting` lists them | Events (until it is built, `NotBuiltYet` pays them as the week turns) |
+| `GiveTierReward(tier)` | pays the rung that waited for its event; `TiersWaiting` lists them | Events, with the news of the new tier |
+| `BestTier`, `PrestigeAtHome` | the highest tier ever reached; what would be held with everybody at home | Events: what comes at random, when raiders come |
 | the step `Count` | rule 1, 2 and the shortfall, in one step | Week |
 
 **When the Gate is built or raised it is counted at once** (own ear for `BuildingBuilt` and `TierRaised`): its Prestige is there by standing. So the start of a game has its 10 by itself. What a Prestige building earns comes with the next week's work, so building one changes nothing yet. **Only the week's own count touches the grace pool,** once a week (612; v5 `recountPrestige`, `week`).

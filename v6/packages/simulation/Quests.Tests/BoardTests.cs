@@ -143,6 +143,34 @@ public sealed class BoardTests
         Assert.Equal(chest, game.Now.Quest(extra)!.Rooms.OfType<PrizeRoom>().Single().Prize);
     }
 
+    /// <summary>A sure prize is there besides all that is thrown.</summary>
+    [Fact]
+    public void ARewardCanComeOnTop()
+    {
+        TestGame game = Company.New(), plain = game.Copy();
+        Loot chest = new CoveredLoot(new(FindKind.Chest, Star.Of(3)) { Worth = Amount.Of(5) }, new("rare"));
+        game.Do(change => change.AddCard(new(Origin.Outside, 1) { Besides = [chest] }));
+        plain.Do(change => change.AddCard(new(Origin.Outside, 1)));
+        Assert.Equal(Won(plain).Count + 1, Won(game).Count);
+        Assert.Contains(chest, Won(game));
+
+        static List<Loot> Won(TestGame of) => [.. of.Now.Board()[^1].Rooms.SelectMany(room => room switch { TreasureRoom treasure => treasure.Loot, PrizeRoom prize => [prize.Prize], _ => Seq<Loot>.Empty })];
+    }
+
+    /// <summary>It can be gone to until its last week is over, and whoever waited for it hears of it in that week.</summary>
+    [Fact]
+    public void WhatNobodyWentOnGoesWhenItsLastWeekIsOver()
+    {
+        TestGame game = Company.New();
+        Id<Quest> raid = default;
+        game.Do(change => raid = change.AddCard(new(Origin.AtHome, 2)));
+        Assert.Empty(game.Do(QuestsModule.OldCardsGo).OfType<QuestGone>());
+        game.NextWeek();
+        Quest quest = game.Now.Quest(raid)!;
+        Assert.Equal(new QuestGone(quest, Ending.LeftUndone), Assert.Single(game.Do(QuestsModule.OldCardsGo).OfType<QuestGone>()));
+        Assert.Null(game.Now.Quest(raid));
+    }
+
     [Fact]
     public void AnEventBringsARaid()
     {

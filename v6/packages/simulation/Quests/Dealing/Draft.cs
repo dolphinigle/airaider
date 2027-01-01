@@ -16,8 +16,9 @@ internal sealed class Draft(Dice dice, Origin origin, Key<Difficulty> difficulty
     public int LastWeek { get; } = lastWeek;
     /// <summary>The number of its wish.</summary>
     public int? Number { get; init; }
-    public Line? Says { get; init; }
-    public Seq<Finds.Loot>? Loot { get; init; }
+    public Line? Says { get; set; }
+    public Seq<Finds.Loot>? Loot { get; set; }
+    public Seq<Finds.Loot> Besides { get; set; } = [];
 
     public Place Place { get; set; } = null!;
     public Key<Weather> Weather { get; set; }

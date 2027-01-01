@@ -49,12 +49,14 @@ Picking the fort's place belongs to NewGame; it asks `CantSettle` (in a city, at
 | `GiveFirst(faction, what, gender)` | hands out the reward that waits, or says that they may raid us, or makes sure of their quest. The event's man or woman is who comes | Events |
 | `BeginRelation(id)`, `EndRelation(id)` | the war starts; is over, and its row goes | Events |
 | `AllQuestsFrom(faction)` | every new card of the next board comes from them (rule 17a) | Events |
+| `FactionOf(country)` | whose country it is | Events |
+| `MayCollect(faction)`, `WishOfCollectors(faction)` | a debt that brings collectors, once they may raid us; who they are, as a wish for their quest | Events |
 | `LootOf(faction, isDeal)`, `LeansOf`, `TasteOf` | what they like to give, and who comes from them: for Finds' `Pull` | own gifts, Trade |
 | `EnvoyWords.GreetingsOf(faction)` | the lines its envoy may greet us with today (rule 21a) | the screen |
 
 **Effects** for the shared language: `AddFavour`, `GiveFirst`, `AllQuestsFrom`. Which war begins no row can know, so Events calls that itself.
 
-**Conditions:** `LandIs` (the fort's land kind), `CountryIs` (whose country it stands in), `LikesUs` (a faction and a step: below 0 just that step, else that one and all above), `SomebodyLikesUs` (any faction, so much or more), `FactionsAreAtOdds` (a conflict runs), `MayCollect` (a debt that brings collectors), `InRelation` (a faction, which kind), `ToldOfRelation` (what was told is of a war or pact of this kind with all of these in it), `SendsFirstEnvoy` (the faction of the people that most mercs are of).
+**Conditions:** `LandIs` (the fort's land kind), `CountryIs` (whose country it stands in), `LikesUs` (a faction and a step: below 0 just that step, else that one and all above), `SomebodyLikesUs` (any faction, so much or more), `FactionsAreAtOdds` (a conflict runs), `InRelation` (a faction, which kind), `ToldOfRelation` (what was told is of a war or pact of this kind with all of these in it), `SendsFirstEnvoy` (the faction of the people that most mercs are of).
 
 ## 5. Facts
 

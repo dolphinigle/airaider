@@ -11,17 +11,12 @@ import os
 import re
 import sys
 
-from rows import CONTENT, HERE, experiment, key, star, stop
+from rows import CONTENT, HERE, content_rows, experiment, key, star, stop
 
 FINAL = experiment('E-0553') / 'table' / 'final'
 ROMANCE = json.loads((experiment('E-0767') / 'roles.json').read_text())
 NAMES = json.loads((HERE / 'names' / 'events.json').read_text())
 read_lines = lambda name: [json.loads(line) for line in (FINAL / name).read_text().splitlines()]
-
-
-def content_rows(path):
-    text = (CONTENT / path).read_text()
-    return [json.loads(line) for line in text.splitlines()] if path.endswith('.jsonl') else json.loads(text)
 
 
 squashed = lambda name: re.sub(r'[^a-z0-9]', '', name.lower())
@@ -103,6 +98,7 @@ def condition(word):
         case 'disposition': return one('HasDisposition', who=who, disposition=disposition(what))
         case 'people': return one('IsOfPeople', who=who, people=people(what))
         case 'job': return one('WorksIn', who=who, building=building(what))
+        case 'life' if what == 'escaped': return [{'Told': {'fact': 'UnitRanAway', 'unit': who}}], []
         case 'life': return [], [life(who, what)]
         case 'epithet': return epithet(who, what)
         case 'bond': return one('AreTied', a='A', b='B', **{'as': NAMES['bonds'][what]})
@@ -132,12 +128,12 @@ def condition(word):
         case 'land': return one('LandIs', kind=land(what))
         case 'region': return one('CountryIs', country=faction(word['f']))
         case 'favour': return one('LikesUs', faction=faction(word['f']), step=NAMES['favour'][what])
-        case 'debt': return one('MayCollect', faction=faction(word['f']))
+        case 'debt': return [{'Told': {'fact': 'CollectorsCame', 'of': faction(word['f'])}}], []
         case 'relation': return one('InRelation', faction=faction(word['f']), kind=relation(what))
         case 'brewing': return [{'Told': {'fact': 'RelationBrews'}}, {'ToldOfRelation': {'kind': relation(what), 'with': [faction(word['f']), faction(word['g'])]}}], []
         case 'famous': return one('TierAtLeast', tier='famous')
-        case 'raid_coming': return one('RaidIsComing', by=enemy(what))
-        case 'raid_lost': return one('RaidWasLost', by=enemy(what))
+        case 'raid_coming': return [{'Told': {'fact': 'RaidCame', 'by': enemy(what)}}], []
+        case 'raid_lost': return [{'Told': {'fact': 'FortFell', 'by': enemy(what)}}], []
         case 'vacation': return one('OnVacation', who=who)
         case 'retired': return one('RetiredLivesIn', home=home(word['home'])) if 'home' in word else one('SomebodyRetired')
         case 'any_of': return [], [{'AnyOf': {'these': [condition({**inner, 'u': who})[1][0] for inner in word['of']]}}]
@@ -191,7 +187,8 @@ def outcome(word, row):
             if word.get('star', row['star']) != row['star']:
                 stop(f'{row["id"]} brings something of other stars')
             return one('BringsFind', kind='chest' if kind == 'lootbox' else kind, people=people(word['people']) if 'people' in word else None, **{'from': faction(word['f']) if 'f' in word else None})
-        case 'skill_item': return one('BringsItem', kind='raise-skill', skill=skill(word['skill']) if 'skill' in word else None)
+        # All their texts speak of a book, or of what is written in one.
+        case 'skill_item': return one('BringsItem', kind='book-of-skill', skill=skill(word['skill']) if 'skill' in word else None)
         case 'potion': return one('BringsItem', kind='healing-potion')
         case 'favour':
             named = word['f'] not in NAMES['any faction']

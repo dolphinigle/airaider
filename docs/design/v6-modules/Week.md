@@ -88,35 +88,34 @@ None.
 | 19 | `QuestLearned`: what the squad learned | Quests | no | no | the same. A step of its own, since it hangs on the quest |
 | 20 | `LessonsEnd`: finished lessons end; both go back to their jobs | Training | no | **yes** | After 18, which finished them |
 | 21 | `LoansPaid`: the loans end, the fee and what was learned there | Trade | no | **yes** | v5's place, after the wages |
-| 22 | `ThreatsSettled`: raids, debt collectors and runaways whose time is over, or that were met and lost; a runaway not caught is gone | Events | no | no | Hangs on the quest. The raid's harm comes next week as its event (3433) |
-| 23 | `LeaversGo`: whoever was dismissed, let go or retires leaves | Units | no | **yes** | They keep bed, job and relic until End week (2197). *Claude's:* so they work this last week, eat and draw their wage, and only then go. Nobody gains by dismissing early or late |
-| 24 | `ComeBack`: the retired merc who was called back is one of us again, in the bed held for them; who retired and who came back is noted for the paper; has somebody left who was to say something about it, another speaks | Retirement | only for that | no | After 23, so that both stand in one place for 38. After needs and wages: they live here from the next week on (4157) |
-| 25 | `WaitingLeave`: recruits and captives nobody took in for three weeks go | Finds | no | **yes** | v5 `metWeekEnd`, `P.roster.metWeeks` |
-| 26 | `FavourFades` | Factions | no | **yes** | Just before the other spoiling, which closes the book of the week. After 10, which pays favour |
-| 27 | `GoodsSpoil`: goods and gold, then the book is closed | Stock | no | **yes** | On what the week left over; so everything the week needs is taken before |
-| 28 | `LanesFill`: each faction's gifts fill up and arrive | Factions | **yes** (what is in a gift) | no | After 26, as the favour left decides how fast. After 27: what arrives today doesn't spoil today |
-| 29 | `RelationsMove`: wars and pacts end, come due, begin to brew | Factions | **yes** | no | Before next week's quests and requests, which follow from them |
-| 30 | `LooksAtThem`: new steps of favour, debts | Factions | no | no | After all that moves favour; what is new goes into the events' queue before 38 looks at it |
-| 31 | `Look`: epithets, everybody at once | Epithets | **yes** (which written name) | no | Once a week, at its end (3731): after everything that can earn one |
-| 32 | `SideQuestsLapse`: side quests whose last week this was go | Trade | no | **yes** | Still the old week; their places are free for 42 |
+| 22 | `LeaversGo`: whoever was dismissed, let go or retires leaves | Units | no | **yes** | They keep bed, job and relic until End week (2197). *Claude's:* so they work this last week, eat and draw their wage, and only then go. Nobody gains by dismissing early or late |
+| 23 | `ComeBack`: the retired merc who was called back is one of us again, in the bed held for them; who retired and who came back is noted for the paper; has somebody left who was to say something about it, another speaks | Retirement | only for that | no | After 22, so that both stand in one place for 37. After needs and wages: they live here from the next week on (4157) |
+| 24 | `WaitingLeave`: recruits and captives nobody took in for three weeks go | Finds | no | **yes** | v5 `metWeekEnd`, `P.roster.metWeeks` |
+| 25 | `FavourFades` | Factions | no | **yes** | Just before the other spoiling, which closes the book of the week. After 10, which pays favour |
+| 26 | `GoodsSpoil`: goods and gold, then the book is closed | Stock | no | **yes** | On what the week left over; so everything the week needs is taken before |
+| 27 | `LanesFill`: each faction's gifts fill up and arrive | Factions | **yes** (what is in a gift) | no | After 25, as the favour left decides how fast. After 26: what arrives today doesn't spoil today |
+| 28 | `RelationsMove`: wars and pacts end, come due, begin to brew | Factions | **yes** | no | Before next week's quests and requests, which follow from them |
+| 29 | `LooksAtThem`: new steps of favour, debts | Factions | no | no | After all that moves favour; what is new goes into the events' queue before 37 looks at it |
+| 30 | `SideQuestsLapse`: side quests whose last week this was go | Trade | no | **yes** | Still the old week; their places are free for 41 |
+| 31 | `OldCardsGo`: cards nobody went on and whose last week this was leave the board. What a raid, collectors or a runaway leave behind is settled as it goes | Quests (Events hears) | no | no | Before the week is over, so that the raid's harm is next week's news (3433); in the old week, since the card may still be gone to in it. A card the squad went on is settled when the squad is home (5) |
+| 32 | `Look`: epithets, everybody at once | Epithets | **yes** (which written name) | no | Once a week, at its end (3731): after everything that can earn one |
 | 33 | `CloseWeek`: the report, the year's counts | Records | **yes** (who speaks) | no | Last: it tells all of the above. A step of its own though Records mostly listens: only now is the week whole |
 
 ### C. The next one
 
 | # | Step | Module | Dice | Home | Why here |
 |---|---|---|---|---|---|
-| 34 | `RunningOver`: effects of events whose last week this was end. What lies on the quests ends in 40 | Events | no | no | After everything that reads them |
-| 35 | `WeekTurns`: number, season | Calendar | no | no | What follows belongs to the new week |
-| 36 | `EndDuties`: `Duty` rows that are over end | Work | no | no | By the new week's number, so after 35. Before 37: who is back can be chosen again |
-| 37 | `ThreatsComing`: whether raiders, debt collectors or a runaway come | Events | **yes** | no | They are what must happen, and 38 looks at them first |
-| 38 | `EventsCome`: MUST; then who retired or came back; else the first in the queue, else a random one; **what it brings, now** | Events | **yes** | no | Before the board: an event can put a quest there, lay something on the quests for 1 to 4 weeks, or give the whole board to one faction (3433, 3435, 3989). After 14, so a birth due this week can be shown this week |
-| 39 | `WishQuests`: which of the coming quests are a faction's; all of them, if this week's event says so | Factions | **yes** | no | Quests can't ask Factions, so the wishes are laid out before the board is dealt |
-| 40 | `DealBoard`: what lies on the quests and is over goes; ordinary quests are new, with a sure card for each land, country or enemy something lies on; the standing ones stay (Nightmare and raid four weeks, a runaway three) | Quests | **yes** | no | After 38 and 29; its factions' cards come from 39 |
-| 41 | `NewcomersCome`: the recruit building's and the Captive Market's one newcomer each, from **last** week's work | Finds | **yes** | no | v5 `nextWeekQuest`; one a week at most (1499) |
-| 42 | `SideQuestsCome`: each free place in the Contracts Office gets a new side quest | Trade | **yes** | no | v5's place, after the board, as some war work moves from one to the other |
-| 43 | `Print`: the newspaper by the stars of the week's event; in the year's first week the special edition | Records | **yes** (which telling, which engravings) | no | It tells last week's news and this week's event |
-| 44 | `OpenAGoal`: at most one goal opens by itself | Records | no | no | One card a week (3017) |
-| 45 | `CloseOld`: old requests to the AI close | Asks | no | no | Last: whatever makes the next week has asked by now |
+| 34 | `WeekTurns`: number, season | Calendar | no | no | What follows belongs to the new week |
+| 35 | `EndDuties`: `Duty` rows that are over end | Work | no | no | By the new week's number, so after 34. Before 36: who is back can be chosen again |
+| 36 | `ThreatsCome`: whether raiders, debt collectors or a runaway come | Events | **yes** | no | They are what must happen, and 37 looks at them first |
+| 37 | `NewsComes`: what an event did to a number and is over ends; then MUST; then who retired or came back; else the first in the queue, else a random one; **what it brings, now** | Events | **yes** | no | Before the board: an event can put a quest there, lay something on the quests for 1 to 4 weeks, or give the whole board to one faction (3433, 3435, 3989). After 14, so a birth due this week can be shown this week |
+| 38 | `WishQuests`: which of the coming quests are a faction's; all of them, if this week's event says so | Factions | **yes** | no | Quests can't ask Factions, so the wishes are laid out before the board is dealt |
+| 39 | `DealBoard`: what lies on the quests and is over goes; ordinary quests are new, with a sure card for each land, country or enemy something lies on; the standing ones stay (Nightmare and raid four weeks, a runaway three) | Quests | **yes** | no | After 37 and 28; its factions' cards come from 38 |
+| 40 | `NewcomersCome`: the recruit building's and the Captive Market's one newcomer each, from **last** week's work | Finds | **yes** | no | v5 `nextWeekQuest`; one a week at most (1499) |
+| 41 | `SideQuestsCome`: each free place in the Contracts Office gets a new side quest | Trade | **yes** | no | v5's place, after the board, as some war work moves from one to the other |
+| 42 | `Print`: the newspaper by the stars of the week's event; in the year's first week the special edition | Records | **yes** (which telling, which engravings) | no | It tells last week's news and this week's event |
+| 43 | `OpenAGoal`: at most one goal opens by itself | Records | no | no | One card a week (3017) |
+| 44 | `CloseOld`: old requests to the AI close | Asks | no | no | Last: whatever makes the next week has asked by now |
 
 **Rules for the list**
 
@@ -145,19 +144,19 @@ None. The order is code: it is the one thing in the game that is a sequence of c
 
 **Morale limits what is learned in the same week.** Test: a merc's skill waits at level 9 because their Morale only carried 9; this week it rises to 39, which carries level 10 (`P.morale.forLevel`): the skill reaches 10 this week. (`SetSpirits` before `Learn`; v5 "settleSkills".)
 
-**The year's first week.** Weeks of play begin in week 2 of spring (`P.calendar.startAt` 2), a year has 16 (2001). So play week 16 is week 1 of Year 2: (16 + 2 − 2) ÷ 16 = 1 rest 0. Test: in `EventsCome` of the turn from 15 to 16 only a MUST comes, the queue keeps its first, no random event is thrown (3419, 3434).
+**The year's first week.** Weeks of play begin in week 2 of spring (`P.calendar.startAt` 2), a year has 16 (2001). So play week 16 is week 1 of Year 2: (16 + 2 − 2) ÷ 16 = 1 rest 0. Test: in `NewsComes` of the turn from 15 to 16 only a MUST comes, the queue keeps its first, no random event is thrown (3419, 3434).
 
 **Who was dismissed.** Test: dismiss Ann, end the week: her building made what it would have made with her, the wages hold hers, the next week she is gone and her bed is free. Dismiss her, take it back, end the week: nothing happened. (2197)
 
-**One retires, one comes back.** Test: in week 50 Dagg retires and Mira is called back. The end of 50: Dagg works, eats, is paid, goes (23); Mira stands in the roster (24); neither eats twice. Week 51's paper has both, half each; the queue waits (38). (4157, 4214)
+**One retires, one comes back.** Test: in week 50 Dagg retires and Mira is called back. The end of 50: Dagg works, eats, is paid, goes (`LeaversGo`); Mira stands in the roster (`ComeBack`); neither eats twice. Week 51's paper has both, half each; the queue waits. (4157, 4214)
 
-**A child's step and a full queue.** Test: the birth is due in week 44. The end of 43 tells it (`PeopleMeet`, 14), Events puts it in the queue, `EventsCome` (38) of the same press shows it in week 44. Is a raid due in 44, the raid comes and the birth waits: week 45. The first birthday then counts from 45. ([Relations.md](Relations.md) part 10, "One family over the weeks")
+**A child's step and a full queue.** Test: the birth is due in week 44. The end of 43 tells it (`PeopleMeet`), Events puts it in the queue, `NewsComes` of the same press shows it in week 44. Is a raid due in 44, the raid comes and the birth waits: week 45. The first birthday then counts from 45. ([Relations.md](Relations.md) part 10, "One family over the weeks")
 
-**Something lies on the quests for three weeks.** Test: a land in danger is shown in week 30 (38); the boards of 30, 31 and 32 have a card there (40); in the press from 32 to 33 it goes before the board is dealt.
+**Something lies on the quests for three weeks.** Test: a land in danger is shown in week 30 (`NewsComes`); the boards of 30, 31 and 32 have a card there (`DealBoard`); in the press from 32 to 33 it goes before the board is dealt.
 
 **A squad that isn't full.** Test: two of three picked: no `Duty`, both worked at home, the board is new next week.
 
-**A raid nobody met.** A raid's card stands four weeks. Test: it came in week 20; the end of week 23 settles it (`ThreatsSettled`); week 24 shows "the raid hit us", which takes the gold and gives the mood (`EventsCome`). (`P.threats.raidWeeks`; 3433)
+**A raid nobody met.** A raid's card stands four weeks. Test: it came in week 20; the end of week 23 settles it (`OldCardsGo`); week 24 shows "the raid hit us", which takes the gold and gives the mood (`NewsComes`). (`P.threats.raidWeeks`; 3433)
 
 ## 11. Changed from v5
 
@@ -171,7 +170,7 @@ None. The order is code: it is the one thing in the game that is a sequence of c
 | Single "moments" of mercs in the week's end | They are events now | 2308 |
 | A raid waited for a week without another event | It comes; the queue waits | 3433 |
 | HP was filled up twice in the week | Nobody carries HP from fight to fight; a wound is what stays | *Claude's:* Fight holds no state |
-| The Prestige prize was paid while the week ended | It comes with the new tier's event, in `EventsCome` of this week or a later one | 1604, 3435 |
+| The Prestige prize was paid while the week ended | It comes with the new tier's event, in `NewsComes` of this week or a later one | 1604, 3435 |
 
 ## 12. Doesn't fit yet
 

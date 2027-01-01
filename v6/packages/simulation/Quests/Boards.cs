@@ -43,7 +43,8 @@ public static class Boards
         // What stands for weeks doesn't come so.
         Key<Difficulty> difficulty = order.Difficulty ?? now.Defs<Difficulty>().Where(one => now.IsOffered(one.Key) && one.Order <= most && ShapeOf(now, one.Key).Weeks == 1).MaxBy(one => one.Order)!.Key;
         Dice dice = change.Dice("card", now.Week(), now.Of(QuestState.Board.Table).Count);
-        Draft card = Lay(now, dice, order.Origin, difficulty, order.Wish, now.Week() + order.Weeks - 1, says: order.Says, loot: order.Loot);
+        Draft card = Lay(now, dice, order.Origin, difficulty, order.Wish, now.Week() + order.Weeks - 1);
+        (card.Says, card.Loot, card.Besides) = (order.Says, order.Loot, order.Besides);
         PlacingOn(now).Place(card);
         Id<Quest> id = Put(change, card);
         change.Tell(new BoardDealt([new(id, change.Now.Quest(id)!.Budget, null)]));
@@ -68,13 +69,17 @@ public static class Boards
         to.Check<AddCard>((_, add) => add.Weeks < 1 ? ["it stands at least a week."] : []);
     }
 
-    /// <summary>What is over goes, and what comes in its place is dealt.</summary>
+    /// <summary>The week is over, and nobody went there.</summary>
+    internal static void TakeOffTheOld(Change change)
+    {
+        foreach (Quest old in change.Now.Board())
+            if (old.LastWeek <= change.Now.Week()) change.TakeOff(old.Id, Ending.LeftUndone);
+    }
+
     internal static void Deal(Change change)
     {
         int week = change.Now.Week();
         Lying.EndThoseOver(change);
-        foreach (Quest old in change.Now.Board())
-            if (old.LastWeek < week) change.TakeOff(old.Id, Ending.LeftUndone);
         change.NoteReach();
 
         Reading now = change.Now;
@@ -104,11 +109,11 @@ public static class Boards
 
     private static Placing PlacingOn(Reading reading) => new(reading, reading.Board().Where(quest => quest.Origin != Origin.AtHome).Select(quest => quest.Place));
 
-    private static Draft Lay(Reading reading, Dice dice, Origin origin, Key<Difficulty> difficulty, QuestWish wish, int lastWeek, int? number = null, Line? says = null, Seq<Loot>? loot = null)
+    private static Draft Lay(Reading reading, Dice dice, Origin origin, Key<Difficulty> difficulty, QuestWish wish, int lastWeek, int? number = null)
     {
         QuestShape shape = ShapeOf(reading, difficulty);
         int size = shape.SizeAtFirst is { } atFirst && !reading.Of(QuestState.Reach.Part).IsBig ? atFirst : shape.Size;
-        return new(dice, origin, difficulty, shape, wish, size, Math.Max(shape.LeastLevel, reading.WorldLevel()), lastWeek) { Number = number, Says = says, Loot = loot };
+        return new(dice, origin, difficulty, shape, wish, size, Math.Max(shape.LeastLevel, reading.WorldLevel()), lastWeek) { Number = number };
     }
 
     private static Id<Quest> Put(Change change, Draft card)

@@ -3,6 +3,7 @@ using Misfits.Calendar;
 using Misfits.Captives;
 using Misfits.Core;
 using Misfits.Epithets;
+using Misfits.Events;
 using Misfits.Factions;
 using Misfits.Finds;
 using Misfits.Needs;
@@ -68,11 +69,15 @@ internal static class Order
         Hidden(FactionsModule.RelationsMove),
         Hidden(FactionsModule.LooksAtThem),
         Home(TradeModule.SideQuestsLapse),
+        Hidden(QuestsModule.OldCardsGo),
         Hidden(EpithetsModule.Look),
         Hidden(new("the week is over", change => change.Tell(new WeekEnded(change.Now.Week())))),
         // The next one
         Hidden(CalendarModule.WeekTurns),
         Hidden(WorkModule.EndDuties),
+        // Whoever escapes is off their job, and a faction's news is there before it asks for anything.
+        Hidden(EventsModule.ThreatsCome),
+        Hidden(EventsModule.NewsComes),
         Hidden(FactionsModule.WishQuests),
         Hidden(QuestsModule.DealBoard),
         Hidden(TradeModule.SideQuestsCome),

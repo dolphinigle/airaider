@@ -180,6 +180,12 @@ public sealed class Registry
     internal Type? KindNamed(string name) => _kinds.GetValueOrDefault(name);
     internal bool Knows(Type kind) => _kinds.GetValueOrDefault(kind.Name) == kind;
 
+    /// <summary>What these modules have of a language and never added: it would only be missed when a save or a row of content needs it.</summary>
+    internal IEnumerable<Type> Forgotten(IEnumerable<Module> modules) => modules.Select(module => module.GetType().Assembly).Distinct()
+        .SelectMany(assembly => assembly.GetTypes()).Where(type => !type.IsAbstract && IsOfALanguage(type.BaseType) && !Knows(type));
+
+    private bool IsOfALanguage(Type? type) => type is not null && (IsLanguage(type) || IsOfALanguage(type.BaseType));
+
     /// <summary>Content and saves speak of a fact, a command or an effect by the name of its type.</summary>
     private void Kind(Type type)
     {

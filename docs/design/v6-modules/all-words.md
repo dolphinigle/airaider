@@ -212,7 +212,8 @@ Fight tells none: Quests tells `FightEnded` with its record. The playback of the
 | Prestige | `PrestigeShort` | Records |
 | Prestige | `PrestigeCounted`, `ManpowerLimitMoved` | the screens only |
 | Events | `EventCame`, `RaidWarned`, `UnitCaughtAgain` | Records |
-| Events | `EventEffectOver`, `RaidCame`, `DebtCollectorsCame`, `UnitEscaped`, `RaidHit`, `UnitLost` | the screens only |
+| Events | `RaidCame`, `CollectorsCame`, `UnitRanAway`, `FortFell` | Events (its queue) |
+| Events | `EventWoreOff`, `FortPlundered` | the screens only |
 | Records | `StepDone`, `GoalDone` | the session |
 | Records | `GoalOpened`, `PaperPrinted`, `YearOver` | the screens only |
 | Week | `WeekEnded`, `WeekBegan` | the screens only |
@@ -286,10 +287,7 @@ A squad's friend, rival, leader and odd-quest factors are no `Stat`: Quests hand
 | Factions | `GiveFirst` | Events |
 | Factions | `BeginRelation` | Events |
 | Factions | `EndRelation` | Events |
-| Trade | `AddSideQuest` | Events |
-| Events | `BonusForAWhile` | Events |
-| Events | `Escape` | Events |
-| Events | `TakeGoodsOfNeed`, `TakeGoodsOfBuilding` | Events (the big disasters) |
+| Trade | `AddSideQuest` | nobody yet |
 
 | Owner | Condition | Used by |
 |---|---|---|
@@ -360,7 +358,6 @@ A squad's friend, rival, leader and odd-quest factors are no `Stat`: Quests hand
 | Factions | `LandIs` | Events |
 | Factions | `CountryIs` | Events |
 | Factions | `LikesUs` | Events |
-| Factions | `MayCollect` | Events |
 | Factions | `InRelation` | Events |
 | Factions | `ToldOfRelation` | Events |
 | Factions | `SendsFirstEnvoy` | Events |
@@ -370,9 +367,6 @@ A squad's friend, rival, leader and odd-quest factors are no `Stat`: Quests hand
 | Epithets | `StruckDownBoss`, `StruckDownAll`, `StoodAtTheEnd`, `LeftHurt`, `HurtThereAgain`, `TriedChecks`, `NoBattleItem`, `AllBeside` | Epithets, goals |
 | Prestige | `TierAtLeast` | Events, Records |
 | Prestige | `OwnBonusAtLeast` | Records |
-| Events | `RaidIsComing` | Events |
-| Events | `RaidWasLost` | Events |
-| Events | `JustEscaped` | Events |
 
 ## 5. The steps of the week
 
@@ -401,29 +395,28 @@ Why each stands where it stands: [Week.md](Week.md) part 8. The forecast runs th
 | 19 | `QuestLearned` | Quests | no | no |
 | 20 | `LessonsEnd` | Training | no | yes |
 | 21 | `LoansPaid` | Trade | no | yes |
-| 22 | `ThreatsSettled` | Events | no | no |
-| 23 | `LeaversGo` | Units | no | yes |
-| 24 | `ComeBack` | Retirement | only for another speaker | no |
-| 25 | `WaitingLeave` | Finds | no | yes |
-| 26 | `FavourFades` | Factions | no | yes |
-| 27 | `GoodsSpoil` | Stock | no | yes |
-| 28 | `LanesFill` | Factions | yes | no |
-| 29 | `RelationsMove` | Factions | yes | no |
-| 30 | `LooksAtThem` | Factions | no | no |
-| 31 | `Look` | Epithets | yes | no |
-| 32 | `SideQuestsLapse` | Trade | no | yes |
+| 22 | `LeaversGo` | Units | no | yes |
+| 23 | `ComeBack` | Retirement | only for another speaker | no |
+| 24 | `WaitingLeave` | Finds | no | yes |
+| 25 | `FavourFades` | Factions | no | yes |
+| 26 | `GoodsSpoil` | Stock | no | yes |
+| 27 | `LanesFill` | Factions | yes | no |
+| 28 | `RelationsMove` | Factions | yes | no |
+| 29 | `LooksAtThem` | Factions | no | no |
+| 30 | `SideQuestsLapse` | Trade | no | yes |
+| 31 | `OldCardsGo` | Quests | no | no |
+| 32 | `Look` | Epithets | yes | no |
 | 33 | `CloseWeek` | Records | yes | no |
-| 34 | `RunningOver` | Events | no | no |
-| 35 | `WeekTurns` | Calendar | no | no |
-| 36 | `EndDuties` | Work | no | no |
-| 37 | `ThreatsComing` | Events | yes | no |
-| 38 | `EventsCome` | Events | yes | no |
-| 39 | `WishQuests` | Factions | yes | no |
-| 40 | `DealBoard` | Quests | yes | no |
-| 41 | `NewcomersCome` | Finds | yes | no |
-| 42 | `SideQuestsCome` | Trade | yes | no |
-| 43 | `Print` | Records | yes | no |
-| 44 | `OpenAGoal` | Records | no | no |
-| 45 | `CloseOld` | Asks | no | no |
+| 34 | `WeekTurns` | Calendar | no | no |
+| 35 | `EndDuties` | Work | no | no |
+| 36 | `ThreatsCome` | Events | yes | no |
+| 37 | `NewsComes` | Events | yes | no |
+| 38 | `WishQuests` | Factions | yes | no |
+| 39 | `DealBoard` | Quests | yes | no |
+| 40 | `NewcomersCome` | Finds | yes | no |
+| 41 | `SideQuestsCome` | Trade | yes | no |
+| 42 | `Print` | Records | yes | no |
+| 43 | `OpenAGoal` | Records | no | no |
+| 44 | `CloseOld` | Asks | no | no |
 
 Steps 4 and 5 only when a squad left. Step 4 is one step a room, step 6 one a building.

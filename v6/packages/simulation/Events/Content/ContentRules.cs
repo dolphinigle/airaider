@@ -14,9 +14,9 @@ internal static class ContentRules
     private static IEnumerable<string> OfHowItComes(Event row)
     {
         if (row.Comes == Comes.Random && row.Side is null) yield return "a random event is good or bad.";
-        if (row.Comes != Comes.Queued && (row.After.Count > 0 || row.Family is not null)) yield return "only what waits in the queue comes after something.";
-        if (row.Comes == Comes.Queued && row.After.Count == 0 && row.Family is null) yield return "nothing puts it into the queue.";
-        if (row.Comes == Comes.Must && row.When.Count == 0) yield return "nothing says when it must come.";
+        bool isNews = row.After.Count > 0 || row.Family is not null;
+        if (row.Comes == Comes.Random && isNews) yield return "a random event comes after nothing.";
+        if (row.Comes != Comes.Random && !isNews) yield return "nothing says when it comes.";
         if (row.Family is not null && row.When.Count + row.After.Count > 0) yield return "a family's event is found by the two, not by conditions.";
         if (row.Weight is < 1 or > 100 || row.Weight < 100 && row.Comes != Comes.Random) yield return "only a random event has a weight, of 1 to 100.";
     }

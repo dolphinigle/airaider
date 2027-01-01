@@ -51,6 +51,8 @@ public sealed class NeedsModule : Module
         AddFacts(to);
         foreach (Stat<Id<Unit>, Amount> stat in new[] { Morale, Dread, Terror, TraitMood, Wage }) to.Stat(stat);
         to.Stat(Takes);
+        to.Whom<ForNeed>();
+        to.Whom<ForGood>();
         to.Stat(ByDifficulty);
         to.GivesTo<OneUnit>(SpiritsOf.Gives);
         Conditions.Add(to);

@@ -12,6 +12,9 @@ public sealed record Relation(Id<Unit>? Unit, Said Name, Line What, Feeling? Fee
 /// <param name="Colleagues">So many more are here who mean nothing to them.</param>
 public sealed record Relationships(Seq<Relation> All, int Colleagues);
 
+/// <summary>Somebody of a family in a text, also one who never was one of us: by whatever they are called when it is read.</summary>
+public sealed record OnTree(Id<Person> Person) : Said;
+
 /// <summary>What two people are to each other, in a few words: the same wherever it is said.</summary>
 public static class Phrases
 {

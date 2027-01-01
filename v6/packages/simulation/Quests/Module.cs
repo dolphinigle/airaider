@@ -23,6 +23,9 @@ public sealed class QuestsModule : Module
     /// <summary>Once Morale is known: nobody rises above what it carries.</summary>
     public static readonly Step QuestLearned = new("the quest has taught", Walks.Teach);
 
+    /// <summary>Before the week is over, so that whoever waited for it knows.</summary>
+    public static readonly Step OldCardsGo = new("quests nobody went on are gone", Boards.TakeOffTheOld);
+
     /// <summary>In the new week: after whatever wants something of the board.</summary>
     public static readonly Step DealBoard = new("the board is dealt", Boards.Deal, ThrowsDice: true);
 

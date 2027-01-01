@@ -109,6 +109,8 @@ public sealed record CardOrder(Origin Origin, int Weeks)
     public Key<Difficulty>? AtMost { get; init; }
     /// <summary>In place of thrown loot.</summary>
     public Seq<Loot>? Loot { get; init; }
+    /// <summary>Surely, on top of whatever else there is to win.</summary>
+    public Seq<Loot> Besides { get; init; } = [];
     public QuestWish Wish { get; init; } = QuestWish.None;
     public Line? Says { get; init; }
 }

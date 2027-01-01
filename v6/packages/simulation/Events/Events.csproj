@@ -1,6 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <ItemGroup>
     <ProjectReference Include="../Core/Core.csproj" />
+    <ProjectReference Include="../Calendar/Calendar.csproj" />
     <ProjectReference Include="../Units/Units.csproj" />
     <ProjectReference Include="../Stock/Stock.csproj" />
     <ProjectReference Include="../Fort/Fort.csproj" />
@@ -12,5 +13,13 @@
     <ProjectReference Include="../Fight/Fight.csproj" />
     <ProjectReference Include="../Quests/Quests.csproj" />
     <ProjectReference Include="../Factions/Factions.csproj" />
+    <ProjectReference Include="../Captives/Captives.csproj" />
+    <ProjectReference Include="../Training/Training.csproj" />
+    <ProjectReference Include="../Prestige/Prestige.csproj" />
+    <ProjectReference Include="../Epithets/Epithets.csproj" />
+    <ProjectReference Include="../Retirement/Retirement.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="Misfits.TestCompany" />
   </ItemGroup>
 </Project>

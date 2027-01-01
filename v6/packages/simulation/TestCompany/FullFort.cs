@@ -1,7 +1,9 @@
 using System.Collections.Immutable;
+using Misfits.Asks;
 using Misfits.Calendar;
 using Misfits.Captives;
 using Misfits.Core;
+using Misfits.Events;
 using Misfits.Factions;
 using Misfits.Finds;
 using Misfits.Fort;
@@ -11,6 +13,7 @@ using Misfits.Needs;
 using Misfits.Prestige;
 using Misfits.Quests;
 using Misfits.Relics;
+using Misfits.Retirement;
 using Misfits.Stock;
 using Misfits.Testing;
 using Misfits.Trade;
@@ -25,8 +28,8 @@ namespace Misfits.TestCompany;
 /// </summary>
 public static class FullFort
 {
-    public const int Mercs = 21, Thralls = 42, Retired = 100, Gone = 2_000;
-    private const int Tiles = 36, OnVacation = 4, Relics = 60, SpareRooms = 5, Unopened = 40, Waiting = 10, Weeks = 4, LowestSkill = 8, HighestSkill = 21, PlentyInStock = 5_000, EnoughForAll = 100_000_000, Squad = 4;
+    public const int Mercs = 21, Thralls = 42, Retired = 100, Gone = 2_000, News = 700;
+    private const int Tiles = 36, OnVacation = 4, Relics = 60, SpareRooms = 5, Unopened = 40, Waiting = 10, Weeks = 4, LowestSkill = 8, HighestSkill = 21, PlentyInStock = 20_000, EnoughForAll = 100_000_000, Squad = 4;
 
     private static readonly Lazy<TestGame> Model = new(() => Fill(new([.. GameModules.All(), new AllHandsModule()])));
     private static readonly Lazy<TestGame> OldModel = new(() => Age(Model.Value.Copy()));
@@ -51,6 +54,7 @@ public static class FullFort
         Stock(game, PlentyInStock);
         FillTheBoard(game);
         BecomeFamous(game);
+        NewsMovesMuch(game);
         return game;
     }
 
@@ -171,7 +175,8 @@ public static class FullFort
     {
         while (game.Now.FreePens() > 0) game.Joins(Standing.Captive);
         foreach (Id<Unit> captive in game.Now.Captives()) game.Do(change => change.MoveObedience(captive, new(change.Now.ObedienceNeeded(captive).Hundredths * (captive.Number % 5) / 4)));
-        foreach (Id<Unit> unit in game.Now.Company().Where(unit => unit.Number % 8 == 0)) game.Hurt(unit, 1);
+        foreach ((int number, Id<Unit> unit) in game.Now.Company().Index())
+            if (number % 8 == 7) game.Hurt(unit, 1);
         Id<Unit>[] workers = [.. game.Now.Mercs().Where(unit => game.Now.SeatOf(unit) is not null)];
         game.Do(change =>
         {
@@ -211,9 +216,10 @@ public static class FullFort
     /// <summary>Every side quest that somebody or something fits has its promise.</summary>
     private static void PromiseAll(TestGame game)
     {
+        Seq<Id<Unit>> resting = game.Now.Mercs().Take(OnVacation).ToSeq();
         game.Do(TradeModule.SideQuestsCome);
         foreach (SideQuest quest in game.Now.SideQuests())
-            if (game.Now.Choices(quest.Id).FirstOrDefault(choice => choice.Refused is null && choice.Command is not TurnDown) is { } way) game.Must(way.Command);
+            if (game.Now.Choices(quest.Id).FirstOrDefault(choice => choice.Refused is null && choice.Command is not TurnDown && !(choice.Command is Lend lend && resting.Contains(lend.Merc))) is { } way) game.Must(way.Command);
     }
 
     /// <summary>It is about to leave for this place: a squad of which each fights with another skill, the first of them in front.</summary>
@@ -259,8 +265,37 @@ public static class FullFort
             else game.Do(change => change.SetLeaving(unit, Departure.Retired));
         }
         game.Do(UnitsModule.LeaversGo);
+        // What the AI was asked about them came long ago.
+        foreach (Request request in game.Now.OpenRequests().Where(request => request.Subject is AfterTheCompany)) game.Must(new DropRequest(request.Id));
+        YearsOfNews(game);
         return game;
     }
+
+    /// <summary>The newspaper of every week since the beginning.</summary>
+    private static void YearsOfNews(TestGame game) => game.Do(change =>
+    {
+        Event[] rows = [.. change.Now.Defs<Event>().Where(row => row.Comes == Comes.Random && row.Does.Count > 0)];
+        for (int week = 0; week < News; week++)
+        {
+            Event row = rows[week * 7 % rows.Length];
+            Id<NewsStory> id = change.NewId<NewsStory>();
+            Line says = Line.Of("events/work-of-everybody", ("by", Share.Percent(6)));
+            change.Put(EventState.Told, id, new(id, -week, row.Key, 1) { Did = row.Does.Select(what => new Deed(what, says, Weeks: 1)).ToSeq() });
+            change.Put(EventState.LastTold, row.Key, new(-week));
+        }
+    });
+
+    /// <summary>News moves the work of several, and the output of a few buildings.</summary>
+    private static void NewsMovesMuch(TestGame game) => game.Do(change =>
+    {
+        int last = change.Now.Week() + Weeks;
+        Bonus more = new(Line.Of("test/from"), new WholeGame()) { Share = Share.Percent(10) };
+        foreach (Id<Unit> unit in change.Now.Mercs().Take(Squad)) Move(WorkModule.UnitWork, new OneUnit(unit));
+        foreach (BuildingKind building in change.Now.Defs<BuildingKind>().Take(Squad)) Move(WorkModule.OutputTimes, new InBuilding(building.Key));
+        Move(NeedsModule.Takes, new ForNeed(change.Now.Defs<Need>()[0].Key));
+
+        void Move(Stat stat, Whom whom) => change.Put(EventState.Running, change.NewId<Running>(), new(stat.Name, more with { Whom = whom }, last));
+    });
 
     /// <summary>A fort put together by a script doesn't earn what carries them all. Nobody has to stop working over that.</summary>
     public sealed class AllHandsModule : Module

@@ -47,13 +47,14 @@ def comforts():
         {'key': key(good), 'tier': int(tier)} for tier, goods in V5['comforts'].items() for good in goods], expect=62)
 
 
-# Those of v6 that v5 has not: Relations.md part 10, Captives.md part 10, Retirement.md part 10.
+# Those of v6 that v5 has not: Relations.md part 10, Captives.md part 10, Retirement.md part 10, Events.md rule 12.
 A_YEAR = 16  # D-1103 point 4030; v5's was 12
 NEW_MOODS = {
     'Taken prisoner': {'points': -50}, 'Recently converted': {'points': -50}, 'Came back from retirement': {'points': -50, 'weeks': 16},
     'Pregnant': {'points': 10}, 'My wife is pregnant': {'points': 3},
     'Trying for a baby': {'points': 3}, 'Our child is born': {'points': 10, 'weeks': A_YEAR}, 'Our child is one': {'points': 10, 'weeks': A_YEAR},
     'Our child is home': {'points': 10, 'weeks': A_YEAR}, 'A birth in the company': {'points': 3, 'weeks': 4}, 'A child came home': {'points': 3, 'weeks': 4},
+    'Good news': {'points': 3, 'weeks': 1}, 'Sad news': {'points': -3, 'weeks': 1}, 'A scare': {'points': 3, 'weeks': 1}, 'Takes heart': {'points': -3, 'weeks': 1},
 }
 
 
@@ -69,7 +70,7 @@ def moods():
         add(mood['label'], mood['points'], mood['weeks'], mood.get('morale'))
     for name, mood in NEW_MOODS.items():
         add(name, **mood)
-    write_rows('needs/moods.json', rows, expect=42)
+    write_rows('needs/moods.json', rows, expect=46)
     write_words('needs/moods.json', words)
 
 

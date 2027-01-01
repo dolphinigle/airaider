@@ -1,0 +1,3 @@
+[
+  {"key": "events", "randomFrom": "mentioned", "moods": {"glad": "good-news", "sad": "sad-news", "cowed": "a-scare", "bold": "takes-heart", "raided": "raided"}, "raids": {"by": ["bandits", "slavers", "soldiers", "tribesmen", "beasts", "greenskins"], "from": 8400, "shortest": 21, "longest": 27, "collectorsOneIn": 21, "weeks": 4, "atMost": "medium", "takes": 140000, "allShort": -4000}, "escapes": {"gap": 3600, "oneIn": 24, "weeks": 3, "atMost": "medium"}}
+]

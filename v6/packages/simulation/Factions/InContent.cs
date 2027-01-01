@@ -19,9 +19,6 @@ public sealed record SomebodyLikesUs(Key<FavourStep> Step) : Condition;
 /// <summary>Two of them are at odds.</summary>
 public sealed record FactionsAreAtOdds : Condition;
 
-/// <summary>We are in its debt, and it has said what comes of that.</summary>
-public sealed record MayCollect(Key<Faction> Faction) : Condition;
-
 /// <summary>It has such a war or pact with somebody.</summary>
 public sealed record InRelation(Key<Faction> Faction, Key<RelationKind> Kind) : Condition;
 
@@ -38,16 +35,15 @@ public sealed record GiveFirst(Key<Faction> Faction, FirstTime What) : Effect;
 public sealed record AllQuestsFrom(Key<Faction> Faction) : Effect;
 
 /// <summary>What rows of content can ask of the factions, and do with them.</summary>
-internal static class InContent
+public static class InContent
 {
-    public static void Add(Registry to)
+    internal static void Add(Registry to)
     {
         to.Condition<LandIs>((reading, asked, _) => reading.HomeLand()?.Kind == asked.Kind);
         to.Condition<CountryIs>((reading, asked, _) => reading.HomeLand()?.Country == asked.Country);
         to.Condition<LikesUs>(Likes);
         to.Condition<SomebodyLikesUs>((reading, asked, nobody) => reading.Defs<Faction>().Any(faction => Likes(reading, new(faction.Key, asked.Step), nobody)));
         to.Condition<FactionsAreAtOdds>((reading, _, _) => reading.Relations().Any(relation => relation.IsRunning && reading.Def(relation.Kind).IsConflict));
-        to.Condition<MayCollect>((reading, asked, _) => reading.FactionsAreOpen() && reading.BondWith(asked.Faction).MayRaid && reading.IsInDebtTo(asked.Faction));
         to.Condition<InRelation>((reading, asked, _) => reading.RunningOf(asked.Faction)?.Kind == asked.Kind);
         to.Condition<ToldOfRelation>((reading, asked, cast) => RelationOf(cast.Told) is { } told && reading.Relation(told) is { } relation && relation.Kind == asked.Kind && asked.With.All(relation.Has));
         to.Condition<SendsFirstEnvoy>((reading, asked, _) => reading.FirstEnvoyFrom() == asked.Faction);
@@ -58,7 +54,7 @@ internal static class InContent
     }
 
     /// <summary>That of most of our mercs. None: we have nobody.</summary>
-    internal static Key<Faction>? FirstEnvoyFrom(this Reading reading) => reading.Mercs().GroupBy(unit => reading.Unit(unit).People).OrderByDescending(people => people.Count()).ThenBy(people => people.Key)
+    public static Key<Faction>? FirstEnvoyFrom(this Reading reading) => reading.Mercs().GroupBy(unit => reading.Unit(unit).People).OrderByDescending(people => people.Count()).ThenBy(people => people.Key)
         .Select(people => (Key<Faction>?)reading.Defs<Faction>().Single(faction => faction.People == people.Key).Key).FirstOrDefault();
 
     private static Id<Relation>? RelationOf(Fact? told) => told switch

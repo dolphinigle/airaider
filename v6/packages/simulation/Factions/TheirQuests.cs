@@ -89,8 +89,8 @@ public static class TheirQuests
             change.PayFavour(deal, why);
             if (change.Now.TakesSide(deal) is { } of) change.Tell(new SideTaken(deal.Faction, of));
         }
-        Faction there = change.Now.Defs<Faction>().Single(faction => faction.Country == change.Now.Def(quest.Place).Country);
-        foreach (OnCard one in quest.Conditions.Where(one => one.Favour > Amount.Zero)) change.AddFavour(there.Key, one.Favour, why);
+        Key<Faction> there = change.Now.FactionOf(change.Now.Def(quest.Place).Country);
+        foreach (OnCard one in quest.Conditions.Where(one => one.Favour > Amount.Zero)) change.AddFavour(there, one.Favour, why);
     }
 
     /// <summary>Only a card that is dealt has a worth.</summary>
@@ -100,6 +100,10 @@ public static class TheirQuests
         Quest quest = change.Now.Quest(id)!;
         change.Put(FactionState.Quests, id, change.Now.WithPay(deal, quest.Budget, quest.Odd is null ? numbers.Deals.QuestPays : numbers.Odd.PaysFavour));
     }
+
+    /// <summary>Soldiers who collect what we owe. Against some of them, as against any other of its foes, hardly anything helps but one answer.</summary>
+    public static QuestWish WishOfCollectors(this Reading reading, Dice dice, Key<Faction> faction) =>
+        new() { Against = reading.Def(faction).AsEnemies, Odd = dice.Chance(reading.The<FactionNumbers>().Odd.Comes) ? OddOf(reading, dice, reading.Def(faction)) : null };
 
     private static QuestWish WishOf(Reading reading, Dice dice, Deal deal)
     {

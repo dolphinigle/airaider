@@ -65,8 +65,8 @@ public sealed partial class ContentRulesTests
 
     [Theory]
     [InlineData("events/events", "e0002", "\"side\": \"good\", ", "", "a random event is good or bad.")]
-    [InlineData("events/events", "e0002", "\"comes\": \"random\"", "\"comes\": \"queued\"", "nothing puts it into the queue.")]
-    [InlineData("events/events", "e0092", "\"comes\": \"random\"", "\"comes\": \"must\"", "nothing says when it must come.")]
+    [InlineData("events/events", "e0002", "\"comes\": \"random\"", "\"comes\": \"queued\"", "nothing says when it comes.")]
+    [InlineData("events/events", "e0092", "\"comes\": \"random\"", "\"comes\": \"must\"", "nothing says when it comes.")]
     [InlineData("events/events", "e0002", "\"cast\": {\"a\": \"merc\", \"b\": \"merc\"}", "\"cast\": {\"b\": \"merc\"}", "there is a B and no A.")]
     [InlineData("events/events", "e0002", "\"stories\": [{\"a\": \"man\", \"b\": \"man\"", "\"stories\": [{\"a\": \"man\", \"b\": \"woman\"", "it has no story for A, a Man, and B, a Man.")]
     [InlineData("events/events", "e0008", "\"b\": \"B\", \"as\": \"rivals\"", "\"b\": \"B\", \"as\": \"friends\"", "ask CouldBecomeTied.")]

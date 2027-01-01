@@ -1,38 +1,62 @@
 using Misfits.Core;
-using Misfits.Fight;
-using Misfits.Units;
 
 namespace Misfits.Events;
 
-/// <summary>These raiders are on their way to us.</summary>
-public sealed record RaidIsComing(Key<EnemyKind> By) : Condition;
-
-/// <summary>They were here last week, and we didn't beat them.</summary>
-public sealed record RaidWasLost(Key<EnemyKind> By) : Condition;
-
-/// <summary>Somebody we held has just run away.</summary>
-public sealed record JustEscaped(Role<Id<Unit>> Who) : Condition;
-
-/// <summary>The week's news. So far only what it is written in; which one comes, and what it does, comes with 6.6, and until then nobody raids or runs.</summary>
+/// <summary>The week's news: what it tells of, and what it does; and the raiders, debt collectors and runaways that are part of it.</summary>
 public sealed class EventsModule : Module
 {
+    /// <summary>In weeks, after somebody has run away.</summary>
+    public static readonly Stat<TheGame, Amount> EscapeGap = Stat.OfGame<Amount>("EscapeGap");
+
+    /// <summary>In the new week, before the board is dealt: who threatens us puts a card on it.</summary>
+    public static readonly Step ThreatsCome = new("threats come", Threats.Come, ThrowsDice: true);
+
+    /// <summary>After the threats, since they are told first.</summary>
+    public static readonly Step NewsComes = new("news comes", Newspaper.Come, ThrowsDice: true);
+
     public override void Add(Registry to)
     {
         to.Content<Event>("events/events");
+        to.Content<StarSize>("events/sizes");
+        to.Numbers<EventNumbers>("events/numbers");
+        to.Part(EventState.Queue.Table);
+        to.Part(EventState.Told.Table);
+        to.Part(EventState.LastTold.Table);
+        to.Part(EventState.Running.Table);
+        to.Part(EventState.Threats.Table);
+        to.Part(EventState.Clocks.Part);
         to.Language<Outcome>();
         AddOutcomes(to);
-        to.Condition<RaidIsComing>((_, _, _) => false);
-        to.Condition<RaidWasLost>((_, _, _) => false);
-        to.Condition<JustEscaped>((_, _, _) => false);
-        to.Fact<RaidWarned>();
-        to.Fact<UnitCaughtAgain>();
+        to.Language<Threat>();
+        to.Says<Raiders>();
+        to.Says<Collectors>();
+        to.Says<Runaway>();
+        to.Stat(EscapeGap);
+        AddFacts(to);
+        NewsToCome.Add(to);
+        ToNumbers.Add(to);
+        Threats.Add(to);
         ContentRules.Add(to);
+    }
+
+    private static void AddFacts(Registry to)
+    {
+        to.Fact<EventCame>();
+        to.Fact<EventWoreOff>();
+        to.Fact<RaidCame>();
+        to.Fact<RaidWarned>();
+        to.Fact<CollectorsCame>();
+        to.Fact<FortFell>();
+        to.Fact<FortPlundered>();
+        to.Fact<UnitRanAway>();
+        to.Fact<UnitCaughtAgain>();
     }
 
     private static void AddOutcomes(Registry to)
     {
         to.Says<MovesGold>();
         to.Says<MovesGood>();
+        to.Says<RaidersTake>();
         to.Says<MovesWork>();
         to.Says<MovesOutput>();
         to.Says<MovesNeed>();

@@ -36,6 +36,9 @@ public sealed class TestGame
     /// <summary>The rows and numbers in it.</summary>
     public static ContentFiles Content => OwnContent.Value;
 
+    /// <summary>What these modules have and forgot to add: facts, conditions, all that a save or content may name.</summary>
+    public static IEnumerable<string> Forgotten(IReadOnlyCollection<Module> modules) => new Rules(Content, [.. modules]).All.Forgotten(modules).Select(type => type.FullName!);
+
     public Reading Now { get; private set; }
 
     /// <summary>The same game for what is only asked for beside it, such as a chance. It knows nothing yet.</summary>

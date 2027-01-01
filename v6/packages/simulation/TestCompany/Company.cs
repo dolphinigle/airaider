@@ -4,6 +4,7 @@ using Misfits.Core;
 using Misfits.Factions;
 using Misfits.Fort;
 using Misfits.Modules;
+using Misfits.Quests;
 using Misfits.Stock;
 using Misfits.Testing;
 using Misfits.Units;
@@ -166,8 +167,10 @@ public static class Company
         foreach (Injury wound in change.Now.WoundsOf(unit)) change.Heal(wound.Id, by: null);
     });
 
+    /// <summary>The old one's quests are gone, and nothing else happens.</summary>
     public static void NextWeek(this TestGame game)
     {
+        game.Do(QuestsModule.OldCardsGo);
         game.Do(CalendarModule.WeekTurns);
         game.Do(WorkModule.EndDuties);
     }

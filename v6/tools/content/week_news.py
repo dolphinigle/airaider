@@ -74,6 +74,8 @@ def event(row, weight):
         return {**made, 'stories': stories}
     after, when, cast = of.asked_of(row)
     made_does = [of.outcome(word, row) for word in does]
+    if row['row'] == 'The raid hit us':
+        made_does = [{'RaidersTake': {'good': fields['good']}} if name == 'MovesGood' else {name: fields} for one in made_does for name, fields in one.items()]
     when += [asked for asked in of.asked_besides(when, made_does) if asked not in when]
     return {
         **made, 'after': queued_by(row) or after, 'when': when, 'cast': cast, 'does': made_does,

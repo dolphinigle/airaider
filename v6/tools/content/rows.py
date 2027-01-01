@@ -59,6 +59,11 @@ def without_empty(row, may_be_empty=()):
     return {field: value for field, value in row.items() if field in may_be_empty or not (value is None or value is False or value in ([], {}))}
 
 
+def content_rows(path):
+    text = (CONTENT / path).read_text()
+    return [json.loads(line) for line in text.splitlines()] if path.endswith('.jsonl') else json.loads(text)
+
+
 def write_rows(path, rows, expect, may_be_empty=()):
     """The whole file anew: a row a line, sorted by key, the same bytes each time."""
     keys = [row['key'] for row in rows]

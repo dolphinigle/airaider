@@ -27,6 +27,9 @@ public sealed record MovesGold(Way Way) : Outcome;
 
 public sealed record MovesGood(Key<Good> Good, Way Way) : Outcome;
 
+/// <summary>Raiders nobody has beaten take this first, and only the rest in gold.</summary>
+public sealed record RaidersTake(Key<Good> Good) : Outcome;
+
 public sealed record MovesWork(Affects Of, Way Way) : Outcome;
 
 public sealed record MovesOutput(Key<BuildingKind> Of, Way Way) : Outcome;

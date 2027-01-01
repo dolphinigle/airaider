@@ -108,18 +108,17 @@ public sealed class FavourTests
     [Fact]
     public void ADebtIsAnEventOnceAndThenSmallNews()
     {
-        MayCollect collects = new(Orcs);
         _game.Likes(Orcs, -10);
         Assert.Equal(new FirstReady(Orcs, new(FirstKind.MayRaid)), Told().Single());
-        Assert.False(_game.Now.Holds([collects], Cast.Nobody));
+        Assert.False(_game.Now.MayCollect(Orcs));
         _game.Do(change => change.GiveFirst(Orcs, new(FirstKind.MayRaid)));
-        Assert.True(_game.Now.Holds([collects], Cast.Nobody));
+        Assert.True(_game.Now.MayCollect(Orcs));
         _game.Likes(Orcs, -9);
         Assert.Equal(new DebtSettled(Orcs), Told().Single());
-        Assert.False(_game.Now.Holds([collects], Cast.Nobody));
+        Assert.False(_game.Now.MayCollect(Orcs));
         _game.Likes(Orcs, -12);
         Assert.Equal(new InDebtAgain(Orcs), Told().Single());
-        Assert.True(_game.Now.Holds([collects], Cast.Nobody));
+        Assert.True(_game.Now.MayCollect(Orcs));
     }
 
     [Fact]

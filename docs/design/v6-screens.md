@@ -632,7 +632,7 @@ Each goes where Views has it. "No picture needed": it is made of Kit pieces and 
 | `TreatmentUnpaid`, `ToggleStarved`, `TileStarved` | the building's red plate next week, and the goods running out on the report |
 | `RequestLapsed`, `RequestLetGo`, `UnitTiredOfWaiting`, `LessonWaited` | *needs a place:* the report's right side, one small line each under its group; first left out when it is full. End the week? warns of the first two before |
 | `MarketShuts`, `MarketOpens`, `SeasonTurned` | the season's sign on the top bar; End the week?'s next event |
-| `EventEffectOver`, `RelationEnded`, `PrestigeShort` | the top bar (Prestige in red); the Embassy; nothing for an event's effect, which shows its last week where it works |
+| `EventWoreOff`, `RelationEnded`, `PrestigeShort` | the top bar (Prestige in red); the Embassy; nothing for an event's effect, which shows its last week where it works |
 | what works now from an event of some weeks: a need used up slower, a building that makes more | *no screen lists it.* A small sign beside the thing it changes, and in that number's why-list |
 | `RelationBegan`, wars and alliances of the factions | the newspaper; then a small sign at both pennants on the Embassy (the seven signs are drawn: E-0670, group Factions), with the weeks left on the opened faction |
 | the seven things that lie on quests for some weeks (Quests' `ConditionsNow`) | a small badge on the notice and a banner as the quest starts; the seven badges: E-0670 `where.json` ([Quests](v6-modules/Quests.md) part 12) |

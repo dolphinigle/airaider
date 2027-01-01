@@ -3,9 +3,11 @@ using Misfits.Calendar;
 using Misfits.Core;
 using Misfits.Epithets;
 using Misfits.Finds;
+using Misfits.Factions;
 using Misfits.Fort;
 using Misfits.Needs;
 using Misfits.Prestige;
+using Misfits.Quests;
 using Misfits.Relations;
 using Misfits.Stock;
 using Misfits.TestCompany;
@@ -34,20 +36,35 @@ public sealed class WeekTests
             company.PlayAWeek();
             Forecast foreseen = company.Game.Now.Forecast();
             Seq<Fact> told = company.Game.Must(new EndWeek());
-            Assert.Equal(Foreseeable(foreseen.Told), Foreseeable(told.TakeWhile(fact => fact is not WeekEnded).ToSeq()));
-            Assert.Equal(foreseen.Stock, company.Game.Now.Everything().Select(what => new Outlook(what, company.Game.Now.Held(what), company.Game.Now.LastWeek(what))));
+            Seq<Fact> ofTheWeek = told.TakeWhile(fact => fact is not WeekEnded).ToSeq();
+            Id<Unit>[] inOtherSpirits = [.. LevelsIn(foreseen.Told).Except(LevelsIn(ofTheWeek)).Select(one => one.Unit)];
+            Assert.Equal(Foreseeable(foreseen.Told, inOtherSpirits), Foreseeable(ofTheWeek, inOtherSpirits));
+            Reading now = company.Game.Now;
+            Assert.Equal(foreseen.Stock.Where(IsSomething), now.Everything().Union(foreseen.Stock.Select(one => one.What)).Order().Select(what => new Outlook(what, now.Held(what) - NewsBrought(now, what), now.LastWeek(what))).Where(IsSomething));
         }
     }
 
-    /// <summary>Words are asked for somebody under a cover, too, and no forecast tells that there is somebody.</summary>
-    private static IEnumerable<Fact> Foreseeable(Seq<Fact> told)
+    private static bool IsSomething(Outlook one) => one.After != Amount.Zero || one.Page != BookPage.Blank;
+
+    private static IEnumerable<(Id<Unit> Unit, int Level)> LevelsIn(Seq<Fact> told) => told.OfType<SpiritsSet>().Select(set => (set.Unit, set.Level));
+
+    /// <summary>The news is the next week's, and so stands in its book.</summary>
+    private static Amount NewsBrought(Reading now, Holding what) => now.ThisWeek(what).Entries.Aggregate(Amount.Zero, (sum, entry) => sum + entry.Amount);
+
+    /// <summary>
+    /// Words are asked for somebody under a cover, too, and no forecast tells that there is somebody. Nor does one tell which quests go: it doesn't know of the squad's how it ended.
+    /// </summary>
+    private static IEnumerable<Fact> Foreseeable(Seq<Fact> told, Id<Unit>[] inOtherSpirits)
     {
         bool isShort = told.OfType<PrestigeShort>().Any(one => one.Covered != Share.All);
-        return told.Where(fact => !IsAmongPeople(fact) && !IsAnEpithet(fact) && fact is not Asked).Select(fact => ButForWhatIsHidden(fact, isShort));
+        return told.Where(fact => !IsAmongPeople(fact) && !IsOfFactions(fact) && !IsAnEpithet(fact) && fact is not Asked and not QuestGone).Select(fact => ButForWhatIsHidden(fact, isShort, inOtherSpirits));
     }
 
     /// <summary>What people are to each other only shows when the week is over.</summary>
     private static bool IsAmongPeople(Fact fact) => fact.GetType().Assembly == typeof(RelationsModule).Assembly;
+
+    /// <summary>What a faction thinks of us hangs on the quest too.</summary>
+    private static bool IsOfFactions(Fact fact) => fact.GetType().Assembly == typeof(FactionsModule).Assembly;
 
     /// <summary>Nor does who earned a name, and which.</summary>
     private static bool IsAnEpithet(Fact fact) => fact is EpithetEarned or CollectionGrew { Collection: Measure.Epithets };
@@ -56,9 +73,11 @@ public sealed class WeekTests
     /// Nor do the moods it brings. They weigh whole points, so the rest must be as foreseen, unless only a part of all is left. And who is under a cover takes a number, which the
     /// next find then hasn't.
     /// </summary>
-    private static Fact ButForWhatIsHidden(Fact fact, bool isShort) => fact switch
+    private static Fact ButForWhatIsHidden(Fact fact, bool isShort, Id<Unit>[] inOtherSpirits) => fact switch
     {
         SpiritsSet set => set with { Now = isShort ? Amount.Zero : new((set.Now.Hundredths % 100 + 100) % 100), Level = 0 },
+        // How much somebody learns above what their spirits carry, hangs on those.
+        XpGained gained when inOtherSpirits.Contains(gained.Unit) => gained with { Xp = Amount.Zero },
         FindCame came => came with { Find = default },
         _ => fact,
     };

@@ -32,6 +32,9 @@ public static class Ladder
     /// <summary>It falls when Prestige falls.</summary>
     public static Tier TierNow(this Reading reading) => reading.Get(Now);
 
+    /// <summary>The highest that was ever reached.</summary>
+    public static Tier BestTier(this Reading reading) => reading.Tiers().Last(tier => tier.From is not { } from || reading.Paid(from) is not null);
+
     /// <summary>Those whose first reward waits for their event, the lowest first.</summary>
     public static Seq<Key<Tier>> TiersWaiting(this Reading reading) => reading.Tiers().Where(tier => tier.From is { } from && reading.Paid(from) is { IsWaiting: true }).Select(tier => tier.Key).ToSeq();
 
@@ -79,5 +82,5 @@ public static class Ladder
     private static Amount ManpowerOfRungs(this Reading reading, Func<Rung, bool> counts) =>
         reading.Rungs().Where(rung => reading.Paid(rung.Key) is not null && counts(rung)).Aggregate(Amount.Zero, (sum, rung) => sum + rung.Manpower);
 
-    private static bool IsReached(Reading reading, Rung rung) => reading.Paid(rung.Key) is not null && rung.At <= reading.Of(PrestigeState.Renown.Part).AtHome;
+    private static bool IsReached(Reading reading, Rung rung) => reading.Paid(rung.Key) is not null && rung.At <= reading.PrestigeAtHome();
 }

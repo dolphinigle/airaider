@@ -20,6 +20,9 @@ public static class Counting
     /// <summary>Weeks until one of them comes back. None: they are all there.</summary>
     public static int? GraceBackIn(this Reading reading) => reading.Of(PrestigeState.Renown.Part).GraceUsed == 0 ? null : reading.The<PrestigeNumbers>().GraceBackEvery is var every ? every - reading.Week() % every : null;
 
+    /// <summary>What there would be if nobody were away.</summary>
+    public static Amount PrestigeAtHome(this Reading reading) => reading.Of(PrestigeState.Renown.Part).AtHome;
+
     /// <summary>Once the fort has worked.</summary>
     internal static void CountTheWeek(Change change) => Count(change, isWeek: true);
 
@@ -43,7 +46,7 @@ public static class Counting
         change.SetHeld(Holdings.Prestige, held);
         change.Set(PrestigeState.Renown, change.Now.Of(PrestigeState.Renown.Part) with { AtHome = atHome > held ? atHome : held });
         change.Tell(new PrestigeCounted(held, before, change.Now.InUse(Holdings.Prestige), from));
-        Tier? best = change.Now.Tiers().LastOrDefault(tier => tier.From is { } rung && change.Now.Paid(rung) is not null);
+        Tier best = change.Now.BestTier();
         change.PayRungs();
         if (isWeek) SeeWhetherItIsEnough(change);
         TellOfTier(change, was, best);
@@ -71,10 +74,10 @@ public static class Counting
     }
 
     /// <summary>Of a tier that was never reached before its own fact has told.</summary>
-    private static void TellOfTier(Change change, Tier was, Tier? best)
+    private static void TellOfTier(Change change, Tier was, Tier best)
     {
         Tier now = change.Now.TierNow();
         if (now.Order < was.Order) change.Tell(new TierLost(was.Key, now.Key));
-        else if (now.Order > was.Order && now.Order <= (best?.Order ?? 0)) change.Tell(new TierRegained(was.Key, now.Key));
+        else if (now.Order > was.Order && now.Order <= best.Order) change.Tell(new TierRegained(was.Key, now.Key));
     }
 }

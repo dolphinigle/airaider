@@ -39,6 +39,7 @@ public sealed class RelationsModule : Module
         to.Fact<ChildBorn>();
         to.Fact<ChildLost>();
         to.Called<Child>(reading => reading.Of(RelationState.Children.Table).Keys, (reading, child) => new Word(reading.Child(child).Ticket?.Name.Given ?? ""));
+        to.Said<OnTree>((reading, one) => reading.CalledOnTree(one.Person));
         to.Called<Person>(reading => reading.Of(RelationState.Kin.Table).Keys, (reading, person) => reading.CalledOnTree(person));
         BesideEachOther.Add(to);
         NewAndGone.Add(to);

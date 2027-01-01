@@ -23,8 +23,7 @@
     "first kill": {"FirstKillJustNow": {"who": "?"}},
     "levelled up": {"JustLevelledUp": {"who": "?"}},
     "in a lesson": {"IsInLesson": {"who": "?"}},
-    "badly hurt": {"IsHurt": {"who": "?", "atLeast": 3}},
-    "escaped": {"JustEscaped": {"who": "?"}}
+    "badly hurt": {"IsHurt": {"who": "?", "atLeast": 3}}
   },
   "bonds": {
     "friends": "friends", "best friends": "best-friends", "rivals": "rivals", "sworn enemies": "sworn-enemies", "lovers": "lovers", "engaged": "engaged",

@@ -76,11 +76,11 @@ The names are those of the code: `Seat` is Work's. *(Claude's)*
 |---|---|---|
 | `CardsToDeal()` | difficulties of next week's ordinary cards, before they are dealt | Factions |
 | `Wish(card, wish)` | leaned skills (× 5), enemy kinds wanted or not, an own loot table, pay × 1.2, the odd rule, the client, by whom Quests chooses the text | Factions |
-| `AddCard(order)` | a card from outside: place or at home, enemy kind, highest difficulty, last week, sure reward, loot table, wish | Events (raid, debt, runaway, an extra quest), Factions (a conflict's first work) |
+| `AddCard(order)` | a card from outside: place or at home, enemy kind, highest difficulty, last week, a reward in place of thrown loot (`Loot`) or for sure on top of it (`Besides`), loot table, wish | Events (raid, debt, runaway, an extra quest), Factions (a conflict's first work) |
 | `RemoveCard(quest)` | takes it away | Events |
 | `Lay(LyingOn)`; as an effect `BeginQuestCondition` | from this week's board on; rule 7. The last is only for a faction's region: how much for each quest won, worked out by Events | Events |
 | `Quest(quest)`, its `Budget` | what it is worth in gold | Events (what raiders take), Factions |
-| `SquadLeaves`, `RoomPlayed`, `SquadHome`, `QuestLearned`, `DealBoard` (change) | part 8 | Week |
+| `SquadLeaves`, `RoomPlayed`, `SquadHome`, `QuestLearned`, `OldCardsGo`, `DealBoard` (change) | part 8 | Week |
 
 **Effects** for the shared language: `AddCard` (weeks, at home or not, against whom, at most how hard, a sure reward; the event's own words are its name), `BeginQuestCondition` (weeks, of what, extra favour). A wound is Units' `Wound`.
 
@@ -140,7 +140,8 @@ The names are those of the code: `Seat` is Work's. *(Claude's)*
 | `RoomPlayed`, once a room | rules 22 to 33, until the end or a loss | `SquadLeaves` | yes | no |
 | `SquadHome` | gold and loot handed over, wounds stand, the card goes, `QuestEnded`; the talk (rule 34a) | the walk | yes, for the talk alone | no |
 | `QuestLearned` | XP, rule 35 | Morale | no | no |
-| `DealBoard` | conditions whose last week is over go; old cards go, new ones come; `Walk` and `Wishes` emptied | the event, wars, wishes | yes | no |
+| `OldCardsGo` | cards nobody went on and whose last week this was go, and `QuestGone` is told: in the old week, so that Events has next week's news in time | the squad is home; before the week is over | no | no |
+| `DealBoard` | conditions whose last week is over go; new cards come; `Walk` and `Wishes` emptied | the event, wars, wishes | yes | no |
 
 **The talk** *(Claude's)*: what is said as they leave is thrown in `SquadLeaves`, as an `Unseen` part of that home step; all the rest in `SquadHome`, once it is known how it went, and there Asks is asked once for all of it (4218). The player sees the first room only after the whole week is worked out, so nothing comes later for it. The card is gone before the player has seen the first room, so the talk is a part of its own; `SquadLeaves` empties it a week later. The answer goes into it (`IsKeptByAsker`), each line by itself: what is missing or bad stays as written.
 

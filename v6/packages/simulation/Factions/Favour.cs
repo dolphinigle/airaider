@@ -1,5 +1,6 @@
 using Misfits.Core;
 using Misfits.Fort;
+using Misfits.Quests;
 using Misfits.Stock;
 
 namespace Misfits.Factions;
@@ -35,8 +36,14 @@ public static class Favour
     /// <summary>"The Elven Woods", as on the map.</summary>
     public static Line NameOf(this Reading reading, Key<Faction> faction) => reading.NameOf(reading.Def(faction).Country);
 
+    /// <summary>Of the people of that country.</summary>
+    public static Key<Faction> FactionOf(this Reading reading, Key<Country> country) => reading.Defs<Faction>().Single(faction => faction.Country == country).Key;
+
     /// <summary>They like us so little that they may come for what we owe.</summary>
     public static bool IsInDebtTo(this Reading reading, Key<Faction> faction) => reading.StepOf(faction).From is null;
+
+    /// <summary>And it has said what comes of that.</summary>
+    public static bool MayCollect(this Reading reading, Key<Faction> faction) => reading.FactionsAreOpen() && reading.BondWith(faction).MayRaid && reading.IsInDebtTo(faction);
 
     /// <summary>What would fade this week of so much favour. A little always stays, and a debt stays as it is.</summary>
     public static Amount FadesOf(this Reading reading, Amount favour)
