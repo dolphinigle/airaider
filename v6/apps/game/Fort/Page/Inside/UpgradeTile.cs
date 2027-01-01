@@ -15,7 +15,9 @@ internal sealed partial class UpgradeTile : Pressable
     private readonly UpgradeView _upgrade;
     private readonly float _side;
 
-    public UpgradeTile(KitTools kit, UpgradeView upgrade, Key<BuildingKind> building, float side, Action<UpgradeView> buys, Action<Command> undoes) : base(kit, () => buys(upgrade))
+    public UpgradeView Upgrade => _upgrade;
+
+    public UpgradeTile(KitTools kit, UpgradeView upgrade, Key<BuildingKind> building, float side, Action<UpgradeView> opens) : base(kit, () => opens(upgrade))
     {
         (_upgrade, _side) = (upgrade, side);
         CustomMinimumSize = Size = SizeOf(upgrade, side);
@@ -23,8 +25,6 @@ internal sealed partial class UpgradeTile : Pressable
         {
             Rows = upgrade.Price.Where(price => price.IsShort).Select(price => new TipRow(Line.Of("fort-page/inside/has-of", ("good", price.Name), ("has", price.Has), ("needed", price.HowMuch)))).ToSeq(),
         };
-        if (upgrade.State == UpgradeState.Bought) (FocusMode, MouseDefaultCursorShape) = (FocusModeEnum.None, CursorShape.Arrow);
-        else if (upgrade.Does is null && upgrade.BuysMissing is null && upgrade.WhyNot is { } why) WhyNot = [why];
 
         // Where some of several are bought, how many stands under the icon.
         bool isCounted = upgrade.Of > 1;
@@ -38,8 +38,10 @@ internal sealed partial class UpgradeTile : Pressable
             (price.Position, price.Size) = (new(2, side + 2), new(Size.X - 4, Size.Y - side - 6));
             AddChild(price);
         }
-        if (upgrade.Undo is { } undo) AddChild(new SignButton(kit, "arrow", Line.Of("fort-page/inside/undo"), () => undoes(undo), 34) { Position = new(-6, Size.Y - 30), Size = new(34, 34) });
     }
+
+    /// <summary>Its sheet is open.</summary>
+    public bool IsPicked { get; set { field = value; QueueRedraw(); } }
 
     public static bool IsForSale(UpgradeView upgrade) => upgrade.State is UpgradeState.CanBuy or UpgradeState.Short;
     public static Vector2 SizeOf(UpgradeView upgrade, float side) => IsForSale(upgrade) ? new(side + 12, side + 8 + upgrade.Price.Count * PriceHigh) : new(side, side + 6);
@@ -47,11 +49,11 @@ internal sealed partial class UpgradeTile : Pressable
     public override void _Draw()
     {
         Rect2 box = new(Vector2.Zero, Size);
-        bool isUnder = State is PressState.Under or PressState.Pressed;
+        bool isUnder = IsPicked || State is PressState.Under or PressState.Pressed;
         switch (_upgrade.State)
         {
             case UpgradeState.Bought:
-                Framed.Card(this, box, Colours.Card with { A = .75f }, Colours.Faint with { A = .7f });
+                Framed.Card(this, box, isUnder ? Colours.PickedCard : Colours.Card with { A = .75f }, Colours.Faint with { A = .7f });
                 Framed.Disc(this, new(Size.X - 12, 12), 14, Colours.Card, Colours.Card);
                 Drawn.Of("done").Stamp(this, new(Size.X - 25, -1, 26, 26), Colours.Good);
                 break;
@@ -59,8 +61,12 @@ internal sealed partial class UpgradeTile : Pressable
                 Framed.Card(this, box, isUnder ? Colours.PickedCard : Colours.Card, _upgrade.State == UpgradeState.CanBuy ? Colours.Good : Colours.Faint);
                 DrawRect(new(8, _side, Size.X - 16, 1.5f), Colours.Faint with { A = .5f });
                 break;
-            default: Dashed.Draw(this, box.Grow(-2), Colours.Faint with { A = .8f }); break;
+            default:
+                if (isUnder) DrawRect(box.Grow(-5), Colours.PickedCard);
+                Dashed.Draw(this, box.Grow(-2), Colours.Faint with { A = .8f });
+                break;
         }
+        if (IsPicked) Framed.Card(this, box, Colors.Transparent, Colours.Focus);
         DrawFocus(box.Grow(-4));
     }
 }

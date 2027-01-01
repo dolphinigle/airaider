@@ -2,6 +2,7 @@ using Misfits.Core;
 using Misfits.Fort;
 using Misfits.Stock;
 using Misfits.Trade;
+using Misfits.Work;
 
 namespace Misfits.Views;
 
@@ -43,8 +44,8 @@ public sealed record TierView(int Tier, Line Name, bool IsReached, UpgradeView? 
 /// <param name="GoldLevel">None: this building has none.</param>
 public sealed record UpgradesView(Seq<TierView> Tiers, UpgradeView? GoldLevel)
 {
-    /// <summary>How many could be bought now.</summary>
-    public int CanBuy => All().Count(upgrade => upgrade.State == UpgradeState.CanBuy);
+    /// <summary>How many could be bought now. A place for one more worker is bought beside the workers (point 4380).</summary>
+    public int CanBuy => All().Count(upgrade => upgrade.State == UpgradeState.CanBuy && upgrade.Sort != UpgradeSort.Seat);
 
     public IEnumerable<UpgradeView> All() => Tiers.SelectMany(tier => tier.Raise is { } raise ? tier.Upgrades.Prepend(raise) : tier.Upgrades).Concat(GoldLevel is { } level ? [level] : []);
 }
@@ -73,9 +74,15 @@ public static class UpgradesShown
             UpgradeView? raise = tier != building.Tier + 1 ? null : For(reading, new RaiseTier(building.Kind), UpgradeSort.Tier, null, reading.NameAtTier(building.Kind, tier), null, 0, 1, isLater: false);
             IEnumerable<UpgradeView> upgrades = reading.Get(Kinds, building.Kind).Select(upgrade => InTier(reading, building, upgrade, of)).OfType<UpgradeView>();
             if (kind.HasTiles) upgrades = upgrades.Concat(reading.The<FortNumbers>().Auto.Index().Where(auto => auto.Item.Tier == of).Select(auto => Auto(reading, building, auto.Index, auto.Item)));
-            yield return new(tier, reading.NameAtTier(building.Kind, tier), tier <= building.Tier, raise, upgrades.OrderBy(upgrade => Array.IndexOf(InOrder, upgrade.Sort)).ToSeq());
+            if (tier == 1) upgrades = upgrades.Concat(FromTheStart(reading, building.Kind));
+            yield return new(tier, reading.NameAtTier(building.Kind, tier), tier <= building.Tier, raise, upgrades.OrderBy(upgrade => Array.IndexOf(InOrder, upgrade.Sort)).ThenBy(upgrade => upgrade.Kind is not null).ToSeq());
         }
     }
+
+    /// <summary>The goods it can make without any upgrade stand there as bought.</summary>
+    private static IEnumerable<UpgradeView> FromTheStart(Reading reading, Key<BuildingKind> building) =>
+        reading.Defs<Recipe>().Where(way => way.Building == building && way.UnlockedBy is null).OrderBy(way => way.Order).Select(way => reading.GoodOf(way.Makes)?.Key).OfType<Key<Good>>().Distinct()
+            .Select(good => new UpgradeView(UpgradeSort.Good, null, reading.NameOf(good), new(good, reading.NameOf(good)), 1, 1, UpgradeState.Bought, [], null, null, null, null));
 
     /// <summary>What an upgrade has to give at one tier: of places at a job, some come with each. None: nothing.</summary>
     private static UpgradeView? InTier(Reading reading, Building building, UpgradeKind kind, int tier)

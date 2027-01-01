@@ -57,9 +57,10 @@ public sealed record PlaceView(Key<BuildingKind> Building, Command? Does, Amount
 
 /// <summary>Somebody who could take a place.</summary>
 /// <param name="Level">At its skill. None: it asks for none.</param>
+/// <param name="Skill">That of the job, and how far its stars carry it. None: it asks for none, or they haven't learned it.</param>
 /// <param name="Does">Gives it to them.</param>
 /// <param name="WorksAt">Where they work now.</param>
-public sealed record CandidateView(PersonView Who, Amount? Level, Command Does, Line? WorksAt);
+public sealed record CandidateView(PersonView Who, Amount? Level, SkillView? Skill, int? Cap, Command Does, Line? WorksAt);
 
 /// <summary>Jobs as they are seen over the fort and beside it, and moving somebody from one to another.</summary>
 public static class JobsShown
@@ -143,8 +144,10 @@ public static class JobsShown
         Job asks = reading.JobOf(seat)!;
         return reading.Roster().Where(person => reading.SeatOf(person.Unit) != seat && (asks.IsWork ? reading.WhyNotHeld(person.Unit) is null : !reading.IsAway(person.Unit)))
             .Select(person => (person, Way: BestWay(reading, person.Unit, building, inPlaceOf, job))).Where(one => one.Way is not null)
-            .OrderByDescending(one => one.Way!.Value.Work).ThenBy(one => one.person.Unit)
-            .Select(one => new CandidateView(one.person, asks.Skill is { } skill ? reading.WorkingLevel(one.person.Unit, skill).Total : null, one.Way!.Value.Does, one.person.Place is { } place ? reading.BuildingName(place) : null)).ToSeq();
+            .Select(one => (one.person, one.Way, Skill: one.person.Skills.FirstOrDefault(own => own.Skill == asks.Skill)))
+            // As people look for somebody (point 1436): the level first, then how far it can go, then what it comes to here.
+            .OrderByDescending(one => one.Skill?.Own ?? 0).ThenByDescending(one => one.Skill?.Star.Halves ?? 0).ThenByDescending(one => one.Way!.Value.Work).ThenBy(one => one.person.Unit)
+            .Select(one => new CandidateView(one.person, asks.Skill is { } skill ? reading.WorkingLevel(one.person.Unit, skill).Total : null, one.Skill, one.Skill is { } own && reading.CapOf(own.Star) is var cap && cap < int.MaxValue ? cap : null, one.Way!.Value.Does, one.person.Place is { } place ? reading.BuildingName(place) : null)).ToSeq();
     }
 
     /// <summary>What takes their job away. Null: they have none.</summary>

@@ -17,7 +17,6 @@ internal sealed partial class TilesSheet : InsideSheet
     private readonly Action<Command> _does;
     private readonly Action<Key<Good>> _opens;
     private readonly TileGrid _grid;
-    private readonly RoundButton _clear;
     private readonly List<BrushRow> _brushes = [];
     private readonly Control _sum = new() { MouseFilter = MouseFilterEnum.Ignore }, _toggles = new() { MouseFilter = MouseFilterEnum.Ignore }, _foot = new() { MouseFilter = MouseFilterEnum.Ignore };
     private InsideView? _view;
@@ -30,8 +29,7 @@ internal sealed partial class TilesSheet : InsideSheet
     {
         (_kit, _does, _opens, MouseFilter) = (kit, does => playing.Does(does), playing.ShowsGood, MouseFilterEnum.Ignore);
         _grid = new(kit, _does, Take);
-        _clear = new(kit, "buttons/clear-a-tile", Line.Of("fort-page/inside/clear"), 50, () => Clear(!_grid.Clears));
-        foreach (Control part in new Control[] { _sum, _toggles, _grid, _foot, _clear }) AddChild(part);
+        foreach (Control part in new Control[] { _sum, _toggles, _grid, _foot }) AddChild(part);
         Resized += () => { if (_view is { } view) { _laid = default; Show(view); } };
     }
 
@@ -45,7 +43,7 @@ internal sealed partial class TilesSheet : InsideSheet
         _view = view;
         if (Size.X <= 0) return;
         TilesView tiles = view.Tiles!;
-        if (before?.Building != view.Building) (_brush, _first, _grid.Clears) = (null, 0, false);
+        if (before?.Building != view.Building) (_brush, _first) = (null, 0);
         if (_brush >= tiles.Brushes.Count) _brush = null;
         _plan = new(tiles.Tiles.Count + Math.Max(1, tiles.Ghosts), tiles.Brushes.Count, view.Toggles is not null, Size);
         if (_first >= tiles.Tiles.Count + 1) _first = 0;
@@ -61,43 +59,34 @@ internal sealed partial class TilesSheet : InsideSheet
 
     public override bool StepBack()
     {
-        if (_brush is null && !_grid.Clears) return false;
+        if (_brush is null) return false;
         Take(null);
-        Clear(false);
         return true;
     }
 
     internal void Take(int? brush)
     {
         _brush = brush == _brush ? null : brush;
-        _grid.Clears = _clear.IsOn = false;
-        Show(_view!);
-    }
-
-    private void Clear(bool isOn)
-    {
-        (_brush, _grid.Clears, _clear.IsOn) = (null, isOn, isOn);
         Show(_view!);
     }
 
     private void LaySum(InsideView view, TilesView tiles)
     {
         Lie(_sum, new(0, 0, Size.X, TilesPlan.SumHigh));
-        Lie(_clear, new(Size.X - 52, 4, 50, 50));
         foreach (Node old in _sum.GetChildren()) old.QueueFree();
         if (view.Sum is { } sum)
         {
             SumLine line = new(_kit, sum);
             _sum.AddChild(line);
-            Lie(line, new(0, 0, Size.X - 190, TilesPlan.SumHigh));
+            Lie(line, new(0, 0, Size.X - 110, TilesPlan.SumHigh));
         }
         if (tiles.Tiles.Count < _plan!.OnAPage) return;
         int pages = tiles.Tiles.Count / _plan.OnAPage + 1, page = _first / _plan.OnAPage;
         SignButton back = new(_kit, "arrow", Line.Of("kit/before"), () => Turn((page + pages - 1) % pages), 40), on = new(_kit, "arrow", Line.Of("kit/next"), () => Turn((page + 1) % pages), 40) { IsMirrored = true };
         _sum.AddChild(back);
         _sum.AddChild(on);
-        Lie(back, new(Size.X - 150, 9, 40, 40));
-        Lie(on, new(Size.X - 104, 9, 40, 40));
+        Lie(back, new(Size.X - 94, 9, 40, 40));
+        Lie(on, new(Size.X - 46, 9, 40, 40));
     }
 
     private void Turn(int page)

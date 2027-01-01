@@ -34,6 +34,7 @@ internal sealed partial class InsidePage : Control, IOpenPage
     private readonly Hand _hand;
     private readonly PictureBox _above, _below;
     private readonly SignButton _close;
+    private readonly WordButton _toTree;
     private readonly Control _name = new() { MouseFilter = MouseFilterEnum.Ignore };
     private Carving? _carving;
     private Tabs? _tabs;
@@ -44,6 +45,8 @@ internal sealed partial class InsidePage : Control, IOpenPage
     private Key<BuildingKind>? _sheetOf;
     private (Key<BuildingKind>, int Tier)? _framed;
     private Chooser? _chooser;
+    private UpgradeOpened? _opened;
+    private UpgradeView? _shown;
     private SeatView? _asked;
     private Key<BuildingKind> _building;
     private InsideView? _view;
@@ -52,7 +55,7 @@ internal sealed partial class InsidePage : Control, IOpenPage
     private (bool HasBeds, int Waiting)? _tabbed;
     private Part _part;
 
-    public InsidePage(KitTools kit, OpenThings open, Playing playing, Key<BuildingKind> building, Action<Goes> goes, Action closes)
+    public InsidePage(KitTools kit, OpenThings open, Playing playing, Key<BuildingKind> building, Action<Goes> goes, Action<Key<BuildingKind>> toTree, Action closes)
     {
         (_kit, _open, _playing, _building, _goes, ClipContents) = (kit, open, playing, building, goes, true);
         _bar = new(kit, goes);
@@ -62,7 +65,8 @@ internal sealed partial class InsidePage : Control, IOpenPage
         _hand = new(kit, new HolidayMoves(this, _idle, () => _sheet as HolidaySheet, playing));
         _above = Print();
         _below = Print();
-        _close = new(kit, "cross", Line.Of("kit/close"), closes);
+        _close = new(kit, "arrow", Line.Of("kit/back"), closes);
+        _toTree = new(kit, Line.Of("fort-page/build/tree"), () => toTree(_building), size: ButtonSize.Small);
 
         PictureBox Print() => new(kit, $"paper/buildings/{building}/br") { Modulate = Colors.White with { A = .27f } };
     }
@@ -74,7 +78,7 @@ internal sealed partial class InsidePage : Control, IOpenPage
 
     public override void _Ready()
     {
-        foreach (Control part in new Control[] { _stage, _crew, _idle, _above, _below, _name, _close, _bar, _hand }) AddChild(part);
+        foreach (Control part in new Control[] { _stage, _crew, _idle, _above, _below, _name, _close, _toTree, _bar, _hand }) AddChild(part);
         Resized += Place;
         Place();
     }
@@ -93,6 +97,7 @@ internal sealed partial class InsidePage : Control, IOpenPage
     {
         if (_building == building || _playing.Game() is not { } game) return;
         Choose(null);
+        OpenUpgrade(null);
         _building = building;
         Lay(game);
     }
@@ -101,16 +106,52 @@ internal sealed partial class InsidePage : Control, IOpenPage
     {
         if (_part == part) return;
         (_part, _tabbed) = (part, null);
+        OpenUpgrade(null);
         if (_playing.Game() is { } game) Lay(game);
     }
 
     /// <summary>Escape: first who is chosen, then the brush in hand.</summary>
     public bool StepBack()
     {
+        if (_opened is not null)
+        {
+            OpenUpgrade(null);
+            return true;
+        }
         if (_asked is null) return _sheet?.StepBack() ?? false;
         Choose(null);
         return true;
     }
+
+    /// <summary>Its sheet comes up; pressed again, or none, it sinks.</summary>
+    internal void OpenUpgrade(UpgradeView? upgrade)
+    {
+        if (upgrade is not null && _shown is { } shown && IsSame(upgrade, shown)) upgrade = null;
+        _shown = upgrade;
+        if (_sheet is UpgradesSheet sheet) sheet.Pick(upgrade);
+        if (upgrade is null)
+        {
+            _opened?.Sink();
+            _opened = null;
+            return;
+        }
+        if (_playing.Game() is not { } game || _view is not { } view) return;
+        if (_opened is null)
+        {
+            _kit.Sound("open");
+            AddChild(_opened = new(_kit, _playing.ShowsGood, Buy, Do, () => OpenUpgrade(null)));
+            MoveChild(_hand, -1);
+        }
+        _opened.Show(game.UpgradeSheet(_building, upgrade, view.Upgrades.Tiers.FirstOrDefault(tier => tier.Upgrades.Contains(upgrade))?.Tier ?? view.Tier), _building);
+        Place();
+    }
+
+    private static bool IsSame(UpgradeView one, UpgradeView other) => (one.Sort, one.Kind, one.Name) == (other.Sort, other.Kind, other.Name);
+
+    private void Buy(UpgradeView upgrade) => UpgradesSheet.Buy(_kit, _open, upgrade, Do);
+
+    internal UpgradeOpened? Opened => _opened;
+    internal Control ToTree => _toTree;
 
     /// <summary>Who should have this place?</summary>
     internal void Ask(SeatView seat) => Choose(_asked == seat ? null : seat);
@@ -126,6 +167,13 @@ internal sealed partial class InsidePage : Control, IOpenPage
     {
         InsideView view = _view = game.InsideView(_building, _fort!, _coming);
         if (_asked is { } asked && !view.Seats.Contains(asked)) Choose(null);
+        if (_shown is { } shown)
+        {
+            // It is bought now, or there is gold for it: the sheet that is open says so.
+            UpgradeView? now = view.Upgrades.All().FirstOrDefault(one => IsSame(one, shown));
+            _shown = null;
+            OpenUpgrade(now);
+        }
         _kit.Turns.Forget(this);
         _kit.Turns.Take(this, () => _stage.Show(view.Room, _fort!.Fort.Season, isClose: view.Holiday is not null));
         (_crew.Visible, _idle.Visible) = (view.Holiday is null, view.Holiday is not null);
@@ -165,14 +213,14 @@ internal sealed partial class InsidePage : Control, IOpenPage
             AddChild(_tabs);
         }
         _auto?.QueueFree();
-        _auto = view.Tiles?.Auto is { } auto && _part == Part.Main ? Auto(auto) : null;
+        _auto = view.Tiles?.Auto is { Does: not null } auto && _part == Part.Main ? Auto(auto) : null;
         if (_auto is not null) AddChild(_auto);
 
         if (isOther || _sheetIs != _part)
         {
             _sheet?.QueueFree();
             (_sheetIs, _sheetOf) = (_part, view.Building);
-            _sheet = _part switch { Part.Upgrades => new UpgradesSheet(_kit, _open, _playing), Part.Beds => new BedsSheet(_kit), _ => InsideSheet.For(view, _kit, _playing, _goes) };
+            _sheet = _part switch { Part.Upgrades => new UpgradesSheet(_kit, OpenUpgrade, Buy), Part.Beds => new BedsSheet(_kit), _ => InsideSheet.For(view, _kit, _playing, _goes) };
             AddChild(_sheet);
         }
         // Whoever is in hand hangs over everything.
@@ -210,7 +258,6 @@ internal sealed partial class InsidePage : Control, IOpenPage
         Kit.Pieces.Switch turns = new(_kit, auto.IsOn, _ => { if (auto.Does is { } does) _playing.Does(does); })
         {
             Tip = new(Line.Of("fort-page/inside/auto"), Line.Of("fort-page/inside/auto-says")),
-            WhyNot = auto.Does is null ? [Line.Of("fort-page/inside/auto-first")] : [],
             SizeFlagsVertical = SizeFlags.ShrinkCenter,
         };
         row.AddChild(turns);
@@ -223,7 +270,7 @@ internal sealed partial class InsidePage : Control, IOpenPage
         (_chooser, _asked) = (null, seat);
         if (seat is not { Job: { } job } || _playing.Game() is not { } game) return;
         Line title = seat.IsBed ? Line.Of("fort-page/inside/who-heals") : seat.Who is { } now ? Line.Of("fort-page/inside/who-instead", ("who", now.Name)) : Line.Of("fort-page/inside/who-works");
-        AddChild(_chooser = new(_kit, title, game.Candidates(_building, job, seat.Who?.Unit), one => game.PlaceFor(one.Who.Unit, _building, seat.Who?.Unit, job).Gain, seat.Who is { } works ? game.ToNoJob(works.Unit) : null, Do, () => Choose(null)));
+        AddChild(_chooser = new(_kit, title, game.Def(_building).Jobs.First(one => one.Name == job).Skill, game.Candidates(_building, job, seat.Who?.Unit), one => game.PlaceFor(one.Who.Unit, _building, seat.Who?.Unit, job).Gain, seat.Who is { } works ? game.ToNoJob(works.Unit) : null, Do, () => Choose(null)));
         Place();
     }
 
@@ -235,16 +282,18 @@ internal sealed partial class InsidePage : Control, IOpenPage
         Lie(_stage, new(0, TopBar.High, left, room));
         Lie(_crew, new(0, TopBar.High + room, left, Crew.High));
         Lie(_idle, new(0, TopBar.High + room, left, Crew.High));
-        Lie(_name, new(16, TopBar.High + 14, left - 32, 64));
+        Lie(_close, new(14, TopBar.High + 16, 52, 52));
+        Lie(_toTree, new(14, TopBar.High + 80, _toTree.GetCombinedMinimumSize().X, (float)ButtonSize.Small));
+        Lie(_name, new(78, TopBar.High + 14, left - 94, 64));
         Lie(_carving, new(left, TopBar.High, Strip, high));
         Lie(_above, new(left + Strip, TopBar.High, Size.X - left - Strip, high * .45f));
         Lie(_below, new(left + Strip, Size.Y - high * .5f, Size.X - left - Strip, high * .5f));
         Lie(_before, new(14, TopBar.High + room / 2 - 26, 52, 52));
         Lie(_next, new(left - 66, TopBar.High + room / 2 - 26, 52, 52));
-        Lie(_close, new(Size.X - Edge - 44, TopBar.High + 8, 48, 48));
-        Lie(_tabs, new(from, TopBar.High + 6, wide - 60, 54));
-        Lie(_auto, new(Size.X - Edge - 220, TopBar.High + 8, 160, 48));
+        Lie(_tabs, new(from, TopBar.High + 6, wide, 54));
+        Lie(_auto, new(Size.X - Edge - 160, TopBar.High + 8, 160, 48));
         Lie(_sheet, new(from, TopBar.High + Head + 6, wide, high - Head - Edge - 6));
+        _opened?.Stand(left, Size.Y, _building);
         const float Least = 3 * 148;
         float chooser = _chooser is null ? 0 : Math.Min(room - 20, _chooser.HighFor(left - 28));
         Lie(_chooser, new(14, TopBar.High + room - chooser - 8, Math.Max(Least, left - 28), chooser));

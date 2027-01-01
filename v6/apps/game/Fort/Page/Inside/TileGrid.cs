@@ -38,8 +38,6 @@ internal sealed partial class TileGrid : Control
     /// <summary>What is painted with. Null: nothing, a press takes up.</summary>
     public int? Brush { get; set; }
 
-    /// <summary>A press empties a tile.</summary>
-    public bool Clears { get; set; }
 
     /// <param name="first">The first tile that is seen.</param>
     public void Show(TilesView view, TilesPlan plan, int first, string? skill)
@@ -126,11 +124,11 @@ internal sealed partial class TileGrid : Control
             return true;
         }
         TileView tile = view.Tiles[_first + place];
-        if (Clears || Brush is not null)
+        if (Brush is not null)
         {
-            if (tile.Brush == (Clears ? null : Brush)) return false;
+            if (tile.Brush == Brush) return false;
             _kit.Sound("click");
-            _does(view.Paint(tile.Number, Clears ? null : Brush));
+            _does(view.Paint(tile.Number, Brush));
         }
         else if (!isDrawn && tile.Brush is { } painted)
         {

@@ -205,9 +205,9 @@ public sealed partial class FortPage : Screen<FortPageView>
         return true;
     }
 
-    internal void ShowTree()
+    internal void ShowTree(Key<BuildingKind>? picks = null, Action? back = null)
     {
-        _tree.Visible = true;
+        _tree.Open(picks, back);
         _kit.Sound("open");
     }
 
@@ -215,11 +215,13 @@ public sealed partial class FortPage : Screen<FortPageView>
     {
         _tree.Visible = false;
         _kit.Sound("close");
+        _tree.GoBack();
     }
 
     // The sign is in hand over the fort, where the green places are.
     private void BuildFromTree(Key<BuildingKind> building)
     {
+        _tree.Back = null;
         CloseTree();
         if (_layer != Goes.Build) Switch(Goes.Build);
         _build.Take(building);

@@ -101,12 +101,13 @@ internal static class FortTrial
             foreach (Command start in TeachingTrial.Lessons(() => game)) game = rules.Read(rules.Apply(game, start).State);
             (kit.Book.Game, shown) = (game, game.FortPageView(coming: null));
         }
-        InsidePage page = new(kit, new(new Control(), _ => { }), new(() => game, _ => false, (_, _, _) => { }, _ => { }, _ => { }), building, goes, () => { });
+        InsidePage page = new(kit, new(new Control(), _ => { }), new(() => game, _ => false, (_, _, _) => { }, _ => { }, _ => { }), building, goes, _ => { }, () => { });
         page.Ready += async () =>
         {
             for (int frame = 0; frame < 2; frame++) await page.ToSignal(page.GetTree(), SceneTree.SignalName.ProcessFrame);
             page.Show(shown, null);
             if (view.Contains("upgrades")) page.Open(InsidePage.Part.Upgrades);
+            if (view.Contains("opened")) page.OpenUpgrade(ToOpen(page.View!.Upgrades, view));
             if (view.Contains("beds")) page.Open(InsidePage.Part.Beds);
             if (view.Contains("plate") && page.Sheet is NeedSheet need) need.Ask(page.View!.Need!.Plates[0]);
             if (view.Contains("brush") && page.Sheet is TilesSheet tiles) tiles.Take(0);
@@ -114,6 +115,13 @@ internal static class FortTrial
             if (view.Contains("who")) page.Ask(page.View!.Seats.First());
         };
         return page;
+    }
+
+    /// <summary>"-opened" a good the building can learn to make, "-opened-toggle" a toggle, "-opened-own" one of its own.</summary>
+    private static UpgradeView ToOpen(UpgradesView upgrades, string view)
+    {
+        UpgradeSort sort = view.Contains("toggle") ? UpgradeSort.Toggle : view.Contains("own") ? UpgradeSort.Own : UpgradeSort.Good;
+        return upgrades.Tiers.SelectMany(tier => tier.Upgrades).Where(one => one.Sort == sort).OrderBy(one => one.State == UpgradeState.Bought).First();
     }
 
     private static async Task HoldOverAGuest(InsidePage page)

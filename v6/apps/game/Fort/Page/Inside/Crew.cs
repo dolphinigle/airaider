@@ -23,7 +23,7 @@ internal sealed partial class Crew : Control
     public Crew(KitTools kit, Action<SeatView> asks, Action<Command> does)
     {
         (_kit, _asks, _does, MouseFilter, ClipContents) = (kit, asks, does, MouseFilterEnum.Ignore, true);
-        AddChild(_land = new(kit, "paper/buildings/farm/br", fills: true) { Modulate = Colors.White with { A = .2f } });
+        AddChild(_land = new(kit, "paper/workers", fills: true) { Modulate = Colors.White with { A = .3f } });
         _cards.AddThemeConstantOverride("separation", (int)Between);
         AddChild(_cards);
         Resized += Place;
@@ -33,8 +33,6 @@ internal sealed partial class Crew : Control
     {
         if (_view is { } before && before.Building == view.Building && before.Seats == view.Seats && before.ForSale == view.ForSale) return;
         _view = view;
-        _land.Key = $"paper/buildings/{view.Building}/br";
-        _land.Visible = _kit.Pictures.Has(_land.Key);
         foreach (Node old in _cards.GetChildren())
         {
             _cards.RemoveChild(old);

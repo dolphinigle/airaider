@@ -293,10 +293,17 @@ internal sealed partial class OpenGame : Node
     private void NotYet() => _toasts.Say(_kit, Line.Of("fort-page/not-yet"), Tone.Plain);
 
     /// <summary>A building's page. From another page it lies over that one, and closing goes back there.</summary>
-    private void Inside(Key<BuildingKind> building)
+    internal void Inside(Key<BuildingKind> building)
     {
         if (_pages is [.., InsidePage open] && IsInstanceValid(open) && open.IsInsideTree()) open.GoTo(building);
-        else OpenPage(() => new InsidePage(_kit, _open, _playing, building, Go, _open.CloseTop));
+        else OpenPage(() => new InsidePage(_kit, _open, _playing, building, Go, ToTree, _open.CloseTop));
+    }
+
+    /// <summary>From a building's page to its sign in the tree; closing that leads back to the page (point 4445).</summary>
+    private void ToTree(Key<BuildingKind> building)
+    {
+        _open.CloseAll();
+        _page.ShowTree(building, () => Inside(building));
     }
 
     private void ShowGood(Key<Good> good)

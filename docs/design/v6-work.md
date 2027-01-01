@@ -181,17 +181,14 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 | 4362 | every skill and attribute in the sort menu, always, in every list and the row at the fort | |
 | 4363 | the splash on a sheet whole, 3:4, smaller where there is less height; captives and teaching too | |
 | 4366, 4370 | the new building's animation, then its popup with the tier picture | built, folder 3 |
-| 4367 | "Who works here?": the job's skill, level of cap, stars, in v5's order | |
 | 4368 | the order in which a room's places fill | folder 4 (`rooms.json`) |
 | 4369 | a right-click on anybody, everywhere, opens their page over what one was doing | with 3.18 |
 | 4371, 4372 | some buildings open at a Prestige tier | the table from folder 4 |
 | 4373 | the building tree: a drawn banner in place of the pole | the picture from folder 4 |
 | 4376 | a switch says what it is when one hovers it; no padlock on a locked one | |
 | 4377 | the idle sign on a small card, where the workplace's is | |
-| 4378 | **first of this list (raised twice):** the tabs flat, as E-0675 mock/play/farm.html; a frieze of its own for the workers' strip | the frieze from folder 4 |
-| 4379, 4380 | no "Empty a tile"; Auto only once it is bought; one more worker only at the free place | |
+| 4378 | the tabs flat, as E-0675 mock/play/farm.html | built, comes with folder 1's push |
 | 4444 | "Stop at" only once Auto II is bought, beside "Always keep"; refused before (Work.md) | |
-| 4382, 4383, 4394 | the Upgrades sheet: each tier's row begins with its picture; a pressed upgrade comes up from the bottom (`screens/building-20-upgrade-opened.jpg`, accepted) | the words from folder 4; until then a plain question before it is bought |
 | 4384, 4389 | an empty place has a picture by the Gate's tier, above and below | the pictures from folder 4 (`fort/rooms/site-t1..6[-below]`) |
 | 4385 | in Build a room held down is dragged, a double click opens the building (4441; in place of 4374) | |
 | 4441 | a room on the fort opens its building's page by a double click, in Build too; a single click opens nothing | |
@@ -199,7 +196,6 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 | 4388 | the flag's pole and cloth drawn | the pictures from folder 4 |
 | 4390 | the quest screens as their concept pictures; a press on a quest opens its squad | folder 3, with 5.10 |
 | 4391, 4442 | one way back everywhere: on every full screen the same Back arrow at the top left (4442), on a popup or dialog the round cross at its own top right; a test that every page has it | |
-| 4445 | on every building's page a small button "View building tree" beside the Back arrow; the tree opens with that building picked, Back returns | |
 | 4446 | the building tree's details: "Who works here" (job, skill, places; the workers' faces, or the three best for it) and "What it gives" (goods by tier, or Morale, Prestige, its use) | |
 | 4447 | the building tree is the menu of all buildings: one that stands opens from there too (button, or double click on its sign), each of several Dormitories by itself | |
 
