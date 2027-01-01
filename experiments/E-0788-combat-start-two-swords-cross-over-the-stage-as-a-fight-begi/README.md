@@ -27,9 +27,9 @@ Codex subscription, one call each, both used as they came: `start` (an edit of `
 
 | From | To | What |
 |---|---|---|
-| 0 | .2 | the swords fly in from both edges, turning, with speed streaks; the stage darkens by .42. Heard: `effect/sword-drawn` at .7 |
-| .2 | .36 | they clash in an X (each 41 degrees up, 640 long, crossing at y 330 of 900): white flash, 46 sparks that fall, a ring that widens until .58; the stage shakes 13 points and the swords spring back a little. Heard: `effect/swords-clash` exactly at .2 |
-| .26 | .44 | the ribbon of Quest Complete unrolls from its middle, level; the words land from 1.35 times their size |
+| 0 | .2 | the swords fly in from both edges, turning, with speed streaks; the stage keeps its light (point 4337: no darkening). Heard: `effect/sword-drawn` at .7 |
+| .2 | .36 | they clash in an X (each 41 degrees up, 640 long, crossing at y 330 of 900): a short white glow, the drawn burst `quest-ui/clash` that grows from 260 to 640 wide and fades until .62, 46 sparks that fall; the stage shakes 13 points and the swords spring back a little. Heard: `effect/swords-clash` exactly at .2 |
+| .26 | .44 | the drawn `quest-ui/ribbon`, 904 wide, unrolls from its middle, level: each half keeps its outer end and is uncovered towards the middle; the words land from 1.35 times their size |
 | | 1.05 | all stands |
 | 1.05 | 1.3 | the swords leave the way they came, the words go, the ribbon rolls up; the first blow may fall |
 
