@@ -19,14 +19,14 @@ internal sealed partial class KitTrial
             await Settle(30);
             Must(player.At == stands && All<PaceButton>().Any(button => button.IsLit), "Escape lets the quest stand still");
             await Key(Godot.Key.Escape);
-            await Click(Middle(All<PaceButton>()[Pace.Speeds.Count - 1]));
+            await Click(Middle(All<PaceButton>()[Pace.Speeds.Count]));
             HashSet<int> seen = [];
             for (int frame = 0; frame < LongestWait && player.At < player.Parts - 1; frame++)
             {
                 seen.Add(player.At);
                 // Whoever presses reads fast; a fight has nothing to read, and goes by its button.
                 await Key(Godot.Key.Space);
-                if (frame % 3 == 0 && All<PaceButton>() is { Count: > 2 } buttons) await Click(Middle(buttons[^2]));
+                if (frame % 3 == 0 && All<PaceButton>() is { Count: > 2 } buttons) await Click(Middle(buttons[0]));
             }
             Must(seen.Count == player.Parts - 1, "every part of the quest was watched", seen.Count);
         });

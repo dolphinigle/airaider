@@ -26,11 +26,12 @@ internal sealed partial class PlayHead : Control
     {
         (_kit, _pace, _title, _place, MouseFilter) = (kit, pace, kit.Book.Say(show.Called), kit.Book.Say(show.Place), MouseFilterEnum.Ignore);
         _buttons.AddThemeConstantOverride("separation", (int)Apart);
+        // At the free end of the row, as it is only there in a battle.
+        Add(_battle = new(kit, Line.Of("playback/skip-battle"), skipBattle));
         foreach (int speed in Pace.Speeds) Add(_speeds[speed] = new(kit, new Line("playback/speed", [new("times", Amount.Of(speed))]), () => Set(() => pace.Speed = speed)));
         Add(_auto = new(kit, Line.Of("playback/auto"), () => Set(() => pace.IsAuto = !pace.IsAuto)));
         Add(_pause = new(kit, Line.Of("playback/pause"), () => Set(() => pace.IsPaused = !pace.IsPaused)));
         _buttons.AddChild(new Control { CustomMinimumSize = new(BetweenGroups, 0), MouseFilter = MouseFilterEnum.Ignore });
-        Add(_battle = new(kit, Line.Of("playback/skip-battle"), skipBattle));
         Add(new(kit, Line.Of("playback/skip-quest"), skipQuest));
         AddChild(_buttons);
         Resized += Place;
@@ -42,7 +43,7 @@ internal sealed partial class PlayHead : Control
 
     /// <summary>There is something to skip and to hurry.</summary>
     public bool HasButtons { set => _buttons.Visible = value; }
-    /// <summary>Only then there is a battle to skip. Its place stays free, so no button ever moves from under the mouse.</summary>
+    /// <summary>Only then there is a battle to skip. No other button moves for it.</summary>
     public bool IsFighting { set => (_battle.Modulate, _battle.MouseFilter) = value ? (Colors.White, MouseFilterEnum.Stop) : (Colors.Transparent, MouseFilterEnum.Ignore); }
 
     /// <param name="stop">From 1. None: they are not on the way.</param>

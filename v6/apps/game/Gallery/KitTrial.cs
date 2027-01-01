@@ -7,7 +7,10 @@ using Misfits.Game.Fort.Page.Held;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Layers;
 using Misfits.Game.Kit.Pieces;
+using Misfits.Game.Pictures;
 using Misfits.Game.Screens;
+using Misfits.Game.Sound;
+using Misfits.Media;
 using Misfits.Session;
 using Misfits.Units;
 using Misfits.Views;
@@ -18,6 +21,8 @@ namespace Misfits.Game.Gallery;
 internal sealed partial class KitTrial(Node on, KitTools kit, OpenThings open)
 {
     private readonly List<string> _faults = [];
+    private readonly IMediaSource _media = MediaHere.Open(out _);
+    private SoundPlayer? _sounds;
 
     public static async void Run(Node on, KitTools kit, OpenThings open)
     {
@@ -81,6 +86,9 @@ internal sealed partial class KitTrial(Node on, KitTools kit, OpenThings open)
         under.AddChild(toasts);
         OpenGame opened = new(kit, open, toasts, under, new Saves(Path.Combine(folder, "saves")), folder);
         under.AddChild(opened);
+        // Nobody listens, but what is heard must not break what is seen.
+        if (_sounds is null) on.AddChild(_sounds = new(_media));
+        opened.Sounds(_sounds, _media);
         opened.GoOn();
         await Settle();
         return (under, opened);

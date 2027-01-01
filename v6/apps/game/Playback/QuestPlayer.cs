@@ -113,7 +113,8 @@ internal sealed partial class QuestPlayer(PlayTools tools, Func<Key<Skill>, Line
         _head.Lights();
         _tools = tools with { Sharpness = Scaling() * GetViewport().GetStretchTransform().Scale.X };
         AddChild(_scene = Made(_chapters[chapter]));
-        MoveChild(_scene, 1);
+        // Under what lies over every scene, whatever else hangs here.
+        MoveChild(_scene, _head.GetIndex());
         _head.Goes(_chapters[chapter] is Chapter.At ? chapter : null, tools.Show.Stops.Count);
         _head.IsFighting = false;
         _head.HasButtons = _chapters[chapter] is not Chapter.Home;
