@@ -258,7 +258,7 @@ internal sealed partial class InventoryPage : Control, IOpenPage
         Lie(this, _use, new(Middle + 86, UseTop, MiddleWide - 172, 72));
         if (_moment != Moment.Chooses) return;
         _sell = new(_kit, Line.Of("inventory/sell"), () => Sell(item), Deed.Plain, ButtonSize.Small, price: ("company-numbers/gold", item.Price));
-        float wide = _sell.CustomMinimumSize.X + 30;
+        float wide = _sell.CustomMinimumSize.X;
         Lie(this, _sell, new(Middle + MiddleWide - wide, SceneTop, wide, 46));
     }
 

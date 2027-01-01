@@ -20,10 +20,12 @@ using Misfits.Game.People;
 using Misfits.Game.People.Captives;
 using Misfits.Game.People.Items;
 using Misfits.Game.People.Relics;
+using Misfits.Game.People.Spirits;
 using Misfits.Game.People.Teaching;
 using Misfits.Game.Playback;
 using Misfits.Game.Report;
 using Misfits.Game.Sound;
+using Misfits.Game.WeekEnd;
 using Misfits.Media;
 using Misfits.Modules;
 using Misfits.Quests;
@@ -229,6 +231,8 @@ internal sealed partial class OpenGame : Node
             case Goes.Teaching: OpenTeaching(null); break;
             case Goes.Relics: OpenPage(() => new RelicsPage(_kit, _open, _playing, (item, relic) => OpenPage(() => new InventoryPage(_kit, _open, _playing, Go, _open.CloseTop, (item, relic))), Go, _open.CloseTop)); break;
             case Goes.Inventory: OpenPage(() => new InventoryPage(_kit, _open, _playing, Go, _open.CloseTop)); break;
+            case Goes.Morale: OpenSpirits(Units.Standing.Merc); break;
+            case Goes.Terror: OpenSpirits(Units.Standing.Thrall); break;
             case Goes.Captives: OpenPage(() => new CaptivesPage(_kit, _playing, game.Desk.Get(Captives, KeptList.From(CaptivesPage.AtFirst)).State, left => game.Desk.Set(Captives, KeptList.From(left)), Go, _open.CloseTop)); break;
             case Goes.Quests: OpenPage(() => new QuestsPage(_kit, _playing, new(quest => _game!.Ask(Chances.OfCard, quest), quest => _game!.Ask(Fitting.OfCard, quest)), Go, _open.CloseTop)); break;
             // Once a year lies in the cellar, all of them are there, this week's with them.
@@ -236,12 +240,30 @@ internal sealed partial class OpenGame : Node
             case Goes.Newspaper: OpenPaper(null); break;
             case Goes.Calendar: OpenPage(() => new CalendarPage(_kit, _paper, week => OpenPaper(week), _open.CloseTop)); break;
             case Goes.WeekReport: OpenReport(Line.Of("report/back"), _open.CloseTop); break;
-            case Goes.EndWeek:
-                _waited = 0;
-                if (game.BeginWeek(new EndWeek()) is { } no) _toasts.Say(_kit, no.Why, Tone.Bad);
-                break;
+            case Goes.EndWeek: OpenPage(() => new EndWeekPage(_kit, new(_playing, Go, OpenPerson), quest => _game!.Ask(Chances.OfCard, quest).Last, EndTheWeek, _open.CloseTop)); break;
             default: NotYet(); break;
         }
+    }
+
+    /// <summary>From "End the week?", which closes as the week begins to end.</summary>
+    private void EndTheWeek()
+    {
+        if (_game is not { } game) return;
+        _waited = 0;
+        if (game.BeginWeek(new EndWeek()) is { } no) _toasts.Say(_kit, no.Why, Tone.Bad);
+        else _open.CloseTop();
+    }
+
+    /// <summary>Morale and Terror are the same page of two sides: from one to the other, the first closes.</summary>
+    private void OpenSpirits(Units.Standing whose)
+    {
+        if (_pages is [.., SpiritsPage last] && IsInstanceValid(last) && last.IsInsideTree())
+        {
+            if (last.Whose == whose) return;
+            _pages.Remove(last);
+            _open.CloseTop();
+        }
+        OpenPage(() => new SpiritsPage(_kit, _playing, whose, OpenPerson, Go, _open.CloseTop));
     }
 
     private void OpenTeaching(LessonAsked? asked)

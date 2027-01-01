@@ -8,6 +8,7 @@ using Misfits.Game.Fort.Page.Held;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Layers;
 using Misfits.Game.Kit.Pieces;
+using Misfits.Game.WeekEnd;
 using Misfits.Game.Pictures;
 using Misfits.Game.Screens;
 using Misfits.Game.Sound;
@@ -61,6 +62,8 @@ internal sealed partial class KitTrial(Node on, KitTools kit, OpenThings open)
         for (int week = 1; week <= Weeks; week++)
         {
             await Click(Middle(board));
+            await Settle(20);
+            await Click(Middle(((Control)open.FindChildren("*", owned: false).Last(node => node is EndWeekPage)).FindChildren("*", owned: false).OfType<WoodenBoard>().First()));
             await Until(() => game.Week > week);
             Must(game.Week == week + 1, "the board ends the week", game.Week);
             await Until(() => !open.IsGroundOnTop);

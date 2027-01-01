@@ -12,7 +12,7 @@ namespace Misfits.Game.People.Relics;
 /// <param name="uses">Takes an orb to it.</param>
 internal sealed partial class RelicSheet(KitTools kit, Action<Command> does, Action<ItemView> uses, Action<RelicSheetView> sells) : Control
 {
-    private const float Edge = 26, Picture = 292, EffectHigh = 58, ButtonHigh = 58;
+    private const float Edge = 26, Picture = 292, EffectHigh = 58, ButtonHigh = 58, StoryHigh = 120;
     private RelicSheetView? _of;
 
     public void Show(RelicSheetView of)
@@ -24,14 +24,16 @@ internal sealed partial class RelicSheet(KitTools kit, Action<Command> does, Act
         float wide = Size.X - 2 * Edge, y = 20;
         Put(new PictureBox(kit, "relics/" + card.Thing), new((Size.X - Picture) / 2, y, Picture, Picture));
         y += Picture + 6;
-        Put(new Words(kit, card.Name, TextSize.Title, Weight.Heavy) { Align = HorizontalAlignment.Center, GivesWay = true }, new(Edge, y, wide, 50));
+        Put(new Words(kit, card.Name, TextSize.Title, Weight.Heavy) { Align = HorizontalAlignment.Center, GivesWay = true, Least = 20 }, new(Edge, y, wide, 50));
         y += 50;
         Put(new Words(kit, of.Kind, TextSize.Plain, Weight.Bold) { Align = HorizontalAlignment.Center, GivesWay = true, Ink = Colours.Faint }, new(Edge, y, wide, 30));
         y += 34;
         Put(new StarRow(card.Star) { IsCentred = true }, new(Edge, y, wide, 34));
         y += 42;
-        Put(new Words(kit, of.Story, TextSize.Plain) { Align = HorizontalAlignment.Center, Wraps = true }, new(Edge, y, wide, 120));
-        y += 128;
+        Words story = new(kit, of.Story, TextSize.Plain) { Align = HorizontalAlignment.Center, Wraps = true };
+        float high = Math.Max(StoryHigh, story.HighAt(wide));
+        Put(story, new(Edge, y, wide, high));
+        y += high + 8;
         foreach (EffectView effect in card.Effects)
         {
             Put(new EffectRow(kit, effect), new(Edge, y, wide, EffectHigh - 6));

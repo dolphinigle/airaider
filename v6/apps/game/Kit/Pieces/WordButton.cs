@@ -12,7 +12,9 @@ public enum ButtonSize { Small = 46, Usual = 58, Large = 68 }
 public sealed partial class WordButton : Pressable
 {
     private const float LongFrom = 4.2f, IconShare = .62f;
+    private const int LeastLetters = 15;
     private readonly Deed _deed;
+    private readonly float _high;
     private readonly Words _words;
     private readonly HBoxContainer _inside = new() { MouseFilter = MouseFilterEnum.Ignore, Alignment = BoxContainer.AlignmentMode.Center };
     private readonly Icon? _icon;
@@ -23,11 +25,11 @@ public sealed partial class WordButton : Pressable
     /// <param name="price">What it takes: an icon and how much.</param>
     public WordButton(KitTools kit, Line words, Action does, Deed deed = Deed.Plain, ButtonSize size = ButtonSize.Usual, string? icon = null, (string Icon, Amount HowMuch)? price = null) : base(kit, does)
     {
-        _deed = deed;
+        (_deed, _high) = (deed, (float)size);
         TextSize letters = size == ButtonSize.Small ? TextSize.Plain : TextSize.Strong;
         string says = kit.Book.Say(words);
         float high = (float)size, wide = Words.WidthOf(says, letters, Weight.Bold);
-        _words = new(says, letters, Weight.Bold) { Align = HorizontalAlignment.Center, GivesWay = true, SizeFlagsHorizontal = SizeFlags.ExpandFill, SizeFlagsStretchRatio = 1 };
+        _words = new(says, letters, Weight.Bold) { Align = HorizontalAlignment.Center, GivesWay = true, Least = LeastLetters, SizeFlagsHorizontal = SizeFlags.ExpandFill, SizeFlagsStretchRatio = 1 };
         _inside.AddThemeConstantOverride("separation", 10);
         if (icon is not null)
         {
@@ -64,7 +66,7 @@ public sealed partial class WordButton : Pressable
     protected override void Changed()
     {
         if (_working is null) return; // the base sets its state before there is anything inside
-        float side = CustomMinimumSize.Y * .36f;
+        float side = _high * .36f;
         (_inside.Position, _inside.Size) = (new(side, Down()), new(Size.X - 2 * side, Size.Y));
         _words.Ink = Look().Words;
         if (_icon is not null) _icon.IsGrey = State == PressState.Impossible;
