@@ -25,7 +25,8 @@ internal sealed partial class BoardTrial : Node
         _page = new(kit, new(() => _game.Reading, command => _game.Do(command).Refused is null, (_, _, _) => { }, _ => { }, _ => { }), new(quest => _game.Ask(Chances.OfCard, quest), quest => _game.Ask(Fitting.OfCard, quest)), _ => { }, closes);
     }
 
-    public static void Open(KitTools kit, OpenThings open, string view)
+    /// <returns>Whether every chance on it is worked out.</returns>
+    public static Func<bool> Open(KitTools kit, OpenThings open, string view)
     {
         BoardTrial trial = new(kit, open.CloseTop);
         trial._page.AddChild(trial);
@@ -33,6 +34,7 @@ internal sealed partial class BoardTrial : Node
         trial.Show();
         if (view != "board" && trial._game.Reading.PlanNow().Quest is { } quest) trial._page.OpenSquad(quest);
         if (view == "items") trial._page.OpenItems(1);
+        return () => trial._game.Reading.QuestBoardView().Notices.All(notice => trial._game.Ask(Chances.OfCard, notice.Id).IsKnown);
     }
 
     public override void _Process(double delta)

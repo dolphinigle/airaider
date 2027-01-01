@@ -21,6 +21,7 @@ internal sealed partial class BuildLayer : Control
     private readonly RoomPictures _rooms;
     private readonly Control _marks = new() { MouseFilter = MouseFilterEnum.Ignore, ClipContents = true };
     private readonly Shelf _shelf;
+    private readonly ComingLayer _coming;
     private readonly Dictionary<Spot, PlaceMark> _laid = [];
     private Playing? _playing;
     private BuildView? _view;
@@ -34,6 +35,7 @@ internal sealed partial class BuildLayer : Control
     {
         (_kit, _stage, _rooms, MouseFilter, Visible) = (kit, stage, new(kit.Tables), MouseFilterEnum.Ignore, false);
         AddChild(_marks);
+        AddChild(_coming = new(kit, stage));
         AddChild(_shelf = new(kit, Pick, () => goes(Goes.BuildingTree)));
         stage.Moved += Follow;
         stage.Pressed += Press;
@@ -41,11 +43,19 @@ internal sealed partial class BuildLayer : Control
         Resized += Place;
     }
 
-    /// <summary>The first room of a building stands.</summary>
+    /// <summary>The first room of a building stands, and was seen coming.</summary>
     public event Action<Key<BuildingKind>>? Built;
+
+    /// <summary>Done when the fort may show what was built: until then it is seen coming here.</summary>
+    public Task Came => _coming.Came;
+    /// <summary>The fort shows it now.</summary>
+    public void Stands() => _coming.Stands();
 
     /// <summary>Above it the camera shows the fort.</summary>
     public static float ShelfHigh => Shelf.High + Edge;
+
+    /// <summary>A building as it will look where it stands.</summary>
+    public Func<Key<BuildingKind>, string>? PictureOf { private get; set; }
 
     /// <summary>Where the panel begins from the top.</summary>
     public float PanelTop { private get; set; }
@@ -68,6 +78,7 @@ internal sealed partial class BuildLayer : Control
     public void End()
     {
         Visible = false;
+        _coming.Clear();
         (_sign, _place, _lifted, _asksAgain) = (null, null, null, false);
     }
 
@@ -142,9 +153,9 @@ internal sealed partial class BuildLayer : Control
     private void Do(Command does)
     {
         if (_playing?.Does(does) != true) return;
-        _kit.Sound(SoundOf(does));
         Drop();
-        if (does is Misfits.Fort.Build { Building: var building }) Built?.Invoke(building);
+        if (does is Misfits.Fort.Build build) _coming.Begin(Coming.Building, build.Where, PictureOf?.Invoke(build.Building) ?? "", () => Built?.Invoke(build.Building));
+        else _kit.Sound(SoundOf(does));
     }
 
     private static string SoundOf(Command does) => does switch
@@ -153,7 +164,7 @@ internal sealed partial class BuildLayer : Control
         OpenPlace => "build-land",
         MoveBuilding => "build-cloth",
         Demolish or ClosePlace => "build-off",
-        _ => "build-tools",
+        _ => "click",
     };
 
     private void Lay()

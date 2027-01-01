@@ -18,17 +18,21 @@ internal sealed partial class HitNumbers(KitTools kit, BattleStage stage) : Node
     private const float OfPage = BattleStage.Wide / 1600, Tilt = -.09f;
     private const double Great = 1.15, Small = .8, Fades = .24, SlipAfter = .07, SlipPops = .13;
     private const float Crit = 205, CritResisted = 170, Weak = 132, Plain = 104, Resisted = 84, Least = 62;
+    /// <summary>How far a small one rises; and nothing is written over this.</summary>
+    private const float Rises = 46, Highest = 110;
     private static readonly Color Ink = new("#17100c"), White = new("#ffffff"), Green = new("#46b54c"), Red = new("#dc4a3a"), Heals = new("#4fae3a");
 
     /// <param name="word">CRIT. None: a plain blow.</param>
     private sealed class One(string text, Vector2 at, float size, Color rim, string? word, Match match)
     {
         public string Text => text;
-        public Vector2 At => at;
+        public Vector2 At { get; set; } = at;
         public float Size => size;
         public Color Rim => rim;
         public string? Word => word;
         public Match Match => match;
+        /// <summary>From its line to its top: with the word over it, and with the way a small one rises.</summary>
+        public float High => word is null ? size * .75f + Rises : size * 1.25f;
         public double Age { get; set; }
         public double Lasts => word is null ? Small : Great;
     }
@@ -66,6 +70,15 @@ internal sealed partial class HitNumbers(KitTools kit, BattleStage stage) : Node
         foreach (One one in _all) Print(one);
     }
 
+    /// <summary>Over those still to be read there, or, where the stage ends above them, under them.</summary>
+    /// <param name="line">Where it would stand if it were alone.</param>
+    public static float Free(float line, float high, IReadOnlyList<(float Top, float Line)> there)
+    {
+        if (!there.Any(other => other.Top < line && other.Line > line - high)) return line;
+        float over = there.Min(other => other.Top);
+        return over - high >= Highest ? over : there.Max(other => other.Line) + high;
+    }
+
     private void Hit(Struck struck, Element element, bool isCritical)
     {
         float size = (isCritical, struck.Match) switch
@@ -82,15 +95,15 @@ internal sealed partial class HitNumbers(KitTools kit, BattleStage stage) : Node
     private void Say(string text, Who who, float size, Color rim, string? word = null, Match match = Match.Usual)
     {
         Actor one = stage[who];
-        // Beside the one before it, if that is still there.
-        int there = _all.Count(other => Math.Abs(other.At.X - one.Position.X) < 120 && other.Age < .5);
-        Vector2 at = one.PointOf(one.IsHuge ? "head" : "chest") - new Vector2(0, 70 * OfPage + there * Plain * .8f);
-        _all.Add(new(text, new(at.X + (who.Side == Side.Squad ? -1 : 1) * 24, Math.Max(at.Y, 330)), size * OfPage * .78f, rim, word, match));
+        Vector2 at = one.PointOf(one.IsHuge ? "head" : "chest") - new Vector2(0, 70 * OfPage);
+        One said = new(text, new(at.X + (who.Side == Side.Squad ? -1 : 1) * 24, Math.Max(at.Y, 330)), size * OfPage * .78f, rim, word, match);
+        said.At = said.At with { Y = Free(said.At.Y, said.High, [.. _all.Where(other => Math.Abs(other.At.X - said.At.X) < 120).Select(other => (other.At.Y - other.High, other.At.Y))]) };
+        _all.Add(said);
     }
 
     private void Print(One one)
     {
-        float age = (float)one.Age, pops = 1 + (one.Word is null ? .3f : .42f) * (1 - Ease(age / .1f)), clear = Math.Clamp((float)((one.Lasts - one.Age) / Fades), 0, 1), up = one.Word is null ? 46 * Ease(age / .6f) : 0;
+        float age = (float)one.Age, pops = 1 + (one.Word is null ? .3f : .42f) * (1 - Ease(age / .1f)), clear = Math.Clamp((float)((one.Lasts - one.Age) / Fades), 0, 1), up = one.Word is null ? Rises * Ease(age / .6f) : 0;
         Vector2 at = one.At - new Vector2(0, up);
         DrawSetTransform(at, Tilt, new(pops, pops));
         float wide = Letters(one.Text, one.Size, 0, one.Rim, clear), wordWide = one.Word is { } word ? Letters(word, one.Size * .4f, -one.Size * .86f, one.Rim, clear) : 0;

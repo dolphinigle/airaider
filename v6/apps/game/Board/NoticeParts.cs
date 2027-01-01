@@ -5,7 +5,6 @@ using Misfits.Game.Kit;
 using Misfits.Game.Kit.Pieces;
 using Misfits.Game.People;
 using Misfits.Game.Playback;
-using Misfits.Items;
 using Misfits.Quests;
 using Misfits.Views;
 
@@ -14,22 +13,22 @@ namespace Misfits.Game.Board;
 /// <summary>A notice's place on the board, with room for its pin and its glow.</summary>
 internal sealed partial class NoticeSlot : Control
 {
-    private const float Above = 14;
+    private const float Above = 12;
     public static readonly float High = NoticeCard.Whole.Y + Above;
 
-    private readonly WordButton _opens;
+    private readonly WordButton _callsBack;
 
-    /// <param name="opens">Over the picture of the one that is picked.</param>
-    public NoticeSlot(NoticeCard card, WordButton opens)
+    /// <param name="callsBack">Over the picture of the one whose squad is ready to leave.</param>
+    public NoticeSlot(NoticeCard card, WordButton callsBack)
     {
-        (Card, _opens, MouseFilter) = (card, opens, MouseFilterEnum.Pass);
+        (Card, _callsBack, MouseFilter) = (card, callsBack, MouseFilterEnum.Pass);
         AddChild(card);
-        AddChild(opens);
+        AddChild(callsBack);
         Resized += () =>
         {
             card.Position = new(MathF.Round((Size.X - card.Size.X) / 2), Above);
-            opens.Size = opens.CustomMinimumSize;
-            opens.Position = card.Position + new Vector2(MathF.Round((card.Size.X - opens.Size.X) / 2), 122);
+            callsBack.Size = callsBack.CustomMinimumSize;
+            callsBack.Position = card.Position + new Vector2(MathF.Round((card.Size.X - callsBack.Size.X) / 2), 122);
         };
     }
 
@@ -37,7 +36,7 @@ internal sealed partial class NoticeSlot : Control
 
     public void Show(QuestNotice notice, Key<Season> season, QuestChance? chance, bool isPlanned, Func<Key<Units.Skill>, Line> nameOf, float sharpness)
     {
-        _opens.Visible = isPlanned;
+        _callsBack.Visible = notice.IsReady;
         Card.Show(notice, season, chance, isPlanned, nameOf, sharpness);
     }
 }
@@ -75,26 +74,6 @@ internal sealed partial class Seats(int all, int filled) : Control
     }
 }
 
-/// <summary>Red wax for the chance to win.</summary>
-internal sealed partial class WaxSeal : Control
-{
-    private static readonly Color Wax = new("#a3211c"), Deep = new("#6f120f"), Light = new("#cf4038");
-
-    public override void _Ready() => MouseFilter = MouseFilterEnum.Ignore;
-
-    public override void _Draw()
-    {
-        Vector2 middle = Size / 2;
-        float round = Size.X / 2 - 3;
-        Vector2[] edge = [.. Enumerable.Range(0, 48).Select(step => step * MathF.Tau / 48).Select(angle => middle + Vector2.FromAngle(angle) * round * (1 + .045f * MathF.Sin(angle * 7) + .025f * MathF.Sin(angle * 11 + 1)))];
-        DrawColoredPolygon([.. edge.Select(point => point + new Vector2(1, 4))], Colours.Shadow);
-        DrawColoredPolygon(edge, Wax);
-        DrawPolyline([.. edge, edge[0]], Deep, 2, true);
-        DrawArc(middle, round * .78f, 0, MathF.Tau, 40, Deep with { A = .7f }, 2.5f, true);
-        DrawArc(middle, round * .86f, MathF.PI * 1.05f, MathF.PI * 1.6f, 20, Light, 3, true);
-    }
-}
-
 /// <summary>Good for us, or bad.</summary>
 internal sealed partial class UpOrDown(bool isGood) : Control
 {
@@ -103,26 +82,20 @@ internal sealed partial class UpOrDown(bool isGood) : Control
     public override void _Draw() => DrawColoredPolygon(isGood ? [new(0, Size.Y), new(Size.X / 2, 0), new(Size.X, Size.Y)] : [Vector2.Zero, new(Size.X, 0), new(Size.X / 2, Size.Y)], isGood ? Colours.Good : Colours.Bad);
 }
 
-/// <summary>Something to be won, small: its picture in the colour of its rarity, and how much of it or how many stars.</summary>
+/// <summary>Something to be won, small: its picture on the printed card of its rarity, and how much of it or how many stars.</summary>
 internal sealed partial class PrizeTile : Control
 {
     public const float Wide = 74, High = 84;
-    private readonly Color _rim;
+    private readonly Star _star;
 
     public PrizeTile(KitTools kit, LootView loot)
     {
-        (Size, MouseFilter) = (new(Wide, High), MouseFilterEnum.Ignore);
-        _rim = loot.Rarity is Key<Rarity> rarity ? Colours.Rarity(LootSigns.StarsOf(rarity)) : Colours.Gilt;
+        (Size, MouseFilter, TextureFilter) = (new(Wide, High), MouseFilterEnum.Ignore, TextureFilterEnum.LinearWithMipmaps);
+        _star = Star.Of(loot.Rarity is { } rarity ? LootSigns.StarsOf(rarity) : 1);
         AddChild(new Icon(kit, LootSigns.Of(loot), loot.Name) { CustomMinimumSize = Vector2.Zero, Position = new(11, 5), Size = new(52, 52) });
         if (loot.HowMuch is { } amount) AddChild(new Words(Numbers.Rounded(amount), TextSize.Small, Weight.Heavy) { Align = HorizontalAlignment.Center, GivesWay = true, Position = new(4, 57), Size = new(Wide - 8, 24) });
         else if (loot.Star is { } star) AddChild(new StarRow(star) { IsCentred = true, Position = new(6, 58), Size = new(Wide - 12, 20) });
     }
 
-    public override void _Draw()
-    {
-        StyleBoxFlat look = new() { BgColor = Colours.Card, BorderColor = _rim, AntiAliasing = true };
-        look.SetBorderWidthAll(4);
-        look.SetCornerRadiusAll(8);
-        DrawStyleBox(look, new(Vector2.Zero, Size));
-    }
+    public override void _Draw() => RarityRim.Draw(this, new(Vector2.Zero, Size), _star);
 }

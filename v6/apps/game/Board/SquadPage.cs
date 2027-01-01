@@ -16,13 +16,15 @@ namespace Misfits.Game.Board;
 /// </summary>
 internal sealed partial class SquadPage : Screen<SquadSheet>
 {
-    private const float Edge = 16, Gap = 14, HeadHigh = 72, BarHigh = 128, SeatGap = 11;
+    private const float Edge = 16, Gap = 14, HeadHigh = 102, BarHigh = 172, SeatGap = 11, Inside = 24;
     private readonly KitTools _kit;
     private readonly Playing _playing;
     private readonly QuestAnswers _answers;
     private readonly Action _people;
     private readonly PictureBox _wood;
-    private readonly WordButton _back, _clear, _auto, _send;
+    private readonly Ornament _bar, _frame;
+    private readonly SignButton _close;
+    private readonly WordButton _clear, _auto, _send;
     private readonly HBoxContainer _tabs = new() { ClipContents = true, MouseFilter = MouseFilterEnum.Pass };
     private readonly NoticeCard _notice;
     private readonly Control _middle = new() { MouseFilter = MouseFilterEnum.Ignore };
@@ -37,14 +39,15 @@ internal sealed partial class SquadPage : Screen<SquadSheet>
     public SquadPage(KitTools kit, Playing playing, QuestAnswers answers, Action people, Action back)
     {
         (_kit, _playing, _answers, _people) = (kit, playing, answers, people);
-        _wood = new(kit, "paper/gallery", fills: true) { Modulate = BoardPage.Wood };
-        _back = new(kit, Line.Of("board/all-quests"), back);
+        _wood = new(kit, BoardPage.Wood, fills: true);
+        (_bar, _frame) = (new(kit, "seat-bar"), new(kit, "map-frame") { ZIndex = 1 });
+        _close = new(kit, "cross", Line.Of("kit/close"), back);
         _clear = new(kit, Line.Of("board/clear"), () => playing.Does(new ClearSquad()));
         _auto = new(kit, Line.Of("board/auto-pick"), Fill);
         _send = new(kit, Line.Of("board/send"), back, Deed.Main, ButtonSize.Large);
         _notice = new(kit, _ => { }) { HasChance = false };
-        _win = new(kit, "quest-and-route/target", Line.Of("board/win"), isGood: true);
-        _hurt = new(kit, "quest-and-route/injury-chance", Line.Of("board/injury"), isGood: false);
+        _win = new(kit, null, Line.Of("board/win"));
+        _hurt = new(kit, "quest-and-route/injury-chance", Line.Of("board/injury"));
         _picker = new(kit, columns: 4);
         _items = new(kit, playing, () => OpenItems(null)) { Visible = false };
         _hand = new(kit, new SquadMoves(this, _picker, playing));
@@ -53,7 +56,7 @@ internal sealed partial class SquadPage : Screen<SquadSheet>
 
     public override void _Ready()
     {
-        foreach (Control part in new Control[] { _wood, _back, _tabs, _notice, _middle, _win, _hurt, _clear, _auto, _send, _picker, _items, _hand }) AddChild(part);
+        foreach (Control part in new Control[] { _wood, _close, _tabs, _notice, _bar, _middle, _frame, _win, _hurt, _clear, _auto, _send, _picker, _items, _hand }) AddChild(part);
         Resized += Place;
         Place();
     }
@@ -68,9 +71,10 @@ internal sealed partial class SquadPage : Screen<SquadSheet>
         _picker.Show(game.Roster(), sheet.Notice.Squad);
         Tabs(game);
         _items.Show(sheet);
-        bool isEmpty = sheet.Notice.Squad.Count == 0, isFull = sheet.Notice.Squad.Count >= sheet.Notice.Size;
+        bool isEmpty = sheet.Notice.Squad.Count == 0;
         _clear.Visible = !isEmpty;
-        _auto.Visible = !isFull;
+        bool isFull = sheet.Notice.Squad.Count >= sheet.Notice.Size;
+        _auto.WhyNot = isFull && game.Refuse(new AutoSquad(sheet.Notice.Squad)) is { } no ? [no.Why] : [];
         _auto.IsWorking = !isFull && !_answers.Fits(sheet.Notice.Id).IsKnown;
         _send.WhyNot = sheet.Lacks switch { SquadLacks.People => [Line.Of("board/needs-people")], SquadLacks.AMerc => [Line.Of("board/needs-a-merc")], _ => [] };
     }
@@ -140,22 +144,22 @@ internal sealed partial class SquadPage : Screen<SquadSheet>
         if (!IsInsideTree() || Size.X <= 0) return;
         float middle = Edge + NoticeCard.Whole.X + Gap, seats = 3 * SeatColumn.Whole.X + 2 * SeatGap, right = middle + seats + Gap, seatTop = Size.Y - BarHigh - SeatColumn.Whole.Y, stageHigh = seatTop - HeadHigh - 10;
         _wood.Size = Size;
-        (_back.Position, _back.Size) = (new(Edge, 7), _back.CustomMinimumSize);
-        (_tabs.Position, _tabs.Size) = (new(Edge + _back.Size.X + Gap, 7), new(Size.X - 2 * Edge - _back.Size.X - Gap, QuestTab.High));
+        (_bar.Position, _bar.Size) = (new(middle - 6, Size.Y - BarHigh + 2), new(seats + 12, BarHigh - 6));
+        (_frame.Position, _frame.Size) = (new(middle, HeadHigh), new(seats, stageHigh));
+        (_close.Position, _close.Size) = (new(Size.X - Edge - BoardPage.CloseSide, 3), new(BoardPage.CloseSide, BoardPage.CloseSide));
+        (_tabs.Position, _tabs.Size) = (new(Edge, 7), new(_close.Position.X - Edge - Gap, QuestTab.High));
         _notice.Position = new(Edge, HeadHigh + 8);
         (_middle.Position, _middle.Size) = (new(middle, HeadHigh), new(seats, Size.Y - HeadHigh));
         (_picker.Position, _picker.Size) = (new(right, HeadHigh), new(Size.X - right - Edge, Size.Y - HeadHigh - Edge));
         (_items.Position, _items.Size) = (_picker.Position, _picker.Size);
-        float bar = Size.Y - BarHigh + 8;
-        (_win.Position, _hurt.Position) = (new(middle, bar), new(middle + Gauge.Whole.X + 20, bar));
-        float end = middle + seats;
-        foreach (WordButton button in new[] { _send, _auto, _clear })
-        {
-            button.Size = button.CustomMinimumSize;
-            end -= button.Size.X;
-            button.Position = new(end, bar + (Gauge.Whole.Y - button.Size.Y) / 2);
-            end -= 12;
-        }
+        float bar = Size.Y - BarHigh + (BarHigh - Gauge.Wide) / 2;
+        (_win.Position, _hurt.Position) = (new(middle + 14, bar), new(middle + Gauge.Wide + 26, bar));
+        // Send at the end, and before it Clear over Auto-Pick.
+        foreach (WordButton button in new[] { _send, _auto, _clear }) button.Size = button.CustomMinimumSize;
+        float end = middle + seats - 18 - _send.Size.X, half = bar + Gauge.Wide / 2, wide = Math.Max(_auto.Size.X, _clear.Size.X);
+        _send.Position = new(end, half - _send.Size.Y / 2);
+        (_clear.Size, _auto.Size) = (new(wide, _clear.Size.Y), new(wide, _auto.Size.Y));
+        (_clear.Position, _auto.Position) = (new(end - 14 - wide, half - 5 - _clear.Size.Y), new(end - 14 - wide, half + 5));
         if (!HasView || _playing.Game() is not { } game) return;
         float sharpness = GetViewport().GetStretchTransform().Scale.X;
         _notice.Show(View.Notice, game.QuestBoardView().Season, null, isPlanned: false, skill => game.NameOf(skill), sharpness);
@@ -178,38 +182,12 @@ internal sealed partial class SquadPage : Screen<SquadSheet>
                 _middle.AddChild(_stage);
                 _middle.MoveChild(_stage, 0);
                 _route?.GetParent().QueueFree();
-                Plate paper = new(Colours.Card) { Position = new(10, 10), Size = new(seats - 20, 62) };
-                paper.AddChild(_route = new(_kit, View.Notice, skill => now.NameOf(skill), new(seats - 60, 50)) { Position = new(20, 6) });
+                Ornament paper = new(_kit, "slip") { Position = new(Inside + 8, Inside + 6), Size = new(seats - 2 * Inside - 16, 66) };
+                paper.AddChild(_route = new(_kit, View.Notice, skill => now.NameOf(skill), new(seats - 2 * Inside - 76, 50)) { Position = new(30, 8) });
                 _middle.AddChild(paper);
             }
-            _stage.Size = size;
-            _stage.Show(View, now.QuestBoardView().Season, Along, sharp);
+            (_stage.Position, _stage.Size) = (new(Inside, Inside), size - 2 * new Vector2(Inside, Inside));
+            _stage.Show(View, now.QuestBoardView().Season, place => Along(place) - Inside, sharp);
         }
-    }
-}
-
-/// <summary>One of the week's quests over the squad's page: its enemy, its name, its chance.</summary>
-internal sealed partial class QuestTab : Pressable
-{
-    public const float High = 58;
-    private const float Wide = 252;
-    private readonly bool _isOpen;
-    private readonly Color _cloth;
-
-    public QuestTab(KitTools kit, QuestNotice notice, QuestChance? chance, bool isOpen, Action opens) : base(kit, opens)
-    {
-        (_isOpen, _cloth, CustomMinimumSize) = (isOpen, notice.Client is { } client ? new(client.Cloth) : Colours.Faint, new(Wide, High));
-        AddChild(Icon.OfPicture(kit, "types/" + notice.Enemy.Kind, null, new(new Vector2(9, 9), new Vector2(40, 40))));
-        AddChild(new Words(kit, notice.Called, TextSize.Small, Weight.Bold) { Wraps = true, Position = new(54, 5), Size = new(Wide - 54 - 62, High - 10) });
-        AddChild(new Words(chance is null ? "…" : NoticeCard.Percent(chance.Won), TextSize.Plain, Weight.Heavy) { Align = HorizontalAlignment.Right, GivesWay = true, Position = new(Wide - 64, 12), Size = new(54, 34) });
-    }
-
-    public override void _Draw()
-    {
-        StyleBoxFlat look = new() { BgColor = _isOpen ? Colours.PickedCard : State is PressState.Under or PressState.Pressed ? Colours.Card : Colours.Paper.Darkened(.12f), BorderColor = _isOpen ? Colours.Picked : _cloth, AntiAliasing = true };
-        look.SetBorderWidthAll(_isOpen ? 5 : 4);
-        look.SetCornerRadiusAll(9);
-        DrawStyleBox(look, new(Vector2.Zero, Size));
-        DrawFocus(new(Vector2.Zero, Size));
     }
 }

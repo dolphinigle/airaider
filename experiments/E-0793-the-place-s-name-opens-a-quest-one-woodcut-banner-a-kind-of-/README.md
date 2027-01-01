@@ -2,10 +2,10 @@
 id: E-0793
 title: The place's name opens a quest: one woodcut banner a kind of area, 18 of them
 date: 2027-01-01
-status: running           # planned | running | done | abandoned
+status: done
 type: lab                 # sim | playtest | lab | judge | research
 question: Does one small moving woodcut a kind of area, with the place's own name on the strip, open a quest well?
-verdict:                  # one line, filled in when done: the answer
+verdict: accepted, all 18 kinds (D-1103 point 4423)
 decisions: []             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -93,4 +93,4 @@ Same strip, style, length and rules as the five titles (E-0791 `FIVE.md`): cut-o
 
 ## Next
 
-The designer looks at the 17; then `status: done`.
+Nothing: the designer accepted the other 17 too, through folder 4 (D-1103 point 4423).

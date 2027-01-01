@@ -9,7 +9,7 @@ namespace Misfits.Game.Board;
 internal sealed partial class WorldMap : Control
 {
     // The grid the map's table lies on.
-    private const float GridWide = 1600, Tag = 46, Edge = 14;
+    private const float GridWide = 1600, Tag = 54, Edge = 16;
     private readonly KitTools _kit;
     private readonly Overlay _over = new();
     private QuestBoardView? _view;
@@ -57,8 +57,8 @@ internal sealed partial class WorldMap : Control
             {
                 Color colour = Colours.Rarity(Math.Min(5, notice.Skulls + 1));
                 Vector2 middle = new(x + Tag / 2, each * (number + .5f));
-                Plate tag = new(Colours.Card) { Position = middle - new Vector2(Tag, Tag) / 2, Size = new(Tag, Tag) };
-                tag.AddChild(Icon.OfPicture(_kit, "types/" + notice.Enemy.Kind, notice.Called, new(new Vector2(4, 4), new Vector2(Tag - 8, Tag - 8))));
+                Ornament tag = new(_kit, "map-tag") { Dye = colour.Lightened(.25f), Position = middle - new Vector2(Tag, Tag) / 2, Size = new(Tag, Tag) };
+                tag.AddChild(Icon.OfPicture(_kit, "types/" + notice.Enemy.Kind, notice.Called, new(new Vector2(9, 9), new Vector2(Tag - 18, Tag - 18))));
                 _over.AddChild(tag);
                 _over.Lines.Add((middle, at, colour, view.Planned == notice.Id));
             }
