@@ -1,13 +1,13 @@
 # Buildings that open at a Prestige tier
 
-**Ruled by the designer on 2 January 2027** (D-1103 points 4403 to 4417; page https://claude.ai/artifact/49e1VsGjJupbprKXUpEJjh). Weeks are the balance paper's. A tier's first reward comes with the tier's event; all rewards not named here stay as they were.
+**ACCEPTED by the designer on 2 January 2027** (D-1103 points 4403 to 4418; page https://claude.ai/artifact/49e1VsGjJupbprKXUpEJjh). Weeks are the balance paper's. A tier's first reward comes with the tier's event; all rewards not named here stay as they were.
 
 | Prestige | When | Opens | Reward | Goals that open |
 |---|---|---|---|---|
 | 0, tier 0 | week 1 | War Room (Gate and Dormitory stand) | the main character alone | The first quest |
 | 10, tier 1 | the end of week 1, by the Gate | Farm, Work Yard, the ten Prestige buildings | 2 recruits | Introduction to Fame, to Production, to Fortune |
 | 15, a step, no tier | the end of week 2, with one at work in a Prestige building | the Morale buildings | none | Introduction to Morale |
-| 22, tier 2 | about week 3 | Hostel; the workshops, Mine, Pasture, Hunter's Lodge (the last four are Claude's reading) | none | The first recruit |
+| 22, tier 2 | about week 3 | Hostel; the workshops, Mine, Pasture, Hunter's Lodge | none | The first recruit |
 | 25 | | Market | none | The Market |
 | 28, tier 3 | 9 | Warehouse | 5★ recruit | The first items |
 | 34, tier 4 | 15 | Relic Room | 3★ relic | The first relic; then Better relics |
@@ -19,4 +19,5 @@
 - **Gone:** the chest at 11 Prestige, the potion at 22, the chest at 25.
 - **What a building needs stays,** but for the Warehouse: it no longer needs the Relic Room. What opens hangs on a rung, not only on a tier.
 - **Goals (Claude's):** each opens with its building. *Well prepared* keeps its first two steps and its time; its Supply Room steps become *Battle items*. *Looking for a skill* keeps the Hostel's steps; the Training Hall's become *Learning a skill*. *The first vacation* and *Old friends* no longer wait for 6 manpower. Goals that ask for a building of a later tier wait for it.
-- **For the balance pass:** the paper has the Contracts Office from level 2 on and a third of all progress from its side incomes.
+- **Where a reward comes from:** the first reward of each tier (10, 28, 34, 51, 77, 102, 143 and on) is given by the tier's event, in the week the event comes, and never by the ladder itself. All other steps pay at once. Tier 2 has no reward.
+- **The Contracts Office at tier 7 is meant so** (4418), though the paper has it from level 2.
