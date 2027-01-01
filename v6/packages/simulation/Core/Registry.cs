@@ -25,6 +25,7 @@ public sealed class Registry
     private readonly Dictionary<Type, Func<Reading, Said, Said>> _said = [];
     private readonly Dictionary<string, (Type Def, Func<Reading, string, Said> Name)> _named = [];
     private readonly Dictionary<Type, Called> _called = [];
+    private readonly List<Func<Reading, Holding, HoldingKind?>> _holdings = [];
 
     internal Registry()
     {
@@ -120,6 +121,9 @@ public sealed class Registry
     public void Called<T>(Func<Reading, IEnumerable<Id<T>>> all, Func<Reading, Id<T>, Said> name) =>
         _called.Add(typeof(T), new(reading => all(reading).Cast<IId>(), (reading, id) => name(reading, (Id<T>)id)));
 
+    /// <summary>There can be an amount of these: goods, a faction's favour. It gives nothing for what isn't one of them.</summary>
+    public void Holds(Func<Reading, Holding, HoldingKind?> about) => _holdings.Add(about);
+
     /// <summary>
     /// A kind of thing that content writes as one of several, each with fields of its own: what a building can do. Any module above adds more.
     /// </summary>
@@ -169,6 +173,7 @@ public sealed class Registry
     internal Func<Reading, Said, Said> SayerOf(Type said) => Added(_said, said, "how to say");
     internal Func<Reading, string, Said>? NamerOf(string kind) => _named.TryGetValue(kind, out var named) ? named.Name : null;
     internal Called CalledOf(Type kind) => Added(_called, kind, "what it is called:");
+    internal HoldingKind? KindOf(Reading reading, Holding what) => _holdings.Select(about => about(reading, what)).FirstOrDefault(kind => kind is not null);
     internal bool IsNamed(string kind, string key) => _named.TryGetValue(kind, out var named) && ContentOf(named.Def).Has(key);
     internal bool IsLanguage(Type root) => _languages.Contains(root);
     internal Stat? StatNamed(string name) => _stats.GetValueOrDefault(name);

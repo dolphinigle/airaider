@@ -98,7 +98,7 @@ The session writes `StepDone`, `GoalDone` and Epithets' `EpithetEarned` into the
 | Epithets `EpithetEarned` | yes | only when not the first (3305) | | |
 | Prestige `RungReached`, `TierLost`, `TierRegained` | | the two last | next prize | |
 | Events `EventCame` | if it names somebody and no other kind of memory covers it (a wedding, a birth, an epithet, a raid ... has its own) | it is the front | | |
-| Factions `WorkStopped`, `WorkBack`, `InDebtAgain`, `DebtSettled`; `GiftCame`, `UnitCame` without an event | | yes (Factions rules 25 to 27) | | |
+| Factions `WorkStopped`, `InDebtAgain`, `DebtSettled`; `GiftCame`, `UnitCame` without an event | | yes (Factions rules 25 to 27) | | |
 | Events `RaidWarned` | | yes, in the raid's last week (1711) | | |
 | Training `LessonGiven`, `LessonFinished`; `LessonBegan` for a goal | finished: pupil and teacher | | learned | |
 | Vacation `WasOnVacation`; Units `UnitJoined` from *retirement* | the first for its goal only; the second for its goal too | | | |

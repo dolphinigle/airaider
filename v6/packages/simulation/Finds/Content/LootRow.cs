@@ -1,5 +1,6 @@
 using Misfits.Core;
 using Misfits.Items;
+using Misfits.Stock;
 using Misfits.Units;
 
 namespace Misfits.Finds;
@@ -30,4 +31,24 @@ public sealed record HoldsRelic(Seq<FoundAs> Found) : Holds;
 public sealed record HoldsChest(Seq<FoundAs> Found) : Holds;
 
 /// <summary>An item, as rare as its own row says it is found.</summary>
-public sealed record HoldsItem(Key<ItemKind> Item) : Holds;
+public sealed record HoldsItem(Key<ItemKind> Item) : Holds
+{
+    /// <summary>How rare it is in this row. None: as its own row says.</summary>
+    public Seq<FoundAs> Found { get; init; } = [];
+    /// <summary>If it is for a skill, for one of these. None: for any.</summary>
+    public Seq<Key<Skill>> Skills { get; init; } = [];
+}
+
+/// <summary>All that is left, in whole pieces of something that is no good: a faction's favour.</summary>
+public sealed record HoldsAmount(Holding What, Key<Rarity> Rarity) : Holds;
+
+/// <summary>Loot of somebody's own, in place of the game's.</summary>
+public sealed record OwnLoot(Seq<LootRow> Rows)
+{
+    /// <summary>Whether a draw is just gold weighs so many times as much against everything else. 0: it never is.</summary>
+    public int GoldTimes { get; init; } = 1;
+    /// <summary>If a draw is goods, these weigh</summary>
+    public Seq<Key<Good>> Goods { get; init; } = [];
+    /// <summary>so many times as much as others.</summary>
+    public int GoodsTimes { get; init; } = 1;
+}

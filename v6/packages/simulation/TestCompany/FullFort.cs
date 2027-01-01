@@ -2,6 +2,7 @@ using System.Collections.Immutable;
 using Misfits.Calendar;
 using Misfits.Captives;
 using Misfits.Core;
+using Misfits.Factions;
 using Misfits.Finds;
 using Misfits.Fort;
 using Misfits.Items;
@@ -37,7 +38,9 @@ public static class FullFort
     {
         game.Do(change => change.Found([Company.Dormitory, Company.WorkYard, new("gate"), new("war-room")]));
         Stock(game, 100_000_000);
+        TheFactionsTeachUs(game);
         BuildAll(game);
+        TheFactionsLikeUs(game);
         PeopleCome(game);
         Outfit(game);
         SeatAll(game);
@@ -76,6 +79,24 @@ public static class FullFort
             game.Do(change => change.Win(decoration.Key));
             if (game.Now.FreeSpots(decoration.Key) is { Count: > 0 } free) game.Must(new PutUp(decoration.Key, free[0]));
         }
+    }
+
+    private static void TheFactionsTeachUs(TestGame game) => game.Do(change =>
+    {
+        change.SettleAt(change.Now.Defs<Place>().First(place => change.Now.CantSettle(place.Key) is null).Key);
+        foreach (Faction faction in change.Now.Defs<Faction>())
+            foreach (FirstKind blueprint in new[] { FirstKind.PeopleBlueprint, FirstKind.BuildingBlueprint }) change.GiveFirst(faction.Key, new(blueprint));
+    });
+
+    /// <summary>As much as they can, so that each asks for the most work and gives the most; and as many wars and pacts run as there can be.</summary>
+    private static void TheFactionsLikeUs(TestGame game)
+    {
+        game.Do(change =>
+        {
+            foreach (Faction faction in change.Now.Defs<Faction>()) change.AddFavour(faction.Key, Amount.Of(1_000), Line.Of("test/from"));
+        });
+        Seq<Faction> factions = game.Now.Defs<Faction>();
+        for (int pair = 0; pair < game.Now.The<FactionNumbers>().Between.Most; pair++) game.Between(factions[pair * 2].Key, factions[pair * 2 + 1].Key, new("war"), Weeks * 2);
     }
 
     /// <summary>Upstairs as long as it may, since what must be below has only that.</summary>
@@ -170,6 +191,7 @@ public static class FullFort
                     _ => new(condition.Key, last),
                 });
         });
+        game.Do(FactionsModule.WishQuests);
         game.Do(QuestsModule.DealBoard);
         PlanTheHardest(game);
     }

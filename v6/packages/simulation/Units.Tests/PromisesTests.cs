@@ -33,6 +33,20 @@ public sealed class PromisesTests
         });
     }
 
+    /// <summary>The same people, thrown with and without: five times the weight, and no more than that is changed.</summary>
+    [Fact]
+    public void ATasteMakesTraitsAndBackgroundsCommoner()
+    {
+        Taste taste = new([new("proud"), new("greedy")], [new("smith")], 5);
+        Unit[] plain = [.. _game.All(_game.Make(1_500, AMerc))], tasted = [.. _game.All(_game.Make(1_500, AMerc with { Taste = taste }))];
+        foreach (Key<Trait> trait in taste.Traits)
+            Assert.InRange(Times(who => who.Traits.Contains(trait)), 2.5, 5);
+        Assert.InRange(Times(who => who.Background.Name == "smith"), 2.5, 5);
+        Assert.InRange(Times(who => who.Gender == Gender.Woman), 0.9, 1.1);
+
+        double Times(Func<Unit, bool> which) => tasted.Count(which) / (double)plain.Count(which);
+    }
+
     [Fact]
     public void AMaybeHoldsForTwoInFive() => Assert.InRange(
         _game.All(_game.Make(1_000, AMerc with { Leans = [new BackgroundLean(new("maybe"), new("jailer"))] })).Count(who => who.Background.Name == "jailer"), 350, 480);

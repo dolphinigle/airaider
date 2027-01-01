@@ -28,7 +28,7 @@ public static class Weeks
     public static int? FirstMadeIn(this Reading reading, Key<Good> good) => reading.Row(WorkState.Firsts.Table, good)?.Week;
 
     /// <summary>What work and needs asked for in the last week.</summary>
-    internal static Amount UsedInAWeek(this Reading reading, Key<Good> good) => reading.LastWeek(Holdings.Of(good)).Wanted;
+    internal static Amount UsedInAWeek(this Reading reading, Holding what) => reading.LastWeek(what).Wanted;
 
     /// <summary>The fort made it once, or it went through its stock of late.</summary>
     internal static bool HasHad(this Reading reading, Key<Good> good) =>
@@ -74,12 +74,12 @@ public static class Weeks
         foreach (Made one in made)
         {
             change.Tell(one);
-            if (change.Now.EverMade(one.Good)) continue;
-            change.Put(WorkState.Firsts, one.Good, new(change.Now.Week()));
-            change.Tell(new GoodFirstMade(one.Good, change.Now.Week()));
+            if (change.Now.GoodOf(one.What) is not { Key: var good } || change.Now.EverMade(good)) continue;
+            change.Put(WorkState.Firsts, good, new(change.Now.Week()));
+            change.Tell(new GoodFirstMade(good, change.Now.Week()));
         }
         IEnumerable<PassedOver> starved = plan.PassedOver.Concat(plan.Tiles.Where(tile => tile is { Stop: TileStop.GoodsShort, Makes.Hundredths: 0 }).Select(tile => new PassedOver(change.Now.Def(tile.Recipe!.Value).Makes, tile.Missing)));
-        foreach (PassedOver passed in starved.DistinctBy(one => one.Good)) change.Tell(new TileStarved(building, passed.Good, passed.Missing));
+        foreach (PassedOver passed in starved.DistinctBy(one => one.What)) change.Tell(new TileStarved(building, passed.What, passed.Missing));
         return made;
     }
 

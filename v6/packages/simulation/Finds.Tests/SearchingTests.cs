@@ -1,4 +1,5 @@
 using Misfits.Core;
+using Misfits.Factions;
 using Misfits.Fort;
 using Misfits.TestCompany;
 using Misfits.Testing;
@@ -82,6 +83,10 @@ public sealed class SearchingTests
     public void PeoplesAndGendersByTheBestNotice(int percent, params string[] notices)
     {
         TestGame game = Company.With(Inn, 4, [.. notices.Select(notice => new Key<UpgradeKind>(notice))]);
+        game.Do(change =>
+        {
+            foreach (string faction in new[] { "elven-woods", "wolfkin-tribes" }) change.GiveFirst(new(faction), new(FirstKind.PeopleBlueprint));
+        });
         game.Must(new SetWish(Inn, new(null, [new("elf"), new("wolfkin")], [Gender.Woman], ForAll: true)));
         Find[] finds = game.Come(500, new(FindKind.Recruit, Star.Of(2)));
         PeopleLean[] peoples = [.. finds.Select(find => find.Leans.OfType<PeopleLean>().Single())];

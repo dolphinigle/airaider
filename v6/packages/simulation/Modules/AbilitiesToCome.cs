@@ -22,6 +22,3 @@ internal enum RequestKind { GoodsAndLoans, Captives }
 /// <summary>Requests for captives come only while it stands.</summary>
 internal sealed record OpensCaptiveRequests : Ability;
 internal sealed record SellsCaptives : Ability;
-
-// Factions
-internal sealed record MeetsFactions : Ability;

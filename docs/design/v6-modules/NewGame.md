@@ -107,7 +107,7 @@ No step. Difficulty and flag may change between two weeks only.
 | 1 | Year 1, spring, week 2 | Calendar | | `P.calendar.startAt`; everything after it knows the week |
 | 2 | Gold and goods | Stock | | |
 | 3 | The first buildings, tier 1 (`Place`) | Fort | | before the people, who need beds |
-| 4 | The home, and the nine leaders and envoys | Factions | names | |
+| 4 | The home (`SettleAt`) | Factions | no | The leaders and envoys have no names |
 | 5 | The three join (`Join`), "from the start"; you first, as the avatar, with everything in `Flavor` | Units | no: they were rolled before (`Make`) | |
 | 6 | A bed for each | Work, hearing `UnitJoined` | | |
 | 7 | First statuses between the three | Relations, hearing `UnitJoined` | | silently: a first impression is no news. **No family among them** (v5 rolls kin for later people only) |

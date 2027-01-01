@@ -1,0 +1,13 @@
+[
+  {"key": "acknowledged", "from": 1000, "shares": 1},
+  {"key": "cold", "from": -999, "shares": 0},
+  {"key": "favour-1000", "from": 100000, "shares": 4, "namedBy": ["catfolk-bazaar", "dragon-throne", "eastern-empire", "elven-woods", "northern-jarldom", "orc-horde", "southern-isles", "western-kingdom", "wolfkin-tribes"]},
+  {"key": "favour-160", "from": 16000, "shares": 3, "gift": {"difficulty": "hard", "level": 16}, "namedBy": ["catfolk-bazaar", "dragon-throne", "eastern-empire", "elven-woods", "northern-jarldom", "orc-horde", "southern-isles", "western-kingdom", "wolfkin-tribes"]},
+  {"key": "favour-320", "from": 32000, "shares": 3, "namedBy": ["catfolk-bazaar", "dragon-throne", "eastern-empire", "elven-woods", "northern-jarldom", "orc-horde", "southern-isles", "western-kingdom", "wolfkin-tribes"]},
+  {"key": "favour-40", "from": 4000, "shares": 2, "gift": {"difficulty": "medium", "level": 11}, "namedBy": ["catfolk-bazaar", "dragon-throne", "eastern-empire", "elven-woods", "northern-jarldom", "orc-horde", "southern-isles", "western-kingdom", "wolfkin-tribes"]},
+  {"key": "favour-640", "from": 64000, "shares": 4, "gift": {"difficulty": "nightmare", "level": 21}, "namedBy": ["catfolk-bazaar", "dragon-throne", "eastern-empire", "elven-woods", "northern-jarldom", "orc-horde", "southern-isles", "western-kingdom", "wolfkin-tribes"]},
+  {"key": "favour-80", "from": 8000, "shares": 2, "namedBy": ["catfolk-bazaar", "dragon-throne", "eastern-empire", "elven-woods", "northern-jarldom", "orc-horde", "southern-isles", "western-kingdom", "wolfkin-tribes"]},
+  {"key": "hostile", "shares": 0},
+  {"key": "neutral", "from": 0, "shares": 0},
+  {"key": "trusted", "from": 2000, "shares": 1}
+]

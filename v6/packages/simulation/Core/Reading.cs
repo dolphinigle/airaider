@@ -71,6 +71,12 @@ public sealed class Reading
     /// <summary>What a person, a room, a quest is called at this moment.</summary>
     public Said NameOf<T>(Id<T> id) => _rules.All.CalledOf(typeof(T)).Name(this, id);
 
+    /// <summary>What there is an amount of, by its name.</summary>
+    public Line NameOf(Holding what) => KindOf(what)?.Name ?? throw new InvalidOperationException($"Nobody knows what {what} is.");
+
+    /// <summary>None: there can be no amount of it.</summary>
+    public HoldingKind? KindOf(Holding what) => _rules.All.KindOf(this, what);
+
     /// <summary>What {kind:key} in a text stands for.</summary>
     public Said Named(string kind, string key) => (_rules.All.NamerOf(kind) ?? throw new InvalidOperationException($"No module says what a {kind} is called."))(this, key);
 

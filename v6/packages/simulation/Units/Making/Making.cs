@@ -10,7 +10,7 @@ public static class Making
     {
         (Id<Unit> id, Dice dice) = Begin(change);
         Promises promised = Promises.That(change.Now, dice, order.Leans);
-        Inborn inborn = Birth.Throw(change.Now, dice, promised);
+        Inborn inborn = Birth.Throw(change.Now, dice, promised, order.Taste);
         return Finish(change, dice, id, order, inborn, promised.Background, ticket: null);
     }
 
@@ -31,7 +31,7 @@ public static class Making
     {
         Reading now = change.Now;
         Key<Skill> main = MainSkills.Of(now, dice, inborn);
-        Key<Background> was = background ?? Characters.Background(now, dice, inborn.Skills, main, alwaysSuits: ticket is not null);
+        Key<Background> was = background ?? Characters.Background(now, dice, inborn.Skills, main, alwaysSuits: ticket is not null, order.Taste);
         Attack attack = Attacks.Deal(now, dice, inborn, main, was);
         Key<Archetype> archetype = Characters.Archetype(now, dice, inborn);
         LookWanted wanted = new(LookGroup.Of(inborn, order.As, main, attack.Style), archetype);

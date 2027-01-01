@@ -57,6 +57,18 @@ public sealed class Dice
         return Seq.Of<T>(mixed);
     }
 
+    /// <summary>All of them one after the other, those of more weight likelier first. Only as many are drawn as are asked for.</summary>
+    public IEnumerable<T> OneByOne<T>(IEnumerable<T> from, Func<T, int> weight)
+    {
+        List<(T What, int Weight)> left = [.. from.Select(one => (one, weight(one)))];
+        while (left.Count > 0)
+        {
+            (T What, int Weight) next = Pick(left, one => one.Weight);
+            yield return next.What;
+            left.Remove(next);
+        }
+    }
+
     private ulong Next() => Mix(_state += Stride);
 
     // SplitMix64.

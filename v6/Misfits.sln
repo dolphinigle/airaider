@@ -155,6 +155,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Retirement", "packages\simu
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Retirement.Tests", "packages\simulation\Retirement.Tests\Retirement.Tests.csproj", "{6FFADF36-60B4-462A-979A-7C00E5173EB4}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Factions.Tests", "packages\simulation\Factions.Tests\Factions.Tests.csproj", "{2DE28910-2DBC-47D6-82C6-FB8D42527E15}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -933,6 +935,18 @@ Global
 		{6FFADF36-60B4-462A-979A-7C00E5173EB4}.Release|x64.Build.0 = Release|Any CPU
 		{6FFADF36-60B4-462A-979A-7C00E5173EB4}.Release|x86.ActiveCfg = Release|Any CPU
 		{6FFADF36-60B4-462A-979A-7C00E5173EB4}.Release|x86.Build.0 = Release|Any CPU
+		{2DE28910-2DBC-47D6-82C6-FB8D42527E15}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2DE28910-2DBC-47D6-82C6-FB8D42527E15}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2DE28910-2DBC-47D6-82C6-FB8D42527E15}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{2DE28910-2DBC-47D6-82C6-FB8D42527E15}.Debug|x64.Build.0 = Debug|Any CPU
+		{2DE28910-2DBC-47D6-82C6-FB8D42527E15}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{2DE28910-2DBC-47D6-82C6-FB8D42527E15}.Debug|x86.Build.0 = Debug|Any CPU
+		{2DE28910-2DBC-47D6-82C6-FB8D42527E15}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2DE28910-2DBC-47D6-82C6-FB8D42527E15}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2DE28910-2DBC-47D6-82C6-FB8D42527E15}.Release|x64.ActiveCfg = Release|Any CPU
+		{2DE28910-2DBC-47D6-82C6-FB8D42527E15}.Release|x64.Build.0 = Release|Any CPU
+		{2DE28910-2DBC-47D6-82C6-FB8D42527E15}.Release|x86.ActiveCfg = Release|Any CPU
+		{2DE28910-2DBC-47D6-82C6-FB8D42527E15}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -1008,5 +1022,6 @@ Global
 		{9F3EE4A6-B9C7-4205-946F-2C474DAFC703} = {2DE3AB92-36C8-DA3A-2C20-C765DABEC2CD}
 		{EECAD08F-9C09-429F-9F02-FE41E3B6F2C9} = {2DE3AB92-36C8-DA3A-2C20-C765DABEC2CD}
 		{6FFADF36-60B4-462A-979A-7C00E5173EB4} = {2DE3AB92-36C8-DA3A-2C20-C765DABEC2CD}
+		{2DE28910-2DBC-47D6-82C6-FB8D42527E15} = {2DE3AB92-36C8-DA3A-2C20-C765DABEC2CD}
 	EndGlobalSection
 EndGlobal

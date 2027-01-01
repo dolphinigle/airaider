@@ -15,7 +15,7 @@ public sealed class BookTests
         TestGame game = With((Vegetables, 200), (Bread, 40), (Gold, 1000));
         game.Do(change =>
         {
-            change.Make(OfBread, Much(12.34), Why);
+            change.Make(Holdings.Of(OfBread), Much(12.34), Why);
             change.Use(OfBread, Much(20.01), Much(20.01), Why);
             Id<SetAside> kept = change.Promise(Prices((Bread, 10)), Why), back = change.Promise(Prices((Bread, 5)), Why);
             change.TakeBack(back);
@@ -33,9 +33,9 @@ public sealed class BookTests
         Line other = Line.Of("test/other");
         game.Do(change =>
         {
-            change.Make(OfBread, Much(2), Why);
-            change.Make(OfBread, Much(1), other);
-            change.Make(OfBread, Much(3), Why);
+            change.Make(Holdings.Of(OfBread), Much(2), Why);
+            change.Make(Holdings.Of(OfBread), Much(1), other);
+            change.Make(Holdings.Of(OfBread), Much(3), Why);
             change.Use(OfBread, Much(1), Much(1), Why);
         });
         Assert.Equal([new(Much(5), Why), new(Much(1), other), new(Much(-1), Why)], game.Now.ThisWeek(Bread).Entries);
@@ -115,7 +115,7 @@ public sealed class BookTests
         TestGame game = With((Bread, 1000));
         game.Do(change =>
         {
-            change.Make(OfBread, Much(made), Why);
+            change.Make(Holdings.Of(OfBread), Much(made), Why);
             change.Use(OfBread, Much(used), Much(used), Why);
         });
         game.Do(StockModule.GoodsSpoil);

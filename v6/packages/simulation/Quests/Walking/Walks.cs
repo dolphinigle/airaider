@@ -100,7 +100,7 @@ public static class Walks
         }
     }
 
-    internal static Line CalledOf(this Reading reading, Quest quest) => quest.Says ?? reading.NameOf(quest.Place);
+    public static Line CalledOf(this Reading reading, Quest quest) => quest.Says ?? reading.NameOf(quest.Place);
 
     private static Seq<Bonus> Of(Reading reading, Quest quest, Func<QuestCondition, Share> what) =>
         quest.Conditions.Where(one => what(reading.Def(one.What)) != Share.None).Select(one => new Bonus(reading.NameOf(one.What), new WholeGame()) { Share = what(reading.Def(one.What)) }).ToSeq();

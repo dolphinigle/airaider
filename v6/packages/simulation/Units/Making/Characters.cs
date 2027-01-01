@@ -7,13 +7,13 @@ namespace Misfits.Units;
 internal static class Characters
 {
     /// <summary>It follows the skills and changes none of them. A few come from somewhere else altogether.</summary>
-    public static Key<Background> Background(Reading reading, Dice dice, ImmutableSortedDictionary<Key<Skill>, Star> skills, Key<Skill> main, bool alwaysSuits)
+    public static Key<Background> Background(Reading reading, Dice dice, ImmutableSortedDictionary<Key<Skill>, Star> skills, Key<Skill> main, bool alwaysSuits, Taste taste)
     {
         BackgroundOdds odds = reading.The<UnitNumbers>().Background;
         Seq<Key<Skill>> best = BestSkills(odds, skills, main);
         bool suits = alwaysSuits || !dice.Chance(odds.SuitsNone);
         Background[] all = [.. reading.Defs<Background>().Where(background => background.Suits.Any(best.Contains) == suits)];
-        return dice.Pick(all, background => best.Count(background.Suits.Contains) > 1 ? odds.SuitsTwo : 1).Key;
+        return dice.Pick(all, background => (best.Count(background.Suits.Contains) > 1 ? odds.SuitsTwo : 1) * taste.WeightOf(background.Key)).Key;
     }
 
     /// <summary>All that go with their best skills.</summary>

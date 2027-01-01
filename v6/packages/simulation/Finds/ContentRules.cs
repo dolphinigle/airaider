@@ -25,7 +25,8 @@ internal static class ContentRules
         if (row.Holds is HoldsGoods goods && reading.Defs<Good>().Max(good => good.Tier) != goods.Tiers.Count) yield return "it needs how rare goods of each tier are.";
         if (row.Holds is HoldsUnit { As: not (Standing.Merc or Standing.Captive) }) yield return "somebody found is a merc or a captive.";
         if (row.Holds is HoldsRelic { Found: var relics } && relics.Any(found => found.Stars.Count == 0) || row.Holds is HoldsChest { Found: var chests } && chests.Any(found => found.Stars.Count == 0)) yield return "it needs the stars for each rarity.";
-        if (row.Holds is HoldsItem item && reading.Def(item.Item).Found.Count == 0) yield return $"{item.Item} is never found.";
+        if (row.Holds is HoldsItem { Found.Count: 0 } item && reading.Def(item.Item).Found.Count == 0) yield return $"{item.Item} is never found.";
+        if (row.Holds is HoldsAmount amount && reading.KindOf(amount.What)?.Gold is null) yield return $"{amount.What} is worth no gold.";
     }
 
     private static IEnumerable<string> OfOdds(Reading reading, LootOdds odds)

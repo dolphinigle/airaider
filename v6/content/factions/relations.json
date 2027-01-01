@@ -1,0 +1,8 @@
+[
+  {"key": "cold-war", "isConflict": true, "brings": ["loan", "captive"], "paysThem": 150000, "paysOther": -100000},
+  {"key": "military-alliance", "brings": ["quest"], "paysThem": 50000, "paysOther": 50000},
+  {"key": "spy-alliance", "brings": ["loan", "captive"], "paysThem": 50000, "paysOther": 50000},
+  {"key": "trade-alliance", "brings": ["goods", "relic"], "paysThem": 50000, "paysOther": 50000},
+  {"key": "trade-war", "isConflict": true, "brings": ["goods", "relic"], "paysThem": 150000, "paysOther": -100000},
+  {"key": "war", "isConflict": true, "brings": ["quest"], "paysThem": 150000, "paysOther": -100000}
+]

@@ -1,5 +1,7 @@
 using Misfits.Core;
+using Misfits.Factions;
 using Misfits.Fort;
+using Misfits.Quests;
 using Misfits.Stock;
 using Misfits.Units;
 
@@ -26,6 +28,7 @@ internal sealed class FirstCompany : Module
         (change, _) =>
         {
             change.Found(Buildings);
+            change.SettleAt(change.Dice("where the fort stands").Pick([.. change.Now.Defs<Place>().Select(place => place.Key).Where(place => change.Now.CantSettle(place) is null)]));
             foreach ((Holding what, int howMuch) in Stores) change.SetHeld(what, Amount.Of(howMuch));
             Skill[] fights = [.. change.Now.Defs<Skill>().Where(skill => skill.Group == SkillGroup.Combat && skill.Key != Spirit)];
             Skill best = fights[change.Dice("the first merc's skill").Below(fights.Length)];

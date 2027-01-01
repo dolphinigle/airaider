@@ -4,6 +4,7 @@ using Misfits.Items;
 using Misfits.Stock;
 using Misfits.TestCompany;
 using Misfits.Testing;
+using Misfits.Units;
 using Xunit;
 
 namespace Misfits.Finds.Tests;
@@ -79,14 +80,14 @@ public sealed class PullTests
         Amount five = _game.Now.WorthInGold(good.Key);
         LootRow goods = _game.Now.Def(new Key<LootRow>("goods"));
         // A budget of twenty of them, never varied by less than a tenth: 20 / 0.8 = 25.
-        Seq<Loot>[] pulls = Pull(new(five * 20, new("easy"), 1) { Rows = [goods], Gold = Share.None }, 400);
+        Seq<Loot>[] pulls = Pull(new(five * 20, new("easy"), 1) { Own = new([goods]) { GoldTimes = 0 } }, 400);
         Assert.InRange(pulls.Average(loot => loot.OfType<HoldingLoot>().Where(one => one.What == Holdings.Of(good.Key)).Select(one => one.HowMuch.Hundredths / 100.0).DefaultIfEmpty(25).Average()), 23.5, 26.5);
     }
 
     [Fact]
     public void ARelicIsWorthAllThatIsLeft()
     {
-        CoveredLoot[] relics = [.. Pull(new(Amount.Of(400), new("hard"), 12) { Rows = [_game.Now.Def(new Key<LootRow>("relic"))], Gold = Share.None }, 500).SelectMany(loot => loot).OfType<CoveredLoot>()];
+        CoveredLoot[] relics = [.. Pull(new(Amount.Of(400), new("hard"), 12) { Own = new([_game.Now.Def(new Key<LootRow>("relic"))]) { GoldTimes = 0 } }, 500).SelectMany(loot => loot).OfType<CoveredLoot>()];
         Assert.NotEmpty(relics);
         Assert.All(relics, relic => Assert.InRange(relic.Find.Worth!.Value, Amount.Of(360), Amount.Of(440)));
         // As many stars as its rarity has: Uncommon 1 or 1½, Legendary 5.
@@ -109,10 +110,42 @@ public sealed class PullTests
     public void ABookHasTheMostStarsThatCanBePaid()
     {
         ItemKind book = _game.Now.Def(new Key<ItemKind>("book-of-any-skill"));
-        Seq<Loot>[] pulls = Pull(new(book.Worths[4], new("hard"), 12) { Rows = [_game.Now.Def(new Key<LootRow>("book-of-any-skill"))], Gold = Share.None }, 500);
+        Seq<Loot>[] pulls = Pull(new(book.Worths[4], new("hard"), 12) { Own = new([_game.Now.Def(new Key<LootRow>("book-of-any-skill"))]) { GoldTimes = 0 } }, 500);
         Star[] stars = [.. pulls.Select(loot => loot.OfType<ItemLoot>().FirstOrDefault()?.Item.Star).OfType<Star>().Distinct().Order()];
         // A tenth less, and it is half a star less.
         Assert.Equal([book.Stars[3], book.Stars[4]], stars);
+    }
+
+    /// <summary>Medium: 40% is gold. Five times the weight: 2.0 of 2.6.</summary>
+    [Fact]
+    public void WhoLeansToGoldHasMoreDrawsOfIt()
+    {
+        PullOrder usual = new(Amount.Of(1000), new("medium"), 8);
+        LootRow[] rows = [.. _game.Now.Defs<LootRow>()];
+        Assert.Equal(0.6, Things(usual), 0.001);
+        Assert.Equal(0.6 / 2.6, Things(usual with { Own = new(rows.ToSeq()) { GoldTimes = 5 } }), 0.001);
+
+        double Things(PullOrder order) => _game.Now.RowChances(order).Values.Sum(share => share.Parts) / 100_000.0;
+    }
+
+    [Fact]
+    public void LikedGoodsComeMoreOften()
+    {
+        Seq<Key<Good>> all = _game.Now.Defs<Good>().Where(good => good.Tier == 1).Select(good => good.Key).ToSeq();
+        LootRow goods = _game.Now.Def(new Key<LootRow>("goods"));
+        Seq<Loot>[] pulls = Pull(new(Amount.Of(500), new("easy"), 1) { Own = new([goods]) { GoldTimes = 0, Goods = [all[0]], GoodsTimes = 5 } }, 4000);
+        HoldingLoot[] drawn = [.. pulls.SelectMany(loot => loot).OfType<HoldingLoot>().Where(one => one.Rarity is not null)];
+        Assert.Equal(5.0 / (all.Count + 4), drawn.Count(one => one.What == Holdings.Of(all[0])) / (double)drawn.Length, 0.03);
+    }
+
+    [Fact]
+    public void AnItemMayBeForAFewSkillsOnlyAndAsRareAsTheRowSays()
+    {
+        Seq<Key<Skill>> skills = [new("nature"), new("lore")];
+        LootRow books = new(new("theirs"), Amount.Of(20), new HoldsItem(new("book-of-skill")) { Found = [new(new("uncommon"), [])], Skills = skills });
+        ItemLoot[] drawn = [.. Pull(new(Amount.Of(900), new("hard"), 12) { Own = new([books]) { GoldTimes = 0 } }, 400).SelectMany(loot => loot).OfType<ItemLoot>()];
+        Assert.Equal(skills.Order(), drawn.Select(one => one.Item.Skill!.Value).Distinct().Order());
+        Assert.All(drawn, one => Assert.Equal(new Key<Rarity>("uncommon"), one.Rarity));
     }
 
     [Fact]

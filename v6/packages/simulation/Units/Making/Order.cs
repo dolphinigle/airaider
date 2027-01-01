@@ -13,6 +13,15 @@ public sealed record GenderLean(Key<Strength> Strength, Gender Gender) : Lean(St
 public sealed record TraitLean(Key<Strength> Strength, Key<Trait> Trait) : Lean(Strength);
 public sealed record BackgroundLean(Key<Strength> Strength, Key<Background> Background) : Lean(Strength);
 
+/// <summary>These come so many times as often as in others, where a trait or a background is thrown.</summary>
+public sealed record Taste(Seq<Key<Trait>> Traits, Seq<Key<Background>> Backgrounds, int Times)
+{
+    public static readonly Taste None = new([], [], 1);
+
+    internal int WeightOf(Key<Trait> trait) => Traits.Contains(trait) ? Times : 1;
+    internal int WeightOf(Key<Background> background) => Backgrounds.Contains(background) ? Times : 1;
+}
+
 /// <summary>Somebody new is wanted.</summary>
 /// <param name="As">Merc or Captive.</param>
 /// <param name="From">Where they come from.</param>
@@ -23,6 +32,7 @@ public sealed record Order(Standing As, Line From)
     /// <summary>The AI isn't asked for their words yet: whoever makes them says when (AskWords).</summary>
     public bool AsksNothing { get; init; }
     public Seq<Lean> Leans { get; init; } = [];
+    public Taste Taste { get; init; } = Taste.None;
 }
 
 /// <summary>What somebody is born with. All else about them follows from it.</summary>

@@ -69,7 +69,7 @@ internal sealed class Filling(Reading reading, Draft card)
     private (Loot Prize, Amount Gold, Seq<Loot> Treasure) Divide(Amount budget)
     {
         Amount gold = Rounding.ToWhole(budget * _shape.Gold);
-        Seq<Loot> loot = card.Loot ?? reading.Pull(_dice, reading.ByOrders(new(budget - gold, card.Difficulty, card.Level) { Rows = card.Wish.Loot, Gold = card.Wish.Gold, Leans = card.Wish.Leans }));
+        Seq<Loot> loot = card.Loot ?? reading.Pull(_dice, reading.ByOrders(new(budget - gold, card.Difficulty, card.Level) { Own = card.Wish.Loot, Leans = card.Wish.Leans, Taste = card.Wish.Taste }));
         gold += loot.OfType<HoldingLoot>().Where(one => one.What == Holdings.Gold).Aggregate(Amount.Zero, (sum, one) => sum + one.HowMuch);
         List<Loot> pieces = [.. loot.Where(one => one is not HoldingLoot { What: var what } || what != Holdings.Gold)];
         int always = reading.Def(_numbers.AlwaysPrizeFrom).Order;

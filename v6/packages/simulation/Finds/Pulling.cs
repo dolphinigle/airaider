@@ -3,6 +3,7 @@ using Misfits.Core;
 using Misfits.Fight;
 using Misfits.Items;
 using Misfits.Stock;
+using Misfits.Units;
 
 namespace Misfits.Finds;
 
@@ -10,10 +11,8 @@ namespace Misfits.Finds;
 /// <param name="Difficulty">It says how rare things are, how often it is just gold, and how good people are.</param>
 public sealed record PullOrder(Amount Budget, Key<Difficulty> Difficulty, int Level)
 {
-    /// <summary>None: those of the game. A faction has its own.</summary>
-    public Seq<LootRow>? Rows { get; init; }
-    /// <summary>None: as often as from such a quest.</summary>
-    public Share? Gold { get; init; }
+    /// <summary>None: the game's. A faction has its own.</summary>
+    public OwnLoot? Own { get; init; }
     /// <summary>These come so many times as often.</summary>
     public Seq<Key<LootRow>> Wanted { get; init; } = [];
     public int WantedTimes { get; init; } = 1;
@@ -21,7 +20,8 @@ public sealed record PullOrder(Amount Budget, Key<Difficulty> Difficulty, int Le
     public Seq<Key<LootRow>> Unwanted { get; init; } = [];
     public Share UnwantedTimes { get; init; } = Share.All;
     /// <summary>Promised about whoever is found.</summary>
-    public Seq<Units.Lean> Leans { get; init; } = [];
+    public Seq<Lean> Leans { get; init; } = [];
+    public Taste Taste { get; init; } = Taste.None;
 }
 
 /// <summary>A budget becomes things. Whatever is not spent on them is gold.</summary>
@@ -30,14 +30,14 @@ public static class Pulling
     public static Seq<Loot> Pull(this Reading reading, Dice dice, PullOrder order)
     {
         LootOdds odds = reading.OddsOf(order.Difficulty);
-        return new Puller(reading, order, odds.Rarities, order.Gold ?? odds.Gold, isInChest: false).Pull(dice);
+        return new Puller(reading, order, odds.Rarities, odds.Gold, isInChest: false).Pull(dice);
     }
 
     /// <summary>What is in a chest that was won there; from nowhere, it goes by its stars, and no draw is just gold.</summary>
     internal static Seq<Loot> PullForChest(this Reading reading, Dice dice, NewFind chest, Amount worth)
     {
         Key<Difficulty> peopleFrom = chest.WonAt ?? new(reading.Defs<LootOdds>().Where(odds => odds.ChestFrom <= chest.Star).MaxBy(odds => odds.ChestFrom)!.Key.Name);
-        PullOrder order = new(worth, peopleFrom, chest.Level) { Leans = chest.Leans };
+        PullOrder order = new(worth, peopleFrom, chest.Level) { Leans = chest.Leans, Taste = chest.Taste };
         LootOdds odds = reading.OddsOf(peopleFrom);
         return (chest.WonAt is null
             ? new Puller(reading, order, reading.Defs<Rarity>().ToImmutableSortedDictionary(rarity => rarity.Key, rarity => rarity.Odds[chest.Star]), Share.None, isInChest: true)
@@ -48,7 +48,7 @@ public static class Pulling
     public static ImmutableSortedDictionary<Key<LootRow>, Share> RowChances(this Reading reading, PullOrder order)
     {
         LootOdds odds = reading.OddsOf(order.Difficulty);
-        return new Puller(reading, order, odds.Rarities, order.Gold ?? odds.Gold, isInChest: false).Chances();
+        return new Puller(reading, order, odds.Rarities, odds.Gold, isInChest: false).Chances();
     }
 
     /// <summary>All to whom it belongs: gold, goods and items at once, the rest unopened.</summary>

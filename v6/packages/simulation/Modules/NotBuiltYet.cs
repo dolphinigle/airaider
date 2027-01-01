@@ -1,4 +1,6 @@
+using Misfits.Calendar;
 using Misfits.Core;
+using Misfits.Factions;
 using Misfits.Retirement;
 using Misfits.Units;
 
@@ -25,13 +27,21 @@ internal sealed class NotBuiltYet : Module
         to.Says<MoreRequests>();
         to.Says<OpensCaptiveRequests>();
         to.Says<SellsCaptives>();
-        to.Says<MeetsFactions>();
 
         // Records knows what they lived through; until then a letter tells no memory.
         to.Hear<LeavingSet>((change, leaving) =>
         {
             if (leaving.By == Departure.Retired) change.WriteEpilogue(leaving.Unit, []);
         });
+
+        // Events tells of these, and brings them; until then they come as the week turns.
+        to.Hear<WeekTurned>((change, _) => change.Unseen(unseen =>
+        {
+            foreach ((Key<Faction> faction, FirstTime what) in unseen.Now.FirstsWaiting()) unseen.GiveFirst(faction, what);
+            foreach (Relation relation in unseen.Now.Relations())
+                if (relation.Stage == RelationStage.Due) unseen.BeginRelation(relation.Id);
+                else if (relation.Stage == RelationStage.Ending) unseen.EndRelation(relation.Id);
+        }));
 
         void Number(string name) => to.Stat(new Stat<string, Amount>(name, (_, _) => []));
     }

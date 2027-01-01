@@ -1,6 +1,5 @@
 using Misfits.Core;
 using Misfits.Fort;
-using Misfits.Stock;
 using Misfits.Units;
 
 namespace Misfits.Work;
@@ -21,11 +20,11 @@ public sealed record Paint(Key<BuildingKind> Building, int Tile, Key<Recipe>? Re
 public sealed record SetAuto(Key<BuildingKind> Building, bool IsAuto) : Command;
 
 /// <param name="Until">None: without an end.</param>
-public sealed record MakeUntil(Key<BuildingKind> Building, Key<Good> Good, Amount? Until) : Command;
+public sealed record MakeUntil(Key<BuildingKind> Building, Holding What, Amount? Until) : Command;
 
 /// <summary>Whether its building may paint this by itself.</summary>
 public sealed record AutoMay(Key<Recipe> Recipe, bool May) : Command;
 
-public sealed record LowerLimit(Key<BuildingKind> Building, Key<Good> Good, Amount AtLeast) : Command;
+public sealed record LowerLimit(Key<BuildingKind> Building, Holding What, Amount AtLeast) : Command;
 
-public sealed record Prioritize(Key<BuildingKind> Building, Key<Good> Good, int Priority) : Command;
+public sealed record Prioritize(Key<BuildingKind> Building, Holding What, int Priority) : Command;

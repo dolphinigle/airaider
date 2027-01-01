@@ -173,7 +173,7 @@ public sealed partial class ContentRulesTests
         fault => fault.Row == "magic" && fault.What.Contains("stand-in-sounds", StringComparison.Ordinal));
 
     [Theory]
-    [InlineData("\"wood\": 368", "\"wool-sock\": 368", "wool-sock is neither gold, prestige nor a good.")]
+    [InlineData("\"wood\": 368", "\"wool-sock\": 368", "there can be no amount of wool-sock.")]
     [InlineData("\"wood\": 368", "\"wood\": 0", "0.00 wood is no price and no gift.")]
     public void APriceNobodyCanPayIsFound(string right, string wrong, string says) =>
         Assert.Contains(ContentCheck.Of(With(ContentFiles.Balance, "\"fort/buildings/farm\"", right, wrong), GameModules.All()), fault => fault.Row == "farm" && fault.What.Contains(says, StringComparison.Ordinal));

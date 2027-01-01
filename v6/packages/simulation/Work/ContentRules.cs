@@ -1,5 +1,6 @@
 using Misfits.Core;
 using Misfits.Fort;
+using Misfits.Stock;
 
 namespace Misfits.Work;
 
@@ -18,9 +19,10 @@ internal static class ContentRules
     private static IEnumerable<string> OfRecipe(Reading reading, Recipe recipe)
     {
         if (!reading.Def(recipe.Building).Can.OfType<MakesGoods>().Any()) yield return $"{recipe.Building} makes no goods.";
+        if (reading.KindOf(recipe.Makes) is null) yield return $"there can be no amount of {recipe.Makes}.";
         if (recipe.Takes.Count != recipe.From.Count) yield return $"it is made of {recipe.From.Count} goods and takes {recipe.Takes.Count}.";
         if (recipe.Work <= Share.None) yield return "it takes no work.";
-        if (recipe.UnlockedBy is { } by && reading.Def(by) is var upgrade && (upgrade.Group != UpgradeGroup.Makes || upgrade.Building != recipe.Building || upgrade.Good != recipe.Makes))
+        if (recipe.UnlockedBy is { } by && reading.Def(by) is var upgrade && (upgrade.Group != UpgradeGroup.Makes || upgrade.Building != recipe.Building || upgrade.Good is not { } good || Holdings.Of(good) != recipe.Makes))
             yield return $"{by} unlocks something else.";
         if (reading.Defs<Recipe>().Any(other => other != recipe && other.Building == recipe.Building && other.Makes == recipe.Makes && other.Order == recipe.Order)) yield return "another recipe has the same turn.";
     }

@@ -43,7 +43,7 @@ public sealed class PayingTests
             change.SetHeld(Prestige, Much(8));
             change.Pay(Holds(8), Why);
             change.SetHeld(Prestige, Much(5));
-            change.Owe(Much(32), Why);
+            change.Owe(Holdings.Gold, Much(32), Why);
         });
         Assert.Null(game.Now.CantPay(Pays((Gold, 0), (Wood, 2))));
         Assert.Equal([new Shortage(Prestige, Much(3), Much(-3))], game.Now.Lacks(Holds(3)));
@@ -53,9 +53,9 @@ public sealed class PayingTests
     public void InDebtNothingThatCostsGoldCanBeBought()
     {
         TestGame game = With((Gold, 3));
-        Assert.Equal([new FellInDebt()], game.Do(change => change.Owe(Much(8), Why)));
+        Assert.Equal([new FellInDebt()], game.Do(change => change.Owe(Holdings.Gold, Much(8), Why)));
         Assert.Equal([new Shortage(Gold, Much(10), Much(-5))], game.Now.Lacks(Pays((Gold, 10))));
-        Assert.Empty(game.Do(change => change.Owe(Much(1), Why)));
+        Assert.Empty(game.Do(change => change.Owe(Holdings.Gold, Much(1), Why)));
     }
 
     [Fact]
@@ -64,7 +64,7 @@ public sealed class PayingTests
         TestGame game = With((Gold, 20));
         game.Do(change => Assert.Equal(Much(20), change.TakeUpTo(Gold, Much(50), Why)));
         Assert.Equal(Amount.Zero, game.Now.Held(Gold));
-        game.Do(change => change.Owe(Much(5), Why));
+        game.Do(change => change.Owe(Holdings.Gold, Much(5), Why));
         game.Do(change => Assert.Equal(Amount.Zero, change.TakeUpTo(Gold, Much(50), Why)));
         Assert.Throws<InvalidOperationException>(() => game.Do(change => change.Take(Gold, Much(1), Why)));
         Assert.Equal(Much(-5), game.Now.Held(Gold));

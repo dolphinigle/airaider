@@ -39,6 +39,8 @@ public readonly record struct Unrounded : IComparable<Unrounded>
     public static Unrounded Sum(IEnumerable<Unrounded> all) => all.Aggregate(Zero, (sum, one) => sum + one);
 
     public Amount ToAmount() => new(Rounding.Divide(_parts, OneHundredth));
+    /// <summary>To a tenth, in one go.</summary>
+    public Amount ToTenth() => new(Rounding.Divide(_parts, OneHundredth * 10) * 10);
     public Share ToShare() => new(Rounding.Divide(_parts, OnePart));
     public int CompareTo(Unrounded other) => _parts.CompareTo(other._parts);
     public override string ToString() => ToAmount().ToString();

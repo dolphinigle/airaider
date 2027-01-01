@@ -143,8 +143,9 @@ def buildings():
         can = list(CAN.get(name, []))
         if name in COUNTS:
             can.append({'EarnsPrestige': {'counts': COUNTS[name]}})
-        if old and old['production'] and name != 'Embassy':
-            can.append({'MakesGoods': {}})
+        if old and old['production']:
+            # Whom to win over is the player's word from the first tile on.
+            can.append({'MakesGoods': {'startsEmpty': True} if name == 'Embassy' else {}})
         if old and old['control']:
             can.append({'GivesControl': {}})
         if old and old['need']:

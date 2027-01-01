@@ -89,11 +89,12 @@ public static class FortPageShown
 
     /// <summary>All makers with what they can make, and whatever else there is or is needed, with whoever would make it.</summary>
     private static readonly Derived<TheGame, Seq<(Key<BuildingKind> Building, Seq<Key<Good>> Goods)>> Makers = new("goods by who makes them", (reading, _) => reading.Defs<Recipe>()
+        .Select(recipe => (recipe.Building, recipe.Order, Good: reading.GoodOf(recipe.Makes)?.Key)).Where(recipe => recipe.Good is not null)
         .GroupBy(recipe => recipe.Building).OrderBy(group => reading.Def(group.Key).Order)
         .Select(group =>
         {
-            HashSet<Key<Good>> made = reading.Standing(group.Key) is null ? [] : [.. reading.Unlocked(group.Key).Select(recipe => recipe.Makes)];
-            return (group.Key, group.OrderBy(recipe => recipe.Order).Select(recipe => recipe.Makes).Distinct().Where(good => made.Contains(good) || reading.Held(Holdings.Of(good)) > Amount.Zero).ToSeq());
+            HashSet<Holding> made = reading.Standing(group.Key) is null ? [] : [.. reading.Unlocked(group.Key).Select(recipe => recipe.Makes)];
+            return (group.Key, group.OrderBy(recipe => recipe.Order).Select(recipe => recipe.Good!.Value).Distinct().Where(good => made.Contains(Holdings.Of(good)) || reading.Held(Holdings.Of(good)) > Amount.Zero).ToSeq());
         })
         .Where(maker => maker.Item2.Count > 0).ToSeq());
 

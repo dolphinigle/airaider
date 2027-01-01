@@ -33,8 +33,8 @@ public enum TileStop
 /// <param name="Missing">Only when goods stop it: which.</param>
 public sealed record TileWeek(int Number, Key<Recipe>? Recipe, Share Filled, Amount Makes, Seq<Amount> Uses, Seq<Id<Unit>> By, TileStop Stop, Seq<Key<Good>> Missing);
 
-/// <summary>A good that would have been made, had these been there.</summary>
-public sealed record PassedOver(Key<Good> Good, Seq<Key<Good>> Missing);
+/// <summary>Something that would have been made, had these been there.</summary>
+public sealed record PassedOver(Holding What, Seq<Key<Good>> Missing);
 
 /// <summary>A week of all tiles of a building.</summary>
 /// <param name="Taken">The work the tiles take.</param>
@@ -44,12 +44,18 @@ public sealed record TilePlan(Seq<TileWeek> Tiles, Amount Taken, Amount Wasted, 
 /// <summary>Goods as they will be: what one tile makes, the next can use.</summary>
 internal sealed class Shelf(Reading reading)
 {
-    private readonly Dictionary<Key<Good>, Amount> _changed = [];
+    private readonly Dictionary<Holding, Amount> _changed = [];
+
+    public Amount this[Holding what]
+    {
+        get => _changed.TryGetValue(what, out Amount amount) ? amount : reading.Free(what);
+        set => _changed[what] = value;
+    }
 
     public Amount this[Key<Good> good]
     {
-        get => _changed.TryGetValue(good, out Amount amount) ? amount : reading.Free(Holdings.Of(good));
-        set => _changed[good] = value;
+        get => this[Holdings.Of(good)];
+        set => this[Holdings.Of(good)] = value;
     }
 
     /// <summary>What it is made of and isn't there, or not enough to make anything.</summary>
@@ -164,5 +170,5 @@ internal sealed class TilePlanner(Reading reading, Building building, Painting p
     }
 
     /// <summary>A building that paints by itself keeps enough for the week to come, too.</summary>
-    private Amount Counted(Key<Good> good) => painting.IsAuto ? shelf[good] - reading.UsedInAWeek(good) : shelf[good];
+    private Amount Counted(Holding what) => painting.IsAuto ? shelf[what] - reading.UsedInAWeek(what) : shelf[what];
 }

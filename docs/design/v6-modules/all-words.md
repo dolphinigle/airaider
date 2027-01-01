@@ -200,8 +200,7 @@ Fight tells none: Quests tells `FightEnded` with its record. The playback of the
 | Factions | `FirstReady`, `RelationBrews`, `RelationDue`, `RelationOver` | Events |
 | Factions | `RelationBegan` | Trade |
 | Factions | `BlueprintCame` | Prestige, Records |
-| Factions | `StepReached`, `GiftCame`, `UnitCame`, `WorkStopped`, `WorkBack`, `InDebtAgain`, `DebtSettled` | Records |
-| Factions | `FavourMoved`, `RelationEnded` | the screens only |
+| Factions | `StepReached`, `GiftCame`, `UnitCame`, `WorkStopped`, `InDebtAgain`, `DebtSettled` | Records |
 | Trade | `LoanWorked` | Epithets, Records |
 | Trade | `GoodsBought`, `GoodsDelivered`, `CaptiveHandedOver`, `CaptiveSold`, `RelicHandedOver` | Records |
 | Trade | `RequestDealt`, `RequestLapsed`, `RequestLetGo`, `MarketShuts`, `MarketOpens` | the screens only |
@@ -254,7 +253,6 @@ The numbers themselves, with sources and limits, stand on the owner's page.
 | Quests | `QuestGold` | 100% | Quests (Charisma, conditions); Units (traits); Events (pays more; harder for more) |
 | Quests | `FoeHp` | 100% | Quests (conditions); Events (this week's quest is harder) |
 | Quests | `LeadsSquad` | 100% | Relics (Squad leader) |
-| Factions | `DealOdds` | 1 of 4 a card, 1 of 9 a request, by favour | nobody today |
 | Trade | `RequestBonus` | by the week's level and the office's Effectiveness | nobody today |
 | Prestige | `PrestigeMade` | 10 for each WP | nobody today |
 | Events | `EscapeGap` | 36 weeks | Fort (three locks) |
@@ -399,11 +397,11 @@ Why each stands where it stands: [Week.md](Week.md) part 8. The forecast runs th
 | 23 | `LeaversGo` | Units | no | yes |
 | 24 | `ComeBack` | Retirement | only for another speaker | no |
 | 25 | `WaitingLeave` | Finds | no | yes |
-| 26 | `GoodsSpoil` | Stock | no | yes |
-| 27 | `FavourDecays` | Factions | no | yes |
+| 26 | `FavourFades` | Factions | no | yes |
+| 27 | `GoodsSpoil` | Stock | no | yes |
 | 28 | `LanesFill` | Factions | yes | no |
 | 29 | `RelationsMove` | Factions | yes | no |
-| 30 | `StandingChecked` | Factions | no | no |
+| 30 | `LooksAtThem` | Factions | no | no |
 | 31 | `Check` | Epithets | yes | no |
 | 32 | `RequestsLapse` | Trade | no | no |
 | 33 | `CloseWeek` | Records | yes | no |
@@ -412,7 +410,7 @@ Why each stands where it stands: [Week.md](Week.md) part 8. The forecast runs th
 | 36 | `EndDuties` | Work | no | no |
 | 37 | `ThreatsComing` | Events | yes | no |
 | 38 | `EventsCome` | Events | yes | no |
-| 39 | `QuestsWished` | Factions | yes | no |
+| 39 | `WishQuests` | Factions | yes | no |
 | 40 | `DealBoard` | Quests | yes | no |
 | 41 | `NewcomersCome` | Finds | yes | no |
 | 42 | `DealRequests` | Trade | yes | no |

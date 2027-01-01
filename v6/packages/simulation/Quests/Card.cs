@@ -89,11 +89,11 @@ public sealed record QuestWish
     /// <summary>Its checks lean to these.</summary>
     public Seq<Key<Skill>> Skills { get; init; } = [];
     /// <summary>The loot is of their own. None: of the game's.</summary>
-    public Seq<LootRow>? Loot { get; init; }
-    /// <summary>How often a pull of it is just gold. None: as usual.</summary>
-    public Share? Gold { get; init; }
+    public OwnLoot? Loot { get; init; }
     /// <summary>Promised about whoever is found.</summary>
     public Seq<Lean> Leans { get; init; } = [];
+    /// <summary>What they are likelier to have been or to be like.</summary>
+    public Taste Taste { get; init; } = Taste.None;
     public Share Pays { get; init; } = Share.All;
     public Client? Client { get; init; }
     public Odd? Odd { get; init; }

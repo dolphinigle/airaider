@@ -46,7 +46,7 @@ public static class Children
             // Mixed, so that of two opposites either may be the first; what both parents have is thrown for twice.
             dice.Shuffle(one.Traits.Concat(other.Traits).Where(_ => Coin()).Distinct()),
             Background: null);
-        Inborn inborn = Birth.Throw(now, dice, promised) with
+        Inborn inborn = Birth.Throw(now, dice, promised, Taste.None) with
         {
             Attributes = one.Attributes.ToImmutableSortedDictionary(attribute => attribute.Key, attribute => Either(attribute.Value, other.Attributes[attribute.Key])),
         };

@@ -14,6 +14,7 @@ public sealed class StockModule : Module
     {
         to.Content<Good>("stock/goods");
         to.Numbers<StockNumbers>("stock/numbers");
+        to.Holds(Holdings.KindOf);
         to.Part(StockState.Held.Table);
         to.Part(StockState.SetAside.Table);
         to.Part(StockState.ThisWeek.Table);
@@ -39,6 +40,6 @@ public sealed class StockModule : Module
     private static IEnumerable<string> OfPrice(Reading reading, Price price)
     {
         if (price.HowMuch <= Amount.Zero) yield return $"{price.HowMuch} {price.What} is no price and no gift.";
-        if (price.What != Holdings.Gold && price.What != Holdings.Prestige && reading.GoodOf(price.What) is null) yield return $"{price.What} is neither gold, prestige nor a good.";
+        if (reading.KindOf(price.What) is null) yield return $"there can be no amount of {price.What}.";
     }
 }

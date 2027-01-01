@@ -44,7 +44,7 @@ public sealed class V5WeeksTests
         Building building = game.Now.Standing(new(week.Building))! with { AutoLevel = week.Auto };
         Dictionary<string, Key<Recipe>> recipes = game.Now.Defs<Recipe>().Where(recipe => recipe.Building == building.Kind).ToDictionary(Way, recipe => recipe.Key);
         Painting painting = new(week.Tiles.Index().Where(tile => tile.Item is not null).ToImmutableSortedDictionary(tile => tile.Index, tile => recipes[tile.Item!]), week.Auto > 0, [.. week.Never.Select(way => recipes[way])],
-            week.Stock.Keys.ToImmutableSortedDictionary(good => new Key<Good>(good), good => new Limits(
+            week.Stock.Keys.ToImmutableSortedDictionary(good => new Holding(good), good => new Limits(
                 week.Until.TryGetValue(good, out int until) ? Amount.Of(until) : null, Amount.Of(week.AtLeast.GetValueOrDefault(good)), week.Priority.GetValueOrDefault(good, 1))));
         Seq<Worker> workers = week.Levels.Select((level, number) => new Worker(new Id<Unit>(number + 1), new("nature"), Amount.Of(level), new(100 + 50 * (level - 1)))).ToSeq();
         TilePlan plan = new TilePlanner(game.Now, building, painting, workers, new(Share.Percent(week.Effectiveness), Share.All, Share.All), new(game.Now)).Plan(week.Tiles.Length);

@@ -21,10 +21,7 @@ public static class Accounts
     public static void Gain(this Change change, Holding what, Amount howMuch, Line why) => Move(change, what, NotLess(howMuch), why);
 
     /// <summary>The fort's own work made it.</summary>
-    public static void Make(this Change change, Key<Good> good, Amount howMuch, Line why)
-    {
-        Move(change, Holdings.Of(good), NotLess(howMuch), why, page => page with { Made = page.Made + howMuch });
-    }
+    public static void Make(this Change change, Holding what, Amount howMuch, Line why) => Move(change, what, NotLess(howMuch), why, page => page with { Made = page.Made + howMuch });
 
     /// <summary>Work or needs use it up. Wanted is what they would have used, had there been enough.</summary>
     public static void Use(this Change change, Key<Good> good, Amount howMuch, Amount wanted, Line why)
@@ -52,12 +49,12 @@ public static class Accounts
         return taken;
     }
 
-    /// <summary>Wages, and nothing else: they are paid also when it brings the fort into debt.</summary>
-    public static void Owe(this Change change, Amount gold, Line why)
+    /// <summary>Wages and favour, and nothing else: they go also when that leaves less than nothing.</summary>
+    public static void Owe(this Change change, Holding what, Amount howMuch, Line why)
     {
-        bool wasInDebt = change.Now.Held(Holdings.Gold) < Amount.Zero;
-        Move(change, Holdings.Gold, -NotLess(gold), why);
-        if (!wasInDebt && change.Now.Held(Holdings.Gold) < Amount.Zero) change.Tell(new FellInDebt());
+        bool wasInDebt = change.Now.Held(what) < Amount.Zero;
+        Move(change, what, -NotLess(howMuch), why);
+        if (what == Holdings.Gold && !wasInDebt && change.Now.Held(what) < Amount.Zero) change.Tell(new FellInDebt());
     }
 
     /// <summary>Takes it out of the stock until the week ends: then it is delivered, unless it is taken back before.</summary>

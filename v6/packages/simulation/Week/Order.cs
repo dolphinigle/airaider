@@ -2,6 +2,7 @@ using Misfits.Asks;
 using Misfits.Calendar;
 using Misfits.Captives;
 using Misfits.Core;
+using Misfits.Factions;
 using Misfits.Finds;
 using Misfits.Needs;
 using Misfits.Quests;
@@ -54,11 +55,17 @@ internal static class Order
         Home(UnitsModule.LeaversGo),
         Hidden(RetirementModule.ComeBack),
         Home(FindsModule.WaitingLeave),
+        // Into the same week's book as all that spoils.
+        Home(FactionsModule.FavourFades),
         Home(StockModule.GoodsSpoil),
+        Hidden(FactionsModule.LanesFill),
+        Hidden(FactionsModule.RelationsMove),
+        Hidden(FactionsModule.LooksAtThem),
         Hidden(new("the week is over", change => change.Tell(new WeekEnded(change.Now.Week())))),
         // The next one
         Hidden(CalendarModule.WeekTurns),
         Hidden(WorkModule.EndDuties),
+        Hidden(FactionsModule.WishQuests),
         Hidden(QuestsModule.DealBoard),
         Hidden(FindsModule.NewcomersCome),
         Hidden(new("a week begins", change => change.Tell(new WeekBegan(change.Now.Week())))),

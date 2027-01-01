@@ -1,6 +1,7 @@
 using System.Collections.Immutable;
 using Misfits.Calendar;
 using Misfits.Core;
+using Misfits.Factions;
 using Misfits.Fort;
 using Misfits.Modules;
 using Misfits.Stock;
@@ -130,6 +131,19 @@ public static class Company
         change.Put(UnitState.Attacks, unit, attack);
         if (mainSkill is not null) change.Put(UnitState.Units, unit, change.Now.Unit(unit) with { MainSkill = new(mainSkill) });
     });
+
+    /// <summary>A war or a pact, from this week on.</summary>
+    public static Id<Relation> Between(this TestGame game, Key<Faction> one, Key<Faction> other, Key<RelationKind> kind, int weeks = 10)
+    {
+        Id<Relation> id = default;
+        game.Do(change =>
+        {
+            id = change.NewId<Relation>();
+            change.Put(FactionState.Relations, id, new(id, kind, one, other, change.Now.Week(), weeks));
+            change.BeginRelation(id);
+        });
+        return id;
+    }
 
     /// <summary>The same without this skill.</summary>
     public static Id<Unit> JoinsWithout(this TestGame game, Standing standing, string skill)

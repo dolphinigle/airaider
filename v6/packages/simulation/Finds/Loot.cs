@@ -30,6 +30,8 @@ public sealed record NewFind(FindKind Kind, Star Star)
     public Key<Difficulty>? WonAt { get; init; }
     /// <summary>What is promised about somebody, besides the skill that goes with their stars.</summary>
     public Seq<Lean> Leans { get; init; } = [];
+    /// <summary>What somebody is likelier to have been or to be like. Nobody is told.</summary>
+    public Taste Taste { get; init; } = Taste.None;
     /// <summary>And more is dealt, as many as their stars deserve: the Prestige ladder's.</summary>
     public bool HasMoreLeans { get; init; }
 }

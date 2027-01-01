@@ -18,7 +18,7 @@ public static class Wages
     {
         Amount gold = change.Now.WagesOfAWeek();
         if (gold == Amount.Zero) return;
-        change.Owe(gold, Line.Of("needs/wages"));
+        change.Owe(Holdings.Gold, gold, Line.Of("needs/wages"));
         change.Tell(new WagesPaid(gold));
     }
 }

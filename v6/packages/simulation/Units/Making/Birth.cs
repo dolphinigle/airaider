@@ -24,12 +24,12 @@ internal static class Birth
 {
     private static readonly Amount Tenth = new(10);
 
-    public static Inborn Throw(Reading reading, Dice dice, Promises promised) => new(
+    public static Inborn Throw(Reading reading, Dice dice, Promises promised, Taste taste) => new(
         promised.Gender ?? dice.Pick([Gender.Man, Gender.Woman]),
         promised.People ?? dice.Pick(reading.Defs<People>(), people => people.Weight).Key,
         reading.Defs<AttributeKind>().ToImmutableSortedDictionary(attribute => attribute.Key, _ => Attribute(reading, dice)),
         SkillDeal.Throw(reading, dice, promised.Skills),
-        TraitDeal.Throw(reading, dice, promised.Traits));
+        TraitDeal.Throw(reading, dice, promised.Traits, taste));
 
     private static Amount Attribute(Reading reading, Dice dice)
     {

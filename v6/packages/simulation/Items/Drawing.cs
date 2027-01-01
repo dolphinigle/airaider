@@ -23,12 +23,18 @@ public static class Drawing
     }
 
     /// <summary>The skill it is for, if it is for one: any for which so many stars make sense.</summary>
-    public static Key<Skill>? DealSkillFor(this Reading reading, Dice dice, ItemKind kind, Star? star) => kind.NamesSkill switch
+    /// <param name="only">One of these. None: any.</param>
+    public static Key<Skill>? DealSkillFor(this Reading reading, Dice dice, ItemKind kind, Star? star, Seq<Key<Skill>>? only = null) => kind.NamesSkill switch
     {
         NamesSkill.Never => null,
         NamesSkill.Sometimes when dice.Below(2) == 0 => null,
-        _ => dice.Pick([.. reading.Defs<Skill>().Where(skill => kind.Does.IsFor(skill, star))]).Key,
+        _ => dice.Pick([.. reading.SkillsFor(kind, star, only ?? [])]).Key,
     };
+
+    /// <summary>Those for which so many stars make sense.</summary>
+    /// <param name="only">Of these. None: of all.</param>
+    public static IEnumerable<Skill> SkillsFor(this Reading reading, ItemKind kind, Star? star, Seq<Key<Skill>> only) =>
+        reading.Defs<Skill>().Where(skill => (only.Count == 0 || only.Contains(skill.Key)) && kind.Does.IsFor(skill, star));
 
     internal static void Add(Registry to) => to.Hear<BuildingBuilt>((change, built) =>
     {

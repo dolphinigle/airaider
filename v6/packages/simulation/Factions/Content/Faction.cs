@@ -1,6 +1,7 @@
 using System.Collections.Immutable;
 using Misfits.Core;
 using Misfits.Fight;
+using Misfits.Finds;
 using Misfits.Fort;
 using Misfits.Quests;
 using Misfits.Units;
@@ -16,6 +17,10 @@ namespace Misfits.Factions;
 [Words("leader", "envoy", "home", "story")]
 public sealed record Faction(Key<Faction> Key, Key<People> People, Seq<Key<Skill>> Skills, Seq<Key<Trait>> Traits, Seq<Key<Background>> Backgrounds, Seq<Key<BuildingKind>> Goods, Key<BuildingKind> Crown, string Cloth, string Edge) : IRow<Faction>
 {
+    /// <summary>More of these is among what it gives.</summary>
+    public Seq<Key<LootRow>> Loot { get; init; } = [];
+    /// <summary>It gives rather gold than anything else.</summary>
+    public bool LikesGold { get; init; }
     public Key<Country> Country => new(Key.Name);
     public Key<EnemyKind> AsEnemies => new(Key.Name);
 }

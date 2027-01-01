@@ -25,8 +25,7 @@ public static class Covering
     /// <summary>The same of anything that was pulled.</summary>
     public static Amount WorthOf(this Reading reading, Loot loot) => loot switch
     {
-        HoldingLoot gold when gold.What == Holdings.Gold => gold.HowMuch,
-        HoldingLoot goods => goods.HowMuch * reading.WorthInGold(new(goods.What.Name)).AsShare(),
+        HoldingLoot holding => holding.HowMuch * reading.KindOf(holding.What)!.Gold!.Value.AsShare(),
         ItemLoot item => reading.WorthOf(item.Item),
         CoveredLoot covered => WorthOf(reading, covered.Find) ?? reading.The<FindNumbers>().UnitWorths[covered.Find.Star.Place],
         _ => throw new ArgumentOutOfRangeException(nameof(loot)),
@@ -83,7 +82,7 @@ public static class Covering
                 return find with { Picture = picture, Inside = loot.Where(one => one is not CoveredLoot).ToSeq() };
             default:
                 Seq<Lean> leans = change.Now.LeansFor(dice, wanted, find.From);
-                Order order = new(find.Kind == FindKind.Captive ? Standing.Captive : Standing.Merc, find.From.Says) { WeKnowTheRest = find.From.WeWereThere, Leans = leans };
+                Order order = new(find.Kind == FindKind.Captive ? Standing.Captive : Standing.Merc, find.From.Says) { WeKnowTheRest = find.From.WeWereThere, Leans = leans, Taste = wanted.Taste };
                 return find with { Leans = leans, Unit = change.Make(order) };
         }
     }

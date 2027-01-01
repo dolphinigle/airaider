@@ -26,6 +26,7 @@ public sealed class FindsModule : Module
         to.Says<HoldsRelic>();
         to.Says<HoldsChest>();
         to.Says<HoldsItem>();
+        to.Says<HoldsAmount>();
         to.Language<Loot>();
         to.Says<HoldingLoot>();
         to.Says<ItemLoot>();

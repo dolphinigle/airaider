@@ -15,15 +15,15 @@ public static class Paintings
 
     public static Painting PaintingOf(this Reading reading, Key<BuildingKind> building) => reading.Row(WorkState.Paintings.Table, building) ?? AsBuilt(reading, building);
 
-    public static Limits LimitsOf(this Painting painting, Key<Good> good) => painting.Limits.GetValueOrDefault(good, Limits.None);
+    public static Limits LimitsOf(this Painting painting, Holding what) => painting.Limits.GetValueOrDefault(what, Limits.None);
 
-    /// <summary>All ways to make a good that this building knows by now; of the ways to make the same good, the first one first.</summary>
+    /// <summary>All recipes that this building knows by now; of those for the same, the first one first.</summary>
     public static Seq<Recipe> Unlocked(this Reading reading, Key<BuildingKind> building) => reading.At(ByBuilding, building).Where(reading.IsUnlocked).ToSeq();
 
     internal static bool IsUnlocked(this Reading reading, Recipe recipe) => recipe.UnlockedBy is not { } by || reading.HasUpgrade(by);
 
-    /// <summary>The level somebody needs to make it.</summary>
-    public static int LevelFor(this Reading reading, Key<Good> good) => reading.The<WorkNumbers>().LevelForTier[reading.Def(good).Tier - 1];
+    /// <summary>The level somebody needs to make it. Only goods ask for one.</summary>
+    public static int LevelFor(this Reading reading, Holding what) => reading.GoodOf(what) is { } good ? reading.The<WorkNumbers>().LevelForTier[good.Tier - 1] : 1;
 
     internal static void Add(Registry to)
     {
@@ -31,12 +31,12 @@ public static class Paintings
         to.Command<SetAuto>((reading, set) => WhyNotAuto(reading, set.Building, step: 1), (change, set) => Set(change, set.Building, painting => painting with { IsAuto = set.IsAuto }));
         to.Command<AutoMay>((reading, may) => WhyNotAuto(reading, reading.Def(may.Recipe).Building, step: 1), (change, may) =>
             Set(change, change.Now.Def(may.Recipe).Building, painting => painting with { Never = [.. painting.Never.Where(recipe => recipe != may.Recipe), .. may.May ? Array.Empty<Key<Recipe>>() : [may.Recipe]] }));
-        to.Command<MakeUntil>((reading, make) => WhyNotLimit(reading, make.Building, make.Good, make.Until ?? Amount.Zero), (change, make) => Limit(change, make.Building, make.Good, limits => limits with { Until = make.Until }));
-        to.Command<LowerLimit>((reading, limit) => WhyNotAuto(reading, limit.Building, AutoPainter.WithLimits) ?? WhyNotLimit(reading, limit.Building, limit.Good, limit.AtLeast),
-            (change, limit) => Limit(change, limit.Building, limit.Good, limits => limits with { AtLeast = limit.AtLeast }));
-        to.Command<Prioritize>((reading, first) => WhyNotAuto(reading, first.Building, AutoPainter.WithLimits) ?? WhyNotLimit(reading, first.Building, first.Good, Amount.Zero)
+        to.Command<MakeUntil>((reading, make) => WhyNotLimit(reading, make.Building, make.What, make.Until ?? Amount.Zero), (change, make) => Limit(change, make.Building, make.What, limits => limits with { Until = make.Until }));
+        to.Command<LowerLimit>((reading, limit) => WhyNotAuto(reading, limit.Building, AutoPainter.WithLimits) ?? WhyNotLimit(reading, limit.Building, limit.What, limit.AtLeast),
+            (change, limit) => Limit(change, limit.Building, limit.What, limits => limits with { AtLeast = limit.AtLeast }));
+        to.Command<Prioritize>((reading, first) => WhyNotAuto(reading, first.Building, AutoPainter.WithLimits) ?? WhyNotLimit(reading, first.Building, first.What, Amount.Zero)
                 ?? (first.Priority < Limits.None.Priority || first.Priority > reading.The<WorkNumbers>().HighestPriority ? Refusal.Because("work/no-such-priority") : null),
-            (change, first) => Limit(change, first.Building, first.Good, limits => limits with { Priority = first.Priority }));
+            (change, first) => Limit(change, first.Building, first.What, limits => limits with { Priority = first.Priority }));
         to.Offer<Key<BuildingKind>>((reading, building) => reading.Standing(building) is null || !reading.Def(building).HasTiles ? [] :
         [
             new SetAuto(building, !reading.PaintingOf(building).IsAuto),
@@ -52,10 +52,10 @@ public static class Paintings
             for (int number = tiles - bought.HowMany; number < tiles; number++) PutOn(change, bought.Building, number, recipe);
         });
         to.Hear<AutoBought>((change, bought) => Set(change, bought.Building, painting => painting with { IsAuto = true }));
-        to.Condition<CanBeMade>((reading, asked, _) => reading.Buildings().Any(building => reading.At(ByBuilding, building.Kind).Any(recipe => recipe.Makes == asked.Good)));
+        to.Condition<CanBeMade>((reading, asked, _) => reading.Buildings().Any(building => reading.At(ByBuilding, building.Kind).Any(recipe => recipe.Makes == Holdings.Of(asked.Good))));
     }
 
-    /// <summary>What a tile gets when it is bought: the same as the last painted one, else the first thing the building could ever make.</summary>
+    /// <summary>What a tile gets when it is bought: the same as the last painted one, else the first thing the building could ever make, if it chooses that itself.</summary>
     private static Key<Recipe>? PaintOfNew(Reading reading, Key<BuildingKind> building) =>
         reading.PaintingOf(building).Tiles is { Count: > 0 } tiles ? tiles.Values.Last() : FromStart(reading, building).Select(recipe => (Key<Recipe>?)recipe.Key).FirstOrDefault();
 
@@ -87,15 +87,16 @@ public static class Paintings
     {
         Recipe[] first = FromStart(reading, building);
         int tiles = first.Length == 0 || !reading.Def(building).HasTiles ? 0 : reading.The<FortNumbers>().Tiles.FromStart;
-        return new(Enumerable.Range(0, tiles).ToImmutableSortedDictionary(number => number, number => first[number % first.Length].Key), IsAuto: false, Never: [], ImmutableSortedDictionary<Key<Good>, Limits>.Empty);
+        return new(Enumerable.Range(0, tiles).ToImmutableSortedDictionary(number => number, number => first[number % first.Length].Key), IsAuto: false, Never: [], ImmutableSortedDictionary<Holding, Limits>.Empty);
     }
 
-    private static Recipe[] FromStart(Reading reading, Key<BuildingKind> building) => [.. reading.At(ByBuilding, building).Where(recipe => recipe.UnlockedBy is null).DistinctBy(recipe => recipe.Makes)];
+    private static Recipe[] FromStart(Reading reading, Key<BuildingKind> building) => reading.Def(building).Can.OfType<MakesGoods>().Any(makes => makes.StartsEmpty) ? [] :
+        [.. reading.At(ByBuilding, building).Where(recipe => recipe.UnlockedBy is null).DistinctBy(recipe => recipe.Makes)];
 
     private static void Set(Change change, Key<BuildingKind> building, Func<Painting, Painting> to) => change.Put(WorkState.Paintings, building, to(change.Now.PaintingOf(building)));
 
-    private static void Limit(Change change, Key<BuildingKind> building, Key<Good> good, Func<Limits, Limits> to) =>
-        Set(change, building, painting => painting with { Limits = to(painting.LimitsOf(good)) is var limits && limits == Limits.None ? painting.Limits.Remove(good) : painting.Limits.SetItem(good, limits) });
+    private static void Limit(Change change, Key<BuildingKind> building, Holding what, Func<Limits, Limits> to) =>
+        Set(change, building, painting => painting with { Limits = to(painting.LimitsOf(what)) is var limits && limits == Limits.None ? painting.Limits.Remove(what) : painting.Limits.SetItem(what, limits) });
 
     private static Refusal? WhyNotPaint(Reading reading, Paint paint)
     {
@@ -111,12 +112,12 @@ public static class Paintings
         return standing.AutoLevel < step ? Refusal.Because("work/auto-not-bought") : null;
     }
 
-    private static Refusal? WhyNotLimit(Reading reading, Key<BuildingKind> building, Key<Good> good, Amount limit)
+    private static Refusal? WhyNotLimit(Reading reading, Key<BuildingKind> building, Holding what, Amount limit)
     {
         if (reading.Standing(building) is null) return Refusal.Because("fort/not-built");
-        if (!reading.Unlocked(building).Any(recipe => recipe.Makes == good)) return CantMake(reading, good);
+        if (!reading.Unlocked(building).Any(recipe => recipe.Makes == what)) return CantMake(reading, what);
         return limit < Amount.Zero ? Refusal.Because("work/less-than-nothing") : null;
     }
 
-    private static Refusal CantMake(Reading reading, Key<Good> good) => Refusal.Because("work/cant-make", ("good", reading.NameOf(good)));
+    private static Refusal CantMake(Reading reading, Holding what) => Refusal.Because("work/cant-make", ("good", reading.NameOf(what)));
 }

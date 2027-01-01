@@ -1,4 +1,5 @@
 using Misfits.Core;
+using Misfits.Factions;
 using Misfits.Fort;
 using Misfits.Items;
 using Misfits.Quests;
@@ -25,7 +26,10 @@ public sealed class FullFortTests
         Assert.All(game.Now.Defs<BuildingKind>(), building => Assert.Equal(building.HighestTier, game.Now.Standing(building.Key)?.Tier));
         // There are more seats than people, and nobody for some of the rarest skills.
         Assert.InRange(game.Now.WithoutJob().Count, 4, 10);
-        Assert.DoesNotContain(game.Now.Defs<UpgradeKind>(), upgrade => upgrade.Group != UpgradeGroup.Room && !game.Now.HasUpgrade(upgrade.Key));
+        // The factions teach the highest of nine buildings.
+        Assert.All(game.Now.Defs<UpgradeKind>().Where(upgrade => upgrade.Group != UpgradeGroup.Room), upgrade =>
+            Assert.Equal(!upgrade.NeedsBlueprint || game.Now.Defs<Faction>().Any(faction => faction.Crown == upgrade.Building), game.Now.HasUpgrade(upgrade.Key)));
+        Assert.All(game.Now.Defs<Faction>(), faction => Assert.True(game.Now.FavourOf(faction.Key) >= Amount.Of(1_000)));
         Assert.Empty(game.Now.WithoutBed(Standing.Merc).Concat(game.Now.WithoutBed(Standing.Thrall)));
     }
 

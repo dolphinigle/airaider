@@ -19,7 +19,7 @@ internal sealed class AutoPainter
     private readonly Shelf _shelf;
     private readonly Hands _hands;
     private readonly bool _knowsLimits;
-    /// <summary>Every good it may make, the simplest first, which wins when two are as short; with the ways to make it, the first one first.</summary>
+    /// <summary>All it may make, the simplest first, which wins when two are as short; with the ways to make it, the first one first.</summary>
     private readonly Recipe[][] _goods;
     private readonly List<PassedOver> _passedOver = [];
 
@@ -31,7 +31,7 @@ internal sealed class AutoPainter
         _goods = [.. from recipe in reading.Unlocked(building.Kind)
                      where !recipe.NotIn.Contains(season) && !painting.Never.Contains(recipe.Key)
                      group recipe by recipe.Makes into ways
-                     orderby reading.Def(ways.Key).Tier
+                     orderby reading.LevelFor(ways.Key)
                      select ways.ToArray()];
     }
 
@@ -52,15 +52,15 @@ internal sealed class AutoPainter
         return kept;
     }
 
-    private bool IsWanted(Key<Good> good) =>
-        !(LeftAfterAWeek(good) >= _painting.LimitsOf(good).Until) && _hands.LeftFor(_reading.LevelFor(good)) > Share.None;
+    private bool IsWanted(Holding what) =>
+        !(LeftAfterAWeek(what) >= _painting.LimitsOf(what).Until) && _hands.LeftFor(_reading.LevelFor(what)) > Share.None;
 
-    /// <summary>Without a limit of its own a good is low when a week like the last would use up more than there is.</summary>
-    private bool IsLow(Key<Good> good) => LeftAfterAWeek(good) < (_knowsLimits ? _painting.LimitsOf(good).AtLeast : Amount.Zero);
+    /// <summary>Without a limit of its own something is low when a week like the last would use up more than there is.</summary>
+    private bool IsLow(Holding what) => LeftAfterAWeek(what) < (_knowsLimits ? _painting.LimitsOf(what).AtLeast : Amount.Zero);
 
-    private int Priority(Key<Good> good) => _knowsLimits ? _painting.LimitsOf(good).Priority : Limits.None.Priority;
+    private int Priority(Holding what) => _knowsLimits ? _painting.LimitsOf(what).Priority : Limits.None.Priority;
 
-    private Amount LeftAfterAWeek(Key<Good> good) => _shelf[good] - _reading.UsedInAWeek(good);
+    private Amount LeftAfterAWeek(Holding what) => _shelf[what] - _reading.UsedInAWeek(what);
 
     private Recipe? Possible(Recipe[] ways) => ways.FirstOrDefault(way => _shelf.Missing(way).Count == 0);
 
@@ -68,6 +68,6 @@ internal sealed class AutoPainter
     private void PassOver(Recipe way)
     {
         Seq<Key<Good>> missing = _shelf.Missing(way);
-        if (missing.All(good => _reading.HasHad(good)) && _passedOver.All(one => one.Good != way.Makes)) _passedOver.Add(new(way.Makes, missing));
+        if (missing.All(good => _reading.HasHad(good)) && _passedOver.All(one => one.What != way.Makes)) _passedOver.Add(new(way.Makes, missing));
     }
 }

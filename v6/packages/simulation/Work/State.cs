@@ -40,12 +40,12 @@ public sealed record Teaching(Key<BuildingKind> Building, Key<Skill> Skill);
 public sealed record Bed(Standing For);
 
 /// <summary>What the player wants made in a building with tiles.</summary>
-/// <param name="Tiles">The way to make a good that is painted on each, by its number from 0. An empty one isn't here.</param>
+/// <param name="Tiles">The recipe that is painted on each, by its number from 0. An empty one isn't here.</param>
 /// <param name="IsAuto">The building paints them itself.</param>
 /// <param name="Never">What it must not paint by itself.</param>
-public sealed record Painting(ImmutableSortedDictionary<int, Key<Recipe>> Tiles, bool IsAuto, Seq<Key<Recipe>> Never, ImmutableSortedDictionary<Key<Good>, Limits> Limits);
+public sealed record Painting(ImmutableSortedDictionary<int, Key<Recipe>> Tiles, bool IsAuto, Seq<Key<Recipe>> Never, ImmutableSortedDictionary<Holding, Limits> Limits);
 
-/// <summary>How much of a good the player wants from a building.</summary>
+/// <summary>How much of something the player wants from a building.</summary>
 /// <param name="Until">It makes no more once so much is there. None: never enough.</param>
 /// <param name="AtLeast">Below this it comes before all others, when the building paints by itself.</param>
 /// <param name="Priority">Among those that are below it: the highest first.</param>
