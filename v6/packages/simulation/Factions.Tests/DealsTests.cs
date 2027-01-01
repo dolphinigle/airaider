@@ -179,6 +179,36 @@ public sealed class DealsTests
         Assert.Equal(new SideTaken(theirs, cold), _game.Do(change => change.Tell(new QuestGone(besides, Ending.Won))).OfType<SideTaken>().Single());
     }
 
+    [Theory]
+    [InlineData("elf", "out/job-for-my-own-people")]
+    [InlineData("orc", "out/job-for-my-peoples-enemies")]
+    [InlineData("wolfkin", "out/taking-a-side-in-a-conflict")]
+    public void WhoeverItTouchesSaysSoAsTheyLeave(string people, string says)
+    {
+        _game.NextBoard();
+        Id<Relation> war = _game.Between(Elves, Orcs, War);
+        _game.Do(change => change.Put(FactionState.Quests, change.AddCard(new(Origin.Outside, 1) { Difficulty = new("medium") }), new Deal(Elves) { Of = war }));
+        Quest quest = _game.Now.Board()[^1];
+        Id<Unit>[] squad = [.. Enumerable.Range(1, quest.Size).Select(place => ComesFrom(place == 2 ? people : "wolfkin"))];
+        _game.Must(new PickQuest(quest.Id));
+        foreach (Id<Unit> unit in squad) _game.Must(new PutInSquad(unit, quest.Size));
+        _game.Do(QuestsModule.SquadLeaves);
+        Seq<Spoken> said = _game.Now.TalkNow().SaidAt(SaidWhen.Leaving);
+        Assert.Equal((squad[people == "wolfkin" ? 0 : 1], says), (said[0].Remark.By, said[0].Remark.Moment.Name));
+        Assert.NotEqual(said[0].Remark.By, said[1].Remark.By);
+    }
+
+    /// <summary>A merc of that people who does come from its faction.</summary>
+    private Id<Unit> ComesFrom(string people)
+    {
+        while (true)
+        {
+            Id<Unit> unit = _game.JoinsPlain(Standing.Merc, "melee", 5);
+            _game.Becomes(unit, who => who with { People = new(people) });
+            if (_game.Now.OriginOf(unit) is not null) return unit;
+        }
+    }
+
     /// <summary>All boards of so many weeks are theirs.</summary>
     private Quest[] ManyOf(Key<Faction> faction, int weeks) => [.. Enumerable.Range(0, weeks).SelectMany(_ =>
     {

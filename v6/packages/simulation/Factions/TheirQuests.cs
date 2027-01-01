@@ -56,12 +56,29 @@ public static class TheirQuests
                 if (card.Wish is { } number && board.Wished.TryGetValue(number, out Deal? deal)) change.KeepDeal(card.Quest, deal);
             if (board.Wished.Count > 0) change.Set(FactionState.Board, board with { Wished = NextBoard.New.Wished });
         });
+        to.Hear<SquadLeft>((change, left) =>
+        {
+            if (change.Now.DealOf(left.Quest.Id) is { } deal && WhoSpeaksUp(change.Now, deal, left.Squad.Select(walker => walker.Unit).ToSeq()) is var (unit, says)) change.HasSomethingToSay(unit, says);
+        });
         to.Hear<QuestGone>((change, gone) =>
         {
             if (gone.How == Ending.Won) PayFor(change, gone.Quest);
             if (change.Now.DealOf(gone.Quest.Id) is not null) change.Drop(FactionState.Quests, gone.Quest.Id);
         });
     }
+
+    /// <summary>The first whom it touches: it is for their own people or against them. Else the one in front, when it takes a side.</summary>
+    private static (Id<Unit> Unit, Key<Moment> Says)? WhoSpeaksUp(Reading reading, Deal deal, Seq<Id<Unit>> squad)
+    {
+        TheirOwn says = reading.The<FactionNumbers>().Says;
+        foreach (Id<Unit> unit in squad)
+            if (reading.TieTo(unit, deal.Faction) is not Tie.None and var tie) return (unit, tie == Tie.Own ? says.OwnPeople : says.AtOdds);
+        return reading.TakesSide(deal) is null ? null : (squad[0], says.Side);
+    }
+
+    /// <summary>The conflict it was brought by.</summary>
+    private static Id<Relation>? TakesSide(this Reading reading, Deal deal) =>
+        deal.Of is { } of && reading.Relation(of) is { } relation && reading.Def(relation.Kind).IsConflict ? of : null;
 
     /// <summary>Whoever asked for it, and the faction whose country it was in while that counted more.</summary>
     private static void PayFor(Change change, Quest quest)
@@ -70,7 +87,7 @@ public static class TheirQuests
         if (change.Now.DealOf(quest.Id) is { } deal)
         {
             change.PayFavour(deal, why);
-            if (deal.Of is { } of && change.Now.Relation(of) is { } relation && change.Now.Def(relation.Kind).IsConflict) change.Tell(new SideTaken(deal.Faction, of));
+            if (change.Now.TakesSide(deal) is { } of) change.Tell(new SideTaken(deal.Faction, of));
         }
         Faction there = change.Now.Defs<Faction>().Single(faction => faction.Country == change.Now.Def(quest.Place).Country);
         foreach (OnCard one in quest.Conditions.Where(one => one.Favour > Amount.Zero)) change.AddFavour(there.Key, one.Favour, why);

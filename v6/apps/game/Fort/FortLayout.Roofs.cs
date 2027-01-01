@@ -12,7 +12,7 @@ public sealed partial class FortLayout
     /// the fort"). The palisade runs on to there, so a fort never stands lost on empty ground (4288).
     /// </summary>
     public const float LandEnd = 836 * LandPicture.Unit;
-    private const float PalisadeFrom = 860, PalisadeOver = 40;
+    private const float PalisadeOver = 40;
 
     // What stands before the palisade: which, how far from the fort's wall, and whether it is mirrored.
     private static readonly (string Name, float Away, bool IsFlipped)[] OnTheLeft =
@@ -103,15 +103,15 @@ public sealed partial class FortLayout
             _flags.Add(new(new(at + 7, 22 - foot.Y + 42), 520, IsHanging: false, 0));
         }
 
-        // From the fort's wall until nobody can see it any more; every other one turned round. The Gate's is narrower than the rest, and each reaches over the one before.
+        // From the fort's wall until nobody can see it any more; every other one turned round. The Gate's is narrower than the rest, and each reaches over the one before, the first over the wall.
         void Palisade(string first, float wall, int outwards, float reaches)
         {
             string name = first;
-            float away = PalisadeFrom;
-            for (bool isFlipped = false; away - PalisadeFrom < reaches; isFlipped = !isFlipped)
+            float from = -PalisadeOver;
+            for (bool isFlipped = false; from < reaches; isFlipped = !isFlipped)
             {
-                Stand(name, wall + outwards * away, isFlipped);
-                away += (Wide(name) + Wide("pal-wide")) / 2 - PalisadeOver;
+                Stand(name, wall + outwards * (from + Wide(name) / 2), isFlipped);
+                from += Wide(name) - PalisadeOver;
                 name = "pal-wide";
             }
         }

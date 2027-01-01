@@ -104,6 +104,7 @@ def numbers():
         'odd': {'comes': share(DEALS['weirdChance']), 'pays': share(DEALS['weirdPay']), 'damage': share(DEALS['weirdSquad']), 'withSkill': share(SKILL_PAYS), 'ofPeople': share(DEALS['weirdAnswer']), 'paysFavour': share(DEALS['bonus']['weird'])},
         'between': {'brews': share(relation['chance']), 'most': relation['max'], 'ahead': relation['forecast'], 'shortest': relation['weeks'][0], 'longest': relation['weeks'][1], 'work': share(relation['deals'])},
         'favourRow': {'weight': hundredths(1), 'rarity': 'common'},
+        'says': {'ownPeople': 'out/job-for-my-own-people', 'atOdds': 'out/job-for-my-peoples-enemies', 'side': 'out/taking-a-side-in-a-conflict'},
     }], expect=1)
     write_balance('factions/numbers', {'factions': {'workForFavour': share(PAPER['favourWp']), 'decay': [{'at': hundredths(at), 'goes': hundredths(goes)} for at, goes in PAPER['decayCurve']]}})
 

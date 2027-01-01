@@ -1,6 +1,7 @@
 using Misfits.Core;
 using Misfits.Finds;
 using Misfits.Items;
+using Misfits.Units;
 
 namespace Misfits.Factions;
 
@@ -14,6 +15,7 @@ namespace Misfits.Factions;
 /// <param name="Odd">Quests on which nobody is of much use but who has the answer.</param>
 /// <param name="Between">Their wars and pacts.</param>
 /// <param name="FavourRow">In place of loot, a deal may pay favour.</param>
+/// <param name="Says">What is said as they leave on such a quest.</param>
 public sealed record FactionNumbers(
     Key<FactionNumbers> Key,
     [property: FromBalance] Share WorkForFavour,
@@ -25,7 +27,14 @@ public sealed record FactionNumbers(
     DealNumbers Deals,
     OddNumbers Odd,
     BetweenNumbers Between,
-    FavourRow FavourRow) : IRow<FactionNumbers>;
+    FavourRow FavourRow,
+    TheirOwn Says) : IRow<FactionNumbers>;
+
+/// <summary>What somebody in the squad says as they leave on a faction's quest.</summary>
+/// <param name="OwnPeople">It is for their own people.</param>
+/// <param name="AtOdds">It is for a faction that is in a conflict with their own people.</param>
+/// <param name="Side">It is for one side of a conflict, and nobody of them is of either.</param>
+public sealed record TheirOwn(Key<Moment> OwnPeople, Key<Moment> AtOdds, Key<Moment> Side);
 
 /// <param name="GiftWeeks">A gift is worth so many weeks of its step.</param>
 /// <param name="PeopleWeeks">So long until somebody comes, or a blueprint.</param>
