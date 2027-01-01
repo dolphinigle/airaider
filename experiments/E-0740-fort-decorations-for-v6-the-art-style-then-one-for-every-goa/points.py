@@ -1,7 +1,7 @@
 """Haiku reads where each decoration's effect starts -> points.json, and a check picture with the places marked.  python3 points.py"""
 import sys, json, re; from concurrent.futures import ThreadPoolExecutor as T; from PIL import Image, ImageDraw, ImageFont
 sys.path.insert(0, '../../tools'); from art_vision import read_haiku
-S = '/tmp/claude-1000/s/986768924743/scratchpad/'; F = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', 17)
+S = __import__('tempfile').mkdtemp()+'/'; F = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', 17)
 ASK = {1: 'the blue flame in the helmet (1 box, name "flame")', 2: 'the glowing coals under the urn (1 box, "coals"); the tip of the spout or the lid where steam would come out (1 box, "steam")', 3: 'the glass globe itself, only the ball (1 box, "ball")',
        4: 'every hanging lantern (a box each, "lantern"); the whole area with roses (1 box, "roses")', 5: 'the flame of every single candle (a small box each, "flame")', 6: 'the glass lamp head, only the glass part (1 box, "glass")',
        7: 'the round crown of blossom (1 box, "crown")', 8: 'the falling water between the bowls (a box for each fall, "fall"); the surface of the lowest bowl (1 box, "pool"); the very top of the fountain where water comes out (1 box, "top")', 9: 'the cluster of crystals, without its foot (1 box, "crystals"); the tips of the three tallest crystals (a small box each, "tip")'}

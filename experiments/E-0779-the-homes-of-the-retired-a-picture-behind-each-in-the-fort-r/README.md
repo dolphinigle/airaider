@@ -2,10 +2,10 @@
 id: E-0779
 title: The homes of the retired: a picture behind each, in the fort rooms' style
 date: 2026-12-31
-status: running
+status: done
 type: lab
 question: Does one background in the fort rooms' style, with the retired person laid over its exact middle, work both on the open letter and cut small?
-verdict:
+verdict: yes, all 43 homes are drawn in that one way, accepted and in the assets v6/homes
 decisions: [D-1103]
 commit:
 ---
@@ -21,6 +21,8 @@ The designer (D-1103 point 4197): the 43 homes get pictures in the same style as
 - A fresh Opus reader went over the 43 rows: 10 faults, mended.
 
 ## Result
+
+**DONE, 1 January 2027 (points 4297, 4299, 4302).** Codex had reset early; all 43 drawn from folder 4, a minute each, none refused. Accepted ("the retirement home is good", "retirement great") but for two, drawn again the same hour: the Prison "darker in tone" (a mood with "grim" in it now says so in the light line, `make.py`) and the Fishing village, which lacked the rack of dried fish. In the assets `v6/homes` with `homes.json`. Haiku called "redraw" on many because something stands in the middle strip; the designer accepted them all, so that question is too strict. The PNG originals in `raw/pics` still go to Drive (`/to-webp`).
 
 - **Bakery and Farm drawn, 2026-12-31** (`raw/pics/`), Haiku looked: the middle is free, no writing, no people, the place is known in both cuts, the person stands out.
 - **The designer: "a little too "far"", "very close by to the unit" (4201).** The Farm drawn again from very close: the person fills three quarters of the height, the red door and the mill wheel right beside them and cut by the edges; the door stands a step or two back and looks right for its distance (Haiku). The first Farm is kept as `farm-1-far.png`. The designer: "yes much better" (4202).

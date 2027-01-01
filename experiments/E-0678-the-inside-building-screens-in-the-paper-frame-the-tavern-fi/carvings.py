@@ -7,10 +7,10 @@ for b, f in dict(farm=E('0675') + 'art.js', smithy=E('0675') + 'art-smithy.js', 
 NAMES = [('Prestige', dict(gate='Gate', library='Library', colosseum='Colosseum', salon='Salon', tournament='Tournament Grounds', museum='Museum', garden='Garden', zoo='Zoo', guildhall='Guild Hall', armory='Armory', port='Port')),
  ('Gatherers', dict(farm='Farm', pasture='Pasture', hunter="Hunter's Lodge", workyard='Work Yard', mine='Mine')),
  ('Workshops', dict(workshop='Workshop', tailor='Tailor', smithy='Smithy', alchemy='Alchemy Lab', apothecary='Apothecary', kitchen='Kitchen', brewery='Brewery', shrine='Shrine', magetower='Mage Tower', scriptorium='Scriptorium', atelier='Atelier')),
- ('Morale', dict(messhall='Mess Hall', tavern='Tavern', bathhouse='Bathhouse', laundry='Laundry', infirmary='Infirmary', commonroom='Common Room', dormitory='Dormitory')),
+ ('Morale', dict(messhall='Mess Hall', tavern='Tavern', bathhouse='Bathhouse', laundry='Laundry', infirmary='Infirmary', commonroom='Common Room', dormitory='Dormitory', holiday='Holiday Room', mail='Mail Room')),
  ('Captives', dict(prison='Prison', torture='Torture Chamber', pillory='Pillory Hall', watchtower='Watchtower', thrallmess='Thrall Mess', discipline='Discipline Yard', captiveyard='Captive Yard', captivemarket='Captive Market', broker="Broker's Hall")),
  ('Quest and other', dict(warroom='War Room', training='Training Ground', trainingpit='Training Pit', market='Market', contracts='Contracts Office', warehouse='Warehouse', embassy='Embassy', arsenal='Arsenal', inn='Inn', reliquary='Reliquary'))]
-A = [b for _, d in NAMES for b in d]; assert len(A) == 53 and set(A) == {b for s in SHEETS for b, _ in s} | {'farm', 'smithy', 'embassy'}
+A = [b for _, d in NAMES for b in d]; assert len(A) == 55 and set(A) == {b for s in SHEETS for b, _ in s} | {'farm', 'smithy', 'embassy'}
 miss = [b for b in A if not os.path.exists(f'raw/strips/{b}-t1.webp')]; print('missing', miss)
 J = {}
 for b in A: # the six colours side by side in one picture

@@ -62,5 +62,5 @@
 | What tiers 5 and 6 give | with FT-072 |
 | Its events (4164) | all written, in E-0553's final list: built 1, random 4, tier-ups 6, and one for each of the 43 homes, where the retired merc writes, visits or sends something (4199). Pictures wait for Codex |
 | Concepts, one sentence a tier | accepted (4196, 4201), on the page above; into E-0648 `tiers.txt` before the pictures are cut |
-| Pictures | accepted (4201, 4203), drawn from 6 January 2027: E-0776 [pictures/HOWTO.md](../../experiments/E-0776-inside-the-holiday-room-and-the-mail-room-their-screens-as-a/pictures/HOWTO.md) (v6-todo B61) |
+| Pictures | **done and accepted** (4302), in the assets: 8 rooms, messy but nothing broken (4298, 4299), no letters hanging on strings (`v6/fort/rooms`), boxes, two woodcuts, the sign and the icons Retire, Rehire, Cut contact (E-0670 `where.json`), carved strip, goal picture; its decoration is a Mailbox, not a pigeon house |
 | Texts | the epilogues (B60); what a merc says when they retire and when they come back |

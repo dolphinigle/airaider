@@ -11,6 +11,7 @@ SHEETS = [
  [('warehouse', 'a rope winding round tied sacks and wooden crates'), ('arsenal', 'a long burning fuse winding round round bombs and corked potion bottles'), ('inn', 'ivy winding round hanging lanterns and travellers\' boots'), ('reliquary', 'a string of pearls winding round crowns and winged amulets')]]
 # redrawn: the torture's spiked wheel looked like a ship's, the captive yard was thin; cut after the first nine, they take their places
 SHEETS.append([('torture', 'a bramble with long thorns winding round big iron pincers and burning iron fire baskets, in turn'), ('captiveyard', 'thick ivy with large broad leaves, filling the strip, growing over big open iron shackles on a broken chain')])
+SHEETS.append([('holiday', 'an orange branch winding round hanging hammocks and big round oranges, in turn'), ('mail', 'a thick parcel string winding round folded letters with heart seals and flying pigeons, in turn')])
 N = ['', 'one', 'two', 'three', 'four', 'five', 'six']
 if __name__ == '__main__':
     assert len({b for s in SHEETS for b, _ in s}) == sum(map(len, SHEETS[:9])) == 50

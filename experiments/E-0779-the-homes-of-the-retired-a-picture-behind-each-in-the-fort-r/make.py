@@ -19,7 +19,7 @@ The focal point: {a}. The eye goes to it first: its colors are strong and it is 
 
 {b}. {'The '+room if inn else 'It'} is full of things that belong there; {', '.join(t)} and {z} are only a few of them. {f"The walls: {r['walls']}. " if inn else ''}The mood: {r['mood']}.
 
-{('It lies inside a cave: rock all round, no built walls. The cave' if cave else 'It is indoors. The room')+' runs on past both edges.' if inn else 'It is outdoors, all of it painted, the land and the sky too. The ground runs on past both edges.'} Clearly lit.
+{('It lies inside a cave: rock all round, no built walls. The cave' if cave else 'It is indoors. The room')+' runs on past both edges.' if inn else 'It is outdoors, all of it painted, the land and the sky too. The ground runs on past both edges.'} {'Dark in tone: black, slate and cold blue all over, only the small lights glowing; every thing can still be made out.' if 'grim' in r['mood'] else 'Clearly lit.'}
 
 The attached picture is only a measure. Its pale figure shows how big a person is and where one will stand: in the exact middle, filling three quarters of the picture's height. Everything is drawn at that size: a table reaches the figure's hip, a door is a little taller than the figure. The two things named above stand right beside and behind the figure, within arm's reach, so large that the edges of the picture cut them off. The small things stand close round its feet. Keep only the figure's own place free: bare {'floor' if inn else 'ground'} under it, and a calm, plain part of the {room if inn else 'view'} behind its head. Leave out the figure.
 

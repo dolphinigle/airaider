@@ -28,7 +28,7 @@ def main():
         for k in('part','still','front'):
             if k in m: shutil.copy(f'raw/all/{m[k]}.webp',f'{OUT}{m[k]}.webp'); lay.append(m[k])
     b=BEAM['spotlight']; o['spotlight']['beam']=b
-    assert len(o)==161,len(o); extra=[f for f in os.listdir(OUT) if f.endswith('.webp') and f[:-5] not in o and f[:-5] not in lay]
+    assert len(o)==163,len(o); extra=[f for f in os.listdir(OUT) if f.endswith('.webp') and f[:-5] not in o and f[:-5] not in lay]
     for f in extra: print('gone from the list, removed',f); os.remove(OUT+f)
     open(OUT+'decorations.json','w').write('{\n'+',\n'.join(json.dumps(k)+': '+json.dumps(v,ensure_ascii=False,separators=(',',':')) for k,v in o.items())+'\n}\n')
     import collections; print(len(o),collections.Counter((d['from']['kind'],d['copies']) for d in o.values()),'wall',sum('wall' in d['places'] for d in o.values()),'moving part',sum(bool(d['motion']) for d in o.values()),'no effect',[k for k,d in o.items() if not d['effects']],round(sum(os.path.getsize(f'{OUT}{k}.webp') for k in o)/1e6,1),'MB')

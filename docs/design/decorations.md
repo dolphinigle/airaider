@@ -6,7 +6,7 @@
 
 ## The rules
 
-- **One decoration for every completed goal (54) and every achievement (107).** (3770) The two goals of 31 December (4161) have none yet: v6-todo B61.
+- **One decoration for every completed goal (56) and every achievement (107).** (3770) The two goals of 31 December (4161) have the Potted Palm and the Mailbox (4302).
 - **A decoration changes nothing in the game but the look.** (2894, 3736)
 - **Two kinds of slot: one in every room, one in front of every wall between two rooms.** (3769, 3785)
 - **In front of a wall, the wall turns into the tier's plain wall** while something stands there, and gets its own look back when the slot is empty again. (3785)
@@ -142,7 +142,7 @@ Read this before thinking up a decoration, then show the designer the concept, o
 
 Written by E-0740 `doctable.py` from `decorations.json`; change it there. The names and the sentences are *Claude’s*, on the accepted list.
 
-### Goals: everyday things (54)
+### Goals: everyday things (56)
 
 | Won by | Decoration | What it is | Copies | Where |
 |---|---|---|---|---|
@@ -200,6 +200,8 @@ Written by E-0740 `doctable.py` from `decorations.json`; change it there. The na
 | Gifts from factions | Painted Elephant | A painted wooden elephant carrying a lit lantern on its back. | one | room |
 | Great friends | Tea Table | A little round table laid for tea, with cakes and a steaming pot. | unlimited | room |
 | Loved by all nine | Nine-Colored Flower | A great crystal flower with nine petals, each glowing in its own color. | one | room |
+| The first vacation | Potted Palm | A small palm tree with broad green leaves in a big pot painted blue and white. | unlimited | room, wall |
+| Old friends | Mailbox | A red wooden mailbox with a small round roof on a tall carved post, a brass flag at its side, letters sticking out of it. | unlimited | room, wall |
 
 ### Enemies: a thing in that enemy’s own style (38)
 
