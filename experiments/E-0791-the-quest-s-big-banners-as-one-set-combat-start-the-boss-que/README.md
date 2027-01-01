@@ -39,14 +39,16 @@ One page, each banner played on its button over the same stage (`airaider-data/c
 
 | Title | What moves | Time | Heard |
 |---|---|---|---|
-| Combat Start | both riders gallop in behind the strip, meet, stand still | meet at .82, fade 1.5 to 1.95 | one of three trumpets, the designer picks |
-| Quest Complete | a smiling sun (in place of the laurel) rises behind the words, the company hops, the chest pops and throws coins, a trumpeter blows, a hat flies | stays | a medieval victory theme, cheering |
+| Combat Start | both riders gallop in behind the strip, meet; at the hit only they and the burst jolt and shake, dying away in .45 s; the strip, its words and the screen stand still | meet at .82, fade 1.5 to 1.95 | paper, hooves to the hit, then wood breaks, swords clash, a heavy thump |
+| Quest Complete | six mercenaries party behind the words (`prompts/pieces-party.txt`), the chest pops and throws coins, a trumpeter blows, a hat flies | stays | a medieval victory theme, cheering |
 | Quest Failed | the cart rolls in and breaks down, the tired mercenaries trudge off, bare branches grow | stays | a low bell, wood falls |
 | Blood Moon | the moon rises, bats fly out of it, the wolves howl | fade 2.85 to 3.4 | wolves |
 | Dread Fog | the ghost floats up and sways, the traveller walks with his lantern, fog rolls at the ends | fade 2.85 to 3.4 | a ghostly moan |
 
-Sources of the trumpets: 1 "just a random fanfare" (OpenGameArt; licence to be looked up before it is used), 2 Jon K. Fite "Fanfare for the King" (CC BY 3.0), 3 Spring Spring "Win against champion" (CC BY 4.0), each only its first two seconds.
+**The designer on them moving (1 January, evening):** "the image animation is good"; "ok trumpet bad, the previous sound is better. use that the horse galloping then clash."; "the impact one should be more impactful, e.g., by shaking the IMAGE only"; "quest complete is good. sun is weird, i suggest making the partying people BEHIND the banner instead", "like partying mercs", "the sound is good"; "quest failed is good"; "blood moon and dread fog good".
+
+**Five are still without one.** Seven conditions open a quest with a banner (v6-modules/Quests.md part 12); besides Blood Moon and Dread Fog: a land in danger, a land's good week, an enemy on the rise, a bounty on an enemy, a faction's region. Found when the designer asked "these are ALL the banners? no others right?"
 
 ## Next
 
-1. The designer's word on the five as they move, and which trumpet. 2. Then the stills into concept-art.md, pieces and sounds into the assets, this table and `SC` to folder 3; its other quest ribbons follow.
+1. The designer's look at the harder hit of Combat Start and the partying mercs of Quest Complete (on the page since 20:34). 2. The five other conditions, on their word. 3. Done for Quest Failed, Blood Moon and Dread Fog: stills in concept-art.md (midquest-18 to 20), pieces in `assets/v6/quest-ui/titles`, every time and place in `titles.html` here (a copy of the page's player, table `SC`; x and y of each piece are its middle on a 1600 x 900 screen). The other two go in the same way, then one message to folder 3.
