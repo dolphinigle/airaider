@@ -1,0 +1,103 @@
+[
+ {
+  "id": "n0309-5",
+  "fault": "The story says the two never saw each other, but the plan has them meeting on the same narrow stair at the change of watch.",
+  "set": {
+   "place": "a round watchtower on the fort wall, with a door on its left side and a door on its right side",
+   "view": "wide, the tower in the middle, one man on each side of it, backs to each other, neither seeing the other",
+   "people": [
+    [
+     "Halvard, a merc coming off watch, walking away from the left door",
+     "northerner",
+     "man",
+     "bear",
+     ""
+    ],
+    [
+     "Vharok, a merc going on watch, stepping in at the right door",
+     "dragonkin",
+     "man",
+     "bara",
+     "black dragon, tail with a blade tip"
+    ]
+   ]
+  },
+  "serious": 3
+ },
+ {
+  "id": "n0309-12",
+  "fault": "The night guard is a man, but the story never calls the guard he, and the cast says everybody else is a woman.",
+  "set": {
+   "people": [
+    [
+     "Brugo, a merc",
+     "orc",
+     "man",
+     "musclegut",
+     ""
+    ],
+    [
+     "the night guard",
+     "southerner",
+     "woman",
+     "toned",
+     ""
+    ]
+   ]
+  },
+  "serious": 3
+ },
+ {
+  "id": "e8085-4",
+  "fault": "The trader is a man, but the story never calls the trader he, and the cast says everybody else is a woman.",
+  "set": {
+   "people": [
+    [
+     "Lian, astonished",
+     "easterner",
+     "woman",
+     "voluptuous",
+     ""
+    ],
+    [
+     "Alden",
+     "westerner",
+     "man",
+     "bara",
+     ""
+    ],
+    [
+     "the trader",
+     "elf",
+     "woman",
+     "mature",
+     ""
+    ]
+   ]
+  },
+  "serious": 3
+ },
+ {
+  "id": "e6619-1",
+  "fault": "The imp that the mage catches, on whom the whole story turns, is missing from the people.",
+  "set": {
+   "people": [
+    [
+     "Mogrim, the mage, holding the caught imp with a spell",
+     "orc",
+     "man",
+     "hunk",
+     ""
+    ],
+    [
+     "the caught imp, an adult, knee-high, clutching a glowing blue jar",
+     "imp",
+     "man",
+     "lean",
+     "dark red skin, little horns, bat wings, thin pointed tail"
+    ]
+   ]
+  },
+  "serious": 4
+ }
+]

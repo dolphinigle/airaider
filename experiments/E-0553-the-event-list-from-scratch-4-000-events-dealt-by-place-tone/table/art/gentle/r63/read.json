@@ -1,0 +1,41 @@
+[
+ {
+  "id": "e7008-1",
+  "fault": "The story says all the mercs turned green, but only one merc is planned green; the northerners and southerners behind would be painted with normal skin.",
+  "set": {
+   "behind": "nobody",
+   "others": []
+  },
+  "serious": 2
+ },
+ {
+  "id": "e6772-1",
+  "fault": "The enemy riders who surround the orcs, and whom our mercs charge, are missing from the people, so the charge has no enemy.",
+  "set": {
+   "people": [
+    [
+     "a merc leading the charge",
+     "westerner",
+     "man",
+     "bara",
+     ""
+    ],
+    [
+     "an orc warrior fighting his way out",
+     "orc",
+     "man",
+     "bara",
+     ""
+    ],
+    [
+     "an enemy rider on horseback, caught between them",
+     "southerner",
+     "man",
+     "lean",
+     ""
+    ]
+   ]
+  },
+  "serious": 3
+ }
+]

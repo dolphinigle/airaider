@@ -1,0 +1,27 @@
+[
+ {
+  "id": "e6726-2",
+  "fault": "The healer who forbids her to sew is missing from people; the plan has only a few unnamed southerners behind, so nobody in the healer's room is clearly the healer.",
+  "set": {
+   "people": [
+    [
+     "Mei Lin, the tailor with a bandaged hand",
+     "easterner",
+     "woman",
+     "slender",
+     ""
+    ],
+    [
+     "the healer who forbids her to sew",
+     "southerner",
+     "woman",
+     "mature",
+     ""
+    ]
+   ],
+   "behind": "nobody",
+   "others": []
+  },
+  "serious": 2
+ }
+]

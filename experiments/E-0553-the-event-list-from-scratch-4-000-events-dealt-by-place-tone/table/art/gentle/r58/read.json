@@ -1,0 +1,101 @@
+[
+ {
+  "id": "n0275-2",
+  "fault": "The gate guard is a man, but the cast says everybody else in the picture is a woman, and the story does not call the guard he.",
+  "set": {
+   "people": [
+    [
+     "Meilin, the miner, covered in stone dust",
+     "easterner",
+     "woman",
+     "toned",
+     ""
+    ],
+    [
+     "a puzzled gate guard",
+     "orc",
+     "woman",
+     "voluptuous",
+     ""
+    ]
+   ]
+  },
+  "serious": 3
+ },
+ {
+  "id": "n0023-1",
+  "fault": "The guard is a man, but the cast says everybody except Faelar is a woman, and the story does not call the guard he.",
+  "set": {
+   "people": [
+    [
+     "Faelar, the hunter, asleep under the wagon",
+     "elf",
+     "man",
+     "lean",
+     ""
+    ],
+    [
+     "an amused guard, crouching to look",
+     "southerner",
+     "woman",
+     "toned",
+     ""
+    ]
+   ]
+  },
+  "serious": 3
+ },
+ {
+  "id": "e2451-3",
+  "fault": "The healer is a man, but the cast says everybody except Razmir is a woman, and the story does not mention a male healer.",
+  "set": {
+   "people": [
+    [
+     "Razmir, the cruel merc, in the chair",
+     "dragonkin",
+     "man",
+     "bara",
+     "red dragon, tail with spikes along the top"
+    ],
+    [
+     "Ingrid, the calm thrall",
+     "northerner",
+     "woman",
+     "curvy",
+     ""
+    ],
+    [
+     "the healer",
+     "elf",
+     "woman",
+     "slender",
+     ""
+    ]
+   ]
+  },
+  "serious": 3
+ },
+ {
+  "id": "n0534-1",
+  "fault": "The guard is a man, but the cast says everybody except Caelith is a woman, and the story does not call the guard he.",
+  "set": {
+   "people": [
+    [
+     "Caelith, the new thrall, clinging to the door",
+     "elf",
+     "man",
+     "slender",
+     ""
+    ],
+    [
+     "the unimpressed guard",
+     "northerner",
+     "woman",
+     "toned",
+     ""
+    ]
+   ]
+  },
+  "serious": 3
+ }
+]

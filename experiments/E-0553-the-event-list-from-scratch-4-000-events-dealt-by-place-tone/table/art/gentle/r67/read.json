@@ -1,0 +1,112 @@
+[
+ {
+  "id": "n0165-1",
+  "fault": "The thief is a man, but the story does not call the thieves \"he\", and the cast says everybody except Ragnulf is a woman.",
+  "set": {
+   "people": [
+    [
+     "Ragnulf, growling from behind a tree",
+     "wolfkin",
+     "man",
+     "bara",
+     "black wolf"
+    ],
+    [
+     "a terrified thief dropping her sack",
+     "westerner",
+     "woman",
+     "slender",
+     ""
+    ]
+   ]
+  },
+  "serious": 4
+ },
+ {
+  "id": "e6658-2",
+  "fault": "The demon prince, whom the story turns on and calls \"he\", is missing from people, though the view needs two facing each other.",
+  "set": {
+   "people": [
+    [
+     "Nerissa, the torturer, arms folded, thinking it over",
+     "catfolk",
+     "woman",
+     "voluptuous",
+     "black panther, long black hair"
+    ],
+    [
+     "the demon prince from hell, with red skin and big curved horns, smiling as he offers her a contract",
+     "elf",
+     "man",
+     "hunk",
+     ""
+    ]
+   ]
+  },
+  "serious": 5
+ },
+ {
+  "id": "n0233-1",
+  "fault": "The guard with the chains is a man, but the story does not call any guard \"he\", and the cast says everybody except Milo is a woman.",
+  "set": {
+   "people": [
+    [
+     "Milo, the new thrall, calmly holding out his hands",
+     "wolfkin",
+     "man",
+     "hunk",
+     "brown wolf"
+    ],
+    [
+     "a puzzled guard with the chains",
+     "elf",
+     "woman",
+     "toned",
+     ""
+    ]
+   ]
+  },
+  "serious": 4
+ },
+ {
+  "id": "e6953-1",
+  "fault": "The gold diggers stand at the river with a pan, but the story says they were chased off it and only want to go back.",
+  "set": {
+   "place": "a gold diggers' makeshift camp at the edge of a jungle, with packs, shovels and unused pans on the ground",
+   "hour": "humid noon, hazy sunlight"
+  },
+  "serious": 3
+ },
+ {
+  "id": "e6724-2",
+  "fault": "The sphinx who has taken over the room is nowhere in the plan, so the picture shows only a scribe at a door.",
+  "set": {
+   "place": "the open doorway of a scribe's room with high bookshelves, a huge female sphinx lying inside among heaps of books and reading",
+   "view": "from the corridor, past Liriel's shoulder, the sphinx filling the room beyond"
+  },
+  "serious": 4
+ },
+ {
+  "id": "n0220-3",
+  "fault": "The healer is a man, but the story does not call the healer \"he\", and the cast says everybody except Halvard is a woman.",
+  "set": {
+   "people": [
+    [
+     "Halvard, the merc, fainting off his stool",
+     "northerner",
+     "man",
+     "bear",
+     ""
+    ],
+    [
+     "the healer with the needle, catching him",
+     "elf",
+     "woman",
+     "toned",
+     ""
+    ]
+   ]
+  },
+  "serious": 4
+ }
+]

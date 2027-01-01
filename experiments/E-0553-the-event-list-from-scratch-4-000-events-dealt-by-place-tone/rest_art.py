@@ -11,7 +11,7 @@ def free(e):  # nobody in it is known to be a merc or a thrall
     n = re.sub(r'(, )?\b(who is |and is |is )?an? merc or an? thrall', '', n); n = re.sub(r'\bmerc or (a )?thrall\b', 'person of our company', n)
     return {**e, 'needs': n, 'row': 'Two people of our company' if '{B}' in n else 'One of our company', 'general': ''}
 ALL = A.everything(); E = {e['id']: free(e) for e in ALL}
-def lost(): return [f"{e['id']}-{c.get('v') or k}" for e in ALL if e.get('cards') and not ('e8099' <= e['id'] <= 'e8141' and len(e['id']) == 5) for k, c in enumerate(e['cards'], 1) if c.get('new') or not os.path.exists(f"{B}pics/{e['id']}-{c.get('v') or k}.webp")]
+def lost(): return [f"{e['id']}-{c.get('v') or k}" for e in ALL if e['id'] != 'n0134' and e.get('cards') and not ('e8099' <= e['id'] <= 'e8141' and len(e['id']) == 5) for k, c in enumerate(e['cards'], 1) if c.get('new') or not os.path.exists(f"{B}pics/{e['id']}-{c.get('v') or k}.webp")]
 def drawn(i):  # what the other pictures of the event show already
     e, out = i.rsplit('-', 1)[0], []
     for f in sorted(glob.glob(f'{B}prompts/{e}-*.txt'))[:3]:
@@ -31,6 +31,7 @@ G.rows = rows
 G.NOTE += '''Where a story is about "one of our people" or "a person of our company", nobody is called a merc or a thrall in the picture's words, and nobody wears a collar, cuffs or a chain.
 "Other pictures of this event, drawn already": make yours look like another day, with other peoples, another place or corner, another hour and view.
 Weather and wonders that a story names (the Blood Moon: a huge blood-red moon at night; the Dread Fog: a thick, dark fog) belong in "hour". A story about a whole land, a faction or an enemy may show them and not us.
+Crying has to make sense: tears and wet eyes only where the story itself has them (a real loss, pain, onions); joy, pride and a goodbye show in another way: a grin, a firm hug, a raised chin, wide eyes.
 Southerners are brown, tanned or olive people of a desert, tribal, Indian-style or Mediterranean look; westerners are fair Europeans.
 '''
 SOUTH = ['a tanned southern {g} of a desert people', 'a brown-skinned southern {g} of a tribal people', 'a brown-skinned, Indian-looking southern {g}', 'an olive-skinned Mediterranean {g}']
