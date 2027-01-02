@@ -470,7 +470,7 @@ The screen after End Week, for v6, designed from scratch and settled on a clicka
 - **Left:** the week's gold, its bars of where it came from and went, no graph (pt 2157); Prestige with the next prize; average Morale, with Terror beside it in a company with thralls, each with the next level it is enough for (pts 2150, 2151, 2159). Prestige, Morale and Terror each have a bar, the week's change and a graph of the last ten weeks.
 - **Middle:** who reached a new level, as big cards with the skills that rose (pt 2155); who only raised a skill, as smaller cards in their own panel (pt 2157); who is held back, with what is missing. Nothing on who is close to a level (pt 2157).
 - **Right:** the quest, only if there was one: its picture, the squad with an MVP tag, an injured merc in a red frame with the weeks, the gold and prize; "Lost" is marked, a win is not (pts 2160, 2162, 2164); the side quests done, what was given and the gold for it (pt 2160); in a company with thralls, Control against Defiance with their changes (pt 2153) and the captives for sale (those in training stand in the lessons' row, pt 3438); the goods running out, with the cause in pictures.
-- **Bottom:** every production building with its good and the week's net, made less used (pt 2160), and Next Week.
+- **Bottom:** every production building with its good and the week's net, made less used (pt 2160), and Next Week. Each building is its tier picture, as on the upgrade screen, not its room (pt 4724).
 - **Comments:** mercs and thralls speak beside the facts, on the quest too, at most four a week (pts 2146, 2166). All show from the start and one at random is heard each time it is opened, the speaker's face moving, as in the paper (pts 3890, 3894; to try: https://claude.ai/artifact/JzhwVgJ5YqH6fAQAX7Kns2 #turns).
 
 | File | Shows |
@@ -478,7 +478,7 @@ The screen after End Week, for v6, designed from scratch and settled on a clicka
 | `screens/week-1-merc-company.jpg` | **On one big paper (pt 2932).** Week 25: three level-ups, two lone skill rises, one held back by poor beds; a quest won in the snow, two side deals; wood and boots running out. |
 | `screens/week-2-thrall-company.jpg` | **On one big paper, a company with thralls (pt 2944).** Week 57: four level-ups, two lone skill rises, two held back; a quest won with one merc injured, two side quests, Control and Defiance, a captive for sale, four lessons (two finished, two still going; pt 3443); ore running out. |
 
-In both, the building tiles are rooms seen from the front.
+In both, the building tiles are still rooms seen from the front; in the game they are the tier pictures (pt 4724).
 
 ### Morale and Terror (2): notes for the v6 implementor (FT-131)
 
