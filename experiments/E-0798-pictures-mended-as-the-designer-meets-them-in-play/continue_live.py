@@ -38,7 +38,7 @@ def c():
     words(im, 'The Wayfarers', P(63.5, 29.5, 92.5, 38.5), 80, INK)
     for b, who in zip(((60.7, 40, 71.1, 61.2), (72.8, 40, 83.3, 61.2), (85.1, 40, 95.3, 61.2)), PEOPLE):
         x0, y0, x1, y1 = P(*b); w, h = x1 - x0, y1 - y0; q = face(who); s = h * .95 / q.height; q = q.resize((round(q.width * s), round(q.height * s)), Image.LANCZOS); q = inked(q.crop(((q.width - w) // 2, q.height - h, (q.width - w) // 2 + w, q.height))); im.paste(printed(q, im.crop((x0, y0, x1, y1))), (x0, y0))
-    words(im, 'Week 14', P(65, 62.5, 88, 71), 66, '#f9e9c6'); return im
+    words(im, 'Week 14', P(64, 62, 89, 71.5), 86, '#f9e9c6'); return im
 def b():
     im = Image.open('raw/pics/continue-b-rod.png').convert('RGB'); W, H = im.size; P = lambda *b: tuple(round(v * (W if i % 2 == 0 else H) / 100) for i, v in enumerate(b)); under = im.copy()
     top = round(H * .195)
