@@ -1,0 +1,77 @@
+# Small touches of v5's interface that v6 lacks
+
+**For after the game is fully featured** (the designer, D-1103 point 4584: "im fine if they want to add it after its fully featured but dont forget"). One touch a row; a row leaves when it is built or the designer doesn't want it.
+
+- Found on 2 January 2027 by Codex in the code of both versions; folder 4 checked five rows in the code. The v6 state is from reading, not from playing.
+- **Before building a row, look whether a ruling for v6 changed it on purpose** (the double click on a room, the bubble instead of a toast in the fort, what a tip shows). Then the row leaves.
+- "Matters" is Codex's guess, not the designer's.
+
+## Matters: high
+
+| What one sees in v5 | In v6 | v5 (`v5/src/web/`) | v6 (`v6/apps/game/`) |
+|---|---|---|---|
+| A unit’s face pops up with a short line and voice clip as soon as you add them to the quest squad. | Missing. The squad drop seats the unit and its speech callback is empty. The squad’s shout plays later, at send-off | `App.tsx:173` | `Board/SquadMoves.cs:49` |
+| A unit’s face pops up with a short line and voice clip when you give them a job. | Partly. Fort and Jobs-board drops already play a voiced line in a bubble where the unit lands. The portrait toast is absent, and the building’s seat picker bypasses the speech callback | `App.tsx:173` | `Fort/Page/Held/Hand.cs:262` |
+| A signed gold toast tells you how much you just spent or received. | Missing. The gold balance refreshes and rejected commands show a toast. Successful transactions have no signed gold toast | `shell.tsx:630` | `Screens/OpenGame.cs:224` |
+| The top bar counts mercs and thralls who can level up and names them on hover. | Missing. The Morale and Terror blocks show current values and projected changes, with no readiness count or list | `shell.tsx:184` | `Fort/Page/TopBar.cs:44` |
+| A toast names a unit who has just become eligible to level up, or counts them if several become eligible together. | Missing. Eligibility changes have no immediate toast. The report has separate information about people held back | `shell.tsx:646` | `Screens/OpenGame.cs:236` |
+| A room with unused work shows a clickable “+ Tile” badge and the amount of work being wasted. | Partly. End Week shows wasted work and offers a fix. The room itself lacks the badge and shortcut | `hold/Hold.tsx:124` | `Fort/Page/OnRooms/RoomPlate.cs:40` |
+| While you drag a worker, the Jobs card shows the building’s current output and what it would become after the drop. | Partly. v6 highlights suitable places and previews the signed gain. The preview takes the place of the current number, so the two totals are absent | `jobs/JobCard.tsx:63` | `Fort/Page/Jobs/JobsPiece.cs:100` |
+| Clicking a portrait on the quest board adds that unit to the next free squad slot or removes them if they are already in the squad. | Missing. The v6 picker uses the hand interaction, so seating or removing the unit takes a second action | `tray/Tray.tsx:100` | `Fort/Page/Held/Hand.cs:132` |
+| The quest’s injury odds explain the likely injury and its cost when you hover. | Partly. v6 shows the percentage and labels it as injury chance. The hover has no injury grade or cost breakdown | `screens/Board.tsx:305` | `Board/NoticeCard.cs:105` |
+| When a battle item fires, its name and effect pop up over the carrier and their item slot changes to “used.” | Partly. v6 animates bomb throws and shows their damage. The carrier has a static item icon, with no equivalent effect caption or spent marker | `screens/Run.tsx:247` | `Battle/Director.cs:234` |
+
+## Matters: middle
+
+| What one sees in v5 | In v6 | v5 (`v5/src/web/`) | v6 (`v6/apps/game/`) |
+|---|---|---|---|
+| A unit thanks you with a brief line and voice clip when you give them a relic. | Missing. Give and Swap apply the command without a spoken response or a portrait toast | `App.tsx:173` | `People/Relics/RelicsPage.cs:142` |
+| A unit thanks you when you give them an Infirmary bed. | Missing. Beds use seat assignment. The available assignment speech is about work skills or buildings, with no dedicated patient thank-you | `App.tsx:173` | `Fort/Page/Inside/WorkerCard.cs:67` |
+| A unit gives their quest acceptance line when you send them on a loan. | Missing. The side-quest picker applies the assignment and closes without a line | `App.tsx:173` | `Board/SideDrawer.cs:91` |
+| An assignment sounds different when you give someone a job, add them to the squad, or take them off duty. | Partly. Pickup, hover, and landing are audible, with a shared drop sound for successful landings. The three action-specific cues are absent | `tray/drag.tsx:75` | `Fort/Page/Held/Hand.cs:154` |
+| Selling something, handing in a side quest, or spending gold on an ordinary purchase plays a coin sound. | Missing. These paths use ordinary press feedback. The catalogue has but the normal transaction paths do not call it | `App.tsx:117` | `Screens/OpenGame.cs:224` |
+| Hiring, turning someone away, keeping a captive, and starting a conversion each have their own sound. | Partly. Recruit scenes have voice feedback and the actions have button feedback. The distinct decision cues are catalogued but unwired on these paths | `App.tsx:120` | `Fortune/Stays/WhoStaysPage.cs:85` |
+| Assigning a lesson briefly changes the button to “Set!” and plays the assignment sound. | Partly. The lesson view updates to show the running lesson and its Stop button. It lacks a brief success acknowledgment and the assignment cue | `screens/Training.tsx:55` | `People/Teaching/LessonSheet.cs:168` |
+| A room shows a clickable count of upgrades you can afford right now. | Partly. The count survives on the Upgrades tab once you enter the building. It is absent from the fort’s room plate | `hold/Hold.tsx:131` | `Fort/Page/OnRooms/RoomPlate.cs:40` |
+| A planning portrait shows the unit’s level beside the highest level their Morale or Terror supports. | Partly. The fort portrait shows the current level. The support cap is absent from that card, with related information on the Spirits and report pages | `tray/Tray.tsx:126` | `Fort/Page/UnitCard.cs:46` |
+| A shortage gets a short warning toast with the affected good’s icon. | Partly. The goods rail and report mark shortages. There is no timed, good-specific shortage toast | `shell.tsx:641` | `Fort/Page/GoodsBar.cs:186` |
+| A treatment toast names the unit and injury and says whether it healed, cost gold, or is waiting for payment. | Partly. v6 has wound slips during quests and recovery information on the person’s sheet. It lacks the immediate named treatment notice | `shell.tsx:642` | `Playback/SquadStrip.cs:72` |
+| A rare find announces itself with a short gold-colored toast and, when there is no reveal playing, a rarity chime. | Partly. v6 plays rarity cues in reveals and marks Journal discoveries. The standalone find toast is absent | `shell.tsx:644` | `Fortune/Reveal/CoverSounds.cs:45` |
+| A newly found blueprint gets a one-time popup, and the week’s level-ups and skill gains get their own popup. | Partly. v6 celebrates quest learning on arrival and shows some milestones in the report and paper. The separate blueprint notice and combined weekly level-and-skill acknowledgment are absent | `screens/Report.tsx:584` | `Playback/HomeScene.cs:61` |
+| Giving or swapping a relic makes the recipient’s row pulse and plays a relic sound, and taking it off has its own cue. | Missing. The relic list and wearer row refresh with the new ownership, with no timed pulse or equip and removal cues | `screens/Relics.tsx:342` | `People/Relics/RelicsPage.cs:142` |
+| An orb dragged over the relic list lights up eligible targets and tells you why an ineligible relic cannot take it. | Partly. v6 lists eligible relics and shows refusal reasons in the item picker. It lacks the live targeting feedback while dragging or arming the orb | `screens/Relics.tsx:370` | `People/Items/InventoryPage.cs:62` |
+| An orb makes the old relic modifiers spin out and the new ones land on the relic card. | Partly. v6 animates the item result and refreshes the relic. The old modifier slots do not spin out and resolve in place | `screens/Relics.tsx:371` | `People/Items/InventoryPage.cs:281` |
+| The weekly report’s gold total rolls from the opening balance to the closing balance. | Missing. The report draws the gold change and its breakdown as fixed numbers | `screens/Report.tsx:283` | `Report/ReportLeft.cs:53` |
+| Quest gold counts up as it reaches the loot bag and again from zero on the reward summary. | Partly. The v6 running total jolts and jumps to its new value, and the homecoming shows gold on a loot card. Neither gold number rolls up | `screens/Run.tsx:522` | `Playback/SquadStrip.cs:95` |
+| Space pauses and resumes a watched quest. | Partly. v6 has a Pause button. In quest playback, Space advances the current step instead of toggling pause | `screens/Run.tsx:200` | `Playback/QuestPlayer.cs:97` |
+| One click on a room opens it, and right-click opens the building card for rooms with a separate screen. | Partly. v6 opens buildings by double-click. The plain fort’s single click does nothing, and right-click on a room does not open a separate building summary | `hold/Hold.tsx:265` | `Fort/FortStage.cs:188` |
+| Hovering or focusing a quest tab lights up its route on the board map. | Missing. Quest tabs switch the selected quest on press, with no hover or focus route preview | `screens/Board.tsx:327` | `Board/QuestTab.cs:19` |
+| The quest poster explains how likely a failed check is to end the run, and the pay hover shows how the squad’s charm changed the gold. | Partly. v6 shows route hazards, some individual check odds, and the posted reward. It lacks these two breakdowns on the notice and squad view | `screens/Board.tsx:305` | `Board/RouteRow.cs:62` |
+| The quest picker can rank portraits by their fit for the selected quest and explain that fit on hover. | Partly. v6 can auto-pick a squad and sort candidates by level, attributes, or skills. It offers no equivalent quest-fit sort and hover explanation for manual selection | `tray/Tray.tsx:33` | `Board/SquadPage.cs:184` |
+| Hovering a recipe shows its input ratio and the stock on hand, and a marker says when painting it would unlock a Market good. | Partly. v6 shows input names, output per full tile, and the output good’s stock. The ratio, ingredient stock in that hover, and Market unlock marker are absent | `screens/Tiles.tsx:103` | `Fort/Page/Inside/BrushRow.cs:29` |
+| The goods rail remembers which groups you opened after you return to the game. | Partly. v6 lets you open and close groups, keeping them in memory while the rail exists. It does not save the open set | `shell.tsx:336` | `Fort/Page/GoodsBar.cs:90` |
+| Saving to a slot gives you a brief confirmation naming the slot. | Missing. The save dialog closes after writing. Save failures have a toast, while a successful manual save has no receipt | `SaveSlots.tsx:33` | `Screens/SaveBoxes.cs:29` |
+
+## Matters: low
+
+| What one sees in v5 | In v6 | v5 (`v5/src/web/`) | v6 (`v6/apps/game/`) |
+|---|---|---|---|
+| The game rolls a building’s output and a good’s stock number to their new values when they change. | Missing. The corresponding v6 surfaces draw the updated values directly | `screens/Building.tsx:106` | `Fort/Page/Inside/SumRows.cs:45` |
+| Free Prestige counts to its new value and briefly floats the signed difference. | Partly. v6 shows Free Prestige and a standing change figure. It lacks the rolling number and transient delta | `shell.tsx:159` | `Fort/Page/PrestigePart.cs:16` |
+| A handful of goods gained at once appear as short toasts with their icons and quantities. | Missing. v6 updates the goods rail and has separate quest loot presentation. Immediate non-quest goods gains have no equivalent signed toast | `shell.tsx:637` | `Screens/OpenGame.cs:236` |
+| Repeated matching toasts merge, and their signed quantities add together. | Missing. v6 queues each toast independently | `kit/toast.tsx:38` | `Kit/Layers/Toasts.cs:27` |
+| A skull flies from a defeated enemy to the unit who got the kill. | Partly. v6 updates the killer’s tally and animates the killing blow. The skull does not travel to the credited portrait | `screens/Run.tsx:261` | `Playback/Tally.cs:108` |
+| Quest damage fills a little bar on each portrait so you can compare contributions at a glance. | Partly. v6 shows the damage number on each card. The comparative fill bar is absent | `screens/Run.tsx:513` | `Playback/MercCard.cs:39` |
+| A row of short report animations shows people working, getting hurt, or celebrating, with a thud or chime on the relevant cards. | Partly. v6 has separate quest and homecoming effects. The weekly report itself has static portraits and facts in place of this animated strip | `screens/Report.tsx:239` | `Report/ReportMiddle.cs:12` |
+| The weekly report plays a farewell or conversion cue once, after its other popups. | Missing. The cues are in the sound catalogue. The report-opening path does not choose one from that week’s departures or conversions | `screens/Report.tsx:597` | `Screens/OpenGame.Fame.cs:30` |
+| A finished build, upgrade, dig, or frame gets a short completion label over its spot. | Partly. v6 animates construction with dust and sound and has a separate Built popup. The short label over the spot is absent | `hold/raise.tsx:44` | `Fort/Page/Build/ComingLayer.cs:48` |
+| Pressing End Week plays its own transition sound. | Missing. There is normal button feedback and later scene audio, with no distinct cue wired to End Week confirmation | `App.tsx:183` | `WeekEnd/EndWeekPage.cs:82` |
+| Opening the newspaper plays a paper sound. | Partly. The v6 newspaper unfurls and can play a speaker’s voice. Its open path lacks the paper cue used on v6 quest notices | `App.tsx:176` | `Screens/OpenGame.Pages.cs:162` |
+| Small plus and minus buttons let you zoom the fort without a scroll wheel. | Partly. v6 has wheel zoom and a return-to-home view. The dedicated zoom buttons are absent | `hold/Hold.tsx:360` | `Fort/FortStage.cs:197` |
+| The Jobs board remembers how many cards across you chose to display. | Missing. v6 can expand the job list, with no remembered card density | `screens/Jobs.tsx:34` | `Fort/Page/AllJobs/JobsPage.cs:165` |
+| The quest player remembers the speed and Auto or Click setting across different companies. | Partly. v6 remembers both in each game’s own settings. A different company has its own values | `screens/Run.tsx:491` | `Playback/WeekPlayback.cs:50` |
+| The roster remembers list or card view across different companies. | Partly. v6 remembers the roster layout and filters per game. The layout does not carry across companies | `screens/Roster.tsx:136` | `Screens/OpenGame.Pages.cs:76` |
+| A watched quest has a graphics quality switch that remembers your choice. | Missing. The playback controls have no quality switch and the app options hold no equivalent preset | `screens/Run.tsx:194` | `Playback/PlayHead.cs:26` |
+| Master sound and unit voices each have a one-click mute toggle. | Partly. v6 provides separate persistent volume sliders. The player-facing one-click toggles are absent | `sound.tsx:183` | `Screens/Options/OptionsBox.cs:28` |
+| An unopened rare ticket has a sparkle badge with a “Rare find” hover label. | Partly. v6 shows stars and a rarity rim on the unopened card. It has no separate rare-find badge or hover label there | `screens/Unknowns.tsx:29` | `Fortune/FindCard.cs:33` |
+

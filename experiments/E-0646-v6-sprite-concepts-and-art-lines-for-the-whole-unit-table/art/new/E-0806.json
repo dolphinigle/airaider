@@ -1,0 +1,174 @@
+[
+ {
+  "id": "elf-woman/bow-7",
+  "who": "Elf woman, tall and willowy, very long pale golden hair with pointed ear tips, long moss-green cloak, tall orange-brown longbow, yellow-fletched arrows",
+  "idle": "She rests a hand on her upright longbow, turning a bare shoulder to us, coolly aloof.",
+  "sad": "She lets yellow feathers blow away from her open palm, head bowed, quietly sorrowful.",
+  "leisure": "She draws a carved bone comb through her long pale hair, calm and absorbed.",
+  "rest": "She sits dozing on a low stone, hugging her upright longbow, one unbuckled boot stretched out.",
+  "talk": "She speaks coldly over her bare shoulder, one palm raised to halt someone on the right.",
+  "angry": "She snaps an arrow in one raised fist, her face perfectly still and icy.",
+  "surprised": "An arrow pins her stretched cloak to a post and jerks her backwards, wide-eyed.",
+  "torn": "Cloak ripped up the middle, one trouser leg slashed open, jerkin torn at the waist",
+  "celebrate": "She leans an elbow on a small straw target, its bullseye arrow split by another, half smiling.",
+  "a": "She swings one arrow up high above a small spinning iron weathercock, watching it coolly.",
+  "b": "She brings the arrow down against the small iron weathercock, stopping it dead, watching it coolly.",
+  "other": "",
+  "windup": "She leans far back to the left, longbow raised high, three fanned arrows fully drawn.",
+  "attack": "She lunges to the right, longbow thrust far out, three fanned arrows flying off, looking bored.",
+  "carry": "Longbow on left shoulder, cloak gathered in right hand",
+  "swing": "none",
+  "grip": "left hand",
+  "sounds": {
+   "attack": {
+    "start": "bow",
+    "blow": "stab",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "tapping metal",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "southerner-woman/artistry-7",
+  "who": "Indian woman, slim, toned and sporty, warm brown skin, waist-long loose dark waves, long sheer crimson veil, gold coin belt, swirling red skirt, barefoot",
+  "idle": "She flicks her long veil over one shoulder, hip cocked, laughing at the viewer.",
+  "sad": "She slowly slides the gold bangles off her wrist, head bowed, quiet and downcast.",
+  "leisure": "She spins a little painted wooden top on her open palm, watching it with delight.",
+  "rest": "She naps on her back on a small tavern table, legs dangling, veil as blanket.",
+  "talk": "She leans back, one hand stretched out to the right, coaxing somebody to dance, smiling warmly.",
+  "angry": "She stamps one bare foot and yanks her veil taut between both fists, eyes blazing.",
+  "surprised": "She jumps back gasping, hands flung up, as gold coins burst off her belt.",
+  "torn": "skirt ripped open up one thigh, veil torn in two, hips covered",
+  "celebrate": "She spins on her knees, hair and veil whipping round her, laughing up at the sky.",
+  "a": "On a small round tavern table she tosses her veil high overhead with both hands, laughing.",
+  "b": "On a small round tavern table she sweeps her veil down low with both hands, laughing.",
+  "other": "",
+  "windup": "She twists far back to the left, veil raised high in one hand, grinning fiercely.",
+  "attack": "She whips the veil out behind her and slams her coin-belted hip to the right, laughing.",
+  "carry": "Veil trailing behind her from both elbows",
+  "swing": "both",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "light swing",
+    "blow": "thump",
+    "touches": "coins",
+    "along": [
+     "cloth"
+    ],
+    "loud": "normal"
+   },
+   "work": "cloth snaps in the air",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "westerner-man/single-weapon-7",
+  "who": "European man, athletic and broad-shouldered with a narrow waist, tousled light brown hair, short stubble, steel breastplate, red cloak with round gold brooch",
+  "idle": "He catches his tossed sword behind his back without looking, grinning at the viewer.",
+  "sad": "He counts on one raised hand and stares sadly at the last finger standing.",
+  "leisure": "He flips a pancake high off his breastplate, head tipped back, mouth open to catch it.",
+  "rest": "He sleeps sitting against a small barrel, red cloak up to his chin, boots poking out.",
+  "talk": "He chalks a battle plan onto his own breastplate and points ahead, smiling confidently.",
+  "angry": "His grin gone, he rolls his neck and unclasps his red cloak, glaring coldly.",
+  "surprised": "He staggers back with a startled laugh, his breastplate swinging from one strap.",
+  "torn": "one breastplate strap snapped, shirt ripped open across the chest, trousers ripped at one thigh",
+  "celebrate": "He drops to his knees and kisses a handful of home soil, blissfully happy.",
+  "a": "He lifts a full water bucket high, balanced on the flat of his outstretched sword, straining and grinning.",
+  "b": "He lowers the full water bucket to his knees, balanced on the flat of his outstretched sword, straining and grinning.",
+  "other": "",
+  "windup": "He vaults high, body coiled back, sword raised far behind his head, grinning fearlessly.",
+  "attack": "He lands in a deep lunge, sword cleaving down at full reach, cloak flying behind him.",
+  "carry": "Sword held low in the right hand",
+  "swing": "none",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "rush",
+    "blow": "cut",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "pouring water",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ },
+ {
+  "id": "wolfkin-man/single-weapon-7",
+  "who": "Athletic wolfkin man, silver-white fur, big swept-back white mane, ice-blue eyes, brown leather jerkin, one blue steel shoulder guard, bushy white tail",
+  "idle": "He leans forward on his toes, pointing his silver sword ahead, grinning and straining to charge.",
+  "sad": "He trudges with hanging head, dragging his sword behind him, his low tail sweeping the snow.",
+  "leisure": "He crouches over two racing wind-up mice, slyly pushing one ahead with a finger.",
+  "rest": "He kneels slumped with his face buried in a tall snowdrift, steam rising, blissfully worn out.",
+  "talk": "He walks backward, waving someone along with big sweeps of his arm, calling out impatiently.",
+  "angry": "He thrusts his snarling muzzle forward, mane bristling, his sword tip scraping the ground.",
+  "surprised": "He stops an enemy blade between his teeth, arms flung out, eyes wide with shock.",
+  "torn": "jerkin and tunic slashed wide open, one trouser leg ripped to the thigh",
+  "celebrate": "He shakes a burst of snow from his mane, tail wagging wildly, beaming with joy.",
+  "a": "He slices a flying turnip in two high above his head with his sword, grinning eagerly.",
+  "b": "He slices a flying turnip in two down by his knees with his sword, grinning eagerly.",
+  "other": "",
+  "windup": "He crouches far back to the left, sword raised high behind his head, snarling eagerly.",
+  "attack": "He flies shoulder-first to the right, slashing his sword down at full reach, howling for joy.",
+  "carry": "Bare sword held low in right hand",
+  "swing": "left",
+  "grip": "right hand",
+  "sounds": {
+   "attack": {
+    "start": "rush",
+    "blow": "cut",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "knife slicing something hard",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": "gears turning"
+  }
+ },
+ {
+  "id": "wolfkin-man/two-handed-heavy-9",
+  "who": "Towering wolfkin man, massive chest and shoulders, thick grey fur, shaggy cream fur on muzzle, chest and belly, crossed leather straps, one steel shoulder plate, bushy grey tail",
+  "idle": "He leans on his planted greatsword and raises a foaming tankard, laughing at the viewer.",
+  "sad": "He pours ale from his tankard onto the ground, head bowed, ears and tail drooping.",
+  "leisure": "He blows a big puff of ale foam off his own muzzle, squinting at it, amused.",
+  "rest": "He sleeps sitting up, slumped around the tankard in his arms, happily licking his lips.",
+  "talk": "He draws a battle plan in spilled ale foam on a small barrel, explaining it eagerly.",
+  "angry": "He crushes the iron-banded tankard in one raised fist, ale spurting out, snarling with ears flat.",
+  "surprised": "He huddles behind his upright broad greatsword and peers out past the blade, jaw dropped.",
+  "torn": "trousers ripped to ragged shorts, one chest strap snapped, one bracer hanging split",
+  "celebrate": "He balances the brimming tankard on the tip of his nose, arms spread wide, delighted.",
+  "a": "He tips the tankard high to the lips of the pilloried man, who gulps thirstily.",
+  "b": "He lowers the tankard and wipes the chin of the pilloried man, who sags contentedly.",
+  "other": "pilloried man",
+  "windup": "He twists far back to the left, greatsword upright in both hands, grinning fiercely.",
+  "attack": "He swings the greatsword down far to the right with both hands at full reach, laughing wildly.",
+  "carry": "Greatsword on right shoulder, tankard in left hand",
+  "swing": "left",
+  "grip": "both hands",
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "smash",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "liquid sloshing",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
+ }
+]

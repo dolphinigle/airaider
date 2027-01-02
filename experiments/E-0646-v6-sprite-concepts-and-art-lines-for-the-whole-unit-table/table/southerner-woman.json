@@ -11910,5 +11910,56 @@
    "work beside": "",
    "leisure": ""
   }
+ },
+ {
+  "id": "artistry-7",
+  "concept": {
+   "idle": "flicks veil over one shoulder, hip cocked, laughing",
+   "sad": "slides her bangles off, one by one, silent",
+   "leisure": "spins a painted wooden top on her palm",
+   "rest": "sleeps sprawled on a tavern table, veil as blanket",
+   "talk": "pulls an unseen shy guest up to dance",
+   "angry": "stamps one bare foot, yanking her veil taut",
+   "surprised": "gold coins burst off her belt, skirt ripped, gasping",
+   "celebrate": "spins on her knees, hair whipping, laughing skyward",
+   "work": "tosses her veil ceilingward, catches it tabletop-high",
+   "walk": "veil trailing from both elbows, hands swinging free",
+   "blow": "whips veil aside, slamming her coin-belted hip forward"
+  },
+  "art": {
+   "who": "Indian woman, slim, toned and sporty, warm brown skin, waist-long loose dark waves, long sheer crimson veil, gold coin belt, swirling red skirt, barefoot",
+   "idle": "She flicks her long veil over one shoulder, hip cocked, laughing at the viewer.",
+   "sad": "She slowly slides the gold bangles off her wrist, head bowed, quiet and downcast.",
+   "leisure": "She spins a little painted wooden top on her open palm, watching it with delight.",
+   "rest": "She naps on her back on a small tavern table, legs dangling, veil as blanket.",
+   "talk": "She leans back, one hand stretched out to the right, coaxing somebody to dance, smiling warmly.",
+   "angry": "She stamps one bare foot and yanks her veil taut between both fists, eyes blazing.",
+   "surprised": "She jumps back gasping, hands flung up, as gold coins burst off her belt.",
+   "torn": "skirt ripped open up one thigh, veil torn in two, hips covered",
+   "celebrate": "She spins on her knees, hair and veil whipping round her, laughing up at the sky.",
+   "a": "On a small round tavern table she tosses her veil high overhead with both hands, laughing.",
+   "b": "On a small round tavern table she sweeps her veil down low with both hands, laughing.",
+   "other": "",
+   "windup": "She twists far back to the left, veil raised high in one hand, grinning fiercely.",
+   "attack": "She whips the veil out behind her and slams her coin-belted hip to the right, laughing.",
+   "carry": "Veil trailing behind her from both elbows",
+   "swing": "both",
+   "grip": "right hand"
+  },
+  "sounds": {
+   "attack": {
+    "start": "light swing",
+    "blow": "thump",
+    "touches": "coins",
+    "along": [
+     "cloth"
+    ],
+    "loud": "normal"
+   },
+   "work": "cloth snaps in the air",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": ""
+  }
  }
 ]

@@ -178,5 +178,41 @@
   "kit": "a cherrywood bow carved as two entwined branches, and a butter-yellow hip quiver of arrows with heart-shaped heads",
   "variant": "entwined cherrywood bow",
   "work": "Tailoring: sews and embroiders fine linen and dresses at the needle table"
+ },
+ {
+  "kind": "merc",
+  "group": "bow",
+  "job": "Bow (Ranged fighting style)",
+  "id": "bow-7",
+  "name": "Elf cold-eyed longbow archer",
+  "archetypeFamily": "kuudere",
+  "twist": "A cold, beautiful elf archer who keeps everyone at a distance and never misses.",
+  "personality": "cold, proud, distant, composed, exact",
+  "expression": "cool, half-lowered eyes and closed lips, no smile",
+  "face": "a striking adult elf face with pointed ears without jewellery, fair, smooth skin, a slender oval outline with a narrow chin, thin brows, a fine straight nose and full rose lips, closed, above a long slim neck; very long, silky, smooth pale golden hair; calm, half-lowered green eyes with long lashes",
+  "body": "slender",
+  "bodyText": "a tall, willowy build, the slender model archetype: long legs, a narrow waist, light muscle, a full bust, smooth fair skin on her bare shoulders and arms",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "armoured, light",
+  "clothingSubtype": "sleeveless fitted leather jerkin with long cloak",
+  "clothes": "a sleeveless, close-fitting moss-green leather jerkin with yellow neckline trim, closed to the top of the thighs; a brown leather belt with a gold buckle, a long moss-green cloak with a yellow-patterned edge, slim brown leather bracers on bare arms, fitted dark brown trousers and tall brown buckled boots",
+  "palette": [
+   [
+    "moss green",
+    "#6d8136"
+   ],
+   [
+    "pale gold",
+    "#e3bd45"
+   ],
+   [
+    "bark brown",
+    "#5c3a22"
+   ]
+  ],
+  "kit": "a tall orange-brown longbow, and a brown leather hip quiver of yellow-fletched arrows",
+  "variant": "tall orange-brown longbow",
+  "work": "Survival: hunter who brings in game for the company and dresses the hides"
  }
 ]

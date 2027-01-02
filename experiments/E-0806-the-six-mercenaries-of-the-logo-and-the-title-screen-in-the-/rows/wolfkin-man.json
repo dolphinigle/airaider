@@ -1,0 +1,76 @@
+{
+ "two-handed-heavy-9": {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-9",
+  "name": "Wolfkin ale-loving greatsword fighter",
+  "archetypeFamily": "foodie",
+  "twist": "A jolly wolfkin greatsword fighter who never refuses a battle or a mug of ale.",
+  "personality": "jolly, thirsty, generous, easy-going, fearless",
+  "expression": "a broad, fanged laugh, eyes nearly shut",
+  "face": "a handsome, rugged adult grey wolf's face with thick grey fur, a lighter cream muzzle and throat, warm amber eyes creased nearly shut with laughter, thick dark grey brows, a black nose, clean white fangs, plain upright grey ears; shaggy grey neck fur, short fur over his crown, no head hair",
+  "body": "bara",
+  "bodyText": "a towering build, the bara archetype: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs, thick grey fur with a lighter cream furry chest and belly, a bushy grey tail",
+  "heightCm": 191,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crossed-strap harness over a bare torso, one-shouldered armour",
+  "clothes": "bare furry chest and belly, two crossed brown leather straps meeting at a large iron ring in the middle of the chest, one polished steel plate on one shoulder, brown leather bracers with brass buckles, a broad brown leather belt with pouches, fitted dark grey trousers, brown boots",
+  "palette": [
+   [
+    "strap brown",
+    "#84512b"
+   ],
+   [
+    "iron grey",
+    "#878f96"
+   ],
+   [
+    "ale gold",
+    "#dca032"
+   ]
+  ],
+  "kit": "a broad plain greatsword with a back scabbard, and an iron-banded wooden ale tankard",
+  "variant": "broad plain greatsword",
+  "work": "Cooking: taps the ale barrels and serves out hearty stew in the mess hall",
+  "mark": ""
+ },
+ "single-weapon-7": {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-7",
+  "name": "Wolfkin white-maned swordsman",
+  "archetypeFamily": "hot-blooded hero",
+  "twist": "A fiery white wolfkin swordsman who is always first into the fight and howls for joy.",
+  "personality": "fiery, fearless, impatient, honest, protective",
+  "expression": "a wild, open-mouthed battle grin, eyes blazing",
+  "face": "a fierce, handsome adult white wolf's face with shaggy silver-white fur, a straight, well-shaped snow-white muzzle of middle length, a black nose, strong white fangs, pale ice-blue eyes under bold silver brows, and plain upright ears; a big, shaggy silver-white mane of hair growing out of his crown fur, swept back between and behind his clear ears",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist; a hunk furry build with shaggy silver-white fur, a snow-white furry chest, darker grey fur on the forearms and shins, and a bushy white tail",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "sleeveless leather jerkin over a short tunic",
+  "clothes": "a fitted sleeveless brown leather jerkin shut over chest and belly, a short sleeveless grey-white linen tunic beneath, one rounded blue steel shoulder guard with a gold edge, brown leather gloves on both hands, gold-trimmed brown leather bracers, a brown leather belt with a gold buckle, fitted grey trousers, strapped dark brown boots with fur tops",
+  "palette": [
+   [
+    "jerkin brown",
+    "#63411f"
+   ],
+   [
+    "guard blue",
+    "#4376b2"
+   ],
+   [
+    "linen white",
+    "#d4dbd7"
+   ]
+  ],
+  "kit": "a long, straight one-handed sword with a bright silver blade, a gold crossguard and a brown leather grip",
+  "variant": "long straight one-handed sword",
+  "work": "Athletics: chops timber and stacks logs at the Work Yard",
+  "mark": ""
+ }
+}

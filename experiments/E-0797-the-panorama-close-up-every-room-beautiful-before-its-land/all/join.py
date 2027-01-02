@@ -32,7 +32,7 @@ class Job:
         q,qa=split(pic(f'{s.D}ask/{n}'))
         if not s.has(n): return q,qa
         c,al=split(pic(f'{s.D}raw/pics/{n}'))
-        if (getattr(s,'l',''),n[0]) in(('riverlands','f'),('riverlands','m'),('jungle','f'),('jungle','m')): import bowl; c=bowl.unpink(c,al,16)   # the background's pink that hung in the leaves
+        if (getattr(s,'l',''),n[0]) in(('riverlands','f'),('riverlands','m'),('jungle','f'),('jungle','m')): import bowl; c=bowl.unpink(c,al,90 if s.l=='jungle' else 16)   # the background's pink that hung in the leaves
         return np.clip(c+np.clip(low(q,qa)-low(c,al),-.12,.12),0,1),al
     def save(s,a,n): Image.fromarray((np.clip(a,0,1)*255).round().astype('uint8'),'RGBA').save(f'{s.D}out/{n}.webp',quality=90,method=4,exact=False); return n+'.webp'
     def block(s,ps,w,h,pos,after=None,name='',tile=2048):   # ps laid at pos(p) in a canvas of w x h, faded where they overlap, in tiles

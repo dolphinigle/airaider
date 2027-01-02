@@ -7,7 +7,7 @@ LANDS={'forest':{'SET':{'back':(150,145,1.45,.04,0),'bowl':(0,262,1.5,.09,0),'r3
 'MIST':{'back':(330,150,.5),'bowl':(420,170,.4),'r3':(480,120,.35),'r2':(560,110,.3),'r1':(640,100,.3),'woods':(760,90,.3)},'SMALL':.58},
 'jungle':{'SET':{'back':(.25,238,1.0,.04,1),'far':(.23,292,1.1,.07,1),'zig':(.38,324,1.1,.11,1),'river':(.39,362,1.05,.17,1),'ridge-b':(.46,404,.9,.25,1),'ridge':(.45,452,.62,.35,1),'near':(.56,505,.75,.5,1)},   # from the original concept picture (the designer: "original concept art is best"; the third layer "split to multiple layers"); the first number is a height in the picture
 'MIST':{'back':(330,150,.35),'far':(380,110,.3),'zig':(430,110,.25),'river':(480,100,.2),'ridge-b':(560,90,.2),'ridge':(620,80,.2),'near':(740,80,.2)},'ASIDE':{'zig':-150,'river':-120,'back':-60},'SMALL':.45},   # ASIDE: a layer moved along, so that the ziggurat stands in the Gate view
-'riverlands':{'SET':{'back':(.105,66,.95,.006,1),'falls':(.43,372,.81,.016,1),'ground':(.33,366,1.45,.016,0),'slope':(.68,572,.65,.45,1)},   # one leap into the river (riverlands-concept t1, chosen 2 January; the delta before it: raw/old/delta, its numbers in git)
+'riverlands':{'SET':{'back':(.3635,190,.95,.006,1),'falls':(.43,372,.81,.016,1),'ground':(.33,366,1.45,.016,0),'slope':(.68,572,.65,.45,1)},   # one leap into the river (riverlands-concept t1, chosen 2 January; the delta before it: raw/old/delta, its numbers in git)
 'MIST':{'back':(230,90,.35),'falls':(400,40,.2),'ground':(330,90,.25),'slope':(720,70,.2)},
    # the clear shallows at our bank lie IN that ground and stretch with it (the designer: "probably stretch like plains"): the water's edge in the picture, its height on the screen at the Gate, size across and down, see-through at the one height of the picture and whole at the other
 'COUNTRY':('ground',377,1.45,1.0,.016,((690,.5),(777,.6))),   # its layer, the horizon's height on the screen at the Gate, its size across and down (a plain may lie flatter than painted; what stands on it keeps its shape), the horizon's factor, page rows and their factors
@@ -22,14 +22,18 @@ def rim(c,a,z=1.):   # the painter's light edge goes. Two points off, then every
     t=c[m].mean(0); q=np.clip(np.ceil(d/z),0,13).astype(int); n=np.bincount(q.ravel(),minlength=14); g=np.ones((14,3),np.float32)
     for i in range(3): v=np.bincount(q.ravel(),c[...,i].ravel(),minlength=14)/np.maximum(n,1); g[:13,i]=np.minimum(1,t[i]/np.maximum(v[:13],.01))
     g[0]=g[1]; return c*g[q],a
+RAW=False
 TONE={}   # red, green, blue of the leaves, contrast, light: every layer richer than the one behind it (the designer: the layer before the mountains was "more subdued than the hills itself")
 GREEN={'bowl':np.array([1.3,1,.74],np.float32)}   # it was painted too blue; the air is the game's
 def tone(c,a,t):
     from scipy import ndimage as N
     r,g,b,k,l=t[:5]; leaf=((c[...,1]>c[...,0]*.98)&(c[...,1]>c[...,2]*(t[5] if len(t)>5 else 1.02))).astype(np.float32); leaf=N.gaussian_filter(leaf,2)[...,None]; w=np.maximum(N.gaussian_filter(a,30),.02); m=np.dstack([N.gaussian_filter(c[...,i]*a,30)/w for i in range(3)]); q=(m+(c-m)*k)*l*np.array([r,g,b],np.float32); return (c*(1-leaf)+q*leaf).clip(0,1)
+def deep(c,r):   # Riverlands' far hills behind the game's air: painted in the concept's colours they came out as pale as snow ("there shouldnt be an ICE mountain there"), so they are laid deeper, most at the top. r: each line's row in the painting
+    v=np.clip((r-430)/260,0,1)[:,None,None]; q=c*(np.array([.46,.72,.84],np.float32)*(1-v)+v); return q.clip(0,1)
 def load(k):
     c,a=join.split(B+k+'.png',*Image.open(B+k+'.png').size); c,a=rim(c,a)
     if (LAND,k) in TONE: c=tone(c,a,TONE[LAND,k])
+    if (LAND,k)==('riverlands','back') and not RAW: c=deep(c,np.arange(len(c)))
     return (np.dstack([c*(GREEN.get(k,1) if LAND=='forest' else 1),a]).clip(0,1)*255).round().astype('uint8')
 # ---- full size: each layer's part that can ever be seen (measured over all places of the camera) painted again in pieces, panorama-all/forest-hi
 #         rows of the picture, width of a piece, columns, rows of pieces, the size of things
@@ -47,7 +51,7 @@ HIS['jungle']={'back':(40,546,860,3,2,"The mountains are many kilometres away: t
 'ridge-b':(418,725,640,3,1,"The ridge is far off: each crown is a small tuft, about a twenty-fifth of this picture's height, all of one size."+J_),
 'ridge':(404,834,860,3,1,"Each plant is small, about a sixteenth of this picture's height, all of one size, in clear simple shapes; only here and there a palm top can just be told."),
 'near':(456,941,640,3,2,"Ferns, fan palms, banana leaves and flowers, low and some steps away: a large leaf is about a sixth of this picture's height. Single leaves can be seen, in clear clean shapes, never as a mass of tiny strokes.")}
-HIS['riverlands']={'back':(90,520,860,3,1,"The mountains are many kilometres away: each peak is a clear, noble shape with sunlit faces, calm blue shadows and a little snow; the woods at their feet are a soft blue-green fleece."),
+HIS['riverlands']={'back':(330,760,860,3,1,"These are soft, rounded, wooded hills many kilometres away, one range behind the other, each bluer and paler than the one before it: the woods on them are a faint, soft fleece, never single trees with leaves. Mild summer country: no snow, no ice, no rock, no peaks."),
 'falls':(6,450,640,4,2,"It is far away, across a wide river. The waterfall, where there is some of it, is drawn with long, fine, shining threads of falling water, brighter and darker ones side by side, and soft spray at its foot, never as one flat white strip. The rock is warm and sunlit, in clear faces with ledges; trees on it are dots, about a fortieth of this picture's height, hanging green like moss."),
 'slope':(560,942,764,3,1,"It is our own flowery river bank, a few steps away: grass and flowers in clear clean shapes, each flower drawn properly, never as a mass of tiny strokes.")}
 WATER="It is the open surface of a wide, calm river, seen from a low hill. Far out the glints are hair-thin level lines, nearer they are wider, soft, flat ripples; each is drawn in its natural proportion, level and calm. Where sand and pebbles shine through, each pebble is a whole, flat oval. Only water: no plant, no leaf, no rock above it."
@@ -86,6 +90,7 @@ def river(rows,x,w):   # the painting, sharp, turned from what the Gate sees int
     # (the strip that overlaps the next piece only where the water is solid: two half-clear ones over each other made a dark mark)
     print('the river: rows',round(R[0]),'to 777, its far edge at',round(Y[0]),'on the screen'); return L
 def cut():
+    global RAW; RAW=True   # the pieces are painted from the painting as it is; deep() comes after
     for d in('ask','prompts','raw/pics','raw/logs','out'): os.makedirs(HD+d,exist_ok=True)
     todo=[]
     if LAND=='riverlands': todo+=watercut()
@@ -111,7 +116,7 @@ def hi(k,x,y,u,f):   # a layer from its large pieces: [{f,at,size,share}], below
     if not T or not all(join.pic(HD+'raw/pics/'+t[0]) for t in T): return None
     import functools; r0,r1,cw=HI[k][:3]; z=1774/cw; s=join.Job.__new__(join.Job); s.D=HD; s.notes=[]; s.piece=functools.lru_cache(maxsize=10)((lambda id:whole(join.pic(HD+'raw/pics/'+id),*s._piece(id))) if LAND=='riverlands' and k=='slope' else s._piece); w=round(1671*z); h=round((r1-r0)*z); o=np.zeros((h,w,4),np.float32)
     for g,tx,ty,tw,th in s.block([{'id':n,'x':a,'y':b} for n,a,b,_ in T],w,h,lambda p:(p['x']*z,(p['y']-r0)*z),None,k): o[ty:ty+th,tx:tx+tw]=np.asarray(Image.open(HD+'out/'+g).convert('RGBA'),np.float32)/255
-    c,a=rim(o[...,:3],o[...,3],z); o=(np.dstack([c,a]).clip(0,1)*255).round().astype('uint8'); L=[]
+    c,a=rim(o[...,:3],o[...,3],z); c=deep(c,np.arange(h)/z+r0) if (LAND,k)==('riverlands','back') else c; o=(np.dstack([c,a]).clip(0,1)*255).round().astype('uint8'); L=[]
     low=load(k)[r1-3:]
     if len(low)>8: Image.fromarray(low,'RGBA').save(O+f'n-{k}-low.webp',quality=90); L.append({'f':f'n-{k}-low.webp','at':[x,y+(r1-3)*u],'size':[low.shape[1]*u,low.shape[0]*u],'share':f})
     for i,tx in enumerate(range(0,w,2048)):
@@ -180,7 +185,7 @@ def country(L):   # a layer that has no end, the Plains way (the designer: "the 
 def unpink(c,a,px=12):   # the background's magenta that hung in the leaves along the edge: they take the green of the leaves beside them; blue and violet blossom stays
     from scipy import ndimage as N
     r,g,b=c[...,0],c[...,1],c[...,2]; near=N.distance_transform_edt(a>.05)<=px; near&=N.maximum_filter((a<.05).astype('uint8'),2*px+1)>0
-    pink=np.clip((r-g*.98)/.10,0,1)*np.clip((b-g*.52)/.12,0,1)*(b<r*1.2)*near*np.clip((.97-c.min(2))/.2,0,1); green=(g>r*1.02)&(g>b*1.25)&(a>.6); w=N.gaussian_filter(green.astype(np.float32),9)+1e-4; q=np.stack([N.gaussian_filter(c[...,i]*green,9)/w for i in range(3)],2); l=c@np.array([.3,.59,.11],np.float32); q=q*(l/np.maximum(q@np.array([.3,.59,.11],np.float32),.05))[...,None].clip(.5,1.5); m=(N.gaussian_filter(pink.astype(np.float32),.7)*np.clip(w*20,0,1))[...,None]; return (c*(1-m)+q*m).clip(0,1).astype(np.float32)
+    pink=np.clip((r-g*.98)/.10,0,1)*np.clip((b-g*.52)/.12,0,1)*(b<r*1.2)*near*np.clip((.97-c.min(2))/.2,0,1); green=(g>r*1.02)&(g>b*1.25)&(a>.6); sg=9 if px<30 else 40; w=N.gaussian_filter(green.astype(np.float32),sg)+1e-4; q=np.stack([N.gaussian_filter(c[...,i]*green,sg)/w for i in range(3)],2); l=c@np.array([.3,.59,.11],np.float32); q=q*(l/np.maximum(q@np.array([.3,.59,.11],np.float32),.05))[...,None].clip(.5,1.5); m=(N.gaussian_filter(pink.astype(np.float32),.7)*np.clip(w*20,0,1))[...,None]; return (c*(1-m)+q*m).clip(0,1).astype(np.float32)
 def ease(o,z,seam=1160,far=1900,base=1236):   # the hill before the fort comes down to the low ground beside it: it was simply torn off there (the designer: "a weird cut off purple land on both left and right"). o: the front, seen from the left (a view, changed in place); z: the side picture's columns
     side=float(np.median([(z[900:base,x,3]>128).argmax()+900 for x in range(1190,1240)])); c=1440; n=c-1140; o[:base,1140:c]=o[:base,c:c+n][:,::-1]; old=o[:base].copy()
     from scipy import ndimage as N

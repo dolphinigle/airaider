@@ -147,5 +147,42 @@
   "variant": "single-edged messer",
   "work": "Doctor: sets bones and stitches wounds in the infirmary",
   "mark": ""
+ },
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-7",
+  "name": "Wolfkin white-maned swordsman",
+  "archetypeFamily": "hot-blooded hero",
+  "twist": "A fiery white wolfkin swordsman who is always first into the fight and howls for joy.",
+  "personality": "fiery, fearless, impatient, honest, protective",
+  "expression": "a wild, open-mouthed battle grin, eyes blazing",
+  "face": "a fierce, handsome adult white wolf's face with shaggy silver-white fur, a straight, well-shaped snow-white muzzle of middle length, a black nose, strong white fangs, pale ice-blue eyes under bold silver brows, and plain upright ears; a big, shaggy silver-white mane of hair growing out of his crown fur, swept back between and behind his clear ears",
+  "body": "hunk",
+  "bodyText": "an athletic build, the hunk archetype: hard muscle, sculpted abs, strong shoulders, a narrow waist; a hunk furry build with shaggy silver-white fur, a snow-white furry chest, darker grey fur on the forearms and shins, and a bushy white tail",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "sleeveless leather jerkin over a short tunic",
+  "clothes": "a fitted sleeveless brown leather jerkin shut over chest and belly, a short sleeveless grey-white linen tunic beneath, one rounded blue steel shoulder guard with a gold edge, brown leather gloves on both hands, gold-trimmed brown leather bracers, a brown leather belt with a gold buckle, fitted grey trousers, strapped dark brown boots with fur tops",
+  "palette": [
+   [
+    "jerkin brown",
+    "#63411f"
+   ],
+   [
+    "guard blue",
+    "#4376b2"
+   ],
+   [
+    "linen white",
+    "#d4dbd7"
+   ]
+  ],
+  "kit": "a long, straight one-handed sword with a bright silver blade, a gold crossguard and a brown leather grip",
+  "variant": "long straight one-handed sword",
+  "work": "Athletics: chops timber and stacks logs at the Work Yard",
+  "mark": ""
  }
 ]

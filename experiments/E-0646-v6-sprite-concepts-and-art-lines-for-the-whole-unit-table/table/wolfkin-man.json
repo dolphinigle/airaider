@@ -11832,5 +11832,103 @@
    "work beside": "",
    "leisure": ""
   }
+ },
+ {
+  "id": "single-weapon-7",
+  "concept": {
+   "idle": "points silver sword ahead, straining to charge",
+   "sad": "drags his sword behind him, tail sweeping snow",
+   "leisure": "races a wind-up mouse, cheating with one finger",
+   "rest": "flops face-first into a snowdrift, steam rising",
+   "talk": "walks backward, waving everyone to hurry along",
+   "angry": "snarls nose-first, mane bristling, sword scraping the ground",
+   "surprised": "bites the enemy blade to stop it, jerkin slashed open",
+   "celebrate": "shakes snow from his mane, tail wagging wildly",
+   "work": "yanks pilloried thrall's blanket off, tosses it back",
+   "walk": "bare sword low in right hand, left fist clenched",
+   "blow": "hurls himself shoulder-first behind a flying overhand slash"
+  },
+  "art": {
+   "who": "Athletic wolfkin man, silver-white fur, big swept-back white mane, ice-blue eyes, brown leather jerkin, one blue steel shoulder guard, bushy white tail",
+   "idle": "He leans forward on his toes, pointing his silver sword ahead, grinning and straining to charge.",
+   "sad": "He trudges with hanging head, dragging his sword behind him, his low tail sweeping the snow.",
+   "leisure": "He crouches over two racing wind-up mice, slyly pushing one ahead with a finger.",
+   "rest": "He kneels slumped with his face buried in a tall snowdrift, steam rising, blissfully worn out.",
+   "talk": "He walks backward, waving someone along with big sweeps of his arm, calling out impatiently.",
+   "angry": "He thrusts his snarling muzzle forward, mane bristling, his sword tip scraping the ground.",
+   "surprised": "He stops an enemy blade between his teeth, arms flung out, eyes wide with shock.",
+   "torn": "jerkin and tunic slashed wide open, one trouser leg ripped to the thigh",
+   "celebrate": "He shakes a burst of snow from his mane, tail wagging wildly, beaming with joy.",
+   "a": "He slices a flying turnip in two high above his head with his sword, grinning eagerly.",
+   "b": "He slices a flying turnip in two down by his knees with his sword, grinning eagerly.",
+   "other": "",
+   "windup": "He crouches far back to the left, sword raised high behind his head, snarling eagerly.",
+   "attack": "He flies shoulder-first to the right, slashing his sword down at full reach, howling for joy.",
+   "carry": "Bare sword held low in right hand",
+   "swing": "left",
+   "grip": "right hand"
+  },
+  "sounds": {
+   "attack": {
+    "start": "rush",
+    "blow": "cut",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "knife slicing something hard",
+   "work loud": "normal",
+   "work beside": "",
+   "leisure": "gears turning"
+  }
+ },
+ {
+  "id": "two-handed-heavy-9",
+  "concept": {
+   "idle": "raises foaming tankard, leaning on planted greatsword",
+   "sad": "pours half his ale out for absent friends",
+   "leisure": "blows ale foam off his own muzzle",
+   "rest": "sleeps curled round his tankard, licking his lips",
+   "talk": "draws the battle plan in spilled ale foam",
+   "angry": "crumples the iron-banded tankard in one fist",
+   "surprised": "peers out behind his broad blade, trousers in rags",
+   "celebrate": "balances the brimming tankard on his nose, arms wide",
+   "work": "tips tankard to pilloried man's lips, wipes his chin",
+   "walk": "greatsword on right shoulder, tankard swinging from left finger",
+   "blow": "spins the greatsword round, ramming its pommel into a gut"
+  },
+  "art": {
+   "who": "Towering wolfkin man, massive chest and shoulders, thick grey fur, shaggy cream fur on muzzle, chest and belly, crossed leather straps, one steel shoulder plate, bushy grey tail",
+   "idle": "He leans on his planted greatsword and raises a foaming tankard, laughing at the viewer.",
+   "sad": "He pours ale from his tankard onto the ground, head bowed, ears and tail drooping.",
+   "leisure": "He blows a big puff of ale foam off his own muzzle, squinting at it, amused.",
+   "rest": "He sleeps sitting up, slumped around the tankard in his arms, happily licking his lips.",
+   "talk": "He draws a battle plan in spilled ale foam on a small barrel, explaining it eagerly.",
+   "angry": "He crushes the iron-banded tankard in one raised fist, ale spurting out, snarling with ears flat.",
+   "surprised": "He huddles behind his upright broad greatsword and peers out past the blade, jaw dropped.",
+   "torn": "trousers ripped to ragged shorts, one chest strap snapped, one bracer hanging split",
+   "celebrate": "He balances the brimming tankard on the tip of his nose, arms spread wide, delighted.",
+   "a": "He tips the tankard high to the lips of the pilloried man, who gulps thirstily.",
+   "b": "He lowers the tankard and wipes the chin of the pilloried man, who sags contentedly.",
+   "other": "pilloried man",
+   "windup": "He twists far back to the left, greatsword upright in both hands, grinning fiercely.",
+   "attack": "He swings the greatsword down far to the right with both hands at full reach, laughing wildly.",
+   "carry": "Greatsword on right shoulder, tankard in left hand",
+   "swing": "left",
+   "grip": "both hands"
+  },
+  "sounds": {
+   "attack": {
+    "start": "heavy swing",
+    "blow": "smash",
+    "touches": "metal",
+    "along": [],
+    "loud": "normal"
+   },
+   "work": "liquid sloshing",
+   "work loud": "soft",
+   "work beside": "",
+   "leisure": ""
+  }
  }
 ]

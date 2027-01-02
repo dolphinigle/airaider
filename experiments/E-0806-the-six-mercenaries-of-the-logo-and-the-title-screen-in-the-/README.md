@@ -64,9 +64,33 @@ One drawing each; the white wolf's laughing and shocked portraits were mended by
 - **The ale wolf's sword hand:** one edit (`-fix2`). Haiku saw the fist on the handle before it as well, so the crop test does not show what was wrong; asked frankly, it said that fist and grip upright at the belt could look indecent. After the edit the fist is round the grip beside the hip, pommel above, crossguard below.
 - **The dancer** is drawn again by words alone, her clothes, veil and dance written out from the liked picture (that one: `raw/pics/out/southerner-woman~artistry-7-with-woodcut.png`). Arms, legs and portraits OK, no earring, the line at 0.748; the style is for the designer's eye. Only the captain is still from a prompt with a picture attached.
 
+### Fourth round: the woodcutter's axe (point 4583)
+
+"the axeman is still not cutting the tree with teh BLADE of the axe"; the other five are accepted. He is drawn anew by words alone (`orc_blade.py`): the prompt says which side of the head is sharp, which way it points and where the blunt back is. Two poses, two takes each.
+
+**The checks before this were worthless.** Asked "which side touches the wood?", Haiku says "the edge" of both pictures the designer refused too. `edge.py` measures instead: Haiku marks the ends of the edge and the middle of the back on a crop, five times, and code takes the angle between back->edge and the way into the wood.
+
+| picture | degrees off the wood, five readings |
+|---|---|
+| refused 1 | 117 117 117 117 117 |
+| refused 2 (the edited one) | 78 99 92 90 95 |
+| standing pine, take 1 (`-side-1`) | 25 20 19 25 25 |
+| standing pine, take 2 (`-side-2`) | 54 92 95 30 93 |
+| felled trunk, take 1 (`-log-1`) | 26 43 9 10 26 |
+| felled trunk, take 2 (`-log-2`) | 14 19 15 15 15 |
+
+So in both refused pictures the edge points down along the trunk, which is what the designer sees. `-side-2` has the same fault and is not shown; the other three are on the page. Blind pairs beside the refused ones (Haiku picks who really cuts): 3 of 4 for each of the three, 2 of 4 for `-side-2`.
+
+### The five accepted, into the cast (point 4583)
+
+With E-0763's own scripts, as E-0784 did it (`join.py`, `with763.py`, `sprites.sh`, `sheets.sh`, `effects.sh`; the woodcutter stands in `HELD`).
+
+- **Rows, splash, faces, backgrounds, who gets them:** in E-0564, E-0614 and E-0620; WebP and cut-out faces in the final folder; Entertainer and Officer right at once, Soldier and Fighter (both wolfkin) pass; `likes.py update`: five groups dealt anew, no fault. The elf's family is the unit table's own "kuudere", which there has "ice queen" among its people.
+- **Poses and sounds** in E-0646 and E-0758. Three of five came with the same work picture, somebody in the pillory; the captain now balances a full bucket on his sword and the white wolfkin slices flying turnips (`sprites/mend.json`).
+- **Five sheets** on the Codex subscription. The ale wolf's was drawn again: his blow came blade first, not pommel first, and his chest smooth. The blow's line is changed to what fits (`redraw.json`); the chest stays smooth on the small figures although the splash has fur: two finished bare-chested wolfkin (animal-companion-1, blood-5) look the same to Haiku. Left: the captain's pancake looks like a gold coin; the walking legs of three change little.
+
 ## Verdict
 
 ## Next
 
-- [ ] The designer looks at the dancer, the orc's axe and the ale wolf's hand.
-- [ ] Stage B is stopped before its first step (point 4534): it waits until the title painting is accepted and its people are compared with these. Then: `join.py` after E-0784's (rows, lines, `ADDED`, the final folder, WebP, cut-out faces, backgrounds), `likes.py update`, poses and sounds, sheets, cutting, effects; folder 1 packs. Nothing of this stands in the unit table yet.
+- [ ] The designer picks a woodcutter (the page: https://claude.ai/artifact/E7GSLzJ8eLHM6V1r1vLyRS). Then his picture becomes `raw/pics/orc-man~athletics-6.png`, its pose goes into `pilot/splash.json`, he leaves `HELD` in `join.py`, and he goes the way below alone (`NOW` must then hold only him: the others are in).
