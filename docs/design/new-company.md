@@ -44,6 +44,7 @@ Everything is filled in when it opens; one click begins (2925).
   - Points given back are **not capped**: "uncapped, lets KISS" (910).
   - The skills' lowest stars still hold (Magic, Spirit and seven others 2★, Alchemy 3★).
 - **The AVATAR trait** (904, 906, 910, 911): +2 Morale for good, no wages, never dismissed, never leaves, even when short of Food or Drink. Built in v5.
+- **The company's default name** (4561): "The [first] [second]", dealt out of two lists, over 19,000 in all: [company-names.json](company-names.json).
 - **The title** (904, 914): the scenario gives one (Captain), the player may write another; said once in every AI call that names the avatar, and in place of "boss" in greetings. "just KISS, ie just say its the avatar and has a title ... thats it." Built in v5. Nothing more: the larger proposal (912) was dropped; its survey is [avatar-treatment-games.md](../reference/avatar-treatment-games.md).
 - **It is seen** (344): it runs into the building the player opens, from its left side.
 - **Finished goals raise the budget for good, in every later game; single steps also stay done** (904, 2566, 2987): the top-right goals of the first weeks (FT-132). **The 107 epithets are the achievements, a page of their own, 1 point each** (3723; it takes the place of 2992's "no second list"): [epithets.md](epithets.md). With them the most is 299. **Every path pays the same number of points** (2998; *Claude's:* 3).
