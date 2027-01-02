@@ -2,6 +2,7 @@
 # Builds the game for Windows and Linux and puts it up as the newest build for the home network (docs/v6-play.md).
 # Then it raises the number, in Directory.Build.props, for the next one.
 #   tools/release/release.sh [--ready] [--as-it-is] [--known-lag] [--grown <set>,<set>]
+# The first build of a version (0.7.0) passes the whole check, with the lag test; those between (0.6.5) the quick one (D-1103 points 4500, 4506).
 #     --grown   the packs of these sets are meant to be much bigger than last time
 #     --ready   makes and tries the build, but doesn't put it up; it waits in .build/release
 #     --as-it-is    from the commit this folder is on, without what came to main since: when that was never seen running
@@ -20,10 +21,10 @@ case "${1:-}" in --ready|--up|--starter) what=${1#--}; shift ;; esac
 
 pulls=yes
 if [ "${1:-}" = --as-it-is ]; then shift; pulls=""; fi
-checks=""
+number=$(sed -n 's|.*<Version>\(.*\)</Version>.*|\1|p' Directory.Build.props)
+checks=quick; [ "${number##*.}" != 0 ] || checks=""
 if [ "${1:-}" = --known-lag ]; then
   shift; checks=quick
-  number=$(sed -n 's|.*<Version>\(.*\)</Version>.*|\1|p' Directory.Build.props)
   grep -q "Known lag in $number:" ../docs/v6-play.md || stop "docs/v6-play.md doesn't say what lags in $number."
 fi
 
