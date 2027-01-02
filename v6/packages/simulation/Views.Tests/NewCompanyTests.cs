@@ -3,6 +3,7 @@ using Misfits.Core;
 using Misfits.Modules;
 using Misfits.NewGame;
 using Misfits.Quests;
+using Misfits.TestCompany;
 using Misfits.Testing;
 using Misfits.Units;
 using Xunit;
@@ -17,7 +18,7 @@ public sealed class NewCompanyTests
 
     private readonly TestGame _game = Before.Again(7);
 
-    public NewCompanyTests() => _game.Must(new NewCompany(PlayedBefore.Nothing));
+    public NewCompanyTests() => _game.Must(new NewCompany(YoungCompany.OneGoal));
 
     private NewCompanyView View => _game.Now.NewCompanyView();
     private MakingView Shop => _game.Now.MakingView();

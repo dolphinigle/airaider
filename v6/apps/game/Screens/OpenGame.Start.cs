@@ -55,6 +55,8 @@ internal sealed partial class OpenGame
         Keep(you);
         _open.CloseAll();
         Take(new(_rules, founder.State, new Desk(), _profile, Place()));
+        // What is there to do first stands in the middle once the story is closed (D-1103 point 4564).
+        if (_game!.Reading.FollowedGoals().FirstOrDefault() is { } first) _ofGoals.Enqueue(new GoalOpened(first));
         OpeningBox.Open(_kit, _open, _game!.Reading.OpeningStory());
     }
 

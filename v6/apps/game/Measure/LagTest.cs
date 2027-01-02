@@ -92,6 +92,7 @@ internal sealed partial class LagTest(Node on, KitTools kit, OpenThings open)
             yield return Goods();
             yield return Teaching();
             yield return Captives();
+            yield return MailRoom();
             foreach (string heavy in Heaviest) yield return ComesIn(heavy);
             // Last: from the first of them on a whole game is open.
             yield return PutToWork();

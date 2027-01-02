@@ -1,3 +1,4 @@
+using System.Text.Json;
 using Godot;
 using Misfits.Core;
 using Misfits.Fort;
@@ -12,6 +13,7 @@ using Misfits.Game.Screens.Start;
 using Misfits.NewGame;
 using Misfits.Quests;
 using Misfits.Records;
+using Misfits.Session;
 using Misfits.Units;
 using Misfits.Views;
 
@@ -22,7 +24,9 @@ internal sealed partial class KitTrial
 {
     private async Task Start()
     {
-        (Control ground, OpenGame game) = await Opened(EmptyFolder("misfits-kit-start"));
+        string folder = EmptyFolder("misfits-kit-start");
+        HasDoneAGoal(folder);
+        (Control ground, OpenGame game) = await Opened(folder);
         Founder founder = await NewCompany();
         await Key(Godot.Key.Escape);
         await Settle();
@@ -34,7 +38,8 @@ internal sealed partial class KitTrial
         await Click(Middle(All<PaintedPlate>()[^1]));
         await Settle();
         Must(Name() != rolled, "the die brings somebody else");
-        await Making();
+        await Look("roll");
+        await Making(founder);
 
         SettlingView home = View().Home;
         All<HomeMap>()[0].GrabFocus();
@@ -62,23 +67,33 @@ internal sealed partial class KitTrial
 
         NewCompanyView View() => founder.Reading.NewCompanyView();
         FullName Name() => founder.Reading.Unit(founder.Reading.You()).Name;
+    }
 
-        async Task Making()
-        {
-            await Click(Middle(Deeds()[^1]));
-            await Settle();
-            Must(founder.Reading.IsSelfMade(), "a person can be made from scratch");
-            int points = founder.Reading.PointsLeft();
-            All<Shop>()[0].Open(Shop.Part.Character);
-            await Settle();
-            await Click(Middle(All<ShopTile>()[0]));
-            await Settle();
-            Must(founder.Reading.PointsLeft() != points, "a trait costs points", founder.Reading.PointsLeft());
-            await Click(Middle(All<ShopTile>()[0]));
-            await Settle();
-            Must(founder.Reading.PointsLeft() == points, "pressed again it gives them back", founder.Reading.PointsLeft());
-            await Onwards();
-        }
+    /// <summary>A person from scratch begins as the one the dice brought; one less of an attribute gives points back.</summary>
+    private async Task Making(Founder founder)
+    {
+        FullName rolled = Name();
+        await Click(Middle(Deeds()[^1]));
+        await Settle();
+        await Look("from-scratch");
+        Must(founder.Reading.IsSelfMade() && Name() == rolled, "a person can be made from scratch, and begins as the one who was rolled", Name());
+        int points = founder.Reading.PointsLeft();
+        int attribute = Array.FindIndex(Buttons("minus"), button => button.WhyNot.Count == 0);
+        await Click(Middle(Buttons("minus")[attribute]));
+        await Settle();
+        Must(founder.Reading.PointsLeft() > points, "one less of an attribute gives points back", founder.Reading.PointsLeft());
+        await Click(Middle(Buttons("plus")[attribute]));
+        await Settle();
+        Must(founder.Reading.PointsLeft() == points, "one more takes them again", founder.Reading.PointsLeft());
+        All<Shop>()[0].Open(Shop.Part.Character);
+        await Settle();
+        Control trait = All<ShopTile>()[0];
+        await Point(Middle(trait));
+        await Look("a-trait");
+        await Onwards();
+
+        FullName Name() => founder.Reading.Unit(founder.Reading.You()).Name;
+        SignButton[] Buttons(string sign) => [.. In<OwnSheet, SignButton>().Where(button => button.Sign == sign)];
     }
 
     /// <summary>Everything is filled in from the beginning, so a few presses are enough.</summary>
@@ -176,6 +191,14 @@ internal sealed partial class KitTrial
         Pressable next = All<OpenButton>().Cast<Pressable>().Concat(Deeds().OrderByDescending(one => one.Size.Y)).First();
         await Click(Middle(next));
         await Settle(10);
+    }
+
+    /// <summary>As after an earlier company: now they may make a person of their own.</summary>
+    private static void HasDoneAGoal(string folder)
+    {
+        Goal goal = SomeCompany.New().Defs<Goal>()[0];
+        Directory.CreateDirectory(folder);
+        File.WriteAllBytes(Path.Combine(folder, "profile.json"), JsonSerializer.SerializeToUtf8Bytes(goal.Steps.Select(step => new ProfileEntry(Kept.NameOf(new StepDone(goal.Key, step.Name)), "before", 1, default)).ToArray()));
     }
 
     private static string EmptyFolder(string name)

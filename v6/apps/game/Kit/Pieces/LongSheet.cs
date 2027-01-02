@@ -29,6 +29,9 @@ public sealed partial class LongSheet : Control
     /// <summary>How long it is.</summary>
     public float Whole { get; private set; }
     public event Action? Scrolled;
+    /// <summary>It lies in this one as its last part: the wheel turns that until this is wholly in sight, and again once this is back at its top.</summary>
+    public LongSheet? Around { get; set; }
+    private bool IsAtEnd => At >= Whole - Size.Y - 1;
 
     /// <summary>Other parts, each with its size, from the top. They are the sheet's from now on.</summary>
     public void Show(IEnumerable<Control> parts)
@@ -84,7 +87,7 @@ public sealed partial class LongSheet : Control
             _ when happened.IsActionPressed("ui_page_up", allowEcho: true) => KeyStep - Size.Y,
             _ => null,
         };
-        if (by is not { } far) return;
+        if (by is not { } far || Around is { } around && (far > 0 ? !around.IsAtEnd : At <= 0)) return;
         _gliding?.Kill();
         ScrollTo(At + far);
         AcceptEvent();

@@ -26,18 +26,21 @@ internal sealed partial class PeopleList : VBoxContainer
     private readonly Action<PeopleListState> _changed;
     private Seq<PersonView> _all = [], _shown = [];
     private readonly Func<ListRow> _row;
+    private readonly Func<PersonPaper> _card;
     private readonly List<PersonPaper> _papers = [];
     private ScrollList? _list;
 
     /// <param name="changed">Somebody else is picked, or it is sorted in another way: for the desk and for what stands beside the list.</param>
     /// <param name="row">A row of the list's own. None: it is the Roster's, and there are cards too.</param>
     /// <param name="hasCards">There are cards beside its own rows.</param>
-    public PeopleList(KitTools kit, Seq<Seq<PersonFilter>> filters, PeopleListState state, Action<PeopleListState> changed, Func<ListRow>? row = null, bool hasCards = false)
+    /// <param name="card">A card of the list's own, as high as the others. There are no rows then.</param>
+    public PeopleList(KitTools kit, Seq<Seq<PersonFilter>> filters, PeopleListState state, Action<PeopleListState> changed, Func<ListRow>? row = null, bool hasCards = false, Func<Action<PersonView>, PersonPaper>? card = null)
     {
         _row = row ?? (() => new PersonRow(kit, Pick));
+        _card = card is null ? () => new PersonCard(kit, Pick) : () => card(Pick);
         (_kit, State, _changed) = (kit, state, changed);
         AddThemeConstantOverride("separation", 10);
-        _bar = new(kit, filters, () => _all, _below, by => Become(State with { By = by }), row is null || hasCards ? isCards => Become(State with { IsCards = isCards }) : null);
+        _bar = new(kit, filters, () => _all, _below, by => Become(State with { By = by }), card is null && (row is null || hasCards) ? isCards => Become(State with { IsCards = isCards }) : null);
         AddChild(_bar);
         AddChild(_below);
     }
@@ -62,15 +65,14 @@ internal sealed partial class PeopleList : VBoxContainer
     internal PickerBar Bar => _bar;
 
     /// <summary>The rows come a few in a frame, while its page is being made.</summary>
-    internal IEnumerable<Action> RowByRow()
+    internal IEnumerable<Action> RowByRow(int inAFrame = 3)
     {
-        const int InAFrame = 3;
         bool isMissing = true;
         ComesRowByRow = false;
         yield return PageInParts.Draws;
         while (isMissing)
         {
-            yield return () => isMissing = _list is { } list && list.MakeMore(InAFrame);
+            yield return () => isMissing = _list is { } list && list.MakeMore(inAFrame);
             yield return PageInParts.Draws;
         }
     }
@@ -119,7 +121,7 @@ internal sealed partial class PeopleList : VBoxContainer
         if (_list is null)
         {
             _list = State.IsCards
-                ? new(_kit, PersonCard.High, () => Made(new PersonCard(_kit, Pick)), (card, at) => Put((PersonCard)card, at), Line.Of("people/nobody")) { Columns = 2 }
+                ? new(_kit, PersonCard.High, () => Made(_card()), (card, at) => Put((PersonPaper)card, at), Line.Of("people/nobody")) { Columns = 2 }
                 : new(_kit, ListRow.High, () => Made(_row()), (row, at) => Put((ListRow)row, at), Line.Of("people/nobody")) { Gap = RowGap };
             if (ComesRowByRow) _list.MakeMore(0);
             _list.SetAnchorsPreset(LayoutPreset.FullRect);

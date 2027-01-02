@@ -16,6 +16,7 @@ internal static class Choices
     public static IEnumerable<SortBy> Orders(KitTools kit, Seq<PersonView> people)
     {
         List<SortBy> orders = people.Any(person => person.Learns is not null) ? [new(SortKind.Gain), SortBy.Level, new(SortKind.Place), new(SortKind.Spirits)]
+            : people.Any(person => person.Standing == Units.Standing.Retired) ? [new(SortKind.Newest), SortBy.Level]
             : people.Any(person => person.Captive is not null) ? [new(SortKind.Newest), SortBy.Level, new(SortKind.Price), new(SortKind.Obedience)]
             : [SortBy.Level, new(SortKind.Place), new(SortKind.Spirits)];
         if (kit.Book.Game is not { } game) return orders;

@@ -41,6 +41,9 @@ internal sealed partial class OwnPaper : PersonPaper
     /// <summary>The attribute their main skill goes by, lit for who is compared with others.</summary>
     public Key<AttributeKind>? Lit { private get; set; }
 
+    /// <summary>So wide it is without what stands at the right of it.</summary>
+    public const float WithoutRight = Left + MiddleWide;
+
     private float High => IsNewcomer ? Size.Y : SplashHigh;
 
     /// <param name="attack">What their attack is called. None: it has no name of its own.</param>
@@ -67,7 +70,8 @@ internal sealed partial class OwnPaper : PersonPaper
         Attributes(person, new(Left, 18, MiddleWide, 84), isTall: true, isExact: true);
         for (int at = 0; at < page.Skills.Count; at++) Skill(page.Skills[at], at, page.Skills.Count);
         if (page.Attack is { } attack) Attack(attack);
-        if (IsNewcomer) return;
+        // Whoever retired has nothing that only somebody here has.
+        if (IsNewcomer || person.Standing == Units.Standing.Retired) return;
         Health(page, person);
         if (page.Spirits is { } spirits) Spirits(spirits, person);
     }

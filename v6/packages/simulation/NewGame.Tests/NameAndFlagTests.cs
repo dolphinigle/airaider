@@ -38,7 +38,8 @@ public sealed class NameAndFlagTests
             names.Add(_game.Now.CompanyName());
             flags.Add(_game.Now.CompanyFlag());
         }
-        Assert.True(names.Count > 15);
+        Assert.True(names.Count > 45);
+        Assert.All(names, name => Assert.True(name.StartsWith("The ", StringComparison.Ordinal) && name.Length <= 28, name));
         Assert.True(flags.Count > 45);
         Assert.All(flags, flag => Assert.True(Apart(flag.Cloth, flag.Second) >= 38 && Apart(flag.Cloth, flag.EmblemColour) >= 55 && Apart(flag.Second, flag.EmblemColour) >= 34 && flag.Size is >= 80 and <= 115));
 

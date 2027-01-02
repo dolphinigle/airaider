@@ -36,7 +36,7 @@ internal sealed partial class GoalBox : PanelContainer
         GoalActions within = acts with { Does = command => { acts.Does(command); if (goal() is { } now) box!.Lay(now); else open.CloseTop(); } };
         box = new(kit, within, open.CloseTop);
         box.Lay(goal()!);
-        open.Open(box, Layer.Dialog);
+        open.Open(box, Layer.Popup);
         return box;
     }
 

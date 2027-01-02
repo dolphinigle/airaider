@@ -140,10 +140,16 @@ public static class TopicsShown
             default:
                 Trait trait = reading.Def(new Key<Trait>(mark.Key));
                 List<FactView> facts = [.. trait.Bonuses.Select(row => Bonus(reading, row, row.Stat == "UnitWork" && row.Of is not null ? reading.WordOf(trait.Key, "at-work") : null))];
-                if (reading.Find(new Key<TraitInLove>(mark.Key)) is { } inLove) facts.AddRange(WithOthers(inLove));
-                if (trait.Opposite is { } other) facts.Add(new(null, new Topic.OfMark(reading.TraitMark(other).Kind, other.Name, mark.Of), null, reading.NameFor(other, mark.Of), Line.Of("things/clashes"), null, Feel.Plain));
+                facts.AddRange(BesidesBonuses(reading, trait, mark.Of));
                 return new(mark, reading.NameFor(trait.Key, mark.Of), GroupOf(trait.Group), reading.WordOf(trait.Key, "flavor"), null, facts.ToSeq(), [], who);
         }
+    }
+
+    /// <summary>What a trait does besides changing numbers of theirs: how others take to them, and what it can't be had with.</summary>
+    internal static IEnumerable<FactView> BesidesBonuses(Reading reading, Trait trait, Gender of)
+    {
+        if (reading.Find(new Key<TraitInLove>(trait.Key.Name)) is { } inLove) foreach (FactView fact in WithOthers(inLove)) yield return fact;
+        if (trait.Opposite is { } other) yield return new(null, new Topic.OfMark(reading.TraitMark(other).Kind, other.Name, of), null, reading.NameFor(other, of), Line.Of("things/clashes"), null, Feel.Plain);
     }
 
     private static Line GroupOf(TraitGroup group) => group switch

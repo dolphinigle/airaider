@@ -68,7 +68,7 @@ public sealed partial class TipLayer : CanvasLayer
         Words says = Short(kit.Book.Say(row.Says), Weight.Plain);
         says.SizeFlagsHorizontal = Control.SizeFlags.ExpandFill;
         line.AddChild(says);
-        if (row.HowMuch is { } amount) line.AddChild(new Words(Numbers.Change(amount), TextSize.Small, Weight.Bold) { Ink = amount < Core.Amount.Zero ? Colours.Bad : Colours.Good });
+        if (row.Number is { } number) line.AddChild(new Words(number.Says, TextSize.Small, Weight.Bold) { Ink = number.Ink });
         return line;
     }
 }

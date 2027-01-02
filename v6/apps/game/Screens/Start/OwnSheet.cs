@@ -10,7 +10,7 @@ namespace Misfits.Game.Screens.Start;
 /// <summary>What the player has bought for their person: attributes, skills and traits. An attribute or a skill opens its steps in the shop; a trait is given back.</summary>
 internal sealed partial class OwnSheet : Control
 {
-    private const float Strip = 42, Edge = 18, FiveHigh = 132, SkillsFrom = 160, TraitsFrom = 458;
+    private const float StepSide = 26, Strip = 42, Edge = 18, FiveHigh = 132, SkillsFrom = 160, TraitsFrom = 458;
     private readonly StartTools _tools;
     private readonly Action<string> _opens;
     private readonly Carving _strip;
@@ -38,7 +38,7 @@ internal sealed partial class OwnSheet : Control
         foreach (Node old in _inside.GetChildren()) old.QueueFree();
 
         Rect2 room = new(Strip + Edge, 14, Size.X - Strip - 2 * Edge, FiveHigh);
-        Lay(making.Attributes, room, columns: making.Attributes.Count, high: FiveHigh, attribute => new OwnThing(_tools.Kit, Signs.Of(attribute.Attribute), attribute.Name, () => _opens(attribute.Attribute.Name)) { Number = attribute.Now, Price = attribute.Price, IsTall = true });
+        Lay(making.Attributes, room, columns: making.Attributes.Count, high: FiveHigh, attribute => new OwnThing(_tools.Kit, Signs.Of(attribute.Attribute), attribute.Name, () => _opens(attribute.Attribute.Name)) { Number = attribute.Now, Price = attribute.Price, IsTall = true, Steps = Beside(attribute) });
 
         SkillForSale[] skills = [.. making.Skills.Where(skill => skill.Price > 0).OrderByDescending(skill => skill.Has).ThenBy(skill => skill.Skill)];
         // The more there are, the smaller each.
@@ -48,7 +48,20 @@ internal sealed partial class OwnSheet : Control
         TraitForSale[] traits = [.. making.Traits.Where(trait => trait.IsPicked)];
         if (skills.Length == 0) Hint(Line.Of("start/no-skills"), SkillsFrom);
         if (traits.Length == 0) Hint(Line.Of("start/no-traits"), TraitsFrom);
-        Lay(traits, room with { Position = new(room.Position.X, TraitsFrom) }, 2, 56, trait => new OwnThing(_tools.Kit, Signs.Of(trait.Mark, who.Gender), trait.Mark.Name, () => _tools.Does(trait.Press)) { Price = trait.Price, IsGivenBack = true });
+        Lay(traits, room with { Position = new(room.Position.X, TraitsFrom) }, 2, 56, trait => new OwnThing(_tools.Kit, Signs.Of(trait.Mark, who.Gender), trait.Mark.Name, () => _tools.Does(trait.Press)) { Price = trait.Price, IsGivenBack = true, Tip = Shop.TipOf(trait) with { Name = Line.Of("start/take-away", ("what", new Phrase(trait.Mark.Name))) } });
+    }
+
+    /// <summary>One less and one more of it, where there is such a step.</summary>
+    private (SignButton Less, SignButton More) Beside(AttributeForSale attribute)
+    {
+        int now = attribute.Steps.AsEnumerable().Index().First(step => step.Item.IsNow).Index;
+        return (Step("minus", Line.Of("start/one-less"), now - 1), Step("plus", Line.Of("start/one-more"), now + 1));
+
+        SignButton Step(string sign, Line says, int to)
+        {
+            StepForSale? step = attribute.Steps.ElementAtOrDefault(to);
+            return new(_tools.Kit, sign, says, () => _tools.Does(step!.Does), StepSide) { WhyNot = step is null ? [Line.Of(to < 0 ? "start/least" : "start/most")] : step.IsTooDear ? [Line.Of("start/too-dear")] : [] };
+        }
     }
 
     private void Hint(Line says, float y) => _inside.AddChild(new Words(_tools.Kit, says, TextSize.Plain) { Ink = Colours.Faint, GivesWay = true, Position = new(Strip + Edge, y + 8), Size = new(Size.X - Strip - 2 * Edge, 34) });
@@ -83,6 +96,8 @@ internal sealed partial class OwnSheet : Control
         public int Price { get; init; }
         /// <summary>The number under its sign.</summary>
         public bool IsTall { get; init; }
+        /// <summary>At both sides of the number. Only of a tall one.</summary>
+        public (SignButton Less, SignButton More)? Steps { get; init; }
         /// <summary>A press takes it away.</summary>
         public bool IsGivenBack { get; init; }
 
@@ -90,12 +105,18 @@ internal sealed partial class OwnSheet : Control
 
         public override void _Ready()
         {
-            Tip = new(IsGivenBack ? Line.Of("start/take-away", ("what", new Phrase(_name))) : _name);
+            Tip ??= new(_name);
             float sign = IsTall ? 48 : Size.Y - 10;
             AddChild(new Icon(Kit, _sign, null) { CustomMinimumSize = Vector2.Zero, Position = IsTall ? new((Size.X - sign) / 2, 4) : new(6, 5), Size = new(sign, sign) });
             if (IsTall)
             {
-                _print.Text(Numbers.Rounded(Number ?? Amount.Zero), new(0, 54, Size.X, 42), 36, Colours.Ink, align: HorizontalAlignment.Center);
+                if (Steps is var (less, more))
+                {
+                    (less.Position, more.Position) = (new(0, 62), new(Size.X - StepSide, 62));
+                    AddChild(less);
+                    AddChild(more);
+                }
+                _print.Text(Numbers.Rounded(Number ?? Amount.Zero), new(0, 54, Size.X, 42), 30, Colours.Ink, align: HorizontalAlignment.Center);
                 _print.Price(Price, new(0, 100, Size.X, 24));
                 return;
             }

@@ -18,9 +18,11 @@ using Misfits.Game.Kit.Layers;
 using Misfits.Game.Paper;
 using Misfits.Game.Paper.Calendar;
 using Misfits.Game.Paper.Old;
+using Misfits.Game.Paper.Retired;
 using Misfits.Game.People;
 using Misfits.Game.People.Captives;
 using Misfits.Game.People.Items;
+using Misfits.Game.People.Letters;
 using Misfits.Game.People.Relics;
 using Misfits.Game.People.Spirits;
 using Misfits.Game.People.Teaching;
@@ -78,6 +80,7 @@ internal sealed partial class OpenGame
             case Goes.Morale: OpenSpirits(Units.Standing.Merc); break;
             case Goes.Terror: OpenSpirits(Units.Standing.Thrall); break;
             case Goes.Captives: OpenPage(() => new CaptivesPage(_kit, _playing, game.Desk.Get(Captives, KeptList.From(CaptivesPage.AtFirst)).State, left => game.Desk.Set(Captives, KeptList.From(left)), Go, _open.CloseTop)); break;
+            case Goes.MailRoom: OpenPage(() => new MailRoomPage(_kit, _open, _playing, _paper, game.Desk.Get(Letters, KeptList.From(MailRoomPage.AtFirst)).State, left => game.Desk.Set(Letters, KeptList.From(left)), unit => OpenLetter(unit, isAtMemories: true), Go, _open.CloseTop)); break;
             case Goes.Quests: OpenPage(() => new QuestsPage(_kit, _playing, new(quest => _game!.Ask(Chances.OfCard, quest), quest => _game!.Ask(Fitting.OfCard, quest), () => Shout.Of(_game!.Reading, _words), Hear), Go, _open.CloseTop)); break;
             // Once a year lies in the cellar, all of them are there, this week's with them.
             case Goes.Newspaper when game.Reading.HasOldPapers(): OpenPage(() => new OldPapersPage(_kit, _paper, week => OpenPaper(week), _open.CloseTop)); break;
@@ -167,8 +170,9 @@ internal sealed partial class OpenGame
     /// <summary>Somebody's own page over whatever is open (4128, 4369); closed, everything is as it was. A right-click on any face, card, row or figure comes here.</summary>
     internal Control? OpenPerson(Id<Unit> unit)
     {
-        // Old papers also show who isn't here any more.
-        if (_game is not { } game || !game.Reading.HasPage(unit)) return null;
+        if (_game is not { } game) return null;
+        // Old papers also show who isn't here any more; of those who retired their letter is left.
+        if (!game.Reading.HasPage(unit)) return OpenLetter(unit);
         // Asked for on somebody's page, it shows the other one; it doesn't lie on itself.
         if (_person is { } open && _open.IsOnTop(open))
         {
@@ -178,6 +182,15 @@ internal sealed partial class OpenGame
         _person = new(_kit, _open, _playing, _words, unit);
         _open.Open(_person, Layer.Popup);
         return _person;
+    }
+
+    /// <summary>What became of somebody who retired: their letter, their card and what they lived through. None: they never retired.</summary>
+    private EpilogueSheet? OpenLetter(Id<Unit> unit, bool isAtMemories = false)
+    {
+        if (_game is not { } game || game.Reading.NewLifeOf(unit) is null) return null;
+        EpilogueSheet sheet = new(_kit, _open, _paper, unit, _open.CloseTop) { IsAtMemories = isAtMemories };
+        _open.Open(sheet, Layer.Popup);
+        return sheet;
     }
 
     /// <summary>The same where nobody asks what was opened.</summary>

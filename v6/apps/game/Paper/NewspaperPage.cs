@@ -7,6 +7,7 @@ using Misfits.Game.Kit.Layers;
 using Misfits.Game.Screens;
 using Misfits.NewGame;
 using Misfits.Quests;
+using Misfits.Units;
 using Misfits.Views;
 using Misfits.Week;
 
@@ -17,7 +18,9 @@ namespace Misfits.Game.Paper;
 /// <param name="Says">Somebody is heard.</param>
 /// <param name="ToQuest">Closes the paper and shows the board with this one.</param>
 /// <param name="ToYear">Opens the page of a whole year over it.</param>
-internal sealed record PaperTools(Func<Reading?> Game, PaperWords Words, PeopleWords People, Action<RemarkView, SpokenLine> Says, Action<Id<Quest>> ToQuest, Action<int> ToYear)
+/// <param name="Letters">What the retired write.</param>
+/// <param name="ToLetter">Opens the whole letter of one of them over it.</param>
+internal sealed record PaperTools(Func<Reading?> Game, PaperWords Words, PeopleWords People, Action<RemarkView, SpokenLine> Says, Action<Id<Quest>> ToQuest, Action<int> ToYear, RetirementWords Letters, Action<Id<Unit>> ToLetter)
 {
     public string Company => Game()?.CompanyName() ?? "";
 }
@@ -52,7 +55,7 @@ internal sealed partial class NewspaperPage : Control, IOpenPage
         if (_tools.Game() is not { } game) return;
         NewspaperView view = game.NewspaperView(_week ?? game.Week());
         if (view.Equals(_view)) return;
-        (_view, _coming) = (view, Task.Run(PaperTexts.Of(game, view, _tools.Words, _tools.People, _kit.Book)));
+        (_view, _coming) = (view, Task.Run(PaperTexts.Of(game, view, _tools, _kit.Book)));
     }
 
     public bool StepBack() => false;
@@ -84,7 +87,7 @@ internal sealed partial class NewspaperPage : Control, IOpenPage
         if (_view is null || _texts is null || Size.X <= 0) return;
         _sheet?.QueueFree();
         bool isNow = _week is null || _week == _tools.Game()?.Week();
-        _sheet = new(_kit, _view, _texts, _tools.Company, isNow, new(_closes, _tools.ToQuest, OpenNews, _tools.ToYear), Size);
+        _sheet = new(_kit, _view, _texts, _tools.Company, isNow, new(_closes, _tools.ToQuest, OpenNews, _tools.ToYear, _tools.ToLetter), Size);
         AddChild(_sheet);
     }
 

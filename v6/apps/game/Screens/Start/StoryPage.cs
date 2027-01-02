@@ -1,7 +1,6 @@
 using Godot;
 using Misfits.Core;
 using Misfits.Game.Kit;
-using Misfits.Game.Kit.Layers;
 using Misfits.Game.Kit.Pieces;
 using Misfits.Game.Fortune;
 using Misfits.NewGame;
@@ -38,6 +37,7 @@ internal sealed partial class StoryPage : StartPage
         private const float Seal = 74;
         private readonly Action<Command> _does;
         private readonly Words _name = new("", TextSize.Title, Weight.Heavy) { IsSign = true, Align = HorizontalAlignment.Center };
+        private Words? _effect;
         private DifficultyCard? _card;
 
         public DifficultyPlace(KitTools kit, Action<Command> does) : base(kit, () => { })
@@ -48,11 +48,18 @@ internal sealed partial class StoryPage : StartPage
 
         public override void _Ready() => (_name.Position, _name.Size) = (new(20, 26), new(Size.X - 40, 62));
 
+        // On paper of its own: the card under it is painted.
+        private Rect2 Strip => new(34, Size.Y - 104, Size.X - 68, 76);
+
         public void Show(DifficultyCard card)
         {
             _card = card;
             _name.Text = Kit.Book.Say(card.Name);
-            Tip = new(card.Name) { Rows = [new(Line.Of("start/uses", ("share", Numbers.PartOf(card.Uses)))), .. card.Manpower > Amount.Zero ? [new TipRow(Line.Of("start/manpower"), card.Manpower)] : Array.Empty<TipRow>()] };
+            if (_effect is null)
+            {
+                AddChild(_effect = DifficultyWords.Of(Kit, card, TextSize.Plain));
+                (_effect.Position, _effect.Size) = (Strip.Position, Strip.Size);
+            }
             QueueRedraw();
         }
 
@@ -61,6 +68,7 @@ internal sealed partial class StoryPage : StartPage
         public override void _Draw()
         {
             Rect2 box = new(Vector2.Zero, Size);
+            DrawStyleBox(Sheet.LookOf(SheetKind.Sheet), Strip);
             if (_card is { IsPicked: true })
             {
                 DrawStyleBox(Glow(), box);

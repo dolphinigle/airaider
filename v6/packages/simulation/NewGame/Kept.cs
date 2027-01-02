@@ -22,11 +22,14 @@ public static class Kept
     public static PlayedBefore Of(Reading reading, IEnumerable<string> names, LastSelf? last)
     {
         string[] all = [.. names.Order(StringComparer.Ordinal)];
-        return new(
-            reading.Defs<Goal>().Select(goal => new GoalSteps(goal.Key, goal.Steps.Select(step => step.Name).Where(step => all.Contains(NameOf(new StepDone(goal.Key, step)))).ToSeq())).Where(goal => goal.Done.Count > 0).ToSeq(),
+        Seq<GoalSteps> goals = reading.Defs<Goal>().Select(goal => new GoalSteps(goal.Key, goal.Steps.Select(step => step.Name).Where(step => all.Contains(NameOf(new StepDone(goal.Key, step)))).ToSeq())).Where(goal => goal.Done.Count > 0).ToSeq();
+        return new(goals,
             After(Epithets).Count(name => reading.Find(new Key<Epithet>(name)) is not null),
             After(Decorations).Select(name => new Key<Decoration>(name)).Where(key => reading.Find(key) is not null).ToSeq())
-        { LastSelf = last?.In(reading) ?? Flavor.None };
+        {
+            LastSelf = last?.In(reading) ?? Flavor.None,
+            HasDoneAGoal = goals.Any(goal => goal.Done.Count == reading.Def(goal.Goal).Steps.Count),
+        };
 
         IEnumerable<string> After(string kind) => all.Where(name => name.StartsWith(kind, StringComparison.Ordinal)).Select(name => name[kind.Length..]);
     }

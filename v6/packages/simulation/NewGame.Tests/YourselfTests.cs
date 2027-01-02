@@ -4,6 +4,7 @@ using Misfits.Fort;
 using Misfits.Modules;
 using Misfits.Needs;
 using Misfits.Records;
+using Misfits.TestCompany;
 using Misfits.Testing;
 using Misfits.Units;
 using Misfits.Work;
@@ -24,7 +25,7 @@ public sealed class YourselfTests
     private static TestGame Chosen(PlayedBefore? before = null, ulong seed = 7)
     {
         TestGame game = Before.Again(seed);
-        game.Must(new NewCompany(before ?? PlayedBefore.Nothing));
+        game.Must(new NewCompany(before ?? YoungCompany.OneGoal));
         return game;
     }
 
@@ -212,6 +213,41 @@ public sealed class YourselfTests
         _game.Must(new TakeYourself(IsMade: true));
         _game.Must(new DescribeYourself(_game.Now.SaidOfYou() with { Name = new("Bo", "") }));
         Assert.Equal("Bo", _game.Now.Unit(_game.Now.You()).Name.Given);
+    }
+
+    /// <summary>Who plays for the first time rolls (D-1103 point 4542).</summary>
+    [Fact]
+    public void OnlyWhoHasDoneAGoalMakesAPersonOfTheirOwn()
+    {
+        TestGame first = Chosen(PlayedBefore.Nothing);
+        Assert.Equal("new-game/needs-a-goal", first.Refused(new TakeYourself(IsMade: true)));
+        first.Must(new RollYourself());
+        Goal goal = first.Now.Defs<Goal>().First(one => one.Steps.Count > 1);
+        string[] steps = [.. goal.Steps.Select(step => Kept.NameOf(new StepDone(goal.Key, step.Name)))];
+        Assert.False(Kept.Of(first.Now, steps[1..], null).HasDoneAGoal);
+        Chosen(Kept.Of(first.Now, steps, null)).Must(new TakeYourself(IsMade: true));
+    }
+
+    /// <summary>From scratch is from the one who was rolled, never more than the points pay, and the same face, name and life (D-1103 point 4552).</summary>
+    [Fact]
+    public void WhoeverTheDiceBroughtIsWhereOnesOwnBegins()
+    {
+        for (int roll = 0; roll < 30; roll++)
+        {
+            _game.Must(new RollYourself());
+            Unit rolled = _game.Now.Unit(_game.Now.You());
+            _game.Must(new BeginFromTheDice());
+            _game.Must(new TakeYourself(IsMade: true));
+            Unit made = _game.Now.Unit(_game.Now.You());
+            Assert.NotEqual(rolled.Id, made.Id);
+            Assert.Equal((rolled.Name, rolled.Gender, rolled.People, rolled.Background, rolled.Archetypes[0], rolled.Story), (made.Name, made.Gender, made.People, made.Background, made.Archetypes[0], made.Story));
+            if (made.MainSkill == rolled.MainSkill && _game.Now.AttackOf(made.Id).Style == _game.Now.AttackOf(rolled.Id).Style) Assert.Equal(rolled.Look, made.Look);
+            Assert.InRange(_game.Now.PointsLeft(), 0, int.MaxValue);
+            Assert.False(_game.Now.HasOwnChoices());
+            _game.Must(new TakeYourself(IsMade: false));
+        }
+        Make(choices => choices);
+        Assert.True(_game.Now.HasOwnChoices());
     }
 
     /// <summary>Forty, three for a goal that is done and one for each epithet; a goal half done brings none yet.</summary>

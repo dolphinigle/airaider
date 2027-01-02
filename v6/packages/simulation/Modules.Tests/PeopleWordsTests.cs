@@ -121,6 +121,9 @@ public sealed class PeopleWordsTests : IDisposable
         Key<Archetype> another = game.Now.Defs<Archetype>().First(one => one.Fits(who.People, who.Gender) && one.Key != who.Archetypes[0]).Key;
         game.Must(new SetArchetypes(unit, [another]));
         Assert.Equal(story, words.StoryOf(game.Now, unit));
+        Assert.Equal(story.Says, words.LifeOf(game.Now, unit));
+        game.Must(new SetText(unit, OwnText.About, "A quiet cook."));
+        Assert.Equal("A quiet cook.", words.LifeOf(game.Now, unit));
     }
 
     [Fact]

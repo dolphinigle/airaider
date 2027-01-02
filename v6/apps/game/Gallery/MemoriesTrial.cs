@@ -1,10 +1,8 @@
 using Godot;
-using Misfits.Content;
 using Misfits.Core;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Layers;
 using Misfits.Game.People.Memories;
-using Misfits.Game.Screens;
 using Misfits.Records;
 using Misfits.Retirement;
 using Misfits.Units;
@@ -35,7 +33,7 @@ internal static class MemoriesTrial
             "filter" or "people" => new(MemorySpan.Life, newest, new(From: MemoryRarity.Rare)),
             var year => new(MemorySpan.Year, int.TryParse(year, out int asked) ? asked : newest, MemoryFilter.Nothing),
         };
-        MemoriesPart part = new(kit, open, new(() => game, new(ContentHere.Folder, "en", Teller.Of(ContentHere.Folder, "en")), new(ContentHere.Folder, "en"), (_, _) => { }, _ => { }, _ => { })) { Position = RightSide.Position, Size = RightSide.Size };
+        MemoriesPart part = new(kit, open, PaperTrial.ToolsOf(() => game)) { Position = RightSide.Position, Size = RightSide.Size };
         ColorRect page = new() { Color = Colours.Paper };
         page.SetAnchorsPreset(Control.LayoutPreset.FullRect);
         page.AddChild(part);

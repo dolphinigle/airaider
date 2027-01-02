@@ -39,6 +39,9 @@ public abstract record ToldStory(Star Star)
 
     public sealed record OfNews(SmallNewsView News) : ToldStory(News.Star);
 
+    /// <summary>Somebody retired, or is back.</summary>
+    public sealed record OfRetirement(RetirementStory Story) : ToldStory(Story.Star);
+
     /// <param name="Name">What it was called where it happened.</param>
     /// <param name="Against">Whom they met there.</param>
     /// <param name="Where">The last fight's room.</param>
@@ -79,7 +82,7 @@ public static class YearViews
         YearPage page = reading.YearPage(year);
         return new(year, year < reading.Year(reading.Week()), page.Numbers,
             page.Awards.Select(award => new AwardView(award.Award, reading.NameOf(award.Award), reading.InCast(award.To, reading.Def(award.Award).Pose), award.Amount, reading.WordOf(award.Award, "counts"), Said(award.Award))).ToSeq(),
-            page.Weeks.Select(week => new WeekOfYearView(week.Week, reading.WeekOfYear(week.Week), reading.SeasonOf(week.Week).Key, week.Stories.Select(story => Told(reading, week.Week, story)).OfType<ToldStory>().ToSeq(), week.Boxes.Select(box => Box(reading, box)).ToSeq())).ToSeq())
+            page.Weeks.Select(week => new WeekOfYearView(week.Week, reading.WeekOfYear(week.Week), reading.SeasonOf(week.Week).Key, week.Stories.SelectMany(story => Told(reading, week.Week, story)).ToSeq(), week.Boxes.Select(box => Box(reading, box)).ToSeq())).ToSeq())
         {
             Says = Said(null),
         };
@@ -88,13 +91,13 @@ public static class YearViews
         RemarkView? Said(Key<Award>? award) => page.Said.FirstOrDefault(said => said.For == award) is { } said ? reading.RemarkView(said.Remark) : null;
     }
 
-    private static ToldStory? Told(Reading reading, int week, YearStory story) => story switch
+    /// <summary>One each, but for a week in which somebody left and somebody came back.</summary>
+    private static Seq<ToldStory> Told(Reading reading, int week, YearStory story) => story switch
     {
-        EventOfWeek one => new ToldStory.OfEvent(reading.FrontStory(one.Story, reading.PaperOf(week), isNow: false)),
-        SmallNewsOfWeek one => new ToldStory.OfNews(reading.SmallNewsView(one.News)),
-        QuestOfWeek one => OfQuest(reading, one.Star, one.Quest),
-        // Its picture is put together with 6.11.
-        RetirementOfWeek => null,
+        EventOfWeek one => [new ToldStory.OfEvent(reading.FrontStory(one.Story, reading.PaperOf(week), isNow: false))],
+        SmallNewsOfWeek one => [new ToldStory.OfNews(reading.SmallNewsView(one.News))],
+        QuestOfWeek one => [OfQuest(reading, one.Star, one.Quest)],
+        RetirementOfWeek => reading.RetirementIn(week).Select(told => (ToldStory)new ToldStory.OfRetirement(told)).ToSeq(),
         _ => throw new ArgumentOutOfRangeException(nameof(story)),
     };
 

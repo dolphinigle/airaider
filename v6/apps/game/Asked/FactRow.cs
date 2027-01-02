@@ -1,6 +1,7 @@
 using Godot;
 using Misfits.Core;
 using Misfits.Game.Kit;
+using Misfits.Game.Kit.Layers;
 using Misfits.Game.Kit.Pieces;
 using Misfits.Game.People;
 using Misfits.Game.People.Relics;
@@ -39,6 +40,12 @@ internal sealed partial class FactRow : Pressable
         FactNumber.Times times => Numbers.Times(times.Of),
         FactNumber.OutOf of => $"{of.HowMany}/{of.Of}",
         _ => "",
+    };
+
+    /// <summary>The same under the pointer, where there is no popup.</summary>
+    public static TipRow TipOf(FactView fact) => new(fact.Small is { } small ? Line.Of("things/with-word", ("name", new Phrase(fact.Name)), ("word", new Phrase(small))) : fact.Name)
+    {
+        Number = fact.Number is { } number ? new(SaidOf(number), InkOf(fact.Feel)) : null,
     };
 
     public override void _Draw()

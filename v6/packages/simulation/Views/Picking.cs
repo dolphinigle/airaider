@@ -37,6 +37,9 @@ public static class Picking
     /// <summary>Of everybody who could be taught something.</summary>
     public static readonly Seq<Seq<PersonFilter>> OfPupils = [[PersonFilter.Mercs, PersonFilter.Thralls, PersonFilter.Captives], [PersonFilter.Idle, PersonFilter.Away, PersonFilter.Hurt], Fighters];
 
+    /// <summary>Of those who write to us.</summary>
+    public static readonly Seq<Seq<PersonFilter>> OfRetired = [Fighters];
+
     /// <summary>Of the mercs who could go to a side quest, and of the captives somebody asks for.</summary>
     public static readonly Seq<Seq<PersonFilter>> OfLent = [[PersonFilter.Idle, PersonFilter.Hurt]], OfWanted = [[PersonFilter.Trained, PersonFilter.Untrained]];
 

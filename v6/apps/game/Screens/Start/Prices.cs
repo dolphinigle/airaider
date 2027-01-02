@@ -1,6 +1,7 @@
 using Godot;
 using Misfits.Core;
 using Misfits.Game.Kit;
+using Misfits.Game.Kit.Layers;
 using Misfits.Game.Kit.Pieces;
 using Misfits.Game.People;
 using Misfits.Views;
@@ -30,7 +31,11 @@ internal static class Prices
 /// <param name="Stars">How good they are at it. None: it has no stars, or they can't do it.</param>
 /// <param name="Price">What a press costs now; of what they have, what it gives back.</param>
 /// <param name="IsOpen">Its steps stand below.</param>
-internal sealed record TileSays(string Sign, Line Name, Star? Stars, Seq<FactView> Does, int Price, bool IsPicked, bool IsOpen, Line? WhyNot);
+internal sealed record TileSays(string Sign, Line Name, Star? Stars, Seq<FactView> Does, int Price, bool IsPicked, bool IsOpen, Line? WhyNot)
+{
+    /// <summary>All of it, under the pointer.</summary>
+    public Tip Tip { get; init; } = new(Name);
+}
 
 /// <summary>Something that can be had: its sign, its name, what it does and what it costs.</summary>
 internal sealed partial class ShopTile : Pressable
@@ -56,7 +61,7 @@ internal sealed partial class ShopTile : Pressable
         if (says == _says) return;
         _says = says;
         WhyNot = says.WhyNot is { } why ? [why] : [];
-        Tip = new(says.Name) { Rows = says.Does.Select(does => new Kit.Layers.TipRow(does.Name)).ToSeq() };
+        Tip = says.Tip;
         Lay(says);
     }
 
