@@ -28,7 +28,7 @@ def body(p):  # only the game's own body types (docs/design/body-shares.json); a
     assert p[3] in WORDS[p[2]], f'"{p[3]}" is no body type of a {p[2]}: {p}'; return WORDS[p[2]][p[3]]
 def beast(x, g, kind):  # a man is the whole animal, a woman has its ears and tail, or horns (point 2080)
     if x == 'dragonkin' and g == 'man' and kind.startswith(CROC): return f'a fully scaled anthro crocodile, a crocodile man, {kind.partition(", ")[2] or "a heavy ridged tail"}, with a true crocodile head: a long, broad, heavy snout, scaly lips that cover his teeth when his mouth is closed, bony ridges over his brows and down his neck, no horns, no ears, no hair'
-    if g == 'man': return f'a scaled anthro dragonman, {kind}, with a snout, clearly visible overlapping scales of that same colour covering his face, neck, chest, belly and arms, a scaled chest' if x == 'dragonkin' else f'a furry anthro {animal(x, kind)}man, {kind}, with a snout, fur all over his face and body, a furry chest'
+    if g == 'man': return f'a scaled anthro dragonman, {kind}, with a snout, scales all over his face and body' if x == 'dragonkin' else f'a furry anthro {animal(x, kind)}man, {kind}, with a snout, fur all over his face and body, a furry chest'
     if x == 'dragonkin':  # a dragon's tail, not a devil's (point 2114): heavy and scaled, no spade or hook tip
         if 'scale' not in kind: kind = re.sub(r'\b(slim|medium|thin|slender)\b ', '', re.sub(r' (with|ending in) an? ([a-z]+ )?(spade|hook|hooked|arrow)\b[a-z ]*', '', kind)); kind = re.sub(r'\bdragon tail\b', 'dragon tail, heavy at the base and covered in scales,', kind, count=1).rstrip(',')
     if x == 'dragonkin': return 'a woman with ' + (kind if 'dragon' in kind else 'dragon horns and a dragon tail, ' + kind)
