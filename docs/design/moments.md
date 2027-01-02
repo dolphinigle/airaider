@@ -28,14 +28,13 @@
 
 ## The toast
 
-**The look.** A banner made small, by the same principles: a cut-out woodcut plate with no sheet of paper behind it, live words in Grenze on its calm middle, the ornament at its ends, words never touching it, drawn by an artist. *All below is Claude's, until the designer has seen one move.*
+**The look: the quest's and combat's banner system, smaller** (4630: "pls use the same banner system like the quest /combat"). Everything in [banners.md](banners.md) holds: woodcut figures cut out of paper move behind a plate of its own, live words in Grenze, a row of data for the same player. A sign on chains with a face in a ring and a spinning medal was refused as "terrible". *The details below are Claude's.*
 
-- **One plate for each kind, not for each thing:** achievements a medal on a ribbon; a recruit an inn sign with a mug; a captive a plate of iron with a shackle.
-- **Who it is about is seen:** the person's face in a round frame at the left end, cut out like the rest.
-- **Two lines at most:** the news large, the name or the deed small: "Dragonslayer" over "Anna killed a dragon".
-- **Size and place:** about 460 wide on a page 1600 wide, half a banner. In the middle under the top bar, where no button lies; the plain notes stay at the lower right.
-- **Movement:** it drops in and swings once like a sign on its hook, one small thing moves that tells the news (the medal spins, the mugs clink, the shackle snaps shut), then it is pulled up again. In .3 s, stays 3 s, out .3 s.
-- **Sound:** one short sound of the thing itself: a coin's ring, two mugs, iron.
+- **Size and place:** about three quarters of a quest banner (plate 610 wide on a page 1600 wide), its middle about 255 from the top; the plain notes stay at the lower right.
+- **Two lines:** the name large, the deed small: "Once Upon a Time" over "Anna struck down the Dragon".
+- **One plate and one set of figures for each kind:** an achievement an oak board of honour with a bronze rim and medals, a golden cup lifted behind it by partying people (those of Quest Complete, by lot; who earned it stands beside the cup), fireworks, flying stars.
+- **Time:** as the quest's: 3.4 s, everything fades together from 2.85 s.
+- **Sound:** of the thing itself: cheering, a firework.
 - **It never stops anybody:** no darkening, no click needed, the mouse goes through it. Nothing is said only here: the achievement stands in its list, the person in the Roster.
 - **Several at once** become one: five hired are "5 new mercs" with their faces in a row. Two kinds come one after the other, at most three; the rest only stands in its list.
 - **When it waits:** never over a banner, a popup, the report or a quest; it comes when the player is back on a page.
