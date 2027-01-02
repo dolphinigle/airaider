@@ -17,6 +17,7 @@ internal sealed partial class StoresSheet : InsideSheet
     private readonly KitTools _kit;
     private readonly Playing _playing;
     private readonly Action<Goes> _goes;
+    private readonly List<Control> _bench = [];
     private InsideView? _view;
     private StoresView? _laid;
     private bool _isChoosing;
@@ -28,6 +29,8 @@ internal sealed partial class StoresSheet : InsideSheet
         Resized += () => { if (_view is { } view) { _laid = null; Show(view); } };
     }
 
+    public override IReadOnlyList<Opening> Openings => _bench.Count == 0 ? [] : [new("warehouse/bench", Line.Of("fort-page/new/bench"), _bench)];
+
     public override void Show(InsideView view)
     {
         _view = view;
@@ -35,12 +38,14 @@ internal sealed partial class StoresSheet : InsideSheet
         _laid = view.Stores!;
         if (_laid.Bench is not { On.Count: < 2 }) _isChoosing = false;
         foreach (Node old in GetChildren()) old.QueueFree();
+        _bench.Clear();
         Put(new WordButton(_kit, Line.Of("fort-page/inside/inventory"), () => _goes(Goes.Inventory), Deed.Main, icon: "menus-and-layers/items"), new(0, Size.Y - ButtonHigh, Size.X, ButtonHigh));
         if (_isChoosing) LayChoice(_laid.Bench!);
         else
         {
-            LaySpoils(_laid, Size.Y - ButtonHigh - BenchHigh - 24);
-            LayBench(_laid.Bench, Size.Y - ButtonHigh - BenchHigh - 12);
+            // Until it is bought nothing stands in its place (D-1103 point 4577).
+            LaySpoils(_laid, Size.Y - ButtonHigh - 24 - (_laid.Bench is null ? 0 : BenchHigh));
+            if (_laid.Bench is { } bench) LayBench(bench, Size.Y - ButtonHigh - BenchHigh - 12);
         }
     }
 
@@ -75,11 +80,10 @@ internal sealed partial class StoresSheet : InsideSheet
         }
     }
 
-    private void LayBench(BenchView? bench, float top)
+    private void LayBench(BenchView bench, float top)
     {
         Put(new ColorRect { Color = Colours.Faint with { A = .5f } }, new(0, top, Size.X, 2));
-        Put(new Words(_kit, bench is null ? Line.Of("fort-page/inside/no-bench") : Line.Of("fort-page/inside/bench"), TextSize.Heading, Weight.Heavy) { GivesWay = true, Ink = bench is null ? Colours.Faint : Colours.Ink }, new(0, top + 8, Size.X, 44));
-        if (bench is null) return;
+        Put(new Words(_kit, Line.Of("fort-page/inside/bench"), TextSize.Heading, Weight.Heavy) { GivesWay = true }, new(0, top + 8, Size.X, 44));
         float y = top + 62, x = 20;
         for (int place = 0; place < 2; place++)
         {
@@ -87,9 +91,9 @@ internal sealed partial class StoresSheet : InsideSheet
             if (place < bench.On.Count)
             {
                 RelicCardView on = bench.On[place];
-                Put(new RelicPiece(_kit, on, () => _playing.Does(on.Does!)), where);
+                On(new RelicPiece(_kit, on, () => _playing.Does(on.Does!)), where);
             }
-            else Put(new EmptyBench(_kit, () => Choose(true)), where);
+            else On(new EmptyBench(_kit, () => Choose(true)), where);
             x += RelicPiece.Whole.X + 20;
         }
         Put(new PointsOn(), new(x, y + RelicPiece.Whole.Y / 2 - Arrow / 2, 70, Arrow));
@@ -105,6 +109,12 @@ internal sealed partial class StoresSheet : InsideSheet
             Vector2 where = new(20 + at % EffectsInARow * (Size.X - 20) / EffectsInARow, y + 28 + at / EffectsInARow * 30);
             Put(new StarRow(effect.Star), new(where, new(96, 22)));
             Put(new Words(_kit, effect.Name, TextSize.Small, Weight.Bold) { GivesWay = true }, new(where + new Vector2(100, -2), new((Size.X - 20) / EffectsInARow - 104, 26)));
+        }
+
+        void On(Control place, Rect2 where)
+        {
+            Put(place, where);
+            _bench.Add(place);
         }
     }
 

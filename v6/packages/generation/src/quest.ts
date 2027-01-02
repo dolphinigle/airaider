@@ -6,19 +6,20 @@ import type { Recipe } from './recipe.ts';
 
 const System = `You write what a squad says on a quest, for a game about a mercenary company in a fantasy world. The quest is over and you know how it went. The player watches it and sees each line above the speaker's head. Quests go from Easy to Nightmare, the hardest; people speak of the danger itself.
 
-${Spoken} A line is 3 to 9 words. They say what they think of it, what they want, or tell somebody to do something. A line can answer the one before it, by first name.
+${Spoken} A line is 3 to 9 words. They say what they think of it, what they want, or tell somebody to do something. A line can answer the one before it, by first name. What a line names is there: in this place, in these rooms, on these people, or at home when they are home.
 
 foes-1 and so on: what to call each foe of that fight, front to back, from how it looks: a kind of foe in your own words, one to three words, as "Bone Hound" for a skeletal dog. Foes that look the same have the same name. The boss gets a name only it has, also from its looks.
 line-1 and so on: the lines in the order in which they are said, each by its speaker and about its subject.
 - before a room: the speaker sees what waits there and knows nothing of how it goes.
 - after a room: the speaker has just been through it. Whoever was knocked out talks hurt.
-- at home: the speaker looks back on the quest.
+- at home: the speaker is back at the fort and looks back on the quest.
+An older line tells only what the speaker thinks; the things in it belong to that other day.
 ${Sounds}`;
 
 export const questTalk: Recipe = {
   kind: 'quest-talk',
   forms: [1],
-  version: 1,
+  version: 2,
   mostOut: 4000,
   write({ dealt }: AiRequest) {
     const quest = dealt as unknown as QuestTalkDealt;

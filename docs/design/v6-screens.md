@@ -520,7 +520,8 @@ Every row of Views has its entry here, but "A unit's card", which is a piece of 
 **Showing where to click, as built** (4570 to 4572, 4574; `Kit/Layers/Spotlight`, `LabelPlaces`; `Screens/OpenGame.Shows`; click-through `TheFirstMinute`). One component: `open.Point(new Spotlight(kit, [new PointedAt(where, says), …], saysHowToClose))` darkens the screen but for those squares, each with an arrow and a label. What is bright can be pressed and does what it always does; any click, Escape or Enter ends it; what isn't there is not shown.
 - **"Show me"** on the first goal: the Build button; then an empty place on which the War Room can stand; then its sign. The last two also come the first time Build is opened. *Claude's:* any other empty place is as good as the bright one.
 - **The side menu** has only what is open. What has opened since the player last stood on the fort is shown once, all at the same time, each with a line on what it is for. A company's first look at the fort tells nothing. The newspaper opens with week 2.
-- What was shown is kept on the save's desk (`menus-seen`, `build-was-shown`).
+- **What an upgrade opens in its building** (4577) is not there before it is bought, and bright once when the player first comes to it: the War Room's next quests, "Hunt for" and "Do not drop", what the Inn and the Captive Market can ask for, the Warehouse's bench. A sheet names them in `InsideSheet.Openings`; click-through `WhatUpgradesOpen`. *Claude's:* a toggle is bought on its own button, so nothing new appears and nothing is lit.
+- What was shown is kept on the save's desk (`menus-seen`, `openings-seen`, `build-was-shown`).
 
 **Achievements** · step 7 · `screens/goals-6-achievements` · [The achievements](concept-art.md#the-achievements-1-notes-for-the-v6-implementor)
 - **Reads:** 107 in five groups, earned or not; who first, in which company, when. **Sends:** nothing. **Full:** 18 a page.

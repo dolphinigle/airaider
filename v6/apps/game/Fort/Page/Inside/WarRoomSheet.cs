@@ -18,6 +18,7 @@ internal sealed partial class WarRoomSheet : InsideSheet
     private readonly KitTools _kit;
     private readonly Playing _playing;
     private readonly Action<Goes> _goes;
+    private readonly List<Opening> _openings = [];
     private InsideView? _view;
 
     public WarRoomSheet(KitTools kit, Playing playing, Action<Goes> goes)
@@ -25,6 +26,8 @@ internal sealed partial class WarRoomSheet : InsideSheet
         (_kit, _playing, _goes, MouseFilter) = (kit, playing, goes, MouseFilterEnum.Ignore);
         Resized += () => { if (_view is { } view) Lay(view); };
     }
+
+    public override IReadOnlyList<Opening> Openings => _openings;
 
     public override void Show(InsideView view)
     {
@@ -37,25 +40,29 @@ internal sealed partial class WarRoomSheet : InsideSheet
     {
         if (Size.X <= 0 || view.WarRoom is not { } room) return;
         foreach (Node old in GetChildren()) old.QueueFree();
+        _openings.Clear();
         float y = Quests(room);
         float high = MixHighOf(room, Size.Y - y);
         if (room.Mixes.Count > 0) Head("quest-and-route/difficulty", Line.Of("fort-page/inside/next-quests"));
+        List<Control> mixes = [];
         foreach (MixView mix in room.Mixes.AsEnumerable())
         {
             MixRow row = new(_kit, mix, () => _playing.Does(new SetMix(mix.Mix)));
             AddChild(row);
+            mixes.Add(row);
             Lie(row, new(0, y, Size.X, high));
             y += high + Gap;
         }
+        if (mixes.Count > 0) _openings.Add(new("war-room/next-quests", Line.Of("fort-page/new/next-quests"), mixes));
         if (room.Wanted is { } times)
         {
             Head("quest-and-route/target", Line.Of("fort-page/inside/hunt-for"));
-            Wishes($"×{times}", Colours.Good, wish => wish.IsWanted, wish => new LookFor(wish.Kind, !wish.IsWanted));
+            _openings.Add(new("war-room/hunt-for", Line.Of("fort-page/new/hunt-for"), Wishes($"×{times}", Colours.Good, wish => wish.IsWanted, wish => new LookFor(wish.Kind, !wish.IsWanted))));
         }
         if (room.Unwanted is { } less)
         {
             Head("upgrades-of-their-own/do-not-drop", Line.Of("fort-page/inside/do-not-drop"));
-            Wishes(Numbers.Percent(-less), Colours.Bad, wish => wish.IsUnwanted, wish => new DoNotLookFor(wish.IsUnwanted ? null : wish.Kind));
+            _openings.Add(new("war-room/do-not-drop", Line.Of("fort-page/new/do-not-drop"), Wishes(Numbers.Percent(-less), Colours.Bad, wish => wish.IsUnwanted, wish => new DoNotLookFor(wish.IsUnwanted ? null : wish.Kind))));
         }
 
         void Head(string sign, Line says)
@@ -70,17 +77,20 @@ internal sealed partial class WarRoomSheet : InsideSheet
             y += HeadHigh;
         }
 
-        void Wishes(string strong, Color ink, Func<WishView, bool> isSo, Func<WishView, Command> does)
+        List<Control> Wishes(string strong, Color ink, Func<WishView, bool> isSo, Func<WishView, Command> does)
         {
             float wide = (Size.X - (room.Wishes.Count - 1) * Gap) / room.Wishes.Count, x = 0;
+            List<Control> tiles = [];
             foreach (WishView wish in room.Wishes.AsEnumerable())
             {
                 WishTile tile = new(_kit, wish.Kind, isSo(wish) ? strong : null, ink, () => _playing.Does(does(wish)));
                 AddChild(tile);
+                tiles.Add(tile);
                 Lie(tile, new(x, y, wide, WishHigh));
                 x += wide + Gap;
             }
             y += WishHigh + Gap;
+            return tiles;
         }
     }
 

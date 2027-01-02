@@ -42,7 +42,7 @@ export function voiceOfKind(archetype: string): string {
   const voice = voices.archetypes[archetype];
   return `- ${archetype}${voice ? `: ${voice.who} Talks: ${voice.talks} ${quoted(voice.lines.slice(-ShownOfMany))}` : ''}`;
 }
-const Shown = 3, ShownOfMany = 1;
+const Shown = 3, ShownOfMany = 3;
 const quoted = (lines: readonly string[]): string => lines.map(line => `"${line}"`).join(' ');
 
 /** What the speaker is to those it is about, and what they think of it. */

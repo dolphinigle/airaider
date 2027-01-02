@@ -20,6 +20,7 @@ for tests in $(find packages tools apps -name '*.Tests.csproj' -exec basename {}
   beside "$tests" dotnet ".build/bin/$tests/debug/Misfits.$tests.dll" -noLogo
 done
 beside "the app" tools/try.sh
+beside "the AI server" tools/ai.sh
 beside "the content" dotnet .build/bin/Check/debug/Misfits.Check.dll .
 [ "${1:-}" = quick ] || beside "what must be refused" tools/check/refusals.sh
 

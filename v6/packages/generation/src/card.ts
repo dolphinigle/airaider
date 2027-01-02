@@ -10,14 +10,15 @@ const System = `You write who somebody is for a game about a mercenary company i
 
 ${Plain} It all fits together: the life leads to what they are good at, and it is a life that somebody of this nature would have had. What is usual in such a world is right: an ordinary job, an ordinary end to it. Their nature shows in what they did and is never named.
 
-${Spoken} A line is 3 to 9 words unless it says otherwise.`;
+${Spoken} A line is 3 to 9 words unless it says otherwise.
+Their nature is heard in their lines: whoever reads three of them can tell who they are, as with the lines quoted beside that nature. Most lines name one thing one can picture: something they own, did or want. A pet word such as "my friend" comes at most twice in all their lines.`;
 
 const Stories = 2;
 
 export const card: Recipe = {
   kind: 'card',
   forms: [1],
-  version: 2,
+  version: 3,
   mostOut: 2500,
   write({ key, dealt: all, fields }: AiRequest) {
     const { company, who, from, isOurChild, backgrounds } = all as unknown as CardDealt;

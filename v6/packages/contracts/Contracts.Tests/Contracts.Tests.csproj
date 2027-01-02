@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <ProjectReference Include="../Contracts/Contracts.csproj" />
+    <ProjectReference Include="../../simulation/Core/Core.csproj" />
+    <ProjectReference Include="../../simulation/Asks/Asks.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="../samples/*.json" LinkBase="samples" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>
