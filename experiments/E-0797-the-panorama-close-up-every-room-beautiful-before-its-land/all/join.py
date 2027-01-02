@@ -16,12 +16,12 @@ _all=lambda d:dict.fromkeys(('autumn','winter','spring'),(d,None))
 SET={('forest','far'):{'summer':(155,.12)},('forest','middle'):{'summer':(300,.38)},('forest','close'):{'summer':(115,.55),'autumn':(45,None),'winter':(45,None),'spring':(45,None)},
 ('jungle','far'):{'summer':(150,.12)},('jungle','middle'):{'summer':(200,.38)},('jungle','close'):{'summer':(60,.56),**_all(50)},
 ('hills','far'):{'summer':(185,.12)},('hills','middle'):{'summer':(230,.38)},('hills','close'):{'summer':(110,.55)},
-('mountains','far'):{'summer':(-41,.13)},('mountains','middle'):{'summer':(77,.24)},
+('mountains','far'):{'summer':(-157,.04)},('mountains','middle'):{'summer':(-83,.08)},
 ('wasteland','far'):{'summer':(30,.12)},('wasteland','middle'):{'summer':(200,.38)},('wasteland','close'):{'summer':(60,.55)}}
 SINK={('waterside','summer'):(185,320),('desert','summer'):(240,345),('marsh','summer'):(190,345),('riverlands','summer'):(240,345)}   # a land of one ground whose horizon lies high in the picture: this row goes down to that one, what is nearer is pressed together up to the front
 EVEN={('desert','summer'),('tundra','summer')}   # and these move by Plains' even curve, from the horizon to the front, no longer by a flatter one of their own
 NEARER={('taiga',s):(530,30) for s in('summer','autumn','winter','spring')}   # the loose trees before this row stand so many rows nearer, so lower (the designer: "a bit lowered on second layer")
-BIG={('mountains','summer','far'):(1.86,836,0),('mountains','summer','middle'):(1.22,836,0)}   # so many times larger about this point, then lie(). The Mountains: the Gate shows huge peaks over the valley, and a low share keeps more of the valley in view the higher one goes (the designer: "if you go up it should show more of the second layer")
+BIG={('mountains','summer','far'):(2.17,836,0),('mountains','summer','middle'):(1.557,836,0)}   # so many times larger about this point, then lie(). The Mountains: the Gate shows huge peaks over the valley, and a low share keeps more of the valley in view the higher one goes (the designer: "if you go up it should show more of the second layer")
 DROP={('savanna','summer'):lambda p:p['row']<376 and abs(p['at'][0]-737)<4}   # one little bush that stood behind the farthest rocks and looked out over them (the designer); the cliffs stay
 class Job:
     def __init__(s,l,season):
@@ -152,6 +152,7 @@ class Job:
                 if s.F.get(n): L+=[{'name':n,'share':f,'under':files(n),'pieces':s.set_down(s.sheet(n,k,f,cw),n)},{'name':'mist','share':f,'foot':round(m[0]*BIG.get((s.l,s.s,n),(1,))[0]+s.lie(n)[0]*1.35),'high':m[1],'thick':m[2]}]
         d=v['deep']; d=d[s.s] if isinstance(d,dict) else d
         R={'land':s.l,'season':s.s,'look':{'sat':.86,'air':[[0,.30],[.12,.24],[.3,.12],[.5,.06],[.62,.03]],'haze':'cfe3f2' if mist['colour']=='dcecf6' else mist['colour'],'near':[.70,.70,.76],'mist':mist},'layers':L}
+        if (s.l,s.s)==('mountains','summer'): R['look']['air']=[[0, 0.3], [0.04, 0.233], [0.08, 0.16], [0.3, 0.12], [0.5, 0.06], [0.62, 0.03]]   # its two far layers have a very low factor; they keep the haze they had
         s.back=[1,1,1]; json.dump(R,open(s.D+'out/near.json','w')); import under; s.notes+=filter(None,[under.go(s.l,s.s,s.D+'out/')]); s.sink(R); import floor; s.notes+=filter(None,[floor.lay(R,s.D+'out/')]); L=R['layers']; json.dump(R,open(s.D+'out/near.json','w')); s.back=s.meet()
         L+=[{'name':'front','share':1,'pieces':s.front()},{'name':'deep','share':1,'pieces':[{'f':'land/'+d,'at':[-325,805],'size':[2332,v['deep_height']],'share':1}]}]
         if s.glow:   # what glows by night: the old masks lie right, the layout is the same; each belongs to its own layer, under what stands before it
