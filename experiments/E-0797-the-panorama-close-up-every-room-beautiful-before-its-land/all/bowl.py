@@ -9,7 +9,7 @@ LANDS={'forest':{'SET':{'back':(150,145,1.45,.04,0),'bowl':(0,262,1.5,.09,0),'r3
 'MIST':{'back':(330,150,.35),'far':(380,110,.3),'zig':(430,110,.25),'river':(480,100,.2),'ridge-b':(560,90,.2),'ridge':(620,80,.2),'near':(740,80,.2)},'ASIDE':{'zig':-150,'river':-120,'back':-60},'SMALL':.45},   # ASIDE: a layer moved along, so that the ziggurat stands in the Gate view
 'riverlands':{'SET':{'back':(.105,66,.95,.006,1),'falls':(.43,372,.81,.016,1),'ground':(.33,366,1.45,.016,0),'slope':(.68,572,.65,.45,1)},   # one leap into the river (riverlands-concept t1, chosen 2 January; the delta before it: raw/old/delta, its numbers in git)
 'MIST':{'back':(230,90,.35),'falls':(400,40,.2),'ground':(330,90,.25),'slope':(720,70,.2)},
-'SHORE':(.69,520,.38,.13,.20,.60),   # the clear shallows at our bank lie IN that ground and stretch with it (the designer: "probably stretch like plains"): the water's edge in the picture, its height on the screen at the Gate, size across and down, see-through at the one height of the picture and whole at the other
+'SHORE':(.69,520,.38,.13,.20,.60),'LILIES':[(-760,486,0,190,0),(-560,462,3,118,1),(-430,498,5,88,0),(-120,440,4,84,0),(40,452,2,112,1),(170,470,0,158,1),(330,488,6,76,0),(420,462,7,58,1),(820,478,3,128,0),(930,494,1,188,0),(1120,470,5,78,1),(1560,452,2,104,0),(1700,474,1,172,1),(1880,490,4,120,0),(2040,462,7,60,0),(2420,484,0,186,1),(2640,464,3,112,0),(2760,492,6,80,1)],   # the clear shallows at our bank lie IN that ground and stretch with it (the designer: "probably stretch like plains"): the water's edge in the picture, its height on the screen at the Gate, size across and down, see-through at the one height of the picture and whole at the other
 'COUNTRY':('ground',366,1.45,1.0,.016,((690,.5),(777,.6))),   # its layer, the horizon's height on the screen at the Gate, its size across and down (a plain may lie flatter than painted; what stands on it keeps its shape), the horizon's factor, page rows and their factors
 'SMALL':.45}}
 AIR=[[0,.26],[.04,.20],[.09,.13],[.16,.10],[.25,.07],[.36,.05],[.5,.03],[.62,.02]]   # lighter than elsewhere: the far forest must not go faint (the designer)
@@ -47,11 +47,58 @@ HIS['jungle']={'back':(40,546,860,3,2,"The mountains are many kilometres away: t
 'ridge-b':(418,725,640,3,1,"The ridge is far off: each crown is a small tuft, about a twenty-fifth of this picture's height, all of one size."+J_),
 'ridge':(404,834,860,3,1,"Each plant is small, about a sixteenth of this picture's height, all of one size, in clear simple shapes; only here and there a palm top can just be told."),
 'near':(456,941,640,3,2,"Ferns, fan palms, banana leaves and flowers, low and some steps away: a large leaf is about a sixth of this picture's height. Single leaves can be seen, in clear clean shapes, never as a mass of tiny strokes.")}
+HIS['riverlands']={'back':(90,520,860,3,1,"The mountains are many kilometres away: each peak is a clear, noble shape with sunlit faces, calm blue shadows and a little snow; the woods at their feet are a soft blue-green fleece."),
+'falls':(6,450,640,4,2,"It is far away, across a wide river. The waterfall, where there is some of it, is drawn with long, fine, shining threads of falling water, brighter and darker ones side by side, and soft spray at its foot, never as one flat white strip. The rock is warm and sunlit, in clear faces with ledges; trees on it are dots, about a fortieth of this picture's height, hanging green like moss."),
+'slope':(560,942,764,3,1,"It is our own flowery river bank, a few steps away: grass and flowers in clear clean shapes, each flower drawn properly, never as a mass of tiny strokes.")}
+WATER="It is the open surface of a wide, calm river, seen from a low hill. Far out the glints are hair-thin level lines, nearer they are wider, soft, flat ripples; each is drawn in its natural proportion, level and calm. Where sand and pebbles shine through, each pebble is a whole, flat oval. Only water: no plant, no leaf, no rock above it."
 WORD={'forest':'the wide forest land','jungle':'the jungle land','riverlands':'the river land'}
 def tiles(k): r0,r1,cw,nx,ny,_=HI[k]; w=1671; ch=cw//2; return [(f'{k}-{i}-{j}',round(i*(w-cw)/max(1,nx-1)),r0+round(j*(r1-r0-ch)/max(1,ny-1)),cw) for i in range(nx) for j in range(ny)]
+def waterplan():   # page place of the river's four large pieces: (id, x, y, width) in page points
+    k,px,b,bd,f0,_=LANDS[LAND]['COUNTRY']; g=load('ground'); h0=float(np.median(top(g))); H,W=g.shape[:2]; jx=b*1672/W; j=bd*1672/W; y=(px-P(0,0,f0)[1])/sc(f0)-h0*j; x=836-W*jx/2; w=840; y0=y+h0*j-14
+    return [(f'water-{i}',x+i*(W*jx-w)/3,y0,w) for i in range(4)],(x,y,jx,j,g)
+def watercut():
+    T,(x,y,jx,j,g)=waterplan(); im=Image.fromarray(g,'RGBA'); out=[]
+    for n,a,b,w in T:
+        c=im.transform((1774,887),Image.EXTENT,((a-x)/jx,(b-y)/j,(a+w-x)/jx,(b+w/2-y)/j),Image.BICUBIC); q=Image.new('RGBA',c.size,(255,0,255,255)); q.alpha_composite(c); q.convert('RGB').save(HD+f'ask/{n}.png'); out.append(n)
+        open(HD+f'prompts/{n}.txt','w').write(f"""The attached picture is a piece of our own painting, the river in {WORD[LAND]} of our own side-on fantasy game, in summer, enlarged and stretched so much that it is blurred.
+
+Paint the same piece again as a sharp full-size final: the same colours in the same places, the same light and dark patches, the same level far edge at the same height where there is one, the same even daylight. What is stretched in it is set right: {WATER}
+
+It lies behind brightly painted rooms, so it must be calm: clear simple shapes, soft contrast. The flat magenta, where there is some, stays flat magenta, with a clean level edge: no light rim, no outline. No people, no animals, no text.
+""")
+    return out
+def sharp_water(O):   # the river's large pieces joined to one picture, laid over the stretched one; its own ends and lower edge fade into it
+    T,(x,y,jx,j,g)=waterplan()
+    if not all(os.path.exists(HD+f'raw/pics/{t[0]}.png') for t in T): return []
+    z=1774/T[0][3]; X0=T[0][1]; Y0=T[0][2]; w=round((T[-1][1]+T[-1][3]-X0)*z); h=887; o=np.zeros((h,w,3),np.float32); al=np.zeros((h,w),np.float32); n=np.zeros((h,w),np.float32); lap=round((T[0][3]-(T[1][1]-T[0][1]))*z)
+    G=g.astype(np.float32); want=np.asarray(Image.fromarray(g,'RGBA').transform((w,h),Image.EXTENT,((X0-x)/jx,(Y0-y)/j,(X0+w/z-x)/jx,(Y0+h/z-y)/j),Image.BICUBIC),np.float32)[...,:3]/255
+    from scipy import ndimage as N
+    for i,(k,a,b,_) in enumerate(T):
+        c,m=join.split(HD+f'raw/pics/{k}.png',1774,887); e=round((a-X0)*z); ww=min(1774,w-e); c=c[:,:ww]; m=m[:,:ww]; t=want[:,e:e+ww]; s=(12,90,0); ok=N.gaussian_filter((m>.5).astype(np.float32),(12,90))[...,None]+1e-3; d=N.gaussian_filter((t-c)*(m>.5)[...,None],s)/ok; c=np.clip(c+d,0,1)   # every piece in the light of the painting, so that they meet
+        v=np.ones(ww,np.float32); r=np.linspace(0,1,lap); r=r*r*(3-2*r)
+        if i: v[:lap]=r
+        if i<len(T)-1: v[-lap:]=np.minimum(v[-lap:],r[::-1])
+        q=v[None]*np.ones((h,1),np.float32); o[:,e:e+ww]+=c*(q*(m>.02))[...,None]; al[:,e:e+ww]+=m*q; n[:,e:e+ww]+=q*(m>.02)
+    o/=np.maximum(n,1e-3)[...,None]; f=np.minimum(1,(h-1-np.arange(h))/120)[:,None]; out=(np.dstack([o,al*f]).clip(0,1)*255).round().astype('uint8'); L=[]
+    for i,tx in enumerate(range(0,w,2048)): t=out[:,tx:tx+2054]; Image.fromarray(t,'RGBA').save(O+f'river-{i}.webp',quality=90,method=4); L.append({'f':f'river-{i}.webp','at':[round(X0+tx/z,3),round(Y0,3)],'size':[round(t.shape[1]/z,3),round(h/z,3)]})
+    print('the river sharp',w,h); return L
+def lilies(rows):   # water lilies are pictures of their own, flat on the water, never stretched with it: (page x at the Gate's screen, screen height at the Gate, group, width on the screen, mirrored)
+    from scipy import ndimage as N
+    c,a=join.split(B+'lilies.png',*Image.open(B+'lilies.png').size); M,n=N.label(N.binary_dilation(a>.35,np.ones((25,25)))); q=[]
+    for i,sl in enumerate(N.find_objects(M),1):
+        m=(M[sl]==i)*a[sl]
+        if (m>.5).sum()<800: continue
+        im=Image.fromarray((np.dstack([c[sl],m]).clip(0,1)*255).round().astype('uint8'),'RGBA'); q.append((sl[0].start,sl[1].start,im.crop(im.getbbox())))
+    q.sort(key=lambda t:-t[2].width); print('lily groups',[t[2].size for t in q]); used={}; S=[]; rr=np.arange(rows['sea'][0]+2,777,.5); yy=np.array([P(0,v-47,see.share(rows,v))[1] for v in rr])
+    for sx,sy,g,w,m in LANDS[LAND]['LILIES']:
+        r=float(rr[np.argmin(abs(yy-sy))]); f=see.share(rows,r); px=(sx-P(0,0,f)[0])/sc(f); im=q[g%len(q)][2]; n_=f"lily-{g%len(q)}{'m' if m else ''}.webp"
+        if n_ not in used: used[n_]=1; (im.transpose(Image.FLIP_LEFT_RIGHT) if m else im).save(O+n_,quality=92,method=4)
+        W=w/sc(f); h=W*im.height/im.width; S.append({'f':n_,'s':[0,0,im.width,im.height],'at':[round(px-W/2,3),round(r-47-h*.8,3)],'size':[round(W,3),round(h,3)],'row':round(r,1)})
+    return sorted(S,key=lambda p:p['row'])
 def cut():
     for d in('ask','prompts','raw/pics','raw/logs','out'): os.makedirs(HD+d,exist_ok=True)
     todo=[]
+    if LAND=='riverlands': todo+=watercut()
     for k in HI:
         im=Image.fromarray(load(k),'RGBA')
         for n,x,y,cw in tiles(k):
@@ -74,7 +121,7 @@ def hi(k,x,y,u,f):   # a layer from its large pieces: [{f,at,size,share}], below
     low=load(k)[r1-3:]
     if len(low)>8: Image.fromarray(low,'RGBA').save(O+f'n-{k}-low.webp',quality=90); L.append({'f':f'n-{k}-low.webp','at':[x,y+(r1-3)*u],'size':[low.shape[1]*u,low.shape[0]*u],'share':f})
     for i,tx in enumerate(range(0,w,2048)):
-        t=o[:,tx:tx+2048]; Image.fromarray(t,'RGBA').save(O+f'n-{k}-{i}.webp',quality=90,method=4); L.append({'f':f'n-{k}-{i}.webp','at':[x+tx/z*u,y+r0*u],'size':[t.shape[1]/z*u,h/z*u],'share':f})
+        t=o[:,tx:tx+2054]; Image.fromarray(t,'RGBA').save(O+f'n-{k}-{i}.webp',quality=90,method=4); L.append({'f':f'n-{k}-{i}.webp','at':[x+tx/z*u,y+r0*u],'size':[t.shape[1]/z*u,h/z*u],'share':f})
     return L
 def top(a): return np.array([(a[:,x,3]>128).argmax() if (a[:,x,3]>128).any() else a.shape[0] for x in range(0,a.shape[1],8)])
 def go(keep=False):   # keep: the near ground as join.py has just joined it from its large pieces
@@ -83,13 +130,14 @@ def go(keep=False):   # keep: the near ground as join.py has just joined it from
         a=load(k); t=top(a)
         r=int(r*a.shape[0]) if 0<r<1 else int(np.median(t[len(t)//4:-len(t)//4])) if k!='back' else int(np.percentile(t,10)); h,w=a.shape[:2]; j=b*1672/w; y=(px-P(0,0,f)[1])/sc(f)-r*j; Image.fromarray(a,'RGBA').save(O+f'n-{k}.webp',quality=92,method=4); x=836-w*j/2+LANDS[LAND].get('ASIDE',{}).get(k,0)
         print(k,a.shape,'upper edge rows',t.min(),int(np.median(t)),t.max(),'solid at the bottom',round(float((a[-3:,:,3]>200).mean()),2),'at',round(x),round(y),'size',round(w*j),round(h*j)); W=[{'f':f'n-{k}.webp','at':[round(x,2),round(y,2)],'size':[round(w*j,2),round(h*j,2)],'share':f}]
+        whole={'at':W[0]['at'],'size':W[0]['size'],'m':m}   # the layer's painting as one: moves.py places what moves on it
         W=hi(k,x,y,j,f) or W
         if m:
             for p in W[:]:
                 g=p['f'].replace('.webp','-m.webp'); Image.open(O+p['f']).transpose(Image.FLIP_LEFT_RIGHT).save(O+g,quality=90,method=4); q=p['at'][0]+p['size'][0]
-                W+=[{**p,'f':g,'at':[2*e-q,p['at'][1]]} for e in(x+.25,x+w*j-.25)]   # mirrored about the layer's left and right end
+                W+=[{**p,'f':g,'at':[2*e-q,p['at'][1]]} for e in(x+1,x+w*j-1)]   # mirrored about the layer's left and right end, two units over each other: pictures that only touch leave a hairline
         for p in W: p['at']=[round(v,3) for v in p['at']]; p['size']=[round(v,3) for v in p['size']]
-        n,e,o=MIST[k]; L+=[{'name':'close' if k in('woods','bank','near','slope') else 'far' if k=='back' else 'middle','share':f,'under':None,'pieces':W},{'name':'mist','share':f,'foot':round(y+n*j),'high':e,'thick':o}]
+        n,e,o=MIST[k]; L+=[{'name':'close' if k in('woods','bank','near','slope') else 'far' if k=='back' else 'middle','share':f,'under':None,'whole':whole,'pieces':W},{'name':'mist','share':f,'foot':round(y+n*j),'high':e,'thick':o}]
     if LANDS[LAND].get('COUNTRY'): L=country(L)
     if keep: L.append(next(l for l in R['layers'] if l['name']=='front'))
     else: f=C.front(LAND,'summer',C.table()['lands'][LAND]); q=1440; f.crop((0,0,3840,q)).save(O+'front-bowl.webp',quality=92,method=4); L.append({'name':'front','share':1,'pieces':[{'f':'front-bowl.webp','at':[-325,-47],'size':[2332,round(q/C.K,3)],'share':1}]})
@@ -127,12 +175,14 @@ def country(L):   # a layer that has no end, the Plains way (the designer: "the 
             if c['row']>rows['sea'][0]+2 and (n==1 or under_(c)<.2): N_.append(c)
     print(len(S),'things are now',len(N_)); S=N_
     S.sort(key=lambda p:p['row']); print(len(S),'things stand on it, feet in water:',[(p['f'],round(p['at'][0]),p['row'],p['wet']) for p in S if p['wet']>.5]); [p.pop('wet') for p in S]
+    water=sharp_water(O) if LAND=='riverlands' else []
+    if LANDS[LAND].get('LILIES'): S=lilies(rows)
     extra=[]
     if 'SHORE' in LANDS[LAND]:
         e,py,bx,by,u0,u1=LANDS[LAND]['SHORE']; q=load('shore'); h,w=q.shape[:2]; v=np.clip((np.arange(h)/h-u0)/(u1-u0),0,1); q=q.copy(); q[...,3]=(q[...,3]*(v*v*(3-2*v))[:,None]).round().astype('uint8'); g_=q[int(h*.8):]; q=np.concatenate([q,g_[::-1],g_,g_[::-1],g_],0)   # its grass goes on down under the slope
         r=np.arange(rows['sea'][0],777,.5); edge=float(r[np.argmin([abs(P(0,v_-47,see.share(rows,v_))[1]-py) for v_ in r])]); sx=bx*1672/w; sy=by*1672/w; X=836-w*sx/2; Y=edge-47-e*h*sy; im=Image.fromarray(q,'RGBA'); im.save(O+'shore.webp',quality=92,method=4); im.transpose(Image.FLIP_LEFT_RIGHT).save(O+'shore-m.webp',quality=92,method=4)
         extra=[{'f':n_,'at':[round(X+d*w*sx,3),round(Y,3)],'size':[round(w*sx,3),round(len(q)*sy,3)]} for n_,d in(('shore.webp',0),('shore-m.webp',-1),('shore-m.webp',1))]; print('the shore: page rows',round(Y+47+u0*h*sy),round(edge),round(Y+47+len(q)*sy))
-    i=next(i for i,l in enumerate(L) if l.get('pieces') and l['pieces'][0]['f'].startswith(f'n-{k}')); L[i:i+1]=[{'name':'ground','rows':rows,'pieces':[{'f':'country.webp','at':[round(x,3),round(y,3)],'size':[round(W*jx,3),round(H*j,3)]},*extra]},{'name':'standing','pieces':S}]
+    i=next(i for i,l in enumerate(L) if l.get('pieces') and l['pieces'][0]['f'].startswith(f'n-{k}')); L[i:i+1]=[{'name':'ground','rows':rows,'pieces':[{'f':'country.webp','at':[round(x,3),round(y,3)],'size':[round(W*jx,3),round(H*j,3)]},*water,*extra]},{'name':'standing','pieces':S}]
     return L
 def wood(f):   # the two side pictures in place of the old tall trees, on the same ground: smaller, and a mirrored copy of the dense half fills the outer side
     o=np.asarray(f,np.float32).copy(); o[...,:3]*=o[...,3:]/255; w=o.shape[1]; n=round(1254*SMALL); line=1187
@@ -148,4 +198,9 @@ def wood(f):   # the two side pictures in place of the old tall trees, on the sa
     if LAND!='forest':   # what was left of an old tall tree beyond the seam, a crown without a foot (the designer: "a ghost palm tree on the left")
         for x0,x1 in((1144,1420),(w-1420,w-1144)): o[:1120,x0:x1]=0
     o[...,:3]/=np.maximum(o[...,3:]/255,1/255); return Image.fromarray(o.clip(0,255).round().astype('uint8'),'RGBA')
-if __name__=='__main__': use(sys.argv[1]); cut() if sys.argv[2:]==['cut'] else print(go(any(p['f']=='front-rest.webp' for l in json.load(open(O+'near.json'))['layers'] if l['name']=='front' for p in l['pieces'])))   # a front that join.py has made sharp stays
+if __name__=='__main__':
+    use(sys.argv[1])
+    if sys.argv[2:]==['cut']: cut()
+    else:
+        import moves; print(go(any(p['f']=='front-rest.webp' for l in json.load(open(O+'near.json'))['layers'] if l['name']=='front' for p in l['pieces'])))   # a front that join.py has made sharp stays
+        print(moves.go(sys.argv[1]+'-summer'))
