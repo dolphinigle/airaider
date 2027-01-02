@@ -1,6 +1,8 @@
 using Godot;
 using Misfits.Core;
+using Misfits.Epithets;
 using Misfits.Fort;
+using Misfits.Game.Goals;
 using Misfits.Game.Kit;
 using Misfits.Game.Kit.Layers;
 using Misfits.Game.Kit.Pieces;
@@ -14,12 +16,14 @@ namespace Misfits.Game.Asked;
 
 /// <summary>Where a popup leads beside the next one.</summary>
 /// <param name="Asks">What is known of a thing now.</param>
-internal sealed record TopicWays(Func<Topic, TopicView> Asks, Action<Id<Unit>> Person, Action<Key<Good>> Good, Action<Key<BuildingKind>> Inside, Action<Units.Standing> Spirits, Func<Key<Need>, (Key<BuildingKind> Building, Units.Standing Whose)> ServedBy, Func<Key<UpgradeKind>, UpgradeKind> Upgrade, Action<Goes> Go);
+internal sealed record TopicWays(Func<Topic, TopicView> Asks, Action<Id<Unit>> Person, Action<Key<Good>> Good, Action<Key<BuildingKind>> Inside, Action<Units.Standing> Spirits, Func<Key<Need>, (Key<BuildingKind> Building, Units.Standing Whose)> ServedBy, Func<Key<UpgradeKind>, UpgradeKind> Upgrade, Func<Key<Epithet>, Epithet> Epithet, Action<Goes> Go);
 
 /// <summary>The popup of anything that can be asked about (popups.md): its facts at the left, at the right who has it. What is pressed in it opens in its place.</summary>
 internal static partial class TopicPopups
 {
     private const int Wide = 1340, WideBuilding = 1748, Around = 168, Gap = 28, Faces = 5, FaceRows = 4, High = 62, Low = 56, ManyRows = 9;
+
+    private static readonly Key<BuildingKind> Embassy = new("embassy");
 
     public static ThingPopup Open(KitTools kit, OpenThings open, TopicWays ways, Topic topic) => new Asked(kit, open, ways).Open(topic);
 
@@ -43,7 +47,7 @@ internal static partial class TopicPopups
                 Picture = () => PictureOf(one, view),
                 Beside = one switch
                 {
-                    Topic.OfBuilding or Topic.OfNeed or Topic.OfUpgrade or Topic.OfFoeMod or Topic.OfBattleItem => null,
+                    Topic.OfBuilding or Topic.OfNeed or Topic.OfUpgrade or Topic.OfFoeMod or Topic.OfBattleItem or Topic.OfFaction or Topic.OfCondition => null,
                     Topic.OfRelic => () => new StarRow(view.Star!.Value) { CustomMinimumSize = new(180, 34), SizeFlagsVertical = Control.SizeFlags.ShrinkCenter, IsCentred = true },
                     _ => () => HowMany(kit, view.Have ?? view.Who.Count, view.Have is null ? "things/in-the-company" : "things/in-the-inventory"),
                 },
@@ -52,6 +56,7 @@ internal static partial class TopicPopups
                 {
                     Topic.OfBuilding of when view.Tier is not null => (Line.Of("things/open-building", ("building", view.Name)), () => ways.Inside(of.Building)),
                     Topic.OfUpgrade when building is { } at && tier is not null => (Line.Of("things/to-the-building"), () => ways.Inside(at)),
+                    Topic.OfFaction when ways.Asks(new Topic.OfBuilding(Embassy)).Tier is not null => (Line.Of("things/open-building", ("building", ways.Asks(new Topic.OfBuilding(Embassy)).Name)), () => ways.Inside(Embassy)),
                     Topic.OfRelic => (Line.Of("things/to-relics"), () => ways.Go(Goes.Relics)),
                     Topic.OfItem => (Line.Of("things/to-inventory"), () => ways.Go(Goes.Inventory)),
                     Topic.OfNeed of => ways.ServedBy(of.Need).Whose is var served && served == Units.Standing.Merc ? (Line.Of("things/to-morale"), () => ways.Spirits(served)) : (Line.Of("things/to-terror"), () => ways.Spirits(served)),
@@ -62,6 +67,7 @@ internal static partial class TopicPopups
 
         private Control PictureOf(Topic one, TopicView view) => one switch
         {
+            Topic.OfEpithet of => new FramedSign(kit, AchievementSigns.Of(ways.Epithet(of.Epithet)), isGrey: false),
             Topic.OfRelic relic => new PictureBox(kit, "relics/" + relic.Thing),
             // A toggle looks like the good it uses, as on its building's page.
             Topic.OfUpgrade of when ways.Upgrade(of.Upgrade).Good is { } good => new FramedSign(kit, "goods/" + good, isGrey: false),

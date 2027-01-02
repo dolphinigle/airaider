@@ -40,8 +40,9 @@ internal sealed partial class BattleTrial(BattleStage stage, Timeline time, Figh
 
     public override void _Process(double delta)
     {
-        time.Pass(delta);
-        stage.Pass(delta);
-        shown.Pass(delta);
+        double on = delta * shown.Rate;
+        time.Pass(on);
+        stage.Pass(on);
+        shown.Pass(on);
     }
 }

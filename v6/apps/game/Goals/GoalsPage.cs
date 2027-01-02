@@ -38,13 +38,13 @@ internal sealed partial class GoalsPage : Control, IOpenPage
     private readonly PageTitle? _second;
     private GoalsView? _shown;
 
-    /// <param name="leads">To where a step is done.</param>
+    /// <param name="acts">What can be done from a goal.</param>
     /// <param name="opens">A goal's card.</param>
     /// <param name="has">All the points the player has, from every game.</param>
     /// <param name="kept">The achievements are there from the first that was earned, in any game.</param>
-    public GoalsPage(KitTools kit, Playing playing, Func<int> has, AchievementsKept kept, Action<GoalWay> leads, Action<Key<Goal>> opens, Action<AchievementView> opensAchievement, Action<Goes> goes, Action closes)
+    public GoalsPage(KitTools kit, Playing playing, Func<int> has, AchievementsKept kept, GoalActions acts, Action<Key<Goal>> opens, Action<AchievementView> opensAchievement, Action<Goes> goes, Action closes)
     {
-        (_kit, _playing, _has, _opens, _kept, _acts) = (kit, playing, has, opens, kept, new(leads, command => playing.Does(command)));
+        (_kit, _playing, _has, _opens, _kept, _acts) = (kit, playing, has, opens, kept, acts);
         _bar = new(kit, goes);
         _points = new(kit, "", TextSize.Title, 50);
         _none = new(kit, Line.Of("goals/no-others"), TextSize.Strong) { Ink = Colours.Faint, Wraps = true };

@@ -125,6 +125,7 @@ internal sealed partial class OpenGame : Node
         _title = new(kit, new(Load, NewCompany, () => _boxes.OpenLoad(isInGame: false), _options.Open, () => GetTree().Quit())) { Visible = false };
         foreach (Control page in new Control[] { _page, _title }) ground.AddChild(page);
         _page.GoalPressed += OpenGoal;
+        _page.BuildOpened += ShowHowToBuild;
         open.EscapeOnGround += Escape;
     }
 
@@ -155,7 +156,7 @@ internal sealed partial class OpenGame : Node
         GreetWhoIsBack(game.Reading);
         if (game.Moment == _seen)
         {
-            TellOfGoals(game, delta);
+            SpeakUp(game, delta);
             return;
         }
         _seen = game.Moment;
@@ -164,6 +165,7 @@ internal sealed partial class OpenGame : Node
         _fault = game.SaveFault;
         _coming = game.Ask(Foreseeing.ThisWeek, default).Last;
         FortPageView view = _view = game.Reading.FortPageView(_coming);
+        NoteMenus(game, view);
         _page.Show(view);
         _pages.RemoveAll(page => !IsInstanceValid(page) || !page.IsInsideTree());
         foreach (IOpenPage page in _pages.Cast<IOpenPage>().ToList()) page.Show(view, _coming);
@@ -188,6 +190,7 @@ internal sealed partial class OpenGame : Node
         _game?.Dispose();
         (_game, _view, _hasCome, _kit.Book.Game) = (null, null, false, null);
         _ofGoals.Clear();
+        (_newMenus, _isAsked) = ([], false);
     }
 
     /// <summary>For tests: which week it is.</summary>
@@ -257,6 +260,7 @@ internal sealed partial class OpenGame : Node
 
     private void Hear(Shout shout)
     {
+        _playback.Shouted = shout;
         if (_game?.Reading.Unit(shout.By).Voice is { } voice && shout.Line.Expression is { } clip) _sounds?.Say(voice.Name, clip.Name, cutsIn: true);
     }
 

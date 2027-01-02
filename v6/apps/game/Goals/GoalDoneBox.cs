@@ -16,7 +16,7 @@ namespace Misfits.Game.Goals;
 /// </summary>
 internal sealed partial class GoalDoneBox : Control
 {
-    private const float Wide = 1560, High = 940, Left = 340, Room = 880, Seal = 126, LootGap = 22, PeopleHigh = 384, CardHigh = 76;
+    private const float Wide = 1560, High = 940, Left = 340, Room = 880, StepsWide = 1120, StepsTop = 494, StepsHigh = 60, Seal = 126, LootGap = 22, PeopleHigh = 384, OpensHigh = 126;
     private const double Step = .05;
     private static readonly Vector2 Card = new(138, 172);
     private readonly KitTools _kit;
@@ -26,22 +26,25 @@ internal sealed partial class GoalDoneBox : Control
     private GoalDoneBox(KitTools kit, GoalDoneView done, Action<Key<Goal>> views, WordButton goesOn)
     {
         _kit = kit;
-        (CustomMinimumSize, ClipContents) = (new(Wide, High), true);
-        Lie(_swaying = new Swaying(PeopleHigh), new(0, 0, Wide, High));
+        ClipContents = true;
+        DoneSteps steps = new(kit, done.Goal.Steps, StepsWide);
+        Control opens = Opens(done, views);
+        // The sample has two rows of steps and one of new goals; whatever a goal has more or less of makes the whole as much higher or lower.
+        float more = Math.Max(0, steps.Size.Y - StepsHigh), high = High + more + opens.Size.Y - OpensHigh;
+        CustomMinimumSize = new(Wide, high);
+        Lie(_swaying = new Swaying(PeopleHigh), new(0, 0, Wide, high));
         WaxSeal seal = new();
         Lie(seal, new((Wide - Seal) / 2, 268, Seal, Seal));
         Words says = Middle(Line.Of("goals/done"), TextSize.Heading, Colours.Stamp), name = Middle(done.Goal.Name, TextSize.Key, Colours.Ink);
         Lie(says, new(Left, 394, Room, 34));
         Lie(name, new(Left - 120, 424, Room + 240, 66));
-        DoneSteps steps = new(kit, done.Goal.Steps, Room);
-        Lie(steps, new(Left, 494, Room, steps.Size.Y));
+        Lie(steps, new((Wide - StepsWide) / 2, StepsTop, StepsWide, steps.Size.Y));
         LootCard[] loot = [.. GoalGains.Of(done.Goal).Select(gain => new LootCard(kit, gain, Card))];
         float from = (Wide - loot.Length * (Card.X + LootGap) + LootGap) / 2;
-        foreach ((int at, LootCard card) in loot.Index()) Lie(card, new(new(from + at * (Card.X + LootGap), 560), Card));
-        Control opens = Opens(done, views);
-        Lie(opens, new(0, 738, Wide, 112));
+        foreach ((int at, LootCard card) in loot.Index()) Lie(card, new(new(from + at * (Card.X + LootGap), 560 + more), Card));
+        Lie(opens, new(0, 738 + more, Wide, opens.Size.Y));
         Vector2 size = goesOn.GetCombinedMinimumSize().Max(new Vector2(280, 52));
-        Lie(goesOn, new((Wide - size.X) / 2, High - size.Y - 24, size.X, size.Y));
+        Lie(goesOn, new((Wide - size.X) / 2, high - size.Y - 24, size.X, size.Y));
         Plays(seal, [says, name], steps, loot, opens, goesOn);
     }
 
@@ -118,10 +121,14 @@ internal sealed partial class GoalDoneBox : Control
         Words heading = Middle(Line.Of("goals/opens"), TextSize.Strong, Colours.Ink);
         (heading.Position, heading.Size) = (new(Left, 0), new(Room, 32));
         all.AddChild(heading);
-        const float Gap = 12;
-        float most = Math.Min(400, (Room + 2 * 60 + Gap) / done.Opens.Count - Gap), from = (Wide - done.Opens.Count * (most + Gap) + Gap) / 2;
+        // Three stand between the cheering people; four in two rows, each lower.
+        const float Gap = 12, Most = 940;
+        int many = done.Opens.Count, across = many <= 3 ? many : 2;
+        Vector2 card = new(Math.Min(400, (Most + Gap) / across - Gap), many <= 3 ? 76 : 54);
+        float from = (Wide - across * (card.X + Gap) + Gap) / 2;
         foreach ((int at, GoalView goal) in done.Opens.AsEnumerable().Index())
-            all.AddChild(new NewGoal(_kit, goal, () => views(goal.Key), new(most, CardHigh)) { Position = new(from + at * (most + Gap), 36) });
+            all.AddChild(new NewGoal(_kit, goal, () => views(goal.Key), card) { Position = new(from + at % across * (card.X + Gap), 36 + at / across * (card.Y + 8)) });
+        all.Size = new(Wide, 36 + (many + across - 1) / across * (card.Y + 8) + 6);
         return all;
     }
 
@@ -134,15 +141,15 @@ internal sealed partial class GoalDoneBox : Control
     /// <summary>A goal that is open now: its woodcut, its name, and the way to its card.</summary>
     private sealed partial class NewGoal : Control
     {
-        private const float In = 7, PictureWide = 76;
+        private const float In = 7;
 
         public NewGoal(KitTools kit, GoalView goal, Action views, Vector2 size)
         {
             (MouseFilter, Size) = (MouseFilterEnum.Ignore, size);
             WordButton view = new(kit, Line.Of("goals/view"), views, Deed.Main, ButtonSize.Small);
             Vector2 button = view.GetCombinedMinimumSize();
-            float left = In + PictureWide + 8, right = size.X - In - 5 - button.X;
-            Put(GoalHead.WoodcutOf(kit, goal.Key), new(In, In, PictureWide, size.Y - 2 * In));
+            float picture = (size.Y - 2 * In) * 1.22f, left = In + picture + 8, right = size.X - In - 5 - button.X;
+            Put(GoalHead.WoodcutOf(kit, goal.Key), new(In, In, picture, size.Y - 2 * In));
             Put(new Words(kit, goal.Name, TextSize.Plain, Weight.Heavy) { Wraps = true, GivesWay = true }, new(left, In, right - left - 8, size.Y - 2 * In));
             Put(view, new(new(right, (size.Y - button.Y) / 2), button));
         }

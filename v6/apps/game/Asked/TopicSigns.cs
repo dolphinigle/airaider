@@ -1,4 +1,5 @@
 using Misfits.Core;
+using Misfits.Game.Kit.Layers;
 using Misfits.Game.Kit.Pieces;
 using Misfits.Game.People;
 using Misfits.Game.People.Relics;
@@ -34,6 +35,8 @@ internal static class TopicSigns
         Topic.OfChange change => FightSigns.Of(change.Mod),
         Topic.OfFoeMod mod => FightSigns.Of(mod.Mod),
         Topic.OfBattleItem item => "battle-items/" + item.Item,
+        Topic.OfFaction faction => "faction-marks/" + faction.Faction,
+        Topic.OfCondition condition => Signs.Of(condition.Condition),
         _ => throw new ArgumentOutOfRangeException(nameof(thing), thing, "It has no sign."),
     };
 
@@ -62,6 +65,8 @@ internal static class TopicSigns
         FactSign.Liked => "bonds/friends",
         FactSign.People => Signs.Is + "merc",
         FactSign.Prestige => Signs.Numbers + "prestige",
+        FactSign.Favour => "paper-and-events/favour",
+        FactSign.Quest => "quest-and-route/target",
         _ => throw new ArgumentOutOfRangeException(nameof(sign), sign, "It has no sign."),
     };
 
@@ -77,6 +82,9 @@ internal static class TopicSigns
         Topic.OfRelic or Topic.OfItem => CarvingOf.Popup("item"),
         Topic.OfDamage or Topic.OfMove or Topic.OfChange => CarvingOf.Popup("fighting"),
         Topic.OfEnemyType or Topic.OfFoeMod => CarvingOf.Popup("enemy"),
+        Topic.OfFaction => CarvingOf.Popup("faction"),
+        Topic.OfCondition => CarvingOf.Popup("omen"),
+        Topic.OfEpithet => new("carvings/dialogs/criers", (int)Mood.Everyday, 3),
         _ => CarvingOf.Building(building!.Value.ToString(), tier),
     };
 }

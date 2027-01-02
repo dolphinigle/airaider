@@ -91,7 +91,9 @@ public static class FortPageShown
 
     private static readonly Derived<TheGame, Seq<MenuView>> Menus = new("menus of the fort", (reading, _) =>
     [
-        new(Goes.Build), new(Goes.Goods), Quests(reading), new(Goes.People), new(Goes.Goals), new(Goes.Newspaper),
+        new(Goes.Build), new(Goes.Goods), Quests(reading), new(Goes.People), new(Goes.Goals),
+        // It tells of the week before (D-1103 point 4570).
+        new(Goes.Newspaper, 0, reading.Week() > 1 ? null : Line.Of("fort-page/opens/newspaper")),
         new(Goes.Captives, 0, reading.Captives().Count > 0 || reading.Standing(Prison) is not null ? null : Line.Of("fort-page/opens/captives")),
         new(Goes.Teaching, 0, reading.Able<Teaches>().Count > 0 ? null : Line.Of("fort-page/opens/teaching")),
         Fortune(reading),

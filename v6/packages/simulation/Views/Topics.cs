@@ -1,8 +1,11 @@
 using Misfits.Core;
+using Misfits.Epithets;
+using Misfits.Factions;
 using Misfits.Fight;
 using Misfits.Fort;
 using Misfits.Items;
 using Misfits.Needs;
+using Misfits.Quests;
 using Misfits.Relations;
 using Misfits.Relics;
 using Misfits.Stock;
@@ -37,10 +40,14 @@ public abstract record Topic
     public sealed record OfChange(Key<Mod> Mod) : Topic;
     public sealed record OfFoeMod(Key<FoeMod> Mod) : Topic;
     public sealed record OfBattleItem(Key<BattleItem> Item) : Topic;
+    public sealed record OfFaction(Key<Faction> Faction) : Topic;
+    /// <summary>What lies on the quests for some weeks: "Blood Moon".</summary>
+    public sealed record OfCondition(Key<QuestCondition> Condition) : Topic;
+    public sealed record OfEpithet(Key<Epithet> Epithet) : Topic;
 }
 
 /// <summary>What a fact is about, where it isn't a thing of its own.</summary>
-public enum FactSign { Work, Effectiveness, Tiles, Morale, Terror, Wage, Gold, Damage, Cooldown, Crit, Hp, Love, BreakUp, Child, Liked, Weeks, People, Prestige }
+public enum FactSign { Work, Effectiveness, Tiles, Morale, Terror, Wage, Gold, Damage, Cooldown, Crit, Hp, Love, BreakUp, Child, Liked, Weeks, People, Prestige, Favour, Quest }
 
 public enum Feel { Good, Bad, Plain }
 
@@ -122,6 +129,9 @@ public static class TopicsShown
         Topic.OfChange change => FightTopics.OfChange(reading, change),
         Topic.OfFoeMod mod => FightTopics.OfFoeMod(reading, mod),
         Topic.OfBattleItem item => FightTopics.OfItem(reading, item),
+        Topic.OfFaction faction => WorldTopics.OfFaction(reading, faction),
+        Topic.OfCondition condition => WorldTopics.OfCondition(reading, condition),
+        Topic.OfEpithet epithet => WorldTopics.OfEpithet(reading, epithet),
         _ => throw new ArgumentOutOfRangeException(nameof(thing), thing, "It has no popup."),
     };
 

@@ -97,7 +97,7 @@ public sealed class QuestShowTests
     public void EveryWordIsHeardOnce()
     {
         (QuestShow show, TestGame game, _) = Watched();
-        Spoken[] heard = [.. show.Answers, .. show.Stops.SelectMany(stop => stop.Before.Concat(stop.After)), .. show.Home.Says];
+        Spoken[] heard = [.. show.Answers, .. show.Opinions, .. show.Stops.SelectMany(stop => stop.Before.Concat(stop.After)), .. show.Home.Says];
         Assert.Equal(game.Now.TalkNow().Lines.Order(Comparer<Spoken>.Create((one, other) => string.CompareOrdinal($"{one}", $"{other}"))), heard.Order(Comparer<Spoken>.Create((one, other) => string.CompareOrdinal($"{one}", $"{other}"))));
     }
 
@@ -110,6 +110,18 @@ public sealed class QuestShowTests
         Assert.All(hurt, stop => Assert.All(stop.Wounds, wound => Assert.Contains(show.Squad, goer => goer.Unit == wound.Unit)));
         Assert.False(show.Home.IsWon);
         Assert.Equal(facts.OfType<XpGained>().Where(one => one.From == Teacher.Quest).Select(one => one.Unit).Distinct().Order(), show.Home.Learned.Select(one => one.Unit).Order());
+    }
+
+    [Fact]
+    public void AQuestBeginsWithWhatTwoOfThemThinkOfIt()
+    {
+        QuestShow show = Watched().Show;
+        Assert.Equal(show.Squad.Select(goer => goer.Unit).Order(), show.Opinions.Select(line => line.Remark.By).Order());
+        Spoken[] begins = [.. show.Begins(null)];
+        Assert.Equal(2, begins.DistinctBy(line => line.Remark.By).Count());
+        // Whoever shouted as they were sent leaves it to the others.
+        Assert.DoesNotContain(show.Begins(begins[0].Remark.By), line => line.Remark.By == begins[0].Remark.By);
+        Assert.Single((show with { Squad = [show.Squad[0]], Opinions = [begins[0]] }).Begins(begins[0].Remark.By));
     }
 
     [Fact]

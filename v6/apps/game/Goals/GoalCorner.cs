@@ -9,8 +9,8 @@ using Type = Misfits.Game.Kit.Type;
 namespace Misfits.Game.Goals;
 
 /// <summary>
-/// The player's goals over the painted fort (points 3069 to 3082, 3713): a row of seals, and under it what is to be done now for the one that was pressed, in white
-/// letters without a box. Pressed again, it hides that; under the pointer a seal shows all its steps.
+/// The player's goals over the painted fort (points 3069 to 3082, 4569): a row of seals, and under it what is to be done now for one of them, in white letters
+/// without a box. A press on a seal opens its goal's card, and its step is the one that stays; under the pointer a seal shows all its steps.
 /// </summary>
 internal sealed partial class GoalCorner : Control
 {
@@ -43,7 +43,7 @@ internal sealed partial class GoalCorner : Control
         Seq<GoalView> before = _goals;
         _goals = goals;
         NoteDone(before);
-        // A goal that has just come is the one to look at; else it stays at what the player chose, also if they chose none.
+        // A goal that has just come is the one to look at; else it stays at what the player chose.
         if (goals.FirstOrDefault(goal => before.All(old => old.Key != goal.Key)) is { } isNew) _chosen = before.Count == 0 ? goals[0].Key : isNew.Key;
         else if (_chosen is { } chosen && goals.All(goal => goal.Key != chosen)) _chosen = goals.Count > 0 ? goals[0].Key : null;
         _under = null;
@@ -85,9 +85,10 @@ internal sealed partial class GoalCorner : Control
 
     private void Choose(Key<Goal> goal)
     {
-        _chosen = _chosen == goal ? null : goal;
-        foreach (Seal seal in _seals) seal.IsChosen = seal.Goal == _chosen;
+        _chosen = goal;
+        foreach (Seal seal in _seals) seal.IsChosen = seal.Goal == goal;
         LayWords();
+        _opens(goal);
     }
 
     private void Look(Key<Goal>? goal)

@@ -25,11 +25,9 @@ internal sealed record PaperTools(Func<Reading?> Game, PaperWords Words, PeopleW
     public string Company => Game()?.CompanyName() ?? "";
 }
 
-/// <summary>The newspaper, this week's or an old one. It is printed when its words are found, unfurls, and then one of those in it is heard.</summary>
+/// <summary>The newspaper, this week's or an old one. It is printed when its words are found, is put on the table and opened, and then one of those in it is heard.</summary>
 internal sealed partial class NewspaperPage : Control, IOpenPage
 {
-    private const double Unfurls = .42;
-    private const float Folded = .04f;
     private readonly KitTools _kit;
     private readonly OpenThings _open;
     private readonly PaperTools _tools;
@@ -37,6 +35,7 @@ internal sealed partial class NewspaperPage : Control, IOpenPage
     private readonly int? _week;
     private NewspaperView? _view;
     private PaperTexts? _texts;
+    private readonly Unfolding _table = new();
     private PaperSheet? _sheet;
     private Task<PaperTexts>? _coming;
 
@@ -44,11 +43,15 @@ internal sealed partial class NewspaperPage : Control, IOpenPage
     public NewspaperPage(KitTools kit, OpenThings open, PaperTools tools, Action closes, int? week = null)
     {
         (_kit, _open, _tools, _closes, _week) = (kit, open, tools, closes, week);
+        AddChild(_table);
         Resized += Print;
     }
 
     /// <summary>With the first of the small news open. Only the gallery asks for it.</summary>
     internal bool OpensNews { get; init; }
+
+    /// <summary>After so many seconds of its opening it stands still. Only the gallery asks for it.</summary>
+    internal double? StandsAt { get; init; }
 
     public void Show(FortPageView fort, Forecast? coming)
     {
@@ -69,8 +72,7 @@ internal sealed partial class NewspaperPage : Control, IOpenPage
         _texts = come.GetAwaiter().GetResult();
         Print();
         if (!isFirst || _sheet is null) return;
-        _sheet.Scale = new(1, Folded);
-        CreateTween().SetTrans(Tween.TransitionType.Cubic).SetEase(Tween.EaseType.Out).TweenProperty(_sheet, "scale", Vector2.One, Unfurls);
+        _table.Begin(StandsAt);
         if (OpensNews && _texts.News.Any(words => words is not null)) OpenNews(_texts.News.ToList().FindIndex(words => words is not null));
         else Speak();
     }
@@ -88,7 +90,8 @@ internal sealed partial class NewspaperPage : Control, IOpenPage
         _sheet?.QueueFree();
         bool isNow = _week is null || _week == _tools.Game()?.Week();
         _sheet = new(_kit, _view, _texts, _tools.Company, isNow, new(_closes, _tools.ToQuest, OpenNews, _tools.ToYear, _tools.ToLetter), Size);
-        AddChild(_sheet);
+        _table.Size = Size;
+        _table.AddChild(_sheet);
     }
 
     private void OpenNews(int number)

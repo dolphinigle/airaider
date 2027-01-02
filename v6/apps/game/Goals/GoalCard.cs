@@ -40,7 +40,7 @@ internal sealed partial class GoalCard : Control
     public static GoalCard Open(KitTools kit, GoalView goal, GoalActions acts, Line listIsFull, float wide) => new(kit, goal, acts, FlagOf(kit, goal, acts, listIsFull, Vector2.Zero), when: null, wide);
 
     /// <param name="when">None: nobody remembers.</param>
-    public static GoalCard Done(KitTools kit, GoalView goal, Line? when, float wide) => new(kit, goal, new(_ => { }, _ => { }), new WaxSeal { Size = new(Seal, Seal) }, when, wide);
+    public static GoalCard Done(KitTools kit, GoalView goal, Line? when, float wide) => new(kit, goal, new(_ => { }, _ => { }, () => { }), new WaxSeal { Size = new(Seal, Seal) }, when, wide);
 
     /// <summary>Red while the goal is on the list.</summary>
     public static SmallButton FlagOf(KitTools kit, GoalView goal, GoalActions acts, Line listIsFull, Vector2 at) =>

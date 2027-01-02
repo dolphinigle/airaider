@@ -14,10 +14,11 @@ internal sealed class Pace
 
     /// <summary>How far the time goes on.</summary>
     /// <param name="seconds">Since the last picture.</param>
-    public double Of(double seconds, Timeline time)
+    /// <param name="rate">How fast the scene itself goes.</param>
+    public double Of(double seconds, Timeline time, double rate = 1)
     {
         if (IsPaused) return 0;
-        double on = seconds * Speed;
+        double on = seconds * Speed * rate;
         return IsAuto || time.StepEnds is not { } ends ? on : Math.Clamp(ends - time.Now, 0, on);
     }
 }

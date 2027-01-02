@@ -22,8 +22,8 @@ internal sealed partial class OpenGame
     private GoalBox? _goal;
     private double _stood;
 
-    /// <summary>Whether their boxes open by themselves. Only a trial turns it off.</summary>
-    internal bool TellsOfGoals { get; set; } = true;
+    /// <summary>Whether anything opens by itself over the fort. Only a trial turns it off.</summary>
+    internal bool SpeaksUp { get; set; } = true;
 
     private void Note(Seq<Fact> facts)
     {
@@ -31,12 +31,17 @@ internal sealed partial class OpenGame
     }
 
     /// <summary>One after the other, and only once the player is back on the fort: nothing interrupts what they do elsewhere.</summary>
-    private void TellOfGoals(GameSession game, double delta)
+    private void SpeakUp(GameSession game, double delta)
     {
-        _stood = TellsOfGoals && _ofGoals.Count > 0 && _open.IsGroundOnTop && _page.IsAtRest ? _stood + delta : 0;
+        _stood = SpeaksUp && (_ofGoals.Count > 0 || _newMenus.Length > 0) && _open.IsGroundOnTop && !_open.IsPointing && _page.IsAtRest ? _stood + delta : 0;
         if (_stood < Breath) return;
         _stood = 0;
-        switch (_ofGoals.Dequeue())
+        if (!_ofGoals.TryDequeue(out Fact? ofGoal))
+        {
+            ShowNewMenus(game);
+            return;
+        }
+        switch (ofGoal)
         {
             case GoalDone done: GoalDoneBox.Open(_kit, _open, game.Reading.GoalDoneView(done.Goal), OpenGoal); break;
             case GoalOpened { Goal: var goal } when !game.Reading.IsDone(goal): OpenGoal(goal); break;
@@ -45,7 +50,7 @@ internal sealed partial class OpenGame
 
     private AchievementsKept Achieved => new(_profile);
 
-    private GoalActions Acts => new(Lead, command => Do(command));
+    private GoalActions Acts => new(Lead, command => Do(command), ShowTheWay);
 
     /// <summary>All that the player has for a person they make themselves, from every game.</summary>
     private int PointsForYourself() => _game is { } game ? game.Reading.Budget(Kept.Of(game.Reading, _profile.All.Select(entry => entry.What), last: null)) : 0;

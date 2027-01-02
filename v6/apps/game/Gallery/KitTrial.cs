@@ -37,7 +37,7 @@ internal sealed partial class KitTrial(Node on, KitTools kit, OpenThings open, s
     private async Task All()
     {
         string[] only = OS.GetCmdlineUserArgs();
-        Func<Task>[] parts = [Buttons, Lists, Tooltips, SavingAndLoading, Options, PopupGoesBack, Start, AGame, AYoungFort, GoingBack, Goals, Journal, Fortune, Market, Embassy, MailRoom, SomebodyComesBack, ANewTier, Fame, Vacation, AQuest, AChosenQuest];
+        Func<Task>[] parts = [Buttons, Lists, Tooltips, SavingAndLoading, Options, PopupGoesBack, Start, AGame, TheFirstMinute, AYoungFort, GoingBack, Goals, Journal, Fortune, Market, Embassy, MailRoom, SomebodyComesBack, ANewTier, Fame, Vacation, AQuest, AChosenQuest];
         // Behind --try the parts that are wanted, or all of them.
         foreach (Func<Task> part in parts.Where(part => !parts.Any(one => only.Contains(one.Method.Name)) || only.Contains(part.Method.Name)))
         {
@@ -150,7 +150,7 @@ internal sealed partial class KitTrial(Node on, KitTools kit, OpenThings open, s
         if (_sounds is null) on.AddChild(_sounds = new(_media));
         opened.Sounds(_sounds, _media);
         // What opens by itself would lie over what is tried; the goals have their own part.
-        opened.TellsOfGoals = false;
+        opened.SpeaksUp = false;
         opened.GoOn();
         await Settle();
         return (under, opened);

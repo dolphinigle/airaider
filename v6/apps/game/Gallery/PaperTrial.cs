@@ -17,7 +17,7 @@ using Misfits.Views;
 namespace Misfits.Game.Gallery;
 
 /// <summary>
-/// The newspaper of the company "papers" (tools/saves): <c>--kit=paper</c> of its newest week, <c>paper:30</c> of that week, <c>paper:stars-4</c> of the
+/// The newspaper of the company "papers" (tools/saves): <c>--kit=paper</c> of its newest week, <c>paper:30</c> of that week, <c>paper:opening-30</c> .30 seconds after it began to open, <c>paper:stars-4</c> of the
 /// last week with an event of so many stars, <c>paper:none</c> of one without any, <c>paper:news</c> of one with small news, <c>paper:year</c> and <c>paper:year-must</c> of a year's first, <c>paper:two</c> of one with two, and <c>paper:…:news</c> with the first
 /// of its small news open. <c>paper:chronicle:40</c>: last year's own page, scrolled down by 40 in a hundred.
 /// <c>paper:cellar</c>: the old papers of the running year, <c>paper:cellar:1</c> of that one; <c>paper:calendar</c> the same way, and <c>paper:calendar::second-year</c> of another company.
@@ -25,7 +25,7 @@ namespace Misfits.Game.Gallery;
 /// </summary>
 internal static class PaperTrial
 {
-    private const string Stars = "stars-", Chronicle = "chronicle", Cellar = "cellar", Year = "calendar";
+    private const string Stars = "stars-", Opening = "opening-", Chronicle = "chronicle", Cellar = "cellar", Year = "calendar";
 
     public static void Open(KitTools kit, OpenThings open, string view)
     {
@@ -48,7 +48,8 @@ internal static class PaperTrial
             else Show(new CalendarPage(kit, tools, _ => { }, open.CloseTop) { StartsAt = year });
             return;
         }
-        NewspaperPage page = new(kit, open, tools, open.CloseTop, which.Length == 0 ? null : WeekOf(game, which)) { OpensNews = parts.Length > 2 };
+        bool isOpening = which.StartsWith(Opening, StringComparison.Ordinal);
+        NewspaperPage page = new(kit, open, tools, open.CloseTop, which.Length == 0 || isOpening ? null : WeekOf(game, which)) { OpensNews = parts.Length > 2, StandsAt = isOpening ? int.Parse(which[Opening.Length..], CultureInfo.InvariantCulture) / 100.0 : null };
         Show(page);
 
         void Show<TPage>(TPage page) where TPage : Godot.Control, IOpenPage

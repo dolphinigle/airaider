@@ -35,6 +35,8 @@
 - **Size and place:** about three quarters of a quest banner (plate 610 wide on a page 1600 wide), its middle about 255 from the top; the plain notes stay at the lower right.
 - **Two lines:** the name large, the deed small: "Once Upon a Time" over "Anna struck down the Dragon".
 - **One plate and one set of figures for each kind:** an achievement an oak board of honour with a bronze rim and medals, a golden cup lifted behind it by partying people, fireworks, flying stars.
+- **A new recruit (accepted, 4638):** a moss green tavern board with a rope rim, shields and bundles; the recruit in the middle, larger than the two who cheer, before the contract with its red seal; beer mugs, flags, oak leaves; tavern tune, stamp, clinking mugs.
+- **A new captive (accepted, 4638):** a riveted iron board with cell windows; a cage falls down with the captive in it (the captive's own people and gender), shackles and keys swing beside it, chain links fly; thump, chains, keys, lock. **Nobody celebrates here** ("new captive shouldnt have celebrating merc").
 - **The celebrating people of every happy toast are drawn by lot from Quest Complete's pool** (`assets/v6/quest-ui/party`, 18 kinds of body by 45 skills and styles; the designer asked for exactly this after 4631). *Claude's:* whoever it is about stands beside the middle, then the company's own people, then anybody.
 - **Time:** an achievement stays 5.6 s, fading together from 5.05 s (4631: "should stay longer though for achievement"); something always moves while it stands. Other toasts 3.4 s, as the quest's.
 - **Every toast has a sound, clearly heard** (4631: "definitely need sound effect"). An achievement: a bell as the plate opens, a short horn, a cheering crowd, fireworks with each burst.

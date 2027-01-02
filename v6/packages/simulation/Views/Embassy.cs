@@ -94,7 +94,7 @@ public static class EmbassyShown
 
     private static OtherEnvoy Other(Reading reading, DismissEnvoy dismiss) => new(dismiss, reading.CostOf(dismiss).Pays.Single().HowMuch, reading.Refuse(dismiss)?.Why);
 
-    private static StepBrings Brings(Reading reading, FavourStep step) => step == reading.Steps()[^1] ? StepBrings.Building : step.Gift is not null ? StepBrings.Gift : step.PeopleTake > Share.None ? StepBrings.Somebody : StepBrings.Quests;
+    internal static StepBrings Brings(Reading reading, FavourStep step) => step == reading.Steps()[^1] ? StepBrings.Building : step.Gift is not null ? StepBrings.Gift : step.PeopleTake > Share.None ? StepBrings.Somebody : StepBrings.Quests;
 
     private static BetweenView Between(Reading reading, Relation relation) => new(relation.Kind, reading.NameOf(relation.Kind), Named(reading, relation.A), Named(reading, relation.B), relation.LastWeek!.Value - reading.Week() + 1);
 

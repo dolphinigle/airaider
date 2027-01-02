@@ -7,7 +7,7 @@ using Type = Misfits.Game.Kit.Type;
 
 namespace Misfits.Game.Fort.Page;
 
-/// <summary>The menus down the left edge: an icon each, whose word slides out under the pointer. A locked one says what opens it.</summary>
+/// <summary>The open menus down the left edge: an icon each, whose word slides out under the pointer.</summary>
 public sealed partial class SideMenu(KitTools kit, Action<Goes> goes) : Screen<Shown<MenuView>>
 {
     public const float Wide = 78;
@@ -24,6 +24,10 @@ public sealed partial class SideMenu(KitTools kit, Action<Goes> goes) : Screen<S
     }
 
     private const float Largest = 58, Gap = 6;
+
+    /// <summary>Where it lies on the whole screen. None: it isn't open yet.</summary>
+    internal Rect2? At(Goes to) => GetChildren().OfType<MenuPlate>().FirstOrDefault(plate => plate.To == to && !plate.IsQueuedForDeletion()) is { } plate
+        ? new(plate.GlobalPosition, new(plate.Side, plate.Side)) : null;
 
     public override void _Ready()
     {
@@ -55,7 +59,6 @@ internal sealed partial class MenuPlate : Pressable
 {
     private readonly MenuView _menu;
     private readonly Icon _icon;
-    private readonly Icon? _lock;
     private readonly string _word;
 
     public MenuPlate(KitTools kit, MenuView menu, Action goes) : base(kit, goes)
@@ -63,12 +66,6 @@ internal sealed partial class MenuPlate : Pressable
         (_menu, _word) = (menu, kit.Book.Say(NameOf(menu.To)));
         AddChild(_icon = new(kit, IconOf(menu.To), null));
         if (menu.Warns is var (what, why)) Tip = new(what, why);
-        if (menu.Opens is not { } opens) return;
-        WhyNot = [opens];
-        Tip = new(NameOf(menu.To));
-        _icon.IsGrey = true;
-        _icon.Modulate = Colors.White with { A = .7f };
-        AddChild(_lock = new(kit, "states-of-things-and-buildings/locked", null));
     }
 
     public Goes To => _menu.To;
@@ -83,8 +80,6 @@ internal sealed partial class MenuPlate : Pressable
             field = value;
             Size = new(value, value);
             (_icon.Position, _icon.Size) = (new(5, 5), new(value - 10, value - 10));
-            // The padlock hangs at the corner.
-            if (_lock is not null) (_lock.Position, _lock.CustomMinimumSize, _lock.Size) = (new(value * .54f, value * .52f), Vector2.Zero, new(value * .5f, value * .5f));
             Changed();
         }
     }
@@ -99,7 +94,7 @@ internal sealed partial class MenuPlate : Pressable
 
     public override void _Draw()
     {
-        bool isOut = IsOpen && _menu.Opens is null;
+        bool isOut = IsOpen;
         float word = isOut ? Words.WidthOf(_word, TextSize.Plain, Weight.Bold) + 22 : 0;
         Rect2 plate = new(0, 0, Side + word, Side);
         Plates.Draw(this, plate, isLit: isOut || IsLit);

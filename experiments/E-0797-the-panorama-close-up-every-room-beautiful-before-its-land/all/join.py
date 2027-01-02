@@ -24,6 +24,7 @@ EVEN={(l,s) for l in('desert','tundra') for s in Y4}   # and these move by Plain
 NEARER={('taiga',s):(530,30) for s in('summer','autumn','winter','spring')}   # the loose trees before this row stand so many rows nearer, so lower (the designer: "a bit lowered on second layer")
 BIG={('mountains',s,n):v for s in Y4 for n,v in(('far',(2.17,836,0)),('middle',(1.557,836,0)))}   # so many times larger about this point, then lie(). The Mountains: the Gate shows huge peaks over the valley, and a low share keeps more of the valley in view the higher one goes (the designer: "if you go up it should show more of the second layer")
 DROP={('savanna',s):lambda p:p['row']<376 and abs(p['at'][0]-737)<4 for s in Y4}   # one little bush that stood behind the farthest rocks and looked out over them (the designer); the cliffs stay
+OWN={('marsh','spring'),('marsh','autumn')}   # their standing things are the summer's sheets painted again in the season (reseason.py): they keep the colours they were given
 class Job:
     def __init__(s,l,season):
         s.l,s.s=l,season; s.D=f'{DATA}{l}-{season}/'; s.v=C.table()['lands'][l]; s.F=s.v['seasons'][season]; s.J=json.load(open(s.D+'pieces.json')); s.notes=[]; s.glow=l=='volcanic'; os.makedirs(s.D+'out',exist_ok=True); [os.remove(f) for f in glob.glob(s.D+'out/*')]
@@ -34,7 +35,11 @@ class Job:
         if not s.has(n): return q,qa
         c,al=split(pic(f'{s.D}raw/pics/{n}'))
         if (getattr(s,'l',''),n[0]) in(('riverlands','f'),('riverlands','m'),('jungle','f'),('jungle','m')): import bowl; c=bowl.unpink(c,al,90 if s.l=='jungle' else 16)   # the background's pink that hung in the leaves
-        return np.clip(c+np.clip(low(q,qa)-low(c,al),-.12,.12),0,1),al
+        d=.12
+        if n[0]=='w' and (s.l,s.s) in OWN: return c,al
+        if n[0]=='f' and s.s=='winter':   # bare trees: no loose flakes in the air, and no darker than they were drawn (the old ones were black)
+            R,k=label(al>.25); z=np.bincount(R.ravel()); edge=set(np.concatenate([R[0],R[-1],R[:,0],R[:,-1]])); al=al*~np.isin(R,[g for g in range(1,k+1) if z[g]<2500 and g not in edge]); al=np.where((al<=.25)&(G((R>0).astype(np.float32),2)<.05),0,al).astype(np.float32); d=.03 if s.l=='marsh' else d
+        return np.clip(c+np.clip(low(q,qa)-low(c,al),-d,.12),0,1),al
     def save(s,a,n): Image.fromarray((np.clip(a,0,1)*255).round().astype('uint8'),'RGBA').save(f'{s.D}out/{n}.webp',quality=90,method=4,exact=False); return n+'.webp'
     def block(s,ps,w,h,pos,after=None,name='',tile=2048):   # ps laid at pos(p) in a canvas of w x h, faded where they overlap, in tiles
         P=[(p,*[round(t) for t in pos(p)]) for p in ps]; xs=sorted({x for _,x,_ in P}); ys=sorted({y for *_,y in P}); out=[]
@@ -128,7 +133,7 @@ class Job:
         ps=s.of('f')
         if ps:
             y0=min(p['y'] for p in ps); h=round((-1232+768-y0)*S)
-            def after(o,x,y): o=rim.soft(o); o[...,3]*=fade(o,x); return o
+            def after(o,x,y): o=rim.soft(o,bare=s.s=='winter'); o[...,3]*=fade(o,x); return o
             out+=[{'f':n,'at':[X(x0+x/S),Y(y0+y/S)],'size':[tw/S/U,th/S/U],'share':1} for n,x,y,tw,th in s.block(ps,w,h,lambda p:((p['x']-x0)*S,(p['y']-y0)*S),after,'beside')]
         def after(o,x,y): v=np.arange(H); o[...,3]*=fade(o,x)*np.minimum(ss(v/(90*S)),ss((H-1-v)/(80*S)))[:,None]; return s.tone(o,x0+(x+np.arange(o.shape[1]))/S,-560+v/S)
         out+=[{'f':n,'at':[X(x0+x/S),Y(-560)],'size':[tw/S/U,th/S/U],'share':1} for n,x,y,tw,th in s.block(s.of('m'),w,H,lambda p:((p['x']-x0)*S,0),after,'ground-near')]; return out
