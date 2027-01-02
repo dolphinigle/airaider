@@ -1852,8 +1852,8 @@
   "about": "A huge old sailing ship with torn sails and seaweed on its decks, tied up in a foggy, dead harbour.",
   "kind": "coast",
   "concept": "A huge old ship with torn sails in a dead harbour.",
-  "artConcept": "A huge old sailing ship with torn grey sails, seaweed hanging from its sides; a broken mast with a ragged sail; a rotten jetty post with old rope and seaweed; a long low bank of pale fog. What moves: the huge old sailing ship with torn grey sails moves slowly along.",
-  "moves": "The huge old sailing ship with torn grey sails moves slowly along",
+  "artConcept": "A huge old sailing ship with a dark blue black hull and torn pale green sails that glow, seaweed hanging from its sides; a broken mast with a ragged sail; a rotten jetty post with old rope and seaweed; a long low bank of pale fog. What moves: the huge old sailing ship with a dark blue black hull and torn pale green sails that glow moves slowly along.",
+  "moves": "The huge old sailing ship with a dark blue black hull and torn pale green sails that glow moves slowly along",
   "movement": {
    "kind": "ride",
    "where": "big",
@@ -1864,7 +1864,7 @@
    ]
   },
   "pieces": {
-   "big": "a huge old sailing ship with torn grey sails, seaweed hanging from its sides",
+   "big": "a huge old sailing ship with a dark blue black hull and torn pale green sails that glow, seaweed hanging from its sides",
    "tall": "a broken mast with a ragged sail",
    "mid": "a rotten jetty post with old rope and seaweed",
    "low": "a long low bank of pale fog"
