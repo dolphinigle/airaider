@@ -6,7 +6,6 @@ namespace Misfits.Game.Kit.Pieces;
 public sealed partial class LevelSlider : Control
 {
     private const float High = 42, Track = 20, Knob = 38, Digits = 62;
-    private const int Step = 5;
     private readonly int _least, _most, _grain;
     private readonly Action<int> _moved;
     private readonly Words _says;
@@ -28,6 +27,12 @@ public sealed partial class LevelSlider : Control
 
     public int Now { get; private set; }
 
+    /// <summary>How far an arrow key goes.</summary>
+    public int Step { get; init; } = 5;
+
+    /// <summary>It tells where it is only when it is let go: what it moves is too large to come along.</summary>
+    public bool TellsWhenLetGo { get; init; }
+
     /// <summary>It was set elsewhere.</summary>
     public void Show(int now)
     {
@@ -45,6 +50,7 @@ public sealed partial class LevelSlider : Control
         {
             _isHeld = button.Pressed;
             if (_isHeld) MoveTo(button.Position.X);
+            else if (TellsWhenLetGo) _moved(Now);
             AcceptEvent();
         }
         else if (happened is InputEventMouseMotion motion && _isHeld) MoveTo(motion.Position.X);
@@ -73,6 +79,6 @@ public sealed partial class LevelSlider : Control
         to = Math.Clamp(to, _least, _most);
         if (to == Now) return;
         Show(to);
-        _moved(to);
+        if (!_isHeld || !TellsWhenLetGo) _moved(to);
     }
 }
