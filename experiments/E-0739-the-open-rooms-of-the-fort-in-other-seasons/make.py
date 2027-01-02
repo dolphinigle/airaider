@@ -5,7 +5,17 @@ ROWS = [[x.strip() for x in l.split('|')] for l in (H/'rows.txt').read_text().sp
 OPEN = 'The flat magenta, #FF00FF, stands for the outdoors and is cut out later: it stays one flat, even magenta, and where leaves are gone it shows between the branches. No snowflakes or leaves are in the air.'
 PORT = 'The sky stays a clear daytime sky, with nothing falling from it.'
 PEOPLE = 'tournament-grounds-t1 tournament-grounds-t4 colosseum-t4 salon-t4 tavern-t3'.split()   # painted with guests in them
-def prompt(room, season, change): return f'''Edit the attached picture, a place in a 2D side-view fantasy game. Paint the very same place in {season}.
+SHUT = 'market-'   # the closed Market (point 4798): its usual picture with most lamps out
+def prompt(room, season, change):
+  if room.startswith(SHUT): return f'''Edit the attached picture, a market hall in a 2D side-view fantasy game. Paint the very same place when the market is closed for the season.
+
+What is different: {change}
+
+What stays: the walls, pillars, floor, stalls and furniture keep their place, size and shape, the front of the floor stays empty, and the picture has the same framing and the same size, 1774 × 887 pixels, filled edge to edge. The light is a cool, quiet blue with a warm round of light at each lamp that burns; the whole room is still easy to see. It is an indoor hall, clean and dry: bare floor, bare counters, no snow or ice. {'The flat magenta, #FF00FF, stands for the outdoors and is cut out later: it stays one flat, even magenta.' if room == 'market-t4' else ''} Nobody is in it.
+
+Style: Richly detailed Japanese mobile RPG anime art. Smooth digital colouring, sharp controlled linework, hard-edged cel shadows and glossy highlights. No text, letters or numbers.
+'''
+  return f'''Edit the attached picture, a place in a 2D side-view fantasy game. Paint the very same place in {season}.
 
 What {season} changes: {change}
 

@@ -18,7 +18,7 @@ def cut(name):   # (flecks that hang loose in the sky go too) bare twigs and whi
 for i in sys.argv[1:] or [p.stem for p in sorted((H/'raw/pics').glob('*.png'))]:
     room, season = i.rsplit('-', 1); im = Image.open(H/f'raw/pics/{i}.png').convert('RGB'); size = im.size; im = im.resize((1774, 887), Image.LANCZOS); old = Image.open(FINAL/f'{room}.png').convert('RGB')
     print(i, size, 'moved', shift(old, im), end=' ')
-    if room.startswith('port'): im.save(H/f'raw/cut/{i}.webp', quality=95); im.save(H/f'raw/look/{i}.webp', quality=92); print(); continue
+    if room.startswith('port') or room.startswith('market') and room != 'market-t4': im.save(H/f'raw/cut/{i}.webp', quality=95); im.save(H/f'raw/look/{i}.webp', quality=92); print(); continue
     im.save(P.RAW/f'pics/rooms/{i}.png'); P.GLASSLESS = (i,); c, see, left = cut(i) if season in ('spring', 'winter') else P.cut(i); c.save(H/f'raw/cut/{i}.webp', quality=95, alpha_quality=100, exact=True)
     was = np.asarray(Image.open(f'/mnt/work/airaider/assets/v6/fort/rooms/{room}.webp').convert('RGBA'))[..., 3]; print(f'open {see:.1%}, usual {(was < 128).mean():.1%}, magenta left {left:.2%}')
     L = Image.new('RGBA', (1774, 887), (188, 214, 232, 255)); g = Image.open(LAND/f'{season}-ground.webp').convert('RGBA'); k = 1774/g.width; g = g.resize((1774, round(g.height*k))); L.alpha_composite(g, (0, 0)) if g.height >= 887 else L.alpha_composite(g, (0, 887-g.height)); L.alpha_composite(c); L.convert('RGB').save(H/f'raw/look/{i}.webp', quality=92)
