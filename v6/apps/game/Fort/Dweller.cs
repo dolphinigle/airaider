@@ -127,6 +127,7 @@ internal sealed partial class Dweller : Node2D
     {
         // Where they stand and what they do are told one after the other.
         if (_centimetre <= 0 || _mover.Now.Pose is not { } pose) return;
+        bool isFirst = _pose is null;
         _pose = PoseOf(pose);
         float each = _pose.PerCentimetre / _centimetre;
         Vector2 size = _pose.Box.Size;
@@ -142,6 +143,8 @@ internal sealed partial class Dweller : Node2D
         _look.SetShaderParameter(Area, new Vector4(area.Position.X, area.Position.Y, area.Size.X, area.Size.Y));
         _bending.Show(_pose, _mover.Now);
         Fill();
+        // Where the camera looks may have been told before there was anything to see.
+        if (isFirst) See();
     }
 
     private void See()

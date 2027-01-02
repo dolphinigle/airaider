@@ -25,3 +25,7 @@ The pages of a new company are accepted as paintings. Text in the game has to be
 ## Verdict
 
 One edit of the accepted painting is enough for a page. To draw one again: remove its PNG, run `draw.sh`, convert, and check the blank places against the page's code.
+
+## Since then
+
+- **2 January 2027: the title was mended** (six people had wrong arms): `v6/start/title.webp` in the assets repo is folder 4's. To draw from it again, take `raw/pics/title-mended.png` of E-0798, not `title.png` of this folder.
