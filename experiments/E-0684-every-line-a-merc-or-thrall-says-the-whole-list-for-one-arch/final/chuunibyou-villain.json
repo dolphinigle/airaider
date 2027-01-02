@@ -4218,6 +4218,1350 @@
 "The mice are my spies now. Nobody chase them.",
 "I miss my first lair. It was under the stairs."
 ]
+},
+"check/alchemy/likely": {
+"man": [
+"Kukuku. One pinch of doom, then stir to the left.",
+"This powder smells of thunder. Perfect for wicked work.",
+"Soon you'll bubble at my command!",
+"I label all my poisons. I have a cat, you know.",
+"Three grains of midnight, ground finely. I bought a special spoon."
+],
+"woman": [
+"Mwahaha! Bubble, my darkness, bubble! Not over the rim, please.",
+"Has everyone got a hankie? Fumes of doom are coming.",
+"I practised this mixture all winter, cackle included.",
+"It should turn purple. I do hope it's purple.",
+"Fear my flask, fools!"
+]
+},
+"check/alchemy/risky": {
+"man": [
+"The forbidden mixture! I forbade it myself, after last time.",
+"If it turns green, run. I mean it, minions, run.",
+"Dark powers, please don't let this bottle crack.",
+"Should a curse smell of eggs this early?",
+"I only ever learnt the evil smoke part."
+],
+"woman": [
+"Kukuku... I've forgotten which powder is the wicked one.",
+"Further back, minions. If this explodes, I'd never forgive myself.",
+"It's doom in a bottle, and possibly ours. Sorry.",
+"Can someone read me the warning again, slowly?",
+"Kukuku... the cork is trembling. No, that's me."
+]
+},
+"check/alchemy/worked": {
+"man": [
+"It fizzed exactly as I foretold!",
+"Kneel before my powders! Or just clap. Clapping's nice.",
+"Cork everything, minions. Some poor cat might lick it.",
+"Mwahaha! My grim little bottle did it! I could kiss it.",
+"So perish all lumps! I ground it finely, you see."
+],
+"woman": [
+"I wrote that recipe myself, by one black candle.",
+"It mixed! I mean... of course it mixed, fools.",
+"I'm keeping the empty bottle. My first perfect doom.",
+"Heh heh heh. It fizzed for me! It knows who's in charge.",
+"Even my bubbles are sinister! Did you hear them pop?"
+]
+},
+"check/alchemy/failed": {
+"man": [
+"Curses! I mixed it backwards. Is everybody breathing?",
+"That was meant to be a dark elixir. It's soup.",
+"The powder has betrayed me!",
+"Don't touch the drips. Please, I couldn't bear it.",
+"I shall punish this recipe. I'll cross it out."
+],
+"woman": [
+"My beautiful poison did nothing. I'd named it and everything.",
+"Tongues out, minions. I'm checking nobody's gone purple.",
+"Fools! Who measured this? Oh. I measured this.",
+"Too much powder. Darkness always makes me greedy.",
+"My grand poison just went flat. Like old cider."
+]
+},
+"check/animal-handling/likely": {
+"man": [
+"Kukuku. Soon you'll eat from my wicked hand.",
+"Blink at it slowly. My cat taught me that.",
+"I keep treats in my darkest pocket, for emergencies.",
+"I shall approach sideways, like a crab of the night.",
+"Kukuku. I know where the itchy spot is. There's always one."
+],
+"woman": [
+"Every empress of night needs a beast. Hello, you.",
+"Where do you like being scratched, O fearsome one?",
+"I'll do my evil laugh very, very softly.",
+"Bow, beast! Or sniff me first. Sniffing is polite.",
+"Heh heh. One crumb of cheese, and your soul is mine."
+]
+},
+"check/animal-handling/risky": {
+"man": [
+"My own cat barely obeys me, and we share a pillow.",
+"Beast, I am darkness itself! Please don't growl.",
+"Do I stare it down, or is that rude?",
+"Will it mind that I only speak cat?",
+"If it charges, minions, save yourselves. Then save me."
+],
+"woman": [
+"Kukuku... nice beast. Nice, nice beast. Oh dear.",
+"What if it hates my laugh? Horses always do.",
+"I've only got cat treats. Will it be insulted?",
+"Nobody hurt it, even if it bites me. Swear!",
+"I swore to command all beasts. I never asked one."
+]
+},
+"check/animal-handling/worked": {
+"man": [
+"Nobody tell my cat about this.",
+"Quick, somebody, do I seem scarier with a fearsome companion?",
+"It's tame, and I'm the one who's gone soft.",
+"I promise you a warm corner in my fortress, tamed one.",
+"My sinister whistle worked! I learnt it from a goatherd."
+],
+"woman": [
+"Quiet, minions. It's calm now, and I command it to stay calm.",
+"May it visit my dark throne? I'd share the cushion.",
+"I hummed it a lullaby of ruin. It liked the low notes.",
+"You may lean on me, fearsome one. I've got all evening.",
+"No harness, no chains. It may come and go from my empire."
+]
+},
+"check/animal-handling/failed": {
+"man": [
+"Curses! That works on my cat.",
+"Did I frighten it? Really frighten it? I didn't mean to.",
+"It won't come to me. I even crouched. Villains never crouch.",
+"It refused my biscuit and my empire. The biscuit hurts more.",
+"Stay wild, then, my untamed rival! I'm only slightly heartbroken."
+],
+"woman": [
+"Don't crowd it, minions. It's had enough of villains.",
+"I crept up like a villain. Animals don't like creeping.",
+"It won't be tamed by me. I'd already planned its little cape.",
+"Hmph! I didn't want to cuddle it anyway. I did, though.",
+"I did my softest voice, in public, and it still won't come."
+]
+},
+"check/artistry/likely": {
+"man": [
+"I know a ballad of doom. It has a nice chorus.",
+"Minions, hum the low part. Menacingly, please.",
+"I wrote this verse in total darkness. It's very good.",
+"Now, my tragic face. I practise it in the mirror.",
+"Dim the sun, somebody! My tragedy works best in gloom."
+],
+"woman": [
+"Weep at my song, fools! Only if you feel like it.",
+"In every play, I begged to be the villain.",
+"I'll sing the dark one. It's really a lullaby.",
+"When I bow, clap. It feeds my evil powers.",
+"This stage is mine!"
+]
+},
+"check/artistry/risky": {
+"man": [
+"I can only act one part, and it's evil.",
+"It's a dreadful dirge, and I wrote it. Forgive me.",
+"Mwaha... no. Mwahaha? Which one sounds better on stage?",
+"My ballad has forty verses of vengeance. I've learnt four.",
+"I've never sung my tragic verse without crying."
+],
+"woman": [
+"Kukuku... what's my first line? Somebody, what's my first line?",
+"Cough if I overact. I always overact.",
+"The last crowd giggled all through my death scene.",
+"Hear my song, fools! Could you maybe look away?",
+"I have to play somebody gentle. How do they stand?"
+]
+},
+"check/artistry/worked": {
+"man": [
+"Mwahaha! My song has conquered! Did the middle drag?",
+"That's what a proper villain's speech can do!",
+"I got through every verse. My minions never let me.",
+"Tonight I'll write another ballad. Darker, with more rhymes.",
+"I acted my wicked heart out. I need a sit down."
+],
+"woman": [
+"Did my performance chill you? You can borrow my blanket.",
+"Kukuku. They said I overact. They were fools.",
+"Bravo, me! And bravo, minions, for not giggling!",
+"I want to perform it all again, with thunder.",
+"One dark song, and no swords needed. I love that."
+]
+},
+"check/artistry/failed": {
+"man": [
+"I put my whole dark soul into that song.",
+"Was it the cackle? I can take the cackle out.",
+"The high note fled from me. Even notes fear me.",
+"I bowed, and nobody clapped. I'll bow again, just in case.",
+"My villain's lament didn't move it. It always moves me."
+],
+"woman": [
+"I had the wicked voice just right at breakfast.",
+"My darkest scene, and it fell flat. Was I awful?",
+"I shall never sing again! Until supper.",
+"I so wanted it to like my evil monologue.",
+"Somebody else can play the villain. No, wait. Me."
+]
+},
+"check/athletics/likely": {
+"man": [
+"Kukuku. You thought dark lords skipped their morning stretches?",
+"I once carried my own throne upstairs. Stand aside.",
+"One mighty heave, fools! Mind your toes.",
+"I feel wickedly springy today.",
+"Kukuku. I lift my book of curses daily. With both arms."
+],
+"woman": [
+"Mwahaha! Give me room for a wicked run at it!",
+"I climb up on roofs to brood. I'm well practised.",
+"Nobody expects a sorceress to have muscles. I like that.",
+"Tremble, for I have warmed up!",
+"Heh heh. I can swoop. Swooping is mostly in the knees."
+]
+},
+"check/athletics/risky": {
+"man": [
+"I've got dark powers, not strong arms. You know that.",
+"If I get stuck halfway, don't tell my enemies.",
+"Darkness, lend me better ankles.",
+"They always picked me last for races. The fools were right.",
+"My lifting muscles are still asleep. They keep villain's hours."
+],
+"woman": [
+"Behold my mighty... oh, I'm puffed already.",
+"I do my brooding sitting down. It's no training for this.",
+"Cheer for me, minions. Loudly. I'm scared of slipping.",
+"If I topple over, I want it to look tragic.",
+"Stand clear! I'm wicked, but I don't want to squash anybody."
+]
+},
+"check/athletics/worked": {
+"man": [
+"Mwahaha! These arms shall hold the world! Tomorrow, though.",
+"Did I grunt? Dark lords don't grunt.",
+"My legs are wobbling with pure dark power.",
+"Somebody bring me water. The darkness is sweating.",
+"Mwahaha! I'm puffing like a dragon, and I've won!"
+],
+"woman": [
+"Kukuku. I did all that and still had breath to cackle.",
+"They said a sorceress can't do heavy work. Fools!",
+"My wicked heart is thumping. Listen, it's really loud.",
+"Everybody stretch your backs now. Your empress has spoken.",
+"Was I quick as a shadow? Please say I was."
+]
+},
+"check/athletics/failed": {
+"man": [
+"Curses! Betrayed by my own feet.",
+"My dark strength ran out halfway. I'm so embarrassed.",
+"These feeble arms shall be punished! With exercise!",
+"Please forget the noise I made while straining.",
+"Tomorrow I train. Ten laps of darkness before breakfast."
+],
+"woman": [
+"I was so mighty when I pictured it. Curse these arms.",
+"Let me catch my breath, and then I'll curse it.",
+"Even my shadow is out of breath.",
+"My knees have resigned from my army.",
+"I swooped. It was more of a flop."
+]
+},
+"check/cooking/likely": {
+"man": [
+"Kukuku. A pinch of salt shall seal its fate.",
+"I bought a cauldron for curses. It makes lovely stew.",
+"Kneel before the smell of my gravy!",
+"There'll be seconds, too. I'm wicked, not mean.",
+"Kukuku. I'll brown the onions until they confess."
+],
+"woman": [
+"Mwahaha! Simmer for me, simmer!",
+"I'll taste it first. A tyrant must check the salt.",
+"No one resists my dark broth. It's the bay leaf.",
+"I hope it's hungry. I always cook for a whole army.",
+"I'm cooking this myself. My minions never season properly."
+]
+},
+"check/cooking/risky": {
+"man": [
+"Even my cat won't touch my cooking. Be warned.",
+"How much is a pinch? My cursed hand pinches too hard.",
+"Kukuku... what if I poison someone? I'd cry for a week.",
+"I can make gruel. Grim, loyal, lumpy gruel.",
+"I always forget the salt when I'm being sinister."
+],
+"woman": [
+"Is it supposed to stick to the pan, minions?",
+"I've never obeyed a recipe. I'm starting to regret that.",
+"Bad eggs frighten me. I can never tell.",
+"If it burns, say I wanted it black as night.",
+"The pot always boils over when I gloat. I'll try not to."
+]
+},
+"check/cooking/worked": {
+"man": [
+"Beg for my recipe, fools! I'll write it out neatly.",
+"I was so worried about the salt. Don't tell my minions.",
+"Next I'll conquer pastry. Pastry has mocked me long enough.",
+"Mwahaha! Crisp on top, soft underneath! Just like me!",
+"Bow before my crust, mortals! I crimped it with a fork!"
+],
+"woman": [
+"Kukuku. One whiff of my cooking settled it.",
+"Nothing burnt! Nothing! A dark empress could cry into her pot.",
+"I'll make you all my wicked sauce tonight. Extra for everyone.",
+"Tell the cook I want a bigger cauldron. Please.",
+"I whispered a curse over it. And added some thyme."
+]
+},
+"check/cooking/failed": {
+"man": [
+"Curses! I've burnt it. Nobody eat it to be kind.",
+"My dark feast came out grey. I wanted black.",
+"I wouldn't serve that in my own dungeon.",
+"It stuck to the pan like a vow of vengeance.",
+"My soup has no taste. I've cooked the void."
+],
+"woman": [
+"I wanted one person to beg me for seconds. Just one.",
+"Who's still hungry? Your empress can slice bread. Bread's safe.",
+"Forgive me, poor carrots. You deserved a better villain.",
+"Kukuku... no. I can't laugh. I wasted good butter.",
+"I seasoned it with vengeance. It needed parsley."
+]
+},
+"check/crafting/likely": {
+"man": [
+"Kukuku. I built my own throne. It hardly wobbles.",
+"Obey me, planks! I have a hammer!",
+"Mind your fingers, minions. The saw shows no mercy.",
+"I'll carve a tiny skull on it, to finish.",
+"Measure it, cackle, measure again. Then I cut."
+],
+"woman": [
+"Mwahaha! My toolbox of torment! It's mostly glue.",
+"I shall bind it in rope, with a tidy bow.",
+"I built my cat a tower of darkness. I'm ready.",
+"Pick up any nails I drop. Think of bare feet, minions.",
+"When I rule, there'll be no splinters. I sand everything."
+]
+},
+"check/crafting/risky": {
+"man": [
+"My last evil contraption was a shelf. It fell.",
+"Are these knots wicked, or just wrong?",
+"I drew the plans by one candle. I can't read them.",
+"Stand back, fools, my hammer slips! Please stand back.",
+"I need glue, darkness and a great deal of luck."
+],
+"woman": [
+"Kukuku... over, then under? I hate this knot.",
+"My throne has three legs. I was building four.",
+"If it creaks, minions, get away from it!",
+"I design lovely dungeons. I've never had to nail one together.",
+"Be gentle with me, hammer. I'm not really fearless."
+]
+},
+"check/crafting/worked": {
+"man": [
+"No nails left over. That's never happened to a throne of mine.",
+"My dark design works! I only drew it for fun.",
+"Admire my joints, fools! The wooden ones.",
+"Now I want to build a drawbridge. Can we have one?",
+"Kukuku. I put one extra peg in. I worry, you know."
+],
+"woman": [
+"Kukuku. My knots shall outlive the sun!",
+"I sanded the edges. Nobody gets a splinter from my evil.",
+"Is there any paint? I want it wickedly black.",
+"I've got sawdust up my nose and I feel all powerful.",
+"Listen to it. Not one creak! My craftsmanship is terrifying!"
+]
+},
+"check/crafting/failed": {
+"man": [
+"My creation has turned against its master!",
+"Curses! I should never have trusted that rope.",
+"Mind the nails, minions. I'll pick up every one.",
+"It looked so sinister in my drawing.",
+"I was going to carve my dark name on that joint."
+],
+"woman": [
+"Kukuku... it's meant to be crooked. No. No, it isn't.",
+"Fools, never let me measure by moonlight again.",
+"Give me the glue. No, hide the glue from me.",
+"Hands out, everyone. Your empress is checking for splinters.",
+"It leans like a haunted tower. I only like that in towers."
+]
+},
+"check/doctor/likely": {
+"man": [
+"I washed my hands twice. Even overlords must.",
+"Nobody perishes before I rule the world. Pass the gauze.",
+"Fear not my needle!",
+"Kukuku. I brew a fever tea that makes sickness itself beg.",
+"I wrap a bandage like an ancient tomb keeper. Very snugly."
+],
+"woman": [
+"Kukuku. You'll heal, and then you'll serve me. Or just rest.",
+"I sew my own banners of conquest. Stitches are easy.",
+"Death can't have this one. I've brought bandages.",
+"A warm blanket first, then medicine. The night commands it.",
+"Look away while I stitch. I'll do my thunder noises."
+]
+},
+"check/doctor/risky": {
+"man": [
+"Abyss, give me back my nerve. I've got to stitch.",
+"Which is the fever herb? I only studied the deadly ones.",
+"I threaten agony all day. What if my needle really hurts?",
+"Bandages I can do. This needs more than bandages.",
+"The bones in my lair are all painted on. This is different."
+],
+"woman": [
+"Somebody hold my hand while I hold the needle.",
+"Heal, I command you! Oh, I hope that's enough.",
+"I only wear bandages to seal my powers. This is real.",
+"I vowed to conquer death. I thought I'd have longer.",
+"Let me check the medicine again. I can't be the villain today."
+]
+},
+"check/doctor/worked": {
+"man": [
+"The fever kneels to me! Now, small sips of water.",
+"It'll get better! The terror of midnight is so relieved.",
+"Keep that bandage dry. Your overlord will check on it.",
+"My remedy triumphs! I want to cure something else.",
+"Take that, plague! Nobody dies in my story!"
+],
+"woman": [
+"Such neat stitches! I nearly signed them with a skull.",
+"Bwahaha! Healed! Oh, I'm going to cry.",
+"Rest now. I'll postpone my conquest until you're better.",
+"That medicine smelled foul, and it worked. My favourite kind.",
+"I want to heal the whole world, then rule it."
+]
+},
+"check/doctor/failed": {
+"man": [
+"My remedy failed. I don't feel like gloating today.",
+"The bandage slipped. I was so sure of my knot.",
+"Forgive my clumsy needle. I only play at being cruel.",
+"The fever laughed louder than I did. I hate it.",
+"My medicine failed you. This monster will sit up with you instead."
+],
+"woman": [
+"My healing hand is only good for menacing.",
+"I swore it would feel better. Villains should keep their oaths.",
+"I'd give half my future empire for the right medicine.",
+"Tonight I read up on fevers, not on conquest.",
+"Why won't it heal? I commanded it so nicely."
+]
+},
+"check/intimidation/likely": {
+"man": [
+"At last! I've practised this glare since I was twelve.",
+"Tremble! You may stop when I've finished.",
+"I'll loom a little. Say so when it's too much.",
+"Hear my name and despair! It's quite a long name.",
+"Nobody worry, this is only my frightening voice."
+],
+"woman": [
+"Behold, your nightmare has come! I'm lovely once you know me.",
+"Watch my eyebrow. When it goes up, empires fall.",
+"Heh heh heh. I've waited all day to menace something.",
+"I'll threaten it with a thousand years of night.",
+"Somebody hold a lantern under my chin. It does wonders."
+]
+},
+"check/intimidation/risky": {
+"man": [
+"Even pigeons ignore my terrible glare.",
+"What if I truly scare it? What if I don't?",
+"Fear me! Hm. It sounded bigger in my room.",
+"Look frightened, everyone. It might catch on.",
+"My scariest growl sounds like I need honey for my throat."
+],
+"woman": [
+"My brother says I menace like a kitten.",
+"It isn't going to laugh at my villain voice, is it?",
+"I've got one terrifying pose, and my knee hates it.",
+"Cower! Or, well, would you consider cowering?",
+"My menacing whisper is so quiet that nobody ever hears it."
+]
+},
+"check/intimidation/worked": {
+"man": [
+"It feared me! Something actually feared me!",
+"You may stop trembling now. I was only being terrible.",
+"My glare works! I must go home and thank my mirror.",
+"I threatened it with eternal night. It took me seriously!",
+"My knees shook the entire time I was threatening it."
+],
+"woman": [
+"Bwahaha! Behold true terror! I must write home about this.",
+"I've never felt so tall! Who else needs menacing?",
+"Did my snarl scare any of you? I'd hate that.",
+"Everyone at home laughed at my villain voice. It didn't.",
+"Mwahaha! Scream practice every morning, and at last it pays!"
+]
+},
+"check/intimidation/failed": {
+"man": [
+"My most horrible glare! I've got a headache from it.",
+"How can it not fear me? I even used the low voice.",
+"Somebody say I'm scary. Just quietly.",
+"I said tremble. It's quite a simple request.",
+"Kukuku... I loomed until my neck ached. It simply let me loom."
+],
+"woman": [
+"Do I seem too friendly when I loom?",
+"Ignore me, will you? I'll haunt your dreams! Gently!",
+"I hissed like a serpent, and it wasn't scared. My throat hurts.",
+"Tremble a little, can't you? Just to be polite?",
+"I'm too cuddly for terror. Don't you dare agree."
+]
+},
+"check/leadership/likely": {
+"man": [
+"Follow your overlord! Hold hands, should you feel nervous.",
+"On my signal, we conquer! The signal is a nod.",
+"Any questions? A good tyrant takes questions.",
+"Line up by menace! No, by height. No, wherever you're comfortable.",
+"Kukuku. A raised fist means march. A wave means I'm just waving."
+],
+"woman": [
+"I've planned to rule the world. I can manage this squad.",
+"March with me, and nobody gets left behind. That's my law.",
+"Hear my first decree! Slowest walkers go in front.",
+"Obey me just this once. I've really thought it through.",
+"Forward, my generals! You're all generals. I couldn't choose."
+]
+},
+"check/leadership/risky": {
+"man": [
+"I pictured commanding thousands. Why does one squad scare me?",
+"My grand strategy stops halfway. I'm hoping for an idea.",
+"Rise, my legion! Or stay put. I'm not sure yet.",
+"Stop me when my orders sound mad.",
+"I've only ever commanded my cat. Bear with me."
+],
+"woman": [
+"What does a conqueror say first? Forward? I'll say forward.",
+"Don't follow me into danger. That's my only order.",
+"I practised commanding with turnips. They never asked questions.",
+"What if you all obey me and it's a mistake?",
+"I've forgotten which sinister gesture means charge."
+]
+},
+"check/leadership/worked": {
+"man": [
+"Magnificent, my legion! You're all promoted to general!",
+"You followed every order. Your overlord is quite moved.",
+"Ha! My grand strategy! It even had a diagram.",
+"Kukuku. I pointed, and you went! I could point all day.",
+"Mwahaha! You moved like one great shadow! I got shivers!"
+],
+"woman": [
+"That's how I'll rule the world. Calmly, with everybody included.",
+"My first victory as commander! I want a statue. A small one.",
+"Mwahaha! An army that listens! I'm knitting you all banners.",
+"You followed me. I'll never call you expendable again.",
+"Heh heh heh. I shouted onward, and there was actual onward!"
+]
+},
+"check/leadership/failed": {
+"man": [
+"My strategy was rotten. Blame your overlord, not each other.",
+"Fall back, my legion! Is everybody here?",
+"A tyrant who can't lead one squad. I feel dreadful.",
+"I signalled the charge and the retreat together. That's on me.",
+"Depose me! I'd depose me after an order like that."
+],
+"woman": [
+"I commanded left. I meant right. I'm so sorry, my legion.",
+"Next time I'll ask for advice before I decree anything.",
+"Is anyone cross about my orders? Your tyrant can take it.",
+"Halt! Stop doing what I said! Your tyrant takes it all back!",
+"Burn my battle map! I had it upside down."
+]
+},
+"check/lore/likely": {
+"man": [
+"Ah, this legend! I always cheer for the villain in it.",
+"I know this from the forbidden library. I owe it two books.",
+"Ancient runes? I write my diary in those.",
+"I've read every prophecy, hoping it was about me.",
+"Kukuku. The old sagas warn about this. I took notes."
+],
+"woman": [
+"I know every fallen tyrant in history. Ask me anything.",
+"Heh heh. They called it useless, reading about demon kings.",
+"I learnt the old tongue to sound sinister. Now it's useful!",
+"Let me recite the prophecy. I do all the voices.",
+"Page forty of the forbidden book! I folded the corner. Sorry."
+]
+},
+"check/lore/risky": {
+"man": [
+"I made up half my ancient prophecies. Which half is this?",
+"Does that rune mean ruin or welcome? I mix them up.",
+"I never finished the forbidden book. It gave me nightmares.",
+"I learnt about the ancients from puppet shows, mostly.",
+"My forbidden scroll got wet. That legend's mostly a blot now."
+],
+"woman": [
+"I've been telling this legend wrong for years, I think.",
+"Ancient ones, forgive my pronunciation.",
+"What if I read it aloud and something wakes?",
+"Somebody check my history. I always let the tyrant win.",
+"I named my cat after this legend, and still I've forgotten it."
+]
+},
+"check/lore/worked": {
+"man": [
+"The prophecy was right! And I was right about the prophecy!",
+"Knowledge from the abyss! Well, from the library.",
+"I'd love to read you the rest of that legend.",
+"Kukuku. The ancient text said so, in very small letters.",
+"I quoted a dead tyrant, correctly! With the accent!"
+],
+"woman": [
+"I read the runes! Real ones, not ones I invented!",
+"Ha! The old tyrants left good notes.",
+"Who said I was too old for demon legends?",
+"Now you all know why I read past midnight.",
+"I shivered when the ancient words came out right. Did you?"
+]
+},
+"check/lore/failed": {
+"man": [
+"That was the wrong prophecy. Mine had more bats.",
+"I misread the rune. I was so sure it said glory.",
+"The overlord must return to the library in disgrace.",
+"I misquoted the ancients. I hope they don't haunt anyone.",
+"Nobody repeat those old words. I got them horribly wrong."
+],
+"woman": [
+"The legend never said that. I added that bit. Oh no.",
+"All that reading about ancient terrors, and I went blank.",
+"Test me on my demon kings tonight. I insist.",
+"I recited it so ominously. It was the wrong saga.",
+"Kukuku... that chapter had a tea stain. I guessed."
+]
+},
+"check/magic/likely": {
+"man": [
+"The seal on my right hand is breaking! As planned!",
+"Awaken, power of the abyss! Softly, there are people about.",
+"Stand behind me. My spells sparkle at the edges.",
+"I've waited my whole life to say this incantation.",
+"Stir, ancient sigils! I always chalk you very neatly."
+],
+"woman": [
+"By moon, by shadow, by my secret true name!",
+"Nobody interrupt. This incantation has a very good ending.",
+"I'll use a tenth of my power. I don't want accidents.",
+"Heh heh heh. My fingertips are fizzing.",
+"Rise, ancient magic! Mind everybody's hair."
+]
+},
+"check/magic/risky": {
+"man": [
+"This is a real spell. I've mostly done the pretend ones.",
+"What if the seal breaks and there's nothing behind it?",
+"Abyss, are you listening? I could really use some magic.",
+"My magic circles always come out like eggs.",
+"My grimoire says do not attempt. I've underlined it."
+],
+"woman": [
+"I've forgotten the true name of my own magic.",
+"My incantation is nine lines long. I know six.",
+"O spirits, come when you're free. I know it's sudden.",
+"My magic's always better at midnight. I wish it were midnight.",
+"This spell might summon something. Has anyone got a spare blanket?"
+]
+},
+"check/magic/worked": {
+"man": [
+"It was real! My hidden power was real!",
+"Did you see my spell? Say you saw my spell!",
+"Sleep again, terrible power. You did very well.",
+"I cast it, and everybody still has eyebrows!",
+"The abyss answered me. I should thank it somehow."
+],
+"woman": [
+"Bwahaha! Magic flows through me! Ooh, it tickles.",
+"Not a word of the incantation wrong. I'm trembling.",
+"Now I need a grander name for that spell.",
+"Is everyone still the right shape? Good. Behold my power!",
+"I want to show that spell to everyone who ever laughed."
+]
+},
+"check/magic/failed": {
+"man": [
+"My infinite power has gone. I think I used it up.",
+"I said the incantation perfectly. Why did it ignore me?",
+"The seal held. I wanted it to break, just this once.",
+"Check your fingers, everyone. My spell went astray.",
+"Abyss, where was my magic? We need to talk."
+],
+"woman": [
+"Not even a proper spark. I posed for that spell and everything.",
+"Did my magic go into one of you? Do you feel odd?",
+"The spirits didn't come. I hope they're not cross with me.",
+"I wanted a spell like thunder. That was a hiccup.",
+"Hush, my magic. We'll try again after a nap."
+]
+},
+"check/melee/likely": {
+"man": [
+"My secret strike has a name. I'll shout it first.",
+"Face me! I promise to stop the moment you yield.",
+"My fists have sworn an oath. Nothing below the belt.",
+"Stand clear, this punch needs a dramatic pause.",
+"Your nemesis approaches, guard up and knees bent!"
+],
+"woman": [
+"Heh heh heh. First the battle pose, then the battle.",
+"Yield now, and I won't have to hit you. I'd prefer that.",
+"I've fought a thousand shadows in my room. I'm ready.",
+"My left hook is famous in the underworld. Here it comes.",
+"Heh heh. I punch like a bat. Fast, and slightly sideways."
+]
+},
+"check/melee/risky": {
+"man": [
+"I've only fought my pillow, and that was close.",
+"No punches to the face, I beg you.",
+"My secret strike isn't finished. I only have the pose.",
+"Someone fetch the bandages before I swing.",
+"My fists are mostly for shaking at the sky."
+],
+"woman": [
+"My fist is shaking. It must be the sealed power.",
+"I wanted a rival. I never wanted bruises.",
+"What if my punch hurts? Hurts it, I mean.",
+"Have at you, then! Not too quickly!",
+"My guard drops when I make speeches. Don't let me talk."
+]
+},
+"check/melee/worked": {
+"man": [
+"My secret strike! It works outside my bedroom!",
+"Victory by fist! Now, does anyone need a bandage?",
+"Did my pose look good when I swung?",
+"Kukuku. I ducked, I struck, I apologised under my breath.",
+"My fist did that? This one? I must sit down."
+],
+"woman": [
+"Bwahaha! Nothing can withstand my mighty left hook!",
+"I hit it! Oh, I hit it. Is it all right?",
+"That's enough fighting. Your conqueror declares mercy.",
+"Another glorious battle for my memoirs. I'll leave out the squealing.",
+"Well fought, my nemesis! I was frightened of you, honestly."
+]
+},
+"check/melee/failed": {
+"man": [
+"I pulled my punch. I always pull my punch.",
+"I held the battle pose too long, didn't I?",
+"My dreaded uppercut has never felt so short.",
+"I yield! A villain knows when to lie down.",
+"It fought better than my bedpost ever did."
+],
+"woman": [
+"I shut my eyes when I swung. Some warlord I am.",
+"Don't avenge me. I don't want any more hitting.",
+"Ow, ow, ow. Villains in stories never mention the ow.",
+"My fighting spirit is still willing. The rest of me wants a cushion.",
+"I roared, I charged, I bounced off. Remember the roar."
+]
+},
+"check/mining/likely": {
+"man": [
+"My future lair needs digging. I'll practise here.",
+"Crumble before me, stone! Crumble neatly, for everyone's sake.",
+"Anyone with a cough, cover up. Your overlord is raising dust.",
+"I speak to the deep places. They mostly answer in gravel.",
+"Kukuku. I know each crack by its whisper. Pass the pick."
+],
+"woman": [
+"Rock has feared me since I got this shovel!",
+"Any worms down there, flee! I'm about to dig.",
+"Let me find the crack. A conqueror always starts there.",
+"Heh heh. I dig like a mole with a grudge.",
+"Tap, tap, listen. Stone always confesses to me."
+]
+},
+"check/mining/risky": {
+"man": [
+"What if my digging wakes something ancient and grumpy?",
+"The rock is sneering at me. I can sense it.",
+"Earth, I'm your overlord! Kindly don't fall on us.",
+"I tried digging a secret lair once. I hit water.",
+"Nobody stand near my digging. A rockfall would break my villainous heart."
+],
+"woman": [
+"I'd command it to split, but stone never listens to me.",
+"Where do I strike? The prophecy never mentioned quarrying.",
+"My shovel arm is weak. I conquer mostly by speeches.",
+"Kukuku... does rock always groan before you hit it?",
+"I vowed to rule the caves. I never learnt the digging."
+]
+},
+"check/mining/worked": {
+"man": [
+"The very stone bows to me! Careful, the edges are sharp.",
+"I cracked it! Let the underworld hear my pickaxe!",
+"Bring me more rock! I'm in a conquering mood.",
+"Kukuku. The mighty stone has become mighty gravel!",
+"Mwahaha! Stone, you lasted a thousand years, and then you met me!"
+],
+"woman": [
+"Now I'll dig us a secret lair. With bunks.",
+"Victory in the dust! Come here, let me check your eyes.",
+"I'm naming that pickaxe. Something with dread in it.",
+"Mwahaha! I've got pickaxe arms now! Beware my hugs!",
+"Kukuku. There's grit in my teacup and triumph in my shovel!"
+]
+},
+"check/mining/failed": {
+"man": [
+"The rock has defied me! It didn't even chip!",
+"My pickaxe got stuck. Would a loyal henchman help me pull?",
+"Is everyone clear of the rubble? Count yourselves for me.",
+"That stone has more willpower than I have. I salute it.",
+"Kukuku... my shovel failed, and my spirit's bent."
+],
+"woman": [
+"All that digging, and the underworld won't open.",
+"I roared at the stone. It needed a chisel.",
+"Mock me, rock! I'll return with a bigger hammer!",
+"Blisters from that shovel, and not one inch conquered.",
+"It crumbled the wrong way. I only like ruin in stories."
+]
+},
+"check/nature/likely": {
+"man": [
+"Deadly nightshade and I are old friends. We never touch.",
+"I grow thorns around my lair. I know my plants.",
+"Nobody lick anything green until your overlord has checked it.",
+"The forest whispers to me. Mostly about mushrooms.",
+"Kukuku. I know which mushrooms glow. I read by them."
+],
+"woman": [
+"Heh heh. This calls for somebody with a poison garden.",
+"I'll take one leaf only. Even tyrants think of the bees.",
+"Speak, soil! Your sovereign doesn't mind dirty fingers.",
+"Brambles adore me. I sing to mine and prune them gently.",
+"Heh heh. One sniff of the sap, and the forest confesses."
+]
+},
+"check/nature/risky": {
+"man": [
+"Is this the deadly leaf, or the one for tea?",
+"I only know plants with skull in the name.",
+"Great forest, I've bragged about you. Don't make me a liar.",
+"Should anyone start itching, blame your overlord's choice of leaves.",
+"My deadliest plant turned out to be mint."
+],
+"woman": [
+"An old witch showed me this root. Or its cousin.",
+"I swore to rule nature. It's never once answered.",
+"One wrong berry, and I'd be a murderer. A real one!",
+"It's the wrong season for my nightshade tricks.",
+"Kukuku... this isn't in my book of sinister plants."
+]
+},
+"check/nature/worked": {
+"man": [
+"The forest has chosen its tyrant! I'll be a gentle one.",
+"Thank you, little leaf. You served the night well.",
+"Mwahaha! That leaf was exactly as sinister as I hoped!",
+"I said mushroom, and mushroom it was! Fear my wisdom!",
+"I only took what I needed. The forest and I have a treaty."
+],
+"woman": [
+"My poison garden taught me that, and nobody was poisoned.",
+"Who called my toadstool collection a waste of shelves?",
+"That moss was perfect! I'll have it all over my castle.",
+"Spring itself is on my side! I did offer it a dukedom.",
+"Mwahaha! That root deserves a medal and a nice pot."
+]
+},
+"check/nature/failed": {
+"man": [
+"I thought it was deadly nightshade. It was a parsnip.",
+"Nobody taste that leaf! Your overlord was mistaken.",
+"I whispered to the roots, and they kept their secrets.",
+"I crushed the wrong leaves. Their ancestors will haunt me.",
+"Even the moss has turned its back on me."
+],
+"woman": [
+"Nature won't serve me today. I'll try bowing next time.",
+"I studied all the poisonous plants and ignored the useful ones.",
+"Beware my touch! That was the itchy sort of leaf.",
+"The brambles won. I'd like to recruit them.",
+"Thorns, I praised you in my poems! Is this my thanks?"
+]
+},
+"check/negotiation/likely": {
+"man": [
+"Heh heh. I have an offer, and it comes with biscuits.",
+"Let's draw up a sinister pact. I'll explain the small print.",
+"What does your heart desire? I ask all my future subjects.",
+"Kukuku. I'll ask for its soul, then settle for a discount.",
+"Let us haggle by moonlight! Or now. Now's fine."
+],
+"woman": [
+"Name your price! A future empress always pays her debts.",
+"I'll trade you a castle. I haven't got it yet, mind.",
+"Nobody has to sign in blood. Ink is nicer.",
+"My demands are terrible, but I'm open to suggestions.",
+"Let me bargain. I've haggled with demons, in my head."
+]
+},
+"check/negotiation/risky": {
+"man": [
+"I demand the world, then settle for almost nothing.",
+"What do I offer? Nobody ever takes the dukedom.",
+"My bargaining voice keeps turning into my begging voice.",
+"I'm about to give away too much. Stop me, henchmen.",
+"I pity whoever I bargain with. It ruins my ruthlessness."
+],
+"woman": [
+"Tyrants take things. I don't know how to ask a price.",
+"I can offer eternal night. Would anybody want that?",
+"My sinister pact has a hole in it. I just noticed.",
+"It'll see straight through my ruthless bargaining face.",
+"When I haggle, I swear by the abyss to leave. I never do."
+]
+},
+"check/negotiation/worked": {
+"man": [
+"The pact is sealed! Nobody had to bleed for it!",
+"I bargained like a devil! A devil with manners.",
+"Shake on it, my new ally! My hands are only slightly clammy.",
+"I put no backstabbing in the deal. I like to be clear.",
+"A bargain! Somebody bring sealing wax! I've got a skull stamp!"
+],
+"woman": [
+"Someday I'll rule the world by bargaining. It's so much quieter.",
+"Did I haggle too ruthlessly? I could give a little back.",
+"Mwahaha! I haggled without crying!",
+"The treaty holds! I'll draw a border of little skulls on it.",
+"Such a bargain! I could curl up on it like a dragon."
+]
+},
+"check/negotiation/failed": {
+"man": [
+"I got greedy with my demands. That's the tyrant in me.",
+"No pact. And I'd practised my signature, with the bats.",
+"Very well, refuse my terms! I'd still like to be neighbours.",
+"I bargained like a lamb. Where was my ruthless streak?",
+"Hmph! No bargain. I'd have thrown in a bat."
+],
+"woman": [
+"My offer was generous! There was a castle in it!",
+"No deal. A great sovereign is gracious about it. I'm trying.",
+"I never asked its price. I just made my conquest speech.",
+"Tear up the treaty! Actually, keep it. It's good paper.",
+"It rejected my treaty! I'd used the good ribbon."
+]
+},
+"check/ranged/likely": {
+"man": [
+"Death from afar! Well, a tap from afar.",
+"My cursed eye sees far. The other one does the aiming.",
+"Duck, mortals! Your overlord is taking aim.",
+"The wind answers to me. I'll still check it.",
+"I'll strike from the shadows, at a sensible distance."
+],
+"woman": [
+"One finger to the wind, and one to destiny.",
+"From this far, my throw is the very hand of fate!",
+"Out of my line, loyal subjects. I hate accidents.",
+"My targets at home all have heroes painted on them.",
+"I can snuff a candle from across a crypt. Watch this shot."
+]
+},
+"check/ranged/risky": {
+"man": [
+"My cursed eye is watering. That's awkward for aiming.",
+"I'm deadly at three paces. This is not three paces.",
+"Where will my shot land? Even prophets couldn't say.",
+"I'd sooner loom at it. Must I hit it from here?",
+"I swore vengeance on a scarecrow once. I never hit it."
+],
+"woman": [
+"I close one eye to aim. Is it the cursed one?",
+"Bats find their mark in the gloom. I don't.",
+"Everyone behind me! Further! I once hit my own lair.",
+"Kukuku... I see two targets now. I think I'm squinting.",
+"My shots swoop like bats. I never ask them to swoop."
+]
+},
+"check/ranged/worked": {
+"man": [
+"My cursed eye never misses! It hardly ever misses.",
+"Hit! And from here! Your overlord wants to pace it out.",
+"They'll whisper of that shot in the taverns. Start whispering.",
+"Was anybody standing behind it? No? Then I rejoice in that shot!",
+"Kukuku. From this distance! I'm a menace to the horizon!"
+],
+"woman": [
+"Bwahaha! You can't hide from my aim, not even over there!",
+"I struck from afar, like lightning! Like tidy lightning.",
+"Bullseye! Ahem. I mean, so perish all my targets.",
+"The wind carried my shot, as I ordered. Good wind.",
+"That shot deserved a tower. I must get a tower."
+]
+},
+"check/ranged/failed": {
+"man": [
+"I missed. My cursed eye has let the whole underworld down.",
+"It went over! Did it hit anybody? Somebody go and look!",
+"A warning shot! No... I was honestly aiming.",
+"Wind, you've ruined my shot. You're banished from my empire.",
+"Kukuku... who jogged my arm of destiny? Nobody? Then I simply missed."
+],
+"woman": [
+"Fate took my shot and put it somewhere else entirely.",
+"I was picturing my statue when I should've been aiming.",
+"It mocks me from over there. I couldn't even graze it.",
+"Bwaha... I gloated before it landed. Never gloat before it lands.",
+"That shot was meant to be my legend."
+]
+},
+"check/roguery/likely": {
+"man": [
+"I am a shadow! Now hush, or it'll hear a shadow.",
+"I'll lie to it beautifully. Then I'll feel guilty till supper.",
+"Sneaking into places is my birthright. I do wipe my feet.",
+"Avert your eyes, mortals! My sly fingers need privacy.",
+"Kukuku. I can pocket a secret without rustling."
+],
+"woman": [
+"I have a thousand disguises. I'm using the charming one.",
+"Heh heh. I sneak past my cat at breakfast. This is simple.",
+"One small, delicious lie, and victory is mine.",
+"Quiet as a crypt, now. Nobody sneeze while I sneak.",
+"Heh heh. I've packed a false moustache for exactly this."
+]
+},
+"check/roguery/risky": {
+"man": [
+"My lies come with a gloating grin. I can't stop the grin.",
+"Do thieves go to the dungeon here? A real dungeon?",
+"Shadows, hide me. More than that. More.",
+"Kukuku... do you think it heard that kukuku?",
+"These fingers were made for clawing at the sky, not picking locks."
+],
+"woman": [
+"I'm too magnificent for sneaking. Everybody always turns round.",
+"What if it believes my lie? I'd have to own up.",
+"My sly fingers are trembling like a frightened bat.",
+"I stole a bun once. I confessed before I'd eaten it.",
+"My innocent face seems guilty. My guilty face is worse."
+]
+},
+"check/roguery/worked": {
+"man": [
+"I slipped by like a ghost! A ghost with a thumping heart.",
+"Heh heh heh. What lock? I saw no lock.",
+"What a beautiful, treacherous lie! I'll be honest all week now.",
+"Mwaha... quietly. Mwaha. It didn't suspect a thing.",
+"These fingers could rob a dragon! I'd put it all back."
+],
+"woman": [
+"Did you notice me sneaking? No? Oh, this is glorious!",
+"My thieving fingers were smoke! Actual smoke!",
+"I cheated so elegantly. Should a tyrant leave an apology note?",
+"Heh heh heh. I was the fog! Did you see the fog?",
+"I sneaked so well that I frightened myself."
+]
+},
+"check/roguery/failed": {
+"man": [
+"I winked after the lie. Why do I always wink?",
+"Kukuku... I sneezed in the shadows. The shadows were dusty.",
+"I forgot to be sneaky. I was busy being mysterious.",
+"My lie had a hole in it, and I fell in.",
+"We're spotted! Run! No, walk! Act natural, my fellow shadows!"
+],
+"woman": [
+"I forgot which sinister name I was lying under.",
+"My own shadow gave me away while I sneaked. Traitor!",
+"Who gloats while picking a lock? I do, apparently.",
+"I told it my most treacherous lie, and I blushed.",
+"I whispered my secret plan out loud while sneaking. All of it."
+]
+},
+"check/smithing/likely": {
+"man": [
+"Hellfire, serve me! Somebody keep a bucket near.",
+"I want to forge a crown someday. This is good practice.",
+"I hear the metal crying out for my hammer of ruin.",
+"Kukuku. The anvil and I have a blood pact. Mostly sweat.",
+"Kukuku. I know the song of hot iron. It goes hiss."
+],
+"woman": [
+"I've filed spikes for my castle gates. This is gentler work.",
+"Glow for me, iron! Red as a blood moon!",
+"Cover your ears, loyal ones. My hammer makes a hellish din.",
+"Heh heh. I know where metal is weak. I never gloat.",
+"Mwahaha! Roar, bellows! Roar like my enemies will!"
+]
+},
+"check/smithing/risky": {
+"man": [
+"I tried to forge a sword of ruin. I got a spoon.",
+"Is the iron hot? This overlord refuses to touch it and see.",
+"Hammer of ruin, hit only the iron. Not your master.",
+"Kukuku... which end of the bellows does the roaring?",
+"I hammered out a helmet of terror once. It fits a cabbage."
+],
+"woman": [
+"I made a tin crown once. It bent when I bowed.",
+"I shout about hellfire. I've never bent metal in it.",
+"Even a sorceress can't unfile iron. I'm nervous.",
+"This iron has a stubborn soul. Mine's gone wobbly.",
+"Kukuku... the last thing I forged was meant to be round."
+]
+},
+"check/smithing/worked": {
+"man": [
+"Forged in hellfire! Careful, it's still warm.",
+"The iron screamed and obeyed! I've got goosebumps.",
+"Someone fetch me an anvil! I'm ready to make my crown!",
+"Mwahaha! Iron, my old foe, you bend beautifully!",
+"I could forge chains for the moon now! Long ones!"
+],
+"woman": [
+"Steel itself curtsied to me!",
+"I filed down the sharp bits. Nobody bleeds in my empire.",
+"Such beautiful metalwork! I'd hang it in my throne room.",
+"Do I smell of smoke and iron? Oh, good. So ominous!",
+"Mwahaha! The sparks flew like tiny bats!"
+]
+},
+"check/smithing/failed": {
+"man": [
+"My hellfire was lukewarm. That's why it wouldn't bend.",
+"Don't touch that metal! It's hotter than my hatred!",
+"The forge has rejected its heir. I'll be by the bucket.",
+"Kukuku... that iron was braver than I was.",
+"My anvil will hear of this. I'll break it gently."
+],
+"woman": [
+"I bent it the wrong way. This sorceress is going to sulk.",
+"No iron crown for me. I can't even manage this.",
+"What an awful clang! The whole underworld heard me fail.",
+"I filed off too much. I was being merciless. I'm sorry.",
+"I gloated too long, and the iron went cold on me."
+]
+},
+"check/spirit/likely": {
+"man": [
+"Arise, restless spirits! Wrap up, it's chilly out here.",
+"I talk to ghosts most nights. They're good listeners.",
+"Heaven and I are rivals, but it does answer my prayers.",
+"Close your eyes, mortals. The dead are shy.",
+"I'll offer the spirits my pudding tonight. They deserve it."
+],
+"woman": [
+"Mwahaha! Hear my prayer, you gloomy old gods!",
+"Let us chant! Low and horrible, but from the heart.",
+"I pray nightly for world conquest. And for all of you.",
+"I've saved my nicest candle for this prayer. It's bat shaped.",
+"Whoever listens to prayers up there, it's me again, the menace!"
+]
+},
+"check/spirit/risky": {
+"man": [
+"I've sworn to overthrow heaven. Now I need a favour.",
+"What if a real ghost comes? I'd scream.",
+"Spirits, forgive my evil laugh. It's only for show.",
+"My prayers keep turning into vows of vengeance.",
+"I held a séance once. It only summoned my cat."
+],
+"woman": [
+"Would the gods listen to a villain? I'm a nice one.",
+"I'm chanting to raise the dead, and I'm already shivering.",
+"O ghosts, I've boasted that we're friends. Do come.",
+"My offering is half a biscuit. Will heaven be insulted?",
+"I vowed never to kneel. How does one kneel for prayer?"
+]
+},
+"check/spirit/worked": {
+"man": [
+"Heaven answered its sworn enemy! I'm touched.",
+"Go back to your rest, kind spirits. Sleep well.",
+"Mwahaha! My prayer shook the heavens! Gently, I hope.",
+"I take back my vow against the gods. Most of it.",
+"Kukuku. Somebody up there likes me! Me, of all monsters!"
+],
+"woman": [
+"The dead have spoken up for me! I might cry.",
+"I'll light a candle for each ghost that helped us.",
+"A villain's prayer, answered! I must be good this week.",
+"Stay for supper, ghosts! I'll set a place.",
+"Thank you, great unknown! I take back my rude poems about you."
+]
+},
+"check/spirit/failed": {
+"man": [
+"The heavens know about my plans for them. They won't help.",
+"No ghosts. I did so hope to meet one.",
+"My prayer was too grand. I should've just asked nicely.",
+"Don't blame the spirits. I woke them with evil laughter.",
+"Silence from the grave! I've never been so ignored."
+],
+"woman": [
+"I summoned the dead, and they stayed in bed.",
+"Gods, was it the villain business? I can explain.",
+"I chanted till I was hoarse. Not one moan came back.",
+"I prayed without plotting anything, for once, and still no.",
+"I lit the candles, I wailed, and nobody came. I wail beautifully."
+]
+},
+"check/survival/likely": {
+"man": [
+"The wilderness is my kingdom. I brought spare socks.",
+"Let night fall and beasts howl! I can light a fire.",
+"Storm clouds confide in me. I always know when rain's coming.",
+"I track my enemies by moonlight. Mostly hedgehogs.",
+"Kukuku. I can brew pine tea over any fire. Sinister pine tea."
+],
+"woman": [
+"I lived in a cave for my villainy. I learnt plenty.",
+"Mwahaha! Nobody ties a more merciless knot than mine!",
+"Stay close, loyal ones. I'll find us the trail.",
+"Let the storm rage! I know how to build a shelter.",
+"Heh heh. I read footprints like other villains read ransom notes."
+]
+},
+"check/survival/risky": {
+"man": [
+"I ruled the wilds for one night. Then I went home.",
+"I never know monster tracks from my own.",
+"The stars of destiny point north. I've forgotten which ones.",
+"Howling wilderness, be kind. I'm an indoor sort of tyrant.",
+"I camped on a cursed moor once. An owl sent me home."
+],
+"woman": [
+"My snares are all menace and no knot.",
+"Should I lose the trail, I'll tell ghost stories. Nice ones.",
+"My weather prophecies are always sunny. I hate disappointing people.",
+"I can brood in the rain. I can't light a fire in it.",
+"My shelters fall down when I swish past."
+]
+},
+"check/survival/worked": {
+"man": [
+"I have called fire from the stones! Come, get warm.",
+"I could live in the woods now, like a proper outcast.",
+"Mwahaha! Too late, storm! I saw through your clouds!",
+"Fire! Tiny, obedient fire! Who's got something to toast?",
+"My sinister elbow itched, and the weather obeyed! Always trust the elbow!"
+],
+"woman": [
+"The wolves would be proud of my tracking. I'll howl later.",
+"My snare worked, and it pinched nobody. Perfect villainy!",
+"I have tamed the wilds! I'd like my pillow now.",
+"Who doubted my campfire? I forgive you. Come closer.",
+"I'll teach you all that knot. My army should know it."
+]
+},
+"check/survival/failed": {
+"man": [
+"My fire died. I'd already done the ominous speech over it.",
+"The trail has escaped me! Somebody hold my hand.",
+"My villainous snare caught nothing but my pride.",
+"I misread the clouds. So ends my career as storm prophet.",
+"Everyone stay together! I can't lose you and the tracks."
+],
+"woman": [
+"Not a flicker from my flint. Huddle up, my poor army.",
+"That knot was meant to be inescapable. It just sighed open.",
+"I stalked the tracks so dramatically that I trod on them.",
+"My campfire coughed once and died in my arms.",
+"Bested by damp twigs! I'll have my revenge at the hearth."
+]
+},
+"check/tailoring/likely": {
+"man": [
+"I sewed my own cape of dread. It has pockets.",
+"Thread the needle, seal the fate! Mind the pins.",
+"Mwahaha! Cloth trembles at the sound of my scissors!",
+"I'll add a little bat in the corner. In silver thread.",
+"A cruel tailor pulls the stitches tight. I never would."
+],
+"woman": [
+"Bow, rag! I'll make you fit for a coronation.",
+"I hem all my own curtains of gloom.",
+"One stitch for vengeance, one for luck, one for warmth.",
+"My scissors are sharp and merciless. Fingers back, everyone.",
+"Velvet, leather, sackcloth! My needle has conquered them all."
+]
+},
+"check/tailoring/risky": {
+"man": [
+"My last cape came out as a bib.",
+"The needle has tasted my blood before. It wants more.",
+"My scissors have a will of their own. A nasty one.",
+"Will anybody notice crooked stitches? I could call them sinister.",
+"I swore a blood oath to finish my sewing. I never have."
+],
+"woman": [
+"I can embroider a skull. I've never managed a straight seam.",
+"Thread, you serpent, don't you dare tangle on me.",
+"What if I ruin good cloth? I'd wear mourning for it.",
+"My banner of terror came unstitched in a light breeze.",
+"Leather fights back. My poor needle isn't ready for war."
+]
+},
+"check/tailoring/worked": {
+"man": [
+"Behold my seam! Not even a demon could unpick it!",
+"I didn't prick myself once! The blood pact can wait.",
+"Tomorrow I'm sewing you all capes. I'm unstoppable.",
+"Mwahaha! The rip is vanquished! Has anyone else got holes?",
+"Such tiny stitches! My grim fingers did those!"
+],
+"woman": [
+"My needle has slain its enemy! Back in the pincushion, hero.",
+"I want to embroider a bat on it. Would that spoil it?",
+"They said villains can't sew. Who makes the capes, then?",
+"Save me the scraps! My cat needs a cloak of terror.",
+"Mwahaha! The thread obeyed me to the very end!"
+]
+},
+"check/tailoring/failed": {
+"man": [
+"My stitches have mutinied! All of them, at once!",
+"Somehow I've sewn it shut. I was after a fearsome hem.",
+"The scissors slipped. That cloth was innocent!",
+"I'll unpick it tonight, by candlelight, with a broken heart.",
+"No cape of mine is safe. My seams just give up."
+],
+"woman": [
+"The thread has tangled into something truly unholy.",
+"Ruined! I cut with passion. I should've used chalk.",
+"I vowed to conquer nations. I can't conquer one buttonhole.",
+"Sorry, poor cloth. You came to a villain for help.",
+"That patch is a crime, and not the kind I boast about."
+]
 }
 },
 "own": {

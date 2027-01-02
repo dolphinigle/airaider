@@ -4218,6 +4218,1350 @@
 "Nearly an hour isn't an hour, as I said.",
 "Must I be nicer about it? I was only being accurate."
 ]
+},
+"check/alchemy/likely": {
+"man": [
+"Actually, you add the acid to the water.",
+"Ask me why it fizzes. Somebody ask.",
+"This powder works. I corrected the label myself.",
+"It's a solution, not a potion. Do learn the difference.",
+"Glass stirrer, never a metal one. Metal joins in."
+],
+"woman": [
+"Don't call it magic. It's only salts.",
+"The recipe says stir left. The recipe's wrong.",
+"A pinch isn't an amount. I weigh my powders.",
+"I'll mix it, then I'll explain the mixing.",
+"Strictly speaking, a bad smell is a good sign."
+]
+},
+"check/alchemy/risky": {
+"man": [
+"Actually, these two powders shouldn't be mixed at all.",
+"Does the sulphur go in first? I'm asking, for once.",
+"I may have the dose wrong. Don't repeat that.",
+"If it boils over, I did warn you.",
+"The formula's right. I'm less sure of my pouring."
+],
+"woman": [
+"I've only read about this brew. Read thoroughly, mind.",
+"It'll likely curdle. I want that noted beforehand.",
+"Technically, nobody's proved this mixture is safe.",
+"Tell me if the powder smells wrong. Just this once.",
+"Not an explosion, to be precise. A rapid boil. I hope."
+]
+},
+"check/alchemy/worked": {
+"man": [
+"Exactly the dose I said. To the grain.",
+"Would anyone like the formula explained? Anyone?",
+"Actually, that's called a reaction. You may admire it.",
+"That's why one reads the label.",
+"I argued with an apothecary about that mixture. I was right."
+],
+"woman": [
+"Two parts to one, as I said.",
+"Write that recipe down, and spell my name correctly.",
+"And they told me my powders were mislabelled.",
+"Nothing mysterious about that potion. I measured properly.",
+"So much for stirring it the other way."
+]
+},
+"check/alchemy/failed": {
+"man": [
+"Wrong dose. Mine. I don't enjoy saying that.",
+"Actually, the formula was correct. The powder wasn't.",
+"Somebody shook the bottle. One never shakes it.",
+"That potion should have worked. I can prove it.",
+"Damp powder's useless, as I said."
+],
+"woman": [
+"I misread the label. Me. The label.",
+"Strictly speaking, it did react. Just not usefully.",
+"Grains, not drams. I knew that. I did know that.",
+"Don't sniff it. You'd only do it wrong.",
+"I'll be recalculating that mixture all night."
+]
+},
+"check/animal-handling/likely": {
+"man": [
+"Actually, you never look it straight in the eye.",
+"Approach from the side. Everyone gets that wrong.",
+"Tame is the wrong word. I'm only calming it.",
+"Food goes flat on the palm. Flat. Like this.",
+"A yawn means it's calming down. Nobody believes me, but it does."
+],
+"woman": [
+"The back of the hand first. Never the fingers.",
+"Shall I tell you what it eats? I'm going to.",
+"I've corrected three shepherds on this. Watch.",
+"Nobody whistle at it. You'd get the pitch wrong.",
+"Beasts aren't wild, actually. They're wary."
+]
+},
+"check/animal-handling/risky": {
+"man": [
+"Actually, most bites happen at exactly this point.",
+"By the book, it should let me near. Should.",
+"I'm not certain what calms this kind. There, I've said it.",
+"I know its habits. It may not know them.",
+"If it bolts, don't chase it. That's the usual mistake."
+],
+"woman": [
+"Strictly speaking, I've only ever handled geese.",
+"Is it scared or cross? I'm usually sure.",
+"Please don't let it bite me while I'm explaining.",
+"It may not like my voice. Some animals don't.",
+"It's likelier to snap than settle. I did say."
+]
+},
+"check/animal-handling/worked": {
+"man": [
+"From the side, as I said. See how it calmed?",
+"Actually, it was never vicious. Only badly approached.",
+"It listened to me. You might all try that.",
+"That's how you offer a beast food. Questions?",
+"I do like an animal that knows who's right."
+],
+"woman": [
+"You see? Low voice, slow hand, no cooing.",
+"To be precise, that's trust, not obedience.",
+"Don't pat it there. I'll show you where.",
+"The stable hands used to laugh at my methods.",
+"It's calm because I was calm. Animals copy, you see."
+]
+},
+"check/animal-handling/failed": {
+"man": [
+"It wouldn't be calmed. I did everything in order.",
+"Its kind doesn't behave like that. I'll have to check.",
+"I came at it from the wrong side. I know better.",
+"Who moved? You can't fidget around a nervous animal.",
+"Actually, it wasn't me it objected to. It was you lot."
+],
+"woman": [
+"I talked too much. Animals dislike that, actually.",
+"It doesn't trust me. It's mistaken, but there it is.",
+"Don't offer it more food. That's the second mistake.",
+"I misread its mood. Please don't make me repeat that.",
+"Strictly speaking, I said it might let me near."
+]
+},
+"check/artistry/likely": {
+"man": [
+"Actually, the second verse comes first. Everyone sings it wrong.",
+"It's a ballad, not a song. Listen properly.",
+"I have perfect pitch. I've mentioned it.",
+"Clap after the beat, please. Not on it.",
+"Tonight you'll all be humming this, with the correct words."
+],
+"woman": [
+"Strictly speaking, this dance has nine steps, not eight.",
+"I'll play it as written. Nobody ever does.",
+"Kindly don't join in. You'll drag the tempo.",
+"Shall I explain the painting before I paint it?",
+"I know this speech better than the actors did."
+]
+},
+"check/artistry/risky": {
+"man": [
+"I know the theory of singing. Only the theory.",
+"Actually, this tune's meant for a higher voice.",
+"Don't correct my dancing. I'll know.",
+"I'll probably go flat. I'll hear it before you do.",
+"There's a hard note near the end. I usually miss it."
+],
+"woman": [
+"What's the third verse? I can't believe I'm asking.",
+"I've criticised many singers. I've never had to be one.",
+"Technically, I was asked to leave the choir.",
+"If my acting's wooden, tell me afterwards. In private.",
+"I always stop to explain the dance, and lose the beat."
+]
+},
+"check/artistry/worked": {
+"man": [
+"Every note correct. You may check.",
+"That's how the song actually goes. Now you know.",
+"Nobody clap yet. Technically, there's another verse.",
+"My brother said I couldn't sing. He's been wrong before.",
+"I held that last note for its full length. Most singers cheat."
+],
+"woman": [
+"It needed the slower tempo, as I said.",
+"They said I was too stiff for the stage. Ha.",
+"Did you notice the key change? Say you noticed.",
+"One bows after a performance, actually. Like so.",
+"The pause before the last line. That's what did it."
+]
+},
+"check/artistry/failed": {
+"man": [
+"Wrong key. I heard it. You needn't tell me.",
+"Actually, the song's good. It was the singing.",
+"I corrected myself mid verse. That was the mistake.",
+"It rhymes in the original. I should've said so first.",
+"I'd like to sing it again, correctly this time."
+],
+"woman": [
+"Eight steps. It was eight. Oh, that's embarrassing.",
+"I lost the beat while I was counting it.",
+"As I said, that tune needs a proper hall.",
+"Don't hum it back at me. I know what I sang.",
+"It didn't follow the play. I should have introduced it."
+]
+},
+"check/athletics/likely": {
+"man": [
+"It's balance, actually. Strength hardly comes into it.",
+"Breathe out as you heave. Nobody ever does.",
+"Weight on the left foot first. I'll demonstrate.",
+"I've worked out the run up. Seven paces.",
+"Gloves off for climbing. Gloves are where the trouble starts."
+],
+"woman": [
+"I've stretched in the right order. Have you?",
+"They picked me last for races. They picked wrong.",
+"Jumping's all in the arms. People never believe me.",
+"Let me heave first. You'd only pull a muscle.",
+"Chalk on the palms, not spit. Spit makes you slip."
+]
+},
+"check/athletics/risky": {
+"man": [
+"In theory, my arms can manage this. In theory.",
+"I know exactly which muscle I'm about to pull.",
+"Actually, I'm better at telling people how to climb.",
+"My balance is poor. That's an ear problem, incidentally.",
+"I'm out of puff just explaining how it's done."
+],
+"woman": [
+"I've calculated the jump. I don't like the answer.",
+"If I fall, don't say I landed wrong.",
+"My grip's the weak point. I'm telling you beforehand.",
+"Please don't cheer. I'll stop to correct you, and slip.",
+"I get dizzy on a footstool. I've never mentioned it."
+]
+},
+"check/athletics/worked": {
+"man": [
+"Leverage, as I said. Not muscle.",
+"My legs are trembling. That's perfectly normal, actually.",
+"I said I was strong. Somebody snorted. I heard it.",
+"Did everyone see the footwork? I'd hate you to miss it.",
+"I'm puffing on purpose. It's the correct way."
+],
+"woman": [
+"One heave. I said one, and it took one.",
+"Who was it said I only exercise my mouth?",
+"I need to sit down. Then I'll explain my grip.",
+"I wasn't sure my arms agreed with me. They did.",
+"Strictly speaking, I had strength left over."
+]
+},
+"check/athletics/failed": {
+"man": [
+"Right technique. Wrong arms, apparently.",
+"Actually, that was a stumble. A fall is different.",
+"I pushed too high. Basic error, that.",
+"Don't tell me to use my legs. I used them.",
+"I ran out of breath. I'd been talking, I admit."
+],
+"woman": [
+"I needed a longer run up, as I said.",
+"It's possible. I'm just not strong enough. There.",
+"Technically, my left leg did its part.",
+"My grip went. I'd told everyone how to grip, too.",
+"Someone stronger should try, and I'll tell them how."
+]
+},
+"check/cooking/likely": {
+"man": [
+"Actually, salt goes in at the end.",
+"Don't lift the lid. That lets the flavour out.",
+"I want a simmer, not a boil. People confuse them.",
+"You've all been chopping onions wrong. Stand closer.",
+"You can eat nearly anything, if you soak it first."
+],
+"woman": [
+"Hot pan, cold fat. Ask me why.",
+"Taste it now, and again when I've corrected it.",
+"I'd use less pepper than the cook does. Much less.",
+"Meat has to rest. It isn't finished when you think.",
+"Garlic goes in late, or it turns bitter. Everyone rushes garlic."
+]
+},
+"check/cooking/risky": {
+"man": [
+"Actually, that smell means it's turning. Or it's thyme.",
+"I know the recipe by heart. It never turns out.",
+"It may be poisonous undercooked. I'd rather mention it.",
+"Is that enough salt? Don't answer. Well... is it?",
+"I've sent back better dinners than this one'll be."
+],
+"woman": [
+"I correct cooks. I don't usually replace them.",
+"It'll be edible, technically. I can't promise more.",
+"This sauce splits if you look away. I always look away.",
+"Nobody's written down how long to boil this. I've checked.",
+"Please don't say it needs salt until I've tasted it."
+]
+},
+"check/cooking/worked": {
+"man": [
+"Actually, it's called seasoning. You're all welcome.",
+"It needs no pepper. Don't you dare add any.",
+"Don't gulp it. You'll miss what I did with the garlic.",
+"You can taste the bay leaf. I said it needed bay.",
+"Not too thick, not too thin. That's what a sauce is."
+],
+"woman": [
+"Tender all through. I did say low heat.",
+"I'd serve that to the cook, with a note.",
+"You may have the recipe. You may not change it.",
+"Strictly speaking, that's a ragout. You can say stew.",
+"I was banned from a kitchen once. Taste their mistake."
+]
+},
+"check/cooking/failed": {
+"man": [
+"Actually, burnt is the wrong word. It's ruined.",
+"I salted it twice. I was so sure I hadn't.",
+"Don't tell the cook. I've given them so much advice.",
+"The recipe's at fault. I shall write to somebody.",
+"Overcooked by a minute. I was explaining the timing."
+],
+"woman": [
+"Too salty. I know. I have a tongue too.",
+"It only curdles if you rush it. I rushed it.",
+"The fire was too high. I said so, then forgot.",
+"I'll scrape the pot and work out where I erred.",
+"It's raw in the middle. I said it was done. Loudly."
+]
+},
+"check/crafting/likely": {
+"man": [
+"I'm tying a hitch, actually. Not a knot.",
+"Saw along the grain. Along it. Thank you.",
+"A mallet, please. Not a hammer. They're different.",
+"Nails are no good for this. It wants a peg.",
+"I'd have chosen oak, but this wood will do."
+],
+"woman": [
+"Blunt the nail first and the wood won't split.",
+"Every carpenter I've met does this backwards.",
+"Would you like to see how one measures a plank properly?",
+"Saw on the pull, not the push. It cuts straighter.",
+"Glue needs a full night. I'll use pegs instead."
+]
+},
+"check/crafting/risky": {
+"man": [
+"I know forty knots. I can tie about six.",
+"Actually, green wood warps. I'd expect this to warp.",
+"I may saw it short. I'm admitting that early.",
+"It held when I drew it. Wood's less obliging.",
+"Ask me about joints, not whether this one will hold."
+],
+"woman": [
+"Which way does the rope go round? Nobody laugh.",
+"Strictly speaking, this wants a carpenter. You've got me.",
+"These nails are too short. I'll be proved right, sadly.",
+"My joints come out crooked, and I can't unsee it.",
+"I've told carpenters their business. I hope none are listening."
+]
+},
+"check/crafting/worked": {
+"man": [
+"A peg, not a nail, as I said.",
+"Six turns of rope. You'd all have said four.",
+"Actually, a creak is normal. Wood settles.",
+"That joint would shut my old master up.",
+"Square at all four corners. I checked with string."
+],
+"woman": [
+"Look closely at the joints. I want you to.",
+"I was only ever allowed to sand things. Look now!",
+"To be precise, that's joinery. Carpentry is rougher.",
+"I'm leaving the saw marks in, so people can learn.",
+"That's a dovetail. Do come and appreciate a dovetail."
+]
+},
+"check/crafting/failed": {
+"man": [
+"Actually, the knot was fine. It's the rope that wasn't.",
+"That's what comes of cheap nails. As I said.",
+"I cut against the grain. I tell people not to.",
+"That joint should have held. I've a drawing that says so.",
+"I forgot to allow for the width of the saw. Elementary."
+],
+"woman": [
+"It's a finger's width out. I can't bear it.",
+"I split the wood. I forgot to blunt the nail.",
+"No advice, please. I know what a hammer's for.",
+"Pull the nails out, please. I can't leave it wrong.",
+"The peg's too small for the hole. I drilled the hole."
+]
+},
+"check/doctor/likely": {
+"man": [
+"I'll want boiled water. Boiled, not warm.",
+"Everyone ties bandages too tightly. Watch my thumb.",
+"A fever's sweated out, not chilled. Ask any decent physician.",
+"The dose goes by weight. Nobody guess its weight aloud.",
+"A scab is a good thing. Stop calling it nasty."
+],
+"woman": [
+"Two fingers on the pulse. Never the thumb.",
+"Honey on a wound, as I said. It isn't folklore.",
+"May I list the symptoms aloud? It helps me.",
+"Stitches should be evenly spaced. Mine are.",
+"It'll heal nicely, and I'll expect some credit."
+]
+},
+"check/doctor/risky": {
+"man": [
+"I've diagnosed all of you. I've cured none.",
+"It could be one of two fevers. I'd be guessing.",
+"Has anyone a second opinion? I'd welcome one, for once.",
+"The medical books disagree on this. I dislike that.",
+"My bandages are neat. They do tend to slide off."
+],
+"woman": [
+"Naming the bones is easy. Setting one is another matter.",
+"This medicine might do nothing. Better you hear it from me.",
+"Half a spoonful or a whole one? The label's smudged.",
+"If the wound opens again, I did mention it might.",
+"I've argued with healers. I never stayed to watch them work."
+]
+},
+"check/doctor/worked": {
+"man": [
+"So it was the liver. I said liver.",
+"The treatment took, just as I predicted.",
+"Leave the bandage alone. It's perfect as it is.",
+"I'd like a real physician to inspect those stitches.",
+"Cured. It may thank me when it's rested."
+],
+"woman": [
+"Healed, to be precise. Cured is for illnesses.",
+"Change that dressing at noon. Noon, not noonish.",
+"There, a steady pulse. I do enjoy being thorough.",
+"No leeches needed. I've been saying so for years.",
+"They laughed when I read medical books at supper."
+]
+},
+"check/doctor/failed": {
+"man": [
+"Don't prod the stitches. They've failed quite enough.",
+"That should have cured it. I followed every step.",
+"I owe some healer an apology. A small one.",
+"The bandage came loose. And I lecture you all on bandages!",
+"I gave it the cure for something else. A very good cure."
+],
+"woman": [
+"My diagnosis was off. Say nothing for a minute.",
+"More medicine won't help. I've checked my sums twice.",
+"It needed the evening dose. I gave the morning one.",
+"It's no healthier. I can admit what I see.",
+"I asked it where it hurt, then I disagreed. That was unwise."
+]
+},
+"check/intimidation/likely": {
+"man": [
+"One doesn't shout a threat. One lowers the voice.",
+"Stand back. I'm about to list the consequences.",
+"The secret's not blinking. I can go two minutes.",
+"I've frightened off two tutors and a judge.",
+"That's a glare, for the record. A scowl uses the chin."
+],
+"woman": [
+"Crossed arms look defensive. Hands on hips, everyone.",
+"It has until three. I count properly, no halves.",
+"They call my voice piercing. Today that's useful.",
+"Silence, everyone. A threat needs a pause after it.",
+"I never bluff. I state what happens next."
+]
+},
+"check/intimidation/risky": {
+"man": [
+"My threats run long. It may lose interest.",
+"Could somebody growl behind me? Quietly, and in time.",
+"Menace can't be learned from books. I did look.",
+"My voice goes up when I threaten. I've noticed it too.",
+"I'm told I'm irritating. Is that near enough to frightening?"
+],
+"woman": [
+"It won't scare easily, I think you'll find.",
+"I wag my finger when I'm cross. It ruins the menace.",
+"What if it calls my bluff? I've prepared no second bluff.",
+"I've annoyed plenty into leaving. Frightening's new to me.",
+"Don't smirk at my fierce face. It's the only one I have."
+]
+},
+"check/intimidation/worked": {
+"man": [
+"Which frightened it most, the glare or the grammar?",
+"It gave way. As I said, one stare.",
+"Fear is mostly timing. I timed that.",
+"I was never the frightening one at home. Well, now.",
+"I mentioned the consequences, in order. It gave up at the third."
+],
+"woman": [
+"Were you scared too? You may say so.",
+"That's the voice I use on shopkeepers who short me.",
+"Menacing, not rude. There's a difference, and it noticed.",
+"Even my threats are accurate. It could hear that.",
+"See? It yielded on two. I'd allowed for three."
+]
+},
+"check/intimidation/failed": {
+"man": [
+"Did I squeak? Somebody be honest. I squeaked.",
+"It should be terrified. I gave it every reason.",
+"I paused too long. A threat goes stale.",
+"My glare needs more light. That's all it is.",
+"It called my bluff. I didn't think it was a bluff."
+],
+"woman": [
+"Not even a flinch. I find that quite insulting.",
+"I listed four consequences. It ignored all four.",
+"Nobody else try scowling. It's clearly immune.",
+"I threatened it in full sentences. Too many of them.",
+"It stared back. Nobody's supposed to stare back."
+]
+},
+"check/leadership/likely": {
+"man": [
+"Finally, I'm in charge. Listen closely.",
+"When I point, go where I point, not near it.",
+"I've numbered the steps. Nobody skip to four.",
+"An order is short. Advice is long. This is an order.",
+"I'll say go. Not ready, not steady. Only go."
+],
+"woman": [
+"One voice giving orders. Mine, since it's the clearest.",
+"Any questions? I've already answered them in the plan.",
+"That's a command, not a suggestion. Hear the difference?",
+"Do exactly what I say, and it'll go beautifully.",
+"I'd have taken command an hour ago, had anyone asked."
+]
+},
+"check/leadership/risky": {
+"man": [
+"Will you follow me? You sigh when I talk.",
+"I give excellent advice. Nobody's tried obeying it.",
+"My orders have clauses. Do try to keep up.",
+"I've criticised every captain I had. Be kinder to me.",
+"I may change the plan halfway. I'll say why, at length."
+],
+"woman": [
+"There's a hole in my plan. I found it myself.",
+"If nobody listens, the plan fails. You rarely listen.",
+"Don't debate my orders. I'd join in, and we'd be lost.",
+"I can sound certain. Today that's all I've got.",
+"Being in charge looked simpler when I was criticising it."
+]
+},
+"check/leadership/worked": {
+"man": [
+"For the record, that was my plan. Do record it.",
+"I've waited years to be obeyed. It's very pleasant.",
+"That plan had six steps. You managed all six. Well done.",
+"Everyone did as I said, when I said. Marvellous.",
+"Clear orders, you see? I'll draw you all a diagram."
+],
+"woman": [
+"So you do listen. I had wondered.",
+"You followed my orders without arguing. I'm quite moved.",
+"Good work, all of you. I've only three notes.",
+"They said I'd never lead, only lecture. Well?",
+"One command, no repeats. I usually have to repeat myself."
+]
+},
+"check/leadership/failed": {
+"man": [
+"You did as I said. That's the awful part.",
+"I said forward. I should've specified which forward.",
+"Too many orders. By the fifth, I'd lost you.",
+"Next time, interrupt me. I'd have listened. Possibly.",
+"I gave my orders out of order. That's my fault."
+],
+"woman": [
+"Nobody moved. Was my command unclear? Which word?",
+"My plan assumed you'd all agree with me.",
+"Don't be nice about it. I led that badly.",
+"I was still justifying the order when we needed it.",
+"I asked for silence, and then I forgot my own command."
+]
+},
+"check/lore/likely": {
+"man": [
+"It's in the third volume. Nobody reads past the second.",
+"Sit down, all of you. This needs some history.",
+"The old script has no vowels. I'll supply them.",
+"It's pronounced differently in the old tongue. Listen.",
+"That's two legends, in fact, stuck together by a lazy monk."
+],
+"woman": [
+"Ask me who wrote the chronicle. Go on, ask.",
+"Finally, something I've read the footnotes for.",
+"I can date this to within ten years. Nine, even.",
+"I once returned a history book with notes. They apply here.",
+"Nobody pronounces the old names properly. Allow me."
+]
+},
+"check/lore/risky": {
+"man": [
+"Was it the second dynasty or the third? How maddening.",
+"The chronicles contradict each other here. So might I.",
+"There's a page missing from what I read. This page.",
+"My old grammar is shaky. Don't repeat that at supper.",
+"I learned this history from one book. One should use several."
+],
+"woman": [
+"I skimmed that chapter. I've never admitted that aloud.",
+"If I hesitate over a date, don't help me.",
+"This myth has nine versions. I remember the dull one.",
+"Reading the old letters is easy. Their meaning's less certain.",
+"I may be quoting a forgery. It was a handsome forgery."
+]
+},
+"check/lore/worked": {
+"man": [
+"That's what footnotes are for.",
+"Volume three, as I said. Do read it sometime.",
+"And you all groaned when I brought up the dynasties.",
+"The monks had it backwards. I've just proved it.",
+"I want to write to the library about this tonight."
+],
+"woman": [
+"One old word, properly translated. That's all it took.",
+"Would you like the rest of the history? There's plenty.",
+"Remember this when I bring a book to supper.",
+"I argued for that reading of the myth. I win.",
+"Some scholar owes me a reply. I had the date exactly."
+]
+},
+"check/lore/failed": {
+"man": [
+"It's the third dynasty. I said second. Out loud.",
+"The book misled me. I'll be writing in its margins.",
+"Give me a moment. I quoted that from memory. Badly.",
+"I mixed up two legends. They do share a goat.",
+"That translation's a century out of date. So am I, evidently."
+],
+"woman": [
+"Nobody quote me on that bit of history.",
+"The old text meant it literally. I read it as poetry.",
+"I put the stress on the second syllable. Amateur.",
+"I need that book again. Page ninety, near the bottom.",
+"My favourite legend, and I got it muddled. I'm mortified."
+]
+},
+"check/magic/likely": {
+"man": [
+"Incantation is the proper word. Spell will do for you.",
+"The gesture starts at the elbow, not the wrist.",
+"Don't say wow until the spell's finished. It's distracting.",
+"Magic has rules. I've memorised the exceptions too.",
+"One rolls the R in this spell. It matters enormously."
+],
+"woman": [
+"Most wizards wave far too much. Observe.",
+"Magic isn't mysterious. It's merely taught badly.",
+"Three words, one breath, and no mumbling. That's casting.",
+"I'll cast it slowly, so you can all follow.",
+"You'll feel a tingle. That's the spell, not your nerves."
+]
+},
+"check/magic/risky": {
+"man": [
+"Is it palm up or palm down for this spell?",
+"I've lectured on this spell. I've not cast it.",
+"Magic doesn't care how much I've read. It's infuriating.",
+"If sparks come out sideways, that isn't how it's done.",
+"One misplaced syllable and this spell turns round on me."
+],
+"woman": [
+"Stand further off. My magic has a margin of error.",
+"This spell works one time in five. I kept count.",
+"If the spell fades halfway, I'd like no comments.",
+"I'm not quite the wizard I've described to you.",
+"I always want to fix the spell's grammar. It hates that."
+]
+},
+"check/magic/worked": {
+"man": [
+"Any questions about the spell? I'll wait.",
+"Textbook magic. I could name you the textbook.",
+"Every syllable of that spell was in its place.",
+"Some wizard said I talked too much to cast. Hah.",
+"It's called casting, not doing the thing. And I did it."
+],
+"woman": [
+"Oh, what a lovely spell. Accurate, I mean.",
+"No fuss, no fumbling. Good magic's tidy, as I said.",
+"The spell worked, and I understand precisely why.",
+"That spell had a flaw. I've been mending it for months.",
+"I'd cast that again just to show you the wrist."
+]
+},
+"check/magic/failed": {
+"man": [
+"That's not supposed to happen. No spell does that.",
+"I swallowed a vowel, and the spell went with it.",
+"Magic's being unreasonable. I did everything it asks.",
+"The spell's fine on the page. I'll show you the page.",
+"I was thinking about my wrist. One mustn't, while casting."
+],
+"woman": [
+"No magic at all, and my accent was perfect.",
+"Don't touch anything until the magic settles. I mean it.",
+"Let someone else cast it, then. I'll watch. Quietly.",
+"That was meant to be a small, tidy bit of magic.",
+"I said the last word of the charm too soon. Typical."
+]
+},
+"check/melee/likely": {
+"man": [
+"Two blows. A third would be untidy.",
+"It's a jab, not a punch. You'll see why.",
+"Hit through it, not at it. I'll show you.",
+"Elbow in, thumb outside the fist. How often must I say?",
+"I've studied how you all fight. I'll be avoiding that."
+],
+"woman": [
+"Count my blows. I'm expecting four.",
+"You all swing too wide. This is a short swing.",
+"I'll strike where it's weakest. I've already found where.",
+"Chin tucked, knees loose. I do practise what I preach.",
+"Fencing class threw me out for arguing. I'd learned plenty."
+]
+},
+"check/melee/risky": {
+"man": [
+"I can describe a perfect punch. Mine isn't one.",
+"By my reckoning, I lose this fight. Check my reckoning.",
+"I narrate when I fight. It gives everything away.",
+"My parry's late. It's always late. I'm working on it.",
+"I've never won a fight. I've reviewed a great many."
+],
+"woman": [
+"I win arguments. Fights go the other way.",
+"Is my stance too narrow? You may say. Quickly.",
+"No advice from the side while I'm being hit.",
+"I expect a blow on the ear. It's usually the ear.",
+"Every sparring partner said I talk, then get hit."
+]
+},
+"check/melee/worked": {
+"man": [
+"Two blows, as I said. I do keep count.",
+"Straight through its guard. I said its guard was low.",
+"Ow. Even a proper punch hurts the hand, you'll find.",
+"That was a feint, then a hook. We'll discuss it later.",
+"It swung high, so I went low. That's all there is to it."
+],
+"woman": [
+"So much for my swing being too short.",
+"Beaten, and by the book. I can lend you the book.",
+"I dodged when I said one should dodge. It works.",
+"I'd like my old fencing master to hear about this fight.",
+"I let it tire itself out, then hit it. That's called patience."
+]
+},
+"check/melee/failed": {
+"man": [
+"I announced my punch. One shouldn't announce it.",
+"Help me up, and no remarks about my stance.",
+"I lost on points. Let's call it points.",
+"Thumb inside the fist. After all I've said to you.",
+"That blow should've landed. The angle was flawless."
+],
+"woman": [
+"I ducked into it. One's meant to duck under it.",
+"It won the fight. I won't dispute it. This once.",
+"My swing was too wide. Yes, I heard myself.",
+"Beaten. I'll want to go through it blow by blow.",
+"I lost my footing, then my temper, then the fight. In that order."
+]
+},
+"check/mining/likely": {
+"man": [
+"I'm after a seam, not a crack. Seams are useful.",
+"Who packed the chisel? A pickaxe is far too crude.",
+"Small taps. Only amateurs take a big swing.",
+"Rock has a grain, like meat. I'll go along it.",
+"Granite or limestone, I have a method for both."
+],
+"woman": [
+"Dig at a slope. Straight sides fall in, as I said.",
+"Listen for the hollow note. That's where one strikes.",
+"Stone's easy. It's the rubble nobody thinks about.",
+"I lectured some miners once. They came round to my method.",
+"Mind where you pile the earth. There's a proper distance."
+]
+},
+"check/mining/risky": {
+"man": [
+"Should this be propped up? I'd say yes. With what?",
+"Sandstone crumbles, clay slides. I'm expecting both.",
+"My pickaxe swing is sound in principle. It lands elsewhere.",
+"I've a thorough knowledge of rocks, and very soft palms.",
+"It may be the hard sort of rock. I'd hoped otherwise."
+],
+"woman": [
+"If I shout cave in, that isn't a discussion.",
+"I can date a rock. Breaking one's less my field.",
+"Two shovelfuls out, three fall back. I've seen it happen.",
+"This earth could slide. I'd hate to be proved right.",
+"If it's flint, it'll splinter. Do stand somewhere sensible."
+]
+},
+"check/mining/worked": {
+"man": [
+"Split along the seam, as I said it would.",
+"That's how one digs. Look at those edges.",
+"Forty taps, then it cracked. I'd estimated forty two.",
+"You all wanted a bigger pickaxe. I'd like that remembered.",
+"Dust in my teeth, and I don't mind at all. Limestone."
+],
+"woman": [
+"It's gravel now, to be precise. Rubble is larger.",
+"One strike in the proper place. Miners charge for that.",
+"Notice that nothing fell in. That's the skilled part of digging.",
+"I'll keep a chip of that rock. For reference.",
+"And they said I only dig up old arguments."
+]
+},
+"check/mining/failed": {
+"man": [
+"I took it for chalk. It is not chalk.",
+"Harder than granite. That shouldn't be possible.",
+"I dug a yard too far over. A whole yard.",
+"The rock cracked across, not down. I said down.",
+"Solid rock. And I'd promised you all soft earth."
+],
+"woman": [
+"I said to prop the sides. Then I didn't.",
+"Not a scratch on that rock. I'm taking it personally.",
+"Blunt pickaxe. I should have checked, and I always check.",
+"The earth came down exactly as I'd feared. No comfort.",
+"I dug where the map said. I drew the map."
+]
+},
+"check/nature/likely": {
+"man": [
+"Dock won't do it. Plantain will. Everybody reaches for dock.",
+"Has anyone seen yarrow nearby? The feathery one. Feathery.",
+"Sour soil, sweet soil. I can taste which. Yes, taste.",
+"There are no weeds, only herbs you can't name.",
+"Roots are strongest in autumn. I gathered mine in autumn."
+],
+"woman": [
+"Three leaves, crushed, not chopped. I'm firm about that.",
+"It's sap I need, and sap rises in the morning.",
+"I've pressed two hundred leaves. I'll know the one.",
+"Pick the top leaves only. Some of us think of next year.",
+"Roots get washed in cold water. Hot water ruins them."
+]
+},
+"check/nature/risky": {
+"man": [
+"Should the root smell like that? I'd rather it didn't.",
+"Hemlock and wild carrot look alike. I'm looking very hard.",
+"I learned plants from drawings. The drawings weren't coloured.",
+"This herb wants June. It's never June when I need it.",
+"I named a mushroom with great confidence once. I was ill."
+],
+"woman": [
+"It's sorrel. Or it's the one that only resembles sorrel.",
+"I have the plant's old name. I haven't its use.",
+"This root may be too old. It should taste bitter.",
+"Gardeners argue with me about soil. I hope they're mistaken today.",
+"If it brings me out in a rash, it's the nettle's cousin."
+]
+},
+"check/nature/worked": {
+"man": [
+"So the soil was sour. I'm delighted.",
+"Plantain, as I said. Nobody ever believes in plantain.",
+"Picked in season, dried in shade. That's why it worked.",
+"I said it would work fresh, not dried. Fresh, you see?",
+"That's what a humble little root can do. I'm very fond of roots."
+],
+"woman": [
+"I fell out with a gardener over that leaf. Vindicated!",
+"Some call it a weed. It's just done us a favour.",
+"Look what sap can do. I could discuss sap all night.",
+"Perfectly ripe berries. Two days later and they're useless.",
+"Willow bark! My granny's remedy, they said. Well, it works."
+]
+},
+"check/nature/failed": {
+"man": [
+"Hairy stem. It was the hairy stem I wanted. Bother.",
+"Frost got into that root. I should have smelled it.",
+"It's a cousin of the herb I meant. A useless cousin.",
+"I said that plant grows anywhere. It doesn't grow here.",
+"That leaf had no strength in it. Bad summer, I expect."
+],
+"woman": [
+"I confused two mosses. I've lost sleep over less.",
+"Nobody eat those berries. I've changed my opinion of them.",
+"The plant's blameless. I picked it a month too early.",
+"Chopped, it's useless, as I said. Why did I chop it?",
+"I had such faith in that sap. It did nothing."
+]
+},
+"check/negotiation/likely": {
+"man": [
+"Never name a round number. Say forty three.",
+"It's a counteroffer, not a quarrel. Let me work.",
+"Whoever mentions price soonest loses. So, lovely weather.",
+"I've already worked out what it wants. It'll catch up.",
+"There are nine points in our favour. I'll open with six."
+],
+"woman": [
+"Kindly look unimpressed. You're spoiling my bargaining.",
+"Cheap and fair aren't the same. I'll ask for fair.",
+"Everything has a price, and I'll have it itemised.",
+"I've talked toll keepers into paying me.",
+"Let me do the sums aloud. It's very persuasive."
+]
+},
+"check/negotiation/risky": {
+"man": [
+"What have we got that it wants? I'm at a loss.",
+"I win the argument and lose the bargain. It's a pattern.",
+"My offer's insulting. I can hear that it's insulting.",
+"It'll want more than we carry. I've added it up.",
+"I do point out flaws in offers. Even our own."
+],
+"woman": [
+"Bargaining needs tact. I've been told about my tact.",
+"How low is too low? I always find out by haggling.",
+"It has no reason to accept these terms. I looked for one.",
+"I can't flatter. I get as far as the exceptions.",
+"If it asks what I think of it, the deal's finished."
+]
+},
+"check/negotiation/worked": {
+"man": [
+"Persuaded, not bribed. I want that understood.",
+"Forty three, not forty. That's how one haggles.",
+"It said yes at point four. I had five more ready.",
+"I'd like that bargain in writing. I'll do the writing.",
+"It agreed to my terms. Do you know how rare agreement is?"
+],
+"woman": [
+"Deal done, and I only quibbled twice.",
+"See, I can be diplomatic. It took about a minute.",
+"Fair terms, and my sums were never questioned.",
+"Let me do the fort's buying. Look at that deal.",
+"It wanted to be listened to. I managed it. Ask anyone."
+]
+},
+"check/negotiation/failed": {
+"man": [
+"My offer was perfectly logical. It isn't.",
+"I talked it into a deal and then out again.",
+"It wanted a gift, not a price. I see that now.",
+"No deal. I'd still say my case was the stronger.",
+"Nobody likes having their sums queried. I queried its sums."
+],
+"woman": [
+"I shouldn't have said cheap. I meant inexpensive.",
+"I won each point, and it still refused my terms.",
+"Haggling's not about being clever, it seems. What a pity.",
+"I offered advice as part of the price. It declined.",
+"There goes the bargain. I had such a good closing argument."
+]
+},
+"check/ranged/likely": {
+"man": [
+"Aim above it. Everything drops, as I said.",
+"One doesn't fling a shot. One releases it.",
+"Lick a finger, hold it up. That's your wind.",
+"Count the paces, then aim. Nobody else counts.",
+"The middle's called the gold, incidentally. I'll be hitting it."
+],
+"woman": [
+"Both eyes open. Squinting costs you the distance.",
+"A shot is mostly geometry. I adore geometry.",
+"Quiet, while I judge the drop. Then you may admire it.",
+"I'll aim for the near edge and let the curve do it.",
+"At target practice I marked everyone's score. I'll mark this too."
+]
+},
+"check/ranged/risky": {
+"man": [
+"Too far, too gusty. I'd advise against this shot.",
+"Is it eighty paces or ninety? It matters a great deal.",
+"The angle's easy. My elbow disagrees with angles.",
+"Watch where it lands. We'll be searching for it.",
+"I usually miss low. If I allow for it, I miss high."
+],
+"woman": [
+"I've mocked so many missed shots. Be merciful.",
+"Would a practice throw count? I think it shouldn't count.",
+"If I let go late, it goes wide. I let go late.",
+"This wind keeps changing its argument. I can't aim at that.",
+"I've only practised this indoors. There's far more weather out here."
+]
+},
+"check/ranged/worked": {
+"man": [
+"Measure that, somebody. From the exact middle.",
+"It curved, as you'll have noticed. It's meant to curve.",
+"One thumb's width for the wind. One. There you are.",
+"You said too far. I said not if one aims high.",
+"I adjusted for the distance. You'd all have thrown short."
+],
+"woman": [
+"Both eyes open, as I said. And look where it landed.",
+"I'd score that shot a nine. I never give tens.",
+"Geometry! I do wish the rest of you liked geometry.",
+"A hit's a hit, but that shot was also elegant.",
+"I followed through with the arm. You all stop too early."
+]
+},
+"check/ranged/failed": {
+"man": [
+"Over it. So it was seventy paces. Useful to know.",
+"The wind turned after I let go. You all felt it.",
+"I forgot about the drop. I lectured you on the drop.",
+"Missed by a hand. At that distance, that's nearly praise.",
+"I aimed at where it was, not where I should have."
+],
+"woman": [
+"Missed. Go on, say what I'd say to you.",
+"Too much wrist. I saw it the moment it flew.",
+"That landed nowhere near my sums.",
+"I was judging the wind and forgot to judge the target.",
+"It veered. A good shot doesn't veer. I'm quite upset."
+]
+},
+"check/roguery/likely": {
+"man": [
+"Lockpicking isn't criminal. It's mechanics.",
+"A good lie has one dull detail in it. I've three.",
+"A lock wants two tools, not one. Amateurs bring one.",
+"Watch this hand. No, you're supposed to watch the other.",
+"Sneaking is slow. If you're quick, you're only running quietly."
+],
+"woman": [
+"Tiptoe is noisier. Heel down slowly, like this.",
+"Let me do the lying. You all add too much.",
+"Most locks have five pins. I'll be counting clicks.",
+"I'll say we're inspectors. I'd make a superb inspector.",
+"I've caught enough cheats. I know how it's done."
+]
+},
+"check/roguery/risky": {
+"man": [
+"Is it clockwise? Locks are usually clockwise. Usually.",
+"I can't lie without quoting a source.",
+"I can see how this trick's done. So will it.",
+"My creeping's fine until something needs pointing out.",
+"I always own up. It's a dreadful habit in a cheat."
+],
+"woman": [
+"I fib badly. I keep going back to fix the details.",
+"This lockpick's too thick. I suspect I'll use it anyway.",
+"My knees click when I sneak. At precisely the worst moment.",
+"Nobody believes me when I'm charming. They ask if I'm ill.",
+"My lie's only one sentence long. What if it asks more?"
+]
+},
+"check/roguery/worked": {
+"man": [
+"It swallowed the lie and the footnote too.",
+"Sleight of hand, not trickery. Shall I do it slowly?",
+"Fifth pin, quarter turn. Locksmiths ought to be ashamed.",
+"They barred me from cards for less than that.",
+"I sneaked past and commented on nothing. It was agony."
+],
+"woman": [
+"Heel down slowly, you see? Not a creak.",
+"My story had dates in it. Nobody doubts dates.",
+"I lied, and it was all plausible. I feel slightly ill.",
+"Who'd suspect me of cheating? I'm usually the one reporting it.",
+"I let it correct my fib. Nobody suspects what they've corrected."
+]
+},
+"check/roguery/failed": {
+"man": [
+"My sleight of hand needs more sleight.",
+"I was sneaking beautifully until I cleared my throat.",
+"I said Tuesday, then Wednesday. That's what sank the lie.",
+"It found a hole in my story. I'd have found it too.",
+"I said I was nobody important. I couldn't make it sound true."
+],
+"woman": [
+"Caught cheating. After everything I've said about cheats.",
+"Don't laugh. It was a good lie, badly delivered.",
+"I was creeping, and I shushed you. Too loudly, it seems.",
+"So much for my lie. I answered its question in full.",
+"I whispered a remark while sneaking. It was a good remark."
+]
+},
+"check/smithing/likely": {
+"man": [
+"Cherry red, then orange. One hammers at orange.",
+"Filing goes one way only. Away from you. Away.",
+"Metal gives at the rivets. Nobody looks at the rivets.",
+"I count my hammer blows. The smith says nobody does.",
+"Iron bends, steel springs back. I'll find out which it is."
+],
+"woman": [
+"I'll need oil, a file, and no suggestions.",
+"Use the flat of the hammer, never the edge.",
+"Rust comes off with sand, not scrubbing. Hand me some sand.",
+"Bend metal slowly and it stays bent. Haste makes it spring.",
+"I've views on the fort's anvil. Let me demonstrate them."
+]
+},
+"check/smithing/risky": {
+"man": [
+"Cold iron cracks. I've said so for years.",
+"One blow too many and it shears. I tend to add one.",
+"Orange is good heat, yellow's too much. I mix them up.",
+"The file's too coarse for this. I'll leave scratches, I fear.",
+"I told the smith it was simple. I'd like to apologise early."
+],
+"woman": [
+"Tongs confuse me. There, you've heard it from me.",
+"How hot is hot enough? The smith just shrugged at me.",
+"It'll snap at the thinnest part. I'd love to be mistaken.",
+"I hold the hammer too near the head. The smith winces.",
+"Bad metal hides its flaws. I can't find any, which worries me."
+]
+},
+"check/smithing/worked": {
+"man": [
+"It bent at the rivets. The rivets, as I said.",
+"Filed to a hair. Run a thumb along it. Carefully.",
+"Somebody fetch the smith. I have a few pointers now.",
+"That's tempering, that is. You may ask me about tempering.",
+"Hear that ring? A dull one means a crack. It isn't dull."
+],
+"woman": [
+"It bent where I wanted, and it stayed there.",
+"Smooth as a coin. I shan't be modest about that filing.",
+"Sand took the rust off. You were all going to scrub.",
+"The smith took my hammer away once. Look at that bend!",
+"I smell of hot iron, and I've won an argument with it."
+]
+},
+"check/smithing/failed": {
+"man": [
+"The iron was brittle all through. I declared it sound.",
+"I quenched it too fast. It's in all the manuals.",
+"Dull clank. That's the noise of me being mistaken.",
+"I filed off more than I meant. One can't file it back.",
+"I struck it cold. I give talks about striking it cold!"
+],
+"woman": [
+"Too much hammer. I was making a point.",
+"It's sprung back. I bent it, and it has reconsidered.",
+"The smith must never learn which end I hammered.",
+"There was a flaw inside the metal. I want that noted.",
+"I overheated it. The smith warned me, and I argued."
+]
+},
+"check/spirit/likely": {
+"man": [
+"Amen goes at the end, and only there.",
+"You bow from the waist. Nodding is for neighbours.",
+"It's a litany, not a chant. Chants repeat.",
+"I've debated with priests. Praying is far easier.",
+"Spirits expect their full titles. I've memorised the titles."
+],
+"woman": [
+"Hands together, thumbs crossed. Thumbs, everyone.",
+"They'll answer me. I'm very clear in my prayers.",
+"This prayer is older than the temples. I'll do it justice.",
+"Nobody mumble the amen. I'll hear it, and so will they.",
+"One lights the candle from the left. The spirits notice."
+]
+},
+"check/spirit/risky": {
+"man": [
+"My prayers tend to turn into arguments.",
+"Which saint is it for roads? I've mixed up two.",
+"I once corrected a priest mid prayer. That may count against me.",
+"Spirits come when they like. I find that very unprofessional.",
+"One has to be humble for this. Priests say I'm not."
+],
+"woman": [
+"Does one kneel for the blessing or after it? This matters.",
+"I only know the long prayer. Spirits may not wait.",
+"What if a spirit comes and knows more than I do?",
+"Faith isn't my best subject. I'd hoped it wouldn't come up.",
+"I ask the gods too many questions. They've stopped answering."
+]
+},
+"check/spirit/worked": {
+"man": [
+"Full titles, as I said. Spirits appreciate it.",
+"That was a blessing, not luck. Kindly don't call it luck.",
+"Heard, and straight away. Priests take all morning.",
+"The gods agree with me. I always suspected it.",
+"I felt something answer my prayer. I've no footnote for that."
+],
+"woman": [
+"You see why I insist on a proper amen?",
+"The spirits heard me out. Hardly anyone does that.",
+"My prayer was answered, and I hadn't reached the main point.",
+"I asked politely and precisely. Spirits do like precisely.",
+"I'll thank the spirits tonight. There's a set form of words."
+]
+},
+"check/spirit/failed": {
+"man": [
+"The gods are silent. I don't care for being ignored.",
+"Perhaps I shouldn't have numbered my prayers. No answer.",
+"That spirit was listening until I brought up doctrine.",
+"I prayed to the letter. I'd like to know which letter.",
+"The other knee might have helped my prayer. It's disputed."
+],
+"woman": [
+"I offered the spirits some suggestions. They've gone.",
+"Unanswered. I'll ask a priest, and I'll hate asking.",
+"I skipped a line of the prayer. They noticed. I would.",
+"Nobody prays at this hour. I knew that, and I prayed.",
+"I prayed to be proved clever. I suppose they could tell."
+]
+},
+"check/survival/likely": {
+"man": [
+"Kindling goes in loosely. Fire needs air, as I said.",
+"It's a bowline you want, not a granny knot.",
+"Walk beside the trail, not on it. You're treading on evidence.",
+"Swallows fly low ahead of rain. I always look.",
+"Tracks fill with water slowly. I can work out the hour."
+],
+"woman": [
+"A snare goes a hand above the ground. One hand.",
+"Birch bark lights even when it's wet. You're welcome.",
+"I smell rain. Two hours off, or a little under.",
+"Camp uphill of the water, never beside it. Remember that.",
+"Smoke stays low when the weather's turning. I'll use that."
+]
+},
+"check/survival/risky": {
+"man": [
+"Who has dry tinder? I was so busy reminding you all.",
+"My map's accurate. It's the land I can't follow.",
+"I can list nine ways to light a fire. Two have worked.",
+"I say it won't rain. Keep a cloak handy anyway.",
+"This trail's a day old, or a week. I've argued both."
+],
+"woman": [
+"I learned snares from a diagram. It had no rabbit in it.",
+"One of my knots slips. I honestly can't say which.",
+"Those could be our own tracks. I'd rather find out quietly.",
+"The wind's turned, so the scent's gone. I'm not hopeful.",
+"Living wild doesn't suit me. The wild never listens."
+]
+},
+"check/survival/worked": {
+"man": [
+"Air underneath, you see. Now that's a fire.",
+"You may all stop offering me the map.",
+"The bowline did it. Nobody ever thanks the bowline.",
+"Old tracks have soft edges. That's all I went by.",
+"The trail went where I said. I was beginning to wonder."
+],
+"woman": [
+"I forecast that weather at breakfast. Who was listening?",
+"One bent blade of grass gave me the trail. One blade.",
+"Birch bark! I've carried it for weeks, and you all laughed.",
+"One hand off the ground, and the snare worked. Measured, naturally.",
+"I could live out here a month. I'd miss being asked things."
+]
+},
+"check/survival/failed": {
+"man": [
+"I forecast sunshine. I'd like that forgotten.",
+"Those tracks were ours. I'd estimated their age and everything.",
+"The knot came undone. A bowline doesn't come undone.",
+"North is behind us. It's usually in front of me.",
+"I built the fire upwind of us. I do know upwind."
+],
+"woman": [
+"Green sticks. I gathered green sticks, like a beginner.",
+"I lost the trail while I was pointing it out.",
+"The fire went out. I'd just finished praising it.",
+"That snare was a finger too high. One finger!",
+"My trap went off by itself. It isn't meant to have opinions."
+]
+},
+"check/tailoring/likely": {
+"man": [
+"Short threads don't tangle. Long ones are for the lazy.",
+"It's a backstitch, not a running stitch. A backstitch holds.",
+"Cloth stretches on the slant. I'm allowing for that.",
+"Leather wants a wedge point needle. I carry my own.",
+"Cut thread at an angle. Then it finds the needle's eye."
+],
+"woman": [
+"Pin it, then sew it. Everyone skips the pins.",
+"Has somebody got beeswax? Thread behaves with beeswax.",
+"I'll sew from the inside, where the seam belongs.",
+"Hem isn't the word, to be precise. It's a fell seam.",
+"Thimble on the middle finger. Not the thumb, whatever you've seen."
+]
+},
+"check/tailoring/risky": {
+"man": [
+"I judge other people's hems. I rarely sew my own.",
+"I measured the cloth with string. I don't trust the string.",
+"If the cloth frays, I shall have nothing to sew to.",
+"The needle's too thick for this. It'll leave holes, I'm afraid.",
+"I've bought good thread and I've no idea how to use it."
+],
+"woman": [
+"Don't look at the back of my sewing. Promise me.",
+"My stitches lean. I can't get them to stand up.",
+"I've told tailors to their faces that it's easy. It isn't.",
+"There's not enough thread. I measured, and there's not enough.",
+"It'll pucker at the corner. Corners are where I come unstuck."
+]
+},
+"check/tailoring/worked": {
+"man": [
+"Not one loose thread. I'd have mentioned it.",
+"Backstitch, as I said. Pull at it if you doubt me.",
+"Find the seam. Look harder. You still can't, can you?",
+"My brother used to mock my darning. Look at that darning.",
+"That's a tailor's knot. I'd happily talk for an hour about it."
+],
+"woman": [
+"Twelve to the inch, all the way along. Do count.",
+"It's darned, not patched. Patches are for people in a hurry.",
+"Any tailor would charge double for that seam. I've asked.",
+"I used pins, and it hasn't puckered. Draw your own conclusions.",
+"The pattern meets at the seam. Nobody ever bothers with that."
+]
+},
+"check/tailoring/failed": {
+"man": [
+"I've sewn it inside out. Quite beautifully, inside out.",
+"Blunt scissors chew. I said so, and then I used them.",
+"The cloth's an inch short. I cut by eye. I never do.",
+"The seam's split. A backstitch would've held. I was hurrying.",
+"I cut on the line. One's meant to cut outside it."
+],
+"woman": [
+"I skipped the pins. I, of all people, skipped the pins.",
+"Eleven stitches to the inch. That's where it gave.",
+"I'd call that a tear now, rather than a seam.",
+"The weave ran the other way. I never checked the weave.",
+"Crooked! I'll be unpicking that seam in my sleep."
+]
 }
 },
 "own": {

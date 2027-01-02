@@ -4218,6 +4218,1350 @@
 "Do they speak of me when I'm gone? They must.",
 "I shall choose a favourite soon. Let them strive."
 ]
+},
+"check/alchemy/likely": {
+"man": [
+"Stand upwind, mortals. I am about to mix.",
+"I have already decided what colour it will turn.",
+"Even sulphur smells sweet when I pour it.",
+"This mixture will obey me.",
+"Uncork that. A god does not fumble with corks."
+],
+"woman": [
+"Salts first, then acid. I decreed the order.",
+"Bring my vials, and be grateful you may carry them.",
+"At ten I mixed tinctures. The apothecary bowed.",
+"It will fizz when I permit it.",
+"You may keep the empty flask. Treasure it."
+]
+},
+"check/alchemy/risky": {
+"man": [
+"This powder does not know who I am.",
+"Step back, mortal. The flask may prove disloyal.",
+"A smudged label? Today, of all days?",
+"If it bursts, you will blame the glass.",
+"I dislike that smell. I shall pour regardless."
+],
+"woman": [
+"A god does not read recipes. I regret that slightly.",
+"Should my eyebrows burn, nobody will mention it.",
+"The acid may defy me. Shield me, mortals.",
+"I have never mixed this. It should feel honoured.",
+"Even I am uneasy about this potion."
+]
+},
+"check/alchemy/worked": {
+"man": [
+"The powders obeyed. They had no choice.",
+"I commanded a reaction, and it reacted.",
+"Keep the cork, mortal. A god's potion was in it.",
+"Not one drop dared to spill.",
+"Breathe deeply. Those fumes are my will."
+],
+"woman": [
+"Write down my recipe. Future apothecaries will need it.",
+"The apothecary who dismissed me should have seen that mixture.",
+"It fizzed exactly when I wished.",
+"You may kiss the flask, mortal. Once.",
+"My potion worked. Now bring me clean water."
+]
+},
+"check/alchemy/failed": {
+"man": [
+"The powder was stale. I was flawless.",
+"That mixture has betrayed me.",
+"Insolent flask. I gave it no leave to do that.",
+"Cough quietly, mortals. I am displeased enough.",
+"I poured too soon. You will forget I said so."
+],
+"woman": [
+"It curdled? In my presence?",
+"This stench is beneath me. Fan me.",
+"My potion failed. I do not like those words.",
+"Throw that bottle away. I cannot look at it.",
+"I added one pinch for glory. It was too much."
+]
+},
+"check/animal-handling/likely": {
+"man": [
+"It may eat from my palm. A rare honour.",
+"Beasts have always known what I am.",
+"Put the whip away. My voice is enough.",
+"Look at me. Now be calm.",
+"Watch its ears, mortal. They will bow first."
+],
+"woman": [
+"I shall permit it to be stroked.",
+"Be still, mortals. You will frighten my newest worshipper.",
+"Heel. I am worth following.",
+"Geese used to follow me to the temple. Naturally.",
+"Bring oats. I reward those who kneel early."
+]
+},
+"check/animal-handling/risky": {
+"man": [
+"It has not lowered its eyes. That worries me.",
+"Should it bite a god, look away.",
+"If it growls, it simply has not recognised me.",
+"I offer it oats. It may prefer my fingers.",
+"It may never have been taught reverence. Approach slowly."
+],
+"woman": [
+"Come gently. That is a command, and a hope.",
+"I may not be able to tame this one.",
+"Cats ignore me. I fear this will too.",
+"Be tame. I would rather not be trampled.",
+"Have bandages ready, mortal. Beasts can be ignorant."
+]
+},
+"check/animal-handling/worked": {
+"man": [
+"It is calm. It has met its god.",
+"Give it a handful of oats. It worshipped properly.",
+"It came to heel quicker than you did, mortal.",
+"Good. You may lean your head on me.",
+"I spoke softly, and it settled. I am pleased."
+],
+"woman": [
+"There. No more fear. I have forbidden it.",
+"It let me scratch its neck. Wise.",
+"One whistle. I needed only one whistle.",
+"See how it gazes, mortals? Adore me like that.",
+"Such warm breath on my hand. I shall allow it."
+]
+},
+"check/animal-handling/failed": {
+"man": [
+"It snapped at me. At me!",
+"Untamed, and unblessed. Let it sulk.",
+"I offered my palm, and it refused. Incredible.",
+"It would not heel. We shall not speak of it.",
+"No beast has ever turned its back on me."
+],
+"woman": [
+"You moved, mortal. That is what spooked it.",
+"It still fears me. I wanted its love.",
+"I take back my oats. It has earned none.",
+"Stop snarling. I was offering you kindness.",
+"I hummed to soothe it. It only grew angrier."
+]
+},
+"check/artistry/likely": {
+"man": [
+"My voice fills halls. A road is nothing.",
+"It shall have my second best song. That suffices.",
+"Tune the lute. I do not accompany myself.",
+"You may weep at the second verse.",
+"My lute is tuned to the heavens. Listen closely."
+],
+"woman": [
+"Hymns are usually sung to me. Today I sing.",
+"Carry my paints, mortal, and do not breathe on them.",
+"It will beg me for an encore.",
+"Clear a stage for me. This road will do.",
+"I paint only masterpieces. This will be another."
+]
+},
+"check/artistry/risky": {
+"man": [
+"The high note may refuse me. Insolent note.",
+"I know one hymn, and it is about me.",
+"Applaud early, mortals. I may need it.",
+"Lutes have never liked me.",
+"My ballad has forty verses. It may not last."
+],
+"woman": [
+"If I miss a step, the music was wrong.",
+"My throat is dry. My solo is in danger.",
+"I was always given the lead. I never rehearsed.",
+"Should my voice crack, mortal, you sing louder.",
+"I paint badly. There, a god has confessed."
+]
+},
+"check/artistry/worked": {
+"man": [
+"My song has conquered. Hum it with reverence.",
+"Weep freely, mortals. My singing does that.",
+"Every note arrived when summoned.",
+"After such a performance, you bow. I do not.",
+"They always told me to sing softer. Fools."
+],
+"woman": [
+"It has seen me dance. It is blessed.",
+"That verse will be sung in my temples.",
+"I even enjoyed the chorus. I rarely enjoy anything.",
+"I acted humble, and it believed me. Astonishing.",
+"An encore? No. Leave it longing for my song."
+]
+},
+"check/artistry/failed": {
+"man": [
+"No applause? None? For my singing?",
+"The tune was unworthy of my voice.",
+"I sang, and it was not moved. Barbaric.",
+"That last note never happened, mortals.",
+"My voice cracked. Fetch honey, at once."
+],
+"woman": [
+"Burn that song. I never wish to hear it again.",
+"It does not deserve my art.",
+"I forgot the words. I, who am in hymns.",
+"That performance failed. Clap anyway, mortals.",
+"My paint ran. Even colours desert me now."
+]
+},
+"check/athletics/likely": {
+"man": [
+"Heavy? Not once a god leans on it.",
+"I could climb this before you finish praying.",
+"Chalk for my palms, mortal. Be quick.",
+"I run each dawn, so the sun can see me.",
+"One push from me is plenty."
+],
+"woman": [
+"My balance is divine. Watch my feet.",
+"Count my strides, mortals. There will be few.",
+"They carried me everywhere as a girl. I climbed anyway.",
+"I bend my knees for lifting, never for kneeling.",
+"Lifting is simple. I refuse to accept the weight."
+]
+},
+"check/athletics/risky": {
+"man": [
+"Should I fall, mortals, be soft beneath me.",
+"My shoulder still aches from yesterday. Tell nobody.",
+"I have sat too long. My legs object.",
+"My arms have blessed thousands. They have lifted very little.",
+"My arms are tired. I never permitted that."
+],
+"woman": [
+"If I slip, you will call it a descent.",
+"Rub my calves, mortal. They may cramp.",
+"I doubt my arms. I have never doubted anything.",
+"Should I stumble, you will all kneel at once.",
+"If I fall, the ground had better be worthy of me."
+]
+},
+"check/athletics/worked": {
+"man": [
+"My legs have served me well. They may rest.",
+"Bring water. Your god has exerted himself.",
+"One heave. That was all I granted it.",
+"You may carry me now. I have earned it.",
+"I pushed, and the world made room."
+],
+"woman": [
+"Observe, mortals. I am barely breathing hard.",
+"My feet never once disobeyed.",
+"So much for those who told me to sit gracefully.",
+"Such strength, and you get to march beside it.",
+"I ache everywhere. It is a glorious ache."
+]
+},
+"check/athletics/failed": {
+"man": [
+"My knees buckled. They will be punished.",
+"The ground has touched me. Unforgivable.",
+"Too heavy. I never thought to say that.",
+"Help me up, mortal, and say nothing.",
+"I ran out of breath. I, of all beings."
+],
+"woman": [
+"You saw me stumble. Now unsee it.",
+"I pushed. It ignored me. Explain this, somebody.",
+"I landed badly. A god should never land.",
+"I have pulled something. Carry me, reverently.",
+"I lost my balance. Heaven tilted without warning me."
+]
+},
+"check/cooking/likely": {
+"man": [
+"This needs salt, and my blessing.",
+"Stoke the fire, mortal. I am cooking.",
+"Your tongues are about to be honoured.",
+"I can smell when butter is ready to obey.",
+"Low heat. A god is in no hurry."
+],
+"woman": [
+"Bring pepper. I season as I rule, generously.",
+"Offerings are brought to me. Today I cook one.",
+"I shall taste it first. That is the law.",
+"Sharpen my knife. Onions will weep before me.",
+"Nobody stirs my pot but me."
+]
+},
+"check/cooking/risky": {
+"man": [
+"I have only ever been served. This may burn.",
+"Eat it with faith, mortals. You will need faith.",
+"How much salt? Nobody tells a god these things.",
+"The sauce may split. I have forbidden it twice.",
+"I trust my palate. I do not trust this pan."
+],
+"woman": [
+"I was kept out of kitchens. You may learn why.",
+"If it is inedible, you will still praise it.",
+"It smells doubtful, even to a god.",
+"Ready a bucket, mortal. My stews catch fire.",
+"If my stew burns, the fire will answer to me."
+]
+},
+"check/cooking/worked": {
+"man": [
+"Eat slowly. You are tasting my will.",
+"Lick the spoon, mortal. I bestow it.",
+"The salt is perfect. I told it to be.",
+"This dish deserves its own feast day. Arrange it.",
+"Scrape the pot clean. Waste none of my grace."
+],
+"woman": [
+"Delicious, as I ordained.",
+"Tell the cook at the fort. Watch them tremble.",
+"I would accept this dish on my own altar.",
+"You may have seconds. I am feeling merciful.",
+"I made that flavour. It did not exist before me."
+]
+},
+"check/cooking/failed": {
+"man": [
+"Burnt. The fire forgot whom it served.",
+"It tastes of ash. Take it from my sight.",
+"Swallow, mortal. I cooked it, so it is holy.",
+"Too much salt. I was too generous.",
+"I have ruined a meal. I never ruin anything."
+],
+"woman": [
+"This dish is unworthy of even you.",
+"Raw in the middle? How dare it?",
+"Scrape the pan, mortal. I shall be elsewhere.",
+"I wanted you all to praise my cooking.",
+"My sauce curdled the moment I trusted it."
+]
+},
+"check/crafting/likely": {
+"man": [
+"Timber does as I tell it.",
+"A peg here, and it will hold for centuries.",
+"The saw will sing for me. Listen.",
+"Plane the wood smooth. It is about to meet greatness.",
+"Hand me the hammer. This wood has waited for me."
+],
+"woman": [
+"Pass the chisel handle first, and with respect.",
+"I built my own shrine at nine. This is easier.",
+"My knots do not loosen. I forbid them.",
+"Save my sawdust afterwards. The faithful will want it.",
+"Glue, clamps and my patience. It will hold."
+]
+},
+"check/crafting/risky": {
+"man": [
+"The hammer is beneath me. I may miss.",
+"I have ordered shrines built. I never watched how.",
+"It may wobble. You will not remark upon it.",
+"Stand elsewhere, mortal. My planks have been known to fall.",
+"My saw strays from the line. The line was perfect."
+],
+"woman": [
+"No carpenter ever let me hold the saw. Cowards.",
+"Pray for my knots. Pray loudly.",
+"Hold the nail, mortal. I might strike your thumb.",
+"I am unsure of this joint. Savour my honesty.",
+"Everyone praised the stool I built. It collapsed later."
+]
+},
+"check/crafting/worked": {
+"man": [
+"It holds. I told the nails to.",
+"Carve my name into the wood. Large.",
+"Never again shall I need a carpenter.",
+"You may knock on my woodwork, mortal. Reverently.",
+"Not one splinter. I am merciful to my faithful."
+],
+"woman": [
+"That joint is as straight as my own back.",
+"Keep the hammer I used. It is a relic now.",
+"Such fine joinery, and from divine hands. Kneel.",
+"These hands were meant for blessings. They hammer beautifully.",
+"It creaked once. I gave it a look."
+]
+},
+"check/crafting/failed": {
+"man": [
+"The nail bent. It should have bowed.",
+"Bring better wood. This has insulted me.",
+"Crooked? My work? Look again, mortal.",
+"My knot slipped. I had faith in that knot.",
+"My finest joint, and it lasted one breath."
+],
+"woman": [
+"Who gave a god a blunt saw?",
+"Gather up those splinters, and hide them.",
+"It fell down before me. I wanted it standing.",
+"I measured it perfectly. The plank disagreed.",
+"I sawed along the line, and still nothing fits."
+]
+},
+"check/doctor/likely": {
+"man": [
+"Hold still. A god is tending you.",
+"This fever will leave when I dismiss it.",
+"Boil the needle. I touch nothing unclean.",
+"My bandages are blessed. By me.",
+"Rest easy. No patient of mine dares to die."
+],
+"woman": [
+"Healing is what people pray to me for.",
+"Give me clean linen and some silence.",
+"Bitter medicine, but from my hand. Be grateful.",
+"It will be well again. The healer has spoken.",
+"Show me where it hurts. Pain is not permitted here."
+]
+},
+"check/doctor/risky": {
+"man": [
+"This sickness may not know my name.",
+"The stitches might be crooked. Call them my signature.",
+"Two medicines, one spoon. Even a god could guess wrong.",
+"If the fever stays, it defies me, not you.",
+"People beg me for cures. Today I need a miracle."
+],
+"woman": [
+"My touch may not heal this. Find more bandages.",
+"I never fall ill. How would I know the cure?",
+"This splint is a guess. Gods dislike guessing.",
+"Do not die under my hands. I forbid it.",
+"What if the pulse will not listen to me?"
+]
+},
+"check/doctor/worked": {
+"man": [
+"Healed. Now it can build me a temple.",
+"The fever knelt, and left.",
+"Admire the stitches. Do not touch them.",
+"It is cured because I wished it.",
+"No payment for the cure. Worship will do."
+],
+"woman": [
+"Well again, and by my hand. Rejoice.",
+"That pulse beats in my honour now.",
+"The medicine was ordinary. The healer was not.",
+"It hurt, and I ended that. I am content.",
+"Let my patient sleep. It will wake up devoted."
+]
+},
+"check/doctor/failed": {
+"man": [
+"My cure was refused. Refused!",
+"It wanted a healer, and got only a god.",
+"Wrong ointment. Wipe it off, and look away.",
+"The fever has outranked me.",
+"I laid my hands on it, and nothing healed."
+],
+"woman": [
+"My bandage came loose. Even linen defies me.",
+"My patient is no better. That is hard to say.",
+"Find it a physician. A god permits it.",
+"Why does it still hurt? I ordered otherwise.",
+"That medicine disgraced me. Pour it away."
+]
+},
+"check/intimidation/likely": {
+"man": [
+"Kneel. I dislike repeating myself.",
+"It will tremble. Everything does, in the end.",
+"Let my shadow fall on it. That usually suffices.",
+"One frown from me, and it will beg.",
+"Fear me now, and I will be merciful."
+],
+"woman": [
+"I need no threats. I need only to approach.",
+"Look away, all of you. My wrath is bright.",
+"Watch it discover whom it has offended.",
+"Tremble. It is the correct greeting.",
+"I will turn my full gaze upon it. Pity it."
+]
+},
+"check/intimidation/risky": {
+"man": [
+"What if it looks at me and feels nothing?",
+"My glare may be wasted on this one.",
+"It should fear me. I sense that it does not.",
+"Thunder would help my threat. Where is my thunder?",
+"Look terrified, all of you. It may catch on."
+],
+"woman": [
+"As a girl I was called sweet. That worries me.",
+"If it laughs at my wrath, we leave.",
+"I can threaten lightning. I cannot promise it.",
+"This may have no sense of awe at all.",
+"Should my stare fail, leave me alone a while."
+]
+},
+"check/intimidation/worked": {
+"man": [
+"It trembled. Correct.",
+"My gaze alone did that. Imagine my anger.",
+"Fear is acceptable. Love can come later.",
+"Enough. I accept its terror.",
+"Calm yourselves. That wrath was not for you."
+],
+"woman": [
+"How quickly it remembered its place.",
+"One step closer, and its courage was gone.",
+"I had barely begun to frown. It gave in already.",
+"That was a good scowl. I will keep it.",
+"Awe suits it. I am no longer angry."
+]
+},
+"check/intimidation/failed": {
+"man": [
+"It met my glare. And stayed!",
+"My wrath has been ignored. I feel quite cold.",
+"Is it blind? I was terrifying.",
+"Not one tremble. What insolence.",
+"I glared until my eyes watered. Nothing."
+],
+"woman": [
+"I threatened it with ruin, and it seemed bored.",
+"Did I look gentle? Answer carefully.",
+"That stare has emptied temples. Why not today?",
+"It finds me harmless. I will brood on that.",
+"I loomed. It did not notice me looming."
+]
+},
+"check/leadership/likely": {
+"man": [
+"Listen well. My orders are a gift.",
+"Everyone to your places. I chose them for you.",
+"Watch my hand. When it falls, you move.",
+"You will be calm, because I am calm.",
+"No debate. I will give the order myself."
+],
+"woman": [
+"Form up behind me. It is the best view.",
+"It will heed my command. The sun does.",
+"I was giving orders in my cradle.",
+"Leave the deciding to me. It will rest you.",
+"Obey quickly, and I will remember your names."
+]
+},
+"check/leadership/risky": {
+"man": [
+"My plan is sacred. It is also rather thin.",
+"Obey me, even if I sound unsure.",
+"It has not agreed to be led. I sense trouble.",
+"Captains practise this. I assumed I need not.",
+"I usually command people to fetch supper. This is harder."
+],
+"woman": [
+"If my order is foolish, obey it beautifully.",
+"I commanded servants, never anything like this.",
+"Do not all look at me. No, do.",
+"Left, or right? A god should know which to order.",
+"My plan came in a dream. I woke too early."
+]
+},
+"check/leadership/worked": {
+"man": [
+"You obeyed, and it went well. Notice that.",
+"My order was perfect. Your obeying was acceptable.",
+"Everyone moved when I decreed it. Glorious.",
+"I led, and even this one followed.",
+"Good, my faithful. You followed orders like one body."
+],
+"woman": [
+"One command, and the world arranged itself.",
+"At councils they let me speak last. Never again.",
+"My plan succeeded. Learn it by heart.",
+"How restful, to be obeyed.",
+"Well followed. I may keep this squad."
+]
+},
+"check/leadership/failed": {
+"man": [
+"I commanded, and nothing happened. Nothing!",
+"My plan was divine. Its followers were not.",
+"Who turned left? I decreed right.",
+"Forget that order. I am composing a better one.",
+"I led you poorly. Nobody is to write it down."
+],
+"woman": [
+"You all heard my order, and still it went wrong.",
+"My own plan has embarrassed me.",
+"I said advance. Was that so hard to worship?",
+"I gave three commands. Which one did you obey?",
+"My command was clear. Your ears will answer for it."
+]
+},
+"check/lore/likely": {
+"man": [
+"The legends are about me. I know them well.",
+"Old writing? I read it as you read signs.",
+"Scholars guess at this. I remember.",
+"Ancient kings left notes for me. I read them.",
+"Page ninety of the old chronicle. Look it up."
+],
+"woman": [
+"I grew up in the temple library. Ask me.",
+"This legend is older than your kingdom. Listen.",
+"The histories got me wrong. They got this right.",
+"Every rune bows to me eventually.",
+"I read every book that mentions gods. Naturally."
+]
+},
+"check/lore/risky": {
+"man": [
+"This script is older than I admit to being.",
+"I had books read to me. I often dozed.",
+"My memory of this chapter is not divine.",
+"If I misread this, blame the scribe.",
+"There is a gap in my learning. It is here."
+],
+"woman": [
+"I only studied the chapters about myself.",
+"These runes refuse to introduce themselves.",
+"Which dynasty was it? Their names always bored me.",
+"A wrong word could wake a curse. I hesitate.",
+"I know the prophecy. I forget what it wanted."
+]
+},
+"check/lore/worked": {
+"man": [
+"The old book agreed with me. Wise book.",
+"History went exactly as I remembered it.",
+"I read the runes, and they confessed.",
+"That legend was waiting for me to tell it.",
+"Bow to the scholar as well as the god."
+],
+"woman": [
+"They hid the old scrolls from me. I read them.",
+"Just as it was written. I approve of the author.",
+"My learning has served you. Light me a candle.",
+"You doubted my history. I forgive you, today.",
+"So the prophecy was right. It had good taste."
+]
+},
+"check/lore/failed": {
+"man": [
+"The chronicle lied to me. To me!",
+"Wrong legend. I was certain it was mine.",
+"I misread one rune. The scribe wrote it badly.",
+"Hide that book where no worshipper will find it.",
+"I improved the old legend. Apparently that mattered."
+],
+"woman": [
+"I quoted the prophecy, and it meant somebody else.",
+"Nine years of study, and I misread a word.",
+"The old tongue has changed without my consent.",
+"Close the book. I am not speaking to it.",
+"I did not know the old answer. How unpleasant."
+]
+},
+"check/magic/likely": {
+"man": [
+"Mages borrow this power. I own it.",
+"Feel the air bend? It knows I am casting.",
+"One spell. Try to look worthy of it.",
+"My miracle is nearly ready. Have faith.",
+"This spell begged to be cast by me."
+],
+"woman": [
+"You call it magic. I call it my mood.",
+"Cover your eyes. My magic is not modest.",
+"This spell was written to please me. It will work.",
+"Let the magic gather. It likes to be near me.",
+"Other people's charms are toys. Behold a real spell."
+]
+},
+"check/magic/risky": {
+"man": [
+"The magic feels reluctant. I am not used to that.",
+"If my miracle fails, call it a warning.",
+"This spell has a will. So have I.",
+"My power is sleeping. I must wake it rudely.",
+"Stay close. I cannot say where this spell will land."
+],
+"woman": [
+"Even I distrust this spell.",
+"Half the incantation has left me. I command it back.",
+"Pray to me now. The spell could use it.",
+"I dreamt that this magic failed. My dreams are true.",
+"It could turn on me. What spell would dare?"
+]
+},
+"check/magic/worked": {
+"man": [
+"A miracle. You are welcome.",
+"Let the bards know. I cast it without effort.",
+"That was magic at its most obedient.",
+"You felt that spell? That was my grace.",
+"I cast it, and the world corrected itself."
+],
+"woman": [
+"My spell landed. The heavens must be jealous.",
+"Did you see my miracle? Describe it to me.",
+"They tested me for magic as a girl. Test me now.",
+"Now a god must sleep. Miracles are tiring.",
+"I wished, I cast, and it was so."
+]
+},
+"check/magic/failed": {
+"man": [
+"No miracle? Look again.",
+"The magic went elsewhere. It will come back ashamed.",
+"I spoke the spell, and the air ignored me.",
+"That was not my spell. I disown it.",
+"Why do I feel ordinary? My magic has gone."
+],
+"woman": [
+"My own spell disobeyed me. I am wounded.",
+"There was a spark of magic. Say you saw it.",
+"The miracle went wrong. I admit it quietly.",
+"Words of power, and no power. Outrageous.",
+"You prayed too faintly. The spell starved."
+]
+},
+"check/melee/likely": {
+"man": [
+"It will be struck by a god. Lucky thing.",
+"Stand back. Greatness needs room to swing.",
+"Three blows, perhaps two. I am in good temper.",
+"No one is to help me. I fight alone.",
+"Let it strike back. I will find it charming."
+],
+"woman": [
+"My guard has never been broken. Today changes nothing.",
+"Raise your guard. I want a worthy fight.",
+"I was raised to bless. I preferred to hit.",
+"Come within my reach. It is an honour.",
+"I will strike, and it will fall at my feet."
+]
+},
+"check/melee/risky": {
+"man": [
+"It may knock me down. Me. I can picture it.",
+"My left side is open. Guard it with your lives.",
+"There is doubt in my fists. Is this how you live?",
+"Nobody has ever dared to punch me. I dread it.",
+"If I lose, it was a duel, and noble."
+],
+"woman": [
+"This one could hit harder than I do.",
+"My footwork is for processions, not for fights.",
+"If I am beaten, sing something grand.",
+"I fought a statue as a girl. It won.",
+"I ought to duck. Gods do not duck."
+]
+},
+"check/melee/worked": {
+"man": [
+"Victory. My knuckles should be kissed.",
+"It fought a god. Let that comfort it.",
+"That last blow was pure thunder.",
+"I hit it without anger. I was merely correcting it.",
+"Rub my shoulders. Your champion has won."
+],
+"woman": [
+"My strike landed exactly where I looked.",
+"They wanted me on a pedestal. I prefer winning fights.",
+"That hit felt wonderful. Find me another opponent.",
+"Cheer louder. Your god has won a fight.",
+"I struck, and it yielded. As it should."
+]
+},
+"check/melee/failed": {
+"man": [
+"It hit me, and the sky did not fall. Why?",
+"I lost a fight. Say it is not true.",
+"My guard dropped. I was admiring my stance.",
+"It must never boast of beating me. I forbid it.",
+"My swing met nothing but air. Disrespectful air."
+],
+"woman": [
+"It knocked me down. Kneel, so I am taller.",
+"Every blow I gave, it simply accepted.",
+"I wanted to win that fight. I wanted it badly.",
+"It fought without any respect for me.",
+"Beaten, and in front of my own followers."
+]
+},
+"check/mining/likely": {
+"man": [
+"Mountains make way for me. This will too.",
+"Every rock has a flaw. I, of course, do not.",
+"Stand clear of the rubble. I will make plenty.",
+"The earth is mine. I am merely digging it up.",
+"Let the pickaxe know whose hands these are."
+],
+"woman": [
+"It will crack along the grain, as I decree.",
+"They quarried marble for my statues. I watched closely.",
+"Stone dust will settle on me. I forgive it now.",
+"Hold the lantern high. I dig in glory, not gloom.",
+"This rock has waited ages for my pickaxe."
+]
+},
+"check/mining/risky": {
+"man": [
+"This rock is older than my patience. I worry.",
+"If the earth slides, dig me out before yourselves.",
+"Owning a mountain is easy. Digging is new to me.",
+"This pickaxe pulls to the left. I distrust it.",
+"Blisters from a shovel, on a god. I foresee it."
+],
+"woman": [
+"The ground may give way. It has poor manners.",
+"Where does one strike a rock? Nobody informed me.",
+"Loose stones obey no one. Keep well back.",
+"I dislike the dark under the ground. Forget that.",
+"My shovel may break. I may sulk."
+]
+},
+"check/mining/worked": {
+"man": [
+"The rock split. It knew who was knocking.",
+"Even bedrock gives in to me.",
+"Gather the rubble. Build something in my honour.",
+"My pickaxe rang like a temple bell. Fitting.",
+"I dug, and the earth yielded. Kneel beside it."
+],
+"woman": [
+"Clean through the stone. I am delighted with myself.",
+"There is grit in my teeth, and I am glorious.",
+"No miner could have dug that. Say so.",
+"That stone resisted bravely. I broke it kindly.",
+"So that is digging. I permit myself to like it."
+]
+},
+"check/mining/failed": {
+"man": [
+"The rock is still whole. I am offended.",
+"Who put such hard stone in my path?",
+"My tunnel fell in. I had already named it.",
+"I struck the rock, and my pick gave up.",
+"All that digging, only to make a god dusty."
+],
+"woman": [
+"That was a common digger's hole. Fill it in.",
+"The earth closed up again. It refuses me.",
+"My arms ache from the pick. The stone feels nothing.",
+"Rubble. I decreed a clean break.",
+"I hate this rock. I will outlive it."
+]
+},
+"check/nature/likely": {
+"man": [
+"Flowers turn towards me. This root will serve.",
+"Spring comes when I am ready. I know plants.",
+"Pick only the top leaves. The rest are beneath me.",
+"Crush that leaf. Its scent will please me.",
+"The forest has kept its best moss for me."
+],
+"woman": [
+"As a girl I was given a garden. I ruled it.",
+"This sap will do. I can smell its devotion.",
+"Do not trample the herbs. They are my subjects.",
+"Roots run deep here. I can feel them listening.",
+"Ivy yields to the patient. I can be patient."
+]
+},
+"check/nature/risky": {
+"man": [
+"Is that parsley or hemlock? A god should know.",
+"My gardeners knew plants. I knew my gardeners.",
+"Nettles do not recognise me. I expect a sting.",
+"The season is against me. I did not approve it.",
+"One of these mushrooms is loyal. Only one."
+],
+"woman": [
+"Every plant I was given died adoring me.",
+"The berries may be poison. I refuse to be poisoned.",
+"This root has no smell. I mistrust modesty.",
+"If the leaves wither, I was too radiant.",
+"I cannot tell one leaf from another. They should curtsey."
+]
+},
+"check/nature/worked": {
+"man": [
+"The right root, at the right hour. Naturally.",
+"The plants remembered who sends the rain.",
+"Let no one mow that herb again. It served me.",
+"I chose that bark myself. Praise my nose.",
+"Autumn sap, and it worked. I forgive autumn."
+],
+"woman": [
+"My herbs did that. Plant a garden for me.",
+"Even common clover works wonders in my hands.",
+"I smell of crushed mint and triumph.",
+"They mocked me for talking to plants. The plants answered.",
+"One leaf, crushed by my hand. Nothing more was needed."
+]
+},
+"check/nature/failed": {
+"man": [
+"That herb was a weed. It deceived a god.",
+"The thorns dared to touch me. Uproot them all.",
+"My own forest has denied me.",
+"I picked the leaves too late. Summer should have waited.",
+"It was not even sage. I was so sure."
+],
+"woman": [
+"The root rotted in my hand. In mine!",
+"These flowers failed me. None will bear my name.",
+"Moss, of all things, has humbled me.",
+"Burn the leaves I picked. They served nobody.",
+"I trusted that bark, and it was useless to me."
+]
+},
+"check/negotiation/likely": {
+"man": [
+"I will name the price. It will agree.",
+"My presence is worth half the bargain already.",
+"It gets my favour, and I get everything else.",
+"Speak your terms. I may even listen.",
+"Nobody haggles with a god. They accept, and bow."
+],
+"woman": [
+"A generous offer. I make no other kind.",
+"My smile goes on the scales too. Weigh it.",
+"I was bargaining with priests at twelve. They lost.",
+"Let it refuse twice. It will accept my third offer.",
+"My opening price is an honour. My next is higher."
+]
+},
+"check/negotiation/risky": {
+"man": [
+"It may want coin. I only brought glory.",
+"What does a loaf cost? I never had to know.",
+"My terms are fair to me. That may be noticed.",
+"Gods are not taught to persuade. I feel that now.",
+"It could refuse my offer. People so rarely do."
+],
+"woman": [
+"Bargaining means giving something up. I dislike it already.",
+"Must I be polite? That may cost us the deal.",
+"It may haggle me down. Nobody takes me down.",
+"Signal if my offer insults it. I never notice.",
+"I refuse to haggle. That may ruin the bargain."
+]
+},
+"check/negotiation/worked": {
+"man": [
+"Agreed. It gave little, and gained my favour.",
+"The price was mine from the beginning.",
+"I charmed it into a deal. Few deserve that.",
+"A bargain with a god is forever. Witness it.",
+"It accepted my offer. They always do, eventually."
+],
+"woman": [
+"Two offers, and it was mine. I was gentle.",
+"Seal the deal with a bow. I do not shake hands.",
+"Merchants should fear me. That was a superb bargain.",
+"I gave way a little. It felt almost generous.",
+"Signed, sealed, and entirely to my liking."
+]
+},
+"check/negotiation/failed": {
+"man": [
+"It said no to my terms. Out loud.",
+"My offer was a blessing, and it counted coins.",
+"No deal. Let it live without my favour.",
+"I named my price, and it was not honoured. Insolence.",
+"It refused my best terms. What is left?"
+],
+"woman": [
+"It preferred nothing to my offer. Nothing!",
+"I was gracious for a whole minute. No deal.",
+"It bargained as if I were anybody.",
+"Was my price too high? I am worth it.",
+"It turned down my offer. It will regret that nightly."
+]
+},
+"check/ranged/likely": {
+"man": [
+"Distance means nothing. My reach is endless.",
+"Watch the mark. I have already condemned it.",
+"The wind will drop. I have glanced at it.",
+"From here I can hit anything I disapprove of.",
+"Gods strike from afar. It is tradition."
+],
+"woman": [
+"My eye has chosen. The shot merely follows.",
+"Do not speak while I aim. Worship quietly.",
+"I hit a temple bell from the hills, as a girl.",
+"A little higher. I make allowances for the wind.",
+"I will hit it from here. It should feel flattered."
+]
+},
+"check/ranged/risky": {
+"man": [
+"The wind does not feel like mine. I may miss.",
+"If I miss, I was aiming at something worthier.",
+"The mark seems small. I am used to grander things.",
+"Stay behind me. My aim has moods.",
+"I have only ever hit things within my reach."
+],
+"woman": [
+"It is too far. Someone should move it closer.",
+"They said gods need not practise aiming. I believed them.",
+"One shot, and I already dislike where it will go.",
+"Should it fall short, you will fetch it respectfully.",
+"My fingers want to let go early. Impatient things."
+]
+},
+"check/ranged/worked": {
+"man": [
+"Struck from afar, like judgement.",
+"The mark is hit. Fate and I agreed on it.",
+"Pace out the distance. I want it remembered.",
+"You blinked? Then you missed a divine shot.",
+"My aim remains perfect. I am almost bored."
+],
+"woman": [
+"Right on the mark. I felt the wind bow.",
+"I let go, and it landed where I glanced.",
+"Archers will envy me. I understand.",
+"What an eye I have. Gaze into it. Briefly.",
+"That hit was for everyone who called me careless."
+]
+},
+"check/ranged/failed": {
+"man": [
+"I missed. The horizon got in my way.",
+"The wind will answer for that shot.",
+"My shot landed somewhere unworthy. Fetch it.",
+"It flew past. I aimed, and it flew past.",
+"My aim was merely human. Disgusting."
+],
+"woman": [
+"So far off the mark. I feel a chill.",
+"Who distracted me? Someone sighed as I aimed.",
+"My shot had its own opinion. I am furious.",
+"It fell short. I am never short of anything.",
+"I will not aim again until my eyes apologise."
+]
+},
+"check/roguery/likely": {
+"man": [
+"Locks open for their betters.",
+"I do not sneak. I pass unannounced.",
+"My lie will be kinder than the truth. Watch.",
+"A god in disguise. It will never suspect.",
+"Hand me the lockpick. I will dignify it."
+],
+"woman": [
+"I will flatter it. I know how flattery works.",
+"My fingers are light. Crowns have gone missing.",
+"Quiet feet, all of you. Let no one announce me.",
+"I slipped past temple guards nightly. This is nothing.",
+"It will believe my lie. I sound like scripture."
+]
+},
+"check/roguery/risky": {
+"man": [
+"Hiding does not suit me. I tend to shine.",
+"Lying means pretending to be less. I may fail.",
+"If I am caught sneaking, I was strolling.",
+"My lockpick may snap. I hold it like a sceptre.",
+"A god, creeping about. If it notices, I will perish."
+],
+"woman": [
+"My footsteps were trained to be heard. This is bad.",
+"It may see through my lie. I rarely need one.",
+"I cheat poorly. I am used to being let win.",
+"If it notices my fingers, distract it. Praise me loudly.",
+"Stealing makes me nervous. Gods usually just take."
+]
+},
+"check/roguery/worked": {
+"man": [
+"That was not cheating. I adjusted fate.",
+"The lie was beautiful. I nearly believed it.",
+"One twist of my fingers, and it was fooled.",
+"Unseen, unheard, and still magnificent.",
+"I stole past it like a rumour of myself."
+],
+"woman": [
+"It trusted my innocent face. Poor thing.",
+"I crept like a servant. Never mention it.",
+"My sleight of hand deserves an altar. A secret one.",
+"So this is mischief. I was denied it for years.",
+"It believed my every lie. Belief is my due."
+]
+},
+"check/roguery/failed": {
+"man": [
+"It caught me. I was too splendid to miss.",
+"My lie was doubted. I am never doubted.",
+"The lockpick broke. I refuse to be a thief again.",
+"It saw through my trick. I feel common.",
+"I crept, and I trod on a twig. Curse that twig."
+],
+"woman": [
+"It saw through me. Disguise is useless on a god.",
+"Caught with my fingers out, like a pickpocket. Me!",
+"I lied badly. People always believed me without trying.",
+"It heard me creeping. Next time, I enter with trumpets.",
+"My cheating was noticed. I blush, and I resent it."
+]
+},
+"check/smithing/likely": {
+"man": [
+"Iron bends to me sooner or later. Sooner, I think.",
+"Heat it until it glows as I do.",
+"My hammer will ring. Stand and listen.",
+"The metal will give here. I chose the spot.",
+"Work the bellows. My fire must breathe deeply."
+],
+"woman": [
+"Hand me the file. I will correct this metal.",
+"Crowns were hammered for me. I learnt by watching.",
+"Hot iron smells of offerings. I feel at home.",
+"No rivet refuses me.",
+"Gently with the tongs. Metal should adore me."
+]
+},
+"check/smithing/risky": {
+"man": [
+"This metal is proud. It may snap before it bows.",
+"My hammer blows are grand, not accurate.",
+"Sparks respect nobody. I am uneasy near them.",
+"I understand gold. Iron is a stranger to me.",
+"My hammer may crack it. Iron rarely survives my full strength."
+],
+"woman": [
+"If the metal cracks, I will hear it all night.",
+"The smith makes this seem easy. I resent that.",
+"Tongs slip in my hands. I suspect disrespect.",
+"I may bend it too far. I do that to people.",
+"What if my file only scratches it? How petty."
+]
+},
+"check/smithing/worked": {
+"man": [
+"The iron gave in. I was prepared to wait.",
+"Stamp my mark on the metal. Deep.",
+"It bent as reeds bend when I pass.",
+"Hear that ring? The metal is singing for me.",
+"No forge has seen such hammering. Inform the smith."
+],
+"woman": [
+"Not one crack. The metal was honoured to bend.",
+"I filed it smooth. Let it be grateful.",
+"Soot on my hands. I find I am proud of it.",
+"I was given jewels. I work metal better myself.",
+"That steel was stubborn. I was eternal."
+]
+},
+"check/smithing/failed": {
+"man": [
+"It snapped. Iron has no faith.",
+"My hammer struck true. The metal was false.",
+"I bent it badly. I, who bend kings.",
+"Take the tongs away. I am finished with metal.",
+"That crack in the iron runs through my pride."
+],
+"woman": [
+"I burnt the steel. The fire flattered me too long.",
+"The file broke. It was not worthy, and nor was I.",
+"Such an ugly clang. My hammer has shamed me.",
+"The metal will not bend. I have met my equal.",
+"The iron cooled too soon. It should have waited for me."
+]
+},
+"check/spirit/likely": {
+"man": [
+"I will pray. One god speaking to another.",
+"The spirits are my neighbours. They will come.",
+"Burn the incense. I wish to be received properly.",
+"Heaven never leaves my prayers waiting.",
+"Bow your heads in prayer. I will keep mine up."
+],
+"woman": [
+"Ring the bell twice. The spirits will know who calls.",
+"My prayers are not begging. They are invitations.",
+"Come, spirits. I am in a gracious mood.",
+"Kneel, and hear how a god prays.",
+"Light one candle. The spirits will find me by it."
+]
+},
+"check/spirit/risky": {
+"man": [
+"Who does a god pray to? Answer me quickly.",
+"The spirits may be jealous of me.",
+"People pray to me. I never learnt the other side.",
+"If no spirit answers, we will call it shy.",
+"I insulted heaven last week. It may remember."
+],
+"woman": [
+"Must I say please to a spirit? I fear so.",
+"My prayer may come out as a command.",
+"They might send a lesser spirit. I would notice.",
+"Too many candles, or too few? Heaven sulks over less.",
+"This rite demands humility. We are in danger."
+]
+},
+"check/spirit/worked": {
+"man": [
+"Heaven answered. It knows its equal.",
+"That blessing was overdue. I accept it.",
+"Amen, as people say to me.",
+"My prayer was granted before I finished it.",
+"The spirits leaned close to hear me. I prayed softly."
+],
+"woman": [
+"I was heard above. I am well known there.",
+"The blessing has settled. Do not fidget under it.",
+"My prayer reached them. It must have brightened their day.",
+"Even the spirits lowered their eyes to me.",
+"The spirits answered. I was less lonely for a moment."
+]
+},
+"check/spirit/failed": {
+"man": [
+"Heaven is silent. I will be silent back.",
+"My prayer was sent back to me. Unheard.",
+"No spirit came. Do they know who called?",
+"I knelt. I actually knelt, and for nothing.",
+"The gods did not answer one of their own."
+],
+"woman": [
+"So this is how an unanswered prayer tastes.",
+"Put out the incense. They do not deserve it.",
+"Am I not holy enough? Who decides that?",
+"The spirit I summoned ignored me. Strike it from my hymns.",
+"No answer. I will answer my own worshippers faster now."
+]
+},
+"check/survival/likely": {
+"man": [
+"The kindling will catch. I am watching it.",
+"No trail hides from me. It would be rude.",
+"I will set one snare. One is enough for me.",
+"Fire was a gift from the gods. I give it again.",
+"Smell that wind? Rain, but it will wait for me."
+],
+"woman": [
+"The wilderness is my oldest palace. Follow me.",
+"Give me flint. I will make a small sun.",
+"I have slept beneath the stars. They were honoured.",
+"I find north by the stars. They stand where I like.",
+"This knot will hold in any storm I send."
+]
+},
+"check/survival/risky": {
+"man": [
+"Campfires are usually lit for me. This worries me.",
+"Tracks confuse me. People usually come to me.",
+"Rain may come without my permission. Cover the tinder.",
+"My snare is elegant. I doubt that it catches.",
+"The wild has no servants. I noticed that too late."
+],
+"woman": [
+"Twice I slept outdoors. Heaven apologised both times.",
+"If I lose the trail, I was exploring.",
+"Flint resents me. It may not give me a spark.",
+"If it storms, I did not send it.",
+"This trap could catch me instead. You would never recover."
+]
+},
+"check/survival/worked": {
+"man": [
+"Fire, at my command. Warm yourselves in my glory.",
+"The trail ended exactly where I said.",
+"My snare held. The forest is learning.",
+"The weather held. I had frowned at the clouds.",
+"I grew up on cushions, and I have mastered the wild."
+],
+"woman": [
+"I followed the tracks, and they hid nothing from me.",
+"My trap worked. I am more cunning than holy.",
+"That knot withstood everything. Name it after me.",
+"The wilderness tested me, and then surrendered.",
+"I smell of campfire. It is my new incense."
+]
+},
+"check/survival/failed": {
+"man": [
+"The fire refused to light. In my presence!",
+"I am not lost. The trail is.",
+"My tinder was damp. Who allowed damp?",
+"The tracks stopped. They had no right to.",
+"My campfire died. I had grown fond of it."
+],
+"woman": [
+"My knot came undone, like a traitor.",
+"I misjudged the weather. I thought we were close.",
+"No spark. I struck that flint forty times.",
+"An empty trap. I had promised you a feast.",
+"My shelter fell in. Even branches lack faith."
+]
+},
+"check/tailoring/likely": {
+"man": [
+"Silk or sackcloth, it will obey my needle.",
+"Thread the needle for me. My eyes are for horizons.",
+"One clean cut. Cloth knows authority.",
+"I embroidered my own banner. This is simpler.",
+"Gold thread would suit my work. Plain will do."
+],
+"woman": [
+"No seam of mine has ever come undone.",
+"Pins here, chalk there. Now leave me to create.",
+"Leather is stubborn. My needle is more so.",
+"I used to unpick my temple robes for pleasure. Watch.",
+"Let the scissors be sharp. I cut without regret."
+]
+},
+"check/tailoring/risky": {
+"man": [
+"Others sewed for me. I never looked at the stitches.",
+"Such a tiny needle. I was meant for larger things.",
+"If I prick my finger, sacred blood is lost.",
+"The cloth may tear. I pull like a conqueror.",
+"Measure twice, people say. I measured with confidence."
+],
+"woman": [
+"I can embroider halos. Plain seams frighten me.",
+"What if I cut it short? Even I cannot uncut.",
+"Thread tangles when I touch it. I suspect rebellion.",
+"They gave me needlework to humble me. It may succeed.",
+"My thimble is missing. Heaven is warning me."
+]
+},
+"check/tailoring/worked": {
+"man": [
+"Sewn by a god. Do not wash it.",
+"Every stitch in line, like my worshippers.",
+"The seam holds. I never doubted myself.",
+"I mended something. It is nicer than ruling.",
+"Hang my patchwork in a temple."
+],
+"woman": [
+"The cut is perfect. Tailors may come and study.",
+"It fits, because I said it would.",
+"I stitched that to outlive kingdoms.",
+"Even the inside of the seam is beautiful. I insisted.",
+"Flawless needlework. Next I will embroider my own portrait."
+]
+},
+"check/tailoring/failed": {
+"man": [
+"The cloth tore under my hands. What cowardly cloth.",
+"My seam has split. I demand better thread.",
+"The pattern was flawless. The sewing was a tragedy.",
+"Knots everywhere. This thread is possessed.",
+"I cut too much. Not even I can restore it."
+],
+"woman": [
+"A crooked hem. The saints will mock me.",
+"I unpicked it twice, and it is still hideous.",
+"The needle snapped. It knew it had failed me.",
+"That stitching is not my work. Deny it with me.",
+"All that sewing, and it came apart. I grieve."
+]
 }
 },
 "own": {

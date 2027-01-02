@@ -4218,6 +4218,1350 @@
 "People here eat too fast. It's a waste.",
 "I want a long, boring winter."
 ]
+},
+"check/alchemy/likely": {
+"man": [
+"I've drunk worse mixes than this.",
+"Save me whatever's left in the bottle.",
+"Dry powder. That's all I need.",
+"I mixed this in a cave by candle stub. Easy.",
+"Stir it slow. Rushing cost me a good kettle."
+],
+"woman": [
+"Three drops. I don't waste a fourth.",
+"I learned this mix in a ditch. In snow.",
+"Give me the cork. Corks are useful.",
+"Bitter smell. That's the one I want.",
+"A drop on my knife tip. That'll tell me."
+]
+},
+"check/alchemy/risky": {
+"man": [
+"If it hisses, drop everything and go.",
+"Not enough powder. There never is.",
+"Could be medicine. Could be lamp oil.",
+"I learned potions from a label. Half was torn off.",
+"If this mix turns green, start running."
+],
+"woman": [
+"I know poisons. Potions, not so much.",
+"I don't like that smell. Not at all.",
+"Bad odds, this mix. I've had worse.",
+"Don't count on getting the bottle back.",
+"I've swapped one powder for another. It could matter."
+]
+},
+"check/alchemy/worked": {
+"man": [
+"It took. Cork the rest, we'll need it.",
+"That brew's earned a place in my pack.",
+"Still got my fingers. Good mix.",
+"Didn't even need a big dose.",
+"Right powder, first try. I'll sleep tonight."
+],
+"woman": [
+"Worked. Now rinse that bottle, I want it.",
+"Breathe. The fumes won't hurt you now.",
+"I paid two loaves for that recipe. Worth it.",
+"That mixture got me through a winter, too.",
+"Good powder. I'd trade boots for more."
+]
+},
+"check/alchemy/failed": {
+"man": [
+"Bad mix. Don't breathe it, move.",
+"Waste of good powder. That's what stings.",
+"Should've tasted it first. I always do.",
+"Wrong bottle, then. I'll remember that smell.",
+"That brew's dead. Bury it, away from water."
+],
+"woman": [
+"Wash before you eat. That stuff lingers.",
+"Too much of the bitter one. My fault.",
+"Fumes. Keep low and walk out.",
+"I watered the mix down. I always stretch things.",
+"I swapped a good blanket for that recipe. Robbed."
+]
+},
+"check/animal-handling/likely": {
+"man": [
+"Leave it a way out. It'll calm down.",
+"It can have half my bread. Half.",
+"I've slept beside wilder, for the warmth.",
+"Hungry, I'd say. I know that mood.",
+"I'll sit down. Beasts worry less about sitting men."
+],
+"woman": [
+"Easy, you. I'm not after your food.",
+"I'll go in sideways. Straight on looks like hunting.",
+"Dried meat. Works on me, too.",
+"It's wary. Good. I understand wary.",
+"I'll yawn at it. Beasts know what that means."
+]
+},
+"check/animal-handling/risky": {
+"man": [
+"If it charges, get up a tree.",
+"I've hunted more beasts than I've petted.",
+"It might take the bread and my hand.",
+"I haven't got the voice for soothing.",
+"Feeding it may not be enough. That worries me."
+],
+"woman": [
+"It trusts nobody. Can't blame it.",
+"Talking's all I've got. It may want meat.",
+"Last one I tamed bit through leather.",
+"I smell of smoke. Beasts hate that.",
+"I can't tell if it's scared or hungry. Worrying."
+]
+},
+"check/animal-handling/worked": {
+"man": [
+"There. It knows I'm not hunting.",
+"Good beast. I'd share a fire with it.",
+"Walk past slow. Don't spoil it now.",
+"Calm already. People take me longer.",
+"It's earned some of my bread."
+],
+"woman": [
+"It's stopped minding me. That'll do.",
+"No growl left in it. Come on.",
+"It listened. Mules taught me that voice.",
+"Nobody crowd it. We're leaving as friends.",
+"Eat well this winter, beast. You did fine."
+]
+},
+"check/animal-handling/failed": {
+"man": [
+"Went at it too straight. Hunter's habit.",
+"It doesn't want my food. I do.",
+"It doesn't want a friend. I won't push.",
+"I reached out too quick. Beasts hate quick.",
+"I talked too much. Beasts like me silent."
+],
+"woman": [
+"It still wants me gone. Give it room.",
+"Leave it be. I'd not trust us either.",
+"All that soft talk. Wasted breath.",
+"I couldn't settle it. Go round, and go wide.",
+"It smelled the fear on me. I was hiding that."
+]
+},
+"check/artistry/likely": {
+"man": [
+"One song. Then we keep walking.",
+"Learned this tune in a cell. It's cheerful.",
+"I've played dead. I can play anything.",
+"Clap if you're cold. It helps the song.",
+"I drummed on a pot all one blizzard. I'm practised."
+],
+"woman": [
+"Singing kept me awake in the snow. Listen.",
+"I've begged in four voices. Pick one.",
+"It's a short song. I cut the sad part.",
+"My voice is rough. People listen to rough.",
+"I drew maps on cave walls. I can draw this."
+]
+},
+"check/artistry/risky": {
+"man": [
+"I sang to some rats once. They left.",
+"Not much of a voice. Cold took it.",
+"If my singing fails, follow me out.",
+"I can paint a warning sign. That's all.",
+"I whistle to scare off bears. This needs prettier."
+],
+"woman": [
+"I've forgotten half the words. The useful half.",
+"Haven't danced since my toes froze.",
+"Throw bread if I sing badly. I'll eat it.",
+"I lie well. Acting might be harder.",
+"This tune's only ever kept me company."
+]
+},
+"check/artistry/worked": {
+"man": [
+"That song's fed me before. Still works.",
+"Best my singing's gone since the salt mines.",
+"Good show. Nobody threw anything.",
+"I played that on a comb. A comb. It worked.",
+"They'd have let me stay the night for that tune."
+],
+"woman": [
+"I've danced on thin ice. This went better.",
+"Worth a raw throat, that song. Water?",
+"That act got me out of a prison, too.",
+"I'd forgotten I like singing. Went well.",
+"I sang it plain, and plain did it."
+]
+},
+"check/artistry/failed": {
+"man": [
+"Right. Singing's off. What else is there?",
+"I've been booed in colder places.",
+"I sounded like a gate. I heard it.",
+"That tune wouldn't earn me a crust.",
+"My whistle's cracked. It was a good tune, too."
+],
+"woman": [
+"I rushed the ending. I always want out.",
+"Sang my best. Not enough. Move on.",
+"My acting's better when I'm starving.",
+"Tripped in my own dance. Nothing broken.",
+"I can't act happy. I did try."
+]
+},
+"check/athletics/likely": {
+"man": [
+"I've dragged heavier through snow. Alone.",
+"Use the legs. Arms give out sooner.",
+"I've eaten. I could shift a house.",
+"Save your strength. Mine's enough for this.",
+"I hung off a ledge all night. I can lift."
+],
+"woman": [
+"I've climbed out of deeper holes.",
+"My boots grip. I won't slip.",
+"Find a foothold, then move. Simple.",
+"I'll do the heaving. You eat something.",
+"I outran a flood once. This is fine."
+]
+},
+"check/athletics/risky": {
+"man": [
+"My bad knee says no.",
+"Not enough food in me for heavy lifting.",
+"I can hang on. Pulling up's the trouble.",
+"If I drop, take my pack and go.",
+"My back's warning me. I should listen."
+],
+"woman": [
+"I'm strong for a long walk. Not this.",
+"Tie a rope on me. I've fallen before.",
+"My fingers don't grip since the frost.",
+"Watch where I land. Then come get me.",
+"One good heave. I haven't got two."
+]
+},
+"check/athletics/worked": {
+"man": [
+"Back still works. Good to know.",
+"I'll need double supper after that heaving.",
+"Grip held. It's held through storms.",
+"Done. Let my legs shake a bit.",
+"Didn't fall. I'd picked where to, though."
+],
+"woman": [
+"Half a breakfast, and I still had the strength.",
+"My shoulders will hate me tonight. Fine.",
+"Kept my feet. Kept my boots. Good.",
+"Good arms, these. They've never let me drop.",
+"Climbed worse with a fever. Still, I'm pleased."
+]
+},
+"check/athletics/failed": {
+"man": [
+"Landed on my pack. Check the bread.",
+"Strength ran out. I felt it go.",
+"I let go. Better than losing fingers.",
+"Too much for my back. There, I said it.",
+"My knee buckled. I need a stick, not pity."
+],
+"woman": [
+"Give me water. My legs are done.",
+"Slid right off. You'd think ice had taught me.",
+"I've got walking strength left. Only walking.",
+"Cramp. Should've eaten before that.",
+"I jumped short. I used to judge that better."
+]
+},
+"check/cooking/likely": {
+"man": [
+"Any fat left? That's the best part.",
+"I've made boots taste fine. Trust me.",
+"Nobody throws out the bones. I need them.",
+"Long boil. That makes most things food.",
+"Give me salt and leave me be."
+],
+"woman": [
+"I'll cook extra. We might get stuck here.",
+"It'll be hot. Hot is most of it.",
+"Scraping the pot is my job. Always.",
+"I cooked in a helmet once. Came out lovely.",
+"Put the lid on. Steam's good eating, too."
+]
+},
+"check/cooking/risky": {
+"man": [
+"I cook to stay alive. Not for taste.",
+"Not sure it's safe to eat. I'll taste first.",
+"Keep some bread back. My cooking might fail.",
+"I never learned when to stop boiling.",
+"I cook by hunger. I'm not hungry today. Worrying."
+],
+"woman": [
+"I never learned sauces. Nobody had any.",
+"I ate raw for years. Heat's tricky.",
+"I might burn good food. I hate that.",
+"Too much salt and we'll drink the river.",
+"Smells off to me. Boiling might not help."
+]
+},
+"check/cooking/worked": {
+"man": [
+"It's hot and it stays down. Good cooking.",
+"Lick the spoon. Don't you dare rinse it.",
+"Beats everything I ate last winter.",
+"I'd walk two days for that flavour.",
+"Cooked right. Wrap the scraps for later."
+],
+"woman": [
+"Not burnt, not raw. I'm almost proud.",
+"I dreamed up that recipe starving. It works.",
+"That smell would've made me cry, once.",
+"Hush, all of you. I want to taste this properly.",
+"I'd have fought someone for a plate of that."
+]
+},
+"check/cooking/failed": {
+"man": [
+"Burnt. I'll eat it. Pass it here.",
+"Tastes like bark. I know bark.",
+"Good food, and I ruined it. Sorry.",
+"Fire was too high. I like it warm.",
+"Don't swallow that. Even I wouldn't."
+],
+"woman": [
+"Too salty. Soak it, we'll save some.",
+"Scrape the black off. There's food underneath.",
+"Took it off the heat early. I'm impatient.",
+"Don't throw it out. I'll boil it again.",
+"That turned my stomach. Takes some doing."
+]
+},
+"check/crafting/likely": {
+"man": [
+"I built a raft from driftwood. This is easier.",
+"I never travel without rope. Now you see.",
+"Wedge first, then hammer. It'll hold.",
+"This wants one good knot. Mine.",
+"I'll lash it crosswise. That's how rafts stay together."
+],
+"woman": [
+"Don't cut that rope. Untie it.",
+"I've mended roofs in blizzards. Pass the hammer.",
+"I'll build it strong. Don't ask for pretty.",
+"Let me feel the grain. There. Easy.",
+"Brace the corners. Wind always goes for corners."
+]
+},
+"check/crafting/risky": {
+"man": [
+"This rope's older than me. I don't like it.",
+"I'd not sleep under anything I built.",
+"Damp wood. Nails won't want to stay.",
+"I can patch. Building's another matter.",
+"Might take more nails than we've got."
+],
+"woman": [
+"Keep your feet clear. My pegs drop out.",
+"I burn wood better than I join it.",
+"The last shelter I built fell on me.",
+"I've got a knife. This wants a saw.",
+"I'm guessing at the joints. Don't lean on it."
+]
+},
+"check/crafting/worked": {
+"man": [
+"I'd trust that joint through a winter.",
+"Held. Pick up the spare nails.",
+"Ugly mend. Strong, though. I like it.",
+"Go on, put your weight on that knot.",
+"Good hammer. I'm keeping it near me."
+],
+"woman": [
+"There. Mended, and I saved two nails.",
+"I like that sound. Nail going in true.",
+"Good join, that. Offcuts are for my fire.",
+"I've slept under shakier beams than that. Good work.",
+"I planed that with a knife. It fits. I'm proud."
+]
+},
+"check/crafting/failed": {
+"man": [
+"It's firewood now. Good firewood, mind.",
+"Knot slipped. On a cliff, that kills you.",
+"Pull the nails out. We're keeping those.",
+"Hammered too hard. I know better.",
+"Save the rope. The rest is past mending."
+],
+"woman": [
+"I measured by eye. Should've used string.",
+"Rope snapped. I trusted it, too.",
+"Used short nails to save the long ones.",
+"I can mend boots. Not that, it seems.",
+"The glue never dried. I didn't wait. I should have."
+]
+},
+"check/doctor/likely": {
+"man": [
+"I sewed up my own leg. By moonlight.",
+"Bandages? Tear up my blanket. It's clean.",
+"Hold still. I talk little and stitch fast.",
+"Honey on the wound. Trust me.",
+"I've seen off fevers with less than this."
+],
+"woman": [
+"Clean hands. That's most of healing.",
+"Moss stops bleeding. I carry a pouch.",
+"I set a bone alone, up a mountain.",
+"Is the needle clean? Then we're ready.",
+"I'll splint it with a tent peg. They're straight."
+]
+},
+"check/doctor/risky": {
+"man": [
+"I've only ever doctored myself.",
+"I can stop blood. Fevers do as they like.",
+"Don't thank me for this bandage yet.",
+"My cures are rough. I barely survived them.",
+"Last splint I made came off by noon."
+],
+"woman": [
+"This needs a healer. All I've got is thread.",
+"I'd want somebody else stitching me.",
+"If my cure brings on a fever, wake me.",
+"This could be past my medicine. I'll try.",
+"I've only set bones on the frozen. They don't complain."
+]
+},
+"check/doctor/worked": {
+"man": [
+"It'll live. I like saying that.",
+"Those stitches will hold. I'd bet my knife.",
+"That same cure pulled me back once.",
+"Healed. Now let it sleep somewhere warm.",
+"Bone's set. It'll ache when it snows. Mine does."
+],
+"woman": [
+"Patched up. Now it rests, and nobody argues.",
+"Pulse is strong. Stubborn thing. I approve.",
+"I needed a healer like me, years ago.",
+"Wash the bandages. We'll want them again.",
+"The worst is over. You can put the splints away."
+]
+},
+"check/doctor/failed": {
+"man": [
+"Medicine didn't touch it. I hate that.",
+"Bandage won't stay on. I'm sorry, you.",
+"I stitched too tight. That was fear.",
+"I've no other cure. Make it comfortable.",
+"That treatment saved me. Didn't help here."
+],
+"woman": [
+"No cure. And I'm out of ideas.",
+"I treated the wrong hurt. My mistake.",
+"Find a proper healer. Go. I'll wait here.",
+"I wanted to heal that one. Badly.",
+"I had the bandage. I didn't have the skill."
+]
+},
+"check/intimidation/likely": {
+"man": [
+"I won't shout. I'll just stand closer.",
+"Look me in the eye. I've got all day.",
+"Tell it what I did in the mines.",
+"I've stared down wolves. Stand aside.",
+"Last warning. I don't do two."
+],
+"woman": [
+"You don't scare me. Think about why.",
+"I'll whisper the threat. Whispers scare worse.",
+"Let it wonder what I've survived.",
+"No knives out. My look will do.",
+"Back away. I've buried meaner than you."
+]
+},
+"check/intimidation/risky": {
+"man": [
+"I'm bluffing. Look like you believe me.",
+"My stare's tired today. This could go badly.",
+"I frighten people by accident. Never on purpose.",
+"How do you scare something that won't scare?",
+"I threaten best with a wall behind me. There's none."
+],
+"woman": [
+"Experts have threatened that, I'd bet.",
+"Scowl with me. Alone, I won't scare it.",
+"I'd call my bluff, if I were it.",
+"I look dangerous when I'm hungry. I've just eaten.",
+"It's got no reason to fear me. I've checked."
+]
+},
+"check/intimidation/worked": {
+"man": [
+"It backed down. Smart. I respect that.",
+"That look took me years to earn.",
+"No blood. Just a hard stare. Good.",
+"Quiet threat, quick answer. Suits me.",
+"I only had to lower my voice. It gave way."
+],
+"woman": [
+"Good. I'd have hated to carry that threat out.",
+"It believed me. I half scared myself.",
+"I ran from a glare like that once.",
+"Easy now. I'm finished frightening you.",
+"One dark look and it gave in. Lovely."
+]
+},
+"check/intimidation/failed": {
+"man": [
+"I stared. It didn't care. Plan two?",
+"Too well rested. I've lost my scowl.",
+"I've scared off bandits with that face. Not this.",
+"It can tell I'm tired. My glare's gone soft.",
+"I tried to look cruel. I'm out of practice."
+],
+"woman": [
+"It knows I won't do it. Damn.",
+"Not scared of me. What's it been up against?",
+"Forget scaring it. I'm only tiring myself.",
+"I gave it my worst look. That's all I have.",
+"I showed it my knife hand. It wasn't impressed."
+]
+},
+"check/leadership/likely": {
+"man": [
+"I led nine people down a mountain. Listen.",
+"My order's simple. Everybody comes home.",
+"If I raise my fist, you stop.",
+"I'll decide. You can blame me after.",
+"Slowest sets the pace. That's how I lead."
+],
+"woman": [
+"Pair up. Nobody goes alone on my watch.",
+"I'm in charge until we're out of here.",
+"Eyes on me. I've planned two ways out.",
+"Speak up if you're scared. I'll plan for it.",
+"I'll go in front. Step only when I say."
+]
+},
+"check/leadership/risky": {
+"man": [
+"I've only ever led myself. Badly, some years.",
+"People followed me once. Not all got back.",
+"I give orders like a man talking to himself.",
+"I know how to get me out. You lot, I'm less sure.",
+"I led a mule over a pass. It led me, really."
+],
+"woman": [
+"I never wanted anybody waiting on my word.",
+"Don't trust my orders because I sound calm.",
+"Who'd follow me? I wouldn't. Come on.",
+"I left the last squad I led. Ask me why later.",
+"Is anyone else willing to lead? Say so now."
+]
+},
+"check/leadership/worked": {
+"man": [
+"Everybody still here? Then I led well.",
+"That order came out easy. Strange.",
+"I'd lead you lot over a glacier.",
+"I led from the front. My back feels safe with you.",
+"I watched your backs while I led. All sound."
+],
+"woman": [
+"Good squad. I'd choose you again.",
+"I was scared giving that order. It paid off.",
+"Nobody ran. I've led people who ran.",
+"You waited for my signal. That takes nerve. Good.",
+"I led, and I never wanted to run. New, that."
+]
+},
+"check/leadership/failed": {
+"man": [
+"Someone else lead. I'll take the rear.",
+"I led you like you were all me. You're not.",
+"My signal was no good. I saw you all guessing.",
+"I've got us stuck. I'll get us unstuck.",
+"I was sure of that order. That's what bothers me."
+],
+"woman": [
+"I only planned for me. Stupid habit.",
+"Ignore my last order. Get clear.",
+"I should've asked you lot. I never ask.",
+"Be angry with me later. Regroup on me now.",
+"I led you in without checking the way out. Me."
+]
+},
+"check/lore/likely": {
+"man": [
+"Snowed in, I read one book forty times.",
+"Legends say where the water is. I listen.",
+"I know this tale. The quiet one lives.",
+"Let me read it slowly. I don't skip.",
+"I know the legend of this. Shepherds tell it best."
+],
+"woman": [
+"Somebody always writes down the way out.",
+"I had to burn my books. Read them all.",
+"History's full of sieges. I know who lasted.",
+"A monk traded me this legend for salt.",
+"Hush. I'm remembering page nine."
+]
+},
+"check/lore/risky": {
+"man": [
+"I read maps. Old writing fights me.",
+"My book got wet at this chapter.",
+"I only know how the legend ends. Badly.",
+"Dead men wrote the histories. They could be lying.",
+"I heard this tale half asleep. Don't rely on it."
+],
+"woman": [
+"I used that page to light a fire.",
+"Three tellers, three endings. I'll pick one.",
+"If I misread this, get ready to move.",
+"I know old graves. Old kings, no.",
+"That old word's either welcome or run."
+]
+},
+"check/lore/worked": {
+"man": [
+"So the old story had it. Good.",
+"The legend told the truth. That's rare.",
+"I learned that tale for the warm seat. It paid.",
+"The history was right. Somebody lived to write it.",
+"That chapter kept me sane in a cell. Now this."
+],
+"woman": [
+"Glad I read that chapter twice.",
+"Old trick, old book. Still good.",
+"I remembered the tale. Hunger didn't take that.",
+"Turns out I do listen to stories. Useful.",
+"I learned that legend to stay awake on watch. Useful."
+]
+},
+"check/lore/failed": {
+"man": [
+"That legend missed out the important bit.",
+"The old writing beat me. I'm tired.",
+"Should've trusted my gut, not the history book.",
+"I skipped the notes at the bottom. Mistake.",
+"I knew the start of that legend. Only the start."
+],
+"woman": [
+"I read it wrong. One letter. That's all.",
+"Whoever wrote that book never had to use it.",
+"The tale's wrong, or I am. Back up.",
+"I had that story from a liar. Clearly.",
+"Books don't like me. I did try."
+]
+},
+"check/magic/likely": {
+"man": [
+"Magic got me off a glacier. I trust it.",
+"Small spell. Big ones get you noticed.",
+"I know how to end this spell, too.",
+"Stand behind me. Magic kicks.",
+"I only cast when I mean it. Now."
+],
+"woman": [
+"One spell. I'll be tired after. Worth it.",
+"Magic makes my teeth ache. It's ready.",
+"I never owned much. This spell's mine.",
+"Don't speak until the spell's done. Please.",
+"I've cast this half frozen. Today's easy."
+]
+},
+"check/magic/risky": {
+"man": [
+"I trust a knife. A spell, not much.",
+"Magic takes something back. I hope it's small.",
+"If the spell turns, get behind something solid.",
+"I cast best when I'm desperate. I'm only worried.",
+"I can start a spell. Finishing one, I rarely manage."
+],
+"woman": [
+"This spell wants more than I've got.",
+"I feel the magic slipping already. Be ready.",
+"I learned this charm by watching. From far off.",
+"Magic scares me. Not much does.",
+"Please, spell. Just this once. Hold."
+]
+},
+"check/magic/worked": {
+"man": [
+"Huh. The spell did as it was told.",
+"Magic's done. I'm cold to the bone. Happy, though.",
+"I don't understand that spell. I'm thankful.",
+"Clean cast. Nothing's on fire. I'm pleased.",
+"I own three things. That spell makes four."
+],
+"woman": [
+"There's magic in me yet. Good to feel.",
+"Ears ringing. That's how I know it's cast.",
+"I asked that magic nicely. It listened.",
+"That spell got me over a border, too.",
+"That's real magic, and I'm still standing. Good."
+]
+},
+"check/magic/failed": {
+"man": [
+"Spell's dead. Don't touch anything.",
+"It took my strength and did nothing. Magic.",
+"I said one word of it wrong. Spell's gone.",
+"That's magic for you. I'm going back to knives.",
+"No spark. Wet tinder does more than my spells."
+],
+"woman": [
+"The magic went somewhere. Watch your backs.",
+"Lost the spell. I was eyeing the way out.",
+"I won't cast that again today. I can't.",
+"I had one good spell in me. That wasn't it.",
+"My magic's worn thin. I've leaned on it for years."
+]
+},
+"check/melee/likely": {
+"man": [
+"I hit hard and finish quick. Stand clear.",
+"I don't fight fair. Never could afford to.",
+"One good blow. I hate long fights.",
+"Elbows, knees, teeth. I've fought with them all.",
+"I pick my moment, then I swing. Wait."
+],
+"woman": [
+"I learned fighting over a dry blanket.",
+"Let me get close. Close is where I win.",
+"I know where to hit. Sorry, you.",
+"Stay out of my swing. I mean it.",
+"I can take a punch. I can return one."
+]
+},
+"check/melee/risky": {
+"man": [
+"I've lost fights like this one. I remember.",
+"If I go down, drag me by the arms.",
+"I can hit it. Hurting it, I doubt.",
+"My swing's slow today. Cold joints.",
+"I'd sooner run than fight this. Truly."
+],
+"woman": [
+"Watch my blind side. I'll need you.",
+"I can't win this fight. I can last.",
+"Wish I'd slept. My guard's low.",
+"This'll hurt me more. Have bandages out.",
+"I fight to get away. Winning's harder."
+]
+},
+"check/melee/worked": {
+"man": [
+"Beaten. I don't hit twice for fun.",
+"Short fight. That's the kind I like.",
+"My fist hurts. It's a winner's hurt.",
+"I fought like I was starving. Old habit.",
+"That blow had ten bad years in it."
+],
+"woman": [
+"I saw the opening and hit it. Done.",
+"I don't enjoy hitting. I'm glad it's over.",
+"I got my blow in early. I'd not have lasted.",
+"That's the fight out of it. Somebody pass me water.",
+"Hit it where I'd hate to be hit. Worked."
+]
+},
+"check/melee/failed": {
+"man": [
+"I've had worse beatings. Help me up.",
+"It's tougher than my fists. Back off.",
+"Stupid. I went at it swinging, head on.",
+"I'm too old to trade blows with that.",
+"I hit it with all I've got. I need more."
+],
+"woman": [
+"All that hitting, and I'm the tired one.",
+"My arm's numb. I can't swing again.",
+"I dropped my guard. That gets you killed.",
+"It beat me fairly. Get me behind a wall.",
+"I've taken beatings. I don't remember them being this long."
+]
+},
+"check/mining/likely": {
+"man": [
+"Years down a mine. Hand me that pick.",
+"Tap it. Hollow means dig, dull means stop.",
+"I'll prop it before I dig. Always.",
+"Never dig under your own feet. Watch me.",
+"Rock creaks before it falls. I'll hear it."
+],
+"woman": [
+"I've dug shelters with a spoon. Shovel's a luxury.",
+"Clear a path out, then I'll dig.",
+"There's always a seam. I'll find it.",
+"Short swings. Long ones wear you out.",
+"Cover your mouths. Stone dust stays in you."
+]
+},
+"check/mining/risky": {
+"man": [
+"I've been buried. I don't like this ground.",
+"If you hear cracking, don't wait for me.",
+"No props, no timber. I hate digging like this.",
+"This rock could outlast my pick.",
+"Dig me out if it comes down. Please."
+],
+"woman": [
+"I can dig snow. Stone, I'm less sure.",
+"One wrong knock and it all comes down.",
+"Loose earth scares me. Stand well back.",
+"Blunt pick, hard stone. Don't expect much.",
+"I'd go round if I could. Digging's a gamble."
+]
+},
+"check/mining/worked": {
+"man": [
+"Stone's cracked. No cave in. I'm happy.",
+"That's how we did it down the mine.",
+"Good pick. I'll sharpen it tonight.",
+"Broke it. Let me cough the dust out.",
+"Stone's broken, roof's up. That's a good shift."
+],
+"woman": [
+"Blisters. Cheap price for a good dig.",
+"I found the weak spot. Stone has them, too.",
+"Shake the grit out. Digging's done.",
+"My shovel's bent. It did the job, bless it.",
+"Solid rock, and I got the better of it. Hah."
+]
+},
+"check/mining/failed": {
+"man": [
+"Pick bounced off. That's harder than mine rock.",
+"All those years digging, and that beat me.",
+"Wrong seam. I was sure of it. Damn.",
+"Should have propped it. I know that. I know.",
+"Old miners would laugh at that digging. I'm not."
+],
+"woman": [
+"Stop. More digging will bury us.",
+"My pick's done. So are my wrists.",
+"Stone's too hard for me. We'll go round.",
+"I hit solid rock. My teeth are still humming.",
+"I struck where the rock sounded weak. It wasn't."
+]
+},
+"check/nature/likely": {
+"man": [
+"I lived on roots for a season. Ask me.",
+"Bark tea, pine sap. I know what's what.",
+"Moss likes the damp side. I'll start there.",
+"Dock leaf, rubbed hard. Old habit of mine.",
+"I'll pick what I need. Roots stay in."
+],
+"woman": [
+"Nettles. People curse them. I never do.",
+"Clover shuts before rain. I notice these things.",
+"I know which berries kill. That's the hard part.",
+"If the leaf's bitter, I can use it.",
+"Every hedge has something useful. Let me look."
+]
+},
+"check/nature/risky": {
+"man": [
+"I know mountain plants. Not these.",
+"A root like this nearly finished me.",
+"I've chewed this root. My tongue swelled for days.",
+"Everything's edible if you're starving. This isn't about that.",
+"If this leaf makes me sweat, sit me in shade."
+],
+"woman": [
+"I ate a wrong berry. Lost three days.",
+"I know what grows in snow. Not much does.",
+"I'd test this leaf on my wrist. No time.",
+"Don't touch your eyes. I'm unsure about this sap.",
+"I go by taste. With mushrooms, that's a bad plan."
+]
+},
+"check/nature/worked": {
+"man": [
+"That weed kept me alive. Now it's done this.",
+"The root did it. Remember where it grows.",
+"Good plant. I'll take some seeds home.",
+"Pine sap. Never lets me down.",
+"Plain old dock leaf. I'll never walk past one again."
+],
+"woman": [
+"Right leaf, right time of year. Good.",
+"Thank you, nettles. I mean it.",
+"Dry the rest of those leaves. They're good.",
+"Moss did the job. I owe moss a lot.",
+"I dug that root up with my nails. Worth it."
+]
+},
+"check/nature/failed": {
+"man": [
+"That leaf has a twin. I got the twin.",
+"Spit out any berries. I was wrong.",
+"Weak roots. No use to anyone.",
+"I misjudged that leaf. That worries me.",
+"That bark's too young. There's no strength in it."
+],
+"woman": [
+"Wrong moss. I'd have bet my blanket.",
+"All I've got is itchy hands. Bad leaf.",
+"I know eighty plants. I needed the next one.",
+"The frost got to those leaves before I did.",
+"I mistook that flower. That's how people get buried."
+]
+},
+"check/negotiation/likely": {
+"man": [
+"I bargained my way into barns. This is easy.",
+"I'll make a deal. I never ask for much.",
+"Hide your purses. I'm about to haggle.",
+"I'll name a price, then shut up. Silence helps.",
+"I've swapped a coat for a goat. I can haggle."
+],
+"woman": [
+"I've haggled for my own life. This is cheaper.",
+"Never look cold when you bargain. Chins up.",
+"What's it short of? That's where I start.",
+"Any deal needs a way out. I'll add one.",
+"I've sold snow up a mountain. I can bargain."
+]
+},
+"check/negotiation/risky": {
+"man": [
+"I've nothing it wants. Bad way to bargain.",
+"I'd take the low offer. I always do.",
+"I'm better at leaving than bargaining.",
+"Haggling takes patience. I used mine up.",
+"If the price is our blankets, no deal."
+],
+"woman": [
+"If it knows we're desperate, the price doubles.",
+"I say no too fast. It ruins deals.",
+"I think it wants more than coin.",
+"I bargain badly on an empty stomach. Anyone got nuts?",
+"I haggle like I'm starving. People notice."
+]
+},
+"check/negotiation/worked": {
+"man": [
+"Deal's made. Go, before it wants more.",
+"Good price. Cost me less than a toe.",
+"It got what it wanted. So did I.",
+"I asked for little and got it. Happy.",
+"We settled it with words. My knife's grateful."
+],
+"woman": [
+"We've got terms. I didn't have to beg.",
+"I saw what it needed. I've needed it, too.",
+"Fair deal. I'll sleep well on that.",
+"No blood, no debt. I like a good bargain.",
+"I told it the truth and it took the deal."
+]
+},
+"check/negotiation/failed": {
+"man": [
+"No deal. The price was too steep.",
+"I'd have thrown in my knife. Still no deal.",
+"It doesn't need us. That kills a bargain.",
+"Talks are over. Back away, politely.",
+"I showed how much we wanted it. Fool."
+],
+"woman": [
+"I wouldn't go higher. I still won't.",
+"Bad bargain. I know when I'm being skinned.",
+"Offer refused. I've been turned away before.",
+"I talked price. It wanted respect.",
+"Deal's off. Hold your purses and move."
+]
+},
+"check/ranged/likely": {
+"man": [
+"When I missed, I didn't eat. I don't miss.",
+"I hunt alone. Don't talk while I aim.",
+"I can hit it from here. Close is dangerous.",
+"Let me lean on something. Then I won't miss.",
+"I brought down a crow at dusk. This is daylight work."
+],
+"woman": [
+"Far off is how I like trouble. I'll aim.",
+"I hit a hare in fog. I was hungry.",
+"Mind my elbow. I need the room to throw.",
+"There's my mark. I won't blink.",
+"I aim low. Scared people aim high."
+]
+},
+"check/ranged/risky": {
+"man": [
+"Stiff fingers. Bad for aiming.",
+"I'd want to be ten steps nearer.",
+"If I miss, it knows we're here.",
+"I learned to shoot up close. This isn't close.",
+"My shoulder's been broken twice. It pulls my aim."
+],
+"woman": [
+"I'll only get one shot. I don't like that.",
+"Any wind at all and I'll miss.",
+"I throw better angry. I'm only tired.",
+"Small mark, long way. Don't cheer yet.",
+"Have a way out ready. I could miss."
+]
+},
+"check/ranged/worked": {
+"man": [
+"Hit. That used to mean supper.",
+"Clean hit. I'm fetching back what I shot.",
+"On the mark. Eyes still good. That's a relief.",
+"From that far, too. I'll remember that shot.",
+"Straight and true. My old shoulder's still got it."
+],
+"woman": [
+"Dead centre. My shoulder can stop aching now.",
+"I waited, then let go. Hit it clean.",
+"Hunger taught me to shoot straight. Still do.",
+"One shot, and I'm still a safe way off.",
+"I didn't rush that shot. I'm proud of that."
+]
+},
+"check/ranged/failed": {
+"man": [
+"Missed. In the old days, no supper.",
+"Gone wide. Stay down, it knows now.",
+"I can't shoot with cold fingers. I tried.",
+"That was my one good shot. Sorry.",
+"It hit everything but the mark. I saw."
+],
+"woman": [
+"Too short. It's further off than I thought.",
+"I blinked. I never blink. Missed.",
+"I'll go and find where that shot went.",
+"Missed it. Let's get behind something.",
+"My aim's off. I need sleep, not another go."
+]
+},
+"check/roguery/likely": {
+"man": [
+"I picked my way out of a cell. Watch.",
+"Heel, then toe. Nobody hears me creep.",
+"I'll lie to it. I'm good when I'm calm.",
+"Two coughs means trouble. I'm sneaking in.",
+"Slow fingers. Fast ones get caught."
+],
+"woman": [
+"I stole turnips for a year. Never caught.",
+"I'll act harmless. It's my best trick.",
+"Stay in the open. I'll take the shadows.",
+"My lockpick's a fishbone. It's never failed me.",
+"I only cheat when it matters. It does."
+]
+},
+"check/roguery/risky": {
+"man": [
+"I got caught stealing. Two years inside.",
+"My knees click. Bad for sneaking.",
+"My lie's got a hole in it. I know.",
+"If this pick snaps, I've no second one.",
+"Be ready to leave fast. I'm rusty at stealing."
+],
+"woman": [
+"I've been robbed. I know what gives thieves away.",
+"It's been lied to before, I'd say.",
+"I sneak well on snow. Not on this.",
+"My fingers are numb. Picking locks needs feeling.",
+"I'm a poor liar. I stop too early."
+]
+},
+"check/roguery/worked": {
+"man": [
+"Not a sound. I can still sneak.",
+"Sly, quick, done. That's the bit I like.",
+"That lie was mostly true. Those go down easy.",
+"Quick fingers. I needed those in jail.",
+"Fooled it. Don't stand there admiring me."
+],
+"woman": [
+"It never noticed. Nobody notices me. Useful.",
+"Crept like a hungry fox. Got my way, too.",
+"Good lie, that. I'll forget it by tonight.",
+"Sly fingers, no alarm. Now let's vanish.",
+"Light feet, quiet lock. I've eaten on less skill."
+]
+},
+"check/roguery/failed": {
+"man": [
+"It heard me sneaking. Which way's out?",
+"I sneezed. Two years of sneaking, and I sneezed.",
+"My shadow gave me away. I forgot I had one.",
+"I told that lie too well. Nobody's life is that sad.",
+"It was watching my other hand. Clever. Let's go."
+],
+"woman": [
+"I trod on a twig. Me. A twig.",
+"It didn't believe me. I wouldn't have, either.",
+"Old trick. It's been cheated before.",
+"Forget sneaking. Run.",
+"My fingers weren't sly enough. Too cold."
+]
+},
+"check/smithing/likely": {
+"man": [
+"I made a knife from a horseshoe. Hammer, please.",
+"Cold metal snaps. Let me warm it.",
+"I'll file it thin, then bend it there.",
+"Find the rust. That's where metal gives.",
+"I straightened a bent sword over my knee. Watch this."
+],
+"woman": [
+"You take the tongs. I'll do the hammering.",
+"Metal tires, same as us. I'll bend it slowly.",
+"I've mended pots with a rock. Hammer's easy.",
+"Dull red, not yellow. Then I strike.",
+"Hand me the file. I cut chains with one."
+]
+},
+"check/smithing/risky": {
+"man": [
+"I sharpen knives. Smithing's a lot harder.",
+"If this iron's brittle, we'll all hear it.",
+"I've no anvil. A flat rock, maybe.",
+"Metal only bends so often. This could be it.",
+"My arm's good. My hammering isn't."
+],
+"woman": [
+"If it's not hot enough, I'll ruin it.",
+"Burnt my hand smithing. I remember it well.",
+"Cold makes metal brittle. This could shatter.",
+"My file's nearly smooth. I'll need luck.",
+"I want tongs. I've got two sticks."
+]
+},
+"check/smithing/worked": {
+"man": [
+"Metal bent where I wanted. Good feeling.",
+"Good steel, that. I'd carry it.",
+"Don't touch it yet. It's hot, and it's done.",
+"File's worn flat. Worth every stroke.",
+"I never had a forge. Look at that, though."
+],
+"woman": [
+"Bent, not broken. That's good iron.",
+"Good hammering. I'd pay me for that.",
+"Hammered true. My ears can rest.",
+"I warmed my hands on that iron, too. Good job.",
+"That metal will outlive me. Good."
+]
+},
+"check/smithing/failed": {
+"man": [
+"Metal's split. I can't mend a split like that.",
+"Too much hammer. I lose patience with iron.",
+"I ruined a good file on that.",
+"Bent the wrong way. Now it's worse.",
+"The iron wasn't hot enough. I hurried."
+],
+"woman": [
+"That clang was wrong. Hear it? It's broken.",
+"Metal didn't give. My wrist did.",
+"It's scrap. I'll take the scrap.",
+"Filed too deep. You can't put metal back.",
+"I hammered the life out of that. It's brittle now."
+]
+},
+"check/spirit/likely": {
+"man": [
+"A spirit pulled me from a river. I'll ask.",
+"Hush a minute. I'm asking the dead for help.",
+"Salt on the ground, then I call them.",
+"I pray plainly. Spirits seem to like that.",
+"I've still got a prayer from the mines. It's strong."
+],
+"woman": [
+"I prayed every night in the snow. Somebody heard.",
+"I'll leave the spirits a crumb. It's polite.",
+"I've a prayer for bad roads. It's short.",
+"I light a twig and say their names. They come.",
+"I buried good people. They still answer me."
+]
+},
+"check/spirit/risky": {
+"man": [
+"I only pray when it's bad. They've noticed.",
+"I've asked the gods for a lot already.",
+"Spirits want offerings. I've nothing to spare.",
+"If something unholy answers me, run.",
+"I gave up praying for years. They could be angry."
+],
+"woman": [
+"I cursed the gods, one bad night. They'll remember.",
+"Strange spirits here. They don't know my name.",
+"I'll pray. Have another plan ready.",
+"Plenty of my prayers went unanswered. This could, too.",
+"I can call the dead. Sending them back, no."
+]
+},
+"check/spirit/worked": {
+"man": [
+"They answered me. I'd stopped expecting that.",
+"Thank the spirits. Out loud. It's only decent.",
+"So somebody up there does hear me. Huh.",
+"That prayer's older than my knife. Still good.",
+"The spirits came. I felt less alone."
+],
+"woman": [
+"Prayer answered. I'll pour them some water tonight.",
+"I asked the gods for help. I got it.",
+"The dead came when I called. Good friends.",
+"My knees are shaking. That was holy.",
+"Blessed. Me. I'd like to sit with that."
+]
+},
+"check/spirit/failed": {
+"man": [
+"No answer. I've heard that silence up mountains.",
+"That prayer's all I had. Now it's us.",
+"Spirits won't come. I don't beg twice.",
+"I prayed angry. They can tell.",
+"I asked politely. The spirits like someone else better."
+],
+"woman": [
+"Heaven's shut. We'll manage without.",
+"I called the dead. They're resting. Let them.",
+"I promised the gods too little, I think.",
+"Not a whisper back from them. That hurts.",
+"I prayed hard. I'd hoped someone was watching."
+]
+},
+"check/survival/likely": {
+"man": [
+"I watch the clouds. They warn you early.",
+"Ash, bark, a spark. I could do it blind.",
+"Tracks are clearest at the edges. Look there.",
+"Shelter, water, fire. I always go in that order.",
+"Bent grass, damp soil. The ground tells me things."
+],
+"woman": [
+"I lived wild for years. I know these tricks.",
+"Let me see which way the smoke blows.",
+"Double the knot. Storms undo single ones.",
+"Tread where I tread. I'm studying the ground.",
+"My tinder's dry. It sleeps next to me."
+]
+},
+"check/survival/risky": {
+"man": [
+"If the weather turns, this fire won't catch.",
+"Hard ground holds no tracks. I'm guessing.",
+"My snare wire's been bent too often.",
+"Two sparks in this flint. Maybe three.",
+"Living wild took luck. I've used up plenty."
+],
+"woman": [
+"My knots slip when they're wet. Watch them.",
+"A bad campfire nearly killed me. I'm wary.",
+"Tracking like this, I got lost nine days.",
+"Snares take a night. We've got minutes.",
+"My campfires go out when I need them most."
+]
+},
+"check/survival/worked": {
+"man": [
+"Fire took. That crackle still makes me happy.",
+"The trail was there. Faint, but there.",
+"Good snare. I can make those in the dark.",
+"That trick got me off the mountain, too.",
+"I called the weather, and it came. Good."
+],
+"woman": [
+"I studied the ground. It told me plenty.",
+"Knot held. I'd sling my hammock from it.",
+"Clean smoke, steady flame. I built that well.",
+"See? Go carefully and the wild lets you live.",
+"We'd last a month out here. I'm glad."
+]
+},
+"check/survival/failed": {
+"man": [
+"Fire's out. I know this part. Huddle up.",
+"Trail's gone. I won't pretend I see it.",
+"I misjudged the clouds. That used to cost lives.",
+"My knot came loose. I tied it tired.",
+"I lit it on the windy side. A child's mistake."
+],
+"woman": [
+"All smoke, no flame. My eyes sting.",
+"I followed the tracks to nothing. Stay close.",
+"Snare's sprung, and there's nothing in it.",
+"I've forgotten how to camp. Soft beds did that.",
+"My good tinder's gone, and no fire. That's bad."
+]
+},
+"check/tailoring/likely": {
+"man": [
+"I stitched sails for my passage. I can sew.",
+"Leather needs an awl. I've got one.",
+"Double thread. I only want to sew it once.",
+"Scraps will do. I never throw cloth away.",
+"Sinew's stronger than thread. I carry some."
+],
+"woman": [
+"I made one blanket out of nine. I can sew.",
+"Small stitches. Wind gets in at big ones.",
+"I'll cut it close. Cloth's hard to come by.",
+"I've sewn a tent shut mid storm. Relax.",
+"One needle, ten years. I know it well."
+]
+},
+"check/tailoring/risky": {
+"man": [
+"Cut cloth stays cut. That's what bothers me.",
+"My patches come off when it rains.",
+"I sew with fishing line. It shows.",
+"My thimble's an acorn cup. I wouldn't lean on that.",
+"I've patched tents. Tents don't mind being ugly."
+],
+"woman": [
+"I sew for warmth. This needs a tailor.",
+"Blunt shears. They'll chew it, not cut it.",
+"If one seam goes, they all go. I'm worried.",
+"Threading the needle beats me. Somebody help?",
+"This stitch is new to me. Don't hurry me."
+]
+},
+"check/tailoring/worked": {
+"man": [
+"Wind won't get in at that seam. Good.",
+"Sewn up tight. I'd wrap myself in it.",
+"Not pretty, my stitching. It holds.",
+"Tug on it. Harder. See? Good thread.",
+"Neat patch, thread to spare. I feel rich."
+],
+"woman": [
+"That's the knot tied. Now I can breathe.",
+"Count the stitches. I didn't skip one.",
+"Stitched it. My needle's earned a rest.",
+"That cut was clean. I'll use the scraps.",
+"I sewed that to last. I don't know another way."
+]
+},
+"check/tailoring/failed": {
+"man": [
+"The seam's split. I rushed the knots.",
+"Good cloth, ruined. I've shivered for want of it.",
+"I can sew skin. Cloth's beyond me today.",
+"It won't take a stitch. I've tried twice.",
+"The stitches pulled straight out. That cloth's too tired."
+],
+"woman": [
+"It's come apart. I want that thread back.",
+"I cut where I should've folded. I'm angry.",
+"There goes my good needle. And the seam.",
+"Too few stitches. I was being stingy.",
+"That patch won't keep the rain out. Sorry."
+]
 }
 },
 "own": {

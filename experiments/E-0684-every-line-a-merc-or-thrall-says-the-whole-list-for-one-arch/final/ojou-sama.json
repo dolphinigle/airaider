@@ -2430,6 +2430,762 @@
 "Why does nobody ring a bell for supper?",
 "I ought to praise them more often. I'll begin today."
 ]
+},
+"check/alchemy/likely": {
+"woman": [
+"Somebody hold my fan. I need both hands for pouring.",
+"Our perfumer taught me powders. This will do nicely.",
+"Ohohoho! Even sulphur minds its manners for me.",
+"Stand back, everyone. I shall uncork it myself.",
+"Is that smell correct? Yes, I believe it is."
+]
+},
+"check/alchemy/risky": {
+"woman": [
+"I have only ever mixed perfume. Do step back.",
+"Which powder goes in first? Somebody must know.",
+"Should this bottle burst, you are all to run.",
+"Bubble politely, I beg you.",
+"This mixture smells wrong. I shall pour it regardless."
+]
+},
+"check/alchemy/worked": {
+"woman": [
+"Ohohoho! Measured to the very last drop!",
+"You may all breathe in again. The potion worked.",
+"It worked! I shall have a laboratory, with curtains.",
+"Such a horrid smell, and such a splendid result!",
+"I mixed that. I, who never stirred my own tea!"
+]
+},
+"check/alchemy/failed": {
+"woman": [
+"That potion simply fizzled. How vulgar!",
+"I poured too soon. The fault is mine alone.",
+"Away from the fumes, all of you! I go last.",
+"So one does not shake the bottle. I see.",
+"That powder was mislabelled. ...No. I misread it."
+]
+},
+"check/animal-handling/likely": {
+"woman": [
+"I rode before I could curtsey. It will heed me.",
+"Come. You may approach my hand.",
+"Lower your voices. One never shouts in a stable.",
+"Has anyone a lump of sugar? It shall be charmed.",
+"Nobody fidget, or it will fidget too. Deportment, everyone!"
+]
+},
+"check/animal-handling/risky": {
+"woman": [
+"The grooms always calmed them first. Where are the grooms?",
+"Kindly do not bite. I am trying my best.",
+"What if it dislikes being petted? I would.",
+"Its temper worries me. Keep behind me, all of you.",
+"Which hand does one offer it to sniff?"
+]
+},
+"check/animal-handling/worked": {
+"woman": [
+"Ohohoho! It knows good breeding when it sniffs it.",
+"There. You were only frightened, poor darling.",
+"Gently now, everyone. I have only just soothed it.",
+"How sweetly it calmed! I should like to brush it.",
+"Such a sweet temper, now that we are properly introduced!"
+]
+},
+"check/animal-handling/failed": {
+"woman": [
+"It snubbed my hand! Nobody snubs my hand!",
+"Our hounds adored me. Why does this one not?",
+"Walk, do not run. My soothing only angered it.",
+"I gave it orders. I ought to have coaxed it.",
+"It will not be soothed by me. I am rather crushed."
+]
+},
+"check/artistry/likely": {
+"woman": [
+"Ten years of singing lessons, and finally an audience!",
+"Silence, please. I never sing over chatter.",
+"Shall it be the minuet? Yes, the minuet.",
+"Ohohoho! Prepare to weep at my high notes.",
+"Kindly save your applause for after the last verse."
+]
+},
+"check/artistry/risky": {
+"woman": [
+"I have only sung for guests who had to clap.",
+"My singing voice is trembling. Nobody is to mention it.",
+"I always trod on my dancing master. Wish me luck.",
+"Should I forget the verse, somebody cough loudly.",
+"This song needs a harpist, and I need courage."
+]
+},
+"check/artistry/worked": {
+"woman": [
+"Ohohoho! That song deserves roses!",
+"Did you hear that top note? I held it!",
+"It listened to every verse. I am quite moved.",
+"My brother called my singing shrill. He may apologise now.",
+"You may clap. I performed that rather well."
+]
+},
+"check/artistry/failed": {
+"woman": [
+"I sang flat. In public!",
+"That was my best aria, and it did not care.",
+"My curtsey was perfect. The dance was not.",
+"No applause, please. I missed my cue entirely.",
+"How vulgar! I squeaked in the chorus!"
+]
+},
+"check/athletics/likely": {
+"woman": [
+"Stand aside. I intend to push.",
+"One lifts with the legs. I read it somewhere.",
+"All those years balancing books on my head. Observe!",
+"I outran every governess we had. This is nothing.",
+"Ohohoho! I was never allowed to climb things!"
+]
+},
+"check/athletics/risky": {
+"woman": [
+"Servants always did the lifting. I may drop this.",
+"If I fall, look away. Then help me up.",
+"My arms are not used to this. They shall learn.",
+"Is there a graceful way to slip? I may need it.",
+"Please, legs, do not disgrace me."
+]
+},
+"check/athletics/worked": {
+"woman": [
+"Ohohoho! So that is what muscles are for!",
+"I am perspiring, and I have never been prouder.",
+"Not one stumble! My deportment teacher would faint.",
+"I managed that heave without ringing for anyone!",
+"Let me catch my breath. Then you may praise me."
+]
+},
+"check/athletics/failed": {
+"woman": [
+"I fell. Gracefully, I hope?",
+"My grip gave way! How mortifying!",
+"Nobody carry me. I shall get up by myself.",
+"Tomorrow I shall run before breakfast. That was feeble.",
+"I pushed with everything I had. It was not enough."
+]
+},
+"check/cooking/likely": {
+"woman": [
+"Bring me the salt. No, the good salt.",
+"I have dined at forty tables. I know seasoning.",
+"It needs butter. I shall be generous with the butter.",
+"I begged our cook for this recipe. It never fails.",
+"You may taste it first. That is an honour."
+]
+},
+"check/cooking/risky": {
+"woman": [
+"How hot is a hot pan? Nobody laugh.",
+"Dinner always arrived under a silver lid. Bear with me.",
+"Does one salt it before or after? I dread guessing.",
+"I fear I shall burn it. Keep some bread ready.",
+"Do not boil over. I forbid it."
+]
+},
+"check/cooking/worked": {
+"woman": [
+"I cooked! They must hear of it at home!",
+"Seasoned to perfection. Our old cook would weep.",
+"Ohohoho! Fetch the good plates!",
+"It came out right! It smells like our kitchens did.",
+"I stirred it myself, and it is delicious!"
+]
+},
+"check/cooking/failed": {
+"woman": [
+"It is burnt. How did I burn all of it?",
+"Please, do not swallow it to be polite.",
+"How vulgar! It tastes of smoke and soap.",
+"I owe every cook I ever scolded an apology.",
+"Less pepper next time. Far, far less pepper."
+]
+},
+"check/crafting/likely": {
+"woman": [
+"Hand me the hammer. I have grown fond of it.",
+"I had a summer house built once. I watched closely.",
+"Two nails here, and one more for elegance.",
+"Our curtain cords had this knot. It will hold.",
+"Glue, pegs and a little patience. I am quite prepared."
+]
+},
+"check/crafting/risky": {
+"woman": [
+"I have hired carpenters. I have never been one.",
+"I only know how to tie bows. Will a bow hold?",
+"Guard your thumbs. I have not hammered much.",
+"If the wood splits, I shall not shout at it.",
+"My joinery may come out crooked. Tell me kindly."
+]
+},
+"check/crafting/worked": {
+"woman": [
+"Not one crooked nail! I shall sign it.",
+"Test my knot. Pull harder. You see?",
+"Sawdust everywhere, and it holds! I am delighted.",
+"It holds! I should like a hammer of my own.",
+"Our carpenters would have taken a week. Ohohoho!"
+]
+},
+"check/crafting/failed": {
+"woman": [
+"Every nail bent. How vulgar of them!",
+"The rope slipped. I ought to have tied it twice.",
+"Pull the nails out. I cannot leave such work behind.",
+"That joint broke. Will somebody teach me properly?",
+"It wobbles! I built it, and it wobbles!"
+]
+},
+"check/doctor/likely": {
+"woman": [
+"Fresh linen for the bandages, and nothing scratchy.",
+"The court physician let me watch. I never once fainted.",
+"No dying under my care. I do not permit it.",
+"Be brave about the medicine. It is truly disgusting.",
+"Unroll the bandages, and do stop looking so gloomy."
+]
+},
+"check/doctor/risky": {
+"woman": [
+"My stitches were learnt on cushions. I am uneasy.",
+"What does one do if the fever climbs?",
+"A real physician would know the dose. I am guessing.",
+"If I turn pale at the wound, keep me upright.",
+"I know how to send flowers. I do not know fevers."
+]
+},
+"check/doctor/worked": {
+"woman": [
+"The treatment took! Oh, I could kiss somebody!",
+"Rest now. My patients never rise before noon.",
+"Look at those stitches! My embroidery was never so neat.",
+"It will recover. I was more frightened than I showed.",
+"I cured it! Am I to be called Doctor now?"
+]
+},
+"check/doctor/failed": {
+"woman": [
+"The cure failed. Do not tell me it is all right.",
+"I tied the bandage beautifully. I tied it wrongly.",
+"Send for a physician, at any price! I will pay.",
+"That was the wrong medicine. I am so ashamed.",
+"My remedy did nothing. Let me sit with it awhile."
+]
+},
+"check/intimidation/likely": {
+"woman": [
+"I once silenced a ballroom with one eyebrow.",
+"Tremble now, and spare us both the trouble.",
+"Must I raise my voice? You would not enjoy it.",
+"Chins up behind me. We are about to be terrifying.",
+"It is going to be stared at until it apologises."
+]
+},
+"check/intimidation/risky": {
+"woman": [
+"My glare works at dinner parties. Will it work here?",
+"What if it simply stares back? Nobody ever has.",
+"Do I sound furious? I feel rather faint.",
+"No giggling behind me. My threat is weak enough.",
+"Be afraid of me. It would be a great kindness."
+]
+},
+"check/intimidation/worked": {
+"woman": [
+"One look! I did not even need to sniff!",
+"Frightened? Good. That will do, I am not cruel.",
+"So my coldest voice still works. How reassuring.",
+"Did my scowl alarm any of you? Forgive me.",
+"It gave way! I must save that glare for tax collectors."
+]
+},
+"check/intimidation/failed": {
+"woman": [
+"It ignored my glare. Nobody has ever ignored me!",
+"Not even a flinch! Am I losing my frown?",
+"I threatened it with my family name. It had not heard.",
+"My voice cracked just as I was being dreadful.",
+"Enough glaring. I only made myself look silly."
+]
+},
+"check/leadership/likely": {
+"woman": [
+"At last, somebody must give orders. I was born ready.",
+"Places, everyone! You know I dislike repeating myself.",
+"Listen well. I once seated three hundred guests without a quarrel.",
+"Tell me who is tired before I give out tasks.",
+"Look to me for the signal. I will raise my fan."
+]
+},
+"check/leadership/risky": {
+"woman": [
+"They obeyed me at home because they were paid.",
+"My orders may be wrong. Speak up if they are.",
+"What if I command, and nobody moves?",
+"I will sound certain. Do not be fooled by it.",
+"Follow me, though I cannot promise it is wise."
+]
+},
+"check/leadership/worked": {
+"woman": [
+"You all listened! I am so terribly proud of you.",
+"Beautifully obeyed. Thank you, all of you. I mean it.",
+"This is what I was raised for. It went perfectly.",
+"Did I lead well? Do say so. I like hearing it.",
+"They used to call me bossy. Look how well we did!"
+]
+},
+"check/leadership/failed": {
+"woman": [
+"The order was mine. Scold me, and nobody else.",
+"I commanded too much and listened too little.",
+"Nobody followed? I even pointed!",
+"Gather round me. That plan was a disgrace.",
+"Next time, interrupt me. I was ordering you all wrongly."
+]
+},
+"check/lore/likely": {
+"woman": [
+"Our library had a ladder. I read the top shelf.",
+"I know this history. They made me recite it at supper.",
+"Hush a moment. I am recalling chapter nine.",
+"The old script? I kept my diary in it.",
+"Do let me tell the legend properly, with the voices."
+]
+},
+"check/lore/risky": {
+"woman": [
+"We owned that book. I never opened it.",
+"Was it the third dynasty or the fourth? Oh dear.",
+"I napped through history lessons. Now I am worried.",
+"The old letters confuse me. Do not rely on my reading.",
+"Why did I only read the romances?"
+]
+},
+"check/lore/worked": {
+"woman": [
+"Page sixty, beside the pressed violet! I remembered!",
+"The old books were right, and so was I.",
+"It was in the legend! I read it in the bath!",
+"Ask me another! I knew that whole chronicle!",
+"I listened to dull scholars at dinner, and it paid off!"
+]
+},
+"check/lore/failed": {
+"woman": [
+"Wrong century. I am blushing.",
+"I quoted the wrong book, and so loudly!",
+"The legend misled me. I want a word with its author.",
+"Somebody find me that chronicle. I must see where I erred.",
+"I misread the old script. And I corrected others for it!"
+]
+},
+"check/magic/likely": {
+"woman": [
+"Come along, magic. We have company.",
+"My spells are always punctual. Count to three.",
+"Stand well clear. My magic likes a grand entrance.",
+"Does one bow before the spell or after? After, I think.",
+"I feel the magic rising. It tickles dreadfully."
+]
+},
+"check/magic/risky": {
+"woman": [
+"This spell is above my station, I fear.",
+"If my magic turns, run. I will stay with it.",
+"Does one whisper this spell or sing it? I forget.",
+"Magic has never cared for my title. I am nervous.",
+"Behave, spell. There are people here I am fond of."
+]
+},
+"check/magic/worked": {
+"woman": [
+"My spell worked! Somebody fan me, I am quite giddy.",
+"What obedient magic! It deserves a ribbon.",
+"I cast that! Do I seem different? I feel different.",
+"My spell landed without a wrinkle. I am so relieved.",
+"Such lovely magic, and it came out of me!"
+]
+},
+"check/magic/failed": {
+"woman": [
+"My spell went astray. Is anyone singed? Tell me at once.",
+"Magic, come back here this instant!",
+"The spell declined me. I am not used to that.",
+"I was showing off, and the magic knew it.",
+"My spell fell flat. I had even prepared a bow."
+]
+},
+"check/melee/likely": {
+"woman": [
+"On guard! I so rarely get a duel before supper.",
+"I won ribbons for fencing. Do watch.",
+"I always strike first. Waiting is for dinner guests.",
+"Allow me this fight. I would hate to merely watch.",
+"Feet first, then the blow. It is just like the waltz."
+]
+},
+"check/melee/risky": {
+"woman": [
+"I may be knocked flat. Do not step in for me.",
+"My fencing partners let me win, I suspect. This will not.",
+"Will it hit back very hard? I only wondered.",
+"I am outmatched, and I refuse to retreat first.",
+"If I lose this fight, say that I stood straight."
+]
+},
+"check/melee/worked": {
+"woman": [
+"I struck it, and it stayed struck!",
+"Victory! Somebody announce me!",
+"Was that blow too loud? It felt marvellous.",
+"I won! Is my heart meant to pound so?",
+"That was my best blow, and it landed beautifully!"
+]
+},
+"check/melee/failed": {
+"woman": [
+"It knocked me down! Me! In front of company!",
+"I lost the fight. I did not give ground, did I?",
+"My swing went wide. I am furious with my elbow.",
+"Stay behind me. I am beaten, not finished.",
+"Where did that blow come from? I was still bowing!"
+]
+},
+"check/mining/likely": {
+"woman": [
+"A pickaxe! How delightfully heavy it is!",
+"Stand clear of the dust, all of you. I insist.",
+"We owned a quarry. I used to visit with a picnic.",
+"Tap the rock, listen, then strike. How civilised!",
+"This stone will split for me. I am quite determined."
+]
+},
+"check/mining/risky": {
+"woman": [
+"I know polished marble. Rough stone is a stranger to me.",
+"Where does one strike a rock? The middle seems rude.",
+"I do not trust this ground. Keep your distance from me.",
+"I chose my pickaxe for its handle. That was unwise.",
+"Rock does not care how nicely I ask. I am worried."
+]
+},
+"check/mining/worked": {
+"woman": [
+"Rubble! Glorious rubble! I made that!",
+"The rock split! Write that down, somebody.",
+"It cracked! I have grit in my teeth and adore it.",
+"Digging suits me! Why was I kept from it?",
+"The stone broke precisely where I wanted. How obliging!"
+]
+},
+"check/mining/failed": {
+"woman": [
+"The rock is unmoved, and I have blisters.",
+"I struck too near the edge. Mind the loose stones.",
+"My pickaxe bounced off! The impertinence of that rock!",
+"Miners deserve double wages. I could not crack it.",
+"Stone dust everywhere, and not one crack to show for it."
+]
+},
+"check/nature/likely": {
+"woman": [
+"I bred a prize rose. Wild roots do not frighten me.",
+"Pick only the young leaves. The old ones are bitter.",
+"Do not trample the herbs. I am choosing.",
+"What marvellous soil! Our gardeners would have fought over it.",
+"A little wild thyme will do it. Trust me."
+]
+},
+"check/nature/risky": {
+"woman": [
+"I know hothouse orchids. I do not know weeds.",
+"Is this parsley or hemlock? It does rather matter.",
+"Nobody nibble the leaves until I am certain.",
+"Our gardeners put labels on the plants. Where are the labels?",
+"What if I dug the root too early in the year?"
+]
+},
+"check/nature/worked": {
+"woman": [
+"Those herbs worked! I am naming a garden after them.",
+"And they called it a weed! It was perfect!",
+"Wild roots did that? I owe this soil an apology.",
+"I chose the right leaf, and I have muddy knees!",
+"That herb did it! Plant some under my window."
+]
+},
+"check/nature/failed": {
+"woman": [
+"It was ragwort. I was so sure it was tansy.",
+"Those leaves did nothing. I picked them so carefully, too.",
+"The sap has stained my fingers and helped nobody.",
+"Out of season! I ought to have noticed the buds.",
+"Bring me a gardener. My herbs have failed us."
+]
+},
+"check/negotiation/likely": {
+"woman": [
+"Name your price. I promise not to laugh.",
+"I was haggling over ponies at six. Do begin.",
+"Let us discuss terms like civilised people.",
+"Nobody look eager. It raises the price.",
+"What would please you most? Let us bargain from there."
+]
+},
+"check/negotiation/risky": {
+"woman": [
+"I never asked what anything cost. Now I must haggle.",
+"Is that a fair price? I truly cannot judge.",
+"If it refuses my offer, I may sulk.",
+"What if my best offer insults it? I would hate that.",
+"It may want something I cannot buy. What then?"
+]
+},
+"check/negotiation/worked": {
+"woman": [
+"Agreed! And not one raised eyebrow between us.",
+"It accepted my terms. What excellent taste!",
+"A bargain! I have never had a bargain!",
+"Settled, and fairly. I would not have cheated it.",
+"Seal it with wax! We have an agreement!"
+]
+},
+"check/negotiation/failed": {
+"woman": [
+"It refused my offer. I was being generous!",
+"I named my highest price right away. Foolish of me.",
+"No deal? But I asked so nicely!",
+"Our talks have collapsed. I talked far too much.",
+"I never asked what it wanted. No wonder it refused."
+]
+},
+"check/ranged/likely": {
+"woman": [
+"I was the champion of our archery lawn.",
+"Quiet during the shot. It is simply good form.",
+"Aim a little high, allow for wind, and smile.",
+"From here? Oh, this distance flatters my aim.",
+"Let me find my mark. One does not rush a shot."
+]
+},
+"check/ranged/risky": {
+"woman": [
+"It is too far for my aim. Could somebody move it?",
+"At garden parties, my shots went into the shrubbery.",
+"Stand well back from me. My aim wanders.",
+"The wind does not take orders. I may miss.",
+"If this shot misses, be kind about it."
+]
+},
+"check/ranged/worked": {
+"woman": [
+"Right on the mark! Did the back row see?",
+"What a shot! Polite applause will not be enough.",
+"It hit! I was aiming there, I swear it!",
+"From all the way over here! My aim is divine!",
+"My aim was true. Now I can unclench my jaw."
+]
+},
+"check/ranged/failed": {
+"woman": [
+"Too far left! It is always too far left!",
+"That shot landed nowhere useful. Is everyone unharmed?",
+"I missed, and you were all watching so hopefully.",
+"My shot fell short. I demand another attempt.",
+"What did I hit? Not that, evidently."
+]
+},
+"check/roguery/likely": {
+"woman": [
+"I crept out of so many balls. Soft steps, always.",
+"A hairpin, if you would. I know locks.",
+"Leave the lying to me. I was raised at court.",
+"I always cheated at whist. They were too polite to say.",
+"How thrilling! I am going to be sneaky!"
+]
+},
+"check/roguery/risky": {
+"woman": [
+"Creeping is difficult. I was taught to make entrances.",
+"What if I am caught sneaking? The scandal!",
+"My lies are terribly polite. It may see through them.",
+"I rustle when I sneak. I cannot seem to stop.",
+"If this trick fails, I take the blame, not you."
+]
+},
+"check/roguery/worked": {
+"woman": [
+"I was sneaky! Me! Do not inform the neighbours.",
+"Such nimble fingers! All those piano scales were worth it.",
+"Not a creak, not a rustle. I could rob a palace!",
+"The trick worked! Let me be wicked again tomorrow!",
+"I fooled it, and with a perfectly straight face!"
+]
+},
+"check/roguery/failed": {
+"woman": [
+"Caught, like a common pickpocket! I may never recover.",
+"It saw through my lie. I blinked, did I not?",
+"My fingers slipped. Burglars make it look so easy.",
+"I announced my name while sneaking. Force of habit.",
+"It caught me cheating. I have never blushed so hotly."
+]
+},
+"check/smithing/likely": {
+"woman": [
+"Bring me the tongs! I adore the tongs.",
+"Our silversmith let me hammer spoons. This is only larger.",
+"Hot metal bends nicely if one is not impatient.",
+"Mind the sparks. They have no manners at all.",
+"A little filing, a little tapping. No need for brutality."
+]
+},
+"check/smithing/risky": {
+"woman": [
+"I know silver. Iron seems so much ruder.",
+"Will it crack if I hammer harder? I dread finding out.",
+"Forgive me, blacksmiths. I am about to hit metal badly.",
+"If the metal snaps, cover your faces.",
+"How red is red hot? I need an exact shade."
+]
+},
+"check/smithing/worked": {
+"woman": [
+"It bent! Iron bent for me!",
+"Hear that ring? Better than our dinner gong!",
+"The metal came out beautifully. The blacksmith must see it.",
+"I filed it smooth as silver. Do feel the edge.",
+"My hammering worked! My ears are still singing."
+]
+},
+"check/smithing/failed": {
+"woman": [
+"The metal snapped. I am so dreadfully sorry.",
+"I let the iron go cold while I admired it.",
+"It is more crooked than when I started hammering.",
+"My hammer slipped. A blacksmith would look away.",
+"Too much heat! I have ruined perfectly good metal."
+]
+},
+"check/spirit/likely": {
+"woman": [
+"Spirits, you are cordially invited. Do come in.",
+"We had our own chapel. I know how to pray.",
+"Bow your heads properly. Spirits notice slouching.",
+"Incense, if anyone has it. The good kind.",
+"I name you all in my prayers. The spirits know you."
+]
+},
+"check/spirit/risky": {
+"woman": [
+"I only used to pray for ponies. This is rather serious.",
+"I am not used to begging, even in prayer.",
+"If the spirits take offence, I will answer for it.",
+"Are the spirits receiving today? I fear they are not.",
+"Is this the correct prayer? I believe it is for weddings."
+]
+},
+"check/spirit/worked": {
+"woman": [
+"Spirits, you were magnificent. Do visit us again.",
+"I feel so small, and so very blessed.",
+"Thank the spirits, everyone. Nicely, and out loud.",
+"They came when I prayed! I nearly forgot to curtsey!",
+"The spirits heard me, and never asked for my title."
+]
+},
+"check/spirit/failed": {
+"woman": [
+"The spirits declined my invitation.",
+"Was my prayer too grand? I can beg more simply.",
+"Not one spirit came. I feel quite abandoned.",
+"I prayed as if giving orders. No wonder they are silent.",
+"Tonight I light a candle and apologise to the spirits."
+]
+},
+"check/survival/likely": {
+"woman": [
+"Tinder, then twigs, then logs. A fire likes proper order.",
+"I tracked foxes across our park all winter.",
+"Pass me the snare wire. I find this terribly exciting.",
+"A campfire! I never tire of making them!",
+"Do not tread on the tracks. I am following them."
+]
+},
+"check/survival/risky": {
+"woman": [
+"My tent fell on me once. I had tied those knots.",
+"Which way is north? At home it was the rose garden.",
+"I may lead us in circles. These tracks confuse me.",
+"Will my snare hold anything? I have grave doubts.",
+"The flint dislikes me. I will keep striking it."
+]
+},
+"check/survival/worked": {
+"woman": [
+"Fire! I made fire! Warm yourselves, my dears!",
+"My snare held! I must say, I am rather dangerous.",
+"I followed the trail to its end, without one signpost!",
+"Let them call me a hothouse flower now. That knot held!",
+"The tracks led just where I said. Do admire me."
+]
+},
+"check/survival/failed": {
+"woman": [
+"My campfire is only smoke. I wanted you all warm.",
+"The trail is gone. We are not lost, merely delayed.",
+"That snare caught nothing but my own foot. How vulgar!",
+"I misjudged the weather. I was so sure of that sky.",
+"The knot came undone. I tied it for looks."
+]
+},
+"check/tailoring/likely": {
+"woman": [
+"Silk thread, I think. It deserves the best.",
+"Nobody jog my elbow. I am threading a needle.",
+"I sat through a hundred fittings. I know good seams.",
+"Pins, chalk, scissors. In that order, if you would.",
+"It wants a double seam, and perhaps a little lace."
+]
+},
+"check/tailoring/risky": {
+"woman": [
+"I can embroider a swan. Can I sew a seam?",
+"These scissors frighten me. One cannot uncut a thing.",
+"My needle keeps coming unthreaded. Bear with me.",
+"I may stitch it inside out. Stop me if I do.",
+"My dressmaker would snatch this needle from me."
+]
+},
+"check/tailoring/worked": {
+"woman": [
+"Sewn! It is fit to be seen at court!",
+"Feel that seam. Flat as a calling card!",
+"My thread held! I could dress a duchess!",
+"The patch matches! I was so anxious about the colour.",
+"Finished, and I even hid the knots. One must."
+]
+},
+"check/tailoring/failed": {
+"woman": [
+"The seam split. Nobody is to say it looks charming.",
+"I have sewn it to itself. Bring me the scissors.",
+"Unpick it. I refuse to leave it with such a hem.",
+"The thread tangled, and then so did I.",
+"Those stitches are a scandal. I sewed far too fast."
+]
 }
 },
 "own": {

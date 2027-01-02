@@ -4218,6 +4218,1350 @@
 "I'll read my bills tomorrow. They'll keep.",
 "I gave a beggar my lunch, and then the basket."
 ]
+},
+"check/alchemy/likely": {
+"man": [
+"I paid extra for the powder that sparkles.",
+"Smell that? That's the expensive sulphur!",
+"Shall I pour the whole bottle? Let's pour the whole bottle!",
+"Stand back, this one foams beautifully.",
+"There's gold leaf in this mixture. It does nothing, but look!"
+],
+"woman": [
+"I know a lovely shop for acids, remind me later.",
+"Cheap salts clump. These won't, I promise you.",
+"Oh, I love it just before the bubbles!",
+"My good flask deserves an outing.",
+"I label my potions in silver ink. This one says splendid!"
+]
+},
+"check/alchemy/risky": {
+"man": [
+"The seller said shake it. Or never shake it?",
+"I only bought this powder for the jar.",
+"I'm worried. This mixture was half price.",
+"Any spare sulphur? I gave mine away.",
+"I chose this acid for its bottle. I'm regretting that."
+],
+"woman": [
+"It smelled much nicer in the shop.",
+"What if I've paid for plain chalk dust?",
+"Move your nice things back, this acid might spit.",
+"My measuring spoons are for tea. Is that close enough?",
+"I've mixed a dear acid with a dearer one. Was that wise?"
+]
+},
+"check/alchemy/worked": {
+"man": [
+"What a powder! I want a barrel of it!",
+"I'd bottle that smell and give it to everybody!",
+"See? Never buy the cheap acid.",
+"What a froth! I could fill a fountain with that!",
+"Two drops did it! I'd set aside the jug!"
+],
+"woman": [
+"My new favourite mixture! I'll write you the recipe.",
+"My brother called my alchemy set a waste. Ha!",
+"I must tip that apothecary.",
+"That acid deserves a crystal bottle, and it's getting one!",
+"One little flask did all that! I'm ordering a crate!"
+]
+},
+"check/alchemy/failed": {
+"man": [
+"All that powder, and just a nasty smell!",
+"I poured in a week's pay. A whole week!",
+"Sorry, everyone. I'll buy us a better acid.",
+"It went flat! I've had livelier lemonade for a penny.",
+"I was too free with the acid. I'm free with gravy, too."
+],
+"woman": [
+"Oh no. I think I bought bath salts.",
+"That mixture cost more than my bed!",
+"I wanted it to work so much. Stupid powder.",
+"I should've measured. I just love pouring!",
+"I mixed my two dearest bottles. They can't stand each other!"
+]
+},
+"check/animal-handling/likely": {
+"man": [
+"I always carry treats. The expensive ones, with honey.",
+"Hello, you! Would you like a biscuit?",
+"Softly now. I'm buying it a bell after this.",
+"Nobody rush it. I've brought plenty of oats.",
+"I fed every stray on our street. This I can do."
+],
+"woman": [
+"Come on, sweetheart, it's the butcher's best liver.",
+"Can we keep it? I'll pay for the hay!",
+"I've got just the brush. Pure boar bristle!",
+"I keep sugar lumps for strangers' ponies. Here, have two!",
+"Gently, gently. I saved it the crispy bit of my bacon."
+]
+},
+"check/animal-handling/risky": {
+"man": [
+"I've only got cheap biscuits. It'll know.",
+"I gave my treats away this morning. All of them!",
+"I do wish I'd bought those long falconer's gloves.",
+"I offered a swan my sandwich. It took the basket.",
+"I'm holding the treat out. Do I let go, or wait?"
+],
+"woman": [
+"It can smell that I'm nervous. And the sausages.",
+"I bought a special whistle for this. I can't hear it.",
+"If it snaps, I'm throwing it my whole lunch.",
+"Slow and gentle... oh, I'm never slow.",
+"I've only handled lapdogs. Very spoilt ones."
+]
+},
+"check/animal-handling/worked": {
+"man": [
+"It ate from my hand! Did you see? I'm in love!",
+"I'm buying it a ribbon. Two ribbons!",
+"So that's what the fancy oats are for!",
+"Calm as anything. I want six of them!",
+"Always bring snacks. Best money I ever spend."
+],
+"woman": [
+"I was gentle, I was patient. I hardly know myself!",
+"Somebody at the market sells brushes. It must have one.",
+"It took my treat so politely! I nearly cried.",
+"It let me stroke it! I'd queue all day for that!",
+"So gentle! I'm sending for a basket and a tartan blanket!"
+]
+},
+"check/animal-handling/failed": {
+"man": [
+"It took my treats and still hates me!",
+"I got too excited. They can always tell.",
+"Those were honey oats! Do you know what they cost?",
+"I offered it a biscuit. Most people like me after that.",
+"My purse jingled. That scared it, didn't it?"
+],
+"woman": [
+"Not even for liver? But it's fresh!",
+"Bother. I'd already picked its collar.",
+"That calming whistle was a swindle. I want my money!",
+"Somebody quieter try. You can borrow my silver brush.",
+"Have the rest of the oats anyway. They're yours."
+]
+},
+"check/artistry/likely": {
+"man": [
+"This lute cost me a month's pay. Listen!",
+"Oh, I love an audience! Is everybody comfortable?",
+"I'll sing the one everybody throws coins at.",
+"Any requests? I'm singing for free today!",
+"I've hired bands for all my birthdays. I know how it's done!"
+],
+"woman": [
+"New strings this week. Hear how they ring!",
+"I tip every busker, so I know all the tunes.",
+"Let me do the dance from the harvest fair!",
+"I've brought the good paints. Real blue, even!",
+"I've been dying to perform this!"
+]
+},
+"check/artistry/risky": {
+"man": [
+"I bought the flute. I never bought the lessons.",
+"Would it take money instead of a song?",
+"I only know the chorus. I chat through the verses.",
+"I paid to see this play. I should've listened.",
+"I own five tambourines. I can't keep time on one."
+],
+"woman": [
+"These paints were a bargain. They've gone all lumpy.",
+"My fiddle's beautiful. It sounds awful.",
+"Should I dance? My teacher gave me my money back.",
+"I'm shy, suddenly. Me! Which verse comes first?",
+"Singing lessons! Why did I buy a parrot instead?"
+]
+},
+"check/artistry/worked": {
+"man": [
+"I should sell tickets for that song!",
+"I said the lute would pay for itself!",
+"I'm still tingling. Let's all go dancing tonight!",
+"I gave it an extra verse, no charge!",
+"I bowed three times. Was that too many?"
+],
+"woman": [
+"Oh, I want a proper stage now. With curtains!",
+"I got that tune from a busker. I owe them supper.",
+"It worked! Who else would like a song?",
+"I was really acting! Did you feel it too?",
+"I'm having posters made! My name, with dancing underneath!"
+]
+},
+"check/artistry/failed": {
+"man": [
+"If I'd paid for that song, I'd want it back.",
+"But that tune earns coins in the market square!",
+"A string snapped! The expensive one!",
+"Not even a little clap? I feel dreadful.",
+"I put in too many trills. I can't leave a tune plain."
+],
+"woman": [
+"I need a better flute. It's the flute, surely.",
+"That top note was beyond my means.",
+"Next time I'll pay somebody to sing.",
+"Too much gold paint. I can never stop at a little.",
+"All that grand weeping, and my acting left it cold."
+]
+},
+"check/athletics/likely": {
+"man": [
+"I carry all my own shopping. I'm stronger than you'd think!",
+"Watch this jump! I've been dying to show someone!",
+"Chalk on my hands. Anyone want some? I've got lots!",
+"Ooh, my legs feel springy today!",
+"If I manage this lift, cakes are on me!"
+],
+"woman": [
+"I've sprinted for closing time. I'm fast!",
+"I won a goose for climbing once. I gave it away.",
+"Empty pockets, so I'm nice and light!",
+"Big breath, big push, then somewhere nice for lunch!",
+"I carried a harmonium home. I couldn't wait for delivery!"
+]
+},
+"check/athletics/risky": {
+"man": [
+"The other boys learned to climb. I bought a ladder.",
+"I bought weights once. They hold my door open.",
+"Somebody take my purse. I might land on it.",
+"I had three breakfasts. I may not leave the ground.",
+"I'd give anything for stronger arms."
+],
+"woman": [
+"I wobble on kerbs. Somebody stand near me, please.",
+"I only run well towards things I want.",
+"My knees are trembling. Tell me about something nice.",
+"I tried to lift a marble bath. It's still in the street.",
+"My arms get tired carrying ribbons. This worries me."
+]
+},
+"check/athletics/worked": {
+"man": [
+"I did it with these arms! They were free!",
+"Puffed, sore and so pleased! Pies for everybody!",
+"And I nearly bought a winch for that!",
+"Did you see me jump? Say you saw me jump!",
+"I'm ordering myself a medal for strength."
+],
+"woman": [
+"My legs deserve a hot bath with rose oil!",
+"All those market stairs were good for something!",
+"I haven't moved that fast since the spring sales!",
+"Strong as a carthorse! I want bells and a plume!",
+"Such a heave! I'm having strawberries, with twice the cream!"
+]
+},
+"check/athletics/failed": {
+"man": [
+"That grip chalk does nothing! I bought a whole crate!",
+"Out of puff. I shouldn't have bought that second pudding.",
+"I really thought I'd make that jump.",
+"Next time we hire somebody with shoulders.",
+"I spent all my strength on the run up. None left!"
+],
+"woman": [
+"Too heavy! And I'd promised myself a treat for it.",
+"Ooh, my poor back. Who sells liniment round here?",
+"All those cushions have made me soft.",
+"I puffed halfway and stopped. My legs are strictly ornamental.",
+"I can't shift it. Who'll go halves on a mule?"
+]
+},
+"check/cooking/likely": {
+"man": [
+"Wait till you taste it with the saffron!",
+"I never count the butter. That's the secret.",
+"I'm cooking enough for everyone, and then some more!",
+"Is anybody hungry? I do hope you're hungry!",
+"This pepper came by ship! Smell it, go on."
+],
+"woman": [
+"We deserve the good salt today.",
+"More cinnamon? Let's say more cinnamon.",
+"It only needs heat and far too much cream.",
+"I bribed an innkeeper for this recipe.",
+"My copper pan heats like a dream. You should get one!"
+]
+},
+"check/cooking/risky": {
+"man": [
+"I usually eat out. Does it go in the pan first?",
+"I've used up all my pepper. It'll be bland.",
+"Is this sugar or salt? I bought both.",
+"It might burn. I know a good pie shop.",
+"I put saffron in everything. I'm not sure it helps."
+],
+"woman": [
+"The mushrooms were so cheap. Should that worry us?",
+"I own nine cookery books. I should've opened one.",
+"Somebody else taste it first. I'll pay you!",
+"I always get bored and turn the heat up.",
+"I do want you to like it. I'm afraid it'll curdle."
+]
+},
+"check/cooking/worked": {
+"man": [
+"Eat, eat! There's nothing I like better!",
+"That's what real butter does! Never skimp on butter!",
+"I'd order that twice, and I'd leave a tip!",
+"Seasoned just right! Me! I did that!",
+"Tomorrow I'm cooking it for the whole fort!"
+],
+"woman": [
+"Smell that! We should open a little inn!",
+"It's the nutmeg. I'll show you which stall.",
+"Who wants the first bite? I made it for you all!",
+"At last, a use for my fancy ladle!",
+"I doubled the cream, and it was exactly enough!"
+]
+},
+"check/cooking/failed": {
+"man": [
+"I burnt the saffron. The saffron!",
+"Supper's on me, then. Somewhere else.",
+"All that good cream, gone to lumps!",
+"I bought the best of everything and oversalted it.",
+"I wanted to feed you all properly. I'm sorry."
+],
+"woman": [
+"Fire too high! I can't do things by halves.",
+"That meat was a bargain. Now I taste why.",
+"Don't eat it to be kind. Please, spit it out.",
+"I should have bought a pie. I saw pies!",
+"One pinch of spice, it said. I used the jar."
+]
+},
+"check/crafting/likely": {
+"man": [
+"Brass screws! Nobody will see them, but I'll know.",
+"I'll add a little carving if there's time.",
+"I brought three saws. I couldn't choose.",
+"Rope, nails, glue... I do love an ironmonger's!",
+"I'll need planks, pegs and the good varnish. No half jobs!"
+],
+"woman": [
+"This plane shaves oak like butter. Have a go!",
+"I only buy seasoned timber. It's dearer, but it stays straight.",
+"Anyone need nails? I've got plenty to spare.",
+"Measure, cut, and then we'll paint it yellow!",
+"I built my own shelves. I needed so many shelves!"
+]
+},
+"check/crafting/risky": {
+"man": [
+"I own every tool. I don't know their names.",
+"Cheap glue never dries. Guess which one I bought.",
+"I may need more wood. I usually need more wood.",
+"Every chair I've mended, I've had to replace.",
+"I cut twice and measure never. Timber yards adore me."
+],
+"woman": [
+"The saw's so pretty, I never checked it was sharp.",
+"I'm frightened I'll ruin it. Small hammer, please.",
+"Not enough rope. I lent it to everybody.",
+"My joints always wobble. Please don't put anything nice on it.",
+"I built a hat cupboard. My hats live on the floor."
+]
+},
+"check/crafting/worked": {
+"man": [
+"Those nails were worth the extra! Tell everyone!",
+"I mended it! I didn't even buy a new one!",
+"A coat of varnish next. My treat!",
+"Good solid joints! I'm building everyone a stool!",
+"Best hammer in the shop, I told you!"
+],
+"woman": [
+"Snug as anything. Run your hand along that joint.",
+"There's sawdust in my purse and I don't mind!",
+"The carpenter said I'd never use that clamp. Ha!",
+"I saved us a carpenter's fee. Let's spend it!",
+"Sturdy, and I built it! Who'd like shelves for a present?"
+]
+},
+"check/crafting/failed": {
+"man": [
+"I think I bought a decorative hammer.",
+"I used all the pretty nails and it still came loose!",
+"I've split the wood. Let me pay for it, please.",
+"I wanted to do it without a carpenter, just once.",
+"It wobbles! I spent all my care on the varnish."
+],
+"woman": [
+"Glue everywhere, and nothing's stuck! Such lovely glue, too.",
+"I sawed too much off. I never know when to stop.",
+"That's the last time I buy nails by the bucket.",
+"All crooked! I'm so cross with that saw!",
+"I rushed the knots. I wanted to see it finished."
+]
+},
+"check/doctor/likely": {
+"man": [
+"Silk thread for the stitches! Only the finest for you.",
+"Fresh bandages, still tied with ribbon!",
+"Have a honey drop while I get the needle ready.",
+"Don't worry about the fee. I never charge for splints.",
+"I've splints in oak, ash and cherry. Cherry, I think!"
+],
+"woman": [
+"My medicine bag has eleven pockets! Now, where's the needle?",
+"This balm's from the abbey. They sell it by the jug!",
+"Warm compress, then pudding. That's my cure.",
+"Plenty of bandage! I won't be stingy with bandage.",
+"I nursed half my street through a fever. Soup for all!"
+]
+},
+"check/doctor/risky": {
+"man": [
+"This tonic's meant for baldness. Will that do?",
+"I went out for bandages. I came back with figs.",
+"I'm scared of hurting it. Can't we hire a surgeon?",
+"The pedlar swore by these pills. He did leave quickly.",
+"How tight does a splint go? Somebody must know!"
+],
+"woman": [
+"I've never stitched skin. Only cushions.",
+"Two spoonfuls of medicine or ten? I always lean towards ten.",
+"My ointment's mostly perfume, I'm afraid.",
+"Stitches make me faint. Where are my lavender salts?",
+"Which pill is for fever? I only kept the pretty tins."
+]
+},
+"check/doctor/worked": {
+"man": [
+"That ointment's a marvel! I'm ordering you all a jar.",
+"Look how neat my stitches are! I'd put them on curtains!",
+"Healed, and it doesn't owe me a penny!",
+"That medicine bag cost a fortune. I'm not sorry now!",
+"What a recovery! I'm having gold stars put on my bandages!"
+],
+"woman": [
+"My medicine worked! Oh, I want to hang up bunting!",
+"I chose the dear bandages, and see how they hold!",
+"I'd make a lovely doctor. I'd have velvet chairs.",
+"Better already! Does my patient fancy some grapes?",
+"Stitched up, and I didn't faint! I've earned a silver thimble!"
+]
+},
+"check/doctor/failed": {
+"man": [
+"That miracle tonic was coloured water. I feel sick.",
+"Not one of my remedies worked, and I own forty!",
+"I'd pay a surgeon double to put that right.",
+"The bandage came loose. I chose it for the colour.",
+"Nine yards of bandage, and it's done no good at all."
+],
+"woman": [
+"Too much balm. More isn't always better, is it?",
+"My poor patient. I'd trade all I own to fix this.",
+"I trusted the label on that medicine. I always do.",
+"I used the finest bandages there are. It wasn't enough.",
+"The fever hasn't budged. Fetch my good pillow for it, quickly."
+]
+},
+"check/intimidation/likely": {
+"man": [
+"I'm going to use my debt collector's voice.",
+"I learned to glare from my old landlord. Watch.",
+"One stern look, and then we'll all have buns.",
+"Careful, you! I've stared down bailiffs!",
+"Fetch me something to stand on! I loom beautifully."
+],
+"woman": [
+"I've scared off whole queues on sale days. Watch this.",
+"Last chance, or I'll really raise my voice!",
+"I practised this scowl in my new mirror. It's horrid!",
+"Back, or I'll send you the bill!",
+"I do hate being fierce. I'll send it flowers after."
+]
+},
+"check/intimidation/risky": {
+"man": [
+"I can't say no to pedlars. How do I sound scary?",
+"I own a frightening mask. It's at home, of course.",
+"Scary people don't hand round nuts, do they? I'll stop.",
+"Nobody fears me. I'm the one who stands the rounds.",
+"Glare, don't wave. Glare, don't wave. I'm going to wave."
+],
+"woman": [
+"I tried being stern with a beggar. They got my lunch.",
+"What if it shouts back? I'd hand over my purse!",
+"I raised my voice at an auction. Now I own a wardrobe.",
+"I'd shake my fist, but there's usually a present in it.",
+"I need it scared, and all I can do is sparkle."
+]
+},
+"check/intimidation/worked": {
+"man": [
+"It backed down! Now I feel I owe it lunch.",
+"I got that growl from a puppet show!",
+"I was terrifying! I must have my portrait done like this!",
+"So this is how my creditors feel! It's marvellous!",
+"It was scared! I was trying to look rich and cruel."
+],
+"woman": [
+"One glare, and it cost nothing! I forget about free things.",
+"My scowl worked! Wait till the moneylender meets it.",
+"Oh dear, I really frightened it. Who's got a toffee?",
+"I only stamped my foot! I should haggle like that.",
+"It quailed! At me! I send thank you notes to bakers!"
+]
+},
+"check/intimidation/failed": {
+"man": [
+"It saw through my scowl. Pedlars do, too.",
+"My glare broke. I started smiling, I couldn't help it.",
+"I snarled, and it just waited for the next act.",
+"I need thunder behind me to be scary. Who sells thunder?",
+"I shook my fist at it, and a sweet fell out."
+],
+"woman": [
+"I did my grandest voice, and it wasn't even nervous!",
+"All that growling, and it never flinched. I need cake.",
+"I said or else, and couldn't think what else.",
+"I need a bigger, blacker cloak to scare anyone.",
+"It didn't tremble at all! I'd practised on all my teapots."
+]
+},
+"check/leadership/likely": {
+"man": [
+"Gather round, I've got orders and toffees!",
+"Follow my lead, and supper's on me tonight!",
+"I'll take charge! I've always fancied a captain's whistle.",
+"You left, you right, and me in the middle, talking!",
+"Listen to me, all of you. I've planned this properly!"
+],
+"woman": [
+"I ran a street fair once. I can run this.",
+"I've hosted dinners for sixty. I can command you lot!",
+"Move when I ring! I brought the silver bell.",
+"Two of you with me. Don't all be charming, I can't choose!",
+"Ready, squad? When I say go, nobody dawdles at stalls!"
+]
+},
+"check/leadership/risky": {
+"man": [
+"Who put me in charge? I can't even run a purse!",
+"If my orders get extravagant, somebody stop me.",
+"They called me generous at home. Never captain.",
+"You'll listen to me, won't you? I'm a bit worried.",
+"I've only ever given orders at inns."
+],
+"woman": [
+"People only follow me to the market.",
+"I want to say yes to all of you. Bad captain!",
+"Is it charge or forward? I don't want to muddle you.",
+"I change my orders halfway, like at an inn. Bear with me.",
+"I'm no captain. I let my own guests stay all winter."
+]
+},
+"check/leadership/worked": {
+"man": [
+"You all listened! Bonuses! I'll find the coins somewhere!",
+"I said go, and you went! I feel like a duke!",
+"What a squad to lead! I'm getting us matching badges.",
+"Captain suits me! Could we order a flag?",
+"I led you, and you trusted me! Moneylenders never do!"
+],
+"woman": [
+"Nobody argued with my orders! My own purse argues more!",
+"You followed me beautifully. Choose a present, all of you!",
+"I kept us all together! I can't even keep a coin!",
+"That went beautifully! I'd lead you again, with picnics!",
+"You all kept in step with me! Shall we hire a band?"
+]
+},
+"check/leadership/failed": {
+"man": [
+"I was too lavish with the speech, wasn't I?",
+"Ignore my orders! Ignore all of them! I'm mortified.",
+"Keep the captain's share, I haven't earned it.",
+"I shouted forward and meant back. Fine me a week's wages.",
+"Somebody thrifty should give the orders. I waste them."
+],
+"woman": [
+"I was busy choosing my captain's hat. Sorry, all.",
+"I shouldn't be captain. I just can't say no to offers.",
+"Have the captain's whistle back. I only wanted the ribbon.",
+"I was so keen to say charge, I said it early.",
+"I ordered you about like waiters. No wonder it went wrong."
+]
+},
+"check/lore/likely": {
+"man": [
+"I own the big history with gold edges. This is in it!",
+"That book cost me a winter's wages. It's chapter six!",
+"Old writing's easy once you've read enough bills.",
+"Booksellers wave at me in the street. Ask me about legends!",
+"I had a scholar to stay for a month. I know this!"
+],
+"woman": [
+"Sit down, I'm telling the legend! Who's got nuts?",
+"History's full of big spenders. I remember all of them!",
+"I marked this page in purple ink! I remember it.",
+"I've got the old kings on my wallpaper. Ask me!",
+"I've seen the play of this legend eleven times!"
+]
+},
+"check/lore/risky": {
+"man": [
+"I only read the chapter on crowns. Is this about crowns?",
+"Old letters all look like curly biscuits to me.",
+"I lent that history book out. Around page ten.",
+"I choose books by their covers. Now I'm nervous.",
+"I won that chronicle in a raffle. The last half's missing."
+],
+"woman": [
+"My legends come off painted plates. Is that bad?",
+"I'm mixing up two legends. Both had lovely palaces.",
+"I could read it out, but I'd be embroidering. Lavishly.",
+"I get my history from toffee sellers. Be careful.",
+"If I misread the old words, do we get fined?"
+]
+},
+"check/lore/worked": {
+"man": [
+"I read it right! I'm getting spectacles with gold rims!",
+"All that reading by expensive candles! Worth it!",
+"It was in my history book! I'll lend it round!",
+"I fed a scholar all winter for that legend! Worth it!",
+"I remembered the ballad, all forty verses! I'd tipped for each!"
+],
+"woman": [
+"Fancy me remembering a date! I forget what I owe!",
+"I must write to the bookseller. Their legend worked!",
+"It was in the chronicle, next to my jam stain!",
+"I remembered the old motto! I want one for my plates!",
+"I went to those lectures for the cakes! I learned something!"
+]
+},
+"check/lore/failed": {
+"man": [
+"My history book's a fake! It had such gold edges!",
+"I mixed up the kings. I only remember the rich ones.",
+"I guessed at the old writing. Lunch is on me, sorry.",
+"So the legend isn't true? But I've got the teapot!",
+"I said the old name wrong. I've only seen it on jars."
+],
+"woman": [
+"Wrong legend! And I tell it so well at parties!",
+"That scholar sold me the wrong chronicle! Twice!",
+"I misread the old word. It said owe, not own.",
+"Next market day, I'm getting a proper history.",
+"I knew that date yesterday. Dates go like my wages."
+]
+},
+"check/magic/likely": {
+"man": [
+"Ooh, my fingers are tingling! Here comes the expensive spell!",
+"Do you want sparks with it? I'm adding sparks!",
+"I never save my magic for later. Why would I?",
+"The charm seller does two for one. Remind me after this!",
+"I've a silk cloth just for laying out my charms. Observe!"
+],
+"woman": [
+"I've been itching to cast this since market day!",
+"Plain spell or fancy? Oh, fancy, obviously.",
+"There's magic to spare today, so I'm splashing out!",
+"I tip the spirits well. They turn up for me.",
+"You'll all want a charm like mine, just wait!"
+]
+},
+"check/magic/risky": {
+"man": [
+"I used up most of my magic on fireworks.",
+"The wand was sold as seen. I didn't look closely.",
+"I'm afraid I'll put in too much magic. I always do.",
+"Could this spell explode? I only asked about the colours.",
+"I've borrowed this spell. I'd hate to break it."
+],
+"woman": [
+"I only learned the showy half of this spell.",
+"They said never cast on impulse. Well, here goes.",
+"Cover your valuables! My spells wander.",
+"My wand's mostly handle, I'm told. Should we stand further off?",
+"I've only cast this in the shop, with the seller helping."
+]
+},
+"check/magic/worked": {
+"man": [
+"The spell worked! I want to do it again in purple!",
+"I spent all my magic on that. No regrets!",
+"That charm did just what the seller said! I'm astonished!",
+"Magic! I'm getting charms for all of us!",
+"Again! I'd cast that for a crowd, with an orchestra!"
+],
+"woman": [
+"That spell felt like payday!",
+"I'm naming that spell after myself and selling it!",
+"The spirits were generous! I must leave them some cake.",
+"I had the right charm in my bag! It's a big bag.",
+"Did you see my spell sparkle? I'd have that as earrings!"
+]
+},
+"check/magic/failed": {
+"man": [
+"I've overspent my magic. There's not a spark left.",
+"I want a refund on that charm. Today!",
+"I put my heart into that spell, and it just dribbled out!",
+"But that wand has such a lovely handle!",
+"Too many sparkles, not enough spell. That's me all over."
+],
+"woman": [
+"My spell fizzled! I was going to do it at parties!",
+"That charm's a dud. I'll try a dearer one.",
+"The spirits didn't come. Was my offering too small?",
+"I hurried the magic words. I was excited for the flash.",
+"Not even a twinkle! I feel robbed by my own magic."
+]
+},
+"check/melee/likely": {
+"man": [
+"I had boxing lessons with velvet gloves! Here I come!",
+"I don't do small punches. You'll get the big one!",
+"Hold my pastry. I'm going in swinging!",
+"I've fought over the last cream bun. I don't lose.",
+"Ooh, a scrap! I'd buy a ticket for this!"
+],
+"woman": [
+"This punch came from a prizefighter. I tipped handsomely.",
+"Stand clear, I take a big, generous swing!",
+"Left, right, duck, and then we'll order supper.",
+"I'll have this beaten before the market closes!",
+"I've been saving up this punch! I never save!"
+]
+},
+"check/melee/risky": {
+"man": [
+"Has anyone got a shield I could borrow? A thick one?",
+"It'll knock my teeth out. Gold ones cost the earth!",
+"I hired a fencing master. We mostly had lunch.",
+"I swing too wide. I've broken good lamps that way.",
+"I never see a punch coming. I never see bills coming, either."
+],
+"woman": [
+"I'm frightened. If it beats me, share out my things.",
+"My punches are mostly trimming. Will it notice?",
+"Can I surrender halfway through the fight? I may need to.",
+"I always duck late. I get distracted by shiny things.",
+"One hit and I'm down, I fear. Bring a cushion!"
+]
+},
+"check/melee/worked": {
+"man": [
+"What a punch! I'd like that one engraved!",
+"My knuckles are sore and I'm so happy! Who wants cake?",
+"I landed three hits! I only budgeted for one.",
+"I want a champion's belt with real silver on it!",
+"My left fist did that! It's having a ring!"
+],
+"woman": [
+"Down in one swing! Even I call that thrifty!",
+"That last blow felt like winning the raffle!",
+"Good fight! You must let me get you supper.",
+"I'm soft with coins, never with punches! Did you see?",
+"What a scrap! I'm putting my fists on a crest!"
+]
+},
+"check/melee/failed": {
+"man": [
+"I swung too big and had nothing left. Like my wages.",
+"It hit me harder than rent day.",
+"Ouch. What does a fighting lesson cost round here?",
+"Thumped! I'd give a week's wages for a cold steak.",
+"I lunged too far. I overreach at auctions, too."
+],
+"woman": [
+"Not one blow landed! Where do they sell better arms?",
+"I forgot my guard. I was admiring my own swing.",
+"I lose purses, not fights! This is horrid.",
+"I should've splashed out on a shield. It walloped me!",
+"I punched like I was handing over a present."
+]
+},
+"check/mining/likely": {
+"man": [
+"If I dig up a gem, you're each getting a ring!",
+"I'm tapping for the soft spot. Hear it? Like a melon.",
+"Some miners taught me this for a round of pies.",
+"Chisel, wedge, hammer. They came as a set!",
+"I'll dig all day! I did it for a dropped ring."
+],
+"woman": [
+"I bury my savings and dig them up weekly. Shovel, please!",
+"Wedges in, then a tap. It'll open like a present!",
+"Ooh, digging! I always think there'll be treasure!",
+"I own three shovels, darlings. This is the digging one!",
+"I know limestone. I had a fountain carved from it."
+]
+},
+"check/mining/risky": {
+"man": [
+"My pickaxe has tassels. I'm starting to have doubts.",
+"I'd swap my wages for one real miner, this minute.",
+"I only know marble by its price tag.",
+"I'm always too generous with the hammer. Stone hates that.",
+"I know rubies from rubble. I don't know one rubble from another."
+],
+"woman": [
+"My shovel's silver plated. Will it bend?",
+"How hard do you hit a rock? I only know hard.",
+"I want to stop digging already. Is that a bad sign?",
+"What if I hit gold while digging and get silly? Watch me.",
+"I'll break the pick before the rock. I break plates weekly."
+]
+},
+"check/mining/worked": {
+"man": [
+"That pickaxe has earned itself a new leather cover!",
+"I've got grit in my teeth, and I'd pay for more!",
+"Down came the stone! I'll have paperweights made for you all!",
+"I shifted all that rock! Hot baths on me tonight!",
+"Who wants gravel for their path? I've just made heaps!"
+],
+"woman": [
+"It crumbled! I've never been so pleased with gravel!",
+"Hear that crack? I'd have it as a doorbell!",
+"I chose the dear chisel over the plain one. Ha!",
+"We should dig a swimming pond at the fort! I'm unstoppable!",
+"The stone gave in before I did! That calls for marzipan."
+]
+},
+"check/mining/failed": {
+"man": [
+"I've blunted a brand new pickaxe. On its first outing!",
+"That rock won't budge for love or wages.",
+"The chisel snapped! And I'd had my initials put on it!",
+"My pickaxe is stuck fast. I'll have to get it a friend.",
+"I went at the stone too grandly. It wanted little taps."
+],
+"woman": [
+"All that shovelling, and I've only earned blisters.",
+"It caved in. I should've splashed out on props.",
+"I'd gladly hire a miner now. Two! With helmets!",
+"Not even a chip off it! Who sells bigger hammers?",
+"Such a shiny chisel, and the stone never noticed it!"
+]
+},
+"check/nature/likely": {
+"man": [
+"I spent a summer's wages on orchids. I know my roots.",
+"One leaf, a little rub. Who'd like one too?",
+"Feed the roots well, I say. I'm generous with compost.",
+"I swap seeds with half the valley. I've one for this!",
+"I send flowers to half the county. I know my petals!"
+],
+"woman": [
+"I carry seeds for all occasions. Hollyhocks, anyone?",
+"It's the season for it! Next month you'd pay dearly.",
+"I had a greenhouse for a month. Glorious! I learned plenty.",
+"Ooh, wild garlic weather! Dukes pay for what grows here!",
+"I've had most flowers in a hat. I know what they do."
+]
+},
+"check/nature/risky": {
+"man": [
+"All my plants die. I'm too generous with the water.",
+"Is it the red root or the brown? I'd hate to guess.",
+"I ordered tulips once and got onions. Don't rely on me.",
+"I tip gardeners and admire. I never ask what it's called.",
+"I gave my cactus wine. Don't trust me with roots."
+],
+"woman": [
+"Wrong month for this leaf, I fear. I never could wait.",
+"I planted a coin once, to see. That's my gardening.",
+"Does moss go on wet or dry? The florist never said.",
+"I'd know this leaf on a hat. In the ground, I'm lost.",
+"I killed a fern that was guaranteed for life."
+]
+},
+"check/nature/worked": {
+"man": [
+"That root did it! I'm planting a field of them!",
+"A plain little leaf, and it didn't charge us!",
+"I owe that herbalist a fruit basket! Their leaf did it!",
+"Nettle, dock, done! I want my own garden now!",
+"Well done, little root! You'd fetch a fortune in town!"
+],
+"woman": [
+"And I nearly made that flower into a brooch! It did wonders!",
+"That moss was a marvel! I'm carpeting my corner with it!",
+"A humble nettle did it! I've been wasting my wages on roses!",
+"My root tea did it! I'll serve it in gold cups!",
+"Thank you, little berry bush! I'm getting you a silver fence!"
+]
+},
+"check/nature/failed": {
+"man": [
+"Oh, that leaf was last year's. It had no strength left.",
+"My garden died like this, too. Fast, and at great expense.",
+"Wrong mushroom. I was swayed by the spots.",
+"I should've asked a gardener. I know six, I tip them all.",
+"The roots were rotten. I've had bouquets like that."
+],
+"woman": [
+"I pulled it up too early. I can't wait for plants.",
+"Not a twitch from those seeds! The packet promised splendour!",
+"I crushed the wrong petals. They'd have made such good soap!",
+"I brewed the leaves too strong. I'm heavy with tea, too.",
+"The moss let me down! I'd planned a hat round it."
+]
+},
+"check/negotiation/likely": {
+"man": [
+"I know what it wants. I always want it, too.",
+"Two for the price of one? I can hear a bargain coming!",
+"Traders adore me. We'll get a good deal, you'll see.",
+"I'll open high, throw in cheese, and we'll shake on it!",
+"Hello, friend! What would make this a deal? Name it!"
+],
+"woman": [
+"I've haggled over ribbons till midnight. I can outlast this.",
+"I start by admiring it. Then we talk numbers.",
+"It can have my share. That's how you close a deal!",
+"Ooh, an honest haggle! I've been starved of this!",
+"I know what it's worth, and I'll offer a bit over."
+]
+},
+"check/negotiation/risky": {
+"man": [
+"If it says special offer, drag me off.",
+"I've already decided to throw in my blanket. Is that bad?",
+"How do you bargain with empty pockets? I'm really asking.",
+"Haggle? But I usually round up.",
+"Kick me if I say keep the change."
+],
+"woman": [
+"It'll see I'm keen. They add a third when I'm keen.",
+"I'm about to offer too much. I can tell.",
+"Don't let me agree to instalments!",
+"What if it turns down my offer? I've only biscuits left.",
+"It'll want a trade. I only know how to give."
+]
+},
+"check/negotiation/worked": {
+"man": [
+"A deal! And I've still got coins! Count them with me!",
+"It accepted! I threw in my pudding, but it accepted!",
+"I talked the price down! Down! It does go down!",
+"We shook on it! I'd like to do business here weekly.",
+"It wanted ten, I said nine! I've never said nine before!"
+],
+"woman": [
+"What a bargain! I want to tell strangers about it!",
+"I said final offer, and it really was! Thrilling!",
+"They said I'd never strike a deal without overpaying. Hah!",
+"I offered half, out loud, and the sky didn't fall!",
+"A deal, with change left over! What do people do with change?"
+]
+},
+"check/negotiation/failed": {
+"man": [
+"I offered it triple! Who says no to triple?",
+"No deal. I showed my coins too soon, I think.",
+"I'd have signed almost anything. It wouldn't even talk terms!",
+"I offered more before it even said no. Silly of me.",
+"It won't deal! I was so ready to be overcharged!"
+],
+"woman": [
+"Not even with a free umbrella! I'm out of offers.",
+"I praised it too much. It doubled the price!",
+"No deal. I had such a generous ending planned!",
+"No bargain today. I'll be gloomy until teatime.",
+"It wouldn't shake on it! I'd warmed my hand and all!"
+]
+},
+"check/ranged/likely": {
+"man": [
+"I've won six hams at throwing stalls. I can hit this.",
+"Look at that distance! Who'd like a wager?",
+"I don't ration my shots. There's plenty more coming!",
+"Stand clear, this shot's on me!",
+"I practise by tossing coins in fountains. I never miss!"
+],
+"woman": [
+"I can spot a sale sign two streets off. Easy shot!",
+"No wind, good light. I'd frame this shot!",
+"A touch high, for the drop. I always aim high.",
+"If this hits, I'm ordering fireworks! Clear the way!",
+"Which bit shall I hit? I'm taking orders!"
+]
+},
+"check/ranged/risky": {
+"man": [
+"I threw hoops all night for one goldfish. Never got it.",
+"It's so far! Could somebody lend me spectacles?",
+"I flinch as I let go. I always think of breakages.",
+"Move the good luggage. My shots drift left.",
+"I used up my good shots on pears this morning."
+],
+"woman": [
+"I only throw coins and kisses. Is that enough practice?",
+"That wind's strong. I never allow for extras.",
+"It's miles off. I'd sooner pay a messenger than throw.",
+"If I miss, I'll replace whatever I hit. I promise.",
+"Which eye do I shut to aim? Someone choose for me."
+]
+},
+"check/ranged/worked": {
+"man": [
+"Bullseye! What do I win? I'll share it!",
+"It hit! From here! I'd have wagered my blankets against it!",
+"Did you see it fly? I'd book seats for that!",
+"I want to shoot at something else now! Who's got a pear?",
+"Smack on! Throwing usually loses me a week's wages!"
+],
+"woman": [
+"On target! My arm deserves a bracelet!",
+"That far! I'm taking this arm to the fair!",
+"All those years throwing confetti! I knew I had an arm!",
+"Hit! I've skimmed pebbles at all the smartest seasides, you know.",
+"Bang in the middle! Who else wants something hit? I'm offering!"
+]
+},
+"check/ranged/failed": {
+"man": [
+"Missed by a mile! I'd put my supper on that shot.",
+"It sailed clean over. That one was brand new, too.",
+"I aimed at something shiny behind it, didn't I?",
+"Too short! I should've treated myself to a longer bow.",
+"Missed! No ham for me. Again."
+],
+"woman": [
+"Well, I threw that away. Like a week's wages.",
+"Can I have another throw? I'll pay for another throw!",
+"Did it even land? I'd like it back.",
+"My shot ran out halfway. So do my wages.",
+"I hit something, I'm sure. I'll replace it, whatever it was."
+]
+},
+"check/roguery/likely": {
+"man": [
+"I used to sneak parcels past my brother. Easy!",
+"I'll tell it I'm rich. I tell that one beautifully.",
+"Shh, I'm sneaking! I'll bring you all something back.",
+"I've lost enough at cards to learn all the cheats!",
+"I've a false moustache for this! I've got nine!"
+],
+"woman": [
+"I tell creditors I'm out. In person. I can fib!",
+"Quiet soles! The cobbler charges extra for quiet. Listen!",
+"My fingers are terribly light today. Watch them go!",
+"I lose my keys monthly. I'm marvellous with a hairpin!",
+"I'll say I'm a duchess. I spend like one!"
+]
+},
+"check/roguery/risky": {
+"man": [
+"I'm a dreadful liar. I even tell people my wages!",
+"If I steal it, I'll only want to leave payment.",
+"I can't whisper. I get excited and it comes out loud!",
+"I can't sneak. People shout hello, I owe half of them.",
+"My sleight of hand is mostly handing."
+],
+"woman": [
+"I always sneeze when I sneak. Quick, a silk hanky!",
+"I lied to a tax collector once. They got extra.",
+"My lies get bigger as I go. Stop me at duchess.",
+"I'll blurt out the truth. I do it with birthday presents.",
+"This trick needs a straight face. Mine's always delighted."
+]
+},
+"check/roguery/worked": {
+"man": [
+"It never noticed me! I want to leave a tip!",
+"I said I was a baron, and it swallowed it! Call me baron!",
+"Click! Prettiest sound since coins on a counter!",
+"I cheated and I won! I usually just pay the winner!",
+"Sly as a fox! I want a black mask with sequins!"
+],
+"woman": [
+"I sneaked by without one jingle! My pockets must be empty.",
+"So these are light fingers! Mine were only ever loose!",
+"I put a price in my fib. People always believe a price!",
+"I crept like a cat! Silk slippers for the squad!",
+"I crept straight past, and I didn't stop to browse!"
+]
+},
+"check/roguery/failed": {
+"man": [
+"I jingled. I heard it, you heard it, it heard it.",
+"I whispered so loudly! I was having such fun!",
+"It didn't believe I was a baron. Was I too friendly?",
+"It spotted my spare card. I'd picked such a pretty one.",
+"My lie fell through. I shouldn't have added the third castle."
+],
+"woman": [
+"I was so sly, until I said thank you.",
+"I dropped coins mid creep! Well, somebody can have them.",
+"I tried to cheat it, and I ended up owing it!",
+"My fingers were sly, but my bracelets rattled.",
+"It saw the trick. I did it slowly so you'd enjoy it."
+]
+},
+"check/smithing/likely": {
+"man": [
+"I bring smiths sausages. They've shown me all the tricks!",
+"Hot, bright, then tap! I could do this for a living!",
+"I'll file it smooth, then we'll have it gilded!",
+"This hammer rings in tune. I tried eleven at the stall!",
+"Iron bends if you're patient. I'll be patient, just today."
+],
+"woman": [
+"Heap the coal on! I don't do small fires.",
+"I know metal. I've been sold tin as silver twice!",
+"Drop of oil, turn of the pliers. Who needs jewellery mended?",
+"Stand where you'll see the sparks from my hammer. They're free!",
+"Gently does it. I've bent bracelets to fit all my friends."
+]
+},
+"check/smithing/risky": {
+"man": [
+"I only know metal when it's round and has a face.",
+"My file's gone blunt. I used it on cheese.",
+"I never let iron heat through. I can't wait for kettles.",
+"I bend spoons by accident. On purpose, I'm not so sure.",
+"I polish metal beautifully. That's all I do to it."
+],
+"woman": [
+"I melted my earrings trying this once. Pretty puddle!",
+"I can't tell tin from silver. Pedlars count on it.",
+"My tongs are for sugar. Will they do?",
+"I'd call a smith, but I haven't settled last month's bill.",
+"One wrong tap and it's scrap. I'm nervous, truly."
+]
+},
+"check/smithing/worked": {
+"man": [
+"It bent just so! I'm making us all candlesticks!",
+"Not one crack! I'd stamp my name on that metal!",
+"I want an anvil! A big one, with my initials!",
+"Hammer, file, done, and no bill from the smith!",
+"See that shine? I filed it till it looked expensive."
+],
+"woman": [
+"It bent like toffee! I'm taking up jewellery!",
+"What a ring that metal has! Like a full till!",
+"My tongs held! I'm having the handles done in red!",
+"Tell the smith I did it! Tell them I'll bring pastries!",
+"I bent iron! Me! I usually pay somebody!"
+]
+},
+"check/smithing/failed": {
+"man": [
+"I burned straight through it. I'm heavy handed with coal.",
+"I filed off too much. I always go over!",
+"Smiths make it look so easy! They should charge more.",
+"I've hammered it flat. I was aiming for elegant.",
+"I broke my best file on that. It had a pearl handle!"
+],
+"woman": [
+"I've bent it like a bargain fork. I'm ashamed.",
+"The metal went cold. I was telling you about teapots.",
+"I've run out of rivets. I had a hundred!",
+"That hammer was all polish! I wish I'd asked a smith.",
+"I struck while it was hot. I struck far too much."
+]
+},
+"check/spirit/likely": {
+"man": [
+"I always fill the offering bowl. Heaven knows my name!",
+"Candles, incense, the big prayer book! We're doing this properly!",
+"Dear spirits, ask me for whatever you like afterwards!",
+"I only pray for other people. It goes through quicker.",
+"A prayer, a bell, a pinch of good incense. Ready, spirits?"
+],
+"woman": [
+"I put new tiles on a shrine. The spirits will listen!",
+"Beeswax candles, never tallow. The spirits do notice.",
+"The long blessing, I think. Short ones seem stingy.",
+"Hands together, darlings! More voices, more blessing!",
+"Spirits, dears, it's me! I left you the honey cake!"
+]
+},
+"check/spirit/risky": {
+"man": [
+"I promised the temple a bell. I'm two bells behind.",
+"What if the gods only answer people who save?",
+"I mostly pray the day before payday. Will they mind?",
+"I ate the offering. I was going to replace it!",
+"Oh spirits, I'm asking for a lot again, I know."
+],
+"woman": [
+"I swapped my prayer beads for a kite. I do regret it.",
+"My prayers turn into wish lists. Nudge me.",
+"Is one candle enough? I'm down to a stub.",
+"I still owe the gods for the last favour.",
+"I'm scared they'll say no. Heaven doesn't take bribes, does it?"
+]
+},
+"check/spirit/worked": {
+"man": [
+"They answered! I'm sending the temple a goose!",
+"My prayer went through! I'd have settled for half as much!",
+"Blessed, and no collection plate! I'll fill one anyway!",
+"Thank you, spirits! Your next candle's as tall as me!",
+"So generous, those spirits! I want to be like that."
+],
+"woman": [
+"Amen! Oh, I've got shivers! Flowers for all the shrines!",
+"I asked politely, and heaven just handed it over!",
+"The gods don't keep accounts! I knew they were my sort!",
+"A prayer's free, and look what you get!",
+"Heaven said yes! I should've prayed years ago, and for more!"
+]
+},
+"check/spirit/failed": {
+"man": [
+"No answer. I must be behind with my offerings.",
+"I lit all my candles for that prayer. Not one left.",
+"I prayed so hard! I even promised to save up!",
+"Heaven's turned me down, just like the moneylender did.",
+"Perhaps they like a humbler prayer. Mine had trimmings."
+],
+"woman": [
+"I offered the spirits honey and wine. They wanted neither.",
+"Not one blessing! Half my wages go to a shrine tomorrow.",
+"I crammed six wishes into one prayer. Greedy of me.",
+"That incense was meant for dukes! The gods didn't even sneeze.",
+"No blessing? I'd have swapped all my others for that one."
+]
+},
+"check/survival/likely": {
+"man": [
+"I've three tinderboxes! Have one, I only need two.",
+"I was broke all last spring. I can live off hedges!",
+"I'll spot the tracks. I've dodged enough rent collectors!",
+"I know a knot called the miser. It never lets go.",
+"I've got the explorer's kit! Snares, flint, tiny kettle!"
+],
+"woman": [
+"I slept under hedges between paydays. Snares? Easy!",
+"Birch bark lights beautifully. The forest doesn't charge for it!",
+"I pack spare flint for whoever's forgotten theirs.",
+"A snare, some patience, and we dine for nothing!",
+"Fire first, then snares, then I'll toast us all cheese!"
+]
+},
+"check/survival/risky": {
+"man": [
+"I've only camped with a cook and a feather bed.",
+"My compass is gorgeous. I've never seen it point north.",
+"I burned our spare tinder last night. It was so cosy.",
+"Do I follow the deep tracks or the pretty ones?",
+"If my snare fails, we're down to my emergency nougat."
+],
+"woman": [
+"My survival kit is mainly jam.",
+"I lose the trail whenever there's a view.",
+"I swapped my flint for a music box. Silly me.",
+"Damp kindling would finish me. I always ordered it dry.",
+"I don't like the wild. Nobody sells soup out here."
+]
+},
+"check/survival/worked": {
+"man": [
+"Fire, and I didn't pay for a single log!",
+"I could live in the woods! For a week. With a hamper.",
+"I made fire from two sticks! Who'd like a stick?",
+"I lived off the land today! The land's very reasonable!",
+"I baited that snare with my good cheese. Worth every crumb!"
+],
+"woman": [
+"Who needs an inn? I'm a woman of the wilds!",
+"So that's why people carry flint! I'm getting you all some!",
+"My fire's roaring! I put on all the kindling, and why not!",
+"My snare did it! I'm lining the next one with velvet!",
+"So dry moss burns! I've been stuffing cushions with it!"
+]
+},
+"check/survival/failed": {
+"man": [
+"My explorer's kit is useless! Even the string's just for show!",
+"The snare's empty. And I'd invited you all to supper!",
+"Somebody find us an inn. I'm no use in the wild.",
+"My knot slipped. It was more of a gift bow, really.",
+"I can't read these tracks. I'd hire a guide, any guide."
+],
+"woman": [
+"Smoke and no fire. I want my featherbed!",
+"I undid the wrong knot, and off it all went.",
+"I tracked it so happily. Wrong tracks, though!",
+"I sacrificed good socks for kindling, and it still wouldn't catch!",
+"I misread the sky. I only ever look for rainbows."
+]
+},
+"check/tailoring/likely": {
+"man": [
+"Gold thread or plain? Gold! It's a special occasion.",
+"I've spent enough at tailors to know a good seam.",
+"I've got a button for this! I've got four hundred!",
+"I'll put a silk lining in. You'll thank me!",
+"My scissors have little swans on. Sharp little swans!"
+],
+"woman": [
+"Velvet offcuts! I knew I'd carried them for a reason!",
+"I'll take it in, let it out, and add a tassel!",
+"Cut the cloth generously, I say. You can always hem.",
+"I'd like to embroider it, too. Have we an hour?",
+"Any hems need doing after this? I've thread to spare."
+]
+},
+"check/tailoring/risky": {
+"man": [
+"I've got forty ribbons and no needle. Anyone?",
+"I never mend clothes. I replace them. How does one start?",
+"My needle's gold. It bends if you look at it.",
+"I'll use too much cloth. I always order too much, too.",
+"Silk slides about so. I'm scared to snip it."
+],
+"woman": [
+"My stitches come out big. I'm always rushing to wear it.",
+"My dressmaker should do this. I only choose the colours.",
+"There's thread for one try. I used the rest on bows.",
+"If I ruin the cloth, I'll get you three more yards!",
+"I'm meant to stop cutting at the chalk. I never stop."
+]
+},
+"check/tailoring/worked": {
+"man": [
+"Look at that seam! I'm setting up as a tailor!",
+"It only needed six stitches. I did sixty!",
+"My needle did that! It's getting its own little cushion!",
+"Neat as a glove! I'm sewing you all secret pockets!",
+"I hemmed it in gold! Well, nearly gold!"
+],
+"woman": [
+"I finished it with a bow. I couldn't leave it plain!",
+"All that thread I hoarded, and it was the perfect shade!",
+"I sewed that! My dressmaker's going to miss my custom.",
+"Stitched up tight! Now I want to do curtains!",
+"Cut just so, and there's cloth left for handkerchiefs!"
+]
+},
+"check/tailoring/failed": {
+"man": [
+"It came undone! That thread was prettier than it was strong.",
+"I cut into the expensive side. The expensive side!",
+"Seven yards of cloth, and I'm still short!",
+"I sewed on too many buttons, and it tore.",
+"I'd better write to my tailor and grovel."
+],
+"woman": [
+"What a ragged seam! I'd send that back.",
+"I dropped my pins! A hundred pins! I like having plenty.",
+"I snipped one thread, and it all unravelled. Like my savings.",
+"I fussed over the trimming and forgot the seam.",
+"Ruined! I'll order fresh cloth, any colour you fancy."
+]
 }
 },
 "own": {

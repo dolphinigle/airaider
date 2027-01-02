@@ -3882,6 +3882,1350 @@
 "Tonight I'll sing to the moon through the bars!",
 "If anyone quarrels today, fetch me! I adore it!"
 ]
+},
+"check/alchemy/likely": {
+"man": [
+"Gather round! I'm about to uncork something!",
+"Three drops, and then you may gasp.",
+"Sulphur! Smell it! My heart is racing!",
+"Please, somebody say you're watching me pour.",
+"I'll pour from a height! It's prettier, and it mixes better!"
+],
+"woman": [
+"Silence! I must hear it bubble.",
+"I adore this part, just before the powders meet!",
+"Stand where you can see the smoke, all of you!",
+"Be proud of me! I've measured every grain!",
+"My first brew made me weep for joy. So will this."
+]
+},
+"check/alchemy/risky": {
+"man": [
+"Farewell, all of you! I'm going to mix it!",
+"One wrong drop and I'm finished!",
+"What if it bubbles over? Hold me, somebody!",
+"I can't read the label through my tears!",
+"Tell them at home I died holding a bottle."
+],
+"woman": [
+"These powders hate each other. I can feel it!",
+"My poor nose! Even the cork smells of doom!",
+"If I swoon, take the bottle from me first!",
+"Was it two measures or three? I'm lost!",
+"Must I stir it? I'm so frightened!"
+]
+},
+"check/alchemy/worked": {
+"man": [
+"It worked! Did you all see me pour?",
+"What a smell! I could weep into the bottle!",
+"And I thought the last drop would ruin me!",
+"Applaud! That was the finest mixture of my life!",
+"The colour it turned! I want to be buried in that colour!"
+],
+"woman": [
+"The powders did exactly as I begged them to!",
+"Glorious fumes! I'd breathe them all over again!",
+"Tell the whole fort how I mixed that!",
+"Two dull little powders, and together they're glorious!",
+"It foamed just when I asked! What manners in a mixture!"
+]
+},
+"check/alchemy/failed": {
+"man": [
+"Ruined! One drop too many, and I poured it!",
+"Don't look at me! Look at that horrid bottle!",
+"All that stirring, and it gave me nothing!",
+"The powder was damp. Damp! I could scream!",
+"It fizzled out while I was still announcing it!"
+],
+"woman": [
+"Bury that bottle. I can't bear to see it.",
+"I measured every grain, and still it failed me!",
+"Was it the salts? Tell me it was the salts!",
+"What a stink! And everyone will say it was mine!",
+"I added the salts too soon! Impatience has ruined me again!"
+]
+},
+"check/animal-handling/likely": {
+"man": [
+"Beasts adore me. Watch, and try not to cry!",
+"Nobody move! I'll win its heart with a treat.",
+"I'll come from the side. The front is too sudden!",
+"I once soothed a screaming goose all night long.",
+"No sudden sneezes! I'm about to win its trust!"
+],
+"woman": [
+"I'll kneel. Beasts like me better when I kneel.",
+"Poor beast! It only needs somebody to fuss over it!",
+"I always let a beast take the last step itself.",
+"Put some crumbs in my palm. I want to be adored!",
+"It needs a slow blink. I have a gorgeous slow blink!"
+]
+},
+"check/animal-handling/risky": {
+"man": [
+"If it bites, I'll scream. I want you ready!",
+"What does it mean when the ears go flat?",
+"It'll spit out my treat. I'll be crushed!",
+"I never know where to scratch! What if it's ticklish?",
+"Animals sense sorrow, and I'm brimming with it!"
+],
+"woman": [
+"A pony broke my heart once. I'm not over it.",
+"I've forgotten the calming noise! Somebody, how does it go?",
+"I had a cat who ignored me for nine years!",
+"My whistle's gone dry! How can I call it now?",
+"What if it bolts? I'd take it as a personal insult!"
+]
+},
+"check/animal-handling/worked": {
+"man": [
+"I calmed it! Somebody hold me, I'm shaking!",
+"It sniffed me, and it forgave me everything!",
+"I spoke nonsense to it, and it understood me perfectly!",
+"It leaned on me! Nobody breathe, it leaned on me!",
+"Who needs a whip? I did it with sweet talk!"
+],
+"woman": [
+"I clucked, and it listened! Oh, my heart!",
+"Not one growl! I was magnificent, wasn't I?",
+"I scratched the right spot! I saw pure bliss!",
+"It let me stroke it! I'm honoured beyond words!",
+"I sat down and waited, and it came round! Such suspense!"
+]
+},
+"check/animal-handling/failed": {
+"man": [
+"All my best cooing, and it despises me!",
+"I came up too quickly. I've frightened it! Wretched feet!",
+"What's wrong with my smell? Beasts used to love it!",
+"At home even the goats came when I wept.",
+"I whistled so sweetly, and it wanted none of me!"
+],
+"woman": [
+"I gave it my softest clucking, and it spurned me!",
+"I reached for its head too soon. I always do!",
+"I shan't stroke anything for a week!",
+"It shied from me! Is my face so frightful?",
+"I shrieked with joy and startled it! I've undone everything!"
+]
+},
+"check/artistry/likely": {
+"man": [
+"An audience at last! Which shall I play, tears or triumph?",
+"I'll do the death scene. It never fails!",
+"Make room! I need four paces for my entrance.",
+"First my deepest bow, and then my song.",
+"I know a ballad with forty verses. Get comfortable!"
+],
+"woman": [
+"Stay for the last verse. That's where I weep.",
+"Let me find my note... Ah! There it is!",
+"I was born to play this part!",
+"Please don't cough while I'm singing. It wounds me.",
+"I'll dance it slowly, so you don't miss anything."
+]
+},
+"check/artistry/risky": {
+"man": [
+"What if nobody claps? I'd never get over it!",
+"I don't know this dance. I shall suffer through it!",
+"I always weep too early and spoil the speech.",
+"Prompt me, I beg you! The second verse is gone!",
+"I've only ever played corpses! This part has words!"
+],
+"woman": [
+"My knees are knocking, and I haven't danced a step!",
+"I've never played to such a cold audience!",
+"They booed this song at home. I still hear them.",
+"Is it too late to choose a shorter tune?",
+"I'll forget the steps and start spinning! I always spin!"
+]
+},
+"check/artistry/worked": {
+"man": [
+"Talk about my performance all the way home! Please!",
+"I gave that verse everything. Somebody fetch me a stool!",
+"Encore? I have eleven more songs!",
+"I felt the whole road listening to me sing!",
+"Real tears, every one! That's how I act!"
+],
+"woman": [
+"Did you cry at the last verse? I did!",
+"I held that long note, and I won!",
+"Take a bow with me, everyone! No, behind me!",
+"I lived that part! I'm still trembling!",
+"Tonight I'll sing it again, through the bars."
+]
+},
+"check/artistry/failed": {
+"man": [
+"I wept on the wrong line! The whole scene died!",
+"Not even one clap. I'm destroyed!",
+"My finest song, and it didn't care!",
+"I tripped in the dance! Let the earth take me!",
+"Let me start again from the first verse! Please!"
+],
+"woman": [
+"Never ask me for that tune again. It's cursed!",
+"I should have played it sad. I'm better sad.",
+"I danced my soul out, and it looked like stumbling!",
+"They coughed! In my sad song, somebody coughed!",
+"I added a death scene to the song! It didn't need one!"
+]
+},
+"check/athletics/likely": {
+"man": [
+"I'll groan when I heave. Don't be alarmed!",
+"Will you cheer when I jump? I jump higher!",
+"Let me roll my shoulders first. It looks splendid!",
+"One mighty heave! Watch closely, I'll only do it once!",
+"I'll take a long run at it, with my arms flung wide!"
+],
+"woman": [
+"My legs are longing for this! Say the word!",
+"I climbed everything as a girl. Everybody came to watch!",
+"Nobody help me! I want to be strong alone!",
+"I can hang by my arms for ages! It's quite beautiful!",
+"Count me in! I want a loud, slow three!"
+]
+},
+"check/athletics/risky": {
+"man": [
+"My poor back! It's crying before I've even bent down!",
+"Swear you'll carry me home if my legs go!",
+"I get dizzy on a footstool! How will I balance?",
+"Everyone expects me to be strong. I'm terrified!",
+"One good heave, and I'll be in bed till spring!"
+],
+"woman": [
+"I'm out of breath, and I haven't started running!",
+"My ankles have betrayed me before. They'll do it again!",
+"Is somebody ready to catch me? Say yes, loudly!",
+"I strained my neck sneezing once. Heaving will finish me!",
+"I can't climb a ladder without sobbing at the top!"
+]
+},
+"check/athletics/worked": {
+"man": [
+"I did it! Feel this arm, it's still trembling!",
+"Let me lie here and pant. I've been heroic!",
+"Did you hear me roar when I heaved?",
+"I never stumbled once! Tell me you were watching!",
+"My brother always outran me. If he'd seen this!"
+],
+"woman": [
+"Such strength! And it was in me all along!",
+"Who'll rub my shoulders? They've been magnificent!",
+"My lungs are on fire, and I've never been happier!",
+"I'd heave like that again for one small cheer!",
+"My arms are jelly! Triumphant, magnificent jelly!"
+]
+},
+"check/athletics/failed": {
+"man": [
+"My arms have failed me! Leave me in the road!",
+"I heaved until I saw stars, and for nothing!",
+"So close! And then my knees just crumpled!",
+"Don't tell the fort how I puffed and failed!",
+"My back went twang! Did nobody else hear it?"
+],
+"woman": [
+"I stumbled! Me, with all my grace!",
+"A cramp! At the very height of my moment!",
+"Why did nobody cheer me on? I needed cheering!",
+"My strength left me, and everyone was looking!",
+"I stopped to pose halfway through the jump! Why do I pose?"
+]
+},
+"check/cooking/likely": {
+"man": [
+"Wait till the smell reaches you! You'll swoon!",
+"A pinch of salt, thrown from high up!",
+"I cook with my whole heart, and plenty of thyme.",
+"Nobody lift the lid! I'll do the unveiling!",
+"Butter, and don't be shy! I can't bear shy butter!"
+],
+"woman": [
+"This needs a long simmer and a patient audience.",
+"Bring me a spoon, and prepare to weep!",
+"I dream about gravy in my cell. Let me cook!",
+"My stew once made a miller cry. He thanked me.",
+"Hear it sizzle, everyone! That's my favourite music!"
+]
+},
+"check/cooking/risky": {
+"man": [
+"It'll burn, I know it! Stir it with me!",
+"I've wept so much I can't taste the salt!",
+"What if my cooking poisons us? I'd never recover!",
+"How will I know when it's done? I'm in agony!",
+"Pray for my sauce! It always splits!"
+],
+"woman": [
+"Should it smell like that? Be honest with me!",
+"My dumplings sank last time. I mourned them for days.",
+"Promise you'll eat it, even if it's dreadful!",
+"The pan's too hot! I'm doomed!",
+"I've never cooked this before! Hold my spoon, I'm faint!"
+]
+},
+"check/cooking/worked": {
+"man": [
+"Taste it! Then tell me slowly how good it is!",
+"I salted it perfectly! Me! I want to sing!",
+"That smell! I could die happy in that kitchen smell!",
+"It didn't burn! I was so sure it would burn!",
+"Mop up the sauce with bread! I insist! Leave nothing!"
+],
+"woman": [
+"One taste and I nearly fell over! Divine!",
+"They should serve that at a coronation!",
+"Breathe in, all of you! That's how supper should smell!",
+"The herbs! It was the herbs that saved me!",
+"One mouthful, and I forgave everyone who's ever hurt me!"
+]
+},
+"check/cooking/failed": {
+"man": [
+"Burnt! And I was standing right over it!",
+"I salted it twice! Take the salt from me!",
+"Don't taste it! Let me suffer that alone!",
+"Pepper! The lid fell off the pepper! I'm ruined!",
+"I stirred it for ages, and it turned to glue!"
+],
+"woman": [
+"Scrape the pan for me. I can't face it.",
+"Lumps! I gave it my soul, and it's all lumps!",
+"I only looked away to sigh, and it boiled over!",
+"I forgot the salt! How does anyone forget the salt?",
+"I cried into the pot, and now it's far too salty!"
+]
+},
+"check/crafting/likely": {
+"man": [
+"I'll take my bow when the last nail's in.",
+"A mallet! At last, something worthy of my arms!",
+"I always sigh before I saw. It steadies me.",
+"Knock on good wood and it answers. Listen!",
+"Wood shavings! They curl so sweetly! I can't wait to plane!"
+],
+"woman": [
+"I built a whole stage once. I can build this!",
+"Bring rope, lots of it! I'm feeling inspired!",
+"First the pegs, then the glue, then you may cheer.",
+"You'll love my joinery. Do come close and look!",
+"Who has the saw? I'm ready to be astonishing!"
+]
+},
+"check/crafting/risky": {
+"man": [
+"There'll be a splinter! There always is, and I'll faint!",
+"One crooked nail, and it all comes down on me!",
+"My last shelf fell in the night. I screamed.",
+"I'll cut it too short. Be merciful!",
+"I've never sawed straight in my life! It always wanders off!"
+],
+"woman": [
+"Every knot I've ever tied has abandoned me!",
+"It needs a real joiner, and there's only poor me!",
+"If the plank cracks, I shall howl!",
+"My ladders lean, my chairs wobble, and now this!",
+"What if I hammer and hammer, and it still wobbles?"
+]
+},
+"check/crafting/worked": {
+"man": [
+"I want to carve my name in that wood.",
+"Not one nail bent! Somebody write that down!",
+"I trusted the glue, and it was true to me!",
+"I planed it smooth as a cheek! Stroke it, everybody!",
+"The peg slid in with a sigh! I sighed too!"
+],
+"woman": [
+"See how the wood joins! I can't stop looking!",
+"Listen! Not one creak from my woodwork!",
+"That knot will outlive us all! I'm so moved!",
+"I drove the last nail and nearly swooned!",
+"Come and admire my pegs before we go! Please!"
+]
+},
+"check/crafting/failed": {
+"man": [
+"It collapsed! I heard every single nail let go!",
+"I measured it wrong. Cover me with the sawdust!",
+"Why did I trust that rope? Why?",
+"The hammer slipped! At the very last blow!",
+"Leave the splinters where they fell. I need a moment."
+],
+"woman": [
+"Crack! Right down the grain! I'll hear it forever!",
+"It wobbled, it groaned, and the pegs flew out! Horrible!",
+"I used all our nails, and look at it!",
+"I was so proud of that knot! It lasted one breath!",
+"Don't make me gather up the wood. It's too cruel!"
+]
+},
+"check/doctor/likely": {
+"man": [
+"Bandages! Long ones! I tie a magnificent bow!",
+"Courage, dear patient! I'm the tender sort of healer.",
+"I'll sigh over the wound, and then I'll close it.",
+"I nursed a fever for nine nights. I was superb.",
+"Turn your heads! This next bit of healing is not pretty!"
+],
+"woman": [
+"Moan all you like! I'd moan too, with stitches.",
+"This salve has saved me from death many times!",
+"I shall mop its brow so tenderly!",
+"Who'll hold the bandages and admire me?",
+"I can hear a fever from across a room! I'm gifted!"
+]
+},
+"check/doctor/risky": {
+"man": [
+"Is there a pulse? I can only feel mine!",
+"I've only ever nursed myself, and I nearly died!",
+"These stitches will haunt me. I know it already!",
+"Forgive me, patient! I learned healing by watching!",
+"I never know how tight a bandage goes! It haunts me!"
+],
+"woman": [
+"So many bones! Who could remember them all?",
+"My bandages always slide off. It's a curse!",
+"Somebody fan me while I look for the wound!",
+"Do I cool a fever or warm it? I'm in torment!",
+"Don't die in my care, I beg you!"
+]
+},
+"check/doctor/worked": {
+"man": [
+"Healed! Somebody catch me, I'm giddy with relief!",
+"Back from the brink! And I did it with ointment!",
+"That's the loveliest bandage I've ever tied!",
+"I'd have sat up with my patient for a month!",
+"My splint is a triumph! I'd break something just to wear it!"
+],
+"woman": [
+"It'll live! Embrace me, somebody!",
+"My stitches are so tiny! Come and adore them!",
+"The medicine worked! I was already planning the funeral!",
+"I felt the pulse grow strong! What a thrill!",
+"The colour came back, and I did that! With broth and bandages!"
+]
+},
+"check/doctor/failed": {
+"man": [
+"My patient is no better, and I'm in pieces!",
+"The dressing came loose! It simply came loose!",
+"I promised it relief from pain. How will I sleep?",
+"I bandaged the healthy side! How could I?",
+"I stitched it so neatly, and the stitches burst! Every one!"
+],
+"woman": [
+"I pulled the stitches too tight. Oh, my clumsy fingers!",
+"Forgive me, dear patient! I wanted to save you!",
+"I nursed it with all my love. It wasn't enough.",
+"No more healing! I can't endure another groan!",
+"My poultice has made it itch! I meant to soothe!"
+]
+},
+"check/intimidation/likely": {
+"man": [
+"My voice drops very low now. Brace yourselves!",
+"Tremble! I haven't even raised my arms yet!",
+"Fear me! I've been gloomy all day, and I'm ready!",
+"One slow step, one long stare, and it's mine!",
+"I'll laugh at it, slow and hollow. It's quite horrible!"
+],
+"woman": [
+"I shall loom. I loom superbly!",
+"Cower, you! I have a scream that curdles milk!",
+"I'll go quiet. My quiet frightens people terribly.",
+"Should I scowl or shriek? I'm longing to do both!",
+"I'll name everything I might do to it. Slowly!"
+]
+},
+"check/intimidation/risky": {
+"man": [
+"I can't look cruel! My lip keeps trembling!",
+"Growl with me, somebody! I sound so lonely!",
+"Every time I snarl, somebody asks if I'm unwell!",
+"I've only got one frightening face, and it needs better light!",
+"It'll see that I'm soft! Everyone sees it in the end!"
+],
+"woman": [
+"How close must I loom? My nerve is going!",
+"Don't anyone comfort me! I'm trying to look merciless!",
+"I was made to be adored! How can I frighten it?",
+"I do grief, I do rapture, but I've never managed menace!",
+"Somebody lend me some rage! I've only got sorrow today!"
+]
+},
+"check/intimidation/worked": {
+"man": [
+"It quailed! At my voice! I feel enormous!",
+"Did my roar make you shiver too? Say you shivered!",
+"That was my darkest scowl, and it worked wonders!",
+"I've frightened it, and now I want to comfort it!",
+"Fear! Real fear, and I caused it! Astonishing!"
+],
+"woman": [
+"My shriek did it! I knew that shriek was special!",
+"I took one step, and its courage melted!",
+"They always hushed me. Look what loud can do!",
+"I was a monster! A glorious monster!",
+"There, there. I've stopped glaring. You were very brave."
+]
+},
+"check/intimidation/failed": {
+"man": [
+"I thundered at it, and it never even flinched!",
+"Not one shiver! I've never been so insulted!",
+"Nobody fears me. I shall brood on it all night.",
+"I did my hollow laugh, and it turned into coughing!",
+"I loomed so hard that I nearly toppled over!"
+],
+"woman": [
+"That was my most terrible face! What more does it want?",
+"Somebody be scared of me! Anybody! I need it!",
+"My curse was so long that I lost my place!",
+"I stamped my foot, and now my foot hurts!",
+"I was so busy being menacing that I forgot to blink!"
+]
+},
+"check/leadership/likely": {
+"man": [
+"Follow me, and follow me with feeling!",
+"Me, in command! If only the cells could see this!",
+"I'll stand on something high, and then I'll command you!",
+"Shoulders back, all of you! We're going to look magnificent!",
+"I have a speech ready! It ends with an order!"
+],
+"woman": [
+"To your places! I've dreamt of saying that!",
+"Stay close, my brave ones! I shall be your beacon!",
+"I need silence, then courage, then all of you together!",
+"People do obey me. It's the way I point.",
+"I'll say charge so beautifully that your hair stands up!"
+]
+},
+"check/leadership/risky": {
+"man": [
+"Everyone's waiting for my orders! I'm dizzy!",
+"I'll command you, but promise to forgive me after!",
+"I can't lead and breathe at once! Which should I drop?",
+"You'll all die hating me! I can see it now!",
+"I know how my speech begins, but not what you should do!"
+],
+"woman": [
+"If my orders ruin us, I'll never speak again!",
+"Left or right? Don't make me choose for everyone!",
+"I need one friendly nod, or I can't command!",
+"What if my orders are foolish and you're too kind to say?",
+"I point one way and say the other! Follow my voice!"
+]
+},
+"check/leadership/worked": {
+"man": [
+"You obeyed me! All of you! I'm overwhelmed!",
+"For one moment I commanded! I'll treasure it in my cell.",
+"Did my orders ring out? They felt like bells!",
+"Did I sound like a commander? I had my chin up!",
+"Commanding suits me! Did you notice how still I stood?"
+],
+"woman": [
+"So this is command! My blood is singing!",
+"My voice carried, and so did my orders! What a sensation!",
+"I'd lead you into the sea after that! Gladly!",
+"I was sure you'd laugh at my orders! You darlings, you didn't!",
+"I want to give one more order! Just a tiny one!"
+]
+},
+"check/leadership/failed": {
+"man": [
+"I cried forward, and it all fell to pieces!",
+"I waved you the opposite way! Curse this arm!",
+"Take the command from me! I'm not fit to point!",
+"I paused for effect, and the moment to give the order passed!",
+"I commanded you from the soul, and nobody understood a word!"
+],
+"woman": [
+"You trusted my orders! How can I face you?",
+"Too many orders! I buried you all in orders!",
+"I froze! You looked to me, and I froze!",
+"You asked me what next, and I burst out sighing!",
+"I changed the order because the new one sounded prettier!"
+]
+},
+"check/lore/likely": {
+"man": [
+"I've read this legend to a full tavern! Gather in!",
+"Chapter nine! What a chapter! I remember it all!",
+"Ancient tongues suit my voice. I'll read it out!",
+"Sit, everyone! An old legend deserves a hush.",
+"This is in the sagas! Book three, the part with the thunder!"
+],
+"woman": [
+"I fainted over this very page, years ago!",
+"I know this history, and I know all the sad parts!",
+"The tragic queens! I know how each one died!",
+"I've read the saddest books in the land. They'll help us!",
+"Old scrolls are full of scandal! I've memorised the best of it!"
+]
+},
+"check/lore/risky": {
+"man": [
+"The books disagree! How can they do this to me?",
+"I always skipped the dates! Now they'll destroy me!",
+"If I mispronounce the old name, are we cursed?",
+"I cried all through that chapter. It's a blur!",
+"I've muddled my dead kings! Help me, somebody!"
+],
+"woman": [
+"Someone tore that page out of my book! The cruelty!",
+"My memory for legends is a ruin! A sad, dusty ruin!",
+"I'll have to guess at the old words. Stand by me!",
+"My book had a wine stain just there! Just there!",
+"I never finished that saga! I was too upset to go on!"
+]
+},
+"check/lore/worked": {
+"man": [
+"I remembered the ancient name! I, of all people!",
+"All those nights with dusty books, and now this glory!",
+"How perfectly I pronounced it! Those ancient vowels!",
+"History has spoken, and it used my voice!",
+"A footnote! It was all in one neglected little footnote!"
+],
+"woman": [
+"They said books would ruin me! Look at me now!",
+"Page forty! It came back to me like lightning!",
+"I was right about the legend! Ask me how it ends!",
+"I did all the voices when I read that saga! It stuck!",
+"I had that legend by heart, and my heart didn't fail me!"
+]
+},
+"check/lore/failed": {
+"man": [
+"I trusted that legend, and it deserted me!",
+"So the book lied! Is nothing sacred?",
+"The page went blank in my mind! Utterly blank!",
+"I had the right saga and the wrong century! Agony!",
+"I got swept up in the legend and skipped the warning!"
+],
+"woman": [
+"I recited the legend so beautifully, and it was nonsense!",
+"Burn my books! No! Don't! I'm only upset!",
+"All that reading, all those candles, and I knew nothing!",
+"The old writing defeated me! I'm crushed!",
+"That myth was from another country altogether! I could sink!"
+]
+},
+"check/magic/likely": {
+"man": [
+"Wonders! Marvels! I'm about to cast!",
+"I'll fling my arms wide at the final magic word!",
+"This spell has never failed me in company.",
+"Rise, magic! You have a crowd waiting!",
+"Dim the sun, somebody! My spells look better in the gloom!"
+],
+"woman": [
+"My fingertips are tingling! The spell is so close!",
+"Magic loves a big gesture, and so do I!",
+"Don't blink! My spells are gone in a flash!",
+"I was lonely until I found magic. Come, my darling!",
+"Three circles in the air, one gasp, and it's cast!"
+]
+},
+"check/magic/risky": {
+"man": [
+"The magic's sulking! Not now, I implore you!",
+"One syllable astray, and I could vanish! Remember me kindly!",
+"My spells leave me when I need them most!",
+"I can't reach the magic! It's like calling down a well!",
+"I learned this spell from a torn page! Half of it's missing!"
+],
+"woman": [
+"I've got the magic words, but not the gesture! Disaster!",
+"Stand well away! My magic has moods, like me!",
+"If I fall into a trance, put a cushion under me!",
+"Must it be this spell? It gives me nightmares!",
+"My spells come out backwards when I'm upset! I'm upset!"
+]
+},
+"check/magic/worked": {
+"man": [
+"Magic! Out of my own two hands! I'm speechless!",
+"Did I glow? Somebody say I glowed!",
+"The magic answered me! I'm not alone in this world!",
+"I spoke the final word, and the magic obeyed!",
+"My hair's on end, my ears are ringing, and the spell worked!"
+],
+"woman": [
+"My spell! My own darling spell! It came!",
+"I need to lie down. Magic is so thrilling!",
+"Admire me! I'm a sorceress, and I'm trembling!",
+"My spell bloomed! It simply bloomed, like a great rose!",
+"I'm all tingles! Nobody touch me, I'm still enchanted!"
+]
+},
+"check/magic/failed": {
+"man": [
+"I called the magic, and I was ignored!",
+"Such a gesture! Such a voice! And no spell!",
+"One flicker of magic, and then despair!",
+"My spell has abandoned me in front of my friends!",
+"I can't cast again today. I'm a hollow man!"
+],
+"woman": [
+"Magic, you traitor! After all our years together!",
+"I stumbled over the magic word! That beautiful word!",
+"I flung my arms wide, and the magic stayed away!",
+"Cover my face! My spell fizzled!",
+"I drew the circle crooked! The spell simply fell out of it!"
+]
+},
+"check/melee/likely": {
+"man": [
+"Have at you! I've longed to shout that!",
+"Clear the road! I fight with very large swings!",
+"My fists are up, and my chin is higher!",
+"Watch my footwork! It's the best part of the duel!",
+"I shall strike on three, with a shout!"
+],
+"woman": [
+"I hit hardest when I'm wailing. Cover your ears!",
+"A duel! My blood is up, and I'm thrilled!",
+"I always played the maiden. Now I do the fighting!",
+"I know just where to land the blow. Admire it!",
+"I've died in a hundred stage fights. This one I'm winning!"
+]
+},
+"check/melee/risky": {
+"man": [
+"If it floors me, kneel beside me and look stricken!",
+"My fists are shaking! Both of them! Look!",
+"I've won a hundred duels, all in my dreams!",
+"One blow and I'll crumple like a curtain!",
+"I've never fought without falling over! It's how my fights end!"
+],
+"woman": [
+"I've never won a fight! Why would I win today?",
+"I'll bruise my knuckles terribly! Be kind to me after!",
+"Should I duck or strike? Quick, I'm panicking!",
+"I'm built for swooning, not for brawling!",
+"I'll swing too soon! I always swing too soon!"
+]
+},
+"check/melee/worked": {
+"man": [
+"Victory! Lift me up, somebody! Higher!",
+"Honour to my foe! It was a splendid fight!",
+"I struck it down! Somebody strew petals, or leaves, or anything!",
+"My battle cry did half the work! What lungs I have!",
+"I've lost so many fights! Let me enjoy this one slowly!"
+],
+"woman": [
+"One swing! It took me one glorious swing!",
+"They'll sing about that duel! I'll start tonight!",
+"Catch me, somebody! I've used up all my strength on winning!",
+"They said I'd faint in a fight! Look who's standing!",
+"I'd planned how I'd look if I lost! I didn't need it!"
+]
+},
+"check/melee/failed": {
+"man": [
+"Defeated! Drape something over me!",
+"That blow jarred me to my very teeth! I yield!",
+"My finest fighting stance, and it was useless! Useless!",
+"I lunged so grandly that I lunged right past it!",
+"Thrashed! Help me up, and be slow about it!"
+],
+"woman": [
+"I struck it, and I'm the one who's howling!",
+"I wanted to win so badly! I even practised the pose!",
+"Knocked flat in the middle of my battle cry!",
+"I'm bruised in places I've never even mentioned!",
+"I spun so beautifully, and I got hit in the middle of it!"
+]
+},
+"check/mining/likely": {
+"man": [
+"Dust is coming! Glorious clouds of dust!",
+"I know stone. It sulks, and then it gives in.",
+"Count my strokes aloud! I dig better with company!",
+"Any rock has a weak spot. I'll stroke it and find out.",
+"I'll give the stone a moment to say its goodbyes. Then I strike!"
+],
+"woman": [
+"Rock always groans just as it breaks. I live for it!",
+"Cover your eyes, my loves! There'll be splinters of stone!",
+"Roll up my sleeves, somebody! I'm going to quarry!",
+"I'll chisel along the grain of the stone. So satisfying!",
+"Wedge, then hammer, then a magnificent rumble!"
+]
+},
+"check/mining/risky": {
+"man": [
+"I fear the dark, the damp and the digging!",
+"The rock will win. Rock has been here forever!",
+"I hate the noise rock makes just as it gives way!",
+"I'm a tenor! Dust is death to a tenor, and I must dig!",
+"I've chipped at stone for a whole day and made a pebble!"
+],
+"woman": [
+"My palms blister if I so much as see a shovel!",
+"Which way will the stone fall? Not on me, surely!",
+"If I'm buried, dig until you find me! Swear it!",
+"I'll hit granite! With my luck, it's always granite!",
+"Does this shovel go in with the foot? I'm begging you!"
+]
+},
+"check/mining/worked": {
+"man": [
+"It cracked! I felt the stone go in my very bones!",
+"Dust in my eyes, grit in my teeth, and triumph!",
+"I've beaten solid rock! What can stop me now?",
+"Such rumbling! Such a crash! I love digging!",
+"Is there more rock? I've only just warmed up my sorrows!"
+],
+"woman": [
+"Save me a chip of that stone! I'll sleep beside it!",
+"I'm covered in rock dust and glory!",
+"One blow in the right crack, and down it came! Sublime!",
+"I out-stubborned a rock! I knew I had it in me!",
+"That crash! I'll be hearing it with joy all night!"
+]
+},
+"check/mining/failed": {
+"man": [
+"Solid rock! Solid all the way! I could sob!",
+"I've swallowed a mountain of dust, and for what?",
+"Stone has no pity. I asked it so nicely!",
+"I chipped it! One chip! Shall I frame it?",
+"I raised the pick so grandly that I forgot to aim it!"
+],
+"woman": [
+"Take this shovel from me! We're no longer friends!",
+"The stone crumbled, just as I swore it wouldn't!",
+"Granite! I knew it! Fate always sends me granite!",
+"My shovel's bent, my back's bent, and the ground's just fine!",
+"I should have listened to the stone! I only listened to myself!"
+]
+},
+"check/nature/likely": {
+"man": [
+"Stand aside! I'm off to consult the weeds!",
+"There's a root for this! I adore a noble root!",
+"Dandelions! So humble, never thanked! I know their worth.",
+"I can name any leaf in the dark. Try me!",
+"Chew this bark! It's bitter, and it's wonderful, and it works!"
+],
+"woman": [
+"I grew up among hedges. They whispered everything to me!",
+"I need moss! Armfuls of it, and quickly!",
+"Petals bruise as easily as I do. I'll be gentle.",
+"I've had my fingers in the soil. It's full of promise!",
+"Lavender and a little thyme! I could swoon just listing them!"
+]
+},
+"check/nature/risky": {
+"man": [
+"What if it's the wrong season for that root? Disaster!",
+"My garden died. All of it. In one week.",
+"A daisy is the only one I know! Is it ever a daisy?",
+"I watered a cactus to death! I loved it too much!",
+"Roots all look like little screaming people! How do I choose?"
+],
+"woman": [
+"I talk to plants, but they've never answered! Not one!",
+"The nettles will find me. They always do!",
+"I only know plants from paintings! They never showed the roots!",
+"I've had ivy rash from head to heel! I can't again!",
+"I always choose the prettiest plant, and it's always the cruel one!"
+]
+},
+"check/nature/worked": {
+"man": [
+"That humble little root has made me a hero!",
+"Bless the rain, bless the mud, bless the roots!",
+"Mud to my elbows and a victory for botany!",
+"Crown me with ivy! I read those leaves perfectly!",
+"I begged that little plant to save me, and it did!"
+],
+"woman": [
+"My petals did it! Scatter some over me!",
+"I'll press one of those leaves and keep it forever.",
+"I'll wear a sprig of it behind my ear till it drops!",
+"Grandest of mushrooms, I salute you! You were perfect!",
+"I rubbed in the leaves and waited! What unbearable suspense!"
+]
+},
+"check/nature/failed": {
+"man": [
+"Nettles! I grabbed nettles! My hands are on fire!",
+"It was the other fern! It's always the other fern!",
+"That blossom was all beauty and no use! I know the type!",
+"I chose the plant that looked saddest! It was no help at all!",
+"I made a tea of it, and the tea just sat there!"
+],
+"woman": [
+"Too much root, not enough leaf! I see it now!",
+"I crushed those petals for no reason! Forgive me, petals!",
+"I mistook it for sage! Sage! I could howl!",
+"The leaves went to slime in my hands! I'm still shuddering!",
+"Rotten at the root! And it had such pretty petals!"
+]
+},
+"check/negotiation/likely": {
+"man": [
+"I'll name a price, then clutch my chest. It works!",
+"I gasp at any price. Then it comes down.",
+"What does it want? I'll ask with tears in my eyes.",
+"I'll sob at the second offer. Nobody reaches a third!",
+"Watch me fall in love with the price, then change my mind!"
+],
+"woman": [
+"I'll walk away slowly. They always call me back!",
+"My offer is generous, and I'll say so at length!",
+"Don't look eager, any of you! It costs us dearly!",
+"I've haggled with fishwives. I fear no price!",
+"We'll both sigh, and then we'll both agree."
+]
+},
+"check/negotiation/risky": {
+"man": [
+"It will see how badly I want this bargain!",
+"I always feel sorry for them and pay double!",
+"What do I offer? I've nothing but my feelings!",
+"If it refuses my terms, I'll take it so personally!",
+"I'll promise too much! Stop me if I promise too much!"
+],
+"woman": [
+"My face gives away my price! Hide me!",
+"What's a fair price? I've no idea! I'm adrift!",
+"I can't haggle without telling my whole life story!",
+"Every bargain I've struck has left me without a coat!",
+"I'll get to the sad part of my offer and forget the price!"
+]
+},
+"check/negotiation/worked": {
+"man": [
+"I sighed at the price, and the price came down!",
+"That was my finest haggling! I even wrung my hands!",
+"My lower lip did that! It trembled at just the right price!",
+"I got us a bargain! Carry me round the cart!",
+"It met me halfway! How rarely anyone meets me halfway!"
+],
+"woman": [
+"I nearly walked away from that bargain! Imagine the sorrow!",
+"It accepted my offer! I feel so wanted!",
+"I threw in a compliment, and that sealed the bargain!",
+"Nobody cheated, nobody shouted! I'm almost disappointed, but what a deal!",
+"My price stood! I said it, I shut my eyes, and it stood!"
+]
+},
+"check/negotiation/failed": {
+"man": [
+"Did I insult it with my offer? I'm horrified!",
+"The talks are over. Draw a curtain on my shame.",
+"I wanted that bargain so much that I spoiled it!",
+"I named my price, and the silence was dreadful!",
+"I bargained us into a corner! I can't even look at you!"
+],
+"woman": [
+"I walked away, and nobody called me back!",
+"I had one more offer! It wouldn't wait for it!",
+"I haggled for so long that it stopped listening.",
+"No deal! Those are the cruellest words I know!",
+"I offered too little! I've offended it, and I'm mortified!"
+]
+},
+"check/ranged/likely": {
+"man": [
+"Watch it fly! It'll be one gorgeous moment!",
+"Distance suits me. I'm at my best from afar!",
+"Is the wind with me? Yes! It adores me!",
+"Gasp when it lands, not while I'm aiming!",
+"I'll lean back, I'll aim, and I'll be immortal!"
+],
+"woman": [
+"I never miss when I'm being admired. Admire me!",
+"Long shots are my favourite! All that lovely waiting!",
+"Hush, wind! I'm taking aim!",
+"My eye is sharp, and my wrist is pure poetry!",
+"I'll count three sighs, and on the third I'll let fly!"
+]
+},
+"check/ranged/risky": {
+"man": [
+"So far! Who put it so cruelly far away?",
+"My aim wanders when I'm unhappy, and I'm wretched!",
+"Duck, all of you! I don't know where this'll go!",
+"The wind hates me! It'll snatch my shot away!",
+"I always blink as I let fly! It's a tragedy!"
+],
+"woman": [
+"If I miss, look at the sky and say nothing!",
+"My eyes are misty! How can I aim through mist?",
+"It's a speck from here! Must I hit a speck?",
+"I missed at a fair, and the crowd groaned. That groan!",
+"I throw with so much feeling that it never goes straight!"
+]
+},
+"check/ranged/worked": {
+"man": [
+"What an arc! Did you follow it with your eyes?",
+"I aimed, I trembled, I hit it! What a story!",
+"I let go, I shut my eyes, and I heard it hit!",
+"What a throw! I want to see it again from the side!",
+"A hit! I shall be unbearable about it all evening!"
+],
+"woman": [
+"My eye was true! Kiss me on both eyelids!",
+"I let fly, and time stood still, and then... a hit!",
+"The wind itself stepped aside for my shot!",
+"Bring back what I threw! It sleeps under my pillow tonight!",
+"Did you see how it soared? I soared with it!"
+]
+},
+"check/ranged/failed": {
+"man": [
+"Missed! By a whisker! A cruel, cruel whisker!",
+"It sailed off into nowhere, and my hopes sailed with it!",
+"The wind spoiled my shot! I accuse the wind!",
+"I saw it curve away from me, like everyone I've loved!",
+"One blink, and the shot was lost! One blink!"
+],
+"woman": [
+"I missed! Don't measure by how much! I couldn't bear it!",
+"My shot dropped halfway, utterly spent. So am I!",
+"I aimed for glory and hit the ground!",
+"Somebody sighed, and my arm jerked! My beautiful shot!",
+"Fetch it back, and never mention my aim again!"
+]
+},
+"check/roguery/likely": {
+"man": [
+"Tiptoe! Ah, how I love to tiptoe!",
+"Locks, secrets, lies! I'm in my element!",
+"Somebody swoon as a distraction! My sly fingers are ready!",
+"I'll cough, you'll all look, and my hand will be quick!",
+"I do a very moving limp. It fools everyone!"
+],
+"woman": [
+"I'll play the lost traveller. Nobody doubts my trembling lip!",
+"My fingers are light as feathers! It won't feel a thing!",
+"I fib best in a whisper. Lean in!",
+"Point at the sky and gasp! I'll be sly meanwhile!",
+"I've three false names, and I adore them all!"
+]
+},
+"check/roguery/risky": {
+"man": [
+"I can't sneak! I sigh, and they find me!",
+"One stern look, and I'd confess the trick! I know it!",
+"I'm too memorable for a thief! It's always been my curse!",
+"My stomach growls whenever I sneak! It's growling now!",
+"I'll forget which name I gave! I've given so many!"
+],
+"woman": [
+"These fingers weren't made for stealing! They flutter so!",
+"I'll sneeze while I'm sneaking! I can feel it coming!",
+"If it catches my sly hand, I'll die of shame!",
+"Is my lie too sad? I've put an orphan in it!",
+"I can't tiptoe! I was made for entrances!"
+]
+},
+"check/roguery/worked": {
+"man": [
+"What a liar I am! I'm thrilled and ashamed!",
+"My sly fingers did it! Kiss them, they're geniuses!",
+"I sneaked in perfect silence! It nearly killed me!",
+"I lied like a poet! I'm almost proud of it!",
+"Not a rustle, not a sniff! I've never been so quiet!"
+],
+"woman": [
+"Did you see my fingers? No? Then it was perfect!",
+"I cheated! Oh, the delicious guilt!",
+"I'm a shadow! I'm a whisper! I sneaked superbly!",
+"I fainted on purpose, and my hand did the rest!",
+"I told that lie so well that I want it to be true!"
+]
+},
+"check/roguery/failed": {
+"man": [
+"I'd nearly sneaked past, and then I sighed! Betrayed!",
+"My lie collapsed in the second sentence!",
+"I cried real tears, and it still saw the lie!",
+"My sleeve rattled! I was robbing in perfect silence, and my sleeve rattled!",
+"I forgot my own false name! It was such a good one!"
+],
+"woman": [
+"I added a shipwreck to the lie. I shouldn't have!",
+"These fingers are too honest! They fumbled the trick!",
+"I bumped it! My sly hand, and I bumped it!",
+"I hummed! I was sneaking, and I hummed!",
+"I fainted as a distraction, and nobody looked!"
+]
+},
+"check/smithing/likely": {
+"man": [
+"I'll strike on the beat. Clang, and clang, and clang!",
+"Iron is stubborn, but so am I, and I'm louder!",
+"The file, if you'd be so kind! The fine one!",
+"Hot metal blushes, and then it'll do anything for me!",
+"I'll sing the metal hot! Well, I'll sing while it heats!"
+],
+"woman": [
+"Give me the biggest hammer! I want the metal to ring!",
+"I know where metal tires. I'll strike it there!",
+"Roll out the anvil! I'm going to make thunder!",
+"I bent iron at a fair, and strangers embraced me!",
+"Slow hammering, then fierce! I have it all planned!"
+]
+},
+"check/smithing/risky": {
+"man": [
+"That hammer will bounce and break my nose! My nose!",
+"I jump at my own clanging! How can I work metal?",
+"Iron has never loved me. Why would it bend now?",
+"My arms give up long before the iron does!",
+"I tried to straighten a spoon! It was never a spoon again!"
+],
+"woman": [
+"Hot or cold? How does metal like it? I'm frantic!",
+"I'll bend it too far. I take everything too far!",
+"I'll burn my fingers on the metal! My lovely fingers!",
+"I can never tell red hot from nearly! It frightens me so!",
+"Rivets! I'm no good at rivets! They fly off and accuse me!"
+]
+},
+"check/smithing/worked": {
+"man": [
+"It bent! Solid metal bowed down to me!",
+"What a clang! I'll be humming it in my cell!",
+"See it gleam where I filed it! I'm dazzled!",
+"I hammered till my arms sang, and the iron surrendered!",
+"It glowed, I struck, and it did as I begged!"
+],
+"woman": [
+"I struck true! The anvil would be so proud!",
+"Sparks in my lap, soot on my nose, and glory!",
+"The iron yielded, and I felt like a storm!",
+"The metal sang a high clear note, and it was mine!",
+"I bent iron! I'll never fear a stiff lid again!"
+]
+},
+"check/smithing/failed": {
+"man": [
+"I filed too deep! Why can't I ever stop?",
+"That awful clang! It's still ringing in my skull!",
+"The iron beat me! I'm bent double, and it isn't!",
+"My hammer came down crooked! I'll relive it for years!",
+"I burnt it! Who knew you could burn metal? I do now!"
+],
+"woman": [
+"The iron cooled while I was making my speech!",
+"Hide the tongs! I never want to hold them again!",
+"The rivet shot off like a comet! It's gone forever!",
+"I struck so hard that the hammer's head flew off!",
+"My filing was so passionate that I filed the wrong bit!"
+]
+},
+"check/spirit/likely": {
+"man": [
+"Spirits! Your most devoted friend is calling!",
+"I pray out loud, with both arms up. Heaven likes it!",
+"Down on your knees, everyone! It's so moving!",
+"The gods know my voice. I never let them rest!",
+"A candle would be lovely, but my prayer shines without one!"
+],
+"woman": [
+"I'll start with praise. Even gods enjoy a compliment.",
+"Come, gentle spirits! I've kept a place for you!",
+"I talked to the spirits all night. They're on our side!",
+"I've brought my sins in order, longest first. Heaven enjoys them!",
+"Hats off, voices low! I'm going to summon the holy ones!"
+]
+},
+"check/spirit/risky": {
+"man": [
+"What if I call up a furious spirit? I'd faint!",
+"I've begged heaven for so much! It must be weary!",
+"My prayers always wander off into my own troubles!",
+"O gods, be kind! I never know the proper words!",
+"I quarrelled with heaven this week! Terrible timing!"
+],
+"woman": [
+"The spirits went silent on me in spring. I'm still hurt!",
+"If heaven ignores me, I'll lie face down right here!",
+"Is anybody up there? Anybody at all? I'm praying!",
+"My amen keeps coming out as a sob!",
+"Do I burn something? Do I sing? How do spirits like it?"
+]
+},
+"check/spirit/worked": {
+"man": [
+"Heaven answered! I must lie down flat and thank it!",
+"A shiver ran right through me! The spirits were here!",
+"My prayer rose up like a lark! I'm dizzy with it!",
+"Thank you, spirits! You were a wonderful audience!",
+"I asked for a sign, and what a sign! I'm shaken!"
+],
+"woman": [
+"I prayed, and it was granted! I'm lit up inside!",
+"Blessed! I've been blessed! Touch my sleeve, quick!",
+"Stay, sweet spirits! Must you leave so soon?",
+"I'll be on my knees thanking the gods until supper!",
+"The spirits held me up! I was lighter than a feather!"
+]
+},
+"check/spirit/failed": {
+"man": [
+"Such a long prayer! And not even a breeze!",
+"Gods, I poured out my soul! Was it too much?",
+"The spirits came near, sighed, and left me!",
+"Forsaken! Forsaken, with my knees in the dirt!",
+"I prayed so loudly that I may have frightened the spirits off!"
+],
+"woman": [
+"I prayed in my best voice, all for the clouds!",
+"I forgot to say amen! I ruined it at the amen!",
+"Someone else must pray. The gods are tired of me!",
+"The spirits have quarrelled with me! I don't even know why!",
+"I named the wrong saint! I thanked a stranger for everything!"
+]
+},
+"check/survival/likely": {
+"man": [
+"Crouch, everyone! Tracks tell a story, and I can read it!",
+"Fire in a downpour? I've done it, shouting at the rain!",
+"I know that sky. It'll hold its rain for me!",
+"I lived on berries and sorrow for a week. I thrived!",
+"I can tie a snare by moonlight, sighing all the while!"
+],
+"woman": [
+"My snares are works of art! I tie each one slowly.",
+"I can read the wind! It confides in me!",
+"One spark, one sigh across it, and we'll have flame!",
+"I'll build the fire tall! I can't abide a timid fire!",
+"Be still, all of you! I'm listening to the undergrowth!"
+]
+},
+"check/survival/risky": {
+"man": [
+"The fire will go out! It always goes out on me!",
+"I'm a creature of rooms! The wild wants me dead!",
+"I never learned the knot for a snare! Forgive me!",
+"The wolves will hear me sob, and that'll be that!",
+"I see tracks everywhere! Half of them are only mud!"
+],
+"woman": [
+"Any rustle makes me shriek! How can I track like this?",
+"My campfires smoke and smoke, and never burn!",
+"I can't read the clouds! They all look tragic to me!",
+"I've burned three tents and not one log!",
+"The stars say one thing and my feet say another!"
+]
+},
+"check/survival/worked": {
+"man": [
+"Flame! Beautiful, roaring flame! I called it, and it came!",
+"The wild tested me, and I was splendid!",
+"One match of wits with the wilderness, and I won!",
+"Look at that blaze! I made it out of damp and despair!",
+"The wild and I have made our peace! I even hugged a tree!"
+],
+"woman": [
+"One broken twig showed me the trail! I'm a marvel!",
+"Leave me in any forest! I'd survive it gloriously!",
+"I listened to the wild, and it confided in me!",
+"I crawled after those tracks on my belly! It was worth the anguish!",
+"I blew on that ember as if it were my own soul!"
+]
+},
+"check/survival/failed": {
+"man": [
+"Smoke! Only smoke! My eyes are streaming, and no fire!",
+"My snare snapped shut on empty air! The loneliness!",
+"I read the tracks backwards! We could have walked forever!",
+"The wind rubbed out every footprint! It did that to spite me!",
+"I set my snare so lovingly, and it just lay there!"
+],
+"woman": [
+"I trampled the tracks myself! With these two feet!",
+"Bury me here! The wild has beaten me!",
+"I struck the flint until I ached! It stayed dark!",
+"I lay down to listen for footsteps and heard only my own heart!",
+"I gave that snare my best knot, and it was ignored!"
+]
+},
+"check/tailoring/likely": {
+"man": [
+"Scissors! I cut with one long, fearless sweep!",
+"I sewed a curtain for a playhouse. This'll be a pleasure!",
+"I'll sew it with tiny stitches and enormous love!",
+"Give me cloth, any cloth, and I'll make you gasp!",
+"Pins! Put them in my mouth, and then don't make me laugh!"
+],
+"woman": [
+"I threaded the needle in one try! What an omen!",
+"I hum as I hem. It keeps the stitches even.",
+"No seam has ever defied me for long!",
+"Where's the chalk? I want to cut along a daring line!",
+"I'd love to sew on a ruffle, but I'll restrain myself."
+]
+},
+"check/tailoring/risky": {
+"man": [
+"I'll cut it crooked, and the cloth will never forgive me!",
+"Thread, why won't you go through? What have I done?",
+"One pinprick and I'm on the floor! I warn you!",
+"The thread will tangle! It always punishes me!",
+"I've only ever sewn a button, and it fell in the soup!"
+],
+"woman": [
+"Scissors make me reckless! Stop me if I snip too far!",
+"What if the seam bursts while everyone's looking?",
+"This needle is going to snap! I can sense it!",
+"I sewed a sleeve shut at both ends. I cried into it.",
+"All I have is passion and thread! Will that do?"
+]
+},
+"check/tailoring/worked": {
+"man": [
+"That's the straightest seam of my life! I'm speechless!",
+"Tug at that seam! Tug harder! See? It holds!",
+"Bow to my needle, everyone! It has triumphed!",
+"I cut the cloth without a tremble! I'm in awe!",
+"One thread saved it all! What a noble little thread!"
+],
+"woman": [
+"I hid my stitches so well! Beg me to point them out!",
+"I pricked myself and kept sewing! Remember that about me!",
+"The cloth fell just so! I gasped, I truly gasped!",
+"I want to sew curtains for my cell now! Red ones!",
+"I put my whole broken heart into that seam, and it's holding!"
+]
+},
+"check/tailoring/failed": {
+"man": [
+"Ripped from end to end! I'm in tatters too!",
+"Tangled! Hopelessly, hideously tangled! Take the thread from me!",
+"I measured it lovingly, and it's a whole hand too short!",
+"The leather fought my needle, and the leather won!",
+"I've made a sleeve with no way in! What have I done?"
+],
+"woman": [
+"That hideous seam! Cover it! Cover it quickly!",
+"All those stitches, and they must all come out!",
+"The scissors ran on without me! I couldn't stop them!",
+"My needle's lost, my seam's split, and I'm desolate!",
+"I bled on the cloth! Now it's ruined and tragic!"
+]
 }
 },
 "own": {

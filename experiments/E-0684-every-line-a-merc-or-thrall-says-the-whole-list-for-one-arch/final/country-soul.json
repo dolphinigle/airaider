@@ -4218,6 +4218,1350 @@
 "I'd give a week's pay for an egg still warm from the hen.",
 "When folks quarrel here, I want to hand them both a rake."
 ]
+},
+"check/alchemy/likely": {
+"man": [
+"I mixed sheep dip for years. This is kinder stuff.",
+"Powder first, then the wet. Same as mixing pig feed.",
+"Damp spoils powder, so I keep mine in barley.",
+"Let it bubble, folks. Cider does the same.",
+"Reckon this brew will do nicely."
+],
+"woman": [
+"I'd trust this mixture on my own cows.",
+"Stir it slow, like cream. It'll come right.",
+"My gran cured hoof rot with worse smelling bottles.",
+"Mind that bottle, please. I was up late brewing it.",
+"Back home I mixed lime for the fields. I know powders."
+]
+},
+"check/alchemy/risky": {
+"man": [
+"I've only ever mixed for sheep. This could go badly.",
+"That powder's older than our barn. I don't trust it.",
+"Last time I brewed this, the hens moved out.",
+"Reckon I've muddled my bottles.",
+"I wish this potion had my gran's handwriting on it."
+],
+"woman": [
+"Should it smell like wet dog? I honestly don't know.",
+"I wouldn't give this mixture to a pig. Well, here goes.",
+"Potions scare me more than bulls do.",
+"I've ground this powder too coarse. It's like chicken grit.",
+"Folks, that bottle's fizzing like bad cider. I don't like it."
+]
+},
+"check/alchemy/worked": {
+"man": [
+"It took! That powder worked quicker than yeast.",
+"I'm writing home about that potion tonight.",
+"Smells like rain on barley now. That's how you know it worked.",
+"Well, I'll be. The mixture did just what I asked.",
+"Good brew, that. Cork what's left, would you?"
+],
+"woman": [
+"See, folks? Mixing's only farm work with smaller buckets.",
+"I reckon that powder would do wonders for our turnips.",
+"Clear as our well water. That's a good potion.",
+"Our cow doctor charged two hens for a potion that good.",
+"That mixture set like good jam! I'm so pleased."
+]
+},
+"check/alchemy/failed": {
+"man": [
+"Too strong. I measured it for a cow.",
+"That stink'll be in our hair till harvest. Sorry, folks.",
+"The mixture's curdled. I should've kept it cool.",
+"Breathe through your sleeves, folks. I've brewed something nasty.",
+"I wouldn't spread that powder on a field now."
+],
+"woman": [
+"Anyone dizzy from the fumes? Fresh milk helps, back home.",
+"Wrong bottle! I did that with the lamb tonic once.",
+"It's set like cold porridge. That can't be what it's for.",
+"Oh, the fumes! My eyes haven't run like this since onion picking.",
+"I added the drops backwards. Bread forgives you that. This doesn't."
+]
+},
+"check/animal-handling/likely": {
+"man": [
+"Somebody pass me an apple. A sweet one, if you can.",
+"Reckon it's only hungry. I'm the same before breakfast.",
+"Never come up from behind. First thing I learned, back home.",
+"I grew up with this. Let me go first.",
+"I'll stand sideways and let it come to me. Works back home."
+],
+"woman": [
+"Hey there, sweetheart. You and me'll get along fine.",
+"I'll hum the milking tune. It works on most everybody.",
+"Watch how it breathes, folks. That tells me plenty.",
+"My gran said to yawn at them. So, I'm yawning.",
+"Don't crowd it. You'd kick too, in its place."
+]
+},
+"check/animal-handling/risky": {
+"man": [
+"I know cows. I'm not sure I know you.",
+"Our bull had moods like this. I'd end up in the pond.",
+"Reckon it smells the nerves on me.",
+"I'd feel better with a gate to jump over.",
+"Nobody run, whatever happens. Running starts the chasing."
+],
+"woman": [
+"I wish I had a pocketful of oats for you.",
+"Please don't kick. I've been kicked plenty, back home.",
+"Geese never liked me either. This could go the same way.",
+"I can't read its temper, folks. Keep well back.",
+"It doesn't know me from a fence post. This could go badly."
+]
+},
+"check/animal-handling/worked": {
+"man": [
+"There's a good soul. I'd have you on our farm.",
+"It's breathing slow now. That's trust, folks.",
+"See? It only wanted a bit of farm manners.",
+"It came round so sweetly. Now I miss my cows.",
+"It let me scratch where it itches. We're friends now."
+],
+"woman": [
+"It's gone quiet as a barn after milking.",
+"Well, hello, friend. Took you a minute, didn't it?",
+"I'd sit and scratch its neck till supper, if you'd let me.",
+"Reckon it's had a hard week. It just needed some company.",
+"Folks tease me for talking to cows. It worked, didn't it?"
+]
+},
+"check/animal-handling/failed": {
+"man": [
+"I moved like a townsman. No wonder it took fright.",
+"It won't have me. That stings, for a farmer.",
+"I called it like I'd call a cow. It took offence.",
+"Reckon I smell of somebody's dog. It never trusted me.",
+"Let it be, folks. You can't argue with a scared animal."
+],
+"woman": [
+"Back home they come running to me. This one won't.",
+"Oh, I spooked it. I should've kept talking.",
+"All right, you win. I wouldn't trust me either.",
+"I grabbed. You never grab, not even a hen.",
+"It's wilder than I reckoned. Give it a whole field's room."
+]
+},
+"check/artistry/likely": {
+"man": [
+"Here's one we sing at harvest. It's never failed me.",
+"I've sung cows home through fog. I can do this.",
+"Reckon it'd like a fiddle tune? Everybody likes a fiddle tune.",
+"You folks take the chorus. It's just the one word, hay.",
+"Give my elbows some room. It's a barn dance."
+],
+"woman": [
+"I won the singing at our fair. Twice.",
+"This song's got eleven verses about a goose. You'll love it.",
+"My gran sang this to her bees. It'll like it, too.",
+"Let me tap my foot a bit. Then I'll sing.",
+"I know just the tune. We save it for haymaking."
+]
+},
+"check/artistry/risky": {
+"man": [
+"I only know songs about cows. Is that all right?",
+"I sing like a rusty gate, folks. Sorry in advance.",
+"My dancing's fine in mud. I don't know about here.",
+"That top note's higher than our hayloft. I'll never reach it.",
+"I'd rather shear a hundred sheep than sing for this."
+],
+"woman": [
+"What's the second verse? I only remember the cuckoo.",
+"I've never sung without the whole village joining in.",
+"I painted our barn once. That's all the art I've got.",
+"My mouth's dry as chaff. I can't sing like this.",
+"Reckon it can tell a real singer from me. Oh dear."
+]
+},
+"check/artistry/worked": {
+"man": [
+"I felt that song go in. Did you feel it, folks?",
+"They'd have thrown me a ham for that tune, back home.",
+"For once, I've outsung our cockerel.",
+"It worked, and now I'm homesick. That's our harvest song.",
+"That reel never fails! I'd play it again, if you asked."
+],
+"woman": [
+"My feet won't stop! Somebody dance the next one with me!",
+"I hit the high note! The cows never believed I could.",
+"I reckon I'll sing that one at the harvest supper.",
+"I wish the whole village had heard me sing that.",
+"I danced the way we do round the maypole. It loved it!"
+]
+},
+"check/artistry/failed": {
+"man": [
+"That tune went down like rain on cut hay.",
+"I started too high. The chorus had nowhere to go.",
+"Folks like that song back home. I swear they do.",
+"I danced like a calf on ice. I'm sorry.",
+"I lost the beat. At our dances, they'd have trodden on me."
+],
+"woman": [
+"I sang too fast. I do that when I'm homesick.",
+"Oh no. I think I sang it the rude verse.",
+"Not one toe tapped, folks. Not even yours.",
+"I've made a painting that looks like a trampled flowerbed.",
+"They clap for anything at our village dances. It didn't."
+]
+},
+"check/athletics/likely": {
+"man": [
+"I've pulled calves out of bogs. I can manage this.",
+"Hay bales taught my back all it knows. Stand aside.",
+"Dust on your palms first. That's how we climb for apples.",
+"Reckon one good heave will do.",
+"I'll want a run up. Same as jumping our brook."
+],
+"woman": [
+"I carried milk pails uphill every morning. Watch me.",
+"Folks wrestle at the fair back home. I always entered.",
+"Legs first, then back. You lift a sheep the same way.",
+"I can't heave with a full pack. Mind the eggs.",
+"I've raced ponies for fun. My legs can do this."
+]
+},
+"check/athletics/risky": {
+"man": [
+"That's work for two farmers, and there's one of me.",
+"I'm strong, but I'm not ox strong.",
+"My back's been sore since harvest. This won't help it.",
+"Reckon I'll land in the nettles. I always did.",
+"I'd borrow a plough horse for this, if I could."
+],
+"woman": [
+"I never could climb our big oak. This feels the same.",
+"My legs feel like a newborn foal's. Oh, help.",
+"It wants more push than I've got, I reckon.",
+"Back home I'd have a rope and six neighbours for this.",
+"I can walk all day behind sheep. Jumping's another matter."
+]
+},
+"check/athletics/worked": {
+"man": [
+"That's a day's haymaking in one go. Phew!",
+"Didn't even slip! Our muddy yard was good training.",
+"Feels good to work my back like that. I've missed it.",
+"Made it! Now I'd like a haystack to lie down in.",
+"Who needs an ox cart? That was all me."
+],
+"woman": [
+"Town folks think we only feed chickens. Look at that!",
+"I've still got my hay loading arms. Good.",
+"One heave and done! They'll want to hear that at home.",
+"I did it, and I'm hungry as a ploughman.",
+"Ha! I could carry a loaded hay wagon now."
+]
+},
+"check/athletics/failed": {
+"man": [
+"I've gone soft, folks. Too long away from the plough.",
+"Down I went, like a sack of turnips.",
+"I gave it all my strength. That works on mules.",
+"Too short a run up. Our ram knows better than that.",
+"My arms gave out. I blame all that soft town bread."
+],
+"woman": [
+"Slipped! It's like our yard in February.",
+"I reckon an ox would've managed. I couldn't.",
+"My strength ran out. That won't go in my letter home.",
+"I jumped too soon, like I always did at the brook.",
+"My grip slid off, like wet hands on a pump handle."
+]
+},
+"check/cooking/likely": {
+"man": [
+"A knob of butter and some patience. That's all it needs.",
+"Reckon it'll smell like Sunday back home soon.",
+"Anybody not like garlic? Speak now, folks.",
+"I've fed a whole threshing crew. I can cook for this.",
+"Don't stir it yet. Wait till it smells nutty."
+],
+"woman": [
+"I'll have this tasting like home before you know it.",
+"My gran never measured a spoonful. Neither do I.",
+"Bit of salt, bit of lard. I've got this, folks.",
+"Oh, good, cooking! I've been missing our kitchen.",
+"Fresh herbs, that's the trick. We pick them before the dew's gone."
+]
+},
+"check/cooking/risky": {
+"man": [
+"Our pigs got my last stew. Most of it.",
+"I always scorch the bottom. Somebody watch the pan with me.",
+"We'd never cook this back home. I'm guessing, folks.",
+"Too much salt already, I reckon. Would a potato help?",
+"Who's got a strong stomach? I'm asking kindly."
+],
+"woman": [
+"Bread I can do. Anything fancier, I burn.",
+"I wish my gran were here to taste this first.",
+"I'm missing half the recipe. It's in a drawer at home.",
+"I've a bad feeling about this gravy. Don't get hungry yet.",
+"If there's a burnt bit, folks, give it to me."
+]
+},
+"check/cooking/worked": {
+"man": [
+"Get your bowls, folks! It's come out just right.",
+"Now that's a proper supper smell. I did all right.",
+"It wanted butter. I was right about the butter.",
+"I could weep. It tastes like our kitchen back home.",
+"Not a burnt bit anywhere. Check, if you like."
+],
+"woman": [
+"That'd win a ribbon at our fair, I reckon.",
+"It turned out lovely. Who wants the crispy edge?",
+"One pinch of salt, and it's just right. I'm so pleased.",
+"I'm sending this recipe home with my next letter.",
+"Eat it hot, folks. I may never cook it this well again."
+]
+},
+"check/cooking/failed": {
+"man": [
+"Burnt. Our pigs would think twice, and they're pigs.",
+"I took my eyes off the pan. One minute, that's all.",
+"It's tough as harness. I cooked it too long.",
+"Reckon I salted it twice.",
+"Sorry, folks. It's ruined, and I so wanted to feed you."
+],
+"woman": [
+"Bury it deep, or the crows will be poorly.",
+"All I've cooked is smoke. I feel awful about it.",
+"I put sugar where the salt goes. Oh, I could cry.",
+"Bread and cheese tonight, folks. I've ruined this.",
+"It never tasted like that back home. Not even close."
+]
+},
+"check/crafting/likely": {
+"man": [
+"I've mended half the fences in our valley. Easy enough.",
+"Find me some ash, folks. Ash bends and doesn't snap.",
+"I always carry twine. You never meet a farmer without it.",
+"Reckon six nails. Seven, if the wind gets up.",
+"Wet the rope, then tie it. That's how our hay stays up."
+],
+"woman": [
+"I built our henhouse, and no fox ever got in.",
+"Somebody hold the nails. Not in your mouth, please.",
+"Wedge first, then hammer. That's how you hang a gate.",
+"I love the smell of sawdust. It's our barn in spring.",
+"All it wants is a hay wagon knot. I know that one."
+]
+},
+"check/crafting/risky": {
+"man": [
+"These nails are more rust than nail, I reckon.",
+"I built a gate once. The sheep walked straight through it.",
+"This wood's too green. It'll warp on me.",
+"I need my big saw, and it's hanging in our barn.",
+"Don't blame the hammer, folks. It'll be my fault."
+],
+"woman": [
+"I've only got baling string. It's never held a goat.",
+"I forgot to measure twice. Now I'm just hoping.",
+"My last milking stool had one short leg. Be warned.",
+"Would you hold it while I hammer? Be ready to jump.",
+"It wants a proper carpenter. It's got a farmhand, poor thing."
+]
+},
+"check/crafting/worked": {
+"man": [
+"That's a good tight joint. It'll see out the winter.",
+"I'd hang our best gate on those nails.",
+"Mended! My hands have missed that sort of work.",
+"Didn't waste a nail, either. My gran would be pleased.",
+"Give it a kick, folks. That's how we test fences."
+],
+"woman": [
+"Look how square that sits! I'm proud of that one.",
+"Twine and a few nails, and it's good as new.",
+"It held! I reckon I could build my own barn now.",
+"Fixed it! I'll keep the shavings for lighting the fire.",
+"That knot wouldn't budge for a bull."
+]
+},
+"check/crafting/failed": {
+"man": [
+"I've bent every nail I hit. It's no good.",
+"It came apart like a wet hay bale.",
+"Cut it too short. I can't cut it longer, can I?",
+"Back home those pieces would go for firewood. Sorry, folks.",
+"I reckon I trusted that rope too much. It was rotten."
+],
+"woman": [
+"Our goats could've built it better. I'm that cross.",
+"It fell apart. Pick up the nails, folks, or hooves find them.",
+"I hammered it like a fence post. It cracked.",
+"I've made it worse. Our village carpenter would just sigh.",
+"It leans like our old haystack. That's not carpentry."
+]
+},
+"check/doctor/likely": {
+"man": [
+"I've set a calf's leg by lantern light. This'll mend too.",
+"Honey on the wound, then clean linen. Works every time.",
+"Lie easy, now. I'll be gentle as milking.",
+"Goose fat and comfrey. That's what we rub on, down our way.",
+"Don't fret. I've nursed plenty through a cold lambing."
+],
+"woman": [
+"Boil some water, please. I won't touch a wound without it.",
+"I've stitched up a ploughman who wouldn't hold still. I'll manage.",
+"That only wants a poultice and a good long nap.",
+"Willow bark for the fever. Our river's lined with willows.",
+"You'll be up with the larks once it's bandaged."
+]
+},
+"check/doctor/risky": {
+"man": [
+"I've only doctored livestock. This might be past me.",
+"My needle's for mending sacks. These stitches could tear.",
+"I lost a calf to a fever once. I'm scared, folks.",
+"Hush, all of you. I can't find the pulse.",
+"Give me a sprained hoof any day. This hurt's beyond me."
+],
+"woman": [
+"Comfrey and foxglove look so alike. I hope I picked the comfrey.",
+"That bone may not set straight. Our old dog's never did.",
+"I can pull a thorn. This is a lot more than a thorn.",
+"Be patient, sweetheart. I'm slow with bandages, and this is bad.",
+"If this medicine fails, I'll be awake till the cockerel crows."
+]
+},
+"check/doctor/worked": {
+"man": [
+"Healing clean as a grafted apple tree. Look at that.",
+"It's over the worst. Now it wants broth and sunshine.",
+"Those stitches would hold a grain sack. You'll do fine.",
+"The fever broke! That's better than rain in August.",
+"Keep that bandage out of the mud, and you're mended."
+],
+"woman": [
+"It's breathing easier. I know that sound from the calving shed.",
+"Bless that poultice. The swelling's gone down already.",
+"You'll mend! I'd bring you fresh eggs, if I lived nearer.",
+"That medicine tastes like ditch water, but it worked.",
+"My bandage is staying put. I learned on a wriggling piglet."
+]
+},
+"check/doctor/failed": {
+"man": [
+"Wrong dose, I think. I only know what a horse needs.",
+"That wound's opened again. I feel sick about it.",
+"It won't heal. I felt this helpless the year of the cattle fever.",
+"The splint's slipped. A beanpole would've done better.",
+"Fetch clean water, quick. My poultice has only made it angry."
+],
+"woman": [
+"I was too slow with the bandages. Poor thing, poor thing.",
+"A whole hedgerow of herbs, and not one of them helped.",
+"I poked that wound too hard. In its place, I'd kick me.",
+"That remedy cures every cough in our village. It's done nothing here.",
+"It needs more doctoring than a farmhand knows. I'm ashamed of that."
+]
+},
+"check/intimidation/likely": {
+"man": [
+"I've a voice that carries over three fields. Stand back.",
+"I once stared down a bull. I'll stare at this, too.",
+"Leave the shouting to me. I chased crows for a living.",
+"I'll walk up slow and say nothing. It works at market.",
+"You don't want to see a farmer lose his temper."
+],
+"woman": [
+"I'm sweet as pie till somebody blocks my road. Now move.",
+"Watch this look, folks. It stops a billy goat mid charge.",
+"Hollering works on wolves. I don't see why not here.",
+"I'll count to three. Nobody on our farm ever heard three.",
+"Last warning, sweetheart. I chase foxes before breakfast."
+]
+},
+"check/intimidation/risky": {
+"man": [
+"Everybody I threaten ends up asking about the crops.",
+"Scarecrows do this all day, and crows sit on them.",
+"My mean voice sounds like calling pigs. It may not work.",
+"Growling isn't my way. I'd sooner share my lunch.",
+"What do I shout? Get off my land? It isn't my land."
+],
+"woman": [
+"I can't sound nasty. I was raised to say good morning.",
+"If my bluff fails, all I've got left is manners.",
+"Do I seem fierce? Be honest. I feel like a wet hen.",
+"It's heard worse threats than mine, I'd bet my boots.",
+"I'll try to look mean. In our village, we wave at strangers."
+]
+},
+"check/intimidation/worked": {
+"man": [
+"That was my fox in the henhouse voice. It worked.",
+"It backed off. I'd like to be friendly again now.",
+"That shout did it. I'll want honey for my throat.",
+"One hard look was plenty. I learned it selling pigs.",
+"Scared it proper. I don't feel like a good neighbour, though."
+],
+"woman": [
+"It's frightened of me! And they call me soft at the dairy.",
+"I only used my muddy boots voice, and it gave in.",
+"Did that roar scare you, too? It's only meant for wolves.",
+"It backed down quicker than a dog caught with a sausage.",
+"I sounded like our miller on rent day. Worked a treat."
+]
+},
+"check/intimidation/failed": {
+"man": [
+"I've scared off foxes with less. It doesn't care.",
+"My shouting did nothing. I might as well holler at the weather.",
+"It can tell I'm soft. Even our ducks could tell.",
+"I've only made it cross, like a hornets' nest. Back up.",
+"I gave it my worst growl. It must think I'm hungry."
+],
+"woman": [
+"My scary voice cracked. I sounded like a young cockerel.",
+"So much for my hard stare. It works on pigs.",
+"It saw through me like cheesecloth.",
+"That was the worst name I know, and it didn't care.",
+"I puffed up like a turkey, and it never budged."
+]
+},
+"check/leadership/likely": {
+"man": [
+"I've run a threshing crew in a thunderstorm. Listen to me.",
+"Pair up, everybody. That's how we bring the hay in.",
+"One calls, the rest pull. That's how you move a wagon.",
+"I'll talk to it plainly, neighbour to neighbour. It should listen.",
+"Everybody fed and watered? Good. Then here's the plan."
+],
+"woman": [
+"Line up like ducklings and follow me. I know what I'm doing.",
+"I ran a whole dairy once. I can run this.",
+"Quick ones in front, strong ones behind. Just like droving.",
+"Hush now, and listen. I won't holler, you're not pigs.",
+"When I whistle, you move. Our dogs learned it in a week."
+]
+},
+"check/leadership/risky": {
+"man": [
+"I've only ever bossed a mule. This might be a muddle.",
+"Speak up if my plan's daft. At our table, everyone could.",
+"I'm used to taking orders from the weather. Giving them scares me.",
+"Would you follow a farmhand into this? I'm not sure I would.",
+"I change my mind like April. Don't count on my plan."
+],
+"woman": [
+"They never picked me to lead the haymaking. You'll see why.",
+"I might send you the wrong way. Holler if I do.",
+"I'd rather be mucking out than giving orders. I'm all nerves.",
+"My plan's got more holes than our henhouse roof. Be careful.",
+"I'd lead you better through a turnip field. Keep close, will you?"
+]
+},
+"check/leadership/worked": {
+"man": [
+"You pulled together like a good plough team. I'm proud.",
+"It listened to me! Our mule never listened once.",
+"The plan worked. Everybody who listened gets my pickled plums.",
+"I spoke plain, like we do in the valley, and it heard.",
+"Everybody stood where I asked. That warms me like July."
+],
+"woman": [
+"Not one of you strayed. You're better than any flock.",
+"I called the orders, and it worked! Wait till our village hears.",
+"You listened to me! I had to shout at the dairy.",
+"It did as I asked. I'd like to bake it a pie.",
+"I only said it plain, and everyone pulled together. Just like haymaking."
+]
+},
+"check/leadership/failed": {
+"man": [
+"Three orders at once. No dog could follow that, never mind you.",
+"That plan was mine, and it was a bad crop.",
+"It paid me no mind. I might've been a turnip.",
+"I've led you into a bog, near enough. I'm ashamed.",
+"Somebody else lead. I'm happier at the back with the mule."
+],
+"woman": [
+"I said whoa when I meant go. Poor you.",
+"You all ran about like hens. That's my fault, for dithering.",
+"It won't be ordered about by me. Stubborn as a tree stump.",
+"I should've asked you all before deciding. We always did, haymaking.",
+"The plan's in the ditch. Come close while I think again."
+]
+},
+"check/lore/likely": {
+"man": [
+"We had one book and a long winter. I know this.",
+"That's in the almanac, between the moon and the turnips.",
+"I know this legend. The shepherds tell it every lambing.",
+"Old writing's only slow, like ploughing clay. I'll get there.",
+"That story's older than our mill, and I know it all."
+],
+"woman": [
+"Our schoolroom was over the dairy. I learned about this there.",
+"I read to the hens, and this chapter was their favourite.",
+"There's an old verse about this on our chapel wall.",
+"Old letters look like bird tracks. You just follow them along.",
+"A pedlar sold me a history with this in. Good pennies spent."
+]
+},
+"check/lore/risky": {
+"man": [
+"Mice ate the end of that book. I'm only guessing.",
+"I know how our valley tells it. It may be nonsense.",
+"I'm a slow reader, and this writing's older than the hills.",
+"I learned my history behind a plough. There may be gaps.",
+"Our village had four books, and none was about this."
+],
+"woman": [
+"The almanac says nothing about this. It only does frosts.",
+"I read that page by a candle stub. Half of it's a blur.",
+"Our storyteller liked cider. That legend may have wandered a bit.",
+"I missed that history lesson. It was calving week.",
+"Hello, or beware? I never learned old words, only farm ones."
+]
+},
+"check/lore/worked": {
+"man": [
+"The legend had it true, down to the last acorn.",
+"So the old shepherds weren't fibbing. I owe them a pint.",
+"I read that old writing! Me, with my muddy thumbs.",
+"That history book cost me a good hen. Worth it now.",
+"Our schoolteacher should see me. That lesson stuck after all."
+],
+"woman": [
+"All those snowed in winters with one book. They paid off.",
+"Every old word came clear. It was like weeding a row.",
+"Just as the almanac said! I'll never laugh at it again.",
+"I remembered the old rhyme! We used to skip rope to it.",
+"Our schoolroom would clap. I read those old letters without a stumble."
+]
+},
+"check/lore/failed": {
+"man": [
+"I told it the wrong legend. That one's about a pig.",
+"Our valley tells that story differently, and our valley's wrong.",
+"That's what comes of learning history from the miller.",
+"I read the old letters backwards. I'd get the corner at school.",
+"The almanac let me down. It's never wrong about frost."
+],
+"woman": [
+"I said the old words in my farm accent. They didn't work.",
+"Two pages were stuck together with jam. I missed the warning.",
+"That old writing beat me. I'm better at reading clouds.",
+"I don't know enough history. I always skipped lessons for apple picking.",
+"That book was about crops. I shouldn't have leaned on it."
+]
+},
+"check/magic/likely": {
+"man": [
+"Magic's like bees. Stay calm and it won't sting.",
+"I practised this spell on the pumpkins. They came up lovely.",
+"There's a good warm spell for this. Feels like August.",
+"I can feel the magic coming, like thunder in my knees.",
+"Let me say the spell slowly. I'd not rush a plough either."
+],
+"woman": [
+"I used to spell the frost off our plum blossom. Watch.",
+"Stand clear of the magic. It kicks a bit, like our pony.",
+"I whisper my spells. I learned them near sleeping calves.",
+"It's a small country spell, but it's never let me down.",
+"I spell the butter to come quicker. This is no harder."
+]
+},
+"check/magic/risky": {
+"man": [
+"That spell turned our milk blue once. I'm nervous.",
+"I only know magic for rain. This is a long way from rain.",
+"If anyone sprouts feathers, holler. I'll try to undo the spell.",
+"The magic's skittish as a colt. I may lose hold.",
+"I used this spell on a leaky bucket. It leaked more."
+],
+"woman": [
+"My last spell frightened the whole henhouse. I'm not easy about this.",
+"This is town magic. I never got the knack of it.",
+"This spell could run off like a loose cart. Mind yourselves.",
+"Please, please work. I've only ever magicked cabbages.",
+"My spell's only half baked, like a loaf you can't wait for."
+]
+},
+"check/magic/worked": {
+"man": [
+"The spell held! I feel like I've swallowed a whole summer.",
+"Would you look at that. Proper magic, from a farm.",
+"That spell went in sweet as a spade in May.",
+"I'm tingling like I sat on an anthill. The spell worked!",
+"I'll tell the bees about that spell. You tell bees everything."
+],
+"woman": [
+"The air's gone fresh, like after a storm. That's good magic.",
+"That magic came when I called, like a good dog.",
+"What a spell! My fingers are warm as new bread.",
+"That spell rose like good dough! I'm so proud.",
+"There's a taste of honey in the air. My spell took!"
+]
+},
+"check/magic/failed": {
+"man": [
+"I think the magic went into the ground. Expect odd mushrooms.",
+"My spell went out like a damp lantern.",
+"Nothing. That spell worked fine in the turnip field.",
+"The magic's gone flat, like cider left open.",
+"All that spell did was make my ears ring like cowbells."
+],
+"woman": [
+"I pulled at the magic too hard, and it snapped like twine.",
+"The magic's left me. I feel empty as a winter field.",
+"I'll go back to cabbages. That spell was too grand for me.",
+"Oh, that's the wrong spell. That one's for slugs.",
+"My spell curdled halfway through. I felt it go, like cream."
+]
+},
+"check/melee/likely": {
+"man": [
+"I've split logs all my life. One good swing will do.",
+"I wrestled our ram every spring. Come on, then.",
+"Stand back from my swing. I'm used to a wide field.",
+"I hit low and I hit once, like driving a post.",
+"I don't like a scrap. I've won a few at fairs, though."
+],
+"woman": [
+"I've broken up fights between boars. I can win this one.",
+"Churning butter makes for a good hard punch. Watch.",
+"Light feet, like crossing a wet yard. Then I'll hit it.",
+"I asked nicely, like I was raised to. Now I'll hit it.",
+"I knocked our blacksmith flat one midsummer. I'm ready."
+]
+},
+"check/melee/risky": {
+"man": [
+"A ram knocked me flat once. This fight could go that way.",
+"There's more fight in that than a sack of cats.",
+"I swing like I'm cutting hay. It may see me coming.",
+"If it flattens me, somebody write to the farm, please.",
+"I never learned proper fighting. We just pushed each other into ponds."
+],
+"woman": [
+"I'd sooner fight a hailstorm. At least that ends.",
+"My punch wouldn't wake a dormouse. Here I go, anyway.",
+"I can dodge a kicking mule. I don't know about this.",
+"If I lose, drag me out by the ankles, like a calf.",
+"I'm scared of this fight. My knees are like buttermilk."
+]
+},
+"check/melee/worked": {
+"man": [
+"I won! Feels like I've chopped a winter's wood.",
+"One swing did it. All that threshing was good for something.",
+"I won that fight. Now I'd like to go and pet a horse.",
+"Hit it square, like a fence post on a dry day.",
+"That swing would win me a goose at the midsummer fair."
+],
+"woman": [
+"It fought like a mule, and I'm still standing.",
+"I beat it! Somebody hold me up, I'm wobbly as a lamb.",
+"No hard feelings. You fought me like a badger.",
+"I landed that punch so clean! The whole dairy would've cheered.",
+"That's the fight over. It went quicker than a summer shower."
+]
+},
+"check/melee/failed": {
+"man": [
+"It beat me. I hit softer than a ripe pear.",
+"I swung and missed, like a scythe in a bare field.",
+"That's me beaten. I'd sooner face a bull next time.",
+"That fight knocked the hay out of me. I need to sit.",
+"Too slow. I swung like an ox turning."
+],
+"woman": [
+"Might as well punch a haystack. I can't beat it.",
+"I'd lose to a hen, fighting like that.",
+"We fight fair in our village. Maybe that's why I lost.",
+"Pull me back, quick! I'm losing, clear as rain.",
+"It got the better of me. Don't tell them at the dairy."
+]
+},
+"check/mining/likely": {
+"man": [
+"Clearing our top field meant shifting rock all spring. I'm ready.",
+"Tap, tap, then wallop. That's how we opened the old quarry.",
+"Find the crack, drive the wedge, have a sandwich. Easy digging.",
+"My spade and I have dug more ditches than I can count.",
+"Stand uphill of me, please. Loose earth runs like spilled corn."
+],
+"woman": [
+"I dug our well with two neighbours. We hit sweet water.",
+"Wet the ground before I dig. It's kinder on your lungs.",
+"Rock has a grain, like oak. I'll split along it.",
+"I can dig till sundown on one boiled egg.",
+"Pickaxe, please. I broke frozen ground with one all winter."
+]
+},
+"check/mining/risky": {
+"man": [
+"I can dig potatoes. Solid rock's another thing.",
+"This earth's crumbly as stale cake. I don't like digging it.",
+"Our root cellar fell in, and I'm the one who dug it.",
+"That rock's grumbling, like a mule about to bolt.",
+"I'd want good oak props before digging here. We've got none."
+],
+"woman": [
+"Our river bank slid while I was digging it. I'm nervous.",
+"If you see pebbles trickling, shout, and I'll drop the pick.",
+"Even the moles would leave this ground alone.",
+"My pick might bounce off. Flint does that to a plough.",
+"There could be water behind that rock. I've seen a cellar flood."
+]
+},
+"check/mining/worked": {
+"man": [
+"That split like a ripe pumpkin! Lovely bit of rock.",
+"Good clean digging, that. You could plant beans in it.",
+"The rock gave up before my back did. Thank goodness.",
+"Broke up lovely. I'd build a garden wall with that stone.",
+"I struck it where the frost would've, and it came open."
+],
+"woman": [
+"The ground held while I dug, firm as good cheese.",
+"I'm dusty as a miller, and the rock's beaten.",
+"It cracked like pond ice in spring! I love that sound.",
+"Not even a worm cut in half. That's tidy digging.",
+"The rock came apart in layers, like good pastry."
+]
+},
+"check/mining/failed": {
+"man": [
+"My pick just bounces off. I've met softer winters.",
+"That hole's filled itself in. Rabbits dig deeper than that.",
+"The stone broke crooked, like badly cut bread.",
+"Ground's too wet. I should've dug a drain before anything else.",
+"I've dug us a fine pond, and we didn't need a pond."
+],
+"woman": [
+"The earth's slipped! Hold hands and come away, like on the marsh.",
+"I wouldn't bury a bone in a hole that bad.",
+"That rock hasn't a scratch on it. I'm fit for the straw.",
+"I rushed at it. Stone wants patience, like a broody hen.",
+"I forgot to look for springs. Now my digging's all mud."
+]
+},
+"check/nature/likely": {
+"man": [
+"I know what grows under a hedge. Let me have a look.",
+"Dock for stings, yarrow for cuts. I've a leaf for this, too.",
+"Pick it early, with the dew on. That's the secret with herbs.",
+"Crushed mint's what this needs. It grew all round our pump.",
+"Good soil tells you plenty. Let me rub some between my fingers."
+],
+"woman": [
+"I was picking mushrooms before I could count them. I'll manage.",
+"Find me some clover, please. Where bees go, there's clover.",
+"My gran always said elder keeps trouble off. Let's have some elder.",
+"I brought dried chamomile from our garden. It calms most things.",
+"I'll want the root, not the leaf. That's where the goodness is."
+]
+},
+"check/nature/risky": {
+"man": [
+"I know barley and beans. These wild leaves are strangers to me.",
+"My roots are dry as old rope. They may not help.",
+"Is that parsley or hemlock? You don't guess with those two.",
+"Moss only grows on the north side, they say. Ours grew everywhere.",
+"I hope these aren't the berries our birds always left alone."
+],
+"woman": [
+"That plant makes goats sick. What else it does, I don't know.",
+"I'm afraid the frost got to my herbs.",
+"Slugs had my best sage. I'm making do with thistle.",
+"Different soil, different plants. Our remedies may not grow here, I reckon.",
+"I dried my herbs too near the stove. They've lost their strength."
+]
+},
+"check/nature/worked": {
+"man": [
+"A handful of weeds, they'd say in town. Look what it did!",
+"That root did the trick. I'll plant a row of it.",
+"Dandelion did it! Nobody ever thanks a dandelion.",
+"I picked that herb just ripe. You can tell, can't you?",
+"I rubbed in some sage, and it's sweet as Sunday now."
+],
+"woman": [
+"Nettles saved us! I'll leave a patch for them next spring.",
+"It liked the lavender! Ours grows all along the path.",
+"Found the very leaf we needed, hiding like an egg.",
+"See what a bit of hedge can do? I'm so pleased!",
+"It helped! That herb's stronger than ours. Must be the soil."
+]
+},
+"check/nature/failed": {
+"man": [
+"Those leaves were past it, like lettuce in August.",
+"I thought I knew that root. It's not the one we grow.",
+"That plant's no use out of season. I should've known.",
+"Don't touch the sap! It raises blisters. I found out haymaking.",
+"Those herbs did nothing. I'd get more from boiled straw."
+],
+"woman": [
+"I mixed up toadstool and mushroom. I could hide under a cabbage.",
+"My poor herbs wilted. I should've wrapped them in moss.",
+"Nothing takes in this soil. I might as well plant buttons.",
+"That was a bad berry. Even the blackbirds knew, I'll bet.",
+"I boiled the leaves too long. There's no goodness left in them."
+]
+},
+"check/negotiation/likely": {
+"man": [
+"I've haggled over pigs in the pouring rain. This is pleasant.",
+"Start low, stay friendly, ask after the weather. That's bargaining.",
+"Two jars of honey says we can settle this.",
+"Let it name a price, and then I'll scratch my head.",
+"I never paid full price for a hen, and I won't today."
+],
+"woman": [
+"I ran our egg stall. I know when somebody wants to deal.",
+"I'd sooner swap than pay. That's how our village gets by.",
+"Bit of gossip, then the price. That's how market day goes.",
+"I'll throw in a seed cake. Nobody turns down seed cake.",
+"An honest price, now. I'd never water the milk."
+]
+},
+"check/negotiation/risky": {
+"man": [
+"I traded a good pony for a clock that didn't tick.",
+"At market, they see me coming and put the price up.",
+"All I've got to offer is a bag of walnuts.",
+"What do you offer something like this? A bucket of oats?",
+"Town bargaining's so fast. I'm still saying good afternoon."
+],
+"woman": [
+"I can bargain for seed corn. What's this worth? I've no idea.",
+"I'm no haggler. I give loaves away if somebody looks hungry.",
+"We're asking plenty and offering crumbs. I'd say no to us.",
+"When a buyer says no at market, I just wish them good day.",
+"I fear it wants more than a pumpkin and a promise."
+]
+},
+"check/negotiation/worked": {
+"man": [
+"Done! And we still kept the good cheese.",
+"We've a deal. I'd spit in my palm, but you'd mind.",
+"I got a price I can tell my neighbours about.",
+"It said yes! I was ready to throw in a goat.",
+"A fair swap, and no harsh words. That's market day at its best."
+],
+"woman": [
+"We met in the middle, like two carts on a bridge.",
+"It haggled well, and I enjoyed that. I miss market.",
+"We've agreed! Now we're as good as neighbours.",
+"I haggled it down, just like over seed potatoes.",
+"It said yes before I'd even got to the weather!"
+]
+},
+"check/negotiation/failed": {
+"man": [
+"No deal. Not even with a ham on top.",
+"I named my price too soon. You wait, like with trout.",
+"It heard how I talk and doubled the price. That hurts.",
+"I've bargained us backwards. I did that over a goat, too.",
+"We couldn't settle, and I can't abide a quarrel between neighbours."
+],
+"woman": [
+"It wants coin, and plenty. You can't pay in turnips here.",
+"I was honest about our purse. You shouldn't be, at market.",
+"I talked weather so long, I never got to the price.",
+"It shut up shop on me. I'm a poor trader today.",
+"I looked too keen, like buying a pony. The price went up."
+]
+},
+"check/ranged/likely": {
+"man": [
+"I can knock an apple off a wall from across the yard.",
+"I'll shoot when the wind drops. That's when we sow, too.",
+"Skimming stones on the millpond taught me to aim. Watch.",
+"I'd shoot walnuts down for the neighbours. I'll hit this.",
+"That's closer than our far hedge. I'll hit it."
+],
+"woman": [
+"Hush, I'm aiming. You don't chatter near a nest, either.",
+"I won a piglet at the throwing stall. I'll hit this, too.",
+"I can spot a lamb two hills off. I won't miss.",
+"I aim a little high, like tossing hay up to the loft.",
+"Elbow room, please. I threw horseshoes for our village."
+]
+},
+"check/ranged/risky": {
+"man": [
+"I've shot at plenty of rabbits. They're all still well.",
+"I throw like I'm feeding ducks. This could land anywhere.",
+"It's further than our bell tower. I've never shot that far.",
+"My eyes are good for clouds, not for aiming.",
+"Cover your heads, please. I broke the chapel window like this."
+],
+"woman": [
+"What if my shot hits a nest? I'd never forgive myself.",
+"My arm's fine for tossing loaves. Aiming's what I can't do.",
+"This breeze would carry dandelion fluff to the sea. I'll likely miss.",
+"They stopped me throwing at the fair. I hit the judge.",
+"I'd have trouble hitting a hay cart from here."
+]
+},
+"check/ranged/worked": {
+"man": [
+"Plumb in the middle! Somebody owes me a toffee apple.",
+"That flew like a swallow going in to nest.",
+"Bang on! Years of minding the orchard went into that shot.",
+"My shot dropped in like a plum into a basket.",
+"Hit it! That shot was longer than our duck pond."
+],
+"woman": [
+"I hit it! I'd ring the village bell if I could.",
+"Dead on. That comes of watching for hawks all day.",
+"Spot on! I let the gust go by, like when we're winnowing.",
+"Clean hit! It's like getting the hoop over the goose.",
+"I never thought it'd carry that far. Bless that little breeze!"
+]
+},
+"check/ranged/failed": {
+"man": [
+"Missed. I've startled a good many pigeons, though.",
+"Way over. That shot's in the next parish.",
+"My aim's gone rusty, like a ploughshare left out in the rain.",
+"I let fly in a gust. You'd never sow in a gust.",
+"I'd have gone hungry, hunting with an eye like that."
+],
+"woman": [
+"Missed. Help me look for it, like hunting for eggs.",
+"My shot went wide as a hay cart. I'm so cross.",
+"I missed. That wouldn't have won me so much as a gingerbread.",
+"My shot fell short, like a hen trying to fly.",
+"A fly landed on my nose as I aimed. I missed."
+]
+},
+"check/roguery/likely": {
+"man": [
+"I know how to sneak. I've got past sleeping geese.",
+"Nobody expects a sly trick from a farmer. That helps.",
+"I picked our pantry lock most Sundays. My fingers remember.",
+"I'll act simple, and ask about turnips. It won't suspect me.",
+"I play cards with our miller, so I know about cheating."
+],
+"woman": [
+"I used to creep out for the midsummer dancing. I know quiet.",
+"I can lift an egg from under a hen. Watch my fingers.",
+"A fib goes down sweeter with a smile and some cake.",
+"I've outfoxed real foxes. I've a trick for this, too.",
+"Hairpin, drop of oil, bit of patience. Our dairy lock fell for it."
+]
+},
+"check/roguery/risky": {
+"man": [
+"I lost a pig at cards. I'm no good at cheating.",
+"I tread like a carthorse. It'll hear me sneaking.",
+"Sneaking makes me clumsy. I was raised to knock.",
+"If it asks me straight out, I'll blurt the truth, like in chapel.",
+"These fingers were made for potatoes, not for locks."
+],
+"woman": [
+"I told one lie in our village. They knew by noon.",
+"I've only ever picked plums, not locks or pockets.",
+"Hay fever and sneaking don't mix. I might sneeze.",
+"Not even our goat would believe this lie I've got ready.",
+"I always hum when I'm sneaking. It comes from milking."
+]
+},
+"check/roguery/worked": {
+"man": [
+"That was sly as a stoat. I'm nearly ashamed of it.",
+"It believed me! I'll be owning up in chapel.",
+"Easy as shelling peas. My fingers can be crafty.",
+"Quiet as snow on thatch. I never knew I could sneak.",
+"I tricked it. I'd like to leave it an apple, now."
+],
+"woman": [
+"I fooled it! I thought about ploughing, to keep from laughing.",
+"Sweet talk and a straight face! The pedlar showed me how.",
+"In and out like a mouse in the corn bin.",
+"That fib was a beauty. I won't put it in my letter.",
+"I never cheated at the cake stall, but I cheated just now!"
+]
+},
+"check/roguery/failed": {
+"man": [
+"It caught me like I'd been at the apples. I'm blushing.",
+"Sneaking's over. I trod on a twig, like a bullock.",
+"My lie had a hole a pig could walk through.",
+"I snapped my bit of wire. It's only for mending hutches.",
+"Serves me for cheating. I was brought up honest."
+],
+"woman": [
+"I started a lie, and the truth fell out like loose apples.",
+"Caught with my hand in the honey. Oh, the shame.",
+"I sneaked like a goose in clogs. It heard me.",
+"My trick might fool a hen. It didn't fool this.",
+"I'm a hopeless thief. I'm glad they'll never know at market."
+]
+},
+"check/smithing/likely": {
+"man": [
+"I shod our horses myself. Iron and I get along.",
+"Bend it gently, like willow for a basket. Iron's not so different.",
+"A bit of goose grease, then the file. It'll go lovely.",
+"I straightened plough blades all winter. This metal won't bother me.",
+"Get the hammer swinging easy, like a church bell. That's smithing."
+],
+"woman": [
+"Our blacksmith let me pump the bellows. I watched everything.",
+"Red as August cherries. That's when you hit iron.",
+"I've patched plenty of milk pails. Tin, iron, it all listens.",
+"File a little, look, file again. It's like trimming hooves.",
+"I sharpened the scythes for our valley. I can manage this iron."
+]
+},
+"check/smithing/risky": {
+"man": [
+"I've bent horseshoes by accident. On purpose is harder.",
+"Our blacksmith could do it. I can only mend buckets.",
+"If there's rust inside, this'll crumble like old cheese.",
+"I haven't a proper forge here. It's like baking without an oven.",
+"I ruined a good scythe with one knock. I'm thinking about it."
+],
+"woman": [
+"I'm scared of the sparks. I saw a hayrick go up.",
+"This iron's tougher than a winter turnip. My file might give out.",
+"The last hinge I made squeaked so badly it woke the pigs.",
+"I can't tell when metal's hot enough. I burn my toast, too.",
+"I don't want to snap it. We never wasted iron, back home."
+]
+},
+"check/smithing/worked": {
+"man": [
+"That iron bent sweet as a green hazel twig.",
+"The metal gave, and I'm sooty as a rook. I'm happy.",
+"It bent just where I asked. I might write to our blacksmith.",
+"That metal's as true as a new ploughshare. I'm pleased.",
+"I filed that burr off, clean as peeling a pear."
+],
+"woman": [
+"Smooth as a butter paddle. That's good filing.",
+"That iron came round like a sulky pony. I'm so pleased.",
+"Our blacksmith would offer me the good stool for that hammering.",
+"It rang like our goat bells! The metal's sound.",
+"Done, and it smells of warm iron. Like shoeing day!"
+]
+},
+"check/smithing/failed": {
+"man": [
+"I've bent that iron like a dog's hind leg.",
+"I hammered it thin as pastry, and it tore.",
+"My file's blunt as an old mare's tooth, and nothing's changed.",
+"I've hammered it fit for the scrap heap behind our stable.",
+"The iron wasn't hot through. It's like a half baked potato."
+],
+"woman": [
+"The iron snapped like a dry bean pod. I jumped.",
+"Our blacksmith says never hammer in a temper. I did.",
+"That metal's won. I'll stick to shearing.",
+"I've made it rougher than a cat's tongue. That's poor filing.",
+"I cooled it too quick. Now it's cracked as an old bell."
+]
+},
+"check/spirit/likely": {
+"man": [
+"I've left the spirits milk on the step for years.",
+"I'll say the seed time prayer. It covers most troubles.",
+"Let's have a quiet minute. I pray plain, like a farmer.",
+"Spirits love a bit of bread and salt. I brought both.",
+"The old ones under our hill always answered me. These will, too."
+],
+"woman": [
+"I pray to the rain, mostly. Rain listens well.",
+"I'll tie a ribbon for the spirits, like on our well.",
+"Our chapel had no roof, so I'm used to praying outdoors.",
+"My gran always said to greet the spirits before you ask.",
+"I'll ask a blessing on it, like we do for seedlings."
+]
+},
+"check/spirit/risky": {
+"man": [
+"I prayed for rain three summers running. We got dust.",
+"These aren't our spirits. They may not care for my accent.",
+"I only know grace before supper. I hope that prayer will do.",
+"It's gone still as before hail. The spirits may be cross.",
+"All I've brought the spirits is a heel of bread."
+],
+"woman": [
+"I nod off in chapel. I hope that isn't held against me.",
+"My prayers are all about lambs and weather. This is neither.",
+"I'm praying for a lot, and I missed the blossom blessing.",
+"If you hear an owl, I'll stop praying. That's a bad sign.",
+"I'm praying, but my mind keeps wandering off to the fields."
+]
+},
+"check/spirit/worked": {
+"man": [
+"My prayer went up like a lark. Somebody caught it.",
+"Bless them! I'll leave the spirits the best of my pears.",
+"My prayer's brought peace on it, like snow on the fields.",
+"The spirits came! I've got goosebumps like a plucked chicken.",
+"They heard my prayer, all this way from our little chapel."
+],
+"woman": [
+"Thank you, spirits. I'll plait you a wreath of wheat.",
+"I prayed, and they answered, soft as a dove in the rafters.",
+"That blessing settled like dew. Isn't it lovely?",
+"Amen, and bless that! It's like rain on dry beans.",
+"I said my prayer, and the air smelled of apple blossom."
+]
+},
+"check/spirit/failed": {
+"man": [
+"No spirits here. It's like calling down a dry well.",
+"I prayed, and all I got was a draught, like in a stable.",
+"I asked the spirits for too much, like a greedy calf.",
+"The spirits have taken offence. I'd better bring them cake.",
+"I muddled the harvest prayer with the burial one. Oh dear."
+],
+"woman": [
+"At our little shrine, they'd have heard me. Not here.",
+"I said amen too soon, and it all went quiet as fog.",
+"That prayer dropped like a frosted bud. I'm so sad.",
+"I never thanked the spirits. You even thank a hen.",
+"The spirits turned their backs on me, like cats in the rain."
+]
+},
+"check/survival/likely": {
+"man": [
+"Dry moss, birch bark, one spark. I light fires in the rain.",
+"I've slept out with the herd in snow. I'll manage this.",
+"Follow the stream down, and you'll find people. That's always so.",
+"I've set rabbit snares round many a cabbage patch. Mind your toes.",
+"Show me some tracks, and I'll tell you who had supper here."
+],
+"woman": [
+"I can smell snow two days off. The wild won't surprise me.",
+"I got good at tracking by chasing runaway piglets.",
+"A good loop knot holds a heifer. It'll do out here.",
+"Birds go quiet when there's trouble. Listen with me, folks.",
+"I'll bank the fire with turf. We'll have embers till dawn."
+]
+},
+"check/survival/risky": {
+"man": [
+"I know the paths round our village. Out here, I'm guessing.",
+"I never liked snares. I always let the rabbits go.",
+"This sky's lying to me. I can't tell what weather's coming.",
+"These tracks go all ways, like hens after corn. I'm lost.",
+"I've always had a stove. Campfires go out on me."
+],
+"woman": [
+"I've only camped in our orchard. The wild's another matter.",
+"Green twigs won't burn, and I can't find any other kind.",
+"Fox print or dog print? I always mix them up.",
+"My snare couldn't hold a sleepy hedgehog. I'm worried.",
+"Which way's north? I always had our windmill to go by."
+]
+},
+"check/survival/worked": {
+"man": [
+"Fire's lit! Who's got chestnuts?",
+"That knot's holding like ivy on a chimney.",
+"I read those tracks plain as a muddy kitchen floor.",
+"I said the wind would turn, and it did. Farmers know wind.",
+"Good snare, that! It'd keep the hares off our lettuces."
+],
+"woman": [
+"There's my trail! I'd know a snapped fern anywhere.",
+"One spark and it caught! Our old stove was never that good.",
+"See? I can live wild as a hare when I must.",
+"I found the way, like a thirsty pony finds a trough.",
+"I swapped a cheese for that trapping trick. Good swap!"
+]
+},
+"check/survival/failed": {
+"man": [
+"My knot wouldn't hold a kitten. I tied it in a rush.",
+"I misread the clouds. My neighbours would never let me forget it.",
+"There goes the fire. I built it like a haystack, too tight.",
+"My snare's caught a stick. We can't eat a stick.",
+"I can't get a spark. My flint's no use but for skimming."
+],
+"woman": [
+"These are our own tracks! I've gone round like a mill donkey.",
+"The kindling was damp as a cellar. No fire for us.",
+"I thought living wild would be like berry picking. It isn't.",
+"My snare's in a tangle worse than brambles.",
+"I missed all the signs on the trail. Sparrows notice more."
+]
+},
+"check/tailoring/likely": {
+"man": [
+"I've stitched saddles all winter. Cloth's a treat after that.",
+"I sew grain sacks so tight, not an oat gets out.",
+"I'll wax the thread with our own beeswax. Then it slides.",
+"Turn the edge under, then sew. Tidy as a flower bed.",
+"A patch, that's the thing. I'll use some old horse blanket."
+],
+"woman": [
+"My needle's been through scarecrows, bonnets and a goose's bandage.",
+"I cut out the midsummer costumes for our village. Scissors, somebody.",
+"Little stitches, close as seeds in a poppy. You'll see.",
+"I'll measure the cloth with knotted string, like we do our fields.",
+"We spun our own wool. I know how thread behaves."
+]
+},
+"check/tailoring/risky": {
+"man": [
+"All I've got is a sack needle. I'm afraid of leaving holes.",
+"My scarecrow's trousers fell down. I sewed those, too.",
+"Wool looks easier on the sheep. My thread's in a muddle already.",
+"If I cut this badly, it won't grow back like a fleece.",
+"Leather fights me. I've broken two needles on a bridle before."
+],
+"woman": [
+"My quilts come out with five corners. I'm nervous.",
+"This thread's thin as a spider's. I'm scared it'll snap.",
+"I can hem a flour sack. Fine cloth frightens me.",
+"The moths have been at my best yarn. It may not hold.",
+"Our sewing circle put me on tea. I can't stitch straight."
+]
+},
+"check/tailoring/worked": {
+"man": [
+"That seam's straight as a furrow. I'm proud of that.",
+"There, stitched up snug as a pea pod.",
+"I'd wear that to the harvest supper! Good sewing, that.",
+"Waxed thread and a good seam. Smells like our tack room.",
+"That stitching held! You could stuff it full of straw."
+],
+"woman": [
+"I'd put that patch in our village quilt, I like it so.",
+"Neat as a robin's nest! I didn't waste a thread.",
+"Sewn quicker than a hen lays! Look at that hem.",
+"There's wool from our valley in that seam. It won't split.",
+"I put a little daisy stitch at the end. It deserved one."
+]
+},
+"check/tailoring/failed": {
+"man": [
+"My needle broke. I was pushing it like a plough.",
+"My sewing's come out lumpy as a sack of swedes.",
+"I cut the cloth too small. It'd fit a piglet.",
+"My stitches are popping like gorse pods in the sun.",
+"I've sewn my sleeve to it. Somebody bring the sheep shears."
+],
+"woman": [
+"My thread's in a nest, and no bird would have it.",
+"I cut across the weave, and it frayed like a thistle head.",
+"That patch is hanging off like a loose shingle. Drat.",
+"Oh, my seam's wandered off like a lost duckling.",
+"I've ruined good cloth. Somebody sat up nights weaving that."
+]
 }
 },
 "own": {

@@ -3882,6 +3882,1350 @@
 "Who's laughing? It'd better not be about me.",
 "Somebody poked me awake. They won't again."
 ]
+},
+"check/alchemy/likely": {
+"man": [
+"Stand back. This stuff burns skin.",
+"Touch that bottle and I'll break your fingers.",
+"I know this stink. It works.",
+"I like the ones that burn.",
+"Cork out. Mouths shut."
+],
+"woman": [
+"One sniff. Yeah. That's strong enough.",
+"Don't shake that. I'll shake you.",
+"I've burned my tongue on this. It's good.",
+"Give me the acid. I like acid.",
+"Breathe through your sleeve. Now!"
+]
+},
+"check/alchemy/risky": {
+"man": [
+"If it blows, it's the bottle's fault.",
+"These labels mean nothing to me. Damn them.",
+"Is it meant to stink? Answer me!",
+"I'd rather hit it than mix this.",
+"I've got no patience for drops."
+],
+"woman": [
+"I hate measuring. I always spill.",
+"Get back. I could burn us all.",
+"Last time, my bottle burst.",
+"Grr. Stupid little spoons.",
+"You're meant to wait between powders. I can't."
+]
+},
+"check/alchemy/worked": {
+"man": [
+"Ha! Burned just how I wanted.",
+"Mixed it right. Now get off me.",
+"That hiss. I could hear it all day.",
+"It worked. Give me another bottle.",
+"That acid went deep. I could watch it again."
+],
+"woman": [
+"The powder did it. I hit nothing.",
+"I want more of that powder.",
+"Good mix. My nose still burns.",
+"Done. Cork it before I throw it.",
+"I growled at the flask and it behaved."
+]
+},
+"check/alchemy/failed": {
+"man": [
+"Useless muck! I'll smash every bottle!",
+"It fizzed and died. Damn it!",
+"This powder's rotten. I want its seller.",
+"I flung the powder. You're meant to sprinkle.",
+"Get this useless flask off me. Quick."
+],
+"woman": [
+"Stinks. Didn't work. Get away from me.",
+"My eyes sting, and all for nothing.",
+"Next time I throw the whole bottle.",
+"Wrong mix. Say something. Go on.",
+"Somebody take these useless powders. I'll throw them."
+]
+},
+"check/animal-handling/likely": {
+"man": [
+"Don't crowd it. I bite when I'm crowded.",
+"No sticks. Sticks make beasts mean.",
+"It gets fed first. Before any of you.",
+"Nobody move. You'll spook it.",
+"I'll crouch down low. You all shut up."
+],
+"woman": [
+"Dogs never feared me. People do.",
+"Ears first. Ears tell me everything.",
+"Stay behind me. Let it hear only me.",
+"Hush. Hush, or I'll bite you.",
+"I don't pet. I wait till it leans in."
+]
+},
+"check/animal-handling/risky": {
+"man": [
+"If it bites me, I'm biting back.",
+"Easy! Easy! Damn, that's too loud.",
+"Don't run. It'll chase you first.",
+"If it snarls, I'll snarl. I can't help it.",
+"I pat too rough. It'll turn on me."
+],
+"woman": [
+"Feed it, quick, before I shout.",
+"One wrong step and it'll go for me.",
+"Where do you stroke it? Tell me!",
+"I've been kicked by every mule I met.",
+"I move too sudden. It won't like that."
+]
+},
+"check/animal-handling/worked": {
+"man": [
+"I'd share my cell with this one.",
+"Didn't bite me. Didn't bite it.",
+"Huh. I can be gentle. Shut up.",
+"It's calm now. No whips. I'll snap them.",
+"It's calm. So am I. That's rare."
+],
+"woman": [
+"I was softer with it than with you.",
+"Shout near it and I'll hurt you.",
+"There. It knows I won't hit it.",
+"Leave it some meat. It earned it.",
+"It's quiet now. Walk soft or deal with me."
+]
+},
+"check/animal-handling/failed": {
+"man": [
+"It hates me. Fine! I hate it!",
+"I growled too soon. Stupid.",
+"I shouted. You don't shout at beasts.",
+"It wanted calm. I haven't got any.",
+"I felt it flinch. I only patted it!"
+],
+"woman": [
+"It saw my fist. I forgot my fist.",
+"Even beasts don't want me near.",
+"Don't you hit it! I scared it.",
+"I moved like I was brawling. It knew.",
+"It's frightened of me. I know that look."
+]
+},
+"check/artistry/likely": {
+"man": [
+"I'll sing. Anyone hums along, I hit them.",
+"Quiet! I sing once.",
+"Clap on the beat or don't clap.",
+"I do a good killer. Watch me act.",
+"There's a war song. It's loud. Good."
+],
+"woman": [
+"I dance with my elbows. Stand back.",
+"Give me that drum. I'll beat it.",
+"Listen to this song. Listen, or else!",
+"I know one lullaby. Don't you dare laugh.",
+"I'll stamp the beat. Feel it in your ribs."
+]
+},
+"check/artistry/risky": {
+"man": [
+"I'll sing. It'll sound like a fight.",
+"Soft songs? I only know shouting ones.",
+"Smile when I dance? Grr. I'll try.",
+"Somebody whisper me the words. Quick!",
+"First one to boo loses teeth."
+],
+"woman": [
+"I broke the last lute I held.",
+"I can't sing with you lot staring.",
+"My throat's all gravel. Bad for songs.",
+"I grip a brush like a knife. It shows.",
+"Snigger and I'll stop dancing and start kicking."
+]
+},
+"check/artistry/worked": {
+"man": [
+"It worked. Now forget I can sing.",
+"That beat's still in my fists.",
+"Ha! I acted nice and it worked!",
+"I danced well. My face is hot. Walk on.",
+"Ha! I drum like a brawl! It loved that!"
+],
+"woman": [
+"Somebody clap. I said clap!",
+"I danced. Talk about it and you bleed.",
+"I felt that tune in my teeth.",
+"Why did singing feel so good?",
+"I played it through and broke no strings."
+]
+},
+"check/artistry/failed": {
+"man": [
+"That was my good song, damn it!",
+"Who coughed? I lost the tune!",
+"I put my thumb through the drum.",
+"I growled the high bit. It's not for growling.",
+"That dance needs a light foot. I kicked."
+],
+"woman": [
+"I shouted the chorus. It hated that.",
+"I danced too hard. I always stamp.",
+"Snapped a string. Nearly snapped the lute.",
+"I painted too rough. Look at that mess.",
+"I can't play gentle. I tried gentle!"
+]
+},
+"check/athletics/likely": {
+"man": [
+"Nobody help. I push alone.",
+"Good. Something to shove.",
+"I've got all this strength. Let me.",
+"Shoving's just slow fighting. I can shove.",
+"I've kicked down doors. My legs are ready."
+],
+"woman": [
+"Don't boost me. I can jump.",
+"I punch my cell wall every night. Ready.",
+"I run faster angry. I'm angry.",
+"Make room. I run with my elbows out.",
+"Cooped up too long. My legs want this."
+]
+},
+"check/athletics/risky": {
+"man": [
+"I hit hard. Lifting's different.",
+"Too heavy? Say that again! Say it!",
+"Stand clear. I'll come down swinging.",
+"Arms, if you fail me now... Grr!",
+"If I drop it, I'm kicking it."
+],
+"woman": [
+"I always start too fast. Then my legs quit.",
+"I'm all fists. My legs are rubbish.",
+"It's a bad jump. I hate it.",
+"That's a long jump. I'll land on my jaw.",
+"This shoulder pops out when I lift. Ignore it."
+]
+},
+"check/athletics/worked": {
+"man": [
+"Ha! Want me to shove something else?",
+"Pushed till I saw red. Worked.",
+"Did it. My blood's up. Keep walking.",
+"Growled through the whole lift. It helped.",
+"I jumped like something was after me. Made it."
+],
+"woman": [
+"Did it. Let me pant, or I'll kick.",
+"I made the jump. Didn't even think.",
+"I clenched my teeth and heaved. Done.",
+"Heaved till I tasted blood. Did it.",
+"Hands down. I landed on my own feet."
+]
+},
+"check/athletics/failed": {
+"man": [
+"My arms quit. I'll punish them.",
+"Too heavy. Don't you repeat that.",
+"I charged too early. Again!",
+"Can't shift it. Can I hit it?",
+"No breath left. Grr. Failed."
+],
+"woman": [
+"I pushed with my temper. Not my legs.",
+"Get off! I can stand up myself!",
+"I was strong this morning. I was!",
+"I ran at it like a bull. Bounced.",
+"Too heavy. I kicked it for that."
+]
+},
+"check/cooking/likely": {
+"man": [
+"Hands off the pot or lose them.",
+"Meat. Fire. Salt. Now shut up.",
+"I'm hungry. That makes me cook better.",
+"I bash the garlic. I like bashing.",
+"Taste it before I do and you're dead."
+],
+"woman": [
+"Big knife. Good. I'm cooking.",
+"More salt. Don't argue with me.",
+"Hotter! It wants a real fire.",
+"I cook fast. Eat fast.",
+"I'll smell when it's cooked. Wait your turn."
+]
+},
+"check/cooking/risky": {
+"man": [
+"Spit it out and I'll hit you.",
+"It smells off. I'm cooking it anyway.",
+"I never wait for it to cook through.",
+"I stir like I'm drowning somebody.",
+"If it boils over, I'll kick the pot."
+],
+"woman": [
+"I eat mine raw. Don't trust my cooking.",
+"If you get sick, don't come to me.",
+"Low fire. Low! Why won't it listen?",
+"I chop fine. The rest goes wrong.",
+"I threw in a whole onion. Is that bad?"
+]
+},
+"check/cooking/worked": {
+"man": [
+"It came out good. I get the bones.",
+"Not burnt. Not one bit. Ha!",
+"I cooked that. With these fists.",
+"Smells right. My gut's growling.",
+"Good stew. I'm guarding it. Get back."
+],
+"woman": [
+"Who wants to insult my cooking now?",
+"I want to lick the pan. Mine!",
+"Salt was right. I knew it!",
+"I'd growl over that plate like a dog.",
+"Soft meat. You won't need to tear it."
+]
+},
+"check/cooking/failed": {
+"man": [
+"Burnt! Damn that fire!",
+"It's bad food. I'd still fight for it.",
+"Too much salt. My fist slipped.",
+"Scrape the pan? Scrape it yourself!",
+"Lumpy and grey. My stew. Eat quietly."
+],
+"woman": [
+"I turned the fire up. I never learn.",
+"That was good meat. I want to scream.",
+"Tough as boots. Chew or starve!",
+"Lumps! Where do the lumps come from?",
+"That stew's foul. I want to kick the pot."
+]
+},
+"check/crafting/likely": {
+"man": [
+"Nails. A big hammer. I'm happy.",
+"I hit nails straight. People too.",
+"Pull that rope till it screams.",
+"Wood, wedge, mallet. Now let me whack it.",
+"Get me the saw. I need to tear into something."
+],
+"woman": [
+"That saw's blunt. I'll just saw harder.",
+"Who needs a knife? I bite rope through.",
+"One nail, one hit. That's how I work.",
+"Hand me a mallet. I'm nicer with one.",
+"I saw fast. Mind your knuckles."
+]
+},
+"check/crafting/risky": {
+"man": [
+"I break things. Now I'm mending? Grr.",
+"I hit too hard. Nails just fold.",
+"Damn knots. I'd sooner use my teeth.",
+"If this wood splits, stay away from me.",
+"Measure it? With what? Tell me!"
+],
+"woman": [
+"Little nails make me want to kill.",
+"My knots come loose. Then I get angry.",
+"I've snapped two saws. Here's a third.",
+"I measure by guessing. Then I kick it straight.",
+"If that plank pinches me, I'm snapping it."
+]
+},
+"check/crafting/worked": {
+"man": [
+"I fixed something. Me.",
+"Good nails. I'm keeping the hammer.",
+"Break my work and I'll break you.",
+"I made neat joints. Me. Close your mouth.",
+"I put it together. Usually I smash things."
+],
+"woman": [
+"It's mended. I didn't even swear.",
+"Give me more to nail. I'm not done.",
+"Three whacks of the mallet. Beautiful.",
+"My planks line up. Look at them. Look!",
+"It's mended. I only threw the saw once."
+]
+},
+"check/crafting/failed": {
+"man": [
+"One hit too many. I heard it crack.",
+"Cheap rope! I'll strangle someone with it!",
+"I can't mend. I only break. Happy?",
+"I tied it so tight the rope frayed.",
+"The saw stuck and I yanked. I always yank."
+],
+"woman": [
+"Splinters, and nothing mended. Grr!",
+"Where's that nail? I'll bend it back!",
+"I forced the joint. You can't force it.",
+"I sawed too short. I want to howl.",
+"That peg won't go in. Take my mallet, quick."
+]
+},
+"check/doctor/likely": {
+"man": [
+"Squirm and I'll tie you down. Then stitch.",
+"I've split heads. I can close them.",
+"I sew my own cuts. Nobody else may.",
+"The pulse is where I'd grab a throat.",
+"I know where wounds hurt. I've hit there."
+],
+"woman": [
+"It gets the medicine. Even if I force it.",
+"I'll be quick. Slow stitching hurts worse.",
+"Hate blood? Look away. Don't faint on me.",
+"Fever? I'll fight a fever.",
+"Joints go back in with one yank. Ready?"
+]
+},
+"check/doctor/risky": {
+"man": [
+"My fingers are for punching, not stitching.",
+"I'll hurt it worse. I press too hard.",
+"Which herb stops blood? Think, stupid head!",
+"Blood I like. Stitches make me sweat.",
+"Pus turns my stomach. Blood doesn't."
+],
+"woman": [
+"Needles are too small. I'll lose my temper.",
+"If the fever gets worse, pull me away.",
+"Somebody else feel for the pulse. I can't.",
+"If it kicks while I stitch, I'll kick back.",
+"Too much medicine kills. How much is that?"
+]
+},
+"check/doctor/worked": {
+"man": [
+"Healed. Anyone hurts it again, they get me.",
+"So these hands can do stitches.",
+"Bone's set. That crunch was a good one.",
+"I cleaned the wound gently. Gently! Ask it.",
+"The medicine went down. I didn't even force it."
+],
+"woman": [
+"It'll heal. Why am I shaking?",
+"I closed a wound. I usually open them.",
+"Fever's down. I beat it. Me!",
+"Good medicine. Save some for my cell.",
+"That ointment works. Put some on my knuckles."
+]
+},
+"check/doctor/failed": {
+"man": [
+"I pulled the stitches too hard. Stupid hands!",
+"I tried to heal it. I hurt it.",
+"I wrapped the bandage like I was strangling it.",
+"I poured the medicine too fast. It choked.",
+"My salve stung it and did no good."
+],
+"woman": [
+"Wrong herb. I grabbed without looking.",
+"The needle slipped. I could scream.",
+"Still sick. What did I miss? What?",
+"You can't punch a fever. I wish you could.",
+"I pressed on the wound and made it worse."
+]
+},
+"check/intimidation/likely": {
+"man": [
+"Look at me. No. Look at me.",
+"This is my nice face. Want the other?",
+"Even the thralls sit far from me. Guess why.",
+"Get behind me. You don't want this face.",
+"I'll lean in close till it gives up."
+],
+"woman": [
+"I've got a scream that empties rooms.",
+"I'll show my teeth. That's usually enough.",
+"I've made bigger things than this back off.",
+"Nose to nose. I don't move. It does.",
+"I'll bang on something and roar. Ready?"
+]
+},
+"check/intimidation/risky": {
+"man": [
+"What if it growls louder than me?",
+"If it stares back, I've got nothing.",
+"Don't laugh behind me. I must look mean.",
+"I'll snarl. If it yawns, I'm finished.",
+"I look tired today. Tired isn't scary."
+],
+"woman": [
+"I'll shout. It might just shout back.",
+"I can only scare things that know me.",
+"I'll glare. If I blink, it's over.",
+"I've snarled all day. There's not much left.",
+"I'll snarl. My knees had better not shake."
+]
+},
+"check/intimidation/worked": {
+"man": [
+"Scared it. Good. I needed that.",
+"It's scared. That's why nobody sits by me.",
+"Don't you flinch too. I'm finished.",
+"It's frightened. I can smell it. Enough.",
+"That's the face I wake up with. Scared it."
+],
+"woman": [
+"That scared it. My throat's raw. Good.",
+"I never laid a finger on it. Pity.",
+"It's afraid of me. Everyone is.",
+"I frightened it. I liked that too much.",
+"I snarled, it quit. Now my lip's split."
+]
+},
+"check/intimidation/failed": {
+"man": [
+"Stop grinning. I'm still scary.",
+"That stare clears whole corridors! Useless today!",
+"It treats me like a puppy. A puppy!",
+"Cracked all my knuckles at it. Not one flinch.",
+"Not scared, is it? Then what am I for?"
+],
+"woman": [
+"I sounded angry, not dangerous. Grr.",
+"I'll scare the next one twice as hard.",
+"I snarled my best. It couldn't care less.",
+"Who giggled? You ruined my glare.",
+"I went nose to nose. I backed off. Me."
+]
+},
+"check/leadership/likely": {
+"man": [
+"I shout, you move. Simple.",
+"Orders from a thrall today. Swallow it.",
+"You, watch the rear. You, stop talking.",
+"Nobody charges until I charge.",
+"I'll say it plain. Then you obey."
+],
+"woman": [
+"Close up! I won't drag stragglers.",
+"I hate orders. So mine are short.",
+"Eyes on my hand. It drops, you go.",
+"I point, you run there. Got it?",
+"Anyone who dawdles walks beside me."
+]
+},
+"check/leadership/risky": {
+"man": [
+"My only order is charge. That's bad.",
+"I shout and people leave. Don't leave.",
+"If you don't obey, I'll lose my temper.",
+"Who follows a thrall? Nobody. Try it.",
+"Argue with my orders and I'll lose the thread."
+],
+"woman": [
+"I'll order it wrong. Do it anyway!",
+"I can't command calmly. Is this calm?",
+"You hate me. Follow me anyway.",
+"Too many of you to lead. Grr.",
+"Two orders at once. I'll mix them up."
+]
+},
+"check/leadership/worked": {
+"man": [
+"Good orders. Now I'm a thrall again.",
+"I said go, you went. I like that.",
+"Nobody ran from me. You ran with me.",
+"My orders got us through. I'm sweating.",
+"You lot trusted me in front. I felt that."
+],
+"woman": [
+"I kept you all in line. Remember it.",
+"You heard me! I barely had to scream.",
+"I bossed you about and nobody spat at me.",
+"That was my command. You did it properly.",
+"You did what I said. Even the mouthy ones."
+]
+},
+"check/leadership/failed": {
+"man": [
+"You were supposed to go left! Left!",
+"I yelled too much. You stopped listening.",
+"My orders were rubbish. Say it to my face.",
+"I ran ahead and left my squad. Idiot.",
+"I barked at you. You froze. My fault."
+],
+"woman": [
+"Why did you all wait? I said go!",
+"I scared my own squad. Useless.",
+"Back to taking orders. I'm better at that.",
+"I changed the order halfway. Never do that.",
+"Three orders, and nobody moved! Nobody!"
+]
+},
+"check/lore/likely": {
+"man": [
+"Shut it. I'm remembering a page.",
+"Old battles I know by heart.",
+"I stole one book. I read it to rags.",
+"Old wars. I know who stabbed who.",
+"Show me old letters. I'll chew through them."
+],
+"woman": [
+"One winter, one cell, one history book.",
+"Don't rush me. Old words come slowly.",
+"There's a curse in the stories. I know it.",
+"The chronicles are all murder. I know them well.",
+"I go over old battles at night. Ask me."
+]
+},
+"check/lore/risky": {
+"man": [
+"Long words make me want to hit books.",
+"I tore that page out. I was angry.",
+"Don't correct my reading. I'm warning you.",
+"I know how the old battle ended. Not why.",
+"Old script makes me squint and swear."
+],
+"woman": [
+"The legend's got ten versions. I hate that.",
+"I threw that book at somebody. Never finished it.",
+"My head hurts. Too many dead kings.",
+"If I get the old name wrong, run.",
+"Old letters all look like scratches to me."
+]
+},
+"check/lore/worked": {
+"man": [
+"The book was right. I'll stop kicking books.",
+"I remembered the whole legend. All of it!",
+"Read it right. Who's the stupid brute now?",
+"I got every old line. Growled at some.",
+"Old words. I cracked them like knuckles."
+],
+"woman": [
+"Got the old words out. My tongue hurts.",
+"So reading's good for something.",
+"One old tale did that. No punching.",
+"I want another book. A thick one.",
+"The chronicle said so. I believed it. Ha!"
+]
+},
+"check/lore/failed": {
+"man": [
+"Wrong legend! They all sound the same!",
+"That book lied to me. I'll rip it up.",
+"I read it wrong. Laugh and you'll bleed.",
+"The date! I forgot the stupid date!",
+"I picked the wrong war. There were too many."
+],
+"woman": [
+"I knew this story! Where did it go?",
+"Stupid old books! Why can't they talk plainly?",
+"I only remembered the murders. Not enough.",
+"Somebody read me that tale again. Slowly.",
+"I read too fast and skipped the warning."
+]
+},
+"check/magic/likely": {
+"man": [
+"Get clear. My spell hits hard.",
+"The magic's in my fists. It wants out.",
+"I'm angry enough. The spell will come.",
+"It's a rough sort of magic. Suits me.",
+"My palms are hot. The spell's close."
+],
+"woman": [
+"My spell's growling. So am I.",
+"One word, and this magic jumps.",
+"My skin prickles. That means magic.",
+"I don't wave my arms about. I cast.",
+"Keep quiet. I hate starting a spell twice."
+]
+},
+"check/magic/risky": {
+"man": [
+"This spell's fought me every time.",
+"I can't cast calm. I'm never calm.",
+"Magic hates being grabbed. I always grab.",
+"Drag me clear if the spell throws me.",
+"Magic makes my nose bleed. Ignore it."
+],
+"woman": [
+"It burns my tongue, this spell. Grr.",
+"I don't trust magic. I can't punch it.",
+"Keep away from me. This spell could hit you.",
+"I start the chant and forget to breathe.",
+"If the magic takes me, slap me. Properly."
+]
+},
+"check/magic/worked": {
+"man": [
+"That spell hit like a kick! Again!",
+"The magic listened. It knows who's boss.",
+"My fists are still humming. Good spell.",
+"I cast it. Me. Stop staring.",
+"My magic went for it like a dog."
+],
+"woman": [
+"It held! That spell never holds for me!",
+"I cast it clean. Now I want meat.",
+"That was my magic. Mind your manners.",
+"All my anger went into that spell. Quiet now.",
+"I yelled the spell and the spell obeyed."
+]
+},
+"check/magic/failed": {
+"man": [
+"The spell kicked me! Me!",
+"I bellowed the magic word. Wrong word.",
+"Not one spark. I'll kill that spell.",
+"Magic's for cowards anyway! Grr!",
+"The magic ran off. Come back here!"
+],
+"woman": [
+"I hurried the chant. I always hurry.",
+"My tongue tripped on the chant. Useless tongue.",
+"The magic's stuck in my arm. It stings.",
+"I pushed the magic and it pushed back.",
+"I lost the chant halfway. I was furious."
+]
+},
+"check/melee/likely": {
+"man": [
+"I hit until it stops. Then once more.",
+"I'll start with my forehead.",
+"Someone count. I lose track of my punches.",
+"Fighting's the bit I understand. Move.",
+"Hands off my shoulder. I'm about to swing."
+],
+"woman": [
+"I go for the weak spot. Hard.",
+"They said fight fair. I never did.",
+"Let go of my arm. I'm hitting it!",
+"I'll get in close. Then it's all elbows.",
+"Step back. My elbows don't know friends."
+]
+},
+"check/melee/risky": {
+"man": [
+"It's going to hurt me. Good. Come on!",
+"It may be harder than my fists. Grr.",
+"My swing's wild today. Keep your heads down.",
+"It'll knock me flat. I'll get up meaner.",
+"One more knock on the head. I've lost count."
+],
+"woman": [
+"I can't win this. I'm hitting it anyway.",
+"I've lost uglier fights. Come on!",
+"I get tired fast. Then my punches die.",
+"If I don't get up, hit it for me.",
+"It'll get me down. Then I'll scratch."
+]
+},
+"check/melee/worked": {
+"man": [
+"That was a good, hard hit. Ahh.",
+"Down. Stay down. I said stay!",
+"I hit it, it quit. My chest's thumping.",
+"I won. I'm still angry. Why?",
+"Beat it. Anyone else? No? Fine."
+],
+"woman": [
+"I hit it once. Once was plenty.",
+"Flattened it. Ugh, my hand. Worth it.",
+"I've been wanting that win since this morning.",
+"Did you hear that last hit? That finished it.",
+"I won! Who bet against me? Come here!"
+]
+},
+"check/melee/failed": {
+"man": [
+"It knocked the growl out of me.",
+"My punches bounced off. They never bounce.",
+"I got in too close. No room to swing.",
+"I was so sure I'd flatten it. Grr.",
+"I lost. Touch me and I'll swing again."
+],
+"woman": [
+"I hit where it's hardest. Stupid, stupid!",
+"I left my ribs open. Always my ribs.",
+"I punched too soon. I always punch too soon.",
+"I went for it with my eyes shut. Idiot.",
+"Lost the fight. Leave me alone till dark."
+]
+},
+"check/mining/likely": {
+"man": [
+"Stone can take a beating. I like stone.",
+"Show me the crack. The pick goes there.",
+"Rock doesn't whine when you hit it. Good.",
+"Get me the heavy pick. Heavier.",
+"Smashing stones is how I sleep at night."
+],
+"woman": [
+"I tap the rock, I listen, I smash.",
+"Forget the shovel. I want the pick.",
+"Rock dust in my mouth again. Good.",
+"They put me in a quarry once. I liked it.",
+"I'll set a wedge, then thump it."
+]
+},
+"check/mining/risky": {
+"man": [
+"Picks bounce. It'll get me in the face.",
+"Rock doesn't bleed. How do I know it's hurt?",
+"Prop up the earth? With what? My head?",
+"Dust makes me cough, then the pick slips.",
+"I'll put the pick through my own boot."
+],
+"woman": [
+"I always blunt the pick. Always.",
+"My shovel arm's dead already.",
+"Pick, shovel, bar? Which one? Grr!",
+"Stone chips go for your eyes. I forget that.",
+"The rock might be rotten inside. I can't tell."
+]
+},
+"check/mining/worked": {
+"man": [
+"I beat a rock. Remember that tonight.",
+"I swung till the stone stopped arguing.",
+"Good pick. I could kiss it. Don't watch.",
+"Cracked the rock. Now I feel almost nice.",
+"Look at that gravel. I made that."
+],
+"woman": [
+"The pick went in deep. Ohh, that's good.",
+"Done digging. Nobody hand me a shovel.",
+"The rock quit. I knew I'd outlast it.",
+"Grit in my eyes, and I won.",
+"One crack, and down it came. Ha!"
+]
+},
+"check/mining/failed": {
+"man": [
+"The pick's stuck. Don't anybody help me!",
+"It caved in. Who stamped? Who?",
+"I'll headbutt that rock next time.",
+"That rock's tougher than my head. I checked.",
+"All those swings, and the rock just sat there."
+],
+"woman": [
+"That stone spat chips at me! It won't crack!",
+"Take this useless shovel or I'll throw it.",
+"The shovel bent. I leaned too furiously.",
+"My hands are all blisters. The rock's fine.",
+"It caved in. I'm spitting mud."
+]
+},
+"check/nature/likely": {
+"man": [
+"I chew bark when I'm in a rage. Helps.",
+"Grab the root low. Then rip.",
+"I know roots. I've had to eat them.",
+"I'll mash the leaves. I'm good at mashing.",
+"Strip the bark. What's under it is useful."
+],
+"woman": [
+"I pull roots like I pull hair.",
+"Good mushrooms come after rain. I know where.",
+"I chew roots to test them. Pass me some.",
+"I dig roots with my fingers. No spade.",
+"I tear the leaves small. Keeps my hands busy."
+]
+},
+"check/nature/risky": {
+"man": [
+"Every leaf looks like the other leaf. Grr.",
+"I rip plants up. I never learned names.",
+"If this root chokes me, hit my back.",
+"Plants don't flinch. I can't read them.",
+"If this leaf stings me, I'm eating it."
+],
+"woman": [
+"Poison or mint? Somebody else smell it.",
+"I've slept on moss. I've never used it.",
+"Is this the bitter bark or the deadly one?",
+"I had a plant once. It died of me.",
+"Don't lick your fingers. I can't name that plant."
+]
+},
+"check/nature/worked": {
+"man": [
+"It was the root. I said so. Didn't I?",
+"Good plant. Nobody step on it.",
+"Ha! Nettles are on my side!",
+"Thistles! Spiky little brutes! They did it!",
+"So roots are good for more than throwing."
+],
+"woman": [
+"My hands smell green. It's done.",
+"Bitter root. Nasty. Just what we needed.",
+"Nettle juice. Vicious stuff. It worked.",
+"I found the root with my nose. Ha!",
+"I squeezed that root dry. It did the trick."
+]
+},
+"check/nature/failed": {
+"man": [
+"That root was rotten. I'll stamp on it.",
+"That plant lied. It smelled so strong.",
+"I yanked the stem and left the root.",
+"Wrong moss. I could eat it out of spite.",
+"I dug up a thistle. I didn't want thistle."
+],
+"woman": [
+"I grabbed any old leaf. It failed. Grr.",
+"Not mint. Definitely not mint. Get water!",
+"I pulled too rough. The root tore.",
+"Spit that berry out! It's no good!",
+"I spat on the leaf. You're meant to boil it."
+]
+},
+"check/negotiation/likely": {
+"man": [
+"Here's my offer. You get one.",
+"I'll talk price. You hold my arms.",
+"It wants something. I'll get the price out.",
+"No smiling. Smiling costs us coin.",
+"I haggle nose to nose."
+],
+"woman": [
+"Half. I say half, and I wait.",
+"Nobody say a number. That's my job.",
+"I learned haggling in a market. We used elbows.",
+"I'll name the price and crack my neck.",
+"It'll try to cheat me. I'd enjoy that."
+]
+},
+"check/negotiation/risky": {
+"man": [
+"Say please for a deal? My jaw won't.",
+"If it laughs at my offer, hold me.",
+"What's it worth? I don't know! You tell me!",
+"Three words into a bargain, I start growling.",
+"I can't take maybe. Deal or no deal!"
+],
+"woman": [
+"I might call it names. That kills deals.",
+"What do we even offer? Quick, tell me!",
+"Fair terms, calm voice. I'll never manage both.",
+"Don't let me near the price. I'll lunge.",
+"If it wants more coin, I'll see red."
+]
+},
+"check/negotiation/worked": {
+"man": [
+"We've got a deal. Nobody bled. Strange.",
+"Deal's done. Move, or I'll spoil it.",
+"I named a price and got it. Ha!",
+"I said please. It got us the deal.",
+"I bargained. I kept both hands down."
+],
+"woman": [
+"It's a deal. I gave my word. Keep it.",
+"It met my price. I hadn't even snarled.",
+"Bargain's made. I spit on my palm for those.",
+"I kept my temper. That saved us coin.",
+"Got our price. I chewed my cheek throughout."
+]
+},
+"check/negotiation/failed": {
+"man": [
+"It said no. No! To my best price!",
+"I growled in the middle of the offer. Idiot.",
+"No deal. Hold me back. Quick!",
+"Talk, talk, talk, and no bargain!",
+"I called it greedy. It stopped bargaining."
+],
+"woman": [
+"I slammed my hand down. Deal's off.",
+"Fair price, and it spits on it!",
+"I offered too late. I was busy glaring.",
+"Next time somebody polite does the bargaining.",
+"It wanted a sorry with the deal. Never."
+]
+},
+"check/ranged/likely": {
+"man": [
+"From here? Easy. It won't hear it coming.",
+"Walk in front of me and you're the target.",
+"I'd rather be close. But I don't miss.",
+"I throw things when I'm cross. Lots of practice.",
+"Clear the way. My throw won't stop for you."
+],
+"woman": [
+"Let me aim. Stop breathing on me.",
+"I knocked crows down for my supper.",
+"Far off is fine. I can still hurt it.",
+"I could shoot a cup off your head.",
+"I lick my thumb, I squint, I loose."
+]
+},
+"check/ranged/risky": {
+"man": [
+"It's too far. I want to run at it.",
+"Duck. I mean it. I can't aim.",
+"Aiming's slow. I never could do slow.",
+"I'll miss. Then I'm charging in.",
+"I throw too hard. It'll sail over."
+],
+"woman": [
+"Wind ruins my aim. I'd punch it.",
+"I blink when I shoot. Can't stop it.",
+"Grr. My eye's watering. Where's the mark?",
+"It's a tiny mark and I'm in a temper.",
+"I grip too tight. It'll drop short."
+]
+},
+"check/ranged/worked": {
+"man": [
+"That's how far my temper reaches. Ha!",
+"Didn't miss. Stop looking so surprised.",
+"Good throw. Now nobody's out of my reach.",
+"Felt it leave my hand. Knew it'd hit.",
+"Bang. Far off and still my hit."
+],
+"woman": [
+"A clean hit, and no blood on me.",
+"That's what you get for being far off.",
+"My shoulder's sore. My aim isn't.",
+"One shot. I'm nearly in a good mood.",
+"Got it from here. Didn't have to run."
+]
+},
+"check/ranged/failed": {
+"man": [
+"Missed! Let me throw something bigger!",
+"Who nudged me? That was a good shot!",
+"Missed. I'm going over there to hit it.",
+"Why did I aim? I should've just charged.",
+"I looked at you lot and missed. Shut up."
+],
+"woman": [
+"Missed by a hair. I'll chew my own arm.",
+"The wind stole that! Thieving wind!",
+"I squeezed too tight. It flew crooked.",
+"Missed. Fetch it back. I'm not done.",
+"I took my eye off it. Half a blink!"
+]
+},
+"check/roguery/likely": {
+"man": [
+"Me, sneaky. Laugh now, then shut up.",
+"I've spent years listening to locks.",
+"I go in low. Nobody hears me.",
+"I know where floors creak. Follow my feet.",
+"I'll be sly. You lot look gormless."
+],
+"woman": [
+"I'll lie to its face. I won't blink.",
+"I've crept up on worse than this.",
+"Hush! One creak and I'll throttle you.",
+"Bent wire. That's all I need.",
+"I'll bump into it. My hand does the rest."
+]
+},
+"check/roguery/risky": {
+"man": [
+"Me, lie? My face will tell on me.",
+"I'm a brawler, not a pickpocket. It'll feel me.",
+"Which lie are we telling? I'll botch it.",
+"I trip when I tiptoe. Then I swear.",
+"I can't cheat without grinning. I look horrible."
+],
+"woman": [
+"I breathe too loud. I can't sneak.",
+"Say the lie again. I keep losing it.",
+"When I cheat, I sweat. It'll smell it.",
+"I slam things. Even when I'm sneaking.",
+"My lies come out too loud."
+]
+},
+"check/roguery/worked": {
+"man": [
+"Picked it clean. Didn't even kick it.",
+"It fell for my lie? From me?",
+"I sneaked. My neck's dripping. It's done.",
+"Slipped by. I chewed my sleeve to keep quiet.",
+"That was sly work. I didn't thump anything."
+],
+"woman": [
+"Not a sound. I chewed my lip bloody.",
+"That click? Softest thing I've ever done.",
+"I smiled at it. That was the trick.",
+"Nobody heard me creep. My heart's banging, though.",
+"I tiptoed. My legs are cramping. It worked."
+]
+},
+"check/roguery/failed": {
+"man": [
+"I forgot the lie! I just growled!",
+"Sneaking's for rats. I'm done with it.",
+"I sneezed. Crept all that way and sneezed.",
+"My lie fell apart. I can't make up names.",
+"My lie was bad. I said it like a threat."
+],
+"woman": [
+"I cursed out loud. So much for sneaking.",
+"Clumsy, clumsy fingers! I'll slap them!",
+"I picked at it till it jammed. Grr.",
+"I smiled to fool it. My smile frightens people.",
+"My trick needed a light touch. I shoved."
+]
+},
+"check/smithing/likely": {
+"man": [
+"Hammer and iron. That's a good noise.",
+"I bend iron. Mind your heads.",
+"Hit the iron hot. Then hit it again.",
+"Hot metal hisses. I like that about it.",
+"Let me at an anvil. It can take me."
+],
+"woman": [
+"File. The rough one. Hurry up.",
+"I've got burns from better metal than this.",
+"Two blows on a rivet. Watch your eyes.",
+"Leave the hammering to me. I need it.",
+"Metal screams when you file it. I don't mind."
+]
+},
+"check/smithing/risky": {
+"man": [
+"I bend iron too far. Every time.",
+"Filing takes ages. I'll lose my head.",
+"I'll miss the iron and hit my thumb.",
+"Hammer lightly? How lightly? Show me!",
+"Bad rivets. One pop and I'll lose an eye."
+],
+"woman": [
+"Cold iron laughs at me. I can feel it.",
+"Hot metal and my temper. Keep clear.",
+"The file's going to slip. I'll bleed on it.",
+"The last rivet I hit flew at somebody.",
+"Forges spit at me. We don't get on."
+]
+},
+"check/smithing/worked": {
+"man": [
+"Bent it! Look at that! Bent iron!",
+"Ha! I won an argument with iron.",
+"Good metal. It took every blow.",
+"Metal's done. My arm wants more hammering.",
+"Tell the smith a thrall did that."
+],
+"woman": [
+"I filed it slow. Me, slow! It's good.",
+"That's good ironwork. I'm proud. So what?",
+"Rivet's tight. Try it. I dare you.",
+"The hammer did what I said. For once.",
+"I smell of hot iron. Job's done."
+]
+},
+"check/smithing/failed": {
+"man": [
+"Cheap iron! Who forged this muck?",
+"I bent the metal backwards. Backwards!",
+"The hammer bounced into my shin. Useless.",
+"Iron won't budge. Let me kick it.",
+"The smith will laugh. Then I'll hit the smith."
+],
+"woman": [
+"That rivet spat out at me! It spat!",
+"Take the tongs. Take them! I'm useless.",
+"Dented, scratched, and still not bent. Grr.",
+"The tongs pinched me and I dropped it.",
+"Weak metal! I only hit it nine times!"
+]
+},
+"check/spirit/likely": {
+"man": [
+"Quiet. I'm talking to the gods, not you.",
+"Even gods listen when I growl.",
+"I pray like I knock. Loud.",
+"The war gods know my voice.",
+"My knees hit the ground. Then the spirits come."
+],
+"woman": [
+"Spirits! Get over here! Now!",
+"I bleed a drop, I pray. That's the way.",
+"Amen comes last. Don't you dare rush me.",
+"Praying calms me. Leave me to it.",
+"Cough during my prayer and you'll need one."
+]
+},
+"check/spirit/risky": {
+"man": [
+"Pray with me. I need more voices.",
+"What do spirits want? Blood? I've got blood.",
+"I don't beg. Is praying begging?",
+"If the gods spit on me, keep quiet.",
+"I'll pray. If thunder comes, get clear of me."
+],
+"woman": [
+"The spirits might come for me instead.",
+"Nobody up there likes me. I'll still pray.",
+"Please. There. Is that a prayer? Is it?",
+"Do spirits hit back? I need to know.",
+"I'll get the god's name wrong. Then what?"
+]
+},
+"check/spirit/worked": {
+"man": [
+"I prayed and something answered. My neck's cold.",
+"The gods kept their side. I'll keep mine.",
+"Something warm went through me. Was that holy?",
+"The spirits came. They don't mind me. Huh.",
+"My prayer worked. No growling till supper."
+],
+"woman": [
+"The spirits came. Insult them and I'll hit you.",
+"One prayer, and all my rage went quiet.",
+"I asked nicely. The gods like that, then.",
+"A god listened to me. Watch your manners.",
+"The spirits touched my shoulder. I let them."
+]
+},
+"check/spirit/failed": {
+"man": [
+"Answer me, you cowards! I prayed!",
+"Fine. No more candles for any god.",
+"Spirits don't come near me either.",
+"The gods turned their backs on me. Fine.",
+"I prayed through my teeth. They could tell."
+],
+"woman": [
+"I'll fight the god who ignored that.",
+"You pray next time. They don't want me.",
+"I demanded. You're meant to ask the gods.",
+"The spirits left when I knelt. I felt it.",
+"No answer. I want to throw the candles."
+]
+},
+"check/survival/likely": {
+"man": [
+"I've eaten rats in the rain. This is nothing.",
+"Get me snare wire and a bit of quiet.",
+"Step on any tracks and I'll trip you.",
+"Out here I don't need a roof. Or you.",
+"I can skin, gut and find north. Relax."
+],
+"woman": [
+"I sleep best outdoors, one eye open.",
+"Snare knots pull tight. That's why I like them.",
+"Keep downwind. I learned that hungry.",
+"I can live a week on bark and spite.",
+"My snares would hold a bull."
+]
+},
+"check/survival/risky": {
+"man": [
+"I always stamp the tracks flat. Grr.",
+"I don't wait well. Snares need waiting.",
+"I can't tell good water from bad.",
+"I stamp on twigs. I scare off supper.",
+"I'll set the snare and step in it."
+],
+"woman": [
+"Wet wood. It'll smoke and I'll scream.",
+"I nearly starved in the wild once. I remember.",
+"My snare knots slip. Somebody check them.",
+"Tracks or mud? I can never tell.",
+"The weather's turning on us. I'd bet blood."
+]
+},
+"check/survival/worked": {
+"man": [
+"Living rough taught me that. See? It paid.",
+"The wild and me get on. People, no.",
+"My knuckles ache when rain's coming. I was right.",
+"I kept low and kept downwind. It worked.",
+"The snare worked. I tied it with my teeth."
+],
+"woman": [
+"Good knot. It'd hold me, and I kick.",
+"I'd do fine out here alone. You saw.",
+"My snare snapped shut. What a sound!",
+"A flame, out of damp rubbish! Me!",
+"The cold never beat me. It didn't today."
+]
+},
+"check/survival/failed": {
+"man": [
+"Empty snare. My belly's going to roar.",
+"This flint's a dud! I'll eat it!",
+"My kindling's wet. Who packed it? Who?",
+"I got us turned around. Hit me. Go on.",
+"I got hungry and sprang my own snare."
+],
+"woman": [
+"Smoke, smoke, and not one flame!",
+"I read the sky badly. Don't remind me.",
+"I trampled the tracks in a temper.",
+"I threw the flint. Now I can't find it.",
+"I swore that was north. I swore loudly."
+]
+},
+"check/tailoring/likely": {
+"man": [
+"I sew. Anyone got something to say?",
+"Leather fights back. I like sewing leather.",
+"A needle's only a small knife. I'm ready.",
+"Hands off my thread. I counted it.",
+"I patch my blanket in the cell. Neatly."
+],
+"woman": [
+"Sharp shears. Mmm. Hand them over.",
+"Pull the cloth tight. Tighter. Don't whimper.",
+"Sewing keeps my hands off people.",
+"I stab, I pull, I knot. Simple.",
+"Lose my needle and you'll find it. Barefoot."
+]
+},
+"check/tailoring/risky": {
+"man": [
+"I tear cloth. I don't mend it.",
+"This thread's going to snap. So will I.",
+"I swear at needles. They stab me for it.",
+"I pull thread like a rope. It'll tear.",
+"Needles bend on me. I push too mean."
+],
+"woman": [
+"They tried teaching me sewing. I threw the needle.",
+"Where do I cut? Here? Speak, I'm cutting!",
+"My seams look like scars.",
+"One snag in the cloth and I'll rip it all.",
+"Nobody talk. I lose count of stitches and rage."
+]
+},
+"check/tailoring/worked": {
+"man": [
+"I sewed that. Pull it. Harder.",
+"It's sewn. Not one hole in my thumb. Ha!",
+"That seam will outlive all of us.",
+"Neat stitches. Tell anyone and you'll limp.",
+"Every stitch is tight. I was furious."
+],
+"woman": [
+"Sewn up. I only swore twice.",
+"I cut it straight. Look. Straight!",
+"Huh. I sewed something and I like it.",
+"No gaps in that seam. I stabbed it properly.",
+"I didn't tear the cloth once. Not once!"
+]
+},
+"check/tailoring/failed": {
+"man": [
+"Ripped it! Grr! I had one seam left!",
+"I bent the needle. In my own palm.",
+"Cheap thread! I could spit stronger thread!",
+"The shears slipped. I want to stab something.",
+"Bad seam. I want to tear it all out."
+],
+"woman": [
+"The seam burst. Stop looking at me.",
+"Tangled! I'll burn this thread!",
+"I stabbed at the cloth. You don't stab.",
+"Bad stitches. Somebody gentle should sew.",
+"I chopped through the good cloth. Scissors down."
+]
 }
 },
 "own": {

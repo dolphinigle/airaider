@@ -4218,6 +4218,1350 @@
 "I had that dream again. This time I got there quickly enough.",
 "Amazing! Just amazing! Oh, I was thinking about our leader."
 ]
+},
+"check/alchemy/likely": {
+"man": [
+"I've shaken the bottle. Now watch, this is my hero bit!",
+"Which hand would you pour with? I'll use that one.",
+"This powder's fresh, I checked. You always say check!",
+"Somebody remember this mixture. I want it told properly later!",
+"Right smell, right fizz. I feel brave already!"
+],
+"woman": [
+"You'd be calm about the fumes, so I'm calm. Look!",
+"Can I shout your battle cry when I pour it?",
+"Cork out, chin up. That's how you'd do it!",
+"I grind powders every night, so I'll be ready like you.",
+"It's warming up nicely. Oh, I hope you're watching!"
+]
+},
+"check/alchemy/risky": {
+"man": [
+"I've mixed this wrong before. You'd still try, wouldn't you?",
+"It smells sharp already. What would you do? Tell me, quick!",
+"If it blows up, say I stood my ground.",
+"My pouring hand's shaking. Does yours ever shake?",
+"I'm not sure of either bottle. I'm being brave, honestly!"
+],
+"woman": [
+"I've read the label five times and I'm still scared.",
+"You'd know if this powder's gone off. I don't!",
+"Don't look away, please. I pour better when you're watching.",
+"I want to be fearless, but this mixture really frightens me.",
+"I don't know this powder. I'd hate to singe my favourite person!"
+]
+},
+"check/alchemy/worked": {
+"man": [
+"It mixed! I was picturing you the whole time I poured!",
+"Did my potion look heroic? It felt heroic!",
+"That fizz! I'm telling everyone at the fort about that fizz!",
+"I'm keeping the cork from that one. Forever!",
+"Perfect mixture! Would you shake my hand, while it's still tingling?"
+],
+"woman": [
+"Potion worked! Is this how you feel after every fight?",
+"I poured and I didn't flinch! You never flinch either!",
+"Right dose! Put that in the story about us, please!",
+"I smell of potion and I've never been prouder!",
+"Tell me I poured that well. It'd mean everything from you."
+]
+},
+"check/alchemy/failed": {
+"man": [
+"Wrong powder. You'd have checked the label, I know you would.",
+"It went sour on me. Please don't stop believing in me!",
+"Can we leave this potion out of the story?",
+"Did you ever get a mixture wrong? Even once?",
+"It's curdled. I do wish you'd looked away for that one."
+],
+"woman": [
+"Too many drops! I got excited, I was being you!",
+"That mixture was useless. I wanted you to be proud.",
+"Ugh, the smell! Heroes never smell like this in the songs.",
+"I'll practise measuring tonight until I'm as careful as you.",
+"My potion fizzled out. And you were rooting for me, too!"
+]
+},
+"check/animal-handling/likely": {
+"man": [
+"Easy now. I'm doing your walk, the slow, sure one.",
+"Shh, friend. Has anybody told you about our leader?",
+"Ears first, then eyes. I can read it, watch me!",
+"You're so good with frightened things. I've been copying how.",
+"I go slowly with animals now. You showed me slow isn't timid!"
+],
+"woman": [
+"Hello, lovely. You've met the best company there is!",
+"Palm flat, fingers together. I want to do this like you.",
+"I'll whisper your name to it. That always calms me.",
+"Don't stare at it, everyone. Stare at me, I'm being gentle!",
+"I looked after ponies once. Let me make you proud!"
+]
+},
+"check/animal-handling/risky": {
+"man": [
+"Should I look it in the eye? You would. Oh dear.",
+"It can smell I'm scared, can't it? You never are.",
+"If it bolts, I'll chase it. You'd chase it!",
+"Nice and slow... I'm too excitable for animals, really.",
+"It might go for me. Would you still hold your hand out?"
+],
+"woman": [
+"It wants you, not me. Anyone would!",
+"My whistle usually scares them. I'm still going to whistle.",
+"Stay, please stay. My hero's watching and I'm so nervous.",
+"I got nipped last time, being bold like you. Slowly, then.",
+"It's not sure of me. You'd have it eating from your hand!"
+]
+},
+"check/animal-handling/worked": {
+"man": [
+"It trusts me! Me! The way we all trust you!",
+"It let me close! Did you see how calm I was?",
+"Can I be the one who tells the fort I calmed it?",
+"It's calm! I knelt down low, because you're never too proud to.",
+"Look, it's not afraid of me! You must get this all the time!"
+],
+"woman": [
+"It's gone quiet for me! I want to hug everybody!",
+"You taught me patience, and look, it isn't scared any more!",
+"No shouting, no fighting, and it settled! That's so you!",
+"I want a statue of this. Me, being gentle with it!",
+"I was gentle and brave at once! I've wanted that for years."
+]
+},
+"check/animal-handling/failed": {
+"man": [
+"It hates me. I bet it would've loved you.",
+"I put my hand out too boldly. That only works for you.",
+"Sorry, friend. I was showing off for somebody.",
+"How do you get them to trust you? I can't.",
+"I moved too fast. Animals like your pace, not mine."
+],
+"woman": [
+"I scared it. I never wanted to be that sort of hero.",
+"Poor thing, I talked too much. I always talk too much!",
+"You'd have waited for its ears to settle. I didn't wait.",
+"Please don't tell the fort it wouldn't let me near.",
+"I went to stroke it like an old friend. You always ask."
+]
+},
+"check/artistry/likely": {
+"man": [
+"I wrote a song about you. It's getting sung right now!",
+"There are nine verses, and you win in all of them!",
+"Clap along if you know it! It's about our leader!",
+"I've written a play about you. This is the best bit!",
+"Ready for my grand entrance? I borrowed it from you!"
+],
+"woman": [
+"This is the ballad that made me want to be brave.",
+"Can I dance your last fight? I know every step!",
+"I've practised your song every night. It's ready for an audience!",
+"Listen for the chorus. It's your name, over and over!",
+"My voice is warm and I'm thinking of you. Here goes!"
+]
+},
+"check/artistry/risky": {
+"man": [
+"I've only got one song, and it's about you. Sorry!",
+"Does it even like hero songs? I'm about to find out.",
+"I sing too fast when it's about you. Slow me down!",
+"I never found a rhyme for your name. I might panic.",
+"You could face an audience. I can't feel my knees."
+],
+"woman": [
+"I dance like you fight, only I fall over more.",
+"What if I sing your story badly? I couldn't bear that.",
+"Please hum with me. I'm braver when you're in it.",
+"The high note's at your big victory. I never reach it.",
+"I'll have to act brave. It's the only part I've learned."
+]
+},
+"check/artistry/worked": {
+"man": [
+"Can I sing it again? There's so much more of you!",
+"They should sing that in every tavern! Your verse won it!",
+"My voice held right through your big fight! I'm shaking!",
+"What a performance! I bowed twice, once for you!",
+"My ballad did it! I'm adding ten more verses about you!"
+],
+"woman": [
+"Your story did that. I only sang it.",
+"I bowed the way you would. Was the bow all right?",
+"It needs a new verse now, about how well I sang!",
+"I danced and it worked! You make me so bold!",
+"That dance was all your best moves, and it went down beautifully!"
+]
+},
+"check/artistry/failed": {
+"man": [
+"I rushed your best verse. I'm so sorry, you deserved better.",
+"It didn't care for your ballad. How could it not?",
+"I got your voice all wrong. I practise it every day!",
+"Should I have sung the longer one? It's got more you.",
+"My acting was dreadful. You deserve somebody better to play you."
+],
+"woman": [
+"I squeaked. Right where you're at your bravest, I squeaked.",
+"My dance was meant to be you. It looked like falling.",
+"Nobody blame the ballad. The ballad's wonderful. It was my singing.",
+"I missed a step, then all the steps. You're so light-footed!",
+"I overacted. You'd say less and mean it more."
+]
+},
+"check/athletics/likely": {
+"man": [
+"I run round the fort every morning, so I'll be like you.",
+"Count me in! Say it like you do before a charge!",
+"I want to be as strong as you. Today I might be!",
+"I've been carrying sacks upstairs, hoping you'd notice! Look now!",
+"Stretch, stretch, bounce. I do all your warm-ups now!"
+],
+"woman": [
+"Do I jump off the left foot, like you? Left. Good.",
+"Everyone used to outrun me. Then I started training like you!",
+"Look at my grip! I copied it from you.",
+"I've got the legs for this. Tell me to go!",
+"Deep breath, big run-up. I've dreamed about doing this!"
+]
+},
+"check/athletics/risky": {
+"man": [
+"It's a lot for my arms. You'd still try, so I'll try.",
+"Is my run-up long enough? You'd just leap. I'll just leap.",
+"If I fall on my face, can I still follow you?",
+"Say something heroic, quick, before my legs lose their nerve!",
+"My knees are knocking. Pretend I'm as sturdy as you!"
+],
+"woman": [
+"I can feel my arms wobbling. Do yours ever wobble?",
+"You make climbing look easy. I don't think it's easy.",
+"I never won a race. You'd run anyway, so I will.",
+"I'll probably slip. I'll get up again, like you do.",
+"I can't jump as far as you. I measured your jump. With string."
+]
+},
+"check/athletics/worked": {
+"man": [
+"Did I look like you? My back feels like you!",
+"I grunted just like you do! And it worked!",
+"Give me something else to lift! I could be a legend!",
+"I heaved and I managed it! Can I train beside you now?",
+"My muscles came through! I'm naming them both after you!"
+],
+"woman": [
+"My legs did that! My own legs! Are you proud?",
+"I didn't let go! I kept thinking, you wouldn't let go.",
+"You never once called me feeble. See what I can do?",
+"I'll be stiff tomorrow, and I'll tell everybody exactly why!",
+"Arms, legs, balance, it all came together! You're such a good influence!"
+]
+},
+"check/athletics/failed": {
+"man": [
+"I gave it everything. How do you have more than everything?",
+"My foot slipped. I was trying to do your big leap.",
+"My arms gave out. Did I at least look heroic?",
+"I'll get up earlier and train harder. I'll catch you up!",
+"Too weak. I hate that you had to see it."
+],
+"woman": [
+"I ran out of puff. You never run out of puff!",
+"I landed all wrong. Will you show me how you land?",
+"My grip's nothing like yours. I've been squeezing stones for weeks!",
+"I told my legs to be yours. They wouldn't.",
+"I didn't jump far enough. I'd even shouted your battle cry!"
+]
+},
+"check/cooking/likely": {
+"man": [
+"I season everything the way you like it. It can't fail!",
+"It'll be a supper fit for you when I'm done!",
+"Smell that? That's how a victory feast starts!",
+"Where's my spoon? I carry it like you carry a weapon!",
+"Do you salt before or after? I want to do yours."
+],
+"woman": [
+"Lid on, and a story while it simmers. One of yours!",
+"I cook best when it's for somebody I admire.",
+"I'll stir it slowly and think of your great victories.",
+"More pepper! You'd be bold with it, so I'm being bold.",
+"I chop fast now! I timed myself against you and your blade!"
+]
+},
+"check/cooking/risky": {
+"man": [
+"I can't serve you something burnt. Oh, I might, though.",
+"Is it meant to smell like that? I want to be braver.",
+"You're not fussy, are you? Heroes aren't fussy about supper?",
+"I've never got this sauce right. I'll try, for you.",
+"If it's horrid, I'll eat it all. You'd do that for us."
+],
+"woman": [
+"I talk about you and things burn. Somebody watch the pan!",
+"You face whole armies, and I'm scared of a hot pan.",
+"Too much salt, or too little? I wish I had your nerve.",
+"I know one recipe, and this isn't it. Courage!",
+"It might stick to the pot. I so hoped to serve you proudly!"
+]
+},
+"check/cooking/worked": {
+"man": [
+"It's delicious! Will you tell people I cooked for you?",
+"I'm naming this dish after you! Can I?",
+"Not burnt! I kept my nerve, like you, right to the end!",
+"I got the salt right, and I feel ten feet tall!",
+"That's a proper supper! You must be starving, after all that greatness!"
+],
+"woman": [
+"Do you like it? Say you like it. Then I'll eat.",
+"Perfect! I'll cook it after every one of your victories!",
+"It boiled and I didn't panic! You've rubbed off on me!",
+"So tender! I could cry. Did you see me cook that?",
+"It smells wonderful! Come and stand by my pot, champion!"
+]
+},
+"check/cooking/failed": {
+"man": [
+"Burnt! I started on one of your fights and forgot it.",
+"I put too much salt in. I wanted it to be grand.",
+"It's burnt black. You have my bread, I'll go without.",
+"I boiled it to mush. You deserve a feast, not mush!",
+"Far too much pepper. I got bold. You make me bold."
+],
+"woman": [
+"It's ruined, and I'd already imagined you asking for more.",
+"Raw! I wanted you to have it hot, so I rushed.",
+"I cooked it like you fight. That was far too fast.",
+"Will the cook teach me? I can't have you going hungry!",
+"Sorry about the burnt smell. I did so want to impress you."
+]
+},
+"check/crafting/likely": {
+"man": [
+"I tie all my knots like yours now. They never slip!",
+"I built a little wooden you once. This is easier!",
+"Measure, then strike. You never swing without looking either!",
+"Will you sign it when I've nailed it? Please?",
+"Saw, rope, pegs. I lay them out like your battle plans!"
+],
+"woman": [
+"Good rope, good knots, and you to impress. I'm ready!",
+"I'll saw slowly. You said never hurry, and I remember everything!",
+"Where are my nails? I'm going to do you so proud!",
+"I whittled a copy of your weapon. I can manage this!",
+"Am I standing right to hammer? You've got such a good stance."
+]
+},
+"check/crafting/risky": {
+"man": [
+"My pegs never fit. Would you give up? No. Right.",
+"Am I holding this hammer wrong? Don't laugh, hero.",
+"This rope looks tired. I'm trusting it, because you would.",
+"If my nails don't hold, I'll start over. You never give up!",
+"The wood could split. You look so sure of me. Oh dear."
+],
+"woman": [
+"I may saw through the wrong bit. Please keep believing!",
+"Nobody ever showed me how to join wood. Would you, someday?",
+"I'm frightened of letting you down with these nails.",
+"My knots come undone. I'd never let you climb on one.",
+"You'd say have a go. So, hammer, we're having a go."
+]
+},
+"check/crafting/worked": {
+"man": [
+"Knock on it, go on! It's as solid as you are!",
+"I want to carve your name in it. Just small!",
+"Every nail went in! I said your name with each one!",
+"You win the fights, and I do the nails! What a team!",
+"The rope's tight, the wood's sound! Shall I build you a throne?"
+],
+"woman": [
+"That's your knot! I watched you tie it, and it held!",
+"My hammering was so brave! Can hammering be brave?",
+"I made that join strong because you're strong. Is that silly?",
+"When they tell your story, will they mention my carpentry?",
+"Come and see my woodwork! You're the first person I'd show!"
+]
+},
+"check/crafting/failed": {
+"man": [
+"It broke. I hammered like it was your worst enemy.",
+"I cut it short. You said take care, and I didn't.",
+"All my nails are bent. I bet yours go in straight.",
+"I told everyone I could tie knots like you. I can't.",
+"It's all lopsided. You'd make lopsided look deliberate. I can't."
+],
+"woman": [
+"Have you ever broken something you were mending? I feel awful.",
+"I tied it how I thought you did. I misremembered.",
+"Give me the hammer back. You'd get up and try again!",
+"I used good rope and it still came loose. Forgive me, hero?",
+"It fell to pieces. You hold us together. I can't hold planks."
+]
+},
+"check/doctor/likely": {
+"man": [
+"You stay so calm around wounds. I've been practising that!",
+"I tried these bandages on my own leg, in case you needed me!",
+"Clean cloth, warm water. Nobody suffers while our leader's about!",
+"Hold on, friend. You're in our leader's care now, and mine!",
+"I packed extra bandages, because you never leave anyone behind!"
+],
+"woman": [
+"I learned healing so I could patch you up one day!",
+"Chin up, you always say, and then the ointment. Chin up!",
+"My medicine bag's packed just like our leader's. Even the straps!",
+"I'll take the pulse. I count under my breath, like you.",
+"Gently with the splint. You're gentler than people think, and I've noticed."
+]
+},
+"check/doctor/risky": {
+"man": [
+"You don't go pale at wounds. Have I gone pale?",
+"I know bandages, not bones. Stay near me, I'm bolder then.",
+"What if my medicine does nothing? I'd hate you to see.",
+"Admiring you didn't teach me stitching. I wish it had!",
+"Keep still, friend. I'm half the healer our leader deserves."
+],
+"woman": [
+"My needle hand's gone all shy in front of you.",
+"I've only treated blisters, mostly from marching behind you!",
+"This dose is a guess. You guess so well. I don't.",
+"Say steady on, in your voice. I'm no good at stitches.",
+"If my cure fails, can I still carry the bandages for you?"
+]
+},
+"check/doctor/worked": {
+"man": [
+"The bandage is holding! I tied it your way, nice and flat!",
+"It's healing! You save people, and now I've done it too!",
+"Better already! Can I be your healer from now on?",
+"You said never give up on anybody. I didn't, and it's mending!",
+"That medicine worked! It's going in my notebook, next to you!"
+],
+"woman": [
+"My stitches held! They're as neat as your footwork!",
+"It's on the mend! Quick, what do you shout after a victory?",
+"I healed it! I've gone all weepy. Do you go weepy?",
+"All patched up, friend! Our leader's people don't leave anyone hurting.",
+"All those nights with my healing book, and you got to watch!"
+]
+},
+"check/doctor/failed": {
+"man": [
+"The bandage came loose. You tie them so beautifully.",
+"My cure didn't take. I can hardly look at you.",
+"It's worse, and I did that. How do you live with mistakes?",
+"I rushed in with the ointment. Look first, you always say!",
+"Don't copy my bandaging. Copy our leader's. I should have."
+],
+"woman": [
+"I was so busy being bold, I forgot to wash my hands.",
+"Could you sit with it? You're a comfort. My medicine wasn't.",
+"I've let my patient down, and you. I can't bear it.",
+"That medicine was too weak. You don't do things by halves!",
+"Teach me your calm. I panicked and fumbled the splint."
+]
+},
+"check/intimidation/likely": {
+"man": [
+"Watch my eyebrows. I've been learning your glare in the mirror!",
+"You do this with one look! I'll use two, to be safe.",
+"Make way! This is our leader's company, and I'm very cross!",
+"I've got your growl nearly perfect. Listen to this!",
+"I'm putting on your battle face. Nobody laugh, it's a good one!"
+],
+"woman": [
+"They say I'm too cheerful for threats. I've studied you for months!",
+"Do you know who I follow? You should be shaking!",
+"Deep voice, slow words. Oh, I love it when you do this!",
+"Should I crack my knuckles? You do it so wonderfully.",
+"I'm going to loom. You loom better than anybody!"
+]
+},
+"check/intimidation/risky": {
+"man": [
+"My voice goes up when I shout. How does yours go down?",
+"I can't growl and admire you at the same time!",
+"It'll see I'm grinning. I always grin when we're together!",
+"You only have to stand there. I'll have to shout, and hope.",
+"Lend me your glare, just today. Mine's too friendly."
+],
+"woman": [
+"I've never frightened anybody. I'm usually asking them about you!",
+"If it shouts back, I'll jump. You never jump!",
+"My scowl looks like a sneeze. You can stop armies!",
+"Look terrifying behind me, would you? My threats need help.",
+"I copied your growl through a door. It may not be accurate."
+]
+},
+"check/intimidation/worked": {
+"man": [
+"I glared and it gave in! That was your glare!",
+"Your growl works! It even works when I do it!",
+"I frightened it! Me! I'm usually the one cheering!",
+"I mentioned our leader and it gave up. Of course it did!",
+"That threat did it! It's going on my list, under your best!"
+],
+"woman": [
+"You're always the fierce one. Today it was my turn!",
+"Only one stare! That's how many you use!",
+"Was that threat as good as your old ones? It worked!",
+"Don't worry, I'm still nice! I only borrowed your scowl!",
+"It's given in! May I fold my arms now, like you?"
+]
+},
+"check/intimidation/failed": {
+"man": [
+"My growl squeaked. I've let your growl down badly.",
+"It's not afraid of me. Well, I'm not you, am I?",
+"I did your glare and got nowhere. Is it the chin?",
+"I shouted twice as loud as you do. It only got annoyed.",
+"Could you do it properly? I love watching you threaten things."
+],
+"woman": [
+"No good. It needs the real you, not my impression.",
+"I threatened it with you! You! And it doesn't even care!",
+"Back to the mirror tonight. Your scowl is harder than it looks!",
+"Oh, my threat sounded so silly. Did you cringe? I cringed.",
+"I tried your icy stare. I think I just looked poorly."
+]
+},
+"check/leadership/likely": {
+"man": [
+"On my word, everyone! Oh, I've dreamed of saying that!",
+"I've got a plan, and it's one of your old ones!",
+"Gather in! Look, I even point the way you point!",
+"I'll give the order short and clear. You never waste a word!",
+"I'm in charge for this bit! I'll look after them for you!"
+],
+"woman": [
+"Look at me and listen. That's how you start, and everybody listens!",
+"You always know who's good at what. I'll give out jobs your way.",
+"I've got your best orders in my notebook. Ready, everyone?",
+"Follow me! I do the arm, too. Is that the arm?",
+"Am I really in charge? Oh, I'll do you credit, I promise!"
+]
+},
+"check/leadership/risky": {
+"man": [
+"I'm a born follower. I follow you! Who'd follow me?",
+"Orders sound so good from you. From me they sound like questions.",
+"Nobody stops chatting when I say listen. They do for you.",
+"What comes after forward? You always know what comes after forward!",
+"If my orders make no sense, pretend they came from you!"
+],
+"woman": [
+"I can copy your voice, not your plans. That's the trouble.",
+"Do you get a stomach ache when you're in charge? I have.",
+"There's a hole in my plan. Your plans are always so solid.",
+"Will it take orders from me? I'm only your biggest admirer.",
+"They need somebody like you in charge. They've got your admirer."
+]
+},
+"check/leadership/worked": {
+"man": [
+"They listened! To me! Is that what it's like, being you?",
+"I gave an order and nobody laughed! I sounded like you!",
+"My plan worked! Well, your plan. I only said it louder.",
+"Everybody did their bit when I called! You've trained us so well!",
+"You can have command back now. Thank you for the lend!"
+],
+"woman": [
+"I gave the word and it worked! Look, goosebumps!",
+"It took my orders! Did I have your voice? I think I did!",
+"I led! Only a little bit, but it worked, and you're amazing!",
+"You make command look easy. It isn't, and I managed it!",
+"Ask first, then order. Your rule worked! I live by that rule!"
+]
+},
+"check/leadership/failed": {
+"man": [
+"My orders came out backwards. You're always so clear.",
+"They followed me and it went badly. Take over, would you?",
+"I used your exact words and nobody moved. It isn't the words, then.",
+"Being in charge is horrible. How do you do it daily?",
+"I pointed the way you point, and got us all muddled."
+],
+"woman": [
+"I shouted three orders at once. You only give one!",
+"Sorry, everyone. You deserve our leader, and you got me.",
+"Put me back behind you. I'm no good in charge yet.",
+"My plan fell to bits. Would you go over it with me tonight?",
+"I gave orders and didn't listen to anybody. You always listen."
+]
+},
+"check/lore/likely": {
+"man": [
+"I've read all the old legends. You belong in them!",
+"There's somebody like you in this legend. I know it by heart!",
+"Page forty! I remember, I was reading it outside your door!",
+"Old writing's easy. I learned by copying out songs about champions!",
+"I know this legend! The bold one goes first, so, me!"
+],
+"woman": [
+"This is in my book of champions! I sleep with it!",
+"I studied this, so you'd never be caught out by it!",
+"Let me read the old words aloud. I'll do them grandly, for you!",
+"My history book's full of notes about you, and also about this!",
+"I know the old names and dates! I recite them on your marches!"
+]
+},
+"check/lore/risky": {
+"man": [
+"I always skip to the battles. This was in the dull bit!",
+"I know your history perfectly. Old kings, not so much.",
+"Third age or fourth? Oh, don't be disappointed in me!",
+"Half this legend's gone from my head. You've taken up the room!",
+"I can't read all the old letters. Do you admire guessing?"
+],
+"woman": [
+"I only know this legend from a song. Songs exaggerate, except about you!",
+"I marked the page with a drawing of you, and lost it.",
+"Two books disagree on this. Which one would you believe?",
+"My history's patchy. I started with you and worked backwards!",
+"I can't pronounce the old words. You'd just say them boldly!"
+]
+},
+"check/lore/worked": {
+"man": [
+"The legend was true! So the ones about you must be!",
+"I knew the old words! I sounded ever so wise, like you!",
+"All that reading by candle, and it helped you! Worth it!",
+"You do the daring and I'll do the history! It works!",
+"It was in my book! I'm writing you in the margin!"
+],
+"woman": [
+"I solved it with a legend! One day they'll use you!",
+"Page, line, the lot! I knew it! Are you impressed? Do say!",
+"They called me a bookworm. You called it useful, and it was!",
+"The old history was true! I'll read you the rest tonight!",
+"That dusty old book came through! I only bought it for the champions!"
+]
+},
+"check/lore/failed": {
+"man": [
+"That was another legend entirely. I got carried away, impressing you.",
+"I mixed up the dates. I only know your dates properly!",
+"I misread it. Back to chapter one, for your sake.",
+"I was so sure of that old word. And you heard me!",
+"I quoted the wrong chapter. I'm much better at quoting you."
+],
+"woman": [
+"I made the legend grander than it was. I do that. Sorry!",
+"I read too many champions and not enough history. It shows.",
+"The old writing beat me. Nothing ever seems to beat you!",
+"I won't blame the book. You never make excuses, so neither will I.",
+"I misread the verse. I thought it was about somebody like you!"
+]
+},
+"check/magic/likely": {
+"man": [
+"I call this spell after you. I hope you don't mind!",
+"Ooh, tingles! Even my magic perks up when you're near!",
+"The magic's coming! I stand with one foot forward, like you.",
+"This spell takes courage. I've had such a good teacher in you!",
+"Say when! I'd love to cast something on your word!"
+],
+"woman": [
+"I learned this spell so I'd be some use beside you.",
+"The old wizards never had you to impress. I cast better!",
+"Magic words first, then your battle pose. I added the pose!",
+"It's only a small spell, but I'm casting it as grandly as you!",
+"Would you count me in? My magic likes your voice."
+]
+},
+"check/magic/risky": {
+"man": [
+"My magic goes wild when I'm excited, and I'm with you!",
+"I keep losing the third magic word. Say something rousing, quickly!",
+"If I turn myself into something, will you still take me along?",
+"Do you trust me with this spell? I don't, quite.",
+"This spell fails most days. Stay close, you make days better!"
+],
+"woman": [
+"The magic's sulking. It doesn't care who I'm trying to impress.",
+"It worked in my room, but there I only imagined you watching.",
+"Stand further off. If this spell hurts you, I'll never recover!",
+"I got my courage from you, but magic? I'm really not sure.",
+"The spell's fading already. How do you keep going when things fade?"
+]
+},
+"check/magic/worked": {
+"man": [
+"The spell worked! I did your victory fist, did you notice?",
+"Magic! Real magic, from me, in your company! I'm so proud!",
+"My fingers are fizzing! It's just like the day we met!",
+"You said I could cast it, and I could! You're amazing!",
+"That spell was for you! I'll cast it again on your birthday!"
+],
+"woman": [
+"It came when I called! Even magic wants to join you!",
+"The spell landed, and I kept my eyes open, like you do!",
+"That was a champion's spell! Can I say that? I'm saying it!",
+"Did the magic make me glow? You've always got a glow!",
+"My magic did that! I'll light up the sky for your next victory!"
+]
+},
+"check/magic/failed": {
+"man": [
+"I was showing off for you, and the spell just died.",
+"The spell popped like a bubble. You must be so let down.",
+"No more magic today. I'll just carry things for you.",
+"I did your pose perfectly and forgot the magic word!",
+"That spell went sideways! Is our leader safe? Is everyone?"
+],
+"woman": [
+"My magic ran off. I'd never run off on you!",
+"You've got such presence. My spell had none at all.",
+"Wishing isn't training, you always say. My spell needed training.",
+"I can still taste the magic. It's horrid. Don't be cross, leader.",
+"Do great people start out with spells that bad? Truly?"
+]
+},
+"check/melee/likely": {
+"man": [
+"Left, left, duck, swing. That's your favourite, isn't it?",
+"I've worn out two training dummies copying you. I'm ready!",
+"For our leader! Oh, I love shouting that! Guard up!",
+"Watch my footwork! It's all stolen from you!",
+"Let me swing first! You always get to be magnificent!"
+],
+"woman": [
+"I'll hit it low, then high. I've got all your blows numbered!",
+"Your big overhead swing! I'm doing it! I'm actually doing it!",
+"People laugh when I practise your moves. They won't laugh at this swing!",
+"Knees bent, weight forward. I could draw your stance in my sleep!",
+"Guard up, feet planted! You've earned a rest, champion, I'll fight this!"
+]
+},
+"check/melee/risky": {
+"man": [
+"It's tougher than me. You love those. I'm not sure I do.",
+"My guard's full of holes. I was always too busy watching you.",
+"I only know your winning moves. What do you do when losing?",
+"I'm going to swing and hope. You never just hope, do you?",
+"I could lose this fight. I'll lose it facing forward, like you!"
+],
+"woman": [
+"I can do your first three moves. Then I'm on my own.",
+"This could hurt. I'd get a scar like a champion, at least!",
+"You've beaten worse than this. I've mostly cheered!",
+"If I'm losing, cheer louder. I always cheer for you!",
+"Would you be cross if I ducked? I might duck a lot."
+]
+},
+"check/melee/worked": {
+"man": [
+"That was your move! Your actual move! And it landed!",
+"I won! I thought it was luck with you. It's training!",
+"I beat it, and all I thought was, did our leader see?",
+"I won! Tonight I'll act it out, and you can play me!",
+"Now I know why you roar when you win. I nearly burst!"
+],
+"woman": [
+"I won! You can call me champion, just today, if you like!",
+"My swing connected! It sounded just like when you do it!",
+"Beaten! I had your voice in my head, saying keep your guard up!",
+"We've both got victories now! You've got hundreds, but still!",
+"I won that bout! Shake my hand, like we're equals?"
+]
+},
+"check/melee/failed": {
+"man": [
+"It beat me. I even did your spin. I shouldn't have spun.",
+"I lost. You don't lose. I don't know what to do next.",
+"I swung wide. I was checking if you were looking.",
+"I bet your first bout went better than that.",
+"It knocked the wind out of me. You make fighting look like dancing!"
+],
+"woman": [
+"I lost with my guard up, at least. You drilled that into us.",
+"A thousand more swings at the dummy. Then I'll deserve your moves.",
+"I thought copying you would be enough to win. It isn't.",
+"Do you think less of me? I lost, but I stood there.",
+"It hit harder than I do. Train with me tomorrow, leader?"
+]
+},
+"check/mining/likely": {
+"man": [
+"Pickaxe up! I practise on a boulder I call your worst enemy!",
+"Tap, listen, strike. You taught me to be patient, even with rock!",
+"Stone doesn't frighten me. I've seen what you walk towards!",
+"I'm keeping a chip of this rock, to remember working beside you.",
+"Stand where you can see! I dig best with you looking on."
+],
+"woman": [
+"I'm digging the way you march. Steady, and no stopping!",
+"Someday they'll carve you in stone. I'm learning how it breaks!",
+"I can find where rock's weak. You showed me how to look!",
+"Spit on the palms, grip the pick. You do that, don't you?",
+"Let me do the digging. Save your strength for the big things!"
+]
+},
+"check/mining/risky": {
+"man": [
+"The rock might come down. Stay back, we can't lose you!",
+"My pick's blunt and my idol's watching. Oh, this is awful.",
+"I don't know this sort of stone. Do you? You know everything!",
+"What if I dig for hours and you get bored of me?",
+"I said I could dig. I only said it to impress you."
+],
+"woman": [
+"That ground sounds hollow. I'm glad it's you I'm with.",
+"If the earth slides, run. I'll be bold enough for two!",
+"Do champions dig? I never practised. Nobody sings about digging!",
+"I can't tell where to put my pick. You always find a way in.",
+"I took the biggest pick to impress you. It's too heavy!"
+]
+},
+"check/mining/worked": {
+"man": [
+"The rock split! I was shouting your battle cry in my head!",
+"I broke stone! Does that make me as tough as you? Nearly?",
+"You said keep chipping away, and it cracked! You're so wise!",
+"Here, have a piece of the rock I broke! Will you keep it?",
+"I dug it! Let's put up a sign with us on!"
+],
+"woman": [
+"The rock cracked! That's how your victories sound to me!",
+"My pick went straight in! You make me stronger just standing there!",
+"It's dug! I'm all dusty! Do I look like a champion?",
+"I dug, and nobody had to rescue me! You can rest!",
+"I got my pick through! I grunted, like you on a long march!"
+]
+},
+"check/mining/failed": {
+"man": [
+"The rock didn't even notice me. Everything notices you.",
+"I hit that stone too hard. You know when to stop.",
+"I'm so sorry about the dust. It's all over my champion!",
+"I dug and it just slid back. You must be disappointed.",
+"I've blunted the pick. I'll sharpen all your gear to make up."
+],
+"woman": [
+"The stone won. Could you pretend I was somebody else just now?",
+"I struck without tapping it. You always test the ground.",
+"It crumbled all over the place. You dig so much tidier.",
+"I can't dig. There, now you know. I'd hoped you wouldn't.",
+"I dug till I was dizzy, for nothing. Don't be ashamed of me."
+]
+},
+"check/nature/likely": {
+"man": [
+"I press a leaf for each of your victories. I know leaves!",
+"I started noticing plants on long walks behind you. Watch this!",
+"This root's for courage. I chew it, but you don't need to!",
+"Look underneath the leaf. You taught me to look underneath things!",
+"I grow herbs at the fort. You can have the whole lot!"
+],
+"woman": [
+"I learned my herbs in case you caught a cold!",
+"I'm growing laurel for your crown, so I do know my plants!",
+"A bit of moss and some patience. I've seen how patient you are!",
+"Soil between the fingers. You do that when we camp, don't you?",
+"It's the good season for this. I checked, on your account!"
+]
+},
+"check/nature/risky": {
+"man": [
+"Is this leaf safe? I was watching you, not the hedges!",
+"I'd eat any berry you picked. I don't trust my own picking.",
+"This herb may be past its best. You never are!",
+"I only know flowers, from making you garlands. Is that enough?",
+"How do you stay sure of yourself? These roots all look alike!"
+],
+"woman": [
+"If this leaf stings me, I'm going to be as tough as you.",
+"I don't know wild plants. I came here for you, not the hedgerows!",
+"It could be the poisonous sort. I'll hold it, not you!",
+"My herbs all wilted, and I'd sung to them about you, too.",
+"Which berry is it? I'm so worried I'll pick one that hurts you."
+]
+},
+"check/nature/worked": {
+"man": [
+"The herbs took! I'm planting a whole row in your honour!",
+"One little leaf did that! You always say little things matter!",
+"I knew that root! Ask me how! I'd love you to ask!",
+"I picked the good plant! You picked me, so you understand!",
+"The moss did it! I'm putting some in your pack, just in case!"
+],
+"woman": [
+"My herbs helped! Me and my muddy knees, helping you!",
+"That leaf did it! I'm pressing it, next to my drawing of you!",
+"You said gardening was useful, and oh, it was!",
+"The plants were on our side! Everything's on your side!",
+"I trusted that little plant, like you trusted me! And look!"
+]
+},
+"check/nature/failed": {
+"man": [
+"I pulled the root too hard. I was rushing to show you.",
+"That was only a weed. You expected better, and so did I.",
+"Nettles! I grabbed nettles! You make grabbing things look so easy.",
+"I was certain about that leaf. Next time I'm asking you.",
+"The herbs did nothing. I was going to make you a garland, too."
+],
+"woman": [
+"I mixed up leaf and root. Don't let them laugh, you're kind.",
+"It needed picking at dawn. I was up at dawn, copying your exercises!",
+"My herbs failed. Can I still water the ones by your door?",
+"That berry was useless. I'd saved it for a day with you.",
+"I trampled half the herbs. You step so carefully. I stomp."
+]
+},
+"check/negotiation/likely": {
+"man": [
+"Let me bargain! I've heard you talk people round. It's lovely!",
+"Let's agree a price. The person I follow is always fair!",
+"Smile, nod, wait. I've counted how long you wait before answering!",
+"I've got my offer ready, and your handshake. I practise the handshake!",
+"I could sell anybody on you! A small bargain's easy!"
+],
+"woman": [
+"Let's make a deal. You'll love us, and who we follow!",
+"No lies, no rush, a fair price. I learned that at your elbow!",
+"Can I do the deal? You can raise one eyebrow behind me!",
+"I'll ask what it needs. You always ask that. I love it!",
+"I'm offering a fair price, and a good long tale about you!"
+]
+},
+"check/negotiation/risky": {
+"man": [
+"I'll pay too much, to look generous like you. Stop me!",
+"All I've got to trade is your old glove. I can't!",
+"What if it asks for more? You never blink. I blink.",
+"It's going to refuse my offer. How do people say yes to you?",
+"I keep praising you when I should be naming a price."
+],
+"woman": [
+"I'm a hopeless haggler. I get starry-eyed and agree to things!",
+"It may not know who you are. Then I've got no bargain!",
+"My offer's too small. It's an insult to you, really.",
+"I talk too fast for bargaining. You leave those lovely long pauses.",
+"High or low? You just know. I'm going to guess a price."
+]
+},
+"check/negotiation/worked": {
+"man": [
+"It agreed! I said what you stand for, and it agreed!",
+"A fair bargain, and no fighting! I knew you'd like that!",
+"Deal! I kept quiet for a whole pause, just like you!",
+"I talked it round! You talked me round too, remember? Best day!",
+"A bargain! I got it by listening. You're such a good listener!"
+],
+"woman": [
+"Agreed! And I only mentioned you six times!",
+"It said yes to my price! I'm going to boast, champion. Sorry!",
+"That's my own bargain! Have my half, you deserve it!",
+"Settled, and so politely! You bring out the grown-up in me!",
+"I was fair, and it was fair back! You said that happens!"
+]
+},
+"check/negotiation/failed": {
+"man": [
+"No deal. I bragged about you, and the price went up.",
+"It turned me down. I can't imagine anyone turning you down.",
+"I offered too much. I can't be mean when you're listening.",
+"I forgot to pause. You pause. I babbled my whole offer.",
+"Would you take over the bargaining? I've spoiled it, and I'd learn."
+],
+"woman": [
+"It didn't want my offer. I said it was from you, too!",
+"I got cross and lost the bargain. You don't get cross.",
+"I asked too much. I think you're priceless, and it muddled me.",
+"That haggling was dreadful. I'll do your chores for a month!",
+"No deal. And I'd been picturing you shaking my hand!"
+]
+},
+"check/ranged/likely": {
+"man": [
+"See that spot? I'm hitting it, and it's dedicated to you!",
+"Elbow up, chin down. I've watched you aim from all sides!",
+"I've practised my aim till dark. I knew you would need me!",
+"Squint like you, stand like you, and let fly!",
+"Wind's low, aim's good. Will you call the shot for me?"
+],
+"woman": [
+"From this far? Easily! I'm in your company, aren't I?",
+"You go quiet when you aim, so I'm going quiet. Starting now.",
+"I saw somebody make a shot like this. I've practised since that day!",
+"Stay behind me for this shot! Oh, I've never said that to you!",
+"I let go when you breathe out. Ready when you are!"
+]
+},
+"check/ranged/risky": {
+"man": [
+"It's so far off. Your eyes are better. Everything's better!",
+"My aim goes funny when someone I admire is watching.",
+"Can I have two shots? You only need one. I may need five.",
+"Keep well clear of my shot. I can't be the one who hits you!",
+"The wind's up. Does the wind behave for you? I bet it does."
+],
+"woman": [
+"At practice I only hit the target once you've gone.",
+"If I miss, I'm aiming again. You don't quit, I don't quit!",
+"This shot's past anything I've managed. I wish you could steer it!",
+"My aim's off. I tired my arm out, waving at you.",
+"I usually hit whatever's next to it. You're too polite to say!"
+]
+},
+"check/ranged/worked": {
+"man": [
+"Hit! That one was for you! I'm pointing at you!",
+"Bang on the mark! Will you pace it out with me?",
+"Did you blink? Don't say you blinked! I hit it!",
+"I aimed small, like you taught us, and look! Look!",
+"What a shot! I've waited years to hear you say that. Say it!"
+],
+"woman": [
+"Straight to the mark! I'm trembling! Do you tremble when you win?",
+"I hit it from here! You could put me on the wall now!",
+"That's my best shot yet, and you were here for it!",
+"I hit it! Somebody might copy me now, like I copy you!",
+"On target! That's going in my next letter home about you!"
+]
+},
+"check/ranged/failed": {
+"man": [
+"Missed. I looked round for your nod too soon.",
+"Too high. I always aim too high, it's because of you.",
+"I missed! Do you miss? I've honestly never seen you miss.",
+"That shot was a disgrace to your company. I'm running laps!",
+"Way off. Stand next to me and point my arm, would you?"
+],
+"woman": [
+"It fell short! I can hear you being nice about it already.",
+"I let go too soon. I was so eager to hear you cheer.",
+"Wide by a mile, and I'd already started your victory bow!",
+"Next time I'll aim, not pose. Your pose is so good, though!",
+"I missed in front of you. Of all the people!"
+]
+},
+"check/roguery/likely": {
+"man": [
+"Lockpick, tiptoes, hush. I sneak past your door to practise!",
+"You creep like a cat. I've been creeping behind you for weeks!",
+"I've got my lie ready. I'm going to say I'm you!",
+"Hush, everyone. I can sneak and admire quietly. I can!",
+"Nobody expects tricks from a cheerful admirer. Watch my fingers!"
+],
+"woman": [
+"Toes, then heels. I've noticed how you cross the yard at night!",
+"I'll be sneaky in a noble way. You manage it beautifully!",
+"Hand me the lockpicks! I can do anything for your sake!",
+"I fib terribly about most things, but I can fib for you!",
+"Distract it with your dashing smile! I'll do the sly part!"
+]
+},
+"check/roguery/risky": {
+"man": [
+"I can't sneak when I'm this excited. I hum your song!",
+"If I'm caught, I never heard of you. That'll hurt to say!",
+"I bought lockpicks to impress you. I never learned to use them.",
+"I'm a bad liar. One question about you and I'll blurt everything!",
+"Do you sweat when you sneak? I'm sweating already."
+],
+"woman": [
+"I've got to lie, and you're the most honest person I know!",
+"I walk proudly now, like you. It's terrible for sneaking.",
+"My picking fingers go clumsy when you're near.",
+"If it sees through my trick, you'll know I tried, won't you?",
+"It'll hear me creeping. I breathe loudly around people I admire!"
+]
+},
+"check/roguery/worked": {
+"man": [
+"Fooled it! I said it with your straight face!",
+"Quiet as a shadow! You're the shadow I learned from!",
+"My trick came off! I hope you don't mind a sly admirer!",
+"Not a squeak out of me! Now can I cheer for us?",
+"Sly fingers did it! I learned those by watching your hands!"
+],
+"woman": [
+"It believed me! I lied so grandly, like one of your speeches!",
+"I sneaked, and not one squeak! I'm bursting to hear you say so!",
+"My lie did the trick! You're not ashamed of me, are you?",
+"Light fingers, cool head! You have both, and today I did!",
+"Tricked it! I winked, too. You wink so well, I had to!"
+]
+},
+"check/roguery/failed": {
+"man": [
+"Caught! I whispered your battle cry a bit too loud.",
+"I lied so badly. I kept looking at you for help.",
+"The lockpick slipped. I was already imagining your proud face.",
+"It heard my feet. Teach me your tiptoe, I beg you!",
+"My trick was clumsy. You're never clumsy. Well, never in my diary!"
+],
+"woman": [
+"My lie went on and on, and then you were in it!",
+"Found out! I'm such a bad liar. Don't look, champion!",
+"I was sneaking beautifully until I thought, I'm sneaking like you!",
+"I'm no good at cheating. I suppose you'll say that's nice.",
+"It saw through my fib in a second. You always do, too."
+]
+},
+"check/smithing/likely": {
+"man": [
+"I'm going to hammer in time to your marching song. Ready?",
+"Metal bends if I'm patient. You're so patient with me!",
+"File, tap, file. I polish your gear for fun, so I know metal!",
+"I begged for lessons with a hammer, so I could mend your armour!",
+"Someday I'll forge you something splendid. This is good practice!"
+],
+"woman": [
+"Three taps where it's thin. I've got your eye for weak spots!",
+"Good metal rings when you tap it. So does your name!",
+"Tongs, file, hammer. I lay them out neatly, like you do!",
+"I won't force it. You win people gently, and iron's no different!",
+"I'm strong enough to bend iron now! I've been eating what you eat!"
+]
+},
+"check/smithing/risky": {
+"man": [
+"This metal's brittle. I'm a bit brittle too, with you looking.",
+"I've only made one thing from iron. It was a badge of you!",
+"If it snaps, I'll save the pieces and learn. You always learn.",
+"Where do I hammer it? You strike so surely. I'm dithering.",
+"I can't heat it properly. What do champions do without a forge?"
+],
+"woman": [
+"My hammer taps are too timid. Shout at me like a recruit!",
+"This iron's more stubborn than me. Are you more stubborn than iron?",
+"I filed a medal for you down to nothing once. Careful, now.",
+"Sparks make me flinch. You walk through fire, near enough!",
+"I'll bend it very slowly. I'd hate you to hear a snap."
+]
+},
+"check/smithing/worked": {
+"man": [
+"I bent iron! Do I get a champion's nickname now?",
+"The metal did as I asked! I'm making your statue next, I've decided!",
+"No cracks! I'm as proud as if you had hammered it yourself!",
+"All that polishing your buckles, and it's made me a smith!",
+"You said metal remembers a good blow. It did! You're a poet!"
+],
+"woman": [
+"The iron listened! I was firm and kind with it, like you!",
+"That metal's sound! I'd trust you to it, and that's saying something!",
+"I hammered it just so! Come and admire me for a change!",
+"Not one crack! Now will you let me mend your gear?",
+"I can work metal! Next I'll make badges for all your admirers!"
+]
+},
+"check/smithing/failed": {
+"man": [
+"It snapped. Thank goodness it wasn't your gear.",
+"I hit the metal angry. You never hit anything angry.",
+"I bent it backwards. Oh, and I'd practised looking modest for you!",
+"My file slipped. You're too kind to say it was bad.",
+"That crack's my fault. Do you still trust me to polish your gear?"
+],
+"woman": [
+"I cracked it, showing you how strong I've got.",
+"Too cold to bend, and I bent it. You warned us about haste!",
+"The hammer bounced and so did I. You must've wanted to laugh.",
+"What a horrid clang. I'd promised you a lovely clear ring.",
+"I ruined good iron. I'll save up and buy you better!"
+]
+},
+"check/spirit/likely": {
+"man": [
+"Spirits, it's me again. Yes, I'm still with my champion!",
+"I say a prayer for you each morning, so I'm well practised!",
+"Heads bowed. I peek at how you do it, I admit.",
+"The spirits must adore you. I'll just mention who's asking!",
+"I light a candle for all your battles. Now one for this!"
+],
+"woman": [
+"Can I put you in the prayer? I always do anyway.",
+"Palms up, eyes closed. You look so noble when you pray!",
+"Spirits of old heroes, come and meet mine!",
+"I prayed to meet someone like you, and look! Praying does help!",
+"I'll ask the spirits nicely, and thank them for you, too."
+]
+},
+"check/spirit/risky": {
+"man": [
+"I only pray for you. I don't know any other prayers!",
+"Spirits, I admire you too! Is that enough? I hope so.",
+"The spirits might not come for me. For you they'd come running.",
+"My mind won't stay on the prayer. It keeps going to your battles.",
+"Would you kneel beside me? I doubt they'll listen to just me."
+],
+"woman": [
+"What if the spirits are jealous of how I talk about you?",
+"I don't often get answers when I pray. How do you stay hopeful?",
+"The air's gone cold. I'm praying anyway, chin up, like you.",
+"I'm not holy. I just copy how you bow your head.",
+"If the spirits get angry, I'm standing between them and you!"
+]
+},
+"check/spirit/worked": {
+"man": [
+"They answered my prayer! I bet the spirits have heard of you!",
+"I prayed for a bit of your courage, and they sent it!",
+"Thank you, spirits! And thank you, for letting me try!",
+"The blessing came! I've got tears, and I don't mind you seeing!",
+"The spirits listened to a nobody like me! So did you, remember?"
+],
+"woman": [
+"The spirits came! Stand up straight, everyone, they're meeting our hero!",
+"I'll never skip my prayers again! You never skip yours, do you?",
+"Blessed! We're blessed! I knew it the day I joined you!",
+"I asked softly, and the spirits were so kind. Kind like you are.",
+"That was a real blessing! Can I hug you? Is that allowed?"
+]
+},
+"check/spirit/failed": {
+"man": [
+"No answer. I must've sounded like I was praying to you.",
+"The spirits turned me away. I hope they don't hold it against you.",
+"I hurried the prayer. You take your time over anything sacred.",
+"The spirits aren't impressed with me. Are you, still? A bit?",
+"I forgot to bow! I was so keen to show you my prayer!"
+],
+"woman": [
+"I prayed, and nothing. You bear silence so well. I can't.",
+"I asked the spirits for too much. You only ask for what's needed.",
+"I've upset the spirits. Would you speak to them? They'd forgive you.",
+"My candle blew out halfway. I'd lit it for you, too.",
+"I prayed to look good beside you. No wonder they didn't answer."
+]
+},
+"check/survival/likely": {
+"man": [
+"I camp the way you do now. Flint always within reach!",
+"I could find your footprints anywhere. These tracks are easy!",
+"I check the clouds at dawn, same as you. We're fine!",
+"I've got dry tinder. I carry enough for you as well!",
+"One good knot, a bit of cord. You travel light, so do I!"
+],
+"woman": [
+"Flint and tinder, ready! Oh, I love being useful to you!",
+"Wet finger up, find the wind. I saw you do it!",
+"I set snares as a girl and dreamed of adventures like yours!",
+"Let me do the tracking. I followed your trail to join you!",
+"I know which way is north, and I know who I'm following!"
+]
+},
+"check/survival/risky": {
+"man": [
+"I'd be no good alone in the wild. Did you manage it alone?",
+"My flint's damp. Has yours ever been damp on a big day?",
+"I can only track you. You leave such grand footprints!",
+"I know this knot from sketching your camp. I sketch badly.",
+"Rain's coming, or maybe not. You just sniff and know!"
+],
+"woman": [
+"I've never lit a fire without you nearby. Don't go far!",
+"The trail's so faint. I wish I had your eyes for one minute.",
+"My snare might not hold. I tied it while talking about you.",
+"If I lose the trail, you'll find us. You will, won't you?",
+"I packed your portrait and forgot my tinder. Oh, I'm hopeless!"
+]
+},
+"check/survival/worked": {
+"man": [
+"Fire! I made fire! Come and have the best spot, champion!",
+"I found the trail! I crouched and touched the ground, like you do!",
+"My snare held! I'm a proper adventurer now, aren't I? Like you!",
+"I called the weather! Next time you wonder about rain, ask me!",
+"My knots held! We could live wild for years, you and me!"
+],
+"woman": [
+"One spark and it caught! You light up a camp like that!",
+"I stuck with those tracks! Who does that remind you of?",
+"My bushcraft did it! Will you sign my tinderbox?",
+"All those cold nights with my flint! Look at me now, champion!",
+"My fire's burning! You can have the warm side, always!"
+]
+},
+"check/survival/failed": {
+"man": [
+"I lost the trail, busy planning how to report it to you.",
+"Not one spark. I'm sorry, champion, you deserve a roaring fire.",
+"The knot slid loose. And I'd been showing everyone it was yours!",
+"I misjudged the weather. I said it so confidently, with your nod, too.",
+"My campfire's just smoke. I'd promised everybody a fire like yours!"
+],
+"woman": [
+"My snare was useless. I'd promised myself I'd catch you supper.",
+"The tracks went two ways. You don't dither. I dithered.",
+"Damp tinder! And I'd kept it next to my drawings of you!",
+"I'm no tracker yet. Don't leave me at home, though!",
+"I followed my own footprints. I thought they were yours."
+]
+},
+"check/tailoring/likely": {
+"man": [
+"I've stitched your initials on all my hankies. I'm ready!",
+"Small stitches, tight thread. I sew as if it's for you!",
+"I'm sewing you a banner in secret. Oh! Well, I can sew!",
+"Pass me the scissors like they pass you your weapon! Solemnly!",
+"Needle out! You mend whatever you can, and so will I."
+],
+"woman": [
+"I patch my clothes where you patch yours. I've had practice!",
+"A strong seam, for a strong company! Will you check my stitches?",
+"I'll use my best thread. I was saving it for your portrait!",
+"You sew your own buttons on! I saw! So I took it up.",
+"I'll sew it so neatly, you'll ask who did it. Me!"
+]
+},
+"check/tailoring/risky": {
+"man": [
+"I cut cloth the way I cheer for you. Much too wildly.",
+"I've jabbed myself already. You never yelp, so I'm not yelping.",
+"My stitches come out as big as your strides. That's bad, isn't it?",
+"My needle might not go through. I need your grit!",
+"What if I cut it badly? You just commit! I'm wavering."
+],
+"woman": [
+"I sewed you a scarf once, and hid it. That's how I sew.",
+"Somebody else thread this. I'm all jitters, with my idol so close.",
+"My seams pucker. I'm warning you now, because you value honesty.",
+"This thread's too thin. It isn't up to your standards, or mine.",
+"I'll be unpicking this by moonlight. Will you sit with me?"
+]
+},
+"check/tailoring/worked": {
+"man": [
+"It's sewn! Count the stitches! One for each of your wins!",
+"My seam's as straight as your back! Stand there, let me compare!",
+"I cut that in one go! So decisive! So you!",
+"That stitching was lovely! Now will you let me embroider your sleeve?",
+"The patch took! I'll be your tailor and your biggest supporter!"
+],
+"woman": [
+"Not a loose thread anywhere! I'm showing off, and you're letting me!",
+"I tied it off with your knot! It's a sewing knot now!",
+"That stitching's fit for a champion! I had you in mind!",
+"My needle flew! Is it like that for you, in battle?",
+"The seam's holding! I'll sew us matching cuffs next! Would you?"
+]
+},
+"check/tailoring/failed": {
+"man": [
+"The thread snapped. I pulled it like I was rescuing you.",
+"The patch came out crooked. I'd rehearsed my bow and everything.",
+"I cut too soon. You say think, then cut. I only cut.",
+"That's the worst seam I've sewn, and you had the best view.",
+"I sewed it inside out. You're biting your lip, aren't you?"
+],
+"woman": [
+"It's come unstitched. I did so hope to shine for you.",
+"Back to hems for me. Could I do yours, for practice?",
+"I used fancy stitches to dazzle you. Plain ones hold better.",
+"My needle's snapped. You keep your broken blades, so I'm keeping this.",
+"Tangled thread, all of it. You untangle such awful messes. Show me how?"
+]
 }
 },
 "own": {

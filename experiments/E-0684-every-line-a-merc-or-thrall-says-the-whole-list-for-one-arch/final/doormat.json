@@ -4218,6 +4218,1350 @@
 "Oh no, I've promised tomorrow to two people.",
 "I sold my best comb for half. She looked so disappointed."
 ]
+},
+"check/alchemy/likely": {
+"man": [
+"Sure, I'll mix it. I've got the powder ready.",
+"Is the smell bothering anyone? I can stand further off.",
+"I brewed this for somebody else. They won't mind.",
+"It should bubble soon. Sorry it's slow.",
+"No, keep your gloves. I'll pour without."
+],
+"woman": [
+"This powder usually behaves for me. I'm always polite to it.",
+"Tell me if you'd rather I used less powder.",
+"I'd like to get this mixture right for you.",
+"Okay, stirring now. You don't have to wait with me.",
+"I'll rinse everyone's bottles after. It's fine."
+]
+},
+"check/alchemy/risky": {
+"man": [
+"I said yes before I smelled it. Sorry.",
+"If this mixture turns, say I did it.",
+"Should this powder be damp? I didn't like to ask.",
+"I think it's the wrong bottle. I'll try, it's fine.",
+"Stand upwind, please. I'd hate to choke you."
+],
+"woman": [
+"I gave my good powders away. This is what's left.",
+"Sure, I'll pour. I'm just not sure what happens after.",
+"I couldn't say no, and I can't read this label.",
+"I've never mixed it this strong. I got talked into it.",
+"The bottle's getting hot. I'll hold it, you stand back."
+]
+},
+"check/alchemy/worked": {
+"man": [
+"It mixed properly. Are you sure that was me?",
+"You chose the right moment. I only poured.",
+"Oh, good. I had an apology ready for the fumes.",
+"The powder did the work, really.",
+"It worked. I can brew some for everyone tonight."
+],
+"woman": [
+"It fizzed just right. Was that all right with you?",
+"Does anybody want the rest of the bottle? Have it.",
+"I nearly let someone talk me into more powder.",
+"That's the right smell. I'm so relieved.",
+"Somebody lent me that powder. Thank them, not me."
+]
+},
+"check/alchemy/failed": {
+"man": [
+"My fault. I shook the bottle.",
+"Is it stinging your eyes? That was my powder. Sorry.",
+"Somebody said stir faster, so I did. Not their fault.",
+"The mixture went lumpy. Please don't send me home.",
+"It's set solid. I'll scrape the bottle out tonight."
+],
+"woman": [
+"I knew it was too strong. I should've spoken up.",
+"I'm sorry about the fumes. I'll walk at the back.",
+"Can I brew it again? I'll skip supper.",
+"It only fizzled. You were all being so hopeful.",
+"I used a drop too few. I hate to seem greedy."
+]
+},
+"check/animal-handling/likely": {
+"man": [
+"Sure, I'll go. Animals don't mind me much.",
+"I'll sit down low and let it decide.",
+"It can have my lunch. No, it's fine, I'm not hungry.",
+"No hurry, you. I'll wait until you trust me.",
+"I'm letting it come to me. I never push."
+],
+"woman": [
+"Sorry to bother you. May I come a bit closer?",
+"If it wants to lean on me, it can.",
+"I won't stare at it. I don't stare at anyone.",
+"I'll hum to it. Animals never ask me to speak up.",
+"It can sniff my sleeves. I've cuddled every stray going."
+]
+},
+"check/animal-handling/risky": {
+"man": [
+"If it growls, I'll probably say sorry to it.",
+"I can't tell animals no. That might be a problem.",
+"Sure, I'll calm it. I don't know how yet.",
+"It won't obey me. Nobody has to, it's okay.",
+"If it charges, you run. I'll understand."
+],
+"woman": [
+"I think it wants me gone. I'll still ask nicely.",
+"It's warning me off. I'd normally say sorry and go.",
+"I've brought it treats. I doubt they'll be enough.",
+"I'm shaking, and animals notice. Sorry, everyone.",
+"I never learned to be firm with animals. They know."
+]
+},
+"check/animal-handling/worked": {
+"man": [
+"It let me stay close. I wasn't even in the way.",
+"It's gentle now. You stroke it first, I can wait.",
+"It likes me. I didn't even bring it anything.",
+"It leaned on me! I've gone numb, but I won't move.",
+"It took the treat from me so gently. I could cry."
+],
+"woman": [
+"You calmed yourself, really. I just kept you company.",
+"I'd have sat with it all night, if it needed.",
+"It came to my hand. It could've picked anyone's.",
+"Oh, it's not cross with me any more!",
+"It ate my bread and settled. It can have tomorrow's."
+]
+},
+"check/animal-handling/failed": {
+"man": [
+"I scared it. I was trying to be small.",
+"It growled, so I agreed with it. Sorry.",
+"It won't come to me. Please don't you go too.",
+"No, don't scold it. I crowded it.",
+"I gave it all the treats at once. My mistake."
+],
+"woman": [
+"It shied away from me. What did I do?",
+"I should've let one of you calm it. Sorry.",
+"I called it too softly. I don't think it heard.",
+"Bad handling, that. Mine, not yours.",
+"It's frightened now, and I'd promised it wouldn't be."
+]
+},
+"check/artistry/likely": {
+"man": [
+"Sure, I'll sing. Which song would you like?",
+"I usually sing the low part, so others can shine.",
+"I know this dance. I've filled in for everybody.",
+"I'll play it softly. Tell me if it's too much.",
+"People ask me for one more song. I always agree."
+],
+"woman": [
+"I learned everybody's parts, in case someone didn't turn up.",
+"May I sing now? I won't take long.",
+"It's a nice tune. I hope everyone likes it.",
+"I'll play the one who apologises. I know that part.",
+"If you know the words, you take the verse."
+]
+},
+"check/artistry/risky": {
+"man": [
+"I told you I could dance. I was being agreeable.",
+"Stop me if the singing's bad. I won't be hurt.",
+"My voice is thin. It may not carry.",
+"Would you all still talk to me if I sing badly?",
+"I only know a sad song. Sorry, is that okay?"
+],
+"woman": [
+"I always give away the solo. I haven't practised.",
+"I may come in late. I wait for everyone else.",
+"Okay, I'll act. I'm not good at being anyone important.",
+"Could someone sing along? I'll get lost by myself.",
+"I'll forget the steps if anybody sighs."
+]
+},
+"check/artistry/worked": {
+"man": [
+"I sang alone, and nobody asked me to stop.",
+"Did the song really work? You're not just being kind?",
+"You listened so nicely. That's why the song worked.",
+"I got through every verse without saying sorry.",
+"I'll teach you the tune. You'd do it better."
+],
+"woman": [
+"Was that really my voice? It came out so big.",
+"I can sing it again tonight, if anyone wants.",
+"It went so well, I bowed. Was that too much?",
+"I danced in front, and you all stayed!",
+"I danced the whole thing and trod on nobody!"
+]
+},
+"check/artistry/failed": {
+"man": [
+"That bad note was mine. Nobody else's.",
+"I stopped before the end. I thought you'd had enough.",
+"I'll never sing again, if that's easier for everyone.",
+"I left you all a verse. I never said so.",
+"My acting fell flat. I kept smiling in the sad part."
+],
+"woman": [
+"You can say it. The dancing was awful.",
+"It didn't like my tune, and I wanted it to.",
+"I forgot the words and said sorry instead.",
+"No, don't clap. I know I sang it wrong.",
+"I played it so softly that it never noticed."
+]
+},
+"check/athletics/likely": {
+"man": [
+"Sure, I can lift. Put your pack on me too.",
+"I carry everyone's bags. My back's used to it.",
+"Let me push. You save your strength.",
+"I'll climb it. You can use my shoulders after.",
+"I'm a good runner. I'm always the one they send."
+],
+"woman": [
+"I never skip my stretches. I'd hate to hold you up.",
+"Rest your arms. I don't mind the heavy end.",
+"They always had me hold the ladder. I can climb, too.",
+"Okay, one good heave. Am I in anyone's way?",
+"I think I'm strong enough. Is it all right to say?"
+]
+},
+"check/athletics/risky": {
+"man": [
+"It's a long jump for me. I only wanted to help.",
+"My arms are tired. No, it's fine, I'll lift.",
+"Would you wait for me if I get stuck climbing?",
+"I don't think I can shift it. Don't be disappointed.",
+"I'm not much of a climber. I should've told you."
+],
+"woman": [
+"My knees are wobbling. Sorry, I'll make them stop.",
+"I carried too much yesterday. I may be slow.",
+"If I pull a muscle, I'll still do my chores.",
+"It's too heavy for me. I'll try before I complain.",
+"Pick someone stronger next time. I won't be upset."
+]
+},
+"check/athletics/worked": {
+"man": [
+"My arms held out. I was so worried about them.",
+"I lifted my share. Can I take some of yours?",
+"I pushed harder because you were watching. Thank you.",
+"Done. I'm only a bit out of breath. What's next?",
+"My legs did everything I asked. I must thank them tonight."
+],
+"woman": [
+"I didn't let go. I really didn't let go!",
+"That was heavy, and I did it. Sorry, I'm shouting.",
+"I landed it! I didn't step on anyone, did I?",
+"They used to pick me last for races. And I managed!",
+"I managed it. My legs ache, but I don't mind."
+]
+},
+"check/athletics/failed": {
+"man": [
+"I couldn't budge it. I'm sorry I said sure.",
+"No, don't help me up. I fell by myself.",
+"I wasn't quick enough. You'd have made it.",
+"I'll run laps tonight. Would that make up for it?",
+"My arms gave out. I can still carry your pack."
+],
+"woman": [
+"I let go too early. I thought I was in the way.",
+"Too slow. Sorry. I'll train before breakfast.",
+"I should've said my back hurt. I didn't want a fuss.",
+"I jumped short. Are you going to leave me behind?",
+"Sorry, I lifted it all wrong. I know better."
+]
+},
+"check/cooking/likely": {
+"man": [
+"Sure, I'll stir. You go and talk to the others.",
+"Smells nearly right. I'll give it one more pinch.",
+"I know how salty everyone likes it. I always ask.",
+"I'll have whatever sticks to the pan. I like it.",
+"I'll add the garlic last, in case you'd rather not."
+],
+"woman": [
+"I've got plenty of pepper. Take some, it's fine.",
+"Tell me if it's too salty. I'll start over.",
+"I've cooked for big crowds. I ate last, I didn't mind.",
+"Low heat's best. I don't like to rush it.",
+"I'll make a mild one too, so nobody's left out."
+]
+},
+"check/cooking/risky": {
+"man": [
+"Everyone wanted different spices. I said yes to everyone.",
+"If it's bitter, leave it. I'll eat everybody's.",
+"The pot might boil over. I'm sorry if it does.",
+"Somebody told me more salt. I think it's too much.",
+"I think it's catching on the bottom. Sorry, sorry."
+],
+"woman": [
+"It smells a bit off. I didn't want to say.",
+"Please don't go and eat elsewhere if I spoil it.",
+"I've never cooked this. I didn't like to admit it.",
+"Would anyone rather cook? I might burn it.",
+"I can't tell if it's cooked. I'll say it is, won't I?"
+]
+},
+"check/cooking/worked": {
+"man": [
+"It came out tender. Take mine too, please.",
+"I hoped it'd taste nice for you, and it does.",
+"It's not burnt. I checked underneath and everything.",
+"It needed your salt. I'd have ruined it without you.",
+"It tastes right! Can I cook again tomorrow?"
+],
+"woman": [
+"It's cooked through. You won't have to be polite.",
+"I tasted it, and I don't need to apologise.",
+"It's tasty, isn't it? You can say if it isn't.",
+"It smells so good. Maybe everyone will stay a while.",
+"It's delicious, but it's my brother's recipe. Thank him."
+]
+},
+"check/cooking/failed": {
+"man": [
+"I burnt it. I was busy saying yes to everyone.",
+"You don't have to eat it. I'll finish the pot.",
+"Too much salt. I kept thinking you'd want more.",
+"I'm sorry. I'll peel more and start again.",
+"The milk was off. I felt bad throwing it out."
+],
+"woman": [
+"Please don't chew it to be nice. It's raw.",
+"I didn't want you waiting, so I undercooked it.",
+"Sorry about the taste. I'll scrub the pan.",
+"I ruined the cooking. You'll still sit with me, won't you?",
+"It's all stuck to the pot. That's my fault."
+]
+},
+"check/crafting/likely": {
+"man": [
+"Sure, I'll fix it. I fix everybody's stools.",
+"You keep the good hammer. Mine's fine.",
+"I brought spare nails, in case you'd forgotten.",
+"I'll sand it as well, so nobody gets splinters.",
+"This rope will hold. It's put up with worse."
+],
+"woman": [
+"Would you like it nailed or tied? I can do either.",
+"I'm good at gluing. I don't mind sitting still.",
+"Don't get up. I can hold both ends myself.",
+"It can have my best rope. I don't need it.",
+"They give me all the mending. I've got quite quick."
+]
+},
+"check/crafting/risky": {
+"man": [
+"I lent out my saw. I'll have to manage without.",
+"This wood's going to crack. I'll say sorry now.",
+"I'm no carpenter. I only swept up for one.",
+"If the nails give, I'll hold it together myself.",
+"Is one nail enough? I gave the others away."
+],
+"woman": [
+"The rope's frayed. I kept the bad one for myself.",
+"Would somebody check my knot? Only if you're not busy.",
+"I hammer too gently. It might not go in.",
+"My joints come out crooked. Will you mind very much?",
+"My planks never meet. I always stuff the gap with rag."
+]
+},
+"check/crafting/worked": {
+"man": [
+"It's holding! I can mend yours next, if you like.",
+"That took all my nails. No, it's fine, it worked.",
+"You can pull on it. I did, and it stayed.",
+"It's fixed. Your hammer did it, really.",
+"The joint's tight! I'd made a spare, just in case."
+],
+"woman": [
+"It fits! I don't have to start again!",
+"That knot's staying put. I did ask it nicely.",
+"I mended it, and I'm a little bit proud. Sorry.",
+"It's solid. I can still move the pegs, if you'd rather.",
+"It's sturdy. I've let people down with shelves before."
+]
+},
+"check/crafting/failed": {
+"man": [
+"It split. I should've said the wood was too dry.",
+"I'll buy you new nails. Please don't be angry.",
+"It won't stay up. I built it wrong, I'm sorry.",
+"That was my bad knot. You needn't ask whose.",
+"I can stay behind and nail it again. I don't mind."
+],
+"woman": [
+"I cut it how everybody wanted. Now nothing fits.",
+"I've blunted your saw, haven't I? Take mine.",
+"The glue didn't hold. I should've sat with it longer.",
+"It fell apart. No, sit, I'll pick up the nails.",
+"I put the pegs in backwards. I'll pull each one out."
+]
+},
+"check/doctor/likely": {
+"man": [
+"Of course I'll bandage it. You only had to look at me.",
+"Does this pinch? Say so, and I'll loosen the bandage.",
+"I sit up with everybody's fevers. One more's no trouble.",
+"Take my blanket, you. Medicine makes people shiver.",
+"I can tear up my spare shirt for bandages."
+],
+"woman": [
+"Squeeze my fingers while I clean it. Hard as you like.",
+"I keep my ointment for other people. Here, have plenty.",
+"I know this fever. I nursed a whole household through it.",
+"I rolled all our bandages. This one's the softest.",
+"You can grumble at me while I stitch. It helps."
+]
+},
+"check/doctor/risky": {
+"man": [
+"I offered to heal it, and now my stomach hurts.",
+"This medicine might be too weak. I was being careful.",
+"You'll still let me bandage you after this, won't you?",
+"I can't find a pulse. I'm scared of pressing harder.",
+"If the fever climbs, blame me, not the medicine."
+],
+"woman": [
+"I'm scared to pull the bandage tight. It might hurt.",
+"I said I knew about bones. You looked so worried.",
+"It needs stitching, and I hate causing pain.",
+"Any healer would do this better. I'll start, though.",
+"What if my medicine harms it? I'd never forgive me."
+]
+},
+"check/doctor/worked": {
+"man": [
+"The fever's down. You did the hard part, you.",
+"It's healing! Does anybody else need a bandage?",
+"No, don't pay me. Just keep the bandage dry.",
+"The bleeding's stopped. I can stop apologising to it.",
+"The swelling's gone down! I'll still sit with it a while."
+],
+"woman": [
+"It's on the mend, and it isn't even angry with me.",
+"You're healing nicely. You can keep my blanket.",
+"That bone's set. You were very patient with me.",
+"The fever broke! I can fetch you water, or a pillow.",
+"It's cured, and I was only filling in for a healer."
+]
+},
+"check/doctor/failed": {
+"man": [
+"I bandaged it too loosely. I was afraid of hurting it.",
+"It's still feverish. I'll sit up, you all sleep.",
+"It's bleeding again. Why did I say I could do this?",
+"I used the strong medicine. I ought to have asked somebody.",
+"The splint's crooked. I was afraid to pull."
+],
+"woman": [
+"I said the needle wouldn't hurt, and it did.",
+"That was all my ointment, and it didn't help.",
+"I picked the wrong herb. Be angry, I'd understand.",
+"It's no better. I promised it a cure, too.",
+"Forgive me, you. I tied that splint too tight."
+]
+},
+"check/intimidation/likely": {
+"man": [
+"I'll frown at it. I'm only pretending, so don't worry.",
+"I can be scary, if that's what everybody wants.",
+"I'm going to growl. Nobody take it personally.",
+"One step closer, then I'll say no. I've been practising no.",
+"I'll stand up straight. I'm scarier than I let on."
+],
+"woman": [
+"I'm saving up one big shout. Cover your ears.",
+"I'll glare until it gives in. I can apologise tomorrow.",
+"Move along, you. I'm asking firmly this time.",
+"It's easier to be fierce for other people. I'll scare it.",
+"I'm always the one who backs down. Not today, you."
+]
+},
+"check/intimidation/risky": {
+"man": [
+"I'll try to threaten it. I usually end up agreeing.",
+"My angry voice sounds just like my asking voice.",
+"If it shouts back, I'll give in. I always do.",
+"How do you all look so fierce? I've never managed it.",
+"I can't shout at it. What if it's had a bad day?"
+],
+"woman": [
+"It'll see that I'm the frightened one.",
+"I'm supposed to snarl. I keep wanting to smile at it.",
+"I'll step closer, but I think it'll ignore me.",
+"I've only ever threatened a pillow, and I felt awful.",
+"It may laugh at my scowl. People usually do."
+]
+},
+"check/intimidation/worked": {
+"man": [
+"It backed down. Nobody's ever backed down for me.",
+"I said no, and it listened to me!",
+"It's scared now. Could I go and comfort it?",
+"My knees shook the whole time, but my glare worked.",
+"I bared my teeth and it gave in. I'm still trembling."
+],
+"woman": [
+"I shouted, and it gave in! Was that my voice?",
+"I won the staring. For once I didn't look away first.",
+"That scared it. I can be nice again now, I promise.",
+"I stood my ground, and it gave in first!",
+"I snarled, and it gave in. Don't be afraid of me."
+]
+},
+"check/intimidation/failed": {
+"man": [
+"I ordered it to back off, then I backed off.",
+"It glared, and I took all my threats back.",
+"I shouted, then I asked it if that was too loud.",
+"It isn't frightened. I think it feels bad for me.",
+"My growl squeaked. You can laugh, I would."
+],
+"woman": [
+"I tried being scary. It just made me want to cry.",
+"It stared me down. Most people can.",
+"I didn't frighten it. You'll be wanting somebody tougher.",
+"I got as far as excuse me. That's not a threat.",
+"I puffed myself up, and it saw I was only me."
+]
+},
+"check/leadership/likely": {
+"man": [
+"I'll lead, if you all agree. Do you all agree?",
+"I know who's tired. You'll get the easy orders.",
+"Everybody follow me. If you'd like to, I mean.",
+"I'll give the orders and keep the worst one.",
+"I've followed so many orders. I know the good kind."
+],
+"woman": [
+"I listened to everybody's ideas. Now I've got one plan.",
+"You go left, if that suits you. I'll lead.",
+"May I be in charge for a minute? Only a minute.",
+"I'll put you where you're happiest, then I'll say go.",
+"My signal's a small wave. Can you all see it?"
+]
+},
+"check/leadership/risky": {
+"man": [
+"I'm leading? What if you all want different things?",
+"I'll give an order, then I'll probably change it for somebody.",
+"If you hate my plan, I'll drop it straight away.",
+"I can't order you to do the hard part. I'll try.",
+"Nobody's ever followed me. I'll keep checking behind me."
+],
+"woman": [
+"I have to command it. I can barely ask for salt.",
+"I only said I'd lead because nobody else would.",
+"I'm in charge, and I already want to ask your permission.",
+"If you'd all rather not follow me, I'll understand.",
+"I can't bear telling anyone off. A leader has to."
+]
+},
+"check/leadership/worked": {
+"man": [
+"You all did as I asked, and nobody's upset!",
+"It took my order. I only asked it once.",
+"I led you, and you're all still here.",
+"The plan worked. The good half was yours.",
+"That went well. You can have the lead back now."
+],
+"woman": [
+"It obeyed me, and I never had to beg.",
+"My orders worked. Did I sound bossy, though?",
+"I decided for all of us, and it turned out well!",
+"Thank you for following me. I'll do your watch tonight.",
+"I took the lead, and nobody took it back!"
+]
+},
+"check/leadership/failed": {
+"man": [
+"I tried to please everybody, and my orders made no sense.",
+"I was too polite. It didn't notice I was giving orders.",
+"I led that badly. I'll go back to carrying things.",
+"I changed the plan each time somebody frowned.",
+"You followed my plan, and it failed. Are you leaving?"
+],
+"woman": [
+"I said whenever you're ready. I meant to say now.",
+"It ignored my orders. I let it, I think.",
+"I gave in halfway through my own order.",
+"I offered each of you a choice. It needed an order.",
+"I led from the back. No wonder you couldn't hear me."
+]
+},
+"check/lore/likely": {
+"man": [
+"I've read this legend aloud to people, whenever they asked.",
+"I can explain the history, if it isn't boring you.",
+"I copy out old writing for everybody. I can read this.",
+"This was in a footnote. I feel bad skipping those.",
+"You relax. I'll do the reading for all of us."
+],
+"woman": [
+"I did everyone's history lessons for them. I remember this.",
+"I know this tale. Stop me if you know it better.",
+"It's in my notes. I can copy them out for you.",
+"Somebody borrowed that book for good, but I'd learned it.",
+"May I correct the legend? Only a tiny bit."
+]
+},
+"check/lore/risky": {
+"man": [
+"I lent out that book half read. I'm guessing now.",
+"I nodded when they explained this legend. I didn't understand it.",
+"I might mistranslate it. Would you be very disappointed?",
+"This old writing's beyond me. I said I'd try, though.",
+"The scholars argue about this. I agreed with all of them."
+],
+"woman": [
+"I've half forgotten the legend, and you're counting on me.",
+"People kept interrupting my reading. I may have missed this page.",
+"If I say the old name badly, it might take offence.",
+"I only know the short version. The librarian looked busy.",
+"That old word could mean stay or leave. I can't decide."
+]
+},
+"check/lore/worked": {
+"man": [
+"I knew that bit of history, and I spoke up!",
+"The legend fits. You can all say you knew it.",
+"I read it correctly. I can write it out for everybody.",
+"That book helped! Nobody else ever wanted to borrow it.",
+"The old story worked. Did I go on too long?"
+],
+"woman": [
+"I finished everybody's reading for them, and today it helped.",
+"The old words meant what I thought. I can stop worrying.",
+"The history was true. I'd have apologised for the book.",
+"You listened to my whole legend! And it helped!",
+"That old tale was true! I'd only ever nodded along."
+]
+},
+"check/lore/failed": {
+"man": [
+"I translated it how you all hoped. It doesn't say that.",
+"That legend was no use. I talked for so long, too.",
+"I've mixed up two kings. I feel bad for both.",
+"Don't blame the book. I'm the one who misread it.",
+"I had doubts about that date. I kept them quiet."
+],
+"woman": [
+"I read it badly, and you all believed me.",
+"I never finished that book. I was too ashamed to say.",
+"It's a different legend. I've let the whole squad down.",
+"The book was mistaken. I didn't like to correct it.",
+"I misread it. I'll study tonight, you go to bed."
+]
+},
+"check/magic/likely": {
+"man": [
+"I asked the magic nicely, and it's coming.",
+"Would you like the spell big or small? I do both.",
+"I'll cast it gently. I don't want to startle it.",
+"Stand where you like. I'll bend the spell round you.",
+"I know this spell. You pick the moment."
+],
+"woman": [
+"My magic never argues with me. I'm lucky there.",
+"I can feel the spell. It's shy, but it'll come out.",
+"Save your strength. The spell can take some of mine.",
+"Is my magic too bright for you? I can dim it.",
+"I do little spells for people all day. One more's nothing."
+]
+},
+"check/magic/risky": {
+"man": [
+"The magic does whatever it wants. I never argue with it.",
+"If the spell needs to hurt somebody, it can have me.",
+"I feel the spell pulling. I might just follow it.",
+"I think I've annoyed the magic already. I'll still cast.",
+"You asked for a spell, so I said yes. I'm frightened."
+],
+"woman": [
+"Could you stand further back? My spells wander off.",
+"I can't command magic very well. I sort of beg it.",
+"I spent my magic on favours. There's only a little left.",
+"If my spell changes me, will you still take me along?",
+"If my magic bursts, hide behind me. I'll soak it up."
+]
+},
+"check/magic/worked": {
+"man": [
+"The magic came when I called. I'm so touched.",
+"The spell worked! Would you like one each?",
+"I cast it, and I didn't singe any of you.",
+"That was my spell! I mean, it was everybody's.",
+"It worked. Thank you, magic. I know I ask a lot."
+],
+"woman": [
+"I let the magic out, and it didn't upset anybody.",
+"Was my spell too loud? I'm so happy with it.",
+"I usually stop halfway. I finished that spell!",
+"It took hold! I've never asked magic for so much.",
+"The magic did just what I hoped. I only whispered."
+]
+},
+"check/magic/failed": {
+"man": [
+"I whispered the spell. I think it wanted shouting.",
+"My magic left. I hope it isn't upset with me.",
+"If your ears are buzzing, that's my spell. I'll fix it.",
+"The spell bounced back on me. No, no, I'm fine.",
+"It failed. I'll give up magic, if it makes you nervous."
+],
+"woman": [
+"I let the spell go where it liked. Never again.",
+"The magic pushed, and I let it push me.",
+"I stopped mid spell. I thought I was being a nuisance.",
+"My magic went out like a candle. I must have bored it.",
+"I cast it too early. You all seemed so keen."
+]
+},
+"check/melee/likely": {
+"man": [
+"I'll get in close and hit it. You stay comfortable.",
+"I'm always somebody's sparring partner. I've learned to hit back.",
+"May I have the first swing? You can have the rest.",
+"Forgive me, you. I'm about to hit you quite hard.",
+"I'll fight it. You've all got plans for tonight."
+],
+"woman": [
+"My guard's up. Go ahead, you can start.",
+"I'll swing once you're all clear. Take your time.",
+"I let people win at sparring. I won't today.",
+"Do you want it beaten quickly? I can do quickly.",
+"I'll hit it once, and hard. Then I'll help it up."
+]
+},
+"check/melee/risky": {
+"man": [
+"I don't win fights. I usually let the other one win.",
+"It'll hit me first. I always let others go first.",
+"If I'm losing, don't feel you have to step in.",
+"I swing too softly. I'm frightened of hurting it.",
+"I'll fight it, if that helps. I don't expect to win."
+],
+"woman": [
+"I hate fighting this close. I'll do it, if you need me.",
+"If it knocks me flat, step over me. I won't be offended.",
+"I said I could fight so you'd let me come.",
+"Could you cheer for me? I think I'm going to lose.",
+"I think it hits harder than me. I'll still go."
+]
+},
+"check/melee/worked": {
+"man": [
+"I won the fight, and I only apologised twice.",
+"I won! I hope it isn't too bruised.",
+"It's beaten. You were all so patient while I fought.",
+"I fought back! I never fight back!",
+"I beat it! Was I meant to leave some for you?"
+],
+"woman": [
+"I nearly let it win. I'm so glad I didn't.",
+"I beat it. Nobody had to come and rescue me.",
+"I won! I can fight the next one too.",
+"I landed the last blow! I'm usually the one on the floor.",
+"It gave up first! I was just about to offer."
+]
+},
+"check/melee/failed": {
+"man": [
+"I pulled my punch. I felt bad for it.",
+"It hit me, and I said thank you. Why did I?",
+"I lost. You can have my share of the pay.",
+"No, don't fight it for me. I lost fairly.",
+"I left my guard open. I can't blame it for hitting me."
+],
+"woman": [
+"I swung, and then I stepped aside for it.",
+"I'm beaten. Give me a moment, I'll still carry your things.",
+"I only blocked. I never dared hit it back.",
+"It beat me. It wanted to win so much more.",
+"I dropped my guard to ask if it was hurt."
+]
+},
+"check/mining/likely": {
+"man": [
+"Soft ground. I can dig your share too.",
+"Is the hammering too loud? I can chip quietly.",
+"They always left me the hardest rock. I know it well.",
+"You stand upwind. The dust can have me.",
+"I'll carry off the rubble as well, it's no trouble."
+],
+"woman": [
+"I know this sort of rock. It's patient with me.",
+"Would you like the big pick? I'm used to the small one.",
+"I always dug the last bucket. I can manage this.",
+"I'm propping it first. I'd hate it to land on you.",
+"A few taps along the crack. I won't make a fuss."
+]
+},
+"check/mining/risky": {
+"man": [
+"I agreed to dig. I never said I knew how.",
+"If it caves in, don't all come digging for me.",
+"This rock won't budge for somebody like me.",
+"I took the pick nobody else chose. The head's loose.",
+"What if I crack it and you're cross with me?"
+],
+"woman": [
+"The ground's shifting. I'll dig, you stand somewhere safe.",
+"I think I'm digging in the worst spot. Should I move?",
+"I swing a pick too politely. The stone won't notice.",
+"I dig where others point. Could somebody point?",
+"I've got blisters from digging for others. My pick may slip."
+]
+},
+"check/mining/worked": {
+"man": [
+"It broke open! Can I sweep up the chips for you?",
+"That rock gave in. It's usually me who does that.",
+"I dug it all out. Say if it's too deep.",
+"It cracked in ten swings. Was ten too many?",
+"All dug. Who else needs digging done today?"
+],
+"woman": [
+"It split, and the dust missed you all. I'm so glad.",
+"I broke that rock, and nobody told me off.",
+"They only let me carry rubble. Now I've broken stone!",
+"The props held! I checked them over and over for you.",
+"My pick went straight through! I hope I wasn't too rough."
+]
+},
+"check/mining/failed": {
+"man": [
+"It's buried deeper now. I did that. All me.",
+"I cracked the bit you needed, didn't I?",
+"I'll dig all night, if you'll let me try again.",
+"My pick's stuck. Leave it, I'll use my hands.",
+"I dug so carefully that I got nowhere."
+],
+"woman": [
+"The rock crumbled. I knew it would, and I said nothing.",
+"Is there grit in your eyes? That was my bad digging.",
+"I've made such a mess of this rock. I'll clear up.",
+"I didn't dig deep. I thought you were in a hurry.",
+"That stone beat me. Would you like my pick? It's yours."
+]
+},
+"check/nature/likely": {
+"man": [
+"I know this leaf. I pick it for half the fort.",
+"The bitter root does it. I'll chew it, you needn't.",
+"I'll only take a few leaves. The plant needs some too.",
+"Roots are stronger in autumn. I'll be careful how much.",
+"I water other folk's gardens. I've learned my plants."
+],
+"woman": [
+"These herbs stink when they're crushed. Let it be my hands.",
+"Would mint be nicer for you? I've brought both.",
+"I carry herbs for whoever needs them. One of these will do.",
+"I'll go in the brambles for it. I know how they grow.",
+"Let me feel the soil. I don't want to rush it."
+]
+},
+"check/nature/risky": {
+"man": [
+"Somebody said this plant was safe. I just nodded.",
+"These two leaves seem the same to me. Which do you like?",
+"If this root's poison, I'm the one who picked it.",
+"I was trusted with a garden once. It all died.",
+"It's a bad season for this herb. I'll try, it's no trouble."
+],
+"woman": [
+"I picked these berries in a hurry. You were all waiting.",
+"The sap may sting it. I feel awful already.",
+"I overwater everything. I'll probably use too much herb, too.",
+"I can't place this mushroom. Don't you touch it, I will.",
+"I don't know this soil. I'll look silly, won't I?"
+]
+},
+"check/nature/worked": {
+"man": [
+"The herb took! I'll plant another where I picked it.",
+"Those leaves did it. Have the rest for your tea.",
+"The plants helped us! I hope I thanked them.",
+"I smelled of compost for years. Today it was useful!",
+"The roots did the trick! I'll go and fill in the holes."
+],
+"woman": [
+"My herbs helped! I'll pick you some too.",
+"That clover did it. I'd only picked it to cheer you up.",
+"I knew the season for it, and I was correct! Me!",
+"Most folk pull that weed up. It did so well today.",
+"The leaf helped! And the thorns only got me, not you."
+]
+},
+"check/nature/failed": {
+"man": [
+"My herbs did nothing. I'll pull weeds for a month.",
+"I trampled the roots. I was getting out of your way.",
+"That leaf's brought me out in a rash. I deserve it.",
+"I used too little sap. I was saving some for you.",
+"That was a bad berry. I ate one too, to be fair."
+],
+"woman": [
+"It was a poison leaf. You trusted me with that.",
+"I've wasted the herbs, and they were for all of us.",
+"The herb wilted. I was too busy checking you agreed.",
+"Moss was a silly idea. You can say so.",
+"I mixed up two roots. I'll go back for the good one."
+]
+},
+"check/negotiation/likely": {
+"man": [
+"I'll bargain for you. I'd never do it for me.",
+"If the price is too high, I'll pay the rest.",
+"I'll offer a bit extra. Bargains go nicer that way.",
+"I'd like it to be happy with the bargain as well.",
+"I'll throw in a day's work from me, if it helps."
+],
+"woman": [
+"I always know what others would like. I'll offer that.",
+"May I make an offer? You can say no, of course.",
+"I've got one price I won't go over. I wrote it down.",
+"I'll nod a lot, then ask for less. It's friendlier.",
+"They send me to haggle because nobody shouts at me."
+]
+},
+"check/negotiation/risky": {
+"man": [
+"I've never got a price down. I usually pay more.",
+"If it refuses my offer, I'll thank it. Then what?",
+"I'll end up promising it something. Don't let me.",
+"It'll name a silly price, and I'll say yes.",
+"I feel bad asking for a discount. It'll notice."
+],
+"woman": [
+"What if the price is bad and I feel rude refusing?",
+"I'm meant to walk away from a bad price. I can't.",
+"I may come back owing it a favour. I usually do.",
+"I've only got my wages to bargain with. I'll offer those.",
+"I can already see its side. That's bad for haggling."
+]
+},
+"check/negotiation/worked": {
+"man": [
+"We agreed a price, and I didn't add anything extra!",
+"It said yes to me! I said no twice first!",
+"I got the price down. Do you think it's upset?",
+"It's agreed. Have my part of the bargain, I only talked.",
+"I haggled, and we came out ahead. I'm a bit ashamed."
+],
+"woman": [
+"I offered less, and it agreed. I'm allowed to do that?",
+"It's a good bargain. You are happy with it, aren't you?",
+"They always laughed at my haggling. I got us a bargain!",
+"We've got fair terms. I even got something for me.",
+"We've got a bargain! I only said yes at the very end."
+]
+},
+"check/negotiation/failed": {
+"man": [
+"I offered it everything, and it still said no.",
+"I raised the price on myself. It barely said a thing.",
+"No bargain. Take what we've lost from my wages.",
+"I began with my last offer. I was too shy to haggle.",
+"I agreed with all its terms. Now we've got nothing."
+],
+"woman": [
+"It refused the offer, and I said of course. That was it.",
+"I let the price climb. I'll pay the difference.",
+"I only bargained for its side. I forgot ours.",
+"Any of you could've got a better price. Not me.",
+"It wanted more, and I'd already shown it our whole purse."
+]
+},
+"check/ranged/likely": {
+"man": [
+"I'll aim where it does least harm. I can do that.",
+"Can you all see? I'll shoot from the side.",
+"I used to fetch the others' shots. I watched and learned.",
+"Am I in your way? I'm about to take aim.",
+"It's far off, but nobody's hurrying me. I'll hit it."
+],
+"woman": [
+"I practise my aim at dusk, when nobody needs the target.",
+"You have the better spot. I can hit it from here.",
+"I've worked out the wind. Should I take the shot now?",
+"After I hit it, I'll go and fetch the shot back.",
+"I notice every little thing. It helps me aim."
+]
+},
+"check/ranged/risky": {
+"man": [
+"I can't aim with you all being so nice to me.",
+"I said I could see that far. It's a bit blurry.",
+"I pull my shots. I'm afraid of hitting something.",
+"One of you could aim better. I'll still shoot, if you like.",
+"What if I miss and there isn't another shot?"
+],
+"woman": [
+"I let go too early when I'm watched. You're all watching.",
+"I'm squinting, and I still can't see where to aim.",
+"My throws fall short. I never dare throw hard.",
+"If it goes wide, I'll aim again. If you let me.",
+"I've got one good throw in me. What if it's used up?"
+]
+},
+"check/ranged/worked": {
+"man": [
+"I hit it! Did I take somebody's turn?",
+"Dead centre! I wasn't showing off, I promise.",
+"I aimed there! I truly aimed exactly there!",
+"You can say it was your shot. I hit it for you.",
+"A hit from here! I'll go and collect it, you sit."
+],
+"woman": [
+"It missed all of you and hit. I'm so relieved.",
+"I hit it! Nobody has to be kind about it.",
+"They always had me carry the target. Now I've hit one!",
+"It's a hit! Can I be pleased for a moment?",
+"I trusted my own eye for once, and I hit it."
+]
+},
+"check/ranged/failed": {
+"man": [
+"I missed. You can all have your turn now.",
+"I think I aimed wide on purpose. I felt cruel.",
+"It flew past. I'll search until I find it.",
+"I rushed the shot. I thought I was boring you.",
+"That went nowhere near it. I'll practise on my day off."
+],
+"woman": [
+"My shot went over. I was so afraid of falling short.",
+"The wind pushed my shot. I saw it coming, too.",
+"Missed. Would you rather I never aimed again?",
+"That was our one good shot, and I've thrown it away.",
+"I missed. You're all too nice to say it."
+]
+},
+"check/roguery/likely": {
+"man": [
+"Nobody notices me in a room. I'll sneak past.",
+"I tell everyone I'm happy. I can manage one more lie.",
+"I'll leave a coin behind. I feel better about cheating then.",
+"I creep about anyway. I hate waking anybody.",
+"I'll sneak so quietly you'll forget I came."
+],
+"woman": [
+"I'll smile and agree, and slip my hand in.",
+"Everyone believes me. I feel bad, but it helps with lying.",
+"Locks like a gentle touch. I've got one of those.",
+"I've got a small lie ready. I'll confess it tonight.",
+"Can I borrow your lockpick? You'll get it back polished."
+]
+},
+"check/roguery/risky": {
+"man": [
+"If I'm caught sneaking, I'll confess to all of it.",
+"I can't lie to anybody who's nice to me. It may be nice.",
+"I'm meant to be sneaking. I'll say excuse me from habit.",
+"I've never stolen. I feel ill just thinking about it.",
+"I'm about to fib, and my ears are already burning."
+],
+"woman": [
+"What if it asks me if I'm lying? I'll say yes.",
+"My lockpick's only a hairpin. I was too embarrassed to say.",
+"I can't cheat at cards even when you let me.",
+"If it hears me creeping, pretend you don't know me.",
+"I always own up too soon. This fib won't last."
+]
+},
+"check/roguery/worked": {
+"man": [
+"I slipped by, and it doesn't know. Should I tell it?",
+"It believed me! I'd have believed me too. I feel awful.",
+"I cheated it. I'll make it up to it somehow.",
+"I sneaked past! Being overlooked was useful for once.",
+"I tricked it! Would it be odd to send a note?"
+],
+"woman": [
+"That was a lie, and I didn't go red!",
+"Quick fingers! I feel dreadful. A bit thrilled, too.",
+"It's fooled. You won't trust me less now, will you?",
+"Past it, on tiptoe, all the way! My toes hurt.",
+"I bluffed like I meant it, and it believed me!"
+]
+},
+"check/roguery/failed": {
+"man": [
+"I confessed. It hadn't even accused me yet.",
+"I crept straight onto the noisy bit. Typical me.",
+"It caught me stealing, so I handed it all back.",
+"It caught me creeping up, and I waved.",
+"I fibbed so badly that it pitied me."
+],
+"woman": [
+"It doubted me once, and my whole story fell apart.",
+"I bumped it while sneaking, and I begged its pardon.",
+"My lockpick's jammed in there. It was somebody's favourite.",
+"I tried to cheat it. I think it cheated me.",
+"It caught me cheating. I was about to let it win."
+]
+},
+"check/smithing/likely": {
+"man": [
+"I can bend it back after, if you liked it better.",
+"I always pumped the bellows for others. I watched closely.",
+"The hammering will be loud. You could walk on a bit.",
+"I'll file the edges too. Somebody could catch a sleeve.",
+"This metal bends if you're gentle. I'm very gentle."
+],
+"woman": [
+"I'll take the hot end. Burns don't bother me much.",
+"How far would you like it bent? I'll match it.",
+"I can hear where the iron's tired. I know that feeling.",
+"Small taps of the hammer. I don't want your heads aching.",
+"My file does everyone's knives. It'll do this too."
+]
+},
+"check/smithing/risky": {
+"man": [
+"I'm afraid of ruining good metal. It isn't even mine.",
+"I hammer too lightly. The iron just sits there.",
+"It needs more heat. I feel bad wanting a bigger fire.",
+"What if I bend it and can't bend it back?",
+"Any smith would say no to this. I said yes."
+],
+"woman": [
+"I think I'm about to burn my fingers. Don't fuss.",
+"This file's nearly smooth. I let everyone use it.",
+"The iron's groaning. I want to leave it alone.",
+"One crack, and you'll never hand me a hammer again.",
+"Is it hot enough to bend? I'll say yes and hope."
+]
+},
+"check/smithing/worked": {
+"man": [
+"It bent, and I didn't have to be rough with it.",
+"The metal's sound. I can sharpen all your blades tonight.",
+"I hammered it into shape! The smith won't believe it.",
+"Listen, it still rings! I was certain I'd crack it.",
+"That iron came round in the end. I only kept tapping."
+],
+"woman": [
+"The iron gave way, and I didn't!",
+"I've burnt my thumb, but it bent! Look at that!",
+"It's filed through. Nobody had to take over from me.",
+"It bent just so. I could make you a hook next.",
+"They called me soft at the forge. I bent this, though!"
+]
+},
+"check/smithing/failed": {
+"man": [
+"It snapped. You can dock my pay for the metal.",
+"I bent it too far. I was trying to be thorough.",
+"I let the iron go cold. I was listening to you all.",
+"My hammer left a great big dent. I'll own up to it.",
+"I've burnt my hand, and the metal's the same as ever."
+],
+"woman": [
+"It cracked. I felt it going, and I just kept hoping.",
+"I filed the good side away. You were too kind to say.",
+"Take my hammer away. I've only made it worse.",
+"I've warped it. I'll hammer all night to get it flat.",
+"I tapped and tapped. The iron never even noticed me."
+]
+},
+"check/spirit/likely": {
+"man": [
+"I always pray for others first. They know my voice.",
+"Would you like to be in the prayer? There's room.",
+"I'll do the kneeling. You can pray standing up.",
+"The spirits have never minded me calling late.",
+"One small blessing, that's all I'll ask them for."
+],
+"woman": [
+"I thanked the spirits this morning, so I can ask now.",
+"Which prayer do you like? I know all the short ones.",
+"The spirits are kind to me. I'll ask on your behalf.",
+"They can have my breakfast as an offering. I wasn't hungry.",
+"I learned a prayer for every spirit, so none's left out."
+]
+},
+"check/spirit/risky": {
+"man": [
+"What if the spirits are tired of me asking?",
+"I never ask them for anything big. This is big.",
+"If the spirits want something back, I'll agree to it. I know me.",
+"I'm behind on my promises to the spirits. They'll remember.",
+"I try to pray, and I end up apologising instead."
+],
+"woman": [
+"I mumble when I pray. They may not hear me.",
+"Spirits, you can ignore me. Only, not today?",
+"Shouldn't somebody holier be asking? I'll pray, though.",
+"I've called on them before, and they left. I'd understand.",
+"If my candle goes out, that's them saying no."
+]
+},
+"check/spirit/worked": {
+"man": [
+"They answered! I only prayed once, and so quietly.",
+"The blessing came. I told them you deserved it.",
+"The spirits stayed for my whole prayer. Nobody left.",
+"They helped! I owe them a hundred thank yous tonight.",
+"My prayer got through! I'll say one for each of you."
+],
+"woman": [
+"The spirits said yes! To me! I'd have accepted a no.",
+"Oh, spirits, that's too kind. You needn't have done so much.",
+"I prayed for something I wanted, and they weren't cross!",
+"That was the spirits, not me. I only knelt there.",
+"They blessed us! I'd only asked them to think about it."
+]
+},
+"check/spirit/failed": {
+"man": [
+"No answer. I'll fast tomorrow, if that pleases them.",
+"I prayed about being a bother, and never got to asking.",
+"The spirits said no. I wish I could say it like that.",
+"They ignored me. Did I kneel in the wrong place?",
+"The spirits have gone quiet. I hope I haven't hurt them."
+],
+"woman": [
+"The spirits came, and I told them not to trouble themselves.",
+"My prayer failed. Will you still let me say grace?",
+"I asked for too much. Forgive me, spirits. I'll manage.",
+"That blessing went sour. Let it fall on me.",
+"They didn't come. I'd been so polite in my prayer."
+]
+},
+"check/survival/likely": {
+"man": [
+"I'll get the fire going. I do it every night anyway.",
+"I can follow these tracks. You rest your feet.",
+"If it rains, you can all have my oilcloth.",
+"I always get the cold side of camp. I've learned plenty.",
+"I can follow the trail. I always watch where everyone goes."
+],
+"woman": [
+"I've checked the wind. I'll take the smoky side.",
+"I walk at the back, so I've read everyone's tracks.",
+"My snare's a gentle one. I couldn't use the other sort.",
+"I packed dry tinder for each of you. We'll only need mine.",
+"I'll scout the trail first. You'll hear me if it's bad."
+]
+},
+"check/survival/risky": {
+"man": [
+"My tinder got wet. I'd packed yours on top.",
+"I can't tell if these tracks are ours. Shall I guess?",
+"The last snare I set caught me. I'm nervous of this.",
+"It's a poor spot for a fire. I'll be the windbreak.",
+"This knot may slip. I'll stay and hold the rope, too."
+],
+"woman": [
+"I don't trust this weather, and I promised you a dry day.",
+"I've forgotten the knot. They'd shown me twice already.",
+"What if the trail splits? I'm hopeless at choosing.",
+"I'm a poor tracker. Nobody ever lets me walk in front.",
+"I set my snares too loose. I hate it hurting."
+]
+},
+"check/survival/worked": {
+"man": [
+"I found the trail! You can walk in front now.",
+"Fire's lit. You have the warm side, I've had my turn.",
+"That knot will hold you. I tested it on me.",
+"The kindling caught! I'd carried it all day, just in case.",
+"My snare did it, and it's hardly cross with me."
+],
+"woman": [
+"It lit! Stay there, I'll fetch more wood for everyone.",
+"I was correct about the weather! Nobody has to thank me.",
+"I led you by the tracks, and nobody's cross.",
+"It held! I learned that knot camping alone. This is nicer.",
+"The trail was there all along! Follow me, if you'd like."
+]
+},
+"check/survival/failed": {
+"man": [
+"That's all smoke and no fire. Move round, I'll sit in it.",
+"It came undone. I tie my knots too kindly.",
+"I followed the trail in a circle. I'll carry your packs.",
+"I read the wind all wrong. You can shout at me.",
+"My snare caught nothing. You can have my rations."
+],
+"woman": [
+"The fire died while I was asking who was cold.",
+"I've lost the trail. You can walk ahead of me now.",
+"I set that snare badly. I was hoping it wouldn't hurt.",
+"That was all the dry tinder. You must be so fed up.",
+"I saw the tracks turn, and I followed you instead."
+]
+},
+"check/tailoring/likely": {
+"man": [
+"I sew on everyone's buttons. I can stitch this too.",
+"Thread to match, or would you like it to show?",
+"Small stitches take longer, but you're worth it.",
+"The needle always gets me first. It won't get you.",
+"I've threaded the needle already, in case you asked."
+],
+"woman": [
+"I'll leave some slack in the seam, so nothing pinches.",
+"They bring me their torn things at bedtime. I sew fast now.",
+"Carry on with what you're doing. I can sew round you.",
+"I've saved every scrap of cloth you all threw out.",
+"If the stitching doesn't suit you, I'll unpick it all tonight."
+]
+},
+"check/tailoring/risky": {
+"man": [
+"This needle's blunt. I'll push until my thumb gives up.",
+"I may sew my own sleeve to it. I've done it before.",
+"Where do I cut? If I choose, it'll be a mistake.",
+"Don't tug at it after. My stitches give in easily.",
+"It's borrowed thread. What if I waste it all?"
+],
+"woman": [
+"I can't bear cutting into good cloth. It seems so final.",
+"Nothing I sew ever fits. I wear it so nobody's upset.",
+"I'll prick my finger and bleed on it. I always do.",
+"I said yes to sewing this. I can only darn socks.",
+"My thread's in a tangle. You must be tired of me."
+]
+},
+"check/tailoring/worked": {
+"man": [
+"All sewn up! I never had to bother you for scissors.",
+"It fits! I left room, in case you change your minds.",
+"The seam's closed. It's so small you needn't notice it.",
+"I sewed that! Has anyone else got a hole?",
+"It's stitched, and I only bled on my own cuff."
+],
+"woman": [
+"The patch matches! I'd been dreading your faces.",
+"I cut it in one go, and it's straight! I never dare!",
+"My hem's even. I'd like to be told so, just once.",
+"That leather gave in to me. A needle and me!",
+"There, it's mended. I'll do your gloves by morning."
+]
+},
+"check/tailoring/failed": {
+"man": [
+"The stitches came out. I hadn't dared pull them tight.",
+"I've made the hole bigger. I only meant to help it.",
+"I snapped your good needle. Have all of mine.",
+"I sewed it slowly so you'd like it, and it puckered.",
+"It doesn't fit. I guessed, I was too shy to measure."
+],
+"woman": [
+"I cut too much off. I was trying not to waste any.",
+"I've ruined the cloth. I'll weave you more, I'll learn.",
+"All those stitches, and it's come undone. I'll start over tonight.",
+"I ran out of thread. I'd mended everyone else's first.",
+"I've sewn the patch on crooked. I can't look at you."
+]
 }
 },
 "own": {

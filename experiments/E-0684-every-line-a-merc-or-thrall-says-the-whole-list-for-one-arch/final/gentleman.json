@@ -2430,6 +2430,762 @@
 "Do interrupt me, everyone. I go on so.",
 "Nearly broke a promise once. Dreadful feeling."
 ]
+},
+"check/alchemy/likely": {
+"man": [
+"Allow me. I've brought the proper powder.",
+"Do excuse the smell. It's a good sign.",
+"Three drops, stirred slowly. That should oblige us.",
+"I promised I'd measure properly, and I have.",
+"I'll uncork it slowly. No sense startling everybody."
+]
+},
+"check/alchemy/risky": {
+"man": [
+"I'm afraid this bottle may misbehave.",
+"Forgive me in advance for any bang.",
+"Fair warning, everyone. I don't know this powder well.",
+"I said I'd mix it, so I must. Oh dear.",
+"Would you kindly hold the cork? I'm rather nervous."
+]
+},
+"check/alchemy/worked": {
+"man": [
+"Splendid! It fizzed exactly as it should.",
+"I must thank whoever ground that powder so finely.",
+"There. And hardly any fumes, I'm glad to say.",
+"The mixture took. How very obliging.",
+"Thank you for waiting. That potion needed its time."
+]
+},
+"check/alchemy/failed": {
+"man": [
+"I do apologise for the smell.",
+"The mixture has rather let us down.",
+"Pardon me, everyone. I misjudged the powder.",
+"Kindly keep clear of the fumes. My fault entirely.",
+"It's curdled in the bottle. I'm dreadfully embarrassed."
+]
+},
+"check/animal-handling/likely": {
+"man": [
+"Good day to you. May I come closer?",
+"Lower your voices, please. Shouting upsets it.",
+"No ropes, thank you. I'd rather ask it nicely.",
+"I'll wait until it invites me to stroke it.",
+"After you, my friend. I'll walk at your pace."
+]
+},
+"check/animal-handling/risky": {
+"man": [
+"If it growls, I shall apologise and withdraw.",
+"Good day. I do hope you don't kick.",
+"Whatever it does to me, please don't strike it.",
+"My brother's dog never obeyed me either.",
+"Calming it may be beyond me, I'm sorry to say."
+]
+},
+"check/animal-handling/worked": {
+"man": [
+"How kind of it to let me near.",
+"Well done, you. Beautifully behaved.",
+"Calm as you please, and nobody raised a whip.",
+"Please don't crowd it. It's been very gracious.",
+"I must bring you an apple one day."
+]
+},
+"check/animal-handling/failed": {
+"man": [
+"I've offended it. I'm so sorry.",
+"It would rather not be handled. Fair enough.",
+"I spoke so softly, and it still took fright.",
+"My apologies. I should have let you sniff me.",
+"I whistled at it, like a lout. No wonder it's cross."
+]
+},
+"check/artistry/likely": {
+"man": [
+"Allow me to hum the note first.",
+"I was made to learn dancing. I'm glad now.",
+"This tune has never yet offended anybody.",
+"With your permission, I'll begin with the chorus.",
+"A short waltz, I think. Who'll partner me?"
+]
+},
+"check/artistry/risky": {
+"man": [
+"I must warn you, I sing rather flat.",
+"Please, feel free to cover your ears.",
+"Do forgive the high notes. I can't reach them.",
+"I promised a song, so I'll have to try.",
+"Would it be very rude to skip a verse?"
+]
+},
+"check/artistry/worked": {
+"man": [
+"You're too kind. Shall I take a bow?",
+"What a courteous listener! Not one yawn.",
+"That last note came out beautifully. I'm so pleased.",
+"The tune went down well. I'm quite touched.",
+"I'd gladly sing it again, if anyone wishes."
+]
+},
+"check/artistry/failed": {
+"man": [
+"My singing has given offence, I'm afraid.",
+"Not fond of music? I quite understand.",
+"Thank you for not booing. I'd have deserved it.",
+"Nobody clapped. That's perfectly understandable.",
+"I sang flat throughout. You were gracious to listen."
+]
+},
+"check/athletics/likely": {
+"man": [
+"Allow me. I've a good strong back.",
+"Please don't strain yourselves. I'll do the heaving.",
+"I've carried heavier trunks for perfect strangers.",
+"Pardon my grunting. It does help.",
+"One deep breath, and I'll put my shoulder in."
+]
+},
+"check/athletics/risky": {
+"man": [
+"It may be rather more than I can shift.",
+"Should I fall, please don't make a fuss.",
+"My legs say no, but I've given my word.",
+"Pardon me if I slip and say something dreadful.",
+"Is it ungracious to hope for a shorter climb?"
+]
+},
+"check/athletics/worked": {
+"man": [
+"Done! Do pardon my puffing.",
+"My legs held. I'm most grateful to them.",
+"Was I red in the face? It was worth it.",
+"Still strong enough to be useful. I'm so glad.",
+"I managed it! Let me catch my breath, then after you."
+]
+},
+"check/athletics/failed": {
+"man": [
+"Forgive my language. I slipped.",
+"It was a little too much for my back.",
+"Might I lean on someone? My legs have gone.",
+"It's beaten me fairly. I'm quite out of breath.",
+"My knees gave out. Carry on without me, do."
+]
+},
+"check/cooking/likely": {
+"man": [
+"Allow me to season it properly.",
+"Would anyone object to a little more salt?",
+"It'll smell delicious shortly. Do be patient.",
+"Nobody goes without. I'll cook plenty.",
+"I'll stir, you sit. Guests never help in my kitchen."
+]
+},
+"check/cooking/risky": {
+"man": [
+"I fear I'm about to burn it.",
+"Please don't feel obliged to eat this.",
+"Is that enough salt? Be honest with me.",
+"I'd hate to poison anybody. I'll taste it myself.",
+"Do be kind. My sauces usually curdle."
+]
+},
+"check/cooking/worked": {
+"man": [
+"Cooked to a turn, I'm delighted to say.",
+"The salt was just right. What a relief.",
+"It came out beautifully! After you, while it's hot.",
+"Bless whoever packed the pepper. It was perfect.",
+"I do love seeing good cooking appreciated."
+]
+},
+"check/cooking/failed": {
+"man": [
+"I can't serve that to anyone. I'm sorry.",
+"Rather too much salt. Forgive me.",
+"It's a touch burnt, I'm sorry to say.",
+"Please don't be polite. It tastes dreadful.",
+"I wouldn't offer that dish to my worst enemy."
+]
+},
+"check/crafting/likely": {
+"man": [
+"Might I borrow someone's hammer? I'll return it.",
+"I'll measure it again, if nobody minds waiting.",
+"Do excuse the hammering. I shan't be long.",
+"A few good nails should see it right.",
+"This wants a wooden peg. I'll whittle one directly."
+]
+},
+"check/crafting/risky": {
+"man": [
+"I can't honestly promise you this knot.",
+"Mind yourselves, please. My hammer tends to wander.",
+"I do worry that the nails won't hold.",
+"Would you think less of me if my planks collapsed?",
+"I said I'd mend it. I do hope I can."
+]
+},
+"check/crafting/worked": {
+"man": [
+"Every peg fits. How very satisfying.",
+"Good sound joinery. I'd put my name to it.",
+"I gave my word it would hold, and it holds.",
+"It's mended! Thank you for the loan of the hammer.",
+"Do lean on it. My knots won't mind."
+]
+},
+"check/crafting/failed": {
+"man": [
+"My knots have disgraced me. I apologise.",
+"I'm afraid I've bent every single nail.",
+"I measured wrongly. The blame is all mine.",
+"I promised you sound carpentry. I'm so ashamed.",
+"Do mind the splinters. That went rather badly."
+]
+},
+"check/doctor/likely": {
+"man": [
+"May I take your pulse? It won't hurt.",
+"A clean dressing and some quiet will do it.",
+"Say so, and I'll stop stitching at once.",
+"I'll explain each bandage as I go. It's only courteous.",
+"This tonic tastes vile, but it does work."
+]
+},
+"check/doctor/risky": {
+"man": [
+"I'm no surgeon, and it deserves one.",
+"This medicine may do no good, I fear.",
+"It's only fair to tell you, I've never set bones.",
+"Bear with me. I may have to bandage it twice.",
+"What if my stitches don't hold? I'd feel dreadful."
+]
+},
+"check/doctor/worked": {
+"man": [
+"Much better! Now, a little rest, if you'd oblige me.",
+"The stitches held. I'm so very glad.",
+"What a brave patient. Not one complaint.",
+"The medicine's working. You can all stop whispering.",
+"The bleeding's stopped. You bore it with great dignity."
+]
+},
+"check/doctor/failed": {
+"man": [
+"My treatment's done it no good at all.",
+"That was poor doctoring. You deserved far better.",
+"Oh, how clumsy. That stitch must come out.",
+"The medicine hasn't helped. I wish it had.",
+"I gave the wrong dose. I shan't make excuses."
+]
+},
+"check/intimidation/likely": {
+"man": [
+"I shall have to raise my voice, I regret to say.",
+"Kindly give way. I shan't ask so nicely twice.",
+"One stern look ought to be enough.",
+"I dislike making threats, but I do keep them.",
+"Excuse me a moment while I'm unpleasant."
+]
+},
+"check/intimidation/risky": {
+"man": [
+"I've never managed to sound properly threatening.",
+"Do I seem fierce? Be truthful.",
+"It may well laugh at me. I'll scowl regardless.",
+"Would a growl be too much? I'm poor at threats.",
+"My voice turns polite whenever I try to shout."
+]
+},
+"check/intimidation/worked": {
+"man": [
+"It gave way! I hardly had to shout.",
+"You see? A quiet warning was quite sufficient.",
+"I never meant to scare it so badly.",
+"That's enough scowling for one day. It worked.",
+"It took my threat seriously. How considerate."
+]
+},
+"check/intimidation/failed": {
+"man": [
+"I spoiled my own threat by saying kindly.",
+"It simply ignored my scowl. Well, good day, then.",
+"I raised my voice for nothing. How embarrassing.",
+"Quite unafraid of me. I can't help admiring that.",
+"My fiercest look, and it wasn't the least bit bothered."
+]
+},
+"check/leadership/likely": {
+"man": [
+"If everyone's agreeable, I'll take charge here.",
+"On my word, all together. Is everybody comfortable?",
+"Nobody goes ahead of me. That's an order.",
+"Kindly listen closely. I'll give the order once.",
+"I'll ask nothing of you I wouldn't do first."
+]
+},
+"check/leadership/risky": {
+"man": [
+"I've a plan. You're welcome to object to it.",
+"Will you still follow me if this goes badly?",
+"I'm not certain of my orders. Better you know.",
+"It may not heed my orders. I'll give them civilly.",
+"If my plan fails, the blame comes to me."
+]
+},
+"check/leadership/worked": {
+"man": [
+"Beautifully done, all of you. I only gave orders.",
+"You followed my lead so well. I'm honoured.",
+"Every order carried out, and not one cross word.",
+"The plan worked! You must take the credit.",
+"It listened, and I never had to bellow an order."
+]
+},
+"check/leadership/failed": {
+"man": [
+"My orders were muddled. You were right to hesitate.",
+"I led you badly there. You've been very patient.",
+"That was my plan, and it was a poor one.",
+"I said left and meant right. My mistake entirely.",
+"It wouldn't be led by me. I respect that."
+]
+},
+"check/lore/likely": {
+"man": [
+"How delightful! I read a whole book about this.",
+"The old histories are quite clear on this.",
+"Bear with me while I recall the right page.",
+"I'll read the old words aloud, with proper respect.",
+"Stop me if I lecture. This legend's a favourite."
+]
+},
+"check/lore/risky": {
+"man": [
+"I may mispronounce the old words and insult it.",
+"I returned that book before I'd finished it.",
+"Is it this legend or the other? I'm unsure.",
+"I shan't pretend to be a scholar. I'm guessing.",
+"The histories are vague here, and so am I."
+]
+},
+"check/lore/worked": {
+"man": [
+"The book was right! I should write to the author.",
+"So that's what the legend meant. What a privilege.",
+"I remembered the right page! I'm quite giddy.",
+"Whoever wrote that history down, I'm in their debt.",
+"The legend was true! I owe the librarian flowers."
+]
+},
+"check/lore/failed": {
+"man": [
+"That was the wrong legend. How discourteous of me.",
+"I misread the old writing. Most careless.",
+"I spoke as if I knew the history. I didn't.",
+"I've mispronounced the old words. Was that terribly rude?",
+"I've muddled the legend. Some poor scholar is wincing."
+]
+},
+"check/magic/likely": {
+"man": [
+"With your leave, I'll cast a small spell.",
+"Is anybody uneasy about magic? I can wait.",
+"A moment's hush, everyone. Spells dislike being interrupted.",
+"Good day! I'm going to try a little magic.",
+"I'll aim the magic well away from your toes."
+]
+},
+"check/magic/risky": {
+"man": [
+"This spell has embarrassed me before. Keep well back.",
+"I can't vouch for this spell. I wish I could.",
+"If my magic strays, duck. Don't stand on ceremony.",
+"Would you mind terribly if this spell misfired?",
+"It's only honest to say, my magic's unreliable."
+]
+},
+"check/magic/worked": {
+"man": [
+"The spell behaved itself perfectly. I'm delighted.",
+"There! I hope the magic didn't startle anyone.",
+"What a well-mannered spell! It did just as asked.",
+"It worked! I feel I should bow to the magic.",
+"My spell came off, and gently too. I'm relieved."
+]
+},
+"check/magic/failed": {
+"man": [
+"I owe everybody an apology for that spell.",
+"That wasn't the spell I had in mind.",
+"My magic's been terribly ill-mannered. I'm mortified.",
+"My magic went off sideways. Did it singe anybody?",
+"The charm fizzled. I'd announced it so grandly, too."
+]
+},
+"check/melee/likely": {
+"man": [
+"On guard! I shall give you a fair chance.",
+"I'll strike from the front, as one should.",
+"This is between us two. Nobody else strike it.",
+"I take no pleasure in hitting it. One blow, then.",
+"You may have the first swing, if you like."
+]
+},
+"check/melee/risky": {
+"man": [
+"I may lose this fight, but I'll lose it fairly.",
+"It could flatten me. Still, no hitting from behind.",
+"If I'm beaten, take no revenge on my account.",
+"Would you tell them I fought fairly? I'd like that.",
+"My guard's weak on one side. Don't tell it."
+]
+},
+"check/melee/worked": {
+"man": [
+"A clean blow! I hope it bears no grudge.",
+"That's enough. I won't hit it again.",
+"I won, and without a single low blow.",
+"Good fight! I'd shake your hand, if you'd let me.",
+"I've won the bout. Let me help you up."
+]
+},
+"check/melee/failed": {
+"man": [
+"Well fought! You've beaten me quite fairly.",
+"I lost. I could have hit low, but I wouldn't.",
+"I swung and missed. How dreadfully awkward.",
+"My blow did nothing. I won't stoop to kicking.",
+"Ow. I grant you, that round was yours."
+]
+},
+"check/mining/likely": {
+"man": [
+"Might I have the pickaxe? You're most kind.",
+"I'll dig slowly. There's no call to be rough.",
+"A polite tap first, to see how the rock answers.",
+"Turn your faces away, everyone. Chips may fly.",
+"Leave the digging to me. You've all walked far."
+]
+},
+"check/mining/risky": {
+"man": [
+"I'd never let you dig here. I'll go alone.",
+"My pickaxe and I are barely acquainted.",
+"This rock could crack the wrong way, I fear.",
+"Should the earth slip, save yourselves before the tools.",
+"Is it wise to dig here? I have my doubts."
+]
+},
+"check/mining/worked": {
+"man": [
+"Cleanly split! I could shake that pickaxe by the hand.",
+"The rock gave way most graciously.",
+"Not a pebble on anybody's toes. Good digging, that.",
+"That's the digging over! I'll tidy up the rubble.",
+"Solid rock, and it yielded! I'm honestly astonished."
+]
+},
+"check/mining/failed": {
+"man": [
+"I struck the rock in the wrong place. Inexcusable.",
+"Dust all over everyone. What dreadful digging.",
+"The rock won. I raise my pickaxe to it.",
+"I ought to have listened when the stone creaked.",
+"My pickaxe bounced straight off. How humbling."
+]
+},
+"check/nature/likely": {
+"man": [
+"I'll pick only the leaves we need, and no more.",
+"My garden taught me this. Roots first, then leaves.",
+"I know this herb. We're old friends.",
+"Would somebody carry these leaves? Gently, they bruise.",
+"It's the proper season for this root. We're in luck."
+]
+},
+"check/nature/risky": {
+"man": [
+"I grow roses. Wild roots are another matter.",
+"I may have picked a weed, to be frank.",
+"Has anybody here studied herbs? I'd happily give way.",
+"If these berries disagree with it, I'm to blame.",
+"The soil's wrong for this root. I'm uneasy."
+]
+},
+"check/nature/worked": {
+"man": [
+"The herb worked! I'll plant another in its place.",
+"Fresh leaves did the trick. I'm tickled pink.",
+"Nature's been most generous to us today.",
+"So that root does work! I'd only heard it praised.",
+"I knew that sap would help. Lovely stuff."
+]
+},
+"check/nature/failed": {
+"man": [
+"Those leaves did nothing. I'd said they would.",
+"Wrong root. I should have asked a gardener.",
+"That plant has made a fool of me.",
+"The herbs were past their season. I should have noticed.",
+"I've brewed the wrong leaf. Don't drink it, I beg you."
+]
+},
+"check/negotiation/likely": {
+"man": [
+"Good day! Might we come to an arrangement?",
+"Name your price. I won't insult you by haggling.",
+"You'll get an honest bargain from me, always.",
+"Let it make the first offer. That's only courteous.",
+"We'll shake on it and both go home happy."
+]
+},
+"check/negotiation/risky": {
+"man": [
+"I'm hopeless at haggling. I always offer more.",
+"My offer's a small one. I'm embarrassed to make it.",
+"It may refuse my terms. That's its privilege.",
+"What if I've nothing it wants? I'd hate to offend.",
+"I can't bluff about the price. I never could."
+]
+},
+"check/negotiation/worked": {
+"man": [
+"Agreed! Let's shake hands on it.",
+"We have a bargain, and I'll keep my side.",
+"It accepted our terms. What a pleasure to deal with.",
+"A bargain struck, and we're still on speaking terms.",
+"We've agreed a price! I never even had to haggle."
+]
+},
+"check/negotiation/failed": {
+"man": [
+"No bargain, then. Good day to you all the same.",
+"I offered too little. It was an insult, truly.",
+"It has every reason to refuse my terms.",
+"I admitted we'd pay double. There went the bargain.",
+"Our talks have broken down. I take the blame."
+]
+},
+"check/ranged/likely": {
+"man": [
+"Clear the way, if you would. I'm about to aim.",
+"It's a long shot, but a friendly wind.",
+"I prefer to be seen before I shoot.",
+"Is everyone behind me? Then I'll take aim.",
+"Good day, over there! I'm about to shoot."
+]
+},
+"check/ranged/risky": {
+"man": [
+"I can barely see that far, to be candid.",
+"If my shot goes wide, I'll fetch it myself.",
+"Heads down, everyone. My aim's been shocking lately.",
+"I'd hate to hit a passer-by. My aim wanders.",
+"Could we stand any closer? This shot worries me."
+]
+},
+"check/ranged/worked": {
+"man": [
+"Bang on the mark! Did you ever see the like?",
+"A hit! And I gave it proper warning.",
+"What a lovely straight shot. I surprised myself.",
+"I aimed for the kindest spot, and I hit it.",
+"I'm obliged to the wind. It carried my shot perfectly."
+]
+},
+"check/ranged/failed": {
+"man": [
+"Wide of the mark. I'd better go and fetch it.",
+"I missed. Your turn, if you'd care to shoot.",
+"If that landed in somebody's garden, I'll apologise in person.",
+"The wind took my shot. No, I aimed badly.",
+"I missed by a mile. You're kind not to laugh."
+]
+},
+"check/roguery/likely": {
+"man": [
+"I dislike picking locks, but I'm told I'm good.",
+"I'll sneak, then. It seems terribly ill-mannered.",
+"Look elsewhere, everyone. I'm about to cheat.",
+"One small fib, and I'll apologise to it afterwards.",
+"Nobody suspects a man who says good day."
+]
+},
+"check/roguery/risky": {
+"man": [
+"I blush when I lie. It always gives me away.",
+"If I'm caught cheating, I'll never live it down.",
+"I can't tell one lockpick from another, I confess.",
+"I've never told a convincing lie in my life.",
+"Cheating makes me sweat. It's bound to notice."
+]
+},
+"check/roguery/worked": {
+"man": [
+"The trick came off. I'm thoroughly ashamed of myself.",
+"It never noticed me sneaking. I'm oddly proud.",
+"I cheated, and it worked. I'd sooner not again.",
+"It swallowed every bit of that lie. Poor thing.",
+"Such nimble fingers! I hardly knew they were mine."
+]
+},
+"check/roguery/failed": {
+"man": [
+"Caught in a lie. I deserve to be.",
+"I coughed while sneaking. I had to excuse myself.",
+"I was sneaking, and I said good day. Habit.",
+"That's what comes of cheating. I had it coming.",
+"My fingers fumbled the trick. I'm no thief, clearly."
+]
+},
+"check/smithing/likely": {
+"man": [
+"Who has the small file? Ah, much obliged.",
+"I'll warm the metal first. Nobody likes being rushed.",
+"It only wants a little bending. No brute force.",
+"Metal gives if you ask it gradually. Watch.",
+"I pestered the village smith as a boy. It helps."
+]
+},
+"check/smithing/risky": {
+"man": [
+"One blow too many, and this metal will crack.",
+"I've ruined better iron than this, truthfully.",
+"A proper smith would be appalled. I'll try, though.",
+"Is the metal hot yet? I'd be guessing.",
+"I might burn myself. I'll try not to swear."
+]
+},
+"check/smithing/worked": {
+"man": [
+"It bent without complaint. What agreeable metal!",
+"That's fine metalwork, though it's vulgar to say so.",
+"Not one dent from my hammer! I'm overjoyed.",
+"I'd happily show that to a real smith.",
+"The iron came round in the end. Patience and a file."
+]
+},
+"check/smithing/failed": {
+"man": [
+"I've bent it out of shape. How mortifying.",
+"I hammered my own thumb. You may laugh.",
+"The metal snapped. I was too heavy-handed with it.",
+"Any smith would weep at my hammering. I nearly did.",
+"I let the iron go cold. That was careless."
+]
+},
+"check/spirit/likely": {
+"man": [
+"Good day, spirits. Might we trouble you briefly?",
+"I'll say a prayer for it, and for you.",
+"One ought to kneel when asking heaven a favour.",
+"They've always answered when I've prayed politely.",
+"Join me in the prayer, or don't. Nobody's obliged."
+]
+},
+"check/spirit/risky": {
+"man": [
+"I only pray when I need something. It's shameful.",
+"The spirits owe me nothing. They may well decline.",
+"If this prayer angers them, let them blame me alone.",
+"Would heaven listen to a stranger? I'm not certain.",
+"I'm out of practice at praying. It may show."
+]
+},
+"check/spirit/worked": {
+"man": [
+"The spirits have been so gracious. I'm humbled.",
+"My prayer was heard! I'll gladly return the kindness.",
+"Welcome, spirits, and bless you for coming.",
+"Such courtesy from above! I prayed, and they came.",
+"A prayer answered. I'm lost for words, truly."
+]
+},
+"check/spirit/failed": {
+"man": [
+"No answer to my prayer. They must be busy.",
+"I fear I've disturbed the spirits. I'll apologise tonight.",
+"That prayer was too hasty. I never even knelt.",
+"The spirits declined. One can't insist.",
+"I asked heaven for too much. It was greedy."
+]
+},
+"check/survival/likely": {
+"man": [
+"Come and share my fire, everyone. It'll soon be lit.",
+"I can follow these tracks. Would you care to join me?",
+"I'll set the snare gently. I won't have it suffer.",
+"I know a good knot for this. It unties easily, too.",
+"We'll bury the ashes after. One leaves a camp tidy."
+]
+},
+"check/survival/risky": {
+"man": [
+"I was raised indoors. This fire may never catch.",
+"These tracks baffle me. I may lead you astray.",
+"I may need to borrow tinder. I'm wasting ours.",
+"I've never set a snare. It always seemed unsporting.",
+"I'm a poor judge of weather. Keep your blankets close."
+]
+},
+"check/survival/worked": {
+"man": [
+"The fire's caught! Come, take the warmest place.",
+"That was the true trail! You were good to trust me.",
+"My snare worked. I'll take it down before we leave.",
+"That knot did us proud. A poacher kindly taught me.",
+"I made fire! I'd like to invite the neighbours."
+]
+},
+"check/survival/failed": {
+"man": [
+"The fire's gone out. You must have my blanket.",
+"I've mistaken the trail. Do rest your feet awhile.",
+"An empty snare. I'm half relieved, I admit.",
+"All smoke and no flame. I apologise to your eyes.",
+"I ought to have asked a hunter about those tracks."
+]
+},
+"check/tailoring/likely": {
+"man": [
+"Hand me the needle, and we'll have it respectable.",
+"Tiny stitches, so the mend won't embarrass anybody.",
+"I carry spare thread. Somebody always needs it.",
+"Would you like the seam hidden? I can manage that.",
+"I'll measure twice before I cut. It deserves the trouble."
+]
+},
+"check/tailoring/risky": {
+"man": [
+"I can sew on a button. This is beyond that.",
+"My seams wander. You'd be kind not to look.",
+"What if I spoil good cloth? I'd have to replace it.",
+"This leather may be too tough for my needle.",
+"I've knotted the thread already, I'm ashamed to say."
+]
+},
+"check/tailoring/worked": {
+"man": [
+"A neat seam! It could be worn to dinner.",
+"There, all sewn up. You'd hardly see the join.",
+"The stitches are straight! I'd happily sign them.",
+"All stitched, and no trouble at all. I enjoy sewing.",
+"I cut the cloth perfectly. I could embrace somebody."
+]
+},
+"check/tailoring/failed": {
+"man": [
+"My seam's come apart. I wouldn't charge for that.",
+"I've sewn it crooked. Hand it back, I'll unpick it.",
+"I cut the cloth too short. I'll buy more.",
+"Those stitches are a disgrace. I'd blush to show them.",
+"The needle broke. I'd borrowed it, too. Oh dear."
+]
 }
 },
 "own": {

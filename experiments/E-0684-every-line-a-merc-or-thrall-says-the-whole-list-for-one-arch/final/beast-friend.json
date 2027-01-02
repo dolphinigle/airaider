@@ -4218,6 +4218,1350 @@
 "I always bow to the bull. He likes good manners.",
 "Easy, Thistle. It was only a door."
 ]
+},
+"check/alchemy/likely": {
+"man": [
+"Easy now, little bottle. No growling until I say.",
+"I mix this powder for sore paws. It's very gentle.",
+"Would a dog sneeze at this? No? Then it's ready.",
+"I've named this bottle, so now it has to behave.",
+"Good potion. Stay. Stay..."
+],
+"woman": [
+"Let me sniff it first, the way a dog would.",
+"I learned my powders curing a goat's cough. I'll manage.",
+"Who's a good little potion? You'll bubble nicely for me.",
+"Keep any animals back, please. The smoke stings their eyes.",
+"Three drops, like for a poorly lamb."
+]
+},
+"check/alchemy/risky": {
+"man": [
+"A dog would run from this smell. Maybe we should.",
+"Please don't bite, bottle. I'm not sure of you.",
+"I only know the doses for sheep. This could go badly.",
+"Sniff, then stir. Or was it stir, then sniff?",
+"Careful, potion. I'd like us to part as friends."
+],
+"woman": [
+"This powder doesn't like me. I'll try anyway.",
+"What if the fumes hurt something small in the grass?",
+"Nice potion. Gentle potion. Please don't go off.",
+"I've never tried this mixture without a cow to ask.",
+"These fumes worry me. My nose keeps wrinkling up."
+]
+},
+"check/alchemy/worked": {
+"man": [
+"Good potion! Who's a clever potion? You are!",
+"That's the powder I use for fleas. It worked!",
+"It worked, and it wouldn't even sting a wet nose.",
+"It smells like warm hay! The mixture came out perfectly.",
+"It fizzed, and then it curled up quietly. Lovely mixture."
+],
+"woman": [
+"It fizzed just when I asked. What a good bottle!",
+"The right dose! I measured it as if for a kitten.",
+"You did it, little drops. I'm so proud of you.",
+"It took! Can I keep the rest for sore hooves?",
+"My potion took! I could roll about in clover."
+]
+},
+"check/alchemy/failed": {
+"man": [
+"Bad potion. No, not bad. I mixed you wrong.",
+"I gave it a horse's dose. That was too much.",
+"Oh, that smell. Every dog for miles will be upset.",
+"It hissed at me, and I kept pouring. My fault.",
+"Down, bottle! Down! Oh, it won't listen."
+],
+"woman": [
+"I should've sniffed the powder first. A dog would have.",
+"The mixture's spoiled. Please don't let anything lick it up.",
+"I'm sorry, birds. I didn't mean to make that stink.",
+"Wrong bottle! That one's for worms.",
+"That mixture only works on sheep, then. I'm sorry."
+]
+},
+"check/animal-handling/likely": {
+"man": [
+"Hello, you. Do you like behind the ears?",
+"Who's a good boy? We're going to be friends.",
+"It wants to sniff me first. That's only polite.",
+"I'll look away first, so it knows I'm no trouble.",
+"It's making up its mind about me. I'm in no hurry."
+],
+"woman": [
+"Can it come home with us after? I'll feed it.",
+"Everyone pats the head first. I start at the shoulder.",
+"It's only saying it's nervous. I'll say hello slowly.",
+"I'll stand sideways. Front on looks rude to them.",
+"You come to me, sweetheart. I've got all day."
+]
+},
+"check/animal-handling/risky": {
+"man": [
+"It doesn't want stroking. I'll ask, but it may say no.",
+"Oh, please don't bite me. I like you already.",
+"I've been bitten by friendlier ones. Still, hello, you.",
+"It thinks I'll hurt it. What if I can't explain?",
+"What if this is the first one that won't like me?"
+],
+"woman": [
+"Easy, love. You're frightened, and I am a bit, too.",
+"If it goes for me, don't hurt it. Promise?",
+"I don't know where it likes scratching. I could get bitten.",
+"It's telling me to go away, and I'm not listening.",
+"It's had enough of strangers, and now here I come."
+]
+},
+"check/animal-handling/worked": {
+"man": [
+"There's a good boy! I knew you were friendly.",
+"It says we can be friends now. I said yes.",
+"Can we keep it? It's stopped being scared of me.",
+"It was never cross. It just wanted asking nicely.",
+"Good, gentle thing. I've already thought of a name for you."
+],
+"woman": [
+"You trusted me! Oh, you lovely, brave thing.",
+"It likes me! I'm going to be happy all week.",
+"It smelled my other animals on me. That settled it.",
+"Nobody pat it yet, please. It's only just said yes.",
+"People call me soft for talking to animals. It listened, though!"
+]
+},
+"check/animal-handling/failed": {
+"man": [
+"It said no, and I kept my hand out. Silly.",
+"Don't be cross with it. I'm the one who misread it.",
+"Bad manners, me. I never let it sniff me first.",
+"I thought it wanted a cuddle. It really, really didn't.",
+"Back up, everyone. I've crowded it, and it's had enough."
+],
+"woman": [
+"I stared at it. You should never stare. Poor thing.",
+"Oh, sweetheart, no! I wasn't going to hurt you.",
+"It's got no reason to trust me now. I hate that.",
+"If I were it, I'd growl at me too.",
+"I talked it into a worse temper. Goats never mind me."
+]
+},
+"check/artistry/likely": {
+"man": [
+"Dogs howl along to this song. You can too.",
+"I'll whistle it the blackbird's tune. I know it all through.",
+"This song's for you, boy. Ready? Ears up!",
+"I can dance like a crane. Give me some room.",
+"I'll hum my bedtime tune. Even hedgehogs uncurl for that."
+],
+"woman": [
+"The cows always came over when I played this tune.",
+"Shall I do my owl? Everyone likes my owl.",
+"Hush, all of you. I sing softly, like to a foal.",
+"I'll act the fox, and the hen as well.",
+"Clap along, paws together! I've danced this at three fairs."
+]
+},
+"check/artistry/risky": {
+"man": [
+"Even my dog leaves when I sing. Sorry, everyone.",
+"I can only paint sheep. What if it wants something else?",
+"My singing upset a donkey once. I still feel bad.",
+"I only know songs about ducks. Will that be enough?",
+"If it hates my singing, I'll stop at once. Poor thing."
+],
+"woman": [
+"I've only ever danced for chickens. They weren't very strict.",
+"Somebody howl with me? I can't hold a tune alone.",
+"Please like my song. The geese didn't.",
+"I have to act, and I can only do animals.",
+"I always howl the chorus. I can't seem to help it."
+]
+},
+"check/artistry/worked": {
+"man": [
+"You liked my song! Who's got good ears? You have!",
+"I sang like a skylark! Do you think one heard?",
+"It listened to my whole song! What a good, patient love.",
+"The snail song did it! I knew that was a good one.",
+"I danced, and my paws went where I wanted! All of them!"
+],
+"woman": [
+"I danced like a hare in spring! I feel wonderful.",
+"What a good listener. I'd sing to you any time.",
+"I sang it all, and I put the barking in!",
+"My acting was good, wasn't it? I was being a swan.",
+"The cows were right about my voice. Bless them."
+]
+},
+"check/artistry/failed": {
+"man": [
+"I sang too loudly. I forget not everyone's a cow.",
+"My whistling came out wrong. I think I insulted a blackbird.",
+"Oh. That tune only works on horses, doesn't it?",
+"Was that my singing? I thought something was in pain.",
+"I danced it like a goose. I'd practised a swan."
+],
+"woman": [
+"I forgot the words and mooed. I'm so embarrassed.",
+"That was meant to be a nightingale. I croaked it.",
+"My dancing frightened it. I'll sit down now. Easy, sweetheart.",
+"I howled where I should've hummed. It's gone all sulky with me.",
+"That was my best owl, and it wasn't fooled at all."
+]
+},
+"check/athletics/likely": {
+"man": [
+"I've carried a calf uphill in the snow. I'll manage.",
+"I learned to climb by following goats. Watch this.",
+"Up we go, legs! Good legs. Good boys.",
+"Let me push. I've shifted a lot of sleepy cows.",
+"Let me have a good stretch, front paws, then back. Ready!"
+],
+"woman": [
+"Heels down and lean in, like with a stubborn mule.",
+"Cats never rush a jump. I'll look twice, then go.",
+"I've bathed some very big dogs. My grip's good.",
+"Can I run now? I've been wanting to all day!",
+"I'll tread softly going over. There may be beetles."
+]
+},
+"check/athletics/risky": {
+"man": [
+"I'm more of a duck than a squirrel. I might fall.",
+"Goats make climbing look easy. I'm not a goat.",
+"I've only ever lifted lambs. This could be too much.",
+"If I tumble, please check I haven't squashed anybody small.",
+"I didn't stretch. Kittens always stretch. I may pull something."
+],
+"woman": [
+"I wish I had four feet. Two might not be enough.",
+"I can push like a pony. Only a small one, though.",
+"Cats land on their feet. I don't. Stand back, please.",
+"I'm not fast. Even my hens could outrun me.",
+"Talk to me nicely while I lift? It helps horses."
+]
+},
+"check/athletics/worked": {
+"man": [
+"Good arms! Good legs! Extra supper for all of you.",
+"I was as quick as a hare! Can I tell everyone?",
+"All that carrying sheep made me strong! I never knew.",
+"I want to roll in the grass. That went so well!",
+"Phew! Somebody pat my back. I was strong, wasn't I?"
+],
+"woman": [
+"Did you see? My feet were as clever as a pony's!",
+"All those years chasing loose pigs! My legs remembered.",
+"Phew! I'm panting like a dog, and just as happy.",
+"I was strong as an ox! Me!",
+"I managed it! I'd like my head scratched, please."
+]
+},
+"check/athletics/failed": {
+"man": [
+"My legs said no, like a donkey does.",
+"I run better with a dog in front. I'm sorry.",
+"That was too much for my arms. I need an ox.",
+"Down I went! Did I land on any snails?",
+"My arms have gone floppy as kittens. I couldn't do it."
+],
+"woman": [
+"Poor arms. You tried. Good arms. Rest now.",
+"My strength ran out. I'd never push a horse that hard.",
+"I puffed out too soon. Dogs know to pace themselves.",
+"Squirrels never lose their grip. How do they do it?",
+"My paws slid out from under me. I felt so silly."
+]
+},
+"check/cooking/likely": {
+"man": [
+"Any dog would be sitting nicely for this smell.",
+"I cook for fussy cats. I can cook for this.",
+"Simmer, stew. Gently. Good stew, that's it.",
+"Nobody's burning their tongue. I always cool the bowl for strays.",
+"I can cook with a kitten up my sleeve. This is easy."
+],
+"woman": [
+"Who's hungry? Who is? I'm going to cook!",
+"No meat in my pot, but you'll like it. I promise.",
+"Pigs taught me which mushrooms to eat. I trust pigs.",
+"I'll warm it like milk for lambs, never too hot.",
+"A little honey, I think. The bees can spare it."
+]
+},
+"check/cooking/risky": {
+"man": [
+"I mostly cook for pigs. Please don't expect too much.",
+"Can people eat this? I only know that goats can.",
+"If a dog wouldn't eat it, please don't you.",
+"How much salt? I only know how much cows like.",
+"I'll probably burn it. Horses like their dinner cold."
+],
+"woman": [
+"Don't boil over, little pot. Please be good for me.",
+"I've made bran mash and nothing else. Wish me luck.",
+"I wish I had a dog's nose. Has this turned?",
+"Nobody beg for a taste yet. It might upset your tummy.",
+"I usually cook for anyone who'll lick a bucket. This worries me."
+]
+},
+"check/cooking/worked": {
+"man": [
+"Tastes lovely! I'd give that to my best dog.",
+"It came out tasty! Please leave some for the mice.",
+"I licked the spoon twice, like a cat with cream.",
+"Good soup! Good boy! You turned out beautifully.",
+"It's not mash at all! It's a real dinner!"
+],
+"woman": [
+"The seasoning's just right. I could purr.",
+"Who wants a taste? Sit nicely, and I'll come round.",
+"That smells so good, we might get foxes. I hope so.",
+"Soft, warm and not burnt. A lamb could eat that.",
+"I can cook for people! I thought it was only pigs."
+]
+},
+"check/cooking/failed": {
+"man": [
+"It's burnt. Even the pigs would look at me sadly.",
+"It's gone bad. Please don't feed that to any dogs.",
+"It's as chewy as a bridle. I've tasted one.",
+"It tastes of pond. Would ducks like it, maybe?",
+"That's not supper. I wouldn't put that down for a stray."
+],
+"woman": [
+"It boiled over. I was talking to a beetle.",
+"I salted it for cattle. I'm so sorry, everyone.",
+"Nobody lick that spoon. I mean it. Leave it!",
+"Oh, poor supper. I left you on the heat too long.",
+"I put hay in it. It smelled so lovely. Nobody can eat that."
+]
+},
+"check/crafting/likely": {
+"man": [
+"I built a hedgehog house once. This is nearly the same.",
+"No nails sticking out, please. Somebody might catch a paw.",
+"I'll tie it like a halter, firm but never tight.",
+"Good wood. You don't mind a little nail, do you?",
+"I'll stroke the wood along the grain before I peg it."
+],
+"woman": [
+"I've mended every fence my goats broke. I'm ready.",
+"Pass the rope? I'll plait it like a pony's tail.",
+"Any woodworm in there? Come out, loves. I'm about to saw.",
+"Can I drill a little hole in it for bees?",
+"A few pegs, like on my rabbit hutch. That's still standing."
+]
+},
+"check/crafting/risky": {
+"man": [
+"Spiders tie better knots than me. This could slip.",
+"My fences only stop sheep who want to stay.",
+"Please stay in, nail. Stay. I'm not sure it will.",
+"I've only ever built for mice. This worries me.",
+"My ramps are always too steep for ducklings. This worries me."
+],
+"woman": [
+"I let the puppies chew my good rope. This may snap.",
+"Where would a beaver start? I honestly can't tell.",
+"Be nice, hammer. You bit me last time.",
+"I measured it in paws. That could be a mistake.",
+"If my ropes give way, jump clear like frogs."
+]
+},
+"check/crafting/worked": {
+"man": [
+"It's holding! Good nails. Good rope. Good everybody.",
+"That's stronger than my hen house. No fox could shift it.",
+"I did the joints like a beaver would. They held!",
+"No splinters! A cat could rub her face on it.",
+"I told that knot to stay, and it stayed!"
+],
+"woman": [
+"I mended it! Do you think swallows will move in?",
+"Even a goat couldn't chew through my knots. I'm so pleased.",
+"It's solid! I want to build kennels for everyone.",
+"Clever wood. You held together so nicely for me.",
+"It doesn't wobble! I could rub my back on that."
+]
+},
+"check/crafting/failed": {
+"man": [
+"My joints fell apart. I'm glad nobody was nesting there.",
+"Naughty nail. No, I hit you crooked. I'm sorry.",
+"My knot let go. I'd have lost a horse by now.",
+"A beaver would've done that better with just teeth.",
+"I sawed it wrong. The mice can have the bits."
+],
+"woman": [
+"The rope slipped, like a pup out of a collar.",
+"Oh dear. My goats leave fences looking better than that.",
+"My nails fell out! Find them before somebody's paw does.",
+"The wood cracked! I hope I didn't frighten any woodworm.",
+"I can't mend it. I wish stroking it would help."
+]
+},
+"check/doctor/likely": {
+"man": [
+"I've splinted a heron's wing. I can do this.",
+"You can growl while I bandage you. I won't mind.",
+"Hold still, my lovely. This ointment smells of honey.",
+"I always let them sniff the bandage before it goes on.",
+"I'll stroke you until the medicine works. It won't be long."
+],
+"woman": [
+"Don't lick the ointment off afterwards. Everybody tries.",
+"Let me feel for the break. Badgers let me.",
+"Once you're bandaged, you can sleep in my bed.",
+"My mare ate four bandages. I've brought spares for you.",
+"Chin up, medicine down. Then you get a treat."
+]
+},
+"check/doctor/risky": {
+"man": [
+"I've stitched a mule, but never anything like this.",
+"What if I miss the sore place? Hens always hide theirs.",
+"I nursed a sparrow all night once. It wasn't enough.",
+"Bite my sleeve if the stitches are bad. They may be.",
+"My bandages fall off hedgehogs. I'm worried about this one."
+],
+"woman": [
+"Be brave for me, darling. I'm not sure I can heal this.",
+"I've only ever set wings. This could heal crooked.",
+"Could somebody stroke it? My stitching may not be gentle.",
+"I don't know if my herbs are strong enough. Oh, sweetheart.",
+"I lost a foal I was nursing. I'm scared of that again."
+]
+},
+"check/doctor/worked": {
+"man": [
+"The medicine worked! I could kiss you on the nose.",
+"Bandaged, and you didn't bite me once. What a good boy!",
+"It's breathing easier. That's my favourite sound, after purring.",
+"You'll heal, my friend. You'll be galloping in a week.",
+"My stitches held! That old mule was good practice."
+],
+"woman": [
+"All bandaged! Now, no chewing it. I mean you.",
+"The medicine took! I'm going to cry on somebody's horse.",
+"It'll heal! It can have my bed until it's stronger.",
+"Clever body. I cleaned the wound, and you did the rest.",
+"That's you patched up. You were braver than any bull."
+]
+},
+"check/doctor/failed": {
+"man": [
+"The splint's slipped. Oh, darling, I know. I know.",
+"It won't take the medicine from me. Even hedgehogs take it.",
+"My cure made it worse. I feel sick about it.",
+"Bad stitches, not a bad patient. You were so good.",
+"My ointment stung it, and now it doesn't trust me."
+],
+"woman": [
+"I bandaged it too tightly. No wonder it's cross with me.",
+"Those herbs cured my donkey. Why didn't they help you?",
+"I can't heal this one. Let me just sit with it.",
+"The medicine's not working. Come on, sweetheart, try for me.",
+"I set that badly. I'd never forgive a farrier for it."
+]
+},
+"check/intimidation/likely": {
+"man": [
+"I can hiss like a swan. Everyone moves for a swan.",
+"Arms up, big voice. That's how you send off a bear.",
+"Don't worry, I'll only growl at it. I won't mean it.",
+"I'll stare it down, like a tomcat on a wall.",
+"My bark's very good. Cover your ears."
+],
+"woman": [
+"Nobody expects a growl from me. That's why it works.",
+"I'll stamp, like a cross rabbit. It's a real warning.",
+"One big roar, and then I'll be friends with it again.",
+"I don't like frightening anybody. I'll show my teeth quickly.",
+"Watch me puff up. Even a robin can look fierce."
+]
+},
+"check/intimidation/risky": {
+"man": [
+"My growl always turns into a hello. That could be trouble.",
+"Kittens hiss better than I do. It may not be scared.",
+"I have to scare it, and I'd rather stroke it.",
+"What if I roar, and it roars back?",
+"Grr. Was that frightening? Be honest with me."
+],
+"woman": [
+"It'll hear I'm soft. My hens do, whenever I shout.",
+"How do badgers look so fierce? I can't do it.",
+"If my growling makes it angry, I won't blame it.",
+"I'm going to threaten you now. I don't think I'll manage.",
+"I've practised snarling, and it always comes out as a yawn."
+]
+},
+"check/intimidation/worked": {
+"man": [
+"It backed off! I growled, and I meant it, too.",
+"You can stop worrying now. I'd never really bite you.",
+"My swan hiss worked! My throat's sore, but it worked!",
+"I scared it. Can I give it a biscuit now?",
+"It listened to my wolf voice. I don't like using it."
+],
+"woman": [
+"I roared, and it worked! Did I sound like a bear?",
+"It's all right, I've finished being fierce. Come here, you.",
+"One look at my teeth, and it gave in.",
+"I feel awful for frightening it. I'll be extra gentle now.",
+"I stared it down like a broody hen! It believed me!"
+]
+},
+"check/intimidation/failed": {
+"man": [
+"I growled, and it thought I was playing.",
+"It's not scared of me. Nothing ever is, not even mice.",
+"My roar came out all squeaky. I sounded like a bat.",
+"Now it's cross, and I can't blame it. I shouted.",
+"I showed my teeth, and then I smiled. I couldn't help it."
+],
+"woman": [
+"I hissed at it, and now it's braver than before.",
+"It knew I was bluffing. Horses always know, too.",
+"I called it a good boy halfway through threatening it.",
+"I puffed myself up like an owl. It didn't care.",
+"Scaring it didn't work. Can I try a cuddle instead?"
+]
+},
+"check/leadership/likely": {
+"man": [
+"Follow me like ducklings, all in a line.",
+"I'll give the orders softly. Horses listen better that way.",
+"Walk on, everyone! I know where I'm taking you.",
+"Listen to me, you lot, and you'll all get a pat.",
+"Ears up, everybody. I'll give the order, and we'll go together."
+],
+"woman": [
+"A herd follows whoever's calm. That's me today, so follow.",
+"You're my pack today. Keep together and listen for my whistle.",
+"No shouting from me. One clear order, then a treat.",
+"The slowest sets our pace. Donkeys do it that way.",
+"Eyes on me, everybody. Good! Puppies take much longer."
+]
+},
+"check/leadership/risky": {
+"man": [
+"Ducklings follow me by mistake. Will you do it on purpose?",
+"If my orders sound silly, bark, and I'll stop.",
+"I'm no lead horse. I'm happier in the middle.",
+"I give one order, and then I start fussing everybody. Bear with me.",
+"You need a leader who barks. I mostly mumble and offer crusts."
+],
+"woman": [
+"When I give orders, puppies climb on me. This may not work.",
+"You'd all follow a good collie. I'm not sure about me.",
+"I could lead us into trouble. Ducks do it every spring.",
+"It needs a firm order. I only know how to coax.",
+"Tell me if I'm leading badly. A horse would just stop."
+]
+},
+"check/leadership/worked": {
+"man": [
+"You all came when I called! Good, good, everybody good!",
+"It did as I asked! I only used my bedtime voice.",
+"Look at us, moving together like starlings! I led that!",
+"I gave orders all by myself! I'll tell the donkey.",
+"What a lovely pack you are. You did everything I asked."
+],
+"woman": [
+"So that's how a lead mare feels. I liked it!",
+"You followed my plan beautifully. Biscuits for the whole herd.",
+"One whistle, and everyone knew what to do! Clever, clever you.",
+"It did what I told it! My cat never has.",
+"I led you, and I counted you like chicks. All here!"
+]
+},
+"check/leadership/failed": {
+"man": [
+"I gave the order, and you scattered like hens. My fault.",
+"It won't be told. Not by me, anyway. Cats are the same.",
+"I whistled the dinner signal by mistake. No wonder you're confused.",
+"That plan can go back in its kennel. It didn't work.",
+"I led us like a lost gosling. Forgive me."
+],
+"woman": [
+"My voice went soft halfway through the order. It noticed.",
+"Come back, everyone. My plan had you running like rabbits.",
+"Ducklings would've listened to me. This didn't.",
+"It wanted a proper order, and I only coaxed it.",
+"The old mare should lead next time. I made a mess."
+]
+},
+"check/lore/likely": {
+"man": [
+"I know this story! There's a talking hare in it.",
+"Somebody drew snails all round this page. I remember it.",
+"I've read this legend to my cat. She liked the ending.",
+"There's a chapter on this, just after the one about dragons.",
+"I know this legend. The monster only wanted company, poor love."
+],
+"woman": [
+"I borrowed the book for the owls, but I read this too.",
+"This legend has a wolf who gets blamed. I know it well.",
+"Old writing looks like bird tracks. I'm good at tracks.",
+"I learned this history with a ferret asleep on the book.",
+"I'll tell it the old story. Everyone likes being read to."
+]
+},
+"check/lore/risky": {
+"man": [
+"A donkey ate the end of that book. I'll have to guess.",
+"I only remember the parts with horses. That may not help.",
+"Is this the legend with the swan, or the other one?",
+"Hoofprints I can read. Old writing scares me a bit.",
+"I only learned the legend's growly voices. I'm hazy on the rest."
+],
+"woman": [
+"I only looked at that book's pictures. The otter was lovely.",
+"What if the scholars got it muddled? They say bats are blind.",
+"I know the old rhyme, but is it three ravens or four?",
+"I always hurry past the battles. What if it's in the battles?",
+"I know the legend's monsters by name, but not much else."
+]
+},
+"check/lore/worked": {
+"man": [
+"The legend was right! I always believed that hare.",
+"I read it correctly! Bookworms, I forgive you everything.",
+"So that old story's real! Then the kind dragon's real, too!",
+"I remembered the whole chapter! My cat sat on it for weeks.",
+"The old writing made sense! It was like tracks in snow."
+],
+"woman": [
+"It was on the page about owls! I remembered!",
+"That old rhyme was true, ravens and all! I'm so happy!",
+"All that reading in the stable helped! The mare will be proud.",
+"That's just how the legend goes! I could roll over with joy.",
+"I knew the old words! I'd only ever whispered them to kittens."
+]
+},
+"check/lore/failed": {
+"man": [
+"I mixed up my legends. I was thinking of the swan one.",
+"I read the old word as hedgehog. It wasn't hedgehog.",
+"The book didn't say that at all. I've upset it.",
+"I must have made that legend up for the foals. Oh dear.",
+"I forgot the chapter. I only remember the beetle on the page."
+],
+"woman": [
+"I trusted the book over my own nose. A fox wouldn't.",
+"My history's full of holes. Moths must have been at it.",
+"I told it somebody else's legend, and now it's offended.",
+"I learned the wrong legend. All those evenings reading to the hedgehog!",
+"I put the growl in the wrong verse. The old rhyme's ruined."
+]
+},
+"check/magic/likely": {
+"man": [
+"Come on, spell. Out you come. Nobody's going to chase you.",
+"Magic's like a shy cat. I sit quietly, and it comes.",
+"I cast this for the fireflies once. They loved it.",
+"Can you feel my spell purring? That means it's happy.",
+"No sudden moves. I don't want to startle the magic."
+],
+"woman": [
+"I'll cast it softly. There could be moths asleep nearby.",
+"This spell's house-trained. I raised it myself.",
+"I've come out in gooseflesh. The magic's awake!",
+"I'll ask the magic kindly. It doesn't like being ordered about.",
+"Curl up in my hands, magic. There. Now we're ready."
+]
+},
+"check/magic/risky": {
+"man": [
+"The magic's skittish today. It could kick.",
+"If my spell gets loose, don't chase it. Just call me.",
+"My last spell turned the eggs blue. The hens were upset.",
+"This magic and I haven't made friends yet. I'm nervous.",
+"What if I turn somebody into a newt? I'd look after you."
+],
+"woman": [
+"This spell pulls like a young bull. I may not hold it.",
+"It's a wild spell, this one. I never managed to tame it.",
+"Any frogs about? Hop away now. My magic isn't safe.",
+"The magic's sulking. I don't think it'll come out for me.",
+"My cat hides when I cast this. She's usually right."
+]
+},
+"check/magic/worked": {
+"man": [
+"Good spell! Back to bed now. You've earned it.",
+"Did you see my magic? It did exactly as it was told!",
+"It worked, and nobody's grown a tail. I'm half disappointed.",
+"The spell came when I called! I'm so fond of it.",
+"That magic went well. It's still warm, like a sleeping bat."
+],
+"woman": [
+"Beautiful magic! I could scratch it behind the ears.",
+"That spell flew like a swallow. Straight there!",
+"My spell worked! I'll show the bats tonight. They like magic.",
+"There, the magic's curled up again. It was so good for me.",
+"I cast it! And every beetle's still a beetle."
+]
+},
+"check/magic/failed": {
+"man": [
+"My spell ran off. Has anyone seen where it went?",
+"Bad magic! No, come back. I didn't mean to shout.",
+"The magic snapped at me. It was frightened, I think.",
+"I pulled the spell too hard. Mules hate that as well.",
+"Oh, magic, you've made a mess. Come here. I'm not cross."
+],
+"woman": [
+"The spell won't come out. I think I scared it.",
+"That magic kicked like a donkey. I couldn't hold it.",
+"Heel, spell! Heel! Oh, it's gone all over the place.",
+"I let the magic go too soon. It wasn't ready to fly.",
+"My spell died. I was only just getting to know it."
+]
+},
+"check/melee/likely": {
+"man": [
+"I've been butted by rams. I know how to stand.",
+"I'll fight it, but then I want to make friends.",
+"One kick from a mule teaches you to dodge. I'm ready.",
+"Quick paws, quick blows. That's how cats win.",
+"Sweetheart, I don't want to hit you, but I will."
+],
+"woman": [
+"I'll swing low, like a badger. Nobody expects low.",
+"Fly off, birds. I'm going to hit it now.",
+"I used to wrestle calves for fun. I can handle this.",
+"Otters fight all day for practice. So do I, nearly.",
+"I'll watch for the charge. Stallions always warn you before one."
+]
+},
+"check/melee/risky": {
+"man": [
+"It could knock me flat. Somebody feed my hedgehog if so.",
+"I've never won a fight. The rooster beat me twice.",
+"Does it fight harder than a badger? I'm worried it does.",
+"My fists don't want to do this. They're used to stroking.",
+"I only know play fighting. What if it isn't playing?"
+],
+"woman": [
+"If it beats me, be kind to it. It's only frightened.",
+"I fight like a hen, all flapping. This could go badly.",
+"My swing's no good when I like somebody. And I like it.",
+"A calf won our last wrestle. I'm nervous about this one.",
+"I always let go when they squeak. That's how I lose fights."
+]
+},
+"check/melee/worked": {
+"man": [
+"I won! Now let me see if it needs a cuddle.",
+"It's beaten. Nobody kick it. It was very brave, bless it.",
+"I hit like a carthorse! I didn't know I could!",
+"I won a fight! The rooster's going to hear about this.",
+"Good fight, brave heart. No hard feelings? I liked you."
+],
+"woman": [
+"I ducked like a weasel and hit like a bear!",
+"I beat it. I'd sooner have tickled it, honestly.",
+"I won! That was for every horse anyone's ever whipped.",
+"My blow landed! I felt like a stallion!",
+"I've won, sweetheart. We can stop fighting now. Shh."
+]
+},
+"check/melee/failed": {
+"man": [
+"I pulled my punch. I felt too fond of it.",
+"It beat me. Well fought, you. I mean that.",
+"It fights better than a badger. I never landed one blow.",
+"My swing went wide. I hope I missed the butterflies.",
+"I lost! The rooster mustn't find out."
+],
+"woman": [
+"I charged like a bull and hit nothing.",
+"It won. Don't anyone punish it for that.",
+"I lost that fight. I need to hug something furry.",
+"My blows bounced off, like a fox biting a tortoise.",
+"I lost. I was all paws and no punch."
+]
+},
+"check/mining/likely": {
+"man": [
+"A mole would go in from this side. So will I.",
+"Any worms in there? Mind yourselves, I'm about to dig.",
+"This rock's sound. A bat would happily sleep under it.",
+"I'll swing my pick gently. There could be shrews asleep.",
+"I dug our old pony's grave by myself. I can dig this."
+],
+"woman": [
+"Good old stone. You've a crack somewhere, haven't you, darling?",
+"My terrier taught me digging. You throw the earth behind you.",
+"Somebody mind my snail. I need both hands for the pick.",
+"I've dug out badger setts that fell in. I'll be careful.",
+"If the crickets go quiet, the rock's moving. I'll keep listening."
+]
+},
+"check/mining/risky": {
+"man": [
+"A mole wouldn't trust this earth. I'm not happy about it.",
+"Rabbits know when a roof will fall. I don't.",
+"Easy, stone. Don't roll on anyone. I'm asking you kindly.",
+"If I start a rockslide, everything with feet should run.",
+"I've no claws for digging. I hope the pick's enough."
+],
+"woman": [
+"Could everyone listen for cracking? I haven't got a bat's ears.",
+"This pick's too heavy for me. I dig with my hands.",
+"I don't want to wake whatever sleeps under this rock.",
+"Is the ground safe to dig? I'd sooner ask an ant.",
+"My tunnels only ever suited a ferret. This worries me."
+]
+},
+"check/mining/worked": {
+"man": [
+"The rock split! Now I'm looking for stone snails in it.",
+"Good digging, paws! Look at the dirt on you!",
+"It came loose, and the worms are safe. I checked.",
+"Dug right through! The moles can have it back now.",
+"All dug out! I've got mud up my nose, and I'm happy."
+],
+"woman": [
+"The rock rolled over for me, like it wanted its tummy rubbed.",
+"The stone's broken! Now I want to shake like a dusty dog.",
+"I found the crack! Lizards always know where they are.",
+"Lovely soft earth, and it let me in. Thank you, earth.",
+"The digging's done. I'm keeping a pebble for my magpie."
+]
+},
+"check/mining/failed": {
+"man": [
+"I've only blocked it up more. Even a badger would turn back.",
+"Oh, rock. I kept hitting you, and you never budged.",
+"The earth's caved in. I need to check for moles.",
+"I dug like a puppy, everywhere at the same time. It's hopeless.",
+"My pick just bounced off. Mules give in sooner than that."
+],
+"woman": [
+"It crumbled! I've ruined some beetle's front door.",
+"I dug from the bad side. A rabbit would've known.",
+"I've hit that stone all over, and it hasn't noticed me.",
+"I only dug a useless hole. Some toad can have it.",
+"I've bent my pick. I feel like a mole with a toothache."
+]
+},
+"check/nature/likely": {
+"man": [
+"Deer eat this leaf when they're ill. I trust deer.",
+"I learn plants by who comes to eat them. I know these.",
+"I'll use catmint. It makes everyone happy, not just cats.",
+"Bees are never mistaken about flowers. I'll pick what they like.",
+"Hello, roots. I'll leave plenty of you for the voles."
+],
+"woman": [
+"Hedgehogs are my calendar. I know just what's growing now.",
+"I chew the leaf, and then I wait. My donkey showed me.",
+"This plant won't mind being picked. It's used to rabbits.",
+"I gather herbs for my hens every spring. I know these.",
+"I can tell good soil by the worms. Let me look."
+]
+},
+"check/nature/risky": {
+"man": [
+"Birds can eat this berry. I'm not sure about us.",
+"I don't know these roots. I'd want a boar to sniff them.",
+"What if the deer have eaten all the herbs I need?",
+"Caterpillars can tell these leaves apart. I can't.",
+"This herb made my cat very strange. I'm a bit worried."
+],
+"woman": [
+"Rabbits won't nibble this leaf. That worries me a lot.",
+"I only know meadow plants, from following cows. This may not help.",
+"I mix up hemlock and cow parsley. Keep your noses out.",
+"What if these seeds make it ill? I couldn't bear that.",
+"I only know moss, because newts like it. Will moss do?"
+]
+},
+"check/nature/worked": {
+"man": [
+"The leaves helped! I learned that from a sick deer.",
+"Good herb! Good, clever herb! I'll leave some for the rabbits.",
+"I picked the right berry! The blackbirds never let me down.",
+"That root did it. I'd hug the vole who showed me.",
+"Those plants were perfect! And now everything smells of hayloft."
+],
+"woman": [
+"It liked the clover! Everyone likes clover. I'm so glad.",
+"My plants did that! And I didn't disturb a single caterpillar.",
+"I chose the leaf the snails love. They've very good taste!",
+"I knew the season was right! The cuckoo told me.",
+"Those roots were just what it needed. Bears dig them up, too."
+]
+},
+"check/nature/failed": {
+"man": [
+"It was the leaf rabbits won't touch. I should've asked why.",
+"The roots were rotten. A mole would've smelt that.",
+"I chose a bad plant. I only know who eats them.",
+"Bad berry! Spit it out, anyone who's got one!",
+"Those leaves did no good. The caterpillars should've had them."
+],
+"woman": [
+"I thought that herb was catmint. It isn't catmint.",
+"I got the season muddled. Swallows never do.",
+"That sap's the nasty kind. Keep your paws off it!",
+"My herbs did nothing. The donkey always said they were weeds.",
+"I trampled the very plant I needed. I was watching a bee."
+]
+},
+"check/negotiation/likely": {
+"man": [
+"Everybody wants something. With crows, it's usually shiny. I'll ask.",
+"I swapped a hat for a tortoise. I'm good at bargains.",
+"I'll offer half my lunch. That's how I make friends.",
+"Let it sniff my offer over. I don't mind waiting.",
+"You want something, don't you? Tell me. I'll be fair."
+],
+"woman": [
+"I'd haggle all day for a donkey. I can do this.",
+"We'll find a deal. Even cats and dogs share a fire.",
+"I'll put my offer down and step back. Foxes like that.",
+"What would you like for it, sweetheart? We'll trade.",
+"I trade with magpies. You have to let them choose."
+]
+},
+"check/negotiation/risky": {
+"man": [
+"I paid double for a blind mule. I'm too soft for haggling.",
+"It could name any price, and I'd say yes. Stop me.",
+"I never know what people want. Cats just tell you.",
+"My offer isn't much. A crow would turn it down.",
+"I'll start at a fair price and end up offering my bed."
+],
+"woman": [
+"I usually settle things with a tummy rub. This needs bargaining.",
+"If it starts haggling, I'll get muddled. Parrots do that to me.",
+"I've got a biscuit and some string. Is that an offer?",
+"My last bargain got me eleven geese. Watch me closely.",
+"Donkey dealers rob me every time. This could go that way."
+]
+},
+"check/negotiation/worked": {
+"man": [
+"We've got a deal! Clever you. I knew you were fair.",
+"It only wanted its share. Crows are just like that.",
+"I bargained, and I've still got my ferret! I'm so relieved.",
+"It said yes to my offer! I'd wag if I could.",
+"That's the best trade I've made since the tortoise!"
+],
+"woman": [
+"Deal! Can I scratch your chin on it?",
+"Agreed! You haggle harder than a magpie. Well done, you.",
+"We settled on a price, and nobody had to bite.",
+"It agreed to my terms! And I didn't get any geese.",
+"A fair bargain! I'm buying oats for everyone tonight."
+]
+},
+"check/negotiation/failed": {
+"man": [
+"It doesn't want my offer. Not even the biscuit.",
+"No deal. I think I spoke to it like a cat.",
+"I asked too much. I was worrying about the price of hay.",
+"It trampled my offer like a hen on clean washing.",
+"The deal's off. I wouldn't have traded my ferret anyway."
+],
+"woman": [
+"I named our price too soon. Foxes never do that.",
+"We can't agree. I still like it. I can't help that.",
+"It thinks I'm cheating it. I'd never! I don't cheat wasps.",
+"No bargain. I should've brought more biscuits.",
+"I offered everything I had. Even the mice would've said yes."
+]
+},
+"check/ranged/likely": {
+"man": [
+"Kestrels wait for the wind to drop. I'll wait, too.",
+"I threw sticks for my dog all day long. Watch this.",
+"Quiet while I aim. If I hear a puppy, I'll look.",
+"I'm about to shoot. Out of the way, pigeons!",
+"I can spot an owl at dusk. I can hit that."
+],
+"woman": [
+"I'll aim low. There are always skylarks about.",
+"I throw grain to the far hens. I know my distance.",
+"Keep your eye on it, then let go. Hawks do that.",
+"Off my sleeve, spider. I'm taking aim.",
+"Ears back, eyes forward, throw. I love this bit."
+]
+},
+"check/ranged/risky": {
+"man": [
+"When I threw sticks, my dog ran the other way. He knew.",
+"What if a bird flies across? I'd never shoot again.",
+"I can't see that far. I'd make a hopeless hawk.",
+"My arm's twitching like a rabbit's nose. I may miss.",
+"I only shoot at apples. I don't like aiming at anybody."
+],
+"woman": [
+"If the wind takes my shot, it could hit somebody's nest.",
+"If it moves, I'll miss. Hold still for me, darling.",
+"I've only thrown bread to ducks. This is much harder.",
+"Could a hawk do this? I'm not sure I can hit it.",
+"My aim goes when I start wondering how it feels."
+]
+},
+"check/ranged/worked": {
+"man": [
+"I hit it! Fetch! No, I'll fetch it. I'm so happy!",
+"Right on the mark! My old dog would've loved that throw.",
+"My shot dropped like a kingfisher! I'm so pleased with it.",
+"It landed true, and every pigeon's safe. Good.",
+"I hit it from here. I hope it isn't cross with me."
+],
+"woman": [
+"My shot went home like a bee. Straight in!",
+"Hawk eyes! That's what I've got! Did everyone see?",
+"The wind dropped just as I aimed. Thank you, wind. Good wind.",
+"I got it! Now I'll say hello from closer up.",
+"I hit the mark, and the bumblebees never even looked up."
+]
+},
+"check/ranged/failed": {
+"man": [
+"Missed. A hawk goes hungry after that, poor love.",
+"That flew off like a startled pheasant. Not where I aimed.",
+"My shot's gone astray. I have to check for hedgehogs.",
+"I saw a wren just as I let go. I missed.",
+"I threw it far too softly, as if for a puppy."
+],
+"woman": [
+"I missed, and I'm half glad. I felt bad for it.",
+"Terrible aim. I'd have starved as a heron.",
+"It dropped short. My ducks would've swum out for it.",
+"My shot scared every bird for miles, and hit nothing.",
+"I didn't allow for the wind. Geese always do."
+]
+},
+"check/roguery/likely": {
+"man": [
+"I can creep up on deer. This won't hear me.",
+"My ferret showed me how to get into places. Wait here.",
+"I'll say I've lost my puppy. Everyone believes that.",
+"I sneak on my toes, like a cat on a cold floor.",
+"I've smuggled kittens past three landlords. I can be sly."
+],
+"woman": [
+"Hush now. I can sneak past a sleeping goose.",
+"Jackdaws steal my buttons, and I never notice. I've been learning.",
+"I left my mice at home, so nobody squeaks while I sneak.",
+"I'll smile and say I'm only here to feed the ducks.",
+"Soft paws, tail down, no sniffing. I'm good at sneaking."
+]
+},
+"check/roguery/risky": {
+"man": [
+"Something always follows me when I sneak. Usually a cat.",
+"I can't lie. I'd tell a fox where the hens are.",
+"My pockets are full of birdseed. It'll rattle if I creep.",
+"What if it sniffs out my lie? Dogs always do.",
+"I hum when I creep. I don't notice until somebody hears."
+],
+"woman": [
+"I'm about to lie, and I feel sick. Donkeys never lie.",
+"What if I'm creeping along and I meet a kitten? I'd squeal.",
+"It'll catch me cheating. My parrot does, every time.",
+"I giggle when I sneak. It feels like stalking a butterfly.",
+"My lies always have a kitten in them. It may get suspicious."
+]
+},
+"check/roguery/worked": {
+"man": [
+"It never heard me! I was as soft as a moth!",
+"I fooled it. Now I owe it a treat, I think.",
+"It believed my story about a lost puppy. I feel dreadful.",
+"Sneaky paws, well done! Even my cat would've missed that.",
+"I cheated, and it never smelled a rat. I feel rotten."
+],
+"woman": [
+"I slipped past like a grass snake! I'm so proud!",
+"Lock's open! That's how I let the songbirds out, too.",
+"I cheated you, darling. I'll bring you something nice after.",
+"It trusted my fib. I'd never lie to a donkey like that.",
+"I was so quiet! I could've stolen cream from a kitten."
+]
+},
+"check/roguery/failed": {
+"man": [
+"It caught me creeping, so I said hello. What else could I do?",
+"I tried to lie, and I told it about my ferret.",
+"My birdseed spilled, and it heard. That's the end of sneaking.",
+"It smelt me sneaking up. I always smell of stables.",
+"It didn't believe I was a lost shepherd. I'd practised the whistle."
+],
+"woman": [
+"I trod on a twig. A fox would be so ashamed.",
+"It knew I was fibbing. Even my puppies know that voice.",
+"I got caught cheating. Magpies are much quicker about it.",
+"I was sneaking so well, and then I stopped to greet a beetle.",
+"It caught me lying. I'm too fond of everybody to lie well."
+]
+},
+"check/smithing/likely": {
+"man": [
+"I've shod a very nervous mare. Metal's much calmer.",
+"I hum to the iron while I file. Donkeys like it, too.",
+"I'll round off the edges. Sharp metal's cruel on noses.",
+"I make bells for cats. I know how to bend metal.",
+"Warm up, iron. There's a good boy. You'll bend for me."
+],
+"woman": [
+"Cover your ears, bats. I'm about to hammer.",
+"I've filed hooves for years. Iron only takes longer.",
+"Hot metal smells like shoeing day. I love shoeing day.",
+"Bits, buckles, stirrups, I've mended them all. Hand me the hammer.",
+"Tap, tap, like a woodpecker. The iron won't mind that."
+]
+},
+"check/smithing/risky": {
+"man": [
+"At the forge, I only held the ponies. I never hammered.",
+"This iron's got a temper. I don't think it'll bend.",
+"My last horseshoe fitted nobody. The mare was so kind.",
+"All this hammering could frighten it. Metal's so loud.",
+"If the metal cracks, cover your eyes. Paws up, everyone."
+],
+"woman": [
+"I made a cat bell, and it never rang. I'm nervous.",
+"Will it bend or snap? I can read mules, not metal.",
+"My file slips on everything. Hooves are so much softer.",
+"I may flinch at the hot iron. I always think of branding.",
+"Is the metal hot enough? A smith's cat would know."
+]
+},
+"check/smithing/worked": {
+"man": [
+"It bent! Good iron! What a good, strong iron you are!",
+"That's filed smooth enough for a pony's mouth. I'm happy.",
+"Not a crack in the metal. I could make bells for everyone!",
+"I hammered it right! The farrier said I never would.",
+"The metal's bent. No more banging, mice. Out you come."
+],
+"woman": [
+"I filed off every burr. No whiskers will catch on that.",
+"The iron did as it was told! My mare never does.",
+"It's curved just right, like a good horseshoe. I want another go!",
+"I hammered that! I'm making my donkey new shoes tonight.",
+"Well done, old iron. You were only stiff, like an old dog."
+]
+},
+"check/smithing/failed": {
+"man": [
+"The iron snapped. I've never had a hoof do that.",
+"I heated the metal too long. It's gone soft as a slug.",
+"My file slipped. I've scratched it, and it never scratched me.",
+"I bent the metal badly. No mule would wear that.",
+"All that clanging, and the iron's just as stubborn. Poor bats."
+],
+"woman": [
+"It cracked under my hammer. I felt it, like stepping on a snail.",
+"I'm no smith. I should only be trusted with hooves.",
+"I didn't listen to the metal. I'd never do that to a mare.",
+"I've filed it crooked. My beaver friends would be so polite.",
+"The metal went cold on me. I stopped to rescue a moth."
+]
+},
+"check/spirit/likely": {
+"man": [
+"I pray for the strays at bedtime. I know how it's done.",
+"Cats see spirits before we do. I've learned where to look.",
+"Here, spirits. Come and meet somebody new.",
+"My old dog's up there. He'll bring the spirits running.",
+"Quiet as dormice now, everyone. I'm going to pray."
+],
+"woman": [
+"Spirits come to a low whistle, I've found. Shall we try?",
+"I said prayers over all my hens. The spirits know my voice.",
+"Kneel with me, and mind the ants.",
+"Don't be scared of the spirits, sweetheart. They're very tame.",
+"I'll pray close beside it, so it isn't lonely."
+]
+},
+"check/spirit/risky": {
+"man": [
+"Spirits are shy of crowds. They may not come out for me.",
+"I've only prayed for lost kittens. Is this too big to ask?",
+"What if an angry spirit comes, and it bites?",
+"My prayers wander off after squirrels. I'll try to keep to it.",
+"I can't see a spirit's ears. How do I know it's friendly?"
+],
+"woman": [
+"I called the spirits last winter, and only an owl came.",
+"If my prayer upsets it, I'll stop and cuddle it.",
+"I've forgotten half the prayer. I only say it to rabbits.",
+"I could lose hold of the spirits. They're slippery as newts.",
+"Oh, spirits, be gentle. I don't know how to calm you."
+]
+},
+"check/spirit/worked": {
+"man": [
+"The spirits came! I felt a wet nose on my hand.",
+"My prayer was heard. I asked for all the strays, too.",
+"Good spirits! Off you go now. Go and play.",
+"Something warm brushed past my knees. The spirits came when I prayed!",
+"My prayer got an answer! It was more of a happy snuffle."
+],
+"woman": [
+"They answered me! I'm leaving crumbs out for the spirits tonight.",
+"The spirits were so gentle with it. I could've hugged them.",
+"Thank you, spirits. I'll name the next kitten after you.",
+"I prayed, and somebody purred back. Did you all feel it?",
+"It's blessed now. I'm blessing the hens when we're home."
+]
+},
+"check/spirit/failed": {
+"man": [
+"The spirits bolted. I think I came up behind them.",
+"My prayer never left the ground. It sat there like a pigeon.",
+"My prayer went astray. I was thinking about my tortoise.",
+"Back, spirits! Leave it alone! I should never have called you.",
+"I whistled for the spirits, and they all went the other way."
+],
+"woman": [
+"The spirits hissed at me. I must've trodden on a tail.",
+"I said the feeding prayer by mistake. Now the spirits are cross.",
+"It didn't like my prayer at all. Come here, love, it's over.",
+"I held out my hand, and no spirit came. I'm heartbroken.",
+"The spirits got bored with my prayer and wandered off, like kittens."
+]
+},
+"check/survival/likely": {
+"man": [
+"I could read tracks before I could read words. Let me look.",
+"My knots hold a bull calf. They'll hold here.",
+"I watched the swallows at breakfast. The weather's on our side.",
+"I'll set a loop that holds and doesn't pinch.",
+"Let me sniff the wind. Ah, there. Now I know."
+],
+"woman": [
+"I've wintered in a fox's den. The wild's good to me.",
+"Soft ground keeps a good print. I'll know who's been here.",
+"I'll build the fire low. Bats don't like a big one.",
+"Old mouse nests make lovely tinder. I only take empty ones.",
+"Keep downwind with me. That's how you meet anybody out here."
+]
+},
+"check/survival/risky": {
+"man": [
+"I can follow a badger home. This trail's got me worried.",
+"My snares never catch. I always leave a way out.",
+"If my fire won't light, we'll sleep in a heap, like puppies.",
+"These tracks could be anybody's. I don't know that foot.",
+"Smoke makes me sneeze, and then my flint goes flying."
+],
+"woman": [
+"I can't read this sky. The rooks usually do it for me.",
+"My knots come undone. Ask any calf I ever tied.",
+"I'll lose the trail if I see a hedgehog. I know myself.",
+"Nothing out here smells familiar. I could get us lost.",
+"I follow the sweetest tracks, not the useful ones. We may get lost."
+]
+},
+"check/survival/worked": {
+"man": [
+"My fire's lit! Room for everybody. Moths, keep back.",
+"The weather turned out just as I said. Thank you, swallows.",
+"That knot would keep a bull at home! I'm so pleased.",
+"I read those tracks like a letter from a friend. This way!",
+"I sniffed out the path! My nose is so pleased with itself."
+],
+"woman": [
+"I knew those prints! Oh, it's like meeting a friend.",
+"The deer path was the way through! Clever, clever deer.",
+"Got a spark! Come on, tiny flame, eat up.",
+"The trap did its job. I'm taking it down before a fox comes.",
+"I smelled the rain coming, and I was ready. What a nose!"
+]
+},
+"check/survival/failed": {
+"man": [
+"I followed the wrong feet. Those were a badger's.",
+"The fire's gone out. I was so looking forward to curling up.",
+"My trap scared it and caught nothing. I hate traps.",
+"I tied it badly. My bull calf would be halfway home.",
+"I trusted the frogs about the weather. They only wanted rain."
+],
+"woman": [
+"I trod on the tracks. A hound would've been sent home.",
+"I've lost the trail. I was following a butterfly.",
+"My flint's no use. Everybody huddle up, like piglets.",
+"It slipped my noose. I'm a bit glad, but oh, dear.",
+"My nose let me down. I was sure we were downwind."
+]
+},
+"check/tailoring/likely": {
+"man": [
+"I sew coats for lambs in spring. I've got the thread here.",
+"This is waxed thread. I've mended saddles with it.",
+"I'll line it with fleece. Everybody likes fleece.",
+"Mind the needle, sweetheart. It's sharp, but I'm careful.",
+"I sew toys for kittens. They test my stitching very hard."
+],
+"woman": [
+"I stitch collars, and no collar of mine ever rubbed.",
+"Spiders, watch this. I'm threading my needle.",
+"I save wool from the hedges. It sews beautifully.",
+"Nothing wriggles like a puppy being measured. This'll be easy.",
+"I'll leave the seam loose, so there's room to scratch."
+]
+},
+"check/tailoring/risky": {
+"man": [
+"The kitten had my thread all night. It may snap.",
+"I've only patched horse blankets. My stitches are enormous.",
+"What if I prick it with the needle? It'd never forgive me.",
+"Some birds can sew with a beak. I can't with ten fingers.",
+"Leather always slips on me. I start thinking whose it was."
+],
+"woman": [
+"My seams come apart when anything wags. That could be trouble.",
+"I'm a nest builder, not a tailor. It might all unravel.",
+"My scissors are blunt from clipping ewes. I may ruin the cloth.",
+"I cut things too short. My pony's blanket ended up a scarf.",
+"Could a spider lend me some thread? Mine's not strong enough."
+]
+},
+"check/tailoring/worked": {
+"man": [
+"Sewn up warm! I'd let any kitten sleep in that.",
+"My stitches held, and they're as small as ants!",
+"It's all sewn, and it's soft inside. I checked with my cheek.",
+"Neat needle, good needle. Back in your case. Well done.",
+"No loose threads. Nobody's going to get a claw caught."
+],
+"woman": [
+"I sewed it up as snug as a dormouse nest.",
+"The leather took my needle so well. I'll make collars tonight!",
+"That hem would survive a puppy. I'm ever so proud.",
+"I got it stitched, and no cat sat on it!",
+"It's mended! I used the wool my old ewe left me."
+]
+},
+"check/tailoring/failed": {
+"man": [
+"My stitches came undone. It's as if kittens had helped me.",
+"I've made such a tangle. Even a spider would start again.",
+"I cut a big hole in it. Only a mouse would be pleased.",
+"I've ruined the cloth. Some kind old ewe grew that wool.",
+"I've sewn myself to it. Hold still, you, we're both stuck."
+],
+"woman": [
+"The seam's burst. Birds can sew leaves, and I can't manage this.",
+"I've dropped the needle, and the sewing's ruined. Mind your paws.",
+"I was so careful with the leather, and it tore. Poor old cow.",
+"I stitched it too tight. I'd never do that to a collar.",
+"That's a dreadful patch. My naughtiest goat wouldn't eat it."
+]
 }
 },
 "own": {

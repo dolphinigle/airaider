@@ -4218,6 +4218,1350 @@
 "I want to jump off something high into something wet.",
 "Nine steps to the door, and tonight goes my way."
 ]
+},
+"check/alchemy/likely": {
+"man": [
+"Bet you a silver it smokes before I count ten.",
+"Sulphur. Smells like a win to me.",
+"Guess what colour it turns. I say green.",
+"Step back a bit. Two bits, if you owe me money.",
+"I've mixed trickier powders than this for a free supper."
+],
+"woman": [
+"Nine times in ten, this powder does as it's told.",
+"I love the bit just before it fizzes.",
+"Somebody mind the stopper. I want both hands for this.",
+"I measured twice. I never do that.",
+"Four to one it bubbles. Any takers?"
+]
+},
+"check/alchemy/risky": {
+"man": [
+"One in five, and that's if the powder's dry.",
+"Double or nothing. The whole bottle goes in.",
+"If it hisses, all bets are off. Run.",
+"Does that smell right to you? Be honest.",
+"A mixture like this took my eyebrows once."
+],
+"woman": [
+"I'm only half sure this one's the salts.",
+"Long odds. Don't stand where the smoke goes.",
+"Bet you it goes bang. I hope I lose.",
+"The cork's out. I can't take my stake back now.",
+"If that powder catches light, save my dice bag, then me."
+]
+},
+"check/alchemy/worked": {
+"man": [
+"I'd have staked the fort on that mixture!",
+"Right powder, right pinch. Pay me.",
+"My heart's going faster than the bubbles did.",
+"Cork the rest. I'm stopping while I'm ahead.",
+"I added the salts blind, and it still worked!"
+],
+"woman": [
+"One pinch more and I'd have lost the lot.",
+"Who bet against my mixture? Come on, hands up.",
+"An apothecary threw me out once. They should've seen this.",
+"Not one drop spilt, and I was shaking like a dice cup!",
+"I had money on a bang. I'm so happy to lose."
+]
+},
+"check/alchemy/failed": {
+"man": [
+"Wrong bottle. I had it down to two, as well.",
+"I'd have staked my boots on that powder.",
+"Give me another bottle. Double or nothing.",
+"I got greedy with the last pinch.",
+"It fizzled. I'd already spent the winnings in my head."
+],
+"woman": [
+"All that fizz, and no winnings. Damn.",
+"Who bet on a bad smell? Here's your copper.",
+"No, don't sniff it. Take my word, I lost.",
+"I'll pay for those powders. Put it with my debts.",
+"That bottle owed me a win. It's still owing."
+]
+},
+"check/animal-handling/likely": {
+"man": [
+"Every beast has a tell. I've nearly got this one's.",
+"Bet you it's eating from my hand by noon.",
+"Keep your purses quiet. Jingling spooks them.",
+"Easy now. I only take money off people.",
+"Evens it yawns. Once it yawns, I've got it."
+],
+"woman": [
+"Two to one it likes me best.",
+"Who's got a crumb of something? I'm making a friend.",
+"I won a mule once. It taught me plenty.",
+"Slow steps. Me, going slow! Enjoy it.",
+"I'll let it sniff my left hand. The right's for dice."
+]
+},
+"check/animal-handling/risky": {
+"man": [
+"Five to one I get bitten. Mind my dice.",
+"Is it bluffing? I can't read beasts like I read people.",
+"Nice beast. Let's both come out of this winning.",
+"Do I crouch? I'm betting on crouching.",
+"I'm staking all ten fingers on its good mood."
+],
+"woman": [
+"Bet you it can smell I'm nervous.",
+"If it charges, scatter. That evens the odds.",
+"A handful of feed. That's my whole stake.",
+"Please like me, beast. I've got silver on this.",
+"Does it want feeding or leaving alone? I can't call it."
+]
+},
+"check/animal-handling/worked": {
+"man": [
+"It came round! I gave that one in six!",
+"It's gone all calm. My heart's still galloping.",
+"Pay up. I said it'd like me.",
+"Can we keep it? Bet you it'd come.",
+"Somebody spare it a treat. I'll owe you."
+],
+"woman": [
+"Soft voice, slow hand, and I win. Ha!",
+"You all bet on me getting bitten, didn't you?",
+"I was ready to jump the whole time. Good beast.",
+"I haven't won over anyone that honest all year.",
+"It likes me! I'd have settled for no biting!"
+]
+},
+"check/animal-handling/failed": {
+"man": [
+"Back off, everyone. I've spooked it.",
+"Take my copper. You said it'd hate me.",
+"One more go? I'll bring a better treat.",
+"I reached out too soon. I always rush the pot.",
+"No more petting. I know when I'm not wanted at a table."
+],
+"woman": [
+"I moved too quick. These hands won't sit still.",
+"My sweet voice didn't work. It works on innkeepers.",
+"Bet you it growls when it next smells me.",
+"I whistled. It hated the whistle. I'd been so sure.",
+"Somebody calmer had better feed it. I'm all nerves today."
+]
+},
+"check/artistry/likely": {
+"man": [
+"I sang for my supper whenever the dice went cold.",
+"Any requests? A copper buys you the chorus.",
+"I learnt to sing over a shouting card room.",
+"Sad tune or fast one? Call it in the air.",
+"I can make a crowd weep over a dropped coin. Watch."
+],
+"woman": [
+"Somebody clap me in. I'm itching to start.",
+"Three to one I'm asked for another verse.",
+"I know a song that's never lost me a room.",
+"Give me some space. This dance moves about.",
+"I've danced on a card table, between hands. Make room."
+]
+},
+"check/artistry/risky": {
+"man": [
+"I know half this song. Even odds which half.",
+"Dancing in daylight. I've made safer bets.",
+"Throw coins if it's bad. Throw them anyway.",
+"I can bluff, but I can't carry a tune.",
+"I only know gambling songs. Will a gambling song do?"
+],
+"woman": [
+"What rhymes with silver? Quick, before I start singing!",
+"I got booed off a stage once. I went back, too.",
+"My last copper says I forget the chorus.",
+"Hum along if I get lost. I'm likely to.",
+"Betting never makes me feel sick. Singing does."
+]
+},
+"check/artistry/worked": {
+"man": [
+"Did you hear me? I hit the high one!",
+"A silver says you never knew I could sing.",
+"Where's the hat? You pass a hat after a show!",
+"I nearly changed the tune halfway. Glad I stuck.",
+"Can I sing it again, only faster?"
+],
+"woman": [
+"My feet still want to dance. Who's joining me?",
+"That was the best bluff I ever sang.",
+"I thought I'd be booed by the chorus.",
+"You owe me a silver and some applause.",
+"I should've gone on the stage. Fewer debts, maybe."
+]
+},
+"check/artistry/failed": {
+"man": [
+"Wrong key from the first note, and I kept raising.",
+"No encore, then? I'd have bet on an encore.",
+"I overplayed it. One sob too many.",
+"All right, who had money on the booing?",
+"That song won me a house once. Not today."
+],
+"woman": [
+"I came in early. I can't wait for a cue.",
+"Let me try a jig instead. Double or nothing.",
+"Never bet on my high notes. I won't again.",
+"Ouch. I can still hear that last note.",
+"I changed key to win them over. Nobody was won over."
+]
+},
+"check/athletics/likely": {
+"man": [
+"Chalk for my hands! I feel lucky in the shoulders.",
+"I've outrun eleven angry card players. This is easier.",
+"Start counting. A silver says I'm done before twenty.",
+"Ooh, my legs are ready. Are you watching?",
+"I won a table and carried it home. I can lift."
+],
+"woman": [
+"Nobody ever bets on my arms. More for me.",
+"Big breath, quick feet, and off I go.",
+"Ten to one on my back. It's a good back.",
+"Mind my purse. It throws off my balance.",
+"I've won every stair race at the inn. Stand aside."
+]
+},
+"check/athletics/risky": {
+"man": [
+"Arm wrestling has cost me a fortune. Just so you know.",
+"I'm the strongest we've got? Poor odds, friends.",
+"If my back cracks, the bet's off.",
+"One big heave. Everything I've got on one heave.",
+"My knees say fold. My mouth already said yes."
+],
+"woman": [
+"I train by sitting at card tables. Wish me luck.",
+"Six to one I land on my backside.",
+"Is it too late to bet against my own arms?",
+"I'll go before my legs work out the odds.",
+"My legs are half asleep. I'm gambling that they wake up."
+]
+},
+"check/athletics/worked": {
+"man": [
+"Oh, my poor back! Worth every copper!",
+"Again! Let's go again! I'm warmed up now!",
+"Who doubted these legs? Pay the legs.",
+"I felt my foot slip, and I loved it.",
+"I'll be stiff tomorrow. Tonight I'm collecting."
+],
+"woman": [
+"I did that! Me! With these arms!",
+"Halfway through, I'd have bet against my knees.",
+"How long did I take? I want to beat it.",
+"My arms are jelly. Somebody else shuffle tonight.",
+"Ha! I've still got breath left! Who'll race me back?"
+]
+},
+"check/athletics/failed": {
+"man": [
+"I pulled something. Not a winning something.",
+"I went too early. I hadn't got my breath.",
+"I didn't stretch. I gambled on not needing to.",
+"I jumped as if I was nineteen. I'd wagered on nineteen.",
+"I set off too fast. I spend my winnings like that, too."
+],
+"woman": [
+"I'd love to blame luck. It was weak knees.",
+"Here's your silver. You said I'd run out of puff.",
+"Next time I'm betting on somebody else's shoulders.",
+"Did the ground move? No? Just me wobbling?",
+"I bounced off. I'd like my stake back, please."
+]
+},
+"check/cooking/likely": {
+"man": [
+"A pinch of salt. One more. I'm feeling bold.",
+"The smell alone should win this for me.",
+"I cooked for a card house once. Nobody left hungry.",
+"Guess the secret herb and you win a copper.",
+"I know when onions are done by the sizzle. Any wagers?"
+],
+"woman": [
+"Three to one you lick the pan.",
+"I'll taste it first. I never bet blind on supper.",
+"I toss everything in the pan. I can't help it.",
+"Hot pan, quick hands. This is my kind of game.",
+"I'm putting in all the garlic. All of it!"
+]
+},
+"check/cooking/risky": {
+"man": [
+"Salt or sugar? I'll toss a coin.",
+"Who'll taste first? I'm paying a whole copper.",
+"I burn porridge, so think before you bet on me.",
+"Two to one it's raw in the middle.",
+"How long does it boil? I always guess. Badly."
+],
+"woman": [
+"I usually win my suppers. I don't cook them.",
+"I can't leave a pot alone. That's how I ruin them.",
+"I don't gamble on mushrooms. Not usually.",
+"Long odds on supper. Keep some bread back.",
+"Raw or ruined. My cooking never lands in the middle."
+]
+},
+"check/cooking/worked": {
+"man": [
+"It's tasty! And I bet against myself!",
+"Pay the cook! That's me, I'm the cook!",
+"I threw in that last spice on a whim. Ha!",
+"Try the crispy edge. I nearly cried.",
+"Off the fire just in time. What a thrill!"
+],
+"woman": [
+"You smelled that, and you still bet against me?",
+"I'll play anybody for the last spoonful.",
+"Not burnt, not raw. I hit it dead centre.",
+"Three kitchens I've won, and I never cooked like that.",
+"Don't ask for the recipe. I guessed every bit."
+]
+},
+"check/cooking/failed": {
+"man": [
+"I gambled on one more minute. It burned.",
+"Bread and cheese tonight. I'm paying. Sorry.",
+"Who had burnt? Who had raw? You both win.",
+"Scrape the pot out. I want another go.",
+"I doubled the pepper. Why do I double everything?"
+],
+"woman": [
+"I trusted my nose with the spices. Bad call.",
+"I was taking bets on it, and it boiled over.",
+"All that good butter. I'd sooner have lost silver.",
+"Bet you even the crows leave it.",
+"Burnt underneath, raw on top. I managed to lose twice."
+]
+},
+"check/crafting/likely": {
+"man": [
+"Six nails, and I bet you I don't bend one.",
+"I carve my own dice. I can manage a joint.",
+"Pass the mallet. I'm on a streak.",
+"Tug the rope when I'm done. I'll take bets.",
+"I'll cut it long, then trim. See? I can play safe."
+],
+"woman": [
+"I mended a roof once. Lost the house. Good roof, though.",
+"Who's got the rope? You're in on this now.",
+"Seven to one my nails outlast all of us.",
+"I can hear when a nail goes in right.",
+"I can fix this with four pegs. Who says five?"
+]
+},
+"check/crafting/risky": {
+"man": [
+"Measure it? I was going to go by eye.",
+"I'd give this glue one chance in four.",
+"Every table I've built wobbled. Every single one.",
+"Heads I saw here, tails I saw there.",
+"I cut, then I measure. It's a habit. A bad one."
+],
+"woman": [
+"A copper says the first nail bends.",
+"Anybody got spare wood? I'll be needing it.",
+"I've broken more tables than I've mended.",
+"Bet you my knot's undone by supper.",
+"I'd put this joint at two to one against. Against!"
+]
+},
+"check/crafting/worked": {
+"man": [
+"Not a single bent nail. I want that remembered.",
+"It doesn't wobble. I keep checking, and it doesn't.",
+"I guessed the length. Guessed it! To a hair!",
+"I'm keeping the spare nail. That one's lucky.",
+"Every peg went in at the first knock! That's a run!"
+],
+"woman": [
+"Hear that? Not a creak. Pay the carpenter.",
+"I could build us a card table now. Who's playing?",
+"That last hammer blow, I shut my eyes.",
+"That joint closed with a click. I only love dice more.",
+"It's built to last! I never own things that last!"
+]
+},
+"check/crafting/failed": {
+"man": [
+"That last knock did it. I should've quit hammering.",
+"I bet on cheap nails. Serves me right.",
+"More rope! I can win this back!",
+"I sawed the wrong side of the line. Fifty fifty, too.",
+"All that hammering, and I'm beaten by a wobble."
+],
+"woman": [
+"I skimped on the glue. Thought I'd get away with it.",
+"Did you hear that crack? There goes my silver.",
+"I'll pull the nails out. We can play those again.",
+"The rope folded before I did.",
+"Next time I measure first. Bet you I don't, though."
+]
+},
+"check/doctor/likely": {
+"man": [
+"I'm giving this patient nine chances in ten.",
+"Roll me that bandage tight. I'm feeling lucky.",
+"I've stitched my own arm after a bad night. Easy.",
+"I'd put good gold on this tonic.",
+"Seven in eight wounds close with a stitch like mine."
+],
+"woman": [
+"Let me feel the pulse. Ooh, that's promising.",
+"Ten to one there's no scar. Keep still.",
+"Healing is the one game I play carefully.",
+"Chin up, you. I'm on a streak with stitches.",
+"A warm poultice and a bit of luck. Mostly poultice."
+]
+},
+"check/doctor/risky": {
+"man": [
+"Is that the pulse, or mine? Mine's racing.",
+"There are two ways to set this. I'm guessing.",
+"One in six this poultice helps. I'm still in.",
+"I've seen this bandaged properly. I was betting at the time.",
+"I'd rather owe a fortune than hold this needle."
+],
+"woman": [
+"Would you let me sew you up? Truthfully?",
+"I learnt healing by patching up bad losers. That's all.",
+"This dose is a wild guess. Forgive me, patient.",
+"Come on, medicine. Be lucky for me.",
+"Blood makes me faint. I'm wagering I stay upright."
+]
+},
+"check/doctor/worked": {
+"man": [
+"Pulse like a racehorse! Will you feel that!",
+"The stitches held! I'm shaking all over!",
+"No fee for the bandage. Just play me sometime.",
+"Fever's gone! I'd given it one in three!",
+"The dressing's dry and I'm soaked. What a win!"
+],
+"woman": [
+"That medicine came through. I could kiss the bottle.",
+"Healing beats any pot I've ever won.",
+"Keep the bandage dry. I've got a winning record now.",
+"Who said I'd faint at the needle? Pay up.",
+"I gambled on the bitter medicine, and it worked!"
+]
+},
+"check/doctor/failed": {
+"man": [
+"I played doctor and I came up empty.",
+"The bandage won't stay. Somebody else take my turn.",
+"I'd give my purse for a medicine that worked.",
+"I had one good bandage, and I wasted it.",
+"I promised my patient good odds. I had no business to."
+],
+"woman": [
+"Those stitches were a gamble. I'm so sorry.",
+"I had such hopes for that tonic. Useless stuff.",
+"I pulled the thread too hard. Always in a hurry, me.",
+"I hoped instead of checking the dose. Never again.",
+"It trusted me with that needle. I hate losing for somebody else."
+]
+},
+"check/intimidation/likely": {
+"man": [
+"This is the face I use on people who owe me.",
+"Watch it back down. I'll give you three to one.",
+"Crack my knuckles, lean in, wait. Works on debtors.",
+"Better fold now. I'm in a frightening mood.",
+"I've watched debt collectors work. Chin down, voice down."
+],
+"woman": [
+"I've stared down tables full of cheats. Watch me.",
+"Shall I shout, or go quiet? Quiet's scarier.",
+"Somebody say I'm dangerous. Loudly.",
+"Eight in ten give in when I bang my fist.",
+"Oh, I do enjoy looking like trouble."
+]
+},
+"check/intimidation/risky": {
+"man": [
+"One chance in ten it's scared of me. Grr.",
+"The people I owe are frightening. I never learnt how.",
+"I've begged and I've bluffed. I've never had to loom.",
+"I practised my glare on a landlord. The rent went up.",
+"When do I growl? My timing's only good with dice."
+],
+"woman": [
+"I grin when I'm nervous. It ruins the glare.",
+"Even my angriest shout sounds like I've won something.",
+"It'd take a miracle to scare that. I'm in.",
+"I'm about to shout at it. I give us one in nine.",
+"If my growl squeaks, we're sunk. It squeaks under pressure."
+]
+},
+"check/intimidation/worked": {
+"man": [
+"Ooh, I scared it! What a feeling!",
+"It folded! One mean look and it folded!",
+"Where did that roar come from? I want it again.",
+"Now pay what you owe me, or I'll glare at you.",
+"Ha! I bared my teeth and it threw in its hand!"
+],
+"woman": [
+"My legs were shaking under all that shouting.",
+"I'd have scared me. Would I have scared you?",
+"That's the voice I save for cheats. Works nicely.",
+"It believed I'd do it! Even I didn't believe me!",
+"I only meant to growl a little. Then I raised."
+]
+},
+"check/intimidation/failed": {
+"man": [
+"I shook my fist at that? What was I thinking?",
+"Fine, I'm not frightening. Does charm get a turn?",
+"I glared, it glared, I looked away. Pot's gone.",
+"What a waste of a snarl. I'd practised that one.",
+"I growled at it and it got comfortable. I fold."
+],
+"woman": [
+"I swore on my honour I'd hurt it. Bad choice of stake.",
+"I snarled too early. You're meant to build up to it.",
+"Not scared one bit. I'd put its nerve at evens.",
+"I tried looming. I'd get better odds from begging.",
+"I cracked my knuckles at it. Only one cracked."
+]
+},
+"check/leadership/likely": {
+"man": [
+"Ears on me. I'm calling this one.",
+"Follow my lead and you'll all come out ahead.",
+"You each get a part. No swapping, no side games.",
+"I've kept order in gambling dens. You lot are lambs.",
+"When I raise my arm, we move. I'm so ready!"
+],
+"woman": [
+"Who's in? Good. Then do exactly as I say.",
+"I like our chances with me giving orders.",
+"Stay calm and watch for my signal. I've got this.",
+"Nobody moves early. That's my only rule as captain.",
+"I've picked a place for each of you. Trust my picks."
+]
+},
+"check/leadership/risky": {
+"man": [
+"You're staking your necks on my orders. Sure about that?",
+"Giving orders means gambling with you lot. I hate that.",
+"You'd follow me to a card room. Would you follow me here?",
+"If you don't like my orders, say so before I raise.",
+"When I'm nervous, I shout orders faster. Try to keep up."
+],
+"woman": [
+"I'm used to playing alone. Orders feel strange.",
+"Anybody want to be captain? I'll pay. Really.",
+"If my voice shakes, call it excitement. And follow me.",
+"Please do as I say. Just this one time.",
+"Do I point, or shout, or both? I never watched the captains."
+]
+},
+"check/leadership/worked": {
+"man": [
+"Captain for a day! What does it pay?",
+"I said go, and you went. Gives me the shivers.",
+"Best team I've ever backed. Fall out, have a rest.",
+"I called the charge, and you lot all came in!",
+"One signal from me and off you all went! Like racehorses!"
+],
+"woman": [
+"You trusted my call. I won't forget it.",
+"The captain pays tonight. Oh. That's me.",
+"My heart's pounding! Is leading always like this?",
+"Nobody broke the line. I'd wagered one of you would.",
+"Shall I lead again? I've got a taste for it."
+]
+},
+"check/leadership/failed": {
+"man": [
+"That was my order, so I pay for it.",
+"Too many orders. I'd have done better with one.",
+"Don't follow me again until my luck turns.",
+"You all looked at me, and my head went empty.",
+"I waved you all forward on a bad hand. Forgive me."
+],
+"woman": [
+"I'm giving up command. Who wants it? No charge.",
+"Was anyone listening to my orders? Two to one, nobody.",
+"I should have called a halt. I never call a halt.",
+"Whatever you each staked on my orders, I owe you.",
+"I saw it going wrong and still shouted forward. Habit."
+]
+},
+"check/lore/likely": {
+"man": [
+"I won a library. I read some of it, too.",
+"There's a legend about this. Five to one I know it.",
+"Old kings gambled too. I read those chapters twice.",
+"Wait, I know this story! Don't tell me the end!",
+"Ask me what year. Go on, any wager."
+],
+"woman": [
+"I read old chronicles when I can't sleep. This is in them.",
+"I learnt the old letters to read a treasure map.",
+"That's page forty, near the bottom. I'm nearly certain.",
+"Three scholars disagree on this. I'm backing the dull one.",
+"Nobody will wager on history with me any more."
+]
+},
+"check/lore/risky": {
+"man": [
+"I only read the bits with treasure in. Sorry.",
+"I know one old word in five. I'll play it.",
+"Legends get this wrong half the time. So do I.",
+"I won that history book. Nobody said I'd opened it.",
+"It's either a legend or a song about a horse race."
+],
+"woman": [
+"Somebody test me, quick. Who won the old wars?",
+"I'm staking us all on a nursery tale. Sorry.",
+"Pages four to nine were stuck together. I'll have to guess.",
+"Old coins, I know. Old legends, I'm bluffing.",
+"I dozed through the old wars. I'd been up at dice."
+]
+},
+"check/lore/worked": {
+"man": [
+"That dusty book paid out! Finally!",
+"Tell the scholars they owe me.",
+"Chapter nine! It was in chapter nine! I love nine!",
+"I won that book in a raffle. Best ticket I ever bought.",
+"An old war and the right year! Who's paying me?"
+],
+"woman": [
+"It was in the footnotes! I love a footnote!",
+"I was torn between two legends. I picked well.",
+"Do they let gamblers be scholars? I'm asking for me.",
+"Quick, ask me more history! I'm winning!",
+"I read that page for a wager. It's paid me twice now."
+]
+},
+"check/lore/failed": {
+"man": [
+"I backed the wrong legend. It was such a good story.",
+"That book cost me plenty, and it's full of lies.",
+"I was a hundred years out. Nobody pays on that.",
+"I'd sold the second half of that book. It mattered.",
+"I swore I knew that legend. I was bluffing, a bit."
+],
+"woman": [
+"So that's what the old word meant. Oh dear.",
+"I had the page number. I didn't have the page.",
+"I'll be up all night with that chapter. I hate losing.",
+"Never let me wager on dates. I muddle them.",
+"I had two old tales in my head and shuffled them."
+]
+},
+"check/magic/likely": {
+"man": [
+"My fingers are tingling. That's my lucky sign for spells.",
+"I'm casting on the count of seven. Seven's mine.",
+"Magic's the only game where I read the rules.",
+"Place your wagers! Sparks or no sparks?",
+"This spell's come good eight times running. Why stop?"
+],
+"woman": [
+"I'm asking the magic for plenty. It likes a bold player.",
+"Give the spell some room. It likes to show off.",
+"I traded a good horse for this charm. No regrets yet.",
+"Four to one the spell takes. Don't blink.",
+"I'm putting everything behind one spell. I like it best that way."
+]
+},
+"check/magic/risky": {
+"man": [
+"I always pick the wrong spell. Always. Let's see.",
+"Could be a spark, could be a fire. Ready?",
+"I've forgotten a word of the charm. I'll risk it.",
+"My magic's on a losing streak. Stand well clear.",
+"Tell me not to cast it. No? Then I'm casting."
+],
+"woman": [
+"One in seven this spell does what I want.",
+"What if the magic wants paying? I'm broke.",
+"I gabble the magic words. Somebody slow me down.",
+"This charm only works when I'm lucky. Am I lucky?",
+"I'm scared of this spell. I want to cast it anyway."
+]
+},
+"check/magic/worked": {
+"man": [
+"Magic! It went through me like a winning streak!",
+"Tell me you felt that charm work!",
+"My neck's all prickly. More magic, please!",
+"I'd give a house to cast that again. Who's got one?",
+"That charm was a rank outsider, and it came in!"
+],
+"woman": [
+"I cast it with my fingers crossed. Is that allowed?",
+"Magic, you beauty! I never doubted you! Much!",
+"So that's what the charm was worth. I underpaid.",
+"I want to cast it bigger. Stop me, someone.",
+"That spell's not for sale. Don't even make an offer."
+]
+},
+"check/magic/failed": {
+"man": [
+"I put everything into that spell. It took the lot.",
+"Come back, magic! We weren't finished!",
+"Not a spark. And I'd told everyone to watch.",
+"The charm's dead. I want my money back.",
+"I tried for a bigger spell than I can afford."
+],
+"woman": [
+"One word off. One! That spell was nearly mine.",
+"Ugh, failed magic. It tastes like dirty coins.",
+"Shall I recast it? Don't say yes. I would.",
+"I'm not lucky with charms. I wish I were.",
+"I saved that spell for months. I picked a bad day."
+]
+},
+"check/melee/likely": {
+"man": [
+"Fists up! I've wanted a proper wager all day!",
+"I'm trying the big swing. Three to one it lands.",
+"Somebody count my hits. I'm guessing four.",
+"I learnt to duck in gambling dens. Swinging came later.",
+"Winner stays standing. I like that rule in a fight."
+],
+"woman": [
+"Come closer. I fight better with something at stake.",
+"I always open with a feint. It's won me plenty.",
+"My blood's up! Let me at it!",
+"I've got a favourite punch. It's been good to me.",
+"No purse for this fight? I'll do it for fun."
+]
+},
+"check/melee/risky": {
+"man": [
+"Ten to one, and I'm the one. Swinging anyway.",
+"If I get flattened, look after my purse.",
+"How hard can it hit? No, don't tell me.",
+"I always swing too wide. It's cost me many a fight.",
+"It only takes one punch. I hope it's mine."
+],
+"woman": [
+"I wouldn't back me in this fight. Would you?",
+"Not my throwing arm, please. Hit anything else.",
+"My knees want to fold. I'm fighting, though.",
+"I never know when I'm beaten. Shout if I am.",
+"I've watched plenty of brawls. The one grinning never wins."
+]
+},
+"check/melee/worked": {
+"man": [
+"What a punch! I want to frame it!",
+"I took a risk on the big swing. Beautiful!",
+"Good fight. I'd play you again any time.",
+"It swung, I swung, and mine was better! Pay me!",
+"I was behind for that entire fight! Then one lovely punch!"
+],
+"woman": [
+"Nobody used to back me in a brawl. Look now!",
+"I can't stop bouncing. Who else wants a fight?",
+"I'd trade my three houses for another swing like that.",
+"Winner! Raise my arm, somebody! Go on!",
+"I never fight for free, but that win was a pleasure!"
+]
+},
+"check/melee/failed": {
+"man": [
+"I dodged the wrong way. Fifty fifty, and I blew it.",
+"Best of three? Let me get my breath.",
+"I'm seeing two of it. Double or nothing, then.",
+"I thought it was tiring. It was only warming up. Ow.",
+"Another round. I must be due a good punch."
+],
+"woman": [
+"I fell for a feint. Me! I live on feints!",
+"Don't help me up yet. I'm adding up what hurts.",
+"I saw an opening and got greedy. Ow.",
+"I backed my fists today. They've let me down.",
+"I swung at where I hoped it'd be."
+]
+},
+"check/mining/likely": {
+"man": [
+"Dust in my teeth already! I'm all for this.",
+"I owed a miner money. I worked it off digging.",
+"Any rock's got one weak spot. I'm good at those.",
+"Dig under it and it drops. Nine to one.",
+"I'll knock on it a bit. Hollow pays better than solid."
+],
+"woman": [
+"Stone cracks if you're patient. So I'm being patient. Ugh.",
+"Seven to two my shovel's through by noon.",
+"I love digging. There might be anything under there!",
+"Two taps of the pick. Yes, that stone's ready to pay out.",
+"Shovel or pick? Shovel. I've got a run going with shovels."
+]
+},
+"check/mining/risky": {
+"man": [
+"If the rubble starts sliding, drop your winnings and run.",
+"This pickaxe feels heavier than my debts.",
+"One chance in eight I find the crack.",
+"I'm guessing where to dig. Anyone got a better guess?",
+"I dug for gold a full year. I found a spoon."
+],
+"woman": [
+"I can't bluff a rock. That worries me.",
+"I wouldn't back my shovel arm. Stand well back.",
+"What if it all caves in? Evens, I'd say.",
+"Any miners here? I'll pay double. Any at all?",
+"I always dig too close to the edge. Pull me back."
+]
+},
+"check/mining/worked": {
+"man": [
+"Crack! Oh, that's sweeter than a full purse!",
+"I picked the spot, and the rock opened up!",
+"I'm covered in rubble! Somebody owes me a bath!",
+"I nearly stopped digging one swing short. Imagine!",
+"My ears are ringing and I'm grinning. Good rock."
+],
+"woman": [
+"Stone dust in my mouth, and it tastes like winning.",
+"Nobody fancied me with a pickaxe, did they? Settle up.",
+"I'd dig another. I would! Find me another!",
+"That was honest digging. I feel ever so respectable.",
+"I said ten swings, and I had one to spare!"
+]
+},
+"check/mining/failed": {
+"man": [
+"I picked the one spot that wouldn't crack.",
+"All that digging, and I'm still in debt.",
+"The pick's blunt and my arms are done. I'm out.",
+"One more swing! No. I know how this ends.",
+"That rock cleaned me out. I've got blisters, too."
+],
+"woman": [
+"Stubborn stone. I respect it, and I hate it.",
+"I gambled on one huge swing. Chipping would've been smarter.",
+"There's grit in my eye and nothing in my purse.",
+"Anyone want to buy a pickaxe? I'm done with it.",
+"The crack ran right. I had it running left."
+]
+},
+"check/nature/likely": {
+"man": [
+"I won a garden in autumn. I know my roots.",
+"Crush a leaf, sniff it, then I'll name my stake.",
+"Two to one there's mint growing nearby. Useful stuff.",
+"Some bark, some sap, some cheek. That'll do it.",
+"I judge a root by its weight. Same as dice."
+],
+"woman": [
+"I used to hunt four-leafed clovers. This is easier.",
+"The soil's never cheated me. People have.",
+"Let me rummage for a root. I'm in a winning mood.",
+"I can name any berry blindfolded. Want to wager?",
+"I called the day the frost came. Trust me with plants."
+]
+},
+"check/nature/risky": {
+"man": [
+"Is it the root that helps, or the leaf? Evens.",
+"I do my gambling in towns. Grass makes me nervous.",
+"Some roots cure and some kill. I don't like that bet.",
+"I won a field once. I never found out what grew.",
+"I only look at grass when horses are running on it."
+],
+"woman": [
+"I asked a dandelion about our chances. It said no.",
+"I won a rose garden. It was dead by spring.",
+"I'm guessing at this root. Wish me a kind season.",
+"Is it the wrong moon for roots? I've a hunch it is.",
+"I bet a twig would grow once. I watered it for weeks."
+]
+},
+"check/nature/worked": {
+"man": [
+"That little root paid ten to one!",
+"Ha! Me, a gardener! Who'd have put money on that?",
+"I'm pocketing some seeds. I like a plant that pays.",
+"I chose the bark over the leaf. What a call!",
+"I'd have swapped that root for a button! Imagine!"
+],
+"woman": [
+"What a plant! I'd back it against any horse!",
+"The right leaf out of hundreds! Hundreds!",
+"That root looked like a loser. I do love an outsider!",
+"I'm pressing one of those leaves in my dice bag.",
+"I said that root would be sweet, and it's sweet! Pay up!"
+]
+},
+"check/nature/failed": {
+"man": [
+"Out of season. I'm a month late for that root.",
+"Dud seed. I'd had such a good feeling about it.",
+"That root was older than my debts. No use at all.",
+"I crushed the leaf fresh. You're meant to dry it.",
+"I talked that root up to all of you. How embarrassing."
+],
+"woman": [
+"It wilted. I'd only just put my faith in it.",
+"I mixed up two leaves. Any farmer would laugh at me.",
+"Don't touch that leaf. I did. I'm paying for it.",
+"I had a flutter on a mushroom. It was a dud.",
+"I pulled up half a root. The good half's still down there."
+]
+},
+"check/negotiation/likely": {
+"man": [
+"I'll open low. Watch it pretend to be offended.",
+"Everybody's got a price. I'm guessing nine gold.",
+"Let me do the talking. I can feel a bargain.",
+"I'll walk off halfway. Don't panic, that's haggling.",
+"You'll like my terms, friend. I nearly always mean them."
+],
+"woman": [
+"Never look keen on a bargain. See? I'm yawning.",
+"What would you say to a sweetener? Everyone says yes.",
+"Five to one we shake on it within the hour.",
+"I've talked my way out of debts bigger than this.",
+"Don't mention what's in our purse. I'm haggling."
+]
+},
+"check/negotiation/risky": {
+"man": [
+"I've got one offer and no second one.",
+"If it laughs at my price, what do I do?",
+"I get excited and offer more. Kick me if I do.",
+"I'll say a number, then I'll panic and say another.",
+"What if its price is something I can't win back?"
+],
+"woman": [
+"I owe money all over. Who'd trust my word?",
+"One in five we agree on anything. Purses ready.",
+"I always jump at the opening price. Somebody hold me back.",
+"Would you settle for a promise? Please say yes.",
+"I hate bargaining with empty pockets. It shows."
+]
+},
+"check/negotiation/worked": {
+"man": [
+"Deal! Shake on it, then nobody can back out!",
+"It said yes! I'd have sworn it'd say no!",
+"We're up on that bargain. I've counted it twice.",
+"Pleasure doing business. You haggle like a gambler.",
+"I named my price and shut up. That's what did it!"
+],
+"woman": [
+"I offered half and got a yes. Half!",
+"That's a better bargain than any house I've won.",
+"I didn't grin at all through the haggling. Agony!",
+"Done deal. Walk on, calmly, don't let it rethink.",
+"Everyone's happy with the price? I'm not used to that."
+]
+},
+"check/negotiation/failed": {
+"man": [
+"I pushed for one more coin, and the deal's off.",
+"No deal. I've been thrown out of nicer talks.",
+"I named my price and wished I hadn't.",
+"Raise the offer? With what? That was my purse.",
+"I offered to toss for the price. That offended it."
+],
+"woman": [
+"I walked off to scare it. It let me walk.",
+"I talked straight past a good offer. I was enjoying myself.",
+"It wouldn't take my word. That stings, actually.",
+"I offered everything but my boots. Still no deal.",
+"Can we start the haggling over? I'll be nicer."
+]
+},
+"check/ranged/likely": {
+"man": [
+"Ten paces further and I'd still fancy my aim.",
+"Shall I throw left-handed? It'd make it interesting.",
+"I'm banned from the throwing stalls at two fairs.",
+"One eye shut, and the wagers are open. Any takers?",
+"I've got the range. Nobody cough."
+],
+"woman": [
+"Four in five I hit it from here.",
+"I practise on apples at dawn. Poor apples.",
+"I can feel a bullseye in my elbow.",
+"Name the spot, and I'll hit it. Name a stake, too.",
+"I'm aiming a touch left. The wind and I have an understanding."
+]
+},
+"check/ranged/risky": {
+"man": [
+"That wind's no friend of mine. Aiming anyway.",
+"A shot this far pays twenty to one. I see why.",
+"I aim better with money on it. Anybody?",
+"If I miss, I'd like us all to be kind.",
+"My throws drift. I've never worked out which way. Duck."
+],
+"woman": [
+"Everybody behind me. No, further. You've not seen me throw.",
+"I hit a window at the fair. I'd aimed elsewhere.",
+"I'm aiming high and praying for a gust.",
+"Can I throw from closer? I'd like a fairer chance.",
+"My eyes are fine. My arm's the gamble."
+]
+},
+"check/ranged/worked": {
+"man": [
+"Bullseye! Oh, I wish there'd been a crowd paying!",
+"I let fly and knew. I just knew.",
+"Did you see it curve? I'd pay to see that again!",
+"It was in the air so long! I loved that!",
+"I threw that on a hunch about the wind. Ha!"
+],
+"woman": [
+"Hit! I shut one eye and wished with the other.",
+"I could make that shot again. I won't, but I could.",
+"A throw like that wins you a goose at the fair.",
+"The wind pushed it on target. I'll take it gladly.",
+"I aimed for a spot the size of a coin. Got it!"
+]
+},
+"check/ranged/failed": {
+"man": [
+"An inch! I was an inch off! I can't bear it!",
+"Someone sneezed as I threw. I want that one back.",
+"I aimed for the big prize. I hit the scenery.",
+"That shot's cost me my good name at fairs.",
+"Let me have another throw. I'll put up my purse."
+],
+"woman": [
+"Too high. I always aim high. It's a fault.",
+"I looked away as I threw. I couldn't stand the waiting.",
+"The wind took my shot, and my wager with it.",
+"Thank goodness I didn't stake a horse on that shot.",
+"I had the range. Then I thought about winning."
+]
+},
+"check/roguery/likely": {
+"man": [
+"Here comes my innocent face. It won me a house.",
+"I palm coins for fun. This is hardly work.",
+"Chat among yourselves. Loudly. I'm about to cheat.",
+"Five to one I'm past it and back, unheard.",
+"Ask me something. I want to warm up my lying."
+],
+"woman": [
+"I don't cheat at tables. Out here, I make exceptions.",
+"I've got a lovely lie ready. There's a wedding in it.",
+"Soft shoes, soft voice, sticky fingers. I'm ready.",
+"I've watched cheats all my life. I'm borrowing a trick.",
+"My fingers itch. They only do that when I'll win."
+]
+},
+"check/roguery/risky": {
+"man": [
+"There's nothing up my sleeve. That's the problem.",
+"Evens I trip while I'm sneaking.",
+"I sneak better in crowds. It's too quiet here.",
+"I cheat sitting down. Sneaking's a different matter.",
+"I've only got the one lie, and I've worn it out."
+],
+"woman": [
+"If it asks my name, I'll blurt out the real one.",
+"I'm sweating like a cheat. I am a cheat. Oh dear.",
+"One squeaky boot and we're all done for.",
+"I always look back when I'm sneaking. That's what ruins it.",
+"One in six I get away with this trick."
+]
+},
+"check/roguery/worked": {
+"man": [
+"Light fingers! I've still got them! I feel nineteen!",
+"It never noticed the switch! Nor did you, I'll wager!",
+"Walk, don't run. It doesn't know we cheated.",
+"I sneak past debtors' jail like that. Works anywhere.",
+"Did you catch the trick? No? Then I've still got it."
+],
+"woman": [
+"I slipped by like a bad coin. Lovely.",
+"What a gorgeous lie! I want to use it again!",
+"My heart was so loud, and it never noticed me!",
+"Cheating's not a proper win. I'm counting it, though.",
+"My fingers did that on their own. I only watched."
+]
+},
+"check/roguery/failed": {
+"man": [
+"I had an ace up my sleeve. It fell out.",
+"That lie's worked in two other towns!",
+"It knew a cheat when it saw one.",
+"I tiptoed straight into trouble. Can I settle in cash?",
+"I winked at you lot. It saw the wink."
+],
+"woman": [
+"My pick snapped. I won my best house with that.",
+"I giggled. Who giggles while sneaking? I do, apparently.",
+"I fumbled the switch. I do that swap in my sleep!",
+"My lie needed another lie. I hadn't got one.",
+"It was watching my other hand. The cheating one."
+]
+},
+"check/smithing/likely": {
+"man": [
+"A smith paid off a debt by teaching me filing.",
+"Find the weak spot, lean, wait for the creak.",
+"Six to one it bends like butter when it's hot.",
+"Pass the file. Slow strokes, big winnings.",
+"Good metal rings when you tap it. I'll raise on that."
+],
+"woman": [
+"I bend my own horseshoes, for good fortune. Watch.",
+"Heat it till it glows, then I strike. I love striking.",
+"I can judge a coin by its ring. Metal likes me.",
+"The metal's weakest just here. Care to wager otherwise?",
+"A little heat, a little lean. Metal folds before I do."
+]
+},
+"check/smithing/risky": {
+"man": [
+"I've only ever filed coins. Don't ask why.",
+"One hard knock could shatter it. I only knock hard.",
+"Where's our smith? I don't like gambling with metal.",
+"Two in seven it bends. Otherwise, cover your ears.",
+"I can't judge steel. I'm hammering on faith."
+],
+"woman": [
+"My hammer never lands where I send it. Stand clear.",
+"Do I strike at orange or at red? Guess with me.",
+"I'm frightened of sparks. I'm doing it, I'm doing it.",
+"I put a kink in any metal I touch.",
+"I'd like thicker gloves and fairer chances."
+]
+},
+"check/smithing/worked": {
+"man": [
+"It bent! I leaned on it and it bent!",
+"Feel that edge. Smooth as a new coin.",
+"I had money on it snapping. Glad to pay up!",
+"Cling, clang, done! I could dance to that hammering!",
+"I stopped filing at the perfect moment. That's new for me."
+],
+"woman": [
+"I'm hanging up a horseshoe to celebrate that bit of metalwork.",
+"Soot up my nose, and I couldn't be happier. It bent!",
+"I'd make a decent smith, if I could sit still.",
+"No crack, no kink! Go on, find one! I'll pay!",
+"Hot, hit, done! I didn't even have time to wager!"
+]
+},
+"check/smithing/failed": {
+"man": [
+"It was glowing so nicely. I got carried away. Ruined.",
+"My file's worn smooth and I've got nowhere. I'm out.",
+"I'd bribe that iron if it took bribes.",
+"I bent it, and it bent back. Cheeky metal.",
+"I bet that iron was softer than me. It wasn't."
+],
+"woman": [
+"Cheap metal. And I can usually spot a false coin!",
+"It's buckled. I feel like I've dropped a full pot.",
+"Let's pay a smith to do it. I'll chip in.",
+"All those sparks! I thought I was winning.",
+"It wasn't bending, so I hit it harder. Gambler's habit."
+]
+},
+"check/spirit/likely": {
+"man": [
+"I pray whenever the stakes are high. They know my voice.",
+"Nine to two somebody up there's listening.",
+"I'm offering the gods a share. They like a share.",
+"Hush for my prayer. I want a good answer.",
+"Come on, spirits. You've always liked a long shot."
+],
+"woman": [
+"I knelt in a temple all night once. Won, too.",
+"Say amen when I nod. It improves our chances.",
+"Ooh, goosebumps. The spirits want in on this.",
+"Spirits love a chancer. They'll come for me.",
+"I'm praying to all the gods. I like to spread my stakes."
+]
+},
+"check/spirit/risky": {
+"man": [
+"I've sworn off gambling in so many prayers. They'll remember.",
+"Ten to one nobody answers. Kneeling anyway.",
+"What do spirits even want? I've got a lucky button.",
+"I only ever pray for sixes. This is different.",
+"Would one of you pray along? The gods are cross with me."
+],
+"woman": [
+"Dear gods, it's me again. Please don't sigh.",
+"I make up my prayers as I go. That's risky.",
+"What if some other spirit answers? I hadn't thought of that.",
+"I've promised heaven I'd be good. Twice. This week.",
+"I ask the spirits for luck. I've never asked for help."
+]
+},
+"check/spirit/worked": {
+"man": [
+"They answered! I only asked the once!",
+"I'll keep my promise to the gods now. I will.",
+"Somebody up there backed me! Me, of all sinners!",
+"Amen, and pay up, you doubters!",
+"My knees are sore and I'm so happy. Good prayer."
+],
+"woman": [
+"The spirits took my side! Did you get shivers too?",
+"I prayed for a maybe. I got a yes!",
+"Half my next pot's for the temple. Hold me to it.",
+"Thank you, thank you, whoever that was up there.",
+"I want to pray again. Is that greedy?"
+]
+},
+"check/spirit/failed": {
+"man": [
+"I prayed with my fingers crossed. I think they minded.",
+"The gods passed. Fair enough. I'd pass on me.",
+"I offered the spirits a wager. That was rude, wasn't it?",
+"Not even a whisper. I was so sure of that prayer.",
+"No answer. I'll light a candle and say sorry."
+],
+"woman": [
+"I asked heaven for too much. I always do.",
+"No answer. They've heard me swear off dice too often.",
+"So the spirits won't take my word on credit.",
+"Somebody with a cleaner soul had better pray next.",
+"I knelt, I begged, I got a draught down my neck."
+]
+},
+"check/survival/likely": {
+"man": [
+"I've slept rough between houses. I know the wild.",
+"Wet thumb up, find the wind. I'd wager on my thumb.",
+"Show me a footprint and I'll name the hour. Any stakes.",
+"Snares are my sort of game. Set one, then wait.",
+"One spark's all I need. I'm calling it by strike two."
+],
+"woman": [
+"I used to take wagers on the weather. I rarely paid out.",
+"Two sticks and some patience. I can find the sticks.",
+"Birds fly low before rain. I've won plenty on that.",
+"I'm staking it all on one snare. Pass me the cord.",
+"I can keep a campfire in all night. I'm up anyway."
+]
+},
+"check/survival/risky": {
+"man": [
+"I'd sooner find a card table than north. Sorry, all.",
+"If I say it's a deer track, don't wager on it.",
+"The wild doesn't take a promise to pay. I'm worried.",
+"I followed the stars home once. I woke up in a ditch.",
+"I've got one spark's worth of luck. Where's the tinder?"
+],
+"woman": [
+"One in ten my snare holds. I've seen my knots.",
+"I said it'd stay dry today. Pack for rain.",
+"Drop some crumbs. I may lead us in circles.",
+"I only know campfires from sitting at them.",
+"Am I following tracks, or just following a hunch?"
+]
+},
+"check/survival/worked": {
+"man": [
+"I guessed north, and it was north! Ha!",
+"My snare paid out better than any inn table!",
+"I trusted that trail and it came good.",
+"Call me a woodsman! Go on, just for today!",
+"The wind turned just when I said! Did anyone take that bet?"
+],
+"woman": [
+"I called the weather to the hour. Who owes me?",
+"My knot took the strain! I'd backed the rope to snap!",
+"I followed real tracks! To the end! I'm hooked!",
+"My final bit of tinder, and it caught! My poor heart!",
+"I slept in a hedge for a bet. It's finally paid off!"
+]
+},
+"check/survival/failed": {
+"man": [
+"Left, I said. The tracks went right. Sorry, legs.",
+"Five sparks, no fire. Six would've done it, I swear.",
+"I bet against the rain again. I never learn.",
+"Nothing in the snare. I was already planning the stew.",
+"I'd swap all my woodcraft for a signpost."
+],
+"woman": [
+"My knot came undone and took my wager with it.",
+"I think I've been tracking a rabbit. I'd staked on bigger.",
+"I used all the tinder in one go. I got excited.",
+"The trail went cold, and I kept going anyway.",
+"Next time we pay a hunter. I'm a town gambler."
+]
+},
+"check/tailoring/likely": {
+"man": [
+"I sew my own secret pockets. This is simple.",
+"Double thread, double the stakes. Pass the needle.",
+"Good needle, good mood. Deal me in.",
+"Six stitches. Call it five if I'm showing off.",
+"Seven to one you won't find my seam afterwards."
+],
+"woman": [
+"I've sewn the felt on gaming tables. Never a wrinkle.",
+"I'll cut on the chalk line. No gambling with shears.",
+"Pick a colour of thread. I fancy red today.",
+"I bet my coat often, so I mend it often.",
+"Small stitches, tight thread. I don't leave seams to chance."
+]
+},
+"check/tailoring/risky": {
+"man": [
+"I measure cloth by eye. My eye's put me in debt.",
+"One snip and there's no going back. Oh, I'm nervous.",
+"Evens I stitch this to my own sleeve.",
+"My seams come apart at the worst moment. Fair warning.",
+"Anyone got a thimble? I'm gambling with my thumb."
+],
+"woman": [
+"You've trusted a gambler with scissors. You do know that?",
+"Small stitches take patience. I've got a minute's worth.",
+"One chance in five this hem comes out straight.",
+"I patched a tent once. We all got wet.",
+"Thread always tangles on me when there's something at stake."
+]
+},
+"check/tailoring/worked": {
+"man": [
+"Pull it! Pull hard! I'll back that seam!",
+"The thread just reached! An inch to spare! What a finish!",
+"Eleven stitches, and I only bled on two.",
+"I cut it blind and it fits! What are the chances?",
+"Not one pucker in it! I'd given myself one in ten!"
+],
+"woman": [
+"I'd wagered on a botch. Look at that stitching!",
+"My needle's on a run! Anything else need mending?",
+"I sat still for all those stitches. Me! Still!",
+"Knotted, snipped, settled. I'd wear that seam to a big game.",
+"Look how straight that seam runs! I'd show it to a duchess!"
+]
+},
+"check/tailoring/failed": {
+"man": [
+"I raced the thread, and the thread won.",
+"I snipped on a hunch. Never snip on a hunch.",
+"One stitch gave, then all of them. Like my bad nights.",
+"It's puckered. I was ahead until the corner.",
+"Hand me another scrap. I want to sew it again."
+],
+"woman": [
+"I bought cheap thread and hoped. Stupid.",
+"I've pricked all ten fingers, and it still came apart.",
+"I forgot to knot the end. All those stitches, gone!",
+"That's good cloth ruined. I'd rather have gambled it away.",
+"I sewed it inside out. Evens, and I picked inside out."
+]
 }
 },
 "own": {

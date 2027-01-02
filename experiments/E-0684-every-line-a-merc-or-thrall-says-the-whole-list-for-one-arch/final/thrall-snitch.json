@@ -3882,6 +3882,1350 @@
 "Ladder, two of them, after dark. I mustn't forget that.",
 "Whoever spat in my cup, I'll find out."
 ]
+},
+"check/alchemy/likely": {
+"man": [
+"I know this smell. The cook keeps some hidden.",
+"Two of the others water down your powders. I don't.",
+"Stand back, it'll smoke. Let the loud one stand close.",
+"I won't spill a drop. You'll remember that, won't you?",
+"It'll smoke a bit. The baker fainted at that, and hushed it up."
+],
+"woman": [
+"This'll mix nicely. Remember it was me, not them.",
+"Somebody's been sniffing at these bottles. I can tell you who.",
+"It should bubble soon. I'd like a warmer corner after.",
+"Sulphur! I know who's been pocketing that.",
+"I've learned mixing by watching who sneaks sips of the potions."
+]
+},
+"check/alchemy/risky": {
+"man": [
+"If it blows up, they packed the bottles wrong.",
+"Shouldn't one of them pour? I'd only spill it.",
+"It smells wrong. Don't tell the others I'm scared.",
+"One of us sneezed in these powders. I'm not covering for them.",
+"What if my mixture's poison? I'd be blamed before it cooled."
+],
+"woman": [
+"They've swapped my powders, I know they have.",
+"I asked which powder to use. They all went quiet.",
+"Too much and it burns. Let one of them hold it.",
+"Whoever corked this let the damp in. Remember that.",
+"I'm guessing the drops. Don't let them hear."
+]
+},
+"check/alchemy/worked": {
+"man": [
+"See it fizz? The others said I'd poison us.",
+"It dissolved clean. Is there thicker soup for that?",
+"Right powder, first go. The cook always mixes them up.",
+"I measured every grain. The storekeeper just throws it in.",
+"It's mixed. The washers pinch this powder for the sheets, you know."
+],
+"woman": [
+"My mixture worked! They'll hate me for it.",
+"No bang, no burns. They were hoping for one.",
+"Lock up what's left in the bottle. You know why.",
+"It bubbled up lovely. The sulky one had bet on a bang.",
+"Now you've seen my mixing, ask who's been selling yours."
+]
+},
+"check/alchemy/failed": {
+"man": [
+"Bad powder! Ask who had the bag last.",
+"It only fizzled. The loud one told me three drops.",
+"That wasn't my mixing. The bottle was dirty.",
+"Ugh, what a stink! They'll say that's me.",
+"Whoever filled these bottles put water in. I'd look into it."
+],
+"woman": [
+"Somebody left the cork out. It's gone flat.",
+"I poured what they gave me. Ask them!",
+"Wrong bottle. It'll be all round the cells tonight.",
+"My dose was right! A guard dropped those scales last week.",
+"It's turned to glue. The storekeeper sold us chalk for powder."
+]
+},
+"check/animal-handling/likely": {
+"man": [
+"Crumbs in my palm. I know who else hides bread.",
+"Never walk up from behind. Two of the others always do.",
+"It wants feeding, not shouting. The sergeant only knows shouting.",
+"I'll feed it from my own supper. They'll say I stole it.",
+"Nobody else pet it. I want it liking me, for a change."
+],
+"woman": [
+"I'll creep up sideways. I'm good at being quiet.",
+"Beasts like a low voice. Mine's never been anything else.",
+"I've saved it a crust. The greedy one wanted that, too.",
+"I tamed a rat in my corner. Somebody blocked up its hole.",
+"Don't stare at it. I can't bear being stared at, either."
+]
+},
+"check/animal-handling/risky": {
+"man": [
+"It'll go for me. Send the loud one closer first.",
+"Somebody's teased it already, I'd swear. Now I'll get bitten.",
+"I've no treats left. Two of the others ate them.",
+"Dogs growl at me. The others taught them to.",
+"I've only ever tamed fleas. The snorer gave me those."
+],
+"woman": [
+"What if it won't take food from me? Nobody does.",
+"Something bit me last spring. The porter had wound it up.",
+"Where do I stroke it? Who's keeping that to themselves?",
+"What if it lets the new one stroke it, and not me?",
+"It might nip. I'd want it written down who volunteered me."
+]
+},
+"check/animal-handling/worked": {
+"man": [
+"It's calm now. Keep the loud one away from it.",
+"Soft voice, that's all. I've had practice whispering.",
+"It ate from my palm. The porter would've eaten the feed.",
+"It let me feed it! Now the kitchen can stop counting my crusts.",
+"Look at that, tame. I only lied to it a little."
+],
+"woman": [
+"It likes me. Tell them that, back in the cells.",
+"I gentled it, didn't I? I'd sleep well on stable straw.",
+"It's not scared any more. One of ours is. Ask me.",
+"They bet I'd lose a finger taming it. They lost.",
+"It came to me, not the sulky one. I'm telling everybody."
+]
+},
+"check/animal-handling/failed": {
+"man": [
+"It was fine till it smelled the rest of them.",
+"It won't be led. I blame whoever had it before.",
+"Going in whistling was their idea! I said go gently.",
+"I'll tell you who spooked it. Later, when they're asleep.",
+"I moved too fast. The sergeant always says get on with it."
+],
+"woman": [
+"It shied away from me. Has somebody been talking?",
+"I fed it, and it still hates me. Like the new one.",
+"I hummed to it like the porter does. It hated that.",
+"I can't calm it. I can't calm myself with you all staring.",
+"It won't take my crust. Can I report it for waste?"
+]
+},
+"check/artistry/likely": {
+"man": [
+"I can do all their voices. Want to hear the cook?",
+"I know the song they sing about you. I'll change it.",
+"I act surprised whenever they catch me. This is easy.",
+"Let me sing. The loud one only knows filthy ones.",
+"I'll hum it low. They taught me to keep quiet."
+],
+"woman": [
+"Clap for me after, please. They won't.",
+"One little song, and I'd love a softer blanket.",
+"I'll do the sergeant's walk. They all laugh at it, you know.",
+"There's a song about the storekeeper cheating on weights. Ready?",
+"I'll recite. I've a good memory for what people say."
+]
+},
+"check/artistry/risky": {
+"man": [
+"They've told everyone I sing through my nose.",
+"I only heard this song through a wall. Bits are missing.",
+"If I'm off key, they taught me it wrong.",
+"I'm a bad actor. The cells see through me every time.",
+"I hate performing. I like being the one who watches."
+],
+"woman": [
+"I can't perform with them staring. They want me to fail.",
+"One of ours sings beautifully and kept it from you.",
+"I've no ear for a tune. I use mine for other things.",
+"I can hum, or I can watch their faces. Not both.",
+"The drummer should do this. They're hiding a sore wrist from you."
+]
+},
+"check/artistry/worked": {
+"man": [
+"I got that tune from two of them. They don't know.",
+"Good show, wasn't it? I'd sing for thicker soup.",
+"And they wanted you to send the other singer!",
+"My tears were real. I thought of what the baker throws away.",
+"Good acting, that. The snorer does it at roll call, too."
+],
+"woman": [
+"My acting worked. Now let me try it on them.",
+"The others said I couldn't hold a tune. I remember who.",
+"They'll say I showed off. I only performed for you.",
+"I practised that one at night. They threw things.",
+"It loved my ballad. I put everyone's secrets in the chorus."
+]
+},
+"check/artistry/failed": {
+"man": [
+"They taught me the wrong words. On purpose, I bet.",
+"Sour note. I learned it from the cook.",
+"It didn't care for my song. The porter wrote that verse.",
+"I cried, and it did nothing. I'd saved that up for you.",
+"It hated my poem. The cellar hand swore it was a good one."
+],
+"woman": [
+"That act was the new one's idea. I wanted another.",
+"No applause? They put you all up to it.",
+"I'd sing better fed. Two of them take my bread.",
+"I laughed in the sad part. The porter had ruined it for me.",
+"It didn't like my dancing. The whistler said add a twirl."
+]
+},
+"check/athletics/likely": {
+"man": [
+"I'm quick. You get quick when they're after you.",
+"I climb up to windows to listen. I won't slip.",
+"My back's fine. Theirs are too, whatever they tell you.",
+"I'm strong from hauling the porter's share. And my own.",
+"Up and over. I've watched who climbs back in late."
+],
+"woman": [
+"I can run. Ask whoever tried to catch me.",
+"Watch who puffs first today. They've been skipping the heavy work.",
+"I'll do the climbing. You'll remember I offered?",
+"One good heave. Then a corner out of the draught, maybe?",
+"I'll lift it. The porter only grunts and lets you carry."
+]
+},
+"check/athletics/risky": {
+"man": [
+"My arms are weak. Somebody's been eating my share.",
+"Send the strong one. They've been saving themselves, I noticed.",
+"I'll strain something. Then who'll keep an ear open for you?",
+"My legs are no good for jumping. I mostly crouch.",
+"I'm too stiff to climb. The new one swapped our mattresses, I felt it."
+],
+"woman": [
+"I jump badly. One of them jumps well and hides it.",
+"If I slip, look who stood nearest.",
+"They greased my shoes once. I still slip, thinking of it.",
+"I'll drop it, I'm sure I will. The sulky one's hoping.",
+"I've no breath for running. I spend it all on you."
+]
+},
+"check/athletics/worked": {
+"man": [
+"My legs did that on thin soup. Imagine thicker.",
+"Ha! Who said I was too weak? I'll tell you who.",
+"I pulled my weight. Shall I tell you who doesn't?",
+"I jumped it clean. The porter told you I was lame, didn't they?",
+"My arms did that. Now check who's been excused lifting."
+],
+"woman": [
+"I'm fast, see? I could run and tell you things.",
+"Did they see me balance? They'll say somebody held me.",
+"That was heavy. I did the porter's half as well.",
+"I never wobbled. I thought of the whistler falling in the pond.",
+"I ran hard and I'm not sick. The new one would be."
+]
+},
+"check/athletics/failed": {
+"man": [
+"My back's gone. That's from doing the cook's lifting.",
+"I fell short. The scout said it was an easy jump.",
+"My arms just stopped. The fussy one always swears I'm faking.",
+"I couldn't hold on. The baker's butter gets on everything.",
+"I couldn't climb it. Don't send the new one up to shame me."
+],
+"woman": [
+"It's my calves. They cramp in that cold corner.",
+"They told me to take a run at it. I said walk.",
+"They knew I'd fall short. That's why they kept quiet.",
+"I jumped too soon. The whistler makes me jumpy.",
+"It didn't budge. I did push. Some only say they push."
+]
+},
+"check/cooking/likely": {
+"man": [
+"I'll salt it properly. The cook keeps the good salt back.",
+"I'll know when it's done. I smell supper from my cell.",
+"You get the first taste. They can wait.",
+"Low flame. The baker burns the bottom and scrapes it into mine.",
+"I'll season it myself. The storekeeper's pepper is half dust."
+],
+"woman": [
+"A pinch of thyme. The cook thinks I don't know about it.",
+"Let me scrape the pot, and I'll tell you something.",
+"I can make this taste nice. They'll say I spat in it.",
+"I'll stir and skim. The baker skims a bit extra, for later.",
+"Let me do supper. I've seen whose hands don't get washed."
+]
+},
+"check/cooking/risky": {
+"man": [
+"It'll burn. The cook never tells me how long.",
+"Is that salt or sugar? They've switched them before.",
+"Let one of them taste it first. Not me.",
+"If it makes us sick, I only stirred.",
+"The baker told me it needs an hour. The baker hates me."
+],
+"woman": [
+"The cook chased me out before the sauce. I'm guessing.",
+"It smells off. Who was meant to salt it?",
+"They won't eat what I cook. Not after last time.",
+"My dough never rises. They say it's because I talk.",
+"I never know how much pepper. The snorer says a fistful."
+]
+},
+"check/cooking/worked": {
+"man": [
+"Taste that! The cook said I'd never learn.",
+"It came out nice and thick. Could mine be, tonight?",
+"Hide the leftovers. I know who gets up at night.",
+"It's tender. The baker serves you the tough end, and never says.",
+"That sauce came together. I never licked the spoon, unlike some."
+],
+"woman": [
+"Just enough salt. I listen when the cook mutters.",
+"It smells lovely. Will somebody sit with me now?",
+"You take the best bite, before a guard does.",
+"Cooked right through! They said I'd make everybody ill.",
+"Put me near the kitchen. I'd cook, and I'd hear plenty."
+]
+},
+"check/cooking/failed": {
+"man": [
+"Burnt. They said the fire was low enough!",
+"It's raw inside. The cook lied to me about the time.",
+"The firewood was damp. Ask who stacked it.",
+"I'll eat the burnt bit. Just don't tell the cook.",
+"It's all gristle. The good cut went off with the storekeeper."
+],
+"woman": [
+"It's stuck to the pan. I wasn't the one who scrubbed it.",
+"I cooked what they gave me. It was already mouldy.",
+"It's gone to lumps. The baker gave me the weevil flour.",
+"I forgot the pepper. I was so busy watching the butter.",
+"Nasty. I'd still eat it. Don't let the snorer have mine."
+]
+},
+"check/crafting/likely": {
+"man": [
+"I can fix this. I know who breaks things, too.",
+"I tap the wood and listen. I'm good at listening.",
+"Check my knots, then check theirs. You'll see.",
+"Nails, please. I'll give back every one, unlike some.",
+"A wedge here, and it'll sit firm. The carpenter uses folded paper."
+],
+"woman": [
+"This rope's sound. I saw who packed the frayed one.",
+"Let me saw. They cut crooked and blame the saw.",
+"I mended the bench in our cell. They took the credit.",
+"A bit of hammering. Any spare plank for my bed, after?",
+"I'm neat with a chisel. I carve a mark for every offence."
+]
+},
+"check/crafting/risky": {
+"man": [
+"This rope's half rotten. Whoever bought it kept the change.",
+"They gave me the bent nails. They always do.",
+"If it comes apart, I only held the hammer.",
+"One of them was a joiner once. They won't admit it.",
+"Things I build always lean. The snorer's shelf is one of mine."
+],
+"woman": [
+"My knots come loose. They say I do it on purpose.",
+"I asked how to join wood. Nobody would show me.",
+"My saw goes off to one side. The carpenter just tuts.",
+"I measured by my hand. The carpenter wouldn't lend me the rule.",
+"Stools I make always wobble. The fussy one complained to you, surely."
+]
+},
+"check/crafting/worked": {
+"man": [
+"That joint fits. Who's the useless one now?",
+"Here, the spare nails. The others would've kept quiet.",
+"Mended. If it breaks again, look at them.",
+"My knot held. I'd take a thicker blanket for it.",
+"It doesn't wobble. The carpenter's bench does, sit on it and see."
+],
+"woman": [
+"Pull on it, go on. I don't skimp on nails.",
+"They said I'd only waste your wood. Well?",
+"All that hammering, and they still say I never work.",
+"That's mended. The porter would've tied it with string and lied.",
+"I sanded the edges, too. The carpenter leaves us the splinters."
+]
+},
+"check/crafting/failed": {
+"man": [
+"Bad nails. I know who let them rust.",
+"The glue never set. One of them thinned it, I heard.",
+"I said more rope. They said that was plenty.",
+"Don't take the wood out of my supper. It was them!",
+"I sawed it too short. The carpenter's going to enjoy that."
+],
+"woman": [
+"My knot slipped. They must've soaped the rope.",
+"I measured with their stick. It's short, I bet.",
+"My joints don't meet. Please don't let them see.",
+"They'll burn my planks and tell everyone whose they were.",
+"The peg's too fat. The carpenter said they were all the same."
+]
+},
+"check/doctor/likely": {
+"man": [
+"I know a real fever from a faked one. Ask me.",
+"This salve works. A guard rubs it on their feet.",
+"Hold still, I won't hurt you. I'm not like them.",
+"Show me the sore bit. I won't pass it on.",
+"I'll give it half a dose. The sergeant swigs the whole bottle."
+],
+"woman": [
+"Half our sickbed is pretending. This I'll really treat.",
+"I'll bandage it neatly. You'll see who deserves a warm corner.",
+"People talk when they're feverish. I like nursing.",
+"A spoon of syrup does it. I got one, for a name.",
+"Snug bandage, nothing hidden under it. You should check theirs."
+]
+},
+"check/doctor/risky": {
+"man": [
+"Bandages are short. Somebody's been cutting them up for socks.",
+"If it gets worse, that medicine was old. I said so.",
+"One of us knows healing and won't own up. So it's me.",
+"My stitches go bad. In the cells they hide their cuts.",
+"Blood turns my stomach. The snorer would spread that about."
+],
+"woman": [
+"I'd only be guessing at the bone. Don't let them blame me.",
+"I fainted at a wound once. They still act it out.",
+"What if I make it sicker? They'd call it poison.",
+"This ointment's gone rancid. A guard knew that.",
+"I practised bandaging on the snorer. It fell off by morning."
+]
+},
+"check/doctor/worked": {
+"man": [
+"The medicine's working. They said I'd only do harm.",
+"Healed, and no thanks to the one who packed the bandages.",
+"Put me in the sickroom. You'd hear everything they mumble.",
+"It's healing up. I'd like the spare bandage for a pillow.",
+"The fever's broken. Shame, it was about to talk."
+],
+"woman": [
+"My bandage worked! Now they'll come crawling with their blisters.",
+"That's the fever down. The old one would've let it burn.",
+"You needed a healer, and only I spoke up.",
+"There's ointment left. Shall I count it, so none goes missing?",
+"Bandaged and better. It owes me now. I like that."
+]
+},
+"check/doctor/failed": {
+"man": [
+"The bandage won't stick. A guard's been saving on the cloth.",
+"No better. The old one swore by this remedy.",
+"I gave it the fever drops. The storekeeper sold us sugar water.",
+"That medicine's useless. The snorer's been pouring theirs away, too.",
+"It's no better. I can name what ails everyone but this."
+],
+"woman": [
+"The stitches didn't hold. That thread was somebody's cheap bargain.",
+"Nobody showed me how to set a bone. I did ask.",
+"It won't have my medicine. It must've heard about me.",
+"It's no better. I was so gentle. Nobody's that gentle with me.",
+"I tied the bandage too tight. The porter always says tighter."
+]
+},
+"check/intimidation/likely": {
+"man": [
+"I know what you did. Shall I say it louder?",
+"Want me to fetch the big one? They enjoy this.",
+"I'll frighten it. I hear what people are afraid of.",
+"One step nearer, and everyone gets your secret.",
+"I keep a list, you know. Do you want to be on it?"
+],
+"woman": [
+"Our lot go pale when I walk by. So will you.",
+"I know who cries at night. You'll be crying, too.",
+"Back off, or I'm reporting you. I always do.",
+"Let me stare at it. In the cells that's plenty.",
+"I'll stare and nod, as if I've heard something. Works on everyone."
+]
+},
+"check/intimidation/risky": {
+"man": [
+"What if it laughs? I'd hear about that for months.",
+"I'm only scary when there's a guard behind me.",
+"Grr... no. They should growl, they've practised on me.",
+"My glare needs work. The baker thought I had toothache.",
+"It's never met me. At home my name does the frightening."
+],
+"woman": [
+"It might shout back. Then I'm behind you, all right?",
+"Please be scared of me. The new one isn't.",
+"I can do spiteful. Frightening, I'm not so sure.",
+"What if it reports me? I'd hate that.",
+"I've only ever frightened the new one. They were half asleep."
+]
+},
+"check/intimidation/worked": {
+"man": [
+"It's scared of me! The big one never managed that.",
+"I only said I'd report it. Works on guards, as well.",
+"They flinch in the cells, too. I don't mind it.",
+"Good, it's afraid. It should've owned up sooner.",
+"It folded. The porter lasted longer, and that was over a spoon."
+],
+"woman": [
+"It's terrified. Ask me what your squad's afraid of.",
+"It's frightened. Good. I'm usually the one who is.",
+"I said I'd fetch you. That settled it.",
+"It backed off! I'm trying that on the sulky one next.",
+"Scared it, and I'm shaking too. Don't say so to the new one."
+]
+},
+"check/intimidation/failed": {
+"man": [
+"It wasn't scared. One of you smiled and spoiled it.",
+"It wanted you to glare at it, not me.",
+"It didn't flinch. The porter flinches if I clear my throat.",
+"I said there'd be trouble. Seems I'm the one in it.",
+"I leaned in, and it didn't lean back. Everyone leans back."
+],
+"woman": [
+"I did my worst glare. The old one laughs at it, too.",
+"No good. It knows I'd run.",
+"It knows I won't hurt it. I never do, I just report.",
+"It wasn't afraid of me. Don't let that reach the porter.",
+"It stared me down. I'm better from round a corner."
+]
+},
+"check/leadership/likely": {
+"man": [
+"Listen to me, for once. You all know why you should.",
+"You at the back, move up. I know you've been slacking.",
+"These are orders now, not gossip. So listen.",
+"I'll do the roll call. I've noticed who answers for who.",
+"Sergeant's voice, sergeant's words. I've heard them enough. Fall in!"
+],
+"woman": [
+"Line up where I can see your hands. All of you.",
+"They don't like me, but they do as I say. Watch.",
+"Put me in charge. I know what each of them is hiding.",
+"Follow my lead, and you'll get a good report from me.",
+"Step up when I point. I'll be noting who's slow."
+]
+},
+"check/leadership/risky": {
+"man": [
+"They won't follow me. They'd follow the snorer into a bog.",
+"If they ignore my orders, you're getting names.",
+"Me, lead? They don't even make room for me at supper.",
+"My orders are fine. It's them who'll muddle it.",
+"Could you say the orders? I'll stand by you and nod."
+],
+"woman": [
+"They'll do the opposite of what I order. On purpose.",
+"Please follow me, just this once. I'll owe you.",
+"What do I shout? I've only ever passed orders on.",
+"If I say charge, I'd be charging alone. I've thought about it.",
+"The sulky one won't take an order from me. I've seen the face."
+]
+},
+"check/leadership/worked": {
+"man": [
+"They obeyed me! Even the one who spits when I pass.",
+"Good orders, well followed. One of you was slow, though.",
+"You all listened. I might leave you out of it tonight.",
+"They marched to my count. The sergeant never gets them in step.",
+"Not one grumble at my orders. I was ready to report it."
+],
+"woman": [
+"They followed me, and nobody hissed. It felt lovely.",
+"They came when I called. They usually walk the other way.",
+"My order, and it was obeyed. I'd like that in your book.",
+"Even the sulky one did as I said. Check them for fever.",
+"I liked giving orders. Nobody could change the subject."
+]
+},
+"check/leadership/failed": {
+"man": [
+"Don't put me in charge again. They enjoyed that.",
+"That order was the sergeant's, word for word. I just said it.",
+"They'd follow a goat before me. I saw that today.",
+"I was too busy counting slackers to lead. There were plenty.",
+"My command fell flat. The sulky one will be unbearable."
+],
+"woman": [
+"Nobody moved when I said! You heard me say it!",
+"They'd have listened to the new one. That stings.",
+"My order came out muddled. They make me nervous.",
+"I shouted the order, and my own voice frightened me.",
+"No one lines up for me. They line up fast enough for supper."
+]
+},
+"check/lore/likely": {
+"man": [
+"Old writing's easy. I've read everybody's letters.",
+"The chronicle names the traitor. I always liked that page.",
+"I read about it over a guard's shoulder. Page forty, I think.",
+"I dusted the whole library. I didn't only dust.",
+"This legend began as a rumour. I'm good with those."
+],
+"woman": [
+"History's only gossip about dead people. I'm good at that.",
+"Your clerk missed a line in the old book. I didn't.",
+"I know the old name for this. Somebody's been hiding it.",
+"Let me read it. Half your squad can't, and won't admit it.",
+"I listened to history lessons under a window. This came up."
+]
+},
+"check/lore/risky": {
+"man": [
+"The old one told me this legend. The old one lies.",
+"Old letters swim when I read them. Don't say so aloud.",
+"I only dusted those books. The clerk smacked my hand off them.",
+"Is it an old curse or an old recipe? The clerk wouldn't say.",
+"I said I'd studied history. The snorer knows I was asleep."
+],
+"woman": [
+"I said I'd read that book. I hadn't. The new one knows.",
+"This legend has five versions. Which liar do I believe?",
+"I say the old words badly. They mock me for it.",
+"Who borrowed the history book? I needed that chapter!",
+"The pages I needed were stuck together. The baker reads over jam."
+]
+},
+"check/lore/worked": {
+"man": [
+"I read it right. The clerk's had it backwards for years.",
+"One old name, and it was done. I never forget names.",
+"That was in the chronicle. Let me near the bookshelf, I'll find more.",
+"An old, old secret, and I got it out of a book.",
+"I worked out the old runes myself. The apprentice copies theirs."
+],
+"woman": [
+"Your clerk would've needed a week. I'm only mentioning it.",
+"The old words worked. And they say I only know gossip.",
+"The old tale had it. The clerk swore that page was blank.",
+"I learned that from the book propping up the snorer's bed.",
+"I only learned that legend to catch the clerk out. Handy."
+]
+},
+"check/lore/failed": {
+"man": [
+"The book lied! I'd like to know who copied it.",
+"That wasn't the right legend. The old one swore it was.",
+"I misread one word. Don't let the clerk crow about it.",
+"They knew I had the tale muddled, and let me talk.",
+"I'd have read up on it, but they blow my candle out."
+],
+"woman": [
+"It's not in any legend I know. Somebody's holding one back.",
+"I mixed up the old kings. The new one will be so pleased.",
+"I heard that legend from a guard. I should've known better.",
+"I pretended I knew the old words. Don't be cross.",
+"That history's no use. It doesn't even say who was to blame."
+]
+},
+"check/magic/likely": {
+"man": [
+"I got this spell from a mage who talks asleep.",
+"Spirits like a bit of news. I've brought them some.",
+"Watch my spell closely. They always say I cheated.",
+"I left my magic out of the reports. Mine and the whistler's.",
+"Say these magic words backwards. The whistler tried them forwards. Never again."
+],
+"woman": [
+"My fingers are humming with magic. I should've reported that, shouldn't I?",
+"One small spell for you. One small candle for me?",
+"I know who else has magic. Mine's better behaved.",
+"My magic itches when there's a lie about. It's itching now.",
+"I'll cast it softly. The snorer claims my magic sours the milk."
+]
+},
+"check/magic/risky": {
+"man": [
+"One of them jinxed me. My magic's been sour all week.",
+"I only overheard this spell once. There was snoring.",
+"The last time I cast this, the whole cell complained to you.",
+"I've the magic words on my hand. They're smudging.",
+"Half this spell's the porter's. That's the half I'm worried about."
+],
+"woman": [
+"My magic's weak. I bet the new one's drawing it off.",
+"Something listens when I cast. It knows about me.",
+"My magic goes to whoever's talking about me. It could go anywhere.",
+"I bought this spell off the whistler. Why was it so cheap?",
+"It's a big spell for me. I've only done warts. The baker's."
+]
+},
+"check/magic/worked": {
+"man": [
+"That was my magic. Somebody's about to call it luck.",
+"Clean spell, no smoke. Now you know who to ask.",
+"I'd cast that at their door any night. Only say so.",
+"I cast that properly. You won't put it in a report, will you?",
+"I cast it, and it did as it was told. Unlike some."
+],
+"woman": [
+"My spell worked! Now they'll be scared to hide my spoon.",
+"I'm all tingly from the spell. Could I have a hot brick tonight?",
+"It obeyed my spell. I wish the new one would.",
+"I said every magic word clean. The whistler swallows the endings.",
+"That's my spell done. Now, the drummer's been casting in the attic."
+]
+},
+"check/magic/failed": {
+"man": [
+"There was magic in me this morning. Somebody's had it.",
+"No spell. Even the spirits won't speak to me now.",
+"The whistler sold me that spell with a word missing.",
+"The magic turned round and looked at me. I didn't like that.",
+"Not even a flicker. My magic only comes for small, mean things."
+],
+"woman": [
+"My spell went sideways. If it hit one of them, sorry.",
+"They were all thinking I'd fail. Magic feels that.",
+"I said the spell right! Their muttering spoiled it.",
+"No spark at all. Don't put me in the cold cell.",
+"My magic won't come. It sulks, like some I could mention."
+]
+},
+"check/melee/likely": {
+"man": [
+"I fight dirty. They complained to you about it, didn't they?",
+"I'll hit it from the side. I never promised to be fair.",
+"I know where a punch hurts. I've had plenty from them.",
+"I stole this punch from the one with the dice.",
+"I'll hit it now, while it thinks I'm talking."
+],
+"woman": [
+"I've fought in the soup line. This is no worse.",
+"The big one's hiding a sore arm. I'll do the hitting.",
+"I bite, too. They left that out, I suppose.",
+"Go for the knees. That's what they did to me.",
+"I'll win this fight, and you'll see who just stood about."
+]
+},
+"check/melee/risky": {
+"man": [
+"I'm going to get hit. They'll enjoy that.",
+"Why me? The big one's been begging for a fight.",
+"I usually fight from behind somebody. Move over here!",
+"They beat me every time in the yard. This will, too.",
+"I've never won a fight. I've reported a few."
+],
+"woman": [
+"My punches are feeble. The new one calls them pats.",
+"Don't hit my ears, please. I need them for work.",
+"Hit them, not me! They're the fighters!",
+"I always duck too late. Half the cells know it.",
+"Who's got my back in this fight? Anyone? ...I thought so."
+]
+},
+"check/melee/worked": {
+"man": [
+"That punch was for every shove I've had in the corridor.",
+"My fist hurts. I don't care, I showed the big one.",
+"I punched it flat. The cellar hand pays someone to do their fighting.",
+"I got my fist in early. The mason waits to be asked.",
+"My kick did it. The drummer spends every fight in the pantry."
+],
+"woman": [
+"Did I hit that hard? I've been too polite in the cells.",
+"One good blow. I was picturing the new one.",
+"I bruised my knuckles for you. The snorer never would.",
+"I punched it! I usually just report who did.",
+"I hit it, and it stayed hit. Usually I have to apologise."
+]
+},
+"check/melee/failed": {
+"man": [
+"Ow! They could've warned me it hits back.",
+"The big one said aim low. Never again.",
+"I went down at the first punch. It's over quicker that way.",
+"It hit me before I'd finished naming names.",
+"I hit it, and it hardly noticed. The sergeant swore that would hurt."
+],
+"woman": [
+"It hits like the sulky one. I'd know that anywhere.",
+"I never got a punch in. I skipped drill, with the whistler.",
+"It flattened me. Is that going in the sergeant's report?",
+"My fists are no use. It's my tongue you keep me for.",
+"It floored me. The drummer swore I only had to tire it out."
+]
+},
+"check/mining/likely": {
+"man": [
+"Strike along the crack. The lazy ones hit the middle.",
+"In the quarry I did the digging. The rest leaned on shovels.",
+"Tap it and listen. Stone's worse at secrets than people.",
+"This ground will shift for me. They never dig deep enough.",
+"I'll dig in from the side. I rarely go at things straight."
+],
+"woman": [
+"I'll do the digging. Note who offers to help.",
+"Dust never bothers me. The one with the cough is pretending.",
+"Dig from the top, or it slides. They let me find out alone.",
+"There's always a crack in stone. The miner pretends it's hard to find.",
+"I'll shovel. The sulky one just moves the same heap twice."
+]
+},
+"check/mining/risky": {
+"man": [
+"This pick's handle is cracked. The storekeeper swore it was sound.",
+"If the stones come down, none of them will shout.",
+"I dig crooked. The foreman used to show people my holes.",
+"Why not send the real miner? Bad back, was it?",
+"What if the rock shifts? The miner shrugged when I asked."
+],
+"woman": [
+"What if it all slides onto me? Who'd dig me out?",
+"I said I'd worked in a mine. I only carried lamps.",
+"They gave me the blunt pick again. I checked.",
+"Rock never cracks for me. The porter calls me feeble.",
+"I only scratch at stone. The miner gives me the crumbs."
+]
+},
+"check/mining/worked": {
+"man": [
+"Cracked it! The miner would've charged you a whole day.",
+"Good digging makes blisters. Theirs are from dice.",
+"Straight down the crack! The miner's been hitting beside it for years.",
+"It crumbled. The miner swore I'd only tickle it.",
+"The pick did it. The drummer wanted to swap it for tobacco."
+],
+"woman": [
+"I hit the weak spot. I usually find those.",
+"That's how you break rock. The whistler only scratches it.",
+"Good digging, wasn't it? Now ask me who buries empty bottles.",
+"One good hit with the pick. The miner had told me six.",
+"That's how you swing a pick. The mason naps on the handle."
+]
+},
+"check/mining/failed": {
+"man": [
+"My pick just bounced. They lent me the bad one.",
+"Solid rock! The miner swore it was soft as cheese.",
+"It caved in. I did ask them for props.",
+"My swing glanced off. Don't make me haul stones for it.",
+"I only scratched it. Could the report say the pick was blunt?"
+],
+"woman": [
+"Useless shovel. Somebody's been poking the fire with it.",
+"They'd let me dig all night before saying it's hopeless.",
+"I swung the pick, and the rock won. Keep it from the miner.",
+"Too much earth for one shovel. Not one offer of help.",
+"It won't break. The mason has a trick for it, and never said."
+]
+},
+"check/nature/likely": {
+"man": [
+"This root does the job. The gardener's been hiding a row of it.",
+"Crush the leaf and smell it. Somebody at home smokes these.",
+"Grab nettles hard and they don't sting. I let them find out.",
+"Moss will do it. I sleep beside enough of it.",
+"Bitter leaf, so it's a good one. The gardener says otherwise, mind."
+],
+"woman": [
+"The gardener talks to the plants. I listen, so I've learned.",
+"Use the bark, not the berries. The porter eats the berries.",
+"Some leaves make people sleepy. Ask the night watch.",
+"I've hidden in enough bushes. I know them by smell.",
+"I was sent weeding for telling tales. So I know roots."
+]
+},
+"check/nature/risky": {
+"man": [
+"Leaves give me a rash. The whistler says it's guilt.",
+"This root's gone soft. The storekeeper swore it was fresh.",
+"It's a weed or a cure. The gardener said guess.",
+"Pollen makes my eyes swell. The sulky one gave me a posy.",
+"What if it's the leaf that had the porter running all week?"
+],
+"woman": [
+"My seedlings all died. I still think it was vinegar.",
+"One of us grew up on a farm and won't admit it.",
+"Is sap meant to sting? The gardener never mentioned stinging.",
+"The gardener gave me a rhyme for roots. A false one, I think.",
+"I'm unsure of the season for this. The gardener answers in grunts."
+]
+},
+"check/nature/worked": {
+"man": [
+"That root did it. I dug it up while they napped.",
+"Good leaves, those. I'd love some dry ones in my mattress.",
+"The leaves did it. The gardener told you they were for tea.",
+"Good old mud. The sergeant said I was playing in it.",
+"So I do know my plants. I learned them lying in the hedge."
+],
+"woman": [
+"Plants never hiss at me. Look how well that went!",
+"I chose the good mushroom. The greedy one would've eaten it.",
+"I got the season just so. The gardener's a month out, always.",
+"That one leaf did more than the new one has all week.",
+"My roots did it. The cellar hand's growing some odd ones, downstairs."
+]
+},
+"check/nature/failed": {
+"man": [
+"The leaves were dead already. Who forgot to water them?",
+"That juice only stained me. The fussy one will ask about it.",
+"It was too late in the season. I'd testify to that.",
+"That root was a twig. I swore to you it was a root.",
+"Those seeds were duds. The cellar hand eats the good ones."
+],
+"woman": [
+"It's only grass. I was so sure. Don't laugh, any of you.",
+"That seed was stale. Blame the storekeeper for being cheap.",
+"Frost spoiled my roots. Somebody left the window open on purpose.",
+"Those roots had no juice. The gardener sold the good ones.",
+"That's not sage. I paid the gardener a secret for that!"
+]
+},
+"check/negotiation/likely": {
+"man": [
+"Let me bargain. I've gossip to trade, and it costs nothing.",
+"Start low. The sergeant always blurts out the top price.",
+"Everyone wants something. I found out what you want, didn't I?",
+"I haggle for crusts daily. This is only a bigger crust.",
+"What's your price? All of ours have one."
+],
+"woman": [
+"I'll trade it a secret. Not one of yours.",
+"Look poor, everyone. One of you jingles when you walk.",
+"I'll find out what it wants. I always do, give me a minute.",
+"Let me open low. The storekeeper pads every price, I've compared.",
+"Let me haggle. I smell a lie before the price is out."
+]
+},
+"check/negotiation/risky": {
+"man": [
+"What if it asks what I'm worth? They wouldn't bid.",
+"I've used up my good secrets. What's left to trade?",
+"If the price goes up, it's them looking so rich.",
+"I give in too soon. The dice lot live off it.",
+"Somebody's let slip what we can pay. I feel it."
+],
+"woman": [
+"My word's no good in a bargain. They've seen to that.",
+"It might offer me more than you do. Don't let me listen.",
+"I always say the real price by accident. The storekeeper loves me.",
+"I only know how to trade in names. Does it want names?",
+"It might haggle back. I'm used to you just nodding."
+]
+},
+"check/negotiation/worked": {
+"man": [
+"Bargain struck! It cost one secret. Not yours, don't worry.",
+"Deal done. Don't let the sergeant take the handshake.",
+"I talked it round. Talking's what they hate me for.",
+"It came down by half. Now go and ask the storekeeper to.",
+"We shook on it. I wiped my hand, I'm not the porter."
+],
+"woman": [
+"I got the better half of that deal. I usually get the crust.",
+"I tutted at its price till it dropped. Our lot tut at me.",
+"A deal! Don't let the new one announce it, I want to.",
+"A good price, that. The washers say I can't count past ten.",
+"It's a deal. I may have promised it the drummer's pudding."
+]
+},
+"check/negotiation/failed": {
+"man": [
+"No deal. One of them looked too eager.",
+"It wouldn't bargain. I offered it the porter and everything.",
+"I offered gossip. It wanted something real.",
+"My price was daft! The sergeant said to start there.",
+"I talked too much and gave our limit away. I do that."
+],
+"woman": [
+"It won't deal with a snitch. Who told it?",
+"They were sighing while I haggled. That ruins a price.",
+"I offered too much too soon. The storekeeper said be generous.",
+"I bid too high, then too low. The storekeeper makes it look easy.",
+"I lost the bargain. I would keep asking who else was bidding."
+]
+},
+"check/ranged/likely": {
+"man": [
+"From this far it won't know who threw it. Perfect.",
+"I've good aim. I pick out slackers from across the yard.",
+"Let me take the shot. The archer squints and won't own up.",
+"Wind's from the left. I notice things like that.",
+"I practise my aim on rat holes at night. Somebody complained."
+],
+"woman": [
+"I'd sooner hit it from here than stand near it.",
+"They throw crusts at me. I throw back. I've got good.",
+"Stop fidgeting behind me, I'm aiming. I do count who.",
+"Sharp eyes, me. I saw who moved the target at practice.",
+"I've got my eye in. I hit the snorer's spoon yesterday."
+]
+},
+"check/ranged/risky": {
+"man": [
+"It's too far. The archer said so, then volunteered me.",
+"I might hit one of ours. I wouldn't mean it.",
+"My aim's off. They moved my bed under the drip.",
+"The wind's turned. They all noticed and said nothing.",
+"Far off, everything's a blur. Don't let on to the archer."
+],
+"woman": [
+"I can't aim with them breathing down my neck.",
+"Does this fly straight? The archer was smiling about it.",
+"I throw short. They used to make me fetch it back.",
+"I've sharp ears. Nobody asked about my aim.",
+"What if I miss and hit the sergeant? I'd have to report it."
+]
+},
+"check/ranged/worked": {
+"man": [
+"Good shot, that. They said I'd hit the sergeant.",
+"Clean hit. The scout always blames the wind, have you noticed?",
+"Got it from here! I don't need to be close to do harm.",
+"Good aim, that. My eyes aren't just for keyholes.",
+"Hit it! The drummer shuts both eyes to aim, did you know?"
+],
+"woman": [
+"From all the way back here! The archer always asks to go closer.",
+"One shot. The archer wastes three and owns up to one.",
+"One throw, and I didn't have to go near it. Lovely.",
+"Good aim, wasn't it? I've had the whistler to practise on.",
+"From that far! And they say I can't keep my distance."
+]
+},
+"check/ranged/failed": {
+"man": [
+"Missed. The archer told me to aim high. The archer would.",
+"It dropped miles off. Send the whistler to fetch it.",
+"My eye twitched as I aimed. It does when they're behind me.",
+"Over the top! I was thinking about who'd gloat.",
+"Missed. The apprentice was meant to wake me for target practice."
+],
+"woman": [
+"I missed, and now they've a new name for me.",
+"The wind did that. The wind, and whoever was sighing.",
+"It flew sideways! Somebody's tampered with it.",
+"Nowhere near. And they all keep count of my misses.",
+"I'd have hit it from closer. I didn't dare ask."
+]
+},
+"check/roguery/likely": {
+"man": [
+"I'll lie to it. You I'd never lie to.",
+"Soft steps, no coughing. You lot stomp like cattle.",
+"Look away, all of you. I don't want my tricks passed on.",
+"I'll go in on tiptoe. You've never noticed me do it, have you?",
+"Trust me with a trick. I've caught everyone else at theirs."
+],
+"woman": [
+"I smile, I nod, I slip a hand in. They fall for it.",
+"It won't suspect a trick. It hasn't met me.",
+"A little lie to start. I've one ready about the porter.",
+"This is how they steal from you. I'm only showing you.",
+"I'll do my trick while it's looking at you. Everyone looks at you."
+]
+},
+"check/roguery/risky": {
+"man": [
+"What if it knows I'm lying? Everybody checks what I say now.",
+"My fingers are too cold for locks. They took my gloves.",
+"There's a real thief among us, sweating. Make them do it.",
+"I catch tricksters. I've never been any good as one.",
+"What if it searches me? I've things on me from the storekeeper."
+],
+"woman": [
+"Listening at locks is easy. Picking them, I always snap something.",
+"What if it catches my hand? I'd name everyone in a minute.",
+"I'm a poor cheat. The dice lot spot it every time.",
+"My lies are all about them. I've none ready for this.",
+"I get the giggles when I sneak. The sulky one's told you, surely."
+]
+},
+"check/roguery/worked": {
+"man": [
+"Slipped by it! You'd be surprised what else I slip by.",
+"It swallowed that lie. The sergeant swallowed the same one.",
+"Light fingers did that. I learned by spying on a thief.",
+"It never noticed me. They claim they can smell me coming.",
+"See, sneaking's useful. You might say so in front of them."
+],
+"woman": [
+"Tricked it! And I've never cheated you. Not ever.",
+"My creeping's good, isn't it? I do it for you every night.",
+"They'll be counting their spoons now. I only cheated it!",
+"It fell for it! I said I was the nice one.",
+"It swallowed my story whole. I cried in the middle, that helped."
+]
+},
+"check/roguery/failed": {
+"man": [
+"I lied badly. I'm better when it's about the porter.",
+"I sniffed while I was sneaking. That's the snorer's cold I've got.",
+"My trick went the way the whistler's always do. Badly.",
+"I crept up, and it was watching me. I hate being watched.",
+"I crept straight into its way. I was rehearsing what I'd tell you."
+],
+"woman": [
+"It spotted my trick. The dice lot sold me that trick.",
+"Too many feet behind me. I sneak better alone.",
+"I bluffed, and it just waited. The sergeant does that to me.",
+"I was ever so sly. One of you must've breathed.",
+"Bad lie, that. I'd been saving the good one for the storekeeper."
+]
+},
+"check/smithing/likely": {
+"man": [
+"File it where it's thin. I overheard the smith say that.",
+"Cheap metal bends easily. Check what the smith's been buying.",
+"I worked the bellows all winter while the smith's mate slept.",
+"I'll bend it slowly. The sulky one snapped a good poker, you know.",
+"Oil it, then file it. The storekeeper waters the oil, mind."
+],
+"woman": [
+"I've a good metal file here. It was under the porter's mattress.",
+"Rust off, then the hammer. The smith skips the rust.",
+"I like forge work. It's warm, and people talk over the hammering.",
+"I'll work this metal nicely. Then maybe a bed near the forge?",
+"I'll file this down. I file spoons when I can't sleep."
+]
+},
+"check/smithing/risky": {
+"man": [
+"This hammer's too heavy. They picked it out for me specially.",
+"How hot should iron be? The smith wouldn't say. Just smiled.",
+"I'll burn myself, and the smith's mate will be delighted.",
+"I never get the heat even. The smith just says again.",
+"My file slips. The fussy one won't stand near me for it."
+],
+"woman": [
+"I only ever swept the forge. Don't let the smith find out.",
+"Sparks make me jump. Somebody flicks them at me on purpose.",
+"Iron or tin, I can't say. The storekeeper counts on that.",
+"My rivets pop out. The smith saves them to show people.",
+"I hammer as if I'm asking a favour. The smith groans."
+]
+},
+"check/smithing/worked": {
+"man": [
+"The metal bent for me! The smith said I'd no arm for it.",
+"The iron did as I wanted. I'd boast to the smith. Nearly.",
+"Good hammering, that. Put me in the forge, I'll watch the coal.",
+"Sooty, but it's done. They'd have sent for the smith.",
+"I hammered it flat. The porter said I couldn't flatten butter."
+],
+"woman": [
+"My rivet's tight! I want the smith to see it, and choke.",
+"The hammer did as I asked. Nobody else does.",
+"I got the rust off. Look at the smith's own tongs sometime.",
+"It rang clear! The smith's work clunks like an old bucket.",
+"I made metal give in. People take me a bit longer."
+]
+},
+"check/smithing/failed": {
+"man": [
+"The file's worn smooth. Who's been using it on their toenails?",
+"I've dented it. Don't make me work the bellows all night.",
+"The metal's gone brittle. I was given bad advice. I have names.",
+"I filed too deep. The smith had bet I would.",
+"I've bent it as crooked as the storekeeper's scales."
+],
+"woman": [
+"My rivet popped. The smith's going to love this.",
+"It's bent the other way. Never hammer how the porter says.",
+"That iron fought me. Somebody tempered it badly, and I'll find out.",
+"Too hot, and the metal spoiled. The smith swore by hot.",
+"All I made was dents. The smith will show those to everyone."
+]
+},
+"check/spirit/likely": {
+"man": [
+"Spirits see everything. We'll have plenty to talk about.",
+"I'll pray for us. The scout only moves their lips.",
+"I pray by name. Yours goes at the top.",
+"The gods know me. I report to them as well.",
+"I whisper my prayers. The sergeant shouts at heaven."
+],
+"woman": [
+"Let me do the praying. The priest hurries it for dinner.",
+"Gods, it's me again. It's not about the baker this time.",
+"Dear gods, I've been good. Ask the sulky one. No, don't.",
+"I'll pray under my breath. They'd only quote it back at me.",
+"Bless us, bless the bread, bless anyone not telling tales on me."
+]
+},
+"check/spirit/risky": {
+"man": [
+"The gods may have had enough of my complaints.",
+"I've sworn on the gods too often. What if they noticed?",
+"One of us is cursed, I'd bet. It'll spoil my prayer.",
+"What if a spirit comes, and it's one I informed on?",
+"I pray badly. I start asking, and end up accusing."
+],
+"woman": [
+"My prayers never get an answer. The scout's always do.",
+"If the gods get angry, I'm pointing at the baker.",
+"I mumble the holy names. The bell ringer used to pinch me.",
+"Spirits gossip, don't they? What if it's about me?",
+"The priest gave me a short prayer. A rude one, I think."
+]
+},
+"check/spirit/worked": {
+"man": [
+"They answered me! The priest said heaven shuts its ears to snitches.",
+"A spirit came, and it didn't turn its back on me.",
+"I'm blessed! May I have the bench by the fire?",
+"The gods believed me! I didn't even have to swear to it.",
+"I was blessed just now. I'd like that known downstairs."
+],
+"woman": [
+"The gods took my side! Mine, not the baker's!",
+"I owe a candle for that. The priest has a boxful, hidden.",
+"The spirits were kind to me. I'm not used to it.",
+"I prayed, and it took. So I can't be all bad.",
+"Heaven answered! I'd better not tell tales on heaven now."
+]
+},
+"check/spirit/failed": {
+"man": [
+"No answer to my prayer. One of us is unclean, then.",
+"I prayed properly! It's the scout who swears on the road.",
+"The gods turned me down. Does that go in your book?",
+"That incense was dust. The priest gave us the sweepings.",
+"No spirit came. I even offered them a name."
+],
+"woman": [
+"My prayer went nowhere. The baker must've prayed against me.",
+"The spirits moved away from me. Everyone does, at table.",
+"It was the priest's prayer that failed. I want that noted.",
+"The gods said no. I bet the priest had a word.",
+"I forgot the amen. The sulky one won't let that go."
+]
+},
+"check/survival/likely": {
+"man": [
+"I've tracked everybody in the fort by their boots. This is easy.",
+"Rain's coming, I smell it. The scout should've warned you.",
+"A snare's only waiting and watching. I do that all day.",
+"Check the wind before you light it. The scout forgets to.",
+"I'll set the snare low. The scout hangs them for giants."
+],
+"woman": [
+"I'll get a fire going. I want the warm side of it.",
+"The scout walks past half the tracks. I don't miss one.",
+"I tracked the baker's secret larder by the crumbs. This is easier.",
+"Let me lay the fire. The sulky one smothers it, then sulks.",
+"Tie it, hide it, walk away. I never mention where my snares are."
+]
+},
+"check/survival/risky": {
+"man": [
+"I track them indoors. Out here it's all mud to me.",
+"If I lose the trail, ask why the scout said nothing.",
+"My knots come undone in the rain. The scout just sighs.",
+"I don't do well in the wild. There's no corner to stand behind.",
+"If my fire won't light, I'm saying it was raining."
+],
+"woman": [
+"My campfires only smoke. The sulky one says they suit me.",
+"How do you ask the way out here? Trees don't gossip.",
+"My snares slip. The scout says I tie them like bootlaces.",
+"I can't judge weather. I only know when a mood's turning.",
+"I might lose the way. The drummer sold our map, I think."
+]
+},
+"check/survival/worked": {
+"man": [
+"The trail was there all along. The scout missed it, didn't they?",
+"The fire took. I used the porter's love letters. Good and dry.",
+"I judged the wind well. The scout owes me a crust.",
+"The fire's going. Mind who sits where, I'll want to listen.",
+"My knot stayed put. I'd swear to it in front of anyone."
+],
+"woman": [
+"I smelled the weather turning and used it. The scout just shivers.",
+"A bit of string did that. The hunter carries a whole sack.",
+"That was proper woodcraft. Could you say so at roll call?",
+"I tracked that the way I track missing biscuits.",
+"My knot never slipped. The scout said it was for ribbons."
+]
+},
+"check/survival/failed": {
+"man": [
+"The trail's gone. That lot trampled it, I'm certain.",
+"My snare's empty. The scout told me bait was a waste.",
+"I had north all backwards. The scout let me go on thinking it.",
+"The tracks just end. I was about to name whose they were.",
+"My knot gave way. I'd like to say somebody cut it."
+],
+"woman": [
+"The fire's out. I had dry moss till the baker borrowed it.",
+"My knot came loose. The hunter only showed me half of it.",
+"I'm no good in the wild. I need walls and doors.",
+"All smoke, no flame. The scout will talk about this for weeks.",
+"I blew, and the fire died. The sulky one says I do that."
+]
+},
+"check/tailoring/likely": {
+"man": [
+"Needle, please. The tailor hides coins in hems, did you know?",
+"I sew in the dark, under my blanket. Daylight's a treat.",
+"Small stitches. The tailor does big ones and charges for small.",
+"I'll wax the thread. That's the baker's candle, if anyone asks.",
+"Let me patch it. I've seen who tears things and hides them."
+],
+"woman": [
+"I mend their shirts, I find what's in their pockets. Useful, sewing.",
+"I'll hem it neatly. Could I have a scrap for my pillow?",
+"Cut along the chalk. The tailor cuts wide and pockets the rest.",
+"They give me all their darning as punishment. So I've got quick.",
+"I sewed you a note in a hem once. This is easier."
+]
+},
+"check/tailoring/risky": {
+"man": [
+"Me, sew? The tailor threw my last hem in the fire.",
+"If the stitches burst, it's rotten thread. The tailor knew.",
+"Who's had the good shears? These chew the cloth.",
+"I sewed my own sleeve shut. They let me wear it.",
+"Somebody else thread it. My eyes water when I'm watched."
+],
+"woman": [
+"They swapped my needle for a blunt one. That's twice.",
+"My patches fall off. The baker collects them to shame me.",
+"I can darn a sock, badly. Ask the snorer, they limp now.",
+"My thread tangles whenever I gossip. I'll try to stop.",
+"My stitches come out uneven. It depends what I'm overhearing."
+]
+},
+"check/tailoring/worked": {
+"man": [
+"Tug that seam. The tailor's would've split by now.",
+"Sewn tight, and no thread wasted. The tailor wastes yards.",
+"My stitches held. Any old rags going, for my bed?",
+"I hid the knot where the tailor can't find fault.",
+"It's hemmed. The cellar hand had the good thread, for tying up sausages."
+],
+"woman": [
+"Every thread's tucked in. I don't leave loose ends about.",
+"I could do your mending, too. I'd find out who's careless.",
+"My darning did it! And they only gave me darning for spite.",
+"Mended, and it hardly shows. I don't like things to show.",
+"My stitches are closer than the tailor's. Count them, I did."
+]
+},
+"check/tailoring/failed": {
+"man": [
+"The seam split. That's the tailor's cheap thread for you.",
+"I cut it short. The tailor's measure cheats, I've always said so.",
+"My thread's all in a tangle. I felt them wishing for it.",
+"My stitches came out. Must I give back my blanket?",
+"I've stitched it to itself. The tailor mustn't hear of this."
+],
+"woman": [
+"I sewed it inside out. Don't you dare snigger, any of you.",
+"The leather was too tough. The tanner skimped, I smelled it.",
+"The shears slipped. I bet the baker cuts dough with them.",
+"I ran out of thread. One of us has a reel, hidden.",
+"I cut on the bad side of the chalk. The tailor draws it thick."
+]
 }
 },
 "own": {

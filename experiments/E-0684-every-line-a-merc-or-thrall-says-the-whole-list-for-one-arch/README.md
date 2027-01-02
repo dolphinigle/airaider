@@ -17,8 +17,8 @@ The designer's settled counts, about 607,000 lines for 377 voices and genders, a
 | Group | What | Packs (`lines.py` PACK) | Run | Where it stands |
 |---|---|---|---|---|
 | 1 | clicks to 10, 22 quest moments to 10 | click, quest1, quest2 | `g1` | **in `final/` (1 January):** 68,991 lines, $165 |
-| 2 | at a curio by skill: likely, risky, worked, failed, five each | check1 to check4 | `g2`, unit airaider-lines-all (`groups.sh` runs 2 to 5 in a row; lanes in `raw/lanes`), log `raw/g2.log` | running |
-| 3 | a fight starts, each of 36 enemies, to 10 | foes1 to foes3 | `g3` | pilot `p24` |
+| 2 | at a curio by skill: likely, risky, worked, failed, five each | check1 to check4 | `g2` | **in `final/` (2 January):** 158,340 lines, $343 |
+| 3 | a fight starts, each of 36 enemies, to 10 | foes1 to foes3 | `g3`, unit airaider-lines-all (`groups.sh` runs 3 to 5 in a row; lanes in `raw/lanes`), log `raw/g3.log` | running |
 | 4 | quest mods 3, general shouts to 20, five a kind of land, buildings 2, 12 week moments to 10 | mods1, mods2, land, building, week10 | `g4` | pilot `p24` |
 | 5 | one shout for each of the 360 locations | at1 to at4 | `g5` | pilot `p5` |
 | 6 | one line for each single boss | not made | | **no** (the designer, 2 January 2027, D-1103 point 4423) |
@@ -39,6 +39,18 @@ The designer's settled counts, about 607,000 lines for 377 voices and genders, a
 **What folder 1 does:**
 1. The 22 moments keep their keys: run E-0684's converter (`v6/tools/content/lines.py`) again, and each has ten lines with ten expressions.
 2. The clicks, four titles `skill/<own-page | ...>` in `lines` (not in `own`): they have no skill. `lines.py` puts them under the bare key of the moment that is there (`skill/own-page`, `skill/put-to-work`, `skill/sent-on-a-quest`, `skill/everyday-remark`), beside `skill/own-page/cooking`; no new row of `moments.json`, no expression (each has its clip). `PeopleWords.LinesOf`: at a moment by skill, the lines of the skill and then those of the bare key, one draw over all ten.
+
+### Group 2, 2 January 2027: 158,340 lines at a curio, by skill, no older line changed
+
+- For each of the 21 skills, five when the chance is 60% or more, five under 60%, five when it worked, five when it went wrong. They never name what stands there: a curio of that skill may be anything.
+- Opus low read every line but 83 once and failed 1.7% of 161,004 (1.1% a thought the voice had already, 0.3% a stated fact, 0.1% the voice). Planted nonsense seen: 1,131 of 1,131; another voice's line 510 of 1,009 (a plain "I won" fits many). Claude read 65 by chance, and the last 83 itself: 81 of them had been refused by code only for "won", "beaten", "dug", "agreed", the matter of the moment itself, and came back; two are Claude's own.
+- No first four words are said by more than 24 of the 196 voices at one moment; no line is there twice.
+- $343 by the CLI's prices, $0.0022 a line; about five hours at 4 to 12 lanes.
+
+**What folder 1 does:**
+1. `lines.py`: a title that begins with `check/` is its own key (`check/cooking/likely`), so the 84 need no row by hand in `names/moments.json`. They have expressions (E-0754), no clip of their own. The same will hold for `leave/` and `building/` (groups 4 and 5).
+2. `OnTheRoad.cs` `Before`, `case CheckRoom`: with the walker's chance as the player saw it, `check/<skill>/likely` from 60% on, else `check/<skill>/risky`. Draw between this and the older `curio/thing` or `curio/person`, half and half *(Claude's)*.
+3. `OfCheck`: first what the one who tried says, `check/<skill>/worked` or `/failed`; the comment there that says no lines exist goes. A wound (`moments.Hurt`) before it.
 
 ## Question
 

@@ -4218,6 +4218,1350 @@
 "Our chapel had a lady knight in stone. I wanted her job.",
 "I punched a painted devil as a girl. No regrets!"
 ]
+},
+"check/alchemy/likely": {
+"man": [
+"God wills it! Now hand me the powder.",
+"I pray over every flask before I pull the cork.",
+"Stand behind me. This mixture strikes hard!",
+"Brimstone. I know that stink from sermons.",
+"Let evil choke on this brew!"
+],
+"woman": [
+"We mixed smoke for the siege lines. I remember how.",
+"Salt, sulphur, then the Amen. Always in that order.",
+"When it bubbles, I hear war drums!",
+"I'd carry this flask into battle gladly.",
+"God wills it! Out with the cork, in with the salts!"
+]
+},
+"check/alchemy/risky": {
+"man": [
+"Holy water I know. I don't know this bottle.",
+"Pray for me. I'm about to mix the powders.",
+"I'd rather charge a shield wall than pull this cork.",
+"How many drops? God hasn't said.",
+"Back, all of you! I may have the dose wrong."
+],
+"woman": [
+"I learned to oil a sword, never to mix acids.",
+"God, guide the pouring. I've lost count already.",
+"These fumes could fell us before evil does.",
+"Should it smell of burnt hair? Somebody tell me.",
+"If I mix it wrong, finish the march without me."
+]
+},
+"check/alchemy/worked": {
+"man": [
+"That's one flask I'll bless twice tonight.",
+"Smell that smoke? That's victory!",
+"I poured, I prayed, and it worked. Onward!",
+"I counted the drops like beads on a prayer string. Perfect!",
+"Ha! Evil has no answer to a well mixed flask!"
+],
+"woman": [
+"I felt that fizz in my chest, like a charge!",
+"I want a vial of that beside me in battle.",
+"I was afraid of that flask. God walked me past the fear.",
+"That powder burned clean as a vigil candle! Beautiful!",
+"I'm keeping the empty bottle. It belongs with my relics."
+]
+},
+"check/alchemy/failed": {
+"man": [
+"Ugh, that reek! Hell itself must smell sweeter.",
+"I shouted the prayer and lost count of the drops.",
+"Not the fizz I prayed for.",
+"I poured like I was toasting a victory. Far too much.",
+"The mixture's curdled. I'd sooner face a demon than drink that."
+],
+"woman": [
+"I blessed the wrong bottle.",
+"That mixture went dead on me. I'm ashamed of it.",
+"Away from the fumes, everyone! I've mixed it badly!",
+"Heaven help me, I was too heavy with the powder.",
+"Pour the rest away. I'll do penance for it tonight."
+]
+},
+"check/animal-handling/likely": {
+"man": [
+"I've calmed warhorses under arrows. I can calm this.",
+"Peace. God made you too. I come without my sword.",
+"I'll hum it the evening hymn. Horses love that one.",
+"Lower your blades! It's watching your hands, not mine.",
+"Easy, brave heart. I've oats in my pocket for you."
+],
+"woman": [
+"Bless you, wild heart. Let me come closer.",
+"No battle cries until I've got it calm.",
+"Never from behind. A charger taught me that, hard.",
+"Here, come! You'd be good company on the march.",
+"I'll kneel down low. Even a warhorse likes a humble knight."
+]
+},
+"check/animal-handling/risky": {
+"man": [
+"My voice is made for battle. It may take fright.",
+"My own horse never liked me. Pray, everyone.",
+"How do I kneel to it without looking like prey?",
+"What do I do if its ears go back? Pray?",
+"I've never tamed anything but my temper. Easy now, beast."
+],
+"woman": [
+"I'll try a blessing. It may answer with teeth.",
+"I know how to lead a charge, not a halter.",
+"God keep my fingers. I'm offering it bread.",
+"Does it want me to look at it, or look away?",
+"If it bolts, let it go. I won't have it hunted."
+]
+},
+"check/animal-handling/worked": {
+"man": [
+"It let me lay a hand on it. Praise God!",
+"I whispered for once, and it listened!",
+"Blessed be this one. Nobody raises a blade to it.",
+"I wish my warhorse had taken to me so quickly.",
+"Bless you, good beast. You've calmed me as well."
+],
+"woman": [
+"God's peace on it. I felt its breathing slow.",
+"There, you're calm. I'll say a prayer for you tonight.",
+"Did you see? It heeded me, with no rein at all!",
+"I'd ride to war beside that one. Truly.",
+"It's calm as a vigil now. I could sit beside it."
+]
+},
+"check/animal-handling/failed": {
+"man": [
+"I boomed at it. I always boom. Forgive me, beast.",
+"It heard a battle cry. I meant it as a greeting.",
+"Back off slowly! I've frightened it, God forgive me.",
+"It wouldn't be led. I've known knights like that.",
+"I held the bread out like a sword. Stupid of me."
+],
+"woman": [
+"It won't have my blessing, or my oats.",
+"I stared it down like an enemy. That was wrong.",
+"Don't you dare strike it! I handled it badly.",
+"I gentled a charger once. Why not this one?",
+"I came on too fast, like cavalry. It's frightened of me."
+]
+},
+"check/artistry/likely": {
+"man": [
+"I'll sing it the marching hymn. All nine verses!",
+"Beat your shields in time, and I'll sing!",
+"I sang a whole army up a hill once.",
+"Which psalm? The loud one, I think.",
+"Let me play the drum march! My feet know it, too!"
+],
+"woman": [
+"Let me sing the one we sang before the siege.",
+"I played the saint every feast day. I know the part.",
+"Give me the drum! This is for the glory of God!",
+"I've painted holy signs on a hundred shields. Bring paint.",
+"Join me at the chorus, and mean every word!"
+]
+},
+"check/artistry/risky": {
+"man": [
+"I only know hymns, and only the loud ones.",
+"God forgive what I'm about to do to this psalm.",
+"Must I dance? I swore to fight evil, not dance.",
+"I can shout a tune. Singing one, I'm less sure.",
+"My singing scared the bishop's doves. I'm sorry in advance."
+],
+"woman": [
+"I've never sung without an army to drown me out.",
+"What if I forget the holy verse halfway through?",
+"I'm to act meek. I have never once been meek.",
+"Every saint I paint comes out furious.",
+"I'm to play a villain? I swore against villains. I'll be dreadful."
+]
+},
+"check/artistry/worked": {
+"man": [
+"Hallelujah! I reached the high note!",
+"That hymn never fails me! God wills it!",
+"Louder than the choir ever let me, and it worked!",
+"I performed for God's glory just now. Tell them back home!",
+"My best singing since I was knighted! God wills it!"
+],
+"woman": [
+"My knees shook through that performance. They never do in battle.",
+"Now that was a song to march to! Forward!",
+"I felt heaven lean in on that last chorus.",
+"Next time, all of you join the chorus!",
+"I acted the martyr, and it believed me! Praise God!"
+]
+},
+"check/artistry/failed": {
+"man": [
+"That holy tune deserved better from me.",
+"I bellowed the quiet verse. Why do I always bellow?",
+"Please, don't tell the choir about that note.",
+"I started too high. By the last line I was squealing.",
+"All that singing, and it wasn't moved. God, that stings."
+],
+"woman": [
+"I cracked on the word glory. Of all the words!",
+"My holy play fell flat. I believed every line of it.",
+"I owe the angels an apology for that song.",
+"No more hymns from me today. Just swords.",
+"I lost the drumbeat. An army would have tripped over itself."
+]
+},
+"check/athletics/likely": {
+"man": [
+"God wills it! Shoulders down, and heave!",
+"I've carried the great banner all day. I'm strong enough.",
+"One prayer, then I take my run up.",
+"These arms are sworn to God. Let him use them!",
+"I've climbed siege ladders under boiling oil. This is kinder."
+],
+"woman": [
+"I'm always first in the charge. Watch me run!",
+"I'll push the way we pushed the ram. Heave!",
+"I train with stones in my pack, before prayers. I'm ready.",
+"Shout the battle cry, and I'll lift!",
+"I've carried wounded knights up hills. My back's ready."
+]
+},
+"check/athletics/risky": {
+"man": [
+"I've knelt too long this week. My legs are stiff.",
+"Faith I have. It's my back I'm worried about.",
+"I never was first up the ladder. I'll climb anyway.",
+"Can you all pray while I pull? I'll need it.",
+"I've been fasting. God, let there be strength in my arms."
+],
+"woman": [
+"My sword arm's strong. The other one worries me.",
+"God, hold my foot where I put it. Please.",
+"I wouldn't order any soldier to try this jump.",
+"I'm slow without a trumpet behind me. I'll run, though.",
+"My strength may not be enough. I swore to try."
+]
+},
+"check/athletics/worked": {
+"man": [
+"My arms are burning! Glory to God, what a heave!",
+"I felt heaven push with me that time!",
+"Out of breath, and thankful. Amen.",
+"I'd storm a wall right now! Find me a wall!",
+"Every morning I lift stones and pray. Today it paid."
+],
+"woman": [
+"Praise God for strong shoulders! Now, onward!",
+"Did I roar? I always roar when I lift.",
+"They said I'd never climb a siege ladder. God knew better.",
+"God wills it! My legs have never served me better!",
+"Somebody ring a bell! I did that with my own muscles!"
+]
+},
+"check/athletics/failed": {
+"man": [
+"I wore myself out at drill this morning. Foolish.",
+"My arms quit. I never gave the order to retreat!",
+"My back gave out. I've carried banners heavier than that.",
+"God asked for strength, and I brought only noise.",
+"I slipped! In front of my own company! Oh, the shame."
+],
+"woman": [
+"I shouted too long and ran out of breath.",
+"God saw me stumble. Well, so did all of you.",
+"Tomorrow I run twice as far before prayers.",
+"I lifted with pride, not my legs. I'll confess it.",
+"I climbed like a raw recruit. More drill for me."
+]
+},
+"check/cooking/likely": {
+"man": [
+"I've fed a whole camp before a dawn attack. Light the fire!",
+"We say grace first. Then I salt it.",
+"Bless this pot, and the fire under it!",
+"God gave us thyme and garlic. I use plenty of both.",
+"Soldiers have marched all day on my broth."
+],
+"woman": [
+"I cook the feast day stew. I know when it's ready.",
+"Bring me the pepper! This is a worthy cause!",
+"Nobody fasts today. I'm frying onions!",
+"I'll taste it, bless it, and taste it again.",
+"Let it simmer for two psalms, no longer."
+]
+},
+"check/cooking/risky": {
+"man": [
+"I blessed my last stew. People were still ill.",
+"Will it poison us? Send me a sign before I taste.",
+"I fast so often, I've never learned to cook.",
+"I've burned porridge on holy days. Pray for this pan.",
+"Say grace now, in case my cooking kills your appetite."
+],
+"woman": [
+"Heaven help me, how much salt is a pinch?",
+"Camp cooks always sent me back to the front.",
+"I've led charges. I've never once led a kitchen.",
+"It'll burn, I fear. I've no patience with low fires.",
+"I season with zeal. That usually means too much pepper."
+]
+},
+"check/cooking/worked": {
+"man": [
+"Taste that! God's own hand was in the seasoning!",
+"Amen, and pass the bread! It's cooked right through!",
+"I'd serve that to the faithful on a feast day.",
+"I stirred and sang, and it never once stuck.",
+"That smell would raise a whole camp at dawn!"
+],
+"woman": [
+"I want this same broth the night before battle.",
+"It's good! Thank God first, then the cook.",
+"I nearly wept at the first mouthful.",
+"Cooking this good should go to the wounded first.",
+"Evil falls today, and supper's perfect! Bring your bowls!"
+]
+},
+"check/cooking/failed": {
+"man": [
+"I burnt it. I was praying and forgot the pan.",
+"Spit it out! Spit it out, for the love of God!",
+"We'll call tonight a fast. My cooking's failed us.",
+"God, I'd not feed that to a heretic.",
+"I've stewed it to glue. We could mend tents with it."
+],
+"woman": [
+"There's evil in this pot, and I cooked it.",
+"I had the fire roaring. It wanted a gentle one.",
+"Not even a prayer will get that taste out.",
+"I wanted to feed you all well. I'm truly sorry.",
+"Who has dry bread? God forgive me, I've spoiled supper."
+]
+},
+"check/crafting/likely": {
+"man": [
+"I've built siege ladders. Give me the hammer!",
+"I say a blessing over every nail. Be patient.",
+"Bring rope! We'll lash it the way we lashed the ram.",
+"Hammer in hand, God at my shoulder. Let's build!",
+"God wills it! Two beams, six nails, and my strong arm!"
+],
+"woman": [
+"Saw with me, and keep to the hymn's beat!",
+"One good peg, one honest blow, and then Amen.",
+"God wills it! Pass me the mallet!",
+"I've patched shields in mid battle. Let me near that wood.",
+"I put up hospital huts in a single night. Pass the rope."
+]
+},
+"check/crafting/risky": {
+"man": [
+"I swing a hammer like a mace. That's the trouble.",
+"The chapel bench I built fell down during prayers.",
+"Has anybody blessed these nails? I'll need it.",
+"I was trained to break gates, not hang them.",
+"I've got zeal, rope and four crooked nails. God, be kind."
+],
+"woman": [
+"I may saw the wrong piece. God guide me.",
+"Pray for the plank. I'm about to hit it.",
+"My tent pegs never last the night. Be warned.",
+"If my joints come apart, I'll kneel and start again.",
+"I'll measure it again. My last tent leaned like a drunkard."
+]
+},
+"check/crafting/worked": {
+"man": [
+"I'd trust that joint in a siege.",
+"I want to carve a blessing in it before we go.",
+"I've broken many gates for God. Building feels good too.",
+"God wills it! The joints are tight as a shield wall!",
+"Bless this saw! It deserves a knighthood!"
+],
+"woman": [
+"Knock on it! Sound as a chapel door!",
+"That hammer felt as good as a sword just then.",
+"Let evil try to shake those pegs loose!",
+"I got sawdust in my mouth from singing. Worth it!",
+"My carpentry would carry our great banner in a gale!"
+]
+},
+"check/crafting/failed": {
+"man": [
+"I struck with a battle cry. It only wanted a tap.",
+"God, I split it. I was so sure of that nail.",
+"I blessed the hammer and forgot to measure.",
+"I drove the nail clean out the other side. Too much zeal.",
+"Those boards scattered like cowards. I nailed them myself."
+],
+"woman": [
+"My pegs won't hold. Thank God it's not a siege tower.",
+"I can hold a line all day. I can't saw one.",
+"Forgive me, good timber. I was too fierce with you.",
+"I'd be ashamed to shelter pilgrims under that carpentry.",
+"I sawed it too short, God help me, and then shorter still."
+]
+},
+"check/doctor/likely": {
+"man": [
+"I swore to heal as well as fight. Bandages, please!",
+"God made these bones. I'll set them straight.",
+"I've nursed fevers in a pilgrim camp. I know the signs.",
+"Courage! The needle stings, but God is with you.",
+"Each wound I close is a blow against evil. Needle, please!"
+],
+"woman": [
+"Honey on the cut. The monks swear by it.",
+"I'll stitch to a hymn. Slow verse, small stitches.",
+"No fever takes anyone under my banner!",
+"Tell me where it hurts. I'll be gentle, I swear it.",
+"I worked the plague tents for a winter. Fever doesn't frighten me."
+]
+},
+"check/doctor/risky": {
+"man": [
+"I know the last rites better than the medicine.",
+"My splints may not hold. I ask for mercy.",
+"Will a hymn bring down a fever? It's all I know.",
+"My bandage may be upside down. God, does it matter?",
+"I know which saint cures fevers. I don't know which herb does."
+],
+"woman": [
+"God, show me where to stitch. I can't tell.",
+"I'd take the wound myself, sooner than botch the stitches.",
+"My bandages come loose on the march. This one may too.",
+"Is there a saint for broken bones? I need the name.",
+"I want to be merciful, but my stitches hurt people."
+]
+},
+"check/doctor/worked": {
+"man": [
+"Heaven be thanked, my bandage is holding!",
+"The cure took! Rise, God has work for you!",
+"I've won battles that pleased me less than this cure.",
+"Mercy won today, with a needle and thread!",
+"You were braver than I was with that needle. Bless you."
+],
+"woman": [
+"The medicine's working. Oh, thank you, God. Thank you.",
+"Let the bells ring! My stitches are holding!",
+"Healed! I want to heal more. Who else is hurt?",
+"I kept my oath today, with bandages. I'm so glad.",
+"Rest that wound. I'll stand guard over you myself."
+]
+},
+"check/doctor/failed": {
+"man": [
+"I couldn't close the wound. God, show me how.",
+"I tied that splint like a banner. It slid right off.",
+"I wound that bandage with such care. God, it's still no use.",
+"Sickness doesn't fear a sword. What else can I try?",
+"That medicine was my best hope. God, show it your mercy."
+],
+"woman": [
+"The bandage won't stay. I can't bear to fail at mercy.",
+"I'm sorry. I gave you the medicine, and it didn't help.",
+"The healing sisters offered to teach me. I should've stayed.",
+"Take the needle from me. I'm doing no good.",
+"This sickness beat me. I hate it like an enemy."
+]
+},
+"check/intimidation/likely": {
+"man": [
+"Tremble! You stand in the path of God's own army!",
+"I have a voice for the wicked. Cover your ears!",
+"I'll give it a fair warning, then I roar.",
+"Heaven's wrath sounds a lot like me. Listen!",
+"Look stern, all of you! We're the wrath of God!"
+],
+"woman": [
+"Fear God, and if you don't, fear me!",
+"I save this shout for demons. Ready?",
+"I'll walk right up to it, roaring the psalm of wrath.",
+"Whole enemy lines have broken at my glare. So will this.",
+"I'm told I look like judgement when I scowl. Watch."
+]
+},
+"check/intimidation/risky": {
+"man": [
+"I can thunder at sinners. This may not care.",
+"What if my war cry cracks? Saints, guard my throat.",
+"With an army behind me, I'm terrifying. Today, I'm unsure.",
+"If it calls my bluff, I'll end up apologising. I know myself.",
+"Evil falls today... No, that came out too friendly."
+],
+"woman": [
+"I'll give it my war cry. It might just stare.",
+"Does it even fear God? Then why fear me?",
+"I don't like scaring the innocent. I may go soft.",
+"If my glare fails, I've no second plan. Only hymns.",
+"What if it's braver than I am loud? God, then what?"
+]
+},
+"check/intimidation/worked": {
+"man": [
+"It lost its nerve! Glory to God, march on!",
+"I only raised my voice. Heaven made it thunder.",
+"My throat's raw from that roar. Glory, what a roar!",
+"Evil falls today, and I only had to bellow!",
+"Fear me no longer. I've put my angry face away."
+],
+"woman": [
+"That's the glare I keep for heretics. It works!",
+"It's scared. Enough now, we show mercy.",
+"I frightened it. I'll ask God if I was too harsh.",
+"It quailed! I've seen tyrants take longer to give in!",
+"I said God's name in my deepest voice. That scared it."
+]
+},
+"check/intimidation/failed": {
+"man": [
+"I called down heaven's wrath. It wasn't bothered.",
+"Not even a flinch! I gave it my best war cry!",
+"It stood its ground against my roar. I honour that.",
+"I meant to look like judgement day. I just looked cross.",
+"My scowl needs an army round it. It looks lonely here."
+],
+"woman": [
+"I've stared down whole armies. Why won't this fear me?",
+"I growled, I glared, I named God. It's still not afraid.",
+"Evil falls today! ...It doesn't believe me.",
+"I stepped up close to scare it, and I felt silly.",
+"I bared my teeth for the cause. It must think I'm smiling."
+]
+},
+"check/leadership/likely": {
+"man": [
+"Form up! God is with us, and I have the lead!",
+"To me, faithful friends! Listen for my shout!",
+"I've rallied broken lines at dusk. I can lead this.",
+"Stand where I place you, and trust in heaven.",
+"God wills it! Form a wedge, with me at the point!"
+],
+"woman": [
+"I'll take command. God called me for this.",
+"Hold the line, and wait for my signal!",
+"I need no trumpet. You'll hear my orders!",
+"Who's frightened? Stand next to me. I'll lead you.",
+"Leave your fear behind, friends. My orders are simple."
+]
+},
+"check/leadership/risky": {
+"man": [
+"I know one order, and it's forward. Will that do?",
+"If you doubt my command, speak up. God may be using you.",
+"I've followed banners all my life. Leading scares me.",
+"I say charge too often. Stop me if you hear it.",
+"My last command was a supply cart. It ended in a river."
+],
+"woman": [
+"I get carried away giving orders. Pull me back.",
+"I begged God for a command. Now I'm afraid of it.",
+"I can rouse you all. Directing you is harder.",
+"I've led a vigil, never a squad. Bear with me, faithful ones.",
+"God, they're waiting on my word. What does a commander say?"
+]
+},
+"check/leadership/worked": {
+"man": [
+"You marched like the host of heaven! I'm proud of you!",
+"I called, and you all answered. God, what a sound!",
+"That order came from above. I only shouted it.",
+"Stand easy, faithful ones! We did it together!",
+"Bless you all! A commander couldn't ask for truer hearts!"
+],
+"woman": [
+"Nobody broke the line! Glory to you all!",
+"You kept faith with my command. I'll remember your courage.",
+"Raise the banner! What a company to lead!",
+"I was so afraid to command. You made it easy, friends.",
+"I'll carve your names on my shield for following me like that!"
+]
+},
+"check/leadership/failed": {
+"man": [
+"My order, my sin. Blame nobody else.",
+"I cried forward when I should've cried halt.",
+"I sent left and right the same way. God, what a muddle.",
+"You followed me faithfully. I wish I'd earned it.",
+"Take my command away. I'll carry the packs and repent."
+],
+"woman": [
+"I roused you, and never told you where to stand.",
+"Follow someone wiser for an hour. I'll carry the banner.",
+"I ordered an advance fit for an army. There's only us.",
+"I'm a sword, not a general. God, I should've known.",
+"I watched for evil and forgot to watch over my squad."
+]
+},
+"check/lore/likely": {
+"man": [
+"It's in the book of martyrs. I know the page!",
+"The monks made me copy this legend out. Twice.",
+"I can read the old tongue. It's the tongue of hymns.",
+"Saints' lives, old wars, lost relics. Ask me anything!",
+"I'll recite the old chronicle. Stand, all of you!"
+],
+"woman": [
+"I read the old crusades by candle, cover to cover.",
+"There's a legend about this, and a saint in it!",
+"Give me quiet. I'm looking for the verse in my memory.",
+"I found my faith in old books. This was in one.",
+"I can read tomb writing. Crypts were my schoolroom."
+]
+},
+"check/lore/risky": {
+"man": [
+"I only read the chapters with the fighting in.",
+"The scriptures I know. These old legends, hardly.",
+"Was it the saint who said that, or the demon?",
+"I slept through the histories at the abbey. Heaven help us.",
+"If I misread the old words, God, don't strike me."
+],
+"woman": [
+"I know the legend from a chapel window, not a book.",
+"I can sing the old tongue. I can't always understand it.",
+"What if this legend is heresy? I can't remember.",
+"I learned the martyrs by heart, and forgot the kings.",
+"The ink had faded on that page. I'm guessing the ending."
+]
+},
+"check/lore/worked": {
+"man": [
+"The chronicle told the truth! God keep all scribes!",
+"I remembered the verse! The whole verse, word for word!",
+"All those cold hours in the abbey library. Worth it!",
+"Write this down for the next crusade! The old book's right!",
+"The old knights wrote of this! I feel them marching beside me."
+],
+"woman": [
+"I spoke the old words, and God gave me the meaning!",
+"I want to kiss the monk who copied that book!",
+"The old crusaders wrote down the answer. Thank you, friends.",
+"That legend's no fable! I always believed it!",
+"They laughed at me for reading in camp. Glory to books!"
+]
+},
+"check/lore/failed": {
+"man": [
+"I preached that legend so well, and it wasn't true.",
+"The old writing beat me. Back to the abbey school.",
+"The book said otherwise. I should've listened to the monks.",
+"I had the right date for the wrong crusade.",
+"The legend let me down. I'd have died for that legend."
+],
+"woman": [
+"I misread an old word, and the whole verse fell apart.",
+"My favourite legend's no use here. That hurts.",
+"Scribes make mistakes, and I believed one. God help me.",
+"I can recite the psalms. The history just left me.",
+"I'll study that chronicle on my knees until I know it."
+]
+},
+"check/magic/likely": {
+"man": [
+"God lent me this spell. Watch it work!",
+"Come, magic! A soldier of God is calling!",
+"I speak the spell loudly, so the angels hear.",
+"My fingers are tingling. A miracle's close!",
+"Some fear magic. I'll use it for a just cause."
+],
+"woman": [
+"I kneel, I speak the charm, and heaven answers.",
+"The magic's humming in me like cathedral bells.",
+"Darkness, make way! I've a spell for you!",
+"I asked the bishop if I may cast this. I may.",
+"Evil falls today! Cover your eyes, I'm starting the chant."
+]
+},
+"check/magic/risky": {
+"man": [
+"Is this spell a miracle or a sin? I'm not sure.",
+"I always shout this spell. I think it's meant whispered.",
+"God, if magic offends you, stop me now.",
+"If the spell turns on me, drag me to a chapel.",
+"The magic words keep slipping away from me. Angels, help!"
+],
+"woman": [
+"My spells come when I'm full of wrath. I'm calm today.",
+"I don't trust magic, and I think it knows.",
+"What if I summon something unholy? Be ready to fight.",
+"I'm asking for a small miracle. I've been refused lately.",
+"This spell belongs to somebody wiser. God, overlook that."
+]
+},
+"check/magic/worked": {
+"man": [
+"A miracle! You all saw it! A miracle!",
+"Let the abbot call it magic. I call it grace.",
+"Did you hear the angels when my spell landed? I did!",
+"My palms are still warm from that spell. Bless them!",
+"Let evil bring its own magic! I'm ready for it now!"
+],
+"woman": [
+"That charm rang through me like a great bell.",
+"Sing, all of you! My spell worked, give thanks!",
+"I feared magic would burn my soul. It was gentle.",
+"I cast that with my eyes shut. I wish I'd looked.",
+"God trusted me with magic. I'll be careful with it, always."
+]
+},
+"check/magic/failed": {
+"man": [
+"I called for a miracle. None came.",
+"The spell died in my mouth. Have I sinned?",
+"My charm failed, so I'll trust plain courage.",
+"Three magic words, and I bungled the third. I'll do penance.",
+"Has my faith gone thin? That spell simply wouldn't come."
+],
+"woman": [
+"The magic left me. God hasn't, I can tell.",
+"Did I offend an angel? The charm just went cold.",
+"No more magic, I think. It makes me doubt.",
+"I need to fast, then try that spell afresh.",
+"My spell had faith in it. Something else was missing."
+]
+},
+"check/melee/likely": {
+"man": [
+"Stay back! This is a duel under heaven!",
+"Face me! I fight for God, and I don't tire!",
+"I'll strike hard and clean, as my oath demands.",
+"My blood's singing! Let me at it!",
+"Cheer for me, friends! I'm going in swinging!"
+],
+"woman": [
+"God gave me a strong arm and a cause!",
+"I aim for the middle and shout the saint's name.",
+"Hold my place in the line. I'm going in!",
+"I worship best with my guard up. Come on!",
+"Yield, and I'll show mercy. Otherwise, I strike!"
+]
+},
+"check/melee/risky": {
+"man": [
+"It may well beat me. I'll fall facing it.",
+"God, I'm outmatched. Stay close while I fight.",
+"I never won a tourney. I'll step up for God anyhow.",
+"I tire fast when I swing in fury. Saints, cool me.",
+"I dreamed I lost this fight. God, let dreams be wrong."
+],
+"woman": [
+"I'll fight it gladly. It's losing I'm afraid of.",
+"One good blow is all I have. Angels, aim it!",
+"I've fought worse odds, with a hundred knights beside me.",
+"My shield arm's slow. Evil always seems to find it.",
+"If it floors me, I'll get up. I may need help."
+]
+},
+"check/melee/worked": {
+"man": [
+"Down! The day is ours, sound the trumpets!",
+"I gave it a fair fight, and God gave me the win.",
+"I could fight ten more! Send me ten more!",
+"I struck that blow for all who can't fight!",
+"Evil falls today! My arm's still humming from that blow!"
+],
+"woman": [
+"Victory! Oh, how I've missed a good fight!",
+"I landed that blow with the saint's name in my mouth.",
+"My arms are ringing like chapel bells! Glory, what a fight!",
+"I hit it for the cause, and I hit it hard!",
+"Bless this arm! Oh, that was a glorious scrap!"
+]
+},
+"check/melee/failed": {
+"man": [
+"It knocked the war cry clean out of me!",
+"My blow bounced off. I've never felt so small.",
+"I wanted to win that bout for the martyrs. I'm sorry.",
+"That was my finest war cry and my worst swing.",
+"My arm's gone numb to the shoulder. God, what a defeat."
+],
+"woman": [
+"It fought better than I did. I'll salute it for that.",
+"My blow didn't land. The saints must be wincing.",
+"That's another bruise for God. I'd hoped for a victory.",
+"My best blow, sworn and sanctified, and it did nothing!",
+"Take up the fight for me, friends. I've no swing left."
+]
+},
+"check/mining/likely": {
+"man": [
+"God laid rock down in layers. I'll follow them.",
+"Sing the marching hymn! I dig faster to it.",
+"I'll set a wedge in the rock and strike it like a bell.",
+"Evil hides in deep places. I've learned to dig deep.",
+"Stand by with the barrow, faithful ones. Rubble's coming!"
+],
+"woman": [
+"I broke stone for the cathedral floor. I know the grain.",
+"Rock rings when it's ready to crack. Hush, and listen.",
+"Dig wide, then deep. The crusade taught me that.",
+"Bring a lantern and a pick. I fear no darkness.",
+"God wills it! We're going through the stone!"
+]
+},
+"check/mining/risky": {
+"man": [
+"My pick could glance off. Stay clear, friends.",
+"Where does stone want to crack? God knows. I don't.",
+"I rush at rock like an enemy. That's how picks break.",
+"They kept me out of the tunnels. I sang too loudly.",
+"My shovel bends when I get zealous. This could take all week."
+],
+"woman": [
+"If the earth slides, dig for me. I'll be singing.",
+"I strike rock too fiercely. It could shatter badly.",
+"Faith can't prop up loose earth. Who has timber?",
+"I can't read rock. The masons said it was like scripture.",
+"Loose earth has buried better soldiers than me."
+]
+},
+"check/mining/worked": {
+"man": [
+"It cracked like the walls of a wicked city!",
+"God be praised, my pick found the seam!",
+"Stone dust in my teeth, and joy in my soul!",
+"I want a chip of that rock for the chapel.",
+"God wills it! Even stone makes way!"
+],
+"woman": [
+"What a crack! I thought the trumpets had sounded!",
+"Clean digging! The cathedral masons would've hired me!",
+"That's how we dig for a just cause! Down shovels!",
+"I swung that pick for the cause, and the rock knew it!",
+"Dust in my throat, and the rock in pieces! Praise God!"
+]
+},
+"check/mining/failed": {
+"man": [
+"My pick bounced off. God makes his rock strong.",
+"I struck the stone in pride, and struck it badly.",
+"All that digging for the cause, and barely a dent!",
+"Our tunnellers would weep at my digging. I might, too.",
+"I've blisters like a novice, and that rock hasn't budged."
+],
+"woman": [
+"The rock wouldn't split. I swore at it. I'll confess that.",
+"I should've propped the earth up. That's on my conscience.",
+"This stone's more stubborn than any heretic. I'm beaten.",
+"God wants that rock where it is. I can't shift it.",
+"I hacked at the rock like a heretic's gate. No good."
+]
+},
+"check/nature/likely": {
+"man": [
+"The abbey garden was my penance. I know my roots.",
+"Moss for bleeding, thistle for courage. Let me look!",
+"God planted a use for most things. I'll find the leaf.",
+"On crusade we lived on nettles. I know what's safe.",
+"Kneel and look at the soil with me, friends."
+],
+"woman": [
+"The pilgrims showed me which bark to boil.",
+"God's garden has thorns too. I know which ones sting.",
+"I'll use wild thyme. We strew it on the chapel floor.",
+"I brewed willow bark for the wounded. I know how much.",
+"Wild rosemary lines the pilgrim road. I'd know it anywhere."
+]
+},
+"check/nature/risky": {
+"man": [
+"I ate a bad root on crusade. I saw angels.",
+"Should the leaves be dry or fresh? I could spoil it.",
+"I only know laurel. They put it on victors.",
+"Bless this leaf. I've no idea what it does.",
+"I fell asleep in poppies on campaign. I'm no herbalist."
+],
+"woman": [
+"I marched past a thousand hedges and never learned a leaf.",
+"The root may be poison. I'll taste it, not you.",
+"Is this the wrong season? God set them, not me.",
+"If these petals fail, I've only faith to offer.",
+"I once decorated our banner with poison ivy. God, what a march."
+]
+},
+"check/nature/worked": {
+"man": [
+"The root worked! I must thank the abbey gardener.",
+"So that's why God made such bitter leaves!",
+"Creation's on our side! What a righteous bit of moss!",
+"God wills it! Evil falls today, to a leaf!",
+"I thought only steel could win the day. Bless that little root!"
+],
+"woman": [
+"I trusted the soil, and it answered. God is good!",
+"Gather more of that bark! The next crusade needs it!",
+"I'd kneel in any mud for roots like that! Praise God!",
+"I'd march under a banner with that leaf on it!",
+"The hospital sisters swore by that bark. So do I, now!"
+]
+},
+"check/nature/failed": {
+"man": [
+"That root's useless. I'd march miles for a better one.",
+"I boasted that I knew God's plants. I don't.",
+"I swore by that bark. I shouldn't swear so easily.",
+"Those leaves only made me itch. God, is this penance?",
+"I can rally soldiers. I can't rally a drooping fern."
+],
+"woman": [
+"Moss has let down a servant of God. Shame on it!",
+"I hoped for a miracle from a nettle. No use.",
+"I dug up the wrong root. God, I was so zealous.",
+"I trusted thistles to fight for us. They deserted.",
+"I boiled that bark as long as a bishop's sermon. Still useless."
+]
+},
+"check/negotiation/likely": {
+"man": [
+"I don't haggle over souls. Anything else, I'll bargain.",
+"My word is sworn to God. That's worth good coin.",
+"Let's talk terms like honest folk. What do you want?",
+"I talked a baron into funding a crusade. I'll manage.",
+"Put your blades away, friends. I'm offering a truce."
+],
+"woman": [
+"I raised coin for the crusade, door to door. I'll talk.",
+"What's your price? Name it honestly, God's listening.",
+"I'll go to ten and no higher. I swear it.",
+"Let it speak its mind. Then I'll make my offer.",
+"I settled quarrels between proud knights. I can settle a price."
+]
+},
+"check/negotiation/risky": {
+"man": [
+"I only know how to demand surrender. Is that bargaining?",
+"What could it want from me? I can't trade my faith.",
+"I may lose my temper over the price. Stop me, please.",
+"I may offer my last coin too soon. God, slow me.",
+"I call people sinners when they haggle. That never goes well."
+],
+"woman": [
+"I've taken a vow of poverty. What do I offer?",
+"I hand coins to beggars. I'm no good at driving bargains.",
+"What if its price goes against my oath? We'd be stuck.",
+"I'd sooner pay too much than cheat it. Hide the purse.",
+"Peace talks make me restless. I could ruin this."
+]
+},
+"check/negotiation/worked": {
+"man": [
+"A truce! Fairly made, and God's our witness!",
+"I bargained in good faith, and it did the same!",
+"Keep your side, and I'll keep mine. So help me God.",
+"That's the best treaty I've made since the crusade!",
+"I haggled for the cause, and never raised my voice! A bargain!"
+],
+"woman": [
+"Not a blow struck, only talk! I'm thankful.",
+"Done! I'll swear to that bargain on any altar.",
+"I never bent my oath, and still we struck a deal!",
+"I kept my temper and got our price! Praise God!",
+"I bargained like my marshal, chin up and no blinking. It worked!"
+]
+},
+"check/negotiation/failed": {
+"man": [
+"No truce. I offered it honestly. God knows I did.",
+"I started preaching in the middle of the bargain. Why?",
+"It wants more than my conscience can pay. No deal.",
+"Talks are over. I've failed as God's envoy.",
+"I called its price a sin. That ended the talking."
+],
+"woman": [
+"I offered too little. I was guarding the crusade's coin.",
+"Why won't it bargain? I swore we'd keep our word!",
+"I demanded terms. I should've asked. That's the soldier in me.",
+"I put God's friendship into the bargain. It still said no.",
+"My terms were honest! Why does honesty always lose at market?"
+]
+},
+"check/ranged/likely": {
+"man": [
+"God, guide it past the wind and into the mark!",
+"I name a saint, I breathe out, I let fly.",
+"Clear my line! Evil falls from any distance!",
+"We shot down tyrants' banners from further off than this.",
+"From the chapel tower, I could hit the well. Watch."
+],
+"woman": [
+"This one flies for the martyrs. Heads down!",
+"I trained at the abbey targets until my fingers bled.",
+"Distance is nothing. God sees that far, and so do I.",
+"Quiet, faithful ones. I'm measuring the wind.",
+"I always aim where evil's thickest. Hush, now."
+]
+},
+"check/ranged/risky": {
+"man": [
+"I like my enemies close. This range worries me.",
+"They put me in the front rank because I couldn't aim.",
+"What if the wind takes it? I can't command the wind.",
+"I'll aim high and trust God with the rest. Duck.",
+"If my shot goes astray, blame my aim, not the cause."
+],
+"woman": [
+"I squint at long range. Angels, be my eyes.",
+"It's a long throw. My faith's stronger than my arm.",
+"Archers laughed at me all through the crusade. Fairly, too.",
+"My aim pulls left when my blood is up. It's up.",
+"I was never let onto the archers' wall. You'll see why."
+]
+},
+"check/ranged/worked": {
+"man": [
+"Did you see it fly? Like a hymn going up!",
+"Evil falls at any range! What a shot!",
+"From all that way off! Ring the chapel bells!",
+"Bless this arm! It's never aimed so true!",
+"I used to call long shots cowardly. God, that one felt righteous!"
+],
+"woman": [
+"A clean shot, thank God. I'd hate a cruel one.",
+"I let go, and I knew. God had it from there.",
+"I dedicate that shot to our fallen archers.",
+"My eye was true! The cause has an archer after all!",
+"I aimed with my soul, and my eye kept up!"
+]
+},
+"check/ranged/failed": {
+"man": [
+"I aimed in anger, and the shot went wild. I repent.",
+"That shot's gone to the devil. I'll go and fetch it.",
+"I missed. Our archers on crusade made it look easy.",
+"I missed! I'd already opened my mouth to cheer.",
+"God, that shot went nearer the clouds than the mark."
+],
+"woman": [
+"Missed! Can I charge now? I'd much rather charge.",
+"I rushed the shot. Saints have patience. I don't.",
+"I blinked. A servant of God, and I blinked!",
+"Evil's safe from me at this distance. I missed.",
+"God, what an awful shot. Let me go closer."
+]
+},
+"check/roguery/likely": {
+"man": [
+"I can pick a lock. I'll do penance for it later.",
+"I slipped out of the abbey most nights. I know how.",
+"One small lie, for a great cause. Look honest, everyone.",
+"I've sneaked bread to prisoners. God never minded.",
+"I'll swear I'm a humble pilgrim. I was one, after all."
+],
+"woman": [
+"Smuggling relics past tyrants taught me to be sly.",
+"I'll charm it with a pilgrim's tale. It's nearly true.",
+"Whisper your psalms, please. I have to sneak.",
+"I scouted enemy camps by moonlight. I can be quiet.",
+"I can palm a coin. I learned it guarding the collection plate."
+]
+},
+"check/roguery/risky": {
+"man": [
+"My whisper fills a cathedral. How am I to sneak?",
+"I always confess halfway through a fib. Stop me.",
+"God, my boots! They were made for marching, not sneaking.",
+"I'll try to be sly. I was sworn in as honest.",
+"Must I lie about my name? I'm proud of my name."
+],
+"woman": [
+"I vowed never to cheat. My conscience may spoil this.",
+"What if I sneeze while I'm sneaking? Saints, spare my nose.",
+"I hum psalms when I'm nervous. That's bad for sneaking.",
+"God, locks are fiddly. I'm used to gates falling.",
+"My lie has three martyrs in it. Is that too many?"
+]
+},
+"check/roguery/worked": {
+"man": [
+"My sly fingers did it! I'll confess them on Sunday.",
+"My trick worked! God, please count it as strategy.",
+"Not a sound from me! The monks would never believe it!",
+"I told that fib with God watching. I'm sweating, but it worked!",
+"That was cheating, and it worked. I'll fast on Friday."
+],
+"woman": [
+"Sly fingers, clean soul! Well, mostly clean.",
+"I crept like a ghost in the cloister! It worked!",
+"That's the only lie I'll speak this year, I swear.",
+"I tricked the enemy like that on crusade. Still works!",
+"Evil falls today, and it never heard me coming!"
+]
+},
+"check/roguery/failed": {
+"man": [
+"I crept, then I coughed like a trumpet. Sorry, friends.",
+"I swore to God in the middle of my lie. It noticed.",
+"I tried to sneak. My soul wasn't in it, nor my feet.",
+"I knelt to hide and started praying out of habit. Found out.",
+"My tiptoeing sounds like cavalry. It knew I was coming."
+],
+"woman": [
+"Cheating doesn't suit me. I was found out, rightly.",
+"I tiptoed in the name of God, and tripped.",
+"I was sneaking so well, until I whispered God wills it.",
+"Found out! I'd prepared a confession. I should've prepared a lie.",
+"I tried to creep, and my knees knocked like war drums."
+]
+},
+"check/smithing/likely": {
+"man": [
+"I forge nails for the chapel. I know my iron.",
+"Stoke the coals! I'll make this metal see reason!",
+"A patient file and a hymn. The metal will yield.",
+"God put fire in iron. I'll bring it out.",
+"I straightened bent blades for the crusade. Let me work."
+],
+"woman": [
+"I strike on the beat of the psalm. Iron likes that.",
+"I helped cast the abbey bell. I understand metal.",
+"I'll look for the weak rivet. Evil's armour always has one.",
+"I've beaten dents out of a hundred helmets. I'll manage this.",
+"Metal groans just as it's ready to bend. I'll listen, God willing."
+]
+},
+"check/smithing/risky": {
+"man": [
+"How hot is hot enough? The fires of hell, or less?",
+"My horseshoes never came out even. Be warned, faithful ones.",
+"I can polish metal for a parade. Working it scares me.",
+"God, how long do I heat it? I'm an impatient soldier.",
+"I tried to mend my own helmet. It became a bowl."
+],
+"woman": [
+"The crusade's armourer never trusted me with tongs.",
+"I'll file too deep, I know I will. Guide me, saints.",
+"Sparks I don't fear. Spoiling good steel, I do.",
+"My rivets pop out when the marching starts. These might, too.",
+"God, keep the iron patient. I'm about to learn on it."
+]
+},
+"check/smithing/worked": {
+"man": [
+"It bent, and it never cracked! God be praised!",
+"I wish our crusade's armourer had seen that metalwork.",
+"Those sparks flew like angels! The metal yielded!",
+"Bless the fire, and bless this file! That's perfect metalwork!",
+"I've dented armour for years. Working it right feels far better."
+],
+"woman": [
+"The iron yielded! Is there a saint of anvils? Praise them!",
+"A clean edge! I filed it as I'd polish a relic.",
+"That rang like the abbey bell! I worked it true!",
+"Those rivets are tight! They'd turn a demon's blade!",
+"My ears are ringing, and I love it! Praise God for iron!"
+]
+},
+"check/smithing/failed": {
+"man": [
+"The fire was too low. My zeal couldn't heat it.",
+"Bent out of true. I'd hide that from our armourer.",
+"I filed and filed, and the iron won. God, strengthen me.",
+"I've bent it worse than any enemy could. God, I'm sorry.",
+"That rivet flew off like a deserter. I had it, too."
+],
+"woman": [
+"That clank was no chapel bell. I've spoiled the metal.",
+"The rivets won't take. I'm ashamed, saints, truly.",
+"I'd have made a poor armourer for God's host.",
+"The metal folded like a coward. I struck too hard.",
+"I've bent the metal into a shape God never intended."
+]
+},
+"check/spirit/likely": {
+"man": [
+"Quiet in the ranks. I'm going to speak with God.",
+"God's answered my prayers in worse places than this.",
+"God wills it! Say amen so the dead can hear!",
+"I've fasted for this. God listens to an empty stomach.",
+"I'll ask God on my knees. I've won my best days there."
+],
+"woman": [
+"God likes a plain prayer. I'll be quick and loud.",
+"Come, spirits of the fallen! We carry your banner still!",
+"Holy water, then the blessing. Heads down, faithful ones.",
+"I said my prayers at dawn, and God was close.",
+"Put a hand on my shoulder while I bless this."
+]
+},
+"check/spirit/risky": {
+"man": [
+"I've asked God for so many victories. He may be tired.",
+"My prayers are mostly war cries. This needs a gentle one.",
+"I'm behind on my confessions. Will God still listen?",
+"What if the wrong spirit answers? Keep your blades close.",
+"God may not know me when I'm this quiet."
+],
+"woman": [
+"I only pray well facing an enemy. This is harder.",
+"My blessing may not take. I'm a soldier, no priest.",
+"God's been silent with me since spring. I'll ask anyway.",
+"If the spirits serve evil, my prayer may anger them.",
+"I only know the prayer for the dying. Will that do?"
+]
+},
+"check/spirit/worked": {
+"man": [
+"God wills it! I asked, and there's my answer!",
+"The blessing took! My sword arm's all gooseflesh!",
+"My prayer's answered! I could march all night now!",
+"The fallen answered my call. I've missed them.",
+"The blessing's settled on us. Walk proudly, faithful ones!"
+],
+"woman": [
+"Evil falls today, and all I did was pray!",
+"I'll keep that prayer for the eve of war. It works.",
+"God listened to a soldier! Not a bishop, a soldier!",
+"The blessing took! I'm weeping, and I don't care who sees.",
+"I asked the martyrs for courage, and they sent me plenty!"
+]
+},
+"check/spirit/failed": {
+"man": [
+"I called on God, and nothing stirred.",
+"No sign. Then I'll keep faith without one.",
+"My prayer was too proud. I asked like a general.",
+"The spirits won't rally to me. What did I do?",
+"Silence. I've prayed over graves that answered better."
+],
+"woman": [
+"The old dead won't answer me. Let them rest, then.",
+"Don't let my failed prayer shake your faith, friends.",
+"I've blessed it twice. It's exactly as unblessed as it was.",
+"I've candles, I've faith, I've sore knees. The blessing won't come.",
+"Evil must be laughing. My prayer fell flat on its face."
+]
+},
+"check/survival/likely": {
+"man": [
+"I've kept watch fires burning in sleet. Hand me the flint.",
+"I tracked a heretic army over bare rock. I'll manage this.",
+"God sends the weather, and I can read it.",
+"I read tracks like scripture, slowly and with my finger.",
+"Evil sleeps in feather beds. I sleep under hedges, and I'm ready."
+],
+"woman": [
+"I crossed a desert with the host. I can live anywhere.",
+"Smoke hangs low when rain's coming. Our scouts swore by it.",
+"One spark and a psalm, and I'll have a fire.",
+"Kneel with me and look closely. Tracks are easy to miss.",
+"I can tie a snare in the dark. Night vigils taught me."
+]
+},
+"check/survival/risky": {
+"man": [
+"I always followed the banner. I never learned to track.",
+"Will it rain? I read scripture better than skies.",
+"My campfires die by midnight prayers. This one might, too.",
+"I'd march us north by faith. It might be south.",
+"My campfires smoke like a censer. Don't expect much warmth."
+],
+"woman": [
+"The quartermaster fed us. I never set a snare myself.",
+"If I lose the trail, I'll trust God and guess.",
+"I strike flint like I'm striking evil. It never lights.",
+"Hunger I can bear. Living off the wild, I can't promise.",
+"I track like I march, straight ahead. Trails aren't straight."
+]
+},
+"check/survival/worked": {
+"man": [
+"Fire! Let evil see it and know we're here!",
+"We could live off the wild for a year, God willing!",
+"God wills it! That's how a soldier lives off the land!",
+"My knots kept like an oath! I tied them myself!",
+"Evil falls today, and we'll have a warm campfire to celebrate!"
+],
+"woman": [
+"I slept in ditches for the cause. They taught me well!",
+"The wild was kind to a soldier of God. I'm grateful.",
+"Bless that little flame! I nursed it like a wounded friend.",
+"My campfire caught! Warm your sword hands, faithful ones!",
+"Evil can keep its castles! I can live off moss and rain!"
+]
+},
+"check/survival/failed": {
+"man": [
+"The kindling won't catch. Even my zeal can't light it.",
+"My tracking's failed us. I'll take the cold watch as penance.",
+"I tied that snare with an oath on my lips. It slipped.",
+"God sent a clear trail, and I marched right over it.",
+"My campfire surrendered at the first puff. I'm ashamed of it."
+],
+"woman": [
+"No fire. We'll keep each other's courage warm instead.",
+"The wild doesn't care whose banner I carry. It beat me.",
+"My snare caught nothing. God keeps hungry soldiers humble.",
+"I had the trail, then I started humming. It's gone.",
+"I promised you a beacon. I can't even get smoke."
+]
+},
+"check/tailoring/likely": {
+"man": [
+"I've sewn our banner back together after many a rout.",
+"God wills it! Thread that needle for me!",
+"Waxed thread for leather. It'll last until judgement day.",
+"I mended tents for the host. I can sew a seam.",
+"I sew like I drill. In, out, pull, and no slacking."
+],
+"woman": [
+"I stitched the gold star on our banner. I can sew.",
+"Each stitch is a small vow. I'll make them tight.",
+"Bring me strong thread! Tyrants tear, and we mend!",
+"I keep my needle beside my holy relic. Both serve.",
+"I hemmed altar cloths as a novice. I'm quick and neat."
+]
+},
+"check/tailoring/risky": {
+"man": [
+"I'm used to a broadsword. Scissors feel too small for me.",
+"If I cut crooked, I can't uncut it. God, guide me.",
+"I sewed our banner upside down. The entire army saw.",
+"What knot do tailors use? I only know the tent one.",
+"I sewed a pilgrim's tent shut, with the pilgrim inside."
+],
+"woman": [
+"I pull thread like a bowstring. It might snap.",
+"The sisters made me unpick all my sewing. I'm worried.",
+"I've faced a thousand spears. It's needles that make me sweat.",
+"I may tear the cloth. I'd feel I'd torn a banner.",
+"My seams split when people breathe. God, not this one."
+]
+},
+"check/tailoring/worked": {
+"man": [
+"Not a loose thread! I'd carry that seam into war!",
+"I'll stitch a blessing cloth for each of you next!",
+"Good stitches! I sang a psalm under my breath for them.",
+"I'd swear an oath on those stitches. They're sound.",
+"The needle pricked me twice. I sewed on, for the cause!"
+],
+"woman": [
+"Sewn tight! Evil won't unpick that!",
+"I thought of our wounded with each stitch. It's good work.",
+"God must love a good seam. I feel so happy!",
+"I want to sew new banners for all of us now!",
+"Bless this thread! It went where I sent it!"
+]
+},
+"check/tailoring/failed": {
+"man": [
+"My thread tangled like a rout. What an unholy mess.",
+"I've cut good cloth to ribbons. Tyrants do that, not me.",
+"The thread slipped its knot. I promised God a sound one.",
+"Another needle! I won't surrender to a hem!",
+"God, I've sewn the front to the back."
+],
+"woman": [
+"I tore it. These arms were trained for war, not cloth.",
+"That patch won't last the next march. I'm sorry.",
+"Crooked stitches, all of them. I'd never let a banner fly so.",
+"I was proud of my sewing. God has humbled me.",
+"Somebody finer must do the stitching. I serve better with steel."
+]
 }
 },
 "own": {
