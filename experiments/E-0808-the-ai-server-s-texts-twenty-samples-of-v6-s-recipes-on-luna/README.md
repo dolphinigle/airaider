@@ -2,7 +2,7 @@
 id: E-0808
 title: The AI server's texts: twenty samples of v6's recipes on Luna for the designer
 date: 2027-01-02
-status: planned           # planned | running | done | abandoned
+status: running           # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: Do v6's nine recipes give texts on gpt-6-luna that the designer accepts?
 verdict:                  # one line, filled in when done: the answer
@@ -22,8 +22,14 @@ Nine recipes (`v6/packages/generation`) were carried over from v5 and shortened.
 
 ## Result
 
-Not run yet: the price is shown to the designer first.
+Run on 2 January 2027 with every recipe at version 1: 20 answers, $0.0063 in all ($0.0003 each in the middle), 2 to 11 seconds, none refused, every field good. All of them: [answers.md](answers.md).
+
+*Claude's reading:* plain and in character; quest lines fit what happened and give nothing away. Three faults, two mended in the recipes (card and thrall words, version 2), not asked anew:
+
+- A thrall's "way of speaking" came as a spoken line ("Still yours to command."): it now asks for a description, with a short example.
+- A captive's life said that the company bought him: it now asks how they were caught, by somebody else.
+- "I gained a star in cooking" in a letter: the game must send such facts as people say them (S3; said in the contract's form).
 
 ## Verdict
 
-Open.
+Open: the designer reads them.

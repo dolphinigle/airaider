@@ -12,7 +12,7 @@ ${Spoken} A line is 3 to 9 words. All of it is safe for work.`;
 export const thrallWords: Recipe = {
   kind: 'thrall-words',
   forms: [1],
-  version: 1,
+  version: 2,
   mostOut: 1500,
   write({ dealt, fields }: AiRequest) {
     const { who } = dealt as unknown as ThrallWordsDealt;

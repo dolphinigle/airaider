@@ -6,9 +6,14 @@ const Texts: Record<string, string> = {
   'about': 'who they are in a few words, as somebody would tell a friend, three to eight words',
   'shown-as': 'their exact former job, one to three everyday words: what they answer when asked what they did',
   'biography': 'their life before us, as a plain record: one or two sentences, 15 to 25 words, on what that work was and how this person was at it, as it usually went; then one more sentence of 5 to 12 words on how it ended',
-  'speech': 'how they talk, two to five plain words',
+  'speech': 'a description of how they talk, two to five plain words, as "blunt, few words"',
   'weapon': 'what they hold or use for that attack, two to four words, as its style says',
   'attack': 'a name for the attack, two or three words that say what it does, as this person would name it: a humble one plainly, a proud one grandly, a cruel one with a threat',
+};
+
+/** Theirs ends another way than a mercenary's (prompts.md 4d, 8). */
+const OfCaptives: Record<string, string> = {
+  'biography': 'their life, as a plain record: one or two sentences, 15 to 25 words, on what that work was and how this person was at it, as it usually went; then one more sentence of 5 to 12 words on how they were caught, which was by somebody else, before they were sold',
 };
 
 const Lines: Record<string, string> = {
@@ -23,9 +28,9 @@ const Lines: Record<string, string> = {
 };
 
 /** What is asked for, a line each. What nobody told us of is asked for by its name alone. */
-export function wanted(fields: readonly FieldForm[]): string[] {
+export function wanted(fields: readonly FieldForm[], isHeld = false): string[] {
   return fields.flatMap(({ name, sort, most }) => {
-    if (sort === 'text') return [`${told(name)}: ${Texts[name] ?? 'what its name says'}.`];
+    if (sort === 'text') return [`${told(name)}: ${(isHeld ? OfCaptives[name] : undefined) ?? Texts[name] ?? 'what its name says'}.`];
     if (sort === 'texts') return [`${told(name)}: ${Lines[name] ?? 'what they say then'}; ${most === 1 || !most ? 'one line' : `${most} lines that differ`}.`];
     return [];
   });

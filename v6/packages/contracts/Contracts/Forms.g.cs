@@ -206,7 +206,7 @@ public sealed record EpilogueDealt
     [JsonPropertyName("isMaster")] public bool? IsMaster { get; init; }
     /// <summary>How long they were with us: "about two years".</summary>
     [JsonPropertyName("served")] public required string Served { get; init; }
-    /// <summary>What the letter tells of, a sentence each.</summary>
+    /// <summary>What the letter tells of, a sentence each, as people would say it: "She became a far better cook", never "gained a star".</summary>
     [JsonPropertyName("memories")] public required IReadOnlyList<string> Memories { get; init; }
     [JsonPropertyName("homes")] public required IReadOnlyList<HomeOffered> Homes { get; init; }
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]

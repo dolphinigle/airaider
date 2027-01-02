@@ -17,7 +17,7 @@ const Stories = 2;
 export const card: Recipe = {
   kind: 'card',
   forms: [1],
-  version: 1,
+  version: 2,
   mostOut: 2500,
   write({ key, dealt: all, fields }: AiRequest) {
     const { company, who, from, isOurChild, backgrounds } = all as unknown as CardDealt;
@@ -30,7 +30,7 @@ export const card: Recipe = {
         : backgrounds[0] && backgrounds[0].jobs.length > 0 ? [`Jobs such a person may have had: ${backgrounds[0].jobs.join(', ')}.`] : []),
       ...(picksKind ? ['archetypes: one of these natures, or two that make one believable person; the first is the stronger and sets how they talk.', ...(picksKind.of ?? []).map(voiceOfKind)] : [voiceOf(who)]),
       '',
-      ...wanted(fields),
+      ...wanted(fields, isHeld(who)),
       ...(fields.some(field => field.name === 'biography') ? ['', `Lives of other people, to show how plain it is:`, ...storiesFor(key, isHeld(who), Stories, backgrounds.flatMap(one => one.jobs)).map(story => `- ${story}`)] : []),
       ...(wantsLines(fields) ? ['', `They say "you" to the leader of ${company}.`] : []),
     ].join('\n');

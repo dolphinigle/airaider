@@ -146,7 +146,7 @@ export interface EpilogueDealt {
   isMaster?: boolean;
   /** How long they were with us: "about two years". */
   served: string;
-  /** What the letter tells of, a sentence each. */
+  /** What the letter tells of, a sentence each, as people would say it: "She became a far better cook", never "gained a star". */
   memories: readonly string[];
   homes: readonly HomeOffered[];
   speaker?: Speaker;

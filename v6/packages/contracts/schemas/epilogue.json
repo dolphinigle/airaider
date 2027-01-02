@@ -60,7 +60,7 @@
           "maxLength": 80
         },
         "memories": {
-          "description": "What the letter tells of, a sentence each.",
+          "description": "What the letter tells of, a sentence each, as people would say it: \"She became a far better cook\", never \"gained a star\".",
           "type": "array",
           "maxItems": 5,
           "items": {
