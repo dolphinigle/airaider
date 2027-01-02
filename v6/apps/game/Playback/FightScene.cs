@@ -51,7 +51,7 @@ internal sealed partial class FightScene : StopScene
         GoOn();
     }
 
-    public override EnemyPageView? EnemyAt(Vector2 place) => Stage.FoeAt(place) is { } foe ? Tools.Kit.Book.Game?.EnemyPage(_bout.Foes[foe], _bout.Kind, _bout.Level, _bout.Mods) : null;
+    public override EnemyPageView? EnemyAt(Vector2 place) => Stage.OneAt(Side.Foes, place) is { } foe ? Tools.Kit.Book.Game?.EnemyPage(_bout.Foes[foe], _bout.Kind, _bout.Level, _bout.Mods) : null;
 
     /// <summary>The fallen are gone after a moment, what they were worth flies to those who stand, and nothing waits for either.</summary>
     private void Won(FightStop stop)

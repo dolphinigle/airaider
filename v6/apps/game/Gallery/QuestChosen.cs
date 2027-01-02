@@ -71,17 +71,15 @@ internal sealed partial class KitTrial
             await Key(Godot.Key.Escape);
         }
 
-        List<T> Within<T>() where T : Control => SeenIn<T>(page);
+        List<T> Within<T>() where T : Control => In<QuestsPage, T>();
     }
 
     /// <summary>The last of Clear, Auto-Pick, Send.</summary>
     private async Task Sends(QuestsPage page, Id<Quest>? quest)
     {
-        await Click(Middle(SeenIn<WordButton>(page)[2]));
-        Must(SeenIn<SquadPage>(page).Count == 1, "Send first lets them shout and walk out");
+        await Click(Middle(In<QuestsPage, WordButton>()[2]));
+        Must(In<QuestsPage, SquadPage>().Count == 1, "Send first lets them shout and walk out");
         await Click(Middle(page));
-        Must(SeenIn<BoardPage>(page).Count == 1 && SeenIn<NoticeCard>(page).Single(card => card.IsSent).Id == quest, "a press ends it: the board is back, with that notice stamped");
+        Must(In<QuestsPage, BoardPage>().Count == 1 && In<QuestsPage, NoticeCard>().Single(card => card.IsSent).Id == quest, "a press ends it: the board is back, with that notice stamped");
     }
-
-    private static List<T> SeenIn<T>(Control page) where T : Control => [.. page.FindChildren("*", owned: false).OfType<T>().Where(one => one.IsVisibleInTree() && !one.IsQueuedForDeletion())];
 }

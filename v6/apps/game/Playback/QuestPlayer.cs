@@ -88,10 +88,10 @@ internal sealed partial class QuestPlayer(PlayTools tools, Func<Key<Skill>, Line
 
     public override void _GuiInput(InputEvent happened)
     {
-        if (happened is InputEventMouseButton { ButtonIndex: MouseButton.Right, Pressed: true } button && _scene is { } scene && scene.EnemyAt((button.Position - scene.Position) / scene.Scale) is { } enemy)
+        if (happened is InputEventMouseButton { ButtonIndex: MouseButton.Right, Pressed: true } button)
         {
             AcceptEvent();
-            Meets(enemy);
+            Meets(button);
             return;
         }
         if (happened is not (InputEventMouseButton { ButtonIndex: MouseButton.Left, Pressed: true } or InputEventKey { Pressed: true, Echo: false, Keycode: Key.Space or Key.Enter })) return;
@@ -99,10 +99,22 @@ internal sealed partial class QuestPlayer(PlayTools tools, Func<Key<Skill>, Line
         if (!pace.IsPaused) _scene?.Time.EndStep();
     }
 
-    /// <summary>An enemy's page lies over the fight, and the fight waits until it is closed.</summary>
-    internal void Meets(EnemyPageView enemy)
+    /// <summary>Whoever it is, one of the squad on the stage or on their card, or an enemy: their page opens (D-1103 point 4369).</summary>
+    private void Meets(InputEventMouseButton button)
     {
-        if (tools.Kit.AsksFoe(enemy) is not { } page || pace.IsPaused) return;
+        if (_scene is not { } scene) return;
+        Vector2 place = (button.Position - scene.Position) / scene.Scale;
+        if ((_strip.GoerAt(button.GlobalPosition) ?? scene.GoerAt(place)) is { } goer) Meets(goer);
+        else if (scene.EnemyAt(place) is { } enemy) Meets(enemy);
+    }
+
+    internal void Meets(EnemyPageView enemy) => WaitFor(tools.Kit.AsksFoe(enemy));
+    internal void Meets(Id<Unit> goer) => WaitFor(tools.Kit.Meets(goer));
+
+    /// <summary>The page lies over the quest, and the quest waits until it is closed.</summary>
+    private void WaitFor(Control? page)
+    {
+        if (page is null || pace.IsPaused) return;
         _head.PauseOrGoOn();
         page.TreeExited += () => { if (IsInstanceValid(this) && IsInsideTree() && pace.IsPaused) _head.PauseOrGoOn(); };
     }

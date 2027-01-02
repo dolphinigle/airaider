@@ -1,5 +1,6 @@
 using Godot;
 using Misfits.Game.Kit.Pieces;
+using Misfits.Game.People;
 using Misfits.Game.Playback;
 using Misfits.Game.Screens;
 using Misfits.Game.WeekEnd;
@@ -21,6 +22,12 @@ internal sealed partial class KitTrial
             await Settle(30);
             Must(player.At == stands && All<PaceButton>().Any(button => button.IsLit), "Escape lets the quest stand still");
             await Key(Godot.Key.Escape);
+            await RightClick(Middle(All<MercCard>()[0]));
+            await Settle(20);
+            Must(All<PersonPopup>().Any() && player.At == stands && All<PaceButton>().Any(button => button.IsLit), "a right-click on one of the squad opens their page, and the quest waits");
+            await Key(Godot.Key.Escape);
+            await Settle(20);
+            Must(!All<PersonPopup>().Any(), "Escape closes it, and the quest goes on");
             await Click(Middle(All<PaceButton>()[Pace.Speeds.Count]));
             HashSet<int> seen = [];
             for (int frame = 0; frame < LongestWait && player.At < player.Parts - 1; frame++)

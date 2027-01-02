@@ -92,6 +92,8 @@ internal abstract partial class Scene : Control
     public virtual bool IsFighting => false;
     /// <summary>The foe that stands there. None: nobody, or nobody to fight with.</summary>
     public virtual EnemyPageView? EnemyAt(Vector2 place) => null;
+    /// <summary>Whoever of the squad stands there.</summary>
+    public Id<Units.Unit>? GoerAt(Vector2 place) => Stage.OneAt(Side.Squad, place) is { } goer ? Tools.Show.Squad[goer].Unit : null;
 
     protected Actor Ours(int place) => Stage[new(Side.Squad, place)];
     protected IEnumerable<int> Places => Enumerable.Range(0, Tools.Squad.Count);
