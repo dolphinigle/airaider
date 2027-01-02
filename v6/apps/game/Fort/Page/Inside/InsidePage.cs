@@ -242,10 +242,12 @@ internal sealed partial class InsidePage : Control, IOpenPage
         bool isOther = _sheetOf != view.Building;
         // The Prison has only its cells; in the Dormitory they stand beside its comforts.
         bool hasBeds = view is { Beds: not null, Need: not null };
-        Part[] parts = hasBeds ? [Part.Main, Part.Beds, Part.Upgrades] : [Part.Main, Part.Upgrades];
-        if (!parts.Contains(_part)) _part = Part.Main;
+        // All the Gate can have are its tiers, and they stand on its own sheet.
+        Part[] parts = hasBeds ? [Part.Main, Part.Beds, Part.Upgrades] : view.Gate is null ? [Part.Main, Part.Upgrades] : [Part.Main];
+        // Whoever goes through the upgrades of all buildings isn't led away from them by one that has none.
+        Part wanted = parts.Contains(_part) ? _part : Part.Main;
         // What a building with a menu is there for stands in that menu: here are its upgrades.
-        Part shown = _part == Part.Main && view.Leads is not null ? Part.Upgrades : _part;
+        Part shown = wanted == Part.Main && view.Leads is not null ? Part.Upgrades : wanted;
         if (isOther || _tabbed != (hasBeds, view.Upgrades.CanBuy))
         {
             _tabbed = (hasBeds, view.Upgrades.CanBuy);
@@ -254,14 +256,14 @@ internal sealed partial class InsidePage : Control, IOpenPage
             AddChild(_tabs);
         }
         _auto?.QueueFree();
-        _auto = view.Tiles?.Auto is { Does: not null } auto && _part == Part.Main ? Auto(auto) : null;
+        _auto = view.Tiles?.Auto is { Does: not null } auto && shown == Part.Main ? Auto(auto) : null;
         if (_auto is not null) AddChild(_auto);
 
         if (isOther || _sheetIs != shown)
         {
             _sheet?.QueueFree();
             (_sheetIs, _sheetOf) = (shown, view.Building);
-            _sheet = shown switch { Part.Upgrades => new UpgradesSheet(_kit, OpenUpgrade, Buy), Part.Beds => new BedsSheet(_kit), _ => InsideSheet.For(view, _kit, _playing, _goes, Receive) };
+            _sheet = shown switch { Part.Upgrades => new UpgradesSheet(_kit, OpenUpgrade, Buy), Part.Beds => new BedsSheet(_kit), _ => InsideSheet.For(view, _kit, _playing, _goes, Buy, Receive) };
             if (shown == Part.Upgrades) Receive(null);
             AddChild(_sheet);
         }
@@ -286,6 +288,7 @@ internal sealed partial class InsidePage : Control, IOpenPage
         (_, { Lessons: not null }) => Signs.Is + "teaching",
         (_, { Classroom: not null }) => Signs.Numbers + "captives-held",
         (_, { Control: not null }) => Signs.Numbers + "control",
+        (_, { Fame: not null } or { Gate: not null }) => Signs.Numbers + "prestige",
         (_, { Holiday: not null }) => Signs.Is + "on-vacation",
         (_, { WarRoom: not null }) => "menus-and-layers/quests",
         (_, { Contracts: not null }) => Signs.Is + "wanted-by-a-side-quest",
@@ -296,7 +299,7 @@ internal sealed partial class InsidePage : Control, IOpenPage
     {
         Part.Upgrades => new(Line.Of("fort-page/inside/upgrades"), view.Upgrades.CanBuy > 0 ? view.Upgrades.CanBuy : null),
         Part.Beds => new(Line.Of("fort-page/inside/beds")),
-        _ => new(view switch { { Leads: Goes.Market } => Line.Of("fort-page/inside/buy-goods"), { Tiles: not null } => Line.Of("fort-page/inside/tiles"), { Embassy: not null } => Line.Of("embassy/tab"), { Lessons: not null } => Line.Of("fort-page/inside/lessons"), { Classroom: not null } => Line.Of("fort-page/inside/captives"), { Pens: not null } => Line.Of("fort-page/inside/cells"), { Control: not null } => Line.Of("fort-page/inside/control"), { Holiday: not null } => Line.Of("fort-page/inside/on-vacation"), { WarRoom: not null } => Line.Of("fort-page/inside/quests"), { Arsenal: not null } => Line.Of("fort-page/inside/battle-items"), { Contracts: not null } => Line.Of("fort-page/inside/side-quests"), _ => Line.Of("fort-page/inside/room") }),
+        _ => new(view switch { { Leads: Goes.Market } => Line.Of("fort-page/inside/buy-goods"), { Tiles: not null } => Line.Of("fort-page/inside/tiles"), { Embassy: not null } => Line.Of("embassy/tab"), { Fame: not null } or { Gate: not null } => Line.Of("prestige/held"), { Lessons: not null } => Line.Of("fort-page/inside/lessons"), { Classroom: not null } => Line.Of("fort-page/inside/captives"), { Pens: not null } => Line.Of("fort-page/inside/cells"), { Control: not null } => Line.Of("fort-page/inside/control"), { Holiday: not null } => Line.Of("fort-page/inside/on-vacation"), { WarRoom: not null } => Line.Of("fort-page/inside/quests"), { Arsenal: not null } => Line.Of("fort-page/inside/battle-items"), { Contracts: not null } => Line.Of("fort-page/inside/side-quests"), _ => Line.Of("fort-page/inside/room") }),
     };
 
     private HBoxContainer Auto(AutoView auto)

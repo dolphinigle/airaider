@@ -69,4 +69,31 @@ public sealed class PrestigePageTests
         game.Must(new EndWeek());
         Assert.Null(game.Now.StepsReached());
     }
+
+    /// <summary>Its parts, and what it counts, are all there is of it; each is rounded by itself.</summary>
+    [Fact]
+    public void ABuildingsPrestigeComesFromItsParts()
+    {
+        Reading game = FullFort.New().Now;
+        Key<BuildingKind>[] all = [.. game.Able<EarnsPrestige>().Select(able => able.Building.Kind)];
+        Assert.Equal(10, all.Length);
+        foreach (Key<BuildingKind> building in all)
+        {
+            FameView fame = game.FameView(building)!;
+            Amount sum = fame.Parts.Aggregate(fame.Own.Gives, (sum, part) => sum + part.Gives);
+            Assert.InRange(sum - fame.Gives, Amount.Of(-1), Amount.Of(1));
+            Assert.DoesNotContain(fame.Parts, part => part.Name == fame.Own.Says);
+        }
+        Assert.Null(game.FameView(Gate));
+    }
+
+    [Fact]
+    public void TheGateShowsWhatEachOfItsTiersGives()
+    {
+        TestGame game = Company.New(Library);
+        Seq<GateTierView> gate = game.Now.GateView(Gate, game.Now.UpgradesView(Gate))!;
+        Assert.Equal((1, Amount.Of(10)), (gate.Single(tier => tier.IsNow).Tier.Tier, gate[0].Prestige));
+        Assert.NotNull(gate[1].Tier.Raise);
+        Assert.Null(game.Now.GateView(Library, game.Now.UpgradesView(Library)));
+    }
 }

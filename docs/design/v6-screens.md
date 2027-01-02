@@ -277,8 +277,8 @@ Every row of Views has its entry here, but "A unit's card", which is a piece of 
 | **A need:** Mess Hall, Tavern, Bathhouse, Laundry, Common Room, Infirmary's goods, Thrall Mess and the thralls' two | 3; thralls' 4 | `screens/building-4-tavern` | a plate a good: on, off, none left, for sale, locked; pressed: who gets it, what newcomers get | `Tick`, `SetMode`, `Newcomers`, `BuyUpgrade` |
 | **Dormitory,** with Rooms | 3 | `screens/building-7-dormitory`, `screens/building-8-dormitory-rooms`, `screens/rooms-1` to `screens/rooms-3` | as a need, the mercs' own wishes; a room a bed: merc, level, relic, Morale | as a need |
 | **Infirmary** | 3 | `screens/building-17-infirmary`, `screens/building-17-infirmary-bed` | doctors, patients: injury that heals, the next, the fee; who is hurt | `GiveJob`, `TakeOffJob` for beds |
-| **Prestige:** Museum and the other nine with workers | 6 | `screens/building-10-museum` | its Prestige as a sum; its bonus, what it counts and is worth | toggles |
-| **Gate** | 6; stands from 3 | `screens/building-15-gate` | the six gates, Prestige of each, the next one's materials | `RaiseTier` |
+| **Prestige:** Museum and the other nine with workers | 6 | `screens/building-10-museum` | its Prestige as a sum; its bonus, what it counts and is worth. *Built* (`FameSheet`, `FameView`); the small pictures of what was collected are not in | toggles |
+| **Gate** | 6; stands from 3 | `screens/building-15-gate` | the six gates, Prestige of each, the next one's materials. *Built* (`GateSheet`): this is its only tab; the tiers nobody can build yet show no number | `RaiseTier` |
 | **Control:** Torture Chamber, Pillory Hall, Watchtower | 4 | `screens/building-11-torture-chamber` | Control of the three against Defiance, each thrall's share | toggles |
 | **Warehouse** | 3 | `screens/building-5-warehouse` | what spoils, the gold lost; the bench with two relics and what may come | `PutOnCombinator`, `TakeOffCombinator`; opens Inventory |
 | **Obedience Classroom** | 4 | `screens/building-6-obedience-classroom` | captives in their order: how far, weeks, price, mark | `SetMark`, `TrainFirst`; opens captive list |
