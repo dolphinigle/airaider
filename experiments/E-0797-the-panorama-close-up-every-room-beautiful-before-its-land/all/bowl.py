@@ -22,11 +22,11 @@ def rim(c,a,z=1.):   # the painter's light edge goes. Two points off, then every
     t=c[m].mean(0); q=np.clip(np.ceil(d/z),0,13).astype(int); n=np.bincount(q.ravel(),minlength=14); g=np.ones((14,3),np.float32)
     for i in range(3): v=np.bincount(q.ravel(),c[...,i].ravel(),minlength=14)/np.maximum(n,1); g[:13,i]=np.minimum(1,t[i]/np.maximum(v[:13],.01))
     g[0]=g[1]; return c*g[q],a
-TONE={('jungle','far'):(1.12,1.0,.78,1.7,.84),('jungle','ridge'):(1.0,1.04,.80,1.1,1.02),('jungle','river'):(1.18,1.0,.85,1.0,1.02)}   # red, green, blue of the leaves, contrast, light: every layer richer than the one behind it (the designer: the layer before the mountains was "more subdued than the hills itself")
+TONE={('jungle','far'):(1.42,1.0,.58,2.1,.81,.8),('jungle','ridge'):(1.0,1.04,.80,1.1,1.02),('jungle','river'):(1.18,1.0,.85,1.0,1.02)}   # red, green, blue of the leaves, contrast, light: every layer richer than the one behind it (the designer: the layer before the mountains was "more subdued than the hills itself")
 GREEN={'bowl':np.array([1.3,1,.74],np.float32)}   # it was painted too blue; the air is the game's
 def tone(c,a,t):
     from scipy import ndimage as N
-    r,g,b,k,l=t; leaf=((c[...,1]>c[...,0]*.98)&(c[...,1]>c[...,2]*1.02)).astype(np.float32); leaf=N.gaussian_filter(leaf,2)[...,None]; w=np.maximum(N.gaussian_filter(a,30),.02); m=np.dstack([N.gaussian_filter(c[...,i]*a,30)/w for i in range(3)]); q=(m+(c-m)*k)*l*np.array([r,g,b],np.float32); return (c*(1-leaf)+q*leaf).clip(0,1)
+    r,g,b,k,l=t[:5]; leaf=((c[...,1]>c[...,0]*.98)&(c[...,1]>c[...,2]*(t[5] if len(t)>5 else 1.02))).astype(np.float32); leaf=N.gaussian_filter(leaf,2)[...,None]; w=np.maximum(N.gaussian_filter(a,30),.02); m=np.dstack([N.gaussian_filter(c[...,i]*a,30)/w for i in range(3)]); q=(m+(c-m)*k)*l*np.array([r,g,b],np.float32); return (c*(1-leaf)+q*leaf).clip(0,1)
 def load(k):
     c,a=join.split(B+k+'.png',*Image.open(B+k+'.png').size); c,a=rim(c,a)
     if (LAND,k) in TONE: c=tone(c,a,TONE[LAND,k])

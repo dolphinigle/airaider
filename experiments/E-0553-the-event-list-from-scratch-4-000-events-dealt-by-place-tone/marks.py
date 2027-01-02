@@ -5,9 +5,9 @@ def put_in():
     for f in ('four', 'one'):
         p = f'table/final/{f}.jsonl'; L = [json.loads(l) for l in open(p)]
         for e in L:
-            for k, c in enumerate(e['cards'], 1):
+            for k, c in enumerate(e['cards'] + e.get('avatar_cards', []), 1):   # the player's own character's stories are the game's tellings after the others
                 if 'new' in c:
-                    i = f"{e['id']}-{c.get('v') or k}"
+                    i = f"{e['id']}-{k if k > len(e['cards']) else c.get('v') or k}"
                     if i in D and i in have: del c['new']; off += 1
                     else: left.append(i)
         open(p, 'w').writelines(json.dumps(e, ensure_ascii=False) + '\n' for e in L)
