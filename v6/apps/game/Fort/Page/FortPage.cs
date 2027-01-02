@@ -67,6 +67,7 @@ public sealed partial class FortPage : Screen<FortPageView>
         _menu = new(kit, to => { if (to == Goes.Build) Switch(to); else goes(to); });
         _goods = new(kit, good => _playing?.ShowsGood(good));
         _tray = new(kit, _ => goes(Goes.People));
+        _goals = new(kit, goal => GoalPressed?.Invoke(goal));
         _endWeek = new(kit, Line.Of("fort-page/end-week"), () => goes(Goes.EndWeek), BoardWide);
         _allJobs = new(kit, Line.Of("fort-page/jobs/all"), () => goes(Goes.Jobs), size: ButtonSize.Small, icon: "menus-and-layers/jobs") { Visible = false };
         foreach ((string icon, Line name, Goes to) in new[]
@@ -79,7 +80,7 @@ public sealed partial class FortPage : Screen<FortPageView>
 
     public override void _Ready()
     {
-        foreach (Control part in new Control[] { _stage, _names, _jobs, _toggles, _data, _build, _music, _tray, _allJobs, _goods, _toggleGoods, _endWeek, new BoardChains(this), _menu }.Concat(_layers.Values).Concat([_tree, _bar])) AddChild(part);
+        foreach (Control part in new Control[] { _stage, _names, _jobs, _toggles, _data, _build, _music, _tray, _allJobs, _goods, _toggleGoods, _endWeek, new BoardChains(this), _goals, _menu }.Concat(_layers.Values).Concat([_tree, _bar])) AddChild(part);
         if (_hand is not null) AddChild(_hand);
         _tray.HeightChanged += Place;
         Resized += Place;
@@ -93,6 +94,7 @@ public sealed partial class FortPage : Screen<FortPageView>
         if (View.Menus != before?.Menus) _menu.Show(new(View.Menus));
         if (View.Goods != before?.Goods) Part(() => _goods.Show(View.Goods));
         if (View.Jobs != before?.Jobs) _jobs.Show(View.Jobs);
+        if (View.Goals != before?.Goals) _goals.Show(View.Goals);
         if (View.Toggles != before?.Toggles) Part(() =>
         {
             _toggles.Show(View.Toggles.Buildings);
@@ -237,6 +239,7 @@ public sealed partial class FortPage : Screen<FortPageView>
         (_names.Visible, _stage.HasPeople, _stage.IsBare) = (isPlain, isPlain, builds);
         (_goods.Visible, _toggleGoods.Visible) = (!builds && _layer != Goes.Toggles && _panel is null, _layer == Goes.Toggles && _panel is null);
         _allJobs.Visible = _layer == Goes.JobsLayer;
+        _goals.Visible = isPlain || _data.Visible;
         (_tray.Visible, _music.Visible, _menu.Lit) = (!builds, !builds, builds ? Goes.Build : null);
         PlaceMusic();
         if (builds == _build.Visible) return;
@@ -328,6 +331,7 @@ public sealed partial class FortPage : Screen<FortPageView>
         Lie(_allJobs, new(goodsLeft - _allJobs.CustomMinimumSize.X - 16, trayTop - 8, _allJobs.CustomMinimumSize.X, _allJobs.CustomMinimumSize.Y));
         Lie(_endWeek, new(goodsLeft + (GoodsBar.Wide - BoardWide) / 2, TopBar.High + BoardDown, BoardWide, _endWeek.CustomMinimumSize.Y));
         PlaceMusic();
+        PlaceGoals(goodsLeft);
         foreach ((int at, RoundButton button) in _layers.Values.Index()) button.Position = new(goodsLeft - 12 - (_layers.Count - at) * LayerStep, MenuTop);
     }
 

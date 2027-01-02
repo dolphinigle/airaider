@@ -23,6 +23,9 @@ public sealed class TitlesTests
         Dictionary<string, TitleRow> rows = JsonSerializer.Deserialize<Dictionary<string, TitleRow>>(files.Find("quest-ui/titles")!.Read(), JsonSerializerOptions.Web)!;
         HashSet<string> heard = [.. JsonSerializer.Deserialize<SoundRow[]>(File.ReadAllText(Path.Combine(TestGame.Folder, "sound", "sounds.json")), JsonSerializerOptions.Web)!.Select(row => row.Key)];
         Assert.Equal([], new[] { "combat-start", "quest-complete", "quest-failed", "plain" }.Except(rows.Keys));
+        Dictionary<string, Plate> plates = JsonSerializer.Deserialize<Dictionary<string, Plate>>(files.Find("quest-ui/plates")!.Read(), JsonSerializerOptions.Web)!;
+        Assert.Equal(rows.Keys.Order(), plates.Keys.Order());
+        Assert.Equal([], plates.Values.Where(plate => files.Find($"quest-ui/titles/{plate.Picture}") is null));
         foreach ((string name, TitleRow row) in rows)
         {
             Dictionary<string, Deal> deals = row.Deals ?? [];
@@ -34,6 +37,37 @@ public sealed class TitlesTests
             Assert.Equal([], all.Distinct().Where(picture => files.Find($"quest-ui/titles/{picture}") is null));
             Assert.Equal([], (row.Sounds ?? []).Select(cue => $"title/{cue.Sound}").Except(heard));
             Assert.True(row.Lasts is not { } lasts || row.Fades < lasts, name);
+        }
+    }
+
+    /// <summary>By width and by height; what stands under it is never larger than half of it, or unreadable.</summary>
+    [Theory]
+    [InlineData(500, 120, 10, 0)]
+    [InlineData(500, 120, 28, 30)]
+    [InlineData(440, 90, 16, 12)]
+    public void TheWordsStayOnTheirPlate(float wide, float high, int letters, int lettersUnder)
+    {
+        WordsOnPlate fits = WordsOnPlate.In(new(wide, high), size => size * letters * .6f, lettersUnder == 0 ? null : size => size * lettersUnder * .6f);
+        Assert.True(fits.Says * letters * .6f <= wide && fits.High <= high, $"{fits}");
+        Assert.True(lettersUnder == 0 ? fits.Under == 0 : fits.Under >= 15 && fits.Under * lettersUnder * .6f <= wide, $"{fits}");
+    }
+
+    /// <summary>Whoever won it is among those who celebrate, two of a kind with both their drawings; no kind of the others is there twice.</summary>
+    [Theory]
+    [InlineData("wolfkin-man", "orc-woman", "elf-man")]
+    [InlineData("wolfkin-man", "wolfkin-man", "elf-man")]
+    [InlineData("wolfkin-man", "wolfkin-man", "wolfkin-man")]
+    public void TheSquadIsAtItsOwnParty(params string[] squad)
+    {
+        LooseFiles files = new(Sets);
+        Assert.SkipUnless(files.Find("quest-ui/titles") is not null, "The pictures aren't on this PC.");
+        Deal party = JsonSerializer.Deserialize<Dictionary<string, TitleRow>>(files.Find("quest-ui/titles")!.Read(), JsonSerializerOptions.Web)!["quest-complete"].Deals!["party"];
+        for (int seed = 0; seed < 50; seed++)
+        {
+            Lot[] there = party.Drawn(squad, new(seed));
+            Assert.Equal(party.Take, there.Select(lot => lot.Picture).Distinct().Count());
+            Assert.All(squad.CountBy(kind => kind), kind => Assert.Equal(Math.Min(2, kind.Value), there.Count(lot => lot.Group == kind.Key)));
+            Assert.All(there.Where(lot => !squad.Contains(lot.Group)).CountBy(lot => lot.Group ?? ""), kind => Assert.Equal(1, kind.Value));
         }
     }
 

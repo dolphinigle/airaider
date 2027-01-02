@@ -8,7 +8,7 @@ namespace Misfits.Game.Battle;
 /// </summary>
 internal sealed partial class CritLines : Node2D
 {
-    private const int Spikes = 42;
+    private const int Spikes = 42, EachOfFew = 3;
     private const float Far = 2040, Flat = .86f;
     private static readonly Color Ink = new("#120c0e"), Paper = new("#fffaf2");
     private float _in;
@@ -16,6 +16,9 @@ internal sealed partial class CritLines : Node2D
     public Color Colour { get; set; }
     /// <summary>Everything else loses a little of its colour. Not where it has other colours already: in a killing blow.</summary>
     public bool Dims { private get; set; } = true;
+
+    /// <summary>Only some, thinner and farther out: for a blow that is great without being critical.</summary>
+    public bool IsFew { private get; set; }
 
     /// <summary>0: outside the screen, 1: close round the blow.</summary>
     public float In
@@ -30,11 +33,12 @@ internal sealed partial class CritLines : Node2D
 
     public override void _Draw()
     {
-        if (Dims) DrawCircle(Vector2.Zero, Far, new Color(.28f, .26f, .32f, .3f * _in));
+        if (Dims && !IsFew) DrawCircle(Vector2.Zero, Far, new Color(.28f, .26f, .32f, .3f * _in));
         for (int spike = 0; spike < Spikes; spike++)
         {
+            if (IsFew && spike % EachOfFew != 0) continue;
             float angle = (spike + .75f * Thrown(spike + 61)) / Spikes * MathF.Tau;
-            float near = (324 + Thrown(spike + 71) * 228) * (1 + .25f * MathF.Abs(MathF.Cos(angle))), at = Mathf.Lerp(1800, near, _in), half = (.055f + Thrown(spike + 81) * .065f) / 2;
+            float near = (324 + Thrown(spike + 71) * 228) * (1 + .25f * MathF.Abs(MathF.Cos(angle))), at = Mathf.Lerp(1800, near, _in), half = (.055f + Thrown(spike + 81) * .065f) / 2 * (IsFew ? .6f : 1);
             Spike(angle + half * 1.5f, at + 108, half * .84f, Paper);
             Spike(angle, at, half, spike % 5 is 1 or 4 ? Colour : Ink);
         }

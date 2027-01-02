@@ -34,7 +34,7 @@
     ] },
     { "set": "quest-ui", "group": "icons", "from": [
       { "folder": "assets/quest-ui", "files": "(.+)\\.webp", "key": "quest-ui/$1" },
-      { "folder": "assets/quest-ui", "files": "(pieces|titles|places)\\.json", "key": "quest-ui/$1" }
+      { "folder": "assets/quest-ui", "files": "(pieces|titles|plates|places)\\.json", "key": "quest-ui/$1" }
     ] },
     { "set": "banners", "group": "paper", "from": [
       { "folder": "assets/banners", "files": "(.+)\\.webp", "key": "banners/$1" }
@@ -117,7 +117,7 @@
       { "folder": "repo/docs/img/concept-art/merc/strips", "files": "([^/]+)\\.webp", "key": "carvings/units/$1" }
     ] },
     { "set": "goals", "group": "paper", "from": [
-      { "folder": "repo/docs/img/concept-art/goals", "files": "(.+)\\.webp", "key": "goals/$1" }
+      { "folder": "repo/docs/img/concept-art/goals", "files": "(?:[a-z]\\d+|points)-(.+)\\.webp", "key": "goals/$1" }
     ] },
     { "set": "prestige", "group": "paper", "from": [
       { "folder": "assets/prestige", "files": "((?:papers/)?[a-z-]+)\\.webp", "key": "prestige/$1" }

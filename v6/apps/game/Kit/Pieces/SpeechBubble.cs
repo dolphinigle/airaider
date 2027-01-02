@@ -50,6 +50,11 @@ public sealed partial class SpeechBubble : Control
     }
 
     public string Says => _says;
+    /// <summary>Where its tail ends, on the page.</summary>
+    public Vector2 Tip => Position + _tip;
+
+    /// <summary>So wide its words may be, that it has room there.</summary>
+    public static float WidestIn(Rect2 room, BubbleSize size) => Math.Min(Of(size).Widest, room.Size.X - 2 * Of(size).Edge.X);
 
     /// <summary>So much it takes beside its words, with a tail at its side.</summary>
     public static float Around(BubbleSize size) => 2 * Of(size).Edge.X + Of(size).TailHigh;
@@ -91,7 +96,9 @@ public sealed partial class SpeechBubble : Control
         Position = new Vector2(left, Math.Max(within.Position.Y, mouth.Y - Size.Y - _looks.TailHigh)).Round();
         float side = _looks.Edge.X + _looks.TailWide / 2;
         float at = Math.Clamp(mouth.X - left, side, Math.Max(side, Size.X - side));
-        (_root, _tip) = (new(at, Size.Y - _looks.Line), new(at, Size.Y + _looks.TailHigh - 4));
+        // At the end of its room the tail leans towards whoever speaks.
+        float leans = Math.Clamp(mouth.X - left - at, -_looks.TailWide * 2, _looks.TailWide * 2);
+        (_root, _tip) = (new(at, Size.Y - _looks.Line), new(at + leans, Size.Y + _looks.TailHigh - 4));
         PivotOffset = _tip;
     }
 

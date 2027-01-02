@@ -59,7 +59,7 @@ public sealed record TeacherView(PersonView Who, int Level, int? UpTo, int? Week
 
 /// <summary>Where a lesson is to lead, and how far it could.</summary>
 /// <param name="Carried">The level their Morale or Terror lets them use. None: every level.</param>
-public sealed record GoalView(Named<Skill> Skill, int Own, int Goal, int Most, int? Carried)
+public sealed record LessonGoalView(Named<Skill> Skill, int Own, int Goal, int Most, int? Carried)
 {
     public bool CanBeLess => Goal > Own + 1;
     public bool CanBeMore => Goal < Most;
@@ -82,7 +82,7 @@ public sealed record InsteadOf(LessonView Lesson, Command Does);
 public sealed record LessonCardView(PersonView Pupil, LessonWish For, Named<Skill> With, Seq<TeacherView> Teachers, TeacherView? Teacher, int? Weeks, Seq<LeftWork> LeftWork, Command? Start, Seq<InsteadOf> Instead, Line? WhyNot)
 {
     /// <summary>None: a captive has none.</summary>
-    public GoalView? Goal { get; init; }
+    public LessonGoalView? Goal { get; init; }
     /// <summary>Only of a captive.</summary>
     public RecoveryView? Recovery { get; init; }
     /// <summary>It is this one, which runs already. What is changed of it holds at once.</summary>

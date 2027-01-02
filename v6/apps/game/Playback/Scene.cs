@@ -33,7 +33,7 @@ internal abstract partial class Scene : Control
     private const float Speed = 1450, StepLong = 130, Broad = 260;
     // So much of a walk they take to be as fast as they go, and to stop.
     private const float Starts = .18f, Brakes = .35f;
-    private const float OverTheBars = 70, Edge = 24, StepVolume = .5f;
+    private const float OverTheBars = 70, LeastRoom = 420, Edge = 24, StepVolume = .5f;
     // Between the route and the strip with the squad; where there is neither, all of the page.
     private static readonly Rect2 OnTheWay = new(Edge, 150, BattleStage.Wide - 2 * Edge, BattleStage.Floor - 150);
     protected static readonly Rect2 Page = new(Edge, 96, BattleStage.Wide - 2 * Edge, BattleStage.High - 96 - Edge);
@@ -42,6 +42,7 @@ internal abstract partial class Scene : Control
     private readonly string? _step;
     // Where each of them stands when they have stopped, and when that is.
     private readonly Dictionary<Actor, (float X, double When)> _stops = [];
+    private (SpeechBubble Bubble, Actor Who)? _speaks;
     private double _spoken = -1, _written, _last, _stays;
     private bool _isLeaving;
 
@@ -196,15 +197,18 @@ internal abstract partial class Scene : Control
     protected void Say(Actor who, SpokenLine words, string? voice, string? pose, Afterwards then = Afterwards.Nothing, (string Name, Color Cloth)? ribbon = null)
     {
         SpeechBubble? bubble = null;
+        // Where they will stand as they say it. Asked while it is played, it would be where they stop last of all: beyond the edge.
+        float stands = StopOf(who);
         double stays = SpeechBubble.Stays(words.Says), until = At + stays;
         // Whoever still walks takes the face that goes with it as they stop.
         double stops = StopsAt(who);
         if (pose is not null) Time.At(Math.Min(Math.Max(At, stops), until), () => who.Take(pose));
         Time.At(At, () =>
         {
-            bubble = new(words.Says, Bubbles);
+            bubble = new(words.Says, Bubbles, SpeechBubble.WidestIn(FreeRoomFor(who), Bubbles));
             Front.AddChild(bubble);
-            Stand(StopOf(who) - who.Position.X);
+            Stand(stands - who.Position.X);
+            _speaks = (bubble, who);
             who.IsSpeaking = true;
             if (ribbon is var (name, cloth)) bubble.AddChild(new NameRibbon(name, cloth, bubble.Size.X));
             if (words.Expression is { } how) Tools.Heard?.Say(voice, how.Name, cutsIn: true);
@@ -219,6 +223,7 @@ internal abstract partial class Scene : Control
         Time.Step(At, until);
         Time.At(until, () =>
         {
+            if (_speaks?.Bubble == bubble) _speaks = null;
             if (then != Afterwards.ItRemains) bubble!.QueueFree();
             if (pose is not null && then == Afterwards.Nothing && !_isLeaving) who.Take("idle");
         });
@@ -226,8 +231,22 @@ internal abstract partial class Scene : Control
         _spoken = At = until + AfterALine;
 
         // Over where they will stand, or where they are as they leave.
-        void Stand(float ahead) => bubble!.Stand(Stage.OnPage(who.Above + new Vector2(ahead, 0)) - new Vector2(0, HasBars ? OverTheBars : 0), RoomFor(who));
+        void Stand(float ahead) => bubble!.Stand(Stage.OnPage(who.Above + new Vector2(ahead, 0)) - new Vector2(0, HasBars ? OverTheBars : 0), FreeRoomFor(who));
     }
+
+    /// <summary>What one of the squad says never lies over an enemy: it would look as if that one said it.</summary>
+    private Rect2 FreeRoomFor(Actor who)
+    {
+        Rect2 room = RoomFor(who);
+        if (Stage.FoesFrom is not { } foes || who.Home.X > foes) return room;
+        float end = Math.Min(room.End.X, Stage.OnPage(new(foes, 0)).X);
+        return new(room.Position, new(Math.Max(LeastRoom, end - room.Position.X), room.Size.Y));
+    }
+
+    /// <summary>For the trial: how far the tail of what is said now ends beside whoever says it, and whether it lies over an enemy. None while nobody speaks who stands.</summary>
+    internal (float Beside, bool IsOverAFoe)? Saying => _speaks is not var (bubble, who) || !IsInstanceValid(bubble) || who.Pose == "walk"
+        ? null
+        : (Math.Abs(bubble.Tip.X - Stage.OnPage(who.Above).X), who.Home.X < Stage.FoesFrom && bubble.Position.X + bubble.Size.X > Stage.OnPage(new(Stage.FoesFrom ?? 0, 0)).X + 1);
 
     /// <summary>How large what they say is written here.</summary>
     protected virtual BubbleSize Bubbles => BubbleSize.Large;
@@ -260,7 +279,8 @@ internal abstract partial class Scene : Control
     protected void Cheer(IEnumerable<int> whom)
     {
         const double Long = 3.6;
-        Title.Play(Tools, Time, Front, At, "quest-complete", Tools.Kit.Book.Say(Line.Of("playback/won")), stays: Long);
+        // Those who did it are among those who celebrate (D-1103, film 4): "people/wolfkin-man/melee-2".
+        Title.Play(Tools, Time, Front, At, "quest-complete", Tools.Kit.Book.Say(Line.Of("playback/won")), stays: Long, among: [.. Tools.Squad.Select(sheet => sheet.Split('/')[1])]);
         Time.At(At, () =>
         {
             Front.AddChild(new Snips());

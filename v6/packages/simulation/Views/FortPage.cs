@@ -16,7 +16,11 @@ using Misfits.Work;
 namespace Misfits.Views;
 
 /// <summary>Everything the fort's page shows (Views.md, "The fort"). Whoever is on its cards is the Roster.</summary>
-public sealed record FortPageView(FortView Fort, TopBarView Bar, Seq<MenuView> Menus, GoodsBarView Goods, Seq<PersonView> People, Seq<BuildingPlateView> Jobs, BuildView Build, TogglesView Toggles, Seq<RoomDataView> Data);
+public sealed record FortPageView(FortView Fort, TopBarView Bar, Seq<MenuView> Menus, GoodsBarView Goods, Seq<PersonView> People, Seq<BuildingPlateView> Jobs, BuildView Build, TogglesView Toggles, Seq<RoomDataView> Data)
+{
+    /// <summary>The goals the player follows.</summary>
+    public Seq<GoalView> Goals { get; init; } = [];
+}
 
 /// <summary>It has only what the company has: what is null isn't on the bar.</summary>
 /// <param name="RaidIn">So many weeks must end until raiders, or collectors, strike. None: none are on their way.</param>
@@ -105,7 +109,10 @@ public static class FortPageShown
         .Where(maker => maker.Item2.Count > 0).ToSeq());
 
     /// <param name="coming">What the week will bring. It takes long, so it is asked beside the game (GameSession.Ask); until it is there nothing changes.</param>
-    public static FortPageView FortPageView(this Reading reading, Forecast? coming) => new(reading.FortView(), Bar(reading, coming), reading.Get(Menus), Goods(reading, coming), reading.Roster(), reading.JobPlates(coming), reading.BuildView(), reading.TogglesView(coming), reading.RoomData(coming));
+    public static FortPageView FortPageView(this Reading reading, Forecast? coming) => new(reading.FortView(), Bar(reading, coming), reading.Get(Menus), Goods(reading, coming), reading.Roster(), reading.JobPlates(coming), reading.BuildView(), reading.TogglesView(coming), reading.RoomData(coming))
+    {
+        Goals = reading.GoalsView().Followed,
+    };
 
     /// <summary>Locked until the building stands.</summary>
     private static MenuView With(Reading reading, Goes to, Key<BuildingKind> building) =>

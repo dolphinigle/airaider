@@ -8,7 +8,20 @@ internal sealed record Sheet(Sheet.Blow? Attack, Dictionary<string, float[]>? Sh
 {
     /// <param name="Way">"swing", "shoot" ...: how it is done.</param>
     /// <param name="Sheds">What comes off it all the while: "embers".</param>
-    internal sealed record Blow(string Way, Flies? Flies, string? Sheds);
+    internal sealed record Blow(string Way, Flies? Flies, string? Sheds)
+    {
+        private static readonly HashSet<string> Made = ["arrow", "bolt", "bullet", "spear", "knife", "axe", "star", "stone", "thing"], OnlyFromAWeapon = ["arrow", "bolt", "bullet", "thing"];
+
+        /// <summary>
+        /// The sheet says what it looks like: "arrow" is an arrow where somebody shoots one, but thrown or cast with magic it is magic in that shape: ice
+        /// flies as shards, and the rest as a ball of its element where nobody throws such a thing by hand (D-1103 point 4455).
+        /// </summary>
+        public Blow With(Element element)
+        {
+            if (Flies is not { } flies || Way == "shoot" || element.Name == "physical" || !Made.Contains(flies.What)) return this;
+            return element.Name == "frost" ? this with { Flies = flies with { What = "shards" } } : OnlyFromAWeapon.Contains(flies.What) ? this with { Flies = flies with { What = "ball" } } : this;
+        }
+    }
     internal sealed record Flies(string What, int? Count, string? Path, string? Colour);
     internal sealed record Drawn(float[] Size, float Low, Dictionary<string, float[]> Points, Thing[]? Items, Leaving[]? Leaves, Contact? Contact);
     /// <summary>Where a shot leaves, and which one.</summary>

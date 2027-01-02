@@ -13,6 +13,8 @@ namespace Misfits.Game.Playback;
 internal sealed partial class LootCard : Control
 {
     public static readonly Vector2 Large = new(250, 318), Small = new(150, 190);
+    /// <summary>From the largest to the smallest.</summary>
+    public static readonly Vector2[] Sizes = [Large, new(200, 254), Small];
     private const float Rim = 5;
     private readonly StyleBoxFlat _paper;
 

@@ -30,7 +30,7 @@ internal sealed partial class StageTrial : Control
             AddChild(stage);
             if (!isCurio) continue;
             CurioPicture curio = new(kit, parts[0], room, CurioIs.Thing, isPrize: false, sharpness: Share);
-            stage.AddBehind(curio);
+            stage.AddAmong(curio);
             Actor by = stage[new(Fight.Side.Squad, 0)];
             by.Position = by.Position with { X = curio.Left + 16 - by.Wide - by.Leftmost };
         }

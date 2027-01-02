@@ -32,6 +32,7 @@ internal sealed partial class CurioPicture : Node2D
     private readonly Ground _ground;
     private readonly Marks.Curio? _marks;
     private readonly EffectPlayer _moves = new();
+    private readonly CutOut _cutBefore = new(), _cutAfter = new();
     private float _done;
 
     /// <param name="room">"q030-r10".</param>
@@ -56,7 +57,7 @@ internal sealed partial class CurioPicture : Node2D
             under.ShowBehindParent = true;
             AddChild(under);
         }
-        AddChild(_moves);
+        foreach (Node part in new Node[] { _cutBefore, _cutAfter, _moves }) AddChild(part);
         Moves(_before, _marks?.Before);
         foreach (Picture one in new[] { _before, _after })
         {
@@ -131,13 +132,36 @@ internal sealed partial class CurioPicture : Node2D
         // It lies on the ground where it stands.
         Vector2 ground = _size * new Vector2(_ground.W, _ground.H) * 1.25f;
         if (!LiesAcross) DrawTextureRect(Shade, new(OnIt(_ground.X, _ground.Y) - ground / 2, ground), false);
-        Print(_before, 1 - _done);
-        Print(_after, _done);
+        _cutBefore.Shows(_before, LiesOf(_before), 1 - _done);
+        _cutAfter.Shows(_after, LiesOf(_after), _done);
+    }
 
-        void Print(Picture one, float clear)
+    /// <summary>One of its two pictures, with a dark line round it like the people's.</summary>
+    private sealed partial class CutOut : Node2D
+    {
+        private static readonly Shader Lined = GD.Load<Shader>("res://Playback/cutout.gdshader");
+        // On the stage.
+        private const float Line = 3.6f;
+        private readonly ShaderMaterial _look = new() { Shader = Lined };
+        private Texture2D? _open;
+        private Rect2 _lies;
+        private float _clear;
+
+        public CutOut() => Material = _look;
+
+        public void Shows(Picture one, Rect2 lies, float clear)
         {
-            if (clear <= 0 || one.Texture is not { } open) return;
-            DrawTextureRect(open, LiesOf(one), false, new(1, 1, 1, clear));
+            (_open, _lies, _clear) = (one.Texture, lies, clear);
+            _look.SetShaderParameter("reach", new Vector2(Line, Line) / lies.Size);
+            QueueRedraw();
+        }
+
+        public override void _Draw()
+        {
+            if (_clear <= 0 || _open is not { } open) return;
+            // A little more than the picture, for a line where it was cut off at its very edge.
+            Vector2 size = open.GetSize(), more = size * new Vector2(Line, Line) / _lies.Size;
+            DrawTextureRectRegion(open, _lies.Grow(Line), new(-more, size + 2 * more), new(1, 1, 1, _clear), clipUV: false);
         }
     }
 

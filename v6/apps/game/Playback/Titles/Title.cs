@@ -10,7 +10,7 @@ namespace Misfits.Game.Playback.Titles;
 internal sealed record Under(string Icon, string Says);
 
 /// <summary>
-/// Plays any title from its row. Nothing behind it gets darker and nothing waits for it; the strip and its words stand still while the figures move, and all of
+/// Plays any title from its row. Nothing behind it gets darker and nothing waits for it; the plate and its words stand still while the figures move, and all of
 /// it fades as one sheet (D-1103 points 4337, 4342).
 /// </summary>
 internal sealed partial class Title : CanvasGroup
@@ -19,22 +19,25 @@ internal sealed partial class Title : CanvasGroup
     private readonly TitleRow _row;
     private readonly Sheet _sheet;
 
-    private Title(KitTools kit, string name, string says, IReadOnlyList<Under> under)
+    private Title(KitTools kit, string name, string says, IReadOnlyList<Under> under, IReadOnlyList<string> among)
     {
         Dictionary<string, TitleRow> rows = kit.Tables.Read<Dictionary<string, TitleRow>>("quest-ui/titles");
-        // One drawn for that country, or for any; nobody has drawn it yet: the strip with its words alone.
-        _row = rows.GetValueOrDefault(name) ?? rows.GetValueOrDefault(name.Split('/')[0]) ?? rows["plain"];
+        // One drawn for that country, or for any; nobody has drawn it yet: a plate with its words alone.
+        string key = new[] { name, name.Split('/')[0], "plain" }.First(rows.ContainsKey);
+        _row = rows[key];
+        Plate plate = kit.Tables.Read<Dictionary<string, Plate>>("quest-ui/plates")[key];
         (Visible, FitMargin, ClearMargin) = (false, 40, 40);
-        AddChild(_sheet = new(kit, _row, says, under));
+        AddChild(_sheet = new(kit, _row, plate, says, under, among));
     }
 
 
     /// <summary>Lays it down on the clock, over the stage and under what is read.</summary>
     /// <param name="stays">How long it stands at least, if it doesn't end by itself: then it is there until its scene is over.</param>
+    /// <param name="among">Who is among those it deals: "wolfkin-man".</param>
     /// <returns>When it has been seen: as it begins to fade, the next thing may begin.</returns>
-    public static double Play(PlayTools tools, Timeline time, Control front, double at, string name, string says, IReadOnlyList<Under>? under = null, double stays = 4.5)
+    public static double Play(PlayTools tools, Timeline time, Control front, double at, string name, string says, IReadOnlyList<Under>? under = null, double stays = 4.5, IReadOnlyList<string>? among = null)
     {
-        Title one = new(tools.Kit, name, says, under ?? []);
+        Title one = new(tools.Kit, name, says, under ?? [], among ?? []);
         TitleRow row = one._row;
         // It is there from the beginning, so that its pictures are open when it comes.
         front.AddChild(one);
@@ -67,21 +70,22 @@ internal sealed partial class Title : CanvasGroup
     /// <summary>All of it, drawn anew for each moment.</summary>
     private sealed partial class Sheet : Node2D
     {
-        private const float Letters = 62, LettersOverMore = 56, Small = 25, SignWide = 34, Beside = 34, Opens = .19f, Room = .8f;
-        private static readonly Color Ink = new("#2a1710"), Shadow = new(.08f, .04f, .02f, .36f);
+        private const float Opens = .19f;
+        private static readonly Color Shadow = new(.08f, .04f, .02f, .36f);
         private static readonly Vector2 Falls = new(6, 8);
         private readonly KitTools _kit;
         private readonly TitleRow _row;
+        private readonly Plate _plate;
         private readonly string _says;
         private readonly IReadOnlyList<Under> _under;
         private readonly Dictionary<string, Picture> _pictures = [];
         private readonly Dictionary<string, Lot[]> _dealt;
 
-        public Sheet(KitTools kit, TitleRow row, string says, IReadOnlyList<Under> under)
+        public Sheet(KitTools kit, TitleRow row, Plate plate, string says, IReadOnlyList<Under> under, IReadOnlyList<string> among)
         {
-            (_kit, _row, _says, _under, TextureFilter) = (kit, row, says, under, TextureFilterEnum.LinearWithMipmaps);
-            _dealt = (row.Deals ?? []).ToDictionary(deal => deal.Key, deal => Drawn(deal.Value));
-            string[] all = [.. row.Pieces.Select(piece => NameOf(piece.Picture)), .. row.Pieces.Select(piece => piece.Or).OfType<string>(), .. (row.Throws ?? []).SelectMany(PicturesOf), "w-strip"];
+            (_kit, _row, _plate, _says, _under, TextureFilter) = (kit, row, plate, says, under, TextureFilterEnum.LinearWithMipmaps);
+            _dealt = (row.Deals ?? []).ToDictionary(deal => deal.Key, deal => deal.Value.Drawn(among, Random.Shared));
+            string[] all = [.. row.Pieces.Select(piece => NameOf(piece.Picture)), .. row.Pieces.Select(piece => piece.Or).OfType<string>(), .. (row.Throws ?? []).SelectMany(PicturesOf), _plate.Picture];
             foreach (string name in all.Distinct()) Hold($"quest-ui/titles/{name}");
             foreach (Under one in under) Hold($"icons/{one.Icon}");
         }
@@ -94,14 +98,6 @@ internal sealed partial class Title : CanvasGroup
         }
 
         private void Hold(string key) => (_pictures[key] = _kit.Pictures.Show(key, Large)).Changed += QueueRedraw;
-
-        /// <summary>By lot, no two of one group. Dice for what is only seen, never the rules'.</summary>
-        private static Lot[] Drawn(Deal deal)
-        {
-            Lot[] mixed = [.. deal.Of];
-            Random.Shared.Shuffle(mixed);
-            return [.. mixed.DistinctBy(lot => lot.Group ?? lot.Picture).Take(deal.Take)];
-        }
 
         private Lot? LotOf(string name) => name.Split(':') is [var deal, var number] ? _dealt[deal][int.Parse(number, System.Globalization.CultureInfo.InvariantCulture)] : null;
         private string NameOf(string name) => LotOf(name)?.Picture ?? name;
@@ -191,37 +187,36 @@ internal sealed partial class Title : CanvasGroup
             DrawSetTransform(Vector2.Zero);
         }
 
+        /// <summary>On the title's own plate: as large as fits in its calm part, by width and by height, and the whole block in the middle of that.</summary>
         private void Words()
         {
-            Strip strip = _row.Strip;
-            float open = Curves.Springs(Math.Clamp((Now - strip.At) / Opens, 0, 1)), usual = 820 / strip.Wide;
-            if (Now <= strip.At || open < .01f || _pictures["quest-ui/titles/w-strip"] is not { Texture: { } paper } picture) return;
-            Vector2 whole = picture.Size, size = new(strip.Wide, whole.Y * strip.Wide / whole.X * usual * (_under.Count > 0 ? 1.13f : 1));
-            DrawSetTransform(new Vector2(800, strip.Y + (strip.Dips is { } dips ? Moved(dips, Now) : 0)) * Large, 0, new Vector2(open, 1) * Large);
-            DrawTextureRect(paper, new(-size / 2 + Falls, size), false, new(0, 0, 0, Shadow.A));
-            DrawTextureRect(paper, new(-size / 2, size), false);
+            const float CalmWide = .96f, CalmHigh = .94f, Lowest = 388, Beneath = 1.05f;
+            float open = Curves.Springs(Math.Clamp((Now - _row.Strip.At) / Opens, 0, 1));
+            if (Now <= _row.Strip.At || open < .01f || _pictures[$"quest-ui/titles/{_plate.Picture}"] is not { Texture: { } painted } picture) return;
+            Vector2 size = new(_plate.Wide, picture.Size.Y * _plate.Wide / picture.Size.X);
+            Calm calm = _plate.Calm;
+            float middle = Math.Min(_row.Strip.Y, Lowest - size.Y / 2) + (_row.Strip.Dips is { } dips ? Moved(dips, Now) : 0);
+            DrawSetTransform(new Vector2(800, middle) * Large, 0, new Vector2(open, 1) * Large);
+            DrawTextureRect(painted, new(-size / 2 + Falls, size), false, new(0, 0, 0, Shadow.A));
+            DrawTextureRect(painted, new(-size / 2, size), false);
             Font heavy = Type.Of(Weight.Heavy), bold = Type.Of(Weight.Bold);
-            float room = strip.Wide * Room;
-            int tall = Fitting(heavy, _says, (int)(_under.Count > 0 ? LettersOverMore : Letters), room);
-            DrawString(heavy, new(-room / 2, (_under.Count > 0 ? -17 : 3) + tall * .35f), _says, HorizontalAlignment.Center, room, tall, Ink);
+            WordsOnPlate fits = WordsOnPlate.In(new(size.X * calm.Wide * CalmWide, (calm.Low - calm.Top) * size.Y * CalmHigh), WideOf, _under.Count > 0 ? UnderWide : null);
+            float line = ((calm.Top + calm.Low) / 2 - .5f) * size.Y - fits.High / 2 + fits.Says * WordsOnPlate.Capital;
+            DrawString(heavy, new(-WideOf(fits.Says) / 2, line), _says, fontSize: fits.Says, modulate: new(_plate.Ink));
             if (_under.Count == 0) return;
-            float all = _under.Sum(WideOf) + Beside * (_under.Count - 1), fits = Math.Min(1, room / all), left = -all / 2;
-            DrawSetTransform(new Vector2(800, strip.Y + 31) * Large, 0, new Vector2(open, 1) * Large * fits);
+            float small = fits.Under, left = -UnderWide(fits.Under) / 2, side = small * WordsOnPlate.Sign;
+            line += fits.Says * WordsOnPlate.Hangs + small * Beneath;
             foreach (Under one in _under)
             {
-                if (_pictures[$"icons/{one.Icon}"].Texture is { } sign) DrawTextureRect(sign, new(left, -SignWide / 2, SignWide, SignWide), false);
-                DrawString(bold, new(left + SignWide + 8, Small * .35f), one.Says, fontSize: (int)Small, modulate: Ink);
-                left += WideOf(one) + Beside;
+                if (_pictures[$"icons/{one.Icon}"].Texture is { } sign) DrawTextureRect(sign, new(left, line - small * .36f - side / 2, side, side), false);
+                DrawString(bold, new(left + small * WordsOnPlate.ToWords, line), one.Says, fontSize: fits.Under, modulate: new(_plate.Ink));
+                left += OneWide(one, fits.Under) + side;
             }
             DrawSetTransform(Vector2.Zero);
 
-            float WideOf(Under one) => SignWide + 8 + bold.GetStringSize(one.Says, fontSize: (int)Small).X;
-        }
-
-        private static int Fitting(Font font, string text, int size, float room)
-        {
-            while (size > 20 && font.GetStringSize(text, fontSize: size).X > room) size--;
-            return size;
+            float WideOf(int letters) => heavy.GetStringSize(_says, fontSize: letters).X;
+            float OneWide(Under one, int letters) => letters * WordsOnPlate.ToWords + bold.GetStringSize(one.Says, fontSize: letters).X;
+            float UnderWide(int letters) => _under.Sum(one => OneWide(one, letters)) + letters * WordsOnPlate.Sign * (_under.Count - 1);
         }
     }
 }

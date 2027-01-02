@@ -15,6 +15,7 @@ internal sealed partial class HomeScene : GateScene
     private const double Counting = .9, CardTakes = .3, EachCard = .07, LootAfter = .35, Celebrates = 1.2;
     private const int Ticks = 4;
     private readonly WordButton _goesOn;
+    private Vector2 _prizes;
 
     /// <param name="skillName">What a skill is called.</param>
     /// <param name="over">The player has seen it all.</param>
@@ -48,7 +49,7 @@ internal sealed partial class HomeScene : GateScene
     }
 
     protected override BubbleSize Bubbles => BubbleSize.Small;
-    protected override Rect2 RoomFor(Actor who) => HomeLayout.Said(LearnedCard.Whole);
+    protected override Rect2 RoomFor(Actor who) => HomeLayout.Said(LearnedCard.Whole, _prizes.Y);
 
     /// <summary>In the squad's order from left to right, over the whole width.</summary>
     private static IEnumerable<float> EvenlyApart(int squad) => Enumerable.Range(0, squad).Select(place => squad == 1 ? .5f : Mathf.Lerp(FarLeft, FarRight, (float)place / (squad - 1)));
@@ -94,9 +95,10 @@ internal sealed partial class HomeScene : GateScene
         LootView[] all = [.. home.Gold > Amount.Zero ? [new LootView(LootKind.Gold, "gold", Line.Of("playback/gold"), home.Gold, null, null)] : Array.Empty<LootView>(), .. home.Loot];
         if (all.Length == 0) return At;
         double begins = At + LootAfter;
+        _prizes = HomeLayout.PrizeSize(all.Length, _goesOn.Size.X);
         foreach ((int number, LootView loot) in all.Index())
         {
-            LootCard card = new(Tools.Kit, loot, LootCard.Small) { Position = HomeLayout.Prize(number, all.Length, LootCard.Small, _goesOn.Size.X).Position, In = 0 };
+            LootCard card = new(Tools.Kit, loot, _prizes) { Position = HomeLayout.Prize(number, all.Length, _prizes, _goesOn.Size.X).Position, In = 0 };
             Front.AddChild(card);
             Time.Over(begins + number * EachCard, CardTakes, share => card.In = share);
         }

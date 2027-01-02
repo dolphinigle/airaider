@@ -43,10 +43,11 @@ public static class Choosing
     public static Flavor SaidOfYou(this Reading reading) => reading.Suiting(reading.You(), reading.MustDraft().Says);
 
     /// <summary>All the points the player has, from what they have done in any game.</summary>
-    public static int Budget(this Reading reading)
+    public static int Budget(this Reading reading) => reading.Budget(reading.MustDraft().Before);
+
+    public static int Budget(this Reading reading, PlayedBefore before)
     {
         SelfPrices prices = reading.The<SelfPrices>();
-        PlayedBefore before = reading.MustDraft().Before;
         return prices.Budget + prices.ForAGoal * before.Goals.Count(goal => reading.Def(goal.Goal).Steps.All(step => goal.Done.Contains(step.Name))) + prices.ForAnEpithet * before.Epithets;
     }
 

@@ -27,7 +27,7 @@ internal sealed partial class CheckScene : StopScene
     public CheckScene(PlayTools tools, CheckStop stop, Line skill) : base(tools, stop, [])
     {
         (_stop, _by, _pieces, _heard) = (stop, tools.PlaceOf(stop.By), new(tools.Kit.Pictures, tools.Sharpness), tools.Heard is { } heard ? new(heard, stop) : null);
-        if (stop.Curio is { } picture) Stage.AddBehind(_curio = new(tools.Kit, picture, stop.Where.Picture, stop.About!.Is, stop.Prize is not null, tools.Sharpness));
+        if (stop.Curio is { } picture) Stage.AddAmong(_curio = new(tools.Kit, picture, stop.Where.Picture, stop.About!.Is, stop.Prize is not null, tools.Sharpness));
         if (stop.About?.Sounds.Waits is { } waits) Time.At(0, () => _waits = tools.Heard?.Run(waits, Hearing.Beside));
         LootTile? prize = stop.Prize is { } loot ? new(tools.Kit, loot) { Stands = PrizeStands.Won } : null;
         HazardTile? danger = stop.Hazard is { } hazard ? new(tools.Kit, hazard) : null;

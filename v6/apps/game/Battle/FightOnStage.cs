@@ -44,7 +44,9 @@ internal sealed class FightOnStage
         stage.AddChild(_numbers = new(kit, stage));
         _director.Shows += _numbers.Take;
         if (moments is not null) _director.Shows += moments.Take;
-        if (sounds is not null) _director.Shows += sounds.Take;
+        if (sounds is null) return;
+        if (moments is not null) sounds.Winning = Moments.WinningBlowOf(record);
+        _director.Shows += sounds.Take;
     }
 
     /// <summary>At the moment it is seen, when it has been counted in <see cref="Vitals"/>.</summary>

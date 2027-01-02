@@ -12,6 +12,7 @@ using Misfits.Game.Fort.Page.Stall;
 using Misfits.Game.Fortune;
 using Misfits.Game.Fortune.Reveal;
 using Misfits.Game.Fortune.Stays;
+using Misfits.Game.Goals;
 using Misfits.Game.Kit.Layers;
 using Misfits.Game.Paper;
 using Misfits.Game.Paper.Calendar;
@@ -83,6 +84,7 @@ internal sealed partial class OpenGame
             case Goes.EndWeek: OpenPage(() => new EndWeekPage(_kit, new(_playing, Go, Meet), quest => _game!.Ask(Chances.OfCard, quest).Last, EndTheWeek, _open.CloseTop)); break;
             case Goes.Market when Beneath<MarketPage>() is not null: _open.CloseTop(); break;
             case Goes.Market: OpenPage(() => new MarketPage(_kit, _playing, game.Desk.Get(MarketLeavesOut, Array.Empty<int>()).ToSeq(), tiers => game.Desk.Set(MarketLeavesOut, tiers.ToArray()), () => Inside(new("market")), Go, _open.CloseTop)); break;
+            case Goes.Goals: OpenPage(() => new GoalsPage(_kit, _playing, PointsForYourself, Lead, OpenGoal, Go, _open.CloseTop)); break;
             case Goes.Embassy: Inside(new("embassy")); break;
             case Goes.Prestige: OpenPage(() => new PrestigeMenu(_kit, _playing, _paintings, Inside, Go, _open.CloseTop)); break;
             case Goes.Fortune: OpenPage(() => new FortunePage(_kit, _playing, Uncover, WhoStays, Go, _open.CloseTop)); break;
@@ -97,6 +99,7 @@ internal sealed partial class OpenGame
     {
         if (_game is not { } game) return;
         Result done = game.Do(new OpenFinds(finds));
+        Note(done.Facts);
         if (done.Refused is { } no)
         {
             _toasts.Say(_kit, no.Why, Tone.Bad);

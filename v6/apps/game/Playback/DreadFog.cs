@@ -12,7 +12,6 @@ internal static class DreadFog
 
     public static void Over(BattleStage stage)
     {
-        // The last one added lies farthest back.
         stage.AddBehind(Bank(high: 210, down: 36, thick: .62f, speed: -.014f, seed: .37f));
         stage.AddBehind(Bank(high: 330, down: 4, thick: .5f, speed: .009f, seed: .81f));
         stage.AddBehind(new ColorRect { Size = new(BattleStage.Wide, BattleStage.High), Material = new ShaderMaterial { Shader = Chills }, MouseFilter = Control.MouseFilterEnum.Ignore });

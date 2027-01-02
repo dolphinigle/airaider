@@ -58,4 +58,15 @@ public sealed class StageTests
         }
         Assert.Equal(420, there[0].Line);
     }
+
+    /// <summary>A bow shoots arrows, whatever they carry; cold that is thrown or cast is ice.</summary>
+    [Theory]
+    [InlineData("throw", "arrow", "Frost", "shards")]
+    [InlineData("cast", "stone", "Frost", "shards")]
+    [InlineData("shoot", "arrow", "Frost", "arrow")]
+    [InlineData("throw", "arrow", "Physical", "arrow")]
+    [InlineData("cast", "arrow", "Fire", "ball")]
+    [InlineData("cast", "spear", "Fire", "spear")]
+    public void WhatFliesFollowsHowItIsMade(string way, string what, string element, string flies) =>
+        Assert.Equal(flies, new Battle.Sheet.Blow(way, new(what, 1, null, null), null).With(Battle.Element.Of(element.ToLowerInvariant())).Flies!.What);
 }

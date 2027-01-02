@@ -21,10 +21,13 @@ internal sealed record FighterHeard(AttackHeard Attack)
 /// <summary>What is heard of a fight, blow by blow (docs/design/sound.md, "How an attack plays" and "Fights").</summary>
 internal sealed class FightSounds(Heard heard, BattleStage stage, IReadOnlyDictionary<Who, FighterHeard> who)
 {
-    private const float ElementHit = .9f, Body = .8f, Under = .4f, Touches = .7f, Along = .4f, Whole = 180, Lowest = .72f, Highest = 1.25f, FallsLower = .9f, HeardInTheAir = .3f;
+    private const float ElementHit = .9f, Body = .8f, Under = .4f, Touches = .7f, Along = .4f, Whole = 180, Lowest = .72f, Highest = 1.25f, FallsLower = .9f, Fuller = 1.3f, HeardInTheAir = .3f;
     private const int MostBodies = 3;
     private const double CriesAtAttack = .3, CriesWhenHurt = .5;
     private static readonly HashSet<string> Magic = ["cast", "breathe"];
+
+    /// <summary>The blow that wins the fight is heard a little fuller.</summary>
+    public Acted? Winning { private get; set; }
 
     /// <summary>One of them is heard as it begins: the boss, or the first (D-1103 points 4116, 4120).</summary>
     public void Open()
@@ -52,7 +55,7 @@ internal sealed class FightSounds(Heard heard, BattleStage stage, IReadOnlyDicti
         AttackHeard attack = who[acted.By].Attack;
         float loud = Hearing.Of(attack.Loud);
         heard.Play(attack.Start, loud, PitchOf(acted.By));
-        Sheet.Blow? way = stage[acted.By].Marks.Attack;
+        Sheet.Blow? way = stage[acted.By].Marks.Attack?.With(Element.Of(acted.Element?.Name));
         if (IsMagic(acted.By)) heard.Play($"element/{MagicOf(acted)}-cast", loud);
         if (acted.Struck.Count > 0 && way?.Flies is { } flies && !Flyer.IsThere(flies) && Flyer.Slow(flies) > HeardInTheAir && heard.Flying(flies.What) is { } flying)
             heard.Play(flying.Sound ?? $"element/{MagicOf(acted)}-hold", loud * Touches);
@@ -83,7 +86,7 @@ internal sealed class FightSounds(Heard heard, BattleStage stage, IReadOnlyDicti
     private void Strikes(Acted acted)
     {
         AttackHeard attack = who[acted.By].Attack;
-        float loud = Hearing.Of(attack.Loud) * ForceOf(acted.Struck.Max(one => one.Force)), pitch = PitchOf(acted.By);
+        float loud = Hearing.Of(attack.Loud) * ForceOf(acted.Struck.Max(one => one.Force)) * (ReferenceEquals(acted, Winning) ? Fuller : 1), pitch = PitchOf(acted.By);
         heard.Play(attack.Blow, loud, pitch);
         BlowSound? about = attack.Blow is null ? null : heard.Blow(attack.Blow);
         string element = Element.Of(acted.Element?.Name).Name;

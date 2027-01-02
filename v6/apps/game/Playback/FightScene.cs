@@ -25,7 +25,7 @@ internal sealed partial class FightScene : StopScene
     {
         _bout = stop.Bout;
         // Behind the last of them their treasure is seen from the beginning.
-        if (tools.Show.Stops.SkipWhile(one => one != stop).Skip(1).FirstOrDefault() is TreasureStop guarded) Stage.AddBehind(_treasure = new(tools.Kit, Treasure.StarsOf(guarded)));
+        if (tools.Show.Stops.SkipWhile(one => one != stop).Skip(1).FirstOrDefault() is TreasureStop guarded) Stage.AddAmong(_treasure = new(tools.Kit, Treasure.StarsOf(guarded)));
         ComeIn();
         FightSounds? sounds = tools.Heard is { } heard ? new(heard, Stage, Sounding(tools, stop)) : null;
         FoeView? boss = stop.Foes.FirstOrDefault(foe => foe.Rank == Rank.Boss);

@@ -110,6 +110,9 @@ public static class BuildShown
 
     public static BuildView BuildView(this Reading reading) => reading.Get(All);
 
+    /// <summary>Where it lies on the shelf.</summary>
+    internal static BuildFamily FamilyOf(Key<BuildingKind> building) => Shelf.First(family => family.Buildings.Contains(building)).Family;
+
     public static BuildingToBuildView ToBuild(this Reading reading, Key<BuildingKind> building)
     {
         BuildingKind kind = reading.Def(building);

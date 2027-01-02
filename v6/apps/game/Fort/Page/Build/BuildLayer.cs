@@ -113,6 +113,13 @@ internal sealed partial class BuildLayer : Control
         if (_sign != building) Pick(building);
     }
 
+    /// <summary>The shelf at this family, with nothing in hand.</summary>
+    public void ShowFamily(BuildFamily family)
+    {
+        _shelf.GoTo(family);
+        Drop();
+    }
+
     /// <summary>For pictures and tests: presses the place, as the player would.</summary>
     internal void Press(Spot where)
     {

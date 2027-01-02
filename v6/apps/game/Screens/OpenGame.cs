@@ -105,6 +105,7 @@ internal sealed partial class OpenGame : Node
         _page.Built += building => { if (_game is { } game) BuiltBox.Open(kit, open, game.Reading.Built(building), () => Inside(building)); };
         _title = new(kit, new(Load, NewCompany, () => _boxes.OpenLoad(isInGame: false), () => OptionsBox.Open(kit, open), () => GetTree().Quit())) { Visible = false };
         foreach (Control page in new Control[] { _page, _title }) ground.AddChild(page);
+        _page.GoalPressed += OpenGoal;
         open.EscapeOnGround += Escape;
     }
 
@@ -132,7 +133,11 @@ internal sealed partial class OpenGame : Node
             ComeHome(game, delta);
             return;
         }
-        if (game.Moment == _seen) return;
+        if (game.Moment == _seen)
+        {
+            TellOfGoals(game, delta);
+            return;
+        }
         _seen = game.Moment;
         if (game.SaveFault is { } fault && fault != _fault) _toasts.Say(_kit, new("session/save-failed", [new Slot("why", fault)]), Tone.Bad);
         _fault = game.SaveFault;
@@ -161,6 +166,7 @@ internal sealed partial class OpenGame : Node
     {
         _game?.Dispose();
         (_game, _view, _hasCome) = (null, null, false);
+        _ofGoals.Clear();
     }
 
     /// <summary>For tests: which week it is.</summary>
@@ -188,12 +194,15 @@ internal sealed partial class OpenGame : Node
         _page.Visible = !_playback.IsOpen;
         if (!isOver) return;
         game.ArriveHome();
+        Note(week.Facts);
         _hasCome = true;
     }
 
     private bool Do(Command command)
     {
-        if (_game?.Do(command).Refused is not { } no) return true;
+        if (_game?.Do(command) is not { } done) return true;
+        Note(done.Facts);
+        if (done.Refused is not { } no) return true;
         _toasts.Say(_kit, no.Why, Tone.Bad);
         return false;
     }

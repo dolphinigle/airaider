@@ -47,6 +47,8 @@ Haiku's faults, left: straight sides wobble a little (the woodcut's own way); th
 
 2 January 2027: one sign more, `bin` (throw away; the Market's basket), on a sheet of its own; the first, with hoops and a tilted lid, was too fine for 30 pixels.
 
+2 January 2027, for the goals: the sign `flag` (the player's list) and the coloured `garland` over "goal done", white ground, cut to `v6/apps/game/Kit/printed`. Both whole and clean (Haiku).
+
 ## Next
 
 Folders 1 and 5 put them in after build 0.6.3.

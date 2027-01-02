@@ -11,6 +11,7 @@ namespace Misfits.Game.Gallery;
 internal sealed partial class KitTrial
 {
     private const int LongestWait = 2400;
+    private const float HeadWide = 75;
 
     /// <summary>The same week, its quest watched to the end, skipped, and closed in the middle and skipped the next time: the company is the same after all three.</summary>
     private async Task AQuest()
@@ -30,14 +31,18 @@ internal sealed partial class KitTrial
             Must(!All<PersonPopup>().Any(), "Escape closes it, and the quest goes on");
             await Click(Middle(All<PaceButton>()[Pace.Speeds.Count]));
             HashSet<int> seen = [];
+            (int lines, float beside, bool isOverAFoe) = (0, 0, false);
             for (int frame = 0; frame < LongestWait && player.At < player.Parts - 1; frame++)
             {
                 seen.Add(player.At);
+                if (player.FindChildren("*", owned: false).OfType<Scene>().LastOrDefault()?.Saying is { } speaks) (lines, beside, isOverAFoe) = (lines + 1, Math.Max(beside, speaks.Beside), isOverAFoe || speaks.IsOverAFoe);
                 // Whoever presses reads fast; a fight has nothing to read, and goes by its button.
                 await Key(Godot.Key.Space);
                 if (frame % 3 == 0 && All<PaceButton>() is { Count: > 2 } buttons) await Click(Middle(buttons[0]));
             }
             Must(seen.Count == player.Parts - 1, "every part of the quest was watched", seen.Count);
+            Must(lines > 0 && beside < HeadWide, "the tail of what is said ends at whoever says it", (lines, beside));
+            Must(!isOverAFoe, "and no bubble lies over an enemy");
         });
         string skipped = await EndOf("skipped", SkipAll);
         string closed = await EndOf("closed", SkipAll, closesFirst: true);

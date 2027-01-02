@@ -47,6 +47,8 @@ internal sealed partial class BattleStage : Control
     private readonly EffectPlayer _inRoom = new() { MostLasting = 24 }, _air = new();
     private readonly Dictionary<Who, Actor> _actors = [];
     private double _speed = 1;
+    private float _large = 1;
+    private Vector2 _beside, _shake;
     private CanvasItem? _before;
 
     /// <param name="squad">Their sheets, front to back: "people/orc-man/cooking-2".</param>
@@ -127,11 +129,19 @@ internal sealed partial class BattleStage : Control
 
     public CritLines Lines { get; } = new();
     public EffectPlayer Air => _air;
-    /// <summary>Nobody stands nearer to the player than those who fight.</summary>
+    /// <summary>It hangs in the room, behind everybody and everything that stands there: fog, a cold light. The last one added lies farthest back.</summary>
     public void AddBehind(CanvasItem drawing)
     {
         _people.AddChild(drawing);
         _people.MoveChild(drawing, 0);
+    }
+
+    /// <summary>It stands there as the people do, in the same air and light, right behind the last of them: a curio, a treasure, a banner (D-1103, film 4).</summary>
+    public void AddAmong(CanvasItem drawing)
+    {
+        int behind = _actors.Values.Select(actor => actor.GetIndex()).DefaultIfEmpty(_people.GetChildCount()).Min();
+        _people.AddChild(drawing);
+        _people.MoveChild(drawing, behind);
     }
 
     /// <summary>It lies before everybody, and under what falls over them in the great moments.</summary>
@@ -141,14 +151,23 @@ internal sealed partial class BattleStage : Control
         _before = drawing;
     }
 
+    /// <summary>How far to the left the enemies reach who are still to be seen. None: there are none.</summary>
+    public float? FoesFrom => _actors.Where(one => one.Key.Side == Side.Foes && one.Value.Modulate.A > .5f && one.Value.Visible).Select(one => (float?)(one.Value.Position.X + one.Value.Leftmost)).Min();
+
     public Actor this[Who who] => _actors[who];
     public bool HasIds { set { foreach (Actor actor in _people.GetChildren().OfType<Actor>()) actor.HasId = value; } }
-    public Vector2 Shake { set => _all.Position = value; }
+    public Vector2 Shake { set { _shake = value; See(); } }
 
     /// <summary>One looks at it from nearer, and it may shake.</summary>
     /// <param name="large">1: as it is.</param>
     /// <param name="about">This place stays where it is.</param>
-    public void Look(float large, Vector2 about, Vector2 shaken) => _all.Transform = new(0, new(large, large), 0, about * (1 - large) + shaken);
+    public void Look(float large, Vector2 about, Vector2 shaken)
+    {
+        (_large, _beside) = (large, about * (1 - large) + shaken);
+        See();
+    }
+
+    private void See() => _all.Transform = new(0, new(_large, _large), 0, _beside + _shake);
 
     /// <summary>It lies over everybody, and goes with the stage.</summary>
     public void AddOver(Node2D drawing) => _all.AddChild(drawing);

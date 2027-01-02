@@ -20,9 +20,44 @@ internal sealed class Moments(KitTools kit, BattleStage stage, Timeline time, IR
 {
     /// <summary>So long a killing blow stands in black and red, and so long it is held in all after that.</summary>
     public const float Red = 1.05f, Kills = 2.6f, Falls = 1.05f;
+    /// <summary>So long the last blow of a fight without a boss is held (D-1103 point 4453).</summary>
+    public const float Wins = .34f;
+    private const float Nearer = .05f, ComesNear = .07f, GoesBack = .2f;
     private const float Announces = 1.25f, ComesIn = .16f, GoesOut = .2f, Settles = .1f, Still = .06f;
     private readonly HashSet<Who> _announced = [];
     private readonly Who[] _bosses = [.. record.Blows.OfType<Began>().Single().Bout.Foes.Index().Where(foe => foe.Item.Rank == Rank.Boss).Select(foe => new Who(Side.Foes, foe.Index))];
+
+    private readonly Acted? _winning = WinningBlowOf(record);
+
+    /// <summary>The blow that fells the last of the foes, where no boss stands. None: the fight is lost, or the last one fell without a blow.</summary>
+    public static Acted? WinningBlowOf(BattleRecord record)
+    {
+        if (!record.IsWon || record.Blows.OfType<Began>().Single().Bout.Foes.Any(foe => foe.Rank == Rank.Boss)) return null;
+        return record.Blows.OfType<Acted>().LastOrDefault(acted => acted.By.Side == Side.Squad && acted.Struck.Any(one => one.IsKill && one.Who.Side == Side.Foes)) is { } last
+            && !record.Blows.Any(blow => blow.At > last.At && (blow is Rose { Who.Side: Side.Foes } or StruckBack { IsKill: true } or Ticked or BombThrown || blow is Fell { Who.Side: Side.Foes } fell && last.Struck.All(one => one.Who != fell.Who))) ? last : null;
+    }
+
+    public bool IsWinning(Acted acted) => ReferenceEquals(acted, _winning);
+
+    /// <summary>It is held for a moment as it lands, from a little nearer: no night, no words, and then it goes on at once.</summary>
+    /// <param name="hasLines">A critical hit has lines of its own.</param>
+    public void WinningBlow(double lands, Func<Vector2> at, bool hasLines)
+    {
+        Vector2 about = default;
+        time.At(lands, () =>
+        {
+            about = at();
+            if (!hasLines) (stage.Lines.Position, stage.Lines.IsFew) = (about, true);
+        });
+        if (!hasLines)
+        {
+            time.Over(lands, ComesNear, share => stage.Lines.In = Curves.Lands(share));
+            time.Over(lands + Wins, GoesBack, share => stage.Lines.In = 1 - Curves.Lands(share));
+        }
+        time.Over(lands, ComesNear, share => stage.Look(1 + Nearer * Curves.Lands(share), about, Vector2.Zero));
+        time.Over(lands + Wins, GoesBack, share => stage.Look(1 + Nearer * (1 - Curves.Lands(share)), about, Vector2.Zero));
+        Holds(lands, Wins);
+    }
 
     /// <summary>A boss who falls by it, and doesn't get up again.</summary>
     public bool IsKillOfBoss(Acted acted) => acted.By.Side == Side.Squad && acted.Struck.Any(one => one.IsKill && IsForGood(one.Who, acted.At));

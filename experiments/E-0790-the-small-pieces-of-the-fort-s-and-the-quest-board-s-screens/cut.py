@@ -5,8 +5,8 @@ HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, glob.glob(
 import cut as C
 C.SHEETS = {'frames': ['plate', 'plate-nailed', 'card-cord', 'card', 'card-stitched'], 'rounds': ['round', 'disc', 'disc-toothed', 'tier-banner', 'hourglass-plate'],
             'signs': ['out', 'short', 'up', 'down', 'then', 'done', 'chevron-up', 'chevron-down'], 'notice': ['notice'],
-            'bin': ['bin'], 'more': ['bubble', 'bubble-tail', 'place-ring', 'seat-card', 'tile-cover']}
-C.SIGNS = {'signs', 'bin'}; C.OPEN_BELOW = set(); C.GRIP = {}
+            'bin': ['bin'], 'flag': ['flag'], 'more': ['bubble', 'bubble-tail', 'place-ring', 'seat-card', 'tile-cover']}
+C.SIGNS = {'signs', 'bin', 'flag'}; C.OPEN_BELOW = set(); C.GRIP = {}
 _d = C.ndimage.binary_dilation  # the two plates lie 29 px apart: reach less far than E-0783 does
 C.ndimage.binary_dilation = lambda a, iterations=1: _d(a, iterations=min(iterations, 12))
 os.chdir(HERE); L = 'raw/cut/pieces.json'; known = json.load(open(L)) if os.path.exists(L) else {}

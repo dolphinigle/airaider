@@ -82,10 +82,11 @@ internal sealed class Director
         Actor by = _stage[acted.By];
         Who[] struck = [.. acted.Struck.Select(one => one.Who)];
         Element element = Element.Of(acted.Element?.Name);
-        Sheet.Blow way = by.Marks.Attack ?? new("strike", null, null);
+        Sheet.Blow way = (by.Marks.Attack ?? new("strike", null, null)).With(element);
         bool isShot = FromAfar.Contains(way.Way), isGreat = acted.Struck.Any(one => one.Force == Force.Big);
         bool isKill = _moments?.IsKillOfBoss(acted) == true, isFall = _moments is not null && Moments.FellsOneOfOurs(acted);
-        float held = isKill ? Moments.Kills : isFall ? Moments.Falls : isGreat ? HeldGreat : acted.Struck.Any(one => one.Force == Force.Medium) ? HeldMedium : HeldSmall;
+        bool isWinning = !isKill && !isFall && _moments?.IsWinning(acted) == true;
+        float held = isKill ? Moments.Kills : isFall ? Moments.Falls : isWinning ? Moments.Wins : isGreat ? HeldGreat : acted.Struck.Any(one => one.Force == Force.Medium) ? HeldMedium : HeldSmall;
         _moments?.Announce(acted, _next);
         Actor first = _stage[struck[0]];
         double begins = _next, strikes = begins + WindUp, lands = strikes + (isShot ? FlightOf(way, by, first) : Strikes * .6f);
@@ -118,6 +119,7 @@ internal sealed class Director
         }
         double after = lands + (struck.Length - 1) * AfterEach + held;
         if (acted.IsCritical && isGreat || isKill) Critical(() => strikesAt(first), element, lands, isKill ? Moments.Red : held);
+        if (isWinning) _moments!.WinningBlow(lands, () => strikesAt(first), hasLines: acted.IsCritical && isGreat);
         if (isKill) _moments!.KillingBlow(acted.By, acted.Struck.First(one => one.IsKill).Who, lands, strikesAt);
         else if (isFall) _moments!.GoesDown(acted.By, acted.Struck.First(one => one.IsKill && one.Who.Side == Side.Squad).Who, lands);
         _time.Over(after, Back, share =>
@@ -229,7 +231,7 @@ internal sealed class Director
     {
         _time.At(lands, () =>
         {
-            _stage.Lines.Position = at();
+            (_stage.Lines.Position, _stage.Lines.IsFew) = (at(), false);
             _stage.Lines.Colour = element.Full;
             _stage.Speed = SlowWhileHeld;
         });

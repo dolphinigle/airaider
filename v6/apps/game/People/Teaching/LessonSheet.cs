@@ -69,7 +69,7 @@ internal sealed partial class LessonSheet : LargePaper
     }
 
     /// <summary>Doctor 6, and between minus and plus the level it is to come to.</summary>
-    private float LayGoal(GoalView goal, PersonView person, float x, float y, float wide)
+    private float LayGoal(LessonGoalView goal, PersonView person, float x, float y, float wide)
     {
         string name = Say(goal.Skill.Name);
         float called = Math.Min(WidthAt(name, 28, Weight.Bold), 170), whole = High + Apart + called + 14 + Digits + Arrow + 2 * Button + Digits + 3 * Apart, at = x + Math.Max(0, (wide - whole) / 2);
@@ -85,7 +85,7 @@ internal sealed partial class LessonSheet : LargePaper
     }
 
     /// <summary>To which level, between minus and plus.</summary>
-    private void LayAim(GoalView goal, float at, float y)
+    private void LayAim(LessonGoalView goal, float at, float y)
     {
         Under.Arrow(new(at, y + (High - Arrow) / 2, Arrow, Arrow), Colours.High);
         at += Arrow + Apart;
@@ -100,7 +100,7 @@ internal sealed partial class LessonSheet : LargePaper
 
     /// <summary>How far Morale or Terror lets them go at all.</summary>
     /// <returns>Where it ends.</returns>
-    private float LayAllowed(GoalView goal, PersonView person, float x, float y, float wide)
+    private float LayAllowed(LessonGoalView goal, PersonView person, float x, float y, float wide)
     {
         if (goal.Carried is not { } carried) return y + 8;
         bool isMerc = person.Standing == Units.Standing.Merc;

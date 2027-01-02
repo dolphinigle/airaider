@@ -91,7 +91,7 @@ internal abstract partial class StopScene : Scene
     {
         Actor stands = new(Tools.Kit, $"envoys/{envoy.Drawn}", 1, BattleStage.Centimetre, looksLeft: true, Tools.Sharpness) { Position = new(EnvoyStands, BattleStage.Floor), Home = new(EnvoyStands, BattleStage.Floor) };
         PictureBox banner = new(Tools.Kit, $"banners/{envoy.Faction}") { Size = new(BannerHigh * 547 / 820, BannerHigh), Position = new(BannerStands, BattleStage.Floor - BannerHigh + 6) };
-        Stage.AddBehind(banner);
+        Stage.AddAmong(banner);
         Stage.Add(stands);
         Say(stands, opening, envoy.Voice, "talk", ribbon: (Tools.Kit.Book.Say(envoy.Of), new(envoy.Cloth)));
         foreach (Spoken line in Tools.Show.Answers.AsEnumerable()) Say(line);
