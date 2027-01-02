@@ -10,17 +10,17 @@ def front(l,s,v):   # the old front, mended
         a=np.asarray(f).copy(); y=np.arange(1100,1200)[:,None]; x=np.arange(1915,2065)[None]; k=np.clip((y-(1176+3*np.sin(x/7.)+2*np.sin(x/3.1)))/3.,0,1); a[1100:1200,1915:2065,3]=(a[1100:1200,1915:2065,3]*k).astype('uint8'); f=Image.fromarray(a)
     if l=='desert' and s!='summer': f=clear(f,Image.open(A+v['seasons']['summer']['front']).convert('RGBA'))
     if s in LOW.get(l,{}): f=lower(f,LOW[l][s])
-    if (l,s)==('hills','summer'): f=sides(f)
-    if s=='summer' and l in('forest','jungle','riverlands') and os.path.exists(DATA+l+'-bowl/raw/pics/Rs.png'): import bowl; bowl.use(l); f=bowl.wood(f)   # small woods beside the fort, after the chosen concept
+    if l=='hills' and os.path.exists(DATA+f'hills-front/raw/pics/R2{"" if s=="summer" else "-"+s}.png'): f=sides(f,s)
+    if l in('forest','jungle','riverlands') and os.path.exists(DATA+l+'-bowl'+('' if s=='summer' else '-'+s)+'/raw/pics/Rs.png'): import bowl; bowl.use(l,s); f=bowl.wood(f)   # small woods beside the fort, after the chosen concept
     if (l,s) in rim.LANDS: f=rim.clean(f,py)
     return f
 # the near ground behind the Gate: how high it stands there, in storeys; it is laid down to .42 (the designer: a fifth to a half of the opening, point 4443)
 ALL=lambda m:{s:m for s in('spring','summer','autumn','winter')}
 LOW={'taiga':{'summer':.54,'winter':.53,'spring':.51},'hills':{'summer':.48},'plains':ALL(.80),'riverlands':ALL(.89),'forest':ALL(.68),'mountains':ALL(.58),'tundra':{'winter':.71}}
-def sides(f):   # the Hills: the near hill with the big tree at each side of the fort was cut out badly (a straight, ragged edge). Both painted whole after the concept picture ("we still want the hill to right and left, just make them proper, not cut"), panorama-all/hills-front (ask, prompts, raw/pics: L2, R2)
+def sides(f,s='summer'):   # the Hills: the near hill with the big tree at each side of the fort was cut out badly (a straight, ragged edge). Both painted whole after the concept picture ("we still want the hill to right and left, just make them proper, not cut"), panorama-all/hills-front (ask, prompts, raw/pics: L2, R2)
     import join; o=np.asarray(f,np.float32).copy(); o[...,:3]*=o[...,3:]/255; h,w=o.shape[:2]
     for k,x0 in(('L2',0),('R2',w-1254)):
-        c,al=join.split(DATA+f'hills-front/raw/pics/{k}.png',1254,1254); q=np.dstack([c*al[...,None],al])*255; t=o[:1330,x0:x0+1254]; i=np.arange(1254); v=np.clip((1244-i)/90,0,1) if k=='L2' else np.clip((i-10)/90,0,1); m=(v*v*(3-2*v))[None,:,None]
+        c,al=join.split(DATA+f'hills-front/raw/pics/{k}{"" if s=="summer" else "-"+s}.png',1254,1254); q=np.dstack([c*al[...,None],al])*255; t=o[:1330,x0:x0+1254]; i=np.arange(1254); v=np.clip((1244-i)/90,0,1) if k=='L2' else np.clip((i-10)/90,0,1); m=(v*v*(3-2*v))[None,:,None]
         n=t.copy(); n[:60]=0; n[60:1314]=q; y=np.clip((1314-np.arange(1330))/40,0,1)[:,None,None]; n=n*y+t*(1-y); o[:1330,x0:x0+1254]=t*(1-m)+n*m
     o[...,:3]/=np.maximum(o[...,3:]/255,1/255); return Image.fromarray(o.clip(0,255).round().astype('uint8'),'RGBA')
 def clear(f,g):   # the Desert's palms stood before the whole Gate but in summer: the summer's sand there, in this season's colours; the grove begins right of the Gate

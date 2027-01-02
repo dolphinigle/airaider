@@ -1,7 +1,7 @@
 """The edges of the trees beside the fort (the designer, 2 January: "they're rough"). clean(): on the OLD front, before the artist gets it: black outlines (Savanna) and the yellow of the grain field that hung on the crowns (Plains) take the colour of the leaves beside them; words.EDGE has them painted whole.
 soft(): on the drawn piece, for every land: the last points of the edge take the colour just inside them, and the edge is a little soft."""
 import numpy as np; from PIL import Image; from scipy.ndimage import binary_propagation,distance_transform_edt as E,gaussian_filter as G
-LANDS={('plains','summer'),('savanna','summer')}
+LANDS={(l,s) for l in('plains','savanna') for s in('summer','autumn','spring')}   # not winter: its bare twigs are dark by nature
 def spread(c,ok,s): w=G(ok.astype(np.float32),s)+1e-4; return np.stack([G(c[...,i]*ok,s)/w for i in range(3)],2),w
 def clean(f,py,low=-330):
     a=np.asarray(f,np.float32)/255; n=int(py(low)); p=a[:n].copy(); al=p[...,3]; on=al>.5; c=p[...,:3]; r,g,b=[c[...,i] for i in range(3)]; d=E(on); yel=on&(r>g*.92)&(r>b*1.3)&(r>.42); black=on&(c.max(2)<.2)
