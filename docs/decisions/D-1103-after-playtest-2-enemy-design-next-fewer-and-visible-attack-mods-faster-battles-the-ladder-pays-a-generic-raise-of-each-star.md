@@ -9317,3 +9317,9 @@ Next: the remaining concept art (concept-art.md section 7).
 4664. **The loose mountains at the map's very top are tundra** (2 January 2027, the designer, to folder 4). Verbatim: "in the northern section, the mountains has a cut off mountains at the very top. pls change it to tundra so they are continiuos sections on both". So: that piece of the ice mountains, with the border wall, belongs to the fjords, in one unbroken outline (`join_lands.py`, E-0799).
 
 4665. **The left piece of the grave fields is tundra too** (2 January 2027, the designer, to folder 4). Verbatim: "same with grave fields, just change the left one to tundra". It goes to the fjords, with the necromancer's tower.
+
+4667. **The start is simpler: five places on the ground and nothing above; digging and building up open at the second Prestige tier, with their goal** (2 January 2027, the designer, to folder 4; a complete proposal is asked for, nothing is built before the yes). Verbatim: "so curently at game start, the ground floor 5 foundations is built, and one second floor is built right? remove the second floor one. Then, make foundation building / digging not available until you reach prestige tier 2, and make the corresponding Goal appear there. pls propose the complete changes for this." and "it is overwhelming for new players".
+
+4668. **The Build menu doesn't show what can't be built yet** (2 January 2027, the designer, to folder 4; for folder 1). Verbatim: "also the buildings in the building menu, do NOT show as greyed out if they are not availble yet". So a building that the Prestige hasn't opened isn't in the list at all.
+
+4669. **The Build menu lists only what can be built now, and what stands already under a stamp "BUILT"** (2 January 2027, the designer, to folder 4; for folder 1; with 4668). Verbatim: "just hide them adn only show available onse" and "if its already built, you can show it and write [BUILT] or something in a stamp like the newspaper stamp".
