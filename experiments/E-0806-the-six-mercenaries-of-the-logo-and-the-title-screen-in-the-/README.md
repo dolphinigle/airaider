@@ -56,9 +56,17 @@ One drawing each; the white wolf's laughing and shocked portraits were mended by
 
 **The style:** `style.py` hides each splash among five finished ones of the same people, and Haiku names the odd one out. The six now: named 4 times of 24, which is chance. But the four old ones, drawn with the woodcut, were named only 3 times of 16, also chance: Haiku does not see what the designer saw, so this test cannot say that the style is right now. Only the designer's eye can. `frame.py`: the line between scene and portraits stands where the cast has it (the elf's far to the left, at 0.708; the cast goes from 0.701).
 
+### Third round (points 4531 to 4534)
+
+"wolfkin white maned swordmsan is amazing", "elf girl is great": both stay untouched. The orc "looks great. just the axe is wrong", the ale wolf "should be holding the swor dhandle", and the dancer's drawing style was wrong.
+
+- **The orc's axe:** one edit of his picture (`prompts/orc-man~athletics-6-fix.txt`). `hand.py axe` cuts out axe and trunk and has Haiku describe them as geometry. Before: "embedded by its flat face rather than its edge". After: the edge faces the trunk and is what touches the wood, the handle is one straight line through both hands; Haiku is not sure of the exact point of contact. Asked plainly "is he cutting?" (`axe.py`), Haiku said yes to the faulty picture too: ask for the geometry. Two fresh drawings (`orc_cut.py`) are not used: `raw/pics/out/orc-man~athletics-6-fresh-a.png`, `-b.png`.
+- **The ale wolf's sword hand:** one edit (`-fix2`). Haiku saw the fist on the handle before it as well, so the crop test does not show what was wrong; asked frankly, it said that fist and grip upright at the belt could look indecent. After the edit the fist is round the grip beside the hip, pommel above, crossguard below.
+- **The dancer** is drawn again by words alone, her clothes, veil and dance written out from the liked picture (that one: `raw/pics/out/southerner-woman~artistry-7-with-woodcut.png`). Arms, legs and portraits OK, no earring, the line at 0.748; the style is for the designer's eye. Only the captain is still from a prompt with a picture attached.
+
 ## Verdict
 
 ## Next
 
-- [ ] The designer looks at the four new splashes.
-- [ ] Then stage B: `join.py` after E-0784's (rows, lines, `ADDED`, the final folder, WebP, cut-out faces, backgrounds), `likes.py update`, poses and sounds, sheets, cutting, effects; folder 1 packs. Nothing of this stands in the unit table yet.
+- [ ] The designer looks at the dancer, the orc's axe and the ale wolf's hand.
+- [ ] Stage B is stopped before its first step (point 4534): it waits until the title painting is accepted and its people are compared with these. Then: `join.py` after E-0784's (rows, lines, `ADDED`, the final folder, WebP, cut-out faces, backgrounds), `likes.py update`, poses and sounds, sheets, cutting, effects; folder 1 packs. Nothing of this stands in the unit table yet.
