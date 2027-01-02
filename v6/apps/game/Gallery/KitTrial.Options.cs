@@ -45,9 +45,29 @@ internal sealed partial class KitTrial
         await Look("licence");
         open.CloseAll();
         await Settle();
+        await Forgets(folder, game);
         game.Leave();
         ground.QueueFree();
         await Settle();
+    }
+
+    /// <summary>What stays across the games is gone, the company and the options are still there (D-1103 point 4653).</summary>
+    private async Task Forgets(string folder, OpenGame game)
+    {
+        string profile = Path.Combine(folder, "profile.json"), options = File.ReadAllText(Path.Combine(folder, "options.json"));
+        int companies = new Session.Saves(Path.Combine(folder, "saves")).All().Count;
+        game.Go(Views.Goes.Menu);
+        await Settle();
+        await Press(Line.Of("menu/options"));
+        await Settle();
+        await Press(Line.Of("options/reset"));
+        await Settle();
+        await Look("reset-asks");
+        await Press(Line.Of("options/reset-does"));
+        await Settle();
+        await Look("reset-done");
+        Must(All<Screens.Start.TitlePage>().Any(page => page.Visible) && Session.Profile.Open(profile).All.Count == 0, "the progress is reset, and the title is there", Session.Profile.Open(profile).All.Count);
+        Must(new Session.Saves(Path.Combine(folder, "saves")).All().Count >= companies && File.ReadAllText(Path.Combine(folder, "options.json")) == options, "the companies and the options stay");
     }
 
     /// <summary>The button with these words, or the one that stands beside them.</summary>

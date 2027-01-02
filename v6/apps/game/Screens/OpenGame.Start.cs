@@ -55,6 +55,24 @@ internal sealed partial class OpenGame
         return true;
     }
 
+    /// <summary>As on a computer where nobody has played, but for the companies and the options. A company that is open is saved and closed: it keeps the goals it has done.</summary>
+    private void ForgetProgress()
+    {
+        ToTitle();
+        try
+        {
+            _profile.Forget();
+            File.Delete(LastSelfAt);
+        }
+        catch (Exception fault) when (fault is IOException or UnauthorizedAccessException)
+        {
+            _toasts.Say(_kit, new("session/save-failed", [new Slot("why", fault.Message)]), Tone.Bad);
+            return;
+        }
+        _kept.Set(_kept.Now with { HasMadeSomebody = false });
+        _toasts.Say(_kit, Line.Of("options/reset-done"), Tone.Good);
+    }
+
     private void Begins(Founder founder)
     {
         LastSelf you = LastSelf.Of(founder.Reading);

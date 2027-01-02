@@ -338,6 +338,21 @@ public sealed class SessionTests : IDisposable
         Assert.True(File.Exists(ProfilePath + ".broken"));
     }
 
+    /// <summary>D-1103 point 4653.</summary>
+    [Fact]
+    public void AProfileThatIsForgottenStaysEmptyAndNoOldCompanyBringsItBack()
+    {
+        Game game;
+        using (GameSession first = Begin(out game)) PlayWeek(first);
+        Profile profile = Profile.Open(ProfilePath);
+        Assert.NotEmpty(profile.All);
+        profile.Forget();
+        Assert.Empty(profile.All);
+        Assert.Empty(Profile.Open(ProfilePath).All);
+        using (GameSession.Open(game.Rules, SaveOf(SaveKind.Now).Path, profile, Place)) { }
+        Assert.Empty(Profile.Open(ProfilePath).All);
+    }
+
     [Theory]
     [InlineData(false)]
     [InlineData(true)]
