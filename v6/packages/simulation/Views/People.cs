@@ -149,7 +149,7 @@ public static class PeopleShown
         if (reading.LeavesBy(unit) is { } leaves) return new(leaves switch { Departure.Sold => StampKind.Sold, Departure.Retired => StampKind.Retires, _ => StampKind.Leaves }, Line.Of("people/leaves-this-week"), Weeks: null);
         if (reading.WaitingOf(unit) is { IsTurnedAway: true }) return new(StampKind.Leaves, Line.Of("people/leaves-this-week"), Weeks: null);
         if (reading.IsForSale(unit)) return new(StampKind.Sold, Line.Of("people/leaves-this-week"), Weeks: null);
-        if (reading.DutyOf(unit) is not { IsAway: true } duty) return null;
+        if (reading.DutyOf(unit) is not { } duty) return null;
         (StampKind kind, Line why) = duty.Kind switch
         {
             DutyKind.InLesson => (StampKind.Busy, Line.Of("people/in-lesson")),

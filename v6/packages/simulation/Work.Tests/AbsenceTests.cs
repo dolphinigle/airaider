@@ -12,14 +12,12 @@ public sealed class AbsenceTests
     private static readonly Role<Id<Unit>> A = new("A");
 
     [Fact]
-    public void ASquadThatIsntFullWorksOn()
+    public void WhoIsSentIsAway()
     {
         TestGame game = New();
         Id<Unit> ann = game.Joins(Standing.Merc);
         Assert.Equal([new DutyBegan(ann, DutyKind.Planned)], game.Do(change => change.SetDuty(ann, new(DutyKind.Planned))));
-        Assert.Equal((false, null, true), (game.Now.IsAway(ann), game.Now.WhyAway(ann), IsPicked()));
-        Assert.Empty(game.Do(change => change.SetDuty(ann, new(DutyKind.Planned) { IsSquadFull = true })));
-        Assert.Equal((true, DutyKind.Planned), (game.Now.IsAway(ann), game.Now.WhyAway(ann)));
+        Assert.Equal((true, DutyKind.Planned, true), (game.Now.IsAway(ann), game.Now.WhyAway(ann), IsPicked()));
         Assert.Equal([new DutyEnded(ann, DutyKind.Planned)], game.Do(change => change.EndDuty(ann)));
         Assert.Empty(game.Do(change => change.EndDuty(ann)));
         Assert.False(IsPicked());

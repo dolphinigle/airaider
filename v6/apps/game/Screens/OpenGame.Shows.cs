@@ -61,6 +61,9 @@ internal sealed partial class OpenGame
     private void MarkNewMenus(GameSession game, FortPageView view) =>
         _page.NewMenus = [.. view.Menus.Where(menu => menu.Opens is null).Select(menu => menu.To).Where(menu => !game.Desk.Get<string[]>(MenusMet, []).Contains($"{menu}"))];
 
+    /// <summary>The War Room's button on the Quests page carries the mark until it was pressed (D-1103 point 4752).</summary>
+    private bool IsWarRoomNew => _game is { } game && !game.Desk.Get<string[]>(MenusMet, []).Contains($"{Goes.WarRoom}");
+
     private void MeetMenu(Goes menu)
     {
         if (_game is not { } game || _view is not { } view) return;
@@ -101,7 +104,6 @@ internal sealed partial class OpenGame
         Goes.Inventory => Line.Of("fort-page/new/inventory"),
         Goes.Relics => Line.Of("fort-page/new/relics"),
         Goes.Embassy => Line.Of("fort-page/new/embassy"),
-        Goes.WarRoom => Line.Of("fort-page/new/war-room"),
         Goes.Journal => Line.Of("fort-page/new/journal"),
         _ => throw new ArgumentOutOfRangeException(nameof(menu), menu, "This one is there from the beginning."),
     };

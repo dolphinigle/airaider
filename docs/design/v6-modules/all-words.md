@@ -100,7 +100,9 @@ Calendar, Stock, Fight, Factions, Prestige, Events and Views have none. **Lists,
 | Quests | `PickQuest` | the quest of this week, or none |
 | Quests | `PutInSquad` | somebody into a place of the squad; two of it change places |
 | Quests | `TakeFromSquad` | out of the squad |
-| Quests | `ClearSquad` | everybody out (also: Call back) |
+| Quests | `ClearSquad` | everybody out |
+| Quests | `SendSquad` | this quest's squad leaves as the week ends |
+| Quests | `CallBackSquad` | it stays at home after all |
 | Quests | `AutoSquad` | fills the empty places, with the squad `Fitting.OfCard` found |
 | Quests | `Pack` | a battle item for somebody, also from another of the squad |
 | Quests | `Unpack` | takes it out |
@@ -359,7 +361,8 @@ A squad's friend, rival, leader and odd-quest factors are no `Stat`: Quests hand
 | Quests | `QuestWeatherWas` | Events |
 | Quests | `WasInSquad` | Events |
 | Quests | `FellOnQuest` | Events |
-| Quests | `SquadIsPlanned` | Records |
+| Quests | `QuestIsPicked` | Records |
+| Quests | `SquadIsSent` | Records |
 | Factions | `LandIs` | Events |
 | Factions | `CountryIs` | Events |
 | Factions | `LikesUs` | Events |

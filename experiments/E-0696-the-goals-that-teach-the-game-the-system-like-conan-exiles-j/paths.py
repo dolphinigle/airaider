@@ -19,7 +19,7 @@ FAM=[
 ('f','Factions','Nine factions live around you. The more one of them likes you, the more they give: quests, gifts, and people of their own.')]
 # id, name, opened by, hard, in order, steps (text, what its card explains)
 PATHS=[
-('q1', 'The first quest', '', 0, 1, [('Build the Map Room', ''), ('Pick a quest on the quest board', ''), ('Choose a squad for the quest', ''), ('End the week to send the squad', ''), ('Win a quest', '')]),
+('q1', 'The first quest', '', 0, 1, [('Build the Map Room', ''), ('Pick a quest on the quest board', ''), ('Choose a squad and send it', ''), ('End the week', ''), ('Win a quest', '')]),
 ('q10', 'A real fighter', 'i1', 0, 0, [('Bring a merc with a combat skill on a quest', 'Anyone can fight, but without Melee, Ranged, Magic or Spirit they deal a third less damage.')]),
 ('q2', 'Well prepared', 'q1', 0, 0, [('Pass a skill check on a quest', ''), ('Hit an enemy with its weak element', 'The quest’s card shows it.')]),
 ('q9', 'Battle items', '', 0, 0, [('Build the Supply Room', ''), ('Unlock a battle item in the Supply Room', ''), ('Win a quest with a battle item', '')]),
@@ -27,7 +27,7 @@ PATHS=[
 ('q4', 'Hard quests', 'q3 b3 q9', 0, 1, [('Buy the Danger Map in the Map Room', ''), ('Buy Bombs, Scrolls, Coatings or Blessings in the Supply Room', ''), ('Win a Hard quest', ''), ('Use the right item against an enemy’s complication', '')]),
 ('q5', 'The nightmare', 'q4', 1, 1, [('Buy the Nightmare Map in the Map Room', ''), ('Win a Nightmare quest', ''), ('Win a Nightmare quest with nobody injured', '')]),
 ('q6', 'Healing wounds', '', 0, 0, [('Build the Infirmary', 'Build the Mess Hall, Taproom and Wash House first.'), ('Heal an injury in the Infirmary', ''), ('Heal an injury with a healing potion', '')]),
-('q7', 'Defend the fort', 'p1', 0, 1, [('Choose a squad to fight the raiders', ''), ('Beat the raiders', '')]),
+('q7', 'Defend the fort', 'p1', 0, 1, [('Send a squad to fight the raiders', ''), ('Beat the raiders', '')]),
 ('q8', 'Runaways', 'c1', 0, 0, [('Catch a captive or thrall who ran away', ''), ('Buy an upgrade against escapes', 'The Torture Room, Whipping Yard and Guard Post have one each.')]),
 ('s1', 'The first contract', '', 0, 1, [('Build the Contracts Office', ''), ('Complete a contract for a client', '')]),
 ('s2', 'More contracts', 's1', 0, 0, [('Raise the Contracts Office to tier II', ''), ('Complete a contract for goods', ''), ('Lend a merc to a client for a week', ''), ('Buy the Second Notice Board in the Contracts Office', '')]),

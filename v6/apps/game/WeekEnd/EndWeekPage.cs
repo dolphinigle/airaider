@@ -76,7 +76,7 @@ internal sealed partial class EndWeekPage : Control, IOpenPage
     /// <summary>The chance is found beside the game, and comes when it is there.</summary>
     public override void _Process(double delta)
     {
-        if (_shown?.Quest is not { IsReady: true } quest) return;
+        if (_shown?.Quest is not { } quest) return;
         QuestChance? chance = _chance(quest.Id);
         (_win.Text, _hurt.Text) = chance is null ? ("…", "…") : (NoticeCard.Percent(chance.Won), NoticeCard.Percent(chance.Hurt));
     }
@@ -111,7 +111,7 @@ internal sealed partial class EndWeekPage : Control, IOpenPage
         bool isWell = view.Big.Count == 0 && small.All(one => one is SmallTrouble.SideQuestEnds);
         if (isWell)
         {
-            Lie(_left, new Words(_kit, view.Quest?.IsReady == true ? Line.Of("end-week/all-is-well") : Line.Of("end-week/nothing-else"), TextSize.Key, Weight.Heavy) { Ink = Colours.High, Align = HorizontalAlignment.Center }, new(0, y + 10, LeftWide, 80));
+            Lie(_left, new Words(_kit, view.Quest is not null ? Line.Of("end-week/all-is-well") : Line.Of("end-week/nothing-else"), TextSize.Key, Weight.Heavy) { Ink = Colours.High, Align = HorizontalAlignment.Center }, new(0, y + 10, LeftWide, 80));
             y += 100;
         }
         const float LeastScene = 300;
@@ -130,8 +130,9 @@ internal sealed partial class EndWeekPage : Control, IOpenPage
         {
             Lie(_right, new Icon(_kit, "menus-and-layers/quests", null), new(RightWide / 2 - 75, y + 40, 150, 150));
             Lie(_right, new Words(_kit, Line.Of("end-week/no-quest"), TextSize.Title, Weight.Heavy) { Ink = Colours.Bad, Align = HorizontalAlignment.Center, GivesWay = true }, new(0, y + 200, RightWide, 60));
-            Lie(_right, new Words(_kit, Line.Of("end-week/on-board", ("many", Amount.Of(view.OnBoard))), TextSize.Plain, Weight.Bold) { Align = HorizontalAlignment.Center, GivesWay = true }, new(0, y + 262, RightWide, 36));
-            Lie(_right, new WordButton(_kit, Line.Of("end-week/pick-quest"), () => _ways.Goes(Goes.Quests), Deed.Main, ButtonSize.Large), new(RightWide / 2 - 150, y + 316, 300, 68));
+            Lie(_right, new Words(_kit, view.Waits is null ? Line.Of("end-week/on-board", ("many", Amount.Of(view.OnBoard))) : Line.Of("board/not-sent"), TextSize.Plain, Weight.Bold) { Align = HorizontalAlignment.Center, GivesWay = true }, new(0, y + 262, RightWide, 36));
+            Lie(_right, view.Waits is { } waits ? new WordButton(_kit, Line.Of("board/send"), () => _ways.Playing.Does(waits), Deed.Main, ButtonSize.Large)
+                : new WordButton(_kit, Line.Of("end-week/pick-quest"), () => _ways.Goes(Goes.Quests), Deed.Main, ButtonSize.Large), new(RightWide / 2 - 150, y + 316, 300, 68));
         }
         WoodenBoard board = new(_kit, Line.Of("end-week/end"), _ends, 430);
         if (view.Ends is null) board.WhyNot = [Line.Of("end-week/must-be-fewer")];
@@ -168,21 +169,14 @@ internal sealed partial class EndWeekPage : Control, IOpenPage
         Lie(_right, picture, new(0, y, RightWide, PictureHigh), keepsLeast: true);
         Lie(_right, new ColorRect { Color = Colours.Shade with { A = .72f }, MouseFilter = MouseFilterEnum.Ignore }, new(0, y + PictureHigh - 52, RightWide, 52));
         Lie(_right, new Words(_kit, quest.Called, TextSize.Heading, Weight.Heavy) { IsSign = true, Ink = Colours.OnDark, GivesWay = true }, new(14, y + PictureHigh - 52, RightWide - Seal - 26, 52));
-        if (quest.IsReady)
-        {
-            Lie(_right, new Ornament(_kit, "win-seal"), new(RightWide - Seal + 8, y + PictureHigh - Seal * .84f, Seal, Seal));
-            Lie(_right, _win, new(RightWide - Seal + 12, y + PictureHigh - Seal * .84f + Seal / 2 - 26, Seal - 8, 52));
-        }
+        Lie(_right, new Ornament(_kit, "win-seal"), new(RightWide - Seal + 8, y + PictureHigh - Seal * .84f, Seal, Seal));
+        Lie(_right, _win, new(RightWide - Seal + 12, y + PictureHigh - Seal * .84f + Seal / 2 - 26, Seal - 8, 52));
         y += PictureHigh + 18;
         Vector2 card = NamedCard.SizeFor(Card);
         foreach ((int at, PersonView who) in squad.Take(3).Index()) Lie(_right, new NamedCard(_kit, who, () => _ways.Person(who.Unit), Card), new(new(at * (Card + 16), y), card));
-        if (!quest.IsReady) Lie(_right, new WordButton(_kit, Line.Of("end-week/fill-squad"), () => _ways.Goes(Goes.Quests), Deed.Main) { }, new(squad.Count * (Card + 16), y + card.Y / 2 - 30, RightWide - squad.Count * (Card + 16), 60));
         y += card.Y + 12;
-        if (quest.IsReady)
-        {
-            Lie(_right, new Icon(_kit, "quest-and-route/injury-chance", Line.Of("board/injury")), new(0, y + 16, 50, 50));
-            Lie(_right, _hurt, new(56, y + 18, 92, 46));
-        }
+        Lie(_right, new Icon(_kit, "quest-and-route/injury-chance", Line.Of("board/injury")), new(0, y + 16, 50, 50));
+        Lie(_right, _hurt, new(56, y + 18, 92, 46));
         Lie(_right, new Icon(_kit, "company-numbers/gold", null), new(152, y + 16, 50, 50));
         Lie(_right, new Words(Numbers.Short(quest.Gold), TextSize.Heading, Weight.Heavy) { GivesWay = true }, new(208, y + 18, 104, 46));
         int prizes = Math.Min(2, quest.Loot.Count);

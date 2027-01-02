@@ -156,7 +156,6 @@ internal sealed partial class MenuPlate : Pressable
         Goes.Inventory => Line.Of("fort-page/menu/inventory"),
         Goes.Relics => Line.Of("fort-page/menu/relics"),
         Goes.Embassy => Line.Of("fort-page/menu/embassy"),
-        Goes.WarRoom => Line.Of("fort-page/menu/war-room"),
         Goes.Journal => Line.Of("fort-page/menu/journal"),
         _ => throw new ArgumentOutOfRangeException(nameof(to), to, "This place has no menu."),
     };
@@ -177,7 +176,6 @@ internal sealed partial class MenuPlate : Pressable
         Goes.Inventory => "menus-and-layers/items",
         Goes.Relics => "menus-and-layers/relics",
         Goes.Embassy => "menus-and-layers/factions",
-        Goes.WarRoom => "buildings/war-room",
         Goes.Journal => "menus-and-layers/chronicle",
         _ => throw new ArgumentOutOfRangeException(nameof(to), to, "This place has no menu."),
     };

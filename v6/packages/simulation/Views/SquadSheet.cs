@@ -9,7 +9,7 @@ namespace Misfits.Views;
 /// <summary>The squad for the picked quest: who stands where, what each is good for there, and what they could take along.</summary>
 /// <param name="Seats">From the front, one for each place of the quest.</param>
 /// <param name="Cost">What all they take along uses up as they leave.</param>
-/// <param name="Lacks">Why they don't leave as it is. None: they do.</param>
+/// <param name="Lacks">Why they can't be sent as it is. None: they can, or were.</param>
 public sealed record SquadSheet(QuestNotice Notice, Seq<SquadSeat> Seats, Seq<PriceView> Cost, SquadLacks? Lacks);
 
 public enum SquadLacks { People, AMerc }
@@ -44,13 +44,13 @@ public static class SquadSheets
     public static SquadSheet? SquadSheet(this Reading reading) => reading.Get(View);
 
     /// <summary>What the squad lacks that can't leave yet.</summary>
-    internal static SquadLacks LacksOf(this Reading reading, Quest quest) => reading.PlanNow().Squad.Count < quest.Size ? SquadLacks.People : SquadLacks.AMerc;
+    internal static SquadLacks LacksOf(this Reading reading, Quest quest) => reading.ChosenFor(quest.Id).Count < quest.Size ? SquadLacks.People : SquadLacks.AMerc;
 
     private static SquadSheet Sheet(Reading reading, Quest quest)
     {
         Plan plan = reading.PlanNow();
         Seq<SquadSeat> seats = Enumerable.Range(0, quest.Size).Select(place => place < plan.Squad.Count ? Seat(reading, quest, plan, place) : new SquadSeat(place + 1, null, [])).ToSeq();
-        SquadLacks? lacks = reading.IsSquadReady() ? null : reading.LacksOf(quest);
+        SquadLacks? lacks = reading.IsSquadReady(quest.Id) ? null : reading.LacksOf(quest);
         return new(reading.QuestBoardView().Notices.First(notice => notice.Id == quest.Id), seats, BuildShown.Price(reading, reading.PackCost()), lacks);
     }
 

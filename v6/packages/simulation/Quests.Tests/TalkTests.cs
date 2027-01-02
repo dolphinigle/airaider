@@ -203,7 +203,7 @@ public sealed class TalkTests : Going
         quiet.Do(change => change.Put(QuestState.Board, card.Id, card with { Client = new("elven-woods") }));
         quiet.Must(new PickQuest(card.Id));
         foreach (Id<Unit> unit in new[] { _ann, _bob, _cid }) quiet.Must(new PutInSquad(unit, 3));
-        quiet.Do(QuestsModule.SquadLeaves);
+        quiet.Leaves();
         foreach (Step room in QuestsModule.Rooms(quiet.Now).ToArray()) quiet.Do(room);
         Assert.NotEqual(_game.Now.TalkNow().Lines.Count, quiet.Now.TalkNow().Lines.Count);
         Assert.Equal(_game.Now.WalkNow(), quiet.Now.WalkNow()! with { Quest = card });
@@ -235,7 +235,7 @@ public sealed class TalkTests : Going
         _game.Do(QuestsModule.DealBoard);
         _game.NextWeek();
         Assert.Equal((_card.Id, 1), (_game.Now.TalkNow().Quest!.Value, _game.Now.OpenRequests().Count));
-        _game.Do(QuestsModule.SquadLeaves);
+        _game.Leaves();
         Assert.Equal((Talk.None, 0), (_game.Now.TalkNow(), _game.Now.OpenRequests().Count));
     }
 

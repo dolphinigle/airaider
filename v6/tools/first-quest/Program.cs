@@ -27,6 +27,7 @@ foreach (bool canFight in new[] { true, false })
             TestGame on = game.Copy();
             on.Must(new PickQuest(quest.Id));
             on.Must(new PutInSquad(who, 1));
+            on.Must(new SendSquad(quest.Id));
             Seq<Fact> told = on.Must(new EndWeek());
             gone++;
             if (told.OfType<QuestWon>().Any()) won++;

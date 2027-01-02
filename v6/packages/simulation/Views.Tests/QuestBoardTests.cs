@@ -31,17 +31,17 @@ public sealed class QuestBoardTests
     }
 
     [Fact]
-    public void OnlyThePlannedOneSaysWhoGoesAndWhetherTheyAreReady()
+    public void TheOneWhoseSquadIsSentSaysSo()
     {
         TestGame game = FullFort.LeavingFor(new("the-captured-fort"), new("melee"), new("ranged"), new("magic"));
         QuestBoardView board = game.Now.QuestBoardView();
-        QuestNotice planned = Assert.Single(board.Notices, notice => notice.Squad.Count > 0);
-        Assert.Equal(board.Planned, planned.Id);
-        Assert.Equal(game.Now.PlanNow().Squad.Select(goer => goer.Unit), planned.Squad);
-        Assert.True(planned.IsReady);
+        QuestNotice sent = Assert.Single(board.Notices, notice => notice.Squad.Count > 0);
+        Assert.Equal(board.Sent, sent.Id);
+        Assert.Equal(game.Now.PlanNow().Squad.Select(goer => goer.Unit), sent.Squad);
+        Assert.True(sent.IsSent);
 
-        game.Must(new TakeFromSquad(planned.Squad[0]));
-        Assert.False(game.Now.QuestBoardView().Notices.Single(notice => notice.Id == planned.Id).IsReady);
+        game.Must(new TakeFromSquad(sent.Squad[0]));
+        Assert.False(game.Now.QuestBoardView().Notices.Single(notice => notice.Id == sent.Id).IsSent);
     }
 
     [Fact]
@@ -49,9 +49,15 @@ public sealed class QuestBoardTests
     {
         TestGame game = FullFort.LeavingFor(new("the-captured-fort"), new("melee"), new("ranged"), new("magic"));
         Assert.Null(Why());
+        game.Must(new CallBackSquad());
+        Assert.Equal("board/not-sent", Why());
+        EndOfWeekView ends = game.Now.EndOfWeek(null);
+        Assert.Null(ends.Quest);
+        game.Must(ends.Waits!);
+        Assert.Equal((null, true), (Why(), game.Now.EndOfWeek(null) is { Quest.IsSent: true, Waits: null }));
         game.Must(new TakeFromSquad(game.Now.PlanNow().Squad[0].Unit));
         Assert.Equal("board/needs-people", Why());
-        game.Must(new PickQuest(null));
+        game.Must(new ClearSquad());
         Assert.Equal("board/none-picked", Why());
 
         string? Why() => game.Now.FortPageView(null).Menus.Single(menu => menu.To == Goes.Quests).Warns?.Why.Key;

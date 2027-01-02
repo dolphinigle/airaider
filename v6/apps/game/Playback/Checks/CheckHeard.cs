@@ -19,7 +19,7 @@ internal sealed class CheckHeard(Heard heard, CheckStop stop) : IDisposable
     public void Lay(Timeline time, double begins)
     {
         (double first, double second, double last) = (CheckBeats.Hits[0], CheckBeats.Hits[1], CheckBeats.Last);
-        bool isWood = stop.About?.Sounds.Struck is null or "wood", isBlade = stop.How.Pose == CurioPose.Attack && isWood && _how.Ready[0].StartsWith("check/", StringComparison.Ordinal);
+        bool isWood = stop.About?.Sounds.Struck is null or "struck/wood", isBlade = stop.How.Pose == CurioPose.Attack && isWood && _how.Ready[0].StartsWith("check/", StringComparison.Ordinal);
         float hard = .4f + .6f * Shakes;
         foreach ((int number, double ready) in CheckBeats.Ready.Index()) At(ready - .02, _how.Ready[number % _how.Ready.Length], .9f + .1f * number);
         At(CheckBeats.Falls + .18, Thump, .55f);
@@ -27,7 +27,7 @@ internal sealed class CheckHeard(Heard heard, CheckStop stop) : IDisposable
         {
             At(strikes - (hit == 2 ? .16 : .14), Whoosh, (.5f + .15f * hit) * hard);
             At(strikes, StrokeOf(hit, isBlade), hit == 0 ? .9f : 1);
-            if (stop.How.Pose == CurioPose.Attack && !isWood) At(strikes, $"struck/{stop.About!.Sounds.Struck}", .9f);
+            if (stop.How.Pose == CurioPose.Attack && !isWood) At(strikes, stop.About!.Sounds.Struck, .9f);
             if (isBlade && hit < 2) At(strikes, Clang, .35f + .1f * hit);
         }
         At(first + .03, "check/sharp-run", .3f);

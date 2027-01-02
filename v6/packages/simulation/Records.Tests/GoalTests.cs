@@ -45,9 +45,9 @@ public sealed class GoalTests
         Assert.False(IsDone(game, "introduction-to-fame", "assign-a-worker-to-a-prestige-building"));
         game.Must(new GiveJob(ann, Gladiator));
         Assert.True(IsDone(game, "introduction-to-fame", "assign-a-worker-to-a-prestige-building"));
-        Assert.False(IsDone(game, "introduction-to-morale", "get-a-merc-to-level-4"));
+        Assert.False(IsDone(game, "introduction-to-morale", "get-a-merc-to-level-2"));
         game.Knows(ann, "melee", 4);
-        Assert.True(IsDone(game, "introduction-to-morale", "get-a-merc-to-level-4"));
+        Assert.True(IsDone(game, "introduction-to-morale", "get-a-merc-to-level-2"));
         Assert.False(IsDone(game, "introduction-to-terror", "get-a-thrall-to-level-4"));
     }
 
@@ -81,7 +81,7 @@ public sealed class GoalTests
         TestGame game = FullFort.New();
         FullFort.PlanTheHardest(game);
         Seq<Fact> week = game.Must(new EndWeek());
-        foreach ((string goal, string step) in new[] { ("the-first-quest", "end-the-week-to-send-the-squad"), ("the-first-contract", "complete-a-contract-for-a-client"), ("more-contracts", "complete-a-contract-for-goods"),
+        foreach ((string goal, string step) in new[] { ("the-first-quest", "end-the-week"), ("the-first-contract", "complete-a-contract-for-a-client"), ("more-contracts", "complete-a-contract-for-goods"),
             ("the-first-vacation", "have-a-merc-on-vacation-for-a-week"), ("more-production", "make-a-good-out-of-another-good") })
             Assert.True(IsDone(game, goal, step) || week.Any(fact => IsDone(game, goal, step, fact)), $"{goal}: {step}");
         Find[] found = [new(new(1), FindKind.Recruit, Stars(3), default!, 1), new(new(2), FindKind.Relic, Stars(5), default!, 1)];

@@ -25,7 +25,7 @@ public static class Promising
         return reading.DutyOf(merc) switch
         {
             { Kind: DutyKind.Planned } => Because("trade/in-the-squad"),
-            { IsAway: true } when reading.SideQuestOf(merc)?.Id != id => Because("trade/away"),
+            not null when reading.SideQuestOf(merc)?.Id != id => Because("trade/away"),
             _ => null,
         };
 

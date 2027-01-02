@@ -38,7 +38,7 @@ What is asked is a language of four (`Asked`):
 | `BuyMissing(for: a command with a cost)` | nothing is missing; the Market doesn't sell a missing good; not enough gold for the cost and the goods together; and whatever that command is refused for | the goods missing, each rounded up to whole gold; then carries out that command, in the same step | as that command |
 | `StockUp(a week's use)` | as `BuyGoods`; not in the weeks before the shut season; nothing is missing, or no gold for even one | goods for 4 weeks of use, each as far as the gold goes, never into debt (1520). The week's use is handed in by the view, from Week's `Forecast` *(Claude's: Trade stands below Week)* | no |
 | `Deliver(side quest)` | over; promised already; not enough goods | sets the goods aside | `TakeBack` |
-| `Lend(side quest, merc)` | over; not a merc; skill below the asked level; in the planned squad; on another loan; leaving this week; ill in bed or resting. *Manpower refuses nothing here: over the limit, End week waits (1121)* | the merc is away the whole week. Another one in their place: the first is free again | `TakeBack` |
+| `Lend(side quest, merc)` | over; not a merc; skill below the asked level; in the squad that was sent; on another loan; leaving this week; ill in bed or resting. *Manpower refuses nothing here: over the limit, End week waits (1121)* | the merc is away the whole week. Another one in their place: the first is free again | `TakeBack` |
 | `HandOver(side quest, captive)` | over; they want somebody else (skill, star, level, `Besides`); on the run; in a lesson; promised to another; leaving | the captive, at the End week at which they obey. **Who doesn't yet is trained for it, before all others** and whatever their mark says *(Claude's: one command for both, as the player wants the same thing)* | `TakeBack` |
 | `HandOverRelic(side quest, relic)` | over; another type; promised already; on the combinator | the relic, at End week; whoever holds it keeps it until then | `TakeBack` |
 | `TakeBack(side quest)` | nothing is promised | no | |
@@ -170,7 +170,7 @@ Every worked example is worked out by hand from v5's code and numbers. The peg i
 
 ## 12. Doesn't fit yet
 
-Nothing. "Not in the planned squad" is Work's `Duty` of the kind *planned*; which goods were ever made, and since when, is Work's `EverMade`, `FirstMadeIn`.
+Nothing. "Not in the squad that was sent" is Work's `Duty` of the kind *planned*; which goods were ever made, and since when, is Work's `EverMade`, `FirstMadeIn`.
 
 ## 13. Questions for the designer
 

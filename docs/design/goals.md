@@ -30,8 +30,8 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 "The big weekly adventure."
 1. Build the Map Room
 1. Pick a quest on the quest board
-1. Choose a squad for the quest
-1. End the week to send the squad
+1. Choose a squad and send it
+1. End the week
 1. Win a quest
 
 **A real fighter**: after Introduction to Production; any order. Appears: when “Introduction to Production” is done.
@@ -73,7 +73,7 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 
 **Defend the fort**: unlocked when you first reach Prestige rung 6; in order. Appears: when you first reach Prestige rung 6.
 "From now on, raiders sometimes come for your gold. A raid waits on the quest board for four weeks: send a squad to fight it off. If you lose or do nothing, you lose gold and Morale."
-1. Choose a squad to fight the raiders
+1. Send a squad to fight the raiders
 1. Beat the raiders
 
 **Runaways**: unlocked the first time somebody runs away; any order. Appears: the first time somebody runs away.

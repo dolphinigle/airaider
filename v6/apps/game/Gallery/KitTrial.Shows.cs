@@ -58,7 +58,7 @@ internal sealed partial class KitTrial
         await Until(() => !open.IsGroundOnTop);
         await ToTheFort();
         await Until(() => open.IsPointing);
-        Must(Light() is { Bright.Count: 2, Labels.Count: 2 } && fort.MenuAt(Goes.Quests) is not null, "what has opened with it is shown in the menu", Light()?.Bright.Count);
+        Must(Light() is { Bright.Count: 1, Labels.Count: 1 } && fort.MenuAt(Goes.Quests) is not null, "what has opened with it is shown in the menu", Light()?.Bright.Count);
         await Look("new-in-the-menu");
         await Key(Godot.Key.Escape);
         Must(!open.IsPointing, "Escape ends that, too");

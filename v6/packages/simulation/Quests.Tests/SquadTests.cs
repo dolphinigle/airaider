@@ -52,26 +52,76 @@ public sealed class SquadTests
         Assert.Equal((_medium.Id, 0), (_game.Now.PlanNow().Quest, Squad().Length));
     }
 
+    /// <summary>Until Send is pressed a squad is a choice and nothing more (D-1103 point 4789).</summary>
     [Fact]
-    public void OnlyAFullSquadWithAMercLeavesItsWork()
+    public void OnlyASquadThatWasSentLeavesItsWork()
+    {
+        Assert.Equal("quests/needs-people", _game.Refused(new SendSquad(_medium.Id)));
+        _game.Must(new PickQuest(_easy.Id));
+        Assert.True(Holds(new QuestIsPicked()));
+        _game.Must(new PutInSquad(_cid, 1));
+        Assert.Equal("quests/needs-a-merc", _game.Refused(new SendSquad(_easy.Id))); // a thrall alone
+        _game.Must(new PutInSquad(_ann, 1));
+        Assert.Equal((true, null, false), (_game.Now.IsSquadReady(_easy.Id), _game.Now.DutyOf(_ann), Holds(new SquadIsSent())));
+        Assert.Contains(_game.Now.Choices(_easy.Id), choice => choice.Command == new SendSquad(_easy.Id));
+        _game.Must(new SendSquad(_easy.Id));
+        Assert.Equal((DutyKind.Planned, true, false), (_game.Now.WhyAway(_ann), Holds(new SquadIsSent { AtHome = false }), Holds(new SquadIsSent { AtHome = true })));
+        Assert.Equal("quests/is-sent", _game.Refused(new SendSquad(_easy.Id)));
+        _game.Must(new CallBackSquad());
+        Assert.Equal((null, Plan.None), (_game.Now.DutyOf(_ann), _game.Now.SentNow()));
+        Assert.Equal([_ann], Squad()); // still chosen
+        Assert.Equal("quests/nobody-is-sent", _game.Refused(new CallBackSquad()));
+    }
+
+    [Fact]
+    public void EachQuestKeepsItsSquadAndOneIsSent()
     {
         _game.Must(new PickQuest(_easy.Id));
-        _game.Must(new PutInSquad(_cid, 1));
-        Assert.Equal((false, DutyKind.Planned), (_game.Now.IsAway(_cid), _game.Now.DutyOf(_cid)!.Kind)); // a thrall alone
-        Assert.False(_game.Now.IsSquadReady());
         _game.Must(new PutInSquad(_ann, 1));
-        Assert.Equal((true, true), (_game.Now.IsAway(_ann), _game.Now.IsSquadReady()));
-        Assert.True(_game.Now.Holds([new SquadIsPlanned(IsFull: true)], Cast.Nobody));
-        _game.Must(new PickQuest(_medium.Id)); // it takes three
-        Assert.Equal((false, 1), (_game.Now.IsAway(_ann), Squad().Length));
-        _game.Must(new PutInSquad(_bob, 2));
-        _game.Must(new PutInSquad(_cid, 3));
-        Assert.True(_game.Now.IsAway(_cid));
-        _game.Must(new PickQuest(_easy.Id)); // and this one again only the first
+        _game.Must(new SendSquad(_easy.Id));
+        Going(_ann, _bob, _cid);
+        Assert.Equal((true, null), (_game.Now.IsSent(_easy.Id), _game.Now.DutyOf(_bob)));
+        _game.Must(new PickQuest(_easy.Id));
         Assert.Equal([_ann], Squad());
-        Assert.Null(_game.Now.DutyOf(_bob));
+        _game.Must(new SendSquad(_medium.Id)); // in place of the other
+        Assert.Equal((_medium.Id, DutyKind.Planned), (_game.Now.SentNow().Quest, _game.Now.WhyAway(_cid)));
         _game.Must(new PickQuest(null));
-        Assert.Null(_game.Now.DutyOf(_ann));
+        Assert.True(_game.Now.IsSent(_medium.Id));
+        _game.Leaves();
+        Assert.Empty(_game.Now.ChosenFor(_easy.Id)); // a new week, a new choice
+    }
+
+    [Fact]
+    public void ASquadThatChangesIsSentAgain()
+    {
+        _game.Hold(("stone", 1000));
+        Going(_ann, _bob, _cid);
+        Sent();
+        _game.Must(new Pack(_ann, Whetstone));
+        NotSent();
+        _game.Must(new PutInSquad(_ann, 2));
+        NotSent();
+        _game.Must(new PutInSquad(_dag, 3));
+        NotSent();
+        _game.Must(new TakeFromSquad(_dag));
+        NotSent();
+        _game.Must(new PutInSquad(_dag, 3));
+        Sent();
+        _game.Do(change => change.Leave(_dag, Departure.Dismissed));
+        NotSent();
+
+        void Sent()
+        {
+            _game.Must(new SendSquad(_medium.Id));
+            Assert.All(Squad(), unit => Assert.Equal(DutyKind.Planned, _game.Now.WhyAway(unit)));
+        }
+
+        void NotSent()
+        {
+            Assert.Null(_game.Now.SentNow().Quest);
+            Assert.All(_game.Now.Company(), unit => Assert.Null(_game.Now.DutyOf(unit)));
+            if (_game.Now.IsSquadReady(_medium.Id)) Sent();
+        }
     }
 
     [Fact]
@@ -108,8 +158,9 @@ public sealed class SquadTests
     {
         _game.Must(new PickQuest(_easy.Id));
         _game.Must(new PutInSquad(_ann, 1));
+        _game.Must(new SendSquad(_easy.Id));
         Assert.Contains(new QuestGone(_easy, Ending.TakenAway), _game.Do(change => change.RemoveCard(_easy.Id)));
-        Assert.Equal((Plan.None, null), (_game.Now.PlanNow(), _game.Now.DutyOf(_ann)));
+        Assert.Equal((Plan.None, Plan.None, null), (_game.Now.PlanNow(), _game.Now.SentNow(), _game.Now.DutyOf(_ann)));
         Assert.Equal("quests/gone", _game.Refused(new PickQuest(_easy.Id)));
     }
 
@@ -173,6 +224,8 @@ public sealed class SquadTests
         _game.Must(new PickQuest(_medium.Id));
         foreach (Id<Unit> unit in squad) _game.Must(new PutInSquad(unit, 3));
     }
+
+    private bool Holds(Condition one) => _game.Now.Holds([one], Cast.Nobody);
 
     private Id<Unit>[] Squad() => [.. _game.Now.PlanNow().Squad.Select(goer => goer.Unit)];
 

@@ -28,7 +28,7 @@ internal sealed partial class SquadPage : Screen<SquadSheet>
     private readonly PictureBox _wood;
     private readonly Ornament _bar, _frame;
     private readonly SignButton _back;
-    private readonly WordButton _clear, _auto, _send;
+    private readonly WordButton _clear, _auto, _send, _callsBack;
     private const double StampIsSeen = .6;
     private readonly Words _called;
     private readonly NoticeCard _notice;
@@ -54,6 +54,7 @@ internal sealed partial class SquadPage : Screen<SquadSheet>
         _clear = new(kit, Line.Of("board/clear"), () => playing.Does(new ClearSquad()));
         _auto = new(kit, Line.Of("board/auto-pick"), Fill);
         _send = new(kit, Line.Of("board/send"), Send, Deed.Main, ButtonSize.Large);
+        _callsBack = new(kit, Line.Of("board/call-back"), () => playing.Does(new CallBackSquad()), size: ButtonSize.Large) { Visible = false };
         _notice = new(kit, _ => { }) { HasChance = false };
         _win = new(kit, null, Line.Of("board/win"));
         _hurt = new(kit, "quest-and-route/injury-chance", Line.Of("board/injury"));
@@ -68,7 +69,7 @@ internal sealed partial class SquadPage : Screen<SquadSheet>
 
     public override void _Ready()
     {
-        foreach (Control part in new Control[] { _wood, _back, _called, _notice, _bar, _middle, _frame, _win, _hurt, _clear, _auto, _send, _picker, _items, _hand, _skip }) AddChild(part);
+        foreach (Control part in new Control[] { _wood, _back, _called, _notice, _bar, _middle, _frame, _win, _hurt, _clear, _auto, _send, _callsBack, _picker, _items, _hand, _skip }) AddChild(part);
         _skip.GuiInput += happened =>
         {
             if (happened is InputEventMouseButton { Pressed: true }) Sent();
@@ -93,6 +94,7 @@ internal sealed partial class SquadPage : Screen<SquadSheet>
         bool isFull = sheet.Notice.Squad.Count >= sheet.Notice.Size;
         _auto.WhyNot = isFull && game.Refuse(new AutoSquad(sheet.Notice.Squad)) is { } no ? [no.Why] : [];
         _auto.IsWorking = !isFull && !_answers.Fits(sheet.Notice.Id).IsKnown;
+        (_send.Visible, _callsBack.Visible, _notice.IsSent) = (!sheet.Notice.IsSent, sheet.Notice.IsSent, sheet.Notice.IsSent);
         _send.WhyNot = sheet.Lacks switch { SquadLacks.People => [Line.Of("board/needs-people")], SquadLacks.AMerc => [Line.Of("board/needs-a-merc")], _ => [] };
     }
 
@@ -159,11 +161,16 @@ internal sealed partial class SquadPage : Screen<SquadSheet>
 
     private bool IsLeaving => _skip.Visible;
 
-    /// <summary>They cheer, one of them shouts, they walk out and the notice is stamped: about four seconds.</summary>
+    /// <summary>Only now they are sent (D-1103 point 4789). They cheer, one of them shouts, they walk out and the notice is stamped: about four seconds.</summary>
     internal async void Send()
     {
         OpenItems(null);
         _skip.Visible = true;
+        if (!_playing.Does(new SendSquad(View.Notice.Id)))
+        {
+            _skip.Visible = false;
+            return;
+        }
         Shout? shout = await _answers.Shouts();
         if (!IsInstanceValid(this) || !IsLeaving || _stage is not { } stage) return;
         // The route makes room for what is said.
@@ -217,14 +224,14 @@ internal sealed partial class SquadPage : Screen<SquadSheet>
         (_win.Position, _hurt.Position) = (new(middle + 14, bar), new(middle + Gauge.Wide + 26, bar));
         // Send at the end, and before it Clear over Auto-Pick.
         foreach (WordButton button in new[] { _auto, _clear }) button.Size = button.CustomMinimumSize;
-        _send.Size = SendSize;
+        _send.Size = _callsBack.Size = SendSize;
         float end = middle + seats - 18 - _send.Size.X, half = bar + Gauge.Wide / 2, wide = Math.Max(_auto.Size.X, _clear.Size.X);
-        _send.Position = new(end, half - _send.Size.Y / 2);
+        _send.Position = _callsBack.Position = new(end, half - _send.Size.Y / 2);
         (_clear.Size, _auto.Size) = (new(wide, _clear.Size.Y), new(wide, _auto.Size.Y));
         (_clear.Position, _auto.Position) = (new(end - 14 - wide, half - 5 - _clear.Size.Y), new(end - 14 - wide, half + 5));
         if (!HasView || _playing.Game() is not { } game) return;
         float sharpness = GetViewport().GetStretchTransform().Scale.X;
-        _notice.Show(View.Notice, game.QuestBoardView().Season, null, isPlanned: false, skill => game.NameOf(skill), sharpness);
+        _notice.Show(View.Notice, game.QuestBoardView().Season, null, skill => game.NameOf(skill), sharpness);
         foreach (SeatColumn seat in _seats)
         {
             SquadSeat of = View.Seats[_seats.IndexOf(seat)];
