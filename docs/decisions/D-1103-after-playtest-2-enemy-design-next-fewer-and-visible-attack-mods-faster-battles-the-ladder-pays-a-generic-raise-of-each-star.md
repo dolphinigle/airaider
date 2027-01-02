@@ -9056,3 +9056,5 @@ Next: the remaining concept art (concept-art.md section 7).
 4539. **Making a character: the pointer on a trait says what the trait does** (2 January 2027, the designer, to folder 4, playing 0.6.4; for folder 1). Verbatim: "on character c reator, hovering on a traits hould tell its effect".
 
 4540. **The button "Describe" is called "Change details"** (2 January 2027, the designer, to folder 4, playing 0.6.4; for folder 1). Verbatim: "Descirbe should be changed to: "Change details"".
+
+4541. **That button may also be "Edit details"; and a rolled person comes with a random bio, the same kind as the mercs' own, never an empty one** (2 January 2027, the designer, to folder 4, playing 0.6.4; for folder 1). Verbatim: "ore dit detials"; "also it should give a random Bio"; "not just empty it"; "the same bio as mercs". *Claude's:* the button says "Edit details", the shorter one.
