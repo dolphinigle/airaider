@@ -66,7 +66,7 @@ public sealed record SkillView(Key<Skill> Skill, int Own, Amount Now, Star Star,
 }
 
 /// <summary>The red stamp over the face of somebody who isn't to be had (3713, 3715).</summary>
-public enum StampKind { Away, Busy, Sold, Leaves, Retires }
+public enum StampKind { OnQuest, OnLoan, Away, Busy, Sold, Leaves, Retires }
 
 /// <param name="Weeks">Until they are back, with this one. None: nobody knows, or it is over with this week.</param>
 public sealed record StampView(StampKind Kind, Line Why, int? Weeks);
@@ -153,9 +153,9 @@ public static class PeopleShown
         (StampKind kind, Line why) = duty.Kind switch
         {
             DutyKind.InLesson => (StampKind.Busy, Line.Of("people/in-lesson")),
-            DutyKind.OnLoan => (StampKind.Away, Line.Of("people/on-loan")),
+            DutyKind.OnLoan => (StampKind.OnLoan, Line.Of("people/on-loan")),
             DutyKind.Escaped => (StampKind.Away, Line.Of("people/escaped")),
-            _ => (StampKind.Away, Line.Of("people/on-quest")),
+            _ => (StampKind.OnQuest, Line.Of("people/on-quest")),
         };
         return new(kind, why, duty.Until is { } until ? until - reading.Week() + 1 : null);
     }

@@ -45,9 +45,9 @@ public sealed class PeopleTests
     }
 
     [Theory]
-    [InlineData(DutyKind.OnQuest, 3, StampKind.Away, 3)]
+    [InlineData(DutyKind.OnQuest, 3, StampKind.OnQuest, 3)]
     [InlineData(DutyKind.InLesson, null, StampKind.Busy, null)]
-    [InlineData(DutyKind.OnLoan, 1, StampKind.Away, 1)]
+    [InlineData(DutyKind.OnLoan, 1, StampKind.OnLoan, 1)]
     public void AStampSaysWhoIsntToBeHadAndForHowLong(DutyKind kind, int? weeks, StampKind stamp, int? shown)
     {
         TestGame game = New();
@@ -78,7 +78,7 @@ public sealed class PeopleTests
         game.Do(change => change.SetDuty(ann, new(DutyKind.Planned)));
         Assert.Null(game.Now.PersonView(ann).Stamp);
         game.Do(change => change.SetDuty(ann, new(DutyKind.Planned) { IsSquadFull = true }));
-        Assert.Equal(StampKind.Away, game.Now.PersonView(ann).Stamp!.Kind);
+        Assert.Equal(StampKind.OnQuest, game.Now.PersonView(ann).Stamp!.Kind);
     }
 
     [Fact]

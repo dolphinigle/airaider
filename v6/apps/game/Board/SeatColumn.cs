@@ -50,7 +50,7 @@ internal sealed partial class SeatColumn : Control
         Number("damage-types/" + who.Element, Line.Of("board/damage"), Numbers.Rounded(who.Damage), Edge + 84, who.Match switch { Fight.Match.Weak => true, Fight.Match.Resisted => false, _ => null }, new Topic.OfDamage(who.Element));
         Checks(who, nameOf);
         ItemChoice? carries = seat.Items.FirstOrDefault(item => item.Item == who.Item);
-        ItemBox box = new(_kit, carries, () => _items(seat.Place)) { Position = new(Edge, Whole.Y - ItemHigh - Edge), Size = new(Whole.X - 2 * Edge, ItemHigh) };
+        ItemBox box = new(_kit, carries, seat.Who is not null && seat.Items.Count == 0, () => _items(seat.Place)) { Position = new(Edge, Whole.Y - ItemHigh - Edge), Size = new(Whole.X - 2 * Edge, ItemHigh) };
         _hand.Binds(box, who.Item, seat.Place, onto: seat.Place);
         AddChild(box);
 
@@ -100,11 +100,14 @@ internal sealed partial class ItemBox : Pressable
 {
     private readonly ItemChoice? _item;
 
-    public ItemBox(KitTools kit, ItemChoice? item, Action opens) : base(kit, opens)
+    /// <param name="isLocked">There is nothing they could carry yet (D-1103 point 4682).</param>
+    public ItemBox(KitTools kit, ItemChoice? item, bool isLocked, Action opens) : base(kit, opens)
     {
         _item = item;
+        Line says = item?.Name ?? (isLocked ? Line.Of("board/item-locked") : Line.Of("board/no-item"));
+        if (isLocked) WhyNot = [says];
         if (item is not null) AddChild(new Icon(kit, "battle-items/" + item.Item, null) { CustomMinimumSize = Vector2.Zero, Position = new(7, 7), Size = new(60, 60) });
-        AddChild(new Words(kit, item?.Name ?? Line.Of("board/no-item"), TextSize.Plain, item is null ? Weight.Plain : Weight.Bold) { Ink = item is null ? Colours.Faint : Colours.Ink, Wraps = true, Position = new(item is null ? 20 : 74, 8), Size = new(item is null ? 198 : 156, 58) });
+        AddChild(new Words(kit, says, TextSize.Plain, item is null ? Weight.Plain : Weight.Bold) { Ink = item is null ? Colours.Faint : Colours.Ink, Wraps = true, Position = new(item is null ? 20 : 74, 8), Size = new(item is null ? 198 : 156, 58) });
     }
 
     public override void _Draw()
