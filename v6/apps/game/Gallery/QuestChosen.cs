@@ -2,6 +2,7 @@ using System.Diagnostics;
 using Godot;
 using Misfits.Core;
 using Misfits.Game.Board;
+using Misfits.Game.Fort.Page;
 using Misfits.Game.Kit.Pieces;
 using Misfits.Game.Screens;
 using Misfits.Quests;
@@ -80,6 +81,9 @@ internal sealed partial class KitTrial
         await Click(Middle(In<QuestsPage, WordButton>()[2]));
         Must(In<QuestsPage, SquadPage>().Count == 1, "Send first lets them shout and walk out");
         await Click(Middle(page));
-        Must(In<QuestsPage, BoardPage>().Count == 1 && In<QuestsPage, NoticeCard>().Single(card => card.IsSent).Id == quest, "a press ends it: the board is back, with that notice stamped");
+        Must(open.IsGroundOnTop, "a press ends it, and the fort is there again (4592)");
+        open.GetTree().Root.FindChildren("*", owned: false).OfType<FortPage>().First().GoTo(Goes.Quests);
+        await Settle(40);
+        Must(In<QuestsPage, NoticeCard>().Single(card => card.IsSent).Id == quest, "on the board that notice is stamped");
     }
 }

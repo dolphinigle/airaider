@@ -26,7 +26,7 @@ internal sealed partial class BoardTrial : Node
     private BoardTrial(KitTools kit, Action closes)
     {
         kit.Book.Game = _game.Reading;
-        _page = new(kit, new(() => _game.Reading, command => _game.Do(command).Refused is null, (_, _, _) => { }, _ => { }, _ => { }), new(quest => _game.Ask(Chances.OfCard, quest), quest => _game.Ask(Fitting.OfCard, quest), () => Shout.Of(_game.Reading, new(ContentHere.Folder, "en")), _ => { }), _ => { }, closes);
+        _page = new(kit, new(() => _game.Reading, command => _game.Do(command).Refused is null, (_, _, _) => { }, _ => { }, _ => { }), new(quest => _game.Ask(Chances.OfCard, quest), quest => _game.Ask(Fitting.OfCard, quest), () => Shout.Of(_game.Reading, new(ContentHere.Folder, "en")), _ => { }), _ => { }, closes, closes);
     }
 
     /// <returns>Whether every chance on it is worked out.</returns>

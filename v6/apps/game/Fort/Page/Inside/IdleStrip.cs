@@ -130,26 +130,23 @@ internal sealed partial class IdleStrip : Control
     }
 }
 
-/// <summary>Somebody with nothing to do: face, level, and for how long. Whoever may not come is pale, under a lock.</summary>
+/// <summary>Somebody with nothing to do: face, level, and for how long.</summary>
 internal sealed partial class IdleCard : Control
 {
     private static readonly Rect2 Portrait = new(11, 8, 116, 118), Number = new(8, 130, 122, 42);
     private readonly Texture2D _paper;
-    private readonly bool _mayNot;
 
     public IdleCard(KitTools kit, IdlerView of)
     {
-        (_paper, _mayNot, TextureFilter) = (UnitCard.PaperOf(of.Who.Star), of.WhyNot is not null, TextureFilterEnum.LinearWithMipmaps);
+        (_paper, TextureFilter) = (UnitCard.PaperOf(of.Who.Star), TextureFilterEnum.LinearWithMipmaps);
         CustomMinimumSize = Size = WorkerCard.Whole;
         MouseDefaultCursorShape = CursorShape.PointingHand;
         Line name = Line.Of("kit/name", ("name", of.Who.Name));
-        this.Tells(kit, of.WhyNot is { } why ? new(name, why) : new(name));
-        if (_mayNot) Material = Colours.Locked;
+        this.Tells(kit, new(name));
         this.Meets(kit, of.Who.Unit);
         Put(new FaceBox(kit, of.Who.Unit, of.Who.Look), Portrait);
-        AddChild(new LevelDisc(of.Who.Level) { Position = new(2, 2), Scale = new(1.15f, 1.15f), UseParentMaterial = _mayNot });
-        if (_mayNot) Put(new Icon(kit, "states-of-things-and-buildings/locked", null), Corner());
-        else if (of.Who.Standing == Units.Standing.Thrall) Put(new Icon(kit, Signs.Is + "thrall", null), Corner());
+        AddChild(new LevelDisc(of.Who.Level) { Position = new(2, 2), Scale = new(1.15f, 1.15f) });
+        if (of.Who.Standing == Units.Standing.Thrall) Put(new Icon(kit, Signs.Is + "thrall", null), Corner());
 
         const float Sign = 34;
         string says = kit.Book.Say(of.Weeks == 0 ? Line.Of("fort-page/inside/new-here") : RecoveryBlock.WeeksOf(of.Weeks));
@@ -165,7 +162,7 @@ internal sealed partial class IdleCard : Control
     private void Put(Control part, Rect2 where)
     {
         part.CustomMinimumSize = Vector2.Zero;
-        (part.Position, part.Size, part.UseParentMaterial, part.MouseFilter) = (where.Position, where.Size, _mayNot, MouseFilterEnum.Ignore);
+        (part.Position, part.Size, part.MouseFilter) = (where.Position, where.Size, MouseFilterEnum.Ignore);
         AddChild(part);
     }
 }

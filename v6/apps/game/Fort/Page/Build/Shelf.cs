@@ -44,7 +44,8 @@ internal sealed partial class Shelf : Control
     {
         if (Open == family) return;
         Open = family;
-        Fill();
+        // It may be told where to open before it has been shown anything.
+        if (_families.Count > 0) Fill();
     }
 
     public override void _Draw()
@@ -83,10 +84,10 @@ internal sealed partial class Shelf : Control
     }
 }
 
-/// <summary>One family, with how many of its buildings can be built now.</summary>
+/// <summary>One family, with how many of its buildings can be built now. Locked as long as all of them are: it says what opens the first.</summary>
 internal sealed partial class FamilyTab : Pressable
 {
-    private const float Picture = 40, Badge = 27;
+    private const float Picture = 40, Badge = 27, Lock = 28;
     private readonly Words _name;
     private readonly Words? _count;
     private readonly Vector2 _badge;
@@ -95,9 +96,16 @@ internal sealed partial class FamilyTab : Pressable
     {
         string name = kit.Book.Say(family.Name);
         float wide = Words.WidthOf(name, TextSize.Plain, Weight.Bold);
-        AddChild(new Icon(kit, IconOf(family.Family), null) { CustomMinimumSize = Vector2.Zero, Position = new(8, 6), Size = new(Picture, Picture) });
-        AddChild(_name = new(name, TextSize.Plain, Weight.Bold) { Ink = Colours.OnDark, Position = new(Picture + 14, 0), Size = new(wide, 52) });
+        bool isLocked = family.Opens is not null;
+        AddChild(new Icon(kit, IconOf(family.Family), null) { CustomMinimumSize = Vector2.Zero, Position = new(8, 6), Size = new(Picture, Picture), IsGrey = isLocked, Modulate = Colors.White with { A = isLocked ? .6f : 1 } });
+        AddChild(_name = new(name, TextSize.Plain, Weight.Bold) { Ink = isLocked ? Colours.OutOnDark : Colours.OnDark, Position = new(Picture + 14, 0), Size = new(wide, 52) });
         float all = Picture + 14 + wide + 14;
+        if (family.Opens is { } needs)
+        {
+            (WhyNot, Tip) = ([needs], new(family.Name));
+            AddChild(new Icon(kit, "states-of-things-and-buildings/locked", null) { CustomMinimumSize = Vector2.Zero, Position = new(all - 6, 12), Size = new(Lock, Lock) });
+            all += Lock;
+        }
         if (family.CanBuild > 0)
         {
             _badge = new(all + Badge / 2 - 4, 26);

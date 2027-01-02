@@ -7,13 +7,13 @@ using Misfits.Views;
 
 namespace Misfits.Game.Paper;
 
-/// <summary>Somebody's face, and beside it what they say.</summary>
+/// <summary>Somebody's face on the card of their rarity, and beside it what they say.</summary>
 internal sealed partial class RemarkBox : Control
 {
     private const float Near = 20, Tail = 13;
     private static readonly Vector2 Edge = new(18, 11);
     internal static readonly StyleBoxFlat Paper = Bubble();
-    private readonly PictureBox _face;
+    private readonly RarityFace _face;
     private readonly Words _says;
     private readonly float _side;
 
@@ -23,7 +23,7 @@ internal sealed partial class RemarkBox : Control
     public RemarkBox(KitTools kit, RemarkView by, SpokenLine line, float side, TextSize letters = TextSize.Plain, bool onLeft = true)
     {
         (_side, MouseFilter) = (side, MouseFilterEnum.Ignore);
-        AddChild(_face = new PictureBox(kit, Faces.Painted(by.Look.Name, line.Expression?.Name), fills: true) { Size = new(side, side) }.Meets(kit, by.Remark.By, onLeft));
+        AddChild(_face = new RarityFace(kit, by.Look.Name, by.Star, new(side, side), line.Expression?.Name).Meets(kit, by.Remark.By, onLeft));
         AddChild(_says = new(line.Says, letters, Weight.Bold) { Wraps = true });
         Resized += Place;
     }
@@ -35,7 +35,6 @@ internal sealed partial class RemarkBox : Control
 
     public override void _Draw()
     {
-        DrawRect(new Rect2(_face.Position, _face.Size).Grow(3), Colours.Ink);
         // No wider than its words need.
         float wide = Math.Min(TextWide(Size.X), Words.WidthOf(_says.Text, TextSize.Strong, Weight.Bold)) + 2 * Edge.X, left = _side + Near, middle = Size.Y / 2;
         DrawStyleBox(Paper, new(left, _says.Position.Y - Edge.Y, wide, _says.Size.Y + 2 * Edge.Y));

@@ -45,6 +45,19 @@ public sealed class QuestBoardTests
     }
 
     [Fact]
+    public void TheMenuWarnsWhileNobodyGoes()
+    {
+        TestGame game = FullFort.LeavingFor(new("the-captured-fort"), new("melee"), new("ranged"), new("magic"));
+        Assert.Null(Why());
+        game.Must(new TakeFromSquad(game.Now.PlanNow().Squad[0].Unit));
+        Assert.Equal("board/needs-people", Why());
+        game.Must(new PickQuest(null));
+        Assert.Equal("board/none-picked", Why());
+
+        string? Why() => game.Now.FortPageView(null).Menus.Single(menu => menu.To == Goes.Quests).Warns?.Why.Key;
+    }
+
+    [Fact]
     public void AnybodyOfTheSquadCanBeTheOneWhoShouts()
     {
         TestGame game = FullFort.LeavingFor(new("the-captured-fort"), new("melee"), new("ranged"), new("magic"));

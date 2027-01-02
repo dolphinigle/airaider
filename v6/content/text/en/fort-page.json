@@ -37,6 +37,9 @@
     "war-room": "War Room",
     "journal": "Journal"
   },
+  "warns": {
+    "nobody-goes": "Nobody on a quest this week"
+  },
   "opens": {
     "mail-room": "Opens when someone has retired",
     "captives": "Opens with a Prison or your first captive",
@@ -316,7 +319,6 @@
     "skill": "Ask for a skill",
     "people": "Ask for people",
     "surely": "{chance} likely",
-    "needs": "Needs {upgrade}",
     "all-recruits": "Ask this for all recruits, not only from here",
     "all-captives": "Ask this for all captives, not only from here",
     "found": "Found, not opened yet"

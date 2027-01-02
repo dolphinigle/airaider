@@ -42,13 +42,13 @@ public sealed class SearchTests
     }
 
     [Fact]
-    public void WhatItCannotAskForYetNamesItsUpgrade()
+    public void WhatItCannotAskForYetIsNotThere()
     {
         TestGame game = Company.With(Inn, 4);
         NoticeView notice = Of(game, Inn).Notice;
-        Assert.Equal((game.Now.NameOf(Sign), game.Now.NameOf(Races), null), (notice.SkillNeeds, notice.PeopleNeeds, notice.Surely));
+        Assert.Equal((null, null), (notice.SkillSurely, notice.Surely));
         notice = Of(Company.With(Inn, 4, Sign, Races), Inn).Notice;
-        Assert.Equal((null, null), (notice.SkillNeeds, notice.PeopleNeeds));
+        Assert.NotNull(notice.SkillSurely);
         Assert.Equal(Share.Percent(80), notice.Surely);
     }
 

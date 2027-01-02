@@ -32,7 +32,7 @@ internal abstract partial class InsideSheet : Control
         { Holiday: not null } => new HolidaySheet(kit),
         { Classroom: not null } => new ClassroomSheet(kit, playing),
         { Lessons: not null } => new LessonsSheet(kit, playing),
-        { WarRoom: not null } => new WarRoomSheet(kit, playing),
+        { WarRoom: not null } => new WarRoomSheet(kit, playing, goes),
         { Arsenal: not null } => new ArsenalSheet(kit),
         { Embassy: not null } => new EmbassySheet(kit, playing, opens),
         { Contracts: not null } => new ContractsSheet(kit, playing, goes),

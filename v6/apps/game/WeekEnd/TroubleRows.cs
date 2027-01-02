@@ -182,7 +182,6 @@ internal sealed partial class SmallRow : Pressable
         if (_isNews) (MouseFilter, FocusMode) = (MouseFilterEnum.Ignore, FocusModeEnum.None);
         (string sign, Line says) = what switch
         {
-            SmallTrouble.NobodyWorks empty => (Signs.Of(empty.Building), Line.Of("end-week/nobody-works", ("building", empty.Name))),
             SmallTrouble.LessonWaits lesson => ("what-a-unit-is-or-does/teaching", lesson.Why),
             SmallTrouble.ThrallsSlip slip => ("company-numbers/control", Line.Of("end-week/slip", ("control", slip.Control), ("defiance", slip.Defiance))),
             SmallTrouble.WithoutACell cells => ("what-a-unit-is-or-does/captive", Line.Of("end-week/no-cell", ("many", Amount.Of(cells.HowMany)))),
@@ -228,7 +227,6 @@ internal sealed partial class SmallRow : Pressable
 
     private static Action? LeadsTo(SmallTrouble what, EndWeekWays ways) => what switch
     {
-        SmallTrouble.NobodyWorks empty => () => ways.Playing.Inside(empty.Building),
         SmallTrouble.LessonWaits => () => ways.Goes(Goes.Teaching),
         SmallTrouble.ThrallsSlip => () => ways.Goes(Goes.Terror),
         SmallTrouble.WithoutACell => () => ways.Goes(Goes.Captives),

@@ -20,11 +20,9 @@ public sealed record StarChance(int Stars, Share Chance);
 
 /// <summary>What the building asks for.</summary>
 /// <param name="Skills">One at most is asked for.</param>
-/// <param name="SkillSurely">How sure the skill is that is asked for.</param>
-/// <param name="SkillNeeds">The upgrade that lets it ask for a skill. None: it can.</param>
+/// <param name="SkillSurely">How sure the skill is that is asked for. None: it can't ask for one yet.</param>
 /// <param name="Surely">How sure it is that somebody is of one of the peoples and genders asked for. None: it can't ask yet.</param>
-/// <param name="PeopleNeeds">The upgrade that lets it ask for them. None: it can.</param>
-public sealed record NoticeView(Wish Now, Seq<Named<Skill>> Skills, Share SkillSurely, Line? SkillNeeds, Seq<PeopleChoice> Peoples, Share? Surely, Line? PeopleNeeds)
+public sealed record NoticeView(Wish Now, Seq<Named<Skill>> Skills, Share? SkillSurely, Seq<PeopleChoice> Peoples, Share? Surely)
 {
     /// <summary>The same notice with this skill asked for, or no longer.</summary>
     public Wish Turned(Key<Skill> skill) => Now with { Skill = Now.Skill == skill ? null : skill };
@@ -57,10 +55,8 @@ public static class SearchShown
         Key<Strength>? surely = reading.SuretyOf(building);
         bool canAskForSkill = reading.Able<AsksForSkill>().Any(able => able.Building.Kind == building);
         return new(reading.WishOf(building),
-            reading.Defs<Skill>().OrderBy(skill => skill.Group).ThenBy(skill => skill.Key).Select(skill => new Named<Skill>(skill.Key, reading.NameOf(skill.Key))).ToSeq(), reading.Def(numbers.AskedSkill).Chance, canAskForSkill ? null : Opens<AsksForSkill>(),
-            reading.Defs<People>().Select(people => new PeopleChoice(people.Key, reading.NameOf(people.Key), surely is null ? null : reading.Refuse(new SetWish(building, Wish.None with { Peoples = [people.Key] }))?.Why)).ToSeq(), surely is { } sure ? reading.Def(sure).Chance : null, surely is null ? Opens<AsksForPeople>() : null);
-
-        Line? Opens<T>() where T : Ability => reading.Defs<UpgradeKind>().Where(upgrade => upgrade.Building == building && upgrade.Can.OfType<T>().Any()).OrderBy(upgrade => upgrade.Tier).Select(upgrade => reading.NameOf(upgrade.Key)).FirstOrDefault();
+            reading.Defs<Skill>().OrderBy(skill => skill.Group).ThenBy(skill => skill.Key).Select(skill => new Named<Skill>(skill.Key, reading.NameOf(skill.Key))).ToSeq(), canAskForSkill ? reading.Def(numbers.AskedSkill).Chance : null,
+            reading.Defs<People>().Select(people => new PeopleChoice(people.Key, reading.NameOf(people.Key), surely is null ? null : reading.Refuse(new SetWish(building, Wish.None with { Peoples = [people.Key] }))?.Why)).ToSeq(), surely is { } sure ? reading.Def(sure).Chance : null);
     }
 
     /// <summary>What never comes is left out.</summary>

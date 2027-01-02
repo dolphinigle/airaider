@@ -24,7 +24,7 @@ internal sealed class HolidayMoves(Control page, IdleStrip strip, Func<HolidaySh
         return strip.IsVisibleInTree() ? strip.At(OnScreen(at))?.Who ?? sheet()?.At(OnScreen(at))?.Guest.Who : null;
     }
 
-    public Line? WhyNotHeld(PersonView who) => playing.Game()?.HolidayView().Idle.FirstOrDefault(one => one.Who.Unit == who.Unit)?.WhyNot;
+    public Line? WhyNotHeld(PersonView who) => null;
 
     public void Shake(PersonView who)
     {
@@ -47,8 +47,8 @@ internal sealed class HolidayMoves(Control page, IdleStrip strip, Func<HolidaySh
     public PlaceSays Over(Vector2 at, bool mustKnow = false)
     {
         Id<Unit> held = strip.Held!.Unit;
-        if (_leaves is { } place) return strip.At(OnScreen(at)) is { } idle ? Swaps(idle.WhyNot, idle.Who, () => place.ToVacation(idle.Who.Unit, held)) : Nowhere();
-        return sheet()?.At(OnScreen(at)) is var (theirs, guest) ? Swaps(null, guest.Who, () => theirs.ToVacation(held, guest.Who.Unit)) : Nowhere();
+        if (_leaves is { } place) return strip.At(OnScreen(at)) is { } idle ? Swaps(idle.Who, place.ToVacation(idle.Who.Unit, held)) : Nowhere();
+        return sheet()?.At(OnScreen(at)) is var (theirs, guest) ? Swaps(guest.Who, theirs.ToVacation(held, guest.Who.Unit)) : Nowhere();
     }
 
     public void LetGo()
@@ -65,8 +65,7 @@ internal sealed class HolidayMoves(Control page, IdleStrip strip, Func<HolidaySh
 
     public void Ask(PersonView who, Key<Skill> skill, Action<string> says) { }
 
-    private static PlaceSays Swaps(Line? whyNot, PersonView other, Func<Command> does) =>
-        new(whyNot is null ? Welcome.Best : Welcome.Refused, [[new NoteFace($"{other.Look}"), new NoteArrow(), new NoteWords(other.Name)]], whyNot is null ? does() : null, other.Unit);
+    private static PlaceSays Swaps(PersonView other, Command does) => new(Welcome.Best, [[new NoteFace($"{other.Look}"), new NoteArrow(), new NoteWords(other.Name)]], does, other.Unit);
 
     private PlaceSays Nowhere() => new(Welcome.None, [[new NoteWords(strip.Held!.Name)]], null, null);
 

@@ -88,21 +88,20 @@ internal sealed partial class TogglesPanel : RoomPanel
         Words name = new(_kit, toggle.Good.Name, TextSize.Plain, Weight.Heavy) { Ink = Colours.OnDark, GivesWay = true, SizeFlagsHorizontal = SizeFlags.ExpandFill };
         Control end = toggle.State switch
         {
-            ToggleState.Locked => Row(new TierBanner(toggle.Tier, 30), new Icon(_kit, "states-of-things-and-buildings/locked", null)),
             ToggleState.ForSale => new WordButton(_kit, Line.Of("fort-page/toggles/buy"), () => _does(toggle.Does!), Deed.Main, ButtonSize.Small, icon: "buttons/buy") { WhyNot = toggle.Does is null ? Missing(toggle) : [] },
             _ => new Kit.Pieces.Switch(_kit, toggle.State != ToggleState.Off, _ => _does(toggle.Does!)),
         };
         rows.AddChild(Row(name, end));
         HBoxContainer steps = Row();
-        foreach (StepView step in toggle.Steps) steps.AddChild(new StrengthButton(_kit, step, isOwned: toggle.State is not (ToggleState.ForSale or ToggleState.Locked), () => { if (step.Does is { } does) _does(does); }));
+        foreach (StepView step in toggle.Steps) steps.AddChild(new StrengthButton(_kit, step, isOwned: toggle.State != ToggleState.ForSale, () => { if (step.Does is { } does) _does(does); }));
         rows.AddChild(steps);
         if (toggle.State == ToggleState.ForSale) rows.AddChild(Build.Prices.Large(_kit, toggle.Price));
-        else if (toggle.State != ToggleState.Locked)
+        else
             rows.AddChild(Row(new Words(_kit, Line.Of("fort-page/toggles/takes", ("howMuch", toggle.Now.Takes)), TextSize.Small, Weight.Bold) { Ink = Colours.OnDark, GivesWay = true, SizeFlagsHorizontal = SizeFlags.ExpandFill },
                 new Words(_kit, toggle.State == ToggleState.Resting ? Line.Of("fort-page/toggles/rests") : Line.Of("fort-page/toggles/left", ("stock", good?.Stock ?? Amount.Zero)), TextSize.Small, Weight.Bold) { Ink = toggle.State == ToggleState.Out ? Colours.OutOnDark : Colours.OnDark }));
 
         Icon picture = new(_kit, "goods/" + toggle.Good.Key, null) { CustomMinimumSize = new(GoodSide, GoodSide) };
-        if (toggle.State is ToggleState.Off or ToggleState.Locked) picture.Material = Colours.Locked;
+        if (toggle.State == ToggleState.Off) picture.Material = Colours.Locked;
         box.AddChild(Row(picture, rows));
         return box;
     }

@@ -86,6 +86,12 @@ public static class QuestBoards
 
     public static QuestBoardView QuestBoardView(this Reading reading) => reading.Get(View);
 
+    /// <summary>Why nobody is on a quest this week, though there are quests (D-1103 point 4593). None: somebody goes, or there is nothing to go to.</summary>
+    internal static Line? WhyNobodyGoes(this Reading reading) =>
+        reading.Board().Count == 0 || reading.IsSquadReady() ? null
+        : reading.PlannedQuest() is not { } quest ? Line.Of("board/none-picked")
+        : reading.LacksOf(quest) == SquadLacks.People ? Line.Of("board/needs-people") : Line.Of("board/needs-a-merc");
+
     private static QuestNotice Notice(Reading reading, Quest quest)
     {
         Place place = reading.Def(quest.Place);

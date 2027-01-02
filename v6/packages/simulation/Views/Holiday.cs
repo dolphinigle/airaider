@@ -27,8 +27,7 @@ public sealed record VacationPlaceView(int Number, Seq<GuestView> Guests, int? F
 public sealed record GuestView(PersonView Who, int Weeks, bool IsHalf);
 
 /// <param name="Weeks">Behind them without anything to do.</param>
-/// <param name="WhyNot">Why they can't go on vacation at all.</param>
-public sealed record IdlerView(PersonView Who, int Weeks, Line? WhyNot);
+public sealed record IdlerView(PersonView Who, int Weeks);
 
 public static class HolidayShown
 {
@@ -41,11 +40,11 @@ public static class HolidayShown
         bool takesThralls = reading.TakesThralls();
         return new(
             Enumerable.Range(1, gives.ByTier[highest - 1]).Select(place => new VacationPlaceView(place, guests.Where(guest => guest.Place == place).Select(Of).ToSeq(), place <= open ? null : 1 + gives.ByTier.Index().First(tier => tier.Item >= place).Index)).ToSeq(),
-            reading.Here().Where(unit => reading.IsIdle(unit) && !reading.IsOnVacation(unit)).Select(Idler).OrderBy(one => one.WhyNot is not null).ThenByDescending(one => one.Weeks).ThenBy(one => one.Who.Unit).ToSeq(),
+            reading.Here().Where(unit => reading.IsIdle(unit) && !reading.IsOnVacation(unit) && (takesThralls || reading.Unit(unit).Standing == Standing.Merc)).Select(Idler).OrderByDescending(one => one.Weeks).ThenBy(one => one.Who.Unit).ToSeq(),
             Share.All - reading.The<VacationNumbers>().Uses);
 
         GuestView Of(Guest guest) => new(reading.PersonView(guest.Unit), reading.VacationWeeks(guest.Unit), reading.Unit(guest.Unit).Standing == Standing.Thrall);
-        IdlerView Idler(Id<Unit> unit) => new(reading.PersonView(unit), reading.IdleWeeks(unit), takesThralls || reading.Unit(unit).Standing == Standing.Merc ? null : Line.Of("vacation/no-thralls"));
+        IdlerView Idler(Id<Unit> unit) => new(reading.PersonView(unit), reading.IdleWeeks(unit));
     }
 
     /// <summary>What sends somebody idle there. A merc takes the whole place, whoever of two is pressed.</summary>

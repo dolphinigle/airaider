@@ -17,7 +17,7 @@ internal sealed partial class TogglePlate : Control
     public TogglePlate(KitTools kit, ToggleView toggle)
     {
         (View, MouseFilter, CustomMinimumSize, Size, TextureFilter) = (toggle, MouseFilterEnum.Ignore, Whole, Whole, TextureFilterEnum.LinearWithMipmaps);
-        bool isThere = toggle.State is not (ToggleState.ForSale or ToggleState.Locked);
+        bool isThere = toggle.State != ToggleState.ForSale;
         if (isThere)
         {
             _paper = new(toggle.State switch { ToggleState.On => Colours.Card, ToggleState.Resting => Colours.Paper, ToggleState.Out => Colours.Card, _ => Colours.Sunk },
@@ -25,13 +25,10 @@ internal sealed partial class TogglePlate : Control
         }
         Icon good = Put(kit, "goods/" + toggle.Good.Key, new((Whole.X - Picture) / 2, 7, Picture, Picture));
         if (toggle.State == ToggleState.Off) good.Material = Colours.Locked;
-        if (!isThere) good.Modulate = Colors.White with { A = toggle.State == ToggleState.Locked ? .45f : .8f };
+        if (!isThere) good.Modulate = Colors.White with { A = .8f };
         Rect2 strip = new(Edge, Whole.Y - Strip, Whole.X - 2 * Edge, Strip - Edge);
         switch (toggle.State)
         {
-            case ToggleState.Locked:
-                Say(TierBanner.Numerals[toggle.Tier - 1], strip, Colours.OnDark);
-                break;
             case ToggleState.ForSale:
                 PriceView? gold = toggle.Price.FirstOrDefault(price => price.What == Holdings.Gold);
                 string price = gold is null ? "" : Numbers.Rounded(gold.HowMuch);

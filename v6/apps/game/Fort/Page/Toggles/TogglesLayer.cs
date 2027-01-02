@@ -50,7 +50,7 @@ internal sealed partial class TogglesLayer : RoomLayer<TogglesOfView, TogglesPie
 
     /// <summary>What a press at this point does. None: nothing, or it only picks the building.</summary>
     public Command? DoesAt(Vector2 at) =>
-        ToggleAt(at) is { View: { State: not (ToggleState.ForSale or ToggleState.Locked) } toggle } plate ? plate.IsStrength(at - plate.Position) ? toggle.Next!.Does : toggle.Does : null;
+        ToggleAt(at) is { View: { State: not ToggleState.ForSale } toggle } plate ? plate.IsStrength(at - plate.Position) ? toggle.Next!.Does : toggle.Does : null;
 
     private TogglePlate? ToggleAt(Vector2 at) => IsVisibleInTree() ? Pieces.Values.Select(piece => piece.ToggleAt(at)).FirstOrDefault(plate => plate is not null) : null;
 

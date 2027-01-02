@@ -43,11 +43,14 @@ public static class SquadSheets
     /// <summary>None: no quest is picked.</summary>
     public static SquadSheet? SquadSheet(this Reading reading) => reading.Get(View);
 
+    /// <summary>What the squad lacks that can't leave yet.</summary>
+    internal static SquadLacks LacksOf(this Reading reading, Quest quest) => reading.PlanNow().Squad.Count < quest.Size ? SquadLacks.People : SquadLacks.AMerc;
+
     private static SquadSheet Sheet(Reading reading, Quest quest)
     {
         Plan plan = reading.PlanNow();
         Seq<SquadSeat> seats = Enumerable.Range(0, quest.Size).Select(place => place < plan.Squad.Count ? Seat(reading, quest, plan, place) : new SquadSeat(place + 1, null, [])).ToSeq();
-        SquadLacks? lacks = reading.IsSquadReady() ? null : plan.Squad.Count < quest.Size ? SquadLacks.People : SquadLacks.AMerc;
+        SquadLacks? lacks = reading.IsSquadReady() ? null : reading.LacksOf(quest);
         return new(reading.QuestBoardView().Notices.First(notice => notice.Id == quest.Id), seats, BuildShown.Price(reading, reading.PackCost()), lacks);
     }
 
