@@ -1,0 +1,8 @@
+{
+  "name": "@misfits/generation",
+  "private": true,
+  "type": "module",
+  "exports": { ".": "./src/index.ts" },
+  "scripts": { "show": "node --experimental-strip-types --disable-warning=ExperimentalWarning tools/show.ts", "test": "node --experimental-strip-types --disable-warning=ExperimentalWarning --test src/*.test.ts" },
+  "dependencies": { "@misfits/contracts": "*" }
+}

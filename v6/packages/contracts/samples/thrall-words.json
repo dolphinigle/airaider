@@ -1,0 +1,132 @@
+{
+  "request": {
+    "kind": "thrall-words",
+    "form": 1,
+    "key": "4a00549dde4e261fe4dc3632aaa1742ac685433a6f3afe2906d01d039985ecf4",
+    "dealt": {
+      "who": {
+        "name": "Mira Voss",
+        "gender": "woman",
+        "race": "Westerner",
+        "standing": "thrall",
+        "archetypes": [
+          "team-mom-dad"
+        ],
+        "traits": [
+          "Diligent"
+        ],
+        "skills": [
+          "cooking",
+          "treating wounds"
+        ],
+        "disposition": "cheerful-survivor",
+        "background": "Healer"
+      }
+    },
+    "fields": [
+      {
+        "name": "speech",
+        "sort": "text",
+        "longest": 140
+      },
+      {
+        "name": "orders/put-to-bed",
+        "sort": "texts",
+        "longest": 140,
+        "most": 1
+      },
+      {
+        "name": "skill/put-to-work",
+        "sort": "texts",
+        "longest": 140,
+        "most": 2
+      },
+      {
+        "name": "skill/given-a-relic",
+        "sort": "texts",
+        "longest": 140,
+        "most": 2
+      }
+    ]
+  },
+  "answers": [
+    {
+      "about": "good",
+      "answer": {
+        "speech": [
+          "cheerful, busy, kind"
+        ],
+        "orders/put-to-bed": [
+          "A real bed! I should get hurt more often."
+        ],
+        "skill/put-to-work": [
+          "Good, something to do.",
+          "On my way."
+        ],
+        "skill/given-a-relic": [
+          "For me? Oh, it's lovely.",
+          "I'll take good care of it."
+        ]
+      },
+      "counts": {
+        "speech": [
+          "cheerful, busy, kind"
+        ],
+        "orders/put-to-bed": [
+          "A real bed! I should get hurt more often."
+        ],
+        "skill/put-to-work": [
+          "Good, something to do.",
+          "On my way."
+        ],
+        "skill/given-a-relic": [
+          "For me? Oh, it's lovely.",
+          "I'll take good care of it."
+        ]
+      },
+      "bad": []
+    },
+    {
+      "about": "not as it was asked: speech, skill/put-to-work",
+      "answer": {
+        "speech": [
+          ""
+        ],
+        "orders/put-to-bed": [
+          "A real bed! I should get hurt more often."
+        ],
+        "skill/put-to-work": [
+          "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+        ],
+        "skill/given-a-relic": [
+          "For me? Oh, it's lovely.",
+          "I'll take good care of it."
+        ]
+      },
+      "counts": {
+        "orders/put-to-bed": [
+          "A real bed! I should get hurt more often."
+        ],
+        "skill/given-a-relic": [
+          "For me? Oh, it's lovely.",
+          "I'll take good care of it."
+        ]
+      },
+      "bad": [
+        "speech",
+        "skill/put-to-work"
+      ]
+    },
+    {
+      "about": "empty",
+      "answer": {},
+      "counts": {},
+      "bad": [
+        "speech",
+        "orders/put-to-bed",
+        "skill/put-to-work",
+        "skill/given-a-relic"
+      ]
+    }
+  ]
+}

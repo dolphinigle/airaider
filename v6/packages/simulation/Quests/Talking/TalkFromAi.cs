@@ -68,7 +68,7 @@ public sealed record QuestTalkDealt(
     [
         .. from room in Rooms
            where room.Fight is not null
-           select Field.Each(NamesIn(room.Room), room.Fight!.Foes.Count, name => Field.NameOf(NamesIn(room.Room), LongestName).Checked([name]) is [var good] ? good : null),
+           select Field.NamesOf(NamesIn(room.Room), room.Fight!.Foes.Count, LongestName),
         .. Lines.SelectMany(line => SpokenWords.Form(line.Field, Squad.First(one => one.Unit == line.By).Who, LongestLine, HowSaid)),
     ];
 

@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "nickname",
+  "title": "Nickname",
+  "description": "What somebody is called for one deed. Answers: name.",
+  "$defs": {
+    "NicknameDealt": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "who",
+        "like",
+        "worn"
+      ],
+      "properties": {
+        "who": {
+          "$ref": "people#/$defs/Person"
+        },
+        "deed": {
+          "description": "None: the name says who they are.",
+          "type": "string",
+          "maxLength": 300
+        },
+        "alsoTrue": {
+          "description": "What else is true of that deed.",
+          "type": "string",
+          "maxLength": 300
+        },
+        "craft": {
+          "description": "What they do best.",
+          "type": "string",
+          "maxLength": 60
+        },
+        "like": {
+          "description": "Written for the same case, to show how one sounds.",
+          "type": "array",
+          "maxItems": 6,
+          "items": {
+            "type": "string",
+            "maxLength": 60
+          }
+        },
+        "worn": {
+          "description": "By others: theirs is another one.",
+          "type": "array",
+          "maxItems": 60,
+          "items": {
+            "type": "string",
+            "maxLength": 60
+          }
+        }
+      }
+    }
+  }
+}

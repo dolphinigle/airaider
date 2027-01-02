@@ -14,7 +14,7 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 - **Unlocked is not appearing** (3017). Unlocked: it stands in the menu. A path is unlocked once its building can be built (`OPENS`, by Prestige) and the path before it is done (4435). Appears: the game opens the card by itself, once, unless the path is completed.
 - **"The first quest" is active when a game starts; up to five goals are active** at the top right with their steps (3014). A card that appears becomes active if there is room; the player can put any goal there or take it away. **A card comes at its moment** (4435, 4437); where two are due at the same moment, the second comes the next week.
 - **Every step counts at any time, also before its path opens, and stays done in every later company** (2987). The deeds are tallied from week 1 and kept outside the saves.
-- **Every path pays the same** (2998): 3 points for making your own character, once. A company starts with 40, so any 20 paths reach the target of 100, and all 62 reach 226.
+- **Every path pays the same** (2998): 3 points for making your own character, once. A company starts with 40, so any 20 paths reach the target of 100, and all 65 reach 235.
 - **Hard** is only a mark. Some paths are done in any order, others in the order written (3001).
 - **The paths never lock the game:** everything can be built and done without them.
 - **A menu of its own, "Goals"** (3077): the open goals as cards, scrolling, and the player's list of up to five at the side; a finished goal is gone from it (3074).
@@ -114,7 +114,6 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 - Raise your Prestige to “Obscure”
 - Build a second Prestige building
 - Raise the special bonus of a Prestige building to +5%. *Its page shows what makes it grow.*
-- Raise the Gate to tier II
 - Buy an upgrade that takes up Prestige
 
 **A name for yourself** (hard): after Introduction to Fame; in order.
@@ -129,6 +128,12 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 1. Raise your Prestige to “Legends Tier 3”
 1. Raise your Prestige to “Legends Tier 4”
 1. Raise your Prestige to “Legends Tier 5”
+
+**A better Gate**: from 77 Prestige; in order. Appears: when you reach 77 Prestige.
+"The Gate gives Prestige for free: nobody has to work there. Each tier gives 10 more."
+1. Raise the Gate to tier II. *Opens at 77 Prestige.*
+1. Raise the Gate to tier III. *Opens at 376 Prestige.*
+1. Raise the Gate to tier IV. *Opens at 1,546 Prestige.*
 
 ## Production
 
@@ -254,9 +259,10 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 1. Grow your company to 30 manpower
 1. Grow your company to 40 manpower
 
-**The first vacation**: from 143 Prestige; in order. Appears: when you reach 143 Prestige.
+**The first vacation**: from 271 Prestige; in order. Appears: when you reach 271 Prestige.
 "Mercs without a job still use goods. On vacation they use almost none, but can’t level up."
 1. Build the Holiday Room. *Build the Hostel first.*
+1. Raise the Holiday Room to tier II. *The first vacation place comes with tier II.*
 1. Have a merc on vacation for a week
 
 **Old friends**: from 143 Prestige; in order. Appears: when you reach 143 Prestige.
@@ -264,6 +270,16 @@ Numbers are points of D-1103; without one, the rule is Claude's, accepted with t
 1. Build the Mail Room. *Build the Hostel first.*
 1. Retire a merc. *Only mercs who have been with you for 16 weeks can retire.*
 1. Rehire a retired merc
+
+**Avatar Romance**: open from the start; in order. Appears: when you first reach 271 Prestige; in every later game from the first day.
+"Your own character never falls in love by chance: you choose the person."
+1. Declare someone your Love Interest. *The button is on a merc’s page.*
+1. Marry someone. *Once you two are friends, the button on their page becomes “Propose”.*
+
+**A Family of Your Own**: after Avatar Romance; in order. Appears: when “Avatar Romance” is done.
+"Your child grows up with their own people, and may come back to you one day."
+1. Try for a baby. *Switch on “Try for a child” on your own page.*
+1. Recruit your grown-up child into your company. *Children grow up with their own people. You get word when yours is old enough to come back.*
 
 ## Gold and the Market
 

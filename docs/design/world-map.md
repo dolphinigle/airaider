@@ -7,7 +7,7 @@
 | What | Where |
 |---|---|
 | The picture, full size (4000 × 2250) | `docs/img/concept-art/world/world-map-full.webp`; the lossless master is `raw/pics/world-6.png` in [E-0704](../../experiments/E-0704-the-world-map-for-v6-the-lands-planned-from-the-360-places-p/README.md): keep it when cleaning up |
-| The data: 9 kingdoms, 44 lands, 360 places | [world-map.json](world-map.json), on a grid of 1600 × 900 over the picture |
+| The data: 9 kingdoms, 45 lands, 360 places | [world-map.json](world-map.json), on a grid of 1600 × 900 over the picture |
 | To look at and press | [The world map](https://claude.ai/artifact/MTDD6yczSxXmrzQC2Q7on5), first tab |
 | How it was made, and how to change it | E-0704 README |
 
@@ -15,7 +15,7 @@
 
 - **Nine kingdoms, one a faction.** Each has its name, colour, outline and the middle for its name.
 - **The border is the river**, or the mountains, the coast, or the Great Wall (points 3178, 3181). A kingdom has nothing on the other bank.
-- **44 lands**, each with one biome and what that gives a fort (Pasture +10%, Farm −10%). 12 of them are **great cities, where no fort can stand** (point 3180). The Wasteland (Mine +10%, Farm −10%) is the dead land: battlefields and old ruins (points 3181, 3213).
+- **45 lands**, each with one biome and what that gives a fort (Pasture +10%, Farm −10%). 12 of them are **great cities, where no fort can stand** (point 3180). The Wasteland (Mine +10%, Farm −10%) is the dead land: battlefields and old ruins (points 3181, 3213).
 - **360 places.** 225 are drawn landmarks, 135 are ordinary ground that suits them. 12 of the landmarks lie at sea and belong to no land, but to a kingdom.
 - **Every place has a point and its own ground** (points 3199, 3202). The point is where the quest menu's line from the fort ends; a fort's own point is that of the place it stands at. The ground is one piece and follows what is painted, in the cities along walls and streets.
 

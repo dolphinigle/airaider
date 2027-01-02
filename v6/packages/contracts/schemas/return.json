@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "return",
+  "title": "Return",
+  "description": "Somebody comes back from their new life. Answers: title, own-words; remark if somebody else speaks; and how each sounds.",
+  "$defs": {
+    "ReturnDealt": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "company",
+        "who",
+        "was",
+        "away"
+      ],
+      "properties": {
+        "company": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "who": {
+          "$ref": "people#/$defs/Person"
+        },
+        "was": {
+          "description": "What they did until now: \"shepherd\".",
+          "type": "string",
+          "maxLength": 80
+        },
+        "away": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "speaker": {
+          "$ref": "people#/$defs/Speaker"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "request": {
+    "kind": "fields",
+    "form": 1,
+    "key": "0000000000000000000000000000000000000000000000000000000000000000",
+    "dealt": {},
+    "fields": [
+      { "name": "plain", "sort": "text", "longest": 20, "shortest": 5, "words": 3, "noDigits": true },
+      { "name": "lines", "sort": "texts", "longest": 12, "most": 2 },
+      { "name": "called", "sort": "name", "longest": 20, "words": 3 },
+      { "name": "foes", "sort": "names", "longest": 20, "words": 3, "most": 2 },
+      { "name": "one", "sort": "one-of", "of": ["baker", "miller"] },
+      { "name": "some", "sort": "some-of", "of": ["proud", "patient", "greedy"], "least": 1, "most": 2 },
+      { "name": "near", "sort": "nearest", "of": ["blacksmith", "goldsmith"] },
+      { "name": "kept", "sort": "as-it-is", "longest": 10 }
+    ]
+  },
+  "answers": [
+    {
+      "about": "cleaned, and a bad line passed over",
+      "answer": { "plain": ["  'Three  good words' "], "lines": ["Off we go.", "This one is far too long", "", "Done.", "And more."], "called": ["Old Übel."], "foes": ["Grim", "Long Tom"], "one": [" Miller "], "some": ["Patient", "brave", "patient", "proud", "greedy"], "near": ["blaksmith"], "kept": [""] },
+      "counts": { "plain": ["Three good words"], "lines": ["Off we go.", "Done."], "called": ["Old Übel"], "foes": ["Grim", "Long Tom"], "one": ["miller"], "some": ["patient", "proud"], "near": ["blacksmith"], "kept": [""] },
+      "bad": []
+    },
+    {
+      "about": "each wrong in its own way",
+      "answer": { "plain": ["Only 2 left"], "lines": ["This one is far too long"], "called": ["Agent 47"], "foes": ["Grim"], "one": ["smith"], "some": ["brave"], "near": ["tailor"], "kept": ["longer than ten"] },
+      "counts": {},
+      "bad": ["plain", "lines", "called", "foes", "one", "some", "near", "kept"]
+    },
+    {
+      "about": "two where one is asked for, and marks nobody says",
+      "answer": { "plain": ["Good words", "Good words"], "lines": ["<b>Go</b>"], "called": ["Anna", "Bera"], "foes": ["Grim", "Long Tom", "Ulf"], "one": ["baker", "miller"], "some": [], "near": ["smith"], "kept": ["a", "b"] },
+      "counts": {},
+      "bad": ["plain", "lines", "called", "foes", "one", "some", "near", "kept"]
+    }
+  ]
+}

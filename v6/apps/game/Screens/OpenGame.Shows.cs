@@ -1,16 +1,17 @@
 using Misfits.Core;
 using Misfits.Fort;
+using Misfits.Game.Fort.Page.Inside;
 using Misfits.Game.Kit.Layers;
 using Misfits.Session;
 using Misfits.Views;
 
 namespace Misfits.Game.Screens;
 
-/// <summary>What the player is shown on the fort, each thing once in a company: how the first building is built, and every menu that opens (D-1103 points 4571, 4572, 4574).</summary>
+/// <summary>What the player is shown on the fort, each thing once in a company: how the first building is built, every menu that opens, and what an upgrade opens in its building (D-1103 points 4571, 4572, 4574, 4577).</summary>
 internal sealed partial class OpenGame
 {
     // On the desk of the save.
-    private const string MenusSeen = "menus-seen", MenusMet = "menus-met", BuildWasShown = "build-was-shown";
+    private const string MenusSeen = "menus-seen", MenusMet = "menus-met", OpeningsSeen = "openings-seen", BuildWasShown = "build-was-shown";
     /// <summary>The menus that have opened since the player last stood on the fort.</summary>
     private Goes[] _newMenus = [];
     /// <summary>"Show me" was pressed: the way is shown again, though it was shown before.</summary>
@@ -73,6 +74,18 @@ internal sealed partial class OpenGame
         _newMenus = [];
         game.Desk.Set(MenusSeen, game.Desk.Get<string[]>(MenusSeen, []).Concat(shown.Select(menu => $"{menu}")).ToArray());
         _open.Point(new(_kit, [.. shown.Select(menu => new PointedAt(() => _page.MenuAt(menu), DoneAt(menu)))], saysHowToClose: true));
+    }
+
+    /// <summary>What an upgrade has put on a building's sheet, as soon as the player comes to it.</summary>
+    private void ShowOpenings(InsidePage page)
+    {
+        if (!SpeaksUp || _game is not { } game || _open.IsPointing || !_open.IsOnTop(page) || page.Sheet is not { Openings: { Count: > 0 } there }) return;
+        string[] seen = game.Desk.Get<string[]>(OpeningsSeen, []);
+        Opening[] anew = [.. there.Where(one => !seen.Contains(one.Name))];
+        if (anew.Length == 0) return;
+        game.Desk.Set(OpeningsSeen, seen.Concat(anew.Select(one => one.Name)).ToArray());
+        // The sheet is laid anew after each command, so it is asked each time.
+        _open.Point(new(_kit, [.. anew.Select(opening => new PointedAt(() => page.Sheet?.Openings.FirstOrDefault(one => one.Name == opening.Name)?.Where, opening.Says))], saysHowToClose: true));
     }
 
     /// <summary>What a menu that wasn't there from the beginning is for.</summary>

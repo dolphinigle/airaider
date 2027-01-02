@@ -1,0 +1,84 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "epilogue",
+  "title": "Epilogue",
+  "description": "What becomes of somebody who retires: their new life, the paper's title, their letter, and what somebody says of it. Answers: job, job-most-like-it, home, zone, pose, title, greeting, what-i-do-now, memories, farewell; remark and how it sounds if somebody speaks.",
+  "$defs": {
+    "HomeOffered": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "key",
+        "looks",
+        "zones"
+      ],
+      "properties": {
+        "key": {
+          "type": "string",
+          "maxLength": 60
+        },
+        "looks": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "zones": {
+          "description": "Keys. It lies in one of these.",
+          "type": "array",
+          "maxItems": 12,
+          "items": {
+            "type": "string",
+            "maxLength": 60
+          }
+        }
+      }
+    },
+    "EpilogueDealt": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "company",
+        "who",
+        "served",
+        "memories",
+        "homes"
+      ],
+      "properties": {
+        "company": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "who": {
+          "$ref": "people#/$defs/Person"
+        },
+        "isMaster": {
+          "description": "They are among the best at what they do, and lead a grander life.",
+          "type": "boolean"
+        },
+        "served": {
+          "description": "How long they were with us: \"about two years\".",
+          "type": "string",
+          "maxLength": 80
+        },
+        "memories": {
+          "description": "What the letter tells of, a sentence each, as people would say it: \"She became a far better cook\", never \"gained a star\".",
+          "type": "array",
+          "maxItems": 5,
+          "items": {
+            "type": "string",
+            "maxLength": 300
+          }
+        },
+        "homes": {
+          "type": "array",
+          "maxItems": 60,
+          "items": {
+            "$ref": "#/$defs/HomeOffered"
+          }
+        },
+        "speaker": {
+          "$ref": "people#/$defs/Speaker"
+        }
+      }
+    }
+  }
+}

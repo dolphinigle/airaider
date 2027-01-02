@@ -2,15 +2,15 @@
 id: E-0684
 title: Every line a merc or thrall says: the whole list for one archetype
 date: 2026-12-26
-status: running
+status: done
 type: research
 question: At which moments does a merc or thrall speak, and how many lines does one archetype need?
-verdict: 331 moments; all 569,504 lines written, read and in final/
+verdict: 887 moments; all 1,182,516 lines written, read and in final/
 decisions: [D-1103]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
 
-## RESUME: all comments of point 4339 (running since 1 January 2027, folder 4)
+## All comments of point 4339 (1 and 2 January 2027, folder 4): DONE
 
 The designer's settled counts, about 607,000 lines for 377 voices and genders, and after them, **off since 2 January (4423)**, one line for each of the 1,152 single bosses. `talk.py` writes and reads them: one voice = one conversation with its whole entry from archetypes.md in the cached part, Opus medium; Opus low reads every line once; what is refused is written again in the same conversation. It resumes, stops by itself at 90% of the week (the designer, 2 January) or over $0.0035 a line, and `touch raw/TAG/STOP` stops it.
 
@@ -19,15 +19,14 @@ The designer's settled counts, about 607,000 lines for 377 voices and genders, a
 | 1 | clicks to 10, 22 quest moments to 10 | click, quest1, quest2 | `g1` | **in `final/` (1 January):** 68,991 lines, $165 |
 | 2 | at a curio by skill: likely, risky, worked, failed, five each | check1 to check4 | `g2` | **in `final/` (2 January):** 158,340 lines, $343 |
 | 3 | a fight starts, each of 36 enemies, to 10 | foes1 to foes3 | `g3` | **in `final/` (2 January):** 95,004 lines, $156 |
-| 4 | quest mods 3, general shouts to 20, five a kind of land, buildings 2, 12 week moments to 10 | mods1, mods2, land, building, week10 | `g4` | **in `final/` (2 January):** 148,548 lines, $451; the general shouts (`g4s`) follow |
-| 5 | one shout for each of the 360 locations | at1 to at4 | `g5`, unit airaider-lines-all, log `raw/g5.log` | running; no dollar stop (D-1103 point 4494) |
+| 4 | quest mods 3, general shouts to 20, five a kind of land, buildings 2, 12 week moments to 10 | mods1, mods2, land, building, week10 | `g4` | **in `final/` (2 January):** 148,548 lines, $451; the general shouts (`g4s`): 6,409, $21 |
+| 5 | one shout for each of the 360 locations | at1 to at4 | `g5`, `g5b` | **in `final/` (2 January):** 135,720 lines, $478 |
 | 6 | one line for each single boss | not made | | **no** (the designer, 2 January 2027, D-1103 point 4423) |
 
 - **To quiet the PC for a while:** `./quiet.sh stop`, later `./quiet.sh start`; no paid line is lost.
-- **The general shouts** (17 more, 6,409 lines) were left out of group 4 by a typing error in `lines.txt`: run `g4s`, pack `shout`, unit airaider-lines-shout, log `raw/g4s.log`; it starts when the expressions of group 4 are chosen.
 - **To go on with a group:** `systemd-run --user --unit=airaider-lines-gN --nice=19 --working-directory=$PWD bash -c "python3 -u talk.py gN PACKS --lanes 14 >> raw/gN.log 2>&1"`. Lines of a pilot count: copy its `raw/pNN/*.jsonl`, `read/` and `talk/` into `raw/gN` first.
 - **When it is done:** `python3 left.py gN PACKS --packs PACKS`, the last gaps by hand, thirty lines by chance read beside their entries, `python3 final.py more gN PACKS`, every older line compared with the commit before, then the expressions (E-0754 `expr.py run`, `final`; only for moments without a clip of their own), commit, and tell the main session the keys.
-- **Keys:** old moments keep theirs; new ones are `skill/<own-page...>`, `check/<skill>/<likely|risky|worked|failed>`, `leave/mod/<mod>`, `leave/odd/<skill or people>`, `leave/land/<land kind>`, `leave/at/<place>`, `building/<building>`. Their texts: `more.txt`, made by `more_moments.py` from `v6/content`. The general shout is renamed from "The leader's shout | The front one, as they march" to "The shout as they leave | Anybody of the squad" when group 4 goes in, here and in E-0754.
+- **Keys:** old moments keep theirs; new ones are `skill/<own-page...>`, `check/<skill>/<likely|risky|worked|failed>`, `leave/mod/<mod>`, `leave/odd/<skill or people>`, `leave/land/<land kind>`, `leave/at/<place>`, `building/<building>`. Their texts: `more.txt`, made by `more_moments.py` from `v6/content`. The general shout is renamed from "The leader's shout | The front one, as they march" to "The shout as they leave | Anybody of the squad" in `final/` here and in E-0754.
 
 **The 22 quest moments:** I'm no fighter; It suits me; It worries me; It could get rough; Somebody will surely get hurt; A good quest; It failed; All the pay; Torv did most of the fighting; Torv took the blows for us; What a moment Torv had; Won; Nobody was hurt; Somebody is down; I got hurt; It was very close; I felled the boss; Torv did most of it; A perfect hit; We ran; I'm hurt; Torv is hurt. **The 12 of the week:** I went up a level; I got better at my skill; A week of work; A week without a job; A week in bed; Came home hurt; Healed; Something is running low; A new building; We made something new; A week of lessons; Too little food. Chosen by Claude: the ones that came up most in simulated quests and weeks.
 
@@ -73,6 +72,19 @@ The designer's settled counts, about 607,000 lines for 377 voices and genders, a
 2. `lines.py`: a title that begins with `leave/` or `building/` is its own key, as with `check/` (group 2): `leave/mod/<condition or foe mod>`, `leave/odd/<skill or people>`, `leave/land/<kind of land>`, `building/<building>`. `building/` has the clip `given-a-job` and no expressions, `leave/` has expressions. The 12 week moments keep their keys.
 3. `Leaving.cs` `Shouts`: add `leave/mod/` for each of `quest.Conditions` and `quest.Mods`, `leave/odd/` for `quest.Odd`, and `leave/land/` for the kind of land of `quest.Place`. The foe mod `weakened` has no lines.
 4. `OpenGame.cs` `SaysToWork`: the two of the building go into the same draw as those of the job's skill (D-1103 point 4339: "this is mixed with the skill one"); it needs the building beside the skill. The six with mercs only: broker-s-hall, captive-market, inn, pillory-hall, torture-chamber, watchtower.
+
+### Group 5 and the general shouts, 2 January 2027: 142,129 lines, no older line changed
+
+- One shout for each of the 360 locations, as the squad leaves for it; and seventeen more general shouts, so twenty (left out of group 4 by a typing error in `lines.txt`).
+- Locations: Opus low failed 0.7% of 136,729; all were written again. Planted nonsense seen: 1,211 of 1,211; another voice's line 929 of 1,069. Claude read 75 by chance and changed none; six lines are Claude's own. General shouts: 3.4% of 6,845 failed; 24 read by Claude. No line is said by two voices.
+- $478 and $21 by the CLI's prices, $0.0035 a location's line instead of the pilot's $0.0021: a place takes more thinking, and code again refused the place's own word ("ogres" at the Ogre Bridge) once 80 voices had it. That limit is off now for `leave/at`; 671 gaps were closed for $5.38, most by lines refused before.
+
+**What folder 1 does:**
+1. `leave/at/<location>` are their own keys, as all of `leave/` (group 4, step 2), with expressions. The location is the quest's `Place`, by its key in `places.jsonl`.
+2. `Leaving.cs` `Shouts`: add `leave/at/<place>`. A place's line names the place, so it should come often: as likely as all others together *(Claude's)*.
+3. The general shout (`out/shout`) keeps its key and has twenty.
+
+**The whole of point 4339:** 613,012 new lines, about $1,645 by the CLI's prices with pilots and expressions; 887 moments and 1,182,516 lines are in `final/` now, as many as `lines.py` wants for every voice.
 
 ## Question
 

@@ -14,6 +14,9 @@ internal abstract partial class InsideSheet : Control
     /// <summary>Lays it anew for another size, or for what has changed.</summary>
     public abstract void Show(InsideView view);
 
+    /// <summary>What upgrades have put on it, as it lies there now.</summary>
+    public virtual IReadOnlyList<Opening> Openings => [];
+
     /// <returns>Whether Escape had something to put back.</returns>
     public virtual bool StepBack() => false;
 

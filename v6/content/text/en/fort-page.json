@@ -58,7 +58,13 @@
     "relics": "Relics: choose which ones work for you",
     "embassy": "Embassy: what the factions think of you",
     "war-room": "War Room: upgrades for your quests",
-    "journal": "Journal: all you have ever found"
+    "journal": "Journal: all you have ever found",
+    "next-quests": "Choose how hard the next quests are",
+    "hunt-for": "Pick rewards you want more often",
+    "do-not-drop": "Pick one reward you want less often",
+    "ask-skill": "Ask for people with one skill",
+    "ask-people": "Ask for races and genders",
+    "bench": "Put two relics here to make one better relic"
   },
   "opens": {
     "mail-room": "Opens when someone has retired",
@@ -320,7 +326,6 @@
     "spoils": "Lost this week",
     "nothing-spoils": "Nothing goes bad this week",
     "bench": "Make one relic of two",
-    "no-bench": "Buy the relic bench under Upgrades",
     "put-relic": "Put a relic here",
     "which-relic": "Which relic?",
     "comes-out": "One relic, worth {from} to {to} gold",

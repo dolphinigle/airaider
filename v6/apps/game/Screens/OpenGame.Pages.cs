@@ -243,7 +243,13 @@ internal sealed partial class OpenGame
             left.GoTo(building);
             _open.CloseTop();
         }
-        else OpenPage(() => new InsidePage(_kit, _open, _playing, building, Go, ToTree, _open.CloseTop));
+        else
+            OpenPage(() =>
+            {
+                InsidePage page = new(_kit, _open, _playing, building, Go, ToTree, _open.CloseTop);
+                page.SheetLies += ShowOpenings;
+                return page;
+            });
     }
 
     /// <summary>From a building's page to its sign in the tree; closing that leads back to the page (point 4445).</summary>

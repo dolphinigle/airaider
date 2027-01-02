@@ -1,0 +1,186 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "quest-talk",
+  "title": "Quest talk",
+  "description": "All that is said on one quest and at home afterwards, and what the foes are called. Answers: foes-1 … for each fight; line-1, line-1-sounds … for each line.",
+  "$defs": {
+    "Walker": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "who"
+      ],
+      "properties": {
+        "who": {
+          "$ref": "people#/$defs/Person"
+        },
+        "item": {
+          "description": "The battle item they carry.",
+          "type": "string",
+          "maxLength": 80
+        }
+      }
+    },
+    "Room": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "number",
+        "waits"
+      ],
+      "properties": {
+        "number": {
+          "description": "From 1.",
+          "type": "integer",
+          "minimum": 1
+        },
+        "waits": {
+          "description": "What lies ahead there: \"A rope ferry. It takes Survival to pole across.\"",
+          "type": "string",
+          "maxLength": 400
+        },
+        "foes": {
+          "description": "How each of them looks, front to back. Their names are asked for.",
+          "type": "array",
+          "maxItems": 12,
+          "items": {
+            "type": "string",
+            "maxLength": 160
+          }
+        },
+        "came": {
+          "description": "What came of it. Who speaks before it does not know it.",
+          "type": "string",
+          "maxLength": 600
+        }
+      }
+    },
+    "LineAsked": {
+      "description": "One thing that is said.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "field",
+        "by",
+        "when",
+        "about",
+        "sample"
+      ],
+      "properties": {
+        "field": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "by": {
+          "description": "The speaker's name.",
+          "type": "string",
+          "maxLength": 80
+        },
+        "when": {
+          "enum": [
+            "before",
+            "after",
+            "home"
+          ]
+        },
+        "room": {
+          "description": "Its number. None: at home.",
+          "type": "integer",
+          "minimum": 1
+        },
+        "about": {
+          "description": "\"Torv did most of it\".",
+          "type": "string",
+          "maxLength": 200
+        },
+        "of": {
+          "description": "The name of whoever it is about.",
+          "type": "string",
+          "maxLength": 80
+        },
+        "sample": {
+          "description": "The written line they would say.",
+          "type": "string",
+          "maxLength": 300
+        }
+      }
+    },
+    "QuestTalkDealt": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "company",
+        "quest",
+        "place",
+        "against",
+        "weather",
+        "squad",
+        "between",
+        "rooms",
+        "end",
+        "lines"
+      ],
+      "properties": {
+        "company": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "quest": {
+          "description": "What it is for, and how hard: \"A Nightmare quest, asked for by the Western Kingdom\".",
+          "type": "string",
+          "maxLength": 300
+        },
+        "place": {
+          "description": "Its name and how it looks.",
+          "type": "string",
+          "maxLength": 400
+        },
+        "against": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "weather": {
+          "description": "With the time of day.",
+          "type": "string",
+          "maxLength": 200
+        },
+        "squad": {
+          "type": "array",
+          "maxItems": 6,
+          "items": {
+            "$ref": "#/$defs/Walker"
+          }
+        },
+        "between": {
+          "description": "\"Vildrid is Dagg's wife\".",
+          "type": "array",
+          "maxItems": 20,
+          "items": {
+            "type": "string",
+            "maxLength": 160
+          }
+        },
+        "rooms": {
+          "type": "array",
+          "maxItems": 8,
+          "items": {
+            "$ref": "#/$defs/Room"
+          }
+        },
+        "end": {
+          "description": "How the quest ended.",
+          "type": "string",
+          "maxLength": 200
+        },
+        "lines": {
+          "description": "In the order in which they are said.",
+          "type": "array",
+          "maxItems": 40,
+          "items": {
+            "$ref": "#/$defs/LineAsked"
+          }
+        }
+      }
+    }
+  }
+}

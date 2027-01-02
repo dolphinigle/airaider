@@ -35,17 +35,17 @@
 
 ## The writing to-do: every line, for each archetype (D-1103 points 2769, 2778, 2781, 2783, 2801, 2875, 2881, 2893)
 
-The designer: "for EVERY single dialogue in the game, to vary them based on archetype, for the offline version"; "we want to write everything". With the AI on, the AI writes them and is shown these as examples. **331 moments, 1,532 lines for each gender of an archetype, about 570,000 in all, curios not counted.** **All of it is WRITTEN and ACCEPTED (point 2893): E-0684 `final/<archetype>.json`,** the lines the game takes. The answers to the envoys are written and accepted too (point 3722). The comments on somebody who retires or comes back are written (points 4222, 4245), in `final/` too; the designer has seen the pilot. **Written on 1 January 2027, in `final/` too, read by the designer only as a few samples:** twenty lines for what stands in the road (twelve for a thing or an animal, eight said to a person), and the comments in the year's special edition. How they were written: E-0684 `README.md`. A sample of every line in three voices: https://claude.ai/artifact/AStmnk6g9m22wY3WFhn3qJ. This section is made by E-0684 `todo.py` from its `lines.txt`; change it there.
+The designer: "for EVERY single dialogue in the game, to vary them based on archetype, for the offline version"; "we want to write everything". With the AI on, the AI writes them and is shown these as examples. **887 moments, 1,182,516 lines in all for 196 voices, men and women apart.** **What there was in December is WRITTEN and ACCEPTED (point 2893): E-0684 `final/<archetype>.json`,** the lines the game takes. The answers to the envoys are written and accepted too (point 3722). The comments on somebody who retires or comes back are written (points 4222, 4245), in `final/` too; the designer has seen the pilot. **Written on 1 January 2027, in `final/` too, read by the designer only as a few samples:** twenty lines for what stands in the road (twelve for a thing or an animal, eight said to a person), and the comments in the year's special edition. **Written on 1 and 2 January 2027 (point 4339), in `final/` too, read by the designer as samples of twenty a group:** ten lines instead of three for the clicks, 22 quest moments, 12 week moments and the 36 enemies, and twenty for the shout as they leave; and the new ones of `more.txt`, which are not in the tables below: at a curio by skill (21 skills; a chance of 60% or more, under 60%, it worked, it went wrong; five each), a shout as they leave for each quest mod (54, three each), kind of land (14, five each) and location (360, one each), and two for each of the 40 buildings with jobs. The single bosses get none of their own (point 4423). How they were written: E-0684 `README.md`. A sample of every line in three voices: https://claude.ai/artifact/AStmnk6g9m22wY3WFhn3qJ. This section is made by E-0684 `todo.py` from its `lines.txt`; change it there.
 
 **Every line is split by gender (point 2801).** An archetype that can be a man or a woman has two whole sets, one written for him and one for her, with no line in both: what they do, comments, Prestige, quests, the paper, everything. They are the same kind of person with the same way of talking; what differs is what they think of, what they have lived, how they tease or complain, and a line may say "a man like me" or "your big sister" where it comes naturally. Never a cliché of men or women: in this world women fight, trade and lead, and men cook, sew and cry, and nobody remarks on it (point 2881). **Some archetypes are one gender only and have one set:** 9 for women (onee-san, yamato nadeshiko, bimbo, gyaru, tomboy, ojou-sama, himedere, queen bee, femme fatale); 6 for men (big brother, daddy, gentleman, himbo, aloof prince, bad boy). Every other archetype, and every thrall disposition, has both. The person spoken of ({n}) and an enemy's leader still have no gender in the line.
 
 **The keys**
 
 - **Their own lines:** (archetype, skill or fighting style, gender). 17 work skills and 29 fighting styles; "Put to work" by the job's skill, 21.
-- **Everything else:** (archetype, gender), **three lines a moment** (point 2875) (at a curio one that fits everything, twelve for a thing or an animal, eight for a person).
+- **Everything else:** (archetype, gender), **three lines a moment** (point 2875), more where said above (at a curio one that fits everything, twelve for a thing or an animal, eight for a person).
 - **Thralls** say all of it too, Prestige included, except the moments marked "mercs". A captive says one line, when revealed (E-0756).
 
-**Curios:** every archetype and gender has 20 general lines, 12 said at a thing or an animal and 8 said TO a person, and the one older line that fits all of them (point 2787). They name nothing that stands there. Lines about each single curio may follow later (FT-140), and these stay as the fallback. Only the merc speaks, a curio never answers.
+**Curios:** every archetype and gender has 20 general lines, 12 said at a thing or an animal and 8 said TO a person, and the one older line that fits all of them (point 2787). They name nothing that stands there. By the skill there are twenty more, five for each chance and each end (point 4339); these take the place of lines about each single curio (FT-140). Only the merc speaks, a curio never answers.
 
 #### Their own lines
 
@@ -100,7 +100,7 @@ One or two of the squad, as they leave.
 |---|---|---|
 | A plain job |  | both |
 | Answering the first one | The second voice | both |
-| The leader's shout | The front one, as they march | both |
+| The shout as they leave | Anybody of the squad | both |
 | It could get rough | Some risk of getting hurt | both |
 | Somebody will likely get hurt |  | both |
 | Somebody will surely get hurt |  | both |
@@ -400,6 +400,17 @@ The paper of the year's first week. Somebody comments on the year, and each of t
 | I am Rising Star | They learned the most | both |
 | I am Most Hurt | They were wounded the most | both |
 | I am Best Loaner | A merc, lent out for the most gold | mercs |
+
+#### What they say to your clicks, whatever they are good at
+
+Mixed with the two or three that go by skill or style.
+
+| Moment | When | Who |
+|---|---|---|
+| own-page | On their own page, whatever they are good at | both |
+| put-to-work | The leader gives them a job, whichever it is | both |
+| sent-on-a-quest | Put in the squad, whatever they are good at | both |
+| everyday-remark | Now and then, in the fort | both |
 
 ## Kind hearts
 
