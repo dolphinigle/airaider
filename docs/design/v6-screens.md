@@ -314,6 +314,7 @@ Every row of Views has its entry here, but "A unit's card", which is a piece of 
 - **Reads:** Running short: goods by tier with marks, the gold for what the week lacks; All goods by tier; the tier switches (from the Desk); the basket with gold now and after; closes in how many weeks, closed, Winter Stall.
 - **Sends:** `BuyGoods` with the whole basket, `StockUp`. The basket itself is the screen's own.
 - **Moves:** a picked good flies to the basket. **Full:** 75 cards at once on Running short, about 34 a tier on All goods; from 14 goods the basket shows small tiles.
+- **As built** (`v6/apps/game/Fort/Page/Stall/`; `Views/Market`, `MarketTests`; pictures `--kit=fort-market-short`, `-all-short`, `-short-basket`, `-few-closing`, `-few-closed`, `-few-winter-off`; `--try Market`). It opens on Running short if something is. *Claude's:* goods the company never made aren't shown at all; the whole card is the button that picks; each further press adds a week's use; a back arrow in place of the cross (4442); shut, the goods stay, grey and without prices. The button at the top of the basket leads into the building, and **the building has no sheet of its own: "Buy goods" stands first among its tabs and leads to the Market**, its upgrades lie open, as in `building-18-market`. The two never lie on each other twice. *Left:* how many goods more a tier brings ("+34") on its upgrade.
 
 ### Quests
 

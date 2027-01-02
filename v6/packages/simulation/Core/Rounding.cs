@@ -14,6 +14,9 @@ public static class Rounding
 
     public static Amount ToWhole(Amount amount) => Amount.Of(Divide(amount.Hundredths, Whole));
 
+    /// <summary>So many whole ones are enough for it. Nothing and less than nothing needs none.</summary>
+    public static int Wholes(Amount amount) => amount <= Amount.Zero ? 0 : checked((int)((amount.Hundredths + Whole - 1) / Whole));
+
     /// <summary>What spoils: only whole goods go bad. Divided and rounded in one go, from hundredths.</summary>
     public static Amount DownToWhole(Int128 hundredths, Int128 by) => by <= 0
         ? throw new ArgumentOutOfRangeException(nameof(by))

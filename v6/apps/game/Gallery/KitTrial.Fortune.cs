@@ -57,7 +57,5 @@ internal sealed partial class KitTrial
         await Settle();
 
         int Mercs() => game.Reading!.Roster().Count(one => one.Standing == Standing.Merc);
-        TPage? Top<TPage>() where TPage : Node => open.FindChildren("*", owned: false).OfType<TPage>().LastOrDefault();
-        List<TPart> In<TPage, TPart>() where TPage : Node where TPart : Control => [.. Top<TPage>()!.FindChildren("*", owned: false).OfType<TPart>().Where(part => part.IsVisibleInTree() && !part.IsQueuedForDeletion())];
     }
 }

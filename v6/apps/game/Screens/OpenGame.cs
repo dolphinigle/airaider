@@ -28,7 +28,7 @@ namespace Misfits.Game.Screens;
 /// </summary>
 internal sealed partial class OpenGame : Node
 {
-    private const string Company = "Fort Misfits", Roster = "roster", Teaching = "teaching", Captives = "captives";
+    private const string Company = "Fort Misfits", Roster = "roster", Teaching = "teaching", Captives = "captives", MarketLeavesOut = "market-leaves-out";
     /// <summary>So long the fort waits for names and words of people who have just come.</summary>
     private const double LongestWait = 4;
     private static readonly Key<Moment> PutToWork = new("skill/put-to-work");

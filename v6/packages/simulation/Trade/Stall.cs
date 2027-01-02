@@ -18,21 +18,29 @@ public static class Stall
     public static int? StallShutsIn(this Reading reading) =>
         reading.StallTier() > 0 && TimesInWinter(reading) is null && reading.Next(Numbers(reading).Shut, reading.Week()).In is > 0 and var weeks && weeks <= Numbers(reading).SaidAhead ? weeks : null;
 
+    /// <summary>It is shut, and for so many weeks more, this one too. Nothing: it isn't.</summary>
+    public static int? StallOpensIn(this Reading reading) => reading.IsStallShut() ? reading.SeasonOf(reading.Week()).Weeks - reading.WeekOfSeason(reading.Week()) + 1 : null;
+
+    /// <summary>So many times as dear as in the rest of the year.</summary>
+    public static int StallTimes(this Reading reading) => reading.SeasonOf(reading.Week()).Key == Numbers(reading).Shut ? TimesInWinter(reading) ?? 1 : 1;
+
+    /// <summary>Whether it is among its goods, be it shut or not.</summary>
+    public static bool IsStocked(this Reading reading, Key<Good> good) => reading.Def(good).Tier <= reading.StallTier() && IsKnown(reading, good);
+
     /// <summary>Why it can't be bought now.</summary>
     public static Refusal? WhyNotSold(this Reading reading, Key<Good> good)
     {
         if (reading.StallTier() is var tier && tier == 0) return Refusal.Because("trade/no-market");
         if (reading.Def(good).Tier is var needed && needed > tier) return Refusal.Because("trade/market-tier", ("good", reading.NameOf(good)), ("tier", Amount.Of(needed)));
         if (reading.IsStallShut()) return Refusal.Because("trade/market-shut");
-        return Numbers(reading).FromStart.Contains(good) || reading.FirstMadeIn(good) < reading.Week() ? null : Refusal.Because("trade/never-made", ("good", reading.NameOf(good)));
+        return IsKnown(reading, good) ? null : Refusal.Because("trade/never-made", ("good", reading.NameOf(good)));
     }
 
     /// <summary>Whole gold. A part of one is rounded up, so that nothing is ever free.</summary>
     public static Amount StallPrice(this Reading reading, Key<Good> good, Amount howMuch)
     {
         Share markup = reading.The<TradeNumbers>().Markup[reading.Def(good).Tier - 1];
-        int times = reading.SeasonOf(reading.Week()).Key == Numbers(reading).Shut ? TimesInWinter(reading) ?? 1 : 1;
-        Unrounded gold = Unrounded.Of(reading.WorthInGold(good)) * Unrounded.Of(howMuch) * markup * Unrounded.Of(times);
+        Unrounded gold = Unrounded.Of(reading.WorthInGold(good)) * Unrounded.Of(howMuch) * markup * Unrounded.Of(reading.StallTimes());
         return howMuch == Rounding.DownToWhole(howMuch.Hundredths, 1) ? gold.ToWhole() : gold.UpToWhole();
     }
 
@@ -50,7 +58,7 @@ public static class Stall
         foreach (Price one in aWeek.Where(one => reading.WhyNotSold(GoodOf(one)) is null))
         {
             Amount missing = one.HowMuch * Numbers(reading).StoresFor - reading.Free(one.What);
-            long most = Math.Min(WholesIn(missing), AffordedBy(reading, GoodOf(one), gold));
+            long most = Math.Min(Rounding.Wholes(missing), AffordedBy(reading, GoodOf(one), gold));
             if (most <= 0) continue;
             basket.Add(one with { HowMuch = Amount.Of(most) });
             gold -= reading.StallPrice(GoodOf(one), Amount.Of(most));
@@ -86,14 +94,14 @@ public static class Stall
         return buy.Goods.Select(one => reading.WhyNotSold(GoodOf(one))).FirstOrDefault(no => no is not null);
     }
 
+    private static bool IsKnown(Reading reading, Key<Good> good) => Numbers(reading).FromStart.Contains(good) || reading.FirstMadeIn(good) < reading.Week();
+
     private static Key<Good> GoodOf(Price price) => new(price.What.Name);
 
     /// <summary>Nothing: then it is shut.</summary>
     private static int? TimesInWinter(Reading reading) => reading.Able<SellsInWinter>() is [var stall, ..] ? stall.Ability.TimesPrice : null;
 
     private static StallNumbers Numbers(Reading reading) => reading.The<TradeNumbers>().Stall;
-
-    private static long WholesIn(Amount amount) => amount <= Amount.Zero ? 0 : (amount.Hundredths + Amount.Of(1).Hundredths - 1) / Amount.Of(1).Hundredths;
 
     /// <summary>The price is rounded, so each number is asked for its own: the most whose price isn't above the gold.</summary>
     private static long AffordedBy(Reading reading, Key<Good> good, Amount gold)

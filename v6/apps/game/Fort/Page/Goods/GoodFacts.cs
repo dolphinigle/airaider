@@ -60,7 +60,7 @@ internal sealed partial class GoodFacts : Control
         {
             Put(() => new ColorRect { Color = Colours.Ink }, new(0, y + 2, WeekWide, 3));
             Put(() => new Words(_kit, Line.Of("fort-page/goods/a-week"), TextSize.Plain, Weight.Heavy), new(56, y + 8, 200, 42));
-            if (good.Weeks is { } weeks && weeks <= 10) Put(() => new Words(_kit, Line.Of("fort-page/goods/weeks-left", ("weeks", Amount.Of(weeks))), TextSize.Small, Weight.Bold) { Ink = weeks < 3 ? Colours.Bad : Colours.Low }, new(200, y + 8, 150, 42));
+            if (good.Weeks is { } weeks && weeks <= 10) Put(() => new Words(_kit, Line.Of("fort-page/goods/weeks-left", ("weeks", Amount.Of(weeks))), TextSize.Small, Weight.Bold) { Ink = good.RunsLow || good.IsShort ? Colours.Bad : Colours.Low }, new(200, y + 8, 150, 42));
             Put(() => new Words(good.Change == Amount.Zero ? Numbers.Rounded(Amount.Zero) : Numbers.Change(good.Change), TextSize.Heading, Weight.Heavy) { Align = HorizontalAlignment.Right, Ink = good.Change > Amount.Zero ? Colours.Good : good.Change < Amount.Zero ? Colours.Bad : Colours.Ink }, new(WeekWide - 110, y + 6, 110, 46));
             y += 54;
         }

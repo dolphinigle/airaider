@@ -7,6 +7,7 @@ using Misfits.Game.Board;
 using Misfits.Game.Fort.Page.AllJobs;
 using Misfits.Game.Fort.Page.Goods;
 using Misfits.Game.Fort.Page.Inside;
+using Misfits.Game.Fort.Page.Stall;
 using Misfits.Game.Fortune;
 using Misfits.Game.Fortune.Reveal;
 using Misfits.Game.Fortune.Stays;
@@ -79,6 +80,8 @@ internal sealed partial class OpenGame
             case Goes.Calendar: OpenPage(() => new CalendarPage(_kit, _paper, week => OpenPaper(week), _open.CloseTop)); break;
             case Goes.WeekReport: OpenReport(Line.Of("report/back"), _open.CloseTop); break;
             case Goes.EndWeek: OpenPage(() => new EndWeekPage(_kit, new(_playing, Go, OpenPerson), quest => _game!.Ask(Chances.OfCard, quest).Last, EndTheWeek, _open.CloseTop)); break;
+            case Goes.Market when Beneath<MarketPage>() is not null: _open.CloseTop(); break;
+            case Goes.Market: OpenPage(() => new MarketPage(_kit, _playing, game.Desk.Get(MarketLeavesOut, Array.Empty<int>()).ToSeq(), tiers => game.Desk.Set(MarketLeavesOut, tiers.ToArray()), () => Inside(new("market")), Go, _open.CloseTop)); break;
             case Goes.Fortune: OpenPage(() => new FortunePage(_kit, _playing, Uncover, WhoStays, Go, _open.CloseTop)); break;
             default: NotYet(); break;
         }
@@ -153,6 +156,11 @@ internal sealed partial class OpenGame
     internal void Inside(Key<BuildingKind> building)
     {
         if (_pages is [.., InsidePage open] && IsInstanceValid(open) && open.IsInsideTree()) open.GoTo(building);
+        else if (Beneath<InsidePage>() is { } left)
+        {
+            left.GoTo(building);
+            _open.CloseTop();
+        }
         else OpenPage(() => new InsidePage(_kit, _open, _playing, building, Go, ToTree, _open.CloseTop));
     }
 
@@ -177,6 +185,9 @@ internal sealed partial class OpenGame
 
     /// <summary>An enemy's own page, over the quest it waits on.</summary>
     private EnemyPopup? Meet(EnemyPageView enemy) => _game is { } game ? EnemyPopup.Open(_kit, _open, game.Reading, _enemies, enemy) : null;
+
+    /// <summary>The page that led to the one on top. Two that lead to each other go back instead of lying on each other again and again.</summary>
+    private TPage? Beneath<TPage>() where TPage : Control => _pages.Where(page => IsInstanceValid(page) && page.IsInsideTree()).SkipLast(1).LastOrDefault() as TPage;
 
     /// <summary>A page over the fort. It is opened once: asked for again from itself, it stays.</summary>
     private void OpenPage<TPage>(Func<TPage> make) where TPage : Control, IOpenPage

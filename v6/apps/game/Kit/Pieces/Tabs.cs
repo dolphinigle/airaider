@@ -7,6 +7,10 @@ namespace Misfits.Game.Kit.Pieces;
 public sealed record TabOf(Line Name, int? Waiting = null)
 {
     public Seq<Line> WhyNot { get; init; } = [];
+    /// <summary>What waits there is trouble: its number is red.</summary>
+    public bool IsTrouble { get; init; }
+    /// <summary>It leads to another page, so it is never the open one.</summary>
+    public bool LeadsAway { get; init; }
     /// <summary>A sign before its name: "company-numbers/control".</summary>
     public string? Sign { get; init; }
 }
@@ -16,10 +20,11 @@ public sealed partial class Tabs : HBoxContainer
 {
     private readonly List<Tab> _tabs = [];
     private readonly Action<int> _opens;
+    private readonly bool[] _leadAway;
 
     public Tabs(KitTools kit, Seq<TabOf> tabs, int open, Action<int> opens)
     {
-        _opens = opens;
+        (_opens, _leadAway) = (opens, [.. tabs.Select(tab => tab.LeadsAway)]);
         AddThemeConstantOverride("separation", 8);
         for (int at = 0; at < tabs.Count; at++)
         {
@@ -36,7 +41,7 @@ public sealed partial class Tabs : HBoxContainer
     private void Open(int at)
     {
         if (at == Current) return;
-        Mark(at);
+        if (!_leadAway[at]) Mark(at);
         _opens(at);
     }
 
@@ -52,13 +57,15 @@ public sealed partial class Tab : Pressable
 {
     private const float High = 54, Side = 14, Gap = 8, Badge = 30, Picture = 42;
     private static readonly StyleBoxFlat
-        Closed = Flat(Colours.Card, Colours.TabLine), Under = Flat(Colours.PickedCard, Colours.TabLine), Locked = Flat(Colours.Paper, Colours.Sunk), Open = Flat(Colours.TabOpen, Colours.TabOpen), Number = Flat(Colours.Good, Colours.Good, (int)Badge / 2);
+        Closed = Flat(Colours.Card, Colours.TabLine), Under = Flat(Colours.PickedCard, Colours.TabLine), Locked = Flat(Colours.Paper, Colours.Sunk), Open = Flat(Colours.TabOpen, Colours.TabOpen), Number = Flat(Colours.Good, Colours.Good, (int)Badge / 2), Trouble = Flat(Colours.Stamp, Colours.Stamp, (int)Badge / 2);
+    private readonly bool _isTrouble;
     private readonly Words _words;
     private readonly Words? _waiting;
     private readonly Icon? _sign;
 
     internal Tab(KitTools kit, TabOf of, Action opens) : base(kit, opens)
     {
+        _isTrouble = of.IsTrouble;
         string name = kit.Book.Say(of.Name);
         float left = Side;
         if (of.Sign is { } sign)
@@ -85,7 +92,7 @@ public sealed partial class Tab : Pressable
     public override void _Draw()
     {
         DrawStyleBox(State == PressState.Impossible ? Locked : IsOpen ? Open : State is PressState.Under or PressState.Pressed ? Under : Closed, new(Vector2.Zero, Size));
-        if (_waiting is { } waiting) DrawStyleBox(Number, new(waiting.Position, waiting.Size));
+        if (_waiting is { } waiting) DrawStyleBox(_isTrouble ? Trouble : Number, new(waiting.Position, waiting.Size));
         DrawFocus(new Rect2(Vector2.Zero, Size).Grow(-4));
     }
 

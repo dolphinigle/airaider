@@ -93,6 +93,17 @@ public sealed class StallTests
         Assert.Equal(weeks, _game.Now.StallShutsIn());
     }
 
+    [Theory]
+    [InlineData(12, null)]
+    [InlineData(13, 4)]
+    [InlineData(16, 1)]
+    [InlineData(1, null)]
+    public void ItSaysWhenItOpensAgain(int week, int? weeks)
+    {
+        _game.Do(change => change.StartAt(week));
+        Assert.Equal(weeks, _game.Now.StallOpensIn());
+    }
+
     [Fact]
     public void ThePlayerHearsOfBothOnce()
     {

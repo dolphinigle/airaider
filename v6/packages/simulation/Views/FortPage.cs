@@ -68,6 +68,8 @@ public sealed record GoodView(Key<Good> Good, Line Name, Amount Stock, Amount Ch
     public bool IsShort => !IsOut && Stock < Needed;
     /// <summary>Until there is none left, if every week were like this one. None: it doesn't get less.</summary>
     public int? Weeks => Change < Amount.Zero && Stock > Amount.Zero ? (int)(Stock.Hundredths / -Change.Hundredths) : null;
+    /// <summary>There is enough for this week, and soon there won't be any.</summary>
+    public bool RunsLow { get; init; }
 }
 
 public static class FortPageShown
@@ -166,7 +168,9 @@ public static class FortPageShown
     internal static GoodView Good(Reading reading, Key<Good> good, Dictionary<Holding, Outlook> after)
     {
         Holding what = Holdings.Of(good);
-        return after.TryGetValue(what, out Outlook? one) ? new(good, reading.NameOf(good), reading.Held(what), one.After - reading.Held(what), one.Page.Wanted) : new(good, reading.NameOf(good), reading.Held(what), Amount.Zero, Amount.Zero);
+        Outlook? coming = after.GetValueOrDefault(what);
+        GoodView view = new(good, reading.NameOf(good), reading.Held(what), coming is null ? Amount.Zero : coming.After - reading.Held(what), coming?.Page.Wanted ?? Amount.Zero);
+        return view with { RunsLow = !view.IsOut && !view.IsShort && view.Weeks <= reading.The<StockNumbers>().LowWeeks };
     }
 
     private static Amount Change(Reading reading, Holding what, Forecast? coming) => coming?.Stock.FirstOrDefault(one => one.What == what) is { } after ? after.After - reading.Held(what) : Amount.Zero;
