@@ -44,6 +44,10 @@ Runs `third` (six cases, $0.0028) and `fourth` (three, $0.0013); spent in all: $
 - **The twenty years' nickname:** the years stay out of the input, by the designer's rule (D-1103 point 3281: the core name, never from long service). What was missing was her life story; the contract says now that it has to be there.
 - Third run and fourth run both bear card 4: the card's recipe was changed again between them.
 
+### Captives and thralls (2 January 2027)
+
+Folder 4 judges the texts for the designer (D-1103 point 4715) and accepted card 4, nickname 2 and quest-talk 2. Three captives and three thralls asked with the mended recipes, $0.0017 ($0.0157 in all): [captives/to-read.md](captives/to-read.md).
+
 ## Verdict
 
 Open: the designer reads them.
