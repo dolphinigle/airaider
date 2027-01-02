@@ -110,11 +110,12 @@ internal sealed partial class BoardPage(KitTools kit, Playing playing, QuestAnsw
         (_frame.Position, _frame.Size) = (new(right, Size.Y - Edge - high), new(wide, high));
         (_map.Position, _map.Size) = (_frame.Position + new Vector2(Frame, Frame), _frame.Size - 2 * new Vector2(Frame, Frame));
         Vector2 room = _warRoom.GetCombinedMinimumSize();
-        (_warRoom.Position, _warRoom.Size) = (new(right + MathF.Round((wide - room.X) / 2), _frame.Position.Y - room.Y - 4), room);
+        // Across the map's frame: above it the notes need the wood for their two rows, and below it lies the map.
+        (_warRoom.Position, _warRoom.Size) = (new(right + MathF.Round((wide - room.X) / 2), _frame.Position.Y + Frame + 16 - room.Y), room);
         _new.Position = new(room.X - _new.Size.X + 8, -6);
         // The side quests hang over the map, and their drawer comes in under the title.
         (_sides.Position, _sides.Size) = (new(0, HeadHigh), new(Size.X, Size.Y - HeadHigh));
-        _sides.Wood = new(right, 0, wide, _warRoom.Position.Y - HeadHigh - 4);
+        _sides.Wood = new(right, 0, wide, _warRoom.Position.Y - HeadHigh);
         Reveal();
     }
 }
