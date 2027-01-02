@@ -1,0 +1,71 @@
+[
+ {
+  "id": "e8104-3",
+  "fault": "The merc at the smoking wood is a man, but the cast says everybody except Alder is a woman, and the story calls no other person he.",
+  "set": {
+   "people": [
+    [
+     "Alder, the retired woodsman in a checked shirt, holding up a dry split log",
+     "westerner",
+     "man",
+     "bear",
+     ""
+    ],
+    [
+     "a merc with soot on her nose, kneeling at the smoking wood",
+     "catfolk",
+     "woman",
+     "curvy",
+     "black panther, long black hair"
+    ]
+   ]
+  },
+  "serious": 4
+ },
+ {
+  "id": "e8104-4",
+  "fault": "The merc with leaves in the hair is a man, but the cast says everybody in the picture is a woman, and the story calls nobody he.",
+  "set": {
+   "people": [
+    [
+     "Samira, the retired woodswoman in a plain skirt and blouse, kneeling over the map",
+     "southerner",
+     "woman",
+     "curvy",
+     ""
+    ],
+    [
+     "a merc with leaves in her hair",
+     "easterner",
+     "woman",
+     "slender",
+     ""
+    ]
+   ]
+  },
+  "serious": 4
+ },
+ {
+  "id": "e8108-3",
+  "fault": "The trader is a man, but the story does not call the trader he, and the cast says everybody except Joren is a woman.",
+  "set": {
+   "people": [
+    [
+     "Fenna, a merc in casual clothes",
+     "wolfkin",
+     "woman",
+     "curvy",
+     "red fox, short auburn hair"
+    ],
+    [
+     "the trader, holding the glinting stone under a magnifying glass",
+     "elf",
+     "woman",
+     "slender",
+     ""
+    ]
+   ]
+  },
+  "serious": 4
+ }
+]
