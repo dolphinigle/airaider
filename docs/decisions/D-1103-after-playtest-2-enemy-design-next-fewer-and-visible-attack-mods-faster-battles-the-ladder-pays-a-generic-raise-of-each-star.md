@@ -9103,3 +9103,5 @@ Next: the remaining concept art (concept-art.md section 7).
 4562. **The flag page closer to its concept art** (2 January 2027, the designer, to folder 4). Verbatim: "flag selector should be closer to concept art". Folder 4 builds it as a working page of painted pieces beside the concept art, like the roll page (4537).
 
 4563. **"Ready to go" closer to its concept art** (2 January 2027, the designer, to folder 4). Verbatim: "same with "ready to go" should be closer, it looks jarring atm". Folder 4 builds it the same way, with the difficulty as decided (4538, 4553).
+
+4564. **The first Goal opens as a popup when the company starts** (2 January 2027, the designer, to folder 4, playing 0.6.4). Verbatim: "when you first start a game, the "build a map room" goal should appear as popup". So the player's first sight of the fort, once the opening story is closed, has the Goal in the middle of the screen: what to do and how, one button; afterwards it stands in its usual place.
