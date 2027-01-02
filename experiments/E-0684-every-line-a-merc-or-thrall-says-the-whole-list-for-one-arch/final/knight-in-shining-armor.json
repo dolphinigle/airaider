@@ -289,7 +289,7 @@
 "I'm proud to travel with you. I wanted that said."
 ]
 },
-"out/The leader's shout | The front one, as they march": {
+"out/The shout as they leave | Anybody of the squad": {
 "man": [
 "Forward! Somebody is counting on us!",
 "March with me! The slowest may set the pace!",
@@ -3057,12 +3057,26 @@
 "man": [
 "I'm stronger now. Who needs protecting?",
 "I can stand between you and worse things now.",
-"May I never use this new strength to frighten somebody."
+"May I never use this new strength to frighten somebody.",
+"Is this how the old champions felt? I hardly deserve it.",
+"I'm stronger, yes. Pray remind me to stay humble.",
+"My vows used to feel heavy. They feel lighter now.",
+"I wish my old master could see me now.",
+"There's a giant in an old tale. I might manage them now.",
+"I've grown stronger. Ask more of me.",
+"Let the newest of us train beside me. I'll share what I've gained."
 ],
 "woman": [
 "Give me the heavier shield. I can carry it.",
 "You believed in me when I was weaker. Thank you.",
-"I'm stronger! Wait, did I hurt your hand?"
+"I'm stronger! Wait, did I hurt your hand?",
+"I lifted the gate bar alone! Did anybody see?",
+"My arms have caught up with my heart at last!",
+"Stronger knights meet darker foes. I'm ready, I think.",
+"Lean on me harder. Go on. I'll not budge.",
+"I used to pretend I was this strong, with a wooden sword.",
+"Bring me the black knight! I feel I could win!",
+"Who made me this strong? All of you. I mean it."
 ]
 },
 "week/I could, but my heart isn't in it | Morale too low to level": {
@@ -3093,12 +3107,26 @@
 "man": [
 "Was that really me? It was almost heroic!",
 "I vowed to get better at this, and I have.",
-"Test me again. I want to be worthy of it."
+"Test me again. I want to be worthy of it.",
+"I kept failing, kept bowing, and tried again. Look now!",
+"May I teach it to somebody who's struggling?",
+"My hands obeyed me at last. What a joy!",
+"Pray don't praise me too loudly. Well... a little.",
+"It finally came right! I nearly knelt.",
+"I'd like to dedicate this to whoever showed me how.",
+"Now that I'm good at it, use me more."
 ],
 "woman": [
 "I've got good at this! May I do it for you?",
 "They teased me for trying so hard. It worked!",
-"I'm better at this! All those late nights were worth it."
+"I'm better at this! All those late nights were worth it.",
+"The knack of it came to me like a blessing!",
+"I laughed aloud when it went right. Forgive the noise.",
+"No more apologising for my clumsy attempts!",
+"Even great heroes began as badly as I did. I take heart.",
+"Would you watch me do it? I'd be honoured.",
+"I earned this. Nobody handed it to me.",
+"Find me somebody who needs it done well!"
 ]
 },
 "week/My training is done": {
@@ -3117,12 +3145,26 @@
 "man": [
 "I'm studying hard. Somebody's life may hang on it.",
 "Be patient with me. I'm still learning this.",
-"I was wrong often this week, and admitted it."
+"I was wrong often this week, and admitted it.",
+"I stand up whenever my teacher comes in. It's only proper.",
+"How did I live so long without knowing all this?",
+"One day I'll pass on what I learned this week.",
+"I recite my lessons on the stairs. Do forgive me.",
+"All the great knights were somebody's pupil. I find that comforting.",
+"I stayed after each lesson to sweep up. It seemed right.",
+"What a gift, a whole week of somebody's time!"
 ],
 "woman": [
 "I thank my teacher after each lesson. They find it funny.",
 "Is it noble to copy somebody's notes?",
-"My teacher has such patience. I'd go to war for them."
+"My teacher has such patience. I'd go to war for them.",
+"I'd sooner face a charge than a hard question. I answered, though.",
+"I'm slow at my lessons. I'm faithful, though.",
+"Test me, would you? I studied till the candle went out.",
+"I feel like a squire again. It's rather lovely.",
+"My teacher looked weary, so I offered them my chair.",
+"Nobody laughs at a beginner in my hearing. I'm one too.",
+"Someday my teacher will be proud they bothered with me."
 ]
 },
 "week/I taught somebody": {
@@ -3141,60 +3183,130 @@
 "man": [
 "An honest week's work. I'm proud of it.",
 "Who had the heaviest work? I'll trade with them.",
-"I said I'd work all week, and I kept my promise."
+"I said I'd work all week, and I kept my promise.",
+"My back aches in the most honourable way.",
+"Whatever I was asked to do, I did with a glad heart.",
+"I salute everybody who toiled in this fort!",
+"Squires work like this for years. I see why they sleep.",
+"I gave the fort my week. It's welcome to the next.",
+"Look over my work, I beg you. I want it sound.",
+"I sang marching songs as I worked. Was it too loud?"
 ],
 "woman": [
 "No bard sings of work like this. They should.",
 "I'm weary, and glad I was useful to you.",
-"Is anybody still working? I'll keep them company."
+"Is anybody still working? I'll keep them company.",
+"So this is what keeps a castle standing. I never knew.",
+"I've earned some blisters. I'm rather proud of them.",
+"I treated each dull task like a royal command.",
+"I rescued nobody this week. I was useful, though, wasn't I?",
+"Tomorrow I'll rise before the bell and begin again.",
+"Pour me some water, and I'll salute you. I'm spent!",
+"I finished each task I began. A knight should."
 ]
 },
 "week/A week without a job": {
 "man": [
 "Send me to the nearest village. I'll mend fences.",
 "I feel ashamed, resting while others toil.",
-"I sat idle all week, longing for a noble cause."
+"I sat idle all week, longing for a noble cause.",
+"Is there no dragon, no siege, no leaking roof?",
+"I rescued a beetle this week. That was all.",
+"I patrolled the yard, though nobody had asked me to.",
+"Permit me to be tired next week. I miss it.",
+"I offered my arm to all comers. They could walk.",
+"Give me the task nobody else wants. I'd treasure it.",
+"Idleness is a hard foe. I've no idea how to fight it."
 ],
 "woman": [
 "I'm rested and willing. Give me a duty.",
 "I spent the week practising my oaths. Aloud.",
-"Even an errand would do. I'd carry it out faithfully."
+"Even an errand would do. I'd carry it out faithfully.",
+"I stood guard over the woodpile. It's quite safe.",
+"Did somebody do my share this week? I owe them.",
+"A whole week, and I helped nobody. I can't sleep.",
+"I wait by the gate each morning, ready. Do call me.",
+"One hero waited seven years for a summons. I can't!",
+"Might you lend me to a neighbour who needs help?",
+"My hands felt so useless, folded in my lap all week."
 ]
 },
 "week/A week in bed": {
 "man": [
 "Whoever nursed me, I'm in your service.",
 "Let me up. Somebody out there may need me.",
-"I felt so helpless in that bed. It humbled me."
+"I felt so helpless in that bed. It humbled me.",
+"I tried to bow to the healer. I fell straight back down.",
+"Now I pity those princesses, shut up in towers.",
+"Was the fort safe without me? I lay there worrying.",
+"I heard you all go off to work, and I couldn't follow.",
+"Give my blankets to whoever needs that bed next.",
+"Being cared for is harder than caring. I'm learning it.",
+"I missed my evening rounds. Did anybody check the gate?"
 ],
 "woman": [
 "You all guarded me this week. I won't forget it.",
 "Is anybody else still in a sickbed? I'll visit them.",
-"I was a poor patient. I owe some apologies."
+"I was a poor patient. I owe some apologies.",
+"I cried a little, one night. You may know that.",
+"I'd rather face ten foes than another week in bed.",
+"My legs wobble like a foal's. Lend me your arm?",
+"I dreamt of a siege, and woke up shouting orders. Forgive me.",
+"Even knights need nursing. I didn't want to believe it.",
+"Whoever opened the window, thank you. I could hear the birds.",
+"You never made me feel like a burden. Bless you."
 ]
 },
 "week/Came home hurt": {
 "man": [
 "Don't grieve over this wound. I'd do it again.",
 "I'm wounded, but I kept my oath.",
-"If the village children ask, say it's a scratch."
+"If the village children ask, say it's a scratch.",
+"It hurts. I don't regret where I was standing.",
+"Bind it tightly. I want to stand straight for you.",
+"It was a bold foe who wounded me. I salute them.",
+"I'll carry this scar as others carry medals.",
+"Send no word of this to my old master. They'd fret.",
+"I winced. Nobody must lose heart because I winced.",
+"I came through our gate on my own feet. Just."
 ],
 "woman": [
 "I'm hurt, but don't scold the others. I chose it.",
 "In the stories, wounds never throb like this.",
-"I'm wounded. I'll still keep my promises to you."
+"I'm wounded. I'll still keep my promises to you.",
+"May a knight ask for something for the pain? I'm asking.",
+"Clean the wound. I'll recite something heroic, and try not to yell.",
+"I was careless, not brave. You should know the truth.",
+"No pity, I beg you. A kind word would do.",
+"Will I still be able to kneel? I need that.",
+"Let the newcomers see it. They ought to know the risks.",
+"I hoped you wouldn't have to see me like this."
 ]
 },
 "week/Healed": {
 "man": [
 "I'm healed! Put me back where the danger is.",
 "Who stood in my place while I healed? I'll thank them.",
-"Healed at last. I'd begun to fear I'd fail you."
+"Healed at last. I'd begun to fear I'd fail you.",
+"My healer deserves a knighthood. I'd kneel to them.",
+"Look, I can bow again! All the way down!",
+"I'm healed! Let me carry something. Anything. You, if need be.",
+"May whoever wounded me find peace. I've healed.",
+"Healed, and wiser. I'll still come running when you shout.",
+"It's only a scar now. It reminds me whom I serve.",
+"You were patient while I mended. I won't forget."
 ],
 "woman": [
 "I promised you I'd recover. There, I have!",
 "It's healed! Whose turn is it to be looked after?",
-"I can carry somebody to safety again!"
+"I can carry somebody to safety again!",
+"I owe the healer a song. I've written three verses.",
+"I rather miss being fussed over. Don't repeat that.",
+"I ran to the gate and back this morning. Like a colt!",
+"The tales say love heals a knight. You were all very kind.",
+"My healer says I'm free to go. I kissed their hand.",
+"The wound's gone, and I slept like a princess in a tale.",
+"I knelt this morning without wincing. What a joy!"
 ]
 },
 "week/Back from working for a client": {
@@ -3237,12 +3349,26 @@
 "man": [
 "If food is short, cut my share before theirs.",
 "I keep dreaming of the harvest supper in my village.",
-"We can't guard a village on empty stomachs."
+"We can't guard a village on empty stomachs.",
+"I gave thanks for my crust. It was a small crust.",
+"I won't complain. I'll only say I'm rather faint.",
+"Castles surrender when the bread runs out. Let's see to ours.",
+"Hunger tempted me to take somebody's share. I resisted.",
+"I'll fish, dig or knock at doors. We must eat.",
+"There's a tale of a table that lays itself. If only!",
+"How do the poor bear this, year after year?"
 ],
 "woman": [
 "Did the youngest of us eat enough? I didn't.",
 "The heroes never stop for supper. I need to.",
-"Could we ask the farmers? I'd pay them fairly."
+"Could we ask the farmers? I'd pay them fairly.",
+"Don't blame the cook. They can't make soup from air.",
+"I said I'd eaten. Forgive the lie. I'm famished.",
+"I vowed to suffer gladly. Hunger is harder than I thought.",
+"Even my spoon felt heavy this week. I need bread.",
+"Could you spare me an apple? I hate to ask.",
+"I dreamt I was storming a castle made of cheese.",
+"Share what there is evenly. I'll count the slices myself."
 ]
 },
 "week/Nothing to drink": {
@@ -3429,24 +3555,52 @@
 "man": [
 "Don't go short in silence. Come and tell me.",
 "I'll ride for more. Just say the word.",
-"Pay the farmers fairly when we buy more."
+"Pay the farmers fairly when we buy more.",
+"Permit me to go without. I'd hardly notice.",
+"Castles have fallen for want of smaller things. Let's not delay.",
+"Who counts the stores? They mustn't bear this worry alone.",
+"Nobody is to blame for this. We'll simply share.",
+"Let's promise not to hide any away. Hands on hearts!",
+"I'd trade my finest buckle for a cartload more.",
+"Might a neighbour lend us some? I'd repay it doubly."
 ],
 "woman": [
 "Let the sick and the old have what's left.",
 "Will there be enough for everybody? Be honest with me.",
-"I promised nobody here would go short. Buy some, please."
+"I promised nobody here would go short. Buy some, please.",
+"We'd never last a siege on that little. Buy more!",
+"Don't frighten the newcomers. Just order some, quickly.",
+"There's a tale of a jar that never empties. Ours does.",
+"I'll walk to market through the night, if it helps.",
+"Speak up before it's gone, not after. I beg you.",
+"Is there some poor trader who'd be glad of our order?",
+"It troubles me to see you worry. How much do we need?"
 ]
 },
 "week/A new building": {
 "man": [
 "Well built! May it shelter good people.",
 "May nobody in need be turned from its door.",
-"What will we do there? Something good, surely."
+"What will we do there? Something good, surely.",
+"A new roof! Who shall we invite beneath it?",
+"Might we say a blessing over the threshold?",
+"Our fort begins to look like a castle in a picture!",
+"I bowed to it. I don't know why. It seemed right.",
+"Let's carve the builders' names somewhere they'll last.",
+"Raised in peace, and not taken by siege! That gladdens me.",
+"It makes me proud to say I live here."
 ],
 "woman": [
 "I'll defend every stone of it.",
 "Could the villagers shelter here if trouble comes?",
-"Someday, may we build a tower too?"
+"Someday, may we build a tower too?",
+"Is there a window for a candle? Travellers would see it.",
+"I've read of so many castles falling. Ours is growing!",
+"Let the oldest of us go in before anyone.",
+"You dreamt of it, and there it stands. I'm in awe.",
+"Let's hold a feast for the builders. I'll pour.",
+"Does it have a name yet? Grand halls always do.",
+"A new building! I feel like a page arriving at court."
 ]
 },
 "week/A building got better": {
@@ -3465,12 +3619,26 @@
 "man": [
 "Use it well, and only for good.",
 "I made it as carefully as I'd guard you.",
-"I gave it my best. I swear it."
+"I gave it my best. I swear it.",
+"Nobody here had ever made one? Then I'm truly honoured.",
+"Give it to whoever has waited longest for one.",
+"I felt like an explorer, planting a flag.",
+"Should it fail anybody, send them to me. I'll put it right.",
+"To think my own hands made that! I'm quite moved.",
+"Praise whoever taught me. I didn't do it alone.",
+"Pray be gentle with it. We've only the one."
 ],
 "woman": [
 "I made this. May it do somebody good.",
 "I'm used to guarding things. This time I made one!",
-"May it go to someone who has very little?"
+"May it go to someone who has very little?",
+"I wanted to present it on a cushion. Is that too much?",
+"If it makes you smile, I'm paid in full.",
+"I doubted myself till it was finished. Now look!",
+"I'll teach anybody the making of it. No secrets here.",
+"It took such courage to show you this.",
+"Is it worthy of our company? Be frank with me.",
+"I cheered when it was done. Alone, with both arms up."
 ]
 },
 "week/We finished somebody's order": {
@@ -6065,6 +6233,1278 @@
 "I pricked my finger and bled on the cloth. I'm so sorry.",
 "I cut it on the wrong side. Tailors, I salute you.",
 "It's ripped again. I sewed in haste, and you deserved better."
+]
+},
+"leave/mod/blood-moon": {
+"man": [
+"Whoever fears that red moon may walk beside me.",
+"In the old stories, a red moon calls for a vow.",
+"Red moon or white, I keep my word."
+],
+"woman": [
+"On my honour, this blood moon shall not have one of you.",
+"Somebody should sit with the children under a moon like that.",
+"Red as some wicked king's cloak, that moon! We go regardless."
+]
+},
+"leave/mod/bounty-on-an-enemy": {
+"man": [
+"I'd have gone without any bounty.",
+"Who offered that bounty? I'd like to hear their troubles.",
+"Bounty or not, they're owed a fair fight, friends."
+],
+"woman": [
+"Should they yield, I'll spare them, and hang the bounty!",
+"Somebody gave up good gold for this bounty. Let's not fail them.",
+"Must we take the bounty? It feels unknightly."
+]
+},
+"leave/mod/dread-fog": {
+"man": [
+"Take my arm, anyone. This fog is cruel.",
+"Have my strength, fog, and leave theirs alone!",
+"Should the fog take half of me, the rest is yours."
+],
+"woman": [
+"Allow me to go first into that fog.",
+"Who feels weakest in this fog? I'll carry your pack.",
+"I'm frightened of this fog. I'm going anyway."
+]
+},
+"leave/mod/enemy-on-the-rise": {
+"man": [
+"I should have gone after them when they were few.",
+"Let them gather! I've sworn to stand my ground.",
+"I'll challenge their champion. Perhaps the rest will go home."
+],
+"woman": [
+"Allow me the first ten! There are plenty now.",
+"Nobody stood up to them, so they multiplied. I shall.",
+"Outnumbered! The good side always is, in the ballads."
+]
+},
+"leave/mod/faction-s-region": {
+"man": [
+"I've read that country's legends. Now I'll walk in them!",
+"I've practised how to address their king. And their cook.",
+"When we pass their country's flag, bow your heads, friends."
+],
+"woman": [
+"On my honour, that land shall find us true friends.",
+"I want to lay flowers for that land's old heroes.",
+"If their queen asks who we are, kneel and answer truthfully."
+]
+},
+"leave/mod/land-in-danger": {
+"man": [
+"Hold on, good people! Your land has us at its service!",
+"Can anybody sleep at all, in a land so troubled?",
+"I sang of perilous kingdoms as a boy. This peril is real."
+],
+"woman": [
+"A land in peril! I've waited all my life to help.",
+"Has nobody else answered their call? Then thank heaven for us.",
+"We'll be the good news they've been praying for."
+]
+},
+"leave/mod/land-s-good-week": {
+"man": [
+"With so much gold about, is anyone there still hungry?",
+"With so much gold there, thieves will be circling. Eyes open, friends.",
+"May their good week reach the last cottage in the lane."
+],
+"woman": [
+"Such a happy week for them. Nobody shall spoil it.",
+"Fortune smiles on them. I'll ask them to remember the orphans.",
+"Such generous pay! I'd feel easier giving some back."
+]
+},
+"leave/mod/ambush": {
+"man": [
+"An ambush? I shall announce myself regardless.",
+"Let their ambush fall on me first.",
+"If they leap out, I'll be the loud one. Run past me."
+],
+"woman": [
+"If they spring out at us, get behind me. I beg you.",
+"Better they ambush us than some poor family.",
+"I'll sing as we go. Let them ambush the singer."
+]
+},
+"leave/mod/ethereal": {
+"man": [
+"How does one challenge mist to a duel?",
+"Half mist... were they people once? I'd like to ask.",
+"Even mist will not slip past me to you."
+],
+"woman": [
+"Can mist surrender? I should like to offer it the chance.",
+"If they drift towards somebody frightened, call me over.",
+"How sad, to be half there. Nobody could embrace them."
+]
+},
+"leave/mod/fast": {
+"man": [
+"I cannot match their speed. I can stand firm.",
+"Nobody can outrun them, so nobody runs. We stand together.",
+"Speed like that could win any joust. Pity they use it so."
+],
+"woman": [
+"I've practised every dawn for foes this quick.",
+"Please, nobody race them. Let them come to me.",
+"So quick, and never a moment to think of mercy."
+]
+},
+"leave/mod/fire-touched": {
+"man": [
+"If your sleeve catches fire, I'll smother it. Hold still.",
+"I'll not flinch from their flames. I've sworn it.",
+"Singe me all you like, fiery ones. I'll not step aside."
+],
+"woman": [
+"On my honour, those burning hands won't reach a single home.",
+"I've packed salve for burns. There's enough for them, too.",
+"Fire belongs in a hearth. They've frightened enough folk with theirs."
+]
+},
+"leave/mod/frenzied": {
+"man": [
+"Even in a frenzy, they deserve an offer of mercy.",
+"Somebody drove them to such fury. I'd have words with that person.",
+"They've lost their senses. We won't lose our manners."
+],
+"woman": [
+"However wildly they strike, we fight fairly.",
+"Speak gently to them first. Perhaps that frenzy is only fear.",
+"Frenzied, are they? Then nobody faces one without me."
+]
+},
+"leave/mod/frost-touched": {
+"man": [
+"My teeth may chatter through the challenge. I'll say it regardless.",
+"I vowed to serve through frost and flood. Here's the frost!",
+"I've reread my oath. It makes no exception for frostbite."
+],
+"woman": [
+"There's a tale where the knight freezes standing guard. I loved it.",
+"One blow, and I'm a statue. Let me be a gallant one.",
+"If my jaw freezes, my salute will have to speak for me."
+]
+},
+"leave/mod/herculean": {
+"man": [
+"A blow worth two? Then I'll brace for three.",
+"If they can lift me, they'll be lifting my oath too.",
+"I ate two breakfasts for this. They're monstrously strong!"
+],
+"woman": [
+"Everyone said I'd meet someone far stronger. It's today, I believe.",
+"Giants in the tales always fell to someone small and stubborn.",
+"I may be flung across a field today. I'm oddly calm."
+]
+},
+"leave/mod/hex-skinned": {
+"man": [
+"I've waited years to meet a real dark hex!",
+"A wicked spell on them! Who gains by it, I wonder?",
+"Let's lift the hex before we judge whoever wears it."
+],
+"woman": [
+"No curse in my books ever lasted. This one won't.",
+"Let their hex drink my blows. I have plenty more.",
+"I've a blessed ribbon in my pocket against that hex."
+]
+},
+"leave/mod/iron-skinned": {
+"man": [
+"I'll knock on that iron skin till it answers.",
+"With skin like iron, they ought to be shielding others.",
+"I'll ring that iron like a church bell!"
+],
+"woman": [
+"Leave the iron skin to me. Save your hands.",
+"I swore to break through for you. Iron skin included.",
+"Iron skin wants patience. I once guarded a gate all winter."
+]
+},
+"leave/mod/ironclad": {
+"man": [
+"Head to foot in armour! Might they be knights too?",
+"Armour is for standing in front of people. They've forgotten.",
+"Whose squires polished all that armour? They deserve better masters."
+],
+"woman": [
+"To whom did they swear, in all that armour?",
+"Their armour stops half my blow? I'll gladly give them double.",
+"All that steel, and no coat of arms? I'm suspicious."
+]
+},
+"leave/mod/mirrored": {
+"man": [
+"I'd be ashamed to fling somebody's own magic at them.",
+"Some of our mages will feel useless today. Be kind to them.",
+"I'm praying for your safety. Let them throw that back!"
+],
+"woman": [
+"I said my prayers early, well away from them.",
+"What a cold heart, to hand back somebody's blessing!",
+"I'll teach you to duck, wizards. It's part of a squire's training."
+]
+},
+"leave/mod/poisonous": {
+"man": [
+"No ballad ever praised a poisoner. I've looked.",
+"It's venom, friends. No scratch is too small to tell me.",
+"I'm not brave about venom. I'll be brave about you."
+],
+"woman": [
+"Even a snake gives a hiss of warning. These poisoners don't.",
+"Let no venom near the weakest of us.",
+"If the venom makes me talk nonsense, remind me of my vows."
+]
+},
+"leave/mod/radiant-skinned": {
+"man": [
+"A holy light, on our enemies? Have we wronged somebody?",
+"I'll ask that light's pardon before I strike it.",
+"If that light is holy, it'll know my heart is true."
+],
+"woman": [
+"They wear a holy light. Let them prove they've earned it.",
+"It troubles me to raise my hand against something holy.",
+"Stolen, I'll wager, that holy light. Let's win it back."
+]
+},
+"leave/mod/regenerating": {
+"man": [
+"Their wounds close? Then I may strike without guilt.",
+"Their wounds close in a moment. Yours don't. Remember that, friends.",
+"They'll be fresh when we're weary. I've packed you honey cakes."
+],
+"woman": [
+"I'll wound them over and over. It sits badly with me.",
+"They'll never need a nurse. Think of the romances they miss!",
+"Let them mend. I'll be standing there when they've finished."
+]
+},
+"leave/mod/resistant": {
+"man": [
+"Will they shrug off an honest challenge as well?",
+"Hardly anything hurts them. I weep at a lame duck.",
+"Half hurt is still hurt. Let's not gloat if they wince."
+],
+"woman": [
+"Shrug at me if you like, villains. Never at my friends!",
+"I hit a practice dummy for years. It never flinched either.",
+"Let them shrug. People shrugged at my oath, too."
+]
+},
+"leave/mod/storm-touched": {
+"man": [
+"Should the shock stop my tongue, know that I'm proud of you.",
+"Each blow a thunderbolt! The poets will want to hear of this.",
+"Don't touch me when I'm shocked. It could pass to you."
+],
+"woman": [
+"I was afraid of lightning once. I've sworn not to be.",
+"Their lightning must strike somewhere. Let it be me.",
+"What a storm they carry! Are they ever at peace?"
+]
+},
+"leave/mod/strong": {
+"man": [
+"I'll bruise like a plum tomorrow. You'll not have a mark.",
+"They hit terribly hard? Then I'm where I ought to be.",
+"Nobody who hits that hard should be left near villagers."
+],
+"woman": [
+"I learned to fall properly from a very rude horse. Let them swing!",
+"I curtsied to a charging bull, long ago. These hit harder, apparently.",
+"Hard blows, I'm told. Allow me to receive them."
+]
+},
+"leave/mod/thorns": {
+"man": [
+"The knight in the tale crossed a whole thorn hedge for love.",
+"I'll draw out every thorn for you afterwards. Gently, on my honour.",
+"Those thorns hurt you even from afar? Let me strike instead."
+],
+"woman": [
+"Every thorn in my hand is one less in yours.",
+"Each blow against those thorns will cost me. That seems fair.",
+"Let me wrap your hands before we face those thorns."
+]
+},
+"leave/mod/tough": {
+"man": [
+"Let it take twice as long. I promised to see it through.",
+"I've stood in the rain for a promise. I can outlast them.",
+"They don't give up easily. In that, we're alike."
+],
+"woman": [
+"I admire them for standing so long. I'll tell them so.",
+"These tough ones may last till nightfall. I'll light a lamp.",
+"I wish I were as hard to bring down as they are."
+]
+},
+"leave/mod/undying": {
+"man": [
+"They come back once? I hope they come back kinder.",
+"I know one farewell for a fallen foe. I'll need another.",
+"A beaten foe should stay for the handshake, not start again."
+],
+"woman": [
+"When they get up again, let them find their feet. It's fair.",
+"If only the good could get up again like that.",
+"I'll fold their hands gently. Then I'll step well back."
+]
+},
+"leave/mod/vampiric": {
+"man": [
+"They live by stealing life. Somebody must tell them no.",
+"If you bleed, stay behind me. They'll smell it.",
+"Never invite them over a doorstep, friends, however politely they ask."
+],
+"woman": [
+"They'll not have a drop of yours, friends. You have my word.",
+"Each drop they drink mends them. I'll not be generous today.",
+"Whoever is bitten, come to me. There's no disgrace in it."
+]
+},
+"leave/odd/alchemy": {
+"man": [
+"I'll wipe each bottle as though it held a king's medicine.",
+"Should something smoke, I'll open the windows and save the cat.",
+"I sneezed near an alchemist years ago. I still send apologies."
+],
+"woman": [
+"If a bottle bursts, I'll be between it and you.",
+"One pinch of powder from you does more than all my shouting.",
+"Could you mix me some purple smoke? For entrances. Heroic ones."
+]
+},
+"leave/odd/animal-handling": {
+"man": [
+"If any creature there is mistreated, I'll speak up for it.",
+"I sat all night in a ditch with a frightened mare.",
+"Which of the animals is loneliest? I'll go to that one."
+],
+"woman": [
+"Allow me to walk beside the nervous animals.",
+"My pony was called Valiant. He feared ducks. I loved him.",
+"If a goose attacks, I'll retreat with dignity."
+]
+},
+"leave/odd/artistry": {
+"man": [
+"Would you sing the one where the knight comes home?",
+"Play for whoever is standing at the back, too.",
+"I composed an ode to a bridge. I'm told it's long."
+],
+"woman": [
+"A good ballad can make a coward brave. Sing one!",
+"Paint the baker and the washerwoman, not only the heroes.",
+"I only know the slow, stately dances. Will that do?"
+]
+},
+"leave/odd/athletics": {
+"man": [
+"Allow me the heaviest load. Truly, I'd be grateful.",
+"I could climb any balcony, if somebody sang from it.",
+"I carried a calf uphill each morning, as the hero did."
+],
+"woman": [
+"Whose burden can I lift? I'm at your service!",
+"Heave, brave hearts! I'll cheer your names with every lift!",
+"I vaulted a wall to return a lost hat. It felt glorious."
+]
+},
+"leave/odd/cooking": {
+"man": [
+"Cooks, see that the hungriest are served before us.",
+"I've praised a burnt pie before. I meant it.",
+"I'll peel whatever you hand me, cooks, like a loyal page."
+],
+"woman": [
+"No book says what the knights ate. Cook me something worthy!",
+"I'd taste a doubtful dish for any of you.",
+"Whoever sweats over that stove deserves a bow. Have mine."
+]
+},
+"leave/odd/crafting": {
+"man": [
+"Build it so a grandmother can lean on it safely.",
+"I'd be prouder of one sound bridge than of ten duels.",
+"Could you build steps for mounting a tall horse? Dignity matters."
+],
+"woman": [
+"My wooden sword broke when I was small. I mended it.",
+"Build a porch where a stranger can wait out the rain.",
+"I'd rather mend a widow's chair than guard a throne."
+]
+},
+"leave/odd/doctor": {
+"man": [
+"I'll sit with the families. The waiting is cruel.",
+"I can wipe a brow. I've seen it done in tapestries.",
+"I'd fight that fever with a sword, if it had a neck."
+],
+"woman": [
+"I'll hum at the bedsides. Lullabies, not marches. I've learned.",
+"Fevers don't accept challenges. I've tried.",
+"If somebody's leg is broken, I'll be their horse for the day."
+]
+},
+"leave/odd/intimidation": {
+"man": [
+"Frighten somebody? I'd have to apologise afterwards.",
+"I practised a stern look. A baby laughed at it.",
+"Could we frighten them and still say good morning?"
+],
+"woman": [
+"Think of someone cruel to the weak. There's your fierce face!",
+"Frighten them into being good, not into tears. Agreed?",
+"I can loom over somebody, I suppose. Nobly. Would that do?"
+]
+},
+"leave/odd/leadership": {
+"man": [
+"The good kings in my books listened before they commanded.",
+"Command us kindly, and we'd follow you into a dragon's mouth.",
+"I followed a good captain through a hedge. I'd do it again."
+],
+"woman": [
+"Captain of the day, I'm at your service!",
+"Command gently. Somebody may be terrified of getting it wrong.",
+"Say march, somebody! I do love being told to march."
+]
+},
+"leave/odd/lore": {
+"man": [
+"I'll carry the heavy books. You carry what's in them.",
+"Look in the histories for somebody who kept a hopeless promise.",
+"Do the old books say what heroes did on dull afternoons?"
+],
+"woman": [
+"I learned to be brave from a book with no cover.",
+"Might somebody write us into the histories? Truthfully, I hope.",
+"So many old kings, and so few kind ones. Find me one."
+]
+},
+"leave/odd/mining": {
+"man": [
+"Allow me to go down the shaft ahead of you.",
+"Diggers, if the roof groans, I'll hold it. You run!",
+"If anybody's trapped down there, I'll dig with my hands."
+],
+"woman": [
+"I don't love the dark underground. Might I take your arm?",
+"Be gallant to the pit ponies. They so seldom see a meadow.",
+"I kept a lump of coal as a medal. I'd earned it."
+]
+},
+"leave/odd/nature": {
+"man": [
+"Ask the oldest farmer there about the soil. Bow as you ask.",
+"All the poems praise roses. Who speaks for the turnip?",
+"Pray don't pull every root. Leave the plant a chance."
+],
+"woman": [
+"Let's plant something for people we'll never meet.",
+"Ivy means faithfulness. I wore it when I made my vows.",
+"Step round the seedlings, friends. They're trying so hard."
+]
+},
+"leave/odd/negotiation": {
+"man": [
+"Bargain as hard as you like, but never with a widow.",
+"I always end up pitying the other side. Bargain without me!",
+"I swapped a good saddle for a poem. Don't let me bargain."
+],
+"woman": [
+"If they can't afford us, tell them we'll come anyway.",
+"A pedlar looked tired, so I paid double. Was that wrong?",
+"Could both sides come away from that bargain smiling? Do try."
+]
+},
+"leave/odd/roguery": {
+"man": [
+"Must we sneak? Could we not knock?",
+"I'll return whatever we take, with a letter of apology.",
+"Whose lock is it? Tell me they deserve this."
+],
+"woman": [
+"There was a noble thief in my books. Be that one.",
+"If they ask me outright, I'll tell the truth. Forgive me!",
+"I can hide behind a curtain, but my spurs jingle."
+]
+},
+"leave/odd/smithing": {
+"man": [
+"Every sword in the tales had a smith. Nobody names them!",
+"Smiths, I'm at your service. Which end of the tongs?",
+"Make no cages, smiths. I ask you kindly."
+],
+"woman": [
+"Smiths, could you make a bell? One to call for help.",
+"I keep a horseshoe over my bed. For valour, not luck.",
+"Beat a sword into a soup ladle, smiths. I'd cheer!"
+]
+},
+"leave/odd/survival": {
+"man": [
+"Check the snares often. No creature should suffer long.",
+"If you find a lost traveller's tracks, we must follow them.",
+"I lived on berries for a week, to keep a promise."
+],
+"woman": [
+"One star always points north. I swore my oath by it.",
+"Hoofprints, broken twigs! It's like heraldry, only muddier.",
+"If supper is wild nettles, I'll say grace over nettles."
+]
+},
+"leave/odd/tailoring": {
+"man": [
+"A warm coat has saved more people than I have.",
+"Tailors, allow me to hold the thread. I'll stand very still.",
+"Sew a deep pocket, tailors, for somebody's letters from a sweetheart."
+],
+"woman": [
+"Somebody sewed a lion on my pillow. I felt invincible.",
+"Sew the beggar's hem as finely as the duchess's.",
+"Pricked by the needle? Show me. I'll be gentle."
+]
+},
+"leave/odd/catfolk": {
+"man": [
+"Did a catfolk hero ever cross the desert alone? Tell me!",
+"Nobody pulls a tail while I'm here, catfolk.",
+"Forgive my noisy feet, catfolk. I am trying to sneak."
+],
+"woman": [
+"If anyone calls you thieves, catfolk, they'll answer to me.",
+"Catfolk leap so fearlessly. I still want to catch them.",
+"Catfolk, which rooftop is best for watching over a street?"
+]
+},
+"leave/odd/dragonkin": {
+"man": [
+"In my books the dragon was the villain. Forgive me, dragonkin.",
+"Dragonkin, I'd gladly stand guard at a mountain vault.",
+"May I learn to hold my head so high, dragonkin?"
+],
+"woman": [
+"No songs about slaying dragons today! Think of the dragonkin.",
+"A dragonkin knight! There must be a story of one.",
+"Dragonkin guard their treasures well. I feel the same about friends."
+]
+},
+"leave/odd/easterner": {
+"man": [
+"I'd study for years to earn an Easterner's nod.",
+"Backs straight, friends! We carry the Easterners' good name today.",
+"Do Easterners duel with manners? I'd be honoured to lose."
+],
+"woman": [
+"They take a vow seriously in the old Empire. I like that.",
+"An Easterner poured my tea so perfectly, I nearly saluted.",
+"Who walks the old Empire's walls at night? I'd keep them company."
+]
+},
+"leave/odd/elf": {
+"man": [
+"Elves, how many promises have you kept in three centuries?",
+"I lower my voice near elves, as I would in church.",
+"An elf corrected my favourite ballad. They'd been there."
+],
+"woman": [
+"Elves, were people kinder in the old days?",
+"Be courteous! Some elves have waited centuries for good manners.",
+"I bowed to an elf's oak, in case it was listening."
+]
+},
+"leave/odd/northerner": {
+"man": [
+"Northerners, do the sagas ever let the hero live?",
+"Should there be a longship, Northerners, allow me an oar!",
+"Northerners laugh in a snowstorm. I long to be so brave."
+],
+"woman": [
+"Northerners open their doors to strangers in a blizzard. How noble!",
+"Who guards the hearths while the longships are away? I'd volunteer.",
+"A Northerner lent me a fur in a storm, and wanted nothing."
+]
+},
+"leave/odd/orc": {
+"man": [
+"Anyone who shuts a door on an orc will hear from me.",
+"Why is the orc never the hero in my books?",
+"An orc shook my hand. It ached for days. I was honoured."
+],
+"woman": [
+"I saw an orc carry a lamb all day. I bowed.",
+"If an orc lifts me up in greeting, I'll curtsy in midair.",
+"The Horde dances at weddings, I hear. Oh, invite me, orcs!"
+]
+},
+"leave/odd/southerner": {
+"man": [
+"If anyone falls overboard, Southerners, I'm jumping in.",
+"Do the Isles have sea monsters, Southerners? I've read so much!",
+"Southerners greet me so warmly, I forget to bow."
+],
+"woman": [
+"I'd keep a lighthouse for the Southerners, every single night.",
+"Southern sailors never leave a shipmate behind. I admire that so!",
+"I'd swap my spurs for one barefoot day in the Isles."
+]
+},
+"leave/odd/westerner": {
+"man": [
+"Do knights still keep vigil till dawn, Westerners?",
+"Westerners, whatever your rank, pray be kind to the stable hands.",
+"Westerners, allow me to hold the drawbridge for you!"
+],
+"woman": [
+"Westerners, do the cooks ever get to dance in the ballroom?",
+"No duels over rank today, dear Westerners. Walk side by side.",
+"Westerners, was anybody ever knighted for kindness alone?"
+]
+},
+"leave/odd/wolfkin": {
+"man": [
+"Wolfkin, I'd defend the pack as if I'd sworn to it.",
+"Nobody mention the big bad wolf near the wolfkin, I beg you.",
+"Wolfkin, would it be rude to kneel to the pack's eldest?"
+],
+"woman": [
+"If I'm ever lost in the dark, I hope wolfkin come looking.",
+"Wolfkin, would you forgive a packmate who ran away? I would.",
+"Wolfkin greet each other so gladly. Bowing seems chilly beside it."
+]
+},
+"leave/land/desert": {
+"man": [
+"My water is yours, whoever thirsts.",
+"Who digs the wells out there? I'd like to thank them.",
+"Should you faint in that heat, I'll carry you to shade.",
+"I've dreamt of crossing the dunes with a message for a queen.",
+"Fear not the desert night. I'll keep the fire lit."
+],
+"woman": [
+"If we meet a stranger without water, they drink before me.",
+"I'll walk on your sunny side, all across the dunes.",
+"Somewhere in that desert there's a lost city. I'm certain of it!",
+"I'd like to write my vow on a dune, wind or no wind.",
+"In the desert they honour a guest above gold. I adore that."
+]
+},
+"leave/land/forest": {
+"man": [
+"The best tales begin in a forest. Onward, friends!",
+"If an old beggar asks for bread among the trees, give it.",
+"Robbers love a forest. The woodcutters deserve a safe path.",
+"Walk softly beneath the trees. Some small creature is asleep.",
+"Be polite to the owls out there. One could be enchanted."
+],
+"woman": [
+"A woodcutter led me out of the woods when I was small.",
+"Nobody need fear the dark between the trees. I'm here.",
+"Do hermits still live in the forest? I'd ask a blessing.",
+"I'll lift the low branches for you, friends.",
+"I challenged a tree to a duel when I was seven. It won."
+]
+},
+"leave/land/hills": {
+"man": [
+"A castle would look splendid on one of those hills.",
+"Lend me your pack until we're over the hill.",
+"If a lamb is stuck on a slope, we stop. Agreed?",
+"Weary of the climb? Here, my arm.",
+"Green hills make me want to gallop. I've only my feet."
+],
+"woman": [
+"I charged down hills as a girl, broomstick for a lance!",
+"When the hill gets steep, I'll push from behind. Respectfully.",
+"Which hill would you choose for a beacon? I've thought about it.",
+"Pray shut the gates behind us. Somebody's sheep depend on it.",
+"I'll make a daisy chain for whoever's last up the hill."
+]
+},
+"leave/land/jungle": {
+"man": [
+"I'll clear the creepers. You'll not have one scratch.",
+"Strange noises in the jungle night? Wake me. I'll go and ask.",
+"Might there be a lost temple under all those leaves?",
+"No harm to the monkeys, I beg you. We're the visitors.",
+"Such sticky heat, and I mean to be gallant all day."
+],
+"woman": [
+"The colours on those parrots! I'd put them on my banner.",
+"If a creeper catches your foot, call my name!",
+"I'd love to rescue an explorer from the jungle. Is that wicked?",
+"None of my old stories had a jungle. What should a knight do?",
+"Big jungle spiders frighten me. I'll face them for you, regardless."
+]
+},
+"leave/land/marsh": {
+"man": [
+"I'll carry you over the black water, if you'll permit me.",
+"Some poor soul may be stuck in that mud. Listen for cries.",
+"Who cuts the reeds out there? Cold work. I'd gladly help.",
+"A knight covered in mud is still a knight, I trust?",
+"Let me try the soft ground. Follow only if I don't sink."
+],
+"woman": [
+"Use my shoulders, friends, if the marsh gets too deep.",
+"I kissed a frog as a girl. I only wanted to help.",
+"Would the Lady of the Lake live in a marsh?",
+"The midges may feast on me and spare the rest of you.",
+"A bog took my boots, and I still arrived to help."
+]
+},
+"leave/land/mountains": {
+"man": [
+"Take my hand on the narrow path. I'll not let go.",
+"Eagles, caves, castles in the clouds! I've longed for mountains!",
+"If one of us runs short of breath up there, we all rest.",
+"I'd call my vow from the peak, and hear it answered.",
+"Some hermit up there may be hungry. Pack an extra loaf."
+],
+"woman": [
+"Heights make my knees tremble. I'll climb for you, all the same.",
+"Mountain villages wait all winter for a visitor. Let's be good ones.",
+"If stones come down the slope, crouch under me.",
+"In the tale, they climbed a glass mountain for love. I would.",
+"Lower me down the cliff, should anybody fall. I insist."
+]
+},
+"leave/land/plains": {
+"man": [
+"On the open plain, anybody in trouble can see us coming!",
+"How I wish for a horse, with all that grass to gallop!",
+"No walls to shelter you out there. Then I'll be one.",
+"On such a long straight walk, I'd gladly hear your troubles.",
+"Two armies could meet on such a plain and simply shake hands."
+],
+"woman": [
+"They held great tournaments on grass like that! Banners to the horizon!",
+"If somebody's crossing that plain alone, let's ask them to join us.",
+"So much sky out there. I feel I ought to deserve it.",
+"Larks nest in that long grass. Tread kindly, I beg you.",
+"Open ground, and nowhere to hide. How perfect for a knight!"
+]
+},
+"leave/land/riverlands": {
+"man": [
+"Permit me to wade ahead and find the shallow ford.",
+"If a child falls in the millstream, I'm in after them.",
+"I'd row you down the river like a proper ferryman.",
+"Is there a water nymph to greet? I've polished my manners.",
+"Swans stay true for life. I'll bow if we see any."
+],
+"woman": [
+"I guarded a little bridge all summer, as a girl. Nobody attacked.",
+"If the river floods, those mills need strong arms. Mine are ready.",
+"Ferry folk carry strangers across all day. I call that knightly.",
+"Please, no trampling the fields by the river. Somebody sowed them.",
+"If ducklings are crossing the ford, we all wait."
+]
+},
+"leave/land/savanna": {
+"man": [
+"I've dreamt of a lion for my shield. Now, real ones!",
+"If a lion comes, walk away slowly. I'll keep its attention.",
+"Pity the smallest in the herd. Who looks after them?",
+"Rest beneath the lone trees, friends. I'll take the sun.",
+"Dry grass burns so quickly. I'll guard the campfire myself."
+],
+"woman": [
+"Thorns in a lion's paw? I've been practising on cats.",
+"They call the lion a king. Do we kneel?",
+"Should the savanna heat be too much, I'll fan you. Gladly.",
+"Let the lions roar. It's their kingdom. We're only guests.",
+"Should a herd charge, get behind me and hold on!"
+]
+},
+"leave/land/taiga": {
+"man": [
+"Fear not the wolves. I'll sit up by the fire.",
+"Some trapper lives alone out there. Let's knock and ask after them.",
+"Walk in my footprints. I'll break the snow for you.",
+"If the wolves sing tonight, I'll listen standing.",
+"Snow on the pines, like a hall dressed for a wedding!"
+],
+"woman": [
+"Among those dark pines, I'd like to hear your voices. Often.",
+"Does the snow queen live beyond those pines? I'd plead with her.",
+"Let's chop firewood for whoever lives among those pines.",
+"I was afraid of wolves until I had somebody to protect.",
+"Somebody in those dark pines is waiting for a lamp. I'm sure."
+]
+},
+"leave/land/tundra": {
+"man": [
+"Share blankets on that frozen ground. You may have mine.",
+"There's nothing out there to break the wind but me.",
+"All that empty snow, and somebody still needs our help. Forward!",
+"Show me your fingers often, friends. Frost is a sly enemy.",
+"If I fall in the snow, I'll get up. I've promised myself."
+],
+"woman": [
+"All that snow without a footprint. Let ours be kind ones.",
+"Do reindeer herders ever get visitors? I should love to greet them.",
+"Whoever is coldest walks in the middle. No arguing, dear friends.",
+"Heroes have crossed the ice for a friend. I'd cross it for you.",
+"I used to build snow castles, and defend them until dark."
+]
+},
+"leave/land/volcanic": {
+"man": [
+"Lava! Surely that's where the dragon sleeps. Be respectful!",
+"I'd carry you over that hot ground till my boots smoked.",
+"Who lives beneath a smoking mountain? They must be very brave.",
+"If it erupts, help the slowest. Let the treasure burn.",
+"Breathe through a wet cloth in that ash, friends. Have mine."
+],
+"woman": [
+"A sword forged in lava! The legends swear it can be done.",
+"Don't test the black rock with your foot. Mine will do.",
+"Ash on their fields, and they still plant again. I'm humbled.",
+"Lava makes me uneasy. Would you talk to me of brave things?",
+"If that mountain wakes, I'll ring the bell till you're all safe."
+]
+},
+"leave/land/wasteland": {
+"man": [
+"Somebody kept their promise on that old battlefield. I'm sure of it.",
+"If we find a fallen banner, let's raise it again.",
+"I dreamt of battles as a boy. Never of what comes after.",
+"I'd build those broken walls up again, stone by stone.",
+"Nothing grows out there. I've brought a flower in my pocket."
+],
+"woman": [
+"I'll say a few words for the fallen. Both sides.",
+"Who was protecting the villagers when those walls fell?",
+"Let's plant a seed in that dead ground. Somebody must begin.",
+"No keepsakes from the old battlefield, I beg you. They're graves.",
+"It grieves me, that grey place. I'm glad you're beside me."
+]
+},
+"leave/land/waterside": {
+"man": [
+"Should a boat founder in those waves, follow me in!",
+"In the tale, a ship waits on the shore for the hero. Imagine!",
+"Let's help the fishers haul their boats up the sand.",
+"Turn a stranded crab the right way up, if you'd be so kind.",
+"I'll be your ferry through the shallows. Climb on."
+],
+"woman": [
+"Look for a message in a bottle! Someone could be waiting!",
+"Salt wind and gulls! I feel I'm sailing to somebody's rescue!",
+"Let the waves break on me. You keep dry.",
+"I'd comfort any sailor's sweetheart waiting on that shore.",
+"If we find a mermaid stranded, we carry her back. Gently."
+]
+},
+"building/alchemy-lab": {
+"man": [
+"Bombs? Promise me they'll never fall near a village.",
+"I've always dreamt of brewing an elixir for the hopeless."
+],
+"woman": [
+"Soap, acid, bombs... I'll be proudest of the soap.",
+"I'd gladly breathe bitter fumes, if the elixirs spare you pain."
+]
+},
+"building/apothecary": {
+"man": [
+"May I take medicine to the village, when there's some over?",
+"I'll carry the healing tea to them with both hands."
+],
+"woman": [
+"So my bandages will go where I can't. I'm glad.",
+"Pray send me the ones too proud to ask for medicine."
+]
+},
+"building/armory": {
+"man": [
+"Nothing with poison on it hangs in there. It isn't decent.",
+"To keep such swords is a sacred trust. I accept."
+],
+"woman": [
+"I'll keep out moths, rust, and people practising heroic poses.",
+"I'll polish those shields as though a king were coming."
+]
+},
+"building/atelier": {
+"man": [
+"A ring for somebody's sweetheart! I'll make it with all my heart.",
+"I'd like to design a coat of arms for the cook."
+],
+"woman": [
+"I'd like to make a brooch shaped like a beacon. May I?",
+"I'll mix the exact blue of a tournament sky."
+]
+},
+"building/bathhouse": {
+"man": [
+"I'll guard the bathhouse door. Nobody's modesty will suffer.",
+"I'll avert my eyes and hold out the soap."
+],
+"woman": [
+"To wash a tired traveller's feet is knightly work. Gladly.",
+"I'll wash the hair of anybody whose arm is hurt."
+]
+},
+"building/brewery": {
+"man": [
+"I'd name our best beer after your kindness.",
+"Grog has such a villainous name. I'll make it kindly."
+],
+"woman": [
+"I'll make good juice, too. Nobody should toast with an empty cup.",
+"You trust me with the wine? I'll guard it like a crown."
+]
+},
+"building/broker-s-hall": {
+"man": [
+"Teach captives to fear me? I swore the very opposite.",
+"I can't raise my hand to someone in chains. Forgive me."
+],
+"woman": [
+"I wanted to be the one captives hoped for.",
+"Teach me to be feared? I can't even scold the cat."
+]
+},
+"building/captive-market": {
+"man": [
+"Captives search one's face for mercy. What would they see in mine?",
+"I came here to fight slavers, not to keep their books."
+],
+"woman": [
+"Let me buy the captives' freedom. Take it from my pay.",
+"If you give me the captives' keys, I'll be careless with them."
+]
+},
+"building/colosseum": {
+"man": [
+"Might I wear somebody's ribbon into the arena?",
+"Let the crowd see that winning needs no cruelty."
+],
+"woman": [
+"A real arena! I'll fight cleanly, however loudly they howl.",
+"Nobody should die for a cheering crowd. Promise me blunt swords."
+]
+},
+"building/common-room": {
+"man": [
+"Whoever sits alone there, I'll invite to the next game.",
+"Could we play a game where the king loses?"
+],
+"woman": [
+"When we put on plays there, I'll be the dragon. Gladly.",
+"When the music starts, I'll ask the shyest one to dance."
+]
+},
+"building/dormitory": {
+"man": [
+"I'll put out the lamps when the last of them lies down.",
+"I'll tiptoe past the snorers like a thief with a conscience."
+],
+"woman": [
+"I'd kneel on any floor to give a friend a good night's sleep.",
+"I'll make the newcomer's bed before my own. Always."
+]
+},
+"building/embassy": {
+"man": [
+"An envoy! Might I stop a war with a letter?",
+"If their princess drops a glove, do I return it? Officially?"
+],
+"woman": [
+"I'll learn their anthem before I learn their secrets.",
+"Do envoys travel with a trumpeter? I could hum."
+]
+},
+"building/farm": {
+"man": [
+"Good bread begins there. I'm honoured to carry the manure.",
+"I'll lift each cabbage as though it were a crown."
+],
+"woman": [
+"I'll leave the last sheaf standing for the birds.",
+"I'd salute the sunflowers. They stand to attention so beautifully."
+]
+},
+"building/garden": {
+"man": [
+"I'll offer my arm to any visitor who tires among the flowerbeds.",
+"I'll carve no initials in your trees, however lovesick I get."
+],
+"woman": [
+"I'd like the garden gate never to be locked. May I?",
+"I'd like a quiet corner in that garden for old soldiers."
+]
+},
+"building/guild-hall": {
+"man": [
+"Steward of your hall! I'll greet each guest by name.",
+"In your hall, quarrels wait outside with the muddy boots. Agreed?"
+],
+"woman": [
+"I'll see that the quietest voice in the hall gets heard.",
+"Let's hang no trophies in the hall. Only lanterns."
+]
+},
+"building/hunter-s-lodge": {
+"man": [
+"If I find a hare alive in the snare, I may falter.",
+"I'll bring you game, and an honest count of what I missed."
+],
+"woman": [
+"If I see a white stag, may I follow it? Heroes do.",
+"I'll bring back herbs, trout, and possibly a wounded bird."
+]
+},
+"building/infirmary": {
+"man": [
+"I always longed to save a life without drawing a sword.",
+"Friend or foe, I'll bind the wound. You'd want no less."
+],
+"woman": [
+"No one dies alone in your infirmary. I give you my word.",
+"Must I hurt them to heal them? Then I'll be brave."
+]
+},
+"building/inn": {
+"man": [
+"If they've debts or sorrows, I'll hear them before they sign.",
+"Some frightened runaway may come in. I'd sign them up gladly."
+],
+"woman": [
+"Should I go down on one knee when I ask them to join?",
+"I'll look for good hearts in that inn, not only strong arms."
+]
+},
+"building/kitchen": {
+"man": [
+"A feast! I'll crown the pie with a pastry castle.",
+"I'll learn everybody's favourite dish. It's a matter of loyalty."
+],
+"woman": [
+"I give you my word, the last bowl of soup is never mine.",
+"Your cook? I'll face that oven like any dragon."
+]
+},
+"building/laundry": {
+"man": [
+"Nobody goes out in a torn sleeve. It's a point of honour.",
+"I'll return each lost button with a bow."
+],
+"woman": [
+"Even a knight's colours need soap. I'm proud to do it.",
+"If I darn a friend's stocking, I've protected a toe. That counts."
+]
+},
+"building/library": {
+"man": [
+"Is a librarian allowed to cry at the endings?",
+"I'll hush nobody who laughs aloud at a good story."
+],
+"woman": [
+"May I shelve the villains beside the heroes? They'd be lonely.",
+"I'll never spoil an ending for anybody. I swear it solemnly."
+]
+},
+"building/mage-tower": {
+"man": [
+"A wizard's tower! I always pictured myself knocking, not working there.",
+"Might I carve a rune that warms lonely travellers?"
+],
+"woman": [
+"I'll make no wand that could be turned on the helpless.",
+"Do mages take an oath before touching scrolls? I'd like one."
+]
+},
+"building/mess-hall": {
+"man": [
+"If two of them want the last dumpling, I'll judge it fairly.",
+"I'll wear a napkin over my arm like a flag of truce."
+],
+"woman": [
+"I'll feed the weariest before the grandest. Even before you. Forgive me.",
+"I'll notice who isn't eating, and ask them why. Gently."
+]
+},
+"building/mine": {
+"man": [
+"I'll take the lowest tunnel. Someone must, and I'm willing.",
+"If the mine timbers crack, I'll be the last one up."
+],
+"woman": [
+"I'll bring you up a gem worthy of a crown.",
+"I'll wish the sun good morning before I go down."
+]
+},
+"building/museum": {
+"man": [
+"What if one of those old helmets was a hero's? I'd weep.",
+"Should visitors laugh at some old relic, I'll defend it."
+],
+"woman": [
+"I'll handle a cracked old jug as if it were holy.",
+"Was it taken from somebody's tomb? Then let's ask their pardon."
+]
+},
+"building/pasture": {
+"man": [
+"If there's a sheepdog, I'll swear them in as my squire.",
+"I'll carry the newborn lambs in from the cold myself."
+],
+"woman": [
+"A shepherd's crook! It's a lance with a kinder end.",
+"Wool for blankets, milk for the sick. Those animals are heroes, truly."
+]
+},
+"building/pillory-hall": {
+"man": [
+"Shame somebody before a crowd? I'd sooner kneel beside them.",
+"Let me hear the thrall's side before that pillory is closed."
+],
+"woman": [
+"A punisher? I became a knight to stop punishers.",
+"I'll oil the pillory's hinges, so that it opens easily."
+]
+},
+"building/port": {
+"man": [
+"A ship! I'll build her to carry frightened souls to safety.",
+"Might I carve a brave figure for the prow?"
+],
+"woman": [
+"What a noble name we must find for the next ship!",
+"I'll build the lifeboat before I touch the sails."
+]
+},
+"building/salon": {
+"man": [
+"I'll dance with the guest nobody asks. That I can promise.",
+"Perfume makes me sneeze halfway through a bow. I'll warn the guests."
+],
+"woman": [
+"If your noble guests gossip cruelly, I'll speak up. Politely.",
+"Noble guests, candles, fans! I'll feel like someone in a ballad."
+]
+},
+"building/scriptorium": {
+"man": [
+"I'll rule the lines on that parchment as straight as lances.",
+"I'll put a ribbon in the saddest chapter, as a warning."
+],
+"woman": [
+"A golden capital for the hero's name! May I?",
+"To think some child may learn courage from a page I copied!"
+]
+},
+"building/shrine": {
+"man": [
+"I made my vows on my knees. Serving a shrine feels right.",
+"I'll sweep the shrine steps before the old folk climb them."
+],
+"woman": [
+"The shrine door stays open all night, if you'll permit it.",
+"Let me keep the candles burning for those still out fighting."
+]
+},
+"building/smithy": {
+"man": [
+"I'll test each breastplate on my own chest before you wear it.",
+"I'll be black with soot and still kiss a hand. Carefully."
+],
+"woman": [
+"I'd love to make the helmet that saves a stranger.",
+"I'll make visors that lift easily. A smile should be seen."
+]
+},
+"building/tailor": {
+"man": [
+"I'll kneel to fit a boot for anybody, beggar or baron.",
+"I'll warn them before each pin. It's only chivalrous."
+],
+"woman": [
+"Somebody may be rescued in the boots I make. How splendid!",
+"No one should feel shabby in your fort. Bring me linen!"
+]
+},
+"building/tavern": {
+"man": [
+"I'll cork the wine when the boasting turns to betting.",
+"Does a barkeep stand when somebody comes in? I always will."
+],
+"woman": [
+"Will they laugh if the barkeep drinks milk? Let them.",
+"I'll teach them to toast properly. One stands, and one means it."
+]
+},
+"building/torture-chamber": {
+"man": [
+"A torturer? That's the villain's part. I beg you, reconsider.",
+"I'd lose my good name in that chamber. Give me ditches to dig."
+],
+"woman": [
+"I've stormed that dungeon in my dreams. I never kept one.",
+"Might I brick up that chamber instead? I'd start tonight."
+]
+},
+"building/tournament-grounds": {
+"man": [
+"A tournament! I've waited for that word all my life.",
+"I won't shoot until my rival has caught their breath."
+],
+"woman": [
+"I'll carry no sweetheart's ribbon when I shoot. I'd only look at it.",
+"If my hand trembles on the bowstring, it's joy."
+]
+},
+"building/watchtower": {
+"man": [
+"Permit me to come down and work beside the thralls.",
+"If a thrall runs, I may be looking the other way."
+],
+"woman": [
+"If I must watch the thralls, I'll watch over them.",
+"Whoever whips a thrall answers to me. I'll see it from there."
+]
+},
+"building/work-yard": {
+"man": [
+"I'll push the clay cart as though a queen rode in it.",
+"Hand me a shovel! I'll dig sand like buried treasure."
+],
+"woman": [
+"Clay, sand, timber. No job of yours is beneath a knight.",
+"When the bricks feel heavy, I'll think of who they'll shelter."
+]
+},
+"building/workshop": {
+"man": [
+"Would you like a throne? I'd plane it smooth for you.",
+"A good sturdy crutch for somebody. I'd like to make that."
+],
+"woman": [
+"I'll twist you a rope you can trust a life to.",
+"A ladder to begin with, I think. People do get stuck in towers."
+]
+},
+"building/zoo": {
+"man": [
+"One bows to a griffin, I've read. I'll bow to them all.",
+"Are the beasts happy in those pens? I have to ask."
+],
+"woman": [
+"Is there a beast nobody dares to stroke? Pray, introduce us.",
+"I'll try singing the fiercest beast to sleep."
 ]
 }
 },

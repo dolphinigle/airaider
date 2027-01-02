@@ -2,7 +2,7 @@
 import json, pathlib, re, subprocess, sys
 from concurrent.futures import ThreadPoolExecutor
 from PIL import Image
-H = pathlib.Path(__file__).resolve().parent; X = H.parent; REF = next(X.glob('E-0791*')) / 'raw/pics/party-2-m.png'; LOOK = next(X.glob('E-0792*')) / 'look.py'; out = H / 'raw/style.json'; (H / 'raw/style').mkdir(exist_ok=True)
+H = pathlib.Path(__file__).resolve().parent; X = H.parent; REF = H / 'raw/ref.png'; LOOK = next(X.glob('E-0792*')) / 'look.py'; out = H / 'raw/style.json'; (H / 'raw/style').mkdir(exist_ok=True)
 seen = json.loads(out.read_text()) if out.exists() else {}
 Q = 'Two sheets of paper cut-outs by, we hope, one artist: the accepted sheet above, a new one below. Judge ONLY the drawing style: thickness and darkness of the outlines, hatching, flatness and choice of inks, how faces are drawn, the cream paper border, the size of the people. Different people, clothes and poses do not matter. First line exactly: SCORE n (1 to 10, 10 = the same hand). Second line: the biggest difference in style, in under 20 words. Third line: FAULTS: any person in the lower sheet with a wrong number of arms or hands, a cut-off head, or looking like a child, by place (top left ...), or none.'
 def one(s):

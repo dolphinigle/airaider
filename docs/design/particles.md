@@ -216,7 +216,7 @@ Nothing, when a weapon, the body or something still held strikes them.
 
 <!-- /flies -->
 
-**What the AI may choose** (D-1103 point 4470, the designer), when it makes up an attack for a person or an enemy in the game: the words above by name, and among the drawn things these: arrow, bolt, bullet, spear, knife, axe, hammer, star, disc, stone, card, bottle, bomb, net, hand, wolf, bird. **`thing` is not offered to it,** nor what stands for it: pan, apple, egg, boot, lantern, coins, plate. Those are for the sheets that are drawn already.
+**What the AI may choose** (D-1103 point 4470, the designer), when it makes up an attack for a person or an enemy in the game: the words above by name, and among the drawn things these: arrow, bolt, bullet, spear, knife, axe, hammer, star, disc, stone, card, bottle, bomb, net, hand, wolf, bird. *Claude's:* `wolf` and `bird` take the place of `creature`, which leaves it to chance which of the two comes, so that word isn't offered either. **`thing` is not offered to it,** nor what stands for it: pan, apple, egg, boot, lantern, coins, plate. Those are for the sheets that are drawn already.
 
 **What goes through** (4469): `bullet` has no picture of its hit; it flies on through the one it strikes and out of the picture, with the effect of the blow where it passes.
 
@@ -352,8 +352,8 @@ No picture is looked at for these; the places are known. *The looks are Claude's
 
 | What happens | Where | What is seen | Sound |
 |---|---|---|---|
-| **Hit** | chest | a burst in the damage type's colour (steel, orange-red, ice blue, strong blue, purple, gold) | `land-<weapon>` |
-| **Critical hit** | chest | the same, with the accepted comic lines | `crit` |
+| **Hit** | chest | a flash at the point struck and a burst in the damage type's colour (steel, orange-red, ice blue, strong blue, purple, gold); more, larger and farther the harder it strikes (4478, section 7) | `land-<weapon>` |
+| **Critical hit** | chest | the same and half as much again, with a ring that widens to all sides and long streaks | `crit` |
 | **Blocked** | the shield or front hand | sparks, no burst | `hit-metal` |
 | **Harm over time** | chest | by damage type: bleeding, burning, freezing, crackling, withering, a gold brand | `debuff-poison` |
 | **Stunned** | over the head | dizzy stars | `debuff-stun` |
@@ -504,6 +504,7 @@ The details:
 - **How it is built** (1 January 2027, *Claude's*): `v6/apps/game/Effects` is the player, `Looks.cs` the table of kinds, one row each; `v6/apps/game/Battle` shows a fight.
   - **A bit has no memory.** Where it is comes from its number and the time alone, worked out on the graphics card. So everything goes by one clock: it pauses, slows down for a critical hit, and a room's embers are there from the first moment.
   - **On a painting the painting itself moves:** the painted flame flickers and the painted light breathes in their own places, and bits come on top (embers, sparks, smoke). Where nothing is painted, on people and in the air, it is bits alone.
+  - **How strong a blow looks (4478, *Claude's* numbers):** one number, `Battle/Impact`: `All` for every blow, times small, medium or big, times critical, less when resisted. It goes into `Effect.Force`, and `EffectDrawings` makes the bits more, larger and faster by it. To make all hits stronger or quieter, change `All`; one element alone, its row `hit/<element>` in `Looks.cs`. Eight kinds side by side: the gallery's `--kit=hits`.
   - **Halos in the drawing instead of bloom** (point 195 asked for bloom): bloom would need the whole game drawn in high dynamic range, for every screen, and blurs the small text too.
   - An effect lies on its own picture's layer, under whatever stands in front (point 241).
 - **Settings** (*Claude's*): effects full, half or off; half also halves the numbers. The states of a fight stay readable with effects off, by their pills.

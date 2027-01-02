@@ -40,6 +40,16 @@ public sealed class TitlesTests
         }
     }
 
+    /// <summary>"Quest Complete" shows two treasures of the place it was won at (D-1103 points 4451, 4461).</summary>
+    [Fact]
+    public void EveryPlaceHasItsTwoTreasures()
+    {
+        LooseFiles files = new(Sets);
+        Assert.SkipUnless(files.Find("quest-ui/titles") is not null, "The pictures aren't on this PC.");
+        IEnumerable<string> all = new TestGame(GameModules.All()).Now.Defs<Place>().SelectMany(place => new[] { $"quest-ui/treasures/{place.Key}-1", $"quest-ui/treasures/{place.Key}-2" });
+        Assert.Equal([], all.Where(treasure => files.Find(treasure) is null));
+    }
+
     /// <summary>By width and by height; what stands under it is never larger than half of it, or unreadable.</summary>
     [Theory]
     [InlineData(500, 120, 10, 0)]

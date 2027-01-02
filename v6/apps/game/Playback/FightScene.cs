@@ -29,12 +29,12 @@ internal sealed partial class FightScene : StopScene
         ComeIn();
         FightSounds? sounds = tools.Heard is { } heard ? new(heard, Stage, Sounding(tools, stop)) : null;
         FoeView? boss = stop.Foes.FirstOrDefault(foe => foe.Rank == Rank.Boss);
-        string? name = boss is null ? null : tools.Words.NameOf(boss, tools.Kit.Book) ?? tools.Kit.Book.Say(tools.Show.Foes);
-        if (boss is not null) Appears(new(tools.Kit, boss, name!, tools.Show.Foes, tools.Show.Mods), () => sounds?.Open());
+        BossName? called = boss is null ? null : new(tools.Words.NameOf(boss, tools.Kit.Book) ?? tools.Kit.Book.Say(tools.Show.Foes), _bout.Kind.Name);
+        if (boss is not null) Appears(new(tools.Kit, boss, called!, Stage.Heads, tools.Show.Foes, tools.Show.Mods), () => sounds?.Open());
         At = Title.Play(tools, Time, Front, At, "combat-start", tools.Kit.Book.Say(Line.Of("playback/combat-start")));
         (_record, _begins) = (stop.Record, At);
         if (boss is null) Time.At(_begins, () => sounds?.Open());
-        FightCast cast = new([.. tools.Show.Squad.Select((goer, place) => new HeroLook(tools.Squad[place], goer.Name, tools.Kit.Book.Say(goer.MoveName), RarityRim.Light(Math.Clamp((goer.Star.Halves + 1) / 2, 1, 5))))], name);
+        FightCast cast = new([.. tools.Show.Squad.Select((goer, place) => new HeroLook(tools.Squad[place], goer.Name, tools.Kit.Book.Say(goer.MoveName), RarityRim.Light(Math.Clamp((goer.Star.Halves + 1) / 2, 1, 5))))], called);
         _fight = new(tools.Kit, Stage, stop.Record, [.. stop.Foes.Select(foe => foe.Struck)], Time, At, sounds, cast, tools.Sharpness) { HasBars = false };
         Time.At(_begins, () => _fight.HasBars = true);
         // Once it is over they talk, and the strip below says how everybody is.

@@ -34,7 +34,7 @@
     ] },
     { "set": "quest-ui", "group": "icons", "from": [
       { "folder": "assets/quest-ui", "files": "(.+)\\.webp", "key": "quest-ui/$1" },
-      { "folder": "assets/quest-ui", "files": "(pieces|titles|plates|places)\\.json", "key": "quest-ui/$1" }
+      { "folder": "assets/quest-ui", "files": "(pieces|titles|plates|places|boss/bars)\\.json", "key": "quest-ui/$1" }
     ] },
     { "set": "banners", "group": "paper", "from": [
       { "folder": "assets/banners", "files": "(.+)\\.webp", "key": "banners/$1" }

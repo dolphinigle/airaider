@@ -169,7 +169,7 @@
 "That's all right. Walk beside me a while."
 ]
 },
-"out/The leader's shout | The front one, as they march": {
+"out/The shout as they leave | Anybody of the squad": {
 "man": [
 "Drink some water, all of you! Then we march!",
 "Behind me, nice and steady!",
@@ -1718,7 +1718,14 @@
 "man": [
 "Good. Now I can carry more of your load.",
 "Not bad for these old knees.",
-"I'd like to see you pass me next, kiddo."
+"I'd like to see you pass me next, kiddo.",
+"I thought I'd stopped growing years ago.",
+"You're all a bit safer now. That pleases me.",
+"Did you notice, or must I tell you myself?",
+"I want to keep up with you all a while yet.",
+"Somebody tell my brother. He said I was past it.",
+"So that's what all my early mornings were for.",
+"Stronger, at my age! Don't you dare give up on yourselves."
 ]
 },
 "week/I could, but my heart isn't in it | Morale too low to level": {
@@ -1739,7 +1746,14 @@
 "man": [
 "Did you see that? There's still some learning in me.",
 "That went right first time. Well, well.",
-"Slow and careful. It's finally paying off."
+"Slow and careful. It's finally paying off.",
+"I'd tell you to be proud, so I'll be proud too.",
+"Come and watch. I'll teach you the trick of it.",
+"I used to make a right mess of that.",
+"Nobody laughed while I was learning. Thank you for that.",
+"A little better than last week. I ask the same of you.",
+"Who kept telling me to practise? Oh, that was me.",
+"It only took me half my life."
 ]
 },
 "week/My training is done": {
@@ -1753,7 +1767,14 @@
 "man": [
 "Strange, being the one told to sit up straight.",
 "I did my practice before supper. Did you do yours?",
-"Be patient with me. I'm a pupil again."
+"Be patient with me. I'm a pupil again.",
+"My teacher said well done. I thought about it all evening.",
+"I was told off for talking in my lesson. Me!",
+"Now I know how you feel when I correct you.",
+"Who'll test me on what I learned this week?",
+"My teacher looked tired. I told them to go to bed.",
+"I got it wrong in front of somebody, and it was fine.",
+"I forgot half my lesson overnight. We'll go over it again."
 ]
 },
 "week/I taught somebody": {
@@ -1767,35 +1788,70 @@
 "man": [
 "That's my work done. Have you all eaten?",
 "My back's complaining. Let it complain.",
-"I worked so you could rest. Did you rest?"
+"I worked so you could rest. Did you rest?",
+"Sit with me a minute. I've hardly seen you all week.",
+"It's easy to work hard when I know who it's for.",
+"Were you warm and dry this week? Then it was worth it.",
+"I skipped lunch twice to get it done. Don't copy me.",
+"Work's over. Feet up, and yours too.",
+"I'd work the same week over again for you lot.",
+"Somebody left me a biscuit at work. Which of you was it?"
 ]
 },
 "week/A week without a job": {
 "man": [
 "Any squeaky doors? Boots to mend? Anything?",
 "I've fussed over people all week. They're hiding from me.",
-"Resting is for you lot. Give me some work."
+"Resting is for you lot. Give me some work.",
+"I whittled you all spoons. Nobody asked me to.",
+"I know who snores now. I had time to listen.",
+"Too much time to think. I thought about you lot, mostly.",
+"Go on, kiddo, ask me for a favour.",
+"A whole free week, and nobody wanted to go fishing with me?",
+"I rested, as I was told. I'm bad at it.",
+"I peeled potatoes nobody needed. It was something to do."
 ]
 },
 "week/A week in bed": {
 "man": [
 "People tucked my blanket in. That's my job.",
 "Yes, I stayed put. I follow my own rules.",
-"I lay there listening for your footsteps."
+"I lay there listening for your footsteps.",
+"Who sat beside my bed at night? I felt somebody there.",
+"Did you all behave without me?",
+"I drank my medicine, and I pulled a face.",
+"I'm sorry I wasn't up to see you off.",
+"You managed a week without me. I'm proud, and a bit hurt.",
+"Tell me what I missed. All of it, slowly.",
+"Somebody spooned soup into me. I let them."
 ]
 },
 "week/Came home hurt": {
 "man": [
 "Don't look so frightened. It'll mend.",
 "I'll rest this wound once you've had your supper.",
-"It hurts, kiddo. I won't lie to you."
+"It hurts, kiddo. I won't lie to you.",
+"I'm having it seen to. I'd make you go, too.",
+"Don't you go out there angry on my account.",
+"I should've ducked. I tell you lot often enough.",
+"Lend me your arm, kiddo. I'm a bit unsteady.",
+"If it leaves a scar, I'll tell you the story properly.",
+"I thought of you all, the whole way home with this wound.",
+"Fetch the doctor, kiddo, and don't run on the stairs."
 ]
 },
 "week/Healed": {
 "man": [
 "Good as new. Who's got something heavy?",
 "There. No more worried faces at my door.",
-"I can hug properly again. Who's first?"
+"I can hug properly again. Who's first?",
+"You can stop whispering around me now.",
+"Thank you for looking in on me while it healed.",
+"I did as the doctor said. See? It works.",
+"Look, it barely shows. Stop worrying.",
+"Now I can go back to worrying about you. That's better.",
+"It hurt more than I let on. It's gone now.",
+"Were you frightened for me? You needn't be any more."
 ]
 },
 "week/Back from working for a client": {
@@ -1823,7 +1879,14 @@
 "man": [
 "Did you get enough? I can manage on less.",
 "We all need proper suppers. Me included.",
-"Fill the larder, please. I can't watch anyone go hungry."
+"Fill the larder, please. I can't watch anyone go hungry.",
+"Whoever slipped me half their bread, eat it yourself next time.",
+"I told you all I'd eaten. I hadn't.",
+"I've been short with you. It's the hunger, and I'm sorry.",
+"Who else went without? Tell me honestly.",
+"A bowl of porridge would do me. A big one.",
+"I came over dizzy this week. More bread, please.",
+"I'm always on at you to eat. Now I'm the one asking."
 ]
 },
 "week/Nothing to drink": {
@@ -1935,14 +1998,28 @@
 "man": [
 "Go easy on it, all of you.",
 "Give the others my share. I don't mind.",
-"It's running low, but leave the worrying to me."
+"It's running low, but leave the worrying to me.",
+"Who's been using it up? I'm not angry, just asking.",
+"I won't have you going without. Please buy more.",
+"I've seen lean years. We share, and nobody hides any.",
+"You should've told me sooner it was this low.",
+"We'll need more by next week. Who's seeing to it?",
+"I hate having to tell you lot there's none left.",
+"Half as much each, and no grumbling."
 ]
 },
 "week/A new building": {
 "man": [
 "Good thick walls. You'll be safe inside.",
 "Mind your fingers on those new doors.",
-"Look how big we're getting. I'm proud."
+"Look how big we're getting. I'm proud.",
+"Has somebody checked that new roof for leaks?",
+"Where do you all get out if there's a fire? Show me.",
+"Your hard work paid for that. Well done.",
+"No running in there until the floor's dry.",
+"It wants a lamp by the door, for late nights.",
+"Shall we carve our names in it, somewhere small?",
+"It's far too tidy. Give it a month of you lot."
 ]
 },
 "week/A building got better": {
@@ -1956,7 +2033,14 @@
 "man": [
 "I made it myself. Be honest, is it good?",
 "The next one's for you, kiddo.",
-"Come here, I'll show you how it's made."
+"Come here, I'll show you how it's made.",
+"Handle it gently, would you? It's my first.",
+"I thought of you lot the whole time I was making it.",
+"I spoiled three of them. You only get to see this one.",
+"Something new from an old hand. Will it do?",
+"Is it useful to you? That's all I want to know.",
+"Go on, try it. I'll pretend I'm not watching.",
+"Tell me what's wrong with it, kiddo. I won't sulk."
 ]
 },
 "week/We finished somebody's order": {
@@ -3437,6 +3521,750 @@
 "Those stitches came undone. I'd never send you out in that.",
 "I've sewn it inside out. All that thread, too.",
 "I pulled the thread too tight. It's all puckered now."
+]
+},
+"leave/mod/blood-moon": {
+"man": [
+"Did anyone sleep at all under that red moon?",
+"Good pay, but I hate that red moon over you.",
+"If that red moon frightens you, come and tell me."
+]
+},
+"leave/mod/bounty-on-an-enemy": {
+"man": [
+"That bounty could buy everyone a proper mattress.",
+"Kiddo, put some of that bounty away for later.",
+"With that bounty, you could all have a week off."
+]
+},
+"leave/mod/dread-fog": {
+"man": [
+"Lean on me, kiddo, when the fog gets heavy.",
+"Double pay or not, I hate walking you into fog.",
+"Tell me the moment this fog drains you."
+]
+},
+"leave/mod/enemy-on-the-rise": {
+"man": [
+"More of them than ever, so I'm counting you twice.",
+"They've been growing bold, kiddo. Somebody should've told them no.",
+"Who let that lot get so strong?"
+]
+},
+"leave/mod/faction-s-region": {
+"man": [
+"We're guests in their homeland. Manners, all of you.",
+"Say please and thank you in their country, kiddo.",
+"I want that whole country to see how good you are."
+]
+},
+"leave/mod/land-in-danger": {
+"man": [
+"Those poor people haven't had a safe night in ages.",
+"It's bad country now. I'll take the first watch.",
+"Somebody out there is frightened for their family. Let's hurry."
+]
+},
+"leave/mod/land-s-good-week": {
+"man": [
+"They're all rich there this week. Don't gamble your share.",
+"It's nice to visit people who are doing well.",
+"Let them pay you properly, kiddo. They've got plenty."
+]
+},
+"leave/mod/ambush": {
+"man": [
+"I was always good at finding people who hide.",
+"If they jump out, kiddo, get behind me.",
+"They're lying in wait. No wandering off."
+]
+},
+"leave/mod/ethereal": {
+"man": [
+"Half mist or not, they're not getting past me.",
+"Don't panic, kiddo, if your blow goes straight through.",
+"How do I hold back something made of mist?"
+]
+},
+"leave/mod/fast": {
+"man": [
+"Don't try to race them, kiddo. They're too quick.",
+"Two blows for every one? I'll take yours, then.",
+"I'm too old to chase quick ones."
+]
+},
+"leave/mod/fire-touched": {
+"man": [
+"Cool water on every burn, straight away. Understood?",
+"I'd rather they burned me than any of you.",
+"No being brave about burns, kiddo."
+]
+},
+"leave/mod/frenzied": {
+"man": [
+"I've calmed plenty of tempers. Never a frenzy like that.",
+"When did those raving souls last get some sleep?",
+"Let them rage, kiddo. You stay calm."
+]
+},
+"leave/mod/frost-touched": {
+"man": [
+"If they freeze your fingers, kiddo, give me your hands.",
+"Hot soup for everyone after that frosty lot.",
+"I don't want anyone losing toes to their frost."
+]
+},
+"leave/mod/herculean": {
+"man": [
+"Strong as two of us? Then we stand in pairs.",
+"Everyone asks me to lift things. These brutes might beat me.",
+"Don't block those monsters, kiddo. Step aside."
+]
+},
+"leave/mod/hex-skinned": {
+"man": [
+"No bare hands on that hex, kiddo.",
+"A hex on their skin? Somebody must be worried about them.",
+"Break the hex first. I'll give you the time."
+]
+},
+"leave/mod/iron-skinned": {
+"man": [
+"Mind your wrists, kiddo. Their skin's like iron.",
+"People call me thick skinned. That lot are iron.",
+"Keep at it until the iron cracks. I'll be beside you."
+]
+},
+"leave/mod/ironclad": {
+"man": [
+"Armour head to foot. I wish you were wrapped up like that.",
+"Don't wear yourself out hammering on all that plate, kiddo.",
+"I'll knock the tin ones over. You finish it."
+]
+},
+"leave/mod/mirrored": {
+"man": [
+"Careful with spells today. They'll throw them back at you.",
+"Say your prayers before we get there, kiddo, not at them.",
+"If your magic bounces back, I'll stand in front."
+]
+},
+"leave/mod/poisonous": {
+"man": [
+"Show me every scratch. Even the tiny ones.",
+"I'll sit up all night with anyone they poison.",
+"Never suck the poison out, kiddo. Come to me."
+]
+},
+"leave/mod/radiant-skinned": {
+"man": [
+"Don't stare at their holy light, kiddo. Think of your eyes.",
+"It feels wrong, hitting someone with a holy glow.",
+"Get through that holy light and they'll bleed like anyone."
+]
+},
+"leave/mod/regenerating": {
+"man": [
+"Wounds that close by themselves. I wish you all had that.",
+"They heal on their own, kiddo. You don't. Remember that.",
+"All my nights changing bandages, and that lot just heal!"
+]
+},
+"leave/mod/resistant": {
+"man": [
+"They'll ignore half of it, like you lot at bedtime.",
+"If they shrug you off, kiddo, it's not your fault.",
+"They shrug off half? I'll give them double."
+]
+},
+"leave/mod/storm-touched": {
+"man": [
+"Thunder never scared me. Lightning that punches does, a little.",
+"If a shock knocks you flat, kiddo, I'll carry you.",
+"Catch your breath after every shock. That's an order."
+]
+},
+"leave/mod/strong": {
+"man": [
+"They hit hard. Let them hit me.",
+"Kiddo, when one of those big hitters swings, you duck.",
+"I can't bear the thought of those heavy blows landing on you."
+]
+},
+"leave/mod/thorns": {
+"man": [
+"I'll be pulling thorns out of you all night, won't I?",
+"Let me hit them first. My hands can take thorns.",
+"Thick gloves against the thorns. I don't care how they look."
+]
+},
+"leave/mod/tough": {
+"man": [
+"Drink some water now, kiddo. They take ages to drop.",
+"We'll take turns on the tough ones, and rest between.",
+"I've got patience for stubborn ones."
+]
+},
+"leave/mod/undying": {
+"man": [
+"I'll put them to bed twice, then.",
+"Don't turn your back on a dead one, kiddo.",
+"Nobody cheers until they've gone down a second time."
+]
+},
+"leave/mod/vampiric": {
+"man": [
+"They drink the life out of you. Eat something first.",
+"Feeling faint means they're drinking from you. Step back and shout.",
+"Let them drink from me instead."
+]
+},
+"leave/odd/alchemy": {
+"man": [
+"Nobody tastes anything out of a bottle today. Understood?",
+"Open a window before you mix those powders, please.",
+"Whoever's mixing, I want you back with both eyebrows."
+]
+},
+"leave/odd/animal-handling": {
+"man": [
+"Let the poor beast sniff you first, kiddo.",
+"No, we can't keep the animal. Don't ask me.",
+"Low voices around the animals. They frighten easily."
+]
+},
+"leave/odd/artistry": {
+"man": [
+"Whoever performs today, I'll be clapping the loudest.",
+"Somebody's paying for songs and paintings. I always said it's work.",
+"Sing it to me on the way. I'd like to hear it."
+]
+},
+"leave/odd/athletics": {
+"man": [
+"Did you eat enough for a day of lifting and climbing?",
+"Stretch first. I won't have pulled muscles on a climbing job.",
+"No showing off on the climb, kiddo. I'm impressed already."
+]
+},
+"leave/odd/cooking": {
+"man": [
+"I'd rather have burnt stew than burnt hands, cooks.",
+"A cooking job! You'll all be near food, at last.",
+"Go gently with the salt. You can always add more."
+]
+},
+"leave/odd/crafting": {
+"man": [
+"I'd love to build you all something from the leftover wood.",
+"Bent a nail? Pull it out and try again, kiddo.",
+"I'll hold the ladder while you build."
+]
+},
+"leave/odd/doctor": {
+"man": [
+"Whoever's nursing today, remember to sit down yourself.",
+"Hold the patient's hand. It helps more than you'd think.",
+"Somebody needs a healer. Let's not dawdle."
+]
+},
+"leave/odd/intimidation": {
+"man": [
+"Frighten them, yes. Nobody gets hurt.",
+"Try saying their full name slowly. That always scared me.",
+"Scare them if you must, but you apologise afterwards."
+]
+},
+"leave/odd/leadership": {
+"man": [
+"Whoever gives the orders today, I'll back you.",
+"You don't have to shout to be listened to, kiddo.",
+"Being in charge doesn't mean you skip your rest."
+]
+},
+"leave/odd/lore": {
+"man": [
+"So reading past bedtime was useful. I take it back.",
+"Find a good lamp before you start on that old writing.",
+"Will somebody read me the old legends afterwards?"
+]
+},
+"leave/odd/mining": {
+"man": [
+"Whoever's digging comes up for air when I call.",
+"I don't like the thought of rock above your heads.",
+"Check the roof before you dig, kiddo."
+]
+},
+"leave/odd/nature": {
+"man": [
+"No berries until somebody who knows plants says so.",
+"Bring me back a cutting. I'd like something to look after.",
+"Teach me the names of the plants as we go."
+]
+},
+"leave/odd/negotiation": {
+"man": [
+"Don't take their first offer. You're worth more.",
+"Let them finish talking before you name a price.",
+"We're there to bargain, so no sulking and no shouting."
+]
+},
+"leave/odd/roguery": {
+"man": [
+"Fib all you like today, but never to me.",
+"Sneaking about at all hours. You've been practising, haven't you?",
+"Open the lock, do the job, and pocket nothing extra."
+]
+},
+"leave/odd/smithing": {
+"man": [
+"Cover your ears, kiddo. All that hammering does harm.",
+"Rest your arm between hammerings.",
+"Drink plenty of water by that forge. It's thirsty work."
+]
+},
+"leave/odd/survival": {
+"man": [
+"Who can get a fire going out in the wild?",
+"Pack dry socks. You'll thank me out in the wild.",
+"We're living off the land? I'm still bringing bread."
+]
+},
+"leave/odd/tailoring": {
+"man": [
+"Use a thimble. I won't have pricked fingers.",
+"A needle job. Sit in good light and straighten your back.",
+"I'll be proud of you for a neat seam, too."
+]
+},
+"leave/odd/catfolk": {
+"man": [
+"Nobody pulls a tail on this catfolk job. Understood?",
+"Even catfolk can fall off a roof. Be careful.",
+"Catfolk like to wander off. Tell me where you're going."
+]
+},
+"leave/odd/dragonkin": {
+"man": [
+"Mind your horns in the doorways, if this job's yours.",
+"The client asked for dragonkin. Let them be proud today.",
+"I won't have dragonkin treated like pack mules on this job."
+]
+},
+"leave/odd/easterner": {
+"man": [
+"Easterners, the client said. Straight backs, all of you.",
+"Good choice, wanting Easterners. They'd go to bed on time.",
+"Easterners wanted. Put the books down long enough to eat."
+]
+},
+"leave/odd/elf": {
+"man": [
+"Would an elf mind being called kiddo? This job's theirs.",
+"A job for elves, so let's have some quiet.",
+"Hundreds of years old or not, I'd worry about an elf."
+]
+},
+"leave/odd/northerner": {
+"man": [
+"Northerners feel the cold too, whatever this client thinks.",
+"Northerners wanted! And no, snow isn't breakfast.",
+"It's Northerners' work. No wrestling until it's finished, please."
+]
+},
+"leave/odd/orc": {
+"man": [
+"This client had better be kind to orcs. I'll be watching.",
+"Has the client cooked enough for an orc? I'll ask.",
+"A job for orcs! Please knock before you go through doors."
+]
+},
+"leave/odd/southerner": {
+"man": [
+"It's Southerners they want. There'll be singing, and I'll allow it.",
+"A job for sailors from the Isles. Can everybody else swim?",
+"Southerners hug you hello. I like this job already."
+]
+},
+"leave/odd/westerner": {
+"man": [
+"This one's for Westerners. Who do I bow to first?",
+"They asked for Westerners, so best manners, kiddo.",
+"Westerners wanted. No duels over manners, please."
+]
+},
+"leave/odd/wolfkin": {
+"man": [
+"This wolfkin job suits me. I like everybody sleeping close by.",
+"Wolfkin wanted. Nobody runs off howling alone.",
+"A wolfkin pack looks after its own. Good client, asking for that."
+]
+},
+"leave/land/desert": {
+"man": [
+"Small sips, all of you. That water has to cross a desert.",
+"Desert nights are freezing. I'm bringing spare blankets.",
+"We rest at noon out on the sand. No arguing.",
+"Take my water if yours runs out in the dunes.",
+"Will you tell me if the desert sun makes you dizzy?"
+]
+},
+"leave/land/forest": {
+"man": [
+"Stay on the path, kiddo. Trees all look the same.",
+"I always sleep best with trees overhead. You might too.",
+"No climbing trees unless I'm standing underneath.",
+"Shout if you lose us in the forest. I'll come.",
+"Woken by birds in the trees. That's how mornings should be."
+]
+},
+"leave/land/hills": {
+"man": [
+"Give me your pack when the hills get steep.",
+"Counting sheep really works. I'll show you in the hills.",
+"We'll stop on top of each hill and breathe.",
+"I'd like to see you all nap on a green hillside.",
+"Puff all you like on the hills. I'll wait at the top."
+]
+},
+"leave/land/jungle": {
+"man": [
+"Shake out your boots in the jungle. Things crawl in.",
+"Jungle noises keeping you up? Wake me, I don't mind.",
+"Don't scratch your jungle bites. I'll be watching.",
+"Did everybody pack a net against the jungle insects?",
+"Leave the bright jungle frogs alone, kiddo."
+]
+},
+"leave/land/marsh": {
+"man": [
+"Nobody sleeps in wet boots, marsh or no marsh.",
+"Stuck in the mud? Stand still, I'll pull you out.",
+"Frogs croaking all night in the reeds. I find it soothing.",
+"Not one sip of that black marsh water!",
+"Marsh midges love me. Sit close and they'll leave you alone."
+]
+},
+"leave/land/mountains": {
+"man": [
+"Rope yourselves to me on the steep paths.",
+"I never liked mountains. I like you near the edge even less.",
+"Thin air gives you headaches up there. Don't hide it from me.",
+"Who's afraid of long drops? You walk on my inside.",
+"I'll climb behind you, kiddo, in case you slip."
+]
+},
+"leave/land/plains": {
+"man": [
+"It's a long straight walk. Tell me how you've been.",
+"Got a blister? Say so early. The plains go on forever.",
+"That wind on the plains wears you out. Walk behind me, kiddo.",
+"Run about on the grass, if you like. I'll watch.",
+"Want a story? The plains are long, and I know a few."
+]
+},
+"leave/land/riverlands": {
+"man": [
+"I'll stand downstream while you cross the ford.",
+"One at a time over the old bridges, please.",
+"All that river, and I never taught you to fish.",
+"Fresh bread from the mill! You're having a whole loaf, kiddo.",
+"Wade in up to your knees, no deeper. Rivers pull."
+]
+},
+"leave/land/savanna": {
+"man": [
+"Lions sleep most of the day. Sensible animals.",
+"I'll keep the fire up all night. Lions don't like it.",
+"Herds keep their young in the middle. We'll walk like that.",
+"Nobody wanders into the tall grass alone. Lions, kiddo.",
+"Are you drinking enough for all that heat and dry grass?"
+]
+},
+"leave/land/taiga": {
+"man": [
+"It's so quiet in the pines. You might finally sleep properly.",
+"Wolves howl to find each other, kiddo. It's only that.",
+"I'll put pine branches under your bedrolls. They keep you warm.",
+"Brush the snow off your shoulders when we stop under the pines.",
+"Snow and pines, kiddo. We'll share the big blanket."
+]
+},
+"leave/land/tundra": {
+"man": [
+"We sleep in a heap on the tundra. I'll take the windy side.",
+"No sitting down on frozen ground!",
+"Not a bush for miles. I'll hold up a blanket for you.",
+"Come and get me if you can't stop shivering in that snow.",
+"Stamp your feet whenever we stop on the tundra."
+]
+},
+"leave/land/volcanic": {
+"man": [
+"No poking the lava with sticks.",
+"How thick are your soles, kiddo? That black rock's hot.",
+"We'll camp well away from the smoke. I want you breathing clean.",
+"Lava worries me. I can't pull you out of that.",
+"Don't sit on the black rock until I've felt it."
+]
+},
+"leave/land/wasteland": {
+"man": [
+"Somebody's sons and daughters fell on that grey ground. Walk softly.",
+"Leave the old bones and blades where they lie, kiddo.",
+"I'd like to plant something out in that dead place.",
+"Bad dreams are normal out in the wasteland. Come and talk to me.",
+"Nothing grows in that wasteland, so I've packed extra food."
+]
+},
+"leave/land/waterside": {
+"man": [
+"Build a sandcastle if there's time. I won't tell.",
+"No swimming in the sea on a full stomach.",
+"Sea air makes you sleep like a log. Good.",
+"Guard your lunch down by the shore. Gulls have no manners.",
+"Sit down in the boat, kiddo, and stay sitting."
+]
+},
+"building/alchemy-lab": {
+"man": [
+"I'll make plenty of soap. The bombs can wait.",
+"Knock loudly, kiddo. I don't want you walking in on acid."
+]
+},
+"building/apothecary": {
+"man": [
+"You'll swallow my medicine, kiddo, even the bitter kind.",
+"I'll mix you a tea that helps you sleep."
+]
+},
+"building/armory": {
+"man": [
+"I'll keep the blades shining. I'd sooner they stayed on the wall.",
+"Nobody borrows a fine sword from me without saying why."
+]
+},
+"building/atelier": {
+"man": [
+"I'll paint all of you, and hang it over my bed.",
+"May I make toys too, or only serious pottery?"
+]
+},
+"building/bathhouse": {
+"man": [
+"Warm towels for everybody. That much I can promise you.",
+"Nobody leaves my bathhouse with wet hair."
+]
+},
+"building/brewery": {
+"man": [
+"I'll brew plenty of juice. You could drink more of that.",
+"Good mead takes time, kiddo. I've got patience."
+]
+},
+"building/broker-s-hall": {
+"man": [
+"I can be stern. I don't enjoy being feared, kiddo.",
+"They'll learn to obey me, and they'll still get their sleep."
+]
+},
+"building/captive-market": {
+"man": [
+"You want me selling captives? That'll keep me awake, kiddo.",
+"I'll ask each buyer how they treat their own."
+]
+},
+"building/colosseum": {
+"man": [
+"Will you be in the crowd? I'd fight better for it.",
+"Don't cover your eyes when I'm in the arena, kiddo."
+]
+},
+"building/common-room": {
+"man": [
+"I know one lullaby and some bad jokes. Will that do?",
+"Music until midnight, then I'm sending them all to bed."
+]
+},
+"building/dormitory": {
+"man": [
+"Fresh sheets for you tonight, kiddo. Use them.",
+"Making beds for all of you? I'd have done it unasked."
+]
+},
+"building/embassy": {
+"man": [
+"I'll tell the great lands how well you've done here.",
+"Who looks after you while I'm away being an envoy?"
+]
+},
+"building/farm": {
+"man": [
+"You'll eat your greens if I grew them, won't you?",
+"I like watching things grow, kiddo. Show me the field."
+]
+},
+"building/garden": {
+"man": [
+"Visitors may look at my flowers. You may pick some.",
+"I'm putting a bench in that garden, and you'll sit on it."
+]
+},
+"building/guild-hall": {
+"man": [
+"A whole hall full of you. I've always wanted that.",
+"Nobody stands at the back of my hall. I'll find them seats."
+]
+},
+"building/hunter-s-lodge": {
+"man": [
+"I'll be back from the hunt by dark. Don't wait up.",
+"Fish, game, mushrooms. I'll bring home enough for all of us."
+]
+},
+"building/infirmary": {
+"man": [
+"Nobody leaves my sickbeds early. That includes you, kiddo.",
+"I hope I'm bored in that infirmary. I truly do."
+]
+},
+"building/inn": {
+"man": [
+"More newcomers to sign up? Good. I like a full house.",
+"I'll talk to the shy one in the corner of the inn."
+]
+},
+"building/kitchen": {
+"man": [
+"No more skipped breakfasts, kiddo. I'm in the kitchen now.",
+"Come and sit in my kitchen when you can't sleep."
+]
+},
+"building/laundry": {
+"man": [
+"Empty your pockets before I wash anything, kiddo.",
+"I'll mend the knees. You all wear them out so fast."
+]
+},
+"building/library": {
+"man": [
+"Take a book to bed, kiddo. One chapter, then sleep.",
+"Could I read aloud in there? Somebody might like a story."
+]
+},
+"building/mage-tower": {
+"man": [
+"Wands at my age? Well, I'll be careful.",
+"I'm locking that tower at night. No playing with the scrolls."
+]
+},
+"building/mess-hall": {
+"man": [
+"Carrying the plates, I'll see exactly who isn't eating.",
+"Just hold up your bowl, kiddo. I'll bring you seconds."
+]
+},
+"building/mine": {
+"man": [
+"Better me down the mine than one of you.",
+"I'll come up covered in coal. You'll get your hug anyway."
+]
+},
+"building/museum": {
+"man": [
+"I'll dust them gently. Somebody loved those old things once.",
+"Put me among the old finds, will you? I should fit in."
+]
+},
+"building/pasture": {
+"man": [
+"A whole herd to fuss over? You know me well.",
+"I'll sit up with the newborn lambs, kiddo. I don't mind."
+]
+},
+"building/pillory-hall": {
+"man": [
+"They'll stand in the pillory, but nobody throws anything.",
+"I never liked punishing. I'll be fair about it, kiddo."
+]
+},
+"building/port": {
+"man": [
+"I'll build you a ship that always brings you back.",
+"No ship leaves that cave until I've checked it for leaks."
+]
+},
+"building/salon": {
+"man": [
+"Noble guests always stare at me. Have I done something wrong?",
+"I'll pour their wine, kiddo, but they go home at a decent hour."
+]
+},
+"building/scriptorium": {
+"man": [
+"I'll write down all you've done, kiddo. You'll want it someday.",
+"I'm making you a book with empty pages. Put your worries in."
+]
+},
+"building/shrine": {
+"man": [
+"I pray for all of you anyway. Now I'll have candles.",
+"Come to the shrine when something's weighing on you, kiddo."
+]
+},
+"building/smithy": {
+"man": [
+"I'm making your armour thick. Complain all you like.",
+"Stand back from my anvil, kiddo. Sparks jump."
+]
+},
+"building/tailor": {
+"man": [
+"I'll sew you a warm coat, and you'll wear it.",
+"Who's walking around in boots with holes? Send them to me."
+]
+},
+"building/tavern": {
+"man": [
+"At my bar, you've had enough when I say so.",
+"Folk tell a barkeep their troubles. I'd like that."
+]
+},
+"building/torture-chamber": {
+"man": [
+"I want that room empty, kiddo. I'll see that it stays so.",
+"The dark's frightening enough. I won't lay a finger on them."
+]
+},
+"building/tournament-grounds": {
+"man": [
+"Will you wave when I shoot? Just a small wave.",
+"Any prize I win for shooting is yours, kiddo."
+]
+},
+"building/watchtower": {
+"man": [
+"From up there I can watch you all come home.",
+"I'll watch the thralls, and I'll notice who needs a rest."
+]
+},
+"building/work-yard": {
+"man": [
+"Bricks, sand, water. Give me the heavy loads, kiddo.",
+"I'll stack enough wood to keep all of you warm."
+]
+},
+"building/workshop": {
+"man": [
+"I'll build you a chair you can fall asleep in.",
+"One long table, kiddo, with room for all of us. That's my plan."
+]
+},
+"building/zoo": {
+"man": [
+"Strange beasts still want feeding and a quiet night.",
+"No fingers through the bars, kiddo. I'll tell the visitors too."
 ]
 }
 },

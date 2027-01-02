@@ -289,7 +289,7 @@
 "Good lungs! Use them in the fight!"
 ]
 },
-"out/The leader's shout | The front one, as they march": {
+"out/The shout as they leave | Anybody of the squad": {
 "man": [
 "March, you lovely bruisers! March!",
 "Ha! Keep up, or I'll carry you under my arm!",
@@ -3057,12 +3057,26 @@
 "man": [
 "Ha! Go on, punch me! I'll barely blink!",
 "They said I'd grow out of brawling. I got better!",
-"I need tougher opponents now. Find me some, please!"
+"I need tougher opponents now. Find me some, please!",
+"I pushed a door open and it came right off! Sorry!",
+"My old rivals will all want a rematch now! Good!",
+"Sit on a bench, somebody! I'm going to lift it!",
+"Tell me if I hug too tight now. I mean it.",
+"Still getting stronger, after all these years! Ha!",
+"Bigger jobs, please! I've got strength to spare!",
+"Three of you, grab an arm! See if you can hold me!"
 ],
 "woman": [
 "Ha! Now nobody gets to go easy on me!",
 "Stronger! It's like a feast day in my arms!",
-"I'll have to learn my own strength again. Lovely!"
+"I'll have to learn my own strength again. Lovely!",
+"I cracked a mug just holding it! I'm that strong!",
+"Feel that arm! Go on, squeeze it!",
+"Stronger, and still ticklish! Nobody try it!",
+"Who'll spar with me? I promise I'll hold back!",
+"I could lift a horse, I'm so pleased! Fetch one!",
+"I scared myself a bit this week. Was that really me?",
+"My first trainer should see me now! I'd throw them twice!"
 ]
 },
 "week/I could, but my heart isn't in it | Morale too low to level": {
@@ -3093,12 +3107,26 @@
 "man": [
 "And they said I was only good for brawling!",
 "Somebody slap my back! I've earned it!",
-"I got it right, and nothing broke!"
+"I got it right, and nothing broke!",
+"It went so well, I hugged whoever was nearest!",
+"I've stopped doing it by force! Clever, eh?",
+"Can I show somebody? I'll show anybody!",
+"Turns out I can be careful! Who knew?",
+"The old me would've thrown it across the room!",
+"Next time you need it done, bellow for me!",
+"My tongue sticks out when I do it properly! Don't laugh!"
 ],
 "woman": [
 "Ha! I've got it now! Come and see!",
 "My fists can do clever things too!",
-"Go on, say it. I'm good at this!"
+"Go on, say it. I'm good at this!",
+"I was rotten at this! Remember? Ha!",
+"Bet you I can beat last week's try!",
+"I never thought I'd have the patience for it!",
+"I swore at it for ages, and now it behaves!",
+"Somebody test me! Make it a tricky one!",
+"I've got a knack! Me! A knack!",
+"I practised until I nearly cried. Worth it!"
 ]
 },
 "week/My training is done": {
@@ -3117,12 +3145,26 @@
 "man": [
 "A week of thinking! I'd sooner take a punch!",
 "My teacher's tough. I like that!",
-"I got told off for booming in lessons again."
+"I got told off for booming in lessons again.",
+"I hugged my teacher at the end! They went very quiet!",
+"I'd carry my teacher about on my shoulders for this!",
+"Ask me a question! Quick, before it falls out!",
+"My teacher never laughs at my jokes! I'll win!",
+"Lessons all week, and I'm sweating like after a scrap!",
+"Somebody shove me about! I've been sensible for seven days!",
+"I broke my teacher's stool! We carried on standing!"
 ],
 "woman": [
 "Ha! I got an answer right and thumped the desk!",
 "Sitting still for lessons is the hard part.",
-"I've worn my teacher out. Fetch them a chair!"
+"I've worn my teacher out. Fetch them a chair!",
+"I interrupt too much! My teacher said so! Five times!",
+"My teacher said well done and I nearly lifted them!",
+"I used to skip lessons for a scuffle! Not this time!",
+"One more week and I'll be teaching you lot!",
+"Nobody told me learning makes you so hungry!",
+"Does my teacher like me? I can't tell!",
+"I repeat my lessons in bed! Out loud! Sorry, sleepers!"
 ]
 },
 "week/I taught somebody": {
@@ -3141,60 +3183,130 @@
 "man": [
 "Ha! A good week's work! My back's singing!",
 "I ache like I've been brawling. Lovely!",
-"Work's done! Now find me a bench and a mug."
+"Work's done! Now find me a bench and a mug.",
+"I didn't break one tool all week! Not one!",
+"Whoever worked beside me, sorry about my elbows!",
+"I worked like two oxen! Feed me like three!",
+"Arm wrestling, anybody? Work's over!",
+"Still got work left? I'll help you shove it along!",
+"My arms won't go above my head! Good week!",
+"I'll snore like thunder after a week like that!"
 ],
 "woman": [
 "Good work, everyone! Backs out, I'm slapping them!",
 "I sang while I worked. Did you mind?",
-"Somebody wrestle me! I've been good all week!"
+"Somebody wrestle me! I've been good all week!",
+"I'm worn out and very pleased about it!",
+"Did I do enough? I could do a bit more.",
+"Week's over! Race you to the washtub!",
+"Who else has blisters? Show me yours!",
+"Smell that? Seven days of honest work! Ha!",
+"My arms are shaking from work and I'm grinning like a fool!",
+"I worked all week and I could still carry you to supper!"
 ]
 },
 "week/A week without a job": {
 "man": [
 "I'd carry firewood. I'd carry you! Anything!",
 "Send me out next week. Please. I'm begging.",
-"Ha! All this resting is wearing me out!"
+"Ha! All this resting is wearing me out!",
+"I challenged a barrel to a shoving match! I was bored!",
+"Even my fists fell asleep this week!",
+"A week of sitting! Only my backside's tired!",
+"I followed everybody about, asking to help. Sorry.",
+"I don't like feeling spare. Use me!",
+"I tried whittling! I've got seven toothpicks!",
+"Give me something heavy and point somewhere!"
 ],
 "woman": [
 "Was I too loud? Is that why there's no work?",
 "All this go in me, and no work for it!",
-"I didn't ask for a rest!"
+"I didn't ask for a rest!",
+"Was I meant to be somewhere? Nobody shouted for me!",
+"I napped at noon! Me! It's shameful!",
+"I cheered on everyone else's work! My voice is gone!",
+"One more idle week and I'm wrestling the well!",
+"I jumped up and down a lot! That was my week!",
+"No work all week! I've hugged everybody twice!",
+"I'm so rested I could knock down a barn! Any barns?"
 ]
 },
 "week/A week in bed": {
 "man": [
 "Next time, put my sickbed near the noise.",
 "I got so restless, I thumped the pillow.",
-"Somebody wrestle me! Gently! I've been in bed all week!"
+"Somebody wrestle me! Gently! I've been in bed all week!",
+"I've missed bumping into all of you!",
+"My legs wobble like a drunk's! Ha! Hold me up!",
+"Who came to visit me? I owe you all a hug!",
+"They told me not to laugh in bed! Torture!",
+"No more broth! I want something I can chew!",
+"Did I miss any scraps? Tell me everything!",
+"Burn those sheets! I never want to see them again!"
 ],
 "woman": [
 "That sickbed held me down longer than any brawler!",
 "Did it get too quiet with me in bed?",
-"Stuck in bed, I got weepy. Keep that quiet."
+"Stuck in bed, I got weepy. Keep that quiet.",
+"I sang to the ceiling all week! It never joined in!",
+"Up again! Did anyone steal my seat?",
+"One week lying down and I've gone soft! Who'll spar?",
+"Somebody plumped my pillow and I nearly proposed!",
+"I'm allowed hugs again! Nobody said so, but I am!",
+"I've slept enough for a year! Who's staying up?",
+"I'm out of bed! Quick, somebody race me to the stairs!"
 ]
 },
 "week/Came home hurt": {
 "man": [
 "Ha! Somebody out there hits beautifully!",
 "No back slaps for a few days, please.",
-"Don't fuss! Sit down, I'll show you how it happened."
+"Don't fuss! Sit down, I'll show you how it happened.",
+"Whoever did this, I'd love to meet them again!",
+"I've had worse from falling out of bed!",
+"Something strong on the wound, and something strong in me!",
+"I dropped my guard! My old trainer would box my ears!",
+"By next week this story will have a giant in it!",
+"Hug me on the good side!",
+"It stings like anything. I'm not too proud to say so."
 ],
 "woman": [
 "Ha! Ow. No jokes until this closes up.",
 "Don't blame the squad for this. I charged in.",
-"You should've seen me, still swinging with this!"
+"You should've seen me, still swinging with this!",
+"Want to see it? Everybody wants to see it!",
+"I cursed so loudly the birds left!",
+"Somebody pour for me! I'll manage the drinking!",
+"Don't you dare send me to bed before the stories!",
+"Stitch me up quick! I want a rematch!",
+"I need a sit down and somebody loud for company.",
+"That one got right past me! I have to admire it!"
 ]
 },
 "week/Healed": {
 "man": [
 "Good as new! Now, where's the trouble?",
 "Healed! Quick, somebody, give me a new one!",
-"You can stop going easy on me now! It's healed!"
+"You can stop going easy on me now! It's healed!",
+"Right! Who's been saving up hugs for me?",
+"I was careful for so long! Never again!",
+"I can roll over in my sleep again! Bliss!",
+"The wound's gone, and so's my excuse! Who wants a match?",
+"Ha! I can laugh with my whole body again!",
+"It's healed! I've shown everybody! Have I shown you?",
+"I hugged the healer when it closed up! They squeaked!"
 ],
 "woman": [
 "All mended! Slap me where it used to hurt!",
 "Ha! Nothing hurts! I keep poking it to check!",
-"Thank you for patching me up. I was a terror."
+"Thank you for patching me up. I was a terror.",
+"Healed! I jumped off a table to make sure!",
+"No more help with my boots! Ha!",
+"I'll miss the fuss, a little.",
+"Wrestle me! No holding back this time!",
+"It nearly itched me mad! It's over!",
+"I've never healed so nicely! You must've fed me well!",
+"Mended! I did a handstand and broke a stool!"
 ]
 },
 "week/Back from working for a client": {
@@ -3237,12 +3349,26 @@
 "man": [
 "I can't throw a punch on half a supper!",
 "My belly's empty. It hits worse than I do!",
-"More stew next week, please. Buckets of it!"
+"More stew next week, please. Buckets of it!",
+"I nearly chewed my belt!",
+"I couldn't finish a story, I was so hungry!",
+"Did everybody else eat? Tell me they did.",
+"I'd hug the cook for one more bowl!",
+"Who'll wrestle me for a crust? I'd probably lose!",
+"Bread, sausage, cheese! I shout them in my sleep!",
+"I can't be jolly on crumbs! I tried!"
 ],
 "woman": [
 "Who decided I get the small helping? Fill it up!",
 "I get wobbly when I'm hungry. I hate wobbling.",
-"I'd fight a goose for its dinner. I'm starving!"
+"I'd fight a goose for its dinner. I'm starving!",
+"Feed me and I'll carry the table out afterwards!",
+"I had to sit down after one hug! That's hunger!",
+"I snapped at somebody this week. It was the hunger.",
+"Ha! I sniffed at the kitchen door like a dog!",
+"Is there a crust anywhere? I'm not fussy!",
+"I'd give my best belt for a roast!",
+"Next week I'm eating until you have to roll me home!"
 ]
 },
 "week/Nothing to drink": {
@@ -3429,24 +3555,52 @@
 "man": [
 "Nobody come to blows over it without me!",
 "You have my share. I'll only grumble loudly.",
-"That little? There's more left after a tavern brawl!"
+"That little? There's more left after a tavern brawl!",
+"I use too much of it. There, I've owned up!",
+"Who do I have to hug to get more of it?",
+"I'll walk to market and carry it all home!",
+"That's the last of it? I feel I should salute!",
+"Don't hide it from me! I'll be good, I swear!",
+"I don't like folk going without. Fetch more, please.",
+"Who's been helping themselves? Own up and I'll only tickle you!"
 ],
 "woman": [
 "Let's spar for the last of it! Fair and square!",
 "Equal shares, mind! Don't give me the dainty one!",
-"Get more in, quick! I'm no good at rationing!"
+"Get more in, quick! I'm no good at rationing!",
+"Nobody panic! I'm panicking enough for us all!",
+"Toss a coin for the last of it! I'm feeling lucky!",
+"Folk get snappy when things run out. I'll calm them down!",
+"I thought there'd always be more of it! Silly me!",
+"I'll guard what's left with my whole body!",
+"We ran out at my old place, and chairs flew!",
+"Tell me how much I can use! Shout if I forget!"
 ]
 },
 "week/A new building": {
 "man": [
 "Ha! Everyone inside! Let's make it shake!",
 "Which beam can I hang off? I'll test it!",
-"I'll try not to put anybody through the new wall."
+"I'll try not to put anybody through the new wall.",
+"Whoever built that, let me squeeze them!",
+"I've tripped on the new step already! It knows me now!",
+"Has anybody sung in there yet? I want to be first!",
+"We did that! Us! From mud to roof!",
+"Who wants carrying in over the doorstep?",
+"It needs a good party, or it'll never feel like ours!",
+"I remember when that was only a patch of dirt!"
 ],
 "woman": [
 "Ha! I slapped the wall and it didn't budge!",
 "Is the floor good for falling on?",
-"Can two of us get through that door arm in arm?"
+"Can two of us get through that door arm in arm?",
+"I shouted in it! Lovely boom!",
+"We're getting big, you lot! I'm so proud!",
+"Who wants to chase me round it? Three laps!",
+"I'm sleeping in there tonight! I'll wrestle you for it!",
+"I shook the builder's hand until they squealed! Such good work!",
+"I grew up in one room. Now look at us!",
+"No scuffling in there for one week! I'll try!"
 ]
 },
 "week/A building got better": {
@@ -3465,12 +3619,26 @@
 "man": [
 "I wrestled with that for days! Look who won!",
 "Ha! I made that! Somebody lift me up!",
-"Careful with it! I've never been so gentle!"
+"Careful with it! I've never been so gentle!",
+"I shouted so loud when it worked! Did you jump?",
+"The first! The very first! I want to kiss it!",
+"My old gang would fall about! Me, making things!",
+"Who wants one? I'll make you all one!",
+"It's for the fort! From me! With love!",
+"I keep going back to look at it. I can't help it.",
+"Be as rude about it as you like! I love it!"
 ],
 "woman": [
 "Ha! These knuckles made that! These ones!",
 "They told me I'd only ever break things.",
-"I'm prouder of this than of any black eye!"
+"I'm prouder of this than of any black eye!",
+"Go on, gasp! I've been waiting all week for that!",
+"I talked to it while I worked! Nice things, mostly!",
+"I nearly gave up and went for a wrestle instead!",
+"Has it got a name yet? I want a big one!",
+"Don't hug me near it! We'll wreck it!",
+"Tell me it's good! Louder!",
+"Can I carry it about for a day? I only just made it!"
 ]
 },
 "week/We finished somebody's order": {
@@ -6065,6 +6233,1278 @@
 "I was so gentle, and the cloth still tore on me.",
 "Could one of you unpick this? My fingers are too cross.",
 "I sewed the hole bigger. How did I manage that?"
+]
+},
+"leave/mod/blood-moon": {
+"man": [
+"Somebody thank that red moon! Proper fights all week!",
+"Ha! Nobody falls over early under a moon like that!",
+"Red moon, my friends! I feel like howling and wrestling!"
+],
+"woman": [
+"My best punch ever was under a red moon!",
+"Hit harder, my friends! That moon's on their side!",
+"I danced barefoot under a blood moon! I'd do it again!"
+]
+},
+"leave/mod/bounty-on-an-enemy": {
+"man": [
+"A bounty? I'd have punched them for nothing!",
+"That bounty's a barrel each, my friends!",
+"My bounty's going on the biggest roast pig you've seen!"
+],
+"woman": [
+"Bounty or not, I'm shaking their hands after!",
+"All that gold on their heads! Mind where you punch!",
+"Put my bounty share behind the bar! Everyone drinks!"
+]
+},
+"leave/mod/dread-fog": {
+"man": [
+"Sing, all of you! I want to hear you in that fog!",
+"That fog makes my hugs weak! Dreadful stuff!",
+"Half my strength gone? Ha! Then I'll use both fists!"
+],
+"woman": [
+"Fog, you coward! Put up your fists!",
+"Lean on me in the fog, my friend! Lean hard!",
+"Double pay for fighting half asleep in fog? I've done worse!"
+]
+},
+"leave/mod/enemy-on-the-rise": {
+"man": [
+"More of them than ever? Ha! Nobody has to share!",
+"Good for them, getting stronger! I'll tell them so myself!",
+"New ones joining them every day! Let's go and say welcome!"
+],
+"woman": [
+"I'm glad we waited! They've grown into a proper fight!",
+"There's a crowd of them now! I love a crowd!",
+"Don't let them outnumber you! Shout and I'll come!"
+]
+},
+"leave/mod/faction-s-region": {
+"man": [
+"How do they brawl in their country, I wonder?",
+"I'll shake hands gently over there! I promise!",
+"Let's make that country love us! I'll start with the taverns!"
+],
+"woman": [
+"Somebody teach me good punch in their language!",
+"I wrestled somebody from that country once! Beautiful grip!",
+"I hope that great land has strong tables! I dance!"
+]
+},
+"leave/mod/land-in-danger": {
+"man": [
+"Those poor folk! Let them hide behind me!",
+"When it's safe there again, we're having a dance!",
+"That countryside's in trouble! Ha! I'm bringing both shoulders!"
+],
+"woman": [
+"Hugs for everyone there, once the danger's gone!",
+"That land needs big loud people! Here we come!",
+"Danger all over that land? Ha! They've sent for the right lot!"
+]
+},
+"leave/mod/land-s-good-week": {
+"man": [
+"Good week, is it? I'll slap every back in the place!",
+"Folk with money love watching a fight! Let's give them one!",
+"Ha! I bet the whole place is drinking!"
+],
+"woman": [
+"Lucky people buy rounds! Walk faster, my friends!",
+"Are they throwing a party with all that money? I would!",
+"All that good fortune! I'm lifting their mayor on my shoulders!"
+]
+},
+"leave/mod/ambush": {
+"man": [
+"I can't sneak, my friend! That ambush will hear me!",
+"If one jumps on my back, leave them! I like it!",
+"Hiding from us? Ha! I'll sing so they find me!"
+],
+"woman": [
+"Come out of hiding and hit me properly!",
+"Poor things, crouching in wait all day! Their knees!",
+"Fists up now! They'll jump us before we're ready!"
+]
+},
+"leave/mod/ethereal": {
+"man": [
+"Can mist hold a drink? I need to know!",
+"I want to hear a good smack! Mist goes swish!",
+"Stand clear of me! My swings won't stop in mist!"
+],
+"woman": [
+"Find me the solid half! I'll do the rest!",
+"Ha! I've wrestled wet pigs! Mist can't be worse!",
+"It feels rude, punching somebody who's barely there!"
+]
+},
+"leave/mod/fast": {
+"man": [
+"Two punches to my one? Ha! Generous people!",
+"Quick, are they? Wait till I've got one in a hug!",
+"Anybody that quick should teach me to dance!"
+],
+"woman": [
+"Throw a quick one my way, my friend!",
+"I fought a fast one once! Lovely pair of black eyes!",
+"Back to back, you lot! They're too quick otherwise!"
+]
+},
+"leave/mod/fire-touched": {
+"man": [
+"They punch with real fire! I only ever bragged about it!",
+"I can't hug that lot! They'd set me alight!",
+"Fire in their bellies! I like them already!"
+],
+"woman": [
+"If I catch fire, slap me! Hard as you like!",
+"Hit and let go! They're hot as stoves!",
+"I fought in a burning tavern once! This'll be cosy!"
+]
+},
+"leave/mod/frenzied": {
+"man": [
+"Raving mad and hitting double? I've been to weddings like that!",
+"I'll hug one till the frenzy stops! It might work!",
+"Poor mad devils! Are they even enjoying the fight?"
+],
+"woman": [
+"In a frenzy? Ha! Somebody's keen to meet me!",
+"I like a friendly fight. That frenzy frightens me a bit.",
+"Let the mad ones swing! Punch them when they puff!"
+]
+},
+"leave/mod/frost-touched": {
+"man": [
+"Freezing fists? Ha! Good for the swelling!",
+"I'll owe those frosty devils a hot drink after!",
+"My nose always freezes first! Guard my nose!"
+],
+"woman": [
+"Frozen knuckles crack, my friend! Keep yours moving!",
+"One icy slap from them and I'll be wide awake!",
+"Blue lips, numb toes, good scrap! I can't wait!"
+]
+},
+"leave/mod/herculean": {
+"man": [
+"Each blow's worth two? I want the first one!",
+"Ha! Somebody strong enough to hug me back!",
+"Monstrous strength! I'd pay to arm wrestle one!"
+],
+"woman": [
+"Everyone calls me too strong! Wait till you meet this lot!",
+"Don't trade blows with monsters like that! That's my fun!",
+"Two of us on each brute! I'll take the legs!"
+]
+},
+"leave/mod/hex-skinned": {
+"man": [
+"A hex that eats my punches? Choke on them!",
+"Keep thumping till that hex cracks! Then the fun starts!",
+"Who hides behind a hex? Come out and brawl!"
+],
+"woman": [
+"I don't like hexes, my friend. I like bruises.",
+"I'll knock that hex off! They'll thank me for it!",
+"That hex swallows good wallops! What a wicked waste!"
+]
+},
+"leave/mod/iron-skinned": {
+"man": [
+"Iron skin? I once headbutted a church bell!",
+"Bandage your knuckles! Their skin's hard as iron!",
+"Take turns on that iron hide! I'll go first!"
+],
+"woman": [
+"My knuckles will talk about this for years! Iron skin!",
+"Don't stop when it hurts! That iron cracks in the end!",
+"I kicked an anvil for a bet! Iron skin's nothing new!"
+]
+},
+"leave/mod/ironclad": {
+"man": [
+"All that armour! How do they scratch their bellies?",
+"Get out of that armour and fight me in your shirt!",
+"Punching armour makes such a lovely noise! Clang!"
+],
+"woman": [
+"I wore full armour once! I couldn't hug anybody!",
+"Somebody find a crowbar! I want them out of that armour!",
+"Half my punch gets through that plate? I'll punch double!"
+]
+},
+"leave/mod/mirrored": {
+"man": [
+"Your own magic would hit you! Grab a stool instead!",
+"Who taught them to throw magic back? The cheek! Ha!",
+"Bounce a nice warm prayer off them! I'll stand and catch it!"
+],
+"woman": [
+"They hit you with your own magic? I want that trick!",
+"No magic at them! Come and wrestle beside me!",
+"I want to see them throw one back! Cast a tiny one!"
+]
+},
+"leave/mod/poisonous": {
+"man": [
+"No biting them back! They're poisonous!",
+"Venom! Ha! And I'd planned to headbutt the lot of them!",
+"Long sleeves on! That venom's not having any of you!"
+],
+"woman": [
+"I'd share a cup with anyone! Not the poisonous ones!",
+"I grab everybody! Stop me grabbing that poisonous lot!",
+"A wasp sting swelled me up like a loaf! Imagine venom!"
+]
+},
+"leave/mod/radiant-skinned": {
+"man": [
+"I boxed a priest once! The holy ones hit hardest!",
+"That holy light won't last! Everybody thump it together!",
+"I'll bump that holy shine off with my shoulder!"
+],
+"woman": [
+"I'm punching a holy light! My knuckles will be blessed!",
+"Nobody kneel to that holy light! You'd get trodden on!",
+"Holy light! Do I take my boots off before I kick?"
+]
+},
+"leave/mod/regenerating": {
+"man": [
+"Their wounds close up? We can fight all night!",
+"They'll have no scars to show! How do they brag?",
+"Do their teeth grow back as well? I need to know!"
+],
+"woman": [
+"My bruises last a month! And theirs just vanish?",
+"No scabs to pick! I feel sorry for that lot!",
+"Bite marks, black eyes, all gone in a blink! It's unnatural!"
+]
+},
+"leave/mod/resistant": {
+"man": [
+"Shrug at my best punch? Ha! I'd kiss them!",
+"They shrug everything off! I want one honest ouch!",
+"Nobody ignores me! Shrug all you like, you lot!"
+],
+"woman": [
+"They only feel half? Then nobody hold back!",
+"They shrug, do they? I'll tickle them!",
+"It hurts my feelings, being shrugged off like that!"
+]
+},
+"leave/mod/storm-touched": {
+"man": [
+"Lightning hit me once! Or was it three times?",
+"I can roar louder than any thunder in them!",
+"Lightning in them! My teeth are buzzing just thinking about it!"
+],
+"woman": [
+"Let go fast, my friend! Their lightning grabs your hand!",
+"I don't mind fists. It's the lightning in them I hate.",
+"Does it tickle, being full of lightning? I'll ask one!"
+]
+},
+"leave/mod/strong": {
+"man": [
+"Big hitters! Ha! My jaw's been lonely!",
+"Whoever hits me hardest gets the first drink!",
+"They hit harder than most? Tell me that's a promise!"
+],
+"woman": [
+"Roll with those big punches! Don't stand there stiff!",
+"Such big hitters! I want to meet whoever trained them!",
+"If a big blow winds me, give me a minute!"
+]
+},
+"leave/mod/thorns": {
+"man": [
+"Thorns all over? Then how do I hug them?",
+"Every punch I land pricks me back! That's fair!",
+"I wrestled a rose bush for a bet once! Thorns and all!"
+],
+"woman": [
+"Thorns won't keep me away! I'm saying hello!",
+"Kick the thorny devils! Boots don't bleed!",
+"I'll look like a hedgehog tonight! Nobody sit next to me!"
+]
+},
+"leave/mod/tough": {
+"man": [
+"Ha! They'll still be standing when I'm warmed up!",
+"A good long brawl! Pace yourselves, I never do!",
+"Tough ones don't fall down just as we're getting friendly!"
+],
+"woman": [
+"Eat something now! These take ages to knock down!",
+"I fought a tough one from breakfast to supper once!",
+"If they just won't fall, clap for them! I will!"
+]
+},
+"leave/mod/undying": {
+"man": [
+"They get up again? Ha! Best of three, then!",
+"I always hoped the good ones would get up again!",
+"Save a punch for later! The dead ones come back!"
+],
+"woman": [
+"Killed, and up again! Now that's a drinking companion!",
+"They get up good as new? I'll give them a hand!",
+"Nobody start the drinks till they've died twice!"
+]
+},
+"leave/mod/vampiric": {
+"man": [
+"Drinking our life and never buying a round? Shame on them!",
+"Biting and sucking? We never allowed that in tavern brawls!",
+"Cover your necks! I want you all home rosy!"
+],
+"woman": [
+"I'd share any drink but my blood!",
+"Wallop them before they sip! Every gulp mends them!",
+"They drink us and feel better? I feel robbed!"
+]
+},
+"leave/odd/alchemy": {
+"man": [
+"Never let me shake the bottles! I shake everything hard!",
+"I can't tell one powder from another! They all make me sneeze!",
+"Does anything in those bottles taste of beer?"
+],
+"woman": [
+"No slapping backs near the potions! I'll sit on my hands!",
+"I drank a potion for a bet! Hiccups all week!",
+"I'll stand well back from the bottles! My elbows are wild!"
+]
+},
+"leave/odd/animal-handling": {
+"man": [
+"A goat knocked me flat in my youth! Marvellous animal!",
+"How hard can I pat a horse?",
+"I'll whisper near the animals! This is my whisper!"
+],
+"woman": [
+"Beast handlers, can you get me hugged by a bear?",
+"No wrestling the bull! Say it to me again!",
+"My laugh frightens animals. Will you calm them after?"
+]
+},
+"leave/odd/artistry": {
+"man": [
+"Paint my old brawls, painters! Make everybody bigger!",
+"Dancers, I only know the stamping kind! Any use?",
+"I cry at sad songs! Loudly! Warn the singers!"
+],
+"woman": [
+"Actors, show me a stage brawl! Who falls down?",
+"Sing something I can thump a table to!",
+"Whoever boos our dancers gets carried out! By me!"
+]
+},
+"leave/odd/athletics": {
+"man": [
+"Heave on my shout! I've got plenty of shout!",
+"Who can lift me off the ground? They're our best hope!",
+"Can't reach? Climb up my back, boots and all!"
+],
+"woman": [
+"Running, climbing, lifting! It's a tavern night without the singing!",
+"Strong backs wanted! Ha! I could kiss this client!",
+"Bend your knees when you lift! I never listened!"
+]
+},
+"leave/odd/cooking": {
+"man": [
+"Use the bigger pot, cooks! I always invite strangers!",
+"I salt things like I hug people! Keep me away!",
+"Good stew makes me weep! Cook on!"
+],
+"woman": [
+"I've eaten my own stew and lived! Fear nothing, cooks!",
+"Meat wants pounding, cooks! Please let it be my turn!",
+"Crack the eggs for me, cooks! I only know smashing!"
+]
+},
+"leave/odd/crafting": {
+"man": [
+"I've broken so many chairs! Let me help build one!",
+"Builders, make it so I can lean on it!",
+"Ha! Nails go in crooked when I laugh! Nobody joke!"
+],
+"woman": [
+"Build the benches thick, carpenters! Think of my evenings!",
+"Which plank needs a good thump?",
+"Every tavern door I broke, I helped to hang again!"
+]
+},
+"leave/odd/doctor": {
+"man": [
+"I'm usually the patient! I'll show them how to groan!",
+"Sick people get a gentle hug! I've been practising gentle!",
+"Does a patient need holding down? Sitting on folk, I can do!"
+],
+"woman": [
+"Somebody set my nose with a spoon! You'll do better!",
+"Fever's the one thing I can't wrestle. Please beat it.",
+"Sick folk like a good story! I'll do all the voices!"
+]
+},
+"leave/odd/intimidation": {
+"man": [
+"I try to look mean and I start laughing! Help!",
+"Frighten them first! Then I'm buying them a drink!",
+"Ha! Babies giggle at my scary face! Use yours!"
+],
+"woman": [
+"All this scaring and nobody gets hit? What a waste!",
+"I stamp, you growl! Let's rattle their windows!",
+"It's lonely, being feared. Somebody hug me after this job!"
+]
+},
+"leave/odd/leadership": {
+"man": [
+"Order me to stop, and loudly! I get carried away!",
+"A calm voice? I was born without one!",
+"Give me an order and I'll run through a door!"
+],
+"woman": [
+"Pick somebody who can shut me up! That's a leader!",
+"I led a charge into the wrong tavern! Don't follow me!",
+"If they don't heed your orders, I'll clear my throat!"
+]
+},
+"leave/odd/lore": {
+"man": [
+"Any legends with a good brawl? Read those first!",
+"Old books fall apart in my hands! You turn the pages!",
+"My stories grow every winter! Do legends do that too?"
+],
+"woman": [
+"Scholars, find me the loser's side of those old wars!",
+"I want to be in a history book! Big letters!",
+"Ha! Quiet reading! I'll need a cork for my mouth!"
+]
+},
+"leave/odd/mining": {
+"man": [
+"Can I laugh in a tunnel? Will it come down?",
+"Stone never laughs when you hit it. I prefer people!",
+"Diggers, if the roof drops, I'm holding it up!"
+],
+"woman": [
+"That rock's never done me wrong! Still, let's smash it!",
+"Swing your picks in time! I'll bellow the beat!",
+"I hugged a miner and coughed dust for days!"
+]
+},
+"leave/odd/nature": {
+"man": [
+"I pulled up a prize turnip! I thought it was a weed!",
+"What plant's good for a black eye? I'll grow a field!",
+"Keep me off the seedlings! My boots don't know gentle!"
+],
+"woman": [
+"Hops are a plant! Somebody find me hops!",
+"Do flowers mind shouting? I'd like to greet them properly!",
+"I sat on a thistle! That's all I know about plants!"
+]
+},
+"leave/odd/negotiation": {
+"man": [
+"Don't let me shake on it! I agree with everybody!",
+"Bargain hard, then hug! That's how it should end!",
+"Can't we settle the price with a drinking match?"
+],
+"woman": [
+"I always pay too much and thank them! You haggle!",
+"Bargain all day if you must! I won't break a chair!",
+"Get them laughing, hagglers! Then name your price!"
+]
+},
+"leave/odd/roguery": {
+"man": [
+"Me, sneak? Floorboards scream when they see me coming!",
+"I'll make a noise out front! You rob the back!",
+"I can't lie! My ears go hot and I giggle!"
+],
+"woman": [
+"I'd tell a charming lie, then hug them and confess!",
+"Thieves, don't rob anybody I've had a drink with!",
+"Locks are so small! I'm frightened I'll snap your picks!"
+]
+},
+"leave/odd/smithing": {
+"man": [
+"Smiths, may I hit something that won't bruise?",
+"I bent my tankard laughing! Can you smiths fix that?",
+"No hugs near the forge! We'd all get branded!"
+],
+"woman": [
+"Hammer away, smiths! I'll grunt along with you!",
+"Filing metal's so fiddly. I'd file right through the table!",
+"Let me hold the metal steady! Nothing shakes me loose!"
+]
+},
+"leave/odd/survival": {
+"man": [
+"My laugh scares rabbits! Set those snares far off!",
+"If it's cold in camp, I'm everybody's blanket!",
+"Light a big campfire! My stories need room!"
+],
+"woman": [
+"Follow my tracks and you'll end up in a tavern!",
+"Which wild berries are bad? Tell me before I'm hungry!",
+"I wrestled a bear over a campfire sausage! Two bears!"
+]
+},
+"leave/odd/tailoring": {
+"man": [
+"Leave room in the shoulders, tailors! People need to hug!",
+"I rip a shirt a week! Bless everybody who sews!",
+"Threading a needle makes me sweat worse than any brawl!"
+],
+"woman": [
+"Sew the collar strong! Somebody always grabs it!",
+"Tailors, I've torn other people's sleeves for years! Sorry!",
+"Stitch it twice, tailors! I hug like a bear trap!"
+]
+},
+"leave/odd/catfolk": {
+"man": [
+"I hugged a catfolk trader too hard! Ten scratches! Fair enough!",
+"Do catfolk land on their feet? I'll throw any volunteers!",
+"I swung at a catfolk and hit the wall! Lovely dodge!"
+],
+"woman": [
+"The client wants catfolk! I'll try to clomp more quietly!",
+"Some catfolk beat me at dice all night! I adored it!",
+"Ears up, catfolk! I slap backs without warning!"
+]
+},
+"leave/odd/dragonkin": {
+"man": [
+"I knocked heads with a dragonkin! The horns won!",
+"Stand tall, dragonkin! Let that client hear you stamp!",
+"Where do you slap a dragonkin? Those scales hurt my hand!"
+],
+"woman": [
+"Dragonkin, take me to your vaults! I want to shout!",
+"A dragonkin beat me at tug of war! One arm!",
+"Do proud dragonkin like being cheered? Loudly, I hope!"
+]
+},
+"leave/odd/easterner": {
+"man": [
+"Disciplined folk, Easterners! I'll count to ten before I hug!",
+"An Easterner threw me over a table! So politely, too!",
+"Easterners, teach me to sit still! Nobody's managed yet!"
+],
+"woman": [
+"Did your old Empire have loud people, Easterners? What happened?",
+"The client wants Easterners! I'll laugh with my mouth shut!",
+"I bowed to an Easterner and we cracked heads! Instant pals!"
+]
+},
+"leave/odd/elf": {
+"man": [
+"Imagine a hangover that lasts a century! Poor elves!",
+"An elf smiled at my joke! It took all evening!",
+"Elves, who remembers a brawl from three hundred years ago?"
+],
+"woman": [
+"Do elves like a slap on the back? I never know!",
+"Save me a seat in your trees, elves! A sturdy branch!",
+"An elf hummed along with me! I nearly fell over!"
+]
+},
+"leave/odd/northerner": {
+"man": [
+"A Northerner threw me in the snow! I've loved them since!",
+"Do Northerners still drink from horns? Pour me one!",
+"Room for me at the oars, Northerners? I sing terribly!"
+],
+"woman": [
+"They want Northerners! Somebody roar! Louder! Wake the longships!",
+"Slap a Northerner's back and they slap yours! Wonderful people!",
+"Northerners, roll me in the snow after! I want to steam!"
+]
+},
+"leave/odd/orc": {
+"man": [
+"At last, somebody asked for loud! Go on, orcs!",
+"I lost a shouting match to an orc! Glorious evening!",
+"Don't shrink yourselves for that client, orcs! Stamp in!"
+],
+"woman": [
+"An orc hugged me and something went crack! Bliss!",
+"Anybody rude to an orc today answers to me!",
+"Bellow with me, orcs! I never get to do it properly!"
+]
+},
+"leave/odd/southerner": {
+"man": [
+"I've never won a hugging match with Southerners! Today, maybe!",
+"Ships make me sick, Southerners! I still love the songs!",
+"Do all island taverns sway, Southerners, or was that me?"
+],
+"woman": [
+"They want Southerners! It's going to be wonderfully noisy!",
+"Teach me to swear like the Isles, Southerners!",
+"Southerners dance on tables too! I've found my folk!"
+]
+},
+"leave/odd/westerner": {
+"man": [
+"A knight knocked out my tooth and apologised! Westerners, eh?",
+"Can you slap a lord on the back, Westerners?",
+"I broke a chair in a castle! Westerners, am I forgiven?"
+],
+"woman": [
+"Seat me with the stable hands, Westerners! Better songs!",
+"Is there a castle rank for loudest? Westerners, put me forward!",
+"Westerners, is there a castle banquet after? I'd behave! Mostly!"
+]
+},
+"leave/odd/wolfkin": {
+"man": [
+"A whole pack of wolfkin sat on me! What a night!",
+"Start a howl, wolfkin! I'll take the low part!",
+"A wolfkin could smell my last beer! It was yesterday's!"
+],
+"woman": [
+"Wolfkin hear everything! Sorry about my singing, then!",
+"I wrestled a wolfkin for a ham bone! Neither let go!",
+"Teach me a proper growl, wolfkin! Mine comes out giggling!"
+]
+},
+"leave/land/desert": {
+"man": [
+"Sand's lovely to be thrown on! Who wants a go?",
+"Beer before the dunes! There's none after!",
+"Ha! I'll bellow across that desert! Nobody to wake!",
+"Hot sun makes my singing worse! You've been warned!",
+"Cold nights in the dunes! Everybody in one big heap!"
+],
+"woman": [
+"I wrestled a camel over a water bucket! It spat!",
+"If anybody faints in that sun, give them my water!",
+"Sweaty hugs all week! The desert won't save you!",
+"Does sand sting in a black eye? I bet it does!",
+"Tug of war in the dunes! We'd sink to our knees!"
+]
+},
+"leave/land/forest": {
+"man": [
+"I headbutted an oak for a bet! The oak still brags!",
+"Those big old trees! I want my arms round one!",
+"Woodcutters throw the best parties! Look out for smoke!",
+"Ha! Forest birds, make room! I'm singing!",
+"I want a good stout stick from that forest! Help me choose!"
+],
+"woman": [
+"Who fancies wrestling on moss? It's softer than floorboards!",
+"All that shade makes me whisper. I hate whispering!",
+"Give me a fallen log and somebody to shove off it!",
+"Bump into me now and then! Woods make me lonely.",
+"Watch the branches behind me! I let go too soon!"
+]
+},
+"leave/land/hills": {
+"man": [
+"Shove me up the hills and I'll sing you down!",
+"A ram charged me on a hillside! We parted as equals!",
+"Soft green slopes! Perfect for throwing each other about!",
+"Shepherds get lonely! I'm hugging the first I meet!",
+"Uphill takes my breath, and I need it for stories!"
+],
+"woman": [
+"I'm going to roar from that hilltop! Cover your ears!",
+"Hill folk have such strong legs! I must wrestle one!",
+"Can I carry a sheep? Just up one hill?",
+"Moan all you like going uphill! I'll moan louder!",
+"Anyone sulking on the hills gets carried! I mean it!"
+]
+},
+"leave/land/jungle": {
+"man": [
+"Strange noises in the jungle? I'll make stranger!",
+"Something bit me in a jungle! I bit it back!",
+"Swing on a creeper with me! It'll hold two! Surely!",
+"Too sticky for hugs in that jungle? I'll suffer!",
+"Do jungle apes wrestle for fun? I'd ask nicely!"
+],
+"woman": [
+"Jungle flies on my back? Wallop them! Don't be shy!",
+"Creepers grab your ankles! Dirty move! I respect it!",
+"I'll roar at the jungle and see who answers!",
+"Hot, wet and noisy! That jungle's my kind of party!",
+"Big hairy jungle spiders frighten me. There, I said it!"
+]
+},
+"leave/land/marsh": {
+"man": [
+"Mud wrestling! Nobody told me we'd get mud wrestling!",
+"I lost a boot and a bet in a bog! Happy days!",
+"If I sink in the marsh, pull me by the ears!",
+"Ha! Frogs! Finally, a voice like mine!",
+"Midges love me! Stand near me and stay unbitten!"
+],
+"woman": [
+"Whoever pushes me in the bog is coming in too!",
+"Black marsh water gives me shivers. Talk loudly, will you?",
+"We'll get so muddy, I'll hug the wrong person!",
+"Midges! Cowards! Come back bigger!",
+"Marsh folk brew something green! I'm having two!"
+]
+},
+"leave/land/mountains": {
+"man": [
+"Ha! A mountain echo! Somebody who talks like me!",
+"No playful shoving on the cliff path! Remind me!",
+"I slid down a mountain on a shield! Three mountains!",
+"Thin air makes me giddy! It's like free beer!",
+"Long drops scare me silly. Grab my belt, somebody!"
+],
+"woman": [
+"Mountain hermits get no visitors! I'll squeeze one breathless!",
+"Hang off my arm on the steep bits! I don't break!",
+"Mountains never budge for anybody! I'd still try a shove!",
+"Cold up in the mountains? Wrestle me and you'll steam!",
+"A mountain! I've never hugged anything that size!"
+]
+},
+"leave/land/plains": {
+"man": [
+"Flat grass and nothing to bang your head on! Wrestle me!",
+"All that open sky makes me feel small. I don't like it!",
+"Will my voice reach the edge of the plains? Stand back!",
+"Open plains! Room to swing you round properly!",
+"A long straight walk! Time for my longest story!"
+],
+"woman": [
+"Miles of grass and not one table to fall off!",
+"Wind on the plains steals my shouting! Give it back!",
+"Who wants a piggyback? It's flat all the way!",
+"Flat grass! Cartwheels! Who's with me? Mind your heads!",
+"I can't jump out at anyone on the plains! What a shame!"
+]
+},
+"leave/land/riverlands": {
+"man": [
+"I'll wrestle anybody on the bridge! Loser gets wet!",
+"A miller and I rolled right through the flour! Good scrap!",
+"Can I carry somebody over the ford? I'm begging!",
+"Barley fields by the river! That's beer standing up!",
+"I swim like an anvil! Bridges for me, please!"
+],
+"woman": [
+"Throw me in a river! I've earned a good splash!",
+"River fishing's too quiet! I'll sit on the bank and hum!",
+"I had a river pike in a headlock! It bit me!",
+"Ride a barrel downriver with me! It's mostly safe!",
+"Somebody warn the ferryman! I rock boats when I laugh!"
+]
+},
+"leave/land/savanna": {
+"man": [
+"When a lion roars, I'm roaring back! Manners!",
+"Would a lion mind a belly rub? I'd try!",
+"Ha! A stampeding herd! Like the last call for beer!",
+"Two buffalo butting heads! I'd pay to watch that!",
+"Tall dry grass hides lions. I'm not laughing about it."
+],
+"woman": [
+"If a lion wants a scrap, stand back and cheer me!",
+"An elephant put its trunk round me! Best squeeze ever!",
+"Rhinos just lower their heads and charge! I understand them!",
+"One tree for miles? We'll all squash into its shade!",
+"I'd love to run with a herd, bellowing!"
+]
+},
+"leave/land/taiga": {
+"man": [
+"It's too quiet under the pines! Somebody argue with me!",
+"Pines without end? I've got songs without end!",
+"I'll shake a pine and bury you all in snow!",
+"Pine cutters hug like falling trees! I can't wait!",
+"Dark pines make me gloomy. Bump my shoulder, would you?"
+],
+"woman": [
+"Hungry wolves in the snow? I'd sooner feed them than hit them.",
+"A bear chased me round a pine! Then I chased it!",
+"Does pine sap help a split lip? I'll try it!",
+"Build the fire big under those pines! I'm acting things out!",
+"I want to chop down a pine and shout timber!"
+]
+},
+"leave/land/tundra": {
+"man": [
+"When that icy wind blows, pile on top of me!",
+"Miles of snow and no strangers to talk to? Terrible!",
+"I slid across the ice and knocked down six! Ten, even!",
+"Frozen beer! That's what I dread about the tundra!",
+"Jump about with me! Frozen ground's no place to stand!"
+],
+"woman": [
+"Snowballs! Big hefty snowballs! Pick your sides!",
+"Frost on your back? I'll thump it off!",
+"Not a bush on that frozen ground? Everybody look north, then!",
+"Icy wind shoves like a drunk! Shove it back!",
+"My laugh froze in the snow! It fell and broke!"
+]
+},
+"leave/land/volcanic": {
+"man": [
+"A mountain that belches! I like it already!",
+"Careful where you knock me down! That ground's hot!",
+"Can we cook sausages on lava? Please say yes!",
+"Ash in my throat! I'll sing like a gravel cart!",
+"I shouted at a volcano and it blew smoke! Touchy thing!"
+],
+"woman": [
+"I sat on hot black rock! I danced for a week!",
+"Lava doesn't wrestle fair! Leave it alone!",
+"If your boots start smoking, jump on my back!",
+"I want to see that lava spit! Go on, show off!",
+"That smoking mountain scares me! And I don't scare quietly!"
+]
+},
+"leave/land/wasteland": {
+"man": [
+"All that old battlefield, and nobody shook on it after.",
+"I'll pour beer on that dead ground! Both sides get some!",
+"Grey dead ground and not one joke! We'll bring some!",
+"Can I shove over a broken wall? Just a small one?",
+"I'll need hugging after that wasteland! Form a line!"
+],
+"woman": [
+"Old battlefields are too quiet. Stamp your feet with me!",
+"Did both those dead armies have songs? I'd sing them both!",
+"I don't joke on old battlefields. Take my arm instead.",
+"If ghosts walk that grey place, I'm asking who won!",
+"We scrapped over an old ruined wall! Nobody even wanted it!"
+]
+},
+"leave/land/waterside": {
+"man": [
+"Sailors ashore! They throw chairs like nobody else!",
+"I'll run at a wave and see who falls over!",
+"Bury me in wet sand! I bet I can burst out!",
+"Salt air makes me thirsty! So does everything!",
+"Carry a boat with me! Over our heads! Come on!"
+],
+"woman": [
+"A wave knocked me flat! I got up and thanked it!",
+"Crabs walk up with their claws out! I love that!",
+"Tug of war on the beach! Losers in the sea!",
+"Harbour fishmongers can shout louder than me! I want another go!",
+"The sea makes me soppy. I might hug a boat."
+]
+},
+"building/alchemy-lab": {
+"man": [
+"Bombs and soap! I'll make a mess, then wash it off!",
+"Acid? I wave my arms when I talk! Give me oil!"
+],
+"woman": [
+"Me, an alchemist! Ha! Buy yourself some new windows!",
+"I want to make the bomb with the biggest boom!"
+]
+},
+"building/apothecary": {
+"man": [
+"I've worn a mile of bandages! Now I'll roll some!",
+"Tiny spoons, tiny bottles! I'll have to sit down for this!"
+],
+"woman": [
+"Medicine shouldn't taste like a boot! I'll see to that!",
+"Can I put honey in the medicine? Beer, even?"
+]
+},
+"building/armory": {
+"man": [
+"Great big axes, tiny polishing cloth! I'll lose the cloth!",
+"May I try on the grandest helmet? Only at night!"
+],
+"woman": [
+"Can I take the big axe down? Just for a cuddle?",
+"All that steel on the wall! I'll try not to lean!"
+]
+},
+"building/atelier": {
+"man": [
+"I'll make a board game with shouting in it!",
+"I'll weave you a rug that can take a tumble!"
+],
+"woman": [
+"Jewellery's too tiny for me! Clay, I can thump!",
+"I'll carve figurines of everyone I ever lost to!"
+]
+},
+"building/bathhouse": {
+"man": [
+"I'll scrub backs like I'm sanding a boat! Warn everyone!",
+"No sulking in my hot water! They'll all come out smiling!"
+],
+"woman": [
+"Hot water for sore ribs! I'd have paid to work there!",
+"No wrestling on wet tiles! Ha! I'll be the worst!"
+]
+},
+"building/brewery": {
+"man": [
+"You're giving me the brewery? Come here! Hug!",
+"Grog for the winners, stronger grog for the losers! Agreed?"
+],
+"woman": [
+"A brewer! I might cry into the mead!",
+"How much tasting is allowed? Say a big number!"
+]
+},
+"building/broker-s-hall": {
+"man": [
+"Feared? I end up laughing with everyone I shout at!",
+"Captives can't hit back. There's no joy in that for me."
+],
+"woman": [
+"I'll roar at your captives. I won't lay a finger on them.",
+"Scaring captives all day? I'll need a big hug by evening."
+]
+},
+"building/captive-market": {
+"man": [
+"Selling captives? I'd rather sit down and eat with them.",
+"I've knocked plenty of folk down. I never sold any."
+],
+"woman": [
+"I'd haggle over barrels, gladly! Captives, that's harder.",
+"I'll feed your captives properly. Don't argue with me on that."
+]
+},
+"building/colosseum": {
+"man": [
+"They cheer while I wrestle? I'd do it for nothing!",
+"Arena days! Winner and loser leave arm in arm!"
+],
+"woman": [
+"Gladiator! Ha! Pinch me! No, harder!",
+"If somebody beats me in the arena, I'm cheering loudest!"
+]
+},
+"building/common-room": {
+"man": [
+"Entertainer? I've been doing that free for years!",
+"I'll act out my best scrap! I need six helpers!"
+],
+"woman": [
+"Nobody mopes alone in my common room! I'll drag them in!",
+"Push the tables back after work! I'm teaching everyone to stomp!"
+]
+},
+"building/dormitory": {
+"man": [
+"Beds? I only know how to break them! I'll learn!",
+"I'll shake those blankets so the whole fort sneezes!"
+],
+"woman": [
+"Making beds! I'll wrestle the sheets flat!",
+"Tiptoe past sleepers? Me? I'll have to practise!"
+]
+},
+"building/embassy": {
+"man": [
+"Can I thump a duke's table to make my point?",
+"Me, at court! Tell those lords to move the vases!"
+],
+"woman": [
+"Great lands, brace yourselves! I'm coming to make you like us!",
+"I'll curtsey to a queen, fall over and win her heart!"
+]
+},
+"building/farm": {
+"man": [
+"I'll wrestle your turnips out of the ground!",
+"Barley first! Then whatever the cook shouts for!"
+],
+"woman": [
+"Do I get to pull the plough myself? Say yes!",
+"I'll grow a pumpkin too big to hug! Watch me!"
+]
+},
+"building/garden": {
+"man": [
+"Pruning? I'll hold my breath and snip like a mouse!",
+"Each visitor gets a rose and a mighty handshake!"
+],
+"woman": [
+"Me, among the petunias! My old rivals must visit!",
+"Which hedges can I lean on? Tell me before I do!"
+]
+},
+"building/guild-hall": {
+"man": [
+"Steward! Everyone who enters the hall gets a bear hug!",
+"I'll call them to meetings! No bell needed! Ha!"
+],
+"woman": [
+"Run the hall? I usually get thrown out of halls!",
+"Quarrelling folk share a bench in my hall! It works!"
+]
+},
+"building/hunter-s-lodge": {
+"man": [
+"Boar! Ha! Finally, somebody who runs at me!",
+"I'll carry a whole stag home on my back! Look out!"
+],
+"woman": [
+"Some great trout dragged me in the river! I'm hunting it!",
+"A boar kept me up a tree all night! I'm going back!"
+]
+},
+"building/infirmary": {
+"man": [
+"I'll set their bones and ask how it happened!",
+"No jokes near anyone with stitches! I'll be strict with myself!"
+],
+"woman": [
+"No squeezing the wounded! Shout at me if I forget!",
+"I've hurt enough folk! I'd love to mend some!"
+]
+},
+"building/inn": {
+"man": [
+"I'll buy a stranger a beer and bring you a mercenary!",
+"Anyone who falls off a stool laughing, I'm signing!"
+],
+"woman": [
+"If their handshake makes me wince, they're hired!",
+"New faces all day! Ha! Try getting me out of that inn!"
+]
+},
+"building/kitchen": {
+"man": [
+"Big feasts, please! I don't know how to cook small!",
+"I'm the cook? Then everybody gets crackling! Nobody squabbles!"
+],
+"woman": [
+"Nobody leaves my kitchen able to run!",
+"Taste my soup and be honest! I can take a hit!"
+]
+},
+"building/laundry": {
+"man": [
+"I'll wring those sheets dry in one twist!",
+"Treading the washing! Boots off! I can stamp all day!"
+],
+"woman": [
+"Beer stains, gravy stains! I'll know who had a good night!",
+"I'll beat the dust out of those breeches! They've earned it!"
+]
+},
+"building/library": {
+"man": [
+"A librarian who booms! Those poor scholars!",
+"I'll carry the scholars' books! Ten stacks a trip!"
+],
+"woman": [
+"Is there a book on wrestling holds? I'd study that!",
+"I shut books with a bang! Sorry in advance, scholars!"
+]
+},
+"building/mage-tower": {
+"man": [
+"Wands snap if I sneeze! Have you got a thick one?",
+"Teach me the scroll with the loudest bang!"
+],
+"woman": [
+"Me, a mage! My old opponents won't believe it!",
+"Carving runestones is only tapping, isn't it? Gentle tapping?"
+]
+},
+"building/mess-hall": {
+"man": [
+"Big ladle, big bowls, big voice! I was made for this!",
+"I'll bellow when the food's up! The whole fort will come!"
+],
+"woman": [
+"An empty plate makes me furious! I'll fill it again!",
+"No throwing food in my mess hall! Unless I start it!"
+]
+},
+"building/mine": {
+"man": [
+"Hitting rocks all day and nobody gets hurt! Lovely!",
+"Ha! Me and that rock, until one of us gives up!"
+],
+"woman": [
+"I'll come up covered in coal and hug you!",
+"I'm giving that coal seam a name! We'll wrestle daily!"
+]
+},
+"building/museum": {
+"man": [
+"Old things crumble when I laugh! I'll do it outside!",
+"I hope we dig up some old bruiser! I'll dust them proudly!"
+],
+"woman": [
+"That vase lasted a thousand years! And you hand it to me?",
+"I'd love to shake hands with an old skeleton! Gently!"
+]
+},
+"building/pasture": {
+"man": [
+"The bull and I will settle who's boss! Nicely!",
+"Shearing's just wrestling with wool on! I'm your man!"
+],
+"woman": [
+"I'll carry the calves about until they're too heavy!",
+"Goats that butt you back! I've found my work!"
+]
+},
+"building/pillory-hall": {
+"man": [
+"Pinned so they can't duck? That's not my sort of sport.",
+"Nobody throws things at my pillory. I'll growl at the crowd."
+],
+"woman": [
+"I hate seeing anyone laughed at with their arms locked up.",
+"Whoever spits at my pillory cleans it with their sleeve!"
+]
+},
+"building/port": {
+"man": [
+"Shipwrights sing while they hammer! Please say they do!",
+"Can I launch the ship myself? One great shove?"
+],
+"woman": [
+"I'll build a hull I can't kick through! I'll test it!",
+"Will you let me smash the bottle on the new ship?"
+]
+},
+"building/salon": {
+"man": [
+"Tiny wine glasses! I'll break three before breakfast! Sorry!",
+"I'll be so polite to your noble guests, my jaw will ache!"
+],
+"woman": [
+"I'll get a countess snorting with laughter! I swear it!",
+"I'll pour a countess her wine with my little finger out!"
+]
+},
+"building/scriptorium": {
+"man": [
+"I write big! Have you got more parchment?",
+"Quills snap on me! Could I stretch the parchment instead?"
+],
+"woman": [
+"A scribe! May I add a brawl to the dull books?",
+"I tell stories with my arms! How do I write that?"
+]
+},
+"building/shrine": {
+"man": [
+"A priest who booms! The gods won't miss a word!",
+"Carrying holy water without a splash? Pray for me!"
+],
+"woman": [
+"Can a blessing be a hug? Then I'm your priest!",
+"So many little candles! I'd better not laugh near them!"
+]
+},
+"building/smithy": {
+"man": [
+"Paid to hit an anvil? Ha! Bless you!",
+"I'll bend the first horseshoe myself! Just to say hello!"
+],
+"woman": [
+"At last, something I can wallop that comes out better! Steel!",
+"Roaring bellows, banging steel! Nobody there can shush me!"
+]
+},
+"building/tailor": {
+"man": [
+"Boots first! I like a boot that stamps properly!",
+"Threading needles! I'll swear, then say sorry to the shirt!"
+],
+"woman": [
+"Ha! Me with a thimble! Will it fit my thumb?",
+"I'll make trousers you can kick in! High kicks!"
+]
+},
+"building/tavern": {
+"man": [
+"First beer's on the house! Can I say that?",
+"Anyone drinking alone gets me for company! Free with the beer!"
+],
+"woman": [
+"I'll throw drunks out gently and welcome them back tomorrow!",
+"I'll carry eight mugs and only spill on folk I like!"
+]
+},
+"building/torture-chamber": {
+"man": [
+"Torturer? That's an ugly thing to call me.",
+"I'll slam that dungeon door good and loud. That'll do, won't it?"
+],
+"woman": [
+"I'd face a hundred brawlers before one frightened thrall in there.",
+"I'll rattle a chain in that dark room. No more than that."
+]
+},
+"building/tournament-grounds": {
+"man": [
+"Whoever outshoots me gets carried round the grounds!",
+"A marksman! Ha! I'll have to stop waving my arms about!"
+],
+"woman": [
+"I have to stand still and aim? With a crowd cheering?",
+"Prizes! Ha! I'll share mine with whoever shoots worst!"
+]
+},
+"building/watchtower": {
+"man": [
+"Watch others do the lifting? My arms will itch up there!",
+"If it pours on the thralls, I'm bellowing everybody indoors!"
+],
+"woman": [
+"Climb all that way just to look? I'll bring a drum!",
+"If a thrall struggles, I'll be down those tower stairs helping!"
+]
+},
+"building/work-yard": {
+"man": [
+"Give me the biggest log and stand well back!",
+"I'll carry two logs! Hang somebody off the end!"
+],
+"woman": [
+"Bricks to haul? Ha! You know how to please me!",
+"I'll race anyone with full water buckets! Splashing's allowed!"
+]
+},
+"building/workshop": {
+"man": [
+"I'll build a table you can dance on! Then we'll dance!",
+"Keep me off the glass! Give me planks!"
+],
+"woman": [
+"I'll swing on each rope myself! If it holds, it's good!",
+"I'll build a bench five of us can jump on!"
+]
+},
+"building/zoo": {
+"man": [
+"Which of the beasts likes to wrestle? No, let me guess!",
+"I'll scratch your biggest beast behind the ears first!"
+],
+"woman": [
+"Visitors pay to hear a beast roar? I'll join in!",
+"If a beast sulks, I'm sitting with it! Visitors can wait!"
 ]
 }
 },

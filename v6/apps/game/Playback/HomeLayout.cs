@@ -1,5 +1,6 @@
 using Godot;
 using Misfits.Game.Battle;
+using Misfits.Game.Kit.Pieces;
 
 namespace Misfits.Game.Playback;
 
@@ -22,22 +23,21 @@ internal static class HomeLayout
     }
 
     /// <summary>The largest cards that find room side by side; they may lie over each other's edge a little.</summary>
-    /// <param name="button">How wide the button beside them is.</param>
-    public static Vector2 PrizeSize(int all, float button) => LootCard.Sizes.FirstOrDefault(size => size.X + (all - 1) * size.X * (1 - Hides) <= RoomFor(button), LootCard.Sizes[^1]);
+    public static Vector2 PrizeSize(int all) => LootCard.Sizes.FirstOrDefault(size => size.X + (all - 1) * size.X * (1 - Hides) <= RoomForPrizes, LootCard.Sizes[^1]);
 
-    private static float RoomFor(float button) => BattleStage.Wide - button - 3 * Edge;
+    /// <summary>Up to the button.</summary>
+    private static float RoomForPrizes => Button.Position.X - 2 * Edge;
 
     /// <summary>They stand up from the bottom of the page, over the feet of whoever stands there (D-1103, film 4).</summary>
-    /// <param name="button">How wide the button beside them is.</param>
-    public static Rect2 Prize(int number, int all, Vector2 card, float button)
+    public static Rect2 Prize(int number, int all, Vector2 card)
     {
-        float room = RoomFor(button);
+        float room = RoomForPrizes;
         // The more there is, the nearer it lies together, and then over each other.
         float apart = Math.Min(Apart, (room - all * card.X) / Math.Max(1, all - 1)), first = Edge + (room - all * card.X - (all - 1) * apart) / 2;
         return new(new(first + number * (card.X + apart), BattleStage.High - Under - card.Y), card);
     }
 
-    public static Rect2 Button(Vector2 size) => new(new(BattleStage.Wide - Edge - size.X, Shelf.Position.Y + (ShelfHigh - size.Y) / 2), size);
+    public static Rect2 Button => new(Onward.PlaceIn(new(BattleStage.Wide, BattleStage.High)), Onward.Whole);
 
     /// <summary>What anybody says stays in here.</summary>
     /// <param name="card">As large as what they learned is written.</param>

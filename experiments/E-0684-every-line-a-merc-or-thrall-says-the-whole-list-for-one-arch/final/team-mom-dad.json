@@ -289,7 +289,7 @@
 "You didn't sleep, did you? I can hear it."
 ]
 },
-"out/The leader's shout | The front one, as they march": {
+"out/The shout as they leave | Anybody of the squad": {
 "man": [
 "Packs on! Water bottles full? Then march!",
 "March! Anyone with a blister, speak up early!",
@@ -3057,12 +3057,26 @@
 "man": [
 "Stronger! Good. Stay behind me, then.",
 "That's what porridge does. Have some more, you.",
-"I've grown stronger. Will you worry about me less?"
+"I've grown stronger. Will you worry about me less?",
+"I'm tougher now. I still want you in bed on time.",
+"I trained while you lot snored. It shows, doesn't it?",
+"Good. I was afraid all this fussing had made me soft.",
+"You can lean on me harder now. Go on.",
+"I've come on a lot. Now let's work on your posture.",
+"Did anyone see? I wanted you all to see.",
+"I got stronger so you could all rest easy."
 ],
 "woman": [
 "I'm stronger! Quick, somebody cut me a big slice.",
 "I did it, loves. I ate my greens and practised.",
-"I feel so strong. Let me take your watch tonight."
+"I feel so strong. Let me take your watch tonight.",
+"I've got stronger, and I still found time to check on you.",
+"Too strong to be tucked in? Me? Never.",
+"Nobody's going to hurt my family now. Let them try.",
+"You all cheered me on. I noticed, loves.",
+"I'm proud of myself. There, I said it out loud.",
+"Next it's your turn to improve. I'll be nagging.",
+"No jar lid in this fort will beat me now."
 ]
 },
 "week/I could, but my heart isn't in it | Morale too low to level": {
@@ -3093,12 +3107,26 @@
 "man": [
 "See? Practice and porridge. It works.",
 "I've improved! Go on, say you're proud of me.",
-"My hands finally listen. More than you do."
+"My hands finally listen. More than you do.",
+"My best work yet, and you were all in bed.",
+"I was clumsy at this once. Be patient with yourselves.",
+"I could teach one of you now. Sit up and listen.",
+"No more mistakes to hide behind my back.",
+"I'm quicker at it now. More time to look after you.",
+"You were kind when I was bad at it. Thank you.",
+"Still room to improve. But I'm having a biscuit first."
 ],
 "woman": [
 "I stayed up late practising. Don't you dare copy me.",
 "Much better than last week. I'm having seconds.",
-"Did you see how well that went? Shoulders back, that's how."
+"Did you see how well that went? Shoulders back, that's how.",
+"I've been scolding myself for months. I can stop now.",
+"My old teacher would've pinched my cheek for that.",
+"It came out right! I wanted to run and fetch you.",
+"I'm still learning at my age. So no excuses from you.",
+"You can stop calling it lovely just to be kind.",
+"Slow and careful, like I'm always telling you. It worked.",
+"I'll show you the trick. Wash your hands first."
 ]
 },
 "week/My training is done": {
@@ -3117,12 +3145,26 @@
 "man": [
 "My teacher said well done. I stood taller all day.",
 "I packed a lunch for my teacher too.",
-"All those lessons. Did you manage all right without me?"
+"All those lessons. Did you manage all right without me?",
+"I did my homework before supper. Take note, all of you.",
+"My teacher's strict. I rather respect that.",
+"It's hard being the slow one. I'll be gentler with you.",
+"I got one thing wrong in lessons, and it kept me up.",
+"Lessons at my age! I'm enjoying it, don't laugh.",
+"I'm to practise each evening. Don't let me wriggle out.",
+"Who else wants lessons? It'd do you all good."
 ],
 "woman": [
 "My teacher skips breakfast. We had words about that.",
 "Early night for me. I've got lessons to sleep on.",
-"It's odd, sitting still while somebody fusses over me."
+"It's odd, sitting still while somebody fusses over me.",
+"My teacher told me to stop fidgeting. Me!",
+"My head's so full of lessons. Somebody warm me some milk.",
+"I learnt something this week. Sit down, I'll explain it.",
+"I was so nervous at my first lesson, I couldn't eat.",
+"I don't like being corrected. Now I know how you feel.",
+"A few more lessons and I can help you with it.",
+"I was never late for a lesson. Not once, all week."
 ]
 },
 "week/I taught somebody": {
@@ -3141,60 +3183,130 @@
 "man": [
 "My feet ache. Are yours all right?",
 "I don't mind hard work. It's for my family.",
-"I've earned the big chair and a hot pie."
+"I've earned the big chair and a hot pie.",
+"I worked all week and still checked you were all asleep.",
+"What did I miss? I've barely seen you all week.",
+"That's my week done. Who's behind with theirs? I'll help.",
+"Nobody brought me a hot drink all week. I'm only saying.",
+"I'm tired in a good way. Come and sit with me.",
+"That's the week's work finished. Now, who wants pancakes?",
+"I got a blister working, and I'm owning up. Any of yours?"
 ],
 "woman": [
 "Somebody else call supper tonight. I'm worn out.",
 "Did you all stop for lunch? I forgot mine.",
-"Oh, my back. That's what comes of stooping, so don't."
+"Oh, my back. That's what comes of stooping, so don't.",
+"My work's done, and yours had better be done too.",
+"I worked hard so you'd all be comfortable. Are you?",
+"Somebody tell me to stop working. I never do it myself.",
+"All week on my feet. I'm putting them up now.",
+"I missed our chats this week. Work swallowed me up.",
+"I nodded off over my soup. It's been that sort of week.",
+"I like working. It stops me counting who's late."
 ]
 },
 "week/A week without a job": {
 "man": [
 "You work, I sit. It doesn't feel fair.",
 "All this rest, and I'm crosser than ever.",
-"Idle hands, look. Who needs a scarf mended?"
+"Idle hands, look. Who needs a scarf mended?",
+"I followed everyone about with soup. They started hiding.",
+"Did you need me this week? You could've said.",
+"A week free, and I spent it getting under your feet.",
+"I don't like being looked after. I do the looking after.",
+"I even tried a nap. I got up to check on you.",
+"Nobody wanted me for anything. That stung a little.",
+"Next week I want a proper job. Promise me."
 ],
 "woman": [
 "Is anybody hungry? Cold? Anything at all?",
 "I've nothing to do but worry about you lot.",
-"Nobody ever taught me how to sit idle."
+"Nobody ever taught me how to sit idle.",
+"I rested all week. You should try it, you need it more.",
+"I started knitting something. It's very long now.",
+"Ask me for something. A button, a biscuit, some advice.",
+"I sorted the buttons by size. That's how bad it got.",
+"I felt like a guest this week. I didn't like it.",
+"Don't you dare do my share again. I'm perfectly well.",
+"Nothing to get up for, and I still couldn't lie in."
 ]
 },
 "week/A week in bed": {
 "man": [
 "Who visits a sickbed with no scarf on? Honestly.",
 "I can heal and peel carrots. Bring me some.",
-"Don't hide bad news because I'm in bed."
+"Don't hide bad news because I'm in bed.",
+"I got out of bed twice. I was sent back.",
+"I've never been so bored. Did anyone lock up at night?",
+"Who aired your blankets while I was lying there?",
+"I was a terrible patient. I'd like to say sorry.",
+"I'll get up when I'm told. I'd expect it of you.",
+"A week of sickbed broth. I owe you all an apology.",
+"I missed saying goodnight to you all, stuck in that bed."
 ],
 "woman": [
 "Who made sure you all ate this week?",
 "In bed by sundown all week. I hate my own advice.",
-"I lay there all week listening for your coughs."
+"I lay there all week listening for your coughs.",
+"I wanted to be up seeing you off. I hated missing it.",
+"Somebody held my hand. I wasn't asleep, you know.",
+"Medicine really does taste foul. I'm sorry I laughed at you.",
+"No more muddy boots by my sickbed!",
+"A whole week lying still. None of you would've managed it.",
+"Let me get up for an hour. I'll sit, I promise.",
+"Somebody fed me with a spoon. I shan't forget that."
 ]
 },
 "week/Came home hurt": {
 "man": [
 "Don't all crowd round my bandages. Go and eat.",
 "Patch me up gently. I'm not as brave as I sound.",
-"I kept my scarf on and still got hurt."
+"I kept my scarf on and still got hurt.",
+"It looks worse than it is. Stop staring and sit.",
+"I was hurting, and I thought of you all the way home.",
+"Don't you go blaming yourselves. I'm a grown man.",
+"I've bled on the good blanket. Put it in cold water.",
+"Yes, it hurts. No, you can't skip dinner over it.",
+"You can fuss over me for once. I'll allow it.",
+"Next time I say a job's dangerous, believe me."
 ],
 "woman": [
 "I'm home, I'm hurt, and I want my supper.",
 "Did I frighten you? Come here, I'm all right.",
-"I'm always shouting at you to duck. I should've listened."
+"I'm always shouting at you to duck. I should've listened.",
+"Clean water, clean cloth, and nobody faints on me.",
+"I've bandaged plenty of you. Now it's your turn.",
+"Stop whispering about my wound. Ask me.",
+"I bit my lip all the way back. I can cry now.",
+"Who waited up for me? You should've been asleep.",
+"It's only a wound. I was more afraid you'd worry.",
+"I hurt too much to scold you. Enjoy it."
 ]
 },
 "week/Healed": {
 "man": [
 "I'm healed! I can lift the big pot again.",
 "It's healed. Did you think I hadn't noticed you worrying?",
-"All better, and hungry. Lay me a place."
+"All better, and hungry. Lay me a place.",
+"Healed! Now I can chase you lot to bed again.",
+"Who kept bringing me broth? It worked, bless you.",
+"If there's a scar, I'll use it as a warning.",
+"It itched terribly, and I didn't scratch. Remember that.",
+"I'm well again, so stop tiptoeing round me.",
+"I can turn over in bed again. What a luxury!",
+"I was more frightened than I let on. It's over now."
 ],
 "woman": [
 "All mended. Now, which of you skipped breakfast?",
 "Come here! I can hug you properly again.",
-"Early nights healed that. Are you listening, all of you?"
+"Early nights healed that. Are you listening, all of you?",
+"It's closed up nicely. I kept it clean, that's why.",
+"You can stop cutting up my food for me now.",
+"I'm better. I rather liked being fussed over, you know.",
+"Healed! I'm airing that sickroom smell out of my blankets.",
+"Back on my feet, and I've chores for all of you.",
+"I can finally bend down and check under your beds.",
+"Will it ache in the cold? I'm wrapping it in wool anyway."
 ]
 },
 "week/Back from working for a client": {
@@ -3237,12 +3349,26 @@
 "man": [
 "I can't raise a family on crumbs.",
 "Fill their bowls first. But leave me some, I'm starving.",
-"Buy flour, lots of it. I'll bake all day."
+"Buy flour, lots of it. I'll bake all day.",
+"Who's in charge of the larder? I want a word.",
+"I'm so hungry I can't even nag.",
+"I dreamt about dumplings. Buttered ones.",
+"I've pulled my belt in. That's not right, in a family.",
+"I promised myself we'd all eat well. I'm ashamed.",
+"Don't tell me to be patient. Bring me bread.",
+"We plan the meals together from now on. I insist."
 ],
 "woman": [
 "Did you get any? The truth, now.",
 "My family's going short, and I won't have it.",
-"I want a proper pie, and seconds for everyone."
+"I want a proper pie, and seconds for everyone.",
+"I'm short with everyone when I'm hungry. Sorry, loves.",
+"I chewed slowly to make it last. It didn't.",
+"I've gone hungry before. I swore I wouldn't again.",
+"Plant something, buy something, I don't mind. Just feed us.",
+"My hands are cold. That's hunger, that is.",
+"I joined you thinking we'd always eat. Was I wrong?",
+"One decent meal would cheer me right up."
 ]
 },
 "week/Nothing to drink": {
@@ -3429,24 +3555,52 @@
 "man": [
 "Use half what you did yesterday. Yes, you too.",
 "I lay awake counting what's left of it.",
-"Somebody fetch more before it's gone. And wrap up warm."
+"Somebody fetch more before it's gone. And wrap up warm.",
+"We're nearly out. Why does nobody mention these things?",
+"I've seen lean winters. I don't want one for you.",
+"Write it on the list! That's what a list is for.",
+"I knew we should've put some by.",
+"There's not much left. I'm locking it up at night.",
+"Running low always gives me a stomach ache.",
+"I know you're busy, but have you looked at our stores?"
 ],
 "woman": [
 "Who's been helping themselves? Look at me.",
 "Don't go short just to be noble. I'll notice.",
-"Can we afford more? Be honest with me."
+"Can we afford more? Be honest with me.",
+"Waste any of it and you'll answer to me.",
+"I'd feel better with a full shelf. Two full shelves.",
+"I could make it last, if you all behave.",
+"I'll go and borrow some. I'm not too proud to ask.",
+"Don't joke about it. Running out frightens me.",
+"Somebody has to say it. We need more, and soon.",
+"A family shouldn't run out of things. Not mine."
 ]
 },
 "week/A new building": {
 "man": [
 "Boots off before you go in there!",
 "Is it draughty? Let me feel round the door.",
-"Whoever built this, have you eaten today?"
+"Whoever built this, have you eaten today?",
+"New floors! I'd like them to stay that way.",
+"Watch your heads in there till you know where things are.",
+"Our fort's growing up. I feel quite emotional.",
+"Has anybody checked the roof? I won't have it leaking on you.",
+"One more place to look for you at bedtime.",
+"You planned all that? I'm proud of you.",
+"It needs a rug. Any new place needs a rug."
 ],
 "woman": [
 "Another place for you to hide from supper.",
 "We're really staying, then. Oh, I'm glad.",
-"Let's all eat in there once, for luck."
+"Let's all eat in there once, for luck.",
+"Another building to sweep, and I couldn't be happier.",
+"No running about in there till I've looked for loose nails.",
+"Our family needs the room. We're bursting at the seams.",
+"I stood in there alone for a minute. I felt lucky.",
+"It feels cold while it's empty. Go in, all of you.",
+"I slept in barns once. Now look at what we've got.",
+"Who's lighting the lamps in there? I don't want stumbling."
 ]
 },
 "week/A building got better": {
@@ -3465,12 +3619,26 @@
 "man": [
 "I made this. I missed lunch and everything.",
 "Careful with it! Both hands. Clean hands.",
-"Gather round, I'll show you all how it's done."
+"Gather round, I'll show you all how it's done.",
+"I've never made one before. Be honest, but be kind.",
+"I had you lot in mind when I made it.",
+"Look at that! And I was ready to give up.",
+"My first one. I'd like to keep it by my bed.",
+"Our fort never had one of these. It does now.",
+"Tell me what's wrong with it and I'll fix it.",
+"It's made, and I've cleared up my mess. Learn from that."
 ],
 "woman": [
 "Nobody say wonky. I can see it too.",
 "Who wants one? I'll make more, just ask.",
-"Three tries, and I didn't skip one meal."
+"Three tries, and I didn't skip one meal.",
+"I wanted it to be a surprise. Are you surprised?",
+"It took me ages, so say something nice.",
+"It's brand new, so ask me if you want to touch it.",
+"There's a lot of love in that, and a lot of muttering.",
+"I knew we needed one. Nobody else was going to make it.",
+"I've been hiding it from you all. That was hard.",
+"Fancy me making something new! I'm all of a flutter."
 ]
 },
 "week/We finished somebody's order": {
@@ -6065,6 +6233,1278 @@
 "I wouldn't send you out in sewing like that.",
 "The thread snapped. I bought the cheap sort, more fool me.",
 "Ruined, and it was such good cloth. I'm sorry, dears."
+]
+},
+"leave/mod/blood-moon": {
+"man": [
+"Nobody sleeps properly under a red moon. I've counted the yawns.",
+"That moon makes them stubborn. Did everyone eat enough?",
+"Red moon money buys new mattresses. I've decided."
+],
+"woman": [
+"Don't stare at that red moon, watch the road.",
+"Double helpings all week, until that moon's white again.",
+"That red moon pays well. Put some aside, you spendthrifts."
+]
+},
+"leave/mod/bounty-on-an-enemy": {
+"man": [
+"Somebody's paying extra for this lot? Then we're buying proper boots.",
+"Bounty or no bounty, nobody runs ahead for gold.",
+"That bounty goes on warm blankets. No arguing."
+],
+"woman": [
+"A price on their heads. Somebody's lost sleep over them.",
+"I want that bounty spent on vegetables, not dice.",
+"No squabbling over the bounty! Equal shares, like pudding."
+]
+},
+"leave/mod/dread-fog": {
+"man": [
+"Scarves over your mouths! That fog eats people.",
+"Tell me the moment the fog makes you feel faint.",
+"Half our strength gone before we start. I hate this fog."
+],
+"woman": [
+"This fog's worse than any fever I've nursed.",
+"Nibble something sweet. That fog takes it out of you.",
+"Talk to me, all of you, right through this fog."
+]
+},
+"leave/mod/enemy-on-the-rise": {
+"man": [
+"More of them every week? Who's feeding them all?",
+"There's more of them now, and stronger. Straight backs, everyone!",
+"I lay awake over this lot. They keep multiplying."
+],
+"woman": [
+"Let's stop this lot before they spread any further. Chins up!",
+"They've got bolder everywhere. I want everyone back, you hear?",
+"More of them about means more bandages. Who'll carry some?"
+]
+},
+"leave/mod/faction-s-region": {
+"man": [
+"We're guests in their country. Wipe your boots.",
+"Backs straight! A whole great land will be looking at us.",
+"I want them saying we were brought up properly over there."
+],
+"woman": [
+"Please and thank you, all of you. It's their homeland.",
+"If their people offer you food, you finish it.",
+"I'd love that land to think well of you lot."
+]
+},
+"leave/mod/land-in-danger": {
+"man": [
+"Folk over there can't sleep safe. That bothers me.",
+"That whole country's in trouble. Can we spare them some blankets?",
+"Bring extra bread. In a country that troubled, somebody's going without."
+],
+"woman": [
+"Somebody's children are frightened out there. Walk faster.",
+"It's a dangerous part now. I'm counting heads every mile.",
+"I'll be soft with the people there, and strict with you."
+]
+},
+"leave/mod/land-s-good-week": {
+"man": [
+"They've got money there this week. Don't you dare gawp.",
+"Everyone's flush over there. I'll finally get us good cheese.",
+"Rich week or not, we don't beg for extras there."
+],
+"woman": [
+"How nice, a place where everybody's eating well!",
+"They can afford us this week, so look worth it. Shoulders back!",
+"Spend it all in their shops and you'll hear from me."
+]
+},
+"leave/mod/ambush": {
+"man": [
+"Eat while you walk. They won't wait till we're ready.",
+"They're hiding out there somewhere. No daydreaming, any of you.",
+"Laces tied now, please. They'll jump out before you're ready."
+],
+"woman": [
+"Lying in wait for my family? How dare they!",
+"I hear every creak at night. They won't surprise me.",
+"If we're set upon, shout your names so I can count you."
+]
+},
+"leave/mod/ethereal": {
+"man": [
+"Half mist, are they? That's what comes of skipping meals.",
+"Your blade will go halfway through them. Don't topple over.",
+"How do I grab mist by the ear?"
+],
+"woman": [
+"Half mist! You'll catch a chill just standing near them.",
+"Don't sulk when your blows go through them. Hit again.",
+"I like people solid. Mist gives me the shivers."
+]
+},
+"leave/mod/fast": {
+"man": [
+"They hit twice before you've blinked. Who slept badly?",
+"No heavy breakfasts slowing you down? Good. They're quick.",
+"I can't scold that fast. Watch them yourselves!"
+],
+"woman": [
+"They're terribly quick, so no dawdling like at bedtime.",
+"I've caught quicker hands than theirs in my larder.",
+"Stretch your legs now. This lot won't give you time."
+]
+},
+"leave/mod/fire-touched": {
+"man": [
+"Tuck in your scarves! This lot set things alight.",
+"There's burn salve in my bag. You'll hold still for it.",
+"Every blow burns, they say. Drink your water, all of you."
+],
+"woman": [
+"I know burns from the oven. Theirs will be worse.",
+"Nobody blows on a burn! Cold water, then me.",
+"Fire inside them? I don't want you near it."
+]
+},
+"leave/mod/frenzied": {
+"man": [
+"They're in a frenzy. Somebody should've put them to bed.",
+"Let them rave. You lot keep your tempers.",
+"Deep breaths, everyone. They'll be wild enough for all of us."
+],
+"woman": [
+"They're raving mad already. Don't shout back at them.",
+"I've sat up with raving people. Stay out of reach.",
+"All that frenzy and no rest. They'll make themselves ill."
+]
+},
+"leave/mod/frost-touched": {
+"man": [
+"Two pairs of socks! Their blows freeze you.",
+"I'm checking everyone's fingers for frost after this fight.",
+"Frost in their fists! And you laughed at my scarves."
+],
+"woman": [
+"Ginger tea before we meet them. They've got frost inside.",
+"If one of them freezes you, shout. I've brought blankets.",
+"My brother lost a toe to frost. Guard yours!"
+]
+},
+"leave/mod/herculean": {
+"man": [
+"Strong as oxen, and I bet nobody taught them gentleness.",
+"Monstrously strong, are they? You should've finished your porridge.",
+"Strength like that could flatten a barn. Don't block it, duck!"
+],
+"woman": [
+"If those great brutes flatten you, I'll carry you home myself.",
+"Each blow's worth two, so I'll fuss twice as much.",
+"Who taught them to hit with the strength of two? Shameful."
+]
+},
+"leave/mod/hex-skinned": {
+"man": [
+"Touched their hexed skin? Then don't touch your face.",
+"A hex on their skin! That wants a good scrubbing.",
+"Keep hitting till the hex breaks. No giving up early."
+],
+"woman": [
+"Who let them walk about with a hex like that?",
+"Their hex swallows blows. Greedy thing, I can't stand it.",
+"Once that dark hex cracks, it's easier. Patience, loves."
+]
+},
+"leave/mod/iron-skinned": {
+"man": [
+"Skin like iron! You'll all have sore wrists tonight.",
+"It's like stale bread, that iron skin. Crack it first.",
+"I'll rub your shoulders after. Iron skin's hard work."
+],
+"woman": [
+"Iron skin? I've dealt with harder heads in our fort.",
+"Iron skin will blunt your blades. Did you all sharpen them?",
+"I wish you lot had iron skin. I'd worry so much less."
+]
+},
+"leave/mod/ironclad": {
+"man": [
+"Armour head to foot! However do they wash?",
+"All that plate, and you lot won't wear a scarf.",
+"Half of every blow goes into their armour. Pace yourselves."
+],
+"woman": [
+"That armour's heavy. They'll tire before you, if you've slept.",
+"Good, solid armour, I hear. Somebody cares about them.",
+"Heavy armour gives you terrible shoulders. I almost pity them."
+]
+},
+"leave/mod/mirrored": {
+"man": [
+"Spells bounce off them. Casters, cover your faces!",
+"Whoever casts at them gets it back. Think first, please.",
+"Even prayers come back at you. That's plain rude."
+],
+"woman": [
+"They throw spells back. Cast nothing you wouldn't want yourself.",
+"Who here does magic? Walk by me, they throw it back.",
+"Stand well apart when you cast. Those spells come flying back."
+]
+},
+"leave/mod/poisonous": {
+"man": [
+"Feeling dizzy or sick out there? That's poison. Sit down.",
+"Poison works fast. Don't finish the fight first, come to me.",
+"I've got clean water for rinsing poison out. Ask for it."
+],
+"woman": [
+"Cover your arms! One scratch and you're poisoned.",
+"My poison remedy tastes foul. You'll drink every drop.",
+"Wash before you eat anything. That lot are poisonous."
+]
+},
+"leave/mod/radiant-skinned": {
+"man": [
+"Don't squint at their glow, you'll get a headache.",
+"Somebody blessed that lot? I'd like a stern word.",
+"All that holy shine! I can't even get you lot washed."
+],
+"woman": [
+"Hitting a holy light feels wrong. I'll light a candle after.",
+"That light on their skin breaks. Keep at it, loves.",
+"They glow all over? How do they ever get to sleep?"
+]
+},
+"leave/mod/regenerating": {
+"man": [
+"Their wounds close by themselves. Yours don't, so be careful!",
+"I wish you lot healed like them. I'd sleep.",
+"No tea breaks! They heal while you're resting."
+],
+"woman": [
+"All my years of bandaging, and theirs just close up!",
+"What do they eat, to heal like that?",
+"Finish what you start. Leave one half done, it heals."
+]
+},
+"leave/mod/resistant": {
+"man": [
+"They shrug everything off. I know the type, I've scolded you.",
+"Only half gets through to them. Hit them twice.",
+"Nothing bothers them much. We'll need rests, and I'm calling them."
+],
+"woman": [
+"They shrug off half. You're still doing well, you hear?",
+"Shrugging! I can't abide shrugging, from them or from you.",
+"Hardly anything hurts them? They should see a doctor about that."
+]
+},
+"leave/mod/storm-touched": {
+"man": [
+"Lightning in them! Dry your hands before you fight.",
+"If your teeth start buzzing, step back. That's their lightning.",
+"I never liked thunder. Now it's got fists."
+],
+"woman": [
+"Every blow's a shock, so sit down after. I mean it.",
+"Anyone scared of their lightning can hold my hand.",
+"Take the spoons out of your pockets. They've got lightning!"
+]
+},
+"leave/mod/strong": {
+"man": [
+"They hit hard, this lot. I want to see ducking.",
+"I'd rather take the hard knocks than watch you get them.",
+"If one of them knocks you down, stay down. I'm coming."
+],
+"woman": [
+"I've got arnica for everyone. They hit hard, I'm told.",
+"Nobody stands there taking it! They hit too hard.",
+"They hit harder than others? Then you stand further back."
+]
+},
+"leave/mod/thorns": {
+"man": [
+"Tweezers are packed. I'll have every thorn out by bedtime.",
+"Hit them and you get pricked. Gloves on, please!",
+"Thorns all over! Nobody ever hugs them, I suppose."
+],
+"woman": [
+"I'll be darning all week after those thorns.",
+"It hurts you to hit them. I hate that.",
+"Even shooting them pricks you. Tell me if it stings."
+]
+},
+"leave/mod/tough": {
+"man": [
+"They take ages to bring down. Has everyone been?",
+"Tough as old mutton. That needs slow, patient work.",
+"We'll be late back. They don't go down easily."
+],
+"woman": [
+"They last twice as long, so chew something beforehand.",
+"I can outlast them. I've waited up for you lot.",
+"Such a tough lot. Swap places when your arms get tired."
+]
+},
+"leave/mod/undying": {
+"man": [
+"Dead once isn't enough for them. Don't turn your back.",
+"Killed, and straight up again! You lot can't manage mornings.",
+"No cheering till they've gone down twice."
+],
+"woman": [
+"Getting up after you're dead! Lie down and rest, I'd say.",
+"Save some strength. They come back good as new.",
+"Stay away from the bodies! They get up again, good as new."
+]
+},
+"leave/mod/vampiric": {
+"man": [
+"Wrap your necks up! Those things are thirsty.",
+"My family is nobody's drink. Nobody's!",
+"If you feel faint, they've been drinking from you. Fall back."
+],
+"woman": [
+"What they drink from you makes them well. It turns my stomach.",
+"If they drain you, come and lean on me.",
+"Beetroot for all of you tonight, to put the blood back."
+]
+},
+"leave/odd/alchemy": {
+"man": [
+"Nobody tastes the powders! Not even a fingertip.",
+"If it bubbles and you didn't mix it, leave it alone.",
+"Mixers, if a smell makes you dizzy, come away at once."
+],
+"woman": [
+"Our potion mixers forget to eat. Somebody remind them today.",
+"I label my jam jars. Mixers, label your bottles.",
+"Fighters, hands in pockets. Leave the powders to those who know."
+]
+},
+"leave/odd/animal-handling": {
+"man": [
+"Don't feed those animals your lunch. I packed it for you.",
+"Soft voices today. Frightened animals are like frightened recruits.",
+"Whoever's good with beasts, have you got an apple for them?"
+],
+"woman": [
+"No, we're not bringing any of the animals home.",
+"I do hope those poor animals are getting proper dinners.",
+"Let the animal handlers go first. The rest of you, don't crowd."
+]
+},
+"leave/odd/artistry": {
+"man": [
+"Singers, warm your throats. I've got honey if you need it.",
+"Stand up tall when you perform. Slouching spoils a song.",
+"I'll clap loudest for our artists, and I'm not sorry."
+],
+"woman": [
+"Did our dancers have a proper breakfast? Dancing's heavy work.",
+"No teasing our performers. They're nervous enough.",
+"Paint, sing, dance, whatever they want. I'm proud already."
+]
+},
+"leave/odd/athletics": {
+"man": [
+"Lift with your knees, not your back!",
+"No sweets in your mouth while you're climbing!",
+"Has everybody stretched? There's lifting and running to do."
+],
+"woman": [
+"Our strong ones get the big sandwiches today.",
+"Showing off is how climbers fall. I'll be watching.",
+"Anybody with a sore back, leave the lifting alone."
+]
+},
+"leave/odd/cooking": {
+"man": [
+"Cooks, taste as you go. And use a clean spoon!",
+"A job for cooks at last! Somebody out there has sense.",
+"Fighters can peel. Stay out of our cooks' way."
+],
+"woman": [
+"Salt it slowly, cooks. You can't take it out again.",
+"Whoever's cooking, make enough for the shy ones too.",
+"It's cooks they want, not swords. I could cry."
+]
+},
+"leave/odd/crafting": {
+"man": [
+"Don't hold nails between your teeth! I've seen one swallowed.",
+"Carpenters, when this job's done, my pantry shelf needs you.",
+"Measure the wood again. Rushing costs thumbs."
+],
+"woman": [
+"Splinters come straight to me, you builders. No digging with knives.",
+"A job that mends things for once. That warms me.",
+"Let our builders work in peace. Fetch them rope and water."
+]
+},
+"leave/odd/doctor": {
+"man": [
+"Healers, who looks after you? I do. Drink something.",
+"Sick folk need clean hands and kind voices. Remember that.",
+"It's healers they need. The rest of you can boil water."
+],
+"woman": [
+"Somebody's lying ill out there, waiting for our healers. Hurry!",
+"No long faces at the bedside, you healers. It frightens them.",
+"Clean bandages only! I boiled mine myself."
+]
+},
+"leave/odd/intimidation": {
+"man": [
+"Frighten them, fine. But no swearing.",
+"Show me your scariest face. No, sterner. Chin down.",
+"Whoever does the scary looks, don't practise at the table."
+],
+"woman": [
+"Scare them if you must, then say goodnight nicely.",
+"I don't like you frightening anybody. Do it quickly.",
+"Scary ones, growl from the belly. Shouting ruins your throat."
+]
+},
+"leave/odd/leadership": {
+"man": [
+"Whoever gives the orders today, have you eaten? You must.",
+"When our best leaders talk, the rest of you stop chewing.",
+"No shouting when you're in charge. Calm voices get listened to."
+],
+"woman": [
+"Someone must take charge out there, and kindly, I hope.",
+"Taking charge is lonely. I'll sit with whoever does it.",
+"Those who can lead will lead today. No grumbling behind them."
+]
+},
+"leave/odd/lore": {
+"man": [
+"Don't read in bad light, you scholars. Your poor eyes!",
+"No crumbs in the old books. I mean it.",
+"Bookworms, sit up straight when you're reading those old pages."
+],
+"woman": [
+"I've scolded our bookworms for reading late. I'm sorry now.",
+"Who knows the old legends? Tell us one on the way.",
+"Nobody laughs at our readers today. They're the ones needed."
+]
+},
+"leave/odd/mining": {
+"man": [
+"Cloth over your noses, diggers. Stone dust sits in the chest.",
+"Nobody digs alone. If the rock shifts, I want shouting.",
+"Shake the stone dust off outside, not on my clean floor."
+],
+"woman": [
+"Rock falls without asking. Do what our diggers tell you.",
+"Digging makes you ravenous. I've brought the big loaf.",
+"Diggers, show me your palms. I won't have blisters going bad."
+]
+},
+"leave/odd/nature": {
+"man": [
+"No nibbling berries till our plant folk say so!",
+"Anyone who knows roots, find me something green for the pot.",
+"Which leaves bring out a rash? Plant folk, warn us all."
+],
+"woman": [
+"Scrub your nails when you've dug up those plants.",
+"Don't trample the seedlings! Somebody's dinner starts there.",
+"Nettles sting. Sleeves down, all you plant lovers."
+]
+},
+"leave/odd/negotiation": {
+"man": [
+"Never bargain on an empty stomach. It makes you give in.",
+"Ask a fair price and look them in the eye.",
+"Don't say yes out of politeness. Sleep on any bargain."
+],
+"woman": [
+"Elbows off the table when you're bargaining.",
+"Find out what they need, not only what they'll pay.",
+"Nobody sells my good scarf to seal a bargain!"
+]
+},
+"leave/odd/roguery": {
+"man": [
+"Lie to them if you must. Never to me.",
+"Sneaks, empty your pockets when you're back. I'll be checking.",
+"Picking locks, at your age! Well, do it neatly."
+],
+"woman": [
+"I don't approve of thieving. Be careful with those fingers.",
+"Whoever picked the lock on my biscuit tin, we need you.",
+"Tiptoe properly, sneaks. Heels up, no giggling."
+]
+},
+"leave/odd/smithing": {
+"man": [
+"Don't touch metal just because it looks cold!",
+"Smiths, drink plenty. Hot metal dries you right out.",
+"While you're hammering, could one of you smiths mend my ladle?"
+],
+"woman": [
+"Metal filings get in your eyes. No rubbing, come to me.",
+"It's smiths they need. Everybody else, carry coal and behave.",
+"Smiths, aprons on! Sparks jump further than you think."
+]
+},
+"leave/odd/survival": {
+"man": [
+"Whoever lays the campfire, I want it big enough for everybody.",
+"Learn a decent knot from our trackers. It might save you.",
+"Nobody eats anything from a snare till it's properly cooked."
+],
+"woman": [
+"Living off the wild is no excuse for skipping meals.",
+"Our trackers know the wild. Follow them and don't wander.",
+"Who can read the weather? Tell me when it's scarf time."
+]
+},
+"leave/odd/tailoring": {
+"man": [
+"Needles get counted out and counted back in!",
+"Don't hunch over your sewing. Shoulders back, tailors.",
+"Small stitches, tailors. Big ones let the cold in."
+],
+"woman": [
+"Has anyone got a thimble? Nobody sews bare-fingered.",
+"They want sewing done. Be nice to whoever darns your socks.",
+"Our tailors patch you all up. Carry their bags today."
+]
+},
+"leave/odd/catfolk": {
+"man": [
+"Catfolk, don't let anyone tread on your tails.",
+"Catfolk, be as sly as you like. Just come back.",
+"Catfolk, have you had your nap? This job's all yours."
+],
+"woman": [
+"I hope they give any catfolk somewhere warm to curl up.",
+"Catfolk, hats with ear holes! Cold ears make you ill.",
+"They asked for catfolk, so catfolk get the first helping."
+]
+},
+"leave/odd/dragonkin": {
+"man": [
+"Dragonkin wanted! Polish those horns and stand up straight.",
+"Dry scales itch. Any dragonkin may have my good oil.",
+"Dragonkin, I hope they've got chairs big enough for you."
+],
+"woman": [
+"Even proud dragonkin need a cuddle sometimes. I'm here.",
+"The client asked for dragonkin. Nobody else sulks, understood?",
+"I knitted a scarf that goes over horns. Dragonkin, it's yours."
+]
+},
+"leave/odd/easterner": {
+"man": [
+"They want Easterners. At last, somebody values tidy habits.",
+"Easterners, put the studying down and have a bite first.",
+"Straight backs, like the old Empire teaches! Easterners, show them."
+],
+"woman": [
+"Easterners, you're allowed to rest too. Discipline isn't everything.",
+"It's Easterners they asked for. Watch their manners and learn.",
+"Will the client serve proper tea? Easterners deserve it."
+]
+},
+"leave/odd/elf": {
+"man": [
+"No bawling songs today. It's elves they want, quiet ones.",
+"Any elves with us, speak up when you're hungry.",
+"Hundreds of years old or not, elves eat their greens."
+],
+"woman": [
+"Being proud doesn't fill a stomach. Elves, take some bread.",
+"It's an elf's job, this. Fetch and carry nicely, everybody else.",
+"Elves, you've seen centuries. You can still ask me for help."
+]
+},
+"leave/odd/northerner": {
+"man": [
+"Northerners, snow or no snow, you're wearing a hat.",
+"It's Northerners they want. Tough ones cry too, remember.",
+"Did the longships ever serve vegetables? Northerners, eat some."
+],
+"woman": [
+"Northerners, don't tell me you never catch cold.",
+"Northern babies get wrapped up properly. Northerners, don't forget it now.",
+"Let the Northerners lead today. Don't copy their bare arms!"
+]
+},
+"leave/odd/orc": {
+"man": [
+"Orcs need feeding properly. I do hope the client knows.",
+"No smashing their furniture, orcs. I'd have to apologise.",
+"It's a job for orcs. I've baked the big pies."
+],
+"woman": [
+"Orcs, hug the client gently. Ribs break.",
+"Somebody asked specially for orcs! I'm so pleased.",
+"Whoever's from the Horde, did you wash your neck?"
+]
+},
+"leave/odd/southerner": {
+"man": [
+"Southerners, greet the client loudly, but swallow your food first.",
+"Any Southerner shivering? Say so, I've a spare scarf.",
+"Southerners, sing as loud as you want. I'm not scolding today."
+],
+"woman": [
+"It's Isles folk they want. Eat your oranges, sailors.",
+"Sea legs or not, Southerners, sit down when you eat.",
+"Southerners, have you written to your families on the Isles?"
+]
+},
+"leave/odd/westerner": {
+"man": [
+"Has each Westerner got a clean handkerchief? Knights carry one.",
+"Knight or stable hand, Westerners all wash up at my table.",
+"They want castle folk. No sniggering at the bowing, you others."
+],
+"woman": [
+"Westerners, never mind ranks. Make sure the servants get fed.",
+"Westerners grew up in draughty castles. I still worry for them.",
+"The client wants Westerners. Best manners, and no duelling!"
+]
+},
+"leave/odd/wolfkin": {
+"man": [
+"Wolfkin wanted! A pack eats together, and so do we.",
+"Wolfkin, brush your tails. You're representing us.",
+"If you wolfkin must howl, do it on a full stomach."
+],
+"woman": [
+"Any wolfkin here, don't gulp your food on the road.",
+"No scratching behind a wolfkin's ears without asking!",
+"Wolfkin, is anyone in your pack limping? Speak up for them."
+]
+},
+"leave/land/desert": {
+"man": [
+"Shake your boots out each morning! Scorpions love a warm boot.",
+"Sand in the bread again. I'll be picking it out for days.",
+"Who's going to eat my stew in that desert heat?",
+"No sliding down the dunes till we've set up camp.",
+"Desert dates! Finally, a sweet I can approve of."
+],
+"woman": [
+"We're napping at noon, like sensible desert folk.",
+"Extra salt in your food, loves. Deserts sweat it out of you.",
+"Don't rub sand into your eyes! Blink, then call me.",
+"I'll never get the desert out of our blankets.",
+"Headache in that desert sun? Sit in my shadow."
+]
+},
+"leave/land/forest": {
+"man": [
+"Mushrooms go past me, then in the pot. Understood?",
+"Dry moss under your bedroll, and your back will thank me.",
+"Nobody climbs a tree to impress the birds.",
+"Don't wander off after deer. I'm not searching a whole forest.",
+"Ants get into everything in a forest. Tie up your lunch."
+],
+"woman": [
+"Listen to the forest birds for once, instead of bickering.",
+"Wild garlic! Shout if you smell any under the trees.",
+"Pick up your feet! Roots have broken better ankles than yours.",
+"All that green shade will do your tired eyes good.",
+"Collect some dry twigs as we go. Forest nights are chilly."
+]
+},
+"leave/land/hills": {
+"man": [
+"Up and down all day! Your calves will want rubbing.",
+"Leave the sheep alone. They've got mothers to fuss them.",
+"I'm buying sheep's cheese if the shepherds are selling.",
+"No rolling down the hills! Remember your collarbones.",
+"Small steps up the hills. I won't have anyone wheezing."
+],
+"woman": [
+"Stop and enjoy the view up there. It's good for you.",
+"Puffing on the slopes? We rest. No shame in it.",
+"All that wool wandering about the hills! I could knit for years.",
+"Hills give you an appetite. I've cut the bread thick.",
+"From a hilltop I can count all of you at once."
+]
+},
+"leave/land/jungle": {
+"man": [
+"Boil the water, even if it looks clean. Jungles are sneaky.",
+"Bright little creatures bite. Hands to yourselves in that jungle!",
+"Strange jungle noises all night, and me awake for each one.",
+"Change your socks at each stop. Jungle feet go rotten.",
+"I want nets round your beds in that jungle."
+],
+"woman": [
+"Don't scratch the jungle bites! I'll see if you do.",
+"Jungle fruit gets peeled. I don't care how hungry you are.",
+"Creepers grab ankles. Lift your feet, loves.",
+"Jungle damp spoils bread in a day. Eat it up.",
+"If something screeches in the leaves, come and wake me."
+]
+},
+"leave/land/marsh": {
+"man": [
+"Feet up by the fire tonight! Marsh water wrinkles toes.",
+"Lost a boot in the mud? Say so, don't hop.",
+"Rub some onion on your wrists. Midges can't stand it.",
+"Test the mud with a stick, my dears, then step.",
+"Frogs singing all night. I might actually enjoy that."
+],
+"woman": [
+"Nobody brings a frog into my tent!",
+"That black water's not for washing faces. Wait for mine.",
+"Marsh air gets on the chest. I'm listening for coughs.",
+"All that mud! Boots come off at the gate tonight.",
+"Sinking? Lie back, stay calm and shout for me."
+]
+},
+"leave/land/mountains": {
+"man": [
+"Rope yourselves together up there. I'm checking all the knots.",
+"No leaning over the edge to spit!",
+"Thin air gives you headaches. Own up, don't suffer quietly.",
+"Beans take forever to cook on a mountain. Be patient.",
+"My knees dread the way down that mountain. Do yours?"
+],
+"woman": [
+"Scared of the drop? Look at my back, not down.",
+"Take the wall side, loves. I'll go by the edge.",
+"Who's brought a woolly vest? It's cold up on the peaks.",
+"Slow and steady up that mountain path. Nobody's timing you.",
+"I dreamt you all fell off that mountain. Humour me."
+]
+},
+"leave/land/plains": {
+"man": [
+"Flat as a baking tray. Where will you all shelter?",
+"Long way, flat ground. Swing your arms, it helps.",
+"Nice open plains! I won't lose sight of anybody.",
+"Grass seeds get in your socks. Pick them out at noon.",
+"Who's getting a blister? It's miles and miles of grass."
+],
+"woman": [
+"Wind like that gives you earache. Hoods up on the plains!",
+"No bushes on the plains. I'll hold up a blanket for you.",
+"Chins up on the plains. You all stare at your feet.",
+"Shall we play a word game? It's miles of flat grass.",
+"All that sky makes me feel small. Somebody chat to me."
+]
+},
+"leave/land/riverlands": {
+"man": [
+"Can all of you swim? Why have I never asked?",
+"One at a time over the bridges, and no jumping.",
+"Fresh flour from the mills! I'm baking when we're back.",
+"Trousers rolled up at the fords. I'm not drying the lot.",
+"Trout for tea, if anyone can sit still on a riverbank."
+],
+"woman": [
+"Wave to the millers. It costs nothing to be nice.",
+"Hold on to me at the fords. I won't let go.",
+"With all the streams there, nobody has an excuse for dirty ears.",
+"Go round the fields, not across. Some farmer's sown them.",
+"Wet feet from the fords? Dry socks, right away."
+]
+},
+"leave/land/savanna": {
+"man": [
+"Stand tall if a lion looks at you. No running!",
+"Campfires and dry grass! I'm watching the sparks myself.",
+"Never go near a herd's calves. I'd trample you too.",
+"Hats on! There's hardly a tree to shade you.",
+"I'm sitting up tonight. Lions hunt while you snore."
+],
+"woman": [
+"A lioness feeds her whole family. I'd like to meet her.",
+"All that dry grass brings on sneezes. Who needs a handkerchief?",
+"Leave no scraps lying about. Lions can smell a sausage.",
+"Herds put their young in the middle. I'll do the same.",
+"Too hot for porridge? Nonsense. Lions don't skip breakfast."
+]
+},
+"leave/land/taiga": {
+"man": [
+"It's so quiet under the pines. I'll notice any sniffles.",
+"Pine needle tea for everybody! It's good for your gums.",
+"Pine sap doesn't wash out. Don't lean on the trees!",
+"If the wolves howl, nobody has to pretend they're brave.",
+"It's dark under all the pines. Did anyone pack a lantern?"
+],
+"woman": [
+"Pines all look alike. We're tying ribbons on the branches.",
+"Wolves stay away from a good fire. So gather wood.",
+"Hang the food bag high! Wolves like bacon too.",
+"Pine branches drop snow down your collar. Do it up!",
+"There might be berries under the pines. Fill your hats."
+]
+},
+"leave/land/tundra": {
+"man": [
+"Wiggle your toes all the way across that tundra!",
+"I'll warm stones for your beds. That ground's frozen solid.",
+"Butter on everything out there. Tundra cold eats you thin.",
+"It's freezing out there. Nobody licks their blade for a dare.",
+"Not one bush in all that snow! How do I heat soup?"
+],
+"woman": [
+"Bunk up together on that tundra. Nobody freezes out of shyness.",
+"No sitting on frozen ground. It goes to your kidneys.",
+"If you stop shivering out in that snow, shout for me.",
+"Mittens on strings! I'm not hunting for them in snow.",
+"Hot broth whenever we stop. Nobody argues with me on the tundra."
+]
+},
+"leave/land/volcanic": {
+"man": [
+"Nobody sits down there! The ground would scorch your bottoms.",
+"Ash gets into your lungs. Breathe into your sleeves.",
+"No toasting anything over lava. I know you lot.",
+"Check your boot soles at each stop. Hot rock melts them.",
+"Lava! And I worry when you lot go near a stove."
+],
+"woman": [
+"I've no bandage for lava. Stay well back, my dears.",
+"Ash in the soup, ash in your ears. I'm dreading it.",
+"If the volcano smoke stings your eyes, use my wet cloth.",
+"Warm ground at last! It might do your stiff backs good.",
+"Black rock cuts like knives. No going barefoot, hot or not."
+]
+},
+"leave/land/wasteland": {
+"man": [
+"Nothing grows out there, so I've packed all the vegetables.",
+"Old battlefields... Somebody waited up for all the fallen, once.",
+"Leave the rusty old swords lying. One cut turns bad.",
+"No camping under broken walls. I want nothing falling on you.",
+"All that grey ground gets you down. I'm telling stories tonight."
+],
+"woman": [
+"I'd like to plant something in that dead ground. Even a turnip.",
+"Lower your voices on old battlefields. Show some manners.",
+"Don't any of you dare end up on a battlefield like that.",
+"It's a miserable dead place. Take my arm if you want.",
+"Not a blade of grass! However did anyone raise a family there?"
+]
+},
+"leave/land/waterside": {
+"man": [
+"Guard your sandwiches! Gulls have no manners.",
+"No paddling past your knees. Waves pull.",
+"Salt air! Deep breaths, it'll clear your noses.",
+"If we go in a boat, sit down and stay sitting.",
+"Wet sand rubs toes raw. Dry between them, all of you."
+],
+"woman": [
+"Bring me a nice seashell if you find one. I save them.",
+"You can burn in a sea breeze. Cover your noses.",
+"I'm cooking mussels if the shore has any. You'll try one.",
+"I always wave the boats off. Somebody should.",
+"Out of the waves when your lips go blue. No arguing."
+]
+},
+"building/alchemy-lab": {
+"man": [
+"Windows open, sleeves buttoned. Nobody breathes in my bubbling pots.",
+"I'd sooner make soap than bombs, if you're asking."
+],
+"woman": [
+"Nobody's eating lunch in a room full of acid.",
+"Elixirs go on the high shelf, away from nosy fingers."
+]
+},
+"building/apothecary": {
+"man": [
+"My first batch of cough syrup is yours. No faces.",
+"Good. I'd like a pot of salve ready for each of you."
+],
+"woman": [
+"I'll be mixing a tea for nerves. You're having some.",
+"At last, I can see that medicine gets taken on time."
+]
+},
+"building/armory": {
+"man": [
+"Fine swords get oiled at bedtime, without fail.",
+"Fingerprints on my best armour? I'll find out whose."
+],
+"woman": [
+"Lovely arms. I'd be happier if they stayed on the wall.",
+"Wash your hands if you want to touch anything in my armoury."
+]
+},
+"building/atelier": {
+"man": [
+"I'd like to paint all of you together. Sit nicely.",
+"I get to make pots? I'm starting with big soup bowls."
+],
+"woman": [
+"A warm rug for each bedside. That's my plan.",
+"Clay stays in the atelier, not under your nails at dinner."
+]
+},
+"building/bathhouse": {
+"man": [
+"Hot water, clean towels, and nobody skips their feet.",
+"You're having a bath too. Leaders get grubby like anyone."
+],
+"woman": [
+"Soap behind the knees! I'll be asking.",
+"I'm warming the towels. You all deserve one nice thing."
+]
+},
+"building/brewery": {
+"man": [
+"There'll be juice as well, and I'm pouring you that.",
+"No sampling from my barrels on an empty stomach."
+],
+"woman": [
+"I'll brew the beer weak. You've all got work in the morning.",
+"A little mead does a cold good. Only a little."
+]
+},
+"building/broker-s-hall": {
+"man": [
+"I can be stern. I don't want captives terrified of me.",
+"They'll learn to obey, but they're getting fed first."
+],
+"woman": [
+"Teaching by fear? I only ever scold out of love.",
+"Captives learn obedience from me, and how to make a bed."
+]
+},
+"building/captive-market": {
+"man": [
+"Selling captives? I'll be lying awake over this one.",
+"No captive leaves my market hungry. That's my condition."
+],
+"woman": [
+"Someone's waiting up for each captive I sell. I hate that.",
+"I want blankets for the captives, or find another trader."
+]
+},
+"building/colosseum": {
+"man": [
+"Fight for a crowd? Fine, but I don't want you copying me.",
+"Look away if I'm bleeding in the arena. Promise me."
+],
+"woman": [
+"Bring a cushion when you watch me fight. Benches are cold.",
+"I'll shake hands with each gladiator. The crowd can learn manners."
+]
+},
+"building/common-room": {
+"man": [
+"Music till bedtime, and I decide when bedtime is.",
+"I'll play something cheerful. You need to laugh more."
+],
+"woman": [
+"I know some lovely slow songs for tired folk.",
+"Pipes by the window! I'm not singing in all that smoke."
+]
+},
+"building/dormitory": {
+"man": [
+"Beds made by breakfast, yours as well.",
+"I'll be turning the mattresses. Think of your poor backs."
+],
+"woman": [
+"Who's hiding crusts under their pillow? I'll find out.",
+"Clean sheets for my whole family. You couldn't please me more."
+]
+},
+"building/embassy": {
+"man": [
+"An envoy should bring cake. Great lands are just neighbours.",
+"If a great lord's rude about you, I'm coming straight home."
+],
+"woman": [
+"I'll tell the great lands how nicely my family behaves.",
+"Who'll wait up for you all while I'm abroad as envoy?"
+]
+},
+"building/farm": {
+"man": [
+"Cabbages, carrots, beans. You're eating all three.",
+"I want peas in rows, and you lot shelling them."
+],
+"woman": [
+"Vegetables I've grown myself! Nobody leaves them on the plate.",
+"I'm growing flowers by the carrots. You all need cheering up."
+]
+},
+"building/garden": {
+"man": [
+"Visitors may look, but they stay off my flower beds.",
+"I'd like a bench among the roses, so you'll sit down sometimes."
+],
+"woman": [
+"Roses need feeding and fussing. We'll understand each other.",
+"Come and smell the flowers when it's all too much."
+]
+},
+"building/guild-hall": {
+"man": [
+"In my hall, everybody gets a seat beside someone friendly.",
+"Coughing at the back of the hall? I'll notice."
+],
+"woman": [
+"The whole family in one hall! I'll count you all in.",
+"Boots wiped at the hall door, leaders included."
+]
+},
+"building/hunter-s-lodge": {
+"man": [
+"I'll bring you back a nice fat trout. You need it.",
+"I'll hunt what we can eat, and not one rabbit more."
+],
+"woman": [
+"Rabbit or venison? You're getting stew either way.",
+"If I'm out hunting late, don't you wait up."
+]
+},
+"building/infirmary": {
+"man": [
+"In my infirmary, you lie down and stay down.",
+"Show the wounded a cheerful face, or wait outside."
+],
+"woman": [
+"Visitors may hold the patient's hand. They may not bring beer.",
+"Nobody leaves my ward with a fever. Not even you."
+]
+},
+"building/inn": {
+"man": [
+"Newcomers at the inn? I'm asking when they last ate.",
+"I'll sign us some good folk. There's always room at table."
+],
+"woman": [
+"Nobody signs till I know who's going to miss them.",
+"I'll look for the lonely ones. They need signing most."
+]
+},
+"building/kitchen": {
+"man": [
+"At last! Nobody in this fort goes hungry again.",
+"You're having seconds from my kitchen. That's settled."
+],
+"woman": [
+"I'm baking bread first. A fort should smell of it.",
+"Tell me what you won't eat. I'll hide it in soup."
+]
+},
+"building/laundry": {
+"man": [
+"Bring me that shirt with the hole. I know you've got one.",
+"I'm folding it all. Nobody leaves my clean washing in a heap."
+],
+"woman": [
+"I'm sewing names in all your socks.",
+"Nobody gets damp clothes from me. I'm airing everything."
+]
+},
+"building/library": {
+"man": [
+"Books closed at bedtime. I'll come round and snuff the candles.",
+"Scholars forget lunch. I'll ring a bell in the library."
+],
+"woman": [
+"I'll find you a gentle book to read in bed.",
+"Whisper in my library, and no feet on the chairs."
+]
+},
+"building/mage-tower": {
+"man": [
+"Wands are not toys. That's rule one in my tower.",
+"Mages get so pale indoors. I'm sending them out for air."
+],
+"woman": [
+"If a scroll singes your eyebrows, I don't want excuses.",
+"I'd like to make a runestone that warms beds. May I?"
+]
+},
+"building/mess-hall": {
+"man": [
+"I'm serving, so you're getting greens.",
+"Nobody eats standing up in my mess hall."
+],
+"woman": [
+"If you leave your plate full, I'll ask you why.",
+"Big ladle, big portions. I won't be argued with."
+]
+},
+"building/mine": {
+"man": [
+"Miners need daylight. I'm marching them all up for lunch.",
+"Salt from my own pickaxe! Our soup will finally taste right."
+],
+"woman": [
+"I'll count everyone down the mine, and count them up again.",
+"If I'm late up from the mine, save me a plate."
+]
+},
+"building/museum": {
+"man": [
+"Visitors can admire the old pots without breathing on them.",
+"Did some cook love these old bowls? I'd like to know."
+],
+"woman": [
+"A soft brush and no rushing. I'll spoil those old finds.",
+"Hands behind your back in my museum. That goes for you."
+]
+},
+"building/pasture": {
+"man": [
+"Lambs will want me up at night. I'm used to that.",
+"All that wool! You'll have new jumpers by winter."
+],
+"woman": [
+"Milk, and plenty of it. I worry about your bones.",
+"Don't let me name the lambs. I'd never serve mutton again."
+]
+},
+"building/pillory-hall": {
+"man": [
+"They'll get water in that pillory, whatever they've done.",
+"An hour in the pillory, then soup. That's my rule."
+],
+"woman": [
+"Nobody goes in my pillory till I've asked them why.",
+"A pillory ruins the back. I'm letting them out early."
+]
+},
+"building/port": {
+"man": [
+"That sea cave's damp. I'll be building in two vests.",
+"I'll build our ships with high rails. I know you lot."
+],
+"woman": [
+"I want proper bunks in our ships, and a good galley.",
+"No ship leaves my port without lemons aboard."
+]
+},
+"building/salon": {
+"man": [
+"Nobles get lonely too. I'll see they have a nice evening.",
+"Wine for the nobles, fine. I'm putting water out as well."
+],
+"woman": [
+"Less perfume, more biscuits. That's how you treat noble guests.",
+"I'll teach nobles to lose at cards without sulking."
+]
+},
+"building/scriptorium": {
+"man": [
+"I'm copying out my recipes first. You'd only lose them.",
+"Roll up your cuffs near my ink. It never washes out."
+],
+"woman": [
+"Scribes need good light and a cushion. I'll see to both.",
+"I'm writing down all your birthdays. In the good ink."
+]
+},
+"building/shrine": {
+"man": [
+"You can cry in my shrine. I'll bring a handkerchief.",
+"I'll say a prayer at the shrine whenever you're out late."
+],
+"woman": [
+"When did you last say a prayer? Come by tonight.",
+"I was praying for you lot anyway. Now there's incense."
+]
+},
+"building/smithy": {
+"man": [
+"I'll forge you a good helmet, and you'll wear it.",
+"No running near my forge. I won't say it again."
+],
+"woman": [
+"I'm hammering out a decent soup pan first, then your swords.",
+"Armour I've made for you myself? I might actually sleep."
+]
+},
+"building/tailor": {
+"man": [
+"Thick soles on all the boots I make. I insist.",
+"I'm sewing double knees in your trousers. You're rough on them."
+],
+"woman": [
+"Warm linings in everything I sew. Never mind what's fashionable.",
+"A good linen nightshirt for everyone. That's where I'm starting."
+]
+},
+"building/tavern": {
+"man": [
+"Nobody drinks alone at my bar. I'll pull up a stool.",
+"Who's walking you home? I ask everybody at my bar."
+],
+"woman": [
+"Tell me your troubles at my bar. Then drink some water.",
+"Singing's allowed in my tavern. Crying, too. Fighting isn't."
+]
+},
+"building/torture-chamber": {
+"man": [
+"A room just for frightening thralls? It makes me feel ill.",
+"I'll keep that dark room locked. Being afraid of it is plenty."
+],
+"woman": [
+"If that dark room's only for scaring them, I can bear it.",
+"I'll scare thralls if I must. I won't touch them."
+]
+},
+"building/tournament-grounds": {
+"man": [
+"The crowd stays well back while I shoot. All of them.",
+"If I win a shooting prize, it's paying for a feast."
+],
+"woman": [
+"I'll be nervous with the whole crowd watching. Wave to me.",
+"If I miss the target, no booing. I'll know your voices."
+]
+},
+"building/watchtower": {
+"man": [
+"If a thrall looks thirsty, I'll be shouting down for water.",
+"It's draughty up a watchtower. Dress warmly if you visit me."
+],
+"woman": [
+"Watch them work all day? I'd sooner climb down and help.",
+"I'll watch your thralls, and the road, till everyone's back."
+]
+},
+"building/work-yard": {
+"man": [
+"Bricks get lifted in pairs. I won't have ruined backs.",
+"I want enough firewood to warm all your rooms."
+],
+"woman": [
+"I'll be hauling the water in, so you can drink more.",
+"Clay and sand all day? I'm scrubbing up well for dinner."
+]
+},
+"building/workshop": {
+"man": [
+"I'm building a longer table. We're a growing family.",
+"No splinters in any chair I make. Sit without worrying."
+],
+"woman": [
+"Give me some planks. I'm putting rails on all your beds.",
+"I'll make you a chair that holds your back up."
+]
+},
+"building/zoo": {
+"man": [
+"Strange beasts need a bedtime too. I'll be strict.",
+"Visitors who poke my beasts get sent out."
+],
+"woman": [
+"What does a beast like that eat? I need a list.",
+"Ugly or not, my beasts are getting brushed and cuddled."
 ]
 }
 },

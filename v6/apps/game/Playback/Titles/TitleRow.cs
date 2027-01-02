@@ -88,11 +88,11 @@ internal sealed record Calm(float Wide, float Top, float Low);
 internal readonly record struct WordsOnPlate(int Says, int Under)
 {
     /// <summary>Measured: a capital stands so high, and what hangs under the line so low, in shares of the letters' size.</summary>
-    public const float Capital = .74f, Hangs = .22f;
+    public const float Capital = Kit.Type.SignCapital, Hangs = .18f;
     /// <summary>A sign, the way from it to its words, and the way to the next one, in shares of the small letters.</summary>
     public const float Sign = 1.36f, ToWords = 1.7f;
-    private const float LineUnder = 1.42f, Fills = .98f;
-    private const int Most = 64, MostOverMore = 56, Least = 24, MostUnder = 25, GoodUnder = 19, LeastUnder = 15;
+    private const float LineUnder = 1.42f, Fills = .8f;
+    private const int Most = 78, MostOverMore = 68, Least = 29, MostUnder = 25, GoodUnder = 19, LeastUnder = 15;
 
     /// <param name="saysWide">How wide the title is at a size.</param>
     /// <param name="underWide">How wide what stands under it is at a size. None: nothing does.</param>
@@ -102,7 +102,7 @@ internal readonly record struct WordsOnPlate(int Says, int Under)
         while (says > Least && (saysWide(says) > room.X || says * Fills + under * LineUnder > room.Y))
         {
             says--;
-            if (underWide is not null) under = Math.Clamp(says / 2, GoodUnder, MostUnder);
+            if (underWide is not null) under = Math.Clamp(says * 2 / 5, GoodUnder, MostUnder);
         }
         while (under > LeastUnder && underWide!(under) > room.X) under--;
         return new(says, under);

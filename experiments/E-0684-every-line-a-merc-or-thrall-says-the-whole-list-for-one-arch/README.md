@@ -19,8 +19,8 @@ The designer's settled counts, about 607,000 lines for 377 voices and genders, a
 | 1 | clicks to 10, 22 quest moments to 10 | click, quest1, quest2 | `g1` | **in `final/` (1 January):** 68,991 lines, $165 |
 | 2 | at a curio by skill: likely, risky, worked, failed, five each | check1 to check4 | `g2` | **in `final/` (2 January):** 158,340 lines, $343 |
 | 3 | a fight starts, each of 36 enemies, to 10 | foes1 to foes3 | `g3` | **in `final/` (2 January):** 95,004 lines, $156 |
-| 4 | quest mods 3, general shouts to 20, five a kind of land, buildings 2, 12 week moments to 10 | mods1, mods2, land, building, week10 | `g4` | written and read, $451; goes into `final/` after group 3 |
-| 5 | one shout for each of the 360 locations | at1 to at4 | `g5`, unit airaider-lines-all, log `raw/g5.log` | running; stops at the dollars in `raw/g5/dollars` ($1,550 for everything: the designer, 2 January) |
+| 4 | quest mods 3, general shouts to 20, five a kind of land, buildings 2, 12 week moments to 10 | mods1, mods2, land, building, week10 | `g4` | **in `final/` (2 January):** 148,548 lines, $451; the general shouts (`g4s`) follow |
+| 5 | one shout for each of the 360 locations | at1 to at4 | `g5`, unit airaider-lines-all, log `raw/g5.log` | running; no dollar stop (D-1103 point 4494) |
 | 6 | one line for each single boss | not made | | **no** (the designer, 2 January 2027, D-1103 point 4423) |
 
 - **To quiet the PC for a while:** `./quiet.sh stop`, later `./quiet.sh start`; no paid line is lost.
@@ -61,6 +61,18 @@ The designer's settled counts, about 607,000 lines for 377 voices and genders, a
 - $156 by the CLI's prices, $0.0015 a line, two and a half hours at 8 lanes.
 
 **What folder 1 does:** nothing but run the converter (`lines.py`) again: the 36 moments `foes/<enemy>` keep their keys and have ten lines, each with its expression.
+
+### Group 4, 2 January 2027: 148,548 lines, no older line changed
+
+- Three for each of the 54 quest mods (7 conditions, 21 foe mods, 17 odd skills, 9 peoples), five for each of the 14 kinds of land, two for each of the 40 buildings with jobs (six of them mercs only), seven more for each of 12 week moments, so ten.
+- Opus low failed 1.7% of 155,154 (1.0% a thought the voice had already, 0.2% another moment, 0.1% the voice); all were written again. Planted nonsense seen: 1,396 of 1,396; another voice's line 790 of 1,223. Claude read 70 by chance and changed none; of the last 23 gaps 22 are lines refused only for a word of the moment itself, one is Claude's own.
+- $451 by the CLI's prices, $0.0030 a line: code refused 41,000 usable lines for the moment's own matter ("poison" at Poisonous, "sword" at the Armory), because one word was allowed to 36 voices of 196. Now 80, and refused lines come back before new ones are written.
+
+**What folder 1 does:**
+1. `names/moments.json`, the row of `out/shout`: its `moment` is now `out/The shout as they leave | Anybody of the squad`. The converter stops until this is changed.
+2. `lines.py`: a title that begins with `leave/` or `building/` is its own key, as with `check/` (group 2): `leave/mod/<condition or foe mod>`, `leave/odd/<skill or people>`, `leave/land/<kind of land>`, `building/<building>`. `building/` has the clip `given-a-job` and no expressions, `leave/` has expressions. The 12 week moments keep their keys.
+3. `Leaving.cs` `Shouts`: add `leave/mod/` for each of `quest.Conditions` and `quest.Mods`, `leave/odd/` for `quest.Odd`, and `leave/land/` for the kind of land of `quest.Place`. The foe mod `weakened` has no lines.
+4. `OpenGame.cs` `SaysToWork`: the two of the building go into the same draw as those of the job's skill (D-1103 point 4339: "this is mixed with the skill one"); it needs the building beside the skill. The six with mercs only: broker-s-hall, captive-market, inn, pillory-hall, torture-chamber, watchtower.
 
 ## Question
 

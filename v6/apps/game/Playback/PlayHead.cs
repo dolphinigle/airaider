@@ -74,7 +74,7 @@ internal sealed partial class PlayHead : Control
     {
         // So that the writing is read on any sky.
         DrawTextureRect(Shade, new(0, 0, Size.X, 210), false);
-        Write(_title, Weight.Heavy, TextSize.Title, TitleDown, Colours.OnDark, HorizontalAlignment.Center);
+        Write(_title, Weight.Heavy, TextSize.Title, TitleDown, Colours.OnDark, HorizontalAlignment.Center, isSign: true);
         if (_title != _place) Write(_place, Weight.Bold, TextSize.Strong, PlaceDown, Colours.Gilt, HorizontalAlignment.Center);
         // Under the signs, or in their place: at home the cards of what was learned begin right below.
         if (_piece is { Title: not "" } piece) Write($"♪ {piece.Title}  {piece.Artist}", Weight.Bold, TextSize.Small, _signs.Visible ? PieceDown : PieceAlone, Colours.OnDark, HorizontalAlignment.Left);
@@ -82,9 +82,9 @@ internal sealed partial class PlayHead : Control
 
     private static readonly GradientTexture2D Shade = new() { Width = 8, Height = 128, FillFrom = Vector2.Zero, FillTo = new(0, 1), Gradient = new() { Colors = [new(.05f, .03f, .08f, .62f), new(.05f, .03f, .08f, 0)], Offsets = [0, 1] } };
 
-    private void Write(string text, Weight weight, TextSize size, float down, Color ink, HorizontalAlignment align)
+    private void Write(string text, Weight weight, TextSize size, float down, Color ink, HorizontalAlignment align, bool isSign = false)
     {
-        Font font = Type.Of(weight);
+        Font font = isSign ? Type.Sign(weight) : Type.Of(weight);
         // Between the signs and the buttons; a long name of a quest gets smaller.
         float room = align == HorizontalAlignment.Center ? Size.X - 2 * 670 : Size.X / 3, left = align == HorizontalAlignment.Center ? 670 : Edge;
         int tall = (int)size;

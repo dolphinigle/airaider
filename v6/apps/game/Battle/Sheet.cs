@@ -22,7 +22,8 @@ internal sealed record Sheet(Sheet.Blow? Attack, Dictionary<string, float[]>? Sh
             return element.Name == "frost" ? this with { Flies = flies with { What = "shards" } } : OnlyFromAWeapon.Contains(flies.What) ? this with { Flies = flies with { What = "ball" } } : this;
         }
     }
-    internal sealed record Flies(string What, int? Count, string? Path, string? Colour);
+    /// <param name="Together">Several leave at the same moment, side by side; otherwise one after the other.</param>
+    internal sealed record Flies(string What, int? Count, string? Path, string? Colour, bool Together = false);
     internal sealed record Drawn(float[] Size, float Low, Dictionary<string, float[]> Points, Thing[]? Items, Leaving[]? Leaves, Contact? Contact);
     /// <summary>Where a shot leaves, and which one.</summary>
     internal sealed record Leaving(float[] At, string What);

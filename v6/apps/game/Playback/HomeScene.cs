@@ -23,9 +23,8 @@ internal sealed partial class HomeScene : GateScene
     {
         HomeView home = tools.Show.Home;
         Front.AddChild(new Shelf());
-        _goesOn = new(tools.Kit, Line.Of("playback/on"), over, Deed.Main, ButtonSize.Large) { Visible = false };
-        _goesOn.Size = _goesOn.CustomMinimumSize;
-        _goesOn.Position = HomeLayout.Button(_goesOn.Size).Position;
+        _goesOn = Onward.Of(tools.Kit, Line.Of("playback/on"), over);
+        (_goesOn.Visible, _goesOn.Position) = (false, HomeLayout.Button.Position);
         At = Fades / 3;
         Time.At(At, () => tools.Heard?.At("squad-home"));
         WalkIn();
@@ -95,10 +94,10 @@ internal sealed partial class HomeScene : GateScene
         LootView[] all = [.. home.Gold > Amount.Zero ? [new LootView(LootKind.Gold, "gold", Line.Of("playback/gold"), home.Gold, null, null)] : Array.Empty<LootView>(), .. home.Loot];
         if (all.Length == 0) return At;
         double begins = At + LootAfter;
-        _prizes = HomeLayout.PrizeSize(all.Length, _goesOn.Size.X);
+        _prizes = HomeLayout.PrizeSize(all.Length);
         foreach ((int number, LootView loot) in all.Index())
         {
-            LootCard card = new(Tools.Kit, loot, _prizes) { Position = HomeLayout.Prize(number, all.Length, _prizes, _goesOn.Size.X).Position, In = 0 };
+            LootCard card = new(Tools.Kit, loot, _prizes) { Position = HomeLayout.Prize(number, all.Length, _prizes).Position, In = 0 };
             Front.AddChild(card);
             Time.Over(begins + number * EachCard, CardTakes, share => card.In = share);
         }

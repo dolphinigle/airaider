@@ -1,6 +1,5 @@
 using Godot;
 using Misfits.Game.Effects;
-using Misfits.Game.Pictures;
 
 namespace Misfits.Game.Battle;
 
@@ -10,27 +9,26 @@ namespace Misfits.Game.Battle;
 /// </summary>
 internal sealed partial class Flyer : Node2D
 {
-    private const float Spins = 14;
+    private const float Spins = 14, ComesIn = .25f;
     private readonly EffectPlayer _effects = new();
     private readonly Sheet.Flies _what;
     private readonly float _centimetre;
-    private readonly (Picture Picture, Missiles.Thing Thing)? _drawn;
     private readonly Sprite2D _thing = new() { TextureFilter = TextureFilterEnum.LinearWithMipmaps };
 
     /// <param name="sheds">What comes off it, or null.</param>
     public Flyer(Sheet.Flies what, Element element, string? sheds, float centimetre, Missiles missiles)
     {
-        (_what, _centimetre, _drawn) = (what, centimetre, missiles.Of(what));
+        (_what, _centimetre, Drawn) = (what, centimetre, missiles.Of(what));
         Color own = what.Colour is { } colour ? new(colour) : element.Full;
         AddChild(_effects);
         AddChild(_thing);
-        if (_drawn is { Thing.IsPale: true }) _thing.Modulate = own.Lerp(Colors.White, .25f);
-        Play(_drawn is null ? MagicOf(what.What) : _drawn.Value.Thing.IsPale ? "fly/ghost" : "fly/thing", _drawn is null ? own : element.Pale);
+        if (Drawn is { Thing.IsPale: true }) Colour = own.Lerp(Colors.White, .25f);
+        Play(Drawn is null ? MagicOf(what.What) : Drawn.Thing.IsPale ? "fly/ghost" : "fly/thing", Drawn is null ? own : element.Pale);
         foreach (string kind in new[] { element.Glows, sheds }.OfType<string>().Distinct()) Play(kind, null);
 
         void Play(string kind, Color? dyed)
         {
-            float wide = (_drawn is null ? 20 : 12) * centimetre;
+            float wide = (Drawn is null ? 20 : 12) * centimetre;
             _effects.Play(new(kind, new(-wide / 2, -wide / 2, wide, wide), centimetre) { Colour = dyed, IsLongThere = true, IsBlow = true });
         }
     }
@@ -44,9 +42,14 @@ internal sealed partial class Flyer : Node2D
     /// <summary>How long it takes for the whole stage, in seconds.</summary>
     public static float Slow(Sheet.Flies what) => what.What switch { "bolt" or "bullet" or "lightning" or "beam" => .16f, "arrow" or "spear" or "shards" => .26f, _ => .46f };
 
+    /// <summary>None: it is magic.</summary>
+    public Missiles.Shown? Drawn { get; }
+    /// <summary>White: as it is drawn.</summary>
+    public Color Colour { get; } = Colors.White;
+
     public double Speed { set => _effects.Speed = value; }
 
-    /// <param name="share">0: where it leaves, 1: where it strikes.</param>
+    /// <param name="share">0: where it leaves, 1: where it strikes, and on from there if it goes through.</param>
     public void Fly(Vector2 from, Vector2 to, float share)
     {
         float high = _what.Path == "arc" ? 130 * _centimetre : 0;
@@ -54,7 +57,9 @@ internal sealed partial class Flyer : Node2D
         (Position, Rotation) = (At(share), (At(share + .02f) - At(share - .02f)).Angle());
         // Whoever shoots to the left shoots no arrow upside down.
         Scale = new(1, to.X < from.X ? -1 : 1);
-        if (_drawn is not var (picture, thing) || picture.Texture is not { } open) return;
+        if (Drawn is not { Flying.Texture: { } open, Thing: var thing }) return;
+        // A spirit takes shape on its way.
+        _thing.Modulate = Colour with { A = thing.IsPale ? Math.Clamp(share / ComesIn, 0, 1) : 1 };
         (_thing.Texture, _thing.Scale, _thing.Rotation) = (open, Vector2.One * thing.Long * _centimetre / open.GetWidth(), thing.Tumbles ? share * Spins : 0);
     }
 

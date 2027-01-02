@@ -289,7 +289,7 @@
 "I'll pray for you the whole way. Walk on."
 ]
 },
-"out/The leader's shout | The front one, as they march": {
+"out/The shout as they leave | Anybody of the squad": {
 "man": [
 "March! God's already up the road!",
 "On your feet, sinners! God doesn't dawdle!",
@@ -3057,12 +3057,26 @@
 "man": [
 "God made me stronger. Now find me a doubter!",
 "I'm stronger! Quick, what does god want done?",
-"I've grown stronger. Sin had better run."
+"I've grown stronger. Sin had better run.",
+"Repent! I've got the strength to insist now!",
+"The devil wrestled me all week and lost.",
+"Is it vanity to flex for god?",
+"I could carry a doubter to the altar now!",
+"Psalms did this! Psalms and early rising!",
+"Keep up with me now, you lazy unbelievers!",
+"Send me wherever the wicked are worst!"
 ],
 "woman": [
 "Is this new strength mine? No. God's only lending it.",
 "I feel god in my very bones.",
-"I asked god for strength. He sent too much! Praise him!"
+"I asked god for strength. He sent too much! Praise him!",
+"They told me to preach more gently. Not now!",
+"So this is how the prophets felt! Stand back!",
+"Look at me and say faith does nothing!",
+"I'm stronger, and already I'm tempted to boast.",
+"I was a feeble novice. God saw something in me.",
+"Now I could hold up a temple roof!",
+"Amen to these arms!"
 ]
 },
 "week/I could, but my heart isn't in it | Morale too low to level": {
@@ -3093,12 +3107,26 @@
 "man": [
 "I've improved! God must have plans for it.",
 "See how well that went? Now do you believe?",
-"My hand didn't shake. Somebody was guiding it."
+"My hand didn't shake. Somebody was guiding it.",
+"I did it badly for years. It kept me humble.",
+"Don't clap for me! Clap upwards!",
+"The devil says I'm good at this now. Quiet, you!",
+"My old priest said I had no gift. Look!",
+"Practice is worship! I've told you all so!",
+"Will they have any use for this skill in heaven?",
+"I wanted to swear at it. I sang instead."
 ],
 "woman": [
 "Should I be proud of this skill? Pride's a sin.",
 "I begged god for this skill. He heard me!",
-"It goes better when I talk to god aloud."
+"It goes better when I talk to god aloud.",
+"Not one mistake! I had to sit down and weep.",
+"Watch closely, unbeliever! I'll do it again!",
+"Clumsiness was my burden. It's getting lighter!",
+"Even the saints must have fumbled to begin with.",
+"Who needs this gift of mine? Send them to me!",
+"I gave up sleep to learn this. Gladly.",
+"One day I'll do it well enough for heaven."
 ]
 },
 "week/My training is done": {
@@ -3117,12 +3145,26 @@
 "man": [
 "My teacher never mentioned god. I did.",
 "So many lessons! I said a psalm before each one.",
-"Lessons all week. Does god mind that I struggled?"
+"Lessons all week. Does god mind that I struggled?",
+"Me, a pupil! I'm used to the pulpit!",
+"I corrected my teacher's soul. They corrected everything else.",
+"So much to learn, and judgement so near!",
+"My teacher yawned at my psalm! Yawned!",
+"Am I a good pupil? Heaven won't say.",
+"A few more lessons and I'll have converted that teacher!",
+"Learning is holy! My head still aches!"
 ],
 "woman": [
 "I'm learning, god! Be patient with me.",
 "I learn my lessons like scripture. Very loudly.",
-"I prayed to learn faster. God says practise."
+"I prayed to learn faster. God says practise.",
+"I kept quiet for whole lessons. It was agony!",
+"Why all these lessons? Revelation takes a moment!",
+"Bless all teachers! Mine needed heaven's patience.",
+"I got it wrong nine times. I did penance nine times.",
+"I thought I knew everything. Forgive me, teacher!",
+"Practising on a holy day! Is that allowed?",
+"I'll teach it to the rest of you! Sit down!"
 ]
 },
 "week/I taught somebody": {
@@ -3141,60 +3183,130 @@
 "man": [
 "My back aches for god. I'm glad of it.",
 "Did god like my work? Did you?",
-"A week's work, and a hymn for each hour of it."
+"A week's work, and a hymn for each hour of it.",
+"I worked while others gossiped. I heard you, gossips!",
+"Sloth never got near me all week!",
+"My wages go in the poor box. Most of them.",
+"I whistled a tavern tune at work. Shame on me!",
+"Tell me the work mattered. Heaven's slow to answer.",
+"That's honest sweat, sinners! Be inspired!",
+"I said grace over my tools each morning."
 ],
 "woman": [
 "That week's labour was for god. The blisters too.",
 "I'm worn out. It's a holy sort of tired.",
-"All week I laboured, and nobody joined my psalms."
+"All week I laboured, and nobody joined my psalms.",
+"I missed morning hymns for work. I feel wretched.",
+"My poor hands! Martyrs had hands like these.",
+"Did you work as hard as me? Confess!",
+"I offered up each day to a different saint.",
+"Tonight I'll sit with scripture and my sore feet.",
+"Bless this week, god, and let it be over!",
+"I grumbled at my work on the third day. I'm sorry."
 ]
 },
 "week/A week without a job": {
 "man": [
 "A week idle! The devil loves a man like that.",
 "No work? Send me a doubter, at least.",
-"Nothing to do all week but count my sins."
+"Nothing to do all week but count my sins.",
+"I polished my sermons all week. Who wants one?",
+"I fell asleep at noon. At noon! Like a heathen!",
+"Have you lost faith in me? You gave me nothing!",
+"Sloth is sweet. That's what frightens me.",
+"Prophets waited years in caves. I can't manage a week.",
+"I knocked on doors to save souls. Nobody answered.",
+"Let me sweep something! I'm begging you!"
 ],
 "woman": [
 "God, have I displeased you? A whole week without work!",
 "I prayed all week. Now give me something to do.",
-"Heretics out there, and I sat here all week!"
+"Heretics out there, and I sat here all week!",
+"I watched others toil all week. Envy's a sin too.",
+"I learned a psalm backwards, for want of work.",
+"Is waiting a kind of service? Tell me it is.",
+"I tried daydreaming. It went somewhere sinful.",
+"My voice has rested all week. Now you'll hear it!",
+"Use me! I wasn't saved to sit about!",
+"I listed everybody's faults this week. Shall I read them?"
 ]
 },
 "week/A week in bed": {
 "man": [
 "Let me up! God's work is piling up.",
 "God healed me! Look, I'm standing! Praise him!",
-"I wept in that sickbed. God sat up with me."
+"I wept in that sickbed. God sat up with me.",
+"I thought I heard angels. Was it one of you?",
+"Broth, pillows, sleep! I must do penance for it!",
+"My knees have gone soft from all that lying!",
+"I was afraid in that bed. Don't tell the doubters.",
+"Was it a punishment? I've gone through my sins twice.",
+"I missed seven dawn hymns in that bed! Seven!",
+"I let somebody spoon me broth. My pride's still sore."
 ],
 "woman": [
 "Who looked in on me? I'll mention you to god.",
 "I've preached to that sickroom wall for a week.",
-"I bargained with god in that sickbed. Now I owe him."
+"I bargained with god in that sickbed. Now I owe him.",
+"No sermon from me all week! How did you manage?",
+"Death looked in, and I told it to repent!",
+"I couldn't kneel in that bed. I felt so rude.",
+"Saints lay on stone. I had a mattress. Shameful!",
+"I sang in my sickbed until somebody shut the door.",
+"I got so bored I nearly asked for a romance!",
+"Bed rest is a trap for the soul! Never again!"
 ]
 },
 "week/Came home hurt": {
 "man": [
 "Patch me up. God isn't finished with me.",
 "It hurts. Sing me a hymn, would you?",
-"I'm wounded, and still I say god is good!"
+"I'm wounded, and still I say god is good!",
+"Now I'm wounded like the saints in the paintings!",
+"Whoever struck me, I forgive them. By tomorrow.",
+"Ow! Forgive me, god, for what I'm about to shout!",
+"The wicked hit harder than I remember.",
+"Don't pity me! Pity whoever did this! They're damned!",
+"I sang all the way home. Some of it was groaning.",
+"I hope it scars. I'd like to preach about it."
 ],
 "woman": [
 "I bled, and I didn't curse once!",
 "Was I too proud? Is that why I'm wounded?",
-"Bind it tight. I'll shout psalms."
+"Bind it tight. I'll shout psalms.",
+"Fetch the healer! Then fetch a priest!",
+"They wounded me in the middle of repent!",
+"I offer up this wound for all you unbelievers!",
+"Don't fuss! Martyrs never had bandages!",
+"Sit with me tonight. I'll teach you a psalm.",
+"God, you were watching. Couldn't you have shouted?",
+"I bled on my prayer book. Which page, I wonder?"
 ]
 },
 "week/Healed": {
 "man": [
 "God mended me. The bandages helped.",
 "The pain's gone. I must light a candle.",
-"I'm healed, and I owe god a very long hymn."
+"I'm healed, and I owe god a very long hymn.",
+"Healed! Now, where did I stop my sermon?",
+"Not a twinge! Hallelujah!",
+"I'll miss that pain. It kept me humble.",
+"Wake the doubters! Show them where it was!",
+"I said amen over the last bandage.",
+"God took his time, and I complained. I'm sorry.",
+"The healer won't admit it was heaven. So stubborn!"
 ],
 "woman": [
 "Healed! I can kneel for hours again.",
 "I promised god I'd be kinder if it healed.",
-"Look, it's healed! That's a miracle, you heathen!"
+"Look, it's healed! That's a miracle, you heathen!",
+"Wounds close by themselves. Your souls still need me!",
+"Any scar there is, god signed it.",
+"Don't ask me if it hurts! Ask if I'm grateful!",
+"I doubted god one night. He healed me anyway.",
+"Praise be! I can thump the table in sermons again!",
+"No more excuses! I'm back to saving you lot!",
+"Healed! Who prayed for me? Own up, you secret believers!"
 ]
 },
 "week/Back from working for a client": {
@@ -3237,12 +3349,26 @@
 "man": [
 "I know fasting. This is just hunger, and it hurts.",
 "So hungry... Even my hymns come out weak.",
-"Was this a fast? Nobody told me which saint."
+"Was this a fast? Nobody told me which saint.",
+"My stomach's preaching louder than I am.",
+"Fill the pots, leader! Hungry converts run away!",
+"I dreamt of cake all week. Cake! Me!",
+"I said grace over crumbs. I didn't feel it.",
+"Heaven dropped bread in the desert. Drop some here!",
+"Feed me, or I'll faint before amen!",
+"Starving saints saw visions. I only saw dumplings."
 ],
 "woman": [
 "I've begged at temple doors. I ate better there.",
 "I'm starving, and gluttony is all I think of.",
-"God, please, some soup. Any soup."
+"God, please, some soup. Any soup.",
+"I scolded you for second helpings. I'd take one now.",
+"My belly growls right through the silent psalms!",
+"Who's sharing out the food? They need a sermon!",
+"I nearly ate an altar candle. God forgive me.",
+"Is nobody feeding the faithful any more?",
+"I shouted at heaven over my empty bowl. I've apologised.",
+"Bread! I'd sing nine hymns for bread!"
 ]
 },
 "week/Nothing to drink": {
@@ -3429,24 +3555,52 @@
 "man": [
 "God is warning you, leader. Buy more!",
 "I've begged at doors for god. I'll beg for this.",
-"Share what's left, sinners. God hates a hoarder."
+"Share what's left, sinners. God hates a hoarder.",
+"Who's been greedy with it? Stand up!",
+"Let it run out! Lean times make good believers!",
+"Ration it! A little less, a little holier!",
+"I used more than my share. There, I've confessed.",
+"Monks manage without it. So will we!",
+"I dreamt of empty shelves. Nobody listened to me!",
+"Will heaven send more? I've asked. Ask too!"
 ],
 "woman": [
 "Let the others have mine. God keeps me going.",
 "Lord, make it last till market day.",
-"It's running out. Is god angry with somebody here?"
+"It's running out. Is god angry with somebody here?",
+"You wasted it, sinners, and now you're sorry!",
+"I'd walk barefoot to market to fetch more.",
+"Jars have refilled by miracle. I'll keep checking ours.",
+"We never said thank you when there was plenty.",
+"Who's hidden some? I can smell a guilty conscience!",
+"Must we buy more? Couldn't we just want less?",
+"It's a sign! Shortages come before plagues!"
 ]
 },
 "week/A new building": {
 "man": [
 "God, keep fire and lightning off this roof.",
 "I want scripture carved over the door. May I?",
-"I've preached in barns. This is a palace!"
+"I've preached in barns. This is a palace!",
+"No drinking in there! Let's agree on that now!",
+"Does it face the sunrise? It should, for morning hymns.",
+"Pride built a tower, scripture says. Keep this one humble!",
+"New roof, same old sinners underneath!",
+"Did the builders swear in there? I must cleanse it.",
+"Fine walls! Now let's mend the souls inside!",
+"I wept in the doorway. So much room for god!"
 ],
 "woman": [
 "Wait! Let me bless the doorstep first.",
 "I'm walking round it seven times. For god.",
-"Every wall of it stands because god allows it."
+"Every wall of it stands because god allows it.",
+"Who'll be the first to sin in there? I'm watching!",
+"I hid a psalm under the floorboards. For god!",
+"It's handsome. Is it too handsome? I worry.",
+"It could've been a chapel. I'm trying to be glad.",
+"What did it cost? Did the poor get anything?",
+"I'll spend a night in there, chasing out evil spirits!",
+"Ring a bell! Shout! A new building, praise god!"
 ]
 },
 "week/A building got better": {
@@ -3465,12 +3619,26 @@
 "man": [
 "God, I was so sure I'd ruin it.",
 "Take it, doubter. Faith made that.",
-"Years of sermons, and here's something of mine you can touch!"
+"Years of sermons, and here's something of mine you can touch!",
+"Does it work? Thank heaven! Does it break? Blame me.",
+"I won't put my name on it. Vanity!",
+"I saw it in a vision before I made it!",
+"God made the world in six days. I needed longer.",
+"Careful with it! The devil loves a novelty!",
+"Would somebody bless it? I'm too nervous.",
+"Look at it, you unbelievers, and be ashamed!"
 ],
 "woman": [
 "God made it. He only borrowed my hands.",
 "The first one should go to god. May it?",
-"Check it for faults. God already has."
+"Check it for faults. God already has.",
+"I made it, and I can't stop admiring it. Sinful!",
+"Is it greedy to want to make another?",
+"I sang over it the entire time. Can you tell?",
+"Let it do some good! That's all I ask!",
+"Nobody's to worship it! It's only a thing!",
+"New things frighten me. I made one anyway.",
+"Use it kindly, or I'll take it back! Hear me?"
 ]
 },
 "week/We finished somebody's order": {
@@ -6065,6 +6233,1278 @@
 "I blamed the needle. That's false witness. I did it.",
 "Ruined! God, some poor soul could have worn that cloth.",
 "Unpick it all. I'll fast until it's sewn properly."
+]
+},
+"leave/mod/blood-moon": {
+"man": [
+"God reddened that moon because you don't pray!",
+"Kneel tonight, all of you, under that red moon!",
+"Red moon wages? Give them to god!"
+],
+"woman": [
+"Who sinned? The moon's gone red over it!",
+"I preached at that red moon half the night.",
+"Don't fear a red moon. God hung it there."
+]
+},
+"leave/mod/bounty-on-an-enemy": {
+"man": [
+"A bounty? God wanted them stopped for nothing!",
+"Are they heretics? Who else earns a bounty?",
+"Count that bounty and I'll count your sins."
+],
+"woman": [
+"That bounty could buy us a proper altar!",
+"Stop dreaming of that bounty! Greed is a sin!",
+"I took a vow of poverty. This bounty's making me sweat."
+]
+},
+"leave/mod/dread-fog": {
+"man": [
+"Sing a hymn, sinners! Sing at the fog!",
+"Take my legs, fog! My voice is god's!",
+"Doubt creeps in with this fog. Don't let it!"
+],
+"woman": [
+"God, please lift this fog. I've fasted for it.",
+"This fog weakens me. I'll pray harder.",
+"Repent! Would god send such fog to good people?"
+]
+},
+"leave/mod/enemy-on-the-rise": {
+"man": [
+"They grew strong while you lot slept through prayers!",
+"More sinners than ever! I'll need a louder voice.",
+"Who's leading all these new ones? Some charming liar, I bet!"
+],
+"woman": [
+"They win new followers daily. Why can't I?",
+"God, did you mean there to be so many?",
+"They were few when I warned everybody! Few!"
+]
+},
+"leave/mod/faction-s-region": {
+"man": [
+"Do they pray properly in that land? I'll check.",
+"Behave over there! They'll think god sends louts.",
+"Shake no hands over there until they've heard my blessing!"
+],
+"woman": [
+"A great land to convert! Praise god!",
+"Let me greet their people. I've a sermon ready.",
+"Never let that land see you skip grace!"
+]
+},
+"leave/mod/land-in-danger": {
+"man": [
+"Save that land first. I'll save its souls after.",
+"When danger came to us, nobody marched. Faster, sinners!",
+"Is anyone ringing the alarm bells over there? I would!"
+],
+"woman": [
+"Has anyone there lost faith? I must reach them!",
+"I promised heaven I'd never walk past a cry for help.",
+"I left a warm convent for countries in danger like that."
+]
+},
+"leave/mod/land-s-good-week": {
+"man": [
+"All that money there! Has anyone thanked god?",
+"Take their gold, but none of their pleasures!",
+"I'll hold out my begging bowl there. For the poor!"
+],
+"woman": [
+"Lucky, are they? Blessed! Say blessed!",
+"In all that plenty, I'll find the one beggar they forgot.",
+"Somebody there prayed hard for that good week. I'll find them!"
+]
+},
+"leave/mod/ambush": {
+"man": [
+"Liars in wait! Come out and face honest people!",
+"Cowards! Evil never could stand in daylight!",
+"The devil caught me that way too, from behind!"
+],
+"woman": [
+"If they pounce mid prayer, I'm finishing it.",
+"I've ambushed sinners at their own doors. It works.",
+"Lurking is a sin! Who taught them to lurk?"
+]
+},
+"leave/mod/ethereal": {
+"man": [
+"God made us from clay. Who made these of mist?",
+"Strike the mist, sinners! Strike it again!",
+"No flesh to tempt them, and still they're wicked!"
+],
+"woman": [
+"My hand may go through them. God's won't.",
+"I can't drag mist to prayers! What do I do?",
+"Half gone already, and still not sorry!"
+]
+},
+"leave/mod/fast": {
+"man": [
+"Two blows before my amen? I'll pray shorter.",
+"Haste is a vice! I'll tell those quick ones so!",
+"I knelt for three days without moving. They'd go mad!"
+],
+"woman": [
+"Nobody that quick ever sat through a sermon.",
+"I can say nine psalms in a breath. Let them race me!",
+"Who taught them such hurry? The devil's always in a hurry!"
+]
+},
+"leave/mod/fire-touched": {
+"man": [
+"That's hellfire in them! I've warned you about it!",
+"Let them burn me. I've burned for god for years.",
+"One burn and you'll believe in hell, sinners!"
+],
+"woman": [
+"Is that holy fire in them, or stolen?",
+"Don't curse when they burn you! God's listening.",
+"My prayer book may burn. I know it by heart."
+]
+},
+"leave/mod/frenzied": {
+"man": [
+"People called me frenzied too. I was only preaching.",
+"They froth and flail! I saw that at a false prophet's feast.",
+"What did they drink? Wine does that! I've always said so!"
+],
+"woman": [
+"Such frenzy! I wish you lot prayed like that!",
+"There's a demon in that frenzy. Leave it to me!",
+"I danced in a frenzy before I was saved. I pity them."
+]
+},
+"leave/mod/frost-touched": {
+"man": [
+"Breath like winter! That's how the devil kisses!",
+"I'll have icicles in my amen! Nobody laugh!",
+"Frost like that killed our old bell ringer. I'm angry!"
+],
+"woman": [
+"I've slept on chapel stone. Their frost won't bother me.",
+"Who put winter in them? Not my god!",
+"Frost took my candle out on many a vigil. I hate it!"
+]
+},
+"leave/mod/herculean": {
+"man": [
+"Strong as two? I've got god with me.",
+"Giants fall! It's my favourite chapter!",
+"My voice against their muscles! I like my chances!"
+],
+"woman": [
+"One such blow and I'd meet god. I'm ready.",
+"A shepherd with a sling beat one like that! Remember!",
+"Let them hit twice as hard! I believe twice as hard!"
+]
+},
+"leave/mod/hex-skinned": {
+"man": [
+"A hex! Witchcraft! I knew it! Witchcraft!",
+"Holy water! Scrub that filthy hex off them!",
+"Who sold them that hex? I want the witch's name!"
+],
+"woman": [
+"They let someone curse their skin? Heretics!",
+"I'll pray myself hoarse against that hex.",
+"My village had a hex woman. She feared my singing."
+]
+},
+"leave/mod/iron-skinned": {
+"man": [
+"God gave them skin. They wanted iron. Ungrateful!",
+"I've preached to harder things than iron skin.",
+"Ring that iron skin like a temple bell!"
+],
+"woman": [
+"How do I bless a forehead made of iron?",
+"Strike that iron skin till god gets in!",
+"Nobody's born with iron skin! What bargain did they make?"
+]
+},
+"leave/mod/ironclad": {
+"man": [
+"Can anyone kneel in that much armour?",
+"They polish that armour more than they pray!",
+"Did they lock themselves in? Is it shame?"
+],
+"woman": [
+"All that steel, and not one of them sleeps soundly!",
+"I'll shout through the visor! It echoes nicely in there!",
+"I'd suffocate in all that armour. I need air for preaching!"
+]
+},
+"leave/mod/mirrored": {
+"man": [
+"Throw god's prayers back, would they? Heretics!",
+"Was my prayer not good enough to keep?",
+"So they can't bear to hear the truth! It hurts them!"
+],
+"woman": [
+"I've had doors slammed on my prayers. Never this!",
+"Does god get the half they don't throw back?",
+"Curse nobody over there! You'd be cursing yourself!"
+]
+},
+"leave/mod/poisonous": {
+"man": [
+"If they scratch you, pray first, then scream.",
+"Scripture says I may tread on vipers. I've never dared.",
+"A viper bit me in the pulpit. I finished the sermon!"
+],
+"woman": [
+"One scratch aches for days. So should your sins!",
+"Scratched and sorry? Come to me! I know the right psalm!",
+"Suffering that goes on and on! Martyrs would queue for it!"
+]
+},
+"leave/mod/radiant-skinned": {
+"man": [
+"That holy light is stolen! Take it back!",
+"Devils dress up as angels! It's an old trick!",
+"I covered my eyes at the altar as a novice. I won't now!"
+],
+"woman": [
+"My candle's honest light! Theirs is a stage trick!",
+"Light like that belongs over a cradle, not a battle!",
+"Even their skin preaches, and it's preaching lies!"
+]
+},
+"leave/mod/regenerating": {
+"man": [
+"I had to beg heaven for each scar to close!",
+"Their flesh forgives us! I've never forgiven so quickly.",
+"Hit them on the soul! That won't grow back!"
+],
+"woman": [
+"Their wounds close, and they never even thank god!",
+"I saw a healer burnt for less than that!",
+"They'll never know what it is to need mercy!"
+]
+},
+"leave/mod/resistant": {
+"man": [
+"Shrug at me, will they? Shrug at god next?",
+"Indifference! I'd sooner be spat on!",
+"My hymns have met that shrug in nine villages."
+],
+"woman": [
+"What hardened them so? Did nobody make them pray?",
+"I was hard to reach too. An old beggar managed it.",
+"Do they shrug off kindness as well? I'd like to know."
+]
+},
+"leave/mod/storm-touched": {
+"man": [
+"Lightning struck near me once. I've prayed ever since.",
+"Who gave these sinners god's own lightning?",
+"If they shock you, that's god calling. Answer!"
+],
+"woman": [
+"Maybe one good shock will make you all believe!",
+"Our chapel was struck twice. I rang the bell regardless!",
+"Lightning in them! Whose temper is that? Not heaven's!"
+]
+},
+"leave/mod/strong": {
+"man": [
+"Every bruise they give you is good for your soul!",
+"Strike me down and I'll get up quoting scripture!",
+"Those arms were made for carrying the sick! Wicked waste!"
+],
+"woman": [
+"Bullies! I've prayed for bullies. I've also bitten one.",
+"I'd sooner lose a tooth than my faith!",
+"I bruise easily and believe stubbornly! Let them swing!"
+]
+},
+"leave/mod/thorns": {
+"man": [
+"Thorns! A penance with every blow! Praise god!",
+"I fasted in a shirt of thorns. I'm ready.",
+"No whimpering over thorns! You've sinned worse."
+],
+"woman": [
+"God put thorns on roses. On people, never!",
+"Hitting them hurts me too? Good. I've been proud.",
+"I walked a pilgrim's road barefoot, over brambles! Come on!"
+]
+},
+"leave/mod/tough": {
+"man": [
+"Resting is a sin while those tough ones stand!",
+"I wore down a whole village. I'll manage these.",
+"I preached one sinner to tears in nine hours. I'm patient!"
+],
+"woman": [
+"Don't flag halfway! God's watching the second half too.",
+"So much stamina, and they never spend it praying!",
+"Tough, slow, stubborn! They'd have made good nuns!"
+]
+},
+"leave/mod/undying": {
+"man": [
+"Killed once and still no repentance? Again, then!",
+"I've promised resurrection for years. I didn't mean them!",
+"Dig the graves deeper, and say the words slower!"
+],
+"woman": [
+"They met god and walked out on him? Heretics!",
+"Did nobody close their eyes and say the words?",
+"They've seen the other side and learned nothing!"
+]
+},
+"leave/mod/vampiric": {
+"man": [
+"They'd drink from a bishop! Nothing's sacred to them!",
+"Leeches! Parasites! Wipe your mouths and repent!",
+"I knew a tax collector like that. Same thirst!"
+],
+"woman": [
+"I've starved on purpose for weeks. They can't skip supper!",
+"I'll paint the holy sign on my throat! Let them try!",
+"They steal life and grow fat on it! Thieves!"
+]
+},
+"leave/odd/alchemy": {
+"man": [
+"I drank a prophet's tonic. I saw nothing but the floor.",
+"If it smokes green, I'm shouting witchcraft!",
+"I don't trust a liquid that changes colour! It's deceitful!"
+],
+"woman": [
+"Say grace over every bottle before it bubbles!",
+"Does it smell of brimstone? Stop mixing at once!",
+"Mix me real temple incense. I miss that smell."
+]
+},
+"leave/odd/animal-handling": {
+"man": [
+"Has anyone ever blessed those animals? I will!",
+"I rode a donkey into town like a prophet. Nobody cheered.",
+"Pigs had devils driven into them! Watch the pigs!"
+],
+"woman": [
+"I shared a stable with an ox one holy night. I slept well.",
+"Call it stubborn? That mule has more patience than you!",
+"Speak gently to them! God made the beasts first."
+]
+},
+"leave/odd/artistry": {
+"man": [
+"Nobody paint god! You'd get him wrong!",
+"They threw cabbages when I played the prophet. I meant it all!",
+"One painting of hell scared me good. Paint another!"
+],
+"woman": [
+"I loved dancing. I gave it up for god.",
+"Let me choose the play. A saint dies in it.",
+"Who's playing the devil? Play it so nobody cheers!"
+]
+},
+"leave/odd/athletics": {
+"man": [
+"Climb, strong ones! It's nearer to heaven!",
+"I climbed the temple steps on my knees. Daily.",
+"Carry it, strong backs, and carry it without boasting!"
+],
+"woman": [
+"Lift it for god, not for applause!",
+"Sweat, all you strong ones! It drives the devil out!",
+"I ran from my vows. Believe me, I was fast."
+]
+},
+"leave/odd/cooking": {
+"man": [
+"No second helpings, cooks! Gluttony!",
+"Plain porridge, cooks! Anything tastier leads to sin.",
+"Nobody licks a spoon before grace!"
+],
+"woman": [
+"I fasted nine days and dreamt of onions. Forgive me.",
+"Cooks, save the first bowl for a beggar.",
+"I cooked for forty pilgrims. They wept. It was the onions."
+]
+},
+"leave/odd/crafting": {
+"man": [
+"Measure again! God sees a crooked beam!",
+"I nailed my sermons to a door. That's all my carpentry.",
+"Builders, when this is done, build me a pulpit!"
+],
+"woman": [
+"I carried beams for a chapel. My happiest summer.",
+"Make the door wide enough for beggars, will you?",
+"Tell me it isn't a tavern you're building! Tell me!"
+]
+},
+"leave/odd/doctor": {
+"man": [
+"Fever loosens tongues. Let me hear their confessions!",
+"I was given up for dead, and I sat up singing!",
+"You do the bandages, healers. I'll do last rites."
+],
+"woman": [
+"I sat by plague beds and sang hymns all night.",
+"No strong drink for the pain! Give them psalms!",
+"I kissed a leper's hand. Who here would?"
+]
+},
+"leave/odd/intimidation": {
+"man": [
+"Frighten them with hell. It always worked on me.",
+"Tell them to fear god first, then you!",
+"I've emptied a tavern with one sermon. Watch and learn!"
+],
+"woman": [
+"The gatekeepers in my town still hide when I knock.",
+"Don't threaten them with death! Threaten them with forever!",
+"I'll hold their gaze until they remember their mother's prayers!"
+]
+},
+"leave/odd/leadership": {
+"man": [
+"I had nine followers. They argued. Learn from me!",
+"I argued with three bishops. Taking orders will be difficult.",
+"No voting on orders! Nobody voted on the commandments!"
+],
+"woman": [
+"Put me in charge and we'd all rise at four!",
+"I'll follow your orders. God had better agree with them.",
+"Shout it like you believe it, or nobody will march!"
+]
+},
+"leave/odd/lore": {
+"man": [
+"I slept with scripture under my head. Some of it went in.",
+"Is there a page about the end of days? Find it!",
+"What's the oldest sin in those books? I collect them."
+],
+"woman": [
+"Which of those books are wicked? I'll bring a torch.",
+"Blow the dust off! A prophecy might be under it!",
+"Old books smell like my convent. I'm quite homesick."
+]
+},
+"leave/odd/mining": {
+"man": [
+"Pickaxes, dust, darkness! Now that's what I call Lent!",
+"Don't dig too deep! Hell's down there!",
+"Any gold you dig up belongs on an altar!"
+],
+"woman": [
+"I lived in a cave for god. It dripped.",
+"Hermits dug their cells by hand. Spades are luxury!",
+"I hate the dark under there. I'll hum psalms to you."
+]
+},
+"leave/odd/nature": {
+"man": [
+"Touch no strange fruit! That's how sin got in!",
+"Weeds are like doubts! Pull them out whole!",
+"I ate wild roots and honey for a month. I smelled awful."
+],
+"woman": [
+"God made every leaf by hand. Don't trample them!",
+"Poppies steal your wits! Leave them, plant folk!",
+"I talked to a fig tree about its laziness. It fruited!"
+]
+},
+"leave/odd/negotiation": {
+"man": [
+"Bargain over anything you like, except my faith!",
+"Ask one thing more. They must come to temple!",
+"Thirty pieces of silver was a bargain too! Think about it!"
+],
+"woman": [
+"I bargained with god. I'm still paying.",
+"Is it right to bargain on a holy day? I'm uneasy.",
+"Stop me if I shout about eternity while you bargain!"
+]
+},
+"leave/odd/roguery": {
+"man": [
+"Lock pickers, leave the offering box alone!",
+"The good thief went to heaven! Be that one!",
+"Tell your charming lies, but never tell them to me!"
+],
+"woman": [
+"God, forgive these sly fingers. We need them today.",
+"Swear on nothing holy while you're lying!",
+"I stole a temple candle. I still weep about it."
+]
+},
+"leave/odd/smithing": {
+"man": [
+"Hammer in time and I'll give you a hymn!",
+"Hammers made the nails that held the martyrs. Remember, smiths!",
+"Is that cross bent, smiths? Straighten it, for pity's sake!"
+],
+"woman": [
+"Are we melting down idols? Tell me it's idols!",
+"Make something useful, smiths! Jewellery is vanity!",
+"God hammered me for years. Be patient with that metal."
+]
+},
+"leave/odd/survival": {
+"man": [
+"I fasted in the wild. God sent me beetles.",
+"Wet, cold and hungry in the wild? Praise god!",
+"I can light a wet fire with faith. And some lamp oil."
+],
+"woman": [
+"No snares on a holy day, trappers! I'm counting!",
+"Nobody to convert out in the wild! How I'll suffer!",
+"Nobody swears at wet firewood! Apologise to it!"
+]
+},
+"leave/odd/tailoring": {
+"man": [
+"No silk! The devil wears silk!",
+"No purple thread, tailors! Who do you think we are?",
+"A moth ate my only robe. I thanked it. Eventually."
+],
+"woman": [
+"I sewed altar cloths until my fingers bled.",
+"Tailors, I need a banner! Repent, in big letters!",
+"Patch the old coat! Wanting a new one is vanity!"
+]
+},
+"leave/odd/catfolk": {
+"man": [
+"Catfolk, is there an altar anywhere in your market?",
+"Do you catfolk ever kneel, or only stretch?",
+"A catfolk merchant sold me a saint's toe. Was it chicken?"
+],
+"woman": [
+"Nine lives, catfolk? Give one of them to god!",
+"No swindling, catfolk! God checks the scales!",
+"Creep into temple if you like, catfolk, but come!"
+]
+},
+"leave/odd/dragonkin": {
+"man": [
+"Dragonkin, pride is a sin! Even yours!",
+"How many temples would one vault build, dragonkin?",
+"Who owned your mountain first, dragonkin? God did!"
+],
+"woman": [
+"Dragonkin, I want to hear hymns echo in your vaults!",
+"Do scales hurt when you kneel, dragonkin?",
+"Dragonkin, would you lower those horns for a blessing?"
+]
+},
+"leave/odd/easterner": {
+"man": [
+"All that learning, Easterners! Did you find god in it?",
+"Do your scholars count angels, Easterners? How many so far?",
+"Easterners, I hear your ceremonies last all day! Take me!"
+],
+"woman": [
+"Did your old Empire kneel to god, Easterners? Say yes!",
+"Easterners, write god's name for me! In your best hand!",
+"Would an Easterner copy out my visions? Neatly?"
+]
+},
+"leave/odd/elf": {
+"man": [
+"Elves, don't look down your noses at a believer!",
+"When I'm gone, elves, tell them I was right!",
+"You outlived the prophets, elves! Did you even take notes?"
+],
+"woman": [
+"You're so quiet, elves. Is god talking to you?",
+"I'll convert one elf before I die. Just one!",
+"Elves, your grandchildren will see judgement. Warn them!"
+]
+},
+"leave/odd/northerner": {
+"man": [
+"Raiding is a sin, Northerners! Even by longship!",
+"I'd baptise the whole North in that cold sea!",
+"Put down your old thunder gods, Northerners! I've better news!"
+],
+"woman": [
+"No mead songs, Northerners! I've a hymn for rowers!",
+"Northerners, do you know any psalms about snow?",
+"Northerners fear nothing? Then let me tell you about hell!"
+]
+},
+"leave/odd/orc": {
+"man": [
+"With the Horde's lungs, I'd have converted everyone!",
+"Your drums, orcs! Do they call anyone to worship?",
+"I wrestled an orc for his soul. I lost. He came anyway!"
+],
+"woman": [
+"Orcs, I'm told I'm too loud. Stand with me!",
+"Boasting is a sin, orcs! Boast about god instead!",
+"Would an orc carry my holy banner? Please?"
+]
+},
+"leave/odd/southerner": {
+"man": [
+"No sailors' songs, Southerners! I know the words!",
+"Who fills your sails, Southerners? God does! Thank him!",
+"Southerners, a mermaid on your arm is still adultery!"
+],
+"woman": [
+"Hammocks are pure sloth, Southerners! Cut them down!",
+"Southerners, did a storm at sea ever make you believe?",
+"No hugging strangers, Southerners! Bless them instead!"
+]
+},
+"leave/odd/westerner": {
+"man": [
+"Knights, who heard your vows? God did! Keep them!",
+"What rank do you give god, Westerners? King? Higher!",
+"Westerners, a poor man knelt beside me in rags. Outranks you!"
+],
+"woman": [
+"Beggars sit beside dukes in heaven, Westerners!",
+"I wouldn't curtsey to a duke. I kneel to god.",
+"Chivalry's a fine start, Westerners! Now add fasting!"
+]
+},
+"leave/odd/wolfkin": {
+"man": [
+"Wolfkin, god would make a fine pack leader!",
+"Share your meat with a stranger tonight, wolfkin! It's holy!",
+"No biting, wolfkin! Heretics deserve words before teeth!"
+],
+"woman": [
+"My flock left me one by one, wolfkin. Yours wouldn't.",
+"Wolfkin, sleep in a heap if you must, but chastely!",
+"Tails may wag during hymns, wolfkin! I've decided!"
+]
+},
+"leave/land/desert": {
+"man": [
+"Every prophet went to the desert. At last, me!",
+"No moaning about thirst! Saints lived on dew!",
+"I'll preach to the dunes. They won't walk out.",
+"Nothing to tempt you there, sinner! Only sand!",
+"See water shimmering? It's the devil's trick! Ask me!"
+],
+"woman": [
+"Thirst will teach you plenty! Praise god for deserts!",
+"It's so empty out there. God will surely hear me!",
+"Share your water, or confess why you didn't!",
+"God counted every grain of that sand. Imagine!",
+"No grumbling in the cold desert night! Sing psalms!"
+]
+},
+"leave/land/forest": {
+"man": [
+"Heathens dance around oaks! I'll catch them at it!",
+"Tree spirits? Nonsense! Heresy and moss!",
+"I'll carve repent on every tree we pass!",
+"Tall trunks, green light! I could shout amen!",
+"Charcoal burners live godless in there! I'll knock on their huts!"
+],
+"woman": [
+"A hermit lived on acorns in there. I envy her.",
+"Forest mushrooms bring visions. The wrong visions! Leave them!",
+"No kissing behind the trees! God sees through leaves!",
+"I got lost in a forest, and god found me.",
+"Lower your voices under those trees! God's in there!"
+]
+},
+"leave/land/hills": {
+"man": [
+"Sheep on every slope! At last, a flock that listens!",
+"Each hill is a penance. Climb it gladly!",
+"Every hill should have a shrine! Every single one!",
+"One lost lamb in those hills, and I'd go.",
+"Pagans built stone rings on hills! I'll knock one over!"
+],
+"woman": [
+"Such wide views up there! Now say who made them!",
+"Up and down all day, like your faith, sinner!",
+"I took a white sheep for an angel. I wept.",
+"My legs hate hills. I tell them martyrs had it steeper.",
+"There's a holy well in some hill. There always is!"
+]
+},
+"leave/land/jungle": {
+"man": [
+"Everything in a jungle is breeding! Look away!",
+"I'll teach those parrots scripture! Starting with amen!",
+"God made mosquitoes to humble us. Thank him!",
+"Jungle snakes whisper! Don't listen to them!",
+"Old idols lie under those creepers. I'll smash them!"
+],
+"woman": [
+"Flowers that huge are showing off! Shame on them!",
+"Let the insects bite! Martyrs had it worse.",
+"I'll sing louder than that whole jungle!",
+"Why so many jungle beetles, god? I do wonder.",
+"Steaming heat, and still no loosened collars! Decency!"
+]
+},
+"leave/land/marsh": {
+"man": [
+"Marsh lights are lost souls! I'll call them home!",
+"God sent frogs as a plague. Show some respect!",
+"Stuck in the mud, sinner? Sermon, then rope!",
+"I was baptised in a marsh. Reeds and all.",
+"That black water looks like your conscience! Repent!"
+],
+"woman": [
+"Wet feet are a small penance! Squelch and rejoice!",
+"After the marsh, I'll wash everybody's feet. Humbly.",
+"God, I accept nine midge bites. Not ninety!",
+"Even the frogs say amen. Why don't you?",
+"I lost my prayer beads in a marsh. I still feel for them."
+]
+},
+"leave/land/mountains": {
+"man": [
+"God speaks on mountaintops. Nobody talk over him!",
+"I'll come down with commandments! Wait and see!",
+"Shout repent up there, and the mountain repeats it!",
+"Let there be monks up there! Silent, freezing monks!",
+"The air's thin up there! I'll have to shorten my sermons!"
+],
+"woman": [
+"Faith moves mountains! I've stood and told one to.",
+"Barefoot up the mountain! Who'll join me?",
+"Mountains make you feel small. You needed it!",
+"What sin needs a climb like that? Mine, perhaps.",
+"I climbed for a vision and got a nosebleed."
+]
+},
+"leave/land/plains": {
+"man": [
+"Nowhere to hide from god on a plain! Good!",
+"A long straight road! Time for the entire sermon!",
+"Flat grass all day! Boredom lets the devil in!",
+"Follow the straight path! Scripture meant this one!",
+"Flat as a table, and not one steeple! Terrible!"
+],
+"woman": [
+"That wind on the plains is god breathing!",
+"We'll cross that grass singing, all nine verses!",
+"Flat to the horizon! Room for every soul alive!",
+"Pilgrims crossed those plains on crusts. So can you!",
+"No tree, no wall, nowhere to sulk! Walk and be grateful!"
+]
+},
+"leave/land/riverlands": {
+"man": [
+"Rivers everywhere! I'll baptise the lot of you!",
+"Let me bless the bridge before you trust it!",
+"No bathing together in those rivers! I'll stand guard!",
+"Throw your dice in the river, sinner! Today!",
+"Would god part a river for me? I'll ask."
+],
+"woman": [
+"Mills turning on a rest day? I'll stop the wheel!",
+"Don't admire yourselves in the water! Vanity!",
+"Fields full of corn! Say grace over all of it!",
+"I sent hymns downriver in bottles. Somebody must've read one.",
+"Put me on a ferry! Nobody can leave my sermon!"
+]
+},
+"leave/land/savanna": {
+"man": [
+"Lions spared a prophet. They'll know me!",
+"Vultures wait for the wicked. Look lively, sinner!",
+"Dry grass, fierce sun! It's hell with giraffes!",
+"Great herds and no shepherd! It breaks my heart!",
+"Drought is a judgement! Don't complain about dry grass!"
+],
+"woman": [
+"Leave the lions their kill! Stealing is a sin!",
+"That tall grass bows when god passes. Do you?",
+"A lion once ate a missionary. I've read his last letter.",
+"Those herds cross crocodiles for grass! You won't cross a chapel!",
+"Giraffes reach nearer heaven than bishops do!"
+]
+},
+"leave/land/taiga": {
+"man": [
+"Those pines stand straighter than any congregation! Copy them!",
+"Wolves are the devil's dogs! I'll preach them tame!",
+"So quiet up there! I'll soon fix that. Repent!",
+"Long winters, dark pines! Nobody sins much there!",
+"A hermit taught me silence in those pines. I failed."
+],
+"woman": [
+"Carry a candle through those pines! Let god see you!",
+"In all that quiet, your conscience will speak up!",
+"Endless pines and not one tavern! It's nearly heaven!",
+"I wintered with silent sisters in the pines. I was asked to leave.",
+"Cut no pine for a midwinter idol! I'm watching!"
+]
+},
+"leave/land/tundra": {
+"man": [
+"There's no bush to hide your sins behind!",
+"That icy wind preaches better than I do. Listen!",
+"Faith keeps me warm in snow. Blankets are for doubters!",
+"Stamp repent in the snow! Big enough for heaven!",
+"Cold like that kills fleas and lust! Praise god!"
+],
+"woman": [
+"Make no angels in the snow! They're not toys!",
+"Numb toes? Offer them up to heaven!",
+"No brandy against the snow! Hymns will do!",
+"God left that tundra blank. What does he mean?",
+"I asked god for hardship. Here's the tundra! Thank you!"
+]
+},
+"leave/land/volcanic": {
+"man": [
+"Hell's front door! Look hard and repent!",
+"Smoke, ash, lava! That's where gossip gets you!",
+"I've described hell for years. Now I can check.",
+"Throw your love letters in the lava, sinner!",
+"Brimstone! I can smell my best sermon from here!"
+],
+"woman": [
+"Who made god angry enough for lava? Own up!",
+"Ash on every forehead! We'll mourn our sins!",
+"Hot ground? Martyrs walked on coals! Come on!",
+"I want to drop my pride in that lava and walk off!",
+"Warm your hands at the lava, sinner! Get used to it!"
+]
+},
+"leave/land/wasteland": {
+"man": [
+"Nothing grows there. Nobody blessed the ground! I will!",
+"Old battlefields! I'll say amen over every bone!",
+"That's what becomes of a country without sermons!",
+"Which side was god on there? I must know.",
+"Broken walls out there! One was a chapel. Find it!"
+],
+"woman": [
+"Don't rob those old battlefields! The dead await judgement!",
+"I'll sing for those dead soldiers. Nobody else has.",
+"It's all so grey. Has god turned away from it?",
+"Let me plant one seed there. I want a miracle!",
+"War and pride left it dead! Repent of both!"
+]
+},
+"leave/land/waterside": {
+"man": [
+"I sank when I walked on water. More faith today!",
+"Fishing folk make fine disciples! Show me the boats!",
+"No bare legs on that beach! Cover up, sinner!",
+"A whale swallowed a doubter! Remember that by the sea!",
+"A storm threw me ashore, and I swore to be good!"
+],
+"woman": [
+"Gulls steal, and not one of them is sorry!",
+"Salt air scrubs the soul. Breathe in, sinner!",
+"Write your sins in wet sand. God sends the waves!",
+"Sandcastles? Idle hands! Build an altar!",
+"Do drowned sailors reach heaven? I ask every wave."
+]
+},
+"building/alchemy-lab": {
+"man": [
+"Acid! Something to scour this wicked world at last!",
+"Soap for the body. Where's my elixir for souls?"
+],
+"woman": [
+"No elixirs for long life! Heaven's waiting!",
+"I'll make your bombs, and name each one after a saint."
+]
+},
+"building/apothecary": {
+"man": [
+"I'll bandage you well. I had practice with whip marks.",
+"Herbs, honey, hot tea! The monks' pharmacy! I'm so moved!"
+],
+"woman": [
+"I'll bandage the wicked too. God told me to. Twice.",
+"No pills for broken hearts! They can come to vespers!"
+]
+},
+"building/armory": {
+"man": [
+"Ceremonial daggers? What ceremony? Whose? I want to know!",
+"No sword hangs there until I've blessed it!"
+],
+"woman": [
+"Arms shown off like jewels? I'll teach them humility!",
+"Gold on a hilt? I'll scratch it off and feed someone!"
+]
+},
+"building/atelier": {
+"man": [
+"No mirrors, no jewels! One plain bowl, well made!",
+"Pretty things all day! How will I stay holy?"
+],
+"woman": [
+"No figurines without clothes! I'll see to that!",
+"Do I have to make earrings? Can't I make beads for vigils?"
+]
+},
+"building/bathhouse": {
+"man": [
+"I'll wash the beggars before the captains! That's scripture!",
+"No peeping at bathers! I'll plug the keyhole with wax!"
+],
+"woman": [
+"I washed pilgrims' feet for a year. Nothing shocks me. Almost.",
+"Filthy feet, filthy talk! I'll wash out both with soap!"
+]
+},
+"building/brewery": {
+"man": [
+"I'll make juice. Only juice! Praise god!",
+"I drank a brewery dry before I was saved. Are you sure?"
+],
+"woman": [
+"Water was turned to wine, never to grog! I'll remember that!",
+"Grog! Even the word sounds like a sinner falling over!"
+]
+},
+"building/broker-s-hall": {
+"man": [
+"I obey god gladly. Fear never taught me that.",
+"Let me teach the captives hymns, not terror!"
+],
+"woman": [
+"Captives, bowing to me? That's blasphemy!",
+"I was beaten into obeying. I still flinch. Don't ask me!"
+]
+},
+"building/captive-market": {
+"man": [
+"I bought a captive's freedom with my last coin. Now this?",
+"Anyone buying captives gets my sermon on hell! Nine hours!"
+],
+"woman": [
+"Every chain in that market will be sung over. Loudly.",
+"I'd overturn the tables in that market! You know I would!"
+]
+},
+"building/colosseum": {
+"man": [
+"Crowds cheer for blood and yawn at psalms! Shameful!",
+"A full arena! They'll all hear my sermon!"
+],
+"woman": [
+"Saints died in arenas. I'd walk in singing.",
+"Do they let the loser confess? I'll insist on it!"
+]
+},
+"building/common-room": {
+"man": [
+"They relax in there? I've never done it. Show me how.",
+"I could act out the great flood after work. Fetch buckets!"
+],
+"woman": [
+"Games after work? I know a lovely one with psalms.",
+"I'll tell them how I was saved! It takes three evenings!"
+]
+},
+"building/dormitory": {
+"man": [
+"I'll strip the sheets at dawn, sleepers or not!",
+"I'll snuff the candles early. Night is for bad dreams and remorse!"
+],
+"woman": [
+"One person to a bed! I'll be counting feet!",
+"Whoever snores through dawn hymns gets the hardest bed!"
+]
+},
+"building/embassy": {
+"man": [
+"Must I wear velvet to win them over? I'd itch with shame!",
+"An envoy can't say heretic, can he? Not even quietly?"
+],
+"woman": [
+"An envoy? A missionary, you mean! Praise god!",
+"I'll take their princes a gift! Nine sermons, bound in leather!"
+]
+},
+"building/farm": {
+"man": [
+"Scatter the seed! Scripture is full of farmers!",
+"Weeding! Root and branch! Oh, I was made for weeding!"
+],
+"woman": [
+"God sends the rain. I'll only hold the hoe.",
+"First fruits go to the altar! Your plate can wait!"
+]
+},
+"building/garden": {
+"man": [
+"Paradise was a garden. This time, no snakes!",
+"No statue of a naked nymph in there! Is there one?"
+],
+"woman": [
+"White lilies only! Red ones give visitors ideas!",
+"Visitors will admire your garden and thank its maker. Loudly!"
+]
+},
+"building/guild-hall": {
+"man": [
+"The whole company in one hall! They can't escape me!",
+"Every meeting starts with a hymn. That's final."
+],
+"woman": [
+"Steward of the hall? I'll ring them in for vespers!",
+"No feasting in that hall on a fast day! I've the keys!"
+]
+},
+"building/hunter-s-lodge": {
+"man": [
+"Nets for fish, hymns for fishers! I'll sing by the river!",
+"Mushrooms, herbs, honest mud! Better than any bishop's table!"
+],
+"woman": [
+"Fish on fast days, game on feast days! No swapping!",
+"God will show me which mushrooms are safe. I trust him."
+]
+},
+"building/infirmary": {
+"man": [
+"I'll treat their wounds if I may treat their souls.",
+"Pain makes them ask for god. I'll be right there."
+],
+"woman": [
+"God does the healing. I hold the needle and tremble.",
+"No cursing in my infirmary! Groan politely, or sing!"
+]
+},
+"building/inn": {
+"man": [
+"I was saved in an inn. Face down.",
+"Liars sign up in taverns! I can smell one through ale!"
+],
+"woman": [
+"An inn full of wretches! I'll sign the worst!",
+"No signing while drunk! Vows must be made sober!"
+]
+},
+"building/kitchen": {
+"man": [
+"Beans for seven days! It'll save your souls!",
+"Feasts? I'll cook them. I won't enjoy them."
+],
+"woman": [
+"Bread rises! It's a miracle, every single morning!",
+"No pepper in my kitchen! It inflames the passions!"
+]
+},
+"building/laundry": {
+"man": [
+"I'll boil the shame out of those undershirts!",
+"Lace underthings! I'll wash them with my eyes closed!"
+],
+"woman": [
+"Whose scented handkerchief is this? I'll ask at vespers!",
+"I'll iron the frills flat! Frills are pure vanity!"
+]
+},
+"building/library": {
+"man": [
+"Scholars find new things out? God knew them already!",
+"Hidden romances behind the histories? I know that trick!"
+],
+"woman": [
+"What if they discover something against god? I'll be watching!",
+"I'll write a warning in the front of each novel!"
+]
+},
+"building/mage-tower": {
+"man": [
+"You'd send me into that nest of sorcery?",
+"One wand misbehaves and I'm snapping the lot!"
+],
+"woman": [
+"Wands! I was taught to throw stones at those!",
+"I'll stir your essences with a holy spoon. Just in case."
+]
+},
+"building/mess-hall": {
+"man": [
+"Nobody eats with their elbows out like heathens! I'll tap them!",
+"Silence at meals! I'll read to them between courses!"
+],
+"woman": [
+"I'll be last to eat. Scripture says last is best!",
+"No fighting over the last potato! I'll bless it and cut it!"
+]
+},
+"building/mine": {
+"man": [
+"Coal, salt, ore! God hid it well. I'll find it.",
+"Coal on my face, gold in my heart! Point me down!"
+],
+"woman": [
+"I was buried in a landslide. I sang till they dug.",
+"I'll bring up each lump of coal as an offering!"
+]
+},
+"building/museum": {
+"man": [
+"Some dead heathen prayed with that cup. I'll be gentle.",
+"A cracked old jug gets a velvet cushion! Martyrs got nothing!"
+],
+"woman": [
+"No touching! Unless you're a pilgrim! Then touch and weep!",
+"I'll tell visitors which finds are cursed. They all are!"
+]
+},
+"building/pasture": {
+"man": [
+"I always wanted to be a shepherd! Like the prophets!",
+"Do you know how many plagues start with cattle? I do!"
+],
+"woman": [
+"Will you slaughter them? Then let me sit with them that night.",
+"The rooster wakes folk for dawn hymns! We'll be friends!"
+]
+},
+"building/pillory-hall": {
+"man": [
+"I stood in a pillory for preaching. I remember it.",
+"Let me forgive the thralls. Who'd need a pillory then?"
+],
+"woman": [
+"Who throws the rotten eggs? Nobody without sin, I hope!",
+"I'll bring water to whoever's in that pillory. Try stopping me!"
+]
+},
+"building/port": {
+"man": [
+"An ark! You want me to build an ark!",
+"Fishers of souls need boats! I'll build you nine!"
+],
+"woman": [
+"No mermaids on the prow! Carve an angel!",
+"Let me paint an eye of heaven on the bow!"
+]
+},
+"building/salon": {
+"man": [
+"No lace, no wigs, no flirting! It'll be a lovely salon!",
+"I'm to whisper to countesses? I only know how to shout!"
+],
+"woman": [
+"I'll speak to your duchess about hell. Over cake.",
+"A velvet sofa! I'll stand, thank you! On principle!"
+]
+},
+"building/scriptorium": {
+"man": [
+"One blot and I start again. God deserves better.",
+"I'll rule each line straight, as straight as judgement!"
+],
+"woman": [
+"Ink, parchment, the lives of the saints! I'm shaking!",
+"A thousand pamphlets! One under every door!"
+]
+},
+"building/shrine": {
+"man": [
+"At last! I've been your priest since I arrived!",
+"A shrine to look after! I'm weeping. Look away, sinner!"
+],
+"woman": [
+"I'll sleep by the altar. Somebody must guard the flame.",
+"I'll beat the bell so hard the dead will sit up!"
+]
+},
+"building/smithy": {
+"man": [
+"I'll baptise each horseshoe in the trough! Hiss, amen!",
+"No chains for the innocent! I'll ask who they're for!"
+],
+"woman": [
+"I'm not afraid of that furnace. My visions were hotter.",
+"No gilding, no curly handles! Plain steel for plain duty!"
+]
+},
+"building/tailor": {
+"man": [
+"Soft boots make soft believers! I'll use stiff leather!",
+"Nobody gets embroidery until they've been to confession!"
+],
+"woman": [
+"Plain grey linen for everybody! How beautiful!",
+"I've turned my own habit inside out nine times. That's tailoring!"
+]
+},
+"building/tavern": {
+"man": [
+"I'll keep a slate of debts and a slate of sins!",
+"First round's water! So is the second! Praise god!"
+],
+"woman": [
+"The tavern shuts at sunset now! Praise god!",
+"Drunkards always repent by midnight. I'll be there."
+]
+},
+"building/torture-chamber": {
+"man": [
+"Martyrs died in rooms like that. I'd feel them watching.",
+"I was locked in a room like that for my faith. Never!"
+],
+"woman": [
+"I'll light a candle in that dark room. Every night.",
+"I've got a cell of my own. It's smaller. I love it."
+]
+},
+"building/tournament-grounds": {
+"man": [
+"Prizes and cheering! My pride's in danger! Fine, I'll shoot.",
+"I'll shoot with my eyes shut and trust heaven! Stand back!"
+],
+"woman": [
+"I'll shoot at the devil's face. Paint one on!",
+"Do they bet on the marksmen? Not any more!"
+]
+},
+"building/watchtower": {
+"man": [
+"From up there I can preach to every thrall!",
+"I'll watch the thralls. God will be watching you."
+],
+"woman": [
+"I can see all your chapels from there? None? Oh.",
+"I'd climb down and carry the thralls' loads! You know me!"
+]
+},
+"building/work-yard": {
+"man": [
+"Saints carried worse than bricks. Load me up!",
+"Brick on brick, until I've worked off my youth!"
+],
+"woman": [
+"Heavy bricks! It's penance, and you're paying me for it?",
+"Wood for the fire, water for the sick! Load me up!"
+]
+},
+"building/workshop": {
+"man": [
+"Stained glass! Saints in blue! Let me, let me!",
+"I'll plane a cradle and a coffin! Both honest work!"
+],
+"woman": [
+"A carpenter! There's no holier trade! Praise god!",
+"Crooked planks, crooked souls! I'll straighten both!"
+]
+},
+"building/zoo": {
+"man": [
+"Did god make that beast, or did something else?",
+"Visitors pay to see beasts? I'll charge them a psalm!"
+],
+"woman": [
+"The ugliest beast gets my blessing before the others!",
+"Will that beast lie down with a lamb? Let me ask it!"
 ]
 }
 },

@@ -19,7 +19,7 @@ internal sealed partial class Title : CanvasGroup
     private readonly TitleRow _row;
     private readonly Sheet _sheet;
 
-    private Title(KitTools kit, string name, string says, IReadOnlyList<Under> under, IReadOnlyList<string> among)
+    private Title(KitTools kit, string name, string says, IReadOnlyList<Under> under, IReadOnlyList<string> among, IReadOnlyList<string> treasures)
     {
         Dictionary<string, TitleRow> rows = kit.Tables.Read<Dictionary<string, TitleRow>>("quest-ui/titles");
         // One drawn for that country, or for any; nobody has drawn it yet: a plate with its words alone.
@@ -27,17 +27,18 @@ internal sealed partial class Title : CanvasGroup
         _row = rows[key];
         Plate plate = kit.Tables.Read<Dictionary<string, Plate>>("quest-ui/plates")[key];
         (Visible, FitMargin, ClearMargin) = (false, 40, 40);
-        AddChild(_sheet = new(kit, _row, plate, says, under, among));
+        AddChild(_sheet = new(kit, _row, plate, says, under, among, treasures));
     }
 
 
     /// <summary>Lays it down on the clock, over the stage and under what is read.</summary>
     /// <param name="stays">How long it stands at least, if it doesn't end by itself: then it is there until its scene is over.</param>
     /// <param name="among">Who is among those it deals: "wolfkin-man".</param>
+    /// <param name="treasures">What lies there of this place alone, in place of what it deals: "treasures/skull-island-1".</param>
     /// <returns>When it has been seen: as it begins to fade, the next thing may begin.</returns>
-    public static double Play(PlayTools tools, Timeline time, Control front, double at, string name, string says, IReadOnlyList<Under>? under = null, double stays = 4.5, IReadOnlyList<string>? among = null)
+    public static double Play(PlayTools tools, Timeline time, Control front, double at, string name, string says, IReadOnlyList<Under>? under = null, double stays = 4.5, IReadOnlyList<string>? among = null, IReadOnlyList<string>? treasures = null)
     {
-        Title one = new(tools.Kit, name, says, under ?? [], among ?? []);
+        Title one = new(tools.Kit, name, says, under ?? [], among ?? [], treasures ?? []);
         TitleRow row = one._row;
         // It is there from the beginning, so that its pictures are open when it comes.
         front.AddChild(one);
@@ -70,6 +71,8 @@ internal sealed partial class Title : CanvasGroup
     /// <summary>All of it, drawn anew for each moment.</summary>
     private sealed partial class Sheet : Node2D
     {
+        /// <summary>The deal that a place's own treasures stand in for.</summary>
+        private const string Treasures = "hoard";
         private const float Opens = .19f;
         private static readonly Color Shadow = new(.08f, .04f, .02f, .36f);
         private static readonly Vector2 Falls = new(6, 8);
@@ -81,12 +84,14 @@ internal sealed partial class Title : CanvasGroup
         private readonly Dictionary<string, Picture> _pictures = [];
         private readonly Dictionary<string, Lot[]> _dealt;
 
-        public Sheet(KitTools kit, TitleRow row, Plate plate, string says, IReadOnlyList<Under> under, IReadOnlyList<string> among)
+        public Sheet(KitTools kit, TitleRow row, Plate plate, string says, IReadOnlyList<Under> under, IReadOnlyList<string> among, IReadOnlyList<string> treasures)
         {
             (_kit, _row, _plate, _says, _under, TextureFilter) = (kit, row, plate, says, under, TextureFilterEnum.LinearWithMipmaps);
             _dealt = (row.Deals ?? []).ToDictionary(deal => deal.Key, deal => deal.Value.Drawn(among, Random.Shared));
+            // What flies out of it stays as it was dealt.
+            if (_dealt.TryGetValue(Treasures, out Lot[]? hoard)) _dealt[Treasures] = [.. hoard.Select((lot, number) => number < treasures.Count ? lot with { Picture = treasures[number] } : lot)];
             string[] all = [.. row.Pieces.Select(piece => NameOf(piece.Picture)), .. row.Pieces.Select(piece => piece.Or).OfType<string>(), .. (row.Throws ?? []).SelectMany(PicturesOf), _plate.Picture];
-            foreach (string name in all.Distinct()) Hold($"quest-ui/titles/{name}");
+            foreach (string name in all.Distinct()) Hold(KeyOf(name));
             foreach (Under one in under) Hold($"icons/{one.Icon}");
         }
 
@@ -99,6 +104,8 @@ internal sealed partial class Title : CanvasGroup
 
         private void Hold(string key) => (_pictures[key] = _kit.Pictures.Show(key, Large)).Changed += QueueRedraw;
 
+        /// <summary>A title's pictures lie in its own folder, whatever names another is from there.</summary>
+        private static string KeyOf(string name) => name.Contains('/') ? $"quest-ui/{name}" : $"quest-ui/titles/{name}";
         private Lot? LotOf(string name) => name.Split(':') is [var deal, var number] ? _dealt[deal][int.Parse(number, System.Globalization.CultureInfo.InvariantCulture)] : null;
         private string NameOf(string name) => LotOf(name)?.Picture ?? name;
         private IEnumerable<string> PicturesOf(Throw all) => all.Pictures.SelectMany(name => LotOf(name) is { } lot ? lot.Throws ?? [] : [name]);
@@ -116,7 +123,7 @@ internal sealed partial class Title : CanvasGroup
         {
             if (Now <= piece.From || Now >= (piece.Until ?? float.MaxValue)) return;
             string name = piece.Or is { } other && (int)MathF.Floor(Now * piece.Flaps + piece.Flap) % 2 == 0 ? other : NameOf(piece.Picture);
-            Vector2 whole = _pictures[$"quest-ui/titles/{name}"].Size;
+            Vector2 whole = _pictures[KeyOf(name)].Size;
             float large = piece.Wide / whole.X ?? Math.Min(piece.Scale, piece.Most is [var most, var high] ? Math.Min(most / whole.X, high / whole.Y) : piece.Scale), size = Of(What.Size, 1);
             (Vector2 jolt, float turn, float grows) = JoltOf(piece.Shaken);
             Vector2 at = new(piece.X + Of(What.X, 0), piece.Y + Of(What.Y, 0) - (piece.IsOnFoot ? whole.Y * large * size / 2 : 0));
@@ -168,14 +175,14 @@ internal sealed partial class Title : CanvasGroup
                 if (age is < 0 or > 1) continue;
                 string name = pictures[number % pictures.Length];
                 float way = all.IsOneWay || number % 2 == 1 ? 1 : -1;
-                Put(name, new(all.X + way * (all.Out + number * all.More) * age, all.Y - all.Up * age + all.Falls * age * age), all.Wide / _pictures[$"quest-ui/titles/{name}"].Size.X, age * all.Turns + number, Math.Clamp((1 - age) * 5, 0, 1), new(.5f, .5f), false, 1);
+                Put(name, new(all.X + way * (all.Out + number * all.More) * age, all.Y - all.Up * age + all.Falls * age * age), all.Wide / _pictures[KeyOf(name)].Size.X, age * all.Turns + number, Math.Clamp((1 - age) * 5, 0, 1), new(.5f, .5f), false, 1);
             }
         }
 
         /// <summary>A cut-out and its shadow. Its middle lies there; it turns round a point of itself.</summary>
         private void Put(string name, Vector2 at, float large, float turn, float clear, Vector2 pivot, bool isTurnedRound, float high)
         {
-            if (clear <= 0 || large <= .002f || _pictures[$"quest-ui/titles/{name}"] is not { Texture: { } open } picture) return;
+            if (clear <= 0 || large <= .002f || _pictures[KeyOf(name)] is not { Texture: { } open } picture) return;
             Vector2 whole = picture.Size;
             foreach ((Vector2 beside, Color ink) in new[] { (Falls, Shadow with { A = Shadow.A * clear }), (Vector2.Zero, new Color(1, 1, 1, clear)) })
             {
@@ -199,7 +206,7 @@ internal sealed partial class Title : CanvasGroup
             DrawSetTransform(new Vector2(800, middle) * Large, 0, new Vector2(open, 1) * Large);
             DrawTextureRect(painted, new(-size / 2 + Falls, size), false, new(0, 0, 0, Shadow.A));
             DrawTextureRect(painted, new(-size / 2, size), false);
-            Font heavy = Type.Of(Weight.Heavy), bold = Type.Of(Weight.Bold);
+            Font heavy = Type.Sign(), bold = Type.Of(Weight.Bold);
             WordsOnPlate fits = WordsOnPlate.In(new(size.X * calm.Wide * CalmWide, (calm.Low - calm.Top) * size.Y * CalmHigh), WideOf, _under.Count > 0 ? UnderWide : null);
             float line = ((calm.Top + calm.Low) / 2 - .5f) * size.Y - fits.High / 2 + fits.Says * WordsOnPlate.Capital;
             DrawString(heavy, new(-WideOf(fits.Says) / 2, line), _says, fontSize: fits.Says, modulate: new(_plate.Ink));

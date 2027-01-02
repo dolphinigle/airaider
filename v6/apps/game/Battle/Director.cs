@@ -10,14 +10,14 @@ namespace Misfits.Game.Battle;
 /// Turns the record of a fight into what is seen: one blow after the other, each a wind-up, a strike, a moment in which it is held, and the way back. It only
 /// shows what the record says and decides nothing (docs/design/particles.md section 7).
 /// </summary>
-internal sealed class Director
+internal sealed partial class Director
 {
     // Seconds. The blow's own are those of the accepted live page (D-1103 points 3352, 3398).
     private const float WindUp = .2f, Strikes = .07f, Back = .18f, HeldGreat = .42f, HeldMedium = .16f, HeldSmall = .09f, AfterEach = .07f, First = .1f, SlowWhileHeld = .3f, BombFlies = .42f, Helps = .32f, Rises = .45f, OneAfterTheOther = .05f;
     /// <summary>The next one winds up while the last one still goes back (D-1103 point 4350).</summary>
     private const float GoesOn = .4f;
     // Centimetres.
-    private const float HitWide = 95, ShotSteps = 14;
+    private const float StruckWide = 95, ShotSteps = 14;
     // Degrees.
     private const float Lifts = 12;
     private const int MostAtOnce = 5;
@@ -114,7 +114,7 @@ internal sealed class Director
         else Sweep(by, stands, way, element, acted.Struck.Max(one => one.Force), strikes);
         for (int number = 0; number < struck.Length; number++)
         {
-            Hit(acted.Struck[number], by, element, lands + number * AfterEach, held, strikesAt);
+            Hit(acted.Struck[number], acted.IsCritical, by, element, lands + number * AfterEach, held, strikesAt);
             Tell(lands + number * AfterEach, ShownPart.Lands, acted, number);
         }
         double after = lands + (struck.Length - 1) * AfterEach + held;
@@ -161,50 +161,21 @@ internal sealed class Director
         });
     }
 
-    private void Shoot(Actor by, Who[] struck, Sheet.Blow way, Element element, double leaves, double lands)
-    {
-        Sheet.Flies what = way.Flies ?? new("ball", 1, null, null);
-        if (Flyer.IsThere(what))
-            foreach (Who who in struck) _time.At(lands, () => Place(Flyer.ThereOf(what), Reach.Inside(_stage[who], by.PointOf("chest")), HitWide, null, element, isBlow: true));
-        else
-            foreach (Who who in struck)
-                for (int number = 0; number < Math.Clamp(what.Count ?? 1, 1, MostAtOnce); number++)
-                    Fling(what, element, way.Sheds, by, who, leaves + number * OneAfterTheOther, lands + number * OneAfterTheOther, number);
-    }
-
-    /// <summary>One thing flies from them to whom it strikes.</summary>
-    private void Fling(Sheet.Flies what, Element element, string? sheds, Actor by, Who who, double leaves, double lands, int number = 0)
-    {
-        Flyer? flyer = null;
-        Vector2 from = default, to = default;
-        _time.At(leaves, () =>
-        {
-            from = by.Pose == "attack" && by.Marks.Poses["attack"].Leaves is { Length: > 0 } hands ? by.OnStage(by.Marks.In("attack", hands[number % hands.Length].At)) : by.Marks.Weapon(by.Pose) is { } weapon ? by.OnStage(weapon.Held.Tip) : by.PointOf("handR");
-            to = Reach.Inside(_stage[who], by.PointOf("chest")) + new Vector2(0, number * 9 * by.Centimetre);
-            _stage.Add(flyer = new(what, element, sheds, by.Centimetre, _missiles));
-            if (element.Glows is { } glows) Scatter(glows == "flame" ? "embers" : glows, from, 20, by.Centimetre);
-        });
-        _time.Over(leaves, lands - leaves, share =>
-        {
-            flyer!.Fly(from, to, share);
-            if (share >= 1) flyer.QueueFree();
-        });
-    }
-
     /// <param name="strikesAt">Where on somebody the weapon, or what was shot, is as it lands.</param>
-    private void Hit(Struck struck, Actor by, Element element, double lands, float held, Func<Actor, Vector2> strikesAt)
+    private void Hit(Struck struck, bool isCritical, Actor by, Element element, double lands, float held, Func<Actor, Vector2> strikesAt)
     {
         Actor one = _stage[struck.Who];
         bool isOurs = struck.Who.Side == Side.Squad;
-        float away = Reach.Forward(by), strong = struck.Force switch { Force.Big => 1.5f, Force.Medium => 1.1f, _ => .75f } * (struck.Match == Match.Resisted ? .6f : 1), back = (struck.Force switch { Force.Big => 44, Force.Medium => 22, _ => 8 }) * one.Centimetre;
+        float away = Reach.Forward(by), force = Impact.Of(struck, isCritical), back = (struck.Force switch { Force.Big => 44, Force.Medium => 22, _ => 8 }) * one.Centimetre;
         _time.At(lands, () =>
         {
             Vector2 at = strikesAt(one);
             // The sparks go on as the blow went, and a little up.
             float goes = Mathf.RadToDeg((at - by.PointOf("chest")).Angle()) - Lifts * away;
             if (!_down.Contains(struck.Who)) one.Take(isOurs ? "surprised" : "hurt");
-            Place($"hit/{element.Name}", at, HitWide * strong, goes, element, isBlow: true);
-            if (struck.Match != Match.Resisted) Place(BitsOf(isOurs ? "flesh" : _madeOf[struck.Who.Number]), at, 24, goes - Lifts * away, null, isBlow: false);
+            Place($"hit/{element.Name}", at, Impact.Wide(force), goes, element, isBlow: true, force: force);
+            if (isCritical) Place("hit/critical", at, Impact.Wide(force), null, element, isBlow: true, force: force);
+            if (struck.Match != Match.Resisted) Place(BitsOf(isOurs ? "flesh" : _madeOf[struck.Who.Number]), at, 24, goes - Lifts * away, null, isBlow: false, force: force);
             if (struck.Force == Force.Big) Place("dust", new(at.X, BattleStage.Floor), 70, null, null, isBlow: false);
             if (element.Stays is { } stays && struck.Force != Force.Small) OnBody(struck.Who, new(stays, default, 0) { For = .8f });
         });
@@ -272,7 +243,7 @@ internal sealed class Director
         if (struck.Length > 0) Fling(new("bomb", 1, "arc", null), element, null, by, struck[struck.Length / 2], _next, lands);
         for (int number = 0; number < struck.Length; number++)
         {
-            Hit(bomb.Struck[number], by, element, lands + number * AfterEach / 2, HeldMedium, one => Reach.Inside(one, by.PointOf("chest")));
+            Hit(bomb.Struck[number], isCritical: false, by, element, lands + number * AfterEach / 2, HeldMedium, one => Reach.Inside(one, by.PointOf("chest")));
             Tell(lands + number * AfterEach / 2, ShownPart.Lands, bomb, number);
         }
         _done = _next = lands + HeldMedium;
@@ -281,7 +252,7 @@ internal sealed class Director
     /// <summary>Whoever struck is hurt by it: a small burst on them, and nothing flies.</summary>
     private void HitBack(StruckBack back) => _time.At(_done, () =>
     {
-        if (!_down.Contains(back.Who)) Place("hit/physical", Reach.Inside(_stage[back.Who], _stage[back.By].PointOf("chest")), HitWide * .6f, null, Element.Of("physical"), isBlow: true);
+        if (!_down.Contains(back.Who)) Place("hit/physical", Reach.Inside(_stage[back.Who], _stage[back.By].PointOf("chest")), Impact.Wide(Impact.OfBristles), null, Element.Of("physical"), isBlow: true, force: Impact.OfBristles);
     });
 
     private void Tick(Ticked ticked)
@@ -354,10 +325,10 @@ internal sealed class Director
     private void Scatter(string kind, Vector2 at, float wide, float centimetre) => Place(kind, at, wide * centimetre / BattleStage.Centimetre, null, null, isBlow: false, seconds: .18f);
 
     /// <param name="wide">In centimetres.</param>
-    private void Place(string kind, Vector2 at, float wide, float? way, Element? element, bool isBlow, float? seconds = null)
+    private void Place(string kind, Vector2 at, float wide, float? way, Element? element, bool isBlow, float? seconds = null, float force = 1)
     {
         Vector2 size = Vector2.One * wide * BattleStage.Centimetre;
-        _stage.Air.Play(new(kind, new(at - size / 2, size), BattleStage.Centimetre) { Way = way, Colour = element?.Full, Pale = element?.Pale, IsBlow = isBlow, For = seconds });
+        _stage.Air.Play(new(kind, new(at - size / 2, size), BattleStage.Centimetre) { Way = way, Colour = element?.Full, Pale = element?.Pale, IsBlow = isBlow, For = seconds, Force = force });
     }
 
     private static double FlightOf(Sheet.Blow way, Actor by, Actor one) => way.Flies is { } what && !Flyer.IsThere(what) ? Flyer.Slow(what) * Math.Abs(by.Home.X - one.Home.X) / BattleStage.Wide + .06 : .08;

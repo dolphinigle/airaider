@@ -27,13 +27,16 @@ internal static class EffectDrawings
         _ => throw new ArgumentException($"Nobody draws {part}."),
     };
 
+    /// <summary>Of twice the force: twice as many, and each about half as large again and half as fast again.</summary>
+    private const float Larger = .6f, Faster = .55f;
+
     /// <summary>How many bits it has at the same time.</summary>
     public static int CountOf(Bits bits, Effect what)
     {
         Vector2 size = what.Place.Size / what.Centimetre;
         float times = bits.IsBurst ? 1 : Math.Clamp((bits.From is null ? Math.Max(size.X, size.Y * .5f) : (size.X + size.Y) / 2) / UsualPlace, LeastTimes, MostTimes);
         float strong = what.Strength switch { Strength.Faint => .6f, Strength.Bright => 1.5f, _ => 1 };
-        return Math.Max(1, EffectLimits.Of(Mathf.RoundToInt(bits.Many * (bits.IsBurst ? 1 : bits.Life.Y) * times * strong)));
+        return Math.Max(1, EffectLimits.Of(Mathf.RoundToInt(bits.Many * (bits.IsBurst ? what.Force : bits.Life.Y) * times * strong)));
     }
 
     private static Node2D OfBits(Bits bits, Effect what, Color colour, float seed)
@@ -41,17 +44,18 @@ internal static class EffectDrawings
         // Everything in centimetres; the drawing is as large as one is here.
         Vector2 size = what.Place.Size / what.Centimetre, start = ((what.Start ?? what.Place.GetCenter()) - what.Place.GetCenter()) / what.Centimetre;
         Rect2 from = bits.From is { } part ? new(size * (part.Position - new Vector2(.5f, .5f)), size * part.Size) : new(start - size * .22f, size * .44f);
+        float large = bits.IsBurst ? MathF.Pow(what.Force, Larger) : 1, fast = bits.IsBurst ? MathF.Pow(what.Force, Faster) : 1;
         ShaderMaterial look = new() { Shader = BitsShader };
         foreach ((string name, Variant value) in new (string, Variant)[]
         {
             ("shapes", Shapes.Picture), ("cells", new Vector2(Shapes.Across, Shapes.Down)), ("which", new Vector2((int)bits.Shape, bits.Shapes)), ("bits", CountOf(bits, what)),
             ("bursts", bits.IsBurst ? BurstWithin : -1), ("is_long_there", what.IsLongThere), ("seed", seed), ("place", new Vector4(from.GetCenter().X, from.GetCenter().Y, from.Size.X / 2, from.Size.Y / 2)),
-            ("life", bits.Life), ("speed", bits.Speed), ("way", Mathf.DegToRad(what.Way ?? bits.Way)), ("cone", Mathf.DegToRad(bits.Cone)), ("pull", bits.Pull), ("weight", bits.Weight), ("drag", bits.Drag),
-            ("sway", bits.Sway), ("ground", bits.Lands ? size.Y / 2 : 1e6f), ("size", bits.Size), ("grow", bits.Grow), ("shrink", bits.Shrink), ("stretch", bits.Stretch), ("spin", bits.Spin),
+            ("life", bits.Life), ("speed", bits.Speed * fast), ("way", Mathf.DegToRad(what.Way ?? bits.Way)), ("cone", Mathf.DegToRad(bits.Cone)), ("pull", bits.Pull), ("weight", bits.Weight), ("drag", bits.Drag),
+            ("sway", bits.Sway), ("ground", bits.Lands ? size.Y / 2 : 1e6f), ("size", bits.Size * large), ("grow", bits.Grow * large), ("shrink", bits.Shrink), ("stretch", bits.Stretch), ("spin", bits.Spin),
             ("is_upright", bits.IsUpright), ("young", colour), ("old", bits.Old ?? colour), ("strength", bits.Strength), ("light", bits.Light), ("halo", bits.Halo), ("hot", bits.Hot), ("eaten", bits.Eaten), ("comes", bits.Comes),
         }) look.SetShaderParameter(name, value);
         // How far the farthest may go: the engine leaves out what it believes to be out of sight.
-        float farthest = bits.Life.Y * (Math.Abs(bits.Speed.Y) + bits.Grow) + bits.Weight * bits.Life.Y * bits.Life.Y / 2 + bits.Sway + bits.Size.Y * 2;
+        float farthest = bits.Life.Y * (Math.Abs(bits.Speed.Y) * fast + bits.Grow * large) + bits.Weight * bits.Life.Y * bits.Life.Y / 2 + bits.Sway + bits.Size.Y * large * 2;
         MeshInstance2D drawing = new() { Mesh = QuadsFor(CountOf(bits, what)), Material = look, Texture = Plain, Position = what.Place.GetCenter(), Scale = new(what.Centimetre, what.Centimetre) };
         RenderingServer.CanvasItemSetCustomRect(drawing.GetCanvasItem(), true, from.Grow(farthest));
         return drawing;

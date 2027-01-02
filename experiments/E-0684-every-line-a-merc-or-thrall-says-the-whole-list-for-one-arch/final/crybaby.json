@@ -289,7 +289,7 @@
 "Good, somebody's talking. I'd started listening to the bushes."
 ]
 },
-"out/The leader's shout | The front one, as they march": {
+"out/The shout as they leave | Anybody of the squad": {
 "man": [
 "Forward, everyone! Sing out if you see a snake!",
 "March! And no rustling back there, it sets me off!",
@@ -3057,12 +3057,26 @@
 "man": [
 "I'm stronger! Should I be the one who checks the noises now?",
 "Look how strong I've got! You can stand behind me, for once.",
-"I'm so much better at all this! My brother won't believe it."
+"I'm so much better at all this! My brother won't believe it.",
+"I'm stronger! I walked past a barking dog without crossing over.",
+"I opened a stuck door this week, all by myself!",
+"Do strong people still leave a candle burning? I'm going to.",
+"Thank you, everyone who waited while I got my nerve up. It worked!",
+"Look how steady my hands are! They never used to be.",
+"I gave the practice dummy such a wallop. Then I patted it.",
+"I got this strong, and I'm still scared of moths. Funny, isn't it?"
 ],
 "woman": [
 "Feel my arm! Go on, I won't jump.",
 "I jump at geese, and I still got this good!",
-"I'm stronger now. Sneak up on me at your own risk."
+"I'm stronger now. Sneak up on me at your own risk.",
+"I'm braver by about a thumb's width. Stronger by much more!",
+"Somebody came to me for advice! I looked behind me.",
+"I'm so proud I could shout. Cover your ears, I'm going to!",
+"I've come on so much. I'd still like somebody holding the lantern.",
+"I thought being strong would feel louder. It's lovely, though.",
+"I didn't run from anything this week. I must be getting better!",
+"I think getting this good deserves a cake. With cream."
 ]
 },
 "week/I could, but my heart isn't in it | Morale too low to level": {
@@ -3093,12 +3107,26 @@
 "man": [
 "They laughed at me for being careful. Look how good I've got!",
 "I've got better! I even hummed while I did it.",
-"I used to poke at it from arm's length. Now I'm good!"
+"I used to poke at it from arm's length. Now I'm good!",
+"My hands don't shake when I do it now. Come and see!",
+"Slow and careful, that's my way, and it's working!",
+"I don't have to count to ten and then start any more.",
+"I dreamt I did it all wrong. Then I did it right!",
+"Better than last week! I've been comparing.",
+"I'm good at it now! Somebody even asked me to slow down.",
+"I did it with a fly on my nose, and didn't stop."
 ],
 "woman": [
 "I did it right, even with somebody banging doors!",
 "It used to scare me, this. Now I'm good at it!",
-"I've got better! I hardly ever shut my eyes now."
+"I've got better! I hardly ever shut my eyes now.",
+"That tricky bit in the middle? I don't even dread it now.",
+"I surprised myself, and for a change I liked it!",
+"I've got a little rhyme I say while I do it. It works!",
+"Nobody had to stand beside me for it this week!",
+"Watch this! No, stand where I can see you. Now watch!",
+"I've made every mistake there is. I think I'm past them!",
+"I'm getting quicker, and it's still neat. I'm so pleased!"
 ]
 },
 "week/My training is done": {
@@ -3117,12 +3145,26 @@
 "man": [
 "In lessons I ask what everything does before I touch it.",
 "I was told off once in lessons. I was brave about it.",
-"I asked so many questions in lessons, I've gone hoarse."
+"I asked so many questions in lessons, I've gone hoarse.",
+"My teacher's got a big voice and a soft heart. I like that.",
+"I got one answer right, and I've been smiling ever since.",
+"My teacher draws me little pictures. It helps with the scary parts.",
+"I thought I'd be shouted at in lessons. Not a single shout!",
+"Will there be a test? Nobody's said. That's what worries me.",
+"My teacher says I can stop saying sorry now.",
+"My teacher waits while I get my breath. That's a good teacher."
 ],
 "woman": [
 "My teacher knocks before coming in now. So thoughtful.",
 "I sat nearest the door all week. I still learnt plenty.",
-"My teacher clapped for me once. I went under the table."
+"My teacher clapped for me once. I went under the table.",
+"I looked silly in my lessons, and nothing terrible happened!",
+"We go slowly, my teacher and I. Nobody bangs the table.",
+"I dreamt I'd forgotten my whole lesson. I hadn't! Not a word!",
+"I like being taught. Somebody's always right there with you.",
+"Is your head meant to ache from learning? Just checking.",
+"I had a lesson by candlelight, and I didn't look round all evening!",
+"My teacher said well done, and I said pardon? Twice!"
 ]
 },
 "week/I taught somebody": {
@@ -3141,60 +3183,130 @@
 "man": [
 "I got plenty done. I only stopped to check on noises.",
 "I like working beside a whistler. I always know where they are.",
-"My back aches, but look how much I got done!"
+"My back aches, but look how much I got done!",
+"I finished in daylight every day but one. That day I ran.",
+"Same work, same corner, same mug. I had a lovely week.",
+"Everything I work with has its place. Nothing surprises me there.",
+"A mouse watched me work all week. We've got an understanding.",
+"Who else was working late? I was so glad of your light.",
+"I'm putting my feet up. Nobody shout for me till tomorrow!",
+"I worked beside the window all week. I like to see who's coming."
 ],
 "woman": [
 "I sang while I worked. It keeps the quiet off.",
 "I dropped everything twice this week. Somebody sneezed.",
-"They teased me for working with my lamp lit at noon."
+"They teased me for working with my lamp lit at noon.",
+"I worked hard all week, and only shrieked at one delivery.",
+"My hands are tired, my feet are tired, and I'm rather happy.",
+"Working's good for me. I forget to listen for things.",
+"I hung a bell on the door where I work. Much better week!",
+"Thank you for stamping when you came by my work. I noticed!",
+"Can I work somewhere else next week? The draught whispers at me.",
+"I chat to my work while I'm doing it. It's good company."
 ]
 },
 "week/A week without a job": {
 "man": [
 "No work for me, so I learnt whose footsteps are whose.",
 "I'd take any job going. Even the one with the cobwebs.",
-"I've oiled all the creaky hinges. Now can I have some work?"
+"I've oiled all the creaky hinges. Now can I have some work?",
+"I sat with whoever was working. Was I in the way?",
+"I'd be happier with a broom in my hand. Anyone?",
+"Doing nothing makes the nights so long. Give me a job!",
+"I counted the stairs this week. Twice, for something to do.",
+"Everyone else was busy. I waved a lot.",
+"Who needs company while they work? I'm free. I'm very free!",
+"I followed the cook about all week. I got told to sit down."
 ],
 "woman": [
 "With nothing to do, I hear every creak in this place.",
 "No work all week, so I made peace with the rooster.",
-"Can I help somebody? Sitting about alone makes me imagine things."
+"Can I help somebody? Sitting about alone makes me imagine things.",
+"A week of nothing. I've tidied my corner until it shone.",
+"I moved my bed four times this week. Find me a job!",
+"Put me next to somebody busy, and I'll make myself useful.",
+"I was so bored I looked behind the big cupboard. On purpose!",
+"I've plaited everything in this fort that'd hold still.",
+"I got up whenever somebody called a name. It was never mine.",
+"I watched clouds all week. One was a very good rabbit."
 ]
 },
 "week/A week in bed": {
 "man": [
 "I know every beam above my sickbed. One has a face.",
 "All those nights in my sickbed, scared of a coat on a hook!",
-"My legs went soft in that sickbed. Walk with me a bit?"
+"My legs went soft in that sickbed. Walk with me a bit?",
+"It's lonely in a sickbed. I even missed the snoring.",
+"I flinched whenever the healer came in with a tray.",
+"Broth, broth, broth. I never want to see broth again!",
+"Sickbed dreams are horrid. Mine had a goose with hands.",
+"Did anyone look under my sickbed? I couldn't reach.",
+"A whole week lying still, and nothing got me. I'm quite proud.",
+"That sickbed pillow was so good to me. Can I have it?"
 ],
 "woman": [
 "Who left the candle by my sickbed? That was kind.",
 "In the sickbed I kept the blanket right up to my chin.",
-"I had my eyes shut for every bandage. All week!"
+"I had my eyes shut for every bandage. All week!",
+"I called the healer a lot. Mostly I wanted a chat.",
+"You hear everything from a sickbed. Who drops their boots like that?",
+"I asked what was in the medicine. I wish I hadn't.",
+"Fresh air! I'd forgotten the smell of it, after all that bed.",
+"I said I was being a brave patient. The healer was very polite.",
+"I got to know all the shadows round my bed. They're harmless.",
+"My blanket and I need a few days apart."
 ]
 },
 "week/Came home hurt": {
 "man": [
 "Waah! Is it still bleeding? Somebody look for me!",
 "Don't say it's only a scratch. It's got my blood in it!",
-"I got hurt, and I was so loud about it. Sorry, all."
+"I got hurt, and I was so loud about it. Sorry, all.",
+"Oh no, oh no. It's throbbing! Is throbbing bad?",
+"I held somebody's hand when it hurt. I think I squeezed too hard.",
+"I'm not looking at it. You look, and just nod.",
+"I thought I was done for. I was thinking about pancakes.",
+"Can I sleep near the lamp until it's better?",
+"Next job, I'm taking a pillow to hide behind.",
+"It was so quick! I only yelped a moment later."
 ],
 "woman": [
 "There was blood! My blood! I'm all right now. Nearly.",
 "Will it sting? Tell me the truth. No, don't.",
-"They said I'd faint. I didn't, and it really hurts."
+"They said I'd faint. I didn't, and it really hurts.",
+"I keep feeling it happen again. Could somebody talk to me?",
+"Ow! Don't touch it! I know you weren't going to.",
+"I keep saying well done to my poor wound.",
+"It looks worse than it is. That's what I'm telling myself.",
+"Waiting to be hit was worse. At least it's done now.",
+"Clean bandage, hot drink, somebody chatting. Then I'll be all right.",
+"I can't get comfy with this wound. Anybody fancy sitting up?"
 ]
 },
 "week/Healed": {
 "man": [
 "All mended! I was so sure something would fall off.",
 "Will I have a scar? I'd like a small one.",
-"Healed! And I only fainted once, the first day."
+"Healed! And I only fainted once, the first day.",
+"It itched for days while it healed. I thought that meant something awful!",
+"No more stinging ointment! I used to hide from that pot.",
+"I've kept the bandage. Is that odd? It looked after me.",
+"Good as new! I'm walking right round the yard to celebrate.",
+"I was very brave about the last bandage. Ask the healer!",
+"Skin just grows back! Isn't that clever of it?",
+"I can hug everybody again, without shouting mind my bandage!"
 ],
 "woman": [
 "It's healed! I finally looked at it.",
 "I poked it, very gently. It doesn't hurt any more!",
-"The bandage is off, and there's nothing nasty under it!"
+"The bandage is off, and there's nothing nasty under it!",
+"Goodbye, bitter healing tea. I won't miss you one bit.",
+"I can stop asking everyone if it looks funny.",
+"I'm mended! Who wants to dance? A gentle one to begin with.",
+"I went a whole day without worrying about it. It must be better!",
+"I'm keeping one clean bandage in my pocket. It's a comfort.",
+"Somebody bumped right into me, and it didn't hurt a bit!",
+"The scary part's over, and I got through all of it!"
 ]
 },
 "week/Back from working for a client": {
@@ -3237,12 +3349,26 @@
 "man": [
 "Going to bed hungry gives me bad dreams. Is there more food tomorrow?",
 "I'm hungry, but I'm not eating strange mushrooms. Some of them glow!",
-"I'm so hungry. I keep thinking about dumplings."
+"I'm so hungry. I keep thinking about dumplings.",
+"Who's got a crust? I'll swap you a good button.",
+"Such small helpings this week! I licked my plate.",
+"I can't be brave on half a bowl of soup.",
+"I'd go to market for bread. Who'd walk with me?",
+"I went all giddy on the stairs. I need more to eat.",
+"I keep smelling toast. There isn't any toast. Is that bad?",
+"Share it out evenly, that's all I ask. I'll eat slowly."
 ],
 "woman": [
 "I get jumpier when I'm hungry. Is there any bread?",
 "I'm hungry enough to go down to the cellar alone.",
-"I need a proper supper. It's when I feel safest."
+"I need a proper supper. It's when I feel safest.",
+"I had a biscuit hidden for frights. I've eaten it now.",
+"I'd eat turnips. I'd eat cold turnips, and say thank you!",
+"Will there be enough to eat next week? I'd rather know.",
+"I gave the cook my saddest face. It didn't make more soup.",
+"Could we plant something? Beans are quick, aren't they?",
+"Nobody say pie near me. It's not fair!",
+"I feel shaky, and for a change it isn't nerves. I'm hungry!"
 ]
 },
 "week/Nothing to drink": {
@@ -3429,24 +3555,52 @@
 "man": [
 "Let's buy more soon, while the roads are nice and busy.",
 "I like a full shelf. Empty ones echo.",
-"I'm telling you now, calmly, before I find it empty and shout."
+"I'm telling you now, calmly, before I find it empty and shout.",
+"We'll be out of it soon! Who do I say that to?",
+"I've looked twice. There isn't any more hiding at the back.",
+"I checked the stores with a lamp. There's hardly any left!",
+"Could we always have a spare of everything? I'd sleep better.",
+"A bit less each for a few days? I don't mind.",
+"Who writes the shopping list? I've got something for the top.",
+"It's going down faster than I like. Can we get some in?"
 ],
 "woman": [
 "I don't like seeing the bottom of things. Buy more?",
 "I'll go and buy some. Somebody big can come along.",
-"It's running low. I've chalked a line so nobody gets a shock."
+"It's running low. I've chalked a line so nobody gets a shock.",
+"I reached for some, and there was so much nothing there.",
+"We use it every week! What'll we do without it?",
+"I do like market day. Shall I get some more of it?",
+"I thought we had a thief. It's only us, using it up.",
+"Better to fuss about it now than next week, isn't it?",
+"Who's been taking double? I'm not cross. I only wondered.",
+"Running out of things is my least favourite surprise."
 ]
 },
 "week/A new building": {
 "man": [
 "Can we all go in together the first time?",
 "I said hello at the door. Nobody answered. Good!",
-"I love a new place. Nobody's burnt anything in it yet."
+"I love a new place. Nobody's burnt anything in it yet.",
+"I've found all the ways out. Now I can enjoy it!",
+"The roof's still up! I had one ear open for it all night.",
+"No cobwebs anywhere! Can it stay like this?",
+"It's put a new shadow in the yard. I'll get used to it.",
+"Shall we hang a wreath on the new door? It'd look welcoming.",
+"All that hammering's over! My poor nerves can have a rest.",
+"Whoever ends up working in there, I'm coming to visit. Often."
 ],
 "woman": [
 "Does it creak yet? I'd like to learn its noises early.",
 "I'm having my look round at noon, when it's brightest.",
-"Which way do the hinges swing? I've been caught by that."
+"Which way do the hinges swing? I've been caught by that.",
+"I was the third one in! I'm counting that as brave.",
+"Has it got a lamp inside yet? I'll bring one over.",
+"I gave the new wall a pat and wished it luck.",
+"One more lit window to look at when I can't sleep.",
+"Has it got a cellar? Somebody go and see!",
+"Sweep it out quickly, before the spiders hear about it!",
+"Let's have a party in it! Then it'll feel like ours."
 ]
 },
 "week/A building got better": {
@@ -3465,12 +3619,26 @@
 "man": [
 "Tell me honestly what you think. Just say it softly.",
 "My old master said I was too jumpy for this work.",
-"It went bang once while I was making it. So did I."
+"It went bang once while I was making it. So did I.",
+"It began as a mistake, and I was too nervous to stop.",
+"I kept it under a cloth until I was sure of it.",
+"I've never carried anything so carefully. What if I'd sneezed?",
+"What do we call it? I've been calling it sweetheart.",
+"Try it out! I'll stand over there while you do.",
+"I ought to make a spare, in case somebody drops that one.",
+"A new thing, out of my own hands! I'm all warm inside."
 ],
 "woman": [
 "Go on, pick it up. It won't bite, I made it.",
 "Nobody creep up on me. I'm making another.",
-"I made one! Nothing caught fire, and nothing fell on me."
+"I made one! Nothing caught fire, and nothing fell on me.",
+"I prodded it with a stick, and it's perfectly all right.",
+"The fort never had one, and now it does. I did that!",
+"Have a look at it in daylight! It's even better.",
+"Somebody laughed when I said I'd make one. Look at it now!",
+"I've written down every step, with the frightening ones underlined.",
+"Can I show everybody together? I'm too nervous to do it twice.",
+"I shook so much, it nearly came out as something else."
 ]
 },
 "week/We finished somebody's order": {
@@ -6065,6 +6233,1278 @@
 "I snipped the wrong bit. Somebody coughed, and I just snipped.",
 "Unpicking this will take all evening. Will you sit up with me?",
 "It's a nervous sort of seam, isn't it? It won't hold."
+]
+},
+"leave/mod/blood-moon": {
+"man": [
+"I said hello to the red moon. It seemed polite.",
+"Do red moons go away by themselves? Somebody say yes.",
+"Better pay! I'm buying thicker curtains against that moon."
+],
+"woman": [
+"Don't point at the red moon, please. It might notice.",
+"I slept with my blanket over my head. Silly moon!",
+"It's only the moon. It's only red. I'm fine."
+]
+},
+"leave/mod/bounty-on-an-enemy": {
+"man": [
+"I bumped into a bounty poster once and said sorry.",
+"I read that bounty notice through my fingers. It's a lot of gold!",
+"Does it say wanted on that bounty? In big black letters? Brr!"
+],
+"woman": [
+"Who put up that bounty? Somebody even more scared than me!",
+"Bounty hunters! Us! Wait till my brother hears.",
+"I hope whoever pays out the bounty has a kind face."
+]
+},
+"leave/mod/dread-fog": {
+"man": [
+"Sing something, somebody! This fog's too quiet.",
+"I keep saying good morning to shapes in this fog.",
+"Twice the pay? I've earned that just walking into this fog."
+],
+"woman": [
+"Something touched my neck! Oh. It's just fog.",
+"Call your names out now and then! I hate this fog.",
+"Is anyone else tired already? It's this horrid fog."
+]
+},
+"leave/mod/enemy-on-the-rise": {
+"man": [
+"More of them, and stronger? Who's been feeding them?",
+"I liked it better when they were rare!",
+"Last month I'd never heard of them. I slept beautifully last month."
+],
+"woman": [
+"How many is lots? Ten? Please say ten.",
+"People must be bolting their doors early, with so many about.",
+"Even the baker's heard how many there are now. I felt less silly."
+]
+},
+"leave/mod/faction-s-region": {
+"man": [
+"Do they have big dogs in that land? Just asking.",
+"I'll be so polite over there. I'll jump, then bow.",
+"What counts as rude over there? I yelp at sneezes."
+],
+"woman": [
+"If I shriek over there, tell them it's our custom.",
+"I've practised my hello for their land. No wobble at all!",
+"Will their lords mind if I hold on to somebody's sleeve?"
+]
+},
+"leave/mod/land-in-danger": {
+"man": [
+"Somebody there's hiding under a bed. I know how that is.",
+"I know what it's like, listening for noises all night. Hurry up!",
+"They'll be so glad to see us. I would be!"
+],
+"woman": [
+"They asked for help and got me. I'd better be brave!",
+"Nobody there's had a good night's sleep. Come on, everyone!",
+"I've packed extra candles for them. Long nights, when you're afraid."
+]
+},
+"leave/mod/land-s-good-week": {
+"man": [
+"A place where everybody's happy! Finally, a job for me.",
+"All that money there. I hope nobody's bought fireworks.",
+"I jump less where folk are laughing. This week, that's there!"
+],
+"woman": [
+"Good week there, good pay for us. I like this one!",
+"Ask them what went right this week! I'd love to know.",
+"I bet they leave their doors open there this week. Imagine!"
+]
+},
+"leave/mod/ambush": {
+"man": [
+"Nobody tap me on the shoulder today!",
+"Should we whistle, so they know we know?",
+"Throw a pebble in ahead of us! I do that with cupboards."
+],
+"woman": [
+"Is it still an ambush if we know? That's better, isn't it?",
+"If I yell at a pigeon, sorry. I'm watching for ambushes.",
+"My ears hear a mouse two rooms off. I'll listen for them!"
+]
+},
+"leave/mod/ethereal": {
+"man": [
+"Half mist? Which half does the grabbing?",
+"I once threw my boot at some mist. Straight through!",
+"Don't let one drift through me! Ugh, no, no!"
+],
+"woman": [
+"What if I breathe some of them in?",
+"I'll wave my hand through one. Quickly. Then never again.",
+"I blew on my tea this morning and thought of them. Ugh!"
+]
+},
+"leave/mod/fast": {
+"man": [
+"I dodged a falling plate once. How much quicker are they?",
+"Two blows each? I'll still be flinching from the first!",
+"I blink a lot when I'm nervous. They'll get three in!"
+],
+"woman": [
+"I flinch fast. That's got to help, this time!",
+"I can't even keep track of a wasp, and these are quicker!",
+"Stand back to back with me! They can't get round us both."
+]
+},
+"leave/mod/fire-touched": {
+"man": [
+"I've brought two full flasks. One's for putting me out.",
+"They burn you just by hitting? That's not fair!",
+"I sit well back from the hearth as it is! Now this."
+],
+"woman": [
+"A candle spat at me yesterday and I yelped. Now fire people!",
+"If my sleeve's smoking, shout! Don't just point.",
+"I blow on my soup for ages. What do I do about them?"
+]
+},
+"leave/mod/frenzied": {
+"man": [
+"What got them so worked up? Not us, I hope.",
+"All that raging must be tiring. Can't we wait till they nap?",
+"Somebody hum something soothing when they start! For me, I mean."
+],
+"woman": [
+"Maybe something frightened them mad. I'd understand that.",
+"I can't even watch a kettle boil over. Now a whole frenzy!",
+"When they go wild, look at my face and nod. That'll help."
+]
+},
+"leave/mod/frost-touched": {
+"man": [
+"Somebody rub my back if I come over all icy.",
+"I've got a pot of ginger for after. Ginger thaws anybody.",
+"What if my eyelashes stick together? I'd think it was night!"
+],
+"woman": [
+"Icicles make me walk in the road. Now they've got arms!",
+"Is it a tingle, or does it go numb? I'd prefer a tingle.",
+"Which melts quicker, them or me? I've brought a flask of hot broth."
+]
+},
+"leave/mod/herculean": {
+"man": [
+"They could pick me up! I don't like being picked up.",
+"How big are they? Show me with your hands. No, smaller!",
+"I'm standing behind something heavy. Heavier than that!"
+],
+"woman": [
+"If one of them lifts a tree, I'm allowed to shout.",
+"I carried two full buckets yesterday. I'm a bit strong too!",
+"Mind out if they throw the furniture! Strong ones do that."
+]
+},
+"leave/mod/hex-skinned": {
+"man": [
+"A hex on their skin? Is it catching?",
+"I've got my lucky button, in case that hex likes me.",
+"Wash your hands after! That's a real curse they've got."
+],
+"woman": [
+"I won't even step on a crack, and they're wearing a hex!",
+"An old neighbour hexed our gate. I climbed the wall for a year.",
+"Could I hit the hexed ones with something long? Like a broom?"
+]
+},
+"leave/mod/iron-skinned": {
+"man": [
+"Hitting iron makes such a clang. I'll jump every time!",
+"Poor things, iron all over. How do they scratch?",
+"I bumped into an iron stove in the night. It won."
+],
+"woman": [
+"Imagine one of them sitting on you. Iron! Eek!",
+"Even iron gates scare me, and these ones walk!",
+"Take turns hitting that iron. It's hard on the wrists."
+]
+},
+"leave/mod/ironclad": {
+"man": [
+"Empty armour gives me the shivers. This lot's got somebody in!",
+"At least we'll hear them clanking. I like a warning.",
+"What if they all fall over together? The noise! I'd die!"
+],
+"woman": [
+"Do we knock on the armour first? I would.",
+"All that armour! Maybe they're scared too.",
+"Everything's covered up? I can't tell if they're cross!"
+]
+},
+"leave/mod/mirrored": {
+"man": [
+"So they're like a wall when you throw a ball at it?",
+"A healing prayer wouldn't hurt, would it, if it came back?",
+"Anyone casting today, squeeze my arm beforehand. I'll shut my eyes."
+],
+"woman": [
+"Whoever's casting, duck straight afterwards! I'll duck with you.",
+"I shouted down a well, and it shouted back. This is worse!",
+"Which of you does the magic? I'll bring you a cushion to hold."
+]
+},
+"leave/mod/poisonous": {
+"man": [
+"I read every label twice. Nobody's put a label on them!",
+"Which colour do you go? Green? I'd want to be warned.",
+"I'm walking home behind whoever got scratched. In case they topple."
+],
+"woman": [
+"If one scratches me, tell me it's tiny.",
+"Nobody lick your fingers today! They're poisonous.",
+"I'll look you over for scratches, and you look me over."
+]
+},
+"leave/mod/radiant-skinned": {
+"man": [
+"One of those would make a good night light. A friendly one.",
+"I say my prayers to a light like that! This is awkward.",
+"If it's holy, will it mind that I'm shaking?"
+],
+"woman": [
+"I always feel safe near holy light. Now I'm all muddled.",
+"Will it go out all at once? Warn me, I'll hold somebody.",
+"Such a lovely light, and it's on them. What a waste!"
+]
+},
+"leave/mod/regenerating": {
+"man": [
+"You hit one, you look up, and it's fine again? That's horrible!",
+"I'd want that for myself. I'm forever bumping into things.",
+"Nobody stop to ask if they're all right! They will be."
+],
+"woman": [
+"Do they get a scab first? Ugh, why did I ask!",
+"So when they stop bleeding, that's bad? Oh, I hate that.",
+"Hit the same spot, everyone! Don't give it a chance to close."
+]
+},
+"leave/mod/resistant": {
+"man": [
+"You hit them and they just stand there? That's so creepy!",
+"I stamped on a beetle, and it just walked on. Like them!",
+"I'm bringing my loudest yell. Maybe they can't shrug that off!"
+],
+"woman": [
+"Don't lose heart if they barely notice! I'll cheer for you.",
+"I bet they don't hop about when they stub a toe.",
+"Do they shrug off a fright as well? Lucky things!"
+]
+},
+"leave/mod/storm-touched": {
+"man": [
+"Count after the flash, I was told. Does that work here?",
+"A wool blanket shocked me once. These do it on purpose!",
+"I get a shock off door handles. I still poke them beforehand."
+],
+"woman": [
+"Do they rumble first? I'd like it if they rumbled.",
+"No standing under trees with them! That's the lightning rule.",
+"If I twitch all evening, be kind. It's the lightning."
+]
+},
+"leave/mod/strong": {
+"man": [
+"I don't mind saying it. I'd rather they hit softer.",
+"I'm stuffing a cushion up my front. Laugh all you like!",
+"Somebody big go ahead of me! I'll cheer you on."
+],
+"woman": [
+"A thump or a wallop? I want to be ready.",
+"I took a door in the face and lived. Let them hit!",
+"One good thump and I'll see stars. At least stars are pretty."
+]
+},
+"leave/mod/thorns": {
+"man": [
+"I can't pick a rose without a fuss. Now these!",
+"Who's good with thorns? Be gentle. I look away.",
+"I got stuck in a gooseberry bush. This'll be worse."
+],
+"woman": [
+"I've got tweezers! Everybody gets a turn after the thorns.",
+"Hedgehogs are prickly too, and they're darlings. I'll think about hedgehogs.",
+"Can't we throw a thick blanket over the spiky ones?"
+]
+},
+"leave/mod/tough": {
+"man": [
+"Twice as long? That's a long time to be brave.",
+"I'm scared for the start. After that I'm mostly tired.",
+"I had a walnut like that. It took me all winter."
+],
+"woman": [
+"I get braver the longer it goes on. By evening I'm marvellous.",
+"If they won't go down, can we take turns being scared?",
+"They sound like my old door. It took three of us to shift."
+]
+},
+"leave/mod/undying": {
+"man": [
+"Only once, though? They only get up once? Good.",
+"I'm counting them as we go. Up, down, up, down!",
+"I was just going to be brave for one go each!"
+],
+"woman": [
+"I'm not stepping over any of them. They get up!",
+"Somebody watch the bodies while I catch my breath!",
+"Put something heavy on them after! A cart, or two carts."
+]
+},
+"leave/mod/vampiric": {
+"man": [
+"I ate a lot of garlic this morning. Sorry, everyone.",
+"I've buttoned everything up to my chin. They'll have to ask!",
+"They drink, and then they're well again? Ugh, like a leech with legs!"
+],
+"woman": [
+"Drinking people! Couldn't somebody offer them some milk?",
+"Pull me away if one starts drinking! I'll just freeze.",
+"If one's drinking from you, I'll hit it with my shoe!"
+]
+},
+"leave/odd/alchemy": {
+"man": [
+"What colour means it's about to go bang?",
+"Bubbling's a friendly noise, as long as it stays in the bottle.",
+"Is it meant to smoke? I'll be asking that all day!"
+],
+"woman": [
+"Read me the label before you pull the cork, please!",
+"I love the smell of lavender powder. Will there be some?",
+"I'll stir, if somebody stands there and says that's normal."
+]
+},
+"leave/odd/animal-handling": {
+"man": [
+"Wet noses are fine by me. It's the teeth behind them.",
+"I'll bring carrots. Flat hand, thumb in, eyes shut.",
+"Could I hold something small? A rabbit, or a slow hen?"
+],
+"woman": [
+"Frightened animals need a quiet voice. So do I.",
+"A duck chased me all round a pond. Let's hope for rabbits.",
+"Ask before you stroke it! Nobody likes a sudden hand."
+]
+},
+"leave/odd/artistry": {
+"man": [
+"Sing something cheerful! Nothing where everybody dies.",
+"I always cover my eyes at the scary bit of a play.",
+"Warn me before the drums, musicians!"
+],
+"woman": [
+"Painted eyes follow you round a room. Paint them shut!",
+"Painting! I'd like to do the sky. Nothing lurks in a sky.",
+"I know a lullaby with all the wolves taken out."
+]
+},
+"leave/odd/athletics": {
+"man": [
+"Stretch your legs, all of you! I pulled something last time.",
+"I'll hold the ladder. Nobody look at my face while you climb!",
+"Lift with your knees! I always forget, and then I yelp."
+],
+"woman": [
+"How high is the climbing? Low climbing's nice too.",
+"Whoever's lifting, shout before you drop it!",
+"Carry me over your shoulder, strong ones, if my legs stop!"
+]
+},
+"leave/odd/cooking": {
+"man": [
+"Lobsters look at you. Can we cook something that doesn't?",
+"Lids on when the fat spits, cooks! I always jump.",
+"Let's cook porridge. Porridge never surprises anyone."
+],
+"woman": [
+"A cooking job? Lovely! Nothing roars in a kitchen.",
+"Smell the milk before it goes in! Promise me.",
+"I'll do the stirring. Slow circles make my heart go quiet."
+]
+},
+"leave/odd/crafting": {
+"man": [
+"Could you build it so it doesn't creak?",
+"Test it with a sack of flour! Then I'll stand on it.",
+"Could it have a little window, so you can see who's knocking?"
+],
+"woman": [
+"Nail it properly! My shelf fell, and I thought we'd been attacked.",
+"I'll pass you the nails. One by one. Pointy end to me.",
+"Whatever we build, can it have a good strong latch?"
+]
+},
+"leave/odd/doctor": {
+"man": [
+"Is there blood in it, or is it mostly coughs?",
+"I know a story that takes your mind off needles. It's long.",
+"I can do a sling! Slings don't drip."
+],
+"woman": [
+"I'm fine with bandages, as long as they're clean ones.",
+"Someone poorly's waiting for us. Let's bring them something sweet.",
+"I'd do the soup and the pillows. Somebody else can do the stitches."
+]
+},
+"leave/odd/intimidation": {
+"man": [
+"You want somebody frightened? I can show them how it looks.",
+"I hope they're like me. One boo and it's done!",
+"I know which floorboard noise is the worst. Use that one!"
+],
+"woman": [
+"Let's frighten them quickly and then be nice again.",
+"Whisper at them! Whispering's far worse than shouting. Trust me.",
+"I can do an owl. Owls empty a room, you know."
+]
+},
+"leave/odd/leadership": {
+"man": [
+"Somebody has to say don't panic. Could it be you?",
+"Who do I stand behind when the orders start?",
+"What if everyone runs the wrong way? Who shouts then?"
+],
+"woman": [
+"Please don't bark the orders! I'll salute the wrong way.",
+"I told a whole room to hush yesterday. They did it!",
+"What do you do when everybody looks at you at the same moment?"
+]
+},
+"leave/odd/lore": {
+"man": [
+"Old legends always have a monster in. Find us a nice one!",
+"I like the bits about harvests. Nobody's ever eaten in those.",
+"Old books creak when you open them. Did you ever notice?"
+],
+"woman": [
+"Books are my sort of job. They stay shut till you're ready.",
+"Which legend is it? Please, not the one with the well.",
+"Somebody gets walled up in every old legend. Why is that?"
+]
+},
+"leave/odd/mining": {
+"man": [
+"Rocks don't bite. I keep telling myself that about mines.",
+"Has anybody brought a canary? I'd like to hold it.",
+"I'll count everybody in, and I'll count everybody out!"
+],
+"woman": [
+"Was that rumble us or the rock? I'll ask that a lot.",
+"Take a string down with you, and I'll hold the other end!",
+"Stone dust makes me sneeze, and a sneeze echoes like a dragon."
+]
+},
+"leave/odd/nature": {
+"man": [
+"Plants are nice. They never come up behind you.",
+"Some roots look like little people. Pull those up yourselves!",
+"Dandelions are easy. You blow, and nobody gets hurt."
+],
+"woman": [
+"A bramble grabbed my sleeve and I begged it for mercy.",
+"I stroke moss. It's the safest thing in the whole wood.",
+"Does anything live in that root? I'd like to ask it to leave."
+]
+},
+"leave/odd/negotiation": {
+"man": [
+"Will there be a long silence? I always fill them.",
+"I rehearsed asking for more. It came out as thank you.",
+"Can I be the one who pours the water? I'm good at that."
+],
+"woman": [
+"Ask for a bit more than feels polite. I never can!",
+"Shake hands at the end, everyone! That's my favourite part.",
+"If they thump the table, hold my hand under it!"
+]
+},
+"leave/odd/roguery": {
+"man": [
+"My ears go hot when I fib. Don't ask me anything!",
+"Which floorboards creak? Somebody must know!",
+"What if a cat sees us? Cats stare so."
+],
+"woman": [
+"What if we break in and they're nice?",
+"I sneaked past a sleeping dog last week. Ask me anything!",
+"Creeping about, I'm used to. I do it so nobody hears me!"
+]
+},
+"leave/odd/smithing": {
+"man": [
+"I count the hammer blows. Then none of them surprise me.",
+"Could a smith make me a little whistle? For emergencies.",
+"Who's got the thickest gloves? Whoever it is, you hold it."
+],
+"woman": [
+"Tongs, smiths! Always tongs! Think of your fingers.",
+"Could a smith see to my hinge after? It howls.",
+"I like it when the metal goes orange. From over here."
+]
+},
+"leave/odd/survival": {
+"man": [
+"Are any of the tracks bigger than my foot?",
+"Berries, water, somewhere dry. Then I'd like a wall, if possible.",
+"Make the fire a big one! Big enough to see faces by."
+],
+"woman": [
+"Someone teach me which howl is just the wind.",
+"Which way did those tracks go? The other way? Good!",
+"I've packed a whistle, a blanket and a bun. Ready for the wild!"
+]
+},
+"leave/odd/tailoring": {
+"man": [
+"My coat on its hook frightened me. Sew friendlier coats!",
+"Thimbles on, everybody! I can't look at a pricked finger.",
+"Will there be any leftover cloth? I'd like a cushion."
+],
+"woman": [
+"Sewing's peaceful. The loudest thing is the scissors.",
+"Knot it twice, tailors! I hate the sound of ripping.",
+"I sewed my own blanket. There's room to hide two."
+]
+},
+"leave/odd/catfolk": {
+"man": [
+"When catfolk ears go flat, I want to know why!",
+"What does the client want catfolk for? Something quiet, I hope!",
+"Somebody tell me about the catfolk market. The sunny parts."
+],
+"woman": [
+"Somebody's tail brushed my leg and I yelled. Sorry, catfolk!",
+"Even catfolk can miss a jump. I always look away!",
+"Catfolk are so good on rooftops. I can barely look at a roof!"
+]
+},
+"leave/odd/dragonkin": {
+"man": [
+"Dragonkin look so stern, and then they're lovely. I like that.",
+"Nobody can creep into a dragonkin vault. I'd sleep so well!",
+"Watch those horns in doorways, dragonkin! I can't look."
+],
+"woman": [
+"The client wants dragonkin. Somebody big can knock, then!",
+"Those vault doors go boom! Close them softly, dragonkin.",
+"My savings would feel safe with dragonkin. All six coins."
+]
+},
+"leave/odd/easterner": {
+"man": [
+"Easterners stay calm, people say. I keep practising!",
+"They want Easterners. Let's all be on our best behaviour!",
+"Such neat handwriting, those Easterners. Could someone label my jars?"
+],
+"woman": [
+"Easterners, is there an old book about being brave?",
+"I like how Easterners plan things. Nothing jumps out of a plan.",
+"Nobody bang an Empire gong near me. Please, Easterners!"
+]
+},
+"leave/odd/elf": {
+"man": [
+"Centuries of noises in the night, elves! How do you cope?",
+"Those great elf trees creak, don't they? It's only creaking.",
+"It's elves they want. I'll try to walk quietly as well."
+],
+"woman": [
+"Elf trees are so high! I'd want the bottom branch.",
+"Say something, elves! It's so peaceful, I'm getting nervous.",
+"It's so hushed round elves, my stomach always rumbles."
+]
+},
+"leave/odd/northerner": {
+"man": [
+"Longships have such angry faces on. Northerners, carve a smile!",
+"Snow makes everything so quiet. I like that about the North.",
+"Northerners, tell me a saga where the monster goes home."
+],
+"woman": [
+"Bears, axes, icy water. Northerners must have good nerves!",
+"Slap my back gently, Northerners! Last time I nearly fell over.",
+"A client asking for Northerners! I hope it's for their knitting."
+]
+},
+"leave/odd/orc": {
+"man": [
+"Orcs laugh so suddenly! I jump, and then I laugh too.",
+"I feel safe around orcs. Who'd bother us?",
+"They want orcs! Will there be war drums? I'll plug my ears."
+],
+"woman": [
+"An orc wished me good morning and I dropped my breakfast.",
+"Warn me when you orcs start singing! I'd like to join in.",
+"An orc patted me on the head. I was shorter for a week!"
+]
+},
+"leave/odd/southerner": {
+"man": [
+"You do the swimming, Southerners! I like to feel the bottom.",
+"Southerners talk to everybody. I'm never lonely near them!",
+"Seagulls! Nobody warns you about the seagulls in the Isles!"
+],
+"woman": [
+"They want Southerners? I'll collect shells, if there's a beach.",
+"Hold the boat still while I get in, Southerners!",
+"Southerners, are there whales? How close do they come?"
+]
+},
+"leave/odd/westerner": {
+"man": [
+"Westerners build such thick walls. I do love a thick wall.",
+"Knights lower their visors and I forget my own name.",
+"Drawbridges! I always run the last bit. What if it goes up?"
+],
+"woman": [
+"Westerners, is a moat deep? Does anything live in it?",
+"Would a knight mind if I hid behind the horse?",
+"A Western knight picked up my glove. I still think about it!"
+]
+},
+"leave/odd/wolfkin": {
+"man": [
+"Wolfkin, is there room in the pack for a jumpy one?",
+"Wolfkin noses know who's at the door. I could use one!",
+"Wolfkin sleep in a heap, don't they? I've never heard of anything cosier."
+],
+"woman": [
+"Wolfkin tails tell you when there's trouble. I watch them closely!",
+"Nobody growl for fun today, wolfkin! I always believe it.",
+"Lonely jobs are the worst. Lucky it's one for wolfkin!"
+]
+},
+"leave/land/desert": {
+"man": [
+"Can sand really swallow somebody whole? How slowly?",
+"I've counted my water twice already. Desert nerves!",
+"Desert sun! Finally, somewhere with no gloomy corners.",
+"I've tied a scarf on for the sand. Does it bite, flying sand?",
+"Vultures go round and round. Everybody look lively!"
+],
+"woman": [
+"Which side of a dune do snakes sleep on?",
+"Deserts show you lakes that aren't real. I fall for every one.",
+"Desert nights are freezing! Who'll share a blanket with me?",
+"Sand gets in my ears, and then everything sounds like whispering.",
+"I'd love to see a cactus flower. From arm's length."
+]
+},
+"leave/land/forest": {
+"man": [
+"An acorn hit me and I put both hands up.",
+"Moss everywhere! I can fall over in comfort.",
+"That knocking is a woodpecker. Say it with me, woodpecker!",
+"Somebody walk behind me in the forest. I don't like it empty.",
+"I talk to squirrels. It's the big rustles I don't answer."
+],
+"woman": [
+"I love birdsong. It's when the birds stop that I grab somebody.",
+"Has anybody ever met a friendly badger?",
+"Ferns, moss, little birds! I do like a forest by day.",
+"I patted a stump in the woods. I'd thought it was a dog.",
+"Trees, be good to us today! I always ask them."
+]
+},
+"leave/land/hills": {
+"man": [
+"Sheep cough like old men in the night. Remember that!",
+"Any rams up there? They stare at me so.",
+"My legs ache on hills, but my nerves have a holiday.",
+"I'm singing on the way up. It warns the cows.",
+"Those far hills look soft as pillows. I could live up there!"
+],
+"woman": [
+"Don't race me down the slope! I can't stop, I only shout.",
+"Sheep run from everything. I'll feel very at home there.",
+"A lamb fell asleep on my foot up there. Best day ever.",
+"What's over the next hill? Somebody go up and look!",
+"I get a stitch going up, and a fright coming down."
+]
+},
+"leave/land/jungle": {
+"man": [
+"Creepers look like snakes, and snakes look like creepers. Who arranged that?",
+"Rain on big leaves, I can sleep through. Jungle noises, though!",
+"Will somebody check my back for leeches tonight? Gently!",
+"Monkeys throw things. I'm bringing bananas, to make peace.",
+"Jungle flowers that eat flies! How big do they get?"
+],
+"woman": [
+"Lift big leaves with a long stick! Something always lives underneath.",
+"I've mended every hole in my insect net. Twice over.",
+"Imagine, butterflies as big as plates! I'd duck, but I'd love it.",
+"In the jungle, don't hum near my ear! I'll slap you.",
+"I'm bringing a fly swatter and a very brave face. Jungle, here I come!"
+]
+},
+"leave/land/marsh": {
+"man": [
+"A frog plopped in and I grabbed a stranger's hand.",
+"My long stick goes into that mud ahead of me!",
+"What makes the bubbles in black water?",
+"Reeds are so tall. I'll shout my name every few steps!",
+"Midges love me. Stand by me and they'll leave you alone."
+],
+"woman": [
+"Something in the marsh goes boom at night. It's a bird!",
+"I've just remembered eels. Marshes have eels!",
+"If it grabs your boot, it's only mud. Wriggle your toes!",
+"I like the tiny frogs. The ones that'd fit a thimble.",
+"Give the black pools a wide berth! I don't like their faces."
+]
+},
+"leave/land/mountains": {
+"man": [
+"Nobody say look down! Nobody even say don't look down!",
+"Echoes answer back up there. I never know what to say.",
+"Mountain path? I'll have the wall side, thanks.",
+"Loose stones always go just when I do. Listen out for me!",
+"Hands and knees on the narrow bits! Who's with me?"
+],
+"woman": [
+"No sneezing under loose rocks, everybody!",
+"I crossed a high ledge on my bottom. I still crossed it!",
+"It's the thin air that makes my heart thump. Mostly.",
+"Eagles are lovely until their shadow goes over you.",
+"Up there the clouds come in and sit with you. Imagine!"
+]
+},
+"leave/land/plains": {
+"man": [
+"Grass, sky, more grass. My shoulders have come down already.",
+"Where do I hide if there isn't one tree?",
+"Larks burst out of that grass right by your feet. Be warned!",
+"The wind says my name out there. Does it say yours?",
+"It's so open out there, I feel like a button on a plate."
+],
+"woman": [
+"No corners! A whole land with no corners in it!",
+"One dot on that flat horizon will worry me all afternoon.",
+"Such a big sky! I hold on to the grass sometimes.",
+"A long flat walk! I'll plait grass bracelets for everybody.",
+"Grasshoppers go off under my feet like crackers! Every step!"
+]
+},
+"leave/land/riverlands": {
+"man": [
+"A fish touched my ankle at a ford. I was out like lightning!",
+"Stone bridges, I trust. Wooden ones talk under your feet.",
+"Swans hiss! They look so lovely, and then they hiss!",
+"Camp by a stream! It covers up all the other noises.",
+"How deep is a ford, exactly? Knees? Ankles?"
+],
+"woman": [
+"Cows in the river meadows always follow me. What do they want?",
+"I leaned on a post by the river. It was a heron!",
+"I want to feed the ducks. Ducks are never up to anything.",
+"Somebody hold my boots while I paddle! Only up to here.",
+"Does the ferry tip? I always sit exactly in the middle."
+]
+},
+"leave/land/savanna": {
+"man": [
+"What does a lion do when it's full? Sleep?",
+"Watch the giraffes! They'll spot a lion long ahead of us.",
+"That grass is taller than a lion! Who let it grow?",
+"An ostrich looked at me and I gave it my lunch.",
+"Everything there can outrun me. I've thought it through."
+],
+"woman": [
+"Who's sitting up for lions? I'll bring you something warm.",
+"When the herds run, the ground shakes. Grab my arm!",
+"What's a lion's yawn like? I'd mistake it for the other thing.",
+"Warthogs! They run with their tails straight up. I love them.",
+"Can we camp far from the waterhole? Everybody drinks there at night."
+]
+},
+"leave/land/taiga": {
+"man": [
+"Pines groan in the frost. It's only wood, stretching.",
+"I'm sleeping right by the fire. Wolves hate fire, I've heard.",
+"Pine cones! I'll fill my pockets and burn them all night.",
+"Pines all look alike. Scratch a smiling face on some!",
+"Somebody stay up with me! The nights are so long there."
+],
+"woman": [
+"Big paw prints in the snow! I step round them politely.",
+"The pines are so silent, I can hear myself blink.",
+"Reindeer have such kind faces. Point one out to me!",
+"Snow fell off a branch behind me, and I ran half a mile.",
+"How many pines before we see a chimney? I love a chimney."
+]
+},
+"leave/land/tundra": {
+"man": [
+"Tundra wind knocks on the tent like a visitor. Don't answer!",
+"Rope us together for the snowstorms! I'm not getting lost alone.",
+"Not one bush out there? What if I need a bush?",
+"I'm building a little snow wall round my bed.",
+"I've got goose fat for noses. Everybody gets a dab!"
+],
+"woman": [
+"I got a fright from footprints in the snow. They were mine.",
+"Warm stones in your pockets, everyone! My trick for frozen ground.",
+"I'll make a snowman by the tent. Then somebody's on guard.",
+"Is that howling the wind? We'll all say it's the wind.",
+"I want to see the lights in the sky! Green ones, they say."
+]
+},
+"leave/land/volcanic": {
+"man": [
+"Smoke out of the ground! Ground shouldn't do that.",
+"How fast is lava? I can run pretty fast myself.",
+"I'd love a warm rock to sleep on. Black, not glowing.",
+"My brother said the floor was lava. I believed him for days.",
+"Will it warn us? A small puff, perhaps?"
+],
+"woman": [
+"Poke that black crust with a stick! It might be soft underneath.",
+"All that lava glowing at night! I won't need my candle.",
+"Soft grey ash on everything. I'd draw a flower in it.",
+"I'd like to toast some bread there. At the very edge.",
+"Which way would it flow? I want to stand the other way."
+]
+},
+"leave/land/wasteland": {
+"man": [
+"Old helmets roll about in the wind there. I can't bear it!",
+"Say good evening to the old battlefield. It can't hurt.",
+"I've brought flower seeds. Somebody should plant something there.",
+"A broken wall looks just like somebody standing. Wave anyway!",
+"What do you whistle in a wasteland? Something cheerful, I think."
+],
+"woman": [
+"Don't kick anything round out there! It might've been somebody.",
+"Not even a beetle lives there? That's too empty, even for me!",
+"Grey ground, grey walls. I've packed my brightest blanket.",
+"Walk round the old battle graves, not over them! I do.",
+"An old doorway with no house left. I'd still knock."
+]
+},
+"leave/land/waterside": {
+"man": [
+"Seaweed wrapped round my leg and I fought it. I won!",
+"A wave chased me up the beach! It does that all day!",
+"Which shells have somebody living in them? Best ask.",
+"Jellyfish! Look down when you paddle, everyone!",
+"Salt air makes me brave. I'll go in up to my ankles."
+],
+"woman": [
+"Gulls steal food right out of your hand! Mine's staying covered.",
+"I'll build a sand fort, with a wall against crabs.",
+"How far out does the sea get deep? I like to know.",
+"Lighthouses are my favourite. Somebody's always up with the light on!",
+"I want to fill a jar with sea glass. It's so smooth and harmless."
+]
+},
+"building/alchemy-lab": {
+"man": [
+"Lids on the bubbling ones! I don't trust a bubble.",
+"Could I start with the soap? Soap never blew anybody up."
+],
+"woman": [
+"Acid goes on the bottom shelf, then. It can't fall on me there.",
+"Alchemist? I'll work by the door, and I'll love it there."
+]
+},
+"building/apothecary": {
+"man": [
+"So many little jars! I'll draw a smile on the safe ones.",
+"I faint at leeches. Salves, though, I'd love to make salves!"
+],
+"woman": [
+"Making medicine, and no patients bleeding? That suits me very well.",
+"Something for the shakes! Half the fort won't admit they need it."
+]
+},
+"building/armory": {
+"man": [
+"Armour needs dusting too? I'll say who I am as I go in.",
+"Is there a stool in there? I'll polish sitting down, well back."
+],
+"woman": [
+"I've never cut myself on a cloth. Hand me the cloth!",
+"It's so shiny in there! I keep spotting somebody, and it's me."
+]
+},
+"building/atelier": {
+"man": [
+"A jewellery box that doesn't snap at your fingers. I'll make that.",
+"Can I paint small, kind things? Ducks, mostly."
+],
+"woman": [
+"Rugs! Thick ones, so nobody's footsteps startle me.",
+"No snakes on the bracelets! Everybody does snakes. I'm doing daisies."
+]
+},
+"building/bathhouse": {
+"man": [
+"I'll knock when I bring the towels. Loudly. Twice.",
+"Is the water too hot? I'll test it with one toe."
+],
+"woman": [
+"Slippery floor! I'll put mats down. I've gone flying on soap.",
+"Can I have the lavender soap? It calms everyone. It calms me."
+]
+},
+"building/brewery": {
+"man": [
+"Every popping cork sends me to the floor. I'll get used to it.",
+"Apple juice to begin with. Juice doesn't make anyone shout."
+],
+"woman": [
+"Could I try a pear wine? Pears are such gentle things.",
+"Does beer explode? Somebody said so. I've thought of nothing else."
+]
+},
+"building/broker-s-hall": {
+"man": [
+"Could I teach them songs instead? Obedient songs?",
+"You've seen me with a wasp. And I'm to be feared?"
+],
+"woman": [
+"Handler? I'd keep asking the captives if they're all right.",
+"I raised my voice at a goat, and I said sorry to it after."
+]
+},
+"building/captive-market": {
+"man": [
+"The captives will look at me, and I'll look at my shoes.",
+"I'd hide the captives under my bed. I'd have to move out."
+],
+"woman": [
+"I'm bringing blankets, at least. That market must be terrifying for them.",
+"I'd give them my seat and my lunch. I'm no trader, am I?"
+]
+},
+"building/colosseum": {
+"man": [
+"Gladiator? Me? Out there, with the gate shut behind me?",
+"Is there a door on my side? One I can reach quickly?"
+],
+"woman": [
+"When the crowd roars, is that good? It sounds like a bear.",
+"Could I wave to someone I know? Will you sit near the front?"
+]
+},
+"building/common-room": {
+"man": [
+"I'll do the voices. All the animals, except the bear.",
+"I can juggle two apples. Three, if nobody claps."
+],
+"woman": [
+"Everybody together, and music! That's my favourite part of any day.",
+"I could teach them all a clapping game. Soft clapping."
+]
+},
+"building/dormitory": {
+"man": [
+"That bedroom door gets oiled today. Nobody needs a creak at midnight.",
+"Every bed gets a sprig of lavender. It's good for bad dreams."
+],
+"woman": [
+"May I leave a little lamp by the beds at night?",
+"I know who talks in their sleep here. I'll be kind about it."
+]
+},
+"building/embassy": {
+"man": [
+"Is there somebody to walk me to the border, at least?",
+"I'll learn every greeting there is. Then I can't be caught out!"
+],
+"woman": [
+"Where do envoys sleep? Somewhere with friendly neighbours?",
+"I'll write to you from every inn. So you know I got there."
+]
+},
+"building/farm": {
+"man": [
+"Peas! I love shelling peas. Can we grow lots of peas?",
+"Something rustles in the corn. Every year! I'll sing at it."
+],
+"woman": [
+"Worms are all right. It's earwigs I have words with.",
+"I'll wear gloves for the nettles and boots for the slugs."
+]
+},
+"building/garden": {
+"man": [
+"Garden statues give me such a start. Could ours be a hedgehog?",
+"I trod on a rake, and it hit me. I'll stand them up."
+],
+"woman": [
+"Sweet peas by the gate! You'll smell them as you come in.",
+"Frogs in the pond are fine, if they'd say when they're coming."
+]
+},
+"building/guild-hall": {
+"man": [
+"Gladly! But who bangs the table when the hall gets noisy?",
+"The whole company in one room! I never feel safer."
+],
+"woman": [
+"Can I have a little bell? I can't shout over everybody.",
+"I'll light the hall early. Nobody should walk in on shadows."
+]
+},
+"building/hunter-s-lodge": {
+"man": [
+"You'll get mushrooms from me. Mushrooms don't have a mother nearby.",
+"I'll set off after breakfast and be back while it's light. With trout!"
+],
+"woman": [
+"Pheasants fly up right in your face! I'll bring you one, though.",
+"Can I do the fishing? I like sitting and looking at water."
+]
+},
+"building/infirmary": {
+"man": [
+"I might feel faint. I'll still finish the bandage, I promise.",
+"Somebody fetch me a chair, and I'll treat anyone you like."
+],
+"woman": [
+"A warm hand and a clean bandage. I can do both!",
+"I'll hum to them while I bandage. It stops me looking."
+]
+},
+"building/inn": {
+"man": [
+"Can I sign the scared ones too? They're often lovely.",
+"I'll ask them what they're afraid of. I'd trust anyone who says."
+],
+"woman": [
+"So I find you brave ones? What do brave ones look like?",
+"I remember being new. I'll save them a seat at the inn."
+]
+},
+"building/kitchen": {
+"man": [
+"Ovens roar when you open them. I'll talk to ours sweetly.",
+"I'd love to make you dumplings. Soft ones, with butter."
+],
+"woman": [
+"I'll cook the fish. Somebody else takes the heads off.",
+"Is anything still alive in that basket? I don't cook it if it blinks."
+]
+},
+"building/laundry": {
+"man": [
+"Mangles eat fingers, I've heard. I'll feed ours very long towels.",
+"A wet sheet flapped round me last week. I punched it."
+],
+"woman": [
+"I'll mend the cuffs. Nervous folk always chew their cuffs.",
+"Is the big tub deep? I'll stir it from the side, with a paddle."
+]
+},
+"building/library": {
+"man": [
+"I'll sort them by how scary they are. Cookery at the front!",
+"Long shelves, and somebody could be round the end of each one!"
+],
+"woman": [
+"I'll put a lamp at the end of every row. You'd want one.",
+"I'll shelve them by colour, and the black ones go at the top."
+]
+},
+"building/mage-tower": {
+"man": [
+"Which wands are asleep? I'll dust those.",
+"I'd like to make a scroll for a good night's sleep."
+],
+"woman": [
+"What if a wand hums at me? Do I hum back?",
+"Glowing runestones! Could I take one to bed with me?"
+]
+},
+"building/mess-hall": {
+"man": [
+"Everyone's in one room, and they're all pleased to see me coming!",
+"I'll try the mustard before it goes out. Mustard's ambushed me before."
+],
+"woman": [
+"I want to learn who hates mushrooms, and get it right.",
+"All that company, and gravy too! Thank you!"
+]
+},
+"building/mine": {
+"man": [
+"What are the wooden props holding up? No, I think I know.",
+"I'll bring a little bell down with me. Ring, ring, still here!"
+],
+"woman": [
+"Bats live in mines, don't they? I'll ask if I can come in.",
+"I'll take a friend's old blanket down. It smells like upstairs."
+]
+},
+"building/museum": {
+"man": [
+"Is it haunted, all that old stuff? Or only a bit dusty?",
+"Who wore this little ring, do you think? I hope they were happy."
+],
+"woman": [
+"Visitors ask such funny questions about old things. I'll enjoy that.",
+"Who was this spoon for? I like old spoons. Nobody fears a spoon."
+]
+},
+"building/pasture": {
+"man": [
+"Calves lick your ear from behind! I'll yell, and then I'll giggle.",
+"Geese hiss, cows don't. May I have the cows?"
+],
+"woman": [
+"Milking's so peaceful, until the tail gets you in the face.",
+"I'll bring the calves in when there's thunder. Somebody should!"
+]
+},
+"building/pillory-hall": {
+"man": [
+"I'd be bringing water to the pillory. I know I would.",
+"Must there be a crowd? Crowds make everything worse."
+],
+"woman": [
+"Could it be a short pillory? Five minutes, and a cushion?",
+"I'd undo it the minute they looked at me. You know I would."
+]
+},
+"building/port": {
+"man": [
+"The sea goes slap in that cave. I'll get to like it.",
+"I've never trusted a boat I didn't build. So I'll build one!"
+],
+"woman": [
+"What lives in a sea cave? Only ships, right?",
+"May I paint the name on a ship? Something friendly!"
+]
+},
+"building/salon": {
+"man": [
+"I know a riddle that's safe for lords. Nobody gets eaten in it.",
+"Do they bring their own swords in? I'd offer to look after them."
+],
+"woman": [
+"Noble guests bring tiny dogs that bite. I'll have biscuits ready.",
+"I've never held a fan. Do I hide behind it?"
+]
+},
+"building/scriptorium": {
+"man": [
+"I'll warm the ink by the fire. And my fingers. And me.",
+"I copied out a ghost story, and slept with the lamp lit."
+],
+"woman": [
+"Put the ink well away from my elbow. I startle.",
+"Red ink drips so horribly. I'll do my capitals in blue."
+]
+},
+"building/shrine": {
+"man": [
+"I pray every night already. It's mostly about noises.",
+"All those candles! I won't have to squint at one shadow."
+],
+"woman": [
+"Could I make everybody a charm? Small ones, for pockets.",
+"Incense makes me sleepy and safe. I hope I stay awake!"
+]
+},
+"building/smithy": {
+"man": [
+"Clang, flinch, clang, flinch. I'll find the rhythm!",
+"Is that bucket of water always there? Could we have two?"
+],
+"woman": [
+"I'll make door hinges. Silent ones. The whole fort will thank me.",
+"Long tongs, thick apron, big step back. I'm ready!"
+]
+},
+"building/tailor": {
+"man": [
+"Tailor's dummies look so real at dusk. I greet them all.",
+"I'll line the hoods with something soft. You hide better in soft."
+],
+"woman": [
+"Soft boots, that's what I'd like to make. Boots that don't stomp.",
+"I prick my finger every time somebody coughs. Warn me, won't you?"
+]
+},
+"building/tavern": {
+"man": [
+"I'll lock up at night, if somebody waits while I do it.",
+"Which ones get loud after two? I'll serve them at the far end."
+],
+"woman": [
+"I'll walk the sleepy ones to bed. We can hold each other up.",
+"If two of them start shouting, I'll drop a tray. That stops everybody!"
+]
+},
+"building/torture-chamber": {
+"man": [
+"Who cleans in there? Not alone, surely. Not alone!",
+"What do I do all day? Sit in there and not look?"
+],
+"woman": [
+"Can I take a lamp into that awful room? And a friend?",
+"I'd sing in there, to cheer it up. And then I'd leave."
+]
+},
+"building/tournament-grounds": {
+"man": [
+"Is everyone well behind me? Further! Right, now I'll shoot.",
+"I've hit the fence, the bucket and a pie. Never a person!"
+],
+"woman": [
+"I've hit a hay bale, and an innocent shed. Ready when you are!",
+"What do marksmen win? I'd love a ham."
+]
+},
+"building/watchtower": {
+"man": [
+"Poor thralls. I'd hate somebody staring down at me all day.",
+"It's a long way up. I'll go slowly, and talk to the steps."
+],
+"woman": [
+"So I'd spot trouble before anybody? Oh. Well, somebody has to!",
+"If I see something odd, I'll ring for you. Is that often allowed?"
+]
+},
+"building/work-yard": {
+"man": [
+"Toads love a pile of bricks. I'll lift each one slowly.",
+"Clay's nice. It doesn't splinter, and it doesn't jump out at you."
+],
+"woman": [
+"Wet sand, dry sand, clay. I'll put up little signs!",
+"I sing to the wheelbarrow. It squeaks back, and we get on."
+]
+},
+"building/workshop": {
+"man": [
+"I'm building a bed with no gap underneath. I've thought about this.",
+"I'll make stools. Four legs, no wobble. I can't bear a wobble."
+],
+"woman": [
+"Glass is so pretty till it breaks. I'll walk like a cat.",
+"I'd like to make a cupboard you can see right into."
+]
+},
+"building/zoo": {
+"man": [
+"Would the beasts mind singing? I'll be singing anyway.",
+"Will you count the beasts with me every night? All in?"
+],
+"woman": [
+"Poor beasts, stared at all day. I'll find out what they like.",
+"Is that one smiling? Or is that just its teeth?"
 ]
 }
 },

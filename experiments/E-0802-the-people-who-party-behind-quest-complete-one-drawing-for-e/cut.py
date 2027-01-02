@@ -23,6 +23,10 @@ def cut(s):
         if x1 - x0 > .42 * W or y1 - y0 > .56 * H: bad.append(f'{name}: over two cells {x1 - x0}x{y1 - y0}')
         im = im.crop((x0, y0, x1, y1)); f = 620 / max(im.size)
         if f < 1: im = im.convert('RGBa').resize((round(im.width * f), round(im.height * f)), Image.LANCZOS).convert('RGBA')
-        im.save(OUT / f'{name}.webp', quality=92, method=6); print(name, im.size)
+        im.save(OUT / f'{name}.webp', quality=92, method=6)
     return bad
-for s in sys.argv[1:] or sorted(p.stem for p in (H0 / 'raw/pics').glob('[0-9]*.png')): print(s, 'wrong:', cut(s))
+if __name__ == '__main__':  # without names: every drawn sheet not cut yet, two at a time; what is wrong goes to raw/cut.json
+    import json; from concurrent.futures import ProcessPoolExecutor
+    log = H0 / 'raw/cut.json'; seen = json.loads(log.read_text()) if log.exists() else {}; todo = sys.argv[1:] or [p.stem for p in sorted((H0 / 'raw/pics').glob('[0-9]*.png')) if p.stem not in seen]
+    with ProcessPoolExecutor(2) as pool:
+        for s, b in zip(todo, pool.map(cut, todo)): seen[s] = b; log.write_text(json.dumps(seen, indent=1)); print(s, 'wrong:' if b else 'ok', b or '', flush=True)

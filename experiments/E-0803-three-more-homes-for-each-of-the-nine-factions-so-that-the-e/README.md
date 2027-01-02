@@ -23,4 +23,19 @@ Point 4490: "pls spawn subagent to make each faction has four possible faction b
 
 ## Result
 
-Nothing is drawn yet (quiet hour).
+**All 27 are painted and shown, waiting for the designer:** https://claude.ai/artifact/SM7LgbYjWBVXwKmHccM1dm (source: `airaider-data/faction-backdrops/`; full size: `raw/pics/<faction>-2|3|4.png`, on the page New A, B, C). Nothing is in the assets repo.
+
+- **31 Codex calls,** 70 to 165 s each. The week's limit stood at 67% after the first and 70% after the last, with other sessions drawing on it too.
+- **Painted again once each, from scratch** (the first tries are in `raw/old/`): the river gate (`kingdom-3`, the pilot: only a gate, no city behind, 6 against the accepted 9), the totem hill (`tribes-4`, its people looked human), the golden court (`bazaar-4`, the same), the dragons' terrace (`throne-4`, a pale camp with tents and catapults, no golden roofs).
+- **What the pilot taught:** "great size is the point" was not enough. The line that worked: the great things tower to the top of the picture, layer behind layer fades into haze, tiny windows, stairs and people show the size, dramatic light; and the whole city stands behind the thing.
+- **How grand, by Haiku** (`rank.py`: a faction's four on one sheet in mixed order, not told which is accepted). The accepted one first, then A, B, C: Kingdom 7, 9 9 8; Jarldom 6, 8 9 9; Empire 8, 9 8 9; Isles 7, 8 9 8; Tribes 4, 8 9 9; Bazaar 8, 9 8 7; Woods 8, 9 9 7; Throne 9, 9 8 8; Horde 7, 9 8 9. **The accepted Wolfkin village was named as clearly the least grand both times (5, then 4), and the accepted fjord once (6).** Told which one is accepted, Haiku puts that one higher nearly always (`look.py`), so those scores say little.
+- No writing, no flag on a ship, no malformed person found; no two of a faction's four look like the same place.
+- **Doubtful:** the golden court's tiny people still read as plain humans after the second try; the dragons' terrace still has a few carts and a catapult, and its small people are hard to tell; the frozen falls has a bridge and tower where the envoy stands (an envoy in front of it still stood out well); the vault and the forge show hardly any of the Throne's curved golden roofs.
+
+## Verdict
+
+Waiting for the designer.
+
+## Next
+
+On the yes: WebP into assets `v6/faction-homes/`, the pictures into concept-art.md, and folder 1 told that a faction has four. The accepted Wolfkin village is not redrawn without the designer's word.

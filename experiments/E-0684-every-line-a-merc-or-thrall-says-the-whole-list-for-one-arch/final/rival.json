@@ -289,7 +289,7 @@
 "Less talk. You're two steps down already."
 ]
 },
-"out/The leader's shout | The front one, as they march": {
+"out/The shout as they leave | Anybody of the squad": {
 "man": [
 "Move! I can hear you catching up!",
 "March! Last one there trains with me at dawn!",
@@ -3057,12 +3057,26 @@
 "man": [
 "Feel that? The gap just got wider.",
 "Go on, try me now.",
-"They said I'd peaked. Where are they?"
+"They said I'd peaked. Where are they?",
+"Hit my hand. No, harder. I hardly feel it.",
+"How strong am I now, compared with you? Honestly.",
+"Ha! All that sweat was worth it.",
+"Tomorrow I start getting stronger again. And you?",
+"I used to lose to everybody. Look at me now.",
+"Stronger! And I still can't sleep for wanting more.",
+"Somebody fetch me a harder opponent!"
 ],
 "woman": [
 "Catch up. I'll wait. Briefly.",
 "I've got stronger. Please say you have too.",
-"That's one up to me. Your move."
+"That's one up to me. Your move.",
+"My old captain gave up on me. Pity.",
+"You pushed me to this. Don't get sentimental.",
+"Line up! I'm taking all of you today.",
+"I surprised myself. Did I surprise you?",
+"What if I run out of people to chase?",
+"Everything feels lighter. Even you would, I bet.",
+"Admit it, you noticed. Say it louder."
 ]
 },
 "week/I could, but my heart isn't in it | Morale too low to level": {
@@ -3093,12 +3107,26 @@
 "man": [
 "Again! I want to see you top that.",
 "Who wants to challenge me? I've improved.",
-"Better than yesterday's me. You're next."
+"Better than yesterday's me. You're next.",
+"I've got the knack! Hide your jealousy.",
+"One thing fewer you can tease me about.",
+"I kept failing at it until now. Nobody mention that.",
+"Who's the best at this here? I'm coming for them.",
+"Still not perfect. That's going to keep me awake.",
+"I'll show you how. Then we compete properly.",
+"Your turn to worry. I've been improving in secret."
 ],
 "woman": [
 "Mark that down. One to me.",
 "I practised that while you were asleep.",
-"My old rival would be sick with envy."
+"My old rival would be sick with envy.",
+"Ha! It clicked! Where is everybody?",
+"I was dreadful at this. Who's laughing now?",
+"Don't copy me. All right, copy me. Slowly.",
+"I only practised because I can't stand being second.",
+"Give me a week and I'll do it blindfolded.",
+"Is that good enough to worry you yet?",
+"One weakness gone. Don't ask how many are left."
 ]
 },
 "week/My training is done": {
@@ -3117,12 +3145,26 @@
 "man": [
 "I asked for extra lessons. Don't laugh.",
 "How many lessons did you need? I'll need fewer.",
-"Still can't catch my teacher out."
+"Still can't catch my teacher out.",
+"I hate being a beginner. I hate it so much.",
+"Am I the quickest pupil yet? Ask for me.",
+"Learn with me next week. I need someone to outdo.",
+"My teacher makes it look easy. That's infuriating.",
+"I practised after the lessons, too. Keep that secret.",
+"One day my teacher will take lessons from me.",
+"I nearly walked out of a lesson. I stayed."
 ],
 "woman": [
 "One more month and I'll overtake my teacher.",
 "Corrected all week! I kept count.",
-"Test me. Anything from this week. Go on."
+"Test me. Anything from this week. Go on.",
+"They had to show me twice. Twice! I'm mortified.",
+"I don't like being taught. I like knowing things.",
+"I'm going to make my teacher proud. Or nervous.",
+"My teacher never let me win. I rather liked it.",
+"I've got exercises to practise. Do them against me.",
+"A week of listening. I had to bite my tongue.",
+"Take some lessons yourself, or I'll fly past you."
 ]
 },
 "week/I taught somebody": {
@@ -3141,60 +3183,130 @@
 "man": [
 "Check my work against anybody's. Please.",
 "My back aches. Don't let the others know.",
-"Seven days, no slacking. Your turn."
+"Seven days, no slacking. Your turn.",
+"I started earlier than you all week. Did you notice?",
+"Nobody praised my work this week. I was listening.",
+"Who decides who worked hardest? I have an argument ready.",
+"Working's fine. Working next to someone slow isn't.",
+"I never let up all week. Not for a minute.",
+"One good sleep, then I'm breaking my own record.",
+"Did you get as much done? Take your time answering."
 ],
 "woman": [
 "Who did more than me? Point them out.",
 "A full week's work. Match that.",
-"Put me beside somebody quick next week."
+"Put me beside somebody quick next week.",
+"Week's over. Put my total up where everybody sees.",
+"Say I worked hard. I've earned that much.",
+"I missed sparring. Work doesn't hit back.",
+"One slow afternoon all week. I'm still cross about it.",
+"I'm worn out. Please say you are too.",
+"A whole week, no complaints. That's got to be a record.",
+"Back home they called me workshy. Look at my week."
 ]
 },
 "week/A week without a job": {
 "man": [
 "I've been racing raindrops down the shutter.",
 "Wasn't I good enough to use this week?",
-"All week, and nobody to show up. Dreadful."
+"All week, and nobody to show up. Dreadful.",
+"Give me work, or I'm challenging the cook.",
+"I've done forty laps of the fort. Nobody asked me.",
+"Everybody else came in tired and happy. I hated it.",
+"I'm going rusty! You'd like that, wouldn't you?",
+"I played myself at dice. I lost.",
+"Pick me next week. I'll do two people's work.",
+"Resting is the one thing I'm bad at."
 ],
 "woman": [
 "Did you pick somebody over me? Who?",
 "A week idle! That's a week you've gained.",
-"I even timed myself on the stairs."
+"I even timed myself on the stairs.",
+"Did anyone miss me this week? Say yes.",
+"I'm bursting with energy. Somebody spar with me!",
+"I've won nothing for seven days. I feel ill.",
+"I offered to help everyone. Nobody's that desperate, apparently.",
+"Next week I'm at the front of the queue. Hear me?",
+"Everyone had something to brag about but me.",
+"I practised alone all week. It's not the same."
 ]
 },
 "week/A week in bed": {
 "man": [
 "I'm weak as water. Race me anyway.",
 "Did anybody fill in for me? Were they good?",
-"Next time I'm in bed, visit and insult me."
+"Next time I'm in bed, visit and insult me.",
+"I counted every ceiling beam. Twice, to be sure.",
+"I lost a whole week to a blanket.",
+"Somebody said I looked peaceful. I was furious.",
+"I kept trying to get up. My legs disagreed.",
+"A week of soup and pity. No more!",
+"I'd have been up on day two, if allowed.",
+"Nobody to argue with but my pillow. I lost."
 ],
 "woman": [
 "This week doesn't count. I was in bed.",
 "You've had a week's head start. Enjoy it.",
-"Did I heal quicker than most?"
+"Did I heal quicker than most?",
+"Who kept my place warm? Well, move.",
+"Next one in a sickbed gets teased. By me.",
+"I was scared I'd fall behind. Don't repeat that.",
+"Healing is so slow. Can't I do it faster?",
+"Pity me and I'll get up and chase you.",
+"Bring me the news. Who won what without me?",
+"Only a sickbed could keep me down. You certainly can't."
 ]
 },
 "week/Came home hurt": {
 "man": [
 "It got me once. Once!",
 "I kept thinking, you'd have dodged that.",
-"No pity, please. Just a rematch when I've healed."
+"No pity, please. Just a rematch when I've healed.",
+"I didn't shout when it hit me. Somebody back me up.",
+"I looked away for a second. Stupid! Stupid!",
+"I need help getting up. Tell anyone and we're finished.",
+"Stop fussing over my wound! No, wait, come back.",
+"I'd still fight you like this. I'd just lose.",
+"I got hurt by a move I know how to dodge.",
+"I'm hurt. I'll still try to train. Stop me."
 ],
 "woman": [
 "Wounded, and still in the lead.",
 "Have you had a worse one? Show me.",
-"Don't get too far ahead while I mend."
+"Don't get too far ahead while I mend.",
+"That's one I owe them. I pay my debts.",
+"I was too busy showing off. There, I said it.",
+"Don't bandage it so gently. I'm not made of glass.",
+"How long until I can train? That's too long.",
+"You can laugh when it stops hurting.",
+"Who else got hurt? Please don't say only me.",
+"Sit with me. You're allowed to gloat quietly."
 ]
 },
 "week/Healed": {
 "man": [
 "All mended. You're out of excuses.",
 "Push me as hard as you used to.",
-"I hated watching you train without me."
+"I hated watching you train without me.",
+"I'm healed! Who's been sitting on my winning streak?",
+"I'm sparring tonight. Somebody, anybody. Please.",
+"I've got so many fights saved up for you.",
+"Am I slower now? Watch me and say.",
+"The scar's smaller than I'd hoped.",
+"They said rest longer. I said no. See?",
+"Now I can lose my temper properly again."
 ],
 "woman": [
 "Right, where were we? I was ahead.",
 "Would you have mended that fast? I doubt it.",
-"No more being careful with me. Promise?"
+"No more being careful with me. Promise?",
+"I'm whole again. You may start worrying.",
+"At dawn tomorrow, I'm running until I drop.",
+"It doesn't even twinge. I checked all night.",
+"I won. The wound lost. Add that to my score.",
+"I've got catching up to do. Nobody wait for me.",
+"Don't hold the door for me. I'm fixed.",
+"I was afraid I'd never be your match again."
 ]
 },
 "week/Back from working for a client": {
@@ -3237,12 +3349,26 @@
 "man": [
 "I could out-eat anybody here. Give me the chance.",
 "Bigger portions, or I'll start slowing down.",
-"I'm too proud to beg for food. Nearly."
+"I'm too proud to beg for food. Nearly.",
+"Did you eat your fill? How was it? Exactly.",
+"I fought the last crumb out of my bowl.",
+"How am I meant to grow stronger on that?",
+"I lasted all week on scraps. Hurrah. Where's supper?",
+"Fill my bowl tonight and I'll let you win.",
+"I'm losing weight and arguments. Give me some bread.",
+"If you've had seconds, don't say so near me."
 ],
 "woman": [
 "Who got more than me? I was counting.",
 "Feed me, then try to keep up.",
-"You'd beat me today. That's how hungry I am."
+"You'd beat me today. That's how hungry I am.",
+"I'm measuring our bowls tomorrow. Side by side.",
+"I can't outrun anybody on three spoonfuls.",
+"Feed my rivals less or feed me more. Choose.",
+"My knees wobbled today. Hunger did that, not you.",
+"I skipped meals for dares, years ago. This isn't fun.",
+"I lay awake hungry. I bet you slept.",
+"Save me a proper plate and I'll be nice. Today."
 ]
 },
 "week/Nothing to drink": {
@@ -3429,24 +3555,52 @@
 "man": [
 "Nearly out. Bet I can use the least.",
 "Finish it without me and we're enemies.",
-"Don't let it run out. I get snappy."
+"Don't let it run out. I get snappy.",
+"I'm not fighting you for the last of it. Unless...",
+"Somebody took more than their share. It wasn't me.",
+"Other forts don't run out. Are we worse than them?",
+"Send me for more. I'll be back by dark.",
+"You have the last bit. No, I mean it.",
+"I can go without longer than you can.",
+"If we run out, I'm blaming you loudly."
 ],
 "woman": [
 "Who's using so much? I want names.",
 "Running low? We don't lose to that. Buy more.",
-"We'll play for what's left. Best of three."
+"We'll play for what's left. Best of three.",
+"Buy plenty this time. I hate coming up short.",
+"Someone should've spotted it sooner. I should have.",
+"We can make it last. I bet we can.",
+"Why does it always run out on my turn?",
+"Don't all rush for it! Not ahead of me, anyway.",
+"I'll haggle for more. I need a good argument.",
+"Running out makes us look poor. I can't have that."
 ]
 },
 "week/A new building": {
 "man": [
 "I'm scratching my name on it. High up.",
 "Bet I can climb it quicker than you.",
-"Has any other company got one? Thought not."
+"Has any other company got one? Thought not.",
+"My old neighbours would choke if they saw this.",
+"Whose idea was it? I wish it had been mine.",
+"Who gets to work in there? I'm asking loudly.",
+"It makes the rest of the fort look tired.",
+"Other forts will hear about it. I'll see to that.",
+"Now build another. I hate stopping at one.",
+"Straight walls! I checked them against the old ones."
 ],
 "woman": [
 "That's ours? Oh, I'll be unbearable now.",
 "I'll know every corner of it by tonight.",
-"Show me inside. I'll pretend I'm not impressed."
+"Show me inside. I'll pretend I'm not impressed.",
+"You haven't been inside yet? I have.",
+"Bet you I find a crooked beam.",
+"What's going up next? It has to top this.",
+"Stand in the doorway with me. Look important.",
+"I grew up in one room. I'm gloating about this.",
+"Who'll be the one to break something in there? Not me.",
+"I've already picked my favourite spot. Keep out of it."
 ]
 },
 "week/A building got better": {
@@ -3465,12 +3619,26 @@
 "man": [
 "Now you make one. I'll wait.",
 "There's a flaw in it. Don't you dare look.",
-"Nobody here had managed one. Then me."
+"Nobody here had managed one. Then me.",
+"Careful with it! You can't make another. I can.",
+"Stop asking if I had help. I didn't.",
+"Does it impress you? Even a little? Look again.",
+"The next person to make one owes me thanks.",
+"I lost sleep getting it right. Worth it.",
+"It works! It actually works! I mean, naturally.",
+"Put my name on it. Spell it properly."
 ],
 "woman": [
 "There. Say something nice. I'll wait.",
 "My next one will put this to shame.",
-"You thought I couldn't make it. Didn't you?"
+"You thought I couldn't make it. Didn't you?",
+"Look at it properly. No, closer. That's my work.",
+"I was sure somebody would get there before me.",
+"Now everyone will make one. Let them try.",
+"Mine's the original. Yours will be a copy.",
+"What else has nobody here made? Give me a list.",
+"I didn't ask for help. I nearly did. Twice.",
+"I'd show my old teacher, but they'd find fault."
 ]
 },
 "week/We finished somebody's order": {
@@ -6065,6 +6233,1278 @@
 "One loose stitch, and I lost the whole seam.",
 "Blunt scissors! I want that noted.",
 "I'll be sewing by candlelight until we're even."
+]
+},
+"leave/mod/blood-moon": {
+"man": [
+"Under this red moon, every kill counts double. Agreed?",
+"Blood moon! No blaming it when I beat you.",
+"If this red moon makes me careless, shout at me."
+],
+"woman": [
+"Is that red moon scaring you? Say yes.",
+"Whoever earns least this red moon carries my pack!",
+"Red moon or not, I'm not asking for help. Yet."
+]
+},
+"leave/mod/bounty-on-an-enemy": {
+"man": [
+"There's a bounty! Now we can score in gold.",
+"Split the bounty evenly? Over my dead body.",
+"I'd have a bigger bounty than you. Easily."
+],
+"woman": [
+"Bet you my bounty share I drop one first.",
+"My brother never earned a bounty. I will.",
+"Someone put a price on them? I'd have gone higher."
+]
+},
+"leave/mod/dread-fog": {
+"man": [
+"Half my strength gone, and I'll still beat you.",
+"This fog had better be eating you too.",
+"I'm not tired. It's the fog. Shut up."
+],
+"woman": [
+"Keep talking in that fog, so I know I'm ahead.",
+"Tell me if the fog gets you. I won't gloat.",
+"Beating you half drained by fog feels cheap."
+]
+},
+"leave/mod/enemy-on-the-rise": {
+"man": [
+"On the rise, are they? Not faster than me.",
+"More of them about! We'll need a longer tally.",
+"Growing stronger without a rival? How do they manage it?"
+],
+"woman": [
+"There's enough of them now for a proper contest.",
+"They've been getting stronger. Have you? Honestly?",
+"So they've had a good month. I'm ending it."
+]
+},
+"leave/mod/faction-s-region": {
+"man": [
+"Does that land have a champion? I'm only asking.",
+"Make us look good over there. I'll look better.",
+"I'm using my best manners over there. Copy me."
+],
+"woman": [
+"Truce while we're in their country. Only there.",
+"How do they say I won in that country?",
+"What do they say about us in that country? Exactly?"
+]
+},
+"leave/mod/land-in-danger": {
+"man": [
+"That land needs saving. I'm saving more than you.",
+"Forget the score till those people are safe.",
+"Tell those frightened folk I'm coming. You too, I suppose."
+],
+"woman": [
+"They're in trouble out there. Race me! I mean it.",
+"I can't lose this one. People live there.",
+"Once their land's safe, they'll thank me first."
+]
+},
+"leave/mod/land-s-good-week": {
+"man": [
+"Their luck's in this week. Mine had better be.",
+"With all that money, somebody there must fancy a wager.",
+"Everyone's doing well there. I can't stand being outdone."
+],
+"woman": [
+"They've had one good week. I've had three.",
+"Don't gawp at their money. You'll make me gawp.",
+"Their purses are full. Don't you dare undersell us."
+]
+},
+"leave/mod/ambush": {
+"man": [
+"Whoever spots the ambush first gets a point!",
+"An ambush? They know they'd lose a fair start.",
+"If they leap out behind you, I've got you covered."
+],
+"woman": [
+"Nobody catches you off guard but me. Eyes open!",
+"Bet you flinch when they leap out.",
+"An ambush! Walk loudly. I'm sick of waiting for it."
+]
+},
+"leave/mod/ethereal": {
+"man": [
+"Half a hit on mist still counts as one!",
+"I want them to feel it. Stupid mist.",
+"Stand still, mist! That's what I'll be shouting."
+],
+"woman": [
+"If I fall straight through one, you saw nothing.",
+"You can't blame the mist every time you miss.",
+"I'll look silly swinging at mist. Don't you dare laugh."
+]
+},
+"leave/mod/fast": {
+"man": [
+"Nobody's quicker than me. Who told them they were?",
+"I'd give my best boots to be that quick.",
+"Blink and they've hit you twice. So nobody blink!"
+],
+"woman": [
+"Finally, somebody fast enough to make me sweat.",
+"Land one before they land two. I dare you.",
+"I lost a race once. These quick ones won't repeat it."
+]
+},
+"leave/mod/fire-touched": {
+"man": [
+"First one to yelp at a burn loses!",
+"I held a hot coal longest once. I'm ready.",
+"You're not allowed to burn. We're not finished."
+],
+"woman": [
+"Singed doesn't mean beaten. Remember that when I'm smoking.",
+"Fire in their fists? I've got a worse temper.",
+"Will burns slow me down? Don't answer that."
+]
+},
+"leave/mod/frenzied": {
+"man": [
+"Don't lose your head like them. I need you sharp.",
+"A frenzy isn't skill. I'll show them skill.",
+"I'm picking the loudest raver. You take the next loudest."
+],
+"woman": [
+"You call me frantic? Wait till you meet these.",
+"When they go wild, I go careful. Surprised?",
+"I shout at dice. That's nothing next to their frenzy."
+]
+},
+"leave/mod/frost-touched": {
+"man": [
+"I can outlast any frost. Ask the river back home.",
+"Stamp your feet! I need you thawed for the fight.",
+"Ice in their fists? I'll be sweating by then."
+],
+"woman": [
+"Frost in them? Your teeth will chatter before mine.",
+"I hate cold, and they hit with frost. Tell nobody.",
+"Their touch freezes? Then they're not touching me."
+]
+},
+"leave/mod/herculean": {
+"man": [
+"One blow worth two? Then mine'll be worth three.",
+"Monstrously strong, and I bet they've never practised.",
+"Let the brute swing and miss. I'll do the laughing."
+],
+"woman": [
+"Everybody always picked the strong ones. Let's go beat them.",
+"Take one of those monstrous blows standing, and I'll clap.",
+"Monstrous strength? I've been lifting sacks for this."
+]
+},
+"leave/mod/hex-skinned": {
+"man": [
+"That hex swallows my hits? Those were mine!",
+"Hiding under a hex? Couldn't they just practise?",
+"I'll claw that hex off them if I must."
+],
+"woman": [
+"Hiding behind a curse? That's cheating, and I'd know.",
+"That hex makes them smug. I'm wiping that off.",
+"Once the hex is off, they're ordinary. I'm not."
+]
+},
+"leave/mod/iron-skinned": {
+"man": [
+"Skin like iron? My head's harder. Everyone says so.",
+"Iron skin won't send me home with a draw.",
+"Denting them isn't enough. I'm splitting that iron."
+],
+"woman": [
+"You soften the iron skin, I'll finish. Fair?",
+"My best hit had better get through that iron skin.",
+"It'll clang and do nothing. Keep swinging! I will."
+]
+},
+"leave/mod/ironclad": {
+"man": [
+"Heavy armour? They'll tire before I do. You might, too.",
+"Half a blow through that armour? I'll land double yours.",
+"Somebody paid a fortune for all that armour. I'm denting it."
+],
+"woman": [
+"I beat somebody in full plate once. Ask me how!",
+"Bags I the one in the heaviest armour!",
+"Plate from head to foot, and still no style."
+]
+},
+"leave/mod/mirrored": {
+"man": [
+"They throw your own magic back? I hate copycats.",
+"No showing off with magic today. I know it's hard.",
+"So magic's out. We'll settle this one with elbows."
+],
+"woman": [
+"They send prayers back too? Sore losers.",
+"Whoever casts at them, cast small. Swallow your pride.",
+"Cast at them and you're fighting yourself. Tough opponent."
+]
+},
+"leave/mod/poisonous": {
+"man": [
+"What does the antidote taste like? I'm not pulling faces.",
+"Bet you my antidote you'll need it sooner than me.",
+"Poison's a coward's way to get a lead."
+],
+"woman": [
+"Does venom wear off by tomorrow? We've a rematch.",
+"Antidote goes to you, then me. Don't argue.",
+"Fewest poisoned scratches wins. I'm planning on none."
+]
+},
+"leave/mod/radiant-skinned": {
+"man": [
+"Even heaven's picked a side? Fine. I'll beat both.",
+"Who do I ask for a holy light? Seriously.",
+"I slept through temple as a boy. Will their light know?"
+],
+"woman": [
+"You'd love skin that shines, wouldn't you? Show-off.",
+"Say your sorries now, then help me break their light.",
+"Heaven lit them up? Then heaven can watch me win."
+]
+},
+"leave/mod/regenerating": {
+"man": [
+"Wounds closing up? That's wiping the slate. Cheats!",
+"Wounds that vanish? I like leaving a mark on people.",
+"I'll wound them faster than they can mend."
+],
+"woman": [
+"Again and again until they stay hurt. I'm stubborn enough.",
+"Their wounds close? Fine. I never liked easy targets.",
+"You open the wound, I'll finish before it shuts."
+]
+},
+"leave/mod/resistant": {
+"man": [
+"Even halved, my blow beats yours. Try me.",
+"Your half and mine make one whole blow. Annoying.",
+"Nobody shrugs me off. You tried, remember?"
+],
+"woman": [
+"Half of everything wasted on them? That's robbery.",
+"They shrug off a good blow? That's just rude.",
+"If they shrug at me, I'm taking it as a dare."
+]
+},
+"leave/mod/storm-touched": {
+"man": [
+"If I twitch, it's the lightning. It isn't nerves.",
+"One shock won't put you down. I know you.",
+"I sat out a thunderstorm on a roof. My idea, sadly."
+],
+"woman": [
+"Let them shock me awake. I was up late practising.",
+"Lightning used to scare me. Tell anyone and you're finished.",
+"I'll take more shocks than you and still stand."
+]
+},
+"leave/mod/strong": {
+"man": [
+"They hit harder than me? Who measured it?",
+"You've hit me harder, I'll bet. Don't smile.",
+"If they knock you flat, get up. I'm waiting."
+],
+"woman": [
+"Count how many big blows I take standing.",
+"If a big punch drops me, don't count past nine.",
+"Let them throw the big punch. I'll be behind them."
+]
+},
+"leave/mod/thorns": {
+"man": [
+"Whoever pulls out the most thorns tonight wins!",
+"I hit them and I bleed? That's a draw. Disgusting.",
+"I'm not letting a walking bramble see me wince."
+],
+"woman": [
+"I'll bleed on those thorns before I let you lead.",
+"I won a dare in a thorn hedge. Still hurts.",
+"I'll pull the thorns out myself. Nobody watch."
+]
+},
+"leave/mod/tough": {
+"man": [
+"They're tough. If you need a breather, I'll pretend too.",
+"Tough ones! You've spoiled me for easy fights.",
+"Stubborn ones! I've met my match. No, I haven't."
+],
+"woman": [
+"Pace yourself! They're tough, and I hate winning alone.",
+"They won't go down easily. Did I ever?",
+"The longer they last, the louder I'll get."
+]
+},
+"leave/mod/undying": {
+"man": [
+"They want a rematch after dying? I respect that.",
+"Killing the same one again still counts. Two points!",
+"If they can get up again, so can you. Promise."
+],
+"woman": [
+"When I kill something, it should stay killed!",
+"Don't turn your back to boast. They get up.",
+"They only get up once? I'd keep going."
+]
+},
+"leave/mod/vampiric": {
+"man": [
+"They win by drinking me? Learn to fight!",
+"Not a drop for the blood drinkers. Understood?",
+"If one drinks from me, don't rub it in."
+],
+"woman": [
+"Every sip they take undoes my good work.",
+"Careful, my blood would make them unbeatable.",
+"Stealing my strength to mend themselves? Get your own!"
+]
+},
+"leave/odd/alchemy": {
+"man": [
+"Set out two flasks. One for you, one for me.",
+"If my mixture goes bang, I meant it to.",
+"Hand me the stinkiest powder. I won't even blink."
+],
+"woman": [
+"I'm measuring powder to the last grain. Are you?",
+"Don't say what's in the bottle. I'll guess.",
+"Just this job, I hope your mixture works too."
+]
+},
+"leave/odd/animal-handling": {
+"man": [
+"The animals will like me more. You'll see.",
+"I'll have the grumpiest mule. Give the nice one away.",
+"Can a horse tell when I'm showing off?"
+],
+"woman": [
+"Which of us would a horse follow? Honestly?",
+"I can be gentle with animals. Gentler than you, even.",
+"If the dog picks you, I'm not speaking to you."
+]
+},
+"leave/odd/artistry": {
+"man": [
+"I want louder applause than you get.",
+"Sing it higher! You're holding back on me.",
+"Clap for my dancing, even if you hate it."
+],
+"woman": [
+"Painters, paint us both. Make me taller.",
+"I've practised my curtain bow. Don't upstage it.",
+"If I forget the words, sing louder. Cover for me."
+]
+},
+"leave/odd/athletics": {
+"man": [
+"Best of three climbs, and no shoving!",
+"Warm up for the lifting. I want no excuses.",
+"However much you lift, add a sack for me."
+],
+"woman": [
+"Finally, a job that's all running and climbing!",
+"Don't pull a muscle. Who'd I race then?",
+"Balancing, climbing, lifting. Pick your worst one."
+]
+},
+"leave/odd/cooking": {
+"man": [
+"Same pot, same salt, two cooks. Let's settle it.",
+"I want them asking me for seconds.",
+"Be honest about my soup. No, be nice."
+],
+"woman": [
+"Steal my recipe and we're enemies. Properly, this time.",
+"If my sauce burns, nobody mentions it. Ever.",
+"Who decides which dish wins? Not you!"
+]
+},
+"leave/odd/crafting": {
+"man": [
+"My knots will outlive your knots.",
+"Saw straight! I won't win against a wobbly shelf.",
+"I bent nine nails last time. I'm aiming for none."
+],
+"woman": [
+"You build one side, I'll build the other. Straighter.",
+"Jump on whatever I build. Go on, I dare you.",
+"I don't need the plans. Fine, give me the plans."
+]
+},
+"leave/odd/doctor": {
+"man": [
+"Teach me to stitch a wound, and don't smirk.",
+"A fever's a nasty opponent. Let's go and win.",
+"Bandages ready? I bet I wrap neater."
+],
+"woman": [
+"I need a hard case. Give me the worst fever.",
+"If blood makes me pale, stand in front of me.",
+"I learned bandaging on my own knees. Plenty of practice."
+]
+},
+"leave/odd/intimidation": {
+"man": [
+"I'll glare the longest. Don't make me laugh.",
+"Does my scary face scare you? Even slightly?",
+"A frightening voice? I've been saving one."
+],
+"woman": [
+"Nobody ever found me frightening. That ends today.",
+"If they run from you and not me, I'll scream.",
+"Stand behind me and look worried. It helps my scowl."
+]
+},
+"leave/odd/leadership": {
+"man": [
+"What makes people listen to you and not me?",
+"They'll follow my orders. I only have to stop shouting.",
+"I practised giving orders to a fence post. It listened."
+],
+"woman": [
+"I can do a calm voice! Listen! I can!",
+"If you're in charge, be worth arguing with.",
+"If I end up in charge, keep answering me back."
+]
+},
+"leave/odd/lore": {
+"man": [
+"Bet I finish my book while you're finding yours.",
+"Which old king won the most? Look him up.",
+"Old books, and you'll know every answer. Infuriating."
+],
+"woman": [
+"Quiz me on the legends while we walk!",
+"Did the old heroes have rivals? Find me a book.",
+"No reading ahead without me!"
+]
+},
+"leave/odd/mining": {
+"man": [
+"I want the hardest rock down there. Hands off.",
+"If the roof groans, we stop. No daring each other.",
+"I'm coming out of that mine dustier than you."
+],
+"woman": [
+"Count my buckets of stone! Somebody has to.",
+"Swinging a pick all day? You'll fade by noon.",
+"Stone doesn't care who's winning. I hate that."
+]
+},
+"leave/odd/nature": {
+"man": [
+"My seedling will come up taller than yours.",
+"I can name six weeds. Can you name seven?",
+"Let me find the root on my own. No hints!"
+],
+"woman": [
+"Plants grow so slowly. How does anyone compete?",
+"I'm bringing back a bigger root than you.",
+"Point me at the wrong leaf and I'll know."
+]
+},
+"leave/odd/negotiation": {
+"man": [
+"Stop being so reasonable! We're bargaining to win.",
+"Whatever they offer you, I'd have asked double.",
+"I hate splitting the difference. Who came up with that?"
+],
+"woman": [
+"Haggle with me on the way. I need practice.",
+"If I'm winning the bargain, kick me. I gloat.",
+"I'm not leaving that table with the smaller share."
+]
+},
+"leave/odd/roguery": {
+"man": [
+"Two locks, two of us. Ready, steady...",
+"I'd never cheat you. Them, I'll cheat.",
+"Sneak past me if you can. Nobody has."
+],
+"woman": [
+"Time me on the lock! No, don't.",
+"Which of us lies more sweetly? Don't say you.",
+"I can sneak quieter than you. I've been practising. Loudly."
+]
+},
+"leave/odd/smithing": {
+"man": [
+"I'll hammer till your arm gives out.",
+"Let's see who bends the thicker bar.",
+"I'm putting my mark on everything I forge."
+],
+"woman": [
+"I need someone at the next anvil, or I'll dawdle.",
+"No filing down my work behind my back!",
+"If your blade comes out sharper, I'm starting again."
+]
+},
+"leave/odd/survival": {
+"man": [
+"One spark each. Let's see whose fire catches.",
+"I'm snaring supper, and you're thanking me for it.",
+"No tent for me, unless you need one."
+],
+"woman": [
+"I followed my own tracks for a day. Laugh now.",
+"Guess tomorrow's weather. I'll guess the opposite.",
+"You won't hear me complain about sleeping on roots."
+]
+},
+"leave/odd/tailoring": {
+"man": [
+"Who'll thread the needle in one go? Me.",
+"It's only sewing. Why do I need to win?",
+"I'm sewing the tricky bit. You can do hems."
+],
+"woman": [
+"Finish your seam without me and I'll unpick it.",
+"They called my sewing neat. Neat! I wanted magnificent.",
+"I'm not wearing a thimble unless you are."
+]
+},
+"leave/odd/catfolk": {
+"man": [
+"Nobody haggles like catfolk? I'll be the judge.",
+"How high do catfolk jump? I need a number.",
+"Let the catfolk shine today. Tomorrow, I'm back."
+],
+"woman": [
+"Catfolk always look like they've already won. How?",
+"They wanted catfolk, not simply the best? Rude.",
+"A catfolk trader outsmarted me. I still think about it."
+]
+},
+"leave/odd/dragonkin": {
+"man": [
+"Dragonkin pride? Put it up against my pride.",
+"Which dragonkin has the biggest hoard? Who's second?",
+"Dragonkin, admit it when I impress you today."
+],
+"woman": [
+"A dragonkin said well done to me. I nearly cried.",
+"I'd run all the way up to a dragonkin vault.",
+"I'm not jealous that they asked for dragonkin. I'm not!"
+]
+},
+"leave/odd/easterner": {
+"man": [
+"Easterners rise at dawn? Then I'm up at four.",
+"Easterners, mark my work. And show me everybody's marks.",
+"Easterners never lose their temper. I've tried to make them."
+],
+"woman": [
+"Who came top in your exams, Easterners?",
+"Eastern discipline? I'll be the most disciplined person here!",
+"Easterners, what's your secret? I'm only slightly begging."
+]
+},
+"leave/odd/elf": {
+"man": [
+"Three centuries of practice? Elves, that's an unfair lead!",
+"An elf promised me a rematch next century. Next century!",
+"Which elf holds the record for sitting quietly?"
+],
+"woman": [
+"Elves, have you ever lost at anything? Be specific.",
+"I want to reach the top of an elven tree.",
+"I've only got one lifetime to catch up with elves."
+]
+},
+"leave/odd/northerner": {
+"man": [
+"Which longship's the fastest, Northerners? Put me on it.",
+"Northerners, fight me in the snow sometime. Please.",
+"Northerners are tough. Say I'm tougher. Somebody."
+],
+"woman": [
+"I challenged a Northerner at snowballs. I still ache.",
+"Northerners, don't wait for me in deep snow. Ever.",
+"A Northerner called me soft. I've trained ever since."
+]
+},
+"leave/odd/orc": {
+"man": [
+"I'll shout louder than any orc in the Horde!",
+"Orcs, save me a wrestling match for tonight.",
+"Where does the Horde keep its strongest orc?"
+],
+"woman": [
+"An orc laughed when I challenged them. Then they accepted!",
+"Orcs cheer even for the loser. I don't understand it.",
+"A job for orcs? I'm still carrying the heaviest thing."
+]
+},
+"leave/odd/southerner": {
+"man": [
+"I nearly drowned racing a Southerner. I'd do it again.",
+"Southerners, stop being so nice when you win!",
+"Which of the Isles has the fastest boat?"
+],
+"woman": [
+"How long do Southerners hold their breath? I'm practising.",
+"I tried to out-sing a Southerner. My voice went.",
+"Hug me later, Southerners. I'm concentrating on winning."
+]
+},
+"leave/odd/westerner": {
+"man": [
+"Westerners get ranks! Why haven't we got ranks?",
+"Westerners, who won the last joust? By how much?",
+"Out West, I'd have made knight sooner than you."
+],
+"woman": [
+"A Western lord called me promising. Promising! I was winning.",
+"Do I bow to a Western knight I could beat?",
+"I'd like a coat of arms, Westerners. Bigger than yours."
+]
+},
+"leave/odd/wolfkin": {
+"man": [
+"Wolfkin, who's top of the pack? How's it decided?",
+"Wolfkin never leave anyone behind. Not even losers?",
+"Wolfkin always know where everyone is. I can't sneak ahead."
+],
+"woman": [
+"A wolfkin waited for me in a race. Waited!",
+"Wolfkin, cover your ears when I boast.",
+"Wolfkin tails give it away when you're pleased. Careful."
+]
+},
+"leave/land/desert": {
+"man": [
+"I'm drinking last in that desert. Watch me manage it.",
+"My dune will be higher than your dune.",
+"Sunstroke doesn't count as an excuse!",
+"Who'll complain about the desert heat? Not me.",
+"Out of water? Ask me. I'll only gloat briefly."
+],
+"woman": [
+"Longest without a sip! Actually, no. Drink, everyone.",
+"Sand in my boots, and I'll still outwalk you.",
+"I'm going up the tallest dune. Somebody witness it.",
+"Does the desert sun pick on you as well?",
+"Camels go a week without water. Show-offs."
+]
+},
+"leave/land/forest": {
+"man": [
+"The tallest tree's taken. I'm climbing it.",
+"Count the owls! I'm after a record.",
+"No trail markers for me. I remember trees.",
+"I fell out of a tree showing off. Worth it.",
+"Hide behind any tree you like. I'll find you."
+],
+"woman": [
+"Bet I hear more forest birds than you do.",
+"I broke my arm in an oak. I still got higher.",
+"Don't get lost among the trees. Who would I annoy?",
+"Which of us walks quieter on dry leaves?",
+"A forest made a fool of me. Not again."
+]
+},
+"leave/land/hills": {
+"man": [
+"See you at the hilltop. I'll wave down.",
+"Stop for the view if you're tired. I'm not.",
+"How many hills today? I'm climbing one extra.",
+"Even the sheep will see me pass you.",
+"My legs burn on hills. Yours too? Good."
+],
+"woman": [
+"You may lead downhill. Uphill is my turn.",
+"Slow down on the slopes! No, forget I asked.",
+"No puffing uphill. I'll hear it and I'll smile.",
+"I grew up running hills. Flat folk, good luck.",
+"Someone push me up that last slope. Secretly."
+]
+},
+"leave/land/jungle": {
+"man": [
+"I'll swing on a longer creeper than you dare.",
+"Which of us do jungle mosquitoes prefer? Me, surely.",
+"Strange noise in the leaves? I'll go. You stay.",
+"Scratch one jungle bite and you've lost.",
+"That jungle heat won't get a single moan from me."
+],
+"woman": [
+"We're comparing insect bites tonight. Be honest.",
+"I'm cutting my own path through the creepers. Keep up!",
+"Big jungle spiders? You take them. I'm being generous.",
+"You'd find me if I got lost in the jungle, right?",
+"That jungle had better have something worth wrestling."
+]
+},
+"leave/land/marsh": {
+"man": [
+"Still got both boots after the marsh? Then you win.",
+"I can out-croak a frog. Don't make me prove it.",
+"If you sink in the mud, I'm not leaving you.",
+"Midges go for the loser. That's a known fact.",
+"Muddier than me by noon? Impossible."
+],
+"woman": [
+"A bog took my boot. I'm going back for revenge.",
+"I'm jumping the black pools, not going round.",
+"Wet feet? I'm not complaining until you do.",
+"Stand on one leg longer than a heron. Dare you.",
+"Marsh mud won't slow me. You might want to hurry."
+]
+},
+"leave/land/mountains": {
+"man": [
+"That summit's only big enough for one of us.",
+"On a mountain rope, I'm trusting you. Don't get smug.",
+"My echo will be louder than your echo.",
+"I looked down a cliff and froze. Keep that quiet.",
+"Breathe all the thin air you need. I'll wait. Impatiently."
+],
+"woman": [
+"Mountain goats make it look easy. I hate them.",
+"No daredevil stuff near the drop. I mean me, too.",
+"There's always a higher peak. That drives me mad.",
+"What's the highest anyone here has climbed? I'm going higher.",
+"Scratch my name above yours on the summit."
+]
+},
+"leave/land/plains": {
+"man": [
+"Nothing to climb, nothing to jump. How do I win?",
+"Flat grass all day? I'll walk you into the ground.",
+"I'll reach the edge of the sky ahead of you.",
+"Nowhere to hide on the plains if I fall behind.",
+"I'm not staring at your back across all that grass."
+],
+"woman": [
+"A long straight walk! Pick a pace, I'll double it.",
+"All that open grass! My eyes against yours.",
+"Miles of grass, and you to argue with. Perfect.",
+"I get bored on the plains. Challenge me to something!",
+"A straight line for miles. I'll still find a shortcut."
+]
+},
+"leave/land/riverlands": {
+"man": [
+"Jump the stream with me! Long run-up!",
+"Sticks off the bridge! I've chosen a fast one.",
+"Take the bridge. I'm swimming it.",
+"I've skimmed a stone seven skips across a river. You?",
+"I slipped at a ford and everyone clapped. Never again."
+],
+"woman": [
+"Push me in a river and I'm taking you along.",
+"Rivers! Who's the strongest swimmer here? Careful how you answer.",
+"I argued with a miller until the wheel stopped.",
+"At the ford, I'd sooner get soaked than take help.",
+"Upstream's harder. I'm swimming that way."
+]
+},
+"leave/land/savanna": {
+"man": [
+"Lions roar for miles? I'm going to answer.",
+"Could I outrun a zebra? Be kind.",
+"Up the lone tree! Only room for one winner.",
+"If a lion chases us, no tripping each other.",
+"Who made lions kings? Did anyone challenge them?"
+],
+"woman": [
+"Some antelope's going to leave me behind. I feel sick.",
+"I'd out-stare a lion. From here, definitely.",
+"Bet I spot a lion while you're admiring giraffes.",
+"How fast does a zebra herd run? Faster than you?",
+"Lions nap in the heat. I won't."
+]
+},
+"leave/land/taiga": {
+"man": [
+"I'm out-howling a wolf tonight. Wake up for it.",
+"Wolves go for the slowest. Pick your feet up!",
+"Pines without end? I'll find the end.",
+"It's so quiet in the pines, I'd miss your boasting.",
+"I'll haul more pine logs to the fire than you."
+],
+"woman": [
+"I can stay silent in the pines longer than you.",
+"A wolf kept pace with me all night. Respect.",
+"I hate quiet pine woods. I start arguing with myself.",
+"Snowball fight under the pines! I've got old scores.",
+"Dark pines all look alike. You won't catch me lost."
+]
+},
+"leave/land/tundra": {
+"man": [
+"My snowman will look down on your snowman.",
+"Blow harder, tundra wind! My brother's hit me harder.",
+"Take my gloves in the snow. It proves I'm tougher.",
+"Frozen ground's a hard bed. I'll sleep soundest.",
+"I'm crossing that ice without slipping. You won't."
+],
+"woman": [
+"Slide across the ice with me! Furthest one gloats!",
+"I'm walking into that frozen wind with my chin up.",
+"Whose toes go numb soonest? I hope it's yours.",
+"I'll dig a snow shelter for both of us. Grudgingly.",
+"Nothing but snow and you. I'll have to be nice."
+]
+},
+"leave/land/volcanic": {
+"man": [
+"How near the lava would you go? I'd go nearer.",
+"Ash on my face? Leave it. It looks hard-won.",
+"Stand on hot ground and don't hop. I'll judge.",
+"That ground's hot enough to cook on. I'll go barefoot.",
+"I'll fetch a black stone from nearest the crater."
+],
+"woman": [
+"You can blame the smoke if your eyes water.",
+"Everyone will stare at the lava and not at me.",
+"I'm crossing the black rock by the harder way.",
+"Keep walking when your soles get hot. I will.",
+"Scared of lava? Hold my sleeve. I'll allow it."
+]
+},
+"leave/land/wasteland": {
+"man": [
+"Somebody won that old battlefield. What for?",
+"Are old enemies buried side by side out there?",
+"No contests on a battlefield. Even I know that.",
+"Don't you dare end up buried in that wasteland.",
+"I'm standing on the highest broken wall. Shift me."
+],
+"woman": [
+"Who kept score in that old battle? Nobody, I suppose.",
+"Argue with me in the wasteland. It's too quiet.",
+"I'd plant something in that dead ground, out of spite.",
+"Someone lost their rival on that battlefield. That bothers me.",
+"I'm not scared of old battlefields. Are you? A bit?"
+]
+},
+"leave/land/waterside": {
+"man": [
+"I'll stand in the waves until you give up.",
+"I put my hand in a crab hole for a dare.",
+"Row the other boat, would you? I need somebody to pass.",
+"Gulls never shut up. I finally feel understood.",
+"I swam too far out for a bet. Stop me today."
+],
+"woman": [
+"The tide always gets past my line. Rematch today!",
+"My name goes in the wet sand, larger than yours.",
+"If a gull robs you, I'm chasing it down.",
+"Straight into the sea, no squealing! You as well!",
+"How far from shore have you swum? Don't exaggerate."
+]
+},
+"building/alchemy-lab": {
+"man": [
+"I'll invent an elixir and name it after me.",
+"Nobody's bombs will go off louder than mine."
+],
+"woman": [
+"Who made your strongest acid? I'm overtaking them.",
+"Try my soap against anyone's. Sniff both."
+]
+},
+"building/apothecary": {
+"man": [
+"Hide the cough syrup recipe. I'll work it out myself.",
+"My salves will heal you faster than you can moan."
+],
+"woman": [
+"Don't you dare get well on somebody else's medicine.",
+"You'll drink my tea and admit it's good."
+]
+},
+"building/armory": {
+"man": [
+"Leave one hook empty. I'll win something worth hanging there.",
+"The last quartermaster missed spots, I bet. I'll find them."
+],
+"woman": [
+"Rust is sneaky. I like an opponent I can see.",
+"One day my axe hangs in the middle of that wall."
+]
+},
+"building/atelier": {
+"man": [
+"I'll carve a board game you can't win.",
+"Hang my paintings higher than the others. Much higher."
+],
+"woman": [
+"My vase goes on your shelf. Front and centre.",
+"I'll make a figurine of you, falling over."
+]
+},
+"building/bathhouse": {
+"man": [
+"I'll hand you a towel. I won't bow.",
+"Bet you can't sit in my hottest tub."
+],
+"woman": [
+"Scrubbing backs? You could've just asked me to duel.",
+"I'll get you so clean you won't recognise yourself."
+]
+},
+"building/brewery": {
+"man": [
+"Taste two meads, mine and another. Blindfolded.",
+"I'll name my strongest ale after you. No, after me."
+],
+"woman": [
+"Wine takes years? I need to win sooner than that.",
+"My grog will make your eyes water. Mine too."
+]
+},
+"building/broker-s-hall": {
+"man": [
+"Captives can't fight back. Where's the contest in that?",
+"Make captives obey? I like people who answer back."
+],
+"woman": [
+"Scaring captives proves nothing about me.",
+"I'd end up teaching your captives how to beat me."
+]
+},
+"building/captive-market": {
+"man": [
+"Any other trade, I'd outsell everyone. Not captives.",
+"Put me in a fair fight. Not behind a captive's price."
+],
+"woman": [
+"You'd think less of me if I sold captives well.",
+"How would I look a captive in the eye?"
+]
+},
+"building/colosseum": {
+"man": [
+"An arena! Come down on the sand and fight me.",
+"Count how long the crowd cheers for me. Exactly."
+],
+"woman": [
+"Sit in the front row. I need you watching.",
+"Who's your champion gladiator now? Can I have them today?"
+]
+},
+"building/common-room": {
+"man": [
+"I'll get a bigger laugh than your last entertainer.",
+"Who's the house champion at draughts? They're retiring tonight."
+],
+"woman": [
+"When I tell them a story, you laugh loudest.",
+"I'll get the shy ones shouting over a dice game."
+]
+},
+"building/dormitory": {
+"man": [
+"I'm inspecting your bed too. No favours.",
+"Making beds? Fine. Throw me a sheet and count."
+],
+"woman": [
+"You gave me sheets to fold? Are you scared of me?",
+"All the beds will be made while you're still yawning."
+]
+},
+"building/embassy": {
+"man": [
+"I'll out-bow their ambassador. My back's up to it.",
+"While I'm at court, nobody sits in my place."
+],
+"woman": [
+"Which court turned your envoys away? Send me there.",
+"I'll come back with a treaty and a swollen head."
+]
+},
+"building/farm": {
+"man": [
+"My pumpkin will need two people to lift it.",
+"What was your biggest harvest? I'm doubling it."
+],
+"woman": [
+"Measure my tallest sunflower against you. You'll lose.",
+"I can't shout at a cabbage to hurry, can I?"
+]
+},
+"building/garden": {
+"man": [
+"Is there a finer garden anywhere? Point me at it.",
+"Some mole's going to test me. I can feel it."
+],
+"woman": [
+"Pruning takes patience. You chose me on purpose, didn't you?",
+"Ask the visitors whose flowerbed they liked. Ask them twice."
+]
+},
+"building/guild-hall": {
+"man": [
+"Steward? Now you have to ask me for a seat.",
+"I run the hall, you run everything else. Nearly even."
+],
+"woman": [
+"My chair's going to be as tall as yours. Steward's orders.",
+"I'll call your meetings to order. You especially."
+]
+},
+"building/hunter-s-lodge": {
+"man": [
+"You'll eat what I hunt and know who caught it.",
+"I'm coming back with a bigger fish than yours."
+],
+"woman": [
+"Hang my biggest antlers where you'll walk past them.",
+"If a rabbit gets away from me, don't ask about it."
+]
+},
+"building/infirmary": {
+"man": [
+"I fight you all day, then patch you up? Fine.",
+"I'll get the wounded walking, then challenge them to run."
+],
+"woman": [
+"If you end up in a sickbed, I'll be furious.",
+"Me, a doctor? Then you have to do what I say."
+]
+},
+"building/inn": {
+"man": [
+"I'll sign someone nearly as good as me.",
+"No signing anyone you'd rather fight than me."
+],
+"woman": [
+"Why look for new people? You've already got me.",
+"Give me one evening at the inn. I'll empty it."
+]
+},
+"building/kitchen": {
+"man": [
+"Eat my stew, then look me in the eye.",
+"Which dish does everyone ask for? I'll cook it tastier."
+],
+"woman": [
+"I'll win you over with bread if I must.",
+"Don't leave my soup out of spite. I'd know."
+]
+},
+"building/laundry": {
+"man": [
+"I dare anyone to bring me something I can't wash.",
+"I'll scrub till the washboard gives up."
+],
+"woman": [
+"I'm mending your trousers neatly. Don't read into it.",
+"Bring me your muddiest trousers. I'm not afraid of you."
+]
+},
+"building/library": {
+"man": [
+"I'll discover something while the scholars are sharpening quills.",
+"If the scholars disagree, send them to me. I'll referee."
+],
+"woman": [
+"Sit me near the cleverest scholar. I'll catch up.",
+"I'll shush people so well, they'll thank me."
+]
+},
+"building/mage-tower": {
+"man": [
+"My wand will spark so bright, you'll squint.",
+"Does any mage know more than me? Not for long."
+],
+"woman": [
+"If my scroll fizzles, you didn't see it.",
+"I'll carve a runestone you can't read. Try me."
+]
+},
+"building/mess-hall": {
+"man": [
+"Serve you dinner? You'll enjoy that far too much.",
+"I'll bring bowls faster than they can empty them."
+],
+"woman": [
+"Your plate comes out when you say please.",
+"Everyone's served while the cook's still holding the ladle. Promise."
+]
+},
+"building/mine": {
+"man": [
+"Put my ore and everyone else's on the scales.",
+"That rock's sat there for ages. I'm moving it."
+],
+"woman": [
+"Who'll see me pull ahead underground? Come and look.",
+"I'm not coming up until I find something that shines."
+]
+},
+"building/museum": {
+"man": [
+"Any old champions among your finds? I'd like to compare.",
+"Don't let visitors touch what I dig up. I'm jealous."
+],
+"woman": [
+"I'll write the labels. Losers' names go on too.",
+"I hope visitors ask hard questions about the old finds."
+]
+},
+"building/pasture": {
+"man": [
+"Which ram's in charge? We'll settle that today.",
+"I'll carry the milk pails full. Right to the brim."
+],
+"woman": [
+"I'm getting up earlier than the cockerel. Watch me.",
+"I'll carry the milk without spilling. You'd slosh."
+]
+},
+"building/pillory-hall": {
+"man": [
+"Somebody locked in a pillory can't be a rival.",
+"I know how losing in public feels. No pillory, please."
+],
+"woman": [
+"Leave the pillory empty. I'll argue with the thralls instead.",
+"I like an audience. Not for a pillory, though."
+]
+},
+"building/port": {
+"man": [
+"My ship will leave your old ones bobbing behind.",
+"When my ship's launched, you cheer. I'm taking the credit."
+],
+"woman": [
+"No leaks in my hull. Go on, try to find one.",
+"If I build the ship, I get to steer it."
+]
+},
+"building/salon": {
+"man": [
+"Some duke will brag at me, and I'll brag back.",
+"Invite your cleverest noble back. I'll be ready."
+],
+"woman": [
+"I'll out-compliment any courtier you've got. You look... adequate.",
+"I can lose to a duchess on purpose. I'll practise."
+]
+},
+"building/scriptorium": {
+"man": [
+"I'm writing down our score. In ink, this time.",
+"Which scribe has the neatest hand? Sit me beside them."
+],
+"woman": [
+"You'll come second in any book I write.",
+"I'm spelling your name wrong until you beat me."
+]
+},
+"building/shrine": {
+"man": [
+"I only ever pray to win. Will that do?",
+"A priest? I'd have to forgive you. Every time."
+],
+"woman": [
+"I'll light a candle for you. A small one.",
+"Me, humble? I'll be the humblest priest you've got."
+]
+},
+"building/smithy": {
+"man": [
+"I'll hit that iron like it owes me a rematch.",
+"My nails will still hold when yours have rusted through."
+],
+"woman": [
+"Bring me your toughest blade. Mine will snap it.",
+"I'll outlast your anvil. Better order another."
+]
+},
+"building/tailor": {
+"man": [
+"In boots I've made, you might keep up with me.",
+"My seams won't split, even when you puff up."
+],
+"woman": [
+"I'll make you boots that outlast your legs.",
+"I'll unpick it until it's right. You'll wait for trousers."
+]
+},
+"building/tavern": {
+"man": [
+"Drinkers tell tall stories. Mine had better be taller.",
+"Nobody out-talks a barkeep. I've found my trade."
+],
+"woman": [
+"Everyone's drunk except me? What an advantage.",
+"I'll know everybody's drink by tomorrow night. Quiz me."
+]
+},
+"building/torture-chamber": {
+"man": [
+"I don't need a dark room to win an argument.",
+"Thralls shaking in the dark? I take no pride in that."
+],
+"woman": [
+"Your torturer? I wanted you to call me your equal.",
+"I don't want a single thrall remembering my face."
+]
+},
+"building/tournament-grounds": {
+"man": [
+"Do marksmen shake hands afterwards? I'll practise looking pleased.",
+"Let me shoot straight after the favourite."
+],
+"woman": [
+"The crowd loves a close shoot. I don't.",
+"Who shot the best score here? I'd like to meet them."
+]
+},
+"building/watchtower": {
+"man": [
+"You're putting me higher up than you? I accept.",
+"I'll spot trouble from up there while you're still squinting."
+],
+"woman": [
+"Just watching thralls work? I'd lose my edge.",
+"I'll talk to the thralls like people. Even from up there."
+]
+},
+"building/work-yard": {
+"man": [
+"How many bricks could you shift on your best day?",
+"My woodpile will block your window. On purpose."
+],
+"woman": [
+"Hauling bricks makes me stronger. Did you think of that?",
+"Nobody's going to bed with more sand carried than me."
+]
+},
+"building/workshop": {
+"man": [
+"I'll cut planks until you run out of trees.",
+"You've been buying furniture? Stop. I'm insulted."
+],
+"woman": [
+"Blowing glass takes lungs. I've got more than you.",
+"I'll twist a rope for tug of war. You're pulling."
+]
+},
+"building/zoo": {
+"man": [
+"Which beast has never backed down? Introduce us.",
+"Visitors will pay to see me, not the beasts."
+],
+"woman": [
+"I'll teach a beast to cheer when I walk in.",
+"When the beasts roar, I won't step back. You watch."
 ]
 }
 },
