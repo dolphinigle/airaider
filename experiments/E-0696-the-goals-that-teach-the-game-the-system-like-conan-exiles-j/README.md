@@ -137,3 +137,5 @@ The bonuses on the page follow points 2988 and 2994 (Guild Hall: kinds of epithe
 ## Next
 
 The designer's word on the rewritten paths, family by family, and the menu's name; then the concept art.
+
+**2 January 2027 (D-1103 point 4613):** Introduction to Production is split in two: the Work Yard, a worker, the first wood; and Production Tiles (`i4`).
