@@ -61,7 +61,7 @@ None.
 | # | Step | Module | Dice | Home | Why here |
 |---|---|---|---|---|---|
 | 1 | `ForeseeSpirits`: the level each unit will carry after this week (`LevelsNextWeek`) is written into Units' `Carried` | Needs | no | **yes** | First of all: lessons use the higher of this week's and next week's level (1088) |
-| 2 | `SquadLeaves`: a full squad's `Duty` rows turn from *planned* to *on a quest*, the goods of its battle items are taken. A squad that isn't full is let go | Quests | no | **yes** | Before everything at home, so that nobody works at home and is on the quest too, and the squad's goods go first, as they were promised to it (D-0993) |
+| 2 | `SquadLeaves`: the `Duty` rows of the squad that was sent turn from *planned* to *on a quest*, the goods of its battle items are taken. Any other is forgotten (4789) | Quests | no | **yes** | Before everything at home, so that nobody works at home and is on the quest too, and the squad's goods go first, as they were promised to it (D-0993) |
 | 3 | `SeatLessons`: teacher and pupil of each lesson get a `Duty` (also without a quest) | Training | no | **yes** | After 2: who is on the quest or on loan can't teach. Before the work, where their seats stand empty |
 | 4 | `RoomPlayed`, one step a room: checks, fights, wounds | Quests, with Fight | **yes** | no | Before everything at home, since its gold can pay the week's fees and wages |
 | 5 | `SquadHome`: gold, goods, finds, favour | Quests | no | no | v5's step 1: "the quest's rewards banked" |

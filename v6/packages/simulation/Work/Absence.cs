@@ -5,7 +5,6 @@ using Misfits.Units;
 
 namespace Misfits.Work;
 
-/// <param name="Why">Planned holds for everybody picked, whether or not the squad is full.</param>
 public sealed record IsAwayFor(Role<Id<Unit>> Who, DutyKind Why) : Condition;
 
 /// <summary>Who is away, and why. The one place that knows, whoever sent them.</summary>
@@ -17,9 +16,9 @@ public static class Absence
     /// <summary>Nothing, when they are free for their job.</summary>
     public static Duty? DutyOf(this Reading reading, Id<Unit> unit) => reading.Row(WorkState.Duties.Table, unit);
 
-    public static bool IsAway(this Reading reading, Id<Unit> unit) => reading.DutyOf(unit) is { IsAway: true };
+    public static bool IsAway(this Reading reading, Id<Unit> unit) => reading.DutyOf(unit) is not null;
 
-    public static DutyKind? WhyAway(this Reading reading, Id<Unit> unit) => reading.DutyOf(unit) is { IsAway: true } duty ? duty.Kind : null;
+    public static DutyKind? WhyAway(this Reading reading, Id<Unit> unit) => reading.DutyOf(unit)?.Kind;
 
     /// <summary>Of whoever escaped and isn't caught yet, nothing can be asked.</summary>
     public static Refusal? WhyOnTheRun(this Reading reading, Id<Unit> unit) => reading.WhyAway(unit) is DutyKind.Escaped ? Refusal.Because("work/on-the-run", ("who", new Somebody(unit))) : null;

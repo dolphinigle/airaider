@@ -71,13 +71,12 @@ public sealed class PeopleTests
     }
 
     [Fact]
-    public void WhoIsOnlyPlannedForAQuestHasNoStampYet()
+    public void WhoIsSentOnAQuestIsStamped()
     {
         TestGame game = New();
         Id<Unit> ann = game.Joins(Standing.Merc);
-        game.Do(change => change.SetDuty(ann, new(DutyKind.Planned)));
         Assert.Null(game.Now.PersonView(ann).Stamp);
-        game.Do(change => change.SetDuty(ann, new(DutyKind.Planned) { IsSquadFull = true }));
+        game.Do(change => change.SetDuty(ann, new(DutyKind.Planned)));
         Assert.Equal(StampKind.OnQuest, game.Now.PersonView(ann).Stamp!.Kind);
     }
 

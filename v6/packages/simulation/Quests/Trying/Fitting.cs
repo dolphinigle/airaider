@@ -8,16 +8,16 @@ namespace Misfits.Quests;
 /// <summary>Who fits a quest best. No dice are thrown for it, but many squads are looked at: a screen asks for it beside the game, as for the chance.</summary>
 public static class Fitting
 {
-    /// <summary>The squad planned for it, and whoever fits best in its free places. There may be too few people to fill them.</summary>
+    /// <summary>Whoever is chosen for it, and whoever fits best in its free places. There may be too few people to fill them.</summary>
     public static readonly Derived<Id<Quest>, Seq<Goer>> OfCard = new("squads of cards", (reading, id) =>
-        reading.Quest(id) is null ? [] : reading.Get(Squad!, (id, reading.PlanNow() is var plan && plan.Quest == id ? plan.Squad : [])));
+        reading.Quest(id) is null ? [] : reading.Get(Squad!, (id, reading.ChosenFor(id))));
 
     private static readonly Derived<(Id<Quest> Quest, Seq<Goer> Stay), Seq<Goer>> Squad = new("fitting squads", Fill);
 
     internal static void Add(Registry to) => to.Command<AutoSquad>(WhyNotFill, (change, auto) =>
     {
         Plan plan = change.Now.PlanNow();
-        change.SetPlan(plan with { Squad = auto.Squad.Select(unit => plan.Squad.FirstOrDefault(goer => goer.Unit == unit) ?? new(unit)).ToSeq() });
+        change.Choose(auto.Squad.Select(unit => plan.Squad.FirstOrDefault(goer => goer.Unit == unit) ?? new(unit)).ToSeq());
     });
 
     private static Refusal? WhyNotFill(Reading reading, AutoSquad auto)

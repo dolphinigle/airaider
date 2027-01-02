@@ -134,7 +134,7 @@ public static class SideQuestsShown
     /// <summary>The best first, and after them those who can't.</summary>
     private static Seq<CanGoView> Everybody(Reading reading, SideQuest quest)
     {
-        HashSet<Id<Unit>> squad = [.. reading.PlanNow().Squad.Select(goer => goer.Unit)];
+        HashSet<Id<Unit>> squad = [.. reading.SentNow().Squad.Select(goer => goer.Unit)];
         return quest.Asks switch
         {
             AsksLoan asks => All(reading.Mercs(), asks.Skill, merc => reading.WhyNotLend(quest.Id, merc), merc => new Lend(quest.Id, merc)),

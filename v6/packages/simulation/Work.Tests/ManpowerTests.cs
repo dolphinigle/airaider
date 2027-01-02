@@ -27,13 +27,12 @@ public sealed class ManpowerTests
     }
 
     [Fact]
-    public void WhoeverIsPickedCountsOnceTheSquadIsFull()
+    public void WhoeverIsSentCounts()
     {
         TestGame game = New(Farm);
         Id<Unit> ann = game.Joins(Standing.Merc), thrall = game.Joins(Standing.Thrall);
-        game.Do(change => change.SetDuty(ann, new(DutyKind.Planned)));
         Assert.Equal(Much(0), game.Now.ManpowerAtWork());
-        game.Do(change => change.SetDuty(ann, new(DutyKind.Planned) { IsSquadFull = true }));
+        game.Do(change => change.SetDuty(ann, new(DutyKind.Planned)));
         Assert.Equal(Much(1), game.Now.ManpowerAtWork());
         game.Do(change => change.SetDuty(ann, new(DutyKind.OnLoan)));
         Assert.Equal(Much(1), game.Now.ManpowerAtWork());

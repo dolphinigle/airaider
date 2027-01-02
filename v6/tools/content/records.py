@@ -141,7 +141,7 @@ HAS_CAPTIVE, HAS_THRALL = said('PeopleHere', standing='captive'), said('PeopleHe
 
 # One for each step, in their order.
 STEPS = {
-    'q1': [stands('war-room'), said('SquadIsPlanned', isFull=False), said('SquadIsPlanned', isFull=True), told('SquadLeft'), told('QuestWon')],
+    'q1': [stands('war-room'), said('QuestIsPicked'), said('SquadIsSent'), told('SquadLeft'), told('QuestWon')],
     'q10': [[told('SquadLeft'), said('FighterWentAlong')]],
     'q2': [told('CheckDone', tried__isPassed=True), said('WeakSpotWasHit')],
     'q9': [stands('arsenal'), some_upgrades('special', **{'for': ['arsenal']}),
@@ -150,7 +150,7 @@ STEPS = {
     'q4': [bought('war-room/danger-map'), bought(*AGAINST_HARD_ONES), won(difficulty='hard'), [told('QuestEnded'), said('HadTheRightItem')]],
     'q5': [bought('war-room/nightmare-map'), won(difficulty='nightmare'), [*won(difficulty='nightmare'), said('NobodyWasHurt')]],
     'q6': [stands('infirmary'), told('Treated'), told('ItemUsed', item__kind='healing-potion')],
-    'q7': [said('SquadIsPlanned', isFull=True, atHome=True), won(atHome=True)],
+    'q7': [said('SquadIsSent', atHome=True), won(atHome=True)],
     'q8': [told('UnitCaughtAgain'), bought(*AGAINST_ESCAPES)],
     's1': [stands('contracts-office'), side_quest()],
     's2': [stands('contracts-office', tier=2), side_quest(sideQuest__asks={'isA': 'AsksGoods'}), side_quest(sideQuest__asks={'isA': 'AsksLoan'}), bought('contracts-office/second-notice-board')],

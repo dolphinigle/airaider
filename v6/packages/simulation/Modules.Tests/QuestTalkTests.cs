@@ -35,6 +35,7 @@ public sealed class QuestTalkTests
                 foreach (Key<Moment> shout in game.Now.ShoutsOf(unit).Where(shout => shouts.Add((unit, shout))))
                     Assert.All(people.LinesOf(game.Now, unit, game.Now.Def(shout)) is { Count: > 0 } lines ? lines : throw new InvalidOperationException($"{unit} shouts nothing at {shout}."),
                         line => Assert.True(!string.IsNullOrWhiteSpace(line.Says) && !line.Says.Contains('{') && (line.Expression ?? game.Now.Def(shout).Clip) is not null, $"{shout}: {line.Says}"));
+            game.Must(new SendSquad(id));
             game.Do(QuestsModule.SquadLeaves);
             foreach (Step room in QuestsModule.Rooms(game.Now).ToArray()) game.Do(room);
             game.Do(QuestsModule.SquadHome);

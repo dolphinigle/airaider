@@ -48,7 +48,7 @@ public abstract class Going
     protected Walk Leaves(Quest card)
     {
         Picks(card, _ann, _bob, _cid);
-        _game.Do(QuestsModule.SquadLeaves);
+        _game.Leaves();
         return _game.Now.WalkNow()!;
     }
 
@@ -61,7 +61,7 @@ public abstract class Going
 
     protected Fact[] Walks()
     {
-        List<Fact> facts = [.. _game.Do(QuestsModule.SquadLeaves)];
+        List<Fact> facts = [.. _game.Leaves()];
         foreach (Step room in QuestsModule.Rooms(_game.Now).ToArray()) facts.AddRange(_game.Do(room));
         facts.AddRange(_game.Do(QuestsModule.SquadHome));
         return [.. facts];

@@ -56,12 +56,12 @@ public static class Boards
 
     public static void RemoveCard(this Change change, Id<Quest> quest) => change.TakeOff(quest, Ending.TakenAway);
 
-    /// <summary>It goes, and with it the plan to go there.</summary>
+    /// <summary>It goes, and with it who was chosen for it.</summary>
     internal static void TakeOff(this Change change, Id<Quest> id, Ending how)
     {
         if (change.Now.Quest(id) is not { } quest) return;
         change.Drop(QuestState.Board, id);
-        if (change.Now.PlanNow().Quest == id) change.SetPlan(Plan.None);
+        change.Forget(id);
         change.Tell(new QuestGone(quest, how));
     }
 

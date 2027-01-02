@@ -238,6 +238,7 @@ public static class FullFort
         QuestWish there = QuestWish.None with { Against = game.Now.Def(place).Enemy };
         // Each card takes another place of theirs.
         while (game.Now.Board().All(card => card.Place != place)) game.Do(change => change.AddCard(new(Origin.Outside, 1) { Wish = there }));
+        game.Must(new ClearSquad());
         game.Must(new PickQuest(game.Now.Board().First(card => card.Place == place).Id));
         game.Must(new ClearSquad());
         for (int number = 0; number < game.Now.PlannedQuest()!.Size; number++)
@@ -252,6 +253,7 @@ public static class FullFort
             foreach (Id<Unit> unit in change.Now.Here().Where(unit => change.Now.WhyAway(unit) is DutyKind.OnQuest or DutyKind.OnLoan).ToArray()) change.EndDuty(unit);
         });
         foreach (Id<Unit> unit in game.Now.Here().Where(unit => game.Now.SeatOf(unit) is { } seat && game.Now.JobOf(seat)!.IsWork).ToArray()) game.Must(new TakeOffJob(unit));
+        game.Must(new SendSquad(game.Now.PlannedQuest()!.Id));
         return game;
     }
 
@@ -271,6 +273,8 @@ public static class FullFort
         foreach (Goer goer in game.Now.PlanNow().Squad)
             if (game.Now.OpenBattleItems().OrderByDescending(item => item.Does.OfType<Answers>().Any(answers => mods.Contains(answers.Mod))).Select(item => new Pack(goer.Unit, item.Key))
                 .FirstOrDefault(pack => !game.Now.PlanNow().Squad.Any(other => other.Item == pack.Item) && game.Now.Refuse(pack) is null) is { } pack) game.Must(pack);
+        // Whoever takes something else along is sent again.
+        if (!game.Now.IsSent(game.Now.PlannedQuest()!.Id)) game.Must(new SendSquad(game.Now.PlannedQuest()!.Id));
         return game;
     }
 
@@ -282,6 +286,7 @@ public static class FullFort
             if (game.Now.PlanNow().Squad.Count < game.Now.PlannedQuest()!.Size && game.Now.WhyAway(unit) is null && game.Now.WhyNotGo(unit) is null) game.Must(new PutInSquad(unit, game.Now.PlannedQuest()!.Size));
         foreach (Goer goer in game.Now.PlanNow().Squad)
             if (game.Now.OpenBattleItems().Select(item => new Pack(goer.Unit, item.Key)).FirstOrDefault(pack => game.Now.Refuse(pack) is null) is { } pack) game.Must(pack);
+        if (!game.Now.IsSent(game.Now.PlannedQuest()!.Id)) game.Must(new SendSquad(game.Now.PlannedQuest()!.Id));
     }
 
     private static TestGame Age(TestGame game)

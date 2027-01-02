@@ -61,7 +61,7 @@ internal sealed partial class WorldMap : Control
                 Ornament tag = new(_kit, "map-tag") { Dye = colour.Lightened(.25f), Position = middle - new Vector2(Tag, Tag) / 2, Size = new(Tag, Tag) };
                 tag.AddChild(Icon.OfPicture(_kit, "types/" + notice.Enemy.Kind, notice.Called, new(new Vector2(9, 9), new Vector2(Tag - 18, Tag - 18))));
                 _over.AddChild(tag);
-                _over.Lines.Add((middle, at, colour, view.Planned == notice.Id));
+                _over.Lines.Add((middle, at, colour, view.Sent == notice.Id));
             }
         }
     }

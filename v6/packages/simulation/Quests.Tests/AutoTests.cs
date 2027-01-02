@@ -76,7 +76,7 @@ public sealed class AutoTests : Going
         foreach (int _ in Enumerable.Range(0, 7)) Fighter("melee", 14, Standing.Thrall);
         Id<Unit>[] squad = Chosen(Of(Fight(20), Treasure(50)));
         Assert.Single(squad, unit => _game.Now.Unit(unit).Standing == Standing.Merc);
-        Assert.True(_game.Now.IsSquadReady());
+        Assert.True(_game.Now.IsSquadReady(_game.Now.PlanNow().Quest!.Value));
     }
 
     [Fact]

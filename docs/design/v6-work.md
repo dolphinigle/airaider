@@ -229,7 +229,8 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 | 4680 to 4683, 4691, 4693 | the quest board in 3 by 2 with its help, the squad page as repainted, QUEST and ON LOAN, "Locked" | **done, folder 3** |
 | 4690 | one unit selector for the whole game: the squad page, an empty place in any building (a production building's empty slot too), side quest, lesson, sickbed, loan | **done, folder 3**; lessons keep their own screen |
 | 4755, 4756 | a fight writes 0, never "<1"; at a curio only an attack touches the thing | **done, folder 3** |
-| 4752 | the War Room out of the menu on the left, its button over the map of the Quests page | folder 3, in work |
+| 4752 | the War Room out of the menu on the left, its button over the map of the Quests page | **done, folder 3** |
+| 4789 | nobody is sent before Send is pressed: `SendSquad`, `CallBackSquad`, each quest its own squad, End week's "Your squad is ready, but not sent" with [Send] | **done, folder 3** |
 | 4776, 4780 | enemies and places open with the level of the world: `from` in `quests/places.jsonl` ([quest-levels.json](quest-levels.json)) | **done, folder 3** |
 | 4704, 4641, 4642 | "The company sets out" with the new pole, the Prestige banner, "Smithy built!" | folder 5, after its rules |
 | 4705 | the strip behind the goods was drawn twice at the start: mended; its new look waits for the designer | folder 1 |

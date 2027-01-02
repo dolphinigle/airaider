@@ -5,6 +5,7 @@ using Misfits.Game.Board;
 using Misfits.Game.Fort.Page;
 using Misfits.Game.Kit.Pieces;
 using Misfits.Game.Screens;
+using Misfits.Game.WeekEnd;
 using Misfits.Quests;
 using Misfits.Views;
 
@@ -24,9 +25,11 @@ internal sealed partial class KitTrial
         await Settle(20);
         await TheBoardExplained(game);
         QuestsPage page = All<QuestsPage>().Single();
-        Must(Plan().Squad.Count > 0, "the company has somebody to call back");
+        Must(Sent() is not null, "the company has somebody to call back");
         await Click(Middle(Within<WordButton>()[0]));
-        Must(Plan().Squad.Count == 0, "Call Back empties the squad", Plan().Squad.Count);
+        Must(Sent() is null && Plan().Squad.Count > 0, "Call Back keeps them at home and the squad as it was (4789)", Plan().Squad.Count);
+
+        page = await EndWeekSendsThem();
 
         await ASideQuest(game, page);
 
@@ -38,7 +41,7 @@ internal sealed partial class KitTrial
         while (Within<WordButton>()[0].IsWorking && clock.Elapsed.TotalSeconds < LongestSearch) await Settle(1);
         GD.Print($"the best squad was found after {clock.Elapsed.TotalSeconds:0.0} s");
         await Click(Middle(Within<WordButton>()[0]));
-        Must(game.Reading!.IsSquadReady(), "Auto-Pick fills the squad", Plan().Squad.Count);
+        Must(game.Reading!.IsSquadReady(chosen!.Value) && Sent() is null, "Auto-Pick fills the squad, and sends nobody (4789)", Plan().Squad.Count);
         await AnItemInHand(page);
         await Sends(page, chosen);
         for (int press = 0; press < 5 && !open.IsGroundOnTop; press++) await Key(Godot.Key.Escape);
@@ -52,7 +55,26 @@ internal sealed partial class KitTrial
         ground.QueueFree();
         await Settle();
 
+        // Whoever forgot to press Send can do so there. Then they are called back once more.
+        async Task<QuestsPage> EndWeekSendsThem()
+        {
+            game.Go(Goes.EndWeek);
+            await Settle(20);
+            await Look("ready-but-not-sent");
+            await Click(Middle(In<EndWeekPage, WordButton>().Single(button => button.FindChildren("*", owned: false).OfType<Words>().Any(one => one.Text == kit.Book.Say(Line.Of("board/send"))))));
+            Must(Sent() is not null, "End week sends the squad that waits for it (4789)");
+            await Look("sent-from-end-week");
+            open.CloseAll();
+            game.Go(Goes.Quests);
+            await Settle(20);
+            await Click(Middle(Within<WordButton>()[0]));
+            Must(Sent() is null, "and they can be called back again");
+            return All<QuestsPage>().Single();
+        }
+
         Plan Plan() => game.Reading!.PlanNow();
+
+        Id<Quest>? Sent() => game.Reading!.SentNow().Quest;
 
         // From the list onto the foremost, and from them to the next.
         async Task AnItemInHand(QuestsPage page)

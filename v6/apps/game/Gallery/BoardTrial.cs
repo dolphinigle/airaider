@@ -57,7 +57,7 @@ internal sealed partial class BoardTrial : Node
         else if (view is not ("board" or "board-help") && trial._game.Reading.PlanNow().Quest is { } quest) trial._page.OpenSquad(quest);
         if (view == "items") trial._page.OpenItems(1);
         if (view == "board-help") BoardHelp.Open(kit, open, trial._game.Reading);
-        if (view.StartsWith("send", StringComparison.Ordinal)) trial.GetTree().CreateTimer(UntilSent).Timeout += trial._page.Send;
+        if (view.StartsWith("send", StringComparison.Ordinal) && trial._game.Do(new CallBackSquad()) is not null) trial.GetTree().CreateTimer(UntilSent).Timeout += trial._page.Send;
         return () => trial._game.Reading.QuestBoardView().Notices.All(notice => trial._game.Ask(Chances.OfCard, notice.Id).IsKnown);
     }
 

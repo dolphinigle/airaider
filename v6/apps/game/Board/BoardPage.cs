@@ -18,8 +18,9 @@ namespace Misfits.Game.Board;
 /// </summary>
 /// <param name="stock">What the fort's page knows of a good.</param>
 /// <param name="helps">What the signs mean.</param>
+/// <param name="toWarRoom">Its button hangs over the map (D-1103 point 4752).</param>
 /// <param name="opens">The squad for the one that is pressed: nothing is to be confirmed (D-1103 point 4390).</param>
-internal sealed partial class BoardPage(KitTools kit, Playing playing, QuestAnswers answers, Func<Key<Good>, GoodView?> stock, Action<Id<Quest>> opens, Action helps, Action closes) : Screen<QuestBoardView>
+internal sealed partial class BoardPage(KitTools kit, Playing playing, QuestAnswers answers, Func<Key<Good>, GoodView?> stock, Action<Id<Quest>> opens, Action helps, Action toWarRoom, Action closes) : Screen<QuestBoardView>
 {
     private const int Across = 3;
     private const float Edge = 16, Gap = 10, HeadHigh = 66, Bar = 26, MapShape = 9f / 16, Frame = 18;
@@ -36,13 +37,19 @@ internal sealed partial class BoardPage(KitTools kit, Playing playing, QuestAnsw
     /// <summary>Darker than the wood is drawn, so that the papers stand out.</summary>
     internal static readonly Color Dark = new(.62f, .52f, .47f);
     private readonly PictureBox _wood = new(kit, Wood, fills: true) { Modulate = Dark };
+    private readonly WordButton _warRoom = new(kit, Line.Of("board/war-room"), toWarRoom, icon: "buildings/war-room");
+    private readonly NewMark _new = new(kit) { Visible = false };
     private readonly SideBoard _sides = new(kit, playing, stock);
     private ScrollList? _list;
 
+    /// <summary>Nobody has been there yet.</summary>
+    public bool IsWarRoomNew { set => _new.Visible = value; }
+
     public override void _Ready()
     {
-        _list = new(kit, NoticeSlot.High, () => new NoticeSlot(new(kit, opens), new(kit, Line.Of("board/call-back"), () => playing.Does(new ClearSquad()), size: ButtonSize.Small)), Fill, Line.Of("board/nothing")) { Columns = Across, Gap = Gap };
-        foreach (Control part in new Control[] { _wood, _sign, _title, _plaque, _week, _list, _map, _frame, _sides, _help, _back }) AddChild(part);
+        _list = new(kit, NoticeSlot.High, () => new NoticeSlot(new(kit, opens), new(kit, Line.Of("board/call-back"), () => playing.Does(new CallBackSquad()), size: ButtonSize.Small)), Fill, Line.Of("board/nothing")) { Columns = Across, Gap = Gap };
+        foreach (Control part in new Control[] { _wood, _sign, _title, _plaque, _week, _list, _map, _frame, _warRoom, _sides, _help, _back }) AddChild(part);
+        _warRoom.AddChild(_new);
         Resized += Place;
         Place();
     }
@@ -65,8 +72,8 @@ internal sealed partial class BoardPage(KitTools kit, Playing playing, QuestAnsw
         _week.Text = kit.Book.Say(new Line("board/week", [new("week", Amount.Of(View.Week))]));
         _map.Show(View);
         _list?.Show(View.Notices.Count);
-        // The one whose squad is ready is never out of sight.
-        if (before?.Planned != View.Planned && View.Notices.Index().FirstOrDefault(one => one.Item.Id == View.Planned) is { Item: not null } planned) _list?.Reveal(planned.Index);
+        // The one whose squad is sent is never out of sight.
+        if (before?.Sent != View.Sent && View.Notices.Index().FirstOrDefault(one => one.Item.Id == View.Sent) is { Item: not null } sent) _list?.Reveal(sent.Index);
     }
 
     private float Sharpness => GetViewport().GetStretchTransform().Scale.X;
@@ -75,7 +82,7 @@ internal sealed partial class BoardPage(KitTools kit, Playing playing, QuestAnsw
     {
         if (!HasView || playing.Game() is not { } game) return;
         QuestNotice notice = View.Notices[number];
-        ((NoticeSlot)row).Show(notice, View.Season, answers.Chance(notice.Id).Last, View.Planned == notice.Id, skill => game.NameOf(skill), Sharpness, View.Notices.Any(one => one.IsReady));
+        ((NoticeSlot)row).Show(notice, View.Season, answers.Chance(notice.Id).Last, skill => game.NameOf(skill), Sharpness, View.Sent is not null);
     }
 
     private void Place()
@@ -92,8 +99,11 @@ internal sealed partial class BoardPage(KitTools kit, Playing playing, QuestAnsw
         (_list.Position, _list.Size) = (new(Edge, HeadHigh), new(left, Size.Y - HeadHigh));
         (_frame.Position, _frame.Size) = (new(right, Size.Y - Edge - high), new(wide, high));
         (_map.Position, _map.Size) = (_frame.Position + new Vector2(Frame, Frame), _frame.Size - 2 * new Vector2(Frame, Frame));
+        Vector2 room = _warRoom.GetCombinedMinimumSize();
+        (_warRoom.Position, _warRoom.Size) = (new(right + MathF.Round((wide - room.X) / 2), _frame.Position.Y - room.Y - 4), room);
+        _new.Position = new(room.X - _new.Size.X + 8, -6);
         // The side quests hang over the map, and their drawer comes in under the title.
         (_sides.Position, _sides.Size) = (new(0, HeadHigh), new(Size.X, Size.Y - HeadHigh));
-        _sides.Wood = new(right, 0, wide, _frame.Position.Y - HeadHigh - 4);
+        _sides.Wood = new(right, 0, wide, _warRoom.Position.Y - HeadHigh - 4);
     }
 }

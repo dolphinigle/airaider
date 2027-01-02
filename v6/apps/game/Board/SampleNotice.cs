@@ -35,7 +35,7 @@ internal static class SampleNotice
     public static NoticeCard Card(Kit.KitTools kit, Reading reading, QuestNotice notice, float large, float sharpness)
     {
         NoticeCard card = new(kit, _ => { }) { Scale = new(large, large) };
-        card.Show(notice, Winter, Chance, isPlanned: false, skill => reading.NameOf(skill), large * sharpness);
+        card.Show(notice, Winter, Chance, skill => reading.NameOf(skill), large * sharpness);
         return card;
     }
 }

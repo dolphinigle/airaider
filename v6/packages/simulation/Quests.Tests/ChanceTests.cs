@@ -99,8 +99,10 @@ public sealed class ChanceTests : Going
         static bool IsWon(TestGame real, Quest same)
         {
             real.Do(change => change.Put(QuestState.Board, same.Id, same));
+            Seq<Goer> squad = real.Now.PlanNow().Squad;
             real.Must(new PickQuest(same.Id));
-            real.Do(QuestsModule.SquadLeaves);
+            foreach ((int at, Goer goer) in squad.Index()) real.Must(new PutInSquad(goer.Unit, at + 1));
+            real.Leaves();
             foreach (Step room in QuestsModule.Rooms(real.Now).ToArray()) real.Do(room);
             return real.Now.WalkNow()!.IsWon;
         }

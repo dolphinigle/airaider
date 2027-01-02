@@ -34,6 +34,13 @@ internal static class Questing
     /// <summary>The button Auto.</summary>
     public static AutoSquad Auto(this TestGame game) => new(game.Now.PlanNow().Quest is { } quest ? game.Now.Get(Fitting.OfCard, quest).Select(goer => goer.Unit).ToSeq() : []);
 
+    /// <summary>The button Send, if the squad can go, and the week's end that lets them leave.</summary>
+    public static Seq<Fact> Leaves(this TestGame game)
+    {
+        if (game.Now.PlanNow().Quest is { } quest && game.Now.IsSquadReady(quest) && !game.Now.IsSent(quest)) game.Must(new SendSquad(quest));
+        return game.Do(QuestsModule.SquadLeaves);
+    }
+
     /// <summary>A card from outside, for one week.</summary>
     public static Quest Comes(this TestGame game, Key<Difficulty> difficulty, QuestWish? wish = null, Origin origin = Origin.Outside)
     {
