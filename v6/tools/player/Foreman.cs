@@ -39,7 +39,11 @@ internal sealed class Foreman(Hands hands, Purse purse)
             orderby good.Tier
             select new Price(what, Amount.Of(missing.Whole + 1))).ToSeq();
         if (short_.Count == 0) return;
-        if (Now.StallShutsIn() is not null) hands.Do(new StockUp(short_));
+        if (Now.StallShutsIn() is not null)
+        {
+            Seq<Price> stores = Now.AsFarAsTheGoldGoes([], Now.LacksWhileShut(short_.Select(one => new WinterUse(Now.GoodOf(one.What)!.Key, one.HowMuch, UntilThen: Amount.Zero))));
+            if (stores.Count > 0) hands.Do(new BuyGoods(stores));
+        }
         else foreach (Price one in short_) purse.Buy(new BuyGoods([one]));
     }
 

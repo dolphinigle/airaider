@@ -33,6 +33,7 @@ internal sealed partial class BigRow : Control
             case BigTrouble.TooManyAtWork over:
                 Says("company-numbers/manpower", Line.Of("end-week/too-many", ("over", over.Over)), new Words(kit, Line.Of("end-week/must-be-fewer"), TextSize.Plain, Weight.Bold) { GivesWay = true });
                 Leads(Line.Of("end-week/to-jobs"), () => ways.Goes(Goes.Jobs));
+                Put(SignButton.Explaining(kit, Line.Of("manpower/explain"), () => ways.Goes(Goes.AboutManpower)), new(Things, (High - 48) / 2, 48, 48));
                 break;
             case BigTrouble.Leaves leaves:
                 Says("what-a-unit-is-or-does/leaves-this-week", leaves.Who.Count == 1 ? Line.Of("end-week/leaves", ("who", leaves.Who[0].Name)) : Line.Of("end-week/leave", ("many", Amount.Of(leaves.Who.Count))),

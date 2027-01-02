@@ -83,6 +83,7 @@ internal sealed partial class MenuPlate : Pressable
         (_menu, _met, _word) = (menu, met, kit.Book.Say(NameOf(menu.To)));
         AddChild(_icon = new(kit, IconOf(menu.To), null));
         if (menu.Warns is var (what, why)) Tip = new(what, why);
+        else if (menu.AwaitAnswer > 0) Tip = new(Line.Of("fortune/waiting", ("many", Amount.Of(menu.AwaitAnswer))));
     }
 
     public Goes To => _menu.To;
@@ -137,6 +138,7 @@ internal sealed partial class MenuPlate : Pressable
         if (isOut) DrawString(font, new(Side + 8, (Side - font.GetHeight((int)TextSize.Plain)) / 2 + font.GetAscent((int)TextSize.Plain)), _word, fontSize: (int)TextSize.Plain, modulate: Colours.OnDark);
         if (_menu.Warns is not null) Plates.Warning(this, new(Side - 4, 6));
         else if (_menu.Waiting > 0) Plates.Count(this, new(Side - 4, 6), _menu.Waiting);
+        if (_menu.AwaitAnswer > 0) Plates.AwaitAnswer(this, new(Side - 4, Side - 8), _menu.AwaitAnswer);
         DrawFocus(plate);
     }
 

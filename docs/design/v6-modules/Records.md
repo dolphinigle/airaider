@@ -177,7 +177,7 @@ None of them is a home step.
 - **A step has a name of its own,** made from its sentence once: the Profile keeps what is done by it, so it never changes.
 - **A step is asked in two ways,** and either makes it done: as things stand, and of each fact as it is told. Where it says `A`, A is anybody who fits.
 - **No deed of the start counts:** what the command that begins a company tells is not heard here. Else "Open a new building spot" would be done on the first day (3026). *Test: of the 184 steps none is true as a company begins.*
-- **"Grow your company to 10 manpower" means people who have work** (`ManpowerIsUsed`), not the limit: on Easy the limit is 7 from the start, and the step for 6 would do itself.
+- **"Grow your company to 10 manpower" counts the whole company, idle people too, as the top bar does** (`CompanyTakes`, D-1103 point 4784), not the limit: on Easy the limit is 7 from the start, and the step for 6 would do itself.
 - **A goal is in the menu once two things are so** (D-1103 point 4435): the goals before it are done, and its Prestige was reached (`OpensWhen`, mostly where its building opens). Without a Prestige of its own it has that of the goals before it, so that what an earlier company did opens nothing too early *(Claude's)*.
 - **"Hidden until then"** are the four goals that a moment alone opens (Healing wounds, Defend the fort, Runaways, The first winter): they aren't in the menu before it, whatever else is done.
 - **Its card comes at its moment** (`Appears`; 4435, 4437): at that Prestige, when the goal before it is done (`GoalIsDone`), or at a first time. Without a moment it has no card (Well prepared, which The first quest's own card names as unlocked).

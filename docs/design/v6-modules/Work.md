@@ -54,7 +54,7 @@ All happen at once and cost nothing. All can be done again another way until End
 | `IsAway(unit)`, `WhyAway(unit)`, `DutyOf(unit)` | everybody above | `WhyAway` is its kind |
 | `EverMade(good)`, `FirstMadeIn(good)` | Trade | |
 
-Conditions it adds: `HasJob`, `IsPatient`, `IsWithoutJob` (could work and has nothing to do), `WorksIn` (a building), `IsAwayFor` (the kind of `Duty`), `CanBeMade` (a building that makes this good stands), `EffectivenessAtLeast` (of a building or a group), `ManpowerAtLeast` (the limit). For the goals: `SomebodyWorksIn` (so many of these buildings), `SkillIsMissing` (a building needs a skill nobody has), `ManpowerIsUsed` (the people who have work take so much), `MadeGoodOfTier`, `MadeGoodOutOfAnother`. Effect: none; events raise its numbers (part 6).
+Conditions it adds: `HasJob`, `IsPatient`, `IsWithoutJob` (could work and has nothing to do), `WorksIn` (a building), `IsAwayFor` (the kind of `Duty`), `CanBeMade` (a building that makes this good stands), `EffectivenessAtLeast` (of a building or a group), `ManpowerAtLeast` (the limit). For the goals: `SomebodyWorksIn` (so many of these buildings), `SkillIsMissing` (a building needs a skill nobody has), `CompanyTakes` (the whole company, idle or not, whoever is on the run left out: `ManpowerOfCompany`), `MadeGoodOfTier`, `MadeGoodOutOfAnother`. Effect: none; events raise its numbers (part 6).
 
 ## 5. Facts
 

@@ -2,6 +2,7 @@ using Misfits.Core;
 using Misfits.Finds;
 using Misfits.Testing;
 using Misfits.Units;
+using Misfits.Work;
 using Xunit;
 using static Misfits.TestCompany.Company;
 
@@ -11,7 +12,7 @@ namespace Misfits.Views.Tests;
 public sealed class WhoStaysTests
 {
     private static readonly Source From = new(Line.Of("test/from"), WeWereThere: true);
-    private readonly TestGame _game = New(Prison);
+    private readonly TestGame _game = New(Prison, Dormitory, Dormitory);
 
     [Fact]
     public void TheBestStandsFirstAndEverybodySaysHowLongTheyWaitAndWhereTheyComeFrom()
@@ -48,6 +49,34 @@ public sealed class WhoStaysTests
         PersonDeed undo = Assert.Single(_game.Now.PersonPage(recruit).Deeds);
         _game.Must(undo.Does);
         Assert.Null(_game.Now.PersonView(recruit).Stamp);
+    }
+
+    /// <summary>D-1103 point 4775: who was sent away still keeps the page open, for that can be taken back, but waits for no answer.</summary>
+    [Fact]
+    public void WhoIsTurnedAwayWaitsForNoAnswer()
+    {
+        Id<Unit> first = Waits(FindKind.Recruit, 3);
+        Waits(FindKind.Captive, 3);
+        Assert.Equal((0, 2, null), Menu());
+        _game.Must(new TurnAway([first]));
+        Assert.Equal((0, 1, null), Menu());
+        Assert.Equal((2, 1), (_game.Now.FortuneView().Waiting, _game.Now.FortuneView().AwaitAnswer));
+
+        (int, int, Line?) Menu() => _game.Now.FortPageView(null).Menus.Single(menu => menu.To == Goes.Fortune) is var fortune ? (fortune.Waiting, fortune.AwaitAnswer, fortune.Opens) : default;
+    }
+
+    /// <summary>D-1103 point 4781: whoever joins counts, at work or not.</summary>
+    [Fact]
+    public void HiringAboveTheManpowerLimitIsAskedAboutFirst()
+    {
+        Id<Unit> recruit = Waits(FindKind.Recruit, 3), captive = Waits(FindKind.Captive, 3);
+        Amount limit = _game.Now.ManpowerLimit().Total;
+        while (_game.Now.ManpowerOfCompany() + Amount.Of(1) < limit) _game.Joins(Standing.Merc);
+        Assert.Null(_game.Now.CrowdedBy(new Hire(recruit)));
+        _game.Joins(Standing.Merc);
+        Assert.Null(_game.Now.Refuse(new Hire(recruit)));
+        Assert.Equal(new CrowdedView(limit + Amount.Of(1), limit, IsHired: true), _game.Now.CrowdedBy(new Hire(recruit)));
+        Assert.Null(_game.Now.CrowdedBy(new Capture(captive)));
     }
 
     [Fact]

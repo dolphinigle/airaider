@@ -8,6 +8,7 @@ public sealed partial class SignButton : Pressable
 {
     private readonly string _sign;
     private Icon? _icon;
+    private bool _isQuestion;
 
     /// <param name="sign">Its drawing: cross, arrow, plus, minus, tick, sort, funnel or glass.</param>
     public SignButton(KitTools kit, string sign, Line name, Action does, float size = 48) : base(kit, does)
@@ -27,6 +28,9 @@ public sealed partial class SignButton : Pressable
         return button;
     }
 
+    /// <summary>With a question mark: it explains what it lies on.</summary>
+    public static SignButton Explaining(KitTools kit, Line name, Action does, float size = 48) => new(kit, "", name, does, size) { _isQuestion = true };
+
     internal string Sign => _sign;
 
     /// <summary>A dark disc with a gilt ring, for a page that lies over the whole fort.</summary>
@@ -45,6 +49,7 @@ public sealed partial class SignButton : Pressable
         // The ring's two lines are thin; so that the pointer is felt, the sign grows a little too.
         float within = State == PressState.Under ? .25f : .28f;
         if (_icon is not null) _icon.IsGrey = State == PressState.Impossible;
+        else if (_isQuestion) QuestionSign.Mark(this, Size * new Vector2(.5f, .55f), (int)(Size.X * .58f), look.Line);
         else
         {
             if (IsMirrored) DrawSetTransform(new(Size.X, 0), 0, new(-1, 1));

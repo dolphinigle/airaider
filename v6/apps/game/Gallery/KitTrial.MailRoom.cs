@@ -36,6 +36,7 @@ internal sealed partial class KitTrial
         {
             await Click(Middle(In<OpenedLetter, WordButton>()[0]));
             await Settle(20);
+            await GoesAbove();
             Must(page.View.Comes?.Who.Unit == who, "Rehire calls them back");
             await Click(Middle(In<OpenedLetter, WordButton>()[0]));
             await Settle(20);
@@ -72,6 +73,7 @@ internal sealed partial class KitTrial
         Id<Unit> back = Top<MailRoomPage>()!.View!.Letters[0].Who.Unit;
         await Click(Middle(ButtonOf("mail-room/rehire")));
         await Settle(20);
+        await GoesAbove();
         Must(Top<MailRoomPage>()!.View!.Comes?.Who.Unit == back, "Rehire calls them back");
         await Key(Godot.Key.Escape);
         await Settle(20);

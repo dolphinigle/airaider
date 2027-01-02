@@ -20,6 +20,8 @@ public sealed record Question(Line Title, Line Says, Line Does)
     public About About { get; init; } = About.Menu;
     /// <summary>What it is about: a face, a building, the fort of a save.</summary>
     public Control? Picture { get; init; }
+    /// <summary>A question mark in its corner: what it says, and what it opens.</summary>
+    public (Line Name, Action Opens)? Explains { get; init; }
 }
 
 /// <summary>The one small box that opens over a screen (point 3104): a question, a list, a name, settings.</summary>
@@ -44,6 +46,7 @@ public static class Dialog
     public static void Ask(KitTools kit, OpenThings open, Question question, Action does)
     {
         CarvedBox box = Box(kit, question.Title, DialogSize.Question, question.About, question.Mood, null);
+        if (question.Explains is var (name, opens)) box.AddCorner(SignButton.Explaining(kit, name, opens), isLeft: false);
         HBoxContainer middle = new() { CustomMinimumSize = new(0, question.Picture is null ? LeastHigh : PictureSize) };
         middle.AddThemeConstantOverride("separation", 30);
         if (question.Picture is { } picture)

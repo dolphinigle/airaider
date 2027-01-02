@@ -29,6 +29,7 @@ internal static class FortTrial
         FortPageView shown = game.FortPageView(coming: null);
         if (new[] { "spring", "summer", "autumn", "winter" }.FirstOrDefault(view.Contains) is { } season) shown = shown with { Fort = shown.Fort with { Season = new(season), HasSnow = season == "winter" } };
         if (LandTable.Of(kit.Tables).Lands.Keys.FirstOrDefault(land => view.Contains("-" + land)) is { } land) shown = shown with { Fort = shown.Fort with { Land = land } };
+        if (view.Contains("waits")) shown = shown with { Menus = shown.Menus.Select(menu => menu.To == Goes.Fortune ? menu with { AwaitAnswer = 3 } : menu).ToSeq() };
         if (view.Contains("looks")) shown = shown with { Toggles = Looks(shown.Toggles) };
         if (view.StartsWith("fort-alljobs", StringComparison.Ordinal)) return AllJobs(kit, game, shown, view, goes);
         if (view.StartsWith("fort-inside", StringComparison.Ordinal)) return Inside(kit, game, shown, view, goes);

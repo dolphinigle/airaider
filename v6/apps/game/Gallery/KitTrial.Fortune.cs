@@ -3,6 +3,7 @@ using Misfits.Finds;
 using Misfits.Game.Fortune;
 using Misfits.Game.Fortune.Reveal;
 using Misfits.Game.Fortune.Stays;
+using Misfits.Game.Kit.Layers;
 using Misfits.Game.Kit.Pieces;
 using Misfits.Game.Screens;
 using Misfits.Units;
@@ -14,13 +15,22 @@ namespace Misfits.Game.Gallery;
 /// <summary>People come: covers are opened in the hall, and who was under them is taken in or turned away.</summary>
 internal sealed partial class KitTrial
 {
+    /// <summary>The company grows above its manpower limit: the question is answered with yes. Nothing is asked: nothing is done.</summary>
+    private async Task GoesAbove()
+    {
+        if (Top<CarvedBox>() is null) return;
+        await Look("above-the-manpower-limit");
+        await Click(Middle(In<CarvedBox, WordButton>()[^1]));
+        await Settle();
+    }
+
     private async Task Fortune()
     {
         (Control ground, OpenGame game) = await Opened(SavedIn("fortune", of: "fortune"));
         EveryCover(game.Reading!);
         game.Go(Goes.Fortune);
         await Settle(20);
-        await Uncovers(game);
+        await Uncovers(game, hasRare: true);
 
         int waiting = game.Reading!.WhoStaysView().All.Count;
         WordButton? stays = In<FortunePage, WordButton>().FirstOrDefault();
@@ -31,8 +41,14 @@ internal sealed partial class KitTrial
         page.List.Pick(game.Reading!.WhoStaysView().All.First(one => one.IsRecruit).Who.Unit);
         await Settle();
         int ours = Mercs();
+        bool isCrowded = game.Reading!.CrowdedBy(new Hire(page.List.Picked!.Who.Unit)) is not null;
         await Click(Middle(In<WhoStaysPage, WordButton>()[0]));
         await Settle();
+        if (isCrowded)
+        {
+            Must(Mercs() == ours, "above the manpower limit Hire asks first", Mercs());
+            await GoesAbove();
+        }
         Must(Mercs() == ours + 1 && game.Reading!.WhoStaysView().All.Count == waiting - 1, "Hire makes them one of us at once", Mercs());
         NewcomerView? next = page.List.Picked;
         Must(next is not null, "the next one stands there");
@@ -66,7 +82,8 @@ internal sealed partial class KitTrial
     }
 
     /// <summary>From Fortune into the hall with what lies on top, and back.</summary>
-    private async Task Uncovers(OpenGame game)
+    /// <param name="hasRare">Something is among it that gets the large screen for itself.</param>
+    private async Task Uncovers(OpenGame game, bool hasRare = false)
     {
         int lie = game.Reading!.FortuneView().Finds.Count, atOnce = game.Reading!.FortuneView().AtOnce;
         await Click(Middle(In<FortunePage, OpenButton>()[0]));
@@ -86,7 +103,7 @@ internal sealed partial class KitTrial
             await Settle(2);
             Must(!hall.WaitsForAPress, "and a press ends it");
         }
-        Must(large > 0, "Something rare came alone");
+        Must(large > 0 || !hasRare, "Something rare came alone");
         await Settle();
         Must(hall.IsAtRest && hall.FindChildren("*", owned: false).OfType<EndCard>().Any(), "Open all ends with a card for each");
         await Click(Middle(In<RevealPage, SignButton>()[0]));

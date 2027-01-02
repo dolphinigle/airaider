@@ -112,7 +112,7 @@ internal sealed partial class OpenGame : Node
         _page = new(kit, Go);
         _page.SetAnchorsPreset(Control.LayoutPreset.FullRect);
         // While the week is being worked out nobody is moved: it goes on from the fort as it was.
-        _playing = new(() => _game is { IsWeekPlaying: false } game ? game.Reading : null, Do, SaysToWork, Inside, ShowGood)
+        _playing = new(() => _game is { IsWeekPlaying: false } game ? game.Reading : null, AskOrDo, SaysToWork, Inside, ShowGood)
         {
             Teaches = OpenTeaching,
             ToSide = ToSide,
@@ -232,6 +232,14 @@ internal sealed partial class OpenGame : Node
         game.ArriveHome();
         Note(week.Facts);
         _hasCome = true;
+    }
+
+    /// <summary>What a page does for the player. Whoever makes the company bigger than its manpower is asked about first; then it isn't done yet.</summary>
+    private bool AskOrDo(Command command)
+    {
+        if (_game?.Reading.CrowdedBy(command) is not { } crowded) return Do(command);
+        ManpowerBox.Ask(_kit, _open, crowded, () => Do(command));
+        return false;
     }
 
     internal bool Do(Command command)

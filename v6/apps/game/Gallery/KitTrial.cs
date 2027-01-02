@@ -103,7 +103,7 @@ internal sealed partial class KitTrial(Node on, KitTools kit, OpenThings open, s
     private async Task GoingBack()
     {
         // These are no screens one comes to and goes back from: a menu, a question, and what leads on through the end of a week.
-        Goes[] others = [Goes.Menu, Goes.EndWeek, Goes.WeekReport];
+        Goes[] others = [Goes.Menu, Goes.AboutManpower, Goes.EndWeek, Goes.WeekReport];
         const int Least = 14;
         (Control ground, OpenGame game) = await Opened(SavedIn("back", of: "old"));
         int tried = 0;

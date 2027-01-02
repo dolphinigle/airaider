@@ -109,6 +109,7 @@ internal sealed partial class OpenGame
             case Goes.Journal: OpenJournal(game); break;
             case Goes.Prestige: OpenPage(() => new PrestigeMenu(_kit, _playing, _paintings, Inside, Go, _open.CloseTop)); break;
             case Goes.NameAndFlag: OpenCompany(); break;
+            case Goes.AboutManpower: ManpowerBox.Explain(_kit, _open); break;
             case Goes.Fortune: OpenPage(() => new FortunePage(_kit, _playing, Uncover, WhoStays, Go, _open.CloseTop)); break;
             default: NotYet(); break;
         }
