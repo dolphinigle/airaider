@@ -11,7 +11,11 @@ namespace Misfits.Game.Playback.Titles;
 /// <param name="Lasts">None: it stays.</param>
 /// <param name="Fades">From then on all of it fades as one sheet.</param>
 /// <param name="Deals">What is drawn by lot each time.</param>
-internal sealed record TitleRow(Strip Strip, Piece[] Pieces, float Steps = 12, float? Lasts = null, float? Fades = null, Cue[]? Sounds = null, Dictionary<string, Deal>? Deals = null, Throw[]? Throws = null, Blow? Blow = null);
+internal sealed record TitleRow(Strip Strip, Piece[] Pieces, float Steps = 12, float? Lasts = null, float? Fades = null, Cue[]? Sounds = null, Dictionary<string, Deal>? Deals = null, Throw[]? Throws = null, Blow? Blow = null)
+{
+    /// <summary>So many of a deal it has places for: "party:0" to "party:5".</summary>
+    public int PlacesFor(string deal) => Pieces.Where(piece => piece.Picture.StartsWith(deal + ':', StringComparison.Ordinal)).Select(piece => piece.Picture).Distinct().Count();
+}
 
 /// <summary>Where the plate with the words is, and when it opens from its middle. How wide the plate is, its own row says.</summary>
 internal sealed record Strip(float Y, float Wide, float At = .05f, Move? Dips = null);

@@ -58,5 +58,19 @@
 "part": "spinning-wheel--part",
 "still": "spinning-wheel--still",
 "front": "spinning-wheel--front"
+},
+"dinner-gong": {
+"kind": "swing",
+"amount": 5,
+"seconds": 1.8,
+"pivot": "top",
+"x": 0.4872,
+"y": 0.5117,
+"w": 0.6165,
+"h": 0.6554,
+"part": "dinner-gong--part",
+"still": "dinner-gong--still",
+"behind": true,
+"when": "pressed"
 }
 }

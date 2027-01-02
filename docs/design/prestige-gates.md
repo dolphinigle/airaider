@@ -12,7 +12,7 @@
 | 28, tier 3 | 9 | Warehouse | 5★ recruit | The first items; Introduction to Fortune (4719) |
 | 34, tier 4 | 15 | Relic Room | 3★ relic | The first relic; then Better relics |
 | 51, tier 5 | 27 | Supply Room | 3★ recruit | Battle items (new, split from Well prepared) |
-| 77, tier 6 | 42 | **The Gate's tier 2** (4702); Prison, Training Hall; behind the Prison all captives' and thralls' buildings, as before | 3.5★ relic | A better Gate; The first captive; Learning a skill (new, split from Looking for a skill) |
+| 77, tier 6 | 42 | **The Gate's tier 2** (4702); Prison, Training Hall; behind the Prison all captives' and thralls' buildings, as before | 3.5★ relic | A better Gate; The first captive; Learning a skill (new, split from Looking for a skill); Morale workers (4732) |
 | 102, tier 7 | 54 | Contracts Office, Envoy's Office | 3.5★ captive | The first contract; The first gift |
 | 143, tier 8 | 69 | Mail Room | 4★ relic, a skill raised | Old friends |
 | 271, tier 10 | 102 | Holiday Room (moved from 143: D-1103 point 4701) | as before | The first vacation |

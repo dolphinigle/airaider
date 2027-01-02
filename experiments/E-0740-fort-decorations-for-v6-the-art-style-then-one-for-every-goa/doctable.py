@@ -1,4 +1,4 @@
-"""The table "All 169" of docs/design/decorations.md, from the game's own file.  python3 doctable.py"""
+"""The table "All 172" of docs/design/decorations.md, from the game's own file.  python3 doctable.py"""
 import json, re
 from list_check import rows
 D=json.load(open('/mnt/work/airaider/assets/v6/decorations/decorations.json')); F='../../docs/design/decorations.md'
@@ -9,4 +9,4 @@ for k,t in (('Goals','Goals: everyday things'),('Enemies','Enemies: a thing in t
     R=[d for d in D.values() if grp(d)==k]; o+=f'### {t} ({len(R)})\n\n| Won by | Decoration | What it is | Copies | Where |\n|---|---|---|---|---|\n'
     for d in R: o+=f"| {d['from']['name'].replace('Master of a skill: ','')} | {d['name']} | {d['text']} | {'unlimited' if d['copies']=='unlimited' else 'one'} | {'room, wall' if 'wall' in d['places'] else 'room'}{' ('+', '.join(d['suits'])+')' if d.get('suits') else ''} |\n"
     o+='\n'
-s=open(F).read(); i=re.search(r'^## All \d+',s,re.M).start(); open(F,'w').write(s[:i]+'## All 169\n\nWritten by E-0740 `doctable.py` from `decorations.json`; change it there. The names and the sentences are *Claude’s*, on the accepted list.\n\n'+o.rstrip()+'\n'); print(len(D))
+s=open(F).read(); i=re.search(r'^## All \d+',s,re.M).start(); open(F,'w').write(s[:i]+'## All 172\n\nWritten by E-0740 `doctable.py` from `decorations.json`; change it there. The names and the sentences are *Claude’s*, on the accepted list.\n\n'+o.rstrip()+'\n'); print(len(D))

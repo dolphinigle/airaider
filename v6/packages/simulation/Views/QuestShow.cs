@@ -20,6 +20,8 @@ namespace Misfits.Views;
 public sealed record QuestShow(Quest Quest, Line Called, Line Place, string Picture, Key<EnemyKind> Against, Seq<GoerView> Squad, Seq<Spoken> Answers, Seq<StopView> Stops, HomeView Home)
 {
     public bool IsAtHome => Quest.Origin == Origin.AtHome;
+    /// <summary>The pictures of everybody who can be at the party when it is won, whoever went (<see cref="GoerView.Parties"/>).</summary>
+    public required Seq<string> AllParties { get; init; }
     /// <summary>Whoever asked for it and tells the squad what it is about. None: nobody did.</summary>
     public EnvoyView? Envoy { get; init; }
     /// <summary>What each of them thinks of it as it starts, in the order in which they would speak.</summary>
