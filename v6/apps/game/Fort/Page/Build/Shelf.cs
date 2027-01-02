@@ -12,10 +12,11 @@ namespace Misfits.Game.Fort.Page.Build;
 internal sealed partial class Shelf : Control
 {
     public const float High = 262;
-    private const float TabHigh = 52, Edge = 10, WidestSign = 200, TreeWide = 268;
+    private const float TabHigh = 54, Foot = 10, BetweenTabs = 10, Edge = 10, WidestSign = 200, TreeWide = 268;
     private readonly KitTools _kit;
     private readonly Action<Key<BuildingKind>> _picks;
-    private readonly Control _signs = new() { MouseFilter = MouseFilterEnum.Ignore }, _tabs = new() { MouseFilter = MouseFilterEnum.Ignore };
+    private readonly Control _signs = new() { MouseFilter = MouseFilterEnum.Ignore }, _tabs = new() { MouseFilter = MouseFilterEnum.Ignore }, _openTab = new() { MouseFilter = MouseFilterEnum.Ignore };
+    private readonly Board _board = new();
     private readonly DarkButton _tree;
     private Seq<FamilyView> _families = [];
     private EmptyPlaceView? _place;
@@ -24,8 +25,8 @@ internal sealed partial class Shelf : Control
     public Shelf(KitTools kit, Action<Key<BuildingKind>> picks, Action showsTree)
     {
         (_kit, _picks, MouseFilter) = (kit, picks, MouseFilterEnum.Ignore);
-        AddChild(_tabs);
-        AddChild(_signs);
+        // The board lies over the feet of the tabs, and the open one over the board's edge: it is one piece with it.
+        foreach (Control part in new[] { _tabs, _board, _openTab, _signs }) AddChild(part);
         AddChild(_tree = new(kit, Line.Of("fort-page/build/tree"), showsTree, icon: "menus-and-layers/build") { IsLit = true });
         Resized += Place;
     }
@@ -48,18 +49,15 @@ internal sealed partial class Shelf : Control
         if (_families.Count > 0) Fill();
     }
 
-    public override void _Draw()
-    {
-        Rect2 board = new(0, TabHigh, Size.X, Size.Y - TabHigh);
-        Plates.Draw(this, board, isLit: false);
-    }
+    /// <summary>The family whose signs are seen: the one asked for, or as long as that isn't here yet, the first. None: nothing can be built at all.</summary>
+    private FamilyView? Seen => _families.FirstOrDefault(family => family.IsOnShelf && family.Family == Open) ?? _families.FirstOrDefault(family => family.IsOnShelf);
 
     private void Fill()
     {
-        foreach (Node old in _tabs.GetChildren().Concat(_signs.GetChildren())) old.QueueFree();
-        foreach (FamilyView family in _families) _tabs.AddChild(new FamilyTab(_kit, family, () => GoTo(family.Family)) { IsOpen = family.Family == Open });
-        FamilyView open = _families.First(family => family.Family == Open);
-        foreach (SignView sign in open.Signs)
+        foreach (Node old in _tabs.GetChildren().Concat(_openTab.GetChildren()).Concat(_signs.GetChildren())) old.QueueFree();
+        FamilyView? seen = Seen;
+        foreach (FamilyView family in _families.Where(family => family.IsOnShelf)) (family == seen ? _openTab : _tabs).AddChild(new FamilyTab(_kit, family, () => GoTo(family.Family)) { IsOpen = family == seen });
+        foreach (SignView sign in seen?.OnShelf ?? [])
         {
             Line? whyNot = _place?.WhyNot.FirstOrDefault(no => no.Building == sign.Building).Why;
             _signs.AddChild(new ShelfSign(_kit, sign, () => _picks(sign.Building)) { IsPicked = sign.Building == _picked, WhyNotThere = whyNot, Fits = _place is not null && whyNot is null && sign.State == SignState.CanBuild });
@@ -71,50 +69,52 @@ internal sealed partial class Shelf : Control
     {
         if (Size.X <= 0) return;
         float left = 0;
-        foreach (FamilyTab tab in _tabs.GetChildren().OfType<FamilyTab>().Where(tab => !tab.IsQueuedForDeletion()))
+        foreach (FamilyTab tab in _tabs.GetChildren().Concat(_openTab.GetChildren()).OfType<FamilyTab>().Where(tab => !tab.IsQueuedForDeletion()).OrderBy(tab => tab.Family))
         {
-            (tab.Position, tab.Size) = (new(left, 0), new(tab.CustomMinimumSize.X, TabHigh + 2));
-            left += tab.Size.X + 6;
+            (tab.Position, tab.Size) = (new(left, 0), new(tab.CustomMinimumSize.X, TabHigh + Foot));
+            left += tab.Size.X + BetweenTabs;
         }
+        (_board.Position, _board.Size) = (new(0, TabHigh), new(Size.X, Size.Y - TabHigh));
         ShelfSign[] signs = [.. _signs.GetChildren().OfType<ShelfSign>().Where(sign => !sign.IsQueuedForDeletion())];
         float wide = Math.Min(WidestSign, (Size.X - 2 * Edge) / Math.Max(1, signs.Length));
         for (int at = 0; at < signs.Length; at++) (signs[at].Position, signs[at].Size) = (new(Edge + at * wide, TabHigh + 7), new(wide - 4, Size.Y - TabHigh - 14));
         (_tree.Position, _tree.Size) = (new(Size.X - TreeWide, -6), new(TreeWide, 50));
-        QueueRedraw();
+    }
+
+    private sealed partial class Board : Control
+    {
+        public Board() => MouseFilter = MouseFilterEnum.Ignore;
+        public override void _Draw() => Plates.Draw(this, new(Vector2.Zero, Size), isLit: false);
     }
 }
 
-/// <summary>One family, with how many of its buildings can be built now. Locked as long as all of them are: it says what opens the first.</summary>
+/// <summary>One family, with how many of its buildings can be built now.</summary>
 internal sealed partial class FamilyTab : Pressable
 {
-    private const float Picture = 40, Badge = 27, Lock = 28;
+    private const float High = 54, Picture = 38, Badge = 27, Side = 16, Between = 8;
     private readonly Words _name;
     private readonly Words? _count;
     private readonly Vector2 _badge;
 
     public FamilyTab(KitTools kit, FamilyView family, Action opens) : base(kit, opens)
     {
+        Family = family.Family;
         string name = kit.Book.Say(family.Name);
-        float wide = Words.WidthOf(name, TextSize.Plain, Weight.Bold);
-        bool isLocked = family.Opens is not null;
-        AddChild(new Icon(kit, IconOf(family.Family), null) { CustomMinimumSize = Vector2.Zero, Position = new(8, 6), Size = new(Picture, Picture), IsGrey = isLocked, Modulate = Colors.White with { A = isLocked ? .6f : 1 } });
-        AddChild(_name = new(name, TextSize.Plain, Weight.Bold) { Ink = isLocked ? Colours.OutOnDark : Colours.OnDark, Position = new(Picture + 14, 0), Size = new(wide, 52) });
-        float all = Picture + 14 + wide + 14;
-        if (family.Opens is { } needs)
-        {
-            (WhyNot, Tip) = ([needs], new(family.Name));
-            AddChild(new Icon(kit, "states-of-things-and-buildings/locked", null) { CustomMinimumSize = Vector2.Zero, Position = new(all - 6, 12), Size = new(Lock, Lock) });
-            all += Lock;
-        }
+        float wide = MathF.Ceiling(Words.WidthOf(name, TextSize.Plain, Weight.Bold)), all = Side;
+        AddChild(new Icon(kit, IconOf(family.Family), null) { CustomMinimumSize = Vector2.Zero, Position = new(all, (High - Picture) / 2 + 1), Size = new(Picture, Picture) });
+        all += Picture + Between;
+        AddChild(_name = new(name, TextSize.Plain, Weight.Bold) { Ink = Colours.OnDark, Position = new(all, 1), Size = new(wide, High) });
+        all += wide;
         if (family.CanBuild > 0)
         {
-            _badge = new(all + Badge / 2 - 4, 26);
+            _badge = new(all + Between + Badge / 2, High / 2 + 1);
             AddChild(_count = new($"{family.CanBuild}", TextSize.Small, Weight.Heavy) { Ink = Colours.Card, Align = HorizontalAlignment.Center, Position = _badge - new Vector2(Badge, Badge) / 2, Size = new(Badge, Badge) });
-            all += Badge + 6;
+            all += Between + Badge;
         }
-        CustomMinimumSize = new(all, 52);
+        CustomMinimumSize = new(all + Side, High);
     }
 
+    public BuildFamily Family { get; }
     public bool IsOpen { get; init { field = value; _name?.Ink = value ? Colours.Ink : Colours.OnDark; } }
     protected override string PressSound => "toggle";
 
@@ -137,23 +137,24 @@ internal sealed partial class FamilyTab : Pressable
     };
 }
 
-/// <summary>A building's sign with its name and its price, or what has to stand first.</summary>
+/// <summary>A building's sign with its name and its price. What stands, and of which no more can be built, has a stamp across it (D-1103 point 4669).</summary>
 internal sealed partial class ShelfSign : Pressable
 {
-    private const float Sign = 116, NameHigh = 38, LastHigh = 28;
+    private const float Sign = 116, NameHigh = 38, LastHigh = 28, Stamp = 98;
     private readonly SignView _view;
     private readonly Icon _sign;
     private readonly Words _name;
     private readonly Control? _tier;
+    private readonly RedStamp? _built;
     private Control? _last;
 
     public ShelfSign(KitTools kit, SignView view, Action picks) : base(kit, picks)
     {
         _view = view;
-        AddChild(_sign = new(kit, Signs.Of(view.Building), null) { CustomMinimumSize = Vector2.Zero, IsGrey = view.State == SignState.Locked });
-        if (view.State == SignState.Locked) _sign.Modulate = new(.72f, .72f, .72f);
+        AddChild(_sign = new(kit, Signs.Of(view.Building), null) { CustomMinimumSize = Vector2.Zero });
         AddChild(_name = new(kit, view.Name, TextSize.Small, Weight.Bold) { Ink = Colours.OnDark, GivesWay = true, Align = HorizontalAlignment.Center });
         if (view.Tier is { } tier) AddChild(_tier = new TierSeal(tier, 36));
+        if (view.State == SignState.Built) AddChild(_built = new(kit, Line.Of("fort-page/build/built"), Stamp, TextSize.Plain));
         Resized += Place;
     }
 
@@ -165,7 +166,6 @@ internal sealed partial class ShelfSign : Pressable
     public override void _Ready()
     {
         _last = WhyNotThere is { } no ? new Words(Kit, no, TextSize.Small, Weight.Plain) { Ink = Colours.BadOnDark, GivesWay = true, Align = HorizontalAlignment.Center }
-            : _view.State == SignState.Locked ? First()
             : _view.Price.Count > 0 ? OnPicked(Prices.Small(Kit, _view.Price)) : null;
         if (WhyNotThere is not null) _sign.IsGrey = true;
         if (_last is not null) AddChild(_last);
@@ -183,16 +183,6 @@ internal sealed partial class ShelfSign : Pressable
         DrawFocus(box.Grow(-4));
     }
 
-    // The padlock and the small sign of what comes before it; any one of several is enough.
-    private HBoxContainer First()
-    {
-        HBoxContainer row = new() { MouseFilter = MouseFilterEnum.Ignore, Alignment = BoxContainer.AlignmentMode.Center };
-        row.AddThemeConstantOverride("separation", 3);
-        row.AddChild(new Icon(Kit, "states-of-things-and-buildings/locked", null) { CustomMinimumSize = new(24, 24) });
-        foreach (Key<BuildingKind> first in _view.First) row.AddChild(new Icon(Kit, Signs.Of(first), null) { CustomMinimumSize = new(28, 28) });
-        return row;
-    }
-
     // Red and white are hard to read on the gold of the picked one.
     private HBoxContainer OnPicked(HBoxContainer prices)
     {
@@ -206,6 +196,7 @@ internal sealed partial class ShelfSign : Pressable
         float side = Math.Min(Sign, Size.X - 8);
         (_sign.Size, _sign.Position) = (new(side, side), new((Size.X - side) / 2, 3));
         _tier?.Position = new(Size.X / 2 - side / 2 - 4, 3);
+        _built?.Position = new Vector2((Size.X - _built.Size.X) / 2, side - _built.Size.Y * .9f).Round();
         (_name.Size, _name.Position) = (new(Size.X - 8, NameHigh), new(4, Sign + 4));
         if (_last is not null) (_last.Size, _last.Position) = (new(Size.X - 6, WhyNotThere is null ? LastHigh : 40), new(3, Sign + 4 + NameHigh - (WhyNotThere is null ? 0 : 6)));
     }

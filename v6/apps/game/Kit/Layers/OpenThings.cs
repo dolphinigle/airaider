@@ -32,6 +32,9 @@ public sealed partial class OpenThings : Control
     /// <summary>Escape was pressed and nothing was open.</summary>
     public event Action? EscapeOnGround;
 
+    /// <summary>A page covers the ground now: whoever comes back finds it as it is at rest (D-1103 point 4695).</summary>
+    public event Action? PageOpened;
+
     public bool IsGroundOnTop => _all.Count == 0;
 
     /// <summary>The screen is dark but for something that is shown.</summary>
@@ -75,6 +78,7 @@ public sealed partial class OpenThings : Control
         Under().FocusBehaviorRecursive = FocusBehaviorRecursiveEnum.Disabled;
         _all.Add(new(room, layer, keysWere, onEscape));
         AddChild(room);
+        if (layer == Layer.Page) PageOpened?.Invoke();
         _sound("open");
         keysOn?.GrabFocus(true);
     }

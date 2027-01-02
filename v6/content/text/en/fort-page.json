@@ -20,6 +20,7 @@
     "menu": "Menu"
   },
   "menu": {
+    "new": "NEW",
     "build": "Build",
     "goods": "Goods",
     "quests": "Quests",
@@ -186,6 +187,8 @@
     "first": "First: {building}",
     "buys-too": "What is missing is bought with it, for {gold} gold",
     "press-green": "Press a green place",
+    "drop-green": "Drop it on a green place",
+    "built": "BUILT",
     "what-here": "What goes here?",
     "not-now": "Not now",
     "swap": "Swap",

@@ -11,7 +11,7 @@ internal sealed record PointedAt(Func<Rect2?> Where, Line? Says);
 
 /// <summary>
 /// The screen darkens but for squares round the things that are spoken of, each with an arrow and a label (D-1103 points 4543, 4547, 4571, 4572, 4574). What is in
-/// a square can be pressed as ever; that press, one anywhere else, and Escape end it. <see cref="OpenThings.Point"/> puts it over what is open.
+/// a square can be pressed as ever; that press, one anywhere else, and Escape end it. The middle button and the wheel move what lies under it, as ever. <see cref="OpenThings.Point"/> puts it over what is open.
 /// </summary>
 internal sealed partial class Spotlight : Control
 {
@@ -27,6 +27,7 @@ internal sealed partial class Spotlight : Control
     private LabelPlace?[] _places;
     private Vector2 _screen;
     private double _empty;
+    private bool _isForWhatIsUnder;
 
     /// <param name="saysHowToClose">For what is only to be read: a line at the foot says that a click closes it.</param>
     public Spotlight(KitTools kit, IReadOnlyList<PointedAt> all, bool saysHowToClose = false)
@@ -68,7 +69,7 @@ internal sealed partial class Spotlight : Control
     }
 
     /// <summary>What is bright is no part of it: the pointer reaches what lies there.</summary>
-    public override bool _HasPoint(Vector2 point) => !HasEnded && !IsLetThrough(point);
+    public override bool _HasPoint(Vector2 point) => !HasEnded && !_isForWhatIsUnder && !IsLetThrough(point);
 
     private bool IsLetThrough(Vector2 point) => _squares.Any(square => square?.HasPoint(point) == true) || AlsoTakes?.Invoke(point) == true;
 
@@ -83,6 +84,8 @@ internal sealed partial class Spotlight : Control
     public override void _Input(InputEvent happened)
     {
         if (HasEnded) return;
+        // This is heard before it is looked for what lies under the pointer.
+        if (happened is InputEventMouseButton { ButtonIndex: MouseButton.Middle or MouseButton.WheelUp or MouseButton.WheelDown } moves) _isForWhatIsUnder = moves.Pressed;
         if (happened.IsActionPressed("ui_cancel") || happened.IsActionPressed("ui_accept"))
         {
             GetViewport().SetInputAsHandled();

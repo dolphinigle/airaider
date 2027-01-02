@@ -209,7 +209,6 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 | 4577 | what an upgrade opens is not there before it is bought: War Room, Recruit building, Captive Market, toggles of a higher tier, thralls in the Vacation Home; the building tree keeps its pale buildings | done; the newly bought thing lit once: with folder 3's component |
 | 4592, 4593, 4595, 4602 | Send leads back to the fort; a red ! on the Quests menu while nobody goes, with the reason; "nobody works there" is out of End week; faces beside comments on their rarity's card | done |
 | 4614 | the middle button pans the fort, the left one only picks | done |
-| 4601 | the newspaper always says what the fact behind an event brought | folder 1 |
 | 4588, 4523 | the title in layers and the program's icon (ORDER.md part 2) | **done, folder 1** |
 | 4610 | "Waiting List" instead of "Who stays", its icon; after opening, buttons to where the things went | **done, folder 1** |
 | 4612, 4615 | Build: who of the company is best at the building's skill; all but rooms and free places goes dark | **done, folder 1** |
@@ -218,7 +217,20 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 | 4603 to 4607, 4611, 4616 | "Goal complete!" as the accepted moving sample, the loot card in the Kit, the Goals page's tabs, View on a new goal, a page's icon beside its title (`WayBack.SignOf`) | done |
 | 4596, 4597 | mercs comment as the quest starts; fights slower at 1x | done |
 | 4587, 4620 | the building tree's ground: painted whole, the company's flag in its middle; names bold, lines plain | **done, folder 1** |
-| 4573 | until a War Room stands, Build opens on Quests; a tab whose buildings are all locked is grey under a lock and says what opens its first building (`FamilyView.Opens`, `BuildView.First`) | done |
+| 4573, 4668, 4669, 4678, 4679 | Build: until a War Room stands it opens on Quests; what can't be built yet isn't on the shelf; a tab comes with the first building in it that can be built (what stood there from the first day doesn't count: `FamilyView.IsOnShelf`, `OnShelf`); what stands has the stamp BUILT; the tabs wider, their feet under the board. The building tree shows everything as before | **done, folder 1** |
+| 4670 | what the player is doing now stands large at the top in the middle (`Kit/Pieces/WhatNow`, the quest banners' plain plate): every page that waits for a press uses it | **done for Build, folder 1**; decorations and the stair with 7.5 and 4390 |
+| 4671 | the middle button and the wheel move the fort everywhere, also under "Show me" and while something is being built | **done, folder 1** |
+| 4674 | a menu is marked NEW until the pointer was on it (`SideMenu.New`, the desk's "menus-met") | **done, folder 1** |
+| 4695 | whoever comes back to the fort from a page sees the plain fort (`OpenThings.PageOpened`); only from a building's page opened in the building tree one comes back to the tree | **done, folder 1** |
+| 4696 to 4698 | the simpler start: three places, the Build menu of week 1, Introduction to Fame as week 2's one building goal, with its hint | folder 1, 0.6.7 |
+| 4699 to 4702, 4709, 4711 | Holiday Room from tier 2 and at rung-34; one build price; the Gate's tiers behind rungs, "Sign and Flagpole"; the Dock below ground only; the Love Interest at rung-34, two goals | folder 5, 0.6.7 |
+| 4601, 4686, 4692, 4694 | the newspaper: what an event brought, its picture whole, the main story's popup, the picture on the full screen, why it happened | folder 1, 0.6.7 |
+| 4673, 4703 | the starting place: the tall map, the tavern, the moving mark, the land's icon and the faction on the card | folder 1, 0.6.7 |
+| 4680 to 4683, 4691, 4693 | the quest board in 3 by 2 with its help, the squad page as repainted, QUEST and ON LOAN, "Locked" | folder 3, 0.6.7 |
+| 4690 | one unit selector for the whole game: the squad page, an empty place in any building (a production building's empty slot too), side quest, lesson, sickbed, loan | folder 3, 0.6.7 or 0.6.8 |
+| 4704, 4641, 4642 | "The company sets out" with the new pole, the Prestige banner, "Smithy built!" | folder 5, after its rules |
+| 4705 | the strip behind the goods was drawn twice at the start: mended; its new look waits for the designer | folder 1 |
+| 4708, 4710 | an unknown's new sounds; a click on a splash shows it on the full screen | folder 1, after 0.6.7 |
 | 4576 | a large Quests button on the War Room's page, Back leads to the room | done |
 | 4570, 4569 | no newspaper in the menu in week 1; a click on a Goal at the top right opens its popup | done |
 | 4579, 4589 to 4591, 4619 | the new-company screens as accepted: `airaider-data/v6-new-company-pieces/ORDER.md` part 1; instant roll, difficulty only on "Ready to go", Hard 100 %, Normal 75 %, Easy 50 % | **done, folder 1** |
@@ -231,7 +243,6 @@ One session, in this order; 2.8 to 2.11 can go beside it once 2.2 stands (2.8's 
 | 4655, 4656 | the starting place's map without points, names, seals and borders; a press anywhere takes the nearest place | **done, folder 1**; the fort's moving mark and the tavern painting (4654) wait for folder 4 |
 | 4652 | the company's name stands out in every story and in the paper | folder 1 |
 | 4640 | the options in tabs: Sound, Video, Game, People, AI, Credits ([v6-screens.md](v6-screens.md), "Options") | folder 1, with 7.3's rest |
-| 4641, 4642 | the banner of a new Prestige tier, its rewards on loot cards (also "8 → 9"); the moving "Smithy built!" | waits: folder 4 writes when rows, pictures and sounds are in the assets |
 | 4636 | the fort's weather each week by lot, with the land's weights ([land-and-sky.md](land-and-sky.md)) | folder 1, in 7.5 |
 | 4584 | v5's small touches, 54 rows (`v5-small-touches.md`): a unit says its line when it is put into a squad, gets a relic, takes a seat | after the features; look first whether a ruling changed it on purpose |
 

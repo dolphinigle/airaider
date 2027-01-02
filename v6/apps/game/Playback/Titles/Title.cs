@@ -1,6 +1,7 @@
 using Godot;
 using Misfits.Game.Battle;
 using Misfits.Game.Kit;
+using Misfits.Game.Kit.Pieces;
 using Misfits.Game.Pictures;
 using Type = Misfits.Game.Kit.Type;
 

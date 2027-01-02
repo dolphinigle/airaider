@@ -37,6 +37,8 @@ public sealed class FirstDayTests
         Assert.Equal("prestige/opens-at", _game.Refused(Building(WorkYard)));
         SignView[] signs = [.. _game.Now.BuildView().Families.SelectMany(family => family.Signs).Where(sign => sign.Tier is null)];
         Assert.Equal([WarRoom], signs.Where(sign => sign.State == SignState.CanBuild).Select(sign => sign.Building));
+        // The Build menu has one tab, and in it one building to choose (points 4676, 4678).
+        Assert.Equal([WarRoom], _game.Now.BuildView().Families.Where(family => family.IsOnShelf).SelectMany(family => family.OnShelf).Select(sign => sign.Building));
         Assert.All(signs.Where(sign => sign.Building != WarRoom), sign => Assert.Equal(SignState.Locked, sign.State));
         // What needs another building says that, and that other one says when it opens.
         Assert.All(signs.Where(sign => sign.Opens is null && sign.Building != WarRoom), sign => Assert.NotEmpty(sign.First));

@@ -9,7 +9,7 @@ namespace Misfits.Game.Fort.Page.Build;
 
 /// <summary>
 /// Something new comes to one place of the fort, and is seen coming. Meanwhile the fort's own picture stays as it was; what has come stands here until the fort
-/// has its new picture (<see cref="Stands"/>). A press ends it at once.
+/// has its new picture (<see cref="Stands"/>). Whoever presses the fort meanwhile ends it at once (<see cref="End"/>); the fort can be moved as ever.
 /// </summary>
 internal sealed partial class ComingLayer : Control
 {
@@ -38,6 +38,9 @@ internal sealed partial class ComingLayer : Control
     /// <summary>Done when the fort may show what has come.</summary>
     public Task Came => _under?.Done.Task ?? Task.CompletedTask;
 
+    /// <summary>It is still being seen.</summary>
+    public bool IsComing => _under is { IsOver: false };
+
     /// <param name="picture">What comes, as it will look in its place.</param>
     /// <param name="over">It has come.</param>
     public void Begin(Coming how, Spot where, string picture, Action over)
@@ -48,7 +51,6 @@ internal sealed partial class ComingLayer : Control
         foreach ((double at, string sound) in how.Heard) time.At(at, () => _kit.Sound(sound));
         foreach (Coming.Dust dust in how.Flies) time.At(dust.At, () => Fly(dust));
         time.At(how.Lasts, End);
-        MouseFilter = MouseFilterEnum.Stop;
     }
 
     /// <summary>At once to its end.</summary>
@@ -56,7 +58,6 @@ internal sealed partial class ComingLayer : Control
     {
         if (_under is not { IsOver: false } under) return;
         under.IsOver = true;
-        MouseFilter = MouseFilterEnum.Ignore;
         under.Done.SetResult();
         under.Over();
     }
@@ -82,13 +83,6 @@ internal sealed partial class ComingLayer : Control
         _cloth.Dispose();
         _hammer.Dispose();
         _saw.Dispose();
-    }
-
-    public override void _GuiInput(InputEvent happened)
-    {
-        if (happened is not InputEventMouseButton { Pressed: true, ButtonIndex: MouseButton.Left }) return;
-        AcceptEvent();
-        End();
     }
 
     public override void _Process(double delta)

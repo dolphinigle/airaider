@@ -231,7 +231,7 @@ Every row of Views has its entry here, but "A unit's card", which is a piece of 
 - **As built** (`Fort/Page/Data`, `Views/RoomData`), *what the colours mean is Claude's:* **Work:** what comes of it; red nothing, amber goods or toggles fall short, grey nobody works. **Spirits:** the Morale or Terror of its people; red nobody's holds the level, amber somebody's doesn't. **Gold:** the worth of what it makes less materials, toggles and wages. **Prestige:** green it gives, amber it uses. **Injuries:** how many of its people are hurt.
 
 **Build layer** · step 3 · `screens/build-3-layer`; animations `screens/build-anim-1-new-place`, `screens/build-anim-2-move`, `screens/build-anim-3-new-building`, `screens/build-anim-4-dig` · [The Build layer and Decorate](concept-art.md#the-build-layer-and-decorate-notes-for-the-v6-implementor), [The fort's animations](concept-art.md#the-forts-animations-notes-for-the-v6-implementor)
-- **Reads:** places that can be opened, with prices; the shelf by family: each building with its cost, what is short, locked by what; for the picked one every place, good or why not; whether anybody can work there (2963); what may be demolished or closed.
+- **Reads:** places that can be opened, with prices; the shelf by family: each building that can be built with its cost and what is short, what stands under the stamp BUILT, and nothing that is still locked (4668, 4669, 4678); for the picked one every place, good or why not; whether anybody can work there (2963); what may be demolished or closed.
 - **Sends:** `OpenPlace`, `ClosePlace`, `Build`, `AddRoom`, `Demolish`, `MoveBuilding`; `BuyMissing`. **Full:** 105 places, no people.
 - **As built** (`Fort/Page/Build`, `Views/Build`), *Claude's:* the warning that nobody can work there is a red line on the panel; the camera leaves room for the cellar that could be dug next; each deed has one of the reveal's sounds (earth, boards, cloth). What is missing is bought with it where the Market has it: the panel says for how much gold, and the places are green as always. The animations and Decorate come in 7.5.
 
@@ -708,7 +708,7 @@ Each goes where Views has it. "No picture needed": it is made of Kit pieces and 
 | `BuyAuto`, `SetAuto`, `AutoMay`, `MakeUntil`, `LowerLimit`, `Priority` | the Tiles sheet's button Auto | the goods' row grows a check, then number, limit, one to three; no art needed (2872) |
 | `Paint`, `BuyTiles` | the Tiles sheet | goods as brushes; a tile with its price; no art needed (2872) |
 | `Demolish` | Build layer, a room is dragged | the bin at the top right; let go over it, asked in red (3737, 4385) |
-| `ClosePlace` | Build layer, with an empty place picked | a small button beside the question, asked in red (3737) |
+| `ClosePlace` | Build layer, with an empty place picked | a button under the large line at the top (4670), asked in red (3737) |
 | `AddRoom` | Build layer: the Dormitory and the Prison stay on the shelf, with "another room" | the same sign with a number |
 | `WriteSelf`: orientation, body type, life story, way of speaking (3996) | New company, the pages You and the last one | a button "Change" under the avatar's card opens Character's Story and Voice, all free |
 | `Flip` | Decorate | a small button beside the name of the piece in hand (3794) |

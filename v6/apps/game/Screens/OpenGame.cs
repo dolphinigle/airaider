@@ -126,7 +126,9 @@ internal sealed partial class OpenGame : Node
         foreach (Control page in new Control[] { _page, _title }) ground.AddChild(page);
         _page.GoalPressed += OpenGoal;
         _page.BuildOpened += ShowHowToBuild;
+        _page.MenuMet += MeetMenu;
         open.EscapeOnGround += Escape;
+        open.PageOpened += Rest;
     }
 
     /// <summary>The game played last, or the title if there is none that can be opened.</summary>
@@ -166,6 +168,7 @@ internal sealed partial class OpenGame : Node
         _coming = game.Ask(Foreseeing.ThisWeek, default).Last;
         FortPageView view = _view = game.Reading.FortPageView(_coming);
         NoteMenus(game, view);
+        MarkNewMenus(game, view);
         _page.Show(view);
         _pages.RemoveAll(page => !IsInstanceValid(page) || !page.IsInsideTree());
         foreach (IOpenPage page in _pages.Cast<IOpenPage>().ToList()) page.Show(view, _coming);
@@ -183,6 +186,13 @@ internal sealed partial class OpenGame : Node
     {
         Close();
         _open.EscapeOnGround -= Escape;
+        _open.PageOpened -= Rest;
+    }
+
+    /// <summary>But from a building's page one comes back to the building tree it was opened from.</summary>
+    private void Rest()
+    {
+        if (!_page.Tree.Visible) _page.ShowLayer(Goes.Rooms);
     }
 
     private void Close()

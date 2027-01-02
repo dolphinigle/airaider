@@ -16,7 +16,7 @@ namespace Misfits.Game.Fort.Page.Build;
 /// </summary>
 internal sealed partial class BuildLayer : Control
 {
-    private const float PanelWide = 456, QuestionHigh = 56, DemolishHigh = 76, Edge = 12, Dragged = 84;
+    private const float PanelWide = 456, DemolishHigh = 76, Edge = 12, Dragged = 84;
 
     private readonly KitTools _kit;
     private readonly FortStage _stage;
@@ -29,6 +29,7 @@ internal sealed partial class BuildLayer : Control
     private Playing? _playing;
     private BuildView? _view;
     private Control? _side;
+    private readonly WhatNow _now;
     // The sign of the room that is dragged, at the pointer.
     private readonly EdgeDrift _drift;
     private Icon? _inHand;
@@ -44,6 +45,7 @@ internal sealed partial class BuildLayer : Control
         AddChild(_marks);
         AddChild(_coming = new(kit, stage));
         AddChild(_shelf = new(kit, Pick, () => goes(Goes.BuildingTree)));
+        AddChild(_now = new(kit));
         stage.Moved += Follow;
         stage.Pressed += Press;
         stage.Pointed += at => Under(at);
@@ -67,6 +69,9 @@ internal sealed partial class BuildLayer : Control
 
     /// <summary>Above it the camera shows the fort.</summary>
     public static float ShelfHigh => Shelf.High + Edge;
+    /// <summary>So much from the top is kept for the line that says what is being done.</summary>
+    public static float NowHigh => WhatNow.High;
+    internal string? SaysNow => _now.Said;
 
     /// <summary>A building as it will look where it stands.</summary>
     public Func<Key<BuildingKind>, string>? PictureOf { private get; set; }
@@ -199,7 +204,13 @@ internal sealed partial class BuildLayer : Control
 
     private void Press(Vector2 at)
     {
-        if (!Visible || _playing?.Game() is not { } game || MarkAt(at) is not { } mark) return;
+        if (!Visible) return;
+        if (_coming.IsComing)
+        {
+            _coming.End();
+            return;
+        }
+        if (_playing?.Game() is not { } game || MarkAt(at) is not { } mark) return;
         Spot where = mark.Mark.Where;
         switch (mark.Mark.Kind)
         {
@@ -249,6 +260,7 @@ internal sealed partial class BuildLayer : Control
         _shelf.Show(view.Families, _sign, place);
         LayMarks(MarksFor(game, view, sign, lifted));
         LaySide(game, sign, place, lifted);
+        SayWhatNow(sign, place, lifted);
         Follow();
         Place();
     }
@@ -300,41 +312,6 @@ internal sealed partial class BuildLayer : Control
         return marks;
     }
 
-    private void LaySide(Reading game, BuildingToBuildView? sign, EmptyPlaceView? place, LiftedRoomView? lifted)
-    {
-        _side?.QueueFree();
-        _side = null;
-        if (sign is not null)
-        {
-            Key<BuildingKind> building = sign.Sign.Building;
-            Key<BuildingKind>? first = sign.Sign.First is [var one, ..] ? one : null;
-            bool isBelow = place?.Where.Floor < 0 || place is null && sign.Places.Count > 0 && sign.Places.Where(at => at.Does is not null).All(at => at.Where.Floor < 0);
-            string picture = _rooms.Of(building, sign.Sign.Tier ?? 1, isBelow, _stage.View!.Season).Key;
-            _side = new BuildPanel(_kit, sign, first is { } needed ? game.BuildingName(needed) : null, picture, place is not null, () =>
-            {
-                if (first is { } before) Pick(before);
-                else if (place is not null) Do(game.ToBuild(building).Places.First(at => at.Where == place.Where).Does!);
-                else _playing!.Inside(building);
-            }, () => PutBack());
-        }
-        else if (lifted is not null)
-            _side = _asksAgain ? Again(Line.Of("fort-page/build/demolish-which", ("building", lifted.Name)), Drop, lifted.Demolish!) : lifted.Demolish is null ? null : new DemolishHere(_kit);
-        else if (place is not null)
-            _side = _asksAgain ? Again(Line.Of("fort-page/build/demolish-place"), () => Ask(false), place.Close!)
-                : new BuildQuestion(_kit, "buttons/build-here", Line.Of("fort-page/build/what-here"), Line.Of("fort-page/build/not-now"), Drop, place.Close is null ? null : () => Ask(true));
-        if (_side is null) return;
-        AddChild(_side);
-        if (_side is not BuildPanel) return;
-        if (CoversRight == 0)
-        {
-            CoversRight = PanelWide + Edge;
-            NeedsRoom?.Invoke();
-        }
-        _stage.BringIntoView(Marks.Where(mark => mark.Kind == PlaceKind.Free).Select(mark => FortLayout.FrameOf(mark.Where)));
-    }
-
-    private BuildQuestion Again(Line asks, Action no, Command does) => new(_kit, asks, no, () => Do(does));
-
     private void Ask(bool again)
     {
         _asksAgain = again;
@@ -347,8 +324,9 @@ internal sealed partial class BuildLayer : Control
         (_shelf.Position, _shelf.Size) = (new(SideMenu.Wide + 6, Size.Y - Shelf.High - Edge), new(Size.X - SideMenu.Wide - 6 - Edge, Shelf.High));
         // What is said over a place doesn't shine through the shelf.
         (_marks.Size, _shade.Size) = (new(Size.X, _shelf.Position.Y), Size);
+        _now.Position = new(MathF.Round((Size.X - _now.Size.X) / 2), TopBar.High);
         if (_side is null) return;
-        float high = _side is BuildPanel ? _shelf.Position.Y - 14 - PanelTop : _side is DemolishHere ? DemolishHigh : QuestionHigh, wide = _side is BuildPanel ? PanelWide : Math.Max(PanelWide, _side.GetCombinedMinimumSize().X);
+        float high = _side is BuildPanel ? _shelf.Position.Y - 14 - PanelTop : DemolishHigh, wide = _side is BuildPanel ? PanelWide : Math.Max(PanelWide, _side.GetCombinedMinimumSize().X);
         (_side.Position, _side.Size) = (new(Size.X - Edge - wide, PanelTop), new(wide, high));
     }
 
@@ -377,7 +355,7 @@ internal sealed partial class BuildLayer : Control
     }
 
     /// <summary>A room stands there, and nothing is in hand that could go to its place.</summary>
-    internal bool IsRoom(Vector2 at) => Visible && MarkAt(at) is { Mark.Kind: PlaceKind.Room };
+    internal bool IsRoom(Vector2 at) => Visible && !_coming.IsComing && MarkAt(at) is { Mark.Kind: PlaceKind.Room };
 
     internal bool CanPress(Vector2 at) => Visible && MarkAt(at) is { CanBePressed: true };
 

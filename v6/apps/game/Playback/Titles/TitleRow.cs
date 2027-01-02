@@ -69,16 +69,6 @@ internal sealed record Piece(string Picture, float X, float Y, float? Wide = nul
 /// <param name="Out">How far to the side the first goes, and each after it more than the one before; to the left and right in turn, unless all go one way.</param>
 internal sealed record Throw(string[] Pictures, float X, float Y, float First, float Each, int Many, float Lasts, float Wide, float Out, float More, float Up, float Falls, float Turns, bool IsOneWay = false);
 
-/// <summary>What the words of a title stand on, drawn for it alone: quest-ui/plates, by the same key (E-0800, D-1103 points 4448, 4454).</summary>
-/// <param name="Picture">One of the titles' pictures.</param>
-/// <param name="Wide">On a stage of 1600.</param>
-/// <param name="Ink">Its words are written in this.</param>
-/// <param name="Calm">Where on it they may stand.</param>
-internal sealed record Plate(string Picture, float Wide, string Ink, Calm Calm);
-
-/// <summary>In shares of the plate.</summary>
-internal sealed record Calm(float Wide, float Top, float Low);
-
 /// <summary>How large the words of a title are, so that they stay in the calm part of their plate.</summary>
 internal readonly record struct WordsOnPlate(int Says, int Under)
 {

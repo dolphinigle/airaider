@@ -9,6 +9,10 @@ public sealed partial class FortPage
     /// <summary>The player has opened the Build layer by its own button.</summary>
     public event Action? BuildOpened;
 
+    /// <summary>The menus that carry the mark of what is new, and the one of them somebody was on.</summary>
+    internal IReadOnlyCollection<Goes> NewMenus { get => _menu.New; set => _menu.New = value; }
+    public event Action<Goes>? MenuMet;
+
     /// <summary>None: it isn't in the menu.</summary>
     internal Rect2? MenuAt(Goes to) => _menu.At(to);
 

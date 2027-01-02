@@ -10,7 +10,7 @@ namespace Misfits.Game.Screens;
 internal sealed partial class OpenGame
 {
     // On the desk of the save.
-    private const string MenusSeen = "menus-seen", BuildWasShown = "build-was-shown";
+    private const string MenusSeen = "menus-seen", MenusMet = "menus-met", BuildWasShown = "build-was-shown";
     /// <summary>The menus that have opened since the player last stood on the fort.</summary>
     private Goes[] _newMenus = [];
     /// <summary>"Show me" was pressed: the way is shown again, though it was shown before.</summary>
@@ -54,6 +54,17 @@ internal sealed partial class OpenGame
         string[] seen = game.Desk.Get<string[]>(MenusSeen, []);
         if (seen.Length == 0) game.Desk.Set(MenusSeen, open);
         _newMenus = seen.Length == 0 ? [] : [.. view.Menus.Where(menu => menu.Opens is null && !seen.Contains($"{menu.To}")).Select(menu => menu.To)];
+    }
+
+    /// <summary>The menus nobody was on yet carry a mark, from the first day on (D-1103 point 4674).</summary>
+    private void MarkNewMenus(GameSession game, FortPageView view) =>
+        _page.NewMenus = [.. view.Menus.Where(menu => menu.Opens is null).Select(menu => menu.To).Where(menu => !game.Desk.Get<string[]>(MenusMet, []).Contains($"{menu}"))];
+
+    private void MeetMenu(Goes menu)
+    {
+        if (_game is not { } game || _view is not { } view) return;
+        game.Desk.Set(MenusMet, game.Desk.Get<string[]>(MenusMet, []).Append($"{menu}").ToArray());
+        MarkNewMenus(game, view);
     }
 
     private void ShowNewMenus(GameSession game)

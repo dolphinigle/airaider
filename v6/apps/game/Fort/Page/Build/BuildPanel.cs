@@ -9,7 +9,7 @@ using Misfits.Views;
 
 namespace Misfits.Game.Fort.Page.Build;
 
-/// <summary>What the picked building does, makes and costs, at the right side of the Build layer; its last line says what comes next.</summary>
+/// <summary>What the picked building does, makes and costs, at the right side of the Build layer; its last button says what comes next, unless a place has to be pressed: <see cref="WhatNow"/> says that.</summary>
 internal sealed partial class BuildPanel : SidePanel
 {
     private const int Good = 40, GoodsInARow = 8;
@@ -33,19 +33,19 @@ internal sealed partial class BuildPanel : SidePanel
         Rows.AddChild(Room());
         if (view.Sign.Price.Count > 0) Rows.AddChild(Prices.Large(kit, view.Sign.Price));
         if (view.Buys is { } gold) Rows.AddChild(BuysToo(kit, gold, ink));
-        Rows.AddChild(Next(kit, view, first, onPressedPlace, does));
+        if (Next(kit, view, first, onPressedPlace, does) is { } next) Rows.AddChild(next);
     }
 
     private static (string, Said) LevelOf(WorkerThere who) => ("level", Amount.Of(who.Skill!.Own));
 
-    private static Control Next(KitTools kit, BuildingToBuildView view, Line? first, bool onPressedPlace, Action does) => view.Sign.State switch
+    private static WordButton? Next(KitTools kit, BuildingToBuildView view, Line? first, bool onPressedPlace, Action does) => view.Sign.State switch
     {
         SignState.Locked when view.Sign.Opens is { } opens => new WordButton(kit, opens, does, icon: "states-of-things-and-buildings/locked") { WhyNot = [opens] },
         SignState.Locked => new WordButton(kit, Line.Of("fort-page/build/first", ("building", first!)), does, icon: "states-of-things-and-buildings/locked"),
         SignState.Built => new WordButton(kit, Line.Of("fort-page/build/inside"), does),
         SignState.Short when view.Buys is null => new WordButton(kit, Line.Of("fort-page/build/not-yet"), does, Deed.Main, icon: "buttons/build-here") { WhyNot = [ShortOf(view.Sign)] },
         _ when onPressedPlace => new WordButton(kit, Line.Of(view.Sign.Tier is null ? "fort-page/build/build" : "fort-page/build/another"), does, Deed.Main, icon: "buttons/build-here"),
-        _ => new PressGreen(kit),
+        _ => null,
     };
 
     /// <summary>What is missing is bought with it, and for how much.</summary>
@@ -83,24 +83,6 @@ internal sealed partial class BuildPanel : SidePanel
                 (name.Size, best.Size) = (new(wide, 28), new(wide - Stars * 5 - 8, 24));
                 (stars.Position, stars.Size) = (new(Size.X - Stars * 5, 30), new(Stars * 5, Stars));
             });
-        }
-    }
-
-    /// <summary>No button: the place itself is pressed.</summary>
-    private sealed partial class PressGreen : Control
-    {
-        public PressGreen(KitTools kit)
-        {
-            (CustomMinimumSize, MouseFilter) = (new(0, 58), MouseFilterEnum.Ignore);
-            Words says = new(kit, Line.Of("fort-page/build/press-green"), TextSize.Strong, Weight.Bold) { Ink = Colours.OnDark, Align = HorizontalAlignment.Center, GivesWay = true };
-            says.SetAnchorsPreset(LayoutPreset.FullRect);
-            AddChild(says);
-        }
-
-        public override void _Draw()
-        {
-            Rect2 box = new(Vector2.Zero, Size);
-            Framed.Stitched(this, box, Colours.GoodOnDark with { A = .16f }, Colours.GoodOnDark);
         }
     }
 }

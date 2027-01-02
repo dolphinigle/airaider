@@ -1,5 +1,6 @@
 using Misfits.Core;
 using Misfits.Fort;
+using Misfits.NewGame;
 using Misfits.Quests;
 using Misfits.Stock;
 using Misfits.Trade;
@@ -35,9 +36,12 @@ public sealed record SignView(Key<BuildingKind> Building, Line Name, int? Tier, 
     public Line? Opens { get; init; }
 }
 
-/// <param name="Opens">What its first building needs, as long as all of them are locked (D-1103 point 4573). None: something in it can be built or stands.</param>
-public sealed record FamilyView(BuildFamily Family, Line Name, Seq<SignView> Signs, Line? Opens)
+/// <param name="Signs">All of its buildings: the building tree shows them whatever they need.</param>
+/// <param name="IsOnShelf">Something in it could ever be built here. What stood there from the first day doesn't count (D-1103 points 4676, 4678).</param>
+public sealed record FamilyView(BuildFamily Family, Line Name, Seq<SignView> Signs, bool IsOnShelf)
 {
+    /// <summary>What can't be built yet isn't spoken of on the shelf (point 4668).</summary>
+    public Seq<SignView> OnShelf => Signs.Where(sign => sign.State != SignState.Locked).ToSeq();
     public int CanBuild => Signs.Count(sign => sign.State == SignState.CanBuild);
 }
 
@@ -168,8 +172,8 @@ public static class BuildShown
 
     private static FamilyView FamilyOf(Reading reading, BuildFamily family, Seq<SignView> signs)
     {
-        SignView first = signs[0];
-        return new(family, NameOf(family), signs, signs.Any(sign => sign.State != SignState.Locked) ? null : first.Opens ?? Line.Of("fort-page/build/first", ("building", reading.BuildingName(first.First[0]))));
+        Seq<Key<BuildingKind>> stoodThere = reading.Scenario().Buildings;
+        return new(family, NameOf(family), signs, signs.Any(sign => sign.State != SignState.Locked && !stoodThere.Contains(sign.Building)));
     }
 
     private static SignView SignOf(Reading reading, Key<BuildingKind> building)

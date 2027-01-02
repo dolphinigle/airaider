@@ -90,7 +90,7 @@ internal sealed partial class KitTrial(Node on, KitTools kit, OpenThings open, s
     {
         (Control ground, OpenGame game) = await Opened(SavedIn("young", of: "young"));
         FortPage page = PageOn(ground);
-        foreach (Func<FortPage, OpenGame, Task> part in new[] { MovingPeople, Building, AllJobs, Inside }) await part(page, game);
+        foreach (Func<FortPage, OpenGame, Task> part in new[] { TakingHoldOfTheFort, MovingPeople, Building, AllJobs, Inside }) await part(page, game);
         await Asking(game);
         await MeetingPeople(page, game);
         await PressingAnUpgrade(game);
@@ -154,6 +154,34 @@ internal sealed partial class KitTrial(Node on, KitTools kit, OpenThings open, s
         opened.GoOn();
         await Settle();
         return (under, opened);
+    }
+
+    /// <summary>The middle button moves the fort in every layer, whatever is told about at the side (D-1103 points 4614, 4671).</summary>
+    private async Task TakingHoldOfTheFort(FortPage page, OpenGame game)
+    {
+        foreach (Goes layer in new[] { Goes.Rooms, Goes.DataView, Goes.JobsLayer, Goes.Toggles, Goes.Build })
+        {
+            page.ShowLayer(layer);
+            await Settle(20);
+            await MovesTheFort(page, $"{layer}");
+        }
+        page.Build.Take(game.Reading!.BuildView().Families.SelectMany(family => family.Signs).First(sign => sign.State == SignState.CanBuild).Building);
+        await Settle(20);
+        await MovesTheFort(page, "with a building in hand");
+        page.ShowLayer(Goes.Rooms);
+        page.Stage.ShowHome();
+        await Settle(20);
+    }
+
+    private async Task MovesTheFort(FortPage page, string when)
+    {
+        const MouseButtonMask Held = MouseButtonMask.Middle;
+        Vector2 at = page.FreeForFort.GetCenter(), by = new(40, 30), before = page.Stage.Seen.Position;
+        await Point(at);
+        await Push(new InputEventMouseButton { Position = at, GlobalPosition = at, ButtonIndex = MouseButton.Middle, Pressed = true, ButtonMask = Held });
+        await Push(new InputEventMouseMotion { Position = at + by, GlobalPosition = at + by, Relative = by, ButtonMask = Held });
+        await Push(new InputEventMouseButton { Position = at + by, GlobalPosition = at + by, ButtonIndex = MouseButton.Middle });
+        Must(page.Stage.Seen.Position != before, $"the middle button moves the fort: {when}", page.Stage.Seen.Position);
     }
 
     /// <summary>Somebody gets a job by a drag, loses it by presses, can't work at the gate, and Escape lets them go home.</summary>

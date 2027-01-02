@@ -23,6 +23,20 @@ public sealed partial class SideMenu(KitTools kit, Action<Goes> goes) : Screen<S
         }
     }
 
+    /// <summary>These carry a mark until the pointer, or the keys, have been on them once (D-1103 point 4674).</summary>
+    public IReadOnlyCollection<Goes> New
+    {
+        get;
+        set
+        {
+            field = value;
+            foreach (MenuPlate plate in GetChildren().OfType<MenuPlate>()) plate.IsNew = value.Contains(plate.To);
+        }
+    } = [];
+
+    /// <summary>Somebody was on a menu with the mark.</summary>
+    public event Action<Goes>? Met;
+
     private const float Largest = 58, Gap = 6;
 
     /// <summary>Where it lies on the whole screen. None: it isn't open yet.</summary>
@@ -38,7 +52,7 @@ public sealed partial class SideMenu(KitTools kit, Action<Goes> goes) : Screen<S
     protected override void Lay(Shown<MenuView>? before)
     {
         foreach (Node old in GetChildren()) old.QueueFree();
-        foreach (MenuView menu in View.All) AddChild(new MenuPlate(kit, menu, () => goes(menu.To)) { IsLit = menu.To == Lit });
+        foreach (MenuView menu in View.All) AddChild(new MenuPlate(kit, menu, () => goes(menu.To), () => Met?.Invoke(menu.To)) { IsLit = menu.To == Lit, IsNew = New.Contains(menu.To) });
         Place();
     }
 
@@ -60,16 +74,32 @@ internal sealed partial class MenuPlate : Pressable
     private readonly MenuView _menu;
     private readonly Icon _icon;
     private readonly string _word;
+    private readonly Action _met;
+    private NewMark? _mark;
 
-    public MenuPlate(KitTools kit, MenuView menu, Action goes) : base(kit, goes)
+    /// <param name="met">It is new, and is looked at for the first time.</param>
+    public MenuPlate(KitTools kit, MenuView menu, Action goes, Action met) : base(kit, goes)
     {
-        (_menu, _word) = (menu, kit.Book.Say(NameOf(menu.To)));
+        (_menu, _met, _word) = (menu, met, kit.Book.Say(NameOf(menu.To)));
         AddChild(_icon = new(kit, IconOf(menu.To), null));
         if (menu.Warns is var (what, why)) Tip = new(what, why);
     }
 
     public Goes To => _menu.To;
     public bool IsLit { get; set { field = value; QueueRedraw(); } }
+    public bool IsNew
+    {
+        get => _mark is not null;
+        set
+        {
+            if (value == IsNew) return;
+            _mark?.QueueFree();
+            _mark = null;
+            if (!value) return;
+            AddChild(_mark = new(Kit));
+            PlaceMark();
+        }
+    }
 
     /// <summary>How wide and high the plate is without its word.</summary>
     public float Side
@@ -80,6 +110,7 @@ internal sealed partial class MenuPlate : Pressable
             field = value;
             Size = new(value, value);
             (_icon.Position, _icon.Size) = (new(5, 5), new(value - 10, value - 10));
+            PlaceMark();
             Changed();
         }
     }
@@ -89,8 +120,12 @@ internal sealed partial class MenuPlate : Pressable
     protected override void Changed()
     {
         ZIndex = IsOpen ? 1 : 0;
+        if (IsOpen && IsNew) _met();
         QueueRedraw();
     }
+
+    // At the foot: what waits and what is wrong is said at the head.
+    private void PlaceMark() => _mark?.Position = new((Side - _mark.Size.X) / 2, Side - _mark.Size.Y + 5);
 
     public override void _Draw()
     {
@@ -146,4 +181,27 @@ internal sealed partial class MenuPlate : Pressable
         Goes.Journal => "menus-and-layers/chronicle",
         _ => throw new ArgumentOutOfRangeException(nameof(to), to, "This place has no menu."),
     };
+}
+
+/// <summary>A small red ribbon that says NEW and rocks a little, to be seen.</summary>
+internal sealed partial class NewMark : Control
+{
+    private const float Wide = 50, Tall = 21, Turns = 5, EverySeconds = 1.6f;
+    private double _now;
+
+    public NewMark(KitTools kit)
+    {
+        (Size, MouseFilter) = (new(Wide, Tall), MouseFilterEnum.Ignore);
+        PivotOffset = Size / 2;
+        AddChild(new Words(kit, Line.Of("fort-page/menu/new"), TextSize.Small, Weight.Heavy) { Ink = Colours.OnDark, Align = HorizontalAlignment.Center, GivesWay = true, Size = Size });
+    }
+
+    public override void _Process(double delta)
+    {
+        if (!IsVisibleInTree()) return;
+        _now += delta;
+        RotationDegrees = Turns * MathF.Sin((float)_now * MathF.Tau / EverySeconds);
+    }
+
+    public override void _Draw() => Framed.Plate(this, new(Vector2.Zero, Size), Colours.Bad, Colours.Gilt);
 }

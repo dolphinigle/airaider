@@ -10,7 +10,7 @@ internal sealed partial class Shelf
     public Rect2? At(Key<BuildingKind> building)
     {
         ShelfSign[] signs = [.. _signs.GetChildren().OfType<ShelfSign>().Where(sign => !sign.IsQueuedForDeletion())];
-        int at = _families.FirstOrDefault(family => family.Family == Open)?.Signs.ToList().FindIndex(sign => sign.Building == building) ?? -1;
+        int at = Seen?.OnShelf.ToList().FindIndex(sign => sign.Building == building) ?? -1;
         return at >= 0 && at < signs.Length ? signs[at].GetGlobalRect() : null;
     }
 }

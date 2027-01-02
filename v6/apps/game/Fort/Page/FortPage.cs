@@ -55,7 +55,7 @@ public sealed partial class FortPage : Screen<FortPageView>
         _stage = new(kit);
         _names = new(_stage);
         (_jobs, _toggles, _data, _rooms) = (new(kit, _stage), new(kit, _stage), new(kit, _stage), new(kit.Tables));
-        _toggleGoods = new(kit, Light);
+        _toggleGoods = new(kit, Light) { Visible = false };
         _build = new(kit, _stage, to => { if (to == Goes.BuildingTree) ShowTree(); else goes(to); });
         _tree = new(kit, _stage, BuildFromTree, CloseTree) { Visible = false };
         _stage.IsPressable = at => _layer == Goes.Build ? _build.CanPress(at) : _stage.RoomAt(at)?.Room.Building is not null;
@@ -66,6 +66,7 @@ public sealed partial class FortPage : Screen<FortPageView>
         _build.Built += building => Built?.Invoke(building);
         _bar = new(kit, goes);
         _menu = new(kit, Menu);
+        _menu.Met += menu => MenuMet?.Invoke(menu);
         _goods = new(kit, good => _playing?.ShowsGood(good));
         _tray = new(kit, _ => goes(Goes.People)) { HasVeil = true };
         _goals = new(kit, goal => GoalPressed?.Invoke(goal));
@@ -320,7 +321,7 @@ public sealed partial class FortPage : Screen<FortPageView>
         if (Size.X <= 0) return;
         float goodsLeft = Size.X - GoodsBar.Wide, trayTop = Size.Y - _tray.High;
         bool builds = _layer == Goes.Build;
-        _stage.Covers = new(SideMenu.Wide, TopBar.High, Math.Max(GoodsBar.Wide, _build.CoversRight), builds ? BuildLayer.ShelfHigh : _tray.High - 34);
+        _stage.Covers = new(SideMenu.Wide, TopBar.High + (builds ? BuildLayer.NowHigh : 0), Math.Max(GoodsBar.Wide, _build.CoversRight), builds ? BuildLayer.ShelfHigh : _tray.High - 34);
         _build.PanelTop = GoodsTop + 6;
         Lie(_stage, new(Vector2.Zero, Size));
         Lie(_names, new(Vector2.Zero, Size));
