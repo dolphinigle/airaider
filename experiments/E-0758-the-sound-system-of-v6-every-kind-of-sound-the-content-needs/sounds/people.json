@@ -6226,7 +6226,7 @@
 "wolfkin-woman/blood-3": {"attack": {"start": "throw", "blow": "touch", "touches": "", "along": [], "loud": "soft"}, "work": "spell humming", "work loud": "normal", "work beside": "", "leisure": ""},
 "wolfkin-woman/blood-4": {"attack": {"start": "rush", "blow": "punch", "touches": "flesh", "along": ["metal"], "loud": "normal"}, "work": "heavy thump on wood", "work loud": "loud", "work beside": "", "leisure": ""},
 "wolfkin-woman/bow-1": {"attack": {"start": "thrust", "blow": "stab", "touches": "metal", "along": ["wood"], "loud": "normal"}, "work": "rope pulled tight", "work loud": "soft", "work beside": "", "leisure": ""},
-"wolfkin-woman/bow-2": {"attack": {"start": "bow", "blow": "stab", "touches": "", "along": [], "loud": "normal"}, "work": "rope pulled tight", "work loud": "soft", "work beside": "low magic hum", "leisure": ""},
+"wolfkin-woman/bow-2": {"attack": {"start": "bow", "blow": "stab", "touches": "", "along": [], "loud": "normal"}, "work": "string or wire twangs", "work loud": "normal", "work beside": "low magic hum", "leisure": ""},
 "wolfkin-woman/bow-3": {"attack": {"start": "bow", "blow": "stab", "touches": "wood", "along": [], "loud": "normal"}, "work": "horn blown", "work loud": "loud", "work beside": "", "leisure": ""},
 "wolfkin-woman/bow-4": {"attack": {"start": "heavy swing", "blow": "smash", "touches": "wood", "along": ["leaves"], "loud": "normal"}, "work": "steam or air puffs out", "work loud": "loud", "work beside": "furnace or great fire", "leisure": ""},
 "wolfkin-woman/bow-5": {"attack": {"start": "heavy swing", "blow": "smash", "touches": "wood", "along": [], "loud": "normal"}, "work": "cloth rustling", "work loud": "soft", "work beside": "", "leisure": ""},
