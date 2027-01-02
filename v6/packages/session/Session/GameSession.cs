@@ -237,9 +237,22 @@ public sealed class GameSession : IDisposable
                     foreach (string what in rule.Enters(Reading, fact))
                     {
                         now ??= _place.AboutOf(Reading);
-                        isNew |= _profile.Enter(new(what, now.Company, now.Week, _place.Clock.GetUtcNow()));
+                        isNew |= _profile.Enter(new(what, now.Company, now.Week, _place.Clock.GetUtcNow()) { With = rule.With(Reading, fact) });
                     }
-        if (!isNew) return;
+        if (isNew) WriteProfile();
+    }
+
+    /// <summary>Something of the player's own goes into the profile, which no fact tells: what they have looked at.</summary>
+    public void Enter(Seq<string> whats)
+    {
+        AboutGame now = _place.AboutOf(Reading);
+        bool isNew = false;
+        foreach (string what in whats) isNew |= _profile.Enter(new(what, now.Company, now.Week, _place.Clock.GetUtcNow()));
+        if (isNew) WriteProfile();
+    }
+
+    private void WriteProfile()
+    {
         byte[] written = _profile.Written();
         OnDisk(() => _profile.Write(written));
     }

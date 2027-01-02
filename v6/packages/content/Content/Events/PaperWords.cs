@@ -25,26 +25,36 @@ public sealed partial class PaperWords(string contentFolder, string language, Te
     public Func<StoryWords?> StoryFor(Reading reading, NewsStory story)
     {
         if (story.InWords is { } own) return () => new(own.Title, own.Text);
-        Func<string, string> filled = Filled(reading, story.With, [("A", story.A), ("B", story.B)], story.C);
-        return () => _words.StoryOf(story.Event, story.Story) is { } words ? new(filled(words.Title), filled(words.Text)) : null;
+        IReadOnlyDictionary<string, string> names = NamesIn(reading, story);
+        return () => Told(reading, story.Event, story.Story, names);
     }
+
+    /// <summary>Everybody and everything this story names, by their part in it.</summary>
+    public IReadOnlyDictionary<string, string> NamesIn(Reading reading, NewsStory story) => Names(reading, story.With, [("A", story.A), ("B", story.B)], story.C);
+
+    /// <summary>A story with the names it had once.</summary>
+    public StoryWords? Told(Reading reading, Key<Event> row, int number, IReadOnlyDictionary<string, string> names) =>
+        _words.StoryOf(row, number) is { } words ? new(Filled(reading, words.Title, names), Filled(reading, words.Text, names)) : null;
 
     public Func<SmallNewsWords?> NewsFor(Reading reading, SmallNews news)
     {
-        Func<string, string> filled = Filled(reading, news.With, [("A", news.A), ("B", news.B)], child: null);
-        return () => _words.HeadOf(news.News) is { } head && _words.StoryOf(news.News, news.Story) is { } words ? new(filled(head).ToUpperInvariant(), filled(words.Title), filled(words.Text)) : null;
+        IReadOnlyDictionary<string, string> names = Names(reading, news.With, [("A", news.A), ("B", news.B)], child: null);
+        return () => _words.HeadOf(news.News) is { } head && _words.StoryOf(news.News, news.Story) is { } words ? new(Filled(reading, head, names).ToUpperInvariant(), Filled(reading, words.Title, names), Filled(reading, words.Text, names)) : null;
     }
 
-    private Func<string, string> Filled(Reading reading, Seq<Slot> with, (string Role, Id<Unit>? Who)[] cast, Id<Person>? child)
+    private Dictionary<string, string> Names(Reading reading, Seq<Slot> with, (string Role, Id<Unit>? Who)[] cast, Id<Person>? child)
     {
         Dictionary<string, string> says = with.ToDictionary(slot => slot.Name, slot => teller.Says(reading, slot.Said));
         foreach ((string role, Id<Unit>? who) in cast) if (who is { } unit) says[role] = reading.Unit(unit).Name.Given;
         if (child is { } person) says["C"] = reading.GivenNameOf(person);
         // At the beginning of a sentence.
         foreach ((string name, string said) in says.ToArray()) says.TryAdd(Capital(name), Capital(said));
-        return text => Hole().Replace(text, hole => hole.Groups[1].Value is var name && name.StartsWith(Building, StringComparison.Ordinal)
-            ? teller.Tell(reading.NameOf(new Key<BuildingKind>(name[Building.Length..]))) : says.GetValueOrDefault(name, hole.Value));
+        return says;
     }
+
+    private string Filled(Reading reading, string text, IReadOnlyDictionary<string, string> names) =>
+        Hole().Replace(text, hole => hole.Groups[1].Value is var name && name.StartsWith(Building, StringComparison.Ordinal)
+            ? teller.Tell(reading.NameOf(new Key<BuildingKind>(name[Building.Length..]))) : names.GetValueOrDefault(name, hole.Value));
 
     private static string Capital(string word) => word.Length == 0 ? word : char.ToUpperInvariant(word[0]) + word[1..];
 

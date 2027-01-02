@@ -13,7 +13,7 @@ internal static class Signs
 
     public static string Of(Key<Skill> skill) => Skills + skill;
     public static string Of(Key<AttributeKind> attribute) => Skills + attribute;
-    public static string Of(Key<BuildingKind> building) => "buildings/" + building.Name switch { "broker-s-hall" => "captive-classroom", var name => name };
+    public static string Of(Key<BuildingKind> building) => "buildings/" + building;
     public static string Of(Key<Units.People> people) => Peoples + people.Name switch { "catfolk" => "catkin", var name => name };
     public static string Of(Key<QuestCondition> condition) => "quest-conditions/" + condition.Name switch
     {

@@ -35,6 +35,13 @@ public sealed class WordsOfViewsTests
         Assert.Equal([], Unwritten(before, before.QuestShow(game.Now, game.Must(new EndWeek()))!));
     }
 
+    [Fact]
+    public void EverythingInTheJournalHasItsWords()
+    {
+        Reading reading = FullFort.New().Now;
+        Assert.Equal([], JournalChapters.All.SelectMany(chapter => Unwritten(reading, reading.Journal(chapter))));
+    }
+
     private static IEnumerable<string> Unwritten(Reading reading, object view) => LinesIn(view, []).Distinct().Select(line => Teller.Tell(reading, line)).Where(says => says.Contains('[', StringComparison.Ordinal)).Distinct();
 
     private static IEnumerable<Line> LinesIn(object? of, HashSet<object> seen)

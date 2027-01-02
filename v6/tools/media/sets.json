@@ -128,6 +128,9 @@
     { "set": "foyers", "group": "fort", "from": [
       { "folder": "assets/foyers", "files": "(t\\d)\\.webp", "key": "foyers/$1" }
     ] },
+    { "set": "journal", "group": "paper", "from": [
+      { "folder": "assets/journal", "files": "(.+)\\.webp", "key": "journal/$1" }
+    ] },
     { "set": "start", "group": "paper", "from": [
       { "folder": "assets/start", "files": "(.+)\\.webp", "key": "start/$1" }
     ] },
