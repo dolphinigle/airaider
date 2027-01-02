@@ -33,5 +33,12 @@ for n in sorted(names):
     b = io.BytesIO(); im.save(b, 'WEBP', quality=84, method=3); pics[n] = 'data:image/webp;base64,' + base64.b64encode(b.getvalue()).decode()
 title = lambda k: {'plain': 'Plain', 'combat-start': 'Combat Start', 'quest-complete': 'Quest Complete', 'quest-failed': 'Quest Failed', 'land-in-danger': 'Land in danger', 'land-s-good-week': 'Good week', 'enemy-on-the-rise': 'Enemy on the rise', 'bounty-on-an-enemy': 'Bounty', 'blood-moon': 'Blood Moon', 'dread-fog': 'Dread Fog'}.get(k) or k.split('/')[1].replace('-', ' ').capitalize()
 nav = ''.join(f'<section><h2>{g}</h2><div>' + ''.join(f'<button data-k="{k}">{title(k)}</button>' for k in ks) + '</div></section>' for g, ks in GROUPS)
-html = open(here + '/page.html').read().replace('{{NAV}}', nav).replace('{{DATA}}', 'const ROWS=' + json.dumps(R) + ',SAYS=' + json.dumps(SAYS) + ',PLATES=' + json.dumps(P) + ',FULL=' + json.dumps(full) + ',PICS=' + json.dumps(pics) + ';')
+from importlib.machinery import SourceFileLoader as SL
+NAMES = {'crypt': 'The Crypt', 'pirate-cove': 'The Pirate Cove', 'frozen-fjord': 'The Frozen Fjord', 'robbers-woods': "The Robbers' Woods", 'artificers-tower': "The Artificer's Tower", 'empty-abbey': 'The Empty Abbey'}; won = ''
+for i, (k, *two) in enumerate(SL('tr', here + '/treasures.py').load_module().T):
+    won += f'<article><h3>{NAMES[k]}</h3><div>'
+    for j, w in enumerate(two):
+        im = Image.open(glob_own(f'own-{2 * i + j + 1}')); im.thumbnail((360, 360), Image.LANCZOS); b = io.BytesIO(); im.save(b, 'WEBP', quality=86); won += f'<img alt="{w}" src="data:image/webp;base64,{base64.b64encode(b.getvalue()).decode()}">'
+    won += '</div></article>'
+html = open(here + '/page.html').read().replace('{{NAV}}', nav).replace('{{WON}}', won).replace('{{DATA}}', 'const ROWS=' + json.dumps(R) + ',SAYS=' + json.dumps(SAYS) + ',PLATES=' + json.dumps(P) + ',FULL=' + json.dumps(full) + ',PICS=' + json.dumps(pics) + ';')
 open(Q + 'one.html', 'w').write(html); print(round(len(html) / 1e6, 1), 'MB', len(pics), 'pictures')
